@@ -441,3 +441,10 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - Uygulama boyutu (ölçüm): Play paketi el-mihrab-v6.aab ≈0,45 MB; çevrimdışı kabuk 52 dosya ≈2,3 MB; depo (git hariç) ≈470 MB, bunun 437 MB’ı data/ (hadis 217, fıkıh 127).
 - Tanıtım görselleri (depo dışı): /home/claude/gorsel/kadem/1-4.html → kadem-1..4.png (1080×1350).
 - **KALDIĞIM YER:** vaizlik 1–5 → muftuyrd 1–5 → egitimgorevlisi 1–5 → murakip 2–5 → yurtdisi 2–5 → mevzuat 2–5 → arapca 1–5 → mufettis → hac-umre, manevi danışmanlık.
+
+## 32. oturum — 30 Kasım 2026 (indir düğmesi)
+- **Kullanıcı isteği:** web sitesinde herkesin görebileceği bir “indir” düğmesi (insanlar uygulamayı kuramıyordu). Eski #instB yalnız okuyucu üst çubuğunda gizli simgeydi; yalnız Chrome sinyal verirse görünüyordu.
+- **indir.js?v=1** (ortak): `beforeinstallprompt` varsa tek dokunuşla kurar; yoksa cihaza göre adım adım pencere (iPhone Safari/Chrome, Android Chrome/Samsung/Firefox, Instagram-Facebook-TikTok içi tarayıcı → “Tarayıcıda aç” + Android’de `intent://…package=com.android.chrome` bağlantısı + bağlantıyı kopyala, masaüstü Chrome/Edge/Safari/Firefox). Yüklü uygulamada hiçbir şey göstermez; `[data-indir]` öğeleri düğme olur; `#indirAdim` varsa adımlar oraya yazılır; `?indir` ile açılınca pencere kendiliğinden açılır; sw.js’i kaydeder.
+- **index.html:** ana sayfa üst alanında ayarların yanında altın “Uygulamayı indir” (≤480px “İndir”) düğmesi (MutationObserver ile `.mh-sat`’a eklenir; yalnız tarayıcıda).
+- **tanitim.html:** hero’da ve “Hemen başla”da büyük “⬇ Uygulamayı indir”, başlıkta “İndir” (≤420px gizli).
+- **indir.html (el-mihrab.com/indir):** paylaşılabilir indirme sayfası: büyük düğme + cihaza göre elle ekleme adımları. Sosyal medyada bu bağlantı paylaşılmalı.

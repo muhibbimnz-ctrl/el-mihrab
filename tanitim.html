@@ -35,6 +35,7 @@ header .bos{flex:1}
 .btn.ana:hover{background:var(--yesil2)}
 .btn.ikinci{background:transparent;border:1.5px solid var(--yesil);color:var(--yesil)}
 header .btn{padding:8px 14px;font-size:15px}
+@media (max-width:420px){header .btn.ikinci{display:none}}
 .hero{text-align:center;padding:48px 0 24px}
 .hero .ar{font:700 64px/1.2 "Amiri",serif;color:var(--yesil);margin:0 auto}
 .hero h1{font-size:clamp(26px,5vw,40px);line-height:1.2;margin:8px 0 12px}
@@ -80,6 +81,7 @@ footer a{color:var(--soluk)}
 <body>
 <header><div class="kap">
   <img src="icon-192.png" alt="" width="36" height="36"><b>el-Mihrâb</b><span class="bos"></span>
+  <button type="button" class="btn ikinci" data-indir>⬇ İndir</button>
   <a class="btn ana" href="./?uygulama" data-ac>Uygulamayı aç</a>
 </div></header>
 
@@ -89,7 +91,8 @@ footer a{color:var(--soluk)}
     <h1>Kur'ân-ı Kerîm, tefsîr ve medrese ilimleri tek yerde</h1>
     <p>Kur'an'ı meâl ve tefsiriyle oku, dinle; namaz vakitlerini takip et; sarf ve nahvi medrese usûlüyle öğren; hadis, siyer, fıkıh ve yabancı dil derslerine aynı uygulamadan ulaş.</p>
     <div class="dugmeler">
-      <a class="btn ana" href="./?uygulama" data-ac>Tarayıcıda hemen aç</a>
+      <button type="button" class="btn ana" data-indir>⬇ Uygulamayı indir</button>
+      <a class="btn ikinci" href="./?uygulama" data-ac>Tarayıcıda hemen aç</a>
     </div>
     <div class="notlar"><span>✓ Kayıt gerekmez</span><span>✓ Telefonda ve bilgisayarda</span><span>✓ Açtığın bölümler internetsiz de çalışır</span></div>
   </section>
@@ -142,9 +145,10 @@ footer a{color:var(--soluk)}
 
   <section class="son">
     <h2>Hemen başla</h2>
-    <p>Tarayıcıda aç; telefonda Chrome menüsünden “Ana ekrana ekle” dersen uygulama gibi açılır.</p>
+    <p>Telefonuna indir ya da hemen tarayıcıda aç. İndirince ana ekranında kendi simgesiyle, tam ekran açılır.</p>
     <div class="dugmeler">
-      <a class="btn ana" href="./?uygulama" data-ac>Uygulamayı aç</a>
+      <button type="button" class="btn ana" data-indir>⬇ Uygulamayı indir</button>
+      <a class="btn ikinci" href="./?uygulama" data-ac>Tarayıcıda aç</a>
     </div>
   </section>
 </main>
@@ -158,5 +162,5 @@ footer a{color:var(--soluk)}
 /* Uygulamaya geçen kişi bir daha tanıtım sayfasına yönlendirilmez */
 document.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('mihrab.tanitim','1')}catch(e){}})});
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script></body>
+<script src="indir.js?v=1" defer></script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script></body>
 </html>
