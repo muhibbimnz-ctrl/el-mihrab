@@ -411,7 +411,7 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **Yazılanlar (16 metin, her alanda 1; ~280–340 kelime):** saglik: fa-antibiyotik · egitim: fa-konkur · sosyal: fa-hanevade · edebiyat: fa-sabk-hendi · bilim: fa-yapay-zeka-tib · cevre: fa-ab-mojazi · ekonomi: fa-tavarrom · tarih: fa-jondishapur · din: fa-vaqf (vakıf, Rab'-ı Reşîdî) · hukuk: fa-tafkik-qova (Montesquieu) · medya: fa-khabar-nadorost (MIT 2018 yanlış haber) · sanat: fa-nastaliq · felsefe: fa-ensan-moallaq (İbn Sînâ) · psikoloji: fa-ehmalkari (erteleme) · cografya: fa-qanat (Gonabad) · is: fa-dorkari (uzaktan/hibrit çalışma).
 
 ### KALDIĞIM YER (okuma metinleri)
-- 16 alanın hepsinde 1’er metin var (dosyalar 1–4). Sıradaki: her alanı 5 metne tamamla → 64 metin kaldı (toplam 80, Arapça gibi). Yeni dosyalar `5-…txt`, `6-…txt` diye eklenir (ör. dosya başına 4 alan × 1 metin ya da 1 alan × 4 metin); aynı id verilirse metin güncellenir. Yukarıdaki konuları tekrarlama.
+- **TAMAM (29. oturum): 16 alan × 5 = 80 metin** (dosyalar 1–20; 5–20 yeni, her biri 4 alan × 1 metin, ~320–420 kelime, 13–15 sözlük, 5 soru; yeni dayanakların hepsi metinden birebir). Kullanıcı isterse daha fazla metin 21-…txt’den devam; aşağıdaki konuları tekrarlama. (Eski not: 16 alanın hepsinde 1’er metin vardı; her alanı 5 metne tamamla.) Yeni dosyalar `5-…txt`, `6-…txt` diye eklenir (ör. dosya başına 4 alan × 1 metin ya da 1 alan × 4 metin); aynı id verilirse metin güncellenir. Yukarıdaki konuları tekrarlama.
 - Dayanak (`=`) metinden birebir alınmalı (yeni metinlerde denetlendi; eski 6 dayanakta bilerek “...” kısaltması var).
 - Her ekleme sonrası: `python3 tools/yds-fa/metin_ekle.py tools/yds-fa/metin/*.txt` → `bash tools/kadem/yay.sh "mesaj" data/yds-fa tools/yds-fa KADEM-NOTLAR.md`.
 - **29. oturum (metinler 2–5):** dosya başına 4 alan × 1 metin. Plan (yazıldıkça ✓):
@@ -419,6 +419,6 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 6 ✓ bilim fa-kharazmi · cevre fa-urmia · ekonomi fa-yarane (sübvansiyon) · tarih fa-manshur-kurosh (Kiros silindiri)
   - 7 ✓ din fa-taziye · hukuk fa-hoquq-kudak · medya fa-vaqaye (ilk gazete) · sanat fa-behzad
   - 8 ✓ felsefe fa-farabi-madine · psikoloji fa-dunning-kruger · cografya fa-yazd-badgir · is fa-pareto
-  - 9–12 ikinci tur: tuz/tansiyon, oyunla öğrenme, kahvehane, Nîmâ · CRISPR, yer çökmesi, kaynak laneti, Moğol-Nişabur · Nevruz, veri mahremiyeti, filtre balonu, zurhâne · Molla Sadrâ, büyüme zihniyeti, Demavend, toplantılar
+  - 6–20 ✓ hepsi yazıldı. 9–12 ikinci tur: tuz/tansiyon, oyunla öğrenme, kahvehane, Nîmâ · CRISPR, yer çökmesi, kaynak laneti, Moğol-Nişabur · Nevruz, veri mahremiyeti, filtre balonu, zurhâne · Molla Sadrâ, büyüme zihniyeti, Demavend, toplantılar
   - 13–16 üçüncü tur: Râzî çiçek-kızamık, okuma yazma seferberliği, toplumsal güven, Kör Baykuş · Mirzâhânî, Hirkan ormanları, davranışsal iktisat, İpek Yolu kervansarayları · dört eyvanlı cami, seçim sistemleri, podcast, destgâh musikisi · Gazzâlî’nin şüphesi, marshmallow testi, Kandovan, Kaizen
   - 17–20 dördüncü tur: hareketsizlik, aralıklı tekrar, kent çeperi (hâşiyenişinî), Ferhengistan · uzay çöpü, mikroplastik, karz-ı hasen, Dârülfünun · fütüvvet, deniz hukuku/Hazar, veri gazeteciliği, çevgân · Theseus’un gemisi, seyirci etkisi, Mâsûle, girişimlerin başarısızlığı
