@@ -7,7 +7,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Medrese — el-Mihrâb</title>
-<meta name="description" content="Medrese usûlüyle klasik Arapça: Emsile, Binâ, Avâmil ve Kur'an i'râbı">
+<meta name="description" content="Medrese usûlüyle klasik Arapça: Emsile, Binâ, Avâmil, Kur'an i'râbı ve kelime kelime Kur'an">
 <meta name="theme-color" content="#0e5a43">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -306,12 +306,63 @@ a.bigbox.b-mod{margin:8px 0}
 .yd-ml a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);padding:12px 16px;border-top:1px solid var(--line2)}.yd-ml a:first-child{border-top:0}@media(min-width:700px){.yd-ml a:nth-child(2){border-top:0}.yd-ml a:nth-child(odd){border-right:1px solid var(--line2)}}
 .yd-ml .ic{flex:1;min-width:0}.yd-ml b{display:block;font-size:15.5px}.yd-ml small{display:block;font-size:12.5px;color:var(--muted)}.yd-ml .ar{font-family:'Amiri',serif;font-size:19px;color:var(--gold);direction:rtl}
 .ydsdes{margin-top:18px!important}
+
+/* ---- Kelime Kelime Kur'an ---- */
+.kk-bas{text-align:center;padding:12px 8px 4px}.kk-bas p{color:var(--ink2);margin:2px 0 12px}
+.kk-bugun{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line2);border-radius:20px;padding:16px}
+.kk-halka{flex:none;width:96px;height:96px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--line) 0);display:flex;align-items:center;justify-content:center}
+.kk-halka i{width:78px;height:78px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;font-style:normal}
+.kk-halka b{font-size:26px;line-height:1;color:var(--accent)}.kk-halka small{font-size:11.5px;color:var(--muted)}
+.kk-bi{flex:1;min-width:0}.kk-bi>b{font-size:17px}.kk-bi p{margin:2px 0 10px;color:var(--ink2);font-size:14.5px}
+.kk-bb{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kk-hedef{margin-top:10px;font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pill.on{background:var(--accentSoft);border-color:var(--accent);color:var(--accent)}
+@media(max-width:520px){.kk-bugun{flex-direction:column;text-align:center}.kk-bb{justify-content:center}.kk-hedef{justify-content:center}}
+.kk-say{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}.kk-say div{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:10px 6px;text-align:center}
+.kk-say b{display:block;font-size:22px;color:var(--accent);line-height:1.2}.kk-say span{display:block;font-size:11.5px;color:var(--muted);line-height:1.3;margin-top:2px}
+.kk-yol{background:var(--card);border:1px solid var(--line2);border-radius:16px;padding:12px 16px 12px 34px;margin:0}.kk-yol li{margin:5px 0;line-height:1.5;font-size:14.5px}
+.kk-sl a{position:relative;overflow:hidden}.kk-sl a em{position:absolute;left:0;bottom:0;height:3px;width:var(--p);background:var(--accent)}.kk-sl a.tam{border-color:var(--accent)}
+.kk-tb{padding-inline-end:40px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;position:sticky;top:58px;z-index:5;background:var(--bg);padding:8px 0}
+.kk-sb{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.kk-ay{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 12px 12px;margin:0 0 12px;scroll-margin-top:110px}
+.kk-ay.done{border-color:var(--accent)}.kk-ay.cal{box-shadow:0 0 0 2px var(--gold)}
+.kk-ay header{display:flex;align-items:center;gap:6px;margin-bottom:6px}.kk-ay header .sp{flex:1}
+.kk-no{font-size:12.5px;font-weight:700;color:var(--gold)}
+.kk-ib{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);background:var(--paper);color:var(--accent);font-size:13px}
+.kk-cal{border:1px solid var(--line2);background:var(--paper);border-radius:18px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--ink2)}
+.kk-cal.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.kk-ws{display:flex;flex-wrap:wrap;direction:rtl;gap:6px;align-items:stretch}
+.kk-w{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:1px;min-width:64px;max-width:100%;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:4px 8px 6px;text-align:center}
+@media(hover:hover){.kk-w:hover{border-color:var(--gold);background:var(--goldSoft)}}
+.kk-ar{font-family:var(--qfont),'Amiri Quran',serif;font-size:26px;line-height:1.8;color:var(--ink)}
+.kk-ok{direction:ltr;font-size:13.5px;font-weight:600;color:var(--accent);line-height:1.3}
+.kk-an{direction:ltr;font-size:12.5px;color:var(--ink2);line-height:1.3;max-width:150px}
+.kk-boy1 .kk-ar{font-size:22px}.kk-boy1 .kk-ok{font-size:12.5px}.kk-boy1 .kk-an{font-size:11.5px}
+.kk-boy3 .kk-ar{font-size:32px}.kk-boy3 .kk-ok{font-size:15px}.kk-boy3 .kk-an{font-size:14px}
+.kk-num{align-self:center;display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;border:1.5px solid var(--gold);border-radius:50%;font-family:'Amiri',serif;font-size:17px;color:var(--accent)}
+.kk-bit{margin:10px 2px 0;font-size:14.5px;color:var(--ink);line-height:1.55}.kk-bit span{color:var(--muted);font-size:12.5px}
+.kk-meal{margin:6px 2px 0;font-size:15px;line-height:1.6;color:var(--accent)}
+.kk-gan .kk-w:not(.acik) .kk-an,.kk-gok .kk-w:not(.acik) .kk-ok,.kk-gar .kk-w:not(.acik) .kk-ar{filter:blur(6px)}
+.kk-gan .kk-meal{filter:blur(5px)}.kk-gan .kk-meal:active,.kk-gok .kk-bit:active{filter:none}.kk-gok .kk-bit{filter:blur(5px)}
+.kk-kn{display:flex;align-items:center;gap:6px;justify-content:space-between;font-size:13px;color:var(--muted);font-weight:600}
+.kk-kart .kwt th{width:40%}
+.kk-h3{margin:0 0 8px;font:600 18px var(--serif)}
+.kk-ayr{display:flex;flex-direction:column;gap:12px;font-size:15px}.kk-ayr select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kk-dl{display:grid;gap:6px}@media(min-width:700px){.kk-dl{grid-template-columns:1fr 1fr}}
+.kk-dl a{display:grid;grid-template-columns:34px 1fr;grid-template-areas:"i b" "i s";text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:8px 12px;align-items:center}
+.kk-dl a.tam{border-color:var(--accent)}.kk-dl i{grid-area:i;font-style:normal;font-weight:700;color:var(--gold)}.kk-dl b{grid-area:b;font-family:'Amiri',serif;font-weight:400;font-size:20px;direction:rtl;text-align:right}.kk-dl small{grid-area:s;color:var(--muted);font-size:12px}
+.kk-lm{display:grid;gap:6px}@media(min-width:700px){.kk-lm{grid-template-columns:1fr 1fr}}
+.kk-li{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:8px 12px}.kk-li.on{border-color:var(--accent)}
+.kk-lar{flex:none;min-width:72px;font-family:'Amiri',serif;font-size:24px;color:var(--accent);direction:rtl;text-align:center}
+.kk-lt{flex:1;min-width:0;display:flex;flex-direction:column}.kk-lt b{font-size:15px}.kk-lt small{color:var(--muted);font-size:12px}.kk-lt small span{font-family:'Amiri',serif;font-size:15px;unicode-bidi:isolate;direction:rtl}
+.kk-yl{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:8px 14px;text-align:start;margin:12px 0}.kk-yl p{margin:4px 0}
 </style></head><body>
 <main id="v"></main>
 <div class="toast" id="toast" role="status"></div>
 <div class="ov hide" id="src" onclick="if(event.target===this)this.classList.add('hide')"><div class="in"><h2 style="margin-top:0">Kaynaklar ve lisans</h2>
 <table>
 <tr><th>Kur’an metni</th><td>Tanzil projesi (Hafs rivâyeti, Osmânî resm) — AlQuran.cloud üzerinden, uygulamaya gömülü.</td></tr>
+<tr><th>Kelime Kelime Kur’an</th><td>Türkçe okunuş: Tanzil Türkçe transliterasyonundan kelimelere ayrılarak üretildi. Kelime anlamları: QAC morfolojisi ve Türkçe sözlükle otomatik üretildi (<code>tools/kk/</code>, <code>data/kk/</code>). Âyet sesi: Mişârî Râşid el-Afâsî (everyayah.com); kelime sesi: Quran.com.</td></tr>
 <tr><th>Kelime verisi</th><td><i>Quranic Arabic Corpus</i> morfoloji verisi v0.4 (Kais Dukes, Leeds Üniversitesi; corpus.quran.com), <b>GNU GPL</b> lisanslı; düzeltilmiş çatalı mustafa0x/quran-morphology. Dağıtılan türetilmiş veri: <code>data/morph/</code>.</td></tr>
 </table><p style="text-align:center"><button class="btn" onclick="$('#src').classList.add('hide')">Kapat</button></p></div></div>
 <script>
@@ -323,4 +374,5 @@ const S_CNT=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,9
 <script src="arkok.js"></script>
 <script src="kilit.js?v=1"></script>
 <script src="medrese.js"></script>
+<script src="kk.js"></script>
 </body><script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(had&&!done){done=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update()})}).catch(function(){})})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script><script src="nasil.js?v=2" data-b="medrese"></script></body></html>

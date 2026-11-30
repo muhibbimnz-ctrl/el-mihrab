@@ -320,6 +320,7 @@ function route(){
   if(p0 === 'irab') return irabOyunu();
   if(p0 === 'harita') return harita();
   if(p0 === 'kuran') return p1 ? kuranSure(+p1, +p2 || 0, p3 ? +p3 : null) : kuranListe();
+  if(p0 === 'kk') return window.KK ? KK.route(p1, p2, p3) : void setTimeout(guvenliRoute, 60);
   home();
 }
 
@@ -334,6 +335,9 @@ function home(){
     <a href="#/yanlislar"><b>${wr}</b><span>Yanlışlarım</span></a>
     <a href="#/rapor"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></b><span>Zayıf konularım</span></a>
     <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
+   </div>
+   <h2 class="md-h">Kur’an</h2><div class="md-l">
+    ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Her kelimenin Türkçe okunuşu, anlamı ve kökü; günlük çalışma planı', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
    </div>
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
