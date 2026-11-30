@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr"><head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farsça YDS · el-Mihrâb</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--bg:#eef2f7;--card:#fff;--ink:#14213d;--muted:#55627a;--line:#cfd8e6;--accent:#1f6f8b;--a2:#10284d;--gold:#b8892f;--ok:#1e7a4c;--okb:#e4f4ea;--bad:#b3261e;--badb:#fbe9e7;--sel:#e6eefc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--muted:#9eaac4;--line:#2c3a5c;--accent:#6cc3d5;--a2:#8aa2ff;--gold:#e2c27a;--ok:#6fd49d;--okb:#163626;--bad:#ff8a80;--badb:#3a1c1a;--sel:#1f2d4d}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;font-size:17px}
+a{color:var(--accent)}
+.top{position:sticky;top:0;z-index:5;background:var(--a2);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.top a{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}.top b{flex:1;text-align:center;font-size:17px}.top span{min-width:70px;text-align:right;font-variant-numeric:tabular-nums}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 70px}
+.fa,[lang=fa]{font-family:"Vazirmatn","Noto Naskh Arabic","Geeza Pro",Tahoma,sans-serif}
+.hero{background:linear-gradient(135deg,#10284d,#1f6f8b);color:#fff;border-radius:18px;padding:22px 18px;text-align:center;margin-bottom:14px}
+.hero .fa{font-size:30px;font-weight:700;color:#e2c27a;line-height:1.6}.hero p{margin:6px 0 0;color:#d7ecf2;font-size:15px}
+.say{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.say div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.say b{display:block;font-size:22px}.say span{font-size:13px;color:var(--muted)}
+.ana{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:2px solid var(--accent);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);margin:10px 0}.ana b{display:block;font-size:18px}.ana small{color:var(--muted)}.ana em{font-style:normal;color:var(--accent);font-weight:700;white-space:nowrap}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.iki a,.liste a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-decoration:none;color:var(--ink)}.iki b,.liste b{display:block}.iki small,.liste small{color:var(--muted);font-size:14px}
+.liste{display:grid;gap:8px}@media(min-width:700px){.liste.c2{grid-template-columns:1fr 1fr}}
+.liste a.done{border-color:var(--ok)}.liste a span{display:block;font-size:14px;color:var(--muted)}
+h2{font-size:19px;margin:24px 0 8px}
+.lead{color:var(--muted)}.kucuk{font-size:14px;color:var(--muted)}
+.btn{font:inherit;font-size:16px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 14px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}.btn:disabled{opacity:.45}
+.kart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:10px 0}
+.tip{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.pas{background:var(--bg);border-radius:10px;padding:12px 14px;margin-bottom:12px;font-size:19px;line-height:2.05}
+.pn{color:var(--accent);font-family:system-ui,sans-serif;font-size:15px}
+.kok{margin-bottom:12px}.kok div{min-height:1em}
+.rtl{direction:rtl;text-align:right;font-family:"Vazirmatn","Noto Naskh Arabic","Geeza Pro",Tahoma,sans-serif;font-size:19px;line-height:2}
+.w{cursor:pointer;border-radius:4px}.w:hover,.w.on{background:var(--sel)}
+.bos{color:var(--accent);font-weight:700;letter-spacing:.1em}
+.opts{display:grid;gap:8px}
+.opts button{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);cursor:pointer;width:100%}
+.opts button .h{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.opts button .t{flex:1}.opts button .t.rtl{font-size:18px}
+.opts button.sel{border-color:var(--accent);background:var(--sel)}.opts button.sel .h{background:var(--accent);color:#fff;border-color:var(--accent)}
+.opts button.dc{border-color:var(--ok);background:var(--okb)}.opts button.yc{border-color:var(--bad);background:var(--badb)}
+.ac{font-size:15px;margin:8px 0 0;padding:0;list-style:none}.ac li{padding:8px 10px;border-left:3px solid var(--line);margin-bottom:6px;background:var(--card)}.ac li.dc{border-color:var(--ok)}.ac li.yc{border-color:var(--bad)}.ac li b{margin-right:4px}
+.gen{font-size:15px;background:var(--sel);border-radius:10px;padding:10px 12px;margin-top:8px}
+.nav{display:flex;gap:8px;justify-content:space-between;margin-top:14px;flex-wrap:wrap}
+.harita{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin-top:16px}.harita button{font:inherit;font-size:14px;padding:6px 0;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}.harita button.c{background:var(--sel);border-color:var(--accent)}.harita button.cur{outline:2px solid var(--gold)}.harita button.ok{background:var(--okb);border-color:var(--ok)}.harita button.no{background:var(--badb);border-color:var(--bad)}
+.prog{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;background:var(--accent)}
+.skor{font-size:52px;font-weight:700;text-align:center;color:var(--accent)}
+.rr{display:grid;grid-template-columns:1fr 90px 52px;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}.rr .b{height:8px;background:var(--line);border-radius:5px;overflow:hidden}.rr .b i{display:block;height:100%;background:var(--ok)}
+details.ck{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:10px;margin:8px 0;padding:8px 12px}details.ck.ok{border-left-color:var(--ok)}details.ck.bos{border-left-color:var(--line)}details.ck summary{cursor:pointer;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}th{white-space:nowrap;color:var(--accent)}
+.fk{background:var(--card);border:1px solid var(--line);border-radius:16px;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center;cursor:pointer}.fk .fa{font-size:30px;font-weight:700}.fk .tr{font-size:19px;color:var(--muted)}
+#kpop{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto;background:var(--a2);color:#fff;border-radius:14px;padding:12px 14px;display:none;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.25)}#kpop.on{display:block}#kpop .fa{font-size:22px}#kpop a{color:#a8e0da;font-weight:600}#kpop button{float:right;background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
+.dbas ul{list-style:none;padding:0;margin:10px 0;columns:2;font-size:15px}.dbas li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;break-inside:avoid}
+.ikiB{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.ikiB .btn{text-align:left}.ikiB small{display:block;font-size:13px;opacity:.85}
+.destek{font-size:14px;color:var(--muted);text-align:center;margin-top:26px}
+</style>
+</head><body>
+<div class="top"><a id="geri" href="farsca.html">‹ Farsça</a><b id="baslik">Farsça YDS</b><span id="saat"></span></div>
+<div class="wrap" id="V"><p class="lead">Yükleniyor…</p></div>
+<div id="kpop"></div>
+<script>
+'use strict';
+/* Farsça YDS — ÖSYM e-YDS Farsça biçiminde denemeler. Veri: data/yds-fa/banka.json (üretici tools/yds-fa/deneme_yaz.py).
+   Cihazda saklananlar (localStorage): fyds.son (son sonuç), fyds.sonlar {n: sonuç}, fyds.yarim (yarım deneme), fyds.tip {soruId: [doğru, yanlış]}, fyds.kart {kelime: kutu} */
+var V=document.getElementById('V'),B=null,HARF='ABCDE';
+var TIP={kelime:['Kelime bilgisi','Cümlede boşluğa uygun sözcük'],gramer:['Dil bilgisi','Cümlede boşluğa uygun yapı'],cloze:['Parçada boşluk','Parçada numaralanmış boşluklar (cloze)'],tamamlama:['Cümle tamamlama','Cümleyi tamamlayan ifade'],ceviri:['Çeviri','Farsça ↔ Türkçe en yakın anlam'],paragraf:['Okuma','Parçaya göre cevaplayınız'],diyalog:['Diyalog tamamlama','Konuşmada boş bırakılan kısım'],yakin:['Anlamca en yakın cümle','Verilen cümleye en yakın anlam'],bosluk:['Paragraf tamamlama','Parçada boş bırakılan yere gelecek cümle'],bozan:['Anlam bütünlüğünü bozan cümle','Akışı bozan cümle']};
+var SIRA=Object.keys(TIP);
+function $(s){return document.querySelector(s)}function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
+function faMi(s){var a=(String(s).match(/[؀-ۿ]/g)||[]).length,l=(String(s).match(/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/g)||[]).length;return a>l}
+function kelimele(h){return h.replace(/[ء-ۿ‌]+/g,function(w){return'<span class="w">'+w+'</span>'})}
+function satirlar(s){return String(s).split('\n').map(function(l){var f=faMi(l),h=esc(l).replace(/----/g,'<span class="bos">-----</span>').replace(/\((\d+|I{1,3}|IV|V)\)/g,'<b class="pn">($1)</b>');return'<div'+(f?' class="rtl" lang="fa"':'')+'>'+(f?kelimele(h):h)+'</div>'}).join('')}
+function ust(t,geri,saat){$('#baslik').textContent=t;var g=$('#geri');g.href=geri||'farsca.html';g.textContent=geri&&geri!=='farsca.html'?'‹ Geri':'‹ Farsça';$('#saat').textContent=saat||'';scrollTo(0,0);kpopKapat()}
+function yukle(){if(B)return Promise.resolve(B);return fetch('data/yds-fa/banka.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){B=j;B.sozMap={};(j.kelime||[]).forEach(function(x){B.sozMap[x[0]]=x[1]});Object.keys(j.sozluk||{}).forEach(function(p){j.sozluk[p].forEach(function(x){B.sozMap[x[0]]=x[1]})});return B})}
+function dnler(){var s={};B.sorular.forEach(function(q){s[q.dn]=1});return Object.keys(s).map(Number).sort(function(a,b){return a-b})}
+function dnQ(n){return B.sorular.filter(function(q){return q.dn===n}).sort(function(a,b){return SIRA.indexOf(a.tip)-SIRA.indexOf(b.tip)||(a.id<b.id?-1:1)})}
+function soruHTML(q){var P=q.p&&B.pasajlar[q.p];return'<div class="tip">'+esc(TIP[q.tip][0])+'</div>'+(P?'<div class="pas rtl" lang="fa">'+satirlar(P).replace(/<div class="rtl" lang="fa">/g,'<div>')+'</div>':'')+'<div class="kok">'+satirlar(q.q)+'</div>'}
+function sikHTML(x){var f=faMi(x);return'<span class="t'+(f?' rtl" lang="fa':'')+'">'+esc(x)+'</span>'}
+function acHTML(q,sec){return'<ul class="ac">'+q.k.map(function(x,j){return'<li class="'+(j===q.d?'dc':j===sec?'yc':'')+'"><b>'+HARF[j]+')</b>'+esc(q.ac[j])+'</li>'}).join('')+'</ul>'+(q.a?'<div class="gen">'+esc(q.a)+'</div>':'')}
+/* kelimeye dokununca anlam */
+function kpopKapat(){var k=$('#kpop');k.className='';$$('.w.on').forEach(function(x){x.classList.remove('on')})}
+document.addEventListener('click',function(e){var w=e.target.closest&&e.target.closest('.w');if(!w){if(!e.target.closest('#kpop'))kpopKapat();return}
+ $$('.w.on').forEach(function(x){x.classList.remove('on')});w.classList.add('on');var s=w.textContent.replace(/[ً-ٟ]/g,''),z=s.replace(/^(می|نمی)‌?/,'').replace(/(‌?(ها|های|هایی|ای|ی|ام|ات|اش|مان|تان|شان))$/,''),m=B&&(B.sozMap[s]||B.sozMap[z]);
+ var k=$('#kpop');k.innerHTML='<button aria-label="Kapat">×</button><div class="fa" lang="fa">'+esc(s)+'</div>'+(m?'<div>'+esc(m)+'</div>':'')+'<a href="sozluk.html?dil=fa&q='+encodeURIComponent(z||s)+'">Ferheng’de aç ›</a>';k.className='on';k.querySelector('button').onclick=kpopKapat});
+/* ——— Ana sayfa ——— */
+function ana(){ust('Farsça YDS');var Q=B.sorular,son=LS.get('fyds.son',null),T=LS.get('fyds.tip',{});
+ function oran(t){var o=0,b=0;Q.forEach(function(q){if(q.tip===t&&T[q.id]){o+=T[q.id][0];b+=T[q.id][1]}});return o+b?'%'+Math.round(o/(o+b)*100)+' doğru':'başlanmadı'}
+ V.innerHTML='<div class="hero"><div class="fa" lang="fa">آزمون زبان فارسی</div><p>ÖSYM e-YDS Farsça biçiminde tam denemeler; her şıkkın neden doğru ya da yanlış olduğu açıklamalı.</p></div>'+
+ '<div class="say"><div><b>'+dnler().length+'</b><span>deneme</span></div><div><b>'+Q.length+'</b><span>soru</span></div><div><b>80</b><span>soru · 180 dk</span></div></div>'+
+ '<a class="ana" href="#/deneme"><span><b>Deneme sınavları</b><small>Süreli ya da süresiz; sonunda açıklamalı cevap anahtarı</small></span><em>Başla ›</em></a>'+
+ (son?'<p class="kucuk">Son deneme ('+son.n+'.): <b>'+son.puan+'</b> puan · '+son.dogru+'/'+son.toplam+' doğru · '+new Date(son.t).toLocaleDateString('tr-TR')+'</p>':'')+
+ '<div class="iki"><a href="#/kelime"><b>Kelime kartları</b><small>'+(B.kelime||[]).length+' sık kelime ve kalıp</small></a><a href="#/rehber"><b>Sınav rehberi</b><small>Yapı, puan, Farsçaya özgü tuzaklar</small></a></div>'+
+ '<h2>Konu konu çalış</h2><div class="liste c2">'+SIRA.map(function(t){var n=Q.filter(function(q){return q.tip===t}).length;return n?'<a href="#/tip/'+t+'"><b>'+TIP[t][0]+'</b><small>'+n+' soru · '+oran(t)+'</small></a>':''}).join('')+'</div>'+
+ '<h2>Okuma için</h2><div class="liste c2"><a href="farsca.html"><b>Farsça metinler</b><small>Seviye, akademik ve İslami ilimler metinleri</small></a><a href="sozluk.html?dil=fa"><b>Ferheng</b><small>Farsça sözlük</small></a></div>'+
+ '<p class="kucuk" style="margin-top:18px">Sorular ÖSYM e-YDS Farsça sınavının soru türleri ve sırasına göre yeni yazılmıştır; çıkmış sorular kopyalanmamıştır. Okuma parçalarında bir kelimeye dokununca anlamı çıkar.</p>'+
+ '<p class="destek">Bu çalışmanın reklamsız ve ücretsiz sürmesine katkıda bulunmak isterseniz <a href="https://x.com/Elmihr" target="_blank" rel="noopener">X’ten bize yazın ›</a></p>'}
+/* ——— Rehber ——— */
+function rehber(){ust('Sınav rehberi','#/');V.innerHTML='<div class="kart"><h2 style="margin-top:0">Sınavın yapısı</h2><p class="kucuk">Kaynak: ÖSYM 2026 e-YDS Kılavuzu ve 2019-YDS/1 Farsça temel soru kitapçığı.</p><table>'+
+ [['1–6','Cümlede boşluğa uygun sözcük (kelime bilgisi)'],['7–16','Cümlede boşluğa uygun yapı (dil bilgisi)'],['17–26','İki parçada numaralanmış boşluklar (2 × 5)'],['27–36','Cümle tamamlama'],['37–42','Farsça → Türkçe ve Türkçe → Farsça en yakın çeviri (3 + 3)'],['43–62','Beş parça, her birinden 4 soru (okuduğunu anlama)'],['63–67','Diyalog tamamlama'],['68–71','Anlamca en yakın cümle'],['72–75','Parçada boş bırakılan yere uygun cümle'],['76–80','Anlam bütünlüğünü bozan cümle']].map(function(r){return'<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join('')+'</table>'+
+ '<h2>Puan ve süre</h2><p>80 soru, 180 dakika. Yalnız doğrular sayılır; yanlış doğruyu götürmez, boş bırakmayın. Her doğru 1,25 puandır. Farsça sınavı yalnız elektronik ortamda (e-YDS) ve yılda bir-iki kez yapılır (2026: 18 Nisan ve 17 Ekim); sonuç 5 yıl geçerlidir.</p>'+
+ '<h2>Farsçada sık kurulan tuzaklar</h2><ul>'+
+ '<li><b>İltizâmî (subjonktif):</b> «باید، خواستن، تصمیم گرفتن، شاید، بی‌آنکه، پیش از آنکه، تا (amaç)» sonrası iltizâmî gelir: <span lang="fa" class="fa">بروم، رفته باشد</span>.</li>'+
+ '<li><b>«باید» ile tahmin:</b> <span lang="fa" class="fa">باید رفته باشند</span> “gitmiş olmalılar”; <span lang="fa" class="fa">باید بروند</span> “gitmeleri gerekir”.</li>'+
+ '<li><b>Gerçek dışı koşul ve «کاش»:</b> <span lang="fa" class="fa">اگر گوش داده بودی، … نبودی</span>; <span lang="fa" class="fa">کاش فرستاده بودید</span>.</li>'+
+ '<li><b>«را» ve ilgi cümlesi:</b> nesne öbeğinde <span lang="fa" class="fa">کتابی را که …</span>; özne öbeğinde <span lang="fa" class="fa">مسافرانی که …</span> («را» almaz).</li>'+
+ '<li><b>Olumsuz uyum:</b> <span lang="fa" class="fa">هیچ‌کس / هیچ‌یک</span> olumsuz fiil ister.</li>'+
+ '<li><b>Bağlaç ile edat:</b> <span lang="fa" class="fa">با وجود / به رغم</span> + isim; <span lang="fa" class="fa">با اینکه / اگرچه / هرچند</span> + cümle.</li>'+
+ '<li><b>Çeviride:</b> önce zaman (ماضی بعید, التزامی), olumsuzluk, «فقط/تنها/همه/هیچ» gibi kapsam sözcükleri ve karşılaştırma (‑تر از) eşleştirilir.</li>'+
+ '<li><b>Okuma:</b> soruları önce okuyun; «با این همه، با این حال، از این رو، به همین سبب» paragrafın yön değiştirdiği yerlerdir.</li>'+
+ '<li><b>Anlam bütünlüğü:</b> aynı alandan ama paragrafın ekseni dışında kalan cümleyi arayın (ör. Mesnevî paragrafında Konya’nın nüfusu).</li></ul>'+
+ '<h2>Yazım</h2><p>Farsça metinlerde ön ekler ve çoğul/iyelik ekleri nim-fasıla (yarım boşluk) ile yazılır: <span lang="fa" class="fa">می‌شود، کتاب‌ها، خانه‌ی</span>. Ezafe yazıda çoğu zaman gösterilmez; «‑ه» ile biten kelimelerde <span lang="fa" class="fa">‑ه‌ی / ‑هٔ</span> yazılır.</p>'+
+ '<h2>Resmî kaynak</h2><p>ÖSYM: <a href="https://www.osym.gov.tr" target="_blank" rel="noopener">osym.gov.tr</a> › YDS › e-YDS. Geçmiş Farsça kitapçıklarının %10’u ÖSYM’nin doküman sunucusunda yayımlanır.</p></div>'}
+/* ——— Denemeler ——— */
+function denemeler(){ust('Deneme sınavları','#/');var sn=LS.get('fyds.sonlar',{}),y=LS.get('fyds.yarim',null);
+ V.innerHTML='<p class="lead">Her deneme gerçek sınav düzenindedir: 80 soru, ÖSYM sırası, yanlış doğruyu götürmez. Başlarken süreli (180 dk) ya da süresiz seçersiniz; yarıda kalırsa kaldığınız yerden devam edersiniz.</p>'+
+ (y&&y.n?'<p><a class="btn pri" href="#/deneme/'+(+y.n)+'">Yarıda kalan '+(+y.n)+'. denemeye devam et</a></p>':'')+
+ '<div class="liste c2">'+dnler().map(function(n){var r=sn[n];return'<a href="#/deneme/'+n+'" class="'+(r?'done':'')+'"><b>'+n+'. Deneme</b><small>'+dnQ(n).length+' soru</small><span>'+(r?r.puan+' puan · '+r.dogru+'/'+r.toplam+(r.sur===false?' · süresiz':''):'Henüz çözülmedi')+'</span></a>'}).join('')+'</div>'}
+var TM=null;
+function deneme(n,secim){n=+n;var Q=dnQ(n);if(!Q.length)return denemeler();clearInterval(TM);
+ var SURE=180*6e4,cev={},bas=Date.now(),i=0,bitti=false,sur=secim!=='suresiz',esk=LS.get('fyds.yarim',null);
+ if(esk&&esk.n===n&&esk.cev&&(esk.sur===false||Date.now()-esk.bas<SURE)){cev=esk.cev;bas=esk.bas;i=Math.min(esk.i|0,Q.length-1);sur=esk.sur!==false}
+ else if(!secim){var say={};Q.forEach(function(q){say[q.tip]=(say[q.tip]||0)+1});ust(n+'. Deneme','#/deneme');
+  V.innerHTML='<div class="kart dbas"><h2 style="margin-top:0">'+n+'. Deneme</h2><p class="kucuk">'+Q.length+' soru · yanlış doğruyu götürmez · her doğru 1,25 puan</p><ul>'+SIRA.filter(function(t){return say[t]}).map(function(t){return'<li><span>'+TIP[t][0]+'</span><b>'+say[t]+'</b></li>'}).join('')+'</ul>'+
+  '<div class="ikiB"><button class="btn pri" id="ss"><b>Süreli</b><small>180 dakika; süre bitince sınav kapanır</small></button><button class="btn" id="sz"><b>Süresiz</b><small>Geçen süre gösterilir</small></button></div><p class="kucuk">Parçalardaki bir kelimeye dokununca anlamı ya da Ferheng bağlantısı çıkar.</p></div>';
+  $('#ss').onclick=function(){LS.del('fyds.yarim');deneme(n,'sureli')};$('#sz').onclick=function(){LS.del('fyds.yarim');deneme(n,'suresiz')};return}
+ function kaydet(){if(!bitti)LS.set('fyds.yarim',{n:n,cev:cev,bas:bas,i:i,sur:sur})}
+ function sy(k){k=Math.max(0,k);return Math.floor(k/6e4)+':'+('0'+Math.floor(k/1e3)%60).slice(-2)}
+ function saat(){return sur?sy(SURE-(Date.now()-bas)):sy(Date.now()-bas)}
+ function goster(){var q=Q[i];kaydet();ust(n+'. Deneme','#/deneme',saat());
+  V.innerHTML='<div class="kucuk">Soru <b>'+(i+1)+'</b> / '+Q.length+' · cevaplanan <b>'+Object.keys(cev).length+'</b></div><div class="prog"><i style="width:'+Math.round(100*Object.keys(cev).length/Q.length)+'%"></i></div>'+
+  '<div class="kart">'+soruHTML(q)+'<div class="opts">'+q.k.map(function(x,k){return'<button data-k="'+k+'" class="'+(cev[q.id]===k?'sel':'')+'"><span class="h">'+HARF[k]+'</span>'+sikHTML(x)+'</button>'}).join('')+'</div>'+
+  '<div class="nav"><button class="btn" id="dp"'+(i?'':' disabled')+'>‹ Önceki</button><button class="btn pri" id="db">Sınavı bitir</button><button class="btn" id="dn">'+(i<Q.length-1?'Sonraki ›':'Bitir')+'</button></div></div>'+
+  '<div class="harita">'+Q.map(function(x,k){return'<button data-g="'+k+'" class="'+(cev[x.id]!=null?'c':'')+(k===i?' cur':'')+'">'+(k+1)+'</button>'}).join('')+'</div>';
+  $$('.opts button').forEach(function(b){b.onclick=function(){var k=+b.dataset.k;if(cev[q.id]===k)delete cev[q.id];else cev[q.id]=k;if(cev[q.id]!=null&&i<Q.length-1)i++;goster()}});
+  $('#dp').onclick=function(){if(i>0){i--;goster()}};$('#dn').onclick=function(){if(i<Q.length-1){i++;goster()}else if(confirm('Sınavı bitirmek istiyor musunuz?'))bitir()};
+  $('#db').onclick=function(){var b=Q.length-Object.keys(cev).length;if(confirm((b?b+' soru boş. ':'')+'Sınavı bitirmek istiyor musunuz?'))bitir()};
+  $$('[data-g]').forEach(function(b){b.onclick=function(){i=+b.dataset.g;goster()}})}
+ function bitir(){if(bitti)return;bitti=true;clearInterval(TM);LS.del('fyds.yarim');var d=0,by={},T=LS.get('fyds.tip',{});
+  Q.forEach(function(q){var ok=cev[q.id]===q.d;if(ok)d++;by[q.tip]=by[q.tip]||[0,0];by[q.tip][ok?0:1]++;if(cev[q.id]!=null){var t=T[q.id]||[0,0];t[ok?0:1]++;T[q.id]=t}});LS.set('fyds.tip',T);
+  var puan=Math.round(d*1.25*100)/100,r={puan:puan,dogru:d,toplam:Q.length,t:Date.now(),n:n,sur:sur,dk:Math.round((Date.now()-bas)/6e4)};LS.set('fyds.son',r);var sn=LS.get('fyds.sonlar',{});sn[n]=r;LS.set('fyds.sonlar',sn);
+  ust(n+'. Deneme sonucu','#/deneme');
+  V.innerHTML='<div class="kart"><div class="skor">'+puan+'</div><p style="text-align:center">'+d+' doğru · '+Object.keys(cev).filter(function(k){return Q.some(function(q){return q.id===k&&cev[k]!==q.d})}).length+' yanlış · '+(Q.length-Object.keys(cev).length)+' boş<br><span class="kucuk">'+(sur?'Süreli':'Süresiz')+' · '+r.dk+' dakika</span></p></div>'+
+  '<h2>Soru türüne göre</h2>'+SIRA.filter(function(t){return by[t]}).map(function(t){var o=by[t][0],a=o+by[t][1];return'<div class="rr"><a href="#/tip/'+t+'">'+TIP[t][0]+'</a><span class="b"><i style="width:'+Math.round(100*o/a)+'%"></i></span><b>'+o+'/'+a+'</b></div>'}).join('')+
+  '<h2>Cevap anahtarı ve açıklamalar</h2>'+Q.map(function(q,k){var c=cev[q.id];return'<details class="ck '+(c==null?'bos':c===q.d?'ok':'')+'"><summary>'+(k+1)+'. '+TIP[q.tip][0]+' — '+(c==null?'boş':c===q.d?'doğru':'yanlış ('+HARF[c]+')')+' · doğru cevap '+HARF[q.d]+'</summary>'+soruHTML(q)+'<div class="opts">'+q.k.map(function(x,j){return'<button disabled class="'+(j===q.d?'dc':j===c?'yc':'')+'"><span class="h">'+HARF[j]+'</span>'+sikHTML(x)+'</button>'}).join('')+'</div>'+acHTML(q,c)+'</details>'}).join('')}
+ TM=setInterval(function(){if(location.hash.indexOf('#/deneme/'+n)!==0){clearInterval(TM);return}if(sur&&SURE-(Date.now()-bas)<=0)return bitir();$('#saat').textContent=saat()},1000);
+ goster()}
+/* ——— Konu konu ——— */
+function tipCalis(t){var T=LS.get('fyds.tip',{}),L=B.sorular.filter(function(q){return q.tip===t});if(!L.length)return go('#/');
+ L.sort(function(a,b){var x=T[a.id]||[0,0],y=T[b.id]||[0,0];return(x[0]+x[1]?x[0]-x[1]+1:0)-(y[0]+y[1]?y[0]-y[1]+1:0)||Math.random()-.5});
+ var i=0,dog=0;
+ function g(){if(i>=L.length){ust(TIP[t][0],'#/');V.innerHTML='<div class="kart"><div class="skor">'+dog+'/'+L.length+'</div><p style="text-align:center">Bu türdeki bütün soruları çözdün.</p><div class="nav"><a class="btn" href="#/">Ana sayfa</a><button class="btn pri" id="yine">Baştan</button></div></div>';$('#yine').onclick=function(){tipCalis(t)};return}
+  var q=L[i];ust(TIP[t][0],'#/');
+  V.innerHTML='<div class="kucuk">'+(i+1)+' / '+L.length+' · '+dog+' doğru</div><div class="kart">'+soruHTML(q)+'<div class="opts">'+q.k.map(function(x,k){return'<button data-k="'+k+'"><span class="h">'+HARF[k]+'</span>'+sikHTML(x)+'</button>'}).join('')+'</div><div id="sonuc"></div></div>';
+  $$('.opts button').forEach(function(b){b.onclick=function(){var k=+b.dataset.k,ok=k===q.d,T=LS.get('fyds.tip',{}),s=T[q.id]||[0,0];s[ok?0:1]++;T[q.id]=s;LS.set('fyds.tip',T);if(ok)dog++;
+   $$('.opts button').forEach(function(x,j){x.disabled=true;if(j===q.d)x.classList.add('dc');else if(j===k)x.classList.add('yc')});
+   $('#sonuc').innerHTML='<p><b style="color:var('+(ok?'--ok':'--bad')+')">'+(ok?'Doğru.':'Yanlış. Doğru cevap '+HARF[q.d]+'.')+'</b></p>'+acHTML(q,k)+'<div class="nav"><span></span><button class="btn pri" id="ileri">Sonraki ›</button></div>';$('#ileri').onclick=function(){i++;g()}}})}
+ g()}
+/* ——— Kelime kartları ——— */
+function kelime(){var L=(B.kelime||[]).slice(),K=LS.get('fyds.kart',{});ust('Kelime kartları','#/');if(!L.length){V.innerHTML='<p class="lead">Kelime yok.</p>';return}
+ L.sort(function(a,b){return(K[a[0]]||0)-(K[b[0]]||0)||Math.random()-.5});var S=L.slice(0,20),i=0,bil=0;
+ function g(){if(i>=S.length){V.innerHTML='<div class="kart"><div class="skor">'+bil+'/'+S.length+'</div><p style="text-align:center">Bilemediklerin sonraki turda önce gelir.</p><div class="nav"><a class="btn" href="#/">Ana sayfa</a><button class="btn pri" id="yine">Yeni 20 kart</button></div></div>';$('#yine').onclick=kelime;return}
+  var w=S[i],acik=false;V.innerHTML='<div class="prog"><i style="width:'+Math.round(100*i/S.length)+'%"></i></div><div class="fk" id="fk"><div class="fa" lang="fa" dir="rtl">'+esc(w[0])+'</div><div class="tr" id="tr" style="visibility:hidden">'+esc(w[1])+'</div><div class="kucuk" id="ip">Anlamını düşün, sonra karta dokun</div></div><div class="nav" id="kb" style="visibility:hidden"><button class="btn" id="hayir">Bilemedim</button><button class="btn pri" id="evet">Bildim</button></div>';
+  $('#fk').onclick=function(){$('#tr').style.visibility='visible';$('#kb').style.visibility='visible';$('#ip').style.display='none'};
+  $('#hayir').onclick=function(){K[w[0]]=0;LS.set('fyds.kart',K);i++;g()};$('#evet').onclick=function(){K[w[0]]=(K[w[0]]||0)+1;LS.set('fyds.kart',K);bil++;i++;g()}}
+ g()}
+function go(h){location.hash=h}
+function yol(){var h=location.hash.replace(/^#\/?/,'').split('/');clearInterval(TM);
+ yukle().then(function(){if(h[0]==='deneme')return h[1]?deneme(h[1]):denemeler();if(h[0]==='tip'&&TIP[h[1]])return tipCalis(h[1]);if(h[0]==='kelime')return kelime();if(h[0]==='rehber')return rehber();ana()})
+ .catch(function(){V.innerHTML='<p class="lead">Soru bankası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'})}
+addEventListener('hashchange',yol);yol();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});
+</script>
+</body></html>
