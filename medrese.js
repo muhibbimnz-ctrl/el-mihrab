@@ -265,7 +265,7 @@ function newIds(n, scope){
    ARAYÜZ
    ====================================================================== */
 const V = $('#v');
-const bar = (title, back) => `<div class="mh"><button class="ib" onclick="${back ? `go('${back}')` : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
+const bar = (title, back) => `<div class="mh"><button class="ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `go('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
 function go(h){ location.hash = h }
 function hataEkrani(e){ try{ console.warn(e) }catch(x){} try{ V.innerHTML = bar('Bir sorun oluştu', '/') + '<div class="wrap"><div class="empty"><p><b>Bu sayfa açılırken bir sorun oluştu.</b></p><p class="lead">İlerlemeniz kayıtlı, kaybolmadı. Sayfayı yenileyin ya da ana sayfaya dönün.</p><p><button class="btn pri" id="hyen">Yenile</button> <a class="btn" href="#/">Ana sayfa</a></p></div></div>'; const y = $('#hyen'); if(y) y.onclick = () => location.reload() }catch(x){} }
 function guvenliRoute(){ try{ const r = route(); if(r && typeof r.catch === 'function') r.catch(hataEkrani) }catch(e){ hataEkrani(e) } }
@@ -765,7 +765,7 @@ function ydsSoruHTML(q){
   return `<div class="ydst">${esc(YDS_TIP[q.tip][1])}</div>${pas}<div class="${qa ? 'qar' : 'qtr'}" ${qa ? 'lang="ar"' : ''}>${(qa ? esc(q.q).replace(/[\u0621-\u064A][\u0621-\u0652\u0670\u0640]*/g, '<span class="w">$&</span>') : esc(q.q)).replace(/----/g, '<span class="bos">-----</span>').replace(/\n/g, '<br>')}</div>`;
 }
 async function yds(p1, p2){
-  V.innerHTML = bar('YDS Arapça', '/') + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
+  V.innerHTML = bar('YDS Arapça', 'diller.html#yds') + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
   try{ await ydsYukle() }catch(e){ V.querySelector('.lead').textContent = 'Soru bankası yüklenemedi.'; return }
   const Q = YDSB.sorular, S = SRS.all(), ORN = !!YDSB.ornek;
   if(ORN){ if(p1 === 'kilit' || p1 === 'tip' || p1 === 'kelime' || p1 === 'tema' || p1 === 'haber' || (p1 === 'deneme' && p2 && +p2 !== 1)) return ydsKilit();
@@ -783,7 +783,7 @@ async function yds(p1, p2){
   await modYukle().catch(() => null);
   const acc = t => { const ks = Q.filter(q => q.tip === t).map(q => 'yds|' + q.id).filter(k => S[k]); const o = ks.reduce((n, k) => n + S[k].ok, 0), b = ks.reduce((n, k) => n + S[k].bad, 0); return o + b ? `%${Math.round(o / (o + b) * 100)} doğru` : 'başlanmadı' };
   const son = LS.get('medrese.ydsSon', null), TP = YDSB.toplam || {}, kl = ORN ? ' · üyelikle' : '';
-  V.innerHTML = bar('YDS Arapça', '/') + `<div class="wrap">
+  V.innerHTML = bar('YDS Arapça', 'diller.html#yds') + `<div class="wrap">
    <div class="ydsh md-bas"><div class="hero-ar" lang="ar">اِخْتِبَارُ اللُّغَةِ</div>${ORN ? `<a class="kilit-yds" href="#/yds/kilit"><span>1. deneme ve bir okuma metni açık. Bütün bölüm Pro · YDS Arapça ya da Max üyelikle açılır.</span><em>Üyelik ›</em></a>` : ''}<p>ÖSYM YDS Arapça sınavının biçiminde denemeler, açıklamalı sorular ve okuma metinleri.</p></div>
    <div class="yd-say"><div><b>${ORN ? TP.deneme : ydsDn().length}</b><span>deneme</span></div><div><b>${ORN ? TP.soru : Q.length}</b><span>soru</span></div><div><b>80</b><span>soru · 180 dk</span></div></div>
    <a class="yd-ana" href="#/yds/deneme"><span><b>Deneme sınavları</b><small>Süreli ya da süresiz çöz; sonunda açıklamalı cevap anahtarı</small></span><em>Başla ›</em></a>

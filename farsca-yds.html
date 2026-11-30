@@ -60,7 +60,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px
 .destek{font-size:14px;color:var(--muted);text-align:center;margin-top:26px}
 </style>
 </head><body>
-<div class="top"><a id="geri" href="farsca.html">‹ Farsça</a><b id="baslik">Farsça YDS</b><span id="saat"></span></div>
+<div class="top"><a id="geri" href="diller.html#yds">‹ Diller</a><b id="baslik">Farsça YDS</b><span id="saat"></span></div>
 <div class="wrap" id="V"><p class="lead">Yükleniyor…</p></div>
 <div id="kpop"></div>
 <script>
@@ -76,7 +76,7 @@ var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSO
 function faMi(s){var a=(String(s).match(/[؀-ۿ]/g)||[]).length,l=(String(s).match(/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/g)||[]).length;return a>l}
 function kelimele(h){return h.replace(/[ء-ۿ‌]+/g,function(w){return'<span class="w">'+w+'</span>'})}
 function satirlar(s){return String(s).split('\n').map(function(l){var f=faMi(l),h=esc(l).replace(/----/g,'<span class="bos">-----</span>').replace(/\((\d+|I{1,3}|IV|V)\)/g,'<b class="pn">($1)</b>');return'<div'+(f?' class="rtl" lang="fa"':'')+'>'+(f?kelimele(h):h)+'</div>'}).join('')}
-function ust(t,geri,saat){$('#baslik').textContent=t;var g=$('#geri');g.href=geri||'farsca.html';g.textContent=geri&&geri!=='farsca.html'?'‹ Geri':'‹ Farsça';$('#saat').textContent=saat||'';scrollTo(0,0);kpopKapat()}
+function ust(t,geri,saat){$('#baslik').textContent=t;var g=$('#geri');g.href=geri||'diller.html#yds';g.textContent=geri?'‹ Geri':'‹ Diller';$('#saat').textContent=saat||'';scrollTo(0,0);kpopKapat()}
 function yukle(){if(B)return Promise.resolve(B);return fetch('data/yds-fa/banka.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){B=j;B.sozMap={};(j.kelime||[]).forEach(function(x){B.sozMap[x[0]]=x[1]});Object.keys(j.sozluk||{}).forEach(function(p){j.sozluk[p].forEach(function(x){B.sozMap[x[0]]=x[1]})});return B})}
 var MT=null;function mtYukle(){if(MT)return Promise.resolve(MT);return fetch('data/yds-fa/metinler.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){MT=j;return j})}
 function dnler(){var s={};B.sorular.forEach(function(q){s[q.dn]=1});return Object.keys(s).map(Number).sort(function(a,b){return a-b})}
