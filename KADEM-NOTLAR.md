@@ -417,7 +417,7 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **29. oturum (metinler 2–5):** dosya başına 4 alan × 1 metin. Plan (yazıldıkça ✓):
   - 5 ✓ saglik fa-vaksan (aşı, toplum bağışıklığı) · egitim fa-maktabkhane · sosyal fa-mohajerat-nokhbe (beyin göçü) · edebiyat fa-rudaki
   - 6 ✓ bilim fa-kharazmi · cevre fa-urmia · ekonomi fa-yarane (sübvansiyon) · tarih fa-manshur-kurosh (Kiros silindiri)
-  - 7 din fa-taziye · hukuk fa-hoquq-kudak · medya fa-vaqaye (ilk gazete) · sanat fa-behzad
+  - 7 ✓ din fa-taziye · hukuk fa-hoquq-kudak · medya fa-vaqaye (ilk gazete) · sanat fa-behzad
   - 8 felsefe fa-farabi-madine · psikoloji fa-dunning-kruger · cografya fa-yazd-badgir · is fa-pareto
   - 9–12 ikinci tur: tuz/tansiyon, oyunla öğrenme, kahvehane, Nîmâ · CRISPR, yer çökmesi, kaynak laneti, Moğol-Nişabur · Nevruz, veri mahremiyeti, filtre balonu, zurhâne · Molla Sadrâ, büyüme zihniyeti, Demavend, toplantılar
   - 13–16 üçüncü tur: Râzî çiçek-kızamık, okuma yazma seferberliği, toplumsal güven, Kör Baykuş · Mirzâhânî, Hirkan ormanları, davranışsal iktisat, İpek Yolu kervansarayları · dört eyvanlı cami, seçim sistemleri, podcast, destgâh musikisi · Gazzâlî’nin şüphesi, marshmallow testi, Kandovan, Kaizen
