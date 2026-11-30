@@ -384,7 +384,7 @@ k('cebrail','gayb','Cebrâil','جِبْرِيل','Vahiy meleği; Rûhu’l-emîn
  lem=['جِبْرِيل'], ana=['2:97-98','26:192-195','66:4','81:19-21'], ilgili=['melek','kuran','kadir'])
 k('mikail','gayb','Mîkâil','مِيكال','Büyük meleklerden',[
  'Mîkâil Kur’an’da bir kez, Cebrâil ile birlikte anılır: “Kim Allah’a, meleklerine, elçilerine, Cebrâil’e ve Mîkâil’e düşman olursa…”',
- 'Hadislerde rızık ve tabiat olaylarıyla görevli olduğu bildirilir.'],
+ 'İslâm geleneğinde yağmur, rızık ve tabiat olaylarıyla görevli olduğu kabul edilir.'],
  lem=['مِيكال'], ana=['2:98'], ilgili=['melek','cebrail'])
 k('harut','gayb','Hârût ve Mârût','هارُوت وَمارُوت','Bâbil’deki iki melek',[
  'Bâbil’de Hârût ve Mârût adlı iki meleğe bir bilgi indirildi; insanlar onlardan karı koca arasını ayıracak şeyler öğreniyordu.',
@@ -436,7 +436,7 @@ k('kiyamet','ahiret','Kıyamet','الْقِيامَة','Dünyanın sonu ve büy�
  lem=['قِيامَة'], ana=['75:1-15','81:1-14','82:1-5','99:1-8','101:1-11'], ilgili=['sur','hesap','cennet','cehennem'])
 k('sur','ahiret','Sûr','الصُّور','Kıyamet borusu',[
  'Sûra üflenince göklerde ve yerde olanlar Allah’ın dilediği dışında düşüp ölür; sonra bir daha üflenince hepsi ayağa kalkıp bakışırlar.',
- 'Hadislerde sûra üflemekle görevli meleğin İsrâfil olduğu bildirilir.'],
+ 'İslâm geleneğinde sûra üflemekle görevli meleğin İsrâfil olduğu kabul edilir.'],
  lem=['صُور'], ana=['18:99','39:68','69:13','78:18'], ilgili=['kiyamet'])
 k('hesap','ahiret','Hesap ve mîzan','الْحِساب وَالْمِيزان','Amellerin tartılması',[
  'Kıyamet günü herkesin amel defteri verilir; kitabı sağından verilen kolay bir hesapla sevinçle ailesine döner, arkasından verilen ise “Keşke yok olsaydım” der.',
@@ -534,6 +534,37 @@ k('havari','kisi','Havârîler','الْحَوارِيُّون','Îsâ’nın yar
  'Îsâ, kavminin inkârını sezince “Allah yolunda yardımcılarım kim?” dedi; havârîler “Allah’ın yardımcıları biziz” diye cevap verdi.',
  'Gökten bir sofra (Mâide) inmesini istediler; 5. sûre bu adı taşır.'],
  lem=['حَوارِيّ'], ana=['3:52-53','5:111-115','61:14'], ilgili=['isa'])
+
+
+# ---------------- KAYNAKLAR ----------------
+MADDE = {'adem':'ÂDEM','idris':'İDRÎS','nuh':'NÛH','hud':'HÛD','salih':'SÂLİH','ibrahim':'İBRÂHİM','lut':'LÛT','ismail':'İSMÂİL','ishak':'İSHAK','yakup':'YA‘KÛB','yusuf':'YÛSUF','eyyub':'EYYÛB','suayb':'ŞUAYB','musa':'MÛSÂ','harun':'HÂRÛN','zulkifl':'ZÜLKİFL','davud':'DÂVÛD','suleyman':'SÜLEYMAN','ilyas':'İLYAS','elyesa':'ELYESA‘','yunus':'YÛNUS','zekeriyya':'ZEKERİYYÂ','yahya':'YAHYÂ','isa':'ÎSÂ','muhammed':'MUHAMMED',
+ 'meryem':'MERYEM','imran':'ÂL-i İMRÂN','lokman':'LOKMÂN','zulkarneyn':'ZÜLKARNEYN','uzeyr':'ÜZEYR','azer':'ÂZER','firavun':'FİRAVUN','haman':'HÂMÂN','karun':'KÂRÛN','talut':'TÂLÛT','samiri':'SÂMİRÎ','zeyd':'ZEYD b. HÂRİSE','ebuleheb':'EBÛ LEHEB','vedd':'VED','lat':'LÂT','havari':'HAVÂRÎ',
+ 'ad':'ÂD','semud':'SEMÛD','israilogullari':'İSRÂİLOĞULLARI','kehf':'ASHÂB-ı KEHF','fil':'ASHÂB-ı FÎL','uhdud':'ASHÂBÜ’l-UHDÛD','yecuc':'YE’CÛC ve ME’CÛC','kureys':'KUREYŞ','sebe':'SEBE’','tubba':'TÜBBA‘','ress':'ASHÂBÜ’r-RES','eyke':'ASHÂBÜ’l-EYKE','rum':'RÛM SÛRESİ','yahudi':'YAHUDİLİK','nasrani':'HIRİSTİYANLIK','sabii':'SÂBİÎLER','mecusi':'MECÛSÎ','munafik':'MÜNÂFIK','arab':'A‘RÂB',
+ 'mekke':'MEKKE','kabe':'KÂBE','mescidharam':'MESCİD-i HARÂM','aksa':'MESCİD-i AKSÂ','medine':'MEDİNE','misir':'MISIR','babil':'BÂBİL','tur':'TÛR','cudi':'CÛDÎ','safamerve':'SAFÂ ve MERVE','arafat':'ARAFAT','irem':'İREM','ahkaf':'AHKAF','hicr':'HİCR','medyen':'MEDYEN',
+ 'tufan':'TÛFAN','ibrahim-ates':'İBRÂHİM','kurban':'KURBAN','deniz':'MÛSÂ','buzagi':'İCL','bakara':'BAKARA SÛRESİ','hizir-yolculuk':'HIZIR','isra':'İSRÂ','hicret':'HİCRET','kible':'KIBLE','bedir':'BEDİR GAZVESİ','uhud':'UHUD GAZVESİ','hendek':'HENDEK GAZVESİ','fetih':'HUDEYBİYE ANTLAŞMASI','huneyn':'HUNEYN GAZVESİ','tebuk':'TEBÛK GAZVESİ','ifk':'İFK HADİSESİ',
+ 'melek':'MELEK','cebrail':'CEBRÂİL','mikail':'MÎKÂİL','harut':'HÂRÛT ve MÂRÛT','malik':'CEHENNEM','cin':'CİN','iblis':'İBLÎS','ruh':'RUH',
+ 'kuran':'KUR’ÂN-ı KERÎM','tevrat':'TEVRAT','incil':'İNCİL','zebur':'ZEBÛR','suhuf':'SUHUF',
+ 'kiyamet':'KIYAMET','sur':'SÛR','hesap':'HESAP','cennet':'CENNET','firdevs':'FİRDEVS','adn':'CENNET','kevser':'KEVSER','selsebil':'CENNET','cehennem':'CEHENNEM','sekar':'CEHENNEM','leza':'CEHENNEM','hutame':'CEHENNEM','haviye':'CEHENNEM','zakkum':'ZAKKUM','araf':'A‘RÂF','berzah':'BERZAH',
+ 'namaz':'NAMAZ','zekat':'ZEKÂT','oruc':'ORUÇ','hac':'HAC','cuma':'CUMA','kadir':'KADİR GECESİ'}
+EK = {'isra':['Buhârî, “Salât”, 1 (beş vakit namazın Mi‘rac gecesi farz kılınması)'],
+ 'ismail':['Buhârî, “Enbiyâ”, 9 (Hâcer, İsmâil ve Zemzem)'],'ibrahim':['Buhârî, “Enbiyâ”, 9 (Hâcer, İsmâil ve Zemzem)'],
+ 'hizir-yolculuk':['Buhârî, “Tefsîr”, 18 (Kehf sûresi; kulun adının Hızır olduğu)'],
+ 'vedd':['Buhârî, “Tefsîr”, 71 (İbn Abbâs’ın Vedd, Suvâ‘, Yeğûs, Ye‘ûk ve Nesr hakkındaki sözü)'],
+ 'kevser':['Müslim, “Salât”, 53 (Kevser’in cennette bir ırmak olduğu)'],'firdevs':['Buhârî, “Cihâd”, 4 (Firdevs’in cennetin en yüksek ve ortası olduğu)'],
+ 'kadir':['Buhârî, “Leyletü’l-kadr”, 2-3 (Ramazan’ın son on gecesinde aranması)'],'hicr':['Buhârî, “Megâzî”, 81 (Tebük seferinde Hicr’den geçiş)'],
+ 'kible':['Buhârî, “Îmân”, 30 (Kudüs’e doğru on altı-on yedi ay namaz kılınması)'],'ebuleheb':['Buhârî, “Tefsîr”, 111 (Safâ tepesindeki uyarı)'],
+ 'mecusi':['Buhârî, “Cizye”, 1 (Mecûsîlerden cizye alınması)'],'fil':['İbn Hişâm, es-Sîretü’n-nebeviyye (Fil vak‘ası ve Fil yılı)']}
+SIYER = {'muhammed','hicret','kible','bedir','uhud','hendek','fetih','huneyn','tebuk','ifk','isra','zeyd','ebuleheb','munafik','medine','mekke','kureys','fil','lat','arab','yahudi'}
+KISAS = {'peygamber','kisi','kavim'} 
+for x in K:
+    kk = []
+    if x['ana']: kk.append('Kur’ân-ı Kerîm: ' + ', '.join(x['ana']))
+    if x['id'] in MADDE: kk.append(f'TDV İslâm Ansiklopedisi, “{MADDE[x["id"]]}” maddesi')
+    if x['id'] in SIYER: kk.append('İbn Hişâm, es-Sîretü’n-nebeviyye')
+    elif x['kat'] in KISAS or x['kat'] in ('olay', 'yer'): kk.append('İbn Kesîr, Kısasü’l-enbiyâ ve Tefsîrü’l-Kur’âni’l-azîm')
+    elif x['kat'] in ('gayb', 'ahiret', 'kitap', 'ibadet'): kk.append('İbn Kesîr, Tefsîrü’l-Kur’âni’l-azîm (ilgili âyetlerin tefsiri)')
+    kk += [e for e in EK.get(x['id'], []) if e not in kk]
+    x['kaynak'] = kk
 
 import json, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))

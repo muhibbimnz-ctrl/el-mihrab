@@ -357,7 +357,8 @@ async function kavram(id){
    ${ilgili.length ? `<h2 class="md-h">İlgili kavramlar</h2><div class="kv-ana">${ilgili.map(y => `<a class="pill" href="#/kk/kavram/${y.id}">${E(y.ad)}</a>`).join('')}</div>` : ''}
    ${(x.lem || []).length ? `<p class="knote">Sözlükte: ${(x.lem || []).map(li => L[li] ? `<a href="#/kk/sozluk/l/${li}" lang="ar" class="kar">${E(L[li][0])}</a>` : '').join(' · ')}</p>` : ''}
    ${lst.length ? `<h2 class="md-h">Geçtiği âyetler (${lst.length})</h2><div id="kv-ay"><p class="lead">Yükleniyor…</p></div>${lst.length > 40 ? '<p style="text-align:center"><button class="btn" id="kv-daha">Hepsini göster</button></p>' : ''}` : ''}
-   <p class="taslak">Tarihçe; Kur’an âyetleri, tefsir ve İslâm tarihi kaynaklarının (TDV İslâm Ansiklopedisi vb.) genel bilgisine dayanan kısa bir özettir.</p></div>`;
+   ${x.kaynak && x.kaynak.length ? `<h2 class="md-h">Kaynaklar</h2><ul class="kl-rol kv-kay">${x.kaynak.map(r => `<li>${E(r)}</li>`).join('')}</ul>` : ''}
+   <p class="taslak">Yukarıdaki tarihçe, bu kaynaklara dayanılarak el-Mihrâb için Claude (yapay zekâ) tarafından kısaca özetlenmiştir; kaynaklardan birebir alıntı değildir. TDV İslâm Ansiklopedisi maddelerine <a href="https://islamansiklopedisi.org.tr" target="_blank" rel="noopener">islamansiklopedisi.org.tr</a> adresinden ulaşabilirsiniz. Hata görürseniz <a target="_blank" rel="noopener" href="${typeof bugLink === 'function' ? bugLink('kavram ' + x.id, x.ad) : '#'}">bildirin</a>.</p></div>`;
   const ciz = async lim => {
     const kutu = $('#kv-ay'); if(!kutu) return;
     const parca = [];
