@@ -422,6 +422,11 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 6–20 ✓ hepsi yazıldı. 9–12 ikinci tur: tuz/tansiyon, oyunla öğrenme, kahvehane, Nîmâ · CRISPR, yer çökmesi, kaynak laneti, Moğol-Nişabur · Nevruz, veri mahremiyeti, filtre balonu, zurhâne · Molla Sadrâ, büyüme zihniyeti, Demavend, toplantılar
   - 13–16 üçüncü tur: Râzî çiçek-kızamık, okuma yazma seferberliği, toplumsal güven, Kör Baykuş · Mirzâhânî, Hirkan ormanları, davranışsal iktisat, İpek Yolu kervansarayları · dört eyvanlı cami, seçim sistemleri, podcast, destgâh musikisi · Gazzâlî’nin şüphesi, marshmallow testi, Kandovan, Kaizen
   - 17–20 dördüncü tur: hareketsizlik, aralıklı tekrar, kent çeperi (hâşiyenişinî), Ferhengistan · uzay çöpü, mikroplastik, karz-ı hasen, Dârülfünun · fütüvvet, deniz hukuku/Hazar, veri gazeteciliği, çevgân · Theseus’un gemisi, seyirci etkisi, Mâsûle, girişimlerin başarısızlığı
+- **32. oturum (metinler 21–…, beşinci tur; dosya başına 4 alan × 1, ≥320 kelime, 13–15 sözlük):** yazıldıkça ✓
+  - 21 ✓ saglik fa-diabet (tip 2 diyabet) · egitim fa-pish-dabestani (Perry, Heckman) · sosyal fa-peyvand-zaif (Granovetter, zayıf bağlar) · edebiyat fa-parvin (Pervin İ‘tisâmî)
+  - 22 bilim (GPS ve görelilik) · cevre (mercan ağarması) · ekonomi (kayıt dışı ekonomi) · tarih (Çaldıran 1514)
+  - 23 din (İran’da Ramazan gelenekleri) · hukuk (Uluslararası Ceza Mahkemesi) · medya (Radyo Tahran ve Gülhâ) · sanat (İran sineması: Kiyarüstemî, Ferhâdî)
+  - 24 felsefe (tramvay ikilemi) · psikoloji (akış/flow) · cografya (Ebyâne) · is (aile şirketleri)
 
 ## 30. oturum — 30 Kasım 2026 (Namaz ve Kur'an, Diller, İlçe Müftülüğü 2–3)
 - DİKKAT: main dalı kadem’in önündeydi (başka oturum Diller’i yaptı). Çalışmaya `git fetch origin main` ile main’den başla; yay.sh main’i kadem’e de iter.
