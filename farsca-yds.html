@@ -54,6 +54,9 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px
 #kpop{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto;background:var(--a2);color:#fff;border-radius:14px;padding:12px 14px;display:none;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.25)}#kpop.on{display:block}#kpop .fa{font-size:22px}#kpop a{color:#a8e0da;font-weight:600}#kpop button{float:right;background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
 .dbas ul{list-style:none;padding:0;margin:10px 0;columns:2;font-size:15px}.dbas li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;break-inside:avoid}
 .ikiB{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.ikiB .btn{text-align:left}.ikiB small{display:block;font-size:13px;opacity:.85}
+.mt p.fa{font-size:20px;line-height:2.1;margin:0 0 6px;text-align:justify}.mt p.tr{font-size:15px;color:var(--muted);margin:0 0 16px;border-right:3px solid var(--line);padding-right:10px}
+.alanlar{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media(min-width:700px){.alanlar{grid-template-columns:1fr 1fr 1fr}}.alanlar a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}.alanlar a .fa{font-size:17px;color:var(--gold)}.alanlar small{color:var(--muted);font-size:13px}
+.mq{margin:14px 0;padding-top:12px;border-top:1px solid var(--line)}.mq .opts button .t{font-size:16px}.dayanak{font-size:15px;background:var(--sel);border-radius:10px;padding:8px 12px;margin-top:8px}
 .destek{font-size:14px;color:var(--muted);text-align:center;margin-top:26px}
 </style>
 </head><body>
@@ -75,6 +78,7 @@ function kelimele(h){return h.replace(/[ء-ۿ‌]+/g,function(w){return'<span cl
 function satirlar(s){return String(s).split('\n').map(function(l){var f=faMi(l),h=esc(l).replace(/----/g,'<span class="bos">-----</span>').replace(/\((\d+|I{1,3}|IV|V)\)/g,'<b class="pn">($1)</b>');return'<div'+(f?' class="rtl" lang="fa"':'')+'>'+(f?kelimele(h):h)+'</div>'}).join('')}
 function ust(t,geri,saat){$('#baslik').textContent=t;var g=$('#geri');g.href=geri||'farsca.html';g.textContent=geri&&geri!=='farsca.html'?'‹ Geri':'‹ Farsça';$('#saat').textContent=saat||'';scrollTo(0,0);kpopKapat()}
 function yukle(){if(B)return Promise.resolve(B);return fetch('data/yds-fa/banka.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){B=j;B.sozMap={};(j.kelime||[]).forEach(function(x){B.sozMap[x[0]]=x[1]});Object.keys(j.sozluk||{}).forEach(function(p){j.sozluk[p].forEach(function(x){B.sozMap[x[0]]=x[1]})});return B})}
+var MT=null;function mtYukle(){if(MT)return Promise.resolve(MT);return fetch('data/yds-fa/metinler.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){MT=j;return j})}
 function dnler(){var s={};B.sorular.forEach(function(q){s[q.dn]=1});return Object.keys(s).map(Number).sort(function(a,b){return a-b})}
 function dnQ(n){return B.sorular.filter(function(q){return q.dn===n}).sort(function(a,b){return SIRA.indexOf(a.tip)-SIRA.indexOf(b.tip)||(a.id<b.id?-1:1)})}
 function soruHTML(q){var P=q.p&&B.pasajlar[q.p];return'<div class="tip">'+esc(TIP[q.tip][0])+'</div>'+(P?'<div class="pas rtl" lang="fa">'+satirlar(P).replace(/<div class="rtl" lang="fa">/g,'<div>')+'</div>':'')+'<div class="kok">'+satirlar(q.q)+'</div>'}
@@ -83,7 +87,7 @@ function acHTML(q,sec){return'<ul class="ac">'+q.k.map(function(x,j){return'<li 
 /* kelimeye dokununca anlam */
 function kpopKapat(){var k=$('#kpop');k.className='';$$('.w.on').forEach(function(x){x.classList.remove('on')})}
 document.addEventListener('click',function(e){var w=e.target.closest&&e.target.closest('.w');if(!w){if(!e.target.closest('#kpop'))kpopKapat();return}
- $$('.w.on').forEach(function(x){x.classList.remove('on')});w.classList.add('on');var s=w.textContent.replace(/[ً-ٟ]/g,''),z=s.replace(/^(می|نمی)‌?/,'').replace(/(‌?(ها|های|هایی|ای|ی|ام|ات|اش|مان|تان|شان))$/,''),m=B&&(B.sozMap[s]||B.sozMap[z]);
+ $$('.w.on').forEach(function(x){x.classList.remove('on')});w.classList.add('on');var s=w.textContent.replace(/[ً-ٟ]/g,''),z=s.replace(/^(می|نمی)‌?/,'').replace(/(‌?(ها|های|هایی|ای|ی|ام|ات|اش|مان|تان|شان))$/,''),m=(window.__mtSoz&&(window.__mtSoz[s]||window.__mtSoz[z]))||(B&&(B.sozMap[s]||B.sozMap[z]));
  var k=$('#kpop');k.innerHTML='<button aria-label="Kapat">×</button><div class="fa" lang="fa">'+esc(s)+'</div>'+(m?'<div>'+esc(m)+'</div>':'')+'<a href="sozluk.html?dil=fa&q='+encodeURIComponent(z||s)+'">Ferheng’de aç ›</a>';k.className='on';k.querySelector('button').onclick=kpopKapat});
 /* ——— Ana sayfa ——— */
 function ana(){ust('Farsça YDS');var Q=B.sorular,son=LS.get('fyds.son',null),T=LS.get('fyds.tip',{});
@@ -94,9 +98,11 @@ function ana(){ust('Farsça YDS');var Q=B.sorular,son=LS.get('fyds.son',null),T=
  (son?'<p class="kucuk">Son deneme ('+son.n+'.): <b>'+son.puan+'</b> puan · '+son.dogru+'/'+son.toplam+' doğru · '+new Date(son.t).toLocaleDateString('tr-TR')+'</p>':'')+
  '<div class="iki"><a href="#/kelime"><b>Kelime kartları</b><small>'+(B.kelime||[]).length+' sık kelime ve kalıp</small></a><a href="#/rehber"><b>Sınav rehberi</b><small>Yapı, puan, Farsçaya özgü tuzaklar</small></a></div>'+
  '<h2>Konu konu çalış</h2><div class="liste c2">'+SIRA.map(function(t){var n=Q.filter(function(q){return q.tip===t}).length;return n?'<a href="#/tip/'+t+'"><b>'+TIP[t][0]+'</b><small>'+n+' soru · '+oran(t)+'</small></a>':''}).join('')+'</div>'+
- '<h2>Okuma için</h2><div class="liste c2"><a href="farsca.html"><b>Farsça metinler</b><small>Seviye, akademik ve İslami ilimler metinleri</small></a><a href="sozluk.html?dil=fa"><b>Ferheng</b><small>Farsça sözlük</small></a></div>'+
+ '<h2>Okuma metinleri</h2><div id="mtAna" class="alanlar"><span class="kucuk">Yükleniyor…</span></div>'+
+ '<h2>Ayrıca</h2><div class="liste c2"><a href="farsca.html"><b>Farsça metinler</b><small>Seviye, akademik ve İslami ilimler metinleri</small></a><a href="sozluk.html?dil=fa"><b>Ferheng</b><small>Farsça sözlük</small></a></div>'+
  '<p class="kucuk" style="margin-top:18px">Sorular ÖSYM e-YDS Farsça sınavının soru türleri ve sırasına göre yeni yazılmıştır; çıkmış sorular kopyalanmamıştır. Okuma parçalarında bir kelimeye dokununca anlamı çıkar.</p>'+
- '<p class="destek">Bu çalışmanın reklamsız ve ücretsiz sürmesine katkıda bulunmak isterseniz <a href="https://x.com/Elmihr" target="_blank" rel="noopener">X’ten bize yazın ›</a></p>'}
+ '<p class="destek">Bu çalışmanın reklamsız ve ücretsiz sürmesine katkıda bulunmak isterseniz <a href="https://x.com/Elmihr" target="_blank" rel="noopener">X’ten bize yazın ›</a></p>';
+ mtYukle().then(function(M){var ok=LS.get('fyds.metinOk',{}),e=document.getElementById('mtAna');if(!e)return;e.innerHTML=M.alanlar.map(function(a){var L=M.metinler.filter(function(m){return m.alan===a[0]});if(!L.length)return'';var o=L.filter(function(m){return ok[m.id]}).length;return'<a href="#/alan/'+a[0]+'"><b>'+esc(a[1])+'</b><span class="fa" lang="fa" dir="rtl">'+esc(a[2])+'</span><small>'+L.length+' uzun metin'+(o?' · '+o+' okundu':'')+'</small></a>'}).join('')}).catch(function(){var e=document.getElementById('mtAna');if(e)e.innerHTML='<span class="kucuk">Metinler yüklenemedi.</span>'})}
 /* ——— Rehber ——— */
 function rehber(){ust('Sınav rehberi','#/');V.innerHTML='<div class="kart"><h2 style="margin-top:0">Sınavın yapısı</h2><p class="kucuk">Kaynak: ÖSYM 2026 e-YDS Kılavuzu ve 2019-YDS/1 Farsça temel soru kitapçığı.</p><table>'+
  [['1–6','Cümlede boşluğa uygun sözcük (kelime bilgisi)'],['7–16','Cümlede boşluğa uygun yapı (dil bilgisi)'],['17–26','İki parçada numaralanmış boşluklar (2 × 5)'],['27–36','Cümle tamamlama'],['37–42','Farsça → Türkçe ve Türkçe → Farsça en yakın çeviri (3 + 3)'],['43–62','Beş parça, her birinden 4 soru (okuduğunu anlama)'],['63–67','Diyalog tamamlama'],['68–71','Anlamca en yakın cümle'],['72–75','Parçada boş bırakılan yere uygun cümle'],['76–80','Anlam bütünlüğünü bozan cümle']].map(function(r){return'<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join('')+'</table>'+
@@ -166,9 +172,25 @@ function kelime(){var L=(B.kelime||[]).slice(),K=LS.get('fyds.kart',{});ust('Kel
   $('#fk').onclick=function(){$('#tr').style.visibility='visible';$('#kb').style.visibility='visible';$('#ip').style.display='none'};
   $('#hayir').onclick=function(){K[w[0]]=0;LS.set('fyds.kart',K);i++;g()};$('#evet').onclick=function(){K[w[0]]=(K[w[0]]||0)+1;LS.set('fyds.kart',K);bil++;i++;g()}}
  g()}
+/* ——— Okuma metinleri ——— */
+function alanSayfa(id){mtYukle().then(function(M){var a=M.alanlar.filter(function(x){return x[0]===id})[0];if(!a)return go('#/');var ok=LS.get('fyds.metinOk',{}),L=M.metinler.filter(function(m){return m.alan===id});ust(a[1],'#/');
+ V.innerHTML='<h1 class="fa" lang="fa" dir="rtl" style="text-align:center;color:var(--gold);margin:4px 0 12px">'+esc(a[2])+'</h1><div class="liste">'+L.map(function(m){return'<a href="#/metin/'+m.id+'" class="'+(ok[m.id]?'done':'')+'"><b class="fa" lang="fa" dir="rtl" style="font-size:19px">'+esc(m.fa_baslik)+'</b><small>'+esc(m.baslik)+'</small><span>'+m.seviye+' · '+m.kelime+' kelime · '+m.sorular.length+' soru'+(ok[m.id]?' · okundu':'')+'</span></a>'}).join('')+'</div>'})}
+function metinSayfa(id){mtYukle().then(function(M){var m=M.metinler.filter(function(x){return x.id===id})[0];if(!m)return go('#/');var trG=LS.get('fyds.metinTr',false);ust(m.baslik,'#/alan/'+m.alan);
+ window.__mtSoz={};m.sozluk.forEach(function(x){window.__mtSoz[x[0]]=x[1]});
+ V.innerHTML='<div class="kucuk">'+m.seviye+' · '+m.kelime+' kelime</div><h1 class="fa" lang="fa" dir="rtl" style="font-size:26px;margin:6px 0 10px">'+esc(m.fa_baslik)+'</h1>'+
+ '<label class="kucuk" style="display:block;margin-bottom:10px"><input type="checkbox" id="mtr"'+(trG?' checked':'')+'> Türkçesini göster</label>'+
+ '<div class="kart mt">'+m.fa.map(function(p,i){return'<p class="fa" lang="fa" dir="rtl">'+kelimele(esc(p))+'</p>'+(trG?'<p class="tr">'+esc(m.tr[i]||'')+'</p>':'')}).join('')+'</div>'+
+ '<h2>Sözlük</h2><div class="kart"><table>'+m.sozluk.map(function(x){return'<tr><td class="fa" lang="fa" dir="rtl" style="font-size:18px">'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>'}).join('')+'</table></div>'+
+ '<h2>Sorular</h2><div class="kart">'+m.sorular.map(function(q,i){return'<div class="mq" data-i="'+i+'"><b>'+(i+1)+'. '+esc(q.s)+'</b><div class="opts" style="margin-top:8px">'+q.k.map(function(x,j){return'<button data-j="'+j+'"><span class="h">'+HARF[j]+'</span><span class="t">'+esc(x)+'</span></button>'}).join('')+'</div><div class="sn"></div></div>'}).join('')+'</div>'+
+ '<div class="nav"><a class="btn" href="#/alan/'+m.alan+'">‹ Metinler</a><span id="mtSkor" class="kucuk"></span></div>';
+ $('#mtr').onchange=function(e){LS.set('fyds.metinTr',e.target.checked);metinSayfa(id)};
+ var dog=0,cev=0;
+ $$('.mq').forEach(function(d){var q=m.sorular[+d.dataset.i];d.querySelectorAll('.opts button').forEach(function(b){b.onclick=function(){var j=+b.dataset.j,ok=j===q.d;cev++;if(ok)dog++;d.querySelectorAll('.opts button').forEach(function(x,k){x.disabled=true;if(k===q.d)x.classList.add('dc');else if(k===j)x.classList.add('yc')});
+  d.querySelector('.sn').innerHTML='<div class="dayanak"><b style="color:var('+(ok?'--ok':'--bad')+')">'+(ok?'Doğru.':'Yanlış; doğru cevap '+HARF[q.d]+'.')+'</b> Metindeki dayanak: <span class="fa" lang="fa" dir="rtl">'+esc(q.a)+'</span></div>';
+  $('#mtSkor').textContent=dog+' / '+cev+' doğru';if(cev===m.sorular.length){var o=LS.get('fyds.metinOk',{});o[id]=1;LS.set('fyds.metinOk',o)}}})})})}
 function go(h){location.hash=h}
 function yol(){var h=location.hash.replace(/^#\/?/,'').split('/');clearInterval(TM);
- yukle().then(function(){if(h[0]==='deneme')return h[1]?deneme(h[1]):denemeler();if(h[0]==='tip'&&TIP[h[1]])return tipCalis(h[1]);if(h[0]==='kelime')return kelime();if(h[0]==='rehber')return rehber();ana()})
+ yukle().then(function(){if(h[0]==='deneme')return h[1]?deneme(h[1]):denemeler();if(h[0]==='tip'&&TIP[h[1]])return tipCalis(h[1]);if(h[0]==='kelime')return kelime();if(h[0]==='rehber')return rehber();if(h[0]==='alan')return alanSayfa(h[1]);if(h[0]==='metin')return metinSayfa(h[1]);ana()})
  .catch(function(){V.innerHTML='<p class="lead">Soru bankası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'})}
 addEventListener('hashchange',yol);yol();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});
