@@ -4,6 +4,7 @@ import os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','data','kadem','konu')
 def sabit(q):
     c=q['c']
+    if sorted(c)==sorted(['I','II','III','IV','V']): return True
     if all(re.match(r'^(Yalnız|I|II|III|IV)\b',x) for x in c): return True
     if all(re.match(r'^[\d.,: ]+',x) for x in c): return True
     if re.search(r'sıralan|yer(lerinin)? değiştir|sırasıyla',q['s']): return True

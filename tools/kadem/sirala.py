@@ -4,8 +4,10 @@ K=['Yalnız I','Yalnız II','Yalnız III','Yalnız IV','I ve II','I ve III','I v
 for f in sys.argv[1:]:
     d=json.load(open(f));r=random.Random(d['id']+'s')
     for q in d['sorular']:
-        c=q['c']
-        if all(re.match(r'^(Yalnız|I|II|III|IV)\b',x) for x in c) and all(x in K for x in c):
+        c=q['c'];RM=['I','II','III','IV','V']
+        if sorted(c,key=lambda x:RM.index(x) if x in RM else 9)==RM:
+            o=sorted(range(5),key=lambda i:RM.index(c[i]))
+        elif all(re.match(r'^(Yalnız|I|II|III|IV)\b',x) for x in c) and all(x in K for x in c):
             o=sorted(range(5),key=lambda i:K.index(c[i]))
         elif re.search(r'sıralan|sırasıyla',q['s']):
             o=list(range(5));r.shuffle(o)

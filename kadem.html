@@ -176,6 +176,9 @@ details.ders>summary{color:var(--ink)}
 .soru .ust b{color:var(--ink);font:600 15px var(--serif);flex:1;min-width:0}
 .soru .ust>span:last-child{white-space:nowrap;flex:none}
 .soru .kok{font:17px/1.6 var(--serif);margin-bottom:14px;white-space:pre-line}
+.soru .fa{font-family:"Vazirmatn","Noto Naskh Arabic","Geeza Pro","Tahoma",serif;font-size:1.12em;line-height:1.9;text-align:right;display:block}
+.sik span.fa{flex:1}
+
 .zor{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:2px;padding:0 5px;margin-right:4px}
 .sik{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;border:1px solid transparent;background:transparent;color:inherit;border-radius:3px;padding:8px 8px;margin-bottom:4px;font:16px/1.5 var(--sans);cursor:pointer}
 .sik:hover{background:color-mix(in srgb,var(--ink) 4%,transparent)}
@@ -626,7 +629,12 @@ function simdikiKonu(S,V){var o=oku(),L=siraliKonular(V),son=o['son.'+S.id],sx=s
 function sinavSayfa(S,V){
  var o=oku(),k=V.konular,d=defter(S),yan=Object.keys(d).filter(function(x){return soruBul(V,x)}).length,bug=bugunku(S,V).length,G=o['dn.'+S.id]||[],A=o['a.'+S.id],D=V.deneme,ad='#s='+e(S.id);
  var h='<div class="klasikbas"><div class="ust-etiket">'+e(S.id)+'</div><h1>'+e(S.ad)+'</h1><p class="lead">'+e(S.tam)+'</p></div>';
- if(!k.length){M.innerHTML=h+'<div class="bos-kutu">Konu anlatımı ve sorular hazırlanıyor.</div>'+bilgi(S);return}
+ if(!k.length){var Dn=(V.denemeler||[]).length;
+  if(Dn){if(A)h+='<a class="bugunkart" href="'+ad+'&t=deneme&devam=1"><span class="ust-etiket">Yarım kalan deneme</span><b>'+e(A.ad||'Deneme')+'</b><small>'+Object.keys(A.c).length+' / '+A.s.length+' cevaplı · kaldığın yerden devam et</small></a>';
+   h+='<a class="bugunkart" href="'+ad+'&t=denemeler"><span class="ust-etiket">Tam denemeler</span><b>'+Dn+' deneme · '+D.soru+' soru · '+D.dakika+' dakika</b><small>Resmî soru türleri ve sırasıyla; her şıkkın açıklaması var'+(G.length?' · son: '+yuvarla(net(G[G.length-1]))+' / '+G[G.length-1].n:'')+'</small></a>'+
+   '<div class="dugmeler"><a class="btn ik" href="'+ad+'&t=defter">Yanlış defteri'+(yan?' ('+yan+')':'')+'</a><a class="btn ik" href="'+ad+'&t=tekrar">Bugünkü tekrar'+(bug?' ('+bug+')':'')+'</a></div>'}
+  else h+='<div class="bos-kutu">Konu anlatımı ve sorular hazırlanıyor.</div>';
+  M.innerHTML=h+bilgi(S);return}
  var biten=k.filter(function(x){return o['p.'+S.id+'.'+x.id]!=null}).length,B=bugunIs(S,V),Z=zayiflar(S,V),adimTop=0,yarim=0;
  k.forEach(function(x){var n=adimDurum(S,x);adimTop+=n;if(n>0&&n<4)yarim++});var gy=Math.round(100*adimTop/(4*k.length));
  var sr=seri(S),GL=oku()['gn.'+S.id]||[],bugunT=new Date(),pz=new Date(bugunT.getFullYear(),bugunT.getMonth(),bugunT.getDate()-((bugunT.getDay()+6)%7)),hk=0,GA=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'],hf='';
@@ -765,6 +773,8 @@ function kartlar(K,sonra,sonraAd){var D=karistir(K),i=0,arka=false,bildi=0,top=K
   if(arka){$('#bil').onclick=function(){bildi++;i++;arka=false;ciz()};$('#bilm').onclick=function(){D.push(c);i++;arka=false;ciz()}}}
  ciz()}
 
+function yon(s){var a=(s.match(/[\u0600-\u06FF]/g)||[]).length,l=(s.match(/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/g)||[]).length;return a>l?' dir="rtl" class="fa"':''}
+function kokH(s){s=s||'';if(!/[\u0600-\u06FF]/.test(s))return e(s);return s.split('\n').map(function(l){return'<div'+yon(l)+'>'+(l?e(l):'&nbsp;')+'</div>'}).join('')}
 function aciklamaHTML(q,j){
  var h='<div class="aciklama"><b>'+(j===q.d?'Doğru.':(j==null?'Doğru cevap '+HARF[q.d]+'.':'Yanlış. Doğru cevap '+HARF[q.d]+'.'))+'</b> '+e(q.a||'');
  if((q.ac||[]).length){var digerleri=[];
@@ -778,8 +788,8 @@ function aciklamaHTML(q,j){
 function test(S,baslik,sorular,kayit,donus,ek){ek=ek||{};
  var i=0,dogru=0;
  if(!sorular.length){M.innerHTML='<div class="bos-kutu">Burada çözülecek soru yok. Yanlış yaptığın sorular burada birikir ve birkaç gün arayla tekrar sorulur.</div>';return}
- function goster(){var q=sorular[i],h='<div class="soru"><div class="ust"><b>'+e(baslik)+'</b><span>'+(q.z?'<span class="zor">'+ZOR[q.z]+'</span>':'')+(i+1)+' / '+sorular.length+'</span></div><div class="kok">'+e(q.s)+'</div>';
-  q.c.forEach(function(c,j){h+='<button class="sik" data-j="'+j+'"><i>'+HARF[j]+'</i><span>'+e(c)+'</span></button>'});
+ function goster(){var q=sorular[i],h='<div class="soru"><div class="ust"><b>'+e(baslik)+'</b><span>'+(q.z?'<span class="zor">'+ZOR[q.z]+'</span>':'')+(i+1)+' / '+sorular.length+'</span></div><div class="kok">'+kokH(q.s)+'</div>';
+  q.c.forEach(function(c,j){h+='<button class="sik" data-j="'+j+'"><i>'+HARF[j]+'</i><span'+yon(c)+'>'+e(c)+'</span></button>'});
   M.innerHTML=(ek.ust||'')+h+'<div id="arka"></div></div>';scrollTo(0,0);
   [].forEach.call(M.querySelectorAll('.sik'),function(b){b.onclick=function(){sec(+b.dataset.j)}})}
  function sec(j){var q=sorular[i],bs=M.querySelectorAll('.sik');if(bs[0].disabled)return;
@@ -812,8 +822,8 @@ function denemelerSayfa(S,V){
     '</div><button class="btn kucuk'+(g?' ik':'')+'" data-d="'+e(x.id)+'">'+(x._kilit?'🔒':g?'Yeniden':'Başla')+'</button></div>'});
   h+='</div><p class="kucukyazi">Tam denemelerin soruları konu testlerinde yoktur; her biri resmî ders dağılımına göre ayrı yazılmıştır.</p>'}
  var kar=0;if(V.harita)V.harita.dersler.forEach(function(d){kar+=Math.min(d.soru,V.havuz.filter(function(q){return q._konu.ders===d.ad}).length)});else kar=Math.min(D.soru,V.havuz.length);
- h+='<h2>Karma deneme</h2><div class="ders"><div class="bas"><span>Her seferinde yeni bir deneme</span><span>'+kar+' soru</span></div><p class="kucukyazi" style="margin:6px 0 8px">Konu testlerindeki '+V.havuz.length+' sorudan resmî ders ağırlığıyla rastgele seçilir. İstediğin kadar çözebilirsin.</p><button class="btn kucuk" id="karma"'+(kar?'':' disabled')+'>Karma deneme başlat</button></div>';
- h+='<h2>Ders denemeleri</h2><p class="kucukyazi">Tek dersin sorularından süreli mini deneme (soru başına '+yuvarla(D.dakika/D.soru)+' dk).</p><div class="konular">';
+ if(V.havuz.length)h+='<h2>Karma deneme</h2><div class="ders"><div class="bas"><span>Her seferinde yeni bir deneme</span><span>'+kar+' soru</span></div><p class="kucukyazi" style="margin:6px 0 8px">Konu testlerindeki '+V.havuz.length+' sorudan resmî ders ağırlığıyla rastgele seçilir. İstediğin kadar çözebilirsin.</p><button class="btn kucuk" id="karma"'+(kar?'':' disabled')+'>Karma deneme başlat</button></div>';
+ if(V.havuz.length)h+='<h2>Ders denemeleri</h2><p class="kucukyazi">Tek dersin sorularından süreli mini deneme (soru başına '+yuvarla(D.dakika/D.soru)+' dk).</p>';h+='<div class="konular">';
  dersler(V).forEach(function(ad){var n=V.havuz.filter(function(q){return q._konu.ders===ad}).length;if(!n)return;var m=Math.min(n,20),g=son(function(r){return r.tur==='ders'&&r.ad===ad+' denemesi'});
   h+='<a class="satir" data-ders="'+e(ad)+'"><span>'+e(ad)+'</span><small>'+m+' soru · '+Math.max(3,Math.round(D.dakika*m/D.soru))+' dk'+(g?' · son: '+g.dogru+'/'+g.n:'')+'</small></a>'});
  h+='</div>';
@@ -857,8 +867,8 @@ function deneme(S,V,H){
  var sa=$('#saat');sa.style.display='inline-block';clearInterval(saatGizle.i);
  function tik(){var k=(A.bit-Date.now())/1000;sa.textContent=saatYaz(k);sa.className=k<300?'az':'';if(k<=0){clearInterval(saatGizle.i);bitir(true)}}
  tik();saatGizle.i=setInterval(tik,1000);
- function ciz(){var q=Q[i],k=q._k,cv=Object.keys(A.c).length,h='<div class="kitapcik"><span>'+e(A.ad)+'</span><span>'+cv+' / '+Q.length+' cevaplı</span></div><div class="cubuk dncubuk"><i style="width:'+Math.round(100*cv/Q.length)+'%"></i></div><div class="soru"><div class="ust"><span>'+e(q._konu.ders||'')+'</span><b>'+(i+1)+'. soru</b></div><div class="kok">'+e(q.s)+'</div>';
-  q.c.forEach(function(c,j){h+='<button class="sik'+(A.c[k]===j?' secili':'')+'" data-j="'+j+'"><i>'+HARF[j]+'</i><span>'+e(c)+'</span></button>'});
+ function ciz(){var q=Q[i],k=q._k,cv=Object.keys(A.c).length,h='<div class="kitapcik"><span>'+e(A.ad)+'</span><span>'+cv+' / '+Q.length+' cevaplı</span></div><div class="cubuk dncubuk"><i style="width:'+Math.round(100*cv/Q.length)+'%"></i></div><div class="soru"><div class="ust"><span>'+e(q._konu.ders||'')+'</span><b>'+(i+1)+'. soru</b></div><div class="kok">'+kokH(q.s)+'</div>';
+  q.c.forEach(function(c,j){h+='<button class="sik'+(A.c[k]===j?' secili':'')+'" data-j="'+j+'"><i>'+HARF[j]+'</i><span'+yon(c)+'>'+e(c)+'</span></button>'});
   h+='<div class="dugmeler" style="margin-bottom:0"><button class="btn ik kucuk" id="isa">'+(A.i[k]?'⚑ İşareti kaldır':'⚑ İşaretle')+'</button>'+
    (A.c[k]!=null?'<button class="btn ik kucuk" id="sil">Cevabı sil</button>':'')+'</div></div>'+
    '<div class="dugmeler denealt"><button class="btn ik" id="onc"'+(i?'':' disabled')+'>‹ Önceki</button><button class="btn" id="son">'+(i+1<Q.length?'Sonraki ›':'Bitir')+'</button></div>';
@@ -899,8 +909,8 @@ function sonuc(S,V,H){
  M.innerHTML=h;scrollTo(0,0);
  $('#dn').onclick=function(){git('s='+S.id+'&t=denemeler')};$('#don').onclick=function(){git('s='+S.id)};
  $('#incele').onclick=function(){var t='';(R.s||[]).forEach(function(k,n){var q=soruBul(V,k);if(!q)return;var j=R.c[k];
-   t+='<div class="soru" style="margin-bottom:10px"><div class="ust"><span>'+e(q._konu.ders||'')+'</span><b>'+(n+1)+'. soru · '+(j==null?'boş':j===q.d?'doğru':'yanlış')+'</b></div><div class="kok">'+e(q.s)+'</div>'+
-    q.c.map(function(c,m){return'<div class="sik '+(m===q.d?'dogru':m===j?'yanlis':'')+'" style="cursor:default"><i>'+HARF[m]+'</i><span>'+e(c)+'</span></div>'}).join('')+aciklamaHTML(q,j)+'</div>'});
+   t+='<div class="soru" style="margin-bottom:10px"><div class="ust"><span>'+e(q._konu.ders||'')+'</span><b>'+(n+1)+'. soru · '+(j==null?'boş':j===q.d?'doğru':'yanlış')+'</b></div><div class="kok">'+kokH(q.s)+'</div>'+
+    q.c.map(function(c,m){return'<div class="sik '+(m===q.d?'dogru':m===j?'yanlis':'')+'" style="cursor:default"><i>'+HARF[m]+'</i><span'+yon(c)+'>'+e(c)+'</span></div>'}).join('')+aciklamaHTML(q,j)+'</div>'});
   $('#inc').innerHTML='<h2>Sorular</h2>'+t;$('#incele').disabled=true}}
 
 function defterSayfa(S,V){
@@ -914,7 +924,7 @@ function defterSayfa(S,V){
  K.forEach(function(k){var q=soruBul(V,k),x=d[k];
   h+='<details class="ders"><summary style="font-weight:500;color:var(--ink)"><b>'+e(q._konu.ders||'')+'</b> · '+e(q.s.split('\n')[0].slice(0,110))+(q.s.length>110?'…':'')+
    '<br><small style="color:var(--muted)">'+x.y+' kez yanlış · tekrar: '+tarih(x.t)+' · aşama '+(x.k+1)+'/'+ARALIK.length+'</small></summary>'+
-   '<div class="kok" style="white-space:pre-line;margin:10px 0;font-family:var(--serif)">'+e(q.s)+'</div>'+q.c.map(function(c,m){return'<div class="sik '+(m===q.d?'dogru':'')+'" style="cursor:default"><i>'+HARF[m]+'</i><span>'+e(c)+'</span></div>'}).join('')+aciklamaHTML(q,null)+'</details>'});
+   '<div class="kok" style="white-space:pre-line;margin:10px 0;font-family:var(--serif)">'+kokH(q.s)+'</div>'+q.c.map(function(c,m){return'<div class="sik '+(m===q.d?'dogru':'')+'" style="cursor:default"><i>'+HARF[m]+'</i><span'+yon(c)+'>'+e(c)+'</span></div>'}).join('')+aciklamaHTML(q,null)+'</details>'});
  M.innerHTML=h;
  $('#tek').onclick=function(){git('s='+S.id+'&t=tekrar')};
  $('#hep').onclick=function(){test(S,'Yanlış defteri',karistir(K.map(function(k){return soruBul(V,k)})),null,'s='+S.id+'&t=defter')}}
