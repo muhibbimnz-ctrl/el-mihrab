@@ -342,7 +342,6 @@ function home(){
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
     ${k('#/yol/nahiv', '#6b4a2b', 'النَّحْو', 'Nahiv', 'Cümlenin yapısı ve i‘râb', 'Avâmil · Âcurrûmiyye · Katru’n-nedâ')}
-    ${k('#/kitap/kuran', '#1f4e5f', 'الإِعْرَاب', 'Kur’an i‘râbı', 'Âyetlerde her kelimeye dokun; sarfını ve nahvini gör', '')}
    </div>
    <h2 class="md-h">Arapça</h2><div class="md-l">
     ${k('#/yds', '#3b4a7a', 'اِخْتِبَار', 'YDS Arapça', 'ÖSYM kalıbında denemeler, okuma metinleri, kelime', '30 deneme · 2400 soru')}
