@@ -414,3 +414,11 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - 16 alanın hepsinde 1’er metin var (dosyalar 1–4). Sıradaki: her alanı 5 metne tamamla → 64 metin kaldı (toplam 80, Arapça gibi). Yeni dosyalar `5-…txt`, `6-…txt` diye eklenir (ör. dosya başına 4 alan × 1 metin ya da 1 alan × 4 metin); aynı id verilirse metin güncellenir. Yukarıdaki konuları tekrarlama.
 - Dayanak (`=`) metinden birebir alınmalı (yeni metinlerde denetlendi; eski 6 dayanakta bilerek “...” kısaltması var).
 - Her ekleme sonrası: `python3 tools/yds-fa/metin_ekle.py tools/yds-fa/metin/*.txt` → `bash tools/kadem/yay.sh "mesaj" data/yds-fa tools/yds-fa KADEM-NOTLAR.md`.
+- **29. oturum (metinler 2–5):** dosya başına 4 alan × 1 metin. Plan (yazıldıkça ✓):
+  - 5 ✓ saglik fa-vaksan (aşı, toplum bağışıklığı) · egitim fa-maktabkhane · sosyal fa-mohajerat-nokhbe (beyin göçü) · edebiyat fa-rudaki
+  - 6 bilim fa-kharazmi · cevre fa-urmia · ekonomi fa-yarane (sübvansiyon) · tarih fa-manshur-kurosh (Kiros silindiri)
+  - 7 din fa-taziye · hukuk fa-hoquq-kudak · medya fa-vaqaye (ilk gazete) · sanat fa-behzad
+  - 8 felsefe fa-farabi-madine · psikoloji fa-dunning-kruger · cografya fa-yazd-badgir · is fa-pareto
+  - 9–12 ikinci tur: tuz/tansiyon, oyunla öğrenme, kahvehane, Nîmâ · CRISPR, yer çökmesi, kaynak laneti, Moğol-Nişabur · Nevruz, veri mahremiyeti, filtre balonu, zurhâne · Molla Sadrâ, büyüme zihniyeti, Demavend, toplantılar
+  - 13–16 üçüncü tur: Râzî çiçek-kızamık, okuma yazma seferberliği, toplumsal güven, Kör Baykuş · Mirzâhânî, Hirkan ormanları, davranışsal iktisat, İpek Yolu kervansarayları · dört eyvanlı cami, seçim sistemleri, podcast, destgâh musikisi · Gazzâlî’nin şüphesi, marshmallow testi, Kandovan, Kaizen
+  - 17–20 dördüncü tur: hareketsizlik, aralıklı tekrar, kent çeperi (hâşiyenişinî), Ferhengistan · uzay çöpü, mikroplastik, karz-ı hasen, Dârülfünun · fütüvvet, deniz hukuku/Hazar, veri gazeteciliği, çevgân · Theseus’un gemisi, seyirci etkisi, Mâsûle, girişimlerin başarısızlığı
