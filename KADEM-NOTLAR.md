@@ -402,3 +402,14 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 ### KALDIĞIM YER (28. oturum)
 - Farsça YDS 1–10. denemeler bitti. Kullanıcı daha fazla deneme isterse 11’den devam: aynı araç, yukarıdaki konu listesini tekrarlama; okuma bölümünde **5 parça** olduğunu say (birkaç kez 4 yazıldı, araç yakaladı).
 - Sıradaki büyük iş: YDS Arapça ile eşitlemek için: Farsça YDS’ye okuma metinleri (alan alan uzun metinler; farsca.html’deki akademik/İslami metinlerden ayrı), kelime temaları, parça sözlükleri (`sozluk` alanı) ve “Haber Farsçası” rehberi.
+
+### Farsça YDS — uzun okuma metinleri (28. oturum, devam)
+- Kullanıcı isteği: YDS Arapça’daki gibi **uzun okuma metinleri** (Arapça’da 16 alan × 5 uzun C1 metin = 80).
+- **Araç:** `python3 tools/yds-fa/metin_ekle.py tools/yds-fa/metin/*.txt` → `data/yds-fa/metinler.json` {alanlar, metinler[{id, alan, baslik, fa_baslik, seviye C1, kelime, fa[], tr[], sozluk[[fa,tr]], sorular[{s, k[4], d, a(dayanak)}]}]}. Biçim dosyanın başında (tools/yds/c1 ile aynı; `¦` = ZWNJ). Kural: ≥250 kelime, ≥4 paragraf, ≥10 sözlük, ≥5 soru (4 şık + Farsça dayanak). Kaynak metinler **depoda**: `tools/yds-fa/metin/`.
+- **Sayfa:** farsca-yds.html ana sayfada “Okuma metinleri” alan kutuları → `#/alan/<id>` → `#/metin/<id>` (Türkçesini göster, kelimeye dokununca metin sözlüğü/Ferheng, sözlük tablosu, anında geri bildirimli sorular + dayanak; okunanlar `fyds.metinOk`).
+- **Alanlar (16, dosya 1’de tanımlı):** saglik, egitim, sosyal, edebiyat, bilim, cevre, ekonomi, tarih, din, hukuk, medya, sanat, felsefe, psikoloji, cografya, is.
+- **Yazılanlar (8 metin, ~280–320 kelime):** saglik: fa-antibiyotik · egitim: fa-konkur · sosyal: fa-hanevade · edebiyat: fa-sabk-hendi · bilim: fa-yapay-zeka-tib · cevre: fa-ab-mojazi · ekonomi: fa-tavarrom · tarih: fa-jondishapur.
+
+### KALDIĞIM YER (okuma metinleri)
+- Sıradaki: `tools/yds-fa/metin/3-din-hukuk-medya-sanat.txt` ve `4-felsefe-psikoloji-cografya-is.txt` (her alana 1’er metin) → sonra her alanı 5 metne tamamla (toplam 80, Arapça gibi). Yeni dosyalar `5-…txt` diye eklenebilir; aynı id verilirse metin güncellenir.
+- Her ekleme sonrası: `python3 tools/yds-fa/metin_ekle.py tools/yds-fa/metin/*.txt` → `bash tools/kadem/yay.sh "mesaj" data/yds-fa tools/yds-fa`.
