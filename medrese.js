@@ -339,7 +339,7 @@ function home(){
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Her kelimenin Türkçe okunuşu, anlamı ve kökü; günlük çalışma planı', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
     ${k('#/kk/sozluk', '#8a4b2a', 'المُعْجَم', 'Kur’an Sözlüğü', 'Kökler ve kelimeler; her kelimenin bütün geçtiği âyetler', '1.651 kök · 4.767 kelime')}
-    ${k('#/kk/irab/1/1', '#1f4e5f', 'المُخَطَّط', 'İ‘râb çizelgeleri', 'Âyetin kelimelerini oklarla bağlayan i‘râb grafiği', 'Her âyet için')}
+    ${k('#/kk/irab/1/1', '#1f4e5f', 'المُخَطَّط', 'İ‘râb çizelgeleri', 'Âyetin kelimelerini oklarla bağlayan i‘râb grafiği', 'Corpus’un onaylı çizelgeleri (1–8, 59–114) + diğer sûreler için otomatik')}
     ${k('#/kk/kavram', '#2f5d50', 'المَفَاهِيم', 'Kavramlar ve tarih', 'Peygamberler, kavimler, yerler, olaylar ve geçtikleri âyetler', '')}
     ${k('#/kk/ara', '#5d3b6b', 'البَحْث', 'Biçim araması', 'Bâb, zaman, çatı, şahıs ve i‘râba göre kelime bulma', '')}
    </div>

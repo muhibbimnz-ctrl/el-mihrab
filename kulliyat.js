@@ -11,7 +11,8 @@
 const KL = window.KL = {};
 const E = s => esc(s);
 const getJ = u => fetch(u).then(r => { if(!r.ok) throw new Error(r.status); return r.json() });
-let DZ = null, DZP = null, PRE = null, KV = null, KVP = null;
+let DZ = null, DZP = null, PRE = null, KV = null, KVP = null, AG = null;
+const agac = () => AG || (AG = getJ('data/kk/agac.json').catch(e => { AG = null; return {} }));
 const dizin = () => DZP || (DZP = getJ('data/kk/dizin.json').then(d => { DZ = d; PRE = []; let n = 0; d.wc.forEach((s, i) => { PRE.push(s.map(c => { const x = n; n += c; return x })) }); return d }).catch(e => { DZP = null; throw e }));
 const kavramlar = () => KVP || (KVP = getJ('data/kk/kavram.json').then(d => (KV = d)).catch(e => { KVP = null; throw e }));
 const morphC = {};
@@ -314,20 +315,27 @@ async function cizelge(s, a){
   const sat = G.edges.map(e => { const R = REL[e.r]; return `<tr><td>${ad(nd[e.a])}</td><td><b style="color:${R[2]}">${R[0]}</b> <span lang="ar" class="kar">${R[1]}</span></td><td>${ad(nd[e.b])}</td></tr>` }).join('');
   const roller = nd.filter(n => !n.hide && (n.rol && ROL2[n.rol] && ROL2[n.rol][0] || n.gizli)).map(n => `<li>${ad(n)}: ${n.gizli ? 'fâili gizli zamir (müstetir)' : ROL2[n.rol][0] + ' <span lang="ar" class="kar">' + ROL2[n.rol][1] + '</span>'}</li>`).join('');
   const prev = a > 1 ? [s, a - 1] : s > 1 ? [s - 1, S_CNT[s - 2]] : null, next = a < S_CNT[s - 1] ? [s, a + 1] : s < 114 ? [s + 1, 1] : null;
-  V.innerHTML = bar(`İ‘râb çizelgesi · ${s}:${a}`, '/kk/s/' + s + '/' + a) + `<div class="wrap kl">
-   <div class="qsh"><div lang="ar">سُورَةُ ${S_AR[s - 1]} · ${toAr(a)}</div><small class="knote">${S_TR[s - 1]} ${s}:${a}</small></div>
-   <p class="kl-ayet" lang="ar">${kel.map(w => E(w[0])).join(' ')}</p>
-   <div class="kl-gk"><div class="kl-gsc">${svgCiz(ay, G, kel)}</div></div>
+  const ag = (await agac())[s + ':' + a];
+  const qac = ag ? Array.from({ length: ag[1] }, (_, i) => `<div class="kl-qac"><img loading="lazy" src="https://corpus.quran.com/graphimage?id=${ag[0] + i}" alt="${S_TR[s - 1]} ${s}:${a} i‘râb çizelgesi${ag[1] > 1 ? ' — bölüm ' + (i + 1) : ''}" onerror="this.closest('.kl-qac').innerHTML='<p class=knote style=padding:10px>Çizelge resmi açılamadı (internet gerekli).</p>'"></div>`).join('') : '';
+  const otomatik = `<div class="kl-gk"><div class="kl-gsc">${svgCiz(ay, G, kel)}</div></div>
    <p class="knote" style="text-align:center">Çizelge sağdan sola okunur; ok, kelimeden bağlı olduğu kelimeye gider. Yana kaydırabilirsiniz.</p>
    <h2 class="md-h">İlişkiler</h2>
    <table class="kwt kl-tab"><thead><tr><th>Kelime</th><th>Görevi</th><th>Bağlı olduğu</th></tr></thead><tbody>${sat || '<tr><td colspan="3">Bu âyette bağ kurulamadı.</td></tr>'}</tbody></table>
-   ${roller ? `<h2 class="md-h">Ayrıca</h2><ul class="kl-rol">${roller}</ul>` : ''}
+   ${roller ? `<h2 class="md-h">Ayrıca</h2><ul class="kl-rol">${roller}</ul>` : ''}`;
+  V.innerHTML = bar(`İ‘râb çizelgesi · ${s}:${a}`, '/kk/s/' + s + '/' + a) + `<div class="wrap kl">
+   <div class="qsh"><div lang="ar">سُورَةُ ${S_AR[s - 1]} · ${toAr(a)}</div><small class="knote">${S_TR[s - 1]} ${s}:${a}</small></div>
+   <p class="kl-ayet" lang="ar">${kel.map(w => E(w[0])).join(' ')}</p>
+   ${ag ? `<p class="knote" style="text-align:center"><b>Quranic Arabic Corpus</b> çizelgesi: dil bilimcilerin elle hazırlayıp kontrol ettiği i‘râb ağacı${ag[1] > 1 ? ` (${ag[1]} bölüm)` : ''}. Sağdan sola okunur; yana kaydırabilirsiniz.</p>${qac}
+     <details class="ck"><summary>Çizelgedeki kısaltmalar ve terimler (Türkçe)</summary><div class="dn kl-lej">${LEJ.map(x => `<p><b>${x[0]}</b> <span lang="ar">${x[1]}</span> — ${x[2]}</p>`).join('')}</div></details>
+     <details class="ck"><summary>Kelimelerin Türkçe görev tablosu (otomatik)</summary><div class="dn">${otomatik}</div></details>`
+   : `<p class="knote" style="text-align:center">Corpus’un elle hazırlanmış çizelgeleri yalnızca 1–8. ve 59–114. sûreleri kapsar. Bu âyet için kurallarla kurulmuş <b>otomatik (taslak)</b> çizelge gösteriliyor.</p>${otomatik}`}
    <div class="qnav">${prev ? `<a class="btn" href="#/kk/irab/${prev[0]}/${prev[1]}">‹ ${prev[0]}:${prev[1]}</a>` : '<span></span>'}<a class="btn" href="#/kuran/${s}/${a}">Kelime kelime i‘râb ›</a>${next ? `<a class="btn" href="#/kk/irab/${next[0]}/${next[1]}">${next[0]}:${next[1]} ›</a>` : ''}</div>
-   <details class="ck"><summary>Çizelgedeki terimler</summary><div class="dn">${Object.values(REL).map(r => `<p><b style="color:${r[2]}">${r[0]}</b> <span lang="ar" class="kar">${r[1]}</span></p>`).join('')}</div></details>
-   <p class="taslak">Bu çizelge Quranic Arabic Corpus morfoloji verisinden <b>kurallarla otomatik</b> kurulmuştur (taslak). Ayrıntılı ve onaylı i‘râb için “Kelime kelime i‘râb”a bakın; hata görürseniz <a target="_blank" rel="noopener" href="${typeof bugLink === 'function' ? bugLink('irab cizelgesi ' + s + ':' + a, '') : '#'}">bildirin</a>.</p></div>`;
+   ${ag ? '' : `<details class="ck"><summary>Çizelgedeki terimler</summary><div class="dn">${Object.values(REL).map(r => `<p><b style="color:${r[2]}">${r[0]}</b> <span lang="ar" class="kar">${r[1]}</span></p>`).join('')}</div></details>`}
+   <p class="taslak">${ag ? 'Çizelge resmi: Quranic Arabic Corpus (corpus.quran.com), Kais Dukes ve Leeds Üniversitesi; GNU GPL lisansıyla. Resim internetten yüklenir.' : 'Bu çizelge Quranic Arabic Corpus morfoloji verisinden <b>kurallarla otomatik</b> kurulmuştur (taslak).'} Hata görürseniz <a target="_blank" rel="noopener" href="${typeof bugLink === 'function' ? bugLink('irab cizelgesi ' + s + ':' + a, '') : '#'}">bildirin</a>.</p></div>`;
   const sc = V.querySelector('.kl-gsc'); if(sc) sc.scrollLeft = sc.scrollWidth;
 }
 KL.grafik = grafik;
+const LEJ = [['N','اسم','isim'],['PN','علم','özel isim'],['ADJ','صفة','sıfat'],['V','فعل','fiil'],['P','حرف جر','harf-i cer'],['PRON','ضمير','zamir'],['DEM','اسم إشارة','ism-i işaret'],['REL','اسم موصول','ism-i mevsûl'],['T','ظرف زمان','zarf-ı zaman'],['LOC','ظرف مكان','zarf-ı mekân'],['CONJ','حرف عطف','atıf harfi'],['REM','حرف استئنافية','isti’nâf harfi'],['CIRC','حرف حال','hâl vâvı'],['SUB','حرف مصدري','masdariyye harfi'],['ACC','حرف نصب','nasb harfi (inne ve kardeşleri)'],['NEG','حرف نفي','olumsuzluk harfi'],['PRO','حرف نهي','nehiy harfi'],['COND','حرف شرط','şart edatı'],['INTG','حرف استفهام','soru edatı'],['EXP','أداة استثناء','istisnâ edatı'],['RES','أداة حصر','hasr edatı'],['VOC','حرف نداء','nidâ harfi'],['EMPH','لام التوكيد','tekîd lâmı'],['FUT','حرف استقبال','gelecek zaman harfi'],['INL','حروف مقطعة','hurûf-ı mukattaa'],['NS','جملة اسمية','isim cümlesi'],['VS','جملة فعلية','fiil cümlesi'],['PP','شبه جملة','câr-mecrûr (şibh-i cümle)'],['(*)','محذوف / مستتر','hazfedilmiş ya da gizli öğe'],['','فاعل','fâil'],['','نائب فاعل','nâib-i fâil'],['','مفعول به','mef‘ûlün bih'],['','مفعول مطلق','mef‘ûl-i mutlak'],['','مفعول لأجله','mef‘ûlün leh'],['','مضاف إليه','muzâfun ileyh'],['','مجرور','mecrûr'],['','متعلق','müteallik'],['','مبتدأ','mübtedâ'],['','خبر','haber'],['','اسم «إن» / خبر «إن»','inne’nin ismi / haberi'],['','اسم «كان» / خبر «كان»','kâne’nin ismi / haberi'],['','حال','hâl'],['','تمييز','temyîz'],['','بدل','bedel'],['','معطوف','ma‘tûf'],['','صلة','sıla'],['','منادى','münâdâ'],['','مستثنى','müstesnâ'],['','جواب شرط','şartın cevabı'],['','توكيد','tekîd']];
 
 /* ---------------- Kavramlar ve tarih ---------------- */
 async function kavramListe(){

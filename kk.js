@@ -15,7 +15,8 @@ const SINA = [['', 'Kapalı'], ['an', 'Anlamı gizle'], ['ok', 'Okunuşu gizle']
 const toAr = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
 const pad = n => String(n).padStart(3, '0');
 const E = s => esc(s);
-let ST = Object.assign({ ok: 'k', an: 1, meal: 'tr.yazir', mealAc: 1, bitis: 1, boy: 2, sina: '', hedef: 5, son: null }, LS.get(ST_KEY, {}));
+let ST = Object.assign({ ok: 'k', an: 1, meal: 'tr.yazir', mealler: null, mealAc: 1, bitis: 1, boy: 2, boyAr: 3, boyKel: 2, boyMeal: 2, sina: '', hedef: 5, son: null, gor: 'kk', kari: 7, hiz: 1, tik: 'kart', kaydir: 1, uyanik: 0, ipucu: 1 }, LS.get(ST_KEY, {}));
+if(!ST.mealler) ST.mealler = [ST.meal || 'tr.yazir'];
 const save = () => LS.set(ST_KEY, ST);
 const PR = () => Object.assign({ d: {}, g: {} }, LS.get(PR_KEY, {}));   /* d: "s:a" → gün, g: gün → sayı */
 
@@ -55,25 +56,23 @@ KK.defterde = id => KS.has(id);
 KK.defterAc = id => { KS.has(id) ? KS.del(id) : KS.add(id) };
 KK.sure = s => sure(s);
 KK.lemmas = () => lemmas();
+KK.meal = (id, s) => meal(id, s);
+KK.MEALLER = MEALLER;
 
-/* ---------------- ses ---------------- */
-let AU = null, SIRA = null;
-function sesCal(url, bitti){ try{ if(!AU) AU = new Audio(); AU.onended = bitti || null; AU.onerror = () => { toast('Ses açılamadı; internet bağlantınızı kontrol edin.'); SIRA = null; isaretSes() }; AU.src = url; AU.play().catch(() => {}) }catch(e){} }
-KK.dur = () => { SIRA = null; if(AU){ AU.pause(); AU.onended = null } isaretSes() };
-const ayetSes = (s, a) => `https://everyayah.com/data/Alafasy_128kbps/${pad(s)}${pad(a)}.mp3`;
+/* ---------------- ses (kelime) ---------------- */
+let AU = null;
+function sesCal(url){ try{ if(window.OKU) OKU.dur(); if(!AU) AU = new Audio(); AU.onerror = () => toast('Ses açılamadı; internet bağlantınızı kontrol edin.'); AU.src = url; AU.play().catch(() => {}) }catch(e){} }
 const kelimeSes = (s, a, w) => `https://audio.qurancdn.com/wbw/${pad(s)}_${pad(a)}_${pad(w)}.mp3`;
-function isaretSes(){ document.querySelectorAll('.kk-ay.cal').forEach(x => x.classList.remove('cal')); if(SIRA){ const e = document.getElementById('kka' + SIRA.a); if(e) e.classList.add('cal') } }
-function sureyiDinle(s, a){
-  SIRA = { s, a }; isaretSes();
-  const e = document.getElementById('kka' + a); if(e) e.scrollIntoView({ block: 'center', behavior: 'smooth' });
-  sesCal(ayetSes(s, a), () => { if(!SIRA) return; if(a < S_CNT[s - 1] && location.hash.startsWith('#/kk/s/' + s)) sureyiDinle(s, a + 1); else KK.dur() });
-}
+KK.kelimeSes = (s, a, w) => sesCal(kelimeSes(s, a, w));
+KK.dur = () => { if(AU) AU.pause(); if(window.OKU) OKU.dur() };
+KK.kelimeDur = () => { if(AU) AU.pause() };
 
 /* ---------------- yönlendirme ---------------- */
 KK.route = (p1, p2, p3, p4) => {
   KK.dur();
   if(['sozluk', 'ara', 'kavram', 'irab'].includes(p1)) return window.KL ? KL.route(p1, p2, p3, p4) : void setTimeout(() => KK.route(p1, p2, p3, p4), 80);
-  if(p1 === 's') return oku(+p2 || 1, +p3 || 0);
+  if(p1 === 's') return window.OKU ? OKU.ac(+p2 || 1, +p3 || 0) : void setTimeout(() => KK.route(p1, p2, p3, p4), 80);
+  if(p1 === 'yer') return window.OKU ? OKU.yerler() : void setTimeout(() => KK.route(p1, p2, p3, p4), 80);
   if(p1 === 'sik') return p2 ? sikDers(+p2) : sikListe();
   if(p1 === 'test') return test(p2, p3);
   if(p1 === 'tekrar') return tekrar();
@@ -112,6 +111,7 @@ async function ana(){
     <a class="md-k" style="--r:#8a4b2a" href="#/kk/sozluk"><span class="rk" lang="ar">المُعْجَم</span><span class="ic"><b>Kur’an Sözlüğü</b><small>Kök ve kelimeler, bütün geçtiği âyetler</small></span><span class="ok">›</span></a>
     <a class="md-k" style="--r:#2f5d50" href="#/kk/kavram"><span class="rk" lang="ar">المَفَاهِيم</span><span class="ic"><b>Kavramlar ve tarih</b><small>Peygamberler, kavimler, yerler, olaylar</small></span><span class="ok">›</span></a>
     <a class="md-k" style="--r:#5d3b6b" href="#/kk/ara"><span class="rk" lang="ar">البَحْث</span><span class="ic"><b>Biçim araması</b><small>Bâb, zaman, çatı, şahıs, i‘râba göre arama</small></span><span class="ok">›</span></a>
+    <a class="md-k" style="--r:#7a5c2e" href="#/kk/yer"><span class="rk" lang="ar">العَلَامَات</span><span class="ic"><b>Yer imleri ve notlarım</b><small>İşaretlediğin âyetler ve notların</small></span><span class="ok">›</span></a>
     <a class="md-k" style="--r:#3b4a7a" href="#/kk/defter"><span class="rk" lang="ar">الدَّفْتَر</span><span class="ic"><b>Kelime defterim</b><small>Eklediğin kelimeler ve tekrar takvimi</small><span class="md-mt">${Object.keys(KS.all()).length} kelime</span></span><span class="ok">›</span></a>
    </div>
    <h2 class="md-h">Nasıl çalışılır</h2>
@@ -136,81 +136,9 @@ function liste(){
   const q = $('#kq'); q.oninput = () => { const v = q.value.trim().toLocaleLowerCase('tr'); V.querySelectorAll('.kk-sl a').forEach(a => a.classList.toggle('hide', !!v && !a.dataset.n.includes(v))) };
 }
 
-/* ---------------- okuma ---------------- */
-function kelimeHtml(w, s, a, i){
-  const ok = ST.ok === 'i' ? w[2] : w[1];
-  return `<button class="kk-w" data-a="${a}" data-w="${i}"><span class="kk-ar" lang="ar">${E(w[0])}</span>${ST.ok !== '0' ? `<span class="kk-ok">${E(ok)}</span>` : ''}${ST.an ? `<span class="kk-an">${E(w[3]) || '—'}</span>` : ''}</button>`;
-}
-function ayetHtml(s, A, n, ml){
-  const done = !!PR().d[s + ':' + n];
-  return `<article class="kk-ay ${done ? 'done' : ''}" id="kka${n}" data-a="${n}">
-   <header><span class="kk-no">${s}:${n}</span><span class="sp"></span>
-    <a class="kk-ib kk-ir" href="#/kk/irab/${s}/${n}" aria-label="İ‘râb çizelgesi" title="İ‘râb çizelgesi">إ</a>
-    <button class="kk-ib" data-ses="${n}" aria-label="Âyeti dinle">▶</button>
-    <button class="kk-cal ${done ? 'on' : ''}" data-cal="${n}">${done ? '✓ Çalışıldı' : 'Çalıştım'}</button></header>
-   <div class="kk-ws">${A.w.map((w, i) => kelimeHtml(w, s, n, i)).join('')}<span class="kk-num" lang="ar">${toAr(n)}</span></div>
-   ${ST.bitis ? `<p class="kk-bit"><span>Okunuşu:</span> ${E(ST.ok === 'i' ? A.b[1] : A.b[0])}</p>` : ''}
-   ${ST.mealAc && ml ? `<p class="kk-meal">${E(ml)}</p>` : ''}
-  </article>`;
-}
-async function oku(s, focus){
-  s = Math.min(114, Math.max(1, s));
-  V.innerHTML = barK(`${s}. ${S_TR[s - 1]}`, '/kk/liste') + `<div class="wrap"><p class="lead">Yükleniyor…</p></div>`;
-  let d, m = null;
-  try{ d = await sure(s) }catch(e){ V.querySelector('.lead').textContent = 'Sûre yüklenemedi; internet bağlantınızı kontrol edin.'; return }
-  if(ST.mealAc) try{ m = await meal(ST.meal, s) }catch(e){}
-  lemmas().catch(() => {});
-  const ml = n => m && m.a && m.a[n - 1] ? m.a[n - 1].t : '';
-  const c = sureSay(s), t = S_CNT[s - 1];
-  V.innerHTML = barK(`${s}. ${S_TR[s - 1]}`, '/kk/liste') + `<div class="wrap kk kk-boy${ST.boy} ${ST.sina ? 'kk-g' + ST.sina : ''}">
-   <div class="kk-tb">
-    <span class="seg" role="group" aria-label="Okunuş">${[['k', 'Kolay'], ['i', 'İlmî'], ['0', 'Okunuş yok']].map(x => `<button data-ok="${x[0]}" aria-pressed="${ST.ok === x[0]}">${x[1]}</button>`).join('')}</span>
-    <button class="pill ${ST.an ? 'on' : ''}" data-t="an">Anlam</button>
-    <button class="pill ${ST.sina ? 'on' : ''}" data-t="sina">Sına${ST.sina ? ': ' + SINA.find(x => x[0] === ST.sina)[1].split(' ')[0] : ''}</button>
-    <button class="pill" data-t="ayar" aria-label="Ayarlar">⚙︎</button>
-   </div>
-   <div class="qsh"><div lang="ar">سُورَةُ ${S_AR[s - 1]}</div>${s !== 1 && s !== 9 ? '<div class="qb" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>' : ''}
-    <div class="kk-sb"><span>${c}/${t} âyet çalışıldı</span><button class="btn sm" data-t="dinle">▶ Sûreyi dinle</button><a class="btn sm" href="#/kk/test/sure-${s}">Bu sûreden alıştırma</a></div></div>
-   ${d.a.map((A, i) => ayetHtml(s, A, i + 1, ml(i + 1))).join('')}
-   <div class="qnav">${s > 1 ? `<a class="btn" href="#/kk/s/${s - 1}">‹ ${S_TR[s - 2]}</a>` : '<span></span>'}${s < 114 ? `<a class="btn" href="#/kk/s/${s + 1}">${S_TR[s]} ›</a>` : ''}</div>
-   <p class="taslak">Okunuş: Tanzil Türkçe transliterasyonundan kelimelere ayrıldı. Kelime anlamı otomatiktir; mânâ için meale bakın. Kelime verisi: Quranic Arabic Corpus (GNU GPL). Ses: Mişârî Râşid el-Afâsî (everyayah.com), kelime sesi: Quran.com.</p>
-  </div>`;
-  const W = V.querySelector('.kk');
-  W.querySelectorAll('[data-ok]').forEach(b => b.onclick = () => { ST.ok = b.dataset.ok; save(); oku(s, ilkGorunen()) });
-  W.querySelector('[data-t=an]').onclick = () => { ST.an = ST.an ? 0 : 1; save(); oku(s, ilkGorunen()) };
-  W.querySelector('[data-t=sina]').onclick = () => { const i = SINA.findIndex(x => x[0] === ST.sina); ST.sina = SINA[(i + 1) % SINA.length][0]; save(); toast('Sına: ' + SINA.find(x => x[0] === ST.sina)[1] + (ST.sina ? ' — görmek için dokunun' : '')); oku(s, ilkGorunen()) };
-  W.querySelector('[data-t=ayar]').onclick = () => ayarlar(s);
-  W.querySelector('[data-t=dinle]').onclick = () => SIRA ? KK.dur() : sureyiDinle(s, ilkGorunen() || 1);
-  W.addEventListener('click', e => {
-    const w = e.target.closest('.kk-w');
-    if(w){ const a = +w.dataset.a, i = +w.dataset.w;
-      if(ST.sina && !w.classList.contains('acik')){ w.classList.add('acik'); return }
-      ST.son = { s, a }; save(); kelimeKart(s, a, i, d); return }
-    const sb = e.target.closest('[data-ses]'); if(sb){ const a = +sb.dataset.ses; SIRA = null; isaretSes(); sesCal(ayetSes(s, a)); ST.son = { s, a }; save(); return }
-    const cb = e.target.closest('[data-cal]');
-    if(cb){ const a = +cb.dataset.cal, on = !PR().d[s + ':' + a]; isaretle(s, a, on); ST.son = { s, a: on && a < t ? a + 1 : a }; save();
-      cb.classList.toggle('on', on); cb.textContent = on ? '✓ Çalışıldı' : 'Çalıştım'; cb.closest('.kk-ay').classList.toggle('done', on);
-      W.querySelector('.kk-sb span').textContent = `${sureSay(s)}/${t} âyet çalışıldı`;
-      const g = PR().g[today()] || 0; if(on && g === ST.hedef) toast('Bugünün hedefi tamam! Bârekallâh.');
-      if(on && a < t){ const nx = document.getElementById('kka' + (a + 1)); if(nx) nx.scrollIntoView({ block: 'start', behavior: 'smooth' }) } }
-  });
-  if(focus){ const e = document.getElementById('kka' + focus); if(e) setTimeout(() => e.scrollIntoView({ block: 'start' }), 30) }
-  if(!ST.son || ST.son.s !== s){ ST.son = { s, a: focus || 1 }; save() }
-}
-function ilkGorunen(){ const xs = [...document.querySelectorAll('.kk-ay')]; const y = innerHeight * 0.25; for(const x of xs){ const r = x.getBoundingClientRect(); if(r.bottom > y) return +x.dataset.a } return 1 }
-function ayarlar(s){
-  sheet(`<h3 class="kk-h3">Okuma ayarları</h3>
-   <div class="kk-ayr">
-    <label><input type="checkbox" id="ky-m" ${ST.mealAc ? 'checked' : ''}> Âyet mealini göster</label>
-    <label>Meal: <select id="ky-ml">${MEALLER.map(x => `<option value="${x[0]}" ${x[0] === ST.meal ? 'selected' : ''}>${x[1]}</option>`).join('')}</select></label>
-    <label><input type="checkbox" id="ky-b" ${ST.bitis ? 'checked' : ''}> Âyetin bitişik okunuşunu göster</label>
-    <label>Yazı boyu: <span class="seg">${[1, 2, 3].map(n => `<button data-boy="${n}" aria-pressed="${ST.boy === n}">${['Küçük', 'Orta', 'Büyük'][n - 1]}</button>`).join('')}</span></label>
-   </div>
-   <p class="knote"><b>Kolay okunuş</b> Diyanet usûlüdür (â, î, û uzatmaları; ’ ayn harfi). <b>İlmî</b> okunuşta kalın harfler noktalı yazılır: ḥ (ح), ṣ (ص), ḍ (ض), ṭ (ط), ż (ظ), ḳ (ق), ḫ (خ), ẕ (ذ), ŝ (ث), ʿ (ع), ʾ (ء).</p>
-   <p style="text-align:center"><button class="btn pri" id="ky-ok">Uygula</button></p>`);
-  let boy = ST.boy; document.querySelectorAll('[data-boy]').forEach(b => b.onclick = () => { boy = +b.dataset.boy; document.querySelectorAll('[data-boy]').forEach(x => x.setAttribute('aria-pressed', x === b)) });
-  $('#ky-ok').onclick = () => { ST.mealAc = $('#ky-m').checked ? 1 : 0; ST.meal = $('#ky-ml').value; ST.bitis = $('#ky-b').checked ? 1 : 0; ST.boy = boy; save(); $('#sh').classList.add('hide'); oku(s, ilkGorunen()) };
-}
+/* ---------------- okuma: okuyucu.js ---------------- */
+KK.kelimeKart = (s, a, i, d) => kelimeKart(s, a, i, d);
+KK.ST = () => ST; KK.save = () => save(); KK.isaretle = (s, a, on) => isaretle(s, a, on); KK.calisildi = (s, a) => !!PR().d[s + ':' + a]; KK.sureSay = s => sureSay(s); KK.bugun = () => PR().g[today()] || 0;
 async function kelimeKart(s, a, i, d){
   const A = d.a[a - 1], w = A.w[i]; if(!w) return;
   let L = null; try{ await lemmas(); L = w[4] >= 0 ? LEM[w[4]] : null }catch(e){}
