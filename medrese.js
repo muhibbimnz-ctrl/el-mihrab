@@ -320,7 +320,7 @@ function route(){
   if(p0 === 'irab') return irabOyunu();
   if(p0 === 'harita') return harita();
   if(p0 === 'kuran') return p1 ? kuranSure(+p1, +p2 || 0, p3 ? +p3 : null) : kuranListe();
-  if(p0 === 'kk') return window.KK ? KK.route(p1, p2, p3) : void setTimeout(guvenliRoute, 60);
+  if(p0 === 'kk') return window.KK ? KK.route(p1, p2, p3, p4) : void setTimeout(guvenliRoute, 60);
   home();
 }
 
@@ -338,6 +338,10 @@ function home(){
    </div>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Her kelimenin Türkçe okunuşu, anlamı ve kökü; günlük çalışma planı', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
+    ${k('#/kk/sozluk', '#8a4b2a', 'المُعْجَم', 'Kur’an Sözlüğü', 'Kökler ve kelimeler; her kelimenin bütün geçtiği âyetler', '1.651 kök · 4.767 kelime')}
+    ${k('#/kk/irab/1/1', '#1f4e5f', 'المُخَطَّط', 'İ‘râb çizelgeleri', 'Âyetin kelimelerini oklarla bağlayan i‘râb grafiği', 'Her âyet için')}
+    ${k('#/kk/kavram', '#2f5d50', 'المَفَاهِيم', 'Kavramlar ve tarih', 'Peygamberler, kavimler, yerler, olaylar ve geçtikleri âyetler', '')}
+    ${k('#/kk/ara', '#5d3b6b', 'البَحْث', 'Biçim araması', 'Bâb, zaman, çatı, şahıs ve i‘râba göre kelime bulma', '')}
    </div>
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}

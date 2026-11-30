@@ -51,6 +51,10 @@ const KS = {
   learned(){ const o = KS.all(); return Object.keys(o).filter(k => o[k].n >= 2) }
 };
 KK.due = () => KS.due().length;
+KK.defterde = id => KS.has(id);
+KK.defterAc = id => { KS.has(id) ? KS.del(id) : KS.add(id) };
+KK.sure = s => sure(s);
+KK.lemmas = () => lemmas();
 
 /* ---------------- ses ---------------- */
 let AU = null, SIRA = null;
@@ -66,8 +70,9 @@ function sureyiDinle(s, a){
 }
 
 /* ---------------- yönlendirme ---------------- */
-KK.route = (p1, p2, p3) => {
+KK.route = (p1, p2, p3, p4) => {
   KK.dur();
+  if(['sozluk', 'ara', 'kavram', 'irab'].includes(p1)) return window.KL ? KL.route(p1, p2, p3, p4) : void setTimeout(() => KK.route(p1, p2, p3, p4), 80);
   if(p1 === 's') return oku(+p2 || 1, +p3 || 0);
   if(p1 === 'sik') return p2 ? sikDers(+p2) : sikListe();
   if(p1 === 'test') return test(p2, p3);
@@ -104,6 +109,9 @@ async function ana(){
     <a class="md-k" style="--r:#1f4e5f" href="#/kk/liste"><span class="rk" lang="ar">السُّوَر</span><span class="ic"><b>Sûre sûre oku</b><small>Kelimeye dokun: okunuş, anlam, kök, ses</small><span class="md-mt">114 sûre · 77.429 kelime</span></span><span class="ok">›</span></a>
     <a class="md-k" style="--r:#6b4a2b" href="#/kk/sik"><span class="rk" lang="ar">الأَكْثَر</span><span class="ic"><b>Sık kelimeler yolu</b><small>En sık 300 kelime Kur’an metninin üçte ikisi</small><span class="md-mt">20’şer kelimelik dersler</span></span><span class="ok">›</span></a>
     <a class="md-k" style="--r:#5a6b2e" href="#/kk/test/calisilan"><span class="rk" lang="ar">اِخْتِبَار</span><span class="ic"><b>Alıştırma</b><small>Çalıştığın âyetlerin kelimelerinden test</small></span><span class="ok">›</span></a>
+    <a class="md-k" style="--r:#8a4b2a" href="#/kk/sozluk"><span class="rk" lang="ar">المُعْجَم</span><span class="ic"><b>Kur’an Sözlüğü</b><small>Kök ve kelimeler, bütün geçtiği âyetler</small></span><span class="ok">›</span></a>
+    <a class="md-k" style="--r:#2f5d50" href="#/kk/kavram"><span class="rk" lang="ar">المَفَاهِيم</span><span class="ic"><b>Kavramlar ve tarih</b><small>Peygamberler, kavimler, yerler, olaylar</small></span><span class="ok">›</span></a>
+    <a class="md-k" style="--r:#5d3b6b" href="#/kk/ara"><span class="rk" lang="ar">البَحْث</span><span class="ic"><b>Biçim araması</b><small>Bâb, zaman, çatı, şahıs, i‘râba göre arama</small></span><span class="ok">›</span></a>
     <a class="md-k" style="--r:#3b4a7a" href="#/kk/defter"><span class="rk" lang="ar">الدَّفْتَر</span><span class="ic"><b>Kelime defterim</b><small>Eklediğin kelimeler ve tekrar takvimi</small><span class="md-mt">${Object.keys(KS.all()).length} kelime</span></span><span class="ok">›</span></a>
    </div>
    <h2 class="md-h">Nasıl çalışılır</h2>
@@ -137,6 +145,7 @@ function ayetHtml(s, A, n, ml){
   const done = !!PR().d[s + ':' + n];
   return `<article class="kk-ay ${done ? 'done' : ''}" id="kka${n}" data-a="${n}">
    <header><span class="kk-no">${s}:${n}</span><span class="sp"></span>
+    <a class="kk-ib kk-ir" href="#/kk/irab/${s}/${n}" aria-label="İ‘râb çizelgesi" title="İ‘râb çizelgesi">إ</a>
     <button class="kk-ib" data-ses="${n}" aria-label="Âyeti dinle">▶</button>
     <button class="kk-cal ${done ? 'on' : ''}" data-cal="${n}">${done ? '✓ Çalışıldı' : 'Çalıştım'}</button></header>
    <div class="kk-ws">${A.w.map((w, i) => kelimeHtml(w, s, n, i)).join('')}<span class="kk-num" lang="ar">${toAr(n)}</span></div>
@@ -221,6 +230,8 @@ async function kelimeKart(s, a, i, d){
      <button class="pill" data-k="ses">🔊 Kelimeyi dinle</button>
      ${id >= 0 ? `<button class="pill ${var_ ? 'on' : ''}" data-k="def">${var_ ? '✓ Defterimde' : '+ Deftere ekle'}</button>` : ''}
      <button class="pill" data-k="irab">Sarf ve nahvi ›</button>
+     <a class="pill" href="#/kk/irab/${s}/${a}">İ‘râb çizelgesi ›</a>
+     ${id >= 0 ? `<a class="pill" href="#/kk/sozluk/l/${id}">Sözlükte bütün geçtiği yerler ›</a>` : ''}
      ${L && L[5] && L[5] !== `${s}:${a}:${i + 1}` ? `<button class="pill" data-k="ilk">İlk geçtiği yer (${L[5].split(':').slice(0, 2).join(':')}) ›</button>` : ''}
      <a class="pill" target="_blank" rel="noopener" href="${typeof bugLink === 'function' ? bugLink('kelime kelime ' + s + ':' + a + ':' + (i + 1), w[0] + ' — ' + w[1] + ' — ' + w[3]) : '#'}">Hata bildir</a>
     </div></div>`);
