@@ -104,7 +104,7 @@ function ana(){ust('Farsça YDS');var Q=B.sorular,son=LS.get('fyds.son',null),T=
  '<p class="destek">Bu çalışmanın reklamsız ve ücretsiz sürmesine katkıda bulunmak isterseniz <a href="https://x.com/Elmihr" target="_blank" rel="noopener">X’ten bize yazın ›</a></p>';
  mtYukle().then(function(M){var ok=LS.get('fyds.metinOk',{}),e=document.getElementById('mtAna');if(!e)return;e.innerHTML=M.alanlar.map(function(a){var L=M.metinler.filter(function(m){return m.alan===a[0]});if(!L.length)return'';var o=L.filter(function(m){return ok[m.id]}).length;return'<a href="#/alan/'+a[0]+'"><b>'+esc(a[1])+'</b><span class="fa" lang="fa" dir="rtl">'+esc(a[2])+'</span><small>'+L.length+' uzun metin'+(o?' · '+o+' okundu':'')+'</small></a>'}).join('')}).catch(function(){var e=document.getElementById('mtAna');if(e)e.innerHTML='<span class="kucuk">Metinler yüklenemedi.</span>'})}
 /* ——— Rehber ——— */
-function rehber(){ust('Sınav rehberi','#/');V.innerHTML='<div class="kart"><h2 style="margin-top:0">Sınavın yapısı</h2><p class="kucuk">Kaynak: ÖSYM 2026 e-YDS Kılavuzu ve 2019-YDS/1 Farsça temel soru kitapçığı.</p><table>'+
+function rehber(){ust('Sınav rehberi','diller.html#yds');V.innerHTML='<div class="kart"><h2 style="margin-top:0">Sınavın yapısı</h2><p class="kucuk">Kaynak: ÖSYM 2026 e-YDS Kılavuzu ve 2019-YDS/1 Farsça temel soru kitapçığı.</p><table>'+
  [['1–6','Cümlede boşluğa uygun sözcük (kelime bilgisi)'],['7–16','Cümlede boşluğa uygun yapı (dil bilgisi)'],['17–26','İki parçada numaralanmış boşluklar (2 × 5)'],['27–36','Cümle tamamlama'],['37–42','Farsça → Türkçe ve Türkçe → Farsça en yakın çeviri (3 + 3)'],['43–62','Beş parça, her birinden 4 soru (okuduğunu anlama)'],['63–67','Diyalog tamamlama'],['68–71','Anlamca en yakın cümle'],['72–75','Parçada boş bırakılan yere uygun cümle'],['76–80','Anlam bütünlüğünü bozan cümle']].map(function(r){return'<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join('')+'</table>'+
  '<h2>Puan ve süre</h2><p>80 soru, 180 dakika. Yalnız doğrular sayılır; yanlış doğruyu götürmez, boş bırakmayın. Her doğru 1,25 puandır. Farsça sınavı yalnız elektronik ortamda (e-YDS) ve yılda bir-iki kez yapılır (2026: 18 Nisan ve 17 Ekim); sonuç 5 yıl geçerlidir.</p>'+
  '<h2>Farsçada sık kurulan tuzaklar</h2><ul>'+
@@ -120,7 +120,7 @@ function rehber(){ust('Sınav rehberi','#/');V.innerHTML='<div class="kart"><h2 
  '<h2>Yazım</h2><p>Farsça metinlerde ön ekler ve çoğul/iyelik ekleri nim-fasıla (yarım boşluk) ile yazılır: <span lang="fa" class="fa">می‌شود، کتاب‌ها، خانه‌ی</span>. Ezafe yazıda çoğu zaman gösterilmez; «‑ه» ile biten kelimelerde <span lang="fa" class="fa">‑ه‌ی / ‑هٔ</span> yazılır.</p>'+
  '<h2>Resmî kaynak</h2><p>ÖSYM: <a href="https://www.osym.gov.tr" target="_blank" rel="noopener">osym.gov.tr</a> › YDS › e-YDS. Geçmiş Farsça kitapçıklarının %10’u ÖSYM’nin doküman sunucusunda yayımlanır.</p></div>'}
 /* ——— Denemeler ——— */
-function denemeler(){ust('Deneme sınavları','#/');var sn=LS.get('fyds.sonlar',{}),y=LS.get('fyds.yarim',null);
+function denemeler(){ust('Deneme sınavları','diller.html#yds');var sn=LS.get('fyds.sonlar',{}),y=LS.get('fyds.yarim',null);
  V.innerHTML='<p class="lead">Her deneme gerçek sınav düzenindedir: 80 soru, ÖSYM sırası, yanlış doğruyu götürmez. Başlarken süreli (180 dk) ya da süresiz seçersiniz; yarıda kalırsa kaldığınız yerden devam edersiniz.</p>'+
  (y&&y.n?'<p><a class="btn pri" href="#/deneme/'+(+y.n)+'">Yarıda kalan '+(+y.n)+'. denemeye devam et</a></p>':'')+
  '<div class="liste c2">'+dnler().map(function(n){var r=sn[n];return'<a href="#/deneme/'+n+'" class="'+(r?'done':'')+'"><b>'+n+'. Deneme</b><small>'+dnQ(n).length+' soru</small><span>'+(r?r.puan+' puan · '+r.dogru+'/'+r.toplam+(r.sur===false?' · süresiz':''):'Henüz çözülmedi')+'</span></a>'}).join('')+'</div>'}
@@ -154,18 +154,18 @@ function deneme(n,secim){n=+n;var Q=dnQ(n);if(!Q.length)return denemeler();clear
  TM=setInterval(function(){if(location.hash.indexOf('#/deneme/'+n)!==0){clearInterval(TM);return}if(sur&&SURE-(Date.now()-bas)<=0)return bitir();$('#saat').textContent=saat()},1000);
  goster()}
 /* ——— Konu konu ——— */
-function tipCalis(t){var T=LS.get('fyds.tip',{}),L=B.sorular.filter(function(q){return q.tip===t});if(!L.length)return go('#/');
+function tipCalis(t){var T=LS.get('fyds.tip',{}),L=B.sorular.filter(function(q){return q.tip===t});if(!L.length)return dillere();
  L.sort(function(a,b){var x=T[a.id]||[0,0],y=T[b.id]||[0,0];return(x[0]+x[1]?x[0]-x[1]+1:0)-(y[0]+y[1]?y[0]-y[1]+1:0)||Math.random()-.5});
  var i=0,dog=0;
- function g(){if(i>=L.length){ust(TIP[t][0],'#/');V.innerHTML='<div class="kart"><div class="skor">'+dog+'/'+L.length+'</div><p style="text-align:center">Bu türdeki bütün soruları çözdün.</p><div class="nav"><a class="btn" href="#/">Ana sayfa</a><button class="btn pri" id="yine">Baştan</button></div></div>';$('#yine').onclick=function(){tipCalis(t)};return}
-  var q=L[i];ust(TIP[t][0],'#/');
+ function g(){if(i>=L.length){ust(TIP[t][0],'diller.html#yds');V.innerHTML='<div class="kart"><div class="skor">'+dog+'/'+L.length+'</div><p style="text-align:center">Bu türdeki bütün soruları çözdün.</p><div class="nav"><a class="btn" href="#/">Ana sayfa</a><button class="btn pri" id="yine">Baştan</button></div></div>';$('#yine').onclick=function(){tipCalis(t)};return}
+  var q=L[i];ust(TIP[t][0],'diller.html#yds');
   V.innerHTML='<div class="kucuk">'+(i+1)+' / '+L.length+' · '+dog+' doğru</div><div class="kart">'+soruHTML(q)+'<div class="opts">'+q.k.map(function(x,k){return'<button data-k="'+k+'"><span class="h">'+HARF[k]+'</span>'+sikHTML(x)+'</button>'}).join('')+'</div><div id="sonuc"></div></div>';
   $$('.opts button').forEach(function(b){b.onclick=function(){var k=+b.dataset.k,ok=k===q.d,T=LS.get('fyds.tip',{}),s=T[q.id]||[0,0];s[ok?0:1]++;T[q.id]=s;LS.set('fyds.tip',T);if(ok)dog++;
    $$('.opts button').forEach(function(x,j){x.disabled=true;if(j===q.d)x.classList.add('dc');else if(j===k)x.classList.add('yc')});
    $('#sonuc').innerHTML='<p><b style="color:var('+(ok?'--ok':'--bad')+')">'+(ok?'Doğru.':'Yanlış. Doğru cevap '+HARF[q.d]+'.')+'</b></p>'+acHTML(q,k)+'<div class="nav"><span></span><button class="btn pri" id="ileri">Sonraki ›</button></div>';$('#ileri').onclick=function(){i++;g()}}})}
  g()}
 /* ——— Kelime kartları ——— */
-function kelime(){var L=(B.kelime||[]).slice(),K=LS.get('fyds.kart',{});ust('Kelime kartları','#/');if(!L.length){V.innerHTML='<p class="lead">Kelime yok.</p>';return}
+function kelime(){var L=(B.kelime||[]).slice(),K=LS.get('fyds.kart',{});ust('Kelime kartları','diller.html#yds');if(!L.length){V.innerHTML='<p class="lead">Kelime yok.</p>';return}
  L.sort(function(a,b){return(K[a[0]]||0)-(K[b[0]]||0)||Math.random()-.5});var S=L.slice(0,20),i=0,bil=0;
  function g(){if(i>=S.length){V.innerHTML='<div class="kart"><div class="skor">'+bil+'/'+S.length+'</div><p style="text-align:center">Bilemediklerin sonraki turda önce gelir.</p><div class="nav"><a class="btn" href="#/">Ana sayfa</a><button class="btn pri" id="yine">Yeni 20 kart</button></div></div>';$('#yine').onclick=kelime;return}
   var w=S[i],acik=false;V.innerHTML='<div class="prog"><i style="width:'+Math.round(100*i/S.length)+'%"></i></div><div class="fk" id="fk"><div class="fa" lang="fa" dir="rtl">'+esc(w[0])+'</div><div class="tr" id="tr" style="visibility:hidden">'+esc(w[1])+'</div><div class="kucuk" id="ip">Anlamını düşün, sonra karta dokun</div></div><div class="nav" id="kb" style="visibility:hidden"><button class="btn" id="hayir">Bilemedim</button><button class="btn pri" id="evet">Bildim</button></div>';
@@ -173,9 +173,9 @@ function kelime(){var L=(B.kelime||[]).slice(),K=LS.get('fyds.kart',{});ust('Kel
   $('#hayir').onclick=function(){K[w[0]]=0;LS.set('fyds.kart',K);i++;g()};$('#evet').onclick=function(){K[w[0]]=(K[w[0]]||0)+1;LS.set('fyds.kart',K);bil++;i++;g()}}
  g()}
 /* ——— Okuma metinleri ——— */
-function alanSayfa(id){mtYukle().then(function(M){var a=M.alanlar.filter(function(x){return x[0]===id})[0];if(!a)return go('#/');var ok=LS.get('fyds.metinOk',{}),L=M.metinler.filter(function(m){return m.alan===id});ust(a[1],'#/');
+function alanSayfa(id){mtYukle().then(function(M){var a=M.alanlar.filter(function(x){return x[0]===id})[0];if(!a)return dillere();var ok=LS.get('fyds.metinOk',{}),L=M.metinler.filter(function(m){return m.alan===id});ust(a[1],'diller.html#yds');
  V.innerHTML='<h1 class="fa" lang="fa" dir="rtl" style="text-align:center;color:var(--gold);margin:4px 0 12px">'+esc(a[2])+'</h1><div class="liste">'+L.map(function(m){return'<a href="#/metin/'+m.id+'" class="'+(ok[m.id]?'done':'')+'"><b class="fa" lang="fa" dir="rtl" style="font-size:19px">'+esc(m.fa_baslik)+'</b><small>'+esc(m.baslik)+'</small><span>'+m.seviye+' · '+m.kelime+' kelime · '+m.sorular.length+' soru'+(ok[m.id]?' · okundu':'')+'</span></a>'}).join('')+'</div>'})}
-function metinSayfa(id){mtYukle().then(function(M){var m=M.metinler.filter(function(x){return x.id===id})[0];if(!m)return go('#/');var trG=LS.get('fyds.metinTr',false);ust(m.baslik,'#/alan/'+m.alan);
+function metinSayfa(id){mtYukle().then(function(M){var m=M.metinler.filter(function(x){return x.id===id})[0];if(!m)return dillere();var trG=LS.get('fyds.metinTr',false);ust(m.baslik,'diller.html#yds');
  window.__mtSoz={};m.sozluk.forEach(function(x){window.__mtSoz[x[0]]=x[1]});
  V.innerHTML='<div class="kucuk">'+m.seviye+' · '+m.kelime+' kelime</div><h1 class="fa" lang="fa" dir="rtl" style="font-size:26px;margin:6px 0 10px">'+esc(m.fa_baslik)+'</h1>'+
  '<label class="kucuk" style="display:block;margin-bottom:10px"><input type="checkbox" id="mtr"'+(trG?' checked':'')+'> Türkçesini göster</label>'+
@@ -189,8 +189,10 @@ function metinSayfa(id){mtYukle().then(function(M){var m=M.metinler.filter(funct
   d.querySelector('.sn').innerHTML='<div class="dayanak"><b style="color:var('+(ok?'--ok':'--bad')+')">'+(ok?'Doğru.':'Yanlış; doğru cevap '+HARF[q.d]+'.')+'</b> Metindeki dayanak: <span class="fa" lang="fa" dir="rtl">'+esc(q.a)+'</span></div>';
   $('#mtSkor').textContent=dog+' / '+cev+' doğru';if(cev===m.sorular.length){var o=LS.get('fyds.metinOk',{});o[id]=1;LS.set('fyds.metinOk',o)}}})})})}
 function go(h){location.hash=h}
+/* Farsça YDS ana sayfası artık Diller › YDS’de; eski ana sayfa açılmaz. */
+function dillere(){try{localStorage.setItem('diller.yds',JSON.stringify('fa'))}catch(e){}location.replace('diller.html#yds')}
 function yol(){var h=location.hash.replace(/^#\/?/,'').split('/');clearInterval(TM);
- yukle().then(function(){if(h[0]==='deneme')return h[1]?deneme(h[1]):denemeler();if(h[0]==='tip'&&TIP[h[1]])return tipCalis(h[1]);if(h[0]==='kelime')return kelime();if(h[0]==='rehber')return rehber();if(h[0]==='alan')return alanSayfa(h[1]);if(h[0]==='metin')return metinSayfa(h[1]);ana()})
+ yukle().then(function(){if(h[0]==='deneme')return h[1]?deneme(h[1]):denemeler();if(h[0]==='tip'&&TIP[h[1]])return tipCalis(h[1]);if(h[0]==='kelime')return kelime();if(h[0]==='rehber')return rehber();if(h[0]==='alan')return dillere();if(h[0]==='metin')return metinSayfa(h[1]);dillere()})
  .catch(function(){V.innerHTML='<p class="lead">Soru bankası yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'})}
 addEventListener('hashchange',yol);yol();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});

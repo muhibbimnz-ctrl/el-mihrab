@@ -384,7 +384,7 @@ function vezinOyunu(){
 /* ---- kitap tanıtım ekranı ---- */
 function kitap(id){
   const b = BOOKS.find(x => x.id === id); if(!b) return home();
-  const T = b.tanitim, hedef = b.durum !== 'hazir' ? null : id === 'emsile' ? '/emsile' : id === 'kuran' ? '/kuran' : id === 'yds' ? '/yds' : id === 'modern' ? '/modern' : '/oku/' + id;
+  const T = b.tanitim, hedef = b.durum !== 'hazir' ? null : id === 'emsile' ? '/emsile' : id === 'kuran' ? '/kuran' : id === 'yds' ? 'diller.html#yds' : id === 'modern' ? '/modern' : '/oku/' + id;
   const seen = LS.get('medrese.tanitim', {});
   V.innerHTML = bar(b.ad, ['sarf','nahiv'].includes(b.yol) ? '/yol/' + b.yol : '/') + `<div class="wrap"><div class="intro"><div class="intro-ar" lang="ar">${b.ar}</div><h1>${b.ad}</h1><div class="yolt">${YOL[b.yol][0]}</div>
     <dl><dt>Müellif ve dönem</dt><dd>${T.muellif}</dd><dt>Bu kitaptan maksat</dt><dd>${T.amac}</dd><dt>Nasıl çalışılır</dt><dd>${T.yontem}</dd></dl>
@@ -486,9 +486,9 @@ function alistirma(opt){
   let i = 0, dogru = 0;
   const title = opt.title || (opt.scope === 'tekrar' ? 'Bugünün tekrarı' : opt.scope === 'yanlis' ? 'Yanlışlarım' : 'Emsile alıştırması');
   const next = () => {
-    if(i >= ids.length){ V.innerHTML = bar(title, '/') + `<div class="wrap"><div class="empty"><div class="score">${dogru} / ${ids.length}</div><p>${dogru === ids.length ? 'Mükemmel.' : 'Yanlışlar “Yanlışlarım” listesine ve tekrar takvimine eklendi.'}</p><a class="btn pri" href="#/emsile/alistirma" onclick="setTimeout(route)">Yeni set</a> <a class="btn" href="#/">Medrese</a></div></div>`; rozetKontrol(); return }
+    if(i >= ids.length){ V.innerHTML = bar(title, opt.geri || '/') + `<div class="wrap"><div class="empty"><div class="score">${dogru} / ${ids.length}</div><p>${dogru === ids.length ? 'Mükemmel.' : 'Yanlışlar “Yanlışlarım” listesine ve tekrar takvimine eklendi.'}</p><a class="btn pri" href="#/emsile/alistirma" onclick="setTimeout(route)">Yeni set</a> <a class="btn" href="#/">Medrese</a></div></div>`; rozetKontrol(); return }
     const q = makeQ(ids[i]); if(!q){ i++; return next() }
-    V.innerHTML = bar(title, '/') + `<div class="wrap"><div class="prog"><i style="width:${i / ids.length * 100}%"></i></div><div class="q"><div class="qn">${i + 1} / ${ids.length} · ${TAGS[q.tag] || (String(q.tag).startsWith('kitap:') ? ((BOOKS.find(b => b.id === q.tag.slice(6)) || {}).ad || '') : '')}</div>
+    V.innerHTML = bar(title, opt.geri || '/') + `<div class="wrap"><div class="prog"><i style="width:${i / ids.length * 100}%"></i></div><div class="q"><div class="qn">${i + 1} / ${ids.length} · ${TAGS[q.tag] || (String(q.tag).startsWith('kitap:') ? ((BOOKS.find(b => b.id === q.tag.slice(6)) || {}).ad || '') : '')}</div>
       ${q.kelime ? `<div class="qw" lang="ar">${q.kelime}</div>` : ''}<div class="qs">${q.soru}</div>
       <div class="opts">${q.secenek.map((o, k) => `<button data-k="${k}">${o.t}</button>`).join('')}</div><div class="qa"></div></div></div>`;
     $$('.opts button').forEach(b => b.onclick = () => {
@@ -764,22 +764,26 @@ function ydsSoruHTML(q){
   const pas = P ? `<div class="pas" lang="${ar ? 'ar' : 'tr'}"${ar ? ` data-p="${esc(q.p)}"` : ''}>${(ar ? arMetin(P) : esc(P)).replace(/\((\d+)\)/g, '<b class="pn">($1)</b>').replace(/\n/g, '<br>')}</div>` : '';
   return `<div class="ydst">${esc(YDS_TIP[q.tip][1])}</div>${pas}<div class="${qa ? 'qar' : 'qtr'}" ${qa ? 'lang="ar"' : ''}>${(qa ? esc(q.q).replace(/[\u0621-\u064A][\u0621-\u0652\u0670\u0640]*/g, '<span class="w">$&</span>') : esc(q.q)).replace(/----/g, '<span class="bos">-----</span>').replace(/\n/g, '<br>')}</div>`;
 }
+/* YDS Arapça’nın ana sayfası artık Diller › YDS’de; eski ana sayfa açılmaz, oraya yönlendirir. */
+function ydsDillere(){ try{ localStorage.setItem('diller.yds', JSON.stringify('ar')) }catch(e){} location.replace('diller.html#yds') }
 async function yds(p1, p2){
   V.innerHTML = bar('YDS Arapça', 'diller.html#yds') + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
   try{ await ydsYukle() }catch(e){ V.querySelector('.lead').textContent = 'Soru bankası yüklenemedi.'; return }
   const Q = YDSB.sorular, S = SRS.all(), ORN = !!YDSB.ornek;
   if(ORN){ if(p1 === 'kilit' || p1 === 'tip' || p1 === 'kelime' || p1 === 'tema' || p1 === 'haber' || (p1 === 'deneme' && p2 && +p2 !== 1)) return ydsKilit();
     if(p1 === 'metin'){ await modYukle().catch(() => null); if(p2 !== ydsAcikMetin()) return ydsKilit('Okuma metni') } }
-  if(p1 === 'tip') return alistirma({ ids: shuffle(Q.filter(q => q.tip === p2).map(q => 'yds|' + q.id)), title: 'YDS · ' + YDS_TIP[p2][0] });
+  if(p1 === 'tip') return alistirma({ ids: shuffle(Q.filter(q => q.tip === p2).map(q => 'yds|' + q.id)), title: 'YDS · ' + YDS_TIP[p2][0], geri: 'diller.html#yds' });
   if(p1 === 'deneme') return p2 ? ydsDeneme(p2) : ydsDenemeler();
-  if(p1 === 'kelime') return kartlar((YDSB.kelime || []), 'YDS kelime kartları', '/yds');
+  if(p1 === 'kelime') return kartlar((YDSB.kelime || []), 'YDS kelime kartları', 'diller.html#yds');
   if(p1 === 'rehber') return ydsRehber();
-  if(p1 === 'metin'){ await modYukle(); const mm = MOD.metinler.find(x => x.id === p2); return modMetin(p2, mm && mm.alan ? '/yds/alan/' + mm.alan : '/yds') }
-  if(p1 === 'alan'){ await modYukle(); const a = (MOD.alanlar || []).find(x => x[0] === p2); if(!a) return go('/yds');
+  if(p1 === 'metin'){ await modYukle(); const mm = MOD.metinler.find(x => x.id === p2); return modMetin(p2, 'diller.html#yds') }
+  if(p1 === 'alan'){ ydsDillere(); return }
+  if(p1 === 'alan-eski'){ await modYukle(); const a = (MOD.alanlar || []).find(x => x[0] === p2); if(!a) return ydsDillere();
     const L = MOD.metinler.filter(m => m.alan === p2);
     V.innerHTML = bar(a[1], '/yds') + `<div class="wrap"><h1 lang="ar" class="mh1" style="text-align:center">${esc(a[2])}</h1><div class="mlist">${L.map(m => `<a href="#/yds/metin/${m.id}" class="${LS.get('medrese.modOk', {})[m.id] ? 'done' : ''}"><span class="sv">${ORN && m.id !== ydsAcikMetin() ? '🔒 ' : ''}${esc(m.seviye)}</span><b lang="ar">${esc(m.ar_baslik)}</b><span>${esc(m.baslik)}</span><small>${m.ar.join(' ').split(/\s+/).length} kelime · ${m.sorular.length} soru</small></a>`).join('')}</div></div>`; return }
-  if(p1 === 'tema'){ await modYukle(); const tm = MOD.kelime[+p2]; return kartlar(tm.liste, tm.tema, '/yds') }
-  if(p1 === 'haber'){ await modYukle(); return modHaber('/yds') }
+  if(p1 === 'tema'){ await modYukle(); const tm = MOD.kelime[+p2]; return kartlar(tm.liste, tm.tema, 'diller.html#yds') }
+  if(p1 === 'haber'){ await modYukle(); return modHaber('diller.html#yds') }
+  if(!p1 || p1 === 'kilit'){ ydsDillere(); return }
   await modYukle().catch(() => null);
   const acc = t => { const ks = Q.filter(q => q.tip === t).map(q => 'yds|' + q.id).filter(k => S[k]); const o = ks.reduce((n, k) => n + S[k].ok, 0), b = ks.reduce((n, k) => n + S[k].bad, 0); return o + b ? `%${Math.round(o / (o + b) * 100)} doğru` : 'başlanmadı' };
   const son = LS.get('medrese.ydsSon', null), TP = YDSB.toplam || {}, kl = ORN ? ' · üyelikle' : '';
@@ -796,7 +800,7 @@ async function yds(p1, p2){
    <p class="taslak">Sorular ÖSYM YDS Arapça sınavının yapısına göre hazırlanmıştır. Gerçek çıkmış sorular için ÖSYM’nin yayımladığı kitapçıklara bakınız.</p>${YDS_UCRETSIZ ? `<p class="ydsdes">Bu bölüm uzun bir emeğin ürünü ve şimdilik herkese açık. Bu çalışmanın reklamsız ve ücretsiz sürmesine katkıda bulunmak isterseniz <a href="https://x.com/Elmihr" target="_blank" rel="noopener">X’ten bize yazın ›</a></p>` : ''}</div>`;
 }
 function ydsRehber(){
-  V.innerHTML = bar('YDS rehberi', '/yds') + `<div class="wrap"><div class="rehber">
+  V.innerHTML = bar('YDS rehberi', 'diller.html#yds') + `<div class="wrap"><div class="rehber">
   <h2>Sınavın yapısı (ÖSYM YDS Arapça)</h2>
   <table class="kwt"><tr><th>1–6</th><td>Cümlede boşluğa uygun sözcük (kelime bilgisi)</td></tr><tr><th>7–16</th><td>Cümlede boşluğa uygun sözcük/ifade (dilbilgisi: harf-i cerler, bağlaçlar, fiil kipleri, i‘râb)</td></tr>
   <tr><th>17–26</th><td>İki parçada numaralanmış boşluklar (cloze test)</td></tr><tr><th>27–36</th><td>Cümle tamamlama</td></tr><tr><th>37–42</th><td>Arapça → Türkçe ve Türkçe → Arapça en yakın çeviri</td></tr>
@@ -818,7 +822,7 @@ const ydsDn = () => [...new Set(YDSB.sorular.map(q => q.dn || 1))].sort((a, b) =
 const ydsDQ = n => YDSB.sorular.filter(q => (q.dn || 1) === n).map((q, k) => [q, k]).sort((x, y) => (YDS_SIRA.indexOf(x[0].tip) - YDS_SIRA.indexOf(y[0].tip)) || (x[1] - y[1])).map(x => x[0]);
 function ydsDenemeler(){
   const sn = LS.get('medrese.ydsSonlar', {}), yar = LS.get('medrese.ydsD', null);
-  V.innerHTML = bar('Deneme sınavları', '/yds') + `<div class="wrap"><p class="lead">Her deneme gerçek sınav düzenindedir: 80 soru, yanlış doğruyu götürmez. Başlarken süreli (180 dakika) ya da süresiz çözmeyi seçersiniz. Sınav yarıda kalırsa kaldığınız yerden devam edersiniz.</p>
+  V.innerHTML = bar('Deneme sınavları', 'diller.html#yds') + `<div class="wrap"><p class="lead">Her deneme gerçek sınav düzenindedir: 80 soru, yanlış doğruyu götürmez. Başlarken süreli (180 dakika) ya da süresiz çözmeyi seçersiniz. Sınav yarıda kalırsa kaldığınız yerden devam edersiniz.</p>
     ${yar && yar.n ? `<p><a class="btn pri" href="#/yds/deneme/${+yar.n}">Yarıda kalan ${+yar.n}. denemeye devam et</a></p>` : ''}
     <div class="dnl">${ydsDn().map(n => { const r = sn[n], k = ydsDQ(n).length; return `<a href="#/yds/deneme/${n}" class="${r ? 'done' : ''}"><b>${n}. Deneme</b><small>${k} soru</small><span>${r ? `${esc(String(r.puan))} puan · ${+r.dogru}/${+r.toplam}${r.sur === false ? ' · süresiz' : ''}` : 'Henüz çözülmedi'}</span></a>` }).join('')}${YDSB.ornek ? Array.from({ length: Math.max(0, ((YDSB.toplam || {}).deneme || 1) - 1) }, (_, i) => `<a href="#/yds/deneme/${i + 2}" class="kilitli"><b>${i + 2}. Deneme</b><small>80 soru</small><span>🔒 Üyelikle açılır</span></a>`).join('') : ''}</div></div>`;
 }

@@ -229,14 +229,17 @@ a{color:var(--accent)}
 .nmm-vk{display:flex;align-items:baseline;gap:8px;width:100%;border:0;border-bottom:1px solid var(--line);background:none;padding:10px 2px;font:inherit;color:var(--ink2);text-align:left;cursor:pointer}
 .nmm-vk b{font-family:var(--disp);font-size:22px;color:var(--accent)}.nmm-vk span{font-size:13.5px;color:var(--muted)}.nmm-vk i{margin-left:auto;font-style:normal;color:var(--muted)}
 .nmm-gb{font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin:22px 2px 4px}
-.nmm-g{display:grid;grid-template-columns:repeat(4,1fr);gap:6px 2px}
-.ni{border:0;background:none;padding:12px 2px 8px;display:flex;flex-direction:column;align-items:center;gap:9px;color:var(--ink2);font:inherit;cursor:pointer;border-radius:16px;-webkit-tap-highlight-color:transparent}
-.ni:active{background:color-mix(in srgb,var(--accent) 9%,transparent)}
-.ni svg{width:34px;height:34px;color:var(--accent);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.ni span{font-size:14px;line-height:1.2;text-align:center;color:var(--ink2)}
+.nmm-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.ni{position:relative;border:1px solid var(--line);background:var(--card);padding:16px 6px 13px;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--ink2);font:inherit;cursor:pointer;border-radius:14px;-webkit-tap-highlight-color:transparent;box-shadow:0 1px 0 color-mix(in srgb,var(--gold) 22%,transparent);transition:border-color .15s,transform .15s}
+.ni::after{content:"";position:absolute;left:30%;right:30%;top:-1px;height:2px;border-radius:2px;background:color-mix(in srgb,var(--gold) 55%,transparent)}
+.ni:hover{border-color:var(--line2)}.ni:active{transform:scale(.97);background:color-mix(in srgb,var(--accent) 6%,var(--card))}
+.ni i{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);background:color-mix(in srgb,var(--goldSoft) 55%,transparent)}
+.ni svg{width:27px;height:27px;color:var(--accent);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ni span{font-family:var(--serif);font-size:13.5px;line-height:1.25;text-align:center;color:var(--ink)}
 .ni.hide,.nmm-gb.hide{display:none}
 .nmm-yok{color:var(--muted);text-align:center;padding:26px 0}
-@media(min-width:560px){.nmm-g{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:560px){.nmm-g{grid-template-columns:repeat(4,1fr);gap:12px}}
+@media(min-width:900px){.nmm-g{grid-template-columns:repeat(5,1fr)}}
 .vk-in{padding:10px 16px 30px}
 #vakit .pt{background:none;border:0;padding:0}
 #vakit .pt .nx{margin:10px 0 14px}#vakit .pt .nx b{font-size:44px}
@@ -1334,10 +1337,10 @@ const NA={kuran:kuranAc,tefsir:()=>{if(window.kuranDirase)window.kuranDirase();e
  vakit:openVakit,kible:'kible',kaza:'kaza',cami:'cami',zikir:'zikir',delail:'delail',nasihat:'nasihat',ozel:'ozel',hac:'hac',canli:()=>izAc('canli'),hutbe:()=>izAc('hutbe'),hikaye:()=>izAc('hikaye'),
  soru:'soru',fikih:()=>{location.href='fikih.html?ilmihal'},haber:'haber',cocuk:'cocuk',diller:'diller',farsca:'farsca',ingilizce:'ingilizce',encocuk:()=>{location.href='cocuk.html#en'},arcocuk:()=>{location.href='cocuk.html#ar'}};
 function nmMenu(){const G=$('#nmG');if(G.dataset.ok)return;G.dataset.ok=1;
-  G.innerHTML=NMG.map(([g,L])=>`<div class="nmm-gb">${esc(trS(g))}</div><div class="nmm-g">${L.map(([k,ad,an])=>`<button class="ni" data-k="${k}" data-a="${esc((ad+' '+an).toLocaleLowerCase('tr'))}"><svg viewBox="0 0 24 24">${NI[k]}</svg><span>${esc(trS(ad))}</span></button>`).join('')}</div>`).join('')+'<div class="nmm-yok hide" id="nmYok">Sonuç yok</div>';
+  G.innerHTML=`<div class="nmm-g">${NMG.map(([g,L])=>L.map(([k,ad,an])=>`<button class="ni" data-k="${k}" data-a="${esc((ad+' '+an).toLocaleLowerCase('tr'))}"><i><svg viewBox="0 0 24 24">${NI[k]}</svg></i><span>${esc(trS(ad))}</span></button>`).join('')).join('')}</div><div class="nmm-yok hide" id="nmYok">Sonuç yok</div>`;
   $$('.ni',G).forEach(b=>b.onclick=()=>{const a=NA[b.dataset.k];if(typeof a==='function')a();else location.href=a+'.html'});
   const A=$('#nmAra');A.oninput=()=>{const q=A.value.trim().toLocaleLowerCase('tr');let top=0;
-    $$('.nmm-g',G).forEach(g=>{let n=0;$$('.ni',g).forEach(b=>{const v=!q||b.dataset.a.split(' ').some(w=>w.startsWith(q))||b.dataset.a.includes(q);b.classList.toggle('hide',!v);if(v)n++});g.previousElementSibling.classList.toggle('hide',!n);top+=n});
+    $$('.nmm-g',G).forEach(g=>{let n=0;$$('.ni',g).forEach(b=>{const v=!q||b.dataset.a.split(' ').some(w=>w.startsWith(q))||b.dataset.a.includes(q);b.classList.toggle('hide',!v);if(v)n++});top+=n});
     $('#nmYok').classList.toggle('hide',top>0)}}
 async function nmVakit(){const b=$('#nmVk');if(!b)return;b.onclick=openVakit;const loc=LS.get('mihrab.loc',null);
   if(!loc){b.innerHTML=`<b>Ezan vakti</b><span>Konumunu seç</span><i>›</i>`;return}
