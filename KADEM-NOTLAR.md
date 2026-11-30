@@ -386,3 +386,17 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - Kullanılmış konular (tekrar etme): ihtisas-1/2 ve ilcemuftu-1 sorularının köklerine `data/kadem/deneme/` dosyalarından bak.
 
 - Yazım kuralı (kullanıcı): sorular zor, müfredata ve gerçek sınav kalıbına uygun; deneme_yaz.py denetimi: kolay ≤%10, zor ≥%40, öncüllü ≥%13, her yanlış şık açıklaması ≥15 harf. Akış: kaynak.txt → deneme_yaz.py → sirala.py → dengele.py → kontrol.py → harita.py → yay.sh.
+
+## 28. oturum — 30 Kasım 2026 (Farsça YDS)
+- **Kullanıcı kararı:** Farsça YDS Kadem’de DEĞİL; Farsça bölümünde ayrı kutucuk (**farsca.html › “Farsça YDS”** → `farsca-yds.html`). YDS Arapça’ya ne yapıldıysa (denemeler, kelime kartları, rehber, okuma metinleri, kelime temaları, konu konu çalışma) Farsça YDS’ye de yapılacak. Kadem’e geçici eklenen `ydsfarsca` sınavı silindi.
+- **ÖSYM’den doğrulanan biçim:** 2026 e-YDS kılavuzu: 80 soru, 180 dk, yalnız doğrular sayılır; Farsça yalnız e-YDS (2026/3: 18 Nisan, 2026/11: 17 Ekim). Dağılım (2019-YDS/1 Farsça %10 kitapçığı): 1–6 kelime · 7–16 dil bilgisi · 17–26 cloze (2×5) · 27–36 cümle tamamlama · 37–42 çeviri (3 Fa→Tr, 3 Tr→Fa) · 43–62 okuma (5 parça × 4) · 63–67 diyalog · 68–71 yakın anlam · 72–75 paragraf tamamlama · 76–80 anlam bütünlüğünü bozan. (2016’da diyalog 4, yakın anlam 5 idi.) YDS Arapça’daki 4+4+3+3+3+3 okuma düzeni Farsça’da kullanılmadı.
+- **Veri:** `data/yds-fa/banka.json` {pasajlar, sorular[{id fdN-NN, tip, dn, z, p?, q, k[5], d, a, ac[5]}], kelime[[fa,tr]], sozluk{}}. Her şıkkın ayrı açıklaması (`ac`) var (Arapça bankada yok).
+- **Üretici:** `python3 tools/yds-fa/deneme_yaz.py kaynak.txt N` (biçim dosyanın başında; `¦` = nim-fasıla ZWNJ, ي/ك → ی/ک; dağılım, 5×4 okuma, 2×5 cloze, kolay ≤8, zor ≥52, açıklama ≥15 harf denetimi; doğru şıklar 16’şar; I–V şıkları sabit). Kaynak metinler depo dışında /home/claude/src/yfN.txt.
+- **Sayfa:** `farsca-yds.html` (tek dosya): ana sayfa, denemeler (süreli/süresiz, soru haritası, yarıda kalanı sürdürme `fyds.yarim`), sonuç (tür bazında, açıklamalı cevap anahtarı), konu konu çalışma (anında doğru/yanlış + bütün şık açıklamaları), kelime kartları, sınav rehberi; parçalarda kelimeye dokununca anlam (banka kelime/sözlük) + Ferheng bağlantısı (`sozluk.html?dil=fa&q=`). sw.js: `data/yds-fa` önce ağdan.
+- **Kadem’de kalan küçük iyileştirmeler:** kadem.html soru kökü/şıklarda Arapça-Farsça satırlar sağdan sola (`kokH`, `yon`); konusuz ama denemesi olan sınav sayfası; tools/kadem/sirala.py ve dengele.py I–V şıklarını sabit tutuyor; deneme_yaz.py `%` parça bloğu.
+- **Yazılan denemeler:** 1–4 (320 soru; her biri 56 zor, 24 orta, 0 kolay; 30’ar kelime kartı).
+- Kullanılmış okuma konuları: D1 Firdevsî, uyku-bellek, Nizâmiyeler, İran halısı, Tahran kirliliği · D2 Hâfız falı, Persepolis, Bîrûnî, kâğıt-ekran okuma, Nakş-ı Cihan · D3 İbn Sînâ Kânûn, Mevlânâ’nın göçü, Bam depremi, Harvard mutluluk araştırması, Hazar mersin balığı · D4 Tûsî-Merâga, Asya çitası, Mantıku’t-tayr, uzaktan çalışma, Sibirya turnası “Ümid”. Cloze: Gülistan, kanat · Hayyâm, hefrengi kaşı · Tebriz çarşısı, Yeldâ · Nizâmî Hamse, Gîlân pirinci.
+
+### KALDIĞIM YER (28. oturum)
+- Sıradaki: **Farsça YDS 5–10. denemeler** (kullanıcı 10 deneme istedi). Aynı biçim; yeni okuma/cloze/bozan konuları seç (yukarıdaki listeyi tekrarlama).
+- Sonra YDS Arapça ile eşitlemek için: Farsça YDS’ye okuma metinleri (alan alan uzun metinler; farsca.html’deki akademik/İslami metinlerden ayrı), kelime temaları, parça sözlükleri (`sozluk` alanı) ve “Haber Farsçası” rehberi.
