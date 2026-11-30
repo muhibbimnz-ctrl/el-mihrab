@@ -222,6 +222,7 @@ a{color:var(--accent)}
 .nm-in{flex:1;overflow-y:auto;padding:14px 14px 24px;max-width:720px;width:100%;margin:0 auto}
 #namaz{top:0;z-index:45;background:var(--bg)}
 .nmm{padding:6px 16px 28px}
+#gDevam{display:none!important}
 .nmm-h{display:flex;align-items:center;gap:6px;margin:4px 0 12px}.nmm-h .ib{margin-left:-8px}
 .nmm-h h1{margin:0;font-family:var(--disp);font-weight:700;font-size:34px;line-height:1.1;color:var(--ink);letter-spacing:-.2px}
 .nmm-ara{display:flex;align-items:center;gap:10px;background:color-mix(in srgb,var(--line) 70%,transparent);border-radius:999px;padding:11px 18px;color:var(--muted);margin-bottom:10px}
@@ -230,16 +231,14 @@ a{color:var(--accent)}
 .nmm-vk b{font-family:var(--disp);font-size:22px;color:var(--accent)}.nmm-vk span{font-size:13.5px;color:var(--muted)}.nmm-vk i{margin-left:auto;font-style:normal;color:var(--muted)}
 .nmm-gb{font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin:22px 2px 4px}
 .nmm-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
-.ni{position:relative;border:1px solid var(--line);background:var(--card);padding:16px 6px 13px;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--ink2);font:inherit;cursor:pointer;border-radius:14px;-webkit-tap-highlight-color:transparent;box-shadow:0 1px 0 color-mix(in srgb,var(--gold) 22%,transparent);transition:border-color .15s,transform .15s}
-.ni::after{content:"";position:absolute;left:30%;right:30%;top:-1px;height:2px;border-radius:2px;background:color-mix(in srgb,var(--gold) 55%,transparent)}
-.ni:hover{border-color:var(--line2)}.ni:active{transform:scale(.97);background:color-mix(in srgb,var(--accent) 6%,var(--card))}
-.ni i{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);background:color-mix(in srgb,var(--goldSoft) 55%,transparent)}
-.ni svg{width:27px;height:27px;color:var(--accent);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.ni span{font-family:var(--serif);font-size:13.5px;line-height:1.25;text-align:center;color:var(--ink)}
+.ni{position:relative;border:1px solid color-mix(in srgb,var(--gold) 30%,var(--line));background:linear-gradient(180deg,var(--card) 0%,color-mix(in srgb,var(--goldSoft) 45%,var(--card)) 100%);padding:16px 6px 13px;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--ink2);font:inherit;cursor:pointer;border-radius:16px;-webkit-tap-highlight-color:transparent;box-shadow:0 1px 0 color-mix(in srgb,var(--gold) 25%,transparent),0 6px 14px -10px color-mix(in srgb,var(--accent) 45%,transparent);transition:border-color .15s,transform .15s}
+.ni:hover{border-color:color-mix(in srgb,var(--gold) 60%,var(--line))}.ni:active{transform:scale(.97)}
+.ni i{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--accent) 78%,#fff) 0%,var(--accent) 55%,color-mix(in srgb,var(--accent) 70%,#000) 100%);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--gold) 70%,transparent),0 3px 8px -3px color-mix(in srgb,var(--accent) 60%,transparent)}
+.ni svg{width:26px;height:26px;color:#f3dfa8;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ni span{font-family:var(--serif);font-size:13.5px;line-height:1.25;text-align:center;color:var(--ink);font-weight:600}
 .ni.hide,.nmm-gb.hide{display:none}
 .nmm-yok{color:var(--muted);text-align:center;padding:26px 0}
 @media(min-width:560px){.nmm-g{grid-template-columns:repeat(4,1fr);gap:12px}}
-@media(min-width:900px){.nmm-g{grid-template-columns:repeat(5,1fr)}}
 .vk-in{padding:10px 16px 30px}
 #vakit .pt{background:none;border:0;padding:0}
 #vakit .pt .nx{margin:10px 0 14px}#vakit .pt .nx b{font-size:44px}
@@ -742,7 +741,7 @@ html.web #home #hDiller b{font-size:22px!important}
     <div class="nmm-h"><button class="ib" id="nmX" title="Ana sayfa"></button><h1>Namaz ve Kur'an</h1></div>
     <label class="nmm-ara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="nmAra" type="search" placeholder="Ara" autocomplete="off"></label>
     <button class="nmm-vk" id="nmVk"></button>
-    <div id="gDevam" class="nmdv"></div>
+    <div id="gDevam" class="nmdv" hidden></div>
     <div id="nmG"></div>
     <div class="offs"><a href="#" id="hOff">⬇ İnternetsiz kullanım için indir</a> <span class="note" id="hOffI"></span></div>
   </div>
@@ -1325,7 +1324,7 @@ const NI={
 const NMG=[["Kur'an",[['kuran',"Kur'ân-ı Kerîm",'mushaf oku okuma sayfa'],['tefsir','Tefsirli Okuma','meal tefsir dirâset'],['dinle',"Kur'an Dinle",'tilavet kâri hafız ses'],['ogren',"Kur'an Öğren",'elifba harf tecvid'],['ezber','Ezber','hıfz hafızlık tekrar'],['hatim','Hatim Takibi','hatim cüz grup']]],
  ['Namaz',[['vakit','Ezan Vakti','namaz vakitleri imsak iftar sahur hicri takvim'],['kible','Kıble Pusulası','kıble yön pusula'],['kaza','Kaza Namazı','kaza borç takip'],['cami','Cami Bul','cami mescit harita yakın'],['zikir','Tesbihat','zikir dua sabah akşam hısnül müslim'],['delail','Delâil-i Hayrât','salavat delail'],['nasihat','Nasihatler','nasihat öğüt günün nasihati hadis âyet kitap'],['ozel','Özel Haller','kadın hayız âdet regl lohusa nifas istihaze takvim'],['hac','Hac ve Umre','hac umre ihram tavaf sa‘y arafat kâbe mekke medine']]],
  ['İzle · Dinle',[['canli','Canlı Yayın','mekke medine kabe canlı'],['hutbe','Cuma Hutbesi','hutbe diyanet cuma'],['hikaye','Hadis Hikâyeleri','video çizgi film hikâye']]],
- ['İlim · Haber',[['soru','Fetva Sor','fetva soru cevap asistan sor yapay zekâ'],['fikih','İlmihal','ilmihal fıkıh mesele abdest gusül namaz oruç zekât hac kurban'],['haber','Haberler','haber gündem ümmet dünya müslüman'],['cocuk','Çocuk Köşesi','çocuk oyun']]]];
+ ['İlim · Haber',[['soru','Fetva Sor','fetva soru cevap asistan sor yapay zekâ'],['fikih','İlmihal','ilmihal fıkıh mesele abdest gusül namaz oruç zekât hac kurban'],['haber','Haberler','haber gündem ümmet dünya müslüman'],['cocuk','Çocuk Köşesi','çocuk oyun'],['arcocuk','Arapça (Çocuk)','çocuk arapça elif ba harf 5-12 yaş'],['encocuk','İngilizce (Çocuk)','çocuk english kids ingilizce 5-12 yaş']]]];
 let kDinle=0;
 function izAc(p){const iz=$('#izle');$$('.izb',iz).forEach(b=>b.classList.toggle('hide',b.dataset.p!==p));$('#izT').textContent={hutbe:'Cuma Hutbesi',canli:'Canlı Yayın',hikaye:'Hadis Hikâyeleri'}[p];iz.classList.remove('hide');document.body.classList.add('izOn');iz.scrollTop=0;ovPush();if(p==='hutbe')hutbeVaaz();else openDiger()}
 function ovPush(){try{history.pushState({ov:1},'')}catch(e){}}
