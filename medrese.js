@@ -337,11 +337,7 @@ function home(){
     <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
    </div>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
-    ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Her kelimenin Türkçe okunuşu, anlamı ve kökü; günlük çalışma planı', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
-    ${k('#/kk/sozluk', '#8a4b2a', 'المُعْجَم', 'Kur’an Sözlüğü', 'Kökler ve kelimeler; her kelimenin bütün geçtiği âyetler', '1.651 kök · 4.767 kelime')}
-    ${k('#/kk/irab/1/1', '#1f4e5f', 'المُخَطَّط', 'İ‘râb çizelgeleri', 'Âyetin kelimelerini oklarla bağlayan i‘râb grafiği', 'Corpus’un onaylı çizelgeleri (1–8, 59–114) + diğer sûreler için otomatik')}
-    ${k('#/kk/kavram', '#2f5d50', 'المَفَاهِيم', 'Kavramlar ve tarih', 'Peygamberler, kavimler, yerler, olaylar ve geçtikleri âyetler', '')}
-    ${k('#/kk/ara', '#5d3b6b', 'البَحْث', 'Biçim araması', 'Bâb, zaman, çatı, şahıs ve i‘râba göre kelime bulma', '')}
+    ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
    </div>
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
