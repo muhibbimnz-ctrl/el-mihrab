@@ -425,7 +425,7 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **32. oturum (metinler 21–…, beşinci tur; dosya başına 4 alan × 1, ≥320 kelime, 13–15 sözlük):** yazıldıkça ✓
   - 21 ✓ saglik fa-diabet (tip 2 diyabet) · egitim fa-pish-dabestani (Perry, Heckman) · sosyal fa-peyvand-zaif (Granovetter, zayıf bağlar) · edebiyat fa-parvin (Pervin İ‘tisâmî)
   - 22 ✓ bilim fa-gps-nesbiyat (GPS ve görelilik) · cevre fa-marjan (mercan ağarması) · ekonomi fa-gheyr-rasmi (kayıt dışı ekonomi) · tarih fa-chaldoran (Çaldıran 1514)
-  - 23 din (İran’da Ramazan gelenekleri) · hukuk (Uluslararası Ceza Mahkemesi) · medya (Radyo Tahran ve Gülhâ) · sanat (İran sineması: Kiyarüstemî, Ferhâdî)
+  - 23 ✓ din fa-ramazan (İran’da Ramazan gelenekleri) · hukuk fa-divan-keyfari (Uluslararası Ceza Mahkemesi) · medya fa-golha (Radyo Tahran ve Gülhâ) · sanat fa-sinama (İran sineması: Kiyarüstemî, Mecîdî, Ferhâdî)
   - 24 felsefe (tramvay ikilemi) · psikoloji (akış/flow) · cografya (Ebyâne) · is (aile şirketleri)
 
 ## 30. oturum — 30 Kasım 2026 (Namaz ve Kur'an, Diller, İlçe Müftülüğü 2–3)
