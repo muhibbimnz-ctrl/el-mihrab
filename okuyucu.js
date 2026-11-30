@@ -266,7 +266,7 @@ async function ayetMenu(a){
     <button data-x="yer">${yerVar(k) ? '🔖 Yer iminden çıkar' : '🔖 Yer imi ekle'}</button>
     <button data-x="not">✎ ${not ? 'Notu düzenle' : 'Not ekle'}</button>
     <a href="#/kk/irab/${s}/${a}">İ‘râb çizelgesi ›</a>
-    <a href="#/kuran/${s}/${a}">Kelime kelime sarf ve nahiv ›</a>
+    <button data-x="sarf">Kelime kelime sarf ve nahiv ›</button>
     <button data-x="karsi">Mealleri karşılaştır</button>
     <button data-x="tefsir">Tefsir (Celâleyn, Müyesser)</button>
     <button data-x="kopyala">⧉ Kopyala</button>
@@ -291,6 +291,7 @@ async function ayetMenu(a){
       const out = await Promise.all(ids.map(id => KK.meal(id, s).then(d => [id, d.a[a - 1] ? d.a[a - 1].t : '']).catch(() => [id, ''])));
       x.innerHTML = out.filter(o => o[1]).map(([id, t]) => `<div class="ok-kr"><b>${E(MEAL_AD(id))}</b><p ${id.startsWith('ar.') ? 'lang="ar" dir="rtl" class="ar"' : ''}>${E(t)}</p></div>`).join('') || '<p class="knote">Yüklenemedi.</p>' }
     if(c === 'kopyala'){ const ml = M[ST().mealler[0]]; const mt = ml && ml.a[a - 1] ? ml.a[a - 1].t : ''; kop(`${metin.ar}\n${metin.ok}\n${mt}\n(${S_TR[s - 1]} ${s}:${a})`) }
+    if(c === 'sarf'){ kapat(); if(window.Kelime) Kelime.open(s, a, 0); else go(`/kuran/${s}/${a}`) }
     if(c === 'bag') kop(location.href.split('#')[0] + `#/kk/s/${s}/${a}`);
   });
 }

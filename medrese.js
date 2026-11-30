@@ -329,7 +329,7 @@ function home(){
   const due = SRS.due().length, wr = SRS.wrong().length;
   const k = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk" lang="ar">${ar}</span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
   V.innerHTML = bar('Medrese') + `<div class="wrap md-ana">
-   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Medrese usûlüyle sarf ve nahiv, Kur’an i‘râbı ve Arapça. Oku, anla, tekrar et.</p></div>
+   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Medrese usûlüyle sarf ve nahiv, kelime kelime Kur’an ve Arapça. Oku, anla, tekrar et.</p></div>
    <div class="md-gun">
     <a href="#/tekrar" class="${due ? 'var' : ''}"><b>${due}</b><span>Bugünün tekrarı</span></a>
     <a href="#/yanlislar"><b>${wr}</b><span>Yanlışlarım</span></a>
@@ -344,9 +344,7 @@ function home(){
     ${k('#/yol/nahiv', '#6b4a2b', 'النَّحْو', 'Nahiv', 'Cümlenin yapısı ve i‘râb', 'Avâmil · Âcurrûmiyye · Katru’n-nedâ')}
    </div>
    <h2 class="md-h">Arapça</h2><div class="md-l">
-    ${k('#/yds', '#3b4a7a', 'اِخْتِبَار', 'YDS Arapça', 'ÖSYM kalıbında denemeler, okuma metinleri, kelime', '30 deneme · 2400 soru')}
-    ${k('arapca.html?medrese=1', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Sesli dersler, hikâyeler ve haber Arapçası', '')}
-    ${k('sozluk.html?dil=ar', '#0e4a3a', 'المُعْجَم', 'el-Lügat', 'Arapça–Türkçe sözlük, kök arama, şâhid beyitler', '')}
+    ${k('arapca.html?medrese=1', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Sesli dersler, hikâyeler, podcast, YDS denemeleri ve Arapça sözlük', 'YDS Arapça · el-Lügat sözlük içinde')}
    </div>
    <h2 class="md-h">Pekiştir</h2><div class="md-l">
     ${k('#/oyunlar', '#5a6b2e', 'أَلْعَاب', 'Oyunlar', 'Günün sorusu, i‘râb bulmaca, bâb bul', '')}

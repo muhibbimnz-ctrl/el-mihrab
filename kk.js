@@ -169,7 +169,7 @@ async function kelimeKart(s, a, i, d){
     if(k === '-1' || k === '1'){ let ni = i + +k, na = a; if(ni < 0){ na = a - 1; if(na < 1) return; ni = d.a[na - 1].w.length - 1 } else if(ni >= A.w.length){ na = a + 1; if(na > d.a.length) return; ni = 0 } kelimeKart(s, na, ni, d); return }
     if(k === 'ses') sesCal(kelimeSes(s, a, i + 1));
     if(k === 'def'){ if(KS.has(id)){ KS.del(id); b.textContent = '+ Deftere ekle'; b.classList.remove('on') } else { KS.add(id); b.textContent = '✓ Defterimde'; b.classList.add('on'); toast('Deftere eklendi; tekrar takvimine girdi.') } }
-    if(k === 'irab'){ $('#sh').classList.add('hide'); go(`/kuran/${s}/${a}/${i}`) }
+    if(k === 'irab'){ $('#sh').classList.add('hide'); if(window.Kelime) Kelime.open(s, a, i); else go(`/kuran/${s}/${a}/${i}`) }
     if(k === 'ilk'){ const [x, y] = L[5].split(':'); $('#sh').classList.add('hide'); go(`/kk/s/${x}/${y}`) }
   });
 }
