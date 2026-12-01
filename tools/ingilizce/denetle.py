@@ -23,7 +23,7 @@ def denetle(U):
         if len(set(b)) != len(b): h.append(f"kurma {i+1}: aynı blok iki kez")
     metin = " ".join(p[0] for p in U["hikaye"]["paragraflar"])
     n = len(metin.split())
-    if not 250 <= n <= 300: h.append(f"hikâye {n} kelime (250–300 olmalı)")
+    if not 450 <= n <= 500: h.append(f"hikâye {n} kelime (450–500 olmalı)")
     ws = set()
     for k in U["kelimeler"]:
         for f in ("k", "ipa", "t", "tr", "tanim", "ornek", "ornekTr"):
