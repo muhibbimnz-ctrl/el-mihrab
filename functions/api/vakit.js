@@ -61,9 +61,10 @@ export async function onRequestGet({ request }) {
     return cevap(j, 200, SURE[t]);
   } catch (e) {
     if (t === 'vakitler') {
-      try { return cevap(await diyanettenOku(id), 200, SURE[t]); } catch (e2) { }
+      try { return cevap(await diyanettenOku(id), 200, SURE[t]); } catch (e2) { globalThis.__son = e2 && e2.message; }
     }
-    return cevap({ hata: 'kaynak', ayrinti: String(e && e.message || e) }, 502);
+    /* 200 + no-store: uygulama dizi olmayan cevabı hata sayar; ayrıntı tarayıcıdan okunabilsin */
+    return new Response(JSON.stringify({ hata: 'kaynak', ayrinti: String(e && e.message || e), ikinci: String(globalThis.__son || '') }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' } });
   }
 }
 
