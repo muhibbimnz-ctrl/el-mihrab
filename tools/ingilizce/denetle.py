@@ -33,6 +33,9 @@ def denetle(U):
         bic = k.get("bicim", [k["k"]])
         if not any(re.search(r"\b" + re.escape(b) + r"\b", metin, re.I) for b in bic):
             h.append(f"hikâyede yok: {k['k']}")
+    ok = onceki_kelimeler(U["id"])
+    for k in U["kelimeler"]:
+        if k["k"].lower() in ok: h.append(f"kelime {k['k']} daha önce {ok[k['k'].lower()]} ünitesinde var")
     tan = [k["tanim"] for k in U["kelimeler"]]
     if len(set(tan)) != len(tan): h.append("aynı tanım iki kez")
     ok_n = len(' '.join(p[0] for p in U['okuma']['paragraflar']).split())
@@ -55,3 +58,14 @@ def yaz(U):
     with open(hp, "w", encoding="utf-8") as f:
         f.write(json.dumps(H, ensure_ascii=False, indent=1))
     print("yazıldı:", U["id"])
+
+def onceki_kelimeler(uid):
+    """Diğer ünitelerdeki hedef kelimeler (tekrar etmesin diye)."""
+    import json, os, glob
+    kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "ingilizce")
+    d = {}
+    for f in glob.glob(os.path.join(kok, "a*-*.json")):
+        x = json.load(open(f, encoding="utf-8"))
+        if x["id"] == uid: continue
+        for k in x["kelimeler"]: d[k["k"].lower()] = x["id"]
+    return d
