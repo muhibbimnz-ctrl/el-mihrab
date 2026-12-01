@@ -460,3 +460,16 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **Namaz ve Kur’an kutucukları:** sade/naif tarz (ince çizgi, yarı saydam zemin, açık yeşil/altın tonlu daire, ince simge). **Mushaf okumada âyet menüsündeki “Tefsir” düğmesi kaldırıldı** (Dinle, Meâl, Kopyala kaldı).
 - Gizlilik sayfası vakit/bildirim kısmı güncellendi.
 - Deneme: Playwright’ta sahte Diyanet cevaplarıyla (bin/vshot.py, depo dışı). Gerçek Diyanet bağlantısı sandbox’tan denenemedi; yayından sonra el-mihrab.com/api/namaz/vakitler/9541 açılıp bakılmalı.
+
+## SIRADAKİ İŞ (34. oturum için — kullanıcı 1 Aralık 2026 03:26’da istedi)
+**A. Ezan vakti bildirim ve konum**
+1. **Önceden hatırlatma çoklu olsun:** bir vakit için aynı anda **10, 20 ve 30 dakika önce** seçilebilsin (şu an tek seçim: `mihrab.vk.bil[v].o` sayı). Öneri: `o` → dizi (`[10,20,30]`), eski sayı kayıtları diziye çevrilsin; zil sayfasında çoklu seçim düğmeleri (10/20/30 + 5/15/45/60), ayar tablosunda “Önce” sütunu çoklu; `plan()` her biri için ayrı bildirim (`tag` sonuna dakika). Varsayılan: 10 dk önce + vakitte.
+2. **Konum tespiti sağlam olsun:** “Bulunduğum yeri bul” her telefonda çalışsın — izin reddi/zaman aşımı/düşük doğrulukta açık uyarı, `enableHighAccuracy` önce, olmazsa ağ konumu; Nominatim’e `zoom=14` ile köy/mahalle adı; Nominatim cevap vermezse ikinci yol (ör. BigDataCloud reverse-geocode-client, anahtarsız) ve en son il/ilçe seçici. Bulunan köy/mahalle adı ekranda görünsün (şu an `l.yer` kaydediliyor ama gösterilmiyor).
+3. **“Köyüne kadar dakika-saniye düzgün”:** Diyanet yalnız ilçe (çoğu yerde il merkezi) vakti yayımlıyor. Kullanıcı köy düzeyinde doğruluk istiyor. Seçenek: Diyanet vakti esas kalsın (Ezan Vakti Pro ile birebir), ayarlarda “Konumuma göre hassas vakit” açılırsa köyün koordinatıyla Diyanet yöntemiyle (imsak 18°, yatsı 17°, temkin: güneş −7, öğle +5, ikindi +4, akşam +7 dk; ikindi Şâfiî gölge) hesaplansın ve ilçe vaktinden farkı gösterilsin. **Önce kullanıcıya hangisini istediğini sor** (Diyanet’le birebir mi, köy koordinatına göre mi); ikisi aynı anda “birebir Diyanet” olamaz. Geri sayım saniyeli zaten.
+4. Uygulama kapalıyken bildirim: HESAP-KURULUM.md → “Namaz vakti bildirimleri” (Cloudflare D1 + Worker + cron). Kullanıcı kurarsa `/api/bildirim?anahtar=1` ile denetle.
+- Not: Cloudflare’de `/api/vakit` yolu ve `?t=` sorgu parametreleri dışarıdan ulaşmıyor (bilinmeyen bir kural); bu yüzden uç nokta `/api/namaz/<tür>/<id>` (yol biçimi). Yeni uç noktalarda sorgu parametresi yerine yol kullan.
+
+**B. Kadem eksik denemeler** (27. oturumdaki kural: her sınava en az 5 deneme; zor, müfredata ve gerçek sınav kalıbına uygun; akış kaynak.txt → tools/kadem/deneme_yaz.py → sirala.py → dengele.py → kontrol.py → harita.py → yay.sh; tek tek, paralel ajan yok)
+- Mevcut sabit denemeler (1 Aralık): dhbt 5, mbsts 30, ihtisas 5, ilcemuftu 5 ✓ · murakip 1, yurtdisi 1, mevzuat 1 · **hiç yok:** vaizlik, muftuyrd, egitimgorevlisi, arapca, aday, kbys, kurumici, gys · dosyası yok: diyk, diu, mufettis, musavir.
+- Sıra (27. oturum planı): **vaizlik 1–5 → muftuyrd 1–5 → egitimgorevlisi 1–5 → murakip 2–5 → yurtdisi 2–5 → mevzuat 2–5 → arapca 1–5 → mufettis.json** (2026 duyurusu: Anayasa, 633, 657, 4483, TCK, CMK, Türkçe, Arapça) → aday, kbys, kurumici, gys.
+- Kullanılmış soru köklerine `data/kadem/deneme/` dosyalarından bak; tekrar etme.
