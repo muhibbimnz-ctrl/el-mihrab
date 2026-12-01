@@ -1,9 +1,9 @@
-/* Diyanet namaz vakitleri — Cloudflare Pages Function (GET /api/vakit).
+/* Diyanet namaz vakitleri — Cloudflare Pages Function (GET /api/namaz).
    Diyanet İşleri Başkanlığı'nın ilçe ilçe yayımladığı vakitleri aynen verir (Ezan Vakti Pro, Semerkand vb. ile aynı kaynak).
-     /api/vakit?t=ulkeler
-     /api/vakit?t=sehirler&id=2        (2 = Türkiye)
-     /api/vakit?t=ilceler&id=539       (539 = İstanbul)
-     /api/vakit?t=vakitler&id=9541     (ilçe kimliği; bugünden itibaren ~30 gün)
+     /api/namaz?t=ulkeler
+     /api/namaz?t=sehirler&id=2        (2 = Türkiye)
+     /api/namaz?t=ilceler&id=539       (539 = İstanbul)
+     /api/namaz?t=vakitler&id=9541     (ilçe kimliği; bugünden itibaren ~30 gün)
    Kaynak: ezanvakti.emushaf.net (Diyanet verisinin aynası). O olmazsa vakitler doğrudan
    namazvakitleri.diyanet.gov.tr sayfasından okunur. Cevaplar Cloudflare önbelleğinde tutulur. */
 const KAYNAK = 'https://ezanvakti.emushaf.net';

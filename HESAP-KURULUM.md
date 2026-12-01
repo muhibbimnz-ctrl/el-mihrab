@@ -76,5 +76,5 @@ Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkke
 - Android uygulamasında (TWA) ve Android Chrome’da çalışır; iPhone’da uygulamanın ana ekrana eklenmiş olması gerekir (iOS 16.4+).
 
 ## Vakit kaynağı (kurulum gerekmez)
-- `functions/api/vakit.js`: Diyanet’in ülke/il/ilçe listeleri ve ilçe vakitleri (ezanvakti.emushaf.net Diyanet aynası; olmazsa namazvakitleri.diyanet.gov.tr). 6 saat önbellek.
+- `functions/api/namaz.js` (/api/namaz): Diyanet’in ülke/il/ilçe listeleri ve ilçe vakitleri (ezanvakti.emushaf.net Diyanet aynası; olmazsa namazvakitleri.diyanet.gov.tr). 6 saat önbellek.
 - `functions/api/sapma.js`: kıble pusulası için manyetik sapma (NOAA WMM-2025), 30 gün önbellek.

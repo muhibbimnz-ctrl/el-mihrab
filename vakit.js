@@ -1,5 +1,5 @@
 /* el-Mihrâb namaz vakitleri (ortak modül: window.MV)
-   - Vakitler Diyanet İşleri Başkanlığı'nın ilçe ilçe yayımladığı tablodan gelir (/api/vakit → Diyanet). Köy ve mahalleler
+   - Vakitler Diyanet İşleri Başkanlığı'nın ilçe ilçe yayımladığı tablodan gelir (/api/namaz → Diyanet). Köy ve mahalleler
      bağlı oldukları ilçenin vaktini kullanır; Diyanet listesinde ilçe yoksa il merkezinin vakti kullanılır (Diyanet de böyle yapar).
    - Kayıtlar (localStorage):
        mihrab.loc        {k:'d9541', ilce, sehir, ulke, name, lat?, lng?}
@@ -32,7 +32,7 @@
 
   /* ---------- Ağ ---------- */
   var KAYNAKLAR = [
-    function (t, id) { return '/api/vakit?t=' + t + (id ? '&id=' + id : '') },
+    function (t, id) { return '/api/namaz?t=' + t + (id ? '&id=' + id : '') },
     function (t, id) { return 'https://ezanvakti.emushaf.net/' + t + (id ? '/' + id : '') }
   ];
   async function getir(t, id) {
