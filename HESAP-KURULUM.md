@@ -49,3 +49,32 @@ Firebase ayarı (yukarıdaki 1-6) yapılmadan hiçbiri görünmez; Kadem eskisi 
 
 ## Satış ve iade metinleri
 Satış sayfasına (gizlilik.html’e bölüm olarak) kısa “Satış ve iade koşulları” ile “KVKK aydınlatma” metni eklenmeli: dijital içerik ödeme onayıyla hemen açıldığı için cayma hakkının nasıl işleyeceği, toplanan veri (Gmail adresi, üyelik süresi) ve silme talebi.
+
+---
+
+# Namaz vakti bildirimleri (uygulama kapalıyken de gelsin)
+
+Kod hazır: `vakit.js` (telefonda plan), `sw.js` (bildirimi gösterir), `functions/api/bildirim.js` (abonelik ve plan), `tools/bildirim/worker.js` (her dakika gönderen Worker).
+Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkken ya da arka plandayken gelir. Kurulunca uygulama tamamen kapalıyken de gelir.
+
+## Cloudflare'de yapılacaklar (bir kez, ~10 dakika)
+1. **D1 veritabanı:** Cloudflare paneli → Storage & Databases → **D1** → Create → ad: `el-mihrab-vakit`. (Tabloları kod kendisi kurar.)
+2. **Pages bağlantısı:** Workers & Pages → `el-mihrab` (Pages projesi) → Settings → **Bindings** → Add → **D1 database** → Variable name: `VAKIT_DB`, Database: `el-mihrab-vakit` → Save. Sonra Deployments → son yayını **Retry deployment** (bağlantı yeni yayında devreye girer).
+3. **Gönderici Worker:** Workers & Pages → Create → **Worker** → ad: `el-mihrab-bildirim` → Deploy → **Edit code** → `tools/bildirim/worker.js` içeriğini olduğu gibi yapıştır → Deploy.
+4. Worker → Settings → **Bindings** → Add → D1 database → Variable name: `VAKIT_DB`, Database: `el-mihrab-vakit`.
+5. Worker → Settings → **Triggers** → Cron Triggers → Add → `* * * * *` (her dakika) → Save.
+
+## Denetim
+- Tarayıcıda `https://el-mihrab.com/api/bildirim?anahtar=1` açılınca `{"anahtar":"B..."}` görünmeli (503 ise 2. adım eksik).
+- Uygulamada Ezan Vakti → sağ üstteki ayar düğmesi → Bildirimler açık → durum satırı "Açık · uygulama kapalıyken de gelir" olmalı.
+- VAPID anahtarı ilk istekte üretilip D1’deki `ayar` tablosunda saklanır; elle anahtar üretmeye gerek yok. Tabloyu silersen telefonlar bir sonraki açılışta yeniden abone olur.
+
+## Nasıl çalışır
+- Telefon önümüzdeki 14 günün bildirim zamanlarını (ör. öğleden 10 dk önce, öğle vakti) `/api/bildirim`’e yollar; içeriği değil yalnız dakikaları.
+- Worker her dakika o dakikaya düşen aboneliklere içeriksiz bir Web Push gönderir; telefondaki `sw.js` bildirim metnini kendi planından bulur.
+- Telefon her açılışta planı yeniler; 40 gün güncellenmeyen abonelikler ve geçersiz (404/410) abonelikler silinir.
+- Android uygulamasında (TWA) ve Android Chrome’da çalışır; iPhone’da uygulamanın ana ekrana eklenmiş olması gerekir (iOS 16.4+).
+
+## Vakit kaynağı (kurulum gerekmez)
+- `functions/api/vakit.js`: Diyanet’in ülke/il/ilçe listeleri ve ilçe vakitleri (ezanvakti.emushaf.net Diyanet aynası; olmazsa namazvakitleri.diyanet.gov.tr). 6 saat önbellek.
+- `functions/api/sapma.js`: kıble pusulası için manyetik sapma (NOAA WMM-2025), 30 gün önbellek.

@@ -19,12 +19,15 @@
 .kart .ad{flex:1;min-width:0}.kart b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kart small{color:var(--muted)}
 .cm .sat{cursor:pointer}.cm .sat.on{background:var(--accS)}
 .yt{font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.sat .ok2{width:34px;height:34px;flex:none;border-radius:50%;background:var(--accS);display:flex;align-items:center;justify-content:center}.sat .ok2 svg{width:18px;height:18px;fill:none;stroke:var(--acc);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vkt{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;color:var(--ink2)}.vkt b{color:var(--acc)}
 .ar{display:flex;gap:16px;margin:12px 0 2px;font-size:14px}.ar button{border:0;background:none;color:var(--muted);font-weight:600;padding:4px 0;cursor:pointer;border-bottom:2px solid transparent}.ar button.on{color:var(--acc);border-bottom-color:var(--acc)}
 </style></head><body>
 <div class="ust"><a class="geri"></a><div class="sag"><button id="yen">Konumumu yenile</button></div></div>
 <main>
 <h1>Cami Bul</h1>
 <p class="alt" id="dr">Konum alınıyor…</p>
+<div class="vkt hide" id="vkt"></div>
 <div class="harita" id="h"><div class="kt" id="kt"></div><div class="hk"><button id="zp" aria-label="Yakınlaştır">+</button><button id="zm" aria-label="Uzaklaştır">−</button><button id="mk" aria-label="Konumuma dön" style="font-size:17px">◎</button></div><div class="atf">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> katkıcıları</div><div class="kart hide" id="kr"></div></div>
 <div class="ar" id="ar"><button data-r="1000">1 km</button><button data-r="3000" class="on">3 km</button><button data-r="10000">10 km</button></div>
 <div class="cm" id="cl"></div>
@@ -45,20 +48,34 @@ function ciz(){var H=$('#h'),w=H.clientWidth,h=H.clientHeight,c=px(C.la,C.lo,Z),
   if(BEN){var b=px(BEN.la,BEN.lo,Z),d=document.createElement('div');d.className='ben';d.style.left=(b.x-x0)+'px';d.style.top=(b.y-y0)+'px';K.appendChild(d)}
   CM.forEach(function(m,i){var p=px(m.la,m.lo,Z),X=p.x-x0,Y=p.y-y0;if(X<-30||Y<-40||X>w+30||Y>h+40)return;var e=document.createElement('button');e.className='pin'+(SEC===i?' on':'');e.innerHTML=PIN;e.style.left=X+'px';e.style.top=Y+'px';e.setAttribute('aria-label',m.ad);
     e.onpointerdown=function(ev){ev.stopPropagation()};e.onclick=function(){sec(i,false)};K.appendChild(e)})}
+function aci(a,b,c,d){var r=Math.PI/180,y=Math.sin((d-b)*r)*Math.cos(c*r),x=Math.cos(a*r)*Math.sin(c*r)-Math.sin(a*r)*Math.cos(c*r)*Math.cos((d-b)*r);return(Math.atan2(y,x)/r+360)%360}
+function yuru(m){var d=Math.max(1,Math.round(m*1.25/80));return d<60?'yürüyerek '+d+' dk':'araçla '+Math.max(1,Math.round(m*1.3/500))+' dk'}
+var OK='<svg viewBox="0 0 24 24"><path d="M12 4l6 15-6-4-6 4z"/></svg>';
 function yon(m){return 'https://www.google.com/maps/dir/?api=1&destination='+m.la+','+m.lo+'&travelmode=walking'}
 function sec(i,tasi){SEC=i;var m=CM[i];if(tasi){C={la:m.la,lo:m.lo};if(Z<16)Z=16}ciz();
-  $('#kr').innerHTML='<div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+(m.adr?' · '+esc(m.adr):'')+'</small></div><a class="yt" href="'+yon(m)+'" target="_blank" rel="noopener">Yol tarifi ›</a>';$('#kr').classList.remove('hide');
+  $('#kr').innerHTML='<div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+' · '+yuru(m.d)+'</small></div><a class="yt" href="'+yon(m)+'" target="_blank" rel="noopener">Yol tarifi ›</a>';$('#kr').classList.remove('hide');
   $$('#cl .sat').forEach(function(s){s.classList.toggle('on',+s.dataset.i===i)})}
-function liste(){$('#cl').innerHTML=CM.length?CM.map(function(m,i){return '<div class="sat" data-i="'+i+'"><div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+(m.adr?' · '+esc(m.adr):'')+'</small></div><a class="yt" href="'+yon(m)+'" target="_blank" rel="noopener">Yol tarifi ›</a></div>'}).join(''):'<p class="bos">Bu çevrede kayıtlı cami bulunamadı. Arama alanını genişletin.</p>';
+function liste(){$('#cl').innerHTML=CM.length?CM.map(function(m,i){return '<div class="sat" data-i="'+i+'"><span class="ok2" style="transform:rotate('+Math.round(m.y)+'deg)">'+OK+'</span><div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+' · '+yuru(m.d)+(m.adr?' · '+esc(m.adr):'')+'</small></div><a class="yt" href="'+yon(m)+'" target="_blank" rel="noopener">Yol tarifi ›</a></div>'}).join(''):'<p class="bos">Bu çevrede kayıtlı cami bulunamadı. Arama alanını genişletin.</p>';
   $$('#cl .sat').forEach(function(s){s.onclick=function(e){if(e.target.closest('a'))return;sec(+s.dataset.i,true);$('#h').scrollIntoView({behavior:'smooth',block:'center'})}})}
-var UC=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
+var UC=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter','https://maps.mail.ru/osm/tools/overpass/api/interpreter'];
+function ara(r){var q='[out:json][timeout:20];(nwr["amenity"="place_of_worship"]["religion"="muslim"](around:'+r+','+BEN.la+','+BEN.lo+');nwr["building"="mosque"](around:'+r+','+BEN.la+','+BEN.lo+'););out center 200;';
+  var dene=function(j){var ac=new AbortController(),zt=setTimeout(function(){ac.abort()},12000);
+    return fetch(UC[j],{method:'POST',body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'},signal:ac.signal}).then(function(x){clearTimeout(zt);if(!x.ok)throw 0;return x.json()}).catch(function(e){clearTimeout(zt);if(j+1<UC.length)return dene(j+1);throw e})};
+  return dene(0).then(function(d){var gor={};return(d.elements||[]).map(function(e){var la=e.lat!=null?e.lat:e.center&&e.center.lat,lo=e.lon!=null?e.lon:e.center&&e.center.lon,t=e.tags||{};if(la==null)return null;
+      var k=la.toFixed(4)+','+lo.toFixed(4);if(gor[k])return null;gor[k]=1;
+      var tur=/mescit|mescid|masjid|musalla/i.test(t.name||'')?'Mescit':'Cami';return{la:la,lo:lo,ad:t['name:tr']||t.name||('İsimsiz '+tur.toLocaleLowerCase('tr')),adr:[t['addr:street'],t['addr:housenumber']].filter(Boolean).join(' ')||t['addr:district']||t['addr:neighbourhood']||'',d:mesafe(BEN.la,BEN.lo,la,lo),y:aci(BEN.la,BEN.lo,la,lo)}}).filter(Boolean).sort(function(a,b){return a.d-b.d})})}
+function goster(L,r){CM=L;$('#dr').textContent=CM.length?(r/1000)+' km içinde '+CM.length+' cami ve mescit · en yakını '+mt(CM[0].d):'Yakında kayıtlı cami yok';liste();ciz()}
 function getir(){if(!BEN)return;$('#cl').innerHTML='<p class="bos">Camiler aranıyor…</p>';$('#kr').classList.add('hide');SEC=null;
-  var q='[out:json][timeout:25];(nwr["amenity"="place_of_worship"]["religion"="muslim"](around:'+R+','+BEN.la+','+BEN.lo+'););out center 150;';
-  var dene=function(j){return fetch(UC[j],{method:'POST',body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(j+1<UC.length)return dene(j+1);throw e})};
-  dene(0).then(function(d){CM=(d.elements||[]).map(function(e){var la=e.lat!=null?e.lat:e.center&&e.center.lat,lo=e.lon!=null?e.lon:e.center&&e.center.lon,t=e.tags||{};if(la==null)return null;
-      var tur=/mescit|mescid|masjid|musalla/i.test(t.name||'')?'Mescit':'Cami';return{la:la,lo:lo,ad:t['name:tr']||t.name||('İsimsiz '+tur.toLocaleLowerCase('tr')),adr:[t['addr:street'],t['addr:housenumber']].filter(Boolean).join(' ')||t['addr:district']||'',d:mesafe(BEN.la,BEN.lo,la,lo)}}).filter(Boolean).sort(function(a,b){return a.d-b.d});
-    $('#dr').textContent=CM.length?R/1000+' km içinde '+CM.length+' cami ve mescit · en yakını '+mt(CM[0].d):'Yakında kayıtlı cami yok';liste();ciz()})
-  .catch(function(){$('#cl').innerHTML='<p class="bos">Cami bilgisi alınamadı. İnternet bağlantınızı kontrol edin ya da <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/cami/@'+BEN.la+','+BEN.lo+',15z">Google Haritalar’da arayın ›</a></p>'})}
+  var ck='mihrab.cami.'+BEN.la.toFixed(2)+','+BEN.lo.toFixed(2)+'.'+R,c=LS.get(ck,null);if(c&&Date.now()-c.t<7*864e5){goster(c.L.map(function(m){m.d=mesafe(BEN.la,BEN.lo,m.la,m.lo);m.y=aci(BEN.la,BEN.lo,m.la,m.lo);return m}).sort(function(a,b){return a.d-b.d}),R)}
+  ara(R).then(function(L){
+    if(L.length<3&&R<10000){var R2=R<3000?3000:10000;$('#cl').innerHTML='<p class="bos">Yakında az kayıt var; arama '+R2/1000+' km’ye genişletiliyor…</p>';
+      return ara(R2).then(function(L2){R=R2;$$('#ar button').forEach(function(x){x.classList.toggle('on',+x.dataset.r===R)});Z=R>3000?13:15;C={la:BEN.la,lo:BEN.lo};return L2})}return L})
+  .then(function(L){try{localStorage.setItem('mihrab.cami.'+BEN.la.toFixed(2)+','+BEN.lo.toFixed(2)+'.'+R,JSON.stringify({t:Date.now(),L:L.slice(0,120)}))}catch(e){}goster(L,R)})
+  .catch(function(){if(c)return;$('#cl').innerHTML='<p class="bos">Cami bilgisi alınamadı. İnternet bağlantınızı kontrol edin ya da <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/cami/@'+BEN.la+','+BEN.lo+',15z">Google Haritalar’da arayın ›</a></p>'})}
+function sirakiVakit(){try{var l=LS.get('mihrab.loc',null),st=LS.get('mihrab.pt2',{}),d=new Date(),A=st[l.k+'|'+d.getFullYear()+'-'+(d.getMonth()+1)],t=A&&A[d.getDate()-1];if(!t)return;
+  var N=[['Fajr','İmsak'],['Dhuhr','Öğle'],['Asr','İkindi'],['Maghrib','Akşam'],['Isha','Yatsı']],m=d.getHours()*60+d.getMinutes();
+  for(var i=0;i<N.length;i++){var v=String(t[N[i][0]]||''),a=v.split(':'),x=+a[0]*60+(+a[1]);if(x>m){var k=x-m;$('#vkt').innerHTML='🕌 Sıradaki vakit: <b>'+N[i][1]+' '+esc(v)+'</b> · '+(k>=60?Math.floor(k/60)+' sa ':'')+(k%60)+' dk kaldı';$('#vkt').classList.remove('hide');return}}}catch(e){}}
+sirakiVakit();
 function konum(){$('#dr').textContent='Konum alınıyor…';konumAl(function(l){BEN={la:l.lat,lo:l.lng};C={la:BEN.la,lo:BEN.lo};Z=R>3000?13:15;ciz();getir()},function(){var l=LS.get('mihrab.loc',null);
   if(l&&l.lat!=null){BEN={la:l.lat,lo:l.lng};C={la:BEN.la,lo:BEN.lo};ciz();getir();$('#dr').textContent='Kayıtlı konumunuz kullanılıyor'}else $('#dr').textContent='Konum alınamadı. Telefonun konum iznini açıp “Konumumu yenile”ye dokunun.'})}
 /* sürükleme ve yakınlaştırma */

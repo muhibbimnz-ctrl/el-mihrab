@@ -1,7 +1,7 @@
 /* el-Mihrâb service worker
    - Uygulama kabuğu: önce telefondaki kopya (hemen açılır), arkada yenisi indirilir
    - Kur'an, meal, tefsir, kıraat servisleri: önce ağ (8 sn), olmazsa daha önce okunan kopya, o da yoksa bir kez daha dener */
-const V='mihrab-v408', DATA='mihrab-data-v1';
+const V='mihrab-v410', DATA='mihrab-data-v1';
 /* Cloudflare Pages "x.html" adresini "x"e yönlendirir. Yönlendirilmiş cevap telefona olduğu gibi saklanırsa
    internetsiz açılışta tarayıcı onu reddeder; bu yüzden temiz bir kopyası saklanır ve iki adres de denenir. */
 function temiz(r){return r&&r.redirected?new Response(r.body,{status:r.status,statusText:r.statusText,headers:r.headers}):r}
@@ -10,7 +10,7 @@ function esler(url){const u=new URL(url),p=u.pathname,o=u.origin;
   if(p.endsWith('.html'))return[o+p.slice(0,-5)];if(!/\.[a-z0-9]+$/i.test(p))return[o+p+'.html'];return[]}
 async function sakla(c,key,r){const t=temiz(r);const ks=[key];if(r.redirected&&r.url)ks.push(r.url);
   await Promise.all(ks.map(k=>c.put(k,t.clone()).catch(()=>{})))}
-const SHELL=['./','./index.html','./ust.js?v=6','./hesap.js?v=6','./hesap-ayar.js?v=8','./medrese.html','./elifba.html','./ihtisas.html','./kadem.html','./diller.html','./nasil.js?v=2','./cocuk.html','./cocuk-dil.js?v=2','./data/cocuk/dil.json?v=2','./cocuk-oyun.js','./cocuk-giydir.js?v=1','./data/cocuk/icerik.json?v=2','./medrese.js','./kk.js','./okuyucu.js','./kulliyat.js','./kilit.js?v=1','./kelime.js','./kalkan.js','./hadis.html','./hadis-arama.js','./fikih.html','./siyer.html','./ahlak.html','./zikir.html','./delail.html','./nasihat.html','./salavat.js?v=4','./data/nasihat.json','./kible.html','./kaza.html','./ozel.html','./hatim.html','./haber.html','./soru.html','./cami.html','./arac.css?v=1','./arac.js?v=1','./data/delail.json?v=1','./akaid.html','./sozluk.html','./kitaplik.js','./data/zikir.json','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
+const SHELL=['./','./index.html','./vakit.js?v=1','./ust.js?v=6','./hesap.js?v=6','./hesap-ayar.js?v=8','./medrese.html','./elifba.html','./ihtisas.html','./kadem.html','./diller.html','./nasil.js?v=2','./cocuk.html','./cocuk-dil.js?v=2','./data/cocuk/dil.json?v=2','./cocuk-oyun.js','./cocuk-giydir.js?v=1','./data/cocuk/icerik.json?v=2','./medrese.js','./kk.js','./okuyucu.js','./kulliyat.js','./kilit.js?v=1','./kelime.js','./kalkan.js','./hadis.html','./hadis-arama.js','./fikih.html','./siyer.html','./ahlak.html','./zikir.html','./delail.html','./nasihat.html','./salavat.js?v=4','./data/nasihat.json','./kible.html','./kaza.html','./ozel.html','./hatim.html','./haber.html','./soru.html','./cami.html','./arac.css?v=1','./arac.js?v=1','./data/delail.json?v=1','./akaid.html','./sozluk.html','./kitaplik.js','./data/zikir.json','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 const API=['api.alquran.cloud','api.quran.com','api.qurancdn.com','api.quranpedia.net','quranenc.com','api.aladhan.com'];
 const FONT=['fonts.googleapis.com','fonts.gstatic.com','api2.quranpedia.net','static.qurancdn.com','verses.quran.foundation'];
 /* Kurulum: tek bir dosya inmezse bütün kurulum bozulmasın diye dosyalar tek tek saklanır */
@@ -82,3 +82,23 @@ async function api(req){
   const r=await c.match(req);if(r)return r;
   return dene(12000);
 }
+
+/* ---- Namaz vakti bildirimleri ----
+   Plan, uygulama tarafından (vakit.js) 'mihrab-plan' önbelleğine '/__vakit-plan' olarak yazılır: [{z:zaman(ms),tag,b:başlık,g:gövde}].
+   Sunucudan (Web Push, /api/bildirim) içeriksiz bir uyarı gelince o dakikaya düşen bildirim gösterilir. */
+async function vakitPlan(){try{const c=await caches.open('mihrab-plan'),r=await c.match('/__vakit-plan');return r?(await r.json()).P||[]:[]}catch(e){return[]}}
+async function vakitGosterildi(tag,ekle){try{const c=await caches.open('mihrab-plan'),r=await c.match('/__vakit-gosterilen');let L=r?await r.json():[];if(!ekle)return L.includes(tag);L.push(tag);L=L.slice(-60);await c.put('/__vakit-gosterilen',new Response(JSON.stringify(L)))}catch(e){return false}}
+async function vakitBildir(pencere){const P=await vakitPlan(),now=Date.now();let n=0;
+  for(const p of P){if(p.z<=now+pencere[1]&&p.z>=now-pencere[0]&&!(await vakitGosterildi(p.tag))){await vakitGosterildi(p.tag,1);n++;
+    await self.registration.showNotification(p.b,{body:p.g,tag:p.tag,icon:'icon-192.png',badge:'icon-192.png',vibrate:[200,100,200],renotify:true,data:{url:'./?vakit'}})}}
+  return n}
+self.addEventListener('push',e=>{e.waitUntil((async()=>{let veri=null;try{veri=e.data&&e.data.json()}catch(x){}
+  if(veri&&veri.b){return self.registration.showNotification(veri.b,{body:veri.g||'',tag:veri.tag||'vakit',icon:'icon-192.png',badge:'icon-192.png',vibrate:[200,100,200],data:{url:'./?vakit'}})}
+  const n=await vakitBildir([5*60e3,3*60e3]);
+  if(!n){const P=await vakitPlan(),now=Date.now(),y=P.find(p=>Math.abs(p.z-now)<15*60e3);
+    if(y&&await vakitGosterildi(y.tag))return;
+    return self.registration.showNotification(y?y.b:'Namaz vakti',{body:y?y.g:'el-Mihrâb',tag:y?y.tag:'vakit',icon:'icon-192.png',badge:'icon-192.png',data:{url:'./?vakit'}})}})())});
+self.addEventListener('notificationclick',e=>{e.notification.close();const url=new URL((e.notification.data&&e.notification.data.url)||'./',self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(L=>{for(const w of L){if('focus' in w){w.focus();try{w.postMessage({tip:'vakit-ac'})}catch(x){}return}}return self.clients.openWindow(url)}))});
+self.addEventListener('periodicsync',e=>{if(e.tag==='vakit')e.waitUntil(vakitBildir([20*60e3,0]))});
+self.addEventListener('message',e=>{if(e.data&&e.data.tip==='vakit-plan')e.waitUntil(vakitBildir([2*60e3,0]))});
