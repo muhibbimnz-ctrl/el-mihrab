@@ -64,7 +64,7 @@ def onceki_kelimeler(uid):
     import json, os, glob
     kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "ingilizce")
     d = {}
-    for f in glob.glob(os.path.join(kok, "a*-*.json")):
+    for f in glob.glob(os.path.join(kok, "[abc][0-9]*-*.json")):
         x = json.load(open(f, encoding="utf-8"))
         if x["id"] == uid: continue
         for k in x["kelimeler"]: d[k["k"].lower()] = x["id"]
