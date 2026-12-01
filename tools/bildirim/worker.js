@@ -1,7 +1,8 @@
 /* el-Mihrâb namaz vakti bildirim gönderici — Cloudflare Worker (her dakika çalışır)
    Pages projesiyle aynı D1 veritabanını (VAKIT_DB) kullanır. O dakikaya planlanmış her telefona içeriksiz bir Web Push
    uyarısı gönderir; telefondaki sw.js bildirimin metnini kendi planından bulur. Kurulum: HESAP-KURULUM.md → "Namaz vakti bildirimleri".
-   Cron tetikleyici: "* * * * *"   Bağlantı: D1 → VAKIT_DB */
+   Cron tetikleyici: "* * * * *"   Bağlantı: D1 → VAKIT_DB
+   Kurulum: Cloudflare Workers Builds bu klasörü (kök /tools/bildirim, main dalı) her gönderimde kendisi yayımlar. */
 function b64u(buf) { let s = ''; new Uint8Array(buf).forEach(b => s += String.fromCharCode(b)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
 const enc = new TextEncoder();
 let anahtar = null;

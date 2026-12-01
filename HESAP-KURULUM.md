@@ -55,6 +55,7 @@ Satış sayfasına (gizlilik.html’e bölüm olarak) kısa “Satış ve iade k
 # Namaz vakti bildirimleri (uygulama kapalıyken de gelsin)
 
 Kod hazır: `vakit.js` (telefonda plan), `sw.js` (bildirimi gösterir), `functions/api/bildirim.js` (abonelik ve plan), `tools/bildirim/worker.js` (her dakika gönderen Worker).
+**Durum (1 Aralık 2026): KURULDU.** D1 `el-mihrab-vakit` (ec41340a-96b8-4d54-8cc8-f4a1f3ca015b), Pages üretim bağlantısı `VAKIT_DB`, Worker `el-mihrab-bildirim` GitHub’dan (Workers Builds, kök `/tools/bildirim`, dal main) kuruluyor; cron ve D1 bağlantısı `tools/bildirim/wrangler.toml`’dan gelir.
 Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkken ya da arka plandayken gelir. Kurulunca uygulama tamamen kapalıyken de gelir.
 
 ## Cloudflare'de yapılacaklar (bir kez, ~10 dakika)
