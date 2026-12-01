@@ -1483,9 +1483,25 @@ function vkVakitAyar(v){const b=MV.bil(),a=b[v]||{v:0,o:0},ad=MV.AD[v];
   const kaydet=async(fn)=>{const B=MV.bil();if(!B.acik){if(!await vkBildirimAc())return false}const B2=MV.bil();B2[v]=B2[v]||{v:0,o:0};fn(B2[v]);MV.bilKaydet(B2);return true};
   $('#vsV',o).onchange=async e=>{const c=e.target.checked;if(!await kaydet(x=>x.v=c?1:0))e.target.checked=false};
   $('#vsO',o).onclick=async e=>{const t=e.target.closest('[data-o]');if(!t)return;const n=+t.dataset.o,ac=!t.classList.contains('on');if(await kaydet(x=>{const L=MV.onceler(x.o).filter(y=>y!==n);if(ac)L.push(n);x.o=MV.onceler(L)}))t.classList.toggle('on',ac)}}
+/* Android uygulaması (TWA): bildirim panelinde sürekli duran vakitler. Web, ilçe kodunu ve 30 günlük Diyanet vaktini
+   intent://vakit bağlantısıyla uygulamanın yerel kısmına (VakitAyarActivity) verir; gerisini uygulama kendisi yapar. */
+function vkTWA(){try{if(document.referrer.indexOf('android-app://app.elmihrab.quran')===0)localStorage.setItem('mihrab.twa','1');return localStorage.getItem('mihrab.twa')==='1'}catch(e){return false}}
+vkTWA();
+function vkSabit(){return LS.get('mihrab.vk.sabit',null)||{acik:0,ilce:''}}
+function vkSabitGonder(ac){const l=LS.get('mihrab.loc',{})||{},g=[];
+  if(ac)for(let i=0;i<30;i++){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);const t=MV.gun(d);if(!t)continue;
+    const v=MV.VK.map(k=>String(t[k]||'').replace(':','')).join('');if(/^\d{24}$/.test(v))g.push(MV.gunKey(d).replace(/-/g,'')+v)}
+  const ad=l.yer&&!l.elle?l.yer:(l.osmIlce||l.ilceAd||l.il||'');
+  LS.set('mihrab.vk.sabit',{acik:ac?1:0,ilce:ac?String(l.ilce||''):''});
+  const q='ac='+(ac?1:0)+(ac?'&ilce='+encodeURIComponent(l.ilce||'')+'&ad='+encodeURIComponent(ad)+'&g='+g.join(','):'');
+  const geri=encodeURIComponent(location.origin+location.pathname+'?vakit&eski=1');
+  location.href='intent://vakit?'+q+'#Intent;scheme=elmihrab;package=app.elmihrab.quran;S.browser_fallback_url='+geri+';end'}
+if(/[?&]eski=1/.test(location.search)){LS.set('mihrab.vk.sabit',{acik:0,ilce:''});setTimeout(()=>toast('Bildirim panelinde vakitler için el-Mihrâb’ı Play Store’dan güncelleyin'),1800)}
+addEventListener('mihrab-konum',e=>{const s=vkSabit();if(vkTWA()&&s.acik&&e.detail&&String(e.detail.ilce)!==s.ilce)try{vkSabitGonder(true)}catch(x){}});
 function vkAyarlar(){const b=MV.bil(),l=LS.get('mihrab.loc',{})||{},izin=('Notification' in window)?Notification.permission:'yok',sd=MV.sunucuDurum();
   const dur=!b.acik?'Kapalı':izin!=='granted'?'İzin verilmedi':sd==='acik'?'Açık · uygulama kapalıyken de gelir':'Açık · uygulama açıkken ve arka plandayken gelir';
   const o=vkSheet('Vakit ayarları',`<div class="vks-r"><span><b>Bildirimler</b><small id="vsDur">${esc(dur)}</small></span><label class="vks-sw"><input type="checkbox" id="vsA" ${b.acik&&izin==='granted'?'checked':''}><i></i></label></div>
+    ${vkTWA()?`<div class="vks-r"><span><b>Bildirim panelinde vakitler</b><small>Bugünün vakitleri ve sıradaki vakte kalan süre bildirim panelinde sürekli durur</small></span><label class="vks-sw"><input type="checkbox" id="vsSabit" ${vkSabit().acik?'checked':''}><i></i></label></div>`:''}
     <div class="vks-b">Vakit vakit</div><table class="vks-t"><tr><th></th>${ONCE3.map(n=>`<th>${n} dk önce</th>`).join('')}<th>Vakitte</th></tr>${MV.VK.map(v=>`<tr><td>${MV.AD[v]}</td>${ONCE3.map(n=>`<td><label class="vks-sw k"><input type="checkbox" data-s="${v}" data-n="${n}" ${b[v]&&MV.onceler(b[v].o).includes(n)?'checked':''}><i></i></label></td>`).join('')}<td><label class="vks-sw k"><input type="checkbox" data-v="${v}" ${b[v]&&b[v].v?'checked':''}><i></i></label></td></tr>`).join('')}</table><p class="vks-n" style="margin-top:8px">Başka bir süre (5, 15, 45, 60 dk) için vakit satırındaki zile dokunun.</p>
     <button type="button" class="vks-dn" id="vsT">Deneme bildirimi gönder</button>
     <p class="vks-n" style="margin-top:14px">Vakitler Diyanet İşleri Başkanlığı’nın ${esc(l.ilceAd||l.name||'ilçeniz')} için yayımladığı vakitlerle birebir aynıdır.${l.osmIlce?' Diyanet '+esc(l.osmIlce)+' için ayrı vakit yayımlamadığından '+esc(l.ilceAd)+' vakti kullanılır.':''}</p>
@@ -1494,7 +1510,8 @@ function vkAyarlar(){const b=MV.bil(),l=LS.get('mihrab.loc',{})||{},izin=('Notif
   $$('[data-v]',o).forEach(x=>x.onchange=async()=>{const B=MV.bil();if(!B.acik&&!await vkBildirimAc()){x.checked=false;return}const B2=MV.bil();B2[x.dataset.v].v=x.checked?1:0;MV.bilKaydet(B2)});
   $$('input[data-s]',o).forEach(x=>x.onchange=async()=>{const B=MV.bil();if(!B.acik&&x.checked&&!await vkBildirimAc()){x.checked=false;return}const B2=MV.bil(),k=x.dataset.s,n=+x.dataset.n,L=MV.onceler(B2[k].o).filter(y=>y!==n);if(x.checked)L.push(n);B2[k].o=MV.onceler(L);MV.bilKaydet(B2)});
   $('#vsT',o).onclick=async()=>{if(!MV.bil().acik&&!await vkBildirimAc())return;MV.goster({tag:'deneme-'+Date.now(),b:'el-Mihrâb · deneme bildirimi',g:'Namaz vakti bildirimleri bu şekilde gelecek.'})};
-  $('#vsK',o).onclick=()=>{o.remove();vkKonumSec()}}
+  $('#vsK',o).onclick=()=>{o.remove();vkKonumSec()};
+  const sb=$('#vsSabit',o);if(sb)sb.onchange=()=>vkSabitGonder(sb.checked)}
 async function ptRender(force){
   const el=$('#pt');if(!el)return;const loc=LS.get('mihrab.loc',null);
   const bos=()=>{el.innerHTML=`<div class="vk-bos"><svg viewBox="0 0 64 64"><path d="M32 6c-6 6-12 9-12 16h24c0-7-6-10-12-16z"/><path d="M14 58V30h36v28M20 30v-4h24v4M8 58h48M26 58V44a6 6 0 0 1 12 0v14M32 2v4"/></svg><b>Ezan vakitleri</b><p>Diyanet İşleri Başkanlığı'nın il ve ilçeniz için yayımladığı vakitler. Köyler ve mahalleler bağlı oldukları ilçenin vaktini kullanır.</p><button class="vk-btn" id="ptG">📍 Bulunduğum yeri bul</button><button class="vk-btn2" id="ptSec">İl ve ilçe seç</button></div>`;
@@ -1528,10 +1545,12 @@ async function ptRender(force){
      ${r.calc?`<div class="vk-uy">İnternet olmadığı için vakitler konumdan hesaplandı; bağlantı gelince Diyanet vakitleri yüklenecek.</div>`:''}
      <div class="vk-l">${T.map(([p,v],i)=>{const gec=!yarin&&tm[i]<=mins&&i!==cur,sim=i===cur,sir=i===ni,a=B[p[0]]||{},ao=MV.onceler(a.o),on=bilOn&&(a.v||ao.length);let k=Math.round(((yarin&&i===0?hedefDk:tm[i])-mins));
        return `<div class="vk-r${gec?' gec':''}${sim?' sim':''}${sir?' sir':''}"><svg viewBox="0 0 24 24" class="vi">${VKI[p[0]]}</svg><span class="n">${pnm(p)}<small>${sim?trS('şimdi'):sir?(k>=60?Math.floor(k/60)+' sa '+(k%60)+' dk':k+' dk')+' '+trS('sonra'):''}</small></span><b>${v}</b><button type="button" class="vk-zil${on?' on':''}" data-v="${p[0]}" aria-label="${pnm(p)} bildirimi"><svg viewBox="0 0 24 24">${on?ZIL:ZILK}</svg>${on&&ao.length?`<small>${ao[0]} dk</small>`:''}</button></div>`}).join('')}</div>
-     ${bilOn?'':`<button class="vk-ac" id="vkBA"><svg viewBox="0 0 24 24">${ZIL}</svg><span><b>Vakit bildirimlerini aç</b><small>Ezandan 30, 20 ve 10 dakika önce ve vakit girince haber verelim</small></span><i>Aç</i></button>`}`;
+     ${bilOn?'':`<button class="vk-ac" id="vkBA"><svg viewBox="0 0 24 24">${ZIL}</svg><span><b>Vakit bildirimlerini aç</b><small>Ezandan 30, 20 ve 10 dakika önce ve vakit girince haber verelim</small></span><i>Aç</i></button>`}
+     ${vkTWA()&&(!vkSabit().acik||vkSabit().ilce!==String(L.ilce||''))?`<button class="vk-ac" id="vkSB"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 10.5h6"/></svg><span><b>${vkSabit().acik?'Bildirim panelindeki vakitleri güncelle':'Vakitleri bildirim panelinde göster'}</b><small>${vkSabit().acik?'Konum değişti; paneldeki vakitler yeni yere göre olsun':'Bugünün vakitleri ve kalan süre bildirim panelinde sürekli dursun'}</small></span><i>${vkSabit().acik?'Güncelle':'Aç'}</i></button>`:''}`;
     $('#ptCh').onclick=vkKonumSec;
     $$('.vk-zil',el).forEach(x=>x.onclick=()=>vkVakitAyar(x.dataset.v));
     const ba=$('#vkBA');if(ba)ba.onclick=async()=>{if(await vkBildirimAc())draw()};
+    const sbb=$('#vkSB');if(sbb)sbb.onclick=()=>{vkSabitGonder(true);setTimeout(draw,800)};
     el.dataset.hedef=hedefDk;sayac()};
   const sayac=()=>{const s=$('#vkSay');if(!s)return;const now=new Date(),sn=now.getHours()*3600+now.getMinutes()*60+now.getSeconds(),k=Math.max(0,Math.round(+el.dataset.hedef*60-sn));
     s.textContent=[Math.floor(k/3600),Math.floor(k%3600/60),k%60].map(x=>String(x).padStart(2,'0')).join(':');if(k===0)setTimeout(draw,1500)};
