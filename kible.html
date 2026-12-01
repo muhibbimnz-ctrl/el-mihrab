@@ -40,6 +40,7 @@ main{text-align:center;display:flex;flex-direction:column;align-items:center;min
 <div class="pus" id="pus"><div class="ib"></div><svg viewBox="0 0 400 400"><g id="kadran"></g></svg><button class="izin hide" id="bas">Pusulayı başlat</button></div>
 <div class="derece" id="der">–</div>
 <div class="bilgi"><div>Kıble Açısı : <b id="aci">–</b></div><div>Kıble Saati : <b id="ks">–</b></div><div><b id="uz">–</b></div></div>
+<p class="ipu" id="kay" style="margin-top:4px"></p>
 <p class="ipu" id="ipu">Telefonu yere paralel tutun. Yön kayıyorsa havada “8” çizerek çevirin; mıknatıslı kılıf ve demirden uzak durun.</p>
 <div class="alt-s"><button class="dog" id="dog" title="Pusula doğruluğu"><i></i><i></i><i></i><i></i></button>
 <a class="har" id="har" href="https://qiblafinder.withgoogle.com/intl/tr/" target="_blank" rel="noopener" title="Google Qibla Finder ile haritada gör"><svg viewBox="0 0 52 46"><path d="M8 26 2 44h48l-6-18"/><path d="M14 30h-3M41 30h-3"/><path d="M26 3a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8z"/><circle cx="26" cy="11" r="2.6"/><path d="M19 33l7-3 7 3v7l-7 3-7-3z"/><path d="M19 33l7 3 7-3M26 36v7"/></svg>Harita</a></div>
@@ -66,8 +67,9 @@ function kadran(){var C=200,h='<circle cx="200" cy="200" r="196" fill="var(--pap
     h+='<g transform="translate('+ox+' '+oy+') rotate('+Q+')"><path d="M0 -15 L12 9 L0 3 L-12 9 Z" fill="#e0503e"/></g>';
     h+='<g transform="translate('+kx+' '+ky+')" id="kabe"><circle r="31" fill="var(--line)" opacity=".9"/><g transform="translate(-18 -19)"><path d="M3 9 18 3l15 6v20l-15 6-15-6z" fill="#1b1b22"/><path d="M3 9l15 6 15-6M18 15v20" stroke="#3a3a46" stroke-width="1.2" fill="none"/><path d="M3 13.5l15 6 15-6v3.2l-15 6-15-6z" fill="#d9a531"/><path d="M5 15.4l13 5.2 13-5.2" stroke="#7a5a12" stroke-width=".7" stroke-dasharray="1.2 1.2" fill="none"/></g></g>'}
   $('#kadran').innerHTML=h}
-function ciz(){if(Q==null)return;var m=$('#m');
-  if(yon==null){$('#kadran').setAttribute('transform','');$('#der').textContent=Math.round(Q)+'°';return}
+function ciz(){var m=$('#m');
+  if(yon==null){$('#kadran').setAttribute('transform','');if(Q!=null)$('#der').textContent=Math.round(Q)+'°';return}
+  if(Q==null){var g0=(yon+SAPMA+360)%360;$('#kadran').setAttribute('transform','rotate('+(-g0).toFixed(1)+' 200 200)');$$('#kadran .hf').forEach(function(t){t.setAttribute('transform','rotate('+g0.toFixed(1)+' '+t.dataset.x+' '+t.dataset.y+')')});$('#der').textContent=Math.round(g0)+'°';$('#drm').textContent='Konum bekleniyor…';return}
   var gercek=(yon+SAPMA+360)%360;$('#kadran').setAttribute('transform','rotate('+(-gercek).toFixed(1)+' 200 200)');
   var k=$('#kabe');if(k){var R=Math.PI/180*Q;k.setAttribute('transform','translate('+(200+92*Math.sin(R))+' '+(200-92*Math.cos(R))+') rotate('+gercek.toFixed(1)+')')}
   $$('#kadran .hf').forEach(function(t){t.setAttribute('transform','rotate('+gercek.toFixed(1)+' '+t.dataset.x+' '+t.dataset.y+')')});
@@ -81,33 +83,63 @@ function dogruluk(acc){var d=$('#dog');d.className='dog';var ip=$('#ipu');
   if(acc!=null){if(acc>30)d.classList.add('zayif');else if(acc>15)d.classList.add('orta')}
   else if(olcum.length>8){var mx=0;for(var i=1;i<olcum.length;i++)mx=Math.max(mx,Math.abs(fark(olcum[i],olcum[i-1])));if(mx>12)d.classList.add('zayif');else if(mx>6)d.classList.add('orta')}
   var z=d.classList.contains('zayif');ip.classList.toggle('on',z);ip.textContent=z?'Pusula ayarsız görünüyor: telefonu havada birkaç kez “8” çizerek çevirin.':'Telefonu yere paralel tutun. Yön kayıyorsa havada “8” çizerek çevirin; mıknatıslı kılıf ve demirden uzak durun.'}
-var sonCiz=0;
-function olay(e){var h=null,acc=null;if(e.webkitCompassHeading!=null){h=e.webkitCompassHeading;acc=e.webkitCompassAccuracy}else if((e.absolute||e.type==='deviceorientationabsolute')&&e.alpha!=null)h=360-e.alpha;
-  if(h==null)return;var so=(screen.orientation&&screen.orientation.angle)||window.orientation||0;h=(h+so+360)%360;
+var sonCiz=0,kaynak='';
+function yonAl(h,acc,kay){if(h==null||!isFinite(h))return;h=(h%360+360)%360;
+  if(!son){$('#bas').classList.add('hide');kaynak=kay;$('#kay').textContent='Pusula: '+kay}
   yon=yon==null?h:(yon+fark(h,yon)*.25+360)%360;son=Date.now();olcum.push(h);if(olcum.length>30)olcum.shift();
   var t=performance.now();if(t-sonCiz>40){sonCiz=t;ciz()}if(olcum.length%15===0)dogruluk(acc!=null&&acc>=0?acc:null)}
-function dinle(){if('ondeviceorientationabsolute' in window)addEventListener('deviceorientationabsolute',olay);else addEventListener('deviceorientation',olay);
-  $('#drm').textContent='Pusula hazırlanıyor…';
-  setTimeout(function(){if(!son){$('#drm').textContent='Bu cihazda pusula yok';$('#ipu').textContent='Pusula algılayıcısı bulunamadı. Kıble saatinde güneşe dönün ya da sağ alttaki Harita düğmesini kullanın.';$('#dog').classList.add('hide')}},3500)}
-function baslat(){var b=$('#bas');
+function ekranAcisi(){return (screen.orientation&&screen.orientation.angle)||window.orientation||0}
+/* 1) iPhone (webkitCompassHeading) ve Android Chrome (deviceorientationabsolute) */
+function olay(e){if(e.webkitCompassHeading!=null&&e.webkitCompassHeading>=0)return yonAl(e.webkitCompassHeading+ekranAcisi(),e.webkitCompassAccuracy,'iOS pusulası');
+  if((e.absolute===true||e.type==='deviceorientationabsolute')&&e.alpha!=null)yonAl(360-e.alpha+ekranAcisi(),null,e.type==='deviceorientationabsolute'?'Android pusulası':'pusula')}
+/* 2) Chrome'un algılayıcı arabirimi (bazı telefonlarda tek çalışan yol) */
+var algi=null;
+function algilayici(){try{if(!('AbsoluteOrientationSensor' in window)||algi)return;
+  algi=new AbsoluteOrientationSensor({frequency:30,referenceFrame:'screen'});
+  algi.addEventListener('reading',function(){var q=algi.quaternion;if(!q)return;var x=q[0],y=q[1],z=q[2],w=q[3];
+    var yaw=Math.atan2(2*(w*z+x*y),1-2*(y*y+z*z))*180/Math.PI;if(son&&kaynak!=='Android algılayıcısı'&&Date.now()-son<500)return;yonAl(360-yaw,null,'Android algılayıcısı')});
+  algi.addEventListener('error',function(){algi=null});algi.start()}catch(e){algi=null}}
+var dinliyor=false;
+function dinle(){if(!dinliyor){dinliyor=true;addEventListener('deviceorientationabsolute',olay,true);addEventListener('deviceorientation',olay,true)}
+  algilayici();if(!son)$('#drm').textContent='Pusula hazırlanıyor…'}
+function baslat(){/* düğmeye dokununca (iPhone izni dokunuş ister) */
+  var bitti=function(){dinle();setTimeout(veriYok,3000)};
   if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){
-    DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted'){b.classList.add('hide');dinle()}else{$('#drm').textContent='Pusula izni verilmedi'}}).catch(function(){b.classList.remove('hide')})}
-  else{b.classList.add('hide');dinle()}}
+    try{DeviceOrientationEvent.requestPermission().then(function(r){if(r!=='granted')$('#drm').textContent='Pusula izni verilmedi';bitti()},bitti)}catch(e){bitti()}}else bitti()}
+function veriYok(){if(son)return;$('#bas').classList.remove('hide');$('#bas').textContent='Pusulayı başlat';
+  $('#drm').textContent='Pusulayı başlatmak için dokunun';
+  $('#kay').textContent='Pusula verisi gelmedi. Dokunun; yine olmazsa telefonda pusula algılayıcısı yok ya da tarayıcı izin vermiyor. Kıble saatinde güneşe dönebilir ya da Harita’yı kullanabilirsiniz.'}
 function sapmaAl(l){var y=sapmaYaklasik(l.lat,l.lng),k='mihrab.sapma',c=LS.get(k,null);
   if(c&&Math.abs(c.la-l.lat)<.5&&Math.abs(c.lo-l.lng)<.5&&Date.now()-c.t<90*864e5){SAPMA=c.s;ciz();return}
   if(y!=null){SAPMA=y;ciz()}
   fetch('/api/sapma?lat='+l.lat+'&lng='+l.lng).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&isFinite(j.sapma)){LS.set(k,{la:l.lat,lo:l.lng,s:j.sapma,t:Date.now()});SAPMA=j.sapma;ciz()}}).catch(function(){})}
 function bugunKibleSaati(){try{var l=LS.get('mihrab.loc',null),st=LS.get('mihrab.pt2',{}),d=new Date(),A=st[l.k+'|'+d.getFullYear()+'-'+(d.getMonth()+1)],t=A&&A[d.getDate()-1];return t&&t.kible?t.kible:null}catch(e){return null}}
-function kur(l){L=l;Q=kibleAci(l.lat,l.lng);kadran();
+function kur(l,ad){if(!l||l.lat==null)return;L=l;Q=kibleAci(l.lat,l.lng);kadran();
   $('#aci').textContent=Q.toFixed(1).replace('.',',')+'°';$('#uz').textContent=uzak(l.lat,l.lng).toFixed(1).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' km';
-  $('#yerT').textContent=(l.name&&l.name!=='Konumunuz'?l.name:l.lat.toFixed(3)+', '+l.lng.toFixed(3));
+  var kl=LS.get('mihrab.loc',null);$('#yerT').textContent=ad||(kl&&kl.name&&kl.lat!=null&&Math.abs(kl.lat-l.lat)<.08&&Math.abs(kl.lng-l.lng)<.08?kl.name:l.lat.toFixed(3)+', '+l.lng.toFixed(3));
   $('#ks').textContent=bugunKibleSaati()||kibleSaati(l.lat,l.lng,Q);sapmaAl(l);ciz()}
-function konum(){$('#yerT').textContent='Konum alınıyor…';konumAl(function(l){var e=LS.get('mihrab.loc',null);if(e&&e.lat!=null&&Math.abs(e.lat-l.lat)<.05&&Math.abs(e.lng-l.lng)<.05&&e.name)l.name=e.name;kur(l)},function(){var l=LS.get('mihrab.loc',null);if(l&&l.lat!=null)kur(l);else $('#yerT').textContent='Konum alınamadı · dokunup yeniden deneyin'})}
-kadran();var L0=LS.get('mihrab.loc',null);if(L0&&L0.lat!=null)kur(L0);konum();
-$('#bas').onclick=baslat;$('#yer').onclick=konum;
-/* Android ve bilgisayarda izin gerekmez: girer girmez başlar. iPhone'da tek dokunuşla izin istenir. */
-if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){
-  /* Yeni Chrome'da da bu işlev var ama dokunmadan izin verir; iPhone ise dokunuş ister: önce kendiliğinden dene, olmazsa düğmeyi göster */
-  DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted')dinle();else{$('#bas').classList.remove('hide');$('#drm').textContent='Başlatmak için dokunun'}}).catch(function(){$('#bas').classList.remove('hide');$('#drm').textContent='Başlatmak için dokunun'})}
-else baslat();
+/* Konum: kayıtlı konum hemen; sonra telefonun konumu (önce hızlı/yaklaşık, sonra hassas). Hiçbiri yoksa seçilen ilçenin adından. */
+function konumYaz(c){var l={lat:+c.latitude.toFixed(4),lng:+c.longitude.toFixed(4)};var e=LS.get('mihrab.loc',null);
+  if(!e){LS.set('mihrab.loc',{k:'g'+l.lat.toFixed(2)+','+l.lng.toFixed(2),lat:l.lat,lng:l.lng,name:'Konumunuz'})}
+  else if(e.lat==null){e.lat=l.lat;e.lng=l.lng;LS.set('mihrab.loc',e)}
+  kur(l)}
+function ilceden(){var e=LS.get('mihrab.loc',null);if(!e||e.lat!=null||!e.name)return;
+  fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=&q='+encodeURIComponent(e.name)).then(function(r){return r.json()}).then(function(j){if(j&&j[0]&&Q==null)kur({lat:+(+j[0].lat).toFixed(4),lng:+(+j[0].lon).toFixed(4)},e.name+' (yaklaşık)')}).catch(function(){})}
+function konum(){if(Q==null)$('#yerT').textContent='Konum alınıyor…';
+  if(!navigator.geolocation){ilceden();return}
+  navigator.geolocation.getCurrentPosition(function(p){konumYaz(p.coords);
+      navigator.geolocation.getCurrentPosition(function(p2){konumYaz(p2.coords)},function(){},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})},
+    function(er){navigator.geolocation.getCurrentPosition(function(p2){konumYaz(p2.coords)},function(er2){
+        if(Q==null){ilceden();$('#yerT').textContent=(er2&&er2.code===1)?'Konum izni kapalı · ayarlardan izin verin':'Konum bulunamadı · dokunup yeniden deneyin'}},{enableHighAccuracy:true,timeout:15000,maximumAge:600000})},
+    {enableHighAccuracy:false,timeout:6000,maximumAge:1800000})}
+kadran();
+var L0=LS.get('mihrab.loc',null);if(L0&&L0.lat!=null)kur(L0);else ilceden();
+konum();
+$('#bas').onclick=baslat;$('#pus').onclick=function(){if(!son)baslat()};$('#yer').onclick=konum;
+/* Girer girmez: bütün kaynakları hemen dinle. iPhone izin isterse 1,5 sn sonra düğme çıkar. */
+dinle();
+if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){try{DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted')dinle()},function(){})}catch(e){}}
+setTimeout(function(){if(!son){$('#bas').classList.remove('hide');$('#drm').textContent='Pusulayı başlatmak için dokunun'}},1500);
+setTimeout(veriYok,5000);
+addEventListener('visibilitychange',function(){if(!document.hidden&&algi){try{algi.start()}catch(e){}}});
 </script></body></html>
