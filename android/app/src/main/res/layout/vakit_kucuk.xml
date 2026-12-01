@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <LinearLayout android:id="@+id/k0" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_horizontal" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/a0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification" android:textSize="11sp"/>
+            <TextView android:id="@+id/s0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="14sp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/k1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_horizontal" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/a1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification" android:textSize="11sp"/>
+            <TextView android:id="@+id/s1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="14sp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/k2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_horizontal" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/a2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification" android:textSize="11sp"/>
+            <TextView android:id="@+id/s2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="14sp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/k3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_horizontal" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/a3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification" android:textSize="11sp"/>
+            <TextView android:id="@+id/s3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="14sp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/k4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_horizontal" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/a4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification" android:textSize="11sp"/>
+            <TextView android:id="@+id/s4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="14sp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/k5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_horizontal" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/a5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification" android:textSize="11sp"/>
+            <TextView android:id="@+id/s5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1"
+                android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="14sp"/>
+        </LinearLayout>
+</LinearLayout>
