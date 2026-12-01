@@ -1,5 +1,5 @@
 # el-Mihrâb namaz vakti bildirim gönderici (Cloudflare Worker)
-# Panelden kurmak daha kolay (HESAP-KURULUM.md). Komut satırıyla: database_id'yi yaz, sonra `npx wrangler deploy`
+# Cloudflare Workers Builds bu klasörden (kök: tools/bildirim) kurar; elle: `npx wrangler deploy`
 name = "el-mihrab-bildirim"
 main = "worker.js"
 compatibility_date = "2026-11-01"
@@ -10,4 +10,4 @@ crons = ["* * * * *"]
 [[d1_databases]]
 binding = "VAKIT_DB"
 database_name = "el-mihrab-vakit"
-database_id = "BURAYA-D1-VERITABANI-KIMLIGI"
+database_id = "ec41340a-96b8-4d54-8cc8-f4a1f3ca015b"
