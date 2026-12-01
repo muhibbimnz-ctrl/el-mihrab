@@ -32,7 +32,7 @@
 
   /* ---------- Ağ ---------- */
   var KAYNAKLAR = [
-    function (t, id) { return '/api/namaz?t=' + t + (id ? '&id=' + id : '') },
+    function (t, id) { return '/api/namaz/' + t + (id ? '/' + id : '') },
     function (t, id) { return 'https://ezanvakti.emushaf.net/' + t + (id ? '/' + id : '') }
   ];
   async function getir(t, id) {

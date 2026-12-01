@@ -48,9 +48,10 @@ async function diyanettenOku(id) {
   return gunler;
 }
 
-export async function onRequestGet({ request }) {
-  if (new URL(request.url).searchParams.get('t') === 'ping') return cevap({ tamam: 1 });
-  const u = new URL(request.url), t = u.searchParams.get('t') || '', id = (u.searchParams.get('id') || '').replace(/\D/g, '');
+export async function onRequestGet({ request, params }) {
+  const u = new URL(request.url), y = [].concat(params && params.yol || []);
+  const t = y[0] || u.searchParams.get('t') || '', id = String(y[1] || u.searchParams.get('id') || '').replace(/\D/g, '');
+  if (t === 'ping') return cevap({ tamam: 1 });
   if (!SURE[t]) return cevap({ hata: 'tur', t }, 200);
   if (t !== 'ulkeler' && !id) return cevap({ hata: 'id' }, 400);
   const yol = t === 'ulkeler' ? '/ulkeler' : `/${t}/${id}`;
