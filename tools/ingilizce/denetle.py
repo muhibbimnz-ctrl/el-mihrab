@@ -31,7 +31,7 @@ def denetle(U):
         if k["k"] in ws: h.append("tekrar kelime " + k["k"])
         ws.add(k["k"])
         bic = k.get("bicim", [k["k"]])
-        if not any(re.search(r"\b" + re.escape(b) + r"\b", metin, re.I) for b in bic):
+        if not any(re.search(r"(?<![\w-])" + re.escape(b) + r"(?![\w-])", metin, re.I) for b in bic):
             h.append(f"hikâyede yok: {k['k']}")
     ok = onceki_kelimeler(U["id"])
     for k in U["kelimeler"]:
