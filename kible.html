@@ -5,93 +5,109 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=1"></script>
 <style>
-main{text-align:center}
-.yer{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;margin:0 0 4px;border:0;background:none;cursor:pointer;padding:4px 8px;border-radius:999px}
-.yer svg{width:16px;height:16px;fill:none;stroke:var(--acc);stroke-width:2}
-.pus{position:relative;width:min(86vw,360px);aspect-ratio:1;margin:14px auto 6px}
-.pus .hale{position:absolute;inset:-10px;border-radius:50%;background:radial-gradient(closest-side,transparent 86%,color-mix(in srgb,var(--acc) 0%,transparent) 100%);transition:background .3s}
-.pus.tam .hale{background:radial-gradient(closest-side,transparent 84%,color-mix(in srgb,var(--acc) 45%,transparent) 93%,transparent 100%)}
-.pus svg{position:relative;width:100%;height:100%;display:block;overflow:visible}
-#kadran{transition:transform .18s linear;transform-origin:50% 50%}
-.ok{position:absolute;left:50%;top:-14px;transform:translateX(-50%);width:0;height:0;border-left:12px solid transparent;border-right:12px solid transparent;border-top:20px solid var(--ink2);z-index:2;transition:border-color .2s}
-.pus.tam .ok{border-top-color:var(--acc)}
-.orta{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
-.orta b{font-family:var(--disp);font-size:46px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
-.orta span{font-size:14.5px;color:var(--muted);margin-top:4px;font-weight:600}
-.pus.tam .orta b,.pus.tam .orta span{color:var(--acc)}
-.drm{min-height:26px;font-size:17px;font-weight:700;color:var(--ink2);margin:6px 0 2px}.pus.tam~.drm{color:var(--acc)}
-.dugme{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0 4px}
-.kartlar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;text-align:left}
-.kart{border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--paper)}
-.kart small{display:block;color:var(--muted);font-size:12.5px}.kart b{display:block;font-size:20px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}.kart i{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:2px}
-.ipucu{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:12px;background:var(--paper)}
-.ipucu svg{width:44px;height:28px;flex:none;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round}
-.ipucu p{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink2)}
-.not{text-align:left}
+html,body{overflow-x:hidden}
+main{text-align:center;display:flex;flex-direction:column;align-items:center;min-height:calc(100vh - 56px);min-height:calc(100dvh - 56px);padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+.yer{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:13.5px;border:0;background:none;cursor:pointer;padding:2px 8px;margin:-6px 0 0}
+.yer svg{width:15px;height:15px;fill:none;stroke:var(--acc);stroke-width:2}
+/* üstteki yön göstergesi */
+.yon{margin:6px 0 0;display:flex;flex-direction:column;align-items:center}
+.yon .hal{width:74px;height:74px;border-radius:50%;border:4px solid #57c7b8;display:flex;align-items:center;justify-content:center;transition:border-color .2s,background .2s}
+.yon .hal svg{width:44px;height:44px;fill:none;stroke:#57c7b8;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.yon b{display:block;font-weight:400;font-size:24px;color:var(--ink2);margin-top:4px;min-height:30px}
+.tam .yon .hal{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}.tam .yon .hal svg{stroke:var(--acc)}.tam .yon b{color:var(--acc);font-weight:600}
+/* kadran */
+.pus{position:relative;width:min(84vw,46vh,400px);aspect-ratio:1;margin:20px auto 0}
+.pus .ib{position:absolute;left:50%;top:-14px;width:6px;height:30px;margin-left:-3px;border-radius:3px;background:#e0503e;z-index:3}
+.tam .pus .ib{background:var(--acc)}
+.pus svg{width:100%;height:100%;display:block;overflow:visible}
+
+.izin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 22px;border-radius:999px;border:0;background:var(--acc);color:#fff;font:700 17px var(--ui);cursor:pointer;z-index:4;box-shadow:0 8px 24px -10px var(--acc)}
+.derece{align-self:flex-start;font-size:clamp(56px,17vw,84px);font-weight:400;line-height:1;margin:10px 0 0 2px;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-1px}
+.bilgi{margin-top:4px;font-size:18px;line-height:1.5;color:var(--ink2)}.bilgi b{font-weight:600;color:var(--ink)}
+.alt-s{display:flex;align-items:flex-end;justify-content:space-between;width:100%;margin-top:auto;padding-top:6px}
+.dog{display:flex;align-items:flex-end;gap:3px;height:30px;border:0;background:none;padding:0;cursor:pointer}.dog i{display:block;width:8px;border-radius:2px;background:#7bd17b}.dog i:nth-child(1){height:30px}.dog i:nth-child(2){height:22px}.dog i:nth-child(3){height:14px}.dog i:nth-child(4){height:8px}
+.dog.orta i{background:#e8b84a}.dog.orta i:nth-child(1),.dog.orta i:nth-child(2){opacity:1}.dog.orta i:nth-child(n+3){opacity:.25}
+.dog.zayif i{background:#e0503e}.dog.zayif i:nth-child(n+2){opacity:.2}
+.har{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;background:none;color:var(--ink2);font-size:11.5px;cursor:pointer;text-decoration:none}
+.har svg{width:52px;height:46px;fill:none;stroke:var(--ink2);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.ipu{font-size:12px;color:var(--muted);line-height:1.4;margin:8px 0 0;max-width:420px}
+.ipu.on{color:#c0392b;font-weight:600}
 </style></head><body>
 <div class="ust"><a class="geri"></a></div>
-<main>
-<h1>Kıble Pusulası</h1>
-<button class="yer" id="yer"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="yerT">Konum bekleniyor…</span></button>
-<div class="pus" id="pus"><div class="hale"></div><div class="ok"></div>
-<svg viewBox="0 0 200 200"><g id="kadran"></g></svg>
-<div class="orta"><b id="der">–</b><span id="drs">kıble</span></div></div>
-<div class="drm" id="drm">Pusulayı başlatın</div>
-<div class="dugme"><button class="dg" id="bas">Pusulayı başlat</button><button class="dg ince" id="kon">Konumumu yenile</button></div>
-<div class="kartlar">
- <div class="kart"><small>Kıble açısı</small><b id="aci">–</b><i>coğrafi kuzeyden</i></div>
- <div class="kart"><small>Kâbe’ye uzaklık</small><b id="uz">–</b><i>kuş uçuşu</i></div>
- <div class="kart"><small>Kıble saati</small><b id="gs1">–</b><i id="gs1n">güneş tam önünüzde</i></div>
- <div class="kart"><small>Güneş arkanızda</small><b id="gs2">–</b><i>sırtınız güneşe dönük</i></div>
-</div>
-<div class="ipucu"><svg viewBox="0 0 44 28"><path d="M6 14c0-6 5-9 9-9 8 0 6 18 14 18 4 0 9-3 9-9s-5-9-9-9c-8 0-6 18-14 18-4 0-9-3-9-9z"/></svg><p><b>Ayar:</b> Telefonu yere paralel tutun. Yön kayıyorsa havada birkaç kez <b>“8”</b> çizerek çevirin. Mıknatıslı kılıf, demir ve hoparlörden uzak durun.</p></div>
-<p class="not" id="snot">Pusula manyetik kuzeyi gösterir; kıble açısı coğrafi kuzeye göredir. Aradaki fark (manyetik sapma) bulunduğunuz yere göre otomatik düzeltilir.</p>
-<p class="kucuk">Kıble saatinde güneşe doğru durursanız yüzünüz kıbleye döner; pusulası olmayan telefonlarda en güvenilir yol budur.</p>
+<main id="m">
+<button class="yer" id="yer"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="yerT">Konum alınıyor…</span></button>
+<div class="yon"><div class="hal"><svg viewBox="0 0 48 48" id="ok"><path d="M38 24H11M21 13 10 24l11 11"/></svg></div><b id="drm">Pusula hazırlanıyor…</b></div>
+<div class="pus" id="pus"><div class="ib"></div><svg viewBox="0 0 400 400"><g id="kadran"></g></svg><button class="izin hide" id="bas">Pusulayı başlat</button></div>
+<div class="derece" id="der">–</div>
+<div class="bilgi"><div>Kıble Açısı : <b id="aci">–</b></div><div>Kıble Saati : <b id="ks">–</b></div><div><b id="uz">–</b></div></div>
+<p class="ipu" id="ipu">Telefonu yere paralel tutun. Yön kayıyorsa havada “8” çizerek çevirin; mıknatıslı kılıf ve demirden uzak durun.</p>
+<div class="alt-s"><button class="dog" id="dog" title="Pusula doğruluğu"><i></i><i></i><i></i><i></i></button>
+<a class="har" id="har" href="https://qiblafinder.withgoogle.com/intl/tr/" target="_blank" rel="noopener" title="Google Qibla Finder ile haritada gör"><svg viewBox="0 0 52 46"><path d="M8 26 2 44h48l-6-18"/><path d="M14 30h-3M41 30h-3"/><path d="M26 3a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8z"/><circle cx="26" cy="11" r="2.6"/><path d="M19 33l7-3 7 3v7l-7 3-7-3z"/><path d="M19 33l7 3 7-3M26 36v7"/></svg>Harita</a></div>
 </main>
 <script>
-var KL=21.4225,KN=39.8262,Q=null,yon=null,son=0,titr=0,SAPMA=0,sapmaKaynak='';
+var KL=21.4225,KN=39.8262,Q=null,yon=null,son=0,titr=0,SAPMA=0,L=null,olcum=[];
 function kibleAci(la,lo){var D=Math.PI/180;return (Math.atan2(Math.sin((KN-lo)*D),Math.cos(la*D)*Math.tan(KL*D)-Math.sin(la*D)*Math.cos((KN-lo)*D))/D+360)%360}
 function uzak(la,lo){var D=Math.PI/180,a=Math.sin((KL-la)*D/2),b=Math.sin((KN-lo)*D/2),h=a*a+Math.cos(la*D)*Math.cos(KL*D)*b*b;return 2*6371*Math.asin(Math.sqrt(h))}
-function gunes(d,lat,lng){var r=Math.PI/180,n=d.getTime()/864e5+2440587.5-2451545,L=(280.46+.9856474*n)%360,g=((357.528+.9856003*n)%360)*r,l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*r,e=(23.439-4e-7*n)*r,
+function gunes(d,lat,lng){var r=Math.PI/180,n=d.getTime()/864e5+2440587.5-2451545,Lm=(280.46+.9856474*n)%360,g=((357.528+.9856003*n)%360)*r,l=(Lm+1.915*Math.sin(g)+.02*Math.sin(2*g))*r,e=(23.439-4e-7*n)*r,
   ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),de=Math.asin(Math.sin(e)*Math.sin(l)),gm=(18.697374558+24.06570982441908*n)%24,H=(gm*15+lng)*r-ra,f=lat*r;
   return{alt:Math.asin(Math.sin(f)*Math.sin(de)+Math.cos(f)*Math.cos(de)*Math.cos(H))/r,az:(Math.atan2(-Math.sin(H),Math.tan(de)*Math.cos(f)-Math.sin(f)*Math.cos(H))/r+360)%360}}
 function fark(a,b){return((a-b)%360+540)%360-180}
 function kibleSaati(lat,lng,hedef){var d=new Date();d.setHours(0,0,0,0);var en=null,ef=9;
   for(var m=0;m<1440;m++){var t=new Date(d.getTime()+m*6e4),s=gunes(t,lat,lng);if(s.alt<4)continue;var f=Math.abs(fark(s.az,hedef));if(f<ef){ef=f;en=t}}
   return ef<1.5?en.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'}):'Bugün yok'}
-/* İnternet yoksa yaklaşık manyetik sapma (WMM-2025, Türkiye ve çevresi) */
 function sapmaYaklasik(la,lo){if(la>34&&la<43.5&&lo>25&&lo<46)return 5.4+0.03*(la-38)+0.02*(lo-35);return null}
-function kadran(){var h='<circle cx="100" cy="100" r="96" fill="var(--paper)" stroke="var(--line2)" stroke-width="1"/><circle cx="100" cy="100" r="78" fill="none" stroke="var(--line)" stroke-width="1"/>';
-  for(var i=0;i<72;i++){var a=i*5,u=i%6===0?9:4,R=Math.PI/180*a;h+='<line x1="'+(100+94*Math.sin(R))+'" y1="'+(100-94*Math.cos(R))+'" x2="'+(100+(94-u)*Math.sin(R))+'" y2="'+(100-(94-u)*Math.cos(R))+'" stroke="var(--muted)" stroke-width="'+(i%18===0?1.8:.9)+'" opacity="'+(i%6===0?.9:.5)+'"/>'}
-  [['K',0],['D',90],['G',180],['B',270]].forEach(function(k){var R=Math.PI/180*k[1],x=100+70*Math.sin(R),y=100-70*Math.cos(R);h+='<text x="'+x+'" y="'+(y+6)+'" text-anchor="middle" font-size="16" font-weight="700" fill="'+(k[0]==='K'?'var(--red)':'var(--ink2)')+'" transform="rotate('+k[1]+' '+x+' '+y+')">'+k[0]+'</text>'});
-  if(Q!=null){var R=Math.PI/180*Q,x=100+86*Math.sin(R),y=100-86*Math.cos(R);
-    h+='<path d="M'+(100+60*Math.sin(R))+' '+(100-60*Math.cos(R))+'L'+(100+76*Math.sin(R))+' '+(100-76*Math.cos(R))+'" stroke="var(--acc)" stroke-width="3" stroke-linecap="round"/>';
-    h+='<g transform="translate('+x+' '+y+') rotate('+Q+')"><rect x="-10" y="-10" width="20" height="20" rx="2.5" fill="#1d1a16" stroke="var(--gold)" stroke-width="1"/><rect x="-10" y="-5" width="20" height="3.2" fill="#d6ab52"/><rect x="-2.5" y="2" width="5" height="8" rx="1" fill="#d6ab52" opacity=".85"/></g>'}
+/* Kadran (Ezan Vakti Pro düzeni): dış halka çentikleri, K D G B, iç halkalar, kıble yönünde Kâbe ve kırmızı ok */
+function kadran(){var C=200,h='<circle cx="200" cy="200" r="196" fill="var(--paper)" stroke="var(--ink2)" stroke-width="3"/><circle cx="200" cy="200" r="170" fill="none" stroke="var(--ink2)" stroke-width="2.5"/>';
+  for(var i=0;i<180;i++){var a=i*2,R=Math.PI/180*a,u=i%45===0?28:i%5===0?16:9,w=i%45===0?3:i%5===0?2:1.1,r1=170,r2=r1+u;
+    h+='<line x1="'+(C+r1*Math.sin(R))+'" y1="'+(C-r1*Math.cos(R))+'" x2="'+(C+r2*Math.sin(R))+'" y2="'+(C-r2*Math.cos(R))+'" stroke="var(--ink2)" stroke-width="'+w+'"/>'}
+  [['K',0],['D',90],['G',180],['B',270]].forEach(function(k){var R=Math.PI/180*k[1],x=C+140*Math.sin(R),y=C-140*Math.cos(R);h+='<text class="hf" data-x="'+x+'" data-y="'+y+'" x="'+x+'" y="'+(y+11)+'" text-anchor="middle" font-size="31" font-weight="700" font-family="Source Sans 3,system-ui,sans-serif" fill="'+(k[0]==='K'?'#e0503e':'var(--ink)')+'">'+k[0]+'</text>'});
+  [26,48,70,90].forEach(function(r,i){h+='<circle cx="200" cy="200" r="'+r+'" fill="none" stroke="var(--ink2)" stroke-opacity="'+(.32-i*.07)+'" stroke-width="1.4"/>'});
+  if(Q!=null){var R=Math.PI/180*Q,kx=C+92*Math.sin(R),ky=C-92*Math.cos(R),ox=C+132*Math.sin(R),oy=C-132*Math.cos(R);
+    h+='<g transform="translate('+ox+' '+oy+') rotate('+Q+')"><path d="M0 -15 L12 9 L0 3 L-12 9 Z" fill="#e0503e"/></g>';
+    h+='<g transform="translate('+kx+' '+ky+')" id="kabe"><circle r="31" fill="var(--line)" opacity=".9"/><g transform="translate(-18 -19)"><path d="M3 9 18 3l15 6v20l-15 6-15-6z" fill="#1b1b22"/><path d="M3 9l15 6 15-6M18 15v20" stroke="#3a3a46" stroke-width="1.2" fill="none"/><path d="M3 13.5l15 6 15-6v3.2l-15 6-15-6z" fill="#d9a531"/><path d="M5 15.4l13 5.2 13-5.2" stroke="#7a5a12" stroke-width=".7" stroke-dasharray="1.2 1.2" fill="none"/></g></g>'}
   $('#kadran').innerHTML=h}
-function ciz(){if(yon==null||Q==null)return;var gercek=(yon+SAPMA+360)%360;$('#kadran').style.transform='rotate('+(-gercek)+'deg)';var f=fark(Q,gercek),tam=Math.abs(f)<3;
-  $('#pus').classList.toggle('tam',tam);$('#der').textContent=tam?'✓':Math.round(Math.abs(f))+'°';$('#drs').textContent=tam?'kıble':(f>0?'sağa':'sola');
+function ciz(){if(Q==null)return;var m=$('#m');
+  if(yon==null){$('#kadran').setAttribute('transform','');$('#der').textContent=Math.round(Q)+'°';return}
+  var gercek=(yon+SAPMA+360)%360;$('#kadran').setAttribute('transform','rotate('+(-gercek).toFixed(1)+' 200 200)');
+  var k=$('#kabe');if(k){var R=Math.PI/180*Q;k.setAttribute('transform','translate('+(200+92*Math.sin(R))+' '+(200-92*Math.cos(R))+') rotate('+gercek.toFixed(1)+')')}
+  $$('#kadran .hf').forEach(function(t){t.setAttribute('transform','rotate('+gercek.toFixed(1)+' '+t.dataset.x+' '+t.dataset.y+')')});
+  var f=fark(Q,gercek),tam=Math.abs(f)<3;m.classList.toggle('tam',tam);
+  $('#der').textContent=Math.round(gercek)+'°';
+  $('#ok').innerHTML=tam?'<path d="M12 25l8 8 16-17"/>':'<path d="M38 24H11M21 13 10 24l11 11"/>';$('#ok').style.transform=!tam&&f>0?'scaleX(-1)':'';
   $('#drm').textContent=tam?'Kıbleye dönüksünüz':(f>0?'Sağa dönün':'Sola dönün');
   if(tam&&!titr){titr=1;try{navigator.vibrate&&navigator.vibrate([60,40,60])}catch(e){}}if(!tam&&Math.abs(f)>8)titr=0}
-function olay(e){var h=null;if(e.webkitCompassHeading!=null)h=e.webkitCompassHeading;else if((e.absolute||e.type==='deviceorientationabsolute')&&e.alpha!=null)h=360-e.alpha;
+/* Doğruluk göstergesi: son 2 sn'deki oynamaya bakar */
+function dogruluk(acc){var d=$('#dog');d.className='dog';var ip=$('#ipu');
+  if(acc!=null){if(acc>30)d.classList.add('zayif');else if(acc>15)d.classList.add('orta')}
+  else if(olcum.length>8){var mx=0;for(var i=1;i<olcum.length;i++)mx=Math.max(mx,Math.abs(fark(olcum[i],olcum[i-1])));if(mx>12)d.classList.add('zayif');else if(mx>6)d.classList.add('orta')}
+  var z=d.classList.contains('zayif');ip.classList.toggle('on',z);ip.textContent=z?'Pusula ayarsız görünüyor: telefonu havada birkaç kez “8” çizerek çevirin.':'Telefonu yere paralel tutun. Yön kayıyorsa havada “8” çizerek çevirin; mıknatıslı kılıf ve demirden uzak durun.'}
+var sonCiz=0;
+function olay(e){var h=null,acc=null;if(e.webkitCompassHeading!=null){h=e.webkitCompassHeading;acc=e.webkitCompassAccuracy}else if((e.absolute||e.type==='deviceorientationabsolute')&&e.alpha!=null)h=360-e.alpha;
   if(h==null)return;var so=(screen.orientation&&screen.orientation.angle)||window.orientation||0;h=(h+so+360)%360;
-  yon=yon==null?h:(yon+fark(h,yon)*.3+360)%360;son=Date.now();ciz()}
-function baslat(){var b=$('#bas');b.disabled=true;var ekle=function(){if('ondeviceorientationabsolute' in window)addEventListener('deviceorientationabsolute',olay);else addEventListener('deviceorientation',olay);
-    setTimeout(function(){if(!son){$('#drm').textContent='Bu cihazda pusula algılayıcısı bulunamadı. Kıble saatini kullanın.';b.disabled=false;b.classList.remove('hide')}},3500);$('#drm').textContent='Pusula ayarlanıyor…'};
-  if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted'){ekle();b.classList.add('hide')}else{$('#drm').textContent='Pusula izni verilmedi';b.disabled=false}}).catch(function(){b.disabled=false})}
-  else{ekle();b.classList.add('hide')}}
+  yon=yon==null?h:(yon+fark(h,yon)*.25+360)%360;son=Date.now();olcum.push(h);if(olcum.length>30)olcum.shift();
+  var t=performance.now();if(t-sonCiz>40){sonCiz=t;ciz()}if(olcum.length%15===0)dogruluk(acc!=null&&acc>=0?acc:null)}
+function dinle(){if('ondeviceorientationabsolute' in window)addEventListener('deviceorientationabsolute',olay);else addEventListener('deviceorientation',olay);
+  $('#drm').textContent='Pusula hazırlanıyor…';
+  setTimeout(function(){if(!son){$('#drm').textContent='Bu cihazda pusula yok';$('#ipu').textContent='Pusula algılayıcısı bulunamadı. Kıble saatinde güneşe dönün ya da sağ alttaki Harita düğmesini kullanın.';$('#dog').classList.add('hide')}},3500)}
+function baslat(){var b=$('#bas');
+  if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){
+    DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted'){b.classList.add('hide');dinle()}else{$('#drm').textContent='Pusula izni verilmedi'}}).catch(function(){b.classList.remove('hide')})}
+  else{b.classList.add('hide');dinle()}}
 function sapmaAl(l){var y=sapmaYaklasik(l.lat,l.lng),k='mihrab.sapma',c=LS.get(k,null);
-  var uygula=function(s,kay){SAPMA=s;sapmaKaynak=kay;$('#snot').innerHTML='Pusula manyetik kuzeyi gösterir; kıble açısı coğrafi kuzeye göredir. Buradaki fark (manyetik sapma) <b>'+(s>=0?s.toFixed(1)+'° doğu':(-s).toFixed(1)+'° batı')+'</b>'+(kay?' ('+kay+')':'')+' otomatik düzeltiliyor.';ciz()};
-  if(c&&Math.abs(c.la-l.lat)<.5&&Math.abs(c.lo-l.lng)<.5&&Date.now()-c.t<90*864e5){uygula(c.s,'WMM-2025');return}
-  if(y!=null)uygula(y,'yaklaşık');
-  fetch('/api/sapma?lat='+l.lat+'&lng='+l.lng).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&isFinite(j.sapma)){LS.set(k,{la:l.lat,lo:l.lng,s:j.sapma,t:Date.now()});uygula(j.sapma,'WMM-2025')}else if(y==null)$('#snot').textContent='Pusula manyetik kuzeyi gösterir. Bu bölge için manyetik sapma alınamadı; birkaç derecelik fark olabilir, kıble saatiyle doğrulayın.'}).catch(function(){})}
+  if(c&&Math.abs(c.la-l.lat)<.5&&Math.abs(c.lo-l.lng)<.5&&Date.now()-c.t<90*864e5){SAPMA=c.s;ciz();return}
+  if(y!=null){SAPMA=y;ciz()}
+  fetch('/api/sapma?lat='+l.lat+'&lng='+l.lng).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&isFinite(j.sapma)){LS.set(k,{la:l.lat,lo:l.lng,s:j.sapma,t:Date.now()});SAPMA=j.sapma;ciz()}}).catch(function(){})}
 function bugunKibleSaati(){try{var l=LS.get('mihrab.loc',null),st=LS.get('mihrab.pt2',{}),d=new Date(),A=st[l.k+'|'+d.getFullYear()+'-'+(d.getMonth()+1)],t=A&&A[d.getDate()-1];return t&&t.kible?t.kible:null}catch(e){return null}}
-function kur(l){Q=kibleAci(l.lat,l.lng);kadran();$('#aci').textContent=Q.toFixed(1)+'°';$('#uz').textContent=Math.round(uzak(l.lat,l.lng)).toLocaleString('tr-TR')+' km';
+function kur(l){L=l;Q=kibleAci(l.lat,l.lng);kadran();
+  $('#aci').textContent=Q.toFixed(1).replace('.',',')+'°';$('#uz').textContent=uzak(l.lat,l.lng).toFixed(1).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' km';
   $('#yerT').textContent=(l.name&&l.name!=='Konumunuz'?l.name:l.lat.toFixed(3)+', '+l.lng.toFixed(3));
-  var dk=bugunKibleSaati();$('#gs1').textContent=dk||kibleSaati(l.lat,l.lng,Q);$('#gs1n').textContent=dk?'Diyanet · güneş tam önünüzde':'güneş tam önünüzde';$('#gs2').textContent=kibleSaati(l.lat,l.lng,(Q+180)%360);
-  sapmaAl(l);
-  if(yon==null){$('#der').textContent=Math.round(Q)+'°';$('#drs').textContent='kuzeyden';$('#drm').textContent='Pusulayı başlatın'}else ciz()}
-function konum(){$('#yerT').textContent='Konum alınıyor…';konumAl(function(l){var e=LS.get('mihrab.loc',null);if(e&&e.lat!=null&&Math.abs(e.lat-l.lat)<.05&&Math.abs(e.lng-l.lng)<.05&&e.name)l.name=e.name;kur(l)},function(){var l=LS.get('mihrab.loc',null);if(l&&l.lat!=null)kur(l);else $('#yerT').textContent='Konum alınamadı · izin verip yenileyin'})}
+  $('#ks').textContent=bugunKibleSaati()||kibleSaati(l.lat,l.lng,Q);sapmaAl(l);ciz()}
+function konum(){$('#yerT').textContent='Konum alınıyor…';konumAl(function(l){var e=LS.get('mihrab.loc',null);if(e&&e.lat!=null&&Math.abs(e.lat-l.lat)<.05&&Math.abs(e.lng-l.lng)<.05&&e.name)l.name=e.name;kur(l)},function(){var l=LS.get('mihrab.loc',null);if(l&&l.lat!=null)kur(l);else $('#yerT').textContent='Konum alınamadı · dokunup yeniden deneyin'})}
 kadran();var L0=LS.get('mihrab.loc',null);if(L0&&L0.lat!=null)kur(L0);konum();
-$('#bas').onclick=baslat;$('#kon').onclick=konum;$('#yer').onclick=konum;
-if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission!=='function'){baslat()}
+$('#bas').onclick=baslat;$('#yer').onclick=konum;
+/* Android ve bilgisayarda izin gerekmez: girer girmez başlar. iPhone'da tek dokunuşla izin istenir. */
+if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){
+  /* Yeni Chrome'da da bu işlev var ama dokunmadan izin verir; iPhone ise dokunuş ister: önce kendiliğinden dene, olmazsa düğmeyi göster */
+  DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted')dinle();else{$('#bas').classList.remove('hide');$('#drm').textContent='Başlatmak için dokunun'}}).catch(function(){$('#bas').classList.remove('hide');$('#drm').textContent='Başlatmak için dokunun'})}
+else baslat();
 </script></body></html>
