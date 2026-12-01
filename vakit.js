@@ -4,7 +4,7 @@
    - Kayıtlar (localStorage):
        mihrab.loc        {k:'d9541', ilce, sehir, ulke, name, lat?, lng?}
        mihrab.vk.ham     {id, t, g:{'2026-12-01':[imsak,gunes,ogle,ikindi,aksam,yatsi,hicri]}}   (Diyanet'in ham vakitleri)
-       mihrab.vk.bil     {acik, Fajr:{v:1,o:10}, ...}  bildirim: v = vakit girince, o = kaç dakika önce (0 kapalı)
+       mihrab.vk.bil     {acik, Fajr:{v:1,o:[30,20,10]}, ...}  bildirim: v = vakit girince, o = kaç dakika önce (dizi)
        mihrab.pt2        {'<loc.k>|2026-12': [ {Fajr,Sunrise,Dhuhr,Asr,Maghrib,Isha,hicri,kible}, ... ]}  Diyanet vakitleri
                          (ana sayfa üst alanı ve diğer sayfalar bunu okur)
    - Bildirim planı Cache Storage'a ('mihrab-plan' / '/__vakit-plan') yazılır; sw.js oradan okur. Sunucu kuruluysa
@@ -66,10 +66,20 @@
   /* ---------- Konum ---------- */
   function konum() { return LS.get('mihrab.loc', null) }
   function diyanetMi(l) { return !!(l && l.ilce) }
-  /* Koordinattan Diyanet ilçesini bulur: OpenStreetMap ile yer adı → Diyanet listesinde eşleme */
+  /* Koordinattan yer adı: önce OpenStreetMap (Nominatim), cevap gelmezse BigDataCloud */
+  async function zamanli(url, ms) { var ac = new AbortController(), zt = setTimeout(function () { ac.abort() }, ms || 9000); try { var r = await fetch(url, { signal: ac.signal }); if (!r.ok) throw new Error('http ' + r.status); return await r.json() } finally { clearTimeout(zt) } }
+  async function adres(lat, lng) {
+    try {
+      var j = await zamanli('https://nominatim.openstreetmap.org/reverse?format=json&zoom=14&addressdetails=1&accept-language=tr&lat=' + lat + '&lon=' + lng);
+      if (j && j.address && (j.address.province || j.address.state || j.address.city)) return j.address;
+    } catch (e) { }
+    var b = await zamanli('https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=' + lat + '&longitude=' + lng + '&localityLanguage=tr');
+    var ad = (b.localityInfo && b.localityInfo.administrative) || [], sev = function (n) { var x = ad.filter(function (y) { return y.adminLevel === n }).pop(); return x && x.name };
+    return { country_code: (b.countryCode || '').toLowerCase(), country: b.countryName, province: sev(4) || b.principalSubdivision, state: b.principalSubdivision, county: sev(6) || b.city, town: b.city, village: sev(8) || b.locality, city: b.city };
+  }
+  /* Koordinattan Diyanet ilçesini bulur: yer adı → Diyanet listesinde il ve ilçe eşleme */
   async function koordinattan(lat, lng) {
-    var j = await (await fetch('https://nominatim.openstreetmap.org/reverse?format=json&zoom=12&addressdetails=1&accept-language=tr&lat=' + lat + '&lon=' + lng)).json();
-    var a = j.address || {}, cc = (a.country_code || '').toLowerCase();
+    var a = await adres(lat, lng), cc = (a.country_code || '').toLowerCase();
     var ulke = { id: '2', ad: 'TÜRKİYE' };
     if (cc && cc !== 'tr') { var U = await liste('ulkeler'); ulke = bul(U, [a.country]) || null; if (!ulke) throw new Error('ulke') }
     var S = await liste('sehirler', ulke.id);
@@ -77,20 +87,31 @@
     if (!il) throw new Error('il');
     var I = await liste('ilceler', il.id);
     var ilce = bul(I, [a.county, a.town, a.district, a.city_district, a.municipality, a.city, a.village, a.suburb]) || bul(I, [il.ad]) || I[0];
-    var yer = [a.village || a.suburb || a.neighbourhood || a.quarter].filter(Boolean)[0];
+    var yer = a.village || a.hamlet || a.suburb || a.neighbourhood || a.quarter || '';
     var osm = a.county || a.town || a.district || a.city_district || '';
     var osmIlce = osm && nz(osm) !== nz(ilce.ad) && nz(osm) !== nz(il.ad) ? tc(osm) : '';
+    if (yer && (nz(yer) === nz(osm) || nz(yer) === nz(ilce.ad) || nz(yer) === nz(il.ad))) yer = '';
     return {
       osmIlce: osmIlce,
       k: 'd' + ilce.id, ilce: ilce.id, sehir: il.id, ulke: ulke.id, lat: +(+lat).toFixed(4), lng: +(+lng).toFixed(4),
-      name: osmIlce ? osmIlce + ', ' + tc(il.ad) : tc(ilce.ad) === tc(il.ad) ? tc(il.ad) : tc(ilce.ad) + ', ' + tc(il.ad), il: tc(il.ad), ilceAd: tc(ilce.ad), yer: yer || '', ulkeAd: tc(ulke.ad)
+      name: osmIlce ? osmIlce + ', ' + tc(il.ad) : tc(ilce.ad) === tc(il.ad) ? tc(il.ad) : tc(ilce.ad) + ', ' + tc(il.ad), il: tc(il.ad), ilceAd: tc(ilce.ad), yer: yer ? tc(yer) : '', ulkeAd: tc(ulke.ad)
     };
   }
-  function gpsAl(zaman) {
-    return new Promise(function (ok, no) {
-      if (!navigator.geolocation) return no(new Error('gps'));
-      navigator.geolocation.getCurrentPosition(function (p) { ok(p.coords) }, no, { enableHighAccuracy: true, timeout: zaman || 15000, maximumAge: 600000 });
+  /* Önce hassas konum (GPS, 12 sn), olmazsa ağ konumu (son 30 dk içindeki de olur) */
+  function gpsAl() {
+    function dene(o) { return new Promise(function (ok, no) { navigator.geolocation.getCurrentPosition(function (p) { ok(p.coords) }, no, o) }) }
+    if (!navigator.geolocation) return Promise.reject({ code: 9 });
+    return dene({ enableHighAccuracy: true, timeout: 12000, maximumAge: 120000 }).catch(function (e) {
+      if (e && e.code === 1) throw e;
+      return dene({ enableHighAccuracy: false, timeout: 12000, maximumAge: 1800000 });
     });
+  }
+  function konumHata(e) {
+    var c = e && e.code;
+    if (c === 1) return 'Konum izni kapalı. Telefonun Ayarlar › Uygulamalar › el-Mihrâb (ya da Chrome) › İzinler › Konum bölümünden izin verin; sonra tekrar deneyin.';
+    if (c === 2 || c === 3) return 'Konum bulunamadı. Telefonda Konum (GPS) açık mı? Açık alanda tekrar deneyin ya da il ve ilçenizi seçin.';
+    if (c === 9) return 'Bu cihaz konum bilgisi vermiyor; il ve ilçenizi seçin.';
+    return 'Konumunuz bulundu ama yer adı alınamadı (internet?). Tekrar deneyin ya da il ve ilçenizi seçin.';
   }
   async function gpsIle() { var c = await gpsAl(); var l = await koordinattan(c.latitude, c.longitude); konumKaydet(l); return l }
   function konumKaydet(l) {
@@ -146,8 +167,10 @@
   }
 
   /* ---------- Bildirim planı ---------- */
-  var BIL0 = { acik: 0, Fajr: { v: 1, o: 10 }, Sunrise: { v: 0, o: 0 }, Dhuhr: { v: 1, o: 10 }, Asr: { v: 1, o: 10 }, Maghrib: { v: 1, o: 10 }, Isha: { v: 1, o: 10 } };
-  function bil() { var b = LS.get('mihrab.vk.bil', null) || JSON.parse(JSON.stringify(BIL0)); VK.forEach(function (k) { if (!b[k]) b[k] = { v: 0, o: 0 } }); return b }
+  /* o: vakitten kaç dakika önce hatırlatılacağı (birden çok olabilir); varsayılan 30, 20 ve 10 dakika önce + vakit girince */
+  var BIL0 = { acik: 0, Fajr: { v: 1, o: [30, 20, 10] }, Sunrise: { v: 0, o: [] }, Dhuhr: { v: 1, o: [30, 20, 10] }, Asr: { v: 1, o: [30, 20, 10] }, Maghrib: { v: 1, o: [30, 20, 10] }, Isha: { v: 1, o: [30, 20, 10] } };
+  function onceler(o) { return (Array.isArray(o) ? o : o > 0 ? [o] : []).map(Number).filter(function (x, i, A) { return x > 0 && A.indexOf(x) === i }).sort(function (a, b) { return b - a }) }
+  function bil() { var b = LS.get('mihrab.vk.bil', null) || JSON.parse(JSON.stringify(BIL0)); VK.forEach(function (k) { if (!b[k]) b[k] = { v: 0, o: [] }; b[k].o = onceler(b[k].o) }); return b }
   function bilKaydet(b) { LS.set('mihrab.vk.bil', b); planla() }
   function ramazanMi(d) { try { return +new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { month: 'numeric' }).format(d) === 9 } catch (e) { return false } }
   function plan(gunSay) {
@@ -158,10 +181,10 @@
       VK.forEach(function (v) {
         var ay = b[v] || {}, m = dk(t[v]); if (isNaN(m)) return;
         var z = new Date(d); z.setHours(Math.floor(m / 60), m % 60, 0, 0); var ad = AD[v];
-        if (ay.o > 0) {
-          var zo = z.getTime() - ay.o * 6e4;
-          if (zo > now) P.push({ z: zo, tag: gunKey(d) + '-' + v + '-o', b: (ram && v === 'Fajr' ? 'Sahur bitimine ' : ram && v === 'Maghrib' ? 'İftara ' : ad + ' vaktine ') + ay.o + ' dakika kaldı', g: t[v] + ' · ' + (l.name || '') });
-        }
+        onceler(ay.o).forEach(function (o) {
+          var zo = z.getTime() - o * 6e4;
+          if (zo > now) P.push({ z: zo, tag: gunKey(d) + '-' + v + '-o' + o, b: (ram && v === 'Fajr' ? 'Sahur bitimine ' : ram && v === 'Maghrib' ? 'İftara ' : ad + ' vaktine ') + o + ' dakika kaldı', g: t[v] + ' · ' + (l.name || '') });
+        });
         if (ay.v && z.getTime() > now) P.push({ z: z.getTime(), tag: gunKey(d) + '-' + v, b: ram && v === 'Maghrib' ? 'İftar vakti' : ram && v === 'Fajr' ? 'İmsak vakti · sahur sona erdi' : v === 'Sunrise' ? 'Güneş doğdu' : ad + ' vakti girdi', g: (v === 'Sunrise' ? 'Kerahat vakti başladı (yaklaşık 45 dk) · ' : '') + t[v] + ' · ' + (l.name || '') });
       });
     }
@@ -183,7 +206,7 @@
   }
   async function planla() {
     zamanlayicilar.forEach(clearTimeout); zamanlayicilar = [];
-    var P = plan(14);
+    var P = plan(10);
     try { var c = await caches.open('mihrab-plan'); await c.put('/__vakit-plan', new Response(JSON.stringify({ t: Date.now(), P: P }), { headers: { 'Content-Type': 'application/json' } })) } catch (e) { }
     try { var reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration(); if (reg && reg.active) reg.active.postMessage({ tip: 'vakit-plan' }) } catch (e) { }
     if (!bil().acik || !('Notification' in window) || Notification.permission !== 'granted') { sunucu(P); return P }
@@ -244,7 +267,7 @@
     o.addEventListener('click', function (e) { if (e.target === o || e.target.closest('[data-x]')) kapat() });
     gps.onclick = async function () {
       gps.textContent = 'Konum alınıyor…';
-      try { var l = await gpsIle(); kapat(l) } catch (e) { gps.textContent = '📍 Bulunduğum yeri bul'; Lst.innerHTML = '<div class="mvs-n">' + (e && e.code === 1 ? 'Konum izni verilmedi. Aşağıdan il ve ilçenizi seçebilirsiniz.' : 'Konum bulunamadı. Aşağıdan il ve ilçenizi seçin.') + '</div>'; setTimeout(ciz, 2500) }
+      try { var l = await gpsIle(); kapat(l) } catch (e) { gps.textContent = '📍 Bulunduğum yeri bul'; Lst.innerHTML = '<div class="mvs-n">' + konumHata(e) + '</div>'; setTimeout(ciz, 6000) }
     };
     function basliklar() {
       Y.innerHTML = yol.map(function (y, i) { return i < yol.length - 1 ? '<a href="#" data-i="' + i + '">' + (i === 0 ? 'Ülkeler' : tc(y.ad)) + '</a> ›' : '<span>' + (y.t === 'ulkeler' ? 'Ülke seçin' : y.t === 'sehirler' ? 'İl / şehir seçin' : 'İlçe seçin') + '</span>' }).join(' ');
@@ -284,9 +307,9 @@
   window.MV = {
     VK: VK, AD: AD, nz: nz, tc: tc, dk: dk, saat: saat, gunKey: gunKey,
     konum: konum, konumKaydet: konumKaydet, koordinattan: koordinattan, gpsIle: gpsIle, diyanetMi: diyanetMi, liste: liste,
-    hazirla: hazirla, indir: indir, yaz: yaz, gun: gun, ham: hamOku, kalanGun: kalanGun,
+    hazirla: hazirla, konumHata: konumHata, indir: indir, yaz: yaz, gun: gun, ham: hamOku, kalanGun: kalanGun,
     ayar: ayar,
-    bil: bil, bilKaydet: bilKaydet, plan: plan, planla: planla, izinIste: izinIste, sunucu: sunucu, goster: goster,
+    bil: bil, bilKaydet: bilKaydet, onceler: onceler, plan: plan, planla: planla, izinIste: izinIste, sunucu: sunucu, goster: goster,
     sunucuDurum: function () { return sunucuDurum && sunucuDurum.s }, secici: secici, ramazanMi: ramazanMi
   };
   /* Açılışta: vakitleri tazele, bildirimleri kur */
