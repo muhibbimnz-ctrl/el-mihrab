@@ -41,3 +41,17 @@ def denetle(U):
     if h:
         print("\n".join("HATA: " + x for x in h)); raise SystemExit(1)
     print("denetim tamam")
+
+def yaz(U):
+    """Ünite dosyasını yazar ve harita.json'da üniteyi açar (dosya alanı)."""
+    import json, os
+    kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "ingilizce")
+    with open(os.path.join(kok, U["id"] + ".json"), "w", encoding="utf-8") as f:
+        json.dump(U, f, ensure_ascii=False, separators=(",", ":"))
+    hp = os.path.join(kok, "harita.json")
+    H = json.load(open(hp, encoding="utf-8"))
+    for u in H["uniteler"]:
+        if u["id"] == U["id"]: u["dosya"] = U["id"] + ".json"
+    with open(hp, "w", encoding="utf-8") as f:
+        f.write(json.dumps(H, ensure_ascii=False, indent=1))
+    print("yazıldı:", U["id"])
