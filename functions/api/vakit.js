@@ -24,8 +24,8 @@ function cevap(veri, durum, sure) {
 const AYLAR = { ocak: 1, şubat: 2, mart: 3, nisan: 4, mayıs: 5, haziran: 6, temmuz: 7, ağustos: 8, eylül: 9, ekim: 10, kasım: 11, aralık: 12 };
 async function diyanettenOku(id) {
   const r = await fetch(`https://namazvakitleri.diyanet.gov.tr/tr-TR/${id}`, {
-    headers: { 'User-Agent': 'Mozilla/5.0 (el-Mihrab namaz vakti)', 'Accept-Language': 'tr-TR' },
-    cf: { cacheTtl: 21600, cacheEverything: true }
+    headers: { 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) el-Mihrab', 'Accept-Language': 'tr-TR' },
+    cf: { cacheTtl: 21600, cacheEverything: true }, signal: AbortSignal.timeout(8000)
   });
   if (!r.ok) throw new Error('diyanet ' + r.status);
   const html = await r.text(), gunler = [];
@@ -49,12 +49,13 @@ async function diyanettenOku(id) {
 }
 
 export async function onRequestGet({ request }) {
+  if (new URL(request.url).searchParams.get('t') === 'ping') return cevap({ tamam: 1 });
   const u = new URL(request.url), t = u.searchParams.get('t') || '', id = (u.searchParams.get('id') || '').replace(/\D/g, '');
-  if (!SURE[t]) return cevap({ hata: 'tur' }, 400);
+  if (!SURE[t]) return cevap({ hata: 'tur', t }, 200);
   if (t !== 'ulkeler' && !id) return cevap({ hata: 'id' }, 400);
   const yol = t === 'ulkeler' ? '/ulkeler' : `/${t}/${id}`;
   try {
-    const r = await fetch(KAYNAK + yol, { headers: { 'Accept': 'application/json' }, cf: { cacheTtl: SURE[t], cacheEverything: true } });
+    const r = await fetch(KAYNAK + yol, { headers: { 'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0 (Linux; Android 14) el-Mihrab' }, cf: { cacheTtl: SURE[t], cacheEverything: true }, signal: AbortSignal.timeout(8000) });
     if (!r.ok) throw new Error('kaynak ' + r.status);
     const j = await r.json();
     if (!Array.isArray(j) || !j.length) throw new Error('bos');
