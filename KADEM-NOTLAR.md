@@ -626,3 +626,9 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **mevzuat-2…5 yayımlandı (4×30) → MEVZUAT 5 DENEME TAMAM.** mv2: 633 (2,4,6,9,10,34,35), 657 (5,6,8,10,12,16,25,28,31,54,55,62,64,76,86,99), Anayasa 24,70,74,129, 4483/4,7,9, 4982/11,13,16, 3071/5,7 · mv3: Kariyer Basamakları Yön. 5,7,8,12,14,17,18,19,20,21,22; Kur’an Kursları Yön. 3,6,12,13,17,18,20-22,27,35; 657/36,48,72,81,105,108,126,130,131,135; Anayasa 128 · mv4: Atama ve Yer Değiştirme Yön. 2,5,6 (Başkan, il/ilçe müftüsü, murakıp, eğitim görevlisi),9,11,12,17,20-22,24,25,27; Sınav Yön. 2,5,6-10,13,14,16,17,18/A, EK-1 · mv5: Görev ve Çalışma Yön. 35,40,43,47,48; TCK 6,115,153,219,247,248,250,252,257,258,265,266,279; CMK 158; 4483/5-6; 657/6,9,17-21,74; 633/1,8,15,17; Anayasa 2.
 - Not: Kur’an Kursları Yönetmeliği 31/01/2026’da yenilendi (2012 yönetmeliği kaldırıldı); konu/mevzuat-8 eski yönetmeliğe göre yazılmışsa güncellenmeli.
 - **KALDIĞIM YER:** arapca 1–5 → mufettis (2026 duyurusu Masaüstü/ihtisas yazılı ve sözlü sınavı/Mufettis_Yardimciligi_Sinavi_2026_sinav_duyurusu.pdf: yazılı Anayasa, 633 ve Başkanlık mevzuatı, 657, 4483, TCK, CMK, Türkçe kompozisyon, Arapça; sözlü Kur’an, tefsir, hadis, akaid, fıkıh, siyer, Türk-İslam tarihi, genel kültür; yazılı ve sözlüden ayrı ayrı en az 70; başvuru: 4 yıllık dinî yükseköğrenim, 35 yaş, vaiz ve üstü kadroda 4/A, KPSSP3 ≥55) → aday, kbys, kurumici, gys.
+
+## 41. oturum — 2 Aralık 2026 (Farsça YDS denemeleri 11–20)
+- Kaynaklar depo dışında /home/claude/src/yf11.txt…; kısa açıklama denetimi /home/claude/bin/kisa.py (15 harften kısa şık açıklamalarını satır no ile listeler).
+- Yazılan denemeler ve kullanılan okuma / cloze konuları (tekrarlama):
+  - D11 ✓ okuma: Sa‘dî Bûstân, Çoğa Zenbil, bal arılarının azalması, hızlı moda (Rana Plaza), Gonbad-ı Kâbus · cloze: Hâce Abdullah Ensârî, Kamsar gülsuyu
+- **KALDIĞIM YER (41. oturum):** D11 yayımlandı; sıradaki D12.
