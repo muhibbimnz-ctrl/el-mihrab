@@ -67,7 +67,9 @@ button.sat{width:100%;background:none;border:0;border-top:1px solid var(--cizgi)
 .cip{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px 78px;margin-top:-6px}
 .cip a{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--cizgi);color:var(--ink2)}
 .cip a:active{background:var(--alt)}
-h3.dl{font:600 19px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:var(--ink);margin:28px 4px 10px}
+h3.dl{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font:600 20px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:var(--ink);margin:30px 4px 10px;padding-bottom:8px;border-bottom:1px solid var(--cizgi)}
+h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);font-family:var(--ar)}h3.dl em[lang=fa]{font-family:var(--fa)}h3.dl em[lang=en]{font-family:var(--seri);font-style:italic}
+.gv>b{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:3px}.sat b i{font-style:normal;font-weight:500;font-size:12px;letter-spacing:.02em;color:var(--sil);padding:2px 8px;border-radius:999px;background:var(--alt);vertical-align:2px;white-space:nowrap}
 .bslk+h3.dl{margin-top:8px}
 .sat.pas{opacity:.55}.sat .rz{flex:none;font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--cizgi);color:var(--sil)}
 
@@ -143,32 +145,37 @@ h3.dl{font:600 19px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:v
 <main>
  <!-- DİLLER -->
  <section class="sayfa" id="s-diller">
-  <div class="bslk"><h2>Diller</h2><p>Arapça, Farsça ve İngilizce: her dilin hikâyeleri, dersleri, sınav hazırlığı, sözlüğü ve çocuk bölümü bir arada.</p></div>
+  <div class="bslk"><h2>Diller</h2><p>Arapça, Farsça ve İngilizce: her dilin dersleri, hikâyeleri, sınav hazırlığı, sözlüğü ve çocuk bölümü bir arada.</p></div>
 
-  <h3 class="dl">Arapça</h3>
+  <h3 class="dl"><span>Arapça</span><em lang="ar" dir="rtl">العربية</em></h3>
   <div class="liste">
-   <a class="sat" href="arapca.html" data-ad="Modern Arapça"><span class="yz">ع</span><span class="gv"><b>Arapça dersler</b><small>Sesli dersler, hikâyeler, podcast, günlük hayat ve akademik metinler</small></span><span class="ok">›</span></a>
-   <a class="sat" href="roman.html?dil=ar" data-ad="Arapça roman"><span class="yz">رواية</span><span class="gv"><b>Arapça romanlar</b><small>Seviyeli roman okuma · dokun, anlamını gör</small></span><span class="ok">›</span></a>
-   <a class="sat" href="#yds" data-y="ar"><span class="yz">اخ</span><span class="gv"><b>Arapça YDS</b><small id="dOzAr">30 deneme · 2400 soru</small></span><span class="ok">›</span></a>
-   <a class="sat" href="sozluk.html?dil=ar" data-ad="Arapça Sözlük"><span class="yz">لغة</span><span class="gv"><b>Arapça sözlük</b><small>el-Lügat · Arapça–Türkçe · kök arama</small></span><span class="ok">›</span></a>
-   <a class="sat" href="cocuk.html#ar" data-ad="Arapça (Çocuk)"><span class="yz">أ ب</span><span class="gv"><b>Arapça çocuk</b><small>5–12 yaş · harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
+   <a class="sat" href="arapca.html" data-ad="Fasîh · Arapça dersler"><span class="yz">ع</span><span class="gv"><b>Fasîh<i>Arapça dersler</i></b><small>Sesli dersler, hikâyeler, podcast, günlük hayat ve akademik metinler</small></span><span class="ok">›</span></a>
+   <a class="sat" href="roman.html?dil=ar" data-ad="Hikâyât · Arapça romanlar"><span class="yz">رواية</span><span class="gv"><b>Hikâyât<i>Arapça romanlar</i></b><small>Seviyeli roman okuma · dokun, anlamını gör</small></span><span class="ok">›</span></a>
+   <a class="sat" href="#yds" data-y="ar"><span class="yz">اخ</span><span class="gv"><b>İmtihân<i>Arapça YDS</i></b><small id="dOzAr">30 deneme · 2400 soru</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=ar" data-ad="el-Lügat · Arapça sözlük"><span class="yz">لغة</span><span class="gv"><b>el-Lügat<i>Arapça sözlük</i></b><small>Arapça–Türkçe · kök arama</small></span><span class="ok">›</span></a>
+   <a class="sat" href="cocuk.html#ar" data-ad="Elif Bâ · Arapça çocuk"><span class="yz">أ ب</span><span class="gv"><b>Elif Bâ<i>Arapça çocuk</i></b><small>5–12 yaş · harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
   </div>
 
-  <h3 class="dl">Farsça</h3>
+  <h3 class="dl"><span>Farsça</span><em lang="fa" dir="rtl">فارسی</em></h3>
   <div class="liste">
-   <a class="sat" href="farsca.html" data-ad="Farsça"><span class="yz fa">فا</span><span class="gv"><b>Farsça dersler</b><small>Seviye metinleri, podcast, akademik ve İslami ilimler metinleri</small></span><span class="ok">›</span></a>
-   <a class="sat" href="roman.html?dil=fa" data-ad="Farsça roman"><span class="yz fa">رمان</span><span class="gv"><b>Farsça romanlar</b><small>Seviyeli roman okuma · dokun, anlamını gör</small></span><span class="ok">›</span></a>
-   <a class="sat" href="#yds" data-y="fa"><span class="yz fa">آز</span><span class="gv"><b>Farsça YDS</b><small id="dOzFa">10 deneme · 800 soru</small></span><span class="ok">›</span></a>
-   <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng"><span class="yz fa">فرهنگ</span><span class="gv"><b>Farsça sözlük</b><small>Ferheng · Farsça–Türkçe · Hâfız, Sa‘dî, Mevlânâ’dan beyitler</small></span><span class="ok">›</span></a>
+   <a class="sat" href="farsca.html" data-ad="Güftâr · Farsça dersler"><span class="yz fa">فا</span><span class="gv"><b>Güftâr<i>Farsça dersler</i></b><small>Seviye metinleri, podcast, akademik ve İslami ilimler metinleri</small></span><span class="ok">›</span></a>
+   <a class="sat" href="roman.html?dil=fa" data-ad="Dâstân · Farsça romanlar"><span class="yz fa">رمان</span><span class="gv"><b>Dâstân<i>Farsça romanlar</i></b><small>Seviyeli roman okuma · dokun, anlamını gör</small></span><span class="ok">›</span></a>
+   <a class="sat" href="#yds" data-y="fa"><span class="yz fa">آز</span><span class="gv"><b>Âzmûn<i>Farsça YDS</i></b><small id="dOzFa">10 deneme · 800 soru</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng · Farsça sözlük"><span class="yz fa">فرهنگ</span><span class="gv"><b>Ferheng<i>Farsça sözlük</i></b><small>Farsça–Türkçe · Hâfız, Sa‘dî, Mevlânâ’dan beyitler</small></span><span class="ok">›</span></a>
   </div>
 
-  <h3 class="dl">İngilizce</h3>
+  <h3 class="dl"><span>İngilizce</span><em lang="en">English</em></h3>
   <div class="liste">
-   <a class="sat" href="ingilizce.html" data-ad="İngilizce"><span class="yz la">En</span><span class="gv"><b>İngilizce çalışma</b><small>6 aylık program · günlük çalışma</small></span><span class="ok">›</span></a>
-   <a class="sat" href="ingilizce-unite.html" data-ad="Core &amp; Story English"><span class="yz la">CS</span><span class="gv"><b>İngilizce (yeni uygulama)</b><small>Core &amp; Story English · sıfırdan C1’e · diyalog, hikâye, 20 kelime</small></span><span class="ok">›</span></a>
-   <a class="sat" href="roman.html?dil=en" data-ad="İngilizce romanlar"><span class="yz la">St</span><span class="gv"><b>Romanlar</b><small>Klasik kitaplar: Aesop, Robinson Crusoe, Gulliver, Sherlock Holmes…</small></span><span class="ok">›</span></a>
-   <div class="sat pas" aria-disabled="true"><span class="yz la">YDS</span><span class="gv"><b>İngilizce YDS</b><small>Hazırlanıyor</small></span><span class="rz">yakında</span></div>
-   <a class="sat" href="sozluk.html?dil=en" data-ad="İngilizce Sözlük"><span class="yz la">Aa</span><span class="gv"><b>İngilizce sözlük</b><small>İngilizce–Türkçe · romanlardan örnek cümleler</small></span><span class="ok">›</span></a>
+   <a class="sat" href="ingilizce-unite.html" data-ad="Core &amp; Story English"><span class="yz la">CS</span><span class="gv"><b>Core &amp; Story English<i>İngilizce dersler</i></b><small>Sıfırdan C1’e 6 seviye · diyalog, hikâye, her ünitede 20 kelime</small></span><span class="ok">›</span></a>
+   <a class="sat" href="roman.html?dil=en" data-ad="Story Shelf · İngilizce romanlar"><span class="yz la">St</span><span class="gv"><b>Story Shelf<i>İngilizce romanlar</i></b><small>Klasik kitaplar: Aesop, Robinson Crusoe, Gulliver, Sherlock Holmes…</small></span><span class="ok">›</span></a>
+   <div class="sat pas" aria-disabled="true"><span class="yz la">YDS</span><span class="gv"><b>Exam Ready<i>İngilizce YDS</i></b><small>Hazırlanıyor</small></span><span class="rz">yakında</span></div>
+   <a class="sat" href="sozluk.html?dil=en" data-ad="Lexicon · İngilizce sözlük"><span class="yz la">Aa</span><span class="gv"><b>Lexicon<i>İngilizce sözlük</i></b><small>İngilizce–Türkçe · romanlardan örnek cümleler</small></span><span class="ok">›</span></a>
+   <a class="sat" href="cocuk.html#en" data-ad="ABC Garden · İngilizce çocuk"><span class="yz la">ABC</span><span class="gv"><b>ABC Garden<i>İngilizce çocuk</i></b><small>5–12 yaş · renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
+  </div>
+
+  <h3>Ayrıca</h3>
+  <div class="liste">
+   <a class="sat" href="ingilizce.html" data-ad="Daily English · 6 aylık program"><span class="yz la">6</span><span class="gv"><b>Daily English<i>6 aylık program</i></b><small>Her gün kısa bir çalışma · 6 ayda temel İngilizce</small></span><span class="ok">›</span></a>
   </div>
  </section>
 
@@ -183,8 +190,9 @@ h3.dl{font:600 19px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:v
  <section class="sayfa" id="s-sozluk">
   <div class="bslk"><h2>Sözlükler</h2><p>Kökten ya da kelimeden arama.</p></div>
   <div class="liste">
-   <a class="sat" href="sozluk.html?dil=ar" data-ad="Arapça Sözlük"><span class="yz">لغة</span><span class="gv"><b>el-Lügat</b><small>Arapça–Türkçe sözlük · kök arama</small></span><span class="ok">›</span></a>
-   <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng"><span class="yz fa">فرهنگ</span><span class="gv"><b>Ferheng</b><small>Farsça–Türkçe sözlük · Hâfız, Sa‘dî, Mevlânâ’dan beyitler</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=ar" data-ad="Arapça Sözlük"><span class="yz">لغة</span><span class="gv"><b>el-Lügat<i>Arapça sözlük</i></b><small>Arapça–Türkçe · kök arama</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng"><span class="yz fa">فرهنگ</span><span class="gv"><b>Ferheng<i>Farsça sözlük</i></b><small>Farsça–Türkçe · Hâfız, Sa‘dî, Mevlânâ’dan beyitler</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=en" data-ad="Lexicon · İngilizce sözlük"><span class="yz la">Aa</span><span class="gv"><b>Lexicon<i>İngilizce sözlük</i></b><small>İngilizce–Türkçe · romanlardan örnek cümleler</small></span><span class="ok">›</span></a>
   </div>
   <h3>Kelime çalışması</h3>
   <div class="liste">
@@ -197,8 +205,8 @@ h3.dl{font:600 19px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:v
  <section class="sayfa" id="s-cocuk">
   <div class="bslk"><h2>Çocuklar için</h2><p>5–12 yaş · oyunlarla harfler ve kelimeler.</p></div>
   <div class="liste">
-   <a class="sat" href="cocuk.html#ar" data-ad="Arapça (Çocuk)"><span class="yz">أ ب</span><span class="gv"><b>Arapça</b><small>Harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
-   <a class="sat" href="cocuk.html#en" data-ad="İngilizce (Çocuk)"><span class="yz la">ABC</span><span class="gv"><b>İngilizce</b><small>Renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
+   <a class="sat" href="cocuk.html#ar" data-ad="Arapça (Çocuk)"><span class="yz">أ ب</span><span class="gv"><b>Elif Bâ<i>Arapça</i></b><small>Harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
+   <a class="sat" href="cocuk.html#en" data-ad="İngilizce (Çocuk)"><span class="yz la">ABC</span><span class="gv"><b>ABC Garden<i>İngilizce</i></b><small>Renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
   </div>
  </section>
 </main>
