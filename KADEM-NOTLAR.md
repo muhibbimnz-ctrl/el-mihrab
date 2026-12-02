@@ -634,4 +634,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - D12 ✓ okuma: Târîh-i Beyhakî, Şûş’taki Darius sarayı, gülmenin sağlığa etkisi (Cousins, gülme yogası), e-ticaret ve küçük esnaf, Gencnâme · cloze: Envâr-ı Süheylî (Kâşifî), Rey’deki Tuğrul kulesi
   - D13 ✓ okuma: Ubeyd-i Zâkânî (Ahlâku’l-eşrâf), Şehr-i Sûhte, yürüyüş ve beyin (Stanford 2014, hipokampus), kooperatifler (Rochdale), Alamut kalesi · cloze: Senâî (Hadîka), Lâlecîn çömlekçiliği
   - D14 ✓ okuma: Hâkânî (Medâin Eyvanı, Tuhfetü’l-Irâkayn), Sultaniye kümbeti, çocuklarda miyopi ve gün ışığı, kitle fonlaması (Pulitzer, Özgürlük Heykeli), Kâşân Tabâtabâî evi · cloze: Menûçehrî, Sebalan dağı
-- **KALDIĞIM YER (41. oturum):** D11–D14 yayımlandı; sıradaki D15.
+  - D15 ✓ okuma: Merzbânnâme (Varâvînî), Nişabur firuzesi ve firuzekûbî, kan bağışı (Landsteiner), gig ekonomisi (İngiltere Yüksek Mahkemesi 2021), Tahran Gülistan Sarayı · cloze: Vîs ü Râmîn, Mâhân Şâhzâde bahçesi
+- **KALDIĞIM YER (41. oturum sonu):** Farsça YDS **1–15. denemeler tamam (1200 soru)**. Kullanıcı 15’te durmayı istedi (“15 yap yeter”); 16–20 yazılmayacak, ancak kullanıcı yeniden isterse D16’dan devam (yukarıdaki bütün okuma/cloze konularını tekrarlama).
