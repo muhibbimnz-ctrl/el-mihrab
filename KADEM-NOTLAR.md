@@ -572,4 +572,8 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **C1 Ü10:** vakıf hibesi başvurusu (Aylin+Mehmet), 43 destek mektubu, Ayşe Hanım'ın el yazısı mektubu okuma odası kapısında çerçeveli; okuma odası eylülde açıldı.
 - **C1 Ü11:** Berlin 6 mahalle kütüphanesini kapatacaktı; Elif'in analizi (editör Herr Vogel), Herr Becker: "a harbour should never close in bad weather"; plan iptal.
 - **C1 Ü12:** Ayşe Hanım'ın anı kitabı yayınevince reddedildi, kooperatif bastı; tanıtımda Kemal (görüntülü) 1963 mektubunun annesi için yazıldığını açıkladı (9. bölüm); ithaf: "For the boy who waited for the letter."
-- **KALDIĞIM YER:** C1 Ünite 13 (c1-13, "Second Chapters", zaman sistemi 2. tur) → 24.
+- **C1 Ü13:** Herr Becker emekli; Wannsee'de gençlik kulübünün 1938 ahşap teknesini restore ediyor (Lena, Max); tekne adı "Harbour".
+- **C1 Ü14:** Deniz'in dedesi Selim Kaya (tayfa) 1979 bora gecesi kazazedeleri kurtardı; ağ altındaki çocuk = Deniz'in öğretmeni Mr. Arslan.
+- **C1 Ü15:** Aylin'in dairesinde duvar arkasında Kemal'in babasının sandığı (1963 Köln bileti, mızıka, astara dikili gönderilmemiş mektup: "My son is waiting." – ustabaşı Herr Brandt). Sandık Omar'la Köln'e.
+- **C1 Ü16:** Mina'nın Kyoto doğum günü yolculuğu iptal; Kenji'nin büyükannesi Hana (88) kendisi geldi; 1000 kâğıt turna incir ağacında.
+- **KALDIĞIM YER:** C1 Ünite 17 (c1-17, "Those Who Stayed", ilgi/ortaç cümleleri 2. tur) → 24.
