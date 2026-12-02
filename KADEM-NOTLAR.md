@@ -567,4 +567,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **C1 Ü4–5 yayında.** Ü4: Hasan Bey depoda 1975–79 mimari çizimlerini buldu; Ekim 1979'da Ankara'da mimarlık okuyacaktı, babası hastalanınca dükkânı devraldı; 69 yaşında akşam kursuna (mimarlık tarihi) kaydoldu. Ü5: kütüphanede "Houses That Are Gone" sergisi (23 çizim + anılar); cumbalı sarı ev (terzi) 1981'de ilk yıkılan; Zeynep (Deniz'in annesi) dolapta Kaptan Rasim'in babasının balkon fotoğrafını buldu; çizimler müzenin ek binasına.
 - **Ekran yönü:** manifest "orientation": "any" yapıldı (tablette yatay).
 - **C1 Ü6–7 yayında.** Ü6: pazarın arkasındaki 1590 hamamı ("şarkı söyleyen hayalet" = su yolu + kubbe pencerelerinde rüzgâr); bânîsi dul **Hatice** (vakıf kaydı, kilit taşı); restorasyon mayısta, bir kubbe penceresi olduğu gibi bırakıldı. Ü7: Kemal'in (90) yakın hafızası zayıflıyor (bakıcısı **Marta**), eski anıları güçlü; Omar 1962 vapur şarkısının plağını buldu; pazar aramaları şarkıyla bitiyor; Elif her ay ziyaret ediyor.
-- **KALDIĞIM YER:** C1 Ünite 8 (c1-08, "Had I Known", ileri koşul) → 24.
+- **C1 Ü8 yayında:** Ms. Karaca Paris'te 1999'da görevi alan **Nermin Aksoy** ile karşılaştı; barıştılar; birlikte haftalık köşe "Had I Stayed" yazıyorlar.
+- **KALDIĞIM YER:** C1 Ünite 9 (c1-09, "Word for Word", dolaylı anlatım) → 24.
