@@ -67,6 +67,9 @@ button.sat{width:100%;background:none;border:0;border-top:1px solid var(--cizgi)
 .cip{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px 78px;margin-top:-6px}
 .cip a{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--cizgi);color:var(--ink2)}
 .cip a:active{background:var(--alt)}
+h3.dl{font:600 19px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:var(--ink);margin:28px 4px 10px}
+.bslk+h3.dl{margin-top:8px}
+.sat.pas{opacity:.55}.sat .rz{flex:none;font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--cizgi);color:var(--sil)}
 
 /* YDS */
 .seg{display:flex;padding:3px;border-radius:12px;background:var(--alt);margin:0 0 16px}
@@ -140,33 +143,38 @@ button.sat{width:100%;background:none;border:0;border-top:1px solid var(--cizgi)
 <main>
  <!-- DİLLER -->
  <section class="sayfa" id="s-diller">
-  <div class="bslk"><h2>Diller</h2><p>Arapça, Farsça ve İngilizce: dersler, okuma ve sınav hazırlığı.</p></div>
+  <div class="bslk"><h2>Diller</h2><p>Arapça, Farsça ve İngilizce: her dilin hikâyeleri, dersleri, sınav hazırlığı, sözlüğü ve çocuk bölümü bir arada.</p></div>
+
+  <h3 class="dl">Arapça</h3>
   <div class="liste">
    <div>
-    <a class="sat" href="arapca.html" data-ad="Modern Arapça"><span class="yz">ع</span><span class="gv"><b>Modern Arapça</b><small>Sesli dersler, hikâyeler, podcast, günlük hayat ve akademik metinler</small></span><span class="ok">›</span></a>
-    <div class="cip"><a href="arapca.html" data-ad="Modern Arapça">Dersler</a><a href="roman.html?dil=ar" data-ad="Arapça roman">Roman okuma</a><a href="sozluk.html?dil=ar" data-ad="Arapça Sözlük">Sözlük</a><a href="#yds" data-y="ar">YDS</a></div>
+    <a class="sat" href="arapca.html" data-ad="Modern Arapça"><span class="yz">ع</span><span class="gv"><b>Arapça hikâye programı</b><small>Sesli dersler, hikâyeler, podcast, günlük hayat ve akademik metinler</small></span><span class="ok">›</span></a>
+    <div class="cip"><a href="arapca.html" data-ad="Modern Arapça">Dersler</a><a href="roman.html?dil=ar" data-ad="Arapça roman">Roman okuma</a></div>
    </div>
+   <a class="sat" href="#yds" data-y="ar"><span class="yz">اخ</span><span class="gv"><b>Arapça YDS</b><small id="dOzAr">30 deneme · 2400 soru</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=ar" data-ad="Arapça Sözlük"><span class="yz">لغة</span><span class="gv"><b>Arapça sözlük: el-Lügat</b><small>Arapça–Türkçe · kök arama</small></span><span class="ok">›</span></a>
+   <a class="sat" href="cocuk.html#ar" data-ad="Arapça (Çocuk)"><span class="yz">أ ب</span><span class="gv"><b>Arapça çocuk</b><small>5–12 yaş · harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
+  </div>
+
+  <h3 class="dl">Farsça</h3>
+  <div class="liste">
    <div>
-    <a class="sat" href="farsca.html" data-ad="Farsça"><span class="yz fa">فا</span><span class="gv"><b>Farsça</b><small>Seviye metinleri, akademik ve İslami ilimler metinleri</small></span><span class="ok">›</span></a>
-    <div class="cip"><a href="farsca.html" data-ad="Farsça">Dersler</a><a href="roman.html?dil=fa" data-ad="Farsça roman">Roman okuma</a><a href="sozluk.html?dil=fa" data-ad="Ferheng">Ferheng</a><a href="#yds" data-y="fa">YDS</a></div>
+    <a class="sat" href="farsca.html" data-ad="Farsça"><span class="yz fa">فا</span><span class="gv"><b>Farsça dersler ve metinler</b><small>Seviye metinleri, podcast, akademik ve İslami ilimler metinleri</small></span><span class="ok">›</span></a>
+    <div class="cip"><a href="farsca.html" data-ad="Farsça">Dersler</a><a href="roman.html?dil=fa" data-ad="Farsça roman">Roman okuma</a></div>
    </div>
-   <a class="sat" href="ingilizce-unite.html" data-ad="Core &amp; Story English"><span class="yz la">CS</span><span class="gv"><b>İngilizce: Core &amp; Story English</b><small>Sıfırdan C1'e · diyalog, hikâye, 20 kelime · klavyesiz</small></span><span class="ok">›</span></a>
-   <a class="sat" href="ingilizce.html" data-ad="İngilizce"><span class="yz la">En</span><span class="gv"><b>İngilizce: 6 Aylık Program</b><small>Dersler, okuma ve kelime</small></span><span class="ok">›</span></a>
+   <a class="sat" href="#yds" data-y="fa"><span class="yz fa">آز</span><span class="gv"><b>Farsça YDS</b><small id="dOzFa">10 deneme · 800 soru</small></span><span class="ok">›</span></a>
+   <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng"><span class="yz fa">فرهنگ</span><span class="gv"><b>Farsça sözlük: Ferheng</b><small>Farsça–Türkçe · Hâfız, Sa‘dî, Mevlânâ’dan beyitler</small></span><span class="ok">›</span></a>
   </div>
-  <h3>Sınava hazırlık</h3>
+
+  <h3 class="dl">İngilizce</h3>
   <div class="liste">
-   <a class="sat" href="#yds" data-y="ar"><span class="yz">اخ</span><span class="gv"><b>YDS Arapça</b><small id="dOzAr">30 deneme · 2400 soru</small></span><span class="ok">›</span></a>
-   <a class="sat" href="#yds" data-y="fa"><span class="yz fa">آز</span><span class="gv"><b>YDS Farsça</b><small id="dOzFa">10 deneme · 800 soru</small></span><span class="ok">›</span></a>
-  </div>
-  <h3>Çocuklar için</h3>
-  <div class="liste">
-   <a class="sat" href="cocuk.html#ar" data-ad="Arapça (Çocuk)"><span class="yz">أ ب</span><span class="gv"><b>Arapça (Çocuk)</b><small>5–12 yaş · harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
-   <a class="sat" href="cocuk.html#en" data-ad="İngilizce (Çocuk)"><span class="yz la">ABC</span><span class="gv"><b>İngilizce (Çocuk)</b><small>5–12 yaş · renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
-  </div>
-  <h3>Sözlükler</h3>
-  <div class="liste">
-   <a class="sat" href="sozluk.html?dil=ar" data-ad="Arapça Sözlük"><span class="yz">لغة</span><span class="gv"><b>el-Lügat</b><small>Arapça–Türkçe sözlük · kök arama</small></span><span class="ok">›</span></a>
-   <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng"><span class="yz fa">فرهنگ</span><span class="gv"><b>Ferheng</b><small>Farsça–Türkçe sözlük</small></span><span class="ok">›</span></a>
+   <a class="sat" href="roman.html?dil=en" data-ad="İngilizce hikâyeler"><span class="yz la">St</span><span class="gv"><b>İngilizce hikâyeler</b><small>Klasik kitaplar: Aesop, Robinson Crusoe, Gulliver, Sherlock Holmes…</small></span><span class="ok">›</span></a>
+   <div>
+    <a class="sat" href="ingilizce-unite.html" data-ad="Core &amp; Story English"><span class="yz la">CS</span><span class="gv"><b>İngilizce: Core &amp; Story English</b><small>Sıfırdan C1'e · diyalog, hikâye, 20 kelime · klavyesiz</small></span><span class="ok">›</span></a>
+    <div class="cip"><a href="ingilizce-unite.html" data-ad="Core &amp; Story English">Üniteler</a><a href="ingilizce.html" data-ad="İngilizce">6 Aylık Program</a></div>
+   </div>
+   <div class="sat pas" aria-disabled="true"><span class="yz la">YDS</span><span class="gv"><b>İngilizce YDS</b><small>Yakında</small></span><span class="rz">yakında</span></div>
+   <a class="sat" href="cocuk.html#en" data-ad="İngilizce (Çocuk)"><span class="yz la">ABC</span><span class="gv"><b>İngilizce çocuk</b><small>5–12 yaş · renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
   </div>
  </section>
 
