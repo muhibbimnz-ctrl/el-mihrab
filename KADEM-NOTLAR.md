@@ -596,4 +596,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 28 ✓ fa-ghar-aflatun (Platon’un mağarası) · fa-nahamahangi (bilişsel çelişki, Festinger) · fa-kish (Kîş adası) · fa-farsudegi (tükenmişlik, Maslach)
   - 29 ✓ fa-chaqi-kudakan (çocukluk obezitesi) · fa-tafakkor-naqadane (eleştirel düşünme, Stanford 2016) · fa-salmandi (nüfus yaşlanması) · fa-al-ahmad (Âl-i Ahmed, Garpzedelik)
   - 30 ✓ fa-james-webb (JWST) · fa-zayanderud (Zâyenderûd’un kuruması) · fa-nerkh-arz (döviz kuru, devalüasyon, J eğrisi) · fa-samanian (Sâmânîler, Buhara)
-- **KALDIĞIM YER (34. oturum):** metinler 30 bitti → sıradaki 31.
+  - 31 ✓ fa-hammam (temizlik ve hamam, Gencalî Han) · fa-haq-moallef (telif hakkı, Anne Yasası, Bern) · fa-influencer (fenomenler, parasosyal ilişki) · fa-moqarnas (mukarnas, el-Kâşî)
+- **KALDIĞIM YER (34. oturum):** metinler 31 bitti → sıradaki 32.
