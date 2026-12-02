@@ -580,4 +580,8 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **C1 Ü18:** incir ağacı kesilecek söylentisi asılsız; mantar hastalığı, budama; 7 fidan (okuma odası, Mina, Rıza Usta, Becker'in kulübü, Köln/Kemal, Kyoto/Hana, 7.si gizli).
 - **C1 Ü19:** Omar akademi seçmesinde diz bağı koptu; fizyoterapist Dr. Leyla; Omar fizyoterapi okuyor.
 - **C1 Ü20:** Mr. Arslan 40. yıl töreni, 300+ mezun mektubu "But for you…"; Selim sahnede konuştu; mektuplar Selim'in "lifeline" kutusunda.
-- **KALDIĞIM YER:** C1 Ünite 21 (c1-21, "In Their Own Words", dolaylı anlatım 2. tur) → 24.
+- **C1 Ü21:** Elif'in "In Their Own Words" dizisi; Kemal Aydın röportajı (Köln'e Şubat 1969, "a second mother, a strict one"); altyazı "Kemal Aydın, thinking."
+- **C1 Ü22:** Deniz münazara finalinde karşı tarafı savundu ve kazandı; Ayşe Hanım kupayı bir haftalığına aldı.
+- **C1 Ü23:** Ms. Karaca'nın yazı atölyesi; Ayşe Hanım'ın cümlesi: "My father wrote other people's love letters, and never once his own." (2. baskının son sayfası).
+- **C1 Ü24 (final):** "Harbour" ilk seferi (Lena kaptan); 2. baskı kutlaması; 7. fidan okulun önünde, "For those who come", koruyucusu Deniz; Aylin yeni kitaba başladı.
+- **C1 TAMAMLANDI (24/24). Core & Story English kursu bitti: A1 → C1.** Tüm c1 üniteleri hepsi.py ile TAMAM, 20/20.
