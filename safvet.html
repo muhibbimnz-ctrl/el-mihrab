@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="tr"><head>
+<script src="kalkan.js"></script><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://api.quranpedia.net https://cloudflareinsights.com https://*.cloudflareinsights.com https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Safvetü’t-Tefâsîr — Medrese · el-Mihrâb</title>
+<meta name="description" content="Sâbûnî’nin Safvetü’t-Tefâsîr’i ile âyet âyet çalışma: kelime kelime Türkçe meal, Elmalılı meali, sarf, i‘râb ve kıraat">
+<meta name="theme-color" content="#0e5a43">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3ead4;--paper:#fbf6e8;--card:#fffaf0;--ink:#2a2216;--ink2:#4a3f2c;--muted:#857455;
+  --accent:#0e5a43;--accentSoft:#e3efe7;--gold:#b0852f;--goldSoft:#f3e6c4;--line:#e3d4ad;--line2:#d6c391;--hl:#fff1c4;
+  --ui:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--disp:'Cormorant Garamond',Georgia,serif;
+  --qfont:'Amiri Quran';--qsize:34px;--qz:1;--tz:1;--hh:58px
+}
+[data-theme="gece"]{--bg:#0c1311;--paper:#111a16;--card:#15201b;--ink:#ece3cc;--ink2:#cfc5ab;--muted:#958c75;--accent:#4cc196;--accentSoft:#173328;--gold:#d6ab52;--goldSoft:#2a2414;--line:#24312b;--line2:#34453c;--hl:#2c2a16}
+[data-theme="zumrut"]{--bg:#e6efe9;--paper:#f5faf6;--card:#fbfdfb;--ink:#122219;--ink2:#2c4236;--muted:#5f7a6b;--accent:#0b6a4e;--accentSoft:#d8ebe1;--gold:#9a7429;--goldSoft:#ece2c6;--line:#cfe0d5;--line2:#b4cfbf;--hl:#fdf3cf}
+[data-theme="sade"]{--bg:#f6f6f4;--paper:#fff;--card:#fff;--ink:#1d1d1b;--ink2:#3c3c38;--muted:#77756e;--accent:#1f5f8b;--accentSoft:#e3eef6;--gold:#a4802e;--goldSoft:#f2ead6;--line:#e6e4de;--line2:#d4d1c7;--hl:#fff6cf}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);-webkit-text-size-adjust:100%}
+[lang="ar"]{font-family:'Amiri',serif}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent)}
+.hide{display:none!important}
+
+/* ---------- üst çubuk ---------- */
+.ust{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;min-height:var(--hh);padding:calc(8px + env(safe-area-inset-top,0px)) 12px 8px;background:var(--paper);border-bottom:1px solid var(--line2)}
+.geri{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:10px;border:1px solid var(--line2);background:var(--card);color:var(--ink2);text-decoration:none;font-size:22px;flex:none}
+.bas{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.bas b{font:600 18px var(--serif);white-space:nowrap}
+.bas small{font-family:'Amiri',serif;color:var(--gold);font-size:14px}
+.sec{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
+.sec select,.sec input{height:38px;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:10px;padding:0 8px;font:600 15px var(--ui)}
+.sec select{max-width:170px}
+.sec input{width:62px;text-align:center}
+.ib{width:38px;height:38px;border-radius:10px;border:1px solid var(--line2);background:var(--card);color:var(--ink2);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ib:disabled{opacity:.35;cursor:default}
+.ib svg{width:20px;height:20px}
+
+/* ---------- ayar penceresi ---------- */
+.ayar{position:absolute;top:calc(100% + 6px);inset-inline-end:10px;width:290px;background:var(--paper);border:1px solid var(--line2);border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);padding:12px 14px;z-index:40}
+.ayar h4{margin:0 0 8px;font:700 12px var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.ayar label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ayar label:last-of-type{border-bottom:0}
+.ayar input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+.boy{display:flex;align-items:center;gap:6px}
+.boy button{width:34px;height:30px;border:1px solid var(--line2);background:var(--card);border-radius:8px;font-weight:700}
+
+/* ---------- çalışma alanı ---------- */
+.alan{display:flex;flex-direction:column}
+.ayet-s{background:var(--paper);border-bottom:1px solid var(--line2)}
+.safvet{background:var(--card)}
+@media (min-width:980px){
+  body{overflow:hidden}
+  .alan{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(400px,1fr);height:calc(100dvh - var(--hh) - env(safe-area-inset-top,0px))}
+  .safvet{order:1;overflow:auto;border-inline-end:1px solid var(--line2)}
+  .ayet-s{order:2;display:flex;flex-direction:column;overflow:hidden;border-bottom:0}
+  .ayet-s .liste{flex:1;overflow:auto}
+  .alt{display:none!important}
+}
+
+/* âyet sütunu */
+.sbas{display:flex;align-items:baseline;gap:10px;padding:14px 18px 6px}
+.sbas .sar{font-family:'Amiri',serif;font-size:24px;color:var(--accent);direction:rtl}
+.sbas .str{font:600 16px var(--serif);color:var(--ink2)}
+.sbas .bol{margin-inline-start:auto;font-size:12.5px;font-weight:700;color:var(--gold);background:var(--goldSoft);border-radius:20px;padding:3px 10px;white-space:nowrap}
+.liste{padding:0 12px 14px}
+.ay{border:1px solid transparent;border-radius:16px;padding:10px 10px 12px;margin:6px 0;transition:background .15s,border-color .15s;cursor:pointer}
+.ay:hover{background:color-mix(in srgb,var(--card) 70%,transparent)}
+.ay.on{background:var(--card);border-color:var(--line2);box-shadow:0 8px 22px -18px rgba(60,40,10,.5)}
+.ay .no{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.ay .no i{font-style:normal;display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);font-family:'Amiri',serif;font-size:15px}
+.ay .no .ok{margin-inline-start:auto;font-weight:600;color:var(--accent);opacity:0}
+.ay.on .no .ok{opacity:1}
+.kl{display:flex;flex-wrap:wrap;direction:rtl;gap:4px 2px;justify-content:flex-start}
+.k{display:flex;flex-direction:column;align-items:center;padding:4px 6px 5px;border-radius:10px;border:1px solid transparent;cursor:pointer;background:none;min-width:0}
+.k:hover{background:var(--accentSoft)}
+.k.sel{background:var(--hl);border-color:var(--gold)}
+.k .a{font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize) * var(--qz));line-height:1.75;color:var(--ink);direction:rtl}
+.k .o{font-size:12px;color:var(--gold);direction:ltr;margin-top:-2px;white-space:nowrap}
+.k .m{font-size:13px;color:var(--ink2);direction:ltr;text-align:center;max-width:9.5em;line-height:1.2;margin-top:1px}
+body.km-yok .k .m,body.ok-yok .k .o{display:none}
+.ay .mealt{margin:8px 4px 0;padding-top:8px;border-top:1px dashed var(--line2);font:calc(16px * var(--tz))/1.6 var(--serif);color:var(--ink2)}
+.ay .mealt b{font:700 11.5px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-inline-end:6px}
+body.meal-yok .mealt{display:none}
+.ip{font-size:13px;color:var(--muted);text-align:center;margin:8px 0 0}
+
+/* kelime kartı */
+.kart{border-top:1px solid var(--line2);background:var(--paper);padding:10px 16px 16px;max-height:62%;overflow:auto}
+.grp{display:none}
+.kart-h{display:flex;align-items:center;gap:8px}
+.kart-h .ref{flex:1;text-align:center;font-size:12.5px;color:var(--muted);font-weight:700}
+.kart-w{font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize) * 1.15);text-align:center;direction:rtl;color:var(--accent);line-height:1.8}
+.kart-ok{text-align:center;color:var(--gold);font-size:14px;margin-top:-6px}
+.sek{display:flex;gap:4px;background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:4px;margin:8px 0 10px}
+.sek button{flex:1;border:0;background:none;border-radius:9px;padding:7px 4px;font:600 14.5px var(--ui);color:var(--ink2)}
+.sek button i{font-style:normal;font-family:'Amiri',serif;opacity:.7;margin-inline-start:3px}
+.sek button[aria-selected="true"]{background:var(--accent);color:#fff}
+.kb{font-size:15px}
+.an-b{font:600 21px var(--serif);text-align:center;margin:2px 0 10px}
+.kwt{width:100%;border-collapse:collapse;font-size:15px}
+.kwt th{text-align:start;color:var(--muted);font-weight:600;padding:6px 10px 6px 0;width:34%;vertical-align:top;border-bottom:1px solid var(--line)}
+.kwt td{padding:6px 0;border-bottom:1px solid var(--line)}
+.kar{font-family:'Amiri',serif;font-size:1.15em;direction:rtl;unicode-bidi:isolate}
+.tah{font-size:11px;background:var(--goldSoft);color:var(--ink2);border-radius:6px;padding:1px 6px;margin-inline-start:4px}
+.kir{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;margin:0 0 8px;overflow:hidden}
+.kir p{margin:4px 0;font-size:15px;line-height:1.5}
+.kir .ira{font-family:'Amiri',serif;font-size:19px;direction:rtl;text-align:right;color:var(--ink);line-height:1.7}
+.kseg{float:inline-start;font-family:var(--qfont),'Amiri Quran',serif;font-size:22px;color:var(--accent);margin-inline-end:10px;line-height:1.3}
+.knote{font-size:13.5px;color:var(--muted);line-height:1.5}
+.kok{font-size:12.5px;color:var(--muted);text-align:center;margin:10px 0 2px;padding:6px;border-radius:8px;background:var(--goldSoft)}
+.kok.ok{background:var(--accentSoft);color:var(--accent);font-weight:600}
+.kems{margin-top:12px;border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:var(--card)}
+.kemh{font:700 13px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);padding:8px 12px 0}
+.kemm{font-family:'Amiri',serif;font-size:20px;direction:rtl;text-align:center;padding:4px 10px 8px;color:var(--accent)}
+.kemt{width:100%;border-collapse:collapse;font-size:13px}
+.kemt th{text-align:start;font-weight:600;color:var(--ink2);padding:4px 10px;border-top:1px solid var(--line)}
+.kemt th span{font-family:'Amiri',serif;color:var(--muted);font-weight:400}
+.kemt thead th{background:var(--paper);color:var(--muted);font-size:12px}
+.kemt td{font-family:'Amiri',serif;font-size:19px;direction:rtl;text-align:center;padding:2px 8px;border-top:1px solid var(--line)}
+.kemt td.on{background:var(--hl);box-shadow:inset 0 0 0 2px var(--gold);font-weight:700}
+.kems .knote{padding:6px 12px;margin:0}
+.kq{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;margin:0 0 8px}
+.kq .d{font-family:'Amiri',serif;font-size:21px;direction:rtl;text-align:right;color:var(--accent)}
+.kq .c{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.kq .c span{font-size:12.5px;border:1px solid var(--line2);border-radius:20px;padding:2px 9px;background:var(--paper)}
+.kq .c b{font-weight:700;color:var(--ink)}
+.kq .c em{font-style:normal;color:var(--muted);margin-inline-start:4px}
+.bos{color:var(--muted);text-align:center;padding:10px 0}
+@media (max-width:979px){
+  .kartov{position:fixed;inset:0;z-index:60;background:rgba(20,15,5,.35);display:flex;align-items:flex-end}
+  .kartov .kart{width:100%;max-height:78vh;border-radius:20px 20px 0 0;border:1px solid var(--line2);border-bottom:0;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px));animation:up .18s ease-out}
+  @keyframes up{from{transform:translateY(30px);opacity:.4}to{transform:none;opacity:1}}
+}
+
+/* ---------- Safvet paneli ---------- */
+.sf-h{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px 22px 10px}
+.sf-ust{display:flex;align-items:center;gap:12px}
+.sf-ad{font-family:'Amiri',serif;font-size:26px;color:var(--accent);direction:rtl;line-height:1.2}
+.sf-mu{font-family:'Amiri',serif;font-size:15px;color:var(--muted);direction:rtl}
+.sf-ust .sp{flex:1}
+.sf-kap{font-size:12.5px;color:var(--muted);text-align:end;line-height:1.3}
+.sf-kap b{display:block;color:var(--ink2);font-size:13.5px}
+.cips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:10px;padding-bottom:2px}
+.cips::-webkit-scrollbar{display:none}
+.cips button{flex:none;border:1px solid var(--line2);background:var(--paper);border-radius:20px;padding:4px 12px;font:600 13px var(--ui);color:var(--ink2);white-space:nowrap}
+.cips button span{font-family:'Amiri',serif;color:var(--gold);margin-inline-start:6px;font-weight:400}
+.sf-m{padding:10px 26px 60px;max-width:900px;margin:0 auto}
+.sf-m .bl{direction:rtl;text-align:justify;text-justify:inter-word;font-family:'Amiri',serif;font-size:calc(22px * var(--tz));line-height:2.05;color:var(--ink);margin:0 0 14px;hyphens:none}
+.sf-m h3{display:flex;align-items:baseline;gap:10px;direction:rtl;margin:26px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.sf-m h3 .ar{font-family:'Amiri',serif;font-weight:700;font-size:calc(24px * var(--tz));color:var(--gold)}
+.sf-m h3 .tr{direction:ltr;font:700 11.5px var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-inline-start:auto}
+.sf-m h3:first-child{margin-top:12px}
+.sa{color:var(--accent);font-weight:700;border-radius:6px;padding:0 2px;cursor:pointer;transition:background .15s}
+.sa:hover{background:var(--accentSoft)}
+.sa.cur{background:var(--hl);box-shadow:0 0 0 1px var(--gold) inset}
+.sr{color:var(--muted);font-size:.8em}
+.sf-yuk{padding:40px 26px;text-align:center;color:var(--muted)}
+.sf-yuk .bar{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--line) 25%,var(--paper) 50%,var(--line) 75%);background-size:300% 100%;animation:sh 1.3s infinite;margin:12px auto;max-width:640px}
+.sf-yuk .bar:nth-child(2){max-width:560px}.sf-yuk .bar:nth-child(3){max-width:600px}
+@keyframes sh{from{background-position:100% 0}to{background-position:0 0}}
+.sf-hata{padding:40px 26px;text-align:center;color:var(--ink2)}
+.btn{border:1px solid var(--line2);background:var(--paper);border-radius:10px;padding:8px 16px;font-weight:600}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.sf-alt{display:flex;justify-content:space-between;gap:10px;padding:18px 0 0;border-top:1px solid var(--line);margin-top:24px}
+.kay{font-size:12.5px;color:var(--muted);text-align:center;margin-top:20px;line-height:1.5}
+
+/* telefon alt çubuğu */
+.alt{position:sticky;bottom:0;z-index:20;display:flex;align-items:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:var(--paper);border-top:1px solid var(--line2)}
+.alt .ref{flex:1;text-align:center;font-weight:700;font-size:14px;color:var(--ink2)}
+.alt .ref small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+@media (max-width:979px){
+  .ust{flex-wrap:wrap}
+  .sec{width:100%;margin:0}
+  .sec select{flex:1;max-width:none}
+  .sec .ib.nav{display:none}
+  .sf-h{position:static;padding:14px 16px 10px}
+  .sf-m{padding:6px 16px 30px}
+  .sf-m .bl{font-size:calc(20px * var(--tz));line-height:2}
+  .ayet-s{order:-1}
+  .ay:not(.on){display:none}
+  .grp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:0 6px 4px;font-size:13px;color:var(--muted);font-weight:600}
+  .grp button{min-width:40px;height:32px;border:1px solid var(--line2);background:var(--card);border-radius:16px;font-weight:700;color:var(--ink2)}
+  .grp button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  :root{--qsize:30px}
+}
+@media (max-width:420px){.bas small{display:none}.k .m{max-width:7.5em}}
+#toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:90}
+#toast.show{opacity:1}
+</style>
+</head><body>
+<header class="ust">
+  <a class="geri" href="medrese.html" aria-label="Medrese’ye dön">‹</a>
+  <div class="bas"><b>Safvetü’t-Tefâsîr</b><small lang="ar">صفوة التفاسير</small></div>
+  <div class="sec">
+    <button class="ib nav" id="oncS" aria-label="Önceki âyet" title="Önceki âyet (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <select id="sure" aria-label="Sûre seç"></select>
+    <input id="ayet" inputmode="numeric" aria-label="Âyet numarası" title="Âyet numarası">
+    <button class="ib nav" id="sonS" aria-label="Sonraki âyet" title="Sonraki âyet (→)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+    <button class="ib" id="ayarB" aria-label="Görünüm ayarları" title="Görünüm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+  </div>
+  <div class="ayar hide" id="ayar">
+    <h4>Görünüm</h4>
+    <label>Kelime kelime meal <input type="checkbox" data-a="km"></label>
+    <label>Okunuş (kelime altında) <input type="checkbox" data-a="ok"></label>
+    <label>Elmalılı meali <input type="checkbox" data-a="meal"></label>
+    <label>Kur’an yazısı <span class="boy"><button data-b="qz" data-d="-1">A−</button><button data-b="qz" data-d="1">A+</button></span></label>
+    <label>Tefsir yazısı <span class="boy"><button data-b="tz" data-d="-1">A−</button><button data-b="tz" data-d="1">A+</button></span></label>
+  </div>
+</header>
+
+<main class="alan">
+  <section class="safvet" id="sf" aria-label="Safvetü’t-Tefâsîr"></section>
+  <section class="ayet-s" id="ays" aria-label="Âyetler">
+    <div class="sbas"><span class="sar" id="sAr"></span><span class="str" id="sTr"></span><span class="bol" id="bol"></span></div>
+    <div class="liste" id="liste"></div>
+    <div id="kartYer"></div>
+  </section>
+</main>
+<nav class="alt" aria-label="Âyet gezinme">
+  <button class="ib" id="oncA" aria-label="Önceki âyet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <div class="ref" id="altRef"></div>
+  <button class="ib" id="sonA" aria-label="Sonraki âyet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</nav>
+<div id="toast" role="status"></div>
+
+<script src="kelime.js"></script>
+<script>
+'use strict';
+/* el-Mihrâb · Medrese › Safvetü’t-Tefâsîr çalışma sayfası
+   Kur’an kelimeleri, okunuş ve kelime anlamı: data/kk/{s}.json (Kelime Kelime Kur’an verisi)
+   Sarf ve i‘râb: data/morph/{s}.json + kelime.js (kural tabanlı, Türkçe)
+   Meal: data/q/tr.yazir/{s}.json (Elmalılı, sade)
+   Safvetü’t-Tefâsîr (Arapça metin): api.quranpedia.net, kitap 160 · Kıraat: api.quranpedia.net qiraat
+   Kelimeler ve morfoloji aynı sıralı veriden geldiği için eşleştirme kaymaz (114 sûrede kelime sayıları birebir aynı). */
+const S_TR="Fâtiha|Bakara|Âl-i İmrân|Nisâ|Mâide|En'âm|A'râf|Enfâl|Tevbe|Yûnus|Hûd|Yûsuf|Ra'd|İbrâhîm|Hicr|Nahl|İsrâ|Kehf|Meryem|Tâhâ|Enbiyâ|Hac|Mü'minûn|Nûr|Furkân|Şuarâ|Neml|Kasas|Ankebût|Rûm|Lokmân|Secde|Ahzâb|Sebe'|Fâtır|Yâsîn|Sâffât|Sâd|Zümer|Mü'min (Gâfir)|Fussılet|Şûrâ|Zuhruf|Duhân|Câsiye|Ahkâf|Muhammed|Fetih|Hucurât|Kâf|Zâriyât|Tûr|Necm|Kamer|Rahmân|Vâkıa|Hadîd|Mücâdele|Haşr|Mümtehine|Saf|Cum'a|Münâfikûn|Teğâbün|Talâk|Tahrîm|Mülk|Kalem|Hâkka|Meâric|Nûh|Cin|Müzzemmil|Müddessir|Kıyâme|İnsân|Mürselât|Nebe'|Nâziât|Abese|Tekvîr|İnfitâr|Mutaffifîn|İnşikâk|Bürûc|Târık|A'lâ|Gâşiye|Fecr|Beled|Şems|Leyl|Duhâ|İnşirâh|Tîn|Alak|Kadr|Beyyine|Zilzâl|Âdiyât|Kâria|Tekâsür|Asr|Hümeze|Fîl|Kureyş|Mâûn|Kevser|Kâfirûn|Nasr|Tebbet|İhlâs|Felak|Nâs".split("|");
+const S_AR="الفاتحة|البقرة|آل عمران|النساء|المائدة|الأنعام|الأعراف|الأنفال|التوبة|يونس|هود|يوسف|الرعد|إبراهيم|الحجر|النحل|الإسراء|الكهف|مريم|طه|الأنبياء|الحج|المؤمنون|النور|الفرقان|الشعراء|النمل|القصص|العنكبوت|الروم|لقمان|السجدة|الأحزاب|سبأ|فاطر|يس|الصافات|ص|الزمر|غافر|فصلت|الشورى|الزخرف|الدخان|الجاثية|الأحقاف|محمد|الفتح|الحجرات|ق|الذاريات|الطور|النجم|القمر|الرحمن|الواقعة|الحديد|المجادلة|الحشر|الممتحنة|الصف|الجمعة|المنافقون|التغابن|الطلاق|التحريم|الملك|القلم|الحاقة|المعارج|نوح|الجن|المزمل|المدثر|القيامة|الإنسان|المرسلات|النبأ|النازعات|عبس|التكوير|الانفطار|المطففين|الانشقاق|البروج|الطارق|الأعلى|الغاشية|الفجر|البلد|الشمس|الليل|الضحى|الشرح|التين|العلق|القدر|البينة|الزلزلة|العاديات|القارعة|التكاثر|العصر|الهمزة|الفيل|قريش|الماعون|الكوثر|الكافرون|النصر|المسد|الإخلاص|الفلق|الناس".split("|");
+const S_CNT=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+const QP='https://api.quranpedia.net/v1', SAFVET=160;
+const IMAM={1:'Nâfi‘',2:'İbn Kesîr',3:'Ebû Amr',4:'İbn Âmir',5:'Âsım',6:'Hamza',7:'Kisâî',8:'Ebû Ca‘fer',9:'Ya‘kûb',10:'Halef'};
+const RAVI={1:'Kâlûn',2:'Verş',3:'Bezzî',4:'Kunbül',5:'Dûrî',6:'Sûsî',7:'Hişâm',8:'İbn Zekvân',9:'Şu‘be',10:'Hafs',11:'Halef',12:'Hallâd',13:'Ebü’l-Hâris',14:'Dûrî',15:'İbn Verdân',16:'İbn Cemmâz',17:'Ruveys',18:'Ravh',19:'İshâk',20:'İdrîs'};
+/* Safvet’in bölüm başlıkları → Türkçe karşılığı (anahtarlar harekesiz ve sade yazımla) */
+const BASLIK=[['بين يدي السوره','Sûreye giriş'],['التسميه','İsimlendirme'],['فضلها','Fazileti'],['فضل السوره','Fazileti'],['المناسبه','Münasebet'],['سبب النزول','Nüzûl sebebi'],['اللغه','Kelimeler (lügat)'],['التفسير','Tefsir'],['البلاغه','Belâgat'],['الفوائد','Fâideler'],['الفائده','Fâide'],['فائده','Fâide'],['اللطائف','İncelikler'],['لطيفه','İncelik'],['تنبيه','Uyarı'],['خاتمه','Hâtime'],['قال المفسرون',''],['الاحكام الشرعيه','Fıkhî hükümler'],['حكمه التشريع','Teşrîin hikmeti']].filter(x=>x[1]);
+const OFF=[0];for(let i=0;i<114;i++)OFF.push(OFF[i]+S_CNT[i]);
+
+const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>[...(r||document).querySelectorAll(s)];
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toAr=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2600)}
+try{const st=JSON.parse(localStorage.getItem('beyan2.set')||'{}');if(st.theme&&st.theme!=='parsomen')document.documentElement.dataset.theme=st.theme}catch(e){}
+
+/* ---------- ayarlar ---------- */
+const AY=Object.assign({km:1,ok:0,meal:1,qz:0,tz:0,kt:'an'},LS.get('safvet.ayar',{}));
+function ayarUygula(){
+  document.body.classList.toggle('km-yok',!AY.km);document.body.classList.toggle('ok-yok',!AY.ok);document.body.classList.toggle('meal-yok',!AY.meal);
+  const r=document.documentElement.style;r.setProperty('--qz',(1+AY.qz*.1).toFixed(2));r.setProperty('--tz',(1+AY.tz*.08).toFixed(2));
+  $$('#ayar [data-a]').forEach(i=>i.checked=!!AY[i.dataset.a]);LS.set('safvet.ayar',AY);
+}
+$('#ayarB').onclick=e=>{e.stopPropagation();$('#ayar').classList.toggle('hide')};
+document.addEventListener('click',e=>{if(!e.target.closest('#ayar,#ayarB'))$('#ayar').classList.add('hide')});
+$$('#ayar [data-a]').forEach(i=>i.onchange=()=>{AY[i.dataset.a]=i.checked?1:0;ayarUygula()});
+$$('#ayar [data-b]').forEach(b=>b.onclick=e=>{e.preventDefault();const k=b.dataset.b;AY[k]=Math.max(-3,Math.min(6,AY[k]+ +b.dataset.d));ayarUygula()});
+
+/* ---------- veri ---------- */
+const getJ=(u,ms)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||20000);return fetch(u,{signal:c.signal}).then(r=>{clearTimeout(t);if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).catch(e=>{clearTimeout(t);throw e})};
+const memo=f=>{const m=new Map();return k=>{if(!m.has(k))m.set(k,f(k).catch(e=>{m.delete(k);throw e}));return m.get(k)}};
+const KK=memo(s=>getJ(`data/kk/${s}.json`));
+const MEAL=memo(s=>getJ(`data/q/tr.yazir/${s}.json`));
+const MORPH=memo(s=>getJ(`data/morph/${s}.json`));
+let LEM=null;const lemma=()=>LEM||(LEM=getJ('data/kk/lemma.json').catch(e=>{LEM=null;throw e}));
+let BABS=null;const babs=()=>BABS||(BABS=getJ('data/morph/babs.json').catch(()=>({})));
+let ONAY=null;const onay=()=>ONAY||(ONAY=getJ('data/morph/onay.json').catch(()=>({})));
+/* İnternetten gelenler: önce ağ, olmazsa cihazdaki kopya (bir kez okunan bölüm internetsiz de açılır) */
+async function agJ(url){
+  let cache=null;try{cache='caches' in window?await caches.open('safvet-v1'):null}catch(e){}
+  try{const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);const r=await fetch(url,{signal:c.signal});clearTimeout(t);if(!r.ok)throw new Error('HTTP '+r.status);if(cache)cache.put(url,r.clone()).catch(()=>{});return await r.json()}
+  catch(e){if(cache){const h=await cache.match(url);if(h)return h.json()}throw e}
+}
+const QIR=memo(k=>{const[s,a]=k.split(':');return agJ(`${QP}/ayah/${s}/${a}/qiraat`)});
+
+/* Safvet: bir istek, birkaç âyetlik bölümü getirir (ayahs: genel âyet numaraları) → bölümdeki her âyet için kaydedilir */
+const SF=new Map();
+async function safvet(s,a){
+  const k=s+':'+a;if(SF.has(k))return SF.get(k);
+  const p=(async()=>{
+    let j=await agJ(`${QP}/ayah/${s}/${a}/book/${SAFVET}`);let parts=Array.isArray(j&&j.content)?j.content.filter(x=>x&&x.text):[];
+    /* bazı âyetlerin açıklaması bir önceki bölümün içinde: geriye doğru ara */
+    for(let b=a-1;!parts.length&&b>=1&&b>=a-12;b--){const kb=s+':'+b;const o=SF.has(kb)?await SF.get(kb):null;if(o&&o.ayet.includes(a))return o;
+      j=await agJ(`${QP}/ayah/${s}/${b}/book/${SAFVET}`);parts=Array.isArray(j&&j.content)?j.content.filter(x=>x&&x.text):[];
+      if(parts.length){const ids=parts.flatMap(p=>String(p.ayahs||'').split(',').map(Number).filter(Boolean));if(!ids.includes(OFF[s-1]+a))parts=[]}}
+    const ids=[...new Set(parts.flatMap(p=>String(p.ayahs||'').split(',').map(Number).filter(Boolean)))].sort((x,y)=>x-y);
+    let ayet=ids.filter(g=>g>OFF[s-1]&&g<=OFF[s]).map(g=>g-OFF[s-1]);if(!ayet.includes(a))ayet.push(a);ayet.sort((x,y)=>x-y);
+    /* aralık: bölümün ilk ve son âyeti arasındaki her âyet */
+    const ilk=ayet[0],son=ayet[ayet.length-1];ayet=[];for(let i=ilk;i<=son;i++)ayet.push(i);
+    const o={s,ayet,html:parts.map(p=>p.text).join('<br>'),sayfa:parts[0]&&parts[0].page,cilt:parts[0]&&parts[0].part};
+    if(parts.length)ayet.forEach(x=>SF.set(s+':'+x,Promise.resolve(o)));
+    return o;
+  })();
+  SF.set(k,p);p.catch(()=>SF.delete(k));return p;
+}
+
+/* ---------- Arapça sadeleştirme (eşleştirme için) ---------- */
+const sade=t=>String(t||'').replace(/وٰ/g,'ا').replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g,'').replace(/[ٱأإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ء/g,'').replace(/[^ء-ي]/g,'').replace(/ا/g,'');
+const sadeB=t=>String(t||'').replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g,'').replace(/[ٱأإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^ء-ي ]/g,'').replace(/\s+/g,' ').trim();
+
+/* ---------- Safvet metnini güvenli biçimde düzenle ---------- */
+function safvetDuzenle(html,ayahTx){
+  const d=new DOMParser().parseFromString('<body>'+String(html).replace(/\r\n?/g,'\n')+'</body>','text/html');
+  const out=[];let satir=[];const bitir=()=>{out.push(satir.join(''));satir=[]};
+  const yuru=n=>{
+    if(n.nodeType===3){const p=n.textContent.split('\n');p.forEach((x,i)=>{if(i)bitir();satir.push(esc(x))});return}
+    if(n.nodeType!==1)return;const tg=n.tagName,cl=n.className||'';
+    if(tg==='BR'){bitir();return}
+    if(tg==='SCRIPT'||tg==='STYLE')return;
+    if(tg==='SPAN'&&/book-ayah/.test(cl)){let t=n.textContent.replace(/\s+/g,' ').trim();if(!t)return;if(!/﴿/.test(t))t='﴿'+t+'﴾';
+      const sd=sade(t);let ai=0;if(sd.length>=3){const f=ayahTx.find(x=>x[1].includes(sd));if(f)ai=f[0]}
+      satir.push(`<span class="sa"${ai?` data-a="${ai}"`:''}>${esc(t)}</span>`);return}
+    if(tg==='SPAN'&&/surah-ref/.test(cl)){satir.push(`<span class="sr">${esc(n.textContent.trim())}</span>`);return}
+    const blok=/^(P|DIV|LI|H\d|TR|BLOCKQUOTE)$/.test(tg);if(blok)bitir();
+    n.childNodes.forEach(yuru);if(blok)bitir();
+  };
+  d.body.childNodes.forEach(yuru);bitir();
+  const res=[],basliklar=[];
+  out.map(x=>x.trim()).filter(x=>x&&x.replace(/<[^>]+>/g,'').trim()).forEach(x=>{
+    const duz=x.replace(/<[^>]+>/g,'');const sd=sadeB(duz.slice(0,40));
+    const b=BASLIK.find(([k])=>sd===k||sd.startsWith(k+' ')||sd.startsWith(k)&&/^[^:]{0,24}:/.test(duz)&&sadeB(duz.split(':')[0])===k);
+    if(b){const i=x.indexOf(':');const arB=i>=0&&i<60?x.slice(0,i):x;const geri=i>=0&&i<60?x.slice(i+1).trim():'';const id='b'+basliklar.length;
+      basliklar.push([id,b[1],arB.replace(/<[^>]+>/g,'')]);res.push(`<h3 id="${id}"><span class="ar" lang="ar">${arB}</span><span class="tr">${esc(b[1])}</span></h3>`);if(geri)res.push(`<p class="bl" lang="ar">${geri}</p>`)}
+    else res.push(`<p class="bl" lang="ar">${x}</p>`);
+  });
+  return{html:res.join(''),basliklar};
+}
+
+/* ---------- durum ---------- */
+const st={s:1,a:1,grup:[1],w:-1,kk:null,meal:null,sfO:null,istek:0};
+const sureSec=$('#sure');sureSec.innerHTML=S_TR.map((n,i)=>`<option value="${i+1}">${i+1}. ${esc(n)}</option>`).join('');
+
+async function git(s,a,opt){
+  opt=opt||{};s=Math.max(1,Math.min(114,s|0||1));a=Math.max(1,Math.min(S_CNT[s-1],a|0||1));
+  const ayniBolum=st.sfO&&st.sfO.s===s&&st.sfO.ayet.includes(a)&&st.s===s;
+  st.s=s;st.a=a;st.w=-1;const n=++st.istek;
+  sureSec.value=s;$('#ayet').value=a;LS.set('safvet.son',{s,a});
+  if(location.hash!==`#${s}:${a}`)history.replaceState(null,'',`#${s}:${a}`);
+  document.title=`${S_TR[s-1]} ${s}:${a} — Safvetü’t-Tefâsîr`;
+  $('#sAr').textContent='سُورَةُ '+S_AR[s-1];$('#sTr').textContent=`${s}. ${S_TR[s-1]} Sûresi`;
+  altRef();kartKapat();
+  if(ayniBolum){vurgula(true);return}
+  try{[st.kk,st.meal]=await Promise.all([KK(s),MEAL(s).catch(()=>null)])}catch(e){$('#liste').innerHTML=`<p class="bos">Kur’an verisi yüklenemedi. <button class="btn" onclick="git(st.s,st.a)">Tekrar dene</button></p>`;return}
+  if(n!==st.istek)return;
+  st.grup=[a];ayetCiz();sfYukleniyor();if(innerWidth<980)scrollTo(0,0);
+  try{
+    const o=await safvet(s,a);if(n!==st.istek)return;st.sfO=o;st.grup=o.ayet;ayetCiz();sfCiz(o);
+  }catch(e){if(n!==st.istek)return;st.sfO=null;sfHata()}
+  if(opt.kelime!=null)kelimeAc(a,opt.kelime);
+}
+function altRef(){const g=st.grup||[st.a];$('#altRef').innerHTML=`${esc(S_TR[st.s-1])} ${st.s}:${st.a}<small>${g.length>1?`Bölüm: ${g[0]}–${g[g.length-1]}. âyetler`:'Safvetü’t-Tefâsîr'}</small>`;
+  $('#bol').textContent=g.length>1?`${g[0]}–${g[g.length-1]}. âyetler`:`${st.a}. âyet`;
+  $('#oncS').disabled=$('#oncA').disabled=st.s===1&&st.a===1;$('#sonS').disabled=$('#sonA').disabled=st.s===114&&st.a===S_CNT[113]}
+
+/* ---------- âyet sütunu ---------- */
+function ayetCiz(){
+  const s=st.s,K=st.kk;if(!K)return;
+  const grp=st.grup.length>1?`<div class="grp">Bu bölümdeki âyetler:${st.grup.map(a=>`<button data-ga="${a}" class="${a===st.a?'on':''}">${a}</button>`).join('')}</div>`:'';
+  $('#liste').innerHTML=grp+st.grup.map(a=>{const A=K.a[a-1];if(!A)return'';const m=st.meal&&st.meal.a&&st.meal.a[a-1];
+    return `<article class="ay${a===st.a?' on':''}" data-a="${a}" id="a${a}"><div class="no"><i>${toAr(a)}</i>${s}:${a}<span class="ok">çalışılan âyet</span></div>
+     <div class="kl">${A.w.map((w,i)=>`<button class="k" data-w="${i}"><span class="a" lang="ar">${esc(w[0])}</span><span class="o">${esc(w[1])}</span><span class="m">${esc(w[3])}</span></button>`).join('')}</div>
+     ${m?`<p class="mealt"><b>Elmalılı</b>${esc(m.t)}</p>`:''}</article>`}).join('')+`<p class="ip">Kelimeye dokunun: anlamı, sarfı, i‘râbı ve kıraati açılır.</p>`;
+  altRef();vurgula(false);
+}
+function vurgula(kaydir){
+  $$('#liste .ay').forEach(x=>x.classList.toggle('on',+x.dataset.a===st.a));$$('#liste .grp button').forEach(x=>x.classList.toggle('on',+x.dataset.ga===st.a));
+  $$('#sf .sa').forEach(x=>x.classList.toggle('cur',+x.dataset.a===st.a));
+  if(kaydir){const e=$('#a'+st.a);e&&e.scrollIntoView({block:'nearest',behavior:'smooth'});const q=$(`#sf .sa[data-a="${st.a}"]`);if(q&&innerWidth>=980)q.scrollIntoView({block:'center',behavior:'smooth'})}
+  altRef();
+}
+$('#liste').addEventListener('click',e=>{const gb=e.target.closest('[data-ga]');if(gb){const a=+gb.dataset.ga;st.a=a;$('#ayet').value=a;LS.set('safvet.son',{s:st.s,a});history.replaceState(null,'',`#${st.s}:${a}`);kartKapat();vurgula(false);return}
+  const ay=e.target.closest('.ay');if(!ay)return;const a=+ay.dataset.a;const k=e.target.closest('.k');
+  if(a!==st.a){st.a=a;$('#ayet').value=a;LS.set('safvet.son',{s:st.s,a});history.replaceState(null,'',`#${st.s}:${a}`);vurgula(false)}
+  if(k)kelimeAc(a,+k.dataset.w)});
+
+/* ---------- Safvet paneli ---------- */
+function sfBas(o){const g=o?o.ayet:[st.a];return `<div class="sf-h"><div class="sf-ust"><div><div class="sf-ad" lang="ar">صفوة التفاسير</div><div class="sf-mu" lang="ar">محمد علي الصابوني</div></div><span class="sp"></span>
+  <div class="sf-kap"><b>${esc(S_TR[st.s-1])} ${st.s}:${g[0]}${g.length>1?'–'+g[g.length-1]:''}</b>${o&&o.cilt?`${esc(String(o.cilt).trim())}. cilt`:''}${o&&o.sayfa?` · s. ${o.sayfa}`:''}</div></div><div class="cips" id="cips"></div></div>`}
+function sfYukleniyor(){$('#sf').innerHTML=sfBas(null)+`<div class="sf-yuk"><div class="bar"></div><div class="bar"></div><div class="bar"></div><p>Safvetü’t-Tefâsîr yükleniyor…</p></div>`}
+function sfHata(){$('#sf').innerHTML=sfBas(null)+`<div class="sf-hata"><p>Tefsir metni şu an alınamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.</p><button class="btn pri" id="tekrar">Tekrar dene</button></div>`;$('#tekrar').onclick=()=>{st.sfO=null;git(st.s,st.a)}}
+function sfCiz(o){
+  if(!o.html){$('#sf').innerHTML=sfBas(o)+`<div class="sf-hata"><p>Bu âyet için Safvet’te ayrı bir açıklama bulunamadı.</p></div>`;return}
+  const tx=o.ayet.map(a=>[a,sade((st.kk.a[a-1]||{w:[]}).w.map(w=>w[0]).join(''))]);
+  const r=safvetDuzenle(o.html,tx);
+  const g=o.ayet;const onc=g[0]>1||st.s>1,son=g[g.length-1]<S_CNT[st.s-1]||st.s<114;
+  $('#sf').innerHTML=sfBas(o)+`<article class="sf-m" id="sfm">${r.html}
+    <div class="sf-alt"><button class="btn" id="bOnc" ${onc?'':'disabled'}>‹ Önceki bölüm</button><button class="btn pri" id="bSon" ${son?'':'disabled'}>Sonraki bölüm ›</button></div>
+    <p class="kay">Metin: Muhammed Ali es-Sâbûnî, <i>Safvetü’t-Tefâsîr</i> (Dâru’s-Sâbûnî, 1417/1997) · Quranpedia üzerinden.</p></article>`;
+  $('#cips').innerHTML=r.basliklar.map(([id,tr,ar])=>`<button data-id="${id}">${esc(tr)}<span lang="ar">${esc(ar)}</span></button>`).join('');
+  $$('#cips button').forEach(b=>b.onclick=()=>{const h=document.getElementById(b.dataset.id);if(h)h.scrollIntoView({block:'start',behavior:'smooth'})});
+  $('#bOnc').onclick=()=>{const a=g[0]-1;a>=1?git(st.s,a):git(st.s-1,S_CNT[st.s-2])};
+  $('#bSon').onclick=()=>{const a=g[g.length-1]+1;a<=S_CNT[st.s-1]?git(st.s,a):git(st.s+1,1)};
+  $('#sf').scrollTop=0;vurgula(true);
+}
+$('#sf').addEventListener('click',e=>{const q=e.target.closest('.sa[data-a]');if(!q)return;const a=+q.dataset.a;if(a!==st.a){st.a=a;$('#ayet').value=a;LS.set('safvet.son',{s:st.s,a});history.replaceState(null,'',`#${st.s}:${a}`);vurgula(false)}const e2=$('#a'+a);e2&&e2.scrollIntoView({block:'nearest',behavior:'smooth'})});
+
+/* ---------- kelime kartı ---------- */
+const T=window.Kelime&&Kelime._t;
+function kartKapat(){st.w=-1;$('#kartYer').innerHTML='';$('#kartYer').className='';$$('.k.sel').forEach(x=>x.classList.remove('sel'));document.documentElement.style.overflow=''}
+function kelimeAc(a,w){
+  const A=st.kk&&st.kk.a[a-1];if(!A||!A.w[w])return;
+  if(a!==st.a){st.a=a;$('#ayet').value=a;vurgula(false)}
+  st.w=w;$$('.k.sel').forEach(x=>x.classList.remove('sel'));const el=$(`#a${a} .k[data-w="${w}"]`);el&&el.classList.add('sel');
+  const yer=$('#kartYer');const mob=innerWidth<980;yer.className=mob?'kartov':'';if(mob)document.documentElement.style.overflow='hidden';
+  const W=A.w[w];
+  yer.innerHTML=`<div class="kart" role="dialog" aria-label="Kelime çalışması"><div class="kart-h">
+    <button class="ib" data-k="sonraki" aria-label="Sonraki kelime" ${w>=A.w.length-1?'disabled':''}>‹</button><span class="ref">${st.s}:${a} · ${w+1}. kelime</span>
+    <button class="ib" data-k="onceki" aria-label="Önceki kelime" ${w<=0?'disabled':''}>›</button><button class="ib" data-k="kapat" aria-label="Kapat">✕</button></div>
+    <div class="kart-w" lang="ar">${esc(W[0])}</div><div class="kart-ok">${esc(W[1])}</div>
+    <div class="sek" role="tablist">${[['an','Anlam','معنى'],['sarf','Sarf','صرف'],['irab','İ‘râb','إعراب'],['kiraat','Kıraat','قراءات']].map(([k,t,ar])=>`<button role="tab" data-t="${k}" aria-selected="${AY.kt===k}">${t}<i lang="ar">${ar}</i></button>`).join('')}</div>
+    <div class="kb" id="kb"><p class="bos">Yükleniyor…</p></div></div>`;
+  yer.onclick=e=>{if(e.target===yer)return kartKapat();const kw=e.target.closest('[data-kw]');if(kw)return kelimeAc(a,+kw.dataset.kw);const b=e.target.closest('[data-k],[data-t]');if(!b)return;
+    if(b.dataset.t){AY.kt=b.dataset.t;LS.set('safvet.ayar',AY);$$('.sek button',yer).forEach(x=>x.setAttribute('aria-selected',x===b));sekme(a,w);return}
+    const k=b.dataset.k;if(k==='kw')return;if(k==='kapat')kartKapat();else if(k==='sonraki')kelimeAc(a,w+1);else if(k==='onceki')kelimeAc(a,w-1)};
+  if(!mob&&el)el.scrollIntoView({block:'nearest'});
+  sekme(a,w);
+}
+async function sekme(a,w){
+  const s=st.s,kb=$('#kb');if(!kb)return;const t=AY.kt,W=st.kk.a[a-1].w[w];const ayni=()=>st.s===s&&st.a===a&&st.w===w&&AY.kt===t&&$('#kb');
+  try{
+    if(t==='an'){
+      let h=`<div class="an-b">${esc(W[3])}</div><table class="kwt"><tr><th>Okunuş</th><td>${esc(W[1])}${W[2]&&W[2]!==W[1]?` <small style="color:var(--muted)">(ilmî: ${esc(W[2])})</small>`:''}</td></tr>`;
+      const L=await lemma().catch(()=>null);const l=L&&W[4]!=null?L[W[4]]:null;
+      if(l){h+=`<tr><th>Sözlük şekli</th><td><span class="kar" lang="ar">${esc(l[0])}</span></td></tr><tr><th>Sözlük anlamı</th><td>${esc(l[1])}</td></tr>${l[2]?`<tr><th>Kök</th><td><b class="kar" lang="ar">${esc([...l[2]].join(' '))}</b></td></tr>`:''}<tr><th>Kur’an’da</th><td>${l[3]} kez geçer</td></tr>`}
+      h+='</table>';if(ayni())kb.innerHTML=h;return}
+    if(t==='sarf'||t==='irab'){
+      if(!T){if(ayni())kb.innerHTML='<p class="bos">Çözümleme aracı yüklenemedi.</p>';return}
+      const[d,B,O]=await Promise.all([MORPH(s),babs(),onay()]);const A=d.a[a-1];if(!A||!A[w]){if(ayni())kb.innerHTML='<p class="bos">Bu kelimenin çözümlemesi yok.</p>';return}
+      const S=A[w].map(T.seg),ok=O[`${s}:${a}:${w+1}`];const rozet=ok?`<div class="kok ok">✓ Ehil onaylı${ok.by?' · '+esc(ok.by):''}</div>`:`<div class="kok">Otomatik çözümleme (Quranic Arabic Corpus verisinden); hata görürseniz bildirin.</div>`;
+      let h='';
+      if(S.length>1)h+=`<div class="kart-ok" style="margin:0 0 8px;direction:rtl">${S.map(x=>`<span lang="ar" style="font-family:'Amiri Quran',serif;font-size:20px;padding:0 6px">${esc(x.t)}</span>`).join('<b style="color:var(--muted)">+</b>')}</div>`;
+      if(t==='sarf'){const r=T.sarf(S,B);h+=`<table class="kwt">${r.rows}</table>`+T.emsileTable(r.m,r.vf||(r.m.pos==='V'&&r.m.f.ROOT&&[...r.m.f.ROOT].length===3?1:0),B)+rozet}
+      else{if(ok&&ok.ar)h+=`<div class="kir"><p class="ira" lang="ar">${esc(ok.ar)}</p>${ok.tr?`<p>${esc(ok.tr)}</p>`:''}</div>`;
+        else{const ctx={S,prevW:w>0?A[w-1].map(T.seg):null,wi:w,fail:T.failCtx(A,w),prevVerbRoot:T.prevVerbRoot(A,w)};
+          h+=T.ira(ctx).map(r=>`<div class="kir">${r.seg?`<span class="kseg" lang="ar">${esc(r.seg)}</span>`:''}<p class="ira" lang="ar">${esc(r.ar)}</p><p>${esc(r.tr)}</p>${r.note?`<p class="knote">${esc(r.note)}</p>`:''}</div>`).join('')}
+        h+=rozet}
+      if(ayni())kb.innerHTML=h;return}
+    if(t==='kiraat'){
+      const j=await QIR(s+':'+a);const arr=Array.isArray(j)?j:[];const hedef=sade(W[0]);
+      const bu=arr.filter(x=>{const z=sade(x.ayah_word);return z&&(z===hedef||hedef.includes(z)&&z.length>=3||z.includes(hedef)&&hedef.length>=3)});
+      const kart=x=>`<div class="kq"><div class="kar" style="font-weight:700;margin-bottom:2px" lang="ar">${esc(x.ayah_word)}</div>${(x.qiraat||[]).map(q=>`<div class="d" lang="ar">${esc(q.qiraa_text)}</div><div class="c">${(q.rewayat||[]).map(r=>{const rv=r.rawi||{},im=rv.qiraa||{};return `<span><b>${esc(RAVI[rv.id]||rv.name||'')}</b><em>${esc(IMAM[im.id]||im.short_name||'')}</em></span>`}).join('')}</div>`).join('')}</div>`;
+      let h='';
+      if(bu.length)h=`<p class="knote" style="margin-top:0">Kırâat-ı aşere imamlarının bu kelimedeki okuyuşları ve onları okuyan râvîler:</p>`+bu.map(kart).join('');
+      else{h=`<p class="bos">Bu kelimede on kıraat imamı arasında kayda geçmiş bir okuma farkı yok; hepsi Hafs rivâyetindeki gibi okur.</p>`;
+        const diger=arr.filter(x=>!bu.includes(x));if(diger.length)h+=`<p class="knote">Bu âyette farklı okunan kelimeler: ${diger.map(x=>{const z=sade(x.ayah_word);const i=st.kk.a[a-1].w.findIndex(v=>sade(v[0])===z);return i>=0?`<button class="btn" style="padding:2px 10px" data-kw="${i}"><span class="kar" lang="ar">${esc(x.ayah_word)}</span></button>`:`<span class="kar" lang="ar">${esc(x.ayah_word)}</span>`}).join(' ')}</p>`}
+      if(ayni())kb.innerHTML=h;return}
+  }catch(e){if(ayni())kb.innerHTML=`<p class="bos">Bilgi alınamadı; bağlantınızı kontrol edin.</p>`}
+}
+
+/* ---------- gezinme ---------- */
+function adim(d){let s=st.s,a=st.a+d;if(a<1){if(s===1)return;s--;a=S_CNT[s-1]}else if(a>S_CNT[s-1]){if(s===114)return;s++;a=1}git(s,a)}
+$('#oncS').onclick=$('#oncA').onclick=()=>adim(-1);$('#sonS').onclick=$('#sonA').onclick=()=>adim(1);
+sureSec.onchange=()=>git(+sureSec.value,1);
+$('#ayet').onchange=()=>git(st.s,+$('#ayet').value);
+$('#ayet').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();git(st.s,+$('#ayet').value);e.target.blur()}};
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
+  if(e.key==='Escape'&&st.w>=0)return kartKapat();
+  if(st.w>=0&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){const A=st.kk.a[st.a-1].w;const n=st.w+(e.key==='ArrowLeft'?1:-1);if(n>=0&&n<A.length)kelimeAc(st.a,n);return}
+  if(e.key==='ArrowRight')adim(1);else if(e.key==='ArrowLeft')adim(-1)});
+addEventListener('hashchange',()=>{const m=location.hash.match(/^#(\d+):(\d+)/);if(m&&(+m[1]!==st.s||+m[2]!==st.a))git(+m[1],+m[2])});
+
+ayarUygula();
+(()=>{const m=location.hash.match(/^#(\d+)(?::(\d+))?/);const son=LS.get('safvet.son',{s:1,a:1});if(m)git(+m[1],+(m[2]||1));else git(son.s||1,son.a||1)})();
+</script>
+<script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;navigator.serviceWorker.register('sw.js').catch(function(){})})();</script>
+</body></html>

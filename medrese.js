@@ -338,6 +338,7 @@ function home(){
    </div>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
+    ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre · Arapça tefsir metni')}
    </div>
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
