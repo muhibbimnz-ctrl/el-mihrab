@@ -595,4 +595,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 27 ✓ fa-nazri (nezrî/adak yemekleri) · fa-masrafkonande (tüketici hakları, Kennedy, Nader) · fa-jaal-amiq (deepfake, GAN) · fa-minakari (İsfahan mîneli işi)
   - 28 ✓ fa-ghar-aflatun (Platon’un mağarası) · fa-nahamahangi (bilişsel çelişki, Festinger) · fa-kish (Kîş adası) · fa-farsudegi (tükenmişlik, Maslach)
   - 29 ✓ fa-chaqi-kudakan (çocukluk obezitesi) · fa-tafakkor-naqadane (eleştirel düşünme, Stanford 2016) · fa-salmandi (nüfus yaşlanması) · fa-al-ahmad (Âl-i Ahmed, Garpzedelik)
-- **KALDIĞIM YER (34. oturum):** metinler 29 bitti → sıradaki 30.
+  - 30 ✓ fa-james-webb (JWST) · fa-zayanderud (Zâyenderûd’un kuruması) · fa-nerkh-arz (döviz kuru, devalüasyon, J eğrisi) · fa-samanian (Sâmânîler, Buhara)
+- **KALDIĞIM YER (34. oturum):** metinler 30 bitti → sıradaki 31.
