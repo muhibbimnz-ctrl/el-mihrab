@@ -597,4 +597,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 29 ✓ fa-chaqi-kudakan (çocukluk obezitesi) · fa-tafakkor-naqadane (eleştirel düşünme, Stanford 2016) · fa-salmandi (nüfus yaşlanması) · fa-al-ahmad (Âl-i Ahmed, Garpzedelik)
   - 30 ✓ fa-james-webb (JWST) · fa-zayanderud (Zâyenderûd’un kuruması) · fa-nerkh-arz (döviz kuru, devalüasyon, J eğrisi) · fa-samanian (Sâmânîler, Buhara)
   - 31 ✓ fa-hammam (temizlik ve hamam, Gencalî Han) · fa-haq-moallef (telif hakkı, Anne Yasası, Bern) · fa-influencer (fenomenler, parasosyal ilişki) · fa-moqarnas (mukarnas, el-Kâşî)
-- **KALDIĞIM YER (34. oturum):** metinler 31 bitti → sıradaki 32.
+  - 32 ✓ fa-ekhtiyar (özgür irade, Libet) · fa-sugiri-taeidi (doğrulama yanlılığı, Wason 2-4-6) · fa-qeshm (Keşm, hara ormanları) · fa-hush-hayajani (duygusal zekâ, Goleman)
+- **KALDIĞIM YER (34. oturum):** metinler 32 bitti → sıradaki 33.
