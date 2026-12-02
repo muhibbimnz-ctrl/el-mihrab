@@ -632,4 +632,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - Yazılan denemeler ve kullanılan okuma / cloze konuları (tekrarlama):
   - D11 ✓ okuma: Sa‘dî Bûstân, Çoğa Zenbil, bal arılarının azalması, hızlı moda (Rana Plaza), Gonbad-ı Kâbus · cloze: Hâce Abdullah Ensârî, Kamsar gülsuyu
   - D12 ✓ okuma: Târîh-i Beyhakî, Şûş’taki Darius sarayı, gülmenin sağlığa etkisi (Cousins, gülme yogası), e-ticaret ve küçük esnaf, Gencnâme · cloze: Envâr-ı Süheylî (Kâşifî), Rey’deki Tuğrul kulesi
-- **KALDIĞIM YER (41. oturum):** D11–D12 yayımlandı; sıradaki D13.
+  - D13 ✓ okuma: Ubeyd-i Zâkânî (Ahlâku’l-eşrâf), Şehr-i Sûhte, yürüyüş ve beyin (Stanford 2014, hipokampus), kooperatifler (Rochdale), Alamut kalesi · cloze: Senâî (Hadîka), Lâlecîn çömlekçiliği
+- **KALDIĞIM YER (41. oturum):** D11–D13 yayımlandı; sıradaki D14.
