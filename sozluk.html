@@ -65,6 +65,20 @@ body.t-en .r .k{font-size:18px}
 .kokler div{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:8px 10px;cursor:pointer}
 .kokler b{display:block;font:700 21px Amiri,serif;color:var(--vurgu);direction:rtl;text-align:right}
 .kokler small{display:block;font-size:13px;line-height:1.3;color:var(--soluk)}
+.kur{margin:0 0 8px}
+.kurk{background:var(--kart);border:1px solid var(--cizgi);border-inline-start:4px solid #0e5a43;border-radius:16px;padding:12px 14px;margin:0 0 10px}
+.kurk .u{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.kurk .l{font:700 30px Amiri,serif;color:var(--vurgu);direction:rtl}
+.kurk .tm{font-size:16px;font-weight:600}
+.kurk .say{margin-inline-start:auto;font-size:12.5px;font-weight:700;color:#0e5a43;background:rgba(14,90,67,.1);border-radius:20px;padding:3px 10px;white-space:nowrap}
+.kurk .kb{display:inline-block;margin-top:6px;font-size:13px;color:var(--soluk)}
+.kurk .kb b{font-family:Amiri,serif;font-size:17px;color:var(--vurgu)}
+.kurk .kb button{margin-inline-start:6px;border:1px solid var(--cizgi);background:none;border-radius:14px;padding:2px 10px;font-size:12.5px;cursor:pointer;color:inherit}
+.kurk .yer{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.kurk .yer a{font-size:12.5px;text-decoration:none;color:inherit;border:1px solid var(--cizgi);border-radius:14px;padding:3px 9px;background:rgba(0,0,0,.02)}
+.kurk .yer a:hover{border-color:#0e5a43;color:#0e5a43}
+.kurk .tum{border:0;background:none;color:#0e5a43;font-weight:700;font-size:12.5px;cursor:pointer;padding:3px 6px}
+.kurk .yer small{font-size:12px;color:var(--soluk);align-self:center}
 .note{font-size:14.5px;color:var(--soluk);line-height:1.55;background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:12px 14px;margin:0 0 10px}
 /* Ana ekran */
 .hero{border-radius:20px;padding:16px;margin:0 0 14px;color:#fff;background:linear-gradient(150deg,var(--k2),var(--k1));box-shadow:0 8px 20px rgba(0,0,0,.15)}
@@ -119,6 +133,7 @@ var T={
    '<b>Şâhid beyitler:</b> İbn Manzûr (ö. 711/1311), <i>Lisânü’l-Arab</i>. Dijital metin: OpenITI külliyatı (0711IbnManzurIfriqi.LisanCarab, Şâmile nüshası). Beytin altındaki şâir adı, Lisân’da beytin kime nispet edildiğine göredir; adı geçmeyen beyitler “şâir” ya da “râcez” diye anılanlardır.',
    '<b>Beyitlerin Türkçesi:</b> el-Mihrâb çevirisi. Anlamından emin olunamayan kapalı beyitler çevrilmeden bırakıldı.',
    '<b>Kök bilgisi ve “Aynı kökten”:</b> Lisânü’l-Arab madde başlıklarına göre.',
+   '<b>Kur’ân-ı Kerîm’de:</b> kelimenin Kur’an’daki sözlük şekli, kökü, Türkçe anlamı, geçiş sayısı ve âyetleri — el-Mihrâb Kelime Kelime Kur’an verisi (Quranic Arabic Corpus lemmaları). Âyete dokununca Safvetü’t-Tefâsîr Dirâsesi’nde açılır.',
    '<b>Örnek cümleler:</b> uygulamadaki Arapça kitaplar (kitabın adı cümlenin altında).']},
  fa:{ad:'Ferheng',alt:'Farsça – Türkçe Sözlük',hat:'فرهنگ',dil:'Farsça',ses:'fa-IR',geri:'farsca.html',renk:'#10284d',ph:'Kelime yaz: دل، روزگار… ya da Türkçe',
   kay:['<b>Kelime anlamları:</b> el-Mihrâb Farsça–Türkçe sözlüğü; uygulamadaki ders ve kitap sözlüklerinden derlendi.',
@@ -175,6 +190,22 @@ function zenginlestir(){var kartlar=M.querySelectorAll('.madde');if(!kartlar.len
   h+=ornHtml(w);c.querySelector('[data-ek]').innerHTML=h;
   if(D==='ar'){var r=kokBul(norm(w,'ar'));if(r&&KOK[r]){c.querySelector('[data-et]').innerHTML='<span>kök <b class="ar">'+esc(r.split('').join(' '))+'</b></span><button data-kok="'+esc(r)+'">Aynı kökten '+KOK[r].length+' kelime ›</button>'}}
  })})}
+/* Kur'ân-ı Kerîm kelimeleri: sözlük şekli, kök, Türkçe anlam, geçiş sayısı ve âyetleri (data/kk) */
+var KUR=null,S_TR="Fâtiha|Bakara|Âl-i İmrân|Nisâ|Mâide|En'âm|A'râf|Enfâl|Tevbe|Yûnus|Hûd|Yûsuf|Ra'd|İbrâhîm|Hicr|Nahl|İsrâ|Kehf|Meryem|Tâhâ|Enbiyâ|Hac|Mü'minûn|Nûr|Furkân|Şuarâ|Neml|Kasas|Ankebût|Rûm|Lokmân|Secde|Ahzâb|Sebe'|Fâtır|Yâsîn|Sâffât|Sâd|Zümer|Mü'min (Gâfir)|Fussılet|Şûrâ|Zuhruf|Duhân|Câsiye|Ahkâf|Muhammed|Fetih|Hucurât|Kâf|Zâriyât|Tûr|Necm|Kamer|Rahmân|Vâkıa|Hadîd|Mücâdele|Haşr|Mümtehine|Saf|Cum'a|Münâfikûn|Teğâbün|Talâk|Tahrîm|Mülk|Kalem|Hâkka|Meâric|Nûh|Cin|Müzzemmil|Müddessir|Kıyâme|İnsân|Mürselât|Nebe'|Nâziât|Abese|Tekvîr|İnfitâr|Mutaffifîn|İnşikâk|Bürûc|Târık|A'lâ|Gâşiye|Fecr|Beled|Şems|Leyl|Duhâ|İnşirâh|Tîn|Alak|Kadr|Beyyine|Zilzâl|Âdiyât|Kâria|Tekâsür|Asr|Hümeze|Fîl|Kureyş|Mâûn|Kevser|Kâfirûn|Nasr|Tebbet|İhlâs|Felak|Nâs".split("|");
+function kurAl(){if(KUR)return KUR;return KUR=Promise.all([J('data/kk/lemma.json'),J('data/kk/sozluk_kuran.json')]).then(function(x){return {L:x[0],f:x[1].f,y:x[1].y}}).catch(function(e){KUR=null;throw e})}
+function kurKart(K,id){var l=K.L[id];if(!l)return '';var y=K.y[id]||[],kk=l[2]?l[2]:'';
+ var kokv=kk&&KOK&&KOK[kk];
+ return '<div class="kurk"><div class="u"><span class="l" lang="ar">'+esc(l[0])+'</span><span class="tm">'+esc(l[1])+'</span><span class="say">Kur’an’da '+l[3]+' kez</span></div>'+
+  (kk?'<span class="kb">kök <b>'+esc(kk.split('').join(' '))+'</b>'+(kokv?'<button data-kok="'+esc(kk)+'">Aynı kökten ›</button>':'')+'</span>':'')+
+  '<div class="yer">'+y.map(function(c,i){var su=Math.floor(c/1000),a=c%1000;return '<a href="safvet.html#'+su+':'+a+'" title="Safvet sayfasında aç"'+(i>=12?' class="gz" hidden':'')+'>'+esc(S_TR[su-1])+' '+su+':'+a+'</a>'}).join('')+(y.length>12?'<button class="tum" data-tum>Tümü ('+y.length+') ›</button>':'')+(l[3]>y.length?'<small>ve '+(l[3]-y.length)+' yer daha</small>':'')+'</div></div>'}
+function kurEk(q,lat){if(D!=='ar')return;Promise.all([kurAl(),kokAl()]).then(function(R){var K=R[0];if(Q.value.trim()!==q)return;var ids=[],gor={};
+  function ek(id){if(id!=null&&!gor[id]&&K.L[id]){gor[id]=1;ids.push(id)}}
+  if(!lat){var n=norm(q,'ar');kokler(n,'ar').forEach(function(c){ek(K.f[norm(c,'ar')])});
+   if(!ids.length){var t=n.replace(/^(وال|بال|فال|كال|لل|ال|و|ف|ب)/,'');for(var k in K.f){if(k===t||k==='ال'+t){ek(K.f[k])}if(ids.length>=3)break}}}
+  else if(q.length>=2){var tq=tr(q),re=new RegExp('(^|[\\s,;(])'+tq.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));var c=[];K.L.forEach(function(l,i){if(re.test(tr(l[1])))c.push(i)});c.sort(function(a,b){return K.L[b][3]-K.L[a][3]}).slice(0,6).forEach(ek)}
+  if(!ids.length)return;var h='<section class="kur"><h2>Kur’ân-ı Kerîm’de</h2>'+ids.slice(0,4).map(function(i){return kurKart(K,i)}).join('')+'</section>';
+  var o=M.querySelector('.kur');if(o)o.remove();var n2=M.querySelector('.note');if(n2&&!M.querySelector('.madde,.r')){n2.textContent='“'+q+'” genel sözlükte birebir yok; Kur’an’daki karşılığı aşağıda.'}
+  var ilk=M.querySelector('.madde');if(ilk&&!lat)ilk.insertAdjacentHTML('afterend',h);else if(n2)n2.insertAdjacentHTML('afterend',h);else M.insertAdjacentHTML('afterbegin',h)}).catch(function(){})}
 function ara(){var q=Q.value.trim(),d=D,h='';try{history.replaceState(null,'','?dil='+d+(q?'&q='+encodeURIComponent(q):''))}catch(e){}
  if(!q){ev();return}sonEkle(q);
  var o=G[d],bul=[],gor={},lat=d!=='en'&&/^[A-Za-zÇĞİÖŞÜçğıöşüâîû'’ \-]+$/.test(q),n=norm(q,d);
@@ -183,9 +214,9 @@ function ara(){var q=Q.value.trim(),d=D,h='';try{history.replaceState(null,'','?
  var tam=bul.length;
  if((lat||d==='en')&&q.length>=2){var t=tr(q),re=new RegExp('(^|[\\s,;(])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));var b2=[];for(var k in o){if(gor[k])continue;var mm=tr(o[k][1]);if(re.test(mm)){b2.push([mm.indexOf(t)===0?0:1,o[k][1].length,k]);if(b2.length>800)break}}
   b2.sort(function(a,b){return a[0]-b[0]||a[1]-b[1]}).slice(0,60).forEach(function(x){at(x[2])})}
- if(!bul.length){M.innerHTML='<p class="note">“'+esc(q)+'” sözlükte birebir yok.'+(d==='ar'?' Aynı kökten kelimelere bakılıyor…':' Yazımı kontrol edip yeniden deneyin.')+'</p>';kokEk(q,{});return}
+ if(!bul.length){M.innerHTML='<p class="note">“'+esc(q)+'” sözlükte birebir yok.'+(d==='ar'?' Aynı kökten kelimelere bakılıyor…':' Yazımı kontrol edip yeniden deneyin.')+'</p>';kokEk(q,{});kurEk(q,lat);return}
  var mk=Math.min(Math.max(tam1,1),2,tam);bul.forEach(function(x,i){if(i<mk&&!lat)h+=madde(x,i===0);else{if(i===mk&&!lat&&i<tam)h+='<h2>Benzer biçimler</h2>';if((i===tam&&!lat)||(lat&&i===0))h+='<h2>Türkçe anlamda geçenler</h2>';h+=satir(x[0],x[1])}});
- M.innerHTML=h;zenginlestir();if(d==='ar'&&!lat)kokEk(q,gor)}
+ M.innerHTML=h;zenginlestir();if(d==='ar'&&!lat)kokEk(q,gor);if(d==='ar')kurEk(q,lat)}
 function kokEk(q,gor){if(D!=='ar')return;kokAl().then(function(){var r=kokBul(norm(q,'ar'));if(!r||!KOK[r]||Q.value.trim()!==q)return;kokListe(r,gor,true)})}
 function kokListe(r,gor,ekle){var o=G.ar,L=KOK[r].map(function(k){return o[norm(k,'ar')]}).filter(function(x){return x&&!(gor||{})[norm(x[0],'ar')]});if(!L.length)return;
  var h='<h2 id="kokb">Aynı kökten · <span class="ar" style="font-size:18px;letter-spacing:0">'+esc(r)+'</span> · '+L.length+'</h2><div class="kokler">'+L.slice(0,60).map(function(x){return '<div data-q="'+esc(x[0])+'"><b data-hw="'+esc(x[0])+'">'+esc(hw(x[0]))+'</b><small>'+esc(x[1])+'</small></div>'}).join('')+'</div>';
@@ -231,6 +262,7 @@ var zt;Q.oninput=function(){clearTimeout(zt);zt=setTimeout(function(){if(KEYS[D]
 document.body.addEventListener('click',function(e){
  var sb=e.target.closest('[data-ses]');if(sb){soyle(sb.dataset.ses);return}
  var b=e.target.closest('button[data-k]');if(b){var k=b.dataset.k;if(st.d[k])delete st.d[k];else st.d[k]=[b.dataset.w,b.dataset.m,'Sözlük'];sv();b.classList.toggle('on',!!st.d[k]);b.textContent=st.d[k]?'✓':'＋';return}
+ var tb=e.target.closest('[data-tum]');if(tb){[].forEach.call(tb.parentNode.querySelectorAll('a[hidden]'),function(a){a.hidden=false});tb.remove();return}
  var kb=e.target.closest('[data-kok]');if(kb){kokAl().then(function(){kokListe(kb.dataset.kok,{},true);var t=document.getElementById('kokb');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});return}
  var hb=e.target.closest('[data-h]');if(hb){harf(hb.dataset.h,+(hb.dataset.l||0)||150);return}
  var qb=e.target.closest('[data-q]');if(qb){Q.value=qb.dataset.q;ara();scrollTo(0,0);return}});
