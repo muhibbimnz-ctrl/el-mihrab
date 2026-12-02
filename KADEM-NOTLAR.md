@@ -599,4 +599,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 31 ✓ fa-hammam (temizlik ve hamam, Gencalî Han) · fa-haq-moallef (telif hakkı, Anne Yasası, Bern) · fa-influencer (fenomenler, parasosyal ilişki) · fa-moqarnas (mukarnas, el-Kâşî)
   - 32 ✓ fa-ekhtiyar (özgür irade, Libet) · fa-sugiri-taeidi (doğrulama yanlılığı, Wason 2-4-6) · fa-qeshm (Keşm, hara ormanları) · fa-hush-hayajani (duygusal zekâ, Goleman)
   - 33 ✓ fa-seda-shenavayi (gürültü, işitme kaybı) · fa-montessori · fa-eshteghal-zanan (kadın istihdamı, Goldin) · fa-sepehri (Sohrâb Sipihrî)
-- **KALDIĞIM YER (34. oturum):** metinler 33 bitti → sıradaki 34.
+  - 34 ✓ fa-kuantomi (kuantum bilgisayar, Shor) · fa-fok-khazar (Hazar foku) · fa-eqtesad-gardeshgari (turizm ekonomisi, sızıntı) · fa-mahmud-ghaznavi (Gazneli Mahmud)
+- **KALDIĞIM YER (34. oturum):** metinler 34 bitti → sıradaki 35.
