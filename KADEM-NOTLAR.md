@@ -593,4 +593,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 25 ✓ fa-plasebo (plasebo/nosebo, Beecher) · fa-kelas-varune (ters yüz sınıf) · fa-tanhayi (yalnızlık, Holt-Lunstad) · fa-forugh (Fürûğ Ferruhzâd)
   - 26 ✓ fa-siahchale (EHT kara delik) · fa-rizgard (Huzistan toz fırtınaları) · fa-hadaqal-dastmozd (asgari ücret, Card-Krueger) · fa-nader-delhi (Nâdir Şah, Karnal)
   - 27 ✓ fa-nazri (nezrî/adak yemekleri) · fa-masrafkonande (tüketici hakları, Kennedy, Nader) · fa-jaal-amiq (deepfake, GAN) · fa-minakari (İsfahan mîneli işi)
-- **KALDIĞIM YER (34. oturum):** metinler 27 bitti → sıradaki 28.
+  - 28 ✓ fa-ghar-aflatun (Platon’un mağarası) · fa-nahamahangi (bilişsel çelişki, Festinger) · fa-kish (Kîş adası) · fa-farsudegi (tükenmişlik, Maslach)
+- **KALDIĞIM YER (34. oturum):** metinler 28 bitti → sıradaki 29.
