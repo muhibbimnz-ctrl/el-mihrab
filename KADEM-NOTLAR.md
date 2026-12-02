@@ -605,4 +605,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 37 ✓ fa-esteres (stres, kortizol, Selye) · fa-amuzesh-korona (salgında kayıp öğrenme, Şâd) · fa-kar-kudakan (çocuk işçiliği, İkbal Mesih) · fa-dolatabadi (Devletâbâdî, Kelîder)
   - 38 ✓ fa-amvaj-gerani (kütleçekim dalgaları, LIGO) · fa-atashsuzi-jangal (orman yangınları, Zagros) · fa-jahani-shodan (küreselleşme, Ricardo, fil eğrisi) · fa-farsi-hend (Babürlü Hindistan’ında Farsça)
   - 39 ✓ fa-eslam-iran (İranlıların ihtidası, Bulliet) · fa-hoquq-mohit (çevre hukuku, Whanganui, ihtiyat ilkesi) · fa-ravanshenasi-tabliqat (reklam psikolojisi, Zajonc) · fa-shekaste (şikeste hattı)
-- **KALDIĞIM YER (34. oturum):** metinler 39 bitti → sıradaki 40.
+  - 40 ✓ fa-akhlaq-naseri (Tûsî, Ahlâk-ı Nâsırî) · fa-langar (çapa etkisi) · fa-hamun (Hâmûn gölü, Hilmend) · fa-hafte-kari (dört günlük çalışma haftası)
+- **KALDIĞIM YER (34. oturum):** metinler 40 bitti → sıradaki 41.
