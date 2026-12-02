@@ -631,4 +631,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - Kaynaklar depo dışında /home/claude/src/yf11.txt…; kısa açıklama denetimi /home/claude/bin/kisa.py (15 harften kısa şık açıklamalarını satır no ile listeler).
 - Yazılan denemeler ve kullanılan okuma / cloze konuları (tekrarlama):
   - D11 ✓ okuma: Sa‘dî Bûstân, Çoğa Zenbil, bal arılarının azalması, hızlı moda (Rana Plaza), Gonbad-ı Kâbus · cloze: Hâce Abdullah Ensârî, Kamsar gülsuyu
-- **KALDIĞIM YER (41. oturum):** D11 yayımlandı; sıradaki D12.
+  - D12 ✓ okuma: Târîh-i Beyhakî, Şûş’taki Darius sarayı, gülmenin sağlığa etkisi (Cousins, gülme yogası), e-ticaret ve küçük esnaf, Gencnâme · cloze: Envâr-ı Süheylî (Kâşifî), Rey’deki Tuğrul kulesi
+- **KALDIĞIM YER (41. oturum):** D11–D12 yayımlandı; sıradaki D13.
