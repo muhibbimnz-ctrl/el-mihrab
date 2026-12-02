@@ -585,3 +585,10 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **C1 Ü23:** Ms. Karaca'nın yazı atölyesi; Ayşe Hanım'ın cümlesi: "My father wrote other people's love letters, and never once his own." (2. baskının son sayfası).
 - **C1 Ü24 (final):** "Harbour" ilk seferi (Lena kaptan); 2. baskı kutlaması; 7. fidan okulun önünde, "For those who come", koruyucusu Deniz; Aylin yeni kitaba başladı.
 - **C1 TAMAMLANDI (24/24). Core & Story English kursu bitti: A1 → C1.** Tüm c1 üniteleri hepsi.py ile TAMAM, 20/20.
+
+## 34. oturum — 2 Aralık 2026 (Farsça YDS: metinler 25–40, denemeler 11–20)
+- **Kullanıcı kararı:** her alan **10 metne** çıkacak (16 × 10 = 160; Arapça sayısına tam eşitleme yok). Kelime temaları ve “Haber Farsçası” rehberi **şimdilik yok**. Ardından 11–20. denemeler.
+- Dosya başına 4 alan × 1 metin (25/29/33/37 sağlık-eğitim-sosyal-edebiyat · 26/30/34/38 bilim-çevre-ekonomi-tarih · 27/31/35/39 din-hukuk-medya-sanat · 28/32/36/40 felsefe-psikoloji-coğrafya-iş). Denetim: /home/claude/bin/kmetin.py (depo dışı).
+- Yazılan metinler (✓):
+  - 25 ✓ fa-plasebo (plasebo/nosebo, Beecher) · fa-kelas-varune (ters yüz sınıf) · fa-tanhayi (yalnızlık, Holt-Lunstad) · fa-forugh (Fürûğ Ferruhzâd)
+- **KALDIĞIM YER (34. oturum):** metinler 25 bitti → sıradaki 26.
