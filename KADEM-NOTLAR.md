@@ -569,4 +569,7 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **C1 Ü6–7 yayında.** Ü6: pazarın arkasındaki 1590 hamamı ("şarkı söyleyen hayalet" = su yolu + kubbe pencerelerinde rüzgâr); bânîsi dul **Hatice** (vakıf kaydı, kilit taşı); restorasyon mayısta, bir kubbe penceresi olduğu gibi bırakıldı. Ü7: Kemal'in (90) yakın hafızası zayıflıyor (bakıcısı **Marta**), eski anıları güçlü; Omar 1962 vapur şarkısının plağını buldu; pazar aramaları şarkıyla bitiyor; Elif her ay ziyaret ediyor.
 - **C1 Ü8 yayında:** Ms. Karaca Paris'te 1999'da görevi alan **Nermin Aksoy** ile karşılaştı; barıştılar; birlikte haftalık köşe "Had I Stayed" yazıyorlar.
 - **C1 Ü9 yayında:** hamam için mahalle toplantısı (tutanak: Aylin, başkan: Demirtaş Bey); müteahhidin lüks kafe teklifi reddedildi; Ayşe Hanım vakfiyeyi okudu (1936'da tescilli, hâlâ geçerli); **hamam kütüphanenin uzantısı** oldu (çocuk okuma odası + kadın grupları alanı).
-- **KALDIĞIM YER:** C1 Ünite 10 (c1-10, "Moreover", resmî bağlaçlar) → 24.
+- **C1 Ü10:** vakıf hibesi başvurusu (Aylin+Mehmet), 43 destek mektubu, Ayşe Hanım'ın el yazısı mektubu okuma odası kapısında çerçeveli; okuma odası eylülde açıldı.
+- **C1 Ü11:** Berlin 6 mahalle kütüphanesini kapatacaktı; Elif'in analizi (editör Herr Vogel), Herr Becker: "a harbour should never close in bad weather"; plan iptal.
+- **C1 Ü12:** Ayşe Hanım'ın anı kitabı yayınevince reddedildi, kooperatif bastı; tanıtımda Kemal (görüntülü) 1963 mektubunun annesi için yazıldığını açıkladı (9. bölüm); ithaf: "For the boy who waited for the letter."
+- **KALDIĞIM YER:** C1 Ünite 13 (c1-13, "Second Chapters", zaman sistemi 2. tur) → 24.
