@@ -568,4 +568,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **Ekran yönü:** manifest "orientation": "any" yapıldı (tablette yatay).
 - **C1 Ü6–7 yayında.** Ü6: pazarın arkasındaki 1590 hamamı ("şarkı söyleyen hayalet" = su yolu + kubbe pencerelerinde rüzgâr); bânîsi dul **Hatice** (vakıf kaydı, kilit taşı); restorasyon mayısta, bir kubbe penceresi olduğu gibi bırakıldı. Ü7: Kemal'in (90) yakın hafızası zayıflıyor (bakıcısı **Marta**), eski anıları güçlü; Omar 1962 vapur şarkısının plağını buldu; pazar aramaları şarkıyla bitiyor; Elif her ay ziyaret ediyor.
 - **C1 Ü8 yayında:** Ms. Karaca Paris'te 1999'da görevi alan **Nermin Aksoy** ile karşılaştı; barıştılar; birlikte haftalık köşe "Had I Stayed" yazıyorlar.
-- **KALDIĞIM YER:** C1 Ünite 9 (c1-09, "Word for Word", dolaylı anlatım) → 24.
+- **C1 Ü9 yayında:** hamam için mahalle toplantısı (tutanak: Aylin, başkan: Demirtaş Bey); müteahhidin lüks kafe teklifi reddedildi; Ayşe Hanım vakfiyeyi okudu (1936'da tescilli, hâlâ geçerli); **hamam kütüphanenin uzantısı** oldu (çocuk okuma odası + kadın grupları alanı).
+- **KALDIĞIM YER:** C1 Ünite 10 (c1-10, "Moreover", resmî bağlaçlar) → 24.
