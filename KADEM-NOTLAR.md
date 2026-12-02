@@ -591,4 +591,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - Dosya başına 4 alan × 1 metin (25/29/33/37 sağlık-eğitim-sosyal-edebiyat · 26/30/34/38 bilim-çevre-ekonomi-tarih · 27/31/35/39 din-hukuk-medya-sanat · 28/32/36/40 felsefe-psikoloji-coğrafya-iş). Denetim: /home/claude/bin/kmetin.py (depo dışı).
 - Yazılan metinler (✓):
   - 25 ✓ fa-plasebo (plasebo/nosebo, Beecher) · fa-kelas-varune (ters yüz sınıf) · fa-tanhayi (yalnızlık, Holt-Lunstad) · fa-forugh (Fürûğ Ferruhzâd)
-- **KALDIĞIM YER (34. oturum):** metinler 25 bitti → sıradaki 26.
+  - 26 ✓ fa-siahchale (EHT kara delik) · fa-rizgard (Huzistan toz fırtınaları) · fa-hadaqal-dastmozd (asgari ücret, Card-Krueger) · fa-nader-delhi (Nâdir Şah, Karnal)
+- **KALDIĞIM YER (34. oturum):** metinler 26 bitti → sıradaki 27.
