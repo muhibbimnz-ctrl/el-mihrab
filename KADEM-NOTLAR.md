@@ -601,4 +601,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 33 ✓ fa-seda-shenavayi (gürültü, işitme kaybı) · fa-montessori · fa-eshteghal-zanan (kadın istihdamı, Goldin) · fa-sepehri (Sohrâb Sipihrî)
   - 34 ✓ fa-kuantomi (kuantum bilgisayar, Shor) · fa-fok-khazar (Hazar foku) · fa-eqtesad-gardeshgari (turizm ekonomisi, sızıntı) · fa-mahmud-ghaznavi (Gazneli Mahmud)
   - 35 ✓ fa-salman (Selmân-ı Fârisî, Hendek) · fa-miyanjigari (arabuluculuk, Fisher-Ury) · fa-televizion-kudak (ekran ve küçük çocuklar) · fa-qalamkar (İsfahan kalemkârı)
-- **KALDIĞIM YER (34. oturum):** metinler 35 bitti → sıradaki 36.
+  - 36 ✓ fa-defaiye-soqrat (Sokrates’in savunması) · fa-milgram (itaat deneyi) · fa-shiraz-bagh (Şiraz, Eram bahçesi) · fa-tajrobe-moshtari (müşteri deneyimi, NPS, doruk-son)
+- **KALDIĞIM YER (34. oturum):** metinler 36 bitti → sıradaki 37.
