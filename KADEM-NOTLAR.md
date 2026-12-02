@@ -602,4 +602,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 34 ✓ fa-kuantomi (kuantum bilgisayar, Shor) · fa-fok-khazar (Hazar foku) · fa-eqtesad-gardeshgari (turizm ekonomisi, sızıntı) · fa-mahmud-ghaznavi (Gazneli Mahmud)
   - 35 ✓ fa-salman (Selmân-ı Fârisî, Hendek) · fa-miyanjigari (arabuluculuk, Fisher-Ury) · fa-televizion-kudak (ekran ve küçük çocuklar) · fa-qalamkar (İsfahan kalemkârı)
   - 36 ✓ fa-defaiye-soqrat (Sokrates’in savunması) · fa-milgram (itaat deneyi) · fa-shiraz-bagh (Şiraz, Eram bahçesi) · fa-tajrobe-moshtari (müşteri deneyimi, NPS, doruk-son)
-- **KALDIĞIM YER (34. oturum):** metinler 36 bitti → sıradaki 37.
+  - 37 ✓ fa-esteres (stres, kortizol, Selye) · fa-amuzesh-korona (salgında kayıp öğrenme, Şâd) · fa-kar-kudakan (çocuk işçiliği, İkbal Mesih) · fa-dolatabadi (Devletâbâdî, Kelîder)
+- **KALDIĞIM YER (34. oturum):** metinler 37 bitti → sıradaki 38.
