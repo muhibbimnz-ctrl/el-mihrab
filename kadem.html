@@ -1002,7 +1002,7 @@ function ac(){var H=hash();saatGizle();altnav(null);if(H.giris)return giris();if
     if(H.t==='denemeler')return denemelerSayfa(S,V);
     if(H.t==='testler')return testlerSayfa(S,V);
     if(H.t==='mt'){var T=(V.testler||[]).filter(function(y){return y.id===H.m})[0];if(!T)return testlerSayfa(S,V);geri('s='+S.id+'&ds='+encodeURIComponent(T.ders),T.ders);
-     return test(S,T.ad,kolaydanZora(T.sorular||[]),'mt.'+S.id+'.'+T.id,'s='+S.id+'&ds='+encodeURIComponent(T.ders),{ust:'<div class="kbas"><div class="ust-etiket">'+e(T.ders)+' · mini test</div><h1>'+e(T.ad)+'</h1></div>'})}
+     return test(S,T.ad,kolaydanZora(T.sorular||[]),'mt.'+S.id+'.'+T.id,'s='+S.id+'&ds='+encodeURIComponent(T.ders),{ust:'<div class="kbas"><div class="ust-etiket">'+e(T.ders)+' · mini test · '+(T.sorular||[]).length+' soru</div></div>'})}
     if(H.t==='sonuc'){geri('s='+S.id+'&t=denemeler','Denemeler');return sonuc(S,V,H)}
     if(H.t==='harita'&&V.harita)return haritaSayfa(S,V);
     if(H.t==='defter')return defterSayfa(S,V);
