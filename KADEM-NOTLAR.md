@@ -603,4 +603,5 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
   - 35 ✓ fa-salman (Selmân-ı Fârisî, Hendek) · fa-miyanjigari (arabuluculuk, Fisher-Ury) · fa-televizion-kudak (ekran ve küçük çocuklar) · fa-qalamkar (İsfahan kalemkârı)
   - 36 ✓ fa-defaiye-soqrat (Sokrates’in savunması) · fa-milgram (itaat deneyi) · fa-shiraz-bagh (Şiraz, Eram bahçesi) · fa-tajrobe-moshtari (müşteri deneyimi, NPS, doruk-son)
   - 37 ✓ fa-esteres (stres, kortizol, Selye) · fa-amuzesh-korona (salgında kayıp öğrenme, Şâd) · fa-kar-kudakan (çocuk işçiliği, İkbal Mesih) · fa-dolatabadi (Devletâbâdî, Kelîder)
-- **KALDIĞIM YER (34. oturum):** metinler 37 bitti → sıradaki 38.
+  - 38 ✓ fa-amvaj-gerani (kütleçekim dalgaları, LIGO) · fa-atashsuzi-jangal (orman yangınları, Zagros) · fa-jahani-shodan (küreselleşme, Ricardo, fil eğrisi) · fa-farsi-hend (Babürlü Hindistan’ında Farsça)
+- **KALDIĞIM YER (34. oturum):** metinler 38 bitti → sıradaki 39.
