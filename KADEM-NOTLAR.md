@@ -576,4 +576,8 @@ Yeni içerik eklenince yapılacak kontroller: her sorunun 5 şıkkı ve 5 şık 
 - **C1 Ü14:** Deniz'in dedesi Selim Kaya (tayfa) 1979 bora gecesi kazazedeleri kurtardı; ağ altındaki çocuk = Deniz'in öğretmeni Mr. Arslan.
 - **C1 Ü15:** Aylin'in dairesinde duvar arkasında Kemal'in babasının sandığı (1963 Köln bileti, mızıka, astara dikili gönderilmemiş mektup: "My son is waiting." – ustabaşı Herr Brandt). Sandık Omar'la Köln'e.
 - **C1 Ü16:** Mina'nın Kyoto doğum günü yolculuğu iptal; Kenji'nin büyükannesi Hana (88) kendisi geldi; 1000 kâğıt turna incir ağacında.
-- **KALDIĞIM YER:** C1 Ünite 17 (c1-17, "Those Who Stayed", ilgi/ortaç cümleleri 2. tur) → 24.
+- **C1 Ü17:** Kenji'nin "Those Who Stayed" portre sergisi (11 atölye); Rıza Usta (ayakkabıcı, 1971) dükkânını 40 ailenin borcuyla aldı.
+- **C1 Ü18:** incir ağacı kesilecek söylentisi asılsız; mantar hastalığı, budama; 7 fidan (okuma odası, Mina, Rıza Usta, Becker'in kulübü, Köln/Kemal, Kyoto/Hana, 7.si gizli).
+- **C1 Ü19:** Omar akademi seçmesinde diz bağı koptu; fizyoterapist Dr. Leyla; Omar fizyoterapi okuyor.
+- **C1 Ü20:** Mr. Arslan 40. yıl töreni, 300+ mezun mektubu "But for you…"; Selim sahnede konuştu; mektuplar Selim'in "lifeline" kutusunda.
+- **KALDIĞIM YER:** C1 Ünite 21 (c1-21, "In Their Own Words", dolaylı anlatım 2. tur) → 24.
