@@ -118,6 +118,13 @@ body.meal-yok .mealt{display:none}
   main{padding:6px 8px 70px}.kb{padding:4px 14px}:root{--qsize:30px}
   .tb{padding:5px 10px;font-size:13.5px}
 }
+.giris{max-width:720px;margin:0 auto;padding:18px 4px 40px}
+.giris .gb{text-align:center;margin:6px 0 18px}.giris .gb .ar{font-family:'Amiri',serif;font-size:40px;color:var(--accent);line-height:1.4}.giris .gb b{display:block;font-size:22px;margin-top:2px}.giris .gb small{color:var(--muted);font-size:14px}
+.devam{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--accent);color:#fff;border:0;border-radius:16px;padding:16px 18px;margin:0 0 18px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.devam .dx{flex:1}.devam small{display:block;opacity:.85;font-size:13px;font-weight:600}.devam b{display:block;font-size:19px;margin-top:2px}.devam .dar{font-family:'Amiri',serif;font-size:24px}.devam .ok{font-size:26px}
+.giris input{width:100%;border:1px solid var(--line2);background:var(--card);border-radius:12px;padding:11px 14px;font-size:16px;margin-bottom:12px}
+.giris .slist{max-height:none}
+body.ana-ekran .ortasi{visibility:hidden}
 </style>
 </head><body>
 <header class="ust">
@@ -268,7 +275,7 @@ const st={s:1,kk:null,meal:null,acik:null};/* acik: {a, t, w} */
 const SEK=[['safvet','Safvet','صفوة التفاسير'],['sarf','Sarf','صرف'],['irab','Nahiv','إعراب'],['anlam','Anlam','معنى']];
 function konum(a){LS.set('safvet.son',{s:st.s,a});history.replaceState(null,'',`#${st.s}:${a}`)}
 async function sureAc(s,a,ac){
-  s=Math.max(1,Math.min(114,s|0||1));st.s=s;st.acik=null;
+  s=Math.max(1,Math.min(114,s|0||1));st.s=s;st.acik=null;document.body.classList.remove('ana-ekran');
   $('#sTr').textContent=`${S_TR[s-1]}`;$('#sAr').textContent=S_AR[s-1];$('#oncS').disabled=s===1;$('#sonS').disabled=s===114;
   document.title=`${S_TR[s-1]} — Safvetü’t-Tefâsîr`;
   $('#ana').innerHTML='<div class="yuk"></div><div class="yuk"></div><div class="yuk"></div>';
@@ -350,7 +357,23 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#ov').classList.
 let kt=0;addEventListener('scroll',()=>{clearTimeout(kt);kt=setTimeout(()=>{if(st.acik)return;const x=$$('.ay').find(x=>x.getBoundingClientRect().bottom>90);if(x)konum(+x.dataset.a)},400)},{passive:true});
 addEventListener('hashchange',()=>{const m=location.hash.match(/^#(\d+):(\d+)/);if(m&&+m[1]!==st.s)sureAc(+m[1],+m[2])});
 ayarUygula();
-(()=>{const m=location.hash.match(/^#(\d+)(?::(\d+))?/);const son=LS.get('safvet.son',{s:1,a:1});if(m)sureAc(+m[1],+(m[2]||1));else sureAc(son.s||1,son.a||1)})();
+/* ---------- açılış ekranı: kaldığın yerden devam + sûre listesi ---------- */
+function giris(){
+  st.acik=null;document.body.classList.add('ana-ekran');document.title='Safvetü’t-Tefâsîr Dirâsesi — el-Mihrâb';
+  const son=LS.get('safvet.son',null);const g=son&&son.s>=1&&son.s<=114;
+  $('#ana').innerHTML=`<div class="giris"><div class="gb"><div class="ar" lang="ar">صَفْوَةُ التَّفَاسِير</div><b>Safvetü’t-Tefâsîr Dirâsesi</b><small>Sâbûnî · sarf, i‘râb, kelime anlamı ve meal ile</small></div>`+
+    (g?`<button class="devam" id="devam"><span class="dx"><small>Kaldığın yerden devam</small><b>${esc(S_TR[son.s-1])} Sûresi, ${son.a||1}. âyet</b></span><span class="dar" lang="ar">${S_AR[son.s-1]}</span><span class="ok">›</span></button>`:'')+
+    `<input id="gq" placeholder="Sûre ara (ad veya numara)" aria-label="Sûre ara"><div class="slist" id="glist"></div></div>`;
+  const nz=x=>String(x).toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f'’‘]/g,'').replace(/ı/g,'i').trim();const ciz=q=>{q=nz(q||'');$('#glist').innerHTML=S_TR.map((n,i)=>[n,i]).filter(([n,i])=>!q||nz(n).includes(q)||String(i+1)===q||S_AR[i].includes(q)).map(([n,i])=>`<button data-gs="${i+1}"><b>${i+1}. ${esc(n)}</b><span lang="ar">${S_AR[i]}</span><small>${S_CNT[i]} âyet</small></button>`).join('')};
+  ciz('');$('#gq').oninput=e=>ciz(e.target.value);
+  $('#gq').onkeydown=e=>{if(e.key==='Enter'){const b=$('#glist button');b&&b.click()}};
+  $('#glist').onclick=e=>{const b=e.target.closest('[data-gs]');if(b)ac(+b.dataset.gs,1)};
+  if(g)$('#devam').onclick=()=>ac(son.s,son.a||1);
+  scrollTo(0,0);
+}
+function ac(s,a,kutu){document.body.classList.remove('ana-ekran');history.pushState(null,'',`#${s}:${a}`);sureAc(s,a,kutu?{t:'safvet'}:undefined)}
+addEventListener('popstate',()=>{if(!/^#\d/.test(location.hash))giris()});
+(()=>{const m=location.hash.match(/^#(\d+)(?::(\d+))?/);if(m)sureAc(+m[1],+(m[2]||1));else giris()})();
 </script>
 <script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;navigator.serviceWorker.register('sw.js').catch(function(){})})();</script>
 </body></html>
