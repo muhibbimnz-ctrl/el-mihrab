@@ -117,7 +117,7 @@ a{color:var(--accent)}
 .rd{position:fixed;top:0;left:0;right:0;bottom:64px;z-index:45;background:var(--bg) var(--pat);display:flex;flex-direction:column}
 .rd-h{display:flex;align-items:center;gap:8px;height:52px;padding:0 10px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
 .rd-h b{font-family:var(--disp);font-size:21px;color:var(--accent)}
-.rd-ay{flex:none;max-height:26vh;overflow-y:auto;background:var(--card);border-bottom:2px solid var(--gold);padding:8px 22px 10px;font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize)*.72);line-height:2;direction:rtl;text-align:right;cursor:pointer;box-shadow:0 8px 18px -14px rgba(80,55,10,.6);position:relative;z-index:2}
+.rd-ay{flex:none;max-height:22vh;overflow-y:auto;background:var(--card);border-bottom:2px solid var(--gold);padding:8px 22px 10px;font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize)*.62);line-height:1.9;direction:rtl;text-align:right;cursor:pointer;box-shadow:0 8px 18px -14px rgba(80,55,10,.6);position:relative;z-index:2}
 .rd-ay.min{max-height:2.5em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:calc(var(--qsize)*.66)}
 .rd-tabs{flex:none;display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);scrollbar-width:none}
 .rd-tabs::-webkit-scrollbar{display:none}
@@ -140,11 +140,13 @@ a{color:var(--accent)}
 @keyframes iskA{to{background-position:-200% 0}}
 .rd-body{overflow-anchor:auto;overscroll-behavior:contain}
 .rd.wide .rd-ay{display:none}
-.rd-an{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 6px;font:600 13px system-ui;color:var(--muted);direction:ltr}
-.rd-an .pill{padding:6px 12px;font-size:13px}.rd-an .pill[disabled]{opacity:.4}
+.rd-an{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 2px;font:600 13px system-ui;color:var(--muted);direction:ltr}
+.rd-an .pill{padding:3px 10px;font-size:12px}.rd-an .pill[disabled]{opacity:.4}
 .rd-git{display:block;margin:0 0 8px auto;font-size:12.5px;padding:6px 12px;direction:ltr}
 .rd-ay.min .rd-an,.rd-ay.min .rd-git{display:none}
 /* âyet üstte küçük durur (dokununca tek satıra iner/açılır); alt çubukta önceki/sonraki âyet hep görünür */
+.rd-f .sfb{font-weight:700}.rd-f .sfb.hide{display:none}.rd-f #rdPos{flex:1;text-align:center}
+@media(max-width:560px){.rd-f{gap:5px;padding:6px 8px}.rd-f .pill{padding:7px 9px!important;font-size:12.5px!important}#rdPrev,#rdNext{font-size:0!important}#rdPrev::before{content:'‹ Âyet';font-size:12.5px}#rdNext::before{content:'Âyet ›';font-size:12.5px}#rdPP{font-size:0!important}#rdPP::before{content:'« Sayfa';font-size:12.5px}#rdNP{font-size:0!important}#rdNP::before{content:'Sayfa »';font-size:12.5px}}
 .sf-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:900px;margin:4px auto 6px;padding:10px 16px;border-top:1px dashed var(--line2);font:600 13px var(--ui);color:var(--muted)}
 .sf-nav .pill{padding:8px 14px;font-size:14px}.sf-nav .pill[disabled]{opacity:.4}
 .rd-h .lb{margin-inline-start:4px}.rd-h .pill{white-space:nowrap}
@@ -160,7 +162,7 @@ a{color:var(--accent)}
 @media(max-width:560px){.rd-h .lb{display:none}.rd-h{gap:4px;padding:0 6px}.rd-h b{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
 @media(min-width:700px){
   .rd.focus .rd-body .txt{padding:18px 40px 40px}
-  .rd-ay{max-height:22vh;font-size:calc(var(--qsize)*.7);line-height:2;padding:6px 26px 8px}
+  .rd-ay{max-height:18vh;font-size:calc(var(--qsize)*.6);line-height:1.9;padding:4px 26px 6px}
   .rd-ay .rd-an{max-width:900px;margin-inline:auto}
   .rd-body .box{max-width:none}
   .rd.wide .rd-body .box{max-width:1150px}
@@ -874,7 +876,7 @@ html.web #home #hDiller b{font-size:22px!important}
   <div class="rd-ay" id="rdAy" lang="ar" title="Daraltmak / genişletmek için dokunun"></div>
   <div class="rd-tabs" id="rdTabs"></div>
   <div class="rd-body"><div class="rd-ml hide" id="rdMl"></div><div class="box" id="rdBox"></div></div>
-  <div class="rd-f"><button class="pill" id="rdPrev">‹ Önceki âyet</button><span id="rdPos"></span><button class="pill" id="rdNext">Sonraki âyet ›</button></div>
+  <div class="rd-f"><button class="pill sfb" id="rdPP" title="Önceki sayfa">« Önceki sayfa</button><button class="pill" id="rdPrev">‹ Önceki âyet</button><span id="rdPos"></span><button class="pill" id="rdNext">Sonraki âyet ›</button><button class="pill sfb" id="rdNP" title="Sonraki sayfa">Sonraki sayfa »</button></div>
 </div>
 <div class="ov hide" id="ovK"><div class="in" style="max-width:760px">
   <div class="hd"><h2>Kaynaklar ve güvenilirlik</h2><button class="ib x"></button></div>
@@ -1730,12 +1732,15 @@ function openReader(n,c){
   if(!same||st.rdV!==n)rdAyGoster(n);
   rdModu();
   $('#rdTabs').innerHTML=ORDER.map(k=>`<button class="tb ${k===c?'on':''}" data-c="${k}">${CATS[k].n} <i>${CATS[k].ar}</i></button>`).join('');
-  $('#rdPrev').disabled=n<=1;$('#rdNext').disabled=n>=st.ay.length;
+  $('#rdPrev').disabled=n<=1;$('#rdNext').disabled=n>=st.ay.length;rdSayfa(null);
   const box=$('#rdBox');box.innerHTML=loading();$('.rd-body').scrollTop=0;setTimeout(rdKaydet,0);rdMeal(n,c);
   if(c==='meal')return boxMeal(box,n);
   if(c==='kiraat')return boxKiraat(box,n);
   boxBook(box,n,c);
 }
+/* Alt çubuktaki önceki/sonraki sayfa: sayfa sayfa gelen kitaplarda pasajın (ilk–son âyet) öncesine/sonrasına geçer */
+function rdSayfa(sf){st.sf=sf;const P=$('#rdPP'),N=$('#rdNP');if(!P)return;$$('.rd-f .sfb').forEach(b=>b.classList.toggle('hide',!sf));
+  if(sf){P.disabled=sf.ilk<=1;N.disabled=sf.son>=st.ay.length}}
 /* Tefsir ekranının başında âyetin meâli */
 function rdMeal(n,c){const M=$('#rdMl');if(!M)return;if(c==='meal'){M.classList.add('hide');return}
   const L=(set.meals&&set.meals.length?set.meals:[MEALS[0][0]]).slice(0,2),s0=st.s,tok=(rdMeal.t=(rdMeal.t||0)+1);
@@ -1823,11 +1828,8 @@ async function showBook(body,n,c,id,extra){
       if(!text){body.innerHTML=`<div class="msg">${M('noTextV',st.s+':'+n)}</div>`;return}
       const au=(meta&&meta[1])||r.book?.author?.ar_name||'';
       body.innerHTML=`<div class="info">${esc(au)}</div><div class="txt ltr">${fmtTr(text)}</div><div class="info" style="padding-bottom:12px">Kaynak: ${r.via} · <a href="${r.link}" target="_blank" rel="noopener">kaynak sayfasında aç</a></div>`;return}
-    /* Sayfa sayfa gelen tefsirlerde artık sayfanın tamamı gösterilir (kullanıcı isteği; eskiden trimToAyah ile kırpılıyordu) */
-    if(text&&C.sec&&C.secBooks&&C.secBooks.includes(+id)){
-      const sec=extractSection(text,C.sec[0])||extractSection(full,C.sec[0]);
-      if(sec){text=sec;note=`<b>${C.n}</b> bölümü gösteriliyor · <a href="#" class="full">kitabın bu âyetle ilgili tam metni</a>`}
-    }
+    /* Kullanıcı isteği: metin hiç kırpılmaz, sayfanın tamamı hep açık; “sayfanın tamamını göster / kitabın tam metni” bağlantısı yok
+       (eskiden trimToAyah ile âyete, extractSection ile İ‘râb/Belâgat bölümüne indiriliyordu) */
     const au=r.book?.author?.ar_name||r.book?.author?.name||(meta&&meta[1])||'';
     const yr=meta?meta[2]:(ex?.year||'');
     let range='',pIlk=n,pSon=n;
@@ -1837,6 +1839,7 @@ async function showBook(body,n,c,id,extra){
     if(!text){body.innerHTML=`<div class="msg">${M('noText',st.s+':'+n)}</div>`;return}
     body.innerHTML=`<div class="info">Müellif: <b>${esc(au)}</b>${yr?` (ö. ${esc(yr)})`:''}${range}${note?'<br>'+note:''}</div><div class="txt">${fmt(text)}</div>${sayfaNav}
       <div class="info" style="padding-bottom:12px">Kaynak: ${r.via} · <a href="${r.link}" target="_blank" rel="noopener">kaynak sayfasında aç</a></div>`;
+    if(rdOpen()&&st.open&&st.open.n===n&&st.open.c===c)rdSayfa({ilk:pIlk,son:pSon,c});
     $$('[data-sf]',body).forEach(b=>b.onclick=()=>{const m=+b.dataset.sf;if(m<1||m>st.ay.length)return;if(rdOpen())openReader(m,c);else openBox(m,c)});
     const f=$('.full',body);if(f)f.onclick=ev=>{ev.preventDefault();$('.txt',body).innerHTML=fmt(full);f.replaceWith(document.createTextNode('tam metin gösteriliyor'))};
   }catch(e){
@@ -1993,6 +1996,7 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
   $('#rdT').onclick=()=>$('#rd').classList.toggle('tabsOn');
   $('#rdTabs').onclick=e=>{const b=e.target.closest('.tb');if(b&&st.open)openReader(st.open.n,b.dataset.c)};
   $('#rdPrev').onclick=()=>st.open&&openReader(st.open.n-1,st.open.c);$('#rdNext').onclick=()=>st.open&&openReader(st.open.n+1,st.open.c);
+  $('#rdPP').onclick=()=>{if(st.open&&st.sf&&st.sf.ilk>1)openReader(st.sf.ilk-1,st.open.c)};$('#rdNP').onclick=()=>{if(st.open&&st.sf&&st.sf.son<st.ay.length)openReader(st.sf.son+1,st.open.c)};
   addEventListener('popstate',()=>closeReader(true));
   upd();
   // Uygulama olarak kurma
