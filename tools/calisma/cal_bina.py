@@ -126,7 +126,7 @@ def bosluk_metin(refs, rnd, ekler=(), n=3):
     return {"tip": "bosluk", "baslik": "Binâ metninden boşluk doldurma", "ar": True, "kay": 'Binâ, ' + ', '.join(f'{int(r.split(".")[0]) + 1}. bölüm' for r in refs[:1]), "maddeler": m} if m else None
 def kok_alan(r, rnd):
     rr = ' '.join(r); per = {' '.join(x) for x in [r[1] + r[0] + r[2:], r[0] + r[2] + r[1] + r[3:], r[::-1]] if x != r}
-    return alan('Kök', rr, list(per) + [rr], rnd)
+    return alan('Kök', rr, sorted(per) + [rr], rnd)
 
 # ---------- mücerred ünite ----------
 MUC_AYET = {  # morph’ta bâbı güvenilir olmayan iki bâb için elle seçilmiş örnekler (motor numarası)
@@ -415,25 +415,26 @@ def deneme(rnd):
     E.append({"tip": "dy", "baslik": "Doğru mu, yanlış mı? (8)", "maddeler": [{"s": "Mülhak bâbların ziyadesi mânâ katmak içindir.", "d": False, "a": "Vezni uydurmak içindir."}, {"s": "İlhâk kelimenin başında olmaz.", "d": True, "a": ""}, {"s": "Mâzîsi dört harfli fiillerde muzâraat harfi dammelidir.", "d": True, "a": ""}, {"s": "«اِحْمَرَّ» ile «اِحْمَارَّ» aynı derecede mübalağalıdır.", "d": False, "a": "İkincisi daha beliğdir."}, {"s": "İfti‘âlde fâ «ص» ise tâ «ط»ye döner.", "d": True, "a": "«اِصْطَبَرَ»."}, {"s": "İnfi‘âl müteaddî olabilir.", "d": False, "a": "Mutâvaat içindir, lâzımdır."}, {"s": "Rubâî mücerredin masdarı «فَعْلَلَةٌ» ve «فِعْلَالٌ»dır.", "d": True, "a": ""}, {"s": "Otuz beş bâbın altısı sülâsî mücerreddir.", "d": True, "a": ""}]})
     return {"ad": "Genel deneme", "ar": "اختبار عام", "grup": "Genel deneme", "hedef": ['Otuz beş bâbı kelimeden tanımak', 'Karışık bâblarda tasrîf-i sağîr', 'Yedi kısmı Kur’an kelimelerinde bulmak'], "etkinlik": E}
 
-UN = []
-for i in range(6): UN.append(u_mucerred(i, random.Random(f'bina-m{i}')))
-for bk, vf, refs, ekk in MEZ: UN.append(u_mezid(bk, vf, refs, ekk, random.Random('bina-' + bk)))
-UN.append(u_sekiz(random.Random('bina-8')))
-for k in YEDI: UN.append(u_kisim(k, random.Random('bina-' + k)))
-UN.append(deneme(random.Random('bina-d')))
-# program
-idx = {U['ad']: i for i, U in enumerate(UN)}
-def g(*ads): return [[f'Ünite {idx[a] + 1}: {a}', f'#/calisma/bina/{idx[a]}'] for a in ads]
-OKU = ['Binâ’da ilgili paragrafları ve şerhlerini okuyun', '#/oku/bina']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Binâ alıştırması', '#/oku/bina/alistirma']]
-A = [U['ad'] for U in UN]
-PROG = [{"ad": "Sülâsî mücerred 1–3", "is": [OKU] + g(*A[0:3])}, {"ad": "Sülâsî mücerred 4–6", "is": [OKU] + g(*A[3:6])}, {"ad": "Tekrar: mücerred", "is": TEK},
-        {"ad": "İf‘âl, tef‘îl, mufâ‘ale", "is": [OKU] + g(*A[6:9])}, {"ad": "İnfi‘âl, ifti‘âl", "is": [OKU] + g(*A[9:11])}, {"ad": "İf‘ilâl, tefa‘‘ul, tefâ‘ul", "is": [OKU] + g(*A[11:14])},
-        {"ad": "Tekrar: sülâsî mezîd", "is": TEK + [['Yanlışlarım', '#/yanlislar']]}, {"ad": "İstif‘âl ve üç harf ziyadeliler", "is": [OKU] + g(*A[14:18])},
-        {"ad": "Rubâî mücerred", "is": [OKU] + g(A[18])}, {"ad": "Rubâîye mülhak altı bâb", "is": [OKU] + g(*A[19:25])}, {"ad": "Rubâî mezîd", "is": [OKU] + g(*A[25:28])},
-        {"ad": "Tedahrace ve ihrancema mülhakları", "is": [OKU] + g(*A[28:35])}, {"ad": "Tekrar: rubâî ve mülhaklar", "is": TEK},
-        {"ad": "Sekiz kısım, sahih, misâl", "is": [OKU] + g(*A[35:38])}, {"ad": "Ecvef, nâkıs", "is": [OKU] + g(*A[38:40])}, {"ad": "Lefîf, muzâ‘af, mehmûz", "is": [OKU] + g(*A[40:43])},
-        {"ad": "Tekrar: kısımlar", "is": TEK + [['Zayıf konularım', '#/rapor']]}, {"ad": "Genel deneme", "is": g(A[43])},
-        {"ad": "Bitiriş", "is": [['Binâ alıştırması: %80 üstü', '#/oku/bina/alistirma'], ['Yanlışlarım', '#/yanlislar'], ['Sıradaki kitap: Maksûd', '#/kitap/maksud']]}]
-yaz('bina', {"id": "bina", "baslik": "Binâ Çalışma Kitabı",
-  "giris": "Binâ’nın her bâbı ve her kısmı ayrı bir ünitedir (43 ünite + genel deneme). Her ünitede şerhten kısa hatırlatma, Kur’an’dan örnekler ve doğru-yanlış; ardından geniş bir Pekiştirme: yeni köklerle tasrîf-i sağîr ve çekim, bâb-kalıp-kök tahlili, Kur’an kelimeleri, aslını bulma, i‘lâl ve Binâ metninden boşluk doldurma. Arapça cevaplarda hareke şart değildir.",
-  "uniteler": UN, "program": PROG})
+if __name__ == '__main__':
+    UN = []
+    for i in range(6): UN.append(u_mucerred(i, random.Random(f'bina-m{i}')))
+    for bk, vf, refs, ekk in MEZ: UN.append(u_mezid(bk, vf, refs, ekk, random.Random('bina-' + bk)))
+    UN.append(u_sekiz(random.Random('bina-8')))
+    for k in YEDI: UN.append(u_kisim(k, random.Random('bina-' + k)))
+    UN.append(deneme(random.Random('bina-d')))
+    # program
+    idx = {U['ad']: i for i, U in enumerate(UN)}
+    def g(*ads): return [[f'Ünite {idx[a] + 1}: {a}', f'#/calisma/bina/{idx[a]}'] for a in ads]
+    OKU = ['Binâ’da ilgili paragrafları ve şerhlerini okuyun', '#/oku/bina']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Binâ alıştırması', '#/oku/bina/alistirma']]
+    A = [U['ad'] for U in UN]
+    PROG = [{"ad": "Sülâsî mücerred 1–3", "is": [OKU] + g(*A[0:3])}, {"ad": "Sülâsî mücerred 4–6", "is": [OKU] + g(*A[3:6])}, {"ad": "Tekrar: mücerred", "is": TEK},
+            {"ad": "İf‘âl, tef‘îl, mufâ‘ale", "is": [OKU] + g(*A[6:9])}, {"ad": "İnfi‘âl, ifti‘âl", "is": [OKU] + g(*A[9:11])}, {"ad": "İf‘ilâl, tefa‘‘ul, tefâ‘ul", "is": [OKU] + g(*A[11:14])},
+            {"ad": "Tekrar: sülâsî mezîd", "is": TEK + [['Yanlışlarım', '#/yanlislar']]}, {"ad": "İstif‘âl ve üç harf ziyadeliler", "is": [OKU] + g(*A[14:18])},
+            {"ad": "Rubâî mücerred", "is": [OKU] + g(A[18])}, {"ad": "Rubâîye mülhak altı bâb", "is": [OKU] + g(*A[19:25])}, {"ad": "Rubâî mezîd", "is": [OKU] + g(*A[25:28])},
+            {"ad": "Tedahrace ve ihrancema mülhakları", "is": [OKU] + g(*A[28:35])}, {"ad": "Tekrar: rubâî ve mülhaklar", "is": TEK},
+            {"ad": "Sekiz kısım, sahih, misâl", "is": [OKU] + g(*A[35:38])}, {"ad": "Ecvef, nâkıs", "is": [OKU] + g(*A[38:40])}, {"ad": "Lefîf, muzâ‘af, mehmûz", "is": [OKU] + g(*A[40:43])},
+            {"ad": "Tekrar: kısımlar", "is": TEK + [['Zayıf konularım', '#/rapor']]}, {"ad": "Genel deneme", "is": g(A[43])},
+            {"ad": "Bitiriş", "is": [['Binâ alıştırması: %80 üstü', '#/oku/bina/alistirma'], ['Yanlışlarım', '#/yanlislar'], ['Sıradaki kitap: Maksûd', '#/kitap/maksud']]}]
+    yaz('bina', {"id": "bina", "baslik": "Binâ Çalışma Kitabı",
+      "giris": "Binâ’nın her bâbı ve her kısmı ayrı bir ünitedir (43 ünite + genel deneme). Her ünitede şerhten kısa hatırlatma, Kur’an’dan örnekler ve doğru-yanlış; ardından geniş bir Pekiştirme: yeni köklerle tasrîf-i sağîr ve çekim, bâb-kalıp-kök tahlili, Kur’an kelimeleri, aslını bulma, i‘lâl ve Binâ metninden boşluk doldurma. Arapça cevaplarda hareke şart değildir.",
+      "uniteler": UN, "program": PROG})
