@@ -1952,6 +1952,8 @@ function settings(){
     <label class="ck"><input type="checkbox" id="rmC" ${set.rdMeal?'checked':''}> Okuma ekranında tefsirin üstünde âyetin meâlini göster</label>
     <p class="note">Kapalıyken tefsir, âyetin hemen altında açılan kutuda gösterilir.</p>
     <button class="pill" id="srcB">Kaynaklar ve güvenilirlik ›</button> <button class="pill" id="abtB">Hakkında ›</button></section>
+   <section><h4>Ekran yönü</h4><div class="seg" id="yonS">${[['oto','Otomatik'],['portrait','Dikey'],['landscape','Yatay']].map(y=>`<button data-yon="${y[0]}" class="${(()=>{try{return localStorage.getItem('mihrab.yon')||'oto'}catch(e){return 'oto'}})()===y[0]?'on':''}">${y[1]}</button>`).join('')}</div>
+    <p class="note"><b>Otomatik</b>: tablet ya da telefon yan çevrilince uygulama da döner. <b>Dikey / Yatay</b>: o yönde sabit kalır. Yüklü uygulamada geçerlidir; tarayıcı sekmesinde tarayıcının kendi ayarı geçer.</p></section>
    <section><h4>Ses</h4><div class="f"><label class="l">Kâri</label><select id="rS">${RECITERS.map(r=>`<option value="${r[0]}" ${r[0]===set.reciter?'selected':''}>${r[1]}</option>`).join('')}</select></div>
     <label class="ck"><input type="checkbox" id="cC" ${set.cont?'checked':''}> Âyet bitince sonrakine geç</label></section></div>`;
   $$('[data-th]',B).forEach(x=>x.onclick=()=>{set.theme=x.dataset.th;save();applyVars();settings()});
@@ -1969,6 +1971,9 @@ function settings(){
   $('#offB').onclick=e=>offDownload(e.target,$('#offI'));offStatus().then(k=>{if(k.length>3)$('#offB').textContent=trS('İndirildi ✓')});
   $('#srcB').onclick=()=>openOv('ovK');$('#abtB').onclick=about;
   $('#cC').onchange=e=>{set.cont=e.target.checked;save()};
+  $$('[data-yon]',B).forEach(x=>x.onclick=()=>{const v=x.dataset.yon;if(window.mihrabYon)mihrabYon(v);else try{localStorage.setItem('mihrab.yon',v)}catch(e){}
+    $$('[data-yon]',B).forEach(y=>y.classList.toggle('on',y===x));
+    const o=screen.orientation;if(v!=='oto'&&o&&o.lock)o.lock(v).catch(()=>toast(trS('Bu tarayıcıda yön sabitlenemiyor; uygulamayı yükleyip deneyin')))})
   {const a=$('#nsApp'),k=$('#nsKr');if(a)a.onclick=()=>{try{closeOv()}catch(x){}window.Nasil&&Nasil.ac('app')};if(k)k.onclick=()=>{try{closeOv()}catch(x){}window.Nasil&&Nasil.ac('kuran')}}
   $$('[data-ob]',B).forEach(x=>x.onclick=()=>{set.okBicim=x.dataset.ob;save();settings();const G=$('#gDevam');if(G&&!$('#namaz').classList.contains('hide'))gunluk()});
   $('#ohC').onchange=e=>{set.okMedine=e.target.checked;save();if(!$('#okuma').classList.contains('hide'))okPage(okP)};

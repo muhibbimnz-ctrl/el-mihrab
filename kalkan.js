@@ -33,6 +33,15 @@
     }
   }catch(e){}
 
+  /* 6) Ekran yönü (Ayarlar › Ekran yönü): 'oto' | 'portrait' | 'landscape'. Yüklü uygulamada çalışır; tarayıcı sekmesinde desteklenmezse sessizce geçilir. */
+  try{
+    var yon=function(v){try{var o=W.screen&&W.screen.orientation;if(!o)return;
+      if(v==='portrait'||v==='landscape'){var p=o.lock(v);if(p&&p.catch)p.catch(function(){})}else if(o.unlock)o.unlock()}catch(e){}};
+    W.mihrabYon=function(v){try{W.localStorage.setItem('mihrab.yon',v)}catch(e){}yon(v)};
+    var kv=null;try{kv=W.localStorage.getItem('mihrab.yon')}catch(e){}
+    if(kv==='portrait'||kv==='landscape'){yon(kv);W.addEventListener('pageshow',function(){yon(kv)})}
+  }catch(e){}
+
   /* 3–4) Onarım */
   function onar(){
     var isler=[];
