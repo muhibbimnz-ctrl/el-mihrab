@@ -22,21 +22,6 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 #ust h1{flex:1;margin:0;font:600 18px/1 var(--seri);letter-spacing:.2px;text-align:center}
 #ust .ev{font-size:13.5px;color:var(--ink2);padding:8px 10px;border-radius:10px}
 
-/* Yan menü */
-#ort{position:fixed;inset:0;z-index:30;background:#0008;opacity:0;pointer-events:none;transition:opacity .22s}
-#yan{position:fixed;z-index:31;top:0;bottom:0;left:0;width:min(84vw,310px);background:var(--yan);border-right:1px solid var(--cizgi);transform:translateX(-102%);transition:transform .26s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top,0px)) 10px calc(12px + env(safe-area-inset-bottom,0px))}
-body.acik #yan{transform:none}body.acik #ort{opacity:1;pointer-events:auto}
-#yan .bas{display:flex;align-items:center;gap:10px;padding:4px 8px 14px}
-#yan .bas img{width:30px;height:30px;border-radius:8px}
-#yan .bas b{font:600 19px/1.1 var(--seri)}#yan .bas small{display:block;color:var(--sil);font-size:12.5px}
-#yan nav{flex:1;overflow:auto;margin:0 -4px;padding:0 4px}
-#yan .bl{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--sil);margin:16px 10px 6px}
-#yan a,#yan button.sat{display:flex;align-items:center;gap:11px;width:100%;padding:9px 10px;border-radius:10px;font-size:14.5px;color:var(--ink2);text-align:left}
-#yan a:hover,#yan button.sat:hover{background:var(--alt)}
-#yan a.on{background:var(--alt);color:var(--ink);font-weight:600}
-#yan .alt a{padding:7px 10px 7px 41px;font-size:13.5px}
-#yan .son a{padding:7px 10px;font-size:13.5px}#yan .son a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#yan .ayak{border-top:1px solid var(--cizgi);padding-top:8px;margin-top:6px}
 
 /* İçerik */
 main{max-width:720px;margin:0 auto;padding:calc(70px + env(safe-area-inset-top,0px)) 16px calc(96px + env(safe-area-inset-bottom,0px))}
@@ -74,9 +59,6 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
 .sat.pas{opacity:.55}.sat .rz{flex:none;font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--cizgi);color:var(--sil)}
 
 /* YDS */
-.seg{display:flex;padding:3px;border-radius:12px;background:var(--alt);margin:0 0 16px}
-.seg button{flex:1;padding:9px 0;border-radius:9px;font-size:14.5px;color:var(--ink2);font-weight:500}
-.seg button.on{background:var(--yuz);color:var(--ink);font-weight:600;box-shadow:0 1px 3px #0002}
 .sinav{background:var(--yuz);border:1px solid var(--cizgi);border-radius:18px;padding:20px 18px 18px;position:relative;overflow:hidden}
 .sinav::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--alt2)}
 .sinav .ust2{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
@@ -100,47 +82,27 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
 #sek a svg.i{width:22px;height:22px}
 #sek a.on{color:var(--ink);font-weight:600}#sek a.on svg.i{stroke-width:2}
 
-/* Geniş ekran: yan menü kalıcı, alt sekmeler gizli */
-@media (min-width:960px){
- #yan{transform:none;width:268px}#ort,#menuB,#sek{display:none!important}
- #ust{left:268px}main{margin-left:268px;margin-right:0;max-width:none;padding-left:max(32px,calc((100vw - 268px - 760px)/2));padding-right:max(32px,calc((100vw - 268px - 760px)/2));padding-bottom:48px}
-}
+/* Son açılanlar (Diller sayfasının sonunda) */
+.son a{display:flex;align-items:center;gap:12px;padding:11px 16px;border-top:1px solid var(--cizgi);font-size:14.5px;color:var(--ink2)}
+.son a:first-child{border-top:0}.son a:active{background:var(--alt)}.son a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* YDS seçimi: her dil kendi sayfasında */
+.ysec{display:grid;gap:12px}
+.ysec a{display:block;background:var(--yuz);border:1px solid var(--cizgi);border-radius:18px;padding:20px 18px;position:relative;overflow:hidden}
+.ysec a::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--alt2)}
+.ysec a:active{background:var(--alt)}
+.ysec .ust2{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ysec .ad{font:600 21px/1.2 var(--seri)}.ysec small{display:block;color:var(--sil);font-size:13.5px;margin-top:4px}
+.ysec .kz{font:700 24px/1.3 var(--ar);color:var(--vurgu);white-space:nowrap}.ysec .kz.fa{font-family:var(--fa);font-size:19px}
+.ysec .dv{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid var(--cizgi);font-size:14px;font-weight:600}
 @media (max-width:380px){.grid2{grid-template-columns:1fr}.grid2 .sat{border-left:0!important;border-top:1px solid var(--cizgi)!important}.grid2 .sat:first-child{border-top:0!important}}
 </style></head><body>
 
 <header id="ust">
- <button class="ib" id="menuB" aria-label="Menü"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+ <button class="ib" id="geriB" aria-label="Geri"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
  <h1 id="bsl">Diller</h1>
  <a class="ev" href="./">el-Mihrâb</a>
 </header>
 
-<div id="ort"></div>
-<aside id="yan" aria-label="Diller menüsü">
- <div class="bas"><img src="icon-192.png" alt=""><div><b>Diller</b><small>el-Mihrâb</small></div></div>
- <nav>
-  <a href="#diller" data-s="diller"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c-3 2.6-4.2 5.3-4.2 8.5s1.2 5.9 4.2 8.5c3-2.6 4.2-5.3 4.2-8.5S15 6.1 12 3.5z"/></svg>Diller</a>
-  <a href="#yds" data-s="yds"><svg class="i" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M10 12h5M10 15.5h5"/></svg>YDS</a>
-  <a href="#sozluk" data-s="sozluk"><svg class="i" viewBox="0 0 24 24"><path d="M5 4.5h10a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M5 16.5a3 3 0 0 1 3-3h10"/></svg>Sözlükler</a>
-  <a href="#cocuk" data-s="cocuk"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg>Çocuklar için</a>
-
-  <div class="bl">YDS Arapça</div>
-  <div class="alt">
-   <a href="medrese.html#/yds/deneme">Deneme sınavları</a>
-   <a href="#yds" data-y="ar">Okuma metinleri</a>
-   <a href="medrese.html#/yds/kelime">Kelime kartları</a>
-   <a href="medrese.html#/yds/rehber">Sınav rehberi</a>
-  </div>
-  <div class="bl">YDS Farsça</div>
-  <div class="alt">
-   <a href="farsca-yds.html#/deneme">Deneme sınavları</a>
-   <a href="#yds" data-y="fa">Okuma metinleri</a>
-   <a href="farsca-yds.html#/kelime">Kelime kartları</a>
-   <a href="farsca-yds.html#/rehber">Sınav rehberi</a>
-  </div>
-  <div id="sonK" hidden><div class="bl">Son açılanlar</div><div class="son" id="son"></div></div>
- </nav>
- <div class="ayak"><a href="./"><svg class="i" viewBox="0 0 24 24"><path d="M4 11.5 12 4.5l8 7"/><path d="M6.5 10v9.5h11V10"/></svg>el-Mihrâb ana sayfa</a></div>
-</aside>
 
 <main>
  <!-- DİLLER -->
@@ -151,7 +113,7 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
   <div class="liste">
    <a class="sat" href="arapca.html" data-ad="Fasîh · Arapça dersler"><span class="yz">ع</span><span class="gv"><b>Fasîh<i>Arapça dersler</i></b><small>Sesli dersler, hikâyeler, podcast, günlük hayat ve akademik metinler</small></span><span class="ok">›</span></a>
    <a class="sat" href="roman.html?dil=ar" data-ad="Hikâyât · Arapça romanlar"><span class="yz">رواية</span><span class="gv"><b>Hikâyât<i>Arapça romanlar</i></b><small>Seviyeli roman okuma · dokun, anlamını gör</small></span><span class="ok">›</span></a>
-   <a class="sat" href="#yds" data-y="ar"><span class="yz">اخ</span><span class="gv"><b>İmtihân<i>Arapça YDS</i></b><small id="dOzAr">30 deneme · 2400 soru</small></span><span class="ok">›</span></a>
+   <a class="sat" href="#yds-ar"><span class="yz">اخ</span><span class="gv"><b>İmtihân<i>Arapça YDS</i></b><small id="dOzAr">30 deneme · 2400 soru</small></span><span class="ok">›</span></a>
    <a class="sat" href="sozluk.html?dil=ar" data-ad="el-Lügat · Arapça sözlük"><span class="yz">لغة</span><span class="gv"><b>el-Lügat<i>Arapça sözlük</i></b><small>Arapça–Türkçe · kök arama</small></span><span class="ok">›</span></a>
    <a class="sat" href="cocuk.html#ar" data-ad="Elif Bâ · Arapça çocuk"><span class="yz">أ ب</span><span class="gv"><b>Elif Bâ<i>Arapça çocuk</i></b><small>5–12 yaş · harfler, ilk kelimeler, sesli oyunlar</small></span><span class="ok">›</span></a>
   </div>
@@ -160,7 +122,7 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
   <div class="liste">
    <a class="sat" href="farsca.html" data-ad="Güftâr · Farsça dersler"><span class="yz fa">فا</span><span class="gv"><b>Güftâr<i>Farsça dersler</i></b><small>Seviye metinleri, podcast, akademik ve İslami ilimler metinleri</small></span><span class="ok">›</span></a>
    <a class="sat" href="roman.html?dil=fa" data-ad="Dâstân · Farsça romanlar"><span class="yz fa">رمان</span><span class="gv"><b>Dâstân<i>Farsça romanlar</i></b><small>Seviyeli roman okuma · dokun, anlamını gör</small></span><span class="ok">›</span></a>
-   <a class="sat" href="#yds" data-y="fa"><span class="yz fa">آز</span><span class="gv"><b>Âzmûn<i>Farsça YDS</i></b><small id="dOzFa">10 deneme · 800 soru</small></span><span class="ok">›</span></a>
+   <a class="sat" href="#yds-fa"><span class="yz fa">آز</span><span class="gv"><b>Âzmûn<i>Farsça YDS</i></b><small id="dOzFa">10 deneme · 800 soru</small></span><span class="ok">›</span></a>
    <a class="sat" href="sozluk.html?dil=fa" data-ad="Ferheng · Farsça sözlük"><span class="yz fa">فرهنگ</span><span class="gv"><b>Ferheng<i>Farsça sözlük</i></b><small>Farsça–Türkçe · Hâfız, Sa‘dî, Mevlânâ’dan beyitler</small></span><span class="ok">›</span></a>
   </div>
 
@@ -177,13 +139,26 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
   <div class="liste">
    <a class="sat" href="ingilizce.html" data-ad="Daily English · 6 aylık program"><span class="yz la">6</span><span class="gv"><b>Daily English<i>6 aylık program</i></b><small>Her gün kısa bir çalışma · 6 ayda temel İngilizce</small></span><span class="ok">›</span></a>
   </div>
+  <div id="sonK" hidden><h3>Son açılanlar</h3><div class="liste son" id="son"></div></div>
  </section>
 
  <!-- YDS -->
  <section class="sayfa" id="s-yds">
-  <div class="bslk"><h2>YDS</h2><p>ÖSYM Yabancı Dil Sınavı biçiminde denemeler ve konu çalışmaları.</p></div>
-  <div class="seg" role="tablist"><button data-dil="ar">Arapça</button><button data-dil="fa">Farsça</button></div>
-  <div id="ydsIc"></div>
+  <div class="bslk"><h2>YDS</h2><p>ÖSYM Yabancı Dil Sınavı biçiminde denemeler ve konu çalışmaları. Her dilin hazırlığı kendi sayfasında.</p></div>
+  <div class="ysec">
+   <a href="#yds-ar"><div class="ust2"><div><div class="ad">YDS Arapça</div><small id="ySecAr">30 deneme · 2400 soru</small></div><div class="kz" lang="ar">اِخْتِبَارُ اللُّغَةِ</div></div><div class="dv"><span>Arapça YDS sayfasına git</span><span>›</span></div></a>
+   <a href="#yds-fa"><div class="ust2"><div><div class="ad">YDS Farsça</div><small id="ySecFa">10 deneme · 800 soru</small></div><div class="kz fa" lang="fa">آزمون زبان فارسی</div></div><div class="dv"><span>Farsça YDS sayfasına git</span><span>›</span></div></a>
+  </div>
+ </section>
+
+ <!-- YDS ARAPÇA -->
+ <section class="sayfa" id="s-yds-ar">
+  <div id="ydsIc-ar"></div>
+ </section>
+
+ <!-- YDS FARSÇA -->
+ <section class="sayfa" id="s-yds-fa">
+  <div id="ydsIc-fa"></div>
  </section>
 
  <!-- SÖZLÜK -->
@@ -223,14 +198,11 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
 var $=function(s,k){return (k||document).querySelector(s)},$$=function(s,k){return Array.prototype.slice.call((k||document).querySelectorAll(s))};
 var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-var BSL={diller:'Diller',yds:'YDS',sozluk:'Sözlükler',cocuk:'Çocuklar için'};
-
-/* Yan menü */
-function ac(){document.body.classList.add('acik')}function kapa(){document.body.classList.remove('acik')}
-$('#menuB').onclick=ac;$('#ort').onclick=kapa;
-addEventListener('keydown',function(e){if(e.key==='Escape')kapa()});
-var x0=null;addEventListener('touchstart',function(e){var t=e.touches[0];x0=(t.clientX<22||document.body.classList.contains('acik'))?[t.clientX,t.clientY]:null},{passive:true});
-addEventListener('touchend',function(e){if(!x0)return;var t=e.changedTouches[0],dx=t.clientX-x0[0],dy=Math.abs(t.clientY-x0[1]);if(dy<60){if(dx>60&&x0[0]<22)ac();else if(dx<-60)kapa()}x0=null},{passive:true});
+var BSL={diller:'Diller',yds:'YDS','yds-ar':'YDS Arapça','yds-fa':'YDS Farsça',sozluk:'Sözlükler',cocuk:'Çocuklar için'};
+/* Geri düğmesi: bir üst sayfa (YDS Arapça/Farsça → YDS → Diller → el-Mihrâb ana sayfa) */
+var UST={yds:'diller','yds-ar':'yds','yds-fa':'yds',sozluk:'diller',cocuk:'diller'};
+function sekme(){var s=(location.hash||'#diller').slice(1);return BSL[s]?s:'diller'}
+$('#geriB').onclick=function(){var u=UST[sekme()];if(u)location.hash=u==='diller'?'':'#'+u;else location.href='./'};
 
 /* YDS */
 var SINAV={
@@ -250,16 +222,15 @@ function durum(k){var S=SINAV[k],sn=LS.get(S.sn,{})||{},L=Object.keys(sn).map(fu
 var fmt=function(p){return (Math.round((+p||0)*100)/100).toLocaleString('tr-TR')};
 function ydsCiz(k){
  var S=SINAV[k],D=durum(k);LS.set('diller.yds',k);
- $$('.seg button').forEach(function(b){b.classList.toggle('on',b.dataset.dil===k);b.setAttribute('aria-selected',b.dataset.dil===k)});
  var ana=D.yr?{h:S.dn1(D.yr),t:'Yarıda kalan '+D.yr+'. denemeye devam et'}:{h:S.d,t:D.coz?'Yeni deneme çöz':'İlk denemeye başla'};
- $('#ydsIc').innerHTML=
+ $('#ydsIc-'+k).innerHTML=
  '<div class="sinav"><div class="ust2"><div><div class="ad">'+S.ad+'</div><div class="ac">'+S.dn+' deneme · '+S.soru.toLocaleString('tr-TR')+' soru · açıklamalı</div></div><div class="kz '+S.kzc+'" lang="'+(k==='fa'?'fa':'ar')+'">'+S.kz+'</div></div>'+
  '<div class="ist"><div><b>'+D.coz+'<span style="font-size:14px;color:var(--sil)">/'+S.dn+'</span></b><span>çözülen</span></div><div><b>'+(D.coz?fmt(D.en):'—')+'</b><span>en iyi puan</span></div><div><b>'+(D.son?fmt(D.son.puan):'—')+'</b><span>son puan</span></div></div>'+
  '<a class="dg" href="'+ana.h+'" data-ad="'+esc(S.ad)+' denemesi">'+ana.t+' <span>›</span></a>'+
  '<a class="dg2" href="'+S.d+'" data-ad="'+esc(S.ad)+' denemeleri">Bütün denemeler ve sonuçlar</a></div>'+
  '<p class="not">80 soru · 180 dakika · her doğru 1,25 puan · yanlış doğruyu götürmez'+(D.son?' · son deneme '+new Date(+D.son.t||Date.now()).toLocaleDateString('tr-TR'):'')+'</p>'+
  '<h3>Konu konu çalış</h3><div class="liste grid2">'+TIP.map(function(t){return '<a class="sat" href="'+S.tip(t[0])+'" data-ad="'+esc(S.ad+' · '+t[1])+'"><span class="no">'+t[2]+'</span><span class="gv"><b>'+t[1]+'</b></span></a>'}).join('')+'</div>'+
- '<h3>Okuma metinleri</h3><div id="ydsMt" class="liste"><div class="sat"><span class="gv"><small>Yükleniyor…</small></span></div></div>'+
+ '<h3>Okuma metinleri</h3><div id="ydsMt-'+k+'" class="liste"><div class="sat"><span class="gv"><small>Yükleniyor…</small></span></div></div>'+
  '<h3>Okuma ve kelime</h3><div class="liste">'+S.ek.map(function(e){return '<a class="sat" href="'+e[2]+'" data-ad="'+esc(S.ad+' · '+e[0])+'"><span class="gv"><b>'+e[0]+'</b><small>'+e[1]+'</small></span><span class="ok">›</span></a>'}).join('')+
  '<a class="sat" href="'+S.kel+'" data-ad="'+esc(S.ad+' · kelimeler')+'"><span class="gv"><b>Kelime kartları</b><small>Sınavda sık çıkan kelime ve kalıplar</small></span><span class="ok">›</span></a></div>'+
  '<h3>Sınav hakkında</h3><div class="liste"><a class="sat" href="'+S.reh+'" data-ad="'+esc(S.ad+' rehberi')+'"><span class="gv"><b>Sınav rehberi</b><small>Bölümler, puanlama, süre ve strateji</small></span><span class="ok">›</span></a></div>';
@@ -267,31 +238,31 @@ function ydsCiz(k){
 }
 var MTV={};
 function metinCiz(k){var S=SINAV[k];(MTV[k]?Promise.resolve(MTV[k]):fetch(S.mt).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return (MTV[k]=j)})).then(function(M){
- if(LS.get('diller.yds','ar')!==k)return;var E=$('#ydsMt');if(!E)return;var ok=LS.get(S.mtOk,{})||{},acik=LS.get('diller.mtAlan',null),dl=k==='fa'?'fa':'ar';
+ var E=$('#ydsMt-'+k);if(!E)return;var ok=LS.get(S.mtOk,{})||{},acik=LS.get('diller.mtAlan',null),dl=k==='fa'?'fa':'ar';
  E.innerHTML=(M.alanlar||[]).map(function(a){var L=(M.metinler||[]).filter(function(m){return m.alan===a[0]});if(!L.length)return '';var n=L.filter(function(m){return ok[m.id]}).length,on=acik===k+':'+a[0];
   return '<div class="mta'+(on?' on':'')+'"><button class="sat" data-al="'+esc(k+':'+a[0])+'"><span class="yz '+(k==='fa'?'fa':'')+'" lang="'+dl+'">'+esc((a[2]||'').split(/\s+/)[0])+'</span><span class="gv"><b>'+esc(a[1])+'</b><small>'+L.length+' metin'+(n?' · '+n+' okundu':'')+'</small></span><span class="ok">'+(on?'⌃':'⌄')+'</span></button>'+
   (on?'<div class="mtl">'+L.map(function(m){return '<a href="'+S.mtU(m.id)+'" data-ad="'+esc(m.baslik)+'" class="'+(ok[m.id]?'okd':'')+'"><span lang="'+dl+'" dir="rtl">'+esc(m[S.mtB]||'')+'</span><small>'+esc(m.baslik)+(ok[m.id]?' · ✓ okundu':'')+'</small></a>'}).join('')+'</div>':'')+'</div>'}).join('')+
  (S.tema&&M.kelime&&M.kelime.length?'<div class="mta"><div class="mtl" style="border-top:0"><div class="mtb">Kelime temaları</div>'+M.kelime.map(function(t,i){return '<a href="'+S.tema(i)+'" data-ad="'+esc(S.ad+' · '+t.tema)+'"><span>'+esc(t.tema)+'</span><small>'+t.liste.length+' kelime</small></a>'}).join('')+'</div></div>':'');
  $$('[data-al]',E).forEach(function(b){b.onclick=function(){var v=b.dataset.al;LS.set('diller.mtAlan',LS.get('diller.mtAlan',null)===v?null:v);metinCiz(k)}})
-}).catch(function(){var E=$('#ydsMt');if(E)E.innerHTML='<div class="sat"><span class="gv"><small>Metinler yüklenemedi; internet bağlantını kontrol et.</small></span></div>'})}
-$$('.seg button').forEach(function(b){b.onclick=function(){ydsCiz(b.dataset.dil)}});
-['ar','fa'].forEach(function(k){var D=durum(k),e=$(k==='ar'?'#dOzAr':'#dOzFa');if(e&&(D.coz||D.yr))e.textContent=D.yr?D.yr+'. deneme yarıda kaldı':D.coz+' deneme çözüldü · en iyi '+fmt(D.en)+' puan'});
+}).catch(function(){var E=$('#ydsMt-'+k);if(E)E.innerHTML='<div class="sat"><span class="gv"><small>Metinler yüklenemedi; internet bağlantını kontrol et.</small></span></div>'})}
+function ozet(){['ar','fa'].forEach(function(k){var D=durum(k),t=D.yr?D.yr+'. deneme yarıda kaldı':D.coz+' deneme çözüldü · en iyi '+fmt(D.en)+' puan';if(!D.coz&&!D.yr)return;
+ [k==='ar'?'#dOzAr':'#dOzFa',k==='ar'?'#ySecAr':'#ySecFa'].forEach(function(id){var e=$(id);if(e)e.textContent=t})})}ozet();
 
 /* Son açılanlar */
 function sonCiz(){var L=LS.get('diller.son',[]);if(!Array.isArray(L))L=[];L=L.filter(function(x){return Array.isArray(x)&&typeof x[1]==='string'&&/^[a-z-]+\.html/.test(x[1])}).slice(0,6);
  $('#sonK').hidden=!L.length;$('#son').innerHTML=L.map(function(x){return '<a href="'+esc(x[1])+'"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg><span>'+esc(x[0])+'</span></a>'}).join('')}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
- if(a.dataset.y){LS.set('diller.yds',a.dataset.y)}
- if(h.charAt(0)==='#'){kapa();if(h===location.hash)setTimeout(goster,0);return}
+ if(h.charAt(0)==='#'){if(h===location.hash)setTimeout(goster,0);return}
  if(a.dataset.ad&&/^[a-z-]+\.html/.test(h)){var L=LS.get('diller.son',[]);if(!Array.isArray(L))L=[];L=L.filter(function(x){return x[1]!==h});L.unshift([a.dataset.ad,h]);LS.set('diller.son',L.slice(0,6))}});
 
 /* Sekmeler */
-function goster(){var s=(location.hash||'#diller').slice(1);if(!BSL[s])s='diller';
+function goster(){var s=sekme();
  $$('.sayfa').forEach(function(x){x.classList.toggle('on',x.id==='s-'+s)});
- $$('#sek a,#yan nav>a').forEach(function(a){a.classList.toggle('on',a.dataset.s===s)});
+ $$('#sek a').forEach(function(a){a.classList.toggle('on',a.dataset.s===s.split('-')[0])});
  $('#bsl').textContent=BSL[s];document.title=BSL[s]+' · el-Mihrâb';
- if(s==='yds'){var k=LS.get('diller.yds','ar');ydsCiz(k==='fa'?'fa':'ar')}
- kapa();scrollTo(0,0)}
+ $('#geriB').setAttribute('aria-label',UST[s]?'Geri: '+BSL[UST[s]]:'el-Mihrâb ana sayfa');
+ if(s==='yds-ar')ydsCiz('ar');else if(s==='yds-fa')ydsCiz('fa');else if(s==='yds'||s==='diller')ozet();
+ scrollTo(0,0)}
 addEventListener('hashchange',goster);sonCiz();goster();
 })();
 </script>
