@@ -399,7 +399,7 @@ function kitap(id){
    etkinlik tipleri: bilgi · tablo · bosluk · sec · dy · eslestir · cekim · acik
    tabloda ve boşlukta cevap "?cevap|başka doğru" biçiminde
    ====================================================================== */
-const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil'];
+const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi'];
 const CP = {};
 const calYukle = id => CP[id] || (CP[id] = getJSON(`data/kitap/calisma/${id}.json`, j => Array.isArray(j.uniteler)).catch(e => { delete CP[id]; throw e }));
 const HAR = /[ً-ْٰـ]/g;

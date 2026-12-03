@@ -100,6 +100,7 @@ def kuran(C, yer):
             U.append(f'{yer}: «{kel}» morph’ta mebnî fiil (kip yok), yazılan {ir}')
         elif got and 'mebnî' in ir.lower() and {'R': 'damm', 'N': 'feth', 'C': 'kesr'}.get(got, '#') in (k[3] or '').lower(): pass
         elif got in ('N', 'J') and h in ('N', 'J') and 'nûnun hazfi' in (k[3] or '').lower(): pass
+        elif got == 'C' and h == 'N' and 'cem‘-i müennes' in (k[3] or '').lower(): pass
         elif got and h and got != h:
             U.append(f'{yer}: «{kel}» morph {got}, yazılan {ir} ({h})')
         elif got and not h and 'mebnî' not in ir.lower() and 'mahall' not in ir.lower():

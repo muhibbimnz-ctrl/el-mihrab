@@ -1,130 +1,10 @@
 """Avâmil-i Cürcânî çalışma kitabı: 21 ünite + genel deneme.
 Çalıştır: cd tools/calisma && python3 cal_avamil.py   (sonra: python3 irab.py --json ../../data/kitap/calisma/avamil.json)
 Kaynaklar: data/kitap/avamil.json (metin), data/kitap/serh/avamil.json (şerh), banka_avamil.txt (yeni cümleler, elle i‘râb)."""
-import json, random, re, os
+import random
 from ortak import yaz
-import kuran as Q
-import irab
-
-D = os.path.dirname(os.path.abspath(__file__))
-K = json.load(open(f'{D}/../../data/kitap/avamil.json', encoding='utf8'))
-SR = json.load(open(f'{D}/../../data/kitap/serh/avamil.json', encoding='utf8'))['b']
-def S_(r): b, p = map(int, r.split('.')); return SR[b][p]
-def P_(r): b, p = map(int, r.split('.')); return K['bolumler'][b]['p'][p]
-
-# ---- banka ----
-def banka(yol):
-    B, cur = {}, None
-    for n, sat in enumerate(open(yol, encoding='utf8'), 1):
-        s = sat.strip()
-        if not s or s.startswith('#'): continue
-        if s.startswith('@@'): cur = B.setdefault(s[2:].strip(), {'ir': [], 'dn': [], 'dy': []}); continue
-        t, v = s.split(':', 1); v = v.strip()
-        if t == 'ir':
-            q = re.match(r'(\d+:\d+)\s*\|\s*(.*)', v)
-            cur['ir'].append({'c': q.group(2) if q else v, 'q': q.group(1) if q else None, 'k': []})
-        elif t == 'i':
-            p = [x.strip() for x in v.split('|')]
-            if len(p) < 5: raise SystemExit(f'{yol}:{n}: i: 5 alan')
-            cur['ir'][-1]['k'].append(p[:6])
-        elif t == 'dn':
-            p = [x.strip() for x in v.split('|')]; cur['dn'].append(p)
-        elif t == 'dy':
-            d = v[0] == '+'; p = [x.strip() for x in v[1:].split('|')]; cur['dy'].append((p[0], d, p[1] if len(p) > 1 else ''))
-        else: raise SystemExit(f'{yol}:{n}: tanınmayan {t}')
-    for k, U in B.items():
-        for C in U['ir']:
-            if C['q']: a, b = map(int, C['q'].split(':')); C['qa'] = f'{Q.SURE[a]} {a}/{b}'
-    return B
-BK = banka(f'{D}/banka_avamil.txt')
-
-# ---- yardımcılar ----
-kisa = lambda g: re.sub(r'\s*\([^)]*\)', '', g).split(';')[0].strip()
-IRAB = ['merfû‘', 'mansûb', 'mecrûr', 'meczûm', 'mebnî', 'mebnî, mahallen merfû‘', 'mebnî, mahallen mansûb', 'mebnî, mahallen mecrûr', 'lafzen mecrûr, mahallen merfû‘', 'lafzen mecrûr, mahallen mansûb']
-ALZ = ['damme', 'fetha', 'kesra', 'sükûn', 'vâv', 'elif', 'yâ', 'nûnun sübûtu', 'nûnun hazfi', 'takdîrî damme', 'takdîrî fetha', 'takdîrî kesra']
-ALM = ['feth üzere', 'damm üzere', 'kesr üzere', 'sükûn üzere', 'nûnun hazfi üzere', 'mukadder feth üzere', 'iki cüz‘ün fethi üzere']
-def irab_k(i): i = i.split(';')[0].strip(); return i if i in IRAB else ('mebnî' if i.startswith('mebnî') and 'mahall' not in i else i)
-def alam_k(a): return re.sub(r'\s*\([^)]*\)', '', a).strip()
-def secenek(dogru, havuz, rnd, n=4):
-    d = [x for x in dict.fromkeys(havuz) if x and x != dogru]; rnd.shuffle(d)
-    o = [dogru] + d[:n - 1]; rnd.shuffle(o); return o, o.index(dogru)
-GOREV_HAVUZ = ['fâil', 'mef‘ûlün bih', 'mübtedâ', 'haber', 'mecrûr', 'muzâfun ileyh', 'sıfat', 'ma‘tûf', 'temyîz', 'hâl', 'harf-i cer', 'fiil-i mâzî', 'fiil-i muzâri‘', 'inne’nin ismi', 'inne’nin haberi', 'kâne’nin ismi', 'kâne’nin haberi', 'nâib-i fâil', 'münâdâ', 'müstesnâ']
-def tahlil(baslik, C, rnd, yon=None):
-    """cümlenin her kelimesi: görev / i‘râb / alâmet"""
-    gh = [kisa(k[1]) for k in C['k']] + GOREV_HAVUZ
-    M = []
-    for kel, g, i, a, m, *nt in C['k']:
-        ir, al = irab_k(i), alam_k(a); alh = ALM if 'üzere' in al else ALZ
-        M.append({"k": kel, "alan": [["Görevi", *secenek(kisa(g), gh, rnd)], ["İ‘râbı", *secenek(ir, IRAB, rnd)], ["Alâmeti", *secenek(al, alh, rnd)]],
-                  "a": f'**{g}** · {i} · {a}' + (f' · âmili: {m}' if m and m != '—' else '') + (f' — {nt[0]}' if nt and nt[0] else '')})
-    E = {"tip": "tahlil", "baslik": baslik, "yon": yon or f'«{C["c"]}»' + (f' ({C["qa"]})' if C.get('qa') else ''), "maddeler": M, "irab": C}
-    return E
-def amil(cumleler, rnd, n):
-    out, havuz = [], []
-    for C in cumleler: havuz += [k[4] for k in C['k'] if k[4] not in ('—', '')]
-    havuz += ['ibtidâ', 'tâbi', 'mukadder «أَنْ»']
-    cand = [(C, k) for C in cumleler for k in C['k'] if k[4] not in ('—', '') and k[2] != 'mebnî']
-    rnd.shuffle(cand)
-    for C, k in cand[:n]:
-        o, d = secenek(k[4], havuz, rnd)
-        out.append((f'«{C["c"]}» – «{k[0]}» kelimesinin âmili hangisidir?', o, d, f'«{k[0]}»: {k[1]}, {k[2]}; âmili {k[4]}.'))
-    return {"tip": "sec", "baslik": "Âmili bulun", "maddeler": [{"s": s, "k": k, "d": d, "a": a} for s, k, d, a in out]}
-
-# hareke değişkeni
-HV = 'ًٌٍَُِْ'
-def varyant(w, fiil):
-    if Q.yalin(w) in ('عمرا', 'عمرو'): return ['عَمْرٌو', 'عَمْرًا', 'عَمْرٍو']
-    if w.endswith('ونَ') or w.endswith('ينَ'):
-        b = w[:-3]; return [b + 'ونَ', b + 'ينَ'] + ([b + 'وا'] if fiil else [])
-    if w.endswith('انِ') or w.endswith('يْنِ'):
-        b = w[:-3] if w.endswith('انِ') else w[:-4]; return [b + 'انِ', b + 'يْنِ']
-    if w.endswith('ًا'): b = w[:-2]; return [b + 'ٌ', b + 'ًا', b + 'ٍ']
-    if w and w[-1] in 'ٌٍ' or (w.endswith('ً') and len(w) > 2 and w[-2] in 'ةء'):
-        b = w[:-1]; return [b + 'ٌ', b + ('ً' if b[-1] in 'ةء' else 'ًا'), b + 'ٍ']
-    if w and w[-1] in 'ُِ َْ'.replace(' ', ''):
-        b = w[:-1]; return [b + 'ُ', b + 'َ', b + ('ْ' if fiil else 'ِ')]
-    return None
-def hareke(cumleler, rnd, n):
-    out = []
-    cand = [(C, j) for C in cumleler for j, k in enumerate(C['k']) if 'takdîr' not in k[3] and k[2] not in ('mebnî',) and 'mebnî' not in k[2] and k[3] not in ('—',) and 'hazf' not in k[3]]
-    rnd.shuffle(cand)
-    for C, j in cand:
-        k = C['k'][j]; v = varyant(k[0], 'fiil' in k[1])
-        if not v or k[0] not in v or len(set(v)) < 2: continue
-        if C['c'].count(k[0]) != 1: continue
-        s = C['c'].replace(k[0], '___', 1)
-        o = v[:]; rnd.shuffle(o)
-        out.append((f'«{s}» – boşluğa doğru şekli seçin ({kisa(k[1])}).', o, o.index(k[0]), f'{k[1]}: {k[2]}, alâmeti {k[3]}' + (f'; âmili {k[4]}' if k[4] != '—' else '') + '.'))
-        if len(out) >= n: break
-    return {"tip": "sec", "baslik": "Doğru harekeyi seçin", "maddeler": [{"s": s, "k": k, "d": d, "a": a} for s, k, d, a in out]}
-def donustur(dn, rnd):
-    M = []
-    for soru, dogru, *yan in dn:
-        o = [dogru] + yan; rnd.shuffle(o); M.append({"s": soru, "k": o, "d": o.index(dogru), "a": f'Doğrusu: «{dogru}».'})
-    return {"tip": "sec", "baslik": "Cümleyi dönüştürün", "yon": 'Âmil girince veya değişince hangi kelimelerin i‘râbının değiştiğine dikkat edin.', "maddeler": M}
-def dy(items, baslik='Doğru mu, yanlış mı?'): return {"tip": "dy", "baslik": baslik, "maddeler": [{"s": s, "d": d, "a": a} for s, d, a in items]}
-STOP = set('في من على إلى عن مع أن إن ما لا لم لن أو ثم كان هو هي هذا ذلك التي الذي كل نحو مثل غير إلا وهو وهي وهما وهي وله'.split())
-def kloz(refs, n, rnd):
-    out = []
-    for r in refs:
-        toks = P_(r).split(' '); idx = [i for i, t in enumerate(toks) if len(Q.yalin(t.strip('،.؛:()«»﴿﴾'))) >= 3 and Q.yalin(t.strip('،.؛:()«»﴿﴾')) not in STOP]
-        rnd.shuffle(idx)
-        for i in sorted(idx[:2]):
-            w = toks[i].strip('،.؛:()«»﴿﴾'); a = max(0, i - 6); b = min(len(toks), i + 7)
-            out.append({"s": ('… ' if a else '') + ' '.join(toks[a:b]).replace(w, '___', 1) + (' …' if b < len(toks) else ''), "c": w})
-    rnd.shuffle(out)
-    return {"tip": "bosluk", "baslik": "Avâmil metninden boşluk doldurma", "ar": True, "kay": 'Avâmil, ' + ', '.join(refs[:3]), "maddeler": out[:n]}
-def hatirla(refs):
-    kd, ist, tb = [], [], None
-    for r in refs:
-        S = S_(r); kd += S.get('kd', [])[:2]; ist += S.get('is', [])[:1]
-        if not tb and S.get('tb'): tb = S['tb'][0]['t']
-    E = {"tip": "bilgi", "baslik": "Hatırla", "p": [S_(refs[0])['k'][0], 'Her paragrafın ayrıntılı şerhi ve örneklerin tam i‘râbı kitapta paragrafın altındaki **Şerh** kutusundadır.'], "kaide": kd[:7], "istisna": ist[:3]}
-    if tb: E["tablo"] = tb
-    return E
-def serh_cumleleri(refs, kuran):
-    return [C for r in refs for C in S_(r).get('ir', []) if bool(C.get('q')) == kuran]
-ARA = {"tip": "ara", "baslik": "Pekiştirme", "p": ['Cümle i‘râbı (her kelimenin görevi, i‘râbı ve alâmeti), âmili bulma, doğru harekeyi seçme, âmil girince cümleyi dönüştürme, Kur’an’dan âyet i‘râbı ve Avâmil metninden boşluk doldurma.']}
+from cal_nahiv import Nahiv
+N = Nahiv('avamil', 'Avâmil')
 
 # ---- üniteler ----
 UNITS = [  # ad, ar, paragraflar, grup, hedef
@@ -151,41 +31,8 @@ UNITS = [  # ad, ar, paragraflar, grup, hedef
  ('Ma‘nevî âmiller', 'العوامل المعنوية', ['15.0', '15.1', '15.2'], 'Kıyâsî ve ma‘nevî âmiller', ['İbtidâyı ve muzâri‘in ref‘ âmilini açıklamak', 'Lafzî âmil gelince ma‘nevînin düştüğünü göstermek']),
 ]
 
-def unite(i, ad, ar, refs, grup, hedef):
-    rnd = random.Random(f'avamil{i}'); B = BK[str(i + 1)]
-    yeni = [C for C in B['ir'] if not C['q']]; kq = [C for C in B['ir'] if C['q']]
-    sk = serh_cumleleri(refs, False); sq = serh_cumleleri(refs, True)
-    E = [hatirla(refs), dy(B['dy'][:3]), ARA]
-    for j, C in enumerate(yeni): E.append(tahlil(f'Cümle i‘râbı {j + 1}', C, rnd))
-    # kitaptan bir örnek (şerhte i‘râbı var)
-    if sk:
-        C = rnd.choice([c for c in sk if 2 <= len(c['k']) <= 6] or sk); E.append(tahlil('Kitaptaki örneğin i‘râbı', C, rnd))
-    tum = yeni + sk
-    E.append(amil(tum, rnd, 6))
-    E.append(hareke(tum, rnd, 6))
-    if B['dn']: E.append(donustur(B['dn'], rnd))
-    for C in kq: E.append(tahlil('Kur’an’dan i‘râb', C, rnd))
-    if sq:
-        C = rnd.choice([c for c in sq if len(c['k']) <= 8] or sq); E.append(tahlil('Kur’an’dan i‘râb (şerhteki âyet)', C, rnd))
-    if len(B['dy']) > 3: E.append(dy(B['dy'][3:], 'Doğru mu, yanlış mı? (pekiştirme)'))
-    E.append(kloz(refs, 4, rnd))
-    E = [e for e in E if e.get('tip') in ('bilgi', 'ara') or e.get('maddeler')]
-    return {"ad": ad, "ar": ar, "grup": grup, "bolum": int(refs[0].split('.')[0]), "hedef": hedef, "etkinlik": E}
-
-def deneme():
-    rnd = random.Random('avamil-d'); B = BK['d']
-    E = [{"tip": "bilgi", "baslik": "Genel deneme", "p": ['Avâmil’in on üç semâî çeşidinden, kıyâsî ve ma‘nevî âmillerden karışık sorular. Kitaba bakmadan çözün; her etkinlikte hedef %80. Bu deneme Avâmil’in bitiriş sınavıdır; geçtikten sonra Birgivî’nin Avâmil’ine geçin.']}]
-    for j, C in enumerate([c for c in B['ir'] if not c['q']]): E.append(tahlil(f'Cümle i‘râbı {j + 1}', C, rnd))
-    for C in [c for c in B['ir'] if c['q']]: E.append(tahlil('Kur’an’dan i‘râb', C, rnd))
-    tum = [C for k, U in BK.items() for C in U['ir'] if not C['q']]
-    E.append(amil(rnd.sample(tum, 20), rnd, 10)); E.append(hareke(rnd.sample(tum, 30), rnd, 10))
-    dn = B['dn'] + [rnd.choice(U['dn']) for k, U in sorted(BK.items()) if k != 'd' and U['dn']][:8]
-    E.append(donustur(dn, rnd)); E.append(dy(B['dy'], 'Doğru mu, yanlış mı?'))
-    E.append(kloz(['0.3', '2.0', '6.0', '10.0', '13.0', '14.0'], 6, rnd))
-    return {"ad": "Genel deneme (Avâmil’in bitirişi)", "ar": "اختبار عام", "grup": "Genel deneme", "hedef": ['Bütün âmilleri karışık cümlelerde tanımak ve i‘râb etmek'], "etkinlik": E}
-
 if __name__ == '__main__':
-    UN = [unite(i, *u) for i, u in enumerate(UNITS)] + [deneme()]
+    UN = [N.unite(i, *u) for i, u in enumerate(UNITS)] + [N.deneme(['0.3', '2.0', '6.0', '10.0', '13.0', '14.0'], 'Avâmil’in on üç semâî çeşidinden, kıyâsî ve ma‘nevî âmillerden karışık sorular. Kitaba bakmadan çözün; her etkinlikte hedef %80. Bu deneme Avâmil’in bitiriş sınavıdır; geçtikten sonra Birgivî’nin Avâmil’ine geçin.', 'birgivi')]
     A = [U['ad'] for U in UN]
     def g(*ix): return [[f'Ünite {i + 1}: {A[i]}', f'#/calisma/avamil/{i}'] for i in ix]
     OKU = ['Avâmil’de ilgili bölümü şerhiyle okuyun', '#/oku/avamil']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Avâmil alıştırması', '#/oku/avamil/alistirma']]
