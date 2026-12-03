@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-08.
-**Kaldığım yer:** sıradaki ünite **b1-09 (Taarof — nezaket fiilleri: فرمودن، تشریف آوردن، میل کردن، عرض کردن)**.
+Hazır olan: a1-01, b1-01 … b1-09.
+**Kaldığım yer:** sıradaki ünite **b1-10 (Misafirlik — konuşma dili 1: میرم، میاد، نمی‌دونم)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -50,6 +50,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-04: B1-06 Mülakat (gerçek dışı koşul, کاش) yazıldı ve yayınlandı. Hamid'in hikâyesi bitti: işe alındı.
 - 2026-12-04: B1-07 Şiraz (ilgi cümlesi, را'nın yeri, geri dönüş zamiri) yazıldı ve yayınlandı. Şah Çerağ'ın ayna işçiliği geçti; b1-08'de آینه~کاری, کاشی, گنبد hedef kelime olabilir.
 - 2026-12-04: B1-08 İran Mimarisi (جایی که، روزی که، همان … که، آنچه) yazıldı ve yayınlandı. Hikâye: Meryem restorasyon stajında çininin arkasında eski bir mimarın adını buluyor.
+- 2026-12-04: B1-09 Taarof (فرمودن، تشریف آوردن، میل کردن، عرض کردن، بنده) yazıldı ve yayınlandı. Karakterler: Kerimî Hoca ve eşi, Emre'nin ev sahibi Rezaî Bey.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
