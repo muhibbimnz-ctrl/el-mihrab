@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-20.
-**Kaldığım yer:** sıradaki ünite **b1-21 (Hâfız'a Giriş — edebî kelime · beyit okuma · eski ve yeni Farsça)**. Hâfız beyitleri telifsiz; 1–2 beyit alıntılanabilir.
+Hazır olan: a1-01, b1-01 … b1-21.
+**Kaldığım yer:** sıradaki ünite **b1-22 (Sa'dî ve Gülistan — klasik hikâye (حکایت) okuma · eski fiil biçimleri)**. b1-21'de ز، چو، گر، اندر، کز، مـ (olumsuz emir)، همی، بـ+geçmiş anlatıldı; b1-22 bunları حکایت içinde pekiştirsin (ör. یکی را… ، آورده‌اند که…).
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -62,6 +62,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-04: B1-18 Ünlüler (biyografi dili, takvimler, در … سالگی, ماضی نقلی + بعید) yazıldı ve yayınlandı. Okuma: Mevlânâ; hikâye: Nergis köyde Meryem Mirzahani'yi anlatıyor. Not: b1-21 Hâfız ünitesi için دیوان, غزل, بیت hedef kelime yapılmadı (bu ünitede yalnız metinde geçti).
 - 2026-12-04: B1-19 Hat ve Minyatür (ـان hâl sıfat-fiili, در حالی که, در حالِ) yazıldı ve yayınlandı. Hikâye b1-04'ün devamı: Sina dedesi Hacı Ekber'den hat öğreniyor.
 - 2026-12-04: B1-20 Musiki (belgisiz zamirler: کسی/چیزی, هیچ کس + olumsuz, هر کس/هر چه + istek kipi, هر کدام) yazıldı ve yayınlandı. Hikâye: Emre rahmetli dedesinin neyini Üstat Nevayî'den öğreniyor. Mesnevi'nin ilk beyti alıntılandı.
+- 2026-12-04: B1-21 Hâfız'a Giriş (eski/yeni Farsça, beyit okuma, gazel terimleri) yazıldı ve yayınlandı. Hâfız beyitleri: «یوسف گم‌گشته…», «دوش وقت سحر…», «صبا به لطف…». Fal, kehanet değil öğüt/umut olarak sunuldu.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
