@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-16.
-**Kaldığım yer:** sıradaki ünite **b1-17 (Bilim Dünyası — dolaylı soru ve emir: «پرسید که آیا …»، «گفت که برو»)**.
+Hazır olan: a1-01, b1-01 … b1-17.
+**Kaldığım yer:** sıradaki ünite **b1-18 (Ünlüler — biyografi dili · tarihler · ماضی نقلی ve بعید birlikte)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -58,6 +58,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-04: B1-14 Sınav Dönemi (بنابراین، پس، در نتیجه، به همین دلیل، برای همین، لذا، آن‌قدر … که) yazıldı ve yayınlandı. Hikâye: Emre'nin oda arkadaşı Emir kopyayı reddediyor.
 - 2026-12-04: B1-15 Çevre Sorunları (باید/نباید + sürekli geçmiş, edilgen باید … می‌شد، بهتر بود، می‌بایست، مجبور شدن) yazıldı ve yayınlandı. Hikâye: Urmiye Gölü ve Ariş.
 - 2026-12-04: B1-16 Sağlık Sistemi (dolaylı anlatım; Farsçada zaman kaymaz, şahıs ve zaman/yer kelimeleri değişir) yazıldı ve yayınlandı. Hikâye: Emre apandisit ameliyatı oluyor; Dr. Musevî kadın doktor.
+- 2026-12-04: B1-17 Bilim Dünyası (dolaylı soru آیا / soru kelimesi, dolaylı emir → istek kipi, خواستن/دستور دادن/پیشنهاد کردن که) yazıldı ve yayınlandı. Okuma: Bîrûnî; hikâye: Sara ve kardeşi Kiyan Merağa rasathanesinde.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
