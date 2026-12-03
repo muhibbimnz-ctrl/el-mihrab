@@ -1,10 +1,13 @@
-/* Farsça sesli okuma — Cloudflare Pages Function (GET /api/ses?t=metin&v=f|m).
+/* Farsça ve Arapça sesli okuma — Cloudflare Pages Function (GET /api/ses?t=metin&v=f|m[&d=fa|ar]; d yoksa Farsça).
    iPhone ve birçok telefonda Farsça (fa-IR) cihaz sesi yoktur; uygulama bu durumda sesi buradan alır.
    Ses, Microsoft'un Edge "Sesli oku" hizmetindeki Farsça sinir ağı sesleriyle üretilir (Dilara: kadın, Farid: erkek).
    İki yol denenir: 1) Microsoft Translator uygulamasının jeton yolu (düz HTTPS), 2) Edge'in WebSocket yolu.
    Üretilen her ses Cloudflare önbelleğinde saklanır; aynı cümle ikinci kez Microsoft'a gitmez.
    Bunlar resmî olmayan uç noktalardır; Microsoft değiştirirse 502 döner ve uygulama cihaz sesine geri düşer. */
-const SES = { f: 'fa-IR-DilaraNeural', m: 'fa-IR-FaridNeural' };
+const DIL = {
+  fa: { f: 'fa-IR-DilaraNeural', m: 'fa-IR-FaridNeural', lang: 'fa-IR' },
+  ar: { f: 'ar-SA-ZariyahNeural', m: 'ar-SA-HamedNeural', lang: 'ar-SA' }, /* Arapça: Fasîh (Suudi) sesleri */
+};
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0';
 const BICIM = 'audio-24khz-48kbitrate-mono-mp3';
 const EN_COK = 600;
@@ -14,7 +17,7 @@ function hata(kod, d) { return new Response(JSON.stringify({ hata: kod }), { sta
 function kacis(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;'); }
 function uuid() { return crypto.randomUUID().replace(/-/g, ''); }
 function ssml(metin, ses) {
-  return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="http://www.w3.org/2001/mstts" xml:lang="fa-IR"><voice name="${ses}"><prosody rate="+0%" pitch="+0Hz" volume="+0%">${kacis(metin)}</prosody></voice></speak>`;
+  return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="http://www.w3.org/2001/mstts" xml:lang="${ses.slice(0, 5)}"><voice name="${ses}"><prosody rate="+0%" pitch="+0Hz" volume="+0%">${kacis(metin)}</prosody></voice></speak>`;
 }
 function b64(buf) { let s = ''; const u = new Uint8Array(buf); for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
 
@@ -96,10 +99,12 @@ async function yol2(metin, ses) {
 export async function onRequestGet({ request, waitUntil }) {
   const u = new URL(request.url);
   const metin = (u.searchParams.get('t') || '').replace(/\s+/g, ' ').trim();
-  const ses = SES[u.searchParams.get('v')] || SES.f;
+  const d = DIL[u.searchParams.get('d')] ? u.searchParams.get('d') : 'fa';
+  const v = u.searchParams.get('v') === 'm' ? 'm' : 'f';
+  const ses = DIL[d][v];
   if (!metin) return hata('bos', 400);
   if (metin.length > EN_COK) return hata('uzun', 413);
-  const anahtar = new Request(`${u.origin}/api/ses?v=${ses === SES.m ? 'm' : 'f'}&t=${encodeURIComponent(metin)}`);
+  const anahtar = new Request(`${u.origin}/api/ses?v=${v}${d === 'fa' ? '' : '&d=' + d}&t=${encodeURIComponent(metin)}`);
   const onb = caches.default;
   const eski = await onb.match(anahtar);
   if (eski) return eski;

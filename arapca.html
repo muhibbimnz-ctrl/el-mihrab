@@ -100,7 +100,7 @@ ol{padding-left:22px}ol li{margin:6px 0}
 </style></head><body><main>
 <h1>Sesli Arapça Ders <span class="ar">دُرُوسٌ صَوْتِيَّةٌ فِي الْعَرَبِيَّةِ</span></h1>
 
-<div class="warnar" id="warnar"><b>Ses bulunamadı.</b> En kolay çözüm: claude.ai’yi <b>bilgisayarda Chrome ya da Edge</b> ile açıp bu sayfaya gir; sayfa <b>Claude sesiyle</b> okunur, hiçbir şey yüklemen gerekmez (Claude mobil uygulamasında ve Safari’de bu ses yoktur). Ya da cihazına ses yükle: <b>Android:</b> Ayarlar › Metin okuma (Google TTS) › Arapça ses verisini indir. <b>iPhone/iPad:</b> Ayarlar › Erişilebilirlik › Seslendirilen İçerik › Sesler › Arapça (Majed). <b>Windows:</b> Ayarlar › Zaman ve dil › Konuşma › Arapça ses ekle. Sonra sayfayı yenile.</div>
+<div class="warnar" id="warnar"><b>Ses bulunamadı.</b> Sayfa, cihazda Arapça ses yoksa sesi internetten alır; internet bağlantını kontrol edip ▶ düğmesine tekrar bas. En kolay çözüm: claude.ai’yi <b>bilgisayarda Chrome ya da Edge</b> ile açıp bu sayfaya gir; sayfa <b>Claude sesiyle</b> okunur, hiçbir şey yüklemen gerekmez (Claude mobil uygulamasında ve Safari’de bu ses yoktur). Ya da cihazına ses yükle: <b>Android:</b> Ayarlar › Metin okuma (Google TTS) › Arapça ses verisini indir. <b>iPhone/iPad:</b> Ayarlar › Erişilebilirlik › Seslendirilen İçerik › Sesler › Arapça (Majed). <b>Windows:</b> Ayarlar › Zaman ve dil › Konuşma › Arapça ses ekle. Sonra sayfayı yenile.</div>
 <div class="warn" id="warn">Bu tarayıcı sesli okumayı desteklemiyor. Telefonda Safari ya da Chrome, bilgisayarda Chrome ya da Edge dene.</div>
 <div class="modes" id="modes">
 <button class="mode" data-m="basic">🔤 Temel Arapça (Elifba)</button>
@@ -113,7 +113,7 @@ ol{padding-left:22px}ol li{margin:6px 0}
 </div>
 <div class="bar">
 <label>Hız <select id="rate"><option value="0.6">Çok yavaş</option><option value="0.7">Yavaş</option><option value="0.85">Normal</option><option value="1">Hızlı</option></select></label>
-<label>Kaynak <select id="eng"><option value="auto">Otomatik</option><option value="claude">Claude sesi</option><option value="device">Cihaz sesi</option></select></label>
+<label>Kaynak <select id="eng"><option value="auto">Otomatik</option><option value="claude">Claude sesi</option><option value="device">Cihaz sesi</option><option value="net">İnternet sesi</option></select></label>
 <label>Cihaz sesi <select id="voice"></select></label>
 <button id="trb" aria-pressed="false">Türkçeyi göster</button>
 <button id="hb" aria-pressed="false">Harekeleri gizle</button>
@@ -182,7 +182,9 @@ document.getElementById("voice").onchange=function(){st.voice=this.value;save()}
 function clearOn(){document.querySelectorAll(".on").forEach(function(r){r.classList.remove("on")})}
 function say(items){
  if(useClaude()){sayC(items);return}
- if(!synth)return;synth.cancel();tok++;var my=tok;clearOn();var i=0;
+ if(useNet()){sayN(items);return}
+ if(!synth||!vs.length){sesYok();return}
+ auStop();synth.cancel();tok++;var my=tok;clearOn();var i=0;
  (function next(){
   if(my!==tok||i>=items.length)return;
   var it=items[i++],u=new SpeechSynthesisUtterance(it.t);
@@ -193,6 +195,34 @@ function say(items){
   u.onerror=function(){if(it.el)it.el.classList.remove("on")};
   synth.speak(u)})()}
 function sayT(t){say([{t:t}])}
+/* ===== İnternet sesi (api/ses?d=ar: Zariyah kadın, Hamed erkek) =====
+   Bilgisayarda ya da telefonda Arapça cihaz sesi yoksa ve sayfa claude.ai dışında açıldıysa ses buradan gelir.
+   Cümleler 280 harflik parçalara bölünür, tek bir <audio> sırayla çalar. */
+var AU=null,NETOK=null;
+function useNet(){if(ENG==="net")return navigator.onLine!==false;if(ENG==="device")return false;return !(synth&&vs.length)&&NETOK!==false&&navigator.onLine!==false}
+function auStop(){if(AU){AU.onended=AU.onerror=null;try{AU.pause()}catch(e){}}}
+function sesYok(){clearOn();ttDone=true;engUI();var w=document.getElementById("warnar");if(w){w.style.display="block";w.classList.add("open")}}
+function parcala(t){t=String(t).replace(/\s+/g," ").trim();if(t.length<=280)return t?[t]:[];
+ var c=t.match(/[^.!?؟؛…]+[.!?؟؛…»"]*\s*/g)||[t],o=[],b="";
+ c.forEach(function(x){while(x.length>280){var k=x.lastIndexOf("،",280);if(k<80)k=x.lastIndexOf(" ",280);if(k<1)k=280;if(b){o.push(b.trim());b=""}o.push(x.slice(0,k+1).trim());x=x.slice(k+1)}
+  if((b+x).length>280){o.push(b.trim());b=x}else b+=x});
+ if(b.trim())o.push(b.trim());return o.filter(Boolean)}
+function sesUrl(x){return "api/ses?d=ar&v="+x.v+"&t="+encodeURIComponent(x.t)}
+function sayN(items){
+ tok++;var my=tok;if(synth)try{synth.cancel()}catch(e){}auStop();clearOn();
+ var q=[];items.forEach(function(it){var id=it.el&&it.el.id,k=id?+id.slice(1):NaN,sk=(typeof SPK!=="undefined")?SPK[k]:undefined,v=sk%2===1?"m":"f";
+  parcala(it.t).forEach(function(x,j,a){q.push({t:x,v:v,el:it.el,son:j===a.length-1,it:it})})});
+ if(!q.length)return;
+ if(!AU){AU=new Audio();AU.preload="auto"}
+ var a=AU,i=0,oldu=false,hz=function(){return Math.max(0.6,Math.min(1.4,(parseFloat(document.getElementById("rate").value)||0.85)/0.85))};
+ (function cal(){if(my!==tok)return;if(i>=q.length){clearOn();return}var x=q[i];
+  if(x.el&&!x.el.classList.contains("on")){clearOn();x.el.classList.add("on");if(items.length>1)x.el.scrollIntoView({block:"nearest",behavior:"smooth"})}
+  a.onended=function(){if(my!==tok)return;oldu=true;if(x.son&&x.el)x.el.classList.remove("on");i++;setTimeout(cal,x.son?250:0)};
+  a.onerror=function(){if(my!==tok)return;if(!oldu){NETOK=false;var kalan=items.slice(items.indexOf(x.it));if(synth&&vs.length&&ENG!=="net")return say(kalan);return sesYok()}i++;cal()};
+  a.src=sesUrl(x);a.defaultPlaybackRate=a.playbackRate=hz();
+  var p=a.play();if(p&&p.then)p.then(function(){a.playbackRate=hz();if(!NETOK){NETOK=true;engUI()}},function(e){if(my!==tok)return;if(e&&e.name==="NotAllowedError"){clearOn();engNote("▶ düğmesine bir kez daha bas.")}});
+  if(q[i+1])fetch(sesUrl(q[i+1])).catch(function(){})})()}
+addEventListener("online",function(){NETOK=null;engUI()});
 /* ===== Ses motoru: Claude sesi (tts) + cihaz sesi yedeği ===== */
 var TT=null,TTL=null,ttDone=false,ENG=st.eng||"auto",LANG="ar";
 function useClaude(){return !!TT&&ENG!=="device"}
@@ -201,18 +231,20 @@ function engUI(){
  var hasDev=!!(synth&&vs.length),w=document.getElementById("warnar");
  var sel=document.getElementById("eng");if(sel){sel.value=ENG;sel.querySelector('[value="claude"]').disabled=!TT}
  if(useClaude())engNote("🔊 Claude sesi açık"+(TTL&&TTL.indexOf(LANG)<0?" (bu dil için ses tahminle seçilir)":""));
+ else if(useNet())engNote("🔊 İnternet sesi açık (Zariyah · Hamed)");
  else if(hasDev)engNote("🔊 Cihaz sesi açık");
  else engNote(ttDone?"🔇 Ses bulunamadı":"Ses hazırlanıyor…");
- if(w)w.style.display=(ttDone&&!TT&&!hasDev)?"block":"none"}
+ if(w&&(TT||hasDev||useNet()))w.style.display="none";
+ else if(w)w.style.display=ttDone?"block":"none"}
 try{if(window.claude&&claude.use){claude.use("tts").then(function(t){ttDone=true;if(!t){engUI();return}TT=t;
   try{t.onState(function(e){if(e.state==="idle"){clearOn();if(e.reason==="not_granted"||e.reason==="unavailable"){TT=null;engUI()}}})}catch(x){}
   try{t.onLine(function(e){clearOn();var el=e.id&&document.getElementById(e.id);if(el){el.classList.add("on");el.scrollIntoView({block:"nearest",behavior:"smooth"})}})}catch(x){}
   try{if(t.languages)t.languages().then(function(l){TTL=l||null;engUI()}).catch(function(){})}catch(x){}
   engUI()}).catch(function(){ttDone=true;engUI()})}else ttDone=true}catch(e){ttDone=true}
 setTimeout(function(){ttDone=true;engUI()},11000);
-function ttStop(){if(TT){try{TT.stop().catch(function(){})}catch(e){}}}
+function ttStop(){auStop();if(TT){try{TT.stop().catch(function(){})}catch(e){}}}
 function sayC(items){
- tok++;if(synth)synth.cancel();clearOn();
+ tok++;if(synth)synth.cancel();auStop();clearOn();
  var r=Math.max(0.7,Math.min(1.5,parseFloat(document.getElementById("rate").value)+0.1));
  var lines=items.filter(function(it){return String(it.t).trim()}).slice(0,100).map(function(it){
   var id=it.el&&it.el.id?it.el.id:undefined,k=id?+id.slice(1):NaN,sk=(typeof SPK!=="undefined")?SPK[k]:undefined;
