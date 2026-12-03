@@ -715,3 +715,10 @@ Hedef: Emsile, Binâ, Maksûd, İzzî’yi bitiren biri **sarf ilmini bitirmiş*
 - **Mu‘tel çekim motoru:** `tools/calisma/mutel.py` — `cekM(tip, kök)`; 16 tip (ecvef w/y/alime, nâkıs w/y/alime, misâl daraba/alime, lefîf makrûn/mefrûk, muzâ‘af nasara/daraba/alime, mehmûz fâ/ayn/lâm), mâzî/muzâri‘/len/lem/emir/meçhûl/fâil/mef‘ûl; uç ekler model fiillerden elle; sonda ve ortada hemzenin yazılışı (`hemze()`); `KOKM` tip başına kök+mânâ havuzu. `python3 mutel.py` model tabloyu basar.
 - **Maksûd çalışma kitabı** (`cal_maksud.py`): 28 fasıl + genel deneme (gruplar: Mukaddime ve bâblar · Türetme · Sahih fiilin tasrîfi · Faydalar · Mu‘tel fiiller). Her ünite `@unit` ile tanımlı; Pekiştirme 23–40 giriş (deneme 71). Kur’an örnekleri `Qp()` ile **farklı köklerden** seçilir. `cal_bina.py`’nin üretim kısmı `if __name__ == '__main__'` altına alındı (yardımcıları Maksûd/İzzî kullanıyor); Binâ çıktısı artık deterministik (kök seçenekleri sıralı).
 - Denendi: 390px, 29 ünite + liste + şerhli okuma; hata yok. sw v664.
+
+### İzzî (46. oturum, tamamlandı — sw v665)
+- **Şerh:** `data/kitap/serh/izzi.json` — 71 paragrafın hepsi (kaynak: `tools/calisma/serh_izzi1-3.txt`; `python3 serh.py izzi serh_izzi1.txt serh_izzi2.txt serh_izzi3.txt`). Her paragrafta konu izahı, kâideler, istisnalar, kelime tahlili ve tablo.
+- **Çalışma kitabı:** `tools/calisma/cal_izzi.py` → `data/kitap/calisma/izzi.json`: 25 fasıl ünitesi + “Genel deneme (dört kitabın bitirişi)”, ~929 madde; her ünitede Pekiştirme 20–53 madde (mu‘tel/mezîd çekim tabloları, i‘lâl türü ve adım adım i‘lâl, Kur’an’dan tahlil, İzzî metninden boşluk). 17 günlük program.
+- 390 px’te 26 ünite + #/oku/izzi denendi, konsol hatası yok.
+- **Kontrol edilmesi gerekenler (şerhte “kt:” ile işaretli):** Bakara 2/26 «يَسْتَحِي» kıraatinin râvisi; Meâric 70/1 «سَالَ» kıraati; Ahzâb 33/13 «مُقَامَ/مَقَامَ»; «مُعَقْرِبَةٌ» nakli.
+- **Sarf dizisi bitti:** Emsile → Binâ → Maksûd → İzzî şerh + çalışma kitapları tamam. Gemini dosyaları hâlâ gelmedi; gelirse fasıl içerikleri şerhlere eklenebilir.
