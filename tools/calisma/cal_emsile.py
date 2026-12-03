@@ -1,145 +1,377 @@
-import json
-F = 'fetha|fethalı|üstün'
-U = []
+"""Emsile çalışma kitabı: her bölüm ayrı ünite + geniş Pekiştirme + genel deneme.
+Çalıştır: cd tools/calisma && python3 cal_emsile.py   (şerh önce: python3 serh.py emsile serh_emsile*.txt)"""
+import json, random
+from ortak import *
 
-U.append({"ad": "Kök, vezin ve Emsile-i muhtelife", "ar": "الأمثلة المختلفة",
- "hedef": ["Kelimenin kökünü ve **fâ – ayn – lâm** harflerini bulmak", "Emsile-i muhtelife satırını ezbere söylemek", "Her kalıbın adını tanımak"],
- "etkinlik": [
-  {"tip": "bilgi", "baslik": "Hatırla", "p": [
-    "Arapçada fiillerin çoğu üç aslî harften kurulur. Sarfçılar bu harfleri «ف ع ل» ile ölçer: birinci harf **fâ’ü’l-fiil**, ikincisi **ayn’ül-fiil**, üçüncüsü **lâm’ül-fiil**.",
-    "«نَصَرَ» fiilinde «ن» fâ’ü’l-fiil, «ص» ayn’ül-fiil, «ر» lâm’ül-fiildir. Vezni «فَعَلَ»dir.",
-    "Emsile-i muhtelife, bir kökten çıkan bütün kalıpların ilk sîgalarını tek satırda sayar. Bu satırı ezberleyen, her sâlim kökü aynı yoldan çekebilir."],
-   "tablo": [["Kalıp", "Örnek", "Anlamı"], ["Mâzî", "نَصَرَ", "yardım etti"], ["Muzâri‘", "يَنْصُرُ", "yardım eder"], ["Masdar", "نَصْرًا", "yardım etmek"], ["İsm-i fâil", "نَاصِرٌ", "yardım eden"], ["İsm-i mef‘ûl", "مَنْصُورٌ", "yardım edilen"]]},
-  {"tip": "tablo", "baslik": "Harfleri ayırın", "yon": "Her fiilin fâ, ayn ve lâm harfini yazın (harekesiz yazabilirsiniz).",
-   "satirlar": [["Fiil", "Fâ’ü’l-fiil", "Ayn’ül-fiil", "Lâm’ül-fiil"], ["كَتَبَ", "?ك", "?ت", "?ب"], ["عَلِمَ", "?ع", "?ل", "?م"], ["جَلَسَ", "?ج", "?ل", "?س"], ["ذَهَبَ", "?ذ", "?ه", "?ب"], ["فَتَحَ", "?ف", "?ت", "?ح"]]},
-  {"tip": "bosluk", "baslik": "Emsile-i muhtelife satırını tamamlayın", "yon": "Ezberden yazın; hareke koymasanız da kabul edilir.",
-   "maddeler": [
-    {"s": "«نَصَرَ يَنْصُرُ» ___", "c": "نَصْرًا", "ipucu": "masdar"},
-    {"s": "«فَهُوَ» ___", "c": "نَاصِرٌ", "ipucu": "ism-i fâil"},
-    {"s": "«وَذَاكَ» ___", "c": "مَنْصُورٌ", "ipucu": "ism-i mef‘ûl"},
-    {"s": "«لَمْ» ___ «لَمْ يُنْصَرْ»", "c": "يَنْصُرْ", "ipucu": "cahd"},
-    {"s": "«لَا يَنْصُرُ لَا يُنْصَرُ مَا نَصَرَ مَا نُصِرَ لَنْ يَنْصُرَ لَنْ يُنْصَرَ» — emr-i hâzır: ___", "c": "اُنْصُرْ"},
-    {"s": "Nehiy: «لَا» ___", "c": "تَنْصُرْ"},
-    {"s": "Ism-i zaman ve mekân: ___", "c": "مَنْصَرٌ"},
-    {"s": "Ism-i âlet: ___", "c": "مِنْصَرٌ|مِنْصَرَةٌ|مِنْصَارٌ"},
-    {"s": "Ism-i tafdîl: ___", "c": "أَنْصَرُ"},
-    {"s": "Fiil-i teaccüb: «مَا» ___", "c": "أَنْصَرَهُ"}]},
-  {"tip": "eslestir", "baslik": "Kalıbı adıyla eşleştirin",
-   "ciftler": [["يَنْصُرُ", "Muzâri‘"], ["مَا نَصَرَ", "Mâzî menfî"], ["لَمْ يَنْصُرْ", "Cahd"], ["لَنْ يَنْصُرَ", "Nefy-i istikbâl (len)"], ["لَا تَنْصُرْ", "Nehiy"], ["اُنْصُرْ", "Emr-i hâzır"], ["لِيَنْصُرْ", "Emr-i gâib"], ["مَنْصُورٌ", "İsm-i mef‘ûl"], ["مِنْصَرٌ", "İsm-i âlet"], ["أَنْصَرُ", "İsm-i tafdîl"]]},
-  {"tip": "dy", "maddeler": [
-    {"s": "«نَصَرَ» fiilinde «ص» lâm’ül-fiildir.", "d": False, "a": "«ص» ikinci harftir; ayn’ül-fiildir. Lâm’ül-fiil «ر»dir."},
-    {"s": "Emsile-i muhtelife her kalıbın yalnız ilk sîgasını verir.", "d": True, "a": "Bütün sîgalar Emsile-i muttaride’de bölüm bölüm çekilir."},
-    {"s": "«مَنْصُورٌ» ism-i fâildir.", "d": False, "a": "«مَفْعُولٌ» vezninde olduğu için ism-i mef‘ûldür; ism-i fâil «نَاصِرٌ»dır."},
-    {"s": "«لَنْ» muzâri‘yi nasbeder ve gelecekte olumsuzluk bildirir.", "d": True, "a": "«لَنْ يَنْصُرَ»: asla yardım etmeyecek."}]}
- ]})
+SR = json.load(open('../../data/kitap/serh/emsile.json', encoding='utf8'))
+L = 'L'
+KOK = [  # kök, bâb, mânâ, lâzım mı
+ ('كتب',1,'yazmak',0),('قتل',1,'öldürmek',0),('شكر',1,'şükretmek',0),('ذكر',1,'anmak',0),('عبد',1,'ibadet etmek',0),('رزق',1,'rızık vermek',0),
+ ('طلب',1,'istemek',0),('ترك',1,'bırakmak',0),('خلق',1,'yaratmak',0),('حشر',1,'toplamak',0),('درس',1,'ders okumak',0),('دخل',1,'girmek',L),('خرج',1,'çıkmak',L),
+ ('قعد',1,'oturmak',L),('سجد',1,'secde etmek',L),('سكن',1,'sükûn bulmak',L),
+ ('غفر',2,'bağışlamak',0),('ظلم',2,'zulmetmek',0),('عرف',2,'tanımak',0),('حمل',2,'taşımak',0),('غسل',2,'yıkamak',0),('كسب',2,'kazanmak',0),('سرق',2,'çalmak',0),
+ ('حبس',2,'hapsetmek',0),('صرف',2,'çevirmek',0),('كشف',2,'açmak, gidermek',0),('غلب',2,'yenmek',0),('ملك',2,'sahip olmak',0),('جلس',2,'oturmak',L),('نزل',2,'inmek',L),
+ ('صبر',2,'sabretmek',L),('رجع',2,'dönmek',L),
+ ('جمع',3,'toplamak',0),('منع',3,'engellemek',0),('نفع',3,'fayda vermek',0),('قطع',3,'kesmek',0),('رفع',3,'yükseltmek',0),('جعل',3,'kılmak',0),('ذبح',3,'boğazlamak',0),
+ ('شرح',3,'açmak',0),('صنع',3,'yapmak',0),('بعث',3,'göndermek',0),('زرع',3,'ekmek',0),('لعن',3,'lanetlemek',0),('ذهب',3,'gitmek',L),('خشع',3,'huşû duymak',L),
+ ('سمع',4,'işitmek',0),('شرب',4,'içmek',0),('عمل',4,'yapmak',0),('حفظ',4,'korumak',0),('رحم',4,'merhamet etmek',0),('ركب',4,'binmek',0),('شهد',4,'şahit olmak',0),
+ ('لبس',4,'giymek',0),('فهم',4,'anlamak',0),('حمد',4,'övmek',0),('كره',4,'hoşlanmamak',0),('فرح',4,'sevinmek',L),('ضحك',4,'gülmek',L),('حزن',4,'üzülmek',L),('لبث',4,'kalmak',L),
+ ('نعم',5,'bolluk içinde olmak',L),
+ ('شرف',6,'şerefli olmak',L),('حسن',6,'güzel olmak',L),('صغر',6,'küçük olmak',L),('قرب',6,'yakın olmak',L),('بعد',6,'uzak olmak',L),('عظم',6,'büyük olmak',L),('كثر',6,'çok olmak',L),('صعب',6,'zor olmak',L),('سهل',6,'kolay olmak',L)]
+MODEL = {'نصر': (1, 'yardım etmek'), 'ضرب': (2, 'vurmak'), 'فتح': (3, 'açmak'), 'علم': (4, 'bilmek'), 'حسب': (5, 'sanmak'), 'كرم': (6, 'kerîm olmak')}
+motor([(k, b) for k, b, *_ in KOK] + [(k, v[0]) for k, v in MODEL.items()])
+MANA = {k: m for k, b, m, l in KOK}; MANA.update({k: v[1] for k, v in MODEL.items()})
+BABI = {k: b for k, b, *_ in KOK}; BABI.update({k: v[0] for k, v in MODEL.items()})
+LAZIM = {k for k, b, m, l in KOK if l} | {'كرم'}
+PASSIF = {'maziM', 'maziMN', 'muzM', 'muzMN', 'lanM', 'lamM', 'emrGM', 'nehyM', 'meful'}
+ISIM = {'fail', 'meful', 'zaman', 'alet', 'tafdil', 'teaccub'}
+def mazi1(k): return sec(k, BABI[k], 'mazi')['rows'][0]['f']
+def muz1(k): return sec(k, BABI[k], 'muz')['rows'][0]['f']
+def cift(k): return mazi1(k) + ' ' + muz1(k)
 
-U.append({"ad": "Mâzî: on dört sîga", "ar": "الفعل الماضي",
- "hedef": ["Mâzînin on dört sîgasını ekleriyle çekmek", "Verilen kelimenin sîgasını tanımak", "Ma‘lûm ile meçhûlü ayırmak"],
- "etkinlik": [
-  {"tip": "bilgi", "baslik": "Hatırla", "p": [
-    "Mâzî, geçmiş zamanda olmuş işi bildirir. On dört sîga: üç gâib, üç gâibe, üç muhâtab, üç muhâtaba ve iki mütekellim.",
-    "Sîga ekleri: «ـَ ـَا ـُوا ـَتْ ـَتَا ـْنَ ـْتَ ـْتُمَا ـْتُمْ ـْتِ ـْتُمَا ـْتُنَّ ـْتُ ـْنَا».",
-    "Meçhûl mâzîde ilk harf dammeli, sondan bir önceki harf kesreli olur: «نَصَرَ → نُصِرَ»."]},
-  {"tip": "cekim", "baslik": "«ضَرَبَ» mâzîsini tamamlayın", "kok": "ضرب", "bab": 2, "bolum": "mazi", "bos": [2, 3, 5, 6, 8, 9, 11, 12, 14]},
-  {"tip": "cekim", "baslik": "«عَلِمَ» meçhûl mâzîsini tamamlayın", "kok": "علم", "bab": 4, "bolum": "maziM", "bos": [1, 3, 4, 7, 10, 13, 14]},
-  {"tip": "sec", "baslik": "Sîgayı bulun", "maddeler": [
-    {"s": "«كَتَبْتُمْ»", "k": ["Cem‘-i müzekker muhâtab", "Tesniye muhâtab", "Cem‘-i müzekker gâib", "Cem‘-i müennes muhâtaba"], "d": 0, "a": "«ـْتُمْ» eki «أَنْتُمْ» içindir."},
-    {"s": "«نَصَرْنَ»", "k": ["Cem‘-i müennes muhâtaba", "Cem‘-i müennes gâibe", "Mütekellim ma‘a’l-gayr", "Cem‘-i müzekker gâib"], "d": 1, "a": "«ـْنَ» eki «هُنَّ» içindir; «نَصَرْنَا» olsaydı «biz» olurdu."},
-    {"s": "«فَتَحَتَا»", "k": ["Tesniye müzekker gâib", "Tesniye muhâtab", "Tesniye müennes gâibe", "Müfred müennes gâibe"], "d": 2, "a": "Müennes «ت» ile tesniye elifi birlikte: «o iki kadın açtı»."},
-    {"s": "«عَلِمْتِ»", "k": ["Müfred müzekker muhâtab", "Müfred müennes muhâtaba", "Nefs-i mütekellim", "Müfred müennes gâibe"], "d": 1, "a": "Kesreli «تِ» «أَنْتِ» içindir."},
-    {"s": "«ضُرِبُوا»", "k": ["Ma‘lûm cem‘-i müzekker gâib", "Meçhûl cem‘-i müzekker gâib", "Meçhûl tesniye", "Emr-i hâzır"], "d": 1, "a": "İlk harf dammeli, ayn kesreli: meçhûl. «ـُوا» cem‘-i müzekker gâib."}]},
-  {"tip": "tablo", "baslik": "Zamirle mâzîyi eşleyin", "yon": "«فَتَحَ» fiilinin istenen sîgasını yazın.",
-   "satirlar": [["Zamir", "Mâzî"], ["هُمْ", "?فَتَحُوا"], ["أَنْتُمَا", "?فَتَحْتُمَا"], ["هِيَ", "?فَتَحَتْ"], ["أَنْتُنَّ", "?فَتَحْتُنَّ"], ["أَنَا", "?فَتَحْتُ"], ["نَحْنُ", "?فَتَحْنَا"]]}
- ]})
+def kk(w):  # kelimenin sarf bilgisi
+    seg, t = Q.fiil(w); return seg, t or {}
+def qf(asp='IMPF', mood=None, pas=False, onc=None, onk=None, emph=False):
+    def f(w):
+        seg, t = kk(w)
+        if any('1S' in s[2] and 'SUFF' in s[2] and s[1] == 'N' for s in w[5][1:]): return False
+        if not seg or t.get(asp) is not True or t.get('VF') != '1' or not sound(t.get('ROOT')) or not t.get('BAB', '?').isdigit(): return False
+        if mood and t.get('MOOD') != mood: return False
+        if bool(t.get('PASS')) != pas: return False
+        if onc and not onceki(w, onc[0], onc[1]): return False
+        if not onc and w[6] and any(s[1] == 'P' and ('NEG' in s[2] or 'PRO' in s[2]) for s in w[6]): return False
+        if onk and not onek(w, onk): return False
+        if not onk and onek(w, 'ل') and 'IMPV|PREF' in json.dumps(w[5], ensure_ascii=False): return False
+        if emph != ek_var(w, 'EMPH|SUFF'): return False
+        return [k for k in KISI if k in t] and KISI[[k for k in KISI if k in t][0]] is not None
+    return f
+def isim_lem(lemler):
+    def f(w): return any(s[1] == 'N' and any(re.search('LEM:' + l + r'(\||$)', s[2]) for l in lemler) for s in w[5])
+    return f
+def pcpl(tag):
+    def f(w): return any(s[1] == 'N' and s[2].startswith(tag) and re.search(r'VF:1(\||$)', s[2]) and sound(dict((x.split(':', 1) + [1])[:2] for x in s[2].split('|')).get('ROOT')) for s in w[5])
+    return f
+def siga_of(w):
+    seg, t = kk(w); ks = [k for k in KISI if k in t]
+    if not ks: return None
+    si = KISI[ks[0]]
+    if t.get('IMPF') and si in (4, 7): return None  # تَفْعَلُ: iki sîgaya ortak
+    return si
+def root_of(w):
+    for s in w[5]:
+        m = re.search(r'ROOT:(\S+?)(\||$)', s[2])
+        if m: return m.group(1)
+    return ''
+def bab_of(w):
+    seg, t = kk(w); b = t.get('BAB', '?'); return int(b) if b.isdigit() else None
 
-U.append({"ad": "Muzâri‘, nefy, cahd ve len", "ar": "المضارع والنفي",
- "hedef": ["Muzâraat harflerini (أنيت) yerinde kullanmak", "Merfû‘, mansûb ve meczûm muzâri‘yi ayırmak", "«لَمْ» ve «لَنْ» ile nûnların düşüşünü görmek"],
- "etkinlik": [
-  {"tip": "bilgi", "baslik": "Hatırla", "p": [
-    "Muzâri‘nin başında «أ ن ي ت» harflerinden biri bulunur; bunlara **muzâraat harfleri** denir ve «enîte» diye ezberlenir.",
-    "Muzâri‘ normalde merfû‘dur. «لَنْ» onu **nasbeder**, «لَمْ» **cezmeder**. Nasb ve cezmde tesniye, cem‘-i müzekker ve müfred muhâtabanın sonundaki nûn (nûn-ı i‘râb) düşer.",
-    "Cem‘-i müennesin nûnu (nûn-ı niswe) ise hiç düşmez: «لَمْ يَنْصُرْنَ»."]},
-  {"tip": "cekim", "baslik": "«فَتَحَ» muzâri‘sini tamamlayın", "kok": "فتح", "bab": 3, "bolum": "muz", "bos": [2, 3, 6, 9, 10, 12, 13, 14]},
-  {"tip": "cekim", "baslik": "«ضَرَبَ» cahdını tamamlayın", "kok": "ضرب", "bab": 2, "bolum": "lam", "bos": [1, 2, 3, 6, 10, 13]},
-  {"tip": "cekim", "baslik": "«نَصَرَ» ile «لَنْ»", "kok": "نصر", "bab": 1, "bolum": "lan", "bos": [2, 3, 4, 9, 10, 14]},
-  {"tip": "dy", "maddeler": [
-    {"s": "«تَنْصُرَانِ» lafzı üç ayrı sîgada kullanılır.", "d": True, "a": "Tesniye müzekker muhâtab, tesniye müennes gâibe ve tesniye müennes muhâtaba."},
-    {"s": "«لَمْ يَنْصُرْنَ» sîgasında nûn, cezm yüzünden düşmelidir.", "d": False, "a": "Bu nûn cem‘-i müennes zamiridir (nûn-ı niswe); i‘râb nûnu değildir, düşmez."},
-    {"s": "«لَنْ يَضْرِبُوا» sîgasındaki elif, cem‘ vâvından sonra yazılan elif-i fârikadır.", "d": True, "a": "Nûn düşünce vâvdan sonra okunmayan bir elif yazılır."},
-    {"s": "«أَنْصُرُ» «biz yardım ederiz» demektir.", "d": False, "a": "Hemze tek başına konuşan içindir: «yardım ederim». «Biz» için «نَنْصُرُ»."}]}
- ]})
+Z = ('mazi',)
+B = {  # anahtar: (grup, kısa ad, hedefler, doğru-yanlış, Kur’an şartı, işaret)
+ 'mazi': ('Mâzî', 'Mâzî', ['Mâzînin on dört sîgasını ekleriyle çekmek', 'Fâil zamirini (elif, vâv, nûn, tâ, nâ) göstermek', 'Bâbı mâzînin ayn harekesinden tanımak'],
+   [('«نَصَرَتْ» kelimesindeki «ت» fâil zamiridir.', 0, 'Tâ-i te’nîs-i sâkinedir; zamir değildir. Fâil zamiri gizlidir («هِيَ»).'),
+    ('«نَصَرْنَ» sükûn üzerine mebnîdir.', 1, 'Harekeli nûn-ı niswe bitiştiği için son harf sâkin oldu.'),
+    ('«عَلِمَ» fiilinin ayn harekesi kesre olduğu için alime veya hasibe bâbındandır.', 1, 'Mâzîsi «فَعِلَ» olanlar: alime (يَفْعَلُ) ve hasibe (يَفْعِلُ).')],
+   qf('PERF'), 'PERF'),
+ 'maziN': ('Mâzî', 'Mâzî menfî', ['«مَا nâfiye»nin amel etmediğini görmek', '«مَا» ile «لَمْ» farkını söylemek', 'Olumsuz mâzîyi tanımak'],
+   [('«مَا» mâzînin sonunu değiştirir.', 0, '«مَا nâfiye» amel etmez; fiil yine mebnîdir.'),
+    ('«مَا نَصَرَ» ile «لَمْ يَنْصُرْ» ikisi de geçmişi olumsuzlar.', 1, 'Biri mâzî + مَا, diğeri muzâri‘ + لَمْ.'),
+    ('Mâzî «لَا» ile ancak dua veya tekrar hâlinde olumsuzlanır.', 1, '«فَلَا صَدَّقَ وَلَا صَلَّى» (Kıyâme 31).')],
+   qf('PERF', onc=('ما', 'NEG')), 'PERF'),
+ 'maziM': ('Mâzî', 'Mâzî meçhûl', ['Mâzîden meçhûl yapmak', 'Meçhûlün yalnız müteaddî fiilden geldiğini bilmek', 'Nâib-i fâili tanımak'],
+   [('Meçhûl mâzîde ilk harf dammeli, sondan önceki harf kesrelidir.', 1, '«نَصَرَ ← نُصِرَ».'),
+    ('«كَرُمَ» fiilinden «كُرِمَ» meçhûlü yapılır.', 0, 'Kerume bâbı lâzımdır; harf-i cersiz meçhûl gelmez.'),
+    ('Meçhûl fiilde fâilin yerine geçen kelimeye nâib-i fâil denir.', 1, '«نُصِرَ عَمْرٌو»da «عَمْرٌو» nâib-i fâildir.')],
+   qf('PERF', pas=True), 'PERF'),
+ 'maziMN': ('Mâzî', 'Mâzî menfî meçhûl', ['Meçhûl ve olumsuzu birlikte yapmak', 'Sîgayı hem kip hem şahısla söylemek', 'Ma‘lûm-meçhûl, müsbet-menfî dörtlüsünü kurmak'],
+   [('«مَا نُصِرَ» “yardım etmedi” demektir.', 0, '“Yardım edilmedi”: meçhûldür.'),
+    ('«مَا نُصِرُوا» sîgasında elif-i fârika yazılır.', 1, 'Cem‘ vâvından sonra.'),
+    ('Mâzî menfî meçhûlün ekleri ma‘lûmdan farklıdır.', 0, 'Ekler aynıdır; yalnız kökün harekeleri değişir.')],
+   qf('PERF', pas=True, onc=('ما', 'NEG')), 'PERF'),
+ 'muz': ('Muzâri‘', 'Muzâri‘', ['Muzâraat harflerini (أنيت) yerinde kullanmak', 'Merfû alâmetini (damme / nûn) söylemek', 'Muzâri‘nin ayn harekesinden bâbı bulmak'],
+   [('Muzâri‘de cem‘-i müennes nûnu, merfû alâmetidir.', 0, 'Nûn-ı niswe zamirdir; fiil sükûn üzerine mebnîdir.'),
+    ('«يُكْرِمُ» fiilinde muzâraat harfi dammelidir, çünkü mâzîsi dört harflidir.', 1, '«أَكْرَمَ» dört harflidir.'),
+    ('«تَنْصُرُ» lafzı iki sîgada kullanılır.', 1, 'Müfred müennes gâibe ve müfred müzekker muhâtab.')],
+   qf(mood='IND'), 'IMPF'),
+ 'muzN': ('Muzâri‘', 'Muzâri‘ menfî', ['«لَا nâfiye» ile olumsuz muzâri‘ yapmak', 'Nefy ile nehyi ayırmak', 'Ef‘âl-i hamsenin nûnunu korumak'],
+   [('«لَا تَنْصُرُونَ» bir yasaktır.', 0, 'Nûn düşmediği için merfûdur; “yardım etmiyorsunuz” (nefy).'),
+    ('«لَا nâfiye» muzâri‘yi cezmeder.', 0, 'Amel etmez.'),
+    ('«لَا تَنْصُرْنَ» hem nefy hem nehiy olabilir.', 1, 'Nûn-ı niswe ile fiil mebnîdir.')],
+   qf(mood='IND', onc=('لا', 'NEG')), 'IMPF'),
+ 'muzM': ('Muzâri‘', 'Muzâri‘ meçhûl', ['Muzâri‘den meçhûl yapmak', 'Ma‘lûm-meçhûl farkını harekeden görmek', 'Mezîdde meçhûlü tanımak'],
+   [('Meçhûl muzâri‘de sondan önceki harf fethalıdır.', 1, '«يُنْصَرُ».'),
+    ('«يَعْلَمُ» ile «يُعْلَمُ» arasındaki fark yalnız muzâraat harfindedir.', 1, 'Alime bâbında ayn zaten fethalı.'),
+    ('Meçhûl muzâri‘ mebnîdir.', 0, 'Ma‘lûm gibi mu‘rebdir.')],
+   qf(mood='IND', pas=True), 'IMPF'),
+ 'muzMN': ('Muzâri‘', 'Muzâri‘ menfî meçhûl', ['«لَا» + meçhûl muzâri‘ kurmak', 'Kur’an’daki «لَا يُنْصَرُونَ» tipini tanımak', 'Dört yüzü («يَضْرِبُ، يُضْرَبُ، لَا يَضْرِبُ، لَا يُضْرَبُ») çekmek'],
+   [('«لَا يُنْصَرُونَ» “yardım edilmezler” demektir.', 1, 'Meçhûl, menfî, cem‘-i müzekker gâib.'),
+    ('«لَا يُظْلَمُونَ» sîgasında nûn cezm yüzünden düşmelidir.', 0, '«لَا nâfiye» cezmetmez.'),
+    ('Lâzım fiilin olumsuz meçhûlü harf-i cerle yapılır.', 1, '«لَا يُذْهَبُ بِهِ».')],
+   qf(mood='IND', pas=True, onc=('لا', 'NEG')), 'IMPF'),
+ 'lan': ('Nasb ve cezm', 'Len ile nasb', ['«لَنْ» ile muzâri‘yi nasbetmek', 'Nasbte nûnun düşüşünü göstermek', '«لَنْ»nin mânâsını söylemek'],
+   [('«لَنْ يَنْصُرُوا» sîgasında nûn düşmüştür.', 1, 'Nasb alâmeti.'),
+    ('«لَنْ يَنْصُرْنَ» sîgasında da nûn düşer.', 0, 'Nûn-ı niswe zamirdir; düşmez.'),
+    ('«لَنْ» muzâri‘yi geçmişe çevirir.', 0, 'Geleceğe tahsis eder; geçmişe çeviren «لَمْ»dir.')],
+   qf(mood='SUBJ', onc=('لَن', 'NEG')), 'IMPF'),
+ 'lanM': ('Nasb ve cezm', 'Len meçhûl', ['«لَنْ» + meçhûl kurmak', 'Nasb alâmetlerini meçhûlde göstermek', 'Üç işlemi sırayla yapmak'],
+   [('«لَنْ يُنْصَرَ» “asla yardım edilmeyecek” demektir.', 1, 'Meçhûl, mansûb.'),
+    ('«لَنْ تُقْبَلَ» fiilinde sondaki fetha nasb alâmetidir.', 1, 'Âl-i İmrân 90.'),
+    ('«لَنْ تُنْصَرِينَ» doğru bir şekildir.', 0, 'Nûn düşer: «لَنْ تُنْصَرِي».')],
+   qf(mood='SUBJ', pas=True, onc=('لَن', 'NEG')), 'IMPF'),
+ 'lam': ('Nasb ve cezm', 'Cahd (lem)', ['«لَمْ» ile muzâri‘yi cezmetmek', 'Cezm alâmetlerini (sükûn, nûnun ve illet harfinin düşmesi) söylemek', '«لَمْ» ile «لَمَّا» farkını bilmek'],
+   [('«لَمْ يَنْصُرْ» “yardım etmeyecek” demektir.', 0, '«لَمْ» geçmişe çevirir: “yardım etmedi”.'),
+    ('«لَمْ يَدْعُ» fiilinde cezm alâmeti vâvın düşmesidir.', 1, 'Nâkıs fiil.'),
+    ('Emsile’deki “cahd” ile nahivdeki “lâm-ı cuhûd” aynı şeydir.', 0, 'Cahd «لَمْ»nin adıdır; lâm-ı cuhûd olumsuz «كَانَ»dan sonraki lâmdır.')],
+   qf(mood='JUS', onc=('لَم', 'NEG')), 'IMPF'),
+ 'lamM': ('Nasb ve cezm', 'Cahd meçhûl', ['«لَمْ» + meçhûl kurmak', '«لَمْ يَلِدْ وَلَمْ يُولَدْ» âyetini tahlil etmek', 'Misâlde meçhûlde vâvın geri gelişini görmek'],
+   [('«لَمْ يُولَدْ» meçhûl cahddır.', 1, 'İhlâs 3.'),
+    ('«لَمْ يُنْصَرْنَ» sîgasında nûn cezm yüzünden düşmelidir.', 0, 'Nûn-ı niswe düşmez.'),
+    ('«يُولَدُ» kelimesinde vâv, ma‘lûmdaki «يَلِدُ»de düşmüş vâvın geri gelmesidir.', 1, 'Misâl-i vâvî.')],
+   qf(mood='JUS', pas=True, onc=('لَم', 'NEG')), 'IMPF'),
+ 'emrG': ('Emir ve nehiy', 'Emr-i gâib', ['Lâm-ı emr ile emir yapmak', 'Lâmın harekesini (kesre / sükûn) söylemek', 'Emr-i gâibin sîgalarını sınırlamak'],
+   [('Lâm-ı emr «فَ» veya «وَ»den sonra çoğunlukla sâkin okunur.', 1, '«فَلْيَنْظُرْ».'),
+    ('Emr-i gâib on dört sîganın hepsinde kullanılır.', 0, 'Gâib (6) ve mütekellim (2) sîgalarında; muhâtab emr-i hâzırla yapılır.'),
+    ('«لِيَنْصُرُوا» sîgasında nûn cezm yüzünden düşmüştür.', 1, 'Lâm-ı emr cezmeder.')],
+   qf(mood='JUS', onk='ل'), 'IMPF'),
+ 'emrGM': ('Emir ve nehiy', 'Emr-i meçhûl', ['Meçhûl emir yapmak', 'Meçhûlde muhâtab sîgalarının da lâmla yapıldığını görmek', 'Ma‘lûm-meçhûl emri karşılaştırmak'],
+   [('Emr-i meçhûlde muhâtab sîgaları da lâmla yapılır.', 1, '«لِتُنْصَرْ».'),
+    ('«لِيُنْصَرْ» “yardım etsin” demektir.', 0, '“Yardım edilsin”.'),
+    ('Emr-i meçhûl Kur’an’da çok sık geçer.', 0, 'Nadirdir.')],
+   qf(mood='JUS', pas=True, onk='ل'), 'IMPF'),
+ 'nehy': ('Emir ve nehiy', 'Nehiy', ['Lâ-yı nâhiye ile yasak bildirmek', 'Nefy-nehiy farkını göstermek', 'Nehyin dua mânâsını tanımak'],
+   [('«لَا تَنْصُرُوا» bir yasaktır.', 1, 'Nûn düştü → meczûm → nehiy.'),
+    ('Nehiy yalnız muhâtab sîgalarında olur.', 0, 'On dört sîganın hepsinde olur.'),
+    ('«رَبَّنَا لَا تُزِغْ قُلُوبَنَا» âyetinde nehiy dua anlamındadır.', 1, 'Alttan üste.')],
+   qf(mood='JUS', onc=('لا', 'PRO')), 'IMPF'),
+ 'nehyM': ('Emir ve nehiy', 'Nehiy meçhûl', ['Meçhûl nehiy kurmak', 'Üç cezm kalıbını edatından ayırmak', 'Meçhûl nehyin Türkçesini vermek'],
+   [('«لَا تُنْصَرْ» “yardım edilme” demektir.', 1, 'Meçhûl nehiy.'),
+    ('«لَمْ يُنْصَرْ، لِيُنْصَرْ، لَا يُنْصَرْ» lafızca yalnız edatlarıyla ayrılır.', 1, 'Üçü de meçhûl ve meczûm.'),
+    ('Meçhûl nehiy yalnız altı sîgadır.', 0, 'On dört sîga.')],
+   qf(mood='JUS', pas=True, onc=('لا', 'PRO')), 'IMPF'),
+ 'emr': ('Emir ve nehiy', 'Emr-i hâzır', ['Muzâri‘den emr-i hâzır yapmak', 'Vasl hemzesinin harekesini bulmak', 'Hemzesiz gelen emirleri («خُذْ، كُلْ، مُرْ») bilmek'],
+   [('«تَفْتَحُ»dan emir «اُفْتُحْ» olur.', 0, 'Ayn fethalı → hemze kesreli: «اِفْتَحْ».'),
+    ('Emr-i hâzırın altı sîgası vardır.', 1, 'Muhâtab ve muhâtaba sîgaları.'),
+    ('Vasl hemzesi kelime ortasında okunmaz.', 1, '«وَاعْلَمُوا».')],
+   lambda w: (kk(w)[1] or {}).get('IMPV') is True and kk(w)[1].get('VF') == '1' and sound(kk(w)[1].get('ROOT')) and not ek_var(w, 'EMPH|SUFF') and (kk(w)[1].get('BAB') or '?').isdigit(), 'IMPV'),
+ 'tekS': ('Te’kîd nûnu', 'Nûn-ı sakîle', ['Muzâri‘ye nûn-ı te’kîd-i sakîle eklemek', 'Ef‘âl-i hamsede düşen harfleri söylemek', 'Kasem lâmını tanımak'],
+   [('«لَيَنْصُرُنَّ» sîgasında cem‘ vâvı düşmüştür.', 1, 'İki sâkin birleşti; damme vâvı gösterir.'),
+    ('Tesniyede te’kîd nûnu fethalıdır.', 0, 'Kesrelidir: «لَيَنْصُرَانِّ».'),
+    ('Cem‘-i müennesle te’kîd nûnu arasına elif-i fâsıla girer.', 1, '«لَيَنْصُرْنَانِّ».')],
+   qf(emph=True), 'IMPF'),
+ 'tekH': ('Te’kîd nûnu', 'Nûn-ı hafîfe', ['Hafîfenin girdiği sekiz sîgayı saymak', 'Vakıfta elife dönüşünü görmek', 'Kur’an’daki iki örneği tanımak'],
+   [('Hafîfe tesniyeye girmez.', 1, 'İki sâkin yan yana gelirdi.'),
+    ('«لَنَسْفَعًا» kelimesindeki tenvin, hafîfenin elifle yazılmasıdır.', 1, 'Alak 15.'),
+    ('Hafîfe on dört sîganın hepsine girer.', 0, 'Sekiz sîgaya.')],
+   lambda w: any('EMPH|SUFF' in s[2] and s[0] in ('ا', 'نْ') for s in w[5]), 'IMPF'),
+ 'emrT': ('Te’kîd nûnu', 'Te’kîdli emir', ['Emr-i hâzıra te’kîd nûnu eklemek', 'Altı sîgayı te’kîdli çekmek', 'Nehiy + te’kîd örneklerini tanımak'],
+   [('«اُنْصُرُنَّ» cem‘-i müzekker muhâtab sîgasıdır.', 1, 'Vâv düştü, damme kaldı.'),
+    ('Te’kîd nûnu emre vâcip olarak girer.', 0, 'Caiz olarak girer; emir bir taleptir.'),
+    ('«اُنْصُرْنَانِّ» cem‘-i müennes muhâtaba sîgasıdır.', 1, 'Elif-i fâsıla girdi.')],
+   lambda w: (kk(w)[1] or {}).get('IMPV') is True and ek_var(w, 'EMPH|SUFF'), 'IMPV'),
+ 'fail': ('Fiilden türeyen isimler', 'İsm-i fâil', ['Sülâsî ve mezîdden ism-i fâil yapmak', 'Altı şekli çekmek', 'İsm-i fâilin amelini ve sıfat-ı müşebbeheyi tanımak'],
+   [('Sülâsîden ism-i fâil «فَاعِلٌ» veznindedir.', 1, '«نَاصِرٌ».'),
+    ('«مُكْرَمٌ» ism-i fâildir.', 0, 'Sondan önceki harf fethalı → ism-i mef‘ûl. Fâil «مُكْرِمٌ».'),
+    ('«كَرِيمٌ» sıfat-ı müşebbehedir.', 1, 'Kerume bâbı, sürekli sıfat.')],
+   pcpl('ACT_PCPL'), 'N'),
+ 'meful': ('Fiilden türeyen isimler', 'İsm-i mef‘ûl', ['«مَفْعُولٌ» veznini ve mezîdden yapılışı bilmek', 'Lâzım fiilden harf-i cerle ism-i mef‘ûl kurmak', 'Fâil–mef‘ûl farkını mezîdde görmek'],
+   [('«الْمَغْضُوبِ عَلَيْهِمْ» lâzım fiilden harf-i cerle yapılmış ism-i mef‘ûldür.', 1, 'Fâtiha 7.'),
+    ('Mezîdde ism-i mef‘ûl, muzâri‘ meçhûlden yapılır.', 1, '«يُكْرَمُ ← مُكْرَمٌ».'),
+    ('«مَقُولٌ» kelimesinin aslı «مَقْوُولٌ»dür.', 1, 'Ecvef i‘lâli.')],
+   pcpl('PASS_PCPL'), 'N'),
+ 'zaman': ('Fiilden türeyen isimler', 'İsm-i zaman ve mekân', ['«مَفْعَلٌ / مَفْعِلٌ» seçimini muzâri‘den yapmak', 'Şâz kelimeleri («مَسْجِدٌ» gibi) bilmek', 'Masdar-ı mîmî ile ayırmak'],
+   [('«يَجْلِسُ» fiilinden mekân ismi «مَجْلَسٌ» olur.', 0, 'Ayn kesreli → «مَجْلِسٌ».'),
+    ('«مَسْجِدٌ» kıyasa uygundur.', 0, 'Şâzdır; kıyas «مَسْجَدٌ».'),
+    ('Misâl-i vâvîde kalıp daima «مَفْعِلٌ»dir.', 1, '«مَوْعِدٌ».')],
+   isim_lem(['مَسْجِد', 'مَسْكَن', 'مَشْرِق', 'مَغْرِب', 'مَقْعَد', 'مَجْمَع', 'مَطْلَع', 'مَرْصَد', 'مَعْزِل', 'مَرْقَد', 'مَشْرَب', 'مَخْرَج']), 'N'),
+ 'alet': ('Fiilden türeyen isimler', 'İsm-i âlet', ['Üç kalıbı saymak', 'Mîmin kesresiyle mekân isminden ayırmak', 'Âlet ismini cem‘lemek'],
+   [('İsm-i âlette mîm fethalıdır.', 0, 'Kesrelidir; fethalı olan mekân ismidir.'),
+    ('«مِفْتَاحٌ»ın cem‘i «مَفَاتِيحُ»dir.', 1, '«مِفْعَالٌ ← مَفَاعِيلُ».'),
+    ('«مُنْخُلٌ» şâz bir âlet ismidir.', 1, 'Mîmi dammeli işitilmiştir.')],
+   None, 'N'),
+ 'tafdil': ('Fiilden türeyen isimler', 'İsm-i tafdîl', ['«أَفْعَلُ – فُعْلَى» kalıbını bilmek', 'Üç kullanılışta uyumu yapmak', 'Şartları taşımayan fiilde «أَشَدُّ» ile tafdîl kurmak'],
+   [('«مِنْ» ile kullanılan tafdîl daima müfred müzekkerdir.', 1, '«أَحَبُّ إِلَى أَبِينَا مِنَّا».'),
+    ('«خَيْرٌ» kelimesinin aslı «أَخْيَرُ»dur.', 1, 'Hemze düşmüştür.'),
+    ('«أَحْمَرُ» ism-i tafdîldir.', 0, 'Renk bildirir; sıfat-ı müşebbehedir.')],
+   isim_lem(['أَكْثَر', 'أَعْلَم', 'أَحْسَن', 'أَكْبَر', 'أَقْرَب', 'أَظْلَم', 'أَطْهَر', 'أَرْحَم', 'أَخْسَر', 'أَعْظَم', 'أَصْدَق', 'أَسْرَع', 'أَصْغَر', 'أَحْكَم', 'أَضْعَف', 'أَكْرَم', 'أَحْرَص', 'أَقْدَم', 'أَفْصَح']), 'N'),
+ 'teaccub': ('Fiilden türeyen isimler', 'Fiil-i teaccüb', ['İki teaccüb kalıbını kurmak', 'Teaccüb edilenin i‘râbını söylemek', 'Şartsız fiilde «مَا أَشَدَّ» ile teaccüb yapmak'],
+   [('Teaccüb fiilleri câmiddir.', 1, 'Çekilmez.'),
+    ('«أَسْمِعْ بِهِمْ» âyetinde «هِمْ» Basra görüşüne göre fâildir.', 1, '«بِ» zâid.'),
+    ('«مَا أَحْسَنَ رَجُلًا» doğru bir teaccübdür.', 0, 'Teaccüb edilen marife veya belirli olmalıdır.')],
+   None, 'N'),
+}
+AYET_EL = {  # motorun bulamadığı bölümler için elle seçilmiş Kur’an örnekleri: kelime, anlam, künye, sîga/şekil
+ 'alet': [('مِصْبَاحٌ', 'kandil', 'Nûr 24/35', 'مِفْعَالٌ — müfred'), ('مَفَاتِحُ', 'anahtarlar, hazineler', 'En‘âm 6/59', 'Cem‘ (مَفَاعِلُ)'), ('الْمِيزَانَ', 'terazi', 'Rahmân 55/7', 'مِفْعَالٌ — müfred'), ('مِرْفَقًا', 'yararlanılacak şey', 'Kehf 18/16', 'مِفْعَلٌ — müfred')],
+ 'teaccub': [('مَا أَكْفَرَهُ', 'ne kadar nankör!', 'Abese 80/17', 'مَا أَفْعَلَهُ'), ('فَمَا أَصْبَرَهُمْ', 'ne kadar dayanıklılar!', 'Bakara 2/175', 'مَا أَفْعَلَهُ'), ('أَسْمِعْ بِهِمْ', 'ne iyi işitecekler!', 'Meryem 19/38', 'أَفْعِلْ بِهِ'), ('أَبْصِرْ بِهِ', 'ne iyi görür!', 'Kehf 18/26', 'أَفْعِلْ بِهِ')],
+ 'tekH': [('لَنَسْفَعًا', 'mutlaka sürükleriz', 'Alak 96/15', 'Nefs-i mütekellim ma‘a’l-gayr'), ('وَلَيَكُونًا', 'mutlaka olacak', 'Yûsuf 12/32', 'Müfred müzekker gâib')],
+}
+SIRA = ['mazi', 'maziN', 'maziM', 'maziMN', 'muz', 'muzN', 'muzM', 'muzMN', 'lan', 'lanM', 'lam', 'lamM', 'emrG', 'emrGM', 'nehy', 'nehyM', 'emr', 'tekS', 'tekH', 'emrT', 'fail', 'meful', 'zaman', 'alet', 'tafdil', 'teaccub']
+TR = {k: sec('نصر', 1, k)['tr'] for k in SIRA}
 
-U.append({"ad": "Emir, nehiy ve te’kîd nûnu", "ar": "الأمر والنهي ونون التوكيد",
- "hedef": ["Muzâri‘den emr-i hâzır yapmak", "Vasl hemzesinin harekesini bilmek", "Sakîle ve hafîfe nûnlarını yerinde kullanmak"],
- "etkinlik": [
-  {"tip": "bilgi", "baslik": "Hatırla", "p": [
-    "Emr-i hâzır muhâtab muzâri‘den yapılır: muzâraat harfi atılır, son harf cezmlenir. Kalan kelime sâkinle başlarsa başına **vasl hemzesi** gelir.",
-    "Muzâri‘nin ayn’ül-fiili dammeli ise hemze dammeli olur: «تَنْصُرُ → اُنْصُرْ». Fethalı veya kesreli ise hemze kesrelidir: «تَضْرِبُ → اِضْرِبْ», «تَفْتَحُ → اِفْتَحْ».",
-    "Te’kîd nûnu **sakîle** (şeddeli) ve **hafîfe** (sâkin) diye ikidir. Hafîfe tesniyeye ve cem‘-i müennese girmez."]},
-  {"tip": "tablo", "baslik": "Emr-i hâzır yapın", "yon": "Muhâtab muzâri‘den emir yapın.",
-   "satirlar": [["Muzâri‘", "Emr-i hâzır"], ["تَنْصُرُ", "?اُنْصُرْ"], ["تَضْرِبُ", "?اِضْرِبْ"], ["تَفْتَحُ", "?اِفْتَحْ"], ["تَعْلَمُ", "?اِعْلَمْ"], ["تَخْرُجُ", "?اُخْرُجْ"], ["تَجْلِسُ", "?اِجْلِسْ"]]},
-  {"tip": "cekim", "baslik": "«نَصَرَ» emr-i hâzırı", "kok": "نصر", "bab": 1, "bolum": "emr", "bos": "hepsi"},
-  {"tip": "cekim", "baslik": "«عَلِمَ» nehyi", "kok": "علم", "bab": 4, "bolum": "nehy", "bos": [7, 8, 9, 10, 12]},
-  {"tip": "cekim", "baslik": "«فَتَحَ» sakîle nûnla", "kok": "فتح", "bab": 3, "bolum": "tekS", "bos": [1, 2, 3, 6, 10]},
-  {"tip": "sec", "maddeler": [
-    {"s": "«لَتَنْصُرِنَّ» hangi sîgadır?", "k": ["Müfred müzekker muhâtab", "Müfred müennes muhâtaba", "Cem‘-i müennes muhâtaba", "Nefs-i mütekellim"], "d": 1, "a": "Nûndan önceki kesre, düşen «ي»nin yerini tutar: «أَنْتِ»."},
-    {"s": "Hafîfe nûn hangisine girmez?", "k": ["«لَيَنْصُرَنْ»", "«لَتَنْصُرُنْ»", "Tesniye «يَنْصُرَانِ»", "«لَأَنْصُرَنْ»"], "d": 2, "a": "Tesniyede iki sâkin (elif + sâkin nûn) yan yana gelir; bu yüzden yalnız sakîle girer: «لَيَنْصُرَانِّ»."},
-    {"s": "«اُكْتُبْ» emrinin hemzesi neden dammelidir?", "k": ["Mâzîsi dammeli olduğu için", "Muzâri‘sinde ayn’ül-fiil dammeli olduğu için", "Kat‘ hemzesi olduğu için", "Kelime dört harfli olduğu için"], "d": 1, "a": "«يَكْتُبُ» – ayn dammeli; vasl hemzesi ona uyar."}]}
- ]})
+def ayet_bul(key, n, atla=()):
+    """Kur’an örnekleri: [(kelime, anlam, künye, sîga/şekil adı, kök, bâb)]"""
+    if key in AYET_EL:
+        L_ = [(a, b, c, d, '', None) for a, b, c, d in AYET_EL[key]]
+        if atla == 'ikinci': return L_[(len(L_) + 1) // 2:] if len(L_) > 2 else []
+        return L_[:(len(L_) + 1) // 2] if len(L_) > 2 else L_
+    kos = B[key][4]
+    if not kos: return []
+    out = []
+    for w in Q.bul(kos, n=n * 4, atla=atla):
+        if key in ISIM:
+            out.append((w[3], anlam(w), Q.kunye(w), TR[key], root_of(w), None))
+        else:
+            si = siga_of(w)
+            if not si: continue
+            out.append((w[3], anlam(w), Q.kunye(w), SIGA[si], root_of(w), bab_of(w)))
+        if len(out) >= n: break
+    return out
 
-U.append({"ad": "Fiilden türeyen isimler", "ar": "الأسماء المشتقة",
- "hedef": ["İsm-i fâil, mef‘ûl, zaman-mekân, âlet ve tafdîli kurmak", "Vezne bakıp kalıbı tanımak", "Zaman-mekân isminde «مَفْعَل / مَفْعِل» ayrımı"],
- "etkinlik": [
-  {"tip": "bilgi", "baslik": "Hatırla", "p": [
-    "İsm-i fâil «فَاعِلٌ», ism-i mef‘ûl «مَفْعُولٌ» veznindedir.",
-    "İsm-i zaman ve mekân: muzâri‘nin ayn’ül-fiili kesreli ise «مَفْعِلٌ» (مَجْلِسٌ), değilse «مَفْعَلٌ» (مَنْصَرٌ، مَفْتَحٌ).",
-    "İsm-i âlet «مِفْعَلٌ، مِفْعَلَةٌ، مِفْعَالٌ»; ism-i tafdîl «أَفْعَلُ», müennesi «فُعْلَى»."]},
-  {"tip": "tablo", "baslik": "Türetin", "yon": "Her kökten istenen ismi yazın.",
-   "satirlar": [["Kök", "İsm-i fâil", "İsm-i mef‘ûl", "Zaman-mekân", "Tafdîl"],
-     ["نَصَرَ يَنْصُرُ", "نَاصِرٌ", "?مَنْصُورٌ", "?مَنْصَرٌ", "?أَنْصَرُ"],
-     ["ضَرَبَ يَضْرِبُ", "?ضَارِبٌ", "?مَضْرُوبٌ", "?مَضْرِبٌ", "أَضْرَبُ"],
-     ["فَتَحَ يَفْتَحُ", "?فَاتِحٌ", "مَفْتُوحٌ", "?مَفْتَحٌ", "?أَفْتَحُ"],
-     ["عَلِمَ يَعْلَمُ", "?عَالِمٌ", "?مَعْلُومٌ", "مَعْلَمٌ", "?أَعْلَمُ"]]},
-  {"tip": "cekim", "baslik": "«كَتَبَ» ism-i fâili", "yon": "«نَصَرَ» bâbından «كَتَبَ يَكْتُبُ»; altı şekli yazın.", "kok": "كتب", "bab": 1, "bolum": "fail", "bos": "hepsi"},
-  {"tip": "sec", "baslik": "Vezinden kalıbı bulun", "maddeler": [
-    {"s": "«مَجْلِسٌ»", "k": ["İsm-i âlet", "İsm-i zaman-mekân", "İsm-i mef‘ûl", "Masdar"], "d": 1, "a": "«يَجْلِسُ» – ayn kesreli, bu yüzden «مَفْعِلٌ»."},
-    {"s": "«مِفْتَاحٌ»", "k": ["İsm-i âlet", "İsm-i tafdîl", "İsm-i zaman-mekân", "İsm-i fâil"], "d": 0, "a": "«مِفْعَالٌ» – açmaya yarayan alet."},
-    {"s": "«أَكْبَرُ»", "k": ["Fiil-i teaccüb", "İsm-i tafdîl", "Mâzî (if‘âl)", "İsm-i âlet"], "d": 1, "a": "«أَفْعَلُ» – daha/en büyük."},
-    {"s": "«مَكْتُوبٌ»", "k": ["İsm-i fâil", "İsm-i mef‘ûl", "Zaman-mekân", "Mübalağa"], "d": 1, "a": "«مَفْعُولٌ» – yazılmış."}]},
-  {"tip": "acik", "baslik": "Kendiniz çekin", "maddeler": [
-    {"s": "«جَلَسَ يَجْلِسُ» (ضَرَبَ bâbı) kökünden Emsile-i muhtelife satırını yazın.", "ar": True, "c": "«جَلَسَ يَجْلِسُ جُلُوسًا فَهُوَ جَالِسٌ … لَمْ يَجْلِسْ لَا يَجْلِسُ مَا جَلَسَ لَنْ يَجْلِسَ اِجْلِسْ لَا تَجْلِسْ مَجْلِسٌ مِجْلَسٌ أَجْلَسُ مَا أَجْلَسَهُ» (lâzım olduğu için mef‘ûl ve meçhûl kalıpları kullanılmaz)."}]}
- ]})
+def kok_sec(key, rnd, n, haric=()):
+    havuz = [k for k, b, m, l in KOK if k not in haric and (key not in PASSIF or not l) and not (key == 'meful' and l) and sec(k, BABI[k], key)]
+    if key in ('tafdil', 'teaccub'): havuz = [k for k in havuz if BABI[k] in (1, 2, 3, 4, 6)]
+    rnd.shuffle(havuz)
+    # farklı bâblardan seç
+    out, gor = [], set()
+    for k in havuz:
+        if BABI[k] in gor: continue
+        out.append(k); gor.add(BABI[k])
+    out = out[:n] + [k for k in havuz if k not in out][:max(0, n - len(out))]
+    return out
 
-SG = ["Müfred müzekker gâib", "Cem‘-i müzekker gâib", "Tesniye muhâtab", "Müfred müennes muhâtaba", "Cem‘-i müzekker muhâtab", "Cem‘-i müennes gâibe"]
-U[1]["etkinlik"].insert(4, {"tip": "tahlil", "maddeler": [
-  {"k": "نَصَرْتُمَا", "alan": [["Kip", ["Mâzî", "Muzâri‘", "Emir"], 0], ["Ma‘lûm/meçhûl", ["Ma‘lûm", "Meçhûl"], 0], ["Sîga", SG, 2]]},
-  {"k": "فُتِحَتْ", "alan": [["Kip", ["Mâzî", "Muzâri‘", "Emir"], 0], ["Ma‘lûm/meçhûl", ["Ma‘lûm", "Meçhûl"], 1], ["Sîga", ["Müfred müennes gâibe", "Müfred müzekker muhâtab", "Nefs-i mütekellim", "Tesniye müennes gâibe"], 0]]}]})
-U[2]["etkinlik"].insert(4, {"tip": "tahlil", "yon": "Kip, i‘râb ve sîgayı seçin.", "maddeler": [
-  {"k": "لَمْ يَضْرِبُوا", "alan": [["Kip", ["Cahd", "Nefy-i istikbâl", "Nehiy", "Muzâri‘ menfî"], 0], ["İ‘râb", ["Merfû‘", "Mansûb", "Meczûm", "Mebnî"], 2], ["Sîga", SG, 1]], "a": "«لَمْ» cezmeder; cem‘ nûnu düşer."},
-  {"k": "لَنْ تَفْتَحِي", "alan": [["Kip", ["Cahd", "Nefy-i istikbâl", "Nehiy", "Muzâri‘ menfî"], 1], ["İ‘râb", ["Merfû‘", "Mansûb", "Meczûm", "Mebnî"], 1], ["Sîga", SG, 3]]},
-  {"k": "يُنْصَرُونَ", "alan": [["Kip", ["Muzâri‘ ma‘lûm", "Muzâri‘ meçhûl", "Mâzî meçhûl"], 1], ["İ‘râb", ["Merfû‘", "Mansûb", "Meczûm", "Mebnî"], 0], ["Sîga", SG, 1]]},
-  {"k": "لَا يَعْلَمُ", "alan": [["Kip", ["Cahd", "Nefy-i istikbâl", "Nehiy", "Muzâri‘ menfî"], 3], ["İ‘râb", ["Merfû‘", "Mansûb", "Meczûm", "Mebnî"], 0]], "a": "Nefiy «لَا»sı amel etmez; nehiy olsaydı «لَا يَعْلَمْ» olurdu."}]})
-U[3]["etkinlik"].insert(5, {"tip": "tahlil", "maddeler": [
-  {"k": "لَا تَعْلَمُوا", "alan": [["Kip", ["Nehiy", "Muzâri‘ menfî", "Cahd"], 0], ["Sîga", SG, 4]]},
-  {"k": "لَيَنْصُرَنَّ", "alan": [["Kip", ["Sakîle nûnlu muzâri‘", "Hafîfe nûnlu muzâri‘", "Emir"], 0], ["İ‘râb", ["Merfû‘", "Mansûb", "Meczûm", "Mebnî"], 3], ["Sîga", SG, 0]]},
-  {"k": "اِفْتَحْنَ", "alan": [["Kip", ["Emr-i hâzır", "Mâzî", "Nehiy"], 0], ["Sîga", ["Cem‘-i müennes muhâtaba", "Cem‘-i müennes gâibe", "Tesniye muhâtab"], 0]]}]})
-U[4]["etkinlik"].insert(4, {"tip": "tahlil", "maddeler": [
-  {"k": "مَنْصُورَاتٌ", "alan": [["Kalıp", ["İsm-i fâil", "İsm-i mef‘ûl", "Zaman-mekân", "Âlet"], 1], ["Sayı/cins", ["Cem‘-i müennes sâlim", "Cem‘-i müzekker sâlim", "Tesniye müennes"], 0]]},
-  {"k": "ضَارِبَانِ", "alan": [["Kalıp", ["İsm-i fâil", "İsm-i mef‘ûl", "Zaman-mekân", "Âlet"], 0], ["Sayı/cins", ["Tesniye müzekker", "Tesniye müennes", "Müfred"], 0]]},
-  {"k": "مَنَاصِرُ", "alan": [["Kalıp", ["İsm-i fâil", "İsm-i mef‘ûl", "Zaman-mekân", "Âlet"], 2], ["Sayı", ["Müfred", "Tesniye", "Cem‘-i mükesser"], 2]]},
-  {"k": "نُصْرَى", "alan": [["Kalıp", ["İsm-i tafdîl müennesi", "Masdar", "İsm-i âlet"], 0]], "a": "«أَفْعَلُ»un müennesi «فُعْلَى»."}]})
+def bab_alani(k, key, rnd):
+    if key in ISIM or key in PASSIF: ipucu = f'Bâb ({cift(k)})'
+    elif key in ('mazi', 'maziN'): ipucu = f'Bâb (muzâri‘si {muz1(k)})'
+    else: ipucu = f'Bâb (mâzîsi {mazi1(k)})'
+    return alan(ipucu, BABAD[BABI[k]], BABAD[1:], rnd)
+
+def unite(key, ui):
+    rnd = random.Random('emsile' + key)
+    grup, ad, hedef, dy, _, _ = B[key]
+    S = SR[key]; s0 = sec('نصر', 1, key)
+    E = []
+    # 1. Hatırla
+    E.append({"tip": "bilgi", "baslik": "Hatırla", "p": [S['k'][0], 'Ayrıntılı açıklama, istisnalar ve kelime tahlilleri için Emsile’de bu bölümün altındaki **Şerh** kutusunu açın.'],
+              "kaide": S['kd'][:4], "istisna": S['is'][:1]})
+    # 2. Kur’an’dan örnekler
+    ay = ayet_bul(key, 6)
+    if ay:
+        E.append({"tip": "ornek", "baslik": "Kur’an’dan örnekler", "fiiller": [[a, f'{b} — {c}', d] for a, b, c, d, *_ in ay]})
+    # 3. Model fiille çekim
+    model = {'maziM': 'ضرب', 'maziMN': 'ضرب', 'muzM': 'فتح', 'muzMN': 'فتح', 'lanM': 'علم', 'lamM': 'ضرب', 'emrGM': 'فتح', 'nehyM': 'علم', 'meful': 'ضرب'}.get(key, ['ضرب', 'فتح', 'علم', 'حسب', 'كرم'][ui % 5])
+    if key in PASSIF and model == 'كرم': model = 'علم'
+    sm = sec(model, MODEL[model][0], key) or sec('ضرب', 2, key); model = model if sec(model, MODEL[model][0], key) else 'ضرب'
+    ks = [satir_k(r) for r in sm['rows']]
+    E.append(cekim(f'«{sm["rows"][0]["f"]}» ile {ad.lower() if ad[0] != "İ" else ad}', model, MODEL[model][0], key, ks[1::2] if len(ks) > 3 else ks[1:],
+                   'Emsile’deki «نَصَرَ» çekimini bu köke uygulayın. Hareke koymasanız da kabul edilir.'))
+    # 4. Doğru mu yanlış mı
+    E.append({"tip": "dy", "maddeler": [{"s": s, "d": bool(d), "a": a} for s, d, a in dy]})
+    # ---------- PEKİŞTİRME ----------
+    E.append({"tip": "ara", "baslik": "Pekiştirme", "p": ['Yeni köklerle çekim, sîga–bâb tahlili, aslını bulma, Kur’an’dan kelimeler ve Emsile metninden boşluk doldurma. Her etkinliği bitirince “Kontrol et”e basın.']})
+    yeni = kok_sec(key, rnd, 6, haric=MODEL)
+    n_ay = len(ayet_bul(key, 5, atla='ikinci' if key in AYET_EL else [Q.yalin(a[0]) for a in ay]))
+    for k in yeni[:2 if n_ay >= 3 else 3]:
+        s = sec(k, BABI[k], key); ks = [satir_k(r) for r in s['rows']]
+        bos = ks if len(ks) <= 3 else sorted(rnd.sample(ks, min(7, len(ks) - 1)), key=ks.index)
+        E.append(cekim(f'Yeni kök: «{cift(k)}» ({MANA[k]})', k, BABI[k], key, bos))
+    # tahlil
+    mad = []
+    digerler = [x for x in SIRA if x != key and (x in ISIM) == (key in ISIM)]
+    for k in yeni[:6]:
+        s = sec(k, BABI[k], key); rows = tekil_satirlar(s); r = rnd.choice(rows)
+        kipler = [TR[x] for x in digerler if sec(k, BABI[k], x) and all(rr['f'] != r['f'] for rr in sec(k, BABI[k], x)['rows'])]
+        alanlar = [alan('Sîga' if key not in ISIM else 'Şekil', satir_ad(r), [satir_ad(x) for x in rows], rnd), alan('Kalıp', TR[key], kipler, rnd), bab_alani(k, key, rnd)]
+        mad.append({"k": r['f'], "alan": alanlar, "a": f'«{r["f"]}»: kök «{" ".join(k)}» ({MANA[k]}), {BABAD[BABI[k]]} bâbı («{cift(k)}»), {satir_ad(r).lower()}, {TR[key].lower()}. Kısım: sahih-sâlim.'})
+    E.append({"tip": "tahlil", "baslik": "Sîga, kalıp ve bâb tahlili", "yon": "Her kelimenin sîgasını (şeklini), hangi kalıptan olduğunu ve bâbını seçin.", "maddeler": mad})
+    # aslını bulma
+    sat = [["Kelime", "Kök (fâ-ayn-lâm)", "Mâzîsi (müfred müzekker gâib)"]]
+    for k in kok_sec(key, random.Random('asl' + key), 5, haric=list(MODEL) + yeni[:2]):
+        s = sec(k, BABI[k], key); r = rnd.choice(s['rows'])
+        sat.append([r['f'], '?' + ' '.join(k) + '|' + k, '?' + mazi1(k)])
+    E.append({"tip": "tablo", "baslik": "Aslını bulun", "yon": "Kelimenin kökünü (harekesiz, harfleri ayırarak ya da bitişik) ve ma‘lûm mâzîsini yazın.", "satirlar": sat})
+    # Kur’an tahlili
+    ay2 = ayet_bul(key, 5, atla='ikinci' if key in AYET_EL else [Q.yalin(a[0]) for a in ay])
+    if ay2:
+        mad = []
+        for a, mana, kun, sg, rt, bb in ay2:
+            if key in ISIM:
+                havuz = [TR[x] for x in SIRA if x in ISIM]
+                alanlar = [alan('Kalıp', TR[key], havuz, rnd)]
+                if key in ('fail', 'meful') and rt and sound(rt): alanlar.append(alan('Kök', ' '.join(rt), [' '.join(x) for x in [rt[1] + rt[0] + rt[2], rt[0] + rt[2] + rt[1], rt[2] + rt[1] + rt[0]]], rnd))
+            else:
+                alanlar = [alan('Sîga', sg, [x for x in SIGA[1:] if x != sg], rnd), alan('Kalıp', TR[key], [TR[x] for x in SIRA if x not in ISIM], rnd)]
+                if bb: alanlar.append(alan('Bâb', BABAD[bb], BABAD[1:], rnd))
+            mad.append({"k": a, "alan": alanlar, "a": f'{kun}: «{a}» — {mana}.' + (f' Kök «{" ".join(rt)}»' if rt else '') + (f', {BABAD[bb]} bâbı' if bb else '') + f'; {sg.lower()}, {TR[key].lower()}.'})
+        E.append({"tip": "tahlil", "baslik": "Kur’an’dan kelimeler", "yon": "Âyetlerden alınmış kelimeleri tahlil edin. Kelimenin başındaki «وَ، فَ» ve sonundaki zamirler sîgayı değiştirmez.", "maddeler": mad})
+    # Emsile metninden boşluk
+    rows = s0['rows']; idx = sorted(rnd.sample(range(len(rows)), min(4, len(rows))))
+    E.append({"tip": "bosluk", "baslik": "Emsile metninden boşluk doldurma", "ar": True, "kay": f'Emsile, «{s0["tr"]}» bölümü', "maddeler": [kloz_satir(rows, i) for i in idx]})
+    return {"ad": ad, "ar": s0['ar'], "grup": grup, "hedef": hedef, "etkinlik": E}
+
+def muhtelife_unite():
+    rnd = random.Random('muhtelife'); S = SR['muhtelife']; mh = motor([('نصر', 1)])[('نصر', 1)]['mh']
+    E = [{"tip": "bilgi", "baslik": "Hatırla", "p": S['k'][:2] + ['Bütün satırın şerhi Emsile sayfasında “Emsile-i muhtelife” başlığının altındadır.'], "kaide": S['kd'][:4], "tablo": S['tb'][0]['t'][:8]},
+         {"tip": "tablo", "baslik": "Harfleri ayırın", "yon": "Her fiilin fâ, ayn ve lâm harfini yazın.", "satirlar": [["Fiil", "Fâ’ü’l-fiil", "Ayn’ül-fiil", "Lâm’ül-fiil"]] + [[mazi1(k), '?' + k[0], '?' + k[1], '?' + k[2]] for k in ['كتب', 'جلس', 'ذهب', 'علم', 'شرف']]},
+         {"tip": "bosluk", "baslik": "Muhtelife satırını tamamlayın", "ar": True, "kay": "Emsile-i muhtelife", "maddeler": [kloz_satir([{'f': x['f']} for x in mh], i, 2) for i in range(1, len(mh), 2)]},
+         {"tip": "eslestir", "baslik": "Kalıbı adıyla eşleştirin", "ciftler": [[x['f'], x['ad']] for x in mh if x['k'] in ('muz', 'maziN', 'lam', 'lan', 'nehy', 'emr', 'emrGM', '_m', 'meful', 'alet', 'tafdil', 'zaman')]},
+         {"tip": "dy", "maddeler": [{"s": "Emsile-i muhtelife her kalıbın yalnız ilk sîgasını verir.", "d": True, "a": "Bütün sîgalar muttaride’de çekilir."},
+                                    {"s": "Sülâsî mücerredin masdarları kıyâsîdir.", "d": False, "a": "Semâîdir."},
+                                    {"s": "«فَهُوَ نَاصِرٌ» ifadesindeki «هُوَ» kalıbın bir parçasıdır.", "d": False, "a": "Sıfat olduğunu hatırlatmak için konmuştur."},
+                                    {"s": "Basra âlimlerine göre masdar asıl, fiil ondan türemiştir.", "d": True, "a": "Kûfe âlimleri tersini söyler."}]},
+         {"tip": "ara", "baslik": "Pekiştirme", "p": ['Muhtelife satırını başka köklerle kurun.']}]
+    for k in kok_sec('mazi', rnd, 3, haric=MODEL):
+        m = motor([(k, BABI[k])])[(k, BABI[k])]['mh']
+        E.append({"tip": "tablo", "baslik": f'«{cift(k)}» ({MANA[k]}) muhtelifesi', "yon": "Eksik kalıpları yazın.", "rtl": False,
+                  "satirlar": [["Kalıp", "Şekil"]] + [[x['ad'], ('?' + x['f']) if i % 2 else x['f']] for i, x in enumerate(m) if x['k'] != '_m']})
+    E.append({"tip": "sec", "baslik": "Hangi bâb?", "maddeler": [{"s": f'«{cift(k)}»', "k": BABAD[1:], "d": BABI[k] - 1, "a": f'Mâzî ayn harekesi ve muzâri‘ ayn harekesi: {BABAD[BABI[k]]} ({BABAR[BABI[k]]}).'} for k in ['كتب', 'جلس', 'ذهب', 'شرب', 'حسب', 'شرف', 'رفع', 'غفر']]})
+    return {"ad": "Emsile-i muhtelife", "ar": "الأمثلة المختلفة", "grup": "Giriş", "hedef": ["Kök ve vezin («ف ع ل») kavramını oturtmak", "Muhtelife satırını ezbere söylemek", "Her kalıbın adını ve bâbları tanımak"], "etkinlik": E}
+
+def deneme(UN):
+    rnd = random.Random('emsile-deneme'); E = [{"tip": "bilgi", "baslik": "Genel deneme", "p": ['Bu ünite Emsile’nin bütün bölümlerinden karışık sorular içerir. Önce kitabı ve çalışma kitabını bitirin; sonra bu denemeyi tek oturuşta, kitaba bakmadan çözün. Hedef: her etkinlikte %80 ve üstü.']}]
+    mad = []
+    for key in rnd.sample(SIRA, 15):
+        k = kok_sec(key, rnd, 1, haric=MODEL)[0]; s = sec(k, BABI[k], key); r = rnd.choice(tekil_satirlar(s))
+        mad.append({"k": r['f'], "alan": [alan('Kalıp', TR[key], [TR[x] for x in SIRA if all(rr['f'] != r['f'] for rr in (sec(k, BABI[k], x) or {'rows': []})['rows'])], rnd), alan('Sîga / şekil', satir_ad(r), [satir_ad(x) for x in tekil_satirlar(s)], rnd)],
+                    "a": f'Kök «{" ".join(k)}» ({MANA[k]}), {BABAD[BABI[k]]}; {TR[key].lower()}, {satir_ad(r).lower()}.'})
+    E.append({"tip": "tahlil", "baslik": "Karışık tahlil (15)", "maddeler": mad})
+    for key, k in [('lam', 'شرب'), ('emr', 'جمع'), ('tekS', 'ذكر')]:
+        s = sec(k, BABI[k], key); ks = [satir_k(r) for r in s['rows']]
+        E.append(cekim(f'«{cift(k)}» — {TR[key]}', k, BABI[k], key, ks[::2]))
+    mad = []
+    for key in ['mazi', 'muz', 'lam', 'lan', 'nehy', 'emr', 'muzM', 'fail', 'meful', 'tafdil']:
+        a = ayet_bul(key, 3)
+        if a: x = a[-1]; mad.append({"k": x[0], "alan": [alan('Kalıp', TR[key], [TR[y] for y in SIRA], rnd)], "a": f'{x[2]}: {x[1]}; {x[3].lower()}.'})
+    E.append({"tip": "tahlil", "baslik": "Kur’an’dan kelimeler (10)", "maddeler": mad})
+    E.append({"tip": "dy", "baslik": "Doğru mu, yanlış mı? (12)", "maddeler": [m for U in UN[1:] for e in U['etkinlik'] if e['tip'] == 'dy' for m in e['maddeler'][:1]][:12]})
+    E.append({"tip": "eslestir", "baslik": "Edat ve amel", "ciftler": [["لَنْ", "nasbeder"], ["لَمْ", "cezmeder, geçmişe çevirir"], ["لَا (nâfiye)", "amel etmez"], ["لَا (nâhiye)", "cezmeder, yasaklar"], ["لِـ (emr)", "cezmeder, emreder"], ["مَا (nâfiye)", "mâzîyi olumsuzlar, amel etmez"], ["لَـ (kasem)", "te’kîd nûnuyla gelir"]]})
+    return {"ad": "Genel deneme", "ar": "اختبار عام", "grup": "Genel deneme", "hedef": ["Emsile’nin bütün kalıplarını karışık sorularda tanımak", "Yeni köklerle tam çekim yapmak", "Kur’an kelimelerini tahlil etmek"], "etkinlik": E}
+
+UN = [muhtelife_unite()] + [unite(k, i) for i, k in enumerate(SIRA)]
+UN.append(deneme(UN))
+NO = {k: i + 1 for i, k in enumerate(SIRA)}
+def g(*ks): return [[f'Ünite {NO[k] + 1}: {B[k][1]}', f'#/calisma/emsile/{NO[k]}'] for k in ks]
+OKU = ['Emsile’de bölümleri ve şerhlerini okuyun', '#/emsile']
+TEK = lambda: [['Bugünün tekrarı', '#/tekrar'], ['Emsile karışık alıştırma', '#/emsile/alistirma']]
 PROG = [
- {"ad": "Emsile-i muhtelife", "is": [["Emsile-i muhtelife’yi sesli olarak beş kez okuyun", "#/emsile"], ["Ünite 1’i doldurun", "#/calisma/emsile/0"]]},
- {"ad": "Mâzî", "is": [["Mâzî bölümlerini (ma‘lûm, menfî, meçhûl) okuyun", "#/emsile"], ["Ünite 2", "#/calisma/emsile/1"]]},
- {"ad": "Kök değiştirme", "is": [["Kök seçiciden «ضرب» ve «علم» ile mâzîyi kendiniz çekin", "#/emsile"], ["Bâb bul oyunu", "#/oyun"]]},
- {"ad": "Muzâri‘, nefy, cahd, len", "is": [["Muzâri‘ bölümlerini okuyun", "#/emsile"], ["Ünite 3", "#/calisma/emsile/2"]]},
- {"ad": "Emir, nehiy, te’kîd", "is": [["Emir, nehiy ve te’kîd bölümlerini okuyun", "#/emsile"], ["Ünite 4", "#/calisma/emsile/3"]]},
- {"ad": "Ara tekrar", "is": [["Bugünün tekrarı", "#/tekrar"], ["Emsile alıştırması (karışık)", "#/emsile/alistirma"]]},
- {"ad": "Türeyen isimler", "is": [["İsim bölümlerini okuyun", "#/emsile"], ["Ünite 5", "#/calisma/emsile/4"]]},
- {"ad": "Vezin günü", "is": [["Vezin bul oyunu", "#/oyun/vezin"], ["Ünite 5’teki “Kendiniz çekin” sorusunu «فتح» ile tekrar yazın", "#/calisma/emsile/4"]]},
- {"ad": "Yanlışlar", "is": [["Yanlışlarım", "#/yanlislar"], ["Zayıf konularım", "#/rapor"]]},
- {"ad": "Bitiriş", "is": [["Emsile-i muhtelife’yi ezberden yazın (Ünite 1, 2. etkinlik)", "#/calisma/emsile/0"], ["Emsile alıştırması: %80 üstü hedef", "#/emsile/alistirma"]]}]
-
-json.dump({"id": "emsile", "baslik": "Emsile Çalışma Kitabı", "giris": "Emsile’yi okuduktan sonra her üniteyi kâğıt kalem gibi doldurun. Çekim tabloları Emsile motorundan gelir; boş kutulara harekesiz yazsanız da kabul edilir, doğru harekeli şekil altta gösterilir.", "uniteler": U, "program": PROG},
-          open('../../data/kitap/calisma/emsile.json', 'w'), ensure_ascii=False, indent=1)
-print('ok', len(U))
+ {"ad": "Giriş: Emsile-i muhtelife", "is": [OKU, ['Ünite 1: muhtelife satırı ve bâblar', '#/calisma/emsile/0'], ['Muhtelifeyi sesli ezberleyin', '#/emsile']]},
+ {"ad": "Mâzî ve mâzî menfî", "is": [OKU] + g('mazi', 'maziN')},
+ {"ad": "Mâzî meçhûl", "is": [OKU] + g('maziM', 'maziMN')},
+ {"ad": "Tekrar: mâzî", "is": TEK() + [['Mâzî ünitelerindeki Pekiştirme’yi yeniden çözün', '#/calisma/emsile/1']]},
+ {"ad": "Muzâri‘ ve muzâri‘ menfî", "is": [OKU] + g('muz', 'muzN')},
+ {"ad": "Muzâri‘ meçhûl", "is": [OKU] + g('muzM', 'muzMN')},
+ {"ad": "Len ile nasb", "is": [OKU] + g('lan', 'lanM')},
+ {"ad": "Lem ile cezm (cahd)", "is": [OKU] + g('lam', 'lamM')},
+ {"ad": "Tekrar: muzâri‘, nasb ve cezm", "is": TEK() + [['Yanlışlarım', '#/yanlislar']]},
+ {"ad": "Emr-i gâib ve meçhûl emir", "is": [OKU] + g('emrG', 'emrGM')},
+ {"ad": "Nehiy", "is": [OKU] + g('nehy', 'nehyM')},
+ {"ad": "Emr-i hâzır", "is": [OKU] + g('emr')},
+ {"ad": "Te’kîd nûnları", "is": [OKU] + g('tekS', 'tekH', 'emrT')},
+ {"ad": "Tekrar: emir, nehiy, te’kîd", "is": TEK() + [['Zayıf konularım', '#/rapor']]},
+ {"ad": "İsm-i fâil ve mef‘ûl", "is": [OKU] + g('fail', 'meful')},
+ {"ad": "Zaman-mekân ve âlet", "is": [OKU] + g('zaman', 'alet')},
+ {"ad": "Tafdîl ve teaccüb", "is": [OKU] + g('tafdil', 'teaccub')},
+ {"ad": "Tekrar: isimler", "is": TEK() + [['Muhtelifeyi başka bir kökle baştan sona söyleyin', '#/emsile']]},
+ {"ad": "Genel deneme", "is": [[f'Ünite {len(UN)}: Genel deneme (kitaba bakmadan)', f'#/calisma/emsile/{len(UN) - 1}']]},
+ {"ad": "Bitiriş", "is": [['Karışık alıştırma: %80 üstü hedef', '#/emsile/alistirma'], ['Yanlışlarım', '#/yanlislar'], ['Sıradaki kitap: Binâ', '#/kitap/bina']]},
+]
+yaz('emsile', {"id": "emsile", "baslik": "Emsile Çalışma Kitabı",
+  "giris": "Emsile’nin her bölümü ayrı bir ünitedir: önce kısa hatırlatma ve Kur’an’dan örnekler, sonra çekim ve doğru-yanlış; ardından geniş bir Pekiştirme (yeni köklerle çekim, sîga-kalıp-bâb tahlili, aslını bulma, Kur’an kelimeleri, metinden boşluk). Kitabın sonunda genel deneme var. Arapça cevaplarda hareke şart değildir; doğru harekeli şekil altta gösterilir.",
+  "uniteler": UN, "program": PROG})

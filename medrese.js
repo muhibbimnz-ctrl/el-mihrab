@@ -410,6 +410,22 @@ const calIlk = c => String(c).split('|')[0];
 const arS = s => /[\u0600-\u06FF]/.test(s || '') && !/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(s) ? `<span lang="ar" class="cal-ar">${esc(s)}</span>` : esc(s);
 const calMetin = s => esc(s).replace(/«([^»]+)»/g, (_, x) => x.split(/\s*(→|–)\s*/).map(p => p === '→' || p === '–' ? ` ${p} ` : /[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(p) ? p : `<span lang="ar" class="cal-ar">${p}</span>`).join('')).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 const calSkor = () => LS.get('medrese.calisma', {});
+/* Şerh (açıklama) — data/kitap/serh/<id>.json. Kitaplarda {"b":[[S,…],…]} (bölüm → paragraf), Emsile’de {"<bölüm anahtarı>":S}.
+   S: k konu izahı · kd kâideler · is istisna ve şâzlar · th kelime tahlilleri [kelime, aslî, zâid, bâb, kısım, not] · tb tablolar [{b,t}] · kt kontrol bekleyen notlar */
+const SRH = {}, SRV = {};
+const serhYukle = id => SRH[id] || (SRH[id] = getJSON(`data/kitap/serh/${id}.json`).then(j => (SRV[id] = j)).catch(e => { delete SRH[id]; return null }));
+function serhHtml(S, bas){
+  if(!S) return '';
+  const h = t => `<h4>${t}</h4>`;
+  return `<details class="serh" onclick="event.stopPropagation()"><summary>${bas || 'Şerh · Konu izahı ve sarf kâideleri'}</summary><div class="serh-i">
+   ${S.k && S.k.length ? h('Konu izahı ve müellifin maksadı') + S.k.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
+   ${S.kd && S.kd.length ? h('Sarf kâideleri') + `<ol class="srh-kd">${S.kd.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
+   ${S.is && S.is.length ? h('İstisnalar ve şâzlar') + S.is.map(k => `<div class="cal-kd ist">${calMetin(k)}</div>`).join('') : ''}
+   ${S.th && S.th.length ? h('Kelime tahlilleri') + `<div class="srh-th">${S.th.map(([k, as, z, b, q, n]) => `<div><span lang="ar" class="cal-ar">${esc(k)}</span><dl><dt>Aslî harfler</dt><dd>${arS(as || '—')}</dd><dt>Zâid harfler</dt><dd>${calMetin(z || 'yok')}</dd><dt>Bâb</dt><dd>${calMetin(b || '—')}</dd><dt>Kısım</dt><dd>${calMetin(q || '—')}</dd></dl>${n ? `<p>${calMetin(n)}</p>` : ''}</div>`).join('')}</div>` : ''}
+   ${(S.tb || []).map(T => h(esc(T.b || 'Karşılaştırma tablosu')) + calTablo(T.t, false)).join('')}
+   ${(S.kt || []).map(k => `<div class="srh-kt">⚑ <b>Kontrol bekliyor:</b> ${calMetin(k)}</div>`).join('')}
+  </div></details>`;
+}
 function calUnitYuzde(id, u, U){ const S = calSkor(), es = U.etkinlik.map((e, i) => [e, i]).filter(([e]) => calSorulu(e)); if(!es.length) return 0; return Math.round(es.reduce((n, [, i]) => n + (S[`${id}|${u}|${i}`] || 0), 0) / es.length) }
 
 async function calisma(id, u){
@@ -423,7 +439,7 @@ function calListe(id, b, C){
   const top = C.uniteler.reduce((n, U) => n + U.etkinlik.filter(calSorulu).length, 0);
   V.innerHTML = bar(b.ad + ' · Çalışma kitabı', '/kitap/' + id) + `<div class="wrap cal">
    <div class="intro"><div class="intro-ar" lang="ar">${b.ar}</div><h1>${esc(C.baslik)}</h1><p class="lead">${esc(C.giris)}</p><small class="lnk">${C.uniteler.length} ünite · ${top} etkinlik</small></div>
-   <div class="ylist" style="margin-top:16px">${C.uniteler.map((U, i) => { const p = calUnitYuzde(id, i, U); return `<a class="yk cal-u" href="#/calisma/${id}/${i}"><i>${i + 1}</i><span lang="ar">${esc(U.ar || '')}</span><b>${esc(U.ad)}</b><small>${p ? '%' + p : U.etkinlik.filter(calSorulu).length + ' etkinlik'}</small><em class="cal-bar"><u style="width:${p}%"></u></em></a>` }).join('')}</div>
+   <div class="ylist" style="margin-top:16px">${C.uniteler.map((U, i) => { const p = calUnitYuzde(id, i, U); return `${U.grup && (!i || C.uniteler[i - 1].grup !== U.grup) ? `<h3 class="cal-grup">${esc(U.grup)}</h3>` : ''}<a class="yk cal-u" href="#/calisma/${id}/${i}"><i>${i + 1}</i><span lang="ar">${esc(U.ar || '')}</span><b>${esc(U.ad)}</b><small>${p ? '%' + p : U.etkinlik.filter(calSorulu).length + ' etkinlik'}</small><em class="cal-bar"><u style="width:${p}%"></u></em></a>` }).join('')}</div>
    ${calProgramHtml(id, C)}
    <div class="end"><a class="btn" href="#${id === 'emsile' ? '/emsile' : '/oku/' + id}">Kitabı oku</a> <button class="btn" onclick="print()">Yazdır</button></div></div>`;
   $$('[data-pg]').forEach(x => x.onchange = () => { const P = LS.get('medrese.program', {}), o = P[id] || (P[id] = {}); if(x.checked) o[x.dataset.pg] = today(); else delete o[x.dataset.pg]; LS.set('medrese.program', P); calListe(id, b, C) });
@@ -448,7 +464,7 @@ function calProgramHtml(id, C){
 function calUnite(id, b, C, u){
   const U = C.uniteler[u]; if(!U) return go('/calisma/' + id);
   let n = 0;
-  const html = U.etkinlik.map((E, ei) => { const no = !calSorulu(E) ? '' : `${++n}. `; return `<section class="cal-e" data-e="${ei}"><h3>${no}${esc(E.baslik || CAL_AD[E.tip] || '')}</h3>${E.yon ? `<p class="cal-yon">${calMetin(E.yon)}</p>` : ''}${calCiz(E, ei)}${!calSorulu(E) ? '' : `<div class="cal-k"><button class="btn pri sm" data-k="${ei}">Kontrol et</button> <button class="btn sm" data-g="${ei}">Cevapları göster</button> <span class="cal-s" id="cs${ei}"></span></div>`}</section>` }).join('');
+  const html = U.etkinlik.map((E, ei) => { if(E.tip === 'ara') return `<div class="cal-ara"><h2>${esc(E.baslik)}</h2>${(E.p || []).map(p => `<p>${calMetin(p)}</p>`).join('')}</div>`; const no = !calSorulu(E) ? '' : `${++n}. `; return `<section class="cal-e" data-e="${ei}"><h3>${no}${calMetin(E.baslik || CAL_AD[E.tip] || '')}</h3>${E.yon ? `<p class="cal-yon">${calMetin(E.yon)}</p>` : ''}${calCiz(E, ei)}${!calSorulu(E) ? '' : `<div class="cal-k"><button class="btn pri sm" data-k="${ei}">Kontrol et</button> <button class="btn sm" data-g="${ei}">Cevapları göster</button> <span class="cal-s" id="cs${ei}"></span></div>`}</section>` }).join('');
   V.innerHTML = bar(b.ad + ' · Ünite ' + (u + 1), '/calisma/' + id) + `<div class="wrap cal">
    <div class="cal-bas"><small>Ünite ${u + 1} / ${C.uniteler.length}</small><h1>${esc(U.ad)}</h1>${U.ar ? `<div lang="ar" class="cal-bar-ar">${esc(U.ar)}</div>` : ''}${U.hedef ? `<ul class="cal-h">${U.hedef.map(h => `<li>${calMetin(h)}</li>`).join('')}</ul>` : ''}${U.bolum != null && id !== 'emsile' ? `<a class="lnk" href="#/oku/${id}">Kitapta bu bölümü oku ›</a>` : ''}</div>
    ${html}
@@ -458,7 +474,7 @@ function calUnite(id, b, C, u){
   $$('.cal-sec button').forEach(x => x.onclick = () => { const g = x.closest('.cal-sec'); if(g.dataset.bitti) return; g.querySelectorAll('button').forEach(y => y.classList.remove('on')); x.classList.add('on') });
   $$('.cal-in').forEach(x => x.addEventListener('keydown', e => { if(e.key === 'Enter'){ const ins = [...x.closest('.cal-e').querySelectorAll('.cal-in')], i = ins.indexOf(x); if(ins[i + 1]) ins[i + 1].focus(); else x.closest('.cal-e').querySelector('[data-k]').click() } }));
 }
-const calSorulu = e => !['bilgi', 'ornek'].includes(e.tip) && !(e.tip === 'ilal' && !e.adimlar.some(x => String(x[2])[0] === '?'));
+const calSorulu = e => !['bilgi', 'ornek', 'ara'].includes(e.tip) && !(e.tip === 'ilal' && !e.adimlar.some(x => String(x[2])[0] === '?'));
 const CAL_AD = { ornek: 'Örnek fiiller', ilal: 'Adım adım i‘lâl', tahlil: 'Fiili tahlil edin', tablo: 'Tabloyu doldurun', bosluk: 'Boşlukları doldurun', sec: 'Doğru şıkkı seçin', dy: 'Doğru mu, yanlış mı?', eslestir: 'Eşleştirin', cekim: 'Çekimi tamamlayın', acik: 'Kendiniz yapın' };
 const calInput = (c, ar) => `<input class="cal-in${ar ? ' ar' : ''}" ${ar ? 'dir="rtl" lang="ar"' : ''} data-c="${esc(c)}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
 const arCevap = c => /[؀-ۿ]/.test(calIlk(c));
@@ -506,6 +522,8 @@ function calKontrol(id, u, E, ei, goster){
 /* ---- Emsile okuma ---- */
 let EM = LS.get('medrese.emsile', { root: 'نصر', bab: 1, tr: true, gizle: '' });
 function emsileOku(){
+  if(!SRH.emsile) serhYukle('emsile').then(j => { if(j && /^#\/emsile\/?$/.test(location.hash)) emsileOku() });
+  const ES = SRV.emsile || {};
   const { root, bab } = EM, sec = emsile(root, bab), mh = muhtelife(root, bab, sec), M = MODEL[root];
   const okundu = LS.get('medrese.okundu', {});
   const opts = MODEL_ROOTS.map(r => `<button class="${r === root ? 'on' : ''}" data-root="${r}"><span lang="ar">${emsile(r, MODEL[r].bab)[0].rows[0].f}</span><small>${BAB[MODEL[r].bab].ad}</small></button>`).join('');
@@ -517,12 +535,12 @@ function emsileOku(){
      <span class="seg"><button data-g="" class="${!EM.gizle ? 'on' : ''}">Oku</button><button data-g="ar" class="${EM.gizle === 'ar' ? 'on' : ''}">Arapçayı gizle</button><button data-g="tr" class="${EM.gizle === 'tr' ? 'on' : ''}">Türkçeyi gizle</button></span>
      ${'speechSynthesis' in window ? '<button class="btn sm" id="sesli">▶ Sesli oku (muhtelife)</button>' : ''}</div>
    <section class="emh"><h2>Emsile-i muhtelife <span lang="ar">الأمثلة المختلفة</span></h2>
-    <div class="mtl ${EM.gizle ? 'gz-' + EM.gizle : ''}">${mh.map((x, i) => `<span class="mw" data-mi="${i}"><b lang="ar">${x.f}</b><i>${x.ad}</i></span>`).join('')}</div>
+    <div class="mtl ${EM.gizle ? 'gz-' + EM.gizle : ''}">${mh.map((x, i) => `<span class="mw" data-mi="${i}"><b lang="ar">${x.f}</b><i>${x.ad}</i></span>`).join('')}</div>${serhHtml(ES.muhtelife)}
     </section>
    <h2>Emsile-i muttaride <span lang="ar">الأمثلة المطّردة</span></h2>
    <div class="toc">${sec.map(s => `<a href="#" data-to="${s.key}" class="${okundu[root + s.key] ? 'done' : ''}">${s.tr}</a>`).join('')}</div>
    ${sec.map(s => `<section class="sec ${EM.gizle ? 'gz-' + EM.gizle : ''}" id="s-${s.key}"><h3>${s.tr}<span lang="ar">${s.ar}</span></h3>
-     ${s.note ? `<p class="snote">${s.note}</p>` : ''}<div class="rows">${s.rows.map((r, i) => row(s, r, i)).join('')}</div>
+     ${s.note ? `<p class="snote">${s.note}</p>` : ''}<div class="rows">${s.rows.map((r, i) => row(s, r, i)).join('')}</div>${serhHtml(ES[s.key])}
      <div class="sf"><button class="btn sm ${okundu[root + s.key] ? 'on' : ''}" data-oku="${s.key}">${okundu[root + s.key] ? '✓ Okundu' : 'Okudum'}</button> <a class="btn sm" href="#" data-ex="${s.key}">Bu bölümden alıştırma</a> <a class="lnk" target="_blank" rel="noopener" href="${bugLink('emsile ' + root + ' ' + s.key, s.tr)}">Hata bildir</a></div></section>`).join('')}
    <div class="end"><a class="btn pri big" href="#/emsile/alistirma">Karışık alıştırma ›</a></div></div>`;
   $$('[data-root]').forEach(b => b.onclick = () => { if(b.dataset.root === '_') return kokSor(); EM.root = b.dataset.root; EM.bab = MODEL[EM.root].bab; LS.set('medrese.emsile', EM); emsileOku() });
@@ -781,11 +799,12 @@ async function kitapOku(id, bi){
   const b = BOOKS.find(x => x.id === id);
   V.innerHTML = bar(b ? b.ad : 'Kitap', '/kitap/' + id) + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
   let K; try{ K = await kitapYukle(id) }catch(e){ V.querySelector('.lead').textContent = 'Kitap yüklenemedi; internet bağlantınızı kontrol edin.'; return }
+  const SR = CALISMA.includes(id) ? await serhYukle(id) : null, SB = SR && SR.b || [];
   const ok = LS.get('medrese.okundu', {}), trA = LS.get('medrese.ktr', false);
   const sec = (s, i) => `<section class="sec" id="b-${i}"><h3><span class="kt">${esc(s.tr_b || '')}</span><span lang="ar">${esc(s.b || '')}</span></h3>
     ${s.n ? `<div class="dn">${s.n.map(x => `<p>${x}</p>`).join('')}</div>` : ''}
     ${s.ornek && s.ornek.length ? `<table class="orn">${s.ornek.map(o => `<tr><td lang="ar">${esc(o[0])}</td><td>${esc(o[1] || '')}</td></tr>`).join('')}</table>` : ''}
-    ${(s.p || []).map((p, j) => `<div class="mp ${s.tr && s.tr[j] ? 'tk' : ''} ${trA ? 'ac' : ''} ${s.pt ? (s.pt[j] === 'm' ? 'mtn' : 'srh') : ''}">${s.pt && s.pt[j] === 'm' ? `<span class="etk">Matn · متن</span>` : ''}${!s.pt || s.pt[j] === 'm' ? `<button class="sesb" data-ses="${i}.${j}" aria-label="Sesli oku">🔊</button>` : ''}${pasaj(p, !!s.pt).map(x => `<p class="mt" lang="ar">${esc(x)}</p>`).join('')}${s.tr && s.tr[j] ? `<p class="mtr">${esc(s.tr[j])}</p>` : ''}</div>`).join('')}
+    ${(s.p || []).map((p, j) => `<div class="mp ${s.tr && s.tr[j] ? 'tk' : ''} ${trA ? 'ac' : ''} ${s.pt ? (s.pt[j] === 'm' ? 'mtn' : 'srh') : ''}">${s.pt && s.pt[j] === 'm' ? `<span class="etk">Matn · متن</span>` : ''}${!s.pt || s.pt[j] === 'm' ? `<button class="sesb" data-ses="${i}.${j}" aria-label="Sesli oku">🔊</button>` : ''}${pasaj(p, !!s.pt).map(x => `<p class="mt" lang="ar">${esc(x)}</p>`).join('')}${s.tr && s.tr[j] ? `<p class="mtr">${esc(s.tr[j])}</p>` : ''}</div>${SB[i] && SB[i][j] ? serhHtml(SB[i][j]) : ''}`).join('')}
     <div class="sf">${'speechSynthesis' in window ? `<button class="btn sm" data-sesb="${i}">🔊 Bölümü dinle</button> ` : ''}<button class="btn sm ${ok[id + '#' + i] ? 'on' : ''}" data-ok="${i}">${ok[id + '#' + i] ? '✓ Okundu' : 'Okudum'}</button>${K.sorular && K.sorular.some(q => q.b === i) ? ` <a class="btn sm" href="#" data-bq="${i}">Bu bâbtan sorular</a>` : ''} <a class="lnk" target="_blank" rel="noopener" href="${bugLink(id + ' bâb ' + (i + 1), s.tr_b || s.b)}">Hata bildir</a></div></section>`;
   V.innerHTML = bar(b ? b.ad : K.baslik, '/kitap/' + id) + `<div class="wrap">
     <div class="kbaslik"><div lang="ar">${esc(K.baslik)}</div><details class="kkay"><summary>Kaynak hakkında</summary><small>${esc(K.tur === 'serh' ? K.kaynak + ' · Altın çerçeveli kısımlar matn, altındakiler şerhtir' : K.tur === 'ders' ? 'Ders notu' : 'Matn: ' + K.kaynak)}${K.tr_kaynak ? ' · ' + esc(K.tr_kaynak) : ''}</small></details></div>
