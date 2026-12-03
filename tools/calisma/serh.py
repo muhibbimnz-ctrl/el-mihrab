@@ -9,10 +9,13 @@ Biçim:
   th: kelime | aslî | zâid | bâb | kısım | not
   tb: başlık          ardından "| a | b | c" satırları (ilk satır başlık)
   kt: madde           kontrol bekleyen bilgi
+  ir: [s:a |] cümle   (nahiv) tam i‘râb edilecek cümle; künye varsa Kur’an (irab.py morph ile denetler)
+  i:  kelime | görevi | i‘râbı | alâmeti | âmili [| not]   (ir: altındaki her kelime/parça)
   #  yorum
 Kitaplarda her paragrafın şerhi olup olmadığı denetlenir.
 """
 import json, sys, os, re
+NAHIV = {'avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'serhkatr', 'tatbik'}
 K = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../')
 
 def oku(yollar):
@@ -27,13 +30,21 @@ def oku(yollar):
             if s.startswith('|'):
                 if tb is None: raise SystemExit(f'{yol}:{n}: tb: başlığı yok')
                 tb['t'].append([c.strip() for c in s.strip('|').split('|')]); continue
-            m = re.match(r'(k|kd|is|th|tb|kt):\s*(.*)', s)
+            m = re.match(r'(k|kd|is|th|tb|kt|ir|i):\s*(.*)', s)
             if not m: raise SystemExit(f'{yol}:{n}: tanınmayan satır: {s[:60]}')
             t, v = m.groups()
             if t == 'th':
                 p = [x.strip() for x in v.split('|')]
                 if len(p) < 5: raise SystemExit(f'{yol}:{n}: th en az 5 alan ister')
                 cur.setdefault('th', []).append(p[:6])
+            elif t == 'ir':
+                q = re.match(r'(\d+:\d+)\s*\|\s*(.*)', v)
+                cur.setdefault('ir', []).append({'c': q.group(2) if q else v, 'q': q.group(1) if q else None, 'k': []}); tb = None
+            elif t == 'i':
+                if not cur.get('ir'): raise SystemExit(f'{yol}:{n}: i: satırından önce ir: yok')
+                p = [x.strip() for x in v.split('|')]
+                if len(p) < 5: raise SystemExit(f'{yol}:{n}: i: en az 5 alan ister (kelime|görev|i‘râb|alâmet|âmil)')
+                cur['ir'][-1]['k'].append(p[:6])
             elif t == 'tb':
                 tb = {'b': v, 't': []}; cur.setdefault('tb', []).append(tb)
             else:
@@ -49,16 +60,27 @@ def oku(yollar):
 if __name__ == '__main__':
     id_, yollar = sys.argv[1], sys.argv[2:]
     D = oku(yollar)
+    if any(S.get('ir') for S in D.values()):
+        import irab
+        U, nq = irab.denetle([(f'{k}#{i}', C) for k, S in D.items() for i, C in enumerate(S.get('ir', []))])
+        print(f'i‘râb denetimi: {sum(len(S.get("ir", [])) for S in D.values())} cümle, {nq} Kur’an; {len(U)} uyarı')
+        for u in U: print('  ⚠', u)
     if id_ == 'emsile':
         out = D
     else:
         B = json.load(open(f'{K}data/kitap/{id_}.json', encoding='utf8'))['bolumler']
         out = {'b': [[None] * len(b['p']) for b in B]}
+        if id_ in NAHIV: out['tur'] = 'nahiv'
         for k, S in D.items():
             bi, pi = map(int, k.split('.'))
             out['b'][bi][pi] = S
         eks = [f'{i}.{j}' for i, b in enumerate(out['b']) for j, x in enumerate(b) if x is None]
         if eks: print('Şerhi olmayan paragraflar:', ' '.join(eks))
+    if any(S.get('ir') for S in D.values()):
+        import kuran
+        for S in D.values():
+            for C in S.get('ir', []):
+                if C['q']: a, b = map(int, C['q'].split(':')); C['qa'] = f'{kuran.SURE[a]} {a}/{b}'
     os.makedirs(f'{K}data/kitap/serh', exist_ok=True)
     json.dump(out, open(f'{K}data/kitap/serh/{id_}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     n = len(D); print(f'{id_}: {n} şerh, {os.path.getsize(f"{K}data/kitap/serh/{id_}.json") // 1024} KB')

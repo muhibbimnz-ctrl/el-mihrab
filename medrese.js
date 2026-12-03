@@ -399,7 +399,7 @@ function kitap(id){
    etkinlik tipleri: bilgi · tablo · bosluk · sec · dy · eslestir · cekim · acik
    tabloda ve boşlukta cevap "?cevap|başka doğru" biçiminde
    ====================================================================== */
-const CALISMA = ['emsile', 'bina', 'maksud', 'izzi'];
+const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil'];
 const CP = {};
 const calYukle = id => CP[id] || (CP[id] = getJSON(`data/kitap/calisma/${id}.json`, j => Array.isArray(j.uniteler)).catch(e => { delete CP[id]; throw e }));
 const HAR = /[ً-ْٰـ]/g;
@@ -414,13 +414,16 @@ const calSkor = () => LS.get('medrese.calisma', {});
    S: k konu izahı · kd kâideler · is istisna ve şâzlar · th kelime tahlilleri [kelime, aslî, zâid, bâb, kısım, not] · tb tablolar [{b,t}] · kt kontrol bekleyen notlar */
 const SRH = {}, SRV = {};
 const serhYukle = id => SRH[id] || (SRH[id] = getJSON(`data/kitap/serh/${id}.json`).then(j => (SRV[id] = j)).catch(e => { delete SRH[id]; return null }));
-function serhHtml(S, bas){
+/* nahiv şerhinde S.ir: [{c: cümle, q: "s:a", qa: "Bakara 2/195", k: [[kelime, görev, i‘râb, alâmet, âmil, not]]}] */
+const irabHtml = C => `<div class="srh-ir"><p class="srh-irc"><span lang="ar" class="cal-ar">${esc(C.c)}</span>${C.qa ? ` <small>(${esc(C.qa)})</small>` : ''}</p><ol class="irb">${C.k.map(([k, g, i, a, m, n]) => `<li><span lang="ar" class="cal-ar">${esc(k)}</span><div><b>${calMetin(g)}</b> · ${calMetin(i)}${a && a !== '—' ? ` · <i>${calMetin(a)}</i>` : ''}${m && m !== '—' ? `<small>Âmili: ${calMetin(m)}</small>` : ''}${n ? `<small>${calMetin(n)}</small>` : ''}</div></li>`).join('')}</ol></div>`;
+function serhHtml(S, bas, tur){
   if(!S) return '';
-  const h = t => `<h4>${t}</h4>`;
-  return `<details class="serh" onclick="event.stopPropagation()"><summary>${bas || 'Şerh · Konu izahı ve sarf kâideleri'}</summary><div class="serh-i">
+  const h = t => `<h4>${t}</h4>`, nh = tur === 'nahiv';
+  return `<details class="serh" onclick="event.stopPropagation()"><summary>${bas || (nh ? 'Şerh · Konu izahı, nahiv kâideleri ve i‘râb' : 'Şerh · Konu izahı ve sarf kâideleri')}</summary><div class="serh-i">
    ${S.k && S.k.length ? h('Konu izahı ve müellifin maksadı') + S.k.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
-   ${S.kd && S.kd.length ? h('Sarf kâideleri') + `<ol class="srh-kd">${S.kd.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
-   ${S.is && S.is.length ? h('İstisnalar ve şâzlar') + S.is.map(k => `<div class="cal-kd ist">${calMetin(k)}</div>`).join('') : ''}
+   ${S.kd && S.kd.length ? h(nh ? 'Nahiv kâideleri' : 'Sarf kâideleri') + `<ol class="srh-kd">${S.kd.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
+   ${S.is && S.is.length ? h(nh ? 'İstisnalar, ihtilaflar ve şâzlar' : 'İstisnalar ve şâzlar') + S.is.map(k => `<div class="cal-kd ist">${calMetin(k)}</div>`).join('') : ''}
+   ${S.ir && S.ir.length ? h('Tam i‘râb') + S.ir.map(irabHtml).join('') : ''}
    ${S.th && S.th.length ? h('Kelime tahlilleri') + `<div class="srh-th">${S.th.map(([k, as, z, b, q, n]) => `<div><span lang="ar" class="cal-ar">${esc(k)}</span><dl><dt>Aslî harfler</dt><dd>${arS(as || '—')}</dd><dt>Zâid harfler</dt><dd>${calMetin(z || 'yok')}</dd><dt>Bâb</dt><dd>${calMetin(b || '—')}</dd><dt>Kısım</dt><dd>${calMetin(q || '—')}</dd></dl>${n ? `<p>${calMetin(n)}</p>` : ''}</div>`).join('')}</div>` : ''}
    ${(S.tb || []).map(T => h(esc(T.b || 'Karşılaştırma tablosu')) + calTablo(T.t, false)).join('')}
    ${(S.kt || []).map(k => `<div class="srh-kt">⚑ <b>Kontrol bekliyor:</b> ${calMetin(k)}</div>`).join('')}
@@ -804,7 +807,7 @@ async function kitapOku(id, bi){
   const sec = (s, i) => `<section class="sec" id="b-${i}"><h3><span class="kt">${esc(s.tr_b || '')}</span><span lang="ar">${esc(s.b || '')}</span></h3>
     ${s.n ? `<div class="dn">${s.n.map(x => `<p>${x}</p>`).join('')}</div>` : ''}
     ${s.ornek && s.ornek.length ? `<table class="orn">${s.ornek.map(o => `<tr><td lang="ar">${esc(o[0])}</td><td>${esc(o[1] || '')}</td></tr>`).join('')}</table>` : ''}
-    ${(s.p || []).map((p, j) => `<div class="mp ${s.tr && s.tr[j] ? 'tk' : ''} ${trA ? 'ac' : ''} ${s.pt ? (s.pt[j] === 'm' ? 'mtn' : 'srh') : ''}">${s.pt && s.pt[j] === 'm' ? `<span class="etk">Matn · متن</span>` : ''}${!s.pt || s.pt[j] === 'm' ? `<button class="sesb" data-ses="${i}.${j}" aria-label="Sesli oku">🔊</button>` : ''}${pasaj(p, !!s.pt).map(x => `<p class="mt" lang="ar">${esc(x)}</p>`).join('')}${s.tr && s.tr[j] ? `<p class="mtr">${esc(s.tr[j])}</p>` : ''}</div>${SB[i] && SB[i][j] ? serhHtml(SB[i][j]) : ''}`).join('')}
+    ${(s.p || []).map((p, j) => `<div class="mp ${s.tr && s.tr[j] ? 'tk' : ''} ${trA ? 'ac' : ''} ${s.pt ? (s.pt[j] === 'm' ? 'mtn' : 'srh') : ''}">${s.pt && s.pt[j] === 'm' ? `<span class="etk">Matn · متن</span>` : ''}${!s.pt || s.pt[j] === 'm' ? `<button class="sesb" data-ses="${i}.${j}" aria-label="Sesli oku">🔊</button>` : ''}${pasaj(p, !!s.pt).map(x => `<p class="mt" lang="ar">${esc(x)}</p>`).join('')}${s.tr && s.tr[j] ? `<p class="mtr">${esc(s.tr[j])}</p>` : ''}</div>${SB[i] && SB[i][j] ? serhHtml(SB[i][j], '', SR.tur) : ''}`).join('')}
     <div class="sf">${'speechSynthesis' in window ? `<button class="btn sm" data-sesb="${i}">🔊 Bölümü dinle</button> ` : ''}<button class="btn sm ${ok[id + '#' + i] ? 'on' : ''}" data-ok="${i}">${ok[id + '#' + i] ? '✓ Okundu' : 'Okudum'}</button>${K.sorular && K.sorular.some(q => q.b === i) ? ` <a class="btn sm" href="#" data-bq="${i}">Bu bâbtan sorular</a>` : ''} <a class="lnk" target="_blank" rel="noopener" href="${bugLink(id + ' bâb ' + (i + 1), s.tr_b || s.b)}">Hata bildir</a></div></section>`;
   V.innerHTML = bar(b ? b.ad : K.baslik, '/kitap/' + id) + `<div class="wrap">
     <div class="kbaslik"><div lang="ar">${esc(K.baslik)}</div><details class="kkay"><summary>Kaynak hakkında</summary><small>${esc(K.tur === 'serh' ? K.kaynak + ' · Altın çerçeveli kısımlar matn, altındakiler şerhtir' : K.tur === 'ders' ? 'Ders notu' : 'Matn: ' + K.kaynak)}${K.tr_kaynak ? ' · ' + esc(K.tr_kaynak) : ''}</small></details></div>
