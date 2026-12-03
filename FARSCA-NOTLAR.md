@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-06.
-**Kaldığım yer:** sıradaki ünite **b1-07 (Şiraz — ilgi cümlesi «که» + را'lı ve را'sız yan cümleler)**.
+Hazır olan: a1-01, b1-01 … b1-07.
+**Kaldığım yer:** sıradaki ünite **b1-08 (İran Mimarisi — belirleyici ـی + «که»: «شهری که …» · «جایی که»)**. Not: b1-07'de ـی + که temel olarak anlatıldı; b1-08 «جایی که، وقتی که، همان … که، آنچه» gibi kalıplara ağırlık versin.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -48,6 +48,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 
 - 2026-12-04: B1-05 İş Başvurusu (ماضی التزامی) yazıldı ve yayınlandı. Hikâyede Hamid Tebriz'deki halı şirketinden mülakat daveti alıyor; b1-06 (Mülakat) bu hikâyeyi sürdürebilir.
 - 2026-12-04: B1-06 Mülakat (gerçek dışı koşul, کاش) yazıldı ve yayınlandı. Hamid'in hikâyesi bitti: işe alındı.
+- 2026-12-04: B1-07 Şiraz (ilgi cümlesi, را'nın yeri, geri dönüş zamiri) yazıldı ve yayınlandı. Şah Çerağ'ın ayna işçiliği geçti; b1-08'de آینه~کاری, کاشی, گنبد hedef kelime olabilir.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
