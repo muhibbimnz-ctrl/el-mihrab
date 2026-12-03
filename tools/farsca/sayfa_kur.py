@@ -44,6 +44,30 @@ body.okk .okn{display:none!important}
 .tan .fa{font-size:16px;color:var(--ink2)}
 .hk{padding:0 5px}
 @media(min-width:900px){.en.fa{font-size:22px}.par p.fa{font-size:22.5px}}
+/* ---- sade görünüm (2026-12) ---- */
+body{font-size:15px}
+main,.ic,.sek .ib{max-width:1200px}
+main{padding:10px 6px calc(30px + env(safe-area-inset-bottom,0px))}
+.kart{padding:12px 12px!important;border-radius:14px;margin-bottom:10px}
+.par{padding:10px;border-radius:12px}
+.ic{padding:6px 8px 4px}
+.r2,.mrk p,.rozet,.xp{display:none!important}
+.mrk h1{font-size:17px}
+.sek{padding-top:4px;padding-bottom:4px}
+.sek button{font-size:12.5px!important;padding:6px 10px!important}
+.db{font-size:12px}
+.en.fa{font-size:18px;line-height:1.7}
+.okn{font-size:12.5px}
+.soru .k.fa{font-size:17px}
+.sec.fa button,.opt.fa{font-size:16px}
+.esl button.fa{font-size:15px}
+.par p.fa{font-size:18px;line-height:2}
+.blok{font-size:16px}
+.kel .w{font-size:21px}
+.svb{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:11px 12px;margin-top:6px;border-radius:12px;border:1px solid var(--cizgi);background:var(--alt);font-weight:800;font-size:14px;color:var(--ink)}
+.svb.on{background:var(--ind);color:var(--uz)}
+.svl{display:none;padding:4px 0 6px}.svl.on{display:block}
+.svl .ul p{display:none}
 """
 out = BAS + css + EK + "</style>\n" + govde
 open(os.path.join(KOK, "farsca-unite.html"), "w", encoding="utf-8").write(out)

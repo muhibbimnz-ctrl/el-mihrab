@@ -266,6 +266,30 @@ body.okk .okn{display:none!important}
 .tan .fa{font-size:16px;color:var(--ink2)}
 .hk{padding:0 5px}
 @media(min-width:900px){.en.fa{font-size:22px}.par p.fa{font-size:22.5px}}
+/* ---- sade görünüm (2026-12) ---- */
+body{font-size:15px}
+main,.ic,.sek .ib{max-width:1200px}
+main{padding:10px 6px calc(30px + env(safe-area-inset-bottom,0px))}
+.kart{padding:12px 12px!important;border-radius:14px;margin-bottom:10px}
+.par{padding:10px;border-radius:12px}
+.ic{padding:6px 8px 4px}
+.r2,.mrk p,.rozet,.xp{display:none!important}
+.mrk h1{font-size:17px}
+.sek{padding-top:4px;padding-bottom:4px}
+.sek button{font-size:12.5px!important;padding:6px 10px!important}
+.db{font-size:12px}
+.en.fa{font-size:18px;line-height:1.7}
+.okn{font-size:12.5px}
+.soru .k.fa{font-size:17px}
+.sec.fa button,.opt.fa{font-size:16px}
+.esl button.fa{font-size:15px}
+.par p.fa{font-size:18px;line-height:2}
+.blok{font-size:16px}
+.kel .w{font-size:21px}
+.svb{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:11px 12px;margin-top:6px;border-radius:12px;border:1px solid var(--cizgi);background:var(--alt);font-weight:800;font-size:14px;color:var(--ink)}
+.svb.on{background:var(--ind);color:var(--uz)}
+.svl{display:none;padding:4px 0 6px}.svl.on{display:block}
+.svl .ul p{display:none}
 </style>
 </head>
 <body>
@@ -371,15 +395,17 @@ $('#penK').onclick=kapat;$('#pen').onclick=function(e){if(e.target.id==='pen')ka
 function kapat(){$('#pen').classList.remove('on');dur()}
 function pencere(bas,ic){$('#penB').innerHTML=bas;$('#penI').innerHTML=ic;$('#pen').classList.add('on');$('#penI').scrollTop=0}
 function haritaAc(){
- var u=unite(UID),sv=u?u.seviye:H.seviyeler[0].id,acik=H.uniteler.filter(acikMi).length,h='<div class="bslk2">'+H.seviyeler.length+' seviyelik yol haritası ('+H.uniteler.length+' ünite · '+acik+' tanesi açık)</div><div class="sv">';
- H.seviyeler.forEach(function(s){h+='<div class="'+(s.id===sv?'on':'')+'"><b>'+esc(s.id)+' • '+esc(s.ad)+' <span class="fa" style="font-weight:600">'+esc(s.fa||'')+'</span></b><p>'+esc(s.aciklama)+'</p></div>'});
- h+='</div>';
- if(H.not)h+='<div class="gnot" style="margin-top:10px">'+H.not+'</div>';
+ var u=unite(UID),sv=u?u.seviye:H.seviyeler[0].id,h='';
  H.seviyeler.forEach(function(s){var L=H.uniteler.filter(function(x){return x.seviye===s.id});if(!L.length)return;
-  h+='<div class="bslk2">'+esc(s.id)+' ('+esc(s.ad)+') — '+L.length+' ünite</div>';
+  var on=s.id===sv,n=L.filter(acikMi).length;
+  h+='<button class="svb'+(on?' on':'')+'" data-sv="'+esc(s.id)+'"><span>'+esc(s.id)+' • '+esc(s.ad)+'</span><span style="font-size:12px;opacity:.85">'+n+'/'+L.length+' açık '+(on?'▴':'▾')+'</span></button><div class="svl'+(on?' on':'')+'" data-svl="'+esc(s.id)+'">';
   L.forEach(function(x){var ak=x.id===UID,ac=acikMi(x),bt=(S.d[x.id]||{})._bitti;
-   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>Ünite '+x.no+': '+esc(x.ad)+(x.fa?' · <span class="fa">'+esc(x.fa)+'</span>':'')+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Hazırlanıyor')+'</span></button>'})});
- pencere('<div class="bol">Elifbâ’dan C2’ye müfredat haritası</div><h3 class="d" style="margin:2px 0 0">'+H.seviyeler.length+' Seviye &amp; Ünite Planı</h3>',h);
+   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>'+x.no+'. '+esc(x.ad)+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Yakında')+'</span></button>'});
+  h+='</div>'});
+ pencere('<h3 class="d" style="margin:0">Seviyeler</h3>',h);
+ $$('#penI [data-sv]').forEach(function(b){b.onclick=function(){var id=b.dataset.sv,l=$('#penI [data-svl="'+id+'"]'),ac=!l.classList.contains('on');
+  $$('#penI .svl').forEach(function(x){x.classList.remove('on')});$$('#penI .svb').forEach(function(x){x.classList.remove('on')});
+  if(ac){l.classList.add('on');b.classList.add('on')}}});
  $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=unite(b.dataset.u);if(!acikMi(x)){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}});
 }
 

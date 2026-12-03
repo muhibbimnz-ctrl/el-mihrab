@@ -103,15 +103,17 @@ $('#penK').onclick=kapat;$('#pen').onclick=function(e){if(e.target.id==='pen')ka
 function kapat(){$('#pen').classList.remove('on');dur()}
 function pencere(bas,ic){$('#penB').innerHTML=bas;$('#penI').innerHTML=ic;$('#pen').classList.add('on');$('#penI').scrollTop=0}
 function haritaAc(){
- var u=unite(UID),sv=u?u.seviye:H.seviyeler[0].id,acik=H.uniteler.filter(acikMi).length,h='<div class="bslk2">'+H.seviyeler.length+' seviyelik yol haritası ('+H.uniteler.length+' ünite · '+acik+' tanesi açık)</div><div class="sv">';
- H.seviyeler.forEach(function(s){h+='<div class="'+(s.id===sv?'on':'')+'"><b>'+esc(s.id)+' • '+esc(s.ad)+' <span class="fa" style="font-weight:600">'+esc(s.fa||'')+'</span></b><p>'+esc(s.aciklama)+'</p></div>'});
- h+='</div>';
- if(H.not)h+='<div class="gnot" style="margin-top:10px">'+H.not+'</div>';
+ var u=unite(UID),sv=u?u.seviye:H.seviyeler[0].id,h='';
  H.seviyeler.forEach(function(s){var L=H.uniteler.filter(function(x){return x.seviye===s.id});if(!L.length)return;
-  h+='<div class="bslk2">'+esc(s.id)+' ('+esc(s.ad)+') — '+L.length+' ünite</div>';
+  var on=s.id===sv,n=L.filter(acikMi).length;
+  h+='<button class="svb'+(on?' on':'')+'" data-sv="'+esc(s.id)+'"><span>'+esc(s.id)+' • '+esc(s.ad)+'</span><span style="font-size:12px;opacity:.85">'+n+'/'+L.length+' açık '+(on?'▴':'▾')+'</span></button><div class="svl'+(on?' on':'')+'" data-svl="'+esc(s.id)+'">';
   L.forEach(function(x){var ak=x.id===UID,ac=acikMi(x),bt=(S.d[x.id]||{})._bitti;
-   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>Ünite '+x.no+': '+esc(x.ad)+(x.fa?' · <span class="fa">'+esc(x.fa)+'</span>':'')+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Hazırlanıyor')+'</span></button>'})});
- pencere('<div class="bol">Elifbâ’dan C2’ye müfredat haritası</div><h3 class="d" style="margin:2px 0 0">'+H.seviyeler.length+' Seviye &amp; Ünite Planı</h3>',h);
+   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>'+x.no+'. '+esc(x.ad)+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Yakında')+'</span></button>'});
+  h+='</div>'});
+ pencere('<h3 class="d" style="margin:0">Seviyeler</h3>',h);
+ $$('#penI [data-sv]').forEach(function(b){b.onclick=function(){var id=b.dataset.sv,l=$('#penI [data-svl="'+id+'"]'),ac=!l.classList.contains('on');
+  $$('#penI .svl').forEach(function(x){x.classList.remove('on')});$$('#penI .svb').forEach(function(x){x.classList.remove('on')});
+  if(ac){l.classList.add('on');b.classList.add('on')}}});
  $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=unite(b.dataset.u);if(!acikMi(x)){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}});
 }
 
