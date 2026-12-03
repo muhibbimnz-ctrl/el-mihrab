@@ -83,6 +83,7 @@ def kuran(C, yer):
         if j < 0: U.append(f'{yer}: «{kel}» âyette sırayla bulunamadı'); continue
         p = j + len(w)
         cov = sorted(set(idx[st:p])); h = hal(ir)
+        if len(cov) > 1 and idx[st:p].count(cov[0]) == 1 and len(sk(segs[cov[0]][0][0])) > 1: cov = cov[1:]
         if 'morph verisi' in (k[5] if len(k) > 5 else '').lower(): continue
         got = None; fiil = False
         for si in cov:
