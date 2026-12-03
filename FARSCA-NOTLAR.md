@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-12.
-**Kaldığım yer:** sıradaki ünite **b1-13 (Eğitim Sistemi — sebep: چون، زیرا، به خاطرِ، از آنجا که)**.
+Hazır olan: a1-01, b1-01 … b1-13.
+**Kaldığım yer:** sıradaki ünite **b1-14 (Sınav Dönemi — sonuç: بنابراین، پس، در نتیجه، به همین دلیل)**. Not: کنکور, رتبه, رشته b1-13'te hedef kelime oldu; b1-14'te نمره، تقلب، مرور gibi kelimeler kullanılabilir.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -54,6 +54,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-04: B1-10 Misafirlik (konuşma dili 1: ân→un, kısalan fiiller, -ad→-e, -id→-in, -and→-an, یک→یه) yazıldı ve yayınlandı. Diyaloglar konuşma dilinde, hikâye anlatımı yazı dilinde (alıntılar konuşma dilinde). Konuşma dilinde kısa fiiller bitişik: میرم، میاد، میگه، میشه.
 - 2026-12-04: B1-11 Sokakta Konuşma Dili (را→رو/ـو، است→ـه، ek zamirler -un, اگه، برا، باهم، منم) yazıldı ve yayınlandı. Hikâye: Zeynep Tahran sokaklarında.
 - 2026-12-04: B1-12 Çayhanede (deyimler 1: سر زدن، سر درآوردن، دست به کار شدن، جا خوردن، گرم گرفتن، ek zamirli deyimler) yazıldı ve yayınlandı. Deyimler hedef kelime yapıldı; çekimli biçimleri `bicim`de tam yazılmalı (ör. «سر می~زند»).
+- 2026-12-04: B1-13 Eğitim Sistemi (چون، زیرا، به خاطرِ، به دلیلِ، از آنجا که، برای اینکه) yazıldı ve yayınlandı. Hikâye: Kirmanlı Nergis öğretmenliği seçiyor.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
