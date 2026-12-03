@@ -1,0 +1,50 @@
+# farsca-unite.html'i kurar: ingilizce-unite.html'in CSS'i (ortak görünüm) + Farsça ekleri + tools/farsca/_govde.html
+# Kullanım: python3 tools/farsca/sayfa_kur.py   (İngilizce sayfanın görünümü değişirse yeniden çalıştır)
+import os, re
+KOK = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+en = open(os.path.join(KOK, "ingilizce-unite.html"), encoding="utf-8").read()
+css = re.search(r"<style>(.*?)</style>", en, re.S).group(1)
+govde = open(os.path.join(KOK, "tools/farsca/_govde.html"), encoding="utf-8").read().split("\n", 1)[1]
+
+BAS = """<!DOCTYPE html>
+<html lang="tr"><head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Âmûzeş · Farsça Dersler (Elifbâ–C2) · el-Mihrâb</title>
+<meta name="description" content="Sıfırdan C2'ye Farsça: alfabe, dilbilgisi, sesli diyaloglar, okuma, sıfır klavye cümle kurma, her ünitede 20 kelime ve uzun hikâye.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141B1D" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>"""
+
+EK = """
+/* ---- Farsça ekleri ---- */
+.fa{font-family:Vazirmatn,"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;direction:rtl;unicode-bidi:isolate}
+div.fa,p.fa{text-align:right}
+.en.fa{font-size:21px;line-height:1.75;font-weight:600}
+.okn{display:block;font-size:14px;color:var(--ind);font-style:italic;margin-top:2px;letter-spacing:.01em}
+body.okk .okn{display:none!important}
+.cum .no{float:left;margin-top:4px}
+.soru .k.fa{font-size:20px;line-height:1.9;justify-content:flex-start}
+.sec.fa button,.opt.fa{font-size:18px;line-height:1.6}
+.opt.fa{text-align:right}
+.esl button.fa{font-size:17px;text-align:right;line-height:1.6}
+.par p.fa{font-size:21px;line-height:2.15;text-align:justify}
+.alan.fa,.sec.fa{direction:rtl}
+.alan.fa:empty::before{direction:ltr}
+.blok{font-family:Vazirmatn,"Noto Naskh Arabic",Tahoma,sans-serif;font-size:18px}
+.kel .w{font-size:25px}
+.kel .no{font-size:14px}
+.ornk .e.fa{font-size:19px;line-height:1.8}
+.ykart b.fa{font-size:19px}
+.wk .w{font-size:30px}
+.tan .fa{font-size:16px;color:var(--ink2)}
+.hk{padding:0 5px}
+@media(min-width:900px){.en.fa{font-size:22px}.par p.fa{font-size:22.5px}}
+"""
+out = BAS + css + EK + "</style>\n" + govde
+open(os.path.join(KOK, "farsca-unite.html"), "w", encoding="utf-8").write(out)
+print("farsca-unite.html yazıldı:", len(out), "bayt")

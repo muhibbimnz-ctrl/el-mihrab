@@ -1,0 +1,273 @@
+<!-- tools/farsca/sayfa_kur.py bu parçayı ingilizce-unite.html'in CSS'iyle birleştirip farsca-unite.html'i yazar -->
+</head>
+<body>
+<header>
+ <div class="ic">
+  <div class="r1">
+   <div class="mrk">
+    <a class="geri" href="diller.html" aria-label="Geri">‹</a>
+    <div class="logo fa" style="font-size:20px;direction:rtl">آ</div>
+    <div><h1 class="d">Âmûzeş <span class="fa" style="font-weight:700;color:var(--ind)">آموزش</span> <span class="rozet">Sıfır Klavye</span></h1><p>Elifbâ’dan C2’ye 8 seviye · diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
+   </div>
+   <div class="dug">
+    <button class="db tr" id="trB"><span>TR Çeviri: Açık</span></button>
+    <button class="db" id="okB">🔤 <span>Okunuş: Açık</span></button>
+    <button class="db" id="hizB">🐢 <span>1.0x Normal</span></button>
+    <button class="db hr" id="harB">🗺️ <span id="unAd">Elifbâ • Ünite 1</span> ▾</button>
+    <span class="db xp">⚡ <span id="xp">0</span> XP</span>
+   </div>
+  </div>
+  <div class="r2"><span>Ünite ilerlemesi:</span><div class="bar"><i id="bar"></i></div><span id="yuz">0%</span></div>
+ </div>
+</header>
+<nav class="sek" id="sek"><div class="ib">
+   <button data-s="1">1. Giriş &amp; Dilbilgisi</button><button data-s="2">2. Günlük Konuşma</button><button data-s="3">3. Okuma &amp; Cümle Kurma</button><button data-s="4">4. 20 Hedef Kelime</button><button data-s="5">5. Hikâye Atölyesi</button>
+  </div></nav>
+<main id="m"><div class="yuk">Yükleniyor…</div></main>
+<div class="pen" id="pen"><div class="pk"><div class="pb"><div id="penB"></div><button class="kap" id="penK">✕</button></div><div class="pi" id="penI"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+'use strict';
+var KEY='fa.ders.v1',S={},KOK='data/farsca-ders/';
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
+S.xp=S.xp||0;S.d=S.d||{};S.og=S.og||{};if(S.tr==null)S.tr=true;if(S.ok==null)S.ok=true;S.hz=S.hz||1;
+function kaydet(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var H=null,U=null,UID=null,SEK=1,m=$('#m');
+
+/* ---------- Ses ----------
+   Sıra: cihazda Farsça (fa-IR) ses varsa o; yoksa internet sesi (api/ses: Dilara kadın, Farid erkek).
+   iPhone'da ve çoğu telefonda Farsça cihaz sesi yoktur; o zaman metin cihaz motoruna gönderilmez. */
+var sy=window.speechSynthesis||null,ses=[],tok=0,calan=null,AU=null;
+function sesYukle(){if(!sy)return;var v=[];try{v=sy.getVoices()||[]}catch(e){}
+ ses=v.filter(function(x){return/^fa([-_]|$)/i.test(x.lang)||/persian|farsi|dilara|farid/i.test(x.name)})}
+if(sy){sesYukle();try{sy.addEventListener('voiceschanged',sesYukle)}catch(e){sy.onvoiceschanged=sesYukle}[500,1500,4000].forEach(function(t){setTimeout(sesYukle,t)})}
+function dur(){tok++;if(sy)try{sy.cancel()}catch(e){}if(AU){AU.onended=AU.onerror=null;try{AU.pause()}catch(e){}}
+ if(calan){calan.classList.remove('cal');var l=calan.getAttribute('data-l');if(l)calan.innerHTML=l;calan=null}}
+function bitti(btn){if(btn&&calan===btn)dur()}
+function parcala(t){t=String(t).replace(/\s+/g,' ').trim();if(t.length<=280)return t?[t]:[];
+ var c=t.match(/[^.!?؟؛…]+[.!?؟؛…»"]*\s*/g)||[t],o=[],b='';
+ c.forEach(function(s){while(s.length>280){var k=s.lastIndexOf('،',280);if(k<80)k=s.lastIndexOf(' ',280);if(k<1)k=280;if(b){o.push(b.trim());b=''}o.push(s.slice(0,k+1).trim());s=s.slice(k+1)}
+  if((b+s).length>280){o.push(b.trim());b=s}else b+=s});
+ if(b.trim())o.push(b.trim());return o.filter(Boolean)}
+function oku(liste,btn,sesNo){ /* liste: [metin] veya [[metin,sesNo]] */
+ if(btn&&btn===calan){dur();return}
+ dur();var t=++tok;
+ if(btn){calan=btn;btn.setAttribute('data-l',btn.innerHTML);btn.classList.add('cal');btn.innerHTML='■ Durdur'}
+ var q=liste.map(function(x){return Array.isArray(x)?{t:x[0],s:x[1]||0}:{t:x,s:sesNo||0}}).filter(function(x){return String(x.t).trim()});
+ if(ses.length&&sy){var i=0;(function sira(){if(t!==tok)return;if(i>=q.length){bitti(btn);return}
+   var x=q[i++],u=new SpeechSynthesisUtterance(x.t);u.lang='fa-IR';u.rate=S.hz*0.9;u.voice=ses[x.s%2&&ses.length>1?1:0];u.lang=u.voice.lang;if(x.s%2&&ses.length<2)u.pitch=0.8;
+   u.onend=function(){setTimeout(sira,250)};u.onerror=function(){if(t===tok)setTimeout(sira,50)};sy.speak(u)})();return}
+ /* internet sesi */
+ var p=[];q.forEach(function(x){parcala(x.t).forEach(function(c){p.push({t:c,v:x.s%2?'m':'f'})})});
+ if(!AU){AU=new Audio();AU.preload='auto'}
+ var a=AU,j=0,oldu=false;
+ function url(x){return 'api/ses?v='+x.v+'&t='+encodeURIComponent(x.t)}
+ (function cal(){if(t!==tok)return;if(j>=p.length){bitti(btn);return}var x=p[j];
+  a.onended=function(){if(t!==tok)return;oldu=true;j++;setTimeout(cal,200)};
+  a.onerror=function(){if(t!==tok)return;if(!oldu){dur();toast(navigator.onLine===false?'Farsça ses için internet gerekli':'Farsça ses şu an alınamadı');return}j++;cal()};
+  a.src=url(x);a.defaultPlaybackRate=a.playbackRate=S.hz;
+  var pr=a.play();if(pr&&pr.catch)pr.catch(function(e){if(t===tok&&e&&e.name==='NotAllowedError'){dur();toast('Dinle düğmesine bir kez daha dokun')}});
+  if(p[j+1])fetch(url(p[j+1])).catch(function(){})})();
+}
+function dBtn(metin,etk){return '<button class="dinle" data-ok="'+esc(metin)+'">🔊 '+(etk||'Dinle')+'</button>'}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-ok]');if(b){oku([b.getAttribute('data-ok')],b);}});
+
+/* ---------- Yardımcılar ---------- */
+function karis(a,tohum){var r=a.slice(),s=tohum||7;for(var i=r.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=r[i];r[i]=r[j];r[j]=t}return r}
+function hash(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)+1}
+function toast(t){var x=$('#toast');x.textContent=t;x.classList.add('on');clearTimeout(x._t);x._t=setTimeout(function(){x.classList.remove('on')},2000)}
+function fa(t,cls){return '<span class="fa'+(cls?' '+cls:'')+'" dir="rtl">'+esc(t)+'</span>'}
+function okn(t){return t?'<span class="okn" dir="ltr">'+esc(t)+'</span>':''}
+function D(){return S.d[UID]||(S.d[UID]={})}
+function isle(anahtar,dogru){var d=D();if(d[anahtar]==null){d[anahtar]=dogru?1:0;if(dogru){S.xp+=10;$('#xp').textContent=S.xp}kaydet();ilerleme()}}
+function toplamGorev(){if(!U)return 1;return U.bosluk.length+U.secim.length+U.esle.length+U.okuma.sorular.length+U.kur.length+U.kelimeler.length+kTest().length+U.hikaye.sorular.length}
+function ilerleme(){if(!U)return;var d=D(),n=0;for(var k in d)if(k.charAt(0)!=='_')n++;n+=(S.og[UID]||[]).length;
+ var y=Math.min(100,Math.round(n/toplamGorev()*100));$('#bar').style.width=y+'%';$('#yuz').textContent=y+'%';
+ if(y>=80&&!d._bitti){d._bitti=1;kaydet()}}
+function trAyarla(){document.body.classList.toggle('trk',!S.tr);$('#trB span').textContent='TR Çeviri: '+(S.tr?'Açık':'Kapalı')}
+function okAyarla(){document.body.classList.toggle('okk',!S.ok);$('#okB span').textContent='Okunuş: '+(S.ok?'Açık':'Kapalı')}
+$('#trB').onclick=function(){S.tr=!S.tr;kaydet();trAyarla()};
+$('#okB').onclick=function(){S.ok=!S.ok;kaydet();okAyarla()};
+function hizAyarla(){$('#hizB span').textContent=S.hz===1?'1.0x Normal':'0.75x Yavaş'}
+$('#hizB').onclick=function(){S.hz=S.hz===1?0.75:1;kaydet();hizAyarla();toast(S.hz===1?'Normal hız':'Yavaş okuma')};
+$('#sek').onclick=function(e){var b=e.target.closest('button');if(b)sekme(+b.dataset.s,true)};
+
+/* ---------- Harita ---------- */
+function unite(id){return H.uniteler.filter(function(u){return u.id===id})[0]}
+function acikMi(u){return !!u.dosya}
+$('#harB').onclick=haritaAc;
+$('#penK').onclick=kapat;$('#pen').onclick=function(e){if(e.target.id==='pen')kapat()};
+function kapat(){$('#pen').classList.remove('on');dur()}
+function pencere(bas,ic){$('#penB').innerHTML=bas;$('#penI').innerHTML=ic;$('#pen').classList.add('on');$('#penI').scrollTop=0}
+function haritaAc(){
+ var u=unite(UID),sv=u?u.seviye:H.seviyeler[0].id,acik=H.uniteler.filter(acikMi).length,h='<div class="bslk2">'+H.seviyeler.length+' seviyelik yol haritası ('+H.uniteler.length+' ünite · '+acik+' tanesi açık)</div><div class="sv">';
+ H.seviyeler.forEach(function(s){h+='<div class="'+(s.id===sv?'on':'')+'"><b>'+esc(s.id)+' • '+esc(s.ad)+' <span class="fa" style="font-weight:600">'+esc(s.fa||'')+'</span></b><p>'+esc(s.aciklama)+'</p></div>'});
+ h+='</div>';
+ if(H.not)h+='<div class="gnot" style="margin-top:10px">'+H.not+'</div>';
+ H.seviyeler.forEach(function(s){var L=H.uniteler.filter(function(x){return x.seviye===s.id});if(!L.length)return;
+  h+='<div class="bslk2">'+esc(s.id)+' ('+esc(s.ad)+') — '+L.length+' ünite</div>';
+  L.forEach(function(x){var ak=x.id===UID,ac=acikMi(x),bt=(S.d[x.id]||{})._bitti;
+   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>Ünite '+x.no+': '+esc(x.ad)+(x.fa?' · <span class="fa">'+esc(x.fa)+'</span>':'')+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Hazırlanıyor')+'</span></button>'})});
+ pencere('<div class="bol">Elifbâ’dan C2’ye müfredat haritası</div><h3 class="d" style="margin:2px 0 0">'+H.seviyeler.length+' Seviye &amp; Ünite Planı</h3>',h);
+ $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=unite(b.dataset.u);if(!acikMi(x)){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}});
+}
+
+/* ---------- Yükleme ---------- */
+function getir(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function yukle(id,sek){dur();var u=unite(id);if(!u||!acikMi(u)){u=H.uniteler.filter(acikMi)[0];id=u.id}
+ m.innerHTML='<div class="yuk">Yükleniyor…</div>';
+ getir(KOK+u.dosya).then(function(d){U=d;UID=id;S.son=id;kaydet();
+  $('#unAd').textContent=u.seviye+' • Ünite '+u.no+'/'+H.uniteler.filter(function(x){return x.seviye===u.seviye}).length;
+  history.replaceState(null,'','#'+id);ilerleme();sekme(sek||S.sek||1)})
+ .catch(function(){m.innerHTML='<div class="yuk">Ünite açılamadı. İnternet bağlantını kontrol et.</div>'})}
+
+function uBas(){var u=unite(UID);return '<div class="kart ub"><div><span class="etk">'+esc(u.seviye)+' • '+esc(seviyeAd(u.seviye))+' • Ünite '+u.no+'</span><br><span class="kon" style="margin:0">'+esc(u.konu)+'</span><h2 class="d">Ünite '+u.no+': '+esc(u.ad)+'</h2>'+(u.fa?'<div class="fa" dir="rtl" style="font-size:20px;font-weight:700;color:var(--ind);text-align:left">'+esc(u.fa)+'</div>':'')+'</div>'+
+ '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Türkçe Çeviri Aç/Kapat</button><button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button><button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
+function seviyeAd(id){var s=H.seviyeler.filter(function(x){return x.id===id})[0];return s?s.ad:''}
+function sekme(n,kay){dur();SEK=n;S.sek=n;kaydet();$$('#sek button').forEach(function(b){b.classList.toggle('on',+b.dataset.s===n)});
+ m.innerHTML=uBas()+[s1,s2,s3,s4,s5][n-1]();bagla();window.scrollTo(0,0)}
+function navBtn(n){var h='<div class="alt3"><div>'+(n>1?'<button class="once" data-sk="'+(n-1)+'">← Önceki</button>':'')+'</div><div class="sag">';
+ var ad=['','Günlük Konuşma','Okuma & Cümle Kurma','20 Hedef Kelime','Hikâye Atölyesi'];
+ if(n<5)h+='<button class="sonra" data-sk="'+(n+1)+'">Sonraki: '+ad[n]+' →</button>';
+ else{var L=H.uniteler,i=L.indexOf(unite(UID)),s=L[i+1];h+=(s&&acikMi(s)?'<button class="sonra" data-un="'+s.id+'">Sonraki Ünite: '+esc(s.seviye)+' Ünite '+s.no+' →</button>':'')+'<button class="hb" data-har>🗺️ Harita</button>'}
+ return h+'</div></div>'}
+
+/* ---------- 1. Giriş & Dilbilgisi ---------- */
+/* cümle: [farsça, okunuş, türkçe] */
+function cumle(c,no){return '<div class="cum"><div class="m">'+(no?'<span class="no">'+no+'.</span>':'')+'<div class="en fa" dir="rtl">'+esc(c[0])+'</div>'+okn(c[1])+'<span class="tr">'+esc(c[2])+'</span></div>'+dBtn(c[0])+'</div>'}
+function hucre(x){return /[؀-ۿ]/.test(x)&&!/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(x)?'<span class="fa" dir="rtl">'+esc(x)+'</span>':esc(x)}
+function s1(){var g=U.gramer,h='<section class="kart"><p class="bol">Bölüm 1.1 • Isınma &amp; Giriş</p><h3 class="d">'+esc(U.giris.baslik)+'</h3><p class="ack">Her cümlenin yanındaki <b>Dinle</b> düğmesine dokunarak telaffuzu takip et. Farsça sağdan sola okunur.</p>';
+ U.giris.cumleler.forEach(function(c){h+=cumle(c)});h+='</section>';
+ h+='<section class="kart"><p class="bol">Bölüm 1.2 • Dilbilgisi <span class="fa">دستور زبان</span></p><h3 class="d">'+esc(g.baslik)+'</h3><div class="gnot">'+g.aciklama+'</div>';
+ (g.tablolar||[]).forEach(function(t){if(t.baslik)h+='<div class="alts">'+esc(t.baslik)+'</div>';h+='<div class="tbl"><table><tr>'+t.satirlar[0].map(function(x){return'<th>'+hucre(x)+'</th>'}).join('')+'</tr>';
+  t.satirlar.slice(1).forEach(function(r){h+='<tr>'+r.map(function(x,i){return'<td class="'+(t.renk?t.renk[i]||'':'')+'">'+hucre(x)+'</td>'}).join('')+'</tr>'});h+='</table></div>'});
+ if(g.kartlar){h+='<div class="alts">'+esc(g.kartBaslik||'')+'</div><div class="ykart">';g.kartlar.forEach(function(k){h+='<button data-ok="'+esc(k[2])+'"><b class="fa">'+esc(k[0])+'</b><small>'+esc(k[1])+'</small></button>'});h+='</div>'}
+ if(g.notlar)g.notlar.forEach(function(n){h+='<div class="gnot">'+n+'</div>'});
+ h+='<div class="alts">'+g.ornekler.length+' Örnek Cümle (Sesli, Okunuşlu ve Türkçe Karşılıklı)</div><div class="grid2">';g.ornekler.forEach(function(c,i){h+=cumle(c,i+1)});h+='</div></section>';
+ h+='<section class="kart"><p class="bol y">Bölüm 1.3 • Alıştırma A ('+U.bosluk.length+' soru)</p><h3 class="d">Dokunarak Boşluğu Tamamla</h3><p class="ack">Doğru kutucuğa dokunduğunda cümle tamamlanır ve seslendirilir.</p>';
+ U.bosluk.forEach(function(q,i){var p=q.s.split('___'),an='b'+i,v=D()[an];
+  h+='<div class="soru" data-bos="'+i+'"><div class="k fa" dir="rtl"><span class="no">'+(i+1)+'.</span>'+esc(p[0])+'<span class="bos'+(v!=null?' ok':'')+'">'+(v!=null?esc(q.c[q.d]):'؟')+'</span>'+esc(p[1]||'')+'</div>'+(q.tr?'<span class="tr">'+esc(q.tr)+'</span>':'')+
+  '<div class="sec fa'+(v!=null?' kil':'')+'" dir="rtl">'+q.c.map(function(c,j){return'<button data-j="'+j+'" class="'+(v!=null&&j===q.d?'dog':'')+'">'+esc(c)+'</button>'}).join('')+'</div></div>'});
+ h+='</section><section class="kart"><p class="bol t">Bölüm 1.4 • Alıştırma B: “Hangisi doğru?” ('+U.secim.length+' soru)</p><h3 class="d">Doğru Olan Cümleyi Seç</h3><p class="ack">İki cümleden doğru olanına dokun. Yanlışa dokunursan nedenini görürsün.</p>';
+ U.secim.forEach(function(q,i){var an='s'+i,v=D()[an],o=karis([0,1],hash(UID+'s'+i));
+  h+='<div class="soru" data-sec="'+i+'"><div class="ust">Soru '+(i+1)+' • Doğru cümleye dokun</div>'+(q.tr?'<span class="tr" style="margin:0 0 8px">'+esc(q.tr)+'</span>':'')+'<div class="grid2'+(v!=null?' kil':'')+'">'+o.map(function(j){return'<button class="opt fa '+(v!=null&&j===q.d?'dog':'')+'" dir="rtl" data-j="'+j+'">'+esc(q.c[j])+'</button>'}).join('')+'</div></div>'});
+ return h+'</section>'+navBtn(1)}
+
+/* ---------- 2. Günlük Konuşma ---------- */
+/* satır: [kişi, farsça, okunuş, türkçe] */
+function diyalog(dy,no){var h='<section class="kart"><div class="kb"><div><p class="bol">Bölüm 2.'+no+' • <span class="fa">گفت‌وگو</span> ('+dy.satirlar.length+' satır diyalog)</p><h3 class="d">'+esc(dy.baslik)+'</h3></div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Çevirileri Aç/Kapat</button><button class="buyuk" data-dy="'+(no-1)+'">🔊 Tüm Diyaloğu Dinle</button></div></div>';
+ if(dy.durum)h+='<p class="ack">'+esc(dy.durum)+'</p>';
+ var kis=Object.keys(dy.kisiler);
+ dy.satirlar.forEach(function(s){var k=kis.indexOf(s[0]),c='abc'.charAt(k);h+='<div class="sat"><div class="av '+c+'">'+esc(s[0].charAt(0))+'</div><div class="m"><div class="ad '+c+'">'+esc(s[0])+'</div><div class="en fa" dir="rtl">'+esc(s[1])+'</div>'+okn(s[2])+'<span class="tr">'+esc(s[3])+'</span></div>'+dBtn(s[1])+'</div>'});
+ return h+'</section>'}
+function s2(){var h='';U.diyaloglar.forEach(function(d,i){h+=diyalog(d,i+1)});
+ var n=U.diyaloglar.length+1,sol=U.esle.map(function(x,i){return i}),sag=karis(sol,hash(UID+'e'));
+ h+='<section class="kart"><div class="kb"><div><p class="bol y">Bölüm 2.'+n+' • Diyalog Eşleştirme ('+U.esle.length+' çift)</p><h3 class="d">İfadeleri Uygun Cevaplarla Eşleştir</h3></div><button class="kucuk" data-esif>Eşleştirmeyi Sıfırla</button></div><p class="ack">Önce ilk sütundan bir ifadeye, ardından ikinci sütundan uygun cevaba dokun.</p>'+
+ '<div class="esl"><div class="kol">'+sol.map(function(i){var v=D()['e'+i]!=null;return'<button data-el="'+i+'" dir="rtl" class="fa '+(v?'dog kil':'')+'">'+esc(U.esle[i][0])+'</button>'}).join('')+'</div><div class="kol">'+sag.map(function(i){var v=D()['e'+i]!=null;return'<button data-er="'+i+'" dir="rtl" class="fa '+(v?'dog kil':'')+'">'+esc(U.esle[i][1])+'</button>'}).join('')+'</div></div></section>';
+ return h+navBtn(2)}
+
+/* ---------- 3. Okuma & Cümle Kurma ---------- */
+function paragraflar(pl,vurgu){var h='';pl.forEach(function(p,i){h+='<div class="par"><div class="ust2"><span>PARAGRAF '+(i+1)+' / '+pl.length+'</span>'+dBtn(p[0],'Paragraf '+(i+1))+'</div><p class="fa" dir="rtl">'+(vurgu?vurgula(p[0]):esc(p[0]))+'</p>'+(p[2]?'<div class="okn" dir="ltr" style="margin-top:6px">'+esc(p[2])+'</div>':'')+'<div class="trp"><b>TR Türkçe Çeviri'+(pl.length>1?' (Paragraf '+(i+1)+')':'')+':</b> '+esc(p[1])+'</div></div>'});return h}
+function sorular(L,on){var h='';L.forEach(function(q,i){var an=on+i,v=D()[an],o=karis(q.c.map(function(_,j){return j}),hash(UID+on+i));
+ h+='<div class="soru" data-sq="'+on+'" data-i="'+i+'"><div class="k fa" dir="rtl">'+(i+1)+'. '+esc(q.s)+'</div>'+(q.tr?'<span class="tr">'+esc(q.tr)+'</span>':'')+'<div class="grid3'+(v!=null?' kil':'')+'" style="margin-top:8px">'+o.map(function(j){return'<button class="opt fa '+(v!=null&&j===q.d?'dog':'')+'" dir="rtl" data-j="'+j+'">'+esc(q.c[j])+'</button>'}).join('')+'</div></div>'});return h}
+function s3(){var o=U.okuma,h='<section class="kart"><div class="kb"><div><p class="bol">Bölüm 3.1 • Okuma Metni <span class="fa">خواندن</span> ('+o.paragraflar.length+' paragraf)</p><h3 class="d fa" dir="rtl" style="text-align:left">'+esc(o.baslik)+'</h3>'+(o.baslikTr?'<span class="tr">'+esc(o.baslikTr)+'</span>':'')+'</div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Çevirileri Aç/Kapat</button>'+'<button class="buyuk koyu" data-tum="okuma">🔊 Tamamını Dinle</button></div></div>'+paragraflar(o.paragraflar)+'</section>';
+ h+='<section class="kart"><p class="bol y">Bölüm 3.2 • Okuduğunu Anlama ('+o.sorular.length+' soru)</p><h3 class="d">Metne Göre Doğru Cevaba Dokun</h3>'+sorular(o.sorular,'o')+'</section>';
+ h+='<section class="kart"><p class="bol m">Bölüm 3.3 • Sıfır Klavye Yazma <span class="fa">نوشتن</span> ('+U.kur.length+' cümlelik paragraf kurucu)</p><h3 class="d">Kelime Bloklarına Dokunarak Paragrafını Oluştur</h3><p class="ack">Bloklar <b>sağdan sola</b> dizilir: ilk dokunduğun blok cümlenin başına (sağa) yerleşir. '+U.kur.length+' cümleyi tamamlayınca paragrafının tamamını dinleyebilirsin.</p>';
+ U.kur.forEach(function(k,i){var v=D()['k'+i]!=null;
+  h+='<div class="kur" data-kur="'+i+'"><div class="h">Cümle '+(i+1)+'/'+U.kur.length+': <span class="tr" style="margin:0">'+esc(k.tr)+'</span></div><div class="alan fa'+(v?' ok':'')+'" dir="rtl">'+(v?k.parca.map(function(p){return'<span class="blok">'+esc(p)+'</span>'}).join(''):'')+'</div>'+
+  (v?'':'<div class="sec fa" dir="rtl">'+karis(k.parca.concat(k.sahte||[]),hash(UID+'k'+i)).map(function(p){return'<button class="blok" data-p="'+esc(p)+'">'+esc(p)+'</button>'}).join('')+'</div><div class="kurA"><div class="sl"><button class="kucuk" data-ga>↩ Geri Al</button><button class="kucuk" data-tm>Temizle</button></div><button class="kontrol" data-kt>Kontrol Et ✓</button></div>')+'</div>'});
+ var hepsi=U.kur.every(function(_,i){return D()['k'+i]!=null});
+ h+='<div id="parS" style="margin-top:12px;'+(hepsi?'':'display:none')+'"><div class="gnot"><b>Paragrafın hazır!</b><br><span class="fa" dir="rtl" style="display:block;font-size:18px">'+esc(U.kur.map(function(k){return k.parca.join(' ')}).join(' '))+'</span></div><button class="buyuk" data-tum="kur">🔊 Paragrafımı Dinle</button></div>';
+ return h+'</section>'+navBtn(3)}
+
+/* ---------- 4. Kelime ---------- */
+var FIL='t',TRO=true;
+function kTest(){return U.kelimeler.map(function(k,i){var dig=karis(U.kelimeler.map(function(_,j){return j}).filter(function(j){return j!==i}),hash(UID+'kt'+i)).slice(0,2);return{i:i,c:[i].concat(dig)}})}
+function kelKart(k,i){var og=(S.og[UID]||[]).indexOf(i)>=0;
+ return '<div class="kel'+(og?' og':'')+'" data-kel="'+i+'"><div class="b"><div><span class="no">'+(i+1)+'.</span><span class="w fa" dir="rtl">'+esc(k.k)+'</span> <span class="tur">'+esc(k.t)+'</span>'+okn(k.ok)+'</div><button class="ogr'+(og?' on':'')+'" data-ogr="'+i+'">'+(og?'Öğrendim ✓':'Öğrendim')+'</button></div>'+
+ '<div class="anl">'+esc(k.tr)+'</div><div class="tan"><span class="fa" dir="rtl" style="display:block">'+esc(k.tanim)+'</span>'+(k.tanimTr?'<span class="ktr" style="display:block;margin-top:2px">('+esc(k.tanimTr)+')</span>':'')+'</div><div class="ornk"><div class="e fa" dir="rtl">'+esc(k.ornek)+'</div>'+okn(k.ornekOk)+'<span class="tr ktr">'+esc(k.ornekTr)+'</span></div>'+
+ '<div class="alt2">'+dBtn(k.k,'Kelime')+'<button class="dinle" style="background:var(--alt);color:var(--ink2);border-color:var(--cizgi)" data-ok="'+esc(k.ornek)+'">🔊 Örnek Cümle</button></div></div>'}
+function s4(){var og=S.og[UID]||[],h='<section class="kart hero"><p class="bol">Hedef kelime yaklaşımı · <span class="fa">واژه</span></p><h3 class="d">Ünite '+unite(UID).no+': 20 Hedef Kelime</h3><p>Her kelimenin okunuşunu, Türkçe karşılığını, Farsça tanımını ve örnek cümlesini incele; ardından 5. sekmede bu 20 kelimenin hepsinin geçtiği hikâyeyi oku.</p><span class="say"><small>ÖĞRENİLEN</small><b>'+og.length+' / '+U.kelimeler.length+'</b></span>'+
+ '<div class="fil"><div class="f"><button data-fil="t" class="'+(FIL==='t'?'on':'')+'">Tümü ('+U.kelimeler.length+')</button><button data-fil="o" class="'+(FIL==='o'?'on':'')+'">Öğrenilecekler</button><button data-fil="b" class="'+(FIL==='b'?'on':'')+'">Öğrenildi ✓</button></div><button class="tg" data-ktr>TR Çevirileri Aç/Kapat</button></div></section><div class="grid2" style="margin-bottom:16px">';
+ U.kelimeler.forEach(function(k,i){var o=og.indexOf(i)>=0;if(FIL==='o'&&o||FIL==='b'&&!o)return;h+=kelKart(k,i)});h+='</div>';
+ h+='<section class="kart"><p class="bol y">Bölüm 4.2 • Kelime Testi ('+U.kelimeler.length+' soru)</p><h3 class="d">Tanıma Uygun Kelimeyi Bul</h3><p class="ack">Farsça tanımı oku, Türkçe ipucuna bak ve doğru kelimeye dokun.</p>';
+ kTest().forEach(function(q,n){var k=U.kelimeler[q.i],v=D()['t'+n],o=karis(q.c,hash(UID+'to'+n));
+  h+='<div class="soru" data-kt2="'+n+'"><div class="ust">Soru '+(n+1)+' • <span class="trp" style="display:inline;padding:1px 6px;margin:0">TR ipucu: '+esc(k.tr)+'</span></div><div class="k fa" dir="rtl">«'+esc(k.tanim)+'»</div><div class="grid3'+(v!=null?' kil':'')+'" style="margin-top:8px">'+o.map(function(j){return'<button class="opt fa '+(v!=null&&j===q.i?'dog':'')+'" dir="rtl" style="text-align:center;color:var(--ind);font-weight:800" data-j="'+j+'">'+esc(U.kelimeler[j].k)+'</button>'}).join('')+'</div></div>'});
+ return h+'</section>'+navBtn(4)}
+
+/* ---------- 5. Hikâye ---------- */
+/* Farsça harfler \b ile ayrılmaz; kelime sınırı = Farsça harf ya da yarım boşluk (ZWNJ) olmayan karakter. */
+var HARF='\\u0610-\\u061A\\u0620-\\u065F\\u0670-\\u06D3\\u06D5-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF\\u200C\\u200D';
+function kelRe(){if(U._re)return U._re;var L=[];U.kelimeler.forEach(function(k,i){(k.bicim||[k.k]).forEach(function(b){L.push([b,i])})});L.sort(function(a,b){return b[0].length-a[0].length});
+ U._map={};L.forEach(function(x){U._map[x[0]]=x[1]});
+ U._re=new RegExp('(^|[^'+HARF+'])('+L.map(function(x){return x[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}).join('|')+')(?=$|[^'+HARF+'])','g');return U._re}
+function vurgula(t){var re=kelRe();re.lastIndex=0;return esc(t).replace(re,function(_,a,w){var i=U._map[w];return i==null?_:a+'<span class="hk" data-hk="'+i+'">'+w+'</span>'})}
+function s5(){var hk=U.hikaye,kel=hk.paragraflar.map(function(p){return p[0]}).join(' ').split(/\s+/).length;
+ var h='<section class="kart"><p class="bol">Bölüm 5.1 • Hikâye <span class="fa">داستان</span> ('+hk.paragraflar.length+' paragraf • '+kel+' kelime • '+U.kelimeler.length+' hedef kelime)</p><h3 class="d fa" dir="rtl" style="text-align:left">'+esc(hk.baslik)+'</h3>'+(hk.baslikTr?'<span class="tr">'+esc(hk.baslikTr)+'</span>':'')+
+ '<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"><button class="kucuk tr2" data-trtg>TR Hikâye Türkçesini Göster/Gizle</button><button class="buyuk" data-tum="hikaye">🔊 Tüm Hikâyeyi Dinle</button></div>'+
+ '<div class="bilgi">👆<div><b>Anında kelime kartı:</b> Hikâyede renkli kutucuklarla gösterilen hedef kelimelere dokun; okunuşu, Türkçe anlamı, tanımı ve örnek cümlesi açılır, kelime seslendirilir.</div></div>'+paragraflar(hk.paragraflar,1)+'</section>';
+ h+='<section class="kart"><p class="bol y">Bölüm 5.2 • Hikâyeyi Anlama ('+hk.sorular.length+' soru)</p><h3 class="d">Hikâyeye Göre Doğru Cevaba Dokun</h3>'+sorular(hk.sorular,'h')+'</section>';
+ if(hk.ozet){var z=hk.ozet,v=D().z!=null;
+  h+='<section class="kart"><p class="bol m">Bölüm 5.3 • Özet Cümle Kurucu</p><h3 class="d">Hikâyenin Özetini Bloklarla Kur</h3><div class="kur" data-kur="z"><div class="h"><span class="tr" style="margin:0">'+esc(z.tr)+'</span></div><div class="alan fa'+(v?' ok':'')+'" dir="rtl">'+(v?z.parca.map(function(p){return'<span class="blok">'+esc(p)+'</span>'}).join(''):'')+'</div>'+
+  (v?'':'<div class="sec fa" dir="rtl">'+karis(z.parca.concat(z.sahte||[]),hash(UID+'z')).map(function(p){return'<button class="blok" data-p="'+esc(p)+'">'+esc(p)+'</button>'}).join('')+'</div><div class="kurA"><div class="sl"><button class="kucuk" data-ga>↩ Geri Al</button><button class="kucuk" data-tm>Temizle</button></div><button class="kontrol" data-kt>Kontrol Et ✓</button></div>')+'</div></section>'}
+ return h+navBtn(5)}
+
+/* ---------- Olaylar ---------- */
+var eslSec=null;
+function bagla(){
+ $$('[data-trtg]').forEach(function(b){b.onclick=function(){S.tr=!S.tr;kaydet();trAyarla()}});
+ $$('[data-oktg]').forEach(function(b){b.onclick=function(){S.ok=!S.ok;kaydet();okAyarla()}});
+ $$('[data-sifir]').forEach(function(b){b.onclick=function(){if(!confirm('Bu ünitedeki cevapların ve öğrenilen kelimelerin silinsin mi?'))return;S.d[UID]={};delete S.og[UID];kaydet();ilerleme();sekme(SEK)}});
+ $$('[data-sk]').forEach(function(b){b.onclick=function(){sekme(+b.dataset.sk,true)}});
+ $$('[data-un]').forEach(function(b){b.onclick=function(){yukle(b.dataset.un,1)}});
+ $$('[data-har]').forEach(function(b){b.onclick=haritaAc});
+ $$('[data-bos]').forEach(function(el){var i=+el.dataset.bos,q=U.bosluk[i];$$('.sec button',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
+  if(j===q.d){isle('b'+i,!el._y);b.classList.add('dog');$('.sec',el).classList.add('kil');var bs=$('.bos',el);bs.textContent=q.c[q.d];bs.classList.add('ok');oku([q.s.replace('___',q.c[q.d])])}
+  else{el._y=1;b.classList.add('yan');setTimeout(function(){b.classList.remove('yan')},700)}}})});
+ $$('[data-sec]').forEach(function(el){var i=+el.dataset.sec,q=U.secim[i];$$('.opt',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
+  if(j===q.d){isle('s'+i,!el._y);b.classList.add('dog');$('.grid2',el).classList.add('kil');oku([q.c[q.d]])}else{el._y=1;b.classList.add('yan');if(q.neden)toast(q.neden)}}})});
+ $$('[data-sq]').forEach(function(el){var on=el.dataset.sq,i=+el.dataset.i,q=(on==='o'?U.okuma:U.hikaye).sorular[i];$$('.opt',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
+  if(j===q.d){isle(on+i,!el._y);b.classList.add('dog');$('.grid3',el).classList.add('kil')}else{el._y=1;b.classList.add('yan')}}})});
+ $$('[data-kt2]').forEach(function(el){var n=+el.dataset.kt2,q=kTest()[n];$$('.opt',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
+  if(j===q.i){isle('t'+n,!el._y);b.classList.add('dog');$('.grid3',el).classList.add('kil');oku([U.kelimeler[j].k])}else{el._y=1;b.classList.add('yan')}}})});
+ $$('[data-dy]').forEach(function(b){b.onclick=function(){var dy=U.diyaloglar[+b.dataset.dy],kis=Object.keys(dy.kisiler);oku(dy.satirlar.map(function(s){var n=dy.kisiler[s[0]];return[s[1],n!=null?n:kis.indexOf(s[0])]}),b)}});
+ $$('[data-tum]').forEach(function(b){b.onclick=function(){var t=b.dataset.tum,L=t==='okuma'?U.okuma.paragraflar.map(function(p){return p[0]}):t==='hikaye'?U.hikaye.paragraflar.map(function(p){return p[0]}):U.kur.map(function(k){return k.parca.join(' ')});oku(L,b)}});
+ /* eşleştirme */
+ $$('[data-el]').forEach(function(b){b.onclick=function(){$$('[data-el]').forEach(function(x){x.classList.remove('sc')});b.classList.add('sc');eslSec=+b.dataset.el;oku([U.esle[eslSec][0]])}});
+ $$('[data-er]').forEach(function(b){b.onclick=function(){if(eslSec==null){toast('Önce ilk sütundan bir ifade seç');return}var r=+b.dataset.er,l=$('[data-el="'+eslSec+'"]');
+  if(r===eslSec){isle('e'+r,!l._y);l.classList.remove('sc');l.classList.add('dog','kil');b.classList.add('dog','kil');oku([U.esle[r][1]]);eslSec=null}
+  else{l._y=1;b.classList.add('yan');setTimeout(function(){b.classList.remove('yan')},600)}}});
+ $$('[data-esif]').forEach(function(b){b.onclick=function(){U.esle.forEach(function(_,i){delete D()['e'+i]});kaydet();ilerleme();sekme(2)}});
+ /* kurma (3. sekme cümleleri ve 5. sekme özet) */
+ $$('[data-kur]').forEach(function(el){var id=el.dataset.kur,oz=id==='z',k=oz?U.hikaye.ozet:U.kur[+id],an=oz?'z':'k'+id,alan=$('.alan',el),sec=[];if(!$('.sec',el))return;
+  function ciz(){alan.innerHTML=sec.map(function(b){return'<span class="blok">'+esc(b.dataset.p)+'</span>'}).join('');alan.classList.remove('no')}
+  $$('.sec .blok',el).forEach(function(b){b.onclick=function(){sec.push(b);b.classList.add('gz');ciz()}});
+  $('[data-ga]',el).onclick=function(){var b=sec.pop();if(b)b.classList.remove('gz');ciz()};
+  $('[data-tm]',el).onclick=function(){sec.forEach(function(b){b.classList.remove('gz')});sec=[];ciz()};
+  $('[data-kt]',el).onclick=function(){var c=sec.map(function(b){return b.dataset.p}).join('|');
+   if(c===k.parca.join('|')){isle(an,!el._y);alan.classList.add('ok');$('.sec',el).remove();$('.kurA',el).remove();oku([k.parca.join(' ')]);
+    if(!oz&&U.kur.every(function(_,j){return D()['k'+j]!=null}))$('#parS').style.display=''}
+   else{el._y=1;alan.classList.add('no');toast(sec.length<k.parca.length?'Cümle eksik':'Sıra doğru değil, tekrar dene')}}});
+ /* kelime */
+ $$('[data-fil]').forEach(function(b){b.onclick=function(){FIL=b.dataset.fil;sekme(4)}});
+ $$('[data-ktr]').forEach(function(b){b.onclick=function(){TRO=!TRO;$$('.ktr').forEach(function(x){x.style.display=TRO?'':'none'})}});
+ if(!TRO)$$('.ktr').forEach(function(x){x.style.display='none'});
+ $$('[data-ogr]').forEach(function(b){b.onclick=function(){var i=+b.dataset.ogr,L=S.og[UID]||(S.og[UID]=[]),p=L.indexOf(i);
+  if(p<0){L.push(i);S.xp+=5;$('#xp').textContent=S.xp}else L.splice(p,1);kaydet();ilerleme();var y=window.scrollY;sekme(4);window.scrollTo(0,y)}});
+ $$('[data-hk]').forEach(function(s){s.onclick=function(){var i=+s.dataset.hk,k=U.kelimeler[i];oku([k.k]);
+  pencere('<div class="bol">Hedef kelime '+(i+1)+' / '+U.kelimeler.length+'</div>','<div class="wk">'+kelKart(k,i)+'</div>');
+  $$('#penI [data-ogr]').forEach(function(b){b.onclick=function(){var L=S.og[UID]||(S.og[UID]=[]),p=L.indexOf(i);if(p<0){L.push(i);S.xp+=5;$('#xp').textContent=S.xp}else L.splice(p,1);kaydet();ilerleme();b.classList.toggle('on',p<0);b.textContent=p<0?'Öğrendim ✓':'Öğrendim'}})}});
+}
+
+/* ---------- Başlat ---------- */
+trAyarla();okAyarla();hizAyarla();$('#xp').textContent=S.xp;
+getir(KOK+'harita.json').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
+.catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
+window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
+})();
+</script>
+</body>
+</html>

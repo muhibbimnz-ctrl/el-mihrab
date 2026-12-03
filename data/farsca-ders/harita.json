@@ -1,0 +1,1456 @@
+{
+ "seviyeler": [
+  {
+   "id": "Elifbâ",
+   "ad": "Alfabe",
+   "fa": "الفبا",
+   "unite": 6,
+   "aciklama": "32 harf, harekeler, birleşen ve birleşmeyen harfler, yarım boşluk; ilk kelimeler ve ilk cümleler. 6 ünite, 120 kelime."
+  },
+  {
+   "id": "A1",
+   "ad": "Başlangıç",
+   "fa": "مقدماتی ۱",
+   "unite": 24,
+   "aciklama": "است/هست, izafe, iyelik ekleri, geniş zaman, emir, را, basit geçmiş; günlük hayat. 24 ünite, 480 kelime."
+  },
+  {
+   "id": "A2",
+   "ad": "Temel",
+   "fa": "مقدماتی ۲",
+   "unite": 24,
+   "aciklama": "Hikâye ve gelecek zaman, istek kipi (التزامی), ماضی نقلی, bileşik fiiller, koşul; seyahat, sağlık, bayramlar. +480 kelime."
+  },
+  {
+   "id": "B1",
+   "ad": "Orta",
+   "fa": "میانی ۱",
+   "unite": 24,
+   "aciklama": "Edilgen çatı, ilgi cümleleri, dolaylı anlatım, konuşma dili, taarof; İran kültürü ve ilk klasik metinler. +480 kelime."
+  },
+  {
+   "id": "B2",
+   "ad": "Orta Üstü",
+   "fa": "میانی ۲",
+   "unite": 24,
+   "aciklama": "İleri bağlaçlar, gerçek dışı koşul, haber dili, tarih, Arapça kökenli kelimeler; Mesnevî ve Şehnâme'den hikâyeler. +480 kelime."
+  },
+  {
+   "id": "B2+",
+   "ad": "Üst Orta",
+   "fa": "میانی ۳",
+   "unite": 24,
+   "aciklama": "Tartışma ve ikna dili, makale yazımı, modern öykü ve şiir, tasavvuf ve bilim terimleri. +480 kelime."
+  },
+  {
+   "id": "C1",
+   "ad": "İleri",
+   "fa": "پیشرفته ۱",
+   "unite": 24,
+   "aciklama": "Akademik okuma-yazma, klasik nesir (Gülistan, Kâbûsnâme, Beyhakî), Hâfız ve Hayyâm şerhi, ilmî terimler. +480 kelime."
+  },
+  {
+   "id": "C2",
+   "ad": "Ustalık",
+   "fa": "پیشرفته ۲",
+   "unite": 24,
+   "aciklama": "Edebî ve ilmî metinlerde ustalık: Attâr, Nizâmî, Câmî, Bîdil, İkbâl; çeviri, hitabet, Osmanlı'da Farsça. +480 kelime."
+  }
+ ],
+ "uniteler": [
+  {
+   "id": "e-01",
+   "seviye": "Elifbâ",
+   "no": 1,
+   "ad": "Uzun Ünlüler ve İlk Harfler",
+   "fa": "آ ا ب پ ت ث",
+   "konu": "Alfabe: آ ا ب پ ت ث · uzun ünlü â · harflerin baş-orta-son biçimleri · ilk kelimeler (آب، بابا، تاب)"
+  },
+  {
+   "id": "e-02",
+   "seviye": "Elifbâ",
+   "no": 2,
+   "ad": "Cim Ailesi ve Dal",
+   "fa": "ج چ ح خ د ذ",
+   "konu": "Alfabe: ج چ ح خ د ذ · nokta farkı · kısa ünlüler (zeber, zîr, pîş) · birleşmeyen د ذ"
+  },
+  {
+   "id": "e-03",
+   "seviye": "Elifbâ",
+   "no": 3,
+   "ad": "Birleşmeyen Harfler",
+   "fa": "ر ز ژ و ـ ا د ذ",
+   "konu": "Alfabe: ر ز ژ و · birleşmeyen 7 harf · و'nun üç okunuşu (v, u, ow)"
+  },
+  {
+   "id": "e-04",
+   "seviye": "Elifbâ",
+   "no": 4,
+   "ad": "Sin ve Sad Aileleri",
+   "fa": "س ش ص ض ط ظ",
+   "konu": "Alfabe: س ش ص ض ط ظ · aynı sesi veren harfler (s: ث س ص / z: ذ ز ض ظ / t: ت ط)"
+  },
+  {
+   "id": "e-05",
+   "seviye": "Elifbâ",
+   "no": 5,
+   "ad": "Ayn, Gayn, Fe, Kaf, Kef, Gef",
+   "fa": "ع غ ف ق ک گ",
+   "konu": "Alfabe: ع غ ف ق ک گ · غ ile ق aynı okunur · Farsçaya özgü پ چ ژ گ"
+  },
+  {
+   "id": "e-06",
+   "seviye": "Elifbâ",
+   "no": 6,
+   "ad": "Son Harfler ve Okumaya Geçiş",
+   "fa": "ل م ن و ه ی",
+   "konu": "Alfabe: ل م ن ه ی · iki göz he · tenvin, teşdid, hemze, yarım boşluk (ـ‌) · ilk okuma metni"
+  },
+  {
+   "id": "a1-01",
+   "seviye": "A1",
+   "no": 1,
+   "ad": "Selam ve Tanışma",
+   "fa": "سلام و آشنایی",
+   "konu": "Şahıs zamirleri · «است» ve kısa şahıs ekleri (ـم، ـی، ـه، ـیم، ـید، ـند)",
+   "dosya": "a1-01.json"
+  },
+  {
+   "id": "a1-02",
+   "seviye": "A1",
+   "no": 2,
+   "ad": "Nerelisin? Ülkeler ve Diller",
+   "fa": "اهل کجایی؟",
+   "konu": "Olumsuz «نیست / نیستم» · soru: آیا، کجا، کی، چه · «اهلِ … هستم»"
+  },
+  {
+   "id": "a1-03",
+   "seviye": "A1",
+   "no": 3,
+   "ad": "Ailem",
+   "fa": "خانوادهٔ من",
+   "konu": "İzafe (ـِ): پدرِ من، خانهٔ ما · ezafe yazımı (ـهٔ، ـیِ)"
+  },
+  {
+   "id": "a1-04",
+   "seviye": "A1",
+   "no": 4,
+   "ad": "Meslekler",
+   "fa": "شغل‌ها",
+   "konu": "Bitişik iyelik ekleri: ـَم، ـَت، ـَش، ـِمان، ـِتان، ـِشان"
+  },
+  {
+   "id": "a1-05",
+   "seviye": "A1",
+   "no": 5,
+   "ad": "Sınıfta",
+   "fa": "در کلاس",
+   "konu": "این / آن · اینجا / آنجا · «این چیست؟» · belirsizlik eki ـی (یک کتابی)"
+  },
+  {
+   "id": "a1-06",
+   "seviye": "A1",
+   "no": 6,
+   "ad": "Sayılar ve Yaş",
+   "fa": "عددها و سن",
+   "konu": "Sayılar ۱–۱۰۰ · چند / چندتا · «… سالم است» · ölçü kelimeleri (تا، نفر)"
+  },
+  {
+   "id": "a1-07",
+   "seviye": "A1",
+   "no": 7,
+   "ad": "Evim",
+   "fa": "خانهٔ من",
+   "konu": "Varlık: «… هست / نیست» · yer edatları: در، روی، زیر، کنار، پشتِ، جلوی"
+  },
+  {
+   "id": "a1-08",
+   "seviye": "A1",
+   "no": 8,
+   "ad": "Eşyalar ve Renkler",
+   "fa": "وسایل و رنگ‌ها",
+   "konu": "Sıfat tamlaması (izafe ile) · çoğul ـها ve ـان"
+  },
+  {
+   "id": "a1-09",
+   "seviye": "A1",
+   "no": 9,
+   "ad": "Günlük Hayatım",
+   "fa": "زندگی روزانه",
+   "konu": "Geniş/şimdiki zaman: می‌ + kök + şahıs eki (düzenli fiiller)"
+  },
+  {
+   "id": "a1-10",
+   "seviye": "A1",
+   "no": 10,
+   "ad": "Saat ve Günler",
+   "fa": "ساعت و روزهای هفته",
+   "konu": "«ساعت چند است؟» · İran haftası (شنبه … جمعه) · sıklık zarfları (همیشه، معمولاً، گاهی، هیچ‌وقت)"
+  },
+  {
+   "id": "a1-11",
+   "seviye": "A1",
+   "no": 11,
+   "ad": "Kahvaltı ve Yemek",
+   "fa": "صبحانه و غذا",
+   "konu": "«داشتن» (می‌ almaz) · «دوست داشتن» · olumsuz نـ"
+  },
+  {
+   "id": "a1-12",
+   "seviye": "A1",
+   "no": 12,
+   "ad": "Pazarda",
+   "fa": "در بازار",
+   "konu": "Fiyat sorma: «چند است؟» · ۱۰۰ üstü sayılar · تومان / ریال · kibar istek: لطفاً"
+  },
+  {
+   "id": "a1-13",
+   "seviye": "A1",
+   "no": 13,
+   "ad": "Yol Tarifi",
+   "fa": "نشانی پرسیدن",
+   "konu": "Emir kipi: بـ + kök (برو، بیا، بپیچ) · olumsuz emir نـ · چپ / راست / مستقیم"
+  },
+  {
+   "id": "a1-14",
+   "seviye": "A1",
+   "no": 14,
+   "ad": "Ulaşım",
+   "fa": "حمل و نقل",
+   "konu": "Düzensiz şimdiki zaman kökleri: رفتن→رو، آمدن→آ، دیدن→بین، گفتن→گو"
+  },
+  {
+   "id": "a1-15",
+   "seviye": "A1",
+   "no": 15,
+   "ad": "Boş Zaman",
+   "fa": "اوقات فراغت",
+   "konu": "Belirtili nesne «را»: کتاب را می‌خوانم · را ile zamirler (مرا، تو را)"
+  },
+  {
+   "id": "a1-16",
+   "seviye": "A1",
+   "no": 16,
+   "ad": "Hava ve Mevsimler",
+   "fa": "هوا و فصل‌ها",
+   "konu": "Sıfat cümlesi: «هوا سرد است» · خیلی، کمی، اصلاً · «باران می‌آید»"
+  },
+  {
+   "id": "a1-17",
+   "seviye": "A1",
+   "no": 17,
+   "ad": "Vücudum",
+   "fa": "بدن",
+   "konu": "«… درد می‌کند» · «حالم خوب نیست» · ilk bileşik fiiller (کردن)"
+  },
+  {
+   "id": "a1-18",
+   "seviye": "A1",
+   "no": 18,
+   "ad": "Takvim ve Randevu",
+   "fa": "تقویم و قرار",
+   "konu": "Sıra sayıları: اول، دوم، سوم… ـم / ـمین · Hicrî şemsî aylar (فروردین … اسفند)"
+  },
+  {
+   "id": "a1-19",
+   "seviye": "A1",
+   "no": 19,
+   "ad": "Kıyafet Alışverişi",
+   "fa": "خرید لباس",
+   "konu": "Karşılaştırma: ـتر … از · «گران‌تر از»"
+  },
+  {
+   "id": "a1-20",
+   "seviye": "A1",
+   "no": 20,
+   "ad": "Arkadaşımı Anlatıyorum",
+   "fa": "دوستم را معرفی می‌کنم",
+   "konu": "Üstünlük: ـترین · sıfat sırası · «خیلی / بسیار»"
+  },
+  {
+   "id": "a1-21",
+   "seviye": "A1",
+   "no": 21,
+   "ad": "Dün Ne Yaptın?",
+   "fa": "دیروز چه کار کردی؟",
+   "konu": "Basit geçmiş zaman (گذشتهٔ ساده): geçmiş kök + ek (رفتم، دیدی، خورد)"
+  },
+  {
+   "id": "a1-22",
+   "seviye": "A1",
+   "no": 22,
+   "ad": "Hafta Sonu",
+   "fa": "آخر هفته",
+   "konu": "Geçmiş zaman olumsuz ve soru · دیروز، دیشب، هفتهٔ پیش، پارسال"
+  },
+  {
+   "id": "a1-23",
+   "seviye": "A1",
+   "no": 23,
+   "ad": "Yarın İçin Planlar",
+   "fa": "برنامهٔ فردا",
+   "konu": "«می‌خواهم + بـ + kök» (می‌خواهم بروم) · istek kipine ilk adım"
+  },
+  {
+   "id": "a1-24",
+   "seviye": "A1",
+   "no": 24,
+   "ad": "Tahran'da Bir Gün",
+   "fa": "یک روز در تهران",
+   "konu": "A1 tekrar: است، izafe, را, geniş zaman, emir, geçmiş zaman"
+  },
+  {
+   "id": "a2-01",
+   "seviye": "A2",
+   "no": 1,
+   "ad": "Çocukluğum",
+   "fa": "دوران کودکی",
+   "konu": "Hikâye geçmiş zaman (ماضی استمراری): می‌رفتم، می‌خواندیم"
+  },
+  {
+   "id": "a2-02",
+   "seviye": "A2",
+   "no": 2,
+   "ad": "Eski Mahallemiz",
+   "fa": "محلهٔ قدیمی ما",
+   "konu": "«وقتی که …» · ماضی استمراری ile alışkanlık · قبلاً / آن موقع"
+  },
+  {
+   "id": "a2-03",
+   "seviye": "A2",
+   "no": 3,
+   "ad": "Seyahat Planı",
+   "fa": "برنامهٔ سفر",
+   "konu": "Gelecek zaman: خواهم رفت · konuşmada geniş zamanla gelecek"
+  },
+  {
+   "id": "a2-04",
+   "seviye": "A2",
+   "no": 4,
+   "ad": "Otelde",
+   "fa": "در هتل",
+   "konu": "Kibar istek: «می‌شود …؟»، «ممکن است …؟»، «لطفاً بفرمایید»"
+  },
+  {
+   "id": "a2-05",
+   "seviye": "A2",
+   "no": 5,
+   "ad": "Lokantada",
+   "fa": "در رستوران",
+   "konu": "İstek kipi (مضارع التزامی) tam çekim: بروم، بخوری، بیاید"
+  },
+  {
+   "id": "a2-06",
+   "seviye": "A2",
+   "no": 6,
+   "ad": "İran Mutfağı",
+   "fa": "آشپزی ایرانی",
+   "konu": "Tarif dili: emir + sıra bildiren kelimeler (اول، بعد، سپس، در آخر)"
+  },
+  {
+   "id": "a2-07",
+   "seviye": "A2",
+   "no": 7,
+   "ad": "Doktorda",
+   "fa": "پیش دکتر",
+   "konu": "«باید / نباید + التزامی» · «لازم است»"
+  },
+  {
+   "id": "a2-08",
+   "seviye": "A2",
+   "no": 8,
+   "ad": "Sağlıklı Yaşam",
+   "fa": "زندگی سالم",
+   "konu": "Tavsiye: «بهتر است + التزامی» · «سعی کن …»"
+  },
+  {
+   "id": "a2-09",
+   "seviye": "A2",
+   "no": 9,
+   "ad": "İş Yerinde",
+   "fa": "در محل کار",
+   "konu": "Sürmekte olan şimdiki zaman: «دارم می‌نویسم»"
+  },
+  {
+   "id": "a2-10",
+   "seviye": "A2",
+   "no": 10,
+   "ad": "Telefon ve Mesaj",
+   "fa": "تلفن و پیام",
+   "konu": "Geçmişte süren eylem: «داشتم می‌رفتم که …»"
+  },
+  {
+   "id": "a2-11",
+   "seviye": "A2",
+   "no": 11,
+   "ad": "Ev Kiralamak",
+   "fa": "اجارهٔ خانه",
+   "konu": "Yakın geçmiş (ماضی نقلی): رفته‌ام، دیده‌ای"
+  },
+  {
+   "id": "a2-12",
+   "seviye": "A2",
+   "no": 12,
+   "ad": "Taşınma",
+   "fa": "اسباب‌کشی",
+   "konu": "ماضی نقلی ile گذشتهٔ ساده farkı · هنوز / تا حالا / تازه"
+  },
+  {
+   "id": "a2-13",
+   "seviye": "A2",
+   "no": 13,
+   "ad": "Nevruz",
+   "fa": "نوروز",
+   "konu": "Zaman bağlaçları: قبل از اینکه + التزامی · بعد از اینکه"
+  },
+  {
+   "id": "a2-14",
+   "seviye": "A2",
+   "no": 14,
+   "ad": "Ramazan ve Dinî Günler",
+   "fa": "ماه رمضان و مناسبت‌ها",
+   "konu": "«که» ile bağlanan cümleler · dinî günlerin adları"
+  },
+  {
+   "id": "a2-15",
+   "seviye": "A2",
+   "no": 15,
+   "ad": "Spor",
+   "fa": "ورزش",
+   "konu": "Bileşik fiiller: کردن، زدن، شدن، گرفتن، دادن (فوتبال بازی کردن، توپ زدن)"
+  },
+  {
+   "id": "a2-16",
+   "seviye": "A2",
+   "no": 16,
+   "ad": "Kitap ve Film",
+   "fa": "کتاب و فیلم",
+   "konu": "Fiile bağlanan zamir ekleri: دیدمش، گفتش، بهش گفتم"
+  },
+  {
+   "id": "a2-17",
+   "seviye": "A2",
+   "no": 17,
+   "ad": "Okul ve Üniversite",
+   "fa": "مدرسه و دانشگاه",
+   "konu": "Mastar (ـَن): خواندن مهم است · «برای + mastar» · «تا + التزامی»"
+  },
+  {
+   "id": "a2-18",
+   "seviye": "A2",
+   "no": 18,
+   "ad": "Kütüphanede",
+   "fa": "در کتابخانه",
+   "konu": "Sıfat-fiil: ـنده (نویسنده)، ـه (نوشته) · fâil ve meful isimleri"
+  },
+  {
+   "id": "a2-19",
+   "seviye": "A2",
+   "no": 19,
+   "ad": "Doğa ve Çevre",
+   "fa": "طبیعت و محیط زیست",
+   "konu": "Gerçek koşul: «اگر + التزامی/geçmiş, … می‌…»"
+  },
+  {
+   "id": "a2-20",
+   "seviye": "A2",
+   "no": 20,
+   "ad": "Köy ve Şehir",
+   "fa": "روستا و شهر",
+   "konu": "«هم … هم»، «نه … نه»، «یا … یا» · «همان‌قدر … که»"
+  },
+  {
+   "id": "a2-21",
+   "seviye": "A2",
+   "no": 21,
+   "ad": "Mektup ve Kartpostal",
+   "fa": "نامه و کارت‌پستال",
+   "konu": "Samimi ve resmî hitap · «شما» nezaketi · mektup kalıpları"
+  },
+  {
+   "id": "a2-22",
+   "seviye": "A2",
+   "no": 22,
+   "ad": "Duygular",
+   "fa": "احساسات",
+   "konu": "«خوشحالم که …»، «می‌ترسم که + التزامی» · duygu fiilleri"
+  },
+  {
+   "id": "a2-23",
+   "seviye": "A2",
+   "no": 23,
+   "ad": "Kayıp Eşya",
+   "fa": "وسیلهٔ گم‌شده",
+   "konu": "Miş'li geçmişin hikâyesi (ماضی بعید): رفته بودم"
+  },
+  {
+   "id": "a2-24",
+   "seviye": "A2",
+   "no": 24,
+   "ad": "İsfahan Yolculuğu",
+   "fa": "سفر به اصفهان",
+   "konu": "A2 tekrar: bütün zamanlar, التزامی, bileşik fiiller"
+  },
+  {
+   "id": "b1-01",
+   "seviye": "B1",
+   "no": 1,
+   "ad": "Kişilik",
+   "fa": "شخصیت",
+   "konu": "Sıfat yapan ekler: ـی، ـانه، ـمند، ـناک، ـوار"
+  },
+  {
+   "id": "b1-02",
+   "seviye": "B1",
+   "no": 2,
+   "ad": "Arkadaşlık",
+   "fa": "دوستی",
+   "konu": "Dönüşlü «خود» · karşılıklı «همدیگر / یکدیگر»"
+  },
+  {
+   "id": "b1-03",
+   "seviye": "B1",
+   "no": 3,
+   "ad": "Haberler",
+   "fa": "اخبار",
+   "konu": "Edilgen çatı: sıfat-fiil + شدن (ساخته شد، گفته می‌شود)"
+  },
+  {
+   "id": "b1-04",
+   "seviye": "B1",
+   "no": 4,
+   "ad": "Teknoloji",
+   "fa": "فناوری",
+   "konu": "Edilgen ileri · «توسطِ» · edilgen ile zamanlar"
+  },
+  {
+   "id": "b1-05",
+   "seviye": "B1",
+   "no": 5,
+   "ad": "İş Başvurusu",
+   "fa": "درخواست کار",
+   "konu": "Geçmiş istek kipi (ماضی التزامی): رفته باشم"
+  },
+  {
+   "id": "b1-06",
+   "seviye": "B1",
+   "no": 6,
+   "ad": "Mülakat",
+   "fa": "مصاحبهٔ کاری",
+   "konu": "Gerçek dışı koşul: «اگر … می‌…، … می‌…»"
+  },
+  {
+   "id": "b1-07",
+   "seviye": "B1",
+   "no": 7,
+   "ad": "Şiraz",
+   "fa": "شیراز",
+   "konu": "İlgi cümlesi: «که» + را'lı ve را'sız yan cümleler"
+  },
+  {
+   "id": "b1-08",
+   "seviye": "B1",
+   "no": 8,
+   "ad": "İran Mimarisi",
+   "fa": "معماری ایرانی",
+   "konu": "Belirleyici ـی + «که»: «شهری که …» · «جایی که»"
+  },
+  {
+   "id": "b1-09",
+   "seviye": "B1",
+   "no": 9,
+   "ad": "Taarof",
+   "fa": "تعارف",
+   "konu": "Nezaket fiilleri: فرمودن، تشریف آوردن، میل کردن، عرض کردن"
+  },
+  {
+   "id": "b1-10",
+   "seviye": "B1",
+   "no": 10,
+   "ad": "Misafirlik",
+   "fa": "مهمانی",
+   "konu": "Konuşma dili (محاوره) 1: میرم، میاد، نمی‌دونم"
+  },
+  {
+   "id": "b1-11",
+   "seviye": "B1",
+   "no": 11,
+   "ad": "Sokakta Konuşma Dili",
+   "fa": "زبان کوچه",
+   "konu": "Konuşma dili 2: را→رو/ـو، است→ـه، با هم→باهم"
+  },
+  {
+   "id": "b1-12",
+   "seviye": "B1",
+   "no": 12,
+   "ad": "Çayhanede",
+   "fa": "در قهوه‌خانه",
+   "konu": "Sık deyimler 1 (اصطلاحات): دست به کار شدن، سر زدن"
+  },
+  {
+   "id": "b1-13",
+   "seviye": "B1",
+   "no": 13,
+   "ad": "Eğitim Sistemi",
+   "fa": "نظام آموزشی",
+   "konu": "Sebep: چون، زیرا، به خاطرِ، از آنجا که"
+  },
+  {
+   "id": "b1-14",
+   "seviye": "B1",
+   "no": 14,
+   "ad": "Sınav Dönemi",
+   "fa": "فصل امتحان",
+   "konu": "Sonuç: بنابراین، پس، در نتیجه، به همین دلیل"
+  },
+  {
+   "id": "b1-15",
+   "seviye": "B1",
+   "no": 15,
+   "ad": "Çevre Sorunları",
+   "fa": "مسائل محیط زیستی",
+   "konu": "«باید … می‌شد» · gereklilik ve pişmanlık"
+  },
+  {
+   "id": "b1-16",
+   "seviye": "B1",
+   "no": 16,
+   "ad": "Sağlık Sistemi",
+   "fa": "نظام سلامت",
+   "konu": "Dolaylı anlatım: «گفت که …» · zaman kaydırması"
+  },
+  {
+   "id": "b1-17",
+   "seviye": "B1",
+   "no": 17,
+   "ad": "Bilim Dünyası",
+   "fa": "دنیای علم",
+   "konu": "Dolaylı soru ve emir: «پرسید که آیا …»، «گفت که برو»"
+  },
+  {
+   "id": "b1-18",
+   "seviye": "B1",
+   "no": 18,
+   "ad": "Ünlüler",
+   "fa": "مشاهیر",
+   "konu": "Biyografi dili · tarihler · ماضی نقلی ve بعید birlikte"
+  },
+  {
+   "id": "b1-19",
+   "seviye": "B1",
+   "no": 19,
+   "ad": "Hat ve Minyatür",
+   "fa": "خوشنویسی و نگارگری",
+   "konu": "Hâl sıfat-fiili ـان: خندان، گریان · «در حالی که»"
+  },
+  {
+   "id": "b1-20",
+   "seviye": "B1",
+   "no": 20,
+   "ad": "Musiki",
+   "fa": "موسیقی",
+   "konu": "Belgisiz zamirler: هر کس، هر چه، هیچ کس، چیزی"
+  },
+  {
+   "id": "b1-21",
+   "seviye": "B1",
+   "no": 21,
+   "ad": "Hâfız'a Giriş",
+   "fa": "آشنایی با حافظ",
+   "konu": "Edebî kelime · beyit okuma · eski ve yeni Farsça"
+  },
+  {
+   "id": "b1-22",
+   "seviye": "B1",
+   "no": 22,
+   "ad": "Sa'dî ve Gülistan",
+   "fa": "سعدی و گلستان",
+   "konu": "Klasik hikâye (حکایت) okuma · eski fiil biçimleri"
+  },
+  {
+   "id": "b1-23",
+   "seviye": "B1",
+   "no": 23,
+   "ad": "Ekonomi",
+   "fa": "اقتصاد",
+   "konu": "Yüzde, kesir, büyük sayılar · grafik anlatma"
+  },
+  {
+   "id": "b1-24",
+   "seviye": "B1",
+   "no": 24,
+   "ad": "Yezd'de Bir Hafta",
+   "fa": "یک هفته در یزد",
+   "konu": "B1 tekrar"
+  },
+  {
+   "id": "b2-01",
+   "seviye": "B2",
+   "no": 1,
+   "ad": "Aile ve Toplum",
+   "fa": "خانواده و جامعه",
+   "konu": "Karşıtlık: با اینکه، اگرچه، هرچند، با وجود"
+  },
+  {
+   "id": "b2-02",
+   "seviye": "B2",
+   "no": 2,
+   "ad": "Kuşaklar",
+   "fa": "نسل‌ها",
+   "konu": "«نه تنها … بلکه» · «هر چه … ـتر، … ـتر»"
+  },
+  {
+   "id": "b2-03",
+   "seviye": "B2",
+   "no": 3,
+   "ad": "Göç",
+   "fa": "مهاجرت",
+   "konu": "Geçmişte gerçek dışı koşul: «اگر رفته بودم، …»"
+  },
+  {
+   "id": "b2-04",
+   "seviye": "B2",
+   "no": 4,
+   "ad": "Şehirleşme",
+   "fa": "شهرنشینی",
+   "konu": "ماضی التزامی ileri · «شاید … باشد»"
+  },
+  {
+   "id": "b2-05",
+   "seviye": "B2",
+   "no": 5,
+   "ad": "Kadın ve Çalışma",
+   "fa": "زن و کار",
+   "konu": "«در حالِ + mastar» · isim-fiil yapıları"
+  },
+  {
+   "id": "b2-06",
+   "seviye": "B2",
+   "no": 6,
+   "ad": "Gençlik",
+   "fa": "جوانان",
+   "konu": "Yazı dili ↔ konuşma dili dönüşümü"
+  },
+  {
+   "id": "b2-07",
+   "seviye": "B2",
+   "no": 7,
+   "ad": "Basın",
+   "fa": "مطبوعات",
+   "konu": "Haber dili kalıpları · edilgen ve aktarma"
+  },
+  {
+   "id": "b2-08",
+   "seviye": "B2",
+   "no": 8,
+   "ad": "Sosyal Medya",
+   "fa": "شبکه‌های اجتماعی",
+   "konu": "Aktarma fiilleri: اظهار کرد، افزود، تأکید کرد"
+  },
+  {
+   "id": "b2-09",
+   "seviye": "B2",
+   "no": 9,
+   "ad": "Eski İran",
+   "fa": "ایران باستان",
+   "konu": "Tarih anlatımı · zamanların bir arada kullanımı"
+  },
+  {
+   "id": "b2-10",
+   "seviye": "B2",
+   "no": 10,
+   "ad": "İslam'la Gelen",
+   "fa": "ایران پس از اسلام",
+   "konu": "Arapça kökenli kelimeler ve kırık çoğullar (کتب، علما)"
+  },
+  {
+   "id": "b2-11",
+   "seviye": "B2",
+   "no": 11,
+   "ad": "Türk ve Fars",
+   "fa": "ترک و فارس",
+   "konu": "Türkçedeki Farsça kelimeler · yanlış dostlar"
+  },
+  {
+   "id": "b2-12",
+   "seviye": "B2",
+   "no": 12,
+   "ad": "Safevîler ve İsfahan",
+   "fa": "صفویه و اصفهان",
+   "konu": "Uzun izafe zincirleri · sıfat zincirleri"
+  },
+  {
+   "id": "b2-13",
+   "seviye": "B2",
+   "no": 13,
+   "ad": "Felsefeye Giriş",
+   "fa": "درآمدی بر فلسفه",
+   "konu": "Soyut isim ekleri: ـیت، ـش، ـی، ـگی"
+  },
+  {
+   "id": "b2-14",
+   "seviye": "B2",
+   "no": 14,
+   "ad": "Ahlak",
+   "fa": "اخلاق",
+   "konu": "Öğüt ve ikna kalıpları"
+  },
+  {
+   "id": "b2-15",
+   "seviye": "B2",
+   "no": 15,
+   "ad": "Hukuka Giriş",
+   "fa": "حقوق",
+   "konu": "Resmî dil: «مقرر است»، «موظف است»، «ممنوع است»"
+  },
+  {
+   "id": "b2-16",
+   "seviye": "B2",
+   "no": 16,
+   "ad": "İş Dünyası",
+   "fa": "کسب و کار",
+   "konu": "Rapor ve sunum dili"
+  },
+  {
+   "id": "b2-17",
+   "seviye": "B2",
+   "no": 17,
+   "ad": "Tıp",
+   "fa": "پزشکی",
+   "konu": "Terimler · Arapça kalıplar (فاعل، مفعول، مصدر)"
+  },
+  {
+   "id": "b2-18",
+   "seviye": "B2",
+   "no": 18,
+   "ad": "İklim",
+   "fa": "اقلیم",
+   "konu": "Neden-sonuç zincirleri · varsayım dili"
+  },
+  {
+   "id": "b2-19",
+   "seviye": "B2",
+   "no": 19,
+   "ad": "İran Sineması",
+   "fa": "سینمای ایران",
+   "konu": "Eleştiri dili · görüş bildirme"
+  },
+  {
+   "id": "b2-20",
+   "seviye": "B2",
+   "no": 20,
+   "ad": "Mesnevî'den Hikâyeler",
+   "fa": "حکایت‌هایی از مثنوی",
+   "konu": "Mesnevî dili · beyitlerin nesre çevrilmesi"
+  },
+  {
+   "id": "b2-21",
+   "seviye": "B2",
+   "no": 21,
+   "ad": "Şehnâme",
+   "fa": "شاهنامه",
+   "konu": "Destan dili · eski kelimeler"
+  },
+  {
+   "id": "b2-22",
+   "seviye": "B2",
+   "no": 22,
+   "ad": "Atasözleri",
+   "fa": "ضرب‌المثل‌ها",
+   "konu": "Atasözleri ve kullanım yerleri"
+  },
+  {
+   "id": "b2-23",
+   "seviye": "B2",
+   "no": 23,
+   "ad": "Deyim ve Kinaye",
+   "fa": "کنایه و اصطلاح",
+   "konu": "Kinaye (کنایه) · mecaz anlamlar"
+  },
+  {
+   "id": "b2-24",
+   "seviye": "B2",
+   "no": 24,
+   "ad": "Meşhed ve Tûs",
+   "fa": "مشهد و توس",
+   "konu": "B2 tekrar"
+  },
+  {
+   "id": "b2p-01",
+   "seviye": "B2+",
+   "no": 1,
+   "ad": "Görüş Bildirme",
+   "fa": "اظهار نظر",
+   "konu": "«به نظر من»، «از دیدگاهِ»، «به عقیدهٔ»"
+  },
+  {
+   "id": "b2p-02",
+   "seviye": "B2+",
+   "no": 2,
+   "ad": "Karşı Görüş",
+   "fa": "دیدگاه مخالف",
+   "konu": "«با این حال»، «در عوض»، «برعکس»، «از سوی دیگر»"
+  },
+  {
+   "id": "b2p-03",
+   "seviye": "B2+",
+   "no": 3,
+   "ad": "Makale Yazmak",
+   "fa": "مقاله‌نویسی",
+   "konu": "Paragraf düzeni · geçiş ifadeleri"
+  },
+  {
+   "id": "b2p-04",
+   "seviye": "B2+",
+   "no": 4,
+   "ad": "Özet Çıkarmak",
+   "fa": "خلاصه‌نویسی",
+   "konu": "Özetleme ve yeniden ifade kalıpları"
+  },
+  {
+   "id": "b2p-05",
+   "seviye": "B2+",
+   "no": 5,
+   "ad": "Psikoloji",
+   "fa": "روان‌شناسی",
+   "konu": "Soyut kavramlar · duygu ve düşünce fiilleri"
+  },
+  {
+   "id": "b2p-06",
+   "seviye": "B2+",
+   "no": 6,
+   "ad": "Eğitim Felsefesi",
+   "fa": "فلسفهٔ تعلیم و تربیت",
+   "konu": "Mastarlı cümleler: «… کردنِ … لازم است»"
+  },
+  {
+   "id": "b2p-07",
+   "seviye": "B2+",
+   "no": 7,
+   "ad": "Medeniyet",
+   "fa": "تمدن",
+   "konu": "Arapça ikilemeler ve terkipler"
+  },
+  {
+   "id": "b2p-08",
+   "seviye": "B2+",
+   "no": 8,
+   "ad": "Çeviri Sanatı",
+   "fa": "هنر ترجمه",
+   "konu": "Türkçe ↔ Farsça çeviri teknikleri"
+  },
+  {
+   "id": "b2p-09",
+   "seviye": "B2+",
+   "no": 9,
+   "ad": "Resmî Yazışma",
+   "fa": "نامهٔ اداری",
+   "konu": "Dilekçe ve resmî mektup kalıpları"
+  },
+  {
+   "id": "b2p-10",
+   "seviye": "B2+",
+   "no": 10,
+   "ad": "Modern Öykü",
+   "fa": "داستان کوتاه معاصر",
+   "konu": "Modern nesir dili · anlatıcı türleri"
+  },
+  {
+   "id": "b2p-11",
+   "seviye": "B2+",
+   "no": 11,
+   "ad": "Modern Nesir",
+   "fa": "نثر معاصر",
+   "konu": "İç ses, betimleme, üslup"
+  },
+  {
+   "id": "b2p-12",
+   "seviye": "B2+",
+   "no": 12,
+   "ad": "Yeni Şiir",
+   "fa": "شعر نو",
+   "konu": "Nîmâ ve serbest şiir · imge dili"
+  },
+  {
+   "id": "b2p-13",
+   "seviye": "B2+",
+   "no": 13,
+   "ad": "Din ve Toplum",
+   "fa": "دین و جامعه",
+   "konu": "Dinî terimler Farsçada"
+  },
+  {
+   "id": "b2p-14",
+   "seviye": "B2+",
+   "no": 14,
+   "ad": "Tasavvuf Dili",
+   "fa": "زبان عرفان",
+   "konu": "Tasavvuf terimleri: سالک، مقام، حال، فنا"
+  },
+  {
+   "id": "b2p-15",
+   "seviye": "B2+",
+   "no": 15,
+   "ad": "İbn Sînâ",
+   "fa": "ابن سینا",
+   "konu": "Bilim tarihi · eski bilim terimleri"
+  },
+  {
+   "id": "b2p-16",
+   "seviye": "B2+",
+   "no": 16,
+   "ad": "İran Coğrafyası",
+   "fa": "جغرافیای ایران",
+   "konu": "Dağlar, çöller, iklim kuşakları"
+  },
+  {
+   "id": "b2p-17",
+   "seviye": "B2+",
+   "no": 17,
+   "ad": "Ekonomi Politikası",
+   "fa": "سیاست اقتصادی",
+   "konu": "Haber analizi dili"
+  },
+  {
+   "id": "b2p-18",
+   "seviye": "B2+",
+   "no": 18,
+   "ad": "Diplomasi",
+   "fa": "دیپلماسی",
+   "konu": "Diplomatik dil ve nezaket"
+  },
+  {
+   "id": "b2p-19",
+   "seviye": "B2+",
+   "no": 19,
+   "ad": "Hukuk ve Haklar",
+   "fa": "حقوق و آزادی‌ها",
+   "konu": "Hukuk metni okuma"
+  },
+  {
+   "id": "b2p-20",
+   "seviye": "B2+",
+   "no": 20,
+   "ad": "Teknoloji Etiği",
+   "fa": "اخلاق فناوری",
+   "konu": "Tartışma metni kurma"
+  },
+  {
+   "id": "b2p-21",
+   "seviye": "B2+",
+   "no": 21,
+   "ad": "Edebî Sanatlar",
+   "fa": "آرایه‌های ادبی",
+   "konu": "Teşbih, istiare, tenasüp, cinas"
+  },
+  {
+   "id": "b2p-22",
+   "seviye": "B2+",
+   "no": 22,
+   "ad": "Eş Anlamlılar ve Nüanslar",
+   "fa": "مترادف‌ها",
+   "konu": "Nüanslı sıfatlar ve fiiller"
+  },
+  {
+   "id": "b2p-23",
+   "seviye": "B2+",
+   "no": 23,
+   "ad": "Mecaz ve Kinaye",
+   "fa": "مجاز و کنایه",
+   "konu": "İleri deyimler"
+  },
+  {
+   "id": "b2p-24",
+   "seviye": "B2+",
+   "no": 24,
+   "ad": "Konferans",
+   "fa": "همایش",
+   "konu": "B2+ tekrar · sözlü sunum"
+  },
+  {
+   "id": "c1-01",
+   "seviye": "C1",
+   "no": 1,
+   "ad": "Akademik Okuma",
+   "fa": "خواندن دانشگاهی",
+   "konu": "Makale yapısı · özet (چکیده) · anahtar kelimeler"
+  },
+  {
+   "id": "c1-02",
+   "seviye": "C1",
+   "no": 2,
+   "ad": "Akademik Yazım",
+   "fa": "نگارش دانشگاهی",
+   "konu": "Kaynak gösterme · alıntı · akademik üslup"
+  },
+  {
+   "id": "c1-03",
+   "seviye": "C1",
+   "no": 3,
+   "ad": "Kâbûsnâme",
+   "fa": "قابوس‌نامه",
+   "konu": "Klasik öğüt nesri"
+  },
+  {
+   "id": "c1-04",
+   "seviye": "C1",
+   "no": 4,
+   "ad": "Siyâsetnâme",
+   "fa": "سیاست‌نامه",
+   "konu": "Klasik siyaset nesri"
+  },
+  {
+   "id": "c1-05",
+   "seviye": "C1",
+   "no": 5,
+   "ad": "Târîh-i Beyhakî",
+   "fa": "تاریخ بیهقی",
+   "konu": "Klasik tarih nesri"
+  },
+  {
+   "id": "c1-06",
+   "seviye": "C1",
+   "no": 6,
+   "ad": "Gülistan Şerhi",
+   "fa": "شرح گلستان",
+   "konu": "Seci'li nesir · Arapça cümleler"
+  },
+  {
+   "id": "c1-07",
+   "seviye": "C1",
+   "no": 7,
+   "ad": "Hâfız Şerhi",
+   "fa": "شرح غزل حافظ",
+   "konu": "Gazel çözümleme · îhâm"
+  },
+  {
+   "id": "c1-08",
+   "seviye": "C1",
+   "no": 8,
+   "ad": "Mesnevî Şerhi",
+   "fa": "شرح مثنوی",
+   "konu": "Temsil ve tasavvufî anlam"
+  },
+  {
+   "id": "c1-09",
+   "seviye": "C1",
+   "no": 9,
+   "ad": "Hayyâm'ın Rubaileri",
+   "fa": "رباعیات خیام",
+   "konu": "Rubai vezni ve düşünce dünyası"
+  },
+  {
+   "id": "c1-10",
+   "seviye": "C1",
+   "no": 10,
+   "ad": "Hikmet Terimleri",
+   "fa": "اصطلاحات حکمت",
+   "konu": "Felsefe terimleri Farsçada"
+  },
+  {
+   "id": "c1-11",
+   "seviye": "C1",
+   "no": 11,
+   "ad": "Kelâm Terimleri",
+   "fa": "اصطلاحات کلام",
+   "konu": "Akaid ve kelâm Farsça okuma"
+  },
+  {
+   "id": "c1-12",
+   "seviye": "C1",
+   "no": 12,
+   "ad": "Fıkıh Terimleri",
+   "fa": "اصطلاحات فقه",
+   "konu": "Fıkıh metni Farsça okuma"
+  },
+  {
+   "id": "c1-13",
+   "seviye": "C1",
+   "no": 13,
+   "ad": "Farsça Tefsir Okuma",
+   "fa": "خواندن تفسیر فارسی",
+   "konu": "Klasik Farsça tefsir dili (Keşfü'l-esrâr vb.)"
+  },
+  {
+   "id": "c1-14",
+   "seviye": "C1",
+   "no": 14,
+   "ad": "Farsça Hadis Şerhi",
+   "fa": "شرح حدیث به فارسی",
+   "konu": "Hadis tercüme ve şerh dili"
+  },
+  {
+   "id": "c1-15",
+   "seviye": "C1",
+   "no": 15,
+   "ad": "Çağdaş Düşünce",
+   "fa": "اندیشهٔ معاصر",
+   "konu": "Düşünce metinleri okuma"
+  },
+  {
+   "id": "c1-16",
+   "seviye": "C1",
+   "no": 16,
+   "ad": "Başyazı",
+   "fa": "سرمقاله",
+   "konu": "Gazete başyazısı çözümleme"
+  },
+  {
+   "id": "c1-17",
+   "seviye": "C1",
+   "no": 17,
+   "ad": "Radyo ve Televizyon",
+   "fa": "رادیو و تلویزیون",
+   "konu": "Dinleme · resmî konuşma dili"
+  },
+  {
+   "id": "c1-18",
+   "seviye": "C1",
+   "no": 18,
+   "ad": "Edebî Eleştiri",
+   "fa": "نقد ادبی",
+   "konu": "Eleştiri terimleri"
+  },
+  {
+   "id": "c1-19",
+   "seviye": "C1",
+   "no": 19,
+   "ad": "Çeviri: Farsçadan Türkçeye",
+   "fa": "ترجمه از فارسی به ترکی",
+   "konu": "İleri çeviri atölyesi"
+  },
+  {
+   "id": "c1-20",
+   "seviye": "C1",
+   "no": 20,
+   "ad": "Çeviri: Türkçeden Farsçaya",
+   "fa": "ترجمه از ترکی به فارسی",
+   "konu": "İleri çeviri atölyesi"
+  },
+  {
+   "id": "c1-21",
+   "seviye": "C1",
+   "no": 21,
+   "ad": "Derî ve Tacikçe",
+   "fa": "دری و تاجیکی",
+   "konu": "Farsçanın kolları · farklar"
+  },
+  {
+   "id": "c1-22",
+   "seviye": "C1",
+   "no": 22,
+   "ad": "Osmanlı'da Farsça",
+   "fa": "فارسی در عثمانی",
+   "konu": "Osmanlı Farsçası · münşeat"
+  },
+  {
+   "id": "c1-23",
+   "seviye": "C1",
+   "no": 23,
+   "ad": "Hitabet",
+   "fa": "خطابه",
+   "konu": "Konuşma metni ve vaaz dili"
+  },
+  {
+   "id": "c1-24",
+   "seviye": "C1",
+   "no": 24,
+   "ad": "İleri Tekrar",
+   "fa": "مرور پیشرفته",
+   "konu": "C1 tekrar"
+  },
+  {
+   "id": "c2-01",
+   "seviye": "C2",
+   "no": 1,
+   "ad": "Mantıku't-Tayr",
+   "fa": "منطق‌الطیر",
+   "konu": "Attâr · temsilî anlatım"
+  },
+  {
+   "id": "c2-02",
+   "seviye": "C2",
+   "no": 2,
+   "ad": "Leylâ vü Mecnûn",
+   "fa": "لیلی و مجنون",
+   "konu": "Nizâmî · mesnevî dili"
+  },
+  {
+   "id": "c2-03",
+   "seviye": "C2",
+   "no": 3,
+   "ad": "Kelîle ve Dimne",
+   "fa": "کلیله و دمنه",
+   "konu": "Fabl nesri"
+  },
+  {
+   "id": "c2-04",
+   "seviye": "C2",
+   "no": 4,
+   "ad": "Câmî",
+   "fa": "جامی",
+   "konu": "Bahâristân ve Nefehât"
+  },
+  {
+   "id": "c2-05",
+   "seviye": "C2",
+   "no": 5,
+   "ad": "Bîdil",
+   "fa": "بیدل",
+   "konu": "Sebk-i Hindî"
+  },
+  {
+   "id": "c2-06",
+   "seviye": "C2",
+   "no": 6,
+   "ad": "Dîvân-ı Kebîr",
+   "fa": "دیوان شمس",
+   "konu": "Mevlânâ'nın gazelleri"
+  },
+  {
+   "id": "c2-07",
+   "seviye": "C2",
+   "no": 7,
+   "ad": "İkbâl'in Farsçası",
+   "fa": "فارسی اقبال",
+   "konu": "Esrâr-ı Hodî"
+  },
+  {
+   "id": "c2-08",
+   "seviye": "C2",
+   "no": 8,
+   "ad": "Kadim İnşâ",
+   "fa": "انشای قدیم",
+   "konu": "Münşeat ve mektup sanatı"
+  },
+  {
+   "id": "c2-09",
+   "seviye": "C2",
+   "no": 9,
+   "ad": "Tezkireler",
+   "fa": "تذکره‌ها",
+   "konu": "Şair biyografileri okuma"
+  },
+  {
+   "id": "c2-10",
+   "seviye": "C2",
+   "no": 10,
+   "ad": "Sefernâme",
+   "fa": "سفرنامهٔ ناصرخسرو",
+   "konu": "Seyahatname nesri"
+  },
+  {
+   "id": "c2-11",
+   "seviye": "C2",
+   "no": 11,
+   "ad": "Taberî Tercümesi",
+   "fa": "ترجمهٔ تاریخ طبری",
+   "konu": "Erken Farsça nesir"
+  },
+  {
+   "id": "c2-12",
+   "seviye": "C2",
+   "no": 12,
+   "ad": "Sözlük Kullanımı",
+   "fa": "فرهنگ‌نویسی",
+   "konu": "Dehhudâ, Muîn · sözlük okuma"
+  },
+  {
+   "id": "c2-13",
+   "seviye": "C2",
+   "no": 13,
+   "ad": "Akademik Tartışma",
+   "fa": "مناظرهٔ علمی",
+   "konu": "Münazara dili"
+  },
+  {
+   "id": "c2-14",
+   "seviye": "C2",
+   "no": 14,
+   "ad": "Sözlü Sunum",
+   "fa": "ارائهٔ شفاهی",
+   "konu": "Uzun konuşma kurma"
+  },
+  {
+   "id": "c2-15",
+   "seviye": "C2",
+   "no": 15,
+   "ad": "Ardıl Çeviri",
+   "fa": "ترجمهٔ شفاهی",
+   "konu": "Sözlü çeviri teknikleri"
+  },
+  {
+   "id": "c2-16",
+   "seviye": "C2",
+   "no": 16,
+   "ad": "Hukuk Metinleri",
+   "fa": "متون حقوقی",
+   "konu": "Kanun ve sözleşme dili"
+  },
+  {
+   "id": "c2-17",
+   "seviye": "C2",
+   "no": 17,
+   "ad": "Felsefi Metin",
+   "fa": "متن فلسفی",
+   "konu": "Mollâ Sadrâ ve Sühreverdî'den terimler"
+  },
+  {
+   "id": "c2-18",
+   "seviye": "C2",
+   "no": 18,
+   "ad": "Çağdaş Şiir",
+   "fa": "شعر معاصر",
+   "konu": "Modern şiir çözümleme"
+  },
+  {
+   "id": "c2-19",
+   "seviye": "C2",
+   "no": 19,
+   "ad": "Çağdaş Roman",
+   "fa": "رمان معاصر",
+   "konu": "Roman dili ve üslup"
+  },
+  {
+   "id": "c2-20",
+   "seviye": "C2",
+   "no": 20,
+   "ad": "Mizah",
+   "fa": "طنز",
+   "konu": "Ubeyd-i Zâkânî'den bugüne mizah"
+  },
+  {
+   "id": "c2-21",
+   "seviye": "C2",
+   "no": 21,
+   "ad": "Deyim Ustalığı",
+   "fa": "تسلط بر اصطلاحات",
+   "konu": "Deyim ve atasözü ustalığı"
+  },
+  {
+   "id": "c2-22",
+   "seviye": "C2",
+   "no": 22,
+   "ad": "Üslup ve Ses",
+   "fa": "سبک‌شناسی",
+   "konu": "Üslup bilimi"
+  },
+  {
+   "id": "c2-23",
+   "seviye": "C2",
+   "no": 23,
+   "ad": "Kendi Metnini Yazmak",
+   "fa": "نگارش خلاق",
+   "konu": "Yaratıcı yazı"
+  },
+  {
+   "id": "c2-24",
+   "seviye": "C2",
+   "no": 24,
+   "ad": "Büyük Final",
+   "fa": "پایان راه",
+   "konu": "Bütün seviyelerin sentezi"
+  }
+ ],
+ "not": "<b>Okunuş işaretleri:</b> â uzun a (آ) · a kısa a (ـَ) · e kısa e (ـِ) ve izafe · o kısa o (ـُ) · i, u uzun · ş ش · ç چ · c ج · j ژ · ḫ خ · q ق ve غ (ikisi de aynı okunur) · ' ع/ء durağı. <br><b>Kaynak:</b> Sıra, El-Mustafa'nın Pârsâ dizisindeki gibi alfabe → temel → orta → ileri akışını izler; metinler, diyaloglar ve hikâyeler el-Mihrâb için özgün olarak yazılmıştır."
+}

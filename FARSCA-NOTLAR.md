@@ -1,0 +1,44 @@
+# Âmûzeş — Farsça ders kitabı · çalışma notları
+
+Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku.
+
+## Nerede ne var
+- **Sayfa:** `farsca-unite.html` (Diller › Farsça › Âmûzeş). Elle düzenleme: `tools/farsca/_govde.html`'i değiştir, sonra `python3 tools/farsca/sayfa_kur.py` çalıştır (CSS'i `ingilizce-unite.html`'den alır, görünüm İngilizceyle aynı kalır).
+- **Harita:** `data/farsca-ders/harita.json`, `tools/farsca/harita.py` ile kurulur. 8 seviye, 174 ünite: Elifbâ (6), A1, A2, B1, B2, B2+, C1, C2 (her biri 24). Ünite adları ve dilbilgisi konuları `harita.py` içindeki listede.
+- **Ünite verisi:** `data/farsca-ders/<id>.json` (ör. `b1-01.json`). Kaynağı `tools/farsca/<id>.py` (ör. `b1_01.py`). Çalıştırınca denetler, JSON'u yazar ve haritada üniteyi açar.
+- **Denetim:** `tools/farsca/denetle.py`, seviye ölçüleri `OLCU` içinde.
+- **Örnek ünite:** `tools/farsca/a1_01.py`. Yeni üniteyi bunun biçiminde yaz.
+- **Ses:** Cihazda Farsça ses varsa o kullanılır; yoksa internet sesi (`api/ses?v=f|m`: Dilara / Farid). Diyalogda `kisiler` değeri çiftse kadın, tekse erkek sesi.
+
+## Sıra (kullanıcının isteği)
+**Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
+Hazır olan: a1-01.
+
+## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
+- Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
+- Dilbilgisi: açıklama (HTML, Türkçe), 1–3 tablo, isteğe bağlı kartlar ve notlar, 10 örnek cümle `[fa, ok, tr]`.
+- Alıştırma A (boşluk doldurma): 8 soru, `___` ile. Alıştırma B (hangisi doğru): 8 soru, `neden` alanı dolu.
+- 2 diyalog: her biri en az 14 satır `[kişi, fa, ok, tr]`, başlık ve durum açıklaması.
+- Eşleştirme: 6 çift `[ifade, cevap]`.
+- Okuma: 3 paragraf `[fa, tr]` ve 5 soru. B1'de en az 200 kelime.
+- Kurma: 4 cümle (`parca` doğru sırada, `sahte` 2 yanlış blok).
+- 20 kelime: `k, ok, t, tr, tanim (Farsça), tanimTr, ornek, ornekOk, ornekTr`, gerekirse `bicim` (hikâyede geçen ekli biçimler, ör. `["کتاب","کتاب~ها","کتابم"]`). Kelime önceki ünitelerde geçmemeli.
+- Hikâye: 6–8 paragraf. B1'de 430–560 kelime. 20 hedef kelimenin hepsi geçmeli. 7 soru ve özet kurucu.
+- Yazım: yarım boşluk için `~` yaz (`می~روم`, `کتاب~ها`). Arapça ي/ك otomatik ی/ک yapılır. Sorularda ve şıklarda doğru cevap her zaman `d` ile gösterilir; sayfa şıkları kendisi karıştırır.
+
+## Okunuş işaretleri (her yerde aynı)
+â (آ, uzun a) · a (kısa ـَ) · e (kısa ـِ ve izafe: `ketâb-e man`; ünlüden sonra `-ye`: `dâneşcu-ye`) · o (kısa ـُ) · i · u · ey · ow · ş ش · ç چ · c ج · j ژ · ḫ خ · q ق ve غ · ' ع/ء · h ح/ه · s ث/س/ص · z ذ/ز/ض/ظ · t ت/ط
+
+## İçerik ilkeleri
+- Konu sırası Farsçanın kendi akışına göre (`harita.py`). İngilizce ünitelerin konuları kopyalanmaz.
+- El-Mustafa'nın **Pârsâ** dizisi (alfabe cildi + Fârsî-yi Umûmî 1–3; toplam 13 cilt) yön gösterir. Metinler, diyaloglar ve hikâyeler **özgün yazılır**; kitaplardan metin kopyalanmaz (telif). Kullanıcı PDF yüklerse yalnız konu ve dilbilgisi sırası alınır.
+- Dil İran Farsçası (Tahran). Konuşma dili B1-10/11'de öğretilir; ondan önce yazı dili esastır.
+- Karakterler ve mekânlar İran'dan; arada Türk öğrenci (Emre) ve Türkiye bağlantısı olabilir. İçerik el-Mihrâb'ın İslami çizgisine uygun.
+- B1'de 1–2 cümlelik Hâfız/Sa'dî alıntısı olabilir (klasik metin, telifsiz).
+
+## Yayın
+`tools/farsca/yayin.sh "mesaj"`: sw.js sürümünü +1 yapar, commit eder, main ve kadem dallarına push eder.
+Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.sh "Farsça B1 Ünite 1"`.
+
+## Yapılanlar
+- 2026-12-04: Sayfa motoru, 174 ünitelik harita, denetim aracı, a1-01, Diller sayfası bağlantısı.
