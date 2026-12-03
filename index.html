@@ -117,7 +117,7 @@ a{color:var(--accent)}
 .rd{position:fixed;top:0;left:0;right:0;bottom:64px;z-index:45;background:var(--bg) var(--pat);display:flex;flex-direction:column}
 .rd-h{display:flex;align-items:center;gap:8px;height:52px;padding:0 10px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
 .rd-h b{font-family:var(--disp);font-size:21px;color:var(--accent)}
-.rd-ay{flex:none;max-height:36vh;overflow-y:auto;background:var(--card);border-bottom:2px solid var(--gold);padding:8px 22px 10px;font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize)*.88);line-height:2.1;direction:rtl;text-align:right;cursor:pointer;box-shadow:0 8px 18px -14px rgba(80,55,10,.6);position:relative;z-index:2}
+.rd-ay{flex:none;max-height:26vh;overflow-y:auto;background:var(--card);border-bottom:2px solid var(--gold);padding:8px 22px 10px;font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize)*.72);line-height:2;direction:rtl;text-align:right;cursor:pointer;box-shadow:0 8px 18px -14px rgba(80,55,10,.6);position:relative;z-index:2}
 .rd-ay.min{max-height:2.5em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:calc(var(--qsize)*.66)}
 .rd-tabs{flex:none;display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:var(--paper);border-bottom:1px solid var(--line);scrollbar-width:none}
 .rd-tabs::-webkit-scrollbar{display:none}
@@ -144,7 +144,9 @@ a{color:var(--accent)}
 .rd-an .pill{padding:6px 12px;font-size:13px}.rd-an .pill[disabled]{opacity:.4}
 .rd-git{display:block;margin:0 0 8px auto;font-size:12.5px;padding:6px 12px;direction:ltr}
 .rd-ay.min .rd-an,.rd-ay.min .rd-git{display:none}
-.rd:not(.wide) .rd-f .pill{visibility:hidden}
+/* âyet üstte küçük durur (dokununca tek satıra iner/açılır); alt çubukta önceki/sonraki âyet hep görünür */
+.sf-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:900px;margin:4px auto 6px;padding:10px 16px;border-top:1px dashed var(--line2);font:600 13px var(--ui);color:var(--muted)}
+.sf-nav .pill{padding:8px 14px;font-size:14px}.sf-nav .pill[disabled]{opacity:.4}
 .rd-h .lb{margin-inline-start:4px}.rd-h .pill{white-space:nowrap}
 #rdT{display:none}
 .rd.focus{bottom:0;z-index:55}
@@ -157,20 +159,13 @@ a{color:var(--accent)}
 .rd.focus .rd-body .txt{padding:12px 16px 30px}
 @media(max-width:560px){.rd-h .lb{display:none}.rd-h{gap:4px;padding:0 6px}.rd-h b{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}}
 @media(min-width:700px){
-  .rd{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,24%);grid-template-rows:52px auto minmax(0,1fr) auto}
-  .rd.focus{grid-template-columns:minmax(0,1fr) minmax(200px,20%)}
-  .rd.focus .rd-ay,.rd.focus .rd-ay.min{font-size:calc(var(--qsize)*.82);line-height:2.1;padding:16px 18px}
   .rd.focus .rd-body .txt{padding:18px 40px 40px}
-  .rd.wide{grid-template-columns:minmax(0,1fr)}
-  .rd-h{grid-column:1/-1;grid-row:1}
-  .rd-ay,.rd-ay.min{grid-column:2;grid-row:2/-1;max-height:none;white-space:normal;overflow-y:auto;font-size:calc(var(--qsize)*.9);line-height:2.2;padding:18px 20px;border-bottom:0;border-inline-start:2px solid var(--gold);cursor:default}
-  .rd-tabs{grid-column:1;grid-row:2}
-  .rd-body{grid-column:1;grid-row:3}
-  .rd-f{grid-column:1;grid-row:4}
+  .rd-ay{max-height:22vh;font-size:calc(var(--qsize)*.7);line-height:2;padding:6px 26px 8px}
+  .rd-ay .rd-an{max-width:900px;margin-inline:auto}
   .rd-body .box{max-width:none}
   .rd.wide .rd-body .box{max-width:1150px}
   .rd-body .txt{padding:14px 34px 26px}
-  .rd-meal{display:block;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line2);font-family:var(--serif);font-size:var(--msize);line-height:1.7;color:var(--ink2);direction:ltr;text-align:left}
+  .rd-meal{display:none;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line2);font-family:var(--serif);font-size:var(--msize);line-height:1.7;color:var(--ink2);direction:ltr;text-align:left}
   .rd-meal b{display:block;font-family:var(--ui);font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
 }
 .scr{position:fixed;top:60px;left:0;right:0;bottom:64px;z-index:44;background:var(--bg) var(--pat);display:flex;flex-direction:column;overflow:hidden}
@@ -895,7 +890,7 @@ html.web #home #hDiller b{font-size:22px!important}
     <tr><td>Tilâvet sesleri</td><td>EveryAyah.com ve Islamic Network ses arşivi</td></tr>
     <tr><td>Tecvid renkleri, Latin okunuş</td><td>Quran.com; AlQuran.cloud</td></tr>
    </table>
-   <p><b>Programın yaptığı tek işlem:</b> Bazı tefsirler kaynakta sayfa sayfa durur. Program, okuduğunuz âyetin şerhinin başladığı yeri bulup oradan gösterir; metnin kendisine dokunmaz. Böyle durumlarda kutunun üstünde <i>sayfanın tamamını göster</i> bağlantısı çıkar.</p>
+   <p><b>Programın yaptığı tek işlem:</b> Bazı tefsirler kaynakta sayfa sayfa durur. Program sayfanın tamamını olduğu gibi gösterir; metnin kendisine dokunmaz. Metnin sonundaki <i>Önceki sayfa / Sonraki sayfa</i> düğmeleriyle sayfa sayfa ilerlenir.</p>
    <p><b>Hata görürseniz:</b> Metni kaynak sayfasıyla karşılaştırın. Fark varsa bizim tarafımızdadır, lütfen bildirin; yoksa kaynaktaki dijital nüshadan gelmektedir. İlmî çalışmalarda atıf için eserin basılı nüshasına müracaat ediniz.</p>
    <p class="note">Sûre adları, arayüz yazıları ve yazılım bu çalışma için hazırlanmıştır.</p>
   </div></div></div>
@@ -1828,18 +1823,21 @@ async function showBook(body,n,c,id,extra){
       if(!text){body.innerHTML=`<div class="msg">${M('noTextV',st.s+':'+n)}</div>`;return}
       const au=(meta&&meta[1])||r.book?.author?.ar_name||'';
       body.innerHTML=`<div class="info">${esc(au)}</div><div class="txt ltr">${fmtTr(text)}</div><div class="info" style="padding-bottom:12px">Kaynak: ${r.via} · <a href="${r.link}" target="_blank" rel="noopener">kaynak sayfasında aç</a></div>`;return}
-    if(text&&id!=='qc90'){const tr=trimToAyah(text,n);if(tr&&tr.length<text.length-20){text=tr;note=`Bu âyetin şerhi gösteriliyor · <a href="#" class="full">sayfanın tamamını göster</a>`}}
+    /* Sayfa sayfa gelen tefsirlerde artık sayfanın tamamı gösterilir (kullanıcı isteği; eskiden trimToAyah ile kırpılıyordu) */
     if(text&&C.sec&&C.secBooks&&C.secBooks.includes(+id)){
       const sec=extractSection(text,C.sec[0])||extractSection(full,C.sec[0]);
       if(sec){text=sec;note=`<b>${C.n}</b> bölümü gösteriliyor · <a href="#" class="full">kitabın bu âyetle ilgili tam metni</a>`}
     }
     const au=r.book?.author?.ar_name||r.book?.author?.name||(meta&&meta[1])||'';
     const yr=meta?meta[2]:(ex?.year||'');
-    let range='';
-    if(r.gids&&r.gids.length>1){const nums=r.gids.map(g=>st.ay.find(a=>a.g===g)?.n).filter(Boolean);if(nums.length>1&&Math.min(...nums)!==Math.max(...nums))range=` · Bu pasaj <b>${st.s}:${Math.min(...nums)}–${Math.max(...nums)}</b> âyetlerini birlikte ele alır`}
+    let range='',pIlk=n,pSon=n;
+    if(r.gids&&r.gids.length){const nums=r.gids.map(g=>st.ay.find(a=>a.g===g)?.n).filter(Boolean);if(nums.length){pIlk=Math.min(n,...nums);pSon=Math.max(n,...nums)}if(nums.length>1&&Math.min(...nums)!==Math.max(...nums))range=` · Bu pasaj <b>${st.s}:${Math.min(...nums)}–${Math.max(...nums)}</b> âyetlerini birlikte ele alır`}
+    /* metnin sonunda: önceki / sonraki sayfa (pasaj) */
+    const sayfaNav=`<div class="sf-nav" dir="ltr"><button class="pill" data-sf="${pIlk-1}" ${pIlk<=1?'disabled':''}>‹ ${trS('Önceki sayfa')}</button><span>${st.s}:${pIlk}${pSon>pIlk?'–'+pSon:''}</span><button class="pill" data-sf="${pSon+1}" ${pSon>=st.ay.length?'disabled':''}>${trS('Sonraki sayfa')} ›</button></div>`;
     if(!text){body.innerHTML=`<div class="msg">${M('noText',st.s+':'+n)}</div>`;return}
-    body.innerHTML=`<div class="info">Müellif: <b>${esc(au)}</b>${yr?` (ö. ${esc(yr)})`:''}${range}${note?'<br>'+note:''}</div><div class="txt">${fmt(text)}</div>
+    body.innerHTML=`<div class="info">Müellif: <b>${esc(au)}</b>${yr?` (ö. ${esc(yr)})`:''}${range}${note?'<br>'+note:''}</div><div class="txt">${fmt(text)}</div>${sayfaNav}
       <div class="info" style="padding-bottom:12px">Kaynak: ${r.via} · <a href="${r.link}" target="_blank" rel="noopener">kaynak sayfasında aç</a></div>`;
+    $$('[data-sf]',body).forEach(b=>b.onclick=()=>{const m=+b.dataset.sf;if(m<1||m>st.ay.length)return;if(rdOpen())openReader(m,c);else openBox(m,c)});
     const f=$('.full',body);if(f)f.onclick=ev=>{ev.preventDefault();$('.txt',body).innerHTML=fmt(full);f.replaceWith(document.createTextNode('tam metin gösteriliyor'))};
   }catch(e){
     if(!st.open||st.open.n!==n)return;

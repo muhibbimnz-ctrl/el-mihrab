@@ -67,6 +67,10 @@ main{max-width:1060px;margin:0 auto;padding:10px 14px 80px}
 .dot{position:absolute;left:12px;top:12px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:var(--paper);color:var(--ink2);font-size:20px;line-height:1;display:grid;place-items:center}
 .dot:hover,.ay.on .dot{background:var(--accent);border-color:var(--accent);color:#fff}
 .men{display:flex;flex-wrap:wrap;gap:6px;padding:2px 16px 12px;justify-content:center}
+.tb{flex:none;white-space:nowrap}
+.tbb{border-color:var(--gold);background:var(--goldSoft);color:var(--ink2)}
+/* uzun sûrelerde ekran dışındaki âyetler çizilmez (Bakara gibi sûrelerde donmayı önler) */
+.ay{content-visibility:auto;contain-intrinsic-size:auto 230px}
 .tb{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--paper);border-radius:20px;padding:6px 14px;font:600 14px var(--ui);color:var(--ink2)}
 .tb i{font-style:normal;font-family:'Amiri',serif;color:var(--gold);font-size:15px}
 .tb:hover{border-color:var(--accent)}.tb.on{background:var(--accent);border-color:var(--accent);color:#fff}.tb.on i{color:#fff}
@@ -79,7 +83,11 @@ main{max-width:1060px;margin:0 auto;padding:10px 14px 80px}
 body.km-yok .k .m,body.ok-yok .k .o{display:none}
 .mealt{margin:4px 16px 14px;padding-top:8px;border-top:1px dashed var(--line2);font:calc(16.5px * var(--tz))/1.6 var(--serif);color:var(--ink2)}
 .mealt b{font:700 11.5px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-inline-end:6px}
-body.meal-yok .mealt{display:none}
+body.meal-yok .ay:not(.mac) .mealt,body:not(.meal-yok) .ay.mac .mealt{display:none}
+.mal{display:flex;justify-content:flex-end;padding:0 14px 8px}
+.mb{border:1px solid var(--line2);background:none;border-radius:14px;padding:2px 11px;font:600 12.5px var(--ui);color:var(--muted)}
+.mb.on{border-color:var(--gold);color:var(--gold);background:var(--goldSoft)}
+.mal+.mealt{margin-top:0}
 /* çalışma kutusu (geniş) */
 .kutu{border-top:2px solid var(--accent);background:var(--paper);padding:0 0 12px}
 .kh{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line)}
@@ -113,7 +121,13 @@ body.meal-yok .mealt{display:none}
 .son{display:flex;justify-content:space-between;gap:10px;margin:24px 0}
 .kay{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.5}
 @media (max-width:700px){
-  .kh{padding:10px 10px;gap:6px}.kh .sek{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.kh .sek .tb{width:100%;justify-content:center;padding:7px 4px;font-size:13px}.kh .sek .tb i{display:none}.kh small{display:none}.ay-g{padding:10px 8px 2px 50px}.dot{left:8px;top:10px;width:36px;height:36px}
+  .kh{padding:10px 10px;gap:6px}.kh .sp{display:none}.kh small{display:none}
+  /* telefonda düğmeler tek satır, yatay kaydırılır */
+  .men,.kh .sek{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+  .men::-webkit-scrollbar,.kh .sek::-webkit-scrollbar{display:none}
+  .men::before,.men::after{content:'';margin:auto}
+  .men{padding:2px 10px 12px}.kh .sek{flex:1;min-width:0;gap:5px}
+  .men .tb i,.kh .sek .tb i{display:none}.kh .sek .tb{padding:6px 11px;font-size:13px}.ay-g{padding:10px 8px 2px 50px}.dot{left:8px;top:10px;width:36px;height:36px}
   .bas{display:none}.sure-b{min-width:0;padding:5px 10px}.git{width:56px}
   main{padding:6px 8px 70px}.kb{padding:4px 14px}:root{--qsize:30px}
   .tb{padding:5px 10px;font-size:13.5px}
@@ -158,7 +172,11 @@ const S_AR="الفاتحة|البقرة|آل عمران|النساء|المائ�
 const S_CNT=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
 const QP='https://api.quranpedia.net/v1', SAFVET=160;
 /* Safvet’in bölüm başlıkları → Türkçe karşılığı (anahtarlar harekesiz ve sade yazımla) */
-const BASLIK=[['بين يدي السوره','Sûreye giriş'],['التسميه','İsimlendirme'],['فضلها','Fazileti'],['فضل السوره','Fazileti'],['المناسبه','Münasebet'],['سبب النزول','Nüzûl sebebi'],['اللغه','Kelimeler (lügat)'],['التفسير','Tefsir'],['البلاغه','Belâgat'],['الفوائد','Fâideler'],['الفائده','Fâide'],['فائده','Fâide'],['اللطائف','İncelikler'],['لطيفه','İncelik'],['تنبيه','Uyarı'],['خاتمه','Hâtime'],['قال المفسرون',''],['الاحكام الشرعيه','Fıkhî hükümler'],['حكمه التشريع','Teşrîin hikmeti']].filter(x=>x[1]);
+/* üçüncü öğe: başlığın ait olduğu bölüm düğmesi (BOL) */
+const BASLIK=[['بين يدي السوره','Sûreye giriş','giris'],['التسميه','İsimlendirme','giris'],['فضلها','Fazileti','giris'],['فضل السوره','Fazileti','giris'],['المناسبه','Münasebet','giris'],['سبب النزول','Nüzûl sebebi','nuzul'],['سبب نزول','Nüzûl sebebi','nuzul'],['اللغه','Kelimeler (lügat)','lugat'],['التفسير','Tefsir','tefsir'],['البلاغه','Belâgat','belagat'],['الفوائد','Fâideler','fevaid'],['الفائده','Fâide','fevaid'],['فائده','Fâide','fevaid'],['اللطائف','İncelikler','fevaid'],['لطيفه','İncelik','fevaid'],['اللطيفه','İncelik','fevaid'],['تنبيه','Uyarı','fevaid'],['خاتمه','Hâtime','fevaid'],['قال المفسرون',''],['الاحكام الشرعيه','Fıkhî hükümler','fevaid'],['حكمه التشريع','Teşrîin hikmeti','fevaid']].filter(x=>x[1]);
+/* Safvet bölüm düğmeleri: [tür, düğme yazısı, kutu başlığı] */
+const BOL=[['giris','Giriş','Giriş'],['nuzul','Nüzûl','Nüzûl sebebi'],['lugat','Lügat','Lügat'],['tefsir','Tefsir','Tefsir'],['belagat','Belâgat','Belâgat'],['fevaid','Fevâid','Fevâid']];
+const BOLT=new Set(BOL.map(x=>x[0])),KELT=new Set(['sarf','irab','anlam']);
 const OFF=[0];for(let i=0;i<114;i++)OFF.push(OFF[i]+S_CNT[i]);
 
 
@@ -170,7 +188,8 @@ function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');cl
 try{const st=JSON.parse(localStorage.getItem('beyan2.set')||'{}');if(st.theme&&st.theme!=='parsomen')document.documentElement.dataset.theme=st.theme}catch(e){}
 
 
-const AY=Object.assign({km:0,ok:0,meal:1,qz:0,tz:0},LS.get('safvet.ayar',{}));if(!AY.v2){AY.km=0;AY.v2=1}
+/* Elmalılı meali varsayılan kapalı; kaydedilmiş ayar (meal:1 dahil) olduğu gibi korunur. Âyet altındaki “Meal” düğmesi yalnız o âyeti açar/kapar. */
+const AY=Object.assign({km:0,ok:0,meal:0,qz:0,tz:0},LS.get('safvet.ayar',{}));if(!AY.v2){AY.km=0;AY.v2=1}
 function ayarUygula(){
   document.body.classList.toggle('km-yok',!AY.km);document.body.classList.toggle('ok-yok',!AY.ok);document.body.classList.toggle('meal-yok',!AY.meal);
   const r=document.documentElement.style;r.setProperty('--qz',(1+AY.qz*.1).toFixed(2));r.setProperty('--tz',(1+AY.tz*.08).toFixed(2));
@@ -257,14 +276,24 @@ function safvetDuzenle(html,ayahTx){
   };
   d.body.childNodes.forEach(yuru);bitir();
   const res=[],basliklar=[];
+  /* bölümler: her başlık ve ardından gelen paragraflar, bir sonraki başlığa kadar o başlığın grubuna (BOL) yazılır.
+     İlk başlıktan önceki metin yalnız tam Safvet’te görünür. Başlıktan hemen önce duran, yalnız âyet alıntısından
+     ibaret paragraf (bir sonraki kısmın âyet metni) önceki gruba katılmaz. */
+  const bolum={};let cg=null,cur=null;
+  const salt=x=>/class="sa"/.test(x)&&sadeB(x.replace(/<span class="s[ar]"[^>]*>[^<]*<\/span>/g,'').replace(/<[^>]+>/g,'')).replace(/ /g,'').length<=20;
   out.map(x=>x.trim()).filter(x=>x&&x.replace(/<[^>]+>/g,'').trim()).forEach(x=>{
     const duz=x.replace(/<[^>]+>/g,'');const sd=sadeB(duz.slice(0,40));
     const b=BASLIK.find(([k])=>sd===k||sd.startsWith(k+' ')||sd.startsWith(k)&&/^[^:]{0,24}:/.test(duz)&&sadeB(duz.split(':')[0])===k);
     if(b){const i=x.indexOf(':');const arB=i>=0&&i<60?x.slice(0,i):x;const geri=i>=0&&i<60?x.slice(i+1).trim():'';const id='b'+basliklar.length;
-      basliklar.push([id,b[1],arB.replace(/<[^>]+>/g,'')]);res.push(`<h3 id="${id}"><span class="ar" lang="ar">${arB}</span><span class="tr">${esc(b[1])}</span></h3>`);if(geri)res.push(`<p class="bl" lang="ar">${geri}</p>`)}
-    else res.push(`<p class="bl" lang="ar">${x}</p>`);
+      if(cur)while(cur.length>1&&cur[cur.length-1].alinti)cur.pop();
+      cg=b[2]||cg;cur=cg?(bolum[cg]=bolum[cg]||[]):null;
+      const h=`<h3 id="${id}"><span class="ar" lang="ar">${arB}</span><span class="tr">${esc(b[1])}</span></h3>`;
+      basliklar.push([id,b[1],arB.replace(/<[^>]+>/g,'')]);res.push(h);if(cur)cur.push({h});
+      if(geri){const p=`<p class="bl" lang="ar">${geri}</p>`;res.push(p);if(cur)cur.push({h:p})}}
+    else{const p=`<p class="bl" lang="ar">${x}</p>`;res.push(p);if(cur)cur.push({h:p,alinti:salt(x)})}
   });
-  return{html:res.join(''),basliklar};
+  const parca={};Object.keys(bolum).forEach(k=>{const v=bolum[k].map(z=>z.h).join('');if(v)parca[k]=v});
+  return{html:res.join(''),basliklar,parca};
 }
 
 
@@ -273,6 +302,17 @@ function vBicim(t){return esc(String(t||'').trim()).replace(/﴿([^﴾]*)﴾/g,'
 /* ---------- durum ---------- */
 const st={s:1,kk:null,meal:null,acik:null};/* acik: {a, t, w} */
 const SEK=[['safvet','Safvet','صفوة التفاسير'],['sarf','Sarf','صرف'],['irab','Nahiv','إعراب'],['anlam','Anlam','معنى']];
+/* düğme şeridi: dört ana düğme + Safvet bölüm düğmeleri (bölüm metni gelene kadar gizli) */
+function sekHtml(t){return SEK.map(([k,t2,ar2])=>`<button class="tb${k===t?' on':''}" data-t="${k}">${t2} <i lang="ar">${ar2}</i></button>`).join('')+
+  BOL.map(([k,t2])=>`<button class="tb tbb hide${k===t?' on':''}" data-t="${k}">${t2}</button>`).join('')}
+/* bir âyetin Safvet bölümlerini getir, düğmeleri göster (aynı Safvet bölümündeki bütün âyetlere birden) */
+const bolKey=o=>o.s+':'+o.ayet[0];
+function bolumle(o){if(!o._r){if(!o.html)o._r={html:'',basliklar:[],parca:{}};else{const tx=o.ayet.map(x=>[x,sade((st.kk.a[x-1]||{w:[]}).w.map(v=>v[0]).join(''))]);o._r=safvetDuzenle(o.html,tx)}}return o._r}
+function dugmeGoster(a,r){const e=$('#a'+a);if(!e)return;$$('.tbb',e).forEach(b=>b.classList.toggle('hide',!r.parca[b.dataset.t]&&!b.classList.contains('on')));e.dataset.bol='1';seciliGoster(e)}
+/* telefonda kaydırılan şeritte seçili düğme görünür kalsın */
+function seciliGoster(e){const k=$('.kh .sek',e),b=k&&$('.tb.on',k);if(b&&k.scrollWidth>k.clientWidth)k.scrollLeft=b.offsetLeft-k.offsetLeft-(k.clientWidth-b.offsetWidth)/2}
+async function bolumYukle(a){const s=st.s;const e=$('#a'+a);if(!e||e.dataset.bol)return;
+  try{const o=await safvet(s,a);if(st.s!==s||!st.kk)return;const r=bolumle(o);(o.ayet.includes(a)?o.ayet:[a]).forEach(x=>dugmeGoster(x,r))}catch(err){}}
 function konum(a){LS.set('safvet.son',{s:st.s,a});history.replaceState(null,'',`#${st.s}:${a}`)}
 async function sureAc(s,a,ac){
   s=Math.max(1,Math.min(114,s|0||1));st.s=s;st.acik=null;document.body.classList.remove('ana-ekran');
@@ -288,8 +328,8 @@ async function sureAc(s,a,ac){
       return `<article class="ay" id="a${a}" data-a="${a}"><div class="ay-g">
        <div class="kl">${A.w.map((w,j)=>`<button class="k" data-w="${j}"><span class="a" lang="ar">${esc(w[0])}</span><span class="o">${esc(w[1])}</span><span class="m">${esc(w[3])}</span></button>`).join('')}<button class="ay-no" data-men title="${s}:${a}">${toAr(a)}</button></div>
        <button class="dot" data-men aria-label="Çalış: Safvet, Sarf, Nahiv, Anlam" title="Safvet · Sarf · Nahiv · Anlam">⋯</button></div>
-       <div class="men hide">${SEK.map(([k,t,ar])=>`<button class="tb" data-t="${k}">${t} <i lang="ar">${ar}</i></button>`).join('')}</div>
-       ${m?`<p class="mealt"><b>Elmalılı</b>${esc(m.t)}</p>`:''}<div class="kyer"></div></article>`}).join('')+
+       <div class="men hide">${sekHtml()}</div>
+       ${m?`<div class="mal"><button class="mb" data-meal aria-expanded="false">Meal</button></div><p class="mealt"><b>Elmalılı</b>${esc(m.t)}</p>`:''}<div class="kyer"></div></article>`}).join('')+
     `<div class="son"><button class="pill" ${s>1?'':'disabled'} onclick="sureAc(${s-1},1)">‹ ${s>1?esc(S_TR[s-2]):''}</button><button class="pill" ${s<114?'':'disabled'} onclick="sureAc(${s+1},1)">${s<114?esc(S_TR[s]):''} ›</button></div>
      <p class="kay">Safvetü’t-Tefâsîr: Muhammed Ali es-Sâbûnî (Dâru’s-Sâbûnî, 1417/1997), Quranpedia üzerinden · Sarf, i‘râb ve kelime anlamı: Vahiy (Merkez Tefsir) · Meal: Elmalılı Hamdi Yazır (sade).</p>`;
   a=Math.max(1,Math.min(S_CNT[s-1],a|0||1));
@@ -305,8 +345,10 @@ function kutuAc(a,t,w){
   const e=$('#a'+a);if(!e)return;st.acik={a,t,w};konum(a);
   e.classList.add('on');$$('.k',e).forEach(b=>b.classList.toggle('sel',w!=null&&+b.dataset.w===w));
   $('.men',e).classList.add('hide');
-  if(!ayni)$('.kyer',e).innerHTML=`<div class="kutu"><div class="kh"><div class="sek">${SEK.map(([k,t2,ar2])=>`<button class="tb${k===t?' on':''}" data-t="${k}">${t2} <i lang="ar">${ar2}</i></button>`).join('')}</div><small id="kalt"></small><span class="sp"></span><button class="ib" data-k="kapat" aria-label="Kapat">✕</button></div><div class="kb"><div class="yuk"></div><div class="yuk"></div></div>
+  if(!ayni)$('.kyer',e).innerHTML=`<div class="kutu"><div class="kh"><div class="sek">${sekHtml(t)}</div><small id="kalt"></small><span class="sp"></span><button class="ib" data-k="kapat" aria-label="Kapat">✕</button></div><div class="kb"><div class="yuk"></div><div class="yuk"></div></div>
     <div class="kf"><button class="pill" data-go="${a-1}" ${a>1?'':'disabled'}>‹ Önceki âyet</button><button class="pill" data-go="${a+1}" ${a<S_CNT[st.s-1]?'':'disabled'}>Sonraki âyet ›</button></div></div>`;
+  if(e.dataset.bol){e.dataset.bol='';}bolumYukle(a);
+  if(BOLT.has(t)){const b=$('.kh .tbb.on',e);b&&b.classList.remove('hide')}seciliGoster(e);
   doldur(a,t,w);
 }
 async function doldur(a,t,w){
@@ -316,10 +358,16 @@ async function doldur(a,t,w){
       if(kb.dataset.dolu==='safvet'){return}
       const o=await safvet(s,a);if(!hala())return;
       if(!o.html){kb.innerHTML='<p class="bos">Bu âyet için Safvet’te ayrı bir açıklama bulunamadı.</p>';return}
-      const tx=o.ayet.map(x=>[x,sade((st.kk.a[x-1]||{w:[]}).w.map(v=>v[0]).join(''))]);const r=safvetDuzenle(o.html,tx);
+      const r=bolumle(o);
       const g=o.ayet;$('#kalt',e).textContent=`${o.cilt?String(o.cilt).trim()+'. cilt':''}${o.sayfa?' · s. '+o.sayfa:''}`;
       kb.innerHTML=(g.length>1?`<p class="not">Sâbûnî bu bölümde ${g[0]}–${g[g.length-1]}. âyetleri birlikte açıklıyor.</p>`:'')+r.html;
       $$('.sa',kb).forEach(x=>x.classList.toggle('cur',+x.dataset.a===a));kb.dataset.dolu='safvet';return}
+    if(BOLT.has(t)){
+      const o=await safvet(s,a);if(!hala())return;const r=bolumle(o);const g=o.ayet;const ad=(BOL.find(x=>x[0]===t)||[])[2];
+      $('#kalt',e).textContent=`${o.cilt?String(o.cilt).trim()+'. cilt':''}${o.sayfa?' · s. '+o.sayfa:''}`;
+      const kap=g.length>1?`${g[0]}–${g[g.length-1]}. âyetleri`:`yalnız ${g[0]}. âyeti`;
+      kb.innerHTML=r.parca[t]?`<p class="not">Bu açıklama ${kap} kapsar.</p>`+r.parca[t]:`<p class="bos">Bu âyetin Safvet bölümünde “${esc(ad)}” başlığı yok. <button class="pill" data-t2="safvet">Safvet’in tamamı</button></p>`;
+      $$('.sa',kb).forEach(x=>x.classList.toggle('cur',+x.dataset.a===a));kb.dataset.dolu='';return}
     const A=st.kk.a[a-1].w;const rows=await ayetVerisi(s,a);if(!hala())return;
     const i=t==='sarf'?3:t==='irab'?1:2;w=w==null?0:Math.max(0,Math.min(A.length-1,w));st.acik.w=w;
     $$('.k',e).forEach(b=>b.classList.toggle('sel',+b.dataset.w===w));
@@ -331,17 +379,19 @@ async function doldur(a,t,w){
 }
 $('#ana').addEventListener('click',e=>{
   const ay=e.target.closest('.ay');if(!ay)return;const a=+ay.dataset.a;
-  if(e.target.closest('[data-men]')){const m=$('.men',ay);if(st.acik&&st.acik.a===a){kutuKapat();return}m.classList.toggle('hide');return}
-  const tb=e.target.closest('.tb');if(tb){const t=tb.dataset.t;if(st.acik&&st.acik.a===a&&st.acik.t!==t){const w=st.acik.w;kutuKapat();return kutuAc(a,t,t==='safvet'?null:w)}return kutuAc(a,t)}
+  if(e.target.closest('[data-men]')){const m=$('.men',ay);if(st.acik&&st.acik.a===a){kutuKapat();return}m.classList.toggle('hide');if(!m.classList.contains('hide'))bolumYukle(a);return}
+  const mb=e.target.closest('[data-meal]');if(mb){const ac=!ay.classList.contains('mac');ay.classList.toggle('mac',ac);mb.classList.toggle('on',ac);mb.setAttribute('aria-expanded',ac);return}
+  const tb=e.target.closest('.tb');if(tb){const t=tb.dataset.t;if(st.acik&&st.acik.a===a&&st.acik.t!==t){const w=st.acik.w;kutuKapat();return kutuAc(a,t,KELT.has(t)?w:null)}return kutuAc(a,t)}
   const kw=e.target.closest('[data-kw]');if(kw&&st.acik){st.acik.w=+kw.dataset.kw;return doldur(a,st.acik.t,+kw.dataset.kw)}
   const k=e.target.closest('.k');if(k){const w=+k.dataset.w;
-    if(st.acik&&st.acik.a===a&&st.acik.t!=='safvet'){st.acik.w=w;return doldur(a,st.acik.t,w)}
+    if(st.acik&&st.acik.a===a&&KELT.has(st.acik.t)){st.acik.w=w;return doldur(a,st.acik.t,w)}
     if(st.acik&&st.acik.a===a)kutuKapat();return kutuAc(a,'sarf',w)}
+  const t2=e.target.closest('[data-t2]');if(t2){kutuKapat();return kutuAc(a,t2.dataset.t2)}
   const b=e.target.closest('[data-k],[data-go]');if(!b)return;
   if(b.dataset.k==='kapat'){kutuKapat();ay.scrollIntoView({block:'nearest'});return}
   if(b.dataset.go){const n=+b.dataset.go,t=st.acik?st.acik.t:'safvet';kutuKapat();const x=$('#a'+n);if(x){x.scrollIntoView({block:'start'});kutuAc(n,t)}}
 });
-document.addEventListener('keydown',e=>{if(!st.acik||st.acik.t==='safvet'||/INPUT/.test(e.target.tagName))return;const A=st.kk.a[st.acik.a-1].w;
+document.addEventListener('keydown',e=>{if(!st.acik||!KELT.has(st.acik.t)||/INPUT/.test(e.target.tagName))return;const A=st.kk.a[st.acik.a-1].w;
   const n=st.acik.w+(e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0);if(n!==st.acik.w&&n>=0&&n<A.length){st.acik.w=n;doldur(st.acik.a,st.acik.t,n)}});
 /* ---------- sûre seçici ---------- */
 function listeCiz(q){q=(q||'').toLocaleLowerCase('tr').trim();$('#slist').innerHTML=S_TR.map((n,i)=>[n,i]).filter(([n,i])=>!q||n.toLocaleLowerCase('tr').includes(q)||String(i+1)===q||S_AR[i].includes(q)).map(([n,i])=>`<button data-s="${i+1}" class="${i+1===st.s?'on':''}"><b>${esc(n)}</b><span lang="ar">${S_AR[i]}</span><small>${S_CNT[i]} âyet</small></button>`).join('')}
