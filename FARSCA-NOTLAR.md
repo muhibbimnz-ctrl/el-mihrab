@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-04.
-**Kaldığım yer:** sıradaki ünite **b1-05 (İş Başvurusu — ماضی التزامی)**.
+Hazır olan: a1-01, b1-01 … b1-05.
+**Kaldığım yer:** sıradaki ünite **b1-06 (Mülakat — gerçek dışı koşul «اگر … می‌…، … می‌…»)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -45,6 +45,8 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-04: Sayfa motoru, 174 ünitelik harita, denetim aracı, a1-01, Diller sayfası bağlantısı.
 - 2026-12-04: B1-01 Kişilik, B1-02 Arkadaşlık, B1-03 Haberler, B1-04 Teknoloji yazıldı ve yayınlandı.
 - 2026-12-04: Sayfa sadeleştirildi (üst bölmede alt yazı/rozet/XP/ilerleme çubuğu gizli, yazılar küçüldü, okuma alanı 1200px); harita açılır-kapanır seviye listesi oldu (seviyeye dokununca yalnız onun üniteleri açılır). CSS ekleri `sayfa_kur.py` içinde.
+
+- 2026-12-04: B1-05 İş Başvurusu (ماضی التزامی) yazıldı ve yayınlandı. Hikâyede Hamid Tebriz'deki halı şirketinden mülakat daveti alıyor; b1-06 (Mülakat) bu hikâyeyi sürdürebilir.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
