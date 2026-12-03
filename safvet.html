@@ -204,10 +204,13 @@ const KK=memo(s=>getJ(`data/kk/${s}.json`));
 const MEAL=memo(s=>getJ(`data/q/tr.yazir/${s}.json`));
 
 /* İnternetten gelenler: önce ağ, olmazsa cihazdaki kopya (bir kez okunan bölüm internetsiz de açılır) */
+const sure=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('zaman aşımı')),ms))]);
 async function agJ(url){
-  let cache=null;try{cache='caches' in window?await caches.open('safvet-v1'):null}catch(e){}
-  try{const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);const r=await fetch(url,{signal:c.signal});clearTimeout(t);if(!r.ok)throw new Error('HTTP '+r.status);if(cache)cache.put(url,r.clone()).catch(()=>{});return await r.json()}
-  catch(e){if(cache){const h=await cache.match(url);if(h)return h.json()}throw e}
+  /* Donmaya karşı: önbellek açma 3 sn, istek + cevabın gövdesi birlikte en çok 12 sn; olmazsa cihazdaki kopya */
+  let cache=null;try{cache='caches' in window?await sure(caches.open('safvet-v1'),3000):null}catch(e){}
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
+  try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error('HTTP '+r.status);if(cache)cache.put(url,r.clone()).catch(()=>{});const j=await r.json();clearTimeout(t);return j}
+  catch(e){clearTimeout(t);if(cache){try{const h=await sure(cache.match(url),3000);if(h)return await h.json()}catch(x){}}throw e}
 }
 /* Vahiy kelime verisi: [kıraat, i‘râb, anlam, sarf]. Vahiy’in kelime numaraları ardışık değil (aralarda boşluk var),
    bu yüzden her âyetin numaraları Vahiy’in kendi mushaf sayfasından okunur. Önce doğrudan, olmazsa el-mihrab.com aracı. */
@@ -218,6 +221,7 @@ function sayfaBul(s,a){let lo=0,hi=PG.length-1;while(lo<hi){const m=(lo+hi+1)>>1
 const AID=new Map();
 function ayetNo(s,a){const k=s+':'+a;if(AID.has(k))return AID.get(k);
   const p=(async()=>{const ids=[];let bitti=false,gordu=false;const bas=Math.max(1,sayfaBul(s,a)-1);
+    MP(bas).catch(()=>{});if(bas<604)MP(bas+1).catch(()=>{});/* ilk iki sayfa aynı anda istenir */
     for(let q=bas;q<=Math.min(604,bas+4)&&!bitti;q++){const j=await MP(q);
       for(const L of (j&&j.lines)||[]){if(!Array.isArray(L)||L[0]!=='t'||!Array.isArray(L[1]))continue;
         for(const t of L[1]){if(!Array.isArray(t)||+t[1]!==s||+t[2]!==a)continue;gordu=true;if(t[3]===0&&typeof t[4]==='number')ids.push(t[4]);else if(t[3]===1)bitti=true}}
@@ -234,21 +238,30 @@ async function ayetVerisi(s,a){const ids=await ayetNo(s,a);const d=await VW(`${s
   return out}
 
 /* Safvet: bir istek, birkaç âyetlik bölümü getirir (ayahs: genel âyet numaraları) → bölümdeki her âyet için kaydedilir */
-const SF=new Map();
+const SF=new Map(),SFB=[];/* SFB: gelmiş bölümler (ağa gitmeden aramak için) */
+const QPA=memo(k=>{const[s,a]=k.split(':');return agJ(`${QP}/ayah/${s}/${a}/book/${SAFVET}`)});/* aynı âyet için aynı anda tek istek */
+const qpParca=j=>Array.isArray(j&&j.content)?j.content.filter(x=>x&&x.text):[];
+const qpIds=parts=>parts.flatMap(p=>String(p.ayahs||'').split(',').map(Number).filter(Boolean));
 async function safvet(s,a){
   const k=s+':'+a;if(SF.has(k))return SF.get(k);
+  const bilinen=SFB.find(o=>o.s===s&&o.ayet.includes(a));if(bilinen)return bilinen;
   const p=(async()=>{
-    let j=await agJ(`${QP}/ayah/${s}/${a}/book/${SAFVET}`);let parts=Array.isArray(j&&j.content)?j.content.filter(x=>x&&x.text):[];
-    /* bazı âyetlerin açıklaması bir önceki bölümün içinde: geriye doğru ara */
-    for(let b=a-1;!parts.length&&b>=1&&b>=a-12;b--){const kb=s+':'+b;const o=SF.has(kb)?await SF.get(kb):null;if(o&&o.ayet.includes(a))return o;
-      j=await agJ(`${QP}/ayah/${s}/${b}/book/${SAFVET}`);parts=Array.isArray(j&&j.content)?j.content.filter(x=>x&&x.text):[];
-      if(parts.length){const ids=parts.flatMap(p=>String(p.ayahs||'').split(',').map(Number).filter(Boolean));if(!ids.includes(OFF[s-1]+a))parts=[]}}
+    let parts=qpParca(await QPA(s+':'+a));
+    /* bazı âyetlerin açıklaması bir önceki bölümün içinde (Sâffât gibi kısa âyetli sûrelerde 20 âyeti aşabilir):
+       geriye doğru altışar âyetlik gruplar hâlinde aynı anda ara (en çok 24 âyet). Aynı anda başka âyet için süren arama varsa onun sonucu da kullanılır. */
+    const g=OFF[s-1]+a;
+    for(let b0=a-1;!parts.length&&b0>=1&&b0>=a-24;b0-=6){
+      const bs=[];for(let b=b0;b>Math.max(0,b0-6,a-25);b--)bs.push(b);
+      const bil=SFB.find(o=>o.s===s&&o.ayet.includes(a));if(bil)return bil;
+      const R=await Promise.all(bs.map(b=>QPA(s+':'+b).then(qpParca).catch(()=>[])));
+      for(const x of R)if(x.length&&qpIds(x).includes(g)){parts=x;break}}
+    if(!parts.length){const bil=SFB.find(o=>o.s===s&&o.ayet.includes(a));if(bil)return bil}
     const ids=[...new Set(parts.flatMap(p=>String(p.ayahs||'').split(',').map(Number).filter(Boolean)))].sort((x,y)=>x-y);
     let ayet=ids.filter(g=>g>OFF[s-1]&&g<=OFF[s]).map(g=>g-OFF[s-1]);if(!ayet.includes(a))ayet.push(a);ayet.sort((x,y)=>x-y);
     /* aralık: bölümün ilk ve son âyeti arasındaki her âyet */
     const ilk=ayet[0],son=ayet[ayet.length-1];ayet=[];for(let i=ilk;i<=son;i++)ayet.push(i);
     const o={s,ayet,html:parts.map(p=>p.text).join('<br>'),sayfa:parts[0]&&parts[0].page,cilt:parts[0]&&parts[0].part};
-    if(parts.length)ayet.forEach(x=>SF.set(s+':'+x,Promise.resolve(o)));
+    if(parts.length){ayet.forEach(x=>SF.set(s+':'+x,Promise.resolve(o)));SFB.push(o);if(SFB.length>200)SFB.shift()}
     return o;
   })();
   SF.set(k,p);p.catch(()=>SF.delete(k));return p;
@@ -353,6 +366,8 @@ function kutuAc(a,t,w){
 }
 async function doldur(a,t,w){
   const s=st.s,e=$('#a'+a),kb=e&&$('.kb',e);if(!kb)return;const hala=()=>st.s===s&&st.acik&&st.acik.a===a&&st.acik.t===t;
+  /* 8 sn sonra hâlâ bekliyorsa: ekran donmuş görünmesin */
+  setTimeout(()=>{if(hala()&&$('.yuk',kb)&&!$('.gec',kb))kb.insertAdjacentHTML('beforeend','<p class="bos gec">Bilgi yavaş geliyor… <button class="pill" data-k="tekrar">Tekrar dene</button></p>')},8000);
   try{
     if(t==='safvet'){
       if(kb.dataset.dolu==='safvet'){return}
@@ -375,7 +390,7 @@ async function doldur(a,t,w){
     kb.innerHTML=`<div class="tek"><div class="tek-n"><button class="ib" data-kw="${w+1}" ${w>=A.length-1?'disabled':''} aria-label="Sonraki kelime" title="Sonraki kelime">‹</button><span>${w+1} / ${A.length}</span><button class="ib" data-kw="${w-1}" ${w<=0?'disabled':''} aria-label="Önceki kelime" title="Önceki kelime">›</button></div>
       <div class="tek-w" lang="ar">${esc(W[0])}</div><div class="tek-m">${esc(W[3])}</div><div class="tek-t" lang="ar">${tx?vBicim(tx):'<span class="bos">Bu kelime için bilgi yok.</span>'}</div></div>`;
     kb.dataset.dolu='';
-  }catch(err){if(hala())kb.innerHTML='<p class="bos">Bilgi alınamadı; internet bağlantınızı kontrol edin.</p>'}
+  }catch(err){if(hala())kb.innerHTML='<p class="bos">Bilgi alınamadı; internet bağlantınızı kontrol edin. <button class="pill" data-k="tekrar">Tekrar dene</button></p>'}
 }
 $('#ana').addEventListener('click',e=>{
   const ay=e.target.closest('.ay');if(!ay)return;const a=+ay.dataset.a;
@@ -389,6 +404,7 @@ $('#ana').addEventListener('click',e=>{
   const t2=e.target.closest('[data-t2]');if(t2){kutuKapat();return kutuAc(a,t2.dataset.t2)}
   const b=e.target.closest('[data-k],[data-go]');if(!b)return;
   if(b.dataset.k==='kapat'){kutuKapat();ay.scrollIntoView({block:'nearest'});return}
+  if(b.dataset.k==='tekrar'){const t=st.acik?st.acik.t:'safvet',w=st.acik&&st.acik.w;kutuKapat();return kutuAc(a,t,KELT.has(t)?w:null)}
   if(b.dataset.go){const n=+b.dataset.go,t=st.acik?st.acik.t:'safvet';kutuKapat();const x=$('#a'+n);if(x){x.scrollIntoView({block:'start'});kutuAc(n,t)}}
 });
 document.addEventListener('keydown',e=>{if(!st.acik||!KELT.has(st.acik.t)||/INPUT/.test(e.target.tagName))return;const A=st.kk.a[st.acik.a-1].w;
