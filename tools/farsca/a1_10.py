@@ -1,0 +1,185 @@
+# A1 Ünite 10 — Saat ve Günler (ساعت چند است؟ · haftanın günleri · sıklık zarfları)
+# Çalıştır: python3 tools/farsca/a1_10.py  →  data/farsca-ders/a1-10.json   ("~" = yarım boşluk)
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import yaz
+
+U = {
+"id": "a1-10",
+"giris": {"baslik": "Saat ve Günler", "cumleler": [
+ ["ساعت چند است؟", "Sâ'at čand ast?", "Saat kaç?"],
+ ["الان ساعت سه و ربع است.", "Alân sâ'at-e se va rob' ast.", "Şu an saat üç çeyrek."],
+ ["امروز شنبه است.", "Emruz šanbe ast.", "Bugün cumartesi."],
+ ["من همیشه صبح زود کار می‌کنم.", "Man hamiše sobh zud kâr mi~konam.", "Ben her zaman sabah erken çalışırım."],
+ ["فردا یکشنبه است و کلاس ندارم.", "Fardâ yekšanbe ast va kelâs nadâram.", "Yarın pazar ve dersim yok."],
+ ["گاهی دیر به خانه می‌رسم.", "Gâhi dir be ḫâne mi~resam.", "Bazen eve geç varırım."]]},
+"gramer": {
+ "baslik": "Saat, Haftanın Günleri ve Sıklık",
+ "aciklama": "Saat sorusu <span class='fa'>ساعت چند است؟</span> ile sorulur; cevap <span class='fa'>ساعت ... است</span> kalıbıyla verilir. Çeyrek için <span class='fa'>و ربع</span>، yarım için <span class='fa'>و نیم</span> kullanılır: <span class='fa'>ساعت سه و نیم</span> = 3:30.<br><br>Haftanın günleri <span class='fa'>شنبه</span> ile başlar ve <span class='fa'>جمعه</span> ile biter. Sıklık zarfları fiilin önünde durur: <span class='fa'>من همیشه زود می‌آیم</span> = Ben her zaman erken gelirim.",
+ "tablolar": [
+  {"baslik": "Haftanın günleri", "satirlar": [
+   ["Farsça", "Okunuş", "Türkçe"],
+   ["شنبه", "şanbe", "cumartesi"],
+   ["یکشنبه", "yekşanbe", "pazar"],
+   ["دوشنبه", "došanbe", "pazartesi"],
+   ["سه‌شنبه", "sešanbe", "salı"],
+   ["چهارشنبه", "čahârşanbe", "çarşamba"],
+   ["پنجشنبه", "panjşanbe", "perşembe"]]}
+ ],
+ "kartlar": [
+  ["ساعت چند است؟", "saat kaç?", "ساعت چند است؟"],
+  ["ساعت سه و نیم", "saat 3:30", "ساعت سه و نیم"],
+  ["امروز شنبه است", "bugün cumartesi", "امروز شنبه است"],
+  ["همیشه", "her zaman", "همیشه"],
+  ["گاهی", "bazen", "گاهی"],
+  ["هیچ‌وقت", "hiçbir zaman", "هیچ‌وقت"]],
+ "notlar": [
+  "<b>Sıklık zarfları</b> sıralaması: همیشه &gt; معمولاً &gt; گاهی &gt; هیچ‌وقت. Olumsuz için <span class='fa'>هیچ‌وقت</span> kullanılır: <span class='fa'>هیچ‌وقت دیر نمی‌رسم</span>.",
+  "<b>Saat:</b> <span class='fa'>الان</span> = şimdi. Saati söylerken ayrıca <span class='fa'>صبح</span> (sabah) ve <span class='fa'>شب</span> (gece) eklenebilir."],
+ "ornekler": [
+  ["ساعت هشت صبح بیدار می‌شوم.", "Sâ'at-e hašt sobh bidâr mi~šavam.", "Sabah saat sekizde uyanırım."],
+  ["امروز سه‌شنبه است.", "Emruz sešanbe ast.", "Bugün salı."],
+  ["چهارشنبه معمولاً کلاس دارم.", "Čahârşanbe ma'mulan kelâs dârâm.", "Çarşambaları genelde dersim var."],
+  ["دوشنبه‌ها هم زود بیدار می‌شوم.", "Došanbe-hâ ham zud bidâr mi~šavam.", "Pazartesileri de erken uyanırım."],
+  ["پنجشنبه ساعت ده شب می‌خوابم.", "Panjšanbe sâ'at-e dah šab mi~ḫâbam.", "Perşembe gece saat onda uyurum."],
+  ["شما هیچ‌وقت دیر نمی‌آیید.", "Šomâ hič-vaqt dir nemi~âyid.", "Siz hiçbir zaman geç gelmezsiniz."],
+  ["الان ساعت چند است؟", "Alân sâ'at čand ast?", "Şimdi saat kaç?"],
+  ["ساعت دوازده ظهر ناهار می‌خوریم.", "Sâ'at-e davâzdeh zohr nâhâr mi~ḫorim.", "Öğlen saat on ikide öğle yemeği yeriz."],
+  ["گاهی شب‌ها فیلم می‌بینیم.", "Gâhi šabhâ film mi~binim.", "Bazen geceleri film izleriz."],
+  ["فردا جمعه است و همه تعطیلیم.", "Fardâ joma'e ast va hame ta'tilim.", "Yarın cuma ve hepimiz tatiliz."]]},
+ "bosluk": [
+  {"s": "امروز ___ است.", "c": ["شنبه", "شنبه‌ها", "شنبه‌ای"], "d": 0, "tr": "Bugün cumartesi."},
+  {"s": "ساعت سه و ___ است.", "c": ["نیم", "ربع‌ها", "نیمه‌ها"], "d": 0, "tr": "Saat üç buçuk."},
+  {"s": "من ___ صبح زود کار می‌کنم.", "c": ["همیشه", "هیچ‌وقت", "فردا"], "d": 0, "tr": "Ben her zaman sabah erken çalışırım."},
+  {"s": "او ___ دیر می‌آید.", "c": ["هیچ‌وقت", "امروز", "شنبه"], "d": 0, "tr": "O hiçbir zaman geç gelmez."},
+  {"s": "فردا ___ است.", "c": ["یکشنبه", "ساعت", "گاهی"], "d": 0, "tr": "Yarın pazar."},
+  {"s": "الان ___ چند است؟", "c": ["ساعت", "شنبه", "هیچ‌وقت"], "d": 0, "tr": "Şu an saat kaç?"}],
+ "secim": [
+  {"c": ["ساعت چند است؟", "ساعت کجا است؟"], "d": 0, "neden": "Saat sorusu چند ile sorulur"},
+  {"c": ["امروز شنبه است.", "امروز شنبه می‌آید."], "d": 0, "neden": "Gün adı است ile kurulur"},
+  {"c": ["من گاهی دیر می‌رسم.", "من گاهی دیر است."], "d": 0, "neden": "Fiilli zarf cümlesi"},
+  {"c": ["چهارشنبه کلاس دارم.", "چهارشنبه‌ها کلاس دارم."], "d": 1, "neden": "Her hafta için ـها eklenir"},
+  {"c": ["ساعت سه و نیم.", "ساعت سه و ربع نیم."], "d": 0, "neden": "Yarım = نیم"},
+  {"c": ["هیچ‌وقت دیر نمی‌آیم.", "هیچ‌وقت دیر می‌آیم."], "d": 0, "neden": "Olumsuz نمی‌ ile yapılır"}],
+ "diyaloglar": [
+  {"baslik": "Kaçta Buluşalım? (Emre ve Sara)", "durum": "Emre ve Sara bir buluşma saati konuşuyor.",
+   "kisiler": {"Emre": 0, "Sara": 1}, "satirlar": [
+   ["Emre", "سارا، ساعت چند است؟", "Sara, sâ'at čand ast?", "Sara, saat kaç?"],
+   ["Sara", "الان ساعت هشت و ربع است.", "Alân sâ'at-e hašt va rob' ast.", "Şu an sekiz çeyrek."],
+   ["Emre", "فردا کجا می‌بینیم؟", "Fardâ kojâ mi~binim?", "Yarın nerede görüşelim?"],
+   ["Sara", "فردا شنبه است. کتابخانه خوب است؟", "Fardâ šanbe ast. Ketâbḫâne ḫub ast?", "Yarın cumartesi. Kütüphane iyi mi?"],
+   ["Emre", "بله، اما آنجا زود تعطیل می‌شود.", "Bale, ammâ ânjâ zud ta'til mi~šavad.", "Evet, ama orası erken kapanır."],
+   ["Sara", "پس ساعت پنج عصر بیا.", "Pas sâ'at-e panj asr biyâ.", "O zaman öğleden sonra beşte gel."],
+   ["Emre", "خوب است. تو همیشه زودتر می‌رسی؟", "Ḫub ast. To hamiše zudtar mi~resi?", "Güzel. Sen her zaman daha erken mi gelirsin?"],
+   ["Sara", "گاهی. اما امروز دیر رسیدم.", "Gâhi. Ammâ emruz dir residam.", "Bazen. Ama bugün geç kaldım."],
+   ["Emre", "اشکالی ندارد. من هم دیر می‌آیم.", "Eškâli nadârad. Man ham dir mi~âyam.", "Sorun değil. Ben de geç gelirim."],
+   ["Sara", "پس ساعت پنج و ده دقیقه منتظرت هستم.", "Pas sâ'at-e panj va dah daqiqe montazeret hastam.", "O zaman beş on dakika geçe seni bekliyorum."],
+   ["Emre", "باشد. یکشنبه هم کلاس داری؟", "Bâšad. Yekšanbe ham kelâs dâri?", "Olur. Pazar günü de dersin var mı?"],
+   ["Sara", "نه، یکشنبه کلاس ندارم.", "Na, yekšanbe kelâs nadâram.", "Hayır, pazar dersim yok."],
+   ["Emre", "عالی است. پس با هم ناهار می‌خوریم.", "Âli ast. Pas bâ ham nâhâr mi~ḫorim.", "Harika. O zaman birlikte öğle yemeği yeriz."],
+   ["Sara", "بله، ظهر ساعت دوازده بیا.", "Bale, zohr sâ'at-e davâzdeh biyâ.", "Evet, öğlen saat on ikide gel."],
+   ["Emre", "حتماً. تا بعد!", "Hatmân. Tâ ba'd!", "Mutlaka. Görüşürüz!"]]},
+  {"baslik": "Program Soruyor (Meryem ve Ali)", "durum": "Meryem, Ali'nin haftalık programını soruyor.",
+   "kisiler": {"Meryem": 0, "Ali": 1}, "satirlar": [
+   ["Meryem", "علی، امروز چه روزی است؟", "'Ali, emruz če ruzi ast?", "Ali, bugün hangi gün?"],
+   ["Ali", "امروز شنبه است.", "Emruz šanbe ast.", "Bugün cumartesi."],
+   ["Meryem", "تو شنبه‌ها کار داری؟", "To šanbe-hâ kâr dâri?", "Cumartesileri işin var mı?"],
+   ["Ali", "بله، معمولاً شنبه و یکشنبه کار دارم.", "Bale, ma'mulan šanbe va yekšanbe kâr dâram.", "Evet, genelde cumartesi ve pazar işim var."],
+   ["Meryem", "دوشنبه چطور؟", "Došanbe če-tor?", "Pazartesi nasıl?"],
+   ["Ali", "دوشنبه هم گاهی کار دارم، اما سه‌شنبه آزادم.", "Došanbe ham gâhi kâr dâram, ammâ sešanbe âzâdam.", "Pazartesi de bazen işim var, ama salı boşum."],
+   ["Meryem", "پس سه‌شنبه با هم کتاب می‌خوانیم؟", "Pas sešanbe bâ ham ketâb mi~ḫânim?", "O zaman salı günü birlikte kitap okuyalım mı?"],
+   ["Ali", "عالی است! ساعت چند؟", "Âli ast! Sâ'at čand?", "Harika! Saat kaçta?"],
+   ["Meryem", "ساعت چهار بعد از ظهر.", "Sâ'at-e čahâr ba'd az zohr.", "Öğleden sonra saat dörtte."],
+   ["Ali", "خوب است. من هم هیچ‌وقت دیر نمی‌آیم.", "Ḫub ast. Man ham hič-vaqt dir nemi~âyam.", "Güzel. Ben de hiçbir zaman geç kalmam."],
+   ["Meryem", "پس ساعت چهار دقیقه به دقیقه!", "Pas sâ'at-e čahâr daqiqe be daqiqe!", "O zaman tam dörtte!"],
+   ["Ali", "باشد. کتاب شما چیست؟", "Bâšad. Ketâb-e šomâ čist?", "Olur. Sizin kitabınız ne?"],
+   ["Meryem", "یک داستان کوتاه است. گاهی آن را در قطار می‌خوانم.", "Yek dâstân-e kutâh ast. Gâhi ân-râ dar qatâr mi~ḫânam.", "Kısa bir hikâye. Bazen onu trende okurum."],
+   ["Ali", "من هم در قطار کتاب می‌خوانم.", "Man ham dar qatâr ketâb mi~ḫânam.", "Ben de trende kitap okurum."],
+   ["Meryem", "پس فردا هم در قطار می‌بینمت!", "Pas fardâ ham dar qatâr mi~binamet!", "O zaman yarın da trende görüşürüz!"]]}
+ ],
+ "esle": [
+  ["ساعت چند است؟", "الان ساعت سه است."],
+  ["امروز چه روزی است؟", "امروز یکشنبه است."],
+  ["تو چقدر کار می‌کنی؟", "من همیشه کار می‌کنم."],
+  ["آیا هیچ‌وقت دیر می‌آیی؟", "نه، هیچ‌وقت دیر نمی‌آیم."],
+  ["فردا چه روزی است؟", "فردا جمعه است."],
+  ["کلاس چه ساعتی است؟", "کلاس ساعت نه صبح است."]],
+ "okuma": {"baslik": "Bir Hafta Programı", "baslikTr": "Bir Haftalık Program", "paragraflar": [
+  ["نگار دانشجوی سال دوم است و برنامه‌اش همیشه شلوغ است. او هر روز صبح زود از خواب بیدار می‌شود و ساعت هفت به دانشگاه می‌رود. کلاس‌های او معمولاً تا ظهر ادامه دارند.",
+   "Negâr ikinci sınıf öğrencisi ve programı hep yoğun. Her gün sabah erken uyanır ve saat yedide üniversiteye gider. Dersleri genellikle öğlene kadar sürer."],
+  ["شنبه و یکشنبه کلاس‌ها سبک‌تر هستند. نگار در این روزها دیرتر از خواب بیدار می‌شود، اما باز هم ساعت ده کتابخانه را باز می‌بیند. گاهی با دوستانش قهوه می‌نوشد و درباره‌ی درس‌ها حرف می‌زند.",
+   "Cumartesi ve pazar derslerinin yükü daha hafif. Negâr bu günlerde daha geç kalkar, ama yine saat onda kütüphaneye gider. Bazen arkadaşlarıyla kahve içer ve dersler hakkında konuşur."],
+  ["دوشنبه و چهارشنبه کلاس‌ها دیرتر شروع می‌شوند. نگار معمولاً ساعت ده به دانشگاه می‌رسد و تا ساعت چهار در آنجا می‌ماند. عصرها به خانه برمی‌گردد و کمی استراحت می‌کند.",
+   "Pazartesi ve çarşamba dersleri daha geç başlar. Negâr genellikle saat onda üniversiteye varır ve dörde kadar orada kalır. Akşamları eve döner ve biraz dinlenir."],
+  ["پنجشنبه‌ها برای او روز مهمی است. او هر پنجشنبه ساعت پنج عصر به کلاس موسیقی می‌رود. هیچ‌وقت آنجا دیر نمی‌رسد، چون استاد وقت‌شناسی را خیلی دوست دارد.",
+   "Perşembeler onun için önemli bir gün. Her perşembe saat beşte müzik dersine gider. Oraya hiçbir zaman geç varmaz, çünkü hocası dakikliği çok sever."],
+  ["جمعه‌ها نگار تا دیروقت می‌خوابد. او صبح را با کتاب می‌گذراند و عصر به بازار می‌رود. سال‌ها پیش، در همین روز، او اولین کتابش را خرید. امروز هم همان کتاب را دوباره می‌خواند و لبخند می‌زند."],
+  ["پس برنامه‌ی نگار ساده نیست، اما منظم است. او می‌داند که هر روز چه کاری دارد و چه ساعتی باید آماده باشد. او می‌گوید: «وقت را که خوب بشناسی، همه‌چیز آسان‌تر می‌شود.»",
+   "Demek ki Negâr'ın programı basit değil, ama düzenli. Her gün ne işi olduğunu ve saat kaçta hazır olması gerektiğini biliyor. Diyor ki: «Zamanı iyi tanırsan, her şey kolaylaşır.»"]
+ ], "sorular": [
+  {"s": "نگار هر روز ساعت چند به دانشگاه می‌رود؟", "tr": "Negâr her gün saat kaçta üniversiteye gider?", "c": ["ساعت هفت", "ساعت ده", "ساعت چهار"], "d": 0},
+  {"s": "نگار پنجشنبه‌ها ساعت چند به کلاس موسیقی می‌رود؟", "tr": "Negâr perşembeleri saat kaçta müzik dersine gider?", "c": ["ساعت پنج عصر", "ساعت ده صبح", "ساعت هفت شب"], "d": 0},
+  {"s": "نگار جمعه‌ها چه کار می‌کند؟", "tr": "Negâr cumaları ne yapar?", "c": ["صبح را با کتاب می‌گذراند", "در دانشگاه کلاس دارد", "در خانه کار می‌کند"], "d": 0},
+  {"s": "دوشنبه و چهارشنبه نگار معمولاً تا چه ساعتی در دانشگاه است؟", "tr": "Pazartesi ve çarşamba Negâr genelde saat kaça kadar üniversitede?", "c": ["ساعت چهار", "ساعت دوازده", "ساعت هشت"], "d": 0},
+  {"s": "نگار درباره‌ی وقت چه می‌گوید؟", "tr": "Negâr zaman hakkında ne der?", "c": ["وقت را خوب بشناسی، همه‌چیز آسان‌تر می‌شود", "وقت کم است و کاری نمی‌شود کرد", "وقت برای خواب است"], "d": 0}]},
+ "kur": [
+  {"tr": "Bugün cumartesi.", "parca": ["امروز", "شنبه", "است."], "sahte": ["شنبه‌ها", "هستم."]},
+  {"tr": "Ben her zaman sabah erken çalışırım.", "parca": ["من", "همیشه", "صبح زود کار می‌کنم."], "sahte": ["هیچ‌وقت", "صبح‌ها"]},
+  {"tr": "Saat üç buçuk.", "parca": ["ساعت سه", "و نیم", "است."], "sahte": ["سه‌شنبه", "هستیم."]},
+  {"tr": "Bazen geceleri film izleriz.", "parca": ["گاهی", "شب‌ها", "فیلم می‌بینیم."], "sahte": ["فیلم‌ها", "هستم."]}],
+ "kelimeler": [
+  {"k": "شنبه", "ok": "šanbe", "t": "isim", "tr": "cumartesi", "tanim": "روز اول هفته‌ی ایرانی.", "tanimTr": "İran haftasının ilk günü.", "ornek": "شنبه کلاس دارم.", "ornekOk": "Šanbe kelâs dâram.", "ornekTr": "Cumartesi dersim var."},
+  {"k": "یکشنبه", "ok": "yekšanbe", "t": "isim", "tr": "pazar", "tanim": "روز دوم هفته‌ی ایرانی.", "tanimTr": "İran haftasının ikinci günü.", "ornek": "یکشنبه آزادم.", "ornekOk": "Yekšanbe âzâdam.", "ornekTr": "Pazar boşum."},
+  {"k": "دوشنبه", "ok": "došanbe", "t": "isim", "tr": "pazartesi", "tanim": "روز سوم هفته‌ی ایرانی.", "tanimTr": "İran haftasının üçüncü günü.", "ornek": "دوشنبه کار دارم.", "ornekOk": "Došanbe kâr dâram.", "ornekTr": "Pazartesi işim var."},
+  {"k": "سه‌شنبه", "ok": "sešanbe", "t": "isim", "tr": "salı", "tanim": "روز چهارم هفته‌ی ایرانی.", "tanimTr": "İran haftasının dördüncü günü.", "ornek": "سه‌شنبه به خانه می‌روم.", "ornekOk": "Sešanbe be ḫâne mi~ravam.", "ornekTr": "Salı eve giderim."},
+  {"k": "چهارشنبه", "ok": "čahârşanbe", "t": "isim", "tr": "çarşamba", "tanim": "روز پنجم هفته‌ی ایرانی.", "tanimTr": "İran haftasının beşinci günü.", "ornek": "چهارشنبه ورزش می‌کنم.", "ornekOk": "Čahârşanbe varzeš mi~konam.", "ornekTr": "Çarşamba spor yaparım."},
+  {"k": "پنجشنبه", "ok": "panjşanbe", "t": "isim", "tr": "perşembe", "tanim": "روز ششم هفته‌ی ایرانی.", "tanimTr": "İran haftasının altıncı günü.", "ornek": "پنجشنبه تعطیل است.", "ornekOk": "Panjšanbe ta'til ast.", "ornekTr": "Perşembe tatil."},
+  {"k": "فردا", "ok": "fardâ", "t": "zarf", "tr": "yarın", "tanim": "روزی که بعد از امروز می‌آید.", "tanimTr": "Bugünden sonra gelen gün.", "ornek": "فردا به سفر می‌روم.", "ornekOk": "Fardâ be safar mi~ravam.", "ornekTr": "Yarın yolculuğa çıkarım."},
+  {"k": "دیروز", "ok": "diruz", "t": "zarf", "tr": "dün", "tanim": "روزی که قبل از امروز بود.", "tanimTr": "Bugünden önceki gün.", "ornek": "دیروز باران آمد.", "ornekOk": "Diruz bârân âmad.", "ornekTr": "Dün yağmur yağdı."},
+  {"k": "دقیقه", "ok": "daqiqe", "t": "isim", "tr": "dakika", "tanim": "شصتمین قسمت از یک ساعت.", "tanimTr": "Bir saatin altmışta biri.", "ornek": "یک دقیقه صبر کن.", "ornekOk": "Yek daqiqe sabr kon.", "ornekTr": "Bir dakika bekle."},
+  {"k": "ظهر", "ok": "zohr", "t": "isim", "tr": "öğle", "tanim": "وقتی که خورشید در بالاترین نقطه است.", "tanimTr": "Güneşin en yüksekte olduğu zaman.", "ornek": "ظهر ناهار می‌خوریم.", "ornekOk": "Zohr nâhâr mi~ḫorim.", "ornekTr": "Öğlen öğle yemeği yeriz."},
+  {"k": "همیشه", "ok": "hamiše", "t": "zarf", "tr": "her zaman", "tanim": "در تمام زمان‌ها.", "tanimTr": "Her zaman, bütün zamanlarda.", "ornek": "او همیشه خوشحال است.", "ornekOk": "U hamiše ḫošḥâl ast.", "ornekTr": "O her zaman mutlu."},
+  {"k": "معمولاً", "ok": "ma'mulan", "t": "zarf", "tr": "genellikle", "tanim": "در بیشتر اوقات.", "tanimTr": "Çoğu zaman.", "ornek": "معمولاً زود می‌خوابم.", "ornekOk": "Ma'mulan zud mi~ḫâbam.", "ornekTr": "Genellikle erken uyurum."},
+  {"k": "گاهی", "ok": "gâhi", "t": "zarf", "tr": "bazen", "tanim": "نه همیشه، اما بعضی وقت‌ها.", "tanimTr": "Her zaman değil ama bazen.", "ornek": "گاهی فیلم می‌بینم.", "ornekOk": "Gâhi film mi~binam.", "ornekTr": "Bazen film izlerim."},
+  {"k": "هیچ‌وقت", "ok": "hič-vaqt", "t": "zarf", "tr": "hiçbir zaman", "tanim": "در هیچ زمانی.", "tanimTr": "Hiçbir zamanda.", "ornek": "هیچ‌وقت دروغ نمی‌گویم.", "ornekOk": "Hič-vaqt doruğ nemi~guyam.", "ornekTr": "Hiçbir zaman yalan söylemem."},
+  {"k": "وقت", "ok": "vaqt", "t": "isim", "tr": "zaman, vakit", "tanim": "چیزی که با ساعت و تقویم اندازه‌گیری می‌شود.", "tanimTr": "Saat ve takvimle ölçülen şey.", "ornek": "وقت کم است.", "ornekOk": "Vaqt kam ast.", "ornekTr": "Zaman az."},
+  {"k": "ماه", "ok": "mâh", "t": "isim", "tr": "ay", "tanim": "زمانی حدود سی روز که از هفته‌ها تشکیل شده.", "tanimTr": "Yaklaşık otuz günlük, haftalardan oluşan zaman.", "ornek": "ماه آینده سفر دارم.", "ornekOk": "Mâh-e âyande safar dâram.", "ornekTr": "Gelecek ay bir yolculuğum var."},
+  {"k": "امشب", "ok": "emšab", "t": "zarf", "tr": "bu gece", "tanim": "شب امروز.", "tanimTr": "Bugünkü gece.", "ornek": "امشب مهمان داریم.", "ornekOk": "Emšab mehmân dârim.", "ornekTr": "Bu gece misafirimiz var."},
+  {"k": "زود", "ok": "zud", "t": "zarf", "tr": "erken", "tanim": "پیش از زمان معمول.", "tanimTr": "Olağan zamandan önce.", "ornek": "زود بیدار شو.", "ornekOk": "Zud bidâr šo.", "ornekTr": "Erken uyan."},
+  {"k": "دیر", "ok": "dir", "t": "zarf", "tr": "geç", "tanim": "بعد از زمان معمول یا مقرر.", "tanimTr": "Olağan ya da belirlenen zamandan sonra.", "ornek": "دیر آمدی.", "ornekOk": "Dir âmadi.", "ornekTr": "Geç geldin."},
+  {"k": "الان", "ok": "alân", "t": "zarf", "tr": "şimdi", "tanim": "در همین لحظه.", "tanimTr": "Tam şu anda.", "ornek": "الان کار دارم.", "ornekOk": "Alân kâr dâram.", "ornekTr": "Şimdi işim var."},
+  {"k": "آزاد", "ok": "âzâd", "t": "sıfat", "tr": "boş, serbest", "tanim": "کسی که کار یا تعهدی ندارد.", "tanimTr": "İşi ya da yükümlülüğü olmayan.", "ornek": "امروز آزادم.", "ornekOk": "Emruz âzâdam.", "ornekTr": "Bugün boşum."},
+  {"k": "تعطیل", "ok": "ta'til", "t": "sıfat", "tr": "tatil, kapalı", "tanim": "روزی که کار و درس نیست.", "tanimTr": "İş ve dersin olmadığı gün.", "ornek": "فردا تعطیل است.", "ornekOk": "Fardâ ta'til ast.", "ornekTr": "Yarın tatil."},
+  {"k": "منتظر", "ok": "montaẓer", "t": "sıfat", "tr": "bekleyen", "tanim": "کسی که به چیزی یا کسی امید دارد و صبر می‌کند.", "tanimTr": "Bir şeyi ya da kişiyi bekleyen.", "ornek": "منتظر تو هستم.", "ornekOk": "Montaẓer-e to hastam.", "ornekTr": "Seni bekliyorum."}
+ ],
+ "hikaye": {"baslik": "Zamanın Ritmi", "baslikTr": "Zamanın Ritmi", "paragraflar": [
+  ["امروز یکشنبه است و من زود از خواب بیدار شدم. ساعت هفت صبح از خانه بیرون رفتم و به ایستگاه اتوبوس رسیدم. هوا خنک بود، آفتاب آرام بالا آمده بود و مردم در خیابان با عجله راه می‌رفتند. صبح‌ها این شهر را دوست دارم.",
+   "Bugün pazar ve ben erken uyandım. Saat yedide evden çıkıp otobüs durağına vardım. Hava serindi, güneş yavaşça yükselmişti ve insanlar caddede acele ederek yürüyordu. Sabahları bu şehri seviyorum."],
+  ["روز شنبه معمولاً کلاس زبان دارم. دوشنبه و چهارشنبه هم کلاس دارم، اما سه‌شنبه و پنجشنبه کلاس ندارم. این برنامه‌ی هفته را همیشه روی دیوار اتاقم می‌بینم تا چیزی را فراموش نکنم. برنامه‌ی من ساده است و خیلی هم منظم.",
+   "Cumartesi günleri genelde dil dersim var. Pazartesi ve çarşamba da dersim var, ama salı ve perşembe dersim yok. Bu haftalık programı her zaman odamın duvarında görürüm ki bir şeyi unutmayayım. Programım basit ve oldukça düzenli."],
+  ["دیروز ظهر به کتابخانه رفتم. آنجا ساکت بود و چند نفر کتاب می‌خواندند. یک ساعت کنار پنجره نشستم و یک داستان کوتاه خواندم. بعد از آن، کمی در خیابان قدم زدم و به خانه برگشتم.",
+   "Dün öğlen kütüphaneye gittim. Orası sessizdi ve birkaç kişi kitap okuyordu. Bir saat pencerenin kenarında oturup kısa bir hikâye okudum. Sonra biraz caddede yürüdüm ve eve döndüm."],
+  ["فردا باید زودتر بیدار شوم، چون صبح کلاس دارم. قطار ساعت هشت و ده دقیقه حرکت می‌کند و من دوست ندارم دیر برسم. یک دقیقه تأخیر هم برای من مهم است، پس زودتر آماده می‌شوم.",
+   "Yarın daha erken uyanmalıyım, çünkü sabah dersim var. Tren sekiz on dakikada hareket ediyor ve geç kalmak istemiyorum. Benim için bir dakikalık gecikme bile önemli, bu yüzden erkenden hazırlanırım."],
+  ["در مسیر، از کنار مدرسه‌ی قدیمی‌ام رد شدم و یاد روزهای خوش گذشته افتادم. آن روزها ساعت‌ها با دوستانم حرف می‌زدیم و هیچ‌وقت خسته نمی‌شدیم. امروز هم دلم برای آن زمان تنگ شد.",
+   "Yolda eski okulumun yanından geçtim ve geçmişin güzel günlerini hatırladım. O günlerde saatlerce arkadaşlarımla konuşurduk ve hiç yorulmazdık. Bugün de o zamana özlem duydum."],
+  ["گاهی دیر به کلاس می‌رسم، اما هیچ‌وقت کلاس را از دست نمی‌دهم. مادرم می‌گوید وقت را خوب تقسیم کن و هر روز کمی تمرین کن. او راست می‌گوید، چون وقت کم است و کارها زیاد.",
+   "Bazen derse geç kalıyorum, ama hiçbir zaman dersi kaçırmıyorum. Annem zamanı iyi bölmemi ve her gün biraz çalışmamı söyler. Haklı, çünkü zaman az ve işler çok."],
+  ["امشب در خانه می‌مانم و درس می‌خوانم. ماه آینده امتحان دارم و همیشه قبل از امتحان خیلی تمرین می‌کنم. دوستانم هم گاهی به خانه‌ی ما می‌آیند و با هم سؤال حل می‌کنیم. امشب آزاد هستم، چون فردا تعطیل است.",
+   "Bu gece evde kalıp ders çalışacağım. Gelecek ay sınavım var ve sınavdan önce her zaman çok pratik yaparım. Arkadaşlarım da bazen evimize gelir ve birlikte soru çözeriz. Yarın tatil olduğu için bu gece boşum."],
+  ["روزهای هفته برای من یکسان نیستند. امروز را دوست دارم چون آفتاب دارد، و فردا را دوست دارم چون کلاس جدیدی شروع می‌شود. سال گذشته هم همین‌طور بود و من هنوز خاطره‌ی آن روزها را دارم. الان منتظر شروع کلاس جدید هستم.",
+   "Haftanın günleri benim için aynı değil. Bugünü severim çünkü güneşli, yarını da severim çünkü yeni bir ders başlıyor. Geçen yıl da böyleydi ve o günlerin anısı hâlâ bende. Şu an yeni dersin başlamasını bekliyorum."],
+  ["شب‌ها که به خانه برمی‌گردم، معمولاً خسته‌ام. اما وقتی شام می‌خورم و با خانواده صحبت می‌کنم، خستگی‌ام از بین می‌رود. دیروز هم همین کار را کردم و تا دیروقت با پدرم دربارهٔ کتاب‌هایش حرف زدم.",
+   "Geceleri eve döndüğümde genelde yorgunum. Ama akşam yemeği yiyip ailemle konuşunca yorgunluğum geçer. Dün de aynısını yaptım ve geç saate kadar babamla kitapları hakkında konuştum."]
+ ], "sorular": [
+  {"s": "راوی امروز ساعت چند از خانه بیرون رفت؟", "tr": "Anlatıcı bugün saat kaçta evden çıktı?", "c": ["ساعت هفت صبح", "ساعت ده شب", "ساعت دو ظهر"], "d": 0},
+  {"s": "راوی چه روزهایی کلاس زبان ندارد؟", "tr": "Anlatıcının hangi günleri dil dersi yok?", "c": ["سه‌شنبه و پنجشنبه", "دوشنبه و چهارشنبه", "شنبه و یکشنبه"], "d": 0},
+  {"s": "دیروز راوی ظهر کجا بود؟", "tr": "Dün öğlen anlatıcı neredeydi?", "c": ["کتابخانه", "ایستگاه قطار", "کلاس موسیقی"], "d": 0},
+  {"s": "قطار ساعت چند حرکت می‌کند؟", "tr": "Tren saat kaçta hareket ediyor?", "c": ["ساعت هشت و ده دقیقه", "ساعت نه", "ساعت پنج"], "d": 0},
+  {"s": "راوی بعد از شام با چه کسی حرف می‌زند؟", "tr": "Anlatıcı akşam yemeğinden sonra kiminle konuşur?", "c": ["پدرش", "دوستانش", "معلمش"], "d": 0},
+  {"s": "راوی امشب چه کاری می‌کند؟", "tr": "Anlatıcı bu gece ne yapar?", "c": ["درس می‌خواند", "به سینما می‌رود", "کار می‌کند"], "d": 0}],
+  "ozet": {"tr": "Anlatıcı bir haftalık programını, saatleri ve günleri anlatıyor.", "parca": ["امروز", "یکشنبه است", "و من زود بیدار شدم."], "sahte": ["شنبه‌ها", "هستیم."]}}
+}
+
+if __name__ == "__main__":
+    yaz(U)
