@@ -42,7 +42,7 @@ def denetle(U):
     say("giriş", U["giris"]["cumleler"], 5); say("örnek", U["gramer"]["ornekler"], 10)
     say("boşluk", U["bosluk"], 6); say("seçim", U["secim"], 6); say("eşleştirme", U["esle"], 5)
     say("okuma paragraf", U["okuma"]["paragraflar"], 3); say("okuma soru", U["okuma"]["sorular"], 5)
-    say("kurma", U["kur"], 4); say("kelime", U["kelimeler"], 20); say("hikâye soru", U["hikaye"]["sorular"], 6)
+    say("kurma", U["kur"], 4); say("kelime", U["kelimeler"], 8 if sev == "e" else 20); say("hikâye soru", U["hikaye"]["sorular"], 6)
     say("diyalog", U["diyaloglar"], dysay)
     for ad, L in (("giriş", U["giris"]["cumleler"]), ("örnek", U["gramer"]["ornekler"])):
         for c in L:
