@@ -46,6 +46,7 @@ button.sat{width:100%;background:none;border:0;border-top:1px solid var(--cizgi)
 .mtl{border-top:1px solid var(--cizgi);padding:4px 0 6px}
 .mtl a{display:block;padding:10px 16px 10px 78px}.mtl a:active{background:var(--alt)}
 .mtl a span{display:block;font:600 18px/1.5 var(--ar);text-align:right}.mtl a small{display:block;color:var(--sil);font-size:13px}
+.mtl a span[lang=en]{font:600 16px/1.5 Georgia,serif;text-align:left}
 .mtl a.okd span{color:var(--sil)}
 .mtb{padding:10px 16px 4px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--sil)}
 .mtl .mtb~a{padding-left:16px}.mtl .mtb~a span{font:600 15px/1.4 inherit;text-align:left}
@@ -131,7 +132,7 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
   <div class="liste">
    <a class="sat" href="ingilizce-unite.html" data-ad="Core &amp; Story English"><span class="yz la">CS</span><span class="gv"><b>Core &amp; Story English<i>İngilizce dersler</i></b><small>Alfabeden C1’e 7 seviye · diyalog, hikâye, her ünitede 20 kelime</small></span><span class="ok">›</span></a>
    <a class="sat" href="roman.html?dil=en" data-ad="Story Shelf · İngilizce romanlar"><span class="yz la">St</span><span class="gv"><b>Story Shelf<i>İngilizce romanlar</i></b><small>Klasik kitaplar: Aesop, Robinson Crusoe, Gulliver, Sherlock Holmes…</small></span><span class="ok">›</span></a>
-   <div class="sat pas" aria-disabled="true"><span class="yz la">YDS</span><span class="gv"><b>Exam Ready<i>İngilizce YDS</i></b><small>Hazırlanıyor</small></span><span class="rz">yakında</span></div>
+   <a class="sat" href="#yds-en"><span class="yz la">YDS</span><span class="gv"><b>Exam Ready<i>İngilizce YDS</i></b><small id="dOzEn">1 deneme · 80 soru</small></span><span class="ok">›</span></a>
    <a class="sat" href="sozluk.html?dil=en" data-ad="Lexicon · İngilizce sözlük"><span class="yz la">Aa</span><span class="gv"><b>Lexicon<i>İngilizce sözlük</i></b><small>İngilizce–Türkçe · romanlardan örnek cümleler</small></span><span class="ok">›</span></a>
    <a class="sat" href="cocuk.html#en" data-ad="ABC Garden · İngilizce çocuk"><span class="yz la">ABC</span><span class="gv"><b>ABC Garden<i>İngilizce çocuk</i></b><small>5–12 yaş · renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
   </div>
@@ -149,6 +150,7 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
   <div class="ysec">
    <a href="#yds-ar"><div class="ust2"><div><div class="ad">YDS Arapça</div><small id="ySecAr">30 deneme · 2400 soru</small></div><div class="kz" lang="ar">اِخْتِبَارُ اللُّغَةِ</div></div><div class="dv"><span>Arapça YDS sayfasına git</span><span>›</span></div></a>
    <a href="#yds-fa"><div class="ust2"><div><div class="ad">YDS Farsça</div><small id="ySecFa">10 deneme · 800 soru</small></div><div class="kz fa" lang="fa">آزمون زبان فارسی</div></div><div class="dv"><span>Farsça YDS sayfasına git</span><span>›</span></div></a>
+   <a href="#yds-en"><div class="ust2"><div><div class="ad">YDS İngilizce</div><small id="ySecEn">1 deneme · 80 soru</small></div><div class="kz la" lang="en">Foreign Language Exam</div></div><div class="dv"><span>İngilizce YDS sayfasına git</span><span>›</span></div></a>
   </div>
  </section>
 
@@ -160,6 +162,11 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
  <!-- YDS FARSÇA -->
  <section class="sayfa" id="s-yds-fa">
   <div id="ydsIc-fa"></div>
+ </section>
+
+ <!-- YDS İNGİLİZCE -->
+ <section class="sayfa" id="s-yds-en">
+  <div id="ydsIc-en"></div>
  </section>
 
  <!-- SÖZLÜK -->
@@ -174,6 +181,7 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
   <div class="liste">
    <a class="sat" href="medrese.html#/yds/kelime" data-ad="YDS Arapça kelimeler"><span class="yz">ك</span><span class="gv"><b>YDS Arapça kelimeleri</b><small>Sık çıkan kelimeler, kart usulü tekrar</small></span><span class="ok">›</span></a>
    <a class="sat" href="farsca-yds.html#/kelime" data-ad="YDS Farsça kelimeler"><span class="yz fa">واژه</span><span class="gv"><b>YDS Farsça kelimeleri</b><small>Sık kelime ve kalıplar</small></span><span class="ok">›</span></a>
+   <a class="sat" href="ingilizce-yds.html#/kelime" data-ad="YDS İngilizce kelimeler"><span class="yz la">Vo</span><span class="gv"><b>YDS İngilizce kelimeleri</b><small>Akademik kelime, phrasal verb ve kalıplar</small></span><span class="ok">›</span></a>
   </div>
  </section>
 
@@ -199,9 +207,9 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
 var $=function(s,k){return (k||document).querySelector(s)},$$=function(s,k){return Array.prototype.slice.call((k||document).querySelectorAll(s))};
 var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-var BSL={diller:'Diller',yds:'YDS','yds-ar':'YDS Arapça','yds-fa':'YDS Farsça',sozluk:'Sözlükler',cocuk:'Çocuklar için'};
+var BSL={diller:'Diller',yds:'YDS','yds-ar':'YDS Arapça','yds-fa':'YDS Farsça','yds-en':'YDS İngilizce',sozluk:'Sözlükler',cocuk:'Çocuklar için'};
 /* Geri düğmesi: bir üst sayfa (YDS Arapça/Farsça → YDS → Diller → el-Mihrâb ana sayfa) */
-var UST={yds:'diller','yds-ar':'yds','yds-fa':'yds',sozluk:'diller',cocuk:'diller'};
+var UST={yds:'diller','yds-ar':'yds','yds-fa':'yds','yds-en':'yds',sozluk:'diller',cocuk:'diller'};
 function sekme(){var s=(location.hash||'#diller').slice(1);return BSL[s]?s:'diller'}
 $('#geriB').onclick=function(){var u=UST[sekme()];if(u)location.hash=u==='diller'?'':'#'+u;else location.href='./'};
 
@@ -214,8 +222,13 @@ var SINAV={
  fa:{ad:'YDS Farsça',kz:'آزمون زبان فارسی',kzc:'fa',dn:10,soru:800,u:'farsca-yds.html#/',d:'farsca-yds.html#/deneme',dn1:function(n){return 'farsca-yds.html#/deneme/'+n},tip:function(t){return 'farsca-yds.html#/tip/'+t},
   kel:'farsca-yds.html#/kelime',reh:'farsca-yds.html#/rehber',sn:'fyds.sonlar',yr:'fyds.yarim',
   mt:'data/yds-fa/metinler.json',mtU:function(id){return 'farsca-yds.html#/metin/'+id},mtOk:'fyds.metinOk',mtB:'fa_baslik',
-  ek:[['Farsça metinler','Seviye ve ilim metinleri','farsca.html']]}
+  ek:[['Farsça metinler','Seviye ve ilim metinleri','farsca.html']]},
+ en:{ad:'YDS İngilizce',kz:'Foreign Language Exam',kzc:'la',dn:1,soru:80,u:'ingilizce-yds.html#/',d:'ingilizce-yds.html#/deneme',dn1:function(n){return 'ingilizce-yds.html#/deneme/'+n},tip:function(t){return 'ingilizce-yds.html#/tip/'+t},
+  kel:'ingilizce-yds.html#/kelime',reh:'ingilizce-yds.html#/rehber',sn:'eyds.sonlar',yr:'eyds.yarim',
+  mt:'data/yds-en/metinler.json',mtU:function(id){return 'ingilizce-yds.html#/metin/'+id},mtOk:'eyds.metinOk',mtB:'en_baslik',
+  ek:[['İngilizce dersler','Core & Story English üniteleri','ingilizce-unite.html'],['Lexicon','İngilizce–Türkçe sözlük','sozluk.html?dil=en']]}
 };
+var DL={ar:'ar',fa:'fa',en:'en'};
 var TIP=[['kelime','Kelime bilgisi','1–6'],['gramer','Dil bilgisi','7–16'],['cloze','Parçada boşluk','17–26'],['tamamlama','Cümle tamamlama','27–36'],['ceviri','Çeviri','37–42'],['paragraf','Okuduğunu anlama','43–62'],['diyalog','Diyalog tamamlama','63–67'],['yakin','Anlamca en yakın cümle','68–71'],['bosluk','Paragraf tamamlama','72–75'],['bozan','Anlamı bozan cümle','76–80']];
 function durum(k){var S=SINAV[k],sn=LS.get(S.sn,{})||{},L=Object.keys(sn).map(function(n){return sn[n]}).filter(function(r){return r&&typeof r==='object'}),
  en=L.reduce(function(m,r){return Math.max(m,+r.puan||0)},0),son=L.slice().sort(function(a,b){return (+b.t||0)-(+a.t||0)})[0],yr=LS.get(S.yr,null);
@@ -225,7 +238,7 @@ function ydsCiz(k){
  var S=SINAV[k],D=durum(k);LS.set('diller.yds',k);
  var ana=D.yr?{h:S.dn1(D.yr),t:'Yarıda kalan '+D.yr+'. denemeye devam et'}:{h:S.d,t:D.coz?'Yeni deneme çöz':'İlk denemeye başla'};
  $('#ydsIc-'+k).innerHTML=
- '<div class="sinav"><div class="ust2"><div><div class="ad">'+S.ad+'</div><div class="ac">'+S.dn+' deneme · '+S.soru.toLocaleString('tr-TR')+' soru · açıklamalı</div></div><div class="kz '+S.kzc+'" lang="'+(k==='fa'?'fa':'ar')+'">'+S.kz+'</div></div>'+
+ '<div class="sinav"><div class="ust2"><div><div class="ad">'+S.ad+'</div><div class="ac">'+S.dn+' deneme · '+S.soru.toLocaleString('tr-TR')+' soru · açıklamalı</div></div><div class="kz '+S.kzc+'" lang="'+DL[k]+'">'+S.kz+'</div></div>'+
  '<div class="ist"><div><b>'+D.coz+'<span style="font-size:14px;color:var(--sil)">/'+S.dn+'</span></b><span>çözülen</span></div><div><b>'+(D.coz?fmt(D.en):'—')+'</b><span>en iyi puan</span></div><div><b>'+(D.son?fmt(D.son.puan):'—')+'</b><span>son puan</span></div></div>'+
  '<a class="dg" href="'+ana.h+'" data-ad="'+esc(S.ad)+' denemesi">'+ana.t+' <span>›</span></a>'+
  '<a class="dg2" href="'+S.d+'" data-ad="'+esc(S.ad)+' denemeleri">Bütün denemeler ve sonuçlar</a></div>'+
@@ -239,15 +252,15 @@ function ydsCiz(k){
 }
 var MTV={};
 function metinCiz(k){var S=SINAV[k];(MTV[k]?Promise.resolve(MTV[k]):fetch(S.mt).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return (MTV[k]=j)})).then(function(M){
- var E=$('#ydsMt-'+k);if(!E)return;var ok=LS.get(S.mtOk,{})||{},acik=LS.get('diller.mtAlan',null),dl=k==='fa'?'fa':'ar';
+ var E=$('#ydsMt-'+k);if(!E)return;var ok=LS.get(S.mtOk,{})||{},acik=LS.get('diller.mtAlan',null),dl=DL[k],yon=k==='en'?'ltr':'rtl';
  E.innerHTML=(M.alanlar||[]).map(function(a){var L=(M.metinler||[]).filter(function(m){return m.alan===a[0]});if(!L.length)return '';var n=L.filter(function(m){return ok[m.id]}).length,on=acik===k+':'+a[0];
-  return '<div class="mta'+(on?' on':'')+'"><button class="sat" data-al="'+esc(k+':'+a[0])+'"><span class="yz '+(k==='fa'?'fa':'')+'" lang="'+dl+'">'+esc((a[2]||'').split(/\s+/)[0])+'</span><span class="gv"><b>'+esc(a[1])+'</b><small>'+L.length+' metin'+(n?' · '+n+' okundu':'')+'</small></span><span class="ok">'+(on?'⌃':'⌄')+'</span></button>'+
-  (on?'<div class="mtl">'+L.map(function(m){return '<a href="'+S.mtU(m.id)+'" data-ad="'+esc(m.baslik)+'" class="'+(ok[m.id]?'okd':'')+'"><span lang="'+dl+'" dir="rtl">'+esc(m[S.mtB]||'')+'</span><small>'+esc(m.baslik)+(ok[m.id]?' · ✓ okundu':'')+'</small></a>'}).join('')+'</div>':'')+'</div>'}).join('')+
+  return '<div class="mta'+(on?' on':'')+'"><button class="sat" data-al="'+esc(k+':'+a[0])+'"><span class="yz '+(k==='fa'?'fa':k==='en'?'la':'')+'" lang="'+dl+'">'+esc(k==='en'?(a[2]||'').slice(0,2):(a[2]||'').split(/\s+/)[0])+'</span><span class="gv"><b>'+esc(a[1])+'</b><small>'+L.length+' metin'+(n?' · '+n+' okundu':'')+'</small></span><span class="ok">'+(on?'⌃':'⌄')+'</span></button>'+
+  (on?'<div class="mtl">'+L.map(function(m){return '<a href="'+S.mtU(m.id)+'" data-ad="'+esc(m.baslik)+'" class="'+(ok[m.id]?'okd':'')+'"><span lang="'+dl+'" dir="'+yon+'">'+esc(m[S.mtB]||'')+'</span><small>'+esc(m.baslik)+(ok[m.id]?' · ✓ okundu':'')+'</small></a>'}).join('')+'</div>':'')+'</div>'}).join('')+
  (S.tema&&M.kelime&&M.kelime.length?'<div class="mta"><div class="mtl" style="border-top:0"><div class="mtb">Kelime temaları</div>'+M.kelime.map(function(t,i){return '<a href="'+S.tema(i)+'" data-ad="'+esc(S.ad+' · '+t.tema)+'"><span>'+esc(t.tema)+'</span><small>'+t.liste.length+' kelime</small></a>'}).join('')+'</div></div>':'');
  $$('[data-al]',E).forEach(function(b){b.onclick=function(){var v=b.dataset.al;LS.set('diller.mtAlan',LS.get('diller.mtAlan',null)===v?null:v);metinCiz(k)}})
 }).catch(function(){var E=$('#ydsMt-'+k);if(E)E.innerHTML='<div class="sat"><span class="gv"><small>Metinler yüklenemedi; internet bağlantını kontrol et.</small></span></div>'})}
-function ozet(){['ar','fa'].forEach(function(k){var D=durum(k),t=D.yr?D.yr+'. deneme yarıda kaldı':D.coz+' deneme çözüldü · en iyi '+fmt(D.en)+' puan';if(!D.coz&&!D.yr)return;
- [k==='ar'?'#dOzAr':'#dOzFa',k==='ar'?'#ySecAr':'#ySecFa'].forEach(function(id){var e=$(id);if(e)e.textContent=t})})}ozet();
+function ozet(){['ar','fa','en'].forEach(function(k){var D=durum(k),t=D.yr?D.yr+'. deneme yarıda kaldı':D.coz+' deneme çözüldü · en iyi '+fmt(D.en)+' puan';if(!D.coz&&!D.yr)return;
+ ({ar:['#dOzAr','#ySecAr'],fa:['#dOzFa','#ySecFa'],en:['#dOzEn','#ySecEn']})[k].forEach(function(id){var e=$(id);if(e)e.textContent=t})})}ozet();
 
 /* Son açılanlar */
 function sonCiz(){var L=LS.get('diller.son',[]);if(!Array.isArray(L))L=[];L=L.filter(function(x){return Array.isArray(x)&&typeof x[1]==='string'&&/^[a-z-]+\.html/.test(x[1])}).slice(0,6);
@@ -262,7 +275,7 @@ function goster(){var s=sekme();
  $$('#sek a').forEach(function(a){a.classList.toggle('on',a.dataset.s===s.split('-')[0])});
  $('#bsl').textContent=BSL[s];document.title=BSL[s]+' · el-Mihrâb';
  $('#geriB').setAttribute('aria-label',UST[s]?'Geri: '+BSL[UST[s]]:'el-Mihrâb ana sayfa');
- if(s==='yds-ar')ydsCiz('ar');else if(s==='yds-fa')ydsCiz('fa');else if(s==='yds'||s==='diller')ozet();
+ if(s==='yds-ar')ydsCiz('ar');else if(s==='yds-fa')ydsCiz('fa');else if(s==='yds-en')ydsCiz('en');else if(s==='yds'||s==='diller')ozet();
  scrollTo(0,0)}
 addEventListener('hashchange',goster);sonCiz();goster();
 })();
