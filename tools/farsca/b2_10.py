@@ -1,0 +1,196 @@
+# B2 Ünite 10 — İslam'la Gelen (Arapça kökenli kelimeler · Arapça çoğullar: ـات، ـین، kırık çoğul vezinleri · tenvin ـاً · tekil-çoğul eşleştirme)
+# Kaynak kontrolü: Kadisiye Kasım 636; Nihavend 642 «fethu'l-fütûh», Yezdicerd III (Britannica, Wikipedia); Hz. Ömer döneminde.
+#   Sâmânîler 819–999, Buhara; Rûdekî ö. 329/941, Yeni Farsçanın ilk büyük şairi; Arapça yaklaşık iki asır edebî dil (Iranica «Rudaki», Leiden Iran-Turan).
+#   Sîbeveyh: ~760 Fars (Beyzâ/Şiraz), Basra'da Halil b. Ahmed'in öğrencisi, el-Kitâb; adı Farsça «elma kokusu»; Bağdat'taki tartışmadan sonra Fars'a döndü, genç yaşta öldü (Britannica, Wikipedia).
+#   Selmân-ı Fârisî: asıl adı Rûzbih, İsfahan (bazı kaynaklarda Kâzerun) doğumlu, Hendek'i önerdi, Medâin'de (Selmân-ı Pâk) medfun.
+#   Hadis: Buhârî 4897, Müslim 2546 — «لو كان الإيمان عند الثريا لناله رجال أو رجل من هؤلاء» (Cuma 3 nüzulünde, eli Selman'ın üstünde).
+#   Buhârî Buhara doğumlu (810). Müslim b. Haccâc Nişabur doğumlu (soyu tartışmalı; metinde «Horasanlı» denmedi, yalnız şehir).
+# Çalıştır: python3 tools/farsca/b2_10.py  →  data/farsca-ders/b2-10.json   ("~" = yarım boşluk)
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import yaz
+
+U = {
+"id": "b2-10",
+"giris": {"baslik": "Bir Dilin İçindeki Başka Dil", "cumleler": [
+ ["پس از اسلام، صدها واژهٔ عربی وارد زبان فارسی شد.", "Pas az eslâm, sadhâ vâje-ye arabi vâred-e zabân-e fârsi şod.", "İslam'dan sonra yüzlerce Arapça kelime Farsçaya girdi."],
+ ["«کتاب» و «علم» و «نماز» را هر ایرانی هر روز به کار می~برد؛ دو تای اول عربی~اند.", "«Ketâb» va «elm» va «namâz» râ har Irâni har ruz be kâr mibarad; do tâ-ye avval arabi-and.", "«Kitap», «ilim» ve «namaz»ı her İranlı her gün kullanır; ilk ikisi Arapçadır."],
+ ["در فارسی، «کتاب~ها» و «کتب» هر دو درست است.", "Dar fârsi, «ketâbhâ» va «kotob» har do dorost ast.", "Farsçada «ketâbhâ» da «kotob» da doğrudur."],
+ ["«کتب» یک جمع مکسر عربی است و بیشتر در نوشته~های رسمی می~آید.", "«Kotob» yek cam'-e mokassar-e arabi ast va bištar dar neveštehâ-ye rasmi miâyad.", "«Kotob» Arapça bir kırık çoğuldur ve daha çok resmî yazılarda geçer."],
+ ["علمای ایرانی کتاب~های بسیاری به زبان عربی نوشتند.", "Olamâ-ye Irâni ketâbhâ-ye besyâri be zabân-e arabi neveštand.", "İranlı âlimler Arapça pek çok kitap yazdı."],
+ ["ترک~ها هم همین واژه~ها را می~شناسند: علما، کتب، اخبار.", "Torkhâ ham hamin vâjehâ râ mişenâsand: olamâ, kotob, aḫbâr.", "Türkler de bu kelimeleri tanır: ulema, kütüb, ahbâr."]]},
+"gramer": {
+ "baslik": "Arapça Kökenli Kelimeler ve Kırık Çoğullar",
+ "aciklama": "İslam'la birlikte din, ilim, hukuk ve idare alanında yüzlerce Arapça kelime Farsçaya girdi. Bu kelimeler Farsçada iki yolla çoğul yapılır:<br><br><b>1. Farsça ekle:</b> <span class='fa'>ـها</span> ve <span class='fa'>ـان</span> her kelimeye gelebilir: <span class='fa'>کتاب~ها</span>، <span class='fa'>عالمان</span>، <span class='fa'>مسجدها</span>. Günlük dilde en yaygın yol budur.<br><b>2. Arapça çoğulla</b> (resmî, ilmî, edebî dilde):<br>• <b>Sağlam dişil çoğul <span class='fa'>ـات</span>:</b> <span class='fa'>اطلاعات، تحقیقات، احساسات، انتخابات</span>. Birkaç Farsça kelimeye de eklenmiştir: <span class='fa'>باغات، دهات</span> (eski üslup). <span class='fa'>گزارشات، نگارشات</span> gibi biçimler dilciler tarafından yanlış sayılır; <span class='fa'>گزارش~ها</span> deyin.<br>• <b>Sağlam eril çoğul <span class='fa'>ـین</span>:</b> <span class='fa'>معلمین، مسلمین، مهاجرین</span> (eski ve resmî; bugün <span class='fa'>معلمان، مسلمانان</span> daha yaygın). Aynı ek ikil de olur: <span class='fa'>طرفین</span> (iki taraf), <span class='fa'>والدین</span> (anne-baba).<br>• <b>Kırık çoğul (<span class='fa'>جمع مکسر</span>):</b> kelimenin içi değişir, belli vezinlere uyar: <span class='fa'>کتاب ← کتب</span>، <span class='fa'>عالم ← علما</span>، <span class='fa'>مسجد ← مساجد</span>. Arapçadan bildiğiniz vezinler Farsçada da aynıdır.<br><br><b>3. Yazım farkları:</b> Arapçada <span class='fa'>علماء</span> sonundaki hemze Farsçada yazılmaz: <span class='fa'>علما</span>; izafede <span class='fa'>ی</span> alır: <span class='fa'>علمای اسلام</span>. Arapça tâ-i merbûta ya <span class='fa'>ت</span> olur (<span class='fa'>رحمت، نعمت</span>) ya da <span class='fa'>ه</span> (<span class='fa'>مدرسه، علاقه</span>). Tenvinli zarflar <span class='fa'>ـاً</span> ile yazılır: <span class='fa'>تقریباً، اتفاقاً، واقعاً</span>.<br><br><b>4. Kullanım:</b> Kırık çoğula ayrıca <span class='fa'>ـها</span> eklenmez (<span class='fa'>کتب~ها</span> yanlıştır). Bazı Arapça çoğullar Farsçada tekil gibi kullanılır: <span class='fa'>اخبار</span> (haber bülteni), <span class='fa'>اطلاعات</span> (bilgi), <span class='fa'>ارباب</span> (efendi, patron).",
+ "tablolar": [
+  {"baslik": "Sık kırık çoğul vezinleri", "satirlar": [
+   ["Vezin", "Tekil → Çoğul", "Türkçe"],
+   ["افعال", "خبر ← اخبار، فکر ← افکار، شخص ← اشخاص", "haberler, fikirler, şahıslar"],
+   ["فُعول", "علم ← علوم، حق ← حقوق، قلب ← قلوب", "ilimler, haklar, kalpler"],
+   ["فُعُل", "کتاب ← کتب", "kitaplar"],
+   ["فُعَلا", "عالم ← علما، فقیه ← فقها، شاعر ← شعرا", "âlimler, fakihler, şairler"],
+   ["مَفاعِل", "مسجد ← مساجد، مدرسه ← مدارس، منزل ← منازل", "mescitler, medreseler, evler"],
+   ["مَفاعیل", "مضمون ← مضامین، قانون ← قوانین", "konular, kanunlar"],
+   ["فَواعِل", "قاعده ← قواعد، عامل ← عوامل", "kurallar, etkenler"],
+   ["اَفعِله", "دوا ← ادویه، غذا ← اغذیه", "ilaçlar, yiyecekler"]],
+   "renk": ["o", "", ""]},
+  {"baslik": "Aynı kelime, iki üslup", "satirlar": [
+   ["Günlük (Farsça ek)", "Resmî (Arapça çoğul)", "Türkçe"],
+   ["کتاب~ها", "کتب", "kitaplar"],
+   ["عالم~ها / عالمان", "علما", "âlimler"],
+   ["مسجدها", "مساجد", "camiler"],
+   ["معلم~ها / معلمان", "معلمین", "öğretmenler"],
+   ["خبرها", "اخبار", "haberler"]],
+   "renk": ["", "o", ""]}],
+ "kartBaslik": "Kırık Çoğullar (dokun, dinle)",
+ "kartlar": [
+  ["علما", "âlimler (عالم)", "علما"],
+  ["فقها", "fakihler (فقیه)", "فقها"],
+  ["کتب", "kitaplar (کتاب)", "کتب"],
+  ["مساجد", "camiler (مسجد)", "مساجد"],
+  ["مدارس", "medreseler (مدرسه)", "مدارس"],
+  ["قواعد", "kurallar (قاعده)", "قواعد"],
+  ["خلفا", "halifeler (خلیفه)", "خلفا"]],
+ "notlar": [
+  "<b>Türkçe bağlantısı:</b> Osmanlı Türkçesi aynı çoğulları kullanırdı: ulemâ, fukahâ, kütüb(hâne), mesâcid, kavâid, ahbâr. Bugünkü Türkçede bile «ulema», «evrak», «esnaf», «ahlak» birer kırık çoğuldur.",
+  "<b>Okunuş:</b> Farsça Arapça kelimeleri kendi ses düzeniyle okur: <span class='fa'>ث، س، ص</span> hepsi «s»; <span class='fa'>ذ، ز، ض، ظ</span> hepsi «z»; <span class='fa'>ع</span> çoğu zaman hafif bir kesinti ya da uzatmadır. <span class='fa'>علما</span> «olamâ», <span class='fa'>فقها</span> «foqahâ» okunur.",
+  "<b>«Âhirîn» ve Selmân:</b> Cuma suresinin 3. ayeti indiğinde Peygamber elini Selmân-ı Fârisî'nin üzerine koyup «İman Süreyya yıldızında olsaydı, bunlardan bazı adamlar ona ulaşırdı» buyurdu (Buhârî 4897, Müslim 2546)."],
+ "ornekler": [
+  ["علمای بزرگی از خراسان برخاستند.", "Olamâ-ye bozorgi az Ḫorâsân barḫâstand.", "Horasan'dan büyük âlimler çıktı."],
+  ["این کتابخانه هزاران جلد از کتب قدیمی دارد.", "In ketâbḫâne hezârân celd az kotob-e qadimi dârad.", "Bu kütüphanede binlerce cilt eski kitap var."],
+  ["مساجد این شهر در ماه رمضان پر از جمعیت است.", "Masâced-e in şahr dar mâh-e Ramazân por az cam'iyat ast.", "Bu şehrin camileri Ramazan ayında kalabalıktır."],
+  ["مفرد «اخبار» «خبر» است.", "Mofrad-e «aḫbâr» «ḫabar» ast.", "«Ahbâr»ın tekili «haber»dir."],
+  ["فقها دربارهٔ این مسئله نظرهای گوناگونی دارند.", "Foqahâ darbâre-ye in mas'ale nazarhâ-ye gunâguni dârand.", "Fakihlerin bu mesele hakkında çeşitli görüşleri var."],
+  ["طرفین قرارداد را امضا کردند.", "Tarafeyn qarârdâd râ emzâ kardand.", "İki taraf sözleşmeyi imzaladı."],
+  ["اطلاعات این سایت دقیق نیست.", "Ettelâ'ât-e in sâyt daqiq nist.", "Bu sitenin bilgileri doğru değil."],
+  ["او تقریباً همهٔ قواعد نحو را از بر است.", "U taqriban hame-ye qavâ'ed-e nahv râ az bar ast.", "O nahvin neredeyse bütün kurallarını ezbere biliyor."],
+  ["حقوق کارگران باید به موقع پرداخت شود.", "Hoquq-e kârgarân bâyad be mowqe' pardâḫt şavad.", "İşçilerin maaşları zamanında ödenmeli."],
+  ["معلمین مدرسه اتفاقاً امروز جلسه داشتند.", "Mo'allemin-e madrese ettefâqan emruz celse dâştand.", "Okulun öğretmenlerinin tesadüfen bugün toplantısı vardı."]]},
+"bosluk": [
+ {"s": "جمع مکسر «عالم» ___ است.", "c": ["علما", "عوالم", "عالمات"], "d": 0, "tr": "«Âlim»in kırık çoğulu «olamâ»dır."},
+ {"s": "مفرد «مدارس» ___ است.", "c": ["مدرسه", "مدرس", "درس"], "d": 0, "tr": "«Medâris»in tekili «medrese»dir."},
+ {"s": "در نوشتهٔ رسمی به جای «کتاب~ها» می~نویسند «___».", "c": ["کتب", "کتب~ها", "کتابات"], "d": 0, "tr": "Resmî yazıda «kitaplar» yerine «kütüb» yazarlar."},
+ {"s": "نخستین کتاب بزرگ ___ عربی را سیبویه نوشت.", "c": ["نحو", "حقوق", "شعرا"], "d": 0, "tr": "Arapça nahvin ilk büyük kitabını Sîbeveyh yazdı."},
+ {"s": "پدر و مادر را در زبان رسمی «___» می~گویند.", "c": ["والدین", "والدات", "اولاد"], "d": 0, "tr": "Anne ve babaya resmî dilde «vâlideyn» denir."},
+ {"s": "بسیاری از ___ و فقها ایرانی بودند.", "c": ["محدثان", "محدثات~ها", "محدث~های"], "d": 0, "tr": "Muhaddislerin ve fakihlerin çoğu İranlıydı."},
+ {"s": "او ___ هر روز ده صفحه می~خواند.", "c": ["تقریباً", "تقریبی", "تقریب"], "d": 0, "tr": "O neredeyse her gün on sayfa okur."},
+ {"s": "برای واژهٔ «کامپیوتر»، فرهنگستان ___ «رایانه» را ساخته است.", "c": ["معادل", "مفرد", "قواعد"], "d": 0, "tr": "«Bilgisayar» kelimesi için Akademi «râyâne» karşılığını yapmıştır."}],
+"secim": [
+ {"c": ["علمای اسلام", "علماء اسلام"], "d": 0, "neden": "Farsçada sondaki hemze yazılmaz; izafede ی gelir."},
+ {"c": ["کتب قدیمی", "کتب~های قدیمی"], "d": 0, "neden": "Kırık çoğula ayrıca ـها eklenmez."},
+ {"c": ["گزارش~ها", "گزارشات"], "d": 0, "neden": "Farsça kelimeye ـات eklemek yanlış sayılır."},
+ {"c": ["تقریباً", "تقریبن"], "d": 0, "neden": "Tenvin ـاً ile yazılır."},
+ {"c": ["مفرد «قواعد»، «قاعده» است.", "مفرد «قواعد»، «قعد» است."], "d": 0, "neden": "فواعل vezni: قاعده ← قواعد"},
+ {"c": ["طرفین توافق کردند.", "طرفان توافق کردند."], "d": 0, "neden": "İkil: طرفین (iki taraf)"},
+ {"c": ["رحمت خدا", "رحمه خدا"], "d": 0, "neden": "Tâ-i merbûta bu kelimede ت olur."},
+ {"c": ["اطلاعات کافی نیست.", "اطلاعات کافی نیستند."], "d": 0, "neden": "اطلاعات Farsçada tekil gibi kullanılır."}],
+"diyaloglar": [
+ {"baslik": "Gazetede Arapça Avı (Emre ve Ali)", "durum": "Kerimî Hoca, bir gazete sayfasında yirmi Arapça kelime bulup her birine Farsça karşılık yazma ödevi verdi. Emre ve Ali fakülte kütüphanesinde.",
+  "kisiler": {"Emre": 1, "Ali": 3}, "satirlar": [
+  ["Emre", "علی، نگاه کن! در همین تیتر سه واژهٔ عربی هست: «مسئولان»، «اطلاعات» و «جلسه».", "Ali, negâh kon! Dar hamin titr se vâje-ye arabi hast: «mas'ulân», «ettelâ'ât» va «celse».", "Ali, bak! Şu manşette bile üç Arapça kelime var: «mesuller», «bilgiler» ve «toplantı»."],
+  ["Ali", "«مسئولان» نصفش عربی است و نصفش فارسی. «مسئول» عربی است، ولی «ـان» فارسی.", "«Mas'ulân» nesfaş arabi ast va nesfaş fârsi. «Mas'ul» arabi ast, vali «-ân» fârsi.", "«Mas'ulân»ın yarısı Arapça, yarısı Farsça. «Mesul» Arapça ama «-ân» Farsça."],
+  ["Emre", "جالب است. پس «اطلاعات» چه؟ آن~جا که «ـات» آمده.", "Câleb ast. Pas «ettelâ'ât» çe? Ânjâ ke «-ât» âmade.", "İlginç. Peki «ettelâ'ât»? Orada «-ât» gelmiş."],
+  ["Ali", "آن هم جمع عربی است، ولی ما آن را مفرد حساب می~کنیم. می~گوییم «اطلاعات کافی نیست»، نه «نیستند».", "Ân ham cam'-e arabi ast, vali mâ ân râ mofrad hesâb mikonim. Miguyim «ettelâ'ât kâfi nist», na «nistand».", "O da Arapça çoğul ama biz onu tekil sayarız. «Bilgi yeterli değil» deriz, «değiller» demeyiz."],
+  ["Emre", "در ترکی هم همین~طور است! ما هم «malumat» را مفرد به کار می~بریم.", "Dar torki ham haminto ast! Mâ ham «malumat» râ mofrad be kâr mibarim.", "Türkçede de böyle! Biz de «malumat»ı tekil kullanırız."],
+  ["Ali", "این یکی را ببین: «علمای حوزه». این را می~شناسی؟", "In yeki râ bebin: «olamâ-ye howze». In râ mişenâsi?", "Şuna bak: «havzanın âlimleri». Bunu tanıyor musun?"],
+  ["Emre", "البته! «علما» جمع مکسر «عالم» است. در ترکی می~گوییم «ulema».", "Albatte! «Olamâ» cam'-e mokassar-e «âlem» ast. Dar torki miguyim «ulema».", "Elbette! «Olamâ», «âlim»in kırık çoğulu. Türkçede «ulema» deriz."],
+  ["Ali", "ولی چرا آخرش «ی» آمده؟ در عربی «علماء» با همزه است.", "Vali çerâ âḫaraş «ye» âmade? Dar arabi «olamâ'» bâ hamze ast.", "Ama sonuna neden «ye» gelmiş? Arapçada «ulemâ'» hemzeyle."],
+  ["Emre", "چون در فارسی همزه را نمی~نویسید و در اضافه «ی» می~گذارید: علمای اسلام.", "Çon dar fârsi hamze râ neminevisid va dar ezâfe «ye» migozârid: olamâ-ye eslâm.", "Çünkü Farsçada hemzeyi yazmıyorsunuz ve izafede «ye» koyuyorsunuz: İslam âlimleri."],
+  ["Ali", "آفرین! تو از من بهتر دستور زبان بلدی.", "Âfarin! To az man behtar dastur-e zabân baladi.", "Aferin! Sen dilbilgisini benden iyi biliyorsun."],
+  ["Emre", "حالا مشکل این است که برای بعضی~ها معادل فارسی پیدا نمی~کنم. برای «جلسه» چه بنویسم؟", "Hâlâ moşkel in ast ke barâ-ye ba'zihâ mo'âdel-e fârsi peydâ nemikonam. Barâ-ye «celse» çe benevisam?", "Şimdiki sorun, bazılarına Farsça karşılık bulamamam. «Celse» için ne yazayım?"],
+  ["Ali", "«نشست». فرهنگستان این را پیشنهاد کرده و در خبرها زیاد می~آید.", "«Neşast». Farhangestân in râ pişnahâd karde va dar ḫabarhâ ziyâd miâyad.", "«Neşast» (oturum). Akademi bunu önermiş ve haberlerde çok geçer."],
+  ["Emre", "و برای «کتاب»؟", "Va barâ-ye «ketâb»?", "Ya «kitap» için?"],
+  ["Ali", "«نامه» یا «نَبی»... نه، شوخی کردم! «کتاب» را همه می~گویند؛ معادلش را کسی به کار نمی~برد.", "«Nâme» yâ «nabi»... na, şuḫi kardam! «Ketâb» râ hame miguyand; mo'âdelaş râ kasi be kâr nemibarad.", "«Nâme» ya da «nebî»... yok, şaka yaptım! «Kitap»ı herkes söyler; karşılığını kimse kullanmaz."],
+  ["Emre", "پس کاربرد هم مهم است، نه فقط ریشه.", "Pas kârbord ham mohem ast, na faqat riše.", "Demek ki kökü kadar kullanımı da önemli."]]},
+ {"baslik": "Sade Farsça Tartışması (Bâbek ve Kerimî Hoca)", "durum": "Ders çıkışında Bâbek, Arapça kelimelerin Farsçadan atılması gerektiğini savunuyor. Kerimî Hoca onu dinliyor.",
+  "kisiler": {"Bâbek": 1, "Kerimî Hoca": 3}, "satirlar": [
+  ["Bâbek", "استاد، به نظر من باید فارسی را از واژه~های عربی پاک کنیم. من فقط فارسی سره می~نویسم.", "Ostâd, be nazar-e man bâyad fârsi râ az vâjehâ-ye arabi pâk konim. Man faqat fârsi-ye sare minevisam.", "Hocam, bence Farsçayı Arapça kelimelerden temizlemeliyiz. Ben sadece sade Farsça yazıyorum."],
+  ["Kerimî Hoca", "سره~نویسی کار بدی نیست. ولی بگو ببینم، این جمله را چطور می~نویسی: «علما در مسجد جلسه داشتند»؟", "Sarenevisi kâr-e badi nist. Vali begu bebinam, in comle râ çetowr minevisi: «olamâ dar masced celse dâştand»?", "Sade yazmak kötü bir şey değil. Ama söyle bakalım, şu cümleyi nasıl yazarsın: «Âlimler camide toplantı yaptı»?"],
+  ["Bâbek", "«دانایان در ... در ...» راستش برای «مسجد» واژهٔ فارسی ندارم.", "«Dânâyân dar ... dar ...» râstaş barâ-ye «masced» vâje-ye fârsi nadâram.", "«Bilgeler ... içinde ...» Doğrusu «mescit» için Farsça kelimem yok."],
+  ["Kerimî Hoca", "می~بینی؟ بعضی واژه~ها هزار سال است که در فارسی زندگی می~کنند. دیگر بیگانه نیستند.", "Mibini? Ba'zi vâjehâ hezâr sâl ast ke dar fârsi zendegi mikonand. Digar bigâne nistand.", "Görüyor musun? Bazı kelimeler bin yıldır Farsçada yaşıyor. Artık yabancı değiller."],
+  ["Bâbek", "ولی فردوسی در شاهنامه واژهٔ عربی کم به کار برد.", "Vali Ferdowsi dar Şâhnâme vâje-ye arabi kam be kâr bord.", "Ama Firdevsî Şehnâme'de az Arapça kelime kullandı."],
+  ["Kerimî Hoca", "درست است، و شاهنامه شاهکار است. ولی سعدی و حافظ پر از وام~واژه~اند. آیا گلستان فارسی نیست؟", "Dorost ast, va Şâhnâme şâhkâr ast. Vali Sa'di va Hâfez por az vâmvâje-and. Âyâ Golestân fârsi nist?", "Doğru, Şehnâme de bir şaheser. Ama Sa'dî ve Hâfız ödünç kelimelerle dolu. Gülistan Farsça değil mi?"],
+  ["Bâbek", "چرا، شیرین~ترین فارسی است.", "Çerâ, şirintarin fârsi ast.", "Elbette, en tatlı Farsçadır."],
+  ["Kerimî Hoca", "پس زبان را با یک قاعدهٔ ساده نمی~شود سنجید. هر جا معادل خوب و زنده داریم، از آن استفاده کنیم.", "Pas zabân râ bâ yek qâ'ede-ye sâde nemişavad sancid. Har câ mo'âdel-e ḫub va zende dârim, az ân estefâde konim.", "O hâlde dili tek bir basit kuralla ölçemezsin. İyi ve canlı bir karşılığımız olan her yerde onu kullanalım."],
+  ["Bâbek", "مثل «رایانه» به جای «کامپیوتر»؟", "Mesl-e «râyâne» be câ-ye «kâmpiyuter»?", "«Bilgisayar» yerine «râyâne» gibi mi?"],
+  ["Kerimî Hoca", "دقیقاً. «رایانه» جا افتاد چون کوتاه و خوش~آهنگ بود. ولی بعضی پیشنهادها هرگز جا نیفتادند.", "Daqiqan. «Râyâne» câ oftâd çon kutâh va ḫoşâhang bud. Vali ba'zi pişnahâdhâ hargez câ nayoftâdand.", "Aynen. «Râyâne» oturdu çünkü kısa ve kulağa hoştu. Ama bazı öneriler hiç tutmadı."],
+  ["Bâbek", "استاد، شما خودتان عربی را از کجا این~قدر خوب بلدید؟", "Ostâd, şomâ ḫodetân arabi râ az kocâ in-qadr ḫub baladid?", "Hocam, siz Arapçayı nereden bu kadar iyi biliyorsunuz?"],
+  ["Kerimî Hoca", "از قرآن، و از سیبویه. می~دانستی که نخستین کتاب بزرگ نحو عربی را یک ایرانی نوشت؟", "Az Qor'ân, va az Sibuye. Midânesti ke naḫostin ketâb-e bozorg-e nahv-e arabi râ yek Irâni nevešt?", "Kur'an'dan ve Sîbeveyh'ten. Arapça nahvin ilk büyük kitabını bir İranlının yazdığını biliyor muydun?"],
+  ["Bâbek", "نه! پس ایرانی~ها هم به عربی خدمت کردند، هم عربی به فارسی.", "Na! Pas Irânihâ ham be arabi ḫedmat kardand, ham arabi be fârsi.", "Hayır! Demek İranlılar Arapçaya hizmet etti, Arapça da Farsçaya."],
+  ["Kerimî Hoca", "آفرین. این دو زبان قرن~هاست که با هم زندگی می~کنند. دعوا لازم نیست.", "Âfarin. In do zabân qarnhâst ke bâ ham zendegi mikonand. Da'vâ lâzem nist.", "Aferin. Bu iki dil asırlardır birlikte yaşıyor. Kavgaya gerek yok."]]}],
+"esle": [
+ ["جمع مکسر «کتاب» چیست؟", "کتب"],
+ ["مفرد «مساجد» چیست؟", "مسجد"],
+ ["«والدین» یعنی چه؟", "پدر و مادر"],
+ ["کدام~یک جمع با «ـات» است؟", "اطلاعات"],
+ ["سیبویه کتاب چه علمی را نوشت؟", "نحو عربی"],
+ ["معادل فارسی «کامپیوتر» چیست؟", "رایانه"]],
+"okuma": {"baslik": "سیبویه: ایرانی~ای که نحو عربی را نوشت", "baslikTr": "Sîbeveyh: Arapça Nahvi Yazan İranlı", "paragraflar": [
+ ["نام اصلی او عمرو بن عثمان بود، اما همه او را با لقب فارسی~اش می~شناسند: «سیبویه»، که بسیاری آن را «بوی سیب» معنا کرده~اند. او در حدود سال ۱۴۳ هجری، یعنی حدود ۷۶۰ میلادی، در سرزمین فارس به دنیا آمد. زبان مادری~اش فارسی بود، ولی برای فهم قرآن و حدیث به بصره رفت؛ شهری که در آن روزگار یکی از بزرگ~ترین مراکز علم در جهان اسلام بود.",
+  "Asıl adı Amr b. Osman'dı, ama herkes onu Farsça lakabıyla tanır: «Sîbeveyh». Pek çok kişi bunu «elma kokusu» diye anlamlandırmıştır. Hicrî 143 civarında, yani miladi 760 dolaylarında Fars bölgesinde doğdu. Ana dili Farsçaydı, ama Kur'an'ı ve hadisi anlamak için Basra'ya gitti; o devirde İslam dünyasının en büyük ilim merkezlerinden biri olan şehre."],
+ ["در بصره شاگرد خلیل بن احمد شد، عالمی که نخستین فرهنگ بزرگ عربی را نوشته بود. سیبویه سال~ها زبان عرب~های بادیه را شنید و قواعد آن را یادداشت کرد. حاصل این کار کتابی بود که امروز فقط «الکتاب» نامیده می~شود، یعنی «کتاب» به معنای کامل. هنوز هم علمای نحو هر مسئله~ای را با آن می~سنجند و آن را پایهٔ دستور زبان عربی می~دانند. طلبه~ها و دانشجویان امروز هم، در حوزه~ها و دانشگاه~ها، نام او را در نخستین درس~های نحو می~شنوند.",
+  "Basra'da Halil b. Ahmed'in öğrencisi oldu; ilk büyük Arapça sözlüğü yazmış bir âlimin. Sîbeveyh yıllarca bedevî Arapların dilini dinledi ve kurallarını not etti. Bu çalışmanın sonucu bugün yalnızca «el-Kitâb», yani tam anlamıyla «Kitap» diye anılan eserdi. Nahiv âlimleri hâlâ her meseleyi onunla ölçer ve onu Arapça dilbilgisinin temeli sayar. Bugünün talebeleri ve öğrencileri de, medreselerde ve üniversitelerde, onun adını ilk nahiv derslerinde duyar."],
+ ["روایت مشهور می~گوید که سیبویه به بغداد رفت و در یک مناظره با عالمی از کوفه شکست خورد، یا دست~کم گفتند که شکست خورده است. او دل~شکسته به فارس بازگشت و در جوانی، شاید پیش از چهل~سالگی، درگذشت. بسیاری آرامگاه او را در شیراز می~دانند. داستان سیبویه نشان می~دهد که زبان عربی و زبان فارسی رقیب نبودند؛ یک ایرانی پایهٔ علم نحو عربی را گذاشت و صدها سال بعد، ایرانیان دیگر با همان الفبا شعر فارسی را به اوج رساندند.",
+  "Meşhur rivayete göre Sîbeveyh Bağdat'a gitti ve Kûfeli bir âlimle münazarada yenildi, ya da en azından yenildiği söylendi. Kırgın bir hâlde Fars'a döndü ve gençken, belki kırk yaşından önce vefat etti. Birçok kişi mezarının Şiraz'da olduğunu kabul eder. Sîbeveyh'in hikâyesi, Arapça ile Farsçanın rakip olmadığını gösterir: Arapça nahvin temelini bir İranlı attı, yüzyıllar sonra da başka İranlılar aynı alfabeyle Farsça şiiri zirveye taşıdı."]],
+ "sorular": [
+  {"s": "«سیبویه» را بسیاری چگونه معنا کرده~اند؟", "tr": "Pek çok kişi «Sîbeveyh»i nasıl anlamlandırmış?", "c": ["بوی سیب", "سیب سرخ", "مرد بصره"], "d": 0},
+  {"s": "سیبویه برای چه به بصره رفت؟", "tr": "Sîbeveyh Basra'ya ne için gitti?", "c": ["برای فهم قرآن و حدیث", "برای تجارت", "برای جنگ"], "d": 0},
+  {"s": "استاد سیبویه که بود؟", "tr": "Sîbeveyh'in hocası kimdi?", "c": ["خلیل بن احمد", "رودکی", "سلمان فارسی"], "d": 0},
+  {"s": "کتاب سیبویه امروز با چه نامی شناخته می~شود؟", "tr": "Sîbeveyh'in kitabı bugün hangi adla bilinir?", "c": ["الکتاب", "گلستان", "شاهنامه"], "d": 0},
+  {"s": "به گفتهٔ متن، داستان سیبویه چه چیزی را نشان می~دهد؟", "tr": "Metne göre Sîbeveyh'in hikâyesi neyi gösterir?", "c": ["عربی و فارسی رقیب نبودند.", "فارسی زبان علم بود.", "عربی را فقط عرب~ها نوشتند."], "d": 0}]},
+"kur": [
+ {"tr": "Âlimler camide toplandı.", "parca": ["علما", "در مسجد", "جمع", "شدند."], "sahte": ["علماء", "کتب~ها"]},
+ {"tr": "«Medâris»in tekili «medrese»dir.", "parca": ["مفرد", "«مدارس»", "«مدرسه»", "است."], "sahte": ["جمع", "«مدرس»"]},
+ {"tr": "Bu kitaplıkta eski kitaplar var.", "parca": ["در این", "کتابخانه", "کتب قدیمی", "هست."], "sahte": ["کتب~های", "قدیمی~ها"]},
+ {"tr": "Bilgi yeterli değil.", "parca": ["اطلاعات", "کافی", "نیست."], "sahte": ["نیستند.", "اطلاع~ها"]}],
+"kelimeler": [
+ {"k": "عالم", "ok": "âlem", "t": "isim (çoğ. علما)", "tr": "âlim, bilgin", "tanim": "کسی که در علوم دینی یا علوم دیگر دانش فراوان دارد.", "tanimTr": "Din ilimlerinde ya da başka ilimlerde geniş bilgisi olan kişi.", "ornek": "این عالم پنجاه سال درس داد.", "ornekOk": "In âlem pancâh sâl dars dâd.", "ornekTr": "Bu âlim elli yıl ders verdi.", "bicim": ["عالم", "علما", "علمای", "عالمان", "عالمی"]},
+ {"k": "فقیه", "ok": "faqih", "t": "isim (çoğ. فقها)", "tr": "fakih, fıkıh âlimi", "tanim": "عالمی که احکام شرعی را از قرآن و سنت بیرون می~آورد.", "tanimTr": "Şer'î hükümleri Kur'an ve sünnetten çıkaran âlim.", "ornek": "فقها دربارهٔ این مسئله اختلاف دارند.", "ornekOk": "Foqahâ darbâre-ye in mas'ale eḫtelâf dârand.", "ornekTr": "Fakihler bu meselede ihtilaf ediyor.", "bicim": ["فقیه", "فقها", "فقیهان"]},
+ {"k": "محدث", "ok": "mohaddes", "t": "isim", "tr": "muhaddis, hadis âlimi", "tanim": "عالمی که احادیث پیامبر را جمع می~کند و درستی آنها را بررسی می~کند.", "tanimTr": "Peygamberin hadislerini toplayan ve sıhhatini inceleyen âlim.", "ornek": "بخاری محدثی بزرگ از شهر بخارا بود.", "ornekOk": "Boḫâri mohaddesi bozorg az şahr-e Boḫârâ bud.", "ornekTr": "Buhârî, Buhara şehrinden büyük bir muhaddisti.", "bicim": ["محدث", "محدثی", "محدثان"]},
+ {"k": "مفسر", "ok": "mofasser", "t": "isim", "tr": "müfessir", "tanim": "کسی که معنای آیه~های قرآن را شرح می~دهد.", "tanimTr": "Kur'an ayetlerinin anlamını açıklayan kişi.", "ornek": "مفسران دربارهٔ این آیه نظرهای گوناگون دارند.", "ornekOk": "Mofasserân darbâre-ye in âye nazarhâ-ye gunâgun dârand.", "ornekTr": "Müfessirlerin bu ayet hakkında farklı görüşleri var.", "bicim": ["مفسر", "مفسران"]},
+ {"k": "خلیفه", "ok": "ḫalife", "t": "isim (çoğ. خلفا)", "tr": "halife", "tanim": "جانشین پیامبر و رهبر سیاسی جامعهٔ مسلمانان.", "tanimTr": "Peygamberin halefi ve Müslüman toplumunun siyasi lideri.", "ornek": "عمر خلیفهٔ دوم بود.", "ornekOk": "Omar ḫalife-ye dovvom bud.", "ornekTr": "Ömer ikinci halifeydi.", "bicim": ["خلیفه", "خلیفهٔ", "خلفا", "خلفای"]},
+ {"k": "فاتح", "ok": "fâteh", "t": "isim / sıfat", "tr": "fâtih", "tanim": "کسی که شهر یا سرزمینی را فتح کرده است.", "tanimTr": "Bir şehri ya da toprağı fethetmiş kişi.", "ornek": "سلطان محمد را «فاتح» می~نامند.", "ornekOk": "Soltân Mohammad râ «Fâteh» minâmand.", "ornekTr": "Sultan Mehmed'e «Fatih» derler.", "bicim": ["فاتح", "فاتحان"]},
+ {"k": "تمدن", "ok": "tamaddon", "t": "isim", "tr": "medeniyet", "tanim": "مجموعهٔ دانش، هنر، قانون و شیوهٔ زندگی یک جامعهٔ پیشرفته.", "tanimTr": "Gelişmiş bir toplumun bilgisi, sanatı, hukuku ve yaşayış biçiminin bütünü.", "ornek": "بغداد مرکز تمدن اسلامی بود.", "ornekOk": "Baqdâd markaz-e tamaddon-e eslâmi bud.", "ornekTr": "Bağdat İslam medeniyetinin merkeziydi.", "bicim": ["تمدن", "تمدنی"]},
+ {"k": "واژه", "ok": "vâje", "t": "isim", "tr": "kelime, sözcük", "tanim": "یک یا چند حرف که با هم معنایی را می~رسانند.", "tanimTr": "Birlikte bir anlam ileten bir ya da birkaç harf.", "ornek": "این واژه در فرهنگ لغت نیست.", "ornekOk": "In vâje dar farhang-e loqat nist.", "ornekTr": "Bu kelime sözlükte yok.", "bicim": ["واژه", "واژهٔ", "واژه~ها", "واژه~های"]},
+ {"k": "وام~واژه", "ok": "vâmvâje", "t": "isim", "tr": "alıntı kelime, ödünç kelime", "tanim": "واژه~ای که از زبان دیگری گرفته شده است.", "tanimTr": "Başka bir dilden alınmış kelime.", "ornek": "«تلفن» یک وام~واژهٔ فرانسوی است.", "ornekOk": "«Telefon» yek vâmvâje-ye farânsavi ast.", "ornekTr": "«Telefon» Fransızcadan alınmış bir kelimedir.", "bicim": ["وام~واژه", "وام~واژه~ها", "وام~واژه~های", "وام~واژهٔ"]},
+ {"k": "مفرد", "ok": "mofrad", "t": "isim / sıfat", "tr": "tekil", "tanim": "شکلی از اسم که بر یک چیز دلالت می~کند.", "tanimTr": "İsmin tek bir şeyi gösteren biçimi.", "ornek": "مفرد «کتب»، «کتاب» است.", "ornekOk": "Mofrad-e «kotob», «ketâb» ast.", "ornekTr": "«Kütüb»ün tekili «kitap»tır.", "bicim": ["مفرد", "مفردش"]},
+ {"k": "جمع مکسر", "ok": "cam'-e mokassar", "t": "isim", "tr": "kırık çoğul", "tanim": "جمعی در عربی که با تغییر ساختار درونی واژه ساخته می~شود.", "tanimTr": "Arapçada kelimenin iç yapısı değiştirilerek yapılan çoğul.", "ornek": "«مساجد» جمع مکسر «مسجد» است.", "ornekOk": "«Masâced» cam'-e mokassar-e «masced» ast.", "ornekTr": "«Mesâcid», «mescit»in kırık çoğuludur.", "bicim": ["جمع مکسر", "جمع~های مکسر"]},
+ {"k": "الفبا", "ok": "alefbâ", "t": "isim", "tr": "alfabe, elifba", "tanim": "مجموعهٔ حرف~هایی که یک زبان با آنها نوشته می~شود.", "tanimTr": "Bir dilin yazıldığı harflerin bütünü.", "ornek": "الفبای فارسی سی و دو حرف دارد.", "ornekOk": "Alefbâ-ye fârsi si o do harf dârad.", "ornekTr": "Fars alfabesinin otuz iki harfi vardır.", "bicim": ["الفبا", "الفبای"]},
+ {"k": "آتشکده", "ok": "âtaşkade", "t": "isim", "tr": "ateşgede", "tanim": "پرستشگاه زرتشتیان که در آن آتش روشن نگه داشته می~شود.", "tanimTr": "Zerdüştlerin içinde ateşin yanık tutulduğu mabedi.", "ornek": "در یزد هنوز یک آتشکدهٔ فعال هست.", "ornekOk": "Dar Yazd hanuz yek âtaşkade-ye fa'âl hast.", "ornekTr": "Yezd'de hâlâ faal bir ateşgede var.", "bicim": ["آتشکده", "آتشکده~ها", "آتشکدهٔ"]},
+ {"k": "تألیف", "ok": "ta'lif", "t": "isim", "tr": "telif, kitap yazma", "tanim": "نوشتن کتاب با جمع~کردن و مرتب~کردن دانسته~ها.", "tanimTr": "Bilgileri toplayıp düzenleyerek kitap yazma.", "ornek": "تألیف این فرهنگ لغت ده سال طول کشید.", "ornekOk": "Ta'lif-e in farhang-e loqat dah sâl tul kešid.", "ornekTr": "Bu sözlüğün telifi on yıl sürdü.", "bicim": ["تألیف", "تألیفات"]},
+ {"k": "رساله", "ok": "resâle", "t": "isim", "tr": "risale; tez", "tanim": "نوشتهٔ کوتاه یا بلند علمی دربارهٔ یک موضوع؛ همچنین پایان~نامهٔ دانشگاهی.", "tanimTr": "Bir konu üzerine kısa ya da uzun ilmî yazı; ayrıca üniversite tezi.", "ornek": "او رسالهٔ دکترایش را دربارهٔ حافظ نوشت.", "ornekOk": "U resâle-ye doktorâyaş râ darbâre-ye Hâfez nevešt.", "ornekTr": "Doktora tezini Hâfız üzerine yazdı.", "bicim": ["رساله", "رساله~ای", "رسالهٔ", "رساله~ها"]},
+ {"k": "نحو", "ok": "nahv", "t": "isim", "tr": "nahiv, sözdizimi", "tanim": "دانشی که جای واژه~ها در جمله و حالت~های آنها را بررسی می~کند.", "tanimTr": "Kelimelerin cümledeki yerini ve hâllerini inceleyen ilim.", "ornek": "طلبه~ها نحو را با کتاب~های کوچک شروع می~کنند.", "ornekOk": "Talabehâ nahv râ bâ ketâbhâ-ye kuçek şoru' mikonand.", "ornekTr": "Talebeler nahve küçük kitaplarla başlar.", "bicim": ["نحو", "نحوی"]},
+ {"k": "فرهیخته", "ok": "farhiḫte", "t": "sıfat / isim", "tr": "kültürlü, münevver", "tanim": "کسی که دانش و ادب فراوان آموخته است.", "tanimTr": "Çok bilgi ve edep edinmiş kişi.", "ornek": "او مردی فرهیخته و فروتن بود.", "ornekOk": "U mardi farhiḫte va forutan bud.", "ornekTr": "O kültürlü ve alçakgönüllü bir adamdı.", "bicim": ["فرهیخته", "فرهیختگان"]},
+ {"k": "تازه~مسلمان", "ok": "tâzemosalmân", "t": "isim / sıfat", "tr": "yeni Müslüman", "tanim": "کسی که به~تازگی اسلام آورده است.", "tanimTr": "Kısa süre önce İslam'a girmiş kişi.", "ornek": "مسجد برای تازه~مسلمانان کلاس قرآن دارد.", "ornekOk": "Masced barâ-ye tâzemosalmânân kelâs-e Qor'ân dârad.", "ornekTr": "Caminin yeni Müslümanlar için Kur'an kursu var.", "bicim": ["تازه~مسلمان", "تازه~مسلمانان"]},
+ {"k": "معادل", "ok": "mo'âdel", "t": "isim / sıfat", "tr": "karşılık, eşdeğer", "tanim": "واژه یا چیزی که همان معنا یا ارزش را دارد.", "tanimTr": "Aynı anlamı ya da değeri taşıyan kelime veya şey.", "ornek": "معادل فارسی «هلیکوپتر» «بالگرد» است.", "ornekOk": "Mo'âdel-e fârsi-ye «helikopter» «bâlgard» ast.", "ornekTr": "«Helikopter»in Farsça karşılığı «bâlgard»dır.", "bicim": ["معادل", "معادلش", "معادل~های"]},
+ {"k": "کاربرد", "ok": "kârbord", "t": "isim", "tr": "kullanım", "tanim": "شیوه و جای به کار رفتن چیزی، به~ویژه واژه.", "tanimTr": "Bir şeyin, özellikle bir kelimenin kullanılma biçimi ve yeri.", "ornek": "کاربرد این واژه در گفتار کم است.", "ornekOk": "Kârbord-e in vâje dar goftâr kam ast.", "ornekTr": "Bu kelimenin konuşmada kullanımı azdır.", "bicim": ["کاربرد", "کاربردش"]},
+ {"k": "قاعده", "ok": "qâ'ede", "t": "isim (çoğ. قواعد)", "tr": "kural, kaide", "tanim": "اصلی که باید در کاری یا در زبان رعایت شود.", "tanimTr": "Bir işte ya da dilde uyulması gereken ilke.", "ornek": "این قاعده استثنا هم دارد.", "ornekOk": "In qâ'ede estesnâ ham dârad.", "ornekTr": "Bu kuralın istisnası da var.", "bicim": ["قاعده", "قواعد", "قاعدهٔ"]},
+ {"k": "سره", "ok": "sare", "t": "sıfat", "tr": "saf, katışıksız (dil için: öz Farsça)", "tanim": "خالص و بی~آمیختگی؛ فارسی سره یعنی فارسی بدون واژهٔ بیگانه.", "tanimTr": "Saf ve karışmamış; «fârsi-ye sare» yabancı kelimesiz Farsçadır.", "ornek": "او نامه~اش را به فارسی سره نوشت.", "ornekOk": "U nâmeaş râ be fârsi-ye sare nevešt.", "ornekTr": "Mektubunu öz Farsçayla yazdı.", "bicim": ["سره", "سره~نویسی"]}],
+"hikaye": {"baslik": "علما یا عالم~ها؟", "baslikTr": "Ulema mı, Âlimler mi?", "paragraflar": [
+ ["استاد کریمی به کلاس تکلیف تازه~ای داد: هر دانشجو باید در یک صفحه از روزنامه بیست واژهٔ عربی پیدا می~کرد و برای هر کدام معادلی فارسی می~نوشت. امره شب در خوابگاه روزنامه را باز کرد و تعجب کرد. تقریباً در هر جمله چند وام~واژهٔ عربی بود. جالب~تر اینکه بیشتر آنها را از ترکی هم می~شناخت: علما، کتب، اخبار، اطلاعات.",
+  "Kerimî Hoca sınıfa yeni bir ödev verdi: Her öğrenci bir gazete sayfasında yirmi Arapça kelime bulacak ve her birine bir Farsça karşılık yazacaktı. Emre gece yurtta gazeteyi açtı ve şaşırdı. Neredeyse her cümlede birkaç Arapça alıntı kelime vardı. Daha da ilginci, çoğunu Türkçeden de tanıyordu: ulema, kütüb, ahbâr, malumat."],
+ ["فردای آن روز با علی به کتابخانهٔ دانشکده رفت. همان~جا بابک، هم~کلاسی~شان، به آنها پیوست. بابک طرفدار فارسی سره بود و می~گفت باید همهٔ واژه~های عربی را از زبان بیرون کرد. او به جای «تشکر» می~گفت «سپاس» و به جای «علما» «دانشمندان». علی خندید و گفت: «پس با این تکلیف حسابی خوشحالی!» بابک گفت: «نه، ناراحتم. چرا باید بیست واژهٔ بیگانه پیدا کنم؟ من می~خواهم آنها را فراموش کنم، نه اینکه جمع کنم.» امره گفت: «ولی من بدون این واژه~ها نمی~توانم حتی نام درس و کتاب و مسجدم را ببرم.»",
+  "Ertesi gün Ali'yle fakülte kütüphanesine gitti. Orada sınıf arkadaşları Bâbek onlara katıldı. Bâbek öz Farsçanın taraftarıydı ve bütün Arapça kelimelerin dilden çıkarılması gerektiğini söylerdi. «Teşekkür» yerine «sipâs», «ulema» yerine «bilginler» derdi. Ali güldü: «Demek bu ödevle epey mutlusun!» Bâbek dedi ki: «Hayır, üzgünüm. Neden yirmi yabancı kelime bulayım? Ben onları unutmak istiyorum, toplamak değil.» Emre dedi ki: «Ama ben bu kelimeler olmadan dersimin, kitabımın ve camimin adını bile söyleyemem.»"],
+ ["هر سه پیش استاد کریمی رفتند. استاد گفت: «بنشینید تا قصه را از اول بگویم. سپاه ساسانی در سال ۶۳۶ در قادسیه و در سال ۶۴۲، در زمان خلیفهٔ دوم، در نهاوند شکست خورد. مسلمانان نهاوند را «فتح~الفتوح» نامیدند. اما ایرانیان یک~شبه مسلمان نشدند؛ این کار به تدریج و در طول چند قرن انجام شد. کم~کم آتشکده~ها کمتر و مساجد بیشتر شدند.»",
+  "Üçü birden Kerimî Hoca'nın yanına gitti. Hoca dedi ki: «Oturun da hikâyeyi baştan anlatayım. Sâsânî ordusu 636'da Kadisiye'de, 642'de de ikinci halife zamanında Nihavend'de yenildi. Müslümanlar Nihavend'e «fethu'l-fütûh» (fetihlerin fethi) dedi. Ama İranlılar bir gecede Müslüman olmadı; bu iş yavaş yavaş, birkaç asır içinde oldu. Ateşgedeler azaldı, camiler çoğaldı.»"],
+ ["«فاتحان عرب بودند، اما تازه~مسلمانان ایرانی خیلی زود خودشان از بزرگان علم شدند. آنها برای فهم قرآن عربی آموختند. سیبویه، که نخستین کتاب بزرگ نحو عربی را تألیف کرد، از فارس بود. بخاری، صاحب مشهورترین کتاب حدیث، در بخارا به دنیا آمد. بسیاری از مفسران و فقها و محدثان از شهرهای ایران و خراسان برخاستند. آنها رساله~ها و کتاب~های بی~شمار به عربی نوشتند و تمدن اسلامی را ساختند.»",
+  "«Fatihler Araptı, ama yeni Müslüman olan İranlılar kısa sürede ilmin büyükleri arasına girdi. Kur'an'ı anlamak için Arapça öğrendiler. Arapça nahvin ilk büyük kitabını telif eden Sîbeveyh Fars'tandı. En meşhur hadis kitabının sahibi Buhârî Buhara'da doğdu. Müfessirlerin, fakihlerin ve muhaddislerin çoğu İran ve Horasan şehirlerinden çıktı. Arapça sayısız risale ve kitap yazdılar ve İslam medeniyetini kurdular.»"],
+ ["بابک پرسید: «پس زبان فارسی چه شد؟» استاد گفت: «نزدیک دو قرن، عربی زبان علم و نوشتن بود، اما مردم در خانه و بازار فارسی حرف می~زدند. در دربار سامانیان در بخارا، شاعرانی مثل رودکی فارسی را دوباره زبان شعر کردند؛ این بار با الفبای عربی. فارسی نو از همین آمیختگی زاده شد. این واژه~های عربی بیگانه نیستند؛ قرن~هاست که در فارسی خانه دارند.»",
+  "Bâbek sordu: «Peki Farsçaya ne oldu?» Hoca dedi ki: «Yaklaşık iki asır Arapça ilmin ve yazının diliydi, ama halk evde ve çarşıda Farsça konuşuyordu. Buhara'daki Sâmânî sarayında Rûdekî gibi şairler Farsçayı yeniden şiir dili yaptı; bu sefer Arap alfabesiyle. Yeni Farsça bu karışımdan doğdu. Bu Arapça kelimeler yabancı değil; asırlardır Farsçada evleri var.»"],
+ ["بابک قانع نشد: «ولی فردوسی واژهٔ عربی کم به کار برد.» استاد گفت: «درست است، ولی سعدی و حافظ پر از وام~واژه~اند و شیرین~ترین فارسی را نوشته~اند. هر جا معادل خوب و زنده داریم، از آن استفاده کنیم. اما زبان قواعد خودش را دارد؛ کاربرد تعیین می~کند کدام واژه بماند.» بعد از امره پرسید: «مفرد مدارس چیست؟» «مدرسه.» «جمع مکسر فقیه؟» «فقها؛ در ترکی هم می~گوییم fukaha!» استاد خندید: «پس تو با یک واژه سه زبان می~دانی.»",
+  "Bâbek ikna olmadı: «Ama Firdevsî az Arapça kelime kullandı.» Hoca dedi ki: «Doğru, ama Sa'dî ve Hâfız ödünç kelimelerle dolu ve en tatlı Farsçayı yazmışlar. İyi ve canlı bir karşılığımız olan her yerde onu kullanalım. Ama dilin kendi kuralları var; hangi kelimenin kalacağını kullanım belirler.» Sonra Emre'ye sordu: «Medâris'in tekili ne?» «Medrese.» «Fakih'in kırık çoğulu?» «Fukahâ; Türkçede de fukaha deriz!» Hoca güldü: «Demek bir kelimeyle üç dil biliyorsun.»"],
+ ["آن شب امره در دفترش این حدیث را نوشت که استاد برایشان خوانده بود: پیامبر دستش را بر سلمان فارسی گذاشت و فرمود اگر ایمان نزد ثریا باشد، مردانی از اینان به آن دست می~یابند. امره فکر کرد که آن فرهیختگان با علم و تألیف خود این سخن را راست کردند. بعد فهرستش را تمام کرد: بیست واژه، و فقط برای دوازده تا معادلی پیدا کرده بود که کسی واقعاً به کار می~برد.",
+  "O gece Emre, hocanın onlara okuduğu hadisi defterine yazdı: Peygamber elini Selmân-ı Fârisî'nin üzerine koydu ve iman Süreyya yıldızında olsa, bunlardan bazı adamların ona ulaşacağını buyurdu. Emre, o kültürlü insanların ilimleri ve eserleriyle bu sözü doğruladığını düşündü. Sonra listesini bitirdi: yirmi kelime ve yalnızca on ikisi için gerçekten kullanılan bir karşılık bulabilmişti."]],
+ "sorular": [
+  {"s": "تکلیف استاد کریمی چه بود؟", "tr": "Kerimî Hoca'nın ödevi neydi?", "c": ["پیدا کردن بیست واژهٔ عربی در روزنامه و نوشتن معادل فارسی", "خواندن شاهنامه", "نوشتن رساله~ای دربارهٔ سیبویه"], "d": 0},
+  {"s": "بابک طرفدار چه بود؟", "tr": "Bâbek neyin taraftarıydı?", "c": ["فارسی سره", "زبان عربی", "زبان ترکی"], "d": 0},
+  {"s": "مسلمانان کدام نبرد را «فتح~الفتوح» نامیدند؟", "tr": "Müslümanlar hangi savaşa «fethu'l-fütûh» dedi?", "c": ["نهاوند", "قادسیه", "تخت جمشید"], "d": 0},
+  {"s": "به گفتهٔ استاد، ایرانیان چگونه مسلمان شدند؟", "tr": "Hocaya göre İranlılar nasıl Müslüman oldu?", "c": ["به تدریج و در طول چند قرن", "در یک شب", "پیش از سال ۶۳۶"], "d": 0},
+  {"s": "چه کسانی فارسی را دوباره زبان شعر کردند؟", "tr": "Farsçayı yeniden şiir dili kimler yaptı?", "c": ["شاعرانی مثل رودکی در دربار سامانیان", "فقهای بصره", "فاتحان عرب"], "d": 0},
+  {"s": "به نظر استاد، چه چیزی تعیین می~کند کدام واژه بماند؟", "tr": "Hocaya göre hangi kelimenin kalacağını ne belirler?", "c": ["کاربرد", "فرهنگستان به تنهایی", "ریشهٔ واژه"], "d": 0},
+  {"s": "امره برای چند واژه معادل رایج پیدا کرد؟", "tr": "Emre kaç kelime için yaygın karşılık buldu?", "c": ["دوازده", "بیست", "هیچ"], "d": 0}],
+ "ozet": {"tr": "Emre Arapça kelime ödevini yaparken Kerimî Hoca'dan Farsça ile Arapçanın asırlardır birlikte yaşadığını öğrendi.", "parca": ["امره", "هنگام انجام تکلیف واژه~های عربی", "از استاد کریمی آموخت", "که فارسی و عربی", "قرن~هاست با هم زندگی می~کنند."], "sahte": ["دشمن یکدیگرند", "بابک را شکست داد"]}}
+}
+
+if __name__ == "__main__":
+    yaz(U)
