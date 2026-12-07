@@ -1,0 +1,193 @@
+# B2+ Ünite 16 — İran Coğrafyası (karşılaştırma ve konum dili: «… ترینِ …»، «یکی از … ترین~ها»، «هر چه … تر، … تر»، «نسبت به / در مقایسه با»، «به ترتیب»; yön sıfatları شمالی، جنوب~شرقی؛ «در شمالِ / در دامنهٔ / در کرانهٔ»)
+# Kaynak kontrolü: Demâvend — Elburz'un orta kesiminde, Hazar'ın güneyinde, Âmol'ün Lârîcân bölgesinde; İran'ın ve Orta Doğu'nun en yüksek dağı, uyuyan (خفته) bir yanardağ; yüksekliği İran ulusal istatistik portalına göre 5.610 m, başka kaynaklarda 5.670/5.671 m (beytoote «کوه دماوند»; kojaro 8859).
+#   Dena, Zagros'un en büyük ve en yüksek kıvrımı sayılır (kojaro 140797). Lut Çölü: Kirman ile Sistan-Belucistan arasında, güneydoğuda; 17 Temmuz 2016'da UNESCO Dünya Mirası (İran'ın ilk doğal mirası); kum yüzeyinde 2005'te MODIS uydu ölçümüyle 70,7 °C;
+#   Haziran–Ekim arasında güçlü rüzgârlar dev «kalut» (yardang) şekilleri oluşturur; Şehdâd kalutları (Wikipedia «Lut desert», wikiwand fa «بیابان لوت», IUCN World Heritage Outlook, entekhab 232049, kojaro 123147).
+#   Kârûn: yaklaşık 950 km (bazı kaynaklarda 890), İran'ın en gür suyu olan ve bütünüyle İran içinde akan en uzun ırmağı; Zerd-kûh'tan doğar, Arvend'e katılıp Basra Körfezi'ne dökülür, aşağı kesimi gemiye elverişlidir; Ahvaz içme suyu ondan (hamshahrionline 79368, wikiwand fa «رودخانه کارون», abadis).
+#   Ülke yüzölçümü ve nüfus rakamları kullanılmadı. Hikâye ve kişiler kurgudur.
+# Çalıştır: python3 tools/farsca/b2p_16.py  →  data/farsca-ders/b2p-16.json   ("~" = yarım boşluk)
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import yaz
+
+U = {
+"id": "b2p-16",
+"giris": {"baslik": "Dağdan Çöle", "cumleler": [
+ ["دماوند بلندترین قلهٔ ایران است.", "Damâvand bolandtarin qolle-ye Irân ast.", "Demâvend İran'ın en yüksek zirvesidir."],
+ ["لوت یکی از گرم~ترین نقاط زمین است.", "Lut yeki az garmtarin noqât-e zamin ast.", "Lut yeryüzünün en sıcak noktalarından biridir."],
+ ["هر چه به جنوب برویم، هوا گرم~تر می~شود.", "Har çe be jonub beravim, havâ garmtar mişavad.", "Güneye gittikçe hava ısınır."],
+ ["شمال ایران نسبت به مرکز، بارندگی بیشتری دارد.", "Şomâl-e Irân nesbat be markaz, bârandegi-ye biştari dârad.", "İran'ın kuzeyi merkeze göre daha çok yağış alır."],
+ ["کارون از زردکوه سرچشمه می~گیرد.", "Kârun az Zardkuh sarçeşme migirad.", "Kârûn Zerd-kûh'tan doğar."],
+ ["رشته~کوه البرز و زاگرس به ترتیب در شمال و غرب~اند.", "Reşte-kuh-e Alborz va Zâgros be tartib dar şomâl va qarb-and.", "Elburz ve Zagros sıradağları sırasıyla kuzeyde ve batıdadır."]]},
+"gramer": {
+ "baslik": "Karşılaştırma ve Konum Dili",
+ "aciklama": "Coğrafya metinleri sürekli karşılaştırır ve konum bildirir. Bu kalıplar haber ve ders kitabı dilinin de temelidir.<br><br><b>1. Üstünlük:</b> <span class='fa'>بلندترین قلهٔ ایران</span> (sıfat + ترین isimden <b>önce</b>, izafesiz). «…lerden biri»: <span class='fa'>یکی از گرم~ترین نقاط زمین</span>.<br><b>2. Karşılaştırma:</b> <span class='fa'>… تر از</span> (<span class='fa'>البرز از زاگرس مرطوب~تر است</span>); <span class='fa'>نسبت به</span> / <span class='fa'>در مقایسه با</span> (-e göre, -e kıyasla): <span class='fa'>شمال نسبت به مرکز بارندگی بیشتری دارد</span>.<br><b>3. Orantı: «هر چه … تر، … تر»</b> (ne kadar … o kadar …; …dıkça): <span class='fa'>هر چه بالاتر برویم، هوا سردتر می~شود</span>. İlk kısım dilek kipi ya da geniş zaman alabilir.<br><b>4. Sıralama:</b> <span class='fa'>به ترتیب</span> (sırasıyla): <span class='fa'>دماوند و دنا به ترتیب در البرز و زاگرس~اند</span>.<br><b>5. Konum:</b> <span class='fa'>در شمالِ، در جنوبِ شرقیِ</span>, <span class='fa'>در دامنهٔ</span> (eteğinde), <span class='fa'>در کرانهٔ</span> (kıyısında), <span class='fa'>در میانهٔ</span>; yön sıfatları: <span class='fa'>شمالی، جنوبی، شرقی، غربی، جنوب~شرقی، شمال~غربی</span>.<br><b>6. Doğmak / dökülmek:</b> Irmaklar için <span class='fa'>از … سرچشمه گرفتن</span> (-den doğmak) ve <span class='fa'>به … ریختن</span> (-e dökülmek).",
+ "tablolar": [
+  {"baslik": "Karşılaştırma kalıpları", "satirlar": [
+   ["Kalıp", "Anlam", "Örnek"],
+   ["… ترینِ …", "en …", "بلندترین قله"],
+   ["یکی از … ترین~ها", "en …lerden biri", "یکی از خشک~ترین مناطق"],
+   ["… تر از", "-den daha …", "مرطوب~تر از مرکز"],
+   ["نسبت به", "-e göre", "نسبت به جنوب"],
+   ["هر چه … تر، … تر", "…dıkça", "هر چه بالاتر، سردتر"],
+   ["به ترتیب", "sırasıyla", "به ترتیب در شمال و غرب"]],
+   "renk": ["o", "", ""]},
+  {"baslik": "İran'ın büyük çizgileri", "satirlar": [
+   ["Yer", "Ne?", "Nerede?"],
+   ["البرز", "رشته~کوه", "شمال، کرانهٔ جنوبی خزر"],
+   ["زاگرس", "رشته~کوه", "غرب و جنوب~غرب"],
+   ["دماوند", "آتشفشان خفته", "البرز مرکزی"],
+   ["لوت", "بیابان", "جنوب~شرق"],
+   ["کارون", "رود", "خوزستان، به خلیج فارس"]],
+   "renk": ["o", "", ""]}],
+ "kartBaslik": "Coğrafya Dili (dokun, dinle)",
+ "kartlar": [
+  ["رشته~کوه", "sıradağ", "رشته کوه"],
+  ["آتشفشان", "yanardağ", "آتشفشان"],
+  ["فلات", "yayla, plato", "فلات"],
+  ["جلگه", "ova", "جلگه"],
+  ["سرچشمه گرفتن", "doğmak (ırmak)", "سرچشمه گرفتن"],
+  ["هر چه … تر", "…dıkça", "هر چه"],
+  ["به ترتیب", "sırasıyla", "به ترتیب"]],
+ "notlar": [
+  "<b>Demâvend'in yüksekliği:</b> İran ulusal istatistik portalı 5.610 m verir; bazı yerbilim kaynakları 5.670–5.671 m der. Ders kitaplarında çoğunlukla 5.610 geçer. Demâvend uyuyan (<span class='fa'>خفته</span>) bir yanardağdır.",
+  "<b>«کویر» ile «بیابان»:</b> Farsçada <span class='fa'>کویر</span> özellikle tuzlu, killi çöl düzlüğüdür; <span class='fa'>بیابان</span> genel çöl. Bu yüzden UNESCO kaydında Lut için «<span class='fa'>بیابان لوت</span>» denmiştir.",
+  "<b>Lut'un rekoru:</b> NASA'nın MODIS uydu verilerinde Lut'un kum yüzeyi 2005'te 70,7 °C ölçülmüştür; bu hava değil, <b>yüzey</b> sıcaklığıdır. Lut 2016'da İran'ın ilk doğal dünya mirası olmuştur."],
+ "ornekler": [
+  ["خلیج فارس در جنوب ایران است.", "Ḫalij-e Fârs dar jonub-e Irân ast.", "Basra Körfezi İran'ın güneyindedir."],
+  ["جلگهٔ گیلان پر از شالیزار است.", "Jolge-ye Gilân por az şâlizâr ast.", "Gîlân ovası çeltik tarlalarıyla dolu."],
+  ["هر چه بالاتر برویم، هوا سردتر می~شود.", "Har çe bâlâtar beravim, havâ sardtar mişavad.", "Yükseldikçe hava soğur."],
+  ["آب~وهوای شمال مرطوب و معتدل است.", "Âb-o-havâ-ye şomâl martub va mo'tadel ast.", "Kuzeyin iklimi nemli ve ılımandır."],
+  ["مرکز ایران بر یک فلات بلند قرار دارد.", "Markaz-e Irân bar yek falât-e boland qarâr dârad.", "İran'ın merkezi yüksek bir platonun üzerindedir."],
+  ["کلوت~ها را باد در طول هزاران سال ساخته است.", "Kaluthâ râ bâd dar tul-e hezârân sâl sâḫte ast.", "Kalutları rüzgâr binlerce yıl boyunca yapmıştır."],
+  ["این روستا در دامنهٔ دماوند است.", "In rustâ dar dâmane-ye Damâvand ast.", "Bu köy Demâvend'in eteğinde."],
+  ["بارندگی در جنوب~شرق نسبت به شمال بسیار کم است.", "Bârandegi dar jonub-e şarq nesbat be şomâl besyâr kam ast.", "Güneydoğuda yağış kuzeye göre çok azdır."],
+  ["بخش پایینی کارون برای کشتیرانی مناسب است.", "Baḫş-e pâyini-ye Kârun barâ-ye keştirâni monâseb ast.", "Kârûn'un aşağı kesimi gemi taşımacılığına uygundur."],
+  ["در جنوب، نخلستان~ها تا ساحل ادامه دارند.", "Dar jonub, naḫlestânhâ tâ sâhel edâme dârand.", "Güneyde hurmalıklar kıyıya kadar uzanır."]]},
+"bosluk": [
+ {"s": "دماوند ___ قلهٔ ایران است.", "c": ["بلندترین", "بلندتر", "بلند~ترینِ"], "d": 0, "tr": "Demâvend İran'ın en yüksek zirvesidir."},
+ {"s": "لوت ___ گرم~ترین نقاط زمین است.", "c": ["یکی از", "یکی", "از یکی"], "d": 0, "tr": "Lut yeryüzünün en sıcak noktalarından biridir."},
+ {"s": "___ بالاتر برویم، هوا سردتر می~شود.", "c": ["هر چه", "چون", "اگرچه"], "d": 0, "tr": "Yükseldikçe hava soğur."},
+ {"s": "شمال ___ مرکز، بارندگی بیشتری دارد.", "c": ["نسبت به", "به ترتیب", "در دامنهٔ"], "d": 0, "tr": "Kuzey merkeze göre daha çok yağış alır."},
+ {"s": "کارون از زردکوه ___ می~گیرد.", "c": ["سرچشمه", "ارتفاع", "پهنه"], "d": 0, "tr": "Kârûn Zerd-kûh'tan doğar."},
+ {"s": "کارون به خلیج فارس ___.", "c": ["می~ریزد", "می~گیرد", "می~خیزد"], "d": 0, "tr": "Kârûn Basra Körfezi'ne dökülür."},
+ {"s": "البرز و زاگرس ___ در شمال و غرب~اند.", "c": ["به ترتیب", "نسبت به", "هر چه"], "d": 0, "tr": "Elburz ve Zagros sırasıyla kuzeyde ve batıdadır."},
+ {"s": "دماوند یک آتشفشان ___ است.", "c": ["خفته", "مرطوب", "جلگه~ای"], "d": 0, "tr": "Demâvend uyuyan bir yanardağdır."}],
+"secim": [
+ {"c": ["بلندترین قله", "قلهٔ بلندترین"], "d": 0, "neden": "ترین sıfatı isimden önce"},
+ {"c": ["یکی از گرم~ترین نقاط", "یکی از گرم~ترین نقطه"], "d": 0, "neden": "یکی از + çoğul"},
+ {"c": ["هر چه بالاتر برویم، سردتر می~شود.", "هر چه بالا برویم، سرد می~شود."], "d": 0, "neden": "İki tarafta da تر"},
+ {"c": ["مرطوب~تر از مرکز", "مرطوب~تر به مرکز"], "d": 0, "neden": "تر + از"},
+ {"c": ["از زردکوه سرچشمه می~گیرد", "به زردکوه سرچشمه می~گیرد"], "d": 0, "neden": "از … سرچشمه گرفتن"},
+ {"c": ["در جنوب~شرقی ایران", "در شرقی~جنوب ایران"], "d": 0, "neden": "Önce kuzey/güney"},
+ {"c": ["آب~وهوای مرطوب", "آب~وهوای مرطوبی~تر"], "d": 0, "neden": "Basit sıfat"},
+ {"c": ["لوت بیابان است.", "لوت دریاچه است."], "d": 0, "neden": "UNESCO kaydı: بیابان لوت"}],
+"diyaloglar": [
+ {"baslik": "Yazı Planı (Sara ve Emre)", "durum": "Editör Sara, Emre'den dergi için «İran'ın beş iklimi» adlı bir gezi yazısı istiyor.",
+  "kisiler": {"Sara": 2, "Emre": 3}, "satirlar": [
+  ["Sara", "امره، برای شمارهٔ بهار یک سفرنامه می~خواهم: «پنج اقلیم ایران».", "Emre, barâ-ye şomâre-ye bahâr yek safarnâme miḫâham: «Panc eqlim-e Irân».", "Emre, bahar sayısı için bir gezi yazısı istiyorum: «İran'ın beş iklimi»."],
+  ["Emre", "پنج اقلیم؟ از کجا شروع کنم؟", "Panc eqlim? Az kocâ şoru' konam?", "Beş iklim mi? Nereden başlayayım?"],
+  ["Sara", "از شمال: جلگهٔ گیلان، شالیزارها و باران. آب~وهوایش مرطوب است.", "Az şomâl: jolge-ye Gilân, şâlizârhâ va bârân. Âb-o-havâyaş martub ast.", "Kuzeyden: Gîlân ovası, çeltik tarlaları ve yağmur. İklimi nemlidir."],
+  ["Emre", "بعد از البرز عبور کنم و به فلات مرکزی بیایم؟", "Ba'd az Alborz obur konam va be falât-e markazi biyâyam?", "Sonra Elburz'u geçip orta platoya mı geleyim?"],
+  ["Sara", "دقیقاً. هر چه از دریا دورتر شوی، هوا خشک~تر می~شود. این را در متن نشان بده.", "Daqiqan. Har çe az daryâ durtar şavi, havâ ḫoşktar mişavad. In râ dar matn neşân bede.", "Aynen. Denizden uzaklaştıkça hava kurulaşır. Bunu metinde göster."],
+  ["Emre", "سوم، دماوند؟", "Sevvom, Damâvand?", "Üçüncü Demâvend mi?"],
+  ["Sara", "بله، کوه. ولی ارتفاعش را دقیق بنویس؛ منابع فرق دارند.", "Bale, kuh. Vali ertefâ'aş râ daqiq benevis; manâbe' farq dârand.", "Evet, dağ. Ama yüksekliğini dikkatle yaz; kaynaklar farklı."],
+  ["Emre", "می~نویسم «۵۶۱۰ متر به نقل از درگاه ملی آمار».", "Minevisam «panc hezâr-o şeşsad-o dah metr be naql az dargâh-e melli-ye âmâr».", "«Ulusal istatistik portalına göre 5.610 metre» diye yazarım."],
+  ["Sara", "آفرین؛ این یعنی روزنامه~نگاری. چهارم، لوت.", "Âfarin; in ya'ni ruznâmenegâri. Çahârom, Lut.", "Aferin; işte gazetecilik bu. Dördüncü, Lut."],
+  ["Emre", "شنیده~ام آن~جا گرم~ترین نقطهٔ زمین است.", "Şenide-am ânjâ garmtarin noqte-ye zamin ast.", "Oranın yeryüzünün en sıcak noktası olduğunu duydum."],
+  ["Sara", "دقیق بنویس: دمای سطح ماسه، نه هوا؛ ۷۰٫۷ درجه، سال ۲۰۰۵.", "Daqiq benevis: damâ-ye sath-e mâse, na havâ; haftâd mamiz-e haft daraje, sâl-e dohezâr-o panc.", "Dikkatli yaz: havanın değil, kum yüzeyinin sıcaklığı; 70,7 derece, 2005 yılı."],
+  ["Emre", "و پنجم؟", "Va pancom?", "Ya beşinci?"],
+  ["Sara", "جنوب: خلیج فارس، نخلستان~ها و یک جزیره. داستانت را در ساحل تمام کن.", "Jonub: Ḫalij-e Fârs, naḫlestânhâ va yek jazire. Dâstânat râ dar sâhel tamâm kon.", "Güney: Basra Körfezi, hurmalıklar ve bir ada. Hikâyeni kıyıda bitir."],
+  ["Emre", "از باران تا ماسه... سفر خوبی می~شود!", "Az bârân tâ mâse... safar-e ḫubi mişavad!", "Yağmurdan kuma... güzel bir yolculuk olacak!"]]},
+ {"baslik": "Şehdâd'da (Emre ve Rehber Yâser)", "durum": "Emre, Lut'un kenarındaki Şehdâd'da yerel rehber Yâser ile kalutları görmeye gidiyor.",
+  "kisiler": {"Emre": 3, "Yâser": 1}, "satirlar": [
+  ["Yâser", "به کلوت~های شهداد خوش آمدی! این~ها را باد ساخته.", "Be kaluthâ-ye Şahdâd ḫoş âmadi! Inhâ râ bâd sâḫte.", "Şehdâd kalutlarına hoş geldin! Bunları rüzgâr yapmış."],
+  ["Emre", "باد؟ مثل شهری از سنگ است!", "Bâd? Mesl-e şahri az sang ast!", "Rüzgâr mı? Taştan bir şehir gibi!"],
+  ["Yâser", "از خرداد تا مهر، بادهای شدید می~وزند و خاک را می~تراشند.", "Az Ḫordâd tâ Mehr, bâdhâ-ye şadid mivazand va ḫâk râ mitarâşand.", "Hazirandan ekime kadar sert rüzgârlar eser ve toprağı yontar."],
+  ["Emre", "برای همین یونسکو لوت را ثبت کرد؟", "Barâ-ye hamin Yunesko Lut râ sabt kard?", "UNESCO Lut'u bu yüzden mi kaydetti?"],
+  ["Yâser", "بله، سال ۲۰۱۶. اولین اثر طبیعی ایران در فهرست میراث جهانی بود.", "Bale, sâl-e dohezâr-o şânzdah. Avvalin asar-e tabi'i-ye Irân dar fehrest-e mirâs-e jahâni bud.", "Evet, 2016'da. İran'ın Dünya Mirası listesindeki ilk doğal varlığıydı."],
+  ["Emre", "و آن دمای هفتاد درجه؟", "Va ân damâ-ye haftâd daraje?", "Ya o yetmiş derece sıcaklık?"],
+  ["Yâser", "آن دمای سطح ماسه است که ماهواره اندازه گرفته، نه دمای هوا. ولی تابستان، هوا هم واقعاً جهنم است!", "Ân damâ-ye sath-e mâse ast ke mâhvâre andâze gerefte, na damâ-ye havâ. Vali tâbestân, havâ ham vâqe'an jahannam ast!", "O, uydunun ölçtüğü kum yüzeyi sıcaklığı, hava sıcaklığı değil. Ama yazın hava da gerçekten cehennem gibidir!"],
+  ["Emre", "پس خوب شد که در آبان آمدم.", "Pas ḫub şod ke dar Âbân âmadam.", "İyi ki kasımda gelmişim."],
+  ["Yâser", "عاقلانه بود. شب~ها هم سرد می~شود؛ بیابان نسبت به شهر، تفاوت دمای روز و شب بیشتری دارد.", "Âqelâne bud. Şabhâ ham sard mişavad; biyâbân nesbat be şahr, tafâvot-e damâ-ye ruz va şab-e biştari dârad.", "Akıllıcaydı. Geceleri de soğur; çölde gece ile gündüz arasındaki sıcaklık farkı şehre göre daha fazladır."],
+  ["Emre", "این~جا کسی زندگی می~کند؟", "Injâ kasi zendegi mikonad?", "Burada yaşayan var mı?"],
+  ["Yâser", "در هستهٔ لوت نه. ولی در حاشیه~اش، مثل شهداد، نخلستان و روستا هست.", "Dar haste-ye Lut na. Vali dar hâşiye-aş, mesl-e Şahdâd, naḫlestân va rustâ hast.", "Lut'un çekirdeğinde hayır. Ama kenarında, Şehdâd gibi, hurmalık ve köy var."],
+  ["Emre", "عجیب است؛ هفتهٔ پیش در گیلان باران بود و حالا این~جا یک قطره هم نیست.", "Ajib ast; hafte-ye piş dar Gilân bârân bud va hâlâ injâ yek qatre ham nist.", "Tuhaf; geçen hafta Gîlân'da yağmur vardı, şimdi burada bir damla bile yok."],
+  ["Yâser", "ایران همین است؛ یک کشور، چند جهان.", "Irân hamin ast; yek keşvar, çand jahân.", "İran budur; tek ülke, birkaç dünya."],
+  ["Emre", "این جمله را تیتر مقاله~ام می~کنم!", "In comle râ titr-e maqâle-am mikonam!", "Bu cümleyi yazımın başlığı yapacağım!"]]}],
+"esle": [
+ ["sıradağ", "رشته~کوه"],
+ ["yanardağ", "آتشفشان"],
+ ["ova", "جلگه"],
+ ["doğmak (ırmak)", "سرچشمه گرفتن"],
+ ["…dıkça", "هر چه … تر"],
+ ["İran'ın ilk doğal dünya mirası", "بیابان لوت"]],
+"okuma": {"baslik": "یک کشور، چند جهان", "baslikTr": "Tek Ülke, Birkaç Dünya", "paragraflar": [
+ ["ایران سرزمین تضادهاست. در شمال، رشته~کوه البرز مثل دیواری میان دریای خزر و فلات مرکزی کشیده شده است. جلگه~های گیلان و مازندران در کرانهٔ جنوبی خزر، آب~وهوایی مرطوب و جنگل~هایی سبز دارند. اما همین که از البرز به سوی جنوب عبور کنیم، هوا خشک~تر می~شود. در میانهٔ البرز، دماوند قرار دارد؛ آتشفشانی خفته که بلندترین قلهٔ ایران و خاورمیانه است و ارتفاعش را درگاه ملی آمار ۵۶۱۰ متر ثبت کرده است.",
+  "İran zıtlıklar ülkesidir. Kuzeyde Elburz sıradağı, Hazar Denizi ile orta plato arasında bir duvar gibi uzanır. Hazar'ın güney kıyısındaki Gîlân ve Mâzenderân ovalarının iklimi nemli, ormanları yeşildir. Ama Elburz'u güneye doğru aşar aşmaz hava kurulaşır. Elburz'un ortasında Demâvend yer alır; İran'ın ve Orta Doğu'nun en yüksek zirvesi olan uyuyan bir yanardağ; yüksekliğini ulusal istatistik portalı 5.610 metre olarak kaydetmiştir."],
+ ["در غرب و جنوب~غرب، رشته~کوه زاگرس از شمال~غرب تا جنوب کشیده شده است. بسیاری از رودهای ایران از این کوه~ها سرچشمه می~گیرند. پرآب~ترین آن~ها کارون است که از زردکوه سرچشمه می~گیرد، از خوزستان می~گذرد و سرانجام به اروندرود می~پیوندد و به خلیج فارس می~ریزد. طول آن را حدود ۹۵۰ کیلومتر نوشته~اند و بخش پایینی~اش برای کشتیرانی مناسب است. آب آشامیدنی اهواز هم از همین رود تأمین می~شود. در کنار این رود از روزگاران کهن شهرها و تمدن~هایی شکل گرفته و زندگی مردم این منطقه همیشه به آن وابسته بوده است.",
+  "Batıda ve güneybatıda Zagros sıradağı kuzeybatıdan güneye uzanır. İran'ın birçok ırmağı bu dağlardan doğar. En gür suyu olanı Kârûn'dur; Zerd-kûh'tan doğar, Huzistan'dan geçer ve sonunda Arvend'e katılarak Basra Körfezi'ne dökülür. Uzunluğu yaklaşık 950 kilometre olarak yazılır ve aşağı kesimi gemi taşımacılığına uygundur. Ahvaz'ın içme suyu da bu ırmaktan sağlanır. Bu ırmağın kıyısında eski çağlardan beri şehirler ve uygarlıklar kurulmuş, bölge halkının hayatı hep ona bağlı olmuştur."],
+ ["در جنوب~شرق، پهنهٔ بیابان لوت گسترده شده است. از خرداد تا مهر، بادهای شدید در این بیابان می~وزند و کلوت~های عظیم را می~سازند. ماهواره~های ناسا در سال ۲۰۰۵ دمای سطح ماسهٔ لوت را ۷۰٫۷ درجه اندازه گرفتند. لوت در سال ۲۰۱۶ به عنوان نخستین اثر طبیعی ایران در فهرست میراث جهانی یونسکو ثبت شد. هر چه از شمال به جنوب~شرق برویم، بارندگی کمتر و آسمان صاف~تر می~شود؛ از شالیزار تا ماسه، فقط چند صد کیلومتر راه است؛ و همین است که ایران را این~قدر گوناگون کرده است.",
+  "Güneydoğuda Lut Çölü'nün geniş düzlüğü uzanır. Hazirandan ekime kadar bu çölde sert rüzgârlar eser ve dev kalutları oluşturur. NASA uyduları 2005'te Lut'un kum yüzeyinin sıcaklığını 70,7 derece ölçtü. Lut 2016'da İran'ın ilk doğal varlığı olarak UNESCO Dünya Mirası listesine kaydedildi. Kuzeyden güneydoğuya gittikçe yağış azalır ve gökyüzü berraklaşır; çeltik tarlasından kuma yalnızca birkaç yüz kilometrelik yol vardır; İran'ı bu kadar çeşitli kılan da budur."]],
+ "sorular": [
+  {"s": "کدام رشته~کوه میان خزر و فلات مرکزی است؟", "tr": "Hazar ile orta plato arasındaki sıradağ hangisidir?", "c": ["البرز", "زاگرس", "دنا"], "d": 0},
+  {"s": "دماوند چه نوع کوهی است؟", "tr": "Demâvend ne tür bir dağdır?", "c": ["آتشفشانی خفته", "کوهی از ماسه", "تپه~ای کوچک"], "d": 0},
+  {"s": "کارون از کجا سرچشمه می~گیرد؟", "tr": "Kârûn nereden doğar?", "c": ["زردکوه", "دماوند", "لوت"], "d": 0},
+  {"s": "۷۰٫۷ درجه دمای چه بود؟", "tr": "70,7 derece neyin sıcaklığıydı?", "c": ["سطح ماسهٔ لوت", "هوای تهران", "آب خلیج فارس"], "d": 0},
+  {"s": "لوت در چه سالی در فهرست میراث جهانی ثبت شد؟", "tr": "Lut hangi yıl Dünya Mirası listesine girdi?", "c": ["۲۰۱۶", "۲۰۰۵", "۱۹۹۲"], "d": 0}]},
+"kur": [
+ {"tr": "Demâvend İran'ın en yüksek zirvesidir.", "parca": ["دماوند", "بلندترین قلهٔ", "ایران", "است."], "sahte": ["قلهٔ بلندترین", "بلندتر"]},
+ {"tr": "Yükseldikçe hava soğur.", "parca": ["هر چه", "بالاتر برویم،", "هوا سردتر", "می~شود."], "sahte": ["اگرچه", "گرم~تر"]},
+ {"tr": "Kârûn Zerd-kûh'tan doğar.", "parca": ["کارون", "از زردکوه", "سرچشمه", "می~گیرد."], "sahte": ["به زردکوه", "می~ریزد."]},
+ {"tr": "Kuzey merkeze göre daha çok yağış alır.", "parca": ["شمال", "نسبت به مرکز،", "بارندگی بیشتری", "دارد."], "sahte": ["به ترتیب", "کمتری"]}],
+"kelimeler": [
+ {"k": "جغرافیا", "ok": "joqrâfiyâ", "t": "isim", "tr": "coğrafya", "tanim": "علم شناختن زمین، کوه~ها، رودها، آب~وهوا و زندگی مردم در جاهای مختلف.", "tanimTr": "Yeryüzünü, dağları, ırmakları, iklimi ve farklı yerlerde insanların yaşayışını inceleyen bilim.", "ornek": "معلم جغرافیا نقشهٔ بزرگی به کلاس آورد.", "ornekOk": "Mo'allem-e joqrâfiyâ naqşe-ye bozorgi be kelâs âvard.", "ornekTr": "Coğrafya öğretmeni sınıfa büyük bir harita getirdi.", "bicim": ["جغرافیا", "جغرافیای", "جغرافیایی"]},
+ {"k": "رشته~کوه", "ok": "reşte-kuh", "t": "isim", "tr": "sıradağ", "tanim": "ردیفی طولانی از کوه~ها که به هم پیوسته~اند.", "tanimTr": "Birbirine bağlı uzun bir dağ sırası.", "ornek": "این رشته~کوه از شرق تا غرب کشیده شده است.", "ornekOk": "In reşte-kuh az şarq tâ qarb keşide şode ast.", "ornekTr": "Bu sıradağ doğudan batıya uzanıyor.", "bicim": ["رشته~کوه", "رشته~کوه~ها"]},
+ {"k": "آتشفشان", "ok": "âtaşfeşân", "t": "isim", "tr": "yanardağ", "tanim": "کوهی که از دهانه~اش گدازه و گاز و خاکستر بیرون می~آید یا روزی می~آمد.", "tanimTr": "Ağzından lav, gaz ve kül çıkan ya da bir zamanlar çıkan dağ.", "ornek": "آن جزیره را یک آتشفشان ساخته است.", "ornekOk": "Ân jazire râ yek âtaşfeşân sâḫte ast.", "ornekTr": "O adayı bir yanardağ oluşturmuş.", "bicim": ["آتشفشان", "آتشفشانی"]},
+ {"k": "خفته", "ok": "ḫofte", "t": "sıfat", "tr": "uyuyan, uykuda", "tanim": "خوابیده؛ برای آتشفشان: فعلاً آرام ولی ممکن است دوباره فعال شود.", "tanimTr": "Uyumuş; yanardağ için: şimdilik sakin ama yeniden etkinleşebilir.", "ornek": "کودک خفته را آرام در گهواره گذاشت.", "ornekOk": "Kudak-e ḫofte râ ârâm dar gahvâre gozâşt.", "ornekTr": "Uyuyan çocuğu yavaşça beşiğe koydu."},
+ {"k": "فلات", "ok": "falât", "t": "isim", "tr": "plato, yayla", "tanim": "سرزمین بلند و نسبتاً هموار.", "tanimTr": "Yüksek ve görece düz arazi.", "ornek": "بیشتر ایران روی فلات قرار دارد.", "ornekOk": "Biştar-e Irân ru-ye falât qarâr dârad.", "ornekTr": "İran'ın çoğu bir plato üzerindedir."},
+ {"k": "جلگه", "ok": "jolge", "t": "isim", "tr": "ova", "tanim": "زمین پست و هموار، معمولاً کنار رود یا دریا.", "tanimTr": "Genellikle ırmak ya da deniz kenarında alçak ve düz arazi.", "ornek": "کشاورزان در جلگه برنج می~کارند.", "ornekOk": "Keşâvarzân dar jolge berenj mikârand.", "ornekTr": "Çiftçiler ovada pirinç ekiyor.", "bicim": ["جلگه", "جلگهٔ", "جلگه~ها"]},
+ {"k": "خلیج", "ok": "ḫalij", "t": "isim", "tr": "körfez", "tanim": "بخشی از دریا که در خشکی پیش رفته است.", "tanimTr": "Denizin karaya doğru sokulmuş bölümü.", "ornek": "کشتی آرام وارد خلیج شد.", "ornekOk": "Keşti ârâm vâred-e ḫalij şod.", "ornekTr": "Gemi sakince körfeze girdi."},
+ {"k": "جزیره", "ok": "jazire", "t": "isim", "tr": "ada", "tanim": "خشکی~ای که از همه طرف آب دورش را گرفته است.", "tanimTr": "Dört bir yanı suyla çevrili kara parçası.", "ornek": "با قایق به جزیره رفتیم.", "ornekOk": "Bâ qâyeq be jazire raftim.", "ornekTr": "Kayıkla adaya gittik.", "bicim": ["جزیره", "جزیره~ای"]},
+ {"k": "سرچشمه", "ok": "sarçeşme", "t": "isim", "tr": "kaynak, pınar başı", "tanim": "جایی که رود از آن شروع می~شود؛ منشأ هر چیز.", "tanimTr": "Irmağın başladığı yer; her şeyin kökeni.", "ornek": "سرچشمهٔ این رود در کوه است.", "ornekOk": "Sarçeşme-ye in rud dar kuh ast.", "ornekTr": "Bu ırmağın kaynağı dağdadır.", "bicim": ["سرچشمه", "سرچشمهٔ"]},
+ {"k": "شرق", "ok": "şarq", "t": "isim", "tr": "doğu", "tanim": "سمتی که خورشید از آن طلوع می~کند.", "tanimTr": "Güneşin doğduğu yön.", "ornek": "پنجرهٔ اتاقم رو به شرق است.", "ornekOk": "Panjare-ye otâqam ru be şarq ast.", "ornekTr": "Odamın penceresi doğuya bakıyor.", "bicim": ["شرق", "شرقی", "جنوب~شرقی", "جنوب~شرق"]},
+ {"k": "غرب", "ok": "qarb", "t": "isim", "tr": "batı", "tanim": "سمتی که خورشید در آن غروب می~کند.", "tanimTr": "Güneşin battığı yön.", "ornek": "باد از غرب می~وزد.", "ornekOk": "Bâd az qarb mivazad.", "ornekTr": "Rüzgâr batıdan esiyor.", "bicim": ["غرب", "غربی", "جنوب~غرب"]},
+ {"k": "آب~وهوا", "ok": "âb-o-havâ", "t": "isim", "tr": "iklim, hava durumu", "tanim": "وضع گرما، سرما، باران و باد یک جا در طول سال.", "tanimTr": "Bir yerin yıl boyunca sıcaklık, soğukluk, yağmur ve rüzgâr durumu.", "ornek": "آب~وهوای این شهر معتدل است.", "ornekOk": "Âb-o-havâ-ye in şahr mo'tadel ast.", "ornekTr": "Bu şehrin iklimi ılıman.", "bicim": ["آب~وهوا", "آب~وهوای", "آب~وهوایش"]},
+ {"k": "بارندگی", "ok": "bârandegi", "t": "isim", "tr": "yağış", "tanim": "مقدار باران و برفی که در جایی می~بارد.", "tanimTr": "Bir yere yağan yağmur ve kar miktarı.", "ornek": "بارندگی امسال کمتر از پارسال بود.", "ornekOk": "Bârandegi-ye emsâl kamtar az pârsâl bud.", "ornekTr": "Bu yılki yağış geçen yıldan azdı."},
+ {"k": "مرطوب", "ok": "martub", "t": "sıfat", "tr": "nemli", "tanim": "دارای رطوبت و نم زیاد.", "tanimTr": "Çok nemli.", "ornek": "حوله هنوز مرطوب است.", "ornekOk": "Hole hanuz martub ast.", "ornekTr": "Havlu hâlâ nemli."},
+ {"k": "ماسه", "ok": "mâse", "t": "isim", "tr": "kum", "tanim": "دانه~های ریز سنگ که در ساحل و بیابان پیدا می~شود.", "tanimTr": "Kıyıda ve çölde bulunan ince taş taneleri.", "ornek": "بچه~ها روی ماسه قلعه ساختند.", "ornekOk": "Baççehâ ru-ye mâse qal'e sâḫtand.", "ornekTr": "Çocuklar kumun üstünde kale yaptı.", "bicim": ["ماسه", "ماسهٔ", "ماسه~ای"]},
+ {"k": "مساحت", "ok": "masâhat", "t": "isim", "tr": "yüzölçümü, alan", "tanim": "اندازهٔ سطح یک زمین یا شکل.", "tanimTr": "Bir arazinin ya da şeklin yüzey büyüklüğü.", "ornek": "مساحت این باغ دو هکتار است.", "ornekOk": "Masâhat-e in bâq do hektâr ast.", "ornekTr": "Bu bahçenin alanı iki hektar."},
+ {"k": "ارتفاع", "ok": "ertefâ'", "t": "isim", "tr": "yükseklik, rakım", "tanim": "بلندی چیزی از زمین یا از سطح دریا.", "tanimTr": "Bir şeyin yerden ya da deniz seviyesinden yüksekliği.", "ornek": "هواپیما در ارتفاع ده هزار متری پرواز می~کرد.", "ornekOk": "Havâpeymâ dar ertefâ'-e dah hezâr metri parvâz mikard.", "ornekTr": "Uçak on bin metre yükseklikte uçuyordu.", "bicim": ["ارتفاع", "ارتفاعش"]},
+ {"k": "پهنه", "ok": "pahne", "t": "isim", "tr": "geniş alan, düzlük", "tanim": "سطح گسترده و باز از زمین یا آب.", "tanimTr": "Karanın ya da suyun geniş ve açık yüzeyi.", "ornek": "پهنهٔ آبی دریا تا افق ادامه داشت.", "ornekOk": "Pahne-ye âbi-ye daryâ tâ ofoq edâme dâşt.", "ornekTr": "Denizin mavi genişliği ufka kadar sürüyordu.", "bicim": ["پهنه", "پهنهٔ", "پهنه~ای"]},
+ {"k": "کشتیرانی", "ok": "keştirâni", "t": "isim", "tr": "denizcilik, gemi taşımacılığı", "tanim": "راندن کشتی و حمل بار و مسافر با کشتی.", "tanimTr": "Gemi yürütme ve gemiyle yük ve yolcu taşıma.", "ornek": "شرکت کشتیرانی بندر را گسترش داد.", "ornekOk": "Şerkat-e keştirâni bandar râ gostareş dâd.", "ornekTr": "Denizcilik şirketi limanı genişletti."},
+ {"k": "کلوت", "ok": "kalut", "t": "isim", "tr": "kalut (rüzgârın yonttuğu dev toprak sırtı)", "tanim": "تپه~های بلند و شیاردار که باد در بیابان لوت ساخته است.", "tanimTr": "Lut Çölü'nde rüzgârın oluşturduğu yüksek, oluklu tepeler.", "ornek": "کلوت~ها در غروب رنگ طلایی می~گیرند.", "ornekOk": "Kaluthâ dar qorub rang-e talâyi migirand.", "ornekTr": "Kalutlar gün batımında altın rengine bürünür.", "bicim": ["کلوت", "کلوت~ها", "کلوت~های"]},
+ {"k": "نخلستان", "ok": "naḫlestân", "t": "isim", "tr": "hurmalık", "tanim": "باغ یا زمینی پر از درخت خرما.", "tanimTr": "Hurma ağaçlarıyla dolu bahçe ya da arazi.", "ornek": "در نخلستان سایهٔ خنکی بود.", "ornekOk": "Dar naḫlestân sâye-ye ḫonaki bud.", "ornekTr": "Hurmalıkta serin bir gölge vardı.", "bicim": ["نخلستان", "نخلستان~ها"]}],
+"hikaye": {"baslik": "از باران تا ماسه", "baslikTr": "Yağmurdan Kuma", "paragraflar": [
+ ["سارا، که حالا سردبیر مجله بود، از امره خواست برای شمارهٔ بهار یک سفرنامه بنویسد: «پنج اقلیم ایران». امره نقشه~ای روی میز پهن کرد و مسیرش را کشید: از جلگهٔ گیلان در شمال، از روی البرز به فلات مرکزی، دامنهٔ دماوند، بیابان لوت در جنوب~شرق، و در پایان خلیج فارس. سارا گفت: «یادت باشد؛ جغرافیا فقط عدد نیست، آدم~ها هم هستند.»",
+  "Artık derginin editörü olan Sara, Emre'den bahar sayısı için bir gezi yazısı istedi: «İran'ın beş iklimi». Emre masaya bir harita serdi ve güzergâhını çizdi: kuzeyde Gîlân ovasından, Elburz'un üzerinden orta platoya, Demâvend'in eteğine, güneydoğuda Lut Çölü'ne ve en sonda Basra Körfezi'ne. Sara «Unutma; coğrafya yalnız sayı değil, insanlar da var» dedi."],
+ ["سفر از رشت شروع شد. باران ریزی می~بارید و همه چیز سبز بود. شالیزارها تا دامنهٔ کوه ادامه داشتند و زنان با چکمه در آب کار می~کردند. هوا آن~قدر مرطوب بود که دفتر امره نم کشید. پیرمردی در کنار جاده گفت: «این~جا بارندگی زیاد است؛ برای همین برنج ما معروف است.» امره نوشت: «آب~وهوای شمال را باید با پوست حس کرد، نه با عدد.»",
+  "Yolculuk Reşt'te başladı. İnce bir yağmur yağıyordu ve her şey yeşildi. Çeltik tarlaları dağın eteğine kadar uzanıyordu, kadınlar çizmeyle suyun içinde çalışıyordu. Hava o kadar nemliydi ki Emre'nin defteri nem çekti. Yol kenarında yaşlı bir adam «Burada yağış çok; pirincimiz bu yüzden meşhur» dedi. Emre şunu yazdı: «Kuzeyin iklimini sayıyla değil, tenle hissetmek gerekir.»"],
+ ["بعد از البرز گذشتند. هر چه بالاتر رفتند، جنگل کمتر و هوا سردتر شد. در یک روستای کوچک در دامنهٔ دماوند، امره قلهٔ سفید را دید که مثل تاجی بر سر رشته~کوه بود. معلم روستا گفت: «این آتشفشان خفته است؛ خوابیده، ولی نمرده.» امره دربارهٔ ارتفاع قله پرسید. معلم خندید: «کتاب~ها عددهای مختلفی می~گویند؛ درگاه ملی آمار ۵۶۱۰ متر نوشته.» امره همین را با منبعش یادداشت کرد. شب در خانهٔ معلم ماندند و کنار بخاری، از زمستان~های سخت کوهستان شنیدند.",
+  "Sonra Elburz'u aştılar. Yükseldikçe orman azaldı, hava soğudu. Demâvend'in eteğindeki küçük bir köyde Emre, sıradağın başında bir taç gibi duran beyaz zirveyi gördü. Köyün öğretmeni «Bu yanardağ uykuda; uyuyor ama ölmedi» dedi. Emre zirvenin yüksekliğini sordu. Öğretmen güldü: «Kitaplar farklı sayılar söyler; ulusal istatistik portalı 5.610 metre yazmış.» Emre bunu kaynağıyla birlikte not etti. Geceyi öğretmenin evinde geçirdiler ve soba başında dağın zorlu kışlarını dinlediler."],
+ ["از کوه که پایین آمدند، فلات مرکزی پیش رویشان بود: زمین~های خشک، روستاهایی با دیوارهای کاهگلی، و آسمانی که هر چه به جنوب می~رفتند صاف~تر می~شد. امره متوجه شد که هر چه از دریا دورتر می~شوند، رنگ~ها هم عوض می~شود: سبز به زرد، زرد به خاکستری، خاکستری به سرخ. نوشت: «ایران را می~شود با رنگ~ها هم نقشه کشید.»",
+  "Dağdan inince orta plato önlerindeydi: kuru topraklar, kerpiç duvarlı köyler ve güneye gittikçe berraklaşan bir gökyüzü. Emre denizden uzaklaştıkça renklerin de değiştiğini fark etti: yeşil sarıya, sarı griye, gri kırmızıya. Şunu yazdı: «İran'ın haritası renklerle de çizilebilir.»"],
+ ["در شهداد، در حاشیهٔ لوت، راهنمایی به نام یاسر منتظرشان بود. عصر به کلوت~ها رفتند. امره ساکت ماند: پهنه~ای بی~انتها از تپه~های بلند و شیاردار، مثل شهری که از ماسه و خاک ساخته باشند. یاسر گفت: «این~ها را باد ساخته؛ از خرداد تا مهر، بادهای شدید می~وزند و خاک را می~تراشند. یونسکو در ۲۰۱۶ لوت را ثبت کرد؛ اولین اثر طبیعی ایران.»",
+  "Lut'un kenarındaki Şehdâd'da Yâser adında bir rehber onları bekliyordu. Akşamüstü kalutlara gittiler. Emre sustu: uçsuz bucaksız bir düzlükte yüksek, oluklu tepeler; kum ve topraktan yapılmış bir şehir gibi. Yâser «Bunları rüzgâr yaptı; hazirandan ekime kadar sert rüzgârlar eser ve toprağı yontar. UNESCO 2016'da Lut'u kaydetti; İran'ın ilk doğal varlığı» dedi."],
+ ["امره پرسید: «می~گویند این~جا گرم~ترین نقطهٔ زمین است؟» یاسر با دقت جواب داد: «ماهواره~ها در ۲۰۰۵ دمای سطح ماسه را ۷۰٫۷ درجه اندازه گرفتند. این دمای ماسه است، نه هوا. ولی باور کن، تابستان هوا هم شوخی ندارد!» شب، آسمان پر از ستاره بود و سرما به استخوان می~رسید. امره فهمید بیابان نسبت به شهر، فاصلهٔ گرما و سرمای روز و شب بیشتری دارد.",
+  "Emre sordu: «Buranın yeryüzünün en sıcak noktası olduğu söyleniyor?» Yâser dikkatle cevap verdi: «Uydular 2005'te kum yüzeyinin sıcaklığını 70,7 derece ölçtü. Bu kumun sıcaklığı, havanın değil. Ama inan bana, yazın hava da şaka kaldırmaz!» Gece gökyüzü yıldızlarla doluydu ve soğuk kemiklere işliyordu. Emre çölde gece ile gündüz arasındaki sıcaklık farkının şehre göre daha büyük olduğunu anladı."],
+ ["آخرین منزل، جنوب بود. از کنار نخلستان~ها گذشتند و به ساحل خلیج فارس رسیدند. هوا گرم و شرجی بود و بوی نمک و ماهی می~آمد. با قایقی کوچک به جزیره~ای رفتند. ناخدای پیر از کشتیرانی قدیم گفت، از بادهایی که گاهی از غرب می~آیند و دریا را ناآرام می~کنند، و از رودهایی که از زاگرس سرچشمه می~گیرند و به همین آب می~ریزند؛ مثل کارون، پرآب~ترین رود ایران.",
+  "Son menzil güneydi. Hurmalıkların yanından geçip Basra Körfezi kıyısına vardılar. Hava sıcak ve bunaltıcıydı, tuz ve balık kokusu geliyordu. Küçük bir kayıkla bir adaya gittiler. Yaşlı kaptan eski denizcilikten, bazen batıdan gelip denizi dalgalandıran rüzgârlardan ve Zagros'tan doğup bu suya dökülen ırmaklardan söz etti; İran'ın en gür ırmağı Kârûn gibi."],
+ ["شب، در اتاقی کوچک کنار دریا، امره سفرنامه را نوشت. تیترش را از حرف یاسر گرفت: «یک کشور، چند جهان». در پایان نوشت: «در یک هفته از باران به ماسه رسیدم و از ماسه به دریا. مساحت این سرزمین را می~شود با عدد گفت، اما تنوعش را فقط با سفر می~شود فهمید.» سارا مقاله را خواند و پیام داد: «عالی است. و ممنون که منبع ارتفاع دماوند را نوشتی!»",
+  "Gece, deniz kenarındaki küçük bir odada Emre gezi yazısını yazdı. Başlığını Yâser'in sözünden aldı: «Tek ülke, birkaç dünya». Sonuna şunu yazdı: «Bir haftada yağmurdan kuma, kumdan denize vardım. Bu toprağın yüzölçümü sayıyla söylenebilir, ama çeşitliliği yalnızca yolculukla anlaşılır.» Sara yazıyı okudu ve mesaj attı: «Harika. Demâvend'in yüksekliğinin kaynağını yazdığın için de teşekkürler!»"]],
+ "sorular": [
+  {"s": "سارا از امره چه خواست؟", "tr": "Sara Emre'den ne istedi?", "c": ["سفرنامه~ای دربارهٔ پنج اقلیم ایران", "کتابی دربارهٔ تاریخ", "شعری دربارهٔ دریا"], "d": 0},
+  {"s": "چرا برنج گیلان معروف است، به گفتهٔ پیرمرد؟", "tr": "Yaşlı adama göre Gîlân pirinci neden meşhur?", "c": ["چون بارندگی زیاد است", "چون زمین~ها ماسه~ای~اند", "چون نزدیک لوت است"], "d": 0},
+  {"s": "معلم روستا دربارهٔ دماوند چه گفت؟", "tr": "Köy öğretmeni Demâvend hakkında ne dedi?", "c": ["آتشفشانی خفته است؛ خوابیده ولی نمرده", "آتشفشانی فعال است", "کوهی از ماسه است"], "d": 0},
+  {"s": "امره دربارهٔ رنگ~ها چه فهمید؟", "tr": "Emre renkler hakkında ne fark etti?", "c": ["هر چه از دریا دورتر شوند، رنگ~ها عوض می~شود", "همه جا سبز است", "رنگ~ها در شب عوض می~شوند"], "d": 0},
+  {"s": "کلوت~ها را چه چیزی ساخته است؟", "tr": "Kalutları ne oluşturmuştur?", "c": ["باد", "آب دریا", "مردم"], "d": 0},
+  {"s": "۷۰٫۷ درجه، به گفتهٔ یاسر، دمای چه بود؟", "tr": "Yâser'e göre 70,7 derece neyin sıcaklığıydı?", "c": ["سطح ماسه", "هوای شب", "آب چاه"], "d": 0},
+  {"s": "تیتر سفرنامه چه بود؟", "tr": "Gezi yazısının başlığı neydi?", "c": ["یک کشور، چند جهان", "از تهران تا شیراز", "گرم~ترین نقطهٔ زمین"], "d": 0}],
+ "ozet": {"tr": "Emre, Sara'nın isteğiyle Gîlân'ın yağmurlu ovasından Demâvend'e, Lut'un kalutlarına ve Basra Körfezi'ne yolculuk ederek «Tek ülke, birkaç dünya» başlıklı gezi yazısını yazdı.", "parca": ["امره به خواست سارا", "از جلگهٔ بارانی گیلان تا دماوند،", "کلوت~های لوت و خلیج فارس سفر کرد", "و سفرنامهٔ «یک کشور، چند جهان»", "را نوشت."], "sahte": ["از تبریز تا مشهد", "شعری بلند"]}}
+}
+
+if __name__ == "__main__":
+    yaz(U)
