@@ -13,7 +13,7 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
 Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
-**Kaldığım yer:** sıradaki ünite **b2-09 (Eski İran — tarih anlatımı · zamanların bir arada kullanımı)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+**Kaldığım yer:** sıradaki ünite **b2-10 (İslam'la Gelen / ایران پس از اسلام — Arapça kökenli kelimeler ve kırık çoğullar: کتب، علما)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -81,6 +81,8 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 
 - 2026-12-07: B2-07 Basın (haber dili: edilgen شد/گردید/صورت گرفت/به عمل آمد، به گزارشِ، به نقل از، قرار است، انتظار می‌رود، fiilsiz manşet) yazıldı ve yayınlandı. Kâğaz-ı Ahbâr 1837 (Mirza Salih), Vekâyi-i İttifâkiyye 7 Şubat 1851 (Emîr Kebîr) Iranica'dan kontrol edildi. Hikâye: stajyer gazeteci Sara Rahimî Emirabad çınarını haberleştiriyor; genel yayın yönetmeni Tevekkülî Bey, belediye sözcüsü Ahmedî Bey (kurgu); çınar kurtuluyor.
 - 2026-12-07: B2-08 Sosyal Medya (aktarma fiilleri: اظهار کرد، افزود، تأکید کرد، تصریح کرد، خاطرنشان کرد، ابراز … کرد، مدعی شد، هشدار داد، انتقاد کرد) yazıldı ve yayınlandı. Hucurât 6; Müslim Mukaddime 5 / Ebû Dâvûd 4992 «كفى بالمرء كذبا…» kontrol edildi. Hikâye: aile grubunda sahte deprem mesajı; Ali ve Sara teyit ediyor; Zehra'nın resim sayfası. Not: «حریم خصوصی» b1-04'te hedef kelime.
+
+- 2026-12-07: B2-09 Eski İran (tarih anlatımında zamanlar: ماضی ساده/استمراری/بعید/نقلی, tarihî şimdiki zaman, پیش از آنکه/پس از آنکه/تا اینکه/از آن پس) yazıldı ve yayınlandı. Kiros ~MÖ 550, Persepolis ~MÖ 518 (I. Darius), MÖ 330 İskender, UNESCO 1979, Sâsânîler 224–651, Nakş-ı Rüstem (I. Darius mezarı, I. Şapur–Valerianus 260), Rûm 42 kontrol edildi. Hikâye: sınıf gezisi, arkeolog Dr. Nikpur (kurgu). Not: b2-10 hikâyesi Arap fethi sonrası dönemi anlatabilir (651 sonrası).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
