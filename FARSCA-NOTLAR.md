@@ -13,7 +13,7 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
 Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
-**Kaldığım yer:** sıradaki ünite **b2-11 (Türk ve Fars / ترک و فارس — Türkçedeki Farsça kelimeler, yanlış dostlar)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+**Kaldığım yer:** sıradaki ünite **b2-12 (Safevîler ve İsfahan / صفویه و اصفهان — uzun izafe zincirleri, sıfat zincirleri)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -85,6 +85,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2-09 Eski İran (tarih anlatımında zamanlar: ماضی ساده/استمراری/بعید/نقلی, tarihî şimdiki zaman, پیش از آنکه/پس از آنکه/تا اینکه/از آن پس) yazıldı ve yayınlandı. Kiros ~MÖ 550, Persepolis ~MÖ 518 (I. Darius), MÖ 330 İskender, UNESCO 1979, Sâsânîler 224–651, Nakş-ı Rüstem (I. Darius mezarı, I. Şapur–Valerianus 260), Rûm 42 kontrol edildi. Hikâye: sınıf gezisi, arkeolog Dr. Nikpur (kurgu). Not: b2-10 hikâyesi Arap fethi sonrası dönemi anlatabilir (651 sonrası).
 
 - 2026-12-07: B2-10 İslam'la Gelen (Arapça çoğullar: ـات، ـین/ikil، kırık çoğul vezinleri; hemzesiz علما/علمای; tenvin ـاً) yazıldı ve yayınlandı. Kadisiye 636, Nihavend 642 «fethu'l-fütûh», Sâmânîler/Rûdekî, Sîbeveyh (okuma), Buhârî 4897/Müslim 2546 Süreyya hadisi kontrol edildi. Yeni karakter: Bâbek (sade Farsça taraftarı sınıf arkadaşı). Not: okunuşta ج = c, ژ = j (B2-05…09'da ج için j kullanılmış, sonradan düzeltilebilir — kontrol edilecek).
+- 2026-12-07: B2-11 Türk ve Fars (Türkçedeki Farsça ekler ـخانه/ـدار/ـستان/ـنامه/بی/نا/هم, yanlış dostlar خسته/تخت/زور/بلکه/شاید/هنوز/شیشه…, Farsçadaki Türkçe kelimeler) yazıldı ve yayınlandı. Selçuklu sarayında Farsça, Yavuz'un «Selîmî» Farsça divanı, Şehriyâr «Haydar Babaya Selam» 1954 Tebriz (alıntı yok, telif) kontrol edildi. Yeni karakterler: Mert (Emre'nin İstanbullu arkadaşı), Bahrâm Bey (Tebrizli kitapçı).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
