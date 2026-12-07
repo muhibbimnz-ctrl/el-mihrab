@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–5.
-**Kaldığım yer:** sıradaki ünite **c1-06 (C1 · Gülistan Şerhi / شرح گلستان)**.
+Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–6.
+**Kaldığım yer:** sıradaki ünite **c1-07 (C1 · Hâfız Şerhi / شرح حافظ)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -129,6 +129,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: c1-03 Kâbûsnâme: klasik öğüt nesri (ای پسر، بدان که، مکن، همی، اندر، مر…را، باید که); kaynak: TDV İA Keykâvus b. İskender (475/1082, 63 yaş, Gîlânşâh), Iranica (44 bâb, son bâb cevanmardî). Eserden birebir alıntı yok; klasik üslup cümleleri bizim örneklerimiz.
 - 2026-12-07: c1-04 Siyâsetnâme: gereklilik dili (باید/می‌باید/بایست, klasik شاید/نشاید, روا نیست); kaynak: Iranica «Siar al-moluk» (39+11 fasıl, mezâlim, denetim, casuslar, Bâtınîler), Marlow (408–485, 479/1086 istek, 484 ek), TDV İA (Siyerü'l-mülûk; TDV 51 fasıl der — fark notta). Eserden birebir alıntı yok.
 - 2026-12-07: c1-05 Târîh-i Beyhakî: klasik anlatı (آورده‌اند که، چون…، دیگر روز، klasik -ی geçmişi گفتی); kaynak: Iranica Bayhaqī (385–470, Müşkân'la 19 yıl, 30+ cilt / 5–10 kaldı, tanık ve belge yöntemi, azil-hapis sebebi farklı), TDV İA Beyhakī; Hasenek: Wikipedia + ismaili heritage (Fâtımî hil'at, 423/1032 idam; idam yeri kaynaklarda farklı → yazılmadı). Beyhakî'den birebir alıntı yok.
+- 2026-12-07: c1-06 Gülistan Şerhi: şerh yöntemi (لغت/ترکیب/معنا/نکته, حذف به قرینه, X به که Y, موازنه); metin: Gülistan 1/1 (ganjoor, harekesiz aynen 5 parça), Âl-i İmrân 3/134 (quran.com), TDV İA Gülistân (656, 8 bâb, şerh/tercüme). Fıkıh hükmü verilmedi (şârih ≠ müftü).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
