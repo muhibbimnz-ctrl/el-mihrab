@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–7.
-**Kaldığım yer:** sıradaki ünite **c1-08 (C1 · Mesnevî Şerhi / شرح مثنوی)**.
+Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–8.
+**Kaldığım yer:** sıradaki ünite **c1-09 (C1 · Hayyâm / خیام)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -131,6 +131,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: c1-05 Târîh-i Beyhakî: klasik anlatı (آورده‌اند که، چون…، دیگر روز، klasik -ی geçmişi گفتی); kaynak: Iranica Bayhaqī (385–470, Müşkân'la 19 yıl, 30+ cilt / 5–10 kaldı, tanık ve belge yöntemi, azil-hapis sebebi farklı), TDV İA Beyhakī; Hasenek: Wikipedia + ismaili heritage (Fâtımî hil'at, 423/1032 idam; idam yeri kaynaklarda farklı → yazılmadı). Beyhakî'den birebir alıntı yok.
 - 2026-12-07: c1-06 Gülistan Şerhi: şerh yöntemi (لغت/ترکیب/معنا/نکته, حذف به قرینه, X به که Y, موازنه); metin: Gülistan 1/1 (ganjoor, harekesiz aynen 5 parça), Âl-i İmrân 3/134 (quran.com), TDV İA Gülistân (656, 8 bâb, şerh/tercüme). Fıkıh hükmü verilmedi (şârih ≠ müftü).
 - 2026-12-07: c1-07 Hâfız Şerhi: şiir dili (کآخر/زآن/گر, نمود=göründü, ünlem چه, مشو, devrik dizim, مطلع/مقطع/ملمع, zahirî-bâtınî okuma); metin: 1. gazel matla, 2. beyit, makta (ganjoor, aynen); TDV İA Hâfız (792/1390, Lisânü'l-gayb, Gülendam, Sürûrî/Şem'î/Sûdî şerhleri, tefe'ül). Arapça mısraın nispeti tartışması anlatılmadı.
+- 2026-12-07: c1-08 Mesnevî Şerhi: Mesnevî dili (کز/کو, چون=nasıl, تا iki anlam, شرحه/شرح cinası, باز جوید, mesnevî şekli, remel); metin: Neynâme 1–4 (ganjoor, aynen), nüsha farkı «بشنو این نی / بشنو از نی» (wikisource baskısı), Konya 677 nüshası (hlit.sbu.ac.ir makalesi), TDV İA Mesnevî (~25.700 beyit, Ankaravî 7 cilt, Sarı Abdullah, Âbidin Paşa, Tâhirülmevlevî/Şefik Can, A. Avni Konuk).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
