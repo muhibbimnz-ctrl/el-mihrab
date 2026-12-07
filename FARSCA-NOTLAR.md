@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–3.
-**Kaldığım yer:** sıradaki ünite **c1-04 (C1 · Siyâsetnâme / سیاست‌نامه — Nizâmülmülk)**.
+Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–4.
+**Kaldığım yer:** sıradaki ünite **c1-05 (C1 · Târîh-i Beyhakî / تاریخ بیهقی)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -127,6 +127,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: c1-01 Akademik Okuma yazıldı (makale iskeleti, در این مقاله کوشش شده است تا, به … پرداخته می~شود, نگارنده/مقالهٔ حاضر, یافته~ها نشان می~دهد, hızlı ve eleştirel okuma; doğrulanacak olgu yok, dergi ve makale kurgu; hikâye: Emre yüksek lisansta).
 - 2026-12-07: c1-02 Akademik Yazım: atıf (نام، سال: صفحه)، پانویس/پی‌نوشت/کتاب‌نامه، ر.ک./همان، به نقل از; kaynak: İbnü'l-Mübârek «الإسناد من الدين» — Müslim, Mukaddime. Sa'dî'ye atfedilen cümle kurgudur.
 - 2026-12-07: c1-03 Kâbûsnâme: klasik öğüt nesri (ای پسر، بدان که، مکن، همی، اندر، مر…را، باید که); kaynak: TDV İA Keykâvus b. İskender (475/1082, 63 yaş, Gîlânşâh), Iranica (44 bâb, son bâb cevanmardî). Eserden birebir alıntı yok; klasik üslup cümleleri bizim örneklerimiz.
+- 2026-12-07: c1-04 Siyâsetnâme: gereklilik dili (باید/می‌باید/بایست, klasik شاید/نشاید, روا نیست); kaynak: Iranica «Siar al-moluk» (39+11 fasıl, mezâlim, denetim, casuslar, Bâtınîler), Marlow (408–485, 479/1086 istek, 484 ek), TDV İA (Siyerü'l-mülûk; TDV 51 fasıl der — fark notta). Eserden birebir alıntı yok.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.

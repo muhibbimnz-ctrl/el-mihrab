@@ -1,0 +1,190 @@
+# C1 Ünite 4 — Siyâsetnâme (zorunluluk ve uygunluk dili: باید / می~باید / بایست / نباید; klasik «شاید» = yaraşır, «نشاید» = olmaz, caiz değil; روا بودن / روا نیست; واجب است، لازم است; «باید که» + dilek kipi; edilgen idari üslup «گماشته شود»)
+# Kaynak kontrolü: Encyclopaedia Iranica «Siar al-moluk»: Siyâsetnâme / Siyerü'l-mülûk (bazı kaynaklarda «Pencâh fasl»), Selçuklu sultanı Melikşah için yazıldı; ilk 39 fasıl 1086–1091 arasında hazırlandı, vezir sonra «devletin düşmanları yüzünden zihnindeki sürekli kaygı» ile 11 fasıl daha ekledi; konular: zulmü gidermek için divan kurmak (mezâlim) ve adalet, vergi, vezirlerin işlerinin sürekli soruşturulması, toprak düzeni ve köylünün refahı, kadılar-valiler-vergi memurları hakkında bilgi toplama, casus ve muhbirlerin rolü, sarhoşken ferman göndermemek, elçiler; sonraki fasıllar Bâtınîler ve isyan; üslup: talimatla hikâye arasında gidip gelir. Ek kısımları kütüphaneci Muhammed Mağribî'ye bağlayan görüş tartışmalıdır (Khismatulin / Yavari).
+#   Louise Marlow, «Niẓām al-Mulk's Siyar al-mulūk in Early Persian Prose»: Nizâmülmülk 408–485 / 1018–1092; Melikşah 479/1086'da yönetim üzerine risaleler istedi; 39 fasıl 479–484 arası; 484/1091'de gözden geçirip 11 fasıl ekledi.
+#   TDV İA «Siyâsetnâme»: Nizâmülmülk'ün Farsça eseri, Siyerü'l-mülûk adıyla da bilinir; Melikşah'ın isteğiyle; TDV fasıl sayısını 51 verir (Iranica ve Marlow: 39 + 11 = 50) — metinde «elli» dedik, notta farkı belirttik.
+#   Packhum / al-islam.org: Nizâmülmülk 485/1092'de, çoğu rivayete göre bir İsmâilî fedainin hançeriyle öldürüldü; Bağdat Nizâmiyesi gibi medreseler kurdu. Iranica: Melikşah yaklaşık otuz gün sonra öldü.
+#   Siyâsetnâme'den birebir alıntı yapılmadı; klasik üslup cümleleri bizim örnek cümlelerimizdir. Kişiler kurgudur.
+# Çalıştır: python3 tools/farsca/c1_04.py  →  data/farsca-ders/c1-04.json   ("~" = yarım boşluk)
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import yaz
+
+U = {
+"id": "c1-04",
+"giris": {"baslik": "Vezirin Kitabı", "cumleler": [
+ ["سیاست~نامه را خواجه نظام~الملک برای سلطان ملکشاه نوشت.", "Siyâsatnâme râ Ḫâce Nezâm ol-Molk barâ-ye soltân Malekşâh neveşt.", "Siyâsetnâme'yi Hâce Nizâmülmülk Sultan Melikşah için yazdı."],
+ ["پادشاه باید سخن دادخواهان را خود بشنود.", "Pâdeşâh bâyad soḫan-e dâdḫâhân râ ḫod beşenavad.", "Hükümdar hak arayanların sözünü kendisi dinlemeli."],
+ ["کار را به کاردان باید سپرد.", "Kâr râ be kârdân bâyad sepord.", "İş ehline verilmeli."],
+ ["عامل ستمگر را باید برکنار کرد.", "Âmel-e setamgar râ bâyad barkenâr kard.", "Zalim memur görevden alınmalı."],
+ ["بیداد، آبادانی را به ویرانی می~کشاند.", "Bidâd, âbâdâni râ be virâni mikeşânad.", "Zulüm bayındırlığı yıkıma sürükler."],
+ ["در مستی فرمان دادن نشاید.", "Dar masti farmân dâdan naşâyad.", "Sarhoşken ferman vermek olmaz."]]},
+"gramer": {
+ "baslik": "Gereklilik ve Yaraşırlık: باید، شاید، نشاید",
+ "aciklama": "Siyâsetnâme gibi «hükümdara öğüt» kitapları baştan sona bir <b>gereklilik dili</b>dir: şu yapılmalı, bu olmaz. C1'de modern ve klasik biçimleri birlikte tanımak gerekir. <i>(«Klasik üslup» cümleleri bizim örneklerimizdir.)</i><br><br><b>1. باید:</b> çekimsiz kalır, ardından dilek kipi gelir: <span class='fa'>باید بروی</span>. Geçmişte gereklilik: <span class='fa'>باید می~رفتی</span> (gitmeliydin) ya da <span class='fa'>بایست می~رفت</span>. Edilgen gereklilik idari dilde çok sıktır: <span class='fa'>باید گماشته شود</span> (atanmalı).<br><b>2. می~باید / می~بایست:</b> klasik ve resmî metinlerde <span class='fa'>باید</span>'ın vurgulu biçimi: <span class='fa'>پادشاه را می~باید که …</span> (hükümdara gerekir ki …).<br><b>3. شاید / نشاید — dikkat!</b> Modern dilde <span class='fa'>شاید</span> = «belki». Klasik dilde ise <span class='fa'>شایستن</span> fiilinden «yaraşır, olur, caizdir» demektir; <span class='fa'>نشاید</span> = «yaraşmaz, olmaz». <span class='fa'>شاید</span>'ı eski metinde «belki» diye okumak anlamı tersine çevirebilir.<br><b>4. روا:</b> <span class='fa'>روا بودن</span> (caiz olmak), <span class='fa'>روا نیست</span> (doğru değil, caiz değil), <span class='fa'>روا داشتن</span> (reva görmek): <span class='fa'>ستم بر رعیت روا مدار</span>.<br><b>5. Modern resmî eşdeğerler:</b> <span class='fa'>لازم است</span>، <span class='fa'>ضروری است</span>، <span class='fa'>واجب است</span>، <span class='fa'>ممنوع است</span>.",
+ "tablolar": [
+  {"baslik": "Gerekliliğin dereceleri", "satirlar": [
+   ["Farsça", "Kayıt", "Türkçe"],
+   ["باید + dilek", "genel", "-meli"],
+   ["می~باید / می~بایست", "klasik, resmî", "gerekir ki"],
+   ["باید + edilgen", "idari", "-ılmalı"],
+   ["شاید (klasik)", "klasik", "yaraşır, olur"],
+   ["نشاید", "klasik", "olmaz, yaraşmaz"],
+   ["روا نیست", "resmî, edebî", "caiz değil"]],
+   "renk": ["o", "", ""]},
+  {"baslik": "«شاید» iki çağda", "satirlar": [
+   ["Cümle", "Modern okuma", "Klasik okuma"],
+   ["شاید رفتن", "belki gitmek (anlamsız)", "gitmek yaraşır"],
+   ["نشاید گفتن", "—", "söylemek olmaz"],
+   ["شاید بیاید", "belki gelir", "(modern)"]],
+   "renk": ["o", "", ""]}],
+ "kartBaslik": "Gereklilik Kalıpları (dokun, dinle)",
+ "kartlar": [
+  ["باید گماشته شود", "atanmalı", "باید گماشته شود"],
+  ["می~باید که", "gerekir ki", "می باید که"],
+  ["نشاید", "olmaz, yaraşmaz", "نشاید"],
+  ["روا نیست", "caiz değil", "روا نیست"],
+  ["روا مدار", "reva görme", "روا مدار"],
+  ["بایست می~رفت", "gitmesi gerekirdi", "بایست می رفت"],
+  ["لازم است", "gereklidir", "لازم است"]],
+ "notlar": [
+  "<b>Eser:</b> Nizâmülmülk (408–485 / 1018–1092), Sultan Melikşah'ın 479/1086'da yönetim üzerine risaleler istemesi üzerine ilk 39 faslı yazdı; 484/1091'de metni gözden geçirip 11 fasıl daha ekledi (Iranica; Marlow). Eser Siyerü'l-mülûk adıyla da bilinir. TDV İA fasıl sayısını 51 olarak verir.",
+  "<b>Konular:</b> Zulmü gidermek için divan kurmak ve adalet; vergi; vezirlerin işlerinin sürekli denetlenmesi; köylünün refahı; kadı, vali ve vergi memurlarından haber almak; casus ve muhbirler; sarhoşken ferman göndermemek; elçiler. Son fasıllar Bâtınî hareketin tehlikesi üzerinedir (Iranica).",
+  "<b>Akıbet:</b> Nizâmülmülk 485/1092'de, çoğu rivayete göre bir İsmâilî fedainin hançeriyle öldürüldü; Melikşah yaklaşık otuz gün sonra vefat etti. Bağdat Nizâmiyesi başta olmak üzere kurduğu medreselerle de tanınır."],
+ "ornekler": [
+  ["پادشاه را می~باید که هفته~ای دو روز به دادخواهی بنشیند. (klasik üslup — örnek)", "Pâdeşâh râ mibâyad ke hafte-i do ruz be dâdḫâhi beneşinad.", "Hükümdarın haftada iki gün dava dinlemeye oturması gerekir."],
+  ["در مستی فرمان نشاید داد. (örnek)", "Dar masti farmân naşâyad dâd.", "Sarhoşken ferman verilmez."],
+  ["ستم بر رعیت روا مدار. (örnek)", "Setam bar ra'iyyat ravâ madâr.", "Halka zulmü reva görme."],
+  ["کارگزاران باید از میان کاردانان گماشته شوند.", "Kârgozârân bâyad az miyân-e kârdânân gomâşte şavand.", "Görevliler ehil kişiler arasından atanmalı."],
+  ["وزیر ناکاردان را می~بایست زودتر عزل می~کردند.", "Vazir-e nâkârdân râ mibâyest zudtar azl mikardand.", "Beceriksiz veziri daha önce azletmeleri gerekirdi."],
+  ["سلطان از جاسوسان خبر کارگزاران را می~گرفت.", "Soltân az jâsusân ḫabar-e kârgozârân râ migereft.", "Sultan görevlilerin haberini casuslardan alırdı."],
+  ["دادگر کسی است که حق ضعیف را از قوی بگیرد.", "Dâdgar kasi ast ke haqq-e za'if râ az qavi begirad.", "Adil, zayıfın hakkını güçlüden alandır."],
+  ["اقطاع~دار حق نداشت بیش از سهم خود از رعیت بگیرد.", "Eqtâ'dâr haqq nadâşt biş az sahm-e ḫod az ra'iyyat begirad.", "İkta sahibinin halktan payından fazlasını almaya hakkı yoktu."],
+  ["با تدبیر وزیر، ویرانی~ها به آبادانی بدل شد.", "Bâ tadbir-e vazir, virânihâ be âbâdâni badal şod.", "Vezirin tedbiriyle yıkıntılar bayındırlığa dönüştü."],
+  ["امروز به~جای دیوان مظالم، دادگستری داریم.", "Emruz be-jâ-ye divân-e mazâlem, dâdgostari dârim.", "Bugün mezâlim divanı yerine adliyemiz var."]]},
+"bosluk": [
+ {"s": "پادشاه ___ سخن دادخواهان را خود بشنود.", "c": ["باید", "شاید", "نباید"], "d": 0, "tr": "Hükümdar hak arayanların sözünü kendisi dinlemeli."},
+ {"s": "در مستی فرمان دادن ___.", "c": ["نشاید", "شاید", "باید"], "d": 0, "tr": "Sarhoşken ferman vermek olmaz."},
+ {"s": "ستم بر رعیت ___ مدار.", "c": ["روا", "رها", "رسا"], "d": 0, "tr": "Halka zulmü reva görme."},
+ {"s": "کارگزاران باید از میان کاردانان گماشته ___.", "c": ["شوند", "کنند", "دارند"], "d": 0, "tr": "Görevliler ehil kişiler arasından atanmalı."},
+ {"s": "عامل ستمگر را باید ___ کرد.", "c": ["برکنار", "آبادان", "دادگر"], "d": 0, "tr": "Zalim memur görevden alınmalı."},
+ {"s": "بیداد، آبادانی را به ___ می~کشاند.", "c": ["ویرانی", "تدبیر", "وزارت"], "d": 0, "tr": "Zulüm bayındırlığı yıkıma sürükler."},
+ {"s": "وزیر ناکاردان را ___ زودتر عزل می~کردند.", "c": ["می~بایست", "می~شاید", "بشاید"], "d": 0, "tr": "Beceriksiz veziri daha önce azletmeleri gerekirdi."},
+ {"s": "سلطان از ___ خبر کارگزاران را می~گرفت.", "c": ["جاسوسان", "اقطاع~ها", "ویرانی~ها"], "d": 0, "tr": "Sultan görevlilerin haberini casuslardan alırdı."}],
+"secim": [
+ {"c": ["نشاید = olmaz, yaraşmaz", "نشاید = belki değil"], "d": 0, "neden": "Klasik شایستن"},
+ {"c": ["باید گماشته شود.", "باید گماشته می~شود."], "d": 0, "neden": "باید + dilek kipi"},
+ {"c": ["باید می~رفتی (gitmeliydin)", "باید رفتی (gitmeliydin)"], "d": 0, "neden": "Geçmişte gereklilik"},
+ {"c": ["ستم روا نیست.", "ستم روا نیستند."], "d": 0, "neden": "روا نیست"},
+ {"c": ["سیاست~نامه را برای ملکشاه نوشت.", "سیاست~نامه را برای البارسلان در جوانی نوشت."], "d": 0, "neden": "Melikşah için"},
+ {"c": ["نخست سی و نه فصل، سپس یازده فصل دیگر.", "یکباره صد فصل نوشت."], "d": 0, "neden": "39 + 11"},
+ {"c": ["کار را به کاردان باید سپرد.", "کار را به ناکاردان باید سپرد."], "d": 0, "neden": "Ehliyet"},
+ {"c": ["پادشاه را می~باید که دادگر باشد.", "پادشاه را می~باید که دادگر است."], "d": 0, "neden": "می~باید که + dilek kipi"}],
+"diyaloglar": [
+ {"baslik": "Hukuk Ödevi (Sepîde ve Emre)", "durum": "Sepîde idare hukuku dersi için Siyâsetnâme ile bugünkü şikâyet kurumlarını karşılaştıran bir ödev yazıyor.",
+  "kisiler": {"Sepîde": 2, "Emre": 3}, "satirlar": [
+  ["Sepîde", "امره، استاد حقوق اداری گفته دربارهٔ سیاست~نامه بنویسیم. تو ادبیات می~خوانی؛ کمکم می~کنی؟", "Emre, ostâd-e hoquq-e edâri gofte darbâre-ye Siyâsatnâme benevisim. To adabiyyât miḫâni; komakam mikoni?", "Emre, idare hukuku hocası Siyâsetnâme hakkında yazmamızı istedi. Sen edebiyat okuyorsun; yardım eder misin?"],
+  ["Emre", "حتماً. اول بدان که نویسنده~اش خواجه نظام~الملک است، وزیر آلب~ارسلان و ملکشاه.", "Hatman. Avval bedân ke nevisande-aş Ḫâce Nezâm ol-Molk ast, vazir-e Âlb Arslân va Malekşâh.", "Tabii. Önce şunu bil: Yazarı Alparslan ve Melikşah'ın veziri Hâce Nizâmülmülk."],
+  ["Sepîde", "سی سال وزارت کرد، نه؟ پس از تجربه حرف می~زند.", "Si sâl vezârat kard, na? Pas az tajrebe harf mizanad.", "Otuz yıl vezirlik yaptı, değil mi? Demek tecrübeden konuşuyor."],
+  ["Emre", "بله. ملکشاه از چند نفر خواست دربارهٔ کشورداری بنویسند؛ نوشتهٔ او پسندیده شد.", "Bale. Malekşâh az çand nafar ḫâst darbâre-ye keşvardâri benevisand; neveşte-ye u pasandide şod.", "Evet. Melikşah birkaç kişiden devlet yönetimi hakkında yazmalarını istedi; onunki beğenildi."],
+  ["Sepîde", "برای من مهم~ترین بخش، دیوان مظالم است. پادشاه خودش شکایت مردم را می~شنید؟", "Barâ-ye man mohemtarin baḫş, divân-e mazâlem ast. Pâdeşâh ḫodaş şekâyat-e mardom râ mişenid?", "Benim için en önemli kısım mezâlim divanı. Hükümdar halkın şikâyetini kendisi mi dinlerdi?"],
+  ["Emre", "یکی از نخستین فصل~ها همین است: نشستن برای رفع ستم و دادگری.", "Yeki az noḫostin faslhâ hamin ast: neşastan barâ-ye raf'-e setam va dâdgari.", "İlk fasıllardan biri tam bu: zulmü gidermek ve adalet için oturmak."],
+  ["Sepîde", "این شبیه دادخواهی امروز است؛ یا حتی بازرس کل کشور.", "In şabih-e dâdḫâhi-ye emruz ast; yâ hattâ bâzras-e koll-e keşvar.", "Bu bugünkü hak arama yollarına benziyor; hatta Kamu Denetçiliğine."],
+  ["Emre", "و فصل~هایی هم دربارهٔ نظارت بر کارگزاران دارد: قاضی، والی، عامل خراج.", "Va faslhâyi ham darbâre-ye nezârat bar kârgozârân dârad: qâzi, vâli, âmel-e ḫarâj.", "Görevlilerin denetimi hakkında da fasılları var: kadı, vali, vergi memuru."],
+  ["Sepîde", "با جاسوس؟ این که با حقوق امروز جور درنمی~آید!", "Bâ jâsus? In ke bâ hoquq-e emruz jur darnemiâyad!", "Casusla mı? Bu bugünkü hukukla bağdaşmaz ki!"],
+  ["Emre", "درست است. ولی هدفش این بود که ستمگر پنهان نماند. باید زمانه~اش را هم در نظر گرفت.", "Dorost ast. Vali hadafaş in bud ke setamgar penhân namânad. Bâyad zamâne-aş râ ham dar nazar gereft.", "Doğru. Ama amacı zalimin gizli kalmamasıydı. Çağını da göz önüne almak gerek."],
+  ["Sepîde", "یک جمله~ات را می~خواهم بنویسم: «در مستی فرمان نشاید داد». منبعش؟", "Yek comle-at râ miḫâham benevisam: «dar masti farmân naşâyad dâd». Manba'aş?", "Bir cümleni yazmak istiyorum: «Sarhoşken ferman verilmez.» Kaynağı?"],
+  ["Emre", "آن جمله را من به سبک کتاب ساختم! مضمونش در کتاب هست، ولی عین عبارت را باید از متن پیدا کنی.", "Ân comle râ man be sabk-e ketâb sâḫtam! Mazmunaş dar ketâb hast, vali eyn-e ebârat râ bâyad az matn peydâ koni.", "O cümleyi ben kitabın üslubunda kurdum! Konusu kitapta var ama aynı ibareyi metinden bulmalısın."],
+  ["Sepîde", "و اینجا «نشاید» یعنی «شاید نه»؟", "Va injâ «naşâyad» ya'ni «şâyad na»?", "Burada «neşâyed» «belki değil» mi demek?"],
+  ["Emre", "نه! یعنی «روا نیست». این شاید کهن است، نه شاید امروزی.", "Na! Ya'ni «ravâ nist». In şâyad-e kohan ast, na şâyad-e emruzi.", "Hayır! «Caiz değil» demek. Bu eski şâyed, bugünkü şâyed değil."]]},
+ {"baslik": "Belediyede (Sepîde ve Bay Nâder)", "durum": "Sepîde, belediyede çalışan dayısı Bay Nâder'e ödevini anlatıyor.",
+  "kisiler": {"Sepîde": 2, "Bay Nâder": 1}, "satirlar": [
+  ["Sepîde", "دایی، شما در شهرداری کار می~کنید. شکایت مردم به دست چه کسی می~رسد؟", "Dâyi, şomâ dar şahrdâri kâr mikonid. Şekâyat-e mardom be dast-e çe kasi miresad?", "Dayı, siz belediyede çalışıyorsunuz. Halkın şikâyeti kimin eline ulaşır?"],
+  ["Bay Nâder", "سامانه داریم؛ مردم آنلاین ثبت می~کنند و ما باید در مهلت معین جواب بدهیم.", "Sâmâne dârim; mardom ânlâyn sabt mikonand va mâ bâyad dar mohlat-e mo'ayyan javâb bedahim.", "Bir sistemimiz var; insanlar çevrimiçi kaydediyor, biz de belli sürede cevap vermek zorundayız."],
+  ["Sepîde", "نظام~الملک می~گفت پادشاه باید خودش دادخواهان را بشنود.", "Nezâm ol-Molk miguft pâdeşâh bâyad ḫodaş dâdḫâhân râ beşenavad.", "Nizâmülmülk hükümdarın hak arayanları kendisinin dinlemesi gerektiğini söylerdi."],
+  ["Bay Nâder", "(می~خندد) اگر شهردار ما خودش همه را بشنود، شهر می~ماند بی~شهردار!", "(Mi-ḫandad) Agar şahrdâr-e mâ ḫodaş hame râ beşenavad, şahr mimânad bişahrdâr!", "(Güler) Bizim belediye başkanı herkesi kendisi dinlerse şehir başkansız kalır!"],
+  ["Sepîde", "ولی روحش مهم است: صدای ضعیف باید به بالا برسد.", "Vali ruhaş mohem ast: sedâ-ye za'if bâyad be bâlâ beresad.", "Ama ruhu önemli: Zayıfın sesi yukarı ulaşmalı."],
+  ["Bay Nâder", "قبول. یک بار کارگزاری ناکاردان داشتیم؛ شکایت~ها که جمع شد، برکنار شد.", "Qabul. Yek bâr kârgozâri nâkârdân dâştim; şekâyathâ ke jam' şod, barkenâr şod.", "Kabul. Bir kere beceriksiz bir görevlimiz vardı; şikâyetler birikince görevden alındı."],
+  ["Sepîde", "در کتاب هم آمده که کار را باید به کاردان سپرد.", "Dar ketâb ham âmade ke kâr râ bâyad be kârdân sepord.", "Kitapta da işin ehline verilmesi gerektiği geçiyor."],
+  ["Bay Nâder", "این را در اداره همه می~دانند؛ ولی گماشتن آدم کاردان سخت~تر از دانستنش است.", "In râ dar edâre hame midânand; vali gomâştan-e âdam-e kârdân saḫttar az dânestanaş ast.", "Bunu dairede herkes bilir; ama ehil kişiyi atamak bilmekten zordur."],
+  ["Sepîde", "چرا؟", "Çerâ?", "Neden?"],
+  ["Bay Nâder", "چون هر کس آشنایی دارد! نظام~الملک هم لابد با همین درگیر بوده.", "Çon har kas âşnâyi dârad! Nezâm ol-Molk ham lâbod bâ hamin dargir bude.", "Çünkü herkesin bir tanıdığı var! Nizâmülmülk de herhalde bununla uğraşmıştır."],
+  ["Sepîde", "در کتابش از نظارت بر وزیران هم گفته؛ حتی بر خود وزیر!", "Dar ketâbaş az nezârat bar vazirân ham gofte; hattâ bar ḫod-e vazir!", "Kitabında vezirlerin denetiminden de söz etmiş; vezirin kendisinin bile!"],
+  ["Bay Nâder", "وزیری که می~نویسد وزیر را باید پایید؟ این دادگری است.", "Vaziri ke minevisad vazir râ bâyad pâyid? In dâdgari ast.", "Vezirin gözetlenmesi gerektiğini yazan bir vezir mi? Adalet budur."],
+  ["Sepîde", "پس عنوان مقاله~ام را پیدا کردم: «از دیوان مظالم تا سامانهٔ شکایت».", "Pas onvân-e maqâle-am râ peydâ kardam: «Az divân-e mazâlem tâ sâmâne-ye şekâyat».", "O zaman makalemin başlığını buldum: «Mezâlim Divanından Şikâyet Sistemine»."],
+  ["Bay Nâder", "عالی است؛ فقط یادت باشد سامانهٔ ما هنوز به پای آن دیوان نرسیده!", "Âli ast; faqat yâdat bâşad sâmâne-ye mâ hanuz be pâ-ye ân divân naraside!", "Harika; yalnız unutma, bizim sistem henüz o divanın seviyesine ulaşmadı!"]]}],
+"esle": [
+ ["vezirlik", "وزارت"],
+ ["zalim", "ستمگر"],
+ ["görevden almak", "برکنار کردن"],
+ ["ehil, işbilir", "کاردان"],
+ ["bayındırlık", "آبادانی"],
+ ["adil", "دادگر"]],
+"okuma": {"baslik": "سیاست~نامه: کتابی برای سلطان", "baslikTr": "Siyâsetnâme: Bir Sultan İçin Kitap", "paragraflar": [
+ ["خواجه نظام~الملک طوسی نزدیک به سی سال وزارت سلجوقیان را بر عهده داشت؛ نخست وزیر آلب~ارسلان بود و سپس وزیر ملکشاه. به گفتهٔ پژوهشگران، ملکشاه در سال ۴۷۹ هجری از چند تن از دانشمندان و دبیران خواست که دربارهٔ آیین کشورداری کتابی بنویسند. نوشتهٔ نظام~الملک پسندیده شد. او نخست سی و نه فصل نوشت و در سال ۴۸۴ آن را بازنگری کرد و یازده فصل دیگر افزود؛ کتاب را سیاست~نامه یا سیرالملوک می~نامند.",
+  "Hâce Nizâmülmülk-i Tûsî otuz yıla yakın Selçuklu vezirliğini üstlendi; önce Alparslan'ın, sonra Melikşah'ın veziriydi. Araştırmacılara göre Melikşah 479 yılında bazı âlim ve kâtiplerden devlet yönetimi üzerine bir kitap yazmalarını istedi. Nizâmülmülk'ün yazdığı beğenildi. Önce otuz dokuz fasıl yazdı, 484'te metni gözden geçirip on bir fasıl daha ekledi; kitaba Siyâsetnâme ya da Siyerü'l-mülûk denir."],
+ ["محور کتاب، دادگری است. یکی از نخستین فصل~ها دربارهٔ نشستن پادشاه برای رفع ستم و شنیدن دادخواهان است. فصل~های دیگر از خراج و حال رعیت، نظارت دائمی بر کار وزیران، گرفتن خبر از قاضیان و والیان و عاملان، نقش جاسوسان و خبرگیران، رفتار با فرستادگان، و پرهیز از فرمان دادن در حال مستی سخن می~گویند. پیام اصلی روشن است: بیداد کارگزاران، آبادانی کشور را به ویرانی می~کشاند و ستمگر را باید شناخت و برکنار کرد.",
+  "Kitabın ekseni adalettir. İlk fasıllardan biri hükümdarın zulmü gidermek ve hak arayanları dinlemek için oturması hakkındadır. Diğer fasıllar vergiden ve halkın durumundan, vezirlerin işinin sürekli denetiminden, kadılar, valiler ve memurlardan haber almaktan, casus ve muhbirlerin rolünden, elçilere davranıştan ve sarhoşken ferman vermekten kaçınmaktan söz eder. Ana mesaj açıktır: Görevlilerin zulmü ülkenin bayındırlığını yıkıma sürükler; zalim tanınmalı ve görevden alınmalıdır."],
+ ["سیاست~نامه میان دستور به سلطان و حکایت~های تاریخی رفت~وآمد می~کند؛ ویژگی~ای که در «آینه~های شهریاری» رایج است. فصل~های پایانی بیشتر از خطر جنبش~های باطنی و شورش سخن می~گویند و نگرانی وزیر را از آیندهٔ دولت نشان می~دهند. این نگرانی بی~جا نبود: نظام~الملک در سال ۴۸۵، به روایت بیشتر منابع، به دست یک فدایی اسماعیلی کشته شد و ملکشاه حدود سی روز پس از او درگذشت. امروز هم دانشجویان حقوق و سیاست، این کتاب را برای فهم پیشینهٔ نظارت و دادخواهی می~خوانند. البته خوانندهٔ امروز باید به یاد داشته باشد که این کتاب برای یک سلطان نوشته شده، نه برای یک جامعهٔ قانون~مدار؛ ارزشش در پرسش~هایی است که طرح می~کند، نه در همهٔ پاسخ~هایش.",
+  "Siyâsetnâme sultana talimatla tarihî hikâyeler arasında gidip gelir; bu, «hükümdar aynaları»nda yaygın bir özelliktir. Son fasıllar daha çok Bâtınî hareketlerin ve isyanın tehlikesinden söz eder ve vezirin devletin geleceğine dair kaygısını gösterir. Bu kaygı yersiz değildi: Nizâmülmülk 485 yılında, kaynakların çoğuna göre bir İsmâilî fedainin eliyle öldürüldü; Melikşah da ondan yaklaşık otuz gün sonra öldü. Bugün de hukuk ve siyaset öğrencileri bu kitabı denetim ve hak aramanın geçmişini anlamak için okur. Elbette bugünün okuru bu kitabın hukuk devleti olan bir toplum için değil, bir sultan için yazıldığını hatırlamalıdır; değeri bütün cevaplarında değil, ortaya koyduğu sorulardadır."]],
+ "sorular": [
+  {"s": "نظام~الملک وزیر کدام سلطان~ها بود؟", "tr": "Nizâmülmülk hangi sultanların veziriydi?", "c": ["آلب~ارسلان و ملکشاه", "محمود غزنوی", "سنجر و طغرل"], "d": 0},
+  {"s": "کتاب نخست چند فصل داشت؟", "tr": "Kitap önce kaç fasıldı?", "c": ["سی و نه", "یازده", "صد"], "d": 0},
+  {"s": "محور کتاب چیست؟", "tr": "Kitabın ekseni nedir?", "c": ["دادگری", "شعر", "پزشکی"], "d": 0},
+  {"s": "فصل~های پایانی بیشتر دربارهٔ چیست؟", "tr": "Son fasıllar daha çok ne hakkındadır?", "c": ["خطر جنبش~های باطنی و شورش", "آداب غذا خوردن", "شکار"], "d": 0},
+  {"s": "نظام~الملک در چه سالی کشته شد؟", "tr": "Nizâmülmülk hangi yılda öldürüldü?", "c": ["۴۸۵", "۴۷۵", "۵۰۰"], "d": 0}]},
+"kur": [
+ {"tr": "İş ehline verilmeli.", "parca": ["کار را", "به کاردان", "باید", "سپرد."], "sahte": ["ناکاردان", "شاید"]},
+ {"tr": "Zalim memur görevden alınmalı.", "parca": ["عامل", "ستمگر را", "باید", "برکنار کرد."], "sahte": ["دادگر را", "گماشت."]},
+ {"tr": "Sarhoşken ferman verilmez.", "parca": ["در مستی", "فرمان", "نشاید", "داد."], "sahte": ["شاید", "گرفت."]},
+ {"tr": "Vezirin tedbiriyle yıkıntılar bayındırlığa dönüştü.", "parca": ["با تدبیر وزیر،", "ویرانی~ها", "به آبادانی", "بدل شد."], "sahte": ["به ویرانی", "بیداد"]}],
+"kelimeler": [
+ {"k": "وزارت", "ok": "vezârat", "t": "isim", "tr": "vezirlik; bakanlık", "tanim": "مقام وزیر؛ در دولت امروز، دستگاهی که یک بخش از کار کشور را اداره می~کند.", "tanimTr": "Vezirin makamı; bugünkü devlette ülkenin bir işini yöneten kurum.", "ornek": "او در وزارت آموزش کار می~کند.", "ornekOk": "U dar vezârat-e âmuzeş kâr mikonad.", "ornekTr": "Eğitim bakanlığında çalışıyor.", "bicim": ["وزارت", "وزارتِ"]},
+ {"k": "رعیت", "ok": "ra'iyyat", "t": "isim", "tr": "reaya, halk; köylü", "tanim": "در متن~های کهن، مردم زیر فرمان پادشاه، به~ویژه کشاورزان.", "tanimTr": "Eski metinlerde hükümdarın yönetimindeki halk, özellikle çiftçiler.", "ornek": "پادشاه دادگر، رعیت را آسوده نگه می~دارد.", "ornekOk": "Pâdeşâh-e dâdgar, ra'iyyat râ âsude negah midârad.", "ornekTr": "Adil hükümdar halkı huzurlu tutar."},
+ {"k": "ستمگر", "ok": "setamgar", "t": "sıfat/isim", "tr": "zalim", "tanim": "کسی که بر دیگران ستم می~کند.", "tanimTr": "Başkalarına zulmeden kişi.", "ornek": "تاریخ نام ستمگران را به نیکی یاد نمی~کند.", "ornekOk": "Târiḫ nâm-e setamgarân râ be niki yâd nemikonad.", "ornekTr": "Tarih zalimlerin adını iyilikle anmaz.", "bicim": ["ستمگر", "ستمگران"]},
+ {"k": "دادخواهی", "ok": "dâdḫâhi", "t": "isim", "tr": "hak arama, şikâyet", "tanim": "درخواست رسیدگی و گرفتن حق از مقام قضایی یا فرمانروا.", "tanimTr": "Yargı makamından ya da yöneticiden inceleme ve hak talep etme.", "ornek": "روستاییان برای دادخواهی به شهر رفتند.", "ornekOk": "Rustâyiyân barâ-ye dâdḫâhi be şahr raftand.", "ornekTr": "Köylüler hak aramak için şehre gitti.", "bicim": ["دادخواهی", "دادخواه", "دادخواهان"]},
+ {"k": "مظالم", "ok": "mazâlem", "t": "isim", "tr": "mezâlim (zulüm davaları)", "tanim": "جمع مظلمه؛ ستم~ها؛ دیوان مظالم جایی بود که فرمانروا به شکایت از ستم کارگزاران رسیدگی می~کرد.", "tanimTr": "Mazlemenin çoğulu; zulümler; mezâlim divanı yöneticinin görevlilerin zulmüne dair şikâyetlere baktığı yerdi.", "ornek": "خلیفه خود در دیوان مظالم می~نشست.", "ornekOk": "Ḫalife ḫod dar divân-e mazâlem mineşast.", "ornekTr": "Halife mezâlim divanında bizzat otururdu."},
+ {"k": "جاسوس", "ok": "jâsus", "t": "isim", "tr": "casus", "tanim": "کسی که پنهانی خبر جمع می~کند و به دیگری می~رساند.", "tanimTr": "Gizlice haber toplayıp başkasına ileten kişi.", "ornek": "جاسوس را در مرز دستگیر کردند.", "ornekOk": "Jâsus râ dar marz dastgir kardand.", "ornekTr": "Casusu sınırda yakaladılar.", "bicim": ["جاسوس", "جاسوسان"]},
+ {"k": "گماشتن", "ok": "gomâştan", "t": "fiil", "tr": "atamak, görevlendirmek", "tanim": "کسی را بر کاری قرار دادن.", "tanimTr": "Birini bir işin başına koymak.", "ornek": "نگهبانی بر در گماشتند.", "ornekOk": "Negahbâni bar dar gomâştand.", "ornekTr": "Kapıya bir bekçi koydular.", "bicim": ["گماشتن", "گماشته", "گماشتند"]},
+ {"k": "برکنار", "ok": "barkenâr", "t": "sıfat", "tr": "görevden alınmış, azledilmiş", "tanim": "دور شده از مقام یا کار؛ برکنار کردن یعنی کسی را از مقامش برداشتن.", "tanimTr": "Makamından ya da işinden uzaklaştırılmış; barkenâr kardan birini makamından almaktır.", "ornek": "مدیر به دلیل فساد برکنار شد.", "ornekOk": "Modir be dalil-e fesâd barkenâr şod.", "ornekTr": "Müdür yolsuzluk nedeniyle görevden alındı."},
+ {"k": "عزل", "ok": "azl", "t": "isim", "tr": "azil", "tanim": "برداشتن کسی از مقام و کارش.", "tanimTr": "Birini makamından ve işinden alma.", "ornek": "عزل وزیر، همه را شگفت~زده کرد.", "ornekOk": "Azl-e vazir, hame râ şegeftzade kard.", "ornekTr": "Vezirin azli herkesi şaşırttı."},
+ {"k": "فرمان", "ok": "farmân", "t": "isim", "tr": "ferman, emir", "tanim": "دستوری که از سوی پادشاه یا مقام بالا صادر می~شود.", "tanimTr": "Hükümdar ya da üst makam tarafından çıkarılan emir.", "ornek": "فرمان آزادی زندانیان صادر شد.", "ornekOk": "Farmân-e âzâdi-ye zendâniyân sâder şod.", "ornekTr": "Mahpusların serbest bırakılma fermanı çıktı."},
+ {"k": "کاردان", "ok": "kârdân", "t": "sıfat", "tr": "ehil, işbilir", "tanim": "کسی که کار را خوب می~شناسد و از عهدهٔ آن برمی~آید.", "tanimTr": "İşi iyi bilen ve altından kalkabilen kişi.", "ornek": "برای این پروژه مهندسی کاردان لازم است.", "ornekOk": "Barâ-ye in poroje mohandesi kârdân lâzem ast.", "ornekTr": "Bu proje için işbilir bir mühendis gerekli.", "bicim": ["کاردان", "کاردانان", "ناکاردان"]},
+ {"k": "کارگزار", "ok": "kârgozâr", "t": "isim", "tr": "görevli, memur; (borsa) aracı", "tanim": "کسی که از سوی دولت یا کسی دیگر کاری را انجام می~دهد.", "tanimTr": "Devlet ya da başkası adına bir işi yürüten kişi.", "ornek": "کارگزاران دولت باید پاسخ~گو باشند.", "ornekOk": "Kârgozârân-e dowlat bâyad pâsoḫgu bâşand.", "ornekTr": "Devlet görevlileri hesap verebilir olmalı.", "bicim": ["کارگزار", "کارگزاران", "کارگزاری"]},
+ {"k": "اقطاع", "ok": "eqtâ'", "t": "isim", "tr": "ikta", "tanim": "در دوره~های کهن، واگذاری درآمد زمینی به سپاهی یا کارگزار در برابر خدمت.", "tanimTr": "Eski dönemlerde bir toprağın gelirinin hizmet karşılığı askere ya da görevliye verilmesi.", "ornek": "سلجوقیان نظام اقطاع را گسترش دادند.", "ornekOk": "Saljuqiyân nezâm-e eqtâ' râ gostareş dâdand.", "ornekTr": "Selçuklular ikta sistemini yaydı.", "bicim": ["اقطاع", "اقطاع~دار"]},
+ {"k": "آبادانی", "ok": "âbâdâni", "t": "isim", "tr": "bayındırlık, mamurluk", "tanim": "آباد بودن سرزمین؛ رونق کشاورزی و ساختمان و زندگی.", "tanimTr": "Bir yurdun mamur olması; tarımın, yapının ve hayatın canlılığı.", "ornek": "آب، رمز آبادانی این دشت است.", "ornekOk": "Âb, ramz-e âbâdâni-ye in daşt ast.", "ornekTr": "Su bu ovanın bayındırlığının sırrıdır."},
+ {"k": "ویرانی", "ok": "virâni", "t": "isim", "tr": "yıkım, harabelik", "tanim": "خراب شدن و از میان رفتن آبادی.", "tanimTr": "Bayındırlığın bozulması ve yok olması.", "ornek": "زلزله ویرانی بسیاری به بار آورد.", "ornekOk": "Zelzele virâni-ye besyâri be bâr âvard.", "ornekTr": "Deprem büyük yıkıma yol açtı.", "bicim": ["ویرانی", "ویرانی~ها"]},
+ {"k": "تدبیر", "ok": "tadbir", "t": "isim", "tr": "tedbir; akıllıca yönetim", "tanim": "اندیشیدن و چاره~جویی برای اداره کردن کاری.", "tanimTr": "Bir işi yönetmek için düşünme ve çare arama.", "ornek": "با تدبیر، بحران را پشت سر گذاشتند.", "ornekOk": "Bâ tadbir, bohrân râ poşt-e sar gozâştand.", "ornekTr": "Tedbirle krizi atlattılar."},
+ {"k": "سلطان", "ok": "soltân", "t": "isim", "tr": "sultan", "tanim": "عنوان فرمانروایان در برخی دولت~های اسلامی، مانند غزنویان و سلجوقیان و عثمانیان.", "tanimTr": "Gazneliler, Selçuklular ve Osmanlılar gibi bazı İslam devletlerinde hükümdar unvanı.", "ornek": "سلطان سنجر آخرین سلطان بزرگ سلجوقی بود.", "ornekOk": "Soltân Sanjar âḫarin soltân-e bozorg-e Saljuqi bud.", "ornekTr": "Sultan Sencer son büyük Selçuklu sultanıydı."},
+ {"k": "بیداد", "ok": "bidâd", "t": "isim", "tr": "zulüm, haksızlık", "tanim": "نبودِ داد؛ ستم و ظلم.", "tanimTr": "Adaletin yokluğu; zulüm.", "ornek": "مردم از بیداد حاکم به ستوه آمدند.", "ornekOk": "Mardom az bidâd-e hâkem be sotuh âmadand.", "ornekTr": "Halk valinin zulmünden bezdi."},
+ {"k": "دادگر", "ok": "dâdgar", "t": "sıfat/isim", "tr": "adil", "tanim": "کسی که داد می~کند و حق هر کس را می~دهد.", "tanimTr": "Adaletle davranan, herkesin hakkını veren kişi.", "ornek": "انوشیروان را در ادب فارسی پادشاهی دادگر می~دانند.", "ornekOk": "Anuşirvân râ dar adab-e fârsi pâdeşâhi dâdgar midânand.", "ornekTr": "Fars edebiyatında Nûşirevân adil bir hükümdar sayılır.", "bicim": ["دادگر", "دادگری"]},
+ {"k": "دادگستری", "ok": "dâdgostari", "t": "isim", "tr": "adliye, adalet", "tanim": "دستگاه قضایی کشور؛ در اصل یعنی گستردن داد.", "tanimTr": "Ülkenin yargı teşkilatı; aslında «adaleti yaymak».", "ornek": "پرونده~اش را به دادگستری بردند.", "ornekOk": "Parvande-aş râ be dâdgostari bordand.", "ornekTr": "Dosyasını adliyeye götürdüler."}],
+"hikaye": {"baslik": "از دیوان مظالم تا سامانهٔ شکایت", "baslikTr": "Mezâlim Divanından Şikâyet Sistemine", "paragraflar": [
+ ["استاد حقوق اداری به دانشجویانش گفت: «هر کدام یک متن کهن پیدا کنید و آن را با نهادهای امروز بسنجید.» سپیده بی~درنگ به سیاست~نامه فکر کرد؛ کتابی که خواجه نظام~الملک، وزیر سلجوقیان، برای سلطان ملکشاه نوشته بود. او شنیده بود که در این کتاب، پادشاه باید خودش سخن دادخواهان را بشنود. این برای دانشجوی حقوق، موضوعی شایسته بود.",
+  "İdare hukuku hocası öğrencilerine dedi ki: «Her biriniz eski bir metin bulsun ve onu bugünün kurumlarıyla karşılaştırsın.» Sepîde hemen Siyâsetnâme'yi düşündü; Selçuklu veziri Hâce Nizâmülmülk'ün Sultan Melikşah için yazdığı kitap. Bu kitapta hükümdarın hak arayanların sözünü kendisinin dinlemesi gerektiğini duymuştu. Bu, bir hukuk öğrencisi için layık bir konuydu."],
+ ["امره کمکش کرد. گفت که نظام~الملک نزدیک به سی سال وزارت کرده و کتاب را نخست در سی و نه فصل نوشته و بعد یازده فصل به آن افزوده است. سپیده یادداشت کرد: «محور کتاب، دادگری است.» در یکی از نخستین فصل~ها، پادشاه برای رفع ستم و شنیدن شکایت مردم می~نشیند؛ چیزی شبیه دیوان مظالم که در دولت~های اسلامی شناخته شده بود.",
+  "Emre ona yardım etti. Nizâmülmülk'ün otuz yıla yakın vezirlik yaptığını, kitabı önce otuz dokuz fasıl olarak yazdığını, sonra on bir fasıl eklediğini söyledi. Sepîde not aldı: «Kitabın ekseni adalettir.» İlk fasıllardan birinde hükümdar zulmü gidermek ve halkın şikâyetini dinlemek için oturur; İslam devletlerinde bilinen mezâlim divanına benzer bir şey."],
+ ["سپیده چیزهای دیگری هم پیدا کرد: نظارت بر وزیر و قاضی و والی، خبر گرفتن از کار کارگزاران و صاحبان اقطاع، و حتی نقش جاسوسان. گفت: «این آخری با حقوق امروز جور درنمی~آید.» امره گفت: «درست است؛ ولی هدف نویسنده این بود که ستمگر پنهان نماند. بیداد یک عامل در دهی دورافتاده، اگر به گوش سلطان نرسد، آبادانی را به ویرانی می~کشاند.» سپیده نوشت که باید متن را در زمانهٔ خودش فهمید، بی~آنکه همهٔ ابزارهایش را پذیرفت.",
+  "Sepîde başka şeyler de buldu: vezirin, kadının ve valinin denetimi, görevlilerin ve ikta sahiplerinin işinden haber almak, hatta casusların rolü. «Bu sonuncusu bugünkü hukukla bağdaşmaz» dedi. Emre dedi ki: «Doğru; ama yazarın amacı zalimin gizli kalmamasıydı. Uzak bir köydeki bir memurun zulmü sultanın kulağına ulaşmazsa bayındırlığı yıkıma sürükler.» Sepîde metni kendi çağında anlamak gerektiğini, ama bütün araçlarını kabul etmeden, diye yazdı."],
+ ["یک شب، سپیده جمله~ای در یادداشت~های امره دید: «در مستی فرمان نشاید داد.» خواست آن را میان گیومه بیاورد. امره گفت: «صبر کن! مضمونش در کتاب هست، ولی این عبارت را من ساخته~ام. عین جمله را باید از متن پیدا کنی.» سپیده خندید: «پس درس امانت تو به من هم رسید.» بعد پرسید: «نشاید یعنی شاید نه؟» امره گفت: «نه؛ در متن کهن، شاید یعنی روا است و نشاید یعنی روا نیست.»",
+  "Bir gece Sepîde, Emre'nin notlarında bir cümle gördü: «Sarhoşken ferman verilmez.» Onu tırnak içinde vermek istedi. Emre dedi ki: «Dur! Konusu kitapta var ama bu ibareyi ben kurdum. Aynı cümleyi metinden bulmalısın.» Sepîde güldü: «Demek senin emanet dersin bana da ulaştı.» Sonra sordu: «Neşâyed ‘belki değil’ mi demek?» Emre dedi ki: «Hayır; eski metinde şâyed caizdir, neşâyed caiz değildir demektir.»"],
+ ["آخر هفته، سپیده نزد دایی~اش آقای نادر رفت که در شهرداری کار می~کند. دایی گفت که امروز مردم شکایت~هایشان را در سامانه ثبت می~کنند و اداره باید در مهلت معین پاسخ بدهد. یک بار کارگزاری ناکاردان داشتند که شکایت~ها علیه او جمع شد و سرانجام برکنار شد. سپیده گفت: «پس عزل ستمگر، هنوز هم کار دادگری است.» دایی افزود: «ولی گماشتن آدم کاردان از برکنار کردن ناکاردان سخت~تر است.»",
+  "Hafta sonu Sepîde belediyede çalışan dayısı Bay Nâder'e gitti. Dayısı bugün insanların şikâyetlerini sisteme kaydettiğini, dairenin belli sürede cevap vermek zorunda olduğunu söyledi. Bir keresinde beceriksiz bir görevlileri olmuş, aleyhine şikâyetler birikmiş ve sonunda görevden alınmıştı. Sepîde dedi ki: «Demek zalimin azli hâlâ adaletin işi.» Dayısı ekledi: «Ama ehil kişiyi atamak, beceriksizi görevden almaktan daha zordur.»"],
+ ["سپیده در مقاله~اش به بخش~های پایانی کتاب هم اشاره کرد: فصل~هایی که از ترس شورش و جنبش~های باطنی نوشته شده~اند. نوشت که نگرانی وزیر بی~جا نبود؛ زیرا به روایت بیشتر منابع، نظام~الملک در سال ۴۸۵ به دست یک فدایی اسماعیلی کشته شد و ملکشاه حدود سی روز بعد درگذشت. نوشت: «تدبیر وزیر، دولت را سال~ها نگه داشت، اما او را از خطر نگه نداشت.»",
+  "Sepîde makalesinde kitabın son kısımlarına da değindi: isyan ve Bâtınî hareketler korkusuyla yazılmış fasıllara. Vezirin kaygısının yersiz olmadığını, çünkü kaynakların çoğuna göre Nizâmülmülk'ün 485 yılında bir İsmâilî fedainin elinde öldürüldüğünü ve Melikşah'ın yaklaşık otuz gün sonra vefat ettiğini yazdı. Şöyle yazdı: «Vezirin tedbiri devleti yıllarca ayakta tuttu ama onu tehlikeden koruyamadı.»"],
+ ["در پایان، سپیده مقایسه~ای ساده کشید: در یک ستون، دیوان مظالم و سلطانی که خود دادخواهان را می~شنود؛ در ستون دیگر، دادگستری و سامانهٔ شکایت و بازرسی. زیر جدول نوشت: «ابزارها عوض شده~اند، اما پرسش همان است: آیا صدای رعیت ضعیف به گوش قدرت می~رسد؟ هر فرمان و هر قانون را باید با این پرسش سنجید.»",
+  "Sonunda Sepîde basit bir karşılaştırma çizdi: Bir sütunda mezâlim divanı ve hak arayanları bizzat dinleyen sultan; diğer sütunda adliye, şikâyet sistemi ve denetim. Tablonun altına şunu yazdı: «Araçlar değişti ama soru aynı: Zayıf halkın sesi gücün kulağına ulaşıyor mu? Her ferman ve her kanun bu soruyla tartılmalıdır.»"],
+ ["استاد مقاله را پسندید و در حاشیه نوشت: «مقایسه~ای خوب، با منابع دقیق. فقط یادت باشد که دادگر بودن یک پادشاه، جای قانون را نمی~گیرد.» سپیده این جمله را برای امره خواند. امره گفت: «نظام~الملک هم شاید با این حرف موافق بود؛ چون خودش هم نوشته که بر وزیر هم باید نظارت کرد.» سپیده خندید: «این شاید، شاید امروزی است یا کهن؟» امره گفت: «امروزی؛ مطمئن نیستم.»",
+  "Hoca makaleyi beğendi ve kenarına şunu yazdı: «İyi bir karşılaştırma, kaynakları titiz. Yalnız unutma: Bir hükümdarın adil olması kanunun yerini tutmaz.» Sepîde bu cümleyi Emre'ye okudu. Emre dedi ki: «Nizâmülmülk de belki buna katılırdı; çünkü kendisi de vezirin bile denetlenmesi gerektiğini yazmış.» Sepîde güldü: «Bu ‘şâyed’ bugünkü mü, eski mi?» Emre dedi ki: «Bugünkü; emin değilim.»"]],
+ "sorular": [
+  {"s": "استاد حقوق اداری از دانشجویان چه خواست؟", "tr": "İdare hukuku hocası öğrencilerden ne istedi?", "c": ["متنی کهن را با نهادهای امروز بسنجند", "شعری حفظ کنند", "به ده بروند"], "d": 0},
+  {"s": "سیاست~نامه برای چه کسی نوشته شد؟", "tr": "Siyâsetnâme kimin için yazıldı?", "c": ["سلطان ملکشاه", "گیلانشاه", "خلیفهٔ عباسی"], "d": 0},
+  {"s": "سپیده کدام بخش کتاب را با حقوق امروز ناسازگار دانست؟", "tr": "Sepîde kitabın hangi kısmını bugünkü hukukla bağdaşmaz buldu?", "c": ["نقش جاسوسان", "دادخواهی", "نظارت بر وزیر"], "d": 0},
+  {"s": "چرا امره نگذاشت جمله را میان گیومه بیاورد؟", "tr": "Emre neden cümlenin tırnak içinde verilmesine izin vermedi?", "c": ["چون عبارت را خودش ساخته بود", "چون جمله غلط بود", "چون از حافظ بود"], "d": 0},
+  {"s": "در متن کهن «نشاید» یعنی چه؟", "tr": "Eski metinde «neşâyed» ne demek?", "c": ["روا نیست", "شاید نه", "باید"], "d": 0},
+  {"s": "به گفتهٔ آقای نادر چه کاری سخت~تر است؟", "tr": "Bay Nâder'e göre hangi iş daha zor?", "c": ["گماشتن آدم کاردان", "برکنار کردن ناکاردان", "ثبت شکایت"], "d": 0},
+  {"s": "استاد در حاشیهٔ مقاله چه یادآوری کرد؟", "tr": "Hoca makalenin kenarında neyi hatırlattı?", "c": ["دادگر بودن پادشاه جای قانون را نمی~گیرد", "مقاله کوتاه است", "منبع ندارد"], "d": 0}],
+ "ozet": {"tr": "Sepîde, Siyâsetnâme'deki mezâlim divanını bugünkü şikâyet sistemiyle karşılaştıran bir ödev yazdı; Emre'den eski «neşâyed»in anlamını, dayısından ehil kişiyi atamanın zorluğunu öğrendi; hoca, hükümdarın adaletinin kanunun yerini tutmadığını hatırlattı.", "parca": ["سپیده دیوان مظالم را در سیاست~نامه", "با سامانهٔ شکایت امروز سنجید؛", "از امره معنای نشاید را آموخت", "و از دایی~اش دشواری گماشتن کاردان را؛", "استاد یادآوری کرد که دادگری پادشاه جای قانون را نمی~گیرد."], "sahte": ["سپیده کتاب را رها کرد", "دایی~اش وزیر شد"]}}
+}
+
+if __name__ == "__main__":
+    yaz(U)
