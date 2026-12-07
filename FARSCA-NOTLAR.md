@@ -13,7 +13,7 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
 Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
-**Kaldığım yer:** sıradaki ünite **b2-18 (İklim / اقلیم — neden-sonuç zincirleri, varsayım dili)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+**Kaldığım yer:** sıradaki ünite **b2-19 (İran Sineması / سینمای ایران — eleştiri dili, görüş bildirme)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -92,6 +92,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2-15 Hukuka Giriş (موظف/مکلف است، ممنوع/مجاز، مقرر است، لازم‌الاجرا، نافذ، مگر آنکه، در صورتی که، به موجبِ، نمودن/گردیدن/می‌باشد، کلیه، اعم از، تبصره) yazıldı ve yayınlandı. Medenî Kanun md. 1, 2, 3, 4, 5, 10 ve Anayasa md. 30 metinleri kaynaktan aynen alındı; Mâide 1. Kira sözleşmesi maddeleri kurgu (kira kanunu hakkında hüküm yok). Yeni karakterler: Sepîde (Ali'nin amca kızı, hukuk 3. sınıf), ev sahibi Tehrânî Bey. Emre artık yurtta değil, kiralık dairede.
 - 2026-12-07: B2-16 İş Dünyası (sunum dili: موضوع گزارش، به … می‌پردازیم، ملاحظه می‌فرمایید، شایان/لازم به ذکر است، حال برسیم به، در جمع‌بندی، پیشنهاد می‌شود + istek kipi, soru-cevap kalıpları) yazıldı ve yayınlandı. Tebriz Çarşısı UNESCO 2010 (1975'ten beri koruma), Mutaffifîn 1, Tirmizî 1209 (isnad tartışması notta) kontrol edildi. Hikâye: Hamid (Sehend halı şirketi, Tebriz) sunum yapıyor; genel müdür Bâqerî Bey, Hacı Rasûlî, dokuyucu Gülbânû Hanım (kurgu; rakamlar kurgu).
 - 2026-12-07: B2-17 Tıp (Arapça vezinler: fâil ناقل/مزمن/مسری، mef'ûl مسموم/مصدوم/مبتلا، masdar تفعیل/مفاعله/افعال/افتعال/استفعال/تفعّل + Farsça yardımcı fiil) yazıldı ve yayınlandı. Râzî (~865–925 Rey, çiçek/kızamık, Men lâ yahduruhu't-tabîb), Cürcânî Zahîre ~1110, Buhârî 5678 ve Müslim (Câbir) kontrol edildi. Hikâye: Sara'nın kardeşi Kiyan gıda zehirlenmesi; Dr. Âraş Nâderî (kurgu); Sara Râzî yazısı yazıyor. Not: «مسکن» b2-04'te «maskan» (konut) olarak hedef; «müsekkin» için kullanılamaz.
+- 2026-12-07: B2-18 İklim (neden-sonuç: باعث/موجب/سبب، منجر به، انجامیدن، ناشی از، در نتیجهٔ، به دنبالِ، در پی داشتن، پیامد; varsayım: فرض کنیم، چنانچه، در صورت ادامهٔ، پیش‌بینی می‌شود، چه بسا) yazıldı ve yayınlandı. İran ortalama yağışı ~250 mm (dünya ortalamasının 1/3'ünden az), %82+ kurak/yarı kurak, Hazar 600–2000 mm; Rûm 41; Ahmed 12902/Edebü'l-Müfred 479 fidan hadisi kontrol edildi. Hikâye: Hacı İbrahim'in köyünde pınar kuruyor; Behruz (hidroloji öğrencisi), Kerim Ağa (kurgu).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
