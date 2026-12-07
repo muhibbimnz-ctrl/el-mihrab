@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2 ve B2+ 1–23.
-**Kaldığım yer:** sıradaki ünite **b2p-24 (B2+ · Konferans / سخنرانی — B2+ final)**.
+Hazır olan: A1, A2, B1, B2 ve B2+ (24 ünitenin hepsi).
+**Kaldığım yer:** B2+ seviyesi tamamlandı; sıradaki ünite **c1-01 (C1 · Akademik Okuma / خواندن دانشگاهی — makale yapısı, چکیده, anahtar kelimeler)**. C1 ölçüleri: hikâye 520–700, okuma ≥260 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -123,6 +123,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: b2p-21 Edebî Sanatlar yazıldı (تشبیه، سجع، جناس، تضاد، مراعات نظیر، تلمیح، ایهام, واج~آرایی; örnekler kaynaktan: Gülistan dîbâcesi (ganjoor/wikisource), Hâfız gazel 184 (Ahzâb 72 telmihi) ve 407; «ز سم ستوران» beytinin Firdevsî'ye nispeti doğrulanamadı → kontrol edilecek, kullanılmadı).
 - 2026-12-07: b2p-22 Eş Anlamlılar yazıldı (köken/üslup/şiddet/eşdizim/nezaket farkları: آغاز-شروع, غصه-اندوه, بیم-هراس-وحشت, بزرگ-عظیم-کلان, میل کردن, فوت/درگذشت; kaynak: Bakara 2/156; hikâye: Emre'nin düğün ve taziye kartları).
 - 2026-12-07: b2p-23 Mecaz ve Kinaye yazıldı (mecaz-ı mürsel alâkaları ظرف/مظروف، جزء/کل، ابزار; kinayeler دستش کج است، دهن~لق، دست و دل~باز، پا از گلیم درازتر کردن، نمک خوردن و نمکدان شکستن; kaynaklar: Gülistan dîbâcesi «از دست و زبان که برآید», kinaye anlamları setare/sublearn/abadis; hikâye: cuma sofrası).
+- 2026-12-07: b2p-24 Konferans yazıldı — B2+ seviyesi tamam (sunum söylemi: açılış, plan, geçiş, soru-cevap, kapanış; kaynaklar: Mevlânâ ö. 672 Konya, Mesnevî Farsça 6 defter ~25–26 bin beyit, Hüsâmeddin Çelebi 662–672; Fuzûlî ö. 1556 Kerbelâ, üç dil; Türkçeden Farsçaya geçen «اتاق» (abadis); «قاشق» doğrulanamadı → kontrol edilecek, kullanılmadı).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
