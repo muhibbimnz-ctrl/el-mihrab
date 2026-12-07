@@ -13,7 +13,7 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
 Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
-**Kaldığım yer:** sıradaki ünite **b2-23 (Deyim ve Kinaye / کنایه و اصطلاح — kinaye, mecaz anlamlar)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+**Kaldığım yer:** sıradaki ünite **b2-24 (Meşhed ve Tûs — B2 tekrarı; Firdevsî türbesi, İmam Rıza türbesi)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -97,6 +97,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2-20 Mesnevî'den Hikâyeler (beyitten nesre: fiili bul, sırayı düzelt, bitişik zamiri çöz; همی=می، klasik شدن=رفتن، بُدی/شدی şart ـی، بُدست، eski را) yazıldı ve yayınlandı. 3. defter «Fil» bölümü beyitleri ganjoor/masnavi.net (Nicholson) metniyle karşılaştırıldı; beyit numarası verilmedi. Hikâye: Üstat Nevâyî'nin perşembe Mesnevî halkası; Emre, Bâbek, Sepîde; Emre'nin ailesi Bursa'da (A1-03); annesi o hafta Konya'yı ziyaret ediyor.
 - 2026-12-07: B2-21 Şehnâme (destan dili: بـ + geçmiş, همی، ز/چو/ابا/اوی/کزین، مر … را; رزم/بزم، یل، گرز، کمند، دیو، سیمرغ، یزدان، گیتی، برنا) yazıldı ve yayınlandı. Firdevsî ~940 Tûs, Şehnâme ~977–1010, ~50.000 beyit, mütekârib, Gazneli Mahmud (ilişki efsanevi) kontrol edildi; ganjoor: «به نام خداوند جان و خرد» (ilk mısra), «توانا بود هر که دانا بود / ز دانش دل پیر برنا بود». Rüstem-Sührab kendi cümlelerimizle. «نوشدارو پس از مرگ سهراب» B2-22'de tekrar kullanılabilir (hedef kelime olarak değil). Firdevsî'nin türbesi B2-24'e bırakıldı.
 - 2026-12-07: B2-22 Atasözleri (atasözü yapısı: fiilsiz cümle, genel «sen», هر که … ، … ، eski biçimler گردد/وانگهی/به; به قول معروف، قدیمی‌ها گفته‌اند، مثل معروف است که; yerinde/yersiz kullanım) yazıldı ve yayınlandı. Yalnızca sahibi belirsiz halk atasözleri kullanıldı (şair/hadis ataması yok); «her güzel söz hadis değildir» uyarısı genel olarak verildi. Hikâye: Emre Farsça-Türkçe atasözü sözlüğü yapıyor; Rezaî Bey'e «کاچی به از هیچی» gafı.
+- 2026-12-07: B2-23 Deyim ve Kinaye yazıldı (köy düğünü, Kerim Ağa'nın oğlu; Kerimî Hoca belâgat: kinaye/istiare/ta'rîz; örnekler كثير الرماد، طويل النجاد). Yeni karakter yok.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
