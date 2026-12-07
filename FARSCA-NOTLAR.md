@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24, B2 1–24, B2+ 1–8.
-**Kaldığım yer:** sıradaki ünite **b2p-09 (B2+ · Resmî Yazışma / نامهٔ اداری — dilekçe ve resmî mektup kalıpları)**. B2+ ölçüleri: hikâye 500–650, okuma en az 240 kelime (denetim sayımı tahminden ~%25 düşük: hikâyeyi 8 paragraf × ~80 kelime, okumayı 3 × ~100 kelime yaz).
+Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24, B2 1–24, B2+ 1–9.
+**Kaldığım yer:** sıradaki ünite **b2p-10 (B2+ · Modern Öykü / داستان کوتاه معاصر — modern nesir dili, anlatıcı türleri)**. B2+ ölçüleri: hikâye 500–650, okuma en az 240 kelime (denetim sayımı tahminden ~%25 düşük: hikâyeyi 8 paragraf × ~80 kelime, okumayı 3 × ~100 kelime yaz).
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -108,6 +108,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2+-06 Eğitim Felsefesi (mastar özne, «mastar + لازم/دشوار است», edat + mastar, kısaltılmış mastar باید دانست / نمی‌توان گفت / چه باید کرد) yazıldı ve yayınlandı. Alak 4–5 (اقرأ ilk inen), Gülistan 7. bâb «در تأثیر تربیت»: 7/1 «چون بود اصل گوهری قابل…/هیچ صیقل…», «هر که در خردیش ادب نکنند…», «هنر چشمهٔ زاینده است و دولت پاینده» kontrol edildi. Hikâye: Golnesâ Hanım'ın köy okulu; Kerim Ağa'nın torunu Yâser (sorgulayıcı), sessiz Dâvud (budama hüneri) — yeni karakterler.
 - 2026-12-07: B2+-07 Medeniyet (Arapça kalıplaşmış zarflar فی‌الواقع، فی‌المثل، علی‌الخصوص، علی‌ای‌حال، حتی‌المقدور، بالعکس، بلافاصله، لاجرم، فوق‌العاده; izafet terkipleri بیت‌المال، حق‌الزحمه، بین‌المللی; ikilemeler نظم و ترتیب، ظلم و ستم) yazıldı ve yayınlandı. Dârülfünûn (5 Rebîülevvel 1268, ~30 öğrenci, Avusturyalı/İtalyan öğretmenler, askerî bütçe) ve Emîr Kebîr'in 13 gün sonra Fîn hamamında öldürülmesi (17/18 Rebîülevvel 1268) kaynaktan kontrol edildi. Hikâye: Sara «سیزده روز» haberini Dr. Nikpur'la söyleşiyle yazıyor; Emre Osmanlıca karşılıkları gösteriyor.
 - 2026-12-07: B2+-08 Çeviri Sanatı (Türkçe→Farsça: tamlama ters, sıfat-fiil → که, -ip/-arak/-ince/-meden/-ken, -miş → مثل اینکه, -ebilmek → توانستن; kalıp ifadeler خسته نباشید / دستتان درد نکند / نوش جان) yazıldı ve yayınlandı. Yunus Emre «Gelin tanış olalım…» (Tatcı 103/5 eski biçimi notta), Sa'dî'nin sehl-i mümteni üslubu ve gazel 461 «سخن سر بمهر دوست بدوست / حیف باشد بترجمان گفتن» kontrol edildi. Hikâye: Emre çeviri atölyesinde dörtlüğü çeviriyor; Bâbek, Sepîde yardım ediyor; Emre'nin annesi telefonda.
+- 2026-12-07: B2+-09 Resmî Yazışma (شماره/تاریخ/پیوست، ریاست محترم / جناب آقای، احتراماً، به استحضار ↔ به اطلاع می‌رساند، خواهشمند / مستدعی است … فرمایید، پیرو ↔ عطف به، به پیوست، رونوشت، اینجانب … بدین‌وسیله تقاضا دارم) yazıldı ve yayınlandı. Neml 30 (Süleyman'ın mektubu, besmele) kontrol edildi. Hikâye: Behruz Sepîde'nin yardımıyla pansiyon ruhsatı için yazı yazıyor; Su İşleri'nden görüş, ruhsat çıkıyor, ruhsat pansiyonun duvarında. Yeni karakter: evrak memuru Sâdâtî Hanım.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
