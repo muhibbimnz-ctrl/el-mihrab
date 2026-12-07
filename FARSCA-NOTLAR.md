@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24, B2 1–24 (B2+'ya geçildi).
-**Kaldığım yer:** sıradaki ünite **b2p-01 (B2+ · Görüş Bildirme / اظهار نظر — «به نظر من»، «از دیدگاهِ»، «به عقیدهٔ»)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24, B2 1–24, B2+ 1.
+**Kaldığım yer:** sıradaki ünite **b2p-02 (B2+ · Karşı Görüş / دیدگاه مخالف — «با این حال»، «در عوض»، «برعکس»، «از سوی دیگر»)**. B2+ ölçüleri: hikâye 500–650, okuma en az 240 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -99,6 +99,8 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2-22 Atasözleri (atasözü yapısı: fiilsiz cümle, genel «sen», هر که … ، … ، eski biçimler گردد/وانگهی/به; به قول معروف، قدیمی‌ها گفته‌اند، مثل معروف است که; yerinde/yersiz kullanım) yazıldı ve yayınlandı. Yalnızca sahibi belirsiz halk atasözleri kullanıldı (şair/hadis ataması yok); «her güzel söz hadis değildir» uyarısı genel olarak verildi. Hikâye: Emre Farsça-Türkçe atasözü sözlüğü yapıyor; Rezaî Bey'e «کاچی به از هیچی» gafı.
 - 2026-12-07: B2-23 Deyim ve Kinaye yazıldı (köy düğünü, Kerim Ağa'nın oğlu; Kerimî Hoca belâgat: kinaye/istiare/ta'rîz; örnekler كثير الرماد، طويل النجاد). Yeni karakter yok.
 - 2026-12-07: B2-24 Meşhed ve Tûs (B2 tekrarı) yazıldı ve yayınlandı. Kaynaklar dosya başında: İmam Rıza 818 Senâbâd, Hârûn'un yanına defin; İbn Hibbân es-Sikât 8/456; Gevherşad Camii 1418; Firdevsî türbesi 1928–1934 (bin yıl), 1969 düzenleme; Hâruniye'nin Gazâlî'ye nispeti tartışmalı. Vefat sebebinde hüküm verilmedi. Yeni karakter: rehber Rızvânî Hanım. **B2 tamamlandı.**
+
+- 2026-12-07: B2+-01 Görüş Bildirme (به نظر من/به نظرم، به عقیدهٔ، از دیدگاهِ/از نظرِ، به باورِ، معتقدم که، فکر نمی‌کنم/بعید می‌دانم + istek kipi, katılma-katılmama, kesinlik dereceleri, görüş isteme; not: به نظر می‌رسد, به زعمِ) yazıldı ve yayınlandı. Şûrâ 38, Âl-i İmrân 159, Zümer 18 ve Uhud öncesi istişare (Peygamber'in görüşü Medine'de kalmak, çoğunluğa uydu) kaynaktan kontrol edildi. Hikâye: Hacı İbrahim'in köyünde meclis ceviz ağacının altında ekoturizm pansiyonunu (Behruz'un teklifi) tartışıyor; Kerim Ağa karşı, şartlı kabul (su sınırı, köylülerin yönetimi). Yeni karakter: Golnesâ Hanım (köy öğretmeni). Pansiyon B2+'da sonraki ünitelerde açılabilir.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
