@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Üç Aylar — el-Mihrâb</title><meta name="theme-color" content="#efe7d6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=1"></script>
+<style>
+.hic{color:var(--muted);font-size:14.5px;margin:-2px 0 4px}
+.hic b{color:var(--gold);font-weight:700}
+.ozet{display:flex;align-items:center;gap:14px;margin:12px 0 4px}
+.halka{width:64px;height:64px;flex:none}
+.halka circle{fill:none;stroke-width:6}
+.halka .z{stroke:var(--line)}.halka .d{stroke:var(--acc);stroke-linecap:round;transition:stroke-dasharray .4s}
+.halka text{font-family:var(--disp);font-weight:700;font-size:19px;fill:var(--acc)}
+.ozet .y b{display:block;font-weight:600}.ozet .y small{color:var(--muted);font-size:13px;line-height:1.45;display:block}
+.gnav{display:flex;align-items:center;justify-content:space-between;margin:14px 0 2px;border-top:1px solid var(--line);padding-top:8px}
+.gnav button{border:0;background:none;color:var(--acc);font-size:24px;width:40px;height:36px;cursor:pointer}
+.gnav button:disabled{opacity:.25}
+.gnav span{font-weight:600;text-align:center}.gnav small{display:block;color:var(--muted);font-weight:400;font-size:12.5px}
+.afis{display:block;width:100%;text-align:left;border:1px solid var(--gold);background:var(--paper);border-radius:14px;padding:12px 14px;margin:10px 0 0;cursor:pointer;color:var(--ink)}
+.afis b{font-family:var(--disp);font-size:20px;color:var(--gold);display:block;line-height:1.15}
+.afis span{font-size:13.5px;color:var(--ink2)}
+.ip{display:flex;gap:12px;align-items:flex-start;padding:12px 2px;border-bottom:1px solid var(--line)}
+.ip .ad{flex:1;min-width:0}
+.ip .ad b{display:block;font-weight:600;line-height:1.3}
+.ip .ad small{display:block;color:var(--muted);font-size:12.8px;line-height:1.45;margin-top:2px}
+.ip .ad .ip-ac{border:0;background:none;color:var(--acc);font-size:12.8px;padding:4px 14px 0 0;cursor:pointer;font-weight:600}
+.ip .ad .dl{font-size:13px;color:var(--ink2);line-height:1.55;border-left:2px solid var(--gold);padding-left:10px;margin:8px 0 2px}
+.ck{flex:none;width:34px;height:34px;border-radius:50%;border:1.6px solid var(--line2);background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:transparent;margin-top:1px}
+.ck svg{width:18px;height:18px}
+.ck.on{background:var(--acc);border-color:var(--acc);color:#fff}
+[data-theme="gece"] .ck.on{color:#0f1513}
+.ck.kaza{border-color:var(--red);color:var(--red);font-weight:700;font-size:13px}
+.bes{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.bes button{border:1.5px solid var(--line2);background:none;border-radius:999px;padding:5px 10px;font-size:13px;cursor:pointer;color:var(--ink2)}
+.bes button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+[data-theme="gece"] .bes button.on{color:#0f1513}
+.say{display:flex;align-items:center;gap:6px;flex:none}
+.say .n{font-family:var(--disp);font-weight:700;font-size:24px;color:var(--acc);min-width:46px;text-align:center;font-variant-numeric:tabular-nums;line-height:1}
+.say .n small{display:block;font-family:var(--ui);font-size:11px;color:var(--muted);font-weight:400}
+.say button{border:1px solid var(--line2);background:none;border-radius:999px;min-width:34px;height:34px;color:var(--acc);font-size:17px;cursor:pointer;padding:0 8px}
+.say button.b{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:600;font-size:15px}
+[data-theme="gece"] .say button.b{color:#0f1513}
+.say.tam .n{color:var(--gold)}
+.ipuc{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.3px;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:1px 8px;margin-top:5px}
+.duz{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.tg{display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.tg input{width:20px;height:20px;accent-color:var(--acc)}
+.tg span{flex:1}.tg .sil{border:0;background:none;color:var(--red);font-size:13px;cursor:pointer}
+/* takvim */
+.ayb{margin:18px 0 6px;display:flex;justify-content:space-between;align-items:baseline}
+.ayb b{font-family:var(--disp);font-size:22px}.ayb span{font-size:13px;color:var(--muted)}
+.izg{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.hc{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:var(--paper);font-size:12px;color:var(--ink2);display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer;padding:0;font-variant-numeric:tabular-nums}
+.hc.s1{background:color-mix(in srgb,var(--acc) 22%,var(--paper))}
+.hc.s2{background:color-mix(in srgb,var(--acc) 50%,var(--paper));color:#fff}
+.hc.s3{background:var(--acc);color:#fff;border-color:var(--acc)}
+[data-theme="gece"] .hc.s2,[data-theme="gece"] .hc.s3{color:#0f1513}
+.hc.bu{outline:2px solid var(--gold);outline-offset:1px}
+.hc.gl{opacity:.45;cursor:default}
+.hc i{position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.lej{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--muted);margin:10px 0 0;flex-wrap:wrap}
+.lej span{display:inline-flex;gap:5px;align-items:center}.lej em{width:12px;height:12px;border-radius:3px;display:inline-block;border:1px solid var(--line)}
+.ist{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.ist div{padding:10px 0;border-bottom:1px solid var(--line)}
+.ist b{display:block;font-family:var(--disp);font-size:26px;color:var(--acc);line-height:1.1;font-variant-numeric:tabular-nums}
+.ist span{font-size:13px;color:var(--muted)}
+.rz{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.rz button{aspect-ratio:1;border-radius:50%;border:1.4px solid var(--line2);background:none;font-size:11.5px;color:var(--ink2);cursor:pointer;padding:0;font-variant-numeric:tabular-nums}
+.rz button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.rz button.kz{border-color:var(--red);color:var(--red)}
+[data-theme="gece"] .rz button.on{color:#0f1513}
+.sec{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.sec button{border:1px solid var(--line2);background:none;border-radius:999px;padding:7px 13px;cursor:pointer;color:var(--ink2);font-size:14px}
+.sec button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+[data-theme="gece"] .sec button.on{color:#0f1513}
+/* geceler / dualar */
+.kart{border-top:1px solid var(--line2);padding:14px 0 4px}
+.kart h2{font-family:var(--disp);font-size:26px;margin:0;line-height:1.1}
+.kart .tr{color:var(--muted);font-size:13.5px;margin:3px 0 8px}
+.kart .tr b{color:var(--gold)}
+.kart p{font-size:15px;line-height:1.6;color:var(--ink2);margin:8px 0}
+.ayet{margin:12px 0;padding:10px 0;border-bottom:1px dashed var(--line)}
+.ar{font-family:Amiri,'Scheherazade New',serif;font-size:25px;line-height:2;direction:rtl;text-align:right;color:var(--ink)}
+.ok{font-style:italic;color:var(--ink2);font-size:14.5px;line-height:1.55;margin:4px 0}
+.ml{font-size:15px;line-height:1.55;color:var(--ink)}
+.kn{font-size:12.5px;color:var(--muted);margin-top:4px}
+.gl2 .ip{padding:9px 2px}
+.ac{border:0;background:none;color:var(--acc);font-weight:600;cursor:pointer;padding:6px 0;font-size:14.5px}
+.bil h3{font-family:var(--disp);font-size:22px;margin:22px 0 4px}
+.bil p{font-size:15px;line-height:1.62;color:var(--ink2);margin:8px 0}
+.kc{font-size:13px;color:var(--muted);line-height:1.55;padding-left:16px}
+.sayG{display:flex;align-items:center;gap:10px;margin-top:8px}
+.sayG button{border:1px solid var(--line2);background:none;border-radius:999px;padding:7px 14px;color:var(--acc);font-weight:600;cursor:pointer}
+.sayG span{font-family:var(--disp);font-size:22px;color:var(--acc);font-variant-numeric:tabular-nums}
+.sekme{position:sticky;top:calc(54px + env(safe-area-inset-top,0px));background:var(--bg);z-index:10}
+</style></head><body>
+<div class="ust"><a class="geri"></a><div class="sag"><button id="paylasB" aria-label="Paylaş">Paylaş</button></div></div>
+<main>
+<h1>Üç Aylar</h1>
+<div class="hic" id="hic">&nbsp;</div>
+<div class="sekme" id="sk"><button data-t="bugun" class="on">Bugün</button><button data-t="takvim">Takvim</button><button data-t="geceler">Geceler</button><button data-t="dualar">Dualar</button><button data-t="bilgi">Bilgi</button></div>
+<section id="t-bugun"></section>
+<section id="t-takvim" class="hide"></section>
+<section id="t-geceler" class="hide"></section>
+<section id="t-dualar" class="hide"></section>
+<section id="t-bilgi" class="hide"></section>
+</main>
+<script>
+var D=null,S=null,GUNLER=[],U=LS.get('mihrab.ucaylar',{}),Y=null,secili=null;
+var AYAD={r:'Recep',s:'Şaban',m:'Ramazan'},GECEAD={regaip:'Regaip Kandili',mirac:'Miraç Kandili',berat:'Berat Kandili',kadir:'Kadir Gecesi'};
+var TIK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.3 4.3L19 7"/></svg>';
+function kay(){U[S.hy]=Y;LS.set('mihrab.ucaylar',U)}
+function gEk(s,n){var d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return bugun(d)}
+function gFark(a,b){return Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5)}
+function hP(d){try{var p=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{day:'numeric',month:'numeric',year:'numeric'}).formatToParts(d),o={};p.forEach(function(x){o[x.type]=parseInt(x.value,10)});return{y:o.year,m:o.month,d:o.day}}catch(e){return null}}
+/* Sezon: önce Diyanet takvimi (veri dosyası), yoksa Ümmü’l-Kurâ hesabıyla */
+function sezonBul(){var b=bugun(),L=D.sezonlar.slice().sort(function(a,c){return a.recep<c.recep?-1:1});
+  for(var i=0;i<L.length;i++)if(gFark(b,gEk(L[i].bayram,36))>=0)return L[i];
+  var t=new Date();t.setDate(t.getDate()-130);var bul=null;
+  for(var k=0;k<520&&!bul;k++){var h=hP(t);if(h&&h.m===7&&h.d===1){var r=bugun(t);bul={hy:h.y,recep:r};}t.setDate(t.getDate()+1)}
+  if(!bul)return L[L.length-1];
+  var x=new Date(bul.recep+'T12:00');function ileri(m){var q=new Date(x);for(var i=0;i<120;i++){var h=hP(q);if(h.m===m&&h.d===1)return bugun(q);q.setDate(q.getDate()+1)}}
+  bul.saban=ileri(8);bul.ramazan=ileri(9);bul.bayram=ileri(10);
+  var cu=new Date(x);while(cu.getDay()!==5)cu.setDate(cu.getDate()+1);
+  bul.geceler={regaip:gEk(bugun(cu),-1),mirac:gEk(bul.recep,25),berat:gEk(bul.saban,13),kadir:gEk(bul.ramazan,25)};
+  bul.hesap=1;if(gFark(b,gEk(bul.bayram,36))<0){/* bu sezon bitti, sonrakini al */var q=new Date(bul.bayram+'T12:00');q.setDate(q.getDate()+200);bul=null;
+    for(var j=0;j<200&&!bul;j++){var h2=hP(q);if(h2.m===7&&h2.d===1)bul={hy:h2.y,recep:bugun(q)};q.setDate(q.getDate()+1)}
+    if(bul){x=new Date(bul.recep+'T12:00');bul.saban=ileri(8);bul.ramazan=ileri(9);bul.bayram=ileri(10);cu=new Date(x);while(cu.getDay()!==5)cu.setDate(cu.getDate()+1);
+      bul.geceler={regaip:gEk(bugun(cu),-1),mirac:gEk(bul.recep,25),berat:gEk(bul.saban,13),kadir:gEk(bul.ramazan,25)};bul.hesap=1}}
+  return bul}
+function gunleriKur(){GUNLER=[];var n=gFark(S.recep,S.bayram);for(var i=0;i<n;i++){var t=gEk(S.recep,i),a=t<S.saban?'r':t<S.ramazan?'s':'m',bas=a==='r'?S.recep:a==='s'?S.saban:S.ramazan;GUNLER.push({t:t,a:a,h:gFark(bas,t)+1,i:i})}}
+function gunBul(t){for(var i=0;i<GUNLER.length;i++)if(GUNLER[i].t===t)return GUNLER[i];return null}
+function ayGunSay(a){return GUNLER.filter(function(g){return g.a===a}).length}
+function geceGunu(t){for(var k in S.geceler)if(S.geceler[k]===t)return k;return null}
+/* Görevler */
+function gorAcik(g){var A=Y.ayar;if((A.gizli||[]).indexOf(g.k)>=0)return false;if(g.varsayilan===0&&(A.acik||[]).indexOf(g.k)<0)return false;return true}
+function gunGorev(G){var L=D.gorevler.filter(function(g){if(g.ay.indexOf(G.a)<0||!gorAcik(g))return false;if(g.son10&&!(G.a==='m'&&G.h>=20))return false;
+    if(g.sonlar){if(G.a!=='m'||G.h<15)return false;var v=fitreGunu();if(v&&v!==G.t)return false}return true});
+  (Y.ayar.ozel||[]).forEach(function(o){L.push({k:o.k,ad:o.ad,tur:'tik',ay:'rsm',ozel:1})});return L}
+function fitreGunu(){for(var t in Y.g)if(Y.g[t].fitre)return t;return null}
+function hedefIst(k){var g=D.gorevler.filter(function(x){return x.k===k})[0];return (Y.ayar.h&&Y.ayar.h[k])||g.hedef}
+function sayfaHedef(t){var H=Y.ayar.hatim==null?1:Y.ayar.hatim;if(!H)return 0;var top=604*H,once=0;for(var d in Y.g)if(d<t)once+=(+Y.g[d].kuran||0);
+  var kalan=GUNLER.filter(function(g){return g.t>=t}).length||1;return Math.max(1,Math.ceil(Math.max(0,top-once)/kalan))}
+function oran(G){var L=gunGorev(G),v=Y.g[G.t]||{},top=0,tam=0;L.forEach(function(g){var x=v[g.k];
+  if(g.tur==='oruc'){if(x===-1)return;top++;if(x===1)tam++;return}
+  top++;if(g.tur==='5'){var b=x||0,c=0;for(var i=0;i<5;i++)if(b&(1<<i))c++;tam+=c/5}
+  else if(g.tur==='sayfa'){var h=sayfaHedef(G.t)||1;tam+=Math.min(1,(+x||0)/h)}
+  else if(g.tur==='sayac'){tam+=Math.min(1,(+x||0)/hedefIst(g.k))}
+  else if(x)tam++});return top?tam/top:0}
+function seri(){var b=bugun(),n=0;for(var i=GUNLER.length-1;i>=0;i--){var G=GUNLER[i];if(G.t>b)continue;var o=oran(G);if(G.t===b&&o<.5)continue;if(o>=.5)n++;else break}return n}
+function set(t,k,val){Y.g[t]=Y.g[t]||{};if(val===0||val==null||val==='')delete Y.g[t][k];else Y.g[t][k]=val;if(!Object.keys(Y.g[t]).length)delete Y.g[t];kay()}
+function al(t,k){return (Y.g[t]||{})[k]}
+function sunnetGun(G){var d=new Date(G.t+'T12:00').getDay(),L=[];if(d===1)L.push('Pazartesi');if(d===4)L.push('Perşembe');if(G.h>=13&&G.h<=15)L.push('Eyyâm-ı bîd');return L}
+/* Başlık */
+function baslik(){var b=bugun(),G=gunBul(b),h=$('#hic');
+  if(G)h.innerHTML='<b>'+G.h+' '+AYAD[G.a]+' '+S.hy+'</b> · '+trTarih(b,{weekday:'long',day:'numeric',month:'long'});
+  else if(b<S.recep)h.innerHTML='Üç aylara <b>'+gFark(b,S.recep)+' gün</b> kaldı · 1 Recep '+S.hy+' = '+trTarih(S.recep,{day:'numeric',month:'long',weekday:'long'});
+  else h.innerHTML='Ramazan Bayramı mübarek olsun · Şevval orucu ve fitre takibi aşağıda'}
+/* BUGÜN */
+function bugunCiz(){var E=$('#t-bugun'),b=bugun();if(!secili){var gb=gunBul(b);secili=gb?b:(b<S.recep?S.recep:GUNLER[GUNLER.length-1].t)}
+  var G=gunBul(secili),h='';
+  /* yaklaşan gece */
+  var yak=null;for(var k in S.geceler){var f=gFark(b,S.geceler[k]);if(f>=0&&f<=7&&(!yak||f<yak.f))yak={k:k,f:f}}
+  if(yak)h+='<button class="afis" data-gece="'+yak.k+'"><b>'+GECEAD[yak.k]+(yak.f===0?' bu akşam':yak.f===1?' yarın akşam':' '+yak.f+' gün sonra')+'</b><span>'+trTarih(S.geceler[yak.k],{day:'numeric',month:'long',weekday:'long'})+' akşamı · Gecenin ibadet listesi ›</span></button>';
+  if(b>=S.bayram){h+=sevvalHtml();}
+  var o=oran(G),pc=Math.round(o*100),C=2*Math.PI*27;
+  h+='<div class="ozet"><svg class="halka" viewBox="0 0 64 64"><circle class="z" cx="32" cy="32" r="27"/><circle class="d" cx="32" cy="32" r="27" stroke-dasharray="'+(C*o).toFixed(1)+' '+C.toFixed(1)+'" transform="rotate(-90 32 32)"/><text x="32" y="38" text-anchor="middle">'+pc+'</text></svg><div class="y"><b>'+(pc>=100?'Bugünün listesi tamam':pc?'Devam et':'Güne bir tik ile başla')+'</b><small>Seri: '+seri()+' gün · '+(G.a==='m'?'Ramazan’ın '+G.h+'. günü':AYAD[G.a]+'’in '+G.h+'. günü')+(G.a!=='m'&&sunnetGun(G).length?' · sünnet oruç günü':'')+'</small></div></div>';
+  var i=G.i;h+='<div class="gnav"><button id="gG" '+(i<=0?'disabled':'')+' aria-label="Önceki gün">‹</button><span>'+(secili===b?'Bugün':trTarih(secili,{weekday:'long'}))+'<small>'+G.h+' '+AYAD[G.a]+' · '+trTarih(secili,{day:'numeric',month:'long'})+'</small></span><button id="gI" '+(i>=GUNLER.length-1||secili>=b?'disabled':'')+' aria-label="Sonraki gün">›</button></div>';
+  if(secili>b)h+='<p class="kucuk">Bu gün henüz gelmedi; listeyi önceden görebilirsin.</p>';
+  var gg=geceGunu(secili);if(gg)h+='<button class="afis" data-gece="'+gg+'"><b>'+GECEAD[gg]+' bu akşam</b><span>Gecenin ibadet listesini aç ›</span></button>';
+  var L=gunGorev(G);h+='<div id="gl">'+L.map(function(g){return gorevHtml(g,G)}).join('')+'</div>';
+  h+='<div class="duz"><button class="dg ince" id="duzB">Listeyi düzenle</button></div>';
+  E.innerHTML=h;baglaBugun(G)}
+function gorevHtml(g,G){var t=G.t,x=al(t,g.k),alt=g.alt||'',ek='',sag='';
+  if(g.k==='mukabele')alt=G.h<=30?G.h+'. cüz':'';
+  if(g.k==='kuran'){var hd=sayfaHedef(t);alt=hd?'Bugünkü hedef: '+hd+' sayfa':'Sayfa sayısını gir'}
+  if(g.k==='nafile'){var su=sunnetGun(G);if(su.length)ek+='<span class="ipuc">'+su.join(' · ')+'</span>'}
+  if(g.tur==='5'){var bt=x||0;ek+='<div class="bes">'+['Sabah','Öğle','İkindi','Akşam','Yatsı'].map(function(n,i){return '<button data-b="'+i+'" class="'+(bt&(1<<i)?'on':'')+'">'+n+'</button>'}).join('')+'</div>';
+    sag='<button class="ck'+(bt===31?' on':'')+'" data-tum="1" aria-label="Hepsini işaretle">'+TIK+'</button>'}
+  else if(g.tur==='sayfa'){sag='<div class="say'+((+x||0)>=sayfaHedef(t)&&x?' tam':'')+'"><button data-d="-1" aria-label="Azalt">−</button><div class="n">'+(+x||0)+'<small>sayfa</small></div><button class="b" data-d="1" aria-label="Bir sayfa">+</button></div>';
+    ek+='<div class="bes"><button data-ek="5">+5</button><button data-ek="10">+10</button><button data-ek="20">+20 (1 cüz)</button></div>'}
+  else if(g.tur==='sayac'){var hd2=hedefIst(g.k);sag='<div class="say'+((+x||0)>=hd2?' tam':'')+'"><button data-d="-1" aria-label="Azalt">−</button><div class="n">'+(+x||0)+'<small>/ '+hd2+'</small></div><button class="b" data-d="1" aria-label="Say">+1</button></div>';
+    ek+='<div class="bes"><button data-ek="10">+10</button><button data-ek="33">+33</button><button data-ek="100">+100</button></div>'}
+  else if(g.tur==='oruc'){sag='<button class="ck'+(x===1?' on':x===-1?' kaza':'')+'" aria-label="Oruç">'+(x===-1?'K':TIK)+'</button>';
+    ek+='<button class="ip-ac" data-kz="1">'+(x===-1?'Tuttum olarak düzelt':'Tutamadım (kazaya ekle)')+'</button>'}
+  else sag='<button class="ck'+(x?' on':'')+'" aria-label="'+esc(g.ad)+'">'+TIK+'</button>';
+  var bil='';if(g.delil||g.dua||g.link){bil='<button class="ip-ac" data-bil="1">'+(g.link?'Aç ›':'Delil ve dua')+'</button>'}
+  return '<div class="ip" data-k="'+g.k+'"><div class="ad"><b>'+esc(g.ad)+'</b>'+(alt?'<small>'+esc(alt)+'</small>':'')+ek+bil+'<div class="dlw"></div></div>'+sag+'</div>'}
+function baglaBugun(G){var t=G.t;
+  $$('[data-gece]').forEach(function(b){b.onclick=function(){sekme('geceler');var e=$('#gc-'+b.dataset.gece);if(e)setTimeout(function(){e.scrollIntoView({behavior:'smooth',block:'start'})},60)}});
+  var gG=$('#gG'),gI=$('#gI');if(gG)gG.onclick=function(){secili=GUNLER[G.i-1].t;bugunCiz()};if(gI)gI.onclick=function(){secili=GUNLER[G.i+1].t;bugunCiz()};
+  $$('#gl .ip').forEach(function(r){var k=r.dataset.k,g=D.gorevler.filter(function(x){return x.k===k})[0]||(Y.ayar.ozel||[]).filter(function(x){return x.k===k}).map(function(o){return{k:o.k,ad:o.ad,tur:'tik',ozel:1}})[0];
+    var yenile=function(){var yeni=document.createElement('div');yeni.innerHTML=gorevHtml(g,G);r.replaceWith(yeni.firstChild);baglaBugun(G);ustOzet(G)};
+    if(g.tur==='5'){$$('[data-b]',r).forEach(function(b){b.onclick=function(){var v=(al(t,k)||0)^(1<<+b.dataset.b);set(t,k,v);yenile()}});
+      $('[data-tum]',r).onclick=function(){set(t,k,(al(t,k)||0)===31?0:31);yenile()}}
+    else if(g.tur==='sayfa'||g.tur==='sayac'){$$('[data-d]',r).forEach(function(b){b.onclick=function(){var v=Math.max(0,(+al(t,k)||0)+(+b.dataset.d));set(t,k,v);titre();yenile()}});
+      $$('[data-ek]',r).forEach(function(b){b.onclick=function(){set(t,k,(+al(t,k)||0)+(+b.dataset.ek));yenile()}})}
+    else if(g.tur==='oruc'){$('.ck',r).onclick=function(){var x=al(t,k);if(x===-1)kazaOruc(-1);set(t,k,x===1?0:1);yenile()};
+      $('[data-kz]',r).onclick=function(){var x=al(t,k);if(x===-1){kazaOruc(-1);set(t,k,1)}else{kazaOruc(1);set(t,k,-1);toast('Kaza orucu listesine eklendi')}yenile()}}
+    else{$('.ck',r).onclick=function(){var x=al(t,k);set(t,k,x?0:1);if(!x)titre();yenile()}}
+    var bl=$('[data-bil]',r);if(bl)bl.onclick=function(){if(g.link&&!g.delil&&!g.dua){location.href=g.link;return}var w=$('.dlw',r);if(w.innerHTML){w.innerHTML='';return}
+      var s='';if(g.delil)s+='<div class="dl">'+esc(g.delil)+'</div>';if(g.dua){var d=D.dualar.filter(function(x){return x.k===g.dua})[0];if(d)s+=duaHtml(d,1)}if(g.link)s+='<a href="'+g.link+'" class="ip-ac" style="display:inline-block;text-decoration:none">Aç ›</a>';w.innerHTML=s}});
+  var dz=$('#duzB');if(dz)dz.onclick=duzenle}
+function ustOzet(G){var o=oran(G),pc=Math.round(o*100),C=2*Math.PI*27,d=$('.halka .d'),tx=$('.halka text');if(d)d.setAttribute('stroke-dasharray',(C*o).toFixed(1)+' '+C.toFixed(1));if(tx)tx.textContent=pc;
+  var y=$('.ozet .y b');if(y)y.textContent=pc>=100?'Bugünün listesi tamam':pc?'Devam et':'Güne bir tik ile başla';if(pc>=100&&!ustOzet.t){ustOzet.t=1;toast('Allah kabul etsin')}}
+function titre(){try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}}
+function kazaOruc(d){var K=LS.get('mihrab.kaza',null)||{s:{sabah:0,ogle:0,ikindi:0,aksam:0,yatsi:0,vitir:0,oruc:0},kilinan:0,g:{},son:[]};K.s.oruc=Math.max(0,(K.s.oruc||0)+d);LS.set('mihrab.kaza',K)}
+function duzenle(){var E=$('#t-bugun'),A=Y.ayar,h='<div class="bb">Listede görünenler</div>';
+  D.gorevler.forEach(function(g){var acik=gorAcik(g);h+='<label class="tg"><input type="checkbox" data-k="'+g.k+'" '+(acik?'checked':'')+'><span>'+esc(g.ad)+' <small class="kucuk">'+g.ay.split('').map(function(a){return AYAD[a]}).join(', ')+'</small></span></label>'});
+  (A.ozel||[]).forEach(function(o){h+='<div class="tg"><span>'+esc(o.ad)+' <small class="kucuk">kendi eklediğin</small></span><button class="sil" data-s="'+o.k+'">Sil</button></div>'});
+  h+='<label class="etk">Kendi ibadetini ekle</label><input class="gir" id="ozA" maxlength="60" placeholder="Ör. Bir hadis ezberlemek">';
+  h+='<div class="bb">Hedefler</div><label class="etk">Üç ayda kaç hatim?</label><div class="sec" id="htS">'+[0,1,2,3,4,5].map(function(n){return '<button data-n="'+n+'" class="'+((A.hatim==null?1:A.hatim)===n?'on':'')+'">'+(n?n+' hatim':'Hedef yok')+'</button>'}).join('')+'</div>';
+  h+='<div class="iki" style="display:grid;grid-template-columns:1fr 1fr;gap:0 16px"><div><label class="etk">Günlük istiğfar</label><input class="gir" id="hI" type="number" min="1" inputmode="numeric" value="'+hedefIst('istigfar')+'"></div><div><label class="etk">Günlük salavât</label><input class="gir" id="hS" type="number" min="1" inputmode="numeric" value="'+hedefIst('salavat')+'"></div></div>';
+  h+='<div class="satirlar"><button class="dg" id="duzOk">Tamam</button></div>';E.innerHTML=h;
+  $$('input[type=checkbox]',E).forEach(function(c){c.onchange=function(){var k=c.dataset.k,g=D.gorevler.filter(function(x){return x.k===k})[0];A.gizli=(A.gizli||[]).filter(function(x){return x!==k});A.acik=(A.acik||[]).filter(function(x){return x!==k});
+    if(c.checked){if(g.varsayilan===0)A.acik.push(k)}else A.gizli.push(k);kay()}});
+  $$('[data-s]',E).forEach(function(b){b.onclick=function(){A.ozel=A.ozel.filter(function(o){return o.k!==b.dataset.s});kay();duzenle()}});
+  $$('#htS button').forEach(function(b){b.onclick=function(){A.hatim=+b.dataset.n;kay();$$('#htS button').forEach(function(x){x.classList.toggle('on',x===b)})}});
+  $('#duzOk').onclick=function(){var v=$('#ozA').value.trim();if(v){A.ozel=A.ozel||[];A.ozel.push({k:'o'+Date.now().toString(36),ad:v})}
+    A.h=A.h||{};var i=+$('#hI').value,s=+$('#hS').value;if(i>0)A.h.istigfar=i;if(s>0)A.h.salavat=s;kay();bugunCiz()}}
+function sevvalHtml(){var sv=Y.sevval||[],h='<div class="bb">Şevval’de altı gün oruç</div><p class="kucuk">“Kim Ramazan orucunu tutar, ardından Şevval’den altı gün oruç tutarsa bütün yılı oruçlu geçirmiş gibi olur.” (Müslim, Sıyâm, 1164)</p><div class="rz" style="grid-template-columns:repeat(6,1fr)">';
+  for(var i=0;i<6;i++)h+='<button data-sv="'+i+'" class="'+(sv[i]?'on':'')+'">'+(sv[i]?trTarih(sv[i],{day:'numeric',month:'short'}):(i+1))+'</button>';return h+'</div>'}
+function sevvalBagla(){$$('[data-sv]').forEach(function(b){b.onclick=function(){Y.sevval=Y.sevval||[];var i=+b.dataset.sv;Y.sevval[i]=Y.sevval[i]?0:bugun();kay();bugunCiz();if(!$('#t-takvim').classList.contains('hide'))takvimCiz()}})}
+/* TAKVİM */
+function takvimCiz(){var E=$('#t-takvim'),b=bugun(),h='';
+  ['r','s','m'].forEach(function(a){var L=GUNLER.filter(function(g){return g.a===a});h+='<div class="ayb"><b>'+AYAD[a]+'</b><span>'+trTarih(L[0].t,{day:'numeric',month:'short'})+' – '+trTarih(L[L.length-1].t,{day:'numeric',month:'short'})+'</span></div><div class="izg">';
+    L.forEach(function(G){var gel=G.t>b,o=gel?0:oran(G),s=o>=.85?3:o>=.5?2:o>0?1:0,gc=geceGunu(G.t);h+='<button class="hc s'+s+(G.t===b?' bu':'')+(gel?' gl':'')+'" data-t="'+G.t+'" title="'+trTarih(G.t)+(gc?' · '+GECEAD[gc]:'')+'">'+G.h+(gc?'<i></i>':'')+'</button>'});h+='</div>'});
+  h+='<div class="lej"><span><em style="background:var(--paper)"></em>Boş</span><span><em class="hc s1"></em>Başladı</span><span><em class="hc s2"></em>Yarıdan çok</span><span><em class="hc s3"></em>Tamam</span><span><em style="background:var(--gold);border-radius:50%"></em>Kandil</span></div>';
+  /* istatistik */
+  var top={kuran:0,istigfar:0,salavat:0,namaz:0,nafile:0,teravih:0,oruc:0,gece:0};for(var t in Y.g){var v=Y.g[t];top.kuran+=+v.kuran||0;top.istigfar+=+v.istigfar||0;top.salavat+=+v.salavat||0;top.nafile+=v.nafile?1:0;top.teravih+=v.teravih?1:0;top.oruc+=v.oruc===1?1:0;top.gece+=v.gece?1:0;
+    var bb=v.namaz||0;for(var i=0;i<5;i++)if(bb&(1<<i))top.namaz++}
+  var H=Y.ayar.hatim==null?1:Y.ayar.hatim,hp=H?Math.min(100,Math.round(top.kuran/(604*H)*100)):0;
+  h+='<div class="bb">Üç ayın toplamı</div><div class="ist"><div><b>'+top.namaz+'</b><span>vakit namaz</span></div><div><b>'+top.kuran+'</b><span>sayfa Kur’an'+(H?' · hedefin %'+hp:'')+'</span></div><div><b>'+top.istigfar.toLocaleString('tr-TR')+'</b><span>istiğfar</span></div><div><b>'+top.salavat.toLocaleString('tr-TR')+'</b><span>salavât</span></div><div><b>'+top.nafile+'</b><span>gün nafile oruç</span></div><div><b>'+top.gece+'</b><span>gece namazı</span></div><div><b>'+top.oruc+' / '+ayGunSay('m')+'</b><span>Ramazan orucu</span></div><div><b>'+top.teravih+'</b><span>teravih</span></div></div>';
+  if(H)h+='<div class="cubuk" style="margin-top:10px"><i style="width:'+hp+'%"></i></div><p class="kucuk">'+H+' hatim = '+(604*H)+' sayfa. Hedefi “Bugün › Listeyi düzenle”den değiştirebilirsin.</p>';
+  /* Ramazan çizelgesi */
+  var R=GUNLER.filter(function(g){return g.a==='m'});
+  h+='<div class="bb">Ramazan çizelgesi · oruç</div><div class="rz">'+R.map(function(G){var x=al(G.t,'oruc');return '<button data-rz="'+G.t+'" class="'+(x===1?'on':x===-1?'kz':'')+'">'+G.h+'</button>'}).join('')+'</div><p class="kucuk">Dokun: tuttum → tutamadım (kazaya eklenir) → boş.</p>';
+  h+='<div class="bb">Teravih</div><div class="rz">'+R.map(function(G){return '<button data-tr="'+G.t+'" class="'+(al(G.t,'teravih')?'on':'')+'">'+G.h+'</button>'}).join('')+'</div>';
+  var cz=Y.cuz||{};h+='<div class="bb">Mukabele · 30 cüz</div><div class="rz">'+Array.from({length:30},function(_,i){return '<button data-cz="'+(i+1)+'" class="'+(cz[i+1]?'on':'')+'">'+(i+1)+'</button>'}).join('')+'</div>';
+  if(b>=S.ramazan)h+=sevvalHtml();
+  E.innerHTML=h;
+  $$('.hc[data-t]',E).forEach(function(c){c.onclick=function(){if(c.classList.contains('gl'))return;secili=c.dataset.t;sekme('bugun')}});
+  $$('[data-rz]',E).forEach(function(c){c.onclick=function(){var t=c.dataset.rz,x=al(t,'oruc');if(x===1){kazaOruc(1);set(t,'oruc',-1);toast('Kaza orucu listesine eklendi')}else if(x===-1){kazaOruc(-1);set(t,'oruc',0)}else set(t,'oruc',1);takvimCiz()}});
+  $$('[data-tr]',E).forEach(function(c){c.onclick=function(){var t=c.dataset.tr;set(t,'teravih',al(t,'teravih')?0:1);takvimCiz()}});
+  $$('[data-cz]',E).forEach(function(c){c.onclick=function(){Y.cuz=Y.cuz||{};var n=c.dataset.cz;if(Y.cuz[n])delete Y.cuz[n];else Y.cuz[n]=1;kay();takvimCiz()}});
+  sevvalBagla()}
+/* GECELER */
+function ayetHtml(a){return '<div class="ayet"><div class="ar" lang="ar">'+esc(a.ar)+'</div><div class="ml">'+esc(a.tr)+'</div><div class="kn">'+suAd(a.s)+' '+a.s+'/'+a.a+'</div></div>'}
+var SURE={2:'Bakara',9:'Tevbe',17:'İsrâ',44:'Duhân',53:'Necm',97:'Kadr'};function suAd(s){return SURE[s]||'Sûre'}
+function gecelerCiz(){var E=$('#t-geceler'),b=bugun(),h='<p class="alt">Kandiller akşam ezanıyla başlar. Tarihler, gecenin başladığı akşamı gösterir'+(S.hesap?' (Ümmü’l-Kurâ hesabı; Diyanet takvimi yayımlanınca güncellenir)':' (Diyanet takvimi)')+'.</p>';
+  D.geceler.forEach(function(g){var t=S.geceler[g.k],f=gFark(b,t),Gs=(Y.gece[g.k]||{});
+    h+='<div class="kart" id="gc-'+g.k+'"><h2>'+g.ad+'</h2><div class="tr"><b>'+trTarih(t,{day:'numeric',month:'long',year:'numeric',weekday:'long'})+'</b> akşamı · '+(f>0?f+' gün kaldı':f===0?'bu akşam':'geçti')+' · '+esc(g.alt)+'</div>';
+    g.p.forEach(function(p){h+='<p>'+esc(p)+'</p>'});
+    h+='<button class="ac" data-ay="'+g.k+'">Âyetler ›</button><div class="hide" id="ay-'+g.k+'">'+g.ayet.map(ayetHtml).join('')+'</div>';
+    var n=g.liste.filter(function(_,i){return Gs[i]}).length;
+    h+='<div class="bb">Bu gece için · '+n+'/'+g.liste.length+'</div><div class="gl2">'+g.liste.map(function(x,i){return '<div class="ip"><div class="ad"><b style="font-weight:400">'+esc(x)+'</b></div><button class="ck'+(Gs[i]?' on':'')+'" data-g="'+g.k+'" data-i="'+i+'">'+TIK+'</button></div>'}).join('')+'</div>';
+    if(g.uyari)h+='<p class="not">'+esc(g.uyari)+'</p>';h+='</div>'});
+  h+='<div class="kart" id="gc-tesbih"><h2>Tesbih namazı</h2><div class="tr">Kandil gecelerinde isteyen kılabilir</div>'+D.tesbihNamazi.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+duaHtml(D.dualar.filter(function(x){return x.k==='tesbih'})[0],1)+'</div>';
+  E.innerHTML=h;
+  $$('[data-ay]',E).forEach(function(b){b.onclick=function(){var d=$('#ay-'+b.dataset.ay);d.classList.toggle('hide');b.textContent=d.classList.contains('hide')?'Âyetler ›':'Âyetleri gizle'}});
+  $$('[data-g]',E).forEach(function(c){c.onclick=function(){var k=c.dataset.g,i=c.dataset.i;Y.gece[k]=Y.gece[k]||{};if(Y.gece[k][i])delete Y.gece[k][i];else{Y.gece[k][i]=1;titre()}kay();c.classList.toggle('on');
+    var g=D.geceler.filter(function(x){return x.k===k})[0],n=g.liste.filter(function(_,j){return Y.gece[k][j]}).length;c.closest('.kart').querySelector('.bb').textContent='Bu gece için · '+n+'/'+g.liste.length}})}
+/* DUALAR */
+function duaHtml(d,kisa){if(!d)return '';if(d.ayet){var a=d.ayet;return '<div class="ayet"><b>'+esc(d.b)+'</b><div class="ar" lang="ar">'+esc(a.ar)+'</div><div class="ml">'+esc(a.tr)+'</div><div class="kn">'+suAd(a.s)+' '+a.s+'/'+a.a+'</div></div>'}
+  return '<div class="ayet">'+(kisa?'':'<b>'+esc(d.b)+'</b>')+'<div class="ar" lang="ar">'+esc(d.ar)+'</div><div class="ok">'+esc(d.ok)+'</div><div class="ml">'+esc(d.tr)+'</div><div class="kn">'+esc(d.k)+'</div>'+(d.not&&!kisa?'<div class="kn" style="color:var(--ink2)">'+esc(d.not)+'</div>':'')+'</div>'}
+var SAYK={istigfar:'istigfar',salavat:'salavat',kadir:'kadirdua'};
+function dualarCiz(){var E=$('#t-dualar'),b=bugun(),G=gunBul(b);E.innerHTML='<p class="alt">Arapça metin, okunuş, meâl ve kaynak. Sayaçlı dualar bugünün listesine işlenir.</p>'+D.dualar.map(function(d){var h=duaHtml(d);
+    if(SAYK[d.k]&&G){var x=+al(b,SAYK[d.k])||0;h=h.replace(/<\/div>$/,'<div class="sayG"><button data-sy="'+SAYK[d.k]+'">+1 say</button><span>'+x+'</span></div></div>')}return h}).join('');
+  $$('[data-sy]',E).forEach(function(bt){bt.onclick=function(){var k=bt.dataset.sy,v=(+al(b,k)||0)+1;set(b,k,v);titre();bt.nextSibling.textContent=v}})}
+/* BİLGİ */
+function bilgiCiz(){$('#t-bilgi').innerHTML='<div class="bil">'+D.bilgi.map(function(s){return '<h3>'+esc(s.b)+'</h3>'+s.p.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')}).join('')+'<h3>Kaynakça</h3><ul class="kc">'+D.kaynakca.map(function(k){return '<li>'+esc(k)+'</li>'}).join('')+'</ul><p class="kucuk">Takip kayıtların telefonunda saklanır; hesabın açıksa yedeklenir.</p></div>'}
+/* sekmeler */
+function sekme(t){$$('#sk button').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});['bugun','takvim','geceler','dualar','bilgi'].forEach(function(x){$('#t-'+x).classList.toggle('hide',x!==t)});
+  ({bugun:bugunCiz,takvim:takvimCiz,geceler:gecelerCiz,dualar:dualarCiz,bilgi:bilgiCiz})[t]();if(t==='bugun')sevvalBagla();try{history.replaceState(null,'','#'+t)}catch(e){}scrollTo(0,0)}
+$$('#sk button').forEach(function(b){b.onclick=function(){sekme(b.dataset.t)}});
+$('#paylasB').onclick=function(){var b=bugun(),G=gunBul(b),m='Üç Aylar'+(G?' · '+G.h+' '+AYAD[G.a]:'')+'\n“Allahım! Recep ve Şaban’ı bize mübarek kıl, bizi Ramazan’a ulaştır.”\n— el-Mihrâb';
+  if(navigator.share)navigator.share({text:m}).catch(function(){});else{try{navigator.clipboard.writeText(m);toast('Kopyalandı')}catch(e){}}};
+fetch('data/ucaylar.json?v=1').then(function(r){return r.json()}).then(function(d){D=d;S=sezonBul();gunleriKur();Y=U[S.hy]||{g:{},gece:{},ayar:{},sevval:[]};Y.g=Y.g||{};Y.gece=Y.gece||{};Y.ayar=Y.ayar||{};
+  baslik();var t=(location.hash||'').slice(1);sekme(['takvim','geceler','dualar','bilgi'].indexOf(t)>=0?t:'bugun')}).catch(function(){$('#t-bugun').innerHTML='<p class="bos">İçerik yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'});
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script></body></html>
