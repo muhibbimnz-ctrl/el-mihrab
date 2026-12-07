@@ -1,0 +1,191 @@
+# B2+ Ünite 5 — Psikoloji (soyut kavramlar; düşünce fiilleri فکر/گمان/تصور/خیال کردن، پنداشتن، به نظر رسیدن; duygu fiilleri + از; bitişik zamirli kişisiz yapılar: دلم گرفت، حوصله‌ام سر رفت، خوشم آمد، یادم رفت، خنده‌ام گرفت)
+# Not: Temel duygular (اضطراب، ترس، خشم، حسادت) A2-22'de işlendi; burada soyut kavramlar ve düşünce-duygu ilişkisi.
+# Kaynak kontrolü: Ra'd 28 «أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ» (quran.ksu.edu.sa Kurtubî/İbn Kesîr/Sa'dî);
+#   Ebû Bekir er-Râzî «et-Tıbbü'r-rûhânî»: ruhun/ahlakın hastalıklarını (haset vb.) akıl ve delillerle ikna yoluyla tedavi; akıl ile hevâ mücadelesi
+#   (Medical History Journal 12/42 2020 Khakdoost-Rajabnejad; Râzî'nin kendi tarifi «الإقناع بالحجج والبراهين في تعديل أفعال هذه النفوس»). Râzî'nin tarihleri B2-17'deki gibi.
+#   Danışman Dr. Mehtâb Rehnümâ, Sepîde'nin sınav kaygısı ve rakamlar kurgudur; klinik tanı verilmedi.
+# Çalıştır: python3 tools/farsca/b2p_05.py  →  data/farsca-ders/b2p-05.json   ("~" = yarım boşluk)
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import yaz
+
+U = {
+"id": "b2p-05",
+"giris": {"baslik": "Zihnin İçindeki Ses", "cumleler": [
+ ["گاهی فکر می~کنیم که دیگران ما را قضاوت می~کنند.", "Gâhi fekr mikonim ke digarân mâ râ qezâvat mikonand.", "Bazen başkalarının bizi yargıladığını düşünürüz."],
+ ["پنداشتم که همه چیز تمام شده است.", "Pendâştam ke hame çiz tamâm şode ast.", "Her şeyin bittiğini sandım."],
+ ["امروز دلم گرفته؛ نمی~دانم چرا.", "Emruz delam gerefte; nemidânam çerâ.", "Bugün içim sıkkın; neden bilmiyorum."],
+ ["از این فیلم خیلی خوشم آمد.", "Az in film ḫeyli ḫoşam âmad.", "Bu filmi çok beğendim."],
+ ["تصور کن که شکست خورده~ای؛ باز هم دنیا تمام نمی~شود.", "Tasavvor kon ke şekast ḫorde-i; bâz ham donyâ tamâm nemişavad.", "Yenildiğini hayal et; yine de dünya bitmez."],
+ ["افکار ما بر احساسات ما اثر می~گذارند.", "Afkâr-e mâ bar ehsâsât-e mâ asar migozârand.", "Düşüncelerimiz duygularımızı etkiler."]]},
+"gramer": {
+ "baslik": "Düşünce ve Duygu Fiilleri",
+ "aciklama": "Psikolojik anlatımda iki fiil ailesi ve Farsçaya özgü <b>kişisiz yapılar</b> öne çıkar.<br><br><b>1. Düşünce fiilleri (+ که + cümle):</b> <span class='fa'>فکر کردن</span> (düşünmek, sanmak), <span class='fa'>گمان کردن</span> (sanmak), <span class='fa'>پنداشتن</span> (sanmak; edebî: <span class='fa'>پنداشتم که …</span>), <span class='fa'>تصور کردن</span> (tasavvur etmek, hayal etmek), <span class='fa'>خیال کردن</span> (yanlışlıkla sanmak: <span class='fa'>خیال کردم تو هستی</span>), <span class='fa'>به نظر رسیدن</span> (gibi görünmek).<br>Geçmişte yanılgı: <span class='fa'>فکر می~کردم که … / خیال می~کردم …</span> (… sanıyordum). Olumsuz ve şüpheli düşünce + istek kipi (B2+ 1): <span class='fa'>گمان نمی~کنم بیاید</span>.<br><br><b>2. Duygu fiilleri + از:</b> <span class='fa'>ترسیدن از</span>، <span class='fa'>خسته شدن از</span>، <span class='fa'>ناامید شدن از</span>، <span class='fa'>خجالت کشیدن از</span> (utanmak)، <span class='fa'>لذت بردن از</span> (zevk almak)، <span class='fa'>رنج بردن از</span> (acı çekmek).<br><br><b>3. Kişisiz yapılar (bitişik zamirle):</b> Duygu kişiye <b>«gelir»</b>, özne duygunun kendisidir; kişi bitişik zamirle gösterilir:<br>• <span class='fa'>دلم گرفت</span> (içim sıkıldı), <span class='fa'>دلم برایت تنگ شده</span> (seni özledim)<br>• <span class='fa'>حوصله~ام سر رفت</span> (canım sıkıldı)<br>• <span class='fa'>خوشم آمد / بدم آمد</span> (hoşuma gitti / gitmedi)<br>• <span class='fa'>یادم رفت / یادم آمد</span> (unuttum / hatırladım)<br>• <span class='fa'>خنده~ام گرفت / گریه~ام گرفت</span> (gülesim / ağlayasım geldi)<br>• <span class='fa'>خوابم می~آید، سردم است</span> (uykum geliyor, üşüyorum)<br>Fiil hep 3. tekil kalır; kişi zamirle değişir: <span class='fa'>خوشش آمد، خوشمان آمد</span>.",
+ "tablolar": [
+  {"baslik": "Düşünce fiillerinin nüansı", "satirlar": [
+   ["Fiil", "Nüans", "Örnek"],
+   ["فکر کردن", "düşünmek, sanmak (genel)", "فکر می~کنم حق با توست."],
+   ["گمان کردن", "sanmak (daha zayıf kesinlik)", "گمان می~کنم دیر برسد."],
+   ["پنداشتن", "sanmak (edebî)", "پنداشت که کسی او را نمی~بیند."],
+   ["تصور کردن", "hayal etmek, tasavvur", "تصور کن ده سال بعد کجایی."],
+   ["خیال کردن", "yanlışlıkla sanmak", "خیال کردم صدای در بود."],
+   ["به نظر رسیدن", "gibi görünmek", "خسته به نظر می~رسی."]],
+   "renk": ["o", "", ""]},
+  {"baslik": "Kişisiz yapının çekimi", "satirlar": [
+   ["Kişi", "hoşa gitmek", "unutmak", "canı sıkılmak"],
+   ["ben", "خوشم آمد", "یادم رفت", "حوصله~ام سر رفت"],
+   ["sen", "خوشت آمد", "یادت رفت", "حوصله~ات سر رفت"],
+   ["o", "خوشش آمد", "یادش رفت", "حوصله~اش سر رفت"],
+   ["biz", "خوشمان آمد", "یادمان رفت", "حوصله~مان سر رفت"]],
+   "renk": ["", "o", "s", ""]}],
+ "kartBaslik": "Kişisiz Duygu Yapıları (dokun, dinle)",
+ "kartlar": [
+  ["دلم گرفت", "içim sıkıldı", "دلم گرفت"],
+  ["حوصله~ام سر رفت", "canım sıkıldı", "حوصله~ام سر رفت"],
+  ["خوشم آمد", "hoşuma gitti", "خوشم آمد"],
+  ["یادم رفت", "unuttum", "یادم رفت"],
+  ["خنده~ام گرفت", "gülesim geldi", "خنده~ام گرفت"],
+  ["خیال کردم", "(yanlışlıkla) sandım", "خیال کردم"],
+  ["پنداشتم", "sandım (edebî)", "پنداشتم"]],
+ "notlar": [
+  "<b>«روان» kelimesinin iki anlamı:</b> isim olarak <span class='fa'>روان</span> «ruh, psişe» (<span class='fa'>روان~شناسی</span> = psikoloji), sıfat olarak «akıcı» (<span class='fa'>نثر روان</span>) demektir.",
+  "<b>Kur'an ve kalbin huzuru:</b> <span class='fa'>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</span> «Bilin ki kalpler ancak Allah'ı anmakla huzur bulur» (Ra'd 28).",
+  "<b>Dikkat:</b> Psikoloji kelimeleriyle kendine ya da başkasına tanı koymak doğru değildir. Ciddi bir sıkıntıda bir uzmana (<span class='fa'>روان~شناس، مشاور</span>) başvurmak gerekir."],
+ "ornekler": [
+  ["فکر می~کردم این امتحان ساده است.", "Fekr mikardam in emtehân sâde ast.", "Bu sınavın kolay olduğunu sanıyordum."],
+  ["گمان نمی~کنم امشب باران بیاید.", "Gomân nemikonam emşab bârân biyâyad.", "Bu gece yağmur yağacağını sanmıyorum."],
+  ["خیال کردم کسی در را زد.", "Ḫiyâl kardam kasi dar râ zad.", "Birinin kapıyı çaldığını sandım."],
+  ["تصور کن که در خانهٔ آرزوهایت زندگی می~کنی.", "Tasavvor kon ke dar ḫâne-ye ârezuhâyat zendegi mikoni.", "Hayallerinin evinde yaşadığını tasavvur et."],
+  ["امروز خیلی خسته به نظر می~رسی.", "Emruz ḫeyli ḫaste be nazar mirasi.", "Bugün çok yorgun görünüyorsun."],
+  ["از تنهایی خسته شده~ام.", "Az tanhâyi ḫaste şode-am.", "Yalnızlıktan bıktım."],
+  ["از کمک به دیگران لذت می~برد.", "Az komak be digarân lezzat mibarad.", "Başkalarına yardım etmekten zevk alır."],
+  ["حوصله~ام سر رفت؛ برویم بیرون.", "Howsele-am sar raft; beravim birun.", "Canım sıkıldı; dışarı çıkalım."],
+  ["کلیدها را برداشتی؟ — وای، یادم رفت!", "Kelidhâ râ bardâşti? — Vây, yâdam raft!", "Anahtarları aldın mı? — Eyvah, unuttum!"],
+  ["وقتی آن عکس قدیمی را دیدم، خنده~ام گرفت.", "Vaqti ân aks-e qadimi râ didam, ḫandeam gereft.", "O eski fotoğrafı görünce gülesim geldi."]]},
+"bosluk": [
+ {"s": "___ کردم کسی پشت در است، ولی باد بود.", "c": ["خیال", "تصمیم", "تشکر"], "d": 0, "tr": "Kapının arkasında biri var sandım, ama rüzgârdı."},
+ {"s": "از این آهنگ خیلی خوش___ آمد.", "c": ["م", "من", "ام~ها"], "d": 0, "tr": "Bu şarkıyı çok beğendim."},
+ {"s": "گمان نمی~کنم امروز ___.", "c": ["بیاید", "می~آید", "آمد"], "d": 0, "tr": "Bugün geleceğini sanmıyorum."},
+ {"s": "حوصله~اش ___ رفت و به خانه برگشت.", "c": ["سر", "بر", "در"], "d": 0, "tr": "Canı sıkıldı ve eve döndü."},
+ {"s": "بیچاره از دوری خانواده~اش رنج ___.", "c": ["می~برد", "می~کند", "می~دهد"], "d": 0, "tr": "Zavallı, ailesinden uzak kalmaktan acı çekiyor."},
+ {"s": "خیلی رنگ~پریده به نظر ___.", "c": ["می~رسی", "می~کنی", "می~بینی"], "d": 0, "tr": "Çok solgun görünüyorsun."},
+ {"s": "اسمش را فراموش کردم؛ یعنی یاد___ رفت.", "c": ["م", "من", "ام"], "d": 0, "tr": "Adını unuttum; yani aklımdan çıktı."},
+ {"s": "«أَلَا بِذِكْرِ اللَّهِ ___ الْقُلُوبُ».", "c": ["تَطْمَئِنُّ", "تَخْشَعُ", "تَفْرَحُ"], "d": 0, "tr": "«Bilin ki kalpler ancak Allah'ı anmakla huzur bulur.» (Ra'd 28)"}],
+"secim": [
+ {"c": ["خوشم آمد.", "من خوش آمدم."], "d": 0, "neden": "Kişisiz yapı: خوشم آمد"},
+ {"c": ["یادش رفت.", "او یاد رفت."], "d": 0, "neden": "Kişi bitişik zamirle: یادش"},
+ {"c": ["از امتحان می~ترسد.", "امتحان را می~ترسد."], "d": 0, "neden": "ترسیدن از"},
+ {"c": ["خسته به نظر می~رسی.", "خسته به نظر می~کنی."], "d": 0, "neden": "به نظر رسیدن"},
+ {"c": ["خیال کردم تو هستی.", "خیال دادم تو هستی."], "d": 0, "neden": "خیال کردن"},
+ {"c": ["گمان نمی~کنم درست باشد.", "گمان نمی~کنم درست است."], "d": 0, "neden": "Olumsuz düşünce + istek kipi"},
+ {"c": ["حوصله~مان سر رفت.", "حوصله~مان سر رفتیم."], "d": 0, "neden": "Fiil hep 3. tekil"},
+ {"c": ["از کارش لذت می~برد.", "از کارش لذت می~کند."], "d": 0, "neden": "لذت بردن"}],
+"diyaloglar": [
+ {"baslik": "Danışma Odasında (Dr. Rehnümâ ve Sepîde)", "durum": "Final sınavlarından önce Sepîde uykusuz ve gergin. Üniversitenin danışmanı Dr. Mehtâb Rehnümâ ile konuşuyor.",
+  "kisiler": {"Dr. Rehnümâ": 2, "Sepîde": 4}, "satirlar": [
+  ["Dr. Rehnümâ", "خوش آمدی، سپیده. خسته به نظر می~رسی.", "Ḫoş âmadi, Sepide. Ḫaste be nazar mirasi.", "Hoş geldin Sepîde. Yorgun görünüyorsun."],
+  ["Sepîde", "سه شب است درست نخوابیده~ام. امتحان حقوق مدنی دارم.", "Se şab ast dorost naḫâbide-am. Emtehân-e hoquq-e madani dâram.", "Üç gecedir doğru dürüst uyumadım. Medeni hukuk sınavım var."],
+  ["Dr. Rehnümâ", "وقتی به امتحان فکر می~کنی، اولین جمله~ای که در ذهنت می~آید چیست؟", "Vaqti be emtehân fekr mikoni, avvalin comlei ke dar zehnat miâyad çist?", "Sınavı düşündüğünde aklına gelen ilk cümle ne?"],
+  ["Sepîde", "«اگر بیست نگیرم، شکست خورده~ام.»", "«Agar bist nagiram, şekast ḫorde-am.»", "«Yirmi (tam not) alamazsam yenilmiş olurum.»"],
+  ["Dr. Rehnümâ", "و اگر هجده بگیری؟", "Va agar hejdah begiri?", "Peki on sekiz alırsan?"],
+  ["Sepîde", "(کمی فکر می~کند) راستش... خنده~ام گرفت. هجده نمرهٔ خیلی خوبی است.", "(Kami fekr mikonad) Râstaş... ḫandeam gereft. Hejdah nomre-ye ḫeyli ḫubi ast.", "(Biraz düşünür) Doğrusu... gülesim geldi. On sekiz çok iyi bir not."],
+  ["Dr. Rehnümâ", "پس آن جمله یک واقعیت نیست؛ یک فکر است. اسمش کمال~گرایی است.", "Pas ân comle yek vâqe'iyat nist; yek fekr ast. Esmaş kamâlgarâyi ast.", "Demek o cümle bir gerçek değil; bir düşünce. Adı mükemmeliyetçilik."],
+  ["Sepîde", "یعنی من خیال می~کنم باید همیشه بهترین باشم؟", "Ya'ni man ḫiyâl mikonam bâyad hamişe behtarin bâşam?", "Yani hep en iyi olmam gerektiğini mi sanıyorum?"],
+  ["Dr. Rehnümâ", "دقیقاً. و این فکر به جای انگیزه، ترس می~سازد.", "Daqiqan. Va in fekr be câ-ye angize, tars misâzad.", "Aynen. Bu düşünce de motivasyon yerine korku üretir."],
+  ["Sepîde", "چه کار کنم؟ نمی~توانم فکر نکنم.", "Çe kâr konam? Nemitavânam fekr nakonam.", "Ne yapayım? Düşünmemeyi beceremiyorum."],
+  ["Dr. Rehnümâ", "لازم نیست فکر نکنی. هر وقت آن جمله آمد، بنویسش و جلویش یک جملهٔ واقع~بینانه بنویس.", "Lâzem nist fekr nakoni. Har vaqt ân comle âmad, benevisaş va celowyaş yek comle-ye vâqe'binâne benevis.", "Düşünmemen gerekmiyor. O cümle her geldiğinde yaz ve karşısına gerçekçi bir cümle yaz."],
+  ["Sepîde", "مثلاً: «من برای این امتحان خوب درس خوانده~ام»؟", "Masalan: «Man barâ-ye in emtehân ḫub dars ḫânde-am»?", "Mesela: «Bu sınava iyi çalıştım» mı?"],
+  ["Dr. Rehnümâ", "عالی است. و امشب زود بخواب. ذهن خسته بدبین~تر است.", "Âli ast. Va emşab zud beḫâb. Zehn-e ḫaste badbintar ast.", "Harika. Bu gece de erken yat. Yorgun zihin daha karamsardır."],
+  ["Sepîde", "ممنونم، خانم دکتر. دلم کمی سبک شد.", "Mamnunam, ḫânom doktor. Delam kami sabok şod.", "Teşekkür ederim doktor hanım. İçim biraz hafifledi."]]},
+ {"baslik": "Kütüphanede (Emre ve Sepîde)", "durum": "Sınavdan iki gün önce Emre ile Sepîde kütüphanede mola veriyor.",
+  "kisiler": {"Emre": 1, "Sepîde": 2}, "satirlar": [
+  ["Emre", "سپیده، امروز آرام~تری. چه شده؟", "Sepide, emruz ârâmtari. Çe şode?", "Sepîde, bugün daha sakinsin. Ne oldu?"],
+  ["Sepîde", "پیش مشاور دانشگاه رفتم. فهمیدم بیشتر ترس~هایم از افکار خودم است.", "Piş-e moşâver-e dâneşgâh raftam. Fahmidam biştar-e tarshâyam az afkâr-e ḫodam ast.", "Üniversitenin danışmanına gittim. Korkularımın çoğunun kendi düşüncelerimden geldiğini anladım."],
+  ["Emre", "یعنی چه؟", "Ya'ni çe?", "Ne demek?"],
+  ["Sepîde", "مثلاً پنداشته بودم که اگر نمرهٔ کامل نگیرم، پدرم ناامید می~شود.", "Masalan pendâşte budam ke agar nomre-ye kâmel nagiram, pedaram nâomid mişavad.", "Mesela tam not alamazsam babamın hayal kırıklığına uğrayacağını sanmıştım."],
+  ["Emre", "از پدرت پرسیدی؟", "Az pedarat porsidi?", "Babana sordun mu?"],
+  ["Sepîde", "بله. خندید و گفت: «من فقط می~خواهم سالم و خوشحال باشی.»", "Bale. Ḫandid va goft: «Man faqat miḫâham sâlem va ḫoşhâl bâşi.»", "Evet. Güldü ve dedi ki: «Ben sadece sağlıklı ve mutlu olmanı istiyorum.»"],
+  ["Emre", "دیدی؟ گاهی ذهن ما داستان~هایی می~سازد که واقعیت ندارند.", "Didi? Gâhi zehn-e mâ dâstânhâyi misâzad ke vâqe'iyat nadârand.", "Gördün mü? Bazen zihnimiz gerçek olmayan hikâyeler kurar."],
+  ["Sepîde", "تو هم از چیزی می~ترسی؟", "To ham az çizi mitarsi?", "Sen de bir şeyden korkuyor musun?"],
+  ["Emre", "از اینکه فارسی~ام هیچ~وقت کامل نشود. گاهی از اشتباه~هایم خجالت می~کشم.", "Az inke fârsiam hiçvaqt kâmel naşavad. Gâhi az eştebâhhâyam ḫecâlat mikeşam.", "Farsçamın hiç mükemmel olmamasından. Bazen hatalarımdan utanıyorum."],
+  ["Sepîde", "ولی فارسی تو از فارسی خیلی از ما بهتر است! این هم کمال~گرایی است.", "Vali fârsi-ye to az fârsi-ye ḫeyli az mâ behtar ast! In ham kamâlgarâyi ast.", "Ama senin Farsçan çoğumuzunkinden iyi! Bu da mükemmeliyetçilik."],
+  ["Emre", "(می~خندد) پس هر دو به یک مشاور نیاز داریم.", "(Mi-ḫandad) Pas har do be yek moşâver niyâz dârim.", "(Güler) O zaman ikimizin de bir danışmana ihtiyacı var."],
+  ["Sepîde", "یا به یک چای و کمی دلگرمی.", "Yâ be yek çây va kami delgarmi.", "Ya da bir çaya ve biraz cesaretlendirmeye."],
+  ["Emre", "چای با من، دلگرمی با تو!", "Çây bâ man, delgarmi bâ to!", "Çay benden, cesaret senden!"],
+  ["Sepîde", "قبول. حالا برگردیم سر درس؛ ولی با آرامش.", "Qabul. Hâlâ bargardim sar-e dars; vali bâ ârâmeş.", "Anlaştık. Şimdi derse dönelim; ama sakin sakin."]]}],
+"esle": [
+ ["içim sıkıldı", "دلم گرفت"],
+ ["hoşuma gitti", "خوشم آمد"],
+ ["unuttum", "یادم رفت"],
+ ["(yanlışlıkla) sandım", "خیال کردم"],
+ ["gibi görünmek", "به نظر رسیدن"],
+ ["أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", "رعد، ۲۸"]],
+"okuma": {"baslik": "طب روحانی", "baslikTr": "Ruh Tıbbı", "paragraflar": [
+ ["محمد بن زکریای رازی را بیشتر به عنوان پزشک بیماری~های بدن می~شناسیم، اما او کتابی هم به نام «الطب الروحانی» نوشت، یعنی «پزشکی روح»؛ کتابی که هنوز هم خوانندگان زیادی دارد. رازی در این کتاب بیماری~های اخلاقی و روانی را بررسی می~کند؛ مانند حسادت، اندوه بیش از اندازه و پیروی از هوس. به باور او، همان~طور که بدن بیمار می~شود و درمان لازم دارد، نفس انسان هم بیمار می~شود و باید آن را درمان کرد.",
+  "Muhammed b. Zekeriyyâ er-Râzî'yi daha çok beden hastalıklarının hekimi olarak tanırız, ama o «et-Tıbbü'r-rûhânî», yani «ruhun tıbbı» adlı, bugün de çok okunan bir kitap da yazdı. Râzî bu kitapta ahlaki ve ruhsal hastalıkları inceler; haset, aşırı keder ve hevese uymak gibi. Ona göre beden nasıl hastalanır ve tedaviye ihtiyaç duyarsa, insanın nefsi de hastalanır ve tedavi edilmelidir."],
+ ["روش درمان رازی بیشتر بر عقل تکیه دارد. او طب روحانی را قانع کردن نفس با دلیل و برهان می~داند تا رفتارهای انسان از اندازهٔ درست کمتر یا بیشتر نشود. به عبارت دیگر، کشمکش اصلی میان عقل و هوس است: هوس ما را به سوی لذت زودگذر می~کشد و عقل پیامدها را می~بیند. کسی که این کشمکش را بشناسد، بهتر می~تواند بر احساسات خود فرمان براند و از رنج~های بی~فایده رها شود؛ این همان چیزی است که رازی آن را سلامت نفس می~نامد.",
+  "Râzî'nin tedavi yöntemi daha çok akla dayanır. O ruh tıbbını, insanın davranışları doğru ölçüden eksik ya da fazla olmasın diye nefsi delil ve kanıtla ikna etmek olarak görür. Başka bir deyişle asıl mücadele akıl ile heves arasındadır: Heves bizi geçici zevke çeker, akıl ise sonuçları görür. Bu mücadeleyi tanıyan kişi duygularına daha iyi hükmedebilir ve faydasız acılardan kurtulabilir; Râzî'nin nefis sağlığı dediği de budur."],
+ ["جالب است که بعضی از روش~های امروزی روان~شناسی هم به نقش افکار در احساسات توجه دارند. بر اساس این دیدگاه، فقط رویدادها ما را غمگین یا نگران نمی~کنند، بلکه تفسیری که از آن~ها داریم هم مهم است. کسی که می~پندارد «اگر کامل نباشم، ارزشی ندارم»، از کوچک~ترین اشتباه رنج می~برد. پرسیدن از خود که «آیا این فکر واقعاً درست است؟» قدم اول آرامش است، چون بسیاری از افکار ما فقط عادت~اند، نه حقیقت. البته در فرهنگ اسلامی، آرامش دل با یاد خدا هم پیوند دارد؛ قرآن می~فرماید: «أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ».",
+  "Bugünkü bazı psikoloji yöntemlerinin de düşüncelerin duygulardaki rolüne dikkat etmesi ilginçtir. Bu görüşe göre bizi üzen ya da kaygılandıran yalnızca olaylar değildir; onlara verdiğimiz yorum da önemlidir. «Mükemmel değilsem değerim yok» sanan biri en küçük hatadan acı çeker. Kendine «Bu düşünce gerçekten doğru mu?» diye sormak huzurun ilk adımıdır, çünkü düşüncelerimizin çoğu yalnızca alışkanlıktır, hakikat değil. Elbette İslam kültüründe gönül huzuru Allah'ı anmakla da bağlantılıdır; Kur'an «Bilin ki kalpler ancak Allah'ı anmakla huzur bulur» buyurur."]],
+ "sorular": [
+  {"s": "«الطب الروحانی» یعنی چه؟", "tr": "«et-Tıbbü'r-rûhânî» ne demektir?", "c": ["پزشکی روح", "پزشکی گیاهی", "پزشکی کودکان"], "d": 0},
+  {"s": "رازی در این کتاب کدام بیماری~ها را بررسی می~کند؟", "tr": "Râzî bu kitapta hangi hastalıkları inceler?", "c": ["حسادت، اندوه زیاد و پیروی از هوس", "سرماخوردگی و تب", "شکستگی استخوان"], "d": 0},
+  {"s": "روش درمان رازی بیشتر بر چه تکیه دارد؟", "tr": "Râzî'nin tedavi yöntemi daha çok neye dayanır?", "c": ["عقل و دلیل", "داروهای گیاهی", "جراحی"], "d": 0},
+  {"s": "طبق متن، کشمکش اصلی میان چیست؟", "tr": "Metne göre asıl mücadele neyin arasındadır?", "c": ["عقل و هوس", "بدن و لباس", "شهر و روستا"], "d": 0},
+  {"s": "قدم اول آرامش در روش~های امروزی چیست؟", "tr": "Bugünkü yöntemlerde huzurun ilk adımı nedir?", "c": ["پرسیدن اینکه آیا این فکر درست است", "فراموش کردن همه چیز", "خواب زیاد"], "d": 0}]},
+"kur": [
+ {"tr": "Bu filmi çok beğendim.", "parca": ["از این فیلم", "خیلی", "خوشم", "آمد."], "sahte": ["من خوش", "آمدم."]},
+ {"tr": "Birinin kapıyı çaldığını sandım.", "parca": ["خیال کردم", "کسی", "در را", "زد."], "sahte": ["خیال دادم", "بزند."]},
+ {"tr": "Çok yorgun görünüyorsun.", "parca": ["خیلی", "خسته", "به نظر", "می~رسی."], "sahte": ["می~کنی.", "به نظرم"]},
+ {"tr": "Bugün geleceğini sanmıyorum.", "parca": ["گمان", "نمی~کنم", "امروز", "بیاید."], "sahte": ["می~آید.", "گمانم"]}],
+"kelimeler": [
+ {"k": "ذهن", "ok": "zehn", "t": "isim", "tr": "zihin", "tanim": "نیرویی در انسان که با آن فکر می~کند، به یاد می~آورد و می~فهمد.", "tanimTr": "İnsanın düşündüğü, hatırladığı ve anladığı güç.", "ornek": "این سؤال از ذهنم بیرون نمی~رود.", "ornekOk": "In so'âl az zehnam birun nemiravad.", "ornekTr": "Bu soru aklımdan çıkmıyor.", "bicim": ["ذهن", "ذهنت", "ذهنم"]},
+ {"k": "روان", "ok": "ravân", "t": "isim / sıfat", "tr": "ruh, psişe; akıcı", "tanim": "بخش درونی انسان که احساس و فکر در آن است؛ به عنوان صفت: آسان و بی~گیر.", "tanimTr": "İnsanın duygu ve düşüncenin bulunduğu iç yanı; sıfat olarak: kolay ve takılmadan akan.", "ornek": "ورزش برای سلامت جسم و روان مفید است.", "ornekOk": "Varzeş barâ-ye salâmat-e cesm va ravân mofid ast.", "ornekTr": "Spor beden ve ruh sağlığı için yararlıdır."},
+ {"k": "عاطفه", "ok": "âtefe", "t": "isim", "tr": "duygu, şefkat", "tanim": "احساس محبت و دلبستگی به دیگران.", "tanimTr": "Başkalarına karşı sevgi ve bağlılık duygusu.", "ornek": "مادر با عاطفه با کودکش حرف می~زد.", "ornekOk": "Mâdar bâ âtefe bâ kudakaş harf mizad.", "ornekTr": "Anne çocuğuyla şefkatle konuşuyordu.", "bicim": ["عاطفه", "عواطف", "عاطفهٔ"]},
+ {"k": "خودباوری", "ok": "ḫodbâvari", "t": "isim", "tr": "kendine inanma, öz güven", "tanim": "باور داشتن به توانایی~ها و ارزش خود.", "tanimTr": "Kendi yeteneklerine ve değerine inanma.", "ornek": "معلم خوب خودباوری شاگردانش را تقویت می~کند.", "ornekOk": "Mo'allem-e ḫub ḫodbâvari-ye şâgerdânaş râ taqviyat mikonad.", "ornekTr": "İyi öğretmen öğrencilerinin öz güvenini güçlendirir.", "bicim": ["خودباوری", "خودباوری~اش"]},
+ {"k": "کمال~گرایی", "ok": "kamâlgarâyi", "t": "isim", "tr": "mükemmeliyetçilik", "tanim": "خواستن اینکه همه چیز بی~عیب و کامل باشد، حتی وقتی ممکن نیست.", "tanimTr": "Mümkün olmasa bile her şeyin kusursuz ve eksiksiz olmasını isteme.", "ornek": "کمال~گرایی گاهی کار را به تعویق می~اندازد.", "ornekOk": "Kamâlgarâyi gâhi kâr râ be ta'viq miandâzad.", "ornekTr": "Mükemmeliyetçilik bazen işi erteletir."},
+ {"k": "تلقین", "ok": "talqin", "t": "isim", "tr": "telkin", "tanim": "وارد کردن یک فکر در ذهن خود یا دیگری با تکرار.", "tanimTr": "Bir düşünceyi tekrar ederek kendi ya da başkasının zihnine yerleştirme.", "ornek": "با تلقین مثبت به خودش دلگرمی داد.", "ornekOk": "Bâ talqin-e mosbat be ḫodaş delgarmi dâd.", "ornekTr": "Olumlu telkinle kendini cesaretlendirdi."},
+ {"k": "پنداشتن", "ok": "pendâştan", "t": "fiil", "tr": "sanmak (edebî)", "tanim": "چیزی را در ذهن درست دانستن، گاهی به اشتباه.", "tanimTr": "Bir şeyi zihninde doğru saymak, bazen yanlışlıkla.", "ornek": "پنداشت که کسی او را نمی~بیند.", "ornekOk": "Pendâşt ke kasi u râ nemibinad.", "ornekTr": "Kimsenin onu görmediğini sandı.", "bicim": ["پنداشتن", "پنداشته", "می~پندارد", "پنداشتم", "پنداشت"]},
+ {"k": "تصور", "ok": "tasavvor", "t": "isim", "tr": "tasavvur, hayal, sanı", "tanim": "تصویری که در ذهن از چیزی ساخته می~شود.", "tanimTr": "Zihinde bir şey hakkında kurulan görüntü.", "ornek": "تصور من از این شهر کاملاً اشتباه بود.", "ornekOk": "Tasavvor-e man az in şahr kâmelan eştebâh bud.", "ornekTr": "Bu şehir hakkındaki hayalim tamamen yanlıştı."},
+ {"k": "مشاور", "ok": "moşâver", "t": "isim", "tr": "danışman", "tanim": "کسی که با دانش و تجربه~اش به دیگران راهنمایی می~دهد.", "tanimTr": "Bilgisi ve deneyimiyle başkalarına yol gösteren kişi.", "ornek": "مشاور تحصیلی به من کمک کرد رشته~ام را انتخاب کنم.", "ornekOk": "Moşâver-e tahsili be man komak kard reşteam râ enteḫâb konam.", "ornekTr": "Eğitim danışmanı bölümümü seçmeme yardım etti."},
+ {"k": "دلگرمی", "ok": "delgarmi", "t": "isim", "tr": "cesaret verme, moral, yüreklendirme", "tanim": "امید و نیرویی که سخن یا کار کسی به آدم می~دهد.", "tanimTr": "Birinin sözünün ya da işinin insana verdiği umut ve güç.", "ornek": "حرف~های تو برایم دلگرمی بزرگی بود.", "ornekOk": "Harfhâ-ye to barâyam delgarmi-ye bozorgi bud.", "ornekTr": "Sözlerin bana büyük moral oldu."},
+ {"k": "شرم", "ok": "şarm", "t": "isim", "tr": "utanç, haya", "tanim": "حالتی که انسان از کار نادرست یا از دیده شدن ناراحت می~شود.", "tanimTr": "İnsanın yanlış bir işten ya da görülmekten rahatsız olduğu hâl.", "ornek": "از شرم سرخ شد.", "ornekOk": "Az şarm sorḫ şod.", "ornekTr": "Utançtan kızardı."},
+ {"k": "افکار", "ok": "afkâr", "t": "isim (çoğul)", "tr": "düşünceler", "tanim": "جمع «فکر»؛ آنچه در ذهن می~گذرد.", "tanimTr": "«Fikr»in çoğulu; zihinden geçenler.", "ornek": "افکار منفی را بنویس و بررسی کن.", "ornekOk": "Afkâr-e manfi râ benevis va barresi kon.", "ornekTr": "Olumsuz düşünceleri yaz ve incele."},
+ {"k": "شکست", "ok": "şekast", "t": "isim", "tr": "yenilgi, başarısızlık", "tanim": "نرسیدن به هدف یا باختن در کار و مسابقه.", "tanimTr": "Hedefe ulaşamama ya da bir işte veya yarışmada kaybetme.", "ornek": "شکست پلی به سوی موفقیت است.", "ornekOk": "Şekast poli be su-ye movaffaqiyat ast.", "ornekTr": "Yenilgi başarıya giden bir köprüdür."},
+ {"k": "امید", "ok": "omid", "t": "isim", "tr": "umut", "tanim": "انتظار رسیدن چیزی خوب در آینده.", "tanimTr": "Gelecekte iyi bir şeyin gelmesini bekleme.", "ornek": "هیچ~وقت امیدت را از دست نده.", "ornekOk": "Hiçvaqt omidat râ az dast nade.", "ornekTr": "Umudunu asla kaybetme.", "bicim": ["امید", "امیدت"]},
+ {"k": "خوش~بینی", "ok": "ḫoşbini", "t": "isim", "tr": "iyimserlik", "tanim": "نگاه مثبت به آینده و به دیگران.", "tanimTr": "Geleceğe ve başkalarına olumlu bakış.", "ornek": "خوش~بینی او به همهٔ گروه انرژی می~داد.", "ornekOk": "Ḫoşbini-ye u be hame-ye goruh enerji midâd.", "ornekTr": "Onun iyimserliği bütün gruba enerji veriyordu."},
+ {"k": "بدبینی", "ok": "badbini", "t": "isim", "tr": "karamsarlık, kötümserlik; kuşkuculuk", "tanim": "نگاه منفی به آینده یا بی~اعتمادی به دیگران.", "tanimTr": "Geleceğe olumsuz bakış ya da başkalarına güvensizlik.", "ornek": "بدبینی بی~دلیل، دوستی را خراب می~کند.", "ornekOk": "Badbini-ye bidalil, dusti râ ḫarâb mikonad.", "ornekTr": "Sebepsiz kuşkuculuk dostluğu bozar.", "bicim": ["بدبینی", "بدبینی~اش", "بدبین~تر"]},
+ {"k": "سرخوردگی", "ok": "sarḫordegi", "t": "isim", "tr": "hayal kırıklığı", "tanim": "ناراحتی کسی که به آنچه انتظار داشت نرسیده است.", "tanimTr": "Beklediğine ulaşamayan kişinin üzüntüsü.", "ornek": "بعد از رد شدن در مصاحبه، دچار سرخوردگی شد.", "ornekOk": "Ba'd az rad şodan dar mosâhebe, doçâr-e sarḫordegi şod.", "ornekTr": "Mülakatta reddedilince hayal kırıklığına uğradı."},
+ {"k": "ناخودآگاه", "ok": "nâḫodâgâh", "t": "sıfat / zarf", "tr": "bilinçsiz(ce), farkında olmadan; bilinçaltı", "tanim": "بدون آگاهی و اراده؛ همچنین بخشی از ذهن که از آن آگاه نیستیم.", "tanimTr": "Bilinç ve irade olmadan; ayrıca zihnin farkında olmadığımız bölümü.", "ornek": "ناخودآگاه لبخند زد.", "ornekOk": "Nâḫodâgâh labḫand zad.", "ornekTr": "Farkında olmadan gülümsedi."},
+ {"k": "خودآگاهی", "ok": "ḫodâgâhi", "t": "isim", "tr": "öz farkındalık", "tanim": "شناختن احساسات، افکار و رفتارهای خود.", "tanimTr": "Kendi duygularını, düşüncelerini ve davranışlarını tanıma.", "ornek": "خودآگاهی اولین قدم تغییر است.", "ornekOk": "Ḫodâgâhi avvalin qadam-e taqyir ast.", "ornekTr": "Öz farkındalık değişimin ilk adımıdır."},
+ {"k": "رنج", "ok": "ranc", "t": "isim", "tr": "acı, ızdırap, sıkıntı", "tanim": "درد و سختی جسمی یا روحی.", "tanimTr": "Bedensel ya da ruhsal acı ve zorluk.", "ornek": "رنج سفر را با شوق دیدار تحمل کردیم.", "ornekOk": "Ranc-e safar râ bâ şowq-e didâr tahammol kardim.", "ornekTr": "Yolculuğun zahmetine kavuşma sevinciyle katlandık.", "bicim": ["رنج", "رنج~ها"]}],
+"hikaye": {"baslik": "بیست یا هجده", "baslikTr": "Yirmi mi, On Sekiz mi", "paragraflar": [
+ ["هفتهٔ امتحان~های پایانی بود و سپیده سه شب درست نخوابیده بود. هر بار که کتاب حقوق مدنی را باز می~کرد، صدایی در ذهنش تکرار می~کرد: «اگر بیست نگیری، همه چیز تمام است.» دست~هایش سرد می~شد، دلش می~گرفت و حوصله~اش زود سر می~رفت. ناخودآگاه گوشی را برمی~داشت و دوباره زمین می~گذاشت. فکر می~کرد بقیهٔ دانشجوها همه چیز را بهتر از او می~دانند.",
+  "Final sınavları haftasıydı ve Sepîde üç gecedir doğru dürüst uyumamıştı. Medeni hukuk kitabını her açtığında zihninde bir ses tekrarlıyordu: «Yirmi alamazsan her şey biter.» Elleri soğuyor, içi sıkılıyor, canı çabuk sıkılıyordu. Farkında olmadan telefonu alıyor, tekrar bırakıyordu. Diğer öğrencilerin her şeyi ondan daha iyi bildiğini düşünüyordu."],
+ ["امره که در کتابخانه کنار او درس می~خواند، متوجه رنگ~پریدگی~اش شد و گفت: «دانشگاه یک مشاور دارد. من هم پارسال پیشش رفتم.» سپیده اول از شرم نمی~خواست برود. پنداشته بود که فقط آدم~های خیلی ضعیف پیش مشاور می~روند. اما وقتی امره با خنده گفت که خودش هم برای ترس از اشتباه~های فارسی رفته است، سپیده قبول کرد.",
+  "Kütüphanede yanında ders çalışan Emre onun solgunluğunu fark etti ve dedi ki: «Üniversitenin bir danışmanı var. Ben de geçen yıl gittim.» Sepîde önce utancından gitmek istemedi. Danışmana yalnızca çok zayıf insanların gittiğini sanmıştı. Ama Emre gülerek kendisinin de Farsça hatalarından korktuğu için gittiğini söyleyince Sepîde kabul etti."],
+ ["دکتر مهتاب رهنما، روان~شناس و مشاور دانشگاه، زنی آرام و مهربان بود و می~گفت سلامت روان به اندازهٔ سلامت بدن مهم است. اول فقط گوش داد. بعد پرسید: «وقتی به امتحان فکر می~کنی، اولین جمله~ای که در ذهنت می~آید چیست؟» سپیده گفت: «اگر بیست نگیرم، شکست خورده~ام.» دکتر پرسید: «و اگر هجده بگیری؟» سپیده کمی فکر کرد و خنده~اش گرفت: «هجده نمرهٔ خیلی خوبی است!» دکتر گفت: «پس آن جمله یک واقعیت نیست؛ یک فکر است. اسمش کمال~گرایی است.»",
+  "Üniversitenin psikoloğu ve danışmanı Dr. Mehtâb Rehnümâ sakin ve şefkatli bir kadındı; ruh sağlığının beden sağlığı kadar önemli olduğunu söylerdi. Önce yalnızca dinledi. Sonra sordu: «Sınavı düşündüğünde aklına gelen ilk cümle ne?» Sepîde dedi ki: «Yirmi alamazsam yenilmiş olurum.» Doktor sordu: «Peki on sekiz alırsan?» Sepîde biraz düşündü ve gülesi geldi: «On sekiz çok iyi bir not!» Doktor dedi ki: «Demek o cümle bir gerçek değil; bir düşünce. Adı mükemmeliyetçilik.»"],
+ ["دکتر رهنما توضیح داد که افکار ما بر احساسات و رفتار ما اثر می~گذارند. «کسی که می~پندارد همیشه باید بهترین باشد، از هر اشتباه کوچکی رنج می~برد. این فکر به جای انگیزه، ترس می~سازد و ترس هم ذهن را قفل می~کند.» بعد تمرینی به او داد: هر وقت آن جملهٔ همیشگی آمد، آن را بنویسد و جلویش یک جملهٔ واقع~بینانه بنویسد. این تلقین نیست، گفت؛ نگاه دقیق~تر به واقعیت است.",
+  "Dr. Rehnümâ düşüncelerimizin duygularımızı ve davranışlarımızı etkilediğini açıkladı. «Hep en iyi olması gerektiğini sanan kişi her küçük hatadan acı çeker. Bu düşünce motivasyon yerine korku üretir, korku da zihni kilitler.» Sonra ona bir alıştırma verdi: O bildik cümle her geldiğinde onu yazacak ve karşısına gerçekçi bir cümle yazacaktı. Bunun telkin olmadığını, gerçeğe daha dikkatli bakmak olduğunu söyledi."],
+ ["آن شب سپیده دفترش را باز کرد. نوشت: «اگر کامل نباشم، پدرم ناامید می~شود.» و روبه~رویش نوشت: «من این را نمی~دانم؛ فقط تصور کرده~ام.» فردا از پدرش پرسید. پدر خندید و گفت: «دخترم، من فقط می~خواهم سالم و خوشحال باشی. نمره برای من در درجهٔ دوم است.» آن حرف برای سپیده دلگرمی بزرگی بود و امید تازه~ای به دلش آورد. سال~ها بدبینی~اش دربارهٔ انتظار پدر، بی~پایه بوده است.",
+  "O gece Sepîde defterini açtı. Şunu yazdı: «Mükemmel olmazsam babam hayal kırıklığına uğrar.» Karşısına da yazdı: «Bunu bilmiyorum; yalnızca tasavvur ettim.» Ertesi gün babasına sordu. Babası güldü ve dedi ki: «Kızım, ben sadece sağlıklı ve mutlu olmanı istiyorum. Not benim için ikinci planda.» Bu söz Sepîde için büyük bir cesaret oldu ve gönlüne yeni bir umut getirdi. Yıllarca babasının beklentisi hakkındaki kuşkuculuğu temelsizmiş."],
+ ["دکتر رهنما در جلسهٔ دوم از کتاب «الطب الروحانی» رازی برایش گفت: «رازی هزار سال پیش نوشته که نفس هم مانند بدن بیمار می~شود و باید آن را با عقل و دلیل درمان کرد.» سپیده پرسید: «و ایمان؟» دکتر لبخند زد: «من خودم وقتی نگرانم، این آیه را می~خوانم: أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ. عقل و دل با هم کار می~کنند.» سپیده آن شب پیش از خواب دعا کرد و برای اولین بار در آن هفته آرام خوابید.",
+  "Dr. Rehnümâ ikinci görüşmede ona Râzî'nin «et-Tıbbü'r-rûhânî» kitabından söz etti: «Râzî bin yıl önce nefsin de beden gibi hastalandığını ve akıl ve delille tedavi edilmesi gerektiğini yazmış.» Sepîde sordu: «Ya iman?» Doktor gülümsedi: «Ben kendim endişelendiğimde şu ayeti okurum: Bilin ki kalpler ancak Allah'ı anmakla huzur bulur. Akıl ve gönül birlikte çalışır.» Sepîde o gece yatmadan önce dua etti ve o hafta ilk kez huzurla uyudu."],
+ ["روز امتحان، سپیده باز هم کمی نگران بود، اما این بار نگرانی~اش را می~شناخت. خودآگاهی به او کمک کرد: «این صدای کمال~گرایی است، نه صدای واقعیت.» سؤال سوم را نمی~دانست؛ به جای اینکه در سرخوردگی غرق شود، به سراغ سؤال بعدی رفت. وقتی از جلسه بیرون آمد، امره منتظرش بود. سپیده گفت: «نمی~دانم چند می~گیرم، ولی می~دانم که بهترینِ امروزم را دادم.»",
+  "Sınav günü Sepîde yine biraz endişeliydi, ama bu kez endişesini tanıyordu. Öz farkındalık ona yardım etti: «Bu mükemmeliyetçiliğin sesi, gerçeğin değil.» Üçüncü soruyu bilmiyordu; hayal kırıklığına gömülmek yerine sonraki soruya geçti. Sınavdan çıktığında Emre onu bekliyordu. Sepîde dedi ki: «Kaç alacağımı bilmiyorum, ama bugünkü en iyimi verdiğimi biliyorum.»"],
+ ["یک هفته بعد نمره~ها اعلام شد: هجده و نیم. سپیده به عدد نگاه کرد و برخلاف تصورش هیچ غمی احساس نکرد. خودباوری~اش از یک نمره بزرگ~تر شده بود. به دکتر رهنما پیام داد: «هجده و نیم؛ و حالم بیست است!» امره در جواب پیامش یک شکلک خنده فرستاد و نوشت: «خوش~بینی مسری است؛ من هم از فردا از اشتباه~های فارسی~ام خجالت نمی~کشم.» عاطفهٔ دو دوست، از هر مشاوره~ای کارسازتر بود.",
+  "Bir hafta sonra notlar açıklandı: on sekiz buçuk. Sepîde rakama baktı ve beklediğinin aksine hiç üzüntü duymadı. Öz güveni bir nottan daha büyük olmuştu. Dr. Rehnümâ'ya mesaj attı: «On sekiz buçuk; ama hâlim yirmi!» Emre mesajına gülen bir surat gönderdi ve yazdı: «İyimserlik bulaşıcıdır; ben de yarından itibaren Farsça hatalarımdan utanmıyorum.» İki dostun şefkati her danışmanlıktan daha işe yarardı."]],
+ "sorular": [
+  {"s": "چرا سپیده سه شب نخوابیده بود؟", "tr": "Sepîde neden üç gece uyumamıştı?", "c": ["از نگرانی امتحان", "به خاطر سفر", "چون بیمار بود"], "d": 0},
+  {"s": "چه کسی پیشنهاد کرد پیش مشاور برود؟", "tr": "Danışmana gitmeyi kim önerdi?", "c": ["امره", "پدرش", "استاد کریمی"], "d": 0},
+  {"s": "چرا سپیده اول نمی~خواست برود؟", "tr": "Sepîde başta neden gitmek istemedi?", "c": ["از شرم؛ می~پنداشت فقط آدم~های ضعیف می~روند", "چون وقت نداشت", "چون مشاور را نمی~شناخت"], "d": 0},
+  {"s": "دکتر رهنما اسم آن فکر را چه گذاشت؟", "tr": "Dr. Rehnümâ o düşünceye ne ad verdi?", "c": ["کمال~گرایی", "حسادت", "تنبلی"], "d": 0},
+  {"s": "پدر سپیده دربارهٔ نمره چه گفت؟", "tr": "Sepîde'nin babası not hakkında ne dedi?", "c": ["فقط می~خواهد او سالم و خوشحال باشد", "باید حتماً بیست بگیرد", "چیزی نگفت"], "d": 0},
+  {"s": "دکتر رهنما از کدام کتاب حرف زد؟", "tr": "Dr. Rehnümâ hangi kitaptan söz etti?", "c": ["الطب الروحانی رازی", "شاهنامه", "گلستان"], "d": 0},
+  {"s": "نمرهٔ سپیده چند شد؟", "tr": "Sepîde'nin notu kaç oldu?", "c": ["هجده و نیم", "بیست", "دوازده"], "d": 0}],
+ "ozet": {"tr": "Sepîde sınav kaygısının kaynağının mükemmeliyetçi bir düşünce olduğunu danışmanla fark etti; akıl ve imanla sakinleşti ve sonucu huzurla karşıladı.", "parca": ["سپیده", "با کمک مشاور فهمید", "ریشهٔ نگرانی~اش یک فکر کمال~گرایانه است،", "با عقل و ایمان آرام شد", "و نمره~اش را با آرامش پذیرفت."], "sahte": ["بیست گرفت", "امتحان را نداد"]}}
+}
+
+if __name__ == "__main__":
+    yaz(U)
