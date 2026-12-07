@@ -1,0 +1,186 @@
+# C1 Ünite 13 — Farsça Tefsir (tefsir dili: «یعنی»، «مراد از … … است»، «گفته~اند»، «شأن نزول این آیه …»، «در قرائتی دیگر …»; çeviri türleri: واژه~به~واژه (kelimesi kelimesine) / آزاد; edilgen ve kişisiz anlatım «روایت شده است که …»)
+# Kaynak kontrolü: TDV İA «Keşfü'l-esrâr» (Rıza Kurtuluş): Ebü'l-Fazl Reşîdüddin Ahmed b. Ebû Saîd el-Meybüdî el-Yezdî; Yezd'in Meybüd kasabasında yaşadı; tefsirini yazdığı 520 (1126) yılından sonra vefat etti; tam adı «Keşfü'l-esrâr ve uddetü'l-ebrâr»; bazı kaynaklarda Teftâzânî'ye ya da Hâce Abdullah-ı Herevî'ye nispet edilmiştir; birkaç âyeti «meclis» adıyla bir araya getirir, her âyette üç aşama (nevbet): 1) Farsça çeviri, 2) başka eserlerden yararlanarak yorum, meşhur kıraatler, nüzul sebepleri, ilgili hükümler, 3) tasavvufî yorum.
+#   abadis.ir (کشف الاسرار): Meybüdî eserine 520 başlarında başladı; örnek aldığı, Hâce Abdullah-ı Ensârî'nin bugün tam olarak elde olmayan meşhur tefsiridir.
+#   Marmara Ü. tezi (Abdullah Ensârî Herevî ve Sad Meydân): İsmâil Hakkı Bursevî'nin Rûhu'l-beyân'ı Keşfü'l-esrâr kanalıyla Ensârî'den iktibaslar yapar.
+#   Fâtiha 1/1–3'ün Farsça çevirisi bu ünitenin kendi örnek çevirisidir (yaygın Farsça meal kalıplarıyla); belirli bir mealden alıntı değildir. Meybüdî'den birebir alıntı yapılmadı. Kişiler kurgudur.
+# Çalıştır: python3 tools/farsca/c1_13.py  →  data/farsca-ders/c1-13.json   ("~" = yarım boşluk)
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import yaz
+
+U = {
+"id": "c1-13",
+"giris": {"baslik": "Üç Nöbetli Tefsir", "cumleler": [
+ ["کشف~الاسرار یکی از کهن~ترین تفسیرهای عرفانی به زبان فارسی است.", "Kaşf ol-Asrâr yeki az kohantarin tafsirhâ-ye erfâni be zabân-e fârsi ast.", "Keşfü'l-esrâr Farsçadaki en eski tasavvufî tefsirlerden biridir."],
+ ["میبدی نوشتن آن را در سال ۵۲۰ آغاز کرد.", "Meybodi neveştan-e ân râ dar sâl-e 520 âqâz kard.", "Meybüdî onu yazmaya 520 yılında başladı."],
+ ["سرمشق او تفسیر خواجه عبدالله انصاری بود.", "Sarmaşq-e u tafsir-e Ḫâce Abdollâh-e Ansâri bud.", "Örneği Hâce Abdullah-ı Ensârî'nin tefsiriydi."],
+ ["هر آیه را در سه نوبت تفسیر می~کند.", "Har âye râ dar se nowbat tafsir mikonad.", "Her âyeti üç nöbette tefsir eder."],
+ ["نوبت اول ترجمهٔ فارسی آیه است.", "Nowbat-e avval tarjome-ye fârsi-ye âye ast.", "Birinci nöbet âyetin Farsça çevirisidir."],
+ ["نوبت سوم، لطایف عرفانی آیه را بیان می~کند.", "Nowbat-e sevvom, latâyef-e erfâni-ye âye râ bayân mikonad.", "Üçüncü nöbet âyetin tasavvufî inceliklerini anlatır."]]},
+"gramer": {
+ "baslik": "Tefsirin Dili",
+ "aciklama": "Farsça tefsirler, Kur'an'ı Farsça konuşan halka açmak için yazıldı. Bu metinlerin dili belli kalıplar taşır; onları tanıyan, hangi cümlenin âyetin çevirisi, hangisinin müfessirin yorumu, hangisinin bir rivayet olduğunu ayırt eder.<br><br><b>1. Açıklama:</b> <span class='fa'>یعنی …</span>, <span class='fa'>مراد از … ، … است</span> (…den kasıt …dır).<br><b>2. Rivayet ve görüş aktarma:</b> <span class='fa'>گفته~اند که …</span> (… demişlerdir), <span class='fa'>روایت شده است که …</span>, <span class='fa'>به قولی …</span>. Edilgen ve kişisiz yapı, müfessirin sözü kendine mal etmediğini gösterir.<br><b>3. Tefsir terimleri:</b> <span class='fa'>شأن نزول</span> (nüzul sebebi), <span class='fa'>قرائت</span> (kıraat), <span class='fa'>در قرائتی دیگر …</span>.<br><b>4. Çeviri türleri:</b> <span class='fa'>ترجمهٔ واژه~به~واژه</span> (kelimesi kelimesine): Arapça dizilişi izler, Farsçası bazen ağırdır; <span class='fa'>ترجمهٔ آزاد</span>: anlamı Farsçanın doğal dizilişiyle verir. Eski Farsça tefsirlerin çeviri bölümleri çoğu zaman birinciye yakındır.<br><b>5. Üç nöbet (Keşfü'l-esrâr):</b> <span class='fa'>نوبت اول</span>: Farsça çeviri; <span class='fa'>نوبت دوم</span>: tefsir — kıraatler, nüzul sebepleri, hükümler; <span class='fa'>نوبت سوم</span>: tasavvufî (<span class='fa'>اشاری</span>) yorum.",
+ "tablolar": [
+  {"baslik": "Kim konuşuyor?", "satirlar": [
+   ["Kalıp", "Ne gösterir?", "Türkçe"],
+   ["(âyet çevirisi)", "âyetin anlamı", "—"],
+   ["یعنی / مراد از …", "müfessirin açıklaması", "yani / kasıt"],
+   ["گفته~اند که …", "başkalarının görüşü", "demişlerdir ki"],
+   ["روایت شده است که …", "rivayet", "rivayet edilmiştir ki"]],
+   "renk": ["o", "", ""]},
+  {"baslik": "Bir âyet, iki çeviri (örnek)", "satirlar": [
+   ["Arapça", "Kelimesi kelimesine", "Serbest"],
+   ["بسم الله الرحمن الرحیم", "به نام خدای بخشایندهٔ مهربان", "به نام خداوندی که بخشنده و مهربان است"],
+   ["الحمد لله رب العالمین", "ستایش خدای را، پروردگار جهانیان", "همهٔ ستایش~ها از آنِ خداست که پروردگار جهانیان است"]],
+   "renk": ["o", "", ""]}],
+ "kartBaslik": "Tefsir Kalıpları (dokun, dinle)",
+ "kartlar": [
+  ["شأن نزول", "nüzul sebebi", "شأن نزول"],
+  ["قرائت", "kıraat", "قرائت"],
+  ["گفته~اند که", "demişlerdir ki", "گفته اند که"],
+  ["روایت شده است", "rivayet edilmiştir", "روایت شده است"],
+  ["مراد از … است", "…den kasıt", "مراد از"],
+  ["ترجمهٔ واژه~به~واژه", "kelimesi kelimesine çeviri", "ترجمه ی واژه به واژه"],
+  ["تفسیر اشاری", "işârî tefsir", "تفسیر اشاری"]],
+ "notlar": [
+  "<b>Meybüdî:</b> Ebü'l-Fazl Reşîdüddin Ahmed el-Meybüdî, Yezd'in Meybüd kasabasında yaşadı; hayatı hakkında bundan fazla bilgi yoktur. Tefsirine 520 (1126) yılında başladı ve bu tarihten sonra öldü. Eser bazı kaynaklarda yanlışlıkla Teftâzânî'ye ya da Abdullah-ı Herevî'ye nispet edilmiştir (TDV İA).",
+  "<b>Yöntem:</b> Birkaç âyeti bir «meclis» altında toplar; her âyette üç nöbet izler: Farsça çeviri; kıraatler, nüzul sebepleri ve hükümleri içeren tefsir; tasavvufî yorum (TDV İA). Örnek aldığı, bugün tam olarak elde olmayan Abdullah-ı Ensârî tefsiridir.",
+  "<b>Türk dünyasında iz:</b> İsmâil Hakkı Bursevî'nin Rûhu'l-beyân'ı, Ensârî'den yaptığı iktibasları Keşfü'l-esrâr aracılığıyla alır (Marmara Ü. tezi)."],
+ "ornekler": [
+  ["مراد از «عالمین» در این آیه، همهٔ جهانیان است.", "Morâd az «âlamin» dar in âye, hame-ye jahâniyân ast.", "Bu âyetteki «âlemîn»den kasıt, bütün âlemlerdir."],
+  ["گفته~اند که این آیه در مکه نازل شده است.", "Gofte-and ke in âye dar Makke nâzel şode ast.", "Bu âyetin Mekke'de indiği söylenmiştir."],
+  ["شأن نزول این آیه در کتاب~های تفسیر آمده است.", "Şa'n-e nozul-e in âye dar ketâbhâ-ye tafsir âmade ast.", "Bu âyetin nüzul sebebi tefsir kitaplarında geçer."],
+  ["در قرائتی دیگر، این واژه به شکل دیگری خوانده شده است.", "Dar qerâ'ati digar, in vâje be şekl-e digari ḫânde şode ast.", "Başka bir kıraatte bu kelime farklı okunmuştur."],
+  ["ترجمهٔ واژه~به~واژه گاهی فارسی را سنگین می~کند.", "Tarjome-ye vâje-be-vâje gâhi fârsi râ sangin mikonad.", "Kelimesi kelimesine çeviri bazen Farsçayı ağırlaştırır."],
+  ["روایت شده است که پیامبر این سوره را بسیار می~خواند. (kalıp örneği)", "Revâyat şode ast ke payâmbar in sure râ besyâr miḫând.", "Peygamber'in bu sureyi çok okuduğu rivayet edilmiştir. (kalıp örneği)"],
+  ["تفسیر اشاری به لطایف و اسرار آیه می~پردازد.", "Tafsir-e eşâri be latâyef va asrâr-e âye mipardâzad.", "İşârî tefsir âyetin incelik ve sırlarıyla ilgilenir."],
+  ["تفسیر روایی بیشتر بر روایات تکیه دارد.", "Tafsir-e revâyi biştar bar revâyât tekye dârad.", "Rivayet tefsiri daha çok rivayetlere dayanır."],
+  ["نثر نوبت سوم به نیایش نزدیک است.", "Nasr-e nowbat-e sevvom be niyâyeş nazdik ast.", "Üçüncü nöbetin nesri münacata yakındır."],
+  ["عدة الابرار یعنی توشهٔ نیکان.", "Oddat ol-Abrâr ya'ni tuşe-ye nikân.", "Uddetü'l-ebrâr «iyilerin azığı» demektir."]]},
+"bosluk": [
+ {"s": "میبدی هر آیه را در سه ___ تفسیر می~کند.", "c": ["نوبت", "سوره", "قرائت"], "d": 0, "tr": "Meybüdî her âyeti üç nöbette tefsir eder."},
+ {"s": "___ او تفسیر خواجه عبدالله انصاری بود.", "c": ["سرمشق", "شأن نزول", "نیایش"], "d": 0, "tr": "Örneği Hâce Abdullah-ı Ensârî'nin tefsiriydi."},
+ {"s": "___ که این آیه در مکه نازل شده است.", "c": ["گفته~اند", "بگوییم", "گفتم"], "d": 0, "tr": "Bu âyetin Mekke'de indiği söylenmiştir."},
+ {"s": "___ از «عالمین» همهٔ جهانیان است.", "c": ["مراد", "قرائت", "سرمشق"], "d": 0, "tr": "«Âlemîn»den kasıt bütün âlemlerdir."},
+ {"s": "در ___ دیگر، این واژه به شکل دیگری خوانده شده است.", "c": ["قرائتی", "مجلسی", "سوره~ای"], "d": 0, "tr": "Başka bir kıraatte bu kelime farklı okunmuştur."},
+ {"s": "تفسیر ___ به لطایف و اسرار آیه می~پردازد.", "c": ["اشاری", "روایی", "واژه~به~واژه"], "d": 0, "tr": "İşârî tefsir âyetin incelik ve sırlarıyla ilgilenir."},
+ {"s": "به نام خدای ___ مهربان", "c": ["بخشایندهٔ", "جهانیان", "پروردگار"], "d": 0, "tr": "Bağışlayan, esirgeyen Allah'ın adıyla"},
+ {"s": "ستایش خدای را، ___ جهانیان", "c": ["پروردگار", "نیکان", "اسرار"], "d": 0, "tr": "Hamd, âlemlerin Rabbi Allah'adır"}],
+"secim": [
+ {"c": ["گفته~اند که … = başkalarının görüşü", "گفته~اند که … = müfessirin kesin hükmü"], "d": 0, "neden": "Kişisiz aktarım"},
+ {"c": ["نوبت اول: ترجمه", "نوبت اول: تفسیر عرفانی"], "d": 0, "neden": "Üç nöbet sırası"},
+ {"c": ["نوبت دوم: قرائت~ها، شأن نزول، احکام", "نوبت دوم: فقط شعر"], "d": 0, "neden": "İkinci nöbet"},
+ {"c": ["میبدی در سال ۵۲۰ تفسیر را آغاز کرد.", "میبدی در سال ۸۰۰ تفسیر را آغاز کرد."], "d": 0, "neden": "520/1126"},
+ {"c": ["تفسیر انصاری امروز کامل در دست نیست.", "تفسیر انصاری کامل و چاپ~شده در دست است."], "d": 0, "neden": "Tam olarak elde değil"},
+ {"c": ["کشف~الاسرار را برخی به اشتباه به تفتازانی نسبت داده~اند.", "کشف~الاسرار بی~تردید از تفتازانی است."], "d": 0, "neden": "Yanlış nispet"},
+ {"c": ["ترجمهٔ آزاد معنا را با ساختار طبیعی فارسی می~آورد.", "ترجمهٔ آزاد ترتیب واژه~های عربی را حفظ می~کند."], "d": 0, "neden": "Çeviri türleri"},
+ {"c": ["روح~البیان از طریق کشف~الاسرار از انصاری نقل می~کند.", "روح~البیان هیچ ربطی به کشف~الاسرار ندارد."], "d": 0, "neden": "Bursevî bağlantısı"}],
+"diyaloglar": [
+ {"baslik": "Tezin Kaynağı (Kerimî Hoca ve Emre)", "durum": "Kerimî Hoca, Emre'ye tezinin bir bölümü için Keşfü'l-esrâr'ı öneriyor.",
+  "kisiler": {"Kerimî Hoca": 1, "Emre": 3}, "satirlar": [
+  ["Kerimî Hoca", "امره، برای فصل نثر عرفانی پایان~نامه~ات، کشف~الاسرار را بخوان.", "Emre, barâ-ye fasl-e nasr-e erfâni-ye pâyânnâme-at, Kaşf ol-Asrâr râ beḫân.", "Emre, tezinin tasavvufî nesir bölümü için Keşfü'l-esrâr'ı oku."],
+  ["Emre", "تفسیر میبدی؟ شنیده~ام خیلی بزرگ است.", "Tafsir-e Meybodi? Şenide-am ḫeyli bozorg ast.", "Meybüdî'nin tefsiri mi? Çok büyük olduğunu duydum."],
+  ["Kerimî Hoca", "بزرگ است، ولی ساختارش ساده: هر چند آیه را در یک مجلس آورده و هر آیه را در سه نوبت تفسیر کرده.", "Bozorg ast, vali sâḫtâraş sâde: har çand âye râ dar yek majles âvarde va har âye râ dar se nowbat tafsir karde.", "Büyük ama yapısı basit: Birkaç âyeti bir mecliste toplamış ve her âyeti üç nöbette tefsir etmiş."],
+  ["Emre", "سه نوبت یعنی چه؟", "Se nowbat ya'ni çe?", "Üç nöbet ne demek?"],
+  ["Kerimî Hoca", "نوبت اول، ترجمهٔ فارسی آیه؛ نوبت دوم، تفسیر با قرائت~ها و شأن نزول و احکام؛ نوبت سوم، لطایف عرفانی.", "Nowbat-e avval, tarjome-ye fârsi-ye âye; nowbat-e dovvom, tafsir bâ qerâ'athâ va şa'n-e nozul va ahkâm; nowbat-e sevvom, latâyef-e erfâni.", "Birinci nöbet âyetin Farsça çevirisi; ikinci nöbet kıraatler, nüzul sebebi ve hükümlerle tefsir; üçüncü nöbet tasavvufî incelikler."],
+  ["Emre", "پس برای نثر عرفانی، نوبت سوم مهم~تر است.", "Pas barâ-ye nasr-e erfâni, nowbat-e sevvom mohemtar ast.", "O zaman tasavvufi nesir için üçüncü nöbet daha önemli."],
+  ["Kerimî Hoca", "بله. نثر آن گاهی به نیایش نزدیک می~شود. سرمشق میبدی، تفسیر خواجه عبدالله انصاری بود.", "Bale. Nasr-e ân gâhi be niyâyeş nazdik mişavad. Sarmaşq-e Meybodi, tafsir-e Ḫâce Abdollâh-e Ansâri bud.", "Evet. Nesri bazen münacata yaklaşır. Meybüdî'nin örneği Hâce Abdullah-ı Ensârî'nin tefsiriydi."],
+  ["Emre", "تفسیر انصاری را هم می~توانم بخوانم؟", "Tafsir-e Ansâri râ ham mitavânam beḫânam?", "Ensârî'nin tefsirini de okuyabilir miyim?"],
+  ["Kerimî Hoca", "افسوس، امروز کامل در دست نیست. بخشی از آن را فقط از راه کشف~الاسرار می~شناسیم.", "Afsus, emruz kâmel dar dast nist. Baḫşi az ân râ faqat az râh-e Kaşf ol-Asrâr mişenâsim.", "Ne yazık ki bugün tam olarak elde değil. Bir kısmını ancak Keşfü'l-esrâr yoluyla tanıyoruz."],
+  ["Emre", "میبدی خودش کی بود؟", "Meybodi ḫodaş ki bud?", "Meybüdî kimdi?"],
+  ["Kerimî Hoca", "جز اینکه در میبد یزد زندگی می~کرد و نوشتن تفسیر را در سال ۵۲۰ آغاز کرد، چیز زیادی نمی~دانیم.", "Joz inke dar Meybod-e Yazd zendegi mikard va neveştan-e tafsir râ dar sâl-e 520 âqâz kard, çiz-e ziyâdi nemidânim.", "Yezd'in Meybüd'ünde yaşadığı ve tefsiri yazmaya 520'de başladığı dışında pek bir şey bilmiyoruz."],
+  ["Emre", "برای همین بعضی آن را به دیگران نسبت داده~اند؟", "Barâ-ye hamin ba'zi ân râ be digarân nesbat dâde-and?", "Bu yüzden mi bazıları onu başkalarına nispet etmiş?"],
+  ["Kerimî Hoca", "احتمالاً. به تفتازانی یا به خود خواجه عبدالله. ولی این نسبت~ها درست نیست.", "Ehtemâlan. Be Taftâzâni yâ be ḫod-e Ḫâce Abdollâh. Vali in nesbathâ dorost nist.", "Muhtemelen. Teftâzânî'ye ya da Hâce Abdullah'ın kendisine. Ama bu nispetler doğru değil."],
+  ["Emre", "باز هم مسئلهٔ نسبت! انگار در همهٔ ادبیات فارسی دنبال من می~آید.", "Bâz ham mas'ale-ye nesbat! Engâr dar hame-ye adabiyyât-e fârsi donbâl-e man miâyad.", "Yine nispet meselesi! Sanki bütün Fars edebiyatında peşimden geliyor."]]},
+ {"baslik": "İki Çeviri (Emre ve Bahrâm Bey)", "durum": "Emre, Tebriz'deki kitapçıda Bahrâm Bey'le eski ve yeni Farsça mealleri karşılaştırıyor.",
+  "kisiler": {"Emre": 3, "Bahrâm Bey": 1}, "satirlar": [
+  ["Emre", "آقای بهرام، چرا ترجمه~های قدیمی قرآن این~قدر سنگین~اند؟", "Âqâ-ye Bahrâm, çerâ tarjomehâ-ye qadimi-ye Qor'ân inqadr sangin-and?", "Bahrâm Bey, eski Kur'an çevirileri neden bu kadar ağır?"],
+  ["Bahrâm Bey", "چون بیشترشان واژه~به~واژه~اند. مترجم می~ترسید از متن دور شود.", "Çon biştareşân vâje-be-vâje-and. Motarjem mitarsid az matn dur şavad.", "Çünkü çoğu kelimesi kelimesine. Çevirmen metinden uzaklaşmaktan korkardı."],
+  ["Emre", "یعنی ترتیب واژه~های عربی را نگه می~داشتند؟", "Ya'ni tartib-e vâjehâ-ye arabi râ negah midâştand?", "Yani Arapça kelimelerin sırasını mı koruyorlardı?"],
+  ["Bahrâm Bey", "بیشتر وقت~ها. مثلاً «الحمد لله رب العالمین» را می~نوشتند: «ستایش خدای را، پروردگار جهانیان».", "Biştar-e vaqthâ. Masalan «al-hamdo lellâh-e rabb el-âlamin» râ minevaştand: «setâyeş Ḫodây râ, parvardegâr-e jahâniyân».", "Çoğu zaman. Mesela «Elhamdülillâhi rabbi'l-âlemîn»i «Hamd Allah'adır, âlemlerin Rabbi» diye yazarlardı."],
+  ["Emre", "و ترجمهٔ آزاد؟", "Va tarjome-ye âzâd?", "Ya serbest çeviri?"],
+  ["Bahrâm Bey", "«همهٔ ستایش~ها از آنِ خداست که پروردگار جهانیان است.» روان~تر است، ولی کمی از ساختار اصلی دور می~شود.", "«Hame-ye setâyeşhâ az ân-e Ḫodâst ke parvardegâr-e jahâniyân ast.» Ravântar ast, vali kami az sâḫtâr-e asli dur mişavad.", "«Bütün hamdler âlemlerin Rabbi olan Allah'a aittir.» Daha akıcı ama asıl yapıdan biraz uzaklaşıyor."],
+  ["Emre", "کدام بهتر است؟", "Kodâm behtar ast?", "Hangisi daha iyi?"],
+  ["Bahrâm Bey", "بستگی دارد خواننده کیست. طلبه~ای که عربی می~خواند، اولی را می~خواهد؛ خوانندهٔ عادی، دومی را.", "Bastegi dârad ḫânande kist. Talabe-i ke arabi miḫânad, avvali râ miḫâhad; ḫânande-ye âdi, dovvomi râ.", "Okura bağlı. Arapça okuyan bir talebe birinciyi ister; sıradan okur ikinciyi."],
+  ["Emre", "در کشف~الاسرار، نوبت اول کدام~یک است؟", "Dar Kaşf ol-Asrâr, nowbat-e avval kodâmyek ast?", "Keşfü'l-esrâr'da birinci nöbet hangisi?"],
+  ["Bahrâm Bey", "به اولی نزدیک~تر است. ولی دریافت واقعی میبدی را در نوبت سوم می~بینی.", "Be avvali nazdiktar ast. Vali daryâft-e vâqe'i-ye Meybodi râ dar nowbat-e sevvom mibini.", "Birinciye daha yakın. Ama Meybüdî'nin gerçek kavrayışını üçüncü nöbette görürsün."],
+  ["Emre", "پس هر سه نوبت را باید با هم خواند.", "Pas har se nowbat râ bâyad bâ ham ḫând.", "O zaman üç nöbeti birlikte okumak gerek."],
+  ["Bahrâm Bey", "درست است؛ مثل سه پله~ای که به یک در می~رسند.", "Dorost ast; mesl-e se pelle-i ke be yek dar miresand.", "Doğru; aynı kapıya çıkan üç basamak gibi."],
+  ["Emre", "و آن در؟", "Va ân dar?", "Ya o kapı?"],
+  ["Bahrâm Bey", "نام کتاب را ببین: کشف~الاسرار؛ گشودن رازها.", "Nâm-e ketâb râ bebin: Kaşf ol-Asrâr; goşudan-e râzhâ.", "Kitabın adına bak: Keşfü'l-esrâr; sırların açılması."]]}],
+"esle": [
+ ["âyet", "آیه"],
+ ["sure", "سوره"],
+ ["nüzul sebebi", "شأن نزول"],
+ ["kıraat", "قرائت"],
+ ["Rab", "پروردگار"],
+ ["sırlar", "اسرار"]],
+"okuma": {"baslik": "کشف~الاسرار و عدة الابرار", "baslikTr": "Keşfü'l-esrâr ve Uddetü'l-ebrâr", "paragraflar": [
+ ["کشف~الاسرار و عدة الابرار، تفسیر ابوالفضل رشیدالدین میبدی، یکی از کهن~ترین و مهم~ترین تفسیرهای عرفانی به زبان فارسی است. دربارهٔ زندگی نویسنده، جز اینکه در میبد یزد زندگی می~کرد، چیز زیادی نمی~دانیم. او نوشتن این تفسیر را در سال ۵۲۰ هجری آغاز کرد و پس از آن درگذشت. چون اطلاعات کمی از زندگی~اش در دست بود، برخی منابع این کتاب را به اشتباه به سعدالدین تفتازانی یا به خواجه عبدالله هروی نسبت داده~اند.",
+  "Ebü'l-Fazl Reşîdüddin Meybüdî'nin tefsiri Keşfü'l-esrâr ve uddetü'l-ebrâr, Farsçadaki en eski ve en önemli tasavvufî tefsirlerden biridir. Yazarın hayatı hakkında, Yezd'in Meybüd kasabasında yaşadığı dışında pek bir şey bilmiyoruz. Bu tefsiri yazmaya 520 yılında başladı ve bundan sonra öldü. Hayatına dair bilgi az olduğu için bazı kaynaklar bu kitabı yanlışlıkla Sa'deddin et-Teftâzânî'ye ya da Hâce Abdullah-ı Herevî'ye nispet etmiştir."],
+ ["سرمشق میبدی در این کار، تفسیر معروف خواجه عبدالله انصاری بود که امروز کامل در دست نیست. میبدی چند آیه را در یک «مجلس» گرد می~آورد و هر آیه را در سه نوبت تفسیر می~کند. در نوبت اول، ترجمهٔ فارسی آیه را می~آورد. در نوبت دوم، با بهره از کتاب~های دیگر، آیه را تفسیر می~کند و قرائت~های مشهور، شأن نزول و احکام مربوط را توضیح می~دهد. در نوبت سوم، به لطایف و اسرار عرفانی آیه می~پردازد؛ و نثر این بخش، آهنگین و گاه نزدیک به نیایش است.",
+  "Meybüdî'nin bu işteki örneği, Hâce Abdullah-ı Ensârî'nin bugün tam olarak elde olmayan meşhur tefsiriydi. Meybüdî birkaç âyeti bir «meclis»te toplar ve her âyeti üç nöbette tefsir eder. Birinci nöbette âyetin Farsça çevirisini verir. İkinci nöbette başka kitaplardan yararlanarak âyeti tefsir eder; meşhur kıraatleri, nüzul sebebini ve ilgili hükümleri açıklar. Üçüncü nöbette âyetin tasavvufî incelik ve sırlarına yönelir; bu bölümün nesri ahenkli ve bazen münacata yakındır."],
+ ["این ساختار سه~گانه برای خوانندهٔ امروز بسیار آموزنده است، زیرا سه گونهٔ تفسیر را کنار هم نشان می~دهد: ترجمه، تفسیر روایی و فقهی، و تفسیر اشاری. خواننده باید همیشه بداند در کدام نوبت است؛ زیرا جمله~ای که در نوبت سوم آمده، دریافت عرفانی مفسر است، نه ترجمهٔ آیه. تأثیر این کتاب از ایران فراتر رفت: اسماعیل حقی بروسوی در روح~البیان، سخنان انصاری را از راه کشف~الاسرار نقل می~کند. نام کتاب هم معنای کار را نشان می~دهد: گشودن رازها و توشهٔ نیکان. از این رو، کشف~الاسرار هم برای پژوهشگر تفسیر ارزش دارد و هم برای پژوهشگر نثر فارسی، و هم برای هر خواننده~ای که می~خواهد قرآن را با زبان دل بخواند.",
+  "Bu üçlü yapı bugünün okuru için çok öğreticidir, çünkü üç tefsir türünü yan yana gösterir: çeviri, rivayet ve fıkıh tefsiri, işârî tefsir. Okur her zaman hangi nöbette olduğunu bilmelidir; çünkü üçüncü nöbetteki bir cümle âyetin çevirisi değil, müfessirin tasavvufî kavrayışıdır. Bu kitabın etkisi İran'ın ötesine geçti: İsmâil Hakkı Bursevî Rûhu'l-beyân'da Ensârî'nin sözlerini Keşfü'l-esrâr yoluyla aktarır. Kitabın adı da işin anlamını gösterir: sırların açılması ve iyilerin azığı. Bu yüzden Keşfü'l-esrâr hem tefsir araştırmacısı hem de Fars nesri araştırmacısı için, hem de Kur'an'ı gönül diliyle okumak isteyen her okur için değerlidir."]],
+ "sorular": [
+  {"s": "میبدی نوشتن تفسیر را در چه سالی آغاز کرد؟", "tr": "Meybüdî tefsiri yazmaya hangi yılda başladı?", "c": ["۵۲۰", "۴۲۰", "۶۲۰"], "d": 0},
+  {"s": "سرمشق میبدی چه بود؟", "tr": "Meybüdî'nin örneği neydi?", "c": ["تفسیر خواجه عبدالله انصاری", "مثنوی مولوی", "تفسیر طبری"], "d": 0},
+  {"s": "در نوبت دوم چه می~آید؟", "tr": "İkinci nöbette ne yer alır?", "c": ["قرائت~ها، شأن نزول و احکام", "فقط ترجمه", "فقط شعر عرفانی"], "d": 0},
+  {"s": "جملهٔ نوبت سوم چیست؟", "tr": "Üçüncü nöbetteki cümle nedir?", "c": ["دریافت عرفانی مفسر", "ترجمهٔ واژه~به~واژهٔ آیه", "حکم فقهی قطعی"], "d": 0},
+  {"s": "روح~البیان سخنان انصاری را از چه راهی نقل می~کند؟", "tr": "Rûhu'l-beyân Ensârî'nin sözlerini hangi yoldan aktarır?", "c": ["از راه کشف~الاسرار", "از دیوان حافظ", "از گلستان"], "d": 0}]},
+"kur": [
+ {"tr": "Meybüdî her âyeti üç nöbette tefsir eder.", "parca": ["میبدی", "هر آیه را", "در سه نوبت", "تفسیر می~کند."], "sahte": ["در یک مجلس", "ترجمه نمی~کند."]},
+ {"tr": "Bu âyetin Mekke'de indiği söylenmiştir.", "parca": ["گفته~اند که", "این آیه", "در مکه", "نازل شده است."], "sahte": ["گفتیم که", "در مدینه"]},
+ {"tr": "İşârî tefsir âyetin incelik ve sırlarıyla ilgilenir.", "parca": ["تفسیر اشاری", "به لطایف و اسرار", "آیه", "می~پردازد."], "sahte": ["روایی", "نمی~پردازد."]},
+ {"tr": "Örneği Hâce Abdullah-ı Ensârî'nin tefsiriydi.", "parca": ["سرمشق او", "تفسیر", "خواجه عبدالله انصاری", "بود."], "sahte": ["شاگرد او", "دیوان"]}],
+"kelimeler": [
+ {"k": "آیه", "ok": "âye", "t": "isim", "tr": "âyet; işaret", "tanim": "بخشی از سورهٔ قرآن؛ همچنین نشانه.", "tanimTr": "Kur'an suresinin bir parçası; ayrıca işaret.", "ornek": "این آیه را با دقت بخوان.", "ornekOk": "In âye râ bâ deqqat beḫân.", "ornekTr": "Bu âyeti dikkatle oku.", "bicim": ["آیه", "آیهٔ"]},
+ {"k": "سوره", "ok": "sure", "t": "isim", "tr": "sure", "tanim": "هر یک از بخش~های صد و چهارده~گانهٔ قرآن.", "tanimTr": "Kur'an'ın yüz on dört bölümünden her biri.", "ornek": "سورهٔ فاتحه نخستین سورهٔ قرآن است.", "ornekOk": "Sure-ye Fâtehe noḫostin sure-ye Qor'ân ast.", "ornekTr": "Fâtiha suresi Kur'an'ın ilk suresidir.", "bicim": ["سوره", "سورهٔ"]},
+ {"k": "شأن نزول", "ok": "şa'n-e nozul", "t": "isim", "tr": "nüzul sebebi", "tanim": "رویداد یا پرسشی که آیه دربارهٔ آن نازل شده است.", "tanimTr": "Âyetin hakkında indiği olay ya da soru.", "ornek": "مفسر شأن نزول آیه را توضیح داد.", "ornekOk": "Mofasser şa'n-e nozul-e âye râ towzih dâd.", "ornekTr": "Müfessir âyetin nüzul sebebini açıkladı."},
+ {"k": "نزول", "ok": "nozul", "t": "isim", "tr": "iniş, nüzul; düşüş", "tanim": "فرود آمدن؛ همچنین کاهش.", "tanimTr": "İnme; ayrıca düşüş.", "ornek": "نزول قیمت~ها مردم را خوشحال کرد.", "ornekOk": "Nozul-e qeymathâ mardom râ ḫoşhâl kard.", "ornekTr": "Fiyatların düşüşü insanları sevindirdi."},
+ {"k": "قرائت", "ok": "qerâ'at", "t": "isim", "tr": "kıraat, okuyuş", "tanim": "خواندن؛ در علوم قرآن، شیوه~های گوناگون خواندن آیات.", "tanimTr": "Okuma; Kur'an ilimlerinde âyetlerin farklı okunuş biçimleri.", "ornek": "قرائت او آرام و دلنشین بود.", "ornekOk": "Qerâ'at-e u ârâm va delneşin bud.", "ornekTr": "Okuyuşu sakin ve hoştu.", "bicim": ["قرائت", "قرائتی", "قرائت~ها"]},
+ {"k": "مجلس", "ok": "majles", "t": "isim", "tr": "meclis; toplantı", "tanim": "جای نشستن و گردهمایی؛ همچنین مجلس قانون~گذاری.", "tanimTr": "Oturma ve toplanma yeri; ayrıca yasama meclisi.", "ornek": "مجلس قانون تازه را تصویب کرد.", "ornekOk": "Majles qânun-e tâze râ tasvib kard.", "ornekTr": "Meclis yeni kanunu kabul etti."},
+ {"k": "لطایف", "ok": "latâyef", "t": "isim", "tr": "incelikler, letâif", "tanim": "جمع لطیفه؛ نکته~های باریک و ظریف.", "tanimTr": "Latifenin çoğulu; ince ve zarif noktalar.", "ornek": "لطایف این شعر را فقط با چند بار خواندن می~فهمی.", "ornekOk": "Latâyef-e in şe'r râ faqat bâ çand bâr ḫândan mifahmi.", "ornekTr": "Bu şiirin inceliklerini ancak birkaç kez okuyarak anlarsın."},
+ {"k": "اشاری", "ok": "eşâri", "t": "sıfat", "tr": "işârî", "tanim": "مبتنی بر اشاره؛ تفسیری که به معنای پنهان و عرفانی آیه می~پردازد.", "tanimTr": "İşarete dayalı; âyetin gizli ve tasavvufî anlamıyla ilgilenen tefsir.", "ornek": "او تفسیر اشاری را با احتیاط می~خواند.", "ornekOk": "U tafsir-e eşâri râ bâ ehtiyât miḫând.", "ornekTr": "İşârî tefsiri dikkatle okurdu."},
+ {"k": "روایی", "ok": "revâyi", "t": "sıfat", "tr": "rivayete dayalı", "tanim": "مبتنی بر روایت و نقل.", "tanimTr": "Rivayete ve nakle dayanan.", "ornek": "این کتاب، تفسیری روایی است.", "ornekOk": "In ketâb, tafsiri revâyi ast.", "ornekTr": "Bu kitap rivayet tefsiridir."},
+ {"k": "پروردگار", "ok": "parvardegâr", "t": "isim", "tr": "Rab, terbiye eden", "tanim": "پرورنده؛ نامی از نام~های خدا.", "tanimTr": "Terbiye edip yetiştiren; Allah'ın isimlerinden.", "ornek": "پروردگارا، ما را ببخش.", "ornekOk": "Parvardegârâ, mâ râ bebaḫş.", "ornekTr": "Rabbimiz, bizi bağışla.", "bicim": ["پروردگار", "پروردگارا"]},
+ {"k": "جهانیان", "ok": "jahâniyân", "t": "isim", "tr": "âlemler, bütün dünya halkı", "tanim": "همهٔ مردم جهان؛ در ترجمهٔ قرآن، عالمین.", "tanimTr": "Dünyanın bütün insanları; Kur'an çevirisinde âlemîn.", "ornek": "این خبر را جهانیان شنیدند.", "ornekOk": "In ḫabar râ jahâniyân şenidand.", "ornekTr": "Bu haberi bütün dünya duydu."},
+ {"k": "بخشاینده", "ok": "baḫşâyande", "t": "sıfat", "tr": "bağışlayan, rahmân", "tanim": "بسیار بخشنده؛ در ترجمهٔ «الرحمن».", "tanimTr": "Çok bağışlayan; «er-Rahmân»ın çevirisinde.", "ornek": "به نام خداوند بخشایندهٔ مهربان.", "ornekOk": "Be nâm-e Ḫodâvand-e baḫşâyande-ye mehrabân.", "ornekTr": "Bağışlayan, esirgeyen Allah'ın adıyla.", "bicim": ["بخشاینده", "بخشایندهٔ"]},
+ {"k": "کهن~ترین", "ok": "kohantarin", "t": "sıfat", "tr": "en eski", "tanim": "قدیمی~تر از همه.", "tanimTr": "Hepsinden eski.", "ornek": "این کهن~ترین نسخهٔ این کتاب است.", "ornekOk": "In kohantarin nosḫe-ye in ketâb ast.", "ornekTr": "Bu, bu kitabın en eski nüshasıdır."},
+ {"k": "واژه~به~واژه", "ok": "vâje-be-vâje", "t": "sıfat/zarf", "tr": "kelimesi kelimesine", "tanim": "با حفظ ترتیب و شمار واژه~های متن اصلی.", "tanimTr": "Asıl metnin kelime sırasını ve sayısını koruyarak.", "ornek": "شعر را نباید واژه~به~واژه ترجمه کرد.", "ornekOk": "Şe'r râ nabâyad vâje-be-vâje tarjome kard.", "ornekTr": "Şiir kelimesi kelimesine çevrilmemeli.", "bicim": ["واژه~به~واژه", "واژه~به~واژه~اند"]},
+ {"k": "سرمشق", "ok": "sarmaşq", "t": "isim", "tr": "örnek, model", "tanim": "نمونه~ای که از آن پیروی می~کنند.", "tanimTr": "İzlenen örnek.", "ornek": "پدرش برای او سرمشق بود.", "ornekOk": "Pedaraş barâ-ye u sarmaşq bud.", "ornekTr": "Babası onun için bir örnekti."},
+ {"k": "دریافت", "ok": "daryâft", "t": "isim", "tr": "kavrayış; alma, tahsil", "tanim": "فهم و ادراک؛ همچنین گرفتن چیزی مانند نامه یا پول.", "tanimTr": "Anlayış ve idrak; ayrıca mektup ya da para gibi bir şeyi alma.", "ornek": "دریافت نامه را تأیید کنید.", "ornekOk": "Daryâft-e nâme râ ta'yid konid.", "ornekTr": "Mektubun alındığını onaylayın."},
+ {"k": "اسرار", "ok": "asrâr", "t": "isim", "tr": "sırlar", "tanim": "جمع سر؛ رازها.", "tanimTr": "Sırrın çoğulu; gizler.", "ornek": "اسرار این باغ را فقط باغبان پیر می~دانست.", "ornekOk": "Asrâr-e in bâq râ faqat bâqbân-e pir midânest.", "ornekTr": "Bu bahçenin sırlarını yalnız yaşlı bahçıvan bilirdi."},
+ {"k": "نیکان", "ok": "nikân", "t": "isim", "tr": "iyiler", "tanim": "جمع نیک؛ مردم نیکوکار.", "tanimTr": "İyinin çoğulu; iyilik yapan insanlar.", "ornek": "نام نیکان در یادها می~ماند.", "ornekOk": "Nâm-e nikân dar yâdhâ mimânad.", "ornekTr": "İyilerin adı hatırlarda kalır."},
+ {"k": "روایات", "ok": "revâyât", "t": "isim", "tr": "rivayetler", "tanim": "جمع روایت؛ نقل~ها و خبرها.", "tanimTr": "Rivayetin çoğulu; nakiller ve haberler.", "ornek": "روایات دربارهٔ این رویداد یکسان نیست.", "ornekOk": "Revâyât darbâre-ye in ruydâd yeksân nist.", "ornekTr": "Bu olay hakkındaki rivayetler aynı değil."},
+ {"k": "نیایش", "ok": "niyâyeş", "t": "isim", "tr": "dua, münacat", "tanim": "دعا و راز و نیاز با خدا.", "tanimTr": "Dua ve Allah'la içten konuşma.", "ornek": "صدای نیایش از مسجد می~آمد.", "ornekOk": "Sedâ-ye niyâyeş az masjed miâmad.", "ornekTr": "Camiden dua sesi geliyordu."}],
+"hikaye": {"baslik": "سه پله تا یک در", "baslikTr": "Bir Kapıya Üç Basamak", "paragraflar": [
+ ["استاد کریمی به امره گفت: «برای فصل نثر عرفانی پایان~نامه~ات، کشف~الاسرار را بخوان.» امره پیش از آن فقط نامش را شنیده بود و می~دانست که یکی از کهن~ترین تفسیرهای عرفانی فارسی است. استاد توضیح داد که این تفسیر از رشیدالدین میبدی است، که در میبد یزد زندگی می~کرد و نوشتن آن را در سال ۵۲۰ آغاز کرد؛ و سرمشق او تفسیر خواجه عبدالله انصاری بود که امروز کامل در دست نیست. امره فکر کرد: «پس این کتاب، پنجره~ای است به کتابی گمشده.»",
+  "Kerimî Hoca Emre'ye dedi ki: «Tezinin tasavvufî nesir bölümü için Keşfü'l-esrâr'ı oku.» Emre daha önce sadece adını duymuştu ve onun en eski Farsça tasavvufî tefsirlerden biri olduğunu biliyordu. Hoca, bu tefsirin Yezd'in Meybüd'ünde yaşayan ve onu yazmaya 520'de başlayan Reşîdüddin Meybüdî'ye ait olduğunu, örneğinin de bugün tam olarak elde olmayan Hâce Abdullah-ı Ensârî tefsiri olduğunu açıkladı. Emre düşündü: «Demek bu kitap kayıp bir kitaba açılan bir pencere.»"],
+ ["در تبریز، امره به کتاب~فروشی آقای بهرام رفت. پیرمرد چند مجلد کهنه آورد و گفت: «میبدی چند آیه را در یک مجلس جمع می~کند و هر آیه را در سه نوبت تفسیر می~کند.» امره پرسید که نوبت~ها چه فرقی دارند. آقای بهرام گفت: «نوبت اول، ترجمهٔ فارسی آیه است؛ نوبت دوم، تفسیر با قرائت~ها و شأن نزول و احکام؛ و نوبت سوم، لطایف و اسرار عرفانی.»",
+  "Tebriz'de Emre Bahrâm Bey'in kitapçısına gitti. Yaşlı adam birkaç eski cilt getirdi ve dedi ki: «Meybüdî birkaç âyeti bir mecliste toplar ve her âyeti üç nöbette tefsir eder.» Emre nöbetlerin farkını sordu. Bahrâm Bey dedi ki: «Birinci nöbet âyetin Farsça çevirisidir; ikinci nöbet kıraatler, nüzul sebebi ve hükümlerle tefsir; üçüncü nöbet tasavvufî incelikler ve sırlar.»"],
+ ["امره نوبت اول یکی از مجلس~ها را خواند و گفت: «این ترجمه سنگین است.» آقای بهرام لبخند زد: «چون به ترجمهٔ واژه~به~واژه نزدیک است. مترجمان کهن می~ترسیدند از متن دور شوند.» بعد مثالی آورد: «الحمد لله رب العالمین را می~نوشتند: ستایش خدای را، پروردگار جهانیان. ترجمهٔ آزاد امروزی می~گوید: همهٔ ستایش~ها از آنِ خداست که پروردگار جهانیان است. اولی به ساختار عربی وفادار است، دومی به فارسی. حتی آغاز هر سوره را هم دو جور ترجمه کرده~اند: به نام خدای بخشایندهٔ مهربان، یا به نام خداوندی که بخشنده و مهربان است.»",
+  "Emre meclislerden birinin birinci nöbetini okudu ve dedi ki: «Bu çeviri ağır.» Bahrâm Bey gülümsedi: «Çünkü kelimesi kelimesine çeviriye yakın. Eski çevirmenler metinden uzaklaşmaktan korkardı.» Sonra bir örnek verdi: «Elhamdülillâhi rabbi'l-âlemîn'i şöyle yazarlardı: Hamd Allah'adır, âlemlerin Rabbi. Bugünkü serbest çeviri der ki: Bütün hamdler âlemlerin Rabbi olan Allah'a aittir. Birincisi Arapça yapıya, ikincisi Farsçaya sadıktır. Her surenin başını bile iki türlü çevirmişler: Bağışlayan esirgeyen Allah'ın adıyla, ya da bağışlayan ve esirgeyen olan Allah'ın adıyla.»"],
+ ["سپس امره نوبت دوم را خواند. میبدی در آن از قرائت~های مشهور و شأن نزول آیه سخن می~گفت و بسیار از عبارت~هایی مانند «گفته~اند که» و «روایت شده است که» بهره می~برد. آقای بهرام گفت: «دقت کن: هر جا مفسر می~گوید گفته~اند، سخن را از دیگران نقل می~کند، نه از خودش. این همان امانتی است که تو دوستش داری.» امره خندید: «پس میبدی هم مثل من نگران نسبت بود!»",
+  "Sonra Emre ikinci nöbeti okudu. Meybüdî orada meşhur kıraatlerden ve âyetin nüzul sebebinden söz ediyor, «demişlerdir ki» ve «rivayet edilmiştir ki» gibi ifadeleri çok kullanıyordu. Bahrâm Bey dedi ki: «Dikkat et: Müfessir ‘demişlerdir’ dediği her yerde sözü kendinden değil, başkalarından aktarıyor. Bu senin sevdiğin emanet.» Emre güldü: «Demek Meybüdî de benim gibi nispet derdindeymiş!»"],
+ ["اما وقتی به نوبت سوم رسید، امره ساکت شد. نثر ناگهان آهنگین شد، جمله~ها کوتاه و پرشور، و گاه به نیایش نزدیک. آقای بهرام آهسته گفت: «اینجا دیگر ترجمه نیست، تفسیر روایی هم نیست. این تفسیر اشاری است؛ دریافت عرفانی میبدی از آیه. خواننده باید بداند که این جمله~ها سخن مفسر است، نه ترجمهٔ آیه.» امره در دفترش نوشت: «همیشه بپرس در کدام نوبتی.»",
+  "Ama üçüncü nöbete gelince Emre sustu. Nesir birden ahenkli oldu, cümleler kısa ve coşkulu, bazen münacata yakın. Bahrâm Bey yavaşça dedi ki: «Burası artık çeviri değil, rivayet tefsiri de değil. Bu işârî tefsir; Meybüdî'nin âyetten tasavvufî kavrayışı. Okur bu cümlelerin âyetin çevirisi değil, müfessirin sözü olduğunu bilmeli.» Emre defterine yazdı: «Her zaman hangi nöbette olduğunu sor.»"],
+ ["امره پرسید چرا برخی این کتاب را به دیگران نسبت داده~اند. آقای بهرام گفت: «چون از زندگی میبدی تقریباً هیچ نمی~دانیم. برخی آن را به تفتازانی نسبت دادند و برخی به خود خواجه عبدالله؛ ولی این نسبت~ها درست نیست.» امره آهی کشید: «باز هم مسئلهٔ نسبت! از سعدی تا خیام، و حالا میبدی.» پیرمرد خندید: «ادبیات فارسی پر از کتاب~هایی است که پدرشان را گم کرده~اند.»",
+  "Emre bazılarının bu kitabı neden başkalarına nispet ettiğini sordu. Bahrâm Bey dedi ki: «Çünkü Meybüdî'nin hayatı hakkında neredeyse hiçbir şey bilmiyoruz. Bazıları onu Teftâzânî'ye, bazıları Hâce Abdullah'ın kendisine nispet etti; ama bu nispetler doğru değil.» Emre iç çekti: «Yine nispet meselesi! Sa'dî'den Hayyâm'a, şimdi de Meybüdî.» Yaşlı adam güldü: «Fars edebiyatı babasını kaybetmiş kitaplarla dolu.»"],
+ ["پیش از رفتن، آقای بهرام نکته~ای دیگر گفت: «تأثیر این کتاب به سرزمین شما هم رسید. اسماعیل حقی بروسوی در روح~البیان، سخنان انصاری را از راه کشف~الاسرار نقل می~کند.» امره تعجب کرد: «پس وقتی روح~البیان را می~خوانم، صدای انصاری را از دهان میبدی و از قلم بروسوی می~شنوم!» آقای بهرام گفت: «درست است؛ سه نسل، سه پله، یک در.»",
+  "Gitmeden önce Bahrâm Bey bir nükte daha söyledi: «Bu kitabın etkisi sizin diyarınıza da ulaştı. İsmâil Hakkı Bursevî Rûhu'l-beyân'da Ensârî'nin sözlerini Keşfü'l-esrâr yoluyla aktarır.» Emre şaşırdı: «Demek Rûhu'l-beyân'ı okurken Ensârî'nin sesini Meybüdî'nin ağzından ve Bursevî'nin kaleminden duyuyorum!» Bahrâm Bey dedi ki: «Doğru; üç nesil, üç basamak, bir kapı.»"],
+ ["آن شب، امره در دفترش جدولی کشید: نوبت اول، ترجمه؛ نوبت دوم، روایات و قرائت~ها و احکام؛ نوبت سوم، دریافت عرفانی. زیرش نوشت: «کشف~الاسرار، یعنی گشودن رازها، و عدة الابرار، یعنی توشهٔ نیکان. میبدی برای رسیدن به رازها، از ترجمه شروع کرد. شاید این درس او برای همهٔ ما باشد: بی~پلهٔ اول، به پلهٔ سوم نمی~رسی.»",
+  "O gece Emre defterine bir tablo çizdi: birinci nöbet, çeviri; ikinci nöbet, rivayetler, kıraatler ve hükümler; üçüncü nöbet, tasavvufî kavrayış. Altına yazdı: «Keşfü'l-esrâr, sırların açılması; uddetü'l-ebrâr, iyilerin azığı. Meybüdî sırlara ulaşmak için çeviriden başladı. Belki bu onun hepimize dersidir: Birinci basamak olmadan üçüncüye ulaşamazsın.»"]],
+ "sorular": [
+  {"s": "استاد کریمی چرا کشف~الاسرار را پیشنهاد کرد؟", "tr": "Kerimî Hoca Keşfü'l-esrâr'ı neden önerdi?", "c": ["برای فصل نثر عرفانی پایان~نامهٔ امره", "برای امتحان فقه", "برای ترجمهٔ شعر"], "d": 0},
+  {"s": "چرا امره کتاب را پنجره~ای به کتابی گمشده دانست؟", "tr": "Emre kitabı neden kayıp bir kitaba açılan pencere saydı?", "c": ["چون سرمشقش تفسیر انصاری بود که کامل در دست نیست", "چون خودش گم شده بود", "چون نسخه~اش ناقص بود"], "d": 0},
+  {"s": "چرا ترجمهٔ نوبت اول سنگین بود؟", "tr": "Birinci nöbetin çevirisi neden ağırdı?", "c": ["چون به ترجمهٔ واژه~به~واژه نزدیک است", "چون به ترکی است", "چون شعر است"], "d": 0},
+  {"s": "عبارت «گفته~اند که» چه چیزی را نشان می~دهد؟", "tr": "«Demişlerdir ki» ifadesi neyi gösterir?", "c": ["سخن از دیگران نقل شده", "سخن خود مفسر است", "ترجمهٔ آیه است"], "d": 0},
+  {"s": "نوبت سوم چه نوع تفسیری است؟", "tr": "Üçüncü nöbet ne tür bir tefsirdir?", "c": ["تفسیر اشاری", "تفسیر فقهی", "ترجمهٔ آزاد"], "d": 0},
+  {"s": "روح~البیان سخنان انصاری را از کجا نقل می~کند؟", "tr": "Rûhu'l-beyân Ensârî'nin sözlerini nereden aktarır?", "c": ["از کشف~الاسرار", "از گلستان", "از مثنوی"], "d": 0},
+  {"s": "درس پایانی امره چه بود؟", "tr": "Emre'nin son dersi neydi?", "c": ["بی~پلهٔ اول به پلهٔ سوم نمی~رسی", "نوبت اول بی~فایده است", "فقط نوبت سوم را بخوان"], "d": 0}],
+ "ozet": {"tr": "Emre tezi için Keşfü'l-esrâr'ı Bahrâm Bey'le okudu; Meybüdî'nin üç nöbetini (çeviri, rivayet-kıraat-hüküm, işârî yorum), kelimesi kelimesine ve serbest çeviri farkını, «demişlerdir» kalıbının anlamını ve kitabın Rûhu'l-beyân'a uzanan etkisini öğrendi.", "parca": ["امره کشف~الاسرار را با آقای بهرام خواند؛", "سه نوبت تفسیر میبدی را شناخت،", "فرق ترجمهٔ واژه~به~واژه و آزاد را دید", "و آموخت که همیشه بپرسد در کدام نوبت است؛", "تأثیر کتاب تا روح~البیان رسیده بود."], "sahte": ["امره کتاب را به تفتازانی نسبت داد", "نوبت سوم را ترجمهٔ آیه دانست"]}}
+}
+
+if __name__ == "__main__":
+    yaz(U)
