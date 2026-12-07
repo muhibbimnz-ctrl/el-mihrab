@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: a1-01, b1-01 … b1-21.
-**Kaldığım yer:** sıradaki ünite **b1-22 (Sa'dî ve Gülistan — klasik hikâye (حکایت) okuma · eski fiil biçimleri)**. b1-21'de ز، چو، گر، اندر، کز، مـ (olumsuz emir)، همی، بـ+geçmiş anlatıldı; b1-22 bunları حکایت içinde pekiştirsin (ör. یکی را… ، آورده‌اند که…).
+Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
+**Kaldığım yer:** sıradaki ünite **b2-01 (Aile ve Toplum — karşıtlık: با اینکه، اگرچه، هرچند، با وجود)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -65,6 +65,10 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-04: B1-21 Hâfız'a Giriş (eski/yeni Farsça, beyit okuma, gazel terimleri) yazıldı ve yayınlandı. Hâfız beyitleri: «یوسف گم‌گشته…», «دوش وقت سحر…», «صبا به لطف…». Fal, kehanet değil öğüt/umut olarak sunuldu.
 - 2026-12-07: Elifbâ 1–6 (e-01 … e-06) yazıldı; e-01 ve e-02 baştan yeniden yazıldı (önceki deneme eksikti). Denetim ölçüleri değiştirilmedi (Elifbâ'da da 20 kelime).
 - 2026-12-07: A2 1–24 (a2-01 … a2-24) yazıldı ve yayınlandı. Karakterler: Emre (Tahran'da Türk öğrenci), Ali ve ailesi (Rıza Bey, Ferişte Hanım, Zehrâ), Hacı İbrahim (köydeki dede), Meryem (Şiraz), Sârâ, Kerimî Hoca, Nurî Hanım. Kaynaktan kontrol edilen bilgiler: a2-13 Nevruz, a2-14 Ramazan (Kadir geceleri İran 19/21/23 – Türkiye 27, fitre namazdan önce), a2-19 Zagros meşesi / 15 Esfend Ağaç Dikme Günü, a2-24 İsfahan (1598 başkent, Si-o-se Pol 1599–1602 ve 33 göz, Nakş-ı Cihan UNESCO 1979, Çehel Sütun II. Şah Abbas, 20 sütun + yansıma). Doğrulanamayan söz/beyit alıntıları (ör. «تو نیکی می‌کن…» beyti, «نظافت نیمی از سلامتی است») metinden çıkarıldı.
+
+- 2026-12-07: B1-22 Sa'dî ve Gülistan (آورده‌اند که، «را» ile sahiplik, geçmişte -ی (گفتی)، mastar + گرفت، به که) yazıldı ve yayınlandı. Gülistan dibacesi, 1. bâbın ilk hikâyesi (esir ve vezirler) ve 4. bâbdaki Sincar müezzini hikâyesi Foroughi metninden (fa.wikisource) kontrol edildi. Hikâye: yurtta sesi kötü Cevad tecvid öğreniyor.
+- 2026-12-07: B1-23 Ekonomi (yüzde, kesir, büyük sayılar, grafik fiilleri) yazıldı ve yayınlandı. Faizsiz bankacılık kanunu 1362/06/08 (1983) kaynaktan kontrol edildi; Bakara 275 ve 245. Hikâye: Ali'nin amcası Hasan'ın Refsencan'daki fıstık bahçesi (rakamlar uydurma).
+- 2026-12-07: B1-24 Yezd'de Bir Hafta (B1 tekrar) yazıldı ve yayınlandı. UNESCO 2017, Devletâbâd bâdgîri 33,8 m, Cuma Camii minareleri, Zarç kanatı, Marco Polo «beautiful and noble city» kaynaktan kontrol edildi. Emre'nin annesi-babası (babası fizik öğretmeni) Nevruz'da geldi.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
