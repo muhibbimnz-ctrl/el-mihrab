@@ -11,6 +11,7 @@ git commit -q -m "$MSG
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01AUdiQNaoNVvMfcECjejcH6"
+git fetch -q --depth=20 origin main && git rebase -q origin/main  # otomatik haber güncellemesi araya girerse
 git -c push.negotiate=true push -q origin main
 git -c push.negotiate=true push -q origin main:kadem
 git log --oneline -1
