@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2 ve B2+ 1–13.
-**Kaldığım yer:** sıradaki ünite **b2p-14 (B2+ · Tasavvuf Dili / زبان عرفان — سالک، مقام، حال، فنا)**.
+Hazır olan: A1, A2, B1, B2 ve B2+ 1–14.
+**Kaldığım yer:** sıradaki ünite **b2p-15 (B2+ · İbn Sînâ / ابن سینا — bilim tarihi · eski bilim terimleri)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -113,6 +113,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: b2p-11 Modern Nesir yazıldı (betimleme: beş duyu kalıpları, انگار/گویی, ses taklitleri, iç monolog; okuma: Hidâyet «Bûf-i Kûr» 1315 Bombay teksir ~50 nüsha — kaynaklı; hikâye: Zehra'nın dedesinin odasındaki son gece).
 - 2026-12-07: b2p-12 Yeni Şiir yazıldı (şiir dili: devrik cümle, گر/ز/کز/چو/همی/بگفت; okuma: Nîmâ Yûşic — doğum 1276 Yûş, Efsâne 1301, Kaknus 1316, ölüm Dey 1338, mezarı Yûş'taki evinde — kaynaklı, şiirlerinden alıntı yok; hikâye: Emre Yûş'ta tan ağarırken beyaz şiir yazıyor).
 - 2026-12-07: b2p-13 Din ve Toplum yazıldı (dinî isim + doğru fiil, Arapça–Farsça karşılıklar, (ص)/(ع)/(ره), قبول باشد/التماس دعا; kaynaklar: Mâide 5/2, Buhârî 6014 + Müslim 2624, Tirmizî 1956, Cibrîl hadisi Buhârî 50/Müslim 8; hikâye: köyde ramazan, zekât ve Hacı İbrahim'in ceviz bahçesi vakfı).
+- 2026-12-07: b2p-14 Tasavvuf Dili yazıldı (mastar kalıpları تفعّل/مفاعله/إفعال, makam–hal ayrımı Kuşeyrî er-Risâle'den, karşıt çiftler, şeriat–tarikat–hakikat; okuma: Hücvîrî ve Keşfü'l-mahcûb — Gazne/Lahor, Attâr'ın kaynağı, ölüm yılı ihtilaflı diye verilmedi; hikâye: Ali'nin halvet hevesi ve okuma halkası).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
