@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2 ve B2+ 1–21.
-**Kaldığım yer:** sıradaki ünite **b2p-22 (B2+ · Eş Anlamlılar / مترادف‌ها — nüans farkları)**.
+Hazır olan: A1, A2, B1, B2 ve B2+ 1–22.
+**Kaldığım yer:** sıradaki ünite **b2p-23 (B2+ · Mecaz ve Kinaye / مجاز و کنایه)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -121,6 +121,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: b2p-19 Hukuk ve Haklar yazıldı (هر کس حق دارد که, از حقِ … برخوردار, هیچ کس را نمی~توان, مگر به حکم قانون, اصل بر برائت, به موجبِ; kaynaklar: İHEB 10.12.1948 md. 1 (BM İran Farsça metni), Veda hutbesi Buhârî 67/105 + Müslim 1679, Nisâ 4/58; ülke kanunu madde numarası kullanılmadı; hikâye: Kâve'nin beraati).
 - 2026-12-07: b2p-20 Teknoloji Etiği yazıldı (از یک سو/از سوی دیگر, نه تنها … بلکه, به شرطی که, چه … چه, تا جایی که, با این همه; kaynak: Hucurât 49/6 ve 49/12; şirket/istatistik yok; hikâye: Zehra'nın yüz tanıma kamerası münazarası).
 - 2026-12-07: b2p-21 Edebî Sanatlar yazıldı (تشبیه، سجع، جناس، تضاد، مراعات نظیر، تلمیح، ایهام, واج~آرایی; örnekler kaynaktan: Gülistan dîbâcesi (ganjoor/wikisource), Hâfız gazel 184 (Ahzâb 72 telmihi) ve 407; «ز سم ستوران» beytinin Firdevsî'ye nispeti doğrulanamadı → kontrol edilecek, kullanılmadı).
+- 2026-12-07: b2p-22 Eş Anlamlılar yazıldı (köken/üslup/şiddet/eşdizim/nezaket farkları: آغاز-شروع, غصه-اندوه, بیم-هراس-وحشت, بزرگ-عظیم-کلان, میل کردن, فوت/درگذشت; kaynak: Bakara 2/156; hikâye: Emre'nin düğün ve taziye kartları).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
