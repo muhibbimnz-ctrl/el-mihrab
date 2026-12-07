@@ -13,7 +13,7 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
 Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
-**Kaldığım yer:** sıradaki ünite **b2-05 (Kadın ve Çalışma — «در حالِ + mastar» · isim-fiil yapıları)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+**Kaldığım yer:** sıradaki ünite **b2-07 (Basın — haber dili kalıpları · edilgen ve aktarma)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -75,6 +75,9 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 
 - 2026-12-07: B2-03 Göç (اگر + ماضی بعید، کاش + ماضی بعید، وگرنه، اگر … نبود) yazıldı ve yayınlandı. Hicret 622, Haşr 9, Buhârî «إنما الأعمال بالنيات». Hikâye: Mehdi dayı (Montreal'de mühendis) ve Heratlı usta Rahim; Mehdi her yaz çocuklarıyla gelmeye karar veriyor; Hacı Mahmud tekerlekli sandalyede.
 - 2026-12-07: B2-04 Şehirleşme (شاید/باید/بعید است/امیدوارم + ماضی التزامی، تا …، اگر + ماضی التزامی) yazıldı ve yayınlandı. Tahran 1786 başkent, 1796'da <15.000, 2016 sayımı 8.693.706 kaynaktan kontrol edildi. Hikâye: Hacı İbrahim Tahran'da kayboluyor, Ali onu Emirabad'daki eski çınarın altında buluyor.
+
+- 2026-12-07: B2-05 Kadın ve Çalışma (در حالِ + mastar, birleşik fiiller کردن↔شدن, دادن↔گرفتن, edatlı birleşik fiiller) yazıldı ve yayınlandı. USIP (2000'den beri öğrencilerin ~yarısı kadın), Dünya Bankası (kadın işgücüne katılımı <%15) kaynaktan; Hz. Hatice'nin ticareti. Hikâye: Meryem (Şiraz, restorasyon mühendisi) Kaçar evini onarıyor, Usta Cafer'in güvenini kazanıyor; eşi Kâve; kızları Hatice doğuyor.
+- 2026-12-07: B2-06 Gençlik (yazı dili ↔ konuşma dili sistemli dönüşüm; باحال، ایول، دمت گرم، پایه، حله) yazıldı ve yayınlandı. «هر سخن جایی و هر نکته مکانی دارد» atasözü olarak verildi (şair ataması doğrulanamadı). Hikâye: Ali, Emre, Hamid, Rıza, Cevad Hacı İbrahim'in köyünde cihadî kamp; Emre resmî rapor + konuşma dilinde grup mesajı yazıyor.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
