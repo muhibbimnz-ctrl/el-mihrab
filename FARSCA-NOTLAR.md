@@ -13,7 +13,7 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
 Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24 (B2'ye geçildi).
-**Kaldığım yer:** sıradaki ünite **b2-14 (Ahlak / اخلاق — öğüt ve ikna kalıpları)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
+**Kaldığım yer:** sıradaki ünite **b2-15 (Hukuka Giriş / حقوق — resmî dil: مقرر است، موظف است، ممنوع است)**. B2 ölçüleri: hikâye 470–620, okuma en az 220 kelime.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -88,6 +88,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2-11 Türk ve Fars (Türkçedeki Farsça ekler ـخانه/ـدار/ـستان/ـنامه/بی/نا/هم, yanlış dostlar خسته/تخت/زور/بلکه/شاید/هنوز/شیشه…, Farsçadaki Türkçe kelimeler) yazıldı ve yayınlandı. Selçuklu sarayında Farsça, Yavuz'un «Selîmî» Farsça divanı, Şehriyâr «Haydar Babaya Selam» 1954 Tebriz (alıntı yok, telif) kontrol edildi. Yeni karakterler: Mert (Emre'nin İstanbullu arkadaşı), Bahrâm Bey (Tebrizli kitapçı).
 - 2026-12-07: B2-12 Safevîler ve İsfahan (uzun izafe zincirleri: isim → sıfat → sahip; üstünlük/işaret/sayı önde; belirsizlik ـی sonda) yazıldı ve yayınlandı. Safevî 1501, Çaldıran 1514, başkentler, Şah Abbas 1587–1629, Şeyh Lütfullah 1603–1619 (minaresiz), Şah Camii 1611–1629, Yeni Culfa 1606 (zorunlu göç), 1722 Afgan kuşatması kontrol edildi. Yeni karakterler: rehber Golnâr Hâşimî, Culfalı halıcı Aram Bey, turist Kemal Bey.
 - 2026-12-07: B2-13 Felsefeye Giriş (soyut isim ekleri ـی/ـگی/ـش/ـیت, ـار/ـا, چیستی/چرایی/چگونگی) yazıldı ve yayınlandı. İbn Sînâ (980 Afşana–1037 Hemedan, Dânişnâme-i Alâî Farsça, «muallak insan»), Gazâlî Tehâfüt (yirmi mesele, mantığı reddetmedi), Zâriyât 56 kontrol edildi. Yeni karakter: Dr. Ferzâne Sobhânî (felsefe hocası). Zehra (15) felsefeyle tanıştı.
+- 2026-12-07: B2-14 Ahlak (öğüt/ikna: بهتر است، بهتر نیست؟، اگر جای تو بودم، پیشنهاد/توصیه می‌کنم، حواست باشد، مبادا/نکند + olumlu fiil، مگر نه اینکه؟، klasik مـ yasak emri) yazıldı ve yayınlandı. Ahmed 8952 «صالح الأخلاق», Gülistan 1/10 «بنی آدم» ve 8. bâb sır/düşman sözü, Ahlâk-ı Nâsırî (üç bölüm, Miskeveyh) kontrol edildi. Hikâye: Ali cüzdan buluyor; sahibi terzi Pervin Eşrefî (kurgu); Hamid ayartılıp pişman oluyor.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
