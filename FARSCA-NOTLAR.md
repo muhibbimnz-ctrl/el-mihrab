@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2, B2+ ve C1 1.
-**Kaldığım yer:** sıradaki ünite **c1-02 (C1 · Akademik Yazım / نگارش دانشگاهی — kaynak gösterme, alıntı, akademik üslup)**.
+Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–2.
+**Kaldığım yer:** sıradaki ünite **c1-03 (C1 · Kâbûsnâme / قابوس‌نامه — klasik öğüt nesri)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -125,6 +125,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: b2p-23 Mecaz ve Kinaye yazıldı (mecaz-ı mürsel alâkaları ظرف/مظروف، جزء/کل، ابزار; kinayeler دستش کج است، دهن~لق، دست و دل~باز، پا از گلیم درازتر کردن، نمک خوردن و نمکدان شکستن; kaynaklar: Gülistan dîbâcesi «از دست و زبان که برآید», kinaye anlamları setare/sublearn/abadis; hikâye: cuma sofrası).
 - 2026-12-07: b2p-24 Konferans yazıldı — B2+ seviyesi tamam (sunum söylemi: açılış, plan, geçiş, soru-cevap, kapanış; kaynaklar: Mevlânâ ö. 672 Konya, Mesnevî Farsça 6 defter ~25–26 bin beyit, Hüsâmeddin Çelebi 662–672; Fuzûlî ö. 1556 Kerbelâ, üç dil; Türkçeden Farsçaya geçen «اتاق» (abadis); «قاشق» doğrulanamadı → kontrol edilecek, kullanılmadı).
 - 2026-12-07: c1-01 Akademik Okuma yazıldı (makale iskeleti, در این مقاله کوشش شده است تا, به … پرداخته می~شود, نگارنده/مقالهٔ حاضر, یافته~ها نشان می~دهد, hızlı ve eleştirel okuma; doğrulanacak olgu yok, dergi ve makale kurgu; hikâye: Emre yüksek lisansta).
+- 2026-12-07: c1-02 Akademik Yazım: atıf (نام، سال: صفحه)، پانویس/پی‌نوشت/کتاب‌نامه، ر.ک./همان، به نقل از; kaynak: İbnü'l-Mübârek «الإسناد من الدين» — Müslim, Mukaddime. Sa'dî'ye atfedilen cümle kurgudur.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
