@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2 ve B2+ 1–17.
-**Kaldığım yer:** sıradaki ünite **b2p-18 (B2+ · Diplomasi / دیپلماسی — resmî görüşme dili)**.
+Hazır olan: A1, A2, B1, B2 ve B2+ 1–18.
+**Kaldığım yer:** sıradaki ünite **b2p-19 (B2+ · Hukuk ve Haklar / حقوق و حقوق بشر — hukuk metni dili)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -117,6 +117,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: b2p-15 İbn Sînâ yazıldı (kırık çoğullar اطبا/حکما/امراض/اعضا, dişil sıfat uyumu اخلاط اربعه, eski tıbbın terimleri tarihsel bilgi olarak; okuma: 370–428, Nûh b. Mansûr'un hekimi, Şifâ, Kânûn Latince 12. yy–17. yy sonu, Dânişnâme-i Alâî, Hemedan türbesi, 1 Şehrîver Hekim Günü — kaynaklı; doğum yeri doğrulanmadığı için yazılmadı).
 - 2026-12-07: b2p-16 İran Coğrafyası yazıldı (üstünlük/karşılaştırma, هر چه … تر، نسبت به، به ترتیب, konum dili; kaynaklı: Demâvend 5.610 m (portal; diğer kaynaklar 5.670/5.671), uyuyan yanardağ; Lut UNESCO 2016, 70,7 °C yüzey (MODIS 2005), kalutlar; Kârûn ~950 km; yüzölçümü/nüfus kullanılmadı).
 - 2026-12-07: b2p-17 Ekonomi Politikası yazıldı (haber analizi dili: افزایش/کاهش یافتن, در پیِ, منجر شدن, به گفتهٔ/طبق, temkinli dil; kaynak: Bakara 2/275; hiçbir ülkenin gerçek ekonomik rakamı kullanılmadı; hikâye: Emre'nin ekonomi masasında stajı).
+- 2026-12-07: b2p-18 Diplomasi yazıldı (ابراز نگرانی/امیدواری, از … استقبال, بر … تأکید, خواستار شدن, ضمنِ, yumuşatma; kaynaklar: Viyana Sözleşmesi 1961 md. 22 ve 29, İsrâ 17/34, Ebû Dâvûd 2761; hikâye: kurgusal Kuhestan–Deryabar model BM simülasyonu).
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
