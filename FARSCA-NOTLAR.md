@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24, B2 1–24, B2+ 1–5.
-**Kaldığım yer:** sıradaki ünite **b2p-06 (B2+ · Eğitim Felsefesi / فلسفهٔ تعلیم و تربیت — mastarlı cümleler: «… کردنِ … لازم است»)**. B2+ ölçüleri: hikâye 500–650, okuma en az 240 kelime (denetim sayımı tahminden ~%25 düşük: hikâyeyi 8 paragraf × ~80 kelime, okumayı 3 × ~100 kelime yaz).
+Hazır olan: Elifbâ 1–6, A1 1–24, A2 1–24, B1 1–24, B2 1–24, B2+ 1–6.
+**Kaldığım yer:** sıradaki ünite **b2p-07 (B2+ · Medeniyet / تمدن — Arapça ikilemeler ve terkipler)**. B2+ ölçüleri: hikâye 500–650, okuma en az 240 kelime (denetim sayımı tahminden ~%25 düşük: hikâyeyi 8 paragraf × ~80 kelime, okumayı 3 × ~100 kelime yaz).
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -105,6 +105,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: B2+-03 Makale Yazmak (مقدمه/بدنه/نتیجه‌گیری, جملهٔ موضوعی, نخست/دوم آنکه، افزون بر این، برای نمونه، به عبارت دیگر، در مجموع، در یک کلام) yazıldı ve yayınlandı. Asr 1–3 ve Buhârî 6412 «نعمتان مغبون فيهما…» kontrol edildi. Hikâye: Zehra öğrenci makale yarışmasına «Zamanın Değeri» yazıyor, erteliyor; Sara (artık gazetede editör) yapıyı öğretiyor; makale «سرمایه‌ای که برنمی‌گردد» ikincilik ödülü alıyor. Okunuşta š/ž yerine ş/j düzeltildi (b2p-01…03).
 - 2026-12-07: B2+-04 Özet Çıkarmak (به … می‌پردازد، … را بررسی می‌کند، به گفتهٔ نویسنده، بر این باور است که; yeniden ifade: eş anlamlı, edilgen, isimleştirme, genelleme; حاصل سخن آنکه، خلاصه آنکه) yazıldı ve yayınlandı. Okuma: UNESCO «Persian Qanat» (2016, 11 kanat, مادرچاه/میله/مظهر, ortak yönetim) kaynaktan. Hikâye: Emre seminer için 280 kelimelik «makas işi» özeti yüz kelimeye indiriyor; Bâbek'in üç renk yöntemi; Hacı İbrahim annesinin köyündeki karizi anlatıyor.
 - 2026-12-07: B2+-05 Psikoloji (düşünce fiilleri فکر/گمان/تصور/خیال کردن، پنداشتن، به نظر رسیدن; duygu fiilleri + از; kişisiz yapılar دلم گرفت، حوصله‌ام سر رفت، خوشم آمد، یادم رفت، خنده‌ام گرفت) yazıldı ve yayınlandı. Ra'd 28 ve Râzî «et-Tıbbü'r-rûhânî» (akıl/delille nefsin tedavisi, akıl–hevâ) kontrol edildi. Hikâye: Sepîde'nin sınav kaygısı ve mükemmeliyetçiliği; yeni karakter üniversite psikoloğu/danışmanı Dr. Mehtâb Rehnümâ; Sepîde 18,5 alıyor. Klinik tanı verilmedi.
+- 2026-12-07: B2+-06 Eğitim Felsefesi (mastar özne, «mastar + لازم/دشوار است», edat + mastar, kısaltılmış mastar باید دانست / نمی‌توان گفت / چه باید کرد) yazıldı ve yayınlandı. Alak 4–5 (اقرأ ilk inen), Gülistan 7. bâb «در تأثیر تربیت»: 7/1 «چون بود اصل گوهری قابل…/هیچ صیقل…», «هر که در خردیش ادب نکنند…», «هنر چشمهٔ زاینده است و دولت پاینده» kontrol edildi. Hikâye: Golnesâ Hanım'ın köy okulu; Kerim Ağa'nın torunu Yâser (sorgulayıcı), sessiz Dâvud (budama hüneri) — yeni karakterler.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
