@@ -12,8 +12,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–13.
-**Kaldığım yer:** sıradaki ünite **c1-14 (C1 · Farsça Hadis Şerhi / شرح حدیث فارسی)**.
+Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–14.
+**Kaldığım yer:** sıradaki ünite **c1-15 (C1 · Çağdaş Düşünce / اندیشهٔ معاصر)**.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -137,6 +137,7 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: c1-11 Kelâm: münazara dili (اگر گفته شود…گوییم, لازم می‌آید, مستلزم, باطل/محال), hudûs delili (TDV İA Kelâm, Hudûs: Mâtürîdî/Bâkıllânî yazı-yazan, bina-yapan; teselsül reddi; imkân delili ayrı); Mâtürîdî ö. 333 Semerkand, Eş'arî ö. 324; TDV İlmihal: Türkler fıkıhta Hanefî, inançta Mâtürîdî. Mezhep görüşleri ayrıntılandırılmadı.
 - 2026-12-07: c1-12 Fıkıh Terimleri: hüküm/görüş aktarma (نزد حنفیان، جمهور فقها، بنا بر قول), beşli (TDV İA Mubah) ve Hanefî yedili tasnif (TDV Ef'âl-i Mükellefîn; Diyanet), kat'î/zannî ölçüsü (dergipark), dört delil (TDV İA Delil). Hiçbir fiile hüküm atanmadı; terim ünitesi.
 - 2026-12-07: c1-13 Farsça Tefsir: tefsir dili (یعنی، مراد از، گفته‌اند، روایت شده است، شأن نزول، قرائت; واژه‌به‌واژه/آزاد çeviri); kaynak: TDV İA Keşfü'l-esrâr (Meybüdî, Meybüd-Yezd, 520'de başladı, meclis + 3 nevbet, yanlış nispetler), abadis.ir (Ensârî tefsiri örnek, tam elde değil), Marmara tezi (Rûhu'l-beyân Keşfü'l-esrâr yoluyla Ensârî'den). Fâtiha çevirileri bizim örneğimiz.
+- 2026-12-07: c1-14 Farsça Hadis Şerhi: hasrın Farsçası (فقط/جز…نیست/همانا), متفق علیه, تخریج, به روایتی دیگر; hadis «إنما الأعمال بالنيات…» Ömer b. Hattâb, Buhârî 1 (54, 6953 «بالنية»), Müslim 1907 (dorar.net, hadeethenc 4560); TDV İA Şihâbü'l-ahbâr (Kudâî ö. 454, 897 hadis/1200 cümle, isnadsız, Farsça şerhler, Osmanlı kırk hadis/levha/kitabe kaynağı). Sosyal medya cümlesi kurgu, hüküm verilmedi.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.
