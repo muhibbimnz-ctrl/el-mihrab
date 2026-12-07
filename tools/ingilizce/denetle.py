@@ -1,15 +1,20 @@
-# Ünite dosyası denetimi: sayılar, hikâye uzunluğu (250–300), hedef kelimelerin hikâyede geçmesi, şık/cevap tutarlılığı
+# Ünite dosyası denetimi: sayılar, hikâye uzunluğu (seviyeye göre OLCU), hedef kelimelerin hikâyede geçmesi, şık/cevap tutarlılığı
 import re
+# seviye: (hikâye en az, en çok, okuma en az, diyalog satırı en az, diyalog sayısı en az)
+OLCU = {"e": (110, 260, 50, 8, 1)}
+VARSAYILAN = (450, 500, 170, 14, 1)
 def denetle(U):
     h = []
+    hmin, hmax, okmin, dymin, dysay = OLCU.get(U["id"].split("-")[0], VARSAYILAN)
     def say(ad, L, en):
         if len(L) < en: h.append(f"{ad}: {len(L)} (en az {en})")
     say("giriş", U["giris"]["cumleler"], 5); say("örnek", U["gramer"]["ornekler"], 10)
     say("boşluk", U["bosluk"], 6); say("seçim", U["secim"], 6); say("eşleştirme", U["esle"], 5)
     say("okuma paragraf", U["okuma"]["paragraflar"], 3); say("okuma soru", U["okuma"]["sorular"], 5)
     say("kurma", U["kur"], 4); say("kelime", U["kelimeler"], 20); say("hikâye soru", U["hikaye"]["sorular"], 6)
+    say("diyalog", U["diyaloglar"], dysay)
     for d in U["diyaloglar"]:
-        say("diyalog " + d["baslik"], d["satirlar"], 14)
+        say("diyalog " + d["baslik"], d["satirlar"], dymin)
         for s in d["satirlar"]:
             if s[0] not in d["kisiler"]: h.append("diyalogda tanımsız kişi: " + s[0])
     for i, q in enumerate(U["bosluk"]):
@@ -23,7 +28,7 @@ def denetle(U):
         if len(set(b)) != len(b): h.append(f"kurma {i+1}: aynı blok iki kez")
     metin = " ".join(p[0] for p in U["hikaye"]["paragraflar"])
     n = len(metin.split())
-    if not 450 <= n <= 500: h.append(f"hikâye {n} kelime (450–500 olmalı)")
+    if not hmin <= n <= hmax: h.append(f"hikâye {n} kelime ({hmin}–{hmax} olmalı)")
     ws = set()
     for k in U["kelimeler"]:
         for f in ("k", "ipa", "t", "tr", "tanim", "ornek", "ornekTr"):
@@ -39,7 +44,7 @@ def denetle(U):
     tan = [k["tanim"] for k in U["kelimeler"]]
     if len(set(tan)) != len(tan): h.append("aynı tanım iki kez")
     ok_n = len(' '.join(p[0] for p in U['okuma']['paragraflar']).split())
-    if ok_n < 170: h.append(f'okuma {ok_n} kelime (en az 170)')
+    if ok_n < okmin: h.append(f'okuma {ok_n} kelime (en az {okmin})')
     print(f"hikâye: {n} kelime · okuma: {len(' '.join(p[0] for p in U['okuma']['paragraflar']).split())} kelime")
     if h:
         print("\n".join("HATA: " + x for x in h)); raise SystemExit(1)
@@ -64,7 +69,7 @@ def onceki_kelimeler(uid):
     import json, os, glob
     kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "ingilizce")
     d = {}
-    for f in glob.glob(os.path.join(kok, "[abc][0-9]*-*.json")):
+    for f in glob.glob(os.path.join(kok, "*-*.json")):
         x = json.load(open(f, encoding="utf-8"))
         if x["id"] == uid: continue
         for k in x["kelimeler"]: d[k["k"].lower()] = x["id"]

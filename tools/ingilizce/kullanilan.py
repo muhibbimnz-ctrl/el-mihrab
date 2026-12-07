@@ -2,7 +2,7 @@
 import json, glob, os, sys
 kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "ingilizce")
 d = {}
-for f in glob.glob(os.path.join(kok, "[abc][0-9]*-*.json")):
+for f in glob.glob(os.path.join(kok, "*-*.json")):
     x = json.load(open(f, encoding="utf-8"))
     for k in x["kelimeler"]: d[k["k"].lower()] = x["id"]
 print("toplam kelime:", len(d))

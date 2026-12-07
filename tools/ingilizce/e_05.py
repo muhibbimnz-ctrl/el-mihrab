@@ -1,0 +1,175 @@
+# Alfabe Ünite 5 — Sounds Unlike Turkish (w, qu, x, j, c sert/yumuşak, g sert/yumuşak, y; v ile w ayrımı)
+# Okunuşlar Amerikan İngilizcesine göre. Kişiler kurgudur (Elif, Mert, Selin, öğretmen Ms. Yıldız).
+# Çalıştır: python3 tools/ingilizce/e_05.py  →  data/ingilizce/e-05.json
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from denetle import denetle, yaz
+
+U = {
+"id": "e-05",
+"giris": {"baslik": "Türkçeden Farklı Okunan Harfler", "cumleler": [
+ ["W is not V: water, vet.", "W, V değildir: water (su), vet (veteriner)."],
+ ["Q and U are friends: quick, quiz.", "Q ile U hep birliktedir: quick (hızlı), quiz (kısa sınav)."],
+ ["X says \"ks\": taxi, fox.", "X \"ks\" okunur: taxi, fox."],
+ ["J is like Turkish c: juice.", "J, Türkçe c gibidir: juice (meyve suyu)."],
+ ["C can be k or s: car, face.", "C, k ya da s olabilir: car, face."],
+ ["G can be g or c: girl, giant.", "G, g ya da c olabilir: girl, giant."]]},
+"gramer": {
+ "baslik": "Türkçeden Farklı Sesler: W, Q, X, J, C, G, Y",
+ "aciklama": "Bazı harfler İngilizcede Türkçeden <b>farklı</b> okunur. Türkçe gibi okumak en sık telaffuz hatasıdır.<br><br><b>W /w/:</b> Dudaklar yuvarlak, kısa bir \"u\" ile başlar: <i>water</i> /ˈwɔːtər/ (\"uatır\"), <i>worm</i>, <i>wig</i>. Türkçe <b>v</b> değildir! İngilizce <b>V</b> ise alt dudak üst dişlere değerek okunur: <i>vet, van</i>. Karşılaştır: <i>wet</i> (ıslak) – <i>vet</i> (veteriner).<br><br><b>Q:</b> Hemen her zaman <b>u</b> ile gelir ve <b>qu = /kw/</b> okunur: <i>quick</i> (kuik), <i>quiz</i>, <i>queen</i>.<br><br><b>X /ks/:</b> <i>taxi, wax, fox, box, six</i>. (Kelime başında nadirdir ve /z/ okunur: <i>xylophone</i>.)<br><br><b>J /dʒ/ = Türkçe c:</b> <i>juice</i> (cus), <i>jug, jam</i>. Türkçedeki j sesi (jilet) değildir.<br><br><b>C'nin iki sesi:</b> a, o, u ve ünsüzlerden önce <b>sert /k/</b>: <i>car, cup, clock</i> — e, i, y'den önce <b>yumuşak /s/</b>: <i>face, pencil, city, ice</i>. İngilizcede C hiçbir zaman Türkçe \"c\" okunmaz.<br><br><b>G'nin iki sesi:</b> a, o, u'dan önce <b>sert /g/</b>: <i>go, gum</i> — e, i, y'den önce çoğunlukla <b>yumuşak /dʒ/ (c)</b>: <i>giant, giraffe, orange, page</i>. İstisnalar sertir: <i>girl, give, get</i>.<br><br><b>Y:</b> Kelime başında Türkçe <b>y</b>: <i>yes, yellow</i>. Kelime sonunda ünlü gibidir: <i>my</i> /aɪ/, <i>happy</i> /i/.",
+ "tablolar": [
+  {"baslik": "Harf, ses, örnek", "satirlar": [
+   ["Harf", "Ses", "Türkçe yakını", "Örnek"],
+   ["W", "/w/", "kısa u + ünlü", "water, worm, wig"],
+   ["V", "/v/", "v", "vet, van"],
+   ["Q(u)", "/kw/", "ku", "quick, quiz"],
+   ["X", "/ks/", "ks", "taxi, wax, fox"],
+   ["J", "/dʒ/", "c", "juice, jug"],
+   ["Y", "/j/", "y", "yes, yellow"]],
+   "renk": ["s", "o", "", ""]},
+  {"baslik": "C ve G: sert mi, yumuşak mı?", "satirlar": [
+   ["Harf", "a / o / u önünde", "e / i / y önünde"],
+   ["C", "sert /k/: car, cup", "yumuşak /s/: face, pencil"],
+   ["G", "sert /g/: go, gum", "çoğunlukla /dʒ/: giant, page (istisna: girl)"]],
+   "renk": ["s", "o", "n"]}],
+ "kartBaslik": "Farklı Sesleri Dinle (dokun, dinle)",
+ "kartlar": [
+  ["water", "W: u ile başla", "water"],
+  ["vet", "V: dudak-diş", "vet"],
+  ["quick", "qu = kw", "quick"],
+  ["taxi", "x = ks", "taxi"],
+  ["juice", "j = c", "juice"],
+  ["face", "c = s", "face"],
+  ["giant", "g = c", "giant"]],
+ "notlar": [
+  "<b>W'yi çalış:</b> Dudaklarını öpücük verir gibi yuvarla, sonra aç: <i>w-w-water</i>. Türkçe \"vater\" dersen İngilizler \"water\"ı anlamakta zorlanabilir.",
+  "<b>R de farklı:</b> İngilizce r dil ucuyla titretilmez; dil geriye doğru kıvrılır ve hiçbir yere değmez: <i>red, car</i>. Amerikan İngilizcesinde kelime sonundaki r duyulur, İngiliz İngilizcesinde çoğu zaman duyulmaz.",
+  "<b>Kendi adın:</b> Adında c, j, ş, ç, ğ varsa İngilizce konuşan biri onu farklı okuyabilir. Adını hecelerken bunu açıklayabilirsin: <i>My name is Ceren. C like \"j\" in \"jam\".</i>"],
+ "ornekler": [
+  ["Can I have a glass of water?", "Bir bardak su alabilir miyim?"],
+  ["A worm is in the apple!", "Elmanın içinde bir kurt var!"],
+  ["Be quick! The bus is here.", "Çabuk ol! Otobüs geldi."],
+  ["We have a quiz on Monday.", "Pazartesi kısa sınavımız var."],
+  ["Let's take a taxi.", "Taksiye binelim."],
+  ["The fox is orange.", "Tilki turuncu."],
+  ["I want apple juice, please.", "Elma suyu istiyorum, lütfen."],
+  ["Wash your face.", "Yüzünü yıka."],
+  ["The giraffe has a long neck.", "Zürafanın uzun bir boynu var."],
+  ["Open your book to page ten.", "Kitabınızı onuncu sayfaya açın."]]},
+"bosluk": [
+ {"s": "Can I have some ___, please? I'm thirsty.", "c": ["water", "vater", "wader"], "d": 0, "tr": "Biraz su alabilir miyim, lütfen? Susadım."},
+ {"s": "Q is always with ___: quick, quiz.", "c": ["u", "a", "e"], "d": 0, "tr": "Q hep u ile gelir: quick, quiz."},
+ {"s": "X in \"taxi\" sounds like ___.", "c": ["ks", "h", "z"], "d": 0, "tr": "\"taxi\"deki X \"ks\" gibi okunur."},
+ {"s": "J in \"juice\" sounds like Turkish ___.", "c": ["c", "j", "y"], "d": 0, "tr": "\"juice\"taki J Türkçe c gibi okunur."},
+ {"s": "C in \"face\" sounds like ___.", "c": ["s", "k", "c"], "d": 0, "tr": "\"face\"teki C s gibi okunur."},
+ {"s": "C in \"car\" sounds like ___.", "c": ["k", "s", "ç"], "d": 0, "tr": "\"car\"daki C k gibi okunur."},
+ {"s": "My dog is ill. Let's go to the ___.", "c": ["vet", "wet", "wit"], "d": 0, "tr": "Köpeğim hasta. Veterinere gidelim."},
+ {"s": "Open your book to ___ five.", "c": ["page", "pace", "pig"], "d": 0, "tr": "Kitabınızı beşinci sayfaya açın."}],
+"secim": [
+ {"c": ["water = /ˈwɔːtər/", "water = /ˈvɑːter/"], "d": 0, "neden": "W: kısa u ile başlar, v değil"},
+ {"c": ["quick = /kwɪk/", "quick = /kɪk/"], "d": 0, "neden": "qu = kw"},
+ {"c": ["fox = /fɑːks/", "fox = /fɑːh/"], "d": 0, "neden": "x = ks"},
+ {"c": ["juice = /dʒuːs/", "juice = /ʒuːs/"], "d": 0, "neden": "j = Türkçe c"},
+ {"c": ["pencil = /ˈpensəl/", "pencil = /ˈpenkəl/"], "d": 0, "neden": "i'den önce c yumuşak: s"},
+ {"c": ["giant = /ˈdʒaɪənt/", "giant = /ˈɡaɪənt/"], "d": 0, "neden": "i'den önce g çoğunlukla c"},
+ {"c": ["girl = /ɡɜːrl/", "girl = /dʒɜːrl/"], "d": 0, "neden": "girl istisna: g sert"},
+ {"c": ["yes = /jes/", "yes = /aɪes/"], "d": 0, "neden": "Başta y = Türkçe y"}],
+"diyaloglar": [
+ {"baslik": "W or V? (Selin & Elif)", "durum": "Yaz kursunda sınavdan önce Elif yanındaki kız Selin'le tanışıyor.",
+  "kisiler": {"Selin": 2, "Elif": 0}, "satirlar": [
+  ["Selin", "Hi! Is this your pencil?", "Selam! Bu senin kalemin mi?"],
+  ["Elif", "Yes, it is. Thank you! I'm Elif.", "Evet. Teşekkürler! Ben Elif."],
+  ["Selin", "I'm Selin. Are you ready for the quiz?", "Ben Selin. Sınava hazır mısın?"],
+  ["Elif", "I think so. But W and V are hard for me.", "Sanırım. Ama W ve V benim için zor."],
+  ["Selin", "Say \"water\".", "\"water\" de."],
+  ["Elif", "Vater?", "Vater?"],
+  ["Selin", "No! Make your lips round: w-water.", "Hayır! Dudaklarını yuvarlak yap: w-water."],
+  ["Elif", "W-water. Water!", "W-water. Water!"],
+  ["Selin", "Perfect. Now \"vet\". Teeth on your lip: v-vet.", "Mükemmel. Şimdi \"vet\". Dişler dudakta: v-vet."],
+  ["Elif", "Vet. Are you a vet?", "Vet. Sen veteriner misin?"],
+  ["Selin", "Not yet! But I want to be a vet. I love animals.", "Henüz değil! Ama veteriner olmak istiyorum. Hayvanları çok severim."],
+  ["Elif", "Good luck, future vet!", "Bol şans, geleceğin veterineri!"]]},
+ {"baslik": "Hard or Soft? (Ms. Yıldız & Elif)", "durum": "Sınavdan sonra öğretmen Ms. Yıldız, Elif'in C ve G sorularına bakıyor.",
+  "kisiler": {"Ms. Yıldız": 2, "Elif": 0}, "satirlar": [
+  ["Ms. Yıldız", "Elif, how do you say C-A-R?", "Elif, C-A-R nasıl okunur?"],
+  ["Elif", "Car. The c is hard, like k.", "Car. C sert, k gibi."],
+  ["Ms. Yıldız", "Good. And F-A-C-E?", "Güzel. Ya F-A-C-E?"],
+  ["Elif", "Face. Before e, the c is soft, like s.", "Face. E'den önce c yumuşak, s gibi."],
+  ["Ms. Yıldız", "Excellent. Now G: G-I-A-N-T.", "Mükemmel. Şimdi G: G-I-A-N-T."],
+  ["Elif", "Giant. The g sounds like Turkish c.", "Giant. G, Türkçe c gibi okunuyor."],
+  ["Ms. Yıldız", "Yes. And G-I-R-L?", "Evet. Ya G-I-R-L?"],
+  ["Elif", "Jirl?", "Cörl?"],
+  ["Ms. Yıldız", "No, \"girl\" is different. The g is hard here.", "Hayır, \"girl\" farklı. Burada g sert."],
+  ["Elif", "Oh! Girl. English has a lot of surprises!", "Aa! Girl. İngilizcede bir sürü sürpriz var!"],
+  ["Ms. Yıldız", "Yes, it does. But you are quick. Well done!", "Evet, öyle. Ama sen hızlısın. Aferin!"],
+  ["Elif", "Thank you, Ms. Yıldız!", "Teşekkürler, Ms. Yıldız!"]]}],
+"esle": [
+ ["W in \"water\"", "lips round"],
+ ["V in \"vet\"", "teeth on lip"],
+ ["qu", "/kw/"],
+ ["x", "/ks/"],
+ ["j", "Turkish c"],
+ ["c in \"face\"", "/s/"]],
+"okuma": {"baslik": "Not Like Turkish", "paragraflar": [
+ ["Some English letters are not like Turkish letters. W is not V. For W, make your lips round, like a short u: water, worm. For V, put your top teeth on your bottom lip: vet, van.",
+  "Bazı İngilizce harfler Türkçe harflere benzemez. W, V değildir. W için dudaklarını kısa bir u gibi yuvarlak yap: water, worm. V için üst dişlerini alt dudağına koy: vet, van."],
+ ["Q is almost always with U, and they say \"kw\": quick, quiz. X says \"ks\": taxi, fox, six. J is like the Turkish c: juice, jug.",
+  "Q neredeyse her zaman U ile gelir ve birlikte \"kw\" derler: quick, quiz. X \"ks\" der: taxi, fox, six. J, Türkçe c gibidir: juice, jug."],
+ ["C and G have two sounds. Before a, o and u, they are hard: car, cup, go, gum. Before e, i and y, they are often soft: face, pencil, giant, page. But some words are different, like \"girl\".",
+  "C ve G'nin iki sesi vardır. A, o ve u'dan önce serttirler: car, cup, go, gum. E, i ve y'den önce çoğu zaman yumuşaktırlar: face, pencil, giant, page. Ama \"girl\" gibi bazı kelimeler farklıdır."]],
+ "sorular": [
+  {"s": "Is English W like Turkish V?", "tr": "İngilizce W, Türkçe V gibi mi?", "c": ["No, it isn't.", "Yes, it is.", "Only in \"water\"."], "d": 0},
+  {"s": "What do Q and U say together?", "tr": "Q ve U birlikte ne der?", "c": ["kw", "ku", "q"], "d": 0},
+  {"s": "Which Turkish letter is like English J?", "tr": "Hangi Türkçe harf İngilizce J gibidir?", "c": ["c", "j", "ç"], "d": 0},
+  {"s": "How is C in \"cup\"?", "tr": "\"cup\"taki C nasıldır?", "c": ["Hard, like k", "Soft, like s", "Silent"], "d": 0},
+  {"s": "Which word has a hard G before i?", "tr": "Hangi kelimede i'den önce sert G var?", "c": ["girl", "giant", "giraffe"], "d": 0}]},
+"kur": [
+ {"tr": "Bir bardak su, lütfen.", "parca": ["A glass", "of water,", "please."], "sahte": ["of vater,", "A glasses"]},
+ {"tr": "Taksiye binelim.", "parca": ["Let's", "take", "a taxi."], "sahte": ["a taksi.", "takes"]},
+ {"tr": "Tilki turuncu.", "parca": ["The fox", "is", "orange."], "sahte": ["The foks", "are"]},
+ {"tr": "Kitabınızı onuncu sayfaya açın.", "parca": ["Open your book", "to", "page ten."], "sahte": ["pace ten.", "Opens your book"]}],
+"kelimeler": [
+ {"k": "water", "ipa": "/ˈwɔːtər/", "t": "noun", "tr": "su", "tanim": "The clear liquid in rivers and the sea; we drink it.", "ornek": "Drink a lot of water in summer.", "ornekTr": "Yazın bol su iç."},
+ {"k": "wig", "ipa": "/wɪɡ/", "t": "noun", "tr": "peruk", "tanim": "False hair that you wear on your head.", "ornek": "The clown has a red wig.", "ornekTr": "Palyaçonun kırmızı bir peruğu var."},
+ {"k": "worm", "ipa": "/wɜːrm/", "t": "noun", "tr": "solucan; kurt", "tanim": "A long, thin, soft animal with no legs; it lives in the ground.", "ornek": "Birds eat worms.", "ornekTr": "Kuşlar solucan yer.", "bicim": ["worm", "worms"]},
+ {"k": "quick", "ipa": "/kwɪk/", "t": "adjective", "tr": "hızlı, çabuk", "tanim": "Fast; done in a short time.", "ornek": "Be quick! We are late.", "ornekTr": "Çabuk ol! Geç kaldık."},
+ {"k": "quiz", "ipa": "/kwɪz/", "t": "noun", "tr": "kısa sınav, bilgi yarışması", "tanim": "A short test with questions.", "ornek": "We have an English quiz today.", "ornekTr": "Bugün İngilizce kısa sınavımız var."},
+ {"k": "taxi", "ipa": "/ˈtæksi/", "t": "noun", "tr": "taksi", "tanim": "A car with a driver; you pay to ride in it.", "ornek": "The taxi is yellow.", "ornekTr": "Taksi sarı."},
+ {"k": "wax", "ipa": "/wæks/", "t": "noun", "tr": "mum (balmumu), cila", "tanim": "A soft material for candles and crayons.", "ornek": "These candles are made of wax.", "ornekTr": "Bu mumlar balmumundan yapılmış."},
+ {"k": "fox", "ipa": "/fɑːks/", "t": "noun", "tr": "tilki", "tanim": "A wild animal like a small dog, with orange fur and a long tail.", "ornek": "The fox runs into the forest.", "ornekTr": "Tilki ormana koşuyor."},
+ {"k": "juice", "ipa": "/dʒuːs/", "t": "noun", "tr": "meyve suyu", "tanim": "The drink that comes from fruit.", "ornek": "A glass of orange juice, please.", "ornekTr": "Bir bardak portakal suyu, lütfen."},
+ {"k": "jug", "ipa": "/dʒʌɡ/", "t": "noun", "tr": "sürahi", "tanim": "A big container with a handle for water or milk.", "ornek": "There is a jug of water on the table.", "ornekTr": "Masada bir sürahi su var."},
+ {"k": "face", "ipa": "/feɪs/", "t": "noun", "tr": "yüz", "tanim": "The front of your head: eyes, nose and mouth.", "ornek": "She has a happy face.", "ornekTr": "Mutlu bir yüzü var."},
+ {"k": "pencil", "ipa": "/ˈpensəl/", "t": "noun", "tr": "kurşun kalem", "tanim": "A thin piece of wood for writing or drawing; you can erase it.", "ornek": "Write your name with a pencil.", "ornekTr": "Adını kurşun kalemle yaz."},
+ {"k": "car", "ipa": "/kɑːr/", "t": "noun", "tr": "araba", "tanim": "A vehicle with four wheels for a few people.", "ornek": "My father's car is blue.", "ornekTr": "Babamın arabası mavi."},
+ {"k": "giant", "ipa": "/ˈdʒaɪənt/", "t": "noun / adjective", "tr": "dev; dev gibi", "tanim": "A very, very big person in stories; or very big.", "ornek": "The giant lives on a mountain.", "ornekTr": "Dev bir dağda yaşıyor."},
+ {"k": "giraffe", "ipa": "/dʒəˈræf/", "t": "noun", "tr": "zürafa", "tanim": "A tall African animal with a very long neck.", "ornek": "The giraffe eats leaves from tall trees.", "ornekTr": "Zürafa uzun ağaçların yapraklarını yer."},
+ {"k": "orange", "ipa": "/ˈɔːrɪndʒ/", "t": "noun / adjective", "tr": "portakal; turuncu", "tanim": "A round fruit; also its color.", "ornek": "I have an orange in my bag.", "ornekTr": "Çantamda bir portakal var."},
+ {"k": "page", "ipa": "/peɪdʒ/", "t": "noun", "tr": "sayfa", "tanim": "One side of a paper in a book.", "ornek": "Look at the picture on page five.", "ornekTr": "Beşinci sayfadaki resme bak."},
+ {"k": "girl", "ipa": "/ɡɜːrl/", "t": "noun", "tr": "kız", "tanim": "A female child or young woman.", "ornek": "The girl next to me is Selin.", "ornekTr": "Yanımdaki kız Selin."},
+ {"k": "vet", "ipa": "/vet/", "t": "noun", "tr": "veteriner", "tanim": "A doctor for animals.", "ornek": "Take the cat to the vet.", "ornekTr": "Kediyi veterinere götür."},
+ {"k": "yes", "ipa": "/jes/", "t": "exclamation", "tr": "evet", "tanim": "A word you say when something is true or when you agree.", "ornek": "Yes, I am ready.", "ornekTr": "Evet, hazırım."}],
+"hikaye": {"baslik": "Elif's Quick Quiz", "paragraflar": [
+ ["Today Elif has a quiz at a summer English course in Bursa. She is quick in the morning. She drinks a glass of orange juice and takes a taxi. The taxi is a yellow car.",
+  "Bugün Elif'in Bursa'daki bir yaz İngilizce kursunda kısa sınavı var. Sabah çabuk davranıyor. Bir bardak portakal suyu içiyor ve bir taksiye biniyor. Taksi sarı bir araba."],
+ ["In the classroom, there is a jug of water on the table. A girl sits next to Elif. \"Hi, I'm Selin. I want to be a vet,\" she says. \"I love animals.\"",
+  "Sınıfta masanın üstünde bir sürahi su var. Elif'in yanına bir kız oturuyor. \"Selam, ben Selin. Veteriner olmak istiyorum,\" diyor. \"Hayvanları çok severim.\""],
+ ["The teacher gives them the quiz. On page one there are three pictures: a fox, a giraffe and a giant. \"Write the words with your pencil,\" the teacher says. Elif writes: F-O-X, G-I-R-A-F-F-E, G-I-A-N-T. \"The g is soft in giraffe and giant,\" she thinks.",
+  "Öğretmen onlara sınavı veriyor. Birinci sayfada üç resim var: bir tilki, bir zürafa ve bir dev. \"Kelimeleri kurşun kalemle yazın,\" diyor öğretmen. Elif yazıyor: F-O-X, G-I-R-A-F-F-E, G-I-A-N-T. \"Giraffe ve giant'ta g yumuşak,\" diye düşünüyor."],
+ ["On page two there is a question: \"Is English W like Turkish V?\" Elif writes: \"No. W is like a quick u: water, worm.\" She smiles. Selin has a happy face, too.",
+  "İkinci sayfada bir soru var: \"İngilizce W, Türkçe V gibi midir?\" Elif yazıyor: \"Hayır. W hızlı bir u gibidir: water, worm.\" Gülümsüyor. Selin'in yüzü de mutlu."],
+ ["After the quiz, Elif goes home. Mert has a funny wig on his head and wax crayons in his hand. He draws a worm and an orange sun. \"How was the quiz?\" he asks. \"Good, I think,\" Elif says. \"And yes, W is not V!\"",
+  "Sınavdan sonra Elif eve gidiyor. Mert'in başında komik bir peruk, elinde mum boyalar var. Bir solucan ve turuncu bir güneş çiziyor. \"Sınav nasıldı?\" diye soruyor. \"İyiydi sanırım,\" diyor Elif. \"Ve evet, W, V değildir!\""]],
+ "sorular": [
+  {"s": "What does Elif drink in the morning?", "tr": "Elif sabah ne içiyor?", "c": ["Orange juice", "Water", "Tea"], "d": 0},
+  {"s": "What color is the taxi?", "tr": "Taksi ne renk?", "c": ["Yellow", "Orange", "White"], "d": 0},
+  {"s": "What does Selin want to be?", "tr": "Selin ne olmak istiyor?", "c": ["A vet", "A teacher", "A taxi driver"], "d": 0},
+  {"s": "What is on page one?", "tr": "Birinci sayfada ne var?", "c": ["A fox, a giraffe and a giant", "A worm and a sun", "A question about W"], "d": 0},
+  {"s": "What does Elif write with?", "tr": "Elif ne ile yazıyor?", "c": ["A pencil", "Wax crayons", "A pen"], "d": 0},
+  {"s": "What is on Mert's head?", "tr": "Mert'in başında ne var?", "c": ["A funny wig", "A cap", "An orange"], "d": 0},
+  {"s": "What does Mert draw?", "tr": "Mert ne çiziyor?", "c": ["A worm and an orange sun", "A fox and a giraffe", "A taxi"], "d": 0}]}
+}
+
+if __name__ == "__main__":
+    denetle(U)
+    yaz(U)

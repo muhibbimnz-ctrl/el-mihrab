@@ -249,7 +249,7 @@ table{font-size:15px}th{font-size:13px}td{white-space:normal;min-width:110px}
    <div class="mrk">
     <a class="geri" href="diller.html" aria-label="Geri">‹</a>
     <div class="logo d">CS</div>
-    <div><h1 class="d">Core &amp; Story English <span class="rozet">Sıfır Klavye</span></h1><p>Diyalog ve hikâyelerle sıfırdan C1'e · 6 seviye</p></div>
+    <div><h1 class="d">Core &amp; Story English <span class="rozet">Sıfır Klavye</span></h1><p>Diyalog ve hikâyelerle alfabeden C1'e · 7 seviye</p></div>
    </div>
    <div class="dug">
     <button class="db tr" id="trB"><span>TR Çeviri: Açık</span></button>
@@ -323,14 +323,14 @@ $('#penK').onclick=kapat;$('#pen').onclick=function(e){if(e.target.id==='pen')ka
 function kapat(){$('#pen').classList.remove('on');dur()}
 function pencere(bas,ic){$('#penB').innerHTML=bas;$('#penI').innerHTML=ic;$('#pen').classList.add('on');$('#penI').scrollTop=0}
 function haritaAc(){
- var u=unite(UID),sv=u?u.seviye:'A1',h='<div class="bslk2">6 seviyelik genel yol haritası ('+H.seviyeler.reduce(function(a,s){return a+s.unite},0)+' ünite)</div><div class="sv">';
+ var u=unite(UID),sv=u?u.seviye:'A1',h='<div class="bslk2">'+H.seviyeler.length+' seviyelik genel yol haritası ('+H.seviyeler.reduce(function(a,s){return a+s.unite},0)+' ünite)</div><div class="sv">';
  H.seviyeler.forEach(function(s){h+='<div class="'+(s.id===sv?'on':'')+'"><b>LEVEL '+esc(s.id)+' • '+esc(s.ad)+'</b><p>'+esc(s.aciklama)+'</p></div>'});
  h+='</div>';
  H.seviyeler.forEach(function(s){var L=H.uniteler.filter(function(x){return x.seviye===s.id});if(!L.length)return;
   h+='<div class="bslk2">Level '+esc(s.id)+' ('+esc(s.ad)+') — '+L.length+' ünite</div>';
   L.forEach(function(x){var ak=x.id===UID,ac=acikMi(x),bt=(S.d[x.id]||{})._bitti;
    h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>Ünite '+x.no+': '+esc(x.ad)+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Hazırlanıyor')+'</span></button>'})});
- pencere('<div class="bol">Sıfırdan C1\'e müfredat haritası</div><h3 class="d" style="margin:2px 0 0">'+H.seviyeler.length+' Seviye &amp; Ünite Planı</h3>',h);
+ pencere('<div class="bol">Alfabeden C1\'e müfredat haritası</div><h3 class="d" style="margin:2px 0 0">'+H.seviyeler.length+' Seviye &amp; Ünite Planı</h3>',h);
  $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=unite(b.dataset.u);if(!acikMi(x)){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}});
 }
 

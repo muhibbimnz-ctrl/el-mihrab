@@ -1,6 +1,12 @@
 {
  "seviyeler": [
   {
+   "id": "Alfabe",
+   "ad": "Alphabet & Phonics",
+   "unite": 6,
+   "aciklama": "Hiç bilmeyenler için: 26 harf ve adları, kısa-uzun ünlüler, sh/ch/th/ph/ck, sessiz harfler ve yazım kalıpları, Türkçeden farklı sesler, ilk cümleler. 6 ünite, 120 kelime."
+  },
+  {
    "id": "A1",
    "ad": "Beginner",
    "unite": 24,
@@ -38,6 +44,54 @@
   }
  ],
  "uniteler": [
+  {
+   "id": "e-01",
+   "seviye": "Alfabe",
+   "no": 1,
+   "ad": "The 26 Letters",
+   "konu": "Alfabe: 26 harf · büyük ve küçük harf · harf adları (A /eɪ/, B /biː/ …) · harfin adı ile sesi farklıdır",
+   "dosya": "e-01.json"
+  },
+  {
+   "id": "e-02",
+   "seviye": "Alfabe",
+   "no": 2,
+   "ad": "Vowels: Short and Long",
+   "konu": "Ünlüler a e i o u · kısa okunuş (jam, pen, lid, pot, sun) ve uzun okunuş (harfin adı) · üç harfli kelimeler",
+   "dosya": "e-02.json"
+  },
+  {
+   "id": "e-03",
+   "seviye": "Alfabe",
+   "no": 3,
+   "ad": "Letter Teams: sh, ch, th, ph, ck",
+   "konu": "Ünsüz grupları: sh, ch, th (iki sesi), ph, ck, wh · iki harf, tek ses",
+   "dosya": "e-03.json"
+  },
+  {
+   "id": "e-04",
+   "seviye": "Alfabe",
+   "no": 4,
+   "ad": "Silent Letters & Spelling Patterns",
+   "konu": "Magic e (cub → cube) · ee / ea · oo (moon, foot) · sessiz harfler: kn, mb, w, gh",
+   "dosya": "e-04.json"
+  },
+  {
+   "id": "e-05",
+   "seviye": "Alfabe",
+   "no": 5,
+   "ad": "Sounds Unlike Turkish",
+   "konu": "Türkçeden farklı sesler: w, q(u), x, j, c (k/s), g (g/c), y · v ile w ayrımı",
+   "dosya": "e-05.json"
+  },
+  {
+   "id": "e-06",
+   "seviye": "Alfabe",
+   "no": 6,
+   "ad": "First Words, First Sentences",
+   "konu": "İlk cümleler: This is… / It is… / I like… / I can see… · büyük harf ve nokta · a / an",
+   "dosya": "e-06.json"
+  },
   {
    "id": "a1-01",
    "seviye": "A1",
