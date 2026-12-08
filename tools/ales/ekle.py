@@ -22,6 +22,7 @@ def oku(yol):
         elif l.startswith("- "): q["yanlis"].append(l[2:]); alan = None
         elif l.startswith("A: "): q["aciklama"] = l[3:]; alan = "aciklama"
         elif l.strip() and alan: q[alan] += "\n" + l
+        elif l.strip() and q is not None: q.setdefault("yetim", []).append(l)
     rnd = random.Random(no * 7919)
     sira = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
     kalan = {i: 10 for i in range(5)}
@@ -54,6 +55,8 @@ for i, q in enumerate(qs, 1):
     q.setdefault("metin", "")
     if len(q["siklar"]) != 5 or len(set(q["siklar"])) != 5: hata.append(f"{q['id']} şık sorunu")
     if q["zorluk"] not in ("kolay", "orta", "zor"): hata.append(f"{q['id']} zorluk")
+    if q.get("yetim"): hata.append(f"{q['id']} metne bağlanmayan satır: {q['yetim'][0][:30]}")
+    if "ukarıdaki" in q["soru"] and "I." not in q["metin"]: hata.append(f"{q['id']} numaralı cümleler metinde yok")
     if "____" in q["metin"] and "----" not in q["metin"]: pass
 p = f"{repo}/data/ales/sorular.json"
 banka = json.load(open(p, encoding="utf-8"))
