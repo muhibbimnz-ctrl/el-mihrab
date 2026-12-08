@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""İngilizce YDS uzun okuma metinlerini ekler/günceller: python3 tools/yds-en/metin_ekle.py kaynak/*.txt
+"""İngilizce YDS uzun okuma metinlerini ekler/günceller: python3 tools/yds-en/metin_ekle.py tools/yds-en/metin/N-....txt
 
 Çıktı: data/yds-en/metinler.json  {alanlar: [[id, Türkçe ad, İngilizce ad]], metinler: [...]}
 Dosya biçimi (YDS Arapça tools/yds/c1 ile aynı):
@@ -9,13 +9,13 @@ Dosya biçimi (YDS Arapça tools/yds/c1 ile aynı):
   ---
   Türkçe paragraflar (İngilizceyla aynı sayıda)
   ---
-  کلمه = anlam
+  word / phrase = Türkçe anlam
   ---
   ? Türkçe soru
   * doğru
   - yanlış (3 tane)
   = İngilizce dayanak ifadesi (metinden)
-Yazım: '¦' = nim-fasıla (ZWNJ); ي/ك/ى → ی/ک. Metin en az 250 kelime ve 4 paragraf; en az 10 sözlük maddesi ve 5 soru.
+Metin en az 250 kelime ve 4 paragraf; en az 10 sözlük maddesi ve 5 soru.
 """
 import json, os, re, sys, random
 KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
