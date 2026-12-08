@@ -177,7 +177,7 @@ gorUygula();
 
 /* ---------- Veri ---------- */
 var SQ={},SL=[],DEN=[],KON=null;
-function yukle(){return Promise.all(['sorular','denemeler','konular'].map(function(a){return fetch('data/ales/'+a+'.json?v=1').then(function(r){if(!r.ok)throw 0;return r.json()})})).then(function(R){
+function yukle(){return Promise.all(['sorular','denemeler','konular'].map(function(a){return fetch('data/ales/'+a+'.json?v=2',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})})).then(function(R){
  SL=(R[0].sorular||[]).filter(function(q){return q&&q.id&&Array.isArray(q.siklar)&&q.siklar.length===5});SL.forEach(function(q){SQ[q.id]=q});
  DEN=(R[1].denemeler||[]).map(function(d){d.sorular=(d.sorular||[]).filter(function(id){return SQ[id]});return d});KON=R[2]})}
 function sonuclar(){return obj('ales.denemeler')}
@@ -339,13 +339,20 @@ function deneme(p){if(p[0]==='deneme'&&p[1]){var d=denBul(p[1]);if(!d)return git
   '<div class="ac">'+(s?'Son çözüm '+new Date(s.t).toLocaleDateString('tr-TR')+' · '+s.d+' doğru, '+s.y+' yanlış, '+s.b+' boş':y?'Yarıda kaldı · '+Object.keys(y.cev||{}).length+' cevap · '+sure(y.kalan)+' kaldı':'Henüz çözülmedi')+'</div>'+
   (s?'<div class="ist"><div><b>'+sayi(s.net)+'</b><span>net</span></div><div><b>'+sure(s.sure)+'</b><span>süre</span></div><div><b>'+yuzde(s.d,d.sorular.length)+'%</b><span>doğru</span></div></div>':'<div style="height:14px"></div>')+
   '<div class="'+(s?'ikili':'')+'">'+(s?'<a class="dg2" href="#/deneme/'+d.no+'/sonuc">Sonuç ve analiz</a>':'')+'<button class="dg" data-d="'+d.no+'">'+(y?'Devam et':s?'Yeniden çöz':'Başla')+' ›</button></div></div>'}).join('')+
- '<p class="not">Net = doğru − yanlış ÷ 4. İstediğin zaman çıkabilirsin; süre durur, kaldığın yerden sürer. Yeni denemeler eklendikçe burada görünecek.</p>');
+ '<p class="not">Net = doğru − yanlış ÷ 4. Uygulamadan 10 dakikadan kısa süre çıkarsan sayaç işlemeye devam eder; daha uzun ayrılırsan ya da denemeden kendin çıkarsan süre durur, kaldığın yerden sürer. Yeni denemeler eklendikçe burada görünecek.</p>');
  $$('[data-d]').forEach(function(b){b.onclick=function(){var no=+b.dataset.d,y=LS.get('ales.yarim',null);
   if(y&&y.no&&y.no!==no&&!confirm(denAd(y.no)+' yarıda kaldı. Onu silip yenisine başlansın mı?'))return;
   if(!(y&&y.no===no))LS.del('ales.yarim');git('#/deneme/'+no)}})}
-function yarimKaydet(){if(DN)LS.set('ales.yarim',{no:DN.no,cev:DN.cev,isr:DN.isr,kalan:DN.kalan,i:DN.i})}
+function yarimKaydet(ayr){if(DN)LS.set('ales.yarim',{no:DN.no,cev:DN.cev,isr:DN.isr,kalan:DN.kalan,i:DN.i,ayr:ayr||0})}
+/* Uygulamadan çıkışlar: 10 dakikadan kısa çıkışlarda geçen süre sayaçtan düşer (sınavdaki gibi); daha uzun çıkışlarda sayaç durur.
+   ayr = deneme ekranındayken uygulamadan çıkılan an. Uygulama kapanıp yeniden açılsa da yarim kaydından okunur. */
+var DONUS_SINIR=600;
+function donusHesap(ayr){if(!DN||!ayr)return;var g=Math.round((Date.now()-ayr)/1000);if(g<=0)return;
+ if(g<=DONUS_SINIR){DN.kalan=Math.max(0,DN.kalan-g);if(g>=30)toast('Uygulama dışında geçen '+sure(g)+' süreden düştü')}else toast('Uzun süre ayrıldığın için sayaç durdu; kaldığın yerden sürüyor');
+ yarimKaydet()}
 function sinav(d){var y=LS.get('ales.yarim',null);
- if(!DN||DN.no!==d.no){DN=y&&y.no===d.no?{no:d.no,ids:d.sorular,cev:y.cev||{},isr:y.isr||{},kalan:+y.kalan||d.sure*60,i:+y.i||0,top:d.sure*60}:{no:d.no,ids:d.sorular,cev:{},isr:{},kalan:d.sure*60,i:0,top:d.sure*60};yarimKaydet()}
+ if(!DN||DN.no!==d.no){DN=y&&y.no===d.no?{no:d.no,ids:d.sorular,cev:y.cev||{},isr:y.isr||{},kalan:+y.kalan||d.sure*60,i:+y.i||0,top:d.sure*60}:{no:d.no,ids:d.sorular,cev:{},isr:{},kalan:d.sure*60,i:0,top:d.sure*60};if(y&&y.no===d.no)donusHesap(+y.ayr);yarimKaydet()}
+ if(DN.kalan<=0){toast('Süre doldu');return bitir(true)}
  baslik(d.ad);sinavCiz(true);
  if(!TMR)TMR=setInterval(function(){if(document.hidden||!DN)return;DN.kalan--;var e=$('#saat');if(e){e.lastChild.textContent=sure(DN.kalan);e.classList.toggle('az',DN.kalan<=300)}
   if(DN.kalan%5===0)yarimKaydet();if(DN.kalan===300)toast('Son 5 dakika');if(DN.kalan<=0){clearInterval(TMR);TMR=null;toast('Süre doldu');bitir(true)}},1000)}
@@ -414,7 +421,12 @@ function ilerleme(){baslik('İlerleme');var C=obj('ales.coz'),ids=Object.keys(C)
 document.addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;var k=e.key.toLowerCase(),i='abcde'.indexOf(k);if(i<0)i='12345'.indexOf(k);
  var p=yol()[0];if(i>-1){var b=$$('#sk .sk')[i];if(b&&!b.disabled){b.click();e.preventDefault()}return}
  if(k==='arrowright'){var n=$('#ileri')||$('#sonB');if(n){n.click();e.preventDefault()}}else if(k==='arrowleft'&&p==='deneme'){var o=$('#oncB');if(o){o.click();e.preventDefault()}}});
-addEventListener('pagehide',yarimKaydet);document.addEventListener('visibilitychange',function(){if(document.hidden)yarimKaydet()});
+function sinavda(){return !!(TMR&&DN)}
+addEventListener('pagehide',function(){yarimKaydet(sinavda()?(DN.ayr||Date.now()):0)});
+document.addEventListener('visibilitychange',function(){
+ if(document.hidden){if(sinavda()){DN.ayr=Date.now();yarimKaydet(DN.ayr)}else yarimKaydet();return}
+ if(sinavda()&&DN.ayr){var a=DN.ayr;DN.ayr=0;donusHesap(a);var e=$('#saat');if(e){e.lastChild.textContent=sure(DN.kalan);e.classList.toggle('az',DN.kalan<=300)}
+  if(DN.kalan<=0){clearInterval(TMR);TMR=null;toast('Süre doldu');bitir(true)}}});
 
 yukle().then(yonlendir).catch(function(){V.innerHTML='<div class="kart bos-d">Sorular yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.<div style="margin-top:14px"><button class="dg2" onclick="location.reload()">Yeniden dene</button></div></div>'});
 })();
