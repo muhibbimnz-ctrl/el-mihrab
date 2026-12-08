@@ -18,6 +18,7 @@ ARAP = re.compile("[" + HARF + "]")
 OLCU = {"e": (90, 230, 45, 8, 1), "a1": (260, 400, 110, 12, 2), "a2": (300, 450, 140, 14, 2), "b1": (350, 500, 170, 14, 2),
         "b2": (390, 560, 190, 14, 2), "b2p": (420, 600, 210, 14, 2), "c1": (440, 650, 230, 14, 2), "c2": (460, 700, 250, 14, 2)}
 OKUNUSLU = ("e", "a1")
+SERBEST = {"لا", "ال", "لل", "الله"}  # harf/yazım gösterimi için harekesiz bırakılabilir
 HAREKELI = ("e", "a1", "a2", "b1")
 ONEK = ["وَال", "فَال", "بِال", "كَال", "وَلِل", "لِل", "ال", "وَسَ", "فَسَ", "وَبِ", "وَلِ", "فَلِ", "فَبِ", "وَكَ", "وَ", "فَ", "بِ", "لِ", "كَ", "سَ"]
 SONEK = ["كُمَا", "هُمَا", "تُمَا", "كُمْ", "كُنَّ", "هُمْ", "هُنَّ", "نَا", "نِي", "هَا", "هُ", "هِ", "كَ", "كِ", "ي"]
@@ -57,6 +58,7 @@ def harekesiz_kelimeler(t):
     """Harekesi hiç olmayan (2+ harfli) kelimeler."""
     k = []
     for w in kelimeler_metin(t):
+        if w in SERBEST: continue
         if len(ARAP.findall(w)) >= 2 and not re.search("[ً-ْٰ]", w): k.append(w)
     return k
 

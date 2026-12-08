@@ -50,3 +50,4 @@ Bir ünite: `python3 tools/arapca/a1_01.py && tools/arapca/yayin.sh "Selîka A1 
 
 ## Yapılanlar
 - 2026-12-08: Çatı kuruldu (sayfa, 174 ünitelik harita, denetim, Diller'de Selîka kutusu, sw.js). E-01 (ا ب ت ث, üç hareke), E-02 (ج ح خ د ذ, sükûn; dedesinin evi, dayısı kuyumcu), E-03 (ر ز س ش, uzun ünlüler; çarşı, arkadaşı Ahmet, Zeynep'in mektubu) yazıldı.
+- 2026-12-08: E-04 (ص ض ط ظ ع غ, tenvin; uçakta Ammanlı **Ebû Hâlid** ile tanışma, telefon numarası verdi), E-05 (ف ق ك ل م ن, lâm-elif, şedde; Amman'a varış, öğrenci yurdu, oda arkadaşı **Mâzin**: Akabeli, mühendislik öğrencisi) yazıldı. Denetimde `SERBEST` kümesi: لا ال لل الله harekesiz yazılabilir (harf gösterimi).
