@@ -54,7 +54,7 @@ button.sat{width:100%;background:none;border:0;border-top:1px solid var(--cizgi)
 .cip a{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--cizgi);color:var(--ink2)}
 .cip a:active{background:var(--alt)}
 h3.dl{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font:600 20px/1.2 var(--seri);letter-spacing:0;text-transform:none;color:var(--ink);margin:30px 4px 10px;padding-bottom:8px;border-bottom:1px solid var(--cizgi)}
-h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);font-family:var(--ar)}h3.dl em[lang=fa]{font-family:var(--fa)}h3.dl em[lang=en]{font-family:var(--seri);font-style:italic}
+h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);font-family:var(--ar)}h3.dl em[lang=fa]{font-family:var(--fa)}h3.dl em[lang=en]{font-family:var(--seri);font-style:italic}h3.dl em.tr{font-family:var(--seri);font-style:italic;font-size:15px}
 .gv>b{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:3px}.sat b i{font-style:normal;font-weight:500;font-size:12px;letter-spacing:.02em;color:var(--sil);padding:2px 8px;border-radius:999px;background:var(--alt);vertical-align:2px;white-space:nowrap}
 .bslk+h3.dl{margin-top:8px}
 .sat.pas{opacity:.55}.sat .rz{flex:none;font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--cizgi);color:var(--sil)}
@@ -135,6 +135,11 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
    <a class="sat" href="#yds-en"><span class="yz la">YDS</span><span class="gv"><b>Exam Ready<i>İngilizce YDS</i></b><small id="dOzEn">20 deneme · 1600 soru</small></span><span class="ok">›</span></a>
    <a class="sat" href="sozluk.html?dil=en" data-ad="Lexicon · İngilizce sözlük"><span class="yz la">Aa</span><span class="gv"><b>Lexicon<i>İngilizce sözlük</i></b><small>İngilizce–Türkçe · romanlardan örnek cümleler</small></span><span class="ok">›</span></a>
    <a class="sat" href="cocuk.html#en" data-ad="ABC Garden · İngilizce çocuk"><span class="yz la">ABC</span><span class="gv"><b>ABC Garden<i>İngilizce çocuk</i></b><small>5–12 yaş · renkler, sayılar, hayvanlar; oyunlarla</small></span><span class="ok">›</span></a>
+  </div>
+
+  <h3 class="dl"><span>ALES Sözel</span><em class="tr">Lisansüstü sınavı</em></h3>
+  <div class="liste">
+   <a class="sat" href="ales.html" data-ad="ALES Sözel · çalışma alanı"><span class="yz la">AL</span><span class="gv"><b>ALES Sözel<i>Çalışma alanı</i></b><small id="dOzAles">Konu kartları, soru bankası, deneme ve günlük 10 soru</small></span><span class="ok">›</span></a>
   </div>
 
   <h3>Ayrıca</h3>
@@ -259,6 +264,8 @@ function metinCiz(k){var S=SINAV[k];(MTV[k]?Promise.resolve(MTV[k]):fetch(S.mt).
  (S.tema&&M.kelime&&M.kelime.length?'<div class="mta"><div class="mtl" style="border-top:0"><div class="mtb">Kelime temaları</div>'+M.kelime.map(function(t,i){return '<a href="'+S.tema(i)+'" data-ad="'+esc(S.ad+' · '+t.tema)+'"><span>'+esc(t.tema)+'</span><small>'+t.liste.length+' kelime</small></a>'}).join('')+'</div></div>':'');
  $$('[data-al]',E).forEach(function(b){b.onclick=function(){var v=b.dataset.al;LS.set('diller.mtAlan',LS.get('diller.mtAlan',null)===v?null:v);metinCiz(k)}})
 }).catch(function(){var E=$('#ydsMt-'+k);if(E)E.innerHTML='<div class="sat"><span class="gv"><small>Metinler yüklenemedi; internet bağlantını kontrol et.</small></span></div>'})}
+function alesOzet(){var e=$('#dOzAles');if(!e)return;var S=LS.get('ales.denemeler',{})||{},L=Object.keys(S).map(function(k){return S[k]}).filter(function(r){return r&&typeof r==='object'}).sort(function(a,b){return (+b.t||0)-(+a.t||0)}),
+ G=LS.get('ales.gunler',[]),C=LS.get('ales.coz',{})||{},n=Object.keys(C).length,p=[];if(n)p.push(n+' soru çözüldü');if(L[0])p.push('son deneme '+fmt(L[0].net)+' net');if(Array.isArray(G)&&G.length)p.push(G.length+' gün çalışıldı');if(p.length)e.textContent=p.join(' · ')}
 function ozet(){['ar','fa','en'].forEach(function(k){var D=durum(k),t=D.yr?D.yr+'. deneme yarıda kaldı':D.coz+' deneme çözüldü · en iyi '+fmt(D.en)+' puan';if(!D.coz&&!D.yr)return;
  ({ar:['#dOzAr','#ySecAr'],fa:['#dOzFa','#ySecFa'],en:['#dOzEn','#ySecEn']})[k].forEach(function(id){var e=$(id);if(e)e.textContent=t})})}ozet();
 
@@ -275,7 +282,7 @@ function goster(){var s=sekme();
  $$('#sek a').forEach(function(a){a.classList.toggle('on',a.dataset.s===s.split('-')[0])});
  $('#bsl').textContent=BSL[s];document.title=BSL[s]+' · el-Mihrâb';
  $('#geriB').setAttribute('aria-label',UST[s]?'Geri: '+BSL[UST[s]]:'el-Mihrâb ana sayfa');
- if(s==='yds-ar')ydsCiz('ar');else if(s==='yds-fa')ydsCiz('fa');else if(s==='yds-en')ydsCiz('en');else if(s==='yds'||s==='diller')ozet();
+ if(s==='yds-ar')ydsCiz('ar');else if(s==='yds-fa')ydsCiz('fa');else if(s==='yds-en')ydsCiz('en');else if(s==='yds'||s==='diller'){ozet();alesOzet()}
  scrollTo(0,0)}
 addEventListener('hashchange',goster);sonCiz();goster();
 })();
