@@ -22,7 +22,7 @@ Yeni bir sohbette Arapça ünite yazmaya devam etmek için önce bu dosyayı oku
 - Eşleştirme 6 çift, okuma 3 paragraf + 5 soru, kurma 4 cümle (`parca` doğru sırada, `sahte` 2 blok).
 - 20 kelime: `k, kok (ör. "ك ت ب"; edatlarda "—"), ok, t, tr, tanim (Arapça), tanimTr, ornek, ornekOk, ornekTr`, gerekirse `bicim` (ör. müennes biçim). Kelime önceki ünitelerde geçmemeli (harekesiz karşılaştırılır).
 - Hikâye: 6–8 paragraf, 20 hedef kelimenin hepsi geçmeli, 7 soru ve özet kurucu. Kelimeler harekesiz aranır; önekler (و ف ب ل ك س ال لل) ve zamir sonekleri, tenvinli elif, tâ merbûta→ت otomatik tanınır.
-- Hikâye uzunluğu (kelime): Elifbâ 90–230, A1 260–400, A2 300–450, B1 350–500, B2 390–560, B2+ 420–600, C1 440–650, C2 460–700.
+- Hikâye uzunluğu (kelime): Elifbâ 90–230, A1 180–320, A2 220–380, B1 260–430, B2 300–500, B2+ 330–540, C1 360–600, C2 380–650. Okuma en az: Elifbâ 45, A1 70, A2 100, B1 130, B2 150, B2+ 170, C1 190, C2 210. (Arapça kelime ekleri bünyesinde taşıdığı için Farsçadan ~%30 düşük tutuldu.)
 - **Doğru cevap her zaman ilk şıktır (`d: 0`)**; sayfa şıkları kendisi karıştırır.
 - Elifbâ–B1: 2+ harfli her Arapça kelimede en az bir hareke olmalı (denetim yakalar). Farsça ی/ک yasak.
 
@@ -52,3 +52,4 @@ Bir ünite: `python3 tools/arapca/a1_01.py && tools/arapca/yayin.sh "Selîka A1 
 - 2026-12-08: Çatı kuruldu (sayfa, 174 ünitelik harita, denetim, Diller'de Selîka kutusu, sw.js). E-01 (ا ب ت ث, üç hareke), E-02 (ج ح خ د ذ, sükûn; dedesinin evi, dayısı kuyumcu), E-03 (ر ز س ش, uzun ünlüler; çarşı, arkadaşı Ahmet, Zeynep'in mektubu) yazıldı.
 - 2026-12-08: E-04 (ص ض ط ظ ع غ, tenvin; uçakta Ammanlı **Ebû Hâlid** ile tanışma, telefon numarası verdi), E-05 (ف ق ك ل م ن, lâm-elif, şedde; Amman'a varış, öğrenci yurdu, oda arkadaşı **Mâzin**: Akabeli, mühendislik öğrencisi) yazıldı. Denetimde `SERBEST` kümesi: لا ال لل الله harekesiz yazılabilir (harf gösterimi).
 - 2026-12-08: E-06 (ه و ي, hemze, ة, ى, şemsî-kamerî, vasl; cuma günü şehir merkezi, Roma tiyatrosu, eski kahvehane, annesinin telefonu) yazıldı. **Elifbâ tamam.** Mâzin'in annesi yurda yemek gönderiyor (A1'de kullanılabilir).
+- 2026-12-08: A1-01 Selam ve Tanışma (şahıs zamirleri, isim cümlesi, اِسْمِي) yazıldı. Yeni kadro (Ürdün Üniversitesi Dil Merkezi, başlangıç sınıfı): **Hind Hoca** (الأُسْتَاذَةُ هِنْدُ), **Leylâ** (Malezyalı, sonra eczacılık okuyacak; babası doktor, annesi mühendis, kardeşi Ömer), **Dâvûd** (Senegalli, yurtta 3. kat; Yusuf 2. kat), **Maria** (İspanyol), **Kenji** (Japon, emekli mühendis). Yusuf'un sınıfı 2. katta.

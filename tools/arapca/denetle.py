@@ -15,8 +15,9 @@ HARF = "ء-غف-يٱ"
 ARAP = re.compile("[" + HARF + "]")
 
 # seviye: (hikâye en az, en çok, okuma en az, diyalog satırı en az, diyalog sayısı)
-OLCU = {"e": (90, 230, 45, 8, 1), "a1": (260, 400, 110, 12, 2), "a2": (300, 450, 140, 14, 2), "b1": (350, 500, 170, 14, 2),
-        "b2": (390, 560, 190, 14, 2), "b2p": (420, 600, 210, 14, 2), "c1": (440, 650, 230, 14, 2), "c2": (460, 700, 250, 14, 2)}
+OLCU = {"e": (90, 230, 45, 8, 1), "a1": (180, 320, 70, 12, 2), "a2": (220, 380, 100, 14, 2), "b1": (260, 430, 130, 14, 2),
+        "b2": (300, 500, 150, 14, 2), "b2p": (330, 540, 170, 14, 2), "c1": (360, 600, 190, 14, 2), "c2": (380, 650, 210, 14, 2)}
+# Not: Arapça kelime zamir, harf-i cer ve bağlaç eklerini bünyesinde taşır; aynı içerik Farsçadan ~%30 daha az "kelime" sayılır.
 OKUNUSLU = ("e", "a1")
 SERBEST = {"لا", "ال", "لل", "الله"}  # harf/yazım gösterimi için harekesiz bırakılabilir
 HAREKELI = ("e", "a1", "a2", "b1")
