@@ -35,10 +35,11 @@ def adaylar(kelime):
     """Harekesiz bir metin kelimesinden olası gövdeler (önek ve sonekler soyulmuş)."""
     w = sade(kelime)
     out = {w}
-    if w.endswith("ا") and len(w) > 2: w = w[:-1]; out.add(w)   # tenvinli elif: كِتَابًا
     gov = [w]
-    for o in ONEK_S:
-        if w.startswith(o) and len(w) - len(o) >= 2: gov.append(w[len(o):])
+    if w.endswith("ا") and len(w) > 2: gov.append(w[:-1])   # tenvinli elif: كِتَابًا
+    for g in list(gov):
+        for o in ONEK_S:
+            if g.startswith(o) and len(g) - len(o) >= 2: gov.append(g[len(o):])
     for g in gov:
         out.add(g)
         for s in SONEK_S:
