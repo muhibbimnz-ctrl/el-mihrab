@@ -1,10 +1,12 @@
-"""Kullanım: python3 ekle.py REPO dN.json [--yaz]
-dN.json: {"no": N, "sorular": [50 soru]} — kontrol eder; --yaz ile repoya ekler."""
+"""Kullanım: python3 ekle.py REPO taslak.txt [--yaz] [--osym]
+Taslağı kontrol eder; --yaz ile repoya ekler.
+--osym: ÖSYM tarzı deneme (NO 101, 102, ...; kimlikler o1-01 biçiminde; listede "ÖSYM Tarzı 1")."""
 import json, sys
 from collections import Counter
 
 repo, dosya = sys.argv[1], sys.argv[2]
 yaz = "--yaz" in sys.argv
+osym = "--osym" in sys.argv
 import random
 def oku(yol):
     # Metin biçimi: ilk satır "NO: n"; her soru "## konu zorluk" ile başlar.
@@ -25,7 +27,10 @@ def oku(yol):
     kalan = {i: 10 for i in range(5)}
     for q in qs:  # Romen rakamı / sayı şıkları sıralı kalır
         tum = [q["dogruS"]] + q["yanlis"]
-        if all(x in sira or x.isdigit() for x in tum):
+        kanon = ["Yalnız I", "Yalnız II", "Yalnız III", "I ve II", "I ve III", "II ve III", "I, II ve III"]
+        if all(x in kanon for x in tum):  # "Yalnız I / I ve II" şıkları ÖSYM düzeninde kalır
+            tum.sort(key=kanon.index); q["siklar"] = tum; q["dogru"] = tum.index(q["dogruS"]); kalan[q["dogru"]] -= 1
+        elif all(x in sira or x.isdigit() for x in tum):
             tum.sort(key=lambda x: sira.get(x) or int(x)); q["siklar"] = tum; q["dogru"] = tum.index(q["dogruS"]); kalan[q["dogru"]] -= 1
     yer = [i for i in range(5) for _ in range(kalan[i])]; rnd.shuffle(yer)
     for q in qs:
@@ -35,13 +40,15 @@ def oku(yol):
 no, qs = oku(dosya)
 hata = []
 if len(qs) != 50: hata.append(f"soru sayısı {len(qs)}")
+if osym and no < 101: hata.append("ÖSYM tarzı denemelerde NO 101 ve üstü olmalı")
+if not osym and no > 100: hata.append("NO 100'ü aşıyorsa --osym ile çalıştır")
 beklenen = {"sozcuk": 8, "cumle": 12, "paragraf": 20, "mantik": 10}
 k = Counter(q["konu"] for q in qs)
 if dict(k) != beklenen: hata.append(f"konu dağılımı {dict(k)}")
 c = Counter(q["dogru"] for q in qs)
 if any(c[i] != 10 for i in range(5)): hata.append(f"doğru dağılımı {sorted(c.items())}")
 for i, q in enumerate(qs, 1):
-    q["id"] = f"d{no}-{i:02d}"
+    q["id"] = f"o{no-100}-{i:02d}" if osym else f"d{no}-{i:02d}"
     for alan in ["konu", "zorluk", "soru", "siklar", "dogru", "aciklama"]:
         if alan not in q: hata.append(f"{q['id']} {alan} yok")
     q.setdefault("metin", "")
@@ -66,7 +73,9 @@ open(p, "a").write("\n")
 dp = f"{repo}/data/ales/denemeler.json"
 den = json.load(open(dp, encoding="utf-8"))
 den["denemeler"] = [x for x in den["denemeler"] if x["no"] != no]
-den["denemeler"].append({"no": no, "ad": f"Deneme {no}", "sure": 75, "sorular": [q["id"] for q in qs]})
+yeni = {"no": no, "ad": f"ÖSYM Tarzı {no-100}" if osym else f"Deneme {no}", "sure": 75, "sorular": [q["id"] for q in qs]}
+if osym: yeni["tur"] = "osym"
+den["denemeler"].append(yeni)
 den["denemeler"].sort(key=lambda x: x["no"])
 json.dump(den, open(dp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 open(dp, "a").write("\n")

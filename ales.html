@@ -181,6 +181,9 @@ function yukle(){return Promise.all(['sorular','denemeler','konular'].map(functi
  SL=(R[0].sorular||[]).filter(function(q){return q&&q.id&&Array.isArray(q.siklar)&&q.siklar.length===5});SL.forEach(function(q){SQ[q.id]=q});
  DEN=(R[1].denemeler||[]).map(function(d){d.sorular=(d.sorular||[]).filter(function(id){return SQ[id]});return d});KON=R[2]})}
 function sonuclar(){return obj('ales.denemeler')}
+function denBul(no){return DEN.filter(function(x){return String(x.no)===String(no)})[0]}
+function denListe(d){return d&&d.tur==='osym'?'#/osym':'#/deneme'}
+function denAd(no){var d=denBul(no);return d?d.ad:'Deneme '+no}
 function gizli(){var S=sonuclar(),G={};DEN.forEach(function(d){if(!S[d.no])d.sorular.forEach(function(id){G[id]=1})});return G}
 function acikHavuz(){var G=gizli();return SL.filter(function(q){return !G[q.id]})}
 
@@ -197,14 +200,14 @@ var OT=null,DN=null,TMR=null,HAR=false;
 function git(h){if(location.hash===h)yonlendir();else location.hash=h}
 function yol(){return location.hash.replace(/^#\/?/,'').split('/').filter(Boolean)}
 function ust(){var p=yol();if(!p.length)return 'diller.html';
- if(p[0]==='coz')return OT&&OT.geri||'#/';if(p[0]==='konu')return '#/konular';if(p[0]==='deneme'&&p[1])return '#/deneme';return '#/'}
+ if(p[0]==='coz')return OT&&OT.geri||'#/';if(p[0]==='konu')return '#/konular';if(p[0]==='deneme'&&p[1])return denListe(denBul(p[1]));return '#/'}
 $('#geriB').onclick=function(){var u=ust();if(u.charAt(0)==='#')location.hash=u;else location.href=u};
 function baslik(t){$('#bsl').textContent=t;document.title=t+' · el-Mihrâb'}
 function ciz(h,yerinde){V.innerHTML='<div'+(yerinde?'':' class="gir"')+'>'+h+'</div>';if(!yerinde)scrollTo(0,0)}
 function yonlendir(){var p=yol();
  if(!(p[0]==='deneme'&&p[1]&&!p[2])){if(TMR){clearInterval(TMR);TMR=null;yarimKaydet()}HAR=false}
  $('#geriB').setAttribute('aria-label',p.length?'Geri':'Diller');
- var f={'':ana,konular:konular,konu:konu,banka:banka,coz:coz,mini:mini,tekrar:tekrar,deneme:deneme,ilerleme:ilerleme}[p[0]||''];(f||ana)(p)}
+ var f={'':ana,konular:konular,konu:konu,banka:banka,coz:coz,mini:mini,tekrar:tekrar,deneme:deneme,osym:deneme,ilerleme:ilerleme}[p[0]||''];(f||ana)(p)}
 addEventListener('hashchange',yonlendir);
 
 /* ---------- Ana ekran ---------- */
@@ -217,12 +220,13 @@ function ana(){baslik('ALES Sözel');var g=gunlukDurum(),sr=seri(),S=sonuclar(),
  '<div class="ac">'+(g.bitti?'Tamamlandı · '+g.d+'/'+g.top+' doğru. Yarın yenileri gelir.':g.n?g.n+'/'+g.top+' soru çözüldü, kaldığın yerden sürdür.':'Her konudan karışık; önce hiç çözmediklerin gelir.')+'</div>'+
  '<div class="ist"><div><b>'+coz+'</b><span>çözülen soru</span></div><div><b>'+(son?sayi(son.net):'—')+'</b><span>son deneme neti</span></div><div><b>'+tk+'</b><span>tekrar listesi</span></div></div>'+
  (g.bitti?'<a class="dg2" href="#/mini">Kısa test çöz ›</a>':'<button class="dg" id="gunB">'+(g.n?'Devam et':'Günlük 10 soruya başla')+' ›</button>')+'</div>'+
- (yr&&yr.no?'<p class="not" style="margin-top:12px"><a href="#/deneme/'+yr.no+'" style="color:var(--vurgu);font-weight:600">Yarıda kalan Deneme '+yr.no+' · '+sure(yr.kalan)+' kaldı ›</a></p>':'')+
+ (yr&&yr.no?'<p class="not" style="margin-top:12px"><a href="#/deneme/'+yr.no+'" style="color:var(--vurgu);font-weight:600">Yarıda kalan '+esc(denAd(yr.no))+' · '+sure(yr.kalan)+' kaldı ›</a></p>':'')+
  '<h3>Çalış</h3><div class="liste">'+
  sat('#/konular','Kk','Konu kartları','Kısa anlatımlar ve çözüm teknikleri')+
  sat('#/banka','Sb','Soru bankası','Konuya ve zorluğa göre süz · her sorunun açıklaması var')+
  sat('#/mini','10','Mini testler','Günlük 10 ya da tek konudan kısa set')+
  sat('#/deneme','50','Deneme','50 soru · 75 dakika · net hesabı ve konu analizi')+
+ sat('#/osym','Ö','ÖSYM tarzı denemeler','Çıkmış soru tiplerinin benzeri · 50 soru · 75 dakika')+
  sat('#/tekrar','↻','Tekrar listesi',tk?'Yanlış yaptığın '+tk+' soru seni bekliyor':'Yanlış yaptığın sorular buraya düşer',tk)+
  sat('#/ilerleme','%','İlerleme','Konu başarısı, seri ve deneme geçmişi')+'</div>'+
  '<p class="not">Sorular özgündür; ÖSYM soruları yalnızca tip ve zorluk için örnek alınmıştır. Çalışma kayıtların yalnızca bu cihazda saklanır.</p>');
@@ -325,17 +329,19 @@ function ozet(){var d=0,y=0,b=0,yl=[];OT.ids.forEach(function(id){var c=OT.cev[i
  var yb=$('#yY');if(yb)yb.onclick=function(){OT={ad:'Yanlışlar',ids:yl,i:0,cev:{},geri:OT.geri,tur:'tekrar'};coz()}}
 
 /* ---------- Deneme ---------- */
-function deneme(p){if(p[1]){var d=DEN.filter(function(x){return String(x.no)===p[1]})[0];if(!d)return git('#/deneme');return p[2]==='sonuc'?sonuc(d):sinav(d)}
- baslik('Deneme');var S=sonuclar(),yr=LS.get('ales.yarim',null);
- ciz('<div class="bslk"><h2>Denemeler</h2><p>Gerçek sınav düzeninde 50 soru. Süre işler, cevaplar sonda açıklanır.</p></div>'+
- DEN.map(function(d){var s=S[d.no],y=yr&&yr.no===d.no?yr:null;
+function deneme(p){if(p[0]==='deneme'&&p[1]){var d=denBul(p[1]);if(!d)return git('#/deneme');return p[2]==='sonuc'?sonuc(d):sinav(d)}
+ var os=p[0]==='osym',L=DEN.filter(function(d){return (d.tur==='osym')===os});
+ baslik(os?'ÖSYM tarzı':'Deneme');var S=sonuclar(),yr=LS.get('ales.yarim',null);
+ ciz('<div class="bslk"><h2>'+(os?'ÖSYM tarzı denemeler':'Denemeler')+'</h2><p>'+(os?'Sorular özgündür; çıkmış ALES sözel sorularının kalıpları, soru kökleri ve zorluk düzeyi örnek alınarak yazılmıştır. 50 soru, 75 dakika.':'Gerçek sınav düzeninde 50 soru. Süre işler, cevaplar sonda açıklanır.')+'</p></div>'+
+ (L.length?'':'<div class="kart bos-d">Bu bölümün denemeleri hazırlanıyor.</div>')+
+ L.map(function(d){var s=S[d.no],y=yr&&yr.no===d.no?yr:null;
   return '<div class="gun" style="margin-bottom:12px"><div class="ust2"><div class="ad">'+esc(d.ad)+'</div><div class="seri">'+d.sorular.length+' soru · '+d.sure+' dk</div></div>'+
   '<div class="ac">'+(s?'Son çözüm '+new Date(s.t).toLocaleDateString('tr-TR')+' · '+s.d+' doğru, '+s.y+' yanlış, '+s.b+' boş':y?'Yarıda kaldı · '+Object.keys(y.cev||{}).length+' cevap · '+sure(y.kalan)+' kaldı':'Henüz çözülmedi')+'</div>'+
   (s?'<div class="ist"><div><b>'+sayi(s.net)+'</b><span>net</span></div><div><b>'+sure(s.sure)+'</b><span>süre</span></div><div><b>'+yuzde(s.d,d.sorular.length)+'%</b><span>doğru</span></div></div>':'<div style="height:14px"></div>')+
   '<div class="'+(s?'ikili':'')+'">'+(s?'<a class="dg2" href="#/deneme/'+d.no+'/sonuc">Sonuç ve analiz</a>':'')+'<button class="dg" data-d="'+d.no+'">'+(y?'Devam et':s?'Yeniden çöz':'Başla')+' ›</button></div></div>'}).join('')+
  '<p class="not">Net = doğru − yanlış ÷ 4. İstediğin zaman çıkabilirsin; süre durur, kaldığın yerden sürer. Yeni denemeler eklendikçe burada görünecek.</p>');
  $$('[data-d]').forEach(function(b){b.onclick=function(){var no=+b.dataset.d,y=LS.get('ales.yarim',null);
-  if(y&&y.no&&y.no!==no&&!confirm('Deneme '+y.no+' yarıda kaldı. Onu silip yenisine başlansın mı?'))return;
+  if(y&&y.no&&y.no!==no&&!confirm(denAd(y.no)+' yarıda kaldı. Onu silip yenisine başlansın mı?'))return;
   if(!(y&&y.no===no))LS.del('ales.yarim');git('#/deneme/'+no)}})}
 function yarimKaydet(){if(DN)LS.set('ales.yarim',{no:DN.no,cev:DN.cev,isr:DN.isr,kalan:DN.kalan,i:DN.i})}
 function sinav(d){var y=LS.get('ales.yarim',null);
@@ -378,7 +384,7 @@ function sonuc(d){var s=sonuclar()[d.no];if(!s)return git('#/deneme');baslik(d.a
   '<h3>Sorular</h3><div class="cipler" style="margin-bottom:10px">'+[['hepsi','Hepsi'],['yanlis','Yanlışlar ('+s.y+')'],['bos','Boşlar ('+s.b+')']].map(function(x){return '<button class="cip'+(f===x[0]?' on':'')+'" data-f="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div>'+
   '<div class="kart">'+d.sorular.map(function(id,j){var q=SQ[id],c=s.cev[id],dr=c==null?'b':c===q.dogru?'e':'h';if((f==='yanlis'&&dr!=='h')||(f==='bos'&&dr!=='b'))return '';
    return '<details class="ss"><summary><span class="no">'+(j+1)+'</span><span class="d '+dr+'">'+(dr==='e'?'✓':dr==='h'?'✗':'–')+'</span><span class="gv">'+KAD[q.konu]+(dr==='h'?' · senin: '+HARF[c]+' · doğru: '+HARF[q.dogru]:dr==='b'?' · doğru: '+HARF[q.dogru]:'')+'</span></summary><div>'+soruHTML(q,c==null?-1:c,'acik')+aciklamaHTML(q,c)+'</div></details>'}).join('')+'</div>'+
-  '<div class="ikili" style="margin-top:16px"><a class="dg2" href="#/tekrar">Tekrar listesi</a><a class="dg" href="#/deneme">Denemeler</a></div>');
+  '<div class="ikili" style="margin-top:16px"><a class="dg2" href="#/tekrar">Tekrar listesi</a><a class="dg" href="'+denListe(d)+'">Denemeler</a></div>');
   $$('[data-f]').forEach(function(b){b.onclick=function(){f=b.dataset.f;ciz2()}})}
  ciz2()}
 function zayif(s){var L=KS.map(function(k){var r=(s.konu||{})[k]||[0,0,0],t=r[0]+r[1]+r[2];return{k:k,o:t?r[0]/t:1,t:t}}).filter(function(x){return x.t}).sort(function(a,b){return a.o-b.o});
@@ -399,7 +405,7 @@ function ilerleme(){baslik('İlerleme');var C=obj('ales.coz'),ids=Object.keys(C)
  '<h3>Konu bazlı başarı</h3><div class="kart">'+KS.map(function(k){var r=K[k],n=SL.filter(function(q){return q.konu===k}).length;
   return '<div class="kb"><span>'+KAD[k]+'</span><small>'+(r[0]+r[1]?'%'+yuzde(r[0],r[0]+r[1])+' · ':'')+r[2]+'/'+n+' soru</small><div class="cubuk"><i style="width:'+yuzde(r[0],r[0]+r[1])+'%"></i></div></div>'}).join('')+'</div>'+
  '<h3>Son 4 hafta</h3><div class="kart"><div class="takvim">'+['Pt','Sa','Ça','Pe','Cu','Ct','Pz'].map(function(x){return '<em>'+x+'</em>'}).join('')+hucre+'</div></div>'+
- '<h3>Deneme geçmişi</h3>'+(dl.length?'<div class="liste">'+dl.map(function(x){var dn=DEN.filter(function(z){return String(z.no)===x.no})[0];return sat('#/deneme/'+x.no+'/sonuc',x.no,(dn?dn.ad:'Deneme '+x.no)+' · '+sayi(x.s.net)+' net',new Date(x.s.t).toLocaleDateString('tr-TR')+' · '+x.s.d+'D '+x.s.y+'Y '+x.s.b+'B')}).join('')+'</div>':'<div class="kart bos-d">Henüz deneme çözmedin. <a href="#/deneme" style="color:var(--vurgu);font-weight:600">İlk denemeye başla ›</a></div>')+
+ '<h3>Deneme geçmişi</h3>'+(dl.length?'<div class="liste">'+dl.map(function(x){var dn=DEN.filter(function(z){return String(z.no)===x.no})[0];return sat('#/deneme/'+x.no+'/sonuc',dn&&dn.tur==='osym'?'Ö'+(x.no-100):x.no,(dn?dn.ad:'Deneme '+x.no)+' · '+sayi(x.s.net)+' net',new Date(x.s.t).toLocaleDateString('tr-TR')+' · '+x.s.d+'D '+x.s.y+'Y '+x.s.b+'B')}).join('')+'</div>':'<div class="kart bos-d">Henüz deneme çözmedin. <a href="#/deneme" style="color:var(--vurgu);font-weight:600">İlk denemeye başla ›</a></div>')+
  '<div style="margin-top:26px"><button class="dg2" id="sifB" style="color:var(--no)">İlerlemeyi sıfırla</button></div><p class="not">Sıfırlama bu cihazdaki ALES kayıtlarını siler; el-Mihrâb\'ın öteki bölümlerine dokunmaz.</p>');
  $('#sifB').onclick=function(){if(!confirm('Bütün ALES çalışma kayıtların (çözülen sorular, tekrar listesi, seri ve deneme sonuçları) silinsin mi? Bu geri alınamaz.'))return;
   ['ales.coz','ales.tekrar','ales.gunler','ales.gunluk','ales.denemeler','ales.yarim'].forEach(LS.del);DN=null;toast('Kayıtlar silindi');ilerleme()}}
