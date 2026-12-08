@@ -1,0 +1,1456 @@
+{
+ "seviyeler": [
+  {
+   "id": "Elifbâ",
+   "ad": "Alfabe",
+   "ar": "الحُرُوفُ",
+   "unite": 6,
+   "aciklama": "28 harf, harekeler, sükûn, uzatma, tenvin, şedde, hemze, tâ merbûta, ال; ilk kelimeler ve ilk cümleler. 6 ünite, 120 kelime."
+  },
+  {
+   "id": "A1",
+   "ad": "Başlangıç",
+   "ar": "المُسْتَوَى الأَوَّلُ",
+   "unite": 24,
+   "aciklama": "İsim cümlesi, işaret ve şahıs zamirleri, iyelik, cer harfleri, isim-sıfat, tamlama, muzâri, mâzî, emir; günlük hayat. 24 ünite, 480 kelime."
+  },
+  {
+   "id": "A2",
+   "ad": "Temel",
+   "ar": "المُسْتَوَى الثَّانِي",
+   "unite": 24,
+   "aciklama": "Kâne ve inne grupları, nasb ve cezm, ilgi zamirleri, mastar, ism-i fâil/mef'ûl, mezîd bâblar, illetli fiiller, sayılar. +480 kelime."
+  },
+  {
+   "id": "B1",
+   "ad": "Orta",
+   "ar": "المُسْتَوَى الثَّالِثُ",
+   "unite": 24,
+   "aciklama": "Mef'ûller, hâl, temyiz, istisnâ, nidâ, edilgen, şart, teaccüb, tâbiler, ism-i mekân/zaman/âlet. Tam harekeli son seviye. +480 kelime."
+  },
+  {
+   "id": "B2",
+   "ad": "Orta Üstü",
+   "ar": "المُسْتَوَى الرَّابِعُ",
+   "unite": 24,
+   "aciklama": "Haber ve makale dili, ileri sarf (i'lâl, ibdâl, hemze yazımı), mastar türleri, sıfat-ı müşebbehe, tasgîr; harekeler isteğe bağlı. +480 kelime."
+  },
+  {
+   "id": "B2+",
+   "ad": "Üst Orta",
+   "ar": "المُسْتَوَى الخَامِسُ",
+   "unite": 24,
+   "aciklama": "Tartışma ve ikna dili, modern öykü ve şiir, bilim ve iktisat metinleri, ma'nâ harfleri, takdîm-te'hîr, hazf. +480 kelime."
+  },
+  {
+   "id": "C1",
+   "ad": "İleri",
+   "ar": "المُسْتَوَى السَّادِسُ",
+   "unite": 24,
+   "aciklama": "Akademik okuma-yazma, belâgate giriş (meânî, beyân, bedî'), klasik nesir ve şiir, terim dili. +480 kelime."
+  },
+  {
+   "id": "C2",
+   "ad": "Ustalık",
+   "ar": "المُسْتَوَى السَّابِعُ",
+   "unite": 24,
+   "aciklama": "Klasik ve çağdaş metinlerde ustalık: Câhiz, İbn Haldûn, Mütenebbî, Mahfûz; çeviri, hitabet, hukuk ve felsefe dili. +480 kelime."
+  }
+ ],
+ "uniteler": [
+  {
+   "id": "e-01",
+   "seviye": "Elifbâ",
+   "no": 1,
+   "ad": "Elif, Bâ, Tâ, Sâ ve Üç Hareke",
+   "ar": "ا ب ت ث",
+   "konu": "Alfabe: ا ب ت ث · harfin baş-orta-son biçimleri · fetha, kesra, damme · uzun â (ا)",
+   "dosya": "e-01.json"
+  },
+  {
+   "id": "e-02",
+   "seviye": "Elifbâ",
+   "no": 2,
+   "ad": "Cîm, Hâ, Hâ, Dâl, Zâl ve Sükûn",
+   "ar": "ج ح خ د ذ",
+   "konu": "Alfabe: ج ح خ د ذ · noktalı-noktasız aile · sükûn · birleşmeyen د ذ"
+  },
+  {
+   "id": "e-03",
+   "seviye": "Elifbâ",
+   "no": 3,
+   "ad": "Râ, Zây, Sîn, Şîn ve Uzatma",
+   "ar": "ر ز س ش",
+   "konu": "Alfabe: ر ز س ش · uzun ünlüler (ا و ي) · medd · birleşmeyen ر ز و"
+  },
+  {
+   "id": "e-04",
+   "seviye": "Elifbâ",
+   "no": 4,
+   "ad": "Sâd, Dâd, Tı, Zı, Ayn, Gayn ve Tenvin",
+   "ar": "ص ض ط ظ ع غ",
+   "konu": "Alfabe: ص ض ط ظ ع غ · kalın harfler · ayn ve gayn · tenvin (ـٌ ـٍ ـً)"
+  },
+  {
+   "id": "e-05",
+   "seviye": "Elifbâ",
+   "no": 5,
+   "ad": "Fâ, Kâf, Kef, Lâm, Mîm, Nûn ve Şedde",
+   "ar": "ف ق ك ل م ن",
+   "konu": "Alfabe: ف ق ك ل م ن · lâm-elif (لا) · şedde"
+  },
+  {
+   "id": "e-06",
+   "seviye": "Elifbâ",
+   "no": 6,
+   "ad": "Hâ, Vâv, Yâ, Hemze ve Okumaya Geçiş",
+   "ar": "ه و ي ء",
+   "konu": "Alfabe: ه و ي · hemze (أ إ ؤ ئ ء) · tâ merbûta (ة) · elif maksûra (ى) · ال: şemsî ve kamerî harfler · vasl hemzesi"
+  },
+  {
+   "id": "a1-01",
+   "seviye": "A1",
+   "no": 1,
+   "ad": "Selam ve Tanışma",
+   "ar": "السَّلَامُ وَالتَّعَارُفُ",
+   "konu": "Şahıs zamirleri (أَنَا، أَنْتَ، أَنْتِ، هُوَ، هِيَ) · isim cümlesi (mübteda-haber) · اِسْمِي"
+  },
+  {
+   "id": "a1-02",
+   "seviye": "A1",
+   "no": 2,
+   "ad": "Nerelisin?",
+   "ar": "مِنْ أَيْنَ أَنْتَ؟",
+   "konu": "Nisbe sıfatı (تُرْكِيٌّ، أُرْدُنِيٌّ) · soru: مَنْ، مَا، أَيْنَ، هَلْ، أَ"
+  },
+  {
+   "id": "a1-03",
+   "seviye": "A1",
+   "no": 3,
+   "ad": "Sınıfta",
+   "ar": "فِي الفَصْلِ",
+   "konu": "İşaret: هٰذَا، هٰذِهِ، ذٰلِكَ، تِلْكَ · belirli-belirsiz (ال / tenvin) · مَا هٰذَا؟"
+  },
+  {
+   "id": "a1-04",
+   "seviye": "A1",
+   "no": 4,
+   "ad": "Ailem",
+   "ar": "أُسْرَتِي",
+   "konu": "Bitişik iyelik zamirleri: ـي، ـكَ، ـكِ، ـهُ، ـهَا · isim tamlaması (الإِضَافَةُ) giriş"
+  },
+  {
+   "id": "a1-05",
+   "seviye": "A1",
+   "no": 5,
+   "ad": "Meslekler",
+   "ar": "المِهَنُ",
+   "konu": "Müzekker-müennes (ـة) · hâl haberi: هُوَ طَبِيبٌ، هِيَ طَبِيبَةٌ"
+  },
+  {
+   "id": "a1-06",
+   "seviye": "A1",
+   "no": 6,
+   "ad": "Evim",
+   "ar": "بَيْتِي",
+   "konu": "Cer harfleri ve zarflar: فِي، عَلَى، مِنْ، إِلَى، تَحْتَ، أَمَامَ، خَلْفَ · mecrur isim (ـِ)"
+  },
+  {
+   "id": "a1-07",
+   "seviye": "A1",
+   "no": 7,
+   "ad": "Eşyalar ve Renkler",
+   "ar": "الأَشْيَاءُ وَالأَلْوَانُ",
+   "konu": "İsim-sıfat uyumu (النَّعْتُ) · renkler: أَفْعَلُ / فَعْلَاءُ"
+  },
+  {
+   "id": "a1-08",
+   "seviye": "A1",
+   "no": 8,
+   "ad": "Sayılar ve Yaş",
+   "ar": "الأَعْدَادُ وَالعُمُرُ",
+   "konu": "Sayılar 1–10 · كَمْ + tekil mansub · عُمْرِي … سَنَةً"
+  },
+  {
+   "id": "a1-09",
+   "seviye": "A1",
+   "no": 9,
+   "ad": "Kampüste",
+   "ar": "فِي الجَامِعَةِ",
+   "konu": "İsim tamlaması: bâbu'l-câmiati · zamirli tamlama · عِنْدَ ve لِـ ile sahiplik"
+  },
+  {
+   "id": "a1-10",
+   "seviye": "A1",
+   "no": 10,
+   "ad": "Günlük Hayatım",
+   "ar": "يَوْمِي",
+   "konu": "Muzâri fiil, tekil şahıslar: أَكْتُبُ، تَكْتُبُ، يَكْتُبُ، تَكْتُبِينَ"
+  },
+  {
+   "id": "a1-11",
+   "seviye": "A1",
+   "no": 11,
+   "ad": "Saat ve Günler",
+   "ar": "السَّاعَةُ وَالأَيَّامُ",
+   "konu": "Muzâri tam çekim (çoğul: نَكْتُبُ، يَكْتُبُونَ…) · saat (السَّاعَةُ الثَّالِثَةُ) · hafta günleri"
+  },
+  {
+   "id": "a1-12",
+   "seviye": "A1",
+   "no": 12,
+   "ad": "Kahvaltı ve Yemek",
+   "ar": "الفُطُورُ وَالطَّعَامُ",
+   "konu": "Olumsuz لَا + muzâri · أُحِبُّ / لَا أُحِبُّ · مَعَ"
+  },
+  {
+   "id": "a1-13",
+   "seviye": "A1",
+   "no": 13,
+   "ad": "Çarşıda",
+   "ar": "فِي السُّوقِ",
+   "konu": "Sayılar 11–100 · بِكَمْ؟ · دِينَارٌ / لِيرَةٌ · kibar istek: مِنْ فَضْلِكَ"
+  },
+  {
+   "id": "a1-14",
+   "seviye": "A1",
+   "no": 14,
+   "ad": "Yol Tarifi",
+   "ar": "أَيْنَ المَحَطَّةُ؟",
+   "konu": "Emir fiili (اُكْتُبْ، اِذْهَبْ، اِجْلِسِي) · olumsuz emir لَا تَـ · يَمِينٌ / يَسَارٌ"
+  },
+  {
+   "id": "a1-15",
+   "seviye": "A1",
+   "no": 15,
+   "ad": "Ulaşım",
+   "ar": "المُوَاصَلَاتُ",
+   "konu": "İkil (المُثَنَّى): ـَانِ / ـَيْنِ · ikil zamirleri (هُمَا، أَنْتُمَا)"
+  },
+  {
+   "id": "a1-16",
+   "seviye": "A1",
+   "no": 16,
+   "ad": "Boş Zaman",
+   "ar": "وَقْتُ الفَرَاغِ",
+   "konu": "Sâlim çoğullar: ـُونَ / ـِينَ, ـَاتٌ · çoğul zamirler (نَحْنُ، هُمْ، هُنَّ)"
+  },
+  {
+   "id": "a1-17",
+   "seviye": "A1",
+   "no": 17,
+   "ad": "Hava ve Mevsimler",
+   "ar": "الطَّقْسُ وَالفُصُولُ",
+   "konu": "Kırık çoğul (جَمْعُ التَّكْسِيرِ) giriş · cansız çoğul + müennes tekil (الأَيَّامُ طَوِيلَةٌ)"
+  },
+  {
+   "id": "a1-18",
+   "seviye": "A1",
+   "no": 18,
+   "ad": "Vücudum ve Sağlık",
+   "ar": "الجِسْمُ وَالصِّحَّةُ",
+   "konu": "لَيْسَ ve çekimi · يُؤْلِمُنِي … · كَثِيرًا / قَلِيلًا"
+  },
+  {
+   "id": "a1-19",
+   "seviye": "A1",
+   "no": 19,
+   "ad": "Takvim ve Randevu",
+   "ar": "التَّقْوِيمُ وَالمَوْعِدُ",
+   "konu": "Sıra sayıları (الأَوَّلُ، الثَّانِي…) · aylar · قَبْلَ / بَعْدَ"
+  },
+  {
+   "id": "a1-20",
+   "seviye": "A1",
+   "no": 20,
+   "ad": "Dün Ne Yaptın?",
+   "ar": "مَاذَا فَعَلْتَ أَمْسِ؟",
+   "konu": "Mâzî fiil, tekil şahıslar: كَتَبْتُ، كَتَبْتَ، كَتَبَ، كَتَبَتْ"
+  },
+  {
+   "id": "a1-21",
+   "seviye": "A1",
+   "no": 21,
+   "ad": "Hafta Sonu",
+   "ar": "عُطْلَةُ نِهَايَةِ الأُسْبُوعِ",
+   "konu": "Mâzî tam çekim · olumsuz مَا + mâzî · أَمْسِ، الأُسْبُوعَ المَاضِيَ"
+  },
+  {
+   "id": "a1-22",
+   "seviye": "A1",
+   "no": 22,
+   "ad": "Yarın İçin Planlar",
+   "ar": "خُطَطُ الغَدِ",
+   "konu": "Gelecek: سَـ / سَوْفَ + muzâri · غَدًا، بَعْدَ غَدٍ"
+  },
+  {
+   "id": "a1-23",
+   "seviye": "A1",
+   "no": 23,
+   "ad": "Arkadaşımı Anlatıyorum",
+   "ar": "صَدِيقِي",
+   "konu": "Üstünlük ismi (اسْمُ التَّفْضِيلِ): أَكْبَرُ مِنْ، الأَكْبَرُ · فِي ve kişilik sıfatları"
+  },
+  {
+   "id": "a1-24",
+   "seviye": "A1",
+   "no": 24,
+   "ad": "Amman'da Bir Gün",
+   "ar": "يَوْمٌ فِي عَمَّانَ",
+   "konu": "A1 tekrar: isim cümlesi, tamlama, sıfat, muzâri, mâzî, emir"
+  },
+  {
+   "id": "a2-01",
+   "seviye": "A2",
+   "no": 1,
+   "ad": "Çocukluğum",
+   "ar": "طُفُولَتِي",
+   "konu": "كَانَ + muzâri (geçmiş alışkanlık) · كَانَ ve haberinin nasbı"
+  },
+  {
+   "id": "a2-02",
+   "seviye": "A2",
+   "no": 2,
+   "ad": "Eski Mahalle",
+   "ar": "الحَيُّ القَدِيمُ",
+   "konu": "كَانَ'nın kardeşleri: صَارَ، أَصْبَحَ، مَا زَالَ، لَيْسَ"
+  },
+  {
+   "id": "a2-03",
+   "seviye": "A2",
+   "no": 3,
+   "ad": "Haberler ve Duyurular",
+   "ar": "أَخْبَارٌ وَإِعْلَانَاتٌ",
+   "konu": "إِنَّ ve kardeşleri: أَنَّ، لَكِنَّ، كَأَنَّ، لَعَلَّ, isminin nasbı"
+  },
+  {
+   "id": "a2-04",
+   "seviye": "A2",
+   "no": 4,
+   "ad": "Seyahat Planı",
+   "ar": "خُطَّةُ السَّفَرِ",
+   "konu": "أَنْ + mansub muzâri · أُرِيدُ أَنْ أُسَافِرَ · لِـ / كَيْ / حَتَّى"
+  },
+  {
+   "id": "a2-05",
+   "seviye": "A2",
+   "no": 5,
+   "ad": "Lokantada",
+   "ar": "فِي المَطْعَمِ",
+   "konu": "لَنْ + mansub muzâri (gelecek olumsuz)"
+  },
+  {
+   "id": "a2-06",
+   "seviye": "A2",
+   "no": 6,
+   "ad": "Otelde",
+   "ar": "فِي الفُنْدُقِ",
+   "konu": "لَمْ + meczum muzâri · لَمَّا · beş fiilde nûnun düşmesi"
+  },
+  {
+   "id": "a2-07",
+   "seviye": "A2",
+   "no": 7,
+   "ad": "Doktorda",
+   "ar": "عِنْدَ الطَّبِيبِ",
+   "konu": "İlgi zamirleri: الَّذِي، الَّتِي، اللَّذَانِ، الَّذِينَ · مَنْ ve مَا"
+  },
+  {
+   "id": "a2-08",
+   "seviye": "A2",
+   "no": 8,
+   "ad": "E-posta ve Mektup",
+   "ar": "رِسَالَةٌ إِلَكْتُرُونِيَّةٌ",
+   "konu": "İşaret zamirleri çoğul ve ikil (هٰؤُلَاءِ، أُولٰئِكَ، هٰذَانِ) · mektup kalıpları"
+  },
+  {
+   "id": "a2-09",
+   "seviye": "A2",
+   "no": 9,
+   "ad": "Hobiler",
+   "ar": "الهِوَايَاتُ",
+   "konu": "Mastar (المَصْدَرُ) giriş: أُحِبُّ القِرَاءَةَ · sülâsî mastar kalıpları"
+  },
+  {
+   "id": "a2-10",
+   "seviye": "A2",
+   "no": 10,
+   "ad": "Alışveriş Merkezi",
+   "ar": "فِي المَرْكَزِ التِّجَارِيِّ",
+   "konu": "İsm-i fâil (فَاعِلٌ) · iş yapanı bildirme"
+  },
+  {
+   "id": "a2-11",
+   "seviye": "A2",
+   "no": 11,
+   "ad": "Ev Arıyorum",
+   "ar": "أَبْحَثُ عَنْ شَقَّةٍ",
+   "konu": "İsm-i mef'ûl (مَفْعُولٌ) · مَفْتُوحٌ، مَكْتُوبٌ"
+  },
+  {
+   "id": "a2-12",
+   "seviye": "A2",
+   "no": 12,
+   "ad": "Spor",
+   "ar": "الرِّيَاضَةُ",
+   "konu": "Mezîd bâblar 1: II (فَعَّلَ) ve III (فَاعَلَ)"
+  },
+  {
+   "id": "a2-13",
+   "seviye": "A2",
+   "no": 13,
+   "ad": "Teknoloji",
+   "ar": "التِّقْنِيَةُ",
+   "konu": "Mezîd bâblar 2: IV (أَفْعَلَ) · mastar ve ism-i fâilleri"
+  },
+  {
+   "id": "a2-14",
+   "seviye": "A2",
+   "no": 14,
+   "ad": "Kutlamalar",
+   "ar": "الأَعْيَادُ وَالمُنَاسَبَاتُ",
+   "konu": "Mezîd bâblar 3: V (تَفَعَّلَ) ve VI (تَفَاعَلَ)"
+  },
+  {
+   "id": "a2-15",
+   "seviye": "A2",
+   "no": 15,
+   "ad": "Doğada",
+   "ar": "فِي الطَّبِيعَةِ",
+   "konu": "Mezîd bâblar 4: VII (اِنْفَعَلَ) ve VIII (اِفْتَعَلَ)"
+  },
+  {
+   "id": "a2-16",
+   "seviye": "A2",
+   "no": 16,
+   "ad": "Şehir Hayatı",
+   "ar": "الحَيَاةُ فِي المَدِينَةِ",
+   "konu": "Mezîd bâblar 5: X (اِسْتَفْعَلَ) · bâbların anlam tablosu"
+  },
+  {
+   "id": "a2-17",
+   "seviye": "A2",
+   "no": 17,
+   "ad": "Çevre",
+   "ar": "البِيئَةُ",
+   "konu": "Misâl fiil (وَصَلَ، وَجَدَ) · muzâri ve emirde vâvın düşmesi"
+  },
+  {
+   "id": "a2-18",
+   "seviye": "A2",
+   "no": 18,
+   "ad": "Mutfakta",
+   "ar": "فِي المَطْبَخِ",
+   "konu": "Ecvef fiil (قَالَ، بَاعَ، خَافَ) · mâzî-muzâri-emir"
+  },
+  {
+   "id": "a2-19",
+   "seviye": "A2",
+   "no": 19,
+   "ad": "İş Hayatı",
+   "ar": "العَمَلُ",
+   "konu": "Nâkıs fiil (دَعَا، مَشَى، نَسِيَ) · çekimde son harf"
+  },
+  {
+   "id": "a2-20",
+   "seviye": "A2",
+   "no": 20,
+   "ad": "Telefonda",
+   "ar": "عَلَى الهَاتِفِ",
+   "konu": "Muzâaf (مَدَّ، رَدَّ) ve mehmûz (أَخَذَ، سَأَلَ، قَرَأَ) fiiller"
+  },
+  {
+   "id": "a2-21",
+   "seviye": "A2",
+   "no": 21,
+   "ad": "Kütüphanede",
+   "ar": "فِي المَكْتَبَةِ",
+   "konu": "Sayılar 3–10 ile sayılan arasında ters uyum · 11–99 temyizi"
+  },
+  {
+   "id": "a2-22",
+   "seviye": "A2",
+   "no": 22,
+   "ad": "Hayat Hikâyeleri",
+   "ar": "سِيَرٌ وَأَعْلَامٌ",
+   "konu": "Gayr-i munsarif isimler (مَمْنُوعٌ مِنَ الصَّرْفِ) · yıl ve tarih ifadesi"
+  },
+  {
+   "id": "a2-23",
+   "seviye": "A2",
+   "no": 23,
+   "ad": "Bir Gezi Yazısı",
+   "ar": "مَقَالُ رِحْلَةٍ",
+   "konu": "Bağlaçlar ve geçiş ifadeleri: ثُمَّ، بَعْدَ ذٰلِكَ، أَخِيرًا، لِذٰلِكَ"
+  },
+  {
+   "id": "a2-24",
+   "seviye": "A2",
+   "no": 24,
+   "ad": "Petra Yolculuğu",
+   "ar": "رِحْلَةٌ إِلَى البَتْرَاءِ",
+   "konu": "A2 tekrar: nasb-cezm, mezîd bâblar, illetli fiiller, ism-i fâil/mef'ûl"
+  },
+  {
+   "id": "b1-01",
+   "seviye": "B1",
+   "no": 1,
+   "ad": "Eğitim",
+   "ar": "التَّعْلِيمُ",
+   "konu": "Mef'ûl-i mutlak (المَفْعُولُ المُطْلَقُ)"
+  },
+  {
+   "id": "b1-02",
+   "seviye": "B1",
+   "no": 2,
+   "ad": "Gönüllülük",
+   "ar": "العَمَلُ التَّطَوُّعِيُّ",
+   "konu": "Mef'ûlün leh (المَفْعُولُ لِأَجْلِهِ)"
+  },
+  {
+   "id": "b1-03",
+   "seviye": "B1",
+   "no": 3,
+   "ad": "Zaman ve Mekân",
+   "ar": "الزَّمَانُ وَالمَكَانُ",
+   "konu": "Mef'ûlün fîh (zaman ve mekân zarfları)"
+  },
+  {
+   "id": "b1-04",
+   "seviye": "B1",
+   "no": 4,
+   "ad": "Yolda",
+   "ar": "فِي الطَّرِيقِ",
+   "konu": "Hâl (الحَالُ): müfred, cümle ve şibh-i cümle hâl · mef'ûlün maah"
+  },
+  {
+   "id": "b1-05",
+   "seviye": "B1",
+   "no": 5,
+   "ad": "Ölçüler ve Miktarlar",
+   "ar": "المَقَادِيرُ",
+   "konu": "Temyiz (التَّمْيِيزُ) · كَمِ الخَبَرِيَّةُ"
+  },
+  {
+   "id": "b1-06",
+   "seviye": "B1",
+   "no": 6,
+   "ad": "Spor Turnuvası",
+   "ar": "البُطُولَةُ",
+   "konu": "İstisnâ: إِلَّا، غَيْرُ، سِوَى، عَدَا"
+  },
+  {
+   "id": "b1-07",
+   "seviye": "B1",
+   "no": 7,
+   "ad": "Bir Konuşma",
+   "ar": "خِطَابٌ",
+   "konu": "Nidâ (النِّدَاءُ): يَا, münâdânın i'râbı, أَيُّهَا"
+  },
+  {
+   "id": "b1-08",
+   "seviye": "B1",
+   "no": 8,
+   "ad": "Keşifler",
+   "ar": "الاِكْتِشَافَاتُ",
+   "konu": "Edilgen fiil: mâzî (كُتِبَ، فُتِحَ) · nâib-i fâil"
+  },
+  {
+   "id": "b1-09",
+   "seviye": "B1",
+   "no": 9,
+   "ad": "Medya",
+   "ar": "الإِعْلَامُ",
+   "konu": "Edilgen fiil: muzâri ve mezîd bâblarda edilgen"
+  },
+  {
+   "id": "b1-10",
+   "seviye": "B1",
+   "no": 10,
+   "ad": "Kararlar",
+   "ar": "القَرَارَاتُ",
+   "konu": "Şart: إِنْ، إِذَا، لَوْ · cevâbu'ş-şart ve فَـ"
+  },
+  {
+   "id": "b1-11",
+   "seviye": "B1",
+   "no": 11,
+   "ad": "Seçimler ve Fırsatlar",
+   "ar": "الفُرَصُ",
+   "konu": "Şart isimleri: مَنْ، مَا، مَتَى، أَيْنَمَا، كُلَّمَا"
+  },
+  {
+   "id": "b1-12",
+   "seviye": "B1",
+   "no": 12,
+   "ad": "Sağlıklı Yaşam",
+   "ar": "الحَيَاةُ الصِّحِّيَّةُ",
+   "konu": "قَدْ + mâzî ve muzâri · لَقَدْ · رُبَّمَا"
+  },
+  {
+   "id": "b1-13",
+   "seviye": "B1",
+   "no": 13,
+   "ad": "Sanat ve Mimari",
+   "ar": "الفَنُّ وَالعِمَارَةُ",
+   "konu": "Teaccüb (مَا أَفْعَلَهُ، أَفْعِلْ بِهِ)"
+  },
+  {
+   "id": "b1-14",
+   "seviye": "B1",
+   "no": 14,
+   "ad": "Kitaplar ve Yazarlar",
+   "ar": "الكُتُبُ وَالكُتَّابُ",
+   "konu": "Medih ve zem: نِعْمَ، بِئْسَ، حَبَّذَا"
+  },
+  {
+   "id": "b1-15",
+   "seviye": "B1",
+   "no": 15,
+   "ad": "Kentler ve İnsanlar",
+   "ar": "مُدُنٌ وَنَاسٌ",
+   "konu": "Tâbiler 1: hakikî ve sebebî sıfat"
+  },
+  {
+   "id": "b1-16",
+   "seviye": "B1",
+   "no": 16,
+   "ad": "Tartışma",
+   "ar": "النِّقَاشُ",
+   "konu": "Tâbiler 2: atıf harfleri (ثُمَّ، أَوْ، أَمْ، بَلْ، لٰكِنْ)"
+  },
+  {
+   "id": "b1-17",
+   "seviye": "B1",
+   "no": 17,
+   "ad": "Kendini Tanı",
+   "ar": "اِعْرِفْ نَفْسَكَ",
+   "konu": "Tâbiler 3: tekid (نَفْسُ، عَيْنُ، كُلُّ، جَمِيعُ) ve bedel"
+  },
+  {
+   "id": "b1-18",
+   "seviye": "B1",
+   "no": 18,
+   "ad": "İstatistikler",
+   "ar": "الإِحْصَاءَاتُ",
+   "konu": "Sayılar ileri: 11–999, sıra sayıları, kesirler, yüzde"
+  },
+  {
+   "id": "b1-19",
+   "seviye": "B1",
+   "no": 19,
+   "ad": "Değişim",
+   "ar": "التَّغْيِيرُ",
+   "konu": "Kâde ve kardeşleri: كَادَ، أَوْشَكَ، عَسَى، بَدَأَ، أَخَذَ"
+  },
+  {
+   "id": "b1-20",
+   "seviye": "B1",
+   "no": 20,
+   "ad": "Kurallar",
+   "ar": "القَوَاعِدُ وَالأَنْظِمَةُ",
+   "konu": "Cins nefyi lâ'sı (لَا النَّافِيَةُ لِلْجِنْسِ)"
+  },
+  {
+   "id": "b1-21",
+   "seviye": "B1",
+   "no": 21,
+   "ad": "Görüşler",
+   "ar": "الآرَاءُ",
+   "konu": "Zanne ve kardeşleri: ظَنَّ، حَسِبَ، وَجَدَ، جَعَلَ (iki mef'ûl)"
+  },
+  {
+   "id": "b1-22",
+   "seviye": "B1",
+   "no": 22,
+   "ad": "Fabrikada",
+   "ar": "فِي المَصْنَعِ",
+   "konu": "İsm-i mekân, zaman ve âlet (مَفْعَلٌ، مِفْعَالٌ)"
+  },
+  {
+   "id": "b1-23",
+   "seviye": "B1",
+   "no": 23,
+   "ad": "Endülüs",
+   "ar": "الأَنْدَلُسُ",
+   "konu": "Okuma: tarih anlatımı · zaman bağlaçları (عِنْدَمَا، بَيْنَمَا، مُنْذُ)"
+  },
+  {
+   "id": "b1-24",
+   "seviye": "B1",
+   "no": 24,
+   "ad": "Amman'a Veda",
+   "ar": "وَدَاعًا عَمَّانُ",
+   "konu": "B1 tekrar: mef'ûller, hâl, şart, edilgen, tâbiler"
+  },
+  {
+   "id": "b2-01",
+   "seviye": "B2",
+   "no": 1,
+   "ad": "Gazete Dili",
+   "ar": "لُغَةُ الصَّحَافَةِ",
+   "konu": "Haber cümlesi kalıpları · başlık dili · harekesiz okuma"
+  },
+  {
+   "id": "b2-02",
+   "seviye": "B2",
+   "no": 2,
+   "ad": "Toplum ve Aile",
+   "ar": "المُجْتَمَعُ وَالأُسْرَةُ",
+   "konu": "رَغْمَ، مَعَ أَنَّ، وَإِنْ، عَلَى الرَّغْمِ مِنْ"
+  },
+  {
+   "id": "b2-03",
+   "seviye": "B2",
+   "no": 3,
+   "ad": "Göç",
+   "ar": "الهِجْرَةُ",
+   "konu": "Mastar-ı mîmî ve mastar-ı sınâî (ـِيَّةٌ)"
+  },
+  {
+   "id": "b2-04",
+   "seviye": "B2",
+   "no": 4,
+   "ad": "Kentleşme",
+   "ar": "التَّحَضُّرُ",
+   "konu": "Sıfat-ı müşebbehe (فَعِيلٌ، فَعْلَانُ، فَعِلٌ)"
+  },
+  {
+   "id": "b2-05",
+   "seviye": "B2",
+   "no": 5,
+   "ad": "Çalışma Hayatı",
+   "ar": "سُوقُ العَمَلِ",
+   "konu": "Mübalağa sıygaları (فَعَّالٌ، فَعُولٌ، مِفْعَالٌ)"
+  },
+  {
+   "id": "b2-06",
+   "seviye": "B2",
+   "no": 6,
+   "ad": "Gençlik",
+   "ar": "الشَّبَابُ",
+   "konu": "Tasgîr (فُعَيْلٌ) ve nisbenin ileri kuralları"
+  },
+  {
+   "id": "b2-07",
+   "seviye": "B2",
+   "no": 7,
+   "ad": "Bilim Haberleri",
+   "ar": "أَخْبَارُ العِلْمِ",
+   "konu": "İ'lâl ve ibdâl (اِفْتَعَلَ'de tâ değişimi: اِصْطَبَرَ، اِزْدَحَمَ)"
+  },
+  {
+   "id": "b2-08",
+   "seviye": "B2",
+   "no": 8,
+   "ad": "İmla",
+   "ar": "الإِمْلَاءُ",
+   "konu": "Hemze yazımı · elif maksûra ve memdûde · tâ merbûta"
+  },
+  {
+   "id": "b2-09",
+   "seviye": "B2",
+   "no": 9,
+   "ad": "Sağlık Politikaları",
+   "ar": "السِّيَاسَاتُ الصِّحِّيَّةُ",
+   "konu": "Ma'nâ harfleri 1: بِـ، لِـ، مِنْ, anlamları"
+  },
+  {
+   "id": "b2-10",
+   "seviye": "B2",
+   "no": 10,
+   "ad": "Ekonomi",
+   "ar": "الاِقْتِصَادُ",
+   "konu": "Ma'nâ harfleri 2: عَنْ، عَلَى، فِي، إِلَى · fiil + harf eşleşmeleri"
+  },
+  {
+   "id": "b2-11",
+   "seviye": "B2",
+   "no": 11,
+   "ad": "Kültür Mirası",
+   "ar": "التُّرَاثُ",
+   "konu": "İsm-i fiil (هَيَّا، آمِينَ، صَهْ) · iğrâ ve tahzîr"
+  },
+  {
+   "id": "b2-12",
+   "seviye": "B2",
+   "no": 12,
+   "ad": "Hukuk ve Haklar",
+   "ar": "الحُقُوقُ",
+   "konu": "Kasr ve hasr: إِنَّمَا، مَا … إِلَّا"
+  },
+  {
+   "id": "b2-13",
+   "seviye": "B2",
+   "no": 13,
+   "ad": "Çevre Krizi",
+   "ar": "أَزْمَةُ المَنَاخِ",
+   "konu": "İştigâl ve tenâzu' (giriş)"
+  },
+  {
+   "id": "b2-14",
+   "seviye": "B2",
+   "no": 14,
+   "ad": "Dijital Dünya",
+   "ar": "العَالَمُ الرَّقْمِيُّ",
+   "konu": "Yeni terimler: ta'rîb ve kalıp türetme"
+  },
+  {
+   "id": "b2-15",
+   "seviye": "B2",
+   "no": 15,
+   "ad": "Diplomasi",
+   "ar": "الدِّبْلُومَاسِيَّةُ",
+   "konu": "Dolaylı anlatım: قَالَ إِنَّ، أَضَافَ أَنَّ"
+  },
+  {
+   "id": "b2-16",
+   "seviye": "B2",
+   "no": 16,
+   "ad": "Röportaj",
+   "ar": "مُقَابَلَةٌ صَحَفِيَّةٌ",
+   "konu": "Soru üslupları ileri: أَلَيْسَ؟، أَلَا؟، هَلَّا"
+  },
+  {
+   "id": "b2-17",
+   "seviye": "B2",
+   "no": 17,
+   "ad": "Edebiyat",
+   "ar": "الأَدَبُ",
+   "konu": "İhtisâs ve medh/zem için nasb"
+  },
+  {
+   "id": "b2-18",
+   "seviye": "B2",
+   "no": 18,
+   "ad": "Tarih Yazımı",
+   "ar": "كِتَابَةُ التَّارِيخِ",
+   "konu": "Zaman ifadeleri ileri · حِينَئِذٍ، آنَذَاكَ، إِبَّانَ"
+  },
+  {
+   "id": "b2-19",
+   "seviye": "B2",
+   "no": 19,
+   "ad": "Sinema ve Tiyatro",
+   "ar": "السِّينَمَا وَالمَسْرَحُ",
+   "konu": "Tekid üslupları: إِنَّ، لَـ، نُونُ التَّوْكِيدِ"
+  },
+  {
+   "id": "b2-20",
+   "seviye": "B2",
+   "no": 20,
+   "ad": "Eğitim Reformu",
+   "ar": "إِصْلَاحُ التَّعْلِيمِ",
+   "konu": "Mukayese ve karşıtlık dili: بَيْنَمَا، فِي حِينِ، عَلَى عَكْسِ"
+  },
+  {
+   "id": "b2-21",
+   "seviye": "B2",
+   "no": 21,
+   "ad": "Arap Dünyası",
+   "ar": "العَالَمُ العَرَبِيُّ",
+   "konu": "Coğrafya ve nüfus dili · sayılar okunuşu"
+  },
+  {
+   "id": "b2-22",
+   "seviye": "B2",
+   "no": 22,
+   "ad": "Mektup Sanatı",
+   "ar": "فَنُّ الرَّسَائِلِ",
+   "konu": "Resmî yazışma kalıpları"
+  },
+  {
+   "id": "b2-23",
+   "seviye": "B2",
+   "no": 23,
+   "ad": "Kısa Öykü",
+   "ar": "قِصَّةٌ قَصِيرَةٌ",
+   "konu": "Anlatı zamanları ve hâl cümleleri"
+  },
+  {
+   "id": "b2-24",
+   "seviye": "B2",
+   "no": 24,
+   "ad": "B2 Tekrar",
+   "ar": "مُرَاجَعَةٌ",
+   "konu": "B2 tekrar: haber dili, ileri sarf, ma'nâ harfleri"
+  },
+  {
+   "id": "b2p-01",
+   "seviye": "B2+",
+   "no": 1,
+   "ad": "İkna Dili",
+   "ar": "لُغَةُ الإِقْنَاعِ",
+   "konu": "Gerekçelendirme: إِذْ، حَيْثُ، نَظَرًا لِـ، بِمَا أَنَّ"
+  },
+  {
+   "id": "b2p-02",
+   "seviye": "B2+",
+   "no": 2,
+   "ad": "Münazara",
+   "ar": "المُنَاظَرَةُ",
+   "konu": "Karşı görüş ve çürütme kalıpları"
+  },
+  {
+   "id": "b2p-03",
+   "seviye": "B2+",
+   "no": 3,
+   "ad": "Köşe Yazısı",
+   "ar": "المَقَالُ",
+   "konu": "Makale yapısı · giriş-gelişme-sonuç"
+  },
+  {
+   "id": "b2p-04",
+   "seviye": "B2+",
+   "no": 4,
+   "ad": "Modern Öykü",
+   "ar": "القِصَّةُ الحَدِيثَةُ",
+   "konu": "Yûsuf İdrîs ve Zekeriyyâ Tâmir'den üslup"
+  },
+  {
+   "id": "b2p-05",
+   "seviye": "B2+",
+   "no": 5,
+   "ad": "Modern Şiir",
+   "ar": "الشِّعْرُ الحَدِيثُ",
+   "konu": "Serbest şiir ve imge"
+  },
+  {
+   "id": "b2p-06",
+   "seviye": "B2+",
+   "no": 6,
+   "ad": "Bilim Tarihi",
+   "ar": "تَارِيخُ العُلُومِ",
+   "konu": "Hârizmî, İbnü'l-Heysem, Bîrûnî · terim dili"
+  },
+  {
+   "id": "b2p-07",
+   "seviye": "B2+",
+   "no": 7,
+   "ad": "Tıp",
+   "ar": "الطِّبُّ",
+   "konu": "Tıp terimleri ve kalıpları"
+  },
+  {
+   "id": "b2p-08",
+   "seviye": "B2+",
+   "no": 8,
+   "ad": "İktisat",
+   "ar": "عِلْمُ الاِقْتِصَادِ",
+   "konu": "İktisat terimleri"
+  },
+  {
+   "id": "b2p-09",
+   "seviye": "B2+",
+   "no": 9,
+   "ad": "Psikoloji",
+   "ar": "عِلْمُ النَّفْسِ",
+   "konu": "Soyut kavram dili"
+  },
+  {
+   "id": "b2p-10",
+   "seviye": "B2+",
+   "no": 10,
+   "ad": "Sosyoloji",
+   "ar": "عِلْمُ الاِجْتِمَاعِ",
+   "konu": "İbn Haldûn'a giriş"
+  },
+  {
+   "id": "b2p-11",
+   "seviye": "B2+",
+   "no": 11,
+   "ad": "Mimari",
+   "ar": "العِمَارَةُ",
+   "konu": "Tasvir dili"
+  },
+  {
+   "id": "b2p-12",
+   "seviye": "B2+",
+   "no": 12,
+   "ad": "Hat Sanatı",
+   "ar": "الخَطُّ العَرَبِيُّ",
+   "konu": "Hat türleri ve terimleri"
+  },
+  {
+   "id": "b2p-13",
+   "seviye": "B2+",
+   "no": 13,
+   "ad": "Musiki",
+   "ar": "المُوسِيقَى",
+   "konu": "Makam ve terimler"
+  },
+  {
+   "id": "b2p-14",
+   "seviye": "B2+",
+   "no": 14,
+   "ad": "Takdîm ve Te'hîr",
+   "ar": "التَّقْدِيمُ وَالتَّأْخِيرُ",
+   "konu": "Öğe sırasının anlam etkisi"
+  },
+  {
+   "id": "b2p-15",
+   "seviye": "B2+",
+   "no": 15,
+   "ad": "Hazif",
+   "ar": "الحَذْفُ",
+   "konu": "Eksiltili cümleler"
+  },
+  {
+   "id": "b2p-16",
+   "seviye": "B2+",
+   "no": 16,
+   "ad": "Deyimler",
+   "ar": "التَّعَابِيرُ الاِصْطِلَاحِيَّةُ",
+   "konu": "Deyimler 1"
+  },
+  {
+   "id": "b2p-17",
+   "seviye": "B2+",
+   "no": 17,
+   "ad": "Atasözleri",
+   "ar": "الأَمْثَالُ",
+   "konu": "Klasik ve modern atasözleri"
+  },
+  {
+   "id": "b2p-18",
+   "seviye": "B2+",
+   "no": 18,
+   "ad": "Medya Eleştirisi",
+   "ar": "نَقْدُ الإِعْلَامِ",
+   "konu": "Eleştirel okuma"
+  },
+  {
+   "id": "b2p-19",
+   "seviye": "B2+",
+   "no": 19,
+   "ad": "Uluslararası Örgütler",
+   "ar": "المُنَظَّمَاتُ الدَّوْلِيَّةُ",
+   "konu": "Kurum ve belge dili"
+  },
+  {
+   "id": "b2p-20",
+   "seviye": "B2+",
+   "no": 20,
+   "ad": "Çeviriye Giriş",
+   "ar": "مَدْخَلٌ إِلَى التَّرْجَمَةِ",
+   "konu": "Türkçe–Arapça çeviri teknikleri"
+  },
+  {
+   "id": "b2p-21",
+   "seviye": "B2+",
+   "no": 21,
+   "ad": "Sunum",
+   "ar": "العَرْضُ التَّقْدِيمِيُّ",
+   "konu": "Sözlü sunum kalıpları"
+  },
+  {
+   "id": "b2p-22",
+   "seviye": "B2+",
+   "no": 22,
+   "ad": "Özet Yazımı",
+   "ar": "التَّلْخِيصُ",
+   "konu": "Özetleme ve yeniden ifade"
+  },
+  {
+   "id": "b2p-23",
+   "seviye": "B2+",
+   "no": 23,
+   "ad": "Rapor",
+   "ar": "التَّقْرِيرُ",
+   "konu": "Rapor dili"
+  },
+  {
+   "id": "b2p-24",
+   "seviye": "B2+",
+   "no": 24,
+   "ad": "B2+ Tekrar",
+   "ar": "مُرَاجَعَةٌ",
+   "konu": "B2+ tekrar"
+  },
+  {
+   "id": "c1-01",
+   "seviye": "C1",
+   "no": 1,
+   "ad": "Akademik Yazı",
+   "ar": "الكِتَابَةُ الأَكَادِيمِيَّةُ",
+   "konu": "Akademik üslup ve atıf"
+  },
+  {
+   "id": "c1-02",
+   "seviye": "C1",
+   "no": 2,
+   "ad": "Meânî 1",
+   "ar": "عِلْمُ المَعَانِي",
+   "konu": "Haber ve inşâ"
+  },
+  {
+   "id": "c1-03",
+   "seviye": "C1",
+   "no": 3,
+   "ad": "Meânî 2",
+   "ar": "الفَصْلُ وَالوَصْلُ",
+   "konu": "Fasl-vasl, îcâz-ıtnâb"
+  },
+  {
+   "id": "c1-04",
+   "seviye": "C1",
+   "no": 4,
+   "ad": "Beyân 1",
+   "ar": "التَّشْبِيهُ",
+   "konu": "Teşbîh"
+  },
+  {
+   "id": "c1-05",
+   "seviye": "C1",
+   "no": 5,
+   "ad": "Beyân 2",
+   "ar": "الاِسْتِعَارَةُ وَالكِنَايَةُ",
+   "konu": "İstiâre, mecâz, kinâye"
+  },
+  {
+   "id": "c1-06",
+   "seviye": "C1",
+   "no": 6,
+   "ad": "Bedî'",
+   "ar": "عِلْمُ البَدِيعِ",
+   "konu": "Cinas, tıbâk, seci"
+  },
+  {
+   "id": "c1-07",
+   "seviye": "C1",
+   "no": 7,
+   "ad": "Câhiliye Şiiri",
+   "ar": "الشِّعْرُ الجَاهِلِيُّ",
+   "konu": "Muallakalara giriş"
+  },
+  {
+   "id": "c1-08",
+   "seviye": "C1",
+   "no": 8,
+   "ad": "Abbâsî Nesri",
+   "ar": "النَّثْرُ العَبَّاسِيُّ",
+   "konu": "İbnü'l-Mukaffa'"
+  },
+  {
+   "id": "c1-09",
+   "seviye": "C1",
+   "no": 9,
+   "ad": "Câhiz",
+   "ar": "الجَاحِظُ",
+   "konu": "el-Buhalâ'dan seçmeler"
+  },
+  {
+   "id": "c1-10",
+   "seviye": "C1",
+   "no": 10,
+   "ad": "Mütenebbî",
+   "ar": "المُتَنَبِّي",
+   "konu": "Hikmet beyitleri"
+  },
+  {
+   "id": "c1-11",
+   "seviye": "C1",
+   "no": 11,
+   "ad": "Makâmât",
+   "ar": "المَقَامَاتُ",
+   "konu": "Harîrî ve seci"
+  },
+  {
+   "id": "c1-12",
+   "seviye": "C1",
+   "no": 12,
+   "ad": "Mukaddime",
+   "ar": "المُقَدِّمَةُ",
+   "konu": "İbn Haldûn"
+  },
+  {
+   "id": "c1-13",
+   "seviye": "C1",
+   "no": 13,
+   "ad": "Seyahatnâme",
+   "ar": "الرِّحْلَةُ",
+   "konu": "İbn Battûta"
+  },
+  {
+   "id": "c1-14",
+   "seviye": "C1",
+   "no": 14,
+   "ad": "Nahda",
+   "ar": "النَّهْضَةُ",
+   "konu": "19. yüzyıl uyanışı"
+  },
+  {
+   "id": "c1-15",
+   "seviye": "C1",
+   "no": 15,
+   "ad": "Tâhâ Hüseyin",
+   "ar": "طٰهٰ حُسَيْن",
+   "konu": "el-Eyyâm"
+  },
+  {
+   "id": "c1-16",
+   "seviye": "C1",
+   "no": 16,
+   "ad": "Necîb Mahfûz",
+   "ar": "نَجِيبُ مَحْفُوظ",
+   "konu": "Roman dili"
+  },
+  {
+   "id": "c1-17",
+   "seviye": "C1",
+   "no": 17,
+   "ad": "Felsefe Terimleri",
+   "ar": "المُصْطَلَحُ الفَلْسَفِيُّ",
+   "konu": "Fârâbî ve İbn Sînâ'dan terimler"
+  },
+  {
+   "id": "c1-18",
+   "seviye": "C1",
+   "no": 18,
+   "ad": "Hukuk Dili",
+   "ar": "اللُّغَةُ القَانُونِيَّةُ",
+   "konu": "Kanun ve sözleşme dili"
+  },
+  {
+   "id": "c1-19",
+   "seviye": "C1",
+   "no": 19,
+   "ad": "Siyaset Dili",
+   "ar": "الخِطَابُ السِّيَاسِيُّ",
+   "konu": "Söylem çözümleme"
+  },
+  {
+   "id": "c1-20",
+   "seviye": "C1",
+   "no": 20,
+   "ad": "Dilbilim",
+   "ar": "عِلْمُ اللُّغَةِ",
+   "konu": "Arap dilbilimi terimleri"
+  },
+  {
+   "id": "c1-21",
+   "seviye": "C1",
+   "no": 21,
+   "ad": "Sözlük Kullanımı",
+   "ar": "المُعْجَمُ",
+   "konu": "Lisânü'l-Arab, el-Mu'cemu'l-Vasît"
+  },
+  {
+   "id": "c1-22",
+   "seviye": "C1",
+   "no": 22,
+   "ad": "Arûz",
+   "ar": "العَرُوضُ",
+   "konu": "Vezne giriş"
+  },
+  {
+   "id": "c1-23",
+   "seviye": "C1",
+   "no": 23,
+   "ad": "Eleştiri",
+   "ar": "النَّقْدُ الأَدَبِيُّ",
+   "konu": "Edebî eleştiri dili"
+  },
+  {
+   "id": "c1-24",
+   "seviye": "C1",
+   "no": 24,
+   "ad": "C1 Tekrar",
+   "ar": "مُرَاجَعَةٌ",
+   "konu": "C1 tekrar"
+  },
+  {
+   "id": "c2-01",
+   "seviye": "C2",
+   "no": 1,
+   "ad": "Kelîle ve Dimne",
+   "ar": "كَلِيلَةُ وَدِمْنَةُ",
+   "konu": "Fabl nesri"
+  },
+  {
+   "id": "c2-02",
+   "seviye": "C2",
+   "no": 2,
+   "ad": "Bin Bir Gece",
+   "ar": "أَلْفُ لَيْلَةٍ وَلَيْلَةٌ",
+   "konu": "Halk anlatısı dili"
+  },
+  {
+   "id": "c2-03",
+   "seviye": "C2",
+   "no": 3,
+   "ad": "Endülüs Şiiri",
+   "ar": "شِعْرُ الأَنْدَلُسِ",
+   "konu": "Muvaşşah"
+  },
+  {
+   "id": "c2-04",
+   "seviye": "C2",
+   "no": 4,
+   "ad": "Ebu'l-Alâ",
+   "ar": "أَبُو العَلَاءِ المَعَرِّيُّ",
+   "konu": "Felsefi şiir"
+  },
+  {
+   "id": "c2-05",
+   "seviye": "C2",
+   "no": 5,
+   "ad": "Mehcer Edebiyatı",
+   "ar": "أَدَبُ المَهْجَرِ",
+   "konu": "Cübrân ve Nuayme"
+  },
+  {
+   "id": "c2-06",
+   "seviye": "C2",
+   "no": 6,
+   "ad": "Mahmûd Dervîş",
+   "ar": "مَحْمُود دَرْوِيش",
+   "konu": "Çağdaş şiir"
+  },
+  {
+   "id": "c2-07",
+   "seviye": "C2",
+   "no": 7,
+   "ad": "Çağdaş Roman",
+   "ar": "الرِّوَايَةُ المُعَاصِرَةُ",
+   "konu": "Roman çözümleme"
+  },
+  {
+   "id": "c2-08",
+   "seviye": "C2",
+   "no": 8,
+   "ad": "Mizah",
+   "ar": "الأَدَبُ السَّاخِرُ",
+   "konu": "Hiciv ve mizah"
+  },
+  {
+   "id": "c2-09",
+   "seviye": "C2",
+   "no": 9,
+   "ad": "Tarih Nesri",
+   "ar": "النَّثْرُ التَّارِيخِيُّ",
+   "konu": "Taberî ve İbnü'l-Esîr"
+  },
+  {
+   "id": "c2-10",
+   "seviye": "C2",
+   "no": 10,
+   "ad": "Coğrafya Klasikleri",
+   "ar": "الجُغْرَافِيُّونَ",
+   "konu": "Yâkût ve İdrîsî"
+  },
+  {
+   "id": "c2-11",
+   "seviye": "C2",
+   "no": 11,
+   "ad": "Bilim Klasikleri",
+   "ar": "التُّرَاثُ العِلْمِيُّ",
+   "konu": "Kânûn ve Kitâbu'l-Menâzır'dan"
+  },
+  {
+   "id": "c2-12",
+   "seviye": "C2",
+   "no": 12,
+   "ad": "Osmanlı'da Arapça",
+   "ar": "العَرَبِيَّةُ فِي العَهْدِ العُثْمَانِيِّ",
+   "konu": "Osmanlı müelliflerinin Arapçası"
+  },
+  {
+   "id": "c2-13",
+   "seviye": "C2",
+   "no": 13,
+   "ad": "Ardıl Çeviri",
+   "ar": "التَّرْجَمَةُ الشَّفَوِيَّةُ",
+   "konu": "Sözlü çeviri"
+  },
+  {
+   "id": "c2-14",
+   "seviye": "C2",
+   "no": 14,
+   "ad": "Yazılı Çeviri",
+   "ar": "التَّرْجَمَةُ التَّحْرِيرِيَّةُ",
+   "konu": "Edebî ve teknik çeviri"
+  },
+  {
+   "id": "c2-15",
+   "seviye": "C2",
+   "no": 15,
+   "ad": "Hitabet",
+   "ar": "الخَطَابَةُ",
+   "konu": "Konuşma metni"
+  },
+  {
+   "id": "c2-16",
+   "seviye": "C2",
+   "no": 16,
+   "ad": "Münazara İleri",
+   "ar": "المُنَاظَرَةُ المُتَقَدِّمَةُ",
+   "konu": "İleri tartışma"
+  },
+  {
+   "id": "c2-17",
+   "seviye": "C2",
+   "no": 17,
+   "ad": "Akademik Sunum",
+   "ar": "العَرْضُ الأَكَادِيمِيُّ",
+   "konu": "Konferans dili"
+  },
+  {
+   "id": "c2-18",
+   "seviye": "C2",
+   "no": 18,
+   "ad": "Hukuk Metinleri",
+   "ar": "النُّصُوصُ القَانُونِيَّةُ",
+   "konu": "Anayasa ve antlaşma dili"
+  },
+  {
+   "id": "c2-19",
+   "seviye": "C2",
+   "no": 19,
+   "ad": "Felsefi Metin",
+   "ar": "النَّصُّ الفَلْسَفِيُّ",
+   "konu": "İbn Rüşd ve Gazzâlî'den"
+  },
+  {
+   "id": "c2-20",
+   "seviye": "C2",
+   "no": 20,
+   "ad": "Deyim Ustalığı",
+   "ar": "إِتْقَانُ التَّعَابِيرِ",
+   "konu": "Deyim ve kalıp ustalığı"
+  },
+  {
+   "id": "c2-21",
+   "seviye": "C2",
+   "no": 21,
+   "ad": "Üslup Bilimi",
+   "ar": "الأُسْلُوبِيَّةُ",
+   "konu": "Üslup çözümleme"
+  },
+  {
+   "id": "c2-22",
+   "seviye": "C2",
+   "no": 22,
+   "ad": "Yaratıcı Yazı",
+   "ar": "الكِتَابَةُ الإِبْدَاعِيَّةُ",
+   "konu": "Kendi metnini yazmak"
+  },
+  {
+   "id": "c2-23",
+   "seviye": "C2",
+   "no": 23,
+   "ad": "Selîka",
+   "ar": "السَّلِيقَةُ",
+   "konu": "Dil sezgisi: bütün seviyelerin sentezi"
+  },
+  {
+   "id": "c2-24",
+   "seviye": "C2",
+   "no": 24,
+   "ad": "Büyük Final",
+   "ar": "نِهَايَةُ الطَّرِيقِ",
+   "konu": "Final"
+  }
+ ],
+ "not": "<b>Okunuş işaretleri:</b> â, î, û uzun ünlüler · s ث (peltek), ص (kalın) · h ح (boğazdan), ه · ḫ خ · z ذ (peltek), ظ (kalın), ز · d ض (kalın) · t ط (kalın) · ' ع (ayn) ve ء (hemze) · ğ غ · q ق · ş ش · c ج. Okunuş yalnız Elifbâ ve A1'de verilir. <br><b>Kaynak:</b> Sıra, Medine Üniversitesi silsilesi, el-Arabiyyetü beyne Yedeyk ve FSMVÜ silsilesinin akışını izler; metinler, diyaloglar ve hikâyeler el-Mihrâb için özgün olarak yazılmıştır."
+}

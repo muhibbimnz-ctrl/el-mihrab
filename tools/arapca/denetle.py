@@ -1,0 +1,169 @@
+# Selîka (Arapça) ünite denetimi ve yazımı. Farsça denetimin (tools/farsca/denetle.py) Arapça uyarlaması.
+# Biçim: her Arapça cümle [arapça, okunuş, türkçe]. Okunuş yalnız Elifbâ ve A1'de dolu; A2'den sonra "" olmalı.
+#  giris.cumleler [ar,ok,tr] · gramer.ornekler [ar,ok,tr] · gramer.kartlar [ar,tr,seslendirilecek]
+#  bosluk {s,c,d,tr} · secim {c,d,neden,tr} · diyaloglar[].satirlar [kişi,ar,ok,tr] · esle [ar,ar]
+#  okuma {baslik,baslikTr,paragraflar[[ar,tr]],sorular[{s,tr,c,d}]} · kur [{tr,parca,sahte}]
+#  kelimeler [{k,kok,ok,t,tr,tanim,tanimTr,ornek,ornekOk,ornekTr,bicim?}] · hikaye {baslik,baslikTr,paragraflar,sorular,ozet}
+# Kurallar: doğru şık her zaman ilk şıktır (d = 0; sayfa karıştırır). Elifbâ–B1'de her Arapça kelime harekeli olmalı.
+# Hikâyede hedef kelimeler harekesiz aranır; önekler (و ف ب ل ك س ال لل) ve zamir sonekleri tanınır.
+import re, json, os, glob
+
+KOK = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+VERI = os.path.join(KOK, "data", "arapca-ders")
+HAREKE = "ً-ْٰـ"  # tenvin, fetha, damme, kesra, şedde, sükûn, hançer elif, tatvil
+HARF = "ء-غف-يٱ"
+ARAP = re.compile("[" + HARF + "]")
+
+# seviye: (hikâye en az, en çok, okuma en az, diyalog satırı en az, diyalog sayısı)
+OLCU = {"e": (90, 230, 45, 8, 1), "a1": (260, 400, 110, 12, 2), "a2": (300, 450, 140, 14, 2), "b1": (350, 500, 170, 14, 2),
+        "b2": (390, 560, 190, 14, 2), "b2p": (420, 600, 210, 14, 2), "c1": (440, 650, 230, 14, 2), "c2": (460, 700, 250, 14, 2)}
+OKUNUSLU = ("e", "a1")
+HAREKELI = ("e", "a1", "a2", "b1")
+ONEK = ["وَال", "فَال", "بِال", "كَال", "وَلِل", "لِل", "ال", "وَسَ", "فَسَ", "وَبِ", "وَلِ", "فَلِ", "فَبِ", "وَكَ", "وَ", "فَ", "بِ", "لِ", "كَ", "سَ"]
+SONEK = ["كُمَا", "هُمَا", "تُمَا", "كُمْ", "كُنَّ", "هُمْ", "هُنَّ", "نَا", "نِي", "هَا", "هُ", "هِ", "كَ", "كِ", "ي"]
+
+def sade(s):
+    s = re.sub("[" + HAREKE + "]", "", s)
+    return s.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").replace("ٱ", "ا")
+
+ONEK_S = sorted({sade(x) for x in ONEK}, key=len, reverse=True)
+SONEK_S = sorted({sade(x) for x in SONEK}, key=len, reverse=True)
+
+def adaylar(kelime):
+    """Harekesiz bir metin kelimesinden olası gövdeler (önek ve sonekler soyulmuş)."""
+    w = sade(kelime)
+    out = {w}
+    if w.endswith("ا") and len(w) > 2: w = w[:-1]; out.add(w)   # tenvinli elif: كِتَابًا
+    gov = [w]
+    for o in ONEK_S:
+        if w.startswith(o) and len(w) - len(o) >= 2: gov.append(w[len(o):])
+    for g in gov:
+        out.add(g)
+        for s in SONEK_S:
+            if g.endswith(s) and len(g) - len(s) >= 2:
+                k = g[:-len(s)]
+                out.add(k)
+                if k.endswith("ت"): out.add(k[:-1] + "ة")   # مَدْرَسَتُهُ → مدرسة
+                if k.endswith("ا"): out.add(k[:-1] + "ى")   # مُسْتَشْفَاهُ
+                if k.endswith("و"): out.add(k[:-1])          # كَتَبُوهُ
+    for x in list(out):
+        if x.startswith("ال") and len(x) > 3: out.add(x[2:])
+    return out
+
+def kelimeler_metin(t):
+    return [x for x in re.split("[^" + HARF + HAREKE + "]+", t) if x]
+
+def harekesiz_kelimeler(t):
+    """Harekesi hiç olmayan (2+ harfli) kelimeler."""
+    k = []
+    for w in kelimeler_metin(t):
+        if len(ARAP.findall(w)) >= 2 and not re.search("[ً-ْٰ]", w): k.append(w)
+    return k
+
+def onceki_kelimeler(uid):
+    d = {}
+    for f in glob.glob(os.path.join(VERI, "*-*.json")):
+        x = json.load(open(f, encoding="utf-8"))
+        if x["id"] == uid: continue
+        for k in x["kelimeler"]: d[sade(k["k"])] = x["id"]
+    return d
+
+def arapca_metinler(U):
+    """Harekesi denetlenecek bütün Arapça metinler: (yer, metin)."""
+    L = []
+    for c in U["giris"]["cumleler"]: L.append(("giriş", c[0]))
+    for c in U["gramer"]["ornekler"]: L.append(("örnek", c[0]))
+    for d in U["diyaloglar"]:
+        for s in d["satirlar"]: L.append(("diyalog", s[1]))
+    for p in U["okuma"]["paragraflar"]: L.append(("okuma", p[0]))
+    for p in U["hikaye"]["paragraflar"]: L.append(("hikâye", p[0]))
+    for k in U["kelimeler"]:
+        L.append(("kelime", k["k"])); L.append(("kelime örneği", k["ornek"])); L.append(("tanım", k["tanim"]))
+    for q in U["bosluk"]: L.append(("boşluk", q["s"] + " " + " ".join(q["c"])))
+    for q in U["secim"]: L.append(("seçim", " ".join(q["c"])))
+    for q in U["okuma"]["sorular"] + U["hikaye"]["sorular"]: L.append(("soru", q["s"] + " " + " ".join(q["c"])))
+    for k in U["kur"] + [U["hikaye"]["ozet"]]: L.append(("kurma", " ".join(k["parca"] + k.get("sahte", []))))
+    for e in U["esle"]: L.append(("eşleştirme", " ".join(e)))
+    return L
+
+def denetle(U):
+    h = []
+    sev = U["id"].split("-")[0]
+    hmin, hmax, okmin, dymin, dysay = OLCU[sev]
+    def say(ad, L, en):
+        if len(L) < en: h.append(f"{ad}: {len(L)} (en az {en})")
+    say("giriş", U["giris"]["cumleler"], 5); say("örnek", U["gramer"]["ornekler"], 10)
+    say("boşluk", U["bosluk"], 6); say("seçim", U["secim"], 6); say("eşleştirme", U["esle"], 5)
+    say("okuma paragraf", U["okuma"]["paragraflar"], 3); say("okuma soru", U["okuma"]["sorular"], 5)
+    say("kurma", U["kur"], 4); say("kelime", U["kelimeler"], 20); say("hikâye soru", U["hikaye"]["sorular"], 6)
+    say("diyalog", U["diyaloglar"], dysay)
+    okl = sev in OKUNUSLU
+    def okn(yer, v):
+        if okl and not v: h.append(f"{yer}: okunuş boş")
+        if not okl and v: h.append(f"{yer}: bu seviyede okunuş olmamalı")
+    for ad, L in (("giriş", U["giris"]["cumleler"]), ("örnek", U["gramer"]["ornekler"])):
+        for c in L:
+            if len(c) != 3 or not c[0] or not c[2]: h.append(f"{ad} üçlü değil: {c}")
+            else: okn(f"{ad} «{c[0][:20]}»", c[1])
+    for d in U["diyaloglar"]:
+        say("diyalog " + d["baslik"], d["satirlar"], dymin)
+        for s in d["satirlar"]:
+            if len(s) != 4 or not s[0] or not s[1] or not s[3]: h.append(f"diyalog satırı eksik: {s}")
+            else: okn(f"diyalog «{s[1][:20]}»", s[2])
+            if s[0] not in d["kisiler"]: h.append("diyalogda tanımsız kişi: " + s[0])
+    for i, q in enumerate(U["bosluk"]):
+        if q["s"].count("___") != 1: h.append(f"boşluk {i+1}: ___ yok/çok")
+    for ad, L in (("boşluk", U["bosluk"]), ("seçim", U["secim"]), ("okuma", U["okuma"]["sorular"]), ("hikâye", U["hikaye"]["sorular"])):
+        for i, q in enumerate(L):
+            if q["d"] != 0: h.append(f"{ad} {i+1}: doğru cevap ilk şık olmalı (d=0)")
+            if len(set(q["c"])) != len(q["c"]) or len(q["c"]) < 2: h.append(f"{ad} {i+1}: şık hatası")
+    for q in U["secim"]:
+        if not q.get("neden"): h.append("seçim: neden boş")
+    kurlar = U["kur"] + ([U["hikaye"]["ozet"]] if U["hikaye"].get("ozet") else [])
+    for i, k in enumerate(kurlar):
+        b = k["parca"] + k.get("sahte", [])
+        if len(set(b)) != len(b): h.append(f"kurma {i+1}: aynı blok iki kez")
+    metin = " ".join(p[0] for p in U["hikaye"]["paragraflar"])
+    n = len(kelimeler_metin(metin))
+    if not hmin <= n <= hmax: h.append(f"hikâye {n} kelime ({hmin}–{hmax} olmalı)")
+    tokens = set()
+    for w in kelimeler_metin(metin): tokens |= adaylar(w)
+    ws, tan = set(), []
+    for k in U["kelimeler"]:
+        for f in ("k", "kok", "t", "tr", "tanim", "ornek", "ornekTr"):
+            if not k.get(f): h.append(f"kelime {k.get('k')}: {f} boş")
+        okn(f"kelime {k['k']}", k.get("ok")); okn(f"kelime örneği {k['k']}", k.get("ornekOk"))
+        if sade(k["k"]) in ws: h.append("tekrar kelime " + k["k"])
+        ws.add(sade(k["k"])); tan.append(k["tanim"])
+        bic = [sade(b) for b in k.get("bicim", [k["k"]])]
+        if not any((b in tokens) or (b.startswith("ال") and b[2:] in tokens) for b in bic):
+            h.append(f"hikâyede yok: {k['k']} ({k['tr']})")
+    if len(set(tan)) != len(tan): h.append("aynı tanım iki kez")
+    ok = onceki_kelimeler(U["id"])
+    for k in U["kelimeler"]:
+        if sade(k["k"]) in ok: h.append(f"kelime {k['k']} daha önce {ok[sade(k['k'])]} ünitesinde var")
+    ok_n = len(kelimeler_metin(" ".join(p[0] for p in U["okuma"]["paragraflar"])))
+    if ok_n < okmin: h.append(f"okuma {ok_n} kelime (en az {okmin})")
+    if sev in HAREKELI:
+        for yer, t in arapca_metinler(U):
+            hk = harekesiz_kelimeler(t)
+            if hk: h.append(f"{yer}: harekesiz kelime: {' '.join(hk[:6])}")
+    tum = json.dumps(U, ensure_ascii=False)
+    if re.search("[یک]", tum): h.append("Farsça ی/ک var (Arapça ي/ك olmalı)")
+    print(f"{U['id']}: hikâye {n} kelime · okuma {ok_n} kelime")
+    if h:
+        print("\n".join("HATA: " + x for x in h)); raise SystemExit(1)
+    print("denetim tamam")
+    return U
+
+def yaz(U):
+    U = denetle(U)
+    with open(os.path.join(VERI, U["id"] + ".json"), "w", encoding="utf-8") as f:
+        json.dump(U, f, ensure_ascii=False, separators=(",", ":"))
+    hp = os.path.join(VERI, "harita.json")
+    H = json.load(open(hp, encoding="utf-8"))
+    for u in H["uniteler"]:
+        if u["id"] == U["id"]: u["dosya"] = U["id"] + ".json"
+    with open(hp, "w", encoding="utf-8") as f:
+        f.write(json.dumps(H, ensure_ascii=False, indent=1))
+    print("yazıldı:", U["id"])

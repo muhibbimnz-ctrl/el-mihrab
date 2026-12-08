@@ -1,3 +1,52 @@
 # Selîka — Arapça ders kitabı · çalışma notları
 
-Çalışıyor: 2026-12-08 21:05 (+03)
+Çalışıyor: 2026-12-08 (gece oturumu; bitince "yok" yazılacak)
+
+Yeni bir sohbette Arapça ünite yazmaya devam etmek için önce bu dosyayı oku.
+
+## Nerede ne var
+- **Sayfa:** `arapca-unite.html` (Diller › Arapça › Selîka). Elle düzenleme: `tools/arapca/_govde.html`'i değiştir, sonra `python3 tools/arapca/sayfa_kur.py` çalıştır (CSS'i `ingilizce-unite.html`'den alır).
+- **Harita:** `data/arapca-ders/harita.json`, `tools/arapca/harita.py` ile kurulur. 8 seviye, 174 ünite: Elifbâ (6), A1, A2, B1, B2, B2+, C1, C2 (her biri 24). Ünite adları (Türkçe + Arapça) ve gramer konuları `harita.py` içinde.
+- **Ünite verisi:** `data/arapca-ders/<id>.json`. Kaynağı `tools/arapca/<id>.py` (ör. `e_01.py`, `a1_01.py`). Çalıştırınca denetler, JSON'u yazar, haritada üniteyi açar.
+- **Denetim:** `tools/arapca/denetle.py`, seviye ölçüleri `OLCU` içinde.
+- **Örnek ünite:** `tools/arapca/e_01.py`.
+- **Ses:** Cihazda Arapça ses varsa o; yoksa `api/ses?d=ar&v=f|m` (Zariyah kadın, Hamed erkek). Diyalogda `kisiler` değeri çiftse kadın, tekse erkek sesi.
+- **Harekeler:** Elifbâ–B1 her zaman tam harekeli gösterilir. B2'den itibaren üst çubukta "Harekeler: Kısmi/Tam" düğmesi çıkar; Kısmi'de ekranda harekeler kalkar (şedde ve kelime sonu tenvin kalır). Seslendirmeye her zaman verideki metin gider; bu yüzden B2 ve sonrasında da metinleri **tam harekeli** yaz.
+- **Okunuş:** Yalnız Elifbâ ve A1'de dolu. A2'den itibaren okunuş alanları `""` olmalı; sayfa okunuş düğmesini gizler.
+
+## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
+- Giriş: en az 5 cümle `[arapça, okunuş, türkçe]`.
+- Dilbilgisi: açıklama (HTML, Türkçe), 1–3 tablo, isteğe bağlı kartlar ve notlar, 10 örnek cümle.
+- Alıştırma A (boşluk, `___` ile) ve B (hangisi doğru, `neden` dolu): 8'er soru.
+- Diyalog: Elifbâ'da 1 (en az 8 satır), A1'de 2 (en az 12 satır), A2+ 2 (en az 14 satır). `[kişi, ar, ok, tr]`.
+- Eşleştirme 6 çift, okuma 3 paragraf + 5 soru, kurma 4 cümle (`parca` doğru sırada, `sahte` 2 blok).
+- 20 kelime: `k, kok (ör. "ك ت ب"; edatlarda "—"), ok, t, tr, tanim (Arapça), tanimTr, ornek, ornekOk, ornekTr`, gerekirse `bicim` (ör. müennes biçim). Kelime önceki ünitelerde geçmemeli (harekesiz karşılaştırılır).
+- Hikâye: 6–8 paragraf, 20 hedef kelimenin hepsi geçmeli, 7 soru ve özet kurucu. Kelimeler harekesiz aranır; önekler (و ف ب ل ك س ال لل) ve zamir sonekleri, tenvinli elif, tâ merbûta→ت otomatik tanınır.
+- Hikâye uzunluğu (kelime): Elifbâ 90–230, A1 260–400, A2 300–450, B1 350–500, B2 390–560, B2+ 420–600, C1 440–650, C2 460–700.
+- **Doğru cevap her zaman ilk şıktır (`d: 0`)**; sayfa şıkları kendisi karıştırır.
+- Elifbâ–B1: 2+ harfli her Arapça kelimede en az bir hareke olmalı (denetim yakalar). Farsça ی/ک yasak.
+
+## Okunuş işaretleri
+â î û uzun ünlüler · s ث ve ص ve س · z ذ ظ ز · d ض · t ط · h ح ve ه · ḫ خ · ' ع ve ء · ğ غ · q ق · ş ش · c ج. Tam i'râbla okunur (bâbun), harf-i tarifte asimilasyon gösterilir (aş-şamsu, fi'l-bayti).
+
+## İçerik ilkeleri (kullanıcının istekleri)
+- Tamamen **fasîh**; lehçe ünitesi yok. B1 sonuna kadar tam hareke.
+- Yön gösteren silsileler: **Medine Üniversitesi** (özellikle), el-Arabiyyetü beyne Yedeyk, FSMVÜ. Başka kaynaklar da kullanılabilir. Nahivden sarfa eksiksiz bir sıra.
+- Fazla dinî içerik istemiyor; Oxford gibi üniversitelerdeki iletişimsel yöntem esas: konular gündelik hayat, şehir, iş, bilim, kültür. İslami çizgiye aykırı içerik yok.
+- Metinler, diyaloglar, hikâyeler özgün yazılır; kitaplardan metin kopyalanmaz.
+
+## Hikâye kadrosu
+- **Yusuf:** İstanbullu genç, Amman'da (Ürdün Üniversitesi) Arapça okuyacak.
+- **Ailesi:** babası tüccar, annesi öğretmen, küçük kız kardeşi Zeynep.
+- **Selmâ Hoca:** İstanbul'daki kursta Ammanlı Arapça hocası.
+- A1-01'de Yusuf Amman'a varır. Amman'daki kişiler A1'de tanıtılıyor (bkz. Yapılanlar).
+
+## Sıra
+Elifbâ 1–6 → A1 1–24 → A2 → B1 → B2 → B2+ → C1 → C2. Her yeni oturum 12'şer ünite.
+
+## Yayın
+`tools/arapca/yayin.sh "mesaj"`: sw.js sürümünü +1 yapar, commit eder, main ve kadem dallarına push eder.
+Bir ünite: `python3 tools/arapca/a1_01.py && tools/arapca/yayin.sh "Selîka A1 Ünite 1"`.
+
+## Yapılanlar
+- 2026-12-08: Çatı kuruldu (sayfa, 174 ünitelik harita, denetim, Diller'de Selîka kutusu, sw.js). E-01 (ا ب ت ث, üç hareke) yazıldı.
