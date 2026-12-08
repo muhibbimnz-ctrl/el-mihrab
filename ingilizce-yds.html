@@ -2,7 +2,7 @@
 <html lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="okuma-ayar.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>İngilizce YDS · el-Mihrâb</title>
 
@@ -173,6 +173,7 @@ function metinSayfa(id){mtYukle().then(function(M){var m=M.metinler.filter(funct
  '<h2>Sözlük</h2><div class="kart"><table>'+m.sozluk.map(function(x){return'<tr><td class="en" lang="en" style="font-size:17px">'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>'}).join('')+'</table></div>'+
  '<h2>Sorular</h2><div class="kart">'+m.sorular.map(function(q,i){return'<div class="mq" data-i="'+i+'"><b>'+(i+1)+'. '+esc(q.s)+'</b><div class="opts" style="margin-top:8px">'+q.k.map(function(x,j){return'<button data-j="'+j+'"><span class="h">'+HARF[j]+'</span><span class="t">'+esc(x)+'</span></button>'}).join('')+'</div><div class="sn"></div></div>'}).join('')+'</div>'+
  '<div class="nav"><a class="btn" href="#/alan/'+m.alan+'">‹ Metinler</a><span id="mtSkor" class="kucuk"></span></div>';
+ if(window.okumaAyar)okumaAyar($('.mt'),'yds-en',{dil:'en'});
  $('#mtr').onchange=function(e){LS.set('eyds.metinTr',e.target.checked);metinSayfa(id)};
  var dog=0,cev=0;
  $$('.mq').forEach(function(d){var q=m.sorular[+d.dataset.i];d.querySelectorAll('.opts button').forEach(function(b){b.onclick=function(){var j=+b.dataset.j,ok=j===q.d;cev++;if(ok)dog++;d.querySelectorAll('.opts button').forEach(function(x,k){x.disabled=true;if(k===q.d)x.classList.add('dc');else if(k===j)x.classList.add('yc')});

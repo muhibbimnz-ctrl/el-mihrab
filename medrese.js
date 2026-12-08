@@ -1054,6 +1054,7 @@ function modMetin(id, geri){
    <h2>Sözlük</h2><table class="orn">${m.sozluk.map(x => `<tr><td lang="ar">${esc(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</table>
    <div class="end"><button class="btn pri big" id="msor">Sorular (${m.sorular.length}) ›</button></div></div>`;
   $$('.mtext .w').forEach(w => { const n = arNorm(w.textContent); if(gls.has(n) || gls.has(n.replace(/^(و|ف|ب|ل|ك)/, '')) || gls.has(n.replace(/^(و|ف)?(ب|ل|ك)?ال/, '')) || gls.has(n.replace(/^(وال|فال|بال|لل)/, ''))) w.classList.add('gl') });
+  if(window.okumaAyar) okumaAyar($('.mtext'), 'yds-ar', {dil:'ar'});
   $('#mtr').onchange = e => { LS.set('medrese.modTr', e.target.checked); modMetin(id, geri) };
   hrkBagla(() => modMetin(id, geri));
   const sb = $('#msesli'); if(sb) sb.onclick = () => seslendir(m.ar.map(p => p.replace(/^§ /, '')).join(' '), sb);

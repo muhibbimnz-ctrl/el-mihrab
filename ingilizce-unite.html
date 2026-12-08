@@ -175,9 +175,10 @@ td.o{color:var(--yes)}td.n{color:var(--kir)}td.s{color:var(--ind)}
 .pk .pi{overflow:auto;padding:14px 18px 18px}
 .sv{display:grid;grid-template-columns:1fr;gap:8px}
 @media(min-width:560px){.sv{grid-template-columns:1fr 1fr}}
-.sv>div,.ul{border:1px solid var(--cizgi);border-radius:14px;padding:10px 12px;background:var(--alt)}
+.sv>div,.sv>button,.ul{border:1px solid var(--cizgi);border-radius:14px;padding:10px 12px;background:var(--alt)}
 .sv b{font-size:12.5px}.sv p{margin:3px 0 0;font-size:12px;color:var(--sil)}
 .sv .on{border-color:var(--ind);background:var(--indA)}
+.sv>button.svb{display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}.sv>button.svb:hover{border-color:var(--ind)}.svl{scroll-margin-top:8px}
 .ul{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;width:100%;text-align:left}
 .ul b{font-size:13px}.ul p{margin:2px 0 0;font-size:11.5px;color:var(--sil)}
 .ul .d2{flex:none;font-size:11px;font-weight:800;padding:4px 9px;border-radius:9px;background:var(--alt);border:1px solid var(--cizgi);color:var(--sil)}
@@ -324,13 +325,14 @@ function kapat(){$('#pen').classList.remove('on');dur()}
 function pencere(bas,ic){$('#penB').innerHTML=bas;$('#penI').innerHTML=ic;$('#pen').classList.add('on');$('#penI').scrollTop=0}
 function haritaAc(){
  var u=unite(UID),sv=u?u.seviye:'A1',h='<div class="bslk2">'+H.seviyeler.length+' seviyelik genel yol haritası ('+H.seviyeler.reduce(function(a,s){return a+s.unite},0)+' ünite)</div><div class="sv">';
- H.seviyeler.forEach(function(s){h+='<div class="'+(s.id===sv?'on':'')+'"><b>LEVEL '+esc(s.id)+' • '+esc(s.ad)+'</b><p>'+esc(s.aciklama)+'</p></div>'});
+ H.seviyeler.forEach(function(s){h+='<button type="button" class="svb'+(s.id===sv?' on':'')+'" data-sv="'+esc(s.id)+'"><b>LEVEL '+esc(s.id)+' • '+esc(s.ad)+'</b><p>'+esc(s.aciklama)+'</p></button>'});
  h+='</div>';
  H.seviyeler.forEach(function(s){var L=H.uniteler.filter(function(x){return x.seviye===s.id});if(!L.length)return;
-  h+='<div class="bslk2">Level '+esc(s.id)+' ('+esc(s.ad)+') — '+L.length+' ünite</div>';
+  h+='<div class="svl" data-svl="'+esc(s.id)+'"'+(s.id===sv?'':' hidden')+'><div class="bslk2">Level '+esc(s.id)+' ('+esc(s.ad)+') — '+L.length+' ünite</div>';
   L.forEach(function(x){var ak=x.id===UID,ac=acikMi(x),bt=(S.d[x.id]||{})._bitti;
-   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>Ünite '+x.no+': '+esc(x.ad)+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Hazırlanıyor')+'</span></button>'})});
+   h+='<button class="ul '+(ak?'ak':ac?'ac':'hz')+'" data-u="'+x.id+'"><span><b>Ünite '+x.no+': '+esc(x.ad)+'</b><p>'+esc(x.konu)+'</p></span><span class="d2">'+(ak?'Aktif ✓':bt?'Bitti ✓':ac?'Açık':'Hazırlanıyor')+'</span></button>'});h+='</div>'});
  pencere('<div class="bol">Alfabeden C1\'e müfredat haritası</div><h3 class="d" style="margin:2px 0 0">'+H.seviyeler.length+' Seviye &amp; Ünite Planı</h3>',h);
+ $$('#penI [data-sv]').forEach(function(b){b.onclick=function(){var id=b.dataset.sv;$$('#penI [data-sv]').forEach(function(x){x.classList.toggle('on',x===b)});var hd=null;$$('#penI [data-svl]').forEach(function(x){var g=x.dataset.svl===id;x.hidden=!g;if(g)hd=x});if(hd)hd.scrollIntoView({behavior:'smooth',block:'start'});else toast('Bu seviyenin üniteleri hazırlanıyor')}});
  $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=unite(b.dataset.u);if(!acikMi(x)){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}});
 }
 
