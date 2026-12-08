@@ -49,4 +49,4 @@ Elifbâ 1–6 → A1 1–24 → A2 → B1 → B2 → B2+ → C1 → C2. Her yeni
 Bir ünite: `python3 tools/arapca/a1_01.py && tools/arapca/yayin.sh "Selîka A1 Ünite 1"`.
 
 ## Yapılanlar
-- 2026-12-08: Çatı kuruldu (sayfa, 174 ünitelik harita, denetim, Diller'de Selîka kutusu, sw.js). E-01 (ا ب ت ث, üç hareke) yazıldı.
+- 2026-12-08: Çatı kuruldu (sayfa, 174 ünitelik harita, denetim, Diller'de Selîka kutusu, sw.js). E-01 (ا ب ت ث, üç hareke), E-02 (ج ح خ د ذ, sükûn; dedesinin evi, dayısı kuyumcu), E-03 (ر ز س ش, uzun ünlüler; çarşı, arkadaşı Ahmet, Zeynep'in mektubu) yazıldı.
