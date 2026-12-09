@@ -1,6 +1,6 @@
 # Selîka — Arapça ders kitabı · çalışma notları
 
-Çalışıyor: 2026-12-08 (gece oturumu; bitince "yok" yazılacak)
+Çalışıyor: yok
 
 Yeni bir sohbette Arapça ünite yazmaya devam etmek için önce bu dosyayı oku.
 
@@ -59,3 +59,5 @@ Bir ünite: `python3 tools/arapca/a1_01.py && tools/arapca/yayin.sh "Selîka A1 
 - 2026-12-08: A1-05 Meslekler (müzekker-müennes, فَعَّالٌ meslek kalıbı) yazıldı. Yeni: fırıncı **Ebû Sâmî** (oğlu Sâmî doktor, kızı Ranâ avukat), taksici **Mahmûd** (işsiz mühendis), hastanede hemşire **Nûr** (babası Ürdün Vadisi'nde çiftçi, kardeşi İrbid'de marangoz), Dâvûd'un ailesi (babası çiftçi, annesi hemşire, ağabeyi polis, küçük kardeşi marangoz, kız kardeşi Âişe Fransızca gazetede gazeteci; Dâvûd hukuk okuyacak). Leylâ eczacı olmak istiyor. **Yusuf tercüman olmaya karar veriyor** (Ebû Hâlid'in önerisi: «halklar arasında köprü»). Ebû Hâlid 30 yıl bankada çalışmış.
 - 2026-12-08: A1-06 Evim (harf-i cer + mecrûr, yer zarfları, فِي الغُرْفَةِ سَرِيرٌ) yazıldı. Yurt: Yusuf ile Mâzin aynı odada (2. kat), Yusuf'un yatağı pencere yanında; aralarında Ümmü Hâlid'in hediyesi kırmızı halı; 1. katta öğrenci salonu; dam Yusuf'un en sevdiği yer. Ebû Hâlid'in evi Cebel Amman'da, beyaz taştan, iki katlı, damlı; önünde zeytin ağacı.
 - 2026-12-08: A1-07 Eşyalar ve Renkler (na't uyumu, أَفْعَلُ/فَعْلَاءُ, tenvinsiz renkler) yazıldı. Hikâye: Zeynep'in doğum günü için mavi elbise (20 dinar), beyaz şapka, sarı çorap; Maria'nın kırmızı atkısı (Granada/El Hamra), Leylâ'nın yeşil şemsiyesi, Kenji'nin sakin renkleri. Okuma: Ürdün bayrağı (siyah-beyaz-yeşil, kırmızı üçgende 7 köşeli beyaz yıldız).
+- 2026-12-08: A1-08 Sayılar ve Yaş (1–10, كَمْ + tekil mansûb, ters uyuma giriş) yazıldı. İkizlerin 7. yaş günü (Ebû Hâlid'in evinde, 9 çocuk, 7 mum); Yusuf 20 yaşında; Amman'da 1 yıl dil merkezi + 4 yıl üniversite = 5 yıl kalacak. Okuma: rakamların hikâyesi (Hindistan → Araplar → Hârizmî → Avrupa, sıfır).
+- **Sıradaki: A1-09 Kampüste** (harita.py'deki konu: isim tamlaması, zamirli tamlama, عِنْدَ ve لِـ ile sahiplik).
