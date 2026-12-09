@@ -47,8 +47,8 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
   if(id){var v=L.filter(function(x){return x.id===id})[0];if(!v){M.innerHTML='<p>Vaaz bulunamadı.</p>';return}
    document.title=v.b+' — el-Mihrâb';document.getElementById('bas').style.display='none';
    document.getElementById('geri').textContent='‹ Vaazlar';document.getElementById('geri').href='vaaz.html';
-   IND.href='data/vaaz/pdf/'+v.id+'.pdf';IND.setAttribute('download',v.b.replace(/[^\wçğıöşüÇĞİÖŞÜâîû -]/g,'').trim()+'.pdf');IND.style.display='';
-   fetch('data/vaaz/'+v.id+'.html').then(function(r){return r.text()}).then(function(h){
+   IND.href='data/vaaz/pdf/'+v.id+'.pdf?v='+(v.s||'');IND.setAttribute('download',v.b.replace(/[^\wçğıöşüÇĞİÖŞÜâîû -]/g,'').trim()+'.pdf');IND.style.display='';
+   fetch('data/vaaz/'+v.id+'.html?v='+(v.s||'')).then(function(r){return r.text()}).then(function(h){
     M.innerHTML='<article id="vz">'+h+'</article><div class="alt"><a class="btn" href="'+IND.href+'" download="'+esc(IND.getAttribute('download'))+'">⬇ PDF olarak indir</a><a class="btn ik" href="vaaz.html">Tüm vaazlar</a></div>';scrollTo(0,0)});
    return}
   fetch('data/hutbe.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return{}}).then(function(hd){

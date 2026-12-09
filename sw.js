@@ -1,7 +1,7 @@
 /* el-Mihrâb service worker
    - Uygulama kabuğu: önce telefondaki kopya (hemen açılır), arkada yenisi indirilir
    - Kur'an, meal, tefsir, kıraat servisleri: önce ağ (8 sn), olmazsa daha önce okunan kopya, o da yoksa bir kez daha dener */
-const V='mihrab-v833', DATA='mihrab-data-v1';
+const V='mihrab-v834', DATA='mihrab-data-v1';
 /* Cloudflare Pages "x.html" adresini "x"e yönlendirir. Yönlendirilmiş cevap telefona olduğu gibi saklanırsa
    internetsiz açılışta tarayıcı onu reddeder; bu yüzden temiz bir kopyası saklanır ve iki adres de denenir. */
 function temiz(r){return r&&r.redirected?new Response(r.body,{status:r.status,statusText:r.statusText,headers:r.headers}):r}
@@ -37,6 +37,9 @@ self.addEventListener('fetch',e=>{
   /* Hadis ve usûl verisi (büyük, nadiren değişen dosyalar): önce telefondaki kopya, arkada tekrar indirme yok; ?v= değişince yenisi alınır */
   if(u.origin===location.origin&&/\/data\/(hadis|usul|fikih|siyer|ahlak)\//.test(u.pathname)){
     e.respondWith(caches.open(DATA).then(c=>c.match(req).then(r=>r||fetch(req).then(n=>{if(n.ok){c.put(req,n.clone()).catch(()=>{});c.keys().then(ks=>ks.forEach(k=>{const x=new URL(k.url);if(x.pathname===u.pathname&&x.search!==u.search)c.delete(k)}))}return n}).catch(()=>caches.match(req,{ignoreSearch:true}).then(r=>{if(r)return r;throw new Error('offline')})))));return}
+  /* Vaaz metinleri ve PDF'leri (?v=özet): özet değişince yenisi indirilir, eskisi silinir */
+  if(u.origin===location.origin&&/\/data\/vaaz\/.+\.(html|pdf)$/.test(u.pathname)&&u.search){
+    e.respondWith(caches.open(DATA).then(c=>c.match(req).then(r=>r||fetch(req,{cache:'no-cache'}).then(n=>{if(n.ok){c.put(req,n.clone()).catch(()=>{});c.keys().then(ks=>ks.forEach(k=>{const x=new URL(k.url);if(x.pathname===u.pathname&&x.search!==u.search)c.delete(k)}))}return n}))));return}
   /* Sık güncellenen veriler (ihtisas, romanlar, hutbe, vaaz, canlı yayın, haberler): önce ağ (5 sn), olmazsa telefondaki kopya */
   /* Büyük ve seyrek değişen veriler (sözlük/roman, Kadem, ihtisas): telefondaki kopya hemen verilir, yenisi arkada indirilir (bir sonraki açılışta görünür) */
   if(u.origin===location.origin&&/\/data\/(ihtisas|roman|kadem)\//.test(u.pathname)){

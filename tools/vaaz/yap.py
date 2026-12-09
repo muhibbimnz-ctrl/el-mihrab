@@ -1,6 +1,6 @@
 # Vaaz üretici: tools/vaaz/v*.py içindeki verilerden data/vaaz/<id>.html ve data/vaaz/liste.json üretir.
 # Kullanım: python3 tools/vaaz/yap.py
-import json, os, sys, importlib.util, html as H
+import json, os, sys, hashlib, importlib.util, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(KOK, 'data', 'vaaz')
@@ -124,8 +124,9 @@ if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     liste = []
     for i, v in enumerate(yukle(), start=1):
-        with open(os.path.join(OUT, v['id'] + '.html'), 'w', encoding='utf-8') as f: f.write(vaaz(v, i))
-        liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket']))
+        h = vaaz(v, i)
+        with open(os.path.join(OUT, v['id'] + '.html'), 'w', encoding='utf-8') as f: f.write(h)
+        liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket'], s=hashlib.md5(h.encode()).hexdigest()[:8]))
     with open(os.path.join(OUT, 'liste.json'), 'w', encoding='utf-8') as f:
         json.dump(dict(vaazlar=liste), f, ensure_ascii=False, indent=1)
     print(len(liste), 'vaaz')
