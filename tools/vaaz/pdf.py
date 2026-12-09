@@ -19,7 +19,7 @@ body{{font-family:SS,serif;font-size:11pt;line-height:1.5;color:#1b1b1b}}
 .vz-bas{{text-align:center;margin-bottom:8pt}}.vz-et{{font-size:8.5pt;letter-spacing:.15em;text-transform:uppercase;color:#8C6F2A;font-weight:700}}
 h1{{font-size:19pt;margin:3pt 0 0}}h2{{font-size:14pt;color:#1F4D3F;border-bottom:.6pt solid #bfae86;padding-bottom:2pt;margin:14pt 0 6pt;page-break-after:avoid}}
 h3{{font-size:10pt;letter-spacing:.06em;text-transform:uppercase;color:#8C6F2A;margin:11pt 0 4pt;page-break-after:avoid}}
-p{{margin:0 0 6pt}}ul{{margin:0 0 6pt;padding-left:16pt}}li{{margin:0 0 3pt}}
+p{{margin:0 0 6pt}}ul,ol{{margin:0 0 6pt;padding-left:16pt}}li i{{color:#6d6555;font-size:9.5pt}}li{{margin:0 0 3pt}}
 .ar{{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:15pt;line-height:1.85;margin:3pt 0 4pt}}
 .ar.ayet{{text-align:center;background:#f6f0e1;padding:5pt 8pt;border-radius:5pt}}.ar-i{{font-family:Amiri,serif;font-size:13pt}}
 .fa{{font-family:Amiri,serif;direction:rtl;text-align:center;font-size:14pt;line-height:1.8}}.fa p{{margin:0 0 4pt}}

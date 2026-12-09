@@ -1,6 +1,7 @@
 # Vaaz üretici: tools/vaaz/v*.py içindeki verilerden data/vaaz/<id>.html ve data/vaaz/liste.json üretir.
 # Kullanım: python3 tools/vaaz/yap.py
 import json, os, sys, importlib.util, html as H
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(KOK, 'data', 'vaaz')
 
@@ -14,21 +15,50 @@ def mt(s): return f'<p class="mt">{e(s)}</p>'
 def ky(s): return f'<p class="ky">{e(s)}</p>' if s else ''
 def p(s, bas=None): return f'<p>{"<b>"+e(bas)+"</b> " if bas else ""}{e(s)}</p>'
 
+def hitap(x):
+    return f'<p class="vz-ozet">{e(x["hitap"])}</p>' if x.get('hitap') else ''
+
+def gecis(x):
+    return f'<p>{e(x["gecis"])}</p>' if x.get('gecis') else ''
+
 def ayet(a):
-    t = ar('﴿' + a['ar'] + '﴾', 'ar ayet') + mt('“' + a['meal'] + '”') + ky(a['ref'])
+    t = gecis(a) + ar('﴿' + a['ar'] + '﴾', 'ar ayet') + mt('“' + a['meal'] + '”') + ky(a['ref'])
     t += p(a['tefsir'], 'Tefsir.') + ky(a.get('tky', ''))
-    return t
+    return t + hitap(a)
 
 def hadis(h, n):
     t = f'<h3>{["Birinci","İkinci","Üçüncü","Dördüncü","Beşinci","Altıncı"][n]} Hadis</h3>'
-    t += ar(h['ar']) + mt(h['meal']) + ky(h['ref'])
+    t += gecis(h) + ar(h['ar']) + mt(h['meal']) + ky(h['ref'])
     bas = 'Sebeb-i vürûd ve şerh.' if h.get('sebeb') else 'Şerh.'
     t += p(h['serh'], bas) + ky(h.get('sky', ''))
+    return t + hitap(h)
+
+def beyitler(f, sinif='fa'):
+    t = f'<h3>{e(f["bas"])}</h3><div class="{sinif}">' + ''.join(f'<p>{e(a)}<br>{e(b)}</p>' for a, b in f['beyit']) + '</div>'
+    t += f'<p class="mt">{"<br>".join(e(x) for x in f["tr"])}</p>' + ky(f['ky'])
+    return t + (p(f['aciklama'], 'Açıklama.') if f.get('aciklama') else '')
+
+def dersler(L):
+    return ('<h2>Âyet ve Hadislerden Çıkarılan Dersler</h2><ol>'
+            + ''.join(f'<li>{e(x)} <i>({e(d)})</i></li>' for x, d in L) + '</ol>')
+
+def nasil(n):
+    t = f'<h2>{e(n["bas"])}</h2>' + (p(n['giris']) if n.get('giris') else '')
+    t += '<ol>' + ''.join(f'<li>{e(x)}</li>' for x in n['adim']) + '</ol>' + ky(n.get('ky', ''))
     return t
+
+def kisalt(v, k):
+    for yol, yeni in k.items():
+        *ust, son = yol.split('.')
+        d = v
+        for a in ust: d = d[int(a)] if a.isdigit() else d[a]
+        if yeni is None: d.pop(son, None) if isinstance(d, dict) else None
+        else: d[int(son) if son.isdigit() else son] = yeni
 
 def vaaz(v, sira):
     o = [f'<header class="vz-bas"><div class="vz-et">Vaaz · {sira}</div><h1>{e(v["b"])}</h1></header>']
-    o.append('<section class="vz-giris">' + ar(HAMD_AR) + mt(HAMD_TR) + p(v['giris'], 'Muhterem Müminler!')
+    hm = v.get('hamd', (HAMD_AR, HAMD_TR))
+    o.append('<section class="vz-giris">' + ar(hm[0]) + mt(hm[1]) + ''.join(p(x, 'Muhterem Müminler!' if i == 0 else None) for i, x in enumerate(v['giris'].split('\n')))
              + f'<p class="vz-ozet"><b>Bu vaazda:</b> {e(v["konu"])}</p></section>')
     o.append('<h2>Birinci Bölüm</h2><h3>Âyet-i Kerîme</h3>' + ayet(v['a1']))
     for i, h in enumerate(v['h1']): o.append(hadis(h, i))
@@ -38,14 +68,14 @@ def vaaz(v, sira):
     if v.get('menkibe'):
         m = v['menkibe']
         o.append(f'<h3>Menkıbe: {e(m[0])}</h3>' + ''.join(p(x) for x in m[1].split('\n')) + ky(m[2]))
-    if v.get('fa'):
-        f = v['fa']
-        o.append(f'<h3>{e(f["bas"])}</h3><div class="fa">' + ''.join(f'<p>{e(a)}<br>{e(b)}</p>' for a, b in f['beyit']) + '</div>'
-                 + f'<p class="mt">{"<br>".join(e(x) for x in f["tr"])}</p>' + ky(f['ky']) + p(f['aciklama'], 'Açıklama.'))
+    if v.get('siir'): o.append(beyitler(v['siir']))
+    if v.get('fa'): o.append(beyitler(v['fa']))
     o.append('<h2>İkinci Bölüm</h2><h3>Âyet-i Kerîme</h3>' + ayet(v['a2']))
     for i, h in enumerate(v['h2']): o.append(hadis(h, i + len(v['h1'])))
+    if v.get('dersler'): o.append(dersler(v['dersler']))
     if v.get('fikih'):
         o.append(f'<h2>{e(v["fikih_bas"])}</h2>' + ''.join(p(x) for x in v['fikih']))
+    if v.get('nasil'): o.append(nasil(v['nasil']))
     o.append('<h2>Özet</h2><p><b>Aziz Kardeşlerim!</b> Bugün öğrendiklerimizi toparlayalım:</p><ul>'
              + ''.join(f'<li>{e(x)}</li>' for x in v['ozet']) + '</ul>')
     d = v['dua']
@@ -61,6 +91,21 @@ def yukle():
             sp = importlib.util.spec_from_file_location(fn[:-3], os.path.join(d, fn))
             m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
             L += m.V
+    try:
+        from ek import EK
+    except ImportError:
+        EK = {}
+    try:
+        from gecis import GE
+    except ImportError:
+        GE = {}
+    for v in L:
+        g = GE.get(v['id'])
+        if g:
+            for k, t in zip([v['a1']] + v['h1'] + [v['a2']] + v['h2'], g): k['gecis'] = t
+        x = dict(EK.get(v['id'], {}))
+        kisalt(v, x.pop('kisalt', {}))
+        v.update(x)
     return L
 
 if __name__ == '__main__':
