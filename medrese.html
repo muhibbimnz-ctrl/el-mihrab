@@ -85,6 +85,23 @@ h2{font:600 19px var(--serif);margin:26px 0 10px;color:var(--ink)}h2 span{color:
 .sec h3{margin:0;padding:12px 14px;font:600 16px var(--ui);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;background:var(--paper);border-bottom:1px solid var(--line)}
 .sec h3 span{font-family:'Amiri',serif;color:var(--accent);font-size:19px;font-weight:400}
 .snote{font-size:13px;color:var(--muted);padding:6px 14px 0;margin:0}
+.secd>summary{list-style:none;cursor:pointer;margin:0;padding:12px 14px;font:600 16px var(--ui);display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--paper);border-bottom:1px solid var(--line)}
+.secd:not([open])>summary{border-bottom:none}
+.secd>summary::-webkit-details-marker{display:none}
+.secd>summary::after{content:"⌄";margin-inline-start:auto;color:var(--muted);font-size:14px}
+.secd[open]>summary::after{content:"⌃"}
+.secd>summary .sct{flex:0 1 auto}
+.secd>summary span[lang=ar]{font-family:'Amiri',serif;color:var(--accent);font-size:19px;font-weight:400}
+.secd.done>summary .sct::before{content:"✓ ";color:var(--accent)}
+.cetvel{margin:14px 0}.cetvel h2{margin:6px 0}
+.cvg{background:var(--card);border:1px solid var(--line2);border-radius:18px;margin:12px 0;overflow:hidden}.cvg.mlh{border-style:dashed}
+.cvg>h3{margin:0;padding:12px 14px;font:600 16px var(--ui);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;background:var(--paper);border-bottom:1px solid var(--line)}
+.cvg>h3 span{font-family:'Amiri',serif;color:var(--accent);font-size:18px;font-weight:400}
+.cvb{border-top:1px solid var(--line)}.cvb:first-of-type{border-top:none}
+.cvb>summary{list-style:none;cursor:pointer;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cvb>summary::-webkit-details-marker{display:none}.cvb>summary::after{content:"⌄";margin-inline-start:auto;color:var(--muted)}.cvb[open]>summary::after{content:"⌃"}
+.cvb>summary span[lang=ar]{font-family:'Amiri',serif;color:var(--accent);font-size:19px}
+.cvb .kwt{margin:0 14px 8px;width:calc(100% - 28px)}.cvb .cvm{margin:0 14px}.cvo{font-family:'Amiri',serif;font-size:19px;line-height:2;padding:4px 14px;margin:0;direction:rtl}.cvb>.lnk{display:inline-block;margin:0 14px 10px}
 .er{display:grid;grid-template-columns:1fr auto;grid-template-areas:"l f" "t t";gap:0 12px;padding:8px 14px;border-bottom:1px solid var(--line);cursor:pointer;align-items:center}
 .er:hover{background:var(--goldSoft)}
 .ef{grid-area:f;font-size:27px;line-height:1.55;text-align:right;color:var(--ink)}

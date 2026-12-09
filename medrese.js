@@ -121,6 +121,7 @@ function trVerb(m, kind, si, pass){
   switch(kind){
     case 'past': v = tsuf(st, 'DI' + PAST_P[key]); break;
     case 'pastNeg': v = tsuf(st, 'mAdI' + PAST_P[key]); break;
+    case 'lammaNeg': v = 'henüz ' + tsuf(st, 'mAdI' + PAST_P[key]); break;
     case 'aor': v = tsuf(aor(pass ? m.ps : m.s, pass ? 'I' : m.aor), PRES_P[key].replace(/^I/, 'I')); break;
     case 'aorNeg': v = tsuf(st, neg[key]); break;
     case 'futNeg': v = 'asla ' + tsuf(st, 'mAyAcAk' + PRES_P[key]); break;
@@ -146,21 +147,24 @@ function emsile(root, bab, opt){
   const M = MODEL[root], lazim = M && M.lazim;
   const sec = [];
   const add = (key, tr, ar, kip, mood, sigas, fn, trk, pass) => { if(pass && lazim) return; sec.push({ key, tr, ar, kip, mood, rows: sigas.map(si => ({ si, f: fn(si), t: M ? trVerb(M.tr, trk, si, pass) : '' })) }) };
+  /* Sıra: medrese tertibi (muhtelife ile uyumlu). Her form müsbet/meçhûl ikili verilir. */
   add('mazi', 'Fiil-i mâzî müsbet ma‘lûm', 'الفعل الماضي المثبت المعلوم', 'mâzî', 'mebnî', ALL, si => join(mz, MAZI[si]), 'past');
-  add('maziN', 'Fiil-i mâzî menfî ma‘lûm', 'الفعل الماضي المنفي المعلوم', 'mâzî menfî', 'mebnî', ALL, si => 'مَا ' + join(mz, MAZI[si]), 'pastNeg');
   add('maziM', 'Fiil-i mâzî müsbet meçhûl', 'الفعل الماضي المثبت المجهول', 'mâzî meçhûl', 'mebnî', ALL, si => join(mzM, MAZI[si]), 'past', true);
+  add('maziN', 'Fiil-i mâzî menfî ma‘lûm', 'الفعل الماضي المنفي المعلوم', 'mâzî menfî', 'mebnî', ALL, si => 'مَا ' + join(mz, MAZI[si]), 'pastNeg');
   add('maziMN', 'Fiil-i mâzî menfî meçhûl', 'الفعل الماضي المنفي المجهول', 'mâzî menfî meçhûl', 'mebnî', ALL, si => 'مَا ' + join(mzM, MAZI[si]), 'pastNeg', true);
   add('muz', 'Fiil-i muzâri‘ müsbet ma‘lûm', 'الفعل المضارع المثبت المعلوم', 'muzâri‘', 'merfû', ALL, si => muz(si, MERFU), 'aor');
-  add('muzN', 'Fiil-i muzâri‘ menfî ma‘lûm', 'الفعل المضارع المنفي المعلوم', 'muzâri‘ menfî', 'merfû', ALL, si => muz(si, MERFU, false, 'لَا '), 'aorNeg');
   add('muzM', 'Fiil-i muzâri‘ müsbet meçhûl', 'الفعل المضارع المثبت المجهول', 'muzâri‘ meçhûl', 'merfû', ALL, si => muz(si, MERFU, true), 'aor', true);
+  add('muzN', 'Fiil-i muzâri‘ menfî ma‘lûm (nefy-i hâl)', 'الفعل المضارع المنفي المعلوم', 'muzâri‘ menfî', 'merfû', ALL, si => muz(si, MERFU, false, 'لَا '), 'aorNeg');
   add('muzMN', 'Fiil-i muzâri‘ menfî meçhûl', 'الفعل المضارع المنفي المجهول', 'muzâri‘ menfî meçhûl', 'merfû', ALL, si => muz(si, MERFU, true, 'لَا '), 'aorNeg', true);
-  add('lan', 'Nefy-i istikbâl bi-len (te’kîd-i nefy) ma‘lûm', 'نفي المستقبل بـ«لن» المعلوم', 'lenli muzâri‘', 'mansûb', ALL, si => muz(si, MANSUB, false, 'لَنْ '), 'futNeg');
-  add('lanM', 'Nefy-i istikbâl bi-len meçhûl', 'نفي المستقبل بـ«لن» المجهول', 'lenli muzâri‘ meçhûl', 'mansûb', ALL, si => muz(si, MANSUB, true, 'لَنْ '), 'futNeg', true);
   add('lam', 'Cahd (nefy-i mâzî bi-lem) ma‘lûm', 'الجحد المطلق بـ«لم» المعلوم', 'cahd', 'meczûm', ALL, si => muz(si, MECZUM, false, 'لَمْ '), 'pastNeg');
   add('lamM', 'Cahd meçhûl', 'الجحد المطلق بـ«لم» المجهول', 'cahd meçhûl', 'meczûm', ALL, si => muz(si, MECZUM, true, 'لَمْ '), 'pastNeg', true);
+  add('lamma', 'Cahd-ı müstağrak (nefy-i mâzî bi-lemmâ) ma‘lûm', 'الجحد المستغرق بـ«لمّا» المعلوم', 'cahd-ı müstağrak', 'meczûm', ALL, si => muz(si, MECZUM, false, 'لَمَّا '), 'lammaNeg');
+  add('lammaM', 'Cahd-ı müstağrak meçhûl', 'الجحد المستغرق بـ«لمّا» المجهول', 'cahd-ı müstağrak meçhûl', 'meczûm', ALL, si => muz(si, MECZUM, true, 'لَمَّا '), 'lammaNeg', true);
+  add('lan', 'Nefy-i istikbâl bi-len (te’kîd-i nefy) ma‘lûm', 'نفي المستقبل بـ«لن» المعلوم', 'lenli muzâri‘', 'mansûb', ALL, si => muz(si, MANSUB, false, 'لَنْ '), 'futNeg');
+  add('lanM', 'Nefy-i istikbâl bi-len meçhûl', 'نفي المستقبل بـ«لن» المجهول', 'lenli muzâri‘ meçhûl', 'mansûb', ALL, si => muz(si, MANSUB, true, 'لَنْ '), 'futNeg', true);
   add('emrG', 'Emr-i gâib ve mütekellim ma‘lûm', 'الأمر الغائب والمتكلم المعلوم', 'emr-i gâib', 'meczûm', [1,2,3,4,5,6,13,14], si => muz(si, MECZUM, false, 'لِ'), 'emrG');
   add('emrGM', 'Emr-i meçhûl', 'الأمر المجهول', 'emr-i meçhûl', 'meczûm', ALL, si => muz(si, MECZUM, true, 'لِ'), 'emrG', true);
-  add('nehy', 'Nehy ma‘lûm', 'النهي المعلوم', 'nehiy', 'meczûm', ALL, si => muz(si, MECZUM, false, 'لَا '), 'nehy');
+  add('nehy', 'Nehy ma‘lûm (gâib ve hâzır)', 'النهي المعلوم', 'nehiy', 'meczûm', ALL, si => muz(si, MECZUM, false, 'لَا '), 'nehy');
   add('nehyM', 'Nehy meçhûl', 'النهي المجهول', 'nehiy meçhûl', 'meczûm', ALL, si => muz(si, MECZUM, true, 'لَا '), 'nehy', true);
   add('emr', 'Emr-i hâzır', 'الأمر الحاضر', 'emr-i hâzır', 'mebnî', HAZIR, si => join(hz, EMR[si]), 'emr');
   add('tekS', 'Muzâri‘ bi-nûni’t-te’kîdi’s-sakîle', 'المضارع المؤكد بالنون الثقيلة', 'nûn-ı tekîd-i sakîle', 'mebnî', ALL, si => 'لَ' + PRE[si] + F + mu + SAKILE[si], 'fut');
@@ -182,15 +186,32 @@ function emsile(root, bab, opt){
   isim('teaccub', 'Fiil-i teaccüb', 'فعلا التعجب', 'fiil-i teaccüb', ['مَا أَ'+a+S+b+F+c+F+'هُ', 'أَ'+a+S+b+Ki+c+S+' بِهِ'], ['مَا أَفْعَلَهُ', 'أَفْعِلْ بِهِ'], M ? `Mânâ: “Ne kadar çok ${tsuf(M.tr.s, 'DI')}!” — hayret bildirir.` : '');
   return sec;
 }
-/* Emsile-i muhtelife: bölümlerin ilk sîgalarından tek satır */
+/* Emsile-i muhtelife: medrese tertibinde tek satır (her formun müsbet/meçhûlü eşli;
+   nefy-i hâl = lâ ile muzâri‘, nehy gâib/hâzır ayrı, üç te’kîd de zincirde). */
 function muhtelife(root, bab, sec){
-  const g = k => { const s = sec.find(x => x.key === k); return s ? s.rows[0].f : null };
-  const M = MODEL[root], masdar = M ? M.masdar : '';
-  const seq = [['mazi', 'mâzî'], ['muz', 'muzâri‘'], masdar && ['_m', 'masdar', masdar], ['fail', 'ism-i fâil', 'فَهُوَ ' + g('fail')], ['meful', 'ism-i mef‘ûl', g('meful') && 'وَذَاكَ ' + g('meful')],
-    ['lam', 'cahd'], ['lamM', 'cahd meçhûl'], ['muzN', 'muzâri‘ menfî'], ['muzMN', 'muzâri‘ menfî meçhûl'], ['maziN', 'mâzî menfî'], ['maziMN', 'mâzî menfî meçhûl'],
-    ['lan', 'nefy-i istikbâl'], ['lanM', 'nefy-i istikbâl meçhûl'], ['emr', 'emr-i hâzır'], ['emrGM', 'emr-i meçhûl'], ['nehy', 'nehiy'], ['nehyM', 'nehiy meçhûl'],
-    ['zaman', 'ism-i zaman-mekân'], ['alet', 'ism-i âlet'], ['tafdil', 'ism-i tafdîl'], ['teaccub', 'fiil-i teaccüb']].filter(Boolean);
-  return seq.map(([k, ad, ov]) => { let f = ov || g(k); if(k === 'nehy' && f){ const s = sec.find(x => x.key === 'nehy'); f = s.rows.find(r => r.si === 7).f } if(k === 'emrGM' && f){ const s = sec.find(x => x.key === 'emrGM'); f = s.rows.find(r => r.si === 1).f } return f ? { k, ad, f } : null }).filter(Boolean);
+  const find = k => sec.find(x => x.key === k);
+  const g = k => { const s = find(k); return s ? s.rows[0].f : null };
+  const gsi = (k, si) => { const s = find(k); if(!s) return null; const r = s.rows.find(x => x.si === si); return r ? r.f : null };
+  const M = MODEL[root], masdar = M ? M.masdar : '', fa = g('fail'), mf = g('meful');
+  const seq = [
+    ['mazi', 'mâzî', g('mazi')], ['maziM', 'mâzî meçhûl', g('maziM')],
+    ['muz', 'muzâri‘', g('muz')], ['muzM', 'muzâri‘ meçhûl', g('muzM')],
+    ['_m', 'masdar', masdar || null],
+    ['fail', 'ism-i fâil', fa && 'فَهُوَ ' + fa], ['meful', 'ism-i mef‘ûl', mf && 'وَذَاكَ ' + mf],
+    ['maziN', 'mâzî menfî', g('maziN')], ['maziMN', 'mâzî menfî meçhûl', g('maziMN')],
+    ['lam', 'cahd (lem)', g('lam')], ['lamM', 'cahd meçhûl', g('lamM')],
+    ['lamma', 'cahd-ı müstağrak (lemmâ)', g('lamma')], ['lammaM', 'cahd-ı müstağrak meçhûl', g('lammaM')],
+    ['muzN', 'nefy-i hâl (lâ)', g('muzN')], ['muzMN', 'nefy-i hâl meçhûl', g('muzMN')],
+    ['lan', 'te’kîd-i nefy (len)', g('lan')], ['lanM', 'te’kîd-i nefy meçhûl', g('lanM')],
+    ['emrG', 'emr-i gâib', g('emrG')], ['emrGM', 'emr-i gâib meçhûl', gsi('emrGM', 1)],
+    ['nehy', 'nehy-i gâib', gsi('nehy', 1)], ['nehyM', 'nehy-i gâib meçhûl', gsi('nehyM', 1)],
+    ['emr', 'emr-i hâzır', g('emr')],
+    ['nehy', 'nehy-i hâzır', gsi('nehy', 7)], ['nehyM', 'nehy-i hâzır meçhûl', gsi('nehyM', 7)],
+    ['tekS', 'te’kîd (nûn-ı sakîle)', g('tekS')], ['tekH', 'te’kîd (nûn-ı hafîfe)', g('tekH')], ['emrT', 'te’kîdli emir', g('emrT')],
+    ['zaman', 'ism-i zaman-mekân', g('zaman')], ['alet', 'ism-i âlet', g('alet')],
+    ['teaccub', 'fiil-i teaccüb', g('teaccub')], ['tafdil', 'ism-i tafdîl', g('tafdil')]
+  ];
+  return seq.map(([k, ad, f]) => f ? { k, ad, f } : null).filter(Boolean);
 }
 
 /* ======================================================================
@@ -250,7 +271,7 @@ function makeQ(id){
   return null;
 }
 function newIds(n, scope){
-  const ids = [], keys = ['mazi','muz','maziM','muzM','lan','lam','emr','nehy','emrG','tekS','maziN','muzN'];
+  const ids = [], keys = ['mazi','muz','maziM','muzM','lan','lam','lamma','emr','nehy','emrG','tekS','maziN','muzN'];
   for(let k = 0; k < n * 3 && ids.length < n; k++){
     const root = scope && scope.root || pick(MODEL_ROOTS), bab = scope && scope.bab || MODEL[root].bab;
     const key = scope && scope.key || pick(keys), S = secOf(root, bab, key); if(!S) continue;
@@ -410,6 +431,11 @@ const calIlk = c => String(c).split('|')[0];
 const arS = s => /[\u0600-\u06FF]/.test(s || '') && !/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(s) ? `<span lang="ar" class="cal-ar">${esc(s)}</span>` : esc(s);
 const calMetin = s => esc(s).replace(/«([^»]+)»/g, (_, x) => x.split(/\s*(→|–)\s*/).map(p => p === '→' || p === '–' ? ` ${p} ` : /[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(p) ? p : `<span lang="ar" class="cal-ar">${p}</span>`).join('')).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 const calSkor = () => LS.get('medrese.calisma', {});
+/* 2026-12-10: Emsile ve Binâ çalışma kitapları medrese tertibine göre yeniden numaralandı; eski puanlar yeni ünite numaralarına taşınır. */
+(function(){ try{ if(LS.get('medrese.calgoc', 0) >= 1) return; const G = { emsile: {"2": 3, "3": 2, "6": 7, "7": 6, "9": 13, "10": 14, "11": 9, "12": 10, "13": 15, "14": 16, "15": 17, "16": 18, "17": 19, "18": 20, "19": 21, "20": 22, "21": 23, "22": 24, "23": 25, "24": 26, "25": 27, "26": 28, "27": 29}, bina: {"6": 7, "7": 8, "8": 9, "9": 10, "10": 11, "11": 12, "12": 13, "13": 14, "14": 15, "15": 16, "16": 17, "17": 18, "18": 6, "19": 22, "20": 23, "21": 24, "22": 25, "23": 26, "24": 27, "25": 19, "26": 20, "27": 21} };
+  const S = LS.get('medrese.calisma', {}), Y = {};
+  for(const k in S){ const [id, u, ...r] = k.split('|'); const m = G[id] && G[id][u]; Y[m != null ? [id, m, ...r].join('|') : k] = S[k] }
+  LS.set('medrese.calisma', Y); LS.set('medrese.calgoc', 1) }catch(e){} })();
 /* Şerh (açıklama) — data/kitap/serh/<id>.json. Kitaplarda {"b":[[S,…],…]} (bölüm → paragraf), Emsile’de {"<bölüm anahtarı>":S}.
    S: k konu izahı · kd kâideler · is istisna ve şâzlar · th kelime tahlilleri [kelime, aslî, zâid, bâb, kısım, not] · tb tablolar [{b,t}] · kt kontrol bekleyen notlar */
 const SRH = {}, SRV = {};
@@ -542,15 +568,15 @@ function emsileOku(){
     </section>
    <h2>Emsile-i muttaride <span lang="ar">الأمثلة المطّردة</span></h2>
    <div class="toc">${sec.map(s => `<a href="#" data-to="${s.key}" class="${okundu[root + s.key] ? 'done' : ''}">${s.tr}</a>`).join('')}</div>
-   ${sec.map(s => `<section class="sec ${EM.gizle ? 'gz-' + EM.gizle : ''}" id="s-${s.key}"><h3>${s.tr}<span lang="ar">${s.ar}</span></h3>
+   ${sec.map(s => `<details class="sec secd ${EM.gizle ? 'gz-' + EM.gizle : ''} ${okundu[root + s.key] ? 'done' : ''}" id="s-${s.key}"><summary><b class="sct">${s.tr}</b><span lang="ar">${s.ar}</span></summary>
      ${s.note ? `<p class="snote">${s.note}</p>` : ''}<div class="rows">${s.rows.map((r, i) => row(s, r, i)).join('')}</div>${serhHtml(ES[s.key])}
-     <div class="sf"><button class="btn sm ${okundu[root + s.key] ? 'on' : ''}" data-oku="${s.key}">${okundu[root + s.key] ? '✓ Okundu' : 'Okudum'}</button> <a class="btn sm" href="#" data-ex="${s.key}">Bu bölümden alıştırma</a> <a class="lnk" target="_blank" rel="noopener" href="${bugLink('emsile ' + root + ' ' + s.key, s.tr)}">Hata bildir</a></div></section>`).join('')}
+     <div class="sf"><button class="btn sm ${okundu[root + s.key] ? 'on' : ''}" data-oku="${s.key}">${okundu[root + s.key] ? '✓ Okundu' : 'Okudum'}</button> <a class="btn sm" href="#" data-ex="${s.key}">Bu bölümden alıştırma</a> <a class="lnk" target="_blank" rel="noopener" href="${bugLink('emsile ' + root + ' ' + s.key, s.tr)}">Hata bildir</a></div></details>`).join('')}
    <div class="end"><a class="btn pri big" href="#/emsile/alistirma">Karışık alıştırma ›</a></div></div>`;
   $$('[data-root]').forEach(b => b.onclick = () => { if(b.dataset.root === '_') return kokSor(); EM.root = b.dataset.root; EM.bab = MODEL[EM.root].bab; LS.set('medrese.emsile', EM); emsileOku() });
   $('#trT').onchange = e => { EM.tr = e.target.checked; LS.set('medrese.emsile', EM); emsileOku() };
   $$('[data-g]').forEach(b => b.onclick = () => { EM.gizle = b.dataset.g; LS.set('medrese.emsile', EM); emsileOku() });
-  $$('[data-to]').forEach(a => a.onclick = e => { e.preventDefault(); $('#s-' + a.dataset.to).scrollIntoView({ behavior: 'smooth' }) });
-  $$('[data-oku]').forEach(b => b.onclick = () => { const o = LS.get('medrese.okundu', {}), k = root + b.dataset.oku; if(o[k]) delete o[k]; else o[k] = 1; LS.set('medrese.okundu', o); b.classList.toggle('on'); b.textContent = o[k] ? '✓ Okundu' : 'Okudum'; rozetKontrol() });
+  $$('[data-to]').forEach(a => a.onclick = e => { e.preventDefault(); const d = $('#s-' + a.dataset.to); if(d){ if(d.tagName === 'DETAILS') d.open = true; d.scrollIntoView({ behavior: 'smooth' }) } });
+  $$('[data-oku]').forEach(b => b.onclick = () => { const o = LS.get('medrese.okundu', {}), k = root + b.dataset.oku; if(o[k]) delete o[k]; else o[k] = 1; LS.set('medrese.okundu', o); b.classList.toggle('on'); b.textContent = o[k] ? '✓ Okundu' : 'Okudum'; const d = b.closest('.sec'); if(d) d.classList.toggle('done', !!o[k]); rozetKontrol() });
   $$('[data-ex]').forEach(a => a.onclick = e => { e.preventDefault(); alistirma({ scope: 'emsile', root, bab, key: a.dataset.ex }) });
   $$('.er').forEach(el => el.onclick = () => { if(EM.gizle){ el.classList.toggle('show'); return } const s = sec.find(x => x.key === el.dataset.s); formKart(root, bab, s, s.rows[+el.dataset.i]) });
   $$('.mw').forEach(el => el.onclick = () => { if(EM.gizle){ el.classList.toggle('show'); return } const x = mh[+el.dataset.mi], s = sec.find(y => y.key === x.k); if(s) formKart(root, bab, s, s.rows.find(r => r.f === x.f.replace(/^(فَهُوَ|وَذَاكَ) /, '')) || s.rows[0]) });
@@ -803,6 +829,11 @@ async function kitapOku(id, bi){
   V.innerHTML = bar(b ? b.ad : 'Kitap', '/kitap/' + id) + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
   let K; try{ K = await kitapYukle(id) }catch(e){ V.querySelector('.lead').textContent = 'Kitap yüklenemedi; internet bağlantınızı kontrol edin.'; return }
   const SR = CALISMA.includes(id) ? await serhYukle(id) : null, SB = SR && SR.b || [];
+  const CV = id === 'bina' ? await getJSON('data/kitap/bina_cetvel.json').catch(() => null) : null;
+  const cetvel = CV ? `<section class="cetvel"><h2>${esc(CV.baslik)}</h2><p class="lnk">Her bâba dokunun: vezin, misal, aslı, ziyade harfleri ve kısa muhtelife. Matn sırası aşağıdaki bölümlerdedir.</p>${CV.gruplar.map(g => `<div class="cvg${g.mulhak ? ' mlh' : ''}"><h3>${esc(g.ad)} <span lang="ar">${esc(g.ar)}</span></h3>${g.not ? `<p class="snote">${esc(g.not)}</p>` : ''}${g.babs.map(x => `<details class="cvb"><summary><b>${esc(x.ad)}</b><span lang="ar">${esc(x.vezin)}</span></summary>
+    <table class="kwt"><tr><th>Misal</th><td lang="ar">${esc(x.misal)}</td></tr><tr><th>Aslı</th><td>${esc(x.asl)}</td></tr>${x.ilhak ? `<tr><th>İlhâk</th><td><span lang="ar">${esc(x.ilhak)}</span> bâbına mülhak</td></tr>` : ''}<tr><th>Ziyade</th><td>${esc(x.ziyade)}</td></tr><tr><th>Binâsı</th><td>${x.lazim ? 'Lâzım' : 'Müteaddî (çoğunlukla)'}</td></tr></table>
+    <div class="mtl cvm">${x.mh.map(m => `<span class="mw"><b lang="ar">${esc(m[1])}</b><i>${esc(m[0])}</i></span>`).join('')}</div>
+    <p class="cvo" lang="ar">${esc(x.mh.map(m => m[1]).join(' '))}</p><a class="lnk" href="#" data-to="${x.ref.split('.')[0]}">Matnda oku ›</a></details>`).join('')}</div>`).join('')}</section>` : '';
   const ok = LS.get('medrese.okundu', {}), trA = LS.get('medrese.ktr', false);
   const sec = (s, i) => `<section class="sec" id="b-${i}"><h3><span class="kt">${esc(s.tr_b || '')}</span><span lang="ar">${esc(s.b || '')}</span></h3>
     ${s.n ? `<div class="dn">${s.n.map(x => `<p>${x}</p>`).join('')}</div>` : ''}
@@ -813,6 +844,7 @@ async function kitapOku(id, bi){
     <div class="kbaslik"><div lang="ar">${esc(K.baslik)}</div><details class="kkay"><summary>Kaynak hakkında</summary><small>${esc(K.tur === 'serh' ? K.kaynak + ' · Altın çerçeveli kısımlar matn, altındakiler şerhtir' : K.tur === 'ders' ? 'Ders notu' : 'Matn: ' + K.kaynak)}${K.tr_kaynak ? ' · ' + esc(K.tr_kaynak) : ''}</small></details></div>
     ${K.tur !== 'ders' ? `<div class="tools"><span class="lnk">Türkçesi için cümleye dokunun</span> <label><input type="checkbox" id="ktr" ${trA ? 'checked' : ''}> Hepsini göster</label></div>` : ''}
     ${K.bolumler.length > 0 ? `<details class="tocd"><summary>📑 İçindekiler (${K.bolumler.length} bölüm)</summary><ol class="tocl">${K.bolumler.map((s, i) => `<li><a href="#" data-to="${i}" class="${ok[id + '#' + i] ? 'done' : ''}">${esc(s.tr_b || s.b)}</a></li>`).join('')}</ol></details>` : `<div class="toc">${K.bolumler.map((s, i) => `<a href="#" data-to="${i}" class="${ok[id + '#' + i] ? 'done' : ''}">${esc(s.tr_b || s.b)}</a>`).join('')}</div>`}
+    ${cetvel}
     ${K.bolumler.map(sec).join('')}
     <div class="end">${K.sorular ? `<a class="btn pri big" href="#/oku/${id}/alistirma">Bu kitaptan alıştırma (${K.sorular.length} soru) ›</a>` : ''}</div>
     </div>`;

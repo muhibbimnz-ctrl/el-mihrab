@@ -28,6 +28,10 @@ MEZ = [  # (sarf anahtarı, Kur’an VF, paragraflar, ek kökler, binâ kelimesi
  ('tefalul', None, ['3.0'], ['زلزل', 'بعثر']), ('ifinlal', None, ['3.1'], ['فرقع']), ('ifillal', 'R4f', ['3.2'], ['طمأن', 'شمأز']),
  ('tecelbebe', None, ['3.3'], []), ('tefevul', None, ['3.4'], []), ('tefeyul', None, ['3.5'], []), ('tefavul', None, ['3.6'], []),
  ('teselka', None, ['3.7', '3.8'], ['جعب']), ('ifinlal2', None, ['3.9'], ['سحك']), ('islenka', None, ['3.10'], ['حرب'])]
+# Medrese tertibi (bâblar cetveliyle aynı): rubâî mücerred → sülâsî mezîd → rubâî mezîd → mülhaklar
+TERTIP = ['falele', 'ifal', 'tefil', 'mufaale', 'infial', 'iftial', 'ifilal', 'tefaul', 'tefaaul', 'istifal', 'ifiial', 'ifivval', 'ifilal2',
+          'tefalul', 'ifinlal', 'ifillal', 'fevale', 'feyale', 'favele', 'fayele', 'celbebe', 'selka', 'tecelbebe', 'tefevul', 'tefeyul', 'tefavul', 'teselka', 'ifinlal2', 'islenka']
+assert sorted(TERTIP) == sorted(x[0] for x in MEZ)
 VFAD = {2: 'Tef‘îl', 3: 'Mufâ‘ale', 4: 'İf‘âl', 5: 'Tefa‘‘ul', 6: 'Tefâ‘ul', 7: 'İnfi‘âl', 8: 'İfti‘âl', 9: 'İf‘ilâl', 10: 'İstif‘âl'}
 BINAAD = [None, 'Nasara', 'Daraba', 'Fetaha', 'Alime', 'Hasibe', 'Hasune (kerume)']   # motor numarasıyla
 def bilgi(bk): return sarf.NAKIS[bk] if bk in sarf.NAKIS else sarf.B[bk]
@@ -418,7 +422,8 @@ def deneme(rnd):
 if __name__ == '__main__':
     UN = []
     for i in range(6): UN.append(u_mucerred(i, random.Random(f'bina-m{i}')))
-    for bk, vf, refs, ekk in MEZ: UN.append(u_mezid(bk, vf, refs, ekk, random.Random('bina-' + bk)))
+    MZ = {x[0]: x for x in MEZ}
+    for bk in TERTIP: bk, vf, refs, ekk = MZ[bk]; UN.append(u_mezid(bk, vf, refs, ekk, random.Random('bina-' + bk)))
     UN.append(u_sekiz(random.Random('bina-8')))
     for k in YEDI: UN.append(u_kisim(k, random.Random('bina-' + k)))
     UN.append(deneme(random.Random('bina-d')))
@@ -427,11 +432,12 @@ if __name__ == '__main__':
     def g(*ads): return [[f'Ünite {idx[a] + 1}: {a}', f'#/calisma/bina/{idx[a]}'] for a in ads]
     OKU = ['Binâ’da ilgili paragrafları ve şerhlerini okuyun', '#/oku/bina']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Binâ alıştırması', '#/oku/bina/alistirma']]
     A = [U['ad'] for U in UN]
-    PROG = [{"ad": "Sülâsî mücerred 1–3", "is": [OKU] + g(*A[0:3])}, {"ad": "Sülâsî mücerred 4–6", "is": [OKU] + g(*A[3:6])}, {"ad": "Tekrar: mücerred", "is": TEK},
-            {"ad": "İf‘âl, tef‘îl, mufâ‘ale", "is": [OKU] + g(*A[6:9])}, {"ad": "İnfi‘âl, ifti‘âl", "is": [OKU] + g(*A[9:11])}, {"ad": "İf‘ilâl, tefa‘‘ul, tefâ‘ul", "is": [OKU] + g(*A[11:14])},
-            {"ad": "Tekrar: sülâsî mezîd", "is": TEK + [['Yanlışlarım', '#/yanlislar']]}, {"ad": "İstif‘âl ve üç harf ziyadeliler", "is": [OKU] + g(*A[14:18])},
-            {"ad": "Rubâî mücerred", "is": [OKU] + g(A[18])}, {"ad": "Rubâîye mülhak altı bâb", "is": [OKU] + g(*A[19:25])}, {"ad": "Rubâî mezîd", "is": [OKU] + g(*A[25:28])},
-            {"ad": "Tedahrace ve ihrancema mülhakları", "is": [OKU] + g(*A[28:35])}, {"ad": "Tekrar: rubâî ve mülhaklar", "is": TEK},
+    PROG = [{"ad": "Sülâsî mücerred 1–3", "is": [OKU] + g(*A[0:3])}, {"ad": "Sülâsî mücerred 4–6", "is": [OKU] + g(*A[3:6])}, {"ad": "Rubâî mücerred", "is": [OKU] + g(A[6])},
+            {"ad": "Tekrar: mücerred", "is": TEK + [['Bâblar cetveli', '#/oku/bina']]},
+            {"ad": "İf‘âl, tef‘îl, mufâ‘ale", "is": [OKU] + g(*A[7:10])}, {"ad": "İnfi‘âl, ifti‘âl", "is": [OKU] + g(*A[10:12])}, {"ad": "İf‘ilâl, tefa‘‘ul, tefâ‘ul", "is": [OKU] + g(*A[12:15])},
+            {"ad": "Tekrar: sülâsî mezîd", "is": TEK + [['Yanlışlarım', '#/yanlislar']]}, {"ad": "İstif‘âl ve üç harf ziyadeliler", "is": [OKU] + g(*A[15:19])},
+            {"ad": "Rubâî mezîd", "is": [OKU] + g(*A[19:22])}, {"ad": "Mülhak bi-dahrece (altı bâb)", "is": [OKU] + g(*A[22:28])},
+            {"ad": "Mülhak bi-tedahrece ve bi-ihrancema", "is": [OKU] + g(*A[28:35])}, {"ad": "Tekrar: rubâî ve mülhaklar", "is": TEK},
             {"ad": "Sekiz kısım, sahih, misâl", "is": [OKU] + g(*A[35:38])}, {"ad": "Ecvef, nâkıs", "is": [OKU] + g(*A[38:40])}, {"ad": "Lefîf, muzâ‘af, mehmûz", "is": [OKU] + g(*A[40:43])},
             {"ad": "Tekrar: kısımlar", "is": TEK + [['Zayıf konularım', '#/rapor']]}, {"ad": "Genel deneme", "is": g(A[43])},
             {"ad": "Bitiriş", "is": [['Binâ alıştırması: %80 üstü', '#/oku/bina/alistirma'], ['Yanlışlarım', '#/yanlislar'], ['Sıradaki kitap: Maksûd', '#/kitap/maksud']]}]
