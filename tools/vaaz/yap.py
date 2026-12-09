@@ -2,6 +2,7 @@
 # Kullanım: python3 tools/vaaz/yap.py
 import json, os, sys, hashlib, importlib.util, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dagit import dagit
 KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(KOK, 'data', 'vaaz')
 
@@ -9,6 +10,7 @@ HAMD_AR = 'الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِين
 HAMD_TR = 'Hamd, âlemlerin Rabbi Allah’a mahsustur. Salât ve selâm Efendimiz Muhammed’e, âline ve bütün ashâbına olsun.'
 SON_AR = 'وَصَلَّى اللّٰهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ، وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ.'
 
+MUBAREK = {'uc-aylar', 'ramazan', 'kurban', 'cuma', 'hac'}   # kandil ve mübarek gün/gece listesinde de gösterilenler
 def e(s): return H.escape(s, quote=False)
 def ar(s, c='ar'): return f'<p class="{c}">{e(s)}</p>'
 def mt(s): return f'<p class="mt">{e(s)}</p>'
@@ -21,20 +23,23 @@ def hitap(x):
         raise SystemExit(f'HATA: nasihat paragrafı boş -> {x.get("ref", "?")}')
     return f'<p class="vz-ozet">{e(n)}</p>'
 
+def cikarim(x):
+    return ''.join(f'<p class="vz-ders"><b>Çıkarım:</b> {e(d)} <i>({e(k)})</i></p>' for d, k in x.get('ders', []))
+
 def gecis(x):
     return f'<p>{e(x["gecis"])}</p>' if x.get('gecis') else ''
 
 def ayet(a):
     t = gecis(a) + ar('﴿' + a['ar'] + '﴾', 'ar ayet') + mt('“' + a['meal'] + '”') + ky(a['ref'])
     t += p(a['tefsir'], 'Tefsir.') + ky(a.get('tky', ''))
-    return t + hitap(a)
+    return t + hitap(a) + cikarim(a)
 
 def hadis(h, n):
     t = f'<h3>{["Birinci","İkinci","Üçüncü","Dördüncü","Beşinci","Altıncı"][n]} Hadis</h3>'
     t += gecis(h) + ar(h['ar']) + mt(h['meal']) + ky(h['ref'])
     bas = 'Sebeb-i vürûd ve şerh.' if h.get('sebeb') else 'Şerh.'
     if h.get('serh'): t += p(h['serh'], bas) + ky(h.get('sky', ''))
-    return t + hitap(h)
+    return t + hitap(h) + cikarim(h)
 
 def beyitler(f, sinif='fa'):
     t = f'<h3>{e(f["bas"])}</h3><div class="{sinif}">' + ''.join(f'<p>{e(a)}<br>{e(b)}</p>' for a, b in f['beyit']) + '</div>'
@@ -75,7 +80,7 @@ def vaaz(v, sira):
     if v.get('fa'): o.append(beyitler(v['fa']))
     o.append('<h2>İkinci Bölüm</h2><h3>Âyet-i Kerîme</h3>' + ayet(v['a2']))
     for i, h in enumerate(v['h2']): o.append(hadis(h, i + len(v['h1'])))
-    if v.get('dersler'): o.append(dersler(v['dersler']))
+    if v.get('dersler'): o.append(dersler(v['dersler']))   # dagit() sonrası boş kalır; çıkarımlar metinlerin altındadır
     if v.get('fikih'):
         o.append(f'<h2>{e(v["fikih_bas"])}</h2>' + ''.join(p(x) for x in v['fikih']))
     if v.get('nasil'): o.append(nasil(v['nasil']))
@@ -89,8 +94,8 @@ def vaaz(v, sira):
 def yukle():
     L = []
     d = os.path.dirname(os.path.abspath(__file__))
-    for fn in sorted(os.listdir(d)):
-        if fn.startswith('v') and fn.endswith('.py'):
+    for fn in sorted(os.listdir(d), key=lambda f: (len(f), f)):
+        if fn.startswith('v') and fn[1:-3].isdigit() and fn.endswith('.py'):
             sp = importlib.util.spec_from_file_location(fn[:-3], os.path.join(d, fn))
             m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
             L += m.V
@@ -118,6 +123,7 @@ def yukle():
         if v['id'] in DERS: v['dersler'] = DERS[v['id']]
         if not 5 <= len(v.get('dersler') or []) <= 8:
             print('UYARI: dersler 5-8 madde değil ->', v['id'])
+        dagit(v)
     return L
 
 if __name__ == '__main__':
@@ -126,7 +132,7 @@ if __name__ == '__main__':
     for i, v in enumerate(yukle(), start=1):
         h = vaaz(v, i)
         with open(os.path.join(OUT, v['id'] + '.html'), 'w', encoding='utf-8') as f: f.write(h)
-        liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket'], s=hashlib.md5(h.encode()).hexdigest()[:8]))
+        liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket'], g=('gece' if v.get('grup') == 'gece' or v['id'] in MUBAREK else ''), s=hashlib.md5(h.encode()).hexdigest()[:8]))
     with open(os.path.join(OUT, 'liste.json'), 'w', encoding='utf-8') as f:
         json.dump(dict(vaazlar=liste), f, ensure_ascii=False, indent=1)
     print(len(liste), 'vaaz')

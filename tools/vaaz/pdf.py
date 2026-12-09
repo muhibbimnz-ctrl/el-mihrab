@@ -25,9 +25,10 @@ p{{margin:0 0 6pt}}ul,ol{{margin:0 0 6pt;padding-left:16pt}}li i{{color:#6d6555;
 .fa{{font-family:Amiri,serif;direction:rtl;text-align:center;font-size:14pt;line-height:1.8}}.fa p{{margin:0 0 4pt}}
 .mt{{font-style:italic}}.ky{{font-size:8.5pt;color:#6d6555;margin:-3pt 0 7pt}}
 .vz-ozet{{border:.6pt solid #d9cba8;border-radius:5pt;padding:5pt 8pt}}
+.vz-ders{{border-left:2pt solid #b8963e;background:#f8f3e6;padding:4pt 7pt;margin:-2pt 0 8pt;font-size:10pt}}.vz-ders b{{color:#8C6F2A}}.vz-ders i{{color:#6d6555;font-size:8.5pt;font-style:normal}}
 .alt{{margin-top:14pt;font-size:8pt;color:#888;text-align:center}}
 """
-CH = next((c for c in ['google-chrome', 'chromium', 'chromium-browser'] if subprocess.run(['which', c], capture_output=True).returncode == 0), None)
+CH = os.environ.get('CHROME') or next((c for c in ['google-chrome', 'chromium', 'chromium-browser'] if subprocess.run(['which', c], capture_output=True).returncode == 0), None)
 ids = sys.argv[1:] or [v['id'] for v in json.load(open(VD / 'liste.json', encoding='utf-8'))['vaazlar']]
 for i in ids:
     gov = (VD / f'{i}.html').read_text(encoding='utf-8')

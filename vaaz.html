@@ -29,7 +29,12 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
 #vz .mt{font-style:italic;color:#2E3A35}#vz .ky{font:600 13px "Source Sans 3",sans-serif;color:#7A705E;margin:-6px 0 14px}
 #vz .vz-ozet{background:#fff;border:1px solid #E4DAC4;border-radius:10px;padding:10px 14px;font-size:15.5px}
 .alt{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 0}
-@media(prefers-color-scheme:dark){body{background:#101714;color:#E6DFCF}.hf,#vz .vz-ozet{background:#17211D;border-color:#2A3631}.li{border-color:#2A3631}.li span,.hf .s{color:#B9B2A2}#vz .ar,#vz .mt{color:#EDE5D3}#vz h2{color:#8FC7B0;border-color:#2A3631}.btn.ik{color:#8FC7B0;border-color:#8FC7B0}}
+#vz .vz-ders{border-left:3px solid #B8963E;background:rgba(184,150,62,.07);border-radius:0 10px 10px 0;padding:8px 12px;font-size:15.5px;margin:-2px 0 16px}#vz .vz-ders b{color:#8C6F2A}#vz .vz-ders i{font:600 13px "Source Sans 3",sans-serif;color:#7A705E;font-style:normal}
+.ara{position:sticky;top:0;z-index:5;background:#F5F0E4;padding:8px 0 10px;margin:0 0 6px}.ara input{width:100%;font:16px "Source Sans 3",sans-serif;padding:11px 14px;border:1px solid #D9CBA8;border-radius:12px;background:#fff;color:#1F2A26;outline:none}.ara input:focus{border-color:#1F4D3F}
+.fl{display:flex;gap:6px;margin:8px 0 0;flex-wrap:wrap}.fl button{font:600 13.5px "Source Sans 3",sans-serif;border:1px solid #D9CBA8;background:#fff;color:#4A544F;border-radius:20px;padding:6px 12px;cursor:pointer}.fl button.on{background:#1F4D3F;border-color:#1F4D3F;color:#fff}
+.bos{color:#7A705E;padding:16px 2px}
+
+@media(prefers-color-scheme:dark){body{background:#101714;color:#E6DFCF}.ara{background:#101714}.ara input,.fl button{background:#17211D;border-color:#2A3631;color:#E6DFCF}.fl button.on{background:#1F4D3F}#vz .vz-ders{background:rgba(184,150,62,.12)}.hf,#vz .vz-ozet{background:#17211D;border-color:#2A3631}.li{border-color:#2A3631}.li span,.hf .s{color:#B9B2A2}#vz .ar,#vz .mt{color:#EDE5D3}#vz h2{color:#8FC7B0;border-color:#2A3631}.btn.ik{color:#8FC7B0;border-color:#8FC7B0}}
 </style></head><body>
 <div id="hd"><div class="top"><a href="index.html" id="geri">‹ el-Mihrâb</a><span class="sp"></span><a id="indir" class="hide" href="#" download style="display:none">⬇ İndir (PDF)</a></div>
 <div class="bas" id="bas"><h1>Vaazlar</h1><p>Her hafta cuma hutbesinin konusuna uygun bir vaaz. Âyet ve hadisler Arapça metinleri, mealleri, tefsir ve şerhleriyle; her bilgi kaynağıyla birlikte verilmiştir.</p></div></div>
@@ -54,9 +59,17 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
   fetch('data/hutbe.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return{}}).then(function(hd){
    var h=(hd.hutbeler||[])[0],v=eslesen(L,h?h.baslik:''),o='';
    o+='<div class="hf"><div class="et">Bu haftanın vaazı</div>'+(h?'<div class="s">Cuma hutbesi: <b>'+esc(h.baslik)+'</b></div>':'')+'<b class="t">'+esc(v.b)+'</b><p class="s">'+esc(v.ozet)+'</p><a class="btn" href="vaaz.html?v='+esc(v.id)+'">Oku</a><a class="btn ik" href="data/vaaz/pdf/'+esc(v.id)+'.pdf" download>⬇ PDF</a></div>';
-   o+='<div class="lh">Bütün vaazlar ('+L.length+')</div>';
-   L.forEach(function(x,i){o+='<a class="li" href="vaaz.html?v='+esc(x.id)+'"><b><i>'+(i+1)+'.</i>'+esc(x.b)+'</b><span>'+esc(x.ozet)+'</span></a>'});
-   M.innerHTML=o})
+   var G=L.filter(function(x){return x.g==='gece'}).length;
+   o+='<div class="ara"><input id="q" type="search" placeholder="Vaazlarda ara: kandil, sabır, komşu, Berat…" autocomplete="off" aria-label="Vaazlarda ara"><div class="fl"><button data-f="" class="on">Bütün vaazlar ('+L.length+')</button><button data-f="gece">Kandiller ve mübarek günler ('+G+')</button></div></div><div id="lis"></div>';
+   M.innerHTML=o;
+   var Q=document.getElementById('q'),LS=document.getElementById('lis'),F='';
+   function nrm(s){return kucuk(s).replace(/[âà]/g,'a').replace(/[îì]/g,'i').replace(/[ûù]/g,'u').replace(/[’‘'`]/g,'')}
+   function ciz(){var q=nrm(Q.value.trim()),k=q?q.split(/\s+/):[],h='',n=0;
+    L.forEach(function(x,i){if(F&&x.g!==F)return;var m=nrm([x.b,x.ozet,(x.etiket||[]).join(' ')].join(' '));if(k.some(function(w){return m.indexOf(w)<0}))return;n++;
+     h+='<a class="li" href="vaaz.html?v='+esc(x.id)+'"><b><i>'+(i+1)+'.</i>'+esc(x.b)+'</b><span>'+esc(x.ozet)+'</span></a>'});
+    LS.innerHTML=n?h:'<p class="bos">Aradığınız kelimeyle eşleşen vaaz bulunamadı. Başka bir kelime deneyin.</p>'}
+   Q.oninput=ciz;Array.prototype.forEach.call(M.querySelectorAll('[data-f]'),function(b){b.onclick=function(){F=b.dataset.f;Array.prototype.forEach.call(M.querySelectorAll('[data-f]'),function(x){x.classList.toggle('on',x===b)});ciz()}});
+   ciz()})
  }).catch(function(){M.innerHTML='<p>Vaazlar yüklenemedi. İnternet bağlantınızı kontrol edin.</p>'});
 })();
 </script>
