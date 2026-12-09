@@ -785,3 +785,8 @@ Hedef: Emsile, Binâ, Maksûd, İzzî’yi bitiren biri **sarf ilmini bitirmiş*
 - **Binâ çalışma kitabı:** `cal_bina.py` `TERTIP`: mücerred 6 → rubâî mücerred → sülâsî mezîd → rubâî mezîd → mülhaklar → kısımlar (44 ünite).
 - **Ünite numaraları değişti** (kullanıcı onayıyla); eski `medrese.calisma` puanları ilk açılışta yeni numaralara taşınır (`medrese.calgoc`=1).
 - Test: Playwright 390px — Emsile (31 halka, 28 açılır bölüm), Binâ cetveli (9 grup, 35 bâb), Emsile Ünite 12 (lemmâ); konsol hatası yok; `tools/kontrol.py` sorun yok.
+
+## 50. oturum — 10 Aralık 2026 (Üç Aylar: Recep’te 30 günde 30 dua · Nasihat eki)
+- **Üç Aylar (`ucaylar.html`):** `data/ucaylar.json` → `recepDua` (30 dua: Arapça, okunuş, meâl, kaynak, not; üreten betik `tools/ucaylar_recep_dua.py`). Recep günlerinde “Bugün” ekranında günün duası ve “Okudum” işareti (`Y.g[tarih].rdua`); Recep 29 gün çekerse son gün 30. dua da gösterilir. “Dualar” sekmesinin başında 30 duanın listesi, bugünkü açık. Veri sürümü `?v=2` (ucaylar.html ve sw.js).
+- Kaynak: kullanıcının gönderdiği “Recep ayında Hz. Peygamber’in dilinden 30 günde 30 dua” görseli. Değişiklikler: görselde 28 ve 29. gün aynıydı → 29. gün «رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً…» (Buhârî, Daavât 55); 6 ve 22. gün aynı hadisti (Müslim, Zikir 73) → 22. gün aynı hadisin «اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا…» cümlesi; 26. gün “ilmimi artır” → hadisteki tam hâli (Tirmizî, Daavât 128). Senedi zayıf olanlar (8, 10, 12, 14) notta belirtildi. **Hoca kontrolü bekler:** hadis numaraları ve harekeler.
+- **Nasihat:** `tools/nasihat_ek_2026_12.py` ile 40 yeni madde (26 âyet/hadis, 14 büyüklerin sözü; kesin olmayan nispetler “nispet edilir”) → 164 madde.

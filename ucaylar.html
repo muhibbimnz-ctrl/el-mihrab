@@ -81,6 +81,13 @@
 .kart .tr b{color:var(--gold)}
 .kart p{font-size:15px;line-height:1.6;color:var(--ink2);margin:8px 0}
 .ayet{margin:12px 0;padding:10px 0;border-bottom:1px dashed var(--line)}
+.rd{border:1px solid var(--gold);background:var(--paper);border-radius:16px;padding:12px 14px 6px;margin:12px 0 0}
+.rd .rh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.rd .rh b{font-size:15px}.rd .rh small{color:var(--ink2);font-size:12px}
+.rd .ayet{border-bottom:none;margin:6px 0 4px;padding:4px 0}.rd .rk{display:flex;gap:8px;align-items:center;margin:2px 0 8px}
+.rd .rk button{border:1px solid var(--line2);background:var(--card,#fff);border-radius:20px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--ink)}
+.rd .rk button.on{background:var(--gold);border-color:var(--gold);color:#fff}
+details.rdl{border-bottom:1px solid var(--line);padding:8px 0}details.rdl>summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:baseline}details.rdl>summary::-webkit-details-marker{display:none}
+details.rdl>summary i{font-style:normal;min-width:28px;color:var(--gold);font-weight:700}details.rdl.bu>summary b{color:var(--gold)}details.rdl>summary small{margin-left:auto;color:var(--ink2);font-size:12px}
 .ar{font-family:Amiri,'Scheherazade New',serif;font-size:25px;line-height:2;direction:rtl;text-align:right;color:var(--ink)}
 .ok{font-style:italic;color:var(--ink2);font-size:14.5px;line-height:1.55;margin:4px 0}
 .ml{font-size:15px;line-height:1.55;color:var(--ink)}
@@ -158,6 +165,11 @@ function baslik(){var b=bugun(),G=gunBul(b),h=$('#hic');
   else if(b<S.recep)h.innerHTML='Üç aylara <b>'+gFark(b,S.recep)+' gün</b> kaldı · 1 Recep '+S.hy+' = '+trTarih(S.recep,{day:'numeric',month:'long',weekday:'long'});
   else h.innerHTML='Ramazan Bayramı mübarek olsun · Şevval orucu ve fitre takibi aşağıda'}
 /* BUGÜN */
+/* Recep: her güne bir dua */
+function recepDualari(G){if(!D.recepDua||G.a!=='r')return [];var son=ayGunSay('r'),L=[G.h];if(G.h===son)for(var n=son+1;n<=30;n++)L.push(n);return L.map(function(n){return D.recepDua.l[n-1]}).filter(Boolean)}
+function recepHtml(G){var L=recepDualari(G);if(!L.length)return '';var ok=al(G.t,'rdua');
+  return '<div class="rd"><div class="rh"><b>Recep’in '+G.h+'. günü duası</b><small>'+(L.length>1?L.length+' dua · ':'')+'30 günde 30 dua</small></div>'+L.map(function(d){return '<div class="ayet"><b>'+d.g+'. gün · '+esc(d.b)+'</b>'+duaHtml(d,1).replace(/^<div class="ayet">/,'').replace(/<\/div>$/,'')+(d.not?'<div class="kn" style="color:var(--ink2)">'+esc(d.not)+'</div>':'')+'</div>'}).join('')+
+  '<div class="rk"><button data-rdua class="'+(ok?'on':'')+'">'+(ok?'✓ Okudum':'Okudum')+'</button><button data-sekme="dualar">Bütün dualar ›</button></div></div>'}
 function bugunCiz(){var E=$('#t-bugun'),b=bugun();if(!secili){var gb=gunBul(b);secili=gb?b:(b<S.recep?S.recep:GUNLER[GUNLER.length-1].t)}
   var G=gunBul(secili),h='';
   /* yaklaşan gece */
@@ -168,6 +180,7 @@ function bugunCiz(){var E=$('#t-bugun'),b=bugun();if(!secili){var gb=gunBul(b);s
   h+='<div class="ozet"><svg class="halka" viewBox="0 0 64 64"><circle class="z" cx="32" cy="32" r="27"/><circle class="d" cx="32" cy="32" r="27" stroke-dasharray="'+(C*o).toFixed(1)+' '+C.toFixed(1)+'" transform="rotate(-90 32 32)"/><text x="32" y="38" text-anchor="middle">'+pc+'</text></svg><div class="y"><b>'+(pc>=100?'Bugünün listesi tamam':pc?'Devam et':'Güne bir tik ile başla')+'</b><small>Seri: '+seri()+' gün · '+(G.a==='m'?'Ramazan’ın '+G.h+'. günü':AYAD[G.a]+'’in '+G.h+'. günü')+(G.a!=='m'&&sunnetGun(G).length?' · sünnet oruç günü':'')+'</small></div></div>';
   var i=G.i;h+='<div class="gnav"><button id="gG" '+(i<=0?'disabled':'')+' aria-label="Önceki gün">‹</button><span>'+(secili===b?'Bugün':trTarih(secili,{weekday:'long'}))+'<small>'+G.h+' '+AYAD[G.a]+' · '+trTarih(secili,{day:'numeric',month:'long'})+'</small></span><button id="gI" '+(i>=GUNLER.length-1||secili>=b?'disabled':'')+' aria-label="Sonraki gün">›</button></div>';
   if(secili>b)h+='<p class="kucuk">Bu gün henüz gelmedi; listeyi önceden görebilirsin.</p>';
+  h+=recepHtml(G);
   var gg=geceGunu(secili);if(gg)h+='<button class="afis" data-gece="'+gg+'"><b>'+GECEAD[gg]+' bu akşam</b><span>Gecenin ibadet listesini aç ›</span></button>';
   var L=gunGorev(G);h+='<div id="gl">'+L.map(function(g){return gorevHtml(g,G)}).join('')+'</div>';
   h+='<div class="duz"><button class="dg ince" id="duzB">Listeyi düzenle</button></div>';
@@ -187,7 +200,7 @@ function gorevHtml(g,G){var t=G.t,x=al(t,g.k),alt=g.alt||'',ek='',sag='';
   else sag='<button class="ck'+(x?' on':'')+'" aria-label="'+esc(g.ad)+'">'+TIK+'</button>';
   var bil='';if(g.delil||g.dua||g.link){bil='<button class="ip-ac" data-bil="1">'+(g.link?'Aç ›':'Delil ve dua')+'</button>'}
   return '<div class="ip" data-k="'+g.k+'"><div class="ad"><b>'+esc(g.ad)+'</b>'+(alt?'<small>'+esc(alt)+'</small>':'')+ek+bil+'<div class="dlw"></div></div>'+sag+'</div>'}
-function baglaBugun(G){var t=G.t;
+function baglaBugun(G){var t=G.t;var rb=$('[data-rdua]');if(rb)rb.onclick=function(){var v=al(t,'rdua')?0:1;set(t,'rdua',v);titre();rb.classList.toggle('on',!!v);rb.textContent=v?'✓ Okudum':'Okudum'};$$('[data-sekme]').forEach(function(x){x.onclick=function(){sekme(x.dataset.sekme);scrollTo(0,0)}});
   $$('[data-gece]').forEach(function(b){b.onclick=function(){sekme('geceler');var e=$('#gc-'+b.dataset.gece);if(e)setTimeout(function(){e.scrollIntoView({behavior:'smooth',block:'start'})},60)}});
   var gG=$('#gG'),gI=$('#gI');if(gG)gG.onclick=function(){secili=GUNLER[G.i-1].t;bugunCiz()};if(gI)gI.onclick=function(){secili=GUNLER[G.i+1].t;bugunCiz()};
   $$('#gl .ip').forEach(function(r){var k=r.dataset.k,g=D.gorevler.filter(function(x){return x.k===k})[0]||(Y.ayar.ozel||[]).filter(function(x){return x.k===k}).map(function(o){return{k:o.k,ad:o.ad,tur:'tik',ozel:1}})[0];
@@ -265,7 +278,10 @@ function gecelerCiz(){var E=$('#t-geceler'),b=bugun(),h='<p class="alt">Kandille
 function duaHtml(d,kisa){if(!d)return '';if(d.ayet){var a=d.ayet;return '<div class="ayet"><b>'+esc(d.b)+'</b><div class="ar" lang="ar">'+esc(a.ar)+'</div><div class="ml">'+esc(a.tr)+'</div><div class="kn">'+suAd(a.s)+' '+a.s+'/'+a.a+'</div></div>'}
   return '<div class="ayet">'+(kisa?'':'<b>'+esc(d.b)+'</b>')+'<div class="ar" lang="ar">'+esc(d.ar)+'</div><div class="ok">'+esc(d.ok)+'</div><div class="ml">'+esc(d.tr)+'</div><div class="kn">'+esc(d.k)+'</div>'+(d.not&&!kisa?'<div class="kn" style="color:var(--ink2)">'+esc(d.not)+'</div>':'')+'</div>'}
 var SAYK={istigfar:'istigfar',salavat:'salavat',kadir:'kadirdua'};
-function dualarCiz(){var E=$('#t-dualar'),b=bugun(),G=gunBul(b);E.innerHTML='<p class="alt">Arapça metin, okunuş, meâl ve kaynak. Sayaçlı dualar bugünün listesine işlenir.</p>'+D.dualar.map(function(d){var h=duaHtml(d);
+function recepListe(G){var R=D.recepDua;if(!R)return '';var bu=G&&G.a==='r'?G.h:0;
+  return '<div class="kart"><h2>'+esc(R.b)+'</h2><div class="tr">'+esc(R.alt)+'</div>'+R.p.map(function(p){return '<p class="kucuk">'+esc(p)+'</p>'}).join('')+R.l.map(function(d){var o=bu===d.g;
+    return '<details class="rdl'+(o?' bu':'')+'"'+(o?' open':'')+'><summary><i>'+d.g+'</i><b>'+esc(d.b)+'</b>'+(o?'<small>bugün</small>':'')+'</summary>'+duaHtml(d,1)+(d.not?'<div class="kn" style="color:var(--ink2)">'+esc(d.not)+'</div>':'')+'</details>'}).join('')+'</div><div class="kart"><h2>Üç aylar duaları</h2></div>'}
+function dualarCiz(){var E=$('#t-dualar'),b=bugun(),G=gunBul(b);E.innerHTML='<p class="alt">Arapça metin, okunuş, meâl ve kaynak. Sayaçlı dualar bugünün listesine işlenir.</p>'+recepListe(G)+D.dualar.map(function(d){var h=duaHtml(d);
     if(SAYK[d.k]&&G){var x=+al(b,SAYK[d.k])||0;h=h.replace(/<\/div>$/,'<div class="sayG"><button data-sy="'+SAYK[d.k]+'">+1 say</button><span>'+x+'</span></div></div>')}return h}).join('');
   $$('[data-sy]',E).forEach(function(bt){bt.onclick=function(){var k=bt.dataset.sy,v=(+al(b,k)||0)+1;set(b,k,v);titre();bt.nextSibling.textContent=v}})}
 /* BİLGİ */
@@ -276,6 +292,6 @@ function sekme(t){$$('#sk button').forEach(function(b){b.classList.toggle('on',b
 $$('#sk button').forEach(function(b){b.onclick=function(){sekme(b.dataset.t)}});
 $('#paylasB').onclick=function(){var b=bugun(),G=gunBul(b),m='Üç Aylar'+(G?' · '+G.h+' '+AYAD[G.a]:'')+'\n“Allahım! Recep ve Şaban’ı bize mübarek kıl, bizi Ramazan’a ulaştır.”\n— el-Mihrâb';
   if(navigator.share)navigator.share({text:m}).catch(function(){});else{try{navigator.clipboard.writeText(m);toast('Kopyalandı')}catch(e){}}};
-fetch('data/ucaylar.json?v=1').then(function(r){return r.json()}).then(function(d){D=d;S=sezonBul();gunleriKur();Y=U[S.hy]||{g:{},gece:{},ayar:{},sevval:[]};Y.g=Y.g||{};Y.gece=Y.gece||{};Y.ayar=Y.ayar||{};
+fetch('data/ucaylar.json?v=2').then(function(r){return r.json()}).then(function(d){D=d;S=sezonBul();gunleriKur();Y=U[S.hy]||{g:{},gece:{},ayar:{},sevval:[]};Y.g=Y.g||{};Y.gece=Y.gece||{};Y.ayar=Y.ayar||{};
   baslik();var t=(location.hash||'').slice(1);sekme(['takvim','geceler','dualar','bilgi'].indexOf(t)>=0?t:'bugun')}).catch(function(){$('#t-bugun').innerHTML='<p class="bos">İçerik yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'});
 </script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script></body></html>
