@@ -16,7 +16,10 @@ def ky(s): return f'<p class="ky">{e(s)}</p>' if s else ''
 def p(s, bas=None): return f'<p>{"<b>"+e(bas)+"</b> " if bas else ""}{e(s)}</p>'
 
 def hitap(x):
-    return f'<p class="vz-ozet">{e(x["hitap"])}</p>' if x.get('hitap') else ''
+    n = (x.get('nasihat') or x.get('hitap') or '').strip()
+    if not n:
+        raise SystemExit(f'HATA: nasihat paragrafı boş -> {x.get("ref", "?")}')
+    return f'<p class="vz-ozet">{e(n)}</p>'
 
 def gecis(x):
     return f'<p>{e(x["gecis"])}</p>' if x.get('gecis') else ''
@@ -30,7 +33,7 @@ def hadis(h, n):
     t = f'<h3>{["Birinci","İkinci","Üçüncü","Dördüncü","Beşinci","Altıncı"][n]} Hadis</h3>'
     t += gecis(h) + ar(h['ar']) + mt(h['meal']) + ky(h['ref'])
     bas = 'Sebeb-i vürûd ve şerh.' if h.get('sebeb') else 'Şerh.'
-    t += p(h['serh'], bas) + ky(h.get('sky', ''))
+    if h.get('serh'): t += p(h['serh'], bas) + ky(h.get('sky', ''))
     return t + hitap(h)
 
 def beyitler(f, sinif='fa'):
@@ -96,6 +99,10 @@ def yukle():
     except ImportError:
         EK = {}
     try:
+        from ders import DERS, EK2
+    except ImportError:
+        DERS, EK2 = {}, {}
+    try:
         from gecis import GE
     except ImportError:
         GE = {}
@@ -106,13 +113,17 @@ def yukle():
         x = dict(EK.get(v['id'], {}))
         kisalt(v, x.pop('kisalt', {}))
         v.update(x)
+        for k, y in EK2.get(v['id'], {}).items():
+            v[k] = (v.get(k) or []) + y if k == 'soz' else y
+        if v['id'] in DERS: v['dersler'] = DERS[v['id']]
+        if not 5 <= len(v.get('dersler') or []) <= 8:
+            print('UYARI: dersler 5-8 madde değil ->', v['id'])
     return L
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    liste = [dict(id='dua', b='Dua: Kulun Rabbine Açılan Kapı', ozet='Allah dua edene yakındır; hiçbir dua karşılıksız kalmaz. Acelecilik, ümitsizlik ve haram lokma duanın önündeki perdelerdir.',
-                  etiket=['dua', 'duâ', 'niyaz', 'yakarış', 'münacat'])]
-    for i, v in enumerate(yukle(), start=2):
+    liste = []
+    for i, v in enumerate(yukle(), start=1):
         with open(os.path.join(OUT, v['id'] + '.html'), 'w', encoding='utf-8') as f: f.write(vaaz(v, i))
         liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket']))
     with open(os.path.join(OUT, 'liste.json'), 'w', encoding='utf-8') as f:
