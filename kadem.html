@@ -291,7 +291,8 @@ html[data-tema] .sayilar div:nth-child(3){background:color-mix(in srgb,var(--mut
 .dkart.cozuldu .dno{background:var(--ok);color:#fff}
 .dkart .dbilgi{flex:1;min-width:0}.dkart b{display:block;font:800 16px var(--sans)}.dkart small{display:block;color:var(--muted);font-size:12.5px;line-height:1.4;margin-top:2px}
 .dkart .dsonuc{margin-top:6px;font-size:13px}.dkart .dsonuc a{color:var(--acc);font-weight:700;text-decoration:none}.dkart .dsonuc .cubuk{margin-top:4px;height:5px}
-.dkart .btn{flex:none;min-width:84px}.dkart.kilitli{opacity:.75}
+.dkart .btn{flex:none;min-width:84px}.dzor{display:inline-block;font:700 11px var(--sans);padding:2px 7px;border-radius:10px;margin-top:3px}.dzor.z3{background:#fde2e1;color:#b42318}.dzor.z2{background:#fef0c7;color:#b54708}.dzor.z1{background:#e0f2fe;color:#026aa2}
+.km-dn{margin:14px 0 8px}.km-dn h2{margin:0 0 8px}.km-dn .l{display:flex;flex-wrap:wrap;gap:8px}.km-dn a{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1.5px solid var(--r,var(--acc));border-radius:10px;padding:9px 12px;background:var(--kagit);font:700 14px var(--sans)}.km-dn a small{font-weight:400;color:var(--muted);font-size:12px}.km-dn a.bas{background:color-mix(in srgb,var(--r) 12%,var(--kagit))}.dkart.kilitli{opacity:.75}
 html[data-tema] .dkart{border-radius:16px;box-shadow:var(--t-golge)}html[data-tema=b] .dkart{border-color:transparent}
 /* Tema renkleri ortak tema.css dosyasından gelir (Gece Mavisi a, Sabah Ferahlığı b). */
 html[data-tema] body{padding-bottom:96px}
@@ -592,6 +593,8 @@ function liste(){
    var h='<div class="ust-etiket">el-Mihrâb · Sınav hazırlığı</div><h1>Kadem</h1><p class="lead">Diyanet’in '+S.length+' sınavı ve ortak dersleri için konu anlatımı, açıklamalı test ve deneme. Sınavını seç, kaldığın yerden devam et.</p>'+
     (UCRETSIZ?(destekGoster()?destekH(true):''):'');
    if(son){var b=bilg[son.s.id];h+='<a class="km-devam" style="--r:'+e(son.s.renk)+'" href="#s='+e(son.s.id)+'"><span class="et">Kaldığın yer · '+e(son.s.ad)+'</span><b>'+e(son.x.ad)+'</b><span class="cubuk"><i style="width:'+b.yz+'%"></i></span><span class="alt"><span>'+b.biten+' / '+b.k+' konu'+(b.b?' · '+b.b+' tekrar bekliyor':'')+'</span><em>Devam et ›</em></span></a>'}
+   var DS=S.filter(function(s){return bilg[s.id].d}).sort(function(a,b){return(b.id==='mbsts')-(a.id==='mbsts')||bilg[b.id].d-bilg[a.id].d});
+   if(DS.length)h+='<section class="km-dn"><h2>Denemeler</h2><div class="l">'+DS.map(function(s,i){return'<a class="'+(i?'':'bas')+'" style="--r:'+e(s.renk)+'" href="#s='+e(s.id)+'&t=denemeler">'+e(s.ad)+'<small>'+bilg[s.id].d+' tam deneme</small></a>'}).join('')+'</div></section>';
    h+='<div class="km-ara"><input type="search" id="kmAra" placeholder="Sınav ara: müftülük, vaizlik, DHBT…" autocomplete="off" aria-label="Sınav ara"></div>';
    h+='<nav class="km-sek" aria-label="Kategoriler">'+G.map(function(g){return'<a href="#" data-g="'+e(g.id)+'">'+e(g.ad)+'</a>'}).join('')+'</nav>';
    G.forEach(function(g){var SS=S.filter(function(s){return s.grup===g.id});
@@ -658,6 +661,7 @@ function sinavSayfa(S,V){
  h+='<div class="genel"><span>Genel ilerleme · '+biten+' konu bitti'+(yarim?', '+yarim+' yarıda':'')+'</span><span>%'+gy+'</span></div><div class="cubuk"><i style="width:'+gy+'%"></i></div>';
  if(A)h+='<a class="bugunkart" href="'+ad+'&t=deneme&devam=1"><span class="ust-etiket">Yarım kalan deneme</span><b>'+e(A.ad||'Deneme')+'</b><small>'+Object.keys(A.c).length+' / '+A.s.length+' cevaplı · kaldığın yerden devam et</small></a>';
  else h+='<div class="yolkart"><span class="ust-etiket">'+(B.x?'Sıradaki adım':'Bugünün işi')+'</span><b>'+e(B.t)+'</b><small>'+e(B.m)+'</small>'+(B.x?'<div>'+noktalar(B.n)+'</div><div class="adimserit">'+ADIM.map(function(a,i){return'<span class="'+(i<B.n?'t':i===B.n?'s':'')+'">'+(i<B.n?'✓ ':'')+a+'</span>'}).join('')+'</div>':'')+'<a class="btn" href="'+e(B.a)+'">'+e(B.dg||'Başla')+' ›</a></div>';
+ if(D&&V.denemeler.length)h+='<a class="bugunkart" href="'+ad+'&t=denemeler"><span class="ust-etiket">Denemeler</span><b>'+V.denemeler.length+' tam deneme · en zordan başla</b><small>'+D.soru+' soru · '+D.dakika+' dakika · gerçek sınav biçimi'+(G.length?' · son: '+yuvarla(net(G[G.length-1]))+' / '+G[G.length-1].n:'')+'</small></a>';
  var sk=B.x||null,acik=sk?sk.ders:null;
  if(!acik){var ilk=k.filter(function(x){return o['p.'+S.id+'.'+x.id]==null})[0];acik=ilk?ilk.ders:null}
  h+='<h2>Yol haritası <em>4 adım</em></h2><div class="konular">';
@@ -825,11 +829,12 @@ function denemelerSayfa(S,V){
  var h=sayfaBas(S.ad,'Denemeler','Gerçek sınav biçiminde: '+D.soru+' soru, '+D.dakika+' dakika. '+(D.yanlisGoturur?'Dört yanlış bir doğruyu götürür.':'Yanlışlar doğruları götürmez.')+' Sayfa kapansa da deneme kaldığı yerden sürer.',[[V.denemeler.length,'tam deneme'],[G.length,'çözülen'],[ort,'son 5 ortalama']]);
  if(A)h+='<div class="dugmeler"><button class="btn" id="yarim">Yarım kalan denemeye dön · '+e(A.ad||'')+'</button></div>';
  if(V.denemeler.length){var biten=V.denemeler.filter(function(x){return son(function(r){return r.ref===x.id})}).length;
-  h+='<h2>Tam denemeler <em>'+biten+' / '+V.denemeler.length+' çözüldü</em></h2><div class="dkartlar">';
-  V.denemeler.forEach(function(x,i){var g=son(function(r){return r.ref===x.id}),yz=g?Math.round(100*net(g)/(g.n||x.sorular.length||1)):0,
+  h+='<h2>Tam denemeler <em>'+biten+' / '+V.denemeler.length+' çözüldü · en zordan kolaya</em></h2><div class="dkartlar">';
+  var ZD=V.denemeler.map(function(x){var q=x.sorular||[];return{x:x,z:q.length?q.reduce(function(a,y){return a+(+y.z||2)},0)/q.length:0}}).sort(function(a,b){return b.z-a.z});
+  ZD.forEach(function(Y,i){var x=Y.x,zt=Y.z>=2.7?'Zor':Y.z>=2.3?'Orta-zor':Y.z?'Orta':'',g=son(function(r){return r.ref===x.id}),yz=g?Math.round(100*net(g)/(g.n||x.sorular.length||1)):0,
     ac=(x.aciklama||'').split(' · ').filter(function(t){return!/^\d+ soru$/.test(t)});
    h+='<div class="dkart'+(g?' cozuldu':'')+(x._kilit?' kilitli':'')+'"><span class="dno">'+(i+1)+'</span><div class="dbilgi"><b>'+e(x.ad)+'</b>'+
-    '<small>'+(x._kilit?'🔒 Şifreyle açılır':e(ac.join(' · ')))+'</small>'+
+    (zt?'<span class="dzor z'+(Y.z>=2.7?3:Y.z>=2.3?2:1)+'">'+(i===0?'En zor · ':'')+zt+'</span>':'')+'<small>'+(x._kilit?'🔒 Şifreyle açılır':e(ac.join(' · ')))+'</small>'+
     (g?'<div class="dsonuc"><a href="#s='+e(S.id)+'&t=sonuc&r='+g.t+'">Son: '+yuvarla(net(g))+' '+(g.yg?'net':'doğru')+' / '+g.n+'</a><div class="cubuk"><i style="width:'+Math.max(0,yz)+'%"></i></div></div>':'')+
     '</div><button class="btn kucuk'+(g?' ik':'')+'" data-d="'+e(x.id)+'">'+(x._kilit?'🔒':g?'Yeniden':'Başla')+'</button></div>'});
   h+='</div><p class="kucukyazi">Tam denemelerin soruları konu testlerinde yoktur; her biri resmî ders dağılımına göre ayrı yazılmıştır.</p>'}
