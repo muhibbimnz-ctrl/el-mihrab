@@ -1,5 +1,5 @@
 # Selîka (Arapça) ünite denetimi ve yazımı. Farsça denetimin (tools/farsca/denetle.py) Arapça uyarlaması.
-# Biçim: her Arapça cümle [arapça, okunuş, türkçe]. Okunuş yalnız Elifbâ ve A1'de dolu; A2'den sonra "" olmalı.
+# Biçim: her Arapça cümle [arapça, okunuş, türkçe]. Okunuş Elifbâ–B1 arasında dolu; B2'den sonra "" olmalı.
 #  giris.cumleler [ar,ok,tr] · gramer.ornekler [ar,ok,tr] · gramer.kartlar [ar,tr,seslendirilecek]
 #  bosluk {s,c,d,tr} · secim {c,d,neden,tr} · diyaloglar[].satirlar [kişi,ar,ok,tr] · esle [ar,ar]
 #  okuma {baslik,baslikTr,paragraflar[[ar,tr]],sorular[{s,tr,c,d}]} · kur [{tr,parca,sahte}]
@@ -19,7 +19,7 @@ OLCU = {"e": (90, 230, 45, 8, 1), "a1": (330, 450, 70, 12, 2), "a2": (380, 500, 
         "b2": (470, 620, 150, 14, 2), "b2p": (500, 650, 170, 14, 2), "c1": (520, 700, 190, 14, 2), "c2": (550, 750, 210, 14, 2)}
 # 2026-12-09: kullanıcı isteğiyle A1'den itibaren hikâye uzunluğu Farsça ünitelerle aynı tutuldu (kısa olmasın).
 # Not: Arapça kelime zamir, harf-i cer ve bağlaç eklerini bünyesinde taşır; aynı içerik Farsçadan ~%30 daha az "kelime" sayılır.
-OKUNUSLU = ("e", "a1")
+OKUNUSLU = ("e", "a1", "a2", "b1")  # 2026-12-09: kullanıcı isteğiyle okunuş B1 sonuna kadar
 SERBEST = {"لا", "ال", "لل", "الله"}  # harf/yazım gösterimi için harekesiz bırakılabilir
 HAREKELI = ("e", "a1", "a2", "b1")
 ONEK = ["وَال", "فَال", "بِال", "كَال", "وَلِل", "لِل", "ال", "وَسَ", "فَسَ", "وَبِ", "وَلِ", "فَلِ", "فَبِ", "وَكَ", "وَ", "فَ", "بِ", "لِ", "كَ", "سَ"]
