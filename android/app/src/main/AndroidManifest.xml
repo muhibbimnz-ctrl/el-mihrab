@@ -19,6 +19,8 @@
             <meta-data android:name="android.support.customtabs.trusted.FALLBACK_STRATEGY" android:value="webview" />
             <!-- Ekran yönü: “any” = cihaz sensörüne göre döner (tablet yan çevrilince yatay olur). Uygulama içinden Ayarlar › Ekran yönü ile sabitlenebilir. -->
             <meta-data android:name="android.support.customtabs.trusted.SCREEN_ORIENTATION" android:value="any" />
+            <!-- Uzun basınca çıkan bölüm kısayolları -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -44,6 +46,17 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="elmihrab" android:host="vakit" />
+            </intent-filter>
+        </activity>
+        <!-- Bölüm sayfasındaki "Ana ekrana ekle" düğmesi buraya gelir: elmihrab://kisayol?b=medrese
+             Görünmez; o bölümü kendi adı ve ikonuyla ana ekrana ekletir (Android 8+) ve kapanır. -->
+        <activity android:name=".KisayolActivity" android:exported="true" android:excludeFromRecents="true"
+            android:taskAffinity="" android:noHistory="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="elmihrab" android:host="kisayol" />
             </intent-filter>
         </activity>
         <receiver android:name=".VakitAlici" android:exported="false">

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- el-Mihrâb ikonuna uzun basınca çıkan bölümler (Android 7.1+). Çoğu telefon ilk 4'ünü gösterir; sıra önem sırasıdır.
+     Her kısayol LauncherActivity'yi bölümün adresiyle açar: TWA o adresi doğrudan açar, ana sayfadan geçmez.
+     ?k=uzun: sayfa, uzun basma menüsünden açıldığını bilir (kisayol.js). -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="medrese"
+        android:enabled="true"
+        android:icon="@drawable/ks_medrese"
+        android:shortcutShortLabel="@string/ksMedrese"
+        android:shortcutLongLabel="@string/ksMedreseUzun">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.elmihrab.quran"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/medrese.html?k=uzun" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+</shortcuts>

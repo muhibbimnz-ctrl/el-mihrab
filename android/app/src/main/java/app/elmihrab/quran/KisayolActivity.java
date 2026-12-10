@@ -1,0 +1,73 @@
+package app.elmihrab.quran;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.pm.ShortcutInfo;
+import android.content.pm.ShortcutManager;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.drawable.Icon;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.widget.Toast;
+
+/** Bölüm sayfasındaki "Ana ekrana ekle" düğmesi buraya şu bağlantıyla gelir:
+ *  intent://kisayol?b=medrese#Intent;scheme=elmihrab;package=app.elmihrab.quran;end
+ *  Görünmez; ShortcutManager.requestPinShortcut ile bölümü kendi adı ve ikonuyla ana ekrana ekletir ve kapanır.
+ *  Ana ekrandaki kısayol, LauncherActivity'yi bölümün adresiyle (…?k=ana) açar; TWA o sayfayı doğrudan açar. */
+public class KisayolActivity extends Activity {
+    static final String SITE = "https://muhibbimnz-ctrl.github.io/el-mihrab/";
+
+    /** b → { sayfa, kısa ad, uzun ad, ikon (tam zemin, 108dp), kimlik } */
+    private static Object[] bolum(String b) {
+        if ("medrese".equals(b))
+            return new Object[]{"medrese.html", R.string.ksMedrese, R.string.ksMedreseUzun, R.drawable.ks_medrese_zemin};
+        return null;
+    }
+
+    @Override
+    protected void onCreate(Bundle s) {
+        super.onCreate(s);
+        try { calis(); } catch (Exception e) {
+            Toast.makeText(this, "Kısayol eklenemedi. Uzun basma menüsünden açabilirsiniz.", Toast.LENGTH_LONG).show();
+        }
+        finish();
+    }
+
+    private void calis() {
+        Uri u = getIntent() != null ? getIntent().getData() : null;
+        if (u == null || !"kisayol".equals(u.getHost())) return;
+        String b = u.getQueryParameter("b");
+        Object[] d = bolum(b);
+        if (d == null) return;
+        String ad = getString((Integer) d[1]);
+        if (Build.VERSION.SDK_INT < 26) {
+            Toast.makeText(this, "Bu özellik Android 8 ve sonrasında var. el-Mihrâb ikonuna uzun basarak " + "bu bölümü açabilirsiniz.", Toast.LENGTH_LONG).show();
+            return;
+        }
+        ShortcutManager sm = getSystemService(ShortcutManager.class);
+        if (sm == null || !sm.isRequestPinShortcutSupported()) {
+            Toast.makeText(this, "Telefonunuzun ana ekranı kısayol eklemeyi desteklemiyor. el-Mihrâb ikonuna uzun basarak " + "bu bölümü açabilirsiniz.", Toast.LENGTH_LONG).show();
+            return;
+        }
+        String id = "ana_" + b;
+        for (ShortcutInfo k : sm.getPinnedShortcuts()) {
+            if (id.equals(k.getId()) && k.isEnabled()) {
+                Toast.makeText(this, ad + " zaten ana ekranda", Toast.LENGTH_SHORT).show();
+                return;
+            }
+        }
+        Intent ac = new Intent(Intent.ACTION_VIEW, Uri.parse(SITE + d[0] + "?k=ana"));
+        ac.setClassName(getPackageName(), "com.google.androidbrowserhelper.trusted.LauncherActivity");
+        ac.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        Bitmap bmp = BitmapFactory.decodeResource(getResources(), (Integer) d[3]);
+        ShortcutInfo k = new ShortcutInfo.Builder(this, id)
+                .setShortLabel(ad)
+                .setLongLabel(getString((Integer) d[2]))
+                .setIcon(Icon.createWithAdaptiveBitmap(bmp))
+                .setIntent(ac)
+                .build();
+        sm.requestPinShortcut(k, null);
+    }
+}
