@@ -24,13 +24,15 @@ public class KisayolActivity extends Activity {
         if ("medrese".equals(b))
             return new Object[]{"medrese.html?k=ana", R.string.ksMedrese, R.string.ksMedreseUzun, R.drawable.ks_medrese_zemin};
         if ("diraset".equals(b))
-            return new Object[]{"?k=ana#dirase", R.string.ksDiraset, R.string.ksDirasetUzun, R.drawable.ks_diraset_zemin};
+            return new Object[]{"?k=ana&b=diraset#dirase", R.string.ksDiraset, R.string.ksDirasetUzun, R.drawable.ks_diraset_zemin};
         if ("kadem".equals(b))
             return new Object[]{"kadem.html?k=ana", R.string.ksKadem, R.string.ksKademUzun, R.drawable.ks_kadem_zemin};
         if ("diller".equals(b))
             return new Object[]{"diller.html?k=ana", R.string.ksDiller, R.string.ksDillerUzun, R.drawable.ks_diller_zemin};
-        if ("ucaylar".equals(b))
-            return new Object[]{"ucaylar.html?k=ana", R.string.ksUcaylar, R.string.ksUcaylarUzun, R.drawable.ks_ucaylar_zemin};
+        if ("namaz".equals(b))
+            return new Object[]{"?k=ana&b=namaz#namaz", R.string.ksNamaz, R.string.ksNamazUzun, R.drawable.ks_namaz_zemin};
+        if ("ihtisas".equals(b))
+            return new Object[]{"ihtisas.html?k=ana", R.string.ksIhtisas, R.string.ksIhtisasUzun, R.drawable.ks_ihtisas_zemin};
         return null;
     }
 

@@ -55,7 +55,7 @@
       "name": "Dirâset",
       "short_name": "Dirâset",
       "description": "Kur'an Dirâsesi: tefsir, i'râb, belâgat",
-      "url": "./?k=uzun#dirase",
+      "url": "./?k=uzun&b=diraset#dirase",
       "icons": [
         {
           "src": "img/ks/diraset-96.png",
@@ -106,18 +106,36 @@
       ]
     },
     {
-      "name": "Üç Aylar",
-      "short_name": "Üç Aylar",
-      "description": "Recep, Şaban ve Ramazan takibi",
-      "url": "./ucaylar.html?k=uzun",
+      "name": "Namaz",
+      "short_name": "Namaz",
+      "description": "Namaz vakitleri, kıble, kaza, hatim ve tesbihat",
+      "url": "./?k=uzun&b=namaz#namaz",
       "icons": [
         {
-          "src": "img/ks/ucaylar-96.png",
+          "src": "img/ks/namaz-96.png",
           "sizes": "96x96",
           "type": "image/png"
         },
         {
-          "src": "img/ks/ucaylar-192.png",
+          "src": "img/ks/namaz-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "İhtisas",
+      "short_name": "İhtisas",
+      "description": "İhtisas çalışmaları",
+      "url": "./ihtisas.html?k=uzun",
+      "icons": [
+        {
+          "src": "img/ks/ihtisas-96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        },
+        {
+          "src": "img/ks/ihtisas-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }

@@ -1,6 +1,6 @@
 /* el-Mihrâb — bölüm sayfalarındaki "Ana ekrana ekle" düğmesi.
    Sayfa şöyle yükler: <script src="kisayol.js?v=1" data-b="medrese" data-ana="^#?/?$" defer></script>
-     data-b   : bölüm (medrese | diraset | kadem | diller | ucaylar)
+     data-b   : bölüm (medrese | diraset | kadem | diller | namaz | ihtisas)
      data-ana : düğmenin görüneceği görünüm (location.hash için düzenli ifade); yoksa her yerde görünür.
      data-kosul : (isteğe bağlı) window'daki bir işlevin adı; true dönerse görünür (ör. index.html'de Dirâset ekranı). Saniyede bir bakılır.
      data-tarayici="0" : tarayıcı yükleme yolu kapalı (sayfanın manifesti bütün uygulamanınsa; ör. index.html).
@@ -17,7 +17,7 @@
 var S = document.currentScript, B = S && S.getAttribute('data-b');
 if (!B) return;
 var ANA = S.getAttribute('data-ana'), anaRe = ANA ? new RegExp(ANA) : null, KOSUL = S.getAttribute('data-kosul'), TARAYICI = S.getAttribute('data-tarayici') !== '0';
-var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', ucaylar: 'Üç Aylar' };
+var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', namaz: 'Namaz', ihtisas: 'İhtisas' };
 var ad = AD[B] || 'Bu bölüm';
 var PAKET = 'app.elmihrab.quran';
 function lg(k) { try { return localStorage.getItem(k) } catch (e) { return null } }
@@ -26,10 +26,14 @@ function sg(k) { try { return sessionStorage.getItem(k) } catch (e) { return nul
 function sy(k, v) { try { sessionStorage.setItem(k, v) } catch (e) {} }
 
 /* Adresteki k= ve kisayol= parametrelerini oku, sonra adresten sil (sayfanın kendi parametrelerine dokunmadan) */
-var q = new URLSearchParams(location.search), k = q.get('k'), eski = q.get('kisayol') === 'eski';
-if (k || q.has('kisayol')) {
-  if (k === 'ana') ly('mihrab.ks.' + B, '1');
-  q.delete('k'); q.delete('kisayol');
+/* Aynı sayfada birden çok düğme olabilir (index.html: Namaz, Dirâset); adres bir kez okunur, ortak saklanır. ?b= kısayolun bölümü. */
+var KQ = window.mihrabKsQ;
+if (!KQ) { var q0 = new URLSearchParams(location.search); KQ = window.mihrabKsQ = { k: q0.get('k'), b: q0.get('b'), eski: q0.get('kisayol') === 'eski' } }
+var q = new URLSearchParams(location.search), k = KQ.k, eski = KQ.eski && !KQ.uyarildi;
+if (eski) KQ.uyarildi = 1;
+if (k === 'ana' && (KQ.b || B) === B) ly('mihrab.ks.' + B, '1');
+if (q.has('k') || q.has('kisayol')) {
+  q.delete('k'); q.delete('kisayol'); if (KQ.b) q.delete('b');
   var qs = q.toString().replace(/=(&|$)/g, '$1');
   try { history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : '') + location.hash) } catch (e) {}
 }

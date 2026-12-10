@@ -26,7 +26,7 @@
             android:action="android.intent.action.MAIN"
             android:targetPackage="app.elmihrab.quran"
             android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
-            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/?k=uzun#dirase" />
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/?k=uzun&amp;b=diraset#dirase" />
         <categories android:name="android.intent.category.LAUNCHER" />
     </shortcut>
     <shortcut
@@ -56,16 +56,29 @@
         <categories android:name="android.intent.category.LAUNCHER" />
     </shortcut>
     <shortcut
-        android:shortcutId="ucaylar"
+        android:shortcutId="namaz"
         android:enabled="true"
-        android:icon="@drawable/ks_ucaylar"
-        android:shortcutShortLabel="@string/ksUcaylar"
-        android:shortcutLongLabel="@string/ksUcaylarUzun">
+        android:icon="@drawable/ks_namaz"
+        android:shortcutShortLabel="@string/ksNamaz"
+        android:shortcutLongLabel="@string/ksNamazUzun">
         <intent
             android:action="android.intent.action.MAIN"
             android:targetPackage="app.elmihrab.quran"
             android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
-            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/ucaylar.html?k=uzun" />
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/?k=uzun&amp;b=namaz#namaz" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="ihtisas"
+        android:enabled="true"
+        android:icon="@drawable/ks_ihtisas"
+        android:shortcutShortLabel="@string/ksIhtisas"
+        android:shortcutLongLabel="@string/ksIhtisasUzun">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.elmihrab.quran"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/ihtisas.html?k=uzun" />
         <categories android:name="android.intent.category.LAUNCHER" />
     </shortcut>
 </shortcuts>
