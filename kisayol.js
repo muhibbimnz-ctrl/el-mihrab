@@ -2,6 +2,8 @@
    Sayfa şöyle yükler: <script src="kisayol.js?v=1" data-b="medrese" data-ana="^#?/?$" defer></script>
      data-b   : bölüm (medrese | diraset | kadem | diller | ucaylar)
      data-ana : düğmenin görüneceği görünüm (location.hash için düzenli ifade); yoksa her yerde görünür.
+     data-kosul : (isteğe bağlı) window'daki bir işlevin adı; true dönerse görünür (ör. index.html'de Dirâset ekranı). Saniyede bir bakılır.
+     data-tarayici="0" : tarayıcı yükleme yolu kapalı (sayfanın manifesti bütün uygulamanınsa; ör. index.html).
    Üç yol:
      - Android uygulaması (TWA): intent://kisayol?b=…  → KisayolActivity, ShortcutManager.requestPinShortcut.
        Uygulama eskiyse (etkinlik yoksa) Chrome ?kisayol=eski adresine döner, "güncelleyin" uyarısı çıkar.
@@ -14,7 +16,7 @@
 'use strict';
 var S = document.currentScript, B = S && S.getAttribute('data-b');
 if (!B) return;
-var ANA = S.getAttribute('data-ana'), anaRe = ANA ? new RegExp(ANA) : null;
+var ANA = S.getAttribute('data-ana'), anaRe = ANA ? new RegExp(ANA) : null, KOSUL = S.getAttribute('data-kosul'), TARAYICI = S.getAttribute('data-tarayici') !== '0';
 var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', ucaylar: 'Üç Aylar' };
 var ad = AD[B] || 'Bu bölüm';
 var PAKET = 'app.elmihrab.quran';
@@ -74,10 +76,10 @@ var yol = null, istem = null;
 if (eklendi()) yol = null;
 else if (twa) yol = (androidSurum && +androidSurum < 8) ? null : 'android';
 else if (standalone) yol = null;
-else if (ios) yol = 'ios';
+else if (ios) yol = TARAYICI ? 'ios' : null;
 /* tarayıcı: yalnız tarayıcı "yüklenebilir" derse (beforeinstallprompt) */
 addEventListener('beforeinstallprompt', function (e) {
-  if (twa || ios || eklendi()) return;
+  if (twa || ios || !TARAYICI || eklendi()) return;
   e.preventDefault(); istem = e; yol = 'tarayici'; guncelle();
 });
 addEventListener('appinstalled', function () { if (yol === 'tarayici') { ly('mihrab.ks.' + B, '1'); guncelle() } });
@@ -86,9 +88,29 @@ var ikon = 'img/ks/' + B + '-96.png';
 var d = document.createElement('div'); d.className = 'ks-d'; d.setAttribute('role', 'group'); d.setAttribute('aria-label', 'Ana ekrana ekle');
 d.innerHTML = '<button type="button" class="ks-b"><img alt="" src="' + ikon + '"><span>Ana ekrana ekle</span></button><button type="button" class="ks-x" aria-label="Bu düğmeyi gizle" title="Gizle">×</button>';
 var hazir = false;
+/* Altta sabit bir çubuk (sekme çubuğu, çalma çubuğu) varsa düğme onun üstüne çıkar */
+function altBosluk() {
+  var h = innerHeight, en = 0, gor = [];
+  [[12, h - 4], [innerWidth / 2, h - 4], [innerWidth - 12, h - 4]].forEach(function (n) {
+    (document.elementsFromPoint ? document.elementsFromPoint(n[0], n[1]) : []).forEach(function (e) {
+      for (var x = e; x && x !== document.body && x !== document.documentElement; x = x.parentElement) {
+        if (x === d || gor.indexOf(x) >= 0) break;
+        var cs = getComputedStyle(x);
+        if (cs.position === 'fixed' || cs.position === 'sticky') {
+          gor.push(x); var r = x.getBoundingClientRect();
+          if (r.height > 0 && r.height < h * 0.4 && r.bottom >= h - 6 && r.width > innerWidth * 0.5) en = Math.max(en, h - r.top);
+          break;
+        }
+      }
+    });
+  });
+  return en;
+}
+function kosul() { if (!KOSUL) return true; try { return !!window[KOSUL]() } catch (e) { return false } }
 function guncelle() {
   if (!hazir) return;
-  var goster = !!yol && !eklendi() && !gizli() && (!anaRe || anaRe.test(location.hash || '')) && !document.querySelector('.nsl-k');
+  var goster = !!yol && !eklendi() && !gizli() && (!anaRe || anaRe.test(location.hash || '')) && kosul() && !document.querySelector('.nsl-k');
+  if (goster) { var a = altBosluk(); d.style.bottom = a ? 'calc(' + Math.round(a + 10) + 'px)' : '' }
   d.classList.toggle('ks-on', goster);
   d.setAttribute('aria-hidden', goster ? 'false' : 'true');
   d.querySelectorAll('button').forEach(function (b) { b.tabIndex = goster ? 0 : -1 });
@@ -125,6 +147,7 @@ function bas() {
   document.body.appendChild(d); hazir = true;
   setTimeout(guncelle, 1200);
   addEventListener('hashchange', guncelle);
+  setInterval(guncelle, KOSUL ? 1000 : 2500);
   /* "Nasıl çalışılır" tanıtımı kapanınca düğme görünsün */
   try { new MutationObserver(guncelle).observe(document.body, { childList: true }) } catch (e) {}
 }

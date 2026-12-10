@@ -16,4 +16,56 @@
             android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/medrese.html?k=uzun" />
         <categories android:name="android.intent.category.LAUNCHER" />
     </shortcut>
+    <shortcut
+        android:shortcutId="diraset"
+        android:enabled="true"
+        android:icon="@drawable/ks_diraset"
+        android:shortcutShortLabel="@string/ksDiraset"
+        android:shortcutLongLabel="@string/ksDirasetUzun">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.elmihrab.quran"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/?k=uzun#dirase" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="kadem"
+        android:enabled="true"
+        android:icon="@drawable/ks_kadem"
+        android:shortcutShortLabel="@string/ksKadem"
+        android:shortcutLongLabel="@string/ksKademUzun">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.elmihrab.quran"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/kadem.html?k=uzun" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="diller"
+        android:enabled="true"
+        android:icon="@drawable/ks_diller"
+        android:shortcutShortLabel="@string/ksDiller"
+        android:shortcutLongLabel="@string/ksDillerUzun">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.elmihrab.quran"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/diller.html?k=uzun" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="ucaylar"
+        android:enabled="true"
+        android:icon="@drawable/ks_ucaylar"
+        android:shortcutShortLabel="@string/ksUcaylar"
+        android:shortcutLongLabel="@string/ksUcaylarUzun">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.elmihrab.quran"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://muhibbimnz-ctrl.github.io/el-mihrab/ucaylar.html?k=uzun" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
 </shortcuts>

@@ -1,0 +1,36 @@
+{
+  "id": "./kisayol/diller",
+  "name": "Diller — el-Mihrâb",
+  "short_name": "Diller",
+  "description": "Arapça, Farsça, İngilizce ve ALES",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./diller.html?k=ana",
+  "scope": "./diller",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3ead4",
+  "theme_color": "#0e5a43",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "img/ks/diller-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/diller-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/diller-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

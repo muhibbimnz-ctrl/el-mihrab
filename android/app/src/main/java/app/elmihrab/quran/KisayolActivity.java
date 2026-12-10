@@ -22,7 +22,15 @@ public class KisayolActivity extends Activity {
     /** b → { sayfa, kısa ad, uzun ad, ikon (tam zemin, 108dp), kimlik } */
     private static Object[] bolum(String b) {
         if ("medrese".equals(b))
-            return new Object[]{"medrese.html", R.string.ksMedrese, R.string.ksMedreseUzun, R.drawable.ks_medrese_zemin};
+            return new Object[]{"medrese.html?k=ana", R.string.ksMedrese, R.string.ksMedreseUzun, R.drawable.ks_medrese_zemin};
+        if ("diraset".equals(b))
+            return new Object[]{"?k=ana#dirase", R.string.ksDiraset, R.string.ksDirasetUzun, R.drawable.ks_diraset_zemin};
+        if ("kadem".equals(b))
+            return new Object[]{"kadem.html?k=ana", R.string.ksKadem, R.string.ksKademUzun, R.drawable.ks_kadem_zemin};
+        if ("diller".equals(b))
+            return new Object[]{"diller.html?k=ana", R.string.ksDiller, R.string.ksDillerUzun, R.drawable.ks_diller_zemin};
+        if ("ucaylar".equals(b))
+            return new Object[]{"ucaylar.html?k=ana", R.string.ksUcaylar, R.string.ksUcaylarUzun, R.drawable.ks_ucaylar_zemin};
         return null;
     }
 
@@ -58,7 +66,7 @@ public class KisayolActivity extends Activity {
                 return;
             }
         }
-        Intent ac = new Intent(Intent.ACTION_VIEW, Uri.parse(SITE + d[0] + "?k=ana"));
+        Intent ac = new Intent(Intent.ACTION_VIEW, Uri.parse(SITE + d[0]));
         ac.setClassName(getPackageName(), "com.google.androidbrowserhelper.trusted.LauncherActivity");
         ac.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
         Bitmap bmp = BitmapFactory.decodeResource(getResources(), (Integer) d[3]);
