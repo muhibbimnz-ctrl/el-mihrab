@@ -14,7 +14,7 @@ SEVIYE = [
  ("B1", "b1", "Orta", "المُسْتَوَى الثَّالِثُ", "Mef'ûller, hâl, temyiz, istisnâ, nidâ, edilgen, şart, teaccüb, tâbiler, ism-i mekân/zaman/âlet. Tam harekeli son seviye. +480 kelime."),
  ("B2", "b2", "Orta Üstü", "المُسْتَوَى الرَّابِعُ", "Haber ve makale dili, ileri sarf (i'lâl, ibdâl, hemze yazımı), mastar türleri, sıfat-ı müşebbehe, tasgîr; harekeler isteğe bağlı. +480 kelime."),
  ("B2+", "b2p", "Üst Orta", "المُسْتَوَى الخَامِسُ", "Tartışma ve ikna dili, modern öykü ve şiir, bilim ve iktisat metinleri, ma'nâ harfleri, takdîm-te'hîr, hazf. +480 kelime."),
- ("C1", "c1", "İleri", "المُسْتَوَى السَّادِسُ", "YDS Arapça hazırlık: soru tipleri ve stratejiler, akademik okuma parçaları, mini denemeler ve iki tam deneme. +480 akademik kelime."),
+ ("C1", "c1", "İleri", "المُسْتَوَى السَّادِسُ", "YDS Arapça hazırlık: soru tipleri ve stratejiler, akademik okuma parçaları ve her ünitede ÖSYM biçiminde mini deneme. +480 akademik kelime."),
  ("C2", "c2", "Ustalık", "المُسْتَوَى السَّابِعُ", "Klasik ve çağdaş metinlerde ustalık: Câhiz, İbn Haldûn, Mütenebbî, Mahfûz; çeviri, hitabet, hukuk ve felsefe dili. +480 kelime."),
 ]
 
@@ -183,8 +183,8 @@ U = {
  ("Ekonomi", "الاِقْتِصَادُ وَالمَالُ", "Alan okuması: ekonomi ve finans"),
  ("Toplum ve Psikoloji", "المُجْتَمَعُ وَعِلْمُ النَّفْسِ", "Alan okuması: sosyoloji ve psikoloji"),
  ("Dil ve Edebiyat", "اللُّغَةُ وَالأَدَبُ", "Alan okuması: dil, edebiyat ve kültür"),
- ("Deneme Sınavı 1", "الاِخْتِبَارُ التَّجْرِيبِيُّ الأَوَّلُ", "Tam deneme: 80 soru, 180 dakika"),
- ("Deneme Sınavı 2", "الاِخْتِبَارُ التَّجْرِيبِيُّ الثَّانِي", "Tam deneme: 80 soru, 180 dakika"),
+ ("Çevre ve Doğa", "البِيئَةُ وَالطَّبِيعَةُ", "Alan okuması: çevre, iklim ve doğa metinleri"),
+ ("Siyaset ve Hukuk", "السِّيَاسَةُ وَالقَانُونُ", "Alan okuması: siyaset, hukuk ve uluslararası ilişkiler"),
  ("C1 Tekrar", "مُرَاجَعَةٌ", "Sık hatalar, zaman yönetimi ve son tekrar"),
 ],
 "C2": [
