@@ -248,6 +248,7 @@ function ydsCiz(k){
  '<div class="ist"><div><b>'+D.coz+'<span style="font-size:14px;color:var(--sil)">/'+S.dn+'</span></b><span>çözülen</span></div><div><b>'+(D.coz?fmt(D.en):'—')+'</b><span>en iyi puan</span></div><div><b>'+(D.son?fmt(D.son.puan):'—')+'</b><span>son puan</span></div></div>'+
  '<a class="dg" href="'+ana.h+'" data-ad="'+esc(S.ad)+' denemesi">'+ana.t+' <span>›</span></a>'+
  '<a class="dg2" href="'+S.d+'" data-ad="'+esc(S.ad)+' denemeleri">Bütün denemeler ve sonuçlar</a></div>'+
+ (k==='ar'?'<h3>YDS hazırlık dersleri</h3><div class="liste"><a class="sat" href="arapca-unite.html#c1-01" data-ad="Selîka C1 · YDS hazırlık"><span class="yz">س</span><span class="gv"><b>Selîka C1 · YDS Hazırlık<i>Arapça ders kitabı</i></b><small>24 ünite: soru tipleri ve stratejiler, akademik okuma parçaları, 20 soruluk mini denemeler</small></span><span class="ok">›</span></a></div>':'')+
  '<p class="not">80 soru · 180 dakika · her doğru 1,25 puan · yanlış doğruyu götürmez'+(D.son?' · son deneme '+new Date(+D.son.t||Date.now()).toLocaleDateString('tr-TR'):'')+'</p>'+
  '<h3>Konu konu çalış</h3><div class="liste grid2">'+TIP.map(function(t){return '<a class="sat" href="'+S.tip(t[0])+'" data-ad="'+esc(S.ad+' · '+t[1])+'"><span class="no">'+t[2]+'</span><span class="gv"><b>'+t[1]+'</b></span></a>'}).join('')+'</div>'+
  '<h3>Okuma metinleri</h3><div id="ydsMt-'+k+'" class="liste"><div class="sat"><span class="gv"><small>Yükleniyor…</small></span></div></div>'+

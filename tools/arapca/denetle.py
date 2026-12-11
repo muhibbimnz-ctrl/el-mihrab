@@ -16,7 +16,7 @@ ARAP = re.compile("[" + HARF + "]")
 
 # seviye: (hikâye en az, en çok, okuma en az, diyalog satırı en az, diyalog sayısı)
 OLCU = {"e": (90, 230, 45, 8, 1), "a1": (330, 450, 70, 12, 2), "a2": (380, 500, 100, 14, 2), "b1": (430, 560, 130, 14, 2),
-        "b2": (470, 620, 150, 14, 2), "b2p": (500, 650, 170, 14, 2), "c1": (520, 700, 190, 14, 2), "c2": (550, 750, 210, 14, 2)}
+        "b2": (470, 620, 150, 14, 2), "b2p": (500, 650, 170, 14, 2), "c1": (250, 400, 150, 0, 0), "c2": (550, 750, 210, 14, 2)}
 # 2026-12-09: kullanıcı isteğiyle A1'den itibaren hikâye uzunluğu Farsça ünitelerle aynı tutuldu (kısa olmasın).
 # Not: Arapça kelime zamir, harf-i cer ve bağlaç eklerini bünyesinde taşır; aynı içerik Farsçadan ~%30 daha az "kelime" sayılır.
 OKUNUSLU = ("e", "a1", "a2", "b1")  # 2026-12-09: kullanıcı isteğiyle okunuş B1 sonuna kadar
@@ -102,6 +102,13 @@ def denetle(U):
     say("okuma paragraf", U["okuma"]["paragraflar"], 3); say("okuma soru", U["okuma"]["sorular"], 5)
     say("kurma", U["kur"], 4); say("kelime", U["kelimeler"], 20); say("hikâye soru", U["hikaye"]["sorular"], 6)
     say("diyalog", U["diyaloglar"], dysay)
+    if U.get("tip") == "yds":  # 2026-12-11: C1 = YDS hazırlık (hikâye yerine akademik okuma parçası + mini deneme)
+        say("deneme", U.get("deneme", []), 20)
+        for i, q in enumerate(U.get("deneme", [])):
+            for f in ("tip", "s", "aciklama"):
+                if not q.get(f): h.append(f"deneme {i+1}: {f} boş")
+            if len(q["c"]) != 5 or len(set(q["c"])) != 5: h.append(f"deneme {i+1}: 5 farklı şık olmalı")
+            if q["d"] != 0: h.append(f"deneme {i+1}: doğru cevap ilk şık olmalı (d=0)")
     okl = sev in OKUNUSLU
     def okn(yer, v):
         if okl and not v: h.append(f"{yer}: okunuş boş")

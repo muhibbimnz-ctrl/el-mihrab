@@ -386,7 +386,11 @@ function fa(t,cls){return '<span class="fa'+(cls?' '+cls:'')+'" dir="rtl">'+esc(
 function okn(t){return t?'<span class="okn" dir="ltr">'+esc(t)+'</span>':''}
 function D(){return S.d[UID]||(S.d[UID]={})}
 function isle(anahtar,dogru){var d=D();if(d[anahtar]==null){d[anahtar]=dogru?1:0;if(dogru){S.xp+=10;$('#xp').textContent=S.xp}kaydet();ilerleme()}}
-function toplamGorev(){if(!U)return 1;return U.bosluk.length+U.secim.length+U.esle.length+U.okuma.sorular.length+U.kur.length+U.kelimeler.length+kTest().length+U.hikaye.sorular.length}
+function yds(){return !!U&&U.tip==='yds'}
+var SEKAD=['Giriş & Dilbilgisi','Günlük Konuşma','Okuma & Cümle Kurma','20 Hedef Kelime','Hikâye Atölyesi'],SEKAD_Y=['Strateji & Dilbilgisi','Mini Deneme (YDS)','Okuma & Çeviri','20 Akademik Kelime','Akademik Okuma Parçası'];
+function sekAd(){return yds()?SEKAD_Y:SEKAD}
+function sekEtk(){var a=sekAd();$$('#sek button').forEach(function(b){b.textContent=b.dataset.s+'. '+a[+b.dataset.s-1]})}
+function toplamGorev(){if(!U)return 1;return (U.deneme||[]).length+U.bosluk.length+U.secim.length+U.esle.length+U.okuma.sorular.length+U.kur.length+U.kelimeler.length+kTest().length+U.hikaye.sorular.length}
 function ilerleme(){if(!U)return;var d=D(),n=0;for(var k in d)if(k.charAt(0)!=='_')n++;n+=(S.og[UID]||[]).length;
  var y=Math.min(100,Math.round(n/toplamGorev()*100));$('#bar').style.width=y+'%';$('#yuz').textContent=y+'%';
  if(y>=80&&!d._bitti){d._bitti=1;kaydet()}}
@@ -433,10 +437,10 @@ function yukle(id,sek){dur();var u=unite(id);if(!u||!acikMi(u)){u=H.uniteler.fil
 function uBas(){var u=unite(UID);return '<div class="kart ub"><div><span class="etk">'+esc(u.seviye)+' • '+esc(seviyeAd(u.seviye))+' • Ünite '+u.no+'</span><br><span class="kon" style="margin:0">'+esc(u.konu)+'</span><h2 class="d">Ünite '+u.no+': '+esc(u.ad)+'</h2>'+(u.ar?'<div class="fa" dir="rtl" style="font-size:22px;font-weight:700;color:var(--ind);text-align:left">'+esc(hr(u.ar))+'</div>':'')+'</div>'+
  '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Türkçe Çeviri Aç/Kapat</button>'+(okVar()?'<button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button>':'')+'<button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
 function seviyeAd(id){var s=H.seviyeler.filter(function(x){return x.id===id})[0];return s?s.ad:''}
-function sekme(n,kay){dur();SEK=n;S.sek=n;kaydet();$$('#sek button').forEach(function(b){b.classList.toggle('on',+b.dataset.s===n)});
+function sekme(n,kay){dur();SEK=n;S.sek=n;kaydet();sekEtk();$$('#sek button').forEach(function(b){b.classList.toggle('on',+b.dataset.s===n)});
  m.innerHTML=uBas()+[s1,s2,s3,s4,s5][n-1]();bagla();window.scrollTo(0,0)}
 function navBtn(n){var h='<div class="alt3"><div>'+(n>1?'<button class="once" data-sk="'+(n-1)+'">← Önceki</button>':'')+'</div><div class="sag">';
- var ad=['','Günlük Konuşma','Okuma & Cümle Kurma','20 Hedef Kelime','Hikâye Atölyesi'];
+ var ad=[''].concat(sekAd().slice(1));
  if(n<5)h+='<button class="sonra" data-sk="'+(n+1)+'">Sonraki: '+ad[n]+' →</button>';
  else{var L=H.uniteler,i=L.indexOf(unite(UID)),s=L[i+1];h+=(s&&acikMi(s)?'<button class="sonra" data-un="'+s.id+'">Sonraki Ünite: '+esc(s.seviye)+' Ünite '+s.no+' →</button>':'')+'<button class="hb" data-har>🗺️ Harita</button>'}
  return h+'</div></div>'}
@@ -469,9 +473,20 @@ function diyalog(dy,no){var h='<section class="kart"><div class="kb"><div><p cla
  var kis=Object.keys(dy.kisiler);
  dy.satirlar.forEach(function(s){var k=kis.indexOf(s[0]),c='abc'.charAt(k);h+='<div class="sat"><div class="av '+c+'">'+esc(s[0].charAt(0))+'</div><div class="m"><div class="ad '+c+'">'+esc(s[0])+'</div><div class="en fa" dir="rtl">'+esc(s[1])+'</div>'+okn(s[2])+'<span class="tr">'+esc(s[3])+'</span></div>'+dBtn(s[1])+'</div>'});
  return h+'</section>'}
-function s2(){var h='';U.diyaloglar.forEach(function(d,i){h+=diyalog(d,i+1)});
- var n=U.diyaloglar.length+1,sol=U.esle.map(function(x,i){return i}),sag=karis(sol,hash(UID+'e'));
- h+='<section class="kart"><div class="kb"><div><p class="bol y">Bölüm 2.'+n+' • Diyalog Eşleştirme ('+U.esle.length+' çift)</p><h3 class="d">İfadeleri Uygun Cevaplarla Eşleştir</h3></div><button class="kucuk" data-esif>Eşleştirmeyi Sıfırla</button></div><p class="ack">Önce ilk sütundan bir ifadeye, ardından ikinci sütundan uygun cevaba dokun.</p>'+
+function arMi(t){return /[؀-ۿ]/.test(t)&&!/[A-Za-zÇĞİÖŞÜçğıöşüâîû]{3,}/.test(t)}
+function yaz2(t){return arMi(t)?'<span class="fa" dir="rtl">'+esc(hr(t))+'</span>':esc(t)}
+function deneme(){var L=U.deneme||[],dg=0;L.forEach(function(_,i){if(D()['q'+i]===1)dg++});
+ var h='<section class="kart hero"><p class="bol">Bölüm 2.1 • Mini Deneme <span class="fa">اِخْتِبَارٌ</span> ('+L.length+' soru)</p><h3 class="d">ÖSYM Biçiminde '+L.length+' Soru</h3><p class="ack">Her soruda beş seçenekten doğrusuna dokun. Doğru cevaptan sonra Türkçe çözüm açıklaması açılır. İlk denemede doğru bulduğun sorular puana sayılır.</p><span class="say"><small>İLK DENEMEDE DOĞRU</small><b>'+dg+' / '+L.length+'</b></span><button class="kucuk" data-dsif style="margin-top:8px">Denemeyi Sıfırla</button></section><section class="kart">';
+ L.forEach(function(q,i){var an='q'+i,v=D()[an],o=karis(q.c.map(function(_,j){return j}),hash(UID+'dq'+i)),har='ABCDE';
+  h+='<div class="soru" data-dq="'+i+'"><div class="etk" style="margin-bottom:6px">'+(i+1)+'. '+esc(q.tip||'')+'</div>'+
+  (q.metin?'<div class="par"><p class="fa" dir="rtl">'+esc(hr(q.metin))+'</p></div>':'')+
+  '<div class="k" style="margin:6px 0">'+yaz2(q.s)+'</div>'+
+  '<div class="grid1'+(v!=null?' kil':'')+'" style="display:grid;gap:7px">'+o.map(function(j,x){var a=arMi(q.c[j]);return'<button class="opt'+(a?' fa':'')+(v!=null&&j===q.d?' dog':'')+'"'+(a?' dir="rtl"':'')+' data-j="'+j+'"><b style="direction:ltr;unicode-bidi:isolate">'+har[x]+')</b> '+(a?esc(hr(q.c[j])):esc(q.c[j]))+'</button>'}).join('')+'</div>'+
+  '<div class="gnot dqa" style="margin-top:8px;'+(v!=null?'':'display:none')+'"><b>Çözüm:</b> '+esc(q.aciklama||'')+'</div></div>'});
+ return h+'</section>'}
+function s2(){var h=yds()?deneme():'';(U.diyaloglar||[]).forEach(function(d,i){h+=diyalog(d,i+1)});
+ var n=(U.diyaloglar||[]).length+1+(yds()?1:0),sol=U.esle.map(function(x,i){return i}),sag=karis(sol,hash(UID+'e'));
+ h+='<section class="kart"><div class="kb"><div><p class="bol y">Bölüm 2.'+n+' • '+(yds()?'Eşleştirme':'Diyalog Eşleştirme')+' ('+U.esle.length+' çift)</p><h3 class="d">'+(yds()?'Terimleri Anlamlarıyla Eşleştir':'İfadeleri Uygun Cevaplarla Eşleştir')+'</h3></div><button class="kucuk" data-esif>Eşleştirmeyi Sıfırla</button></div><p class="ack">Önce ilk sütundan bir ifadeye, ardından ikinci sütundan uygun cevaba dokun.</p>'+
  '<div class="esl"><div class="kol">'+sol.map(function(i){var v=D()['e'+i]!=null;return'<button data-el="'+i+'" dir="rtl" class="fa '+(v?'dog kil':'')+'">'+esc(hr(U.esle[i][0]))+'</button>'}).join('')+'</div><div class="kol">'+sag.map(function(i){var v=D()['e'+i]!=null;return'<button data-er="'+i+'" dir="rtl" class="fa '+(v?'dog kil':'')+'">'+esc(hr(U.esle[i][1]))+'</button>'}).join('')+'</div></div></section>';
  return h+navBtn(2)}
 
@@ -496,7 +511,7 @@ function kelKart(k,i){var og=(S.og[UID]||[]).indexOf(i)>=0;
  return '<div class="kel'+(og?' og':'')+'" data-kel="'+i+'"><div class="b"><div><span class="no">'+(i+1)+'.</span><span class="w fa" dir="rtl">'+esc(k.k)+'</span> <span class="tur">'+esc(k.t)+'</span>'+okn(k.ok)+'</div><button class="ogr'+(og?' on':'')+'" data-ogr="'+i+'">'+(og?'Öğrendim ✓':'Öğrendim')+'</button></div>'+
  '<div class="anl">'+esc(k.tr)+'</div><div class="tan"><span class="fa" dir="rtl" style="display:block">'+esc(hr(k.tanim))+'</span>'+(k.tanimTr?'<span class="ktr" style="display:block;margin-top:2px">('+esc(k.tanimTr)+')</span>':'')+'</div><div class="ornk"><div class="e fa" dir="rtl">'+esc(k.ornek)+'</div>'+okn(k.ornekOk)+'<span class="tr ktr">'+esc(k.ornekTr)+'</span></div>'+
  '<div class="alt2">'+dBtn(k.k,'Kelime')+'<button class="dinle" style="background:var(--alt);color:var(--ink2);border-color:var(--cizgi)" data-ok="'+esc(k.ornek)+'">🔊 Örnek Cümle</button></div></div>'}
-function s4(){var og=S.og[UID]||[],h='<section class="kart hero"><p class="bol">Hedef kelime yaklaşımı · <span class="fa">المُفْرَدَاتُ</span></p><h3 class="d">Ünite '+unite(UID).no+': 20 Hedef Kelime</h3><p>Her kelimenin okunuşunu, Türkçe karşılığını, kökünü, Arapça tanımını ve örnek cümlesini incele; ardından 5. sekmede bu 20 kelimenin hepsinin geçtiği hikâyeyi oku.</p><span class="say"><small>ÖĞRENİLEN</small><b>'+og.length+' / '+U.kelimeler.length+'</b></span>'+
+function s4(){var og=S.og[UID]||[],h='<section class="kart hero"><p class="bol">Hedef kelime yaklaşımı · <span class="fa">المُفْرَدَاتُ</span></p><h3 class="d">Ünite '+unite(UID).no+': 20 Hedef Kelime</h3><p>Her kelimenin okunuşunu, Türkçe karşılığını, kökünü, Arapça tanımını ve örnek cümlesini incele; ardından 5. sekmede bu 20 kelimenin hepsinin geçtiği '+(yds()?'akademik okuma parçasını':'hikâyeyi')+' oku.</p><span class="say"><small>ÖĞRENİLEN</small><b>'+og.length+' / '+U.kelimeler.length+'</b></span>'+
  '<div class="fil"><div class="f"><button data-fil="t" class="'+(FIL==='t'?'on':'')+'">Tümü ('+U.kelimeler.length+')</button><button data-fil="o" class="'+(FIL==='o'?'on':'')+'">Öğrenilecekler</button><button data-fil="b" class="'+(FIL==='b'?'on':'')+'">Öğrenildi ✓</button></div><button class="tg" data-ktr>TR Çevirileri Aç/Kapat</button></div></section><div class="grid2" style="margin-bottom:16px">';
  U.kelimeler.forEach(function(k,i){var o=og.indexOf(i)>=0;if(FIL==='o'&&o||FIL==='b'&&!o)return;h+=kelKart(k,i)});h+='</div>';
  h+='<section class="kart"><p class="bol y">Bölüm 4.2 • Kelime Testi ('+U.kelimeler.length+' soru)</p><h3 class="d">Tanıma Uygun Kelimeyi Bul</h3><p class="ack">Arapça tanımı oku, Türkçe ipucuna bak ve doğru kelimeye dokun.</p>';
@@ -517,10 +532,10 @@ function vurgula(t){var M=kelMap();return String(t).split(/([^ء-غف-يٱً-ْ�
  if(!/[ء-ي]/.test(p))return esc(p);var a=adaylar(p),i=null;for(var n=0;n<a.length;n++)if(M[a[n]]!=null){i=M[a[n]];break}
  return i==null?esc(hr(p)):'<span class="hk" data-hk="'+i+'">'+esc(hr(p))+'</span>'}).join('')}
 function s5(){var hk=U.hikaye,kel=hk.paragraflar.map(function(p){return p[0]}).join(' ').split(/\s+/).length;
- var h='<section class="kart"><p class="bol">Bölüm 5.1 • Hikâye <span class="fa">القِصَّةُ</span> ('+hk.paragraflar.length+' paragraf • '+kel+' kelime • '+U.kelimeler.length+' hedef kelime)</p><h3 class="d fa" dir="rtl" style="text-align:left">'+esc(hk.baslik)+'</h3>'+(hk.baslikTr?'<span class="tr">'+esc(hk.baslikTr)+'</span>':'')+
- '<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"><button class="kucuk tr2" data-trtg>TR Hikâye Türkçesini Göster/Gizle</button><button class="buyuk" data-tum="hikaye">🔊 Tüm Hikâyeyi Dinle</button></div>'+
- '<div class="bilgi">👆<div><b>Anında kelime kartı:</b> Hikâyede renkli kutucuklarla gösterilen hedef kelimelere dokun; okunuşu, Türkçe anlamı, tanımı ve örnek cümlesi açılır, kelime seslendirilir.</div></div>'+paragraflar(hk.paragraflar,1)+'</section>';
- h+='<section class="kart"><p class="bol y">Bölüm 5.2 • Hikâyeyi Anlama ('+hk.sorular.length+' soru)</p><h3 class="d">Hikâyeye Göre Doğru Cevaba Dokun</h3>'+sorular(hk.sorular,'h')+'</section>';
+ var Y=yds(),h='<section class="kart"><p class="bol">Bölüm 5.1 • '+(Y?'Akademik Okuma Parçası <span class="fa">النَّصُّ</span>':'Hikâye <span class="fa">القِصَّةُ</span>')+' ('+hk.paragraflar.length+' paragraf • '+kel+' kelime • '+U.kelimeler.length+' hedef kelime)</p><h3 class="d fa" dir="rtl" style="text-align:left">'+esc(hk.baslik)+'</h3>'+(hk.baslikTr?'<span class="tr">'+esc(hk.baslikTr)+'</span>':'')+
+ '<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"><button class="kucuk tr2" data-trtg>TR Türkçesini Göster/Gizle</button><button class="buyuk" data-tum="hikaye">🔊 Tamamını Dinle</button></div>'+
+ '<div class="bilgi">👆<div><b>Anında kelime kartı:</b> Metinde renkli kutucuklarla gösterilen hedef kelimelere dokun; okunuşu, Türkçe anlamı, tanımı ve örnek cümlesi açılır, kelime seslendirilir.</div></div>'+paragraflar(hk.paragraflar,1)+'</section>';
+ h+='<section class="kart"><p class="bol y">Bölüm 5.2 • '+(Y?'Paragraf Soruları':'Hikâyeyi Anlama')+' ('+hk.sorular.length+' soru)</p><h3 class="d">'+(Y?'Parçaya Göre Doğru Cevaba Dokun':'Hikâyeye Göre Doğru Cevaba Dokun')+'</h3>'+sorular(hk.sorular,'h')+'</section>';
  if(hk.ozet){var z=hk.ozet,v=D().z!=null;
   h+='<section class="kart"><p class="bol m">Bölüm 5.3 • Özet Cümle Kurucu</p><h3 class="d">Hikâyenin Özetini Bloklarla Kur</h3><div class="kur" data-kur="z"><div class="h"><span class="tr" style="margin:0">'+esc(z.tr)+'</span></div><div class="alan fa'+(v?' ok':'')+'" dir="rtl">'+(v?z.parca.map(function(p){return'<span class="blok">'+esc(p)+'</span>'}).join(''):'')+'</div>'+
   (v?'':'<div class="sec fa" dir="rtl">'+karis(z.parca.concat(z.sahte||[]),hash(UID+'z')).map(function(p){return'<button class="blok" data-p="'+esc(p)+'">'+esc(hr(p))+'</button>'}).join('')+'</div><div class="kurA"><div class="sl"><button class="kucuk" data-ga>↩ Geri Al</button><button class="kucuk" data-tm>Temizle</button></div><button class="kontrol" data-kt>Kontrol Et ✓</button></div>')+'</div></section>'}
@@ -540,6 +555,9 @@ function bagla(){
   else{el._y=1;b.classList.add('yan');setTimeout(function(){b.classList.remove('yan')},700)}}})});
  $$('[data-sec]').forEach(function(el){var i=+el.dataset.sec,q=U.secim[i];$$('.opt',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
   if(j===q.d){isle('s'+i,!el._y);b.classList.add('dog');$('.grid2',el).classList.add('kil');oku([q.c[q.d]])}else{el._y=1;b.classList.add('yan');if(q.neden)toast(q.neden)}}})});
+ $$('[data-dq]').forEach(function(el){var i=+el.dataset.dq,q=U.deneme[i];$$('.opt',el).forEach(function(b){b.onclick=function(){if($('.grid1',el).classList.contains('kil'))return;var j=+b.dataset.j;
+  if(j===q.d){isle('q'+i,!el._y);b.classList.add('dog');$('.grid1',el).classList.add('kil');$('.dqa',el).style.display=''}else{el._y=1;b.classList.add('yan')}}})});
+ $$('[data-dsif]').forEach(function(b){b.onclick=function(){(U.deneme||[]).forEach(function(_,i){delete D()['q'+i]});kaydet();ilerleme();sekme(2)}});
  $$('[data-sq]').forEach(function(el){var on=el.dataset.sq,i=+el.dataset.i,q=(on==='o'?U.okuma:U.hikaye).sorular[i];$$('.opt',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
   if(j===q.d){isle(on+i,!el._y);b.classList.add('dog');$('.grid3',el).classList.add('kil')}else{el._y=1;b.classList.add('yan')}}})});
  $$('[data-kt2]').forEach(function(el){var n=+el.dataset.kt2,q=kTest()[n];$$('.opt',el).forEach(function(b){b.onclick=function(){var j=+b.dataset.j;
