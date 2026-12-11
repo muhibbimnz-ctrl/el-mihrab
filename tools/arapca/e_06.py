@@ -49,7 +49,7 @@ U = {
   "<b>ة ile ه:</b> İkisi de kelime sonunda benzer görünür; <span class='fa'>ة</span>'nin üstünde iki nokta vardır. <span class='fa'>وَجْهٌ</span> (yüz) kelimesinin sonundaki ه asıl harftir; <span class='fa'>وَرْدَةٌ</span>'deki ة ise müennes işaretidir.",
   "<b>ى ile ي:</b> Elif maksûra noktasızdır ve yalnız kelime sonunda bulunur: <span class='fa'>مَبْنًى</span> (bina). Noktalı <span class='fa'>ي</span> ise «y» ya da «î»dir.",
   "<b>Şemsî harfleri tanımak:</b> Bu harfler dilin ucuyla söylenen harflerdir (t, d, s, z, r, l, n…). Dil zaten ön tarafta olduğu için lâm ses olarak kaybolur.",
-  "<b>Alfabe tamam!</b> Artık bütün harfleri ve işaretleri biliyorsun. A1'de cümle kurmaya ve konuşmaya başlıyoruz."],
+  "<b>Alfabe tamam!</b> Artık bütün harfleri ve işaretleri biliyorsun. Sonraki dört ünitede meyve, hayvan, vücut ve doğa kelimeleriyle basit cümleler okuyarak pratik yapacağız; ardından A1'de cümle kurmaya başlıyoruz."],
  "ornekler": [
   ["هَ - وَ - يَ", "ha - va - ya", "son üç harf"],
   ["أُمٌّ", "ummun", "anne (hemze elif üstünde)"],

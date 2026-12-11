@@ -8,7 +8,7 @@ KOK = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "
 YOL = os.path.join(KOK, "data", "arapca-ders", "harita.json")
 
 SEVIYE = [
- ("Elifbâ", "e", "Alfabe", "الحُرُوفُ", "28 harf, harekeler, sükûn, uzatma, tenvin, şedde, hemze, tâ merbûta, ال; ilk kelimeler ve ilk cümleler. 6 ünite, 120 kelime."),
+ ("Elifbâ", "e", "Alfabe", "الحُرُوفُ", "28 harf, harekeler, sükûn, uzatma, tenvin, şedde, hemze, tâ merbûta, ال; ardından meyve, hayvan, vücut ve doğa kelimeleriyle basit cümlelerle okuma pratiği. 10 ünite, 200 kelime."),
  ("A1", "a1", "Başlangıç", "المُسْتَوَى الأَوَّلُ", "İsim cümlesi, işaret ve şahıs zamirleri, iyelik, cer harfleri, isim-sıfat, tamlama, muzâri, mâzî, emir; günlük hayat. 24 ünite, 480 kelime."),
  ("A2", "a2", "Temel", "المُسْتَوَى الثَّانِي", "Kâne ve inne grupları, nasb ve cezm, ilgi zamirleri, mastar, ism-i fâil/mef'ûl, mezîd bâblar, illetli fiiller, sayılar. +480 kelime."),
  ("B1", "b1", "Orta", "المُسْتَوَى الثَّالِثُ", "Mef'ûller, hâl, temyiz, istisnâ, nidâ, edilgen, şart, teaccüb, tâbiler, ism-i mekân/zaman/âlet. Tam harekeli son seviye. +480 kelime."),
@@ -26,6 +26,10 @@ U = {
  ("Sâd, Dâd, Tı, Zı, Ayn, Gayn ve Tenvin", "ص ض ط ظ ع غ", "Alfabe: ص ض ط ظ ع غ · kalın harfler · ayn ve gayn · tenvin (ـٌ ـٍ ـً)"),
  ("Fâ, Kâf, Kef, Lâm, Mîm, Nûn ve Şedde", "ف ق ك ل م ن", "Alfabe: ف ق ك ل م ن · lâm-elif (لا) · şedde"),
  ("Hâ, Vâv, Yâ, Hemze ve Okumaya Geçiş", "ه و ي ء", "Alfabe: ه و ي · hemze (أ إ ؤ ئ ء) · tâ merbûta (ة) · elif maksûra (ى) · ال: şemsî ve kamerî harfler · vasl hemzesi"),
+ ("Meyve ve Sebze", "الفَوَاكِهُ وَالخُضَارُ", "Okuma pratiği: ال (şemsî-kamerî) · و ile sayma · en basit cümle (المَوْزُ أَصْفَرُ)"),
+ ("Hayvanlar", "الحَيَوَانَاتُ", "Okuma pratiği: tâ merbûta · tenvin ve ال · هٰذَا / هٰذِهِ"),
+ ("Vücudumuz", "جِسْمِي", "Okuma pratiği: şedde · uzun ünlüler · ikil (ـَانِ) · لِي"),
+ ("Kampta Bir Gece", "لَيْلَةٌ فِي المُخَيَّمِ", "Okuma pratiği: hemze · ى ve ـًى · yer: فِي، عَلَى، تَحْتَ"),
 ],
 "A1": [
  ("Selam ve Tanışma", "السَّلَامُ وَالتَّعَارُفُ", "Şahıs zamirleri (أَنَا، أَنْتَ، أَنْتِ، هُوَ، هِيَ) · isim cümlesi (mübteda-haber) · اِسْمِي"),
