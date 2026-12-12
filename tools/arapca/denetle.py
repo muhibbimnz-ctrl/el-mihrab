@@ -4,6 +4,7 @@
 #  bosluk {s,c,d,tr} · secim {c,d,neden,tr} · diyaloglar[].satirlar [kişi,ar,ok,tr] · esle [ar,ar]
 #  okuma {baslik,baslikTr,paragraflar[[ar,tr]],sorular[{s,tr,c,d}]} · kur [{tr,parca,sahte}]
 #  kelimeler [{k,kok,ok,t,tr,tanim,tanimTr,ornek,ornekOk,ornekTr,bicim?}] · hikaye {baslik,baslikTr,paragraflar,sorular,ozet}
+#  tip "edebi" (B2+, Arap Edebiyatından Seçmeler): diyalog yok; metinler [{tur?,ar,tr,kaynak,serh}] ≥4; yorum [{s,metin?,c(4),d,neden}] ≥8
 # Kurallar: doğru şık her zaman ilk şıktır (d = 0; sayfa karıştırır). Elifbâ–B1'de her Arapça kelime harekeli olmalı.
 # Hikâyede hedef kelimeler harekesiz aranır; önekler (و ف ب ل ك س ال لل) ve zamir sonekleri tanınır.
 import re, json, os, glob
@@ -89,6 +90,7 @@ def arapca_metinler(U):
     for q in U["okuma"]["sorular"] + U["hikaye"]["sorular"]: L.append(("soru", q["s"] + " " + " ".join(q["c"])))
     for k in U["kur"] + [U["hikaye"]["ozet"]]: L.append(("kurma", " ".join(k["parca"] + k.get("sahte", []))))
     for e in U["esle"]: L.append(("eşleştirme", " ".join(e)))
+    for x in U.get("metinler", []): L.append(("metin", x["ar"]))
     return L
 
 def denetle(U):
@@ -102,7 +104,18 @@ def denetle(U):
     say("okuma paragraf", U["okuma"]["paragraflar"], 3); say("okuma soru", U["okuma"]["sorular"], 5)
     if U.get("tip") != "yds": say("kurma", U["kur"], 4)
     say("kelime", U["kelimeler"], 20); say("hikâye soru", U["hikaye"]["sorular"], 6)
-    say("diyalog", U["diyaloglar"], dysay)
+    if U.get("tip") != "edebi": say("diyalog", U["diyaloglar"], dysay)
+    if U.get("tip") == "edebi":  # 2026-12-12: B2+ = Arap Edebiyatından Seçmeler (metin + şerh + yorum)
+        say("asıl metin", U.get("metinler", []), 4); say("yorum sorusu", U.get("yorum", []), 8)
+        say("okuma paragraf (edebî)", U["okuma"]["paragraflar"], 4)
+        say("boşluk (edebî)", U["bosluk"], 8); say("seçim (edebî)", U["secim"], 8); say("eşleştirme (edebî)", U["esle"], 6)
+        for i, x in enumerate(U.get("metinler", [])):
+            for f in ("ar", "tr", "kaynak", "serh"):
+                if not x.get(f): h.append(f"metin {i+1}: {f} boş")
+        for i, q in enumerate(U.get("yorum", [])):
+            if not q.get("s") or not q.get("neden"): h.append(f"yorum {i+1}: soru ya da neden boş")
+            if len(q["c"]) != 4 or len(set(q["c"])) != 4: h.append(f"yorum {i+1}: 4 farklı şık olmalı")
+            if q["d"] != 0: h.append(f"yorum {i+1}: doğru cevap ilk şık olmalı (d=0)")
     if U.get("tip") == "yds":  # 2026-12-11: C1 = YDS hazırlık (hikâye yerine akademik okuma parçası + mini deneme)
         say("deneme", U.get("deneme", []), 20)
         # 2026-12-11: kullanıcı isteğiyle YDS'de cümle kurma yerine eşdizim/harf-i cer bölümü; okuma en az 5 paragraf
