@@ -10,7 +10,7 @@ BAS = """<!DOCTYPE html>
 <html lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="dil-ders.js?v=1"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Selîka · Arapça Dersler (Elifbâ–C2) · el-Mihrâb</title>
 <meta name="description" content="Sıfırdan C2'ye fasîh Arapça: alfabe, dilbilgisi, sesli diyaloglar, okuma, sıfır klavye cümle kurma, her ünitede 20 kelime ve uzun hikâye.">
