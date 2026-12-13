@@ -5,7 +5,7 @@ AD=["Elif: a sesi","Elif: e sesi","Bitişen ve bitişmeyen harfler","He: e ve a"
 "Ye: diğer kullanımlar","Okutucular: tekrar","Kef çeşitleri","Kalın ve ince ünsüzler","Sad ve tı","Çokluk ve iyelik ekleri",
 "Hâl ekleri","Zamirler","İşaret sözleri","Fiil: mastar","Geçmiş zaman","Şimdiki ve geniş zaman","Gelecek zaman ve emir",
 "Rakamlar ve tarih","Arapça-Farsça asıllı kelimeler","A1 tekrar: ilk metinler"]
-json.dump({"seviyeler":[{"id":"A1","ad":"Başlangıç"}],"uniteler":[dict(id="a1-%02d"%(i+1),seviye="A1",no=i+1,ad=a,konu=a,**({"dosya":"a1-01.json"} if i==0 else {})) for i,a in enumerate(AD)]},
+json.dump({"seviyeler":[{"id":"A1","ad":"Başlangıç"}],"uniteler":[dict(id="a1-%02d"%(i+1),seviye="A1",no=i+1,ad=a,konu=a,**({"dosya":"a1-01.json?v=2"} if i==0 else {})) for i,a in enumerate(AD)]},
  open(os.path.join(K,"data/osmanlica-ders/harita.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 subprocess.check_call([sys.executable,os.path.join(K,"tools/osmanlica/a1_01.py")])
 h=open(os.path.join(K,"arapca-unite.html"),encoding="utf-8").read()
@@ -27,6 +27,7 @@ function oku(q){dur();if(!sy){toast('Bu cihazda ses yok');return}
 """+h[j:]
 R("KEY='ar.ders.v1'","KEY='os.ders.v1'"); R("KOK='data/arapca-ders/'","KOK='data/osmanlica-ders/'")
 R("if(S.ok==null)S.ok=true","if(S.ok==null)S.ok=false")
+R("getir(KOK+'harita.json')","getir(KOK+'harita.json?v=2')")
 R(".then(function(d){U=d;",".then(function(d){U=d;haritala(d);")
 # Osmanlıca harfler (پ چ گ ی …) ve ekli kelimeler
 i=h.index("function vurgula(t){");j=h.index("function s5(){")
@@ -45,5 +46,5 @@ h=re.sub(r' <span class="fa">[؀-ۿ]+</span>','',h)
 R("Arapça tanımını","Osmanlıca tanımını"); R("Arapça tanımı oku","Osmanlıca tanımı oku")
 R("Arapça kelimeler harekesiz","Kelimeler harekesiz")
 h=re.sub(r'<button class="db" id="hrB".*?</button>','<button class="db" id="hrB" style="display:none"><span></span></button>',h,flags=re.S)
-R("</style>",".tr:empty,.tr2{display:none!important}\n</style>",1)
+R("</style>",".tr:empty,.tr2{display:none!important}\n.tbl table{width:100%!important;min-width:0!important}.tbl th,.tbl td{padding:7px 4px!important;text-align:center!important;white-space:normal!important;min-width:0!important;width:auto!important}.tbl .fa{font-size:19px}\n</style>",1)
 open(os.path.join(K,"osmanlica-unite.html"),"w",encoding="utf-8").write(h)

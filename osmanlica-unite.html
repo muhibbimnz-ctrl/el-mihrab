@@ -322,6 +322,7 @@ main{padding:10px 6px calc(30px + env(safe-area-inset-bottom,0px))}
 .svl{display:none;padding:4px 0 6px}.svl.on{display:block}
 .svl .ul p{display:none}
 .tr:empty,.tr2{display:none!important}
+.tbl table{width:100%!important;min-width:0!important}.tbl th,.tbl td{padding:7px 4px!important;text-align:center!important;white-space:normal!important;min-width:0!important;width:auto!important}.tbl .fa{font-size:19px}
 </style>
 </head>
 <body>
@@ -635,7 +636,7 @@ function bagla(){
 
 /* ---------- Başlat ---------- */
 trAyarla();okAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-getir(KOK+'harita.json').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
+getir(KOK+'harita.json?v=2').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
 })();
