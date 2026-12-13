@@ -4,11 +4,11 @@
 ## Kural
 Hiçbir yazım hafızadan yazılmaz; kaynaktan kontrol edilir. Doğrulanamayan «kontrol edilecek» diye işaretlenir.
 
+## Düzen (2026-12-14, kullanıcı: «Selîka gibi olsun, kaidesi olsun»)
+Sayfa `arapca-unite.html`den üretilir (`tools/osmanlica/kur.py`); ünite kaynağı `tools/osmanlica/a1_01.py`. Selîka'nın 5 sekmesi ve aynı veri biçimi. Yeni ünite için kur.py'deki tek ünite varsayımı genişletilecek.
 ## Ünite 1 kaynakları
-- https://osmanlicacalisma.blogspot.com/2019/03/osmanlca-okutucu-harflerin-kurallar.html
-- https://www.academia.edu/44294732/ (آنا، آرپا)
-- **Kontrol edilecek:** ikisi de resmî/ders kitabı kaynağı değil; sayfalar özet araçla okundu. Kamûs-ı Türkî ya da MEB ders kitabıyla karşılaştırılacak.
-- Harf listesi ve anlatım cümleleri de aynı karşılaştırmadan geçecek.
-- **Kontrol edilecek:** Ünite 1 diyalog («Pazarda»), okuma («Ali'nin Evi») ve hikâye («Ak At») özgün metinler; yazımları Claude kaynaksız yazdı (2026-12-14, kullanıcı «kendin yap» dedi).
+- Kaideler: https://www.kevserhavuzu.com/documents/1-osmanli-turkcesi-185.pdf (İÜ ders kitabı; özet araçla okundu)
+- Kelimeler kısmen: https://osmanlicacalisma.blogspot.com/2019/03/osmanlca-okutucu-harflerin-kurallar.html
+- **Kontrol edilecek:** diyaloglar, okuma, hikâye, alıştırmalar ve kelimelerin çoğu özgün; yazımları Claude kaynaksız yazdı. Kaide metni de ders kitabıyla tek tek karşılaştırılacak.
 ## Sıra (MEB programı)
 https://mufredat.meb.gov.tr/Dosyalar/2019930144419862-Osmalı%20Türkçesi%20döp.pdf
