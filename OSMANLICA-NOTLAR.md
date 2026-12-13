@@ -9,5 +9,6 @@ Hiçbir yazım hafızadan yazılmaz; kaynaktan kontrol edilir. Doğrulanamayan �
 - https://www.academia.edu/44294732/ (آنا، آرپا)
 - **Kontrol edilecek:** ikisi de resmî/ders kitabı kaynağı değil; sayfalar özet araçla okundu. Kamûs-ı Türkî ya da MEB ders kitabıyla karşılaştırılacak.
 - Harf listesi ve anlatım cümleleri de aynı karşılaştırmadan geçecek.
+- **Kontrol edilecek:** Ünite 1 diyalog («Pazarda»), okuma («Ali'nin Evi») ve hikâye («Ak At») özgün metinler; yazımları Claude kaynaksız yazdı (2026-12-14, kullanıcı «kendin yap» dedi).
 ## Sıra (MEB programı)
 https://mufredat.meb.gov.tr/Dosyalar/2019930144419862-Osmalı%20Türkçesi%20döp.pdf

@@ -10,10 +10,11 @@
 .izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
 .izgara button{padding:10px 4px;border-radius:12px;border:1px solid var(--cizgi);background:var(--alt);color:var(--ink)}
 .izgara b{display:block;font-size:28px}
+.osm{font-size:23px;line-height:2;text-align:right}.lat{color:var(--ind);font-style:italic}
 </style></head><body>
 <header><div class="ic"><div class="r1"><div class="mrk"><a class="geri" href="diller.html" aria-label="Geri">‹</a>
 <div><h1 class="d">Osmanlıca · A1</h1></div></div><div class="dug" id="dug"></div></div></div></header>
-<nav class="sek" id="sek"><div class="ib"><button data-s="1">Ders</button><button data-s="2">Kelimeler</button><button data-s="3">Alıştırma</button><button data-s="4">Üniteler</button></div></nav>
+<nav class="sek" id="sek"><div class="ib"><button data-s="1">Ders</button><button data-s="2">Kelimeler</button><button data-s="3">Alıştırma</button><button data-s="5">Diyalog</button><button data-s="6">Okuma</button><button data-s="7">Hikâye</button><button data-s="4">Üniteler</button></div></nav>
 <main id="m"><div class="yuk">Yükleniyor…</div></main>
 <script>
 (function(){
@@ -33,10 +34,17 @@ function ciz(n){
    var c=karis([k[1]].concat(karis(ok.filter(function(x){return x!==k})).slice(0,2).map(function(x){return x[1]})));
    return '<div class="soru"><div class="k fa" dir="rtl">'+k[0]+'</div><div class="sec">'+c.map(function(x){return '<button data-dog="'+(x===k[1]?1:0)+'">'+x+'</button>'}).join('')+'</div></div>'}).join(''))}
  if(n===4)m.innerHTML=kart('A1 üniteleri',H.uniteler.map(function(u){return '<div class="ul '+(u.dosya?'ac':'hz')+'"><span><b>'+u.no+'. '+u.ad+'</b></span><span class="d2">'+(u.dosya?'Açık':'Yakında')+'</span></div>'}).join(''));
+ if(n===5)m.innerHTML=metin(U.diyalog.baslik,U.diyalog.satirlar,true);
+ if(n===6)m.innerHTML=metin(U.okuma.baslik,U.okuma.cumleler);
+ if(n===7)m.innerHTML=metin(U.hikaye.baslik,U.hikaye.cumleler)+kart('Hikâyeyi anladın mı?',U.sorular.map(function(q){return '<div class="soru"><div class="k">'+q[0]+'</div><div class="sec">'+karis(q[1].map(function(x,i){return[x,i]})).map(function(x){return '<button data-c="'+(x[1]?0:1)+'">'+x[0]+'</button>'}).join('')+'</div></div>'}).join(''));
  window.scrollTo(0,0)}
+function metin(b,L,kisi){return kart(b,'<p class="ack">Önce Osmanlıcasını oku; takılırsan «Okunuş»a dokun. <b>Yazımlar ders kitabıyla henüz karşılaştırılmadı.</b></p><button class="kucuk" data-hepsi>Okunuşların hepsini aç/kapat</button>'+L.map(function(c){var o=kisi?c[2]:c[1];return '<div class="cum"><div class="m">'+(kisi?'<b>'+c[0]+'</b>':'')+'<div class="fa osm" dir="rtl">'+(kisi?c[1]:c[0])+'</div><div class="lat" hidden>'+o+'</div></div><div><button class="dinle" data-goster>Okunuş</button> <button class="dinle" data-oku="'+o+'">🔊</button></div></div>'}).join(''))}
 document.getElementById('sek').onclick=function(e){var b=e.target.closest('button');if(b&&U)ciz(+b.dataset.s)};
 m.onclick=function(e){var b=e.target.closest('button');if(!b)return;
  if(b.dataset.oku)oku(b.dataset.oku);
+ if(b.hasAttribute('data-goster')){var l=b.closest('.cum').querySelector('.lat');l.hidden=!l.hidden}
+ if(b.hasAttribute('data-hepsi')){var L=m.querySelectorAll('.lat'),a=[].some.call(L,function(x){return x.hidden});[].forEach.call(L,function(x){x.hidden=!a})}
+ if(b.dataset.c){b.classList.add(b.dataset.c==='1'?'dog':'yan');if(b.dataset.c==='1')b.parentNode.classList.add('kil')}
  if(b.dataset.dog){b.classList.add(b.dataset.dog==='1'?'dog':'yan');if(b.dataset.dog==='1'){oku(b.textContent);b.parentNode.classList.add('kil');
    if(!m.querySelector('.sec:not(.kil)')){DilDers.isaretle(S,'a1-01',1);kaydet()}}}};
 DilDers.ustCubuk(document.getElementById('dug'),{});
