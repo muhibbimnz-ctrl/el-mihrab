@@ -1,5 +1,5 @@
 # Osmanlıca dersleri — çalışma notları
-Çalışıyor: yok. Sayfa `osmanlica-unite.html`; üretmek için `python3 tools/osmanlica/kur.py`. Dal: osmanlica-a1 (main'e alınmadı).
+Çalışıyor: yok. Sayfa `osmanlica-unite.html`; üretmek için `python3 tools/osmanlica/kur.py`. 2026-12-14: kullanıcı onayıyla main’e alındı.
 
 ## Kural
 Hiçbir yazım hafızadan yazılmaz; kaynaktan kontrol edilir. Doğrulanamayan «kontrol edilecek» diye işaretlenir.
