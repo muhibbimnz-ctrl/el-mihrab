@@ -93,6 +93,14 @@ var IZIN=[
  ['البرده','arapca',"Kasîde-i Bürde",'الإمام البوصيري'],
  ['المعلقات','arapca',"el-Muallakât",''],
  ['ديوان الشافعي|ديوان الامام الشافعي','arapca',"Dîvânü'ş-Şâfiî",'الإمام الشافعي'],
+ ['تفسير البغوي|معالم التنزيل','tefsir',"Meâlimü't-Tenzîl (Tefsîru'l-Beğavî)",'الإمام البغوي'],
+ ['الفيه العراقي','hadis',"Elfiyyetü'l-Irâkî (usûl-i hadis)",'زين الدين العراقي'],
+ ['احاديث شهر رمضان','hadis',"Ramazan hadisleri cüzü (İbn Asâkir)",'ابن عساكر'],
+ ['تلبيس ابليس','ahlak',"Telbîsü İblîs",'ابن الجوزي'],
+ ['الرساله المغنيه في السكوت','ahlak',"er-Risâletü'l-Muğniye fi's-Sükût ve Lüzûmi'l-Büyût",'ابن البناء الحنبلي'],
+ ['فضل علم السلف','ahlak',"Fazlu İlmi's-Selef ale'l-Halef",'ابن رجب الحنبلي'],
+ ['الذل والانكسار','ahlak',"ez-Züll ve'l-İnkisâr li'l-Azîzi'l-Cebbâr",'ابن رجب الحنبلي'],
+ ['صور من حياه الصحابه','siyer',"Suverun min Hayâti's-Sahâbe (sahâbe hayatından 108 tablo)",'عبد الرحمن رأفت الباشا'],
  ['الدره المضيئه في السيره','siyer',"ed-Dürretü'l-Mudîe fi's-Sîreti'n-Nebeviyye",'عبد الغني المقدسي'],
  ['العواصم من القواصم','siyer',"el-Avâsım mine'l-Kavâsım",'أبو بكر بن العربي']
 ].map(function(x){return{re:new RegExp(x[0]),r:x[1],tr:x[2],y:x[3]}});
@@ -120,7 +128,7 @@ var A=$('#skA'),P=$('#skp'),cal=null,uyku=null,uykuSon=false,tekrar=false;
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=4,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=5,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -137,18 +145,24 @@ function arsivKitap(a){return getJ(IA+'metadata/'+a.ia).then(function(m){var md=
  return{id:'ia-'+a.ia,ia:a.ia,kay:'ia',dil:a.dil||'en',t:a.t||String(ilk(md.title)||a.ia).replace(/^LibriVox recording of\s*/i,''),tr:a.tr||'',y:a.y||[].concat(md.creator||[]).map(String),d:ac,r:a.r.slice(),serh:false,o:a.dil==='ar'?3:2,z:0,
   p:F.map(function(f){return{d:String(f.title||f.name.replace(/_64kb\.mp3$/i,'')).trim(),u:IA+'download/'+a.ia+'/'+encodeURIComponent(f.name),s:+f.size||0}}),pdf:null}}).catch(function(){return null})}
 function arsiv(){return getJ('data/sesli/arsiv.json?v='+KSURUM).then(function(j){return Promise.all((j.kitaplar||[]).map(arsivKitap))}).then(function(L){return L.filter(Boolean)}).catch(function(){return[]})}
-function insa(ilerle){var K={},bitti=0,top=KATEG.length;function say(){bitti++;if(ilerle)ilerle(bitti,top)}
- var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=arsiv();
+/* IslamHouse'ta raf kategorilerinde olmayan klasik okumalar (İbn Kesîr ve Beğavî tefsir serileri, Sahâbe tabloları, Buhârî/Müslim okumaları…):
+   data/sesli/ih-ek.json'daki her kayıt get-item ile tek tek okunur (8'er istek); izin listesi yine uygulanır. */
+function ekler(L,say){var out=[],i=0;
+  function bir(){if(i>=L.length)return Promise.resolve();var e=L[i++];return getJ(API+'get-item/'+e[0]+'/ar/json').then(function(x){var k=donustur(x,e[1]);if(k)out.push(k)}).catch(function(){}).then(function(){say();return bir()})}
+  var w=[];for(var n=0;n<8;n++)w.push(bir());return Promise.all(w).then(function(){return out})}
+function insa(ilerle){var K={},bitti=0,top=KATEG.length+1;function say(){bitti++;if(ilerle)ilerle(bitti,top)}
+ var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=arsiv(),ekP=getJ('data/sesli/ih-ek.json?v='+KSURUM).then(function(j){var L=j.kitaplar||[];top+=L.length-1;return ekler(L,say)}).catch(function(){say();return[]});
  return Promise.all(KATEG.map(function(c){var url=function(p){return API+'get-category-items/'+c[0]+'/audios/ar/ar/'+p+'/50/json'};
   return getJ(url(1)).then(function(j){var n=+((j.links||{}).pages_number)||1,ps=[Promise.resolve(j)];top+=n-1;if(ilerle)ilerle(bitti,top);
    for(var i=2;i<=n;i++)ps.push(getJ(url(i)).then(function(x){say();return x}).catch(function(){say();return{}}));say();return Promise.all(ps)})
-  .then(function(J){return[c[1],J]}).catch(function(){say();return[c[1],[]]})}))
- .then(function(R){
+  .then(function(J){return[c[1],J]}).catch(function(){say();return[c[1],[]]})}).concat([ekP]))
+ .then(function(R){var EK=R.pop();
   /* raf sırasıyla birleştir (bir kitap birden çok rafta olabilir) */
   KATEG.forEach(function(c){var J=(R.filter(function(r){return r[0]===c[1]})[0]||[0,[]])[1];J.forEach(function(j){liste(j).forEach(function(x){if(K[x.id]){if(K[x.id].r.indexOf(c[1])<0)K[x.id].r.push(c[1]);return}var k=donustur(x,c[1]);if(k)K[x.id]=k})})});
+  EK.forEach(function(k){if(!K[k.id])K[k.id]=k});
   if(!Object.keys(K).length)throw new Error('bos');
   /* ayrı yüklenmiş meclisler ("… [ 12 ] …") tek kitapta */
-  var SERI=/^(.*?\S)\s*\[\s*(\d+)\s*\]\s*(.*)$/,gr={};
+  var SERI=/^(.*?\S)\s*\[\s*(\d+)(?:\s*-\s*\d+)?\s*\]\s*(.*)$/,gr={};
   Object.keys(K).forEach(function(i){var k=K[i],m=SERI.exec(k.t);if(m)(gr[m[1]]=gr[m[1]]||[]).push([+m[2],m[3].replace(/^[\s-]+|[\s-]+$/g,''),k])});
   Object.keys(gr).forEach(function(taban){var L=gr[taban];if(L.length<2)return;L.sort(function(a,b){return a[0]-b[0]});var ana=L[0][2],y={};for(var q in ana)y[q]=ana[q];y.t=taban.trim();y.p=[];y.r=[];
    L.forEach(function(e){var n=e[0],ad=e[1],k=e[2];k.p.forEach(function(pr){y.p.push({d:k.p.length===1?n+'. '+(ad||pr.d):n+'. '+ad+' — '+pr.d,u:pr.u,s:pr.s})});k.r.forEach(function(r){if(y.r.indexOf(r)<0)y.r.push(r)});y.pdf=y.pdf||k.pdf;y.o=Math.max(y.o,k.o);y.z=Math.max(y.z,k.z);delete K[k.id]});
