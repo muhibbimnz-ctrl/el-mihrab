@@ -6,9 +6,9 @@
 'use strict';
 var API='https://api3.islamhouse.com/v3/paV29H2gm56kvLPy/main/';
 /* kapak renkleri: canlı, mavisiz */
-var RAF_RENK={kitap:['#0d5c3f','#1f9461'],akaid:['#4a1868','#8a44b8'],hadis:['#8a420c','#d27a18'],fikih:['#7a1027','#c4334f'],usul:['#6a440c','#b07f1c'],nahiv:['#7a1748','#c24687'],tecvid:['#0b5e4a','#21a17e'],tefsir:['#5a4f08','#a2911a'],mutun:['#8a3012','#cf5d28'],ahlak:['#6e1f3c','#b04a71'],arapca:['#1a6a34','#37aa5c'],ingilizce:['#94520a','#e0941a']};
-var RAFLAR=[['akaid','Akaid'],['hadis','Hadis'],['fikih','Fıkıh'],['usul','Usûl-i Fıkıh'],['tefsir','Tefsir'],['tecvid','Tecvid ve Kırâat'],['nahiv','Nahiv ve Sarf'],['mutun','Diğer Mütûn'],['ahlak','Dua ve Ahlak'],['arapca','Arapça Edebiyat'],['kitap','Sesli Kitaplar'],['ingilizce','English']];
-var RAF_AR={akaid:'العقيدة',hadis:'الحديث',fikih:'الفقه',usul:'أصول الفقه',tefsir:'التفسير',tecvid:'التجويد والقراءات',nahiv:'النحو والصرف',mutun:'المتون',ahlak:'الأذكار والآداب',arapca:'الأدب العربي',kitap:'كتب صوتية',ingilizce:'English'};
+var RAF_RENK={kitap:['#0d5c3f','#1f9461'],akaid:['#4a1868','#8a44b8'],hadis:['#8a420c','#d27a18'],fikih:['#7a1027','#c4334f'],usul:['#6a440c','#b07f1c'],nahiv:['#7a1748','#c24687'],tecvid:['#0b5e4a','#21a17e'],tefsir:['#5a4f08','#a2911a'],mutun:['#8a3012','#cf5d28'],ahlak:['#6e1f3c','#b04a71'],arapca:['#1a6a34','#37aa5c'],siyer:['#7a5a10','#c59a2a'],farsca:['#6a1a1a','#b0423a'],ingilizce:['#94520a','#e0941a']};
+var RAFLAR=[['akaid','Akaid'],['hadis','Hadis'],['fikih','Fıkıh'],['usul','Usûl-i Fıkıh'],['tefsir','Tefsir'],['tecvid','Tecvid ve Kırâat'],['nahiv','Nahiv ve Sarf'],['mutun','Diğer Mütûn'],['ahlak','Dua ve Ahlak'],['siyer','Siyer ve Tarih'],['arapca','Arapça Edebiyat'],['farsca','Farsça ve Doğu Edebiyatı'],['kitap','Sesli Kitaplar'],['ingilizce','English']];
+var RAF_AR={akaid:'العقيدة',hadis:'الحديث',fikih:'الفقه',usul:'أصول الفقه',tefsir:'التفسير',tecvid:'التجويد والقراءات',nahiv:'النحو والصرف',mutun:'المتون',ahlak:'الأذكار والآداب',arapca:'الأدب العربي',siyer:'السيرة والتاريخ',farsca:'ادبیات فارسی',kitap:'كتب صوتية',ingilizce:'English'};
 /* Yalnız klasik, Ehl-i Sünnet'in ortak kabul ettiği metinler alınır (IslamHouse için izin listesi).
    Vehhâbî/Selefî müelliflerin kitapları ve bu çevrenin şerh/dersleri alınmaz (15 Aralık 2026 kararı).
    [normalize başlıkta aranan, raf, Türkçe ad, müellif] */
@@ -18,15 +18,19 @@ var IZIN=[
  ['رياض الصالحين','hadis',"Riyâzü's-Sâlihîn",'الإمام النووي'],
  ['بلوغ المرام','hadis',"Bulûğu'l-Merâm",'ابن حجر العسقلاني'],
  ['عمده الاحكام','hadis',"Umdetü'l-Ahkâm",'عبد الغني المقدسي'],
+ ['مختصر صحيح البخاري للقرطبي','hadis',"Muhtasaru Sahîhi'l-Buhârî (Ebü'l-Abbas el-Kurtubî)",'أبو العباس القرطبي'],
+ ['تلخيص صحيح مسلم','hadis',"Telhîsu Sahîhi Müslim (Ebü'l-Abbas el-Kurtubî)",'أبو العباس القرطبي'],
  ['صحيح البخاري','hadis',"Sahîh-i Buhârî",'الإمام البخاري'],
  ['صحيح مسلم','hadis',"Sahîh-i Müslim",'الإمام مسلم'],
  ['سنن الترمذي|جامع الترمذي','hadis',"Sünen-i Tirmizî",'الإمام الترمذي'],
  ['سنن ابن ماجه','hadis',"Sünen-i İbn Mâce",'ابن ماجه'],
  ['سنن النسائي','hadis',"Sünen-i Nesâî",'الإمام النسائي'],
  ['سنن ابي داود','hadis',"Sünen-i Ebû Dâvûd",'أبو داود السجستاني'],
- ['الموطا','hadis',"el-Muvatta",'الإمام مالك بن أنس'],
+ ['الموطا|موطا مالك','hadis',"el-Muvatta",'الإمام مالك بن أنس'],
  ['الشمائل','hadis',"eş-Şemâilü'l-Muhammediyye",'الإمام الترمذي'],
  ['الادب المفرد','hadis',"el-Edebü'l-Müfred",'الإمام البخاري'],
+ ['اللؤلؤ والمرجان','hadis',"el-Lü'lü' ve'l-Mercân (Buhârî ve Müslim'in ittifak ettiği hadisler)",'محمد فؤاد عبد الباقي'],
+ ['جامع العلوم والحكم','hadis',"Câmiu'l-Ulûm ve'l-Hikem (Erbaîn üzerine)",'ابن رجب الحنبلي'],
  ['البيقونيه','hadis',"el-Manzûmetü'l-Beykûniyye (usûl-i hadis)",'عمر بن محمد البيقوني'],
  ['نخبه الفكر','hadis',"Nuhbetü'l-Fiker (usûl-i hadis)",'ابن حجر العسقلاني'],
  ['مختصر القدوري|متن القدوري','fikih',"Muhtasarü'l-Kudûrî (Hanefî)",'الإمام القدوري'],
@@ -43,40 +47,57 @@ var IZIN=[
  ['دليل الطالب','fikih',"Delîlü't-Tâlib (Hanbelî)",'مرعي الكرمي'],
  ['اخصر المختصرات','fikih',"Ahsarü'l-Muhtasarât (Hanbelî)",'ابن بلبان'],
  ['الرحبيه','fikih',"er-Rahbiyye (ferâiz)",'الرحبي'],
+ ['روضه الناظر','usul',"Ravzatü'n-Nâzır (usûl-i fıkıh)",'ابن قدامة المقدسي'],
  ['الورقات','usul',"el-Varakât",'إمام الحرمين الجويني'],
  ['مراقي السعود','usul',"Merâki's-Su‘ûd",'سيدي عبد الله العلوي الشنقيطي'],
  ['جمع الجوامع','usul',"Cem‘u'l-Cevâmi‘",'تاج الدين السبكي'],
+ ['الدره البهيه','nahiv',"ed-Dürretü'l-Behiyye (İmrîtî'nin Âcurrûmiyye nazmı)",'شرف الدين العمريطي'],
+ ['نظم الاجروميه لعبيد ربه','nahiv',"Âcurrûmiyye nazmı (Ubeydü Rabbih eş-Şinkîtî)",'عبيد ربه الشنقيطي'],
  ['الاجروميه','nahiv',"el-Âcurrûmiyye",'ابن آجروم الصنهاجي'],
- ['الفيه ابن مالك|الخلاصه الالفيه|اوضح المسالك','nahiv',"Elfiyye (İbn Mâlik)",'ابن مالك'],
+ ['اوضح المسالك','nahiv',"Evdahu'l-Mesâlik ilâ Elfiyyeti İbn Mâlik",'ابن هشام الأنصاري'],
+ ['الفيه ابن مالك|الخلاصه الالفيه','nahiv',"Elfiyye (İbn Mâlik)",'ابن مالك'],
  ['قطر الندي','nahiv',"Katru'n-Nedâ",'ابن هشام الأنصاري'],
  ['شذور الذهب','nahiv',"Şüzûru'z-Zeheb",'ابن هشام الأنصاري'],
  ['ملحه الاعراب','nahiv',"Mulhatü'l-İ‘râb",'الحريري'],
  ['لاميه الافعال','nahiv',"Lâmiyyetü'l-Ef‘âl (sarf)",'ابن مالك'],
+ ['شذا العرف','nahiv',"Şeze'l-Arf fî Fenni's-Sarf",'أحمد الحملاوي'],
  ['تحفه الاطفال','tecvid',"Tuhfetü'l-Etfâl",'سليمان الجمزوري'],
  ['الجزريه|المقدمه الجزريه|المقدمه فيما يجب علي قارئه','tecvid',"el-Mukaddimetü'l-Cezeriyye",'ابن الجزري'],
  ['الشاطبيه|حرز الاماني','tecvid',"eş-Şâtıbiyye",'الإمام الشاطبي'],
  ['الدره المضيه','tecvid',"ed-Dürretü'l-Mudiyye",'ابن الجزري'],
  ['طيبه النشر','tecvid',"Tayyibetü'n-Neşr",'ابن الجزري'],
  ['هدايه المرتاب','tecvid',"Hidâyetü'l-Mürtâb (müteşâbih)",'علم الدين السخاوي'],
+ ['التحفه السمنوديه','tecvid',"et-Tuhfetü's-Semennûdiyye",'إبراهيم السمنودي'],
+ ['بهجه اللحاظ','tecvid',"Behcetü'l-Lihâz (Hafs, Ravzatü'l-Huffâz tarîki)",'إبراهيم السمنودي'],
+ ['السلسبيل الشافي','tecvid',"es-Selsebîlü'ş-Şâfî (tecvid nazmı)",'عثمان سليمان مراد'],
+ ['غايه المريد في علم التجويد','tecvid',"Gâyetü'l-Mürîd fî İlmi't-Tecvîd",'عطية قابل نصر'],
  ['التبيان في اداب حمله القران','tecvid',"et-Tibyân fî Âdâbi Hameleti'l-Kur'ân",'الإمام النووي'],
  ['تفسير ابن كثير','tefsir',"Tefsîru İbn Kesîr",'ابن كثير'],
  ['تفسير الجلالين','tefsir',"Tefsîru'l-Celâleyn",'المحلي والسيوطي'],
  ['تفسير الطبري|جامع البيان','tefsir',"Câmi‘u'l-Beyân (Taberî)",'ابن جرير الطبري'],
+ ['التسهيل لعلوم التنزيل','tefsir',"et-Teshîl li-Ulûmi't-Tenzîl",'ابن جزي الكلبي'],
  ['الزمزميه','tefsir',"ez-Zemzemiyye (usûl-i tefsir)",'الزمزمي'],
  ['السلم المنورق','mutun',"es-Süllemü'l-Münevrak (mantık)",'الأخضري'],
  ['الجوهر المكنون','mutun',"el-Cevherü'l-Meknûn (belâgat)",'الأخضري'],
  ['عقود الجمان','mutun',"Ukûdü'l-Cümân (belâgat)",'السيوطي'],
  ['الاذكار للنووي|الاذكار النوويه|كتاب الاذكار','ahlak',"el-Ezkâr",'الإمام النووي'],
  ['حصن المسلم','ahlak',"Hısnü'l-Müslim (dualar)",'سعيد بن وهف القحطاني'],
+ ['صيد الخاطر','ahlak',"Saydü'l-Hâtır",'ابن الجوزي'],
+ ['جامع بيان العلم','ahlak',"Câmiu Beyâni'l-İlm ve Fadlihî",'ابن عبد البر'],
+ ['القناعه لابن السني','ahlak',"Kitâbü'l-Kanâ‘a",'ابن السني'],
  ['منظومه الاداب','ahlak',"Manzûmetü'l-Âdâb",'ابن عبد القوي'],
  ['نونيه البستي|عنوان الحكم','arapca',"Unvânü'l-Hikem (Büstî'nin Nûniyyesi)",'أبو الفتح البستي'],
  ['لاميه العجم','arapca',"Lâmiyyetü'l-Acem",'الطغرائي'],
+ ['منظومه ابي اسحاق الالبيري','arapca',"Elbîrî'nin Tâiyyesi (ilme teşvik)",'أبو إسحاق الإلبيري'],
+ ['موطاه الفصيح','arapca',"Muvatta'etü'l-Fasîh (Fasîh-i Sa‘leb nazmı, lügat)",'ابن المرحل'],
  ['البرده','arapca',"Kasîde-i Bürde",'الإمام البوصيري'],
  ['المعلقات','arapca',"el-Muallakât",''],
- ['ديوان الشافعي','arapca',"Dîvânü'ş-Şâfiî",'الإمام الشافعي']
+ ['ديوان الشافعي|ديوان الامام الشافعي','arapca',"Dîvânü'ş-Şâfiî",'الإمام الشافعي'],
+ ['الدره المضيئه في السيره','siyer',"ed-Dürretü'l-Mudîe fi's-Sîreti'n-Nebeviyye",'عبد الغني المقدسي'],
+ ['العواصم من القواصم','siyer',"el-Avâsım mine'l-Kavâsım",'أبو بكر بن العربي']
 ].map(function(x){return{re:new RegExp(x[0]),r:x[1],tr:x[2],y:x[3]}});
 /* bunlar hiçbir şekilde alınmaz: başlıkta, müellif/okuyucuda ya da açıklamada geçerse kitap çıkarılır */
-var YASAK=/محمد بن عبد الوهاب|ابن عبد الوهاب|ابن باز|عبد العزيز بن باز|العثيمين|ابن عثيمين|الفوزان|الالباني|ابن تيميه|شيخ الاسلام|ابن القيم|ابن قيم|السعدي|ابن جبرين|العصيمي|العنقري|البراك|الراجحي|ال الشيخ|ابن مانع|الحكمي|الوادعي|المدخلي|عبد الرزاق البدر|عبد المحسن العباد|ابن قاسم|بكر ابو زيد|كتاب التوحيد|الاصول الثلاثه|ثلاثه الاصول|القواعد الاربع|كشف الشبهات|نواقض الاسلام|الواسطيه|الحمويه|التدمريه|لمعه الاعتقاد|مسائل الجاهليه|الدروس المهمه|الوسائل المفيده|العبوديه|السفارينيه|نونيه القحطاني|القحطاني الاندلسي|حليه طالب العلم|تحفه الاخيار|زاد المعاد|الوابل الصيب/;
+var YASAK=/محمد بن عبد الوهاب|ابن عبد الوهاب|ابن باز|عبد العزيز بن باز|العثيمين|ابن عثيمين|الفوزان|الالباني|ابن تيميه|شيخ الاسلام|ابن القيم|ابن قيم|السعدي|ابن جبرين|العصيمي|العنقري|البراك|الراجحي|ال الشيخ|ابن مانع|حافظ الحكمي|حافظ بن احمد الحكمي|سلم الوصول|الجوهره الفريده|اعلام السنه المنشوره|الوادعي|المدخلي|عبد الرزاق البدر|عبد المحسن العباد|ابن قاسم|بكر ابو زيد|كتاب التوحيد|الاصول الثلاثه|ثلاثه الاصول|القواعد الاربع|كشف الشبهات|نواقض الاسلام|الواسطيه|الحمويه|التدمريه|لمعه الاعتقاد|مسائل الجاهليه|الدروس المهمه|الوسائل المفيده|العبوديه|السفارينيه|نونيه القحطاني|القحطاني الاندلسي|حليه طالب العلم|تحفه الاخيار|زاد المعاد|الوابل الصيب/;
 function normA(s){return String(s||'').replace(/[ً-ْٰـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')}
 function yasakli(k){return YASAK.test(normA(k.t+' '+(k.y||[]).join(' ')+' '+(k.yz||[]).join(' ')+' '+(k.d||'')))}
 /* IslamHouse kitabını izin listesine göre süz: şerh/ders hiç alınmaz; klasik metinse adı, müellifi ve rafı düzeltilir */
@@ -84,7 +105,7 @@ function secIH(L){var en={},out=[];L.forEach(function(k){var t=normA(k.t),m=null
   if(m==null)return;var z=IZIN[m];k.tr=z.tr;k.yz=k.y;k.y=z.y?[z.y]:[];k.r=[z.r];k.d='';
   var o=en[m];if(o==null){en[m]=out.length;out.push(k)}else if(k.p.length>out[o].p.length||(k.pdf&&!out[o].pdf&&k.p.length===out[o].p.length))out[o]=k});return out}
 /* Uygulamanın kendi bölümlerinden açılış: sesli.html?bolum=… (yalnız o bölümün rafları; geri o bölüme döner) */
-var BOLUM={medrese:{ad:'Sesli Mütûn',ust:'Medrese',r:['nahiv','mutun'],geri:'medrese.html'},tefsir:{ad:'Tefsir · Sesli',ust:'İhtisas',r:['tefsir'],geri:'ihtisas.html#tefsir'},fikih:{ad:'Fıkıh · Sesli',ust:'İhtisas',r:['fikih','usul'],geri:'ihtisas.html#fikih'},hadis:{ad:'Hadis · Sesli',ust:'İhtisas',r:['hadis'],geri:'ihtisas.html#hadis'},akaid:{ad:'Akaid · Sesli',ust:'İhtisas',r:['akaid'],geri:'ihtisas.html#akaid'},arapca:{ad:'Arapça sesli kitaplar',ust:'Diller',r:['arapca','kitap'],geri:'diller.html'},ingilizce:{ad:'English audiobooks',ust:'Diller',r:['ingilizce'],geri:'diller.html'}};
+var BOLUM={medrese:{ad:'Sesli Mütûn',ust:'Medrese',r:['nahiv','mutun'],geri:'medrese.html'},tefsir:{ad:'Tefsir · Sesli',ust:'İhtisas',r:['tefsir'],geri:'ihtisas.html#tefsir'},fikih:{ad:'Fıkıh · Sesli',ust:'İhtisas',r:['fikih','usul'],geri:'ihtisas.html#fikih'},hadis:{ad:'Hadis · Sesli',ust:'İhtisas',r:['hadis'],geri:'ihtisas.html#hadis'},akaid:{ad:'Akaid · Sesli',ust:'İhtisas',r:['akaid'],geri:'ihtisas.html#akaid'},arapca:{ad:'Arapça sesli kitaplar',ust:'Diller',r:['arapca','kitap'],geri:'diller.html'},farsca:{ad:'Farsça sesli kitaplar',ust:'Diller',r:['farsca'],geri:'diller.html'},ingilizce:{ad:'English audiobooks',ust:'Diller',r:['ingilizce'],geri:'diller.html'}};
 var BK=new URLSearchParams(location.search).get('bolum'),B=BOLUM[BK]||null;
 function bolumde(k){return!B||k.r.some(function(r){return B.r.indexOf(r)>=0})}
 var SERH=/^\s*(شرح|التقريرات|التعليق|تعليق|حواشي|حاشية|دروس|درس|مقامات|منارات|أسهل طريقة|دورة|مجالس|تقريب|توضيح|فوائد)/;
@@ -99,7 +120,7 @@ var A=$('#skA'),P=$('#skp'),cal=null,uyku=null,uykuSon=false,tekrar=false;
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=3,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=4,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
