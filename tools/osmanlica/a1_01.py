@@ -1,11 +1,7 @@
 # Ünite 1 — Elif ile «a» sesi. Biçim Selîka ile aynı; cümle = [Osmanlıca, okunuş, ""]. Metinler özgün.
 import json,os,re
 K=os.path.abspath(os.path.join(os.path.dirname(__file__),"..",".."))
-def C(s): return [[*x.split("|"),""] for x in s.strip().split("\n")]
-def D(s): return [[k,a,o,""] for k,a,o in (x.split("|") for x in s.strip().split("\n"))]
-def Q(s): # soru|okunuş|doğru|yanlış|yanlış
-    return [dict(s=a,tr=b,c=list(c),d=0) for a,b,*c in (x.split("|") for x in s.strip().split("\n"))]
-
+from ortak import C,D,Q,P
 giris=C("""
 بو بر آت.|Bu bir at.
 آت آق.|At ak.
@@ -106,7 +102,6 @@ esle=[x.split("|") for x in """سلام علیكم.|علیكم سلام.
 بابام نره‌ده؟|باغچه‌ده.
 تشكر ایدرم.|كوله كوله.""".split("\n")]
 
-def P(L): return [[a,"",b] for a,b in (x.split("|") for x in L.strip().split("\n"))]
 okuma=dict(baslik="علینك اوی",baslikTr="Ali'nin Evi",paragraflar=P("""
 علینك اوی كوچوك فقط كوزل. قاپیده بر بایراق وار. اوك اوكنده بویوك بر آغاچ وار.|Ali'nin evi küçük fakat güzel. Kapıda bir bayrak var. Evin önünde büyük bir ağaç var.
 اوده بر ماصا وار. ماصاده بر صاری طاباق و بر قارپوز وار. آناسی آش پیشیریور.|Evde bir masa var. Masada bir sarı tabak ve bir karpuz var. Anası aş pişiriyor.
@@ -167,12 +162,5 @@ sorular=Q("""
 ozet=dict(tr="Ali atını kayanın ardında buldu.",parca="علی آتنی قایانك آردنده بولدی.".split(),sahte="ماصاده طاباغی".split()))
 
 U=dict(id="a1-01",giris=dict(baslik="At, Ana, Baba",cumleler=giris),gramer=gramer,bosluk=bosluk,secim=secim,diyaloglar=diy,esle=esle,okuma=okuma,kur=kur,kelimeler=kel,hikaye=hik)
-# denetim
-tok=set(re.findall(r"[ء-يٱ-ۓ‌]+"," ".join(p[0] for p in hik["paragraflar"])))
-eksik=[k["k"] for k in kel if not set(k["bicim"])&tok]
-assert not eksik,("hikâyede yok",eksik)
-assert len(kel)==20 and len({k["k"] for k in kel})==20
-for L in (giris,gramer["ornekler"]):
-    for c in L: assert len(c[0].split())==len(c[1].split()),c
-json.dump(U,open(os.path.join(K,"data/osmanlica-ders/a1-01.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
-print("hikâye kelime:",sum(len(p[0].split()) for p in hik["paragraflar"]))
+from ortak import yaz
+yaz(U)
