@@ -365,6 +365,7 @@ function home(){
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
     ${k('#/yol/nahiv', '#6b4a2b', 'النَّحْو', 'Nahiv', 'Cümlenin yapısı ve i‘râb', 'Avâmil · Âcurrûmiyye · Katru’n-nedâ')}
+    ${k('sesli.html?bolum=medrese', '#6b4a2a', 'مُتُونٌ مَسْمُوعَة', 'Sesli Mütûn', 'Âcurrûmiyye ve ilmî metinler okunuşuyla: dinle, takip et, ezberle', '🎧 Sesli Kitaplık')}
    </div>
    <h2 class="md-h">Arapça</h2><div class="md-l">
     ${k('arapca.html?medrese=1', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Sesli dersler, hikâyeler, podcast, YDS denemeleri ve Arapça sözlük', 'YDS Arapça · el-Lügat sözlük içinde')}
