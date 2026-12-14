@@ -136,9 +136,9 @@ function arsivKitap(a){return getJ(IA+'metadata/'+a.ia).then(function(m){var md=
  var ac=String(ilk(md.description)||'').replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/gi,' ').replace(/\s+/g,' ').trim();if(ac.length>420)ac=ac.slice(0,400).replace(/\s\S*$/,'')+'…';
  return{id:'ia-'+a.ia,ia:a.ia,kay:'ia',dil:a.dil||'en',t:a.t||String(ilk(md.title)||a.ia).replace(/^LibriVox recording of\s*/i,''),tr:a.tr||'',y:a.y||[].concat(md.creator||[]).map(String),d:ac,r:a.r.slice(),serh:false,o:a.dil==='ar'?3:2,z:0,
   p:F.map(function(f){return{d:String(f.title||f.name.replace(/_64kb\.mp3$/i,'')).trim(),u:IA+'download/'+a.ia+'/'+encodeURIComponent(f.name),s:+f.size||0}}),pdf:null}}).catch(function(){return null})}
-function arsiv(){return getJ('data/sesli/arsiv.json').then(function(j){return Promise.all((j.kitaplar||[]).map(arsivKitap))}).then(function(L){return L.filter(Boolean)}).catch(function(){return[]})}
+function arsiv(){return getJ('data/sesli/arsiv.json?v='+KSURUM).then(function(j){return Promise.all((j.kitaplar||[]).map(arsivKitap))}).then(function(L){return L.filter(Boolean)}).catch(function(){return[]})}
 function insa(ilerle){var K={},bitti=0,top=KATEG.length;function say(){bitti++;if(ilerle)ilerle(bitti,top)}
- var pdfP=getJ('data/sesli/pdf.json').catch(function(){return{}}),arP=arsiv();
+ var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=arsiv();
  return Promise.all(KATEG.map(function(c){var url=function(p){return API+'get-category-items/'+c[0]+'/audios/ar/ar/'+p+'/50/json'};
   return getJ(url(1)).then(function(j){var n=+((j.links||{}).pages_number)||1,ps=[Promise.resolve(j)];top+=n-1;if(ilerle)ilerle(bitti,top);
    for(var i=2;i<=n;i++)ps.push(getJ(url(i)).then(function(x){say();return x}).catch(function(){say();return{}}));say();return Promise.all(ps)})
