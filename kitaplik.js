@@ -339,5 +339,20 @@ function oku(id,o,kapaninca){stil();var A=ayarA();A.duzen=A.duzen||'dikey';A.tem
   Y.querySelector('[data-gg]').onclick=function(){kapat()};Y.querySelector('[data-tt]').onclick=function(){kapat();setTimeout(function(){oku(id,o,kapaninca)},300)};
   Y.querySelector('[data-dis]').onclick=function(){var b=K&&veriBlob(K);if(!b)return;var u=URL.createObjectURL(b.type==='application/pdf'?b:new Blob([b],{type:'application/pdf'})),a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';if(/Android|iPhone|iPad/i.test(navigator.userAgent))a.download=(K.ad||'kitap')+'.pdf';document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},1000)}})}
 
-window.Kitaplik={goster:goster,oku:oku};
+/* Bağlantıdan kitap aç (Sesli Kitaplık "Metinle dinle"): PDF bir kez indirilip cihazda saklanır, sonra internetsiz açılır.
+   o: {id, ad, ilim, ilimAd} — aynı id ikinci kez indirilmez; kaldığın sayfa hatırlanır. */
+var inenler={};
+function acUrl(url,o,kapaninca){stil();if(inenler[o.id])return;
+ al(o.id).then(function(k){if(k&&veriBlob(k))return oku(o.id,o,kapaninca);
+  inenler[o.id]=1;var w=document.createElement('div');w.style.cssText='position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);z-index:90;background:rgba(28,24,21,.95);color:#f3ece2;padding:16px 20px;border-radius:16px;font:15px system-ui,sans-serif;text-align:center;min-width:240px;box-shadow:0 10px 30px rgba(0,0,0,.4)';
+  w.innerHTML='Kitap indiriliyor…<div style="height:6px;background:rgba(255,255,255,.15);border-radius:3px;margin:10px 0 4px;overflow:hidden"><i style="display:block;height:100%;width:0;background:#f5c76b"></i></div><small>%0</small>';document.body.appendChild(w);
+  var cub=w.querySelector('i'),yz=w.querySelector('small');
+  return fetch(url).then(function(r){if(!r.ok)throw new Error('İndirilemedi ('+r.status+')');var top=+r.headers.get('content-length')||0;
+   if(!r.body||!r.body.getReader)return r.blob();var rd=r.body.getReader(),par=[],al_=0;
+   function oku2(){return rd.read().then(function(x){if(x.done)return new Blob(par,{type:'application/pdf'});par.push(x.value);al_+=x.value.length;if(top){var y=Math.min(100,Math.round(100*al_/top));cub.style.width=y+'%';yz.textContent='%'+y+' · '+boyut(al_)+' / '+boyut(top)}else yz.textContent=boyut(al_);return oku2()})}return oku2()})
+  .then(function(blob){if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
+   var k={id:o.id,ilim:o.ilim||'sesli',ilimAd:o.ilimAd||'Sesli Kitaplık',ad:o.ad||'Kitap',boyut:blob.size,eklendi:Date.now(),sayfa:1,blob:blob,kaynak:url};
+   return koy(k)}).then(function(){w.remove();delete inenler[o.id];oku(o.id,o,kapaninca)})
+  .catch(function(x){w.remove();delete inenler[o.id];console.error(x);tost(x&&x.name==='QuotaExceededError'?'Cihazda yer yetmiyor':'Kitap indirilemedi; internet bağlantını kontrol et');if(kapaninca)kapaninca()})}).catch(function(x){tost(hataMetni(x));if(kapaninca)kapaninca()})}
+window.Kitaplik={goster:goster,oku:oku,acUrl:acUrl};
 })();

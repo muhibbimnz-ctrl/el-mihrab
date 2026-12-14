@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Sesli Kitaplık (15 Aralık 2026)
+- Ana ekrandaki **Sesli Kitaplık** kutucuğu `sesli.html` + `sesli.js` açar: kapaklı katalog, raflar (Sesli Kitaplar, Akaid, Hadis, Fıkıh, Usûl, Nahiv, Tecvid, Tefsir, Diğer Mütûn), arama, "Dinlemeye devam et", Kitaplığım (♡ kaydedilenler + dinlenenler), İşaretlerim (zamanlı işaret + not).
+- Oynatıcı: kaldığın yerden devam (kitap ve bölüm bazında), hız 0,75–2×, ±15/30 sn, uyku zamanlayıcısı (dakika ya da bölüm sonu), bölüm tekrarı, bölüm listesi, kilit ekranı denetimleri (Media Session).
+- **Metinle dinle:** kitabın PDF'i varsa (📖) `Kitaplik.acUrl` ile bir kez indirilip İhtisas okuyucusunda açılır (cihazda saklanır, "Bütün kitaplarım"da "Sesli Kitaplık" olarak görünür); ses altta çalmaya devam eder.
+- **Katalog:** `data/sesli/katalog.json`, `tools/sesli/katalog.py` tarafından IslamHouse'un herkese açık API'sinden (api3.islamhouse.com) üretilir; `.github/workflows/sesli.yml` her pazartesi ve betik değişince çalışır. Ses/PDF dosyaları kopyalanmaz, IslamHouse sunucusundan çalınır; kaynak her kitapta yazılıdır. Ayrı yüklenmiş meclisler (ör. عطر المجالس [ 1..61 ]) tek kitapta toplanır; PDF'i olmayan sesli kitaba aynı adlı Arapça kitabın PDF'i eşlenir. Katalog dosyası yoksa sayfa API'den canlı okur.
+- Telefonda saklananlar (hesaba gönderilmez): `sesli.v1`.
+
 ## Namaz ve Kur'an menüsü (25 Kasım 2026)
 - Menü `index.html` içindeki `#namaz` ekranıdır: arama, vakit satırı, kaldığın yer ve gruplu simge ızgarası. Öğeler `NMG` (grup, simge, ad, arama kelimeleri), simgeler `NI`, tıklama davranışı `NA` içinde.
 - Yeni sayfalar ortak `arac.css` ve `arac.js` kullanır: `kible.html`, `kaza.html`, `ozel.html`, `hatim.html`, `haber.html`, `soru.html`, `cami.html`. `./#namaz` menüyü, `./#okuma` mushafı açar.

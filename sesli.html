@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sesli Kitaplık — el-Mihrâb</title><meta name="theme-color" content="#efe7d6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=1"></script><script src="kitaplik.js?v=6" defer></script>
+<style>
+body{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+.sk{max-width:980px;margin:0 auto;padding:0 14px}
+.sk h1{font-family:var(--disp);font-size:30px;margin:0;color:var(--ink)}
+.sk-ar{font-family:Amiri,serif}
+.sk-ara{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:9px 12px;margin:8px 0 10px}
+.sk-ara input{flex:1;border:0;background:none;outline:none;font-size:16px;min-width:0}
+.sk-sek{display:flex;gap:6px;margin:0 0 10px}
+.sk-sek button{flex:1;border:1px solid var(--line2);background:none;border-radius:12px;padding:8px 4px;font-weight:600;color:var(--ink2);cursor:pointer}
+.sk-sek button.on{background:var(--acc);border-color:var(--acc);color:#fff}[data-theme="gece"] .sk-sek button.on{color:#0f1513}
+.sk-ch{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.sk-ch::-webkit-scrollbar{display:none}
+.sk-ch button{flex:none;border:1px solid var(--line2);background:var(--paper);border-radius:20px;padding:6px 13px;font-size:14px;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.sk-ch button.on{background:var(--ink2);color:var(--bg);border-color:transparent}
+.sk-sw{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin:2px 0 10px}.sk-sw label{display:flex;align-items:center;gap:6px;cursor:pointer}.sk-sw input{accent-color:var(--acc);width:17px;height:17px}
+.sk-bas{display:flex;align-items:baseline;justify-content:space-between;margin:16px 0 8px}.sk-bas h2{font-family:var(--disp);font-size:22px;margin:0}.sk-bas small{color:var(--muted)}
+.sk-raf{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.sk-raf::-webkit-scrollbar{display:none}.sk-raf .sk-k{width:128px;flex:none}
+.sk-izg{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:16px 12px}
+.sk-k{cursor:pointer;min-width:0}
+.sk-kp{position:relative;aspect-ratio:3/4;border-radius:6px 12px 12px 6px;padding:12px 10px 10px 14px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 10px 18px -12px rgba(30,20,10,.7),inset 5px 0 0 rgba(0,0,0,.18)}
+.sk-kp::before{content:"";position:absolute;inset:7px 7px 7px 11px;border:1px solid rgba(255,235,190,.45);border-radius:3px 8px 8px 3px;pointer-events:none}
+.sk-kp .t{font-family:Amiri,serif;font-weight:700;font-size:17px;line-height:1.35;direction:rtl;text-align:center;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin-top:8px;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.sk-kp .y{font-family:Amiri,serif;font-size:12.5px;direction:rtl;text-align:center;opacity:.88;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sk-kp .rz{position:absolute;top:6px;left:10px;font-size:10.5px;font-weight:700;letter-spacing:.06em;opacity:.85}
+.sk-kp .bd{position:absolute;bottom:0;left:0;height:4px;background:#f5c76b}
+.sk-k .alt{margin-top:6px;font-size:12.5px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.sk-k .alt i{font-style:normal;background:var(--accS);color:var(--acc);border-radius:6px;padding:0 5px;font-weight:700;font-size:11.5px}
+.sk-bos{color:var(--muted);text-align:center;padding:30px 10px}
+.sk-dh{width:100%;border:1px solid var(--line2);background:var(--paper);border-radius:12px;padding:11px;margin:14px 0;font-weight:600;color:var(--acc);cursor:pointer}
+.sk-not{font-size:12.5px;color:var(--muted);line-height:1.5;margin:18px 0 4px;border-top:1px solid var(--line);padding-top:10px}
+/* kitap ayrıntısı */
+.sk-sh{position:fixed;inset:0;z-index:40;background:rgba(20,14,8,.45);display:flex;align-items:flex-end;justify-content:center}
+.sk-shi{background:var(--bg);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px calc(110px + env(safe-area-inset-bottom,0px))}
+.sk-det{display:flex;gap:14px;align-items:flex-start}.sk-det .sk-kp{width:104px;flex:none}
+.sk-det h3{font-family:Amiri,serif;font-size:22px;line-height:1.35;margin:0;direction:rtl;text-align:right}
+.sk-det .yz{font-family:Amiri,serif;color:var(--muted);direction:rtl;text-align:right;font-size:16px}
+.sk-det .bil{font-size:13px;color:var(--muted);margin-top:6px}
+.sk-ac{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:16.5px;line-height:1.7;color:var(--ink2);margin:12px 0}
+.sk-bt{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+.sk-bt button,.sk-bt a{border:0;border-radius:12px;padding:11px 14px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;font-size:15px}
+.sk-bt .a{background:var(--acc);color:#fff}[data-theme="gece"] .sk-bt .a{color:#0f1513}
+.sk-bt .b{background:var(--paper);border:1px solid var(--line2);color:var(--ink2)}
+.sk-bt .b.on{background:var(--accS);color:var(--acc);border-color:var(--acc)}
+.sk-bl{margin-top:10px}
+.sk-bl .p{display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.sk-bl .p .n{width:28px;height:28px;border-radius:50%;background:var(--paper);border:1px solid var(--line2);display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:none;color:var(--ink2)}
+.sk-bl .p.cal .n{background:var(--acc);color:#fff;border-color:var(--acc)}
+.sk-bl .p .d{flex:1;min-width:0;font-family:Amiri,serif;font-size:16px;direction:rtl;text-align:right;overflow:hidden;text-overflow:ellipsis}
+.sk-bl .p small{color:var(--muted);font-size:12px;flex:none}
+.sk-bl .p .bit{color:var(--acc);font-size:13px}
+.sk-kpt{float:left;border:0;background:var(--paper);width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer;color:var(--ink2)}
+/* oynatıcı */
+#skp{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#1f2b26;color:#f4ecd8;box-shadow:0 -8px 24px rgba(0,0,0,.25);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));display:none;font-family:var(--ui)}
+#skp.on{display:block}
+#skp .ic{max-width:980px;margin:0 auto}
+#skp .ms{display:flex;align-items:center;gap:10px}
+#skp .ms .bk{flex:1;min-width:0;cursor:pointer}
+#skp .ms b{display:block;font-family:Amiri,serif;font-size:16px;direction:rtl;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#skp .ms small{display:block;font-size:12px;opacity:.75;direction:rtl;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#skp button{border:0;background:none;color:inherit;cursor:pointer;font:inherit}
+#skp .bb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none}
+#skp .bb svg{width:22px;height:22px}
+#skp .oy{width:46px;height:46px;background:#f5c76b;color:#1f2b26}
+#skp .cz{height:4px;background:rgba(255,255,255,.15);border-radius:2px;margin:6px 0 0;position:relative;cursor:pointer}
+#skp .cz i{position:absolute;left:0;top:0;bottom:0;background:#f5c76b;border-radius:2px}
+#skp .gn{display:none;padding-top:8px}
+#skp.buyuk .gn{display:block}
+#skp .zm{display:flex;justify-content:space-between;font-size:12px;opacity:.8;font-variant-numeric:tabular-nums;margin-top:6px}
+#skp input[type=range]{width:100%;accent-color:#f5c76b;margin:8px 0 0}
+#skp .kn{display:flex;justify-content:center;align-items:center;gap:18px;margin:4px 0 8px}
+#skp .kn .oy{width:58px;height:58px}#skp .kn .oy svg{width:28px;height:28px}
+#skp .ek{display:grid;grid-template-columns:repeat(6,1fr);gap:2px}
+#skp .ek button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;opacity:.9;padding:4px 0;border-radius:10px;min-width:0}
+#skp .ek button b{font-size:15px}
+#skp .ek button.on{background:rgba(245,199,107,.18);color:#f5c76b}
+#skp.buyuk .ms .kc,#skp.buyuk .cz{display:none}
+.sk-mn{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.4);display:flex;align-items:flex-end;justify-content:center}
+.sk-mn>div{background:var(--bg);color:var(--ink);width:100%;max-width:520px;border-radius:20px 20px 0 0;padding:14px 14px calc(16px + env(safe-area-inset-bottom,0px))}
+.sk-mn h4{margin:4px 0 10px;font-family:var(--disp);font-size:21px}
+.sk-mn .sec{display:flex;flex-wrap:wrap;gap:8px}.sk-mn .sec button{border:1px solid var(--line2);background:var(--paper);border-radius:12px;padding:10px 14px;font-weight:600;cursor:pointer;color:var(--ink2)}
+.sk-mn .sec button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.sk-mn textarea{width:100%;min-height:70px;border:1px solid var(--line2);border-radius:12px;background:var(--paper);padding:10px;margin:6px 0}
+.sk-ii .i{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.sk-ii .i .z{font-variant-numeric:tabular-nums;color:var(--acc);font-weight:700;flex:none;min-width:52px}
+.sk-ii .i .m{flex:1;min-width:0}.sk-ii .i .m b{font-family:Amiri,serif;font-size:15.5px;display:block;direction:rtl;text-align:right}
+.sk-ii .i .m small{color:var(--muted)}
+.sk-ii .i button{border:0;background:none;color:var(--muted);font-size:16px;cursor:pointer}
+/* metinle dinleme: okuyucu oynatıcının üstünde kalsın */
+body.sk-oku #kt-o{bottom:var(--skh,72px)}
+body.sk-oku #skp.buyuk{max-height:70vh;overflow:auto}
+</style></head><body>
+<div class="ust"><a class="geri" href="./">‹</a><div class="sag"><button type="button" id="skBilgi" aria-label="Bilgi">?</button></div></div>
+<div class="sk">
+ <h1>Sesli Kitaplık <span class="sk-ar" style="font-size:24px;color:var(--gold)">المكتبة الصوتية</span></h1>
+ <div class="sk-ara"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="skQ" type="search" placeholder="Kitap, müellif veya konu ara" autocomplete="off"></div>
+ <div class="sk-sek"><button class="on" data-s="kesfet">Keşfet</button><button data-s="kitaplik">Kitaplığım</button><button data-s="isaret">İşaretlerim</button></div>
+ <div id="skIc"><div class="sk-bos">Katalog yükleniyor…</div></div>
+ <p class="sk-not" id="skNot"></p>
+</div>
+<div id="skp"><div class="ic">
+ <div class="ms"><button class="bb kc" data-g15 aria-label="15 sn geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></svg></button>
+  <div class="bk" data-buyut><b id="skpT">—</b><small id="skpP">—</small></div>
+  <button class="bb oy kc" data-oy aria-label="Oynat/Durdur"></button><button class="bb" data-buyut aria-label="Büyüt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="skpOk" d="M6 15l6-6 6 6"/></svg></button></div>
+ <div class="cz" data-cz><i id="skpCz"></i></div>
+ <div class="gn">
+  <input type="range" id="skpR" min="0" max="1000" value="0" aria-label="Konum">
+  <div class="zm"><span id="skpS">0:00</span><span id="skpK">0:00</span></div>
+  <div class="kn">
+   <button class="bb" data-onc aria-label="Önceki bölüm"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+   <button class="bb" data-g15 aria-label="15 sn geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></svg></button>
+   <button class="bb oy" data-oy aria-label="Oynat/Durdur"></button>
+   <button class="bb" data-i30 aria-label="30 sn ileri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">30</text></svg></button>
+   <button class="bb" data-son aria-label="Sonraki bölüm"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+  </div>
+  <div class="ek">
+   <button data-hiz><b id="skpH">1×</b>Hız</button>
+   <button data-uyku><b id="skpU">☾</b>Uyku</button>
+   <button data-tekrar><b>⟲</b>Tekrar</button>
+   <button data-isaret><b>🔖</b>İşaret</button>
+   <button data-bolum><b>☰</b>Bölümler</button>
+   <button data-metin><b>📖</b>Metin</button>
+  </div>
+ </div>
+</div></div>
+<audio id="skA" preload="metadata"></audio>
+<script src="sesli.js?v=1"></script>
+</body></html>
