@@ -19,6 +19,9 @@ Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» d
 - Her ünite çalışınca `tools/osmanlica/kontrol/u-NN.txt` yazılır: tanıklarda **geçmeyen** yazımlar (yanlış şıklar hariç). Bunların çoğu tanıklı bir köke düzenli ek almış biçimlerdir; geri kalanı **kontrol edilecek** (ör. قیز، قارداش، ننه، ایپ، شیشه).
 
 ## Durum
-- Açık: Ünite 1–6 (alfabe, bitişme, elif, he, vav, ye). Sıradaki: **Ünite 7 «Kalın ve İnce Ünsüzler»** (ق-ك، غ-ك، ص-س، ط-ت; h), sonra 8 «Kef Çeşitleri», 9 «Kalıplaşmış Yazılışlar ve Tekrar» (ناصل، نره‌ده، نیچون، كبی، آرتق، قوزی، قورو; sayılar; soru eki).
+- Açık: Ünite 1–9 = **Bölüm I tamam** (alfabe, bitişme, elif, he, vav, ye, kalın-ince ünsüzler, kef çeşitleri, kalıp yazılışlar + sayılar + soru eki).
+  - 7 kaynak: Ankara 88544 (ق/ك، غ/ك، ط/ت çiftleri, طاغ، صرچه/سرچه) + AUZEF (ص، ط، h=ه). 8 kaynak: Keleş, «Osmanlı Türkçesinde Kâf Harfi» (dergipark cuid 865033) — 5 çeşit. 9 kaynak: AUZEF (ناصل، نیچون، كبی، آرتق، قوزی/قوری، sayılar, bitişik soru eki آزمی).
+  - Soru eki metinlerde hâlâ ayrı yazılıyor (okunuş kelime sayısı denetimi yüzünden); bitişik biçim 9. ünitede tablo ve okumada öğretildi.
+- Sıradaki: **Bölüm II, Ünite 10 «Çokluk Eki»**.
 - Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
 - Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.
