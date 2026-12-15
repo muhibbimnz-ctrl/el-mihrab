@@ -59,9 +59,8 @@ def bak(U):
     if sorted(W)!=sorted(P[n].split()): e.append('kelime farkı %s'%(set(W)^set(P[n].split())))
     if sorted(x['k'] for x in U['bosluk'])!=list(range(20)): e.append('bosluk %s'%[W[i] for i in range(20) if [x['k'] for x in U['bosluk']].count(i)!=1])
     ht=' '.join(p[0] for p in U['hikaye']['paragraflar']);dt=' '.join(s[1] for x in U['diyaloglar'] for s in x['satirlar']);it=' '.join(p[0] for p in U['bilgi']['paragraflar'])
-    for ad,t in(('hikaye',ht),('diyalog',dt)):
-        y=[k['k'] for k in U['kelimeler'] if not varmi(k['bicim'],t)]
-        if y:e.append(ad+' eksik %s'%y)
+    y=[k['k'] for k in U['kelimeler'] if not varmi(k['bicim'],' '.join((ht,dt,it)))]
+    if y:e.append('metinlerde eksik %s'%y)
     for k in U['kelimeler']:
         if not varmi(k['bicim'],k['ornek']):e.append('örnek? '+k['k'])
         if len(k['kalip'])!=2 or any(len(x)!=2 for x in k['kalip']):e.append('kalıp? '+k['k'])
