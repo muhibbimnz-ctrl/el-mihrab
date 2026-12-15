@@ -58,7 +58,7 @@ P={1:"afraid agree angry arrive bottom carefully clever finally hide laugh loud 
 P[28]="advertise deliver sign inform depend none realize suppose tool basic ahead probable prevent opportunity issue advantage professional appropriate friendship associate"
 P[29]="pet breakfast county flat puddle ride somehow else fear since scene remain different emotion concert instrument perform theater stage idiom"
 P[30]="president vote race prize athlete match competition compete cheer shoot pole web scan mention behavior contribute gain coach lord punish"
-# A2: 2. kitabın 30 ünitesi, kitaptaki sırayla (başlık, kelimeler). 31-40 (3. kitabın ilk 10 ünitesi) yazılmadan önce buraya eklenir.
+# A2: 2. kitabın 30 ünitesi, kitaptaki sırayla (başlık, kelimeler). 31-40: 3. kitabın ilk 10 ünitesi (35'te 'scare' A1'de geçtiği için yerine 'pumpkin').
 A2={
 1:('The Twelve Months',
    "anxious awful consist desire eager household intent landscape lift load lung motion pace polite possess rapidly remark seek shine spill"),
@@ -120,6 +120,26 @@ A2={
    "abstract annual clay cloth curtain deserve feather fertile flood furniture grave ideal intelligence nowadays obtain religious romantic shell shore wheel"),
 30:('The Taxi Driver',
    "appeal assume borrow client downtown dull embarrass fare former formula found invest loan practical quarter salary scholarship temporary treasure urge"),
+31:('The Real St. Nick',
+   "arise benefactor blacksmith charitable chimney compensate encounter exceed forge humble iron ladder modest occupy penny preach prosper province satisfaction sustain"),
+32:('The Shepherd and the Wild Sheep',
+   "acquire awkward caretaker deceive discourage fake hatred hut inferior lodge neglect newcomer offense overlook repay ridiculous satisfactory shepherd venture wheat"),
+33:('The Boy and His Sled',
+   "alley ax bunch chore decent disgrace elbow grateful irritate kid loose offend overnight persist pine scar sensation sled tease valentine"),
+34:('Tiny Tina',
+   "bloom compact curl decay dessert dip distant eclipse fairy grace leisure mankind passion pillow pulse refresh sneeze spice whistle wool"),
+35:('Trick-or-Treat!',
+   "acquaint cemetery curse disguise fancy flashlight hood inhabitant nourish pirate publication riddle rot pumpkin shortly skeleton spoil starve thrill wicked"),
+36:('The Senator and the Worm',
+   "alert broadcast bulletin bump chop closet console district drawer endure execute grasp rear senator skull stir tap tremendous underneath worm"),
+37:('Patsy Ann',
+   "abandon ambitious bark bay brilliant chin complaint deaf enthusiastic expedition horizon loyal mayor mutual overweight refuge restore rub senses veterinarian"),
+38:('The Anniversary Gift',
+   "anniversary arithmetic ashamed burst carpenter coal couch drip elegant fabric highlands ivory mill needle polish sew shed thread trim upwards"),
+39:('Dalton vs. the Bully',
+   "ail ally boast bounce bully carbohydrate crawl defeat dial dominant mercy nod opponent quarrel rival sore sting strain torture wrestle"),
+40:('Anna the Babysitter',
+   "absence aloud bald blanket creep divorce imitate infant kidnap nap nowhere pat relief reproduce rhyme suck urgent vanish wagon wrinkle"),
 }
 T=KITAP.split()
 if __name__=='__main__':
