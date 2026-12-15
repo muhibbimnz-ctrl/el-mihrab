@@ -26,6 +26,7 @@ Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» d
 - Bölüm II açık: 10 «Çokluk Eki» (kaynak AUZEF 3. ünite: ekler kendine özgü yazılır, ـلر, he ile biten kelimede ek ayrı).
 - Açık: 11 «Hâl Ekleri I» (AUZEF: ـی/ـیی، ـه/ـیه، ـده، ـدن; benzeşme yazılmaz). Hikâye sırası: 9 mektup → 10 bayram çarşısı → 11 köye yolculuk (yaz, köyde).
 - Açık: 12 «Hâl Ekleri II» (ilgi ـڭ/ـنڭ — Bölüm II'de sağır kef ڭ ile; vasıta ایله/ـله/ـیله; eşitlik ـجه). 12'nin hikâyesi: köyde Nine'nin mutfağı.
-- Sıradaki: **Ünite 13 «İyelik Ekleri»** (AUZEF: ـم، ـڭ، ـسی/ـی، ـمز، ـڭز، ـلری; ماصه سی; 3. kişiden sonra hâl ekinde ن: اونده).
+- Açık: 13 «İyelik Ekleri» (AUZEF: ماصه‌م…ماصه‌لری; ünsüzden sonra ünlü yazılmaz; 3. kişiden sonra n, i yazılmaz: قلمنی; bitişmeyen harften sonra ی: دفترینی). Hikâye: köyde Dede'nin bahçesi.
+- Sıradaki: **Ünite 14 «Zamirler ve İşaret Sözleri»** (AUZEF: بن، سن، او، بز، سز، اونلر/آنلر; بڭا/بكا، سكا، اوكا/آكا; بو، شو، او; بونی، بوكا، بونده).
 - Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
 - Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.
