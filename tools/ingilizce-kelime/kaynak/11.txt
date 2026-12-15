@@ -52,46 +52,75 @@ whole,dead,pleased|I can't eat the ___ cake alone. Please take some.|Pastanın t
 imply,owe,argue|You look at your watch. Do you ___ that it is late?|Saatine bakıyorsun. Geç olduğunu mu ima ediyorsun?
 honesty,trick,injustice|He finds a wallet and gives it back. People love his ___.|Bir cüzdan bulup geri veriyor. İnsanlar dürüstlüğünü çok seviyor.
 injustice,honesty,request|They pay her less than the men. This is an ___!|Ona erkeklerden daha az ödüyorlar. Bu bir haksızlık!
-#D The Smell of the Soup|Halk edebiyatı|Nasreddin Hoca bugün hâkim. Bir aşçı, fakir bir adamdan şikâyetçi.|Cook,Hodja,Poor man
-Cook: Judge! This man owes me money!|Hâkim bey! Bu adamın bana borcu var!
-Hodja: Calm down, please. What is your claim?|Sakin ol lütfen. İddian nedir?
-Cook: He stands at my door the whole day and smells my soup!|Bütün gün kapımda durup çorbamı kokluyor!
-Poor man: That is correct, sir. However, I don't eat it.|Bu doğru efendim. Ancak onu yemiyorum.
-Hodja: You only smell it?|Yalnız kokluyor musun?
-Poor man: Yes. I have one piece of dry bread. With the smell, it tastes good.|Evet. Bir parça kuru ekmeğim var. Kokuyla tadı güzel oluyor.
-Cook: You see? He uses my smell! He must pay!|Gördünüz mü? Kokumu kullanıyor! Ödemeli!
-Poor man: But that makes no sense! It's a silly trick, judge.|Ama bu çok mantıksız! Bu saçma bir oyun hâkim bey.
-Hodja: Don't argue. How much do you want, cook?|Tartışmayın. Ne kadar istiyorsun aşçı?
-Cook: Five coins. I'm a man of honesty. It's not a lot.|Beş akçe. Ben dürüst bir adamım. Çok değil.
-Hodja: I don't doubt it. Poor man, do you have any coins?|Şüphem yok. Sen, hiç akçen var mı?
-Poor man: Actually, I have five. They are for my dead father's grave.|Aslında beş tane var. Rahmetli babamın mezarı için.
-Hodja: Give them to me. Now, cook, I have a request: come here and listen.|Onları bana ver. Şimdi aşçı, bir ricam var: gel ve dinle.
-Cook: Listen? What do you imply?|Dinlemek mi? Ne ima ediyorsunuz?
-Hodja: Clink, clink, clink! Do you hear the sound of the money?|Şıngır, şıngır, şıngır! Paranın sesini duyuyor musun?
-Cook: Yes, I hear it...|Evet, duyuyorum...
-Hodja: Good. The sound of the money pays for the smell of the soup! Take your coins, poor man.|Güzel. Çorbanın kokusunu paranın sesi öder! Akçelerini al, ey fakir.
-Poor man: Thank you! My belief in you is strong, Hodja. Today there is no injustice!|Teşekkürler! Size inancım tam Hocam. Bugün haksızlık yok!
-Cook: Hmm. I'm not pleased. And false claims are expensive...|Hmm. Ben memnun değilim. Yalan iddialar da pahalıya patlıyor...
-#D True or False?|Okul|Öğretmen, sınıfta bir oyun oynatıyor.|Teacher,Emma,Leo
-Teacher: OK, class. I say a sentence, and you say "true" or "false".|Tamam çocuklar. Ben bir cümle söylüyorum, siz "doğru" veya "yanlış" diyorsunuz.
-Emma: Is it a trick, sir?|Bu bir oyun mu hocam?
-Teacher: Maybe! Number one: the moon is bigger than the sun.|Belki! Bir numara: Ay, Güneş'ten büyüktür.
-Leo: False! That's a silly sentence.|Yanlış! Bu saçma bir cümle.
-Teacher: Correct! Number two: a whole year has 365 days.|Doğru! İki numara: koca bir yılda 365 gün vardır.
-Emma: True! No doubt!|Doğru! Hiç şüphe yok!
-Leo: Wait. However, some years have 366 days.|Bir dakika. Ancak bazı yıllarda 366 gün var.
-Teacher: Very good, Leo! I'm pleased with you.|Çok iyi Leo! Senden memnunum.
-Emma: That's not fair! It's an injustice! My answer is also right.|Bu adil değil! Haksızlık! Benim cevabım da doğru.
-Teacher: Don't argue, please. You both get a point.|Tartışmayın lütfen. İkiniz de puan alıyorsunuz.
-Leo: Who is the judge here? The teacher or Emma?|Burada hâkim kim? Öğretmen mi, Emma mı?
-Emma: Ha ha. Do you imply that I talk a lot?|Ha ha. Çok konuştuğumu mu ima ediyorsun?
-Teacher: Number three: the water in the Dead Sea is very salty.|Üç numara: Ölü Deniz'in suyu çok tuzludur.
-Leo: True! That makes sense. Fish can't live there.|Doğru! Mantıklı. Orada balık yaşayamaz.
-Emma: My uncle claims that he can read a newspaper on that water!|Amcam o suyun üstünde gazete okuyabildiğini iddia ediyor!
-Teacher: Actually, he is right. You can't sink there.|Aslında haklı. Orada batamazsın.
-Leo: I have a request, sir. Can we play again tomorrow?|Bir ricam var hocam. Yarın yine oynayabilir miyiz?
-Teacher: Yes. Good questions are stronger than old beliefs. And, Emma, I owe you a point!|Evet. İyi sorular eski inançlardan güçlüdür. Emma, sana bir puan borcum var!
-Emma: Thank you for your honesty, sir!|Dürüstlüğünüz için teşekkürler hocam!
+#G
+trick|It's a trick!=Bu bir numara!;He is playing a trick on you.=Sana oyun oynuyor.;Can you teach me a card trick?=Bana bir kart numarası öğretir misin?
+silly|Don't be silly!=Saçmalama!;That's a silly question.=Bu saçma bir soru.;I feel silly in this hat.=Bu şapkayla komik hissediyorum.
+claim|He claims he is a doctor.=Doktor olduğunu iddia ediyor.;Where do I claim my bags?=Bagajımı nereden alıyorum?;That claim isn't true.=Bu iddia doğru değil.
+owe|How much do I owe you?=Borcum ne kadar?;You owe me a coffee.=Bana bir kahve borçlusun.;I owe you one.=Sana bir iyilik borçluyum.
+belief|It's an old belief.=Bu eski bir inanış.;Everybody has different beliefs.=Herkesin inancı farklı.;Her belief in me helps a lot.=Bana inanması çok yardımcı oluyor.
+argue|Let's not argue about it.=Bunun için tartışmayalım.;They argue all the time.=Sürekli tartışıyorlar.;Don't argue with your brother.=Kardeşinle tartışma.
+judge|Don't judge people by their clothes.=İnsanları kıyafetine göre yargılama.;Who are you to judge me?=Sen kimsin de beni yargılıyorsun?;The judge wants to hear you.=Hâkim sizi dinlemek istiyor.
+dead|My phone is dead.=Telefonum kapandı, şarjı bitti.;The line went dead.=Hat kesildi.;I'm dead tired.=Yorgunluktan ölüyorum.
+pleased|Pleased to meet you.=Tanıştığıma memnun oldum.;I'm very pleased with my new job.=Yeni işimden çok memnunum.;She won't be pleased about this.=Buna hiç sevinmeyecek.
+request|I have a small request.=Küçük bir ricam var.;Can I make a request?=Bir şey rica edebilir miyim?;Breakfast is served on request.=Kahvaltı istek üzerine verilir.
+doubt|I doubt it.=Hiç sanmıyorum.;No doubt about it.=Hiç şüphe yok.;I doubt he will come.=Geleceğini sanmıyorum.
+sense|That makes sense.=Mantıklı.;It doesn't make any sense.=Hiç mantıklı değil.;He has a good sense of humor.=Espri anlayışı iyidir.
+actually|Actually, I don't drink coffee.=Aslında ben kahve içmem.;Is it actually true?=Gerçekten doğru mu?;It's actually quite easy.=Aslında oldukça kolay.
+however|I like it. However, it's too expensive.=Beğendim. Ancak çok pahalı.;However, there is one problem.=Ancak bir sorun var.;It's late. However, we can try.=Geç oldu. Yine de deneyebiliriz.
+correct|Is that correct?=Doğru mu?;Please correct my mistakes.=Hatalarımı düzelt lütfen.;That's the correct answer.=Doğru cevap bu.
+false|True or false?=Doğru mu, yanlış mı?;It was a false alarm.=Yanlış alarmdı.;He gave a false name.=Sahte isim verdi.
+whole|I ate the whole cake.=Pastanın hepsini yedim.;Tell me the whole story.=Bana hikâyenin tamamını anlat.;I was home the whole day.=Bütün gün evdeydim.
+imply|What are you implying?=Ne demeye çalışıyorsun?;Your words imply that I'm wrong.=Sözlerinden haksız olduğum anlaşılıyor.;I don't want to imply anything bad.=Kötü bir şey ima etmek istemiyorum.
+honesty|Thank you for your honesty.=Dürüstlüğün için teşekkür ederim.;Honesty is the best policy.=En iyisi dürüst olmaktır.;In all honesty, I forgot.=Dürüst olayım, unuttum.
+injustice|This is an injustice!=Bu haksızlık!;She can't accept injustice.=Haksızlığa gelemez.;They are fighting against injustice.=Haksızlığa karşı mücadele ediyorlar.
+#S
+Tamirci işini bitirdi, ücreti soruyorsun.|How much do I owe you?=Borcum ne kadar?|Who are you to judge me?|Can you teach me a card trick?
+Biriyle yeni tanıştın.|Pleased to meet you.=Tanıştığıma memnun oldum.|True or false?|My phone is dead.
+Arkadaşın "Yarın kar yağar mı?" dedi, sen hiç sanmıyorsun.|I doubt it.=Hiç sanmıyorum.|You owe me a coffee.|That's the correct answer.
+Sana kahve getirdiler ama sen kahve içmiyorsun.|Actually, I don't drink coffee.=Aslında ben kahve içmem.|I'm dead tired.|Don't argue with your brother.
+Arkadaşın planını açıkladı, sana mantıklı geldi.|That makes sense.=Mantıklı.|It was a false alarm.|This is an injustice!
+Havaalanına indin, bavulunu arıyorsun.|Where do I claim my bags?=Bagajımı nereden alıyorum?|Tell me the whole story.|Don't be silly!
+Yazdığın İngilizce metni öğretmenine verdin.|Please correct my mistakes.=Hatalarımı düzeltin lütfen.|Breakfast is served on request.|They argue all the time.
+Arkadaşın yeni saçını beğenmediğini açıkça söyledi, kırılmadın.|Thank you for your honesty.=Dürüstlüğün için teşekkür ederim.|He claims he is a doctor.|It's an old belief.
+#D The Neighbor's Pot|Edebiyat|Nasreddin Hoca'ya akşama misafir gelecek. Karısıyla mutfakta konuşuyor.|Wife,Hodja
+Wife: Hodja, your brother's whole family is coming tonight.|Hoca, bu akşam kardeşinin bütün ailesi geliyor.
+Hodja: I know. Eight people! What are we cooking?|Biliyorum. Sekiz kişi! Ne pişiriyoruz?
+Wife: Rice and meat. But our pot is too small.|Etli pilav. Ama tenceremiz çok küçük.
+Hodja: That's a problem. Who has a big pot?|İşte bu bir sorun. Büyük tencere kimde var?
+Wife: Our neighbor Ali has one.|Komşumuz Ali'de var.
+Hodja: Ali? He doesn't like to give things to people.|Ali mi? O kimseye bir şey vermeyi sevmez.
+Wife: You are correct. Last month, he asked for money for an old plate!|Haklısın. Geçen ay eski bir tabak için para istedi!
+Hodja: And he sold bad oil to the widow on our street.|Bizim sokaktaki dul kadına da bozuk yağ sattı.
+Wife: Yes. He loves money more than honesty.|Evet. Parayı dürüstlükten çok seviyor.
+Hodja: Somebody must teach him a lesson.|Birinin ona bir ders vermesi lazım.
+Wife: Not tonight, Hodja! Tonight I only need a pot.|Bu akşam olmaz Hoca! Bu akşam bana yalnızca tencere lazım.
+Hodja: All right. I will go and make a request.|Peki. Gidip rica edeyim.
+Wife: Be nice to him. Don't argue.|Ona iyi davran. Tartışma.
+Hodja: I never argue. I only ask questions.|Ben hiç tartışmam. Yalnızca soru sorarım.
+Wife: Why are you smiling? Do you have an idea?|Neden gülümsüyorsun? Aklında bir şey mi var?
+Hodja: Maybe. Do we still have that very small pot?|Belki. O minicik tencere hâlâ bizde mi?
+Wife: Yes, it's on the shelf. Why do you need it?|Evet, rafta. Neden lazım?
+Hodja: Not today. Tomorrow you will see.|Bugün değil. Yarın görürsün.
+#D The Lesson|Edebiyat|Ertesi gün Ali, Hoca'nın evine geliyor. Hoca tencereyi geri vermek istiyor.|Ali,Hodja
+Hodja: Come in, Ali. I have something for you.|Gir Ali. Sana bir şeyim var.
+Ali: My big pot! So it isn't dead!|Büyük tencerem! Demek ölmemiş!
+Hodja: Of course not. A pot can't die, and it can't have a baby.|Tabii ki ölmedi. Tencere ne ölür ne doğurur.
+Ali: Then why did you tell me that silly story?|Öyleyse bana o saçma hikâyeyi neden anlattın?
+Hodja: Tell me first, why did you take the small pot?|Önce sen söyle, küçük tencereyi neden aldın?
+Ali: Because it was free. I was pleased.|Çünkü bedavaydı. Sevinmiştim.
+Hodja: Did you think that the story was true?|Hikâyenin doğru olduğunu mu düşündün?
+Ali: No. Actually, I had a doubt. But I said nothing.|Hayır. Aslında şüphelendim. Ama bir şey demedim.
+Hodja: Why not?|Neden demedin?
+Ali: Because I wanted the pot.|Çünkü tencereyi istiyordum.
+Hodja: You see? You believe a false story when it is good for you.|Gördün mü? İşine gelince yalan bir hikâyeye inanıyorsun.
+Ali: And when it was bad for me, I went to the judge.|İşime gelmeyince de hâkime gittim.
+Hodja: That is the whole lesson, my friend.|Dersin tamamı bu işte dostum.
+Ali: You are right. I'm sorry, Hodja.|Haklısın. Özür dilerim Hoca.
+Hodja: Don't say sorry to me. What about the oil?|Benden özür dileme. Ya yağ ne olacak?
+Ali: The bad oil? I owe that woman some money.|Bozuk yağ mı? O kadına para borcum var.
+Hodja: Then go and pay her today.|O zaman git, bugün öde.
+Ali: I will. Here, take your small pot back, too.|Öderim. Al, küçük tencereni de geri al.
+Hodja: Thank you. Now stay and have dinner with us!|Teşekkür ederim. Şimdi kal da bizimle yemek ye!
 #E
 How much do I owe you?|Twelve dollars, please.
 Is this answer correct?|No, look at it again.
@@ -101,31 +130,30 @@ Can I make a request?|Of course. What do you need?
 Are you pleased with your new job?|Yes, very. I love it.
 Is the fish dead?|No, look, it's moving!
 Do you believe his claim?|No, I doubt it.
-#H Nasreddin Hodja and the Pot|Edebiyat|Halk hikâyesi
-One morning, Nasreddin Hodja knocks on his neighbor's door. "Good morning, my friend," he says. "I have a small request. Can I borrow your big cooking pot? I have guests tonight." The neighbor is a rich man, but he doesn't like to share. He thinks for a moment. "All right," he says. "However, you must bring it back tomorrow."|Bir sabah Nasreddin Hoca komşusunun kapısını çalıyor. "Günaydın dostum," diyor. "Küçük bir ricam var. Büyük tencereni ödünç alabilir miyim? Bu akşam misafirim var." Komşu zengin bir adam ama paylaşmayı sevmez. Biraz düşünüyor. "Peki," diyor. "Ancak yarın geri getirmelisin."
-The next day, the Hodja returns with the pot. The neighbor looks inside, and he sees a small pot at the bottom. "What is this?" he asks. "Congratulations!" says the Hodja with a serious face. "Your pot has a baby!" The neighbor knows that this makes no sense. A pot can't have a baby! "What a silly old man," he thinks. But a free pot is a free pot.|Ertesi gün Hoca tencereyle geri geliyor. Komşu içine bakıyor ve dibinde küçük bir tencere görüyor. "Bu ne?" diye soruyor. "Gözün aydın!" diyor Hoca ciddi bir yüzle. "Tencerenin bir yavrusu oldu!" Komşu bunun mantıksız olduğunu biliyor. Tencere doğurmaz! "Ne saf ihtiyar," diye düşünüyor. Ama bedava tencere, bedava tenceredir.
-"Ah, of course," says the neighbor. "I have no doubt. She is a good mother." He takes both pots and closes the door. He is very pleased. That evening, he tells the whole story to his wife, and they laugh for a long time. "Give him all our pots!" says his wife. "Maybe they will have babies, too."|"Ah, elbette," diyor komşu. "Hiç şüphem yok. O iyi bir anne." İki tencereyi de alıp kapıyı kapatıyor. Çok memnun. O akşam bütün hikâyeyi karısına anlatıyor ve uzun uzun gülüyorlar. "Bütün tencerelerimizi ona ver!" diyor karısı. "Belki onların da yavrusu olur."
-A week later, the Hodja comes again. "My dear neighbor, can I borrow your pot?" This time, the neighbor runs to the kitchen. "Take the biggest one!" he says. "It is very expensive. Keep it as long as you want!" The Hodja thanks him and carries the pot home. One day passes, then three days, then a whole week. The pot does not come back.|Bir hafta sonra Hoca yine geliyor. "Sevgili komşum, tencereni ödünç alabilir miyim?" Bu sefer komşu mutfağa koşuyor. "En büyüğünü al!" diyor. "Çok pahalıdır. İstediğin kadar sende kalsın!" Hoca teşekkür edip tencereyi evine taşıyor. Bir gün geçiyor, sonra üç gün, sonra bütün bir hafta. Tencere geri gelmiyor.
-Finally, the neighbor goes to the Hodja's house. "Where is my pot?" he asks. The Hodja looks at the ground. "I'm so sorry," he says in a sad voice. "Your pot is dead." "Dead?" shouts the neighbor. "That is false! Pots can't die! This is a trick! You owe me a pot!" People hear them argue, and soon there is a crowd in the street.|Sonunda komşu Hoca'nın evine gidiyor. "Tencerem nerede?" diye soruyor. Hoca yere bakıyor. "Çok üzgünüm," diyor üzgün bir sesle. "Tenceren öldü." "Öldü mü?" diye bağırıyor komşu. "Bu yalan! Tencere ölmez! Bu bir hile! Bana bir tencere borçlusun!" İnsanlar tartışmalarını duyuyor ve çok geçmeden sokakta kalabalık toplanıyor.
-"Let's go to the judge!" says the neighbor. "This is a great injustice!" The old judge listens carefully to both men. "Hodja," he says, "do you really claim that a pot can die?" "Let me ask my neighbor one question," says the Hodja. "Last week, I said that your pot had a baby. What was your answer?" The neighbor's face becomes red. "I... I believed it," he says very quietly.|"Hâkime gidelim!" diyor komşu. "Bu büyük bir haksızlık!" Yaşlı hâkim iki adamı da dikkatle dinliyor. "Hoca," diyor, "gerçekten bir tencerenin ölebileceğini mi iddia ediyorsun?" "Komşuma bir soru sorayım," diyor Hoca. "Geçen hafta tencerenin yavrusu olduğunu söyledim. Cevabın ne oldu?" Komşunun yüzü kızarıyor. "Ben... inandım," diyor çok alçak sesle.
-"You see?" says the Hodja. "He has a strong belief that pots can have babies. Then why can't they die?" The whole room laughs, and even the judge can't stop. "That is correct," says the judge. He does not say it, but his eyes imply: you get what your honesty brings you. Actually, the Hodja gives the pot back the next morning. The lesson, however, stays with the neighbor for all his life.|"Gördünüz mü?" diyor Hoca. "Tencerelerin doğurabileceğine inancı tam. O zaman neden ölemesinler?" Bütün salon gülüyor, hâkim bile kendini tutamıyor. "Doğru," diyor hâkim. Söylemiyor ama gözleri şunu ima ediyor: dürüstlüğün ne getirirse onu alırsın. Aslında Hoca ertesi sabah tencereyi geri veriyor. Ancak ders, ömür boyu komşuda kalıyor.
-?Why does the Hodja need a big pot?|Hoca'nın neden büyük bir tencereye ihtiyacı var?|He has guests./He wants to sell it./His pot is dead.
-?What is inside the pot the next day?|Ertesi gün tencerenin içinde ne var?|A small pot/Some soup/Five coins
-?What does the neighbor think about the Hodja?|Komşu Hoca hakkında ne düşünüyor?|He is silly./He is a good cook./He is rich.
-?Why doesn't the neighbor say that it makes no sense?|Komşu neden bunun mantıksız olduğunu söylemiyor?|He wants the free pot./He can't hear well./He is afraid.
-?Which pot does he give the second time?|İkinci seferde hangi tencereyi veriyor?|The biggest one/The smallest one/An old one
-?What does the Hodja say about the second pot?|Hoca ikinci tencere için ne diyor?|It is dead./It has a baby./It is in the kitchen.
-?Where do they go?|Nereye gidiyorlar?|To the judge/To the market/To the neighbor's wife
-?What is the lesson?|Hikâyeden alınacak ders ne?|If you accept a lie when it helps you, you can lose later./Never borrow a pot./Judges don't laugh.
-#I Who Is Nasreddin Hodja?|Edebiyat tarihi|Bilgi metni
-A fat little man with a big white turban sits backwards on a donkey. Many people know this picture. It is Nasreddin Hodja, the hero of hundreds of funny stories. People in Turkey claim him, but so do people in Iran, Central Asia and the Arab world!|Büyük beyaz sarıklı, tombul, küçük bir adam eşeğe ters biniyor. Bu resmi birçok kişi bilir. O, yüzlerce komik hikâyenin kahramanı Nasreddin Hoca'dır. Türkiye'deki insanlar ona sahip çıkar ama İran'daki, Orta Asya'daki ve Arap dünyasındaki insanlar da!
-Was he actually a real man? Many people believe that he lived in the thirteenth century in Akşehir, a town in Turkey. You can visit his grave there. However, nobody knows the whole truth, and some writers doubt it.|Gerçekten yaşamış biri miydi? Birçok kişi onun on üçüncü yüzyılda, Türkiye'de bir ilçe olan Akşehir'de yaşadığına inanır. Orada mezarını ziyaret edebilirsiniz. Ancak gerçeğin tamamını kimse bilmez ve bazı yazarlar bundan şüphe eder.
-Why do people love these stories? First, they are short and silly, and they make us laugh. But there is good sense behind every joke. The Hodja is sometimes a teacher and sometimes a judge. He plays tricks on rich and proud people, and he fights injustice with a smile.|İnsanlar bu hikâyeleri neden sever? Birincisi, kısa ve komiktirler, bizi güldürürler. Ama her şakanın arkasında sağlam bir mantık vardır. Hoca bazen öğretmen, bazen hâkimdir. Zengin ve kibirli insanlara oyun oynar ve haksızlıkla gülümseyerek mücadele eder.
-Stories like these travel from mouth to mouth. That is why there is often more than one way to tell the same joke, and no single one is the correct one. So if you tell the story of the pot tonight, you can add your own words, too!|Böyle hikâyeler ağızdan ağıza dolaşır. Bu yüzden aynı fıkranın çoğu zaman birden fazla anlatılışı vardır ve hiçbiri tek doğru değildir. Yani bu akşam tencere hikâyesini anlatırsanız siz de kendi sözlerinizi ekleyebilirsiniz!
-?How does the Hodja sit on his donkey?|Hoca eşeğine nasıl biner?|Backwards/On one leg/He walks beside it.
-?Where is his grave?|Mezarı nerede?|In Akşehir/In Iran/In Istanbul
-?What is behind every joke?|Her şakanın arkasında ne var?|Good sense/A false name/Money
-?How do these stories travel?|Bu hikâyeler nasıl yayılır?|From mouth to mouth/Only in books/By donkey
+#H Nasreddin Hodja and the Pot|Edebiyat|Nasreddin Hoca fıkrası
+Nasreddin Hodja has many guests tonight, but he has only a small pot. He wants a big one, so he goes to his neighbor Ali. Ali is a rich man, but he never gives anything for free. "Can I use your big pot tonight?" asks Hodja. "All right," says Ali. "But bring it back tomorrow!"|Nasreddin Hoca'nın bu akşam çok misafiri vardır ama yalnızca küçük bir tenceresi vardır. Büyük bir tencere ister, bu yüzden komşusu Ali'ye gider. Ali zengin bir adamdır ama hiçbir şeyi karşılıksız vermez. "Bu akşam büyük tencereni kullanabilir miyim?" diye sorar Hoca. "Peki," der Ali. "Ama yarın geri getir!"
+The next day, Hodja brings the pot back. Ali looks inside and sees a very small pot there. "What is this?" he asks. "I have good news," says Hodja. "Your pot had a baby last night. This is the baby, so it belongs to you." Ali knows that this is a silly story. However, he is pleased, because now he has two pots. "Yes, yes," he says quickly. "My pot was pregnant. Thank you, Hodja!" He takes both pots and closes the door.|Ertesi gün Hoca tencereyi geri getirir. Ali içine bakar ve orada küçücük bir tencere görür. "Bu ne?" diye sorar. "Müjde," der Hoca. "Tenceren dün gece doğurdu. Bu da yavrusu, yani senin." Ali bunun saçma bir hikâye olduğunu bilir. Ama sevinir, çünkü artık iki tenceresi vardır. "Evet, evet," der hemen. "Tencerem hamileydi. Teşekkürler Hoca!" İki tencereyi de alıp kapıyı kapatır.
+A week later, Hodja comes again. "Can I use your big pot?" he asks. This time, Ali gives it to him with a big smile. "Of course!" he says. "Take good care of it." He thinks, "Maybe it will have another baby." He waits one day, and then two days. But Hodja doesn't come back.|Bir hafta sonra Hoca yine gelir. "Büyük tencereni kullanabilir miyim?" diye sorar. Ali bu kez tencereyi kocaman bir gülümsemeyle verir. "Tabii!" der. "Ona iyi bak." İçinden "Belki bir yavrusu daha olur," diye geçirir. Bir gün bekler, sonra iki gün. Ama Hoca geri gelmez.
+After a week, Ali goes to Hodja's house. "Where is my pot?" he asks. Hodja looks very sad. "I'm so sorry, Ali," he says. "Your pot is dead." "Dead?" shouts Ali. "Is this a trick? A pot can't die!" Hodja looks at him calmly. "You believed that it had a baby," he says. "So why can't it die?"|Bir hafta geçince Ali, Hoca'nın evine gider. "Tencerem nerede?" diye sorar. Hoca çok üzgün görünür. "Çok üzgünüm Ali," der. "Tenceren öldü." "Öldü mü?" diye bağırır Ali. "Bu bir oyun mu? Tencere ölmez!" Hoca ona sakin sakin bakar. "Doğurduğuna inandın," der. "Öyleyse neden ölmesin?"
+Ali is very angry, so he goes to the judge. Hodja goes with him. "Hodja has my pot," says Ali. "He claims that it is dead! This is an injustice." The judge turns to Hodja. "Is this true?" he asks. "Yes," says Hodja. "But first, please ask him about the small pot." The judge looks at Ali. Ali's face becomes red. "Two weeks ago, Hodja gave me a small pot," he says quietly. "He said that my pot had a baby, and I took it."|Ali çok öfkelenir ve hâkime gider. Hoca da onunla gider. "Tencerem Hoca'da," der Ali. "Öldüğünü iddia ediyor! Bu haksızlık." Hâkim Hoca'ya döner. "Bu doğru mu?" diye sorar. "Evet," der Hoca. "Ama önce ona küçük tencereyi sorun lütfen." Hâkim Ali'ye bakar. Ali'nin yüzü kızarır. "İki hafta önce Hoca bana küçük bir tencere verdi," der usulca. "Tenceremin doğurduğunu söyledi, ben de aldım."
+The judge starts to laugh. "So you believed the first story, because it gave you a pot," he says. "Now you must believe the second story, too. Go home, Ali." All the people in the room laugh. Ali has no answer. He walks home alone, and he thinks about it the whole night.|Hâkim gülmeye başlar. "Demek ilk hikâyeye inandın, çünkü sana bir tencere kazandırdı," der. "Şimdi ikinci hikâyeye de inanmak zorundasın. Evine git Ali." Odadaki herkes güler. Ali'nin verecek cevabı yoktur. Evine yalnız döner ve bütün gece bunu düşünür.
+The next day, Hodja calls Ali to his house. The big pot is on the table. "Here is your pot," says Hodja. "I don't want it. I only wanted to teach you something. You know that a story is false, but you say yes when you can get something from it." Ali takes his pot. "You are right, Hodja," he says. After that day, Ali is an honest neighbor, and he gives his pot to everybody who needs it.|Ertesi gün Hoca, Ali'yi evine çağırır. Büyük tencere masanın üstündedir. "İşte tenceren," der Hoca. "Onu istemiyorum. Yalnızca sana bir şey öğretmek istedim. Bir hikâyenin yalan olduğunu bile bile, işine gelince evet diyorsun." Ali tenceresini alır. "Haklısın Hoca," der. O günden sonra Ali dürüst bir komşu olur ve tenceresini ihtiyacı olan herkese verir.
+?Why does Hodja need a big pot?|Hoca'ya neden büyük tencere lazım?|He has many guests./His pot is dead./He wants to sell it.
+?What is inside the pot when it comes back?|Tencere geri geldiğinde içinde ne var?|A very small pot/Some rice/Money
+?Does Ali believe the first story?|Ali ilk hikâyeye inanıyor mu?|No, but he is pleased./Yes, he is sure./He doesn't hear it.
+?Why does Ali smile the second time?|Ali ikinci seferde neden gülümsüyor?|He wants another small pot./He likes Hodja's guests./He wants some food.
+?What does Hodja say about the big pot?|Hoca büyük tencere için ne diyor?|"It is dead."/"It is lost."/"It is mine."
+?Who does Ali go to?|Ali kime gidiyor?|The judge/The doctor/His brother
+?What does the judge say?|Hâkim ne diyor?|Ali must believe the second story, too./Hodja must pay./The small pot is bad.
+?What does Hodja do the next day?|Hoca ertesi gün ne yapıyor?|He gives the big pot back./He sells the pot./He buys a new pot.
+#I Who Is Nasreddin Hodja?|Kültür|Bilgi metni
+Nasreddin Hodja is the most famous funny man in Turkish stories. According to an old belief, he lived in Akşehir in the thirteenth century. His grave is there, and every July, people come to Akşehir to celebrate him.|Nasreddin Hoca, Türk hikâyelerinin en ünlü güldüren kişisidir. Eski bir inanışa göre on üçüncü yüzyılda Akşehir'de yaşamıştır. Mezarı oradadır ve insanlar her temmuz onu anmak için Akşehir'e gelir.
+In pictures, he wears a big white turban and rides his donkey. Sometimes he sits on it the wrong way! He can look silly, but his words make sense. He doesn't argue or shout. He tells a joke, and then people see their own mistakes. A joke can imply many things that are difficult to say directly.|Resimlerde kocaman beyaz bir sarık takar ve eşeğine biner. Bazen eşeğe ters oturur! Saçma görünebilir ama sözleri mantıklıdır. Tartışmaz, bağırmaz. Bir fıkra anlatır, insanlar da kendi hatalarını görür. Bir fıkra, doğrudan söylenmesi zor birçok şeyi sezdirebilir.
+People tell his stories from the Balkans to China, and many countries claim him. In Iran he is called Mulla Nasreddin, and in Uzbekistan he is Afandi. Maybe he didn't say all of these things himself. But no one can doubt that he still makes us laugh.|Hikâyeleri Balkanlar'dan Çin'e kadar anlatılır ve birçok ülke onu sahiplenir. İran'da ona Molla Nasreddin, Özbekistan'da Efendi denir. Belki bunların hepsini kendisi söylememiştir. Ama bizi hâlâ güldürdüğünden kimse şüphe edemez.
+?Where is Hodja's grave?|Hoca'nın mezarı nerede?|In Akşehir/In Iran/In China
+?What does he ride?|Neye biniyor?|A donkey/A horse/A camel
+?How does he show people their mistakes?|İnsanlara hatalarını nasıl gösteriyor?|With jokes/With loud words/With books
+?What do people call him in Uzbekistan?|Özbekistan'da ona ne denir?|Afandi/Mulla/Ali
 #R
 Sana on dolar borcum var.|I owe/you/ten dollars.|to you/owes
 Bu hiç mantıklı değil.|This/doesn't make/sense.|doesn't do/doubt.
