@@ -650,7 +650,7 @@ function bagla(){
 
 /* ---------- Başlat ---------- */
 trAyarla();okAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-getir(KOK+'harita.json?v=66').then(function(h){H=h;var hs=(location.hash||'').slice(1),sec=hs==='uniteler',id=(sec?'':hs)||S.son||h.uniteler[0].id;yukle(id,hs&&!sec?1:S.sek);if(sec)haritaAc()})
+getir(KOK+'harita.json?v=82').then(function(h){H=h;var hs=(location.hash||'').slice(1),sec=hs==='uniteler',id=(sec?'':hs)||S.son||h.uniteler[0].id;yukle(id,hs&&!sec?1:S.sek);if(sec)haritaAc()})
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id==='uniteler')haritaAc();else if(H&&id&&id!==UID)yukle(id,1)});
 })();

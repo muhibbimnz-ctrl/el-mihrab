@@ -63,7 +63,9 @@ def yaz(U,v=1):
             t={k["k"] for k in x["kelimeler"]}&{k["k"] for k in kel}
             assert not t,(uid,"önceki ünitede var",t)
     say=[(c[0],c[1]) for c in U["giris"]["cumleler"]+U["gramer"]["ornekler"]]+[(s[1],s[2]) for d in U["diyaloglar"] for s in d["satirlar"]]+[(p[0],p[2]) for p in U["okuma"]["paragraflar"]+h]
-    for a,b in say: assert len(a.split())==len(b.split()),(uid,"okunuş kelime sayısı tutmuyor",a,b)
+    bad=[(a,b) for a,b in say if len(a.split())!=len(b.split())]
+    for a,b in bad: print("SAYI:",uid,"|",a,"|",b)
+    assert not bad,(uid,"okunuş kelime sayısı tutmuyor",len(bad))
     for q in U["bosluk"]: assert q["s"].count("___")==1 and len(set(q["c"]))==3,(uid,q)
     for k in ("bosluk","secim"): assert len(U[k])>=8,(uid,k)
     assert len(U["esle"])>=6 and len(U["kur"])>=4 and len(U["okuma"]["sorular"])>=5 and len(U["hikaye"]["sorular"])>=7,(uid,"alıştırma sayısı")
