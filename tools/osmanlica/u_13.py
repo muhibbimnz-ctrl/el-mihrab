@@ -91,7 +91,7 @@ kelimeler=kelime("""
 میوه|meyve|meyve|isim|Farsça|آغاجده بیتن و یینن شی|ağaçta biten ve yenen şey|آیشه‌نڭ سپتی میوه ایله طولو.|Ayşe'nin sepeti meyve ile dolu.||میوه میوه‌لری میوه‌لی
 اریك|erik|erik|isim|Türkçe|اكشیجه، یووارلاق بر میوه|ekşice, yuvarlak bir meyve|اریكلر هنوز یشیل ایدی.|Erikler henüz yeşil idi.||اریك اریكلر
 جویز|ceviz|ceviz|isim|Arapça|قابوغی سرت، ایچی یاغلی بر میوه|kabuğu sert, içi yağlı bir meyve|جویزڭ كولكه‌سنده اوطوردیلر.|Cevizin gölgesinde oturdular.||جویز جویزڭ
-دوت|dut|dut|isim|Farsça|اوفاق، یوموشاق و طاتلی بر میوه|ufak, yumuşak ve tatlı bir meyve|آیشه دوتلری سپتنه توپلادی.|Ayşe dutları sepetine topladı.||دوت دوتلری
+دوت|dut|dut|isim|Farsça|اوفاق، یوموشاق و طاتلی بر میوه|ufak, yumuşak ve tatlı bir meyve|آیشه دوتلری سپتنه طوپلادی.|Ayşe dutları sepetine topladı.||دوت دوتلری
 قاوون|kavun|kavun|isim|Türkçe|صاری، قوقولی و طاتلی بر میوه|sarı, kokulu ve tatlı bir meyve|قاوونڭ قوقوسی نه كوزل!|Kavunun kokusu ne güzel!||قاوون قاوونڭ قاوونلر قاوونی
 قارپوز|karpuz|karpuz|isim|Farsça|ایچی قیرمزی، صولی و بویوك بر میوه|içi kırmızı, sulu ve büyük bir meyve|ننه‌لری قارپوزی كسدی.|Nineleri karpuzu kesti.||قارپوز قارپوزلر قارپوزی
 خیار|hıyar|salatalık|isim|Farsça|یشیل و اوزون بر سبزه|yeşil ve uzun bir sebze|بوستانده خیارلر واردی.|Bostanda hıyarlar vardı.||خیار خیارلر
@@ -108,7 +108,7 @@ hikaye=dict(baslik="دده‌نڭ باغچه‌سی",baslikTr="Dedenin Bahçesi"
 كویده صباح اولدی. دده چوجوقلری باغچه‌سنه كوتوردی. باغچه‌سی چوق كنیش ایدی.|Köyde sabah oldu. Dede çocukları bahçesine götürdü. Bahçesi çok geniş idi.
 باغچه‌نڭ اورته‌سنده بر جویز آغاجی واردی. یاپراقلری یشیل، كولكه‌سی سرین ایدی. دده: «بو آغاجی بنم بابام دیكدی» دیدی.|Bahçenin ortasında bir ceviz ağacı vardı. Yaprakları yeşil, gölgesi serin idi. Dede: «Bu ağacı benim babam dikti» dedi.
 علی‌نڭ چیچكلری آچمشدی. آریلر چیچكلرڭ اوستنده اوچیوردی. علی چیچكلرینی صولادی و چوق سویندی.|Ali'nin çiçekleri açmıştı. Arılar çiçeklerin üstünde uçuyordu. Ali çiçeklerini suladı ve çok sevindi.
-آیشه اریك آغاجنه باقدی. اریكلر هنوز یشیل ایدی، فقط دوت آغاجنڭ داللری میوه‌لی ایدی. آیشه دوتلری سپتنه توپلادی.|Ayşe erik ağacına baktı. Erikler henüz yeşil idi, fakat dut ağacının dalları meyveli idi. Ayşe dutları sepetine topladı.
+آیشه اریك آغاجنه باقدی. اریكلر هنوز یشیل ایدی، فقط دوت آغاجنڭ داللری میوه‌لی ایدی. آیشه دوتلری سپتنه طوپلادی.|Ayşe erik ağacına baktı. Erikler henüz yeşil idi, fakat dut ağacının dalları meyveli idi. Ayşe dutları sepetine topladı.
 بوستانده قاوونلر، قارپوزلر و خیارلر واردی. دده بر قاوونی قوقلادی: «بو اولغون» دیدی و قوپاردی.|Bostanda kavunlar, karpuzlar ve hıyarlar vardı. Dede bir kavunu kokladı: «Bu olgun» dedi ve kopardı.
 صوكره هپسی جویزڭ كولكه‌سنده اوطوردیلر. ننه‌لری قارپوزی كسدی. علی: «بو بزم باغچه‌مزڭ قارپوزی!» دیدی.|Sonra hepsi cevizin gölgesinde oturdular. Nineleri karpuzu kesti. Ali: «Bu bizim bahçemizin karpuzu!» dedi.
 آقشام دده علی‌یه كوچك بر اریك آغاجی كوستردی: «بو آغاج سنڭ اولسون. اونی سن دیك، سن صولا!» علی آغاجنی دیكدی و چوق سویندی.|Akşam Dede Ali'ye küçük bir erik ağacı gösterdi: «Bu ağaç senin olsun. Onu sen dik, sen sula!» Ali ağacını dikti ve çok sevindi."""),
@@ -117,7 +117,7 @@ sorular=Q("""
 جویز آغاجنی كیم دیكمش؟|Ceviz ağacını kim dikmiş?|دده‌نڭ باباسی|علی|ننه
 آریلر نره‌ده اوچیوردی؟|Arılar nerede uçuyordu?|چیچكلرڭ اوستنده|دڭزڭ اوستنده|اوڭ ایچنده
 اریكلر ناصل ایدی؟|Erikler nasıl idi?|هنوز یشیل|اولغون|قیرمزی
-آیشه سپتنه نه توپلادی؟|Ayşe sepetine ne topladı?|دوتلری|اریكلری|جویزلری
+آیشه سپتنه نه طوپلادی؟|Ayşe sepetine ne topladı?|دوتلری|اریكلری|جویزلری
 دده هانكی میوه‌یی قوپاردی؟|Dede hangi meyveyi kopardı?|بر قاوونی|بر قارپوزی|بر خیاری
 آقشام علی نه دیكدی؟|Akşam Ali ne dikti?|كوچك بر اریك آغاجی|بر جویز آغاجی|بر خیار"""),
 ozet=dict(tr="Dede çocukları bahçesine götürdü; meyve topladılar, gölgede karpuz yediler ve Ali kendi erik ağacını dikti.",parca="دده چوجوقلری باغچه‌سنه كوتوردی و علی آغاجنی دیكدی.".split(),sahte=["مكتبه","صاتدی"])))
