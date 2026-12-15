@@ -13,6 +13,8 @@
 - Sayfalar: `ingilizce-unite.html` (doğrudan düzenlenir), Farsça için `tools/farsca/_govde.html` → `sayfa_kur.py`. `tip: "yds"` ünitelerde sekmeler Arapça C1 ile aynı.
 - Yayın: `tools/yds-ders/yayin.sh "YDS: İngilizce C2-02, Farsça C2-02"` (main'e gönderir).
 
+- Kilit: yazmaya başlamadan `tools/yds-ders/kilit.sh al` (DOLU derse başka oturum yazıyordur, bırak), bitince `kilit.sh birak`.
+
 ## İçerik kuralları (Arapça C1 ile aynı)
 - giriş 5+, gramer/strateji anlatımı (4–5 numaralı paragraf) + 1–3 tablo + kartlar + 2–4 not + 10 örnek; boşluk 8 (5 şık), seçim 8, eşleştirme 6; **deneme 20+** (5 şık, Türkçe çözüm); okuma 5 paragraf (260+ kelime), 5 soru; eşdizim 12, eşdizim sorusu 8; 20 akademik kelime; akademik parça 5 paragraf (330–520 kelime, 20 kelimenin hepsi geçer), 7 soru (5 şık).
 - 01: her tipten karışık. 02–15: denemenin en az 12–14 sorusu ünitenin kendi soru tipinden, kalanı karışık (10 ve 11'de 4–5 ayrı parça × 4 soru). 16–23 (alan üniteleri): 4 Kelime · 2 Edat · 2 Gramer · 5 Cloze · 2 Cümle tamamlama · 1+1 çeviri · 2–3 Paragraf · 1 Yakın anlam · 1 Paragrafta boşluk · 1 Anlamı bozan; hepsi alanın konusundan. 24: genel tekrar.
