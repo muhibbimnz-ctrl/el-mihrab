@@ -35,7 +35,8 @@ Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» d
 - Açık: 19 «Gelecek, Şart, Gereklilik» (AUZEF; -malı kişi ekleri öğretilmedi). Hikâye: Dede ile Nine İstanbul'a misafir geliyor. Düzeltme: «eve» = اوه (ایوه yanlıştı; u-15, u-16'da düzeltildi).
 - Açık: 20 «Fiilimsiler» (AUZEF). Hikâye: Dede ve Nine ile Boğaz vapur gezisi. dalga = طالغه, doğru = طوغرو (u-13 ve u-48'deki دوغرو düzeltildi).
 - Açık: 21 «Ek-fiil ve Soru». AUZEF PDF'inde ek-fiil bölümü yok (0–200.000 tarandı); kaideler yalnız tanık derleminden: ایدی/ایمش/ایسه ayrı, ـدر bitişik (ve ayrı), bitişikte ی (اولسه یدی، میدی), میم/میز/میدر. ایسه‌م، ایسه‌ڭز tanıksız → kontrol edilecek. Hikâye: Dede'nin askerlik hikâyesi, iskelede uğurlama.
-- Sıradaki: **Ünite 22 «Türkçe Metin Okuma»** (Bölüm II tekrarı: masal ve mektup).
+- Açık: 22 «Türkçe Metin Okuma» (tekrar: kökü bul, ekleri ayır; masal «Karınca ile Serçe» Nine'nin mektubunda). karınca = قرنجه (Redhouse), ambar = انبار. → **Bölüm II tamam.**
+- Durum (15 Ara 2026): açık 1–22 ve 47–50 (26 ünite). Sıradaki: **Bölüm III, Ünite 23 «Arapçaya Mahsus Harfler ve Hemze»**. Hikâye kadrosuna eklenenler: Hasan (Ali'nin sınıf arkadaşı), Kemal Bey (eski Bâbıâli kâtibi, rik'a hocası), büyük dede Mehmed Efendi (Ahmed Efendi'nin dedesi, mektubu 50'de).
 - Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
 - Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.
 
