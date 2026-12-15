@@ -428,3 +428,71 @@ html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:15.5px!important}html.mx 
 html.mx[data-mxs=medrese] .md-k{align-items:center!important}
 html.mx[data-mxs=medrese] .md-k .rk{height:104px!important;min-height:0!important;align-self:center!important;margin:6px 0 6px 8px!important}
 @media (min-width:900px){html.mx[data-mxs=medrese] .md-l{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}}
+
+/* ═════ 5. tur: ana sayfa ekranı tam doldurur (boşluk yok, kayma yok) ═════ */
+html.mx.mx-evde,html.mx.mx-evde body{overflow:hidden!important;overscroll-behavior:none!important;height:100%!important}
+html.mx #home.scr{overscroll-behavior:none!important;touch-action:manipulation}
+html.mx #home .hmgrid{flex:1 1 auto!important;min-height:0!important;margin:0!important;grid-template-rows:repeat(3,minmax(0,1fr)) minmax(0,.62fr)!important;grid-auto-rows:auto!important;align-content:stretch!important;gap:10px!important}
+html.mx body #home .hmgrid .tile.mx-tile,html.mx body #home .hmgrid #hKadem.mx-tile,html.mx body #home .hmgrid #hDiller.mx-tile,html.mx body #home .hmgrid #hNamaz.mx-tile,html.mx body #home .hmgrid #hStudy.mx-tile,html.mx body #home .hmgrid #hMedrese.mx-tile,html.mx body #home .hmgrid #hIhtisas.mx-tile{justify-content:center!important;padding:10px 12px!important;gap:3px!important}
+html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(34px,6.4vh,56px)*.83)!important;height:clamp(34px,6.4vh,56px)!important;margin:0 0 4px!important}
+html.mx body #home .hmgrid .tile.mx-tile b,html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:clamp(15px,2.15vh,18.5px)!important}
+html.mx body #home .hmgrid .tile.mx-tile .hm-sub,html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:clamp(12px,1.65vh,14px)!important}
+html.mx body #home .hmgrid .tile.mx-tile b+.mx-ok{top:50%!important;margin-top:-4px!important}
+html.mx body #home .hmgrid #hSesli.mx-tile{padding:8px 14px!important}
+html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(32px,5.4vh,48px)*.83)!important;height:clamp(32px,5.4vh,48px)!important;margin:0!important}
+html.mx body #home .hmgrid #hSesli.mx-tile b+.mx-ok{top:auto!important;margin:0!important}
+@media (min-height:801px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important}html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}}
+@media (min-width:900px){html.mx #home .hmgrid{grid-template-rows:repeat(2,minmax(0,1fr))!important;margin:4px 0 0!important}
+ html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(40px,8vh,76px)*.83)!important;height:clamp(40px,8vh,76px)!important}
+ html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(40px,8vh,76px)*.83)!important;height:clamp(40px,8vh,76px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important}}
+
+/* ═════ İç sayfalar: kartlar biraz daha küçük ═════ */
+html.mx .mx-bas h1,html.mx h1.mx-h1,html.mx[data-mxs=diller] .bslk h2.mx-h1{font-size:32px!important}
+html.mx .mx-dal{width:46px;height:16px}
+html.mx .mx-sekme{padding:7px 20px 6px}
+html.mx .mx-sekme img{width:28px;height:28px}
+html.mx .mx-sekme b{font-size:20px}
+html.mx .mx-ust-in{height:54px}
+html.mx .mx-sus{top:calc(54px + env(safe-area-inset-top,0px));width:96px;height:58px}
+html.mx .mx-bas p,html.mx[data-mxs=ihtisas].mx-ana #m>p.lead,html.mx[data-mxs=kadem] .lead,html.mx[data-mxs=diller] h1.mx-h1+p{font-size:15px!important}
+/* Diller */
+html.mx[data-mxs=diller] .ysec>a.mx-dil{padding:10px 12px!important;gap:12px}
+html.mx[data-mxs=diller] .mx-dil>.mx-rozet{width:44px!important;height:54px!important}
+html.mx[data-mxs=diller] .ysec>a.mx-dil .ad{font-size:19px!important}
+html.mx[data-mxs=diller] .ysec>a.mx-dil small{font-size:13px!important}
+html.mx[data-mxs=diller] .ysec>a.mx-dil .kz{font-size:20px!important}
+html.mx[data-mxs=diller] .mx-ciplar{margin-top:5px;gap:5px}
+html.mx[data-mxs=diller] .mx-ciplar .mx-cip{font-size:11.5px;padding:2px 9px}
+/* İhtisas */
+html.mx[data-mxs=ihtisas] .alan{padding:10px 30px 10px 10px!important;gap:12px}
+html.mx[data-mxs=ihtisas] .alan .rk{width:64px!important;height:86px!important;padding:22px 4px 6px!important}
+html.mx[data-mxs=ihtisas] .alan .rk .ar{font-size:15px!important}
+html.mx[data-mxs=ihtisas] .alan .ic b{font-size:16px!important}
+html.mx[data-mxs=ihtisas] .alan .ic small{font-size:13px!important}
+html.mx[data-mxs=ihtisas] .alan .ic .am{font-size:12.5px!important}
+html.mx[data-mxs=ihtisas] .alan .ic .dr{font-size:12px!important;padding:2px 10px;margin-top:4px}
+/* Medrese */
+html.mx[data-mxs=medrese] .md-k .rk{width:64px!important;height:82px!important;padding:20px 4px 6px!important;font-size:15px!important}
+html.mx[data-mxs=medrese] .md-k .ic{padding:9px 28px 9px 12px!important}
+html.mx[data-mxs=medrese] .md-k .ic b{font-size:16px!important}
+html.mx[data-mxs=medrese] .md-k .ic small{font-size:13px!important}
+html.mx[data-mxs=medrese] .md-k .md-mt{font-size:12px!important;padding:2px 10px}
+html.mx[data-mxs=medrese] .mx-kartus{font-size:28px!important}
+/* Kadem */
+html.mx[data-mxs=kadem] .km-dn .l>a{min-height:52px;padding:8px 46px 8px 12px!important;font-size:15px!important}
+html.mx[data-mxs=kadem] .km-dn .l>a small{font-size:12.5px!important}
+html.mx .mx-yz{width:30px;height:30px;margin-top:-15px;right:9px}
+html.mx[data-mxs=kadem] .destek{padding:14px 16px!important}
+html.mx[data-mxs=kadem] .destek h3{font-size:19px!important}
+html.mx[data-mxs=kadem] .destek p{font-size:14px!important}
+html.mx[data-mxs=kadem] .km-s .rz.mx-kemerli{width:44px!important;height:54px!important;font-size:11.5px!important}
+/* Namaz ve Kur'an */
+html.mx #namaz .nmm-h.mx-nm-bas h1{font-size:28px!important}
+html.mx #namaz .nmm-g .ni i{width:44px!important;height:44px!important}
+html.mx #namaz .nmm-g .ni i svg{width:32px!important;height:32px!important}
+html.mx #namaz .nmm-g .ni span{font-size:13.5px!important}
+html.mx.mx-evde #home .hm,html.mx #home .hm{padding-bottom:8px!important}
+html.mx #namaz .nmm-vk b{font:700 17px var(--mx-sans)!important}
+html.mx[data-mxs=diller] .bslk{padding-top:0!important}
+html.mx[data-mxs=diller] .bslk h2.mx-h1{margin-top:8px!important}
