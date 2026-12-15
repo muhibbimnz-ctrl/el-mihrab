@@ -33,3 +33,6 @@
 - en 01 / fa 01: *Bir test dili ölçebilir mi?* · okuma: sınav salonunda iki aday · deneme metinleri: uyku ve öğrenme, Ebbinghaus, tarama/göz gezdirme, çoktan seçmeli sınavlar.
 - en 02: *Kelimeler zihne nasıl girer?* (tesadüfi edinim) · okuma: waterlogged örneği · deneme: arı dansı, Norman fethi ve İngilizce kelimeler.
 - fa 02: *Kelimeleri toplayan adam* (Dihhudâ, 1314 Ferhengistân) · okuma: âb-giriftegî örneği · deneme: arı dansı, kanat (kârîz).
+- en 03: *Yürüyüp giden deniz* (Aral Gölü) · okuma: küçük bağlaçlar · deneme: kahvehaneler (1675), James Lind ve iskorbüt, bambu.
+- fa 03: *Dünyayı birbirine bağlayan yol* (İpek Yolu, kervansaraylar; UNESCO 2023, 54 yapı) · deneme: kahve ve İsfahan, yahdan (buz evi), bambu.
+- Ölçü notu: Farsça ilk taslaklar kısa çıkıyor (parça ~285, okuma ~240); parçayı 5 × 75, okumayı 5 × 60 kelime yaz.
