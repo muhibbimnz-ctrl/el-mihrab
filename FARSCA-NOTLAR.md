@@ -15,6 +15,8 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–16.
 **Kaldığım yer:** sıradaki ünite **c1-17 (C1 · Radyo-TV / رادیو و تلویزیون)**.
 
+**2026-12-16: C2 = YDS hazırlık serisi** (kullanıcı isteği; Arapça C1'in aynısı). Notları ve kuralları: `tools/yds-ders/README.md`. C1-17…24 hâlâ yazılmadı.
+
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
 - Dilbilgisi: açıklama (HTML, Türkçe), 1–3 tablo, isteğe bağlı kartlar ve notlar, 10 örnek cümle `[fa, ok, tr]`.

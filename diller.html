@@ -161,7 +161,7 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
  <section class="sayfa" id="s-ingilizce">
   <div class="bslk"><h2>İngilizce</h2><p>İngilizce ile ilgili her şey burada.</p></div>
   <h3>Üniteler</h3>
-  <div class="sinav kit" data-kit="ing.v1"><div class="ust2"><div><div class="ad">İngilizce Ders Kitabı</div><div class="ac">Alfabeden C1’e 7 seviye · 150 ünite · diyalog, hikâye, dil bilgisi</div></div><div class="kz la">Abc</div></div>
+  <div class="sinav kit" data-kit="ing.v1"><div class="ust2"><div><div class="ad">İngilizce Ders Kitabı</div><div class="ac">Alfabeden C2’ye 8 seviye · diyalog, hikâye, dil bilgisi, YDS hazırlık</div></div><div class="kz la">Abc</div></div>
    <div class="ikd"><a class="dg" href="ingilizce-unite.html#uniteler" data-kt="sec">☰ Ünite seç</a><a class="dg acik" href="ingilizce-unite.html" data-ad="İngilizce Ders Kitabı" data-kt="dev">Başla ›</a></div><p class="not" data-kt="dur"></p></div>
   <div class="sinav kit" data-kit="ingk.v1"><div class="ust2"><div><div class="ad">İngilizce 4000 Kelime</div><div class="ac">A1: 30 ünite, A2: 40 ünite, B1: 50 ünite açık · hikâye, diyalog ve günlük cümlelerle kelime</div></div><div class="kz la">4000</div></div>
    <div class="ikd"><a class="dg" href="ingilizce-kelime.html#uniteler" data-kt="sec">☰ Ünite seç</a><a class="dg acik" href="ingilizce-kelime.html" data-ad="İngilizce 4000 Kelime" data-kt="dev">Başla ›</a></div><p class="not" data-kt="dur"></p></div>
@@ -260,7 +260,7 @@ var SINAV={
  en:{ad:'YDS İngilizce',kz:'Foreign Language Exam',kzc:'la',dn:10,soru:800,u:'ingilizce-yds.html#/',d:'ingilizce-yds.html#/deneme',dn1:function(n){return 'ingilizce-yds.html#/deneme/'+n},tip:function(t){return 'ingilizce-yds.html#/tip/'+t},
   kel:'ingilizce-yds.html#/kelime',reh:'ingilizce-yds.html#/rehber',sn:'eyds.sonlar',yr:'eyds.yarim',
   mt:'data/yds-en/metinler.json',mtU:function(id){return 'ingilizce-yds.html#/metin/'+id},mtOk:'eyds.metinOk',mtB:'en_baslik',
-  ek:[['İngilizce Ders Kitabı','Alfabeden C1’e üniteler','ingilizce-unite.html'],['İngilizce Sözlük','İngilizce–Türkçe sözlük','sozluk.html?dil=en']]}
+  ek:[['İngilizce Ders Kitabı','Alfabeden C2’ye üniteler','ingilizce-unite.html'],['İngilizce Sözlük','İngilizce–Türkçe sözlük','sozluk.html?dil=en']]}
 };
 var DL={ar:'ar',fa:'fa',en:'en'};
 var TIP=[['kelime','Kelime bilgisi','1–6'],['gramer','Dil bilgisi','7–16'],['cloze','Parçada boşluk','17–26'],['tamamlama','Cümle tamamlama','27–36'],['ceviri','Çeviri','37–42'],['paragraf','Okuduğunu anlama','43–62'],['diyalog','Diyalog tamamlama','63–67'],['yakin','Anlamca en yakın cümle','68–71'],['bosluk','Paragraf tamamlama','72–75'],['bozan','Anlamı bozan cümle','76–80']];
@@ -276,7 +276,7 @@ function ydsCiz(k){
  '<div class="ist"><div><b>'+D.coz+'<span style="font-size:14px;color:var(--sil)">/'+S.dn+'</span></b><span>çözülen</span></div><div><b>'+(D.coz?fmt(D.en):'—')+'</b><span>en iyi puan</span></div><div><b>'+(D.son?fmt(D.son.puan):'—')+'</b><span>son puan</span></div></div>'+
  '<a class="dg" href="'+ana.h+'" data-ad="'+esc(S.ad)+' denemesi">'+ana.t+' <span>›</span></a>'+
  '<a class="dg2" href="'+S.d+'" data-ad="'+esc(S.ad)+' denemeleri">Bütün denemeler ve sonuçlar</a></div>'+
- (k==='ar'?'<h3>YDS hazırlık dersleri</h3><div class="liste"><a class="sat" href="arapca-unite.html#c1-01" data-ad="Arapça C1 · YDS Hazırlık"><span class="yz">س</span><span class="gv"><b>Arapça C1 · YDS Hazırlık</b><small>24 ünite: soru tipleri ve stratejiler, akademik okuma parçaları, 20 soruluk mini denemeler</small></span><span class="ok">›</span></a></div>':'')+
+ '<h3>YDS hazırlık dersleri</h3><div class="liste">'+(function(x){return '<a class="sat" href="'+x[0]+'" data-ad="'+x[1]+' · YDS Hazırlık"><span class="yz '+x[3]+'">'+x[2]+'</span><span class="gv"><b>'+x[1]+' · YDS Hazırlık</b><small>24 ünitelik seri: soru tipleri ve stratejiler, akademik okuma parçaları, 20 soruluk mini denemeler'+x[4]+'</small></span><span class="ok">›</span></a>'})({ar:['arapca-unite.html#c1-01','Arapça C1','س','',''],fa:['farsca-unite.html#c2-01','Farsça C2','آ','fa',''],en:['ingilizce-unite.html#c2-01','İngilizce C2','C2','la','']}[k])+'</div>'+
  '<p class="not">80 soru · 180 dakika · her doğru 1,25 puan · yanlış doğruyu götürmez'+(D.son?' · son deneme '+new Date(+D.son.t||Date.now()).toLocaleDateString('tr-TR'):'')+'</p>'+
  '<h3>Konu konu çalış</h3><div class="liste grid2">'+TIP.map(function(t){return '<a class="sat" href="'+S.tip(t[0])+'" data-ad="'+esc(S.ad+' · '+t[1])+'"><span class="no">'+t[2]+'</span><span class="gv"><b>'+t[1]+'</b></span></a>'}).join('')+'</div>'+
  '<h3>Okuma metinleri</h3><div id="ydsMt-'+k+'" class="liste"><div class="sat"><span class="gv"><small>Yükleniyor…</small></span></div></div>'+

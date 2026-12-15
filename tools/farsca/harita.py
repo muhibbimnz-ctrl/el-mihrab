@@ -14,7 +14,7 @@ SEVIYE = [
  ("B2", "b2", "Orta Üstü", "میانی ۲", "İleri bağlaçlar, gerçek dışı koşul, haber dili, tarih, Arapça kökenli kelimeler; Mesnevî ve Şehnâme'den hikâyeler. +480 kelime."),
  ("B2+", "b2p", "Üst Orta", "میانی ۳", "Tartışma ve ikna dili, makale yazımı, modern öykü ve şiir, tasavvuf ve bilim terimleri. +480 kelime."),
  ("C1", "c1", "İleri", "پیشرفته ۱", "Akademik okuma-yazma, klasik nesir (Gülistan, Kâbûsnâme, Beyhakî), Hâfız ve Hayyâm şerhi, ilmî terimler. +480 kelime."),
- ("C2", "c2", "Ustalık", "پیشرفته ۲", "Edebî ve ilmî metinlerde ustalık: Attâr, Nizâmî, Câmî, Bîdil, İkbâl; çeviri, hitabet, Osmanlı'da Farsça. +480 kelime."),
+ ("C2", "c2", "YDS Hazırlık", "آمادگی آزمون", "YDS Farsça hazırlık: soru tipleri ve stratejiler, akademik okuma parçaları ve her ünitede ÖSYM biçiminde mini deneme. +480 akademik kelime."),
 ]
 
 U = {
@@ -182,7 +182,36 @@ U = {
  ("Hitabet", "خطابه", "Konuşma metni ve vaaz dili"),
  ("İleri Tekrar", "مرور پیشرفته", "C1 tekrar"),
 ],
-"C2": [
+"C2": [  # 2026-12-16: kullanıcı isteğiyle C2 = YDS hazırlık (Arapça C1 serisinin aynısı)
+ ("YDS'yi Tanıyalım", "آشنایی با آزمون", "YDS Farsça: 80 soru, 180 dakika, soru tipleri ve zaman planı · akademik metin dili"),
+ ("Kelime Soruları", "پرسش‌های واژگان", "Bağlamdan anlam çıkarma · eş ve zıt anlam · ek ve kökten tahmin"),
+ ("Edatlar ve Bağlaçlar", "حروف اضافه و ربط", "اگرچه، در حالی که، بنابراین، با وجودِ، بلکه · bağlaç soruları"),
+ ("Fiil ve Edat", "فعل و حرف اضافه", "Fiil + edat eşleşmeleri: پرداختن به، برخوردار بودن از، منجر شدن به"),
+ ("Gramer Soruları", "پرسش‌های دستور زبان", "Zaman uyumu, istek kipi, edilgen, koşul, را · YDS'de sık gramer"),
+ ("Cloze Test", "متن با جای خالی", "Paragrafta boşluk doldurma: bağlam ve bağdaşıklık"),
+ ("Cümle Tamamlama", "کامل کردن جمله", "Yan cümle ve ana cümle uyumu · zaman ve mantık bağı"),
+ ("Farsçadan Türkçeye Çeviri", "ترجمه به ترکی", "Anlam eşdeğerliği · izafe zinciri ve که'li cümle çevirisi"),
+ ("Türkçeden Farsçaya Çeviri", "ترجمه به فارسی", "Türkçe yapıların Farsça karşılıkları · seçenek eleme"),
+ ("Paragraf: Ana Fikir", "اندیشهٔ اصلی", "Ana fikir, başlık, yazarın amacı"),
+ ("Paragraf: Çıkarım", "استنباط", "Çıkarım, ayrıntı, kelime ve zamir göndermesi"),
+ ("Diyalog Tamamlama", "کامل کردن گفت‌وگو", "Konuşma akışı ve uygun cevap"),
+ ("Yakın Anlamlı Cümle", "جملهٔ هم‌معنا", "Aynı anlamı farklı yapıyla söyleme"),
+ ("Paragrafta Boşluk", "جملهٔ افتاده", "Paragrafa uygun cümleyi bulma"),
+ ("Anlamı Bozan Cümle", "جملهٔ نامربوط", "Paragrafın bütünlüğünü bozan cümle"),
+ ("Bilim ve Teknoloji", "دانش و فناوری", "Alan okuması: bilim metinleri ve terimleri"),
+ ("Sağlık ve Tıp", "بهداشت و پزشکی", "Alan okuması: tıp ve sağlık metinleri"),
+ ("Tarih ve Medeniyet", "تاریخ و تمدن", "Alan okuması: tarih metinleri"),
+ ("Ekonomi", "اقتصاد", "Alan okuması: ekonomi ve finans"),
+ ("Toplum ve Psikoloji", "جامعه و روان‌شناسی", "Alan okuması: sosyoloji ve psikoloji"),
+ ("Dil ve Edebiyat", "زبان و ادبیات", "Alan okuması: dil, edebiyat ve kültür"),
+ ("Çevre ve Doğa", "محیط زیست و طبیعت", "Alan okuması: çevre, iklim ve doğa metinleri"),
+ ("Siyaset ve Hukuk", "سیاست و حقوق", "Alan okuması: siyaset, hukuk ve uluslararası ilişkiler"),
+ ("C2 Tekrar", "مرور پایانی", "Sık hatalar, zaman yönetimi ve son tekrar"),
+],
+}
+
+# 2026-12-16'dan önceki C2 planı (edebî; hiç yazılmadı, ileride ayrı seviye olarak kullanılabilir)
+C2_EDEBI = {"C2": [
  ("Mantıku't-Tayr", "منطق‌الطیر", "Attâr · temsilî anlatım"),
  ("Leylâ vü Mecnûn", "لیلی و مجنون", "Nizâmî · mesnevî dili"),
  ("Kelîle ve Dimne", "کلیله و دمنه", "Fabl nesri"),
@@ -207,8 +236,7 @@ U = {
  ("Üslup ve Ses", "سبک‌شناسی", "Üslup bilimi"),
  ("Kendi Metnini Yazmak", "نگارش خلاق", "Yaratıcı yazı"),
  ("Büyük Final", "پایان راه", "Bütün seviyelerin sentezi"),
-],
-}
+],}
 
 eski = {}
 if os.path.exists(YOL):

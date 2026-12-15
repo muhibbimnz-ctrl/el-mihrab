@@ -1,0 +1,31 @@
+# İngilizce C2 ve Farsça C2 = YDS hazırlık serisi · çalışma notları
+
+2026-12-16, kullanıcı: «İngilizce ve Farsça ünite uygulamalarının C2'sine, Arapçada yaptığımız YDS serisinin (Arapça C1) aynısını ekle; hepsini bitir, benden izin bekleme.» Üniteler onay beklenmeden doğrudan yayınlanır.
+
+## Durum
+- Açık üniteler haritada `dosya` alanı olanlardır. Kalanı görmek için: `tools/yds-ders/durum.sh`
+- Sıra: en 02, fa 02, en 03, fa 03 … (iki dil birlikte ilerler) → 24.
+
+## Nerede ne var
+- Kaynak: `tools/yds-ders/{en,fa}/c2-NN.txt` (düz metin). Kur ve denetle: `python3 tools/yds-ders/kur.py en 02` → `data/ingilizce/c2-02.json` ya da `data/farsca-ders/c2-02.json` + harita.
+- Örnek üniteler: `en/c2-01.txt`, `fa/c2-01.txt`. Yazmadan önce ilgili dildekinin tamamını oku; biçim ve uzunluk aynısı olacak.
+- Ünite adları ve konuları: `tools/ingilizce/c2_harita.py`, `tools/farsca/harita.py` (C2). Farsçanın eski edebî C2 planı aynı dosyada `C2_EDEBI` olarak duruyor.
+- Sayfalar: `ingilizce-unite.html` (doğrudan düzenlenir), Farsça için `tools/farsca/_govde.html` → `sayfa_kur.py`. `tip: "yds"` ünitelerde sekmeler Arapça C1 ile aynı.
+- Yayın: `tools/yds-ders/yayin.sh "YDS: İngilizce C2-02, Farsça C2-02"` (main'e gönderir).
+
+## İçerik kuralları (Arapça C1 ile aynı)
+- giriş 5+, gramer/strateji anlatımı (4–5 numaralı paragraf) + 1–3 tablo + kartlar + 2–4 not + 10 örnek; boşluk 8 (5 şık), seçim 8, eşleştirme 6; **deneme 20+** (5 şık, Türkçe çözüm); okuma 5 paragraf (260+ kelime), 5 soru; eşdizim 12, eşdizim sorusu 8; 20 akademik kelime; akademik parça 5 paragraf (330–520 kelime, 20 kelimenin hepsi geçer), 7 soru (5 şık).
+- 01: her tipten karışık. 02–15: denemenin en az 12–14 sorusu ünitenin kendi soru tipinden, kalanı karışık (10 ve 11'de 4–5 ayrı parça × 4 soru). 16–23 (alan üniteleri): 4 Kelime · 2 Edat · 2 Gramer · 5 Cloze · 2 Cümle tamamlama · 1+1 çeviri · 2–3 Paragraf · 1 Yakın anlam · 1 Paragrafta boşluk · 1 Anlamı bozan; hepsi alanın konusundan. 24: genel tekrar.
+- **Doğru şık her zaman ilk yazılır**; sayfa karıştırır. Bu yüzden çözüm açıklamasında «B şıkkı» gibi harf kullanma, şıkkı sözüyle an. Tek doğru cevap olduğundan emin ol: öteki dört şıkkı tek tek dene.
+- Doğru şık sürekli en uzun şık olmasın.
+- Metinler özgün yazılır; `data/yds-en`, `data/yds-fa` bankalarından soru kopyalanmaz. Olgusal bilgi (tarih, sayı, isim) yalnız kesinse yazılır; değilse WebSearch ile doğrula ya da çıkar.
+- İki dilin aynı numaralı üniteleri aynı konuyu işleyebilir ama parçalar birbirinin çevirisi olmasın (01 hariç); Farsça parçalar İran/Fars dünyasından da konu alsın.
+- Farsçada yarım boşluk `~` ile yazılır; okunuş yazılmaz. Dil yazı dilidir.
+- Kelime önceki ünitelerde hedef olmamalı: `python3 tools/yds-ders/kur.py en bos word1 word2 …`
+- İçerik el-Mihrâb'ın İslami çizgisine uygun.
+
+## Kaynak biçimi
+`#bölüm` satırı + satırlar; alanlar `|`, gruplar `||` ile ayrılır. Örnek ünitelerdeki sıra: giris, gramer, tablo, kart, not, ornek, bosluk, secim, esle, metin AD, deneme (`Tip: kök` / `= şıklar` / `> çözüm` / `@ AD` ya da `% metin`), okuma, okumas, esdizim, esdizims, kelime, parca, parcas.
+
+## Yapılanlar (parça konuları; tekrar etme)
+- en 01 / fa 01: *Bir test dili ölçebilir mi?* · okuma: sınav salonunda iki aday · deneme metinleri: uyku ve öğrenme, Ebbinghaus, tarama/göz gezdirme, çoktan seçmeli sınavlar.
