@@ -645,7 +645,7 @@ function bagla(){
 
 /* ---------- Başlat ---------- */
 trAyarla();okAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-getir(KOK+'harita.json?v=38').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
+getir(KOK+'harita.json?v=40').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
 })();

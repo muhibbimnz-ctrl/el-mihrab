@@ -83,7 +83,7 @@ Sütçü her sabah süt getirir.|سودجی هر صباح سود كتیریر.|�
 Ali parasız çıkmış.|علی پاره‌سز چیقمش.|پاره‌لی كیرمش
 Demircinin gözlüğü var.|دمیرجینڭ كوزلكی وار.|كوزلقی یوق"""),
 kelimeler=kelime("""
-اصناف|esnaf|esnaf|isim|Arapça|چارشوده دكانی اولان ایشجیلر|çarşıda dükkânı olan işçiler|محله‌نڭ اصنافی ایرتندن ایشه باشلار.|Mahallenin esnafı erkenden işe başlar.||اصناف اصنافی
+اصناف|esnaf|esnaf|isim|Arapça|چارشوده دكانی اولان ایشجیلر|çarşıda dükkânı olan işçiler|محله‌نڭ اصنافی اركندن ایشه باشلار.|Mahallenin esnafı erkenden işe başlar.||اصناف اصنافی
 محله|mahalle|mahalle|isim|Arapça|شهرڭ بر پارچه‌سی|şehrin bir parçası|بزم محله‌ده هر كس بربرینی طانیر.|Bizim mahallede herkes birbirini tanır.||محله محله‌نڭ محله‌ده
 دكان|dükkân|dükkân|isim|Arapça|بر شی صاتیلان یر|bir şey satılan yer|بابامڭ دكانی بر كتابجی دكانیدر.|Babamın dükkânı bir kitapçı dükkânıdır.||دكان دكانی دكانیدر دكاننده
 اكمكجی|ekmekçi|fırıncı|isim|Türkçe|اكمك یاپوب صاتان|ekmek yapıp satan|اكمكجی صیجاق اكمك صاتیور.|Ekmekçi sıcak ekmek satıyor.||اكمكجی اكمكجییه
@@ -104,7 +104,7 @@ kelimeler=kelime("""
 صورمق|sormak|sormak|fiil|Türkçe|بیلمدیكی بر شیئی آڭلامق ایچون سویله‌مك|bilmediği bir şeyi anlamak için söylemek|علی بر كوزلك صوردی.|Ali bir gözlük sordu.||صورمق صوردی
 اودمك|ödemek|ödemek|fiil|Türkçe|بورجنی ویرمك|borcunu vermek|علی اكمكلرڭ پاره‌سنی اودیدی.|Ali ekmeklerin parasını ödedi.||اودمك اودیدی اودیه‌یم"""),
 hikaye=dict(baslik="محله‌نڭ اصنافی",baslikTr="Mahallenin Esnafı",paragraflar=P("""
-استانبولده صباح اولدی. محله‌نڭ اصنافی ایرتندن ایشه باشلادی. آنا علییی اكمكجییه كوندردی.|İstanbul'da sabah oldu. Mahallenin esnafı erkenden işe başladı. Ana Ali'yi ekmekçiye gönderdi.
+استانبولده صباح اولدی. محله‌نڭ اصنافی اركندن ایشه باشلادی. آنا علییی اكمكجییه كوندردی.|İstanbul'da sabah oldu. Mahallenin esnafı erkenden işe başladı. Ana Ali'yi ekmekçiye gönderdi.
 علی یولده سودجییه راست كلدی. سودجینڭ كوكومی تمیز، سودی تازه ایدی. «اصناف صباحدن آقشامه چالیشیر» دیدی.|Ali yolda sütçüye rast geldi. Sütçünün güğümü temiz, sütü taze idi. «Esnaf sabahtan akşama çalışır» dedi.
 اكمكجی صیجاق اكمكلری قویدی. علی اكمكلرڭ پاره‌سنی اودیدی. اكمكجی: «عقللی چوجوق!» دیه بر یاغلی چورك ده ویردی.|Ekmekçi sıcak ekmekleri koydu. Ali ekmeklerin parasını ödedi. Ekmekçi: «Akıllı çocuk!» diye bir yağlı çörek de verdi.
 صوكره دمیرجینڭ دكاننه اوغرادی. دمیرجی ایله ایكی ایشجیسی آتش باشنده ایدی. اللری كیرلی، یوزلری قاپ قره ایدی.|Sonra demircinin dükkânına uğradı. Demirci ile iki işçisi ateş başında idi. Elleri kirli, yüzleri kap kara idi.
