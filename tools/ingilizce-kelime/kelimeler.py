@@ -233,6 +233,16 @@ B1={
    "cherish compassion consent core cunning dizzy equilibrium foster grind growl moderation predator sane saucer snatch stagger stumble tense tumble withhold"),
 45:('Gilbert and the Lizard',
    "aircraft celebrity concrete decisive esteemed ethical extinct hardy institute jealousy migrate nurture overhead principle rural secluded species swamp traverse zoology"),
+46:('The Forest People',
+   "assumption barley beast colonel contagious corpse crisis cure deformed discriminate embassy extinguish flint harass integrate miniature nutrition promptly technician tropics"),
+47:('A Dying Forest',
+   "beneficial birthplace capacity comparative comprehensive conserve crucial cumulative deposit distribute equator exotic federal formation frequency objective oxygen rainforest strategy wooded"),
+48:('Thucydides and the Plague of Athens',
+   "avail expand define dread fundamental horrifying incredulous linger organism paraphrase plague presently random riot scribble shrine solitude stark summon worsen"),
+49:('The Solar Car Race',
+   "automobile candidate confidential corporate enhance era guideline incorporate interact interval mobile modify parallel phenomenon pollute ridicule solar territory tournament transportation"),
+50:('The Heirs',
+   "bill boundary chaos consistent cyclone doomed heir martial organic poultry scramble sergeant sheer stance telegraph textile tornado typhoon wail wardrobe"),
 }
 T=KITAP.split()
 if __name__=='__main__':

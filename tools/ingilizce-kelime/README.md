@@ -14,6 +14,6 @@ Sayfa: `ingilizce-kelime.html` · veri: `data/ingilizce-kelime/` · ilerleme ana
   - `derle.py` bunları ve bölüm sayılarını denetler; bir hata varsa hiçbir dosya yazmaz, `yayin.sh` de göndermez.
   - 31-40: 3. kitabın ilk 10 ünitesi; hepsi yazıldı, **A2 40 ünitesiyle bitti**. A1 ile A2'de geçmiş kelime B1'de tekrar kullanılmasın (35'te "scare" yerine "pumpkin" kondu).
 - **B1** (`kaynak/b1-NN.txt` → `b1-NN.json`): kelimeler `kelimeler.py` içindeki `B1`, Türkçe adlar `adlar_tr.json` içindeki `B1`. Biçim örneği `kaynak/b1-01.txt`. Hikâye 650-850 kelime, geçmiş zaman, 20 kelimenin en az 18'i hikâyede, diyaloglar 20+ satır.
-  - 1-20: 3. kitabın 11-30. üniteleri; 21-50: 4. kitabın 30 ünitesi. 1-45'in kelimeleri ve adları sözlükte hazır, 1-45 yazıldı. `derle.py` A1, A2, B1 arasında tekrar eden kelimeyi de yakalar.
+  - 1-20: 3. kitabın 11-30. üniteleri; 21-50: 4. kitabın 30 ünitesi. 1-50'nin kelimeleri ve adları sözlükte hazır, 1-50 yazıldı, **B1 50 ünitesiyle bitti**. `derle.py` A1, A2, B1 arasında tekrar eden kelimeyi de yakalar.
   - Kitabın konusu esas alınır, cümleleri kopyalanmaz.
 - Alıştırmaları denemek için: `python3 -m http.server 8123` → `python3 tools/ingilizce-kelime/dene.py [a2-01]`.
