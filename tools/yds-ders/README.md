@@ -38,4 +38,6 @@
 - Ölçü notu: Farsça ilk taslaklar kısa çıkıyor (parça ~285, okuma ~240); parçayı 5 × 75, okumayı 5 × 60 kelime yaz.
 - en 04: *Artık var olmayan hastalık* (çiçek; Jenner 1796, DSÖ 1967, 1980) · okuma: «depend on»un kökeni · deneme: tuz vergisi, Borneo'da DDT, deve.
 - fa 04: *Bir oyunun yolculuğu* (satranç: çaturanga → çatrang → şatranc) · okuma: edatların yön anlamı · deneme: tuz, göçebe halıları ve kök boya, deve.
-- Sıradaki: en 05, fa 05 (Gramer Soruları).
+- en 05: *Sırayı değiştiren tepe* (Göbekli Tepe) · okuma: gramer dedektifi · deneme: Terrakotta Ordusu, Ürdün'de 14.400 yıllık ekmek, ağaç halkaları.
+- fa 05: *Baharla başlayan takvim* (Celâlî takvim 471/1079, 1304 yasası) · okuma: cümlelerin dedektifi · deneme: Terrakotta Ordusu, Merâga rasathanesi, ağaç halkaları.
+- Sıradaki: en 06, fa 06 (Cloze Test).
