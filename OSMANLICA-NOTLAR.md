@@ -1,17 +1,24 @@
 # Osmanlıca dersleri — çalışma notları
-Çalışıyor: yok. Sayfa `osmanlica-unite.html`; üretmek için `python3 tools/osmanlica/kur.py`. 2026-12-14: kullanıcı onayıyla main’e alındı.
+Çalışıyor: yok. Sayfa `osmanlica-unite.html` (Diller › Osmanlıca). Üretmek için `python3 tools/osmanlica/kur.py`.
 
-## Kural
-Hiçbir yazım hafızadan yazılmaz; kaynaktan kontrol edilir. Doğrulanamayan «kontrol edilecek» diye işaretlenir.
+## 2026-12-15: baştan kuruldu
+Eski A1 üniteleri (a1-01…03, Sonnet ile yazılmıştı) kullanıcı isteğiyle tamamen silindi. Yeni düzen A1/A2 değil, **sıfırdan metin okumaya 5 bölüm, 46 ünite** (harita: `tools/osmanlica/harita.py`):
+I Harfler ve Yazı (1–9) · II Türkçe Ekler (10–22) · III Arapça Unsurlar (23–33) · IV Farsça Unsurlar (34–38) · V Metin Okuma (39–46).
+Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» ders kitabının düzeni (yazı → Türkçe ekler → Arapça → Farsça → ebced/metin).
 
-## Düzen (2026-12-14, kullanıcı: «Selîka gibi olsun, kaidesi olsun»)
-Sayfa `arapca-unite.html`den üretilir (`tools/osmanlica/kur.py`); ünite kaynağı `tools/osmanlica/a1_01.py`. Selîka'nın 5 sekmesi ve aynı veri biçimi. Yeni ünite için kur.py'deki tek ünite varsayımı genişletilecek.
-## Ünite 1 kaynakları
-- Kaideler: https://www.kevserhavuzu.com/documents/1-osmanli-turkcesi-185.pdf (İÜ ders kitabı; özet araçla okundu)
-- Kelimeler kısmen: https://osmanlicacalisma.blogspot.com/2019/03/osmanlca-okutucu-harflerin-kurallar.html
-- **Kontrol edilecek:** diyaloglar, okuma, hikâye, alıştırmalar ve kelimelerin çoğu özgün; yazımları Claude kaynaksız yazdı. Kaide metni de ders kitabıyla tek tek karşılaştırılacak.
-## Durum (2026-12-14)
-Ünite 1–3 yayında; sıradaki Ünite 4 «He: e ve a». Her ünite `tools/osmanlica/a1_NN.py` (yardımcılar ve denetim `ortak.py`), sonra `python3 tools/osmanlica/kur.py`, sw.js sürümünü artır. Mevcut bir ünitenin verisi değişirse kur.py'deki `?v=` sayısını artır.
-- **Kontrol edilecek:** Ünite 2 ve 3'ün kaideleri, metinleri ve yazımlarının tamamı kaynaksız yazıldı.
-## Sıra (MEB programı)
-https://mufredat.meb.gov.tr/Dosyalar/2019930144419862-Osmalı%20Türkçesi%20döp.pdf
+## Biçim (Selîka ile aynı sayfa, aynı veri)
+- Ünite betiği `tools/osmanlica/u_NN.py` → `data/osmanlica-ders/u-NN.json`. Yardımcılar ve denetim `ortak.py` (satır biçimleri dosyanın başında).
+- Cümle = `[osmanlıca, okunuş, bugünkü Türkçesi]`; Türkçesi okunuşla aynıysa boş bırakılır. Ses: okunuş tarayıcının Türkçe sesiyle okunur, bu yüzden **okunuştaki kelime sayısı Osmanlıca ile aynı olmalı** (denetim yakalar).
+- Her ünite: giriş 5+, kaide açıklaması + 1–3 tablo + kartlar + notlar + 10 örnek, boşluk 8, seçim 8, diyalog 1–2 (12 satır), eşleştirme 6, okuma 3 paragraf + 5 soru, kurma 4, 20 kelime (köken: Türkçe/Arapça/Farsça), hikâye 7 paragraf + 7 soru + özet. Doğru şık hep ilk.
+- Yazım usulü: ye `ی`, kef `ك`; sağır kef `ڭ` metinlerde gösterilir, gef `گ` gösterilmez (ك). Soru eki şimdilik ayrı (`وار می`); 9. ünitede bitişik yazılışı da (`وارمی`) öğretilecek — tanıklarda ikisi de var.
+- Hikâye kadrosu: Sahaf Ahmed Efendi (İstanbul), eşi Fatma Hanım, oğlu Ali (7 yaşında, mektebe yeni başladı), kızı Ayşe, Dede (köyde), Nine (tepedeki evde), Hoca Efendi (mektep).
+
+## Doğrulama (kullanıcı kuralı: hiçbir şey hafızadan yazılmaz)
+- Kaideler her ünitenin başındaki yorumda adı geçen kaynaktan alındı: İÜ AUZEF ders kitabı (kevserhavuzu.com/documents/1-osmanli-turkcesi-185.pdf), Ankara Üniv. açık ders «Osmanlı Alfabesi» (acikders.ankara.edu.tr/mod/resource/view.php?id=88514, 88515, 88544), Anadolu Üniv. «Osmanlı Türkçesi» 1. ünite.
+- **Yazım tanığı:** `tools/osmanlica/kaynak/tanik.json` — gerçek Osmanlıca metinlerde geçen ~33.000 yazım (UD_Ottoman_Turkish-BOUN iki yazılı treebank + OpenITI Osmanlıca baskı satırları). `python3 tools/osmanlica/ara.py kelime` Latin okunuştan tanıklı yazımı, `ara.py -o یازیم` bir yazımın tanığını gösterir. Yeniden kurmak: `kaynak/kur_tanik.py`.
+- Her ünite çalışınca `tools/osmanlica/kontrol/u-NN.txt` yazılır: tanıklarda **geçmeyen** yazımlar (yanlış şıklar hariç). Bunların çoğu tanıklı bir köke düzenli ek almış biçimlerdir; geri kalanı **kontrol edilecek** (ör. قیز، قارداش، ننه، ایپ، شیشه).
+
+## Durum
+- Açık: Ünite 1–6 (alfabe, bitişme, elif, he, vav, ye). Sıradaki: **Ünite 7 «Kalın ve İnce Ünsüzler»** (ق-ك، غ-ك، ص-س، ط-ت; h), sonra 8 «Kef Çeşitleri», 9 «Kalıplaşmış Yazılışlar ve Tekrar» (ناصل، نره‌ده، نیچون، كبی، آرتق، قوزی، قورو; sayılar; soru eki).
+- Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
+- Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.

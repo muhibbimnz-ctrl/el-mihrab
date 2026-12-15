@@ -1,181 +1,415 @@
 {
  "seviyeler": [
   {
-   "id": "A1",
-   "ad": "Başlangıç"
+   "id": "I",
+   "ad": "Harfler ve Yazı",
+   "ar": "حروف و یازی",
+   "unite": 9,
+   "aciklama": "Alfabe, harf şekilleri, bitişme; elif, he, vav, ye okutucuları; kalın ve ince ünsüzler; kef çeşitleri; kalıplaşmış yazılışlar. 9 ünite."
+  },
+  {
+   "id": "II",
+   "ad": "Türkçe Ekler",
+   "ar": "تركجه اكلر",
+   "unite": 13,
+   "aciklama": "Ses uyumuna göre eklerin yazılışı: çokluk, hâl, iyelik, zamirler, yapım ekleri, fiil çekimi, fiilimsiler, ek-fiil. 13 ünite."
+  },
+  {
+   "id": "III",
+   "ad": "Arapça Unsurlar",
+   "ar": "عربی عنصرلر",
+   "unite": 11,
+   "aciklama": "Arapçaya mahsus harfler, hareke ve işaretler; kök ve vezin; mastar, ism-i fâil, ism-i mef'ûl; sıfat çeşitleri; müennes, çokluk; terkipler ve kalıp ifadeler. 11 ünite."
+  },
+  {
+   "id": "IV",
+   "ad": "Farsça Unsurlar",
+   "ar": "فارسی عنصرلر",
+   "unite": 5,
+   "aciklama": "Farsça çokluk, izafet ve sıfat terkipleri, birleşik sıfatlar, ön ve son ekler, fiil kökleri ve sayılar. 5 ünite."
+  },
+  {
+   "id": "V",
+   "ad": "Metin Okuma",
+   "ar": "متن اوقوما",
+   "unite": 8,
+   "aciklama": "Rakamlar ve tarih, ebced; mektup, arzuhal, gazete, hikâye, şiir ve dinî metinlerden okumalar. 8 ünite."
   }
  ],
  "uniteler": [
   {
-   "id": "a1-01",
-   "seviye": "A1",
+   "id": "u-01",
+   "seviye": "I",
    "no": 1,
-   "ad": "Elif: a sesi",
-   "konu": "Elif: a sesi",
-   "dosya": "a1-01.json?v=3"
+   "ad": "Osmanlı Alfabesi",
+   "ar": "الفبا",
+   "konu": "33 harf, adları, noktalar, sağdan sola yazı",
+   "dosya": "u-01.json?v=1"
   },
   {
-   "id": "a1-02",
-   "seviye": "A1",
+   "id": "u-02",
+   "seviye": "I",
    "no": 2,
-   "ad": "Elif: e sesi",
-   "konu": "Elif: e sesi",
-   "dosya": "a1-02.json?v=3"
+   "ad": "Bitişen ve Bitişmeyen Harfler",
+   "ar": "بیتیشمه",
+   "konu": "harfin başta, ortada, sonda şekli",
+   "dosya": "u-02.json?v=1"
   },
   {
-   "id": "a1-03",
-   "seviye": "A1",
+   "id": "u-03",
+   "seviye": "I",
    "no": 3,
-   "ad": "Bitişen ve bitişmeyen harfler",
-   "konu": "Bitişen ve bitişmeyen harfler",
-   "dosya": "a1-03.json?v=3"
+   "ad": "Elif: «a» Sesi",
+   "ar": "الف",
+   "konu": "آ başta, ا ortada, ا/ه sonda",
+   "dosya": "u-03.json?v=1"
   },
   {
-   "id": "a1-04",
-   "seviye": "A1",
+   "id": "u-04",
+   "seviye": "I",
    "no": 4,
-   "ad": "He: e ve a",
-   "konu": "He: e ve a"
+   "ad": "He: «e» ve «a» Sesleri",
+   "ar": "ها",
+   "konu": "hâ-i resmiye; başta «e»",
+   "dosya": "u-04.json?v=1"
   },
   {
-   "id": "a1-05",
-   "seviye": "A1",
+   "id": "u-05",
+   "seviye": "I",
    "no": 5,
-   "ad": "He: kelime sonu",
-   "konu": "He: kelime sonu"
+   "ad": "Vav: o, ö, u, ü",
+   "ar": "واو",
+   "konu": "başta او, ilk hecede ve ortada و",
+   "dosya": "u-05.json?v=1"
   },
   {
-   "id": "a1-06",
-   "seviye": "A1",
+   "id": "u-06",
+   "seviye": "I",
    "no": 6,
-   "ad": "Vav: o, ö",
-   "konu": "Vav: o, ö"
+   "ad": "Ye: ı, i ve «y»",
+   "ar": "یا",
+   "konu": "başta ای, ortada ve sonda ی",
+   "dosya": "u-06.json?v=1"
   },
   {
-   "id": "a1-07",
-   "seviye": "A1",
+   "id": "u-07",
+   "seviye": "I",
    "no": 7,
-   "ad": "Vav: u, ü",
-   "konu": "Vav: u, ü"
+   "ad": "Kalın ve İnce Ünsüzler",
+   "ar": "قالین و اینجه",
+   "konu": "ق-ك, غ-ك, ص-س, ط-ت; h sesi"
   },
   {
-   "id": "a1-08",
-   "seviye": "A1",
+   "id": "u-08",
+   "seviye": "I",
    "no": 8,
-   "ad": "Ye: ı, i",
-   "konu": "Ye: ı, i"
+   "ad": "Kef Çeşitleri",
+   "ar": "كاف",
+   "konu": "kâf-ı Arabî, Fârisî, nûnî, yâyî, vâvî"
   },
   {
-   "id": "a1-09",
-   "seviye": "A1",
+   "id": "u-09",
+   "seviye": "I",
    "no": 9,
-   "ad": "Ye: diğer kullanımlar",
-   "konu": "Ye: diğer kullanımlar"
+   "ad": "Kalıplaşmış Yazılışlar ve Tekrar",
+   "ar": "تكرار",
+   "konu": "بر، بو، ایله، ایچون، دكل; soru eki"
   },
   {
-   "id": "a1-10",
-   "seviye": "A1",
+   "id": "u-10",
+   "seviye": "II",
    "no": 10,
-   "ad": "Okutucular: tekrar",
-   "konu": "Okutucular: tekrar"
+   "ad": "Çokluk Eki",
+   "ar": "چوقلق",
+   "konu": "ـلر"
   },
   {
-   "id": "a1-11",
-   "seviye": "A1",
+   "id": "u-11",
+   "seviye": "II",
    "no": 11,
-   "ad": "Kef çeşitleri",
-   "konu": "Kef çeşitleri"
+   "ad": "Hâl Ekleri I",
+   "ar": "حال اكلری",
+   "konu": "belirtme, yönelme, bulunma, ayrılma"
   },
   {
-   "id": "a1-12",
-   "seviye": "A1",
+   "id": "u-12",
+   "seviye": "II",
    "no": 12,
-   "ad": "Kalın ve ince ünsüzler",
-   "konu": "Kalın ve ince ünsüzler"
+   "ad": "Hâl Ekleri II",
+   "ar": "حال اكلری",
+   "konu": "ilgi (ـڭ), vasıta (ایله), eşitlik (ـجه)"
   },
   {
-   "id": "a1-13",
-   "seviye": "A1",
+   "id": "u-13",
+   "seviye": "II",
    "no": 13,
-   "ad": "Sad ve tı",
-   "konu": "Sad ve tı"
+   "ad": "İyelik Ekleri",
+   "ar": "ایالق",
+   "konu": "ـم ـڭ ـی/ـسی ـمز ـڭز ـلری"
   },
   {
-   "id": "a1-14",
-   "seviye": "A1",
+   "id": "u-14",
+   "seviye": "II",
    "no": 14,
-   "ad": "Çokluk ve iyelik ekleri",
-   "konu": "Çokluk ve iyelik ekleri"
+   "ad": "Zamirler ve İşaret Sözleri",
+   "ar": "ضمیرلر",
+   "konu": "بن، سن، او؛ بو، شو، او"
   },
   {
-   "id": "a1-15",
-   "seviye": "A1",
+   "id": "u-15",
+   "seviye": "II",
    "no": 15,
-   "ad": "Hâl ekleri",
-   "konu": "Hâl ekleri"
+   "ad": "İsimden Yapım Ekleri",
+   "ar": "یاپیم اكلری",
+   "konu": "ـلی، ـلق، ـجی، ـسز"
   },
   {
-   "id": "a1-16",
-   "seviye": "A1",
+   "id": "u-16",
+   "seviye": "II",
    "no": 16,
-   "ad": "Zamirler",
-   "konu": "Zamirler"
+   "ad": "Fiil: Mastar, Emir, Olumsuzluk",
+   "ar": "مصدر",
+   "konu": "ـمك/ـمق، ـمه"
   },
   {
-   "id": "a1-17",
-   "seviye": "A1",
+   "id": "u-17",
+   "seviye": "II",
    "no": 17,
-   "ad": "İşaret sözleri",
-   "konu": "İşaret sözleri"
+   "ad": "Geçmiş Zaman",
+   "ar": "ماضی",
+   "konu": "ـدی، ـمش"
   },
   {
-   "id": "a1-18",
-   "seviye": "A1",
+   "id": "u-18",
+   "seviye": "II",
    "no": 18,
-   "ad": "Fiil: mastar",
-   "konu": "Fiil: mastar"
+   "ad": "Şimdiki ve Geniş Zaman",
+   "ar": "حال و مضارع",
+   "konu": "ـیور، ـر/ـور/ـار"
   },
   {
-   "id": "a1-19",
-   "seviye": "A1",
+   "id": "u-19",
+   "seviye": "II",
    "no": 19,
-   "ad": "Geçmiş zaman",
-   "konu": "Geçmiş zaman"
+   "ad": "Gelecek, Şart, Gereklilik",
+   "ar": "استقبال",
+   "konu": "ـه‌جك/ـه‌جق، ـسه، ـملی"
   },
   {
-   "id": "a1-20",
-   "seviye": "A1",
+   "id": "u-20",
+   "seviye": "II",
    "no": 20,
-   "ad": "Şimdiki ve geniş zaman",
-   "konu": "Şimdiki ve geniş zaman"
+   "ad": "Fiilimsiler",
+   "ar": "صفت فعل",
+   "konu": "ـان، ـدیك، ـوب، ـرق، ـنجه"
   },
   {
-   "id": "a1-21",
-   "seviye": "A1",
+   "id": "u-21",
+   "seviye": "II",
    "no": 21,
-   "ad": "Gelecek zaman ve emir",
-   "konu": "Gelecek zaman ve emir"
+   "ad": "Ek-fiil ve Soru",
+   "ar": "اك فعل",
+   "konu": "ـدر، ایدی، ایمش، ایسه؛ می"
   },
   {
-   "id": "a1-22",
-   "seviye": "A1",
+   "id": "u-22",
+   "seviye": "II",
    "no": 22,
-   "ad": "Rakamlar ve tarih",
-   "konu": "Rakamlar ve tarih"
+   "ad": "Türkçe Metin Okuma",
+   "ar": "اوقوما",
+   "konu": "Bölüm II tekrarı: masal ve mektup"
   },
   {
-   "id": "a1-23",
-   "seviye": "A1",
+   "id": "u-23",
+   "seviye": "III",
    "no": 23,
-   "ad": "Arapça-Farsça asıllı kelimeler",
-   "konu": "Arapça-Farsça asıllı kelimeler"
+   "ad": "Arapçaya Mahsus Harfler ve Hemze",
+   "ar": "حروف مخصوصه",
+   "konu": "ث ح خ ذ ض ظ ع ء"
   },
   {
-   "id": "a1-24",
-   "seviye": "A1",
+   "id": "u-24",
+   "seviye": "III",
    "no": 24,
-   "ad": "A1 tekrar: ilk metinler",
-   "konu": "A1 tekrar: ilk metinler"
+   "ad": "Hareke, Şedde, Tenvin, Med",
+   "ar": "حركه",
+   "konu": "üstün, esre, ötre; ـّ ـً ـٍ ـٌ آ"
+  },
+  {
+   "id": "u-25",
+   "seviye": "III",
+   "no": 25,
+   "ad": "Tâ-yı Merbûta, Elif-i Maksûre, Harf-i Ta'rîf",
+   "ar": "ال",
+   "konu": "ة/ت, ى, şemsî ve kamerî harfler"
+  },
+  {
+   "id": "u-26",
+   "seviye": "III",
+   "no": 26,
+   "ad": "Kök ve Vezin; Sülâsî Mastar",
+   "ar": "وزن",
+   "konu": "فعل kalıbı, mastar vezinleri"
+  },
+  {
+   "id": "u-27",
+   "seviye": "III",
+   "no": 27,
+   "ad": "İsm-i Fâil ve İsm-i Mef'ûl",
+   "ar": "اسم فاعل",
+   "konu": "فاعل، مفعول"
+  },
+  {
+   "id": "u-28",
+   "seviye": "III",
+   "no": 28,
+   "ad": "Mezîd Bâblar",
+   "ar": "مزید فیه",
+   "konu": "تفعیل، افعال، افتعال، استفعال…"
+  },
+  {
+   "id": "u-29",
+   "seviye": "III",
+   "no": 29,
+   "ad": "Sıfat-ı Müşebbehe, İsm-i Tafdîl, Mübalağa",
+   "ar": "صفت مشبهه",
+   "konu": "فعیل، افعل، فعّال"
+  },
+  {
+   "id": "u-30",
+   "seviye": "III",
+   "no": 30,
+   "ad": "İsm-i Mekân, Zaman, Âlet; Nisbet",
+   "ar": "اسم مكان",
+   "konu": "مفعل، مفعله، مفعال؛ ـی"
+  },
+  {
+   "id": "u-31",
+   "seviye": "III",
+   "no": 31,
+   "ad": "Müennes, Tesniye, Cem'-i Sâlim",
+   "ar": "مؤنث",
+   "konu": "ـه، ـان/ـین، ـون/ـین، ـات"
+  },
+  {
+   "id": "u-32",
+   "seviye": "III",
+   "no": 32,
+   "ad": "Cem'-i Mükesser",
+   "ar": "جمع مكسر",
+   "konu": "kırık çokluk kalıpları"
+  },
+  {
+   "id": "u-33",
+   "seviye": "III",
+   "no": 33,
+   "ad": "Arapça Terkipler ve Kalıp İfadeler",
+   "ar": "تركیبلر",
+   "konu": "izafet, sıfat, kalıplaşmış sözler"
+  },
+  {
+   "id": "u-34",
+   "seviye": "IV",
+   "no": 34,
+   "ad": "Farsça Çokluk",
+   "ar": "جمع فارسی",
+   "konu": "ـان، ـها"
+  },
+  {
+   "id": "u-35",
+   "seviye": "IV",
+   "no": 35,
+   "ad": "Terkib-i İzâfî ve Terkib-i Vasfî",
+   "ar": "تركیب",
+   "konu": "ـِ izafet kesresi"
+  },
+  {
+   "id": "u-36",
+   "seviye": "IV",
+   "no": 36,
+   "ad": "Birleşik Sıfatlar",
+   "ar": "تركیب وصفی",
+   "konu": "ـدار، ـكار، ـپرور، ـباز"
+  },
+  {
+   "id": "u-37",
+   "seviye": "IV",
+   "no": 37,
+   "ad": "Ön ve Son Ekler",
+   "ar": "پیشوند",
+   "konu": "بی‌، نا، هم؛ ـستان، ـخانه، ـكاه، ـزار"
+  },
+  {
+   "id": "u-38",
+   "seviye": "IV",
+   "no": 38,
+   "ad": "Fiil Kökleri ve Sayılar",
+   "ar": "فارسی فعللر",
+   "konu": "ـنده، ـان؛ یك، دو، سه"
+  },
+  {
+   "id": "u-39",
+   "seviye": "V",
+   "no": 39,
+   "ad": "Rakamlar ve Tarih",
+   "ar": "رقملر",
+   "konu": "١٢٣، hicrî ve rûmî tarih, aylar"
+  },
+  {
+   "id": "u-40",
+   "seviye": "V",
+   "no": 40,
+   "ad": "Ebced Hesabı ve Tarih Düşürme",
+   "ar": "ابجد",
+   "konu": "harflerin sayı değeri"
+  },
+  {
+   "id": "u-41",
+   "seviye": "V",
+   "no": 41,
+   "ad": "Mektup ve Arzuhal",
+   "ar": "مكتوب",
+   "konu": "hitap ve kapanış kalıpları"
+  },
+  {
+   "id": "u-42",
+   "seviye": "V",
+   "no": 42,
+   "ad": "Gazete Dili",
+   "ar": "غزته",
+   "konu": "Tanzimat ve Meşrutiyet gazetelerinden"
+  },
+  {
+   "id": "u-43",
+   "seviye": "V",
+   "no": 43,
+   "ad": "Hikâye Nesri",
+   "ar": "حكایه",
+   "konu": "Tanzimat sonrası hikâyelerden"
+  },
+  {
+   "id": "u-44",
+   "seviye": "V",
+   "no": 44,
+   "ad": "Şiir Okuma ve Aruza Giriş",
+   "ar": "شعر",
+   "konu": "beyit, kafiye, vezin"
+  },
+  {
+   "id": "u-45",
+   "seviye": "V",
+   "no": 45,
+   "ad": "Dinî Metinler",
+   "ar": "دینی متنلر",
+   "konu": "ilmihal ve mevlid dili"
+  },
+  {
+   "id": "u-46",
+   "seviye": "V",
+   "no": 46,
+   "ad": "Genel Tekrar",
+   "ar": "عمومی تكرار",
+   "konu": "karışık metinler"
   }
  ]
 }
