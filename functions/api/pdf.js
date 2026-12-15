@@ -10,7 +10,7 @@ async function izinler(env, url) {
   for (const v of Object.values(j.k || {})) if (v.k === 'ia') v.c.forEach(c => { const id = c[3] || v.ia, s = m.get(id) || new Set(); s.add(c[1]); m.set(id, s); });
   IZIN = m; IZIN_Z = Date.now(); return m;
 }
-const BAS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'content-length, content-range, accept-ranges' };
+const BAS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'content-length, content-range, accept-ranges, x-kaynak, x-hata' };
 const hata = (d, m) => new Response(JSON.stringify({ hata: m }), { status: d, headers: { ...BAS, 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
 export async function onRequestOptions() {
@@ -41,12 +41,12 @@ export async function onRequestGet({ request, env, waitUntil }) {
   const yol = f.split('/').map(encodeURIComponent).join('/');
   const anahtar = new Request('https://el-mihrab.com/__pdf/' + ia + '/' + yol);
   const onb = caches.default, rg = request.headers.get('range');
-  const cevap = (r) => { const h = { ...BAS, 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000', 'accept-ranges': 'bytes' };
+  const cevap = (r, nr) => { const h = { ...BAS, 'x-kaynak': nr || 'ia', 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000', 'accept-ranges': 'bytes' };
     for (const k of ['content-length', 'content-range']) { const v = r.headers.get(k); if (v) h[k] = v; }
     return new Response(r.body, { status: r.status === 206 ? 206 : 200, headers: h }); };
   try {
     const var_ = await onb.match(rg ? new Request(anahtar.url, { headers: { range: rg } }) : anahtar);
-    if (var_) return cevap(var_);
+    if (var_) return cevap(var_, 'onbellek');
     const kaynak = await adres(ia, yol);
     const hd = { 'user-agent': 'el-Mihrab/1.0 (+https://el-mihrab.com)' };
     if (rg) hd.range = rg;
