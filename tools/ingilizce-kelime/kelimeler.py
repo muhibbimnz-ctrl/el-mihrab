@@ -141,7 +141,7 @@ A2={
 40:('Anna the Babysitter',
    "absence aloud bald blanket creep divorce imitate infant kidnap nap nowhere pat relief reproduce rhyme suck urgent vanish wagon wrinkle"),
 }
-# B1: 1-20 = 3. kitabın 11-30. üniteleri, 21-50 = 4. kitabın 30 ünitesi. Değişenler: 13'te Aborigine → Aboriginal, 14'te baggage çıktı (luggage ile eş anlamlı, kitapta 21 kelime), 15'te suicide → lighthouse, 27'de offense (A2 32'de var) → court, 29'da rumor (B1 17'de var) → stadium.
+# B1: 1-20 = 3. kitabın 11-30. üniteleri, 21-50 = 4. kitabın 30 ünitesi. Değişenler: 13'te Aborigine → Aboriginal, 14'te baggage çıktı (luggage ile eş anlamlı, kitapta 21 kelime), 15'te suicide → lighthouse, 27'de offense (A2 32'de var) → court, 29'da rumor (B1 17'de var) → stadium, 31'de sort (A2 28'de var) → code, 32'de rescue (A2 26'da var) → gust, 40'ta found (A2 30'da var) → tunnel.
 B1={
 1:('Peter and the Dwarf',
    "abnormal bamboo blossom compass dialect dishonest dwarf ecosystem fatal impatient leaf manuscript marsh patience perfume pond proverb pursuit recite wilderness"),
@@ -203,6 +203,36 @@ B1={
    "alongside appetite assist breeze defy display efficient feeble forgive lively majestic nor outraged pessimistic slap smash stadium subject wage whereas"),
 30:("Anton's Great Discovery",
    "animate classify concede concept construct decade diagram ferry handy isolate longing numerous particle plea refrain review sophisticated surrender upright worthwhile"),
+31:('How a Singer Helped Win the War',
+   "alliance applause armed authoritative ceremony code culture defense detail diverse enchant equip exception genre impact lure obstacle shelter supply vain"),
+32:('The Sun and the North Wind',
+   "alternative avenue belly bid blow conflict continent current disrespect enthusiasm gust harsh lean meantime mischief muscle succession terrain timid violence"),
+33:('The Big Race',
+   "affect autograph bead brew charm destiny horn irritable lag maximize nightmare nutritious protein signature stuff subconscious van warn workout zoom"),
+34:('The Brothers and the Bread',
+   "brick crumble dough express fist flexible flush injure lump mixture reconcile ruin shatter shutter sift slight sparkle sprinkle stale utter"),
+35:('Laika the Space Dog',
+   "although apply await beloved bury climate complain confuse due entire establish furnace leash mature measure midst misery prior research variety"),
+36:("Gwen's New Friends",
+   "altogether bind bruise custom disobedient foresee glimpse hoop misfortune negative per plead rip sake scrape source stern stitch thump vehement"),
+37:('Kara Goes Camping',
+   "civilization convenient den dew drastic exit flock fold lid loom mighty mushroom native poison reed shield stormy sway urban wade"),
+38:('The School Play',
+   "accent barber basement blank blink choir comic complicate decline errand glove hermit justly leather ponder reserve script search slam staircase"),
+39:("Isaac's First Plane Trip",
+   "afflicted aisle atmosphere author breakdown cargo chapter connect etc. flip idle notify pea raisin retain state tray unfortunate vivid vomit"),
+40:('The Betrayal',
+   "betray blast bracelet cease choke civil comment cross dent distrust fort lining mass pray rife sole sweep treachery tuck tunnel"),
+41:('The Teller and the Thieves',
+   "background bait chronicle copper disease folklore infect itch literature millennium myth promote relate religion sum teller trustworthy update vein venom"),
+42:("The Scribe's Warning",
+   "charity commerce condemn cozy deplete economy empire goods heed hitchhike mock neutral persecute pity reduce scribe temper throne unity victor"),
+43:('How the Dinosaurs Really Died',
+   "accurate analyze asteroid controversy evolve factor genetic genome identical intellectual majority mammal multiply offspring pesticide regulate reinforce stricken vast vegetarian"),
+44:('The Traveler and the Innkeeper',
+   "cherish compassion consent core cunning dizzy equilibrium foster grind growl moderation predator sane saucer snatch stagger stumble tense tumble withhold"),
+45:('Gilbert and the Lizard',
+   "aircraft celebrity concrete decisive esteemed ethical extinct hardy institute jealousy migrate nurture overhead principle rural secluded species swamp traverse zoology"),
 }
 T=KITAP.split()
 if __name__=='__main__':
