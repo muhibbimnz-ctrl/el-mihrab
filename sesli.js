@@ -6,7 +6,7 @@
 'use strict';
 var API='https://api3.islamhouse.com/v3/paV29H2gm56kvLPy/main/';
 /* kapak renkleri: canlı, mavisiz */
-var RAF_RENK={kitap:['#0d5c3f','#1f9461'],akaid:['#4a1868','#8a44b8'],hadis:['#8a420c','#d27a18'],fikih:['#7a1027','#c4334f'],usul:['#6a440c','#b07f1c'],nahiv:['#7a1748','#c24687'],tecvid:['#0b5e4a','#21a17e'],tefsir:['#5a4f08','#a2911a'],mutun:['#8a3012','#cf5d28'],ahlak:['#6e1f3c','#b04a71'],arapca:['#1a6a34','#37aa5c'],siyer:['#7a5a10','#c59a2a'],farsca:['#6a1a1a','#b0423a'],ingilizce:['#94520a','#e0941a'],turkce:['#8a1a1a','#c8452e'],klasik:['#3f4a10','#86962a']};
+var RAF_RENK={kitap:['#275C60','#3F8580'],akaid:['#5E4470','#7A5A8C'],hadis:['#6E4E16','#957033'],fikih:['#7E3A33','#A0554B'],usul:['#6B5524','#8E7340'],nahiv:['#5A4A6E','#7A6890'],tecvid:['#2F6F73','#4A8A86'],tefsir:['#3E5E4A','#5A7F66'],mutun:['#7A4A2E','#9A6646'],ahlak:['#6E3A4A','#8E5666'],arapca:['#3E6A55','#5A8A72'],siyer:['#6E5A2A','#8E7A46'],farsca:['#6E3A33','#8E564E'],ingilizce:['#4A5A6E','#66788E'],turkce:['#7E3A33','#9E564E'],klasik:['#4F5A36','#6E7A50']};
 var RAFLAR=[['akaid','Akaid'],['hadis','Hadis'],['fikih','Fıkıh'],['usul','Usûl-i Fıkıh'],['tefsir','Tefsir'],['tecvid','Tecvid ve Kırâat'],['nahiv','Nahiv ve Sarf'],['mutun','Diğer Mütûn'],['ahlak','Dua ve Ahlak'],['siyer','Siyer ve Tarih'],['arapca','Arapça Edebiyat'],['farsca','Farsça ve Doğu Edebiyatı'],['kitap','Sesli Kitaplar'],['turkce','Türkçe Sesli Kitaplar'],['ingilizce','English'],['klasik','English Classics']];
 var RAF_AR={akaid:'العقيدة',hadis:'الحديث',fikih:'الفقه',usul:'أصول الفقه',tefsir:'التفسير',tecvid:'التجويد والقراءات',nahiv:'النحو والصرف',mutun:'المتون',ahlak:'الأذكار والآداب',arapca:'الأدب العربي',siyer:'السيرة والتاريخ',farsca:'ادبیات فارسی',kitap:'كتب صوتية',ingilizce:'English',klasik:'Classics',turkce:'Türkçe'};
 /* Yalnız klasik, Ehl-i Sünnet'in ortak kabul ettiği metinler alınır (IslamHouse için izin listesi).
@@ -229,9 +229,13 @@ function yukle(){return onbellek().then(function(c){
    {ar:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',tr:'Yaratan Rabbinin adıyla oku!',k:'Alak, 96/1'},
    {ar:'وَقُل رَّبِّ زِدْنِي عِلْمًا',tr:'Ve de ki: Rabbim, ilmimi artır.',k:'Tâhâ, 20/114'}],ipN=0;
  function sz(i){var x=SZ[i];return'<div class="ar" lang="ar">'+x.ar+'</div><p class="m">'+x.tr+'</p><small class="k">'+x.k+'</small>'}
- ic.innerHTML='<div class="sk-ilk"><div class="sz" data-sz>'+sz(0)+'</div></div>';
+ var IKON='<svg class="ik" viewBox="0 0 160 120" aria-hidden="true"><g fill="none" stroke="var(--yg)" stroke-width="9" stroke-linecap="round"><path d="M38 78V62a42 42 0 0 1 84 0v16"/></g><rect x="26" y="62" width="20" height="34" rx="9" fill="var(--yg)"/><rect x="114" y="62" width="20" height="34" rx="9" fill="var(--yg)"/>'+
+  '<path d="M80 72c-9-7-20-9-30-8v32c10-1 21 1 30 8z" fill="#E8CF97" stroke="var(--yg)" stroke-width="3" stroke-linejoin="round"/><path d="M80 72c9-7 20-9 30-8v32c-10-1-21 1-30 8z" fill="#F1DDAE" stroke="var(--yg)" stroke-width="3" stroke-linejoin="round"/><path d="M80 72v32" stroke="var(--yg)" stroke-width="3"/>'+
+  '<g stroke="#C9A45C" stroke-width="3" stroke-linecap="round"><path d="M10 74v12M17 68v24M3 78v4M150 74v12M143 68v24M157 78v4"/></g><path d="M58 110l22 7 22-7" fill="none" stroke="#C9A45C" stroke-width="3" stroke-linecap="round"/></svg>',
+  CAMI='<svg class="cm" viewBox="0 0 400 90" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="currentColor" d="M0 90V70c30-8 60-14 95-10 20-10 40-12 60-8l10-14h2l2 14c6-1 12-1 18 0 4-14 12-24 13-36h1c1 12 9 22 13 36 6-1 12-1 18 0l2-14h2l10 14c20-4 40-2 60 8 35-4 65 2 95 10v20z"/><path fill="currentColor" d="M118 90V30l3-8 3 8v60zM276 90V30l3-8 3 8v60zM176 90V58q24-26 48 0v32z"/></svg>';
+ ic.innerHTML='<div class="sk-ilk"><div class="kemer">'+IKON+'</div><h2 class="yk">Yükleniyor…</h2><div class="cb"><i data-cb></i></div><div class="yz" data-yz>%0</div><p class="al">Sesli kitaplar hazırlanıyor, lütfen bekleyin…</p><div class="ay"><span></span><b>◇</b><span></span></div><div class="sz" data-sz>'+sz(0)+'</div><div class="ks"><span>📖<br>Sesli Kitaplar</span><span>🕌<br>Kur’an-ı Kerîm</span><span>🖋<br>Tefsir ve İlimler</span></div>'+CAMI+'</div>';
  var ipT=setInterval(function(){var e=$('[data-sz]',ic);if(!e){clearInterval(ipT);return}e.style.opacity=0;setTimeout(function(){ipN=(ipN+1)%SZ.length;e.innerHTML=sz(ipN);e.style.opacity=1},600)},9000);
- function ilerle(){}
+ var gor=0;function ilerle(n,t){var y=Math.max(gor,Math.min(99,Math.round(100*n/(t||1))));gor=y;var c=$('[data-cb]',ic),z=$('[data-yz]',ic);if(c)c.style.width=Math.max(4,y)+'%';if(z)z.textContent='%'+y}
  ilerle(0,1);return insa(ilerle).then(function(j){clearInterval(ipT);return sakla(j)})})}
 
 /* ---------- yardımcılar ---------- */
@@ -320,19 +324,19 @@ function sesKur(AE){
  ['timeupdate','play','pause','ended','error','waiting','playing','loadedmetadata'].forEach(function(n){AE.addEventListener(n,function(){if(mod==='a')yay(n)})});
  function apiYukle(){if(api)return api;api=new Promise(function(ok,no){if(window.YT&&YT.Player)return ok();var e=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){if(e)try{e()}catch(x){}ok()};
   var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.async=true;s.onerror=function(){api=null;no()};document.head.appendChild(s)});return api}
- function kutu(on){var b=document.getElementById('skYT');if(b)b.classList.toggle('on',!!on);requestAnimationFrame(function(){document.documentElement.style.setProperty('--skh',P.offsetHeight+'px')})}
+ function kutu(on){var b=document.getElementById('skYT');if(b)b.classList.toggle('on',!!on);document.body.classList.toggle('sk-yt',!!on);requestAnimationFrame(function(){document.documentElement.style.setProperty('--skh',P.offsetHeight+'px')})}
  function zaman(){clearInterval(tik);tik=setInterval(function(){if(mod==='y'&&durum===1)yay('timeupdate')},500)}
- function baslat(){bekle=null;if(mod!=='y')return;var id=vid;kutu(true);apiYukle().then(function(){if(mod!=='y'||id!==vid)return;
+ function baslat(){bekle=null;if(mod!=='y')return;var id=vid;kutu(oyna);apiYukle().then(function(){if(mod!=='y'||id!==vid)return;
    var o={videoId:id,startSeconds:Math.floor(bas||0)};
    if(!yt){yt=new YT.Player('skYTp',{width:'100%',height:'100%',videoId:id,playerVars:{playsinline:1,rel:0,controls:0,disablekb:1,fs:0,iv_load_policy:3,modestbranding:1,start:Math.floor(bas||0),origin:location.origin},events:{
      onReady:function(){try{yt.setPlaybackRate(hiz)}catch(e){}if(oyna)yt.playVideo()},
-     onStateChange:function(e){durum=e.data;if(e.data===1){basladi=true;try{yt.setPlaybackRate(hiz)}catch(x){}yay('play');yay('playing');zaman()}else if(e.data===2)yay('pause');else if(e.data===0){yay('pause');yay('ended')}else if(e.data===3)yay('waiting')},
+     onStateChange:function(e){durum=e.data;if(e.data===1){basladi=true;try{yt.setPlaybackRate(hiz)}catch(x){}yay('play');yay('playing');zaman()}else if(e.data===2)yay('pause');else if(e.data===0){kutu(false);yay('pause');yay('ended')}else if(e.data===3)yay('waiting')},
      onError:function(){oyna=false;durum=-1;yay('error');yay('pause')}}})}
    else if(oyna)yt.loadVideoById(o);else yt.cueVideoById(o);basladi=false}).catch(function(){oyna=false;yay('error');yay('pause')})}
  var A={addEventListener:function(n,f,o){W.addEventListener(n,f,o)},removeEventListener:function(n,f){W.removeEventListener(n,f)},dispatchEvent:function(e){return W.dispatchEvent(e)},
   load:function(){if(mod==='a')AE.load()},
-  play:function(){if(mod==='a')return AE.play();oyna=true;if(yt&&yt.playVideo&&!bekle){if(!basladi&&bas>1&&yt.loadVideoById)yt.loadVideoById({videoId:vid,startSeconds:Math.floor(bas)});else yt.playVideo()}return Promise.resolve()},
-  pause:function(){if(mod==='a')return AE.pause();oyna=false;if(yt&&yt.pauseVideo)yt.pauseVideo()}};
+  play:function(){if(mod==='a')return AE.play();oyna=true;kutu(true);if(yt&&yt.playVideo&&!bekle){if(!basladi&&bas>1&&yt.loadVideoById)yt.loadVideoById({videoId:vid,startSeconds:Math.floor(bas)});else yt.playVideo()}return Promise.resolve()},
+  pause:function(){if(mod==='a')return AE.pause();oyna=false;kutu(false);if(yt&&yt.pauseVideo)yt.pauseVideo()}};
  Object.defineProperties(A,{
   src:{get:function(){return mod==='y'?'yt:'+vid:AE.src},set:function(u){u=String(u||'');
    if(/^yt:/.test(u)){if(mod==='a'){AE.pause()}mod='y';vid=u.slice(3);bas=0;oyna=false;durum=-1;basladi=false;if(yt&&yt.pauseVideo)try{yt.pauseVideo()}catch(e){}if(!bekle)bekle=setTimeout(baslat,0)}
@@ -353,7 +357,7 @@ function cal_(k,i,t,oynat){if(k&&k.lz){hazir(k).then(function(){if(!k.lz)cal_(k,
  var ilk=function(){if(t&&isFinite(t))try{A.currentTime=t}catch(e){}};if(A.readyState>=1)ilk();else A.addEventListener('loadedmetadata',ilk,{once:true});
  A.playbackRate=S.hiz;A.defaultPlaybackRate=S.hiz;
  $('#skpT').textContent=k.t;$('#skpP').textContent=(k.p.length>1?(i+1)+'/'+k.p.length+' · ':'')+(k.p[i].d&&k.p[i].d!==k.t?k.p[i].d:k.y.join('، '));
- P.classList.add('on');document.documentElement.style.setProperty('--skh',P.offsetHeight+'px');
+ P.classList.add('on');document.body.classList.add('sk-pl');document.documentElement.style.setProperty('--skh',P.offsetHeight+'px');
  $('[data-metin]',P).style.display=k.pdf?'':'none';
  var s=S.k[k.id]=S.k[k.id]||{b:[]};s.p=i;s.t=t||0;s.son=Date.now();S.sonId=k.id;S.sonAd=k.tr||k.t;kaydet();
  if(oynat){var pr=A.play();if(pr&&pr.catch)pr.catch(function(){dugme()})}
@@ -378,6 +382,7 @@ $('[data-i30]',P).onclick=function(){atla(30)};
 $('[data-onc]',P).onclick=function(){if(!cal)return;if(A.currentTime>5||cal.i===0)A.currentTime=0;else cal_(cal.k,cal.i-1,0,!A.paused)};
 $('[data-son]',P).onclick=function(){if(cal&&cal.i<cal.k.p.length-1)cal_(cal.k,cal.i+1,0,!A.paused)};
 $$('[data-buyut]',P).forEach(function(b){b.onclick=function(){P.classList.toggle('buyuk');$('#skpOk').setAttribute('d',P.classList.contains('buyuk')?'M6 9l6 6 6-6':'M6 15l6-6 6 6');A.dispatchEvent(new Event('timeupdate'))}});
+$('[data-kapat]',P).onclick=function(){ilerle();cal=null;try{A.pause()}catch(e){}A.src='';P.classList.remove('on','buyuk');$('#skpOk').setAttribute('d','M6 15l6-6 6 6');document.body.classList.remove('sk-pl','sk-yt');var b=document.getElementById('skYT');if(b)b.classList.remove('on');try{if('mediaSession' in navigator)navigator.mediaSession.metadata=null}catch(e){}};
 $('[data-cz]',P).onclick=function(e){var r=this.getBoundingClientRect();if(A.duration)A.currentTime=A.duration*(e.clientX-r.left)/r.width};
 var surukleniyor=false,R=$('#skpR');R.oninput=function(){surukleniyor=true;if(A.duration)$('#skpS').textContent=sure(A.duration*R.value/1000)};R.onchange=function(){if(A.duration)A.currentTime=A.duration*R.value/1000;surukleniyor=false};
 function hizGoster(){$('#skpH').textContent=String(S.hiz).replace('.',',')+'×'}hizGoster();
