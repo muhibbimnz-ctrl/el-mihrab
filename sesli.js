@@ -143,7 +143,8 @@ function secIH(L){var en={},out=[];L.forEach(function(k){var t=normA(k.t),m=null
 /* Uygulamanın kendi bölümlerinden açılış: sesli.html?bolum=… (yalnız o bölümün rafları; geri o bölüme döner) */
 var BOLUM={medrese:{ad:'Sesli Mütûn',ust:'Medrese',r:['nahiv','mutun'],geri:'medrese.html'},tefsir:{ad:'Tefsir · Sesli',ust:'İhtisas',r:['tefsir'],geri:'ihtisas.html#tefsir'},fikih:{ad:'Fıkıh · Sesli',ust:'İhtisas',r:['fikih','usul'],geri:'ihtisas.html#fikih'},hadis:{ad:'Hadis · Sesli',ust:'İhtisas',r:['hadis'],geri:'ihtisas.html#hadis'},akaid:{ad:'Akaid · Sesli',ust:'İhtisas',r:['akaid'],geri:'ihtisas.html#akaid'},arapca:{ad:'Arapça sesli kitaplar',ust:'Diller',r:['arapca','kitap'],geri:'diller.html'},farsca:{ad:'Farsça sesli kitaplar',ust:'Diller',r:['farsca'],geri:'diller.html'},ingilizce:{ad:'English audiobooks',ust:'Diller',r:['ingilizce','klasik'],geri:'diller.html'}};
 var BK=new URLSearchParams(location.search).get('bolum'),B=BOLUM[BK]||null;
-function bolumde(k){return!B||k.r.some(function(r){return B.r.indexOf(r)>=0})}
+/* İngilizce kitaplar (~1000) ana listede, Kategoriler'de, Müellifler'de ve Okuyucular'da görünmez; yalnız English bölümünde (?bolum=ingilizce) */
+function bolumde(k){if(!B)return k.dil!=='en';return k.r.some(function(r){return B.r.indexOf(r)>=0})}
 var SERH=/^\s*(شرح|التقريرات|التعليق|تعليق|حواشي|حاشية|دروس|درس|مقامات|منارات|أسهل طريقة|دورة|مجالس|تقريب|توضيح|فوائد)/;
 var HIZ=[0.75,1,1.25,1.5,1.75,2];
 var KAT=null,BYID={},S=LS.get('sesli.v1',{}),sek='kitap',raf='',q='',metinli=false,serh=false,goster=60;
@@ -156,7 +157,7 @@ var P=$('#skp'),A=sesKur($('#skA')),cal=null,uyku=null,uykuSon=false,tekrar=fals
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=9,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=10,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -262,7 +263,7 @@ function ciz(){var ic=$('#skIc');if(!KAT){return}
  if(sek==='kitaplik'||sek==='isaret')return kitaplik(ic);
  var nq=norm(q),h='',BK_=KAT.kitaplar.filter(bolumde);
  if(sek==='kat'){var RL=RAFLAR.map(function(r){return[r,BK_.filter(function(k){return k.r.indexOf(r[0])>=0}).length]}).filter(function(x){return x[1]&&(!B||B.r.indexOf(x[0][0])>=0)&&(!nq||norm(x[0][1]+' '+RAF_AR[x[0][0]]).indexOf(nq)>=0)});
-  sayiYaz(RL.length);ic.innerHTML=RL.length?'<div class="sk-ls">'+RL.map(function(x){return'<div class="sk-sat" data-r="'+x[0][0]+'"><div class="bil"><b>'+esc(RAF_AR[x[0][0]]||x[0][1])+'</b><span class="tr">'+esc(x[0][1])+'</span></div><span class="sy">'+x[1].toLocaleString('ar-EG')+'</span><span class="ok">‹</span></div>'}).join('')+'</div>':'<div class="sk-bos">Bu aramaya uyan kategori yok.</div>';
+  sayiYaz(RL.length);ic.innerHTML=RL.length?'<div class="sk-ls">'+RL.map(function(x){return'<div class="sk-sat" data-r="'+x[0][0]+'"><div class="bil"><b>'+esc(RAF_AR[x[0][0]]||x[0][1])+'</b><span class="tr">'+esc(x[0][1])+'</span></div><span class="sy">'+x[1].toLocaleString('ar-EG')+'</span><span class="ok">‹</span></div>'}).join('')+'</div>'+(!B&&!nq?'<a class="sk-en" href="sesli.html?bolum=ingilizce" dir="ltr"><b>English audiobooks</b><span>İngilizce sesli kitaplar ayrı bölümde ›</span></a>':''):'<div class="sk-bos">Bu aramaya uyan kategori yok.</div>';
   $$('[data-r]',ic).forEach(function(d){d.onclick=function(){raf=d.dataset.r;mul='';oku='';sekGec('kitap')}});return}
  if(sek==='mul'||sek==='oku'){var M={};BK_.forEach(function(k){(sek==='mul'?[muellif(k)]:okuyucular(k)).forEach(function(a){if(a&&a!=='—')M[a]=(M[a]||0)+1})});
   var A_=Object.keys(M).filter(function(a){return!nq||norm(a).indexOf(nq)>=0}).sort(function(a,b){return(M[b]-M[a])||a.localeCompare(b,'ar')});sayiYaz(A_.length);
