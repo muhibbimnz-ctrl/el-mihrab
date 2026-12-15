@@ -31,3 +31,5 @@
 
 ## Yapılanlar (parça konuları; tekrar etme)
 - en 01 / fa 01: *Bir test dili ölçebilir mi?* · okuma: sınav salonunda iki aday · deneme metinleri: uyku ve öğrenme, Ebbinghaus, tarama/göz gezdirme, çoktan seçmeli sınavlar.
+- en 02: *Kelimeler zihne nasıl girer?* (tesadüfi edinim) · okuma: waterlogged örneği · deneme: arı dansı, Norman fethi ve İngilizce kelimeler.
+- fa 02: *Kelimeleri toplayan adam* (Dihhudâ, 1314 Ferhengistân) · okuma: âb-giriftegî örneği · deneme: arı dansı, kanat (kârîz).
