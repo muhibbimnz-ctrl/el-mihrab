@@ -116,6 +116,28 @@ function cikis() {
   });
 }
 
+/* Hesabı ve buluttaki bütün kayıtları silme (Google Play hesap silme kuralı). Cihazdaki ilerleme silinmez. */
+function hesapSil() {
+  return yukle().then(function (f) {
+    var u = f.auth.currentUser; if (!u) throw { code: 'oturum-yok' };
+    var uid = u.uid;
+    function kullaniciSil() {
+      return f.au.deleteUser(u).catch(function (e) {
+        if (!e || e.code !== 'auth/requires-recent-login') throw e;
+        var p = new f.au.GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' });
+        return f.au.reauthenticateWithPopup(u, p).then(function () { return f.au.deleteUser(u) });
+      });
+    }
+    return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)).then(kullaniciSil);
+  }).then(function () {
+    ['hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
+    U = null; ciz(); bildir('Hesabın ve buluttaki kayıtların silindi. Bu cihazdaki ilerlemen duruyor.');
+  }).catch(function (e) {
+    if (e && /popup-closed-by-user|cancelled-popup-request/.test(e.code || '')) { bildir('Silme iptal edildi'); return }
+    bildir('Hesap silinemedi; internet bağlantını kontrol edip yeniden dene'); console.warn('Hesap silme', e);
+  });
+}
+
 /* Görünüm */
 var css = '.hs-b{width:38px;height:38px;border-radius:50%;border:0;background:transparent;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:inherit;flex:none}' +
   '.hs-b img{width:28px;height:28px;border-radius:50%;display:block}.hs-b svg{width:24px;height:24px}' +
@@ -126,6 +148,7 @@ var css = '.hs-b{width:38px;height:38px;border-radius:50%;border:0;background:tr
   '.hs-bas:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:14px;background:#FBF7EE;border-radius:22px 22px 0 0}' +
   '.hs-lg{width:62px;height:62px;border-radius:16px;display:block;margin:0 auto 10px;box-shadow:0 6px 18px rgba(0,0,0,.3);border:2px solid rgba(244,230,198,.5)}' +
   '.hs-bas h3{margin:0;font:600 23px/1.25 Georgia,"Times New Roman",serif;color:#F4E6C6;letter-spacing:.2px}.hs-bas p{margin:6px 0 0;font-size:13.5px;color:rgba(244,230,198,.85)}' +
+  '.hs-sil{display:block;margin:6px auto 4px;padding:8px 12px;border:0;background:none;color:#9e2a2b;font:500 13.5px system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:underline;cursor:pointer}.hs-kir{background:#9e2a2b!important;color:#fff!important}' +
   '.hs-ic{padding:6px 22px 0}.hs-ic p{margin:8px 0;color:#4a4f58}.hs-k small{color:#7a7466;font-size:12.5px}.hs-k small a{color:#2B3D6E}' +
   '.hs-fy{list-style:none;margin:10px 0 6px;padding:0;text-align:left;display:grid;gap:8px}.hs-fy li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#2f3540;line-height:1.45}' +
   '.hs-fy i{flex:none;width:22px;height:22px;border-radius:50%;background:#E8E2D2;color:#2B3D6E;font:700 12px/22px system-ui;font-style:normal;text-align:center}' +
@@ -157,7 +180,8 @@ function pencere(yenile) {
     '<div class="hs-bas">' + (U.photoURL ? '<img class="f" src="' + e(U.photoURL) + '" alt="" referrerpolicy="no-referrer">' : '<img class="hs-lg" src="icon-192.png" alt="">') +
     '<h3>' + e(U.displayName || 'Hesabım') + '</h3><p>' + e(U.email) + '</p></div>' +
     '<div class="hs-ic"><p><small>İlerlemen bu hesapta saklanıyor. Son eşitleme: ' + zaman(sonEsit) + (durum === 'hata' ? ' · <b style="color:#9e2a2b">son deneme başarısız</b>' : '') + '</small></p>' +
-    '<button class="hs-s" data-x="es">Şimdi eşitle</button><button class="hs-s ik" data-x="cik">Çıkış yap</button></div>'
+    '<button class="hs-s" data-x="es">Şimdi eşitle</button><button class="hs-s ik" data-x="cik">Çıkış yap</button>' +
+    '<button class="hs-sil" data-x="sil">Hesabımı sil</button><div class="hs-silo" hidden><p><small>Hesabın ve bulutta saklanan bütün ilerleme kayıtların kalıcı olarak silinir. Bu cihazdaki ilerlemen silinmez. Geri alınamaz.</small></p><button class="hs-s hs-kir" data-x="silE">Evet, hesabımı kalıcı olarak sil</button><button class="hs-s ik" data-x="silH">Vazgeç</button></div></div>'
     :
     '<div class="hs-bas"><img class="hs-lg" src="icon-192.png" alt=""><h3>' + (ilk ? 'el-Mihrâb’a hoş geldin' : 'el-Mihrâb hesabı') + '</h3><p>İlim, ibadet ve huzur için bir yol arkadaşı</p></div>' +
     '<div class="hs-ic"><ul class="hs-fy"><li><i>✓</i><span>Kur’an, medrese, sözlük ve Kadem ilerlemen kaybolmaz</span></li>' +
@@ -172,6 +196,9 @@ function pencere(yenile) {
       else if (x === 'gir') { b.disabled = true; giris().then(function () { b.disabled = false }) }
       else if (x === 'es') { b.textContent = 'Eşitleniyor…'; esitle('el').then(function () { bildir(durum === 'hata' ? 'Eşitlenemedi; internet bağlantını kontrol et' : 'Eşitlendi') }) }
       else if (x === 'cik') { ov.remove(); cikis() }
+      else if (x === 'sil') { b.hidden = true; ov.querySelector('.hs-silo').hidden = false }
+      else if (x === 'silH') { ov.querySelector('.hs-silo').hidden = true; ov.querySelector('.hs-sil').hidden = false }
+      else if (x === 'silE') { b.disabled = true; b.textContent = 'Siliniyor…'; hesapSil().then(function () { ov.remove() }) }
     };
   });
 }
