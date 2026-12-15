@@ -21,6 +21,10 @@ function pdfjs(){if(!pdfjsP)pdfjsP=import('./'+PDFJS+'pdf.min.js').then(function
 function ayar(){var K=new URL(PDFJS,location.href).href;return{cMapUrl:K+'cmaps/',cMapPacked:true,standardFontDataUrl:K+'standard_fonts/',wasmUrl:K+'wasm/',iccUrl:K+'iccs/',useWasm:true,isEvalSupported:false,stopAtErrors:false}}
 function veriBlob(k){return k.blob||k.veri}
 /* PDF açıcı: dosyayı parça parça okur (büyük kitaplar belleği doldurmaz); olmazsa tümünü okur. Şifreli PDF'te şifre sorar. */
+/* Bağlantıdan doğrudan (indirmeden) açma: pdf.js dosyayı parça parça (Range) okur, ilk sayfalar hemen görünür. */
+function belgeUrl(P,url,sifreSor){var o=ayar();o.url=url;o.rangeChunkSize=262144;o.disableAutoFetch=true;var lt=P.getDocument(o),iptal=false;
+ lt.onPassword=function(cb,neden){sifreSor(neden===P.PasswordResponses.INCORRECT_PASSWORD).then(function(s){if(s==null){iptal=true;lt.destroy()}else cb(s)})};
+ return lt.promise.catch(function(x){if(iptal){var y=new Error('Şifre girilmedi');y.iptal=1;throw y}throw new Error('Kitap açılamadı; internet bağlantını kontrol et')})}
 function belgeAc(P,blob,sifreSor){
  function kur(o){var lt=P.getDocument(o),iptal=false;lt.onPassword=function(cb,neden){sifreSor(neden===P.PasswordResponses.INCORRECT_PASSWORD).then(function(s){if(s==null){iptal=true;lt.destroy()}else cb(s)})};return lt.promise.catch(function(x){if(iptal){var y=new Error('Şifre girilmedi');y.iptal=1;throw y}throw x})}
  var ilk=Math.min(blob.size,262144);
@@ -326,7 +330,7 @@ function oku(id,o,kapaninca){stil();var A=ayarA();A.duzen=A.duzen||'dikey';A.tem
  function disaAktar(){var L=['“'+K.ad+'” — notlarım ve işaretlerim','('+new Date().toLocaleDateString('tr-TR')+', el-Mihrâb okuma alanı)',''];for(var p=1;p<=n;p++){var M=N.n[p]||[],S2=N.s[p]||[];if(!M.length&&!S2.length&&N.y.indexOf(p)<0)continue;L.push('— Sayfa '+p+(N.y.indexOf(p)>-1?' 🔖':'')+(S2.length?' · '+S2.length+' çizim/işaret':''));M.forEach(function(x){L.push('   • '+x.m.replace(/\n/g,'\n     '))});L.push('')}
   var b=new Blob([L.join('\n')],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=K.ad.replace(/[\\\/:*?"<>|]+/g,' ').slice(0,80)+' - notlar.txt';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500)}
  function sifreSor(yanlis){return new Promise(function(ok){var sh=pencere('<h3>🔒 Şifreli PDF</h3><p style="margin:0 0 8px">'+(yanlis?'Şifre yanlış, tekrar dene.':'Bu kitap şifreyle korunuyor. Şifresini yaz:')+'</p><input type="password" autocomplete="off"><div class="bt"><button data-x>Vazgeç</button><button class="a" data-t>Aç</button></div>');var i=sh.q('input');setTimeout(function(){i.focus()},50);sh.q('[data-x]').onclick=function(){sh.kapa();ok(null)};sh.q('[data-t]').onclick=function(){sh.kapa();ok(i.value)};i.onkeydown=function(ev){if(ev.key==='Enter'){sh.kapa();ok(i.value)}}})}
- Promise.all([al(id),notAl(id),pdfjs()]).then(function(r){var k=r[0];if(!k)throw new Error('Kitap bulunamadı');K=k;N=r[1];P=r[2];bar.querySelector('b').textContent=k.ad;var b=veriBlob(k);if(!b)throw new Error('Kitabın dosyası bulunamadı; silip yeniden yükle');
+ Promise.all([al(id),notAl(id),pdfjs()]).then(function(r){var k=r[0];if(!k)throw new Error('Kitap bulunamadı');K=k;N=r[1];P=r[2];bar.querySelector('b').textContent=k.ad;var b=veriBlob(k);if(!b&&k.url){Y.textContent='Kitap açılıyor…';return belgeUrl(P,k.url,sifreSor)}if(!b)throw new Error('Kitabın dosyası bulunamadı; silip yeniden yükle');
   Y.textContent='Kitap açılıyor… ('+boyut(k.boyut||b.size)+')';return belgeAc(P,b,sifreSor)}).then(function(d){if(bitti){yoket(d);return}doc=d;n=d.numPages;rng.max=n;
   return d.getPage(1).then(function(p){var v=p.getViewport({scale:1}),r=v.height/v.width;for(var i=0;i<n;i++)oran.push(r);
    var h='';for(i=1;i<=n;i++)h+='<div class="sy" data-p="'+i+'"><span class="pn">'+i+'</span><svg xmlns="'+SVGNS+'" viewBox="0 0 1000 '+Math.round(1000*r)+'" preserveAspectRatio="none"></svg><span class="yi"></span></div>';IN.innerHTML=h;IN.dir=A.duzen==='rtl'?'rtl':'ltr';Y.remove();anaW=S.clientWidth;yerlestir();
@@ -352,7 +356,13 @@ function acUrl(url,o,kapaninca){stil();if(inenler[o.id])return;
    function oku2(){return rd.read().then(function(x){if(x.done)return new Blob(par,{type:'application/pdf'});par.push(x.value);al_+=x.value.length;if(top){var y=Math.min(100,Math.round(100*al_/top));cub.style.width=y+'%';yz.textContent='%'+y+' · '+boyut(al_)+' / '+boyut(top)}else yz.textContent=boyut(al_);return oku2()})}return oku2()})
   .then(function(blob){if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
    var k={id:o.id,ilim:o.ilim||'sesli',ilimAd:o.ilimAd||'Sesli Kitaplık',ad:o.ad||'Kitap',boyut:blob.size,eklendi:Date.now(),sayfa:1,blob:blob,kaynak:url};
-   return koy(k)}).then(function(){w.remove();delete inenler[o.id];oku(o.id,o,kapaninca)})
+   return al(o.id).then(function(e0){if(e0&&e0.sayfa)k.sayfa=e0.sayfa;return koy(k)},function(){return koy(k)})}).then(function(){w.remove();delete inenler[o.id];oku(o.id,o,kapaninca)})
   .catch(function(x){w.remove();delete inenler[o.id];console.error(x);tost(x&&x.name==='QuotaExceededError'?'Cihazda yer yetmiyor':'Kitap indirilemedi; internet bağlantını kontrol et');if(kapaninca)kapaninca()})}).catch(function(x){tost(hataMetni(x));if(kapaninca)kapaninca()})}
-window.Kitaplik={goster:goster,oku:oku,acUrl:acUrl};
+/* Bağlantıdan doğrudan oku (İhtisas kitap rehberi): dosya indirilmez; kitap Okuma alanında kayıtlı kalır, kaldığın sayfa ve notlar saklanır.
+   o: {id, ad, ilim, ilimAd, boyut} */
+function acCanli(url,o,kapaninca){stil();al(o.id).then(function(k){
+  if(k&&veriBlob(k))return oku(o.id,o,kapaninca);
+  var y=k||{id:o.id,ilim:o.ilim||'ihtisas',ilimAd:o.ilimAd||'',ad:o.ad||'Kitap',boyut:o.boyut||0,eklendi:Date.now(),sayfa:1};y.url=url;
+  return koy(y).then(function(){oku(o.id,o,kapaninca)})}).catch(function(x){tost(hataMetni(x));if(kapaninca)kapaninca()})}
+window.Kitaplik={goster:goster,oku:oku,acUrl:acUrl,acCanli:acCanli};
 })();

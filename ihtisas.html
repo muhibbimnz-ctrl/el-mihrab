@@ -2,7 +2,7 @@
 <html lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><script src="kitaplik.js?v=6" defer></script><script src="sesli-dugme.js?v=1"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="kitaplik.js?v=7" defer></script><script src="sesli-dugme.js?v=1"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>İhtisas · el-Mihrâb</title><link rel="manifest" href="ks-ihtisas.webmanifest"><link rel="apple-touch-icon" href="img/ks/ihtisas-180.png"><meta name="apple-mobile-web-app-title" content="İhtisas">
 <meta name="theme-color" content="#3d2a5c">
@@ -69,6 +69,7 @@ h1{font-size:25px;margin:6px 0 4px}
 .kt .dty .lnk a{font-size:12.5px;color:var(--acc)}
 .kt .sag{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .kt .okb{background:var(--acc);color:#fff;border:0;border-radius:11px;padding:5px 10px;font-weight:800;font-size:12.5px;white-space:nowrap;cursor:pointer}
+.kt .inr{background:none;border:1px solid var(--acc);color:var(--acc);border-radius:11px;padding:4px 9px;font-weight:700;font-size:12px;white-space:nowrap;cursor:pointer}
 .kt .inf{background:none;border:1px solid var(--line);color:var(--muted);border-radius:10px;width:30px;height:26px;font-size:13px;cursor:pointer;padding:0}
 .kt .yok{font-size:11px;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:1px 7px;white-space:nowrap}
 .kt .pnt{font-size:12.5px;color:var(--muted);margin-top:6px}
@@ -78,7 +79,7 @@ h1{font-size:25px;margin:6px 0 4px}
 #ihs .sh{background:var(--card,#fffaf0);color:inherit;width:100%;max-width:640px;max-height:82vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px 22px;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
 #ihs h3{margin:2px 0 8px;font-size:18px}#ihs p{font-size:14.5px;line-height:1.55;margin:6px 0}
 #ihs .cl{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:6px 0;font:inherit;color:inherit;cursor:pointer}
-#ihs .cl b{flex:1}#ihs .cl small{color:var(--muted)}#ihs .cl.in{border-color:var(--acc)}
+#ihs .cl b{flex:1}#ihs .cl button{border:0;border-radius:10px;padding:6px 10px;font-weight:800;cursor:pointer}#ihs .okb2{background:var(--acc);color:#fff}#ihs .inb{background:var(--soft);color:var(--acc);border:1px solid var(--line)!important}#ihs .cl small{color:var(--muted)}#ihs .cl.in{border-color:var(--acc)}
 #ihs .kp{margin-top:12px;width:100%;background:none;border:1px solid var(--line);border-radius:12px;padding:9px;font:inherit;color:inherit;cursor:pointer}
 #ihs ul{margin:4px 0 8px;padding-left:18px;font-size:13.5px;color:var(--muted)}
 .ok-tag{font-size:12px;color:var(--muted);margin-left:auto}
@@ -168,12 +169,15 @@ function pdfUrl(P,c){return P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[
 function mb(kb){return kb>=1024?(kb/1024).toFixed(kb>=10240?0:1).replace('.',',')+' MB':Math.max(1,Math.round(kb))+' KB'}
 function sayfa(h){var o=document.createElement('div');o.id='ihs';o.innerHTML='<div class="sh">'+h+'<button class="kp">Kapat</button></div>';document.body.appendChild(o);
  var k=function(){o.remove()};o.onclick=function(ev){if(ev.target===o)k()};o.querySelector('.kp').onclick=k;return{o:o,k:k}}
-function kitapAc(A,b,P){if(!P){toast('Bu kitabın açık erişimli PDF’i bulunamadı');return}
- var ac=function(i){var c=P.c[i];if(!window.Kitaplik||!Kitaplik.acUrl){toast('Okuyucu yükleniyor…');setTimeout(function(){ac(i)},700);return}
-  Kitaplik.acUrl(pdfUrl(P,c),{id:'ihk-'+b.id+'-'+i,ad:b.ad+(c[0]?' — '+c[0]:''),ilim:A.id,ilimAd:A.ad,defter:function(x){var D=lsA(DK);(D[A.id]=D[A.id]||[]).push({t:new Date().toISOString().slice(0,10),k:x.k,s:x.s,n:x.n});lsY(DK,D)}})};
- if(P.c.length===1){ac(0);return}
- var s=sayfa('<h3>'+e(b.ad)+'</h3>'+(P.n?'<p>'+e(P.n)+'</p>':'')+'<p style="color:var(--muted);font-size:13px">Bir cildi seç. Açtığın cilt bir kez indirilir; sonra internetsiz de açılır ve Okuma alanında durur.</p>'+P.c.map(function(c,i){return'<button class="cl" data-i="'+i+'"><b>'+e(c[0]||(i+1)+'. cilt')+'</b><small>'+mb(c[2])+'</small></button>'}).join(''));
- [].forEach.call(s.o.querySelectorAll('.cl'),function(x){x.onclick=function(){s.k();ac(+x.dataset.i)}})}
+function kitapAc(A,b,P,indirT){if(!P){toast('Bu kitabın açık erişimli PDF’i bulunamadı');return}
+ var ac=function(i,indir){var c=P.c[i];if(!window.Kitaplik||!Kitaplik.acCanli){toast('Okuyucu yükleniyor…');setTimeout(function(){ac(i,indir)},700);return}
+  var o={id:'ihk-'+b.id+'-'+i,ad:b.ad+(c[0]?' — '+c[0]:''),ilim:A.id,ilimAd:A.ad,boyut:c[2]*1024,defter:function(x){var D=lsA(DK);(D[A.id]=D[A.id]||[]).push({t:new Date().toISOString().slice(0,10),k:x.k,s:x.s,n:x.n});lsY(DK,D)}};
+  if(indir)Kitaplik.acUrl(pdfUrl(P,c),o);else Kitaplik.acCanli(pdfUrl(P,c),o)};
+ if(P.c.length===1){ac(0,indirT);return}
+ /* Doğrudan "Oku": bağlantıdan açılır, indirilmez. "İndir": cihaza kaydedilir, internetsiz okunur. */
+ var s=sayfa('<h3>'+e(b.ad)+'</h3>'+(P.n?'<p>'+e(P.n)+'</p>':'')+'<p style="color:var(--muted);font-size:13px">📖 Oku: kitap bağlantıdan hemen açılır, cihaza indirilmez. ⬇ İndir: cihaza kaydedilir, sonra internetsiz de açılır. İkisi de Okuma alanında durur; kaldığın sayfa ve notların saklanır.</p>'+P.c.map(function(c,i){return'<div class="cl"><b>'+e(c[0]||(P.c.length>1?(i+1)+'. cilt':'Kitap'))+'</b><small>'+mb(c[2])+'</small><button class="okb2" data-i="'+i+'">📖 Oku</button><button class="inb" data-i="'+i+'" aria-label="İndir">⬇</button></div>'}).join(''));
+ [].forEach.call(s.o.querySelectorAll('.okb2'),function(x){x.onclick=function(){s.k();ac(+x.dataset.i)}});
+ [].forEach.call(s.o.querySelectorAll('.inb'),function(x){x.onclick=function(){s.k();ac(+x.dataset.i,1)}})}
 function yardim(A,PD,kyn){var B=tumK(A),ih=0,ia=0,yok=[];B.forEach(function(b){var P=PD.k[b.id];if(!P)yok.push(b);else if(P.k==='ih')ih++;else ia++});
  sayfa('<h3>'+e(A.ad)+' · Kaynaklar</h3><p><b>Bilgiler:</b> '+e(kyn)+' Bilgiler kopyalanmadan özetlenerek yazılmıştır; bu bölümde makale ve tez yoktur.</p>'+
  '<p><b>Kitapların PDF’leri</b> ('+(ih+ia)+' / '+B.length+' kitap): kitap satırına dokununca kitap uygulamanın okuyucusunda açılır.</p><ul>'+
@@ -329,7 +333,7 @@ function yol(A,o){
   return'<div class="bsm"><span class="nk">'+(i+1)+'</span><div class="st">'+e(s.alt)+'</div><h3>'+e(s.ad)+'</h3><div class="ac">'+e(s.ac)+'</div>'+
   s.kitaplar.map(function(b){
    var P=(window.__PD&&__PD.k||{})[b.id];
-   return'<div class="kt'+(o[b.id]?' ok':'')+(P?' pdf':'')+'" data-id="'+b.id+'"><div class="ust"><button class="ck" aria-label="Okudum">'+(o[b.id]?'✓':'')+'</button><div class="bl"><div class="ad">'+e(b.ad)+'</div><div class="mu">'+e(b.mu)+(b.v&&b.v!=='—'?' · ö. '+e(b.v):'')+'</div><span class="tur">'+e(b.tur)+'</span>'+(b.ar&&b.ar!=='—'?'<div class="kar ar">'+e(b.ar)+'</div>':'')+'</div><div class="sag">'+(P?'<button class="okb">📖 Oku'+(P.c.length>1?' · '+P.c.length+' cilt':'')+'</button>':'<span class="yok">PDF yok</span>')+'<button class="inf" aria-label="Açıklama">ⓘ</button></div></div>'+
+   return'<div class="kt'+(o[b.id]?' ok':'')+(P?' pdf':'')+'" data-id="'+b.id+'"><div class="ust"><button class="ck" aria-label="Okudum">'+(o[b.id]?'✓':'')+'</button><div class="bl"><div class="ad">'+e(b.ad)+'</div><div class="mu">'+e(b.mu)+(b.v&&b.v!=='—'?' · ö. '+e(b.v):'')+'</div><span class="tur">'+e(b.tur)+'</span>'+(b.ar&&b.ar!=='—'?'<div class="kar ar">'+e(b.ar)+'</div>':'')+'</div><div class="sag">'+(P?'<button class="okb">📖 Oku'+(P.c.length>1?' · '+P.c.length+' cilt':'')+'</button><button class="inr" aria-label="İndir">⬇ İndir</button>':'<span class="yok">PDF yok</span>')+'<button class="inf" aria-label="Açıklama">ⓘ</button></div></div>'+
    '<div class="dty">'+(P&&P.n?'<div class="pnt">📖 '+e(P.n)+'</div>':'')+'<div>'+e(b.neden)+'</div>'+(b.nispet?'<div class="nsp"><b>Müellif meselesi:</b> '+e(b.nispet)+'</div>':'')+(b.zincir.length?'<ul class="zn">'+b.zincir.map(function(z){return'<li>'+e(z)+'</li>'}).join('')+'</ul>':'')+
    (b.app?'<a class="app" href="'+e(b.app.u)+'">'+e(b.app.t)+' ›</a>':'')+'</div></div>'}).join('')+'</div>'}).join('')
 }
@@ -341,7 +345,8 @@ function baglaYol(A){
     M.querySelector('.hero .bar i').style.width=Math.round(100*n/A.kitapSayisi)+'%';M.querySelector('.hero .ilr span').textContent=n+' / '+A.kitapSayisi;
     if(o[id])toast('Okundu olarak işaretlendi');return}
    if(ev.target.classList.contains('inf')){k.classList.toggle('acik');return}
-   var P=(window.__PD&&__PD.k||{})[k.dataset.id];if(P){var b=tumK(A).filter(function(x){return x.id===k.dataset.id})[0];kitapAc(A,b,P);return}
+   var inr=ev.target.classList.contains('inr');
+   var P=(window.__PD&&__PD.k||{})[k.dataset.id];if(P){var b=tumK(A).filter(function(x){return x.id===k.dataset.id})[0];kitapAc(A,b,P,inr);return}
    k.classList.toggle('acik')}})
 }
 function yonlen(){var h=location.hash.slice(1).split('/');if(h[0])alan(h[0],h[1]);else liste()}

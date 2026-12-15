@@ -10,11 +10,11 @@ async function izinler(env, url) {
   for (const v of Object.values(j.k || {})) if (v.k === 'ia') v.c.forEach(c => { const id = c[3] || v.ia, s = m.get(id) || new Set(); s.add(c[1]); m.set(id, s); });
   IZIN = m; IZIN_Z = Date.now(); return m;
 }
-const BAS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'content-length' };
+const BAS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'content-length, content-range, accept-ranges' };
 const hata = (d, m) => new Response(JSON.stringify({ hata: m }), { status: d, headers: { ...BAS, 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
 export async function onRequestOptions() {
-  return new Response(null, { headers: { ...BAS, 'access-control-allow-methods': 'GET, OPTIONS', 'access-control-max-age': '86400' } });
+  return new Response(null, { headers: { ...BAS, 'access-control-allow-methods': 'GET, OPTIONS', 'access-control-allow-headers': 'range', 'access-control-max-age': '86400' } });
 }
 
 export async function onRequestGet({ request, env }) {
@@ -26,10 +26,13 @@ export async function onRequestGet({ request, env }) {
   if (!s || !s.has(f)) return hata(403, 'kayitli-degil');
   const kaynak = 'https://archive.org/download/' + ia + '/' + f.split('/').map(encodeURIComponent).join('/');
   try {
-    const r = await fetch(kaynak, { redirect: 'follow', headers: { 'user-agent': 'el-Mihrab/1.0 (+https://el-mihrab.com)' }, cf: { cacheTtl: 2592000, cacheEverything: true } });
+    /* Uygulama kitabı indirmeden açarken pdf.js parça (Range) ister; parça istekleri archive.org'a aynen iletilir. */
+    const rg = request.headers.get('range'), hd = { 'user-agent': 'el-Mihrab/1.0 (+https://el-mihrab.com)' };
+    if (rg) hd.range = rg;
+    const r = await fetch(kaynak, rg ? { redirect: 'follow', headers: hd } : { redirect: 'follow', headers: hd, cf: { cacheTtl: 2592000, cacheEverything: true } });
     if (!r.ok) return hata(502, 'kaynak ' + r.status);
-    const h = { ...BAS, 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000' };
-    const l = r.headers.get('content-length'); if (l) h['content-length'] = l;
-    return new Response(r.body, { headers: h });
+    const h = { ...BAS, 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000', 'accept-ranges': 'bytes' };
+    for (const k of ['content-length', 'content-range']) { const v = r.headers.get(k); if (v) h[k] = v; }
+    return new Response(r.body, { status: r.status === 206 ? 206 : 200, headers: h });
   } catch (e) { return hata(502, 'baglanti'); }
 }
