@@ -287,11 +287,18 @@ function dualarCiz(){var E=$('#t-dualar'),b=bugun(),G=gunBul(b);E.innerHTML='<p 
 /* BİLGİ */
 function bilgiCiz(){$('#t-bilgi').innerHTML='<div class="bil">'+D.bilgi.map(function(s){return '<h3>'+esc(s.b)+'</h3>'+s.p.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')}).join('')+'<h3>Kaynakça</h3><ul class="kc">'+D.kaynakca.map(function(k){return '<li>'+esc(k)+'</li>'}).join('')+'</ul><p class="kucuk">Takip kayıtların telefonunda saklanır; hesabın açıksa yedeklenir.</p></div>'}
 /* sekmeler */
-function sekme(t){$$('#sk button').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});['bugun','takvim','geceler','dualar','bilgi'].forEach(function(x){$('#t-'+x).classList.toggle('hide',x!==t)});
-  ({bugun:bugunCiz,takvim:takvimCiz,geceler:gecelerCiz,dualar:dualarCiz,bilgi:bilgiCiz})[t]();if(t==='bugun')sevvalBagla();try{history.replaceState(null,'','#'+t)}catch(e){}scrollTo(0,0)}
+function sekme(t,gec){$$('#sk button').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});['bugun','takvim','geceler','dualar','bilgi'].forEach(function(x){$('#t-'+x).classList.toggle('hide',x!==t)});
+  ({bugun:bugunCiz,takvim:takvimCiz,geceler:gecelerCiz,dualar:dualarCiz,bilgi:bilgiCiz})[t]();if(t==='bugun')sevvalBagla();
+  /* Sekme değişimi geçmişe yazılır: telefonun geri tuşu önceki sekmeye döner. gec: 1 geri tuşundan geldi (yazma), 2 ilk açılış (adresi yerine koy) */
+  var st=history.state,n=st&&st.ua>=0?st.ua:0;if(gec!==1&&!(st&&st.t===t))try{history[gec===2?'replaceState':'pushState']({ua:gec===2?n:n+1,t:t},'','#'+t)}catch(e){}scrollTo(0,0)}
+var SEKMELER=['bugun','takvim','geceler','dualar','bilgi'];
+addEventListener('popstate',function(e){if(!D)return;var t=e.state&&e.state.t||(location.hash||'').slice(1);sekme(SEKMELER.indexOf(t)>=0?t:'bugun',1)});
+/* Üstteki geri: sekme adımlarının hepsini geçip sayfadan çıkar (arac.js yalnız bir adım geri gider) */
+addEventListener('DOMContentLoaded',function(){var g=$('a.geri');if(!g)return;g.onclick=function(e){var n=history.state&&history.state.ua||0,ic=false;try{ic=new URL(document.referrer).origin===location.origin}catch(x){}
+  if(ic&&history.length>n+1){e.preventDefault();history.go(-n-1)}}});
 $$('#sk button').forEach(function(b){b.onclick=function(){sekme(b.dataset.t)}});
 $('#paylasB').onclick=function(){var b=bugun(),G=gunBul(b),m='Üç Aylar'+(G?' · '+G.h+' '+AYAD[G.a]:'')+'\n“Allahım! Recep ve Şaban’ı bize mübarek kıl, bizi Ramazan’a ulaştır.”\n— el-Mihrâb';
   if(navigator.share)navigator.share({text:m}).catch(function(){});else{try{navigator.clipboard.writeText(m);toast('Kopyalandı')}catch(e){}}};
 fetch('data/ucaylar.json?v=2').then(function(r){return r.json()}).then(function(d){D=d;S=sezonBul();gunleriKur();Y=U[S.hy]||{g:{},gece:{},ayar:{},sevval:[]};Y.g=Y.g||{};Y.gece=Y.gece||{};Y.ayar=Y.ayar||{};
-  baslik();var t=(location.hash||'').slice(1);sekme(['takvim','geceler','dualar','bilgi'].indexOf(t)>=0?t:'bugun')}).catch(function(){$('#t-bugun').innerHTML='<p class="bos">İçerik yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'});
+  baslik();var t=(location.hash||'').slice(1);sekme(SEKMELER.indexOf(t)>=0?t:'bugun',2)}).catch(function(){$('#t-bugun').innerHTML='<p class="bos">İçerik yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.</p>'});
 </script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script></body></html>

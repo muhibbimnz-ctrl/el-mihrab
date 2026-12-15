@@ -99,5 +99,45 @@ function ciz(kap,o,H){
  var p=kap.querySelector('.tsm');if(M.length>1)setInterval(function(){if(document.hidden)return;p.classList.add('gz');setTimeout(function(){mi=(mi+1)%M.length;p.textContent=M[mi];p.classList.remove('gz')},420)},8000);
 }
 
-window.DilDers={ayar:A,hz:function(){return A.hz},ustCubuk:ustCubuk,bitti:bitti,isaretle:isaretle,esitle:esitle,tesvik:tesvik};
+/* ---------- Geri tuşu (beş ünite sayfasında ortak) ----------
+   Her ünite/sekme değişimi geçmişe bir adım yazar: history.state = {dd:1, n:kaçıncı adım, u:ünite, s:sekme, p:1 (pencere açık)}.
+   Telefonun geri tuşu önceki sekmeye ya da üniteye döner; ünite listesi / kelime penceresi açıkken yalnız onu kapatır.
+   Üstteki ‹ dersin bütün adımlarını geri sararak çıkar; sonra geri tuşu derse dönmez.
+   gezinti({ust, pencere, an:()=>[ünite,sekme], yukle(id,sekme), sekme(n), liste(), kapat()}) →
+     git(id,sekme): ünite yüklenmeye başlarken (belge no ve sekme döner) · gecer(no,hata): cevap hâlâ isteniyor mu · yaz(id,sekme): sekme çizilirken */
+function gezinti(o){
+ var H=history,no=0,biten=0,ilk=true,cik='',kapaniyor=false;
+ function D(){var s=H.state;return s&&s.dd?s:null}
+ function koy(st,yeni){try{H[yeni?'pushState':'replaceState'](st,'','#'+st.u)}catch(e){}}
+ function yaz(u,s){var d=D();
+  if(ilk||!d){ilk=false;koy({dd:1,n:d?d.n:0,u:u,s:s});return}
+  if(d.p){koy({dd:1,n:d.n,u:u,s:s});return}          /* listeden seçildi: liste adımının yerine geçer */
+  if(d.u===u&&d.s===s)return;
+  koy({dd:1,n:d.n+1,u:u,s:s},1)}
+ function git(u,s){var d=D();if(ilk&&d&&d.u===u&&d.s)s=d.s;   /* sayfa yenilendi ya da geri gelindi: aynı sekme */
+  yaz(u,s);return{no:++no,s:s}}
+ function acik(){return !!(o.pencere&&o.pencere.classList.contains('on'))}
+ if(o.pencere&&window.MutationObserver)new MutationObserver(function(){var d=D();if(!d||ilk)return;
+  if(acik()){if(!d.p)koy({dd:1,n:d.n+1,u:d.u,s:d.s,p:1},1)}
+  else if(d.p){kapaniyor=true;H.back()}}).observe(o.pencere,{attributes:true,attributeFilter:['class']});
+ addEventListener('popstate',function(){
+  if(cik){var c=cik;cik='';location.replace(c);return}
+  if(kapaniyor){kapaniyor=false;return}
+  var d=D(),an=o.an();
+  if(!d){var id=location.hash.slice(1);              /* adres elle ya da bağlantıyla değişti */
+   if(id==='uniteler'){if(an[0]){koy({dd:1,n:0,u:an[0],s:an[1]});o.liste()}}else if(id)o.yukle(id,1);return}
+  if(acik()&&!d.p){o.kapat();return}
+  if(d.p){koy({dd:1,n:d.n,u:d.u,s:d.s})}             /* ileri tuşu: kapanmış pencere yeniden açılmaz */
+  if(d.u!==an[0])o.yukle(d.u,d.s);else if(d.s!==an[1]||no!==biten){no++;biten=no;o.sekme(d.s)}});
+ if(o.ust)o.ust.addEventListener('click',function(e){
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
+  var d=D(),n=d?d.n:0,hedef=o.ust.href,r='';try{r=new URL(document.referrer);r=r.origin===location.origin?r.pathname:''}catch(x){r=''}
+  var gel=hedef.replace(/[?#].*$/,'').replace(/^.*\//,'').replace(/\.html$/,'');
+  var bekle=setTimeout(function(){location.replace(hedef)},700);addEventListener('pagehide',function(){clearTimeout(bekle)},{once:true});
+  if(r.replace(/^.*\//,'').replace(/\.html$/,'')===gel&&H.length>n+1){cik='';H.go(-n-1)}   /* Diller'den gelindi: oraya geri dön */
+  else if(n>0){cik=hedef;H.go(-n)}else location.replace(hedef)});
+ return{git:git,yaz:yaz,gecer:function(x,hata){if(x!==no)return false;biten=hata?-1:no;return true}}
+}
+
+window.DilDers={gezinti:gezinti,ayar:A,hz:function(){return A.hz},ustCubuk:ustCubuk,bitti:bitti,isaretle:isaretle,esitle:esitle,tesvik:tesvik};
 })();

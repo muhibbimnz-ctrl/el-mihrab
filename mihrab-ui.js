@@ -26,7 +26,6 @@ var IK={
  kitap:'<path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5z"/><path d="M12 6.5v13"/>',
  medrese:'<path d="M4 20h16M5.5 20v-8h13v8M3.5 12L12 6l8.5 6"/><path d="M10 20v-3.5a2 2 0 0 1 4 0V20"/><path d="M12 3v3"/><path d="M7.5 14.5v2M16.5 14.5v2"/>',
  ay:'<path d="M17.5 15.5A7 7 0 0 1 9 5a7 7 0 1 0 8.5 10.5z"/><path d="M18 4.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/>',
- kitaplik:'<path d="M5 4.5h3v15H5zM9.5 4.5h3v15h-3z"/><path d="M14 6l2.8-.8 3.6 13.6-2.8.8z"/>',
  kure:'<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c-2.6 2.4-3.8 5-3.8 8s1.2 5.6 3.8 8c2.6-2.4 3.8-5 3.8-8S14.6 6.4 12 4z"/>',
  isaret:'<path d="M7 4h10v16l-5-3.5L7 20z"/>',
  kalp:'<path d="M12 19.5s-7-4.3-7-9.4A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.1c0 5.1-7 9.4-7 9.4z"/>',
@@ -81,9 +80,8 @@ function baslik(t,alt,ek){return el('<div class="mx-bas">'+(ek||'')+'<h1><i clas
 
 /* Alt menü */
 var ALT={ana:['index.html','Ana Sayfa','ev'],diraset:['index.html#dirase','Dirâset','kitap'],medrese:['medrese.html','Medrese','medrese'],
- diller:['diller.html','Diller','ay'],namaz:['index.html#namaz','Namaz','ay'],kadem:['kadem.html','Kadem','isaret'],ihtisas:['ihtisas.html','İhtisas','ay'],
- kitaplik:['sesli.html','Kitaplık','kitaplik']};
-function altListe(dort){var L=['ana','diraset','medrese'];if(dort&&dort!=='kadem'&&dort!=='diller')L.push(dort);L.push('kadem','kitaplik');return L}
+ diller:['diller.html','Diller','kure'],namaz:['index.html#namaz','Namaz','ay'],kadem:['kadem.html','Kadem','isaret'],ihtisas:['ihtisas.html','İhtisas','ay']};
+function altListe(dort){var L=['ana','diraset','medrese'];if(dort&&L.indexOf(dort)<0&&dort!=='kadem'&&dort!=='diller')L.push(dort);L.push('kadem','diller');return L}
 function altCiz(n,dort,aktif){n.innerHTML=altListe(dort).map(function(k){var x=ALT[k];
    return '<a href="'+x[0]+'" data-k="'+k+'"'+(k===aktif?' class="on" aria-current="page"':'')+'>'+ik(x[2])+'<span>'+x[1]+'</span></a>'}).join('');
  n.classList.toggle('mx-alt6',n.children.length>5);
@@ -110,10 +108,12 @@ function sure(n){var s=Math.floor(n/60),k=n%60;return(s?s+' sa ':'')+k+' dk'}
 /* ——— Sayfalara bağlama ——— */
 var B={};
 
-/* Ana sayfa (index #home) + Namaz ve Kur'an ekranı */
-B.index=function(){
- var home=$('#home');if(!home)return;
- /* Üst alan: ust.js her 30 sn'de yeniden çizer → gözle, sonra kendi parçalarımızı ekle */
+/* Ana ekran (index #home). index.html bunu ana betiğinden ÖNCE çağırır (MX.evHazirla): kutucuklar ve alt menü hemen görünür. */
+function evHazirla(){
+ var home=$('#home');if(!home||home.dataset.mx)return;home.dataset.mx=1;defs();
+ /* Betikler yüklenmeden dokunulan kutucuk kaybolmasın: hazır olunca index.html açar */
+ home.addEventListener('click',function(e){if(window.MHhazir)return;var b=e.target.closest('.tile');if(b){window.__dok=b.id;e.stopPropagation()}},true);
+ /* Üst alan: index.html her 30 sn'de yeniden çizer → gözle, sonra kendi parçalarımızı ekle */
  function ustDuzen(){var u=$('#home .mh-ust');if(!u||u.querySelector('.mx-vb'))return;
   var dua=u.querySelector('.mh-dua');if(dua&&!dua.querySelector('.mx-dal')){dua.innerHTML='<i class="mx-dal"></i><span>'+dua.textContent+'</span><i class="mx-dal mx-dal-r"></i>'}
   var sat=u.querySelector('.mh-sat');if(sat&&!u.querySelector('.mx-ara')){var ay=sat.querySelector('.mh-ay');
@@ -145,7 +145,11 @@ B.index=function(){
  /* Dirâset kutucuğu: altta "İlmî Çalışmalar" çipi, alt yazı sabit */
  var st=$('#hStudyT');if(st){var ss=st.cloneNode(false);ss.removeAttribute('id');ss.textContent='Tefsir · Fıkıh · Hadis · Ahlak · Akaid';var sb=document.querySelector('#hStudy>b');if(sb&&sb.firstChild&&sb.firstChild.nodeType===3)sb.firstChild.textContent='Dirâset';st.style.display='none';st.after(ss)}
  /* Alt menü (yalnız ana sayfa ve Namaz ekranı görünürken) */
- altMenu('','ana');
+ altMenu('','ana');d.classList.toggle('mx-evde',!home.classList.contains('hide'));d.classList.add('mx-hazir')}
+
+/* Ana sayfa + Namaz ve Kur'an ekranı */
+B.index=function(){
+ var home=$('#home');if(!home)return;evHazirla();
  var altDurum='';
  function alt(){var n=$('.mx-alt');if(!n)return;var ev=!home.classList.contains('hide'),nm=$('#namaz'),nmA=!!(nm&&!nm.classList.contains('hide'));
   d.classList.toggle('mx-evde',ev);d.classList.toggle('mx-nmde',nmA);
@@ -242,5 +246,5 @@ function basla(){defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)con
 setTimeout(function(){d.classList.add('mx-hazir')},2500);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',basla);else basla();
 
-window.MX={tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
+window.MX={evHazirla:evHazirla,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
 })();
