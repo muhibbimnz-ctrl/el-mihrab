@@ -86,9 +86,9 @@ if __name__=='__main__':
     Us=[]
     for f in sorted(glob.glob(K+'/kaynak/*.txt')):
         U=coz(f);hata+=len(bak(U));U['test']=test(U);json.dump(U,open(C+U['id']+'.json','w'),ensure_ascii=False);Us.append(U)
-    ad={u['no']:u['ad'] for u in Us};n=0;H=[]
+    TRA=json.load(open(K+'/adlar_tr.json'));ad={u['no']:u['ad'] for u in Us};n=0;H=[]
     for a,L in json.load(open(K+'/alanlar.json')):
         for t in L:
-            n+=1;H.append(dict(id='a1-%02d'%n,no=n,seviye='A1',ad=ad.get(n,t),alan=a,kel=', '.join(P[n].split()[:6])+'…',hazir=n in ad))
+            n+=1;H.append(dict(id='a1-%02d'%n,no=n,seviye='A1',tr=TRA[n-1],ad=ad.get(n,t),alan=a,kel=', '.join(P[n].split()[:6])+'…',hazir=n in ad))
     json.dump(dict(uniteler=H),open(C+'harita.json','w'),ensure_ascii=False,indent=1)
     print(len(Us),'ünite hazır; hata:',hata);sys.exit(1 if hata else 0)

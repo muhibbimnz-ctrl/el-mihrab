@@ -51,7 +51,7 @@ U = {
   ["إِلَى اللِّقَاءِ", "görüşmek üzere", "إِلَى اللِّقَاءِ"]],
  "notlar": [
   "<b>Kadına mı, erkeğe mi?</b> Kadına hitap ederken kesrayla biten biçimler kullanılır: <span class='fa'>أَنْتِ، اِسْمُكِ، حَالُكِ</span>. Erkeğe fethalı: <span class='fa'>أَنْتَ، اِسْمُكَ، حَالُكَ</span>.",
-  "<b>Durakta okuma:</b> Konuşmada cümle sonundaki harekeler genellikle okunmaz: <span class='fa'>أَنَا طَالِبٌ</span> → «ana tâlib». Selîka'da okunuşu tam yazıyoruz; sen konuşurken durabilirsin.",
+  "<b>Durakta okuma:</b> Konuşmada cümle sonundaki harekeler genellikle okunmaz: <span class='fa'>أَنَا طَالِبٌ</span> → «ana tâlib». Bu kitapta okunuşu tam yazıyoruz; sen konuşurken durabilirsin.",
   "<b>Hoca:</b> Üniversitede ve kurslarda öğretmene <span class='fa'>أُسْتَاذٌ / أُسْتَاذَةٌ</span> diye hitap edilir; doktoralı hocaya <span class='fa'>دُكْتُورٌ / دُكْتُورَةٌ</span> da denir."],
  "ornekler": [
   ["أَنَا يُوسُفُ.", "Ana Yûsufu.", "Ben Yusuf'um."],

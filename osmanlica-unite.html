@@ -4,7 +4,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><script src="dil-ders.js?v=1"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Osmanlıca · Sıfırdan Osmanlı Türkçesi · el-Mihrâb</title>
+<title>Osmanlıca Ders Kitabı · el-Mihrâb</title>
 <meta name="description" content="Sıfırdan Osmanlı Türkçesi: harfler, imlâ, Türkçe ekler, Arapça ve Farsça unsurlar, metin okuma, rik'a. 50 ünite.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141B1D" media="(prefers-color-scheme: dark)">
@@ -272,6 +272,10 @@ html[data-okt=gece]{color-scheme:dark;--bg:#0E1524;--kart:#141D30;--ink:#E4E9F4;
  .soru .k{font-size:17.5px}.gnot{font-size:16.5px}.tr{font-size:14.5px}.trp{font-size:15.5px}
  .kart{padding:22px 24px}
 }
+/* Ünite seçici: en üstte */
+.unS{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:10px 12px;border-radius:13px;border:1px solid var(--indB,var(--cizgi2));background:var(--alt);color:var(--ink);text-align:left;font-weight:700;font-size:14.5px}
+.unS span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.unS b{flex:none;padding:6px 11px;border-radius:10px;background:#2F6F73;color:#fff;font-size:13px;font-weight:800}
 
 /* ---- Arapça ekleri ---- */
 .fa{font-family:"Noto Naskh Arabic",Amiri,"Traditional Arabic","Segoe UI",Tahoma,serif;direction:rtl;unicode-bidi:isolate}
@@ -337,12 +341,13 @@ body.hatli #hatB{display:block}
    <div class="mrk">
     <a class="geri" href="diller.html" aria-label="Geri">‹</a>
     <div class="logo fa" style="font-size:22px;direction:rtl">ع</div>
-    <div><h1 class="d">Osmanlıca <span class="fa" style="font-weight:700;color:var(--ind)">عثمانلیجه</span></h1><p>Sıfırdan metin okumaya 6 bölüm, 50 ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
+    <div><h1 class="d">Osmanlıca Ders Kitabı</h1><p>Sıfırdan metin okumaya 6 bölüm, 50 ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
    </div>
    <div class="dug" id="dug">
     <button class="db" id="hrB" style="display:none"><span></span></button>
    </div>
   </div>
+  <button type="button" class="unS" data-har><span id="unA">Üniteler</span><b>☰ Ünite seç</b></button>
   <div class="r2"><span>Ünite ilerlemesi:</span><div class="bar"><i id="bar"></i></div><span id="yuz">0%</span></div>
  </div>
 </header>
@@ -442,8 +447,8 @@ function yukle(id,sek){dur();var u=unite(id);if(!u||!acikMi(u)){u=H.uniteler.fil
   history.replaceState(null,'','#'+id);ilerleme();okAyarla();hrAyarla();sekme(sek||S.sek||1)})
  .catch(function(){m.innerHTML='<div class="yuk">Ünite açılamadı. İnternet bağlantını kontrol et.</div>'})}
 
-function uBas(){var u=unite(UID);return '<div class="kart ub"><div><span class="etk">'+esc(u.seviye)+' • '+esc(seviyeAd(u.seviye))+' • Ünite '+u.no+'</span><br><span class="kon" style="margin:0">'+esc(u.konu)+'</span><h2 class="d">Ünite '+u.no+': '+esc(u.ad)+'</h2>'+(u.ar?'<div class="fa" dir="rtl" style="font-size:22px;font-weight:700;color:var(--ind);text-align:left">'+esc(hr(u.ar))+'</div>':'')+'</div>'+
- '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Bugünkü Türkçesi Aç/Kapat</button>'+(okVar()?'<button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button>':'')+'<button class="kucuk" data-har>☰ Üniteler</button>'+bitBtnH()+'<button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
+function uBas(){var u=unite(UID);$('#unA').textContent=u.seviye+' · Ünite '+u.no+': '+u.ad;return '<div class="kart ub"><div><span class="etk">'+esc(u.seviye)+' • '+esc(seviyeAd(u.seviye))+' • Ünite '+u.no+'</span><br><span class="kon" style="margin:0">'+esc(u.konu)+'</span><h2 class="d">Ünite '+u.no+': '+esc(u.ad)+'</h2>'+(u.ar?'<div class="fa" dir="rtl" style="font-size:22px;font-weight:700;color:var(--ind);text-align:left">'+esc(hr(u.ar))+'</div>':'')+'</div>'+
+ '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Bugünkü Türkçesi Aç/Kapat</button>'+(okVar()?'<button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button>':'')+''+bitBtnH()+'<button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
 function bitBtnH(){var b=DilDers.bitti(S,UID);return '<button class="kucuk bit'+(b?' on':'')+'" data-bitir aria-pressed="'+!!b+'">'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button>'}
 function bitir(v,oto){if(!UID)return;var once=!!DilDers.bitti(S,UID);if(once===!!v)return;DilDers.isaretle(S,UID,v);kaydet();$$('[data-bitir]').forEach(function(b){b.outerHTML=bitBtnH()});$$('[data-bitir]').forEach(function(b){b.onclick=bitirTik});toast(v?(oto?'Ünite bitti olarak işaretlendi ✓':'Tebrikler! Ünite listede ✓ ile işaretlendi'):'İşaret kaldırıldı')}
 function bitirTik(){bitir(!DilDers.bitti(S,UID))}
@@ -645,9 +650,9 @@ function bagla(){
 
 /* ---------- Başlat ---------- */
 trAyarla();okAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-getir(KOK+'harita.json?v=62').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
+getir(KOK+'harita.json?v=62').then(function(h){H=h;var hs=(location.hash||'').slice(1),sec=hs==='uniteler',id=(sec?'':hs)||S.son||h.uniteler[0].id;yukle(id,hs&&!sec?1:S.sek);if(sec)haritaAc()})
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
-window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
+window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id==='uniteler')haritaAc();else if(H&&id&&id!==UID)yukle(id,1)});
 })();
 </script>
 <script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script>

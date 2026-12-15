@@ -88,7 +88,7 @@ function acHTML(q,sec){return'<ul class="ac">'+q.k.map(function(x,j){return'<li 
 function kpopKapat(){var k=$('#kpop');k.className='';$$('.w.on').forEach(function(x){x.classList.remove('on')})}
 document.addEventListener('click',function(e){var w=e.target.closest&&e.target.closest('.w');if(!w){if(!e.target.closest('#kpop'))kpopKapat();return}
  $$('.w.on').forEach(function(x){x.classList.remove('on')});w.classList.add('on');var s=w.textContent.replace(/[ً-ٟ]/g,''),z=s.replace(/^(می|نمی)‌?/,'').replace(/(‌?(ها|های|هایی|ای|ی|ام|ات|اش|مان|تان|شان))$/,''),m=(window.__mtSoz&&(window.__mtSoz[s]||window.__mtSoz[z]))||(B&&(B.sozMap[s]||B.sozMap[z]));
- var k=$('#kpop');k.innerHTML='<button aria-label="Kapat">×</button><div class="fa" lang="fa">'+esc(s)+'</div>'+(m?'<div>'+esc(m)+'</div>':'')+'<a href="sozluk.html?dil=fa&q='+encodeURIComponent(z||s)+'">Ferheng’de aç ›</a>';k.className='on';k.querySelector('button').onclick=kpopKapat});
+ var k=$('#kpop');k.innerHTML='<button aria-label="Kapat">×</button><div class="fa" lang="fa">'+esc(s)+'</div>'+(m?'<div>'+esc(m)+'</div>':'')+'<a href="sozluk.html?dil=fa&q='+encodeURIComponent(z||s)+'">Farsça sözlükte aç ›</a>';k.className='on';k.querySelector('button').onclick=kpopKapat});
 /* ——— Ana sayfa ——— */
 function ana(){ust('Farsça YDS');var Q=B.sorular,son=LS.get('fyds.son',null),T=LS.get('fyds.tip',{});
  function oran(t){var o=0,b=0;Q.forEach(function(q){if(q.tip===t&&T[q.id]){o+=T[q.id][0];b+=T[q.id][1]}});return o+b?'%'+Math.round(o/(o+b)*100)+' doğru':'başlanmadı'}

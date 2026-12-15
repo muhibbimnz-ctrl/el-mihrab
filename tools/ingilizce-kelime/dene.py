@@ -11,7 +11,7 @@ with P() as p:
     l=g.locator('a[href="ingilizce-kelime.html"]');print('Diller bağlantısı',l.count());g.goto('http://localhost:8123/ingilizce-kelime.html');g.wait_for_selector('.kel')
     for x in H:
         n=x['no'];U=json.load(open('data/ingilizce-kelime/%s.json'%x['id']))
-        g.click('[data-har]');g.click(f'#penI [data-u="{x["id"]}"]');g.wait_for_function(f"document.querySelector('.ub h2')&&document.querySelector('.ub h2').textContent.startsWith('Unit {n}:')")
+        g.click('[data-har]');g.click(f'#penI [data-u="{x["id"]}"]');g.wait_for_function(f"document.querySelector('.ub h2')&&document.querySelector('.ub h2').textContent.startsWith('Ünite {n}:')")
         g.evaluate("for(let i=0;i<20;i++)document.querySelector(`#m [data-ogr='${i}']`).click()");w=0
         for s in range(2,6):
             g.click(f'#sek [data-s="{s}"]');w=max(w,g.evaluate("document.documentElement.scrollWidth"))

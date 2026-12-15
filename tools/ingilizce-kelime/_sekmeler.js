@@ -2,15 +2,16 @@
 function toplamGorev(){return U.kelimeler.length*2+U.kullanim.length+(U.durum||[]).length+U.bosluk.length+U.esle.length+U.hikaye.sorular.length+U.bilgi.sorular.length+U.kur.length}
 function yanlis(i){var L=S.zor[UID]||(S.zor[UID]=[]);if(L.indexOf(i)<0){L.push(i);kaydet()}}
 var SV=[['A1',30,600,'Günlük temel kelimeler, kısa ve kolay cümleler'],['A2',40,800,'Hazırlanacak'],['B1',50,1000,'Hazırlanacak'],['B2',50,1000,'Hazırlanacak'],['C1',30,600,'Hazırlanacak']];
-function haritaAc(){var h='<div class="bslk2">200 ünite · 4000 kelime</div><div class="sv">'+SV.map(function(s,i){return'<div class="'+(i?'':'on')+'"><b>LEVEL '+s[0]+' • '+s[1]+' ünite, '+s[2]+' kelime</b><p>'+s[3]+'</p></div>'}).join('')+'</div>',al='';
+function haritaAc(){var sv='<div class="bslk2">200 ünite · 4000 kelime</div><div class="sv">'+SV.map(function(s,i){return'<div class="'+(i?'':'on')+'"><b>'+s[0]+' • '+s[1]+' ünite, '+s[2]+' kelime</b><p>'+s[3]+'</p></div>'}).join('')+'</div>',h='',al='';
  H.forEach(function(x){if(x.alan!==al){al=x.alan;h+='<div class="bslk2" style="color:var(--ind)">'+esc(al)+'</div>'}var bt=(S.d[x.id]||{})._bitti,ak=x.id===UID;
-  h+='<button class="ul '+(ak?'ak':x.hazir?'ac':'hz')+'" data-u="'+x.id+'"><span><b>'+(bt?'<span class="tik">✓</span>':'')+'Ünite '+x.no+': '+esc(x.ad)+'</b><p>'+esc(x.kel)+'</p></span><span class="d2">'+(ak?'Aktif':bt?'Bitti ✓':x.hazir?'Açık':'Hazırlanıyor')+'</span></button>'});
- pencere('<div class="bol">Kelime serisi haritası</div><h3 class="d" style="margin:2px 0 0">A1’den C1’e 4000 kelime</h3>',h);
+  h+='<button class="ul '+(ak?'ak':x.hazir?'ac':'hz')+'" data-u="'+x.id+'"><span><b>'+(bt?'<span class="tik">✓</span>':'')+'Ünite '+x.no+': '+esc(x.tr||x.ad)+'</b><p>'+esc(x.ad)+' · '+esc(x.kel)+'</p></span><span class="d2">'+(ak?'Aktif':bt?'Bitti ✓':x.hazir?'Açık':'Hazırlanıyor')+'</span></button>'});
+ pencere('<div class="bol">Kelime serisi haritası</div><h3 class="d" style="margin:2px 0 0">A1’den C1’e 4000 kelime</h3>',h+sv);
  $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=H.filter(function(y){return y.id===b.dataset.u})[0];if(!x.hazir){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}})}
 function yukle(id,sek){dur();var x=H.filter(function(y){return y.id===id&&y.hazir})[0]||H[0];id=x.id;m.innerHTML='<div class="yuk">Yükleniyor…</div>';
  fetch('data/ingilizce-kelime/'+id+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){U=d;UID=id;S.son=id;FIL='t';kaydet();history.replaceState(null,'','#'+id);ilerleme();sekme(sek||S.sek||1)}).catch(function(){m.innerHTML='<div class="yuk">Ünite açılamadı. Bağlantını kontrol edip sayfayı yenile.</div>'})}
-function uBas(){var b=DilDers.bitti(S,UID);return '<div class="kart ub"><div><span class="etk">Level A1 • Ünite '+U.no+'</span><br><span class="kon" style="margin:0">Hikâye: '+esc(U.hikaye.alan)+' · Metin: '+esc(U.bilgi.alan)+'</span><h2 class="d">Unit '+U.no+': '+esc(U.ad)+'</h2></div>'+
- '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk" data-har>☰ Üniteler</button><button class="kucuk tr2" data-trtg>TR Çeviri Aç/Kapat</button><button class="kucuk bit'+(b?' on':'')+'" data-bitir>'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button><button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
+function trAd(){var x=H.filter(function(y){return y.id===UID})[0];return x&&x.tr||U.ad}
+function uBas(){var b=DilDers.bitti(S,UID);$('#unA').textContent='A1 · Ünite '+U.no+': '+trAd();return '<div class="kart ub"><div><span class="etk">Seviye A1 • Ünite '+U.no+'</span><br><span class="kon" style="margin:0">Hikâye: '+esc(U.hikaye.alan)+' · Metin: '+esc(U.bilgi.alan)+'</span><h2 class="d">Ünite '+U.no+': '+esc(trAd())+'</h2><span class="kon" style="margin:0">'+esc(U.ad)+'</span></div>'+
+ '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Çeviri Aç/Kapat</button><button class="kucuk bit'+(b?' on':'')+'" data-bitir>'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button><button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
 var SAD=['','20 Kelime','Kalıplar & Alıştırma','Diyaloglar','Hikâye & Okuma','Test & Tekrar'];
 function sonrakiBtn(){var i=H.map(function(x){return x.id}).indexOf(UID),s=H[i+1];return(s&&s.hazir?'<button class="sonra" data-un="'+s.id+'">Sonraki: Ünite '+s.no+' →</button>':'')+'<button class="hb" data-har>Üniteler</button>'}
 function navBtn(n){return '<div class="alt3"><div>'+(n>1?'<button class="once" data-sk="'+(n-1)+'">← Önceki</button>':'')+'</div><div class="sag">'+(n<5?'<button class="sonra" data-sk="'+(n+1)+'">Sonraki: '+esc(SAD[n+1])+' →</button>':sonrakiBtn())+'</div></div>'}
@@ -119,6 +120,6 @@ $('#penK').onclick=kapat;$('#pen').onclick=function(e){if(e.target.id==='pen')ka
 function kapat(){$('#pen').classList.remove('on');dur()}
 function pencere(bas,ic){$('#penB').innerHTML=bas;$('#penI').innerHTML=ic;$('#pen').classList.add('on');$('#penI').scrollTop=0}
 trAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-fetch('data/ingilizce-kelime/harita.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(h){H=h.uniteler;var id=(location.hash||'').slice(1);yukle(id||S.son||H[0].id,id?1:S.sek||1)}).catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
-window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
+fetch('data/ingilizce-kelime/harita.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(h){H=h.uniteler;var id=(location.hash||'').slice(1),sec=id==='uniteler';if(sec)id='';yukle(id||S.son||H[0].id,id?1:S.sek||1);if(sec)haritaAc()}).catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
+window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id==='uniteler')haritaAc();else if(H&&id&&id!==UID)yukle(id,1)});
 })();

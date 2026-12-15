@@ -1,7 +1,7 @@
-# 4000 Words · İngilizce kelime serisi
+# İngilizce 4000 Kelime (eski adı 4000 Words)
 Sayfa: `ingilizce-kelime.html` · veri: `data/ingilizce-kelime/` · ilerleme anahtarı: `ingk.v1`.
 - Plan: A1 30, A2 40, B1 50, B2 50, C1 30 ünite; ünite başına 20 kelime = 4000. Seçim çizgisi "4000 Essential English Words"; tanım, cümle, diyalog ve metinlerin hepsi özgün.
-- Kelime dağılımı `kelimeler.py` (P), alan ve başlıklar `alanlar.json`. Her alandan 5 ünite; hikâyeler hep kişiler üzerinden dönmez.
+- Kelime dağılımı `kelimeler.py` (P), alan ve başlıklar `alanlar.json`, Türkçe ünite adları `adlar_tr.json`. Her alandan 5 ünite; hikâyeler hep kişiler üzerinden dönmez.
 - Yeni ünite: `kaynak/NN.txt` yaz (biçim için `kaynak/10.txt`) → `python3 tools/ingilizce-kelime/derle.py` (kapsamı denetler) → `diller.html`'de ünite sayısını ve `sw.js` sürümünü artır.
 - Hikâye: 450-600 kelime, tek olay (başlangıç, sorun, deneme, çözüm, sonuç), en çok 3-4 kişi; ilk üç cümlede kim, nerede, ne istiyor belli. İma, kelime oyunu, şiirsel kapanış yok.
 - Ünitede tek konu: 1. diyalog hikâyeye hazırlar, 2. diyalog aynı kişilerle sürer, bilgi metni konuyu açıklar; diyaloglar 18+ satır. 20 kelimenin her biri bu metinlerin en az birinde geçer, hikâyede en az 4'ü bulunur, doğal durmayan kelime hikâyeye zorlanmaz. Dil bilgisi yok; alıştırma anlam değil kullanım sorar. Şimdiki zaman, A1 cümleleri.

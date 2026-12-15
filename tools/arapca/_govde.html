@@ -5,14 +5,15 @@
  <div class="ic">
   <div class="r1">
    <div class="mrk">
-    <a class="geri" href="diller.html" aria-label="Geri">‹</a>
+    <a class="geri" href="diller.html#arapca" aria-label="Geri">‹</a>
     <div class="logo fa" style="font-size:22px;direction:rtl">س</div>
-    <div><h1 class="d">Selîka <span class="fa" style="font-weight:700;color:var(--ind)">السَّلِيقَة</span> <span class="rozet">Sıfır Klavye</span></h1><p>Elifbâ’dan C2’ye 8 seviye · diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
+    <div><h1 class="d">Arapça Ders Kitabı <span class="rozet">Sıfır Klavye</span></h1><p>Elifbâ’dan C2’ye 8 seviye · diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
    </div>
    <div class="dug" id="dug">
     <button class="db" id="hrB" style="display:none">ـَ <span>Harekeler: Kısmi</span></button>
    </div>
   </div>
+  <button type="button" class="unS" data-har><span id="unA">Üniteler</span><b>☰ Ünite seç</b></button>
   <div class="r2"><span>Ünite ilerlemesi:</span><div class="bar"><i id="bar"></i></div><span id="yuz">0%</span></div>
  </div>
 </header>
@@ -130,8 +131,8 @@ function yukle(id,sek){dur();var u=unite(id);if(!u||!acikMi(u)){u=H.uniteler.fil
   history.replaceState(null,'','#'+id);ilerleme();okAyarla();hrAyarla();sekme(sek||S.sek||1)})
  .catch(function(){m.innerHTML='<div class="yuk">Ünite açılamadı. İnternet bağlantını kontrol et.</div>'})}
 
-function uBas(){var u=unite(UID);return '<div class="kart ub"><div><span class="etk">'+esc(u.seviye)+' • '+esc(seviyeAd(u.seviye))+' • Ünite '+u.no+'</span><br><span class="kon" style="margin:0">'+esc(u.konu)+'</span><h2 class="d">Ünite '+u.no+': '+esc(u.ad)+'</h2>'+(u.ar?'<div class="fa" dir="rtl" style="font-size:22px;font-weight:700;color:var(--ind);text-align:left">'+esc(hr(u.ar))+'</div>':'')+'</div>'+
- '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Türkçe Çeviri Aç/Kapat</button>'+(okVar()?'<button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button>':'')+'<button class="kucuk" data-har>☰ Üniteler</button>'+bitBtnH()+'<button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
+function uBas(){var u=unite(UID);$('#unA').textContent=u.seviye+' · Ünite '+u.no+': '+u.ad;return '<div class="kart ub"><div><span class="etk">'+esc(u.seviye)+' • '+esc(seviyeAd(u.seviye))+' • Ünite '+u.no+'</span><br><span class="kon" style="margin:0">'+esc(u.konu)+'</span><h2 class="d">Ünite '+u.no+': '+esc(u.ad)+'</h2>'+(u.ar?'<div class="fa" dir="rtl" style="font-size:22px;font-weight:700;color:var(--ind);text-align:left">'+esc(hr(u.ar))+'</div>':'')+'</div>'+
+ '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Türkçe Çeviri Aç/Kapat</button>'+(okVar()?'<button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button>':'')+''+bitBtnH()+'<button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
 function bitBtnH(){var b=DilDers.bitti(S,UID);return '<button class="kucuk bit'+(b?' on':'')+'" data-bitir aria-pressed="'+!!b+'">'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button>'}
 function bitir(v,oto){if(!UID)return;var once=!!DilDers.bitti(S,UID);if(once===!!v)return;DilDers.isaretle(S,UID,v);kaydet();$$('[data-bitir]').forEach(function(b){b.outerHTML=bitBtnH()});$$('[data-bitir]').forEach(function(b){b.onclick=bitirTik});toast(v?(oto?'Ünite bitti olarak işaretlendi ✓':'Tebrikler! Ünite listede ✓ ile işaretlendi'):'İşaret kaldırıldı')}
 function bitirTik(){bitir(!DilDers.bitti(S,UID))}
@@ -334,9 +335,9 @@ function bagla(){
 
 /* ---------- Başlat ---------- */
 trAyarla();okAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-getir(KOK+'harita.json').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
+getir(KOK+'harita.json').then(function(h){H=h;var hs=(location.hash||'').slice(1),sec=hs==='uniteler',id=(sec?'':hs)||S.son||h.uniteler[0].id;yukle(id,hs&&!sec?1:S.sek);if(sec)haritaAc()})
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
-window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
+window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id==='uniteler')haritaAc();else if(H&&id&&id!==UID)yukle(id,1)});
 })();
 </script>
 <script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=6" defer></script>

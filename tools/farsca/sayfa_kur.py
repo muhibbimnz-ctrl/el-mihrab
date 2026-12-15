@@ -12,7 +12,7 @@ BAS = """<!DOCTYPE html>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><script src="dil-ders.js?v=1"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Âmûzeş · Farsça Dersler (Elifbâ–C2) · el-Mihrâb</title>
+<title>Farsça Ders Kitabı (Elifbâ–C2) · el-Mihrâb</title>
 <meta name="description" content="Sıfırdan C2'ye Farsça: alfabe, dilbilgisi, sesli diyaloglar, okuma, sıfır klavye cümle kurma, her ünitede 20 kelime ve uzun hikâye.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141B1D" media="(prefers-color-scheme: dark)">

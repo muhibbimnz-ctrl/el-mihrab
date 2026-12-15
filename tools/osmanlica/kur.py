@@ -42,9 +42,10 @@ R("""<span class="tr">'+esc(q.tr)+'</span>'""","""<span class="okn">'+esc(q.tr)+
 # paragraf: Türkçe sadeleştirme boşsa kutuyu gösterme
 R("""'<div class="trp"><b>TR Türkçe Çeviri'""","""(p[1]?'':'<!--')+'<div class="trp"><b>TR Bugünkü Türkçesi'""")
 R("""+esc(p[1])+'</div></div>'""","""+esc(p[1])+'</div>'+(p[1]?'':'-->')+'</div>'""")
-R("<title>Selîka · Arapça Dersler (Elifbâ–C2) · el-Mihrâb</title>","<title>Osmanlıca · Sıfırdan Osmanlı Türkçesi · el-Mihrâb</title>")
+R("<title>Arapça Ders Kitabı (Elifbâ–C2) · el-Mihrâb</title>","<title>Osmanlıca Ders Kitabı · el-Mihrâb</title>")
 h=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="Sıfırdan Osmanlı Türkçesi: harfler, imlâ, Türkçe ekler, Arapça ve Farsça unsurlar, metin okuma, rik\'a. %d ünite.">'%NU,h)
-h=re.sub(r'<div><h1 class="d">Selîka.*?</p></div>','<div><h1 class="d">Osmanlıca <span class="fa" style="font-weight:700;color:var(--ind)">عثمانلیجه</span></h1><p>Sıfırdan metin okumaya %d bölüm, %d ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>'%(NB,NU),h,flags=re.S)
+h=re.sub(r'<div><h1 class="d">Arapça Ders Kitabı.*?</p></div>','<div><h1 class="d">Osmanlıca Ders Kitabı</h1><p>Sıfırdan metin okumaya %d bölüm, %d ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>'%(NB,NU),h,flags=re.S)
+R('href="diller.html#arapca" aria-label="Geri"','href="diller.html" aria-label="Geri"')
 R('direction:rtl">س</div>','direction:rtl">ع</div>')
 R("Arapça sağdan sola okunur.","Osmanlıca sağdan sola okunur. Altındaki Latin harfli satır okunuşudur.")
 h=re.sub(r' <span class="fa">[؀-ۿ]+</span>','',h)
