@@ -23,7 +23,20 @@ AD = {'PLWzzF688g_niAOdymoWp0k8L1HuKjcM4S':'مسند الإمام أحمد','PLW
  'PLY0ULVb-n8fRx2w22RPMvIdmzfG4K9S0J':'مثنوی معنوی — دفتر اول','PLnxoy70whE7pMESveF6qvUABQfnG3PDDC':'بوستان سعدی',
  'PLBOng7CIGmTo_gV414jcaDRFDHicItacf':'ملتقى الأبحر','PLBOng7CIGmTrLstqY10abnhNfX6ZHK3b2':'منهاج الطالبين وعمدة المفتين',
  'PLBOng7CIGmTr-_sOn6oVmdUhb1XbPcREJ':'الفروسية المحمدية','PLBOng7CIGmTq4Ng34aYDYGLNaTfAoRz9-':'إعلام الموقعين عن رب العالمين',
- 'PLBOng7CIGmToK0cLICa3fL9fv6APERFxw':'صفة الصفوة'}
+ 'PLBOng7CIGmToK0cLICa3fL9fv6APERFxw':'صفة الصفوة',
+ 'PLFBd1qlnXdtl-uL1cVTDdB3DkhlmNteKs':'سير أعلام النبلاء','PLFBd1qlnXdtmcxowmLkY_TCBV12Rlz1o4':'دلائل الإعجاز','PLFBd1qlnXdtkU7QS1Sc8-n1rge6Rc8VU7':'بداية المجتهد ونهاية المقتصد',
+ 'PLFBd1qlnXdtn0tMg2PQHIMcO7BJP797QS':'التذكرة بأحوال الموتى وأمور الآخرة','PLFBd1qlnXdtn5HNSteyT-i1pKN90tJsm9':'جواهر الأدب','PLFBd1qlnXdtkQHNukvxOfyx3xakomieG2':'فتح الباري — كيف كان بدء الوحي',
+ 'PLzNewq_4vfDjtc5F8YWtdXLmUK462YscK':'العزلة','PLzNewq_4vfDg3E0VZkcGTqXjuaeg86O8s':'رحلة ابن جبير','PLzNewq_4vfDgu0hn8OzGvCWOIkCraYGLh':'الطب الروحاني',
+ 'PLzNewq_4vfDhD8dGtdHs73qQSx5B6fAQe':'تسهيل النظر وتعجيل الظفر','PLzNewq_4vfDjLmoYYjK8_9Sq-jnGEQwnf':'الهوامل والشوامل','PLzNewq_4vfDi37Udv9EH4AVewTiT4zBtf':'طوق الحمامة',
+ 'PLzNewq_4vfDhQQ8Oms0cQRIWb7dT6k41q':'المكافأة وحسن العقبى','PLzNewq_4vfDgAUXkw2Lwg1moYuDp5mpqm':'العقد الفريد','PLzNewq_4vfDh7gshLUgMbslTGt_ENOxXM':'آداب المؤاكلة',
+ 'PLzNewq_4vfDiCKeuyHl15AK7cgzAaZHtL':'الرحلة الورثيلانية','PLyQJn2lI4gjPfs4XYLxkfHdPOU4m6BZ38':'مروج الذهب ومعادن الجوهر — الجزء الأول','PLyQJn2lI4gjN5Ez0ko8hhvT88lOT2DYSc':'مروج الذهب ومعادن الجوهر — الجزء الثاني',
+ 'PLyQJn2lI4gjOeEFYmj77B8104wEYoY2-9':'تحفة النظار في غرائب الأمصار','PLyQJn2lI4gjNuakvkytzwPP_omkCWXsTu':'آثار البلاد وأخبار العباد','PLyQJn2lI4gjOIfnfDRsOtfJfbTpnWDJZz':'عجائب المخلوقات وغرائب الموجودات',
+ 'PLyQJn2lI4gjOvvXStgAKOLC_tCgoajZnp':'هواتف الجنان','PLyQJn2lI4gjOKYt4QB6DayuY8HlaumGl6':'رحلة السيرافي','PLyQJn2lI4gjMGbAgLBsFOk37RKJzshSFU':'تحفة الألباب ونخبة الإعجاب',
+ 'PLKpkWh3ZAKTf7Hq3vxNBde-GCBkFruD_t':'الكبائر','PLKpkWh3ZAKTcOehqqHaq7COE2oPCoDV3r':'الفصول في سيرة الرسول','PLKpkWh3ZAKTcGJPFKPEo-tgg-MkAgo7iX':'الفرقان بين أولياء الرحمن وأولياء الشيطان',
+ 'PLifFQTPKUPUblt0FB_mdlFO3uUb_B2Dwc':'مختصر منهاج القاصدين','PLYh0SJhKwDYWKkcRud82Ize7oT3H0WNgo':'مقامات الحريري','PLYh0SJhKwDYWfJBvyKHm3_WE-4Y1keyiY':'البصائر والذخائر — المقدمات',
+ 'PLpksBTxBQ1DMtsQ7KpJaLGDgfJkmZOoNC':'السيرة النبوية لابن هشام — الجزء الأول','PLpksBTxBQ1DMA7RKJ8u3xJTWncxPumfn8':'السيرة النبوية لابن هشام — الجزء الثاني','PLVVOZNuI82V3zBWiQDjMOPN69nM7wtm7O':'البيان والتبيين — الجزء الأول',
+ 'PLKRCTbflShD0djeBkaVIFIGsyx_Z0GmPf':'تنبيه الغافلين','PLGd0DKnjuIdnIoWKlUm0W8n6gWrV5G0yc':'قصص الأنبياء','PLpVb9YV6shLvaMdgUNL9X4kqh0TFf8GRx':'لقط المرجان في أحكام الجان',
+ 'PLGCiLOFiN_OBYULm4XYwsMI2511VB8wnj':'شاهنامه فردوسی','PLNmBnq5VF0up9xJ2j-PMhhGX8Y_AMr9Wx':'دیوان حافظ','PLmxc_NtHXUy9VNJnaxR94tx68DVgVYN41':'منطق‌الطیر','PLa3h3dKrIqpsE655PE8Vq7L89zbsLZ9Cq':'تذکرةالاولیاء','PLUiH34A38PHzvAnuumcDdPBeluyfSodSb':'قابوس‌نامه'}
 L = {x['id']: x for x in json.load(open(ham, encoding='utf-8'))}
 
 def ar_temiz(s):
@@ -42,7 +55,7 @@ for pid, (raf, tr, y, dil) in M.items():
     x = L.get(pid)
     if not x or not x.get('v'):
         eksik.append(pid); continue
-    V = [v for v in x['v'] if v[1] and not re.search(r'\[(Private|Deleted|Gizli|Silinmiş)', v[1], re.I)]
+    V = [v for v in x['v'] if v[1] and not re.search(r'\[(Private|Deleted|Gizli|Silinmiş)|هام جدا|إعلان', v[1], re.I)]
     a, b = sayi(V[0][1]), sayi(V[-1][1])
     if len(V) > 2 and a is not None and b is not None and a > b:
         V.reverse()
