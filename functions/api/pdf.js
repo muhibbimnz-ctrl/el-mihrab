@@ -18,6 +18,7 @@ export async function onRequestOptions() {
 }
 
 const SUNUCU = new Map();
+const saklaH = (l) => { const h = { 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000' }; if (l) h['content-length'] = l; return h; };
 async function adres(ia, yol) {
   let s = SUNUCU.get(ia);
   if (!s || Date.now() - s.z > 864e5) {
@@ -51,8 +52,8 @@ export async function onRequestGet({ request, env, waitUntil }) {
     if (rg) hd.range = rg;
     const r = await fetch(kaynak, { redirect: 'follow', headers: hd });
     if (!r.ok) return hata(502, 'kaynak ' + r.status);
-    if (rg && ctx && ctx.waitUntil) ctx.waitUntil(fetch(kaynak, { redirect: 'follow', headers: { 'user-agent': hd['user-agent'] } }).then(t => t.ok ? onb.put(anahtar, new Response(t.body, { headers: { 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000', 'content-length': t.headers.get('content-length') || '' } })) : null).catch(() => {}));
-    else if (!rg && ctx && ctx.waitUntil) { const [a, b] = r.body.tee(); ctx.waitUntil(onb.put(anahtar, new Response(b, { headers: { 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000', 'content-length': r.headers.get('content-length') || '' } })).catch(() => {})); return cevap(new Response(a, { status: 200, headers: r.headers })); }
+    if (rg && ctx && ctx.waitUntil) ctx.waitUntil(fetch(kaynak, { redirect: 'follow', headers: { 'user-agent': hd['user-agent'] } }).then(t => t.ok ? onb.put(anahtar, new Response(t.body, { headers: saklaH(t.headers.get('content-length')) })) : null).catch(() => {}));
+    else if (!rg && ctx && ctx.waitUntil) { const [a, b] = r.body.tee(); ctx.waitUntil(onb.put(anahtar, new Response(b, { headers: saklaH(r.headers.get('content-length')) })).catch(() => {})); return cevap(new Response(a, { status: 200, headers: r.headers })); }
     return cevap(r);
   } catch (e) { return hata(502, 'baglanti'); }
 }

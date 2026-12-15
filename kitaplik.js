@@ -22,7 +22,7 @@ function ayar(){var K=new URL(PDFJS,location.href).href;return{cMapUrl:K+'cmaps/
 function veriBlob(k){return k.blob||k.veri}
 /* PDF açıcı: dosyayı parça parça okur (büyük kitaplar belleği doldurmaz); olmazsa tümünü okur. Şifreli PDF'te şifre sorar. */
 /* Bağlantıdan doğrudan (indirmeden) açma: pdf.js dosyayı parça parça (Range) okur, ilk sayfalar hemen görünür. */
-function belgeUrl(P,url,sifreSor){var o=ayar();o.url=url;o.rangeChunkSize=262144;o.disableAutoFetch=true;var lt=P.getDocument(o),iptal=false;
+function belgeUrl(P,url,sifreSor){var o=ayar();o.url=url;o.rangeChunkSize=1048576;o.disableAutoFetch=true;o.disableStream=true;var lt=P.getDocument(o),iptal=false;
  lt.onPassword=function(cb,neden){sifreSor(neden===P.PasswordResponses.INCORRECT_PASSWORD).then(function(s){if(s==null){iptal=true;lt.destroy()}else cb(s)})};
  return lt.promise.catch(function(x){if(iptal){var y=new Error('Şifre girilmedi');y.iptal=1;throw y}throw new Error('Kitap açılamadı; internet bağlantını kontrol et')})}
 function belgeAc(P,blob,sifreSor){
