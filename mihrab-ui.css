@@ -498,3 +498,15 @@ html.mx[data-mxs=diller] .bslk{padding-top:0!important}
 html.mx[data-mxs=diller] .bslk h2.mx-h1{margin-top:8px!important}
 .mx-alt.mx-alt6 a{font-size:11.5px}.mx-alt.mx-alt6 .mx-i{width:23px;height:23px}
 html.mx[data-mxs=kadem] .ust-etiket{text-align:center;padding:0 12px}
+/* Dik tablet: 2 sütun, ekranı doldurur */
+@media (min-width:700px) and (orientation:portrait){
+ html.mx #home .hm{max-width:860px!important;padding:0 28px 14px!important}
+ html.mx #home .hmgrid{grid-template-columns:1fr 1fr!important;grid-template-rows:repeat(3,minmax(0,1fr)) minmax(0,.55fr)!important;gap:16px!important;margin:8px 0 0!important}
+ html.mx body #home .hmgrid #hSesli.mx-tile{grid-column:1/-1!important}
+ html.mx body #home .hmgrid .tile.mx-tile{padding:18px 22px!important}
+ html.mx body #home .hmgrid .tile.mx-tile .mx-rozet,html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(48px,6vh,84px)*.83)!important;height:clamp(48px,6vh,84px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile b,html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:clamp(18px,1.9vh,24px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile .hm-sub,html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:clamp(14px,1.4vh,17px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important;font-size:14px}
+ html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}
+}
