@@ -153,7 +153,7 @@ var P=$('#skp'),A=sesKur($('#skA')),cal=null,uyku=null,uykuSon=false,tekrar=fals
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=15,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=16,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -188,8 +188,8 @@ function iaArHazir(k){var ids=k.ia.split('|');return Promise.all(ids.map(functio
    if(k.f){var o={};k.f.forEach(function(n,i){o[n]=i+1});F.sort(function(a,b){return(o[a.name]||999)-(o[b.name]||999)})}
    else if(k.sec){var q={};k.sec.forEach(function(n,i){q[n]=i+1});F.sort(function(a,b){return q[a.name]-q[b.name]})}
    else F.sort(function(a,b){return siraNo(a.name)-siraNo(b.name)||(a.name<b.name?-1:1)});
-   return F.map(function(f){var d=String(f.title||f.name).replace(/\.(mp3|opus|ogg)$/i,'');if(d.indexOf('»')>=0)d=d.split('»').pop();d=d.replace(/_/g,' ').replace(/\(\s*\d+kbps\s*\)/i,'').replace(/\s+/g,' ').trim();
-    return{d:d,u:IA+'download/'+id+'/'+encodeURIComponent(f.name),s:+f.size||0,sn:iaSure(f.length)}})}).catch(function(){return[]})})).then(function(L){
+   return F.map(function(f){var d=String(f.title||f.name).replace(/\.(mp3|opus|ogg)$/i,'');if(d.indexOf('»')>=0){var S=d.split('»'),A=S.filter(function(x){return/[\u0600-\u06FF]/.test(x)});d=(A.length?A[0]:S.pop())}d=d.replace(/_/g,' ').replace(/\(\s*\d+kbps\s*\)/i,'').replace(/\s+/g,' ').trim();
+    return{d:d,u:IA+'download/'+id+'/'+f.name.split('/').map(encodeURIComponent).join('/'),s:+f.size||0,sn:iaSure(f.length)}})}).catch(function(){return[]})})).then(function(L){
    var P=[].concat.apply([],L);if(P.length>2){var on=P.reduce(function(a,p){var i=0;while(i<a.length&&a[i]===p.d[i])i++;return a.slice(0,i)},P[0].d),c=Math.max(on.lastIndexOf(' '),on.lastIndexOf('-'));if(c>5)P.forEach(function(p){p.d=p.d.slice(c+1).replace(/^[\s،,:_-]+/,'')||p.d})}
    if(P.length){if(P.length===1)P[0].d=k.t;k.p=P;delete k.lz}delete k._h;return k})}
 /* data/sesli/librivox.json: ~1000 LibriVox kitabı. Katalogda yalnız ad/müellif durur (istek atılmaz);
