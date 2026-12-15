@@ -153,7 +153,9 @@ B.index=function(){
   else if(ev&&dort&&dort.dataset.k!=='diller'){dort.outerHTML='<a href="diller.html" data-k="diller">'+ik('ay')+'<span>Diller</span></a>';$$('.mx-alt a').forEach(function(a){a.classList.toggle('on',a.dataset.k==='ana')})}
   var an=$('.mx-alt [data-k=ana]');if(an&&!an._b){an._b=1;an.addEventListener('click',function(e){e.preventDefault();try{showHome()}catch(x){location.href='index.html'}})}
   var nk=$('.mx-alt [data-k=namaz]');if(nk&&!nk._b){nk._b=1;nk.addEventListener('click',function(e){e.preventDefault();try{openNamaz()}catch(x){}})}}
- alt();new MutationObserver(alt).observe(home,{attributes:true,attributeFilter:['class']});
+ function oyn(){var p=$('footer.player');var g=!!(p&&p.offsetHeight&&getComputedStyle(p).display!=='none'&&d.classList.contains('mx-evde'));d.classList.toggle('mx-oyn',g)}
+ alt();oyn();setTimeout(oyn,800);new MutationObserver(function(){alt();oyn()}).observe(home,{attributes:true,attributeFilter:['class']});
+ var pl=$('footer.player');if(pl)new MutationObserver(oyn).observe(pl,{attributes:true,attributeFilter:['class','style']});
  var nm=$('#namaz');if(nm)new MutationObserver(alt).observe(nm,{attributes:true,attributeFilter:['class']});
  /* Namaz ve Kur'an başlığı: kemerli üst + süslü başlık */
  if(nm&&!nm.querySelector('.mx-ust')){var nh=nm.querySelector('.nmm-h');
@@ -238,7 +240,8 @@ B.diller=function(){
  bagla();new MutationObserver(function(){clearTimeout(bagla.t);bagla.t=setTimeout(bagla,30)}).observe(document.body,{childList:true,subtree:true});
 };
 
-function basla(){defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)console.warn('mx',e)}}
+function basla(){defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)console.warn('mx',e)}d.classList.add('mx-hazir')}
+setTimeout(function(){d.classList.add('mx-hazir')},2500);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',basla);else basla();
 
 window.MX={tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
