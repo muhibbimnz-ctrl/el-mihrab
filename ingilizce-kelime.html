@@ -276,7 +276,7 @@ html[data-okt=gece]{color-scheme:dark;--bg:#0E1524;--kart:#141D30;--ink:#E4E9F4;
 .kalk button{display:block;width:100%;text-align:left;padding:7px 0;border-top:1px solid var(--cizgi);margin-top:6px}
 .kalk .en{display:block;font-size:16px}.kalk .tr{margin-top:3px}
 .sat .dinle{padding:9px 11px}.soru .k .bos{margin:0 4px}
-.esl button{overflow-wrap:anywhere}.gnot{margin:0}
+.esl button{overflow-wrap:anywhere}.sec.drm button{width:100%;text-align:left}.gnot{margin:0}
 </style>
 </head>
 <body>
@@ -330,7 +330,7 @@ function trAyarla(){document.body.classList.toggle('trk',!S.tr)}
 $('#sek').onclick=function(e){var b=e.target.closest('button');if(b)sekme(+b.dataset.s)};
 
 /* ---------- Kelime serisi: sekmeler ---------- */
-function toplamGorev(){return U.kelimeler.length*2+U.kullanim.length+U.bosluk.length+U.esle.length+U.hikaye.sorular.length+U.bilgi.sorular.length+U.kur.length}
+function toplamGorev(){return U.kelimeler.length*2+U.kullanim.length+(U.durum||[]).length+U.bosluk.length+U.esle.length+U.hikaye.sorular.length+U.bilgi.sorular.length+U.kur.length}
 function yanlis(i){var L=S.zor[UID]||(S.zor[UID]=[]);if(L.indexOf(i)<0){L.push(i);kaydet()}}
 var SV=[['A1',30,600,'Günlük temel kelimeler, kısa ve kolay cümleler'],['A2',40,800,'Hazırlanacak'],['B1',50,1000,'Hazırlanacak'],['B2',50,1000,'Hazırlanacak'],['C1',30,600,'Hazırlanacak']];
 function haritaAc(){var h='<div class="bslk2">200 ünite · 4000 kelime</div><div class="sv">'+SV.map(function(s,i){return'<div class="'+(i?'':'on')+'"><b>LEVEL '+s[0]+' • '+s[1]+' ünite, '+s[2]+' kelime</b><p>'+s[3]+'</p></div>'}).join('')+'</div>',al='';
@@ -355,7 +355,7 @@ function kelKart(k,i){var og=(S.og[UID]||[]).indexOf(i)>=0;
  return '<div class="kel'+(og?' og':'')+'"><div class="b"><div><span class="w">'+(i+1)+'. '+esc(k.k)+'<small>'+esc(k.ipa)+'</small></span><span class="tur">'+esc(k.t)+'</span></div><button class="ogr'+(og?' on':'')+'" data-ogr="'+i+'">'+(og?'Öğrendim ✓':'Öğrendim')+'</button></div>'+
  '<div class="anl">'+esc(k.tr)+'</div><div class="tan">'+esc(k.tanim)+'</div><div class="ornk"><div class="e">"'+esc(k.ornek)+'"</div><span class="tr ktr">'+esc(k.ornekTr)+'</span></div>'+
  '<div class="alt2">'+dBtn(k.k,'Kelime')+'<button class="dinle" style="background:var(--alt);color:var(--ink2);border-color:var(--cizgi)" data-ok="'+esc(k.ornek)+'">🔊 Örnek Cümle</button></div></div>'}
-function s1(){var og=S.og[UID]||[],N=U.kelimeler.length,h='<section class="kart hero"><p class="bol">Bölüm 1 • Hedef kelimeler</p><h3 class="d">Bu ünitenin 20 kelimesi</h3><p>Kelimeyi dinle, anlamına ve örneğine bak. Bu 20 kelimenin hepsi diyaloglarda ve hikâyede tekrar karşına çıkacak.</p><span class="say"><small>ÖĞRENİLEN</small><b>'+og.length+' / '+N+'</b></span>'+
+function s1(){var og=S.og[UID]||[],N=U.kelimeler.length,h='<section class="kart hero"><p class="bol">Bölüm 1 • Hedef kelimeler</p><h3 class="d">Bu ünitenin 20 kelimesi</h3><p>Kelimeyi dinle, anlamına ve örneğine bak. Bu 20 kelime diyaloglarda, hikâyede ve bilgi metninde tekrar karşına çıkacak.</p><span class="say"><small>ÖĞRENİLEN</small><b>'+og.length+' / '+N+'</b></span>'+
  '<div class="fil"><div class="f"><button data-fil="t" class="'+(FIL==='t'?'on':'')+'">Tümü</button><button data-fil="o" class="'+(FIL==='o'?'on':'')+'">Öğrenilecek</button><button data-fil="b" class="'+(FIL==='b'?'on':'')+'">Öğrenildi ✓</button></div><button class="tg" data-tumkel>🔊 20 kelimeyi sırayla dinle</button></div></section><div class="grid2" style="margin-bottom:16px">';
  var s='';U.kelimeler.forEach(function(k,i){var o=og.indexOf(i)>=0;if(FIL==='o'&&o||FIL==='b'&&!o)return;s+=kelKart(k,i)});
  return h+(s||'<div class="yuk" style="padding:30px 0">Bu listede kelime yok.</div>')+'</div>'+navBtn(1)}
@@ -364,13 +364,18 @@ function s1(){var og=S.og[UID]||[],N=U.kelimeler.length,h='<section class="kart 
 function secmeli(q,i,on){var p=q.s.split('___'),v=D()[on+i],o=karis(q.c.map(function(_,j){return j}),hash(UID+on+i+q.s));
  return '<div class="soru" data-sm="'+on+'" data-i="'+i+'"><div class="k"><span><span class="no">'+(i+1)+'.</span>'+esc(p[0])+'<span class="bos'+(v!=null?' ok':'')+'">'+(v!=null?esc(q.c[q.d]):'?')+'</span>'+esc(p[1])+'</span></div>'+(q.tr?'<span class="tr">'+esc(q.tr)+'</span>':'')+'<div class="sec'+(v!=null?' kil':'')+'">'+o.map(function(j){return'<button data-j="'+j+'" class="'+(v!=null&&j===q.d?'dog':'')+'">'+esc(q.c[j])+'</button>'}).join('')+'</div>'+(q.n?'<div class="ipucu" data-not'+(v!=null?'':' hidden')+'>✓ '+esc(q.n)+'</div>':'')+'</div>'}
 
-function s2(){var h='<section class="kart"><p class="bol">Bölüm 2.1 • Kelime kalıpları</p><h3 class="d">Kelimeyi Tek Başına Değil, Kalıbıyla Öğren</h3><p class="ack">Her kelimenin en çok kullanıldığı iki kalıp. Dokununca okunur.</p><div class="grid2">';
- U.kelimeler.forEach(function(k){h+='<div class="kalk"><b>'+esc(k.k)+'</b>'+k.kalip.map(function(p){return'<button data-ok2="'+esc(p[0])+'"><span class="en">'+esc(p[0])+'</span><span class="tr">'+esc(p[1])+'</span></button>'}).join('')+'</div>'});
+function s2(){var h='<section class="kart"><p class="bol">Bölüm 2.1 • Kelime kalıpları</p><h3 class="d">Kelimeyi Tek Başına Değil, Kalıbıyla Öğren</h3><p class="ack">Önce kelimenin en çok kullanıldığı kalıplar, altında günlük hayatta söylenen cümleler. Dokununca okunur.</p><div class="grid2">';
+ U.kelimeler.forEach(function(k){h+='<div class="kalk"><b>'+esc(k.k)+'</b>'+k.kalip.concat(k.gunluk||[]).map(function(p){return'<button data-ok2="'+esc(p[0])+'"><span class="en">'+esc(p[0])+'</span><span class="tr">'+esc(p[1])+'</span></button>'}).join('')+'</div>'});
  h+='</div></section><section class="kart"><p class="bol y">Bölüm 2.2 • Hangisi kullanılır? ('+U.kullanim.length+' soru)</p><h3 class="d">Doğru Kullanımı Seç</h3><p class="ack">Hangi kelime hangi kelimeyle, hangi edatla kullanılır? Doğru cevapta kalıp altında yazar.</p>';
  U.kullanim.forEach(function(q,i){h+=secmeli(q,i,'u')});
  h+='</section><section class="kart"><p class="bol t">Bölüm 2.3 • Boşluk doldurma ('+U.bosluk.length+' soru)</p><h3 class="d">Dokunarak Boşluğu Tamamla</h3><p class="ack">Doğru kelimeye dokununca cümle tamamlanır ve okunur.</p>';
  U.bosluk.forEach(function(q,i){h+=secmeli(q,i,'b')});
- return h+'</section>'+navBtn(2)}
+ h+='</section>';
+ if(U.durum){h+='<section class="kart"><p class="bol m">Bölüm 2.4 • Günlük hayatta ('+U.durum.length+' durum)</p><h3 class="d">Bu Durumda Ne Dersin?</h3><p class="ack">Durumu oku, orada söyleyeceğin cümleye dokun.</p>';
+  U.durum.forEach(function(q,i){h+=durumlu(q,i)});h+='</section>'}
+ return h+navBtn(2)}
+function durumlu(q,i){var v=D()['g'+i],o=karis(q.c.map(function(_,j){return j}),hash(UID+'g'+i+q.s));
+ return '<div class="soru" data-sm="g" data-i="'+i+'"><div class="k"><span class="no">'+(i+1)+'.</span>'+esc(q.s)+'</div><div class="sec drm'+(v!=null?' kil':'')+'">'+o.map(function(j){return'<button data-j="'+j+'" class="'+(v!=null&&j===q.d?'dog':'')+'">'+esc(q.c[j])+'</button>'}).join('')+'</div><div class="ipucu" data-not'+(v!=null?'':' hidden')+'>✓ '+esc(q.n)+'</div></div>'}
 
 /* 3. Diyaloglar */
 function diyalog(dy,no){var kis=Object.keys(dy.kisiler),h='<section class="kart"><p class="bol">Bölüm 3.'+no+' • '+esc(dy.alan)+' ('+dy.satirlar.length+' satır)</p><h3 class="d">'+esc(dy.baslik)+'</h3><p class="ack">'+esc(dy.durum)+'</p><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"><button class="buyuk" data-dy="'+(no-1)+'">🔊 Tüm Diyaloğu Dinle</button><button class="kucuk tr2" data-trtg>TR Çeviri</button></div>';
@@ -406,9 +411,9 @@ function s5(){var h='<section class="kart"><p class="bol y">Bölüm 5.1 • Bağ
 /* ---------- Olaylar ---------- */
 var eslSec=null,kSec=null;
 function zorYenile(){var z=$('#zor');if(z){z.innerHTML=zorH();smBagla(z)}}
-function smBagla(kok){$$('[data-sm]',kok).forEach(function(el){var on=el.dataset.sm,i=+el.dataset.i,q=on==='u'?U.kullanim[i]:on==='t'?U.test[i]:on==='z'?U.bosluk.filter(function(x){return x.k===i})[0]:U.bosluk[i];$$('.sec button',el).forEach(function(b){b.onclick=function(){
+function smBagla(kok){$$('[data-sm]',kok).forEach(function(el){var on=el.dataset.sm,i=+el.dataset.i,q=on==='u'?U.kullanim[i]:on==='g'?U.durum[i]:on==='t'?U.test[i]:on==='z'?U.bosluk.filter(function(x){return x.k===i})[0]:U.bosluk[i];$$('.sec button',el).forEach(function(b){b.onclick=function(){
   if(+b.dataset.j===q.d){if(on==='z'){S.zor[UID]=S.zor[UID].filter(function(x){return x!==i});kaydet();toast('Doğru, listeden çıktı')}else isle(on+i,!el._y);
-   b.classList.add('dog');$('.sec',el).classList.add('kil');var bs=$('.bos',el),nt=$('[data-not]',el);bs.textContent=q.c[q.d];bs.classList.add('ok');if(nt)nt.hidden=false;oku([q.s.replace('___',q.c[q.d])])}
+   b.classList.add('dog');$('.sec',el).classList.add('kil');var bs=$('.bos',el),nt=$('[data-not]',el);if(bs){bs.textContent=q.c[q.d];bs.classList.add('ok')}if(nt)nt.hidden=false;oku([on==='g'?q.c[q.d]:q.s.replace('___',q.c[q.d])])}
   else{el._y=1;b.classList.add('yan');setTimeout(function(){b.classList.remove('yan')},700);if(q.k!=null&&on!=='z'){yanlis(q.k);if(on==='t')zorYenile()}}}})})}
 function ogrBagla(kok,son){$$('[data-ogr]',kok).forEach(function(b){b.onclick=function(){var i=+b.dataset.ogr,L=S.og[UID]||(S.og[UID]=[]),p=L.indexOf(i);if(p<0)L.push(i);else L.splice(p,1);kaydet();ilerleme();son(b,p<0)}})}
 function cift(sol,sag,on,metS,metR,kel){var a=null;

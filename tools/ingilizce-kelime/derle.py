@@ -3,7 +3,7 @@ from kelimeler import P
 TUR={'n':'noun','v':'verb','adj':'adjective','adv':'adverb','prep':'preposition','conj':'conjunction','pron':'pronoun'}
 def tur(t): return ' / '.join(TUR.get(x,x) for x in t.split('/'))
 def coz(f):
-    U=dict(kelimeler=[],kullanim=[],bosluk=[],diyaloglar=[],esle=[],kur=[]);b=None;cur=None
+    U=dict(kelimeler=[],kullanim=[],bosluk=[],durum=[],diyaloglar=[],esle=[],kur=[]);b=None;cur=None
     for no,l in enumerate(open(f),1):
         l=l.strip()
         if not l: continue
@@ -24,6 +24,9 @@ def coz(f):
             elif b=='B':
                 c=p[0].split(',');i=[n for n,k in enumerate(U['kelimeler']) if c[0] in k['bicim']][0];assert '___' in p[1] and len(set(c))==3
                 U['bosluk'].append(dict(s=p[1],c=c,d=0,tr=p[2],k=i))
+            elif b=='G':
+                k=[x for x in U['kelimeler'] if x['k']==p[0]][0];k['gunluk']=[x.split('=') for x in p[1].split(';')];assert len(k['gunluk'])==3 and all(len(x)==2 for x in k['gunluk'])
+            elif b=='S': c=p[1].split('=');assert len(p)==4 and len(c)==2;U['durum'].append(dict(s=p[0],c=[c[0],p[2],p[3]],d=0,n=c[1]))
             elif b=='D':
                 i=l.index(':');e,t=l[i+1:].strip().split('|');assert l[:i] in cur['kisiler'];cur['satirlar'].append([l[:i],e,t])
             elif b=='E': assert len(p)==2;U['esle'].append(p)
@@ -32,6 +35,7 @@ def coz(f):
                 else: assert len(p)==2;cur['paragraflar'].append(p)
             elif b=='R': U['kur'].append(dict(tr=p[0],parca=p[1].split('/'),sahte=p[2].split('/')))
         except Exception as e: print('HATA',f,no,repr(e),l[:90]);sys.exit(1)
+    if not U['durum']: del U['durum']
     U['id']='a1-%02d'%U['no'];return U
 def varmi(bic,t): return re.search(r'\b(%s)\b'%'|'.join(bic),t,re.I)
 def test(U):
@@ -61,6 +65,14 @@ def bak(U):
     ht=' '.join(p[0] for p in U['hikaye']['paragraflar']);dt=' '.join(s[1] for x in U['diyaloglar'] for s in x['satirlar']);it=' '.join(p[0] for p in U['bilgi']['paragraflar'])
     y=[k['k'] for k in U['kelimeler'] if not varmi(k['bicim'],' '.join((ht,dt,it)))]
     if y:e.append('metinlerde eksik %s'%y)
+    if 'durum' in U:
+        y=[k['k'] for k in U['kelimeler'] if 'gunluk' not in k]
+        if y:e.append('günlük cümle eksik %s'%y)
+        for k in U['kelimeler']:
+            for c in k.get('gunluk',[]):
+                if not re.search(r'\b'+k['k'][:max(3,len(k['k'])-2)],c[0],re.I):e.append('günlük? %s: %s'%(k['k'],c[0]))
+        if len(ht.split())<450 or len(ht.split())>600:e.append('hikâye boyu')
+        if min(len(x['satirlar']) for x in U['diyaloglar'])<18:e.append('diyalog boyu')
     for k in U['kelimeler']:
         if not varmi(k['bicim'],k['ornek']):e.append('örnek? '+k['k'])
         if len(k['kalip'])!=2 or any(len(x)!=2 for x in k['kalip']):e.append('kalıp? '+k['k'])
@@ -70,7 +82,7 @@ def bak(U):
 if __name__=='__main__':
     import os
     K=os.path.dirname(os.path.abspath(__file__));C=K+'/../../data/ingilizce-kelime/';hata=0
-    U1=json.load(open(K+'/kaynak/01.json'));json.dump(U1,open(C+'a1-01.json','w'),ensure_ascii=False);Us=[U1]
+    Us=[]
     for f in sorted(glob.glob(K+'/kaynak/*.txt')):
         U=coz(f);hata+=len(bak(U));U['test']=test(U);json.dump(U,open(C+U['id']+'.json','w'),ensure_ascii=False);Us.append(U)
     ad={u['no']:u['ad'] for u in Us};n=0;H=[]

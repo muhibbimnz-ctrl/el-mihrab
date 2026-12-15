@@ -15,7 +15,7 @@ with P() as p:
         g.evaluate("for(let i=0;i<20;i++)document.querySelector(`#m [data-ogr='${i}']`).click()");w=0
         for s in range(2,6):
             g.click(f'#sek [data-s="{s}"]');w=max(w,g.evaluate("document.documentElement.scrollWidth"))
-            g.evaluate("""U=>{document.querySelectorAll('[data-sm]').forEach(e=>{const L={u:U.kullanim,b:U.bosluk,t:U.test}[e.dataset.sm];if(L)e.querySelector(`.sec:not(.kil) [data-j="${L[e.dataset.i].d}"]`)?.click()});
+            g.evaluate("""U=>{document.querySelectorAll('[data-sm]').forEach(e=>{const L={u:U.kullanim,b:U.bosluk,t:U.test,g:U.durum}[e.dataset.sm];if(L)e.querySelector(`.sec:not(.kil) [data-j="${L[e.dataset.i].d}"]`)?.click()});
               document.querySelectorAll('[data-sq]').forEach(e=>{const q=(e.dataset.sq==='i'?U.bilgi:U.hikaye).sorular[e.dataset.i];e.querySelector(`.grid3:not(.kil) [data-j="${q.d}"]`)?.click()});
               document.querySelectorAll('[data-el]').forEach(x=>{x.click();document.querySelector(`[data-er='${x.dataset.el}']`).click()});
               document.querySelectorAll('[data-kur]').forEach(e=>{U.kur[e.dataset.kur].parca.forEach(p=>[...e.querySelectorAll('.sec .blok:not(.gz)')].find(b=>b.dataset.p===p)?.click());e.querySelector('[data-kt]')?.click()})}""",U)

@@ -10,7 +10,7 @@ css="""
 .kalk button{display:block;width:100%;text-align:left;padding:7px 0;border-top:1px solid var(--cizgi);margin-top:6px}
 .kalk .en{display:block;font-size:16px}.kalk .tr{margin-top:3px}
 .sat .dinle{padding:9px 11px}.soru .k .bos{margin:0 4px}
-.esl button{overflow-wrap:anywhere}.gnot{margin:0}
+.esl button{overflow-wrap:anywhere}.sec.drm button{width:100%;text-align:left}.gnot{margin:0}
 """
 bas=bas.replace(t,'<title>4000 Words · el-Mihrâb</title>').replace('</style>',css+'</style>',1)
 js=h[h.index("(function(){\n'use strict';"):];ust=js[:js.index('/* ---------- Harita')]
