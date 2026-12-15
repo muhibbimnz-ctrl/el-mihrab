@@ -67,6 +67,20 @@ h1{font-size:25px;margin:6px 0 4px}
 .kt .dty a.app{display:inline-block;margin-top:10px;background:var(--acc);color:#fff;text-decoration:none;border-radius:12px;padding:7px 12px;font-weight:700;font-size:13.5px}
 .kt .dty .lnk{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .kt .dty .lnk a{font-size:12.5px;color:var(--acc)}
+.kt .sag{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.kt .okb{background:var(--acc);color:#fff;border:0;border-radius:11px;padding:5px 10px;font-weight:800;font-size:12.5px;white-space:nowrap;cursor:pointer}
+.kt .inf{background:none;border:1px solid var(--line);color:var(--muted);border-radius:10px;width:30px;height:26px;font-size:13px;cursor:pointer;padding:0}
+.kt .yok{font-size:11px;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:1px 7px;white-space:nowrap}
+.kt .pnt{font-size:12.5px;color:var(--muted);margin-top:6px}
+.kb.pdf{cursor:pointer}.kb.pdf .kbu b:after{content:" 📖";font-size:13px}
+.hero .yrd{position:absolute;left:12px;top:12px;width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);background:rgba(255,255,255,.12);color:#fff;font-weight:900;font-size:16px;cursor:pointer;padding:0;z-index:2}
+#ihs{position:fixed;inset:0;z-index:80;background:rgba(20,16,12,.55);display:flex;align-items:flex-end;justify-content:center}
+#ihs .sh{background:var(--card,#fffaf0);color:inherit;width:100%;max-width:640px;max-height:82vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px 22px;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
+#ihs h3{margin:2px 0 8px;font-size:18px}#ihs p{font-size:14.5px;line-height:1.55;margin:6px 0}
+#ihs .cl{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:6px 0;font:inherit;color:inherit;cursor:pointer}
+#ihs .cl b{flex:1}#ihs .cl small{color:var(--muted)}#ihs .cl.in{border-color:var(--acc)}
+#ihs .kp{margin-top:12px;width:100%;background:none;border:1px solid var(--line);border-radius:12px;padding:9px;font:inherit;color:inherit;cursor:pointer}
+#ihs ul{margin:4px 0 8px;padding-left:18px;font-size:13.5px;color:var(--muted)}
 .ok-tag{font-size:12px;color:var(--muted);margin-left:auto}
 .sh{display:grid;gap:8px}@media(min-width:700px){.sh{grid-template-columns:1fr 1fr}}
 .sh div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
@@ -146,6 +160,26 @@ function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'
 function nz(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0670’‘']/g,'').toLocaleLowerCase('tr').replace(/ı/g,'i')}
 function toast(t){var x=$('#toast');x.textContent=t;x.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){x.classList.remove('on')},2000)}
 function al(u){if(C[u])return Promise.resolve(C[u]);return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return C[u]=j})}
+/* Kitap PDF'leri: data/ihtisas/kitap-pdf.json (tools/ihtisas/kitap_pdf.py). IslamHouse dosyaları doğrudan,
+   archive.org dosyaları el-mihrab.com/api/pdf üzerinden iner; kitap uygulamanın kendi okuyucusunda açılır ve cihazda saklanır. */
+function pdfler(){return al('data/ihtisas/kitap-pdf.json?v=1').catch(function(){return{k:{},kaynak:{}}})}
+var APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
+function pdfUrl(P,c){return P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1]}
+function mb(kb){return kb>=1024?(kb/1024).toFixed(kb>=10240?0:1).replace('.',',')+' MB':Math.max(1,Math.round(kb))+' KB'}
+function sayfa(h){var o=document.createElement('div');o.id='ihs';o.innerHTML='<div class="sh">'+h+'<button class="kp">Kapat</button></div>';document.body.appendChild(o);
+ var k=function(){o.remove()};o.onclick=function(ev){if(ev.target===o)k()};o.querySelector('.kp').onclick=k;return{o:o,k:k}}
+function kitapAc(A,b,P){if(!P){toast('Bu kitabın açık erişimli PDF’i bulunamadı');return}
+ var ac=function(i){var c=P.c[i];if(!window.Kitaplik||!Kitaplik.acUrl){toast('Okuyucu yükleniyor…');setTimeout(function(){ac(i)},700);return}
+  Kitaplik.acUrl(pdfUrl(P,c),{id:'ihk-'+b.id+'-'+i,ad:b.ad+(c[0]?' — '+c[0]:''),ilim:A.id,ilimAd:A.ad,defter:function(x){var D=lsA(DK);(D[A.id]=D[A.id]||[]).push({t:new Date().toISOString().slice(0,10),k:x.k,s:x.s,n:x.n});lsY(DK,D)}})};
+ if(P.c.length===1){ac(0);return}
+ var s=sayfa('<h3>'+e(b.ad)+'</h3>'+(P.n?'<p>'+e(P.n)+'</p>':'')+'<p style="color:var(--muted);font-size:13px">Bir cildi seç. Açtığın cilt bir kez indirilir; sonra internetsiz de açılır ve Okuma alanında durur.</p>'+P.c.map(function(c,i){return'<button class="cl" data-i="'+i+'"><b>'+e(c[0]||(i+1)+'. cilt')+'</b><small>'+mb(c[2])+'</small></button>'}).join(''));
+ [].forEach.call(s.o.querySelectorAll('.cl'),function(x){x.onclick=function(){s.k();ac(+x.dataset.i)}})}
+function yardim(A,PD,kyn){var B=tumK(A),ih=0,ia=0,yok=[];B.forEach(function(b){var P=PD.k[b.id];if(!P)yok.push(b);else if(P.k==='ih')ih++;else ia++});
+ sayfa('<h3>'+e(A.ad)+' · Kaynaklar</h3><p><b>Bilgiler:</b> '+e(kyn)+' Bilgiler kopyalanmadan özetlenerek yazılmıştır; bu bölümde makale ve tez yoktur.</p>'+
+ '<p><b>Kitapların PDF’leri</b> ('+(ih+ia)+' / '+B.length+' kitap): kitap satırına dokununca kitap uygulamanın okuyucusunda açılır.</p><ul>'+
+ (ih?'<li>'+ih+' kitap: '+e((PD.kaynak||{}).ih||'IslamHouse')+'</li>':'')+(ia?'<li>'+ia+' kitap: '+e((PD.kaynak||{}).ia||'archive.org')+'</li>':'')+'</ul>'+
+ '<p style="font-size:13px;color:var(--muted)">Yalnız ücretsiz ve telifsiz dağıtılan baskılar konmuştur. Telifli modern kitaplar uygulamaya konmaz; onları kütüphaneden ya da kendi nüshandan Okuma alanına yükleyerek okuyabilirsin.</p>'+
+ (yok.length?'<p><b>PDF’i konmayanlar</b> ('+yok.length+'):</p><ul>'+yok.map(function(b){return'<li>'+e(b.ad)+' — '+e(b.mu)+'</li>'}).join('')+'</ul>':''))}
 function renk(c){document.documentElement.style.setProperty('--acc',c);$('#top').style.background=c;var m=document.querySelector('meta[name=theme-color]');m&&m.setAttribute('content',c)}
 function sayi(on){var o=oku(),k=0;for(var x in o)if(o[x]&&/^\D+\d+$/.test(x)&&on.indexOf(x.replace(/\d+$/,''))>-1)k++;return k}
 
@@ -192,7 +226,9 @@ var VAR={oku:'nasil',tas:'tasnif',prg:'program',als:'alistirma',def:'basamaklar'
 function chips(L,on,at){return'<div class="cps">'+L.map(function(x){return'<button data-'+at+'="'+e(x[0])+'"'+(x[0]===on?' class="on"':'')+'>'+e(x[1])+'</button>'}).join('')+'</div>'}
 function kisi(s){var ex=s.bio||(s.eserler&&s.eserler.length)||s.notu;return'<div class="ks'+(ex?' ac':'')+'"><div class="ku"><span class="ar">'+e(s.ar)+'</span><b>'+e(s.ad)+(s.v?' <small>(ö. '+e(s.v)+')</small>':'')+'</b><small>'+e([s.alan,s.ekol].filter(Boolean).join(' · '))+'</small><small>'+e(s.k)+'</small></div>'+(ex?'<div class="kd">'+(s.bio?'<p>'+e(s.bio)+'</p>':'')+(s.eserler&&s.eserler.length?'<b>Eserleri</b><ul>'+s.eserler.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>':'')+(s.notu?'<p class="nt">'+e(s.notu)+'</p>':'')+'</div>':'')+'</div>'}
 function bagKisi(r){[].forEach.call(r.querySelectorAll('.ks.ac .ku'),function(k){k.onclick=function(){k.parentNode.classList.toggle('acik')}})}
-function kitapL(L){return L.map(function(b){return'<div class="kb"><div class="kbu"><b>'+e(b.tr)+'</b>'+(b.ar&&b.ar!=='—'?'<span class="ar">'+e(b.ar)+'</span>':'')+'</div><small>'+e(b.mu)+(b.v&&b.v!=='—'?' · '+e(/^\d/.test(b.v)?'ö. '+b.v:b.v):'')+(b.ulke?' · '+e(b.ulke):'')+'</small>'+(b.d?'<div>'+e(b.d)+'</div>':'')+'</div>'}).join('')||'<p class="lead">Sonuç yok.</p>'}
+function kbId(b){var A=window.__A;if(!A||!window.__PD)return'';if(!A.__kx){A.__kx={};tumK(A).forEach(function(x){A.__kx[nz(x.ad)+'|'+nz(x.mu)]=x.id})}var id=A.__kx[nz(b.tr)+'|'+nz(b.mu)];return id&&__PD.k[id]?id:''}
+M.addEventListener('click',function(ev){var d=ev.target.closest&&ev.target.closest('.kb.pdf');if(!d||!window.__A)return;var id=d.dataset.k,b=tumK(__A).filter(function(x){return x.id===id})[0];if(b)kitapAc(__A,b,__PD.k[id])});
+function kitapL(L){return L.map(function(b){var kid=kbId(b);return'<div class="kb'+(kid?' pdf" data-k="'+kid:'')+'"><div class="kbu"><b>'+e(b.tr)+'</b>'+(b.ar&&b.ar!=='—'?'<span class="ar">'+e(b.ar)+'</span>':'')+'</div><small>'+e(b.mu)+(b.v&&b.v!=='—'?' · '+e(/^\d/.test(b.v)?'ö. '+b.v:b.v):'')+(b.ulke?' · '+e(b.ulke):'')+'</small>'+(b.d?'<div>'+e(b.d)+'</div>':'')+'</div>'}).join('')||'<p class="lead">Sonuç yok.</p>'}
 function liste2(ic,L,ph,kat,ciz){var on='';var h='<input class="ara" placeholder="'+ph+'">';var cs=[];L.forEach(function(x){if(cs.indexOf(x[kat])<0)cs.push(x[kat])});
  h+=chips([['','Hepsi']].concat(cs.map(function(c){return[c,c]})),'','c')+'<div class="lst"></div>';ic.innerHTML=h;var q='';
  var f=function(){var Q=nz(q);var r=L.filter(function(x){return(!on||x[kat]===on)&&(!Q||nz(JSON.stringify(x)).indexOf(Q)>-1)});ic.querySelector('.lst').innerHTML=ciz(r);bagKisi(ic)};
@@ -220,17 +256,17 @@ function tas(ic,X,alt){alt=alt||'tes';
  else if(alt==='tab'){ti.innerHTML=TB.map(function(T,i){return'<details class="agc"'+(i===0?' open':'')+'><summary>'+e(T.b)+'</summary><p>'+e(T.d)+'</p>'+T.items.map(function(t){return'<div class="mt"><b>'+e(t.ad)+'</b><p>'+e(t.d)+'</p>'+(t.ornek&&t.ornek!=='—'?'<small>'+e(t.ornek)+'</small>':'')+'</div>'}).join('')+'</details>'}).join('')}
  else ti.innerHTML=AG.map(function(G,i){return'<details class="agc"'+(i===0?' open':'')+'><summary>'+e(G.b)+'</summary>'+(G.d?'<p>'+e(G.d)+'</p>':'')+'<ul class="tr">'+agac(G.kok)+'</ul></details>'}).join('')}
 function alan(id,sek){
- al('data/ihtisas/'+id+'.json').then(function(A){
+ Promise.all([al('data/ihtisas/'+id+'.json'),pdfler()]).then(function(R){var A=R[0],PD=R[1];
   renk(A.renk);$('#bas').textContent=A.ad;document.title=A.ad+' · İhtisas';$('#geri').onclick=function(){location.hash=''};
   var S=SEK.filter(function(s){var v=A[VAR[s[0]]];return v&&(v.length||v.olaylar||v.donemler||v.basamaklar||v.tesekkul)}).map(function(s){return s[0]==='usl'?['usl',A.usul.ad]:s});
   if(!S.some(function(s){return s[0]===sek}))sek='prg';
   var o=oku(),k=tumK(A).filter(function(b){return o[b.id]}).length;
   var p=Math.round(100*k/A.kitapSayisi);
-  var h='<div class="hero" style="background:linear-gradient(135deg,'+A.renk+','+A.renk+'cc)"><span class="ar">'+e(A.ar)+'</span><h2>'+e(A.ad)+'</h2><p>'+e(A.kisa)+'</p><div class="ilr"><div class="bar"><i style="width:'+p+'%"></i></div><span>'+k+' / '+A.kitapSayisi+'</span></div></div>';
+  var h='<div class="hero" style="background:linear-gradient(135deg,'+A.renk+','+A.renk+'cc)"><button class="yrd" aria-label="Kaynaklar ve açıklama">?</button><span class="ar">'+e(A.ar)+'</span><h2>'+e(A.ad)+'</h2><p>'+e(A.kisa)+'</p><div class="ilr"><div class="bar"><i style="width:'+p+'%"></i></div><span>'+k+' / '+A.kitapSayisi+'</span></div></div>';
   var KY={islamtarihi:'TDV İslâm Ansiklopedisi (ilgili tarih maddeleri); İbn Sa‘d, et-Tabakāt; Taberî, Târîhu’r-rusül ve’l-mülûk; İbnü’l-Esîr, el-Kâmil; İbn Haldun, Mukaddime; Türkçe İslâm tarihi ders kitapları.',dinler:'TDV İslâm Ansiklopedisi (dinler tarihi maddeleri); Şehristânî, el-Milel ve’n-nihal; Bîrûnî, Tahkîk mâ li’l-Hind; İbn Hazm, el-Fasl; Türkçe dinler tarihi ders kitapları.',mezhepler:'TDV İslâm Ansiklopedisi (fırka ve mezhep maddeleri); Eş‘arî, Makālâtü’l-İslâmiyyîn; Bağdâdî, el-Fark beyne’l-fırak; Şehristânî, el-Milel ve’n-nihal; Türkçe mezhepler tarihi ders kitapları.',belagat:'TDV İslâm Ansiklopedisi (belâgat maddeleri); Cürcânî, Delâilü’l-i‘câz ve Esrârü’l-belâga; Sekkâkî, Miftâhu’l-ulûm; Kazvînî, Telhîs ve şerhleri; Türkçe belâgat kitapları.'};
   var kyn=A.kaynak||KY[id]||'TDV İslâm Ansiklopedisi ve alanın klasik kaynakları.';
-  h+='<div class="tabs">'+S.map(function(s){return'<button data-s="'+s[0]+'"'+(s[0]===sek?' class="on"':'')+'>'+s[1]+'</button>'}).join('')+'</div><div id="ic"></div><div class="not"><b>Kaynaklar:</b> '+e(kyn)+' Bilgiler kopyalanmadan özetlenerek yazılmıştır; bu bölümde makale ve tez yoktur.</div>';
-  M.innerHTML=h;if(window.SesliDugme)SesliDugme.ekle(M.querySelector('.hero'),id);
+  h+='<div class="tabs">'+S.map(function(s){return'<button data-s="'+s[0]+'"'+(s[0]===sek?' class="on"':'')+'>'+s[1]+'</button>'}).join('')+'</div><div id="ic"></div>';
+  M.innerHTML=h;if(window.SesliDugme)SesliDugme.ekle(M.querySelector('.hero'),id);M.querySelector('.hero .yrd').onclick=function(){yardim(A,PD,kyn)};window.__PD=PD;window.__A=A;
   [].forEach.call(M.querySelectorAll('.tabs button'),function(b){b.onclick=function(){history.replaceState(null,'','#'+id+'/'+b.dataset.s);alan(id,b.dataset.s)}});
   var t=M.querySelector('.tabs .on');t&&t.scrollIntoView&&t.scrollIntoView({inline:'center',block:'nearest'});
   sonYaz(id,sek);
@@ -292,11 +328,10 @@ function yol(A,o){
  return A.basamaklar.map(function(s,i){
   return'<div class="bsm"><span class="nk">'+(i+1)+'</span><div class="st">'+e(s.alt)+'</div><h3>'+e(s.ad)+'</h3><div class="ac">'+e(s.ac)+'</div>'+
   s.kitaplar.map(function(b){
-   var q=encodeURIComponent(b.ar&&b.ar!=='—'?b.ar:b.ad);
-   return'<div class="kt'+(o[b.id]?' ok':'')+'" data-id="'+b.id+'"><div class="ust"><button class="ck" aria-label="Okudum">'+(o[b.id]?'✓':'')+'</button><div class="bl"><div class="ad">'+e(b.ad)+'</div><div class="mu">'+e(b.mu)+(b.v&&b.v!=='—'?' · ö. '+e(b.v):'')+'</div><span class="tur">'+e(b.tur)+'</span></div>'+(b.ar&&b.ar!=='—'?'<div class="kar ar">'+e(b.ar)+'</div>':'')+'</div>'+
-   '<div class="dty"><div>'+e(b.neden)+'</div>'+(b.nispet?'<div class="nsp"><b>Müellif meselesi:</b> '+e(b.nispet)+'</div>':'')+(b.zincir.length?'<ul class="zn">'+b.zincir.map(function(z){return'<li>'+e(z)+'</li>'}).join('')+'</ul>':'')+
-   (b.app?'<a class="app" href="'+e(b.app.u)+'">'+e(b.app.t)+' ›</a>':'')+
-   (b.ar&&b.ar!=='—'?'<div class="lnk"><a href="https://www.google.com/search?q=site%3Ashamela.ws+'+q+'" target="_blank" rel="noopener">Şâmile’de ara</a><a href="https://archive.org/search?query='+q+'" target="_blank" rel="noopener">archive.org’da ara</a></div>':'')+'</div></div>'}).join('')+'</div>'}).join('')
+   var P=(window.__PD&&__PD.k||{})[b.id];
+   return'<div class="kt'+(o[b.id]?' ok':'')+(P?' pdf':'')+'" data-id="'+b.id+'"><div class="ust"><button class="ck" aria-label="Okudum">'+(o[b.id]?'✓':'')+'</button><div class="bl"><div class="ad">'+e(b.ad)+'</div><div class="mu">'+e(b.mu)+(b.v&&b.v!=='—'?' · ö. '+e(b.v):'')+'</div><span class="tur">'+e(b.tur)+'</span>'+(b.ar&&b.ar!=='—'?'<div class="kar ar">'+e(b.ar)+'</div>':'')+'</div><div class="sag">'+(P?'<button class="okb">📖 Oku'+(P.c.length>1?' · '+P.c.length+' cilt':'')+'</button>':'<span class="yok">PDF yok</span>')+'<button class="inf" aria-label="Açıklama">ⓘ</button></div></div>'+
+   '<div class="dty">'+(P&&P.n?'<div class="pnt">📖 '+e(P.n)+'</div>':'')+'<div>'+e(b.neden)+'</div>'+(b.nispet?'<div class="nsp"><b>Müellif meselesi:</b> '+e(b.nispet)+'</div>':'')+(b.zincir.length?'<ul class="zn">'+b.zincir.map(function(z){return'<li>'+e(z)+'</li>'}).join('')+'</ul>':'')+
+   (b.app?'<a class="app" href="'+e(b.app.u)+'">'+e(b.app.t)+' ›</a>':'')+'</div></div>'}).join('')+'</div>'}).join('')
 }
 function baglaYol(A){
  [].forEach.call(M.querySelectorAll('.kt'),function(k){
@@ -305,10 +340,12 @@ function baglaYol(A){
     var n=tumK(A).filter(function(b){return o[b.id]}).length;
     M.querySelector('.hero .bar i').style.width=Math.round(100*n/A.kitapSayisi)+'%';M.querySelector('.hero .ilr span').textContent=n+' / '+A.kitapSayisi;
     if(o[id])toast('Okundu olarak işaretlendi');return}
+   if(ev.target.classList.contains('inf')){k.classList.toggle('acik');return}
+   var P=(window.__PD&&__PD.k||{})[k.dataset.id];if(P){var b=tumK(A).filter(function(x){return x.id===k.dataset.id})[0];kitapAc(A,b,P);return}
    k.classList.toggle('acik')}})
 }
 function yonlen(){var h=location.hash.slice(1).split('/');if(h[0])alan(h[0],h[1]);else liste()}
-addEventListener('hashchange',yonlen);yonlen();
+addEventListener('hashchange',function(){var x=document.getElementById('ihs');if(x)x.remove();yonlen()});yonlen();
 })();
 </script>
 <script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(had&&!done){done=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update()})}).catch(function(){})})();</script>
