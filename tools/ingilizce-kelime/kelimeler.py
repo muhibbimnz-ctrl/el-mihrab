@@ -141,6 +141,39 @@ A2={
 40:('Anna the Babysitter',
    "absence aloud bald blanket creep divorce imitate infant kidnap nap nowhere pat relief reproduce rhyme suck urgent vanish wagon wrinkle"),
 }
+# B1: 1-20 = 3. kitabın 11-30. üniteleri, 21-50 = 4. kitabın 30 ünitesi. Değişenler: 13'te Aborigine → Aboriginal, 14'te baggage çıktı (luggage ile eş anlamlı, kitapta 21 kelime), 15'te suicide → lighthouse.
+B1={
+1:('Peter and the Dwarf',
+   "abnormal bamboo blossom compass dialect dishonest dwarf ecosystem fatal impatient leaf manuscript marsh patience perfume pond proverb pursuit recite wilderness"),
+2:('The Ice Cream Cone Explosion',
+   "anticipate barrel beam casual caution contrary deliberate dissolve explode fasten germ kit puff rag scatter scent steel swift toss triumph"),
+3:('Sheriff Dan',
+   "aboard bitter bullet devil drift enforce fountain harbor inhabit march millionaire port sheriff startle sweat trigger unify vessel voyage worship"),
+4:('The Helpful Apprentice',
+   "apprentice assure bandage bleed bond chef crown departure diligent emperor fiber horrible impolite kneel luxury massive panic priority robe scold"),
+5:('Why Monkey Has No Home',
+   "affair assembly bless cereal cheerful diameter exploit famine harvest merry nut pardon pharaoh ripe roast routine scheme slim stove theft"),
+6:('Matthew Learns a Lesson',
+   "adolescent aptitude compliment hinder journalism jury justice liberty literary pharmacy pill presume privacy punishment sensible slice sorrow straw swell tidy"),
+7:('The Magic Cup',
+   "affection agency ash confine dismiss erupt fate lava miserable navigate originate remainder retrieve shallow slope span superstition sympathy vibrate wander"),
+8:("The Knight's Plan",
+   "armor blaze boom cliff flame independence invasion knight lightning rebel retreat revolution spear steep summit thunder troops warrior withdraw yield"),
+9:('The Magic Pear Tree',
+   "bench confront daisy dispute horror incident mist object orphan plot pregnant rage revenge shame sigh sneak spare stem supper tender"),
+10:('Little Wolf and Mother Wolf',
+   "beneath cub dawn dissatisfied ease evident hail howl leap magnificent necessity outcome pile profound seize squeeze supreme terrific trait vital"),
+11:('The Old Man with a Bump',
+   "accustomed affirm astonished bang clan dim emphasis fable feast glow hollow instinct joint leak physician sacrifice stiff stroke tragic tune"),
+12:('The Circus',
+   "accommodate circus coincide commission dose dye extent gender headline informal inquire messenger peer portrait pose ranch steer stripe tame tempt"),
+13:('Lazy Hans',
+   "Aboriginal ban cautious confess cottage daytime desperate fade fierce gamble lawn mow outlaw prospect purse rod seldom shave terrified wizard"),
+14:('The Bremen Town Musicians',
+   "bulb bundle cattle flee graze greed herd initiate lane luggage nerve optimist parade pave phantom portable poster scratch symphony widow"),
+15:('How Did Greenland Get Its Name?',
+   "circulate consequent derive drown dynasty fraction frost illusion invade lieutenant marine merit navy polar ray resign lighthouse tremble underlying via"),
+}
 T=KITAP.split()
 if __name__=='__main__':
     import collections

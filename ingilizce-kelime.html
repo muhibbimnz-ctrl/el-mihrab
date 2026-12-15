@@ -337,7 +337,7 @@ $('#sek').onclick=function(e){var b=e.target.closest('button');if(b)sekme(+b.dat
 /* ---------- Kelime serisi: sekmeler ---------- */
 function toplamGorev(){return U.kelimeler.length*2+U.kullanim.length+(U.durum||[]).length+U.bosluk.length+U.esle.length+U.hikaye.sorular.length+U.bilgi.sorular.length+U.kur.length}
 function yanlis(i){var L=S.zor[UID]||(S.zor[UID]=[]);if(L.indexOf(i)<0){L.push(i);kaydet()}}
-var SV=[['A1',30,600,'Günlük temel kelimeler, kısa ve kolay cümleler'],['A2',40,800,'Geçmiş zamanlı, daha uzun hikâyeler'],['B1',50,1000,'Hazırlanacak'],['B2',50,1000,'Hazırlanacak'],['C1',30,600,'Hazırlanacak']];
+var SV=[['A1',30,600,'Günlük temel kelimeler, kısa ve kolay cümleler'],['A2',40,800,'Geçmiş zamanlı, daha uzun hikâyeler'],['B1',50,1000,'Daha uzun hikâyeler, daha zengin cümleler'],['B2',50,1000,'Hazırlanacak'],['C1',30,600,'Hazırlanacak']];
 function hBul(id){return H.filter(function(y){return y.id===id})[0]}
 function sevAd(){var x=hBul(UID);return x?x.seviye:'A1'}
 /* Ünite seçici: seviye düğmeleri üstte, altında yalnız seçili seviyenin üniteleri */

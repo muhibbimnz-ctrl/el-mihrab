@@ -1,8 +1,8 @@
 import re,json,glob,sys,random,os
-from kelimeler import P,A2
-KEL={'a1':P,'a2':{n:w for n,(_,w) in A2.items()}}
+from kelimeler import P,A2,B1
+KEL={'a1':P,'a2':{n:w for n,(_,w) in A2.items()},'b1':{n:w for n,(_,w) in B1.items()}}
 # seviyeye göre sınırlar: hikâye kelime sayısı, hikâyede geçmesi gereken hedef kelime, diyalog satırı
-SINIR={'a1':(450,600,4,18),'a2':(550,700,18,20)}
+SINIR={'a1':(450,600,4,18),'a2':(550,700,18,20),'b1':(650,850,18,20)}
 ADET=dict(kelimeler=20,kullanim=10,bosluk=20,durum=8,esle=8,kur=8)
 TUR={'n':'noun','v':'verb','adj':'adjective','adv':'adverb','prep':'preposition','conj':'conjunction','pron':'pronoun'}
 def tur(t): return ' / '.join(TUR.get(x,x) for x in t.split('/'))
@@ -64,6 +64,8 @@ def test(U):
     return R
 def bak(U):
     e=[];n=U['no'];sv=U['id'][:2];PL=KEL[sv];enaz,encok,hedef,satir=SINIR[sv];W=[k['k'] for k in U['kelimeler']]
+    tekrar=[w for w in W if sum(w in v.split() for K2 in KEL.values() for v in K2.values())>1]
+    if tekrar: e.append('başka ünitede de var %s'%tekrar)
     if sorted(W)!=sorted(PL[n].split()): e.append('kelime farkı %s'%(set(W)^set(PL[n].split())))
     if sorted(x['k'] for x in U['bosluk'])!=list(range(20)): e.append('bosluk %s'%[W[i] for i in range(20) if [x['k'] for x in U['bosluk']].count(i)!=1])
     ht=' '.join(p[0] for p in U['hikaye']['paragraflar']);dt=' '.join(s[1] for x in U['diyaloglar'] for s in x['satirlar']);it=' '.join(p[0] for p in U['bilgi']['paragraflar'])
@@ -103,5 +105,6 @@ if __name__=='__main__':
     for a,L in json.load(open(K+'/alanlar.json')):
         for t in L: n+=1;ekle('A1',n,t,a)
     for n in sorted(A2): ekle('A2',n,A2[n][0],alan.get('a2-%02d'%n,''))
+    for n in sorted(B1): ekle('B1',n,B1[n][0],alan.get('b1-%02d'%n,''))
     json.dump(dict(uniteler=H),open(C+'harita.json','w'),ensure_ascii=False,indent=1)
     print(len(Us),'ünite hazır; hata: 0')
