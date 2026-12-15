@@ -141,7 +141,7 @@ A2={
 40:('Anna the Babysitter',
    "absence aloud bald blanket creep divorce imitate infant kidnap nap nowhere pat relief reproduce rhyme suck urgent vanish wagon wrinkle"),
 }
-# B1: 1-20 = 3. kitabın 11-30. üniteleri, 21-50 = 4. kitabın 30 ünitesi. Değişenler: 13'te Aborigine → Aboriginal, 14'te baggage çıktı (luggage ile eş anlamlı, kitapta 21 kelime), 15'te suicide → lighthouse.
+# B1: 1-20 = 3. kitabın 11-30. üniteleri, 21-50 = 4. kitabın 30 ünitesi. Değişenler: 13'te Aborigine → Aboriginal, 14'te baggage çıktı (luggage ile eş anlamlı, kitapta 21 kelime), 15'te suicide → lighthouse, 27'de offense (A2 32'de var) → court, 29'da rumor (B1 17'de var) → stadium.
 B1={
 1:('Peter and the Dwarf',
    "abnormal bamboo blossom compass dialect dishonest dwarf ecosystem fatal impatient leaf manuscript marsh patience perfume pond proverb pursuit recite wilderness"),
@@ -173,6 +173,36 @@ B1={
    "bulb bundle cattle flee graze greed herd initiate lane luggage nerve optimist parade pave phantom portable poster scratch symphony widow"),
 15:('How Did Greenland Get Its Name?',
    "circulate consequent derive drown dynasty fraction frost illusion invade lieutenant marine merit navy polar ray resign lighthouse tremble underlying via"),
+16:('Everyone is Special',
+   "alter aside autumn blend collapse crush curve disgusting drain embrace envy fireworks flour fuse ginger jealous paste receipt wipe wire"),
+17:('Pizarro and the Inca Gold',
+   "acknowledge ambassador blonde conquer drag exaggerate heritage insult meanwhile necklace noble precious prejudice rumor sin spectacle stack suspicious tin vase"),
+18:('The Boy Who Saved the Town',
+   "ache arctic canal chemist chill congress dairy descend grocer hesitate institution jog merchant poke postpone splash stubborn suburb tide tragedy"),
+19:('An Interesting Life',
+   "bomb certificate circumstance coffin cope criticism devastate frown gaze glance grief groom license microscope nuclear portray rotate souvenir submarine trace"),
+20:('The Kitten and the Caterpillar',
+   "appliance basin broom caterpillar cupboard delicate emerge handicap hook hop laundry pursue reluctant sleeve spine stain strip swear swing utilize"),
+21:('The History of Chocolate',
+   "aroma beverage cluster combine condensed contemporary cultivate divine humid odor palate paradise plantation rapid rate soothing subtle texture toxic vary"),
+22:('Monkey Island',
+   "accident admiral arc character conscience fiery flesh grapefruit hay horrified kerosene loop paddle raft sour stake steward string thorn wreck"),
+23:('The Young Man and the Old Man',
+   "admonish audible awesome beware brag conscious disagree echo eventual hint idiot immense indirect option pastime perfect pinpoint switch thorough torment"),
+24:('The Tricky Fox',
+   "beak damp disapprove except flight fond immoral ivy moan oblivious perish pit rim roost slippery soar trivial typical utterly weep"),
+25:('The Magic Computer',
+   "awhile cyberspace edit essay evaluate faint global gymnasium highlight ignorant index lecture moral operate private recent resolution semester typewritten weird"),
+26:('Jack Frost and the Pudding',
+   "absolute alas attentive cape envision evenly folk melt patch pleasure pop pudding rail recipe role shrink soak spark spirit suit"),
+27:("The Architect's Plan",
+   "account architect conceal court crime deed gratitude habitat intervene landmark legal memorable oblige proclaim rally resolve resource sentence volunteer witness"),
+28:('Janie and the Music Player',
+   "access conduct constant crack device enclose grip halt impending influence law mode perspire replace snap sly tend valid version whatsoever"),
+29:('Growing to be Great',
+   "alongside appetite assist breeze defy display efficient feeble forgive lively majestic nor outraged pessimistic slap smash stadium subject wage whereas"),
+30:("Anton's Great Discovery",
+   "animate classify concede concept construct decade diagram ferry handy isolate longing numerous particle plea refrain review sophisticated surrender upright worthwhile"),
 }
 T=KITAP.split()
 if __name__=='__main__':
