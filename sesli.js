@@ -175,9 +175,9 @@ function iaAr(){return getJ('data/sesli/ia-ar.json?v='+KSURUM).then(function(j){
   return{id:'ia-'+e.ia.split('|')[0]+(e.sec?'-'+kisaH(e.sec.join('|')):''),ia:e.ia,iaar:1,f:e.f,sec:e.sec,haric:e.haric,kay:'ia',dil:'ar',lz:1,t:e.t,tr:e.tr||'',y:[e.y],d:'',r:e.r.split(','),serh:false,o:2,z:0,n:e.n,sn:e.sn,p:[{d:'',u:'',s:0}],pdf:null}})}).catch(function(){return[]})}
 function kisaH(x){var h=0;for(var i=0;i<x.length;i++)h=(h*31+x.charCodeAt(i))|0;return(h>>>0).toString(36)}
 /* 17. tur: dosya adında rakam yoksa Arapça sıra sayısından (المجلس الأول، الحادي عشر، الثاني والعشرون…) sıra çıkarılır */
-var SIRA={'الاول':1,'الحادي':1,'الثاني':2,'الثالث':3,'الرابع':4,'الخامس':5,'السادس':6,'السابع':7,'الثامن':8,'التاسع':9,'العاشر':10};
+var SIRA_AR={'الاول':1,'الحادي':1,'الثاني':2,'الثالث':3,'الرابع':4,'الخامس':5,'السادس':6,'السابع':7,'الثامن':8,'التاسع':9,'العاشر':10};
 function siraNo(n){var s=normA(rakam(n)).replace(/\.(mp3|opus|ogg)$/i,''),m=s.match(/\d+/);if(m)return+m[0];var v=0,W=s.split(/[\s\[\]()]+/);
- for(var i=0;i<W.length;i++)if(SIRA[W[i]]!=null){v=SIRA[W[i]];break}
+ for(var i=0;i<W.length;i++)if(SIRA_AR[W[i]]!=null){v=SIRA_AR[W[i]];break}
  if(v){if(v<10&&/عشر(?!ون|ين)/.test(s))v+=10;if(/العشرون|العشرين/.test(s))v+=20;if(/الثلاثون|الثلاثين/.test(s))v+=30;if(/الاربعون|الاربعين/.test(s))v+=40;if(/الخمسون|الخمسين/.test(s))v+=50}
  else if(/العشرون/.test(s))v=20;else if(/الثلاثون/.test(s))v=30;else if(/الاربعون/.test(s))v=40;else if(/الخمسون/.test(s))v=50;return v}
 function iaSure(v){v=String(v||'');return Math.round(v.indexOf(':')>=0?v.split(':').reduce(function(a,x){return a*60+(+x||0)},0):+v||0)}
