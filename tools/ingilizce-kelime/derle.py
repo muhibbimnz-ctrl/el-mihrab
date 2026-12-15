@@ -71,6 +71,7 @@ def bak(U):
         for k in U['kelimeler']:
             for c in k.get('gunluk',[]):
                 if not re.search(r'\b'+k['k'][:max(3,len(k['k'])-2)],c[0],re.I):e.append('günlük? %s: %s'%(k['k'],c[0]))
+        if sum(bool(varmi(k['bicim'],ht)) for k in U['kelimeler'])<4:e.append('hikâyede 4ten az hedef kelime')
         if len(ht.split())<450 or len(ht.split())>600:e.append('hikâye boyu')
         if min(len(x['satirlar']) for x in U['diyaloglar'])<18:e.append('diyalog boyu')
     for k in U['kelimeler']:

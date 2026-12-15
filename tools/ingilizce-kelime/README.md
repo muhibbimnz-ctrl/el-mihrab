@@ -4,7 +4,9 @@ Sayfa: `ingilizce-kelime.html` · veri: `data/ingilizce-kelime/` · ilerleme ana
 - Kelime dağılımı `kelimeler.py` (P), alan ve başlıklar `alanlar.json`. Her alandan 5 ünite; hikâyeler hep kişiler üzerinden dönmez.
 - Yeni ünite: `kaynak/NN.txt` yaz (biçim için `kaynak/10.txt`) → `python3 tools/ingilizce-kelime/derle.py` (kapsamı denetler) → `diller.html`'de ünite sayısını ve `sw.js` sürümünü artır.
 - Hikâye: 450-600 kelime, tek olay (başlangıç, sorun, deneme, çözüm, sonuç), en çok 3-4 kişi; ilk üç cümlede kim, nerede, ne istiyor belli. İma, kelime oyunu, şiirsel kapanış yok.
-- Ünitede tek konu: 1. diyalog hikâyeye hazırlar, 2. diyalog aynı kişilerle sürer, bilgi metni konuyu açıklar; diyaloglar 18+ satır. 20 kelimenin her biri bu metinlerin en az birinde geçer, doğal durmayan kelime hikâyeye zorlanmaz. Dil bilgisi yok; alıştırma anlam değil kullanım sorar. Şimdiki zaman, A1 cümleleri.
+- Ünitede tek konu: 1. diyalog hikâyeye hazırlar, 2. diyalog aynı kişilerle sürer, bilgi metni konuyu açıklar; diyaloglar 18+ satır. 20 kelimenin her biri bu metinlerin en az birinde geçer, hikâyede en az 4'ü bulunur, doğal durmayan kelime hikâyeye zorlanmaz. Dil bilgisi yok; alıştırma anlam değil kullanım sorar. Şimdiki zaman, A1 cümleleri.
 - Yalnız metinleri değiştirmek için: `degistir.py NN "Yeni ad" yeni.txt` (kelime kartları ve alıştırmaları kalır).
 - `#Q`, `#B` ve sorularda ilk seçenek doğrudur; sayfa karıştırır.
 - Sayfa değişirse: `_sekmeler.js` → `python3 tools/ingilizce-kelime/sayfa_kur.py`.
+- `#G` her kelimeye günlük dilden 3 tam cümle (`kelime|cümle=çeviri;…`), `#S` 8 durum ("Bu durumda ne dersin?": `durum|doğru=çeviri|yanlış|yanlış`); kalıplar sekmesinde çıkar.
+- Alıştırmaları denemek için: `python3 -m http.server 8123` → `python3 tools/ingilizce-kelime/dene.py`.
