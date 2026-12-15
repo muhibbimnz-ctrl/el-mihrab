@@ -1,4 +1,4 @@
-# Osmanlıca dersleri haritası: 5 bölüm, 46 ünite, sıfırdan metin okumaya.
+# Osmanlıca dersleri haritası: 6 bölüm, 50 ünite, sıfırdan metin okumaya; VI. bölüm rik'a el yazısı.
 # Sıra: MEB Osmanlı Türkçesi öğretim programı ve İÜ «Osmanlı Türkçesi» ders kitabının
 # (yazı → Türkçe ekler → Arapça unsurlar → Farsça unsurlar → ebced/metin) düzeni.
 B=[("I","Harfler ve Yazı","حروف و یازی","Alfabe, harf şekilleri, bitişme; elif, he, vav, ye okutucuları; kalın ve ince ünsüzler; kef çeşitleri; kalıplaşmış yazılışlar.",[
@@ -52,6 +52,11 @@ B=[("I","Harfler ve Yazı","حروف و یازی","Alfabe, harf şekilleri, biti
  ("Şiir Okuma ve Aruza Giriş","شعر","beyit, kafiye, vezin"),
  ("Dinî Metinler","دینی متنلر","ilmihal ve mevlid dili"),
  ("Genel Tekrar","عمومی تكرار","karışık metinler"),]),
+("VI","Rik'a Yazısı","رقعه","Mektup, belge ve gündelik yazının eli: rik'anın nesihten farkları, harf şekilleri, karışan harfler, bitişme ve kırma, rik'a ile mektup okuma. Bölüm I'i bitiren açabilir; metinler rik'a ile gösterilir (Nesih düğmesiyle karşılaştır).",[
+ ("Rik'aya Giriş","رقعه یه كیریش","kısa dikey harfler, kapalı gözler, dişsiz sin, nokta çizgisi"),
+ ("Rik'ada Harfler ve Karışan Şekiller","حرفلر","ha-sad, te-nun, ze, nun çentiği; noktaların kayması"),
+ ("Bitişme ve Kırma","قیرمه","bitişmeyen harflerin bağlanması, ezber kalıplar"),
+ ("Rik'a ile Mektup Okuma","مكتوب","hitap, dua, imza; tezkire"),]),
 ]
 import json,os
 def harita(acik):

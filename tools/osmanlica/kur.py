@@ -7,7 +7,8 @@ sys.path.insert(0,D);import harita
 SURUM={}
 for f in sorted(glob.glob(os.path.join(D,"u_*.py"))): subprocess.check_call([sys.executable,f])
 acik={"u-"+os.path.basename(f)[2:4]:SURUM.get("u-"+os.path.basename(f)[2:4],1) for f in glob.glob(os.path.join(D,"u_*.py"))}
-json.dump(harita.harita(acik),open(os.path.join(K,"data/osmanlica-ders/harita.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+HR=harita.harita(acik);NB=len(HR["seviyeler"]);NU=len(HR["uniteler"])
+json.dump(HR,open(os.path.join(K,"data/osmanlica-ders/harita.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 HV=sum(acik.values())+len(acik)
 h=open(os.path.join(K,"arapca-unite.html"),encoding="utf-8").read()
 def R(a,b,n=0):
@@ -42,8 +43,8 @@ R("""<span class="tr">'+esc(q.tr)+'</span>'""","""<span class="okn">'+esc(q.tr)+
 R("""'<div class="trp"><b>TR Türkçe Çeviri'""","""(p[1]?'':'<!--')+'<div class="trp"><b>TR Bugünkü Türkçesi'""")
 R("""+esc(p[1])+'</div></div>'""","""+esc(p[1])+'</div>'+(p[1]?'':'-->')+'</div>'""")
 R("<title>Selîka · Arapça Dersler (Elifbâ–C2) · el-Mihrâb</title>","<title>Osmanlıca · Sıfırdan Osmanlı Türkçesi · el-Mihrâb</title>")
-h=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="Sıfırdan Osmanlı Türkçesi: harfler, imlâ, Türkçe ekler, Arapça ve Farsça unsurlar, metin okuma. 46 ünite.">',h)
-h=re.sub(r'<div><h1 class="d">Selîka.*?</p></div>','<div><h1 class="d">Osmanlıca <span class="fa" style="font-weight:700;color:var(--ind)">عثمانلیجه</span></h1><p>Sıfırdan metin okumaya 5 bölüm, 46 ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>',h,flags=re.S)
+h=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="Sıfırdan Osmanlı Türkçesi: harfler, imlâ, Türkçe ekler, Arapça ve Farsça unsurlar, metin okuma, rik\'a. %d ünite.">'%NU,h)
+h=re.sub(r'<div><h1 class="d">Selîka.*?</p></div>','<div><h1 class="d">Osmanlıca <span class="fa" style="font-weight:700;color:var(--ind)">عثمانلیجه</span></h1><p>Sıfırdan metin okumaya %d bölüm, %d ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>'%(NB,NU),h,flags=re.S)
 R('direction:rtl">س</div>','direction:rtl">ع</div>')
 R("Arapça sağdan sola okunur.","Osmanlıca sağdan sola okunur. Altındaki Latin harfli satır okunuşudur.")
 h=re.sub(r' <span class="fa">[؀-ۿ]+</span>','',h)
@@ -54,5 +55,17 @@ h=h.replace("TR Türkçe Çeviri","TR Bugünkü Türkçesi").replace("TR Çeviri
 h=re.sub(r'<button class="db" id="hrB".*?</button>','<button class="db" id="hrB" style="display:none"><span></span></button>',h,flags=re.S)
 R("</style>",".tr:empty,.tr2{display:none!important}\n.tbl table{width:100%!important;min-width:0!important}.tbl th,.tbl td{padding:7px 4px!important;text-align:center!important;white-space:normal!important;min-width:0!important;width:auto!important}.tbl .fa{font-size:20px}\n</style>",1)
 h=h.replace(">Seviyeler<",">Bölümler<")
+R("</style>","""@font-face{font-family:"Aref Ruqaa";src:url(vendor/fonts/aref-ruqaa-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Aref Ruqaa";src:url(vendor/fonts/aref-ruqaa-700.woff2) format("woff2");font-weight:700;font-display:swap}
+body.rika .fa:not(.nesih),body.rika .blok{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif!important;font-weight:400!important}
+#hatB{position:fixed;left:12px;bottom:86px;z-index:60;display:none;border:1px solid var(--cizgi);background:var(--kart);color:var(--ind);border-radius:999px;padding:8px 14px;font:700 13px/1 system-ui;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+body.hatli #hatB{display:block}
+</style>""",1)
+R("function hucre(x){return","function hucre(x){if(/^ن:/.test(x))return '<span class=\"fa nesih\" dir=\"rtl\">'+esc(x.slice(2))+'</span>';return")
+R(".then(function(d){U=d;haritala(d);",".then(function(d){U=d;haritala(d);hatAyar();")
+R("function unite(id){","""function hatAyar(){var b=document.getElementById('hatB'),r=U&&U.hat==='rika',n=false;try{n=localStorage.getItem('os.nesih')==='1'}catch(e){}
+ if(!b){b=document.createElement('button');b.id='hatB';b.onclick=function(){var n=document.body.classList.contains('rika');try{localStorage.setItem('os.nesih',n?'1':'0')}catch(e){}hatAyar()};document.body.appendChild(b)}
+ document.body.classList.toggle('hatli',r);document.body.classList.toggle('rika',r&&!n);b.textContent=r&&!n?'Nesih ile göster':"Rik'a ile göster"}
+function unite(id){""")
 open(os.path.join(K,"osmanlica-unite.html"),"w",encoding="utf-8").write(h)
 print("sayfa yazıldı · açık ünite:",len(acik))

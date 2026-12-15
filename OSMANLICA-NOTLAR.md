@@ -2,8 +2,8 @@
 Çalışıyor: yok. Sayfa `osmanlica-unite.html` (Diller › Osmanlıca). Üretmek için `python3 tools/osmanlica/kur.py`.
 
 ## 2026-12-15: baştan kuruldu
-Eski A1 üniteleri (a1-01…03, Sonnet ile yazılmıştı) kullanıcı isteğiyle tamamen silindi. Yeni düzen A1/A2 değil, **sıfırdan metin okumaya 5 bölüm, 46 ünite** (harita: `tools/osmanlica/harita.py`):
-I Harfler ve Yazı (1–9) · II Türkçe Ekler (10–22) · III Arapça Unsurlar (23–33) · IV Farsça Unsurlar (34–38) · V Metin Okuma (39–46).
+Eski A1 üniteleri (a1-01…03, Sonnet ile yazılmıştı) kullanıcı isteğiyle tamamen silindi. Yeni düzen A1/A2 değil, **sıfırdan metin okumaya 6 bölüm, 50 ünite** (harita: `tools/osmanlica/harita.py`):
+I Harfler ve Yazı (1–9) · II Türkçe Ekler (10–22) · III Arapça Unsurlar (23–33) · IV Farsça Unsurlar (34–38) · V Metin Okuma (39–46) · VI Rik'a Yazısı (47–50, 15 Ara 2026'da eklendi).
 Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» ders kitabının düzeni (yazı → Türkçe ekler → Arapça → Farsça → ebced/metin).
 
 ## Biçim (Selîka ile aynı sayfa, aynı veri)
@@ -22,6 +22,7 @@ Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» d
 - Açık: Ünite 1–9 = **Bölüm I tamam** (alfabe, bitişme, elif, he, vav, ye, kalın-ince ünsüzler, kef çeşitleri, kalıp yazılışlar + sayılar + soru eki).
   - 7 kaynak: Ankara 88544 (ق/ك، غ/ك، ط/ت çiftleri, طاغ، صرچه/سرچه) + AUZEF (ص، ط، h=ه). 8 kaynak: Keleş, «Osmanlı Türkçesinde Kâf Harfi» (dergipark cuid 865033) — 5 çeşit. 9 kaynak: AUZEF (ناصل، نیچون، كبی، آرتق، قوزی/قوری، sayılar, bitişik soru eki آزمی).
   - Soru eki metinlerde hâlâ ayrı yazılıyor (okunuş kelime sayısı denetimi yüzünden); bitişik biçim 9. ünitede tablo ve okumada öğretildi.
+- **Bölüm VI Rik'a:** üniteye `hat="rika"` konunca sayfa Osmanlıca metni Aref Ruqaa (vendor/fonts, SIL OFL) ile gösterir, sol altta «Nesih ile göster» düğmesi çıkar (tercih `os.nesih`). Tabloda hücre `ن:` ile başlarsa nesih gösterilir. Yazı tipinde ڭ yok → rik'a ünitelerinde sağır kef düz ك yazılır. Kaynaklar: TDV «Rik'a (Osmanlı)», Mehmet Kanar 2022 (AJIS 16, doi 10.54614/AJIS.2022.1060122: harf harf notlar — ha/sad, sondaki te/nun, ze kısa eğik çizgi, nun noktası yerine çentik, ye noktası kayar, dal/fe/he ezber, birleşmeyen harfler bağlanır). Açık: 47. Sıradaki rik'a: 48 «Harfler ve Karışan Şekiller», 49 «Bitişme ve Kırma», 50 «Mektup Okuma». Rik'a kelimeleri yazı/hat terimleri seçilsin (Bölüm II ile çakışmasın; çakışırsa kur.py u-47'de durur).
 - Sıradaki: **Bölüm II, Ünite 10 «Çokluk Eki»**.
 - Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
 - Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.

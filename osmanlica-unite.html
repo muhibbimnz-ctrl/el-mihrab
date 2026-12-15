@@ -5,7 +5,7 @@
 <script src="kalkan.js"></script><script src="dil-ders.js?v=1"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Osmanlıca · Sıfırdan Osmanlı Türkçesi · el-Mihrâb</title>
-<meta name="description" content="Sıfırdan Osmanlı Türkçesi: harfler, imlâ, Türkçe ekler, Arapça ve Farsça unsurlar, metin okuma. 46 ünite.">
+<meta name="description" content="Sıfırdan Osmanlı Türkçesi: harfler, imlâ, Türkçe ekler, Arapça ve Farsça unsurlar, metin okuma, rik'a. 50 ünite.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141B1D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon-192.png">
@@ -323,6 +323,11 @@ main{padding:10px 6px calc(30px + env(safe-area-inset-bottom,0px))}
 .svl .ul p{display:none}
 .tr:empty,.tr2{display:none!important}
 .tbl table{width:100%!important;min-width:0!important}.tbl th,.tbl td{padding:7px 4px!important;text-align:center!important;white-space:normal!important;min-width:0!important;width:auto!important}.tbl .fa{font-size:20px}
+@font-face{font-family:"Aref Ruqaa";src:url(vendor/fonts/aref-ruqaa-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Aref Ruqaa";src:url(vendor/fonts/aref-ruqaa-700.woff2) format("woff2");font-weight:700;font-display:swap}
+body.rika .fa:not(.nesih),body.rika .blok{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif!important;font-weight:400!important}
+#hatB{position:fixed;left:12px;bottom:86px;z-index:60;display:none;border:1px solid var(--cizgi);background:var(--kart);color:var(--ind);border-radius:999px;padding:8px 14px;font:700 13px/1 system-ui;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+body.hatli #hatB{display:block}
 </style>
 </head>
 <body>
@@ -332,7 +337,7 @@ main{padding:10px 6px calc(30px + env(safe-area-inset-bottom,0px))}
    <div class="mrk">
     <a class="geri" href="diller.html" aria-label="Geri">‹</a>
     <div class="logo fa" style="font-size:22px;direction:rtl">ع</div>
-    <div><h1 class="d">Osmanlıca <span class="fa" style="font-weight:700;color:var(--ind)">عثمانلیجه</span></h1><p>Sıfırdan metin okumaya 5 bölüm, 46 ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
+    <div><h1 class="d">Osmanlıca <span class="fa" style="font-weight:700;color:var(--ind)">عثمانلیجه</span></h1><p>Sıfırdan metin okumaya 6 bölüm, 50 ünite · kaide, diyalog, okuma, hikâye, her ünitede 20 kelime</p></div>
    </div>
    <div class="dug" id="dug">
     <button class="db" id="hrB" style="display:none"><span></span></button>
@@ -406,6 +411,9 @@ function okAyarla(){var v=okVar();document.body.classList.toggle('okk',!S.ok||!v
 $('#sek').onclick=function(e){var b=e.target.closest('button');if(b)sekme(+b.dataset.s,true)};
 
 /* ---------- Harita ---------- */
+function hatAyar(){var b=document.getElementById('hatB'),r=U&&U.hat==='rika',n=false;try{n=localStorage.getItem('os.nesih')==='1'}catch(e){}
+ if(!b){b=document.createElement('button');b.id='hatB';b.onclick=function(){var n=document.body.classList.contains('rika');try{localStorage.setItem('os.nesih',n?'1':'0')}catch(e){}hatAyar()};document.body.appendChild(b)}
+ document.body.classList.toggle('hatli',r);document.body.classList.toggle('rika',r&&!n);b.textContent=r&&!n?'Nesih ile göster':"Rik'a ile göster"}
 function unite(id){return H.uniteler.filter(function(u){return u.id===id})[0]}
 function acikMi(u){return !!u.dosya}
 $('#penK').onclick=kapat;$('#pen').onclick=function(e){if(e.target.id==='pen')kapat()};
@@ -430,7 +438,7 @@ function haritaAc(){
 function getir(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function yukle(id,sek){dur();var u=unite(id);if(!u||!acikMi(u)){u=H.uniteler.filter(acikMi)[0];id=u.id}
  m.innerHTML='<div class="yuk">Yükleniyor…</div>';
- getir(KOK+u.dosya).then(function(d){U=d;haritala(d);UID=id;S.son=id;kaydet();
+ getir(KOK+u.dosya).then(function(d){U=d;haritala(d);hatAyar();UID=id;S.son=id;kaydet();
   history.replaceState(null,'','#'+id);ilerleme();okAyarla();hrAyarla();sekme(sek||S.sek||1)})
  .catch(function(){m.innerHTML='<div class="yuk">Ünite açılamadı. İnternet bağlantını kontrol et.</div>'})}
 
@@ -453,7 +461,7 @@ function navBtn(n){var h='<div class="alt3"><div>'+(n>1?'<button class="once" da
 /* ---------- 1. Giriş & Dilbilgisi ---------- */
 /* cümle: [farsça, okunuş, türkçe] */
 function cumle(c,no){return '<div class="cum"><div class="m">'+(no?'<span class="no">'+no+'.</span>':'')+'<div class="en fa" dir="rtl">'+esc(hr(c[0]))+'</div>'+okn(c[1])+'<span class="tr">'+esc(c[2])+'</span></div>'+dBtn(c[0])+'</div>'}
-function hucre(x){return /[؀-ۿ]/.test(x)&&!/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(x)?'<span class="fa" dir="rtl">'+esc(x)+'</span>':esc(x)}
+function hucre(x){if(/^ن:/.test(x))return '<span class="fa nesih" dir="rtl">'+esc(x.slice(2))+'</span>';return /[؀-ۿ]/.test(x)&&!/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/.test(x)?'<span class="fa" dir="rtl">'+esc(x)+'</span>':esc(x)}
 function s1(){return s1a()+s1b('1.3','1.4')+navBtn(1)}
 function s1a(){var g=U.gramer,E=edebi(),h='<section class="kart"><p class="bol">Bölüm 1.1 • Isınma &amp; Giriş</p><h3 class="d">'+esc(U.giris.baslik)+'</h3><p class="ack">Her cümlenin yanındaki <b>Dinle</b> düğmesine dokunarak telaffuzu takip et. Osmanlıca sağdan sola okunur. Altındaki Latin harfli satır okunuşudur.</p>';
  U.giris.cumleler.forEach(function(c){h+=cumle(c)});h+='</section>';
@@ -637,7 +645,7 @@ function bagla(){
 
 /* ---------- Başlat ---------- */
 trAyarla();okAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
-getir(KOK+'harita.json?v=18').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
+getir(KOK+'harita.json?v=20').then(function(h){H=h;var id=(location.hash||'').slice(1)||S.son||h.uniteler[0].id;yukle(id,location.hash?1:S.sek)})
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 window.addEventListener('hashchange',function(){var id=location.hash.slice(1);if(H&&id&&id!==UID)yukle(id,1)});
 })();
