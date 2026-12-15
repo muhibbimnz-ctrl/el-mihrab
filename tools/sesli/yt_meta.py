@@ -33,10 +33,6 @@ M = {
  'PLBOng7CIGmTpVGGEpr9RQrRjDgnLta7Tx': ('akaid', "el-İbânetü's-Suğrâ", 'ابن بطة العكبري', 'ar'),
  'PLBOng7CIGmTpvvcRFKTCBeYmDIYzrQSqr': ('akaid', "Halku Ef‘âli'l-İbâd", 'الإمام البخاري', 'ar'),
  'PLk44dUp36v3VEsheja_9GMZJ5J-jPuhVQ': ('akaid', "el-İ‘tikâd", 'صاعد بن محمد النيسابوري', 'ar'),
- 'PLBOng7CIGmTowFS4BVBu2raFdsiaQ1-Of': ('akaid', "İktizâu's-Sırâti'l-Müstakîm", 'ابن تيمية', 'ar'),
- 'PLBOng7CIGmTqyl_L_vb_v8vBwLcztYfJU': ('akaid', "el-İstikâme", 'ابن تيمية', 'ar'),
- 'PLBOng7CIGmTokpE9tIbms2SbPjVLeGy3Y': ('akaid', "en-Nübüvvât", 'ابن تيمية', 'ar'),
- 'PLBOng7CIGmTqtKaV8wk9h3M_3NFBR5ETy': ('akaid', "er-Risâletü's-Safediyye", 'ابن تيمية', 'ar'),
  # --- Ahlak / tasavvuf ---
  'PLBOng7CIGmTr7QubIapYrhTd7caBfGCwR': ('ahlak', "Medâricü's-Sâlikîn", 'ابن قيم الجوزية', 'ar'),
  'PLBOng7CIGmTrw9L9D5wN2imTicVGOWsx-': ('ahlak', "Kitâbü'r-Rûh", 'ابن قيم الجوزية', 'ar'),
@@ -90,7 +86,6 @@ M = {
  'PLyQJn2lI4gjMGbAgLBsFOk37RKJzshSFU': ('siyer', "Tuhfetü'l-Elbâb", 'أبو حامد الغرناطي', 'ar'),
  'PLKpkWh3ZAKTf7Hq3vxNBde-GCBkFruD_t': ('ahlak', "Kitâbü'l-Kebâir", 'شمس الدين الذهبي', 'ar'),
  'PLKpkWh3ZAKTcOehqqHaq7COE2oPCoDV3r': ('siyer', "el-Fusûl fî Sîreti'r-Resûl", 'ابن كثير', 'ar'),
- 'PLKpkWh3ZAKTcGJPFKPEo-tgg-MkAgo7iX': ('akaid', "el-Furkân beyne Evliyâi'r-Rahmân ve Evliyâi'ş-Şeytân", 'ابن تيمية', 'ar'),
  'PLifFQTPKUPUblt0FB_mdlFO3uUb_B2Dwc': ('ahlak', "Muhtasaru Minhâci'l-Kâsıdîn", 'ابن قدامة المقدسي', 'ar'),
  'PLYh0SJhKwDYWKkcRud82Ize7oT3H0WNgo': ('arapca', "Makâmâtü'l-Harîrî", 'الحريري', 'ar'),
  'PLYh0SJhKwDYWfJBvyKHm3_WE-4Y1keyiY': ('arapca', "el-Basâir ve'z-Zehâir — mukaddimeler", 'أبو حيان التوحيدي', 'ar'),
@@ -134,4 +129,7 @@ M = {
  'PL1jlYHqHiwBHvOq2_h9b9Rr6yF_HLm_4Y': ('farsca', 'Musîbetnâme (Farsça)', 'عطار نیشابوری', 'fa'),
  'PL1jlYHqHiwBEC-pQLNnyggpcPiQFNLLSR': ('farsca', 'İlâhînâme (Farsça)', 'عطار نیشابوری', 'fa'),
  'PLBOng7CIGmTrkVHqXByTnHWVaZPtoflDM': ('fikih', "Zâdü'l-Müstakni‘ (Hanbelî)", 'شرف الدين الحجاوي', 'ar'),
+ # --- 16. tur: 100'den uzun listeler (sayfa kaydırılarak okundu; bölüm dosyaları elle yazıldı) ---
+ 'PLPcqPQRKcawVfPidPrzrwEjjACuoXOUmr': ('tefsir', "Medârikü't-Tenzîl (Nesefî Tefsiri)", 'أبو البركات النسفي', 'ar'),
+ 'PLnhtgbfAX0xkUgJVR8k9O3h9OpzSHUPEq': ('hadis,ahlak', "Riyâzü's-Sâlihîn", 'الإمام النووي', 'ar'),
 }

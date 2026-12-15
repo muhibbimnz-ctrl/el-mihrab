@@ -22,11 +22,6 @@ var IZIN=[
  ['الميميه لابن القيم|ميميه ابن القيم','ahlak',"el-Kasîdetü'l-Mîmiyye",'ابن قيم الجوزية'],
  ['^وصف الجنه من نونيه ابن القيم','ahlak',"Nûniyye'den Cennet'in vasfı",'ابن قيم الجوزية'],
  ['^نونيه ابن القيم','akaid',"en-Nûniyye (el-Kâfiyetü'ş-Şâfiye)",'ابن قيم الجوزية'],
- ['^العبوديه','akaid',"el-Ubûdiyye",'ابن تيمية'],
- ['لاميه ابن تيميه','akaid',"Lâmiyyetü İbn Teymiyye",'ابن تيمية'],
- ['^العقيده الواسطيه','akaid',"el-Akîdetü'l-Vâsıtıyye",'ابن تيمية'],
- ['^الفتوي الحمويه','akaid',"el-Fetva'l-Hameviyyetü'l-Kübrâ",'ابن تيمية'],
- ['^قراءه الرساله التدمريه','akaid',"er-Risâletü't-Tedmüriyye",'ابن تيمية'],
  ['^شرح شذور الذهب','nahiv',"Şerhu Şüzûri'z-Zeheb (müellifin kendi şerhi)",'ابن هشام الأنصاري',1],
  ['^شرح كافيه ابن الحاجب','nahiv',"Şerhu Kâfiyeti İbni'l-Hâcib",'رضي الدين الأستراباذي',1],
  ['الطحاويه','akaid',"el-Akîdetü't-Tahâviyye",'الإمام أبو جعفر الطحاوي'],
@@ -135,7 +130,8 @@ var IZIN=[
 /* bunlar hiçbir şekilde alınmaz: başlıkta, müellif/okuyucuda ya da açıklamada geçerse kitap çıkarılır */
 var YASAK=/محمد بن عبد الوهاب|ابن عبد الوهاب|ابن باز|عبد العزيز بن باز|العثيمين|ابن عثيمين|الفوزان|الالباني|السعدي|ابن جبرين|العصيمي|العنقري|البراك|الراجحي|ال الشيخ|ابن مانع|حافظ الحكمي|حافظ بن احمد الحكمي|سلم الوصول|الجوهره الفريده|اعلام السنه المنشوره|الوادعي|المدخلي|عبد الرزاق البدر|عبد المحسن العباد|ابن قاسم|بكر ابو زيد|كتاب التوحيد|الاصول الثلاثه|ثلاثه الاصول|القواعد الاربع|كشف الشبهات|نواقض الاسلام|لمعه الاعتقاد|مسائل الجاهليه|الدروس المهمه|الوسائل المفيده|السفارينيه|نونيه القحطاني|القحطاني الاندلسي|حليه طالب العلم|تحفه الاخيار/;
 function normA(s){return String(s||'').replace(/[ً-ْٰـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')}
-function yasakli(k){return YASAK.test(normA(k.t+' '+(k.y||[]).join(' ')+' '+(k.yz||[]).join(' ')+' '+(k.d||'')))}
+/* 16. tur (kullanıcı kararı): İbn Teymiyye'nin eserleri alınmaz; yalnız ad/müellifte bakılır (İbnü'l-Kayyim kitaplarının açıklamasında hocası olarak geçer) */
+function yasakli(k){return /ابن تيميه|العقيده الواسطيه|الحمويه|التدمريه|العبوديه/.test(normA(k.t+' '+(k.y||[]).join(' ')))||YASAK.test(normA(k.t+' '+(k.y||[]).join(' ')+' '+(k.yz||[]).join(' ')+' '+(k.d||'')))}
 /* IslamHouse kitabını izin listesine göre süz: şerh/ders hiç alınmaz; klasik metinse adı, müellifi ve rafı düzeltilir */
 function secIH(L){var en={},out=[];L.forEach(function(k){var t=normA(k.t),m=null;if(yasakli(k))return;for(var i=0;i<IZIN.length;i++)if(IZIN[i].re.test(t)){m=i;break}
   if(m==null)return;if(!IZIN[m].s&&(k.serh||/شرح|تعليق|حاشي|دروس|تقرير|(^|\s)فوائد|توضيح|تيسير|مجالس|مجلس|اسئله|فتاوي|محاضر/.test(t)))return;var z=IZIN[m];k.tr=z.tr;k.yz=k.y;k.y=z.y?[z.y]:[];k.r=[z.r];k.d='';
@@ -157,7 +153,7 @@ var P=$('#skp'),A=sesKur($('#skA')),cal=null,uyku=null,uykuSon=false,tekrar=fals
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=13,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=14,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -173,6 +169,20 @@ function arsivKitap(a){return getJ(IA+'metadata/'+a.ia).then(function(m){var md=
  var ac=String(ilk(md.description)||'').replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/gi,' ').replace(/\s+/g,' ').trim();if(ac.length>420)ac=ac.slice(0,400).replace(/\s\S*$/,'')+'…';
  return{id:'ia-'+a.ia,ia:a.ia,kay:'ia',dil:a.dil||'en',t:a.t||String(ilk(md.title)||a.ia).replace(/^LibriVox recording of\s*/i,''),tr:a.tr||'',y:a.y||[].concat(md.creator||[]).map(String),d:ac,r:a.r.slice(),serh:false,o:a.dil==='ar'?3:2,z:0,
   p:F.map(function(f){return{d:String(f.title||f.name.replace(/_64kb\.mp3$/i,'')).trim(),u:IA+'download/'+a.ia+'/'+encodeURIComponent(f.name),s:+f.size||0}}),pdf:null}}).catch(function(){return null})}
+/* 16. tur: archive.org'daki Arapça klasik okumalar (data/sesli/ia-ar.json). Katalogda yalnız ad/süre; bölümler kitap ilk açılınca
+   archive.org/metadata'dan okunur (yalnız özgün mp3'ler, doğal sıra; 'f' varsa o sıra). Telegram'daki dosyalar açık adresle çalınamadığı için bu yol seçildi. */
+function iaAr(){return getJ('data/sesli/ia-ar.json?v='+KSURUM).then(function(j){return(j.kitaplar||[]).map(function(e){
+  return{id:'ia-'+e.ia.split('|')[0],ia:e.ia,iaar:1,f:e.f,kay:'ia',dil:'ar',lz:1,t:e.t,tr:e.tr||'',y:[e.y],d:'',r:e.r.split(','),serh:false,o:2,z:0,n:e.n,sn:e.sn,p:[{d:'',u:'',s:0}],pdf:null}})}).catch(function(){return[]})}
+function sure(v){v=String(v||'');return Math.round(v.indexOf(':')>=0?v.split(':').reduce(function(a,x){return a*60+(+x||0)},0):+v||0)}
+function rakam(s){return String(s).replace(/[٠-٩]/g,function(d){return'٠١٢٣٤٥٦٧٨٩'.indexOf(d)})}
+function iaArHazir(k){var ids=k.ia.split('|');return Promise.all(ids.map(function(id){return getJ(IA+'metadata/'+id).then(function(m){
+   var F=(m.files||[]).filter(function(f){return /\.mp3$/i.test(f.name||'')&&f.source==='original'&&!/before-patch/i.test(f.name)});
+   if(k.f){var o={};k.f.forEach(function(n,i){o[n]=i+1});F.sort(function(a,b){return(o[a.name]||999)-(o[b.name]||999)})}
+   else F.sort(function(a,b){var x=+(rakam(a.name).match(/\d+/)||[0])[0],y=+(rakam(b.name).match(/\d+/)||[0])[0];return x-y||(a.name<b.name?-1:1)});
+   return F.map(function(f){var d=String(f.title||f.name).replace(/\.mp3$/i,'');if(d.indexOf('»')>=0)d=d.split('»').pop();d=d.replace(/_/g,' ').replace(/\(\s*\d+kbps\s*\)/i,'').replace(/\s+/g,' ').trim();
+    return{d:d,u:IA+'download/'+id+'/'+encodeURIComponent(f.name),s:+f.size||0,sn:sure(f.length)}})}).catch(function(){return[]})})).then(function(L){
+   var P=[].concat.apply([],L);if(P.length>2){var on=P.reduce(function(a,p){var i=0;while(i<a.length&&a[i]===p.d[i])i++;return a.slice(0,i)},P[0].d),c=Math.max(on.lastIndexOf(' '),on.lastIndexOf('-'));if(c>5)P.forEach(function(p){p.d=p.d.slice(c+1).replace(/^[\s،,:_-]+/,'')||p.d})}
+   if(P.length){if(P.length===1)P[0].d=k.t;k.p=P;delete k.lz}delete k._h;return k})}
 /* data/sesli/librivox.json: ~1000 LibriVox kitabı. Katalogda yalnız ad/müellif durur (istek atılmaz);
    bölümler kitap ilk açıldığında archive.org/metadata'dan okunur (hazir). */
 function librivox(){return getJ('data/sesli/librivox.json?v='+KSURUM).then(function(j){return(j.kitaplar||[]).map(function(e){
@@ -188,9 +198,9 @@ function youtube(){return getJ('data/sesli/youtube.json?v='+KSURUM).then(functio
   return{id:'yt-'+e.yt,yt:e.yt,kay:'yt',dil:e.dil,lz:1,t:e.t,tr:e.tr||'',y:[e.y],yz:e.kanal?[e.kanal]:[],kanal:e.kanal||'',kurl:e.kurl||'',n:e.n,sn:e.sn,d:'',r:e.r.split(','),serh:false,o:tk?3:2,z:0,p:[{d:'',u:'',s:0}],pdf:null}})}).catch(function(){return[]})}
 function ytHazir(k){return getJ('data/sesli/yt/'+k.yt+'.json?v='+KSURUM).then(function(L){if(L&&L.length){k.p=L.map(function(v){return{d:v[1],u:'yt:'+v[0],s:0,sn:v[2]}});delete k.lz}delete k._h;return k}).catch(function(){delete k._h;return k})}
 function saat(sn){sn=+sn||0;var s=Math.floor(sn/3600),d=Math.round(sn%3600/60);return s?s+' sa'+(d?' '+d+' dk':''):d+' dk'}
-function boy(k){return k.kay==='yt'?saat(k.sn||k.p.reduce(function(a,p){return a+(p.sn||0)},0)):mb(k.p.reduce(function(a,p){return a+(p.s||0)},0))}
+function boy(k){return(k.kay==='yt'||k.iaar)?saat(k.sn||k.p.reduce(function(a,p){return a+(p.sn||0)},0)):mb(k.p.reduce(function(a,p){return a+(p.s||0)},0))}
 function ltr(k){return k.dil==='en'||k.dil==='tr'}
-function hazir(k){if(!k||!k.lz)return Promise.resolve(k);if(k._h)return k._h;if(k.kay==='yt'){k._h=ytHazir(k);return k._h}
+function hazir(k){if(!k||!k.lz)return Promise.resolve(k);if(k._h)return k._h;if(k.kay==='yt'){k._h=ytHazir(k);return k._h}if(k.iaar){k._h=iaArHazir(k);return k._h}
  k._h=arsivKitap({ia:k.ia,r:k.r,t:k.t,y:k.y,tr:k.tr,dil:k.dil}).then(function(x){delete k._h;if(x){k.p=x.p;k.d=x.d;delete k.lz}return k});return k._h}
 function arsiv(){return getJ('data/sesli/arsiv.json?v='+KSURUM).then(function(j){return Promise.all((j.kitaplar||[]).map(arsivKitap))}).then(function(L){return L.filter(Boolean)}).catch(function(){return[]})}
 /* IslamHouse'ta raf kategorilerinde olmayan klasik okumalar (İbn Kesîr ve Beğavî tefsir serileri, Sahâbe tabloları, Buhârî/Müslim okumaları…):
@@ -199,7 +209,7 @@ function ekler(L,say){var out=[],i=0;
   function bir(){if(i>=L.length)return Promise.resolve();var e=L[i++];return getJ(API+'get-item/'+e[0]+'/ar/json').then(function(x){var k=donustur(x,e[1]);if(k)out.push(k)}).catch(function(){}).then(function(){say();return bir()})}
   var w=[];for(var n=0;n<8;n++)w.push(bir());return Promise.all(w).then(function(){return out})}
 function insa(ilerle){var K={},bitti=0,top=KATEG.length+1;function say(){bitti++;if(ilerle)ilerle(bitti,top)}
- var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=Promise.all([arsiv(),librivox(),turkce(),youtube()]).then(function(X){var g={};X[0].forEach(function(k){g[k.ia]=1});return X[0].concat(X[1].filter(function(k){return!g[k.ia]}),X[2],X[3])}),ekP=getJ('data/sesli/ih-ek.json?v='+KSURUM).then(function(j){var L=j.kitaplar||[];top+=L.length-1;return ekler(L,say)}).catch(function(){say();return[]});
+ var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=Promise.all([arsiv(),librivox(),turkce(),youtube(),iaAr()]).then(function(X){var g={};X[0].forEach(function(k){g[k.ia]=1});return X[0].concat(X[1].filter(function(k){return!g[k.ia]}),X[2],X[3],X[4])}),ekP=getJ('data/sesli/ih-ek.json?v='+KSURUM).then(function(j){var L=j.kitaplar||[];top+=L.length-1;return ekler(L,say)}).catch(function(){say();return[]});
  return Promise.all(KATEG.map(function(c){var url=function(p){return API+'get-category-items/'+c[0]+'/audios/ar/ar/'+p+'/50/json'};
   return getJ(url(1)).then(function(j){var n=+((j.links||{}).pages_number)||1,ps=[Promise.resolve(j)];top+=n-1;if(ilerle)ilerle(bitti,top);
    for(var i=2;i<=n;i++)ps.push(getJ(url(i)).then(function(x){say();return x}).catch(function(){say();return{}}));say();return Promise.all(ps)})
@@ -416,7 +426,7 @@ $('#skSira').onclick=function(){menu('<h4>Sırala</h4><div class="sec">'+Object.
 var qT;$('#skQ').oninput=function(){var v=this.value;clearTimeout(qT);qT=setTimeout(function(){q=v.trim();goster=60;if(sek==='kitaplik'||sek==='isaret')sek='kitap';ciz()},250)};
 function ytKaynak(){if(!KAT)return'';var M={};KAT.kitaplar.forEach(function(k){if(k.kay==='yt'&&k.kanal){var m=M[k.kanal]=M[k.kanal]||{u:k.kurl,n:0};m.n++}});var A_=Object.keys(M).sort(function(a,b){return M[b].n-M[a].n});if(!A_.length)return'';
  return'<p style="line-height:1.6;margin:0 0 6px"><b>YouTube</b> kitapları (kitap sayfasında kırmızı YouTube işaretiyle): sesi indirilmez, uygulamanın içindeki YouTube oynatıcısında kanalın kendi videosundan çalar; oynatıcı açık kalmalıdır ve ekran kapanınca durur. Okuyan kanallar:</p><ul class="sk-ytl">'+A_.map(function(a){return'<li><a href="'+esc(M[a].u||'https://www.youtube.com')+'" target="_blank" rel="noopener" dir="auto">'+esc(a)+'</a> <small>'+M[a].n+' kitap</small></li>'}).join('')+'</ul>'}
-$('#skBilgi').onclick=function(){menu('<h4>Sesli Kitaplık hakkında</h4><p style="line-height:1.6;margin:0 0 8px">Klasik ilmî metinlerin (mütûn) okumaları ve kamu malı klasikler. Yalnız Ehl-i Sünnet’in ortak kabul ettiği klasik eserler alınır; Vehhâbî/Selefî müelliflerin kitapları ve bu çevrenin şerh ve dersleri kitaplıkta yoktur. Kaynaklar: <b>IslamHouse.com</b>’un herkese açık arşivi ve <b>LibriVox</b>’un gönüllü okumaları (Internet Archive’da, telifsiz). el-Mihrâb dosyaları kopyalamaz, doğrudan kaynağından çalar: Arapça kitaplar IslamHouse’tan, İngilizce kitaplar LibriVox / Internet Archive’dan gelir.</p>'+ytKaynak()+'<p style="line-height:1.6;margin:0 0 8px">Kitaplar kendi bölümlerinde de var: İhtisas’ta Tefsir, Fıkıh, Hadis ve Akaid; Medrese’de sesli mütûn; Diller’de Arapça ve İngilizce sesli kitaplar.</p><p style="line-height:1.6;margin:0 0 8px">📖 işaretli kitapların metni de vardır: “Metinle dinle” ile kitap açılır, ses altta çalmaya devam eder.</p><p style="line-height:1.6;margin:0;color:var(--muted);font-size:14px">Kaldığın yer, kaydettiğin kitaplar ve işaretlerin yalnız bu cihazda saklanır.'+(KAT?' Katalog: '+esc(KAT.guncelleme)+'.':'')+'</p><div class="sec" style="margin-top:12px"><button class="on" data-v>Tamam</button></div>',function(m){$('[data-v]',m).onclick=m.kapa})};
+$('#skBilgi').onclick=function(){menu('<h4>Sesli Kitaplık hakkında</h4><p style="line-height:1.6;margin:0 0 8px">Klasik ilmî metinlerin (mütûn) okumaları ve kamu malı klasikler. Yalnız Ehl-i Sünnet’in ortak kabul ettiği klasik eserler alınır; Vehhâbî/Selefî müelliflerin kitapları ve bu çevrenin şerh ve dersleri kitaplıkta yoktur. Kaynaklar: <b>IslamHouse.com</b>’un herkese açık arşivi ve <b>LibriVox</b>’un gönüllü okumaları (Internet Archive’da, telifsiz). el-Mihrâb dosyaları kopyalamaz, doğrudan kaynağından çalar: Arapça kitaplar IslamHouse’tan, İngilizce kitaplar LibriVox / Internet Archive’dan gelir. Bazı Arapça klasik okumalar (Behcetü’l-Mecâlis, Umdetü’l-Fıkh, Makâmât-ı Hemedânî vb.) de <b>Internet Archive</b>’daki gönüllü yüklemelerden çalınır.</p>'+ytKaynak()+'<p style="line-height:1.6;margin:0 0 8px">Kitaplar kendi bölümlerinde de var: İhtisas’ta Tefsir, Fıkıh, Hadis ve Akaid; Medrese’de sesli mütûn; Diller’de Arapça ve İngilizce sesli kitaplar.</p><p style="line-height:1.6;margin:0 0 8px">📖 işaretli kitapların metni de vardır: “Metinle dinle” ile kitap açılır, ses altta çalmaya devam eder.</p><p style="line-height:1.6;margin:0;color:var(--muted);font-size:14px">Kaldığın yer, kaydettiğin kitaplar ve işaretlerin yalnız bu cihazda saklanır.'+(KAT?' Katalog: '+esc(KAT.guncelleme)+'.':'')+'</p><div class="sec" style="margin-top:12px"><button class="on" data-v>Tamam</button></div>',function(m){$('[data-v]',m).onclick=m.kapa})};
 if(B){document.addEventListener('DOMContentLoaded',function(){var g=$('.sk-hd .geri');if(g)g.setAttribute('href',B.geri)});$('#skBas').textContent=B.ad;$('#skAlt').textContent=B.ust+' · Sesli Kitaplık';document.title=B.ad+' — el-Mihrâb'}
 yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.id]=k});
  /* bölüm düğmeleri için kitap sayıları (şerhsiz) */
