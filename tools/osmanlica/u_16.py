@@ -118,7 +118,7 @@ sorular=Q("""
 علی تخته‌یه هانكی مصدری یازدی؟|Ali tahtaya hangi mastarı yazdı?|«اوقومق»|«یازمق»|«كچمك»
 حسن نیچون سؤالی ایشیتمدی؟|Hasan niçin suali işitmedi?|قونوشیوردی|اویویوردی|صنفده دكلدی
 «ـمه» اكی نه بیلدیریر؟|«-me» eki ne bildirir?|اولومسزلق|مسلك|چوقلق
-تنفسده علی ایله حسن نه یاپدیلر؟|Teneffüste Ali ile Hasan ne yaptılar?|آغاجلری صایدیلر|كتاب اوقودیلر|ایوه كیتدیلر
-زیل چالنجه نه اولدی؟|Zil çalınca ne oldu?|هپسی صنفه قوشدی|هپسی ایوه كیتدی|هیچ كیمسه كلمدی"""),
+تنفسده علی ایله حسن نه یاپدیلر؟|Teneffüste Ali ile Hasan ne yaptılar?|آغاجلری صایدیلر|كتاب اوقودیلر|اوه كیتدیلر
+زیل چالنجه نه اولدی؟|Zil çalınca ne oldu?|هپسی صنفه قوشدی|هپسی اوه كیتدی|هیچ كیمسه كلمدی"""),
 ozet=dict(tr="Yaz tatilinden sonra Ali mektebe döndü; Hoca Efendi mastar ve olumsuzluk kaidesini anlattı, Ali tahtaya «okumak» yazdı.",parca="علی تخته‌یه قالقدی و «اوقومق» یازدی.".split(),sahte=["صیره‌یه","اوقودی"])))
 yaz(U)

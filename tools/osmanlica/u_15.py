@@ -109,7 +109,7 @@ hikaye=dict(baslik="محله‌نڭ اصنافی",baslikTr="Mahallenin Esnafı",
 اكمكجی صیجاق اكمكلری قویدی. علی اكمكلرڭ پاره‌سنی اودیدی. اكمكجی: «عقللی چوجوق!» دیه بر یاغلی چورك ده ویردی.|Ekmekçi sıcak ekmekleri koydu. Ali ekmeklerin parasını ödedi. Ekmekçi: «Akıllı çocuk!» diye bir yağlı çörek de verdi.
 صوكره دمیرجینڭ دكاننه اوغرادی. دمیرجی ایله ایكی ایشجیسی آتش باشنده ایدی. اللری كیرلی، یوزلری قاپ قره ایدی.|Sonra demircinin dükkânına uğradı. Demirci ile iki işçisi ateş başında idi. Elleri kirli, yüzleri kap kara idi.
 دمیرجینڭ كوزلكی قیریلمشدی. علی: «بابامڭ دكاننده اسكی بر كوزلك وار» دیدی. بالقجی ده یاندن كچیوردی: «بو كون بالق چوق!» دیه باغیریوردی.|Demircinin gözlüğü kırılmıştı. Ali: «Babamın dükkânında eski bir gözlük var» dedi. Balıkçı da yandan geçiyordu: «Bu gün balık çok!» diye bağırıyordu.
-علی ایوه دونونجه آناسنه هر شیئی آڭلاتدی. آنا كولدی: «او بر كتابجی دكانیدر، كوزلكجی دكل!» دیدی. علی باباسنه كوزلكی صوردی.|Ali eve dönünce anasına her şeyi anlattı. Ana güldü: «O bir kitapçı dükkânıdır, gözlükçü değil!» dedi. Ali babasına gözlüğü sordu.
+علی اوه دونونجه آناسنه هر شیئی آڭلاتدی. آنا كولدی: «او بر كتابجی دكانیدر، كوزلكجی دكل!» دیدی. علی باباسنه كوزلكی صوردی.|Ali eve dönünce anasına her şeyi anlattı. Ana güldü: «O bir kitapçı dükkânıdır, gözlükçü değil!» dedi. Ali babasına gözlüğü sordu.
 بابا اسكی كوزلكی بولدی و دمیرجییه كوندردی. دمیرجی چوق سویندی. آقشام قاپیجی بر طوزلق كتیردی: «دمیرجیدن، پاره‌سز! قیمتلی بر هدیه» دیدی.|Baba eski gözlüğü buldu ve demirciye gönderdi. Demirci çok sevindi. Akşam kapıcı bir tuzluk getirdi: «Demirciden, parasız! Kıymetli bir hediye» dedi."""),
 sorular=Q("""
 آنا علییی نره‌یه كوندردی؟|Ana Ali'yi nereye gönderdi?|اكمكجییه|بالقجییه|مكتبه
