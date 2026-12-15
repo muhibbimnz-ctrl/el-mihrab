@@ -157,7 +157,7 @@ var P=$('#skp'),A=sesKur($('#skA')),cal=null,uyku=null,uykuSon=false,tekrar=fals
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=10,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=11,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -223,11 +223,15 @@ function onbellek(){try{return caches.open(CK).then(function(c){return c.match(C
 function sakla(j){try{caches.open(CK).then(function(c){return c.put(CU,new Response(JSON.stringify(j),{headers:{'Content-Type':'application/json'}}))}).catch(function(){})}catch(e){}return j}
 function yukle(){return onbellek().then(function(c){
  if(c){if(Date.now()-c.zaman>3*864e5)insa().then(sakla).catch(function(){});return c}
- var ic=$('#skIc'),SV='<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l11 23 25-6-6 25 23 11-23 11 6 25-25-6-11 23-11-23-25 6 6-25L4 61l23-11-6-25 25 6z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="50" cy="50" r="17" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
-  IP=['Tefsir, hadis, fıkıh ve nahiv okumaları raflara diziliyor…','Klasik mütûn: Tahâviyye, Âcurrûmiyye, Kudûrî, Cezeriyye…','Kaldığın yer her kitapta ayrı saklanır.','📖 işaretli kitapları metniyle birlikte dinleyebilirsin.','Bu hazırlık bir kez yapılır; sonra kitaplık hemen açılır.'],ipN=0,
-  kart='<div class="sk-ilk"><span class="yz2">'+SV+'</span><div class="yz">'+SV+'</div><div class="ar">المكتبة الصوتية</div><b>Kitaplık hazırlanıyor</b><div class="cb"><i></i></div><div class="yt"><span data-y>%0</span><span>ilk açılış</span></div><div class="ip" data-ip>'+IP[0]+'</div></div>';
- ic.innerHTML=kart;var ipT=setInterval(function(){var e=$('[data-ip]',ic);if(!e){clearInterval(ipT);return}e.style.opacity=0;setTimeout(function(){ipN=(ipN+1)%IP.length;e.textContent=IP[ipN];e.style.opacity=1},400)},3200);
- function ilerle(a,b){var y=Math.min(99,Math.round(100*a/Math.max(1,b))),c=$('.sk-ilk .cb i',ic),t=$('[data-y]',ic);if(c)c.style.width=Math.max(4,y)+'%';if(t)t.textContent='%'+y}
+ var ic=$('#skIc'),
+  /* ilk kurulum: yükleme çubuğu yok; salavat ve okumaya teşvik eden âyetler sırayla gelir (kaynakları altta yazılı) */
+  SZ=[{ar:'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ',tr:"Allah'ım! Muhammed'e ve Muhammed'in âline, İbrâhim'in âline rahmet ettiğin gibi rahmet eyle; şüphesiz sen övülmeye lâyıksın, şanı yücesin. Allah'ım! Muhammed'e ve Muhammed'in âline, İbrâhim'in âline bereket verdiğin gibi bereket ver; şüphesiz sen övülmeye lâyıksın, şanı yücesin.",k:'Buhârî, 6357 (Ka‘b b. Ucre)'},
+   {ar:'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ',tr:'Yaratan Rabbinin adıyla oku!',k:'Alak, 96/1'},
+   {ar:'وَقُل رَّبِّ زِدْنِي عِلْمًا',tr:'Ve de ki: Rabbim, ilmimi artır.',k:'Tâhâ, 20/114'}],ipN=0;
+ function sz(i){var x=SZ[i];return'<div class="ar" lang="ar">'+x.ar+'</div><p class="m">'+x.tr+'</p><small class="k">'+x.k+'</small>'}
+ ic.innerHTML='<div class="sk-ilk"><div class="sz" data-sz>'+sz(0)+'</div></div>';
+ var ipT=setInterval(function(){var e=$('[data-sz]',ic);if(!e){clearInterval(ipT);return}e.style.opacity=0;setTimeout(function(){ipN=(ipN+1)%SZ.length;e.innerHTML=sz(ipN);e.style.opacity=1},600)},9000);
+ function ilerle(){}
  ilerle(0,1);return insa(ilerle).then(function(j){clearInterval(ipT);return sakla(j)})})}
 
 /* ---------- yardımcılar ---------- */
@@ -294,7 +298,7 @@ function sekGec(s){sek=s;q='';goster=60;var i=$('#skQ');i.value='';i.placeholder
 /* ---------- kitap sayfası ---------- */
 function detay(k){if(k&&k.lz){toast('Bölümler yükleniyor…');hazir(k).then(function(){if(k.lz)toast('Bölümler alınamadı; internet bağlantısını kontrol edin.');else detay(k)});return}if(!k)return;var st=S.k[k.id]||{},w=document.createElement('div');w.className='sk-sh';
  var fav=S.fav.indexOf(k.id)>=0;
- w.innerHTML='<div class="sk-shi"><button class="sk-kpt" data-x aria-label="Kapat">✕</button><div style="clear:both"></div><div class="sk-det">'+kapak(k)+'<div style="flex:1;min-width:0"><h3'+(ltr(k)?' dir="ltr" style="text-align:left;font-family:var(--disp)"':'')+'>'+esc(k.t)+'</h3>'+(k.tr?'<div class="bil" style="margin-top:2px;font-weight:600;color:var(--ink2)">'+esc(k.tr)+'</div>':'')+'<div class="yz"'+(ltr(k)?' dir="ltr" style="text-align:left;font-family:inherit"':'')+'>'+esc(k.y.join(ltr(k)?', ':'، '))+'</div><div class="bil">'+k.r.map(rafAd).join(' · ')+' · '+k.p.length+' bölüm · '+boy(k)+'</div>'+(k.kay==='yt'?'<a class="sk-ytk" href="'+esc(k.kurl||('https://www.youtube.com/playlist?list='+k.yt))+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#e62117"/><path d="M10 9v6l5-3z" fill="#fff"/></svg>YouTube · '+esc(k.kanal||'kanal')+'</a>':'')+'</div></div>'+
+ w.innerHTML='<div class="sk-shi"><button class="sk-kpt" data-x aria-label="Kapat">✕</button><div style="clear:both"></div><div class="sk-det">'+kapak(k)+'<div style="flex:1;min-width:0"><h3'+(ltr(k)?' dir="ltr" style="text-align:left;font-family:var(--disp)"':'')+'>'+esc(k.t)+'</h3>'+(k.tr?'<div class="bil" style="margin-top:2px;font-weight:600;color:var(--ink2)">'+esc(k.tr)+'</div>':'')+'<div class="yz"'+(ltr(k)?' dir="ltr" style="text-align:left;font-family:inherit"':'')+'>'+esc(k.y.join(ltr(k)?', ':'، '))+'</div><div class="bil">'+k.r.map(rafAd).join(' · ')+' · '+k.p.length+' bölüm · '+boy(k)+'</div>'+(k.kay==='yt'?'<span class="sk-ytk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#e62117"/><path d="M10 9v6l5-3z" fill="#fff"/></svg>YouTube · '+esc(k.kanal||'kanal')+'</span>':'')+'</div></div>'+
   (k.d?'<div class="sk-ac" dir="auto"'+(ltr(k)?' style="text-align:left;font-family:inherit;font-size:15px"':' lang="ar"')+'>'+esc(k.d)+'</div>':'')+
   '<div class="sk-bt"><button class="a" data-dinle>▶ '+(st.son?'Kaldığın yerden: '+(k.p.length>1?(st.p+1)+'. bölüm, ':'')+sure(st.t):'Dinle')+'</button>'+(k.pdf?'<button class="a" data-metin style="background:var(--gold)">📖 Metinle dinle</button>':'')+'<button class="b'+(fav?' on':'')+'" data-fav>'+(fav?'♥ Kayıtlı':'♡ Kaydet')+'</button></div>'+
   (k.pdf?'<p style="font-size:13px;color:var(--muted);margin:4px 0">“Metinle dinle” kitabın PDF’ini ('+(mb(k.pdf.s)||'boyutu bilinmiyor')+') bir kez indirir; sonra internetsiz de açılır. Ses altta çalmaya devam eder, sayfayı sen çevirirsin.</p>':'')+
@@ -320,7 +324,7 @@ function sesKur(AE){
  function zaman(){clearInterval(tik);tik=setInterval(function(){if(mod==='y'&&durum===1)yay('timeupdate')},500)}
  function baslat(){bekle=null;if(mod!=='y')return;var id=vid;kutu(true);apiYukle().then(function(){if(mod!=='y'||id!==vid)return;
    var o={videoId:id,startSeconds:Math.floor(bas||0)};
-   if(!yt){yt=new YT.Player('skYTp',{width:'100%',height:'100%',videoId:id,playerVars:{playsinline:1,rel:0,start:Math.floor(bas||0),origin:location.origin},events:{
+   if(!yt){yt=new YT.Player('skYTp',{width:'100%',height:'100%',videoId:id,playerVars:{playsinline:1,rel:0,controls:0,disablekb:1,fs:0,iv_load_policy:3,modestbranding:1,start:Math.floor(bas||0),origin:location.origin},events:{
      onReady:function(){try{yt.setPlaybackRate(hiz)}catch(e){}if(oyna)yt.playVideo()},
      onStateChange:function(e){durum=e.data;if(e.data===1){basladi=true;try{yt.setPlaybackRate(hiz)}catch(x){}yay('play');yay('playing');zaman()}else if(e.data===2)yay('pause');else if(e.data===0){yay('pause');yay('ended')}else if(e.data===3)yay('waiting')},
      onError:function(){oyna=false;durum=-1;yay('error');yay('pause')}}})}
