@@ -21,7 +21,7 @@ def d(a,b):
 d("var KEY='ing.v1'","var KEY='ingk.v1'");d("S.og=S.og||{};","S.og=S.og||{};S.zor=S.zor||{};")
 a=ust.index('function toplamGorev');b=ust.index('function ilerleme');ust=ust[:a]+ust[b:]
 d("if(b)sekme(+b.dataset.s,true)","if(b)sekme(+b.dataset.s)")
-govde="""<header><div class="ic"><div class="r1"><div class="mrk"><a class="geri" href="diller.html#ingilizce" aria-label="Geri">‹</a><div class="logo d">4K</div><div><h1 class="d">İngilizce 4000 Kelime <span class="rozet">A1</span></h1><p>Hikâye ve diyaloglarla A1’den C1’e 4000 kelime</p></div></div><div class="dug" id="dug"></div></div>
+govde="""<header><div class="ic"><div class="r1"><div class="mrk"><a class="geri" href="diller.html#ingilizce" aria-label="Geri">‹</a><div class="logo d">4K</div><div><h1 class="d">İngilizce 4000 Kelime <span class="rozet" id="svR">A1</span></h1><p>Hikâye ve diyaloglarla A1’den C1’e 4000 kelime</p></div></div><div class="dug" id="dug"></div></div>
 <button type="button" class="unS" data-har><span id="unA">Üniteler</span><b>☰ Ünite seç</b></button>
 <div class="r2"><span>Ünite ilerlemesi:</span><div class="bar"><i id="bar"></i></div><span id="yuz">0%</span></div></div></header>
 <nav class="sek" id="sek"><div class="ib"><button data-s="1">1. 20 Kelime</button><button data-s="2">2. Kalıplar &amp; Alıştırma</button><button data-s="3">3. Diyaloglar</button><button data-s="4">4. Hikâye &amp; Okuma</button><button data-s="5">5. Test &amp; Tekrar</button></div></nav>

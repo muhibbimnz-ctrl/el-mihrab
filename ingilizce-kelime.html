@@ -284,7 +284,7 @@ html[data-okt=gece]{color-scheme:dark;--bg:#0E1524;--kart:#141D30;--ink:#E4E9F4;
 </style>
 </head>
 <body>
-<header><div class="ic"><div class="r1"><div class="mrk"><a class="geri" href="diller.html#ingilizce" aria-label="Geri">‹</a><div class="logo d">4K</div><div><h1 class="d">İngilizce 4000 Kelime <span class="rozet">A1</span></h1><p>Hikâye ve diyaloglarla A1’den C1’e 4000 kelime</p></div></div><div class="dug" id="dug"></div></div>
+<header><div class="ic"><div class="r1"><div class="mrk"><a class="geri" href="diller.html#ingilizce" aria-label="Geri">‹</a><div class="logo d">4K</div><div><h1 class="d">İngilizce 4000 Kelime <span class="rozet" id="svR">A1</span></h1><p>Hikâye ve diyaloglarla A1’den C1’e 4000 kelime</p></div></div><div class="dug" id="dug"></div></div>
 <button type="button" class="unS" data-har><span id="unA">Üniteler</span><b>☰ Ünite seç</b></button>
 <div class="r2"><span>Ünite ilerlemesi:</span><div class="bar"><i id="bar"></i></div><span id="yuz">0%</span></div></div></header>
 <nav class="sek" id="sek"><div class="ib"><button data-s="1">1. 20 Kelime</button><button data-s="2">2. Kalıplar &amp; Alıştırma</button><button data-s="3">3. Diyaloglar</button><button data-s="4">4. Hikâye &amp; Okuma</button><button data-s="5">5. Test &amp; Tekrar</button></div></nav>
@@ -337,19 +337,26 @@ $('#sek').onclick=function(e){var b=e.target.closest('button');if(b)sekme(+b.dat
 /* ---------- Kelime serisi: sekmeler ---------- */
 function toplamGorev(){return U.kelimeler.length*2+U.kullanim.length+(U.durum||[]).length+U.bosluk.length+U.esle.length+U.hikaye.sorular.length+U.bilgi.sorular.length+U.kur.length}
 function yanlis(i){var L=S.zor[UID]||(S.zor[UID]=[]);if(L.indexOf(i)<0){L.push(i);kaydet()}}
-var SV=[['A1',30,600,'Günlük temel kelimeler, kısa ve kolay cümleler'],['A2',40,800,'Hazırlanacak'],['B1',50,1000,'Hazırlanacak'],['B2',50,1000,'Hazırlanacak'],['C1',30,600,'Hazırlanacak']];
-function haritaAc(){var sv='<div class="bslk2">200 ünite · 4000 kelime</div><div class="sv">'+SV.map(function(s,i){return'<div class="'+(i?'':'on')+'"><b>'+s[0]+' • '+s[1]+' ünite, '+s[2]+' kelime</b><p>'+s[3]+'</p></div>'}).join('')+'</div>',h='',al='';
- H.forEach(function(x){if(x.alan!==al){al=x.alan;h+='<div class="bslk2" style="color:var(--ind)">'+esc(al)+'</div>'}var bt=(S.d[x.id]||{})._bitti,ak=x.id===UID;
+var SV=[['A1',30,600,'Günlük temel kelimeler, kısa ve kolay cümleler'],['A2',40,800,'Geçmiş zamanlı, daha uzun hikâyeler'],['B1',50,1000,'Hazırlanacak'],['B2',50,1000,'Hazırlanacak'],['C1',30,600,'Hazırlanacak']];
+function hBul(id){return H.filter(function(y){return y.id===id})[0]}
+function sevAd(){var x=hBul(UID);return x?x.seviye:'A1'}
+/* Ünite seçici: seviye düğmeleri üstte, altında yalnız seçili seviyenin üniteleri */
+function haritaAc(sv){if(typeof sv!=='string')sv=sevAd();var h='',al='',L=H.filter(function(x){return x.seviye===sv}),top=SV.filter(function(s){return s[0]===sv})[0][1];
+ var dg='<div class="sv">'+SV.map(function(s){var U1=H.filter(function(x){return x.seviye===s[0]}),ac=U1.filter(function(x){return x.hazir}).length,bt=U1.filter(function(x){return(S.d[x.id]||{})._bitti}).length;
+  return U1.length?'<button type="button" class="svb'+(s[0]===sv?' on':'')+'" data-sv="'+s[0]+'" aria-pressed="'+(s[0]===sv)+'">'+(bt?'<span class="sy">✓ '+bt+'</span>':'')+'<b>'+s[0]+' • '+s[1]+' ünite, '+s[2]+' kelime</b><p>'+s[3]+(ac<s[1]?' · '+ac+' ünite açık':'')+'</p></button>':'<div><b>'+s[0]+' • '+s[1]+' ünite, '+s[2]+' kelime</b><p>'+s[3]+'</p></div>'}).join('')+'</div>';
+ L.forEach(function(x){if(sv==='A1'&&x.alan!==al){al=x.alan;h+='<div class="bslk2" style="color:var(--ind)">'+esc(al)+'</div>'}var bt=(S.d[x.id]||{})._bitti,ak=x.id===UID;
   h+='<button class="ul '+(ak?'ak':x.hazir?'ac':'hz')+'" data-u="'+x.id+'"><span><b>'+(bt?'<span class="tik">✓</span>':'')+'Ünite '+x.no+': '+esc(x.tr||x.ad)+'</b><p>'+esc(x.ad)+' · '+esc(x.kel)+'</p></span><span class="d2">'+(ak?'Aktif':bt?'Bitti ✓':x.hazir?'Açık':'Hazırlanıyor')+'</span></button>'});
- pencere('<div class="bol">Kelime serisi haritası</div><h3 class="d" style="margin:2px 0 0">A1’den C1’e 4000 kelime</h3>',h+sv);
- $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=H.filter(function(y){return y.id===b.dataset.u})[0];if(!x.hazir){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}})}
+ if(L.length<top)h+='<p class="ack" style="margin-top:10px">'+(L.length+1)+'–'+top+'. üniteler sonra eklenecek.</p>';
+ pencere('<div class="bol">Kelime serisi haritası</div><h3 class="d" style="margin:2px 0 0">A1’den C1’e 4000 kelime</h3>',dg+'<div class="bslk2">'+sv+' üniteleri</div>'+h);
+ $$('#penI [data-sv]').forEach(function(b){b.onclick=function(){haritaAc(b.dataset.sv)}});
+ $$('#penI [data-u]').forEach(function(b){b.onclick=function(){var x=hBul(b.dataset.u);if(!x.hazir){toast('Bu ünite hazırlanıyor');return}kapat();yukle(x.id,1)}})}
 function yukle(id,sek){dur();var x=H.filter(function(y){return y.id===id&&y.hazir})[0]||H[0];id=x.id;m.innerHTML='<div class="yuk">Yükleniyor…</div>';
  fetch('data/ingilizce-kelime/'+id+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){U=d;UID=id;S.son=id;FIL='t';kaydet();history.replaceState(null,'','#'+id);ilerleme();sekme(sek||S.sek||1)}).catch(function(){m.innerHTML='<div class="yuk">Ünite açılamadı. Bağlantını kontrol edip sayfayı yenile.</div>'})}
 function trAd(){var x=H.filter(function(y){return y.id===UID})[0];return x&&x.tr||U.ad}
-function uBas(){var b=DilDers.bitti(S,UID);$('#unA').textContent='A1 · Ünite '+U.no+': '+trAd();return '<div class="kart ub"><div><span class="etk">Seviye A1 • Ünite '+U.no+'</span><br><span class="kon" style="margin:0">Hikâye: '+esc(U.hikaye.alan)+' · Metin: '+esc(U.bilgi.alan)+'</span><h2 class="d">Ünite '+U.no+': '+esc(trAd())+'</h2><span class="kon" style="margin:0">'+esc(U.ad)+'</span></div>'+
+function uBas(){var b=DilDers.bitti(S,UID);var sv=sevAd();$('#svR').textContent=sv;$('#unA').textContent=sv+' · Ünite '+U.no+': '+trAd();return '<div class="kart ub"><div><span class="etk">Seviye '+sv+' • Ünite '+U.no+'</span><br><span class="kon" style="margin:0">Hikâye: '+esc(U.hikaye.alan)+' · Metin: '+esc(U.bilgi.alan)+'</span><h2 class="d">Ünite '+U.no+': '+esc(trAd())+'</h2><span class="kon" style="margin:0">'+esc(U.ad)+'</span></div>'+
  '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Çeviri Aç/Kapat</button><button class="kucuk bit'+(b?' on':'')+'" data-bitir>'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button><button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
 var SAD=['','20 Kelime','Kalıplar & Alıştırma','Diyaloglar','Hikâye & Okuma','Test & Tekrar'];
-function sonrakiBtn(){var i=H.map(function(x){return x.id}).indexOf(UID),s=H[i+1];return(s&&s.hazir?'<button class="sonra" data-un="'+s.id+'">Sonraki: Ünite '+s.no+' →</button>':'')+'<button class="hb" data-har>Üniteler</button>'}
+function sonrakiBtn(){var i=H.map(function(x){return x.id}).indexOf(UID),s=H[i+1];return(s&&s.hazir?'<button class="sonra" data-un="'+s.id+'">Sonraki: '+(s.seviye!==sevAd()?s.seviye+' ':'')+'Ünite '+s.no+' →</button>':'')+'<button class="hb" data-har>Üniteler</button>'}
 function navBtn(n){return '<div class="alt3"><div>'+(n>1?'<button class="once" data-sk="'+(n-1)+'">← Önceki</button>':'')+'</div><div class="sag">'+(n<5?'<button class="sonra" data-sk="'+(n+1)+'">Sonraki: '+esc(SAD[n+1])+' →</button>':sonrakiBtn())+'</div></div>'}
 function sekme(n){dur();SEK=n;S.sek=n;kaydet();eslSec=kSec=null;$$('#sek button').forEach(function(b){var on=+b.dataset.s===n;b.classList.toggle('on',on);if(on)b.parentNode.parentNode.scrollTo({left:b.offsetLeft-40,behavior:'smooth'})});
  m.innerHTML=uBas()+[s1,s2,s3,s4,s5][n-1]();bagla();window.scrollTo(0,0)}

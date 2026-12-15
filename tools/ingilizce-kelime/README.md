@@ -9,4 +9,8 @@ Sayfa: `ingilizce-kelime.html` · veri: `data/ingilizce-kelime/` · ilerleme ana
 - `#Q`, `#B` ve sorularda ilk seçenek doğrudur; sayfa karıştırır.
 - Sayfa değişirse: `_sekmeler.js` → `python3 tools/ingilizce-kelime/sayfa_kur.py`.
 - `#G` her kelimeye günlük dilden 3 tam cümle (`kelime|cümle=çeviri;…`), `#S` 8 durum ("Bu durumda ne dersin?": `durum|doğru=çeviri|yanlış|yanlış`); kalıplar sekmesinde çıkar.
-- Alıştırmaları denemek için: `python3 -m http.server 8123` → `python3 tools/ingilizce-kelime/dene.py`.
+- **A2** (`kaynak/a2-NN.txt` → `a2-NN.json`): kelimeler ve sıra `kelimeler.py` içindeki `A2`, Türkçe adlar `adlar_tr.json` içindeki `A2`. Biçim örneği `kaynak/a2-01.txt`.
+  - Önce 20 kelimeye bak, hikâyeyi onlarla kur: kitaptaki konu, geçmiş zaman, 550-700 kelime, 20 kelimenin en az 18'i HİKÂYEDE (kalanı diyalogda ya da bilgi metninde), diyaloglar 20+ satır. `#K` son sütununa geçmiş zaman biçimlerini de yaz.
+  - `derle.py` bunları ve bölüm sayılarını denetler; bir hata varsa hiçbir dosya yazmaz, `yayin.sh` de göndermez.
+  - 31-40: 3. kitabın ilk 10 ünitesi; yazmadan önce `A2` sözlüğüne ve `adlar_tr.json`'a ekle. A1 ile A2'de geçmiş kelime olmasın.
+- Alıştırmaları denemek için: `python3 -m http.server 8123` → `python3 tools/ingilizce-kelime/dene.py [a2-01]`.
