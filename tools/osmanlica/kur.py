@@ -4,7 +4,7 @@
 import json,re,os,subprocess,sys,glob
 D=os.path.dirname(os.path.abspath(__file__));K=os.path.abspath(os.path.join(D,"..",".."))
 sys.path.insert(0,D);import harita
-SURUM={"u-13":3,"u-14":2,"u-15":2,"u-16":2,"u-48":2}
+SURUM={"u-13":4,"u-14":2,"u-15":2,"u-16":2,"u-48":3}
 for f in sorted(glob.glob(os.path.join(D,"u_*.py"))): subprocess.check_call([sys.executable,f])
 acik={"u-"+os.path.basename(f)[2:4]:SURUM.get("u-"+os.path.basename(f)[2:4],1) for f in glob.glob(os.path.join(D,"u_*.py"))}
 HR=harita.harita(acik);NB=len(HR["seviyeler"]);NU=len(HR["uniteler"])

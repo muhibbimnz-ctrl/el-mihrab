@@ -91,11 +91,11 @@ kelimeler=kelime("""
 چانق|çanak|çanak|isim|Türkçe|حرفك آلتده‌كی یووارلاق قسمی|harfin alttaki yuvarlak kısmı|نونك چانغی رقعه‌ده یاییلیر.|Nunun çanağı rik'ada yayılır.||چانق چانقلری
 اشارت|işaret|işaret|isim|Arapça|بر شیئی كوسترن علامت|bir şeyi gösteren alâmet|نونك نقطه‌سی صولده بر اشارت اولور.|Nunun noktası solda bir işaret olur.||اشارت
 قیوریق|kıvrık|kıvrık|sıfat|Türkçe|دوز اولمایان، بوكولمش|düz olmayan, bükülmüş|دوز و قیوریق چیزكیلری آییر.|Düz ve kıvrık çizgileri ayır.||قیوریق
-اكری|eğri|eğri|sıfat|Türkçe|دوغرو اولمایان|doğru olmayan|قویروغنده اكری بر چیزكی وار.|Kuyruğunda eğri bir çizgi var.||اكری
+اكری|eğri|eğri|sıfat|Türkçe|طوغرو اولمایان|doğru olmayan|قویروغنده اكری بر چیزكی وار.|Kuyruğunda eğri bir çizgi var.||اكری
 دوز|düz|düz|sıfat|Türkçe|اكری اولمایان|eğri olmayan|سینك یرینده دوز بر چیزكی وار.|Sinin yerinde düz bir çizgi var.||دوز
 یاتیق|yatık|yatık|sıfat|Türkçe|بر یانه اكیلمش|bir yana eğilmiş|«ز» قیصه و یاتیق بر چیزكیدر.|«Z» kısa ve yatık bir çizgidir.||یاتیق
 فرق|fark|fark|isim|Arapça|ایكی شی آراسنده‌كی آیریلق|iki şey arasındaki ayrılık|ایكی حرفك فرقی آزدر.|İki harfin farkı azdır.||فرق فرقی
-خطا|hata|hata|isim|Arapça|دوغرو اولمایان ایش|doğru olmayan iş|خطا ایتمك قولای.|Hata etmek kolay.||خطا
+خطا|hata|hata|isim|Arapça|طوغرو اولمایان ایش|doğru olmayan iş|خطا ایتمك قولای.|Hata etmek kolay.||خطا
 دقت|dikkat|dikkat|isim|Arapça|بر ایشه ذهنی ویرمك|bir işe zihni vermek|دقت ایت!|Dikkat et!||دقت
 ازبر|ezber|ezber|isim|Farsça|عقلده طوتولان شی|akılda tutulan şey|بعض شكللری ازبر ایتمك لازم.|Bazı şekilleri ezber etmek lazım.||ازبر
 صحیفه|sahife|sayfa|isim|Arapça|كاغدك بر یوزی|kâğıdın bir yüzü|صحیفه‌ده «حتی» یازیلی ایدی.|Sahifede «hattâ» yazılı idi.||صحیفه صحیفه‌ده

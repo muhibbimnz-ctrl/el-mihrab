@@ -33,7 +33,8 @@ Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» d
 - Açık: 17 «Geçmiş Zaman» (AUZEF ـدی/ـمش; kişi ekleri tanıkla: كلدیڭز tanıklı, كلدڭز değil; ـمشم… tanıksız, öğretilmedi). Hikâye: Dede'den mektup (köye kış, buzağı Yıldız, Dede hasta olmuş).
 - Açık: 18 «Şimdiki ve Geniş Zaman» (AUZEF; olumsuz geniş tanıkla ـماز/ـمز). Hikâye: sahaf dükkânında bir gün, yazma arayan müşteri. raf = رف (6. ünite).
 - Açık: 19 «Gelecek, Şart, Gereklilik» (AUZEF; -malı kişi ekleri öğretilmedi). Hikâye: Dede ile Nine İstanbul'a misafir geliyor. Düzeltme: «eve» = اوه (ایوه yanlıştı; u-15, u-16'da düzeltildi).
-- Sıradaki: **Ünite 20 «Fiilimsiler»** (AUZEF: ـان قاچان، كچن، یاشایان; ـنجه باغیرنجه، دویرنجه; ـوب قاچوب، كچوب; ـه‌رق/ـه‌رك; ـدیغی/ـدیكی قیردیغی، كیردیكی).
+- Açık: 20 «Fiilimsiler» (AUZEF). Hikâye: Dede ve Nine ile Boğaz vapur gezisi. dalga = طالغه, doğru = طوغرو (u-13 ve u-48'deki دوغرو düzeltildi).
+- Sıradaki: **Ünite 21 «Ek-fiil ve Soru»** (ـدر، ایدی، ایمش، ایسه؛ می). AUZEF PDF'in 100.000. karakterden sonrası okunmalı (ek-fiil ilk 100.000'de yok).
 - Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
 - Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.
 

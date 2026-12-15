@@ -70,7 +70,7 @@ esle=esle("""
 بو كیمڭ باغچه‌سی؟|دده‌نڭ باغچه‌سی."""),
 okuma=dict(baslik="ایالق اكلری",baslikTr="İyelik Ekleri",paragraflar=P("""
 «بنم كتابم»، «سنڭ كتابڭ»، «اونڭ كتابی» دیرز. بو اكلره ایالق اكلری دینیر.|«Benim kitabım», «senin kitabın», «onun kitabı» deriz. Bu eklere iyelik ekleri denir.
-سسلی ایله بیتن كلمه‌یه اك دوغرودن كلیر: ماصه‌م، ماصه‌سی. سسسزدن صوكره آراده‌كی سس یازیلماز: كتابم، كتابمز.|Sesli ile biten kelimeye ek doğrudan gelir: masam, masası. Sessizden sonra aradaki ses yazılmaz: kitabım, kitabımız.
+سسلی ایله بیتن كلمه‌یه اك طوغرودن كلیر: ماصه‌م، ماصه‌سی. سسسزدن صوكره آراده‌كی سس یازیلماز: كتابم، كتابمز.|Sesli ile biten kelimeye ek doğrudan gelir: masam, masası. Sessizden sonra aradaki ses yazılmaz: kitabım, kitabımız.
 اوچنجی شخص اكندن صوكره حال اكی كلیرسه آرایه «ن» كیریر: باغچه‌سنده، قلمنی. «ر» بیتیشمدیكی ایچون «دفترینی» یازیلیر.|Üçüncü şahıs ekinden sonra hâl eki gelirse araya «n» girer: bahçesinde, kalemini. «R» bitişmediği için «defterini» yazılır."""),
 sorular=Q("""
 «كتابم» كلمه‌سنده هانكی اك وار؟|«Kitabım» kelimesinde hangi ek var?|بنم ایالق اكی|سنڭ ایالق اكی|ایلكی اكی
