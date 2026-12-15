@@ -28,6 +28,7 @@ Sıra: MEB Osmanlı Türkçesi programı ve İÜ AUZEF «Osmanlı Türkçesi» d
 - Açık: 12 «Hâl Ekleri II» (ilgi ـڭ/ـنڭ — Bölüm II'de sağır kef ڭ ile; vasıta ایله/ـله/ـیله; eşitlik ـجه). 12'nin hikâyesi: köyde Nine'nin mutfağı.
 - Açık: 13 «İyelik Ekleri» (AUZEF: ماصه‌م…ماصه‌لری; ünsüzden sonra ünlü yazılmaz; 3. kişiden sonra n, i yazılmaz: قلمنی; bitişmeyen harften sonra ی: دفترینی). Hikâye: köyde Dede'nin bahçesi.
 - Açık: 14 «Zamirler ve İşaret Sözleri» (AUZEF; bana/sana/ona Bölüm II usulüyle بڭا، baskı yazılışı بكا notta). Hikâye: köyden veda, İstanbul'a dönüş (yüzük, saat yadigâr). İstanbul = استانبول (tanık 3).
-- Sıradaki: **Ünite 15 «İsimden Yapım Ekleri»** (AUZEF: ـلق/ـلك قالینلق، باشلق؛ ـلی قونیه‌لی، طاتلی؛ ـجی آریجی، دڭزجی، كتابجی؛ ـسز قلبسز، صوڭسز).
+- Açık: 15 «İsimden Yapım Ekleri» (AUZEF; -lu/-lü örneği verilmedi, kaynak yalnız -lı/-li gösteriyor). Hikâye: İstanbul'da mahallenin esnafı. Yazım: ی'den sonra ZWNJ yok (علینڭ، علییه), he'den sonra var (ننه‌یه).
+- Sıradaki: **Ünite 16 «Fiil: Mastar, Emir, Olumsuzluk»** (AUZEF: قاچمق/كچمك; ـمه آلمه، ویرمه, ek gelince he düşer ویرممك; emir آچڭ، سچڭ، طاشییڭ، قالڭز، دورسون، ایسته‌سین).
 - Yeni ünite: `u_NN.py` yaz → `python3 tools/osmanlica/kur.py` → `diller.html`'deki «N ünite açık» yazısını ve `sw.js` sürümünü artır. Mevcut ünite değişirse `kur.py` içindeki `SURUM`'a o ünitenin sayısını artır.
 - Kullanılmış 120 kelimenin listesi ünite JSON'larında; denetim önceki ünitelerde geçen kelimeyi yeniden «20 kelime»ye almaz.

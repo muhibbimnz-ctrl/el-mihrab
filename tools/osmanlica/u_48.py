@@ -9,7 +9,7 @@ import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from ortak import *
 U=dict(id="u-48",hat="rika",
 giris=dict(baslik="Karışan Harfler",cumleler=C("""
-كمال بك علی‌یه حرفلری كوستردی.|Kemal Bey Ali'ye harfleri gösterdi.
+كمال بك علییه حرفلری كوستردی.|Kemal Bey Ali'ye harfleri gösterdi.
 رقعه‌ده «ح» ایله «ص» بربرینه بكزر.|Rik'ada «h» ile «s» birbirine benzer.
 «ز» قیصه و یاتیق بر چیزكیدر.|«Z» kısa ve yatık bir çizgidir.
 نونك نقطه‌سی صولده بر اشارت اولور.|Nunun noktası solda bir işaret olur.
@@ -81,7 +81,7 @@ sorular=Q("""
 «ز» ناصل بر چیزكیدر؟|«Z» nasıl bir çizgidir?|قیصه و یاتیق|اوزون و دیك|یووارلاق
 «افندی» ناصل اوكرنیلیر؟|«Efendi» nasıl öğrenilir?|ازبر ایدیلیر|هجه‌لنیر|هیچ اوقونماز""")),
 kur=kur("""
-Kemal Bey Ali'ye harfleri gösterdi.|كمال بك علی‌یه حرفلری كوستردی.|نقطه‌لری صاقلادی
+Kemal Bey Ali'ye harfleri gösterdi.|كمال بك علییه حرفلری كوستردی.|نقطه‌لری صاقلادی
 «Z» kısa ve yatık bir çizgidir.|«ز» قیصه و یاتیق بر چیزكیدر.|اوزون دیك
 Bazı şekilleri ezber etmek lazım.|بعض شكللری ازبر ایتمك لازم.|حركه یازمق
 Rik'ada «h» ile «s» birbirine benzer.|رقعه‌ده «ح» ایله «ص» بربرینه بكزر.|«ط» آییرر"""),
@@ -122,5 +122,5 @@ sorular=Q("""
 قافك نقطه‌سی نه اولور؟|Kaf'ın noktası ne olur?|اكری بر چیزكی|اوچ نقطه|یووارلاق بر كوز
 علی مسوده‌یه نه یاپدی؟|Ali müsveddeye ne yaptı?|حرفلری چیزدی|بر رسم یاپدی|مكتوب یازدی
 كمال بكه كوره هر شی نه ایله قولای اولور؟|Kemal Bey'e göre her şey ne ile kolay olur?|تمرین ایله|پاره ایله|اویقو ایله"""),
-ozet=dict(tr="Kemal Bey Ali'ye rik'ada karışan harfleri ve ezber kalıpları gösterdi; Ali temrin yaptı.",parca="كمال بك علی‌یه قاریشان حرفلری كوستردی.".split(),sahte=["نقطه‌لری","یازدی"])))
+ozet=dict(tr="Kemal Bey Ali'ye rik'ada karışan harfleri ve ezber kalıpları gösterdi; Ali temrin yaptı.",parca="كمال بك علییه قاریشان حرفلری كوستردی.".split(),sahte=["نقطه‌لری","یازدی"])))
 yaz(U)

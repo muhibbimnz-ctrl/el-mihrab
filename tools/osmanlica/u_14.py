@@ -87,11 +87,11 @@ kelimeler=kelime("""
 وداع|veda|veda|isim|Arapça|آیریلیركن یاپیلان سلاملاشمه|ayrılırken yapılan selamlaşma|بو، حزین بر وداع ایدی.|Bu, hazin bir veda idi.||وداع وداعه
 خاطره|hatıra|hatıra|isim|Arapça|عقلده قالان اسكی بر شی|akılda kalan eski bir şey|بو كونلر كوزل بر خاطره اولدی.|Bu günler güzel bir hatıra oldu.||خاطره
 یادكار|yadigâr|yadigâr|isim|Farsça|خاطره اولسون دیه ویریلن شی|hatıra olsun diye verilen şey|بندن سڭا یادكار.|Benden sana yadigâr.||یادكار
-ساعت|saat|saat|isim|Arapça|وقتی كوسترن آلت|vakti gösteren alet|دده علی‌یه اسكی بر ساعت ویردی.|Dede Ali'ye eski bir saat verdi.||ساعت ساعتی ساعتنه
+ساعت|saat|saat|isim|Arapça|وقتی كوسترن آلت|vakti gösteren alet|دده علییه اسكی بر ساعت ویردی.|Dede Ali'ye eski bir saat verdi.||ساعت ساعتی ساعتنه
 یوزوك|yüzük|yüzük|isim|Türkçe|پارمغه طاقیلان حلقه|parmağa takılan halka|ننه آیشه‌یه كوچك بر یوزوك ویردی.|Nine Ayşe'ye küçük bir yüzük verdi.||یوزوك یوزوكنه
 كوملك|gömlek|gömlek|isim|Türkçe|اوسته كییلن اینجه اثواب|üste giyilen ince esvap|آیشه كوملكلرینی طوپلادی.|Ayşe gömleklerini topladı.||كوملك كوملكلرینی
 چوراب|çorap|çorap|isim|Farsça|آیاغه كییلن اورمه|ayağa giyilen örme|بنم چورابلرم نره‌ده؟|Benim çoraplarım nerede?||چوراب چورابلرینی چورابلرم
-پاپوچ|papuç|papuç|isim|Farsça|آیاق قابی|ayak kabı|علی‌نڭ پاپوچلری یوقدی!|Ali'nin papuçları yoktu!||پاپوچ پاپوچلری پاپوچلرم
+پاپوچ|papuç|papuç|isim|Farsça|آیاق قابی|ayak kabı|علینڭ پاپوچلری یوقدی!|Ali'nin papuçları yoktu!||پاپوچ پاپوچلری پاپوچلرم
 یورغان|yorgan|yorgan|isim|Türkçe|یاتاقده اوستمزه اورتدیكمز شی|yatakta üstümüze örttüğümüz şey|بو یورغان كیمڭ؟|Bu yorgan kimin?||یورغان یورغانلری
 یاصدیق|yastık|yastık|isim|Türkçe|باش قونیلان یوموشاق شی|baş konulan yumuşak şey|چورابلر یاصدیغڭ آلتنده.|Çoraplar yastığın altında.||یاصدیق یاصدیقلری
 دوست|dost|dost|isim|Farsça|سویلن و كوكنیلن كیمسه|sevilen ve güvenilen kimse|دوستلر ده وداعه كلدیلر.|Dostlar da vedaya geldiler.||دوست دوستلر
@@ -106,19 +106,19 @@ kelimeler=kelime("""
 صاریلمق|sarılmak|sarılmak|fiil|Türkçe|قوللری بر كیمسه‌یه دولامق|kolları bir kimseye dolamak|هپسی بربرینه صاریلدیلر.|Hepsi birbirine sarıldılar.||صاریلمق صاریلدیلر"""),
 hikaye=dict(baslik="وداع",baslikTr="Veda",paragraflar=P("""
 یاز بیتمشدی. بر صباح بابا: «بز بو كون استانبوله دونیورز» دیدی.|Yaz bitmişti. Bir sabah Baba: «Biz bu gün İstanbul'a dönüyoruz» dedi.
-آیشه كوملكلرینی و چورابلرینی طوپلادی. یورغانلری و یاصدیقلری ده ننه‌یه ویردی. علی‌نڭ پاپوچلری یوقدی! «بنم پاپوچلرم كیمده؟» دیه باغیردی.|Ayşe gömleklerini ve çoraplarını topladı. Yorganları ve yastıkları da nineye verdi. Ali'nin papuçları yoktu! «Benim papuçlarım kimde?» diye bağırdı.
+آیشه كوملكلرینی و چورابلرینی طوپلادی. یورغانلری و یاصدیقلری ده ننه‌یه ویردی. علینڭ پاپوچلری یوقدی! «بنم پاپوچلرم كیمده؟» دیه باغیردی.|Ayşe gömleklerini ve çoraplarını topladı. Yorganları ve yastıkları da nineye verdi. Ali'nin papuçları yoktu! «Benim papuçlarım kimde?» diye bağırdı.
 ننه كولدی: «اونلر بنده. صاقلادم كه اونوتمایه‌سڭ!» دیدی و پاپوچلری اوڭا ویردی.|Nine güldü: «Onlar bende. Sakladım ki unutmayasın!» dedi ve papuçları ona verdi.
 صوكره ننه آیشه‌یه كوچك بر یوزوك ویردی: «بو یوزوك بنم آنامڭ ایدی. شمدی سنڭ اولسون؛ بندن سڭا یادكار.»|Sonra Nine Ayşe'ye küçük bir yüzük verdi: «Bu yüzük benim anamın idi. Şimdi senin olsun; benden sana yadigâr.»
-دده ده علی‌یه اسكی بر ساعت ویردی. «بو ساعت بڭا بابامدن قالدی. اونی ایو صاقلا!» دیدی. علی ساعتی آلدی و دده‌سنڭ النی اوپدی.|Dede de Ali'ye eski bir saat verdi. «Bu saat bana babamdan kaldı. Onu iyi sakla!» dedi. Ali saati aldı ve dedesinin elini öptü.
+دده ده علییه اسكی بر ساعت ویردی. «بو ساعت بڭا بابامدن قالدی. اونی ایو صاقلا!» دیدی. علی ساعتی آلدی و دده‌سنڭ النی اوپدی.|Dede de Ali'ye eski bir saat verdi. «Bu saat bana babamdan kaldı. Onu iyi sakla!» dedi. Ali saati aldı ve dedesinin elini öptü.
 قومشولر و دوستلر ده وداعه كلدیلر. هپسی بربرینه صاریلدیلر. ننه ده آغلادی. بو، حزین بر وداع ایدی.|Komşular ve dostlar da vedaya geldiler. Hepsi birbirine sarıldılar. Nine de ağladı. Bu, hazin bir veda idi.
 یول اوزون ایدی. آیشه یوزوكنه، علی ساعتنه باقدی. «بز اونلری هیچ اونوتمایز. بو كونلر بزم ایچون كوزل بر خاطره اولدی» دیدیلر.|Yol uzun idi. Ayşe yüzüğüne, Ali saatine baktı. «Biz onları hiç unutmayız. Bu günler bizim için güzel bir hatıra oldu» dediler."""),
 sorular=Q("""
 بابا نه دیدی؟|Baba ne dedi?|استانبوله دونیورز|كویده قالیورز|چارشویه كیدیورز
-علی‌نڭ نه‌سی یوقدی؟|Ali'nin nesi yoktu?|پاپوچلری|ساعتی|كوملكلری
+علینڭ نه‌سی یوقدی؟|Ali'nin nesi yoktu?|پاپوچلری|ساعتی|كوملكلری
 پاپوچلر كیمده ایدی؟|Papuçlar kimde idi?|ننه‌ده|دده‌ده|آیشه‌ده
 یوزوك اول كیمڭ ایدی؟|Yüzük önce kimin idi?|ننه‌نڭ آناسنڭ|قومشونڭ|بابانڭ
-دده علی‌یه نه ویردی؟|Dede Ali'ye ne verdi?|اسكی بر ساعت|بر یوزوك|بر یورغان
+دده علییه نه ویردی؟|Dede Ali'ye ne verdi?|اسكی بر ساعت|بر یوزوك|بر یورغان
 وداعه كیملر كلدی؟|Vedaya kimler geldi?|قومشولر و دوستلر|مكتبڭ خواجه‌لری|یولجیلر
 یولده آیشه نه‌یه باقدی؟|Yolda Ayşe neye baktı?|یوزوكنه|ساعتنه|دڭزه"""),
-ozet=dict(tr="Yaz bitince aile İstanbul'a döndü; Nine Ayşe'ye yüzük, Dede Ali'ye saat verdi; hüzünlü bir veda oldu.",parca="ننه آیشه‌یه یوزوك، دده علی‌یه ساعت ویردی.".split(),sahte=["كوملك","آلدی"])))
+ozet=dict(tr="Yaz bitince aile İstanbul'a döndü; Nine Ayşe'ye yüzük, Dede Ali'ye saat verdi; hüzünlü bir veda oldu.",parca="ننه آیشه‌یه یوزوك، دده علییه ساعت ویردی.".split(),sahte=["كوملك","آلدی"])))
 yaz(U)

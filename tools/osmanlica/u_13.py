@@ -9,7 +9,7 @@ giris=dict(baslik="Dedemin Bahçesi",cumleler=C("""
 دده‌مڭ باغچه‌سی بویوك.|Dedemin bahçesi büyük.
 باغچه‌نڭ آغاجلری یشیل.|Bahçenin ağaçları yeşil.
 آیشه‌نڭ سپتی میوه ایله طولو.|Ayşe'nin sepeti meyve ile dolu.
-دده علی‌یه: «اوغلم، كل!» دیدی.|Dede Ali'ye: «Oğlum, gel!» dedi.
+دده علییه: «اوغلم، كل!» دیدی.|Dede Ali'ye: «Oğlum, gel!» dedi.
 «باغچه‌ڭز نه كوزل!» دیدك.|«Bahçeniz ne güzel!» dedik.""")),
 gramer=dict(baslik="İyelik Ekleri: -ım, -ın, -ı, -ımız, -ınız, -ları",
 aciklama="<p>«Benim kitabım, senin kitabın…» derken kelimeye gelen eklere <b>iyelik ekleri</b> denir.</p><p><b>Kaide 1 — Ünlüden sonra:</b> Ek doğrudan gelir: <span class='fa'>ماصه‌م</span> «masam», <span class='fa'>ماصه‌ڭ</span> «masan», <span class='fa'>ماصه‌سی</span> «masası», <span class='fa'>ماصه‌مز</span> «masamız», <span class='fa'>ماصه‌ڭز</span> «masanız», <span class='fa'>ماصه‌لری</span> «masaları».</p><p><b>Kaide 2 — Ünsüzden sonra:</b> Araya giren ı, i, u, ü <b>yazılmaz</b>: <span class='fa'>كتابم</span> «kitabım», <span class='fa'>كتابڭ</span> «kitabın», <span class='fa'>كتابمز</span> «kitabımız». 3. kişide yalnız <span class='fa'>ـی</span>: <span class='fa'>كتابی</span> «kitabı».</p><p><b>Kaide 3 — Sağır kef:</b> «-ın» ve «-ınız» eklerindeki n, ilgi ekindeki gibi <span class='fa'>ڭ</span> ile yazılır. Bu yüzden <span class='fa'>كتابڭ</span> hem «(senin) kitabın» hem «kitabın (kapağı)» okunabilir; cümleden anlaşılır.</p><p><b>Kaide 4 — 3. kişiden sonra hâl eki:</b> Araya <b>n</b> girer, ı/i yazılmaz: <span class='fa'>باغچه‌سنده</span> «bahçesinde», <span class='fa'>قلمنی</span> «kalemini». Kelime bitişmeyen bir harfle (ر، د، و…) bitiyorsa i yazılır: <span class='fa'>دفترینی</span> «defterini», <span class='fa'>كتابلرینی</span> «kitaplarını».</p>",
@@ -64,7 +64,7 @@ Ayşe|دده‌مزڭ باغچه‌سی دنیانڭ اڭ كوزل باغچه‌
 esle=esle("""
 آغاجڭ آدی نه؟|اریك آغاجی.
 جویزڭ كولكه‌سی ناصل؟|چوق كنیش.
-علی‌نڭ چیچكلری نه ایستیور؟|صو ایستیور.
+علینڭ چیچكلری نه ایستیور؟|صو ایستیور.
 علی چیچكلرینی نه وقت صولار؟|هر صباح.
 قاوونلرڭ هپسی اولغون می؟|بعضیلری اولغون.
 بو كیمڭ باغچه‌سی؟|دده‌نڭ باغچه‌سی."""),
@@ -85,7 +85,7 @@ Ayşe'nin sepeti meyve ile dolu.|آیشه‌نڭ سپتی میوه ایله طو
 Ali defterini unuttu.|علی دفترینی اونوتدی.|دفترنی بولدی"""),
 kelimeler=kelime("""
 باغچه|bahçe|bahçe|isim|Farsça|آغاج و چیچك اكیلن یر|ağaç ve çiçek ekilen yer|دده‌مڭ باغچه‌سی بویوك.|Dedemin bahçesi büyük.||باغچه باغچه‌سی باغچه‌سنه باغچه‌نڭ باغچه‌مزڭ
-چیچك|çiçek|çiçek|isim|Türkçe|بیتكینڭ رنكلی و قوقولی پارچه‌سی|bitkinin renkli ve kokulu parçası|علی‌نڭ چیچكلری صو ایستیور.|Ali'nin çiçekleri su istiyor.||چیچك چیچكلری چیچكلرڭ چیچكلرینی
+چیچك|çiçek|çiçek|isim|Türkçe|بیتكینڭ رنكلی و قوقولی پارچه‌سی|bitkinin renkli ve kokulu parçası|علینڭ چیچكلری صو ایستیور.|Ali'nin çiçekleri su istiyor.||چیچك چیچكلری چیچكلرڭ چیچكلرینی
 یاپراق|yaprak|yaprak|isim|Türkçe|آغاجڭ دالنده بیتن یشیل پارچه|ağacın dalında biten yeşil parça|جویزڭ یاپراقلری یشیل.|Cevizin yaprakları yeşil.||یاپراق یاپراقلری
 دال|dal|dal|isim|Türkçe|آغاجڭ كوده‌سندن چیقان قولی|ağacın gövdesinden çıkan kolu|دوت آغاجنڭ داللری میوه‌لی ایدی.|Dut ağacının dalları meyveli idi.||دال داللری
 میوه|meyve|meyve|isim|Farsça|آغاجده بیتن و یینن شی|ağaçta biten ve yenen şey|آیشه‌نڭ سپتی میوه ایله طولو.|Ayşe'nin sepeti meyve ile dolu.||میوه میوه‌لری میوه‌لی
@@ -107,11 +107,11 @@ kelimeler=kelime("""
 hikaye=dict(baslik="دده‌نڭ باغچه‌سی",baslikTr="Dedenin Bahçesi",paragraflar=P("""
 كویده صباح اولدی. دده چوجوقلری باغچه‌سنه كوتوردی. باغچه‌سی چوق كنیش ایدی.|Köyde sabah oldu. Dede çocukları bahçesine götürdü. Bahçesi çok geniş idi.
 باغچه‌نڭ اورته‌سنده بر جویز آغاجی واردی. یاپراقلری یشیل، كولكه‌سی سرین ایدی. دده: «بو آغاجی بنم بابام دیكدی» دیدی.|Bahçenin ortasında bir ceviz ağacı vardı. Yaprakları yeşil, gölgesi serin idi. Dede: «Bu ağacı benim babam dikti» dedi.
-علی‌نڭ چیچكلری آچمشدی. آریلر چیچكلرڭ اوستنده اوچیوردی. علی چیچكلرینی صولادی و چوق سویندی.|Ali'nin çiçekleri açmıştı. Arılar çiçeklerin üstünde uçuyordu. Ali çiçeklerini suladı ve çok sevindi.
+علینڭ چیچكلری آچمشدی. آریلر چیچكلرڭ اوستنده اوچیوردی. علی چیچكلرینی صولادی و چوق سویندی.|Ali'nin çiçekleri açmıştı. Arılar çiçeklerin üstünde uçuyordu. Ali çiçeklerini suladı ve çok sevindi.
 آیشه اریك آغاجنه باقدی. اریكلر هنوز یشیل ایدی، فقط دوت آغاجنڭ داللری میوه‌لی ایدی. آیشه دوتلری سپتنه طوپلادی.|Ayşe erik ağacına baktı. Erikler henüz yeşil idi, fakat dut ağacının dalları meyveli idi. Ayşe dutları sepetine topladı.
 بوستانده قاوونلر، قارپوزلر و خیارلر واردی. دده بر قاوونی قوقلادی: «بو اولغون» دیدی و قوپاردی.|Bostanda kavunlar, karpuzlar ve hıyarlar vardı. Dede bir kavunu kokladı: «Bu olgun» dedi ve kopardı.
 صوكره هپسی جویزڭ كولكه‌سنده اوطوردیلر. ننه‌لری قارپوزی كسدی. علی: «بو بزم باغچه‌مزڭ قارپوزی!» دیدی.|Sonra hepsi cevizin gölgesinde oturdular. Nineleri karpuzu kesti. Ali: «Bu bizim bahçemizin karpuzu!» dedi.
-آقشام دده علی‌یه كوچك بر اریك آغاجی كوستردی: «بو آغاج سنڭ اولسون. اونی سن دیك، سن صولا!» علی آغاجنی دیكدی و چوق سویندی.|Akşam Dede Ali'ye küçük bir erik ağacı gösterdi: «Bu ağaç senin olsun. Onu sen dik, sen sula!» Ali ağacını dikti ve çok sevindi."""),
+آقشام دده علییه كوچك بر اریك آغاجی كوستردی: «بو آغاج سنڭ اولسون. اونی سن دیك، سن صولا!» علی آغاجنی دیكدی و چوق سویندی.|Akşam Dede Ali'ye küçük bir erik ağacı gösterdi: «Bu ağaç senin olsun. Onu sen dik, sen sula!» Ali ağacını dikti ve çok sevindi."""),
 sorular=Q("""
 دده چوجوقلری نره‌یه كوتوردی؟|Dede çocukları nereye götürdü?|باغچه‌سنه|چارشویه|مكتبه
 جویز آغاجنی كیم دیكمش؟|Ceviz ağacını kim dikmiş?|دده‌نڭ باباسی|علی|ننه
