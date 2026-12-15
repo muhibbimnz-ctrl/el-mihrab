@@ -36,3 +36,6 @@
 - en 03: *Yürüyüp giden deniz* (Aral Gölü) · okuma: küçük bağlaçlar · deneme: kahvehaneler (1675), James Lind ve iskorbüt, bambu.
 - fa 03: *Dünyayı birbirine bağlayan yol* (İpek Yolu, kervansaraylar; UNESCO 2023, 54 yapı) · deneme: kahve ve İsfahan, yahdan (buz evi), bambu.
 - Ölçü notu: Farsça ilk taslaklar kısa çıkıyor (parça ~285, okuma ~240); parçayı 5 × 75, okumayı 5 × 60 kelime yaz.
+- en 04: *Artık var olmayan hastalık* (çiçek; Jenner 1796, DSÖ 1967, 1980) · okuma: «depend on»un kökeni · deneme: tuz vergisi, Borneo'da DDT, deve.
+- fa 04: *Bir oyunun yolculuğu* (satranç: çaturanga → çatrang → şatranc) · okuma: edatların yön anlamı · deneme: tuz, göçebe halıları ve kök boya, deve.
+- Sıradaki: en 05, fa 05 (Gramer Soruları).
