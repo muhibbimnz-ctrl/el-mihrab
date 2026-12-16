@@ -146,9 +146,10 @@ if __name__=='__main__':
     for U in Us:
         for k in U['kelimeler']: say[k['k']].append(U['id'])
     for U in Us: hata+=len(bak(U,say));U['test']=test(U) if not hata else []
-    if '-y' in sys.argv:   # son ünitede ilk kez görülen kelimelerin okunuşu: göz gezdirmek için
+    if '-y' in sys.argv:
+        from okunus import sozluk;TEMEL=set(sozluk())|set(json.load(open(K+'/sozluk_ek.json')))   # son ünitede ilk kez görülen kelimelerin okunuşu: göz gezdirmek için
         once=set().union(*[set(U['_gor']) for U in Us[:-1]]) if len(Us)>1 else set()
-        print(' '.join('%s=%s'%(a,b) for a,b in Us[-1]['_gor'].items() if a not in once and b[0]!='?'))
+        print(' '.join('%s=%s'%(a,b) for a,b in Us[-1]['_gor'].items() if a not in once and b[0]!='?' and a not in TEMEL))
     if hata: print('hata:',hata,'- hiçbir dosya yazılmadı');sys.exit(1)
     H=[]
     for U in Us:
