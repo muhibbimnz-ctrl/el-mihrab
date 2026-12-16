@@ -700,7 +700,7 @@ html.web #home #hDiller b{font-size:22px!important}
   <style>html body #home .hmgrid #hKadem,html body #home .hmgrid #hDiller{grid-column:span 1;flex-direction:column!important;justify-content:center!important;padding:10px 8px!important;gap:3px!important;text-align:center}html body #home .hmgrid #hKadem::after,html body #home .hmgrid #hDiller::after{display:none}html body #home .hmgrid #hKadem svg,html body #home .hmgrid #hDiller svg{flex:none;width:40px!important;height:30px!important}html body #home .hmgrid #hKadem b,html body #home .hmgrid #hDiller b{font-size:16px!important}html body #home .hmgrid #hKadem .hm-sub,html body #home .hmgrid #hDiller .hm-sub{flex:none!important;padding:0!important;text-align:center!important;font-size:11.5px!important;line-height:1.3}@media (min-aspect-ratio:1/1){html.uyg body #home .hmgrid #hKadem,html.uyg body #home .hmgrid #hDiller,html.web body #home .hmgrid #hKadem,html.web body #home .hmgrid #hDiller{grid-column:span 2;flex-direction:row!important;gap:14px!important}}</style>
   </div>
   
-</div></section><script src="vakit.js?v=4"></script><script src="salavat.js?v=8"></script><script src="indir.js?v=1" defer></script><script>(function(){try{if(location.hash)return;var nv=performance.getEntriesByType("navigation")[0],sc=null,hs=history.state;if(hs&&hs.ad)sc=hs.ad;else if(nv&&nv.type==="reload"){try{sc=sessionStorage.getItem("mihrab.scr")}catch(e){}}if(sc&&sc!=="home")return;document.getElementById("home").classList.remove("hide")}catch(e){}})();</script><script>(function(){var h=document.getElementById('home'),d=document.documentElement;var tc=document.querySelector('meta[name=theme-color]'),tc0=tc&&tc.content;function g(){var ev=!h.classList.contains('hide');d.classList.toggle('evde',ev);if(tc){var at='';try{at=localStorage.getItem('mihrab.anaTema')||''}catch(e){}tc.content=ev?((window.__ANT||{})[(window.__ANT||{})[at]?at:(d.classList.contains('uyg')?'mihrab':'krem')]||'#2B3D6E'):tc0}if(!h.classList.contains('hide'))d.classList.remove('yukl')}g();var mm=document.querySelector('main');if(mm)try{new MutationObserver(function(){if(mm.childElementCount)setTimeout(function(){d.classList.remove('yukl')},60)}).observe(mm,{childList:true,subtree:true})}catch(e){}try{new MutationObserver(g).observe(h,{attributes:true,attributeFilter:['class']})}catch(e){}})();</script><script>/* ust.js gömülü: ana sayfanın üst alanı ilk boyamada hazır olsun */
+</div></section><script src="vakit.js?v=4"></script><script src="salavat.js?v=9"></script><script src="indir.js?v=1" defer></script><script>(function(){try{if(location.hash)return;var nv=performance.getEntriesByType("navigation")[0],sc=null,hs=history.state;if(hs&&hs.ad)sc=hs.ad;else if(nv&&nv.type==="reload"){try{sc=sessionStorage.getItem("mihrab.scr")}catch(e){}}if(sc&&sc!=="home")return;document.getElementById("home").classList.remove("hide")}catch(e){}})();</script><script>(function(){var h=document.getElementById('home'),d=document.documentElement;var tc=document.querySelector('meta[name=theme-color]'),tc0=tc&&tc.content;function g(){var ev=!h.classList.contains('hide');d.classList.toggle('evde',ev);if(tc){var at='';try{at=localStorage.getItem('mihrab.anaTema')||''}catch(e){}tc.content=ev?((window.__ANT||{})[(window.__ANT||{})[at]?at:(d.classList.contains('uyg')?'mihrab':'krem')]||'#2B3D6E'):tc0}if(!h.classList.contains('hide'))d.classList.remove('yukl')}g();var mm=document.querySelector('main');if(mm)try{new MutationObserver(function(){if(mm.childElementCount)setTimeout(function(){d.classList.remove('yukl')},60)}).observe(mm,{childList:true,subtree:true})}catch(e){}try{new MutationObserver(g).observe(h,{attributes:true,attributeFilter:['class']})}catch(e){}})();</script><script>/* ust.js gömülü: ana sayfanın üst alanı ilk boyamada hazır olsun */
 /* el-Mihrâb ortak üst alan: selam, sıradaki namaz vakti, kaldığın âyet. Kadem dışındaki sayfalara eklenir.
    Vakitler ana sayfanın kaydettiği verilerden okunur (localStorage mihrab.loc, mihrab.pt2); kaldığın âyet beyan2.last.
    Renk: Sabah Ferahlığı seçiliyse turkuaz, diğer durumlarda Gece Mavisi. */
@@ -1440,7 +1440,7 @@ function ovKapat(geri){const iz=$('#izle'),vk=$('#vakit');let k=false;if(!iz.cla
 let ovSus=false;addEventListener('popstate',e=>{if(ovSus){ovSus=false;e.stopImmediatePropagation();return}if(ovKapat(false))e.stopImmediatePropagation()});
 function openVakit(){$('#vakit').classList.remove('hide');document.body.classList.add('izOn');ovPush();const a=$('#vkAyr');if(a)a.onclick=()=>{if(window.MV)vkAyarlar()};ptRender()}
 function kuranAc(){if(set.okBicim==='mushaf')return openOkuma();const l=LS.get('beyan2.last',{s:1,a:1});hideScr();loadSurah(l.s||1,l.a>1?l.a:null)}
-const NA={kuran:kuranAc,tefsir:()=>{if(window.kuranDirase)window.kuranDirase();else kuranAc()},dinle:()=>{kDinle=1;hideScr();openOv('ovS');surahList('s')},ogren:'elifba',ezber:()=>openEzber(),hatim:'hatim',
+const NA={kuran:kuranAc,tefsir:()=>{if(window.kuranDirase)window.kuranDirase();else kuranAc()},dinle:()=>{openOkuma();setTimeout(()=>okFihrist('s',1),120)},ogren:'elifba',ezber:()=>openEzber(),hatim:'hatim',
  vakit:openVakit,kible:'kible',ucaylar:'ucaylar',kaza:'kaza',cami:'cami',zikir:'zikir',delail:'delail',nasihat:'nasihat',ozel:'ozel',hac:'hac',canli:()=>izAc('canli'),hutbe:()=>izAc('hutbe'),hikaye:()=>izAc('hikaye'),sesli:'sesli',
  soru:'soru',fikih:()=>{location.href='fikih.html?ilmihal'},haber:'haber',cocuk:'cocuk',diller:'diller',farsca:'farsca',ingilizce:'ingilizce',encocuk:()=>{location.href='cocuk.html#en'},arcocuk:()=>{location.href='cocuk.html#ar'}};
 function nmMenu(){const G=$('#nmG');if(G.dataset.ok)return;G.dataset.ok=1;
@@ -1528,6 +1528,23 @@ function vkYerAd(L){const dis=L.ulke&&L.ulke!=='2'&&L.ulkeAd?', '+L.ulkeAd:'',il
   if(L.ilceAd&&il&&L.ilceAd!==il)return[L.ilceAd,il+dis];
   if(il)return[il,(L.ulkeAd||'Türkiye')+(L.ilce?' · merkez':'')];
   const n=(L.name||'').split(',');return[n[0].trim(),n.slice(1).join(',').trim()]}
+/* Ezan sesi: kullanıcının eklediği en çok 3 kayıt cihazda (Cache) saklanır; vakit girince uygulama açıksa çalar */
+const EZ={m:()=>{const m=LS.get('mihrab.ezan',null);return m&&typeof m==='object'?Object.assign({sec:0,ad:{}},m):{sec:0,ad:{}}},kay:m=>LS.set('mihrab.ezan',m),
+  c:()=>caches.open('mihrab-ezan'),async koy(i,f){await(await EZ.c()).put('/__ezan/'+i,new Response(f,{headers:{'content-type':f.type||'audio/mpeg'}}))},
+  async al(i){try{const r=await(await EZ.c()).match('/__ezan/'+i);return r?URL.createObjectURL(await r.blob()):null}catch(e){return null}},async sil(i){try{await(await EZ.c())['delete']('/__ezan/'+i)}catch(e){}}};
+const ezAu=new Audio();let ezAuI=0;
+async function ezanCal(i){if(ezAuI===i&&!ezAu.paused){ezAu.pause();ezAuI=0;return false}const u=await EZ.al(i);if(!u){toast('Ezan kaydı bulunamadı');return false}ezAu.src=u;ezAuI=i;ezAu.play().catch(()=>{});return true}
+ezAu.onended=()=>{ezAuI=0;document.querySelectorAll('.ezd').forEach(b=>b.textContent='▶ Dinle')};
+addEventListener('mihrab-vakit-bildirim',e=>{const t=(e.detail&&e.detail.tag)||'';if(!t||/-o\d+$|deneme|Sunrise/.test(t))return;const m=EZ.m();if(m.sec&&m.ad[m.sec])ezanCal(m.sec)});
+function ezanCiz(K){if(!K)return;const m=EZ.m();
+  K.innerHTML=`<label class="vks-r ezr"><span><b>Telefonun bildirim sesi</b><small>Ezan okunmaz</small></span><input type="radio" name="ezs" value="0"${m.sec?'':' checked'}></label>`+
+   [1,2,3].map(i=>m.ad[i]?`<div class="vks-r ezr"><label style="display:flex;align-items:center;gap:10px;flex:1;min-width:0"><input type="radio" name="ezs" value="${i}"${m.sec===i?' checked':''}><span style="min-width:0"><b>Ezan ${i}</b><small style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(m.ad[i])}</small></span></label><button type="button" class="vks-dn k ezd" data-d="${i}">▶ Dinle</button><button type="button" class="vks-dn k" data-x="${i}">Sil</button></div>`
+     :`<div class="vks-r ezr"><span><b>Ezan ${i}</b><small>Boş</small></span><label class="vks-dn k" style="cursor:pointer">+ Ekle<input type="file" accept="audio/*" data-e="${i}" hidden></label></div>`).join('');
+  $$('input[name=ezs]',K).forEach(r=>r.onchange=()=>{const M=EZ.m();M.sec=+r.value;EZ.kay(M)});
+  $$('input[data-e]',K).forEach(f=>f.onchange=async()=>{const x=f.files&&f.files[0];if(!x)return;if(x.size>15e6){toast('Dosya çok büyük (en çok 15 MB)');return}const i=+f.dataset.e;
+    try{await EZ.koy(i,x);const M=EZ.m();M.ad[i]=x.name.replace(/\.[^.]+$/,'');M.sec=i;EZ.kay(M);toast('Ezan '+i+' eklendi ve seçildi');ezanCiz(K)}catch(e){toast('Kayıt saklanamadı')}});
+  $$('[data-d]',K).forEach(b=>b.onclick=async()=>{const on=await ezanCal(+b.dataset.d);$$('.ezd',K).forEach(x=>x.textContent='▶ Dinle');if(on)b.textContent='■ Durdur'});
+  $$('[data-x]',K).forEach(b=>b.onclick=async()=>{const i=+b.dataset.x;if(ezAuI===i){ezAu.pause();ezAuI=0}await EZ.sil(i);const M=EZ.m();delete M.ad[i];if(M.sec===i)M.sec=0;EZ.kay(M);ezanCiz(K)})}
 function vkKonumSec(){if(!window.MV){toast('Yükleniyor…');return}MV.secici(l=>{if(l){$('#pt').innerHTML=loading('Diyanet vakitleri indiriliyor…');ptRender(true)}})}
 async function vkBildirimAc(){const s=await MV.izinIste();const b=MV.bil();
   if(s!=='granted'){toast(s==='denied'?'Bildirim izni kapalı. Telefon ayarlarından el-Mihrâb için bildirimlere izin verin.':'Bu tarayıcı bildirim desteklemiyor.');b.acik=0;MV.bilKaydet(b);return false}
@@ -1560,13 +1577,14 @@ function vkAyarlar(){const b=MV.bil(),l=LS.get('mihrab.loc',{})||{},izin=('Notif
     ${vkTWA()?`<div class="vks-r"><span><b>Bildirim panelinde vakitler</b><small>Bugünün vakitleri ve sıradaki vakte kalan süre bildirim panelinde sürekli durur</small></span><label class="vks-sw"><input type="checkbox" id="vsSabit" ${vkSabit().acik?'checked':''}><i></i></label></div>`:''}
     <div class="vks-b">Vakit vakit</div><table class="vks-t"><tr><th></th>${ONCE3.map(n=>`<th>${n} dk önce</th>`).join('')}<th>Vakitte</th></tr>${MV.VK.map(v=>`<tr><td>${MV.AD[v]}</td>${ONCE3.map(n=>`<td><label class="vks-sw k"><input type="checkbox" data-s="${v}" data-n="${n}" ${b[v]&&MV.onceler(b[v].o).includes(n)?'checked':''}><i></i></label></td>`).join('')}<td><label class="vks-sw k"><input type="checkbox" data-v="${v}" ${b[v]&&b[v].v?'checked':''}><i></i></label></td></tr>`).join('')}</table><p class="vks-n" style="margin-top:8px">Başka bir süre (5, 15, 45, 60 dk) için vakit satırındaki zile dokunun.</p>
     <button type="button" class="vks-dn" id="vsT">Deneme bildirimi gönder</button>
+    <div class="vks-b">Ezan sesi</div><p class="vks-n" style="margin:0 0 6px">Vakit girdiğinde uygulama açıksa seçtiğin ezan okunur. Telefonundan en çok 3 ezan kaydı (mp3) ekleyip birini seçebilirsin; uygulama kapalıyken telefonun bildirim sesi çalar.</p><div id="vsEz"></div>
     <p class="vks-n" style="margin-top:14px">Vakitler Diyanet İşleri Başkanlığı’nın ${esc(l.ilceAd||l.name||'ilçeniz')} için yayımladığı vakitlerle birebir aynıdır.${l.osmIlce?' Diyanet '+esc(l.osmIlce)+' için ayrı vakit yayımlamadığından '+esc(l.ilceAd)+' vakti kullanılır.':''}</p>
     <div class="vks-b">Konum</div><div class="vks-r"><span><b>${esc(l.name||'Seçilmedi')}</b><small>${l.ilce?'Diyanet ilçe kodu '+esc(l.ilce):'Diyanet ilçesi seçilmedi'}</small></span><button type="button" class="vks-dn k" id="vsK">Değiştir</button></div>`);
   $('#vsA',o).onchange=async e=>{if(e.target.checked){if(!await vkBildirimAc())e.target.checked=false}else{const B=MV.bil();B.acik=0;MV.bilKaydet(B)}};
   $$('[data-v]',o).forEach(x=>x.onchange=async()=>{const B=MV.bil();if(!B.acik&&!await vkBildirimAc()){x.checked=false;return}const B2=MV.bil();B2[x.dataset.v].v=x.checked?1:0;MV.bilKaydet(B2)});
   $$('input[data-s]',o).forEach(x=>x.onchange=async()=>{const B=MV.bil();if(!B.acik&&x.checked&&!await vkBildirimAc()){x.checked=false;return}const B2=MV.bil(),k=x.dataset.s,n=+x.dataset.n,L=MV.onceler(B2[k].o).filter(y=>y!==n);if(x.checked)L.push(n);B2[k].o=MV.onceler(L);MV.bilKaydet(B2)});
   $('#vsT',o).onclick=async()=>{if(!MV.bil().acik&&!await vkBildirimAc())return;MV.goster({tag:'deneme-'+Date.now(),b:'el-Mihrâb · deneme bildirimi',g:'Namaz vakti bildirimleri bu şekilde gelecek.'})};
-  $('#vsK',o).onclick=()=>{o.remove();vkKonumSec()};
+  $('#vsK',o).onclick=()=>{o.remove();vkKonumSec()};ezanCiz($('#vsEz',o));
   const sb=$('#vsSabit',o);if(sb)sb.onchange=()=>vkSabitGonder(sb.checked)}
 async function ptRender(force){
   const el=$('#pt');if(!el)return;const loc=LS.get('mihrab.loc',null);
@@ -1718,14 +1736,16 @@ function okGitPanel(){const[sv]=okAyet();okPanel(`<h3>Git</h3><label>Sûre</labe
   <button class="git" id="gOk">Git</button>`);
   $('#gOk').onclick=()=>{const P=+$('#gP').value,C=+$('#gC').value;okPanelKapat();if(P)return okPage(P);if(C)return okPage(C===1?1:Math.min(604,(C-1)*20+2));const sv=+$('#gS').value,a=Math.max(1,+$('#gA').value||1);okGitAyet(sv,a)}}
 async function okGitAyet(sv,a){await okPage(pageOf(sv,a));const e=$(`#okB .oa[data-s="${sv}"][data-n="${a}"]`);if(e){if(e.closest('.ml'))e.scrollIntoView({block:'nearest'});okSec(e)}}
-function okFihrist(t){t=t||'s';const Y=okAyraclar(),cs=PG[okP-1][0],tab=(k,a)=>`<button data-t="${k}" class="${t===k?'on':''}">${a}</button>`;let L='';
-  if(t==='s')L=SN().map((n,i)=>{const p=pageOf(i+1,1);return`<button class="okfi${cs===i+1?' on':''}" data-p="${p}"><span class="okfn">${i+1}</span><span class="okft"><b>${esc(n)}</b><small>${trS('Sayfa')} ${p} · ${okCuz(p)}. ${trS('Cüz')}</small></span><span class="okfa">${S_AR[i]}</span></button>`}).join('');
+function okFihrist(t,dl){t=t||'s';if(dl!==undefined)okFihrist.dl=dl;dl=okFihrist.dl;const Y=okAyraclar(),cs=PG[okP-1][0],tab=(k,a)=>`<button data-t="${k}" class="${t===k?'on':''}">${a}</button>`;let L='';
+  if(t==='s')L=SN().map((n,i)=>{const p=pageOf(i+1,1);return`<button class="okfi${cs===i+1?' on':''}" data-p="${p}" data-s="${i+1}"><span class="okfn">${i+1}</span><span class="okft"><b>${esc(n)}</b><small>${trS('Sayfa')} ${p} · ${okCuz(p)}. ${trS('Cüz')}</small></span><span class="okfa">${S_AR[i]}</span></button>`}).join('');
   else if(t==='c')L=Array.from({length:30},(_,i)=>{const p=i?i*20+2:1,q=PG[p-1];return`<button class="okfi${okCuz(okP)===i+1?' on':''}" data-p="${p}"><span class="okfn">${i+1}</span><span class="okft"><b>${i+1}. ${trS('Cüz')}</b><small>${esc(SN()[q[0]-1])} ${q[0]}:${q[1]} · ${trS('Sayfa')} ${p}</small></span></button>`}).join('');
   else L=Y.length?Y.map(y=>{const q=PG[y.p-1]||[1,1];return`<div class="okfi${y.p===okP?' on':''}" data-p="${y.p}"><span class="okfn">${y.p}</span><span class="okft"><b>${esc(SN()[q[0]-1])}</b><small>${trS('Sayfa')} ${y.p} · ${okCuz(y.p)}. ${trS('Cüz')} · ${new Date(y.t).toLocaleDateString('tr-TR')}</small></span><button class="okfx" data-x="${y.p}" aria-label="Sil">×</button></div>`}).join(''):'<p class="okbos">Henüz ayraç yok. Okurken üstteki ayraç düğmesine dokunarak bulunduğun sayfayı işaretleyebilirsin.</p>';
-  okPanel(`<div class="okfh"><h3>Fihrist</h3><div class="okfs"><input type="number" id="fP" min="1" max="604" placeholder="Sayfa (1–604) · şu an ${okP}" inputmode="numeric"><button id="fPg">Git</button></div><div class="seg okft3">${tab('s','Sûreler')}${tab('c','Cüzler')}${tab('y','Ayraçlar ('+Y.length+')')}</div></div><div class="okfl">${L}</div>`);
+  okPanel(`<div class="okfh"><h3>${dl?'Dinle · sûre seç':'Fihrist'}</h3>${dl?`<label style="margin-top:0">Kâri</label><select id="fR" style="margin-bottom:10px">${RECITERS.map(r=>`<option value="${r[0]}"${r[0]===set.reciter?' selected':''}>${esc(r[1])}</option>`).join('')}</select>`:''}<div class="okfs"><input type="number" id="fP" min="1" max="604" placeholder="Sayfa (1–604) · şu an ${okP}" inputmode="numeric"><button id="fPg">Git</button></div><div class="seg okft3">${tab('s','Sûreler')}${tab('c','Cüzler')}${tab('y','Ayraçlar ('+Y.length+')')}</div></div><div class="okfl">${L}</div>`);
   const I=$('#okPanI');$$('[data-t]',I).forEach(b=>b.onclick=()=>okFihrist(b.dataset.t));
   const git=()=>{const v=+$('#fP').value;if(v>=1&&v<=604){okPanelKapat();okPage(v)}else toast('1 ile 604 arasında bir sayfa yaz')};$('#fPg').onclick=git;$('#fP').onkeydown=e=>{if(e.key==='Enter')git()};
-  $$('.okfi[data-p]',I).forEach(b=>b.onclick=e=>{if(e.target.closest('.okfx'))return;okPanelKapat();okPage(+b.dataset.p)});
+  const fR=$('#fR');if(fR)fR.onchange=()=>{set.reciter=fR.value;save()};
+  $$('.okfi[data-p]',I).forEach(b=>b.onclick=async e=>{if(e.target.closest('.okfx'))return;okPanelKapat();const sv=+b.dataset.s;await okPage(+b.dataset.p);
+    if(dl){const q=PG[okP-1];const s0=sv||q[0],n0=sv?1:q[1];try{stopAudio()}catch(x){}try{await loadSurah(s0,null,true);playAyah(n0);$('#okDin').classList.add('on');okDinIkon()}catch(x){toast(MSG.loadErr[LANG])}}});
   $$('.okfx',I).forEach(b=>b.onclick=()=>{LS.set('mihrab.okYr',okAyraclar().filter(y=>y.p!==+b.dataset.x));okBaslik(okP);okFihrist('y')});
   const on=$('.okfi.on',I);if(on)setTimeout(()=>on.scrollIntoView({block:'center'}),0)}
 function okAyarPanel(){const sz=set.okSz||Math.min(30,Math.max(26,set.qsize-6)),lh=set.okLh||2.3,z=set.okZemin||'krem';
@@ -1748,7 +1768,7 @@ async function okPage(p,yon){p=Math.min(604,Math.max(1,p||1));await okFont();okP
   B.innerHTML=r.hata?`<section class="okp" data-p="${p}"><div class="okhata">${r.h}<p><button class="okon" onclick="okPage(${p})">${trS('Tekrar dene')}</button></p></div></section>`:
    `<section class="okp" data-p="${p}"><div class="okpu"><span>الجزء ${toAr(okCuz(p))}</span><span>سُورَةُ ${S_AR[s0-1]}</span><span>${toAr(p)}</span></div><div class="okcer"><div class="okc2"><div class="okic">${r.h}</div></div></div><div class="okpa">${p>=604?'صَدَقَ ٱللَّهُ ٱلْعَظِيمُ':toAr(p)}</div></section>`;
   if(r.qcf)qcfFit();okSigdir();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(n===okNesil){if(r.qcf)qcfFit();okSigdir()}});
-  if(yon)try{B.animate([{transform:`translateX(${yon>0?-46:46}px)`,opacity:.25},{transform:'none',opacity:1}],{duration:230,easing:'cubic-bezier(.2,.7,.3,1)'})}catch(e){}
+  if(yon)try{B.animate([{transform:Math.abs(yon)>1?`translateY(${yon>0?50:-50}px)`:`translateX(${yon>0?-46:46}px)`,opacity:.25},{transform:'none',opacity:1}],{duration:230,easing:'cubic-bezier(.2,.7,.3,1)'})}catch(e){}
   if(st.playing){const o=$(`#okB .oa[data-s="${st.s}"][data-n="${st.playA}"]`);if(o)o.classList.add('playing')}
   if(!r.hata)setTimeout(()=>{if(n===okNesil){if(p<604)okSayfa(p+1).catch(()=>{});if(p>1)okSayfa(p-1).catch(()=>{})}},500)}
 /* Yazıyı çerçeveye sığdır: ayarlardaki boyut en büyük değerdir; sayfa taşarsa yazı küçülür */
@@ -1757,10 +1777,11 @@ function okSigdir(){const B=$('#okB'),C=B&&B.querySelector('.okic');if(!C||B.cla
   let lo=12,h=hi;for(let i=0;i<10;i++){const m=(lo+h)/2;C.style.fontSize=m+'px';if(sig())lo=m;else h=m}C.style.fontSize=lo+'px'}
 function okSigdirGec(){clearTimeout(okSigdirGec.t);okSigdirGec.t=setTimeout(()=>{if($('#okB .qcf, #okB.qcf'))qcfFit();okSigdir()},120)}
 (function(){const K=$('.ok-body');if(!K)return;let x0=0,y0=0,iz=0,dx=0;const B=()=>$('#okB');
-  K.addEventListener('touchstart',e=>{if(e.touches.length!==1){iz=0;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY;iz=1;dx=0},{passive:true});
-  K.addEventListener('touchmove',e=>{if(!iz)return;dx=e.touches[0].clientX-x0;const dy=e.touches[0].clientY-y0;if(Math.abs(dy)>Math.abs(dx)*1.2&&Math.abs(dy)>12){iz=0;B().style.transform='';return}
+  let dy=0,dik=0;K.addEventListener('touchstart',e=>{if(e.touches.length!==1){iz=0;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY;iz=1;dx=0;dy=0;dik=0},{passive:true});
+  K.addEventListener('touchmove',e=>{if(!iz)return;dx=e.touches[0].clientX-x0;dy=e.touches[0].clientY-y0;if(!dik&&Math.abs(dy)>Math.abs(dx)*1.2&&Math.abs(dy)>12){if(B().classList.contains('ml')){iz=0;B().style.transform='';return}dik=1}
+    if(dik){const sinir=(dy<0&&okP>=604)||(dy>0&&okP<=1);B().style.transform=`translateY(${dy*(sinir?.1:.3)}px)`;return}
     if(Math.abs(dx)>8){const sinir=(dx>0&&okP>=604)||(dx<0&&okP<=1);B().style.transform=`translateX(${dx*(sinir?.12:.35)}px)`}},{passive:true});
-  const bit=()=>{if(!iz)return;iz=0;B().style.transform='';if(Math.abs(dx)<55)return;if(dx>0&&okP<604)okPage(okP+1,1);else if(dx<0&&okP>1)okPage(okP-1,-1)};
+  const bit=()=>{if(!iz)return;iz=0;B().style.transform='';if(dik){if(Math.abs(dy)<60)return;if(dy<0&&okP<604)okPage(okP+1,2);else if(dy>0&&okP>1)okPage(okP-1,-2);return}if(Math.abs(dx)<55)return;if(dx>0&&okP<604)okPage(okP+1,1);else if(dx<0&&okP>1)okPage(okP-1,-1)};
   K.addEventListener('touchend',bit);K.addEventListener('touchcancel',()=>{iz=0;B().style.transform=''});
   addEventListener('resize',()=>{if(!$('#okuma').classList.contains('hide'))okSigdirGec()});
   document.addEventListener('keydown',e=>{if($('#okuma').classList.contains('hide'))return;if(e.key==='ArrowLeft'&&okP<604)okPage(okP+1,1);if(e.key==='ArrowRight'&&okP>1)okPage(okP-1,-1)})})();
@@ -2005,7 +2026,7 @@ function settings(){
    <section><h4>Namaz ve Kur'an bölümünde Kur'an</h4>
     <div class="seg"><button data-ob="mushaf" class="${set.okBicim==='mushaf'?'on':''}">Mushaf (sayfa sayfa)</button><button data-ob="dirase" class="${set.okBicim!=='mushaf'?'on':''}">Dirâset gibi (sûre sûre)</button></div>
     <label class="ck"><input type="checkbox" id="ohC" ${set.okMedine?'checked':''}> Mushafta Medine baskısının birebir sayfa hattını kullan (satırlar sık olur)</label>
-    <p class="note"><b>Mushaf</b>: Kur'an tek sayfa hâlinde, çerçeveli Medine düzeninde açılır; sayfayı çevirmek için parmağınızla sağa (sonraki) veya sola (önceki) kaydırın. Üstte cüz, sayfa ve ayraç; altta Fihrist, Meâl, Ayarlar ve Dinle vardır. Sayfaya dokununca düğmeler gizlenir.</p></section>
+    <p class="note"><b>Mushaf</b>: Kur'an tek sayfa hâlinde, çerçeveli Medine düzeninde açılır; sayfayı çevirmek için parmağınızla sağa veya yukarı (sonraki), sola veya aşağı (önceki) kaydırın. Üstte cüz, sayfa ve ayraç; altta Fihrist, Meâl, Ayarlar ve Dinle vardır. Sayfaya dokununca düğmeler gizlenir.</p></section>
    <section><h4>Nasıl çalışılır?</h4><div class="seg"><button id="nsApp">Uygulama tanıtımı</button><button id="nsKr">Kur'an Dirâsesi</button></div></section>
    <section><h4>Meâller</h4><label class="ck"><input type="checkbox" id="smC" ${set.showMeal?'checked':''}> <b>Seçili meâli âyetin altında hep göster</b></label><p class="note">Kapalıyken meal, diğer kutular gibi <b>Meâller</b> düğmesine basınca açılır. Sıralama ve vurgulama için seçin:</p>${MEALS.map(m=>`<label class="ck"><input type="checkbox" data-m="${m[0]}" ${set.meals.includes(m[0])?'checked':''}> ${m[1]}</label>`).join('')}</section>
    <section style="grid-column:1/-1"><h4>İnternetsiz kullanım</h4><p class="note">Kur'an metnini ve meâlleri bir kez indirin; uygulama internetsiz de açılır. Okuduğunuz tefsirler de cihazda saklanır.</p><button class="pill" id="offB">İnternetsiz kullanım için indir</button> <span class="note" id="offI"></span></section>
@@ -2099,7 +2120,7 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
   $('#okX').onclick=()=>{try{stopAudio()}catch(e){}showHome()};$('#ezX').onclick=openNamaz;
   if(set.okMeal===true)set.okMeal='tr';
   $('#okB').addEventListener('click',e=>{if(e.target.closest('button'))return;const a=e.target.closest('.oa');if(a)return okSec(a);if(okSecili)return okSec(null);$('#okuma').classList.toggle('tam')});
-  $('#okFh').onclick=()=>okFihrist('s');$('#okCz').onclick=()=>okFihrist('c');$('#okYr').onclick=okAyracDegis;$('#okMl').onclick=okMealPanel;okMealEt();$('#okAy').onclick=okAyarPanel;$('#okSy').onclick=okGitPanel;
+  $('#okFh').onclick=()=>okFihrist('s',0);$('#okCz').onclick=()=>okFihrist('c',0);$('#okYr').onclick=okAyracDegis;$('#okMl').onclick=okMealPanel;okMealEt();$('#okAy').onclick=okAyarPanel;$('#okSy').onclick=okGitPanel;
   $('#okDin').onclick=()=>{if(st.playing&&$('#okDin').classList.contains('on')){stopAudio();$('#okDin').classList.remove('on');okDinIkon()}else okDinle()};
 
   $('#okPan').onclick=e=>{if(e.target.id==='okPan')okPanelKapat()};

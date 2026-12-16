@@ -186,12 +186,19 @@
    '<div class="e-mw" aria-hidden="true"><div class="e-mp" role="dialog" aria-label="Hızlı erişim"></div></div>';
   document.documentElement.classList.add('slv-acik');document.body.appendChild(d);requestAnimationFrame(function(){d.classList.add('ac')});
   var hi=d.querySelector('.e-hi'),pl=d.querySelector('.e-pl'),nf=d.querySelector('.e-nf'),tm=0,sonI=-1,sonDk=-1;
-  function konum(){kapa();setTimeout(function(){try{openVakit()}catch(e){}},60)}
-  function ayar(){kapa();setTimeout(function(){try{openVakit();if(window.MV&&typeof vkAyarlar==='function')vkAyarlar()}catch(e){}},80)}
-  function ciz(){var D=durum();
+  /* Ayarlar ve konum: eski Ezan Vakti sayfası açılmaz; pencere bu ekranın üstünde açılır, kapanınca bu ekrana dönülür */
+  function gizle(){d.style.display='none';document.documentElement.classList.remove('slv-acik')}
+  function geriGel(){loc=J('mihrab.loc');st=J('mihrab.pt2');sonI=-1;d.style.display='';document.documentElement.classList.add('slv-acik');ciz()}
+  function pencere(fn,dene){if(!window.MV){if((dene||0)<25)return setTimeout(function(){pencere(fn,(dene||0)+1)},200);kapa();return setTimeout(function(){try{openVakit()}catch(e){}},60)}
+   gizle();try{fn()}catch(e){}
+   if(!document.querySelector('.vks,.mvs'))return geriGel();
+   var mo=new MutationObserver(function(){if(!document.querySelector('.vks,.mvs')){mo.disconnect();setTimeout(geriGel,60)}});mo.observe(document.body,{childList:true})}
+  function konum(){pencere(function(){vkKonumSec()})}
+  function ayar(){pencere(function(){vkAyarlar()})}
+  function ciz(){if(d.style.display==='none')return;var D=durum();
    if(!D){hi.innerHTML='<div class="e-ht"><div><div class="e-nl">Ezan vakti</div><div class="e-nn"><b class="e-sr">Konumunu seç</b></div></div></div>'+
      '<div class="e-cd"><small>Vakitlerin burada görünmesi için bir kez şehrini seç.</small></div><button class="e-kon" type="button">Şehrimi seç</button>';
-    hi.querySelector('.e-kon').onclick=konum;nf.style.display='none';pl.style.display='none';clearInterval(tm);return}
+    hi.querySelector('.e-kon').onclick=konum;nf.style.display='none';pl.style.display='none';sonI=-1;loc=J('mihrab.loc');st=J('mihrab.pt2');return}
    var kal=Math.max(0,Math.round((D.sira.z-D.n)/1000)),h=Math.floor(kal/3600),m=Math.floor(kal%3600/60),sn=kal%60;
    if(!hi.firstChild||D.i!==sonI){sonI=D.i;sonDk=-1;
     hi.innerHTML='<div class="e-ht"><div><div class="e-nl">Sıradaki vakit</div><div class="e-nn"><b class="e-sr">'+D.sira.ad+'</b><span class="e-ar">'+D.sira.ar+'</span></div></div><span class="e-kr"></span></div>'+
