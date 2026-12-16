@@ -40,4 +40,23 @@
 - fa 04: *Bir oyunun yolculuğu* (satranç: çaturanga → çatrang → şatranc) · okuma: edatların yön anlamı · deneme: tuz, göçebe halıları ve kök boya, deve.
 - en 05: *Sırayı değiştiren tepe* (Göbekli Tepe) · okuma: gramer dedektifi · deneme: Terrakotta Ordusu, Ürdün'de 14.400 yıllık ekmek, ağaç halkaları.
 - fa 05: *Baharla başlayan takvim* (Celâlî takvim 471/1079, 1304 yasası) · okuma: cümlelerin dedektifi · deneme: Terrakotta Ordusu, Merâga rasathanesi, ağaç halkaları.
-- Sıradaki: en 06, fa 06 (Cloze Test).
+- en 06: *Marangoz ve Deniz* (boylam, Harrison 1759, 1773) · okuma: cloze'un doğuşu (Taylor 1953) · deneme: Braille, kutup sumrusu, Roma betonu, deniz feneri.
+- en 07: *98 kelime için 16 saat* (Atlantik kablosu 1858, 1866) · okuma: başkasının cümlesini bitirmek · deneme: şemsiye (Hanway), güvercin.
+- en 08: *Üç yazıyla tek mesaj* (Reşid taşı, Champollion 1822) · okuma: beş tanık · deneme: altyazı çevirisi.
+- en 09: *Ceylan derisi üzerinde okyanus* (Piri Reis 1513) · okuma: tünelin ucundaki fiil · deneme: İdrîsî 1154, parşömen.
+- en 10: *Yazın gelmediği yıl* (Tambora 1815) · okuma: bavul ve etiket · deneme: çöl tohumları, halk kütüphaneleri 1850, açık ofis, ortak saat.
+- en 11: *İnsanları okuyan at* (Hans, Pfungst) · okuma: kardaki izler · deneme: dar evler, penguenler, Perec, Wald.
+- en 12: *Saniyenin onda ikisi* (konuşmada sıra) · okuma: kapının ardındaki ses · 13 diyalog.
+- en 13: *İki kez söylenen köprü* (Mostar 1566, 1993, 2004) · okuma: terzinin sorusu · deneme: taş kemer.
+- en 14: *Uyuyan tohumların kütüphanesi* (Svalbard 2008, 2015) · okuma: deredeki eksik taş.
+- en 15: *Çobanların kara taşı* (kurşun kalem, Conté) · okuma: yanlış düğündeki konuk · deneme: sokak lambaları.
+- en 16: *Kutunun içindeki gökyüzü* (Antikythera) · deneme: mikrodalga fırın, tekerlekli bavul, geko.
+- en 17: *Doktor ve tulumba* (John Snow 1854) · deneme: penisilin, plasebo, Semmelweis.
+- en 18: *Evine dönemeyen fakih* (İbn Battûta) · deneme: Bağdat 762, Selâhaddin 1187, İnka koşucuları, Hicaz Demiryolu.
+- en 19: *Yanabilen para* (Çin ve Tebriz 1294) · deneme: Ford 1914, reçel deneyi, Venedik.
+- en 20: *İlk kim yardım edecek?* (seyirci etkisi) · deneme: esneme, bavul bekleme, Asch.
+- en 21: *Bir dil yapan çocuklar* (Nikaragua işaret dili) · deneme: Hay bin Yakzan, Parry ve sözlü destan, Kâşgarlı.
+- en 22: *Kapanmaya başlayan delik* (ozon, Montreal 1987) · deneme: Yellowstone kurtları, turba, deniz kaplumbağası.
+- en 23: *Unutmaya karşı bir kitap* (Dunant, Solferino 1859) · deneme: Magna Carta, Hılfü'l-fudûl, gizli oy.
+- en 24: *Kitaplarından kuşkulanan adam* (İbnü'l-Heysem) · okuma: sınav sabahı · deneme: maraton, satranç belleği.
+- **İngilizce C2 tamam (24/24).** Kalan yalnız Farsça. Sıradaki: fa 06 (Cloze Test).
