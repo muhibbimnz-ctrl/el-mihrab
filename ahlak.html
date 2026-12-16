@@ -38,7 +38,7 @@ input#ara{width:100%;border:1px solid #dccacd;border-radius:14px;padding:11px 14
 <div class="sek"><button id="sK">Konular</button><button id="sM">Muhasebe</button><button id="sH">Hakkında</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.AHLAK_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
-<script src="kitap-rafi.js?v=2"></script><script>window.AHLAK_HAZIR=1;
+<script src="kitap-rafi.js?v=3"></script><script>window.AHLAK_HAZIR=1;
 const HV='2';let KN=[];const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};

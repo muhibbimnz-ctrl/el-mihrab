@@ -16,6 +16,12 @@
  if(!document.getElementById('home'))return;
  /* Ezan vakti ekranından bir bölüm açıldıysa (DON işareti) geri dönülünce bu ekran yeniden açılır:
     uygulama içi bölümlerde ana sayfa görününce, ayrı sayfalarda (kıble, kaza…) index.html yeniden yüklenince */
+ /* Bilgisayarda (fare ile kullanılan, dokunmatik olmayan cihaz) bu ekran hiç açılmaz; doğrudan ana sayfa (eski hâli) gelir.
+    Telefon ve tablette (iPad dâhil) her açılışta görünmeye devam eder. */
+ var MAS=(function(){try{var u=navigator.userAgent||'';if(/Android|iPhone|iPad|iPod|Mobi|Tablet|Silk|Kindle|PlayBook|BlackBerry|Opera Mini|IEMobile/i.test(u))return false;
+  if(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)return false;return matchMedia('(pointer:fine)').matches&&matchMedia('(hover:hover)').matches}catch(e){return false}})();
+ window.mihrabMasaustu=MAS;
+ if(MAS){try{sessionStorage.removeItem('mihrab.slvDon')}catch(e){}return}
  var DON='mihrab.slvDon',ilk=false;
  try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash){sessionStorage.removeItem(DON);ilk=true}}
   else if(!(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))){var r=document.referrer;if(!(r&&r.indexOf(location.origin)===0))ilk=true}
