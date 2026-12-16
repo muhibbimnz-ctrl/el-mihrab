@@ -1,4 +1,8 @@
-@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;500;600;700&display=swap");
+/* Yazı tipleri sitenin kendi dosyalarından (fonts/, Source Sans 3 ve Source Serif 4'ün Türkçe alt kümesi, OFL).
+   font-display:optional → yazı tipi ilk çizime yetişmezse o sayfada hiç değiştirilmez; açılışta harfler/kutular kaymaz. */
+@font-face{font-family:"MX Sans";src:url(fonts/mx-sans.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:optional}
+@font-face{font-family:"MX Serif";src:url(fonts/mx-serif.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:optional}
+@font-face{font-family:"MX Serif";src:url(fonts/mx-serif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:optional}
 /* el-Mihrâb ortak tasarım katmanı (mihrab-ui.js ile). Krem kâğıt, altın çerçeve, mihrap kemeri rozetler.
    Tema: html.mx[data-mx=yesil|mavi|mor|krem] — ana ekran temasıyla aynı (localStorage mihrab.anaTema).
    Sayfanın kendi stilleri !important ile yazıldığı için buradaki kurallar da çoğunlukla !important'tır. */
@@ -9,8 +13,8 @@ html.mx{
  --mx-altin:#B8924A;--mx-altin2:#D8BE86;--mx-altinK:#9A7433;--mx-altinS:#F3E8CF;
  --mx-cizgi:#E6D5AE;--mx-ink:#25261F;--mx-ink2:#4D4A3F;--mx-muted:#7A7363;
  --mx-on:#B0782C;
- --mx-serif:"Source Serif 4","Libre Caslon Text","Noto Serif",Georgia,"Times New Roman",serif;
- --mx-sans:"Source Sans 3","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ --mx-serif:"MX Serif","Noto Serif",Georgia,"Times New Roman",serif;
+ --mx-sans:"MX Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
  --mx-golge:0 2px 0 rgba(255,255,255,.7) inset,0 6px 16px -10px rgba(90,64,20,.35);
  --mx-desen:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23B8924A' stroke-opacity='.10' stroke-width='1'%3E%3Cpath d='M60 18l12 30 30 12-30 12-12 30-12-30-30-12 30-12z'/%3E%3Cpath d='M30 30h60v60H30z'/%3E%3Cpath d='M0 0l30 30M120 0L90 30M0 120l30-30M120 120L90 90M60 0v18M60 102v18M0 60h18M102 60h18'/%3E%3C/g%3E%3C/svg%3E");
 }
@@ -510,3 +514,38 @@ html.mx[data-mxs=kadem] .ust-etiket{text-align:center;padding:0 12px}
  html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important;font-size:14px}
  html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}
 }
+
+/* ═════ 6. tur: ana ekran tek seferde oturur ═════
+   Ana ekrandaki her yazı aynı (kendi sunucumuzdaki) yazı tipiyle çizilir; Google'dan sonradan gelen yazı tipi harfleri kaydırmaz. */
+html.mx.mx-evde body,html.mx #home,html.mx .mx-alt,html.mx.mx-evde footer.player{font-family:var(--mx-sans)!important}
+/* "İndir" düğmesi ilk çizimde yerinde (mihrab-ui.js koyar); indir.js'in sonradan eklediği stil ölçüsünü değiştirmez */
+html.mx #home .mh-sat .ind-pill{display:inline-flex;flex:none;align-items:center;gap:6px;border:0;border-radius:999px;margin:0 4px 0 auto;padding:7px 11px;background:#F5C76B;color:#1d1a14;font:700 14px/1 var(--mx-sans);white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer;height:32px}
+html.mx #home .mh-sat .ind-pill svg{width:16px;height:16px;flex:none}
+html.mx #home .mh-sat .ind-pill .ind-uz{display:none}html.mx #home .mh-sat .ind-pill .ind-ks{display:inline}
+@media(min-width:481px){html.mx #home .mh-sat .ind-pill .ind-uz{display:inline}html.mx #home .mh-sat .ind-pill .ind-ks{display:none}html.mx #home .mh-sat .ind-pill{padding:7px 13px}}
+html.mx #home .mh-sat .mh-ay{margin-left:0!important}
+html.mx #home .mx-ad-t{flex:1 1 auto;overflow:hidden}
+html.mx #home .mx-ad-t small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.mx #home .mx-ad-t b{overflow:hidden;text-overflow:ellipsis}
+/* Kutucuk başlığı tek satır: yazı tipi değişse de kutunun içi oynamaz */
+html.mx body #home .hmgrid .tile.mx-tile b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block!important;flex:none!important;max-width:100%}
+html.mx #home .mx-vb,html.mx #home .mx-vb *{white-space:nowrap}
+html.mx #home .mx-vb span{overflow:hidden;text-overflow:ellipsis;min-width:0}
+/* Telefonda (≤899px) kutucuk başlığı kutuya sığacak boyda: "Namaz ve Kur'an" kesilmez */
+@media (max-width:899px){html.mx body #home .hmgrid .tile.mx-tile b{font-size:max(14.5px,min(clamp(15px,2.15vh,18.5px),calc((50vw - 56px)/8.4)))!important}}
+/* Kutucuk yüksekliği ızgaradan gelir; içindekiler sığmazsa (kısa ekran) önce çip, sonra rozet küçülür — taşan yarım çip görünmez */
+html.mx body #home .hmgrid .tile.mx-tile{container-type:size}
+@container (max-height:156px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:none!important}}
+@container (max-height:120px){html.mx body #home .hmgrid .tile.mx-tile:not(#hSesli) .mx-rozet{width:31px!important;height:37px!important}}
+@container (max-height:100px){html.mx body #home .hmgrid .tile.mx-tile:not(#hSesli) .hm-sub{-webkit-line-clamp:1!important}}
+/* Tarayıcıda (uygulama kurulu değilken) başlık satırı: İndir düğmesi yalnız simge, başlık sığacak boyda */
+@media (max-width:480px){
+ html.mx.mx-web #home .mh-sat .ind-pill{width:34px;height:34px;padding:0;justify-content:center;margin:0 2px 0 auto}
+ html.mx.mx-web #home .mh-sat .ind-pill .ind-ks,html.mx.mx-web #home .mh-sat .ind-pill .ind-uz{display:none}
+ html.mx.mx-web #home .mh-sat .mh-ay{width:38px}
+ html.mx.mx-web #home .mh-ust .mh-ad{gap:10px!important}
+ html.mx.mx-web #home .mh-ust .mh-lg{width:min(clamp(44px,7vh,62px),52px)!important;height:min(clamp(44px,7vh,62px),52px)!important}
+ html.mx.mx-web .mx-ad-t b{font-size:min(clamp(28px,4.6vh,40px),calc((100vw - 222px)/4.5))!important}
+}
+/* Ana sayfa açılırken alt menü ve oynatıcı da kutucuklarla birlikte, aynı anda görünür */
+html.mx[data-mxs=index]:not(.mx-hazir) .mx-alt,html.mx[data-mxs=index]:not(.mx-hazir) footer.player{visibility:hidden}

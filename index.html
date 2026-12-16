@@ -10,6 +10,7 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||docum
 if(localStorage.getItem('mihrab.tanitim'))return;location.replace('tanitim')}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" href="fonts/mx-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/mx-serif.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/mx-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#0e5a43">
 <meta name="description" content="el-Mihrâb — Kur'ân-ı Kerîm, meâller, tefsir, i'râb, belâgat ve kıraat tek sayfada">
 <link rel="manifest" href="manifest.webmanifest">
@@ -627,7 +628,7 @@ html.web #home #hKadem b,
 html.web #home #hDiller b{font-size:22px!important}
 @media (min-aspect-ratio:1/1){html.web #home .hmgrid{grid-template-columns:repeat(4,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important}html.web #home .hmgrid .tile svg{width:64px!important;height:52px!important}html.web #home .hmgrid .tile b{font-size:20px!important}html.web #home .hm-sub{font-size:13.5px!important}}
 }
-</style><link rel="stylesheet" href="mihrab-ui.css?v=9"><script src="mihrab-ui.js?v=4"></script>
+</style><link rel="stylesheet" href="mihrab-ui.css?v=10"><script src="mihrab-ui.js?v=5"></script>
 </head>
 <body>
 <header class="top">
@@ -662,7 +663,7 @@ html.web #home #hDiller b{font-size:22px!important}
   <style>html body #home .hmgrid #hKadem,html body #home .hmgrid #hDiller{grid-column:span 1;flex-direction:column!important;justify-content:center!important;padding:10px 8px!important;gap:3px!important;text-align:center}html body #home .hmgrid #hKadem::after,html body #home .hmgrid #hDiller::after{display:none}html body #home .hmgrid #hKadem svg,html body #home .hmgrid #hDiller svg{flex:none;width:40px!important;height:30px!important}html body #home .hmgrid #hKadem b,html body #home .hmgrid #hDiller b{font-size:16px!important}html body #home .hmgrid #hKadem .hm-sub,html body #home .hmgrid #hDiller .hm-sub{flex:none!important;padding:0!important;text-align:center!important;font-size:11.5px!important;line-height:1.3}@media (min-aspect-ratio:1/1){html.uyg body #home .hmgrid #hKadem,html.uyg body #home .hmgrid #hDiller,html.web body #home .hmgrid #hKadem,html.web body #home .hmgrid #hDiller{grid-column:span 2;flex-direction:row!important;gap:14px!important}}</style>
   </div>
   
-</div></section><script src="vakit.js?v=4"></script><script src="salavat.js?v=4"></script><script src="indir.js?v=1" defer></script><script>(function(){try{if(location.hash)return;var nv=performance.getEntriesByType("navigation")[0],sc=null,hs=history.state;if(hs&&hs.ad)sc=hs.ad;else if(nv&&nv.type==="reload"){try{sc=sessionStorage.getItem("mihrab.scr")}catch(e){}}if(sc&&sc!=="home")return;document.getElementById("home").classList.remove("hide")}catch(e){}})();</script><script>(function(){var h=document.getElementById('home'),d=document.documentElement;var tc=document.querySelector('meta[name=theme-color]'),tc0=tc&&tc.content;function g(){var ev=!h.classList.contains('hide');d.classList.toggle('evde',ev);if(tc){var at='';try{at=localStorage.getItem('mihrab.anaTema')||''}catch(e){}tc.content=ev?((window.__ANT||{})[(window.__ANT||{})[at]?at:(d.classList.contains('uyg')?'mihrab':'krem')]||'#2B3D6E'):tc0}if(!h.classList.contains('hide'))d.classList.remove('yukl')}g();var mm=document.querySelector('main');if(mm)try{new MutationObserver(function(){if(mm.childElementCount)setTimeout(function(){d.classList.remove('yukl')},60)}).observe(mm,{childList:true,subtree:true})}catch(e){}try{new MutationObserver(g).observe(h,{attributes:true,attributeFilter:['class']})}catch(e){}})();</script><script>/* ust.js gömülü: ana sayfanın üst alanı ilk boyamada hazır olsun */
+</div></section><script src="vakit.js?v=4"></script><script src="salavat.js?v=5"></script><script src="indir.js?v=1" defer></script><script>(function(){try{if(location.hash)return;var nv=performance.getEntriesByType("navigation")[0],sc=null,hs=history.state;if(hs&&hs.ad)sc=hs.ad;else if(nv&&nv.type==="reload"){try{sc=sessionStorage.getItem("mihrab.scr")}catch(e){}}if(sc&&sc!=="home")return;document.getElementById("home").classList.remove("hide")}catch(e){}})();</script><script>(function(){var h=document.getElementById('home'),d=document.documentElement;var tc=document.querySelector('meta[name=theme-color]'),tc0=tc&&tc.content;function g(){var ev=!h.classList.contains('hide');d.classList.toggle('evde',ev);if(tc){var at='';try{at=localStorage.getItem('mihrab.anaTema')||''}catch(e){}tc.content=ev?((window.__ANT||{})[(window.__ANT||{})[at]?at:(d.classList.contains('uyg')?'mihrab':'krem')]||'#2B3D6E'):tc0}if(!h.classList.contains('hide'))d.classList.remove('yukl')}g();var mm=document.querySelector('main');if(mm)try{new MutationObserver(function(){if(mm.childElementCount)setTimeout(function(){d.classList.remove('yukl')},60)}).observe(mm,{childList:true,subtree:true})}catch(e){}try{new MutationObserver(g).observe(h,{attributes:true,attributeFilter:['class']})}catch(e){}})();</script><script>/* ust.js gömülü: ana sayfanın üst alanı ilk boyamada hazır olsun */
 /* el-Mihrâb ortak üst alan: selam, sıradaki namaz vakti, kaldığın âyet. Kadem dışındaki sayfalara eklenir.
    Vakitler ana sayfanın kaydettiği verilerden okunur (localStorage mihrab.loc, mihrab.pt2); kaldığın âyet beyan2.last.
    Renk: Sabah Ferahlığı seçiliyse turkuaz, diğer durumlarda Gece Mavisi. */
@@ -703,11 +704,16 @@ html.web #home #hDiller b{font-size:22px!important}
  function kadem(){var k=0;try{var o=JSON.parse(localStorage.getItem('kadem.v1')||'{}');for(var x in o)if(/^p\./.test(x))k++}catch(e){}return k}
  function ciz(el){var h=new Date().getHours(),v=vakit(),l=g('beyan2.last')||{s:1,a:1},s=Math.min(114,Math.max(1,+l.s||1)),a=+l.a||1;
   el.className='mh-ust'+(tema()==='b'?' b':'');
-  el.innerHTML='<div class="mh-in"><span class="mh-arb" lang="ar">المِحْرَاب</span><div class="mh-sel">'+(h<5?'Hayırlı geceler':h<11?'Hayırlı sabahlar':h<17?'Hayırlı günler':h<22?'Hayırlı akşamlar':'Hayırlı geceler')+'</div>'+
+  /* İkinci çizimden itibaren yalnız değişen yazılar güncellenir: başlık baştan kurulmaz (logo bir an boş görünüp titremesin) */
+  var yeni=el.__kuruldu?document.createElement('div'):el;
+  yeni.innerHTML='<div class="mh-in"><span class="mh-arb" lang="ar">المِحْرَاب</span><div class="mh-sel">'+(h<5?'Hayırlı geceler':h<11?'Hayırlı sabahlar':h<17?'Hayırlı günler':h<22?'Hayırlı akşamlar':'Hayırlı geceler')+'</div>'+
    '<div class="mh-sat"><a class="mh-ad" href="index.html"><img class="mh-lg" src="icon-192.png" alt="" width="34" height="34">El-Mihrâb</a>'+(document.getElementById('home')&&el.closest&&el.closest('#home')?'<button class="mh-ay" type="button" aria-label="Ayarlar" title="Ayarlar" onclick="window.anaAyar&&anaAyar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>':'')+'</div><div class="mh-slo">İlimle aydınlanan yol…</div><div class="mh-dua">Beni dualarınızda unutmayın</div><div class="mh-slo2">İlim, İbadet ve Huzur</div><div class="mh-oz">'+
    '<a href="index.html#namaz"><b>'+(v?v.s:'—')+'</b><small>'+(v?v.ad+' · '+sure(v.kal):'Ezan vakti')+'</small></a>'+
    '<a href="index.html#'+s+'-'+a+'"><b>'+s+':'+a+'</b><small>'+SN[s-1]+'</small></a>'+
-   '<a href="kadem.html"><b>'+kadem()+'</b><small>Kadem konusu</small></a></div></div>'}
+   '<a href="kadem.html"><b>'+kadem()+'</b><small>Kadem konusu</small></a></div></div>';
+  if(!el.__kuruldu){el.__kuruldu=1;return}
+  [['.mh-sel','textContent'],['.mh-oz','innerHTML']].forEach(function(x){var a=el.querySelector(x[0]),b=yeni.querySelector(x[0]);if(a&&b&&a[x[1]]!==b[x[1]])a[x[1]]=b[x[1]]});
+  try{dispatchEvent(new Event('mhust'))}catch(e){}}
  function kur(){if(document.querySelector('.mh-ust'))return;
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   var el=document.createElement('header'),yer=document.querySelector('#home .hm');
@@ -1447,7 +1453,7 @@ function gunluk(){hutbeVaaz();
    <button class="dv" id="gDv"><span class="di"><svg viewBox="0 0 24 24">${NI.tefsir}</svg></span><span class="dt"><b>${trS('Tefsirli okuma')}</b><small>${esc(SN()[(lr.s||1)-1])} ${lr.s||1}:${lr.a||1}</small></span></button>`;
   $('#gDm').onclick=()=>openOkuma();$('#gDv').onclick=()=>{hideScr();loadSurah(lr.s||1,lr.a>1?lr.a:null)};
 }
-async function ptNext(){const r=await ptData().catch(()=>null);if(!r)return;const now=new Date(),mins=now.getHours()*60+now.getMinutes();const T=PN.map(p=>[p,String(r.t[p[0]]||'').slice(0,5)]);const tm=T.map(([p,v])=>{const[a,b]=v.split(':').map(Number);return a*60+b});let ni=tm.findIndex(x=>x>mins);if(ni<0)ni=0;let left=(tm[ni]>mins?tm[ni]:tm[ni]+1440)-mins;$('#hNx').textContent=`${pnm(T[ni][0])} ${T[ni][1]} · ${Math.floor(left/60)} sa ${left%60} dk`}
+async function ptNext(){const r=await ptData().catch(()=>null);if(!r)return;const now=new Date(),mins=now.getHours()*60+now.getMinutes();const T=PN.map(p=>[p,String(r.t[p[0]]||'').slice(0,5)]);const tm=T.map(([p,v])=>{const[a,b]=v.split(':').map(Number);return a*60+b});let ni=tm.findIndex(x=>x>mins);if(ni<0)ni=0;let left=(tm[ni]>mins?tm[ni]:tm[ni]+1440)-mins;if(!document.documentElement.classList.contains('mx'))$('#hNx').textContent=`${pnm(T[ni][0])} ${T[ni][1]} · ${Math.floor(left/60)} sa ${left%60} dk`}
 const PN=[['Fajr','İmsak','الفجر','Fajr'],['Sunrise','Güneş','الشروق','Sunrise'],['Dhuhr','Öğle','الظهر','Dhuhr'],['Asr','İkindi','العصر','Asr'],['Maghrib','Akşam','المغرب','Maghrib'],['Isha','Yatsı','العشاء','Isha']];
 const pnm=p=>LANG==='ar'?p[2]:LANG==='en'?p[3]:p[1];
 /* Güneş konumuna göre namaz vakti hesabı (Diyanet: imsak 18°, yatsı 17°, temkinli) — internet yoksa kullanılır */
@@ -2065,7 +2071,7 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
   if(h)loadSurah(+h[1],+(h[2]||0)||null);else if(location.hash==='#dirase'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}kuranDirase()}else if(location.hash==='#okuma'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}openOkuma()}else if(location.hash==='#namaz'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}sureSonra();openNamaz()}else{const hs=history.state;const l=LS.get('beyan2.last',{s:1,a:1});let sc='home';try{const nv=performance.getEntriesByType('navigation')[0];if(hs&&hs.ad)sc=hs.ad;else if(nv&&nv.type==='reload')sc=sessionStorage.getItem('mihrab.scr')||'home'}catch(e){}
     if(sc==='study')loadSurah(l.s||1,l.a>1?l.a:null);else sureSonra();
     if(sc==='namaz')openNamaz();else if(sc==='diger')openNamaz();else if(sc==='okuma')openOkuma();else if(sc==='ezber')openEzber();else if(sc!=='study')showHome()}
-  window.MHhazir=1;if(window.__dok){const b=document.getElementById(window.__dok);window.__dok='';b&&b.click()}
+  window.MHhazir=1;document.documentElement.classList.add('mx-hazir');if(window.__dok){const b=document.getElementById(window.__dok);window.__dok='';b&&b.click()}
 })();
 </script>
 <style>

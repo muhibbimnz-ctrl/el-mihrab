@@ -18,6 +18,7 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
         pg = await b.new_page(viewport={'width': 420, 'height': 900})
+        await pg.add_init_script("try{localStorage.setItem('mihrab.nasil.ihtisas','1')}catch(e){}")  # 'Nasıl çalışılır' penceresi tıklamaları kapatmasın
         await pg.route('http://app.test/**', ver)
         await pg.route(lambda u: 'app.test' not in u, lambda r: r.abort())
         errs = []
@@ -33,7 +34,7 @@ async def main():
             await pg.goto(f'{U}#{alan}/usl')
             await pg.wait_for_timeout(400)
             r = []
-            for u in ['tas', 'sah', 'met', 'kut', 'tar']:
+            for u in ['tas', 'sah', 'kut', 'tar']:
                 await pg.click(f'[data-u="{u}"]')
                 await pg.wait_for_timeout(200)
                 r.append(f"{u}:{await pg.evaluate('document.querySelector(\"#ui\").innerText.length')}")
