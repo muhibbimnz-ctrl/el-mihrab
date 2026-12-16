@@ -7,7 +7,7 @@ Sayfa: `farsca-kelime.html` · veri: `data/farsca-kelime/` · ilerleme anahtarı
 - Yeni ünite: `kaynak/b1-NN.txt` (örnek `kaynak/b1-01.txt`) → `python3 tools/farsca-kelime/derle.py` → `tools/farsca-kelime/yayin.sh "mesaj"`. Diller sayfasındaki ünite sayısını `derle.py` günceller.
 - Sınırlar (B1): hikâye 650-850 kelime, 20 kelimenin en az 18'i hikâyede; iki diyalog 20+ satır; bilgi metni 3 paragraf, 170+ kelime. Ünitede tek konu: 1. diyalog hazırlar, 2. diyalog aynı kişilerle sürer, bilgi metni konuyu açıklar.
 - Sınırlar (A2): hikâye 400-550 kelime (10 paragraf × 42-52), 20 kelimenin hepsi hikâyede; iki diyalog 16+ satır; bilgi metni 3 paragraf × 40-50, en az 120 kelime. Cümleler kısa (çoğu 6-12 kelime); geniş/şimdiki ve geçmiş zaman, emir, bâyed, mî-hâhem. `derle.py` A2'yi en son okur ki okunuşları B1'i değiştirmesin.
-- Biten A2 konuları: 1 Aslan ile Tavşan (Kelîle), 2 Karanlıktaki Fil (Mesnevî), 3 Rüstem ile Rahş, 4 Kaplumbağa ile Ördekler (Kelîle), 5 Sa'dî'nin Ayakkabısı (Gülistân), 6 Şahın Ulağı (Kral Yolu). Sıradaki: A2-07 (Tarih).
+- Biten A2 konuları: 1 Aslan ile Tavşan (Kelîle), 2 Karanlıktaki Fil (Mesnevî), 3 Rüstem ile Rahş, 4 Kaplumbağa ile Ördekler (Kelîle), 5 Sa'dî'nin Ayakkabısı (Gülistân), 6 Şahın Ulağı (Kral Yolu), 7 Bîsütûn'daki Çocuk (Rawlinson), 8 Satranç Bilmecesi (Büzürcmihr, rivayet), 9 Kil Tabletteki Ekmek (Taht-ı Cemşîd), 10 Kapanan Okul (Rüşdiyye). Sıradaki: A2-11 (Din).
 - Biçim:
   - `#U no|Farsça ad|alan|Türkçe ad`
   - `#K` `kelime|tür(i/f/s/z/e/b/d)|tr|Farsça tanım|örnek|tr|kalıp=tr;kalıp=tr|biçim|not`. Biçim boşsa kelimenin kendisi çekilir; fiil için `mastar:geçmiş/geniş` (جویدن:جوید/جو), birden çok gövde boşlukla, gövde içindeki boşluk `+` ile. Not: Türkçede anlamı farklı ortak kelimeler (yalancı eş).
