@@ -82,7 +82,7 @@ function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'
 function mb(kb){return kb>=1024?(kb/1024).toFixed(kb>=10240?0:1).replace('.',',')+' MB':Math.max(1,Math.round(kb))+' KB'}
 function stil(){if(D.getElementById('mkr-css'))return;var s=D.createElement('style');s.id='mkr-css';s.textContent=CSS;D.head.appendChild(s)}
 /* İhtisas'taki pdfler() ve pdfUrl() ile aynı: "r" alanı başka kaydın PDF'ine yönlendirir; archive.org dosyaları /api/pdf üzerinden gelir. */
-function pdfler(){return pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=3',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return j.k}).catch(function(x){pdfP=null;throw x}))}
+function pdfler(){return pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=4',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return j.k}).catch(function(x){pdfP=null;throw x}))}
 function pdfBul(id){return pdfler().then(function(K){var P=K[id];if(P&&P.r)P=K[P.r];if(!P||!P.c)throw 0;return P})}
 var APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
 function pdfUrl(P,c){return P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1]}
