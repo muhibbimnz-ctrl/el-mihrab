@@ -59,7 +59,11 @@
 - en 22: *Kapanmaya başlayan delik* (ozon, Montreal 1987) · deneme: Yellowstone kurtları, turba, deniz kaplumbağası.
 - en 23: *Unutmaya karşı bir kitap* (Dunant, Solferino 1859) · deneme: Magna Carta, Hılfü'l-fudûl, gizli oy.
 - en 24: *Kitaplarından kuşkulanan adam* (İbnü'l-Heysem) · okuma: sınav sabahı · deneme: maraton, satranç belleği.
-- **İngilizce C2 tamam (24/24).** Kalan yalnız Farsça. Sıradaki: fa 06 (Cloze Test).
-- **Hazır taslaklar (yayınlanmadı):** `fa/c2-06.txt`, `c2-07.txt`, `c2-08.txt` baştan sona yazıldı; yalnız birkaç cümle kısa. Yeniden yazma: 06 parça +20 kelime · 07 parça +20, okuma +15, parçaya `می~خشکانند` geçir · 08 parça +30, okuma +15 (çevirileriyle), sonra `kur.py fa 06 07 08`.
+- **İngilizce C2 tamam (24/24).** Kalan yalnız Farsça. Sıradaki: `durum.sh`e bak.
+- fa 06, 07, 08 konuları:
   Konular: fa 06 çapar ve Şahlık Yolu (okuma: halı onarımı; deneme: bâdgîr, karınca, inci) · fa 07 safran (okuma: ıslanan mektup; deneme: fîrûze) · fa 08 Kelîle ve Dimne (okuma: kuyumcu terazisi; deneme: altyazı ve taârof).
 - Hız notu: kullanıcı üniteleri tek tek değil, toplu yazıp toplu yayınlamayı istiyor (bir komutta 3 ünite). Farsça parça paragrafları en az 75, okuma en az 60 kelime olsun.
+- fa 06–08 yayında (konuları yukarıda).
+- fa 09: *Kâşân'ın mavisi, Çin'in beyazı* (kobalt, Ebü'l-Kâsım Kâşânî 700 h.) · okuma: misafirin bavulu · deneme: Kirman halı ezgisi, Yezd evleri.
+- fa 10: *Kâğıt üzerinde kalan şehir* (Rab‘-i Reşîdî vakfiyesi) · okuma: geri çekilen fotoğrafçı · deneme: devenin hörgücü, trafiğe kapanan meydan, Mercator 1569, veresiye.
+- fa 11: *Balığın ağzındaki küçük bulut* (Abdurrahman es-Sûfî 964, Andromeda) · okuma: koridordaki ayakkabılar · deneme: Mâsûle, Scott 1912, sayfa numarası, kırlangıç defteri.
