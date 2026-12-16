@@ -75,3 +75,5 @@
 - fa 17: *Sayan hekim* (Râzî, çiçek/kızamık) · okuma: bekleme odası · deneme: kan grupları 1901, röntgen 1895.
 - fa 18: *Dile gelen dağ* (Bîsütûn, Rawlinson) · okuma: aile fotoğrafı · deneme: Sultâniye kubbesi, Şehr-i Sûhte'de yapay göz.
 - fa 19: *Yolcunun cebinde olmayan para* (süftece, Nâsır-ı Hüsrev) · okuma: cep harçlığı · deneme: lale 1637, Hanoi'de fareler 1902.
+- fa 20: *Ödünç verilen süt* (vâre, kadınların süt imecesi) · okuma: boş sandalye · deneme: spot ışığı etkisi, Rosenthal.
+- fa 21: *Okumayı öğreten kitap* (Gülistân 656/1258) · okuma: noktasız mektup · deneme: Goethe-Hâfız, FitzGerald 1859.
