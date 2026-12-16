@@ -97,7 +97,19 @@
   '#slv .e-cd{position:relative;text-align:center;margin:clamp(4px,1.2vh,12px) 0 2px}'+
   '#slv .e-cd b{display:block;font-size:clamp(38px,6.4vh,54px);line-height:1;font-weight:700;letter-spacing:.04em;color:#FFFDF7;font-variant-numeric:tabular-nums lining-nums;text-shadow:0 2px 10px rgba(0,0,0,.25)}'+
   '#slv .e-cd small{display:block;margin-top:5px;font-size:12px;color:#D7E5DE}#slv .e-cd small em{font-style:normal;font-weight:700;color:'+Y+'}'+
-  '#slv .e-yay{position:relative;margin-top:clamp(4px,1vh,10px)}#slv .e-yay svg{display:block;width:100%;height:clamp(40px,7vh,60px);overflow:visible}'+
+  '#slv .e-yay{position:relative;margin-top:clamp(12px,2.4vh,22px)}'+
+  '#slv .e-sl{position:relative;display:grid;grid-template-columns:repeat(6,1fr);padding-top:1px}'+
+  '#slv .e-tk{position:absolute;left:8.333%;right:8.333%;top:6px;height:2px;border-radius:2px;background:rgba(231,201,134,.2)}'+
+  '#slv .e-tf{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:linear-gradient(90deg,rgba(230,201,135,.5),#E6C987);box-shadow:0 0 8px rgba(230,201,135,.45);transition:width .6s}'+
+  '#slv .e-st{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}'+
+  '#slv .e-st i{width:14px;height:14px;border-radius:50%;background:#123F30;border:1.5px solid rgba(231,201,134,.45);box-sizing:border-box;margin-bottom:4px}'+
+  '#slv .e-st span{font-size:10.5px;letter-spacing:.2px;color:rgba(232,220,190,.72);white-space:nowrap}'+
+  '#slv .e-st b{font-size:12px;font-weight:700;color:rgba(250,246,236,.8);font-variant-numeric:tabular-nums}'+
+  '#slv .e-st.g i{background:#E6C987;border-color:#E6C987}#slv .e-st.g span,#slv .e-st.g b{opacity:.62}'+
+  '#slv .e-st.on i{background:#FFF3C4;border:2.5px solid #E6C987;box-shadow:0 0 0 4px rgba(230,201,135,.2),0 0 12px rgba(255,243,196,.55)}#slv .e-st.on span,#slv .e-st.on b{color:#F3DFA8;opacity:1}'+
+  '#slv .e-st.s i{border-color:#E6C987;border-width:2px;animation:eNab 2.2s ease-in-out infinite}#slv .e-st.s b{color:#FAF6EC}'+
+  '@keyframes eNab{0%,100%{box-shadow:0 0 0 0 rgba(230,201,135,.45)}50%{box-shadow:0 0 0 6px rgba(230,201,135,0)}}'+
+  '@media(prefers-reduced-motion:reduce){#slv .e-st.s i{animation:none}}'+
   '#slv .e-yl{display:flex;justify-content:space-between;font-size:10.8px;color:#D4C39A;margin-top:3px}#slv .e-yl strong{color:#FAF6EC;font-weight:700}'+
   /* nafile ve kerahat şeridi */
   '#slv .e-nf{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;flex:none}'+
@@ -159,13 +171,14 @@
  var PIN='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>';
  var KEMER='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 21V11a7 7 0 0 1 14 0v10"/><circle cx="12" cy="11" r="2"/></svg>';
  /* Güneş yayı (Gemini tasarımı): imsaktan akşama kesik çizgili yay; geçen kısım altın, güneş/hilal yay üzerinde */
- function yay(D){var a=D.L[0].z.getTime(),b=D.L[4].z.getTime(),n=D.n.getTime(),t=Math.min(1,Math.max(0,(n-a)/(b-a))),gece=n<a||n>b;
-  var x=(1-t)*(1-t)*16+2*(1-t)*t*160+t*t*304,y=(1-t)*(1-t)*48+2*(1-t)*t*(-16)+t*t*48;
-  return'<svg viewBox="0 0 320 56" aria-hidden="true"><path d="M16 48Q160 -16 304 48" fill="none" stroke="rgba(231,201,134,.35)" stroke-width="2" stroke-dasharray="4 4"/>'+
-   '<path d="M16 48Q160 -16 304 48" fill="none" stroke="#E7C986" stroke-width="2.5" stroke-linecap="round" pathLength="100" stroke-dasharray="'+(t*100).toFixed(1)+' 100"/>'+
-   '<line x1="6" y1="48" x2="314" y2="48" stroke="rgba(231,201,134,.25)" stroke-width="1"/>'+
-   (gece?'<g transform="translate('+(n<a?16:304)+',48)"><circle r="10" fill="rgba(231,201,134,.15)"/><path d="M2.5 -6a6.2 6.2 0 1 0 0 12a4.8 4.8 0 1 1 0 -12z" fill="#FFF3C4" stroke="#C39A45" stroke-width="1"/></g>':
-   '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="11" fill="rgba(255,243,196,.18)"/><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="6" fill="#FFF3C4" stroke="#C39A45" stroke-width="2"/>')+'</svg>'}
+ /* Vakit şeridi: altı vakit eşit aralıkla dizilir; geçen vakitler dolu, şu anki vakit halkalı, sıradaki vakit hafifçe atar;
+    altın çizgi şu anki vakitten sıradakine geçen süre oranında ilerler */
+ function yay(D){var n=D.n.getTime(),L=D.L,cur=n<L[0].z.getTime()?-1:D.simdi,fr=0;
+  if(cur>=0&&cur<5){var a=L[cur].z.getTime(),b=L[cur+1].z.getTime();fr=Math.min(1,Math.max(0,(n-a)/(b-a)))}
+  var pos=cur<0?0:(cur+fr)/5,sira=D.i<6?D.i:-1;
+  return'<div class="e-sl"><div class="e-tk"><i class="e-tf" style="width:'+(pos*100).toFixed(2)+'%"></i></div>'+L.map(function(x,k){
+    var c=k<cur?'g':k===cur?'on':k===sira?'s':'';
+    return'<div class="e-st '+c+'"><i></i><span>'+x.ad+'</span><b>'+x.s+'</b></div>'}).join('')+'</div>'}
 
  function kur(){
   var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);
@@ -203,7 +216,7 @@
    if(!hi.firstChild||D.i!==sonI){sonI=D.i;sonDk=-1;
     hi.innerHTML='<div class="e-ht"><div><div class="e-nl">Sıradaki vakit</div><div class="e-nn"><b class="e-sr">'+D.sira.ad+'</b><span class="e-ar">'+D.sira.ar+'</span></div></div><span class="e-kr"></span></div>'+
      '<div class="e-cd"><b></b><small>Vaktin girmesine kalan süre · Şu an <em>'+D.L[D.simdi].ad+'</em></small></div>'+
-     '<div class="e-yay"></div><div class="e-yl"><span>İmsak <strong>'+D.L[0].s+'</strong></span><span>Güneş <strong>'+D.L[1].s+'</strong></span><span>Akşam <strong>'+D.L[4].s+'</strong></span></div>';
+     '<div class="e-yay"></div>';
     pl.innerHTML=D.L.map(function(x,i){var on=i===D.simdi,gc=D.i<6&&i<D.simdi;
      return'<div class="e-pr'+(on?' on':gc?' gc':'')+'"><div class="e-pl1"><span class="e-pa">'+KEMER+'</span><div style="min-width:0"><div class="e-pn">'+x.ad+(on?' <i>Şu anki vakit</i>':'')+'</div><div class="e-ps">'+x.alt+'</div></div></div>'+
       '<div class="e-pr2"><span class="e-ar">'+x.ar+'</span><span class="e-pt e-sr">'+x.s+'</span></div></div>'}).join('');pl.style.display=''}
