@@ -366,3 +366,20 @@ ETIKET = {
  'ih:elfiye': ['Nüsha 1', 'Nüsha 2 (hâşiyeli)', 'Nüsha 3'],
  '20200726_20200726_0434': ['Muhakkik mukaddimesi', 'Metin'],
 }
+
+# Ahlâk ve tasavvuf kitapları (Ahlâk Dirâsesi'ndeki "Meşhur kitaplar" rafı: kitap-rafi.js). Yalnız tahkiksiz/eski baskılar; iç kapakları açılıp bakıldı.
+# Büyük taramalarda archive.org'un küçültülmüş "_text.pdf" dosyası kullanılır (aynı sayfalar, telefonda çabuk açılır).
+IA.update({
+ 'AAlexandrina-027943': [('027943 - كتاب ادب الدنيا والدين_text.pdf', 7966)],
+ 'ihya-ghazali': S('iud-dm-', 1, 4, [24083, 31189, 31291, 35674], 3),
+ 'AAlexandrina-110536': [('110536_الجزء_الاول_الثانى_من_كتاب_قوت_القلوب_فى_معاملة_المح_ام_الت_text.pdf', 26824)],
+ 'AAlexandrina-223996': [('223996_الرسالة_القشيرية_في_علم_التصوف_text.pdf', 8509)],
+ 'AAlexandrina-139916': [('139916 - كتاب عوارف المعارف_text.pdf', 11359)],
+ '20221212_20221212_0333': [('متن الحکم العطائیة.pdf', 261)],
+})
+_k('ahlak:0=AAlexandrina-027943 ahlak:1=ihya-ghazali ahlak:2=AAlexandrina-110536 ahlak:3=AAlexandrina-223996 ahlak:4=AAlexandrina-139916 ahlak:5=20221212_20221212_0333')
+KNOT.update({
+ 'kut:ahlak:0': 'Kahire, el-Matbaatü’l-Emîriyye, 1344/1925.', 'kut:ahlak:1': 'Altında Irâkî’nin hadis tahrîci (el-Muğnî) vardır.',
+ 'kut:ahlak:2': 'el-Matbaatü’l-Meymeniyye, 1310/1893; iki cüz bir arada.', 'kut:ahlak:3': 'Mısır, el-Matbaatü’s-Seniyye el-Hidîviyye, 1867.',
+ 'kut:ahlak:4': 'Kahire, 1358/1939.', 'kut:ahlak:5': 'Harekeli metin (şerhsiz).',
+})

@@ -49,7 +49,7 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.FIKIH_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script>window.FIKIH_HAZIR=1;
+<script src="kitap-rafi.js?v=1"></script><script>window.FIKIH_HAZIR=1;
 var M=document.getElementById('m'),MS=[],KL=[],KC={},acik='';
 var MZ=[['maliki','Mâlikî'],['safii','Şâfiî'],['hanbeli','Hanbelî']];
 var KAD={nurizah:'Nûru’l-Îzâh',meraki:'Merâki’l-Felâh',lubab:'el-Lübâb',bedai:'Bedâi‘',mebsut:'Mebsût',reddulmuhtar:'İbn Âbidîn',kuduri:'Kudûrî',hidaye:'Hidâye',ihtiyar:'el-İhtiyâr',kenz:'Kenz',bidaye:'Bidâyetü’l-Müctehid',risale:'er-Risâle',minhac:'Minhâc',umde:'Umde'};
@@ -75,7 +75,7 @@ function meseleListe(f){sek('M');document.getElementById('ttl').textContent=IL?'
     if(y!==yol){yol=y;h+='<h2 style="font-size:14px;margin:14px 4px 4px;color:#8a6a2c">'+esc(y)+'</h2>'}
     h+='<div class="lst" data-i="'+i+'"><div class="no">'+(i+1)+'</div><div class="t"><b>'+esc(x.baslik)+'</b><small>Hanefî: '+esc(x.hanefi.slice(0,70))+(x.hanefi.length>70?'…':'')+'</small></div><div class="a ar">'+esc(x.ar)+'</div></div>'});
   if(!say)h+='<p class="not">Bulunamadı.</p>';
-  M.innerHTML=h;[].forEach.call(M.querySelectorAll('.lst'),function(d){d.onclick=function(){mesele(+d.getAttribute('data-i'))}});
+  M.innerHTML=h;if(!IL&&window.KitapRafi)KitapRafi.koy(M,'fikih');[].forEach.call(M.querySelectorAll('.lst'),function(d){d.onclick=function(){mesele(+d.getAttribute('data-i'))}});
   [].forEach.call(M.querySelectorAll('.adb'),function(d){d.onclick=function(){adim(+d.getAttribute('data-a'))}});
   [].forEach.call(M.querySelectorAll('.blb'),function(d){d.onclick=function(){var v=d.getAttribute('data-b');BL=v==='Tümü'?'':v;meseleListe(document.getElementById('mf').value)}});
   var mf=document.getElementById('mf'),t;mf.oninput=function(){clearTimeout(t);t=setTimeout(function(){meseleListe(mf.value);var e=document.getElementById('mf');e.focus();e.setSelectionRange(e.value.length,e.value.length)},300)};
