@@ -549,3 +549,14 @@ html.mx body #home .hmgrid .tile.mx-tile{container-type:size}
 }
 /* Ana sayfa açılırken alt menü ve oynatıcı da kutucuklarla birlikte, aynı anda görünür */
 html.mx[data-mxs=index]:not(.mx-hazir) .mx-alt,html.mx[data-mxs=index]:not(.mx-hazir) footer.player{visibility:hidden}
+
+/* Alt menü: dokununca anında tepki + sayfa gelirken üstte ince yükleme çizgisi (mihrab-ui.js > altCiz) */
+.mx-alt a{touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:color .12s}
+.mx-alt a .mx-i{transition:transform .12s}
+.mx-alt a.mx-bas,.mx-alt a:active{color:var(--mx-on)}
+.mx-alt a.mx-bas .mx-i,.mx-alt a:active .mx-i{transform:scale(.88)}
+html.mx-gecis::before{content:"";position:fixed;left:0;top:0;height:3px;width:100%;z-index:9999;pointer-events:none;
+ background:linear-gradient(90deg,transparent,var(--mx-altin,#B8924A) 30%,#F1D99B 50%,var(--mx-altin,#B8924A) 70%,transparent);background-size:50% 100%;background-repeat:no-repeat;
+ animation:mxGecis .9s linear infinite}
+@keyframes mxGecis{from{background-position:-50% 0}to{background-position:150% 0}}
+@media (prefers-reduced-motion:reduce){html.mx-gecis::before{animation:none;background:var(--mx-altin,#B8924A);opacity:.6}}

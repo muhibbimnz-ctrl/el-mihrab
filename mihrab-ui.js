@@ -90,7 +90,25 @@ function altCiz(n,dort,aktif){n.innerHTML=altListe(dort).map(function(k){var x=A
   if(k==='ana'){e.preventDefault();try{showHome()}catch(x){location.href='index.html'}}
   else if(k==='namaz'&&window.openNamaz){e.preventDefault();try{openNamaz()}catch(x){location.href='index.html#namaz'}}
   else if(k==='diraset'){var b=$('#hStudy');if(b){e.preventDefault();try{showHome()}catch(x){}b.click()}}})})
- else{var a0=n.querySelector('a[data-k=ana]');if(a0)a0.addEventListener('click',eveDon)}}
+ else{var a0=n.querySelector('a[data-k=ana]');if(a0)a0.addEventListener('click',eveDon)}
+ /* Dokununca hemen tepki: seçilen düğme parlar, üstte ince yükleme çizgisi; yeni sayfa gelene kadar ekran "donmuş" görünmez */
+ $$('a',n).forEach(function(a){a.addEventListener('pointerdown',function(){$$('a',n).forEach(function(x){x.classList.toggle('mx-bas',x===a)})},{passive:true});
+  a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey)return;
+   var git=!e.defaultPrevented;$$('a',n).forEach(function(x){if(git)x.classList.toggle('on',x===a);x.classList.toggle('mx-bas',false)});
+   if(git)d.classList.add('mx-gecis')})});
+ onYukle(n)}
+/* Alt menüdeki sayfaları önceden hazırla (Chrome / uygulama: Speculation Rules). Parmak düğmeye değince sayfa arkada
+   çizilmeye başlar, bırakınca hazır açılır. Desteklemeyen tarayıcıda yalnız önceden indirilir. */
+function onYukle(n){try{if(onYukle.ok)return;onYukle.ok=1;
+ var bu=location.pathname.split('/').pop()||'index.html';
+ var L=$$('a',n).map(function(a){return a.getAttribute('href').split('#')[0]}).filter(function(h,i,A){return h&&A.indexOf(h)===i&&h!==bu});
+ if(!L.length)return;
+ if(window.HTMLScriptElement&&HTMLScriptElement.supports&&HTMLScriptElement.supports('speculationrules')){var sc=document.createElement('script');sc.type='speculationrules';
+  sc.textContent=JSON.stringify({prerender:[{source:'list',urls:L,eagerness:'moderate'}],prefetch:[{source:'list',urls:L,eagerness:'eager'}]});document.head.appendChild(sc)}
+ else{var f=function(){L.forEach(function(h){var l=document.createElement('link');l.rel='prefetch';l.href=h;document.head.appendChild(l)})};
+  window.requestIdleCallback?requestIdleCallback(f,{timeout:4000}):setTimeout(f,2500)}}catch(x){}}
+/* Geri tuşuyla (önbellekten) dönülünce yükleme çizgisi ve geçici seçim kalmasın */
+addEventListener('pageshow',function(e){d.classList.toggle('mx-gecis',false);var n=$('.mx-alt');if(n&&e.persisted)$$('a',n).forEach(function(x){x.classList.toggle('mx-bas',false);x.classList.toggle('on',x.getAttribute('aria-current')==='page')})});
 /* İç sayfalardaki "Ana Sayfa": bir önceki sayfa ana ekransa yeni yükleme yapılmaz, geçmişte ona dönülür
    (tarayıcı önbellekteki hâlini olduğu gibi gösterir: yeniden çizim, kayma yok). Olmazsa normal bağlantı. */
 function eveGit(){try{var N=window.navigation;if(!N||!N.entries||!N.currentEntry||!N.traverseTo)return false;
