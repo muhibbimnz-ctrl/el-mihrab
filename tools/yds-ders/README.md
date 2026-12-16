@@ -71,3 +71,7 @@
 - fa 13: *Güvercinler için kaleler* (Isfahan güvercin kuleleri) · okuma: bir meydanın iki fotoğrafı · deneme: korkuluk.
 - fa 14: *Oturan köprü* (Hâcû Köprüsü) · okuma: kayıp basamak · deneme: deve çanları, Otis, kintsugi.
 - fa 15: *Vakit içen kâse* (pengân, su saati) · okuma: beş kişilik davet · deneme: 1840 pulu.
+- fa 16: *Beş yüzyıl bekleyen düğüm* (girih, Derb-i İmâm 1453, Lu 2007) · okuma: mutfakta deney · deneme: GPS, cırt cırt bant.
+- fa 17: *Sayan hekim* (Râzî, çiçek/kızamık) · okuma: bekleme odası · deneme: kan grupları 1901, röntgen 1895.
+- fa 18: *Dile gelen dağ* (Bîsütûn, Rawlinson) · okuma: aile fotoğrafı · deneme: Sultâniye kubbesi, Şehr-i Sûhte'de yapay göz.
+- fa 19: *Yolcunun cebinde olmayan para* (süftece, Nâsır-ı Hüsrev) · okuma: cep harçlığı · deneme: lale 1637, Hanoi'de fareler 1902.
