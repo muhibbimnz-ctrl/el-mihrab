@@ -1,7 +1,7 @@
 /* el-Mihrâb açılış ekranı: Ezan Vakti (dosya adı eski "salavat" ekranından kaldı; salavat ekranı yok).
    Uygulama her açıldığında bir kez gösterilir (oturum başına; sayfa içi geçişlerde ve adresle doğrudan bir bölüm açılınca çıkmaz).
-   Telefon ekranına tam sığar (kaydırma yok). Yukarıdan aşağı:
-     kemerli el-Mihrâb başlığı (logo) · solda konum, sağda Menü (Hızlı Erişim)
+   Telefon ekranına sığar; küçük ekranda aşağı kaydırılabilir. Yukarıdan aşağı:
+     kemerli el-Mihrâb başlığı (logo) · solda vakit Ayarları, sağda Menü (Hızlı Erişim)
      yer + Miladî / Hicrî / Rûmî tarih
      koyu yeşil vakit kartı: sıradaki vakit (Arapça adıyla), geri sayım, kerahat durumu, imsaktan yatsıya güneş yayı
      nafile ve kerahat şeridi (İşrak, İstivâ, İkindi kerahati, Teheccüd)
@@ -54,10 +54,11 @@
   return[{ad:'İşrak',z:g+M,c:n>=g+M&&n<o-M?'on':''},{ad:'İstivâ ker.',z:o-M,c:n>=o-M&&n<o?'ker':''},{ad:'İkindi ker.',z:a-M,c:n>=a-M&&n<a?'ker':''},{ad:'Teheccüd',z:th,c:n>=th&&n<im?'on':''}]}
 
  /* Hızlı erişim: anahtarlar index.html'deki Namaz menüsünün (NA) anahtarları; imsakiye bu ekranda açılır */
- var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['vakit','Ezan Bildirimi'],['hatim','Hatim Takibi']]],
+ var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['hatim','Hatim Takibi']]],
+  ['İzle · Dinle',[['hutbe','Hutbe'],['vaaz','Vaazlar'],['canli','Canlı Yayın'],['sesli','Sesli Kitaplık']]],
   ['Gönül',[['ucaylar','Üç Aylar'],['delail','Delâil-i Hayrât'],['nasihat','Nasihatler'],['cami','Cami Bul']]]];
  var IKM='<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/>';
- function ikon(k){if(k==='imsakiye')return IKM;try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
+ function ikon(k){if(k==='imsakiye')return IKM;if(k==='vaaz')k='hutbe';try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
 
  var Y='#E6C987',G='#C39A45';
  var CSS='#slv{position:fixed;inset:0;z-index:2147483000;height:100vh;height:100dvh;overflow:hidden;color:#1C2B24;background:#F6F2E6;opacity:0;transition:opacity .28s;-webkit-tap-highlight-color:transparent}'+
@@ -65,14 +66,14 @@
   '#slv .e-sr,#slv .e-sr *{font-family:"MX Serif","Cormorant Garamond",Georgia,serif!important}#slv .e-ar{font-family:Amiri,"Amiri Quran","Scheherazade New",serif!important;direction:rtl}'+
   '#slv.ac{opacity:1}#slv.kapan{opacity:0;pointer-events:none}'+
   '#slv .e-kf{position:absolute;inset:0;pointer-events:none;opacity:.055;background:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'96\' height=\'96\' viewBox=\'0 0 96 96\'%3E%3Cg fill=\'none\' stroke=\'%239C7938\' stroke-width=\'1.1\'%3E%3Cpolygon points=\'48,4 60,36 92,48 60,60 48,92 36,60 4,48 36,36\'/%3E%3Cpolygon points=\'48,14 58,38 82,48 58,58 48,82 38,58 14,48 38,38\'/%3E%3Crect x=\'22\' y=\'22\' width=\'52\' height=\'52\'/%3E%3Crect x=\'22\' y=\'22\' width=\'52\' height=\'52\' transform=\'rotate(45 48 48)\'/%3E%3Ccircle cx=\'48\' cy=\'48\' r=\'8\'/%3E%3C/g%3E%3C/svg%3E") 0 0/96px 96px}'+
-  '#slv .e-ic{position:relative;height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;padding-bottom:calc(env(safe-area-inset-bottom,0px) + clamp(8px,1.8vh,18px))}'+
+  '#slv .e-ic{position:relative;height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;max-width:480px;margin:0 auto;display:flex;flex-direction:column;padding-bottom:calc(env(safe-area-inset-bottom,0px) + clamp(8px,1.8vh,18px))}'+
   /* kemerli başlık */
   '#slv .e-ust{position:relative;flex:none;padding-top:env(safe-area-inset-top,0px);background:#FBF8EF}'+
   '#slv .e-ub{position:relative;height:52px;border-bottom:1.5px solid '+G+';display:flex;align-items:center;justify-content:space-between;padding:0 10px}'+
   '#slv .e-ub button{position:relative;z-index:3;-webkit-appearance:none;appearance:none;border:0!important;background:none!important;box-shadow:none!important;color:#154736;display:flex;align-items:center;gap:5px;padding:8px;border-radius:12px;font-size:12.5px;font-weight:700;cursor:pointer;max-width:112px}'+
   '#slv .e-ub button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'+
-  '#slv .e-ub .e-mn{flex-direction:column;gap:1px;padding:3px 6px;font-size:9.5px}'+
-  '#slv .e-ub .e-mn i{width:32px;height:32px;border-radius:50%;background:#154736;color:'+Y+';display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px '+G+'}'+
+  '#slv .e-ub .e-ay,#slv .e-ub .e-mn{flex-direction:column;gap:1px;padding:3px 6px;font-size:9.5px}'+
+  '#slv .e-ub .e-ay i,#slv .e-ub .e-mn i{width:32px;height:32px;border-radius:50%;background:#154736;color:'+Y+';display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px '+G+'}'+
   '#slv .e-kem{position:absolute;left:50%;top:0;transform:translateX(-50%);height:62px;padding:4px 20px 6px 12px;background:#FBF8EF;border:1.5px solid '+G+';border-top:0;border-radius:0 0 28px 28px;box-shadow:0 5px 16px rgba(181,142,70,.14);display:flex;align-items:center;gap:9px;z-index:2}'+
   '#slv .e-kem img{width:38px;height:38px;border-radius:11px;background:#F4ECD8;border:1px solid rgba(222,200,152,.9);padding:2px}'+
   '#slv .e-kem b{font-size:21px;line-height:1;font-weight:700;color:#154736;white-space:nowrap}'+
@@ -172,7 +173,7 @@
   var n=new Date(),D0=durum();
   var yer=loc?(loc.ilce||loc.name||'')+(loc.sehir&&loc.sehir!==loc.ilce?', '+loc.sehir:''):'',kisa=loc?(loc.ilce||loc.sehir||loc.name||''):'';
   d.innerHTML='<div class="e-kf"></div><div class="e-ic">'+
-   '<div class="e-ust"><div class="e-ub"><button type="button" class="e-sc" aria-label="Şehir seç">'+PIN+'<span>'+esc(kisa||'Konum')+'</span></button>'+
+   '<div class="e-ust"><div class="e-ub"><button type="button" class="e-ay" aria-label="Namaz vakti ayarları: şehir, dakika düzeltmesi, ezan bildirimi"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.3"/><circle cx="9" cy="17" r="2.3"/></svg></i>Ayarlar</button>'+
     '<div class="e-kem"><img src="icon-192.png" alt="" width="38" height="38"><b class="e-sr">el-Mihrâb</b></div>'+
     '<button type="button" class="e-mn" aria-label="Hızlı erişim: Kur’an, kıble, zikir, imsakiye"><i><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><circle cx="16.75" cy="16.75" r="3.4"/></svg></i>Menü</button></div>'+
     '<div class="e-sus">'+SUS+SUS.replace('<svg ','<svg style="transform:scaleX(-1)" ')+'</div></div>'+
@@ -186,6 +187,7 @@
   document.documentElement.classList.add('slv-acik');document.body.appendChild(d);requestAnimationFrame(function(){d.classList.add('ac')});
   var hi=d.querySelector('.e-hi'),pl=d.querySelector('.e-pl'),nf=d.querySelector('.e-nf'),tm=0,sonI=-1,sonDk=-1;
   function konum(){kapa();setTimeout(function(){try{openVakit()}catch(e){}},60)}
+  function ayar(){kapa();setTimeout(function(){try{openVakit();if(window.MV&&typeof vkAyarlar==='function')vkAyarlar()}catch(e){}},80)}
   function ciz(){var D=durum();
    if(!D){hi.innerHTML='<div class="e-ht"><div><div class="e-nl">Ezan vakti</div><div class="e-nn"><b class="e-sr">Konumunu seç</b></div></div></div>'+
      '<div class="e-cd"><small>Vakitlerin burada görünmesi için bir kez şehrini seç.</small></div><button class="e-kon" type="button">Şehrimi seç</button>';
@@ -205,7 +207,7 @@
   ciz();tm=setInterval(function(){if(!document.hidden)ciz()},1000);
   function kapa(){if(d.classList.contains('kapan'))return;clearInterval(tm);d.classList.add('kapan');document.documentElement.classList.remove('slv-acik');window.__salavatAcik=0;
    try{if(window.showHome)showHome()}catch(e){}setTimeout(function(){d.remove();s.remove()},320)}
-  d.querySelector('.e-git').onclick=kapa;[].forEach.call(d.querySelectorAll('.e-sc'),function(b){b.onclick=konum});
+  d.querySelector('.e-git').onclick=kapa;d.querySelector('.e-ay').onclick=ayar;[].forEach.call(d.querySelectorAll('.e-sc'),function(b){b.onclick=konum});
 
   /* Hızlı erişim penceresi */
   var mw=d.querySelector('.e-mw'),mp=d.querySelector('.e-mp'),nas=null;
@@ -215,7 +217,7 @@
     '<button type="button" class="e-ns" hidden></button>'+
     MENU.map(function(G){return'<div class="e-mh">'+G[0]+'</div><div class="e-mg">'+G[1].map(function(x){return'<button type="button" data-k="'+x[0]+'"><i><svg viewBox="0 0 24 24">'+ikon(x[0])+'</svg></i>'+x[1]+'</button>'}).join('')+'</div>'}).join('');
    mp.querySelector('[data-x]').onclick=menuKapa;
-   [].forEach.call(mp.querySelectorAll('.e-mg button'),function(b){b.onclick=function(){var k=b.dataset.k;if(k==='imsakiye')imsakiye();else bolumAc(k)}});
+   [].forEach.call(mp.querySelectorAll('.e-mg button'),function(b){b.onclick=function(){var k=b.dataset.k;if(k==='imsakiye')imsakiye();else if(k==='vaaz'){kapa();setTimeout(function(){location.href='vaaz.html'},60)}else bolumAc(k)}});
    var N=mp.querySelector('.e-ns');N.onclick=function(){bolumAc('nasihat')};
    var yaz=function(x){N.innerHTML='<span class="e-et">Günün nasihati</span><q class="e-sr">'+esc(x.n)+'</q><small>'+(x.kim?'<em>'+esc(x.kim)+'</em> · ':'')+esc(x.k)+'</small>';N.hidden=false};
    if(nas)yaz(nas);else fetch('data/nasihat.json').then(function(r){return r.json()}).then(function(j){var L=j.n||[];if(L.length){nas=L[gunSira(L.length)];yaz(nas)}}).catch(function(){})}
