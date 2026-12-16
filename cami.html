@@ -5,33 +5,81 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=1"></script>
 <style>
-.harita{position:relative;height:48vh;min-height:280px;margin:6px -18px 0;overflow:hidden;background:#e8e1d0;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
-[data-theme="gece"] .harita{background:#1c2420}[data-theme="gece"] .harita .kt img{filter:brightness(.72) contrast(1.1) saturate(.6)}
-.harita .kt{position:absolute;inset:0}.harita .kt img{position:absolute;width:256px;height:256px;pointer-events:none;-webkit-user-drag:none}
-.pin{position:absolute;transform:translate(-50%,-100%);border:0;background:none;padding:0;cursor:pointer}
-.pin svg{width:30px;height:38px;display:block;filter:drop-shadow(0 2px 2px #0004)}
-.pin.on svg{width:38px;height:48px}
-.ben{position:absolute;width:16px;height:16px;border-radius:50%;background:#2f6fd8;border:3px solid #fff;box-shadow:0 0 0 6px #2f6fd833;transform:translate(-50%,-50%)}
-.hk{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:3}
-.hk button{width:40px;height:40px;border-radius:10px;border:0;background:var(--paper);color:var(--ink);font-size:22px;box-shadow:0 1px 4px #0003;cursor:pointer}
-.atf{position:absolute;right:4px;bottom:2px;font-size:10.5px;background:#fffc;color:#333;padding:1px 5px;border-radius:4px;z-index:3}.atf a{color:#333}
-.kart{position:absolute;left:10px;right:10px;bottom:20px;background:var(--paper);border-radius:14px;padding:10px 14px;z-index:4;box-shadow:0 4px 14px #0003;display:flex;gap:10px;align-items:center}
-.kart .ad{flex:1;min-width:0}.kart b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kart small{color:var(--muted)}
-.cm .sat{cursor:pointer}.cm .sat.on{background:var(--accS)}
-.yt{font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
-.sat .ok2{width:34px;height:34px;flex:none;border-radius:50%;background:var(--accS);display:flex;align-items:center;justify-content:center}.sat .ok2 svg{width:18px;height:18px;fill:none;stroke:var(--acc);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.vkt{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:14px;color:var(--ink2)}.vkt b{color:var(--acc)}
-.ar{display:flex;gap:16px;margin:12px 0 2px;font-size:14px}.ar button{border:0;background:none;color:var(--muted);font-weight:600;padding:4px 0;cursor:pointer;border-bottom:2px solid transparent}.ar button.on{color:var(--acc);border-bottom-color:var(--acc)}
+:root{--cg:#154736;--cg2:#0f3527;--cy:#E6C987;--cgo:#C39A45}
+[data-theme="gece"]{--cg:#1c5b45;--cg2:#123f30}
+body{background:var(--bg)}
+.ust{padding-bottom:2px}
+.cb-bas{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 12px}
+.cb-bas h1{margin:0}
+.cb-yer{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;margin-top:4px;min-height:20px}
+.cb-yer svg{width:15px;height:15px;flex:none;color:var(--gold)}
+.cb-yen{flex:none;width:44px;height:44px;border-radius:14px;border:1px solid var(--line2);background:var(--paper);color:var(--acc);display:grid;place-items:center;cursor:pointer}
+.cb-yen svg{width:21px;height:21px}.cb-yen.don svg{animation:cbDon 1s linear infinite}@keyframes cbDon{to{transform:rotate(360deg)}}
+/* harita */
+.harita{position:relative;height:44vh;min-height:260px;max-height:460px;border-radius:22px;overflow:hidden;background:#e8e1d0;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;box-shadow:0 0 0 1px var(--line2),0 10px 26px rgba(60,45,15,.14)}
+[data-theme="gece"] .harita{background:#1c2420}
+.harita .kt{position:absolute;inset:0}.harita .kt img{position:absolute;width:256px;height:256px;pointer-events:none;-webkit-user-drag:none;filter:saturate(.72) sepia(.14) brightness(1.02)}
+[data-theme="gece"] .harita .kt img{filter:brightness(.62) contrast(1.12) saturate(.45) sepia(.2)}
+.pin{position:absolute;transform:translate(-50%,-100%);border:0;background:none;padding:0;cursor:pointer;transition:transform .15s}
+.pin svg{width:30px;height:38px;display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
+.pin.yk svg path.g{fill:var(--cgo)}
+.pin.on{z-index:2}.pin.on svg{width:40px;height:50px}
+.ben{position:absolute;width:16px;height:16px;border-radius:50%;background:#2f6fd8;border:3px solid #fff;box-shadow:0 0 0 7px rgba(47,111,216,.2),0 1px 3px rgba(0,0,0,.3);transform:translate(-50%,-50%);z-index:1}
+.hk{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;z-index:3;background:var(--paper);border-radius:13px;box-shadow:0 2px 8px rgba(0,0,0,.18);overflow:hidden}
+.hk button{width:42px;height:40px;border:0;background:none;color:var(--ink);font-size:21px;cursor:pointer;display:grid;place-items:center}
+.hk button+button{border-top:1px solid var(--line)}.hk svg{width:19px;height:19px}
+.cb-vk{position:absolute;left:10px;top:10px;z-index:3;display:flex;align-items:center;gap:7px;background:var(--cg);color:#F6EEDB;border-radius:999px;padding:7px 12px 7px 9px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.2);max-width:calc(100% - 76px)}
+.cb-vk svg{width:15px;height:15px;color:var(--cy);flex:none}.cb-vk b{color:var(--cy);font-weight:700}.cb-vk span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.atf{position:absolute;right:6px;bottom:4px;font-size:10px;background:rgba(255,255,255,.78);color:#333;padding:1px 6px;border-radius:5px;z-index:3}.atf a{color:#333}
+.kart{position:absolute;left:10px;right:10px;bottom:22px;background:var(--paper);border-radius:16px;padding:11px 12px 11px 14px;z-index:4;box-shadow:0 6px 18px rgba(0,0,0,.22);display:flex;gap:10px;align-items:center}
+.kart .ad{flex:1;min-width:0}.kart b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15.5px}.kart small{color:var(--muted);font-size:13px}
+.kart .kx{flex:none;border:0;background:none;color:var(--muted);font-size:22px;line-height:1;padding:2px 4px;cursor:pointer}
+.cb-yt{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:#fff!important;text-decoration:none;border-radius:12px;padding:9px 13px;font-weight:700;font-size:14px;white-space:nowrap}
+.cb-yt svg{width:16px;height:16px}
+/* en yakın cami */
+.cb-ey{position:relative;overflow:hidden;margin:16px 0 4px;border-radius:22px;padding:16px 16px 16px 18px;background:radial-gradient(120% 140% at 100% 0%,#1f6049 0%,var(--cg) 45%,var(--cg2) 100%);color:#F6EEDB;box-shadow:0 10px 24px rgba(15,53,39,.25),inset 0 0 0 1px rgba(231,201,134,.25)}
+.cb-ey:after{content:'';position:absolute;right:-34px;bottom:-40px;width:150px;height:150px;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23E6C987' stroke-width='2'%3E%3Cpolygon points='50,4 62,38 96,50 62,62 50,96 38,62 4,50 38,38'/%3E%3Ccircle cx='50' cy='50' r='20'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+.cb-et{font-size:11px;font-weight:700;letter-spacing:1.6px;color:var(--cy);text-transform:uppercase}
+.cb-ey h2{font-family:var(--disp);font-size:26px;line-height:1.15;margin:4px 0 6px;font-weight:700}
+.cb-ol{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:#E3D7B8}.cb-ol span{display:inline-flex;align-items:center;gap:5px}.cb-ol svg{width:15px;height:15px;color:var(--cy)}
+.cb-ed{display:flex;gap:8px;margin-top:14px}
+.cb-ed a,.cb-ed button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:13px;padding:11px 10px;font-weight:700;font-size:14.5px;text-decoration:none;cursor:pointer;border:0}
+.cb-ed a{background:var(--cy);color:#1b2a22}.cb-ed button{background:rgba(255,255,255,.08);color:#F3DFA8;border:1px solid rgba(231,201,134,.35)}
+.cb-ed svg{width:17px;height:17px}
+.cb-yon{position:absolute;right:16px;top:16px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(231,201,134,.4);display:grid;place-items:center}
+.cb-yon svg{width:22px;height:22px;color:var(--cy);transition:transform .3s}
+/* yarıçap ve liste */
+.cb-ar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 0 10px}
+.cb-ar h3{margin:0;font-family:var(--disp);font-size:22px}
+.cb-seg{display:flex;background:var(--paper);border:1px solid var(--line2);border-radius:12px;padding:3px}
+.cb-seg button{border:0;background:none;color:var(--muted);font-weight:700;font-size:13px;padding:6px 11px;border-radius:9px;cursor:pointer}
+.cb-seg button.on{background:var(--acc);color:#fff}
+.cm{display:flex;flex-direction:column;gap:8px}
+.cs{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:11px 12px;cursor:pointer;transition:border-color .15s,background .15s}
+.cs.on{border-color:var(--acc);background:var(--accS)}
+.cs .no{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--gold);color:var(--acc);font-weight:700;font-size:13px}
+.cs .ad{flex:1;min-width:0}.cs .ad b{display:block;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cs .ad small{display:block;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs .ms{flex:none;text-align:right}.cs .ms b{display:block;font-size:15px;color:var(--acc)}.cs .ms small{color:var(--muted);font-size:12px}
+.cs .ok2{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accS);display:grid;place-items:center}.cs .ok2 svg{width:15px;height:15px;fill:var(--acc)}
+.cs .yt2{flex:none;width:38px;height:38px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center}.cs .yt2 svg{width:18px;height:18px}
+.cb-bos{text-align:center;color:var(--muted);font-size:14.5px;line-height:1.6;padding:26px 12px;background:var(--paper);border:1px dashed var(--line2);border-radius:16px}
+.cb-bos button,.cb-bos a.dg{display:inline-block;margin-top:10px;border:0;background:var(--acc);color:#fff;border-radius:12px;padding:9px 16px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}
+.cb-isk{height:64px;border-radius:16px;background:linear-gradient(90deg,var(--paper) 0%,var(--line) 50%,var(--paper) 100%);background-size:200% 100%;animation:cbIs 1.3s ease-in-out infinite}@keyframes cbIs{to{background-position:-200% 0}}
+.cb-not{color:var(--muted);font-size:12.5px;line-height:1.55;margin-top:18px}
+.hide{display:none!important}
 </style></head><body>
-<div class="ust"><a class="geri"></a><div class="sag"><button id="yen">Konumumu yenile</button></div></div>
+<div class="ust"><a class="geri"></a></div>
 <main>
-<h1>Cami Bul</h1>
-<p class="alt" id="dr">Konum alınıyor…</p>
-<div class="vkt hide" id="vkt"></div>
-<div class="harita" id="h"><div class="kt" id="kt"></div><div class="hk"><button id="zp" aria-label="Yakınlaştır">+</button><button id="zm" aria-label="Uzaklaştır">−</button><button id="mk" aria-label="Konumuma dön" style="font-size:17px">◎</button></div><div class="atf">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> katkıcıları</div><div class="kart hide" id="kr"></div></div>
-<div class="ar" id="ar"><button data-r="1000">1 km</button><button data-r="3000" class="on">3 km</button><button data-r="10000">10 km</button></div>
-<div class="cm" id="cl"></div>
-<p class="kucuk" style="margin-top:16px">Cami bilgileri OpenStreetMap’ten gelir; eksik ya da isimsiz kayıtlar olabilir. Yol tarifi Google Haritalar’da açılır.</p>
+<div class="cb-bas"><div><h1>Cami Bul</h1><div class="cb-yer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span id="dr">Konum alınıyor…</span></div></div>
+<button class="cb-yen" id="yen" aria-label="Konumumu yenile" title="Konumumu yenile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4.5h-4.5"/></svg></button></div>
+<div class="harita" id="h"><div class="kt" id="kt"></div>
+ <div class="cb-vk hide" id="vkt"></div>
+ <div class="hk"><button id="zp" aria-label="Yakınlaştır">+</button><button id="zm" aria-label="Uzaklaştır">−</button><button id="mk" aria-label="Konumuma dön"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3.5M12 18v3.5M2.5 12H6M18 12h3.5"/></svg></button></div>
+ <div class="atf">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div><div class="kart hide" id="kr"></div></div>
+<div id="ey"></div>
+<div class="cb-ar"><h3>Yakındaki camiler</h3><div class="cb-seg" id="ar"><button data-r="1000">1 km</button><button data-r="3000" class="on">3 km</button><button data-r="10000">10 km</button></div></div>
+<div class="cm" id="cl"><div class="cb-isk"></div><div class="cb-isk"></div><div class="cb-isk"></div></div>
+<p class="cb-not">Cami bilgileri OpenStreetMap’ten gelir; eksik ya da isimsiz kayıtlar olabilir. Yol tarifi telefonunuzun harita uygulamasında açılır.</p>
 </main>
 <script>
 var Z=15,C=null,BEN=null,CM=[],SEC=null,R=3000,T=256;
@@ -39,59 +87,85 @@ function px(la,lo,z){var s=T*Math.pow(2,z),x=(lo+180)/360*s,sn=Math.sin(la*Math.
 function ll(x,y,z){var s=T*Math.pow(2,z),lo=x/s*360-180,n=Math.PI-2*Math.PI*y/s;return{la:180/Math.PI*Math.atan(.5*(Math.exp(n)-Math.exp(-n))),lo:lo}}
 function mesafe(a,b,c,d){var r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((d-b)*r/2),h=x*x+Math.cos(a*r)*Math.cos(c*r)*y*y;return 2*6371000*Math.asin(Math.sqrt(h))}
 function mt(m){return m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(m<10000?1:0).replace('.',',')+' km'}
-var IMG={},PIN='<svg viewBox="0 0 30 38"><path d="M15 37s13-11.5 13-22A13 13 0 0 0 2 15c0 10.5 13 22 13 22z" fill="var(--acc)" stroke="#fff" stroke-width="1.6"/><path d="M9.5 20v-3.2a5.5 5.5 0 0 1 11 0V20zM15 11.3V8.5M8.5 20.5h13" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg>';
+var YONLER=['kuzey','kuzeydoğu','doğu','güneydoğu','güney','güneybatı','batı','kuzeybatı'];
+function yonAd(a){return YONLER[Math.round(a/45)%8]}
+var IMG={},PIN='<svg viewBox="0 0 30 38"><path class="g" d="M15 37s13-11.5 13-22A13 13 0 0 0 2 15c0 10.5 13 22 13 22z" fill="#154736" stroke="#E6C987" stroke-width="1.6"/><path d="M9.6 19.6v-2.9a5.4 5.4 0 0 1 10.8 0v2.9zM15 11.3V8.4M8.6 20.2h12.8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var I={yol:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8z"/></svg>',
+ yuru:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4.5" r="1.8"/><path d="M10 21l2-6 3 3v3M8 12l2-4 4 1 2 3h2M10 8l-2 4"/></svg>',
+ har:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>',
+ ok:'<svg viewBox="0 0 24 24"><path d="M12 3l6.5 16-6.5-4-6.5 4z"/></svg>',
+ vk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>'};
 function ciz(){var H=$('#h'),w=H.clientWidth,h=H.clientHeight,c=px(C.la,C.lo,Z),x0=c.x-w/2,y0=c.y-h/2,n=Math.pow(2,Z),K=$('#kt'),gor={};
   for(var tx=Math.floor(x0/T);tx<=Math.floor((x0+w)/T);tx++)for(var ty=Math.floor(y0/T);ty<=Math.floor((y0+h)/T);ty++){if(ty<0||ty>=n)continue;var wx=((tx%n)+n)%n,k=Z+'/'+wx+'/'+ty;gor[k]=1;var im=IMG[k];
-    if(!im){im=IMG[k]=new Image();im.alt='';im.src='https://tile.openstreetmap.org/'+k+'.png';K.appendChild(im)}im.style.left=(tx*T-x0)+'px';im.style.top=(ty*T-y0)+'px'}
+    if(!im){im=IMG[k]=new Image();im.alt='';im.decoding='async';im.src='https://tile.openstreetmap.org/'+k+'.png';K.appendChild(im)}im.style.left=(tx*T-x0)+'px';im.style.top=(ty*T-y0)+'px'}
   for(var q in IMG)if(!gor[q]){IMG[q].remove();delete IMG[q]}
   $$('.pin,.ben',K).forEach(function(e){e.remove()});
-  if(BEN){var b=px(BEN.la,BEN.lo,Z),d=document.createElement('div');d.className='ben';d.style.left=(b.x-x0)+'px';d.style.top=(b.y-y0)+'px';K.appendChild(d)}
-  CM.forEach(function(m,i){var p=px(m.la,m.lo,Z),X=p.x-x0,Y=p.y-y0;if(X<-30||Y<-40||X>w+30||Y>h+40)return;var e=document.createElement('button');e.className='pin'+(SEC===i?' on':'');e.innerHTML=PIN;e.style.left=X+'px';e.style.top=Y+'px';e.setAttribute('aria-label',m.ad);
-    e.onpointerdown=function(ev){ev.stopPropagation()};e.onclick=function(){sec(i,false)};K.appendChild(e)})}
+  CM.forEach(function(m,i){var p=px(m.la,m.lo,Z),X=p.x-x0,Y=p.y-y0;if(X<-30||Y<-40||X>w+30||Y>h+50)return;var e=document.createElement('button');e.className='pin'+(i===0?' yk':'')+(SEC===i?' on':'');e.innerHTML=PIN;e.style.left=X+'px';e.style.top=Y+'px';e.setAttribute('aria-label',m.ad);
+    e.onpointerdown=function(ev){ev.stopPropagation()};e.onclick=function(){sec(i,false)};K.appendChild(e)});
+  if(BEN){var b=px(BEN.la,BEN.lo,Z),d=document.createElement('div');d.className='ben';d.style.left=(b.x-x0)+'px';d.style.top=(b.y-y0)+'px';K.appendChild(d)}}
 function aci(a,b,c,d){var r=Math.PI/180,y=Math.sin((d-b)*r)*Math.cos(c*r),x=Math.cos(a*r)*Math.sin(c*r)-Math.sin(a*r)*Math.cos(c*r)*Math.cos((d-b)*r);return(Math.atan2(y,x)/r+360)%360}
-function yuru(m){var d=Math.max(1,Math.round(m*1.25/80));return d<60?'yürüyerek '+d+' dk':'araçla '+Math.max(1,Math.round(m*1.3/500))+' dk'}
-var OK='<svg viewBox="0 0 24 24"><path d="M12 4l6 15-6-4-6 4z"/></svg>';
-function yon(m){return 'https://www.google.com/maps/dir/?api=1&destination='+m.la+','+m.lo+'&travelmode=walking'}
+function dk(m){return Math.max(1,Math.round(m*1.25/80))}
+function yuru(m){var d=dk(m);return d<60?'yürüyerek '+d+' dk':'araçla '+Math.max(1,Math.round(m*1.3/500))+' dk'}
+/* Yol tarifi: iPhone'da Apple Haritalar, diğerlerinde Google Haritalar (Android'de uygulama açılır) */
+function yon(m){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent),yr=m.d<2500?'walking':'driving';
+  return ios?'https://maps.apple.com/?daddr='+m.la+','+m.lo+'&dirflg='+(yr==='walking'?'w':'d'):'https://www.google.com/maps/dir/?api=1&destination='+m.la+','+m.lo+'&travelmode='+yr}
 function sec(i,tasi){SEC=i;var m=CM[i];if(tasi){C={la:m.la,lo:m.lo};if(Z<16)Z=16}ciz();
-  $('#kr').innerHTML='<div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+' · '+yuru(m.d)+'</small></div><a class="yt" href="'+yon(m)+'" target="_blank" rel="noopener">Yol tarifi ›</a>';$('#kr').classList.remove('hide');
-  $$('#cl .sat').forEach(function(s){s.classList.toggle('on',+s.dataset.i===i)})}
-function liste(){$('#cl').innerHTML=CM.length?CM.map(function(m,i){return '<div class="sat" data-i="'+i+'"><span class="ok2" style="transform:rotate('+Math.round(m.y)+'deg)">'+OK+'</span><div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+' · '+yuru(m.d)+(m.adr?' · '+esc(m.adr):'')+'</small></div><a class="yt" href="'+yon(m)+'" target="_blank" rel="noopener">Yol tarifi ›</a></div>'}).join(''):'<p class="bos">Bu çevrede kayıtlı cami bulunamadı. Arama alanını genişletin.</p>';
-  $$('#cl .sat').forEach(function(s){s.onclick=function(e){if(e.target.closest('a'))return;sec(+s.dataset.i,true);$('#h').scrollIntoView({behavior:'smooth',block:'center'})}})}
+  $('#kr').innerHTML='<div class="ad"><b>'+esc(m.ad)+'</b><small>'+mt(m.d)+' · '+yuru(m.d)+'</small></div><a class="cb-yt" href="'+yon(m)+'" target="_blank" rel="noopener">'+I.yol+'Yol tarifi</a><button class="kx" aria-label="Kapat">×</button>';$('#kr').classList.remove('hide');
+  $('#kr .kx').onclick=function(){SEC=null;$('#kr').classList.add('hide');ciz();$$('#cl .cs').forEach(function(s){s.classList.remove('on')})};
+  $$('#cl .cs').forEach(function(s){s.classList.toggle('on',+s.dataset.i===i)})}
+function enYakin(){var E=$('#ey');if(!CM.length){E.innerHTML='';return}var m=CM[0];
+  E.innerHTML='<div class="cb-ey"><div class="cb-et">En yakın '+(m.tur==='Mescit'?'mescit':'cami')+'</div><h2>'+esc(m.ad)+'</h2>'+
+   '<div class="cb-ol"><span>'+I.har+mt(m.d)+'</span><span>'+I.yuru+yuru(m.d)+'</span><span>'+yonAd(m.y)+' yönünde</span></div>'+(m.adr?'<div class="cb-ol" style="margin-top:4px;opacity:.85">'+esc(m.adr)+'</div>':'')+
+   '<div class="cb-yon" aria-hidden="true"><svg viewBox="0 0 24 24" style="transform:rotate('+Math.round(m.y)+'deg)" fill="currentColor"><path d="M12 3l6.5 16-6.5-4-6.5 4z"/></svg></div>'+
+   '<div class="cb-ed"><a href="'+yon(m)+'" target="_blank" rel="noopener">'+I.yol+'Yol tarifi al</a><button type="button" id="eyH">'+I.har+'Haritada göster</button></div></div>';
+  $('#eyH').onclick=function(){sec(0,true);$('#h').scrollIntoView({behavior:'smooth',block:'center'})}}
+function liste(){$('#cl').innerHTML=CM.length?CM.map(function(m,i){return '<div class="cs" data-i="'+i+'"><span class="no">'+(i+1)+'</span><div class="ad"><b>'+esc(m.ad)+'</b><small>'+(m.adr?esc(m.adr)+' · ':'')+yuru(m.d)+'</small></div><div class="ms"><b>'+mt(m.d)+'</b><small>'+yonAd(m.y)+'</small></div><a class="yt2" href="'+yon(m)+'" target="_blank" rel="noopener" aria-label="Yol tarifi">'+I.yol+'</a></div>'}).join(''):
+  '<div class="cb-bos">'+(R1()<10000?'Bu çevrede kayıtlı cami bulunamadı.<br><button type="button" id="gen">Aramayı 10 km’ye genişlet</button>':'10 km içinde kayıtlı cami bulunamadı.<br><a class="dg" target="_blank" rel="noopener" href="'+gHarita()+'">Google Haritalar’da ara</a>')+'</div>';
+  var g=$('#gen');if(g)g.onclick=function(){yaricap(10000)};
+  $$('#cl .cs').forEach(function(s){s.onclick=function(e){if(e.target.closest('a'))return;sec(+s.dataset.i,true);$('#h').scrollIntoView({behavior:'smooth',block:'center'})}})}
+function R1(){return R}
+function gHarita(){return 'https://www.google.com/maps/search/cami/@'+(BEN?BEN.la+','+BEN.lo:'')+',15z'}
 var UC=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter','https://maps.mail.ru/osm/tools/overpass/api/interpreter'];
 function ara(r){var q='[out:json][timeout:20];(nwr["amenity"="place_of_worship"]["religion"="muslim"](around:'+r+','+BEN.la+','+BEN.lo+');nwr["building"="mosque"](around:'+r+','+BEN.la+','+BEN.lo+'););out center 200;';
   var dene=function(j){var ac=new AbortController(),zt=setTimeout(function(){ac.abort()},12000);
     return fetch(UC[j],{method:'POST',body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'},signal:ac.signal}).then(function(x){clearTimeout(zt);if(!x.ok)throw 0;return x.json()}).catch(function(e){clearTimeout(zt);if(j+1<UC.length)return dene(j+1);throw e})};
   return dene(0).then(function(d){var gor={};return(d.elements||[]).map(function(e){var la=e.lat!=null?e.lat:e.center&&e.center.lat,lo=e.lon!=null?e.lon:e.center&&e.center.lon,t=e.tags||{};if(la==null)return null;
       var k=la.toFixed(4)+','+lo.toFixed(4);if(gor[k])return null;gor[k]=1;
-      var tur=/mescit|mescid|masjid|musalla/i.test(t.name||'')?'Mescit':'Cami';return{la:la,lo:lo,ad:t['name:tr']||t.name||('İsimsiz '+tur.toLocaleLowerCase('tr')),adr:[t['addr:street'],t['addr:housenumber']].filter(Boolean).join(' ')||t['addr:district']||t['addr:neighbourhood']||'',d:mesafe(BEN.la,BEN.lo,la,lo),y:aci(BEN.la,BEN.lo,la,lo)}}).filter(Boolean).sort(function(a,b){return a.d-b.d})})}
-function goster(L,r){CM=L;$('#dr').textContent=CM.length?(r/1000)+' km içinde '+CM.length+' cami ve mescit · en yakını '+mt(CM[0].d):'Yakında kayıtlı cami yok';liste();ciz()}
-function getir(){if(!BEN)return;$('#cl').innerHTML='<p class="bos">Camiler aranıyor…</p>';$('#kr').classList.add('hide');SEC=null;
+      var tur=/mescit|mescid|masjid|musalla/i.test(t.name||'')?'Mescit':'Cami';return{la:la,lo:lo,tur:tur,ad:t['name:tr']||t.name||('İsimsiz '+tur.toLocaleLowerCase('tr')),adr:[t['addr:street'],t['addr:housenumber']].filter(Boolean).join(' ')||t['addr:district']||t['addr:neighbourhood']||'',d:mesafe(BEN.la,BEN.lo,la,lo),y:aci(BEN.la,BEN.lo,la,lo)}}).filter(Boolean).sort(function(a,b){return a.d-b.d})})}
+function goster(L,r){CM=L;yerYaz(CM.length?(r/1000)+' km içinde '+CM.length+' cami ve mescit':'Yakında kayıtlı cami yok');enYakin();liste();ciz()}
+function yerYaz(t){$('#dr').textContent=t}
+function iskelet(){$('#cl').innerHTML='<div class="cb-isk"></div><div class="cb-isk"></div><div class="cb-isk"></div>'}
+function getir(){if(!BEN)return;iskelet();$('#kr').classList.add('hide');SEC=null;$('#yen').classList.add('don');
   var ck='mihrab.cami.'+BEN.la.toFixed(2)+','+BEN.lo.toFixed(2)+'.'+R,c=LS.get(ck,null);if(c&&Date.now()-c.t<7*864e5){goster(c.L.map(function(m){m.d=mesafe(BEN.la,BEN.lo,m.la,m.lo);m.y=aci(BEN.la,BEN.lo,m.la,m.lo);return m}).sort(function(a,b){return a.d-b.d}),R)}
   ara(R).then(function(L){
-    if(L.length<3&&R<10000){var R2=R<3000?3000:10000;$('#cl').innerHTML='<p class="bos">Yakında az kayıt var; arama '+R2/1000+' km’ye genişletiliyor…</p>';
+    if(L.length<3&&R<10000){var R2=R<3000?3000:10000;yerYaz('Yakında az kayıt var; arama '+R2/1000+' km’ye genişletiliyor…');
       return ara(R2).then(function(L2){R=R2;$$('#ar button').forEach(function(x){x.classList.toggle('on',+x.dataset.r===R)});Z=R>3000?13:15;C={la:BEN.la,lo:BEN.lo};return L2})}return L})
   .then(function(L){try{localStorage.setItem('mihrab.cami.'+BEN.la.toFixed(2)+','+BEN.lo.toFixed(2)+'.'+R,JSON.stringify({t:Date.now(),L:L.slice(0,120)}))}catch(e){}goster(L,R)})
-  .catch(function(){if(c)return;$('#cl').innerHTML='<p class="bos">Cami bilgisi alınamadı. İnternet bağlantınızı kontrol edin ya da <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/cami/@'+BEN.la+','+BEN.lo+',15z">Google Haritalar’da arayın ›</a></p>'})}
+  .catch(function(){if(c)return;$('#ey').innerHTML='';yerYaz('Cami bilgisi alınamadı');$('#cl').innerHTML='<div class="cb-bos">Cami bilgisi şu an alınamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.<br><button type="button" id="tekrar">Tekrar dene</button> <a class="dg" target="_blank" rel="noopener" href="'+gHarita()+'">Google Haritalar’da ara</a></div>';$('#tekrar').onclick=getir})
+  .then(function(){$('#yen').classList.remove('don')})}
 function sirakiVakit(){try{var l=LS.get('mihrab.loc',null),st=LS.get('mihrab.pt2',{}),d=new Date(),A=st[l.k+'|'+d.getFullYear()+'-'+(d.getMonth()+1)],t=A&&A[d.getDate()-1];if(!t)return;
   var N=[['Fajr','İmsak'],['Dhuhr','Öğle'],['Asr','İkindi'],['Maghrib','Akşam'],['Isha','Yatsı']],m=d.getHours()*60+d.getMinutes();
-  for(var i=0;i<N.length;i++){var v=String(t[N[i][0]]||''),a=v.split(':'),x=+a[0]*60+(+a[1]);if(x>m){var k=x-m;$('#vkt').innerHTML='🕌 Sıradaki vakit: <b>'+N[i][1]+' '+esc(v)+'</b> · '+(k>=60?Math.floor(k/60)+' sa ':'')+(k%60)+' dk kaldı';$('#vkt').classList.remove('hide');return}}}catch(e){}}
-sirakiVakit();
-function konum(){$('#dr').textContent='Konum alınıyor…';konumAl(function(l){BEN={la:l.lat,lo:l.lng};C={la:BEN.la,lo:BEN.lo};Z=R>3000?13:15;ciz();getir()},function(){var l=LS.get('mihrab.loc',null);
-  if(l&&l.lat!=null){BEN={la:l.lat,lo:l.lng};C={la:BEN.la,lo:BEN.lo};ciz();getir();$('#dr').textContent='Kayıtlı konumunuz kullanılıyor'}else $('#dr').textContent='Konum alınamadı. Telefonun konum iznini açıp “Konumumu yenile”ye dokunun.'})}
+  for(var i=0;i<N.length;i++){var v=String(t[N[i][0]]||'').slice(0,5),a=v.split(':'),x=+a[0]*60+(+a[1]);if(x>m){var k=x-m;$('#vkt').innerHTML=I.vk+'<span><b>'+N[i][1]+' '+esc(v)+'</b> · '+(k>=60?Math.floor(k/60)+' sa ':'')+(k%60)+' dk kaldı</span>';$('#vkt').classList.remove('hide');return}}}catch(e){}}
+sirakiVakit();setInterval(sirakiVakit,60000);
+function konum(){yerYaz('Konum alınıyor…');$('#yen').classList.add('don');konumAl(function(l){BEN={la:l.lat,lo:l.lng};C={la:BEN.la,lo:BEN.lo};Z=R>3000?13:15;ciz();getir()},function(){var l=LS.get('mihrab.loc',null);
+  if(l&&l.lat!=null){BEN={la:l.lat,lo:l.lng};C={la:BEN.la,lo:BEN.lo};ciz();getir();setTimeout(function(){if(CM.length)yerYaz('Kayıtlı konumunuza göre · '+CM.length+' cami')},50)}
+  else{$('#yen').classList.remove('don');yerYaz('Konum alınamadı');$('#ey').innerHTML='';$('#cl').innerHTML='<div class="cb-bos">Yakındaki camileri görmek için telefonun konum iznini açın.<br><button type="button" id="tekrar">Konumumu bul</button></div>';$('#tekrar').onclick=konum}})}
 /* sürükleme ve yakınlaştırma */
-(function(){var H=$('#h'),P={},bas=null;
+(function(){var H=$('#h'),P={},bas=null,raf=0;
+  function cizG(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;ciz()})}
   function zoom(dz,cx,cy){var nz=Math.max(3,Math.min(19,Z+dz));if(nz===Z||!C)return;var w=H.clientWidth,h=H.clientHeight;cx=cx==null?w/2:cx;cy=cy==null?h/2:cy;
     var c=px(C.la,C.lo,Z),wx=c.x-w/2+cx,wy=c.y-h/2+cy,f=Math.pow(2,nz-Z),n=ll(wx*f-cx+w/2,wy*f-cy+h/2,nz);Z=nz;C={la:n.la,lo:n.lo};ciz()}
   H.addEventListener('pointerdown',function(e){if(!C)return;P[e.pointerId]={x:e.clientX,y:e.clientY};H.setPointerCapture(e.pointerId);var k=Object.keys(P);if(k.length===1)bas={c:px(C.la,C.lo,Z),x:e.clientX,y:e.clientY};else bas={d:Math.hypot(P[k[0]].x-P[k[1]].x,P[k[0]].y-P[k[1]].y)}});
   H.addEventListener('pointermove',function(e){if(!P[e.pointerId]||!bas)return;P[e.pointerId]={x:e.clientX,y:e.clientY};var k=Object.keys(P);
-    if(k.length===1&&bas.c){var n=ll(bas.c.x-(e.clientX-bas.x),bas.c.y-(e.clientY-bas.y),Z);C={la:n.la,lo:n.lo};ciz()}
-    else if(k.length===2&&bas.d){var d=Math.hypot(P[k[0]].x-P[k[1]].x,P[k[0]].y-P[k[1]].y);if(d/bas.d>1.5){zoom(1);bas.d=d}else if(d/bas.d<.66){zoom(-1);bas.d=d}}});
+    if(k.length===1&&bas.c){var n=ll(bas.c.x-(e.clientX-bas.x),bas.c.y-(e.clientY-bas.y),Z);C={la:n.la,lo:n.lo};cizG()}
+    else if(k.length===2&&bas.d){var d=Math.hypot(P[k[0]].x-P[k[1]].x,P[k[0]].y-P[k[1]].y);if(d/bas.d>1.45){zoom(1);bas.d=d}else if(d/bas.d<.69){zoom(-1);bas.d=d}}});
   var bit=function(e){delete P[e.pointerId];var k=Object.keys(P);bas=k.length===1&&C?{c:px(C.la,C.lo,Z),x:P[k[0]].x,y:P[k[0]].y}:null};H.addEventListener('pointerup',bit);H.addEventListener('pointercancel',bit);
   H.addEventListener('wheel',function(e){e.preventDefault();var r=H.getBoundingClientRect();zoom(e.deltaY<0?1:-1,e.clientX-r.left,e.clientY-r.top)},{passive:false});
   H.addEventListener('dblclick',function(e){var r=H.getBoundingClientRect();zoom(1,e.clientX-r.left,e.clientY-r.top)});
-  $('#zp').onclick=function(){zoom(1)};$('#zm').onclick=function(){zoom(-1)};$('#mk').onclick=function(){if(BEN){C={la:BEN.la,lo:BEN.lo};ciz()}};
+  $('#zp').onclick=function(){zoom(1)};$('#zm').onclick=function(){zoom(-1)};$('#mk').onclick=function(){if(BEN){C={la:BEN.la,lo:BEN.lo};if(Z<14)Z=15;ciz()}};
   $$('.hk button').forEach(function(b){b.onpointerdown=function(e){e.stopPropagation()}});$('#kr').onpointerdown=function(e){e.stopPropagation()};
   addEventListener('resize',function(){if(C)ciz()})})();
-$$('#ar button').forEach(function(b){b.onclick=function(){$$('#ar button').forEach(function(x){x.classList.toggle('on',x===b)});R=+b.dataset.r;if(BEN){Z=R>3000?13:R<2000?16:15;C={la:BEN.la,lo:BEN.lo};ciz();getir()}}});
+function yaricap(r){R=r;$$('#ar button').forEach(function(x){x.classList.toggle('on',+x.dataset.r===R)});if(BEN){Z=R>3000?13:R<2000?16:15;C={la:BEN.la,lo:BEN.lo};ciz();getir()}}
+$$('#ar button').forEach(function(b){b.onclick=function(){yaricap(+b.dataset.r)}});
 $('#yen').onclick=konum;konum();
 </script></body></html>
