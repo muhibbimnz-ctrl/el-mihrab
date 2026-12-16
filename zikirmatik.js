@@ -110,8 +110,9 @@
   }
   function kapat(geri) {
     if (!d) return; kaydet(1);
-    var x = d; d = null; x.classList.remove('ac'); setTimeout(function () { x.remove(); }, 220);
+    var x = d; d = null; x.classList.remove('ac'); x.classList.add('kapan'); setTimeout(function () { x.remove(); }, 220);
     document.removeEventListener('keydown', tus);
+    var p = x.querySelector('.zm-p'); if (p) p.remove();
     if (gecmis && !geri) { gecmis = false; try { history.back(); } catch (e) {} } else gecmis = false;
   }
   function tus(e) {
@@ -132,7 +133,7 @@
       '<div class="zm-a"><button class="zm-b" data-a="sif">' + IK.sif + 'Sıfırla</button><button class="zm-b" data-a="hed">' + IK.hed + 'Hedef</button><button class="zm-b" data-a="tit">' + IK.tit + 'Titreşim</button><button class="zm-b" data-a="ses">' + IK.ses + 'Ses</button></div>';
     document.body.appendChild(d);
     requestAnimationFrame(function () { d && d.classList.add('ac'); });
-    try { history.pushState({ zm: 1 }, ''); gecmis = true; } catch (e) {}
+    if (!window.__geri) try { history.pushState({ zm: 1 }, ''); gecmis = true; } catch (e) {}
     document.addEventListener('keydown', tus);
     var D = d.querySelector('.zm-d');
     /* pointerdown: hızlı art arda dokunuşlarda da her biri sayılır, gecikme olmaz */
