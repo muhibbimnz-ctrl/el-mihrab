@@ -257,3 +257,88 @@ ALAN = dict(
   dict(ad='İhtisas', sure='2 yıl', hedef='Bir sanatta uzmanlaşmak ve kaynak eserleri tenkitli okumak.', onsart=['İleri', 'Osmanlıca ve Farsça okuma'], oku=[dict(k='Müstakimzâde, Tuhfe-i Hattâtîn', n='Seçtiğin bir dönemin hattatlarını Tuhfe’den çıkarıp eserleriyle karşılaştır.'), dict(k='Merâgī, Makāsıdü’l-elhân', n='Usul tertiplerini Safiyyüddin ile karşılaştır.')], ezber=['Seçilen sanatın bütün terimleri'], uygulama=['Seçtiğin sanatta icazet almaya çalış', 'Bir müze eserinin kataloğunu hazırla'], olcut=['Bir eseri tarih, usta ve üslûbuyla tanıtabiliyorum'])],
  alistirma=[],
 )
+
+# Ek terimler (Aralık 2026): her biri TDV İslâm Ansiklopedisi'nin ilgili maddelerinden doğrulandı
+# (Hat, Aklâm-ı sitte, Celî, Kıta, Murakka‘, Nesih, Âhar, Mühre, Makta‘, Kalem, Hokka, Divit, Ciltçilik, Şemse, Katı‘,
+#  Ebru, Okyay, Nakkaş, Herat, Baysungur, Minyatür, Şahkulu, Çini, Kütahya, Bursa Türk ve İslâm Eserleri Müzesi,
+#  Asma kandil, Mukarnas, Tezyinat, cami/külliye maddeleri, Fasıl, Peşrev, Saz semâisi, Kâr, Ağır semâi, Yürük semâi, Hâne, Hânende).
+_EK = {
+ 'Hat': [
+  T('محقّق', 'Muhakkak', 'Aklâm-ı sittenin büyük cinslerinden; kalem ağzı sülüs ve tevkī‘ gibi yaklaşık 2 mm’dir. Şeyh Hamdullah ekolünde besmele yazısında kullanıldı.'),
+  T('ريحاني', 'Reyhânî', 'Muhakkakın ince cinsi; kalem ağzı yaklaşık 1 mm’dir. XI. yüzyılın başlarında muhakkak ve nesihle birlikte neshî yazıdan doğdu.'),
+  T('توقيع', 'Tevkī‘', 'Aklâm-ı sittenin büyük cinslerinden; İbnü’l-Hâzin (ö. 518/1124) bu yazıya yön verdi.'),
+  T('رقاع', 'Rikā‘', 'Tevkī‘nin ince cinsi; Osmanlı’da “hatt-ı icâze” adıyla hattat ketebelerinde ve icazetnamelerde yaşadı.'),
+  T('النسخي / الورّاقي', 'Neshî (verrâkī)', 'Abbâsî devrinde kitap çoğaltan verrâkların kullandığı yazı; “verrâkī, ırâkī, muhakkak” diye de anıldı. Muhakkak, reyhânî ve nesih bundan doğdu.'),
+  T('جلي', 'Celî', 'Bir yazı cinsi değil, yazının iri yazılan şekli; hattatlar meşk kaleminin üç misli genişliğindeki yazıyı celî sayar. Eskiden “celîl” denirdi.'),
+  T('قطعة', 'Kıta', 'Belirli ölçüdeki dikdörtgen kâğıda yazılan yazı; en yaygını üstte bir satır sülüs, altında üç beş satır nesihtir.'),
+  T('مرقّع', 'Murakka‘', 'Kıtaların bir araya getirilmesiyle yapılan albüm; kelime “yamalı” demektir, çoğulu murakkaât. En çok hat için yapılmıştır.'),
+  T('آهار', 'Âhar', 'Kâğıda sürülen koruyucu tabaka (Arapçası sakl). Yüzeyi düzgünleştirir, mürekkebin emilmesini önler, yazı silinip düzeltilebilir.'),
+  T('مهره', 'Mühre', 'Kâğıdı düzleyip parlatan alet; âharlanan kâğıt gölgede kurutulduktan sonra mührelenir.'),
+  T('مقطّة', 'Makta‘', 'Üzerinde kamış kalemin ağzı kesilen alet; doğrusu “mikatta”dır. Kalemtıraşı körletmesin diye fildişi gibi sertliği az maddelerden yapılır.'),
+  T('قطّ القلم', 'Katt-ı kalem', 'Kalem ağzının makta‘ üzerinde eğri kesilmesi; vahşî taraf uzun, ünsî taraf kısa kalır, kesim bir çıtırtıyla tamamlanır.'),
+  T('حقّة', 'Hokka', 'Mürekkep kabı; devât, mihbere, furza da denir.'),
+  T('', 'Lika', 'Mürekkebin içine konduğu ham ipek; Farsçada hâliste.'),
+  T('دواة', 'Divit', 'Mürekkep hokkası ile kamış kalem, kalemtıraş ve makta‘ın taşındığı uzun mahfaza.')],
+ 'Tezhip ve cilt': [
+  T('مجلّد', 'Mücellit', 'Cilt ustası; çoğu aynı zamanda nakkaş, müzehhip, musavvir veya ebrucuydu.'),
+  T('', 'Mikleb', 'Arka kapağın uzantısı olan, ön kapağın üstüne kapanan kısım.'),
+  T('شيرازه', 'Şîrâze', 'Kitabı tutmak ve yaprakların dağılmasını önlemek için sırtın üst ve alt köşelerine örülen örgü; altına deriden yastık konur.'),
+  T('', 'Mukat payı', 'Sırt ile kapaklar arasında, kapakların rahat açılması için bırakılan boşluk.'),
+  T('', 'Dudak', 'Kapaklar ile mikleb ve sertâb arasındaki boşluk.'),
+  T('', 'Köşebent', 'Cilt kapağının köşelerine yapılan süsleme; şemse ve mikleble birlikte bezenir.'),
+  T('', 'Yazılı salbek', 'Cilt şemsesinin uçlarındaki salbeklerden, cilt ustasının adını taşıyanı.'),
+  T('', 'Ebrulu cilt', 'Kapakları ebru kâğıtla kaplanan cilt; dayanıklı olsun diye genellikle çârkûşe tekniğinde yapılır.'),
+  T('', 'Kitap mahfazası', 'Yazmaları korumak için yapılan, kitabın uzunlamasına konduğu kutu; çoğunlukla ebru ile kaplanır.'),
+  T('قطع', 'Katı‘', 'Kâğıt veya deri oyma sanatı; esere kātıa (mukatta‘), ustasına kātı‘ veya kattâ‘ denir.')],
+ 'Ebru': [
+  T('', 'Toprak boya', 'Renkli kaya ve topraklardan elde edilen ebru boyası; suda erimez, yağ da içermez.'),
+  T('', 'Ebru teknesi', 'Kâğıt ebadında, 6 cm kadar derin dikdörtgen kap; eskiden içi ziftli ağaçtan yapılırdı.'),
+  T('', 'Tarak', 'Tahta çıtaya ince teller saplanarak yapılan, taraklı ebruda kullanılan alet.'),
+  T('', 'Neftli ebru', 'İşlem neft yağıyla yapılınca zeminde küçük boşluklar açılan ebru.'),
+  T('', 'Yazılı ebru', 'Necmeddin Okyay’ın Medresetü’l-hattâtîn’de hocalığı sırasında bulduğu ebru tarzı.'),
+  T('', 'Necmeddin ebrusu', 'Lâle, karanfil, sümbül gibi çiçeklerin teknede aslına uygun resmedildiği çiçekli ebruya verilen ad.')],
+ 'Minyatür ve nakkaşhâne': [
+  T('نقّاش', 'Nakkaş', 'Resim ve süsleme yapan sanatkâr; kitap sanatında müzehhip, siyahkalem, musavvir, şebihnüvis, meclisnüvis, cetvelkeş, renkzen ve tarrâhı kapsar.'),
+  T('', 'Sernakkaş', 'Saray nakışhanesinin başı; Kanûnî döneminde Şahkulu ve Kara Memi bu görevdeydi.'),
+  T('', 'Herat ekolü', 'Baysungur’un (ö. 837/1434) Herat’ta kurduğu atölyede hat, tezhip, cilt ve minyatürde doğan üslûp; Binyon “Baysungur Sanat Akademisi” der.'),
+  T('', 'Celâyir üslûbu', 'Sultan Ahmed Celâyir zamanında Bağdat’ta Cüneyd Nakkaş’ın ortaya koyduğu, klasik İslâm minyatürünün biçimlendiği dekoratif üslûp.')],
+ 'Çini ve mimari': [
+  T('', 'Milet işi', 'XIII. yüzyıl sonu ile XIV. yüzyılda yapılan ilk Osmanlı seramikleri; kırmızı hamurludur.'),
+  T('', 'Mavi-beyaz', 'Saydam, renksiz sır altına mavi ile bezenen çini; Edirne Murâdiye Camii mihrabında (1436) renkli sırla birlikte görülür.'),
+  T('', 'Mercan kırmızısı', 'XVI. yüzyıl İznik çinisine katılan, yarım yüzyıl kadar kullanılan özgün kırmızı.'),
+  T('', 'İznik seramik grupları', 'Müzelerde ayrılan gruplar: Milet işi, mavi-beyaz, Haliç işi, Şam grubu ve Rodos işi.'),
+  T('', 'Çini kandil', 'Asma kandillerin en önemli grubu; sır altı boyamayla mavi-beyaz veya çok renkli süslenir. Kitâbeli bölümlü olanlara paftalı kandil denir.')],
+ 'Mimari': [
+  T('مقرنص', 'Mukarnas', 'İslâm mimarisinde kademeli çıkıntılardan oluşan geçiş unsuru; kubbe geçişlerinde, mihrap kavsarasında, taçkapıda ve sütun başlığında kullanılır.'),
+  T('', 'Tromp', 'Kare alt yapıdan sekizgene veya kubbeye geçişte köşelere yapılan kemerli geçiş; mukarnaslı ya da dilimli olabilir.'),
+  T('', 'Pandantif', 'Kemerler arasına yerleştirilerek kubbe eteğinin dairevî planını sağlayan üçgen geçiş öğesi.'),
+  T('', 'Kasnak', 'Kubbenin oturduğu, çoğu pencereli sekizgen veya çokgen gövde.'),
+  T('', 'Son cemaat yeri', 'Caminin girişinde, avluya açılan revaklı bölüm; genellikle üç veya beş bölümlüdür.'),
+  T('رواق', 'Revak', 'Sütun ve kemerlere oturan, üstü örtülü sıra mekân; avluyu çevirir.'),
+  T('كليه', 'Külliye', 'Cami etrafında medrese, imaret, türbe, hamam gibi yapıların bir arada kurulduğu yapı topluluğu.'),
+  T('', 'Kalem işi', 'Binanın yüksek kısımlarını süslemek için sıva üzerine doğal boyalarla yapılan süsleme (kalemkârî).')],
+ 'Mûsiki': [
+  T('فصل', 'Fasıl', 'Aynı makamda, formca büyükten küçüğe, usulce ağırdan yürüğe sıralanan eserlerle verilen konser. Klasik sıra: taksim, peşrev, kâr, iki beste, ağır semâi, yürük semâi, saz semâisi.'),
+  T('پيشرو', 'Peşrev', 'Faslın başında çalınan en büyük saz formu; adı Farsça “önde giden” demektir, genellikle dört hânelidir.'),
+  T('', 'Saz semâisi', 'Peşrevden sonra en önemli saz formu; semâi usulleriyle bestelenir, faslın en sonunda çalınır.'),
+  T('كار', 'Kâr', 'Klasik faslın ilk sözlü eseri, peşrevle birinci beste arasında; en büyük form. Usul geçkili olanına kâr-ı murassa‘ denir.'),
+  T('', 'Ağır semâi', 'Bestelerle yürük semâi arasında okunan sözlü form; çoğunlukla aksak semâi usulüyle, terennümlü bestelenir.'),
+  T('', 'Yürük semâi', 'Altı zamanlı usul ve klasik faslın son sözlü eseri; saz semâisinden önce okunur.'),
+  T('خانه', 'Hâne', 'Peşrev, saz semâisi ve kâr, beste gibi büyük sözlü formların her bölümü.'),
+  T('سرخواننده', 'Serhânende', 'Fasılda defle usul vurarak icrayı yöneten hânende.')],
+}
+for _g in ALAN['terimler']:
+    _g['items'] += _EK.pop(_g['g'], [])
+for _ad, _it in _EK.items():
+    ALAN['terimler'].append(dict(g=_ad, items=_it))
+
+# Ek kütüphane (Aralık 2026): telifsiz ve archive.org'da açık erişimli baskıları bulunan eserler (kitap_pdf.py'de bağlı)
+ALAN['kutuphane'] += [
+ B('Genel çerçeve', 'The Grammar of Ornament', '—', 'Owen Jones', '1856 (ö. 1874)', 'Dünya süsleme geleneklerini renkli levhalarla karşılaştıran klasik katalog; Arap, Mağrib, Türk ve İran süslemesine ayrı bölümler ayırır.'),
+ B('Mimari', 'Die Baukunst Konstantinopels', '—', 'Cornelius Gurlitt', '1907-1912 (ö. 1938)', 'İstanbul’un Bizans ve Osmanlı yapılarını plan, çizim ve fotoğraflarla belgeleyen büyük levhalı eser.'),
+ B('Mimari', 'Archäologische Reise im Euphrat- und Tigris-Gebiet', '—', 'Friedrich Sarre – Ernst Herzfeld', '1911-1920', 'Fırat ve Dicle havzasındaki İslâm dönemi yapılarını ve kitâbelerini yerinde inceleyen araştırma gezisinin yayını (I ve III. ciltler).'),
+ B('Hat ve kitap sanatları', 'Matériaux pour un Corpus Inscriptionum Arabicarum: Jérusalem', '—', 'Max van Berchem', '1922-1927 (ö. 1921)', 'Kudüs şehrindeki ve Harem-i Şerîf’teki Arapça kitâbelerin metin, tercüme ve açıklamalarla neşri; kitâbe hattı için temel başvuru.'),
+ B('Mûsiki nazariyatı', 'La musique arabe (I-III)', '—', 'Rodolphe d’Erlanger', '1930-1938 (ö. 1932)', 'Fârâbî’nin el-Mûsîka’l-kebîr’inin (I-II. ciltler) ve Safiyyüddin el-Urmevî’nin eserlerinin (III. cilt) Fransızca tercümesi.'),
+ B('Mûsiki nazariyatı', 'Rasâilu İhvâni’s-Safâ (I. cüz)', 'رسائل إخوان الصفاء', 'İhvân-ı Safâ', 'IV/X. yy', 'Matematik bilimler kısmında mûsikiye ayrılmış bir risale bulunan ansiklopedik risaleler külliyatı; mûsiki risalesi birinci cüzdedir.'),
+ B('Mûsiki nazariyatı', 'Mûsikî Istılahâtı', '—', 'Kâzım Uz', 'ö. 1938', 'Türk mûsikisi terimlerini açıklayan Osmanlıca sözlük.'),
+]

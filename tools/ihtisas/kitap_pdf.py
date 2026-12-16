@@ -84,6 +84,30 @@ COKLU = {
                ['II. cilt (levhalar)', 'miniaturepainti2mart.pdf', 40075, 'miniaturepainti2mart']],
 }
 
+SIRA = {'الأول': 1, 'الثاني': 2, 'الثالث': 3, 'الرابع': 4, 'الخامس': 5, 'السادس': 6, 'السابع': 7, 'الثامن': 8}
+def etiketler(adlar):
+    """Dosya adlarından okura gösterilecek cilt adları: '1. cilt', '3. cilt (ek)', 'Mukaddime'…
+    Cilt numarası, adlar arasında değişen ilk sayı grubundan alınır (ör. '01_152451' → 1)."""
+    if len(adlar) == 1: return ['']
+    B = [re.sub(r'\.pdf$', '', a, flags=re.I).split('/')[-1] for a in adlar]
+    G = [list(re.finditer(r'\d+', b)) for b in B]
+    j = next((j for j in range(max(map(len, G))) if len({g[j].group() if len(g) > j else None for g in G}) > 1), None)
+    r = []
+    for b, g in zip(B, G):
+        if 'مقدمة' in b or 'المقدمه' in b:
+            r.append('Mukaddime' + (f' {int(g[-1].group())}' if 'جلد' in b and g else '')); continue
+        o = next((n for w, n in SIRA.items() if w in b), None)
+        if o: r.append(f'{o}. cilt'); continue
+        if j is None or len(g) <= j: r.append(f'{len(r) + 1}. kısım'); continue
+        m = g[j]; n = int(m.group()); kuy = b[m.end():]
+        m2 = re.match(r'\s*-\s*(\d+)', kuy)
+        e = f'{n}–{int(m2.group(1))}. cilt' if m2 else (f'{n}. cilt' if n else 'Giriş')
+        if re.match(r'p\b|p$', kuy): e += ' (ek)'
+        elif re.fullmatch(r'_\d{1,2}', kuy) or re.match(r'\s*-\s*ب', kuy): e += ' (2. kısım)'
+        elif re.match(r'\s*-\s*أ', kuy): e += ' (1. kısım)'
+        r.append(e)
+    return r
+
 def yap():
     I = json.load(open(os.path.join(B, 'kaynak', 'kitap_ia.json')))
     out = {}
@@ -99,6 +123,25 @@ def yap():
         out[kid] = dict(v)
     for kid, n in NOT.items():
         if kid in out: out[kid]['n'] = n
+    # Kütüphane sekmesi kitapları: anahtar kut:<ilim>:<sıra> (usûl kütüphanesi kut:<ilim>-usul:<sıra>), kaynak: kut_kaynak.py
+    import kut_kaynak as KK
+    for kid, v in KK.KUT.items():
+        assert kid not in out, kid
+        if v.startswith('ih:'):
+            F = KK.IH[v[3:]]; out[kid] = dict(k='ih', c=[[e, u, kb] for e, (u, kb) in zip(etiketler([u.rsplit('/', 1)[1] for u, _ in F]), F)])
+        else:
+            ids = v.split('|'); F = [(f, kb, i) for i in ids for f, kb in KK.IA[i]]
+            E = etiketler([f for f, _, _ in F]) if len(ids) == 1 else [f'{n + 1}. cilt' for n in range(len(F))]
+            out[kid] = dict(k='ia', ia=ids[0], c=[[e, f, kb] + ([i] if len(ids) > 1 else []) for e, (f, kb, i) in zip(E, F)])
+        L = KK.ETIKET.get(v)
+        if L:
+            assert len(L) == len(out[kid]['c']), kid
+            for c, e in zip(out[kid]['c'], L): c[0] = e
+        if kid in KK.KNOT: out[kid]['n'] = KK.KNOT[kid]
+    # Kitap rehberindeki bir kitapla aynı olan kütüphane kayıtları o kaydın PDF'ini gösterir: {"r": rehber kimliği}
+    from kut_esle import esle
+    for kid, r in esle(out).items():
+        if kid not in out: out[kid] = dict(r=r)
     kaynak = {
      'ih': 'IslamHouse (islamhouse.com) — ücretsiz dağıtılan Arapça baskılar',
      'ia': 'Internet Archive (archive.org) — klasik eserlerin açık erişimli taranmış baskıları',
