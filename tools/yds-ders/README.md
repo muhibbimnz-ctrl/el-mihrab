@@ -60,3 +60,6 @@
 - en 23: *Unutmaya karşı bir kitap* (Dunant, Solferino 1859) · deneme: Magna Carta, Hılfü'l-fudûl, gizli oy.
 - en 24: *Kitaplarından kuşkulanan adam* (İbnü'l-Heysem) · okuma: sınav sabahı · deneme: maraton, satranç belleği.
 - **İngilizce C2 tamam (24/24).** Kalan yalnız Farsça. Sıradaki: fa 06 (Cloze Test).
+- **Hazır taslaklar (yayınlanmadı):** `fa/c2-06.txt`, `c2-07.txt`, `c2-08.txt` baştan sona yazıldı; yalnız birkaç cümle kısa. Yeniden yazma: 06 parça +20 kelime · 07 parça +20, okuma +15, parçaya `می~خشکانند` geçir · 08 parça +30, okuma +15 (çevirileriyle), sonra `kur.py fa 06 07 08`.
+  Konular: fa 06 çapar ve Şahlık Yolu (okuma: halı onarımı; deneme: bâdgîr, karınca, inci) · fa 07 safran (okuma: ıslanan mektup; deneme: fîrûze) · fa 08 Kelîle ve Dimne (okuma: kuyumcu terazisi; deneme: altyazı ve taârof).
+- Hız notu: kullanıcı üniteleri tek tek değil, toplu yazıp toplu yayınlamayı istiyor (bir komutta 3 ünite). Farsça parça paragrafları en az 75, okuma en az 60 kelime olsun.
