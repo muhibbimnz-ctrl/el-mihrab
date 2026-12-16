@@ -26,17 +26,21 @@ def sekil(b):
     E+=[Z+x for x in ['ها','های','هایی','هایم','هایت','هایش','هایمان','هایتان','هایشان','تر','ترین','تری','ای','ام','ات','اش','اند','ایم','اید','مان','تان','شان']]
     F=[b+x for x in E]
     if b[-1] in 'اوی': F+=[b+'ست']
+    F+=[b+x for x in ['هایم','هایت','هایش','هایشان','هایمان']]
     if b[-1] in 'او': F+=[b+x for x in ['یی','یم','یت','یش','یمان','یشان','یان','ی']]
     if b[-1]=='ه': F+=[b[:-1]+'گان',b[:-1]+'گی',b[:-1]+'هٔ']
     return F
 def varmi(bic,t): return re.search('(?<![%s])(%s)(?![%s])'%(HRF,'|'.join(map(re.escape,sorted(bic,key=len,reverse=True))),HRF),t)
+GEN={}
 def coz(f):
     U=dict(kelimeler=[],kullanim=[],bosluk=[],durum=[],diyaloglar=[],esle=[],kur=[]);b=None;cur=None;L=[];ek={}
     for no,l in enumerate(open(f),1):
         l=l.strip()
         if l.startswith('#O '): ek.update(x.split('=',1) for x in l[3:].replace('~',Z).split(';') if x.strip())
         elif l: L.append((no,l))
-    O=Ok({k.strip():v.strip() for k,v in ek.items()})
+    ek={k.strip():v.strip() for k,v in ek.items()};O=Ok({**GEN,**ek})
+    for k,v in ek.items():
+        if k not in('عمر','مهر','کشتی'): GEN.setdefault(k,v)   # bir ünitede verilen okunuş sonrakilerde de geçerli
     def ok(m,b=True): return O.cevir(fa(m),b)
     def t(m): return temiz(fa(m))
     for no,l in L:

@@ -14,3 +14,6 @@ Sayfa: `farsca-kelime.html` · veri: `data/farsca-kelime/` · ilerleme anahtarı
   - Soru işareti ve virgül iki türlü de yazılabilir, sayfaya Farsçası gider. Yarım boşluk `~` ya da ZWNJ.
 - Okunuş elle yazılmaz: `okunus.py` üretir (kaynak: ders kitabındaki okunuşlar + `fiil.txt` + `sozluk_ek.json`). `#K`, `#G`, `#D` içinde **izafe esreyle (ِ) yazılır**, sayfada görünmez. Bilinmeyen kelime `#O kelime=okunuş;…` satırında verilir; tek yerlik düzeltme `kelime{okunuş}`.
 - Denemek için: `python3 -m http.server 8123` → `python3 tools/farsca-kelime/dene.py [b1-05]`.
+- Yardımcılar: `yardim_ek.py "kelime=okunuş;…"` (ortak okunuş sözlüğüne ekler), `yardim_par.py b1-16 4` (4. paragraftan sonra `fa|tr` paragrafı ekler, girdi stdin), `yardim_deg.py b1-16` (stdin: `eski⇒yeni`), `yardim_oku.py b1-16` (okunuşları döker). `derle.py -y` son ünitede ilk kez görülen okunuşları gösterir.
+- Hikâye 650 kelimeyi tutsun diye baştan 12-13 paragraf (her biri 55-65 Farsça kelime) yaz.
+- Biten konular: 1 Güvercinler ve Fare, 2 Otuz Kuş, 3 Papağan ile Tüccar, 4 Zâl ile Simurg, 5 Esenliğin Değeri, 6 Leğenin Sesi (Tûsî), 7 Kayıkçıların Ücreti (Nizâmülmülk), 8 Ortadan Kaybolan Mimar, 9 Kayıp Nevruz (Hayyâm), 10 Emîr Kebîr, 11 Yûsuf, 12 Ashâb-ı Kehf, 13 Selmân, 14 Sürâka, 15 Hz. Ömer ve tencere.
