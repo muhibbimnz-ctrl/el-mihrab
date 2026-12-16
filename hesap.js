@@ -141,7 +141,7 @@ function hesapSil() {
 /* Görünüm */
 var css = '.hs-b{width:38px;height:38px;border-radius:50%;border:0;background:transparent;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:inherit;flex:none}' +
   '.hs-b img{width:28px;height:28px;border-radius:50%;display:block}.hs-b svg{width:24px;height:24px}' +
-  '.hs-ov{position:fixed;inset:0;background:rgba(10,16,32,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;animation:hsF .2s ease}' +
+  '.hs-ov{position:fixed;inset:0;background:rgba(10,16,32,.62);z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;animation:hsF .2s ease}' +
   '@keyframes hsF{from{opacity:0}to{opacity:1}}@keyframes hsY{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}' +
   '.hs-k{position:relative;background:#FBF7EE;color:#1d2430;border-radius:22px;max-width:390px;width:100%;padding:0 0 18px;font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;overflow:hidden;animation:hsY .25s ease}' +
   '.hs-bas{background:linear-gradient(160deg,#2B3D6E,#17224A);color:#F4E6C6;padding:26px 22px 22px;position:relative}' +

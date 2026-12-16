@@ -111,10 +111,16 @@ function altBosluk() {
   return en;
 }
 function kosul() { if (!KOSUL) return true; try { return !!window[KOSUL]() } catch (e) { return false } }
+var sonG = null, sonB = null;
 function guncelle() {
-  if (!hazir) return;
+  if (!hazir || document.hidden) return;
   var goster = !!yol && !eklendi() && !gizli() && (!anaRe || anaRe.test(location.hash || '')) && kosul() && !document.querySelector('.nsl-k');
-  if (goster) { var a = altBosluk(); d.style.bottom = a ? 'calc(' + Math.round(a + 10) + 'px)' : '' }
+  var alt = '';
+  if (goster) { var a = altBosluk(); alt = a ? 'calc(' + Math.round(a + 10) + 'px)' : '' }
+  /* Hiçbir şey değişmediyse sayfaya dokunma (her saniye yeniden çizim olmasın) */
+  if (goster === sonG && alt === sonB) return;
+  sonG = goster; sonB = alt;
+  if (goster) d.style.bottom = alt;
   d.classList.toggle('ks-on', goster);
   d.setAttribute('aria-hidden', goster ? 'false' : 'true');
   d.querySelectorAll('button').forEach(function (b) { b.tabIndex = goster ? 0 : -1 });

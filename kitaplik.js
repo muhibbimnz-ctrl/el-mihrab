@@ -47,7 +47,7 @@ var CSS=
 '.kt-k button{border:0;background:none;color:var(--muted);font-size:19px;padding:6px;cursor:pointer}.kt-bos{color:var(--muted);text-align:center;padding:26px 10px;border:1.5px dashed var(--line);border-radius:16px}'+
 '#kt-o{position:fixed;inset:0;z-index:50;background:#2e2925;display:flex;flex-direction:column;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#f3ece2;-webkit-tap-highlight-color:transparent}'+
 '#kt-o button{font:inherit;color:inherit;cursor:pointer}'+
-'#kt-b,#kt-a{position:absolute;left:0;right:0;z-index:3;background:rgba(28,24,21,.95);backdrop-filter:blur(6px);transition:transform .25s}'+
+'#kt-b,#kt-a{position:absolute;left:0;right:0;z-index:3;background:rgba(28,24,21,.95);transition:transform .25s}'+
 '#kt-b{top:0;display:flex;align-items:center;gap:3px;padding:calc(6px + env(safe-area-inset-top,0px)) 6px 6px}#kt-b.gz{transform:translateY(-110%)}'+
 '#kt-b button{border:0;background:transparent;border-radius:10px;min-width:38px;height:38px;font-size:18px;padding:0 6px}#kt-b button:active,#kt-b button.on{background:rgba(255,255,255,.14)}#kt-b b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px;font-weight:600;padding:0 4px}'+
 '#kt-a{bottom:0;padding:6px 10px calc(8px + env(safe-area-inset-bottom,0px))}#kt-a.gz{transform:translateY(110%)}'+

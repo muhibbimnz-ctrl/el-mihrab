@@ -79,7 +79,7 @@ function ust(o){o=o||{};
 function baslik(t,alt,ek){return el('<div class="mx-bas">'+(ek||'')+'<h1><i class="mx-dal"></i><span>'+t+'</span><i class="mx-dal mx-dal-r"></i></h1>'+(alt?'<p>'+alt+'</p>':'')+'</div>')}
 
 /* Alt menü */
-var ALT={ana:['index.html','Ana Sayfa','ev'],diraset:['index.html#dirase','Dirâset','kitap'],medrese:['medrese.html','Medrese','medrese'],
+var ALT={ana:['index.html','Ana Sayfa','ev'],diraset:['diraset.html','Dirâset','kitap'],medrese:['medrese.html','Medrese','medrese'],
  diller:['diller.html','Diller','kure'],namaz:['index.html#namaz','Namaz','ay'],kadem:['kadem.html','Kadem','isaret'],ihtisas:['ihtisas.html','İhtisas','ay']};
 function altListe(dort){var L=['ana','diraset','medrese'];if(dort&&L.indexOf(dort)<0&&dort!=='kadem'&&dort!=='diller')L.push(dort);L.push('kadem','diller');return L}
 function altCiz(n,dort,aktif){n.innerHTML=altListe(dort).map(function(k){var x=ALT[k];
@@ -89,7 +89,7 @@ function altCiz(n,dort,aktif){n.innerHTML=altListe(dort).map(function(k){var x=A
  if(yol==='index')$$('a',n).forEach(function(a){a.addEventListener('click',function(e){var k=a.getAttribute('data-k');
   if(k==='ana'){e.preventDefault();try{showHome()}catch(x){location.href='index.html'}}
   else if(k==='namaz'&&window.openNamaz){e.preventDefault();try{openNamaz()}catch(x){location.href='index.html#namaz'}}
-  else if(k==='diraset'){var b=$('#hStudy');if(b){e.preventDefault();try{showHome()}catch(x){}b.click()}}})})
+})})
  else{var a0=n.querySelector('a[data-k=ana]');if(a0)a0.addEventListener('click',eveDon)}
  /* Dokununca hemen tepki: seçilen düğme parlar, üstte ince yükleme çizgisi; yeni sayfa gelene kadar ekran "donmuş" görünmez */
  $$('a',n).forEach(function(a){a.addEventListener('pointerdown',function(){$$('a',n).forEach(function(x){x.classList.toggle('mx-bas',x===a)})},{passive:true});
@@ -246,6 +246,10 @@ B.ihtisas=function(){
  function gor(){var n=$('.mx-alt');if(!n)return;var a=d.classList.contains('mx-ana');n.style.display=a?'':'none';d.classList.toggle('mx-altli',a)}
  gor();if(m)new MutationObserver(gor).observe(m,{childList:true});
 };
+
+/* Dirâset (diraset.html): İhtisas gibi kemerli üst başlık + alt menü */
+B.diraset=function(){var m=$('#m');if(m&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';m.before(h)}
+ altMenu('','diraset')};
 
 /* Kadem */
 B.kadem=function(){
