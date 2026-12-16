@@ -40,7 +40,7 @@ main{text-align:center;display:flex;flex-direction:column;align-items:center;min
 <div class="pus" id="pus"><div class="ib"></div><svg viewBox="0 0 400 400"><g id="kadran"></g></svg><button class="izin hide" id="bas">Pusulayı başlat</button></div>
 <div class="derece" id="der">–</div>
 <div class="bilgi"><div>Kıble Açısı : <b id="aci">–</b></div><div>Kıble Saati : <b id="ks">–</b></div><div><b id="uz">–</b></div></div>
-<p class="ipu" id="kay" style="margin-top:4px"></p>
+<p class="ipu" id="kay" style="margin-top:4px"></p><p style="text-align:center;margin:4px 0 0"><button type="button" id="kdeg" hidden style="border:1px solid var(--line,#ddd);background:transparent;color:inherit;border-radius:14px;padding:7px 14px;font:600 13.5px system-ui,sans-serif;cursor:pointer">Yön yanlış mı? Elle düzelt</button></p><div id="kdz" hidden style="text-align:center;margin:6px 0 0;font:600 14px system-ui,sans-serif"><p class="ipu" style="margin:0 0 6px">Bildiğin bir yöne (ör. caminin kıblesi) göre ibreyi çevir. Bu telefona kaydedilir.</p><span style="display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center"><button type="button" data-d="-90">−90°</button><button type="button" data-d="-5">−5°</button><b id="kdzD" style="min-width:52px">0°</b><button type="button" data-d="5">+5°</button><button type="button" data-d="90">+90°</button><button type="button" data-d="0">Sıfırla</button></span></div>
 <p class="ipu" id="ipu">Telefonu yere paralel tutun. Yön kayıyorsa havada “8” çizerek çevirin; mıknatıslı kılıf ve demirden uzak durun.</p>
 <div class="alt-s"><button class="dog" id="dog" title="Pusula doğruluğu"><i></i><i></i><i></i><i></i></button>
 <a class="har" id="har" href="https://qiblafinder.withgoogle.com/intl/tr/" target="_blank" rel="noopener" title="Google Qibla Finder ile haritada gör"><svg viewBox="0 0 52 46"><path d="M8 26 2 44h48l-6-18"/><path d="M14 30h-3M41 30h-3"/><path d="M26 3a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8z"/><circle cx="26" cy="11" r="2.6"/><path d="M19 33l7-3 7 3v7l-7 3-7-3z"/><path d="M19 33l7 3 7-3M26 36v7"/></svg>Harita</a></div>
@@ -83,25 +83,40 @@ function dogruluk(acc){var d=$('#dog');d.className='dog';var ip=$('#ipu');
   if(acc!=null){if(acc>30)d.classList.add('zayif');else if(acc>15)d.classList.add('orta')}
   else if(olcum.length>8){var mx=0;for(var i=1;i<olcum.length;i++)mx=Math.max(mx,Math.abs(fark(olcum[i],olcum[i-1])));if(mx>12)d.classList.add('zayif');else if(mx>6)d.classList.add('orta')}
   var z=d.classList.contains('zayif');ip.classList.toggle('on',z);ip.textContent=z?'Pusula ayarsız görünüyor: telefonu havada birkaç kez “8” çizerek çevirin.':'Telefonu yere paralel tutun. Yön kayıyorsa havada “8” çizerek çevirin; mıknatıslı kılıf ve demirden uzak durun.'}
-var sonCiz=0,kaynak='';
-function yonAl(h,acc,kay){if(h==null||!isFinite(h))return;h=(h%360+360)%360;
-  if(!son){$('#bas').classList.add('hide');kaynak=kay;$('#kay').textContent='Pusula: '+kay}
+var sonCiz=0,kaynak='',KAY={ios:'iOS pusulası',olayA:'Android pusulası',algi:'Android algılayıcısı',olayB:'Tarayıcı pusulası'},gelen={},secili=LS.get('mihrab.kibleKaynak',null),kilit=null,dzl=+(LS.get('mihrab.kibleDuzelt',0))||0;
+/* Bir kaynak okuması: önce kayıtlı seçim, yoksa öncelik sırası (ios > olay > algi). Seçilen kaynak 1,5 sn susarsa sıradakine geçilir. */
+function oku(k,h,acc){if(h==null||!isFinite(h))return;gelen[k]=Date.now();
+  var sira=['ios','olayA','algi','olayB'];if(secili&&sira.indexOf(secili)>=0)sira=[secili].concat(sira.filter(function(x){return x!==secili}));
+  var canli=kilit&&Date.now()-(gelen[kilit]||0)<1500;if(!canli||(k!==kilit&&sira.indexOf(k)<sira.indexOf(kilit)))kilit=k;
+  if(k!==kilit)return;
+  if(kaynak!==k){kaynak=k;$('#kay').textContent='Pusula: '+KAY[k];olcum=[];yon=null;degBtn()}
+  yonAl(h+dzl,acc)}
+function yonAl(h,acc){if(h==null||!isFinite(h))return;h=(h%360+360)%360;
+  if(!son)$('#bas').classList.add('hide');
   yon=yon==null?h:(yon+fark(h,yon)*.25+360)%360;son=Date.now();olcum.push(h);if(olcum.length>30)olcum.shift();
   var t=performance.now();if(t-sonCiz>40){sonCiz=t;ciz()}if(olcum.length%15===0)dogruluk(acc!=null&&acc>=0?acc:null)}
 function ekranAcisi(){return (screen.orientation&&screen.orientation.angle)||window.orientation||0}
 /* 1) iPhone (webkitCompassHeading) ve Android Chrome (deviceorientationabsolute) */
-function olay(e){if(e.webkitCompassHeading!=null&&e.webkitCompassHeading>=0)return yonAl(e.webkitCompassHeading+ekranAcisi(),e.webkitCompassAccuracy,'iOS pusulası');
-  if((e.absolute===true||e.type==='deviceorientationabsolute')&&e.alpha!=null)yonAl(360-e.alpha+ekranAcisi(),null,e.type==='deviceorientationabsolute'?'Android pusulası':'pusula')}
+function olay(e){if(e.webkitCompassHeading!=null&&e.webkitCompassHeading>=0)return oku('ios',e.webkitCompassHeading+ekranAcisi(),e.webkitCompassAccuracy);
+  if((e.absolute===true||e.type==='deviceorientationabsolute')&&e.alpha!=null)oku(e.type==='deviceorientationabsolute'?'olayA':'olayB',360-e.alpha+ekranAcisi(),null)}
 /* 2) Chrome'un algılayıcı arabirimi (bazı telefonlarda tek çalışan yol) */
 var algi=null;
 function algilayici(){try{if(!('AbsoluteOrientationSensor' in window)||algi)return;
   algi=new AbsoluteOrientationSensor({frequency:30,referenceFrame:'screen'});
   algi.addEventListener('reading',function(){var q=algi.quaternion;if(!q)return;var x=q[0],y=q[1],z=q[2],w=q[3];
-    var yaw=Math.atan2(2*(w*z+x*y),1-2*(y*y+z*z))*180/Math.PI;if(son&&kaynak!=='Android algılayıcısı'&&Date.now()-son<500)return;yonAl(360-yaw,null,'Android algılayıcısı')});
+    var yaw=Math.atan2(2*(w*z+x*y),1-2*(y*y+z*z))*180/Math.PI;oku('algi',360-yaw,null)});
   algi.addEventListener('error',function(){algi=null});algi.start()}catch(e){algi=null}}
+/* Yön yanlışsa: telefonun verdiği diğer kaynağa geç; o da yoksa elle düzeltme (±5°, ±90°) */
+function digerleri(){var n=Date.now();return Object.keys(gelen).filter(function(k){return n-gelen[k]<3000})}
+function degBtn(){var b=$('#kdeg');if(!b)return;b.hidden=!son&&!kaynak;var D=digerleri();b.textContent=D.length>1?'Yön yanlış mı? Diğer algılayıcıyı dene':'Yön yanlış mı? Elle düzelt'}
+function degistir(){var D=digerleri();
+  if(D.length>1){var i=D.indexOf(kilit);secili=D[(i+1)%D.length];LS.set('mihrab.kibleKaynak',secili);kilit=secili;kaynak='';olcum=[];yon=null;tost('Algılayıcı değişti: '+KAY[secili]);return}
+  $('#kdz').hidden=!$('#kdz').hidden}
+function duzelt(x){if(x==='0')dzl=0;else dzl=((dzl+(+x))%360+360)%360;if(dzl>180)dzl-=360;LS.set('mihrab.kibleDuzelt',dzl);$('#kdzD').textContent=(dzl>0?'+':'')+dzl+'°';yon=null;olcum=[]}
+function tost(t){var e=$('#kay');e.textContent=t;setTimeout(function(){if(kaynak)e.textContent='Pusula: '+KAY[kaynak]},2500)}
 var dinliyor=false;
 function dinle(){if(!dinliyor){dinliyor=true;addEventListener('deviceorientationabsolute',olay,true);addEventListener('deviceorientation',olay,true)}
-  algilayici();if(!son)$('#drm').textContent='Pusula hazırlanıyor…'}
+  algilayici();if(!son)$('#drm').textContent='Pusula hazırlanıyor…';setInterval(degBtn,3000)}
 function baslat(){/* düğmeye dokununca (iPhone izni dokunuş ister) */
   var bitti=function(){dinle();setTimeout(veriYok,3000)};
   if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'){
@@ -142,4 +157,6 @@ if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermissio
 setTimeout(function(){if(!son){$('#bas').classList.remove('hide');$('#drm').textContent='Pusulayı başlatmak için dokunun'}},1500);
 setTimeout(veriYok,5000);
 addEventListener('visibilitychange',function(){if(!document.hidden&&algi){try{algi.start()}catch(e){}}});
+
+;(function(){var b=document.getElementById('kdeg');if(b)b.onclick=degistir;[].forEach.call(document.querySelectorAll('#kdz [data-d]'),function(x){x.style.cssText='border:1px solid var(--line,#ddd);background:transparent;color:inherit;border-radius:10px;padding:6px 10px;font:600 13px system-ui,sans-serif;cursor:pointer';x.onclick=function(){duzelt(x.dataset.d)}});var D=document.getElementById('kdzD');if(D)D.textContent=(dzl>0?'+':'')+dzl+'°';if(dzl){var k=document.getElementById('kdz');if(k)k.hidden=false}})();
 </script></body></html>
