@@ -44,6 +44,8 @@ def fiiller():
         on2=on+[('ب','be')]
         a1=a;pre=lambda o,u:o+('یا'+u[1:] if u[0]=='آ' and o in('ن','ب') else 'ی'+u[1:] if u.startswith('ا') and u[1:2] not in 'ی' and o in('ن','ب') else u)
         def okp(q,t): return ('ni' if q=='na' else 'bi' if q=='be' else q)+t if t[0]=='i' and q in('na','be') else ((q[:-1]+'a' if q=='na' else 'bi')+'y'+t if t[0] in 'âao' and q in('na','be') else q+t)
+        if a==b+'د':   # می‌خورد، می‌آورد: geçmiş ile geniş aynı yazılır; geniş zaman çok daha sık
+            for o,q in on[2:]: ekle(o+a,q+y+'ad')
         for o,q in on:
             for k,r in [('','')]+Y: ekle(pre(o,a)+k,okp(q,x)+r)
             ekle(pre(o,a)+'ه',okp(q,x)+'e')

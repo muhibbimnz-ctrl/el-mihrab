@@ -40,7 +40,7 @@ def coz(f):
         elif l: L.append((no,l))
     ek={k.strip():v.strip() for k,v in ek.items()};O=Ok({**GEN,**ek})
     for k,v in ek.items():
-        if k not in('عمر','مهر','کشتی'): GEN.setdefault(k,v)   # bir ünitede verilen okunuş sonrakilerde de geçerli
+        if k not in('عمر','مهر','کشتی','رسید'): GEN.setdefault(k,v)   # bir ünitede verilen okunuş sonrakilerde de geçerli
     def ok(m,b=True): return O.cevir(fa(m),b)
     def t(m): return temiz(fa(m))
     for no,l in L:
