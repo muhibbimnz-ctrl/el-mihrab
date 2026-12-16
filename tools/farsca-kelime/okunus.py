@@ -62,10 +62,10 @@ def fiiller():
     F.update({'برو':'borow','نرو':'narow','بشو':'beşow','نشو':'naşow','بده':'bede','نده':'nade','بیا':'biyâ','نیا':'nayâ'})
     return F
 EK=[('هاست','hâst'),('هایشان','hâyeşân'),('هایتان','hâyetân'),('هایمان','hâyemân'),('هایی','hâyi'),('هایم','hâyam'),('هایت','hâyat'),('هایش','hâyaş'),('های','hâ-ye'),('ها','hâ'),('ترین','tarin'),('تر','tar')]
-KIS=[('ست','st'),('مان','emân'),('تان','etân'),('شان','eşân'),('اند','and'),('ایم','im'),('اید','id'),('ام','am'),('ات','at'),('اش','aş'),('ای','i'),('م','am'),('ت','at'),('ش','aş'),('ی','i'),('ند','and'),('یم','im'),('ید','id'),('د','ad')]
+KIS=[('ست','st'),('مان','emân'),('تان','etân'),('شان','eşân'),('اند','and'),('ایم','im'),('اید','id'),('ام','am'),('ات','at'),('اش','aş'),('ای','i'),('م','am'),('ت','at'),('ش','aş'),('ی','i'),('ند','and'),('یم','im'),('ید','id'),('د','ad'),('ان','ân')]
 VOK='âeiou'
 class Ok:
-    def __init__(s,ek=None): s.L=fiiller();s.L.update(sozluk());s.L.update(json.load(open(K+'/sozluk_ek.json')));s.yok=set();s.L.update(ek or {})
+    def __init__(s,ek=None): s.L=fiiller();s.L.update(sozluk());s.L.update(json.load(open(K+'/sozluk_ek.json')));s.yok=set();s.gor={};s.L.update(ek or {})
     def ara(s,w):
         L=s.L
         if w in L: return L[w]
@@ -112,9 +112,12 @@ class Ok:
             # باباهای / جایِ gibi yalın ی: izafe say
             s.yok.add(b);return '?'+b
         return t
+    def iz(s,w):
+        t=s.kel(w);s.gor[w.replace('ِ','')]=re.sub('-y?e$','',t) if w.endswith('ِ') else t
+        return t
     def cevir(s,m,buyuk=True):
         """m: ham metin (esre ve {…} içerir) → okunuş"""
-        o=re.sub(r'([؀-ۿ‌]*[ؠ-ٰٟ-ۓ][؀-ۿ‌]*)(\{[^}]*\})?',lambda x:x.group(2)[1:-1] if x.group(2) else (s.kel(x.group(1)) if not re.fullmatch('[؟،؛۰-۹]+',x.group(1)) else x.group(1)),m.replace('؟','?').replace('،',',').replace('؛',';'))
+        o=re.sub(r'([؀-ۿ‌]*[ؠ-ٰٟ-ۓ][؀-ۿ‌]*)(\{[^}]*\})?',lambda x:x.group(2)[1:-1] if x.group(2) else (s.iz(x.group(1)) if not re.fullmatch('[؟،؛۰-۹]+',x.group(1)) else x.group(1)),m.replace('؟','?').replace('،',',').replace('؛',';'))
         o=o.translate(str.maketrans('۰۱۲۳۴۵۶۷۸۹','0123456789')).replace('«','"').replace('»','"').replace(Z,'').strip()
         if buyuk: o=re.sub(r'(^|[.?!:] ?"?|^")([a-zâçşḫ])',lambda x:x.group(1)+('İ' if False else x.group(2).upper()),o)
         return o

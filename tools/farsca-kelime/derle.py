@@ -22,9 +22,10 @@ def sekil(b):
             S=[si]+([si[1:]] if si.startswith('آ') else [])
             for k in ('','م','ی','د','یم','ید','ند'): F+=[o+si+k for o in ['ن','می'+Z,'نمی'+Z,'ب']]+([o+'یا'+si[1:]+k for o in 'بن'] if si[0]=='آ' else [])+[si+k for k in ['نده','م','د','ند']]
         return F
-    E=['','ی','م','ت','ش','مان','تان','شان','ان','ها','های','هایی','اند','ند','ٔ']
+    E=['','ی','م','ت','ش','مان','تان','شان','ان','ها','های','هایی','اند','ند','ٔ','تر','ترین']
     E+=[Z+x for x in ['ها','های','هایی','هایم','هایت','هایش','هایمان','هایتان','هایشان','تر','ترین','تری','ای','ام','ات','اش','اند','ایم','اید','مان','تان','شان']]
     F=[b+x for x in E]
+    if b[-1] in 'اوی': F+=[b+'ست']
     if b[-1] in 'او': F+=[b+x for x in ['یی','یم','یت','یش','یمان','یشان','یان','ی']]
     if b[-1]=='ه': F+=[b[:-1]+'گان',b[:-1]+'گی',b[:-1]+'هٔ']
     return F
@@ -56,7 +57,7 @@ def coz(f):
                 w,tu,tr,tan,o,otr,kal,bic=p[:8]
                 F=[]
                 for x in ([fa(w)] if not bic.strip() else [])+[fa(y) for y in bic.split(' ') if y]: F+=sekil(x.replace('+',' '))
-                k=dict(k=t(w),ok=ok(w,False),t=tur(tu),tr=tr,tanim=t(tan),ornek=t(o),ornekOk=ok(o),ornekTr=otr,kalip=[[t(x.split('=')[0]),x.split('=')[1],ok(x.split('=')[0],False)] for x in kal.split(';')],bicim=list(dict.fromkeys([t(w)]+F)))
+                k=dict(k=t(w),ok=ok(w,False),t=tur(tu),tr=tr,tanim=t(tan),ornek=t(o),ornekOk=ok(o),ornekTr=otr,kalip=[[t(x.split('=')[0]),x.split('=')[1],ok(x.split('=')[0],False)] for x in re.split(r';(?=[^;=]*=)',kal)],bicim=list(dict.fromkeys([t(w)]+F)))
                 if len(p)>8 and p[8]: k['not']=p[8]
                 U['kelimeler'].append(k)
             elif b=='Q':
@@ -65,7 +66,7 @@ def coz(f):
                 c=[t(x) for x in re.split('[,،]',p[0])];i=[n for n,k in enumerate(U['kelimeler']) if c[0] in k['bicim']][0];assert '___' in p[1] and len(set(c))==3
                 U['bosluk'].append(dict(s=t(p[1]),c=c,d=0,tr=p[2],k=i))
             elif b=='G':
-                k=[x for x in U['kelimeler'] if x['k']==t(p[0])][0];k['gunluk']=[[t(x.split('=')[0]),x.split('=')[1],ok(x.split('=')[0])] for x in p[1].split(';')];assert len(k['gunluk'])==3
+                k=[x for x in U['kelimeler'] if x['k']==t(p[0])][0];k['gunluk']=[[t(x.split('=')[0]),x.split('=')[1],ok(x.split('=')[0])] for x in re.split(r';(?=[^;=]*=)',p[1])];assert len(k['gunluk'])==3
             elif b=='S':
                 def g(x):
                     m=re.fullmatch(r'(.+?)([123])',x.strip());return [y for y in U['kelimeler'] if y['k']==t(m.group(1))][0]['gunluk'][int(m.group(2))-1]
@@ -79,7 +80,7 @@ def coz(f):
             elif b=='R': U['kur'].append(dict(tr=p[0],parca=[t(x) for x in p[1].split('/')],sahte=[t(x) for x in p[2].split('/')]))
         except Exception as e: print('HATA',os.path.basename(f),no,repr(e),l[:110]);sys.exit(1)
     U['id']=os.path.basename(f)[:-4];assert int(U['id'][3:])==U['no'],f
-    U['_yok']=sorted(O.yok);return U
+    U['_yok']=sorted(O.yok);U['_gor']=O.gor;return U
 CUM=r'(?<=[.!؟]») |(?<=[.!؟]) '
 def metinler(U):
     return (' '.join(p[0] for p in U['hikaye']['paragraflar']),' '.join(s[1] for x in U['diyaloglar'] for s in x['satirlar']),' '.join(p[0] for p in U['bilgi']['paragraflar']))
@@ -145,12 +146,15 @@ if __name__=='__main__':
     for U in Us:
         for k in U['kelimeler']: say[k['k']].append(U['id'])
     for U in Us: hata+=len(bak(U,say));U['test']=test(U) if not hata else []
+    if '-y' in sys.argv:   # son ünitede ilk kez görülen kelimelerin okunuşu: göz gezdirmek için
+        once=set().union(*[set(U['_gor']) for U in Us[:-1]]) if len(Us)>1 else set()
+        print(' '.join('%s=%s'%(a,b) for a,b in Us[-1]['_gor'].items() if a not in once and b[0]!='?'))
     if hata: print('hata:',hata,'- hiçbir dosya yazılmadı');sys.exit(1)
     H=[]
     for U in Us:
         tum=' '.join(gez(U))
         for k in U['kelimeler']: k['bicim']=[b for b in k['bicim'] if b==k['k'] or varmi([b],tum)]
-        del U['_yok'];json.dump(U,open(C+U['id']+'.json','w'),ensure_ascii=False)
+        U.pop('_yok');U.pop('_gor',0);json.dump(U,open(C+U['id']+'.json','w'),ensure_ascii=False)
         H.append(dict(id=U['id'],no=U['no'],seviye=U['id'][:2].upper(),tr=U['adTr'],ad=U['ad'],alan=U['alan'],kel='، '.join(k['k'] for k in U['kelimeler'][:6])+'…',hazir=True))
     json.dump(dict(uniteler=H),open(C+'harita.json','w'),ensure_ascii=False,indent=1)
     # Diller sayfasındaki ünite sayısı kendiliğinden güncellenir
