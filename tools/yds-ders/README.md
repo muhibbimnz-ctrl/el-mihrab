@@ -59,7 +59,7 @@
 - en 22: *Kapanmaya başlayan delik* (ozon, Montreal 1987) · deneme: Yellowstone kurtları, turba, deniz kaplumbağası.
 - en 23: *Unutmaya karşı bir kitap* (Dunant, Solferino 1859) · deneme: Magna Carta, Hılfü'l-fudûl, gizli oy.
 - en 24: *Kitaplarından kuşkulanan adam* (İbnü'l-Heysem) · okuma: sınav sabahı · deneme: maraton, satranç belleği.
-- **İngilizce C2 tamam (24/24).** Kalan yalnız Farsça. Sıradaki: `durum.sh`e bak.
+- **İngilizce C2 tamam (24/24).** 
 - fa 06, 07, 08 konuları:
   Konular: fa 06 çapar ve Şahlık Yolu (okuma: halı onarımı; deneme: bâdgîr, karınca, inci) · fa 07 safran (okuma: ıslanan mektup; deneme: fîrûze) · fa 08 Kelîle ve Dimne (okuma: kuyumcu terazisi; deneme: altyazı ve taârof).
 - Hız notu: kullanıcı üniteleri tek tek değil, toplu yazıp toplu yayınlamayı istiyor (bir komutta 3 ünite). Farsça parça paragrafları en az 75, okuma en az 60 kelime olsun.
@@ -77,3 +77,7 @@
 - fa 19: *Yolcunun cebinde olmayan para* (süftece, Nâsır-ı Hüsrev) · okuma: cep harçlığı · deneme: lale 1637, Hanoi'de fareler 1902.
 - fa 20: *Ödünç verilen süt* (vâre, kadınların süt imecesi) · okuma: boş sandalye · deneme: spot ışığı etkisi, Rosenthal.
 - fa 21: *Okumayı öğreten kitap* (Gülistân 656/1258) · okuma: noktasız mektup · deneme: Goethe-Hâfız, FitzGerald 1859.
+- fa 22: *Yüzünde gözyaşı olan hayvan* (Asya çitası, Marita) · okuma: pencerenin ardındaki bahçe · deneme: harra ormanları, 1958 serçe kampanyası.
+- fa 23: *Şahın kulağına varan zincir* (Siyâsetnâme, mezâlim) · okuma: evimizin kanunu · deneme: Kadeş, Meşrutiyet 1906.
+- fa 24: *Yeri dağın tepesinden ölçen adam* (Bîrûnî, Nendene) · okuma: son basamak · deneme: uyandırıcılar, Fosbury 1968.
+- **Farsça C2 tamam (24/24). İki dilde de YDS serisi bitti.**
