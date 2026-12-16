@@ -63,6 +63,7 @@ def fiiller():
     return F
 EK=[('هاست','hâst'),('هایشان','hâyeşân'),('هایتان','hâyetân'),('هایمان','hâyemân'),('هایی','hâyi'),('هایم','hâyam'),('هایت','hâyat'),('هایش','hâyaş'),('های','hâ-ye'),('ها','hâ'),('ترین','tarin'),('تر','tar')]
 KIS=[('ست','st'),('مان','emân'),('تان','etân'),('شان','eşân'),('اند','and'),('ایم','im'),('اید','id'),('ام','am'),('ات','at'),('اش','aş'),('ای','i'),('م','am'),('ت','at'),('ش','aş'),('ی','i'),('ند','and'),('یم','im'),('ید','id'),('د','ad'),('ان','ân')]
+KIS.sort(key=lambda x:-len(x[0]))
 VOK='âeiou'
 class Ok:
     def __init__(s,ek=None): s.L=fiiller();s.L.update(sozluk());s.L.update(json.load(open(K+'/sozluk_ek.json')));s.yok=set();s.gor={};s.L.update(ek or {})
