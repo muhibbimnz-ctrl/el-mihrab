@@ -344,7 +344,7 @@ belagat:45=lis01685 belagat:63=20221201_20221201_1924 belagat:74=fra_20210729 be
 belagat:78=ar113lang32 belagat:79=AAlexandrina-196406 belagat:80=hm2433 belagat:82=ih:lisan belagat:83=ih:kamus belagat:84=ZUB1965AR
 belagat:86=khsesjny1 belagat:92=ar102arab63 belagat:93=Tarikh_Adab_Arab belagat:104=literaryhistoryo00nichrich
 sanatlar:18=grammarofornamen00joneuoft sanatlar:19=gri_33125014992479|gri_33125014992461 sanatlar:20=india.history.resource.77162|india.history.resource.77163
-sanatlar:21=MIFAO43|MIFAO44 sanatlar:22=la-musique-arabe sanatlar:23=20220131_20220131_0802 sanatlar:24=rauf-yekta-turk-musikisi-osmanlica''')
+sanatlar:21=MIFAO43|MIFAO44 sanatlar:22=la-musique-arabe sanatlar:23=20220131_20220131_0802''')
 
 # Kütüphane kaydına eklenen kısa açıklamalar (hangi kısım/baskı)
 KNOT = {
