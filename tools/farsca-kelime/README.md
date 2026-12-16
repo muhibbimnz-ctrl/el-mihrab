@@ -1,11 +1,13 @@
 # Farsça Kelime Hazinesi
 Sayfa: `farsca-kelime.html` · veri: `data/farsca-kelime/` · ilerleme anahtarı: `fark.v1`. İngilizce kelime serisinin (tools/ingilizce-kelime) Farsçası; yapı, sekmeler ve alıştırmalar aynı. Adında "4000" geçmez.
-- Plan: A1 30, A2 40, B1 50, B2 50, C1 30 ünite; ünite başına 20 yeni kelime. **Sıra: önce B1, sonra B2**, ardından A1, A2, C1.
+- Plan: A1 30, A2 40, B1 50, B2 50, C1 30 ünite; ünite başına 20 yeni kelime. **Sıra: önce B1, sonra B2**, ardından A1, C1; A2 ayrı sohbette yazılıyor (`kaynak/a2-*.txt`).
 - Konular beşerli bloklarla gider: 1-5 Fars edebiyatı, 6-10 Tarih, 11-15 Din, 16-20 Hikmet ve ahlak, 21-25 Bilim ve tabiat, 26-30 Şehirler ve seyahat, 31-35 Günlük hayat, 36-40 Sağlık, 41-45 Sanat ve meslekler, 46-50 yeniden Fars edebiyatı.
 - Önce hikâyenin konusu, sonra kelimeler seçilir. Aynı kelime iki ünitede hedef olamaz (`derle.py` yakalar).
 - Dinî ve tarihî bilgi doğrulanmadan yazılmaz; rivayet olan "rivayet" diye belirtilir. Metinler özgündür.
 - Yeni ünite: `kaynak/b1-NN.txt` (örnek `kaynak/b1-01.txt`) → `python3 tools/farsca-kelime/derle.py` → `tools/farsca-kelime/yayin.sh "mesaj"`. Diller sayfasındaki ünite sayısını `derle.py` günceller.
 - Sınırlar (B1): hikâye 650-850 kelime, 20 kelimenin en az 18'i hikâyede; iki diyalog 20+ satır; bilgi metni 3 paragraf, 170+ kelime. Ünitede tek konu: 1. diyalog hazırlar, 2. diyalog aynı kişilerle sürer, bilgi metni konuyu açıklar.
+- Sınırlar (A2): hikâye 400-550 kelime (10 paragraf × 42-52), 20 kelimenin hepsi hikâyede; iki diyalog 16+ satır; bilgi metni 3 paragraf × 40-50, en az 120 kelime. Cümleler kısa (çoğu 6-12 kelime); geniş/şimdiki ve geçmiş zaman, emir, bâyed, mî-hâhem. `derle.py` A2'yi en son okur ki okunuşları B1'i değiştirmesin.
+- Biten A2 konuları: 1 Aslan ile Tavşan (Kelîle), 2 Karanlıktaki Fil (Mesnevî), 3 Rüstem ile Rahş, 4 Kaplumbağa ile Ördekler (Kelîle), 5 Sa'dî'nin Ayakkabısı (Gülistân), 6 Şahın Ulağı (Kral Yolu). Sıradaki: A2-07 (Tarih).
 - Biçim:
   - `#U no|Farsça ad|alan|Türkçe ad`
   - `#K` `kelime|tür(i/f/s/z/e/b/d)|tr|Farsça tanım|örnek|tr|kalıp=tr;kalıp=tr|biçim|not`. Biçim boşsa kelimenin kendisi çekilir; fiil için `mastar:geçmiş/geniş` (جویدن:جوید/جو), birden çok gövde boşlukla, gövde içindeki boşluk `+` ile. Not: Türkçede anlamı farklı ortak kelimeler (yalancı eş).
