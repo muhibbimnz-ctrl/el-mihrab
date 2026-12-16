@@ -3,7 +3,7 @@ import re,json,glob,sys,random,os,collections
 from okunus import Ok,temiz
 K=os.path.dirname(os.path.abspath(__file__));C=K+'/../../data/farsca-kelime/';Z='‌'
 # hikâye kelime sayısı (en az, en çok), hikâyede geçmesi gereken hedef kelime, diyalog satırı
-SINIR={'a1':(450,600,4,18),'a2':(550,700,18,20),'b1':(650,850,18,20),'b2':(700,950,18,20),'c1':(750,1050,18,20)}
+SINIR={'a1':(450,600,4,18),'a2':(400,550,20,16),'b1':(650,850,18,20),'b2':(700,950,18,20),'c1':(750,1050,18,20)}
 ADET=dict(kelimeler=20,kullanim=10,bosluk=20,durum=8,esle=8,kur=8)
 TUR={'i':'isim','f':'fiil','s':'sıfat','z':'zarf','e':'edat','b':'bağlaç','d':'deyim'}
 HRF='ؐ-ؚؠ-ٰٟ-ۓە-ۿ‌'
@@ -131,7 +131,7 @@ def bak(U,say):
     n=len(ht.split())
     if not enaz<=n<=encok:e.append('hikâye boyu %d'%n)
     if min(len(x['satirlar']) for x in U['diyaloglar'])<satir:e.append('diyalog boyu')
-    if len(it.split())<170:e.append('bilgi metni kısa')
+    if len(it.split())<(120 if U['id'][:2]=='a2' else 170):e.append('bilgi metni kısa')
     for k in U['kelimeler']:
         if 'gunluk' not in k:e.append('günlük cümle eksik '+k['k']);continue
         if len(k['kalip'])!=2:e.append('kalıp? '+k['k'])
@@ -146,7 +146,8 @@ def bak(U,say):
             if re.search('[a-zçğıöşü~{}=]',s.lower().replace('i̇','i')):e.append('karışık yazı? '+s[:80])
     print(U['id'],U['adTr'],'| hikâyede %d/20'%(20-len(dis)),dis if dis else '','| H',n,'I',len(it.split()),'D',[len(x['satirlar']) for x in U['diyaloglar']],'→',e or 'TAMAM');return e
 if __name__=='__main__':
-    hata=0;Us=[coz(f) for f in sorted(glob.glob(K+'/kaynak/*.txt'))];say=collections.defaultdict(list)
+    hata=0;Us=[coz(f) for f in sorted(glob.glob(K+'/kaynak/*.txt'),key=lambda f:('/a2-' in f,f))]   # A2 sonda: okunuşları B1'i etkilemesin
+    say=collections.defaultdict(list)
     for U in Us:
         for k in U['kelimeler']: say[k['k']].append(U['id'])
     for U in Us: hata+=len(bak(U,say));U['test']=test(U) if not hata else []
@@ -156,7 +157,7 @@ if __name__=='__main__':
         print(' '.join('%s=%s'%(a,b) for a,b in Us[-1]['_gor'].items() if a not in once and b[0]!='?' and a not in TEMEL))
     if hata: print('hata:',hata,'- hiçbir dosya yazılmadı');sys.exit(1)
     H=[]
-    for U in Us:
+    for U in sorted(Us,key=lambda u:u['id']):
         tum=' '.join(gez(U))
         for k in U['kelimeler']: k['bicim']=[b for b in k['bicim'] if b==k['k'] or varmi([b],tum)]
         U.pop('_yok');U.pop('_gor',0);json.dump(U,open(C+U['id']+'.json','w'),ensure_ascii=False)
