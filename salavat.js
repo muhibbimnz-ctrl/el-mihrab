@@ -14,10 +14,13 @@
  function gunSira(n){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5)%n}
  window.gunNasihati=function(L){return L&&L.length?gunSira(L.length):0};
  if(!document.getElementById('home'))return;
- try{if(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))return;
-  var r=document.referrer;if(r&&r.indexOf(location.origin)===0)return;
-  sessionStorage.setItem('mihrab.salavat','1')}catch(e){return}
- window.__salavatAcik=1;
+ /* Ezan vakti ekranından bir bölüm açıldıysa (DON işareti) geri dönülünce bu ekran yeniden açılır:
+    uygulama içi bölümlerde ana sayfa görününce, ayrı sayfalarda (kıble, kaza…) index.html yeniden yüklenince */
+ var DON='mihrab.slvDon',ilk=false;
+ try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash){sessionStorage.removeItem(DON);ilk=true}}
+  else if(!(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))){var r=document.referrer;if(!(r&&r.indexOf(location.origin)===0))ilk=true}
+  if(ilk)sessionStorage.setItem('mihrab.salavat','1')}catch(e){}
+ function donIsaret(){try{sessionStorage.setItem(DON,'1')}catch(e){}}
 
  var VK=[['Fajr','İmsak','الفجر','Sahur sonu · sabah vakti'],['Sunrise','Güneş','الشروق','Sabah namazının son vakti'],['Dhuhr','Öğle','الظهر','Zevâlden sonra'],
   ['Asr','İkindi','العصر','Asr-ı evvel'],['Maghrib','Akşam','المغرب','İftar · akşam vakti'],['Isha','Yatsı','العشاء','Yatsı ve vitir']];
@@ -179,7 +182,7 @@
     var c=k<cur?'g':k===cur?'on':k===sira?'s':'';
     return'<div class="e-st '+c+'"><i></i><span>'+x.ad+'</span><b>'+x.s+'</b></div>'}).join('')+'</div>'}
 
- function kur(){
+ function kur(){if(document.getElementById('slv'))return;window.__salavatAcik=1;loc=J('mihrab.loc');st=J('mihrab.pt2');
   var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);
   var d=document.createElement('div');d.id='slv';d.setAttribute('role','dialog');d.setAttribute('aria-label','Ezan vakti');
   var n=new Date(),D0=durum();
@@ -230,19 +233,19 @@
 
   /* Hızlı erişim penceresi */
   var mw=d.querySelector('.e-mw'),mp=d.querySelector('.e-mp'),nas=null;
-  function bolumAc(k){kapa();setTimeout(function(){try{var a=(typeof NA!=='undefined')&&NA[k];if(typeof a==='function')a();else location.href=(a||k)+'.html'}catch(e){location.href=k+'.html'}},60)}
+  function bolumAc(k){kapa();setTimeout(function(){donIsaret();try{var a=(typeof NA!=='undefined')&&NA[k];if(typeof a==='function')a();else location.href=(a||k)+'.html'}catch(e){location.href=k+'.html'}},60)}
   var mGec=0;
   function menuKapa(geriden){if(!mw.classList.contains('ac'))return;mw.classList.remove('ac');mw.setAttribute('aria-hidden','true');if(mGec&&!geriden){mGec=0;try{history.back()}catch(e){}}else mGec=0}
   /* Menü açıkken telefonun geri tuşu: İmsakiye açıksa Hızlı Erişim'e, değilse ezan vakti ekranına döner */
   addEventListener('popstate',function(e){if(!mGec||!document.getElementById('slv'))return;e.stopImmediatePropagation();
    if(mp.querySelector('[data-g]')){izgara();try{history.pushState({slvm:1},'')}catch(x){}return}menuKapa(true)},true);
-  function menudenAc(f){if(mGec){mGec=0;mw.classList.remove('ac');var b=function(){removeEventListener('popstate',b,true);f()};addEventListener('popstate',b,true);try{history.back()}catch(x){f()}setTimeout(function(){removeEventListener('popstate',b,true)},1500)}else f()}
+  function menudenAc(f){if(mGec){mGec=0;mw.classList.remove('ac');var b=function(e){removeEventListener('popstate',b,true);e.stopImmediatePropagation();setTimeout(f,0)};addEventListener('popstate',b,true);try{history.back()}catch(x){f()}setTimeout(function(){removeEventListener('popstate',b,true)},1500)}else f()}
   function izgara(){mp.innerHTML='<div class="e-tu"></div><div class="e-mb"><b class="e-sr">Hızlı Erişim</b><button type="button" data-x>Kapat</button></div>'+
     '<button type="button" class="e-ns" hidden></button>'+
     MENU.map(function(G){return'<div class="e-mh">'+G[0]+'</div><div class="e-mg">'+G[1].map(function(x){return'<button type="button" data-k="'+x[0]+'"><i><svg viewBox="0 0 24 24">'+ikon(x[0])+'</svg></i>'+x[1]+'</button>'}).join('')+'</div>'}).join('');
    mp.querySelector('[data-x]').onclick=function(){menuKapa()};
    [].forEach.call(mp.querySelectorAll('.e-mg button'),function(b){b.onclick=function(){var k=b.dataset.k;if(k==='imsakiye')return imsakiye();menudenAc(function(){ac2(k)})}});
-   function ac2(k){if(0);else if(k==='zikirmatik'&&window.Zikirmatik)Zikirmatik.ac();else if(k==='vaaz'){kapa();setTimeout(function(){location.href='vaaz.html'},60)}else bolumAc(k)}
+   function ac2(k){if(0);else if(k==='zikirmatik'&&window.Zikirmatik)Zikirmatik.ac();else if(k==='vaaz'){kapa();setTimeout(function(){donIsaret();location.href='vaaz.html'},60)}else bolumAc(k)}
    var N=mp.querySelector('.e-ns');N.onclick=function(){menudenAc(function(){bolumAc('nasihat')})};
    var yaz=function(x){N.innerHTML='<span class="e-et">Günün nasihati</span><q class="e-sr">'+esc(x.n)+'</q><small>'+(x.kim?'<em>'+esc(x.kim)+'</em> · ':'')+esc(x.k)+'</small>';N.hidden=false};
    if(nas)yaz(nas);else fetch('data/nasihat.json').then(function(r){return r.json()}).then(function(j){var L=j.n||[];if(L.length){nas=L[gunSira(L.length)];yaz(nas)}}).catch(function(){})}
@@ -257,5 +260,10 @@
   mw.onclick=function(e){if(e.target===mw)menuKapa()};
   addEventListener('keydown',function k(e){if(e.key==='Escape'){if(mw.classList.contains('ac'))return menuKapa();kapa();removeEventListener('keydown',k)}});
  }
- if(document.body)kur();else document.addEventListener('DOMContentLoaded',kur);
+ function izle(){var h=document.getElementById('home');if(!h)return;var acik=function(i){var e=document.getElementById(i);return e&&!e.classList.contains('hide')};
+  var mo=new MutationObserver(function(){try{if(sessionStorage.getItem(DON)==='1'&&acik('home')&&!acik('izle')&&!acik('vakit')&&!document.getElementById('slv')){sessionStorage.removeItem(DON);kur()}}catch(e){}});
+  ['home','izle','vakit'].forEach(function(i){var e=document.getElementById(i);if(e)mo.observe(e,{attributes:true,attributeFilter:['class']})})}
+ function basla(){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',izle);else izle();if(ilk)kur();
+  addEventListener('pageshow',function(e){try{if(e.persisted&&sessionStorage.getItem(DON)==='1'&&!document.getElementById('slv')){sessionStorage.removeItem(DON);kur()}}catch(x){}})}
+ if(document.body)basla();else document.addEventListener('DOMContentLoaded',basla);
 })();
