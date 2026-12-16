@@ -67,3 +67,7 @@
 - fa 09: *Kâşân'ın mavisi, Çin'in beyazı* (kobalt, Ebü'l-Kâsım Kâşânî 700 h.) · okuma: misafirin bavulu · deneme: Kirman halı ezgisi, Yezd evleri.
 - fa 10: *Kâğıt üzerinde kalan şehir* (Rab‘-i Reşîdî vakfiyesi) · okuma: geri çekilen fotoğrafçı · deneme: devenin hörgücü, trafiğe kapanan meydan, Mercator 1569, veresiye.
 - fa 11: *Balığın ağzındaki küçük bulut* (Abdurrahman es-Sûfî 964, Andromeda) · okuma: koridordaki ayakkabılar · deneme: Mâsûle, Scott 1912, sayfa numarası, kırlangıç defteri.
+- fa 12: *Fidan dolu bir bavul* (Kâşifüssaltana ve çay) · okuma: duvarın ardındaki telefon · 13 diyalog.
+- fa 13: *Güvercinler için kaleler* (Isfahan güvercin kuleleri) · okuma: bir meydanın iki fotoğrafı · deneme: korkuluk.
+- fa 14: *Oturan köprü* (Hâcû Köprüsü) · okuma: kayıp basamak · deneme: deve çanları, Otis, kintsugi.
+- fa 15: *Vakit içen kâse* (pengân, su saati) · okuma: beş kişilik davet · deneme: 1840 pulu.
