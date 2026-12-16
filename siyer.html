@@ -48,7 +48,7 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.SIYER_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script src="kitap-rafi.js?v=3"></script><script>window.SIYER_HAZIR=1;
+<script src="kitap-rafi.js?v=4"></script><script>window.SIYER_HAZIR=1;
 var M=document.getElementById('m'),OL=[],YR={},acik='',HV='10';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function getJ(u){return fetch(u+'?v='+HV,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
@@ -190,4 +190,4 @@ Promise.all([getJ('data/siyer/kitap.json'),getJ('data/siyer/olaylar.json'),getJ(
   if((m=/^#b=(\w+)/.exec(hs))){for(i=0;i<KT.bolum.length;i++)if(KT.bolum[i].n===m[1])return bolum(i)}
   if((m=/^#o=([a-z]+)/.exec(hs))){for(i=0;i<KT.bolum.length;i++)if(KT.bolum[i].olay===m[1])return bolum(i);liste();return}
   if((m=/^#h(?:=([a-z]+))?/.exec(hs)))return harita(m[1]);if(hs==='#secere')return secere();if((m=/^#s(?:=([a-z]+))?$/.exec(hs))){if(m[1]){var ii=-1;return shYukle(function(){SH.sahabe.forEach(function(x,j){if(x.id===m[1])ii=j});ii>=0?sKart(ii):sahabe()})}return sahabe()}liste()}).catch(function(){M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.</p>'});
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=7" defer></script><script src="nasil.js?v=2" data-b="siyer"></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=8" defer></script><script src="nasil.js?v=2" data-b="siyer"></script></body></html>

@@ -49,7 +49,7 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.FIKIH_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script src="kitap-rafi.js?v=3"></script><script>window.FIKIH_HAZIR=1;
+<script src="kitap-rafi.js?v=4"></script><script>window.FIKIH_HAZIR=1;
 var M=document.getElementById('m'),MS=[],KL=[],KC={},acik='';
 var MZ=[['maliki','Mâlikî'],['safii','Şâfiî'],['hanbeli','Hanbelî']];
 var KAD={nurizah:'Nûru’l-Îzâh',meraki:'Merâki’l-Felâh',lubab:'el-Lübâb',bedai:'Bedâi‘',mebsut:'Mebsût',reddulmuhtar:'İbn Âbidîn',kuduri:'Kudûrî',hidaye:'Hidâye',ihtiyar:'el-İhtiyâr',kenz:'Kenz',bidaye:'Bidâyetü’l-Müctehid',risale:'er-Risâle',minhac:'Minhâc',umde:'Umde'};
@@ -186,4 +186,4 @@ Promise.all([getJ('data/fikih/meseleler.json'),getJ('data/fikih/liste.json'),get
   if((m=/^#m=([a-z]+)/.exec(hs))){for(var i=0;i<MS.length;i++)if(MS[i].id===m[1])return mesele(i)}
   if((m=/^#kt=([a-z]+)(?:&s=(\d+))?/.exec(hs))){return m[2]!=null?kitapBolum(m[1],+m[2]):kitap(m[1])}
   if(hs==='#kt')return kutuphane();meseleListe()}).catch(function(){M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.</p>'});
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=7" defer></script><script src="nasil.js?v=2" data-b="fikih"></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=8" defer></script><script src="nasil.js?v=2" data-b="fikih"></script></body></html>

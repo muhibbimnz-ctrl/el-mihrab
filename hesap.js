@@ -216,7 +216,11 @@ function kur() {
   var ilk = true;
   var karsila = !!document.getElementById('home') && !J('hesap.uid', null) && !J('hesap.karsilandi', 0);
   if (karsila) setTimeout(function dene() { if (window.__salavatAcik) return setTimeout(dene, 1500); if (!U && !document.querySelector('.hs-ov')) { Y('hesap.karsilandi', Date.now()); pencere.ilk = true; pencere() } }, 2200);
-  yukle().then(function (f) {
+  /* Firebase sayfa açılıp ekran çizildikten sonra, telefon boşa çıkınca yüklenir (açılışta takılma olmasın).
+     Kullanıcı bu arada bir şeye basarsa yukle() zaten o anda çağrılır. */
+  function sonra(f) { var g = function () { if (window.requestIdleCallback) requestIdleCallback(f, { timeout: 4000 }); else setTimeout(f, 1200) };
+    if (document.readyState === 'complete') setTimeout(g, 800); else addEventListener('load', function () { setTimeout(g, 800) }, { once: true }) }
+  sonra(function () { yukle().then(function (f) {
     f.au.getRedirectResult(f.auth).catch(function () {});
     f.au.onAuthStateChanged(f.auth, function (u) {
       var onceki = U; U = u || null;
@@ -225,7 +229,7 @@ function kur() {
       else try { LS.removeItem('hesap.uid') } catch (e) {}
       ilk = false; ciz(); bildirOturum();
     });
-  }).catch(function (x) { console.warn('Hesap yüklenemedi', x) });
+  }).catch(function (x) { console.warn('Hesap yüklenemedi', x) }) });
   /* Değişiklik olunca: sayfadan çıkarken ve en geç 2 dakikada bir eşitle */
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && U) esitle('cikis-sayfa') });
   setInterval(function () { if (U && document.visibilityState === 'visible') { var L = yerel(), d = false; for (var k in L.z) if ((L.z[k] || 0) > sonEsit) { d = true; break } if (d) esitle('aralik') } }, 120000);
