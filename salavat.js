@@ -64,7 +64,7 @@
   '#slv .yr .tr{text-align:right;flex:none}#slv .yr .tr b{font-size:12.5px}#slv .yr .tr small{font-size:10.8px}'+
   '#slv .kart{position:relative;background:#FCF9F2;border:1.5px solid #C8A461;border-radius:18px;box-shadow:0 8px 24px rgba(21,77,62,.13);overflow:hidden;background-image:linear-gradient(135deg,#FCF9F2 0%,rgba(200,164,97,.09) 100%)}'+
   '#slv .kart::after{content:"";position:absolute;inset:4px;border:.75px solid rgba(200,164,97,.28);border-radius:14px;pointer-events:none}'+
-  '#slv .hero{flex:1 1 auto;min-height:0;padding:clamp(10px,1.8vh,16px) 14px clamp(8px,1.4vh,12px);display:flex;flex-direction:column}#slv .hi{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between}'+
+  '#slv .hero{flex:1 1 auto;min-height:0;padding:clamp(10px,1.8vh,16px) 14px clamp(8px,1.4vh,12px);display:flex;flex-direction:column}#slv .hi{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:flex-start}'+
   '#slv .hero .yld{position:absolute;top:-12px;right:-12px;width:110px;height:110px;opacity:.15;pointer-events:none}'+
   '#slv .ust2{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}'+
   '#slv .pil{display:inline-flex;align-items:center;gap:6px;background:#EFE4C8;color:#5C4D2E;border-radius:999px;padding:4px 11px;font-size:10.8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}'+
@@ -72,7 +72,7 @@
   '@keyframes slvNb{50%{opacity:.5;transform:scale(1.15)}}'+
   '#slv .ker{padding:4px 10px;border-radius:999px;font-size:10.8px;font-weight:600;background:rgba(21,77,62,.08);color:#154D3E;border:1px solid rgba(21,77,62,.2)}'+
   '#slv .ker.var{background:rgba(168,70,46,.1);color:#8E3B24;border-color:rgba(168,70,46,.28)}'+
-  '#slv .sy{text-align:center;margin-top:clamp(4px,1.2vh,12px)}'+
+  '#slv .sy{text-align:center;margin:auto 0;padding:clamp(6px,1.4vh,14px) 0}'+
   '#slv .sy b{display:block;font:700 clamp(36px,7.6vh,66px)/1 "MX Serif","Cormorant Garamond",Georgia,serif;letter-spacing:.06em;color:#154D3E;font-variant-numeric:tabular-nums lining-nums}'+
   '#slv .sy small{display:block;margin-top:8px;font-size:13px;color:#6C624F}#slv .sy small strong{color:#232018}#slv .sy small em{font-style:normal;font-weight:700;color:#154D3E}'+
   '#slv .yay{flex:0 1 auto;min-height:44px;height:clamp(60px,22vh,190px);display:flex;align-items:center;justify-content:center}#slv .yay svg{width:100%;height:100%;overflow:visible}'+
@@ -88,10 +88,56 @@
   '#slv .kon{-webkit-appearance:none;appearance:none;margin:10px auto 0;display:block;border:1.5px solid #C8A461;background:#EFE4C8;color:#154D3E;border-radius:14px;padding:11px 20px;font:700 15px system-ui,sans-serif;cursor:pointer}'+
   '#slv *{font-family:"MX Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important}'+
   '#slv .kem b,#slv .sy b,#slv .vk b{font-family:"MX Serif","Cormorant Garamond",Georgia,serif!important}'+
+  /* nafile ve kerahat şeridi */
+  '#slv .qnf{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;flex:none}'+
+  '#slv .qnf div{border-radius:12px;padding:5px 2px;text-align:center;background:rgba(200,164,97,.1);border:1px solid rgba(200,164,97,.3)}'+
+  '#slv .qnf span{display:block;font-size:10.3px;font-weight:600;color:#6C624F;white-space:nowrap}#slv .qnf b{display:block;font-size:13.5px;color:#232018;font-variant-numeric:tabular-nums}'+
+  '#slv .qnf .on{background:rgba(21,77,62,.1);border-color:rgba(21,77,62,.45)}#slv .qnf .on span,#slv .qnf .on b{color:#154D3E}'+
+  '#slv .qnf .ker{background:rgba(168,70,46,.1);border-color:rgba(168,70,46,.4)}#slv .qnf .ker span,#slv .qnf .ker b{color:#8E3B24}'+
+  /* üst sağ: hızlı erişim düğmesi */
+  '#slv .ub .tv{flex-direction:column;gap:1px!important;padding:4px 6px!important;font:700 9.5px system-ui,sans-serif!important;color:#154D3E}'+
+  '#slv .ub .tv .ik{width:34px;height:34px;border-radius:50%;background:#154D3E;color:#E6C47A;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px #C8A461,0 4px 10px -4px rgba(14,54,43,.6)}'+
+  /* hızlı erişim penceresi */
+  '#slv .qmn{position:absolute;inset:0;z-index:20;background:rgba(14,30,24,.45);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .22s}'+
+  '#slv .qmn.ac{opacity:1;pointer-events:auto}'+
+  '#slv .qmp{position:relative;width:100%;max-width:480px;max-height:88%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:#FBF8F1;border-radius:24px 24px 0 0;border-top:1.5px solid #C8A461;'+
+  'padding:10px 14px calc(16px + env(safe-area-inset-bottom,0px));transform:translateY(24px);transition:transform .22s;box-shadow:0 -12px 30px rgba(0,0,0,.2)}'+
+  '#slv .qmn.ac .qmp{transform:none}'+
+  '#slv .qmp .qtu{width:42px;height:4px;border-radius:2px;background:rgba(92,77,46,.25);margin:0 auto 10px}'+
+  '#slv .qmp .qmb{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px}#slv .qmp .qmb b{font:700 21px/1.1 "MX Serif",Georgia,serif!important;color:#154D3E}'+
+  '#slv .qmp .qmb button{-webkit-appearance:none;appearance:none;border:1px solid #DEC48E;background:#FCF9F2;color:#5C4D2E;border-radius:12px;padding:7px 12px;font:600 13.5px system-ui,sans-serif;cursor:pointer}'+
+  '#slv .qns{display:block;width:100%;text-align:left;-webkit-appearance:none;appearance:none;cursor:pointer;color:inherit;margin:0 0 12px;padding:12px 14px;border-radius:16px;border:1px solid #DEC48E;background:#FCF9F2 linear-gradient(135deg,#FCF9F2,rgba(200,164,97,.12))}'+
+  '#slv .qns .et{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#B58E46}'+
+  '#slv .qns q{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:5px 0 4px;font:400 15px/1.5 "MX Serif",Georgia,serif!important;color:#232018;quotes:"“" "”"}'+
+  '#slv .qns small{display:block;font-size:12px;color:#6C624F}#slv .qns small em{font-style:normal;color:#154D3E;font-weight:700}'+
+  '#slv .qmg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}'+
+  '#slv .qmg button{-webkit-appearance:none;appearance:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 2px 9px;border-radius:16px;border:1px solid #DEC48E;background:#FCF9F2;color:#232018;font:600 11.5px/1.2 system-ui,sans-serif;text-align:center;touch-action:manipulation;transition:transform .1s}'+
+  '#slv .qmg button:active{transform:scale(.95)}'+
+  '#slv .qmg i{width:42px;height:42px;border-radius:50%;background:#154D3E;color:#E6C47A;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px #C8A461}'+
+  '#slv .qmg i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}'+
+  '#slv .qmh{margin:14px 2px 8px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#6C624F}'+
+  '#slv .qim{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}'+
+  '#slv .qim th{position:sticky;top:-10px;background:#154D3E;color:#E6C47A;font-weight:600;padding:7px 2px;font-size:11px}#slv .qim th:first-child{border-radius:10px 0 0 0}#slv .qim th:last-child{border-radius:0 10px 0 0}'+
+  '#slv .qim td{text-align:center;padding:7px 2px;border-bottom:1px solid rgba(222,196,142,.5)}#slv .qim td:first-child{text-align:left;padding-left:6px;font-weight:600;white-space:nowrap}'+
+  '#slv .qim tr.bu td{background:rgba(200,164,97,.18);font-weight:700;color:#154D3E}#slv .qim tr.cu td:first-child{color:#8E3B24}'+
+  '#slv .qbos{padding:20px 6px;text-align:center;color:#6C624F;font-size:14px}'+
   'html.slv-acik,html.slv-acik body{overflow:hidden!important}'+
-  '@media(max-height:640px){#slv .yay{display:none}#slv .yr .tr small{display:none}}'+
+  '@media(max-height:700px){#slv .qnf span{font-size:9.5px}#slv .qnf b{font-size:12.5px}}@media(max-height:640px){#slv .yay{display:none}#slv .yr .tr small{display:none}}'+
   '@media(prefers-reduced-motion:reduce){#slv .pil i{animation:none}}';
 
+ function hm(z){return p2(z.getHours())+':'+p2(z.getMinutes())}
+ /* Nafile ve kerahat vakitleri: İşrak (güneşten 45 dk sonra), istivâ ve ikindi (isfirar) kerahati (öğle/akşamdan 45 dk önce),
+    teheccüd (gecenin son üçte biri: akşamdan imsaka kadar olan sürenin son üçte biri) */
+ function nafile(D){var n=D.n.getTime(),L=D.L,M=45*6e4,g=L[1].z.getTime(),o=L[2].z.getTime(),a=L[4].z.getTime(),b=new Date(D.n.getFullYear(),D.n.getMonth(),D.n.getDate()),ak,im;
+  if(n<L[0].z.getTime()){var y=gun(new Date(b.getTime()-864e5));ak=new Date(b.getTime()-864e5+dk(y?y.Maghrib:D.t.Maghrib)*6e4).getTime();im=L[0].z.getTime()}
+  else{var t2=gun(new Date(b.getTime()+864e5));ak=a;im=new Date(b.getTime()+864e5+dk(t2?t2.Fajr:D.t.Fajr)*6e4).getTime()}
+  var th=ak+(im-ak)*2/3;
+  return[{ad:'İşrak',z:g+M,c:n>=g+M&&n<o-M?'on':''},{ad:'İstivâ ker.',z:o-M,c:n>=o-M&&n<o?'ker':''},{ad:'İkindi ker.',z:a-M,c:n>=a-M&&n<a?'ker':''},{ad:'Teheccüd',z:th,c:n>=th&&n<im?'on':''}]}
+ /* Hızlı erişim: anahtarlar index.html'deki Namaz menüsünün (NA) anahtarları; imsakiye bu ekranda açılır */
+ var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['vakit','Ezan Bildirimi'],['hatim','Hatim Takibi']]],
+  ['Gönül',[['ucaylar','Üç Aylar'],['delail','Delâil-i Hayrât'],['nasihat','Nasihatler'],['cami','Cami Bul']]]];
+ var IKM='<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/>';
+ function ikon(k){if(k==='imsakiye')return IKM;try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
  var SUS='<svg viewBox="0 0 115 24" fill="none"><path d="M2 2H106C109 2 111 4 109 6C107 8 103 6 105 4" stroke="#B58E46" stroke-width="1.1" stroke-linecap="round"/><path d="M12 2C12 11 16 18 24 21M14 9C9 9 6 12 8 15C10 17 14 15 13 12M18 15C22 14 25 16 24 19" stroke="#9C8444" stroke-width="1.05" stroke-linecap="round"/><path d="M36 2C38 6 43 7 46 4M64 2C66 5 70 6 73 3" stroke="#B58E46" stroke-width="1" stroke-linecap="round"/><ellipse cx="10" cy="7" rx="2.5" ry="1.2" transform="rotate(-30 10 7)" fill="#9C8444" fill-opacity=".55"/><ellipse cx="19" cy="19" rx="2.5" ry="1.2" transform="rotate(25 19 19)" fill="#9C8444" fill-opacity=".55"/></svg>';
  var PIN='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>';
  /* Güneş yayı: imsaktan yatsıya; x zamanla doğrusal (simetrik ikinci derece eğri) */
@@ -116,20 +162,21 @@
   d.innerHTML='<div class="kf"></div><div class="ic">'+
    '<div class="ust"><div class="ub"><button type="button" class="sc" aria-label="Şehir seç">'+PIN+'<span>'+esc(kisa||'Konum')+'</span></button>'+
     '<div class="kem"><img src="icon-192.png" alt="" width="40" height="40"><b>el-Mihrâb</b></div>'+
-    '<button type="button" class="tv" aria-label="Ezan Vakti ekranı"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button></div>'+
+    '<button type="button" class="tv" aria-label="Hızlı erişim: Kur’an, kıble, zikir, imsakiye"><span class="ik"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><circle cx="16.75" cy="16.75" r="3.4"/></svg></span>Menü</button></div>'+
     '<div class="sus">'+SUS+SUS.replace('<svg ','<svg style="transform:scaleX(-1)" ')+'</div></div>'+
    '<div class="gv">'+
     '<div class="yr"><button type="button" class="sc"><span class="pin">'+PIN+'</span><span style="min-width:0"><b>'+esc(yer||'Konumunu seç')+'</b><small>'+n.getDate()+' '+AY[n.getMonth()]+' '+n.getFullYear()+', '+GN[n.getDay()]+'</small></span></button>'+
      '<div class="tr"><b>'+esc(hicri(n,D0&&D0.t))+'</b><small>Rûmî: '+rumi(n)+'</small></div></div>'+
     '<div class="kart hero"><svg class="yld" viewBox="0 0 100 100" fill="none"><polygon points="50,5 62,38 95,50 62,62 50,95 38,62 5,50 38,38" stroke="#B58E46" stroke-width="1.5"/><rect x="24" y="24" width="52" height="52" stroke="#B58E46" stroke-width="1.2"/><rect x="24" y="24" width="52" height="52" transform="rotate(45 50 50)" stroke="#B58E46" stroke-width="1.2"/></svg><div class="hi"></div></div>'+
-    '<div class="vk"></div></div>'+
-   '<button class="git" type="button"><img src="icon-192.png" alt="" width="36" height="36">El-Mihrâb’a Gir<i aria-hidden="true">›</i></button></div>';
+    '<div class="qnf"></div><div class="vk"></div></div>'+
+   '<button class="git" type="button"><img src="icon-192.png" alt="" width="36" height="36">El-Mihrâb’a Gir<i aria-hidden="true">›</i></button></div>'+
+   '<div class="qmn" aria-hidden="true"><div class="qmp" role="dialog" aria-label="Hızlı erişim"></div></div>';
   document.documentElement.classList.add('slv-acik');document.body.appendChild(d);requestAnimationFrame(function(){d.classList.add('ac')});
-  var hi=d.querySelector('.hi'),vk=d.querySelector('.vk'),tm=0,sonI=-1,sonDk=-1;
+  var hi=d.querySelector('.hi'),vk=d.querySelector('.vk'),nf=d.querySelector('.qnf'),tm=0,sonI=-1,sonDk=-1;
   function konum(){kapa();setTimeout(function(){try{openVakit()}catch(e){}},60)}
   function ciz(){var D=durum();
    if(!D){hi.innerHTML='<div class="sy"><b style="font-size:30px;letter-spacing:0">Ezan Vakti</b><small>Vakitlerin burada görünmesi için bir kez şehrini seç.</small></div><button class="kon" type="button">Konumunu seç</button>';
-    hi.querySelector('.kon').onclick=konum;vk.style.display='none';clearInterval(tm);return}
+    hi.querySelector('.kon').onclick=konum;vk.style.display='none';nf.style.display='none';clearInterval(tm);return}
    var kal=Math.max(0,Math.round((D.sira.z-D.n)/1000)),h=Math.floor(kal/3600),m=Math.floor(kal%3600/60),sn=kal%60;
    if(!hi.firstChild||D.i!==sonI){sonI=D.i;
     hi.innerHTML='<div class="ust2"><span class="pil"><i></i><span>'+D.sira.ad+' vaktine kalan</span></span><span class="ker"></span></div>'+
@@ -137,12 +184,34 @@
     var ai=D.i%6;vk.innerHTML=D.L.map(function(x,i){return'<div class="'+(i===ai?'on':i<D.i&&D.i<6?'gc':'')+'"><span>'+x.ad+'</span><b>'+x.s+'</b></div>'}).join('');vk.style.display=''}
    hi.querySelector('.sy b').textContent=p2(h)+':'+p2(m)+':'+p2(sn);
    var dkk=Math.floor(D.n/6e4);if(dkk!==sonDk){sonDk=dkk;hi.querySelector('.yay').innerHTML=yay(D);
-    var k=kerahat(D),ke=hi.querySelector('.ker');ke.textContent=k||'Kerahat dışı · Vakit müsait';ke.className='ker'+(k?' var':'')}}
+    var k=kerahat(D),ke=hi.querySelector('.ker');ke.textContent=k||'Kerahat dışı · Vakit müsait';ke.className='ker'+(k?' var':'');
+    nf.innerHTML=nafile(D).map(function(x){return'<div class="'+x.c+'"><span>'+x.ad+'</span><b>'+hm(new Date(x.z))+'</b></div>'}).join('')}}
   ciz();tm=setInterval(function(){if(!document.hidden)ciz()},1000);
   function kapa(){if(d.classList.contains('kapan'))return;clearInterval(tm);d.classList.add('kapan');document.documentElement.classList.remove('slv-acik');window.__salavatAcik=0;
    try{if(window.showHome)showHome()}catch(e){}setTimeout(function(){d.remove();s.remove()},320)}
-  d.querySelector('.git').onclick=kapa;[].forEach.call(d.querySelectorAll('.sc,.tv'),function(b){b.onclick=konum});
-  addEventListener('keydown',function k(e){if(e.key==='Escape'){kapa();removeEventListener('keydown',k)}});
+  d.querySelector('.git').onclick=kapa;[].forEach.call(d.querySelectorAll('.sc'),function(b){b.onclick=konum});
+  /* Hızlı erişim penceresi */
+  var mn=d.querySelector('.qmn'),mp=d.querySelector('.qmp'),nas=null;
+  function bolumAc(k){kapa();setTimeout(function(){try{var a=(typeof NA!=='undefined')&&NA[k];if(typeof a==='function')a();else location.href=(a||k)+'.html'}catch(e){location.href=k+'.html'}},60)}
+  function menuKapa(){mn.classList.remove('ac');mn.setAttribute('aria-hidden','true')}
+  function izgara(){mp.innerHTML='<div class="qtu"></div><div class="qmb"><b>Hızlı Erişim</b><button type="button" data-x>Kapat</button></div>'+
+    '<button type="button" class="qns" hidden></button>'+
+    MENU.map(function(G){return'<div class="qmh">'+G[0]+'</div><div class="qmg">'+G[1].map(function(x){return'<button type="button" data-k="'+x[0]+'"><i><svg viewBox="0 0 24 24">'+ikon(x[0])+'</svg></i>'+x[1]+'</button>'}).join('')+'</div>'}).join('');
+   mp.querySelector('[data-x]').onclick=menuKapa;
+   [].forEach.call(mp.querySelectorAll('.qmg button'),function(b){b.onclick=function(){var k=b.dataset.k;if(k==='imsakiye')imsakiye();else bolumAc(k)}});
+   var N=mp.querySelector('.qns');N.onclick=function(){bolumAc('nasihat')};
+   var yaz=function(x){N.innerHTML='<span class="et">Günün nasihati</span><q>'+esc(x.n)+'</q><small>'+(x.kim?'<em>'+esc(x.kim)+'</em> · ':'')+esc(x.k)+'</small>';N.hidden=false};
+   if(nas)yaz(nas);else fetch('data/nasihat.json').then(function(r){return r.json()}).then(function(j){var L=j.n||[];if(L.length){nas=L[gunSira(L.length)];yaz(nas)}}).catch(function(){})}
+  /* 30 günlük imsakiye (Diyanet tablosundan; telefonda kayıtlı aylar kadar) */
+  function imsakiye(){var b=new Date(),b0=new Date(b.getFullYear(),b.getMonth(),b.getDate()),R=[];
+   for(var i=0;i<30;i++){var g=new Date(b0.getTime()+i*864e5+36e5),t=gun(g);if(!t)break;
+    R.push('<tr class="'+(i===0?'bu':'')+(g.getDay()===5?' cu':'')+'"><td>'+g.getDate()+' '+AY[g.getMonth()].slice(0,3)+' '+GN[g.getDay()].slice(0,3)+'</td>'+VK.map(function(v){return'<td>'+String(t[v[0]]).slice(0,5)+'</td>'}).join('')+'</tr>')}
+   mp.innerHTML='<div class="qtu"></div><div class="qmb"><b>İmsakiye</b><button type="button" data-g>‹ Geri</button></div>'+
+    (R.length?'<table class="qim"><thead><tr><th>Tarih</th>'+VK.map(function(v){return'<th>'+v[1]+'</th>'}).join('')+'</tr></thead><tbody>'+R.join('')+'</tbody></table>'+(R.length<30?'<p class="qbos">Sonraki günlerin vakitleri Ezan Vakti ekranı açılınca indirilir.</p>':''):'<p class="qbos">Önce konumunu seç; vakitler indirilince imsakiye burada görünür.</p>');
+   mp.querySelector('[data-g]').onclick=izgara;mp.scrollTop=0}
+  d.querySelector('.tv').onclick=function(){izgara();mn.classList.add('ac');mn.setAttribute('aria-hidden','false');mp.scrollTop=0};
+  mn.onclick=function(e){if(e.target===mn)menuKapa()};
+  addEventListener('keydown',function k(e){if(e.key==='Escape'){if(mn.classList.contains('ac'))return menuKapa();kapa();removeEventListener('keydown',k)}});
  }
  if(document.body)kur();else document.addEventListener('DOMContentLoaded',kur);
 })();
