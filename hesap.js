@@ -21,7 +21,7 @@ function ozet(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^=
 /* Yerel değişiklikleri işaretle: her anahtarın son değiştiği an (hesap.zaman) */
 function yerel() {
   var son = J('hesap.son', {}), z = J('hesap.zaman', {}), o = {}, now = Date.now(), k, i;
-  for (i = 0; i < LS.length; i++) { k = LS.key(i); if (k && !HARIC.test(k)) o[k] = LS.getItem(k) }
+  for (i = 0; i < LS.length; i++) { k = LS.key(i); if (k && !HARIC.test(k) && !(k === 'mihrab.loc' && /"vars":1/.test(LS.getItem(k)))) o[k] = LS.getItem(k) }   // varsayılan İstanbul, hesaptaki gerçek konumu ezmesin
   for (k in o) { var h = ozet(o[k]); if (son[k] !== h) { son[k] = h; z[k] = now } }
   for (k in son) if (!(k in o)) { delete son[k]; z[k] = now }          // silinen anahtar: silinme anı tutulur
   Y('hesap.son', son); Y('hesap.zaman', z);

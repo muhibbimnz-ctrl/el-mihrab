@@ -137,7 +137,7 @@ var B={};
 
 /* Ana ekran (index #home). index.html bunu ana betiğinden ÖNCE çağırır (MX.evHazirla): kutucuklar ve alt menü hemen görünür. */
 function kurulu(){try{return matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true||document.referrer.indexOf('android-app://')===0||sessionStorage.getItem('mihrab.uyg')==='1'}catch(e){return false}}
-function vbYaz(vb){var v=vakit(),h=ik('ay','mx-vb-i')+(v?'<b>'+v.ad+' '+v.s+'</b><span>· Kalan Süre: '+sure(v.kal)+'</span>':'<b>Ezan vakti</b><span>· Konumunu seç</span>');
+function vbYaz(vb){var v=vakit(),h=ik('ay','mx-vb-i')+(v?'<b>'+v.ad+' '+v.s+'</b><span>· Kalan Süre: '+sure(v.kal)+'</span>':'<b>Ezan vakti</b><span>· '+((J('mihrab.loc')||{}).ilce?'Yükleniyor…':'Konumunu seç')+'</span>');
  if(vb.__h!==h){vb.innerHTML=h;vb.__h=h}}
 /* Üst alan yerinde güncellenir (yeniden kurulmaz): selam yazısı ve sıradaki vakit */
 function ustTazele(){var u=$('#home .mh-ust');if(!u)return;var vb=u.querySelector('.mx-vb');if(vb)vbYaz(vb);

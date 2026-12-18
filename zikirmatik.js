@@ -1,5 +1,6 @@
 /* el-Mihrâb Zikirmatik: dijital tesbih. window.Zikirmatik.ac() ile açılır (Namaz menüsü ve açılış ekranının Hızlı Erişim'i).
-   Büyük düğmeye her dokunuşta bir sayar; hedefe (33, 99, 100...) gelince titreşir, tur sayılır ve sayaç baştan başlar.
+   Büyük düğmeye her dokunuşta bir sayar; hedefe (33, 99, 100...) gelince titreşir ve tur sayılır. Sayaç kendiliğinden HİÇ sıfırlanmaz:
+   her zikrin sayısı ayrı saklanır (S.k), yalnız Sıfırla düğmesiyle silinir.
    Durum localStorage "mihrab.zm" içinde: seçili zikir, sayaç, tur, hedef, titreşim/ses, günlük ve toplam sayılar.
    Bütün sınıflar "zm-" önekli. */
 (function () {
@@ -19,12 +20,20 @@
   function bugun() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
   function oku() { try { var v = JSON.parse(localStorage.getItem('mihrab.zm') || 'null'); if (v && typeof v === 'object') return v; } catch (e) {} return null; }
   var S = oku() || { z: 0, n: 0, tur: 0, h: 33, tit: 1, ses: 0, gun: {}, top: 0 };
-  if (!S.gun || typeof S.gun !== 'object') S.gun = {};
-  var kt = 0;
+  /* Kayıt: S.k = {zikir sırası: {n: çekilen sayı, h: hedef}}. Eski kayıtta (n: tur içindeki sayı, tur) ikisi birleştirilir. */
+  function duzelt() {
+    if (!S.gun || typeof S.gun !== 'object') S.gun = {};
+    if (!Z[S.z]) S.z = 0;
+    if (!S.k || typeof S.k !== 'object') { S.k = {}; S.k[S.z] = { n: (S.n || 0) + (S.tur || 0) * (S.h || 0), h: S.h == null ? Z[S.z][2] : S.h }; }
+    S.top = S.top || 0;
+  }
+  function kz() { return S.k[S.z] || (S.k[S.z] = { n: 0, h: Z[S.z][2] }); }
+  duzelt();
+  var kt = 0, kirli = false;
   function kaydet(hemen) {
-    clearTimeout(kt);
-    var f = function () { try { var g = {}, b = bugun(); g[b] = S.gun[b] || 0; S.gun = g; localStorage.setItem('mihrab.zm', JSON.stringify(S)); } catch (e) {} };
-    if (hemen) f(); else kt = setTimeout(f, 400);
+    clearTimeout(kt); kirli = true;
+    var f = function () { try { var g = {}, b = bugun(); g[b] = S.gun[b] || 0; S.gun = g; localStorage.setItem('mihrab.zm', JSON.stringify(S)); kirli = false; } catch (e) {} };
+    if (hemen) f(); else kt = setTimeout(f, 150);
   }
   var ac_ = null;
   function tik(son) {
@@ -74,7 +83,7 @@
     geriAl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 12h12"/></svg>'
   };
   var d = null, gecmis = false;
-  function hedef() { return S.h; }
+  function hedef() { return kz().h; }
   function ciz() {
     if (!d) return;
     var z = Z[S.z] || Z[0], h = hedef();
@@ -85,31 +94,37 @@
     d.querySelector('[data-a=ses]').classList.toggle('on', !!S.ses);
   }
   function sayi() {
-    var h = hedef(), C = 2 * Math.PI * 48;
-    d.querySelector('.zm-n').textContent = S.n;
-    d.querySelector('.zm-hd').textContent = h ? '/ ' + h : 'sınırsız';
-    d.querySelector('.zm-hr').setAttribute('stroke-dasharray', (h ? C * Math.min(1, S.n / h) : 0) + ' ' + C);
-    d.querySelector('[data-i=tur]').textContent = S.tur;
+    var h = hedef(), n = kz().n, C = 2 * Math.PI * 48, N = d.querySelector('.zm-n');
+    N.textContent = n; N.style.fontSize = n > 9999 ? 'clamp(38px,13vw,62px)' : '';
+    d.querySelector('.zm-hd').textContent = h ? 'hedef ' + h : 'sınırsız';
+    d.querySelector('.zm-hr').setAttribute('stroke-dasharray', (h && n ? C * ((n % h || h) / h) : 0) + ' ' + C);
+    d.querySelector('[data-i=tur]').textContent = h ? Math.floor(n / h) : 0;
     d.querySelector('[data-i=gun]').textContent = S.gun[bugun()] || 0;
     d.querySelector('[data-i=top]').textContent = S.top;
   }
   function say() {
-    S.n++; S.top++; var b = bugun(); S.gun[b] = (S.gun[b] || 0) + 1;
+    var k = kz(); k.n++; S.top++; var b = bugun(); S.gun[b] = (S.gun[b] || 0) + 1;
     var h = hedef();
-    if (h && S.n >= h) { S.tur++; titre([90, 60, 90]); tik(1); S.n = 0; var D = d.querySelector('.zm-d'); D.animate && D.animate([{ boxShadow: '0 0 0 2px #C39A45,0 0 0 26px rgba(231,201,134,.45)' }, { boxShadow: '0 0 0 2px #C39A45,0 0 0 9px rgba(195,154,69,.18)' }], { duration: 600 }); }
+    if (h && k.n % h === 0) { titre([90, 60, 90]); tik(1); var D = d.querySelector('.zm-d'); D.animate && D.animate([{ boxShadow: '0 0 0 2px #C39A45,0 0 0 26px rgba(231,201,134,.45)' }, { boxShadow: '0 0 0 2px #C39A45,0 0 0 9px rgba(195,154,69,.18)' }], { duration: 600 }); }
     else { titre(14); tik(0); }
     sayi(); kaydet();
   }
   function panelHedef() {
     var p = document.createElement('div'); p.className = 'zm-p';
-    p.innerHTML = '<div class="zm-pk"><h3>Hedef sayı</h3><div class="zm-g">' + HEDEF.map(function (n) { return '<button data-h="' + n + '" class="' + (S.h === n ? 'on' : '') + '">' + (n || 'Sınırsız') + '</button>'; }).join('') + '</div>' +
+    p.innerHTML = '<div class="zm-pk"><h3>Hedef sayı</h3><div class="zm-g">' + HEDEF.map(function (n) { return '<button data-h="' + n + '" class="' + (hedef() === n ? 'on' : '') + '">' + (n || 'Sınırsız') + '</button>'; }).join('') + '</div>' +
       '<input type="number" min="1" max="100000" inputmode="numeric" placeholder="Başka bir sayı yaz"><button class="zm-t" data-k>Tamam</button></div>';
     d.appendChild(p);
-    var bit = function (n) { if (n !== undefined) { S.h = n; if (n && S.n >= n) S.n = 0; kaydet(1); ciz(); } p.remove(); };
+    var bit = function (n) { if (n !== undefined) { kz().h = n; kaydet(1); ciz(); } p.remove(); };
     p.addEventListener('click', function (e) { if (e.target === p) bit(); var b = e.target.closest('[data-h]'); if (b) bit(+b.dataset.h); if (e.target.closest('[data-k]')) { var v = +p.querySelector('input').value; bit(v > 0 ? Math.min(100000, Math.round(v)) : undefined); } });
   }
+  function panelSifirla() {
+    var p = document.createElement('div'); p.className = 'zm-p';
+    p.innerHTML = '<div class="zm-pk"><h3>' + Z[S.z][1] + ': ' + kz().n + '</h3><p style="margin:0 0 12px;text-align:center;font-size:14.5px">Bu zikrin sayısı sıfırlansın mı?</p><div class="zm-g" style="grid-template-columns:1fr 1fr"><button data-v>Vazgeç</button><button data-s class="on">Sıfırla</button></div></div>';
+    d.appendChild(p);
+    p.addEventListener('click', function (e) { if (e.target.closest('[data-s]')) { kz().n = 0; kaydet(1); ciz(); p.remove(); } else if (e.target === p || e.target.closest('[data-v]')) p.remove(); });
+  }
   function kapat(geri) {
-    if (!d) return; kaydet(1);
+    if (!d) return; if (kirli) kaydet(1);
     var x = d; d = null; x.classList.remove('ac'); x.classList.add('kapan'); setTimeout(function () { x.remove(); }, 220);
     document.removeEventListener('keydown', tus);
     var p = x.querySelector('.zm-p'); if (p) p.remove();
@@ -123,6 +138,8 @@
   addEventListener('popstate', function (e) { if (d && gecmis) { gecmis = false; e.stopImmediatePropagation(); var p = d.querySelector('.zm-p'); if (p) p.remove(); kapat(true); } }, true);
   function ac() {
     if (d) return;
+    /* Başka sayfada ya da hesap eşitlemesiyle değişmiş olabilir: her açılışta kayıttan okunur */
+    if (!kirli) { var v = oku(); if (v) { S = v; duzelt(); } }
     if (!document.getElementById('zm-css')) { var s = document.createElement('style'); s.id = 'zm-css'; s.textContent = CSS; document.head.appendChild(s); }
     d = document.createElement('div'); d.id = 'zm'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Zikirmatik');
     d.innerHTML = '<div class="zm-u"><button class="zm-b" data-a="geri" aria-label="Geri">' + IK.geri + '</button><b>Zikirmatik</b><button class="zm-b" data-a="geriAl" aria-label="Bir eksilt" title="Bir eksilt">' + IK.geriAl + '</button></div>' +
@@ -142,22 +159,23 @@
     D.addEventListener('click', function (e) { if (e.detail === 0) say(); });
     d.querySelector('.zm-c').addEventListener('click', function (e) {
       var b = e.target.closest('[data-z]'); if (!b) return; var i = +b.dataset.z;
-      if (i !== S.z) { S.z = i; S.n = 0; S.tur = 0; if (Z[i][2]) S.h = Z[i][2]; kaydet(1); ciz(); }
+      if (i !== S.z) { S.z = i; kaydet(1); ciz(); }
     });
     d.querySelector('.zm-u').addEventListener('click', function (e) {
       var b = e.target.closest('[data-a]'); if (!b) return;
       if (b.dataset.a === 'geri') kapat();
-      else if (b.dataset.a === 'geriAl' && S.n > 0) { S.n--; S.top = Math.max(0, S.top - 1); var g = bugun(); S.gun[g] = Math.max(0, (S.gun[g] || 0) - 1); sayi(); kaydet(); }
+      else if (b.dataset.a === 'geriAl' && kz().n > 0) { kz().n--; S.top = Math.max(0, S.top - 1); var g = bugun(); S.gun[g] = Math.max(0, (S.gun[g] || 0) - 1); sayi(); kaydet(); }
     });
     d.querySelector('.zm-a').addEventListener('click', function (e) {
       var b = e.target.closest('[data-a]'); if (!b) return; var a = b.dataset.a;
-      if (a === 'sif') { if (S.n || S.tur) { S.n = 0; S.tur = 0; kaydet(1); sayi(); } }
+      if (a === 'sif') { if (kz().n) panelSifirla(); }
       else if (a === 'hed') panelHedef();
       else if (a === 'tit') { S.tit = S.tit ? 0 : 1; if (S.tit) titre(30); kaydet(1); ciz(); }
       else if (a === 'ses') { S.ses = S.ses ? 0 : 1; if (S.ses) tik(0); kaydet(1); ciz(); }
     });
     ciz();
   }
-  addEventListener('pagehide', function () { kaydet(1); });
+  addEventListener('pagehide', function () { if (kirli) kaydet(1); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden && kirli) kaydet(1); });
   window.Zikirmatik = { ac: ac, kapat: kapat };
 })();
