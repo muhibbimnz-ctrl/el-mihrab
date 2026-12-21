@@ -4,7 +4,7 @@
    - Hile sınırı: aynı gün en çok 10 ünite sayılır; çalışma günü, bir çalışma sayfasında 2 dakika kalınca sayılır.
    - Katılım isteğe bağlıdır: takma ad ("yarisma.ad") seçen ve Google ile giriş yapmış kullanıcının puanı
      Firestore "siralama/{uid}" belgesine yazılır (firestore.rules). Ad ve puandan başka bir şey gönderilmez.
-   - Bu dosyayı içeren çalışma sayfaları: dil üniteleri, Kadem, YDS sayfaları, Dirâset. yarisma.html de kullanır. */
+   - Bu dosyayı içeren çalışma sayfaları: dil üniteleri, Kadem, YDS sayfaları (Arapça YDS medrese.html'de), Dirâset. yarisma.html de kullanır. */
 (function(){
 'use strict';
 var LS;try{LS=window.localStorage;LS.getItem('x')}catch(e){return}
@@ -21,6 +21,7 @@ function hesapla(){
   var r={};DILLER.forEach(function(x){r[x[0]]=uniteSay(x[1])});
   var o=J('kadem.v1',{})||{},konu=0,den=0;
   Object.keys(o).forEach(function(k){if(/^p\./.test(k)&&o[k]!=null)konu++;else if(/^dn\./.test(k)&&Array.isArray(o[k]))den+=o[k].length});
+  ['medrese.ydsSonlar','fyds.sonlar','eyds.sonlar'].forEach(function(k){var v=J(k,null);if(v&&typeof v==='object')den+=Object.keys(v).length});
   var G=J('yarisma.gunler',[]);r.gun=Array.isArray(G)?G.length:0;r.konu=konu;r.deneme=den;r.kadem=konu+den;
   r.unite=r.ar+r.fa+r.ing+r.os;r.dil=r.unite*P.unite;r.kad=konu*P.konu+den*P.deneme;
   r.puan=r.dil+r.kad+r.gun*P.gun;donem(r);return r}
