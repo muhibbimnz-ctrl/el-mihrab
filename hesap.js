@@ -128,9 +128,10 @@ function hesapSil() {
         return f.au.reauthenticateWithPopup(u, p).then(function () { return f.au.deleteUser(u) });
       });
     }
-    return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)).then(kullaniciSil);
+    return f.fs.deleteDoc(f.fs.doc(f.db, 'siralama', uid)).catch(function () {})
+      .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)) }).then(kullaniciSil);
   }).then(function () {
-    ['hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
+    ['yarisma.ad', 'yarisma.son', 'hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
     U = null; ciz(); bildir('Hesabın ve buluttaki kayıtların silindi. Bu cihazdaki ilerlemen duruyor.');
   }).catch(function (e) {
     if (e && /popup-closed-by-user|cancelled-popup-request/.test(e.code || '')) { bildir('Silme iptal edildi'); return }

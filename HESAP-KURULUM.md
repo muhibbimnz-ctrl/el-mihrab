@@ -79,3 +79,6 @@ Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkke
 ## Vakit kaynağı (kurulum gerekmez)
 - `functions/api/namaz/[[yol]].js` (/api/namaz/vakitler/<ilçe>): Diyanet’in ülke/il/ilçe listeleri ve ilçe vakitleri (ezanvakti.emushaf.net Diyanet aynası; olmazsa namazvakitleri.diyanet.gov.tr). 6 saat önbellek.
 - `functions/api/sapma.js`: kıble pusulası için manyetik sapma (NOAA WMM-2025), 30 gün önbellek.
+
+## Yarışma (21 Aralık 2026)
+`yarisma.html` + `yarisma.js`. Firestore'da `siralama/{uid}` (takma ad, puanlar; tüm zamanlar `puan/dil/kad`, hafta `hf<W>/hfd<W>/hfk<W>`, ay `ay<M>/ayd<M>/ayk<M>`) ve `bildirimler` (uygunsuz ad bildirimleri, yalnız yönetici okur). **Güncel `firestore.rules` Firestore → Kurallar'a yapıştırılıp yayınlanmalı**, yoksa katılım kaydedilemez. Hesap silinince `siralama` kaydı da silinir (`hesap.js`).

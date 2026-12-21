@@ -44,6 +44,37 @@ service cloud.firestore {
       allow read: if girisli() && eposta() == e;
       allow write: if false;
     }
+    // Yarışma: takma ad + puan herkese açık; her kullanıcı yalnız kendi kaydını yazar. Yönetici uygunsuz kaydı silebilir.
+    // Panolar: tüm zamanlar (puan, dil, kad) · bu hafta (hf<W>, hfd<W>, hfk<W>) · bu ay (ay<M>, ayd<M>, ayk<M>).
+    // W: Türkiye saatiyle pazartesi başlayan hafta numarası, M: yıl*100+ay. Yalnız içinde bulunulan dönemin alanları yazılabilir.
+    function haftaK() { return string(int((request.time.toMillis() + 10800000 - 345600000) / 604800000)) }
+    function ayK() { let t = request.time + duration.value(3, 'h'); return string(t.year() * 100 + t.month()) }
+    function sayiAlan(d, k, ust) { return d[k] is int && d[k] >= 0 && d[k] <= ust }
+    function yarismaKaydi(d) {
+      let h = haftaK(); let a = ayK();
+      return d.keys().hasOnly(['ad', 'puan', 'dil', 'kad', 'ar', 'fa', 'ing', 'os', 'kadem', 'gun', 'guncel',
+                               'hf' + h, 'hfd' + h, 'hfk' + h, 'ay' + a, 'ayd' + a, 'ayk' + a])
+        && d.keys().hasAll(['ad', 'puan', 'dil', 'kad', 'guncel', 'hf' + h, 'ay' + a])
+        && d.ad is string && d.ad.size() >= 2 && d.ad.size() <= 20
+        && sayiAlan(d, 'puan', 2000000) && sayiAlan(d, 'dil', d.puan) && sayiAlan(d, 'kad', d.puan)
+        && sayiAlan(d, 'hf' + h, d.puan) && sayiAlan(d, 'ay' + a, d.puan)
+        && d.get('hfd' + h, 0) is int && d.get('hfk' + h, 0) is int && d.get('ayd' + a, 0) is int && d.get('ayk' + a, 0) is int
+        && d.get('hfd' + h, 0) <= d['hf' + h] && d.get('hfk' + h, 0) <= d['hf' + h]
+        && d.get('ayd' + a, 0) <= d['ay' + a] && d.get('ayk' + a, 0) <= d['ay' + a]
+        && d.guncel == request.time;
+    }
+    match /siralama/{uid} {
+      allow read: if true;
+      allow delete: if (request.auth != null && request.auth.uid == uid) || yonetici();
+      allow create, update: if request.auth != null && request.auth.uid == uid && yarismaKaydi(request.resource.data)
+        && (resource == null || request.resource.data.puan - resource.data.puan <= 3000);
+    }
+    // Uygunsuz ad bildirimleri: giriş yapan bildirir, yalnız yönetici okur
+    match /bildirimler/{id} {
+      allow create: if request.auth != null && request.resource.data.bildiren == request.auth.uid
+        && request.resource.data.keys().hasOnly(['hedef', 'ad', 'bildiren', 'zaman']) && request.resource.data.zaman == request.time;
+      allow read, delete: if yonetici();
+    }
     match /{document=**} { allow read, write: if false; }
   }
 }
