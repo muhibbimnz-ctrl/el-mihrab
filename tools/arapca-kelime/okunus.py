@@ -79,6 +79,7 @@ def son(y):
     m=re.search('[aiu]h([ui])$',y)
     return y[:-1]+UZ[m.group(1)] if m else y
 def okunus(t):
+    t=t.replace('\u0640','')
     o='';once=False;buyuk=True
     for tok in re.findall(r'[\u0621-\u0652\u0670]+|[^\u0621-\u0652\u0670]+',t):
         if re.match('[\u0621-\u0652]',tok):

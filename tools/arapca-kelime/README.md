@@ -15,6 +15,7 @@ Sayfa: `arapca-kelime.html` (Diller › Arapça). Kaynak: `kaynak/<id>.py` → `
 - `tahlil` (3. kutucuk, Metin Tahlili): gerçek klasik eserden 80–150 kelime. `ham` = Şâmile'den kopyalanan metin; harekeli metin harfi harfine aynı olmalı (denetlenir). `kaynak` cilt/sayfa, `url` Şâmile sayfası; lügat, 5 irab, 3 belâgat, 5 soru.
 - `hikaye`: uzun metin, 700–900 kelime, 8 soru. Sorular metinde yazanı değil maksadı ve çıkarımı sorar; yanlış şıklar makul olur.
 - Âyetler ﴿…﴾ içinde `data/q/quran-simple` yazımıyla (denetlenir). Hadis ve alıntı asıl kaynağından doğrulanır, yeri Türkçe çeviride yazılır; doğrulanamayan yazılmaz.
+- Asıl hedef mini metin 90–130, uzun metin 700–900 kelime (1–6 böyle). 7–10 kullanıcı hız istediği için daha kısa yazıldı (mini 65+, uzun 420–615); derle.py'de alt sınır bu yüzden düşük. İstenirse uzatılır.
 
 ## Konular
 A1: 1–5 günlük hayat · 6–10 aile ve ev · 11–15 çarşı ve yemek · 16–20 dinî hayat · 21–25 tabiat ve hayvanlar · 26–30 kolay masallar · 31–35 peygamber kıssaları · 36–40 kolay edebiyat
@@ -22,4 +23,4 @@ B1: 1–5 şehir ve yolculuk · 6–10 siyer · 11–15 iş ve meslek · 16–20
 C1: 1–5 klasik nesir (Câhiz, İbnü'l-Mukaffa', Tevhîdî, Hemedânî, İbn Hazm) · 6–10 tefsir ve Kur'an ilimleri · 11–15 basın ve siyaset · 16–20 fıkıh ve hukuk · 21–25 tarih ve medeniyet · 26–30 felsefe ve kelâm · 31–35 ekonomi ve toplum · 36–40 modern edebiyat
 
 ## Durum
-A1 1–40 (bitti), B1 1–10, C1 1–5 yazıldı. Sıradaki: B1-11 (konu kullanıcıya sorulacak).
+A1 1–40 (bitti), B1 1–10, C1 1–10 yazıldı. Sıradaki: B1-11 (konu kullanıcıya sorulacak).

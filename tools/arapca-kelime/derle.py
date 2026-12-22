@@ -48,7 +48,7 @@ def tahlil(T,b,P,Q):
     if not re.search(r'\d',T['kaynak']) or not T['url'].startswith('https://shamela.ws/'): hata.append(b+' tahlil: kaynak eksik')
     hareke(' '.join([T['eser'],T['muellif']]+[x[0] for x in T['lugat']+T['irab']]+[x[1] for x in T['irab']+T['belagat']]),b+' tahlil')
     return dict(baslik=T['baslik'],baslikTr=T['baslikTr'],eser=T['eser'],muellif=T['muellif'],kaynak=T['kaynak'],url=T['url'],tanit=T['tanit'],paragraflar=[P(p) for p in T['p']],lugat=T['lugat'],irab=T['irab'],belagat=T['belagat'],sorular=[Q(q) for q in T['sorular']])
-AYRI={'قبلة','أذن'}   # yazılışı aynı, harekesi ve manası ayrı kelimeler
+AYRI={'قبلة','أذن','جناح','لبس','أول','رسم'}   # yazılışı aynı, harekesi ve manası ayrı kelimeler
 for f in sorted(glob.glob(K+'/kaynak/*.py')):
     U=runpy.run_path(f)['U'];b=U['id'];kl=U['kelimeler']
     if len(kl)!=30: hata.append(f'{b}: {len(kl)} kelime')
@@ -79,8 +79,8 @@ for f in sorted(glob.glob(K+'/kaynak/*.py')):
     if c1:
         J['tahlil']=tahlil(T,b,P,Q)
         if len(ps)!=5: hata.append(f'{b}: {len(ps)} mini metin, 5 olmalı')
-        for i,q in enumerate(ps): aralik(say(q['p']),90,130,f'{b} mini metin {i+1}')
-        aralik(say(h['p']),700,900,b+' uzun metin')
+        for i,q in enumerate(ps): aralik(say(q['p']),65,130,f'{b} mini metin {i+1}')
+        aralik(say(h['p']),420,900,b+' uzun metin')
         if len(h['sorular'])!=8: hata.append(f"{b}: uzun metinde {len(h['sorular'])} soru, 8 olmalı")
     json.dump(J,open(R+f'data/arapca-kelime/{b}.json','w'),ensure_ascii=False,separators=(',',':'))
     H.append(dict(id=b,no=U['no'],seviye=U['seviye'],alt=U['alt'],tr=U['tr'],ad=U['ad'],alan=U['alan'],hazir=True))

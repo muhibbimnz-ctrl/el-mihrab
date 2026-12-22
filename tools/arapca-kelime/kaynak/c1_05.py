@@ -1,6 +1,6 @@
 U=dict(id='c1-05',no=5,seviye='C1',alt='C1',alan='Klasik nesir',ad='طَرْدُ الهَمِّ',tr='Herkesin Aradığı Şey: İbn Hazm')
 U['kelimeler']=[
-('هَمٌّ','isim','هُمُومٌ','keder, tasa','Gece yastığa baş koyunca gelen misafir.','نَامَ وَالهَمُّ جَالِسٌ عِنْدَ رَأْسِهِ.','Uyudu, tasa başucunda oturuyordu.','هم هما همه هموم همومه'),
+('هَمٌّ','isim','هُمُومٌ','keder, tasa','Gece yastığa baş koyunca gelen misafir.','نَامَ وَالهَمُّ جَالِسٌ عِنْدَ رَأْسِهِ.','Uyudu, tasa başucunda oturuyordu.','الهم هموم همومه الهموم'),
 ('هَاجِسٌ','isim','هَوَاجِسُ','kuruntu, zihni kurcalayan düşünce','Kovdukça geri gelen iç sesi.','تَحَوَّلَ الخَوْفُ مِنَ المَرَضِ إِلَى هَاجِسٍ.','Hastalık korkusu kuruntuya dönüştü.','هاجس هاجسا هواجس'),
 ('غَايَةٌ','isim','غَايَاتٌ','gaye, son nokta','Yolun varmak istediği yer.','المَالُ وَسِيلَةٌ لَا غَايَةٌ.','Mal vasıtadır, gaye değil.','غاية غايت غايات'),
 ('لَذَّةٌ','isim','لَذَّاتٌ','lezzet, haz','Arzu edilene kavuşunca duyulan.','لِلْفَهْمِ لَذَّةٌ لَا يَعْرِفُهَا الكَسُولُ.','Anlamanın, tembelin bilmediği bir lezzeti vardır.','لذة لذت لذات اللذات'),
