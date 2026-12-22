@@ -158,7 +158,7 @@ Bir ünite: `python3 tools/arapca/a1_01.py && tools/arapca/yayin.sh "Selîka A1 
 ## Yeni C1 (2026-12-22 kararı)
 - **Eski C1 (YDS, 24 ünite) C2 oldu.** Betikler `c2_NN.py`, veri `c2-NN.json`. Yukarıdaki notlarda «C1 (YDS)» geçen her yer artık C2'dir. Sayfa, kullanıcıdaki ilerlemeyi bir kez taşır (`S.ydsC2`).
 - **Yeni C1 = eski C2 listesindeki 24 edebî konu** (`harita.py`). Kullanıcı: «Konular zaten yazılmış ona göre yaz, yeni konu şey yapma.» Yeni konu önerme.
-- **Durum: C1 1–16 yazıldı. SIRADAKİ: C1-17 Akademik Sunum … 24 Büyük Final.**
+- **Durum: C1 1–20 yazıldı. SIRADAKİ: C1-21 Üslup Bilimi … 24 Büyük Final.**
 - Biçim: `tools/arapca/kaynak/c1-NN.txt` (kısa metin) → `python3 tools/arapca/kisa.py c1-NN`. Biçim açıklaması kisa.py başında. Metin içinde `/` ve `|` kullanma.
 - Ölçü: ana metin 500–750, okuma ≥170 kelime. Taslak 8×50'de kalıp 410–440 çıkıyor: her paragrafı 65 kelime yaz. Eksik kalırsa `tools/arapca/ekle.py` (paragrafNo|Arapça|Türkçe) ile cümle ekle.
 - Kullanılan ana metinler: 1 Dimne'nin yargılanması · 2 Balıkçı ve İfrit · 3 Mu'temid–İ'timâd «çamur günü» · 4 Maarrî Bağdat'ta · 5 Ümmü Yûsuf'un kalburu (NY 1920) · 6 kamp, anahtar, boş satır · 7 tefrika ve sağır ütücü · 8 Makāme Madîriyye uyarlaması · 9 Taberî'nin öğrencisi Bişr ve kuşatma · 10 İdrîsî'nin gümüş diski · 11 İbnü'l-Heysem'in karanlık evi · 12 Hızır Bey ve misafir âlim.
