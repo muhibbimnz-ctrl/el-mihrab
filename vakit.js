@@ -64,6 +64,9 @@
   }
 
   /* ---------- Konum ---------- */
+  /* İlk açılışta konum sorulmaz: İstanbul (Diyanet ilçe kodu 9541) ile başlar, kullanıcı isterse değiştirir. vars:1 = kullanıcının
+     seçmediği varsayılan; hesapla eşitlenmez, kıble sayfası bunu konum saymaz. Seçim yapılınca (konumKaydet) kayıt yenilenir. */
+  if (!LS.get('mihrab.loc', null)) LS.set('mihrab.loc', { k: 'd9541', ilce: '9541', sehir: '539', ulke: '2', name: 'İstanbul', il: 'İstanbul', ilceAd: 'İstanbul', ulkeAd: 'Türkiye', vars: 1 });
   function konum() { return LS.get('mihrab.loc', null) }
   function diyanetMi(l) { return !!(l && l.ilce) }
   /* Koordinattan yer adı: önce OpenStreetMap (Nominatim), cevap gelmezse BigDataCloud */

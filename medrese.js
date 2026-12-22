@@ -352,6 +352,7 @@ function home(){
   const k = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk" lang="ar">${ar}</span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
   V.innerHTML = bar('Medrese') + `<div class="wrap md-ana">
    <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Medrese usûlüyle sarf ve nahiv, kelime kelime Kur’an ve Arapça. Oku, anla, tekrar et.</p></div>
+   <a href="yarisma.html?pano=med" style="display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px 14px;background:#fff;border:1px solid #E6DFCF;border-left:3px solid #B8913F;border-radius:12px;text-decoration:none;color:#22262c"><span style="flex:1;min-width:0"><b style="display:block;font-size:15px;color:#1F4A3A">Yarışma</b><small style="color:#7b7466;font-size:12.5px">Medrese sıralaması · haftalık, aylık, tüm zamanlar</small></span><span style="color:#B8913F;font-size:20px">›</span></a>
    <div class="md-gun">
     <a href="#/tekrar" class="${due ? 'var' : ''}"><b>${due}</b><span>Bugünün tekrarı</span></a>
     <a href="#/yanlislar"><b>${wr}</b><span>Yanlışlarım</span></a>

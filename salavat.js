@@ -16,6 +16,12 @@
  if(!document.getElementById('home'))return;
  /* Ezan vakti ekranından bir bölüm açıldıysa (DON işareti) geri dönülünce bu ekran yeniden açılır:
     uygulama içi bölümlerde ana sayfa görününce, ayrı sayfalarda (kıble, kaza…) index.html yeniden yüklenince */
+ /* Bilgisayarda (fare ile kullanılan, dokunmatik olmayan cihaz) bu ekran hiç açılmaz; doğrudan ana sayfa (eski hâli) gelir.
+    Telefon ve tablette (iPad dâhil) her açılışta görünmeye devam eder. */
+ var MAS=(function(){try{var u=navigator.userAgent||'';if(/Android|iPhone|iPad|iPod|Mobi|Tablet|Silk|Kindle|PlayBook|BlackBerry|Opera Mini|IEMobile/i.test(u))return false;
+  if(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)return false;return matchMedia('(pointer:fine)').matches&&matchMedia('(hover:hover)').matches}catch(e){return false}})();
+ window.mihrabMasaustu=MAS;
+ if(MAS){try{sessionStorage.removeItem('mihrab.slvDon')}catch(e){}return}
  var DON='mihrab.slvDon',ilk=false;
  try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash){sessionStorage.removeItem(DON);ilk=true}}
   else if(!(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))){var r=document.referrer;if(!(r&&r.indexOf(location.origin)===0))ilk=true}
@@ -186,7 +192,7 @@
   var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);
   var d=document.createElement('div');d.id='slv';d.setAttribute('role','dialog');d.setAttribute('aria-label','Ezan vakti');
   var n=new Date(),D0=durum();
-  var yer=loc?(loc.ilce||loc.name||'')+(loc.sehir&&loc.sehir!==loc.ilce?', '+loc.sehir:''):'',kisa=loc?(loc.ilce||loc.sehir||loc.name||''):'';
+  var yer=loc?loc.name||'':'',kisa=loc?(loc.ilce||loc.sehir||loc.name||''):'';
   d.innerHTML='<div class="e-kf"></div><div class="e-ic">'+
    '<div class="e-ust"><div class="e-ub"><button type="button" class="e-ay" aria-label="Namaz vakti ayarları: şehir, dakika düzeltmesi, ezan bildirimi"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.3"/><circle cx="9" cy="17" r="2.3"/></svg></i>Ayarlar</button>'+
     '<div class="e-kem"><img src="icon-192.png" alt="" width="38" height="38"><b class="e-sr">el-Mihrâb</b></div>'+
@@ -211,6 +217,9 @@
   function konum(){pencere(function(){vkKonumSec()})}
   function ayar(){pencere(function(){vkAyarlar()})}
   function ciz(){if(d.style.display==='none')return;var D=durum();
+   var yb=d.querySelector('.e-sc b'),ya=loc&&loc.name||'Konumunu seç';if(yb.textContent!==ya)yb.textContent=ya;
+   if(!D&&loc&&loc.ilce){hi.innerHTML='<div class="e-ht"><div><div class="e-nl">Ezan vakti</div><div class="e-nn"><b class="e-sr">'+esc(loc.name||'')+'</b></div></div></div><div class="e-cd"><small>'+(navigator.onLine===false?'Vakitler internet gelince indirilecek.':'Vakitler yükleniyor…')+'</small></div>';
+    nf.style.display='none';pl.style.display='none';sonI=-1;loc=J('mihrab.loc');st=J('mihrab.pt2');return}
    if(!D){hi.innerHTML='<div class="e-ht"><div><div class="e-nl">Ezan vakti</div><div class="e-nn"><b class="e-sr">Konumunu seç</b></div></div></div>'+
      '<div class="e-cd"><small>Vakitlerin burada görünmesi için bir kez şehrini seç.</small></div><button class="e-kon" type="button">Şehrimi seç</button>';
     hi.querySelector('.e-kon').onclick=konum;nf.style.display='none';pl.style.display='none';sonI=-1;loc=J('mihrab.loc');st=J('mihrab.pt2');return}

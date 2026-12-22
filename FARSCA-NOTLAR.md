@@ -12,10 +12,10 @@ Yeni bir sohbette Farsça ünite yazmaya devam etmek için önce bu dosyayı oku
 
 ## Sıra (kullanıcının isteği)
 **Önce B1 yazılacak:** b1-01'den b1-24'e. Sonra B2, B2+, C1, C2 ve en son Elifbâ, A1 (a1-02'den itibaren) ve A2.
-Hazır olan: A1, A2, B1, B2, B2+ ve C1 1–16.
-**Kaldığım yer:** sıradaki ünite **c1-17 (C1 · Radyo-TV / رادیو و تلویزیون)**.
+Hazır olan: A1, A2, B1, B2, B2+, C1 (1–24) ve C2 (YDS, 1–24).
+**Kaldığım yer:** Farsça serisi tamam; eksik ünite yok.
 
-**2026-12-16: C2 = YDS hazırlık serisi** (kullanıcı isteği; Arapça C1'in aynısı). Notları ve kuralları: `tools/yds-ders/README.md`. C1-17…24 hâlâ yazılmadı.
+**2026-12-16: C2 = YDS hazırlık serisi** (kullanıcı isteği; Arapça C1'in aynısı). Notları ve kuralları: `tools/yds-ders/README.md`. C1-17…24 de 2026-12-16'da yazıldı.
 
 ## Her ünitede olması gerekenler (denetim bunları zorunlu tutar)
 - Giriş: en az 5 cümle `[farsça, okunuş, türkçe]`.
@@ -142,6 +142,14 @@ Bir ünite eklemek için: `python3 tools/farsca/b1_01.py && tools/farsca/yayin.s
 - 2026-12-07: c1-14 Farsça Hadis Şerhi: hasrın Farsçası (فقط/جز…نیست/همانا), متفق علیه, تخریج, به روایتی دیگر; hadis «إنما الأعمال بالنيات…» Ömer b. Hattâb, Buhârî 1 (54, 6953 «بالنية»), Müslim 1907 (dorar.net, hadeethenc 4560); TDV İA Şihâbü'l-ahbâr (Kudâî ö. 454, 897 hadis/1200 cümle, isnadsız, Farsça şerhler, Osmanlı kırk hadis/levha/kitabe kaynağı). Sosyal medya cümlesi kurgu, hüküm verilmedi.
 - 2026-12-07: c1-15 Çağdaş Düşünce: kelime türetme (‑زدگی, ‑گرایی, پسا‑, ‑ی), dengeli aktarma (به باور…, منتقدان می‌گویند, در مقابل); kaynak: Wikipedia Gharbzadegi + Jalal Al-e Ahmad, Language Log (Ferdîd 1940'lar, Âl-i Ahmed 1962, şarkzedegî 2015), Saffari 2022 (Asia Review), encyclopedia.com (ماشین‌زدگی). Taraf tutulmadı; senzedegî bağlantısı «tahmin» olarak verildi.
 - 2026-12-07: c1-16 Başyazı: retorik (پرسش این است که, پرسش بلاغی, نه تنها…بلکه, از یک سو…از سوی دیگر, kesinlik ölçeği بی‌شک/به نظر می‌رسد/شاید, باری, kurumsal ما); olgusal bilgi yok, kütüphane hikâyesi kurgu.
+- 2026-12-16: c1-17 Radyo ve Televizyon: yayın dili (شنوندگان عزیز، بخش خبری، گزارشگر، پخش زنده); kurgu yayın, olgusal bilgi yok.
+- 2026-12-16: c1-18 Edebî Eleştiri: eleştiri terimleri ve dengeli değerlendirme; kurgu atölye.
+- 2026-12-16: c1-19 Çeviri (Farsçadan Türkçeye): anlam/biçim dengesi, deyim aktarma; örnekler bizim.
+- 2026-12-16: c1-20 Çeviri (Türkçeden Farsçaya): resmî/gündelik dil farkı, Türkçe deyimlerin karşılığı; örnekler bizim.
+- 2026-12-16: c1-21 Derî ve Tacikçe: Tacikçe 1928'e kadar Arap, sonra Latin, ~1940'tan beri Kiril alfabesi (Wikipedia Tajik alphabet); Derîde و «w» okunur (Wikipedia Iranian Persian). Kelime farkları genel örnek.
+- 2026-12-16: c1-22 Osmanlı'da Farsça: Tuhfe-i Şâhidî (Şâhidî 1470–1550, Mesnevî için manzum sözlük; TDV İA Şâhidî İbrâhim), Mütercim Âsım'ın Burhân-ı Kātı' tercümesi III. Selim'e sunuldu (TDV İA Burhân-ı Kātı').
+- 2026-12-16: c1-23 Hitabet: hitap ve geçiş kalıpları; Tâhâ 25–28, 44; «الدين النصيحة» Müslim 55. Hutbe hikâyesi kurgu.
+- 2026-12-16: c1-24 İleri Tekrar: tez savunması (C1 dil kalıplarının tekrarı); kurgu.
 
 ## Yazarken dikkat
 - Okuma metni ilk taslakta ~180 kelime çıkıyor; 230 hedefle yaz. Hikâyeyi ~480 hedefle.

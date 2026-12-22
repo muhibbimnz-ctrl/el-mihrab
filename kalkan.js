@@ -122,6 +122,48 @@
       ici=true;b.click();setTimeout(function(){ici=false},600)}catch(x){ici=false}});
   }}catch(e){}
 
+  /* 10) Donma önleyici (bütün sayfalar).
+     - Telefon takılırsa (ekran 2 sn'den uzun donarsa ya da kısa sürede çok uzun iş birikirse) "hafif mod" kendiliğinden açılır:
+       animasyon, geçiş efekti, gölge bulanıklığı ve yumuşak kaydırma kapanır; sayfa aynı kalır, yalnız daha az yorar.
+       Hafızası 2 GB ve altı olan telefonlarda baştan açıktır. Kendiliğinden açılan hafif mod 7 gün sonra yeniden denenir.
+       Elle: mihrabHafif(true) açar, mihrabHafif(false) kapatır (seçim saklanır), mihrabHafif('oto') otomatiğe döner.
+     - Sayfa arka plandayken (başka uygulamaya geçilince) animasyonlar durdurulur; ses ve vakit sayaçlarına dokunulmaz.
+     - Resimler ekrana gelince yüklenir ve ana iş parçacığını kilitlemeden çözülür. */
+  try{
+    var DE=document.documentElement,HK='mihrab.hafif';
+    var hs=document.createElement('style');
+    hs.textContent='html.mh-hafif *,html.mh-hafif *::before,html.mh-hafif *::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important;scroll-behavior:auto!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}'+
+      'html.mh-hafif *{text-shadow:none!important}html.mh-gizli *,html.mh-gizli *::before,html.mh-gizli *::after{animation-play-state:paused!important}';
+    (document.head||DE).appendChild(hs);
+    var hOku=function(){try{return JSON.parse(W.localStorage.getItem(HK)||'null')}catch(e){return null}};
+    var hYaz=function(v){try{if(v==null)W.localStorage.removeItem(HK);else W.localStorage.setItem(HK,JSON.stringify(v))}catch(e){}};
+    var hAc=function(a){try{DE.classList.toggle('mh-hafif',!!a)}catch(e){}};
+    var hv=hOku();
+    if(hv&&hv.m==='oto'&&Date.now()-(hv.t||0)>7*864e5){hv=null;hYaz(null)}
+    var dusuk=false;try{dusuk=(navigator.deviceMemory&&navigator.deviceMemory<=2)||(navigator.connection&&navigator.connection.saveData)}catch(e){}
+    hAc(hv?hv.m!=='kapali':dusuk);
+    W.mihrabHafif=function(v){if(v==='oto'){hYaz(null);hAc(dusuk);return}hYaz({m:v?'acik':'kapali',t:Date.now()});hAc(!!v)};
+    /* otomatik açılma: yalnız kullanıcı kendisi kapatmadıysa */
+    var otoAc=function(neden){try{if(DE.classList.contains('mh-hafif'))return;var x=hOku();if(x&&x.m==='kapali')return;
+      hYaz({m:'oto',t:Date.now(),n:neden});hAc(true)}catch(e){}};
+    /* a) Kalp atışı: sayfa görünürken saniyede bir; arada 2,5 sn'den uzun boşluk = ekran dondu */
+    var son=Date.now(),donma=0,gor=!document.hidden;
+    setInterval(function(){var n=Date.now();if(gor&&!document.hidden&&n-son>2500){donma++;if(donma>=2)otoAc('donma')}son=n},1000);
+    /* b) Uzun işler: 20 sn içinde toplam 3 sn'yi geçerse */
+    try{if(W.PerformanceObserver&&PerformanceObserver.supportedEntryTypes&&PerformanceObserver.supportedEntryTypes.indexOf('longtask')>=0){
+      var uz=[];new PerformanceObserver(function(l){try{var n=performance.now();l.getEntries().forEach(function(x){uz.push([x.startTime,x.duration])});
+        uz=uz.filter(function(x){return n-x[0]<20000});var top=0;uz.forEach(function(x){top+=x[1]});
+        if(top>3000&&performance.now()>4000)otoAc('uzun-is')}catch(e){}}).observe({type:'longtask',buffered:false})}}catch(e){}
+    /* c) Arka planda animasyonlar durur */
+    document.addEventListener('visibilitychange',function(){try{gor=!document.hidden;son=Date.now();DE.classList.toggle('mh-gizli',document.hidden)}catch(e){}});
+    W.addEventListener('pageshow',function(){son=Date.now();gor=!document.hidden;DE.classList.remove('mh-gizli')});
+    /* d) Resimler: ekrandan uzaktakiler sonradan yüklenir, hepsi arka planda çözülür (tek geçiş, gözlemci yok) */
+    var resim=function(){try{var h=(W.innerHeight||800)*1.5;[].forEach.call(document.images,function(i){
+      if(!i.hasAttribute('decoding'))i.decoding='async';
+      if(!i.hasAttribute('loading')&&!i.complete){var r=i.getBoundingClientRect();if(r.top>h)i.loading='lazy'}})}catch(e){}};
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',resim);else resim();
+  }catch(e){}
+
   /* 7) Uygulamanın bir bölümünü açan kişi, ana sayfaya dönünce tanıtım sayfasına yönlendirilmez */
   try{if(!/\/(index(\.html)?)?$/.test(location.pathname)&&!/tanitim/.test(location.pathname))W.localStorage.setItem('mihrab.tanitim','1')}catch(e){}
 

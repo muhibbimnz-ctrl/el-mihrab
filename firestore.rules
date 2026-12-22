@@ -44,6 +44,42 @@ service cloud.firestore {
       allow read: if girisli() && eposta() == e;
       allow write: if false;
     }
+    // Yarışma: takma ad + puan herkese açık; her kullanıcı yalnız kendi kaydını yazar. Yönetici uygunsuz kaydı silebilir.
+    // Panolar: puan (genel), kur (Kur'an), kit (kitap), dil, med (Medrese), iht (İhtisas), kad (Kadem · YDS).
+    // Hafta: hf<k><W>, ay: ay<k><M> (k: genel için boş, q t d m i k). W: Türkiye saatiyle pazartesi başlayan hafta numarası, M: yıl*100+ay.
+    function haftaK() { return string(int((request.time.toMillis() + 10800000 - 345600000) / 604800000)) }
+    function ayK() { let t = request.time + duration.value(3, 'h'); return string(t.year() * 100 + t.month()) }
+    function sayiAlan(d, k, ust) { return d[k] is int && d[k] >= 0 && d[k] <= ust }
+    function donemAlan(d, on, s) {
+      return sayiAlan(d, on + s, d.puan) && sayiAlan(d, on + 'q' + s, d[on + s]) && sayiAlan(d, on + 't' + s, d[on + s])
+        && sayiAlan(d, on + 'd' + s, d[on + s]) && sayiAlan(d, on + 'm' + s, d[on + s])
+        && sayiAlan(d, on + 'i' + s, d[on + s]) && sayiAlan(d, on + 'k' + s, d[on + s]);
+    }
+    function yarismaKaydi(d) {
+      let h = haftaK(); let a = ayK();
+      return d.keys().hasOnly(['ad', 'guncel', 'unite', 'kadem', 'gun', 'puan', 'kur', 'kit', 'dil', 'med', 'iht', 'kad',
+                               'hf' + h, 'hfq' + h, 'hft' + h, 'hfd' + h, 'hfm' + h, 'hfi' + h, 'hfk' + h,
+                               'ay' + a, 'ayq' + a, 'ayt' + a, 'ayd' + a, 'aym' + a, 'ayi' + a, 'ayk' + a])
+        && d.ad is string && d.ad.size() >= 2 && d.ad.size() <= 20
+        && sayiAlan(d, 'puan', 3000000)
+        && sayiAlan(d, 'kur', d.puan) && sayiAlan(d, 'kit', d.puan) && sayiAlan(d, 'dil', d.puan)
+        && sayiAlan(d, 'med', d.puan) && sayiAlan(d, 'iht', d.puan) && sayiAlan(d, 'kad', d.puan)
+        && sayiAlan(d, 'unite', 100000) && sayiAlan(d, 'kadem', 100000) && sayiAlan(d, 'gun', 100000)
+        && donemAlan(d, 'hf', h) && donemAlan(d, 'ay', a)
+        && d.guncel == request.time;
+    }
+    match /siralama/{uid} {
+      allow read: if true;
+      allow delete: if (request.auth != null && request.auth.uid == uid) || yonetici();
+      allow create, update: if request.auth != null && request.auth.uid == uid && yarismaKaydi(request.resource.data)
+        && (resource == null || request.resource.data.puan - resource.data.puan <= 5000);
+    }
+    // Uygunsuz ad bildirimleri: giriş yapan bildirir, yalnız yönetici okur
+    match /bildirimler/{id} {
+      allow create: if request.auth != null && request.resource.data.bildiren == request.auth.uid
+        && request.resource.data.keys().hasOnly(['hedef', 'ad', 'bildiren', 'zaman']) && request.resource.data.zaman == request.time;
+      allow read, delete: if yonetici();
+    }
     match /{document=**} { allow read, write: if false; }
   }
 }

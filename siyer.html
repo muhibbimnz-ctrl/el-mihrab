@@ -48,7 +48,7 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.SIYER_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script>window.SIYER_HAZIR=1;
+<script src="kitap-rafi.js?v=4"></script><script>window.SIYER_HAZIR=1;
 var M=document.getElementById('m'),OL=[],YR={},acik='',HV='10';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function getJ(u){return fetch(u+'?v='+HV,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
@@ -76,7 +76,7 @@ function liste(){sek('B');document.getElementById('ttl').textContent='Siyer-i Ne
     if(bi<0){h+='<div class="lst" style="opacity:.45;cursor:default"><div class="no">'+p[0]+'</div><div class="t"><b>'+esc(p[1])+'</b><small>Yazılıyor</small></div></div>';return}
     var b=KT.bolum[bi],o=ok.indexOf('k'+b.n)>=0;
     h+='<div class="lst" data-i="'+bi+'"><div class="no" style="'+(o?'background:#2f5d4e;color:#fff':'')+'">'+(o?'✓':p[0])+'</div><div class="t"><b>'+esc(b.baslik)+'</b><small>'+esc(b.tarih)+' · '+Math.max(1,Math.round(b.kelime/250))+' sayfa</small></div><div class="a">›</div></div>'});
-  M.innerHTML=h;gunlukKart();[].forEach.call(M.querySelectorAll('.lst[data-i]'),function(d){d.onclick=function(){bolum(+d.getAttribute('data-i'))}});
+  M.innerHTML=h;gunlukKart();if(window.KitapRafi)KitapRafi.koy(M,'siyer');[].forEach.call(M.querySelectorAll('.lst[data-i]'),function(d){d.onclick=function(){bolum(+d.getAttribute('data-i'))}});
   document.getElementById('devam').onclick=function(){bolum(ki>=0?ki:0)};history.replaceState(null,'','#');scrollTo(0,0)}
 function bolum(i){var x=KT.bolum[i],ol=x.olay?OI[x.olay]:null;sek('B');document.getElementById('ttl').textContent=x.baslik;acik='';var ok=okunan().indexOf('k'+x.n)>=0;
   try{localStorage.setItem(KY,x.n)}catch(e){}
@@ -190,4 +190,4 @@ Promise.all([getJ('data/siyer/kitap.json'),getJ('data/siyer/olaylar.json'),getJ(
   if((m=/^#b=(\w+)/.exec(hs))){for(i=0;i<KT.bolum.length;i++)if(KT.bolum[i].n===m[1])return bolum(i)}
   if((m=/^#o=([a-z]+)/.exec(hs))){for(i=0;i<KT.bolum.length;i++)if(KT.bolum[i].olay===m[1])return bolum(i);liste();return}
   if((m=/^#h(?:=([a-z]+))?/.exec(hs)))return harita(m[1]);if(hs==='#secere')return secere();if((m=/^#s(?:=([a-z]+))?$/.exec(hs))){if(m[1]){var ii=-1;return shYukle(function(){SH.sahabe.forEach(function(x,j){if(x.id===m[1])ii=j});ii>=0?sKart(ii):sahabe()})}return sahabe()}liste()}).catch(function(){M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.</p>'});
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=7" defer></script><script src="nasil.js?v=2" data-b="siyer"></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="nasil.js?v=2" data-b="siyer"></script></body></html>

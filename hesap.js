@@ -21,7 +21,7 @@ function ozet(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^=
 /* Yerel değişiklikleri işaretle: her anahtarın son değiştiği an (hesap.zaman) */
 function yerel() {
   var son = J('hesap.son', {}), z = J('hesap.zaman', {}), o = {}, now = Date.now(), k, i;
-  for (i = 0; i < LS.length; i++) { k = LS.key(i); if (k && !HARIC.test(k)) o[k] = LS.getItem(k) }
+  for (i = 0; i < LS.length; i++) { k = LS.key(i); if (k && !HARIC.test(k) && !(k === 'mihrab.loc' && /"vars":1/.test(LS.getItem(k)))) o[k] = LS.getItem(k) }   // varsayılan İstanbul, hesaptaki gerçek konumu ezmesin
   for (k in o) { var h = ozet(o[k]); if (son[k] !== h) { son[k] = h; z[k] = now } }
   for (k in son) if (!(k in o)) { delete son[k]; z[k] = now }          // silinen anahtar: silinme anı tutulur
   Y('hesap.son', son); Y('hesap.zaman', z);
@@ -128,9 +128,10 @@ function hesapSil() {
         return f.au.reauthenticateWithPopup(u, p).then(function () { return f.au.deleteUser(u) });
       });
     }
-    return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)).then(kullaniciSil);
+    return f.fs.deleteDoc(f.fs.doc(f.db, 'siralama', uid)).catch(function () {})
+      .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)) }).then(kullaniciSil);
   }).then(function () {
-    ['hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
+    ['yarisma.ad', 'yarisma.son', 'hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
     U = null; ciz(); bildir('Hesabın ve buluttaki kayıtların silindi. Bu cihazdaki ilerlemen duruyor.');
   }).catch(function (e) {
     if (e && /popup-closed-by-user|cancelled-popup-request/.test(e.code || '')) { bildir('Silme iptal edildi'); return }
@@ -216,7 +217,11 @@ function kur() {
   var ilk = true;
   var karsila = !!document.getElementById('home') && !J('hesap.uid', null) && !J('hesap.karsilandi', 0);
   if (karsila) setTimeout(function dene() { if (window.__salavatAcik) return setTimeout(dene, 1500); if (!U && !document.querySelector('.hs-ov')) { Y('hesap.karsilandi', Date.now()); pencere.ilk = true; pencere() } }, 2200);
-  yukle().then(function (f) {
+  /* Firebase sayfa açılıp ekran çizildikten sonra, telefon boşa çıkınca yüklenir (açılışta takılma olmasın).
+     Kullanıcı bu arada bir şeye basarsa yukle() zaten o anda çağrılır. */
+  function sonra(f) { var g = function () { if (window.requestIdleCallback) requestIdleCallback(f, { timeout: 4000 }); else setTimeout(f, 1200) };
+    if (document.readyState === 'complete') setTimeout(g, 800); else addEventListener('load', function () { setTimeout(g, 800) }, { once: true }) }
+  sonra(function () { yukle().then(function (f) {
     f.au.getRedirectResult(f.auth).catch(function () {});
     f.au.onAuthStateChanged(f.auth, function (u) {
       var onceki = U; U = u || null;
@@ -225,7 +230,7 @@ function kur() {
       else try { LS.removeItem('hesap.uid') } catch (e) {}
       ilk = false; ciz(); bildirOturum();
     });
-  }).catch(function (x) { console.warn('Hesap yüklenemedi', x) });
+  }).catch(function (x) { console.warn('Hesap yüklenemedi', x) }) });
   /* Değişiklik olunca: sayfadan çıkarken ve en geç 2 dakikada bir eşitle */
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && U) esitle('cikis-sayfa') });
   setInterval(function () { if (U && document.visibilityState === 'visible') { var L = yerel(), d = false; for (var k in L.z) if ((L.z[k] || 0) > sonEsit) { d = true; break } if (d) esitle('aralik') } }, 120000);

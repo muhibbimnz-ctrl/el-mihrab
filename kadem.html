@@ -417,7 +417,7 @@ html[data-tema] .adimdugme .btn.ik{font-size:22px;padding:10px}
 .temasec button.on{border-color:var(--vurgu,var(--acc))}
 
 </style>
-<link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=7"></script>
+<link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=8"></script>
 </head>
 <body>
 <div id="top"><a id="geri">Geri</a><b id="bas">Kadem</b><span class="sag"><span id="saat"></span><span data-hesap></span></span></div>
@@ -597,6 +597,7 @@ function liste(){
    if(son){var b=bilg[son.s.id];h+='<a class="km-devam" style="--r:'+e(son.s.renk)+'" href="#s='+e(son.s.id)+'"><span class="et">Kaldığın yer · '+e(son.s.ad)+'</span><b>'+e(son.x.ad)+'</b><span class="cubuk"><i style="width:'+b.yz+'%"></i></span><span class="alt"><span>'+b.biten+' / '+b.k+' konu'+(b.b?' · '+b.b+' tekrar bekliyor':'')+'</span><em>Devam et ›</em></span></a>'}
    var DS=S.filter(function(s){return bilg[s.id].d}).sort(function(a,b){return(b.id==='mbsts')-(a.id==='mbsts')||bilg[b.id].d-bilg[a.id].d});
    if(DS.length)h+='<section class="km-dn"><h2>Denemeler</h2><div class="l">'+DS.map(function(s,i){return'<a class="'+(i?'':'bas')+'" style="--r:'+e(s.renk)+'" href="#s='+e(s.id)+'&t=denemeler">'+e(s.ad)+'<small>'+bilg[s.id].d+' tam deneme</small></a>'}).join('')+'</div></section>';
+   h+='<a href="yarisma.html?pano=kad" style="display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px 14px;background:#fff;border:1px solid #E6DFCF;border-left:3px solid #B8913F;border-radius:12px;text-decoration:none;color:#22262c"><span style="flex:1;min-width:0"><b style="display:block;font-size:15px;color:#1F4A3A">Yarışma</b><small style="color:#7b7466;font-size:12.5px">Kadem · YDS sıralaması · haftalık, aylık, tüm zamanlar</small></span><span style="color:#B8913F;font-size:20px">›</span></a>';
    h+='<div class="km-ara"><input type="search" id="kmAra" placeholder="Sınav ara: müftülük, vaizlik, DHBT…" autocomplete="off" aria-label="Sınav ara"></div>';
    h+='<nav class="km-sek" aria-label="Kategoriler">'+G.map(function(g){return'<a href="#" data-g="'+e(g.id)+'">'+e(g.ad)+'</a>'}).join('')+'</nav>';
    G.forEach(function(g){var SS=S.filter(function(s){return s.grup===g.id});
@@ -1026,4 +1027,4 @@ function ac(){var H=hash();saatGizle();altnav(null);if(H.giris)return giris();if
 addEventListener('hashchange',ac);ac();
 })();
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=7" defer></script><script src="nasil.js?v=2" data-b="kadem"></script><script src="kisayol.js?v=4" data-b="kadem" data-ana="^#?$" defer></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=3" defer></script><script src="nasil.js?v=2" data-b="kadem"></script><script src="kisayol.js?v=4" data-b="kadem" data-ana="^#?$" defer></script></body></html>

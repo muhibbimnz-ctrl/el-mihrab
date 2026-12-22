@@ -136,9 +136,9 @@ function kur(l,ad){if(!l||l.lat==null)return;L=l;Q=kibleAci(l.lat,l.lng);kadran(
 /* Konum: kayıtlı konum hemen; sonra telefonun konumu (önce hızlı/yaklaşık, sonra hassas). Hiçbiri yoksa seçilen ilçenin adından. */
 function konumYaz(c){var l={lat:+c.latitude.toFixed(4),lng:+c.longitude.toFixed(4)};var e=LS.get('mihrab.loc',null);
   if(!e){LS.set('mihrab.loc',{k:'g'+l.lat.toFixed(2)+','+l.lng.toFixed(2),lat:l.lat,lng:l.lng,name:'Konumunuz'})}
-  else if(e.lat==null){e.lat=l.lat;e.lng=l.lng;LS.set('mihrab.loc',e)}
+  else if(e.lat==null&&!e.vars){e.lat=l.lat;e.lng=l.lng;LS.set('mihrab.loc',e)}
   kur(l)}
-function ilceden(){var e=LS.get('mihrab.loc',null);if(!e||e.lat!=null||!e.name)return;
+function ilceden(){var e=LS.get('mihrab.loc',null);if(!e||e.vars||e.lat!=null||!e.name)return;
   fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=&q='+encodeURIComponent(e.name)).then(function(r){return r.json()}).then(function(j){if(j&&j[0]&&Q==null)kur({lat:+(+j[0].lat).toFixed(4),lng:+(+j[0].lon).toFixed(4)},e.name+' (yaklaşık)')}).catch(function(){})}
 function konum(){if(Q==null)$('#yerT').textContent='Konum alınıyor…';
   if(!navigator.geolocation){ilceden();return}

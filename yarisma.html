@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="tr" data-yarisma-sayfa data-hesap-yukle><head>
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1F4A3A">
+<title>Yarışma · el-Mihrâb</title><link rel="icon" href="icon-192.png">
+<style>
+:root{--zemin:#F7F3EA;--kagit:#fff;--yesil:#1F4A3A;--altin:#B8913F;--altin2:#D9BE7E;--cizgi:#E6DFCF;--metin:#22262c;--soluk:#7b7466;--gumus:#8E959F;--bronz:#A8693D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--metin);font:15.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;color:inherit}
+.ust{background:var(--yesil);color:#F3EAD3;padding:14px 16px 16px;padding-top:max(14px,env(safe-area-inset-top));border-bottom:3px solid var(--altin)}
+.ust-s{display:flex;align-items:center;justify-content:space-between;min-height:34px}
+.ust a{color:#E9DDBF;text-decoration:none;font-size:14px}
+.ayar{display:none;width:36px;height:36px;border-radius:10px;border:1px solid rgba(233,221,191,.35);background:rgba(255,255,255,.06);align-items:center;justify-content:center}
+.ayar.var{display:flex}.ayar svg{width:19px;height:19px;stroke:#F3EAD3}
+.ust h1{margin:8px 0 2px;font:600 26px/1.25 Georgia,"Times New Roman",serif;letter-spacing:.2px}
+.ust p{margin:0;font-size:13.5px;color:#D6CBAE}
+.donem{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;border:1px solid rgba(217,190,126,.45);border-radius:10px;overflow:hidden}
+.donem button{background:none;border:0;padding:9px 4px;font-size:14px;font-weight:600;color:#E9DDBF}
+.donem button+button{border-left:1px solid rgba(217,190,126,.3)}
+.donem button.on{background:var(--altin2);color:#1d2a22}
+main{max-width:680px;margin:0 auto;padding:14px 14px 40px}
+.kat{display:flex;gap:6px;overflow-x:auto;padding:2px 14px 8px;margin:0 -14px 4px;scrollbar-width:none}
+.kat::-webkit-scrollbar{display:none}
+.kat button{flex:none;border:1px solid var(--cizgi);background:var(--kagit);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--yesil)}
+.kat button.on{background:var(--yesil);border-color:var(--yesil);color:#F3EAD3}
+.sure{font-size:12.5px;color:var(--soluk);margin:2px 2px 12px}
+.kart{background:var(--kagit);border:1px solid var(--cizgi);border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.ben{border-top:3px solid var(--altin);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center}
+.ben .s{grid-row:1/3;font:700 30px/1 Georgia,serif;color:var(--yesil);min-width:44px;text-align:center}
+.ben .s small{display:block;font:600 10.5px system-ui,sans-serif;color:var(--soluk);letter-spacing:.06em;margin-top:4px}
+.ben .a{font-weight:700;font-size:16.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ben .u{font-size:13px;color:var(--altin);font-weight:600}
+.ben .p{grid-row:1/3;grid-column:3;text-align:right;font:700 24px/1 Georgia,serif;color:var(--yesil)}.ben .p small{display:block;font:500 11.5px system-ui,sans-serif;color:var(--soluk);margin-top:4px}
+.ben .ic{grid-column:1/-1;margin-top:12px;padding-top:10px;border-top:1px solid #F0EADC;font-size:12.5px;color:var(--soluk);display:flex;justify-content:space-between;gap:8px}
+.ben .cb{grid-column:1/-1;height:5px;background:#EFE8D8;border-radius:5px;overflow:hidden;margin-top:6px}.ben .cb i{display:block;height:100%;background:var(--altin)}
+.kursu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+.kursu div{background:var(--kagit);border:1px solid var(--cizgi);border-radius:12px;padding:12px 8px 10px;text-align:center;min-width:0}
+.kursu .r{display:inline-flex;width:28px;height:28px;border-radius:50%;align-items:center;justify-content:center;color:#fff;font:700 14px Georgia,serif;margin-bottom:6px}
+.kursu .r1{background:var(--altin)}.kursu .r2{background:var(--gumus)}.kursu .r3{background:var(--bronz)}
+.kursu .bir{border-color:var(--altin2);background:#FFFCF4}
+.kursu b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kursu .kp{font:700 15px Georgia,serif;color:var(--yesil)}
+.liste{background:var(--kagit);border:1px solid var(--cizgi);border-radius:14px;overflow:hidden}
+.sat{display:grid;grid-template-columns:30px 36px minmax(0,1fr) auto 26px;gap:10px;align-items:center;padding:10px 12px;border-top:1px solid #F1ECE0}
+.sat:first-child{border-top:0}.sat.benim{background:#FBF6E8}
+.sat .n{font:700 15px Georgia,serif;color:var(--soluk);text-align:center}
+.sat .n.r1{color:var(--altin)}.sat .n.r2{color:var(--gumus)}.sat .n.r3{color:var(--bronz)}
+.av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 13.5px system-ui,sans-serif;color:var(--yesil);background:#E9F0EC;border:1px solid #D3E0D8}
+.sat .ad b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sat .ad small{display:block;font-size:12px;color:var(--soluk)}
+.sat .pu{font:700 16px Georgia,serif;color:var(--yesil);text-align:right}
+.sat .m{background:none;border:0;color:var(--soluk);font-size:18px;padding:2px;line-height:1}
+.bos{padding:22px 18px;text-align:center;color:var(--soluk);font-size:14px}
+.bos.ek{border-top:1px solid #F1ECE0;padding:16px 18px}
+.bos b{display:block;color:var(--metin);font-size:15px;margin-bottom:4px}
+.davet{margin-top:12px;background:none;border:1px solid var(--yesil);color:var(--yesil);border-radius:10px;padding:8px 14px;font-weight:600;font-size:14px}
+.btn{display:block;width:100%;border:0;border-radius:10px;padding:12px;background:var(--yesil);color:#F3EAD3;font-weight:600;font-size:15px}
+.btn:disabled{opacity:.55}.btn.ikinci{background:none;border:1px solid var(--cizgi);color:var(--metin)}.btn.kirmizi{background:none;border:1px solid #E5C9C4;color:#9e2a2b}
+input[type=text]{width:100%;font:16px system-ui,sans-serif;padding:11px 12px;border:1px solid #D8CFBC;border-radius:10px;background:#fff;margin:10px 0 2px}
+.hata{color:#9e2a2b;font-size:13px;min-height:18px;margin-bottom:6px}
+.katil h3{margin:0 0 4px;font:600 18px Georgia,serif;color:var(--yesil)}.katil p{margin:0;font-size:14px;color:#4a4740}
+.kural{font-size:13px;color:#4a4740;background:#FAF7EF;border:1px solid #EFE8D8;border-radius:10px;padding:10px 12px 8px;margin:8px 0}
+.kural ul{margin:6px 0 0;padding-left:18px}.kural li{margin:2px 0}
+label.kabul{display:flex;gap:9px;align-items:flex-start;font-size:14px;margin:6px 0 12px}label.kabul input{margin-top:3px;width:18px;height:18px;accent-color:var(--yesil)}
+.alt{text-align:center;margin:22px 0 6px}
+.alt button{background:none;border:0;color:var(--yesil);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.not{font-size:12px;color:var(--soluk);text-align:center;margin:8px 10px}.not a{color:var(--soluk)}
+.perde{position:fixed;inset:0;background:rgba(20,24,22,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50}
+.perde>div{background:#fff;width:100%;max-width:560px;max-height:86vh;overflow:auto;border-radius:16px 16px 0 0;padding:18px 18px max(18px,env(safe-area-inset-bottom))}
+.perde h3{margin:0 0 12px;font:600 18px Georgia,serif;color:var(--yesil);display:flex;justify-content:space-between;align-items:center}
+.perde h3 button{background:none;border:0;font:500 14px system-ui,sans-serif;color:var(--soluk)}
+.perde .btn{margin-top:8px}
+table.pt{width:100%;border-collapse:collapse;font-size:13.5px}table.pt th{text-align:left;color:var(--yesil);font:600 14px Georgia,serif;padding:12px 0 4px;border-bottom:1px solid var(--cizgi)}
+table.pt td{padding:6px 0;border-bottom:1px solid #F1ECE0;vertical-align:top}table.pt td:last-child{text-align:right;font-weight:700;color:var(--yesil);white-space:nowrap;padding-left:10px}
+.un{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:6px}.un span{border:1px solid var(--cizgi);border-radius:8px;padding:6px 2px;text-align:center;font-size:12px;font-weight:600;color:var(--yesil);min-width:0;overflow:hidden;text-overflow:ellipsis}
+.un small{display:block;color:var(--soluk);font-weight:500;font-size:11px}
+.tost{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#22262c;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;z-index:60;max-width:88vw;text-align:center}
+</style></head><body>
+<header class="ust">
+ <div class="ust-s"><a href="index.html">‹ el-Mihrâb</a><button class="ayar" id="ayarB" type="button" aria-label="Yarışma ayarları"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
+ <h1>Yarışma</h1><p>Kur’an, kitap, dil, Medrese, İhtisas ve Kadem çalışmaların puana dönüşür.</p>
+ <div class="donem" id="dS"><button data-d="tum" class="on">Tüm zamanlar</button><button data-d="ay">Bu ay</button><button data-d="hafta">Bu hafta</button></div>
+</header>
+<main>
+<div class="kat" id="tS"><button data-t="puan" class="on">Genel</button><button data-t="kur">Kur’an</button><button data-t="kit">Kitap</button><button data-t="dil">Diller</button><button data-t="med">Medrese</button><button data-t="iht">İhtisas</button><button data-t="kad">Kadem · YDS</button></div>
+<p class="sure" id="sure"></p>
+<div id="benK"></div>
+<div id="kursu"></div>
+<div class="liste" id="liste"><div class="bos">Yükleniyor…</div></div>
+<div class="alt"><button type="button" id="ptB">Puanlar ve ünvanlar nasıl hesaplanır?</button></div>
+<p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin. <a href="gizlilik.html">Gizlilik</a></p>
+</main>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9"></script><script src="yarisma.js?v=3"></script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},Y=window.Yarisma;
+function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function J(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(x){return d}}
+function S(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(x){}}
+function tost(m){var t=document.createElement('div');t.className='tost';t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},3000)}
+function sayi(n){return Number(n||0).toLocaleString('tr-TR')}
+function bas(ad){var p=String(ad||'?').trim().split(/[\s._\-]+/).filter(Boolean);return e(((p[0]||'?')[0]+(p[1]?p[1][0]:'')).toLocaleUpperCase('tr'))}
+var U=null,yonetici=false,F=null,sira=null,kayitlar=[],DON='tum',TUR='puan',ALAN='puan';
+var KADI={puan:'Genel',kur:'Kur’an',kit:'Kitap',dil:'Diller',med:'Medrese',iht:'İhtisas',kad:'Kadem · YDS'},DADI={tum:'Tüm zamanlar',ay:'Bu ay',hafta:'Bu hafta'};
+(function(){var q=new URLSearchParams(location.search).get('pano');if(q&&KADI[q]){TUR=q;return}var x=J('yarisma.sekme',null);if(x&&KADI[x[1]]&&DADI[x[0]]){DON=x[0];TUR=x[1]}})();
+function deger(r){return DON==='tum'?r[TUR]:(DON==='hafta'?r.h:r.a)[TUR]}
+function kalan(t){var s=Math.max(0,t-Date.now()),g=Math.floor(s/864e5),h=Math.floor(s%864e5/36e5);return g?g+' gün '+h+' saat':h?h+' saat':Math.ceil(s/6e4)+' dakika'}
+function ic(r){return {puan:sayi(r.gun)+' çalışma günü',kur:sayi(r.kuranSayfa)+' sayfa · '+sayi(r.hatim)+' hatim',kit:sayi(r.sesliBolum)+' sesli bölüm · '+sayi(r.pdfSayfa)+' PDF sayfası',
+  dil:sayi(r.unite)+' ünite',med:sayi(r.medOkundu)+' bölüm · '+sayi(r.medAlistirma)+' alıştırma',iht:sayi(r.defterSayfa)+' sayfa · '+sayi(r.ihtOkundu)+' bölüm',kad:sayi(r.konu)+' konu testi · '+sayi(r.deneme)+' deneme'}[TUR]}
+
+function benCiz(){
+  var r=Y.hesapla(),ad=J('yarisma.ad',''),K=$('#benK');$('#ayarB').classList.toggle('var',!!(U&&ad));
+  if(!window.Hesap||!Hesap.hazir()){K.innerHTML='';return}
+  if(!U){K.innerHTML='<div class="kart katil"><h3>Yarışmaya katıl</h3><p>Şu anki puanın <b>'+sayi(r.puan)+'</b>. Sıralamada yer almak için Google hesabınla giriş yap.</p><button class="btn" id="gir" style="margin-top:12px">Google ile giriş yap</button></div>';$('#gir').onclick=function(){Hesap.ac()};return}
+  if(!ad){katilCiz(r);return}
+  var u=Y.unvan(r.puan),yz=u.sonraki?Math.min(100,Math.round((r.puan-u.alt)/(u.sonraki[0]-u.alt)*100)):100,dv=deger(r);
+  K.innerHTML='<div class="kart ben"><div class="s">'+(sira&&dv?sira:'–')+'<small>SIRA</small></div><div class="a">'+e(ad)+'</div><div class="p">'+sayi(dv)+'<small>'+KADI[TUR]+' puanı</small></div>'+
+   '<div class="u">'+u.ad+'</div><div class="ic"><span>'+ic(r)+'</span><span>'+(u.sonraki?u.sonraki[1]+' için '+sayi(u.sonraki[0]-r.puan):'En yüksek ünvan')+'</span></div><div class="cb"><i style="width:'+yz+'%"></i></div></div>'
+}
+function katilCiz(r,eski){
+  var K=$('#benK');
+  K.innerHTML='<div class="kart katil"><h3>'+(eski?'Takma adını değiştir':'Yarışmaya katıl')+'</h3><p>Sıralamada görünecek takma adını yaz. Şu anki puanın <b>'+sayi(r.puan)+'</b>.</p>'+
+   '<input type="text" id="ad" maxlength="20" autocomplete="off" placeholder="Takma ad (2–20 harf)" value="'+e(eski||'')+'"><div class="hata" id="hata"></div>'+
+   (eski?'':'<div class="kural"><b>Yarışma kuralları</b><ul><li>Takma ad küfür, hakaret, müstehcen ifade ya da başka bir kişinin veya kurumun adını içeremez.</li><li>Bildirilen uygunsuz adlar incelenir ve sıralamadan kaldırılır.</li><li>Puan yalnız uygulamadaki çalışmadan hesaplanır; hile yapanların kaydı silinir.</li><li>Takma adın ve puanın herkese görünür; istediğin zaman ayrılabilirsin.</li></ul></div>'+
+   '<label class="kabul"><input type="checkbox" id="kb"> Yarışma kurallarını okudum ve kabul ediyorum.</label>')+
+   '<button class="btn" id="kt">'+(eski?'Kaydet':'Katıl')+'</button>'+(eski?'<button class="btn ikinci" id="vz" style="margin-top:8px">Vazgeç</button>':'')+'</div>';
+  if(eski)$('#vz').onclick=benCiz;
+  $('#kt').onclick=function(){var ad=$('#ad').value.trim().replace(/\s+/g,' '),h=Y.adSorun(ad);
+    if(!h&&!eski&&!$('#kb').checked)h='Katılmak için kuralları kabul etmelisin.';
+    if(!h&&kayitlar.some(function(x){return x.uid!==(U&&U.uid)&&String(x.ad).toLocaleLowerCase('tr')===ad.toLocaleLowerCase('tr')}))h='Bu takma ad alınmış; başka bir ad seç.';
+    $('#hata').textContent=h;if(h)return;
+    var b=this;b.disabled=true;S('yarisma.ad',ad);if(!eski)S('yarisma.kabul',Date.now());
+    Y.gonder(true).then(function(ok){b.disabled=false;if(!ok){$('#hata').textContent='Kaydedilemedi; internet bağlantını kontrol edip yeniden dene.';if(!eski)try{localStorage.removeItem('yarisma.ad')}catch(x){}else S('yarisma.ad',eski);return}
+      tost(eski?'Takma adın değişti':'Yarışmaya katıldın');yukle()})};
+}
+function perde(h){var p=document.createElement('div');p.className='perde';p.innerHTML='<div>'+h+'</div>';p.onclick=function(ev){if(ev.target===p||ev.target.hasAttribute('data-kapat'))p.remove()};document.body.appendChild(p);return p}
+$('#ayarB').onclick=function(){var giz=J('yarisma.gizli',[]),p=perde('<h3>Yarışma ayarları<button data-kapat>Kapat</button></h3><button class="btn ikinci" id="aD">Takma adı değiştir</button>'+(giz.length?'<button class="btn ikinci" id="aG">Gizlediğim kişileri göster ('+giz.length+')</button>':'')+'<button class="btn kirmizi" id="aA">Yarışmadan ayrıl</button><p class="not" style="text-align:left;margin:12px 0 0">Ayrılırsan sıralamadaki kaydın silinir; puanın telefonunda durur ve istediğin zaman yeniden katılabilirsin.</p>');
+  p.querySelector('#aD').onclick=function(){p.remove();katilCiz(Y.hesapla(),J('yarisma.ad',''));scrollTo({top:0,behavior:'smooth'})};
+  var g=p.querySelector('#aG');if(g)g.onclick=function(){S('yarisma.gizli',[]);p.remove();listeCiz();tost('Gizlenen kişiler yeniden görünüyor')};
+  p.querySelector('#aA').onclick=function(){var b=this;if(b.dataset.e){b.disabled=true;Y.ayril().then(function(){p.remove();tost('Yarışmadan ayrıldın');sira=null;yukle()}).catch(function(){b.disabled=false;tost('Ayrılamadı; internet bağlantını kontrol et')});return}
+    b.dataset.e=1;b.textContent='Eminim, ayrıl'}};
+$('#ptB').onclick=function(){
+  var R=[['Kur’an',[['Mushafta okunan her sayfa (günde en çok 40)',2],['Tamamlanan her hatim',100]]],['Kitap',[['Sesli Kitaplık’ta biten her bölüm',3],['PDF okuyucuda okunan her sayfa (günde en çok 60)',1]]],
+    ['Diller',[['Arapça, Farsça, İngilizce ya da Osmanlıca ünitesi (günde en çok 10)',20]]],['Medrese',[['“Okundu” işaretlenen her bölüm',10],['Çözülen her alıştırma',5]]],
+    ['İhtisas',[['Okuma defterine yazılan her sayfa (günde en çok 100)',1],['Okundu işaretlenen her bölüm',10]]],['Kadem · YDS',[['Biten her konu testi',5],['Kadem ya da YDS (Arapça, Farsça, İngilizce) denemesi',15]]],
+    ['Genel',[['Yukarıdakilerin toplamı',''],['Çalışılan her gün (bir ders sayfasında en az 2 dakika ya da bir okuma)',5]]]];
+  perde('<h3>Puanlar ve ünvanlar<button data-kapat>Kapat</button></h3><table class="pt">'+R.map(function(g){return '<tr><th colspan="2">'+g[0]+'</th></tr>'+g[1].map(function(x){return '<tr><td>'+x[0]+'</td><td>'+(x[1]===''?'':'+'+x[1])+'</td></tr>'}).join('')}).join('')+'</table>'+
+    '<table class="pt"><tr><th>Ünvanlar</th></tr></table><div class="un">'+Y.UNVAN.map(function(u){return '<span>'+u[1]+'<small>'+sayi(u[0])+'</small></span>'}).join('')+'</div>'+
+    '<p class="not" style="text-align:left;margin:14px 0 0">Ünvan, tüm zamanlar genel puanına göre verilir. Haftalık panolar pazartesi, aylık panolar ayın ilk günü yeniden başlar; tüm zamanlar puanı hiç silinmez.</p>')};
+
+function davetH(ek){return '<div class="bos'+(ek?' ek':'')+'"><b>'+(ek?'Daha çok kişiyle yarış':DON==='tum'?'Yarışma yeni başladı':DADI[DON]+' henüz puan alan yok')+'</b>'+
+  (ek?'Arkadaşlarını çağır, birlikte çalışın.':DON==='tum'?'İlk katılanlardan ol; çalıştıkça adın burada yükselir.':'Bu dönemde ilk puanı sen al.')+'<br><button class="davet" id="dv" type="button">Arkadaşını davet et</button></div>'}
+function listeCiz(){
+  var giz=J('yarisma.gizli',[]),L=kayitlar.filter(function(x){return giz.indexOf(x.uid)<0&&typeof x[ALAN]==='number'&&x[ALAN]>0});
+  var K3=L.slice(0,3);
+  $('#kursu').innerHTML=K3.length>=3?'<div class="kursu">'+K3.map(function(x,i){return '<div class="'+(i?'':'bir')+'"><span class="r r'+(i+1)+'">'+(i+1)+'</span><b>'+e(x.ad)+'</b><span class="kp">'+sayi(x[ALAN])+'</span></div>'}).join('')+'</div>':'';
+  $('#liste').innerHTML=L.length?L.map(function(x,i){var b=U&&x.uid===U.uid;
+    return '<div class="sat'+(b?' benim':'')+'"><div class="n'+(i<3?' r'+(i+1):'')+'">'+(i+1)+'</div><div class="av">'+bas(x.ad)+'</div><div class="ad"><b>'+e(x.ad)+(b?' (sen)':'')+'</b><small>'+Y.unvan(x.puan||0).ad+'</small></div><div class="pu">'+sayi(x[ALAN])+'</div>'+
+      (b?'<span></span>':'<button class="m" data-u="'+e(x.uid)+'" aria-label="Seçenekler">⋯</button>')+'</div>'}).join('')+(L.length<5?davetH(true):''):davetH(false);
+  var dv=$('#dv');if(dv)dv.onclick=function(){var t={title:'el-Mihrâb Yarışma',text:'el-Mihrâb’da Kur’an, kitap ve dil çalışmalarımızla yarışalım.',url:location.origin+'/yarisma.html'};
+    if(navigator.share)navigator.share(t).catch(function(){});else{try{navigator.clipboard.writeText(t.url);tost('Bağlantı kopyalandı')}catch(x){}}};
+  [].forEach.call(document.querySelectorAll('[data-u]'),function(b){b.onclick=function(){menu(b.getAttribute('data-u'))}})
+}
+function menu(uid){
+  var x=kayitlar.filter(function(k){return k.uid===uid})[0];if(!x)return;
+  var p=perde('<h3>'+e(x.ad)+'<button data-kapat>Kapat</button></h3>'+(U?'<button class="btn ikinci" data-a="bil">Uygunsuz ad olarak bildir</button>':'')+'<button class="btn ikinci" data-a="giz">Bu kişiyi benden gizle</button>'+(yonetici?'<button class="btn kirmizi" data-a="sil">Sıralamadan kaldır (yönetici)</button>':''));
+  [].forEach.call(p.querySelectorAll('[data-a]'),function(b){b.onclick=function(){var a=b.getAttribute('data-a');p.remove();
+    if(a==='giz'){var g=J('yarisma.gizli',[]);g.push(uid);S('yarisma.gizli',g);listeCiz();tost('Bu kişi artık sana görünmüyor')}
+    else if(a==='bil'){F.fs.addDoc(F.fs.collection(F.db,'bildirimler'),{hedef:uid,ad:String(x.ad),bildiren:U.uid,zaman:F.fs.serverTimestamp()}).then(function(){tost('Bildirdin, teşekkürler')}).catch(function(){tost('Bildirilemedi; yeniden dene')})}
+    else if(a==='sil'){F.fs.deleteDoc(F.fs.doc(F.db,'siralama',uid)).then(function(){tost('Kaldırıldı');yukle()}).catch(function(){tost('Kaldırılamadı')})}}})
+}
+function yukle(){
+  if(!window.Hesap||!Hesap.hazir()){$('#liste').innerHTML='<div class="bos">Yarışma şu an açılamıyor.</div>';return}
+  ALAN=Y.alan(DON,TUR);
+  $('#sure').textContent=(TUR==='puan'?'Bütün çalışmalar':KADI[TUR]+' çalışmaları')+' · '+(DON==='hafta'?'haftanın bitmesine '+kalan(Y.haftaSonu(Date.now())):DON==='ay'?'ayın bitmesine '+kalan(Y.aySonu(Date.now())):'puanlar hiç sıfırlanmaz');
+  Hesap.firebase().then(function(f){F=f;var fs=f.fs,col=fs.collection(f.db,'siralama');
+    return fs.getDocs(fs.query(col,fs.orderBy(ALAN,'desc'),fs.limit(100))).then(function(s){
+      kayitlar=s.docs.map(function(d){var v=d.data();v.uid=d.id;return v});listeCiz();
+      var ad=J('yarisma.ad','');if(!U||!ad){sira=null;benCiz();return}
+      var L=kayitlar.filter(function(x){return typeof x[ALAN]==='number'&&x[ALAN]>0}),i=L.map(function(x){return x.uid}).indexOf(U.uid);
+      if(i>=0){sira=i+1;benCiz();return}
+      var p=deger(Y.hesapla());if(!p){sira=null;benCiz();return}benCiz();
+      return fs.getCountFromServer(fs.query(col,fs.where(ALAN,'>',p))).then(function(c){sira=c.data().count+1;benCiz()})})
+  }).catch(function(x){console.warn(x);$('#liste').innerHTML='<div class="bos">Sıralama yüklenemedi; internet bağlantını kontrol et.</div>'})
+}
+function sekmeCiz(){[].forEach.call(document.querySelectorAll('#dS button'),function(c){c.classList.toggle('on',c.getAttribute('data-d')===DON)});
+  [].forEach.call(document.querySelectorAll('#tS button'),function(c){var on=c.getAttribute('data-t')===TUR;c.classList.toggle('on',on);if(on){var K=$('#tS');K.scrollLeft=c.offsetLeft-K.clientWidth/2+c.clientWidth/2}})}
+[].forEach.call(document.querySelectorAll('#dS button,#tS button'),function(b){b.onclick=function(){var d=b.getAttribute('data-d'),t=b.getAttribute('data-t');if(d)DON=d;if(t)TUR=t;sira=null;S('yarisma.sekme',[DON,TUR]);sekmeCiz();yukle()}});
+sekmeCiz();benCiz();
+if(window.Hesap&&Hesap.dinle){Hesap.dinle(function(u){U=u;yonetici=false;
+  if(u)Hesap.firebase().then(function(f){return f.fs.getDoc(f.fs.doc(f.db,'yoneticiler',(u.email||'').toLowerCase()))}).then(function(d){yonetici=!!(d&&d.exists())}).catch(function(){});
+  if(u&&J('yarisma.ad',''))Y.gonder().then(yukle);else yukle()});
+  setTimeout(function(){if(!F)yukle()},2500)}
+else yukle();
+})();
+</script></body></html>

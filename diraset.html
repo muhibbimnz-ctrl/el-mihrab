@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preload" href="fonts/mx-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/mx-serif.woff2" as="font" type="font/woff2" crossorigin>
 <title>Dirâset · el-Mihrâb</title>
@@ -18,15 +19,15 @@ main>h1.mx-h1{padding-top:16px}
 .ds-yol{display:flex;gap:6px;align-items:center;flex-wrap:wrap;color:var(--mx-muted,#7A7363);font-size:13px;margin:0 0 16px}
 .ds-yol a,.ds-yol span{text-decoration:none;background:var(--mx-kart,#FCF8EF);border:1.5px solid var(--mx-altin2,#D8BE86);color:var(--mx-ink2,#4D4A3F);border-radius:22px;padding:6px 16px;font:500 15px var(--mx-sans,system-ui),system-ui}
 .ds-yol span{background:var(--mx-koyu,#1E5A44);border-color:var(--mx-koyu,#1E5A44);color:#fff}
-.ds-l{display:grid;gap:12px}
+.ds-l{display:grid;gap:10px}
 @media(min-width:700px){.ds-l{grid-template-columns:1fr 1fr}}
-.ds-k{position:relative;display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--mx-ink,#25261F);padding:14px 34px 14px 14px;
+.ds-k{position:relative;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--mx-ink,#25261F);padding:11px 32px 11px 12px;
  background:var(--mx-kafes) right top/110px auto no-repeat,var(--mx-kafes2) left bottom/64px auto no-repeat,var(--mx-kart,#FCF8EF);
  border:1.5px solid var(--mx-altin2,#D8BE86);border-radius:16px;
  box-shadow:inset 0 0 0 4px var(--mx-kart,#FCF8EF),inset 0 0 0 5.2px rgba(201,164,92,.38),0 6px 14px -10px rgba(90,64,20,.4);touch-action:manipulation}
 @media (prefers-reduced-motion:no-preference){.ds-k{transition:transform .12s}.ds-k:active{transform:scale(.985)}}
-.ds-k .rk{flex:none;width:86px;height:112px;padding:28px 6px 10px;background:var(--r);display:flex;align-items:center;justify-content:center;border-radius:43px 43px 8px 8px}
-.ds-k .rk>span{position:relative;z-index:1;font:700 21px/1.45 Amiri,"Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;text-align:center;color:#F3DDA2;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.ds-k .rk{flex:none;width:66px;height:86px;padding:22px 5px 8px;background:var(--r);display:flex;align-items:center;justify-content:center;border-radius:33px 33px 7px 7px}
+.ds-k .rk>span{position:relative;z-index:1;font:700 16.5px/1.4 Amiri,"Scheherazade New","Noto Naskh Arabic",serif;direction:rtl;text-align:center;color:#F3DDA2;text-shadow:0 1px 2px rgba(0,0,0,.35)}
 .ds-k .ic{flex:1;min-width:0}
 .ds-k b{display:block;font:700 18px/1.25 var(--mx-sans,system-ui),system-ui}
 .ds-k small{display:block;margin-top:4px;font-size:14.5px;line-height:1.4;color:var(--mx-ink2,#4D4A3F)}
@@ -35,7 +36,7 @@ main>h1.mx-h1{padding-top:16px}
 .ds-not{margin:18px 2px 0;text-align:center;font-size:13px;color:var(--mx-muted,#7A7363)}
 .ds-not a{color:inherit}
 </style>
-<link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=7"></script>
+<link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=8"></script>
 </head>
 <body>
 <main id="m">
@@ -48,7 +49,7 @@ main>h1.mx-h1{padding-top:16px}
   <a class="ds-k" href="fikih.html" style="--r:#5b4a7a"><span class="rk mx-kemerli"><span lang="ar">الفِقْه</span><i class="mx-rim"></i></span><span class="ic"><b>Fıkıh Dirâsesi</b><small>Kudûrî ibareleriyle meseleler, rehberler ve Arapça kitaplar</small><em>260 mesele · 12 rehber · 8 kitap</em></span><i class="mx-ok" aria-hidden="true"></i></a>
   <a class="ds-k" href="siyer.html" style="--r:#1f5b6e"><span class="rk mx-kemerli"><span lang="ar">السِّيرَة</span><i class="mx-rim"></i></span><span class="ic"><b>Siyer Dirâsesi</b><small>72 bölümlük siyer kitabı, günlük ders, sahâbe kartları ve şecere</small><em>145 soru · 27 sahâbe kartı</em></span><i class="mx-ok" aria-hidden="true"></i></a>
   <a class="ds-k" href="ahlak.html" style="--r:#7a3b4e"><span class="rk mx-kemerli"><span lang="ar">الأَخْلَاق</span><i class="mx-rim"></i></span><span class="ic"><b>Ahlak Dirâsesi</b><small>Riyâzü’s-Sâlihîn düzeninde konular ve günlük nefis muhasebesi</small><em>32 konu · günlük muhasebe</em></span><i class="mx-ok" aria-hidden="true"></i></a>
-  <a class="ds-k" href="akaid.html" style="--r:#24506a"><span class="rk mx-kemerli"><span lang="ar">العَقِيدَة</span><i class="mx-rim"></i></span><span class="ic"><b>Akaid Dirâsesi</b><small>Akîdetü’t-Tahâviyye: metin, çeviri ve açıklama</small><em>Mâtürîdî–Eş‘arî notları · sorular</em></span><i class="mx-ok" aria-hidden="true"></i></a>
+  <a class="ds-k" href="akaid.html" style="--r:#24506a"><span class="rk mx-kemerli"><span lang="ar">العَقِيدَة</span><i class="mx-rim"></i></span><span class="ic"><b>Akaid Dirâsesi</b><small>Akîdetü’t-Tahâviyye: metin, çeviri ve açıklama</small><em>Mâtürîdî–Eş‘arî · 42 kelâm kitabı</em></span><i class="mx-ok" aria-hidden="true"></i></a>
  </div>
 </main>
-</body></html>
+<script src="yarisma.js?v=3" defer></script></body></html>
