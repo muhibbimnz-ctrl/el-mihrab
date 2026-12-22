@@ -1,5 +1,5 @@
 /* Dil dersleri (Selîka · Core & Story · Âmûzeş) ortak arayüzü.
-   - Üst çubuk: ses hızı (Yavaş 0.75 / Orta 1 / Hızlı 1.25), yazı boyutu (A− / A+), okuma renk teması (Otomatik / Beyaz / Sepya / Gece).
+   - Ayarlar düğmesi (⚙, başlığın sağında; dokununca pencere açılır): ses hızı (Yavaş 0.75 / Orta 1 / Hızlı 1.25), yazı boyutu (A− / A+), okuma renk teması (Otomatik / Beyaz / Sepya / Gece).
      Seçimler bütün dillerde ortaktır: localStorage 'dil.ayar' = {hz, yz, tm}.
    - Bitirilen üniteler her dilin kendi kaydında tutulur: S.d[ünite]._bitti = zaman damgası (eski kayıtlarda 1).
    - Teşvik kartı: dil ana sayfalarında (arapca.html, ingilizce.html, farsca.html) ilerleme, sıradaki ünite, tahmin, dönüşümlü teşvik.
@@ -22,16 +22,41 @@ function ustCubuk(kap,o){
  d.innerHTML='<span class="og" role="group" aria-label="Ses hızı">'+HIZ.map(function(h){return'<button type="button" data-hz="'+h[0]+'" title="Ses hızı: '+h[1]+' ('+h[0]+'x)">'+h[1]+'</button>'}).join('')+'</span>'+
   '<span class="og" role="group" aria-label="Yazı boyutu"><button type="button" data-yz="-1" aria-label="Yazıyı küçült">A−</button><button type="button" data-yz="1" aria-label="Yazıyı büyüt">A+</button></span>'+
   '<span class="og tm" role="group" aria-label="Okuma rengi">'+TEMA.map(function(t){return'<button type="button" data-tm="'+t[0]+'" title="'+t[1]+'" aria-label="Okuma rengi: '+t[1]+'"><i class="z z-'+(t[0]||'oto')+'"></i></button>'}).join('')+'</span>';
- kap.insertBefore(d,kap.firstChild);
+ if(o.serit)kap.insertBefore(d,kap.firstChild);else ayarPenceresi(kap,d);
  function isaret(){[].forEach.call(d.querySelectorAll('[data-hz]'),function(b){var on=+b.getAttribute('data-hz')===A.hz;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   [].forEach.call(d.querySelectorAll('[data-tm]'),function(b){var on=b.getAttribute('data-tm')===A.tm;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  var yy=document.getElementById('ayYz');if(yy)yy.textContent='%'+Math.round(A.yz*100);
   d.querySelector('[data-yz="-1"]').disabled=A.yz<=0.85;d.querySelector('[data-yz="1"]').disabled=A.yz>=1.45}
  d.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var t='';
   if(b.hasAttribute('data-hz')){A.hz=+b.getAttribute('data-hz');t='Ses hızı: '+b.textContent;if(o.hiz)try{o.hiz(A.hz)}catch(x){}}
   else if(b.hasAttribute('data-yz')){A.yz=Math.round(Math.min(1.45,Math.max(0.85,A.yz+0.1*b.getAttribute('data-yz')))*100)/100;t='Yazı boyutu: %'+Math.round(A.yz*100)}
   else if(b.hasAttribute('data-tm')){A.tm=b.getAttribute('data-tm');t='Okuma rengi: '+b.title}
-  Y(AK,A);uygula();isaret();if(o.toast&&t)o.toast(t)});
+  Y(AK,A);uygula();isaret();if(o.serit&&o.toast&&t)o.toast(t)});
  isaret();
+}
+
+/* Ayarlar: başlıkta tek ⚙ düğmesi; hız, yazı, renk (ve varsa sayfanın #dug düğmeleri) alttan açılan pencerede */
+function ayarPenceresi(kap,d){
+ var s=document.createElement('style');s.textContent=
+ '.r1{flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important}.r1 .mrk{flex:1 1 auto}'+
+ '.ayB{flex:none;width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;border:1px solid var(--cizgi);background:var(--alt);color:var(--ink2)}.ayB svg{width:21px;height:21px}'+
+ '.ayP{position:fixed;inset:0;z-index:62;display:none;align-items:flex-end;justify-content:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px));background:#0000002e}.ayP.on{display:flex}'+
+ '.ayK{width:100%;max-width:460px;background:var(--kart);color:var(--ink);border:1px solid var(--cizgi2);border-radius:20px;padding:12px 16px 16px;box-shadow:0 10px 34px #00000040}'+
+ '.ayH{display:flex;align-items:center;justify-content:space-between;font-size:17px;font-weight:800}.ayH button{width:40px;height:40px;border-radius:12px;background:var(--alt);color:var(--ink2);font-size:15px}'+
+ '.ayK .ayr{display:block}.ayE{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--sil);margin:12px 0 5px}'+
+ '.ayK .ayr .og{display:flex}.ayK .ayr .og button{flex:1;min-height:44px;font-size:14.5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px 4px}.ayK .ayr .tm button{min-height:56px;font-size:12px}.ayK .ayr .tm button.on{color:var(--ind)}.mrk>div:last-child{min-width:0}'+
+ '.ayK .ayr .z{width:20px;height:20px}.ayK .dug{margin:12px 0 0!important;padding:0!important}.ayK .dug:empty{display:none}.ayK .dug .db{min-height:44px;font-size:14px;padding:8px 14px}'+
+ '@media(min-width:900px){.ayP{align-items:center}}';document.head.appendChild(s);
+ var g=d.querySelectorAll('.og');['Ses hızı','Yazı boyutu','Okuma rengi'].forEach(function(t,i){var e=document.createElement('div');e.className='ayE';e.innerHTML='<span>'+t+'</span>'+(i===1?'<span id="ayYz"></span>':'');d.insertBefore(e,g[i])});
+ [].forEach.call(d.querySelectorAll('[data-tm]'),function(b){b.appendChild(document.createTextNode(b.title.replace(/ \(.*/,'')))});
+ var b=document.createElement('button');b.type='button';b.className='ayB';b.setAttribute('aria-label','Ayarlar');b.setAttribute('aria-haspopup','dialog');b.title='Ayarlar: hız, yazı, renk';
+ b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-2.8 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.9l.1-.1A1.7 1.7 0 0 0 3.100 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.200-2.900l-.1-.1a2 2 0 1 1 2.900-2.800l.1.1A1.700 1.700 0 0 0 10 3.100V3a2 2 0 1 1 4 0v.1a1.700 1.700 0 0 0 2.900 1.200l.1-.1a2 2 0 1 1 2.800 2.900l-.1.1a1.700 1.700 0 0 0 1.200 2.900H21a2 2 0 1 1 0 4h-.1a1.700 1.700 0 0 0-1.500 1z"/></svg>';
+ var p=document.createElement('div');p.className='ayP';p.innerHTML='<div class="ayK" role="dialog" aria-modal="true" aria-label="Ayarlar"><div class="ayH"><span>Ayarlar</span><button type="button" aria-label="Kapat">✕</button></div></div>';
+ kap.parentNode.appendChild(b);p.firstChild.appendChild(d);p.firstChild.appendChild(kap);document.body.appendChild(p);
+ function kapat(){if(!p.classList.contains('on'))return;p.classList.remove('on');b.focus()}
+ b.onclick=function(){p.classList.add('on');p.querySelector('.ayH button').focus()};
+ p.onclick=function(e){if(e.target===p||e.target.closest('.ayH button'))kapat()};
+ addEventListener('keydown',function(e){if(e.key==='Escape')kapat()});addEventListener('popstate',kapat);
 }
 
 /* ---------- Bitirilen üniteler ---------- */
