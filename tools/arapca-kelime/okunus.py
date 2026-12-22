@@ -6,7 +6,7 @@ F,D,K,FF,DD,KK,S,Z,DG='\u064e\u064f\u0650\u064b\u064c\u064d\u0651\u0652\u0670'
 V={F:'a',D:'u',K:'i',FF:'an',DD:'un',KK:'in'}
 HAR=set(V)|{S,Z,DG}
 UZ={'a':'â','u':'û','i':'î'}
-ADLAR=set('خالد مريم سلمى حسن زينب يوسف عمر ليلى أحمد فاطمة سعيد إبراهيم نور خالدا سعيدا'.split())
+ADLAR=set('خالد مريم سلمى حسن زينب يوسف عمر ليلى أحمد فاطمة سعيد إبراهيم نور خالدا سعيدا أمل حسين خديجة بلال سارة عثمان سلمان جحا ياسمين مازن هدى'.split())
 def ciplak(w): return re.sub('[\u064b-\u0652\u0670\u0640]','',w)
 def parcala(w):
     o=[]
@@ -64,12 +64,14 @@ def kelime(w,once):
             i+=1;continue
         raise ValueError('harf? %r %s'%(c,w))
     if ciplak(w) in ADLAR or re.sub('^[وفبل]','',ciplak(w)) in ADLAR and len(ciplak(w))>4:
-        out=out[0].upper()+out[1:] if ciplak(w) in ADLAR else out
+        if ciplak(w) in ADLAR: j=1 if out[0]=="'" else 0;out=out[:j]+out[j].upper()+out[j+1:]
     return out,bir
-KOKVAV=('وجه','وضع','واحد','وصل','وجد','ورق','وساد','والد','وقت','وقف','ولد','وسط','وزير','وطن','واسع','وادي','ورد','وعد','وصف','وحد','وزن','ورد','وسخ')
+KOKVAV=('وجه','وضع','واحد','وصل','وجد','ورق','وساد','والد','وقت','وقف','ولد','وسط','وزير','وطن','واسع','وادي','ورد','وعد','وصف','وحد','وزن','ورد','وسخ','وضو','وليم')
+VKOK=re.compile('^وَ(?:د[\u064e\u0651]{2}ع|قَع|عْد|اد)')
+VBAG=re.compile('^وَجَد[\u064b-\u0650]?\u0651')
 def kel2(w,once):
     c=ciplak(w)
-    if len(c)>2 and c[0]=='و' and not c.startswith(KOKVAV) and w[1]==F:
+    if len(c)>2 and c[0]=='و' and w[1]==F and not VKOK.match(w) and (VBAG.match(w) or not c.startswith(KOKVAV)):
         y,b=kelime(w[2:],True);return 'va'+y if b else 'va '+y,False
     y,b=kelime(w,once);return y,b
 def son(y):

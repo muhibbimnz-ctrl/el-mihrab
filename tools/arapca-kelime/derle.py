@@ -23,7 +23,7 @@ def hk(U,metinler):
             c=ciplak(w)
             for i,k in enumerate(U['kelimeler']):
                 for g in govdeler(k[7]):
-                    if re.fullmatch('[وف]?(?:ب?ال|لل|[بلك])?'+g+'(?:ا|ه|ها|هم|ي|ك)?',c): m[c]=i
+                    if re.fullmatch('[وف]?(?:ب?ال|لل|[بلك])?'+g+'(?:ا|ه|ها|هم|هما|ي|ك|كم|نا|ني)?',c): m[c]=i
     return m
 gor={};H=[]
 for f in sorted(glob.glob(K+'/kaynak/*.py')):
