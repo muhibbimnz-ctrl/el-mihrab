@@ -7,7 +7,7 @@
 <style>
 :root{--bg:#F6EFE3;--paper:#FBF7EF;--ink:#22251F;--ink2:#3E3B33;--muted:#7A7466;--line:#E6D9C2;--line2:#D9C8AA;--acc:#1F4A3A;--accS:#E6ECE2;--gold:#A9823C;--amb:#F8EFD9;--ambB:#E2C58A}
 [data-theme="gece"]{--bg:#121A16;--paper:#18221D;--ink:#EDE5D3;--ink2:#CFC5AE;--muted:#958C76;--line:#26322B;--line2:#33433A;--acc:#C9A45C;--accS:#2A2A1E;--gold:#E2C58A;--amb:#2B2416;--ambB:#6B5524}
-body{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}body.sk-pl{padding-bottom:calc(var(--skh,80px) + 24px)}body.sk-pl.sk-yt{padding-bottom:calc(var(--skh,80px) + 140px)}
+body{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}body.sk-pl{padding-bottom:calc(var(--skh,80px) + 24px)}
 .sk{max-width:980px;margin:0 auto;padding:0 14px}
 .sk h1{font-family:var(--disp);font-size:30px;margin:0;color:var(--ink)}
 .sk-ar{font-family:Amiri,serif}
@@ -206,15 +206,11 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}body.sk-pl{padd
 .sk-det .ar3{font-family:Amiri,serif;font-size:19px;line-height:1.6;color:#ffe0a0;margin-top:2px}
 .sk-det>.yz{text-align:center;color:rgba(255,255,255,.85);font-size:16px;margin-top:1px}
 .sk-det .ozt{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}.sk-det .ozt span{background:rgba(255,255,255,.15);border-radius:999px;padding:5px 12px;font-size:13px}
-.sk-det .sk-ytk{color:#fff;border-color:rgba(255,255,255,.3);margin-top:10px}
 .sk-bt{margin-top:16px}.sk-bt .a[data-dinle]{flex:1 1 100%;justify-content:center;padding:14px;font-size:16.5px}.sk-bt button{flex:1;justify-content:center}
 .sk-bl{margin-top:0}.sk-bl .p{padding:12px 2px}.sk-bl .p .d,#skp .ms b,#skp .ms small{unicode-bidi:plaintext}.sk-bl .p .d{direction:ltr;text-align:start}.sk-bl .p .n{width:32px;height:32px}
 /* oynatıcı */
 #skp{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#1F4A3A;color:#F6EFE3;box-shadow:0 -8px 24px rgba(0,0,0,.25);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));display:none;font-family:var(--ui)}
 #skp.on{display:block}
-#skYT{display:none;position:fixed;right:10px;bottom:calc(var(--skh,72px) + 8px);width:200px;height:113px;background:#000;overflow:hidden;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.35);z-index:71}#skYT.on{display:block}#skYT iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}#skp.buyuk #skYT{position:relative;right:auto;bottom:auto;margin:2px auto 10px;box-shadow:none}
-.sk-ytk{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;color:var(--ink2);text-decoration:none;border:1px solid var(--line,rgba(0,0,0,.12));border-radius:999px;padding:3px 10px 3px 6px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sk-ytk svg{width:18px;height:18px;flex:none}
-.sk-ytl{margin:0 0 10px;padding:0 0 0 18px;line-height:1.7;font-size:14px;max-height:30vh;overflow:auto}.sk-ytl small{color:var(--muted)}
 #skp .ic{max-width:980px;margin:0 auto}
 #skp .ms{display:flex;align-items:center;gap:10px}
 #skp .ms .bk{flex:1;min-width:0;cursor:pointer}
@@ -238,7 +234,7 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}body.sk-pl{padd
 #skp .ek button.on{background:rgba(226,197,138,.18);color:#E2C58A}
 #skp.buyuk .ms .kc,#skp.buyuk .cz{display:none}#skp.buyuk{max-height:80vh;overflow:auto}#skp .kp{opacity:.75}#skp .kp svg{width:20px;height:20px}
 .sk-mn{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.4);display:flex;align-items:flex-end;justify-content:center}
-.sk-mn>div{background:var(--bg);color:var(--ink);width:100%;max-width:520px;border-radius:20px 20px 0 0;padding:14px 14px calc(16px + env(safe-area-inset-bottom,0px))}
+.sk-mn>div{background:var(--bg);color:var(--ink);width:100%;max-width:520px;max-height:86vh;overflow-y:auto;border-radius:20px 20px 0 0;padding:14px 14px calc(16px + env(safe-area-inset-bottom,0px))}
 .sk-mn h4{margin:4px 0 10px;font-family:var(--disp);font-size:21px}
 .sk-mn .sec{display:flex;flex-wrap:wrap;gap:8px}.sk-mn .sec button{border:1px solid var(--line2);background:var(--paper);border-radius:12px;padding:10px 14px;font-weight:600;cursor:pointer;color:var(--ink2)}
 .sk-mn .sec button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
@@ -267,7 +263,6 @@ body.sk-oku #skp.buyuk{max-height:70vh;overflow:auto}
  <p class="sk-not" id="skNot"></p>
 </div>
 <div id="skp"><div class="ic">
- <div id="skYT"><div id="skYTp"></div></div>
  <div class="ms"><button class="bb kc" data-g15 aria-label="15 sn geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></svg></button>
   <div class="bk" data-buyut><b id="skpT">—</b><small id="skpP">—</small></div>
   <button class="bb oy kc" data-oy aria-label="Oynat/Durdur"></button><button class="bb" data-buyut aria-label="Büyüt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="skpOk" d="M6 15l6-6 6 6"/></svg></button><button class="bb kp" data-kapat aria-label="Oynatıcıyı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -293,5 +288,5 @@ body.sk-oku #skp.buyuk{max-height:70vh;overflow:auto}
  </div>
 </div></div>
 <audio id="skA" preload="metadata"></audio>
-<script src="sesli.js?v=26"></script>
+<script src="sesli.js?v=27"></script>
 <script src="yarisma.js?v=3" defer></script></body></html>

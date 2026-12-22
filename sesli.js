@@ -6,9 +6,9 @@
 'use strict';
 var API='https://api3.islamhouse.com/v3/paV29H2gm56kvLPy/main/';
 /* kapak renkleri: canlı, mavisiz */
-var RAF_RENK={kitap:['#173d30','#245a46'],akaid:['#1d2c4a','#2d4270'],hadis:['#173d30','#245a46'],fikih:['#4a1a1c','#6e2a2c'],usul:['#4a3a1a','#6b552a'],nahiv:['#3a2a4a','#54406a'],tecvid:['#173d3d','#245a5a'],tefsir:['#1f3a2a','#2f5a40'],mutun:['#4a2a1a','#6b402a'],ahlak:['#4a1a2c','#6e2a44'],arapca:['#1a3a3a','#2a5555'],siyer:['#3f2e14','#5e4520'],farsca:['#2a1a3a','#40285a'],ingilizce:['#1d2c4a','#2d4270'],turkce:['#4a1a1c','#6e2a2c'],klasik:['#2a3a1a','#40552a']};
-var RAFLAR=[['akaid','Akaid'],['hadis','Hadis'],['fikih','Fıkıh'],['usul','Usûl-i Fıkıh'],['tefsir','Tefsir'],['tecvid','Tecvid ve Kırâat'],['nahiv','Nahiv ve Sarf'],['mutun','Diğer Mütûn'],['ahlak','Dua ve Ahlak'],['siyer','Siyer ve Tarih'],['arapca','Arapça Edebiyat'],['farsca','Farsça ve Doğu Edebiyatı'],['kitap','Sesli Kitaplar'],['turkce','Türkçe Sesli Kitaplar'],['ingilizce','English'],['klasik','English Classics']];
-var RAF_AR={akaid:'العقيدة',hadis:'الحديث',fikih:'الفقه',usul:'أصول الفقه',tefsir:'التفسير',tecvid:'التجويد والقراءات',nahiv:'النحو والصرف',mutun:'المتون',ahlak:'الأذكار والآداب',arapca:'الأدب العربي',siyer:'السيرة والتاريخ',farsca:'ادبیات فارسی',kitap:'كتب صوتية',ingilizce:'English',klasik:'Classics',turkce:'Türkçe'};
+var RAF_RENK={kitap:['#173d30','#245a46'],akaid:['#1d2c4a','#2d4270'],hadis:['#173d30','#245a46'],fikih:['#4a1a1c','#6e2a2c'],usul:['#4a3a1a','#6b552a'],nahiv:['#3a2a4a','#54406a'],tecvid:['#173d3d','#245a5a'],tefsir:['#1f3a2a','#2f5a40'],mutun:['#4a2a1a','#6b402a'],ahlak:['#4a1a2c','#6e2a44'],arapca:['#1a3a3a','#2a5555'],roman:['#4a2430','#6b3a48'],siyer:['#3f2e14','#5e4520'],farsca:['#2a1a3a','#40285a'],ingilizce:['#1d2c4a','#2d4270'],turkce:['#4a1a1c','#6e2a2c'],klasik:['#2a3a1a','#40552a']};
+var RAFLAR=[['akaid','Akaid'],['hadis','Hadis'],['fikih','Fıkıh'],['usul','Usûl-i Fıkıh'],['tefsir','Tefsir'],['tecvid','Tecvid ve Kırâat'],['nahiv','Nahiv ve Sarf'],['mutun','Diğer Mütûn'],['ahlak','Dua ve Ahlak'],['siyer','Siyer ve Tarih'],['arapca','Arapça Edebiyat'],['roman','Roman ve Hikâye'],['farsca','Farsça ve Doğu Edebiyatı'],['kitap','Sesli Kitaplar'],['turkce','Türkçe Sesli Kitaplar'],['ingilizce','English'],['klasik','English Classics']];
+var RAF_AR={akaid:'العقيدة',hadis:'الحديث',fikih:'الفقه',usul:'أصول الفقه',tefsir:'التفسير',tecvid:'التجويد والقراءات',nahiv:'النحو والصرف',mutun:'المتون',ahlak:'الأذكار والآداب',arapca:'الأدب العربي',roman:'الروايات والقصص',siyer:'السيرة والتاريخ',farsca:'ادبیات فارسی',kitap:'كتب صوتية',ingilizce:'English',klasik:'Classics',turkce:'Türkçe'};
 /* Yalnız klasik, Ehl-i Sünnet'in ortak kabul ettiği metinler alınır (IslamHouse için izin listesi).
    Vehhâbî/Selefî müelliflerin kitapları ve bu çevrenin şerh/dersleri alınmaz (15 Aralık 2026 kararı).
    [normalize başlıkta aranan, raf, Türkçe ad, müellif] */
@@ -137,7 +137,7 @@ function secIH(L){var en={},out=[];L.forEach(function(k){var t=normA(k.t),m=null
   if(m==null)return;if(!IZIN[m].s&&(k.serh||/شرح|تعليق|حاشي|دروس|تقرير|(^|\s)فوائد|توضيح|تيسير|مجالس|مجلس|اسئله|فتاوي|محاضر/.test(t)))return;var z=IZIN[m];k.tr=z.tr;k.yz=k.y;k.y=z.y?[z.y]:[];k.r=[z.r];k.d='';
   var o=en[m];if(o==null){en[m]=out.length;out.push(k)}else if(k.p.length>out[o].p.length||(k.pdf&&!out[o].pdf&&k.p.length===out[o].p.length))out[o]=k});return out}
 /* Uygulamanın kendi bölümlerinden açılış: sesli.html?bolum=… (yalnız o bölümün rafları; geri o bölüme döner) */
-var BOLUM={medrese:{ad:'Sesli Mütûn',ust:'Medrese',r:['nahiv','mutun'],geri:'medrese.html'},tefsir:{ad:'Tefsir · Sesli',ust:'İhtisas',r:['tefsir'],geri:'ihtisas.html#tefsir'},fikih:{ad:'Fıkıh · Sesli',ust:'İhtisas',r:['fikih','usul'],geri:'ihtisas.html#fikih'},hadis:{ad:'Hadis · Sesli',ust:'İhtisas',r:['hadis'],geri:'ihtisas.html#hadis'},akaid:{ad:'Akaid · Sesli',ust:'İhtisas',r:['akaid'],geri:'ihtisas.html#akaid'},arapca:{ad:'Arapça sesli kitaplar',ust:'Diller',r:['arapca','kitap'],geri:'diller.html'},farsca:{ad:'Farsça sesli kitaplar',ust:'Diller',r:['farsca'],geri:'diller.html'},ingilizce:{ad:'English audiobooks',ust:'Diller',r:['ingilizce','klasik'],geri:'diller.html'}};
+var BOLUM={medrese:{ad:'Sesli Mütûn',ust:'Medrese',r:['nahiv','mutun'],geri:'medrese.html'},tefsir:{ad:'Tefsir · Sesli',ust:'İhtisas',r:['tefsir'],geri:'ihtisas.html#tefsir'},fikih:{ad:'Fıkıh · Sesli',ust:'İhtisas',r:['fikih','usul'],geri:'ihtisas.html#fikih'},hadis:{ad:'Hadis · Sesli',ust:'İhtisas',r:['hadis'],geri:'ihtisas.html#hadis'},akaid:{ad:'Akaid · Sesli',ust:'İhtisas',r:['akaid'],geri:'ihtisas.html#akaid'},arapca:{ad:'Arapça sesli kitaplar',ust:'Diller',r:['arapca','roman','kitap'],geri:'diller.html'},farsca:{ad:'Farsça sesli kitaplar',ust:'Diller',r:['farsca'],geri:'diller.html'},ingilizce:{ad:'English audiobooks',ust:'Diller',r:['ingilizce','klasik'],geri:'diller.html'}};
 var BK=new URLSearchParams(location.search).get('bolum'),B=BOLUM[BK]||null;
 /* İngilizce kitaplar (~1000) ana listede, Kategoriler'de, Müellifler'de ve Okuyucular'da görünmez; yalnız English bölümünde (?bolum=ingilizce) */
 function bolumde(k){if(!B)return k.dil!=='en';return k.r.some(function(r){return B.r.indexOf(r)>=0})}
@@ -146,14 +146,19 @@ var HIZ=[0.75,1,1.25,1.5,1.75,2];
 var KAT=null,BYID={},S=LS.get('sesli.v1',{}),sek='kitap',raf='',q='',metinli=false,serh=false,goster=60;
 S.k=S.k||{};S.fav=S.fav||[];S.is=S.is||[];S.hiz=S.hiz||1;
 function kaydet(){LS.set('sesli.v1',S)}
-var P=$('#skp'),A=sesKur($('#skA')),cal=null,uyku=null,uykuSon=false,tekrar=false;
+/* 22. tur: YouTube kitapları kalktı. Favorideki ve "son dinlenen"deki eski yt- kimlikleri ayıklanır; S.k'deki biten bölümler
+   (yarışma puanı bunlardan sayılır) ve notlu işaretler korunur. */
+function eskiYT(i){return/^yt-/.test(String(i))}
+(function(){var n=S.fav.length+S.is.length,d=false;S.fav=S.fav.filter(function(i){return!eskiYT(i)});S.is=S.is.filter(function(x){return!eskiYT(x.id)||x.n});
+ if(eskiYT(S.sonId)){S.sonId=S.sonAd='';d=true}if(d||S.fav.length+S.is.length!==n)kaydet()})();
+var P=$('#skp'),A=$('#skA'),cal=null,uyku=null,uykuSon=false,tekrar=false;
 
 /* ---------- katalog ----------
    IslamHouse API'sinden (kategori listeleri, ~20 istek) telefonda kurulur ve Cache Storage'da saklanır;
    3 günden eskiyse açılışta eski kopya gösterilir, yenisi arkada kurulur (bir sonraki açılışta görünür).
    data/sesli/pdf.json: kendi PDF'i olmayan sesli kitaplara eşlenen aynı adlı IslamHouse kitabının PDF'i (yalnız şerh olmayanlar). */
 var KATEG=[[81795,'kitap'],[278241,'akaid'],[296381,'hadis'],[729179,'fikih'],[729178,'usul'],[729177,'nahiv'],[729176,'tecvid'],[729175,'tefsir'],[192529,'mutun']];
-var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=20,IA='https://archive.org/';
+var CK='mihrab-sesli',CU=location.origin+'/__sesli-katalog',KSURUM=21,IA='https://archive.org/';
 function bayt(s){var m=/([\d.]+)\s*(KB|MB|GB)/i.exec(s||'');return m?Math.round(+m[1]*{KB:1024,MB:1048576,GB:1073741824}[m[2].toUpperCase()]):0}
 function liste(d){d=d&&d.data;return Array.isArray(d)?d:d?Object.values(d):[]}
 function getJ(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
@@ -169,26 +174,29 @@ function arsivKitap(a){return getJ(IA+'metadata/'+a.ia).then(function(m){var md=
  var ac=String(ilk(md.description)||'').replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/gi,' ').replace(/\s+/g,' ').trim();if(ac.length>420)ac=ac.slice(0,400).replace(/\s\S*$/,'')+'…';
  return{id:'ia-'+a.ia,ia:a.ia,kay:'ia',dil:a.dil||'en',t:a.t||String(ilk(md.title)||a.ia).replace(/^LibriVox recording of\s*/i,''),tr:a.tr||'',y:a.y||[].concat(md.creator||[]).map(String),d:ac,r:a.r.slice(),serh:false,o:a.dil==='ar'?3:2,z:0,
   p:F.map(function(f){return{d:String(f.title||f.name.replace(/_64kb\.mp3$/i,'')).trim(),u:IA+'download/'+a.ia+'/'+encodeURIComponent(f.name),s:+f.size||0}}),pdf:null}}).catch(function(){return null})}
+/* 22. tur: archive.org'daki PDF'ler /cors/ yolundan alınır (bu yol tarayıcıya izin başlığı verir; /download/ vermez).
+   Liste: ["kimlik/dosya.pdf" ya da tam https adresi, KB, cilt adı]. Çok ciltli eserde bütün ciltler k.cilt'tedir, k.pdf ilk cilttir. */
+function pdfAl(L){var C=(L||[]).map(function(x){return{u:/^https?:/.test(x[0])?x[0]:IA+'cors/'+x[0].split('/').map(encodeURIComponent).join('/'),s:x[1]*1024,c:x[2]||''}});return C.length?C:null}
 /* 16. tur: archive.org'daki Arapça klasik okumalar (data/sesli/ia-ar.json). Katalogda yalnız ad/süre; bölümler kitap ilk açılınca
-   archive.org/metadata'dan okunur (yalnız özgün mp3'ler, doğal sıra; 'f' varsa o sıra). Telegram'daki dosyalar açık adresle çalınamadığı için bu yol seçildi. */
-function iaAr(){return getJ('data/sesli/ia-ar.json?v='+KSURUM).then(function(j){return(j.kitaplar||[]).map(function(e){
-  return{id:'ia-'+e.ia.split('|')[0]+(e.sec?'-'+kisaH(e.sec.join('|')):''),ia:e.ia,iaar:1,f:e.f,sec:e.sec,haric:e.haric,kay:'ia',dil:'ar',lz:1,t:e.t,tr:e.tr||'',y:[e.y],d:'',r:e.r.split(','),serh:false,o:2,z:e.yeni?1797897600+e.yeni:0,yeni:e.yeni||0,n:e.n,sn:e.sn,p:[{d:'',u:'',s:0}],pdf:null}})}).catch(function(){return[]})}
+   archive.org/metadata'dan okunur (yalnız özgün ses dosyaları; 'tur' varsa o uzantıdaki bütün dosyalar; doğal sıra; 'f' varsa o sıra). Telegram'daki dosyalar açık adresle çalınamadığı için bu yol seçildi. */
+function iaAr(){return getJ('data/sesli/ia-ar.json?v='+KSURUM).then(function(j){return(j.kitaplar||[]).map(function(e){var C=pdfAl(e.pdf);
+  return{id:'ia-'+e.ia.split('|')[0]+(e.sec?'-'+kisaH(e.sec.join('|')):''),ia:e.ia,iaar:1,f:e.f,sec:e.sec,haric:e.haric,tur:e.tur,kay:'ia',dil:e.dil||'ar',lz:1,t:e.t,tr:e.tr||'',y:[e.y],d:'',r:e.r.split(','),serh:false,o:2,z:e.yeni?1797897600+e.yeni:0,yeni:e.yeni||0,n:e.n,sn:e.sn,p:[{d:'',u:'',s:0}],pdf:C?C[0]:null,cilt:C&&C.length>1?C:undefined}})}).catch(function(){return[]})}
 function kisaH(x){var h=0;for(var i=0;i<x.length;i++)h=(h*31+x.charCodeAt(i))|0;return(h>>>0).toString(36)}
 /* 17. tur: dosya adında rakam yoksa Arapça sıra sayısından (المجلس الأول، الحادي عشر، الثاني والعشرون…) sıra çıkarılır */
 var SIRA_AR={'الاول':1,'الحادي':1,'الثاني':2,'الثالث':3,'الرابع':4,'الخامس':5,'السادس':6,'السابع':7,'الثامن':8,'التاسع':9,'العاشر':10};
-function siraNo(n){var s=normA(rakam(n)).replace(/\.(mp3|opus|ogg)$/i,''),m=s.match(/\d+/);if(m)return+m[0];var v=0,W=s.split(/[\s_\[\]()]+/);
+function siraNo(n){var s=normA(rakam(n)).replace(/\.(mp3|m4a|opus|ogg)$/i,''),m=s.match(/\d+/);if(m)return+m[0];var v=0,W=s.split(/[\s_\[\]()]+/);
  for(var i=0;i<W.length;i++)if(SIRA_AR[W[i]]!=null){v=SIRA_AR[W[i]];break}
  if(v){if(v<10&&/عشر(?!ون|ين)/.test(s))v+=10;if(/العشرون|العشرين/.test(s))v+=20;if(/الثلاثون|الثلاثين/.test(s))v+=30;if(/الاربعون|الاربعين/.test(s))v+=40;if(/الخمسون|الخمسين/.test(s))v+=50}
  else if(/العشرون/.test(s))v=20;else if(/الثلاثون/.test(s))v=30;else if(/الاربعون/.test(s))v=40;else if(/الخمسون/.test(s))v=50;else if(/الستون/.test(s))v=60;return v}
 function iaSure(v){v=String(v||'');return Math.round(v.indexOf(':')>=0?v.split(':').reduce(function(a,x){return a*60+(+x||0)},0):+v||0)}
 function rakam(s){return String(s).replace(/[٠-٩]/g,function(d){return'٠١٢٣٤٥٦٧٨٩'.indexOf(d)})}
 function iaArHazir(k){var ids=k.ia.split('|');return Promise.all(ids.map(function(id){return getJ(IA+'metadata/'+id).then(function(m){
-   var F=(m.files||[]).filter(function(f){return /\.(mp3|opus|ogg)$/i.test(f.name||'')&&f.source==='original'&&!/before-patch/i.test(f.name)});
+   var F=(m.files||[]).filter(function(f){return(k.tur?new RegExp('\\.'+k.tur+'$','i').test(f.name||''):/\.(mp3|opus|ogg)$/i.test(f.name||'')&&f.source==='original')&&!/before-patch/i.test(f.name)});
    if(k.sec)F=F.filter(function(f){return k.sec.indexOf(f.name)>=0});if(k.haric)F=F.filter(function(f){return k.haric.indexOf(f.name)<0});
    if(k.f){var o={};k.f.forEach(function(n,i){o[n]=i+1});F.sort(function(a,b){return(o[a.name]||999)-(o[b.name]||999)})}
    else if(k.sec){var q={};k.sec.forEach(function(n,i){q[n]=i+1});F.sort(function(a,b){return q[a.name]-q[b.name]})}
    else F.sort(function(a,b){return siraNo(a.name)-siraNo(b.name)||(a.name<b.name?-1:1)});
-   return F.map(function(f){var d=String(f.title&&!/[ØÙ]/.test(f.title)?f.title:f.name).replace(/\.(mp3|opus|ogg)$/i,'');if(d.indexOf('»')>=0){var S=d.split('»'),A=S.filter(function(x){return/[\u0600-\u06FF]/.test(x)});d=(A.length?A[0]:S.pop())}d=d.replace(/\s*(mp3)?\s*\(M4A_128K\)/i,'').replace(/_/g,' ').replace(/^(dros audio )?\d{4} \d{3} (?=\D)/,'').replace(/\(\s*\d+kbps\s*\)/i,'').replace(/\s+/g,' ').trim();
+   return F.map(function(f){var d=String(f.title&&!/[ØÙ]/.test(f.title)?f.title:f.name).replace(/\.(mp3|m4a|opus|ogg)$/i,'');if(d.indexOf('»')>=0){var S=d.split('»'),A=S.filter(function(x){return/[\u0600-\u06FF]/.test(x)});d=(A.length?A[0]:S.pop())}d=d.replace(/\s*(mp3)?\s*\(M4A_128K\)/i,'').replace(/_/g,' ').replace(/^(dros audio )?\d{4} \d{3} (?=\D)/,'').replace(/\(\s*\d+kbps\s*\)/i,'').replace(/\s+/g,' ').trim();
     return{d:d,u:IA+'download/'+id+'/'+f.name.split('/').map(encodeURIComponent).join('/'),s:+f.size||0,sn:iaSure(f.length)}})}).catch(function(){return[]})})).then(function(L){
    var P=[].concat.apply([],L);if(P.length>2){var on=P.reduce(function(a,p){var i=0;while(i<a.length&&a[i]===p.d[i])i++;return a.slice(0,i)},P[0].d),c=Math.max(on.lastIndexOf(' '),on.lastIndexOf('-'));if(c>5)P.forEach(function(p){p.d=p.d.slice(c+1).replace(/^[\s،,:_-]+/,'')||p.d})}
    if(P.length){if(P.length===1)P[0].d=k.t;else P.forEach(function(p,i){if(!p.d||/^(www\.)?(morocco.)?islamic\.com$/i.test(p.d)||/^(track)?[\s\d٠-٩.,_()-]*$/i.test(p.d))p.d=(i+1)+'. bölüm'});k.p=P;delete k.lz}delete k._h;return k})}
@@ -201,15 +209,10 @@ var TURKCE=[[63987,'tefsir',"İbn Kesîr Tefsiri (Türkçe okuma)",'İbn Kesîr'
 function turkce(){return Promise.all(TURKCE.map(function(e){return getJ(API+'get-item/'+e[0]+'/tr/json').then(function(x){var k=donustur(x,e[1]);if(!k)return null;
   k.kay='ih';k.dil='tr';k.t=e[2];k.tr='';k.y=[e[3]];k.yz=[];k.d=(x.description||'').trim();k.serh=false;k.o=3;k.r=[e[1],'turkce'];
   k.p.forEach(function(p){if(!p.d||p.d==='null')p.d=decodeURIComponent(String(p.u).split('/').pop()).replace(/\.mp3$/i,'').replace(/^tk_/,'').replace(/ibn_katheer_?/,'').replace(/[_-]+/g,' ').trim()});return k}).catch(function(){return null})})).then(function(L){return L.filter(Boolean)})}
-/* YouTube rafı (9. tur): data/sesli/youtube.json. Ses YouTube'dan indirilmez; uygulama içindeki görünür YouTube oynatıcısında çalar
-   (YouTube kuralları). Bölümler kitap ilk açıldığında data/sesli/yt/<liste>.json'dan okunur. */
-function youtube(){return getJ('data/sesli/youtube.json?v='+KSURUM).then(function(j){return(j.kitaplar||[]).map(function(e){var tk=e.dil==='tr';
-  return{id:'yt-'+e.yt,yt:e.yt,kay:'yt',dil:e.dil,lz:1,t:e.t,tr:e.tr||'',y:[e.y],yz:e.kanal?[e.kanal]:[],kanal:e.kanal||'',kurl:e.kurl||'',n:e.n,sn:e.sn,d:'',r:e.r.split(','),serh:false,o:tk?3:2,z:0,p:[{d:'',u:'',s:0}],pdf:null}})}).catch(function(){return[]})}
-function ytHazir(k){return getJ('data/sesli/yt/'+k.yt+'.json?v='+KSURUM).then(function(L){if(L&&L.length){k.p=L.map(function(v){return{d:v[1],u:'yt:'+v[0],s:0,sn:v[2]}});delete k.lz}delete k._h;return k}).catch(function(){delete k._h;return k})}
 function saat(sn){sn=+sn||0;var s=Math.floor(sn/3600),d=Math.round(sn%3600/60);return s?s+' sa'+(d?' '+d+' dk':''):d+' dk'}
-function boy(k){return(k.kay==='yt'||k.iaar)?saat(k.sn||k.p.reduce(function(a,p){return a+(p.sn||0)},0)):mb(k.p.reduce(function(a,p){return a+(p.s||0)},0))}
+function boy(k){return k.iaar?saat(k.sn||k.p.reduce(function(a,p){return a+(p.sn||0)},0)):mb(k.p.reduce(function(a,p){return a+(p.s||0)},0))}
 function ltr(k){return k.dil==='en'||k.dil==='tr'}
-function hazir(k){if(!k||!k.lz)return Promise.resolve(k);if(k._h)return k._h;if(k.kay==='yt'){k._h=ytHazir(k);return k._h}if(k.iaar){k._h=iaArHazir(k);return k._h}
+function hazir(k){if(!k||!k.lz)return Promise.resolve(k);if(k._h)return k._h;if(k.iaar){k._h=iaArHazir(k);return k._h}
  k._h=arsivKitap({ia:k.ia,r:k.r,t:k.t,y:k.y,tr:k.tr,dil:k.dil}).then(function(x){delete k._h;if(x){k.p=x.p;k.d=x.d;delete k.lz}return k});return k._h}
 function arsiv(){return getJ('data/sesli/arsiv.json?v='+KSURUM).then(function(j){return Promise.all((j.kitaplar||[]).map(arsivKitap))}).then(function(L){return L.filter(Boolean)}).catch(function(){return[]})}
 /* IslamHouse'ta raf kategorilerinde olmayan klasik okumalar (İbn Kesîr ve Beğavî tefsir serileri, Sahâbe tabloları, Buhârî/Müslim okumaları…):
@@ -218,7 +221,7 @@ function ekler(L,say){var out=[],i=0;
   function bir(){if(i>=L.length)return Promise.resolve();var e=L[i++];return getJ(API+'get-item/'+e[0]+'/ar/json').then(function(x){var k=donustur(x,e[1]);if(k)out.push(k)}).catch(function(){}).then(function(){say();return bir()})}
   var w=[];for(var n=0;n<8;n++)w.push(bir());return Promise.all(w).then(function(){return out})}
 function insa(ilerle){var K={},bitti=0,top=KATEG.length+1;function say(){bitti++;if(ilerle)ilerle(bitti,top)}
- var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=Promise.all([arsiv(),librivox(),turkce(),youtube(),iaAr()]).then(function(X){var g={};X[0].forEach(function(k){g[k.ia]=1});return X[0].concat(X[1].filter(function(k){return!g[k.ia]}),X[2],X[3],X[4])}),ekP=getJ('data/sesli/ih-ek.json?v='+KSURUM).then(function(j){var L=j.kitaplar||[];top+=L.length-1;return ekler(L,say)}).catch(function(){say();return[]});
+ var pdfP=getJ('data/sesli/pdf.json?v='+KSURUM).catch(function(){return{}}),arP=Promise.all([arsiv(),librivox(),turkce(),iaAr()]).then(function(X){var g={};X[0].forEach(function(k){g[k.ia]=1});return X[0].concat(X[1].filter(function(k){return!g[k.ia]}),X[2],X[3])}),ekP=getJ('data/sesli/ih-ek.json?v='+KSURUM).then(function(j){var L=j.kitaplar||[];top+=L.length-1;return ekler(L,say)}).catch(function(){say();return[]});
  return Promise.all(KATEG.map(function(c){var url=function(p){return API+'get-category-items/'+c[0]+'/audios/ar/ar/'+p+'/50/json'};
   return getJ(url(1)).then(function(j){var n=+((j.links||{}).pages_number)||1,ps=[Promise.resolve(j)];top+=n-1;if(ilerle)ilerle(bitti,top);
    for(var i=2;i<=n;i++)ps.push(getJ(url(i)).then(function(x){say();return x}).catch(function(){say();return{}}));say();return Promise.all(ps)})
@@ -270,21 +273,21 @@ var YILDIZ='<svg class="yz8" viewBox="0 0 100 100" aria-hidden="true"><path d="M
 function kapak(k){var c=RAF_RENK[k.r[0]]||RAF_RENK.kitap,st=S.k[k.id],y=0;
  if(st&&k.p.length&&!k.lz){y=Math.round(100*((st.b||[]).length)/k.p.length)}
  return'<div class="sk-kp" style="--k1:'+c[0]+';--k2:'+c[1]+'">'+YILDIZ+'<span class="rz">'+esc(RAF_AR[k.r[0]]||'')+'</span><div class="t"'+(ltr(k)?' dir="ltr" style="font-family:var(--disp)"':'')+'>'+esc(k.t)+'</div><div class="y"'+(ltr(k)?' dir="ltr"':'')+'>'+esc(k.y[0]||'')+'</div>'+(y?'<span class="bd" style="width:'+y+'%"></span>':'')+'</div>'}
-var IKON={akaid:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.700 19.400l1.200-6L3.400 9.300l6-.7z"/>',hadis:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',fikih:'<path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6h6zM19 7l-3 6h6z"/>',usul:'<path d="M12 20v-7M12 13c0-4-6-3-6-8M12 13c0-4 6-3 6-8M12 13V4"/>',tefsir:'<path d="M12 7c-2.500-1.600-5.500-2-9-2v13c3.500 0 6.500.4 9 2 2.500-1.600 5.500-2 9-2V5c-3.500 0-6.500.4-9 2zM12 7v13"/>',tecvid:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',nahiv:'<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>',mutun:'<path d="M7 3h11v18H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 8h6M9 12h6"/>',ahlak:'<path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11z"/>',siyer:'<path d="M4 20V11c0-4 4-5 8-8 4 3 8 4 8 8v9zM10 20v-5a2 2 0 0 1 4 0v5"/>',arapca:'<path d="M20 4C11 4 6 9 5 19M5 19c7 0 12-3 13-9M9 14h6"/>'};
+var IKON={akaid:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.700 19.400l1.200-6L3.400 9.300l6-.7z"/>',hadis:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',fikih:'<path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6h6zM19 7l-3 6h6z"/>',usul:'<path d="M12 20v-7M12 13c0-4-6-3-6-8M12 13c0-4 6-3 6-8M12 13V4"/>',tefsir:'<path d="M12 7c-2.500-1.600-5.500-2-9-2v13c3.500 0 6.500.4 9 2 2.500-1.600 5.500-2 9-2V5c-3.500 0-6.500.4-9 2zM12 7v13"/>',tecvid:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',nahiv:'<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>',mutun:'<path d="M7 3h11v18H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 8h6M9 12h6"/>',ahlak:'<path d="M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11z"/>',siyer:'<path d="M4 20V11c0-4 4-5 8-8 4 3 8 4 8 8v9zM10 20v-5a2 2 0 0 1 4 0v5"/>',arapca:'<path d="M20 4C11 4 6 9 5 19M5 19c7 0 12-3 13-9M9 14h6"/>',roman:'<path d="M6 3h11a2 2 0 0 1 2 2v16l-3-2-3 2-3-2-4 2V3z"/><path d="M9 8h6M9 12h4"/>'};
 function rafIkon(r){return'<svg class="ik8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(IKON[r]||IKON.tefsir)+'</svg>'}
-function kart(k){return'<div class="sk-k" data-id="'+k.id+'">'+kapak(k)+'<div class="ad">'+esc(k.tr||k.t)+'</div><div class="alt">'+(k.iaar?boy(k):k.lz?rafAd(k.r[0]):k.p.length>1?k.p.length+' bölüm':mb(k.p[0].s))+(k.pdf?'<i>📖 metin</i>':'')+'</div></div>'}
+function kart(k){return'<div class="sk-k" data-id="'+k.id+'">'+kapak(k)+'<div class="ad">'+esc(k.tr||k.t)+'</div><div class="alt">'+(k.iaar?boy(k):k.lz?rafAd(k.r[0]):k.p.length>1?k.p.length+' bölüm':mb(k.p[0].s))+(k.pdf?'<i>📖 Metinli</i>':'')+'</div></div>'}
 
 /* ---------- ekranlar (Ravi tarzı: Kitaplar · Kategoriler · Müellifler · Okuyucular; ♡ Kitaplığım) ---------- */
 var mul='',oku='',sira='one',SIRA={one:'Önerilen',ad:'Ada göre (elif-bâ)',bol:'Bölüm sayısına göre',yeni:'Yeni eklenenler'};
-function okuyucular(k){if(k.kay==='ia')return['LibriVox gönüllüleri'];if(k.kay==='yt')return k.kanal?[k.kanal]:[];var a=normA(k.y[0]||'');return(k.yz||[]).filter(function(x){return x&&normA(x)!==a&&k.y.indexOf(x)<0})}
+function okuyucular(k){if(k.iaar)return[];if(k.kay==='ia')return['LibriVox gönüllüleri'];var a=normA(k.y[0]||'');return(k.yz||[]).filter(function(x){return x&&normA(x)!==a&&k.y.indexOf(x)<0})}
 function muellif(k){return k.y[0]||'—'}
 function uygun(k){var nq=norm(q);return bolumde(k)&&(!raf||k.r.indexOf(raf)>=0)&&(!mul||muellif(k)===mul)&&(!oku||okuyucular(k).indexOf(oku)>=0)&&(!nq||norm(k.t+' '+(k.tr||'')+' '+k.y.join(' ')+' '+(k.yz||[]).join(' ')+' '+k.d+' '+k.r.map(rafAd).join(' ')).indexOf(nq)>=0)}
 function sirala(L){var c=L.slice();if(sira==='ad')c.sort(function(a,b){return String(a.t).localeCompare(String(b.t),'ar')});else if(sira==='bol')c.sort(function(a,b){return b.p.length-a.p.length});else if(sira==='yeni')c.sort(function(a,b){return(+b.z||0)-(+a.z||0)});return c}
 var SV_K='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>',SV_B='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 7c-2.5-1.6-5.5-2-9-2v13c3.5 0 6.5.4 9 2 2.5-1.6 5.5-2 9-2V5c-3.5 0-6.5.4-9 2zM12 7v13"/></svg>',SV_O='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 function satir(k){var st=S.k[k.id],y=0,en=ltr(k),fav=S.fav.indexOf(k.id)>=0;if(st&&k.p.length&&!k.lz)y=Math.round(100*((st.b||[]).length)/k.p.length);
- var n=k.kay==='yt'&&k.lz?k.n:k.p.length,bt=boy(k),ust=k.tr&&!en?'<b>'+esc(k.tr)+'</b><span class="ar2" lang="ar">'+esc(k.t)+'</span>':'<b'+(en?'':' class="ar" lang="ar"')+'>'+esc(k.t)+'</b>';
- var mt=[];if(k.kay==='yt'||k.iaar){if(bt)mt.push(bt)}if(k.lz&&k.kay!=='yt'&&!k.iaar)mt.push(rafAd(k.r[0]));else mt.push((k.iaar&&k.lz?k.n:n)+' bölüm');if(k.pdf)mt.push('Metinli');
- return'<div class="sk-sat kt" data-id="'+esc(String(k.id))+'"><div class="kpm">'+kapak(k)+'</div><div class="bil">'+ust+'<span class="yz" dir="auto">'+esc(k.y.join(en?', ':'، ')||'—')+'</span><span class="mt">'+(k.yeni?'<i>Yeni</i>':'')+'<span>'+esc(mt.join(' · '))+'</span></span>'+(y?'<span class="ilr"><i style="width:'+y+'%"></i></span>':'')+'</div><div class="dgm"><button class="oy" data-dn aria-label="Dinle">'+SV_O+'</button><button class="ek'+(fav?' on':'')+'" data-ek aria-label="'+(fav?'Kitaplığımdan çıkar':'Kitaplığıma ekle')+'">'+(fav?'♥':'♡')+'</button></div></div>'}
+ var n=k.p.length,bt=boy(k),ust=k.tr&&!en?'<b>'+esc(k.tr)+'</b><span class="ar2" lang="ar">'+esc(k.t)+'</span>':'<b'+(en?'':' class="ar" lang="ar"')+'>'+esc(k.t)+'</b>';
+ var mt=[];if(k.iaar&&bt)mt.push(bt);if(k.lz&&!k.iaar)mt.push(rafAd(k.r[0]));else mt.push((k.iaar&&k.lz?k.n:n)+' bölüm');
+ return'<div class="sk-sat kt" data-id="'+esc(String(k.id))+'"><div class="kpm">'+kapak(k)+'</div><div class="bil">'+ust+'<span class="yz" dir="auto">'+esc(k.y.join(en?', ':'، ')||'—')+'</span><span class="mt">'+(k.yeni?'<i>Yeni</i>':'')+(k.pdf?'<i>📖 Metinli</i>':'')+'<span>'+esc(mt.join(' · '))+'</span></span>'+(y?'<span class="ilr"><i style="width:'+y+'%"></i></span>':'')+'</div><div class="dgm"><button class="oy" data-dn aria-label="Dinle">'+SV_O+'</button><button class="ek'+(fav?' on':'')+'" data-ek aria-label="'+(fav?'Kitaplığımdan çıkar':'Kitaplığıma ekle')+'">'+(fav?'♥':'♡')+'</button></div></div>'}
 function adSatir(ad,n,veri,ar){var h=String(ad).replace(/^(الإمام|الشيخ|الحافظ|أبو|ابن|ال)\s*/,'').replace(/^ال(?=..)/,'').charAt(0);
  return'<div class="sk-sat ks" '+veri+'><span class="hr'+(ar?' ar':'')+'">'+esc(h)+'</span><div class="bil"><b dir="auto"'+(ar?' class="ar"':'')+'>'+esc(ad)+'</b><small>'+n.toLocaleString('tr-TR')+' kitap</small></div><span class="ok">›</span></div>'}
 function bagla(el){$$('.sk-sat[data-id]',el).forEach(function(d){var k=BYID[d.dataset.id];d.onclick=function(e){if(e.target.closest('[data-dn]')){var s_=S.k[k.id]||{};cal_(k,s_.son?s_.p:0,s_.son?s_.t:0,true);return}var b=e.target.closest('[data-ek]');if(b){var i=S.fav.indexOf(k.id);if(i>=0)S.fav.splice(i,1);else S.fav.unshift(k.id);kaydet();b.classList.toggle('on',i<0);b.textContent=i<0?'♥':'♡';toast(i<0?'Kitaplığına eklendi':'Kitaplığından çıkarıldı');if(sek==='kitaplik')ciz();return}detay(k)}})}
@@ -326,18 +329,18 @@ function kitaplik(ic){sayiYaz(null);var alt='<div class="sk-alt2"><button data-k
   '<div class="sk-bas"><h2>Dinlediklerim</h2><small>'+G.length+'</small></div>'+(G.length?'<div class="sk-ls">'+G.map(satir).join('')+'</div>':'<div class="sk-bos">Henüz dinlenen kitap yok.</div>');bagla(ic)}
  $$('[data-k]',ic).forEach(function(b){b.onclick=function(){sek=b.dataset.k;ciz()}})}
 function isaretler(ic,alt){var I=S.is.slice().sort(function(a,b){return b.z-a.z});
- ic.innerHTML=alt+'<div class="sk-bas"><h2>İşaretlerim ve notlarım</h2><small>'+I.length+'</small></div>'+(I.length?'<div class="sk-ii">'+I.map(function(x,i){var k=BYID[x.id];if(!k)return'';return'<div class="i" data-i="'+S.is.indexOf(x)+'"><span class="z">'+sure(x.t)+'</span><div class="m"><b>'+esc(k.t)+'</b><small>'+(k.p.length>1?(x.p+1)+'. bölüm · ':'')+(x.n?esc(x.n):'İşaret')+'</small></div><button data-sil aria-label="Sil">🗑</button></div>'}).join('')+'</div>':'<div class="sk-bos">Dinlerken oynatıcıdaki 🔖 ile bulunduğun yeri işaretleyip not düşebilirsin.</div>');
- $$('.sk-ii .i',ic).forEach(function(d){var x=S.is[+d.dataset.i];d.onclick=function(e){if(e.target.closest('[data-sil]')){S.is.splice(+d.dataset.i,1);kaydet();ciz();return}cal_(BYID[x.id],x.p,x.t,true)}})}
+ ic.innerHTML=alt+'<div class="sk-bas"><h2>İşaretlerim ve notlarım</h2><small>'+I.length+'</small></div>'+(I.length?'<div class="sk-ii">'+I.map(function(x,i){var k=BYID[x.id];if(!k)return eskiYT(x.id)?'<div class="i" data-i="'+S.is.indexOf(x)+'"><span class="z">'+sure(x.t)+'</span><div class="m"><b>Kaldırılan YouTube kitabı</b><small>'+(x.p+1)+'. bölüm · '+esc(x.n)+'</small></div><button data-sil aria-label="Sil">🗑</button></div>':'';return'<div class="i" data-i="'+S.is.indexOf(x)+'"><span class="z">'+sure(x.t)+'</span><div class="m"><b>'+esc(k.t)+'</b><small>'+(k.p.length>1?(x.p+1)+'. bölüm · ':'')+(x.n?esc(x.n):'İşaret')+'</small></div><button data-sil aria-label="Sil">🗑</button></div>'}).join('')+'</div>':'<div class="sk-bos">Dinlerken oynatıcıdaki 🔖 ile bulunduğun yeri işaretleyip not düşebilirsin.</div>');
+ $$('.sk-ii .i',ic).forEach(function(d){var x=S.is[+d.dataset.i];d.onclick=function(e){if(e.target.closest('[data-sil]')){S.is.splice(+d.dataset.i,1);kaydet();ciz();return}if(BYID[x.id])cal_(BYID[x.id],x.p,x.t,true)}})}
 var YER={kitap:'Kitaplarda ara',kat:'Kategorilerde ara',mul:'Müelliflerde ara',oku:'Okuyucularda ara'};
 function sekGec(s){sek=s;q='';goster=60;var i=$('#skQ');i.value='';i.placeholder=YER[s]||'Kitaplarda ara';$('#skSira').style.visibility=s==='kitap'?'':'hidden';ciz();scrollTo(0,0)}
 
 /* ---------- kitap sayfası ---------- */
 function detay(k){if(k&&k.lz){toast('Bölümler yükleniyor…');hazir(k).then(function(){if(k.lz)toast('Bölümler alınamadı; internet bağlantısını kontrol edin.');else detay(k)});return}if(!k)return;var st=S.k[k.id]||{},w=document.createElement('div');w.className='sk-sh';
  var fav=S.fav.indexOf(k.id)>=0;
- var rc=RAF_RENK[k.r[0]]||RAF_RENK.kitap;w.innerHTML='<div class="sk-shi"><div class="sk-ust" style="--k1:'+rc[0]+';--k2:'+rc[1]+'">'+YILDIZ+'<button class="sk-kpt" data-x aria-label="Kapat">✕</button><div class="sk-det">'+kapak(k)+'<h3 dir="auto">'+esc(k.tr||k.t)+'</h3>'+(k.tr?'<div class="ar3" lang="ar" dir="rtl">'+esc(k.t)+'</div>':'')+'<div class="yz" dir="auto">'+esc(k.y.join(ltr(k)?', ':'، '))+'</div><div class="ozt"><span>'+esc(k.r.map(rafAd).join(', '))+'</span><span>'+k.p.length+' bölüm</span>'+(boy(k)?'<span>'+boy(k)+'</span>':'')+'</div>'+(k.kay==='yt'?'<span class="sk-ytk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#e62117"/><path d="M10 9v6l5-3z" fill="#fff"/></svg>YouTube · '+esc(k.kanal||'kanal')+'</span>':'')+'</div></div>'+
+ var rc=RAF_RENK[k.r[0]]||RAF_RENK.kitap;w.innerHTML='<div class="sk-shi"><div class="sk-ust" style="--k1:'+rc[0]+';--k2:'+rc[1]+'">'+YILDIZ+'<button class="sk-kpt" data-x aria-label="Kapat">✕</button><div class="sk-det">'+kapak(k)+'<h3 dir="auto">'+esc(k.tr||k.t)+'</h3>'+(k.tr?'<div class="ar3" lang="ar" dir="rtl">'+esc(k.t)+'</div>':'')+'<div class="yz" dir="auto">'+esc(k.y.join(ltr(k)?', ':'، '))+'</div><div class="ozt"><span>'+esc(k.r.map(rafAd).join(', '))+'</span><span>'+k.p.length+' bölüm</span>'+(boy(k)?'<span>'+boy(k)+'</span>':'')+'</div>'+'</div></div>'+
   (k.d?'<div class="sk-ac" dir="auto"'+(ltr(k)?' style="text-align:left;font-family:inherit;font-size:15px"':' lang="ar"')+'>'+esc(k.d)+'</div>':'')+
   '<div class="sk-bt"><button class="a" data-dinle>▶ '+(st.son?'Kaldığın yerden: '+(k.p.length>1?(st.p+1)+'. bölüm, ':'')+sure(st.t):'Dinle')+'</button>'+(k.pdf?'<button class="a" data-metin style="background:var(--gold)">📖 Metinle dinle</button>':'')+'<button class="b'+(fav?' on':'')+'" data-fav>'+(fav?'♥ Kayıtlı':'♡ Kaydet')+'</button></div>'+
-  (k.pdf?'<p style="font-size:13px;color:var(--muted);margin:4px 0">“Metinle dinle” kitabın PDF’ini ('+(mb(k.pdf.s)||'boyutu bilinmiyor')+') bir kez indirir; sonra internetsiz de açılır. Ses altta çalmaya devam eder, sayfayı sen çevirirsin.</p>':'')+
+  (k.pdf?'<p style="font-size:13px;color:var(--muted);margin:4px 16px">“Metinle dinle” kitabın PDF’ini ('+(k.cilt?k.cilt.length+' cilt; ilki '+mb(k.pdf.s):mb(k.pdf.s)||'boyutu bilinmiyor')+') bir kez indirir; sonra internetsiz de açılır. Ses altta çalmaya devam eder, sayfayı sen çevirirsin.</p>':'')+
   '<div class="sk-bas"><h2>Bölümler</h2><small>'+k.p.length+'</small></div><div class="sk-bl">'+k.p.map(function(p,i){var bit=(st.b||[]).indexOf(i)>=0;return'<div class="p'+(cal&&cal.k.id===k.id&&cal.i===i?' cal':'')+'" data-i="'+i+'"><span class="n">'+(i+1)+'</span><span class="d" dir="auto">'+esc(p.d||k.t)+'</span>'+(bit?'<span class="bit">✓</span>':'')+'<small>'+(p.sn?sure(p.sn):mb(p.s))+'</small></div>'}).join('')+'</div>'+
   '</div>';
  document.body.appendChild(w);
@@ -347,40 +350,6 @@ function detay(k){if(k&&k.lz){toast('Bölümler yükleniyor…');hazir(k).then(f
  w.querySelector('[data-fav]').onclick=function(){var i=S.fav.indexOf(k.id);if(i>=0)S.fav.splice(i,1);else S.fav.unshift(k.id);kaydet();this.classList.toggle('on',i<0);this.textContent=i<0?'♥ Kayıtlı':'♡ Kaydet';ciz()};
  $$('.sk-bl .p',w).forEach(function(d){d.onclick=function(){kapa();var i=+d.dataset.i;cal_(k,i,(st.p===i&&st.son)?st.t:0,true)}})}
 
-/* ---------- ses kaynağı: <audio> ya da YouTube oynatıcısı ----------
-   Aynı arayüz (src, play, pause, currentTime, duration, paused, playbackRate, olaylar). "yt:<videoId>" adresi
-   YouTube IFrame oynatıcısına gider; oynatıcı #skYT kutusunda görünür durur (YouTube kuralı: ses ayrılmaz, oynatıcı gizlenmez). */
-function sesKur(AE){
- var W=document.createElement('span'),mod='a',yt=null,api=null,vid='',bas=0,oyna=false,durum=-1,hiz=1,basladi=false,tik=null,bekle=null;
- function yay(n){W.dispatchEvent(new Event(n))}
- ['timeupdate','play','pause','ended','error','waiting','playing','loadedmetadata'].forEach(function(n){AE.addEventListener(n,function(){if(mod==='a')yay(n)})});
- function apiYukle(){if(api)return api;api=new Promise(function(ok,no){if(window.YT&&YT.Player)return ok();var e=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){if(e)try{e()}catch(x){}ok()};
-  var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.async=true;s.onerror=function(){api=null;no()};document.head.appendChild(s)});return api}
- function kutu(on){var b=document.getElementById('skYT');if(b)b.classList.toggle('on',!!on);document.body.classList.toggle('sk-yt',!!on);requestAnimationFrame(function(){document.documentElement.style.setProperty('--skh',P.offsetHeight+'px')})}
- function zaman(){clearInterval(tik);tik=setInterval(function(){if(mod==='y'&&durum===1)yay('timeupdate')},500)}
- function baslat(){bekle=null;if(mod!=='y')return;var id=vid;kutu(oyna);apiYukle().then(function(){if(mod!=='y'||id!==vid)return;
-   var o={videoId:id,startSeconds:Math.floor(bas||0)};
-   if(!yt){yt=new YT.Player('skYTp',{width:'100%',height:'100%',videoId:id,playerVars:{playsinline:1,rel:0,controls:0,disablekb:1,fs:0,iv_load_policy:3,modestbranding:1,start:Math.floor(bas||0),origin:location.origin},events:{
-     onReady:function(){try{yt.setPlaybackRate(hiz)}catch(e){}if(oyna)yt.playVideo()},
-     onStateChange:function(e){durum=e.data;if(e.data===1){basladi=true;try{yt.setPlaybackRate(hiz)}catch(x){}yay('play');yay('playing');zaman()}else if(e.data===2)yay('pause');else if(e.data===0){kutu(false);yay('pause');yay('ended')}else if(e.data===3)yay('waiting')},
-     onError:function(){oyna=false;durum=-1;yay('error');yay('pause')}}})}
-   else if(oyna)yt.loadVideoById(o);else yt.cueVideoById(o);basladi=false}).catch(function(){oyna=false;yay('error');yay('pause')})}
- var A={addEventListener:function(n,f,o){W.addEventListener(n,f,o)},removeEventListener:function(n,f){W.removeEventListener(n,f)},dispatchEvent:function(e){return W.dispatchEvent(e)},
-  load:function(){if(mod==='a')AE.load()},
-  play:function(){if(mod==='a')return AE.play();oyna=true;kutu(true);if(yt&&yt.playVideo&&!bekle){if(!basladi&&bas>1&&yt.loadVideoById)yt.loadVideoById({videoId:vid,startSeconds:Math.floor(bas)});else yt.playVideo()}return Promise.resolve()},
-  pause:function(){if(mod==='a')return AE.pause();oyna=false;kutu(false);if(yt&&yt.pauseVideo)yt.pauseVideo()}};
- Object.defineProperties(A,{
-  src:{get:function(){return mod==='y'?'yt:'+vid:AE.src},set:function(u){u=String(u||'');
-   if(/^yt:/.test(u)){if(mod==='a'){AE.pause()}mod='y';vid=u.slice(3);bas=0;oyna=false;durum=-1;basladi=false;if(yt&&yt.pauseVideo)try{yt.pauseVideo()}catch(e){}if(!bekle)bekle=setTimeout(baslat,0)}
-   else{if(mod==='y'){if(yt&&yt.stopVideo)try{yt.stopVideo()}catch(e){}kutu(false);clearInterval(tik)}mod='a';AE.src=u}}},
-  readyState:{get:function(){return mod==='y'?1:AE.readyState}},
-  paused:{get:function(){return mod==='y'?!(durum===1||durum===3||(bekle&&oyna)):AE.paused}},
-  currentTime:{get:function(){if(mod==='a')return AE.currentTime;if(!basladi||!yt||!yt.getCurrentTime)return bas;return yt.getCurrentTime()||0},
-   set:function(t){if(mod==='a'){AE.currentTime=t;return}if(!basladi||!yt){bas=t;return}yt.seekTo(t,true);yay('timeupdate')}},
-  duration:{get:function(){if(mod==='a')return AE.duration;var d=yt&&yt.getDuration?yt.getDuration():0;return d||NaN}},
-  playbackRate:{get:function(){return mod==='a'?AE.playbackRate:hiz},set:function(r){AE.playbackRate=r;hiz=r;if(yt&&yt.setPlaybackRate)try{yt.setPlaybackRate(r)}catch(e){}}},
-  defaultPlaybackRate:{get:function(){return AE.defaultPlaybackRate},set:function(r){AE.defaultPlaybackRate=r}}});
- return A}
 /* ---------- oynatıcı ---------- */
 var IK={oy:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>',dur:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>'};
 function dugme(){var h=A.paused?IK.oy:IK.dur;$$('[data-oy]',P).forEach(function(b){b.innerHTML=h})}
@@ -405,7 +374,7 @@ A.addEventListener('ended',function(){if(!cal)return;var s=S.k[cal.k.id];if(s&&s
  if(tekrar){A.currentTime=0;A.play();return}
  if(uykuSon){uykuSon=false;uykuGoster();s.t=0;kaydet();dugme();return}
  if(cal.i<cal.k.p.length-1)cal_(cal.k,cal.i+1,0,true);else{s.t=0;kaydet();dugme();toast('Kitap bitti. Allah faydalı kılsın.')}});
-A.addEventListener('error',function(){if(cal)toast(/^yt:/.test(A.src)?'Bu bölüm YouTube oynatıcısında açılamadı. Bir sonraki bölümü deneyebilirsin.':'Ses açılamadı. İnternet bağlantını kontrol et.')});
+A.addEventListener('error',function(){if(cal)toast('Ses açılamadı. İnternet bağlantını kontrol et.')});
 A.addEventListener('waiting',function(){$('#skpP').style.opacity=.5});A.addEventListener('playing',function(){$('#skpP').style.opacity=''});
 function oyDur(){if(!cal)return;if(A.paused)A.play().catch(function(){});else A.pause()}
 function atla(n){if(!cal)return;A.currentTime=Math.max(0,Math.min((A.duration||1e9)-1,(A.currentTime||0)+n))}
@@ -414,7 +383,7 @@ $('[data-i30]',P).onclick=function(){atla(30)};
 $('[data-onc]',P).onclick=function(){if(!cal)return;if(A.currentTime>5||cal.i===0)A.currentTime=0;else cal_(cal.k,cal.i-1,0,!A.paused)};
 $('[data-son]',P).onclick=function(){if(cal&&cal.i<cal.k.p.length-1)cal_(cal.k,cal.i+1,0,!A.paused)};
 $$('[data-buyut]',P).forEach(function(b){b.onclick=function(){P.classList.toggle('buyuk');$('#skpOk').setAttribute('d',P.classList.contains('buyuk')?'M6 9l6 6 6-6':'M6 15l6-6 6 6');A.dispatchEvent(new Event('timeupdate'))}});
-$('[data-kapat]',P).onclick=function(){ilerle();cal=null;try{A.pause()}catch(e){}A.src='';P.classList.remove('on','buyuk');$('#skpOk').setAttribute('d','M6 15l6-6 6 6');document.body.classList.remove('sk-pl','sk-yt');var b=document.getElementById('skYT');if(b)b.classList.remove('on');try{if('mediaSession' in navigator)navigator.mediaSession.metadata=null}catch(e){}};
+$('[data-kapat]',P).onclick=function(){ilerle();cal=null;try{A.pause()}catch(e){}A.src='';P.classList.remove('on','buyuk');$('#skpOk').setAttribute('d','M6 15l6-6 6 6');document.body.classList.remove('sk-pl');try{if('mediaSession' in navigator)navigator.mediaSession.metadata=null}catch(e){}};
 $('[data-cz]',P).onclick=function(e){var r=this.getBoundingClientRect();if(A.duration)A.currentTime=A.duration*(e.clientX-r.left)/r.width};
 var surukleniyor=false,R=$('#skpR');R.oninput=function(){surukleniyor=true;if(A.duration)$('#skpS').textContent=sure(A.duration*R.value/1000)};R.onchange=function(){if(A.duration)A.currentTime=A.duration*R.value/1000;surukleniyor=false};
 function hizGoster(){$('#skpH').textContent=String(S.hiz).replace('.',',')+'×'}hizGoster();
@@ -427,26 +396,26 @@ $('[data-isaret]',P).onclick=function(){if(!cal)return;var t=A.currentTime||0;me
 $('[data-bolum]',P).onclick=function(){if(!cal)return;var k=cal.k,s=S.k[k.id]||{b:[]};menu('<h4>Bölümler</h4><div class="sk-bl" style="max-height:55vh;overflow:auto">'+k.p.map(function(p,i){return'<div class="p'+(i===cal.i?' cal':'')+'" data-i="'+i+'"><span class="n">'+(i+1)+'</span><span class="d" dir="auto">'+esc(p.d||k.t)+'</span>'+((s.b||[]).indexOf(i)>=0?'<span class="bit">✓</span>':'')+'</div>'}).join('')+'</div>'+
  (S.is.some(function(x){return x.id===k.id})?'<h4 style="margin-top:14px">Bu kitaptaki işaretlerin</h4><div class="sk-ii">'+S.is.filter(function(x){return x.id===k.id}).map(function(x){return'<div class="i" data-p="'+x.p+'" data-t="'+x.t+'"><span class="z">'+sure(x.t)+'</span><div class="m"><small>'+(k.p.length>1?(x.p+1)+'. bölüm · ':'')+(x.n?esc(x.n):'İşaret')+'</small></div></div>'}).join('')+'</div>':''),
  function(m){$$('.sk-bl .p',m).forEach(function(d){d.onclick=function(){m.kapa();cal_(k,+d.dataset.i,0,true)}});$$('.sk-ii .i',m).forEach(function(d){d.onclick=function(){m.kapa();cal_(k,+d.dataset.p,+d.dataset.t,true)}})})};
-$('[data-metin]',P).onclick=metinAc;
+$('[data-metin]',P).onclick=function(){metinAc()};
 function menu(h,f){var w=document.createElement('div');w.className='sk-mn';w.innerHTML='<div>'+h+'</div>';document.body.appendChild(w);w.kapa=function(){w.remove()};w.onclick=function(e){if(e.target===w)w.kapa()};f(w)}
 if('mediaSession' in navigator){try{var ms=navigator.mediaSession;ms.setActionHandler('play',function(){A.play()});ms.setActionHandler('pause',function(){A.pause()});ms.setActionHandler('seekbackward',function(){atla(-15)});ms.setActionHandler('seekforward',function(){atla(30)});
  ms.setActionHandler('previoustrack',function(){$('[data-onc]',P).click()});ms.setActionHandler('nexttrack',function(){$('[data-son]',P).click()})}catch(e){}}
 addEventListener('pagehide',ilerle);document.addEventListener('visibilitychange',function(){if(document.hidden)ilerle()});
 
 /* ---------- metinle dinleme ---------- */
-function metinAc(){if(!cal||!cal.k.pdf)return;var k=cal.k;
- if(!window.Kitaplik||!Kitaplik.acUrl){toast('Okuyucu yükleniyor, bir saniye…');setTimeout(metinAc,800);return}
+function metinAc(c){if(!cal||!cal.k.pdf)return;var k=cal.k,C=k.cilt;
+ if(!c&&C){menu('<h4>Hangi cildi açalım?</h4><div class="sec">'+C.map(function(x,i){return'<button data-c="'+i+'">'+esc(x.c||(i+1)+'. cilt')+'</button>'}).join('')+'</div>',function(m){$$('[data-c]',m).forEach(function(b){b.onclick=function(){m.kapa();metinAc(C[+b.dataset.c])}})});return}
+ if(!window.Kitaplik||!Kitaplik.acUrl){toast('Okuyucu yükleniyor, bir saniye…');setTimeout(function(){metinAc(c)},800);return}
+ var x=c||k.pdf,n=C?C.indexOf(x):0;
  P.classList.remove('buyuk');$('#skpOk').setAttribute('d','M6 15l6-6 6 6');document.body.classList.add('sk-oku');document.documentElement.style.setProperty('--skh',P.offsetHeight+'px');
- Kitaplik.acUrl(k.pdf.u,{id:'ih'+k.id,ad:k.t,ilim:'sesli',ilimAd:'Sesli Kitaplık'},function(){document.body.classList.remove('sk-oku')})}
+ Kitaplik.acUrl(x.u,{id:'ih'+k.id+(n>0?'-c'+(n+1):''),ad:k.t+(C&&x.c?' · '+x.c:''),ilim:'sesli',ilimAd:'Sesli Kitaplık'},function(){document.body.classList.remove('sk-oku')})}
 
 /* ---------- başlat ---------- */
 $$('.sk-tab button').forEach(function(b){b.onclick=function(){raf='';mul='';oku='';sekGec(b.dataset.s)}});
 $('#skKut').onclick=function(){if(sek==='kitaplik'||sek==='isaret')sekGec('kitap');else{sek='kitaplik';ciz();scrollTo(0,0)}};
 $('#skSira').onclick=function(){menu('<h4>Sırala</h4><div class="sec">'+Object.keys(SIRA).map(function(k){return'<button data-o="'+k+'"'+(k===sira?' class="on"':'')+'>'+SIRA[k]+'</button>'}).join('')+'</div>',function(m){$$('[data-o]',m).forEach(function(b){b.onclick=function(){sira=b.dataset.o;goster=60;m.kapa();ciz()}})})};
 var qT;$('#skQ').oninput=function(){var v=this.value;clearTimeout(qT);qT=setTimeout(function(){q=v.trim();goster=60;if(sek==='kitaplik'||sek==='isaret')sek='kitap';ciz()},250)};
-function ytKaynak(){if(!KAT)return'';var M={};KAT.kitaplar.forEach(function(k){if(k.kay==='yt'&&k.kanal){var m=M[k.kanal]=M[k.kanal]||{u:k.kurl,n:0};m.n++}});var A_=Object.keys(M).sort(function(a,b){return M[b].n-M[a].n});if(!A_.length)return'';
- return'<p style="line-height:1.6;margin:0 0 6px"><b>YouTube</b> kitapları (kitap sayfasında kırmızı YouTube işaretiyle): sesi indirilmez, uygulamanın içindeki YouTube oynatıcısında kanalın kendi videosundan çalar; oynatıcı açık kalmalıdır ve ekran kapanınca durur. Okuyan kanallar:</p><ul class="sk-ytl">'+A_.map(function(a){return'<li><a href="'+esc(M[a].u||'https://www.youtube.com')+'" target="_blank" rel="noopener" dir="auto">'+esc(a)+'</a> <small>'+M[a].n+' kitap</small></li>'}).join('')+'</ul>'}
-$('#skBilgi').onclick=function(){menu('<h4>Sesli Kitaplık hakkında</h4><p style="line-height:1.6;margin:0 0 8px">Klasik ilmî metinlerin (mütûn) okumaları ve kamu malı klasikler. Yalnız Ehl-i Sünnet’in ortak kabul ettiği klasik eserler alınır; Vehhâbî/Selefî müelliflerin kitapları ve bu çevrenin şerh ve dersleri kitaplıkta yoktur. Kaynaklar: <b>IslamHouse.com</b>’un herkese açık arşivi ve <b>LibriVox</b>’un gönüllü okumaları (Internet Archive’da, telifsiz). el-Mihrâb dosyaları kopyalamaz, doğrudan kaynağından çalar: Arapça kitaplar IslamHouse’tan, İngilizce kitaplar LibriVox / Internet Archive’dan gelir. Bazı Arapça klasik okumalar (Behcetü’l-Mecâlis, Umdetü’l-Fıkh, Makâmât-ı Hemedânî vb.) de <b>Internet Archive</b>’daki gönüllü yüklemelerden çalınır.</p>'+ytKaynak()+'<p style="line-height:1.6;margin:0 0 8px">Kitaplar kendi bölümlerinde de var: İhtisas’ta Tefsir, Fıkıh, Hadis ve Akaid; Medrese’de sesli mütûn; Diller’de Arapça ve İngilizce sesli kitaplar.</p><p style="line-height:1.6;margin:0 0 8px">📖 işaretli kitapların metni de vardır: “Metinle dinle” ile kitap açılır, ses altta çalmaya devam eder.</p><p style="line-height:1.6;margin:0;color:var(--muted);font-size:14px">Kaldığın yer, kaydettiğin kitaplar ve işaretlerin yalnız bu cihazda saklanır.'+(KAT?' Katalog: '+esc(KAT.guncelleme)+'.':'')+'</p><div class="sec" style="margin-top:12px"><button class="on" data-v>Tamam</button></div>',function(m){$('[data-v]',m).onclick=m.kapa})};
+$('#skBilgi').onclick=function(){menu('<h4>Sesli Kitaplık hakkında</h4><p style="line-height:1.6;margin:0 0 8px">Klasik ilmî metinlerin (mütûn) okumaları ve kamu malı klasikler. Yalnız Ehl-i Sünnet’in ortak kabul ettiği klasik eserler alınır; Vehhâbî/Selefî müelliflerin kitapları ve bu çevrenin şerh ve dersleri kitaplıkta yoktur. Kaynaklar: <b>IslamHouse.com</b>’un herkese açık arşivi ve <b>LibriVox</b>’un gönüllü okumaları (Internet Archive’da, telifsiz). el-Mihrâb dosyaları kopyalamaz, doğrudan kaynağından çalar: Arapça kitaplar IslamHouse’tan, İngilizce kitaplar LibriVox / Internet Archive’dan gelir. Öteki Arapça okumaların, roman ve hikâyelerin çoğu <b>Internet Archive</b>’daki yüklemelerden çalınır; “Metinle dinle” kitapları da Internet Archive ve IslamHouse’tan açılır.</p>'+'<p style="line-height:1.6;margin:0 0 8px">Kitaplar kendi bölümlerinde de var: İhtisas’ta Tefsir, Fıkıh, Hadis ve Akaid; Medrese’de sesli mütûn; Diller’de Arapça ve İngilizce sesli kitaplar.</p><p style="line-height:1.6;margin:0 0 8px">📖 işaretli kitapların metni de vardır: “Metinle dinle” ile kitap açılır, ses altta çalmaya devam eder.</p><p style="line-height:1.6;margin:0;color:var(--muted);font-size:14px">Kaldığın yer, kaydettiğin kitaplar ve işaretlerin yalnız bu cihazda saklanır.'+(KAT?' Katalog: '+esc(KAT.guncelleme)+'.':'')+'</p><div class="sec" style="margin-top:12px"><button class="on" data-v>Tamam</button></div>',function(m){$('[data-v]',m).onclick=m.kapa})};
 if(B){document.addEventListener('DOMContentLoaded',function(){var g=$('.sk-hd .geri');if(g)g.setAttribute('href',B.geri)});$('#skBas').textContent=B.ad;$('#skAlt').textContent=B.ust+' · Sesli Kitaplık';document.title=B.ad+' — el-Mihrâb'}
 yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.id]=k});
  /* bölüm düğmeleri için kitap sayıları (şerhsiz) */
