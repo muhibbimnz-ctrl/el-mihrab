@@ -12,6 +12,10 @@ D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from denetle import yaz
 def fa(s): return re.sub(r"\^(.+?)\^", r"<span class='fa'>\1</span>", s)
 def bol(s): return [x.strip() for x in s.split("/")]
+def sil(x):  # HTML'e çevrilmeyen alanlarda (neden, kaynak, kelime…) kalan ^ işaretlerini kaldırır
+    if isinstance(x, str): return x.replace("^", "")
+    if isinstance(x, list): return [sil(y) for y in x]
+    return {k: sil(v) for k, v in x.items()} if isinstance(x, dict) else x
 def oku(p):
     U = {"id": "", "tip": "edebi", "giris": {"baslik": "", "cumleler": []},
          "gramer": {"baslik": "", "aciklama": "", "tablolar": [], "kartBaslik": "", "kartlar": [], "notlar": [], "ornekler": []},
@@ -53,7 +57,7 @@ def oku(p):
                 if len(x) > 8 and x[8]: k["bicim"] = [x[0]] + [y.replace("+", " ") for y in x[8].split()]
                 U["kelimeler"].append(k)
         except Exception as e: raise SystemExit(f"HATA {os.path.basename(p)} satır {no}: {e!r} {l[:90]}")
-    return U
+    return sil(U)
 if __name__ == "__main__":
     kotu = 0
     for u in sys.argv[1:]:
