@@ -368,7 +368,7 @@ function home(){
     ${k('sesli.html?bolum=medrese', '#6b4a2a', 'مُتُونٌ مَسْمُوعَة', 'Sesli Mütûn', 'Âcurrûmiyye ve ilmî metinler okunuşuyla: dinle, takip et, ezberle', '🎧 Sesli Kitaplık')}
    </div>
    <h2 class="md-h">Arapça</h2><div class="md-l">
-    ${k('arapca.html?medrese=1', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Sesli dersler, hikâyeler, podcast, YDS denemeleri ve Arapça sözlük', 'YDS Arapça · el-Lügat sözlük içinde')}
+    ${k('diller.html#arapca', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Ders kitabı, YDS denemeleri, sesli kitaplar ve Arapça sözlük', 'YDS Arapça · el-Lügat sözlük içinde')}
    </div>
    <h2 class="md-h">Pekiştir</h2><div class="md-l">
     ${k('#/oyunlar', '#5a6b2e', 'أَلْعَاب', 'Oyunlar', 'Günün sorusu, i‘râb bulmaca, bâb bul', '')}
@@ -1068,13 +1068,13 @@ async function modern(p1, p2){
   if(p1 === 'haber') return modHaber();
   if(p1 === 'ders') return modDers();
   if(p1 === 'diyaloglar') return modDiyaloglar();
-  location.replace('arapca.html?medrese=1');
+  location.replace('diller.html#arapca');
 }
 function modDiyaloglar(){
   V.innerHTML = bar('Diyaloglar', '/modern') + `<div class="wrap"><div class="tiplist">${MOD.diyalog.map((d, i) => `<a href="#/modern/diyalog/${i}"><b>${esc(d.baslik)}</b><small lang="ar">${esc(d.ar_baslik || '')}</small></a>`).join('')}</div></div>`;
 }
 function modDers(){
-  location.href = 'arapca.html?medrese=1';
+  location.href = 'diller.html#arapca';
 }
 function modMetin(id, geri){
   geri = geri || '/modern';

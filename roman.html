@@ -47,7 +47,7 @@ h2{font-size:17px;margin:16px 4px 6px}
 <div id="pop"><div class="k" id="pk"></div><div class="m" id="pm"></div><div id="pb"></div><div class="b"><button class="add" id="padd">＋ Defterime ekle</button><a class="cl" id="pdis" style="text-decoration:none;border-radius:11px;padding:9px 12px;font:600 14px system-ui">🔎 Sözlükte ara</a><button class="cl" id="pcl">Kapat</button></div></div>
 <script>
 var M=document.getElementById('m'),Q=new URLSearchParams(location.search),DIL=Q.get('dil')||'',LIST=[],K=null,CUR=null;
-var AD={ar:'Arapça',fa:'Farsça',en:'İngilizce'},BACK={ar:'arapca.html',fa:'farsca.html',en:'ingilizce.html'};
+var AD={ar:'Arapça',fa:'Farsça',en:'İngilizce'},BACK={ar:'diller.html#arapca',fa:'diller.html#farsca',en:'diller.html#ingilizce'};
 var st={};try{st=JSON.parse(localStorage.getItem('mihrab.roman'))||{}}catch(e){}st.d=st.d||{};st.ok=st.ok||{};st.son=st.son||{};
 function sv(){try{localStorage.setItem('mihrab.roman',JSON.stringify(st))}catch(e){}dfn.textContent=Object.keys(st.d).length}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
