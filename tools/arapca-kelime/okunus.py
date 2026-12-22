@@ -67,7 +67,7 @@ def kelime(w,once):
         if ciplak(w) in ADLAR or ciplak(w)=='علي' and 'لِ' in w: j=1 if out[0]=="'" else 0;out=out[:j]+{'i':'İ','ı':'I'}.get(out[j],out[j].upper())+out[j+1:]
     return out,bir
 KOKVAV=('وجه','وضع','واحد','وصل','وجد','ورق','وساد','والد','وقت','وقف','ولد','وسط','وزير','وطن','واسع','وادي','ورد','وعد','وصف','وحد','وزن','ورد','وسخ','وضو','وليم')
-VKOK=re.compile('^وَ(?:د[\u064e\u0651]{2}ع|قَع|عْد|اد)')
+VKOK=re.compile('^وَ(?:د[\u064e\u0651]{2}ع|قَع|عْد|اد|ر[\u064e\u0651]{2}اق|هَنَ|افِي|جِيه|اضِعُ)')
 VBAG=re.compile('^وَجَد[\u064b-\u0650]?\u0651')
 def kel2(w,once):
     c=ciplak(w)
@@ -82,7 +82,7 @@ def okunus(t):
     o='';once=False;buyuk=True
     for tok in re.findall(r'[\u0621-\u0652\u0670]+|[^\u0621-\u0652\u0670]+',t):
         if re.match('[\u0621-\u0652]',tok):
-            y,b=kel2(tok,once);y=son(y) if ciplak(tok)[-1]=='ه' else y.replace('-lâh','lâh')
+            y,b=kel2(tok,once);y=son(y) if ciplak(tok)[-1]=='ه' and ciplak(tok)!='بدائه' else y.replace('-lâh','lâh')
             if re.match('^(?:[وف]\u064e)?لِلْ',tok): y=re.sub('^((?:va |fa)?)lil',r"\1li'l-",y)
             elif re.match('^(?:[وف]\u064e)?لِل[^\u064b-\u0652][\u064e-\u0652]*\u0651',tok) or re.match('^(?:[وف]\u064e)?لِل[^\u064b-\u0652]\u0651',tok): y=re.sub(r'^((?:va |fa)?)lil(.)\2',r"\1li'\2-\2",y)
             if b:
