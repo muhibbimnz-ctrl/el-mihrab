@@ -61,7 +61,7 @@ def coz(f):
                 w,tu,tr,tan,o,otr,kal,bic=p[:8]
                 F=[]
                 for x in ([fa(w)] if not bic.strip() else [])+[fa(y) for y in bic.split(' ') if y]: F+=sekil(x.replace('+',' '))
-                k=dict(k=t(w),ok=ok(w,False),t=tur(tu),tr=tr,tanim=t(tan),ornek=t(o),ornekOk=ok(o),ornekTr=otr,kalip=[[t(x.split('=')[0]),x.split('=')[1],ok(x.split('=')[0],False)] for x in re.split(r';(?=[^;=]*=)',kal)],bicim=list(dict.fromkeys([t(w)]+F)))
+                k=dict(k=t(w),ok=ok(w,False),t=tur(tu),tr=tr,tanim=t(tan),ornek=t(o),ornekOk=ok(o),ornekTr=otr,kalip=[[t(x.split('=')[0]),x.split('=')[1],ok(x.split('=')[0],False)] for x in re.split(r';(?=[^;=]*=)',kal) if x],bicim=list(dict.fromkeys([t(w)]+F)))
                 if len(p)>8 and p[8]: k['not']=p[8]
                 U['kelimeler'].append(k)
             elif b=='Q':
@@ -83,7 +83,9 @@ def coz(f):
                 else: assert len(p)==2;cur['paragraflar'].append([t(p[0]),p[1]])
             elif b=='R': U['kur'].append(dict(tr=p[0],parca=[t(x) for x in p[1].split('/')],sahte=[t(x) for x in p[2].split('/')]))
         except Exception as e: print('HATA',os.path.basename(f),no,repr(e),l[:110]);sys.exit(1)
-    U['id']=os.path.basename(f)[:-4];assert int(U['id'][3:])==U['no'],f
+    U['id']=os.path.basename(f)[:-4]
+    if not U['bosluk']:kendi(U,[fa(l.split('|')[4]) for l in open(f).read().split('#K')[1].split('\n#')[0].strip().split('\n')])
+    assert int(U['id'][3:])==U['no'],f
     U['_yok']=sorted(O.yok);U['_gor']=O.gor;return U
 CUM=r'(?<=[.!؟]») |(?<=[.!؟]) '
 def metinler(U):
@@ -114,6 +116,25 @@ def gez(x):
     elif isinstance(x,dict):
         for a,y in x.items():
             if a not in('bicim','not') and a[0]!='_': yield from gez(y)
+def kendi(U,ham):
+    """Hafif ünite (#G #Q #B #S #E #R yok): boşluk ve cümle kurma, kartlardaki örnek cümlelerden üretilir."""
+    rnd=random.Random(U['no']+77);KK=U['kelimeler'];U['hafif']=1
+    for i,k in enumerate(KK):
+        s=k['ornek'];m=varmi(k['bicim'],s);assert m,k['k'];tk=set(k['t'].split(' / '))
+        o=[j for j,x in enumerate(KK) if j!=i and not tk&set(x['t'].split(' / ')) and not varmi(x['bicim'],s)]
+        if len(o)<2:o=[j for j,x in enumerate(KK) if j!=i and not varmi(x['bicim'],s)]
+        U['bosluk'].append(dict(s=s[:m.start()]+'___'+s[m.end():],c=[m.group(0)]+[KK[j]['k'] for j in rnd.sample(o,2)],d=0,tr=k['ornekTr'],k=i))
+    say=0
+    for i in sorted(range(20),key=lambda i:abs(len(KK[i]['ornek'].split())-5)):
+        P=[]
+        for w in ham[i].split():
+            if P and (P[-1][-1] in 'ِٔ' or P[-1] in ('از','به','در','با','برای','این','آن','یک','هر','چه') or w.startswith('را')): P[-1]+=' '+w
+            else: P.append(w)
+        P=[temiz(x) for x in P]
+        if len(P)<3 or len(set(P))<len(P): continue
+        sah=[x['k'] for x in rnd.sample(KK,20) if not varmi(x['bicim'],KK[i]['ornek'])][:2]
+        U['kur'].append(dict(tr=KK[i]['ornekTr'],parca=P,sahte=sah));say+=1
+        if say==8: break
 def bak(U,say):
     e=[];enaz,encok,hedef,satir=SINIR[U['id'][:2]];W=[k['k'] for k in U['kelimeler']]
     for w in W:
@@ -125,17 +146,17 @@ def bak(U,say):
     if y:e.append('metinlerde eksik %s'%y)
     dis=[k['k'] for k in U['kelimeler'] if not varmi(k['bicim'],ht)]
     for a,m in ADET.items():
-        if len(U[a])!=m:e.append('%s %d, %d olmalı'%(a,len(U[a]),m))
-    if (len(U['diyaloglar']),len(U['hikaye']['sorular']),len(U['bilgi']['sorular']),len(U['bilgi']['paragraflar']))!=(2,8,4,3):e.append('diyalog, soru ya da paragraf sayısı')
+        if len(U[a])!=m and not(U.get('hafif') and a in('kullanim','durum','esle')):e.append('%s %d, %d olmalı'%(a,len(U[a]),m))
+    if (len(U['diyaloglar']) or 2*bool(U.get('hafif')),len(U['hikaye']['sorular']),len(U['bilgi']['sorular']),len(U['bilgi']['paragraflar']))!=(2,8,4,3):e.append('diyalog, soru ya da paragraf sayısı')
     if 20-len(dis)<hedef:e.append('hikâyede %d hedef kelime var, en az %d olmalı; eksik %s'%(20-len(dis),hedef,dis))
     n=len(ht.split())
     if not enaz<=n<=encok:e.append('hikâye boyu %d'%n)
-    if min(len(x['satirlar']) for x in U['diyaloglar'])<satir:e.append('diyalog boyu')
+    if U['diyaloglar'] and min(len(x['satirlar']) for x in U['diyaloglar'])<satir:e.append('diyalog boyu')
     if len(it.split())<{'a1':90,'a2':120}.get(U['id'][:2],170):e.append('bilgi metni kısa')
     for k in U['kelimeler']:
-        if 'gunluk' not in k:e.append('günlük cümle eksik '+k['k']);continue
-        if len(k['kalip'])!=2:e.append('kalıp? '+k['k'])
-        for s in [k['ornek']]+[x[0] for x in k['gunluk']+k['kalip']]:
+        if 'gunluk' not in k and not U.get('hafif'):e.append('günlük cümle eksik '+k['k']);continue
+        if len(k['kalip'])!=2 and not U.get('hafif'):e.append('kalıp? '+k['k'])
+        for s in [k['ornek']]+[x[0] for x in k.get('gunluk',[])+k['kalip']]:
             if not varmi(k['bicim'],s):e.append('%s geçmiyor: %s'%(k['k'],s))
     for q in U['hikaye']['sorular']+U['bilgi']['sorular']:
         if len(set(q['c']))<3:e.append('soru '+q['s'])
@@ -165,7 +186,7 @@ if __name__=='__main__':
     json.dump(dict(uniteler=H),open(C+'harita.json','w'),ensure_ascii=False,indent=1)
     # Diller sayfasındaki ünite sayısı kendiliğinden güncellenir
     n=collections.Counter(x['seviye'] for x in H);p=K+'/../../diller.html';h=open(p).read()
-    yeni='id="fkAc">'+', '.join('%s: %d ünite'%(a,n[a]) for a in ('A1','A2','B1','B2','C1') if n[a])+' açık · hikâye, diyalog ve günlük cümlelerle kelime<'
+    yeni='id="fkAc">'+', '.join('%s: %d ünite'%(a,n[a]) for a in ('A1','A2','B1','B2','C1') if n[a])+' açık · hikâye ve testle kelime<'
     h2=re.sub(r'id="fkAc">[^<]*<',yeni,h)
     if h2!=h: open(p,'w').write(h2)
     print(len(Us),'ünite hazır; hata: 0')

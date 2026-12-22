@@ -14,7 +14,7 @@ with P() as p:
         n=x['no'];U=json.load(open('data/farsca-kelime/%s.json'%x['id']))
         g.click('[data-har]');g.click(f'#penI [data-sv="{x["seviye"]}"]');g.click(f'#penI [data-u="{x["id"]}"]');g.wait_for_function(f"location.hash==='#{x['id']}'&&document.querySelector('.ub h2')&&document.querySelector('.ub h2').textContent.startsWith('Ünite {n}:')")
         g.evaluate("for(let i=0;i<20;i++)document.querySelector(`#m [data-ogr='${i}']`).click()");w=0
-        for s in range(2,6):
+        for s in (4,5):
             g.click(f'#sek [data-s="{s}"]');w=max(w,g.evaluate("document.documentElement.scrollWidth"))
             g.evaluate("""U=>{document.querySelectorAll('[data-sm]').forEach(e=>{const L={u:U.kullanim,b:U.bosluk,t:U.test,g:U.durum}[e.dataset.sm];if(L)e.querySelector(`.sec:not(.kil) [data-j="${L[e.dataset.i].d}"]`)?.click()});
               document.querySelectorAll('[data-sq]').forEach(e=>{const q=(e.dataset.sq==='i'?U.bilgi:U.hikaye).sorular[e.dataset.i];e.querySelector(`.grid3:not(.kil) [data-j="${q.d}"]`)?.click()});
