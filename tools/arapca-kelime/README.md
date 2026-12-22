@@ -15,4 +15,4 @@ B1: 1–5 şehir ve yolculuk · 6–10 siyer · 11–15 iş ve meslek · 16–20
 C1: 1–5 klasik edebiyat · 6–10 tefsir ve hadis dili · 11–15 basın ve siyaset · 16–20 fıkıh ve hukuk · 21–25 tarih ve medeniyet · 26–30 felsefe ve kelâm · 31–35 ekonomi ve toplum · 36–40 modern edebiyat
 
 ## Durum
-A1 1–20 yazıldı. Sıradaki: A1-21 (tabiat ve hayvanlar; A2 başlıyor).
+A1 1–25 yazıldı. Sıradaki: A1-26 (kolay masallar).
