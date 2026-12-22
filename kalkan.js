@@ -103,6 +103,41 @@
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',gk);else gk();
   }catch(e){}
 
+  /* 11) Tablet (dokunmatik, kısa kenarı 600 px ve üstü): sayfa telefon boyunda küçük kalmasın.
+        Görünüm genişliği biraz daraltılır, böylece yazı, düğme ve kutular birlikte büyür (taşma olmaz);
+        dar sütunlar genişler, kutucuk menüleri ekranı doldurur. Telefon ve bilgisayar etkilenmez. */
+  try{
+    var TD=document.documentElement,sc=W.screen||{},kisa=Math.min(sc.width||0,sc.height||0),uzun=Math.max(sc.width||0,sc.height||0);
+    if(kisa>=600&&W.matchMedia&&W.matchMedia('(pointer:coarse)').matches){
+      TD.classList.add('tbl');
+      var olc=function(){var yatik=W.matchMedia('(orientation:landscape)').matches,g=yatik?uzun:kisa,d=W.outerWidth||0;
+        if(d>0&&d<g*0.9)g=d; /* bölünmüş ekran */
+        if(g<700)return 0;return Math.max(700,Math.round(g/(yatik?1.16:1.18)))};
+      var asil=null,vp=function(){try{var m=document.querySelector('meta[name=viewport]');if(!m)return false;
+        if(asil===null)asil=m.getAttribute('content')||'';
+        var w=olc(),c=w?'width='+w+',viewport-fit=cover':asil;if(m.getAttribute('content')!==c)m.setAttribute('content',c);return true}catch(e){return true}};
+      if(!vp()){var vo=new MutationObserver(function(){if(vp())vo.disconnect()});vo.observe(TD,{childList:true,subtree:true})}
+      W.matchMedia('(orientation:landscape)').addEventListener('change',function(){vp();setTimeout(vp,300)});
+      var ts=document.createElement('style');
+      ts.textContent='@media (min-width:700px){'+
+        'html.tbl main,html.tbl .wrap{max-width:1120px!important}'+
+        'html.tbl #hd .top,html.tbl #hd .bas,html.tbl #kay,html.tbl .mx-ust-in{max-width:1120px!important}'+
+        /* Dirâset: altı kutu ekranı doldurur */
+        'html.tbl[data-mxs=diraset] main{display:flex;flex-direction:column;min-height:calc(100dvh - 146px);padding-bottom:18px}'+
+        'html.tbl[data-mxs=diraset] .ds-l{flex:1;grid-auto-rows:1fr;gap:14px}'+
+        'html.tbl .ds-k{padding:16px 40px 16px 20px;gap:20px;border-radius:20px}'+
+        'html.tbl .ds-k .rk{width:88px;height:115px;border-radius:44px 44px 9px 9px;padding-top:30px}html.tbl .ds-k .rk>span{font-size:22px}'+
+        'html.tbl .ds-k b{font-size:22px}html.tbl .ds-k small{font-size:16.5px}html.tbl .ds-k em{font-size:14px}'+
+        /* Diller: kutular büyür */
+        'html.tbl[data-mxs=diller] .ysec>a{min-height:max(96px,10.6vh)!important;box-sizing:border-box}html.tbl[data-mxs=diller] .ysec .ad{font-size:21px!important}html.tbl[data-mxs=diller] .ysec small{font-size:15.5px!important}'+
+        '}'+
+        '@media (min-width:700px) and (orientation:portrait){html.tbl .ds-k{padding:16px 34px 16px 16px;gap:14px}}'+
+        '@media (min-width:900px) and (orientation:landscape){html.tbl .ds-l{grid-template-columns:repeat(3,1fr)}html.tbl .ds-k{padding:14px 32px 14px 16px;gap:14px}html.tbl .ds-k .rk{width:76px;height:100px;padding-top:26px}html.tbl .ds-k .rk>span{font-size:19px}html.tbl .ds-k b{font-size:20px}html.tbl .ds-k small{font-size:15.5px}html.tbl .tiles{grid-template-columns:repeat(3,1fr)!important}html.tbl body.mdLanding #modes{grid-template-columns:repeat(4,1fr)!important}}'+
+        '@media (min-width:900px){html.tbl[data-mxs=ihtisas] main,html.tbl[data-mxs=kadem] main{max-width:1120px!important}}';
+      (document.head||TD).appendChild(ts);
+    }
+  }catch(e){}
+
   /* 9) Geri tuşu (adresi değişmeden ekran değiştiren sayfalar): ekran değişince geçmişe bir adım yazılır;
         telefonun geri tuşuna basılınca sayfanın kendi "‹ … / ← Geri" düğmesine basılır, sayfadan çıkılmaz */
   try{if(/\/(almanca|fransizca|ispanyolca|siyer|fikih|hadis)(\.html)?$/.test(location.pathname)){
