@@ -26,12 +26,13 @@ def hk(U,metinler):
                     if re.fullmatch('[وف]?(?:ب?ال|لل|[بلك])?'+g+'(?:ا|ه|ها|هم|هما|ي|ك|كم|نا|ني)?',c): m[c]=i
     return m
 gor={};H=[]
+AYRI={'قبلة'}   # yazılışı aynı, harekesi ve manası ayrı kelimeler
 for f in sorted(glob.glob(K+'/kaynak/*.py')):
     U=runpy.run_path(f)['U'];b=U['id'];kl=U['kelimeler']
     if len(kl)!=30: hata.append(f'{b}: {len(kl)} kelime')
     for k in kl:
         c=ciplak(k[0])
-        if c in gor: hata.append(f'{b}: {k[0]} daha önce {gor[c]}')
+        if c in gor and c not in AYRI: hata.append(f'{b}: {k[0]} daha önce {gor[c]}')
         if c in DERS: print('  not: ders kitabında da var:',k[0],DERS[c])
         gor[c]=b;hareke(k[0]+' '+k[5]+' '+k[2],b)
     def P(p): hareke(p[0],b);return [p[0],p[1],okunus(p[0])]
@@ -48,7 +49,7 @@ for f in sorted(glob.glob(K+'/kaynak/*.py')):
     tum=[p[0] for p in h['p']]+[s[1] for s in d['satirlar']]+[x[0] for q in ps for x in q['p']]
     m=hk(U,tum);hh=set(hk(U,[p[0] for p in h['p']]).values())
     J=dict(id=b,no=U['no'],ad=U['ad'],tr=U['tr'],alan=U['alan'],hk=m,
-     kelimeler=[dict(k=k[0],ok=okunus(k[0]).lower(),t=k[1],ek=k[2],ekOk=okunus(k[2]).lower() if k[2] else '',tr=k[3],ornek=k[5],ornekOk=okunus(k[5]),ornekTr=k[6]) for k in kl],
+     kelimeler=[dict(k=k[0],ok=okunus(k[0]).replace('İ','i').lower(),t=k[1],ek=k[2],ekOk=okunus(k[2]).replace('İ','i').lower() if k[2] else '',tr=k[3],ornek=k[5],ornekOk=okunus(k[5]),ornekTr=k[6]) for k in kl],
      test=test,
      pasaj=[dict(tur=q['tur'],baslik=q['baslik'],baslikTr=q['baslikTr'],paragraflar=[P(x) for x in q['p']]) for q in ps],pasajSoru=[Q(q['soru']) for q in ps],
      diyaloglar=[dict(baslik=d['baslik'],baslikTr=d['baslikTr'],durum=d['durum'],kisiler=d['kisiler'],satirlar=[[s[0],*P(s[1:])] for s in d['satirlar']],sorular=[Q(q) for q in d['sorular']])],
