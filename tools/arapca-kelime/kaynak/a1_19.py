@@ -69,7 +69,8 @@ U['diyalog']=dict(baslik='حَصَّالَةُ زَيْنَبَ',baslikTr='Zeyne
  ('Osman','(يَسْكُتُ قَلِيلًا) خُذِي أَرْنَبَكِ. وَهٰذَا أَوَّلُ دِرْهَمٍ فِيهِ، مِنِّي أَنَا.','(Biraz susar) Al tavşanını. İçine ilk dirhem de benden.'),
  ('Zeynep','لَا يَا عَمُّ، أَعْطِهِ لِلْأَيْتَامِ!','Olmaz amca, onu yetimlere ver!'),
  ('Osman','هٰذَا لِلدَّرَّاجَةِ، لَا لَكِ. هٰذَا دَيْنٌ عَلَى الأَرْنَبِ!','Bu bisiklet için, senin için değil. Tavşanın borcu bu!'),
- ('Zeynep','(تَضْحَكُ) حَسَنًا، الأَرْنَبُ يَشْكُرُكَ كَثِيرًا!','(Gülüyor) Peki, tavşan sana çok teşekkür ediyor!')],
+ ('Zeynep','(تَضْحَكُ) حَسَنًا، الأَرْنَبُ يَشْكُرُكَ كَثِيرًا!','(Gülüyor) Peki, tavşan sana çok teşekkür ediyor!'),
+ ('Osman','عَفْوًا يَا أَرْنَبُ! وَسَلِّمْ عَلَى صَاحِبِ الزِّرِّ!','Rica ederim tavşan! Düğmenin sahibine de selam söyle!')],
  sorular=[
  ('مَا شَكْلُ الحَصَّالَةِ؟','Kumbara neye benziyor?',['أَرْنَبٌ','قِطَّةٌ','بَيْتٌ']),
  ('مَاذَا كَانَتْ زَيْنَبُ تُرِيدُ؟','Zeynep ne istiyordu?',['دَرَّاجَةً حَمْرَاءَ','مِعْطَفًا','دُمْيَةً']),
