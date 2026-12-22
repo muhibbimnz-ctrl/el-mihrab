@@ -1,7 +1,7 @@
 """kaynak/*.py -> data/arapca-kelime/*.json + harita.json. Eksik/yanlış varsa durur."""
 import json,glob,os,re,sys,runpy,unicodedata
 K=os.path.dirname(os.path.abspath(__file__));R=K+'/../../';sys.path.insert(0,K)
-from okunus import okunus,ciplak
+from okunus import ciplak
 AR='\u0621-\u0652\u0670'
 hata=[];DERS={}
 for f in glob.glob(R+'data/arapca-ders/*-*.json'):
@@ -57,7 +57,7 @@ for f in sorted(glob.glob(K+'/kaynak/*.py')):
         if c in gor and c not in AYRI: hata.append(f'{b}: {k[0]} daha önce {gor[c]}')
         if c in DERS: print('  not: ders kitabında da var:',k[0],DERS[c])
         gor[c]=b;hareke(k[0]+' '+k[5]+' '+k[2],b)
-    def P(p): hareke(p[0],b);ayet(p[0],b);return [p[0],p[1],okunus(p[0])]
+    def P(p): hareke(p[0],b);ayet(p[0],b);return [p[0],p[1]]
     def Q(q): hareke(' '.join([q[0]]+q[2]),b);assert len(set(q[2]))==3;return dict(s=q[0],tr=q[1],c=q[2],d=0)
     # test: her kelimeden bir soru; tekler "manası", çiftler "bu nedir"
     test=[]
@@ -71,7 +71,7 @@ for f in sorted(glob.glob(K+'/kaynak/*.py')):
     tum=[p[0] for p in h['p']]+[s[1] for s in (d['satirlar'] if d else T['p'] and [(0,p[0]) for p in T['p']])]+[x[0] for q in ps for x in q['p']]
     m=hk(U,tum);hh=set(hk(U,[p[0] for p in h['p']]).values())
     J=dict(id=b,no=U['no'],ad=U['ad'],tr=U['tr'],alan=U['alan'],hk=m,
-     kelimeler=[dict(k=k[0],ok=okunus(k[0]).replace('İ','i').lower(),t=k[1],ek=k[2],ekOk=okunus(k[2]).replace('İ','i').lower() if k[2] else '',tr=k[3],ornek=k[5],ornekOk=okunus(k[5]),ornekTr=k[6]) for k in kl],
+     kelimeler=[dict(k=k[0],ok='',t=k[1],ek=k[2],tr=k[3],ornek=k[5],ornekTr=k[6]) for k in kl],
      test=test,
      pasaj=[dict(tur=q['tur'],baslik=q['baslik'],baslikTr=q['baslikTr'],paragraflar=[P(x) for x in q['p']]) for q in ps],pasajSoru=[Q(q['soru']) for q in ps],
      diyaloglar=[] if c1 else [dict(baslik=d['baslik'],baslikTr=d['baslikTr'],durum=d['durum'],kisiler=d['kisiler'],satirlar=[[s[0],*P(s[1:])] for s in d['satirlar']],sorular=[Q(q) for q in d['sorular']])],

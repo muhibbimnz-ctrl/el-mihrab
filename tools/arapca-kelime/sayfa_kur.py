@@ -84,4 +84,11 @@ blok(" cift('data-el'"," $$('[data-sq]')",''' $$('[data-ts]').forEach(function(e
 d("(on==='i'?U.bilgi:U.hikaye).sorular[i]","(on==='p'?U.pasajSoru:on==='d'?ucuncu().sorular:U.hikaye.sorular)[i]")
 blok(" $$('[data-kur]')"," $$('[data-hk]')",'')
 d("{t:x[0],s:x[1]||0}:{t:x,s:sesNo||0}}","{t:x[0],s:x[1]||0}:{t:x,s:sesNo||0}}).map(function(x){x.t=String(x.t).replace(/\\([^)]*\\)/g,'');return x}")  # (gülüyor) gibi notlar okunmaz
+# okunuş (Latin harfli) yok: kullanıcı kararı 2026-12-22
+import re as _re
+h=h.replace("function okn(t){return t?'<span class=\"okn\" dir=\"ltr\">'+esc(t)+'</span>':''}","function okn(){return ''}")
+h=h.replace("'<small class=\"okn\" dir=\"ltr\">'+esc(k.ok)+'</small></span>","'</span>")
+h=_re.sub('<button class="kucuk" data-oktg>.*?</button>','',h)
+h=_re.sub(r"\n \$\$\('\[data-oktg\]'\).*",'',h)
+assert 'data-oktg' not in h and 'k.ok)' not in h and "function okn(){return ''}" in h
 open(R+'arapca-kelime.html','w').write(h)

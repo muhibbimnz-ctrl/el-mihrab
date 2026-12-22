@@ -407,7 +407,7 @@ function karis(a,tohum){var r=a.slice(),s=tohum||7;for(var i=r.length-1;i>0;i--)
 function hash(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)+1}
 function toast(t){var x=$('#toast');x.textContent=t;x.classList.add('on');clearTimeout(x._t);x._t=setTimeout(function(){x.classList.remove('on')},2000)}
 function fa(t,cls){return '<span class="fa'+(cls?' '+cls:'')+'" dir="rtl">'+esc(t)+'</span>'}
-function okn(t){return t?'<span class="okn" dir="ltr">'+esc(t)+'</span>':''}
+function okn(){return ''}
 function D(){return S.d[UID]||(S.d[UID]={})}
 function isle(anahtar,dogru){var d=D();if(d[anahtar]==null){d[anahtar]=dogru?1:0;if(dogru){S.xp+=10}kaydet();ilerleme()}}
 function ilerleme(){if(!U)return;var d=D(),n=0;for(var k in d)if(/^[tpdh]\d/.test(k))n++;n+=(S.og[UID]||[]).length;
@@ -440,7 +440,7 @@ function yukle(id,sek){dur();var x=H.filter(function(y){return y.id===id&&y.hazi
  fetch('data/arapca-kelime/'+id+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!G.gecer(g.no))return;U=d;UID=id;S.son=id;FIL='t';kaydet();ilerleme();sekme(g.s)}).catch(function(){if(G.gecer(g.no,1))m.innerHTML='<div class="yuk">Ünite açılamadı. Bağlantını kontrol edip sayfayı yenile.</div>'})}
 function trAd(){var x=H.filter(function(y){return y.id===UID})[0];return x&&x.tr||U.ad}
 function uBas(){var b=DilDers.bitti(S,UID);var sv=sevAd();$('#svR').textContent=sv;$('#unA').textContent=sv+' · Ünite '+U.no+': '+trAd();return '<div class="kart ub"><div><span class="etk">Seviye '+sv+' • Ünite '+U.no+'</span><br><span class="kon" style="margin:0">Konu: '+esc(U.alan)+'</span><h2 class="d">Ünite '+U.no+': '+esc(trAd())+'</h2><div class="fa" dir="rtl" style="font-size:19px;font-weight:700;color:var(--ind);text-align:left">'+esc(U.ad)+'</div></div>'+
- '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Çeviri Aç/Kapat</button><button class="kucuk" data-oktg>🔤 Okunuş Aç/Kapat</button><button class="kucuk bit'+(b?' on':'')+'" data-bitir>'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button><button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
+ '<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="kucuk tr2" data-trtg>TR Çeviri Aç/Kapat</button><button class="kucuk bit'+(b?' on':'')+'" data-bitir>'+(b?'✓ Bitirildi':'Bu üniteyi bitirdim')+'</button><button class="kucuk" data-sifir>↻ Sıfırla</button></div></div>'}
 var SAD0=['','30 Kelime','Mini Metinler','Diyalog','Hikâye'],SAD=SAD0;
 function adlar(){SAD=U.tahlil?['','30 Kelime','Mini Metinler','Metin Tahlili','Uzun Metin']:SAD0;$$('#sek button').forEach(function(b){var n=+b.dataset.s;b.textContent=n+'. '+SAD[n]})}
 function sira(){return U.pasaj.length?[1,2,3,4]:[1,3,4]}
@@ -453,7 +453,7 @@ function cumle(c){return '<div class="cum"><div class="m"><div class="en">'+esc(
 /* 1. Kelimeler */
 var FIL='t',TRO=true;
 function kelKart(k,i){var og=(S.og[UID]||[]).indexOf(i)>=0;
- return '<div class="kel'+(og?' og':'')+'"><div class="b"><div><span class="w">'+(i+1)+'. '+fa(k.k)+'<small class="okn" dir="ltr">'+esc(k.ok)+'</small></span><span class="tur">'+esc(k.t)+'</span></div><button class="ogr'+(og?' on':'')+'" data-ogr="'+i+'">'+(og?'Öğrendim ✓':'Öğrendim')+'</button></div>'+
+ return '<div class="kel'+(og?' og':'')+'"><div class="b"><div><span class="w">'+(i+1)+'. '+fa(k.k)+'</span><span class="tur">'+esc(k.t)+'</span></div><button class="ogr'+(og?' on':'')+'" data-ogr="'+i+'">'+(og?'Öğrendim ✓':'Öğrendim')+'</button></div>'+
  '<div class="anl">'+esc(k.tr)+'</div>'+(k.ek?'<div class="ekb">'+(k.t==='fiil'?'Muzâri: ':k.t==='sıfat'?'Müennes: ':k.t==='isim'?'Çoğul: ':'Tekil: ')+fa(k.ek)+' '+okn(k.ekOk)+'</div>':'')+'<div class="ornk"><div class="e fa" dir="rtl">'+esc(k.ornek)+'</div>'+okn(k.ornekOk)+'<span class="tr ktr">'+esc(k.ornekTr)+'</span></div>'+
  '<div class="alt2">'+dBtn(k.k,'Kelime')+'<button class="dinle" style="background:var(--alt);color:var(--ink2);border-color:var(--cizgi)" data-ok="'+esc(k.ornek)+'">🔊 Örnek Cümle</button></div></div>'}
 function s1(){var og=S.og[UID]||[],N=U.kelimeler.length,h='<section class="kart hero"><p class="bol">Bölüm 1 • Hedef kelimeler</p><h3 class="d">Bu ünitenin '+N+' kelimesi</h3><p>Kelimeyi dinle, anlamına ve örneğine bak. Test, kelimelerin hemen altında.</p><span class="say"><small>ÖĞRENİLEN</small><b>'+og.length+' / '+N+'</b></span>'+
@@ -492,7 +492,6 @@ function s4(){var x=U.hikaye,n=x.paragraflar.length;return '<section class="kart
 function ogrBagla(kok,son){$$('[data-ogr]',kok).forEach(function(b){b.onclick=function(){var i=+b.dataset.ogr,L=S.og[UID]||(S.og[UID]=[]),p=L.indexOf(i);if(p<0)L.push(i);else L.splice(p,1);kaydet();ilerleme();son(b,p<0)}})}
 function bagla(){
  $$('[data-trtg]').forEach(function(b){b.onclick=function(){S.tr=!S.tr;kaydet();trAyarla();toast(S.tr?'Türkçe çeviriler açık':'Türkçe çeviriler kapalı')}});
- $$('[data-oktg]').forEach(function(b){b.onclick=function(){S.ok=!S.ok;kaydet();okAyarla();toast(S.ok?'Okunuş açık':'Okunuş kapalı')}});
  $$('[data-sifir]').forEach(function(b){b.onclick=function(){if(!b._e){b._e=1;b.textContent='Silmek için tekrar dokun';setTimeout(function(){b._e=0;b.textContent='↻ Sıfırla'},3000);return}S.d[UID]={};delete S.og[UID];delete S.zor[UID];kaydet();ilerleme();sekme(SEK)}});
  $$('[data-sk]').forEach(function(b){b.onclick=function(){sekme(+b.dataset.sk)}});
  $$('[data-har]').forEach(function(b){b.onclick=haritaAc});
