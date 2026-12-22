@@ -606,7 +606,9 @@ a{color:var(--accent)}
 .okalt button svg{width:24px;height:24px}.okalt button span{opacity:.93;white-space:nowrap}
 .okalt button.on{background:var(--okBt2,#78735f)}.okalt button.on span{color:#fff}
 #okuma.tam .okh,#okuma.tam .okalt{display:none}
-#okuma.tam .ok-body{padding:calc(4px + env(safe-area-inset-top,0px)) 6px calc(4px + env(safe-area-inset-bottom,0px))!important}
+#okuma.tam .ok-body{padding:calc(4px + env(safe-area-inset-top,0px)) 3px calc(2px + env(safe-area-inset-bottom,0px))!important}
+#okuma.tam #okB .okcer{padding:2px}#okuma.tam #okB .okc2{border-width:3px;padding:2px}#okuma.tam #okB:not(.ml) .okic{padding:2px 6px}
+#okuma.tam #okB.qcf:not(.ml):not(.yak) .okic{display:flex;flex-direction:column;justify-content:space-between}
 #okuma.tam #okB.mus{max-width:none!important}#okuma.tam .okse{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
 #okTc{display:none;position:absolute;left:8px;bottom:calc(6px + env(safe-area-inset-bottom,0px));z-index:3;width:38px;height:38px;border:0;border-radius:50%;background:var(--okBt2,#78735f);color:#fff;opacity:.5;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
 #okTc svg{width:22px;height:22px}#okuma.tam #okTc{display:flex}
@@ -1789,21 +1791,22 @@ async function okPage(p,yon){p=Math.min(604,Math.max(1,p||1));await okFont();okP
 /* Yazıyı çerçeveye sığdır: ayarlardaki boyut en büyük değerdir; sayfa taşarsa yazı küçülür */
 function okSigdir(){const B=$('#okB'),C=B&&B.querySelector('.okic');if(!C||B.classList.contains('ml')||$('#okuma').classList.contains('hide')){okYakla();return}B.classList.remove('yak');C.style.fontSize='';okSigdirAsil(B,C);okYakla()}
 function okSigdirAsil(B,C){
-  const hi=(parseFloat(getComputedStyle(B).fontSize)||30)*(TBL()&&!B.classList.contains('qcf')?1.5:1),sig=()=>C.scrollHeight<=C.clientHeight+1;C.style.fontSize=hi+'px';if(sig())return;
-  let lo=12,h=hi;for(let i=0;i<10;i++){const m=(lo+h)/2;C.style.fontSize=m+'px';if(sig())lo=m;else h=m}C.style.fontSize=lo+'px'}
+  const q=B.classList.contains('qcf'),tam=$('#okuma').classList.contains('tam');C.style.lineHeight='';
+  const hi=(parseFloat(getComputedStyle(B).fontSize)||30)*(q?1:TBL()?(tam?2:1.5):tam?1.4:1),sig=()=>C.scrollHeight<=C.clientHeight+1;C.style.fontSize=hi+'px';
+  if(!sig()){let lo=12,h=hi;for(let i=0;i<10;i++){const m=(lo+h)/2;C.style.fontSize=m+'px';if(sig())lo=m;else h=m}C.style.fontSize=lo+'px'}
+  /* Tam ekranda altta boşluk kalmasın: satır aralığı sayfayı dolduracak kadar açılır (kısa sayfalarda en çok 1,5 kat) */
+  if(tam&&!q&&(set.okZm||1)<=1){const t=parseFloat(getComputedStyle(C).lineHeight)/parseFloat(getComputedStyle(C).fontSize);if(t>0){let a=t,b=t*1.5;for(let i=0;i<9;i++){const m=(a+b)/2;C.style.lineHeight=m;if(sig())a=m;else b=m}C.style.lineHeight=a}}}
 /* İki parmakla yakınlaştırma: sığan boy × oran; satırlar yeniden dizilir. Oran saklanır (set.okZm) */
 function okYakla(canli){const B=$('#okB'),C=B&&B.querySelector('.okic');if(!C)return;const z=set.okZm||1;
   if(!canli){C.style.setProperty('--okZm',1);if(B.classList.contains('ml')){B.classList.remove('yak');C.style.fontSize=''}okYakla.b=parseFloat(getComputedStyle(C).fontSize)||26}
   B.classList.toggle('yak',z>1);C.style.setProperty('--okZm',z);const o=C.scrollHeight>0?C.scrollTop/C.scrollHeight:0;
-  if(z>1)C.style.fontSize=okYakla.b*z+'px';else C.style.fontSize=B.classList.contains('ml')?'':okYakla.b+'px';
+  if(z>1){C.style.lineHeight='';C.style.fontSize=okYakla.b*z+'px'}else C.style.fontSize=B.classList.contains('ml')?'':okYakla.b+'px';
   if(canli)C.scrollTop=o*C.scrollHeight}
 function okZmYaz(){const T=$('#okZmT');T.textContent='%'+Math.round((set.okZm||1)*100);T.classList.add('g');clearTimeout(okZmYaz.t);okZmYaz.t=setTimeout(()=>T.classList.remove('g'),700)}
-/* Tam ekran: üst ve alt düğmeler gizlenir; tarayıcı destekliyorsa sistem çubukları da. Geri tuşu / Esc tam ekrandan çıkarır */
-function okTam(ac){const O=$('#okuma'),D=document,E=D.documentElement;if(O.classList.contains('tam')===ac)return;O.classList.toggle('tam',ac);
-  try{if(ac){const f=E.requestFullscreen||E.webkitRequestFullscreen;if(f){const p=f.call(E,{navigationUI:'hide'});if(p&&p.catch)p.catch(()=>{})}}
-    else if(D.fullscreenElement||D.webkitFullscreenElement){const p=(D.exitFullscreen||D.webkitExitFullscreen).call(D);if(p&&p.catch)p.catch(()=>{})}}catch(e){}
-  okSigdirGec()}
-['fullscreenchange','webkitfullscreenchange'].forEach(o=>document.addEventListener(o,()=>{if(!document.fullscreenElement&&!document.webkitFullscreenElement)okTam(false)}));
+/* Tam ekran: üst ve alt düğmeler gizlenir, sayfa ekranı kaplar. Sistem tam ekranı (requestFullscreen) bilerek kullanılmaz:
+   telefon her açılışta "Tam ekrandan çıkmak için…" uyarısı gösterir ve bu kapatılamaz. Geri tuşu PN listesinden, Esc klavyeden çıkarır */
+function okTam(ac){const O=$('#okuma');if(O.classList.contains('tam')===ac)return;O.classList.toggle('tam',ac);okSigdirHemen()}
+function okSigdirHemen(){if($('#okB.qcf'))qcfFit();okSigdir()}
 function okSigdirGec(){clearTimeout(okSigdirGec.t);okSigdirGec.t=setTimeout(()=>{if($('#okB .qcf, #okB.qcf'))qcfFit();okSigdir()},120)}
 (function(){const K=$('.ok-body');if(!K)return;let x0=0,y0=0,iz=0,dx=0;const B=()=>$('#okB');
   let dy=0,dik=0;K.addEventListener('touchstart',e=>{if(e.touches.length!==1){iz=0;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY;iz=1;dx=0;dy=0;dik=0},{passive:true});
@@ -1816,9 +1819,9 @@ function okSigdirGec(){clearTimeout(okSigdirGec.t);okSigdirGec.t=setTimeout(()=>
   K.addEventListener('touchstart',e=>{if(e.touches.length===2&&B().querySelector('.okic')){pd=ara(e.touches)||1;pz=set.okZm||1;B().style.transform='';iz=0;sonD=0}},{passive:true});
   K.addEventListener('touchmove',e=>{if(!pz||e.touches.length!==2)return;if(e.cancelable)e.preventDefault();let z=Math.min(4,Math.max(1,pz*ara(e.touches)/pd));if(z<1.04)z=1;set.okZm=Math.round(z*100)/100;
     if(!raf)raf=requestAnimationFrame(()=>{raf=0;okYakla(true);okZmYaz()})},{passive:false});
-  const pbit=e=>{if(pz&&e.touches.length<2){pz=0;save();return}
+  const pbit=e=>{if(pz&&e.touches.length<2){pz=0;save();if((set.okZm||1)<=1)okSigdirHemen();return}
     if(e.type!=='touchend'||e.touches.length||!e.changedTouches[0])return;const t=e.changedTouches[0],s=Date.now(),yakin=Math.hypot(t.clientX-sx,t.clientY-sy)<30,kip=Math.abs(t.clientX-x0)<12&&Math.abs(t.clientY-y0)<12;
-    if(!kip){sonD=0;return}if(s-sonD<320&&yakin&&(set.okZm||1)>1){set.okZm=1;save();okYakla(true);okZmYaz();sonD=0;return}sonD=s;sx=t.clientX;sy=t.clientY};
+    if(!kip){sonD=0;return}if(s-sonD<320&&yakin&&(set.okZm||1)>1){set.okZm=1;save();okSigdirHemen();okZmYaz();sonD=0;return}sonD=s;sx=t.clientX;sy=t.clientY};
   K.addEventListener('touchend',pbit,{passive:true});K.addEventListener('touchcancel',pbit,{passive:true});
   $('#okTm').onclick=()=>okTam(true);$('#okTc').onclick=()=>okTam(false);
   new MutationObserver(()=>{if($('#okuma').classList.contains('hide')&&$('#okuma').classList.contains('tam'))okTam(false)}).observe($('#okuma'),{attributes:true,attributeFilter:['class']});
@@ -2200,7 +2203,7 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
  function ac(ad){if(ad===cur())return;if(ad==='home')showHome();else if(ad==='namaz')openNamaz();else if(ad==='okuma')openOkuma();else if(ad==='ezber')openEzber();else hideScr()}
  /* açık pencereler (alttan üste) ve kapatma yolları */
  var SIL=function(e){e.remove()},BAS=function(q){return function(e){var b=e.querySelector(q);b?b.click():e.remove()}},GIZ=function(e){e.classList.add('hide')};
- var PN=[['.ov:not(.hide)',GIZ],['#okPan:not(.hide)',GIZ],['.hvov',SIL],['.vks',BAS('.vks-x')],['.mvs',BAS('[data-x]')],['#anaAy',SIL],['.hs-ov',SIL],['.nsl-k.on',BAS('[data-x]')],['.ks-p',SIL],['#zm:not(.kapan)',function(){if(window.Zikirmatik)Zikirmatik.kapat(true)}]];
+ var PN=[['#okuma.tam:not(.hide)',function(){okTam(false)}],['.ov:not(.hide)',GIZ],['#okPan:not(.hide)',GIZ],['.hvov',SIL],['.vks',BAS('.vks-x')],['.mvs',BAS('[data-x]')],['#anaAy',SIL],['.hs-ov',SIL],['.nsl-k.on',BAS('[data-x]')],['.ks-p',SIL],['#zm:not(.kapan)',function(){if(window.Zikirmatik)Zikirmatik.kapat(true)}]];
  function pan(){var L=[];PN.forEach(function(x){[].forEach.call(document.querySelectorAll(x[0]),function(e){if(!e.__kap)L.push([e,x[1]])})});return L}
  function kapat(x){x[0].__kap=1;try{x[1](x[0])}catch(e){}setTimeout(function(){x[0].__kap=0},350)}
  function yer(st,yeni){D=st.d;try{H[yeni?'pushState':'replaceState'](st,'')}catch(e){}}
