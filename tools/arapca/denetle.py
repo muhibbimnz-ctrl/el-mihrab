@@ -17,7 +17,7 @@ ARAP = re.compile("[" + HARF + "]")
 
 # seviye: (hikâye en az, en çok, okuma en az, diyalog satırı en az, diyalog sayısı)
 OLCU = {"e": (90, 230, 45, 8, 1), "a1": (330, 450, 70, 12, 2), "a2": (380, 500, 100, 14, 2), "b1": (430, 560, 130, 14, 2),
-        "b2": (470, 620, 150, 14, 2), "b2p": (500, 650, 170, 14, 2), "c1": (250, 400, 230, 0, 0), "c2": (550, 750, 210, 14, 2)}
+        "b2": (470, 620, 150, 14, 2), "b2p": (500, 650, 170, 14, 2), "c1": (500, 750, 170, 14, 2), "c2": (250, 400, 230, 0, 0)}
 # 2026-12-09: kullanıcı isteğiyle A1'den itibaren hikâye uzunluğu Farsça ünitelerle aynı tutuldu (kısa olmasın).
 # Not: Arapça kelime zamir, harf-i cer ve bağlaç eklerini bünyesinde taşır; aynı içerik Farsçadan ~%30 daha az "kelime" sayılır.
 OKUNUSLU = ("e", "a1", "a2", "b1")  # 2026-12-09: kullanıcı isteğiyle okunuş B1 sonuna kadar

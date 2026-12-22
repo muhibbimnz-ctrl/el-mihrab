@@ -47,14 +47,14 @@
    "ad": "İleri",
    "ar": "المُسْتَوَى السَّادِسُ",
    "unite": 24,
-   "aciklama": "YDS Arapça hazırlık: soru tipleri ve stratejiler, akademik okuma parçaları ve her ünitede ÖSYM biçiminde mini deneme. +480 akademik kelime."
+   "aciklama": "Klasik ve çağdaş metinlerde derin okuma: Kelîle ve Dimne, Bin Bir Gece, Endülüs, Maarrî, mehcer, tarih, coğrafya ve bilim klasikleri; çeviri, hitabet, hukuk ve felsefe dili. +480 kelime."
   },
   {
    "id": "C2",
    "ad": "Ustalık",
    "ar": "المُسْتَوَى السَّابِعُ",
    "unite": 24,
-   "aciklama": "Klasik ve çağdaş metinlerde ustalık: Câhiz, İbn Haldûn, Mütenebbî, Mahfûz; çeviri, hitabet, hukuk ve felsefe dili. +480 kelime."
+   "aciklama": "YDS Arapça hazırlık: soru tipleri ve stratejiler, akademik okuma parçaları ve her ünitede ÖSYM biçiminde mini deneme. +480 akademik kelime."
   }
  ],
  "uniteler": [
@@ -1232,409 +1232,413 @@
    "id": "c1-01",
    "seviye": "C1",
    "no": 1,
-   "ad": "YDS'yi Tanıyalım",
-   "ar": "اِمْتِحَانُ الكَفَاءَةِ",
-   "konu": "YDS Arapça: 80 soru, 180 dakika, soru tipleri ve zaman planı · akademik metin dili",
+   "ad": "Kelîle ve Dimne",
+   "ar": "كَلِيلَةُ وَدِمْنَةُ",
+   "konu": "Fabl nesri",
    "dosya": "c1-01.json"
   },
   {
    "id": "c1-02",
    "seviye": "C1",
    "no": 2,
-   "ad": "Kelime Soruları",
-   "ar": "أَسْئِلَةُ المُفْرَدَاتِ",
-   "konu": "Bağlamdan anlam çıkarma · eş ve zıt anlam · kök ve kalıptan tahmin",
+   "ad": "Bin Bir Gece",
+   "ar": "أَلْفُ لَيْلَةٍ وَلَيْلَةٌ",
+   "konu": "Halk anlatısı dili",
    "dosya": "c1-02.json"
   },
   {
    "id": "c1-03",
    "seviye": "C1",
    "no": 3,
-   "ad": "Edatlar ve Bağlaçlar",
-   "ar": "الأَدَوَاتُ وَالرَّوَابِطُ",
-   "konu": "لٰكِنَّ، بَيْنَمَا، إِذْ، حَيْثُ، كَمَا، بَلْ · bağlaç soruları",
+   "ad": "Endülüs Şiiri",
+   "ar": "شِعْرُ الأَنْدَلُسِ",
+   "konu": "Muvaşşah",
    "dosya": "c1-03.json"
   },
   {
    "id": "c1-04",
    "seviye": "C1",
    "no": 4,
-   "ad": "Fiil ve Harf-i Cer",
-   "ar": "الأَفْعَالُ وَحُرُوفُ الجَرِّ",
-   "konu": "Fiil + harf eşleşmeleri: رَغِبَ فِي/عَنْ، قَامَ بِ، أَدَّى إِلَى",
+   "ad": "Ebu'l-Alâ",
+   "ar": "أَبُو العَلَاءِ المَعَرِّيُّ",
+   "konu": "Felsefi şiir",
    "dosya": "c1-04.json"
   },
   {
    "id": "c1-05",
    "seviye": "C1",
    "no": 5,
-   "ad": "Gramer Soruları",
-   "ar": "أَسْئِلَةُ القَوَاعِدِ",
-   "konu": "İ'râb, sayılar, edilgen, şart, kâne-inne · YDS'de sık gramer",
-   "dosya": "c1-05.json"
-  },
-  {
-   "id": "c1-06",
-   "seviye": "C1",
-   "no": 6,
-   "ad": "Cloze Test",
-   "ar": "مَلْءُ الفَرَاغَاتِ فِي النَّصِّ",
-   "konu": "Paragrafta boşluk doldurma: bağlam ve bağdaşıklık",
-   "dosya": "c1-06.json"
-  },
-  {
-   "id": "c1-07",
-   "seviye": "C1",
-   "no": 7,
-   "ad": "Cümle Tamamlama",
-   "ar": "إِكْمَالُ الجُمْلَةِ",
-   "konu": "Yan cümle ve ana cümle uyumu · zaman ve mantık bağı",
-   "dosya": "c1-07.json"
-  },
-  {
-   "id": "c1-08",
-   "seviye": "C1",
-   "no": 8,
-   "ad": "Arapçadan Türkçeye Çeviri",
-   "ar": "التَّرْجَمَةُ إِلَى التُّرْكِيَّةِ",
-   "konu": "Anlam eşdeğerliği · isim cümlesi ve tamlama çevirisi",
-   "dosya": "c1-08.json"
-  },
-  {
-   "id": "c1-09",
-   "seviye": "C1",
-   "no": 9,
-   "ad": "Türkçeden Arapçaya Çeviri",
-   "ar": "التَّرْجَمَةُ إِلَى العَرَبِيَّةِ",
-   "konu": "Türkçe yapıların Arapça karşılıkları · seçenek eleme",
-   "dosya": "c1-09.json"
-  },
-  {
-   "id": "c1-10",
-   "seviye": "C1",
-   "no": 10,
-   "ad": "Paragraf: Ana Fikir",
-   "ar": "الفِكْرَةُ الرَّئِيسَةُ",
-   "konu": "Ana fikir, başlık, yazarın amacı",
-   "dosya": "c1-10.json"
-  },
-  {
-   "id": "c1-11",
-   "seviye": "C1",
-   "no": 11,
-   "ad": "Paragraf: Çıkarım",
-   "ar": "الاِسْتِنْتَاجُ",
-   "konu": "Çıkarım, ayrıntı, kelime ve zamir göndermesi",
-   "dosya": "c1-11.json"
-  },
-  {
-   "id": "c1-12",
-   "seviye": "C1",
-   "no": 12,
-   "ad": "Diyalog Tamamlama",
-   "ar": "إِكْمَالُ الحِوَارِ",
-   "konu": "Konuşma akışı ve uygun cevap",
-   "dosya": "c1-12.json"
-  },
-  {
-   "id": "c1-13",
-   "seviye": "C1",
-   "no": 13,
-   "ad": "Yakın Anlamlı Cümle",
-   "ar": "الجُمْلَةُ المُرَادِفَةُ",
-   "konu": "Aynı anlamı farklı yapıyla söyleme",
-   "dosya": "c1-13.json"
-  },
-  {
-   "id": "c1-14",
-   "seviye": "C1",
-   "no": 14,
-   "ad": "Paragrafta Boşluk",
-   "ar": "الجُمْلَةُ النَّاقِصَةُ",
-   "konu": "Paragrafa uygun cümleyi bulma",
-   "dosya": "c1-14.json"
-  },
-  {
-   "id": "c1-15",
-   "seviye": "C1",
-   "no": 15,
-   "ad": "Anlamı Bozan Cümle",
-   "ar": "الجُمْلَةُ الدَّخِيلَةُ",
-   "konu": "Paragrafın bütünlüğünü bozan cümle",
-   "dosya": "c1-15.json"
-  },
-  {
-   "id": "c1-16",
-   "seviye": "C1",
-   "no": 16,
-   "ad": "Bilim ve Teknoloji",
-   "ar": "العِلْمُ وَالتِّقْنِيَةُ",
-   "konu": "Alan okuması: bilim metinleri ve terimleri",
-   "dosya": "c1-16.json"
-  },
-  {
-   "id": "c1-17",
-   "seviye": "C1",
-   "no": 17,
-   "ad": "Sağlık ve Tıp",
-   "ar": "الصِّحَّةُ وَالطِّبُّ",
-   "konu": "Alan okuması: tıp ve sağlık metinleri",
-   "dosya": "c1-17.json"
-  },
-  {
-   "id": "c1-18",
-   "seviye": "C1",
-   "no": 18,
-   "ad": "Tarih ve Medeniyet",
-   "ar": "التَّارِيخُ وَالحَضَارَةُ",
-   "konu": "Alan okuması: tarih metinleri",
-   "dosya": "c1-18.json"
-  },
-  {
-   "id": "c1-19",
-   "seviye": "C1",
-   "no": 19,
-   "ad": "Ekonomi",
-   "ar": "الاِقْتِصَادُ وَالمَالُ",
-   "konu": "Alan okuması: ekonomi ve finans",
-   "dosya": "c1-19.json"
-  },
-  {
-   "id": "c1-20",
-   "seviye": "C1",
-   "no": 20,
-   "ad": "Toplum ve Psikoloji",
-   "ar": "المُجْتَمَعُ وَعِلْمُ النَّفْسِ",
-   "konu": "Alan okuması: sosyoloji ve psikoloji",
-   "dosya": "c1-20.json"
-  },
-  {
-   "id": "c1-21",
-   "seviye": "C1",
-   "no": 21,
-   "ad": "Dil ve Edebiyat",
-   "ar": "اللُّغَةُ وَالأَدَبُ",
-   "konu": "Alan okuması: dil, edebiyat ve kültür",
-   "dosya": "c1-21.json"
-  },
-  {
-   "id": "c1-22",
-   "seviye": "C1",
-   "no": 22,
-   "ad": "Çevre ve Doğa",
-   "ar": "البِيئَةُ وَالطَّبِيعَةُ",
-   "konu": "Alan okuması: çevre, iklim ve doğa metinleri",
-   "dosya": "c1-22.json"
-  },
-  {
-   "id": "c1-23",
-   "seviye": "C1",
-   "no": 23,
-   "ad": "Siyaset ve Hukuk",
-   "ar": "السِّيَاسَةُ وَالقَانُونُ",
-   "konu": "Alan okuması: siyaset, hukuk ve uluslararası ilişkiler",
-   "dosya": "c1-23.json"
-  },
-  {
-   "id": "c1-24",
-   "seviye": "C1",
-   "no": 24,
-   "ad": "C1 Tekrar",
-   "ar": "مُرَاجَعَةٌ",
-   "konu": "Sık hatalar, zaman yönetimi ve son tekrar",
-   "dosya": "c1-24.json"
-  },
-  {
-   "id": "c2-01",
-   "seviye": "C2",
-   "no": 1,
-   "ad": "Kelîle ve Dimne",
-   "ar": "كَلِيلَةُ وَدِمْنَةُ",
-   "konu": "Fabl nesri"
-  },
-  {
-   "id": "c2-02",
-   "seviye": "C2",
-   "no": 2,
-   "ad": "Bin Bir Gece",
-   "ar": "أَلْفُ لَيْلَةٍ وَلَيْلَةٌ",
-   "konu": "Halk anlatısı dili"
-  },
-  {
-   "id": "c2-03",
-   "seviye": "C2",
-   "no": 3,
-   "ad": "Endülüs Şiiri",
-   "ar": "شِعْرُ الأَنْدَلُسِ",
-   "konu": "Muvaşşah"
-  },
-  {
-   "id": "c2-04",
-   "seviye": "C2",
-   "no": 4,
-   "ad": "Ebu'l-Alâ",
-   "ar": "أَبُو العَلَاءِ المَعَرِّيُّ",
-   "konu": "Felsefi şiir"
-  },
-  {
-   "id": "c2-05",
-   "seviye": "C2",
-   "no": 5,
    "ad": "Mehcer Edebiyatı",
    "ar": "أَدَبُ المَهْجَرِ",
    "konu": "Cübrân ve Nuayme"
   },
   {
-   "id": "c2-06",
-   "seviye": "C2",
+   "id": "c1-06",
+   "seviye": "C1",
    "no": 6,
    "ad": "Mahmûd Dervîş",
    "ar": "مَحْمُود دَرْوِيش",
    "konu": "Çağdaş şiir"
   },
   {
-   "id": "c2-07",
-   "seviye": "C2",
+   "id": "c1-07",
+   "seviye": "C1",
    "no": 7,
    "ad": "Çağdaş Roman",
    "ar": "الرِّوَايَةُ المُعَاصِرَةُ",
    "konu": "Roman çözümleme"
   },
   {
-   "id": "c2-08",
-   "seviye": "C2",
+   "id": "c1-08",
+   "seviye": "C1",
    "no": 8,
    "ad": "Mizah",
    "ar": "الأَدَبُ السَّاخِرُ",
    "konu": "Hiciv ve mizah"
   },
   {
-   "id": "c2-09",
-   "seviye": "C2",
+   "id": "c1-09",
+   "seviye": "C1",
    "no": 9,
    "ad": "Tarih Nesri",
    "ar": "النَّثْرُ التَّارِيخِيُّ",
    "konu": "Taberî ve İbnü'l-Esîr"
   },
   {
-   "id": "c2-10",
-   "seviye": "C2",
+   "id": "c1-10",
+   "seviye": "C1",
    "no": 10,
    "ad": "Coğrafya Klasikleri",
    "ar": "الجُغْرَافِيُّونَ",
    "konu": "Yâkût ve İdrîsî"
   },
   {
-   "id": "c2-11",
-   "seviye": "C2",
+   "id": "c1-11",
+   "seviye": "C1",
    "no": 11,
    "ad": "Bilim Klasikleri",
    "ar": "التُّرَاثُ العِلْمِيُّ",
    "konu": "Kânûn ve Kitâbu'l-Menâzır'dan"
   },
   {
-   "id": "c2-12",
-   "seviye": "C2",
+   "id": "c1-12",
+   "seviye": "C1",
    "no": 12,
    "ad": "Osmanlı'da Arapça",
    "ar": "العَرَبِيَّةُ فِي العَهْدِ العُثْمَانِيِّ",
    "konu": "Osmanlı müelliflerinin Arapçası"
   },
   {
-   "id": "c2-13",
-   "seviye": "C2",
+   "id": "c1-13",
+   "seviye": "C1",
    "no": 13,
    "ad": "Ardıl Çeviri",
    "ar": "التَّرْجَمَةُ الشَّفَوِيَّةُ",
    "konu": "Sözlü çeviri"
   },
   {
-   "id": "c2-14",
-   "seviye": "C2",
+   "id": "c1-14",
+   "seviye": "C1",
    "no": 14,
    "ad": "Yazılı Çeviri",
    "ar": "التَّرْجَمَةُ التَّحْرِيرِيَّةُ",
    "konu": "Edebî ve teknik çeviri"
   },
   {
-   "id": "c2-15",
-   "seviye": "C2",
+   "id": "c1-15",
+   "seviye": "C1",
    "no": 15,
    "ad": "Hitabet",
    "ar": "الخَطَابَةُ",
    "konu": "Konuşma metni"
   },
   {
-   "id": "c2-16",
-   "seviye": "C2",
+   "id": "c1-16",
+   "seviye": "C1",
    "no": 16,
    "ad": "Münazara İleri",
    "ar": "المُنَاظَرَةُ المُتَقَدِّمَةُ",
    "konu": "İleri tartışma"
   },
   {
-   "id": "c2-17",
-   "seviye": "C2",
+   "id": "c1-17",
+   "seviye": "C1",
    "no": 17,
    "ad": "Akademik Sunum",
    "ar": "العَرْضُ الأَكَادِيمِيُّ",
    "konu": "Konferans dili"
   },
   {
-   "id": "c2-18",
-   "seviye": "C2",
+   "id": "c1-18",
+   "seviye": "C1",
    "no": 18,
    "ad": "Hukuk Metinleri",
    "ar": "النُّصُوصُ القَانُونِيَّةُ",
    "konu": "Anayasa ve antlaşma dili"
   },
   {
-   "id": "c2-19",
-   "seviye": "C2",
+   "id": "c1-19",
+   "seviye": "C1",
    "no": 19,
    "ad": "Felsefi Metin",
    "ar": "النَّصُّ الفَلْسَفِيُّ",
    "konu": "İbn Rüşd ve Gazzâlî'den"
   },
   {
-   "id": "c2-20",
-   "seviye": "C2",
+   "id": "c1-20",
+   "seviye": "C1",
    "no": 20,
    "ad": "Deyim Ustalığı",
    "ar": "إِتْقَانُ التَّعَابِيرِ",
    "konu": "Deyim ve kalıp ustalığı"
   },
   {
-   "id": "c2-21",
-   "seviye": "C2",
+   "id": "c1-21",
+   "seviye": "C1",
    "no": 21,
    "ad": "Üslup Bilimi",
    "ar": "الأُسْلُوبِيَّةُ",
    "konu": "Üslup çözümleme"
   },
   {
-   "id": "c2-22",
-   "seviye": "C2",
+   "id": "c1-22",
+   "seviye": "C1",
    "no": 22,
    "ad": "Yaratıcı Yazı",
    "ar": "الكِتَابَةُ الإِبْدَاعِيَّةُ",
    "konu": "Kendi metnini yazmak"
   },
   {
-   "id": "c2-23",
-   "seviye": "C2",
+   "id": "c1-23",
+   "seviye": "C1",
    "no": 23,
    "ad": "Selîka",
    "ar": "السَّلِيقَةُ",
    "konu": "Dil sezgisi: bütün seviyelerin sentezi"
   },
   {
-   "id": "c2-24",
-   "seviye": "C2",
+   "id": "c1-24",
+   "seviye": "C1",
    "no": 24,
    "ad": "Büyük Final",
    "ar": "نِهَايَةُ الطَّرِيقِ",
    "konu": "Final"
+  },
+  {
+   "id": "c2-01",
+   "seviye": "C2",
+   "no": 1,
+   "ad": "YDS'yi Tanıyalım",
+   "ar": "اِمْتِحَانُ الكَفَاءَةِ",
+   "konu": "YDS Arapça: 80 soru, 180 dakika, soru tipleri ve zaman planı · akademik metin dili",
+   "dosya": "c2-01.json"
+  },
+  {
+   "id": "c2-02",
+   "seviye": "C2",
+   "no": 2,
+   "ad": "Kelime Soruları",
+   "ar": "أَسْئِلَةُ المُفْرَدَاتِ",
+   "konu": "Bağlamdan anlam çıkarma · eş ve zıt anlam · kök ve kalıptan tahmin",
+   "dosya": "c2-02.json"
+  },
+  {
+   "id": "c2-03",
+   "seviye": "C2",
+   "no": 3,
+   "ad": "Edatlar ve Bağlaçlar",
+   "ar": "الأَدَوَاتُ وَالرَّوَابِطُ",
+   "konu": "لٰكِنَّ، بَيْنَمَا، إِذْ، حَيْثُ، كَمَا، بَلْ · bağlaç soruları",
+   "dosya": "c2-03.json"
+  },
+  {
+   "id": "c2-04",
+   "seviye": "C2",
+   "no": 4,
+   "ad": "Fiil ve Harf-i Cer",
+   "ar": "الأَفْعَالُ وَحُرُوفُ الجَرِّ",
+   "konu": "Fiil + harf eşleşmeleri: رَغِبَ فِي/عَنْ، قَامَ بِ، أَدَّى إِلَى",
+   "dosya": "c2-04.json"
+  },
+  {
+   "id": "c2-05",
+   "seviye": "C2",
+   "no": 5,
+   "ad": "Gramer Soruları",
+   "ar": "أَسْئِلَةُ القَوَاعِدِ",
+   "konu": "İ'râb, sayılar, edilgen, şart, kâne-inne · YDS'de sık gramer",
+   "dosya": "c2-05.json"
+  },
+  {
+   "id": "c2-06",
+   "seviye": "C2",
+   "no": 6,
+   "ad": "Cloze Test",
+   "ar": "مَلْءُ الفَرَاغَاتِ فِي النَّصِّ",
+   "konu": "Paragrafta boşluk doldurma: bağlam ve bağdaşıklık",
+   "dosya": "c2-06.json"
+  },
+  {
+   "id": "c2-07",
+   "seviye": "C2",
+   "no": 7,
+   "ad": "Cümle Tamamlama",
+   "ar": "إِكْمَالُ الجُمْلَةِ",
+   "konu": "Yan cümle ve ana cümle uyumu · zaman ve mantık bağı",
+   "dosya": "c2-07.json"
+  },
+  {
+   "id": "c2-08",
+   "seviye": "C2",
+   "no": 8,
+   "ad": "Arapçadan Türkçeye Çeviri",
+   "ar": "التَّرْجَمَةُ إِلَى التُّرْكِيَّةِ",
+   "konu": "Anlam eşdeğerliği · isim cümlesi ve tamlama çevirisi",
+   "dosya": "c2-08.json"
+  },
+  {
+   "id": "c2-09",
+   "seviye": "C2",
+   "no": 9,
+   "ad": "Türkçeden Arapçaya Çeviri",
+   "ar": "التَّرْجَمَةُ إِلَى العَرَبِيَّةِ",
+   "konu": "Türkçe yapıların Arapça karşılıkları · seçenek eleme",
+   "dosya": "c2-09.json"
+  },
+  {
+   "id": "c2-10",
+   "seviye": "C2",
+   "no": 10,
+   "ad": "Paragraf: Ana Fikir",
+   "ar": "الفِكْرَةُ الرَّئِيسَةُ",
+   "konu": "Ana fikir, başlık, yazarın amacı",
+   "dosya": "c2-10.json"
+  },
+  {
+   "id": "c2-11",
+   "seviye": "C2",
+   "no": 11,
+   "ad": "Paragraf: Çıkarım",
+   "ar": "الاِسْتِنْتَاجُ",
+   "konu": "Çıkarım, ayrıntı, kelime ve zamir göndermesi",
+   "dosya": "c2-11.json"
+  },
+  {
+   "id": "c2-12",
+   "seviye": "C2",
+   "no": 12,
+   "ad": "Diyalog Tamamlama",
+   "ar": "إِكْمَالُ الحِوَارِ",
+   "konu": "Konuşma akışı ve uygun cevap",
+   "dosya": "c2-12.json"
+  },
+  {
+   "id": "c2-13",
+   "seviye": "C2",
+   "no": 13,
+   "ad": "Yakın Anlamlı Cümle",
+   "ar": "الجُمْلَةُ المُرَادِفَةُ",
+   "konu": "Aynı anlamı farklı yapıyla söyleme",
+   "dosya": "c2-13.json"
+  },
+  {
+   "id": "c2-14",
+   "seviye": "C2",
+   "no": 14,
+   "ad": "Paragrafta Boşluk",
+   "ar": "الجُمْلَةُ النَّاقِصَةُ",
+   "konu": "Paragrafa uygun cümleyi bulma",
+   "dosya": "c2-14.json"
+  },
+  {
+   "id": "c2-15",
+   "seviye": "C2",
+   "no": 15,
+   "ad": "Anlamı Bozan Cümle",
+   "ar": "الجُمْلَةُ الدَّخِيلَةُ",
+   "konu": "Paragrafın bütünlüğünü bozan cümle",
+   "dosya": "c2-15.json"
+  },
+  {
+   "id": "c2-16",
+   "seviye": "C2",
+   "no": 16,
+   "ad": "Bilim ve Teknoloji",
+   "ar": "العِلْمُ وَالتِّقْنِيَةُ",
+   "konu": "Alan okuması: bilim metinleri ve terimleri",
+   "dosya": "c2-16.json"
+  },
+  {
+   "id": "c2-17",
+   "seviye": "C2",
+   "no": 17,
+   "ad": "Sağlık ve Tıp",
+   "ar": "الصِّحَّةُ وَالطِّبُّ",
+   "konu": "Alan okuması: tıp ve sağlık metinleri",
+   "dosya": "c2-17.json"
+  },
+  {
+   "id": "c2-18",
+   "seviye": "C2",
+   "no": 18,
+   "ad": "Tarih ve Medeniyet",
+   "ar": "التَّارِيخُ وَالحَضَارَةُ",
+   "konu": "Alan okuması: tarih metinleri",
+   "dosya": "c2-18.json"
+  },
+  {
+   "id": "c2-19",
+   "seviye": "C2",
+   "no": 19,
+   "ad": "Ekonomi",
+   "ar": "الاِقْتِصَادُ وَالمَالُ",
+   "konu": "Alan okuması: ekonomi ve finans",
+   "dosya": "c2-19.json"
+  },
+  {
+   "id": "c2-20",
+   "seviye": "C2",
+   "no": 20,
+   "ad": "Toplum ve Psikoloji",
+   "ar": "المُجْتَمَعُ وَعِلْمُ النَّفْسِ",
+   "konu": "Alan okuması: sosyoloji ve psikoloji",
+   "dosya": "c2-20.json"
+  },
+  {
+   "id": "c2-21",
+   "seviye": "C2",
+   "no": 21,
+   "ad": "Dil ve Edebiyat",
+   "ar": "اللُّغَةُ وَالأَدَبُ",
+   "konu": "Alan okuması: dil, edebiyat ve kültür",
+   "dosya": "c2-21.json"
+  },
+  {
+   "id": "c2-22",
+   "seviye": "C2",
+   "no": 22,
+   "ad": "Çevre ve Doğa",
+   "ar": "البِيئَةُ وَالطَّبِيعَةُ",
+   "konu": "Alan okuması: çevre, iklim ve doğa metinleri",
+   "dosya": "c2-22.json"
+  },
+  {
+   "id": "c2-23",
+   "seviye": "C2",
+   "no": 23,
+   "ad": "Siyaset ve Hukuk",
+   "ar": "السِّيَاسَةُ وَالقَانُونُ",
+   "konu": "Alan okuması: siyaset, hukuk ve uluslararası ilişkiler",
+   "dosya": "c2-23.json"
+  },
+  {
+   "id": "c2-24",
+   "seviye": "C2",
+   "no": 24,
+   "ad": "C2 Tekrar",
+   "ar": "مُرَاجَعَةٌ",
+   "konu": "Sık hatalar, zaman yönetimi ve son tekrar",
+   "dosya": "c2-24.json"
   }
  ],
  "not": "<b>Okunuş işaretleri:</b> â, î, û uzun ünlüler · s ث (peltek), ص (kalın) · h ح (boğazdan), ه · ḫ خ · z ذ (peltek), ظ (kalın), ز · d ض (kalın) · t ط (kalın) · ' ع (ayn) ve ء (hemze) · ğ غ · q ق · ş ش · c ج. Okunuş yalnız Elifbâ ve A1'de verilir. <br><b>Kaynak:</b> Sıra, Medine Üniversitesi silsilesi, el-Arabiyyetü beyne Yedeyk ve FSMVÜ silsilesinin akışını izler; metinler, diyaloglar ve hikâyeler el-Mihrâb için özgün olarak yazılmıştır; B2+'daki klasik metinler (1929 öncesi) kaynaklarıyla alıntılanır."

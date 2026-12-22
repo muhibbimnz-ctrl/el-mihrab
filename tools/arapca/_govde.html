@@ -28,6 +28,8 @@
 'use strict';
 var KEY='ar.ders.v1',S={},KOK='data/arapca-ders/';
 try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
+/* 2026-12-22: YDS bölümü C1'den C2'ye taşındı; eski kayıtlı ilerleme de taşınır (bir kez) */
+if(!S.ydsC2){['d','og'].forEach(function(a){var o=S[a];if(o)Object.keys(o).forEach(function(k){if(k.indexOf('c1-')===0){o['c2-'+k.slice(3)]=o[k];delete o[k]}})});if((S.son||'').indexOf('c1-')===0)S.son='c2-'+S.son.slice(3);S.ydsC2=1;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 S.xp=S.xp||0;S.d=S.d||{};S.og=S.og||{};if(S.tr==null)S.tr=true;if(S.ok==null)S.ok=true;if(S.hr==null)S.hr=false;S.hz=S.hz||1;
 function kaydet(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
@@ -89,7 +91,7 @@ function okn(t){return t?'<span class="okn" dir="ltr">'+esc(t)+'</span>':''}
 function D(){return S.d[UID]||(S.d[UID]={})}
 function isle(anahtar,dogru){var d=D();if(d[anahtar]==null){d[anahtar]=dogru?1:0;if(dogru){S.xp+=10}kaydet();ilerleme()}}
 function yds(){return !!U&&U.tip==='yds'}
-function edebi(){return !!U&&U.tip==='edebi'} /* B2+: Arap Edebiyatından Seçmeler */
+function edebi(){return !!U&&U.tip==='edebi'} /* B2+ ve C1: klasik ve edebî metinler */
 var SEKAD=['Giriş & Dilbilgisi','Günlük Konuşma','Okuma & Cümle Kurma','20 Hedef Kelime','Hikâye Atölyesi'],SEKAD_Y=['Strateji & Dilbilgisi','Mini Deneme (YDS)','Okuma & Eşdizimler','20 Akademik Kelime','Akademik Okuma Parçası'],SEKAD_E=['Tür ve Yazar','Metinler ve Şerh','Alıştırmalar','20 Kelime','Ana Metin'];
 function sekAd(){return yds()?SEKAD_Y:edebi()?SEKAD_E:SEKAD}
 function sekEtk(){var a=sekAd();$$('#sek button').forEach(function(b){b.textContent=b.dataset.s+'. '+a[+b.dataset.s-1]})}
@@ -230,7 +232,7 @@ function yorumH(no){var L=U.yorum||[],h='<section class="kart"><p class="bol t">
  return h+'</section>'}
 function e3(){return s1b('3.1','3.2')+esleH('3.3')+yorumH('3.4')+kurH('3.5')+navBtn(3)}
 
-/* YDS (C1): eşdizimler ve harf-i cerler · esdizim: [[kalıp, tr, örnek, örnekTr]] · esdizimSoru: [{s,c,d,tr}] */
+/* YDS (C2): eşdizimler ve harf-i cerler · esdizim: [[kalıp, tr, örnek, örnekTr]] · esdizimSoru: [{s,c,d,tr}] */
 function esdizim(){var L=U.esdizim||[],Q=U.esdizimSoru||[],h='<section class="kart"><p class="bol m">Bölüm 3.3 • Eşdizimler ve Harf-i Cerler <span class="fa">المُتَلَازِمَاتُ</span> ('+L.length+' kalıp)</p><h3 class="d">Hangi Kelime Neyle Kullanılır?</h3><p class="ack">Bu ünitenin kelimelerinin aldığı harf-i cerler ve birlikte kullanıldığı kelimeler. Kalıbı örnek cümlesiyle birlikte dinle ve ezberle.</p><div class="grid2">';
  L.forEach(function(e,i){h+='<div class="cum"><div class="m"><span class="no">'+(i+1)+'.</span><div class="en fa" dir="rtl">'+esc(hr(e[0]))+'</div><span class="tr"><b>'+esc(e[1])+'</b></span>'+(e[2]?'<div class="fa" dir="rtl" style="font-size:17px;line-height:1.7;margin-top:6px">'+esc(hr(e[2]))+'</div><span class="tr">'+esc(e[3]||'')+'</span>':'')+'</div>'+dBtn(e[2]||e[0])+'</div>'});
  h+='</div></section>';
@@ -340,6 +342,6 @@ getir(KOK+'harita.json').then(function(h){H=h;var hs=(location.hash||'').slice(1
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 })();
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=3" defer></script>
 </body>
 </html>
