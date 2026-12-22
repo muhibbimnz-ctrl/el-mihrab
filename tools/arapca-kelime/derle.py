@@ -40,7 +40,7 @@ def aralik(n,a,b,yer):
     if not a<=n<=b: hata.append(f'{yer}: {n} kelime, {a}-{b} olmalı')
 def tahlil(T,b,P,Q):
     """C1: diyaloğun yerine Metin Tahlili. ham = Şâmile'deki metin; harekeli metin onunla harfi harfine aynı olmalı"""
-    sade=lambda t:' '.join(re.findall('[\u0621-\u064a]+',ciplak(t)))
+    sade=lambda t:' '.join(re.findall('[\u0621-\u064a]+',ciplak(t).replace('ى','ي')))   # eski Mısır baskıları sondaki yâ’yı noktasız yazar
     if sade(T['ham'])!=sade(' '.join(p[0] for p in T['p'])): hata.append(b+' tahlil: harekeli metin Şâmile metninden farklı')
     aralik(say(T['p']),80,150,b+' tahlil')
     for a,n in(('irab',5),('belagat',3),('sorular',5)):

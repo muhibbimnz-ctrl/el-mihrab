@@ -22,4 +22,4 @@ B1: 1–5 şehir ve yolculuk · 6–10 siyer · 11–15 iş ve meslek · 16–20
 C1: 1–5 klasik nesir (Câhiz, İbnü'l-Mukaffa', Tevhîdî, Hemedânî, İbn Hazm) · 6–10 tefsir ve Kur'an ilimleri · 11–15 basın ve siyaset · 16–20 fıkıh ve hukuk · 21–25 tarih ve medeniyet · 26–30 felsefe ve kelâm · 31–35 ekonomi ve toplum · 36–40 modern edebiyat
 
 ## Durum
-A1 1–40 (bitti), B1 1–10, C1 1 yazıldı. Sıradaki: B1-11 (konu kullanıcıya sorulacak).
+A1 1–40 (bitti), B1 1–10, C1 1–5 yazıldı. Sıradaki: B1-11 (konu kullanıcıya sorulacak).
