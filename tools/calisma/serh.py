@@ -9,13 +9,13 @@ Biçim:
   th: kelime | aslî | zâid | bâb | kısım | not
   tb: başlık          ardından "| a | b | c" satırları (ilk satır başlık)
   kt: madde           kontrol bekleyen bilgi
-  ir: [s:a |] cümle   (nahiv) tam i‘râb edilecek cümle; künye varsa Kur’an (irab.py morph ile denetler)
+  ir: [s:a | · h:bukhari | · ş |] cümle [~~ meâl]   (nahiv; h: hadis kitabı, ş: şâhid beyti) tam i‘râb edilecek cümle; künye varsa Kur’an (irab.py morph ile denetler)
   i:  kelime | görevi | i‘râbı | alâmeti | âmili [| not]   (ir: altındaki her kelime/parça)
   #  yorum
 Kitaplarda her paragrafın şerhi olup olmadığı denetlenir.
 """
 import json, sys, os, re
-NAHIV = {'avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'serhkatr', 'tatbik'}
+NAHIV = {'avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'serhkatr', 'tatbik'}
 K = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../')
 
 def oku(yollar):
@@ -38,8 +38,8 @@ def oku(yollar):
                 if len(p) < 5: raise SystemExit(f'{yol}:{n}: th en az 5 alan ister')
                 cur.setdefault('th', []).append(p[:6])
             elif t == 'ir':
-                q = re.match(r'(\d+:\d+)\s*\|\s*(.*)', v)
-                cur.setdefault('ir', []).append({'c': q.group(2) if q else v, 'q': q.group(1) if q else None, 'k': []}); tb = None
+                import irab
+                cur.setdefault('ir', []).append(irab.bas(v)); tb = None
             elif t == 'i':
                 if not cur.get('ir'): raise SystemExit(f'{yol}:{n}: i: satırından önce ir: yok')
                 p = [x.strip() for x in v.split('|')]

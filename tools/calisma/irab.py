@@ -61,6 +61,8 @@ def ayet(s, a):
 def etk(seg): return set(seg[2].split('|'))
 MAP_N = {'NOM': 'R', 'ACC': 'N', 'GEN': 'C'}
 MAP_V = {'MOOD:IND': 'R', 'MOOD:SUBJ': 'N', 'MOOD:JUS': 'J'}
+# data/morph'un takdîrî i‘râblı ve tesniye kelimelerde bilinen etiket hataları (elle kontrol edildi)
+MORPH_HATA = {('18:33', 'الْجَنَّتَيْنِ'), ('35:28', 'يَخْشَى'), ('26:82', 'خَطِيئَتِ'), ('35:36', 'يُقْضَى'), ('28:27', 'إِحْدَى'), ('28:27', 'ابْنَتَ'), ('14:42', 'تَحْسَبَ'), ('18:12', 'الْحِزْبَيْنِ'), ('54:41', 'فِرْعَوْنَ'), ('12:4', 'أَبَتِ'), ('39:16', 'عِبَادِ'), ('39:53', 'عِبَادِ'), ('4:161', 'الرِّبَا'), ('18:18', 'ذِرَاعَيْ'), ('34:13', 'تَمَاثِيلَ'), ('35:1', 'ثُلَاثَ'), ('35:1', 'رُبَاعَ'), ('13:7', 'هَادٍ'), ('12:100', 'أَبَوَيْ'), ('12:84', 'أَسَفَى'), ('69:47', 'حَاجِزِينَ'), ('33:13', 'يَثْرِبَ'), ('17:1', 'الْأَقْصَى'), ('39:38', 'كَاشِفَاتُ'), ('28:15', 'رَجُلَيْنِ')}
 def kuran(C, yer):
     U = []; s, a = map(int, C['q'].split(':'))
     try: M, _ = ayet(s, a)
@@ -84,6 +86,7 @@ def kuran(C, yer):
         p = j + len(w)
         cov = sorted(set(idx[st:p])); h = hal(ir)
         if len(cov) > 1 and idx[st:p].count(cov[0]) == 1 and len(sk(segs[cov[0]][0][0])) > 1: cov = cov[1:]
+        if (C['q'], kel) in MORPH_HATA: continue
         if 'morph verisi' in (k[5] if len(k) > 5 else '').lower(): continue
         got = None; fiil = False
         for si in cov:
@@ -108,12 +111,61 @@ def kuran(C, yer):
             U.append(f'{yer}: «{kel}» morph {got} ama i‘râbda hâl yok: {ir}')
     return U
 
+HADIS_AD = {'bukhari': 'Buhârî', 'muslim': 'Müslim', 'abudawud': 'Ebû Dâvûd', 'tirmidhi': 'Tirmizî', 'nasai': 'Nesâî', 'ibnmajah': 'İbn Mâce', 'malik': 'Muvatta’', 'ahmed': 'Müsned-i Ahmed', 'darimi': 'Dârimî'}
+def bas(v):
+    """ir: satırı → cümle:  [s:a | veya h:kitap[:no] | veya ş |] cümle [~~ meâl]"""
+    v, _, me = v.partition('~~'); v = v.strip(); C = {'c': v, 'q': None, 'k': []}
+    m = re.match(r'(\d+:\d+|h:\w+(?::\d+)?|ş)\s*\|\s*(.*)', v)
+    if m:
+        C['c'] = m.group(2)
+        if m.group(1) == 'ş': C['s'] = 1; C['qa'] = 'şâhid beyti'
+        elif m.group(1)[0] == 'h': C['h'] = m.group(1)[2:]
+        else: C['q'] = m.group(1)
+    if me.strip(): C['m'] = me.strip()
+    return C
+_H = {}
+HAREKE = os.environ.get('HAREKE')   # HAREKE=1: âyet harekelerini de mushafla karşılaştır (Katr'dan itibaren)
+def hduz(s):
+    s = DIAK.sub('', s); s = re.sub('[أإآٱ]', 'ا', s).replace('ى', 'ي').replace('ة', 'ه').replace('ؤ', 'و').replace('ئ', 'ي')
+    return ' '.join(re.sub(r'[^\u0621-\u064A\s]', ' ', s).split())
+def hadis(C, yer):
+    """parça, adı verilen hadis kitabının uygulamadaki metninde aynen var mı; numarayı ve qa'yı yazar"""
+    kt, _, no = C['h'].partition(':')
+    if kt not in _H: _H[kt] = [(x[0][-1] if isinstance(x[0], list) else x[0], ' ' + hduz(x[1]) + ' ') for x in json.load(open(f'{K}data/hadis/ara/{kt}.json', encoding='utf8'))]
+    p = ' ' + hduz(C['c']) + ' '; n = [i for i, t in _H[kt] if p in t]
+    if not n: return [f'{yer}: hadis parçası {kt} içinde yok: {C["c"]}']
+    if no and int(no) not in n: return [f'{yer}: {kt} {no} değil; bulunan {n[:5]}']
+    C['h'] = f'{kt}:{no or n[0]}'; C['qa'] = f'{HADIS_AD[kt]} {no or n[0]}'
+    return []
+def hareke(C, yer):
+    """Kur’an parçasının harekesi mushafla (data/kk) tutuyor mu (med harfleri ve hemze hariç)"""
+    def z(t):
+        t = t.replace('ࣰ', 'ً').replace('ࣱ', 'ٌ').replace('ࣲ', 'ٍ'); out = []
+        for ch in t:
+            if '\u0621' <= ch <= '\u064A' and ch != 'ـ': out.append([ch.replace('ة', 'ه'), ''])
+            elif ch in 'ًٌٍَُِ' and out: out[-1][1] += ch
+        o = []
+        for h, v in out:
+            if h in 'اىيوأإآٱءؤئ': continue
+            if o and o[-1][0] == h and not o[-1][1]: o[-1][1] = v; continue
+            o.append([h, v])
+        return o
+    s, a = map(int, C['q'].split(':')); _, k = ayet(s, a)
+    A, B = z(' '.join(w[0] for w in k['w'])), z(C['c']); n = len(B); iyi = None
+    for i in range(len(A) - n + 1):
+        if [x[0] for x in A[i:i + n]] == [x[0] for x in B]:
+            f = [(x, y) for x, y in zip(A[i:i + n], B) if x[1] and y[1] and x[1] != y[1]]
+            if iyi is None or len(f) < len(iyi): iyi = f
+    if iyi is None: return [f'{yer}: hareke karşılaştırılamadı {C["q"]}: {C["c"]}']
+    return [f'{yer}: hareke {C["q"]}: mushaf {x[0]}{x[1]}, yazılan {y[0]}{y[1]} — {C["c"]}' for x, y in iyi]
+
 def denetle(cumleler):
     """[(yer, C)] → uyarılar"""
     U, nq = [], 0
     for yer, C in cumleler:
         U += tutarlilik(C, yer)
-        if C.get('q'): nq += 1; U += kuran(C, yer)
+        if C.get('h'): U += hadis(C, yer)
+        if C.get('q'): nq += 1; U += kuran(C, yer) + (hareke(C, yer) if HAREKE else [])
     return U, nq
 
 if __name__ == '__main__':

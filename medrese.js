@@ -44,9 +44,9 @@ const BOOKS = [
     tanitim: { muellif: 'Molla Yûnus el-Erkutînî’nin risâlesi; Arapçaya Muhammed Şîrîn el-Bitlîsî aktarmış ve faydalar ekleyerek şerh gibi genişletmiştir. Doğu medreselerinde Avâmil’den sonra okutulur.', amac: 'Zarfın kısımlarını (hakikî–mecâzî, zaman–mekân, mübhem–muayyen), taallukunu, lağv ve müstekarr zarfı; sonunda nahvin tarifini ve i‘râbın kısımlarını vermek.', yontem: 'Harekeli metni okuyun, Türkçesi için paragrafa dokunun; bölüm sonlarındaki sorularla pekiştirin.' } },
   { id: 'ajurrumiyye', ad: 'Âcurrûmiyye', ar: 'الآجرومية', yol: 'nahiv', sira: 4, durum: 'hazir',
     tanitim: { muellif: 'İbn Âcurrûm es-Sanhâcî (ö. 723/1323), Fas. “Tuhfetü’s-seniyye” bu matnin şerhidir.', amac: 'Nahvin bütün temel bâblarını (i‘râb, alâmetler, merfûlar, mansûblar, mecrûrlar) en kısa yoldan vermek. Asırlardır nahve başlangıç metni olarak ezberlenir.', yontem: 'Her bâbı önce Arapça okuyun, sonra Türkçesine bakın; tanımları ezberleyin. Bâb sonundaki sorularla pekiştirin ve öğrendiğiniz i‘râbı Kur’an modülünde deneyin. Not: Tuhfetü’s-seniyye şerhi (M. Muhyiddîn Abdülhamîd, ö. 1972) telif kapsamında olduğu için uygulamaya matn ve bizim Türkçe açıklamamız konuldu.' } },
-  { id: 'katr', ad: 'Katru’n-nedâ', ar: 'قطر الندى', yol: 'arsiv', sira: 3, durum: 'hazir',
-    tanitim: { muellif: 'İbn Hişâm el-Ensârî (ö. 761/1360).', amac: 'Nahvin bütün bâblarını kısa ve yoğun bir matnle, şâhidleriyle vermek. Âcurrûmiyye’den sonra okunur.', yontem: 'Matni bâb bâb okuyun; her bâbın Türkçe özeti başta verilmiştir. Ardından aynı bâbı Şerhu Katri’n-nedâ’da müellifin kendi açıklamasıyla okuyun.' } },
-  { id: 'serhkatr', ad: 'Şerhu Katri’n-nedâ', ar: 'شرح قطر الندى', yol: 'nahiv', sira: 4, durum: 'hazir',
+  { id: 'katr', ad: 'Katru’n-nedâ', ar: 'قطر الندى', yol: 'nahiv', sira: 4.2, durum: 'hazir',
+    tanitim: { muellif: 'İbn Hişâm el-Ensârî (ö. 761/1360).', amac: 'Nahvin bütün bâblarını kısa ve yoğun bir matnle, şâhidleriyle vermek. Âcurrûmiyye’den sonra okunur.', yontem: 'Matni bâb bâb okuyun; her paragrafın altındaki Şerh kutusunda izah, kâideler, âyet ve hadislerden tam i‘râb vardır. Sonra çalışma kitabında o bâbın ünitesini çözün. Müellifin kendi açıklaması için Şerhu Katri’n-nedâ’ya bakın.' } },
+  { id: 'serhkatr', ad: 'Şerhu Katri’n-nedâ', ar: 'شرح قطر الندى', yol: 'nahiv', sira: 4.5, durum: 'hazir',
     tanitim: { muellif: 'İbn Hişâm el-Ensârî (ö. 761/1360) — kendi matni Katru’n-nedâ’yı şerh etmiştir.', amac: 'Matnin her cümlesini (ص) açıp şâhidleriyle (âyet, hadis, şiir) şerh etmek (ش); orta-ileri seviyede nahvin temel şerhidir.', yontem: 'Altın çizgili kısımlar matndir, diğerleri şerh. Önce matn cümlesini, sonra müellifin açıklamasını okuyun; her bâbın sonunda Katru’n-nedâ alıştırmalarını çözün.' } },
   { id: 'kuran', ad: 'Kur’an i‘râbı', ar: 'إعراب القرآن', yol: 'kuran', sira: 1, durum: 'hazir',
     tanitim: { muellif: 'Kelime verisi: Quranic Arabic Corpus (Leeds Üniversitesi, corpus.quran.com, GNU GPL).', amac: 'Kur’ân-ı Kerîm’in her kelimesine dokununca sarf (kök, bâb, sîga) ve nahiv (i‘râb) çözümlemesini görmek; Emsile ve Avâmil’de öğrenileni Kur’an üzerinde uygulamak.', yontem: 'Bir sûre açın, kelimeye dokunun. Üstteki anahtarla Sarf ve Nahiv arasında geçin.' } },
@@ -425,7 +425,7 @@ function kitap(id){
    etkinlik tipleri: bilgi · tablo · bosluk · sec · dy · eslestir · cekim · acik
    tabloda ve boşlukta cevap "?cevap|başka doğru" biçiminde
    ====================================================================== */
-const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi', 'izhar', 'ajurrumiyye'];
+const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi', 'izhar', 'ajurrumiyye', 'katr'];
 const CP = {};
 const calYukle = id => CP[id] || (CP[id] = getJSON(`data/kitap/calisma/${id}.json`, j => Array.isArray(j.uniteler)).catch(e => { delete CP[id]; throw e }));
 const HAR = /[ً-ْٰـ]/g;
@@ -446,7 +446,7 @@ const calSkor = () => LS.get('medrese.calisma', {});
 const SRH = {}, SRV = {};
 const serhYukle = id => SRH[id] || (SRH[id] = getJSON(`data/kitap/serh/${id}.json`).then(j => (SRV[id] = j)).catch(e => { delete SRH[id]; return null }));
 /* nahiv şerhinde S.ir: [{c: cümle, q: "s:a", qa: "Bakara 2/195", k: [[kelime, görev, i‘râb, alâmet, âmil, not]]}] */
-const irabHtml = C => `<div class="srh-ir"><p class="srh-irc"><span lang="ar" class="cal-ar">${esc(C.c)}</span>${C.qa ? ` <small>(${esc(C.qa)})</small>` : ''}</p><ol class="irb">${C.k.map(([k, g, i, a, m, n]) => `<li><span lang="ar" class="cal-ar">${esc(k)}</span><div><b>${calMetin(g)}</b> · ${calMetin(i)}${a && a !== '—' ? ` · <i>${calMetin(a)}</i>` : ''}${m && m !== '—' ? `<small>Âmili: ${calMetin(m)}</small>` : ''}${n ? `<small>${calMetin(n)}</small>` : ''}</div></li>`).join('')}</ol></div>`;
+const irabHtml = C => `<div class="srh-ir"><p class="srh-irc"><span lang="ar" class="cal-ar">${esc(C.c)}</span>${C.qa ? ` <small>(${esc(C.qa)})</small>` : ''}${C.m ? `<small class="srh-me">${esc(C.m)}</small>` : ''}</p><ol class="irb">${C.k.map(([k, g, i, a, m, n]) => `<li><span lang="ar" class="cal-ar">${esc(k)}</span><div><b>${calMetin(g)}</b> · ${calMetin(i)}${a && a !== '—' ? ` · <i>${calMetin(a)}</i>` : ''}${m && m !== '—' ? `<small>Âmili: ${calMetin(m)}</small>` : ''}${n ? `<small>${calMetin(n)}</small>` : ''}</div></li>`).join('')}</ol></div>`;
 function serhHtml(S, bas, tur){
   if(!S) return '';
   const h = t => `<h4>${t}</h4>`, nh = tur === 'nahiv';
@@ -454,7 +454,7 @@ function serhHtml(S, bas, tur){
    ${S.k && S.k.length ? h('Konu izahı ve müellifin maksadı') + S.k.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
    ${S.kd && S.kd.length ? h(nh ? 'Nahiv kâideleri' : 'Sarf kâideleri') + `<ol class="srh-kd">${S.kd.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
    ${S.is && S.is.length ? h(nh ? 'İstisnalar, ihtilaflar ve şâzlar' : 'İstisnalar ve şâzlar') + S.is.map(k => `<div class="cal-kd ist">${calMetin(k)}</div>`).join('') : ''}
-   ${S.ir && S.ir.length ? h('Tam i‘râb') + S.ir.map(irabHtml).join('') : ''}
+   ${S.ir && S.ir.length ? (S.ir.some(C => C.h || C.m) ? [['Âyetlerden tam i‘râb', C => C.q], ['Hadislerden tam i‘râb', C => C.h], ['Şâhid beyti ve örnek cümle', C => !C.q && !C.h]].map(([t, f]) => { const L = S.ir.filter(f); return L.length ? h(t) + L.map(irabHtml).join('') : '' }).join('') : h('Tam i‘râb') + S.ir.map(irabHtml).join('')) : ''}
    ${S.th && S.th.length ? h('Kelime tahlilleri') + `<div class="srh-th">${S.th.map(([k, as, z, b, q, n]) => `<div><span lang="ar" class="cal-ar">${esc(k)}</span><dl><dt>Aslî harfler</dt><dd>${arS(as || '—')}</dd><dt>Zâid harfler</dt><dd>${calMetin(z || 'yok')}</dd><dt>Bâb</dt><dd>${calMetin(b || '—')}</dd><dt>Kısım</dt><dd>${calMetin(q || '—')}</dd></dl>${n ? `<p>${calMetin(n)}</p>` : ''}</div>`).join('')}</div>` : ''}
    ${(S.tb || []).map(T => h(esc(T.b || 'Karşılaştırma tablosu')) + calTablo(T.t, false)).join('')}
    ${(S.kt || []).map(k => `<div class="srh-kt">⚑ <b>Kontrol bekliyor:</b> ${calMetin(k)}</div>`).join('')}
@@ -1149,7 +1149,7 @@ async function harita(){
   const node = id => { const b = BOOKS.find(x => x.id === id), p = yuzde(id); return `<a class="hn ${rz[id] ? 'rz' : p ? 'go' : ''}" href="#/kitap/${id}"><span class="hc" style="--p:${p}"><i lang="ar">${b.ar.replace(/^(شرح|متن|التصريف) /, '').replace(/ .*/, '')}</i></span><b>${b.ad}</b><small>${rz[id] ? '✦ bitirildi' : '%' + p}</small></a>` };
   V.innerHTML = bar('Öğrenme haritam', '/') + `<div class="wrap"><p class="lead">Medrese yolunda neredesiniz? Her kitap, okunan bâbların oranıyla dolar; kitap bitince rozet alır.</p>
    <h2>Sarf</h2><div class="hyol">${['emsile', 'bina', 'maksud', 'izzi'].map(node).join('<span class="hl"></span>')}</div>
-   <h2>Nahiv</h2><div class="hyol">${['avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'serhkatr', 'tatbik'].map(node).join('<span class="hl"></span>')}</div>
+   <h2>Nahiv</h2><div class="hyol">${['avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'serhkatr', 'tatbik'].map(node).join('<span class="hl"></span>')}</div>
    <h2>Rozetler</h2><p>${Object.keys(rz).length ? Object.keys(rz).map(k => `<span class="rzb">✦ ${(BOOKS.find(b => b.id === k) || { ad: k }).ad}</span>`).join(' ') : 'Henüz rozet yok. Bir kitabın bütün bâblarını okuyup alıştırmalarında başarılı olunca rozet kazanırsınız.'}</p></div>`;
 }
 

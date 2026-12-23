@@ -810,5 +810,11 @@ Hedef: Emsile, Binâ, Maksûd, İzzî’yi bitiren biri **sarf ilmini bitirmiş*
 - **`medreseler.html`** eklendi; yapısı README › "Dünya Medreseleri".
 - **ÂCURRÛMİYYE BİTTİ:** 107 paragrafın tamamı şerhli, 19 ünite + bitiriş denemesi. Kaynaklar kısaltmalı yazılır: `acur1.kisa`, `acur2.kisa` → `kisa.py` → `serh_ajurrumiyye1/2.txt`; `banka_acur.kisa` → `banka_ajurrumiyye.txt`; komutlar `cal_ajurrumiyye.py` başında. Şerhte 144 cümle (77 Kur’an), çalışmada 112 cümle (40 Kur’an), irab.py 0 uyarı; tel.py 390px 20 ünite hata yok. **Hoca kontrolü (nüsha):** 7.1 «المسند إليه», 12.2 «فأبدلت زيدا منه», 13.0 “on beş” deyip on dört sayması, 19.2 misalinde «القوم» eksikliği (`kt:` satırları).
 - `kuran.py` sûre adlarını artık `index.html`'den okur (ust.js silinmişti).
-- **SIRADAKİ:** Katru'n-nedâ (kullanıcıya sorulacak), sonra Kâfiye. Zurûf ve Kavâidü'l-i‘râb'ın şerhi de hâlâ yok (medrese yolu sırası).
+- **KATRU'N-NEDÂ BİTTİ** (`katr`, 114 paragraf; şerh + çalışma kitabı; Nahiv yolunda Âcurrûmiyye ile Şerhu Katr arasına alındı). Kullanıcı âyet, hadis ve i‘râbın daha çok olmasını istedi, düzeni değiştirmeye izin verdi.
+  - Şerh: 391 cümle (286 Kur’an, 71 hadis, 24 şâhid beyti), her cümlede meâl. Çalışma: 30 ünite + deneme, 256 cümle (155 Kur’an, 59 hadis). Hepsi 0 uyarı.
+  - **Yeni kaynak biçimi (tek satır cümle, `kisa.py`):** `a: 2:3 ~meâl | kelime KOD ; kelime+ KOD ; …` (a âyet, h hadis kitabı, s şâhid beyti, c örnek; `+` = sonrakine bitişik). Kaynak: `katr1-4.kisa`, `banka_katr.kisa`; komutlar `cal_katr.py` başında.
+  - **Hadis denetimi (`irab.hadis`):** parça `data/hadis/ara/<kitap>.json` metninde aynen aranır, numara oradan yazılır. **Hareke denetimi (`HAREKE=1`):** âyet harekeleri mushafla karşılaştırılır. `MORPH_HATA`: data/morph'un bilinen yanlış etiketleri (elle doğrulandı).
+  - **Yeni ünite düzeni (`Nahiv.unite_ayetli`):** kâide → âyet hangi kâideye delil (`sh:` satırı) → âyet i‘râbı → hadis i‘râbı → cümle/dönüştürme → seçeneksiz kendi i‘râbı → boşluk. Kâfiye'de de kullanılabilir.
+  - **Hoca kontrolü (nüsha, `kt:`):** en önemlileri 2.0 («صار وليس» düşmüş), 7.5 («لم يتكرر»den «لم» düşmüş, hüküm tersine dönüyor), 10.1 («ولا محدودا» düşmüş), 15.0 («وقد يعكس فيهن…» cümlesi düşmüş), 2.3 (beyitte yazım hataları). Karşılaştırma `serhkatr.json` içindeki matnle yapıldı; `katr.json` metnine dokunulmadı.
+- **SIRADAKİ:** Kâfiye (uygulamada yalnız PDF'i var; işlenmiş metni yok). Zurûf ve Kavâidü'l-i‘râb'ın şerhi de hâlâ yok (medrese yolu sırası).
 - **Hoca kontrolü bekler:** 3.0 ve 3.5 ibareleri (nüsha farkı), `kt:` işaretli maddeler.
