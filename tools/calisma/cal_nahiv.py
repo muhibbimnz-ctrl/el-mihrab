@@ -134,6 +134,7 @@ def mahal(L, baslik, yon, rnd):
         M.append({"s": f'«{C["c"]}»{kn} – {so}', "k": o, "d": o.index(k[0]), "a": f'Doğrusu: {k[0]}.' + (f' {ac}' if ac else '')})
     return {"tip": "sec", "baslik": baslik, "yon": yon, "maddeler": M}
 MH = ('Cümlenin mahallini bulun', 'Önce cümlenin görevini bulun (haber, hâl, sıfat, sıla…); mahalli ona göre belli olur.')
+MT = ('Müteallakı ve mahalli bulun', '“Nerede, ne zaman, kime, neyle?” diye sorun; soruyu doğuran kelime müteallaktır. Söylenmemişse mahzûftur.')
 ED = ('Edat hangi mânâda?', 'Edatın girdiği kelimeye, i‘râba ve cümlenin mânâsına bakın.')
 def ARA(ad): return {"tip": "ara", "baslik": "Pekiştirme", "p": [f'Cümle i‘râbı (her kelimenin görevi, i‘râbı ve alâmeti), âmili bulma, doğru harekeyi seçme, âmil girince cümleyi dönüştürme, Kur’an’dan âyet i‘râbı ve {ad} metninden boşluk doldurma.']}
 
@@ -177,7 +178,7 @@ class Nahiv:
         def sec_(L, n, enaz=3):
             L = [C for C in L if enaz <= len(C['k']) <= 10]; return rnd.sample(L, min(n, len(L)))
         E = [hatirla(refs, self.S_), dy(B['dy'][:3])]
-        if B['mh']: E.append(mahal(B['mh'], *(MH if any('mahal' in x[1] for x in B['mh']) else ('Cümleyi tanıyın', 'İsnâda, baştaki kelimeye ve sözün tamam olup olmadığına bakın.')), rnd))
+        if B['mh']: E.append(mahal(B['mh'], *(MT if any('müteallak' in x[1] for x in B['mh']) else MH if any('mahal' in x[1] for x in B['mh']) else ('Cümleyi tanıyın', 'İsnâda, baştaki kelimeye ve sözün tamam olup olmadığına bakın.')), rnd))
         if B['ed']: E.append(mahal(B['ed'], *ED, rnd))
         E.append(ara('Âyetlerde nahiv', 'Önce âyetin hangi kâideye delil olduğunu bulun, sonra her kelimenin görevini, i‘râbını ve alâmetini seçin.'))
         E.append({"tip": "sec", "baslik": "Âyet hangi kâideye delildir?", "maddeler": []})
@@ -215,7 +216,7 @@ class Nahiv:
                 o = [d] + y; rnd.shuffle(o); E[-1]["maddeler"].append({"s": f'«{C["c"]}» ({C["qa"]})', "k": o, "d": o.index(d), "a": f'Doğrusu: {d}.'})
         for t, b in (('mh', MH), ('ed', ED)):
             hv = B[t] + [x for k, U in sorted(BK.items()) if k != ak for x in U[t]]
-            if hv: E.append(mahal(rnd.sample(hv, min(12, len(hv))), *b, rnd))
+            if hv: E.append(mahal(rnd.sample(hv, min(12, len(hv))), *(MT if t == 'mh' and any('müteallak' in x[1] for x in B[t]) else b), rnd))
         tum = [C for k, U in BK.items() for C in U['ir'] if not C['q']]
         E.append(amil(rnd.sample(tum, min(20, len(tum))), rnd, 10)); E.append(hareke(rnd.sample(tum, min(30, len(tum))), rnd, 10))
         dn = B['dn'] + [rnd.choice(U['dn']) for k, U in sorted(BK.items()) if k != ak and U['dn']][:8]

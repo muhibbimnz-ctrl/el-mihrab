@@ -20,9 +20,17 @@ BIR = [
  ('Kasemin ve câzim olmayan şartın cevabı', 'جواب القسم والشرط غير الجازم', R(3, 15, 20), G1, ['Kasemin cevabını tanımak', 'Hangi şart cevabının mahalli olmadığını söylemek']),
  ('Nekre ve ma‘rifeden sonra gelen cümle', 'الجمل بعد النكرات والمعارف', R(4, 0, 4), G1, ['Sıfat, hâl ve iki ihtimali ayırmak', 'Kâidenin şartlarını saymak']),
 ]
+G2 = '2. Bâb: Câr-mecrûr ve zarf'
+IKI = [
+ ('Taalluk', 'التعلق', R(5, 0, 1), G2, ['Câr-mecrûrun bağlandığı kelimeyi soruyla bulmak', 'Fiil ile fiil mânâsındaki kelimeyi ayırmak']),
+ ('Hiçbir şeye bağlanmayan harfler', 'ما لا يتعلق بشيء', R(5, 2, 5), G2, ['Zâid harfi tanıyıp mecrûrun asıl görevini söylemek', '«لَعَلَّ», «لَوْلَاكَ» ve kâf ihtilafını açıklamak']),
+ ('Sıfat, hâl, haber ve sıla olan câr-mecrûr', 'متعلق الصفة والحال والخبر والصلة', R(6, 0, 1) + R(7, 0, 1), G2, ['Mahzûf müteallakı takdir etmek', 'Sılada niçin yalnız fiil takdir edildiğini söylemek']),
+ ('Fâil alan câr-mecrûr ve zarf', 'رفع الفاعل والظرف', R(8, 0, 5), G2, ['Altı dayanağı saymak', 'Câr-mecrûrun hükümlerini zarfa uygulamak']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. Bâb denemesi: cümle', 'اختبار باب الجملة', 'd', ['1.1', '2.3', '2.7', '3.6', '4.0', '4.3'], 'Her cümlenin mahallini karışık misallerde bulmak', 'Birinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (IKI, '2. Bâb denemesi: câr-mecrûr ve zarf', 'اختبار باب الجار والمجرور', 'd2', ['5.0', '5.2', '6.0', '7.0', '8.1', '8.3'], 'Her câr-mecrûrun ve zarfın müteallakını bulmak', 'İkinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
 ]
 GIRIS = 'Kitap dört bâbdır: cümle ve mahalli, câr-mecrûr ve zarf, mu‘ribin muhtaç olduğu yirmi kelime, i‘râb ibareleri. Her bâbın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, cümlenin mahallini veya edatın mânâsını bulma, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle dönüştürme, kendi i‘râbınızı yazma ve metinden boşluk doldurma.'
 if __name__ == '__main__':
