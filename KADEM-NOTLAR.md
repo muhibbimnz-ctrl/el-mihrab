@@ -816,5 +816,11 @@ Hedef: Emsile, Binâ, Maksûd, İzzî’yi bitiren biri **sarf ilmini bitirmiş*
   - **Hadis denetimi (`irab.hadis`):** parça `data/hadis/ara/<kitap>.json` metninde aynen aranır, numara oradan yazılır. **Hareke denetimi (`HAREKE=1`):** âyet harekeleri mushafla karşılaştırılır. `MORPH_HATA`: data/morph'un bilinen yanlış etiketleri (elle doğrulandı).
   - **Yeni ünite düzeni (`Nahiv.unite_ayetli`):** kâide → âyet hangi kâideye delil (`sh:` satırı) → âyet i‘râbı → hadis i‘râbı → cümle/dönüştürme → seçeneksiz kendi i‘râbı → boşluk. Kâfiye'de de kullanılabilir.
   - **Hoca kontrolü (nüsha, `kt:`):** en önemlileri 2.0 («صار وليس» düşmüş), 7.5 («لم يتكرر»den «لم» düşmüş, hüküm tersine dönüyor), 10.1 («ولا محدودا» düşmüş), 15.0 («وقد يعكس فيهن…» cümlesi düşmüş), 2.3 (beyitte yazım hataları). Karşılaştırma `serhkatr.json` içindeki matnle yapıldı; `katr.json` metnine dokunulmadı.
-- **SIRADAKİ:** Kâfiye (uygulamada yalnız PDF'i var; işlenmiş metni yok). Zurûf ve Kavâidü'l-i‘râb'ın şerhi de hâlâ yok (medrese yolu sırası).
+- **ZURÛF BİTTİ** (şerh + 12 ünite + deneme) ve **KATR** metin düzeltmeleri yapıldı (v1090).
+- **KÂFİYE BİTTİ** (`kafiye`, 50 bölüm, 218 paragraf; v1091–v1098). Hareke ve tercüme bizimdir. **Hoca kontrolü bekler:** hareke, tercüme, i‘râb.
+  - Metin: `tools/kafiye1–7.txt` → `python3 tools/kitap_kafiye.py` (Şâmile metniyle, `data/medreseler/metin/kafiye.json`, kelime kelime karşılaştırır). Kaynakta düzeltilenler: «فرزانة→فرازنة», «شاد→شاذ», «الأولى→الألى» (mevsûl), «الفعلية→الفاعلية» (sıfat-ı müşebbehe), «الخاطبة→المخاطبة» (te’kîd nûnu); eklenenler köşeli ayraçta: «[ذَا]» (ism-i işaret), «[فِي] مِثْلِهَا» (kâne haberi).
+  - Şerh: `tools/calisma/kafiye1–9.kisa`; banka: `banka_kafiye.kisa`; `cal_kafiye.py` `KISIM` listesi (7 kısım, her birinin denemesi + bitiriş denemesi, 74 ünite). Hep `HAREKE=1` ile çalıştırılır (ortam değişkeni her komutta yeniden verilmeli).
+  - 505 cümle (449 Kur’an) şerhte, 499 cümle çalışmada; denetim 0 uyarı. `kisa.py` artık bitişik merfû‘ zamirli mâzîyi (كَتَبْتُ) kendiliğinden “sükûn üzere” yazar, `irab.py` bunu denetler.
+- **et-Tatbîku’n-nahvî kaldırıldı** (kullanıcı isteği, v1092).
+- **SIRADAKİ:** Kavâidü'l-i‘râb'ın şerhi yok; metni de yalnız Mukaddime ve 1. Bâb.
 - **Hoca kontrolü bekler:** 3.0 ve 3.5 ibareleri (nüsha farkı), `kt:` işaretli maddeler.

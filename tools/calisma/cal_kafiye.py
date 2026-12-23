@@ -10,7 +10,7 @@ S = ['Sayı, cins, cemi', 'Fiile benzeyen isimler']
 B = ['Zamir ve işaret', 'Mevsûl, ism-i fiil, zarf']
 T = ['Mecrûrât', 'Tâbiler']
 M = ['Mef‘ûller', 'Zarf, leh, maah', 'Hâl ve temyîz', 'İstisnâ', 'Mansûbâtın kalanı']
-GIRIS = 'İsim ve fiil bahisleri hazır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38), mebnî isimler (40–46), sayı, cemi ve türemiş isimler (48–55), fiiller (57–62); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
+GIRIS = 'Kitabın tamamı yedi kısımdır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38), mebnî isimler (40–46), sayı, cemi ve türemiş isimler (48–55), fiiller (57–62) ve harfler (64–72). Her kısmın sonunda deneme, en sonda bitiriş denemesi vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
 BIR = [
  ('Kelime ve kelâm', 'الكلمة والكلام', R(0, 0, 3), G[0], ['Tarifin her kaydının neyi çıkardığını söylemek', 'Kelâmı altı ihtimalden ayırmak']),
  ('İsim ve mu‘reb', 'الاسم والمعرب', R(0, 4, 5), G[0], ['İsmin beş hâssasını bilmek', 'Mu‘rebin tarifi ile hükmünü ayırmak']),
@@ -85,6 +85,18 @@ ALTI = [
  ('Nâkıs fiiller', 'الأفعال الناقصة', R(41, 0, 3), 'Fiiller', ['Her fiilin mânâsını söylemek', 'Haberin yerini sebebiyle bilmek']),
  ('Mukārebe, taaccüb, medih ve zem', 'أفعال المقاربة والتعجب والمدح', R(42, 0, 4), 'Fiiller', ['«مَا كَادَ» ihtilafını açıklamak', 'Taaccüb ve medih cümlesini i‘râb etmek']),
 ]
+# 7. kısım: harfler
+YEDI = [
+ ('Harf-i cerler', 'حروف الجر', R(43, 0, 2), 'Harfler', ['«مِنْ», bâ ve lâmın mânâlarını ayırmak', 'Zâid harfi tanımak']),
+ ('«رُبَّ», kasem ve isim olan harfler', 'رب والقسم', R(43, 3, 5), 'Harfler', ['Kasemin cevabını doğru kurmak', 'Bir harfin ne zaman isim olduğunu göstermek']),
+ ('Kesra mı fetha mı: «إِنَّ» ve «أَنَّ»', 'كسر همزة إن وفتحها', R(44, 0, 2), 'Harfler', ['Yerine masdar koyma ölçüsünü kullanmak', 'İsme ref‘ ile atfı şartıyla yapmak']),
+ ('Lâm, hafifletme ve kardeşler', 'اللام والتخفيف', R(44, 3, 4), 'Harfler', ['Hafif «إِنْ» ile «أَنْ»i ayırmak', '«لَكِنَّ, لَيْتَ, لَعَلَّ»yi yerinde kullanmak']),
+ ('Atıf harfleri', 'الحروف العاطفة', R(45, 0, 2), 'Harfler', ['Vâv, fâ ve «ثُمَّ»yi ayırmak', 'Muttasıl ve munkatı‘ «أَمْ»i tanımak']),
+ ('Tenbîh, nidâ, cevap ve ziyade', 'التنبيه والإيجاب والزيادة', R(46, 0, 2), 'Harfler', ['«نَعَمْ» ile «بَلَى»yı doğru kullanmak', 'Zâid harflerin yerlerini bilmek']),
+ ('Tefsîr, masdar, tahdîd, istifhâm', 'التفسير والمصدر والاستفهام', R(47, 0, 2), 'Harfler', ['Üç «أَنْ»i birbirinden ayırmak', 'Hemze ile «هَلْ»in farkını söylemek']),
+ ('Şart harfleri ve «كَلَّا»', 'حروف الشرط', R(48, 0, 2), 'Harfler', ['Kasem ile şart birleşince cevabı bulmak', '«أَمَّا» cümlesini açmak']),
+ ('Tâ, tenvîn ve te’kîd nûnu', 'التاء والتنوين والنون', R(49, 0, 3), 'Harfler', ['Beş tenvîni ayırmak', 'Nûndan önceki harekeyi doğru vermek']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. kısım denemesi: merfûât', 'اختبار المرفوعات', 'd', ['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
@@ -93,6 +105,8 @@ KISIM = [
  (DORT, '4. kısım denemesi: mebnî isimler', 'اختبار المبنيات', 'd4', ['24.0', '25.3', '26.1', '27.2', '28.2', '29.2'], 'Mebnî isimleri tanımak ve mahallini söylemek', 'Sekiz mebnî çeşidinden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (BES, '5. kısım denemesi: sayı, cemi, türemiş isimler', 'اختبار الأسماء', 'd5', ['31.2', '32.1', '33.2', '34.2', '35.0', '36.1'], 'Sayı, cemi ve türemiş isimleri karışık cümlelerde i‘râb etmek', 'Ma‘rifeden ism-i tafdîle kadar olan bahislerden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (ALTI, '6. kısım denemesi: fiiller', 'اختبار الأفعال', 'd6', ['37.2', '38.0', '39.1', '40.2', '41.1', '42.3'], 'Fiil bahislerini karışık cümlelerde tanımak ve i‘râb etmek', 'Mâzîden medih ve zem fiillerine kadar karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (YEDI, '7. kısım denemesi: harfler', 'اختبار الحروف', 'd7', ['43.1', '44.1', '45.1', '46.1', '48.1', '49.1'], 'Harfleri mânâsı ve ameliyle tanımak', 'Harf bahislerinden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ ([], 'Bitiriş denemesi: bütün Kâfiye', 'اختبار الكافية كلها', 'd8', ['0.5', '6.6', '12.2', '18.3', '25.3', '33.3', '38.1', '44.1'], 'Kitabın bütün bahislerini karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden te’kîd nûnuna kadar bütün kitaptan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; %80’e ulaşınca Kâfiye’yi bitirmiş sayabilirsiniz.'),
 ]
 if __name__ == '__main__':
     import irab
@@ -104,7 +118,7 @@ if __name__ == '__main__':
             i = len(UN); UN.append(N.unite_ayetli(i, *u))
             PROG.append({"ad": u[0], "is": [OKU, [f'Ünite {i + 1}: {u[0]}', f'#/calisma/kafiye/{i}']]})
             if j % 4 == 3: PROG.append({"ad": "Tekrar", "is": TEK + [['Kâfiye alıştırması', '#/oku/kafiye/alistirma']]})
-        D = N.deneme(kz, ac, '', ak, {str(k + 1) for k in range(ilk, len(UN))}) if no else N.deneme(kz, ac, '', ak, {str(k) for k in range(1, 16)})
+        D = N.deneme(kz, ac, '', ak) if not L else N.deneme(kz, ac, '', ak, {str(k + 1) for k in range(ilk, len(UN))}) if no else N.deneme(kz, ac, '', ak, {str(k) for k in range(1, 16)})
         D.update(ad=ad, ar=ar, grup='Deneme', hedef=[hd]); UN.append(D)
         PROG.append({"ad": ad, "is": [[f'Ünite {len(UN)}: {ad}', f'#/calisma/kafiye/{len(UN) - 1}']]})
     PROG.append({"ad": "Bitiriş", "is": [['Kâfiye alıştırması: %80 üstü', '#/oku/kafiye/alistirma'], ['Zayıf ünitelere dönün', '#/kitap/kafiye']]})
