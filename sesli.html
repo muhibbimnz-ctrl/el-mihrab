@@ -300,6 +300,10 @@ html{background:var(--bg)}body{background:none}
 /* zemin: başlıktan aşağı süzülen altın ışık ve sönük geçme desen */
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(75% 42% at 50% 12%,rgba(255,226,160,.3),transparent 72%),radial-gradient(90% 50% at 50% 108%,rgba(15,90,64,.17),transparent 72%)}
 [data-theme="gece"] body::before{background:radial-gradient(75% 42% at 50% 12%,rgba(217,178,116,.13),transparent 72%),radial-gradient(100% 55% at 50% 108%,rgba(25,120,85,.3),transparent 72%)}
+/* alttaki cami manzarası: kubbe kesilmesin diye yükseklik görselin oranına bağlı */
+.sk-man{position:fixed;left:50%;bottom:0;width:max(100vw,480px);max-width:1100px;aspect-ratio:841/171;transform:translateX(-50%);z-index:-1;pointer-events:none;background:url(img/sesli/cami.webp) center/100% 100% no-repeat;filter:saturate(1.35) brightness(.84)}
+@media(min-width:1100px){.sk-man{max-width:none;width:100vw;-webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%)}}
+body.sk-pl .sk-man{bottom:calc(var(--skh,80px) - 14px)}[data-theme="gece"] .sk-man{opacity:.42}
 /* giriş: kitaplar gelene kadar salavat */
 .slv{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;overflow-y:auto;text-align:center;color:#f8eed6;padding:calc(18px + env(safe-area-inset-top,0px)) 22px calc(20px + env(safe-area-inset-bottom,0px));background:radial-gradient(75% 45% at 50% 34%,#1d7a5a,transparent),linear-gradient(#0c4a36,#07301f);cursor:pointer;transition:opacity .45s}
 .slv.git{opacity:0;pointer-events:none}
@@ -358,6 +362,7 @@ body.sk-tam{overflow:hidden}
  <div id="skIc"><div class="sk-isk" aria-label="Yükleniyor"><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div></div></div>
  <p class="sk-not" id="skNot"></p>
 </div>
+<div class="sk-man" aria-hidden="true"></div>
 <div id="skp" class="dur"><div class="ic">
  <div class="ms"><button class="bb kc" data-g15 aria-label="15 sn geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></svg></button>
   <div class="bk" data-buyut><b id="skpT">—</b><small id="skpP">—</small></div>
