@@ -27,10 +27,19 @@ IKI = [
  ('Sıfat, hâl, haber ve sıla olan câr-mecrûr', 'متعلق الصفة والحال والخبر والصلة', R(6, 0, 1) + R(7, 0, 1), G2, ['Mahzûf müteallakı takdir etmek', 'Sılada niçin yalnız fiil takdir edildiğini söylemek']),
  ('Fâil alan câr-mecrûr ve zarf', 'رفع الفاعل والظرف', R(8, 0, 5), G2, ['Altı dayanağı saymak', 'Câr-mecrûrun hükümlerini zarfa uygulamak']),
 ]
+G3 = '3. Bâb: Mu‘ribin muhtaç olduğu kelimeler'
+UC = [
+ ('Tek vecihli kelimeler', 'قط وعوض وأجل وبلى', R(9, 0, 3), G3, ['Geçmiş ve gelecek için doğru zarfı seçmek', 'Menfî söze doğru cevabı vermek']),
+ ('«إِذَا» ve «إِذْ»', 'إذا وإذ', R(10, 0, 1) + ['11.0'], G3, ['Şart ile müfâceeyi ardındaki cümleden ayırmak', '«إِذْ»in ta‘lîl mânâsını tanımak']),
+ ('«لَمَّا», «نَعَمْ», «إِي»', 'لما ونعم وإي', R(11, 1, 4), G3, ['«لَمَّا»nın üç vechini ayırmak', 'Cevap harflerini yerinde kullanmak']),
+ ('«حَتَّى»', 'حتى', R(11, 5, 8), G3, ['«حَتَّى»nın üç vechini i‘râbdan tanımak', '«إِلَى» ve «كَيْ» mânâlarını denemek']),
+ ('«كَلَّا» ve «لَا»', 'كلا ولا', R(11, 9, 11), G3, ['Üç «لَا»yı ayırmak', '«كَلَّا»nın mânâsını delille seçmek']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. Bâb denemesi: cümle', 'اختبار باب الجملة', 'd', ['1.1', '2.3', '2.7', '3.6', '4.0', '4.3'], 'Her cümlenin mahallini karışık misallerde bulmak', 'Birinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (IKI, '2. Bâb denemesi: câr-mecrûr ve zarf', 'اختبار باب الجار والمجرور', 'd2', ['5.0', '5.2', '6.0', '7.0', '8.1', '8.3'], 'Her câr-mecrûrun ve zarfın müteallakını bulmak', 'İkinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (UC, '', '', None, [], '', ''),
 ]
 GIRIS = 'Kitap dört bâbdır: cümle ve mahalli, câr-mecrûr ve zarf, mu‘ribin muhtaç olduğu yirmi kelime, i‘râb ibareleri. Her bâbın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, cümlenin mahallini veya edatın mânâsını bulma, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle dönüştürme, kendi i‘râbınızı yazma ve metinden boşluk doldurma.'
 if __name__ == '__main__':
@@ -43,6 +52,7 @@ if __name__ == '__main__':
             i = len(UN); UN.append(N.unite_ayetli(i, *u))
             PROG.append({"ad": u[0], "is": [OKU, [f'Ünite {i + 1}: {u[0]}', f'#/calisma/kavaid/{i}']]})
             if j % 4 == 3: PROG.append({"ad": "Tekrar", "is": TEK + [['Kavâid alıştırması', '#/oku/kavaid/alistirma']]})
+        if not ak: continue   # bâb daha bitmedi: deneme yok
         D = N.deneme(kz, ac, '', ak, {str(k + 1) for k in range(ilk, len(UN))} if L else None)
         D.update(ad=ad, ar=ar, grup='Deneme', hedef=[hd]); UN.append(D)
         PROG.append({"ad": ad, "is": [[f'Ünite {len(UN)}: {ad}', f'#/calisma/kavaid/{len(UN) - 1}']]})
