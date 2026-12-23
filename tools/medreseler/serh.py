@@ -1,0 +1,68 @@
+"""Geniş şerhli metin: serh/<kitap>N.txt → data/medreseler/serh/<kitap>.json ve (harekeli) data/medreseler/metin/<kitap>.json
+Kullanım (depo kökünden):  python3 tools/medreseler/serh.py tuhfe
+Biçim: ## Arapça | Türkçe · g: bölüm girişi · b: صدر | عجز (yeni öbek; art arda b: aynı öbek) · t: tercüme · w: kelime = mânâ; …
+ k: şerh paragrafı · kd: kaide/istisna · dk: dikkat · or: sûre:âyet | kelimeler | izah (Kur'an'dan doğrulanır, mushaf yazısı alınır)
+ p: harekeli nesir paragrafı (b: yerine) · hd: kitap | hadis parçası (Arapça) | tercüme ve izah (data/hadis/ara/<kitap>.json'da aranır)
+ oz: bölüm özeti maddesi · al: açık uçlu temrin | cevap
+ tb: başlık + "| a | b |" satırları · s: soru | doğru | yanlış… || izah"""
+import re,json,sys,glob
+k=sys.argv[1];B=[];c=o=tb=None;H=0
+KK={};X=0
+def isk(s):
+    s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
+def ayet(r,q):
+    s,a=map(int,r.split(':'));KK.setdefault(s,json.load(open(f'data/kk/{s}.json',encoding='utf8'))['a']);W=[w[0] for w in KK[s][a-1]['w']];h=isk(q)
+    for i in range(len(W)):
+        for j in range(i+1,min(len(W),i+6)+1):
+            if isk(''.join(W[i:j]))==h:return ' '.join(W[i:j])
+    print('BULUNAMADI',r,q,'|',' '.join(W)[:300]);global X;X+=1;return q
+HA={};HD=0
+def hduz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه');return ' '.join(re.findall('[\u0621-\u064a]+',t))
+def hadis(kt,q,yer):
+    global X
+    if kt not in HA:HA[kt]=[(x[0][-1] if isinstance(x[0],list) else x[0],' '+hduz(x[1])+' ') for x in json.load(open(f'data/hadis/ara/{kt}.json',encoding='utf8'))]
+    n=next((a for a,t in HA[kt] if ' '+hduz(q)+' ' in t),None)
+    if n is None:print('HADİS YOK',yer,kt,q);X+=1
+    return n
+for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[0-9].txt')):
+    for no,l in enumerate(open(f,encoding='utf8'),1):
+        l=l.strip()
+        if not l or (l[0]=='#' and l[:2]!='##'):continue
+        if l[:2]=='##':a,t=[x.strip() for x in l[2:].split('|')];c={'a':a,'t':t,'g':[],'o':[],'s':[],'oz':[],'al':[]};B.append(c);o=None;continue
+        if l[0]=='|':tb['t'].append([x.strip() for x in l.strip('|').split('|')]);continue
+        m=re.match(r'(g|b|p|t|w|kd|k|dk|or|hd|oz|al|tb|s): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
+        if t=='g':c['g'].append(v)
+        elif t=='b':
+            if o is None or 't' in o:o={'b':[]};c['o'].append(o)
+            p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';o['b'].append(p)
+        elif t=='p':
+            if o is None or 't' in o:o={'p':[]};c['o'].append(o)
+            o['p'].append(v)
+        elif t=='oz':c['oz'].append(v)
+        elif t=='al':p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';c['al'].append(p)
+        elif t=='hd':
+            p=[x.strip() for x in v.split('|')];assert len(p)==3,f'{f}:{no}';o.setdefault('hd',[]).append([p[0],hadis(p[0],p[1],f'{f}:{no}'),p[1],p[2]]);HD+=1
+        elif t=='w':o['w']=[[y.strip() for y in x.split(' = ')] for x in re.split(r'; (?=[\u0621-\u064a])',v)];assert all(len(x)==2 for x in o['w']),f'{f}:{no}'
+        elif t=='t':o['t']=v
+        elif t=='or':
+            p=[x.strip() for x in v.split('|')];assert len(p)==3,f'{f}:{no}';o.setdefault('or',[]).append([p[0],ayet(p[0],p[1]),p[2]]);H+=1
+        elif t=='tb':tb={'b':v,'t':[]};o.setdefault('tb',[]).append(tb)
+        elif t=='s':q,_,z=v.partition('||');q=[x.strip() for x in q.split('|')];assert len(q)==5,f'{f}:{no}';c['s'].append(q+[z.strip()])
+        else:o.setdefault(t,[]).append(v)
+if X:raise SystemExit(f'{X} misal bulunamadı')
+for b in B:
+    for x in b['o']:
+        assert x.get('t') and x.get('k'),x
+        for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
+y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+import os;os.makedirs('data/medreseler/serh',exist_ok=True)
+y(f'data/medreseler/serh/{k}.json',B);y(f'data/medreseler/metin/{k}.json',[[b['a'],['~'+'~'.join(x) for q in b['o'] for x in q.get('b',[])]+[x for q in b['o'] for x in q.get('p',[])]] for b in B])
+print(len(B),'bölüm',sum(len(q.get('b',[])+q.get('p',[])) for b in B for q in b['o']),'beyit/paragraf',sum(len(b['o']) for b in B),'şerh öbeği',H,'âyet,',HD,'hadis doğrulandı',sum(len(b['s']) for b in B),'soru')
+print(sum(len(b['al']) for b in B),'temrin',sum(len(b['oz']) for b in B),'özet maddesi',sum(len(' '.join(sum((q.get(t,[]) for q in b['o'] for t in('k','kd','dk')),[])+b['g']).split()) for b in B),'şerh kelimesi')
+import subprocess,difflib
+try:E=json.loads(subprocess.run(['git','show',f'c9a436d:data/medreseler/metin/{k}.json'],capture_output=True,check=True).stdout)
+except Exception:E=None
+if E and '--fark' in sys.argv:
+    u=lambda L:hduz(' '.join(L)).split();P,Q=u([x for b in E for x in b[1]]),u([x for b in B for q in b['o'] for x in ['  '.join(z) for z in q.get('b',[])]+q.get('p',[])])
+    for o_,i,j,a,c_ in difflib.SequenceMatcher(None,P,Q,autojunk=False).get_opcodes():
+        if o_!='equal':print('  kaynak:',' '.join(P[i:j]),'→ sende:',' '.join(Q[a:c_]))
