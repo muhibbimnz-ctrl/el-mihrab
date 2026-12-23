@@ -14,8 +14,11 @@ const seri=()=>{let n=0,t=new Date();if(!D.g[gun(t)])t.setDate(t.getDate()-1);wh
 const ts=m=>{const t=$('ts');t.textContent=m;t.classList.add('on');clearTimeout(ts.z);ts.z=setTimeout(()=>t.classList.remove('on'),2200)};
 const TUR={resmi:'Resmî müfredat',kurum:'Kurum müfredatı',sira:'Geleneksel sıra',taslak:'Taslak'},KISA={resmi:'Resmî',kurum:'Kurum',sira:'Geleneksel',taslak:'Taslak'};
 const CAL=window.MEDRESE_CAL||['emsile','bina','maksud','izzi','avamil','birgivi','izhar','zuruf','ajurrumiyye','katr','kafiye'],SIRA=Object.keys(ILIM),DERS=['kuran','amme','meal'];
-const kl=(m,i)=>m.s[i][0].split(' ').filter(Boolean),tum=m=>[...new Set([0,1,2,3].flatMap(i=>kl(m,i)))],Mb=id=>M.find(m=>m.id===id);
-const nerede={};M.forEach(m=>[0,1,2,3].forEach(i=>kl(m,i).forEach(k=>{const n=nerede[k]=nerede[k]||{};(n[m.id]=n[m.id]||[]).push(i+1)})));
+M.forEach(m=>{if(m.ek){m.eki=m.s.length;m.s.push([m.ek,''])}});
+/* Basamak sayısı medreseye göre değişir; ek varsa son sekme "Ek kitaplar"dır */
+const yl=m=>m.s.map((x,i)=>i),sad=(m,n)=>m.eki===n-1?'Ek kitaplar':n+'. '+(m.brm||'sınıf'),yer1=(m,L)=>{const a=L.filter(n=>m.eki!==n-1);return [a.length&&a.join(', ')+'. '+(m.brm||'sınıf'),a.length<L.length&&'ek kitap'].filter(Boolean).join(', ')};
+const kl=(m,i)=>m.s[i][0].split(' ').filter(Boolean),tum=m=>[...new Set(yl(m).flatMap(i=>kl(m,i)))],Mb=id=>M.find(m=>m.id===id);
+const nerede={};M.forEach(m=>yl(m).forEach(i=>kl(m,i).forEach(k=>{const n=nerede[k]=nerede[k]||{};(n[m.id]=n[m.id]||[]).push(i+1)})));
 const nz=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652‘’'\-]/g,'').replace(/ı/g,'i').replace(/[أإآ]/g,'ا');
 const bag=k=>K[k][6]||{},okur=k=>{const g=bag(k);return OKU[k]||g.c||g.f||g.u||g.p?1:DIS[k]?2:0};
 const yuzde=k=>OKU[k]?Math.round(Object.keys(D.t[k]||{}).length/OKU[k]*100):D.d[k]===2?100:0;
@@ -27,19 +30,20 @@ const kz='<svg class="kz" viewBox="0 0 100 100" preserveAspectRatio="none" aria-
 const sonK=()=>D.son&&OKU[D.son[0]]?D.son:null,devam=()=>{const s=sonK();return s?`<a class="dv" href="#o-${s[0]}-${s[1]}">${use('i1')}<span><b>${K[s[0]][0]}</b><small>Kaldığın yer: ${s[1]+1}. bölüm</small></span><span class="et">Devam</span></a>`:''};
 
 function medreseler(){
- ust(`<div class="ys rv"><div class="w">${use('ta','tac')}<h1>Dünya medreseleri</h1><p>Bir kapı seç, sınıfını aç, sıradaki kitabı gör.</p>${devam()}<div class="kp">${M.map(m=>{const t=tum(m),n=t.filter(k=>D.d[k]===2).length;return `<a class="kapi" href="#m-${m.id}-1">${kz}${use('yk','yk')}${use('yk','yk')}${use('tm','tm')}<span class="ar${m.ar.length>9?' uz':''}">${m.ar}</span><b>${m.ad}</b><small>${m.yer}</small><i>${n?n+' / '+t.length+' bitti':KISA[m.tur]}</i></a>`}).join('')}</div></div></div>`);
- ana(`${ayr}<h2>Etiketler ne demek?</h2><dl><dt>Resmî</dt><dd>Kurumun resmî kitaplığından</dd><dt>Kurum</dt><dd>Bir medresenin yayımladığı programdan</dd><dt>Geleneksel</dt><dd>Kitapların okunma sırası; sınıf karşılığı yaklaşıktır</dd><dt>Taslak</dt><dd>Kaynakla henüz doğrulanmadı</dd></dl>`);
+ ust(`<div class="ys rv"><div class="w">${use('ta','tac')}<h1>Dünya medreseleri</h1><p>Bir kapı seç, sınıfını aç, sıradaki kitabı gör.</p>${devam()}<div class="kp">${M.map(m=>{const t=tum(m),n=t.filter(k=>D.d[k]===2).length;return `<a class="kapi" href="#m-${m.id}-1">${kz}${use('yk','yk')}${use('yk','yk')}${use('tm','tm')}<span class="ar${m.ar.length>9?' uz':''}">${m.ar}</span><b>${m.ad}</b><small>${m.yer}</small><i>${n?n+' / '+t.length+' bitti':m.yil}</i></a>`}).join('')}</div></div></div>`);
+ ana(`${ayr}<h2>Etiketler ne demek?</h2><dl><dt>Resmî</dt><dd>Kurumun resmî kitaplığından</dd><dt>Kurum</dt><dd>Bir medresenin yayımladığı programdan</dd><dt>Geleneksel</dt><dd>Kitapların okunma sırası; yıl yoksa basamak yazılır</dd><dt>Taslak</dt><dd>Kaynakla henüz doğrulanmadı</dd></dl>`);
 }
-function medrese(id,s){const m=Mb(id);if(!m)return medreseler();s=Math.min(4,Math.max(1,+s||1));const L=kl(m,s-1),g=SIRA.filter(i=>L.some(k=>K[k][4]===i)),bit=L.filter(k=>D.d[k]===2).length;
- ust(`<div class="ys cr bs">${kose}<div class="w"><img class="rh" src="img/medreseler/rahle.webp" width="364" height="336" alt=""><div class="ar">${m.ar}</div><h1>${m.ad}</h1><div class="alt">${m.yer} · ${m.mez}<br>${TUR[m.tur]}</div><p>${m.not}</p></div></div>`);
- ana(`<div class="sn" style="margin-inline:-16px"><div class="w">${[1,2,3,4].map(i=>`<a href="#m-${id}-${i}"${i===s?' class="on" aria-current="page"':''}><b>${i}</b>${m.sad?m.sad[i-1]:'sınıf'}</a>`).join('')}</div></div>
- ${L.length?`<div class="il" style="margin-top:14px"><b>${s}. sınıf</b><span>${bit} / ${L.length} kitap bitti</span><div class="cz"><i style="width:${bit/L.length*100}%"></i></div></div>`:''}
- ${g.map(i=>`<h2>${ILIM[i]}</h2><div class="kt">${L.filter(k=>K[k][4]===i).map(k=>kart(k,'',id)).join('')}</div>`).join('')}
+function medrese(id,s){const m=Mb(id);if(!m)return medreseler();s=Math.min(m.s.length,Math.max(1,+s||1));const L=kl(m,s-1),g=SIRA.filter(i=>L.some(k=>K[k][4]===i)),bit=L.filter(k=>D.d[k]===2).length;
+ ust(`<div class="ys cr bs">${kose}<div class="w"><img class="rh" src="img/medreseler/rahle.webp" width="364" height="336" alt=""><div class="ar">${m.ar}</div><h1>${m.ad}</h1><div class="alt">${m.yer} · ${m.mez}<br>${TUR[m.tur]} · ${m.yil}</div><p>${m.not}</p></div></div>`);
+ ana(`<div class="sn" style="margin-inline:-16px"><div class="w${m.s.length>4?' cok':''}">${yl(m).map(j=>j+1).map(i=>`<a href="#m-${id}-${i}"${i===s?' class="on" aria-current="page"':''}><b>${m.eki===i-1?'+':i}</b>${m.eki===i-1?'Ek':m.sad?m.sad[i-1]:m.brm||'sınıf'}</a>`).join('')}</div></div>
+ ${L.length?`<div class="il" style="margin-top:14px"><b>${sad(m,s)}</b><span>${bit} / ${L.length} kitap bitti</span><div class="cz"><i style="width:${bit/L.length*100}%"></i></div></div>`:''}
+ ${m.eki===s-1?'<p class="nt">Programda geçmeyen, bu gelenekte ayrıca okunan yardımcı kitaplar.</p>':''}${g.map(i=>`<h2>${ILIM[i]}</h2><div class="kt">${L.filter(k=>K[k][4]===i).map(k=>kart(k,'',id)).join('')}</div>`).join('')}
  ${m.s[s-1][1]?(L.length?`<p class="nt"><b>Ayrıca:</b> ${m.s[s-1][1]}.</p>`:`<div class="bh">${m.s[s-1][1]}</div>`):''}${m.src?`<p class="nt">Kaynak: <a href="${m.src[1]}" target="_blank" rel="noopener">${m.src[0]}</a></p>`:''}
- <div class="dg">${s>1?`<a href="#m-${id}-${s-1}">‹ ${s-1}. sınıf</a>`:''}${s<4?`<a class="ana" href="#m-${id}-${s+1}">${s+1}. sınıf ›</a>`:''}</div>`);
+ <div class="dg">${s>1?`<a href="#m-${id}-${s-1}">‹ ${sad(m,s-1)}</a>`:''}${s<m.s.length?`<a class="ana" href="#m-${id}-${s+1}">${sad(m,s+1)} ›</a>`:''}</div>`);
+ const on=$('ana').querySelector('.sn .on'),sr=on.parentNode;sr.scrollLeft=on.offsetLeft-(sr.clientWidth-on.offsetWidth)/2;
 }
 /* ——— kitap sayfası ——— */
-let pdfP;const pdfler=()=>pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=5',{cache:'no-cache'}).then(r=>r.json()).then(j=>j.k).catch(x=>{pdfP=null;throw x}));
+let pdfP;const pdfler=()=>pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=6',{cache:'no-cache'}).then(r=>r.json()).then(j=>j.k).catch(x=>{pdfP=null;throw x}));
 let okP;const okuyucuJs=()=>window.Kitaplik?Promise.resolve():okP||(okP=new Promise((o,n)=>{const s=document.createElement('script');s.src='kitaplik.js?v=9';s.onload=o;s.onerror=()=>{okP=null;n()};document.head.appendChild(s)}));
 const APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
 async function pdfAc(k,i,indir){try{const A=await pdfler();let P=A[bag(k).p];while(P&&P.r)P=A[P.r];const c=P.c[i];await okuyucuJs();const il=/^mds:/.test(bag(k).p)?K[k][4]:bag(k).p.replace(/^kut:/,'').replace(/[:\d].*$/,'').replace('usul','fikih');
@@ -53,8 +57,8 @@ function kitap(k,mid){const b=K[k];if(!b)return okuSek();const g=bag(k),m=Mb(mid
  if(g.f)r.push(satir('i1',OKU[k]?'Fıkıh kütüphanesi':'Metin','Fıkıh kütüphanesinde, Arapça','Oku','fikih.html#kt='+g.f));
  if(g.u)r.push(satir('i1',DERS.includes(k)?'Çalışma':'Metin',g.u[1],'Aç',g.u[0]));
  if(g.p)r.push(`<div id="pdf" class="kt tek"></div>`);
- if(DIS[k])r.push(satir('i2','Baskısı',DIS[k][0]+'; site dışında açılır','Aç',DIS[k][1]));
- let sr='';if(m){const z=[...new Set([0,1,2,3].flatMap(i=>kl(m,i).filter(x=>K[x][4]===b[4])))],i=z.indexOf(k),o=z[i-1],n=z[i+1];if(o||n)sr=`<h2>${m.ad}: ${ILIM[b[4]]} sırası</h2><div class="kt">${o?kart(o,'Önceki kitap',mid):''}${n?kart(n,'Sonraki kitap',mid):''}</div>`}
+ (DIS[k]||[]).forEach(x=>r.push(satir('i2',x[0],x[1]+'; site dışında açılır','Aç',x[2])));
+ let sr='';if(m){const z=[...new Set(yl(m).flatMap(i=>kl(m,i).filter(x=>K[x][4]===b[4])))],i=z.indexOf(k),o=z[i-1],n=z[i+1];if(o||n)sr=`<h2>${m.ad}: ${ILIM[b[4]]} sırası</h2><div class="kt">${o?kart(o,'Önceki kitap',mid):''}${n?kart(n,'Sonraki kitap',mid):''}</div>`}
  const N=D.n[k]||{},IS=D.i.filter(x=>x.k===k);
  ana(`<h2>Çalışma alanı</h2>${OKU[k]?`<div class="il" style="margin-bottom:10px"><b>İlerlemen</b><span>${Object.keys(D.t[k]||{}).length} / ${OKU[k]} bölüm</span><div class="cz"><i style="width:${yuzde(k)}%"></i></div></div>`:''}
  <div class="kt tek">${r.join('')}</div>${r.length?'':`<div class="bh">${T?'Bu kitap telifli veya ders notudur; metni konmaz, künyesi burada durur.':'Bu kitabın metni henüz bulunamadı.'} Dersini başka baskıdan takip ediyorsan durumunu ve notlarını buraya yazabilirsin.</div>`}
@@ -62,7 +66,7 @@ function kitap(k,mid){const b=K[k];if(!b)return okuSek();const g=bag(k),m=Mb(mid
  ${OKU[k]?'':`<label class="lb" for="kal">Kaldığım yer</label><input class="gr" id="kal" placeholder="Bâb, sayfa veya beyit" value="${e(N.y||'')}">`}
  <label class="lb" for="not">Notlarım</label><textarea class="gr" id="not" placeholder="Ezber, müşkil, hocaya sorulacaklar">${e(N.n||'')}</textarea>
  ${IS.length?`<h2>İşaretlediklerim</h2><div class="kt tek">${IS.map(isKart).join('')}</div>`:''}${sr}
- <h2>Okutulduğu medreseler</h2><div class="cp">${M.filter(x=>nerede[k]&&nerede[k][x.id]).map(x=>`<a href="#m-${x.id}-${nerede[k][x.id][0]}">${x.ad} · ${nerede[k][x.id].join(', ')}. sınıf</a>`).join('')}</div>${g.t?'<p class="nt">Bu kitabın künyesi teyit bekliyor.</p>':''}${ayr}`);
+ <h2>Okutulduğu medreseler</h2><div class="cp">${M.filter(x=>nerede[k]&&nerede[k][x.id]).map(x=>`<a href="#m-${x.id}-${nerede[k][x.id][0]}">${x.ad} · ${yer1(x,nerede[k][x.id])}</a>`).join('')}</div>${g.t?'<p class="nt">Bu kitabın künyesi teyit bekliyor.</p>':''}${ayr}`);
  q('[data-d]',x=>x.onclick=()=>{const v=+x.dataset.d;if(D.d[k]===v)delete D.d[k];else D.d[k]=v;yaz();q('[data-d]',y=>y.setAttribute('aria-pressed',D.d[k]===+y.dataset.d))});
  const nk=()=>{const y=$('kal')?$('kal').value:'',n=$('not').value;if(y||n)D.n[k]={y,n};else delete D.n[k];yaz()};$('not').oninput=nk;if($('kal'))$('kal').oninput=nk;
  if(g.p)pdfler().then(A=>{let P=A[g.p];while(P&&P.r)P=A[P.r];const y=$('pdf');if(!P||!y)return;y.innerHTML=P.c.map((c,i)=>satir('i2','PDF'+(P.c.length>1||c[0]?' · '+e(c[0]||(i+1)+'. cilt'):''),'Taranmış baskı · '+(c[2]/1024).toFixed(1).replace('.',',')+' MB · kalemle not alınır','Aç','',`data-p="${i}"`)).join('');y.querySelectorAll('[data-p]').forEach(x=>x.onclick=()=>pdfAc(k,+x.dataset.p))}).catch(()=>{});
@@ -134,15 +138,15 @@ function kelimeler(){ust('');const L=kar(tekrar());let i=0;const ciz=()=>{const 
 /* ——— çalışmam ——— */
 function calismam(){const m=Mb(D.m)||M[0],t=tum(m),bit=t.filter(k=>D.d[k]===2).length,tk=t.filter(k=>!DERS.includes(k)),su=tk.find(k=>D.d[k]===1)||tk.find(k=>!D.d[k]),dg=Object.keys(D.d).filter(k=>D.d[k]===1&&k!==su&&K[k]);ust('');
  ana(`<label class="lb" for="sm">Takip ettiğim medrese</label><select id="sm" class="gr">${M.map(x=>`<option value="${x.id}"${x===m?' selected':''}>${x.ad} (${x.yer})</option>`).join('')}</select>
- ${su?`<div class="ys cr sk">${kose}<p>${D.d[su]===1?'Şu an okuduğun':'Sıradaki kitap'} · ${nerede[su][m.id][0]}. sınıf · ${ILIM[K[su][4]]}</p>${use('du','du')}${K[su][1]!==K[su][0]?`<div class="ar">${K[su][1]}</div>`:''}<h2>${K[su][0]}</h2><p>${OKU[su]&&yuzde(su)?`%${yuzde(su)} okundu`:K[su][5]}</p><a class="et" href="#k-${su}-${m.id}">Çalışma alanını aç</a></div>`:'<div class="bh">Bu medresenin bütün kitaplarını bitirdin.</div>'}
+ ${su?`<div class="ys cr sk">${kose}<p>${D.d[su]===1?'Şu an okuduğun':'Sıradaki kitap'} · ${sad(m,nerede[su][m.id][0])} · ${ILIM[K[su][4]]}</p>${use('du','du')}${K[su][1]!==K[su][0]?`<div class="ar">${K[su][1]}</div>`:''}<h2>${K[su][0]}</h2><p>${OKU[su]&&yuzde(su)?`%${yuzde(su)} okundu`:K[su][5]}</p><a class="et" href="#k-${su}-${m.id}">Çalışma alanını aç</a></div>`:'<div class="bh">Bu medresenin bütün kitaplarını bitirdin.</div>'}
  <h2>Bugün</h2><div class="oz"><div><b>${seri()}</b>günlük seri</div><a href="#kelime"><b>${tekrar().length}</b>kelime tekrarı</a><a href="#kelime"><b>${D.w.length}</b>kelimelerim</a></div>${sonK()?`<div style="margin-top:12px">${devam()}</div>`:''}
- ${ayr}<h2>${m.ad}: ${bit} / ${t.length} kitap</h2><div class="kt">${[1,2,3,4].filter(i=>kl(m,i-1).length).map(i=>{const l=kl(m,i-1),n=l.filter(k=>D.d[k]===2).length;return `<a class="il" href="#m-${m.id}-${i}"><b>${i}. sınıf</b><span>${n}/${l.length}</span><div class="cz"><i style="width:${n/l.length*100}%"></i></div></a>`}).join('')}</div>
+ ${ayr}<h2>${m.ad}: ${bit} / ${t.length} kitap</h2><div class="kt">${yl(m).map(j=>j+1).filter(i=>kl(m,i-1).length).map(i=>{const l=kl(m,i-1),n=l.filter(k=>D.d[k]===2).length;return `<a class="il" href="#m-${m.id}-${i}"><b>${sad(m,i)}</b><span>${n}/${l.length}</span><div class="cz"><i style="width:${n/l.length*100}%"></i></div></a>`}).join('')}</div>
  ${dg.length?`<h2>Okuduğum diğer kitaplar</h2><div class="kt">${dg.map(k=>kart(k)).join('')}</div>`:''}${D.i.length?`<h2>İşaretlediklerim</h2><div class="kt tek">${D.i.slice(-12).reverse().map(isKart).join('')}</div>`:''}`);
  $('sm').onchange=x=>{D.m=x.target.value;yaz();calismam()}}
 let kA='dogu',kB='pakistan';
 function karsilastir(){ust('');const op=v=>M.map(m=>`<option value="${m.id}"${m.id===v?' selected':''}>${m.ad}</option>`).join(''),or=Object.keys(nerede).map(k=>[k,Object.keys(nerede[k]).length]).filter(x=>x[1]>3).sort((a,b)=>b[1]-a[1]);
  ana(`<h2>İki medreseyi yan yana koy</h2><div class="ik"><label><small>Birinci</small><select id="sA" class="gr">${op(kA)}</select></label><label><small>İkinci</small><select id="sB" class="gr">${op(kB)}</select></label></div><div id="fk"></div>${ayr}<h2>En çok ortak okutulan kitaplar</h2><p class="nt" style="margin:0">${M.length} medreseden kaçında okutuluyor</p>${or.map(x=>`<a class="ot" href="#k-${x[0]}"><b>${K[x[0]][0]}</b><div class="cz"><i style="width:${x[1]/M.length*100}%"></i></div>${x[1]}</a>`).join('')}`);
- const ciz=()=>{const a=Mb(kA),b=Mb(kB),o=tum(a).filter(k=>nerede[k][kB]);$('fk').innerHTML=`<div class="ik" style="margin-top:12px">${[a,b].map(m=>`<div><small>İlk yıllar</small><p>${m.ilk}</p><small>İleri yıllar</small><p>${m.ileri}</p></div>`).join('')}</div>`+(kA===kB?'<p class="nt">İki farklı medrese seç.</p>':o.length?`<p class="nt" style="margin-bottom:8px">Ortak ${o.length} kitap</p><div class="kt">${o.map(k=>kart(k,`${a.ad} ${nerede[k][kA].join(', ')}. sınıf, ${b.ad} ${nerede[k][kB].join(', ')}. sınıf`)).join('')}</div>`:'<p class="nt">Bu iki listede ortak kitap yok.</p>')};
+ const ciz=()=>{const a=Mb(kA),b=Mb(kB),o=tum(a).filter(k=>nerede[k][kB]);$('fk').innerHTML=`<div class="ik" style="margin-top:12px">${[a,b].map(m=>`<div><small>İlk yıllar</small><p>${m.ilk}</p><small>İleri yıllar</small><p>${m.ileri}</p></div>`).join('')}</div>`+(kA===kB?'<p class="nt">İki farklı medrese seç.</p>':o.length?`<p class="nt" style="margin-bottom:8px">Ortak ${o.length} kitap</p><div class="kt">${o.map(k=>kart(k,`${a.ad} ${yer1(a,nerede[k][kA])}; ${b.ad} ${yer1(b,nerede[k][kB])}`)).join('')}</div>`:'<p class="nt">Bu iki listede ortak kitap yok.</p>')};
  $('sA').onchange=x=>{kA=x.target.value;ciz()};$('sB').onchange=x=>{kB=x.target.value;ciz()};ciz()}
 /* ——— yönlendirme ——— */
 const yer={};let son=null;
