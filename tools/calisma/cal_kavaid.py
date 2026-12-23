@@ -34,6 +34,13 @@ UC = [
  ('«لَمَّا», «نَعَمْ», «إِي»', 'لما ونعم وإي', R(11, 1, 4), G3, ['«لَمَّا»nın üç vechini ayırmak', 'Cevap harflerini yerinde kullanmak']),
  ('«حَتَّى»', 'حتى', R(11, 5, 8), G3, ['«حَتَّى»nın üç vechini i‘râbdan tanımak', '«إِلَى» ve «كَيْ» mânâlarını denemek']),
  ('«كَلَّا» ve «لَا»', 'كلا ولا', R(11, 9, 11), G3, ['Üç «لَا»yı ayırmak', '«كَلَّا»nın mânâsını delille seçmek']),
+ ('«لَوْلَا»', 'لولا', R(12, 0, 2), G3, ['İmtinâ‘, tahdîd, arz ve tevbîhi ardındaki kelimeden ayırmak', 'Mahzûf haberi takdir etmek']),
+ ('Kesralı «إِنْ»', 'إن المكسورة الخفيفة', R(12, 3, 4), G3, ['Dört «إِنْ»i ayırmak', '«مَا» ile «إِنْ» bir araya gelince hangisinin zâid olduğunu söylemek']),
+ ('Fethalı «أَنْ»', 'أن المفتوحة الخفيفة', R(12, 5, 9), G3, ['Dört «أَنْ»i öncesine bakarak ayırmak', 'Müfessirenin şartlarını uygulamak']),
+ ('«مَنْ» ve «أَيّ»', 'من وأي', ['12.10'] + R(13, 0, 1), G3, ['Şart, mevsûl ve istifhâmı fiilin i‘râbından ayırmak', '«أَيّ»nün harekesinden görevini bulmak']),
+ ('«لَوْ»: geçmişte şart', 'لو الشرطية', R(13, 2, 5), G3, ['Cevabın hükmünü sebep sayısından çıkarmak', 'Müellifin tarifini savunmak']),
+ ('«لَوْ»: öteki vecihler', 'لو المصدرية والتمني وغيرهما', R(13, 6, 9), G3, ['Masdariyye, temennî, arz ve taklîli ayırmak', 'Gizli «أَنْ» ile nasbın iki sebebini bilmek']),
+ ('«قَدْ»', 'قد', R(14, 0, 4), G3, ['«قَدْ»in yedi vechini tanımak', 'Kasem ve hâldeki «قَدْ»i açıklamak']),
 ]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
