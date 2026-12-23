@@ -6,7 +6,7 @@ Sayfa: `arapca-kelime.html` (Diller › Arapça). Kaynak: `kaynak/<id>.py` → `
 - Kelimelerin hepsi diyalogda/hikâyede geçmek zorunda değil; metne zorla sokma.
 - **Diyalog kısa olmasın, güzel olsun:** en az 30 satır, küçük bir olay, nükte, sıcak bir son; hikâyeden ayrı konu. Soru-cevap pinponu yapma.
 - Hikâye: tek olay, açık, A1'de 260–350 Arapça kelime.
-- A1 40 ünite (20 A1 + 20 A2), B1 40 ünite (20 B1 + 20 B2), C1 40 ünite. Her 5 ünitede konu değişir.
+- A1 40 ünite (20 A1 + 20 A2), B1 40 ünite (20 B1 + 20 B2), C1 30 ünite. Her 5 ünitede konu değişir.
 - **Okunuş (Latin harfli) yazılmaz**, hiçbir seviyede (2026-12-22, «kaldır onu, bunları yazma»). `okunus.py`den yalnız `ciplak` kullanılır.
 - Kelime seride tekrar etmez (derle.py yakalar).
 
@@ -21,7 +21,7 @@ Sayfa: `arapca-kelime.html` (Diller › Arapça). Kaynak: `kaynak/<id>.py` → `
 ## Konular
 A1: 1–5 günlük hayat · 6–10 aile ve ev · 11–15 çarşı ve yemek · 16–20 dinî hayat · 21–25 tabiat ve hayvanlar · 26–30 kolay masallar · 31–35 peygamber kıssaları · 36–40 kolay edebiyat
 B1: 1–5 şehir ve yolculuk · 6–10 siyer · 11–15 iş ve meslek · 16–20 edebiyat · 21–25 sağlık · 26–30 İslam tarihi · 31–35 ahlak ve toplum · 36–40 bilim ve teknoloji
-C1: 1–5 klasik nesir (Câhiz, İbnü'l-Mukaffa', Tevhîdî, Hemedânî, İbn Hazm) · 6–10 tefsir ve Kur'an ilimleri · 11–15 basın ve siyaset · 16–20 fıkıh ve hukuk · 21–25 tarih ve medeniyet · 26–30 felsefe ve kelâm · 31–35 ekonomi ve toplum · 36–40 modern edebiyat
+C1: 1–5 klasik nesir (Câhiz, İbnü'l-Mukaffa', Tevhîdî, Hemedânî, İbn Hazm) · 6–10 tefsir ve Kur'an ilimleri · 11–15 basın ve siyaset · 16–20 fıkıh ve hukuk · 21–25 tarih ve medeniyet · 26–30 felsefe ve kelâm
 
 ## Durum
-A1 1–40 ve B1 1–40 bitti, C1 1–13 yazıldı. Kalan: C1 14–40; nasıl devam edileceği `yazim/DEVAM.md`'de. Kullanıcı kalanların durmadan yazılmasını istiyor.
+A1 1–40, B1 1–40 ve C1 1–30 bitti (kullanıcı C1'i 30 ünitede kapattı). C1 14–30 uzun metinleri kısa tutuldu (180–320 kelime). C1 31–32'nin yayımlanmayan taslakları `yazim/taslak/` içinde.

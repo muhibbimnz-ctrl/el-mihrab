@@ -422,7 +422,7 @@ $('#sek').onclick=function(e){var b=e.target.closest('button');if(b)sekme(+b.dat
 function toplamGorev(){return U.kelimeler.length+U.test.length+U.pasajSoru.length+ucuncu().sorular.length+U.hikaye.sorular.length}
 function ucuncu(){return U.tahlil||U.diyaloglar[0]} /* 3. bölüm: A1-B1 diyalog, C1 metin tahlili */
 function yanlis(i){var L=S.zor[UID]||(S.zor[UID]=[]);if(L.indexOf(i)<0){L.push(i);kaydet()}}
-var SV=[['A1',40,1200,'1–20: başlangıç, 21–40: temel (A2)'],['B1',40,1200,'1–20: orta, 21–40: orta üstü (B2)'],['C1',40,1200,'İleri: klasik ve çağdaş metinler']];
+var SV=[['A1',40,1200,'1–20: başlangıç, 21–40: temel (A2)'],['B1',40,1200,'1–20: orta, 21–40: orta üstü (B2)'],['C1',30,900,'İleri: klasik ve çağdaş metinler']];
 function hBul(id){return H.filter(function(y){return y.id===id})[0]}
 function sevAd(){var x=hBul(UID);return x?x.seviye:'A1'}
 /* Ünite seçici: seviye düğmeleri üstte, altında yalnız seçili seviyenin üniteleri */

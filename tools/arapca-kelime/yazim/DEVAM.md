@@ -1,6 +1,6 @@
-# Devam notu: kalan 27 ünite (C1 14–40)
+# Yazım notu
 
-Hedef: hepsini durmadan yazmak; 3–4 ünitede bir işle ve çalışma dalına gönder.
+Seri bitti: C1, kullanıcının isteğiyle 30 ünitede kapandı. C1 31–32 taslakları `taslak/` içinde. Aşağısı yeni ünite yazılırsa yol gösterir.
 
 ## Yazma yolu
 1. Örnek: `ornek-c1.txt` (C1 12–13'ün tam metni, kısa biçim). Yeni üniteler aynı biçimde bir metin dosyasına yazılır.
@@ -10,7 +10,7 @@ Hedef: hepsini durmadan yazmak; 3–4 ünitede bir işle ve çalışma dalına g
 5. Âyet için `﴿36:40﴾` ya da `﴿2:255#1-7﴾` (kelime aralığı) yazılır, Kur'an metni kendiliğinden konur. `python3 yazim/ayet.py 2:255` kelimeleri numaralar.
 
 ## Ölçüler
-30 kelime (seride tekrar yok), 5 mini metin (65–130 kelime; kısa çıkıyor, baştan 80 yaz), tahlil 80–150 kelime (Şâmile'den harfi harfine; 5 irab, 3 belâgat, 5 soru), uzun metin en az 420 kelime (önceki üniteler ~700; C1 11–13 420–490'da kaldı), 8 soru. Doğru şık hep ilk.
+30 kelime (seride tekrar yok), 5 mini metin (40–130 kelime), tahlil 80–150 kelime (Şâmile'den harfi harfine; 5 irab, 3 belâgat, 5 soru), uzun metin 180–900 kelime, 8 soru. Doğru şık hep ilk.
 
 ## Konular ve Şâmile'de bulunmuş metinler (https://shamela.ws/book/KİTAP/SAYFA)
 Şâmile araması aynı anda en çok 2 istek kaldırıyor; `shamela_find_scoped` + kitap adı + limit 1 yeterli.
@@ -27,4 +27,4 @@ Hedef: hepsini durmadan yazmak; 3–4 ünitede bir işle ve çalışma dalına g
 Aranacaklar: 22 İbn Battûta ya da İbn Cübeyr · 25 İbn Haldûn, "الظلم مؤذن بخراب العمران" · 26 Gazâlî, el-Münkız (şüphe) · 27 İbn Rüşd, Faslü'l-makâl · 28 Tahâvî (kader) · 29 Râgıb ya da İbn Miskeveyh (ahlâk) · 30 İbn Tufeyl ya da Câhiz (tefekkür) · 31 Gazâlî, İhyâ (para) · 32 İhyâ ya da Dımaşkî (ticaret) · 33 Câhiz, el-Buhalâ · 34 İbn Haldûn (iş bölümü) · 35 Makrîzî, İğâsetü'l-ümme (pahalılık) · 36–40 modern edebiyat: Menfalûtî, Râfiî, Hâfız İbrâhîm, Muveylihî, Şevkî.
 
 ## Sonda
-README "Durum" satırı · `sw.js` sürümü +1 (`mihrab-v1082` yayımlanmadı) · sayfaya tarayıcıda bak · main'e yayın kullanıcının izniyle (`tools/arapca/yayin.sh` olduğu gibi kullanılmaz) · Arapça Ders Kitabı okunuşları kaldırılsın mı, bir kez sor.
+Arapça Ders Kitabı okunuşları kaldırılsın mı, bir kez sor.
