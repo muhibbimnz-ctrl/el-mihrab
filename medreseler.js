@@ -39,10 +39,10 @@ function medrese(id,s){const m=Mb(id);if(!m)return medreseler();s=Math.min(4,Mat
  <div class="dg">${s>1?`<a href="#m-${id}-${s-1}">‹ ${s-1}. sınıf</a>`:''}${s<4?`<a class="ana" href="#m-${id}-${s+1}">${s+1}. sınıf ›</a>`:''}</div>`);
 }
 /* ——— kitap sayfası ——— */
-let pdfP;const pdfler=()=>pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=4',{cache:'no-cache'}).then(r=>r.json()).then(j=>j.k).catch(x=>{pdfP=null;throw x}));
+let pdfP;const pdfler=()=>pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=5',{cache:'no-cache'}).then(r=>r.json()).then(j=>j.k).catch(x=>{pdfP=null;throw x}));
 let okP;const okuyucuJs=()=>window.Kitaplik?Promise.resolve():okP||(okP=new Promise((o,n)=>{const s=document.createElement('script');s.src='kitaplik.js?v=9';s.onload=o;s.onerror=()=>{okP=null;n()};document.head.appendChild(s)}));
 const APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
-async function pdfAc(k,i,indir){try{const A=await pdfler();let P=A[bag(k).p];while(P&&P.r)P=A[P.r];const c=P.c[i];await okuyucuJs();const il=bag(k).p.replace(/^kut:/,'').replace(/[:\d].*$/,'').replace('usul','fikih');
+async function pdfAc(k,i,indir){try{const A=await pdfler();let P=A[bag(k).p];while(P&&P.r)P=A[P.r];const c=P.c[i];await okuyucuJs();const il=/^mds:/.test(bag(k).p)?K[k][4]:bag(k).p.replace(/^kut:/,'').replace(/[:\d].*$/,'').replace('usul','fikih');
  Kitaplik[indir?'acUrl':'acCanli'](P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1],{id:'ihk-'+bag(k).p+'-'+i,ad:K[k][0]+(c[0]?' — '+c[0]:''),ilim:il,ilimAd:ILIM[K[k][4]],boyut:c[2]*1024});bugun()}catch(x){ts('Kitap açılamadı; internet bağlantını kontrol et')}}
 const satir=(ik,ad,alt,et,href,ek)=>`<${href?`a href="${e(href)}"${/^http/.test(href)?' target="_blank" rel="noopener"':''}`:`button type="button" ${ek}`} class="kr is">${use(ik)}<b>${ad}</b><small>${alt}</small><span class="et">${et}</span></${href?'a':'button'}>`;
 function kitap(k,mid){const b=K[k];if(!b)return okuSek();const g=bag(k),m=Mb(mid),bl=D.b[k]||0,r=[],T=TELIF.has(k);
@@ -65,7 +65,7 @@ function kitap(k,mid){const b=K[k];if(!b)return okuSek();const g=bag(k),m=Mb(mid
  <h2>Okutulduğu medreseler</h2><div class="cp">${M.filter(x=>nerede[k]&&nerede[k][x.id]).map(x=>`<a href="#m-${x.id}-${nerede[k][x.id][0]}">${x.ad} · ${nerede[k][x.id].join(', ')}. sınıf</a>`).join('')}</div>${g.t?'<p class="nt">Bu kitabın künyesi teyit bekliyor.</p>':''}${ayr}`);
  q('[data-d]',x=>x.onclick=()=>{const v=+x.dataset.d;if(D.d[k]===v)delete D.d[k];else D.d[k]=v;yaz();q('[data-d]',y=>y.setAttribute('aria-pressed',D.d[k]===+y.dataset.d))});
  const nk=()=>{const y=$('kal')?$('kal').value:'',n=$('not').value;if(y||n)D.n[k]={y,n};else delete D.n[k];yaz()};$('not').oninput=nk;if($('kal'))$('kal').oninput=nk;
- if(g.p)pdfler().then(A=>{let P=A[g.p];while(P&&P.r)P=A[P.r];const y=$('pdf');if(!P||!y)return;y.innerHTML=P.c.map((c,i)=>satir('i2','PDF'+(P.c.length>1?' · '+e(c[0]||(i+1)+'. cilt'):''),'Taranmış baskı · '+(c[2]/1024).toFixed(1).replace('.',',')+' MB · kalemle not alınır','Aç','',`data-p="${i}"`)).join('');y.querySelectorAll('[data-p]').forEach(x=>x.onclick=()=>pdfAc(k,+x.dataset.p))}).catch(()=>{});
+ if(g.p)pdfler().then(A=>{let P=A[g.p];while(P&&P.r)P=A[P.r];const y=$('pdf');if(!P||!y)return;y.innerHTML=P.c.map((c,i)=>satir('i2','PDF'+(P.c.length>1||c[0]?' · '+e(c[0]||(i+1)+'. cilt'):''),'Taranmış baskı · '+(c[2]/1024).toFixed(1).replace('.',',')+' MB · kalemle not alınır','Aç','',`data-p="${i}"`)).join('');y.querySelectorAll('[data-p]').forEach(x=>x.onclick=()=>pdfAc(k,+x.dataset.p))}).catch(()=>{});
 }
 const isKart=x=>`<a class="kr" href="#o-${x.k}-${x.n}"><b class="ar" lang="ar" style="font:400 20px/1.7 Amiri,serif;grid-column:1/-1;text-align:right">${e(x.x.slice(0,110))}${x.x.length>110?'…':''}</b><small>${K[x.k][0]}, ${x.n+1}. bölüm</small></a>`;
 /* ——— oku sekmesi ——— */
