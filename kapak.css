@@ -1,0 +1,17 @@
+/* Kitap ciltleri (sesli.html + medrese.html): img/kapak/<süs>-<renk>.webp üstüne yazılır; yazı ölçüleri cilt enine göredir (cqw) */
+@font-face{font-family:"Aref Ruqaa Cilt";src:url(fonts/aref-ruqaa-700.woff2) format("woff2");font-weight:700;font-display:swap}
+.cilt{position:relative;display:block;width:100%;aspect-ratio:3/4;container-type:inline-size;overflow:hidden;border-radius:3px 2px 2px 3px;background:#1c1d22 center/100% 100% no-repeat;box-shadow:0 9px 16px -8px rgba(30,18,8,.75),0 1px 2px rgba(30,18,8,.4);text-align:center}
+/* sırt: Arapça kitapta sağda, Latin harflide solda */
+.cilt::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(270deg,rgba(0,0,0,.45),rgba(255,255,255,.16) 2.2%,rgba(0,0,0,.3) 4%,transparent 7%)}
+.cilt.sol::after{transform:scaleX(-1)}
+.cilt span{position:absolute;display:flex;align-items:center;justify-content:center;direction:rtl;color:#f0cf87}
+.cilt.sol span{direction:ltr}
+.cilt .cb{font:700 12cqw/1.16 "Aref Ruqaa Cilt",Amiri,serif;white-space:nowrap;filter:drop-shadow(0 .35cqw .25cqw rgba(0,0,0,.65))}
+.cilt .cb>i{font-style:normal;display:block;background:linear-gradient(170deg,#fff0c4 12%,#e6bd6c 48%,#c8954a 88%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.18em .12em .3em;margin:-.18em 0 -.3em}
+.cilt.sol .cb{font-family:"MX Serif",Georgia,serif;line-height:1.14}
+.cilt .cm{font:400 7cqw/1.4 Amiri,serif;color:#e9d2a0;overflow:hidden}.cilt.sol .cm{font:400 5.4cqw/1.35 "MX Serif",Georgia,serif}
+.cilt .cr{font:700 6cqw/1 "Aref Ruqaa Cilt",Amiri,serif;color:#efd59a;white-space:nowrap}
+.cilt.a .cb{left:12%;width:51%;top:20%;height:22.5%}.cilt.a .cm{left:12%;width:51%;top:48%;height:24%}.cilt.a .cr{left:20%;width:35%;top:84%;height:7%}
+.cilt.b .cb{left:24%;width:52%;top:27%;height:26%}.cilt.b .cm{left:27%;width:46%;top:54%;height:17%}.cilt.b .cr{left:33%;width:34%;top:74.600%;height:6.800%}
+.cilt.c .cb{left:11%;width:55%;top:19.500%;height:22.500%}.cilt.c .cm{left:14%;width:49%;top:48%;height:24%}.cilt.c .cr{left:22%;width:33%;top:84.600%;height:7.800%}
+.cilt.d .cb{left:21%;width:58%;top:27%;height:26%}.cilt.d .cm{left:23%;width:54%;top:54%;height:15%}.cilt.d .cr{left:28%;width:44%;top:71.500%;height:6%}

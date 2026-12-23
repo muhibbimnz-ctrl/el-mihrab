@@ -367,7 +367,7 @@ function home(){
     <a href="#/rapor"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></b><span>Zayıf konularım</span></a>
     <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
    </div>
-   <a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true">${[['#1d5b48', 'صرف'], ['#6b1f2d', 'فقه'], ['#6b4a2b', 'نحو']].map(x => `<i style="--r:${x[0]}" lang="ar">${x[1]}</i>`).join('')}</span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Medrese’de hazırladığımız ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
+   <a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true"><img src="img/kapak/a-yesil.webp" alt=""><img src="img/kapak/b-bordo.webp" alt=""><img src="img/kapak/c-lacivert.webp" alt=""></span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Medrese’de hazırladığımız ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
     ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre · Arapça tefsir metni')}
@@ -393,17 +393,17 @@ function home(){
 const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['#/calisma/' + id, b.ad, b.ar, n] };
 const cSerh = (id, ad, ar, n) => ['medreseler.html#k-' + id, ad, ar, n];
 const CALISMALAR = [
-  ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26)]],
-  ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74)]],
-  ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24)]],
-  ['akaid', 'Akaid', 'العقيدة', '#24406a', [cSerh('tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 18)]],
-  ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22)]],
-  ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12)]]
+  ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26)], 'yesil'],
+  ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74)], 'kahve'],
+  ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24)], 'petrol'],
+  ['akaid', 'Akaid', 'العقيدة', '#24406a', [cSerh('tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 18)], 'lacivert'],
+  ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22)], 'bordo'],
+  ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12)], 'siyah']
 ];
 function calismalar(k){
   const say = CALISMALAR.reduce((n, c) => n + c[4].length, 0);
   V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><p class="cl-g">Medrese’de hazırladığımız ${say} kitap. Kitabı seç, ünite ünite şerhi, temrini ve cevaplarıyla çalış.</p>
-   ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="cl-raf">${c[4].map(x => `<a class="cl-kt" href="${x[0]}"><span class="cl-kp"><span lang="ar">${x[2]}</span></span><b>${x[1]}</b><small>${x[3]} ünite</small></a>`).join('')}</div></section>`).join('')}</div>`;
+   ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="cl-raf">${c[4].map((x, i) => `<a class="cl-kt" href="${x[0]}"><span class="cl-kp" lang="ar">${Cilt(x[2], '', c[2], x[0], c[5], { sus: 'acbd'[i % 4] })}</span><b>${x[1]}</b><small>${x[3]} ünite</small></a>`).join('')}</div></section>`).join('')}</div>`;
   const s = k && !GERI && $('#c-' + k); if(s) s.scrollIntoView();
 }
 function yolSayfa(y){
