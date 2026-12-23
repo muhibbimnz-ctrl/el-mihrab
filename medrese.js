@@ -394,7 +394,7 @@ const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['#/c
 const cSerh = (id, ad, ar, n) => ['medreseler.html#k-' + id, ad, ar, n];
 const CALISMALAR = [
   ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26)], 'yesil'],
-  ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74)], 'kahve'],
+  ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74), cSerh('nmir', 'Nahv-i Mîr', 'نحو مير', 28)], 'kahve'],
   ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24)], 'petrol'],
   ['akaid', 'Akaid', 'العقيدة', '#24406a', [cSerh('tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 18), cSerh('nehc', 'Nehcü’l-Enâm', 'نهج الأنام', 28)], 'lacivert'],
   ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22)], 'bordo'],
@@ -503,10 +503,13 @@ async function calisma(id, u){
   if(u === undefined || u === '') return calListe(id, b, C);
   return calUnite(id, b, C, +u);
 }
+/* mukaddime: çalışma kitaplarının ilk sayfasında (metni medreseler.js MUKADDIME ile aynı) */
+const CAL_MUK = `<details class="cal-kd" open><summary><b>Mukaddime</b></summary><p>Bismillâhirrahmânirrahîm. Hamd âlemlerin Rabbi Allah’a, salât ve selâm Efendimiz Muhammed Mustafâ’ya, âline ve ashâbına olsun.</p><p>Bu çalışma <b>el-Mihrâb</b> tarafından hazırlanmıştır. Asıl metin müellifinindir; hareke, tercüme, şerh, tablo, temrin ve sorular el-Mihrâb’ın emeğidir.</p><p><b>Okunması caizdir.</b> Bu kitabı okuyabilir, çalışabilir, ezberleyebilir, ders halkasında okutabilir ve kendin için çıktısını alabilirsin; bunun için izin almana gerek yoktur.</p><p><b>Hakları mahfuzdur.</b> el-Mihrâb’ın yazılı izni olmadan satılamaz, çoğaltılıp yayımlanamaz, değiştirilemez, başka bir ad altında sunulamaz. Metin, tercüme ve şerh başka yapay zekâ araçlarına verilerek kopyalanamaz, yeniden yazdırılamaz ve bunlardan benzer bir kitap yaptırılamaz. Kısa bir yer alınırsa el-Mihrâb kaynak gösterilir.</p><p>Kusur bize, doğru olan Allah’ın lutfuna aittir. Yanlış görürsen bize bildir. Rabbimiz okuyana, okutana ve emeği geçenlere faydalı ilim nasip eylesin.</p></details>`;
 function calListe(id, b, C){
   const top = C.uniteler.reduce((n, U) => n + U.etkinlik.filter(calSorulu).length, 0);
   V.innerHTML = bar(b.ad + ' · Çalışma kitabı', '/kitap/' + id) + `<div class="wrap cal">
    <div class="intro"><div class="intro-ar" lang="ar">${b.ar}</div><h1>${esc(C.baslik)}</h1><p class="lead">${esc(C.giris)}</p><small class="lnk">${C.uniteler.length} ünite · ${top} etkinlik</small></div>
+   ${CAL_MUK}
    <div class="ylist" style="margin-top:16px">${C.uniteler.map((U, i) => { const p = calUnitYuzde(id, i, U); return `${U.grup && (!i || C.uniteler[i - 1].grup !== U.grup) ? `<h3 class="cal-grup">${esc(U.grup)}</h3>` : ''}<a class="yk cal-u" href="#/calisma/${id}/${i}"><i>${i + 1}</i><span lang="ar">${esc(U.ar || '')}</span><b>${esc(U.ad)}</b><small>${p ? '%' + p : U.etkinlik.filter(calSorulu).length + ' etkinlik'}</small><em class="cal-bar"><u style="width:${p}%"></u></em></a>` }).join('')}</div>
    ${calProgramHtml(id, C)}
    <div class="end"><a class="btn" href="#${id === 'emsile' ? '/emsile' : '/oku/' + id}">Kitabı oku</a> <button class="btn" onclick="print()">Yazdır</button></div></div>`;

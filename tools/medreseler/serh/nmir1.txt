@@ -1,0 +1,365 @@
+# NAHV-İ MÎR — 1. kısım (mukaddime, cümle, mürekkeb, kelimenin alâmetleri). Biçim: ../serh.py · Kaynak: ../kaynak/nmir.txt
+## المقدمة واللفظ | Mukaddime, müfred ve mürekkeb
+g: **Nahv-i Mîr**, “Mîr’in nahvi” demektir. “Mîr”, seyyidlere verilen unvandır; kastedilen Seyyid Şerîf Alî b. Muhammed el-Cürcânî’dir. 740/1340’ta Cürcân’da doğmuş, 6 Rebîülâhir 816/1413’te Şîrâz’da vefat etmiştir (Süyûtî ve Leknevî’nin naklettiği kayıtlar; Aynî 814 der, Sehâvî ilkini daha doğru bulur). Mısır’da Ekmeleddîn el-Bâbertî’den okumuş, Teftâzânî ile Timur’un meclisindeki münazaralarıyla tanınmıştır. Şerhu’l-Mevâkıf ve Ta‘rîfât onundur. Ta‘rîfât bir terimler sözlüğüdür; bu kitapta geçen terimlerin tarifini yer yer müellifin kendi sözlüğünden vereceğiz.
+g: Kitap Farsçadır, çünkü ilk okuyanların dili Farsçaydı. Hint alt kıtasında ders dili uzun zaman Farsça kaldığı için kitap da yerinde kaldı; bugün Pakistan, Deobend ve Pondok medreselerinde nahvin ilk basamağıdır. Bizde bu yeri Avâmil ve Âcurrûmiyye tutar. Aradaki fark usuldedir: Avâmil doğrudan “kelimenin sonunu ne değiştirir?” sorusuyla başlar. Nahv-i Mîr önce “önündeki kelime nedir, sonu değişir mi, değişirse nasıl?” diye sorar, âmillere ancak ondan sonra geçer. Bu birinci yarı o hazırlıktır.
+g: Nasıl çalışmalı? Önce Farsça cümleyi harekesine bakarak üç kere oku. Farsçan yoksa korkma; kitabın cümle kalıbı azdır: «بِدَانْکِه» (bil ki), «آنْ اَسْت کِه» (odur ki), «چُونْ» (gibi), «گُویَنْد» (derler), «بَاشَد» (olur). Beş altı derste bunlara alışırsın. Sonra tercümeyi, ardından şerhi oku. Tabloyu kapatıp kısımları ezberden say. En sonda âyetlerin i‘râbını kendin yapıp izahla karşılaştır.
+g: Dayandığımız kaynaklar: metin, Karaçi (Mektebetü’l-Büşrâ) baskısından okunup Lahor (1984) baskısıyla karşılaştırıldı. Şerhte kitabın kenarındaki eski Farsça hâşiye, Molla Câmî’nin Kâfiye şerhi (el-Fevâidü’z-Ziyâiyye), İbn Akīl’in Elfiyye şerhi ve müellifin Ta‘rîfât’ı kullanıldı. Hâşiyeyi yazanın adı baskıda belirtilmemiştir. Radî’nin Kâfiye şerhine bu çalışmada doğrudan ulaşılamadı; ona ait sözler Molla Câmî’nin veya hâşiyenin naklidir ve öyle gösterilmiştir. Yalnız Şâfiye şerhini kendi metninden okuduk. Kaynak adı yazılmayan izahlar bu çalışmanındır.
+p: بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+p: الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالْعَاقِبَةُ لِلْمُتَّقِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى خَيْرِ خَلْقِهِ مُحَمَّدٍ وَآلِهِ أَجْمَعِينَ.
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Hamd, âlemlerin Rabbi Allah’a mahsustur. Güzel sonuç, Allah’tan sakınanlarındır. Salât ve selâm, yaratılmışların en hayırlısı Muhammed’in ve bütün âlinin üzerine olsun.
+w: الْعَاقِبَةُ = son, sonuç; لِلْمُتَّقِينَ = Allah’tan sakınanlar için; خَيْرِ خَلْقِهِ = yarattıklarının en hayırlısı; آلِهِ = âli, ailesi ve yakınları
+k: Kitap Farsça olduğu hâlde hamd ve salât Arapçadır. Bu, eski müelliflerin âdetidir: besmele, hamd ve salât Kur’an diliyle söylenir, ders talebenin diliyle anlatılır.
+k: Besmeledeki «بِ» harfi, söylenmeyen bir fiile bağlıdır: “Allah’ın adıyla yazıyorum, başlıyorum.” Hâşiye bu fiilin sonda takdir edildiğini söyler. Çünkü câhiliye Arapları işlerine Lât’ın, Uzzâ’nın adıyla başlardı; “Allah’ın adıyla” sözünü öne almak “yalnız O’nun adıyla” mânâsı verir (eski Farsça hâşiye).
+k: «وَالْعَاقِبَةُ لِلْمُتَّقِينَ» Kur’an’dan alınmıştır. “Âkıbet” kelimesi iyi son için de kötü son için de kullanılır. Hâşiye burada gizli bir muzâf bulunduğunu söyler: “âkıbetin güzelliği sakınanlarındır” (eski Farsça hâşiye). Söylenmeyen ama anlaşılan kelimeye nahivde **mahzuf** denir; bu kelimeyi kitap boyunca çok duyacaksın.
+or: 28:83 | والعاقبة للمتقين | Cümlenin aslı bu âyettir. «الْعَاقِبَةُ» mübtedadır, damme ile merfû‘dur. «لِلْمُتَّقِينَ»de «لِ» harf-i cerdir; «الْمُتَّقِينَ» cem‘-i müzekker sâlim olduğu için yâ ile mecrûrdur. Câr ve mecrûr birlikte haber yerindedir.
+p: أَمَّا بَعْدُ بِدَانْ أَرْشَدَكَ اللَّهُ تَعَالَى کِه اِینْ مُخْتَصَرِی اَسْت مَضْبُوطْ دَرْ عِلْمِ نَحْو
+t: Bundan sonra: Yüce Allah seni doğru yola iletsin, bil ki bu, nahiv ilminde özenle derlenmiş kısa bir kitaptır.
+w: بِدَانْ = bil (دانستن fiilinin emri); أَرْشَدَكَ = seni doğru yola iletsin; اِینْ = bu; مُخْتَصَرِی = bir muhtasar, kısa kitap; مَضْبُوطْ = iyi derlenmiş, sağlam
+k: Farsça «بِدَانْ» (bil) ile «کِه» (ki) arasına Arapça bir dua girmiştir: «أَرْشَدَكَ اللَّهُ تَعَالَى». Müellif ders vermeden önce talebesine dua eder. Fiil mâzî kalıbındadır ama mânâsı dilektir: “iletsin.” Hâşiye bunun inceliğini söyler: dilek mâzî ile söylenince sanki kabul edilmiş gibi olur, bunda hayra yorma vardır (eski Farsça hâşiye). Türkçedeki “Allah razı oldu” değil “razı olsun” farkı gibi, mâzî fiile dua yerinde gelecek mânâsı verilir.
+k: **Nahiv** lugatte “yol, yön, benzer” demektir. İlim olarak, kelimelerin sonunun değişip değişmemesini, yani **i‘râb** ve **binâ** hâllerini bildiren kaideler topluluğudur (eski Farsça hâşiye). Sarf kelimenin içine bakar: «ضَرَبَ» nasıl «ضَارِب» olur? Nahiv kelimenin sonuna ve cümledeki yerine bakar: niçin «زَيْدٌ», niçin «زَيْدًا»?
+k: **Muhtasar**, az sözle çok mânâ veren kitaptır. Sözün azlığı mânânın azlığı değildir. Bu yüzden böyle bir kitap hızla okunup geçilmez; her cümlesinin üzerinde durulur.
+p: کِه مُبْتَدِی رَا بَعْدْ اَزْ حِفْظِ مُفْرَدَاتِ لُغَتْ وَ مَعْرِفَتِ اِشْتِقَاقْ وَ ضَبْطِ مُهِمَّاتِ تَصْرِیفْ بِآسَانِی بِکَیْفِیَّتِ تَرْکِیبِ عَرَبِی رَاهْ نُمَایَدْ، وَ بِزُودِی مَعْرِفَتِ اِعْرَابْ وَ بِنَا وَ سَوَادِ خْوَانْدَنْ تَوَانَائِی دِهَدْ بِتَوْفِيقِ اللَّهِ تَعَالَى وَعَوْنِهِ.
+t: Öyle bir kitap ki, lugat kelimelerini ezberledikten, iştikakı öğrendikten ve sarfın önemli konularını zaptettikten sonra, yeni başlayana Arapça terkibin nasıl kurulduğunu kolayca gösterir; i‘râbı ve binâyı tanıma ile metin okuma gücünü çabucak kazandırır. Bu, yüce Allah’ın muvaffak kılması ve yardımıyladır.
+w: مُبْتَدِی = yeni başlayan; اِشْتِقَاقْ = kelimeyi kelimeden türetme; تَصْرِیفْ = sarf ilmi; بِآسَانِی = kolaylıkla; رَاهْ نُمَایَدْ = yol gösterir; سَوَادِ خْوَانْدَنْ = okuma melekesi; تَوَانَائِی دِهَدْ = güç verir
+k: Müellif nahve başlamanın üç şartını sayar: kelime ezberi, iştikak bilgisi, sarfın esasları. Bunların sırası rastgele değildir. Kelime tuğladır, sarf tuğlayı kalıba döker, nahiv duvarı örer. Tuğlası olmayan duvar öremez. Ders-i Nizâmî’de Nahv-i Mîr’den önce Mîzânü’s-sarf ve Münşaib’in okunması bu cümlenin uygulamasıdır; bizdeki Emsile, Bina, Maksûd sırası da aynı işi görür.
+k: Kitabın vaadi de üçtür: terkibin nasıl kurulduğunu göstermek, i‘râb ile binâyı ayırt ettirmek, harekesiz metni okuyabilme gücü vermek. **Terkîb** burada kelimeleri birbirine bağlayıp cümle kurmaktır. Alt kıta medreselerinde “terkib yapmak”, bizdeki “i‘râb yapmak”ın karşılığıdır.
+k: «سَوَاد» lugatte “karalık” demektir. Kâğıttaki siyah yazıya, oradan yazıyı sökebilme melekesine isim olmuştur. Hâşiye onu “okuma ve kitaptan nakletme melekesi” diye açıklar. “Kolayca” ve “çabucak” kelimeleri de başlayanın gözü korkmasın diye seçilmiştir (eski Farsça hâşiye).
+dk: “Kolayca” sözü “emeksiz” demek değildir. Müellif kolaylığı üç şarta bağlamıştır. Nahivde takılan talebenin derdi çoğu zaman nahiv değil, ezberlenmemiş kelime ve çekimdir.
+hd: bukhari | يسروا ولا تعسروا | “Kolaylaştırın, zorlaştırmayın.” Müellifin başlayana “kolayca” ve “çabucak” demesi bu edebe uygundur. İki fiil de cümle çeşitlerini görünce tanıyacağın kalıplardır: ilki emir, ikincisi nehiy.
+p: فَصْل: بِدَانْکِه لَفْظِ مُسْتَعْمَلْ دَرْ سُخَنِ عَرَبْ بَرْ دُو قِسْم اَسْت: مُفْرَدْ وَ مُرَکَّبْ.
+t: Fasıl: Bil ki Arap dilinde kullanılan lafız iki kısımdır: müfred ve mürekkeb.
+w: بِدَانْکِه = bil ki; سُخَنِ عَرَبْ = Arap sözü, Arap dili; مُسْتَعْمَلْ = kullanılan; بَرْ دُو قِسْم = iki kısım üzere
+k: **Lafız** lugatte “atmak” demektir. Molla Câmî “Hurmayı yedim, çekirdeğini attım” sözünü misal verir; insanın ağzından çıkan ses de dışarı atılmış gibidir. Istılahta insanın telaffuz ettiği şeydir (Molla Câmî).
+k: **Müsta‘mel** kaydı, mânâsı olmayan sesleri dışarıda bırakır. Molla Câmî’nin misali «دَيْز»dir: harfleri ters çevrilmiş «زَيْد». Böyle bir ses de lafızdır, ama kullanılmaz; nahivci onunla uğraşmaz. Nahivci dilde yaşayan kelimeyle ilgilenir.
+k: Bu taksim kitabın temelidir. Elindeki şey tek kelime mi, yoksa birleşik mi? Tek kelime ise “hangi türden?”, birleşik ise “tam bir söz mü, eksik mi?” diye sorarsın. İlk üç ders bu iki soruyu cevaplar.
+p: مُفْرَدْ لَفْظِی بَاشَدْ تَنْهَا کِه دَلَالَتْ کُنَدْ بَرْ یَکْ مَعْنِی، وَ آنْ رَا کَلِمَه گُویَنْد
+t: Müfred, tek başına olan ve bir mânâya delâlet eden lafızdır. Ona kelime derler.
+w: تَنْهَا = yalnız, tek başına; دَلَالَتْ کُنَدْ = delâlet eder, gösterir; یَکْ = bir; گُویَنْد = derler
+k: “Bir mânâ”dan maksat, lafzın parçasının mânânın parçasını göstermemesidir (eski Farsça hâşiye). «زَيْد»in «زَ»si Zeyd’in bir parçasını göstermez; öyleyse kelimedir. «غُلَامُ زَيْدٍ»de ise birinci parça hizmetçiyi, ikinci parça Zeyd’i gösterir; öyleyse mürekkebdir.
+k: Müellif aynı tarifi Ta‘rîfât’ında Arapça olarak şöyle verir: “Kelime, müfred bir mânâ için konmuş lafızdır.” Kâfiye’nin ilk cümlesi de budur.
+k: “Yalnız” kaydına niçin gerek duyuldu? Bir adamın adı «عَبْدُ اللَّهِ» olsun. Artık bir kişiyi gösterir, mânâ tektir; ama kelimenin iki parçası da ayrı ayrı i‘râb alır. “Yalnız” kaydı bunu dışarıda bırakır (eski Farsça hâşiye).
+dk: Müfred kelimesi nahivde üç ayrı yerde, üç ayrı şeyin karşıtı olarak kullanılır: burada mürekkebin, onuncu derste tesniye ve cem‘in, münâdâ ve «لَا» bahsinde ise muzâfın karşıtıdır. Metinde “müfred” görünce önce “neye karşı?” diye sor.
+p: وَ کَلِمَه بَرْ سِه قِسْم اَسْت: اِسْم چُونْ رَجُلٌ، وَ فِعْل چُونْ ضَرَبَ، وَ حَرْف چُونْ هَلْ، چُنَانْکِه دَرْ تَصْرِیفْ مَعْلُومْ شُدَه اَسْت.
+t: Kelime üç kısımdır: «رَجُلٌ» (adam) gibi isim, «ضَرَبَ» (vurdu) gibi fiil, «هَلْ» (mi) gibi harf. Sarfta bilinmişti.
+w: سِه = üç; چُونْ = gibi; چُنَانْکِه = nitekim; مَعْلُومْ شُدَه اَسْت = bilinmiştir, öğrenilmiştir
+k: Bu üçlü bölmeyi akılla da bulabilirsin. Bir kelime mânâsını ya kendi başına gösterir ya da göstermez. Göstermiyorsa **harf**tir. Gösteriyorsa ya üç zamandan birine bağlıdır ya değildir. Bağlıysa **fiil**, değilse **isim**dir (Molla Câmî, İbn Akīl). Dördüncü bir ihtimal kalmaz.
+k: Harfin “kendi başına mânâ göstermemesi” ne demek? «مِنْ» (-den) kelimesini tek başına söylersen dinleyen bir şey anlamaz. “Basra’dan Kûfe’ye” dersen «مِنْ» başlangıcı, «إِلَى» sonu gösterir. Mânâsı başka kelimeye yaslanınca ortaya çıkar (Molla Câmî).
+k: Adlar da mânâlıdır. **İsim**, “yükseklik” mânâsındaki «سُمُوّ»dandır; çünkü tek başına isimlerle cümle kurulabildiği için iki kardeşinden yüksektir. Kimi de onu “alâmet” mânâsındaki «وَسْم»den sayar. **Harf** lugatte “kenar”dır; cümlenin iki temel direğinden biri olamaz, kenarda durur (Molla Câmî).
+kd: Zaman kaydındaki incelik: “dün” ve “yarın” isimdir, çünkü zaman onların kendisidir; fiilde ise bir iş vardır ve zaman o işe bitişiktir. «أَمْسِ» isim, «ضَرَبَ» fiildir.
+or: 9:108 | فيه رجال | Bir harf, iki isim: «فِي» harf-i cerdir. «ـهِ» zamiri de isimdir. «رِجَالٌ» muahhar mübtedadır, damme ile merfû‘dur; «فِيهِ» öne geçmiş haberdir.
+tb: Kelimenin üç kısmı
+| Kısım | Mânâsını kendisi gösterir mi? | Zamana bağlı mı? | Misal |
+| İsim | Evet | Hayır | رَجُلٌ، عِلْمٌ، أَمْسِ |
+| Fiil | Evet | Evet | ضَرَبَ، يَضْرِبُ، اِضْرِبْ |
+| Harf | Hayır | Hayır | هَلْ، مِنْ، لَمْ |
+p: اَمَّا مُرَکَّبْ لَفْظِی بَاشَدْ کِه اَزْ دُو کَلِمَه یَا بِیشْتَرْ حَاصِلْ شُدَه بَاشَدْ. وَ مُرَکَّبْ بَرْ دُو گُونَه اَسْت: مُفِیدْ وَ غَیْرِ مُفِیدْ.
+t: Mürekkeb ise iki veya daha çok kelimeden meydana gelen lafızdır. Mürekkeb iki türlüdür: müfîd ve gayr-i müfîd.
+w: اَزْ = -den; بِیشْتَرْ = daha çok; حَاصِلْ شُدَه بَاشَدْ = meydana gelmiş olur; گُونَه = tür, çeşit; مُفِیدْ = fayda veren, tam söz
+k: Kelimeleri yan yana koymak her zaman söz etmez. “Alî’nin kitabı” iki kelimedir ama dinleyen “Eee, ne olmuş?” der. “Alî geldi” de iki kelimedir ve söz tamamdır. Müellif bu farkı müfîd ve gayr-i müfîd diye adlandırır.
+k: Ta‘rîfât’ta aynı ayrım “mürekkeb-i tâm” ve “mürekkeb-i gayr-i tâm” adıyla geçer. Orada mürekkeb beşe ayrılmıştır: isnâdî, izâfî, ta‘dâdî, mezcî ve savtî (Cürcânî, Ta‘rîfât). Bu kitap başlayanlar için sayıyı azaltır; eksik mürekkebden yalnız üçünü anlatacaktır.
+p: مُفِیدْ آنْ اَسْت کِه چُونْ قَائِلْ بَرْ آنْ سُکُوتْ کُنَدْ سَامِعْ رَا خَبَرِی یَا طَلَبِی مَعْلُومْ شَوَدْ، وَ آنْ رَا جُمْلَه گُویَنْد وَ کَلَامْ نِیزْ. پَسْ جُمْلَه بَرْ دُو قِسْم اَسْت: خَبَرِیَّه وَ اِنْشَائِیَّه.
+t: Müfîd, söyleyen o sözde susunca dinleyenin bir haber veya bir istek öğrendiği mürekkebdir. Ona cümle derler, kelâm da derler. Öyleyse cümle iki kısımdır: haberiyye ve inşâiyye.
+w: قَائِلْ = söyleyen; سَامِعْ = dinleyen; سُکُوتْ کُنَدْ = susar; طَلَبِی = bir istek; نِیزْ = da, de; پَسْ = öyleyse
+k: Ölçü çok pratiktir: söyle, sus, dinleyenin yüzüne bak. Bir haber aldı veya kendisinden bir şey istendiğini anladıysa söz tamamdır. İbn Akīl de aynı ölçüyü kullanır: “üzerinde susulması güzel olan fayda.”
+k: «إِنْ قَامَ زَيْدٌ» (Zeyd kalkarsa…) üç kelimedir, ama susarsan dinleyen gerisini bekler; kelâm değildir. «زَيْدٌ قَائِمٌ» iki kelimedir ve kelâmdır (İbn Akīl). Demek ki ölçü kelime sayısı değil, faydadır.
+k: “Haber veya istek” sözü iki kısmı da içinde taşır: haber verirse **haberiyye**, istek bildirirse **inşâiyye**. Müellif tarifi öyle kurmuştur ki sonraki dersin kapısı kendiliğinden açılır.
+kd: Müellif burada cümle ile kelâmı bir sayar. Zemahşerî de böyle düşünür. Kimileri kelâmı daha dar tutar: maksadı kendisi olan söz (Molla Câmî). Müellifin Ta‘rîfât’ındaki görüşü de ikincisine yakındır: orada cümle kelâmdan daha geneldir, çünkü «إِنْ يُكْرِمْنِي» cevabı gelene kadar fayda vermese de cümledir.
+or: 112:1 | هو الله أحد | «هُوَ» birinci mübteda; «اللَّهُ» ikinci mübteda, «أَحَدٌ» onun haberi; ikisi birlikte «هُوَ»nin haberidir. Hepsi mahallen veya lafzen merfû‘dur. Söz bir haber verir ve üzerinde susulur; cümle-i müfîdedir.
+oz: Lafız ikiye ayrılır: müfred (kelime) ve mürekkeb.
+oz: Kelime üçtür: isim, fiil, harf. Ölçü iki sorudur: mânâsını kendisi gösterir mi, zamana bağlı mı?
+oz: Mürekkeb-i müfîd, üzerinde susulunca bir haber veya istek bildiren sözdür; adı cümle ve kelâmdır.
+oz: Nahve başlamanın üç şartı vardır: kelime ezberi, iştikak, sarfın esasları.
+al: Şunları müfred ve mürekkeb diye ayır: «كِتَابٌ», «كِتَابُ زَيْدٍ», «قَامَ», «قَامَ زَيْدٌ», «هَلْ». | Müfred: «كِتَابٌ» (isim), «قَامَ» (fiil), «هَلْ» (harf). Mürekkeb: «كِتَابُ زَيْدٍ» gayr-i müfîd, «قَامَ زَيْدٌ» müfîddir.
+al: «إِلَى» niçin isim değildir? İki sorulu ölçüyle göster. | Tek başına söylenince mânâsı anlaşılmaz, “neye kadar?” diye sorulur. Mânâsını kendisi göstermediği için harftir; zaman sorusuna sıra gelmez.
+al: «إِذَا جَاءَ زَيْدٌ» sözü üç kelimedir. Cümle-i müfîde midir? | Hayır. “Zeyd gelince…” deyip susarsan dinleyen gerisini bekler. Cevabı söylenirse söz tamamlanır.
+al: Müellifin üç şartından sende hangisi eksik? Bir haftalık plan yaz. | Cevap sana göredir. Bir örnek: her gün on kelime ve bir fiilin mâzî çekimi; hafta sonunda yetmiş kelimeyi ve yedi çekimi yazarak tekrar.
+s: Nahv-i Mîr’in müellifi kimdir? | Seyyid Şerîf el-Cürcânî | Abdülkāhir el-Cürcânî | İbn Hâcib | Sa‘deddîn et-Teftâzânî || Avâmil’in müellifi olan Abdülkāhir başka bir Cürcânlıdır ve üç asırdan fazla önce yaşamıştır.
+s: Müellif nahivden önce hangilerini şart koşar? | Kelime ezberi, iştikak ve sarf | Mantık, belâgat ve aruz | Tefsir, hadis ve fıkıh | Hat, imlâ ve kıraat || Metinde lugat müfredâtı, iştikak ve tasrîf sayılır.
+s: “Tek başına olan ve bir mânâya delâlet eden lafız” neyin tarifidir? | Müfredin | Mürekkebin | Cümlenin | Kelâmın || Ona kelime de denir.
+s: «أَمْسِ» (dün) niçin fiil değildir? | Zaman ona bitişik değil, mânâsının kendisidir | Mânâsını başka kelime olmadan göstermez | Üç harften az olduğu için | Sonu hep esreli olduğu için || Fiilde bir iş ve ona bitişen bir zaman bulunur.
+s: Bir sözün müfîd olduğu nasıl anlaşılır? | Söyleyen susunca haber veya istek öğrenilir | En az üç kelimeden kurulmuştur | İçinde mutlaka bir harf bulunur | Kelimelerin hepsi merfû‘dur || Ölçü sayı değil faydadır.
+s: Hangisi gayr-i müfîd mürekkebdir? | غُلَامُ زَيْدٍ | زَيْدٌ عَالِمٌ | ضَرَبَ زَيْدٌ | اِضْرِبْ || Dinleyen “Zeyd’in hizmetçisi ne yapmış?” diye bekler.
+## الجملة الخبرية والإنشائية | Haber cümlesi ve inşâ cümlesi
+g: Geçen derste cümlenin iki kısım olduğunu öğrendin. Bu derste önce haber cümlesini kurarız: isim cümlesi, fiil cümlesi, **müsned** ve **müsnedün ileyh**. Bunlar nahvin iki direğidir; hangi kitaba geçersen geç karşına çıkar. Sonra inşâ cümlesinin on çeşidini görürüz. Bu on çeşit ilerideki bâbların da fihristidir: temennî ve terecci «إِنَّ» bahsinde, nidâ harfler bahsinde, taaccüb fiiller bahsinde yeniden gelecektir.
+p: فَصْل: بِدَانْکِه جُمْلَۀ خَبَرِیَّه آنْ اَسْت کِه قَائِلَشْ رَا بِصِدْقْ وَ کِذْبْ صِفَتْ تَوَانْ کَرْد، وَ آنْ بَرْ دُو نَوْع اَسْت
+t: Fasıl: Bil ki cümle-i haberiyye, söyleyeni doğrulukla ve yalanla nitelenebilen cümledir. O iki çeşittir.
+w: قَائِلَشْ = onu söyleyen; صِدْقْ = doğruluk; کِذْبْ = yalan; صِفَتْ تَوَانْ کَرْد = nitelenebilir; نَوْع = çeşit
+k: “Zeyd geldi” diyene “Doğru söyledin” veya “Yanılıyorsun” diyebilirsin. Söz dışarıdaki bir olaya bakar, ya ona uyar ya uymaz. Haber cümlesinin ölçüsü budur.
+k: Farsça «قَائِلَشْ»in sonundaki «شْ» “onun” demektir. Bu ek kitapta sürekli geçer: «اَوَّلَشْ» (onun ilki), «آخِرَشْ» (onun sonu), «رَفْعَشْ» (onun ref‘i). Onu tanırsan Farsça cümlelerin yarısı çözülür.
+k: Peki Allah’ın sözünde ve peygamberin haberinde yalan ihtimali olur mu? Hâşiye cevaplar: Tarifte yalnız cümlenin kuruluşuna, mübteda ile haberin bağına bakılır; söyleyenin kim olduğuna bakılmaz. «قُلْ هُوَ اللَّهُ أَحَدٌ» kuruluş bakımından haber cümlesidir. Yalan ihtimalinin bulunmayışı, söyleyenin doğruluğundan gelir (eski Farsça hâşiye).
+dk: “Haber cümlesi” ile “mübtedanın haberi” ayrı şeylerdir. Birincisi bütün cümlenin adıdır ve inşâ cümlesinin karşıtıdır. İkincisi isim cümlesinin ikinci parçasıdır.
+p: اَوَّلْ: آنْکِه جُزْءِ اَوَّلَشْ اِسْم بَاشَدْ، وَ آنْ رَا جُمْلَۀ اِسْمِیَّه گُویَنْد، چُونْ: زَيْدٌ عَالِمٌ یَعْنِی زَیْد دَانَاسْت، جُزْءِ اَوَّلَشْ مُسْنَدٌ اِلَیْه اَسْت، وَ آنْ رَا مُبْتَدَا گُویَنْد، وَ جُزْءِ دُوُمْ مُسْنَدْ اَسْت، وَ آنْ رَا خَبَرْ گُویَنْد.
+t: Birincisi: İlk parçası isim olandır; ona cümle-i ismiyye derler. «زَيْدٌ عَالِمٌ» gibi, yani “Zeyd bilgilidir.” İlk parçası müsnedün ileyhtir, ona mübteda derler. İkinci parçası müsneddir, ona haber derler.
+w: جُزْءِ اَوَّلَشْ = onun ilk parçası; دَانَاسْت = bilgilidir; مُسْنَدٌ اِلَیْه = kendisine isnat edilen; مُسْنَدْ = isnat edilen; دُوُمْ = ikinci
+k: **İsnâd** lugatte “dayamak”tır. Duvara merdiven dayar gibi, bir hükmü bir isme dayarsın. «زَيْدٌ عَالِمٌ»de “bilgili” hükmü Zeyd’e dayanmıştır. Dayanan (hüküm) **müsned**, kendisine dayanılan (Zeyd) **müsnedün ileyh**tir. Türkçedeki yüklem ve özneye benzer.
+k: Aynı kelimenin iki adı vardır. “Müsnedün ileyh” genel addır, isim ve fiil cümlesinde ortaktır. “Mübteda” yalnız isim cümlesindeki adıdır. Bir kimseye evde “baba”, işte “müdür” denmesi gibi; kişi birdir, bakılan yer başkadır.
+k: Arapçada “-dir” karşılığı kelime yoktur; Farsça tercümede müellif «اَسْت» eklemiştir. Türkçeye çevirirken sen de “-dir”i kendin koyarsın. İki merfû‘ ismin yan yana gelişi bu bağı gösterir.
+or: 48:29 | محمد رسول الله | «مُحَمَّدٌ» mübteda, damme ile merfû‘. «رَسُولُ» haber, damme ile merfû‘ ve muzâf. «اللَّهِ» muzâfun ileyh, kesre ile mecrûr. İlk parça isim olduğu için cümle ismiyyedir.
+hd: bukhari | إنما الأعمال بالنيات | “Ameller ancak niyetlere göredir.” «الْأَعْمَالُ» mübteda, «بِالنِّيَّاتِ» haber yerindedir; isim cümlesidir. Başındaki «إِنَّمَا» “ancak” mânâsı katar.
+p: دُوُمْ آنْکِه جُزْءِ اَوَّلَشْ فِعْل بَاشَدْ، وَ آنْ رَا جُمْلَۀ فِعْلِیَّه گُویَنْد، چُونْ: ضَرَبَ زَيْدٌ بِزَدْ زَیْد، جُزْءِ اَوَّلَشْ مُسْنَدْ اَسْت، وَ آنْ رَا فِعْل گُویَنْد، وَ جُزْءِ دُوُمْ مُسْنَدٌ اِلَیْه اَسْت، وَ آنْ رَا فَاعِلْ گُویَنْد
+t: İkincisi: İlk parçası fiil olandır; ona cümle-i fiiliyye derler. «ضَرَبَ زَيْدٌ» gibi: “Zeyd vurdu.” İlk parçası müsneddir, ona fiil derler. İkinci parçası müsnedün ileyhtir, ona fâil derler.
+w: بِزَدْ = vurdu; فَاعِلْ = işi yapan, özne; آنْکِه = o ki
+k: İki cümleyi yan yana koyunca sıranın ters olduğunu görürsün. İsim cümlesinde önce müsnedün ileyh, sonra müsned gelir. Fiil cümlesinde önce müsned (fiil), sonra müsnedün ileyh (fâil) gelir. Türkçede yüklem hep sonda durduğu için bu ikinci sıraya alışmak biraz zaman ister.
+k: «زَيْدٌ ضَرَبَ» dersen “Zeyd vurdu” mânâsı değişmez gibi görünür, ama cümle artık ismiyyedir. «زَيْدٌ» mübteda, «ضَرَبَ» ise içindeki gizli «هُوَ» fâiliyle birlikte haberdir. Çünkü ölçü ilk parçadır.
+k: Molla Câmî, cümlenin niçin yalnız bu iki şekilde kurulabildiğini hesapla gösterir. Üç kelime türünden altı ikili çıkar: isim-isim, fiil-fiil, harf-harf, isim-fiil, isim-harf, fiil-harf. Söz için hem müsned hem müsnedün ileyh gerekir. Bu ikisini yalnız isim-isim ve isim-fiil verebilir; ötekilerde direklerden biri eksik kalır (Molla Câmî).
+kd: «يَا زَيْدُ» harf ile isimden kurulmuş gibidir, ama tam bir sözdür. Bu, kaideyi bozmaz: «يَا» burada “çağırıyorum” fiilinin yerini tutar; cümle fiil ile isimden kurulmuş sayılır (Molla Câmî).
+dk: Bu misal ile “müsneddir, ona fiil derler” kısmı elimizdeki Karaçi baskısında düşmüştür; Lahor baskısından tamamladık. Kendi nüshanda göremezsen sebebi budur.
+or: 2:7 | ختم الله على قلوبهم | «خَتَمَ» mâzî fiil, feth üzere mebnîdir ve müsneddir. «اللَّهُ» fâildir, damme ile merfû‘dur ve müsnedün ileyhtir. «عَلَى قُلُوبِهِمْ» câr ve mecrûrdur, fiile bağlıdır. Cümle fiille başladığı için fiiliyyedir.
+tb: İki haber cümlesi
+| | Cümle-i ismiyye | Cümle-i fiiliyye |
+| Misal | زَيْدٌ عَالِمٌ | ضَرَبَ زَيْدٌ |
+| Birinci parça | Müsnedün ileyh: mübteda | Müsned: fiil |
+| İkinci parça | Müsned: haber | Müsnedün ileyh: fâil |
+| İsimlerin i‘râbı | İkisi de merfû‘ | Fâil merfû‘ |
+p: وَ بِدَانْکِه مُسْنَدْ حُکْم اَسْت وَ مُسْنَدٌ اِلَیْه آنْچِه بَرْ اُو حُکْم کُنَنْد، وَ اِسْم مُسْنَدْ وَ مُسْنَدٌ اِلَیْه تَوَانَدْ بُودْ، وَ فِعْل مُسْنَدْ بَاشَدْ وَ مُسْنَدٌ اِلَیْه نَتَوَانَدْ بُودْ، وَ حَرْف نَه مُسْنَدْ بَاشَدْ وَ نَه مُسْنَدٌ اِلَیْه.
+t: Bil ki müsned hükümdür; müsnedün ileyh, hakkında hüküm verilen şeydir. İsim, müsned de müsnedün ileyh de olabilir. Fiil müsned olur, müsnedün ileyh olamaz. Harf ise ne müsned olur ne de müsnedün ileyh.
+w: آنْچِه = o şey ki; بَرْ اُو = onun üzerine, onun hakkında; تَوَانَدْ بُودْ = olabilir; نَتَوَانَدْ بُودْ = olamaz; نَه = ne, değil
+k: Müellif üç kelime türünü sıraya koyar. İsim iki işi de görür; bu yüzden tek başına isimlerle cümle kurulur. Fiil yalnız hüküm olur. Harf hiçbiri olamaz; işi başkalarını birbirine bağlamaktır.
+k: Fiil niçin müsnedün ileyh olamaz? Fiil zaten bir hükümdür: “vurdu” derken bir şeyi birine isnat edersin. Hükmün hakkında ayrıca hüküm verilmez; hüküm verilecekse önce isme çevrilir. “Vurdu kötüdür” denmez, “Vurmak kötüdür” denir.
+k: Harf niçin ikisi de olamaz? Mânâsı kendi başına tam değildir. Tam olmayan şey ne hüküm olabilir ne de hakkında hüküm verilebilir (eski Farsça hâşiye).
+kd: Bazı sözlerde fiil müsnedün ileyh gibi görünür. O zaman fiil masdara çevrilerek anlaşılır. Arap atasözündeki «تَسْمَعُ بِالْمُعَيْدِيِّ خَيْرٌ مِنْ أَنْ تَرَاهُ» sözünde «تَسْمَعُ» “işitmen” demektir (eski Farsça hâşiye).
+or: 2:6 | سواء عليهم أأنذرتهم | Hâşiyenin misali: «أَأَنْذَرْتَهُمْ» fiildir ama “uyarman” diye anlaşılır. Mânâ şudur: “Onları uyarman ile uyarmaman onlar için birdir.” Bu izahta «سَوَاءٌ» haber, tevil edilen masdar mübtedadır.
+tb: Hangi kelime ne olabilir?
+| Kelime | Müsned | Müsnedün ileyh |
+| İsim | Olur: زَيْدٌ عَالِمٌ | Olur: زَيْدٌ عَالِمٌ |
+| Fiil | Olur: ضَرَبَ زَيْدٌ | Olmaz |
+| Harf | Olmaz | Olmaz |
+p: بِدَانْکِه جُمْلَۀ اِنْشَائِیَّه آنْ اَسْت کِه قَائِلَشْ رَا بِصِدْقْ وَ کِذْبْ صِفَتْ نَتَوَانْ کَرْد، وَ آنْ بَرْ چَنْدْ قِسْم اَسْت
+t: Bil ki cümle-i inşâiyye, söyleyeni doğrulukla ve yalanla nitelenemeyen cümledir. O birkaç kısımdır.
+w: اِنْشَائِیَّه = inşâ cümlesi, ortaya koyma bildiren; نَتَوَانْ کَرْد = yapılamaz; چَنْدْ = birkaç
+k: **İnşâ** lugatte “meydana getirmek”tir. Birine “Otur!” dersen “Yalan söylüyorsun” diyemez. Çünkü sen dışarıda olan bir şeyi anlatmadın, sözünle bir istek ortaya koydun. Müellif Ta‘rîfât’ta bunu şöyle anlatır: inşâ, dışarıda uyacağı veya uymayacağı bir karşılığı bulunmayan sözdür.
+k: Tariflerin birbirinin aynası olduğuna dikkat et: birinde «تَوَانْ کَرْد» (yapılabilir), ötekinde «نَتَوَانْ کَرْد» (yapılamaz). Farsçada başa gelen «نَه» harfi mânâyı olumsuz yapar.
+k: Her inşâ cümlesi de ya isim ya fiil cümlesi olarak kurulur. «اِضْرِبْ» fiil cümlesidir, «لَيْتَ زَيْدًا حَاضِرٌ» isim cümlesidir. Başta harf bulunması onu “harf cümlesi” yapmaz; “ilk parça”dan maksat müsned veya müsnedün ileyh olan parçadır (eski Farsça hâşiye).
+p: اَمْر چُونْ: اِضْرِبْ، وَ نَهْی چُونْ: لَا تَضْرِبْ، وَ اِسْتِفْهَامْ چُونْ: هَلْ ضَرَبَ زَيْدٌ
+t: Emir, «اِضْرِبْ» (vur) gibi. Nehiy, «لَا تَضْرِبْ» (vurma) gibi. İstifhâm (soru), «هَلْ ضَرَبَ زَيْدٌ» (Zeyd vurdu mu?) gibi.
+w: اَمْر = buyurma; نَهْی = yasaklama; اِسْتِفْهَامْ = soru, anlamak isteme; هَلْ = mi, mı
+k: Üçünde de istek vardır. Emirde bir işin yapılmasını, nehiyde yapılmamasını, istifhâmda ise bilinmeyen bir şeyin bildirilmesini istersin. «اِسْتِفْهَام» kelimesi zaten “anlamayı istemek”tir; başındaki «اِسْتَ» istek mânâsı verir.
+k: Soru niçin inşâdır? “Zeyd vurdu mu?” diyene “Doğru” veya “Yalan” denmez, “Evet” veya “Hayır” denir. Cevap haber cümlesidir, sorunun kendisi değildir.
+or: 2:43 | واركعوا مع الراكعين | “Rükû edenlerle birlikte rükû edin.” «اِرْكَعُوا» emir fiilidir, nûnun hazfı üzere mebnîdir; vâv fâilidir. «مَعَ» zarftır, fetha ile mansûb ve muzâftır; «الرَّاكِعِينَ» muzâfun ileyh, yâ ile mecrûrdur. Cümle emir olduğu için inşâiyyedir.
+or: 49:12 | ولا تجسسوا | «لَا» nehiy harfidir, «تَجَسَّسُوا» onunla meczûmdur; cezm alâmeti nûnun düşmesidir. Vâv fâildir.
+or: 55:60 | هل جزاء الإحسان إلا الإحسان | «هَلْ» istifhâm harfidir. «جَزَاءُ» mübteda ve muzâf, «الْإِحْسَانِ» muzâfun ileyh, «إِلَّا» istisnâ harfi, sondaki «الْإِحْسَانُ» haberdir ve merfû‘dur. Sorunun kalıbı burada “iyiliğin karşılığı yalnız iyiliktir” mânâsı taşır.
+p: وَ تَمَنِّی چُونْ: لَيْتَ زَيْدًا حَاضِرٌ، وَ تَرَجِّی چُونْ: لَعَلَّ عَمْرًا غَائِبٌ
+t: Temennî, «لَيْتَ زَيْدًا حَاضِرٌ» (Keşke Zeyd burada olsaydı) gibi. Terecci, «لَعَلَّ عَمْرًا غَائِبٌ» (Belki Amr yoktur) gibi.
+w: تَمَنِّی = “keşke” diye dileme; لَيْتَ = keşke; تَرَجِّی = umma; لَعَلَّ = umulur ki, belki
+k: İki kelime de bir şeyi gönülden geçirmektir, fakat aralarında fark vardır. Temennî, olmayacak şey için de kullanılır: “Keşke gençlik bir gün geri gelse.” Terecci ise yalnız olabilecek şeyde kullanılır; “Umarım gençlik geri gelir” denmez.
+k: Harekelere bak: «زَيْدًا» mansûb, «حَاضِرٌ» merfû‘. «لَيْتَ» ve «لَعَلَّ», «إِنَّ»nin kardeşleridir; ismini nasb, haberini ref‘ eder. Sebebi birinci bâbda, “fiile benzeyen harfler”de anlatılacaktır. Şimdilik gözün alışsın.
+or: 78:40 | يا ليتني كنت ترابا | «لَيْتَ» temennî harfi, «نِي»deki yâ onun ismidir ve mahallen mansûbdur. «كُنْتُ تُرَابًا» cümlesi haberidir. Kâfirin olmayacak bir şeyi istemesi temennîdir.
+or: 65:1 | لعل الله يحدث بعد ذلك | «لَعَلَّ» terecci harfi, «اللَّهَ» ismidir ve fetha ile mansûbdur. «يُحْدِثُ» fiili fâiliyle birlikte haberdir. Olması mümkün bir şeyin umulması tereccidir.
+p: وَ عُقُودْ چُونْ: بِعْتُ وَاشْتَرَيْتُ، وَ نِدَا چُونْ: يَا اللَّهُ، وَ عَرْض چُونْ: أَلَا تَنْزِلُ بِنَا فَتُصِيبَ خَيْرًا
+t: Akitler, «بِعْتُ» (sattım) ve «اِشْتَرَيْتُ» (satın aldım) gibi. Nidâ (seslenme), «يَا اللَّهُ» gibi. Arz (nazikçe teklif), «أَلَا تَنْزِلُ بِنَا فَتُصِيبَ خَيْرًا» (Bize inmez misin, hayır bulursun) gibi.
+w: عُقُودْ = akitler, sözleşmeler; نِدَا = seslenme; عَرْض = nazikçe teklif etme; تَنْزِلُ = inersin, konaklarsın; تُصِيبَ = bulursun, elde edersin
+k: Akit sözleri kitabın en ince misalidir. «بِعْتُ» mâzî fiildir, “sattım” diye haber verir. Pazarda el sıkışırken “Sattım” diyen kişi ise geçmişte olmuş bir şeyi anlatmaz; satışı o sözle yapar. Müşteri ona “Yalan söylüyorsun” diyemez. Aynı kişi akşam evinde “Atı sattım” derse bu sefer haberdir (eski Farsça hâşiye). Demek ki kalıp aynı, kullanım başkadır.
+k: Bunun fıkıhta ağırlığı vardır: alışverişte “sattım, aldım”, nikâhta “evlendim, kabul ettim” sözleri mâzî kalıbıyla söylenir ve akit o sözle kurulur. Nahivde öğrendiğin küçük bir ayrım orada bir hükmün dayanağı olur.
+k: **Arz**, bir şeyi incitmeden, isteyerek teklif etmektir. «أَلَا» harfi hemze ile «لَا»dan kurulmuş gibi görünür, ama burada maksat olumsuz soru değil davettir. Türkçede “Buyurmaz mısınız?” derken de cevap beklemeyiz, davet ederiz. Hâşiye arzı temennîye yakın sayar; insan ancak istediği şeyi teklif eder (eski Farsça hâşiye).
+k: «فَتُصِيبَ» niçin fethalı? Arz, emir, nehiy gibi sözlerden sonra gelen fâdan sonra gizli bir «أَنْ» bulunur ve muzâriyi nasbeder. Kitabın ikinci yarısında, muzâriyi nasbeden harflerde bu fâ ayrıca anlatılır.
+or: 2:35 | يا آدم اسكن | «يَا» nidâ harfidir. «آدَمُ» münâdâ müfred ma‘rifedir, damme üzere mebnîdir ve mahallen mansûbdur. Arkasından gelen «اُسْكُنْ» emirdir; iki inşâ yan yana gelmiştir.
+or: 24:22 | ألا تحبون أن يغفر الله لكم | «أَلَا» arz harfidir: “Allah’ın sizi bağışlamasını istemez misiniz?” «تُحِبُّونَ» nûnun sübûtuyla merfû‘dur. «أَنْ يَغْفِرَ» “bağışlamasını” mânâsında masdar tevilinde mef‘ûldür, «يَغْفِرَ» fetha ile mansûbdur.
+p: وَ قَسَمْ چُونْ: وَاللَّهِ لَأَضْرِبَنَّ زَيْدًا، وَ تَعَجُّبْ چُونْ: مَا أَحْسَنَهُ وَأَحْسِنْ بِهِ.
+t: Kasem (yemin), «وَاللَّهِ لَأَضْرِبَنَّ زَيْدًا» (Vallahi Zeyd’e mutlaka vuracağım) gibi. Taaccüb (hayret), «مَا أَحْسَنَهُ» (O ne güzel!) ve «أَحْسِنْ بِهِ» (Ne güzeldir o!) gibi.
+w: قَسَمْ = yemin; تَعَجُّبْ = şaşma, hayranlık; لَأَضْرِبَنَّ = elbette vuracağım; مَا أَحْسَنَهُ = o ne güzel
+k: Yeminde iki parça vardır: yeminin kendisi («وَاللَّهِ») ve yeminle pekiştirilen söz («لَأَضْرِبَنَّ»). İnşâ olan birincisidir; “Allah’a yemin ederim” derken yemin o anda ortaya konur. Pekiştirilen söz ise haberdir; yerine gelmezse yemin bozulmuş olur.
+k: «لَأَضْرِبَنَّ» kelimesinde iki pekiştirme birden bulunur: baştaki lâm ve sondaki şeddeli nûn. Bu nûn bitişince muzâri mebnî olur; dördüncü derste göreceğin alâmetlerden sonra beşinci derste sebebini okuyacaksın.
+k: Taaccüb, bir şeyin güzelliği veya büyüklüğü karşısında şaşmaktır. “Ne güzel!” diyene de “Yalan” denmez. İki kalıbın («مَا أَفْعَلَهُ» ve «أَفْعِلْ بِهِ») i‘râbı ikinci bâbdadır. «أَحْسِنْ» emir kalıbındadır, ama emir değildir; yalnız kalıba bakan burada yanılır.
+kd: Müellif inşâyı on çeşitle sınırlamak istememiş, “birkaç kısımdır” deyip en çok kullanılanları saymıştır. Dua, övme (“Ne iyi adam!”) ve yerme sözleri de inşâdandır.
+or: 21:57 | وتالله لأكيدن أصنامكم | «تَ» kasem harfidir ve lafza-i celâli cerreder. «لَأَكِيدَنَّ» yeminin cevabıdır; muzâri, te’kid nûnu bitiştiği için feth üzere mebnîdir. «أَصْنَامَ» mef‘ûldür, fetha ile mansûbdur.
+or: 80:17 | ما أكفره | Taaccübün birinci kalıbı: “Ne kadar nankör!” «مَا» mahallen merfû‘ mübtedadır, «أَكْفَرَ» fiili gizli fâiliyle haberdir, «ـهُ» mahallen mansûb mef‘ûldür.
+or: 19:38 | أسمع بهم وأبصر | Taaccübün ikinci kalıbı: “O gün neler işitir, neler görürler!” Kalıp emirdir, mânâ hayrettir.
+tb: İnşâ cümlesinin on çeşidi
+| Çeşit | Metindeki misal | Ne ortaya koyar? | Kitapta tekrar geçtiği yer |
+| Emir | اِضْرِبْ | Yapma isteği | Muzâriyi cezmedenler |
+| Nehiy | لَا تَضْرِبْ | Yapmama isteği | Muzâriyi cezmedenler |
+| İstifhâm | هَلْ ضَرَبَ زَيْدٌ | Bilme isteği | Âmil olmayan harfler |
+| Temennî | لَيْتَ زَيْدًا حَاضِرٌ | Keşke | Fiile benzeyen harfler |
+| Terecci | لَعَلَّ عَمْرًا غَائِبٌ | Umma | Fiile benzeyen harfler |
+| Ukūd | بِعْتُ وَاشْتَرَيْتُ | Akit yapma | – |
+| Nidâ | يَا اللَّهُ | Seslenme | Nidâ harfleri |
+| Arz | أَلَا تَنْزِلُ بِنَا | Nazikçe teklif | Fâ-i sebebiyye |
+| Kasem | وَاللَّهِ لَأَضْرِبَنَّ | Yemin | Harf-i cerler |
+| Taaccüb | مَا أَحْسَنَهُ | Hayret | Taaccüb fiilleri |
+oz: Söyleyenine “doğru” veya “yalan” denebilen cümle haberiyye, denemeyen inşâiyyedir.
+oz: İsim cümlesi mübteda ve haberden, fiil cümlesi fiil ve fâilden kurulur; belirleyici olan ilk parçadır.
+oz: Müsned hükümdür, müsnedün ileyh hakkında hüküm verilendir.
+oz: İsim ikisi de olur, fiil yalnız müsned olur, harf hiçbiri olmaz.
+oz: Metin on inşâ çeşidi sayar; “sattım” gibi sözler akit anında inşâ, sonradan anlatınca haberdir.
+al: «جَاءَ زَيْدٌ» ile «زَيْدٌ جَاءَ» cümlelerini adlandır, müsned ve müsnedün ileyhi göster. | İlki fiiliyyedir: «جَاءَ» müsned, «زَيْدٌ» müsnedün ileyh (fâil). İkincisi ismiyyedir: «زَيْدٌ» müsnedün ileyh (mübteda), «جَاءَ» gizli fâiliyle müsned (haber).
+al: Bir adam mescidde “Evimi sattım” diyor. Bu söz haber midir, inşâ mıdır? | Yerine bakılır. Alıcının önünde satışı kurmak için söylüyorsa inşâdır. Önceden yaptığı satışı arkadaşına anlatıyorsa haberdir.
+al: “Keşke yarın yağmur yağsa” ve “Umarım yarın yağmur yağar” cümlelerinde Arapça hangi harfleri kullanırsın? | Birincide «لَيْتَ», ikincide «لَعَلَّ». İkisinden sonra gelen isim mansûb, haber merfû‘ olur.
+al: Türkçeye çevir ve çeşidini söyle: «هَلْ جَاءَ عَمْرٌو», «لَا تَكْذِبْ», «مَا أَعْلَمَ زَيْدًا». | “Amr geldi mi?” istifhâm; “Yalan söyleme” nehiy; “Zeyd ne kadar bilgili!” taaccübdür.
+al: Fiil niçin müsnedün ileyh olamaz? “Okudu güzeldir” sözünü düzelterek anlat. | Fiil hükmün kendisidir, hakkında ayrıca hüküm verilmez. “Okumak güzeldir” diye masdara, yani isme çevrilince olur.
+s: Cümle-i haberiyyenin ölçüsü nedir? | Söyleyeni doğruluk veya yalanla nitelenebilir | Mübteda ve haberden kurulmuş olur | İçinde istek bulunur | Fiille başlar || İsim cümlesi de fiil cümlesi de haberiyye olabilir.
+s: «زَيْدٌ عَالِمٌ»de müsned hangisidir? | عَالِمٌ | زَيْدٌ | İkisi birden | Cümlede müsned yoktur || Hüküm “bilgili” olmaktır.
+s: «زَيْدٌ ضَرَبَ» nasıl bir cümledir? | İsim cümlesi | Fiil cümlesi | İnşâ cümlesi | Gayr-i müfîd mürekkeb || İlk parça isimdir; fiil gizli fâiliyle haber olur.
+s: Hangisi hiçbir zaman müsnedün ileyh olmaz? | Harf | İsim | Zamir | Masdar || Harf müsned de olmaz.
+s: “Allah’ın sözünde yalan ihtimali yoktur, öyleyse haber cümlesi değildir” itirazına hâşiye ne cevap verir? | Tarifte söyleyene değil cümlenin kuruluşuna bakılır | Bu tür cümleler inşâiyyedir | Tarif yalnız Farsça cümleler içindir | Böyle cümlelere gayr-i müfîd denir || Yalan ihtimalinin olmayışı cümlenin yapısından değil, söyleyenin doğruluğundan gelir.
+s: Olması mümkün bir şeyi umarken hangisi kullanılır? | لَعَلَّ | هَلْ | أَلَا | يَا || «لَيْتَ» ise olmayacak şeyde de kullanılır.
+s: «أَلَا تَنْزِلُ بِنَا» hangi çeşittir? | Arz | Kasem | Terecci | Ukūd || Nazikçe davettir.
+s: Pazarlık anında söylenen «بِعْتُ» niçin inşâdır? | Satış o sözle meydana gelir | Fiil muzâri olduğu için | Geçmişi anlattığı için | Fâili gizli olduğu için || Kalıp mâzîdir, ama geçmişi anlatmaz.
+## المركب غير المفيد | Eksik mürekkeb: izâfî, binâî, men‘-i sarf
+g: Üzerinde susulamayan birleşik sözlerin üç çeşidini göreceğiz. Bunlar cümle değildir, ama cümlenin içine tek bir parça gibi girer. “Zeyd’in hizmetçisi”, “on bir” ve “Baalbek” kelimelerini her gün kullanırız; Arapçada her birinin sonu başka türlü okunur. Bu dersin faydası, iki kelimeyi yan yana görünce sonlarını nasıl okuyacağını bilmektir.
+p: فَصْل: بِدَانْکِه مُرَکَّبِ غَیْرِ مُفِیدْ آنْ اَسْت کِه چُونْ قَائِلْ بَرْ آنْ سُکُوتْ کُنَدْ سَامِعْ رَا خَبَرِی یَا طَلَبِی حَاصِلْ نَشَوَدْ، وَ آنْ بَرْ سِه قِسْم اَسْت
+t: Fasıl: Bil ki mürekkeb-i gayr-i müfîd, söyleyen o sözde susunca dinleyenin bir haber veya bir istek elde etmediği mürekkebdir. O üç kısımdır.
+w: حَاصِلْ نَشَوَدْ = hâsıl olmaz, elde edilmez; غَیْرِ مُفِیدْ = tam fayda vermeyen
+k: Tarif, birinci dersteki tarifin olumsuzudur: orada «مَعْلُومْ شَوَدْ» (bilinir), burada «حَاصِلْ نَشَوَدْ» (hâsıl olmaz). Müellif karşıt şeyleri aynı kalıpla anlatır; ezber kolaylaşır.
+k: “Müfîd değil” sözü “mânâsız” demek değildir. «غُلَامُ زَيْدٍ» pekâlâ anlaşılır, bir kimseyi gösterir. Eksik olan mânâ değil hükümdür: O kimse hakkında ne söylüyorsun?
+k: Medrese dilinde bu kısma “mürekkeb-i nâkıs” da denir. Aşağıdaki üç çeşidi ayıran soru şudur: İki kelime arasında nasıl bir bağ var? Birincisi ötekine sahiplik gibi bir ilgiyle mi bağlanmış, aralarında düşmüş bir harf mi var, yoksa düpedüz yapıştırılmışlar mı?
+p: اَوَّلْ: مُرَکَّبِ اِضَافِی چُونْ: غُلَامُ زَيْدٍ، جُزْءِ اَوَّلْ رَا مُضَافْ گُویَنْد وَ جُزْءِ دُوُمْ رَا مُضَافٌ اِلَیْه، وَ مُضَافٌ اِلَیْه هَمِیشَه مَجْرُورْ بَاشَدْ.
+t: Birincisi: mürekkeb-i izâfî, «غُلَامُ زَيْدٍ» (Zeyd’in hizmetçisi) gibi. Birinci parçaya muzâf, ikinci parçaya muzâfun ileyh derler. Muzâfun ileyh her zaman mecrûr olur.
+w: هَمِیشَه = her zaman; مُضَافْ = tamlanan, eklenen; مُضَافٌ اِلَیْه = tamlayan, kendisine eklenilen; مَجْرُورْ = kesreli, cer hâlinde
+k: Türkçede önce sahibi söyleriz: “Zeyd’in hizmetçisi.” Arapçada önce mal, sonra sahip gelir. Farsça da Arapça gibidir: «غُلَامِ زَیْد». Metindeki «سُخَنِ عَرَبْ» (Arap sözü) da böyle bir tamlamadır.
+k: İkinci parçanın sonu belli: her zaman cer. Birinci parçanın sonu ise cümledeki yerine göre değişir: «جَاءَ غُلَامُ زَيْدٍ», «رَأَيْتُ غُلَامَ زَيْدٍ», «مَرَرْتُ بِغُلَامِ زَيْدٍ». “Muzâf nasıl okunur?” sorusunun cevabı “cümledeki işine göre”dir.
+k: Muzâfın iki kaybı vardır: tenvini düşer, tesniye ve cem‘ ise nûnu düşer. «غُلَامٌ» → «غُلَامُ زَيْدٍ», «غُلَامَانِ» → «غُلَامَا زَيْدٍ», «مُسْلِمُونَ» → «مُسْلِمُو مِصْرَ». Başına elif-lâm da almaz; belirliliği muzâfun ileyhten gelir.
+kd: Cerin âmili nedir? Hâşiyeye göre muzâfun ileyh, gizli bir harf-i cer ile mecrûrdur; «غُلَامُ زَيْدٍ» “Zeyd için olan hizmetçi” demektir (eski Farsça hâşiye). Üçüncü bâbda müellif de “burada lâm gerçekte mukadderdir” diyecektir.
+dk: “Her zaman mecrûr” kaydı mebnî kelimede gözle görülmez. «غُلَامُ هَذَا» sözünde «هَذَا»nın sonu değişmez; yeri mecrûr sayılır, buna **mahallen mecrûr** denir.
+or: 91:13 | ناقة الله وسقياها | «نَاقَةَ» muzâf ve mansûbdur (“Allah’ın devesine dokunmayın” gibi mahzuf bir fiille). «اللَّهِ» muzâfun ileyhtir, kesre ile mecrûrdur. «سُقْيَا» da muzâftır; «هَا» zamiri mahallen mecrûr muzâfun ileyhtir.
+p: دُوُمْ: مُرَکَّبِ بِنَائِی، وَ اُو آنْ اَسْت کِه دُو اِسْم رَا یَکِی کَرْدَه بَاشَنْد وَ اِسْمِ دُوُمْ مُتَضَمِّنِ حَرْفِی بَاشَدْ، چُونْ: أَحَدَ عَشَرَ تَا تِسْعَةَ عَشَرَ کِه دَرْ اَصْل أَحَدٌ وَعَشَرٌ وَتِسْعَةٌ وَعَشَرٌ بُودَه اَسْت، وَاوْ رَا حَذْف کَرْدَه هَرْ دُو اِسْم رَا یَکِی کَرْدَنْد
+t: İkincisi: mürekkeb-i binâî. O, iki ismin bir yapıldığı ve ikinci ismin bir harfi içinde taşıdığı mürekkebdir. «أَحَدَ عَشَرَ»den (on bir) «تِسْعَةَ عَشَرَ»ye (on dokuz) kadar olan sayılar gibi. Bunların aslı “bir ve on”, “dokuz ve on” idi; vâvı düşürüp iki ismi bir yaptılar.
+w: یَکِی کَرْدَه بَاشَنْد = bir yapmışlardır; مُتَضَمِّنِ حَرْفِی = bir harfin mânâsını içinde taşıyan; تَا = -e kadar; دَرْ اَصْل = aslında; حَذْف کَرْدَه = düşürüp
+k: “On bir” Türkçede de “on” ile “bir”in yan yana gelişidir; arada söylemediğimiz bir “ve” vardır. Araplar “bir ve on” derken «وَ»yi kaldırmış, iki kelimeyi tek kelime gibi söylemişlerdir. Vâv dilden düşmüş, mânâsı ikinci kelimenin içinde kalmıştır. “Mutazammın” (içinde taşıyan) bunu anlatır.
+k: Ta‘rîfât’ta müellif bu çeşide **mürekkeb-i ta‘dâdî** (sayı mürekkebi) der. Buradaki “binâî” adı ise sonucuna bakarak verilmiştir: iki parça da mebnîdir. Aynı şeyin iki adını da bil; başka kitapta ötekiyle karşılaşırsın.
+k: Sayıların müzekker ve müennesi ayrı konudur, ama şimdiden şunu gör: «أَحَدَ عَشَرَ رَجُلًا» (on bir adam), «إِحْدَى عَشْرَةَ امْرَأَةً» (on bir kadın). Sayılan şey tekil ve mansûb gelir; adı temyîzdir.
+kd: Hâşiyede ince bir soru vardır: Bir adamın adı «عَبْدُ اللَّهِ» ise orada da iki isim birleşmiştir, niçin binâî sayılmaz? Çünkü «عَبْد» ile «اللَّه» arasında “ve” mânâsı yoktur; ikinci isim bir harfi içinde taşımaz (eski Farsça hâşiye).
+or: 12:4 | رأيت أحد عشر كوكبا | «رَأَيْتُ» fiil ve fâil. «أَحَدَ عَشَرَ» mef‘ûlün bihtir; iki parçası da feth üzere mebnîdir, bütünü mahallen mansûbdur. «كَوْكَبًا» temyîzdir, fetha ile mansûbdur.
+p: وَ هَرْ دُو جُزْء مَبْنِی بَاشَدْ بَرْ فَتْح إِلَّا اثْنَا عَشَرَ کِه جُزْءِ اَوَّلْ مُعْرَبْ اَسْت.
+t: İki parça da feth üzere mebnî olur. Yalnız «اِثْنَا عَشَرَ» (on iki) böyle değildir; onun birinci parçası mu‘rebdir.
+w: هَرْ دُو = her ikisi; بَرْ فَتْح = feth üzere; مَبْنِی = sonu değişmeyen; مُعْرَبْ = sonu değişen
+k: Niçin mebnî? İkinci parça vâv harfinin mânâsını taşır, harfler de hep mebnîdir; huyu ona geçmiştir. Birinci parçanın sonu ise artık kelimenin ortasında kalmıştır, orta yerde i‘râb olmaz (Molla Câmî, eski Farsça hâşiye). Niçin feth? İki kelime birleşince söz ağırlaştı, en hafif hareke seçildi (eski Farsça hâşiye).
+k: Bu yüzden on birden on dokuza kadar sayılar her hâlde aynı okunur: «جَاءَ خَمْسَةَ عَشَرَ رَجُلًا», «رَأَيْتُ خَمْسَةَ عَشَرَ رَجُلًا», «مَرَرْتُ بِخَمْسَةَ عَشَرَ رَجُلًا».
+k: On ikinin istisnası nereden gelir? Aslı «اِثْنَانِ»dir; «عَشَرَ» ile birleşince nûnu düşmüştür. Nûnu düşen kelime muzâfa benzer, muzâf ise mu‘rebdir (Molla Câmî, eski Farsça hâşiye). Onun için tesniye gibi okunur: ref‘de «اِثْنَا عَشَرَ», nasb ve cerde «اِثْنَيْ عَشَرَ». «عَشَرَ» yine mebnî kalır.
+dk: «ثَمَانِيَةَ عَشَرَ» gibi sayılarda parçaların fethasını i‘râb sanma. «جَاءَ أَحَدَ عَشَرَ رَجُلًا» cümlesinde “fâil niçin fethalı?” sorusunun cevabı “mebnîdir, mahallen merfû‘dur” olur.
+or: 74:30 | عليها تسعة عشر | «عَلَيْهَا» öne geçmiş haberdir. «تِسْعَةَ عَشَرَ» muahhar mübtedadır; feth üzere mebnî, mahallen merfû‘dur. Mübteda olduğu hâlde fethalı okunması bu kaidenin açık misalidir.
+or: 9:36 | اثنا عشر شهرا | «اِثْنَا» «إِنَّ»nin haberidir; tesniyeye katıldığı için elif ile merfû‘dur. «عَشَرَ» feth üzere mebnîdir. «شَهْرًا» temyîzdir.
+or: 5:12 | اثني عشر نقيبا | Aynı sayı bu sefer mef‘ûldür: «اِثْنَيْ» yâ ile mansûb olmuş, «عَشَرَ» değişmemiştir. İki âyeti yan yana okursan istisna akılda kalır.
+p: سِوُمْ: مُرَکَّبِ مَنْعِ صَرْف، وَ اُو آنْ اَسْت کِه دُو اِسْم رَا یَکِی کَرْدَه بَاشَنْد وَ اِسْمِ دُوُمْ مُتَضَمِّنِ حَرْفِی نَبَاشَدْ، چُونْ: بَعْلَبَكُّ وَحَضْرَمَوْتُ کِه جُزْءِ اَوَّلْ مَبْنِی بَاشَدْ بَرْ فَتْحَه بَرْ مَذْهَبِ اَکْثَرِ عُلَمَاء، وَ جُزْءِ دُوُمْ مُعْرَبْ.
+t: Üçüncüsü: mürekkeb-i men‘-i sarf. O, iki ismin bir yapıldığı ve ikinci ismin bir harfi içinde taşımadığı mürekkebdir. «بَعْلَبَكُّ» (Baalbek) ve «حَضْرَمَوْتُ» (Hadramut) gibi. Âlimlerin çoğuna göre birinci parça fetha üzere mebnî, ikinci parça mu‘reb olur.
+w: سِوُمْ = üçüncü; مَنْعِ صَرْف = tenvin ve kesre almama; نَبَاشَدْ = olmaz; اَکْثَرِ عُلَمَاء = âlimlerin çoğu
+k: Hâşiyeye göre «بَعْل» bir putun, «بَكّ» o şehri kuran hükümdarın adıdır (eski Farsça hâşiye). İki isim yapıştırılmış, şehrin adı olmuştur. Aralarında düşmüş bir “ve” yoktur. “Baal ve Bek” demek istenmemiştir. İkinci çeşitten farkı işte budur.
+k: Türkçede “Çanakkale”, “Kırıkkale” gibi yer adları böyledir: iki kelime birleşir, artık tek ad olur, ekini de yalnız sona alır.
+k: İkinci parça mu‘rebdir ama **gayr-i munsarif**tir, tenvin ve kesre almaz: «هَذَا بَعْلَبَكُّ», «رَأَيْتُ بَعْلَبَكَّ», «مَرَرْتُ بِبَعْلَبَكَّ». Sebebi özel isim ve birleşik oluşudur; on birinci derste bu iki sebebi dokuz sebebin arasında göreceksin. Ta‘rîfât’ta aynı mürekkebin adı “mezcî”dir, yani kaynaştırma.
+kd: “Âlimlerin çoğuna göre” kaydı başka okuyuşların da bulunduğunu gösterir. Molla Câmî en fasihinin metindeki olduğunu söyler, ardından iki okuyuş daha nakleder: iki parçayı da mu‘reb yapıp birinciyi ikinciye muzâf kılmak; sonra ikinciyi ya tenvinsiz («بَعْلُ بَكَّ») ya da tenvinli okumak (Molla Câmî).
+dk: «سِيبَوَيْهِ» de iki parçadan birleşmiştir, ama ikinci parçası bir sestir ve kelime kesre üzere mebnîdir. Ta‘rîfât’ta ayrı bir çeşit, “savtî” diye geçer. Onu Baalbek gibi okuma.
+tb: Üç eksik mürekkeb
+| Çeşit | Misal | Aradaki bağ | Birinci parça | İkinci parça |
+| İzâfî | غُلَامُ زَيْدٍ | Sahiplik gibi bir ilgi | Yerine göre i‘râb alır | Her zaman mecrûr |
+| Binâî | أَحَدَ عَشَرَ | Düşmüş bir vâv | Feth üzere mebnî | Feth üzere mebnî |
+| Men‘-i sarf | بَعْلَبَكُّ | Bağ yok, yapıştırma | Feth üzere mebnî | Gayr-i munsarif mu‘reb |
+p: بِدَانْکِه مُرَکَّبِ غَیْرِ مُفِیدْ هَمِیشَه جُزْءِ جُمْلَه بَاشَدْ، چُونْ: غُلَامُ زَيْدٍ قَائِمٌ، وَعِنْدِي أَحَدَ عَشَرَ دِرْهَمًا، وَجَاءَ بَعْلَبَكُّ.
+t: Bil ki mürekkeb-i gayr-i müfîd her zaman cümlenin parçası olur: «غُلَامُ زَيْدٍ قَائِمٌ» (Zeyd’in hizmetçisi ayaktadır), «عِنْدِي أَحَدَ عَشَرَ دِرْهَمًا» (Yanımda on bir dirhem var), «جَاءَ بَعْلَبَكُّ» (Baalbek geldi) gibi.
+w: جُزْءِ جُمْلَه = cümlenin parçası; عِنْدِي = yanımda; دِرْهَمًا = dirhem, gümüş para
+k: Üç misal, üç çeşidi sırasıyla cümleye yerleştirir. Birincide «غُلَامُ زَيْدٍ» bütün olarak mübteda, ikincide «أَحَدَ عَشَرَ» muahhar mübteda, üçüncüde «بَعْلَبَكُّ» fâildir. Demek ki bu mürekkebler cümlede tek bir isim gibi iş görür.
+k: Terkib yaparken önce bu küçük kümeleri bul, parantez içine al, sonra müsned ve müsnedün ileyhi ara. “(Zeyd’in hizmetçisi) (ayaktadır).” Uzun bir Arapça cümle bu yolla kısalır.
+k: “Baalbek geldi” sözü tuhaf gelmesin. Maksat o ismi taşıyan bir kimse veya şehrin halkı olabilir. Medrese misalleri kaideyi göstermek için kurulur; mânâya takılıp kaideyi kaçırma.
+k: Ta‘rîfât’ta müellif eksik mürekkebi daha geniş tutar: “evde” gibi harf ile isimden kurulan söz ve sıfat tamlaması da eksik mürekkebdir. Bu kitap üç kısımla yetinmiştir, çünkü birleşmenin kelimelerin sonuna yaptığı etkiyi göstermek ister. Sıfat ve harf-i cer kendi bâbında gelecektir.
+or: 106:3 | رب هذا البيت | «رَبَّ» muzâf ve mansûb, «هَذَا» muzâfun ileyh olduğu için mahallen mecrûr, «الْبَيْتِ» ondan bedeldir, kesre ile mecrûrdur. Bu üç kelime tek başına cümle değildir; “kulluk etsinler” fiilinin mef‘ûlü olarak cümlenin parçası olur.
+oz: Üzerinde susulunca haber veya istek vermeyen birleşik söz gayr-i müfîd mürekkebdir ve hep cümlenin parçası olur.
+oz: İzâfîde muzâfun ileyh her zaman mecrûrdur; muzâfın i‘râbı yerine göredir.
+oz: Binâîde ikinci isim düşmüş vâvın mânâsını taşır; on birden on dokuza kadar iki parça feth üzere mebnîdir.
+oz: On ikinin birinci parçası mu‘rebdir: «اِثْنَا عَشَرَ», «اِثْنَيْ عَشَرَ».
+oz: Men‘-i sarf mürekkebinde ilk parça mebnî, ikinci parça tenvinsiz mu‘rebdir.
+al: «كِتَابُ اللَّهِ» terkibini fâil, mef‘ûl ve mecrûr yap; harekele. | «نَفَعَ كِتَابُ اللَّهِ», «قَرَأْتُ كِتَابَ اللَّهِ», «نَظَرْتُ فِي كِتَابِ اللَّهِ». Değişen yalnız muzâftır; muzâfun ileyh hep kesrelidir.
+al: «جَاءَ ثَلَاثَةَ عَشَرَ رَجُلًا» cümlesinde fâil niçin damme almadı? | «ثَلَاثَةَ عَشَرَ» binâî mürekkebdir, iki parçası da feth üzere mebnîdir. Ref‘ lafızda görünmez, mahallen merfû‘dur.
+al: “On iki ay oruç tuttum” ve “On iki adam geldi” sözlerinde on ikiyi doğru yaz. | «صُمْتُ اثْنَيْ عَشَرَ شَهْرًا» (mef‘ûlün fîh, yâ ile mansûb); «جَاءَ اثْنَا عَشَرَ رَجُلًا» (fâil, elif ile merfû‘).
+al: “Baalbek’ten geldim” derken kelimenin sonu ne olur, niçin? | «جِئْتُ مِنْ بَعْلَبَكَّ». Harf-i cerden sonra mecrûrdur, ama gayr-i munsarif olduğu için kesre yerine fetha alır.
+s: Eksik mürekkeb kaç kısımdır? | Üç | İki | On | On altı || İzâfî, binâî, men‘-i sarf.
+s: «غُلَامُ زَيْدٍ»de her zaman mecrûr olan hangisidir? | زَيْدٍ | غُلَامُ | İkisi de | Hiçbiri || Muzâfın i‘râbı cümledeki yerine bağlıdır.
+s: Binâî mürekkebi men‘-i sarf mürekkebinden ayıran nedir? | İkinci ismin bir harfin mânâsını taşıması | Parçalarının ikisinin de fiil olması | Birinci parçanın kesreli okunması | Yalnız şehir adı olması || On bir “bir ve on”dur; Baalbek’te gizli “ve” yoktur.
+s: «عَلَيْهَا تِسْعَةَ عَشَرَ» âyetinde sayının i‘râbı nedir? | Feth üzere mebnî, mahallen merfû‘ mübteda | Fetha ile mansûb mef‘ûlün bih | Fetha ile mecrûr muzâfun ileyh | Elif ile merfû‘ fâil || Haber olan «عَلَيْهَا» öne geçmiştir; sayı binâî mürekkeb olduğu için sonu değişmez.
+s: On ikinin ilk parçası niçin mu‘rebdir? | Nûnu düştüğü için muzâfa benzer | Vâv mânâsı taşımadığı için | Yabancı kelime olduğu için | Üç harften çok olduğu için || Aslı «اِثْنَانِ»dir; nûn izâfette olduğu gibi düşmüştür.
+s: «مَرَرْتُ بِبَعْلَبَكَّ»de sondaki fetha neyi gösterir? | Kesre yerine gelen cer alâmetini | Kelimenin mebnî olduğunu | Mef‘ûl olduğunu | Muzâf olduğunu || Gayr-i munsarif kelime cerde fetha alır.
+## أجزاء الجملة وعلامات الكلمة | Cümlenin parçaları ve kelimenin alâmetleri
+g: Bu ders okuma usulünü öğretir. Müellif önce “cümlede kaç kelime bulunur?” sorusunu cevaplar, sonra uzun cümleyi çözerken sorulacak soruları sıralar. İlk soru “Bu kelime isim mi, fiil mi, harf mi?” olduğu için alâmetler hemen arkasından gelir. Harekesiz bir metnin karşısına oturduğunda elinde olacak ilk âlet bu alâmetlerdir.
+p: فَصْل: بِدَانْکِه هِیچْ جُمْلَه کَمْتَرْ اَزْ دُو کَلِمَه نَبَاشَدْ، لَفْظًا چُونْ: ضَرَبَ زَيْدٌ وَزَيْدٌ قَائِمٌ یَا تَقْدِیرًا، چُونْ: اِضْرِبْ کِه أَنْتَ دَرْ اُو مُسْتَتِرْ اَسْت، وَ اَزْ اِینْ بِیشْتَرْ بَاشَدْ، وَ بِیشْتَرْ رَا حَدِّی نِیسْت.
+t: Fasıl: Bil ki hiçbir cümle iki kelimeden az olmaz. Bu ya lafzen olur, «ضَرَبَ زَيْدٌ» ve «زَيْدٌ قَائِمٌ» gibi; ya da takdiren, «اِضْرِبْ» gibi; çünkü «أَنْتَ» onda gizlidir. Bundan fazla da olur; fazlasının sınırı yoktur.
+w: هِیچْ = hiçbir; کَمْتَرْ = daha az; تَقْدِیرًا = varsayarak, gizli olarak; مُسْتَتِرْ = gizli, örtülü; حَدِّی نِیسْت = bir sınırı yoktur
+k: Sebebini ikinci derste gördük: söz için bir müsned, bir de müsnedün ileyh gerekir. İkisinden biri yoksa hüküm kurulmaz. En az sayının iki olması buradan çıkar.
+k: “Vur!” tek kelimeye benzer, ama vuracak olan “sen” kelimenin içindedir. Türkçede “Gel!” derken de “sen” demeyiz, herkes anlar. Gizli olduğu hâlde var sayılan bu zamire **müstetir** denir. İbn Akīl de aynı misali verir: «اِسْتَقِمْ» fiil ile gizli «أَنْتَ» fâilinden kurulmuş bir sözdür.
+k: “Fazlasının sınırı yoktur” sözünü hâşiye bir cümleyi adım adım büyüterek gösterir: «ضَرَبَ زَيْدٌ عَمْرًا» → «ضَرْبًا شَدِيدًا» → «فِي دَارِهِ» → «أَمَامَ الْأَمِيرِ» → «تَأْدِيبًا» … Kelime sayısı ona kadar çıkar, cümle yine bir cümledir (eski Farsça hâşiye). Sen de her derste öğrendiğin parçayı aynı cümleye ekleyerek çalışabilirsin.
+kd: Mahzuf ile müstetir ayrıdır. **Mahzuf**, aslında söylenebilen fakat düşürülen kelimedir. **Müstetir** ise hiçbir zaman dile gelmeyen, yalnız var sayılan zamirdir; «اِضْرِبْ»deki «أَنْتَ» ödünç bir kelimedir, gizli zamiri anlatmak için söylenir (Molla Câmî, eski Farsça hâşiye).
+or: 96:1 | اقرأ باسم ربك | «اِقْرَأْ» emirdir, sükûn üzere mebnîdir. Fâili içindeki gizli «أَنْتَ»dir. Kalan kelimeler fiile bağlıdır. İlk inen emir, tek kelimede tam bir cümledir.
+p: بِدَانْکِه چُونْ کَلِمَاتِ جُمْلَه بِسْیَارْ بَاشَدْ اِسْم وَ فِعْل وَ حَرْف رَا بَا یَکْدِیگَرْ تَمْیِیزْ بَایَدْ کَرْدَنْ، وَ نَظَرْ کَرْدَنْ کِه مُعْرَبْ اَسْت یَا مَبْنِی، وَ عَامِلْ اَسْت یَا مَعْمُولْ
+t: Bil ki cümlenin kelimeleri çok olunca ismi, fiili ve harfi birbirinden ayırmak; kelimenin mu‘reb mi mebnî mi, âmil mi ma‘mûl mü olduğuna bakmak gerekir.
+w: بِسْیَارْ = çok; بَا یَکْدِیگَرْ = birbirinden, birbiriyle; تَمْیِیزْ بَایَدْ کَرْدَنْ = ayırt etmek gerekir; عَامِلْ = etki eden; مَعْمُولْ = etki gören
+k: Bu cümle bütün kitabın haritasıdır. Üç soru sorulur. Birincisi: türü ne? Bu ders cevaplar. İkincisi: sonu değişir mi? Beşinci dersten on ikinci derse kadar bu anlatılır. Üçüncüsü: kim kimi etkiliyor? Kitabın ikinci yarısındaki üç bâb bunun içindir.
+k: **Âmil**, başka kelimenin sonunu etkileyendir; **ma‘mûl**, etkilenendir. «بِزَيْدٍ»de bâ âmil, «زَيْدٍ» ma‘mûldür. Uygulamadaki Avâmil çalışma kitabı baştan sona bu üçüncü soruyu işler. Orada yüz âmili ezberlersin, burada o âmilleri nereye koyacağını görürsün.
+k: Soruların sırasını bozma. Kelimenin isim mi fiil mi olduğunu bilmeden i‘râbını arayan, harekeyi tahmin etmeye başlar. Tahmin tutsa bile bilgi değildir.
+p: وَ بَایَدْ دَانِسْتَنْ کِه تَعَلُّقِ کَلِمَاتْ بَا یَکْدِیگَرْ چِگُونَه اَسْت؟ تَا مُسْنَدْ وَ مُسْنَدٌ اِلَیْه پَیْدَا گَرْدَدْ، وَ مَعْنِیِ جُمْلَه بِتَحْقِیقْ مَعْلُومْ شَوَدْ.
+t: Kelimelerin birbirine nasıl bağlandığını da bilmek gerekir ki müsned ile müsnedün ileyh ortaya çıksın ve cümlenin mânâsı kesin olarak bilinsin.
+w: تَعَلُّقْ = bağ, ilgi; چِگُونَه = nasıl; پَیْدَا گَرْدَدْ = ortaya çıkar; بِتَحْقِیقْ = kesin olarak
+k: Dördüncü soru: kelimeler birbirine nasıl bağlı? Muzâf muzâfun ileyhe, sıfat mevsûfa, mef‘ûl fiile bağlanır. Bağlar kurulunca geride iki direk kalır: müsned ve müsnedün ileyh. Cümlenin mânâsı bu iki direğin üzerindedir.
+k: Müellif nahvin gayesini de burada söylüyor: “mânâ kesin olarak bilinsin.” Kelimelerin mânâsını lugat verir. Kimin yaptığını, kime yapıldığını i‘râb verir. «ضَرَبَ زَيْدٌ عَمْرًا» ile «ضَرَبَ زَيْدًا عَمْرٌو» aynı üç kelimedir, vuran başkadır.
+k: Bir misalle dört soruyu birden uygulayalım: «جَاءَ غُلَامُ زَيْدٍ». Türler: fiil, isim, isim. Mu‘reb mi? «جَاءَ» mebnî, iki isim mu‘reb. Âmil kim? «جَاءَ» «غُلَامُ»u ref‘ etmiş, muzâf «زَيْدٍ»i cerretmiştir. Bağ: «زَيْدٍ», «غُلَامُ»a bağlı. Sonuç: müsned “geldi”, müsnedün ileyh “hizmetçi”.
+or: 35:28 | إنما يخشى الله من عباده | Bağları i‘râb gösterir: «اللَّهَ» fetha ile mansûb olduğu için mef‘ûldür, fâil değildir. Fâil arkadan gelen «الْعُلَمَاءُ»dur: “Allah’tan, kulları içinden ancak âlimler korkar.” Harekeyi yanlış okuyan mânâyı tersine çevirir.
+p: فَصْل: بِدَانْکِه عَلَامَتِ اِسْم آنْ اَسْت کِه اَلِفْ وَ لَامْ یَا حَرْفِ جَرّ دَرْ اَوَّلَشْ بَاشَدْ، چُونْ: الْحَمْدُ وَبِزَيْدٍ، یَا تَنْوِینْ دَرْ آخِرَشْ بَاشَدْ، چُونْ: زَيْدٌ
+t: Fasıl: Bil ki ismin alâmeti şudur: Başında elif-lâm veya harf-i cer olur, «الْحَمْدُ» ve «بِزَيْدٍ» gibi; yahut sonunda tenvin olur, «زَيْدٌ» gibi.
+w: عَلَامَتْ = işaret, belirti; دَرْ اَوَّلَشْ = onun başında; دَرْ آخِرَشْ = onun sonunda; تَنْوِینْ = sondaki iki üstün, iki esre, iki ötre
+k: Bu üçü lafızda görünen alâmetlerdir. **Elif-lâm** belirli yapar; belirli yapılacak şey kendi başına mânâsı olan bir şey olmalıdır, bu da isimdir (Molla Câmî, eski Farsça hâşiye). **Harf-i cer**, fiilin mânâsını bir isme ulaştırmak için konmuştur; onun için yalnız isme girer (Molla Câmî).
+k: Harf-i cerden sonra gelen kelime isimdir demek, kelimenin sonunun kesreli olması demek değildir. «مِنْ قَبْلُ» sözünde «قَبْلُ» dammelidir, ama başında «مِنْ» bulunduğu için isim olduğunu hemen anlarsın.
+k: Tenvin bir nûndur; söylenir, yazılmaz. İsimle ilgili dört çeşidi vardır: ismin tam mu‘reb olduğunu gösteren temekkün («زَيْدٌ»), belirsizlik gösteren tenkîr, cem‘-i müennes sâlimdeki mukābele («مُسْلِمَاتٌ»), düşen bir şeyin yerine gelen ıvaz («حِينَئِذٍ») (İbn Akīl). Beşinci çeşit olan terennüm tenvini fiil ve harfe de gelir. Müellif bunları kitabın sonunda, âmil olmayan harfler arasında sayacaktır.
+kd: Alâmetin yokluğu isim olmadığını göstermez. Zamirler elif-lâm da tenvin de almaz, ama isimdir. Alâmet varsa hüküm kesindir; yoksa başka alâmete bakılır (Molla Câmî bu hassaların ismin bütün fertlerini kapsamadığını söyler).
+kd: Harf-i ta‘rif nedir? Sîbeveyh’e göre yalnız lâmdır; hemze, sâkin harfle başlanamadığı için eklenmiştir. Halîl’e göre «أَلْ» bütün olarak tek harftir. Müberred’e göre asıl olan hemzedir (Molla Câmî).
+or: 1:2 | الحمد لله رب العالمين | Dört alâmet yan yana: «الْحَمْدُ»de elif-lâm, «لِلَّهِ»de harf-i cer, «رَبِّ» muzâf, «الْعَالَمِينَ» hem elif-lâmlı hem cem‘. «الْحَمْدُ» mübteda, «لِلَّهِ» haber yerindedir; «رَبِّ» sıfattır, kesre ile mecrûrdur.
+p: یَا مُسْنَدٌ اِلَیْه بَاشَدْ، چُونْ: زَيْدٌ قَائِمٌ، یَا مُضَافْ بَاشَدْ چُونْ: غُلَامُ زَيْدٍ، یَا مُصَغَّرْ بَاشَدْ، چُونْ: قُرَيْشٌ، یَا مَنْسُوبْ بَاشَدْ، چُونْ: بَغْدَادِيٌّ
+t: Yahut müsnedün ileyh olur, «زَيْدٌ قَائِمٌ» gibi; yahut muzâf olur, «غُلَامُ زَيْدٍ» gibi; yahut musağğar (küçültülmüş) olur, «قُرَيْشٌ» gibi; yahut mensûb olur, «بَغْدَادِيٌّ» (Bağdatlı) gibi.
+w: مُصَغَّرْ = küçültme kalıbına sokulmuş; مَنْسُوبْ = bir yere veya şeye nisbet edilmiş; قُرَيْشٌ = Kureyş kabilesi; بَغْدَادِيٌّ = Bağdatlı
+k: Bu dördü mânâ ve kalıp alâmetleridir. **Müsnedün ileyh** olmanın isme mahsus olduğunu ikinci derste gördük. **Muzâf** olmak da böyledir; tamlamaya giren kelime isimdir.
+k: **Tasğîr**, “küçük, az, sevimli” mânâsı katan kalıptır: «رَجُلٌ» → «رُجَيْلٌ» (adamcık), «عَبْدٌ» → «عُبَيْدٌ». İlk harf dammeli, ikinci harf fethalı, arkasında sâkin yâ gelir. Türkçedeki “-cık” gibidir. «قُرَيْش» de bu kalıptadır. Fiil ve harfin mânâsı küçültülmeye elverişli değildir (eski Farsça hâşiye).
+k: **Mensûb**, sonuna şeddeli yâ eklenen isimdir: «بَغْدَادِيٌّ», «هِنْدِيٌّ», «عَرَبِيٌّ». Hâşiye Bağdat adı için bir rivayet nakleder: Nûşirevân’ın mazlumlara hak dağıttığı bahçe anlamında «باغِ داد» (adalet bahçesi) denirmiş, çok kullanıla kullanıla elifi düşmüş. Bu, dilde dolaşan bir ad açıklamasıdır; kesin tarih bilgisi gibi alma.
+or: 31:13 | يا بني لا تشرك بالله | «بُنَيَّ», «اِبْن» kelimesinin tasğîridir: “Yavrucuğum.” Küçültme kalıbı burada sevgi bildirir. Münâdâdır, mütekellim yâsına muzâftır, takdiren mansûbdur.
+or: 16:103 | وهذا لسان عربي مبين | «عَرَبِيٌّ» mensûb isimdir, «لِسَانٌ»un sıfatıdır, damme ile merfû‘dur. «هَذَا» mahallen merfû‘ mübteda, «لِسَانٌ» haberdir.
+p: یَا مُثَنَّی بَاشَدْ، چُونْ: رَجُلَانِ، یَا مَجْمُوعْ بَاشَدْ، چُونْ: رِجَالٌ، یَا مَوْصُوفْ بَاشَدْ، چُونْ: جَاءَ رَجُلٌ عَالِمٌ، یَا تَایِ مُتَحَرِّکْ بَدُو پَیْوَنْدَدْ، چُونْ: ضَارِبَةٌ.
+t: Yahut müsennâ olur, «رَجُلَانِ» (iki adam) gibi; yahut mecmû‘ (çoğul) olur, «رِجَالٌ» (adamlar) gibi; yahut mevsûf olur, «جَاءَ رَجُلٌ عَالِمٌ» (Bilgili bir adam geldi) gibi; yahut ona harekeli tâ bitişir, «ضَارِبَةٌ» (vuran kadın) gibi.
+w: مُثَنَّی = ikil; مَجْمُوعْ = çoğul; مَوْصُوفْ = sıfatla nitelenen; مُتَحَرِّکْ = harekeli; بَدُو پَیْوَنْدَدْ = ona bitişir
+k: Fiillerde de ikil ve çoğul görürüz: «ضَرَبَا» (ikisi vurdu), «ضَرَبُوا» (vurdular). O zaman tesniye ve cem‘ nasıl isme mahsus olur? Hâşiye cevaplar: Fiil hep tekildir. İki veya çok olan, fiil değil yapanlardır; elif ve vâv fâil zamiridir, zamir de isimdir (eski Farsça hâşiye). Bir kere vurulmuş olsa bile iki kişi vurduysa «ضَرَبَا» dersin.
+k: “Harekeli tâ” kaydı, «ضَرَبَتْ»deki sâkin tâyı dışarıda bırakır. «ضَارِبَةٌ»nin tâsı i‘râb harekesi alır: «ضَارِبَةٌ», «ضَارِبَةً», «ضَارِبَةٍ». «ضَرَبَتْ»in tâsı ise sâkindir ve fiilin alâmetidir. Aynı harf, harekesine göre iki ayrı türün işaretidir.
+k: Sayalım: elif-lâm, harf-i cer, tenvin, müsnedün ileyh, muzâf, musağğar, mensûb, müsennâ, mecmû‘, mevsûf, harekeli tâ. Toplam on bir alâmet eder. Kâfiye beşini sayar (lâm, cer, tenvin, isnâdün ileyh, izâfet) ve “hassalarındandır” diyerek hepsini saymadığını bildirir.
+or: 40:28 | وقال رجل مؤمن | «رَجُلٌ» fâildir, damme ile merfû‘dur; «مُؤْمِنٌ» sıfatıdır. «رَجُلٌ» hem tenvinli hem müsnedün ileyh hem mevsûftur; bir kelimede üç alâmet birden bulunabilir.
+tb: İsmin alâmetleri: üç kitap yan yana
+| Alâmet | Nahv-i Mîr | Âcurrûmiyye | Kâfiye |
+| Elif-lâm | Var | Var | Var: «دُخُولُ اللَّامِ» |
+| Harf-i cer | Var | Var, harfler tek tek sayılır | Cer içinde |
+| Cer hâli | Ayrıca anılmaz | Var, adı “hafz”dır | Var: «الْجَرّ» |
+| Tenvin | Var | Var | Var |
+| Müsnedün ileyh olmak | Var | Yok | Var |
+| Muzâf olmak | Var | Yok | Var |
+| Tasğîr, nisbet, tesniye, cem‘, sıfat, tâ | Var | Yok | Yok |
+p: وَ عَلَامَتِ فِعْل آنْ اَسْت کِه قَدْ دَرْ اَوَّلَشْ بَاشَدْ، چُونْ: قَدْ ضَرَبَ، یَا سِینْ بَاشَدْ، چُونْ: سَيَضْرِبُ، یَا سَوْفَ بَاشَدْ، چُونْ: سَوْفَ يَضْرِبُ، یَا حَرْفِ جَزْم بُودْ، چُونْ: لَمْ يَضْرِبْ
+t: Fiilin alâmeti şudur: Başında «قَدْ» olur, «قَدْ ضَرَبَ» gibi; yahut sîn olur, «سَيَضْرِبُ» (vuracak) gibi; yahut «سَوْفَ» olur, «سَوْفَ يَضْرِبُ» (ileride vuracak) gibi; yahut cezm harfi olur, «لَمْ يَضْرِبْ» (vurmadı) gibi.
+w: قَدْ = elbette, gerçekten (mâzîde); سَوْفَ = ileride, gelecekte; حَرْفِ جَزْم = fiilin sonunu sâkin yapan harf; بُودْ = olur
+k: Bu dördü başa gelir. «قَدْ» hem mâzîye hem muzâriye girer; mâzîde kesinlik, muzâride çoğu zaman azlık bildirir (müellif bunu âmil olmayan harflerde söyleyecek). Sîn ile «سَوْفَ» yalnız muzâriye girer ve onu geleceğe ayırır (eski Farsça hâşiye).
+k: Cezm harfleri de yalnız muzâriye girer. İsimde cezm olmadığı için «لَمْ» gördüğün yerde arkasındaki kelimenin fiil olduğundan emin olabilirsin. Harekesiz metinde «لم يعلم» yazısını isim diye okuma ihtimali böylece kalkar.
+or: 23:1 | قد أفلح المؤمنون | «قَدْ» tahkik harfidir. «أَفْلَحَ» mâzîdir, feth üzere mebnîdir. «الْمُؤْمِنُونَ» fâildir, vâv ile merfû‘dur.
+or: 78:4 | كلا سيعلمون | Sîn muzâriyi geleceğe çevirir. «يَعْلَمُونَ» nûnun sübûtuyla merfû‘dur, vâv fâilidir.
+or: 102:3 | كلا سوف تعلمون | «سَوْفَ» de aynı işi görür. İkisi de âmil değildir, fiilin i‘râbını değiştirmez; nûn yerinde durur.
+or: 112:3 | لم يلد ولم يولد | «لَمْ» iki muzâriyi de cezmetmiştir; alâmeti sükûndur. Fâil ve nâib-i fâil, içlerindeki gizli «هُوَ»dir.
+p: یَا ضَمِیرِ مَرْفُوعِ مُتَّصِلْ بَدُو پَیْوَنْدَدْ، چُونْ: ضَرَبْتُ، یَا تَایِ سَاکِنْ، چُونْ: ضَرَبَتْ، یَا اَمْر بَاشَدْ، چُونْ: اِضْرِبْ، یَا نَهْی بَاشَدْ، چُونْ: لَا تَضْرِبْ.
+t: Yahut ona bitişik merfû‘ zamir gelir, «ضَرَبْتُ» (vurdum) gibi; yahut sâkin tâ gelir, «ضَرَبَتْ» (o kadın vurdu) gibi; yahut emir olur, «اِضْرِبْ» (vur) gibi; yahut nehiy olur, «لَا تَضْرِبْ» (vurma) gibi.
+w: ضَمِیرِ مَرْفُوعِ مُتَّصِلْ = fiile bitişen özne zamiri; سَاکِنْ = harekesiz; پَیْوَنْدَدْ = bitişir, eklenir
+k: «ضَرَبْتُ» ile «ضَرَبَتْ» harekesiz yazıda aynıdır: «ضربت». Müellif iki misali bilerek arka arkaya koymuştur. Birincide tâ dammelidir ve “ben”dir, fâilin kendisidir. İkincide tâ sâkindir ve yalnız fâilin müennes olduğunu gösteren bir işarettir, fâil değildir. Delili şudur: «ضَرَبَتْ هِنْدٌ» diyebilirsin; tâ fâil olsaydı ikinci bir fâile yer kalmazdı (eski Farsça hâşiye).
+k: Zamirin “merfû‘” olması şarttır. Mansûb ve mecrûr zamirler isme de harfe de bitişir: «غُلَامِي», «إِنِّي». Mütekellim yâsına bakıp “bu fiildir” deme; İbn Akīl de fiilin alâmetini anlatırken bu yâyı ayırır ve yalnız «اِضْرِبِي»deki fâil yâsını alâmet sayar.
+k: Nehiy alâmeti «لَا»dır, ama her «لَا» fiile girmez: «لَا رَجُلَ فِي الدَّارِ»de isme girmiştir. Alâmet olan, muzâriyi cezmedip “yapma” mânâsı veren «لَا»dır.
+kd: Âcurrûmiyye fiilin dört alâmetini sayar: «قَدْ», sîn, «سَوْفَ», sâkin te’nîs tâsı. İbn Akīl fâil tâsını, sâkin tâyı, fâil yâsını ve te’kid nûnunu sayar. Sayılar birbirine ters düşmez; her müellif başlayana en kullanışlı gördüklerini seçer.
+or: 5:3 | أكملت لكم دينكم | «أَكْمَلْتُ» fiiline merfû‘ muttasıl zamir («تُ») bitişmiştir; fâildir, mahallen merfû‘dur. «دِينَ» mef‘ûldür, fetha ile mansûbdur.
+or: 3:35 | إذ قالت امرأت عمران | «قَالَتِ»nin tâsı aslında sâkindir. Burada kesreli okunması i‘râb değildir; arkasındaki sâkin harfle birleşebilsin diye geçici olarak hareke almıştır. «امْرَأَةُ» fâildir, muzâftır.
+p: وَ عَلَامَتِ حَرْف آنْ اَسْت کِه هِیچْ عَلَامَتِی اَزْ عَلَامَاتِ اِسْم وَ فِعْل دَرْ اُو نَبُودْ.
+t: Harfin alâmeti, isim ve fiil alâmetlerinden hiçbirinin onda bulunmamasıdır.
+w: هِیچْ عَلَامَتِی = hiçbir alâmet; نَبُودْ = olmaz, bulunmaz; دَرْ اُو = onda
+k: Harfin alâmeti, alâmetsizliktir. Bir sınıfta iki talebe rozet takar, üçüncüsü takmazsa, rozetsiz olan da belli olmuş olur. Âcurrûmiyye de aynı şeyi söyler: “Harf, isim deliline de fiil deliline de elverişli olmayandır.”
+k: Bu, denemeyi gerektirir. «هَلْ» kelimesini al: elif-lâm koy, olmaz; tenvin ver, olmaz; «قَدْ» getir, olmaz. Öyleyse harftir. Harflerin sayısı az olduğu için bir süre sonra denemene gerek kalmaz, görünce tanırsın.
+dk: Deneme yaparken mânâlı olarak denemelisin. «مِنْ»in başına elif-lâm yazmak mümkündür, ama Arap böyle söylemez. Ölçü kâğıt değil, dilin kullanımıdır.
+or: 2:5 | أولئك على هدى من ربهم | İki harf, üç isim: «عَلَى» ve «مِنْ» harftir, hiçbir alâmet kabul etmez. «هُدًى» tenvinli ve mecrûrdur (takdiren), «رَبِّ» mecrûr ve muzâftır. «أُولَئِكَ» alâmet taşımaz ama müsnedün ileyhtir, demek ki isimdir.
+oz: Cümle en az iki kelimeden olur; biri gizli olabilir. Üst sınırı yoktur.
+oz: Uzun cümlede dört soru sorulur: türü ne, mu‘reb mi, âmil mi, neye bağlı?
+oz: İsmin metindeki on bir alâmeti vardır; en görünenleri elif-lâm, harf-i cer ve tenvindir.
+oz: Fiilin sekiz alâmeti vardır: «قَدْ», sîn, «سَوْفَ», cezm harfi, merfû‘ zamir, sâkin tâ, emir, nehiy.
+oz: Harfin alâmeti, bunların hiçbirini almamaktır.
+al: Şu kelimelerin türünü alâmetiyle söyle: «سَأَقْرَأُ», «الْقَلَمُ», «ضَرَبَتْ», «مَدَنِيٌّ», «إِلَى», «كُتَيْبٌ». | «سَأَقْرَأُ» fiil (sîn), «الْقَلَمُ» isim (elif-lâm), «ضَرَبَتْ» fiil (sâkin tâ), «مَدَنِيٌّ» isim (nisbet yâsı ve tenvin), «إِلَى» harf (alâmet almaz), «كُتَيْبٌ» isim (tasğîr ve tenvin).
+al: «قَامَ» tek başına cümle midir? «قُمْ» cümle midir? | «قُمْ» emirdir, fâili gizli «أَنْتَ»dir; tam cümledir. «قَامَ»nin fâili önceden belli değilse söz tamamlanmaz; «زَيْدٌ قَامَ»de ise gizli «هُوَ» ile cümle olur ve haber yerine geçer.
+al: «هَؤُلَاءِ» kelimesinde elif-lâm da tenvin de yoktur. İsim olduğunu nasıl gösterirsin? | Harf-i cer alır: «مَرَرْتُ بِهَؤُلَاءِ». Müsnedün ileyh de olur: «هَؤُلَاءِ رِجَالٌ».
+al: Dört soruyu «كَتَبَ مُوسَى الدَّرْسَ» cümlesine uygula. | Türler: fiil, isim, isim. «كَتَبَ» mebnî, isimler mu‘reb. Âmil «كَتَبَ»dir; «مُوسَى»yi ref‘ (takdiren), «الدَّرْسَ»i nasb eder. Müsned «كَتَبَ», müsnedün ileyh «مُوسَى»dır.
+al: Harekesiz «ضربت هند» yazısında fiili nasıl okursun, niçin? | «ضَرَبَتْ هِنْدٌ». Fâil «هِنْدٌ» açıkça söylendiği için tâ zamir olamaz; sâkin te’nîs tâsıdır.
+s: «اِضْرِبْ» niçin iki kelime sayılır? | İçinde gizli «أَنْتَ» vardır | Hemzesi ayrı bir harftir | Dört harflidir | Sonunda tenvin vardır || “Vur” emrinde vuracak olan “sen”dir; söylenmez ama hesaba katılır.
+s: Uzun cümleyi çözerken ilk soru hangisidir? | İsim mi, fiil mi, harf mi? | Mansûb mu, mecrûr mu? | Âmil mi, ma‘mûl mü? | Mu‘reb mi, mebnî mi? || Metnin sırası böyledir.
+s: Hangisi ismin alâmetidir? | Harekeli tâ | Sâkin tâ | Sîn | Cezm harfi || Sâkin tâ fiilin alâmetidir.
+s: «ضَرَبَا»daki tesniyeyi hâşiye nasıl açıklar? | İki olan fiil değil fâildir | Fiil iki kere yapılmıştır | Kelime aslında isimdir | Elif te’kid içindir || Elif zamirdir, zamir isimdir.
+s: Harfin alâmeti nedir? | İsim ve fiil alâmetlerinden hiçbirini almaması | Tek harften ibaret olması | Sonunun hep sâkin olması | Cümlenin başında bulunması || «هَلْ» iki harfli, «ثُمَّ» harekelidir; ölçü şekil değil alâmetsizliktir.
+s: «مَدَنِيٌّ» kelimesi hangi alâmetlerle isimdir? | Nisbet ve tenvin | Tasğîr ve tesniye | Harf-i cer ve elif-lâm | Sâkin tâ ve cem‘ || Şeddeli yâ Medine’ye nisbet bildirir, sonunda da tenvin vardır.
+s: Âcurrûmiyye’nin saymadığı, Nahv-i Mîr’in saydığı isim alâmeti hangisidir? | Müsnedün ileyh olmak | Tenvin | Elif-lâm | Harf-i cer || Elif-lâm, harf-i cer ve tenvin iki kitapta da ortaktır.
