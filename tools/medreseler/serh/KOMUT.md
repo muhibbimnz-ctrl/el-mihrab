@@ -48,7 +48,8 @@ s: soru | doğru | yanlış | yanlış | yanlış || kısa izah   ← her bölü
 Derleyici hatasız geçmeli. Yazdığın dosyaları bir kere baştan sona okuyup tercüme, hareke ve şıkları kontrol et; yanlışları düzelt. Sonra tek paragraflık rapor ver: bölüm, öbek, âyet, hadis, temrin, soru, şerh kelimesi sayıları; kaynaktan ayrıldığın yerler; emin olamadığın için bıraktığın veya bir hocanın bakmasını istediğin noktalar.
 
 # İkinci tur ek kuralları (Nûbihar, Nehcü’l-enâm ve sonrası)
-- Çalışma kitabı uygulamada olan kitaplara (`CAL`: emsile, bina, maksud, izzi, avamil, birgivi, izhar…) yeni şerh yazılmaz; var olan kullanılır.
+- Emsile, Binâ, Maksûd, İzzî, Avâmil (Cürcânî ve Birgivî), İzhâr, Zurûf, Kavâid, Âcurrûmiyye, Katr ve Kâfiye **tek kitap hâline getirildi** (`birlestir.py`; bkz. `tools/medreseler/tek/KOMUT.md`). Bunlara yeni şerh yazılmaz; eksik ve düzeltme `tools/medreseler/tek/<kitap>.txt` dosyasına yazılır.
+- Okuma ekranında ve PDF'te her parçanın adı kendiliğinden yazılır (Metin, Tercüme, Kelimeler, Şerh); yeni kitaplar kendiliğinden renkli çıkar (`RENKSIZ` listesi yalnız eski kitaplar içindir).
 Yukarıdaki biçim ve doğruluk kuralları aynen geçerlidir; ek olarak:
 - **Kaynak metin:** `tools/medreseler/kaynak/<kitap>.txt` (ilk satırlar `#` ile nüsha bilgisi; `~a~b` beyit). `--fark` bununla karşılaştırır; "sende" fazla veya eksik kelime kalmaz, kalan her fark raporda gerekçesiyle yazılır.
 - **Klasik şerh:** İzah klasik şerh üzerine kurulur. Şerhten tercüme/özet olan `k:` paragrafının sonuna `(Müellif)` yazılır: `(Teftâzânî)`, `(Kefevî)`. Atıf yalnız **kendi gözünle okuduğun** yer için konur; okuduğun bölümün Arapçasını kısa hâlde `tools/medreseler/kaynak/<kitap>-serh-<sen>.txt` içine sayfa numarasıyla not et (denetçi oradan bakacak). Atıfsız paragraf bizim izahımızdır. İhtilafta her görüş sahibine verilir. Yeni tahkik dipnotu, yeni şerh, hazır Türkçe tercüme, ders notu kopyalanmaz.
