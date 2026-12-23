@@ -1,12 +1,14 @@
-"""Kâfiye çalışma kitabı, 1. kısım: 15 ünite + kısım denemesi (Nahiv.unite_ayetli düzeni). Yeni kısımların üniteleri denemeden SONRA eklenir (ünite sıraları değişmesin).
-Çalıştır: export HAREKE=1; for n in 1 2; do python3 kisa.py kafiye$n.kisa serh_kafiye$n.txt; done; python3 serh.py kafiye serh_kafiye[12].txt
+"""Kâfiye çalışma kitabı (Nahiv.unite_ayetli düzeni), kısım kısım: KISIM listesi. Yeni kısım hep SONA eklenir (ünite sıraları değişmesin; banka anahtarı = ünite sırası).
+Çalıştır: export HAREKE=1; for n in 1 2 3 4 …; do python3 kisa.py kafiye$n.kisa serh_kafiye$n.txt; done; python3 serh.py kafiye serh_kafiye*.txt
           python3 kisa.py banka_kafiye.kisa banka_kafiye.txt && python3 cal_kafiye.py"""
 from ortak import yaz
 from cal_nahiv import Nahiv
 N = Nahiv('kafiye', 'Kâfiye')
 R = lambda b, a, z: [f'{b}.{i}' for i in range(a, z + 1)]
 G = ['Mukaddime', 'Gayr-i munsarif', 'Fâil bahisleri', 'Mübtedâ ve haber', 'Merfûâtın kalanı']
-UNITS = [
+M = ['Mef‘ûller', 'Zarf, leh, maah', 'Hâl ve temyîz', 'İstisnâ', 'Mansûbâtın kalanı']
+GIRIS = 'İki kısım hazır: merfûât (1–15. üniteler) ve mansûbât (17–30. üniteler); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
+BIR = [
  ('Kelime ve kelâm', 'الكلمة والكلام', R(0, 0, 3), G[0], ['Tarifin her kaydının neyi çıkardığını söylemek', 'Kelâmı altı ihtimalden ayırmak']),
  ('İsim ve mu‘reb', 'الاسم والمعرب', R(0, 4, 5), G[0], ['İsmin beş hâssasını bilmek', 'Mu‘rebin tarifi ile hükmünü ayırmak']),
  ('İ‘râb ve âmil', 'الإعراب والعامل', R(1, 0, 1), G[0], ['Ref‘, nasb ve cerrin neyi gösterdiğini söylemek', 'Âmil, mânâ, i‘râb zincirini kurmak']),
@@ -23,21 +25,45 @@ UNITS = [
  ('Taaddüd, fâ ve hazif', 'تعدد الخبر ودخول الفاء والحذف', R(6, 7, 8), G[3], ['Habere fâ girmesinin şartını bilmek', 'Haberin vâcib hazfindeki dört yeri saymak']),
  ('«إِنَّ» haberi, «لَا» haberi, «مَا» ismi', 'خبر إن ولا واسم ما', R(7, 0, 2), G[4], ['Üç merfû‘u birbirinden ayırmak', 'İki «لَا»nın farkını söylemek']),
 ]
+# 2. kısım: mansûbât
+IKI = [
+ ('Mef‘ûl-i mutlak', 'المفعول المطلق', R(8, 0, 2), M[0], ['Te’kîd, nev‘ ve adedi ayırmak', 'Mahzûf fiili takdir etmek']),
+ ('Mef‘ûl-i mutlakta vâcib hazif', 'حذف فعل المفعول المطلق وجوبا', R(8, 3, 5), M[0], ['Altı kıyâsî yeri şartlarıyla saymak', 'Kendisini ve başkasını te’kîdi ayırmak']),
+ ('Mef‘ûlün bih ve münâdâ', 'المفعول به والمنادى', R(9, 0, 1) + R(10, 0, 1), M[0], ['Vâcib hazfin dört bâbını bilmek', 'Münâdânın dört hâlini i‘râb etmek']),
+ ('Münâdânın tâbileri', 'توابع المنادى', R(10, 2, 5), M[0], ['Hangi tâbinin iki vecihli olduğunu bilmek', '«يَا غُلَامِي»nin şekillerini saymak']),
+ ('Terhîm, nüdbe, nidâ harfinin hazfi', 'الترخيم والندبة', R(11, 0, 3), M[0], ['Terhîmde ne kadar kesileceğini hesaplamak', 'Nidâ harfinin düşmediği yerleri bilmek']),
+ ('İştigāl', 'الاشتغال', R(12, 0, 4), M[0], ['Beş hükmü sebepleriyle ayırmak', 'Kamer 49 ile 52 arasındaki farkı açıklamak']),
+ ('Tahzîr ve mef‘ûlün fîh', 'التحذير والمفعول فيه', ['12.5'] + R(13, 0, 1), M[1], ['Tahzîrin câiz kalıplarını kurmak', 'Hangi mekânın nasb edileceğini bilmek']),
+ ('Mef‘ûlün leh ve mef‘ûlün maah', 'المفعول له والمفعول معه', R(13, 2, 4), M[1], ['Lâmın düşme şartlarını uygulamak', 'Atıf ile maiyye arasında seçim yapmak']),
+ ('Hâl', 'الحال', R(14, 0, 4), M[2], ['Hâlin âmilini bulmak', 'Hâl cümlesinin bağını kurmak']),
+ ('Temyîz', 'التمييز', R(15, 0, 5), M[2], ['Müfredden ve nisbetten temyîzi ayırmak', 'Temyîzin kime ait olduğunu bulmak']),
+ ('Müstesnâ', 'المستثنى', R(16, 0, 3), M[3], ['Nasb, bedel ve müferrağı ayırmak', 'Munkatı‘ istisnâyı tanımak']),
+ ('Mahalle göre bedel, «غَيْر» ve «إِلَّا»', 'البدل على المحل وغير', R(16, 4, 7), M[3], ['Lafza bedelin niçin olmadığını söylemek', '«غَيْر»e doğru i‘râbı vermek']),
+ ('«كَانَ» haberi, «إِنَّ» ismi', 'خبر كان واسم إن', R(17, 0, 2), M[4], ['«إِنْ خَيْرًا فَخَيْرٌ»in dört veçhini kurmak', '«أَمَّا أَنْتَ» misalini açmak']),
+ ('Cinsi nefyeden «لَا» ve «مَا» haberi', 'لا النافية للجنس وخبر ما', R(17, 3, 7), M[4], ['«لَا حَوْلَ وَلَا قُوَّةَ»nin beş veçhini saymak', '«مَا»nın amelinin bittiği yerleri bilmek']),
+]
+# (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
+KISIM = [
+ (BIR, '1. kısım denemesi: merfûât', 'اختبار المرفوعات', 'd', ['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (IKI, '2. kısım denemesi: mansûbât', 'اختبار المنصوبات', 'd2', ['8.0', '10.1', '12.0', '14.0', '15.0', '16.1', '17.3'], 'Mansûbâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mef‘ûl-i mutlaktan «مَا» haberine kadar bütün mansûbâttan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+]
 if __name__ == '__main__':
-    UN = [N.unite_ayetli(i, *u) for i, u in enumerate(UNITS)] + [N.deneme(['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.', '')]
-    UN[-1].update(ad='1. kısım denemesi: merfûât', ar='اختبار المرفوعات', grup='Deneme', hedef=['Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek'])
-    OKU = ['Kâfiye’de ilgili bölümü şerhiyle okuyun', '#/oku/kafiye']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Yanlışlarım', '#/yanlislar']]
-    PROG = []
-    for i, U in enumerate(UN[:-1]):
-        PROG.append({"ad": U['ad'], "is": [OKU, [f'Ünite {i + 1}: {U["ad"]}', f'#/calisma/kafiye/{i}']]})
-        if i % 4 == 3: PROG.append({"ad": "Tekrar", "is": TEK + [['Kâfiye alıştırması', '#/oku/kafiye/alistirma']]})
-    PROG.append({"ad": "1. kısım denemesi", "is": [[f'Ünite {len(UN)}: {UN[-1]["ad"]}', f'#/calisma/kafiye/{len(UN) - 1}']]})
-    PROG.append({"ad": "Bitiriş", "is": [['Kâfiye alıştırması: %80 üstü', '#/oku/kafiye/alistirma'], ['Zayıf ünitelere dönün; sonra mansûbât (hazırlanıyor)', '#/kitap/kafiye']]})
     import irab
+    UN, PROG = [], []
+    OKU = ['Kâfiye’de ilgili bölümü şerhiyle okuyun', '#/oku/kafiye']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Yanlışlarım', '#/yanlislar']]
+    for no, (L, ad, ar, ak, kz, hd, ac) in enumerate(KISIM):
+        ilk = len(UN)
+        for j, u in enumerate(L):
+            i = len(UN); UN.append(N.unite_ayetli(i, *u))
+            PROG.append({"ad": u[0], "is": [OKU, [f'Ünite {i + 1}: {u[0]}', f'#/calisma/kafiye/{i}']]})
+            if j % 4 == 3: PROG.append({"ad": "Tekrar", "is": TEK + [['Kâfiye alıştırması', '#/oku/kafiye/alistirma']]})
+        D = N.deneme(kz, ac, '', ak, {str(k + 1) for k in range(ilk, len(UN))}) if no else N.deneme(kz, ac, '', ak, {str(k) for k in range(1, 16)})
+        D.update(ad=ad, ar=ar, grup='Deneme', hedef=[hd]); UN.append(D)
+        PROG.append({"ad": ad, "is": [[f'Ünite {len(UN)}: {ad}', f'#/calisma/kafiye/{len(UN) - 1}']]})
+    PROG.append({"ad": "Bitiriş", "is": [['Kâfiye alıştırması: %80 üstü', '#/oku/kafiye/alistirma'], ['Zayıf ünitelere dönün', '#/kitap/kafiye']]})
     L = [(f'ü{u + 1}.e{e}', E['irab']) for u, U in enumerate(UN) for e, E in enumerate(U['etkinlik']) if E.get('irab')]
-    uy, nq = irab.denetle(L); print(f'{len(L)} cümle ({nq} Kur’an, {sum(1 for _, C in L if C.get("h"))} hadis) denetlendi; {len(uy)} uyarı', *uy, sep='\n  ')
+    uy, nq = irab.denetle(L); print(f'{len(UN)} ünite, {len(L)} cümle ({nq} Kur’an, {sum(1 for _, C in L if C.get("h"))} hadis) denetlendi; {len(uy)} uyarı', *uy, sep='\n  ')
     for U in UN:
         for E in U['etkinlik']: E.pop('irab', None)
     yaz('kafiye', {"id": "kafiye", "baslik": "Kâfiye Çalışma Kitabı",
-      "giris": "Birinci kısım: mukaddimeden merfûâtın sonuna kadar 15 ünite ve bir deneme. Mansûbât ve sonrası hazırlanıyor. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.",
-      "uniteler": UN, "program": PROG})
+      "giris": GIRIS, "uniteler": UN, "program": PROG})

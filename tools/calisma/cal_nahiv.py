@@ -186,8 +186,9 @@ class Nahiv:
         E.append(kloz(refs, 4, rnd, self.P_, self.ad))
         E = [e for e in E if e.get('tip') in ('bilgi', 'ara') or e.get('maddeler')]
         return {"ad": ad, "ar": ar, "grup": grup, "bolum": int(refs[0].split('.')[0]), "hedef": hedef, "etkinlik": E}
-    def deneme(self, kloz_refs, metin, sonraki):
-        rnd = random.Random(f'{self.id}-d'); B = self.BK['d']
+    def deneme(self, kloz_refs, metin, sonraki, ak='d', kume=None):
+        """ak: bankadaki deneme anahtarı (d, d2 …); kume: dönüştürme ve karışık cümlelerin alınacağı ünite anahtarları (boşsa hepsi)"""
+        rnd = random.Random(f'{self.id}-{ak}'); B = self.BK[ak]; BK = {k: U for k, U in self.BK.items() if k == ak or (k in kume if kume else k[0] != 'd')}
         E = [{"tip": "bilgi", "baslik": "Genel deneme", "p": [metin]}]
         for j, C in enumerate([c for c in B['ir'] if not c['q'] and not c.get('h')]): E.append(tahlil(f'Cümle i‘râbı {j + 1}', C, rnd))
         for C in [c for c in B['ir'] if c['q']]: E.append(tahlil('Kur’an’dan i‘râb', C, rnd))
@@ -196,9 +197,9 @@ class Nahiv:
             E.append({"tip": "sec", "baslik": "Âyet hangi kâideye delildir?", "maddeler": []})
             for C, (d, *y) in B['sh']:
                 o = [d] + y; rnd.shuffle(o); E[-1]["maddeler"].append({"s": f'«{C["c"]}» ({C["qa"]})', "k": o, "d": o.index(d), "a": f'Doğrusu: {d}.'})
-        tum = [C for k, U in self.BK.items() for C in U['ir'] if not C['q']]
+        tum = [C for k, U in BK.items() for C in U['ir'] if not C['q']]
         E.append(amil(rnd.sample(tum, min(20, len(tum))), rnd, 10)); E.append(hareke(rnd.sample(tum, min(30, len(tum))), rnd, 10))
-        dn = B['dn'] + [rnd.choice(U['dn']) for k, U in sorted(self.BK.items()) if k != 'd' and U['dn']][:8]
+        dn = B['dn'] + [rnd.choice(U['dn']) for k, U in sorted(BK.items()) if k != ak and U['dn']][:8]
         E.append(donustur(dn, rnd)); E.append(dy(B['dy'], 'Doğru mu, yanlış mı?'))
         E.append(kloz(kloz_refs, 6, rnd, self.P_, self.ad))
         return {"ad": f"Genel deneme ({self.ad}’in bitirişi)", "ar": "اختبار عام", "grup": "Genel deneme", "hedef": ['Kitabın bütün konularını karışık cümlelerde tanımak ve i‘râb etmek'], "etkinlik": E}
