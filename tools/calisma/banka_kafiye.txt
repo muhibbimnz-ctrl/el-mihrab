@@ -1,0 +1,520 @@
+# KÂFİYE ÇALIŞMA KİTABI — cümle bankası, 1. kısım (merfûât). Açılışı: python3 kisa.py banka_kafiye.kisa banka_kafiye.txt
+
+@@ 1
+ir: الْعِلْمُ نُورٌ ~~ İlim nurdur.
+i: الْعِلْمُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: نُورٌ | haber | merfû‘ | damme | ibtidâ |
+ir: 112:2 | ﴿اللَّهُ الصَّمَدُ﴾ ~~ Allah Samed’dir.
+i: اللَّهُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: الصَّمَدُ | haber | merfû‘ | damme | ibtidâ |
+ir: 39:69 | ﴿أَشْرَقَتِ الْأَرْضُ بِنُورِ رَبِّهَا﴾ ~~ Yer, Rabbinin nuruyla aydınlandı.
+i: أَشْرَقَتِ | fiil-i mâzî | mebnî | feth üzere | — |
+i: الْأَرْضُ | fâil | merfû‘ | damme | أَشْرَقَتِ |
+i: بِ | harf-i cer | mebnî | kesr üzere | — |
+i: نُورِ | mecrûr | mecrûr | kesra | بِ |
+i: رَبِّ | muzâfun ileyh | mecrûr | kesra | نُورِ |
+i: هَا | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | رَبِّ |
+ir: h:muslim | وَالصَّبْرُ ضِيَاءٌ ~~ Sabır ışıktır.
+i: وَ | harf-i atf | mebnî | feth üzere | — |
+i: الصَّبْرُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: ضِيَاءٌ | haber | merfû‘ | damme | ibtidâ |
+sh: 17:81 | وَزَهَقَ الْبَاطِلُ | Kelâm fiil ile isimden kurulur | Kelâm iki isimden kurulur | Bu bir terkîb-i izâfîdir
+sh: 9:40 | وَكَلِمَةُ اللَّهِ هِيَ الْعُلْيَا | “Kelime” burada lügat mânâsındadır (söz) | “Kelime” ıstılah mânâsındadır | “Kelime” harf demektir
+sh: 1:5 | إِيَّاكَ نَعْبُدُ | Mef‘ûlün öne geçmesi hasr bildirir | Mef‘ûl fâilin yerine geçmiştir | Zamir mübtedâdır
+dn: Tarifteki «لَفْظ» kaydı neyi çıkarır? | yazı ve işareti | mânâsız sesleri | cümleyi
+dn: Tarifteki «مُفْرَد» kaydı neyi çıkarır? | غُلَامُ زَيْدٍ | دَيْزٌ | مِنْ
+dn: Hangi ikili kelâm olamaz? | fiil + harf | isim + isim | fiil + isim
+dy: + «أَمْسِ» zaman bildirir fakat isimdir. |
+dy: - «اضْرِبْ» tek kelime olduğu için kelâm değildir. | İçinde gizli «أَنْتَ» vardır.
+dy: + Kelimenin üçe hasrı “evet-hayır” sorularıyla ispat edilir. |
+dy: - «مِنْ» harfinin mânâsı kendisindedir. | Mânâsı başka kelimeyle ortaya çıkar.
+dy: + Müsnedün ileyh ancak isim olur. |
+
+@@ 2
+ir: كِتَابُ الْأُسْتَاذِ جَدِيدٌ ~~ Hocanın kitabı yenidir.
+i: كِتَابُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: الْأُسْتَاذِ | muzâfun ileyh | mecrûr | kesra | كِتَابُ |
+i: جَدِيدٌ | haber | merfû‘ | damme | ibtidâ |
+ir: 2:2 | ﴿هُدًى لِلْمُتَّقِينَ﴾ ~~ Bu, müttakîler için bir rehberdir.
+i: هُدًى | mahzûf mübtedânın haberi | merfû‘ | takdîrî damme | ibtidâ |
+i: لِ | harf-i cer | mebnî | kesr üzere | — |
+i: لْمُتَّقِينَ | mecrûr | mecrûr | yâ | لِ |
+ir: 55:1 | ﴿الرَّحْمَنُ﴾ ~~ Rahmân.
+i: الرَّحْمَنُ | mübtedâ | merfû‘ | damme | ibtidâ |
+ir: h:bukhari | الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ ~~ Zulüm, kıyamet günü karanlıklardır.
+i: الظُّلْمُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: ظُلُمَاتٌ | haber | merfû‘ | damme | ibtidâ |
+i: يَوْمَ | zarf (mef‘ûlün fîh) | mansûb | fetha | ظُلُمَاتٌ |
+i: الْقِيَامَةِ | muzâfun ileyh | mecrûr | kesra | يَوْمَ |
+sh: 48:29 | مُحَمَّدٌ رَسُولُ اللَّهِ | İsnâd ve tenvîn ismin hâssalarıdır | Sâkin tâ ismin hâssasıdır | Harf mübtedâ olabilir
+sh: 47:2 | وَآمَنُوا بِمَا نُزِّلَ | «مَا» harfe benzediği için mebnîdir | «مَا» mu‘rebdir | «مَا» fiildir
+sh: 110:1 | إِذَا جَاءَ نَصْرُ اللَّهِ | «نَصْر» zamana bitişik olmadığı için isimdir | «نَصْر» fiildir | «جَاءَ» isimdir
+dn: Mebniyyü’l-asl hangisidir? | mâzî fiil | muzâri fiil | ism-i işaret
+dn: İbnü’l-Hâcib’e göre sonun değişmesi mu‘rebin nesidir? | hükmü | tarifi | sebebi
+dn: Cer niçin isme mahsustur? | muzâfun ileyhin alâmeti olduğu için | ağır olduğu için | zamana delâlet ettiği için
+dy: + «مِنْ خَوَاصِّهِ» sözü hâssaların hepsinin sayılmadığını gösterir. |
+dy: - Zemahşerî ile İbnü’l-Hâcib, tek başına sayılan isimlerin i‘râbında aynı görüştedir. | İbnü’l-Hâcib terkîbi şart koşar, Zemahşerî elverişliliği yeterli görür.
+dy: + Mu‘rebi “değişen” diye tarif etmek devre yol açar. |
+dy: - Emr-i hâzır mebniyyü’l-asl değildir. | Mâzî, emir ve harf üç asıldır.
+dy: + İzâfet ismin hâssasıdır. |
+
+@@ 3
+ir: زَارَ زَيْدٌ عَمْرًا ~~ Zeyd Amr’ı ziyaret etti.
+i: زَارَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: زَيْدٌ | fâil | merfû‘ | damme | زَارَ |
+i: عَمْرًا | mef‘ûlün bih | mansûb | fetha | زَارَ |
+ir: 27:16 | ﴿وَرِثَ سُلَيْمَانُ دَاوُودَ﴾ ~~ Süleyman Dâvûd’a vâris oldu.
+i: وَرِثَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: سُلَيْمَانُ | fâil | merfû‘ | damme | وَرِثَ |
+i: دَاوُودَ | mef‘ûlün bih | mansûb | fetha | وَرِثَ |
+ir: 33:22 | ﴿صَدَقَ اللَّهُ وَرَسُولُهُ﴾ ~~ Allah doğru söyledi, Resûlü de.
+i: صَدَقَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: اللَّهُ | fâil | merfû‘ | damme | صَدَقَ |
+i: وَ | harf-i atf | mebnî | feth üzere | — |
+i: رَسُولُ | ma‘tûf | merfû‘ | damme | tâbi |
+i: هُ | muzâfun ileyh | mebnî, mahallen mecrûr | damm üzere | رَسُولُ |
+sh: 2:124 | ابْتَلَى إِبْرَاهِيمَ رَبُّهُ | Fâili sıra değil ref‘ gösterir | İlk isim her zaman fâildir | İki isim de merfû‘dur
+sh: 2:251 | وَقَتَلَ دَاوُودُ جَالُوتَ | Ref‘ fâilliğin, nasb mef‘ûllüğün alâmetidir | Ref‘ mef‘ûllüğün alâmetidir | İkisi de izâfet bildirir
+sh: 4:164 | وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا | Âmil «كَلَّمَ», doğurduğu mânâ fâillik ve mef‘ûllük | Âmil ibtidâdır | Âmil harf-i cerdir
+dn: Zincirin doğru sırası: | âmil → mânâ → i‘râb | mânâ → âmil → i‘râb | i‘râb → mânâ → âmil
+dn: Mebnînin lakaplarından biri: | ضَمّ | رَفْع | جَرّ
+dn: Mübtedânın âmili: | mânevî | lafzî | yoktur
+dy: + Müellife göre i‘râb harekenin kendisidir. |
+dy: - Cer fâilliğin alâmetidir. | İzâfetin alâmetidir.
+dy: + Hâl ve temyîz mef‘ûle katılan mansûblardandır. |
+dy: - İ‘râb mânâyı göstermez, yalnız okunuş içindir. | Üç mânâyı göstermek için konmuştur.
+dy: + Kitabın merfûât, mansûbât, mecrûrât düzeni i‘râbın üç nev‘ine dayanır. |
+
+@@ 4
+ir: جَاءَ أَخَوَاكَ ~~ İki kardeşin geldi.
+i: جَاءَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: أَخَوَا | fâil | merfû‘ | elif | جَاءَ |
+i: كَ | muzâfun ileyh | mebnî, mahallen mecrûr | feth üzere | أَخَوَا |
+ir: 12:8 | ﴿إِنَّ أَبَانَا لَفِي ضَلَالٍ مُبِينٍ﴾ ~~ Babamız açık bir yanılgı içindedir.
+i: إِنَّ | inne (tekîd ve nasb harfi) | mebnî | feth üzere | — |
+i: أَبَا | inne’nin ismi | mansûb | elif | إِنَّ |
+i: نَا | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | أَبَا |
+i: لَ | lâm-ı ibtidâ (te’kîd) | mebnî | feth üzere | — |
+i: فِي | harf-i cer | mebnî | sükûn üzere | — |
+i: ضَلَالٍ | mecrûr | mecrûr | kesra | فِي |
+i: مُبِينٍ | sıfat | mecrûr | kesra | tâbi |
+ir: 18:46 | ﴿الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا﴾ ~~ Mal ve evlat dünya hayatının süsüdür.
+i: الْمَالُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: وَ | harf-i atf | mebnî | feth üzere | — |
+i: الْبَنُونَ | ma‘tûf | merfû‘ | vâv | tâbi |
+i: زِينَةُ | haber | merfû‘ | damme | ibtidâ |
+i: الْحَيَاةِ | muzâfun ileyh | mecrûr | kesra | زِينَةُ |
+i: الدُّنْيَا | sıfat | mecrûr | takdîrî kesra | tâbi |
+ir: h:bukhari | كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ ~~ İki kelime vardır ki dile hafiftir.
+i: كَلِمَتَانِ | mübtedâ | merfû‘ | elif | ibtidâ |
+i: خَفِيفَتَانِ | sıfat | merfû‘ | elif | tâbi |
+i: عَلَى | harf-i cer | mebnî | sükûn üzere | — |
+i: اللِّسَانِ | mecrûr | mecrûr | kesra | عَلَى |
+sh: 12:59 | بِأَخٍ لَكُمْ مِنْ أَبِيكُمْ | Muzâf olmayan «أَخ» hareke, muzâf «أَب» harf ile i‘râb edilir | İkisi de harfle i‘râb edilir | İkisi de mebnîdir
+sh: 13:7 | وَلِكُلِّ قَوْمٍ هَادٍ | İstiskāl: ref‘ takdîrî | Teazzür: üç hâl takdîrî | Ref‘ vâv iledir
+sh: 11:114 | إِنَّ الْحَسَنَاتِ يُذْهِبْنَ | Cem‘-i müennes sâlimde nasb kesra iledir | Bu kelime mecrûrdur | Gayr-i munsariftir
+dn: «جَاءَ مُسْلِمُونَ» + mütekellim yâ’sı: | جَاءَ مُسْلِمِيَّ | جَاءَ مُسْلِمُونِي | جَاءَ مُسْلِمُويَ
+dn: «رَأَيْتُ ... الرَّجُلَيْنِ»: | رَأَيْتُ كِلَا الرَّجُلَيْنِ | رَأَيْتُ كِلَيِ الرَّجُلَيْنِ | رَأَيْتُ كِلَاهُمَا الرَّجُلَيْنِ
+dn: «مَرَرْتُ بِـ» + «ذُو عِلْمٍ»: | مَرَرْتُ بِذِي عِلْمٍ | مَرَرْتُ بِذُو عِلْمٍ | مَرَرْتُ بِذَا عِلْمٍ
+dy: + «عَصًا»da i‘râbın gizlenmesi teazzürdendir. |
+dy: - «قَاضِيًا»da i‘râb takdîrîdir. | Fetha hafif olduğu için açıktır.
+dy: + Tesniyede yâ’dan önce fetha vardır. |
+dy: - «حَمُوكَ» kâfın fethasıyla okunur. | Kadına muzâf olduğu için «حَمُوكِ»dir.
+dy: + «عِشْرُونَ» cem‘-i müzekker sâlime mülhaktır. |
+
+@@ 5
+ir: سَلَّمَ عُمَرُ عَلَى أَحْمَدَ ~~ Ömer Ahmed’e selâm verdi.
+i: سَلَّمَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: عُمَرُ | fâil | merfû‘ | damme | سَلَّمَ |
+i: عَلَى | harf-i cer | mebnî | sükûn üzere | — |
+i: أَحْمَدَ | mecrûr | mecrûr | fetha | عَلَى |
+ir: 2:184 | ﴿مِنْ أَيَّامٍ أُخَرَ﴾ ~~ Başka günlerden.
+i: مِنْ | harf-i cer | mebnî | sükûn üzere | — |
+i: أَيَّامٍ | mecrûr | mecrûr | kesra | مِنْ |
+i: أُخَرَ | sıfat | mecrûr | fetha | tâbi | Adl ve vasıf.
+ir: 34:13 | ﴿يَعْمَلُونَ لَهُ مَا يَشَاءُ مِنْ مَحَارِيبَ﴾ ~~ Ona mihraplar yaparlar.
+i: يَعْمَلُونَ | fiil-i muzâri‘ | merfû‘ | nûnun sübûtu | tecerrüd |
+i: لَ | harf-i cer | mebnî | feth üzere | — |
+i: هُ | mecrûr | mebnî, mahallen mecrûr | damm üzere | لَ |
+i: مَا | mef‘ûlün bih | mebnî, mahallen mansûb | sükûn üzere | يَعْمَلُونَ |
+i: يَشَاءُ | fiil-i muzâri‘ | merfû‘ | damme | tecerrüd |
+i: مِنْ | harf-i cer | mebnî | sükûn üzere | — |
+i: مَحَارِيبَ | mecrûr | mecrûr | fetha | مِنْ | Müntehe’l-cümû‘.
+sh: 4:163 | وَأَوْحَيْنَا إِلَى إِبْرَاهِيمَ | Gayr-i munsarifin cerri fetha iledir | Mef‘ûl olduğu için mansûbdur | Mebnîdir
+sh: 35:1 | مَثْنَى وَثُلَاثَ وَرُبَاعَ | Tahkîkî adl ve vasıf | Takdîrî adl ve alemlik | Ucme ve alemlik
+sh: 76:4 | سَلَاسِلَ وَأَغْلَالًا | Tenvînli kıraat tenâsüb içindir | Tenvînli kıraat zarûret içindir | «سَلَاسِل» müfreddir
+dn: «عُمَرُ»deki adl: | takdîrî | tahkîkî | kıyâsî
+dn: «بِنِسْوَةٍ أَرْبَعٍ»de «أَرْبَع» niçin munsariftir? | aslında sayı (isim) olduğu için | müennes olduğu için | alem olduğu için
+dn: Pranga mânâsındaki «أَدْهَم»: | مَرَرْتُ بِأَدْهَمَ | مَرَرْتُ بِأَدْهَمٍ | مَرَرْتُ بِأَدْهَمِ
+dy: + Gayr-i munsarif, iki fer‘likle fiile benzer. |
+dy: - Vasıfta kelimenin şimdiki kullanımına bakılır. | Aslına bakılır.
+dy: + Te’nîs elifi tek başına iki illet yerine geçer. |
+dy: - «مَقُولٌ» adle misaldir. | Sarf kâidesiyle değişme adl değildir.
+dy: + «أَجْدَل»in men‘i zayıftır, çünkü aslen sıfat olduğu kesin değildir. |
+
+@@ 6
+ir: مَرَّتْ زَيْنَبُ بِمَسَاجِدَ ~~ Zeyneb mescitlere uğradı.
+i: مَرَّتْ | fiil-i mâzî | mebnî | feth üzere | — |
+i: زَيْنَبُ | fâil | merfû‘ | damme | مَرَّتْ |
+i: بِ | harf-i cer | mebnî | kesr üzere | — |
+i: مَسَاجِدَ | mecrûr | mecrûr | fetha | بِ |
+ir: 11:89 | ﴿وَمَا قَوْمُ لُوطٍ مِنْكُمْ بِبَعِيدٍ﴾ ~~ Lût kavmi sizden uzak değildir.
+i: وَ | harf-i atf | mebnî | feth üzere | — |
+i: مَا | leyse’ye benzeyen harf | mebnî | sükûn üzere | — |
+i: قَوْمُ | mâ’nın ismi | merfû‘ | damme | مَا |
+i: لُوطٍ | muzâfun ileyh | mecrûr | kesra | قَوْمُ | Üç harfli, ortası sâkin: munsarif.
+i: مِنْ | harf-i cer | mebnî | sükûn üzere | — |
+i: كُمْ | mecrûr | mebnî, mahallen mecrûr | sükûn üzere | مِنْ |
+i: بِ | zâid harf | mebnî | kesr üzere | — |
+i: بَعِيدٍ | mâ’nın haberi | lafzen mecrûr, mahallen mansûb | kesra | مَا |
+ir: 2:102 | ﴿عَلَى الْمَلَكَيْنِ بِبَابِلَ﴾ ~~ Bâbil’deki iki meleğe.
+i: عَلَى | harf-i cer | mebnî | sükûn üzere | — |
+i: الْمَلَكَيْنِ | mecrûr | mecrûr | yâ | عَلَى |
+i: بِ | harf-i cer | mebnî | kesr üzere | — |
+i: بَابِلَ | mecrûr | mecrûr | fetha | بِ | Alemlik ve ucme (veya te’nîs).
+sh: 71:1 | إِنَّا أَرْسَلْنَا نُوحًا | Üç harfli, ortası sâkin a‘cemî alem munsariftir | A‘cemî alem her zaman gayr-i munsariftir | «نُوح» Arapçadır
+sh: 74:42 | مَا سَلَكَكُمْ فِي سَقَرَ | Ortasının harekeli olması mânevî te’nîsi kesinleştirir | Tâ ile te’nîs | Fiil vezni
+sh: 7:41 | وَمِنْ فَوْقِهِمْ غَوَاشٍ | «جَوَارٍ» gibidir: ref‘ ve cerde tenvîn alır | Munsarif müfreddir | Tenâsüb için tenvîn almıştır
+sh: 67:5 | بِمَصَابِيحَ | Müntehe’l-cümû‘ tek başına yeter | Alemlik ve ucme | Vasıf ve adl
+dn: Erkeğe verilen «عَقْرَب»: | gayr-i munsarif | munsarif | mebnî
+dn: Erkeğe verilen «قَدَم»: | munsarif | gayr-i munsarif | mebnî
+dn: «فَرَازِنَةٌ» niçin munsariftir? | sonunda tâ olduğu için | müfred olduğu için | alem olduğu için
+dy: + «هِنْدٌ»de iki vecih câizdir. |
+dy: - «حَضَاجِرُ» sırtlanın çoğuludur. | Sırtlana alemdir; cemiden nakledilmiştir.
+dy: + Ma‘rife çeşitlerinden yalnız alemlik illet sayılır. |
+dy: - «لِجَام» a‘cemî dilde alemdi. | Cins ismiydi; bu yüzden ucme tesir etmez.
+dy: + «سَرَاوِيل»i munsarif okuyana itiraz düşmez. |
+
+@@ 7
+ir: يَسْكُنُ عُثْمَانُ فِي بَيْتٍ حَسَنٍ ~~ Osman güzel bir evde oturuyor.
+i: يَسْكُنُ | fiil-i muzâri‘ | merfû‘ | damme | tecerrüd |
+i: عُثْمَانُ | fâil | merfû‘ | damme | يَسْكُنُ |
+i: فِي | harf-i cer | mebnî | sükûn üzere | — |
+i: بَيْتٍ | mecrûr | mecrûr | kesra | فِي |
+i: حَسَنٍ | sıfat | mecrûr | kesra | tâbi |
+ir: 3:35 | ﴿قَالَتِ امْرَأَتُ عِمْرَانَ﴾ ~~ İmrân’ın karısı dediğinde.
+i: قَالَتِ | fiil-i mâzî | mebnî | feth üzere | — |
+i: امْرَأَتُ | fâil | merfû‘ | damme | قَالَتِ |
+i: عِمْرَانَ | muzâfun ileyh | mecrûr | fetha | امْرَأَتُ |
+ir: 12:99 | ﴿ادْخُلُوا مِصْرَ إِنْ شَاءَ اللَّهُ آمِنِينَ﴾ ~~ Allah dilerse güven içinde Mısır’a girin.
+i: ادْخُلُوا | fiil-i emir | mebnî | nûnun hazfi üzere | — |
+i: مِصْرَ | mef‘ûlün bih | mansûb | fetha | ادْخُلُوا |
+i: إِنْ | şart harfi | mebnî | sükûn üzere | — |
+i: شَاءَ | fiil-i mâzî (şart fiili) | mebnî, mahallen meczûm | feth üzere | إِنْ |
+i: اللَّهُ | fâil | merfû‘ | damme | شَاءَ |
+i: آمِنِينَ | hâl | mansûb | yâ | ادْخُلُوا |
+sh: 2:61 | اهْبِطُوا مِصْرًا | Nekre olunca munsarif olmuştur | Alem olduğu için tenvîn almıştır | Zarûretten tenvîn almıştır
+sh: 95:4 | فِي أَحْسَنِ تَقْوِيمٍ | İzâfet kesrayı geri getirir | Lâm kesrayı geri getirir | Tenâsüb için kesra almıştır
+sh: 20:86 | غَضْبَانَ أَسِفًا | Müennesi «فَعْلَى» olan elif-nûnlu sıfat | Alem olan elif-nûnlu isim | Fiil vezni
+sh: 2:187 | عَاكِفُونَ فِي الْمَسَاجِدِ | Lâm kesrayı geri getirir | Cemi illeti burada yoktur | «الْمَسَاجِدِ» mansûbdur
+dn: «نَدْمَانٌ» (nedîm) niçin munsariftir? | müennesi «نَدْمَانَةٌ» olduğu için | müennesi «نَدْمَى» olduğu için | müennesi olmadığı için
+dn: «رَحْمَان» hangi şarta göre munsariftir? | «فَعْلَى»nın bulunması | «فَعْلَانَة»nin bulunmaması | alemlik
+dn: Alem iken nekre yapılan «أَحْمَر» Sîbeveyhi’ye göre: | gayr-i munsarif | munsarif | mebnî
+dy: + Adl ile fiil vezni bir kelimede toplanmaz. |
+dy: - «عَبْدُ اللَّهِ»de terkîb illeti tesir eder. | İzâfî terkîb kesrayı geri getirir; tesir etmez.
+dy: + «يَعْمَلٌ» tâ kabul ettiği için munsariftir. |
+dy: - «عُمَر» nekre olunca hiç illeti kalmaz. | Adl kalır; tek illet yetmez.
+dy: + Alemlik ve vasıf birbirine zıttır. |
+
+@@ 8
+ir: مَدَحَ زَيْدًا غُلَامُهُ ~~ Zeyd’i kölesi övdü.
+i: مَدَحَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: زَيْدًا | mef‘ûlün bih | mansûb | fetha | مَدَحَ |
+i: غُلَامُ | fâil | merfû‘ | damme | مَدَحَ |
+i: هُ | muzâfun ileyh | mebnî, mahallen mecrûr | damm üzere | غُلَامُ |
+ir: 63:1 | ﴿جَاءَكَ الْمُنَافِقُونَ﴾ ~~ Münafıklar sana geldiğinde.
+i: جَاءَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: كَ | mef‘ûlün bih | mebnî, mahallen mansûb | feth üzere | جَاءَ |
+i: الْمُنَافِقُونَ | fâil | merfû‘ | vâv | جَاءَ |
+ir: 40:52 | ﴿لَا يَنْفَعُ الظَّالِمِينَ مَعْذِرَتُهُمْ﴾ ~~ Zalimlere mazeretleri fayda vermez.
+i: لَا | nefiy harfi | mebnî | sükûn üzere | — |
+i: يَنْفَعُ | fiil-i muzâri‘ | merfû‘ | damme | tecerrüd |
+i: الظَّالِمِينَ | mef‘ûlün bih | mansûb | yâ | يَنْفَعُ |
+i: مَعْذِرَتُ | fâil | merfû‘ | damme | يَنْفَعُ |
+i: هُمْ | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | مَعْذِرَتُ |
+ir: h:bukhari | تَابَ اللَّهُ عَلَيْهِ ~~ Allah onun tövbesini kabul eder.
+i: تَابَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: اللَّهُ | fâil | merfû‘ | damme | تَابَ |
+i: عَلَيْ | harf-i cer | mebnî | sükûn üzere | — |
+i: هِ | mecrûr | mebnî, mahallen mecrûr | kesr üzere | عَلَيْ |
+sh: 35:28 | إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ | Hasredilen fâilin tehiri vâcibdir | Hasredilen mef‘ûlün tehiri vâcibdir | Fâil mahzûftur
+sh: 20:67 | فَأَوْجَسَ فِي نَفْسِهِ خِيفَةً مُوسَى | Zamir lafızda sonra, rütbede önce olana dönebilir | Zamir hem lafızda hem rütbede sonra olana dönmüştür | Zamir «خِيفَةً»ye döner
+sh: 2:9 | وَمَا يَخْدَعُونَ إِلَّا أَنْفُسَهُمْ | Fâil muttasıl zamirdir, mef‘ûl hasredilmiştir: fâil öne | Fâil hasredilmiştir: tehir vâcib | Fâil mahzûftur
+dn: «Amr’ı yalnız Zeyd dövdü»: | مَا ضَرَبَ عَمْرًا إِلَّا زَيْدٌ | مَا ضَرَبَ زَيْدٌ إِلَّا عَمْرًا | مَا ضَرَبَ إِلَّا عَمْرًا زَيْدٌ
+dn: Hangisi mümtenidir? | ضَرَبَ غُلَامُهُ زَيْدًا | ضَرَبَ غُلَامَهُ زَيْدٌ | ضَرَبَ زَيْدًا غُلَامُهُ
+dn: «زَارَ مُوسَى عِيسَى» – ziyaret eden: | مُوسَى | عِيسَى | belirsiz
+dy: + «أَكَلَ الْكُمَّثْرَى يَحْيَى»de karîne olduğu için sıra serbesttir. |
+dy: - «زَيْدٌ قَامَ»de «زَيْدٌ» fâildir. | Fiilden önce geldiği için mübtedâdır.
+dy: + «مَاتَ زَيْدٌ»de «زَيْدٌ» fâildir. |
+dy: - Son kayıt «عَلَى جِهَةِ قِيَامِهِ بِهِ» mübtedâyı çıkarır. | Nâib-i fâili çıkarır; mübtedâyı «قُدِّمَ عَلَيْهِ» çıkarır.
+dy: + İsm-i fâil de fâil alır. |
+
+@@ 9
+ir: رَآنِي وَرَأَيْتُ زَيْدًا ~~ Beni gördü, ben de Zeyd’i gördüm.
+i: رَآ | fiil-i mâzî | mebnî | mukadder feth üzere | — |
+i: نِ | nûn-ı vikâye | mebnî | kesr üzere | — |
+i: ي | mef‘ûlün bih | mebnî, mahallen mansûb | sükûn üzere | رَآ |
+i: وَ | harf-i atf | mebnî | feth üzere | — |
+i: رَأَيْ | fiil-i mâzî | mebnî | sükûn üzere | — |
+i: تُ | fâil | mebnî, mahallen merfû‘ | damm üzere | رَأَيْ |
+i: زَيْدًا | mef‘ûlün bih | mansûb | fetha | رَأَيْ | İkinci amel etti; birincinin fâili gizli «هُوَ»dir.
+ir: 9:6 | ﴿إِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ﴾ ~~ Müşriklerden biri senden eman dilerse ona eman ver.
+i: إِنْ | şart harfi | mebnî | sükûn üzere | — |
+i: أَحَدٌ | fâil | merfû‘ | damme | mahzûf «اسْتَجَارَ» |
+i: مِنَ | harf-i cer | mebnî | feth üzere | — |
+i: الْمُشْرِكِينَ | mecrûr | mecrûr | yâ | مِنَ |
+i: اسْتَجَارَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: كَ | mef‘ûlün bih | mebnî, mahallen mansûb | feth üzere | اسْتَجَارَ |
+i: فَ | cevap fâ’sı | mebnî | feth üzere | — |
+i: أَجِرْ | fiil-i emir | mebnî | sükûn üzere | — |
+i: هُ | mef‘ûlün bih | mebnî, mahallen mansûb | damm üzere | أَجِرْ |
+ir: 82:1 | ﴿إِذَا السَّمَاءُ انْفَطَرَتْ﴾ ~~ Gök yarıldığında.
+i: إِذَا | zarf (mef‘ûlün fîh) | mebnî, mahallen mansûb | sükûn üzere | mahzûf cevap |
+i: السَّمَاءُ | fâil | merfû‘ | damme | mahzûf «انْفَطَرَتْ» |
+i: انْفَطَرَتْ | fiil-i mâzî | mebnî | feth üzere | — |
+sh: 84:1 | إِذَا السَّمَاءُ انْشَقَّتْ | Fiil vücûben mahzûftur; isim fâildir | İsim mübtedâdır, haberi fiildir | İsim nâib-i fâildir
+sh: 43:87 | مَنْ خَلَقَهُمْ لَيَقُولُنَّ اللَّهُ | Sorunun karînesiyle fiil câizen hazfedilmiştir | Fiil vücûben hazfedilmiştir | Fâil hazfedilmiştir
+sh: 18:96 | آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا | Tenâzu‘: ikinci fiil amel etmiştir | Tenâzu‘: birinci fiil amel etmiştir | Tenâzu‘ yoktur
+dn: Basra yoluyla: «الزَّيْدَانِ» iki fiilin de fâili | ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ | ضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ | ضَرَبَانِي وَأَكْرَمَانِي الزَّيْدَيْنِ
+dn: Kûfe yoluyla: | ضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ | ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ | ضَرَبَنِي وَأَكْرَمَنِي الزَّيْدَيْنِ
+dn: Birinci fiilin fâilini hazfeden kimdir? | Kisâî | Ferrâ | Sîbeveyhi
+dy: + Fâil umde olduğu için cumhûr onu hazfetmez, zamir yapar. |
+dy: - «كَفَانِي وَلَمْ أَطْلُبْ قَلِيلٌ» müellife göre tenâzu‘dur. | Mânâ bozulacağı için değildir.
+dy: + «إِنْ» yalnız fiile girdiği için «أَحَدٌ» mübtedâ olamaz. |
+dy: - Basra ile Kûfe’nin ihtilafı câiz olup olmamasındadır. | İkisi de câizdir; ihtilaf hangisinin evlâ olduğundadır.
+dy: + «نَعَمْ» cevabında fiil de fâil de mahzûftur. |
+
+@@ 10
+ir: أُخِذَ اللِّصُّ يَوْمَ الْجُمُعَةِ ~~ Hırsız cuma günü yakalandı.
+i: أُخِذَ | fiil-i mâzî (meçhûl) | mebnî | feth üzere | — |
+i: اللِّصُّ | nâib-i fâil | merfû‘ | damme | أُخِذَ |
+i: يَوْمَ | zarf (mef‘ûlün fîh) | mansûb | fetha | أُخِذَ |
+i: الْجُمُعَةِ | muzâfun ileyh | mecrûr | kesra | يَوْمَ |
+ir: 39:73 | ﴿سِيقَ الَّذِينَ اتَّقَوْا رَبَّهُمْ﴾ ~~ Rablerinden sakınanlar cennete sevk edilir.
+i: سِيقَ | fiil-i mâzî (meçhûl) | mebnî | feth üzere | — |
+i: الَّذِينَ | nâib-i fâil | mebnî, mahallen merfû‘ | feth üzere | سِيقَ |
+i: اتَّقَوْا | fiil-i mâzî | mebnî | mukadder damm üzere | — |
+i: رَبَّ | mef‘ûlün bih | mansûb | fetha | اتَّقَوْا |
+i: هُمْ | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | رَبَّ |
+ir: 2:269 | ﴿أُوتِيَ خَيْرًا كَثِيرًا﴾ ~~ Ona çok hayır verilmiştir.
+i: أُوتِيَ | fiil-i mâzî (meçhûl) | mebnî | feth üzere | — |
+i: خَيْرًا | ikinci mef‘ûl | mansûb | fetha | أُوتِيَ |
+i: كَثِيرًا | sıfat | mansûb | fetha | tâbi |
+ir: h:bukhari | بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ ~~ İslâm beş şey üzerine kurulmuştur.
+i: بُنِيَ | fiil-i mâzî (meçhûl) | mebnî | feth üzere | — |
+i: الْإِسْلَامُ | nâib-i fâil | merfû‘ | damme | بُنِيَ |
+i: عَلَى | harf-i cer | mebnî | sükûn üzere | — |
+i: خَمْسٍ | mecrûr | mecrûr | kesra | عَلَى |
+sh: 69:13 | نُفِخَ فِي الصُّورِ نَفْخَةٌ وَاحِدَةٌ | Mef‘ûlün bih yoksa sıfatlı masdar nâib-i fâil olur | Te’kîd masdarı nâib-i fâil olur | Zarf nâib-i fâil olmuştur
+sh: 4:28 | وَخُلِقَ الْإِنْسَانُ ضَعِيفًا | Mef‘ûlün bih nâib-i fâil için taayyün eder | «ضَعِيفًا» nâib-i fâildir | Fâil söylenmiştir
+sh: 2:183 | كُتِبَ عَلَيْكُمُ الصِّيَامُ | Câr-mecrûr varken de mef‘ûlün bih geçer | Câr-mecrûr nâib-i fâildir | «الصِّيَامُ» mübtedâdır
+dn: «أَعْطَى الْأَمِيرُ زَيْدًا دِرْهَمًا» – meçhûl: | أُعْطِيَ زَيْدٌ دِرْهَمًا | أُعْطِيَ زَيْدًا دِرْهَمًا | أُعْطِيَ زَيْدٌ دِرْهَمٌ
+dn: «سَارَ النَّاسُ يَوْمَ الْجُمُعَةِ» – zarfı nâib-i fâil yapın: | سِيرَ يَوْمُ الْجُمُعَةِ | سِيرَ يَوْمَ الْجُمُعَةِ | سَارَ يَوْمُ الْجُمُعَةِ
+dn: Hangisi nâib-i fâil olamaz? | mef‘ûlün maah | mekân zarfı | câr-mecrûr
+dy: + «عَلِمْتُ»nun ikinci mef‘ûlü birinciye müsneddir. |
+dy: - Mef‘ûlün leh lâm ile gelince de nâib-i fâil olamaz. | «ضُرِبَ لِلتَّأْدِيبِ» olur; sebep mânâsı lâmdadır.
+dy: + «أَعْطَيْتُ»nun birinci mef‘ûlü “alan”dır. |
+dy: - Mef‘ûlün bih yoksa yalnız masdar geçebilir. | Kalanların hepsi eşittir.
+dy: + Te’kîd için olan masdar nâib-i fâil olamaz. |
+
+@@ 11
+ir: أَمُجْتَهِدٌ الطَّالِبَانِ ~~ İki öğrenci çalışkan mı?
+i: أَ | istifhâm harfi | mebnî | feth üzere | — |
+i: مُجْتَهِدٌ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: الطَّالِبَانِ | haberin yerini tutan fâil | merfû‘ | elif | مُجْتَهِدٌ |
+ir: 2:184 | ﴿أَنْ تَصُومُوا خَيْرٌ لَكُمْ﴾ ~~ Oruç tutmanız sizin için hayırlıdır.
+i: أَنْ | masdar harfi | mebnî | sükûn üzere | — |
+i: تَصُومُوا | fiil-i muzâri‘ | mansûb | nûnun hazfi | أَنْ |
+i: خَيْرٌ | haber | merfû‘ | damme | ibtidâ |
+i: لَ | harf-i cer | mebnî | feth üzere | — |
+i: كُمْ | mecrûr | mebnî, mahallen mecrûr | sükûn üzere | لَ |
+ir: 42:19 | ﴿اللَّهُ لَطِيفٌ بِعِبَادِهِ﴾ ~~ Allah kullarına lütufkârdır.
+i: اللَّهُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: لَطِيفٌ | haber | merfû‘ | damme | ibtidâ |
+i: بِ | harf-i cer | mebnî | kesr üzere | — |
+i: عِبَادِ | mecrûr | mecrûr | kesra | بِ |
+i: هِ | muzâfun ileyh | mebnî, mahallen mecrûr | kesr üzere | عِبَادِ |
+ir: h:bukhari | الْحَرْبُ خُدْعَةٌ ~~ Harp hiledir.
+i: الْحَرْبُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: خُدْعَةٌ | haber | merfû‘ | damme | ibtidâ |
+sh: 19:46 | أَرَاغِبٌ أَنْتَ عَنْ آلِهَتِي | İstifhâma dayanan sıfat mübtedâ olabilir | Sıfat dayanaksızdır | «أَنْتَ» mef‘ûldür
+sh: 47:24 | عَلَى قُلُوبٍ أَقْفَالُهَا | Mübtedâdaki zamir habere döndüğü için haber öne geçer | Mübtedâ öne geçmiştir | Haber mahzûftur
+sh: 24:35 | اللَّهُ نُورُ السَّمَاوَاتِ | Haber, müsnedün bih olan mücerred isimdir | Haber sıfattır, fâil almıştır | Haber cümledir
+dn: «أَقَائِمَانِ الزَّيْدَانِ؟»de «قَائِمَانِ»: | mukaddem haber | mübtedâ | fâil
+dn: «أَقَائِمٌ زَيْدٌ؟» için kaç vecih vardır? | iki | bir | üç
+dn: Doğru cümle: | فِي الدَّارِ صَاحِبُهَا | صَاحِبُهَا فِي الدَّارِ | صَاحِبَهَا فِي الدَّارِ
+dy: + İkinci çeşit mübtedânın haberi yoktur. |
+dy: - «فِي دَارِهِ زَيْدٌ» mümtenidir. | Zamir rütbede önce olan «زَيْد»e döner; câizdir.
+dy: + Haberin tarifindeki son kayıt «أَقَائِمٌ الزَّيْدَانِ»deki sıfatı çıkarır. |
+dy: - «إِنَّ زَيْدًا»da «زَيْدًا» mübtedâdır. | Lafzî âmilden soyulmuş değildir.
+dy: + «بِحَسْبِكَ دِرْهَمٌ»de zâid bâ mübtedâlığa engel olmaz. |
+
+@@ 12
+ir: زَيْدٌ أَبُوهُ عَالِمٌ ~~ Zeyd’in babası âlimdir.
+i: زَيْدٌ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: أَبُو | mübtedâ | merfû‘ | vâv | ibtidâ | İkinci mübtedâ; cümle «زَيْدٌ»ün haberidir.
+i: هُ | muzâfun ileyh | mebnî, mahallen mecrûr | damm üzere | أَبُو |
+i: عَالِمٌ | haber | merfû‘ | damme | ibtidâ |
+ir: 27:60 | ﴿أَإِلَهٌ مَعَ اللَّهِ﴾ ~~ Allah’la beraber başka ilâh mı var?
+i: أَ | istifhâm harfi | mebnî | feth üzere | — |
+i: إِلَهٌ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: مَعَ | zarf (mef‘ûlün fîh) | mansûb | fetha | mahzûf |
+i: اللَّهِ | muzâfun ileyh | mecrûr | kesra | مَعَ |
+ir: 24:45 | ﴿اللَّهُ خَلَقَ كُلَّ دَابَّةٍ﴾ ~~ Allah her canlıyı yarattı.
+i: اللَّهُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: خَلَقَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: كُلَّ | mef‘ûlün bih | mansûb | fetha | خَلَقَ |
+i: دَابَّةٍ | muzâfun ileyh | mecrûr | kesra | كُلَّ |
+ir: h:bukhari | كُلُّ مَعْرُوفٍ صَدَقَةٌ ~~ Her iyilik sadakadır.
+i: كُلُّ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: مَعْرُوفٍ | muzâfun ileyh | mecrûr | kesra | كُلُّ |
+i: صَدَقَةٌ | haber | merfû‘ | damme | ibtidâ |
+sh: 2:221 | وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ | Nekre sıfatla tahsîs kazanmıştır | Nekre nefiyden sonra gelmiştir | Haber öne geçmiştir
+sh: 13:24 | سَلَامٌ عَلَيْكُمْ | Nekre söyleyene nisbetle tahsîs kazanmıştır | Nekre sıfat almıştır | Nekre istifhâmdan sonradır
+sh: 7:26 | وَلِبَاسُ التَّقْوَى ذَلِكَ خَيْرٌ | Âid işaret ismidir | Âid zamirdir | Âid mahzûftur
+sh: 112:1 | هُوَ اللَّهُ أَحَدٌ | Zamîr-i şe’nin haberinde âid gerekmez | Âid «أَحَدٌ»dir | Haber zarftır
+dn: «شَرٌّ أَهَرَّ ذَا نَابٍ»de tahsîsin sebebi: | mânâca fâil olması | sıfat alması | haberin öne geçmesi
+dn: Zarf haberde çoğunluğun takdiri: | اسْتَقَرَّ | مُسْتَقِرٌّ | takdir yoktur
+dn: «السَّمْنُ مَنَوَانِ بِدِرْهَمٍ»de âid: | مِنْهُ (mahzûf) | بِدِرْهَمٍ | مَنَوَانِ
+dy: + Haber cümle olunca kural olarak âid gerekir. |
+dy: - «رَجُلٌ قَائِمٌ» faydalı bir cümledir. | Hiçbir tahsîs yoktur; fayda vermez.
+dy: + Bir görüşe göre nekrenin mübtedâ olmasında ölçü faydadır. |
+dy: - Kûfelilere göre zarf haber cümledir. | İsm-i fâil takdir ettikleri için müfred hükmündedir.
+dy: + «مَا أَحَدٌ خَيْرٌ مِنْكَ»de umum vardır. |
+
+@@ 13
+ir: أَيْنَ كِتَابُكَ ~~ Senin kitabın nerede?
+i: أَيْنَ | mukaddem haber | mebnî, mahallen merfû‘ | feth üzere | ibtidâ |
+i: كِتَابُ | muahhar mübtedâ | merfû‘ | damme | ibtidâ |
+i: كَ | muzâfun ileyh | mebnî, mahallen mecrûr | feth üzere | كِتَابُ |
+ir: 10:25 | ﴿اللَّهُ يَدْعُو إِلَى دَارِ السَّلَامِ﴾ ~~ Allah esenlik yurduna çağırır.
+i: اللَّهُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: يَدْعُو | fiil-i muzâri‘ | merfû‘ | takdîrî damme | tecerrüd |
+i: إِلَى | harf-i cer | mebnî | sükûn üzere | — |
+i: دَارِ | mecrûr | mecrûr | kesra | إِلَى |
+i: السَّلَامِ | muzâfun ileyh | mecrûr | kesra | دَارِ |
+ir: 51:22 | ﴿فِي السَّمَاءِ رِزْقُكُمْ﴾ ~~ Rızkınız göktedir.
+i: فِي | harf-i cer | mebnî | sükûn üzere | — |
+i: السَّمَاءِ | mecrûr | mecrûr | kesra | فِي |
+i: رِزْقُ | muahhar mübtedâ | merfû‘ | damme | ibtidâ |
+i: كُمْ | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | رِزْقُ |
+ir: h:muslim | الدُّنْيَا سِجْنُ الْمُؤْمِنِ ~~ Dünya müminin zindanıdır.
+i: الدُّنْيَا | mübtedâ | merfû‘ | takdîrî damme | ibtidâ |
+i: سِجْنُ | haber | merfû‘ | damme | ibtidâ |
+i: الْمُؤْمِنِ | muzâfun ileyh | mecrûr | kesra | سِجْنُ |
+sh: 75:10 | أَيْنَ الْمَفَرُّ | Haber istifhâm olduğu için öne geçer | Mübtedâ istifhâm olduğu için öne geçer | Haber mahzûftur
+sh: 50:35 | وَلَدَيْنَا مَزِيدٌ | Haber nekre mübtedâyı sahih kılar | Haber fiildir | İkisi de ma‘rifedir
+sh: 41:39 | وَمِنْ آيَاتِهِ أَنَّكَ تَرَى | «أَنَّ» ile gelen mübtedânın haberi öne geçer | «أَنَّ» haberdir | Mübtedâ mahzûftur
+sh: 10:25 | وَاللَّهُ يَدْعُو | Haber mübtedânın fiili: mübtedâ öne geçer | Haber sadâret ister | Haber zarftır
+dn: «Hurmanın üstünde onun kadar tereyağı var»: | عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا | مِثْلُهَا زُبْدًا عَلَى التَّمْرَةِ | عَلَى التَّمْرَةِ مِثْلَهَا زُبْدًا
+dn: «زَيْدٌ الْقَائِمُ»de mübtedâ niçin öne geçer? | ikisi de ma‘rife olduğu için | istifhâm olduğu için | haber zarf olduğu için
+dn: «عِنْدِي أَنَّكَ قَائِمٌ»de «أَنَّكَ» başa gelse ne ile karışır? | إِنَّكَ | لِأَنَّكَ | كَأَنَّكَ
+dy: + “Müfred haber” kaydı «زَيْدٌ أَيْنَ أَبُوهُ؟»yu çıkarır. |
+dy: - «قَامَ زَيْدٌ» ile «زَيْدٌ قَامَ» aynı çeşit cümledir. | Biri fi‘liyye, diğeri ismiyyedir.
+dy: + «مَنْ أَبُوكَ؟»de Sîbeveyhi’ye göre «مَنْ» mübtedâdır. |
+dy: - «رَجُلٌ فِي الدَّارِ» ile «فِي الدَّارِ رَجُلٌ» aynı hükümdedir. | Birincide zarf sıfat sanılır.
+dy: + Tahsîste eşit iki nekreden önce gelen mübtedâdır. |
+
+@@ 14
+ir: زَيْدٌ عَالِمٌ عَاقِلٌ ~~ Zeyd âlimdir, akıllıdır.
+i: زَيْدٌ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: عَالِمٌ | haber | merfû‘ | damme | ibtidâ |
+i: عَاقِلٌ | ikinci haber | merfû‘ | damme | ibtidâ |
+ir: 12:18 | ﴿فَصَبْرٌ جَمِيلٌ﴾ ~~ Artık (bana düşen) güzel bir sabırdır.
+i: فَ | harf-i atf | mebnî | feth üzere | — |
+i: صَبْرٌ | mahzûf mübtedânın haberi | merfû‘ | damme | ibtidâ |
+i: جَمِيلٌ | sıfat | merfû‘ | damme | tâbi |
+ir: 34:31 | ﴿لَوْلَا أَنْتُمْ لَكُنَّا مُؤْمِنِينَ﴾ ~~ Siz olmasaydınız biz mümin olurduk.
+i: لَوْلَا | imtinâ‘ harfi | mebnî | sükûn üzere | — |
+i: أَنْتُمْ | mübtedâ | mebnî, mahallen merfû‘ | sükûn üzere | ibtidâ |
+i: لَ | cevap fâ’sı | mebnî | feth üzere | — |
+i: كُنَّا | nâkıs fiil (mâzî) | mebnî | sükûn üzere | — |
+i: مُؤْمِنِينَ | kâne’nin haberi | mansûb | yâ | كُنَّا |
+sh: 85:14 | وَهُوَ الْغَفُورُ الْوَدُودُ | Haber taaddüd etmiştir | Mübtedâ hazfedilmiştir | Haber vücûben mahzûftur
+sh: 16:53 | وَمَا بِكُمْ مِنْ نِعْمَةٍ فَمِنَ اللَّهِ | Mevsûl şarta benzediği için habere fâ girmiştir | Fâ atıf içindir | Fâ sebebiyyedir
+sh: 15:72 | لَعَمْرُكَ إِنَّهُمْ | Haber vücûben mahzûf: «قَسَمِي» | Mübtedâ vücûben mahzûf | Haber «إِنَّهُمْ»dür
+sh: 34:31 | لَوْلَا أَنْتُمْ | Haber vücûben mahzûf: «مَوْجُودُونَ» | Fiil mahzûf | Haber câizen mahzûf
+dn: «الَّذِي يَأْتِينِي ... دِرْهَمٌ» – sebep mânâsıyla: | الَّذِي يَأْتِينِي فَلَهُ دِرْهَمٌ | الَّذِي يَأْتِينِي وَلَهُ دِرْهَمٌ | الَّذِي يَأْتِينِي ثُمَّ لَهُ دِرْهَمٌ
+dn: «ضَرْبِي زَيْدًا قَائِمًا»de haberin yerini tutan: | hâl | cevap | ma‘tûf
+dn: «كُلُّ رَجُلٍ وَضَيْعَتُهُ»de gizli haber: | مَقْرُونَانِ | مَوْجُودٌ | قَسَمِي
+dy: + «هَذَا حُلْوٌ حَامِضٌ»da iki haber arasına atıf konmaz. |
+dy: - «لَيْتَ الَّذِي يَأْتِينِي فَلَهُ دِرْهَمٌ» câizdir. | «لَيْتَ» fâ’ya ittifakla engeldir.
+dy: + «الْهِلَالُ وَاللَّهِ»da mübtedâ câizen mahzûftur. |
+dy: - «إِنَّ»nin fâ’ya engel olması ittifakla sabittir. | İhtilaflıdır; Âl-i İmrân 91 câiz olduğunu gösterir.
+dy: + «لَعَمْرُكَ»de ayn fethalıdır. |
+
+@@ 15
+ir: مَا زَيْدٌ قَائِمًا ~~ Zeyd ayakta değildir.
+i: مَا | leyse’ye benzeyen harf | mebnî | sükûn üzere | — |
+i: زَيْدٌ | mâ’nın ismi | merfû‘ | damme | مَا |
+i: قَائِمًا | mâ’nın haberi | mansûb | fetha | مَا |
+ir: 73:12 | ﴿إِنَّ لَدَيْنَا أَنْكَالًا﴾ ~~ Bizim katımızda bukağılar vardır.
+i: إِنَّ | inne (tekîd ve nasb harfi) | mebnî | feth üzere | — |
+i: لَدَيْ | zarf (mef‘ûlün fîh) | mebnî, mahallen mansûb | sükûn üzere | mahzûf | Haber zarf olduğu için öne geçmiştir.
+i: نَا | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | لَدَيْ |
+i: أَنْكَالًا | inne’nin ismi | mansûb | fetha | إِنَّ |
+ir: 12:92 | ﴿لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ﴾ ~~ Bugün size kınama yok.
+i: لَا | lâ-yı nefy-i cins | mebnî | sükûn üzere | — |
+i: تَثْرِيبَ | lâ-yı nefy-i cinsin ismi | mebnî, mahallen mansûb | feth üzere | لَا |
+i: عَلَيْ | harf-i cer | mebnî | sükûn üzere | — |
+i: كُمُ | mecrûr | mebnî, mahallen mecrûr | damm üzere | عَلَيْ |
+i: الْيَوْمَ | zarf (mef‘ûlün fîh) | mansûb | fetha | mahzûf |
+ir: h:bukhari | إِنَّ مِنَ الْبَيَانِ لَسِحْرًا ~~ Sözün bir kısmı sihir gibidir.
+i: إِنَّ | inne (tekîd ve nasb harfi) | mebnî | feth üzere | — |
+i: مِنَ | harf-i cer | mebnî | feth üzere | — |
+i: الْبَيَانِ | mecrûr | mecrûr | kesra | مِنَ |
+i: لَ | lâm-ı ibtidâ (te’kîd) | mebnî | feth üzere | — |
+i: سِحْرًا | inne’nin ismi | mansûb | fetha | إِنَّ |
+sh: 88:25 | إِنَّ إِلَيْنَا إِيَابَهُمْ | Zarf olan haber ismin önüne geçebilir | Her haber öne geçebilir | İsim mahzûftur
+sh: 26:50 | لَا ضَيْرَ | Cinsi nefyeden «لَا»nın haberi mahzûf | «لَا» leyse gibi amel etmiştir | İsim mu‘rebdir
+sh: 12:31 | مَا هَذَا بَشَرًا | Hicaz lehçesinde «مَا» leyse gibi amel eder | Temîm lehçesidir | «مَا» istifhâmdır
+dn: «إِنَّ» + «فِي الدَّارِ زَيْدٌ»: | إِنَّ فِي الدَّارِ زَيْدًا | إِنَّ فِي الدَّارِ زَيْدٌ | إِنَّ الدَّارِ فِي زَيْدًا
+dn: Temîm lehçesiyle «Zeyd ayakta değil»: | مَا زَيْدٌ قَائِمٌ | مَا زَيْدٌ قَائِمًا | مَا زَيْدًا قَائِمٌ
+dn: “Hiç adam yok” (cins): | لَا رَجُلَ | لَا رَجُلٌ | لَا رَجُلًا
+dy: + «إِنَّ» fer‘î âmil olduğu için haberi öne geçemez. |
+dy: - «لَا» leyse gibi amel edince ma‘rifeye de girer. | Yalnız nekreye girer.
+dy: + Benî Temîm cinsi nefyeden «لَا»nın haberini söylemez. |
+dy: - «لَا»nın leyse gibi ameli kıyâsîdir. | Müellife göre şâzdır.
+dy: + «لَا إِلَهَ إِلَّا اللَّهُ»da haber «مَوْجُودٌ» diye takdir edilir. |
+
+@@ d
+ir: أَخُو أَحْمَدَ فِي الْمَسْجِدِ ~~ Ahmed’in kardeşi mescittedir.
+i: أَخُو | mübtedâ | merfû‘ | vâv | ibtidâ |
+i: أَحْمَدَ | muzâfun ileyh | mecrûr | fetha | أَخُو |
+i: فِي | harf-i cer | mebnî | sükûn üzere | — | Müstekarr: haber.
+i: الْمَسْجِدِ | mecrûr | mecrûr | kesra | فِي |
+ir: أُعْطِيَ زَيْدٌ كِتَابًا ~~ Zeyd’e bir kitap verildi.
+i: أُعْطِيَ | fiil-i mâzî (meçhûl) | mebnî | feth üzere | — |
+i: زَيْدٌ | nâib-i fâil | merfû‘ | damme | أُعْطِيَ |
+i: كِتَابًا | ikinci mef‘ûl | mansûb | fetha | أُعْطِيَ |
+ir: 9:128 | ﴿لَقَدْ جَاءَكُمْ رَسُولٌ مِنْ أَنْفُسِكُمْ﴾ ~~ Size kendinizden bir peygamber geldi.
+i: لَ | kasem cevabının lâmı | mebnî | feth üzere | — |
+i: قَدْ | tahkik harfi | mebnî | sükûn üzere | — |
+i: جَاءَ | fiil-i mâzî | mebnî | feth üzere | — |
+i: كُمْ | mef‘ûlün bih | mebnî, mahallen mansûb | sükûn üzere | جَاءَ |
+i: رَسُولٌ | fâil | merfû‘ | damme | جَاءَ |
+i: مِنْ | harf-i cer | mebnî | sükûn üzere | — |
+i: أَنْفُسِ | mecrûr | mecrûr | kesra | مِنْ |
+i: كُمْ | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | أَنْفُسِ |
+ir: 22:37 | ﴿لَنْ يَنَالَ اللَّهَ لُحُومُهَا﴾ ~~ Onların etleri Allah’a ulaşmaz.
+i: لَنْ | nasb harfi | mebnî | sükûn üzere | — |
+i: يَنَالَ | fiil-i muzâri‘ | mansûb | fetha | لَنْ |
+i: اللَّهَ | mef‘ûlün bih | mansûb | fetha | يَنَالَ |
+i: لُحُومُ | fâil | merfû‘ | damme | يَنَالَ |
+i: هَا | muzâfun ileyh | mebnî, mahallen mecrûr | sükûn üzere | لُحُومُ |
+ir: h:bukhari | الْمُسْلِمُ أَخُو الْمُسْلِمِ ~~ Müslüman Müslümanın kardeşidir.
+i: الْمُسْلِمُ | mübtedâ | merfû‘ | damme | ibtidâ |
+i: أَخُو | haber | merfû‘ | vâv | ibtidâ |
+i: الْمُسْلِمِ | muzâfun ileyh | mecrûr | kesra | أَخُو |
+sh: 9:6 | وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ | Fiil vücûben mahzûf | Haber vücûben mahzûf | Mübtedâ câizen mahzûf
+sh: 2:124 | ابْتَلَى إِبْرَاهِيمَ رَبُّهُ | Fâile mef‘ûlün zamiri bitişince tehiri vâcib | Fâil hasredilmiştir | Mef‘ûl muttasıl zamirdir
+sh: 72:18 | وَأَنَّ الْمَسَاجِدَ لِلَّهِ | Lâm alan gayr-i munsarif, nasbda yine fetha alır | Kesra almalıydı | Tenvîn almalıydı
+sh: 69:13 | نَفْخَةٌ وَاحِدَةٌ | Sıfatlı masdar nâib-i fâil olur | Hâl olmuştur | Temyîzdir
+dn: «قَاضٍ» – nasb hâli: | رَأَيْتُ قَاضِيًا | رَأَيْتُ قَاضٍ | رَأَيْتُ قَاضِيَ
+dn: Alem «أَحْمَد»i nekre yapın: | رُبَّ أَحْمَدٍ لَقِيتُهُ | رُبَّ أَحْمَدَ لَقِيتُهُ | رُبَّ أَحْمَدٌ لَقِيتُهُ
+dy: + İbnü’l-Hâcib’e göre merfû‘, fâillik alâmetini taşıyandır. |
+dy: - Tenâzu‘da iki fiilin de aynı şeyi istemesi şarttır. | Biri fâil, öbürü mef‘ûl isteyebilir.
+dy: + Mübtedâ da haber de karîneyle hazfedilebilir. |
+dy: - «إِبْرَاهِيمُ» tek illetle gayr-i munsariftir. | Alemlik ve ucme: iki illet.
+dy: + «أَقَائِمٌ الزَّيْدَانِ؟»de «الزَّيْدَانِ» fâildir. |
+dy: - Kelâm için en az üç kelime gerekir. | İki kelime yeter; biri gizli de olabilir.

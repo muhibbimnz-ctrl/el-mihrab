@@ -39,7 +39,7 @@ avamil:['Avâmil-i Cürcânî','العوامل المائة','Abdülkâhir el-C�
 birgivi:['Avâmil-i Birgivî','العوامل للبركوي','İmam Birgivî','981/1573','nahiv','Osmanlı medreselerinin nahve giriş metni; İzhâr buna dayanır.',{c:'birgivi'}],
 serhmie:['Şerhu Mieti âmil','شرح مائة عامل','Şârihi ihtilaflı','','nahiv','Cürcânî’nin Avâmil’ini cümle tahliliyle şerh eder.'],
 izhar:['İzhâru’l-esrâr','إظهار الأسرار','İmam Birgivî','981/1573','nahiv','Âmil, ma‘mûl ve i‘râbı geniş biçimde anlatır.',{c:'izhar'}],
-kafiye:['el-Kâfiye','الكافية','İbnü’l-Hâcib','646/1249','nahiv','Nahvin bütün bâblarını çok özlü veren ana metin.',{p:'belagat6'}],
+kafiye:['el-Kâfiye','الكافية','İbnü’l-Hâcib','646/1249','nahiv','Nahvin bütün bâblarını çok özlü veren ana metin.',{p:'belagat6',c:'kafiye'}],
 cami:['Molla Câmî (el-Fevâidü’z-Ziyâiyye)','الفوائد الضيائية','Abdurrahmân-ı Câmî','898/1492','nahiv','Kâfiye’nin en çok okutulan şerhi.',{p:'belagat7'}],
 nmir:['Nahv-i Mîr','نحو مير','Seyyid Şerîf el-Cürcânî','816/1413','nahiv','Hint alt kıtasında nahve başlangıç; Farsça.'],
 hnahv:['Hidâyetü’n-nahv','هداية النحو','Müellifi ihtilaflı','','nahiv','Kâfiye tertibinde, daha kolay ve örnekli.'],
