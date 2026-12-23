@@ -2,7 +2,7 @@
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sesli Kitaplık — el-Mihrâb</title><meta name="theme-color" content="#1F4A3A">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://archive.org"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" href="fonts/mx-serif.woff2" as="font" type="font/woff2" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=1"></script><script src="kitaplik.js?v=9" defer></script>
 <style>
 :root{--bg:#F6EFE3;--paper:#FBF7EF;--ink:#22251F;--ink2:#3E3B33;--muted:#7A7466;--line:#E6D9C2;--line2:#D9C8AA;--acc:#1F4A3A;--accS:#E6ECE2;--gold:#A9823C;--amb:#F8EFD9;--ambB:#E2C58A}
@@ -247,28 +247,116 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}body.sk-pl{padd
 /* metinle dinleme: okuyucu oynatıcının üstünde kalsın */
 body.sk-oku #kt-o{bottom:var(--skh,72px)}
 body.sk-oku #skp.buyuk{max-height:70vh;overflow:auto}
+/* ═══ 24. tur (23 Aralık 2026): kullanıcının seçtiği görünüm — fenerli kemer başlık, simgeli sekmeler, altın süslü başlıklar,
+   görselli kategori kartları, camili alt manzara, mihraplı tam ekran oynatıcı. Görseller: img/sesli/ (kullanıcının gönderdiği tasarımdan) ═══ */
+@font-face{font-family:"MX Serif";src:url(fonts/mx-serif.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"MX Sans";src:url(fonts/mx-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ys:#0c4a34;--ys2:#0f5a40;--at:#d9b274;--ser:"MX Serif",Georgia,serif;--ui:"MX Sans",system-ui,sans-serif;--disp:"MX Serif",Georgia,serif;--bg:#F6EFE1;--paper:#FDF8EE}
+[data-theme="gece"]{--bg:#101a15;--paper:#18231d}
+html{background:var(--bg)}body{background:none}
+.sk-hd{background:none;border-radius:0;padding:0;overflow:visible;color:var(--ink);height:auto}
+.fk{position:relative;max-width:560px;margin:0 auto;padding-top:env(safe-area-inset-top,0px)}
+.fk::before{content:"";position:absolute;left:50%;top:0;width:100vw;transform:translateX(-50%);height:env(safe-area-inset-top,0px);background:var(--ys)}
+.fk>.km{display:block;width:100%;height:auto}
+.sk-hd::before,.sk-hd::after{content:"";position:absolute;top:0;height:calc(env(safe-area-inset-top,0px) + 120px);width:calc(50% - 279px);background:var(--ys);border-bottom:4px solid var(--at);display:none}
+.sk-hd::before{left:0}.sk-hd::after{right:0}@media(min-width:561px){.sk-hd::before,.sk-hd::after{display:block}}
+.fk .fn{position:absolute;top:env(safe-area-inset-top,0px);width:7.6%;height:auto;left:13.6%}.fk .fn+.fn{left:auto;right:13.6%}
+.fk .or{position:absolute;left:50%;top:calc(env(safe-area-inset-top,0px) + 6.2vw);transform:translateX(-50%);text-align:center;white-space:nowrap}
+@media(min-width:560px){.fk .or{top:calc(env(safe-area-inset-top,0px) + 34px)}}
+.fk .or img{display:block;width:clamp(38px,11.6vw,64px);height:auto;margin:0 auto 1px}
+.fk .or b{display:block;font:700 clamp(23px,7vw,38px)/1.15 var(--ser);color:var(--ys)}[data-theme="gece"] .fk .or b{color:#ecd9ae}
+.sus{display:block;margin:2px auto 0;width:min(26vw,150px);height:auto;color:#c19a55}
+.fk .geri,.fk .sag button{position:absolute;z-index:3;width:40px;height:40px;display:grid;place-items:center;border:0;background:none;color:#f4e6c8;font-size:20px;cursor:pointer;text-decoration:none;padding:0}
+.fk .geri{left:2px;top:calc(env(safe-area-inset-top,0px) + 3px)}.fk .geri svg{width:23px;height:23px}
+.fk .sag button{right:2px;top:calc(env(safe-area-inset-top,0px) + 3px)}.fk .sag button+button{top:calc(env(safe-area-inset-top,0px) + 39px);font-size:16px;font-weight:700}
+.sk-hd .yr{text-align:center;padding:4px 16px 0}.sk-hd .yr h1{font:700 25px/1.2 var(--ser);color:var(--ink);margin:0}.sk-hd .yr p{margin:1px 0 0;font:400 16px/1.5 var(--ui);color:var(--muted)}.sk-hd .yr p .sk-ar{color:var(--gold);font-size:19px}
+.sk-hd.ana .yr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.sk{padding-top:4px;position:relative}
+.sk-tab{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px!important;padding:8px 10px!important;overflow:visible}
+.sk-tab button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px 8px!important;font:600 13px/1.15 var(--ui)!important;background:#EFE3CB!important;color:#2b3a2f!important;border-radius:26px!important;box-shadow:0 1px 2px rgba(90,60,20,.16),inset 0 0 0 1px rgba(255,255,255,.35)}
+.sk-tab button svg{width:19px;height:19px;color:var(--ys)}.sk-tab button.on{background:linear-gradient(#0d5239,#0a4430)!important;color:#fff!important}.sk-tab button.on svg{color:#f3e4c2}
+[data-theme="gece"] .sk-tab button{background:#1e2b24!important;color:var(--ink2)!important;box-shadow:none}[data-theme="gece"] .sk-tab button svg{color:#cfae70}[data-theme="gece"] .sk-tab button.on{background:#0f5a40!important;color:#fff!important}
+.sk-ara2{border-radius:999px!important;padding:11px 18px;margin:8px 0 4px;border-color:#eadcc0;box-shadow:0 3px 9px -3px rgba(90,60,20,.28)}.sk-ara2 .say{font-size:14.5px}[data-theme="gece"] .sk-ara2{box-shadow:none}
+.sk-bas.ss{display:block;text-align:center;margin:20px 0 11px;position:relative}
+.sk-bas.ss .kt8{display:block;width:min(150px,44%);height:15px;margin:0 auto 1px;color:#c19a55}
+.sk-bas.ss h2{display:flex;align-items:center;gap:14px;font:700 23px/1.2 var(--ser);color:var(--ys)}.sk-bas.ss h2::before,.sk-bas.ss h2::after{content:"";flex:1;height:1.5px;background:currentColor;opacity:.5}
+[data-theme="gece"] .sk-bas.ss h2{color:#ecd9ae}.sk-bas.ss .sk-tm{position:absolute;right:0;top:-6px;color:var(--gold)}
+.sk-ls{gap:11px}
+.sk-sat.kt{align-items:center;padding:13px 12px 13px 13px!important;border-radius:20px;border-color:#efe3cb!important;box-shadow:0 5px 13px -6px rgba(90,60,20,.34);gap:13px}[data-theme="gece"] .sk-sat.kt{border-color:var(--line)!important;box-shadow:none}
+.sk-sat.kt .kpm{width:66px}.sk-sat.kt .kpm .sk-kp{aspect-ratio:4/5;border-radius:6px 9px 9px 6px;padding:7px 6px 6px 9px}.sk-sat.kt .kpm .t{font-size:12.5px;color:#efd08f;margin-top:7px;-webkit-line-clamp:3}
+.sk-sat.kt .bil b{font:700 18px/1.22 var(--ser);color:var(--ys)}[data-theme="gece"] .sk-sat.kt .bil b{color:#ecd9ae}.sk-sat.kt .bil b.ar{font:700 20px/1.5 Amiri,serif}
+.sk-sat.kt .bil .ar2{font-size:17.5px;line-height:1.45;color:var(--ink)}.sk-sat.kt .bil .yz{font-size:14px;font-family:var(--ui),Amiri,serif}
+.sk-sat .bil .mt i{background:#d7eadc;color:#0c5238;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:700}[data-theme="gece"] .sk-sat .bil .mt i{background:#1d3b2c;color:#a9dcbf}
+.sk-sat.kt .oy{width:46px;height:46px;background:linear-gradient(#0d5a3f,#0a4430)}[data-theme="gece"] .sk-sat.kt .oy{background:#d9b274}
+.sk-sat.kt .dgm{gap:3px}.sk-sat.kt .ek{color:#8a6a30!important;font-size:23px!important}
+.sk-sat.ks .hr{font-family:var(--ser)}.sk-sat.ks .bil b{font:700 17px/1.3 var(--ser)}
+.sk-cip{margin-top:14px}
+/* kategoriler (kullanıcının 1. görseli) */
+.sk-kat{gap:11px}.sk-kat button{border-radius:26px;min-height:0;padding:15px 12px 16px 15px;gap:0;justify-content:flex-start;background:var(--kr);box-shadow:0 5px 12px -7px rgba(40,25,10,.6)}
+.sk-kat button::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 15% 0,rgba(255,255,255,.07),transparent 70%);pointer-events:none}
+.sk-kat button .gk{width:66px;height:60px;object-fit:contain;object-position:left center;margin:0 0 3px;display:block}.sk-kat button svg.gk{overflow:visible}
+.sk-kat button .sk-ar{white-space:nowrap;font:400 21px/1.45 Amiri,serif;color:#f3cf82}.sk-kat button b{font:700 19px/1.25 var(--ui);color:#fff}.sk-kat button small{font-size:14px;margin-top:5px;opacity:.82}
+@media(max-width:380px){.sk-kat button b{font-size:17.5px}.sk-kat button .sk-ar{font-size:19.5px}}
+/* alttaki cami manzarası */
+.sk-man{position:fixed;left:0;right:0;bottom:0;height:min(20.4vw,190px);z-index:-1;pointer-events:none;background:url(img/sesli/cami.webp) center bottom/max(100%,560px) auto no-repeat}
+body.sk-pl .sk-man{bottom:calc(var(--skh,80px) - 14px)}[data-theme="gece"] .sk-man{opacity:.3}
+/* oynatıcı: alt çubuk */
+#skp{--dz:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23e8cf97' stroke-opacity='.075' stroke-width='1.5'%3E%3Cpath d='M60 18l12 30 30 12-30 12-12 30-12-30-30-12 30-12z'/%3E%3Cpath d='M30 30h60v60H30z'/%3E%3Cpath d='M60 3l57 57-57 57L3 60z'/%3E%3Cpath d='M0 0l30 30M120 0L90 30M0 120l30-30M120 120L90 90'/%3E%3C/g%3E%3C/svg%3E");
+ background:var(--dz),linear-gradient(#0f5a40,#0a4531 70%);border-top:1.6px solid var(--at);border-radius:24px 24px 0 0;padding:10px 12px calc(9px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 20px -6px rgba(20,30,20,.4)}
+#skp .bb{margin:0;letter-spacing:0;text-transform:none}/* arac.css'teki .bb başlık boşluğu düğmelere bulaşıyordu */
+#skp .ms{gap:6px}#skp .ms b{font:700 16.5px/1.35 var(--ser),Amiri,serif;direction:ltr;text-align:center;unicode-bidi:plaintext}#skp .ms small{direction:ltr;text-align:center;font-size:12.5px;color:#dcc995;opacity:1}
+#skp .oy{position:relative;width:50px;height:50px;background:radial-gradient(circle at 35% 28%,#fbf0d6,#ecd3a0);color:#0b4430;box-shadow:0 0 0 3px rgba(11,60,42,.9),0 0 0 4.2px rgba(217,178,116,.75)}
+#skp .oy svg{width:23px;height:23px}#skp.yuk .oy::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid transparent;border-top-color:#ffe2a6;border-right-color:#ffe2a6;animation:skDon .8s linear infinite}@keyframes skDon{to{transform:rotate(360deg)}}
+#skp .cz{height:3px;margin-top:9px;background:rgba(255,236,200,.16)}#skp .cz::before{content:"";position:absolute;inset:-9px 0}#skp .cz i{background:linear-gradient(90deg,#c99f57,#f3dca8)}
+/* oynatıcı: tam ekran mihrap */
+#skp.buyuk{top:0;max-height:none!important;border:0;border-radius:0;padding:0;overflow-y:auto;overscroll-behavior:contain;background:var(--dz),radial-gradient(80% 46% at 50% 32%,#19785588,transparent),linear-gradient(#0d5039,#08372a 75%,#062c21)}
+#skp.buyuk .ms{display:none}#skp.buyuk .ic{height:100%;max-width:560px}
+#skp.buyuk .gn{display:flex;flex-direction:column;min-height:100%;padding:calc(8px + env(safe-area-inset-top,0px)) 20px calc(14px + env(safe-area-inset-bottom,0px))}
+.tm-ust{display:flex;align-items:center;line-height:1;justify-content:space-between;color:#e9d6a8;font:600 14.5px var(--ui)}
+.tm-ar{position:relative;flex:1 1 auto;min-height:210px;max-height:min(47vh,400px);margin:2px auto 0;aspect-ratio:200/214;display:grid;place-items:center}
+.tm-ar>svg{position:absolute;inset:0;width:100%;height:100%}.tm-ar .fn{position:absolute;top:0;width:10.5%;left:-1%}.tm-ar .fn+.fn{left:auto;right:-1%}
+.tm-ar #skpKap{position:relative;width:43%;margin-top:15%}.tm-ar .sk-kp{box-shadow:0 18px 26px -12px rgba(0,0,0,.75),inset 6px 0 0 rgba(0,0,0,.22)}.tm-ar .isi{position:absolute;inset:0;transform-origin:50% 56%}
+#skp:not(.dur) .tm-ar .isi{animation:skNef 5s ease-in-out infinite}@keyframes skNef{50%{opacity:.45}}
+.tm-ad{text-align:center;margin-top:8px}.tm-ad h3{margin:0;font:700 23px/1.22 var(--ser);color:#fff8e8;unicode-bidi:plaintext;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.tm-ad .ar4{font:400 20px/1.55 Amiri,serif;color:#f0cf8c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tm-ad .kb4{font-size:14px;line-height:1.45;color:#cfe0d3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;unicode-bidi:plaintext}
+/* tesbih ilerleme: 33 tane */
+.tsb{position:relative;height:36px;margin-top:8px;--y:0%}
+.tsb::before{content:"";position:absolute;left:4px;right:4px;top:50%;height:1.5px;background:#d9b27477}
+.tsb .tn{position:absolute;inset:0;background:linear-gradient(90deg,#f6dfae,#dcb068) 0 0/var(--y) 100% no-repeat,#3b7660;-webkit-mask:radial-gradient(circle 4.3px at center,#000 92%,transparent) 0 50%/3.0303% 11px repeat-x;mask:radial-gradient(circle 4.3px at center,#000 92%,transparent) 0 50%/3.0303% 11px repeat-x}
+.tsb .im{position:absolute;top:50%;left:var(--y);width:20px;height:28px;margin:-14px 0 0 -10px;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+#skp .tsb input[type=range]{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer;touch-action:none}
+.tsb:has(input:focus-visible) .im{outline:2px solid #fff;border-radius:8px}
+#skp .zm{margin-top:0;font-size:13px;color:#dcc995;opacity:1}
+#skp .kn{gap:clamp(8px,4vw,20px);margin:4px 0 10px;color:#f4e6c8}#skp .kn .bb{width:46px;height:46px}#skp .kn .bb svg{width:27px;height:27px}
+#skp .kn .oy{width:78px;height:78px;border-radius:0;box-shadow:none;background:none}#skp .kn .oy::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.38' cy='.3' r='.85'%3E%3Cstop stop-color='%23fdf3dc'/%3E%3Cstop offset='1' stop-color='%23e3bf80'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d='M50 2l14 14h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z' fill='url(%23g)' stroke='%23fff3d6' stroke-width='1.2'/%3E%3Cpath d='M50 9.500l12 12h16.500V38l12 12-12 12v16.500H62l-12 12-12-12H21.500V62l-12-12 12-12V21.500H38z' fill='none' stroke='%230b4430' stroke-opacity='.45'/%3E%3C/svg%3E") center/contain no-repeat}
+#skp .kn .oy svg{position:relative;width:30px;height:30px}
+#skp .ek{gap:6px;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}#skp .ek button{gap:4px;padding:8px 0 7px;font:500 11.5px/1.1 var(--ui);border-radius:14px;background:rgba(255,240,210,.07);box-shadow:inset 0 0 0 1px rgba(217,178,116,.28);color:#efe0bd;opacity:1}#skp .ek button b,#skp .ek button svg{height:21px;font:700 16px/21px var(--ui)}#skp .ek button svg{width:21px}#skp .ek button.on{background:#d9b274;color:#0b3a2a}
+body.sk-tam{overflow:hidden}
+@media(max-height:640px){.tm-ar{min-height:150px}.tm-ad h3{font-size:20px;-webkit-line-clamp:1}#skp .kn .oy{width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){#skp:not(.dur) .tm-ar .isi{animation:none}}
+.sk-ust{border-radius:22px 22px 0 0}.sk-det h3{font-family:var(--ser)}.sk-bas h2{font-family:var(--ser)}
 </style></head><body>
-<header class="sk-hd">
- <div class="bar"><a class="geri" href="./" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
-  <div class="kmr"><img src="icon-192.png" alt="" width="34" height="34"><span>el-Mihrâb</span></div>
-  <div class="sag"><button type="button" class="sk-kut" id="skKut" aria-label="Kitaplığım">♡</button><button type="button" id="skBilgi" aria-label="Bilgi">?</button></div></div>
- <div class="hero"><svg class="cm" viewBox="0 0 400 90" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path fill="currentColor" d="M0 90V70c30-8 60-14 95-10 20-10 40-12 60-8l10-14h2l2 14c6-1 12-1 18 0 4-14 12-24 13-36h1c1 12 9 22 13 36 6-1 12-1 18 0l2-14h2l10 14c20-4 40-2 60 8 35-4 65 2 95 10v20z"/><path fill="currentColor" d="M118 90V30l3-8 3 8v60zM276 90V30l3-8 3 8v60zM176 90V58q24-26 48 0v32z"/></svg>
-  <div class="rz"><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M24 34c-6-4-12-5-19-4.5V8c7-.5 13 .5 19 4.5zM24 34c6-4 12-5 19-4.5V8c-7-.5-13 .5-19 4.5z" fill="none" stroke="#1F4A3A" stroke-width="3" stroke-linejoin="round"/><path d="M24 12.5V34" stroke="#1F4A3A" stroke-width="3"/></svg></div>
-  <div class="bs"><h1 id="skBas">Sesli Kitaplık</h1><p id="skAlt">İlim yolculuğuna davet…</p></div></div>
-</header>
+<header class="sk-hd ana"><div class="fk"><svg class="km" viewBox="0 0 841 262" aria-hidden="true"><defs><linearGradient id="skY" x2="0" y2="1"><stop stop-color="#0c4a34"/><stop offset="1" stop-color="#0f5239"/></linearGradient><linearGradient id="skAl" x2="0" y2="1"><stop stop-color="#e9c98e"/><stop offset="1" stop-color="#cfa362"/></linearGradient></defs><path d="M0 0H841V180C815 212 780 236 742 236C716 236 700 226 690 205C666 158 640 145 578 145C568 92 522 60 480 42C455 31 435 22 420.500 9C406 22 386 31 361 42C319 60 273 92 263 145C201 145 175 158 151 205C141 226 125 236 99 236C61 236 26 212 0 180Z" fill="url(#skY)"/><path d="M841 180C815 212 780 236 742 236C716 236 700 226 690 205C666 158 640 145 578 145C568 92 522 60 480 42C455 31 435 22 420.500 9C406 22 386 31 361 42C319 60 273 92 263 145C201 145 175 158 151 205C141 226 125 236 99 236C61 236 26 212 0 180" fill="none" stroke="url(#skAl)" stroke-width="9" stroke-linejoin="round"/><g fill="#1b6a4c" opacity=".35"><path d="M228 96V52l5-14 5 14v44zM604 96V52l5-14 5 14v44z"/><path d="M186 104V84c0-14 12-20 20-28 8 8 20 14 20 28v20zM616 104V84c0-14 12-20 20-28 8 8 20 14 20 28v20z"/></g></svg><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt=""><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt="">
+ <div class="or"><img src="img/sesli/amblem.webp" width="102" height="118" alt=""><b>el-Mihrâb</b><svg class="sus" viewBox="0 0 220 26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 13h78M142 13h78"/><path d="M110 2c5 5 5 9 0 11-5-2-5-6 0-11zM110 24c5-5 5-9 0-11-5 2-5 6 0 11z" fill="currentColor" fill-opacity=".25"/><path d="M110 13c-8-9-20-8-22-3-2 6 6 8 10 3M110 13c8-9 20-8 22-3 2 6-6 8-10 3M110 13c-8 9-20 8-22 3M110 13c8 9 20 8 22 3"/></svg></div>
+ <a class="geri" href="./" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+ <div class="sag"><button type="button" id="skKut" aria-label="Kitaplığım">♡</button><button type="button" id="skBilgi" aria-label="Bilgi">?</button></div></div>
+ <div class="yr"><h1 id="skBas">Sesli Kitaplık</h1><p id="skAlt">İlim yolculuğuna davet…</p></div></header>
 <div class="sk">
- <div class="sk-tab" role="tablist"><button class="on" data-s="kitap">Kitaplar</button><button data-s="kat">Kategoriler</button><button data-s="mul">Müellifler</button><button data-s="oku">Okuyucular</button></div>
+ <div class="sk-tab" role="tablist"><button class="on" data-s="kitap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.500C9.500 5 6.500 4.600 3 4.600v13.200c3.500 0 6.500.4 9 1.900 2.500-1.500 5.500-1.900 9-1.900V4.600c-3.500 0-6.500.4-9 1.900zM12 6.500v13.200"/></svg><span>Kitaplar</span></button><button data-s="kat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.700 5.900 6.300.7-4.700 4.300 1.300 6.300L12 17l-5.600 3.200 1.300-6.300L3 9.600l6.300-.7z"/></svg><span>Kategoriler</span></button><button data-s="mul"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="4" width="7.200" height="7.200" rx="1.800"/><rect x="12.800" y="4" width="7.200" height="7.200" rx="1.800"/><rect x="4" y="12.800" width="7.200" height="7.200" rx="1.800"/><rect x="12.800" y="12.800" width="7.200" height="7.200" rx="1.800"/></svg><span>Müellifler</span></button><button data-s="oku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3h10a1.500 1.500 0 0 1 1.500 1.500V21L12 16.500 5.500 21V4.500A1.500 1.500 0 0 1 7 3z"/></svg><span>Okuyucular</span></button></div>
  <div class="sk-ara2"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="skQ" type="search" placeholder="Kitaplarda ara" autocomplete="off"><span class="say" id="skSay"></span><button type="button" id="skSira" aria-label="Sırala">⇅</button></div>
  <div id="skIc"><div class="sk-isk" aria-label="Yükleniyor"><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div><div class="r"><div class="b"><i class="a"></i><i class="c"></i><i class="d"></i></div><i class="p"></i></div></div></div>
  <p class="sk-not" id="skNot"></p>
 </div>
-<div id="skp"><div class="ic">
+<div class="sk-man" aria-hidden="true"></div>
+<div id="skp" class="dur"><div class="ic">
  <div class="ms"><button class="bb kc" data-g15 aria-label="15 sn geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif">15</text></svg></button>
   <div class="bk" data-buyut><b id="skpT">—</b><small id="skpP">—</small></div>
   <button class="bb oy kc" data-oy aria-label="Oynat/Durdur"></button><button class="bb" data-buyut aria-label="Büyüt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="skpOk" d="M6 15l6-6 6 6"/></svg></button><button class="bb kp" data-kapat aria-label="Oynatıcıyı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
  <div class="cz" data-cz><i id="skpCz"></i></div>
  <div class="gn">
-  <input type="range" id="skpR" min="0" max="1000" value="0" aria-label="Konum">
+  <div class="tm-ust"><button class="bb" data-buyut aria-label="Küçült"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button><span>el-Mihrâb · Sesli Kitaplık</span><button class="bb" data-kapat aria-label="Oynatıcıyı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="tm-ar" aria-hidden="true"><svg viewBox="0 0 200 214"><defs><linearGradient id="tmA" x2="0" y2="1"><stop stop-color="#f4dca6"/><stop offset="1" stop-color="#b98a45"/></linearGradient><radialGradient id="tmN" cx=".5" cy=".55" r=".6"><stop stop-color="#ffe9b8" stop-opacity=".55"/><stop offset=".6" stop-color="#1d7a57" stop-opacity=".35"/><stop offset="1" stop-color="#0a3d2c" stop-opacity=".6"/></radialGradient></defs><path d="M22 214V96C22 60 52 44 74 30 86 22 94 14 100 4c6 10 14 18 26 26 22 14 52 30 52 66v118z" fill="url(#tmN)" stroke="url(#tmA)" stroke-width="3.500" stroke-linejoin="round"/><path d="M29 211V98C29 66 57 50 78 37 89 30 95 23 100 15c5 8 11 15 22 22 21 13 49 29 49 61v113" fill="none" stroke="#e6c688" stroke-width=".9"/><path d="M12 213h176" stroke="url(#tmA)" stroke-width="3" stroke-linecap="round"/><g class="isi" fill="none" stroke="#f6dfae" stroke-width=".8" opacity=".85"><path d="M100 54l17 22 27-4-4 27 22 17-22 17 4 27-27-4-17 22-17-22-27 4 4-27-22-17 22-17-4-27 27 4z"/><path d="M100 46v-9M150 66l6-6M50 66l-6-6M170 116h8M30 116h-8"/><circle cx="100" cy="116" r="52" stroke-dasharray="1 4"/></g></svg><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt=""><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt=""><div id="skpKap"></div></div>
+   <div class="tm-ad"><h3 id="tmT">—</h3><div class="ar4" id="tmA4" lang="ar" dir="rtl"></div><div class="kb4" id="tmB"></div></div>
+   <div class="tsb"><div class="tn"></div><svg class="im" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 0l3 4-3 3-3-3z" fill="#f6dfae"/><path d="M10 6c6 4 8 8 8 12 0 5-4 9-8 9s-8-4-8-9c0-4 2-8 8-12z" fill="#e2b76f" stroke="#fff1cf" stroke-width="1.200"/><circle cx="10" cy="18" r="2.600" fill="#0b4430"/></svg><input type="range" id="skpR" min="0" max="1000" value="0" aria-label="Konum"></div>
   <div class="zm"><span id="skpS">0:00</span><span id="skpK">0:00</span></div>
   <div class="kn">
    <button class="bb" data-onc aria-label="Önceki bölüm"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
@@ -280,13 +368,13 @@ body.sk-oku #skp.buyuk{max-height:70vh;overflow:auto}
   <div class="ek">
    <button data-hiz><b id="skpH">1×</b>Hız</button>
    <button data-uyku><b id="skpU">☾</b>Uyku</button>
-   <button data-tekrar><b>⟲</b>Tekrar</button>
-   <button data-isaret><b>🔖</b>İşaret</button>
-   <button data-bolum><b>☰</b>Bölümler</button>
-   <button data-metin><b>📖</b>Metin</button>
+   <button data-tekrar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l3 3-3 3"/><path d="M4 11V9a3 3 0 0 1 3-3h13M7 21l-3-3 3-3"/><path d="M20 13v2a3 3 0 0 1-3 3H4"/></svg>Tekrar</button>
+   <button data-isaret><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4.500L6 21V4a1 1 0 0 1 1-1z"/></svg>İşaret</button>
+   <button data-bolum><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></svg>Bölümler</button>
+   <button data-metin><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.500C9.500 5 6.500 4.600 3 4.600v13.200c3.500 0 6.500.4 9 1.900 2.500-1.500 5.500-1.900 9-1.900V4.600c-3.500 0-6.500.4-9 1.900zM12 6.500v13.200"/></svg>Metin</button>
   </div>
  </div>
 </div></div>
 <audio id="skA" preload="metadata"></audio>
-<script src="sesli.js?v=28"></script>
+<script src="sesli.js?v=29"></script>
 <script src="yarisma.js?v=3" defer></script></body></html>

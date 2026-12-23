@@ -286,10 +286,17 @@ function newIds(n, scope){
    ARAYÜZ
    ====================================================================== */
 const V = $('#v');
-const bar = (title, back) => `<div class="mh"><button class="ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `go('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
+const bar = (title, back) => `<div class="mh"><button class="ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `geriGit('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
 function go(h){ location.hash = h }
+/* Geri düğmesi: bir önceki ekran zaten orasıysa geçmişte ona dönülür (kaldığın yer durur); değilse o ekran açılır. */
+const IZ = [], YERI = {}; let ESKI = null, GERI = false, SONY = 0;
+const yalinH = h => String(h || '').replace(/^#?\/?/, '');
+function geriGit(h){ if(IZ.length > 1 && yalinH(IZ[IZ.length - 2]) === yalinH(h)) history.back(); else go(h) }
+function izle(){ const h = yalinH(location.hash); if(ESKI !== null && ESKI !== h) YERI[ESKI] = SONY; GERI = IZ.length > 1 && IZ[IZ.length - 2] === h; if(GERI) IZ.pop(); else if(IZ[IZ.length - 1] !== h) IZ.push(h); ESKI = h }
+addEventListener('scroll', () => { SONY = scrollY }, { passive: true });
+function yerineDon(){ const y = GERI ? YERI[ESKI] || 0 : 0; GERI = false; if(y) scrollTo(0, y); SONY = y }
 function hataEkrani(e){ try{ console.warn(e) }catch(x){} try{ V.innerHTML = bar('Bir sorun oluştu', '/') + '<div class="wrap"><div class="empty"><p><b>Bu sayfa açılırken bir sorun oluştu.</b></p><p class="lead">İlerlemeniz kayıtlı, kaybolmadı. Sayfayı yenileyin ya da ana sayfaya dönün.</p><p><button class="btn pri" id="hyen">Yenile</button> <a class="btn" href="#/">Ana sayfa</a></p></div></div>'; const y = $('#hyen'); if(y) y.onclick = () => location.reload() }catch(x){} }
-function guvenliRoute(){ try{ const r = route(); if(r && typeof r.catch === 'function') r.catch(hataEkrani) }catch(e){ hataEkrani(e) } }
+function guvenliRoute(){ try{ izle(); const h0 = ESKI, r = route(); if(r && typeof r.then === 'function') Promise.resolve(r).then(() => { if(ESKI === h0) yerineDon() }, hataEkrani); else yerineDon() }catch(e){ hataEkrani(e) } }
 addEventListener('hashchange', guvenliRoute);
 addEventListener('unhandledrejection', e => { try{ e.preventDefault(); console.warn(e.reason) }catch(x){} });
 /* ---- ders videosu (mini oynatıcı) ---- */
@@ -334,6 +341,7 @@ function route(){
   if(p0 === 'oyun') return babOyunu(p1 === 'hizli');
   if(p0 === 'yol') return yolSayfa(p1);
   if(p0 === 'oyunlar') return oyunlar();
+  if(p0 === 'calismalar') return calismalar(p1);
   if(p0 === 'calisma') return calisma(p1, p2);
   if(p0 === 'oku') return p2 === 'alistirma' ? kitapAlistirma(p1) : kitapOku(p1, p2);
   if(p0 === 'yds') return yds(p1, p2);
@@ -359,12 +367,14 @@ function home(){
     <a href="#/rapor"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></b><span>Zayıf konularım</span></a>
     <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
    </div>
+   <section class="cl-a"><a class="cl-b" href="#/calismalar"><span><b>Yaptığımız Çalışmalar</b><small>Sarf, nahiv, akaid, fıkıh, edep… hepsi konu konu burada</small></span><i>${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} çalışma ›</i></a>
+    <div class="cl-g">${CALISMALAR.map(c => `<a href="#/calismalar/${c[0]}" style="--r:${c[3]}"><span lang="ar">${c[2]}</span>${c[1]}</a>`).join('')}</div></section>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
     ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre · Arapça tefsir metni')}
    </div>
    <h2 class="md-h">Sıra kitapları</h2><div class="md-l">
-    ${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Deobend’den Ezher’e, Karaviyyîn’den Doğu medreselerine: sınıf sınıf kitaplar. Oku, ezberle, kendini sına', '11 medrese · 156 kitap')}
+    ${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Deobend’den Ezher’e, Karaviyyîn’den Doğu medreselerine: sınıf sınıf kitaplar. Oku, ezberle, kendini sına', '11 medrese · 298 kitap')}
    </div>
    <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
     ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
@@ -378,6 +388,47 @@ function home(){
     ${k('#/oyunlar', '#5a6b2e', 'أَلْعَاب', 'Oyunlar', 'Günün sorusu, i‘râb bulmaca, bâb bul', '')}
    </div>
    <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" onclick="$('#src').classList.remove('hide');return false">Kaynaklar ve lisans</a></p></div>`;
+}
+/* ---- Yaptığımız çalışmalar: ayrı ayrı sayfalarda duran bütün çalışmalar, konu konu tek yerde ----
+   Yeni bir çalışma eklenince buraya bir satır yazılır: [adres, ad, Arapça ad, açıklama, etiket] */
+const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['#/calisma/' + id, b.ad, b.ar, 'Şerhi, temrinleri ve cevaplarıyla çalışma kitabı', n + ' ünite'] };
+const CALISMALAR = [
+  ['kuran', 'Kur’an ve Tecvid', 'القرآن', '#0e5a43', [
+    ['#/kk', 'Kelime Kelime Kur’an', 'كلمة كلمة', 'Her kelimenin mânâsı, sarfı ve i‘râbı', '114 sûre'],
+    ['index.html?dirase=kuran', 'Kur’an Dirâsesi', 'القرآن', 'Âyet âyet tefsir, i‘râb, belâgat ve kıraat', 'Dirâset'],
+    ['medreseler.html#k-tuhfe', 'Tuhfetü’l-etfâl', 'تحفة الأطفال', 'Geniş şerhli tecvid manzumesi: oku, ezberle, sına', '10 ünite'],
+    ['medreseler.html#k-cezeriyye', 'el-Mukaddimetü’l-Cezeriyye', 'الجزرية', 'Geniş şerhli tecvid manzumesi: oku, ezberle, sına', '24 ünite'],
+    ['elifba.html', 'Elif-Bâ', 'ألف باء', 'Kur’an okumayı baştan öğren', 'Başlangıç']]],
+  ['tefsir', 'Tefsir', 'التفسير', '#7a2e26', [
+    ['safvet.html', 'Safvetü’t-Tefâsîr', 'صفوة التفاسير', 'Sâbûnî’nin tefsiri; kelime meali, sarf, i‘râb ve kıraat', '114 sûre']]],
+  ['sarf', 'Sarf', 'الصرف', '#2f5d50', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26)]],
+  ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74)]],
+  ['akaid', 'Akaid', 'العقيدة', '#24506a', [
+    ['akaid.html', 'Akaid Dirâsesi', 'العقيدة', 'Akîdetü’t-Tahâviyye: metin, çeviri ve açıklama; kelâm kitapları', 'Dirâset'],
+    ['medreseler.html#k-tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 'Geniş şerhli: oku, kelime, alıştır, ezberle, sına', '18 ünite']]],
+  ['fikih', 'Fıkıh', 'الفقه', '#5b4a7a', [
+    ['fikih.html', 'Fıkıh Dirâsesi', 'الفقه', 'Kudûrî ibareleriyle meseleler, rehberler ve kitaplar', 'Dirâset'],
+    ['medreseler.html#k-sefine', 'Sefînetü’n-necât', 'سفينة النجاة', 'Geniş şerhli Şâfiî fıkhı: oku, ezberle, sına', '22 ünite']]],
+  ['hadis', 'Hadis', 'الحديث', '#8a6a2c', [
+    ['hadis.html', 'Hadis Dirâsesi', 'الحديث', 'Hadis kitapları, Kırk Hadis ve usûl', 'Dirâset'],
+    ['medreseler.html#k-beykuni', 'el-Manzûmetü’l-Beykūniyye', 'البيقونية', 'Geniş şerhli hadis usûlü manzumesi', '12 ünite']]],
+  ['edep', 'Edep ve Ahlak', 'الأدب', '#7a3b4e', [
+    ['ahlak.html', 'Ahlak Dirâsesi', 'الأخلاق', 'Riyâzü’s-Sâlihîn düzeninde konular ve nefis muhasebesi', 'Dirâset'],
+    ['medreseler.html#k-bhidaye', 'Bidâyetü’l-hidâye', 'بداية الهداية', 'İmam Gazzâlî’nin edep kitabı; kelimeye dokun, mânâsını gör', '48 bölüm'],
+    ['delail.html', 'Delâilü’l-Hayrât', 'دلائل الخيرات', 'Salavat ve dualar', 'Dua']]],
+  ['siyer', 'Siyer', 'السيرة', '#1f5b6e', [
+    ['siyer.html', 'Siyer Dirâsesi', 'السيرة', 'Siyer kitabı, günlük ders, sahâbe kartları ve şecere', 'Dirâset']]],
+  ['arapca', 'Arapça', 'العربية', '#8a4b2a', [
+    ['arapca-unite.html', 'Arapça Ders Kitabı', 'العربية', 'Elifbâ’dan C2’ye: dilbilgisi, diyalog, okuma', 'Ders kitabı'],
+    ['arapca-kelime.html', 'Arapça Kelime Hazinesi', 'المفردات', 'Ünite ünite kelime, metin ve test', 'Kelime']]]
+];
+function calismalar(k){
+  V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><div class="hero"><div class="hero-ar" lang="ar">أَعْمَالُنَا</div><p>Uygulamada hazırladığımız bütün çalışmalar, konu konu tek yerde.</p></div>
+   <div class="cl-c">${CALISMALAR.map(c => `<button data-c="${c[0]}" style="--r:${c[3]}">${c[1]}<i>${c[4].length}</i></button>`).join('')}</div>
+   ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="md-l">${c[4].map(x => `<a class="cl-k" href="${x[0]}"><span class="cl-r" lang="ar">${x[2]}</span><span class="cl-i"><b>${x[1]}</b><small>${x[3]}</small></span><em>${x[4]}</em></a>`).join('')}</div></section>`).join('')}</div>`;
+  const git = (x, y) => { const s = $('#c-' + x); if(s) s.scrollIntoView(y) };
+  $$('[data-c]').forEach(x => x.onclick = () => git(x.dataset.c, { behavior: 'smooth' }));
+  if(k && !GERI) git(k);
 }
 function yolSayfa(y){
   const rozet = LS.get('medrese.rozet', {}), B = BOOKS.filter(b => b.yol === y).sort((a, b) => a.sira - b.sira);
@@ -418,6 +469,7 @@ function kitap(id){
     <dl><dt>Müellif ve dönem</dt><dd>${T.muellif}</dd><dt>Bu kitaptan maksat</dt><dd>${T.amac}</dd><dt>Nasıl çalışılır</dt><dd>${T.yontem}</dd></dl>
     ${hedef ? `<a class="btn pri big" href="#${hedef}">${seen[id] ? 'Devam et' : 'Başla'} ›</a>${id === 'emsile' ? ' <a class="btn big" href="#/emsile/alistirma">Alıştırma</a>' : KITAPLAR.includes(id) ? ` <a class="btn big" href="#/oku/${id}/alistirma">Alıştırma</a>` : ''}${CALISMA.includes(id) ? ` <a class="btn big" href="#/calisma/${id}">Çalışma kitabı</a>` : ''}` : '<p class="soon">Bu kitap hazırlanıyor. Matn, Türkçe açıklama ve alıştırmalar Emsile ile aynı kalıpta eklenecek.</p>'}</div></div>`;
   seen[id] = 1; LS.set('medrese.tanitim', seen);
+  if(KITAPLAR.includes(id)) kitapYukle(id).catch(() => {}); if(CALISMA.includes(id)) serhYukle(id); /* “Başla”ya basınca beklenmesin */
 }
 
 /* ======================================================================
@@ -834,12 +886,29 @@ function pasaj(p, serh){
   const r = p.split(/\s(?=(?:ولما |فإن قلت|قلت |وأما |فأما |ثم ذكرت|ثم بينت|وقد تبين|والحاصل|ومثال |والدليل|ومن ذلك|وتقرير|الحالة |وذلك كقوله|قال الشاعر|وقال آخر|وقال الله|قال الله))/);
   const o = []; r.forEach(x => { if(o.length && o[o.length - 1].length < 160) o[o.length - 1] += ' ' + x; else o.push(x) }); return o;
 }
+/* Uzun kitapta (İzhâr 46 bin öğe) bütün bölümleri birden çizmek telefonu saniyelerce donduruyordu: ilk bölüm hemen,
+   ötekiler ekrana yaklaşınca çizilir. Çizilmemiş bölüm, yazı uzunluğuna göre tahmini yükseklikte boş durur. */
+let BC = null, TB_G = null;
+function tembelBolum(K, sec, bagla){
+  const ciz = i => { const d = $('#b-' + i); if(!d || !d.classList.contains('tmb')) return; const t = document.createElement('template'); t.innerHTML = sec(K.bolumler[i], i); const y = t.content.firstElementChild; d.replaceWith(y); bagla(y) };
+  if(TB_G) TB_G.disconnect();
+  TB_G = 'IntersectionObserver' in window ? new IntersectionObserver(L => L.forEach(x => { if(x.isIntersecting){ TB_G.unobserve(x.target); ciz(+x.target.dataset.tb) } }), { rootMargin: '900px 0px' }) : null;
+  $$('.tmb').forEach(d => TB_G ? TB_G.observe(d) : ciz(+d.dataset.tb));
+  return ciz;
+}
+const tbYer = (s, i) => { const n = (s.p || []).reduce((a, p) => a + p.length, 0) + (s.n || []).join('').length, g = Math.max(280, Math.min(innerWidth, 820) - 60); return `<section class="sec tmb" id="b-${i}" data-tb="${i}" style="min-height:${Math.round(190 + (s.p || []).length * 90 + (s.ornek || []).length * 44 + n * 330 / g)}px"><h3><span class="kt">${esc(s.tr_b || '')}</span><span lang="ar">${esc(s.b || '')}</span></h3></section>` };
+/* bölüme git: hedef ve komşuları önce çizilir; üstteki bölümler çizildikçe yer kaymasın diye kısa süre yeniden hizalanır */
+function bolumeGit(ciz, n){
+  ciz(n); ciz(n - 1); ciz(n + 1); const d = $('#b-' + n); if(!d) return; d.scrollIntoView();
+  let k = 0, dokundu = false; ['touchstart', 'wheel', 'keydown'].forEach(o => addEventListener(o, () => { dokundu = true }, { once: true, passive: true }));
+  const hz = () => { if(!d.isConnected || dokundu || k++ > 8) return; if(Math.abs(d.getBoundingClientRect().top - (parseFloat(getComputedStyle(d).scrollMarginTop) || 0)) > 4) d.scrollIntoView(); setTimeout(hz, 60) }; setTimeout(hz, 60);
+}
 async function kitapOku(id, bi){
   const b = BOOKS.find(x => x.id === id);
-  V.innerHTML = bar(b ? b.ad : 'Kitap', '/kitap/' + id) + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
-  let K; try{ K = await kitapYukle(id) }catch(e){ V.querySelector('.lead').textContent = 'Kitap yüklenemedi; internet bağlantınızı kontrol edin.'; return }
-  const SR = CALISMA.includes(id) ? await serhYukle(id) : null, SB = SR && SR.b || [];
-  const CV = id === 'bina' ? await getJSON('data/kitap/bina_cetvel.json').catch(() => null) : null;
+  if(!KC[id]) V.innerHTML = bar(b ? b.ad : 'Kitap', '/kitap/' + id) + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
+  const h0 = location.hash; let K; try{ K = await kitapYukle(id) }catch(e){ V.querySelector('.lead').textContent = 'Kitap yüklenemedi; internet bağlantınızı kontrol edin.'; return }
+  const [SR, CV] = await Promise.all([CALISMA.includes(id) ? serhYukle(id) : null, id === 'bina' ? BC || getJSON('data/kitap/bina_cetvel.json').then(x => (BC = x)).catch(() => null) : null]), SB = SR && SR.b || [];
+  if(location.hash !== h0) return; /* beklerken başka ekrana geçildiyse üstüne yazma */
   const cetvel = CV ? `<section class="cetvel"><h2>${esc(CV.baslik)}</h2><p class="lnk">Her bâba dokunun: vezin, misal, aslı, ziyade harfleri ve kısa muhtelife. Matn sırası aşağıdaki bölümlerdedir.</p>${CV.gruplar.map(g => `<div class="cvg${g.mulhak ? ' mlh' : ''}"><h3>${esc(g.ad)} <span lang="ar">${esc(g.ar)}</span></h3>${g.not ? `<p class="snote">${esc(g.not)}</p>` : ''}${g.babs.map(x => `<details class="cvb"><summary><b>${esc(x.ad)}</b><span lang="ar">${esc(x.vezin)}</span></summary>
     <table class="kwt"><tr><th>Misal</th><td lang="ar">${esc(x.misal)}</td></tr><tr><th>Aslı</th><td>${esc(x.asl)}</td></tr>${x.ilhak ? `<tr><th>İlhâk</th><td><span lang="ar">${esc(x.ilhak)}</span> bâbına mülhak</td></tr>` : ''}<tr><th>Ziyade</th><td>${esc(x.ziyade)}</td></tr><tr><th>Binâsı</th><td>${x.lazim ? 'Lâzım' : 'Müteaddî (çoğunlukla)'}</td></tr></table>
     <div class="mtl cvm">${x.mh.map(m => `<span class="mw"><b lang="ar">${esc(m[1])}</b><i>${esc(m[0])}</i></span>`).join('')}</div>
@@ -855,17 +924,21 @@ async function kitapOku(id, bi){
     ${K.tur !== 'ders' ? `<div class="tools"><span class="lnk">Türkçesi için cümleye dokunun</span> <label><input type="checkbox" id="ktr" ${trA ? 'checked' : ''}> Hepsini göster</label></div>` : ''}
     ${K.bolumler.length > 0 ? `<details class="tocd"><summary>📑 İçindekiler (${K.bolumler.length} bölüm)</summary><ol class="tocl">${K.bolumler.map((s, i) => `<li><a href="#" data-to="${i}" class="${ok[id + '#' + i] ? 'done' : ''}">${esc(s.tr_b || s.b)}</a></li>`).join('')}</ol></details>` : `<div class="toc">${K.bolumler.map((s, i) => `<a href="#" data-to="${i}" class="${ok[id + '#' + i] ? 'done' : ''}">${esc(s.tr_b || s.b)}</a>`).join('')}</div>`}
     ${cetvel}
-    ${K.bolumler.map(sec).join('')}
+    ${K.bolumler.map((s, i) => i < 1 ? sec(s, i) : tbYer(s, i)).join('')}
     <div class="end">${K.sorular ? `<a class="btn pri big" href="#/oku/${id}/alistirma">Bu kitaptan alıştırma (${K.sorular.length} soru) ›</a>` : ''}</div>
     </div>`;
-  $$('.mp.tk').forEach(m => m.onclick = () => m.classList.toggle('ac'));
-  $$('[data-ses]').forEach(x => x.onclick = e => { e.stopPropagation(); const [a, c] = x.dataset.ses.split('.'); seslendir(K.bolumler[a].p[c], x) });
-  $$('[data-sesb]').forEach(x => x.onclick = () => seslendir(K.bolumler[x.dataset.sesb].p.join('\n'), x));
+  const bagla = kok => {
+    $$('.mp.tk', kok).forEach(m => m.onclick = () => m.classList.toggle('ac'));
+    $$('[data-ses]', kok).forEach(x => x.onclick = e => { e.stopPropagation(); const [a, c] = x.dataset.ses.split('.'); seslendir(K.bolumler[a].p[c], x) });
+    $$('[data-sesb]', kok).forEach(x => x.onclick = () => seslendir(K.bolumler[x.dataset.sesb].p.join('\n'), x));
+    $$('[data-ok]', kok).forEach(x => x.onclick = () => { const o = LS.get('medrese.okundu', {}), k = id + '#' + x.dataset.ok; if(o[k]) delete o[k]; else o[k] = 1; LS.set('medrese.okundu', o); x.classList.toggle('on'); x.textContent = o[k] ? '✓ Okundu' : 'Okudum'; kitapRozet(id) });
+    $$('[data-bq]', kok).forEach(a => a.onclick = e => { e.preventDefault(); const n = +a.dataset.bq; alistirma({ ids: K.sorular.map((q, i) => [q, i]).filter(([q]) => q.b === n).map(([, i]) => `kitap|${id}|${i}`), title: b.ad }) });
+  };
+  bagla(V);
+  const ciz = tembelBolum(K, sec, bagla);
+  $$('[data-to]').forEach(a => a.onclick = e => { e.preventDefault(); bolumeGit(ciz, +a.dataset.to) });
   const kt = $('#ktr'); if(kt) kt.onchange = e => { LS.set('medrese.ktr', e.target.checked); kitapOku(id) };
-  $$('[data-to]').forEach(a => a.onclick = e => { e.preventDefault(); $('#b-' + a.dataset.to).scrollIntoView({ behavior: 'smooth' }) });
-  $$('[data-ok]').forEach(x => x.onclick = () => { const o = LS.get('medrese.okundu', {}), k = id + '#' + x.dataset.ok; if(o[k]) delete o[k]; else o[k] = 1; LS.set('medrese.okundu', o); x.classList.toggle('on'); x.textContent = o[k] ? '✓ Okundu' : 'Okudum'; kitapRozet(id) });
-  $$('[data-bq]').forEach(a => a.onclick = e => { e.preventDefault(); const n = +a.dataset.bq; alistirma({ ids: K.sorular.map((q, i) => [q, i]).filter(([q]) => q.b === n).map(([, i]) => `kitap|${id}|${i}`), title: b.ad }) });
-  if(bi != null && bi !== '' && $('#b-' + bi)) $('#b-' + bi).scrollIntoView();
+  if(bi != null && bi !== '' && $('#b-' + bi)) bolumeGit(ciz, +bi);
 }
 async function kitapAlistirma(id){ const K = await kitapYukle(id).catch(() => null); if(!K || !K.sorular) return go('/kitap/' + id); alistirma({ ids: shuffle(K.sorular.map((q, i) => `kitap|${id}|${i}`)).slice(0, 12), title: (BOOKS.find(b => b.id === id) || {}).ad + ' alıştırması' }) }
 function kitapRozet(id){
