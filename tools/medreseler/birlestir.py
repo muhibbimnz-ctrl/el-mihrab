@@ -11,6 +11,7 @@ tek/<k>.txt:
  g: ünite girişi · oz: özet maddesi · w: 0.4 | كلمة = mânâ; كلمة = mânâ · s: soru | doğru | yanlış | yanlış | yanlış || izah
  h: 0.4 | paragrafın tamamı, harekeli  (kaynak metin harekesizse; harfleri kaynakla aynı olmalıdır, denetlenir)
  @@ duzelt
+ irab 3.9 | kelime: eski | yeni   (yalnız o kelimenin i‘râb satırında, hücre tam uyuşursa)
  metin 0.4 | eski | yeni    (tr, serh, not <bölüm>, baslik <bölüm>, cal <ünite>, soru <no>, unite <ünite>, giris, tanitim aynı biçimde; Emsile şerhinde yer adı bölüm anahtarıdır)
 """
 import json,re,sys,os,subprocess,collections as C,math
@@ -100,6 +101,13 @@ def birlestir(k,ayrinti=False,fark=False):
             i,j=(EMS.index(r),0) if r in EMS else tuple(map(int,r.split('.')))
             if t=='serh':S[i][j],n=degis(S[i][j],a,b)
             else:h=B[i]['p' if t=='metin' else 'tr'];h[j],n=degis(h[j],a,b)
+        elif t=='irab':   # irab 3.9 | kelime: eski | yeni → yalnız o kelimenin i‘râb satırında
+            i,j=map(int,r.split('.'));kl,_,es=a.partition(': ')
+            for c in S[i][j]['ir']:
+                for x in c['k']:
+                    if x[0]==kl:
+                        for q in range(1,len(x)):
+                            if x[q]==es:x[q]=b;n+=1
         elif t=='baslik':B[int(r)],n=degis({**B[int(r)]},a,b)
         elif t=='cal':X[int(r)]['etkinlik'],n=degis(X[int(r)]['etkinlik'],a,b)
         elif t=='unite':
