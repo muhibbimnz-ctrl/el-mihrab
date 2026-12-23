@@ -90,6 +90,10 @@ def birlestir(k,ayrinti=False,fark=False):
             for G in oku('data/kitap/bina_cetvel.json')['gruplar']:
                 for x in G['babs']:
                     a=tuple(map(int,x['ref'].split('.')));T.setdefault(a,[]).append({'b':f'{x["ad"]}: bâb cetveli','t':[['Özellik','Bu bâbda'],['Vezin',x['vezin']],['Misal',x['misal']],['Aslı',x['asl']]]+([['İlhâk',f'«{x["ilhak"]}» bâbına mülhak']] if x.get('ilhak') else [])+[['Ziyade',x['ziyade']],['Binâsı','Lâzım' if x['lazim'] else 'Müteaddî (çoğunlukla)']]+[[a_,b_] for a_,b_ in x['mh']],'ck':1})
+    # eski sayfa düzenini anlatan hatırlatma cümlesi ("… altındaki Şerh kutusundadır") tek kitapta yersizdir
+    for x in X:
+        for e in x['etkinlik']:
+            if e['tip']=='bilgi':e['p']=[t for t in e['p'] if not re.search(r'altındaki \*\*Şerh\*\* kutu',t)]
     for yer,a,b,no in DZ:
         t,_,r=yer.partition(' ');n=0
         if t in('metin','tr','serh'):

@@ -1,13 +1,49 @@
 """Geniş şerhli kitabın indirilebilir PDF'i: data/medreseler/serh/<k>.json → data/medreseler/pdf/<k>.pdf
-Kullanım: python3 tools/medreseler/pdf_serh.py <k> "<ad>" "<Arapça ad>" "<müellif>"   (Chromium/Playwright ve /tmp/amiri içinde Amiri woff2 gerekir: npm @fontsource/amiri)"""
-import json,sys,re,html,os,base64
+Kullanım: python3 tools/medreseler/pdf_serh.py <k> "<ad>" "<Arapça ad>" "<müellif>"   (Chromium/Playwright ve /tmp/amiri içinde Amiri woff2 gerekir: npm @fontsource/amiri)
+Tek kitap (birlestir.py çıktısı) ise şerhin bütün parçaları, çalışma etkinlikleri ve cevapları da basılır."""
+import json,sys,re,html,os,base64,glob
 from playwright.sync_api import sync_playwright
 k,ad,ar,mu=sys.argv[1:5];Z=json.load(open(f'data/medreseler/serh/{k}.json',encoding='utf8'));e=html.escape
+ET=[u for i in range(99) for u in (json.load(open(f'data/medreseler/serh/{k}-et-{i}.json',encoding='utf8')) if os.path.exists(f'data/medreseler/serh/{k}-et-{i}.json') else [])]
 js=open('medreseler.js',encoding='utf8').read()
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(re.findall(r"(\w+):'([^']*)'",re.search(r'const HDA=\{(.*?)\}',js)[1]))
 MUK=json.loads(re.search(r'const MUKADDIME=(\[.*?\]);\n',js)[1])
 def yz(t):
     t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t,False));return re.sub('[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t)
+AR=re.compile('[ء-ي]');LT=re.compile('[A-Za-zçğıöşüâîûÇĞİÖŞÜ]')
+def hc(c):
+    c=str(c);return f'<span class="ar ha">{e(c,False)}</span>' if AR.search(c) and not LT.search(c) else yz(c)
+def tab(T,c=''):return f'<table class="{c}">'+''.join('<tr>'+''.join(f'<{"td" if j else "th"}>{hc(x)}</{"td" if j else "th"}>' for x in r)+'</tr>' for j,r in enumerate(T))+'</table>'
+kut=lambda b,L:f'<div class="q"><b class="h">{b}</b>'+''.join(f'<p>{yz(x)}</p>' for x in L)+'</div>' if L else ''
+ilk=lambda c:str(c).split('|')[0]
+BO='<span class="bo"></span>'
+SRH=(('kd','Kaide'),('sb','Sebebi'),('mi','Adım adım misal'),('is','İstisna ve ihtilaf'),('ht','Sık yapılan hata'),('ns','İ‘râb yaparken nasıl söylenir?'))
+def tekek(o):
+    h=[kut(b,o.get(t,[])) for t,b in SRH]
+    for C in o.get('ir',[]):
+        n=any(len(x)>5 and x[5] for x in C['k']);h.append(f'<div class="q"><b class="h">Tam i‘râb</b><p class="ar irc">{e(C["c"],False)}</p>'+(f'<p class="irm">{yz(" · ".join(x for x in (C.get("qa"),C.get("m")) if x))}</p>' if C.get('qa') or C.get('m') else '')+tab([['Kelime','Görevi','İ‘râbı','Alâmeti','Âmili']+(['Not'] if n else [])]+[[(x[j] if j<len(x) and x[j] else '—') for j in range(6 if n else 5)] for x in C['k']])+'</div>')
+    if o.get('th'):h.append('<div class="q"><b class="h">Kelime tahlilleri</b>'+tab([['Kelime','Aslî harfler','Zâid harfler','Bâb','Kısım','Not']]+[[x[0],x[1] or '—',x[2] or 'yok',x[3] or '—',x[4] or '—',(x[5] if len(x)>5 else '') or ''] for x in o['th']])+'</div>')
+    return ''.join(h)
+def bilgi(x):return ''.join(f'<p>{yz(y)}</p>' for y in x.get('p',[]))+(tab(x['tablo']) if x.get('tablo') else '')+kut('Kaide',x.get('kaide',[]))+kut('İstisna',x.get('istisna',[]))
+def orn(x):return f'<div class="q"><b class="h">{yz(x["baslik"])}</b>'+''.join(f'<div class="m"><span class="ar">{y[0]}</span><small>{yz(y[1])}{" · "+yz(y[2]) if len(y)>2 and y[2] else ""}</small></div>' for y in x['fiiller'])+'</div>'
+def etk(E,no):
+    """etkinlik → (basılacak hâli, cevabı)"""
+    t=E['tip'];M=E.get('maddeler',[]);b=f'<h4>{no}. {yz(E.get("baslik",""))}</h4>'+(f'<p class="not">{yz(E["yon"])}</p>' if E.get('yon') else '')+(f'<p class="not">{yz(E["alt"])}</p>' if E.get('alt') else '');bs=lambda T:tab([[BOS if str(c)[:1]=='?' else c for c in r] for r in T]).replace(e(BOS),BO)
+    liste=lambda L,c='':f'<ol class="{c}">'+''.join(f'<li>{x}</li>' for x in L)+'</ol>'
+    if t in('tablo','cekim','ilal'):
+        T=E['satirlar'] if t!='ilal' else [['Önceki hâl','Ne oldu?','Sonraki hâl']]+E['adimlar'];return b+bs(T),' · '.join(hc(ilk(c[1:])) for r in T for c in map(str,r) if c[:1]=='?')
+    if t=='bosluk':return b+liste([(e(m['s'],False) if E.get('ar') else yz(m['s'])).replace('___',BO) for m in M],'arl ar' if E.get('ar') else ''),' · '.join(f'{i+1}) {hc(ilk(m["c"]))}' for i,m in enumerate(M))
+    if t=='sec':return b+liste([yz(m['s'])+'<br>'+''.join(f'<span class="sk"><b>{"ABCDEFGH"[q]})</b> {yz(y)}</span>' for q,y in enumerate(m['k'])) for m in M]),', '.join(f'{i+1}-{"ABCDEFGH"[m["d"]]}' for i,m in enumerate(M))
+    if t=='eslestir':
+        R=sorted({c[1] for c in E['ciftler']});return b+'<p><b>Karşılıklar:</b> '+' · '.join(hc(x) for x in R)+'</p>'+tab([['','Karşılığı']]+[[c[0],BOS] for c in E['ciftler']]).replace(e(BOS),BO),' · '.join(f'{hc(c[0])} = {hc(c[1])}' for c in E['ciftler'])
+    if t=='tahlil':
+        A=[re.sub(r' *\(.*?\)','',a[0]) for a in M[0]['alan']];tek=all([re.sub(r' *\(.*?\)','',a[0]) for a in m['alan']]==A for m in M)
+        if not tek:A=['Tahlili']
+        return b+tab([['Kelime']+A]+[[m['k']]+[BOS]*len(A) for m in M]).replace(e(BOS),BO),' · '.join(f'{hc(m["k"])}: '+', '.join(yz(a[1][a[2]]) for a in m['alan']) for m in M)
+    if t=='acik':return b+liste([yz(m['s'])+'<br>'+BO*3 for m in M]),'<br>'.join(f'{i+1}) {yz(m["c"])}' for i,m in enumerate(M))
+    raise SystemExit('basılamayan etkinlik: '+t)
+BOS='@@BOS@@'
+SV={t for z in Z for o in z['o'] for q in o.values() if isinstance(q,list) for t in q if isinstance(t,str)};ST=[t['t'] for z in Z for o in z['o'] for t in o.get('tb',[])]
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
 css=''.join(f"@font-face{{font-family:Am;font-weight:{w};src:url({f(A+'arabic-'+str(w)+'-normal.woff2')})}}" for w in(400,700))+f"@font-face{{font-family:Se;src:url({f('fonts/mx-serif.woff2')});font-weight:200 900}}@font-face{{font-family:Sa;src:url({f('fonts/mx-sans.woff2')});font-weight:200 900}}"+"""
@@ -16,29 +52,39 @@ css=''.join(f"@font-face{{font-family:Am;font-weight:{w};src:url({f(A+'arabic-'+
 .ic a{display:flex;justify-content:space-between;text-decoration:none;color:inherit;border-bottom:.5pt dotted #bba;padding:4pt 0}section.b{page-break-before:always}h2{font-size:17pt;line-height:1.25;margin:0;text-align:center}h2+.ar{text-align:center;font-size:17pt;color:#8a6420;margin-bottom:9pt}
 .o{border-top:.7pt solid #d8c493;padding-top:9pt;margin-top:11pt}.by{display:grid;grid-template-columns:1fr 1fr;gap:0 9pt;font-size:15.5pt;line-height:1.95;text-align:center;break-inside:avoid}.ns{font-size:16pt;line-height:2;text-align:justify}.tc{font-weight:650;margin-top:5pt;break-inside:avoid}.by{break-after:avoid}.kw{font-size:9.6pt;color:#4c5a4e}.kw span{margin-inline-end:11pt}
 .q{background:#f3f6ee;border-radius:5pt;padding:7pt 10pt;margin:8pt 0}.q.dk{background:#fbf3de}.q b.h{display:block;color:#0f4a35}.q p:last-child{margin:0}.m{border-top:.5pt solid #d5dccb;padding:4pt 0;break-inside:avoid}.m>.ar{display:block;font-size:14.5pt;line-height:1.85}.m small{font-size:9.4pt}
-table{width:100%;border-collapse:collapse;font-size:9.4pt;line-height:1.35}td,th{border-bottom:.5pt solid #cbb98d;padding:4pt 5pt;text-align:left;vertical-align:top}tr{break-inside:avoid}li{margin-bottom:3pt}ol,ul{margin:4pt 0;padding-left:17pt}h3{font-size:12.5pt;margin:12pt 0 4pt}.cv li{margin-bottom:5pt}.lt{font-style:italic;text-align:center;margin:3pt 0}.not{font:8.6pt Sa;color:#6b6350}"""
+table{width:100%;border-collapse:collapse;font-size:9.4pt;line-height:1.35}td,th{border-bottom:.5pt solid #cbb98d;padding:4pt 5pt;text-align:left;vertical-align:top}tr{break-inside:avoid}tr:first-child{break-after:avoid}li{margin-bottom:3pt}ol,ul{margin:4pt 0;padding-left:17pt}h3{font-size:12.5pt;margin:12pt 0 4pt}.cv li{margin-bottom:5pt}.lt{font-style:italic;text-align:center;margin:3pt 0}.not{font:8.6pt/1.4 Sa;color:#6b6350}.ha{font-size:12pt;line-height:1.6;unicode-bidi:isolate}.irc{font-size:14.5pt;line-height:1.9}.irm{font-size:9.2pt;color:#6b6350}h4{font-size:11pt;margin:10pt 0 3pt;color:#0f4a35;break-after:avoid}.bo{display:inline-block;min-width:44pt;border-bottom:.7pt solid #8a8570;height:9pt;margin:0 3pt}.arl{direction:rtl;font-size:13.5pt;line-height:1.9;padding:0 17pt 0 0}.bas{text-align:center;color:#8a6420;font-size:12.5pt}.cv .kc{font-size:8.8pt;line-height:1.5;margin:0 0 4pt}.cv .kc .ha,.cv .kc bdi.ar{font-size:10.5pt;line-height:1.5}"""
 h=[f'<div class="kp"><div class="ar">{ar}</div><h1>{e(ad)}</h1><p>{e(mu)}</p><p>Harekeli metin, tercüme, geniş şerh, temrinler ve sorular</p><br><small>el-Mihrâb · el-mihrab.com</small></div><section style="page-break-after:always"><h2 style="margin-bottom:12pt">Mukaddime</h2>'+''.join(f'<p>{yz(x)}</p>' for x in MUK)+'<p style="text-align:right"><b>el-Mihrâb</b></p></section><h2>İçindekiler</h2><div class="ic">'+''.join(f'<a href="#b{i}"><span>{i+1}. {e(z["t"])}</span><span class="ar">{z["a"]}</span></a>' for i,z in enumerate(Z))+'</div><p class="not" style="margin-top:14pt">Hareke, tercüme ve şerh el-Mihrâb’da hazırlandı. Âyetler mushaftan, hadisler uygulamadaki hadis kitaplarından alındı. Okunması serbest, hakları mahfuzdur. Yanlış görürsen el-mihrab.com üzerinden bildir.</p>']
 for i,z in enumerate(Z):
-    h.append(f'<section class="b" id="b{i}"><h2>{i+1}. {e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g']))
+    h.append(f'<section class="b" id="b{i}"><h2>{i+1}. {e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g'])+(f'<div class="q"><b class="h">Bu ünitede</b><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['he'])+'</ul></div>' if z.get('he') else '')+''.join(bilgi(x) for x in z.get('bl',[])))
     for o in z['o']:
-        h.append('<div class="o">'+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+''.join(f'<p class="ns ar">{x}</p>' for x in o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'<p class="tc">{yz(o["t"])}</p>')
+        h.append('<div class="o">'+(f'<h3 class="bas"><bdi class="ar">{o["h"][0]}</bdi><br>{e(o["h"][1])}</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+''.join(f'<p class="ns ar">{x}</p>' for x in o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'<p class="tc">{yz(o["t"])}</p>')
         if o.get('w'):h.append('<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>')
         h+=[f'<p>{yz(x)}</p>' for x in o['k']]
-        for t,b in(('kd','Kaide ve istisna'),('dk','Dikkat et')):
+        if ET:h.append(tekek(o))
+        for t,b in((() if ET else (('kd','Kaide ve istisna'),))+(('dk','Dikkat et'),)):
             if o.get(t):h.append(f'<div class="q {t}"><b class="h">{b}</b>'+''.join(f'<p>{yz(x)}</p>' for x in o[t])+'</div>')
         if o.get('or'):h.append('<div class="q"><b class="h">Kur’an’dan</b>'+''.join(f'<div class="m"><span class="ar">{x[1]}</span><small>{SURE[int(x[0].split(":")[0])]} {x[0].replace(":","/")}{" · "+yz(x[2]) if x[2] not in("","-") else ""}</small></div>' for x in o['or'])+'</div>')
         if o.get('hd'):h.append('<div class="q"><b class="h">Hadisten</b>'+''.join(f'<div class="m"><span class="ar">{x[2]}</span><small>{HD.get(x[0],x[0])} {x[1]} · {yz(x[3])}</small></div>' for x in o['hd'])+'</div>')
-        for t in o.get('tb',[]):h.append(f'<div class="q"><b class="h">{e(t["b"])}</b><table>'+''.join('<tr>'+''.join(f'<{"td" if j else "th"}>{yz(c)}</{"td" if j else "th"}>' for c in r)+'</tr>' for j,r in enumerate(t['t']))+'</table></div>')
-        h.append('</div>')
+        for t in o.get('tb',[]):h.append(f'<div class="q"><b class="h">{yz(t["b"])}</b>'+tab(t['t'])+'</div>')
+        h.append(kut('Hocaya sor',o.get('kt',[]))+'</div>')
+    h+=[orn(x) for x in z.get('om',[])]
     if z['oz']:h.append('<h3>Bölümün özeti</h3><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['oz'])+'</ul>')
     if z['al']:h.append('<h3>Temrinler</h3><ol>'+''.join(f'<li>{yz(x[0])}</li>' for x in z['al'])+'</ol>')
-    sr=[]
+    CV=[];ec=0;h.append('<h3>Çalışma</h3>' if ET and ET[i] else '')
+    for x in (ET[i] if ET else []):
+        if x['tip']=='bilgi':   # şerhten hatırlatma: yalnız Oku kısmında aynen basılmamış olanı
+            y={**x,**{q:[t for t in x.get(q,[]) if t not in SV] for q in('p','kaide','istisna')}};y['tablo']=None if x.get('tablo') in ST or not z['o'] else x.get('tablo')
+            if z['o'] and (y['tablo'] or y['p'] or y['kaide'] or y['istisna']):h.append(f'<h4>{yz(x["baslik"])}</h4>'+bilgi(y))
+            continue
+        if x['tip']=='ara':h.append(f'<h3>{yz(x["baslik"])}</h3>'+''.join(f'<p class="not">{yz(y)}</p>' for y in x.get('p',[])));continue
+        ec+=1;a_,b_=etk(x,ec);h.append(a_);CV.append(f'<p class="kc"><b>{ec}.</b> {b_}</p>')
+    z['cv']=CV;sr=[]
     for j,x in enumerate(z['s']):
-        c=x[1:5];r=(i*3+j*5)%4;c=c[-r:]+c[:-r] if r else c;x.append('ABCD'[c.index(x[1])]);sr.append(f'<li style="break-inside:avoid">{yz(x[0])}<br>'+''.join(f'<span class="sk"><b>{"ABCD"[q]})</b> {yz(y)}</span>' for q,y in enumerate(c))+'</li>')
+        c=x[1:-1];r=(i*3+j*5)%len(c);c=c[-r:]+c[:-r] if r else c;c=['Doğru','Yanlış'] if set(c)=={'Doğru','Yanlış'} else c;x.append('ABCDEFGH'[c.index(x[1])]);sr.append(f'<li style="break-inside:avoid">{yz(x[0])}<br>'+''.join(f'<span class="sk"><b>{"ABCDEFGH"[q]})</b> {yz(y)}</span>' for q,y in enumerate(c))+'</li>')
     h.append('<h3>Sorular</h3><ol>'+''.join(sr)+'</ol></section>')
-h.append('<section class="b cv"><h2>Cevaplar</h2>'+''.join(f'<h3>{i+1}. {e(z["t"])}</h3>'+('<p class="on"><b>Temrinler</b></p><ol>'+''.join(f'<li>{yz(x[1])}</li>' for x in z['al'])+'</ol>' if z['al'] else '')+'<p><b>Sorular:</b> '+', '.join(f'{j+1}-{x[-1]}' for j,x in enumerate(z['s']))+'</p>' for i,z in enumerate(Z))+'</section>')
+h.append('<section class="b cv"><h2>Cevaplar</h2>'+''.join(f'<h3>{i+1}. {e(z["t"])}</h3>'+(''.join(z.get('cv',[])))+('<p class="on"><b>Temrinler</b></p><ol>'+''.join(f'<li>{yz(x[1])}</li>' for x in z['al'])+'</ol>' if z['al'] else '')+'<p><b>Sorular:</b> '+', '.join(f'{j+1}-{x[-1]}' for j,x in enumerate(z['s']))+'</p>' for i,z in enumerate(Z))+'</section>')
 os.makedirs('data/medreseler/pdf',exist_ok=True);y=f'data/medreseler/pdf/{k}.pdf'
 with sync_playwright() as p:
-    b=p.chromium.launch();g=b.new_page();g.set_content(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e(ad)}</title><style>{css}</style>'+''.join(h));g.evaluate('document.fonts.ready');g.wait_for_timeout(500)
-    g.pdf(path=y,prefer_css_page_size=True,print_background=True,display_header_footer=True,header_template='<span></span>',footer_template='<div style="width:100%;text-align:center;font-size:8px;color:#777"><span class="pageNumber"></span></div>',outline=True,tagged=True);b.close()
+    b=p.chromium.launch();g=b.new_page();g.set_default_timeout(900000);g.set_content(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e(ad)}</title><style>{css}</style>'+''.join(h));g.evaluate('document.fonts.ready');g.wait_for_timeout(500)
+    g.pdf(path=y,prefer_css_page_size=True,print_background=True,display_header_footer=True,header_template='<span></span>',footer_template='<div style="width:100%;text-align:center;font-size:8px;color:#777"><span class="pageNumber"></span></div>',outline=True,tagged=not ET);b.close()
 print(y,os.path.getsize(y)//1024,'KB')
