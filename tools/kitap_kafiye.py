@@ -2,7 +2,7 @@
 Harekeyi ve tercümeyi el-Mihrâb yazmıştır. Kullanım:  python3 tools/kitap_kafiye.py"""
 import json, re, glob, difflib, random
 D = json.load(open('data/medreseler/metin/kafiye.json', encoding='utf8'))
-SON = {1: 19, 2: 39, 3: 46, 4: 71, 5: 200}     # kaçıncı kaynak dosyası hangi bölüme kadar
+SON = {1: 19, 2: 39, 3: 46, 4: 58, 5: 71, 6: 84, 7: 102}
 DUZ = {}   # «فرزانة→فرازنة», «شاد→شاذ» kaynak dosyada düzeltildi (Câmî metniyle doğrulandı)
 def sk(s):
     s = re.sub(r'[\u064b-\u0670ـ]', '', s); s = re.sub('[أإآٱ]', 'ا', s)

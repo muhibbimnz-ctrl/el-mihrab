@@ -6,8 +6,9 @@ from cal_nahiv import Nahiv
 N = Nahiv('kafiye', 'Kâfiye')
 R = lambda b, a, z: [f'{b}.{i}' for i in range(a, z + 1)]
 G = ['Mukaddime', 'Gayr-i munsarif', 'Fâil bahisleri', 'Mübtedâ ve haber', 'Merfûâtın kalanı']
+T = ['Mecrûrât', 'Tâbiler']
 M = ['Mef‘ûller', 'Zarf, leh, maah', 'Hâl ve temyîz', 'İstisnâ', 'Mansûbâtın kalanı']
-GIRIS = 'İki kısım hazır: merfûât (1–15. üniteler) ve mansûbât (17–30. üniteler); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
+GIRIS = 'Üç kısım hazır: merfûât (1–15. üniteler), mansûbât (17–30) ve mecrûrât ile tâbiler (32–38); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
 BIR = [
  ('Kelime ve kelâm', 'الكلمة والكلام', R(0, 0, 3), G[0], ['Tarifin her kaydının neyi çıkardığını söylemek', 'Kelâmı altı ihtimalden ayırmak']),
  ('İsim ve mu‘reb', 'الاسم والمعرب', R(0, 4, 5), G[0], ['İsmin beş hâssasını bilmek', 'Mu‘rebin tarifi ile hükmünü ayırmak']),
@@ -42,10 +43,21 @@ IKI = [
  ('«كَانَ» haberi, «إِنَّ» ismi', 'خبر كان واسم إن', R(17, 0, 2), M[4], ['«إِنْ خَيْرًا فَخَيْرٌ»in dört veçhini kurmak', '«أَمَّا أَنْتَ» misalini açmak']),
  ('Cinsi nefyeden «لَا» ve «مَا» haberi', 'لا النافية للجنس وخبر ما', R(17, 3, 7), M[4], ['«لَا حَوْلَ وَلَا قُوَّةَ»nin beş veçhini saymak', '«مَا»nın amelinin bittiği yerleri bilmek']),
 ]
+# 3. kısım: mecrûrât ve tâbiler
+UC = [
+ ('Mecrûrât ve mânevî izâfet', 'المجرورات والإضافة المعنوية', R(18, 0, 2), T[0], ['İzâfetin hangi harf mânâsında olduğunu bulmak', 'Ta‘rîf ile tahsîsi ayırmak']),
+ ('Lafzî izâfet ve câiz olmayan izâfetler', 'الإضافة اللفظية', R(18, 3, 5), T[0], ['“Yalnız hafiflik” kâidesinin neticelerini çıkarmak', '«مَسْجِدُ الْجَامِعِ» gibileri te’vil etmek']),
+ ('Yâ’ya izâfet ve esmâ-i sitte', 'الإضافة إلى ياء المتكلم', R(19, 0, 1), T[0], ['Kelimeyi sonuna göre yâ’ya muzâf yapmak', '«ذُو»nun kullanılışını bilmek']),
+ ('Na‘t', 'النعت', R(20, 0, 3), T[1], ['Hakikî ve sebebî na‘tta uyumu kurmak', 'Hangi ma‘rifenin neyle vasıflanacağını bilmek']),
+ ('Atıf', 'العطف', R(21, 0, 3), T[1], ['Zamire atfın şartlarını uygulamak', 'İki ayrı âmile atıf ihtilafını açıklamak']),
+ ('Te’kîd', 'التأكيد', R(22, 0, 3), T[1], ['Nisbet ve şümûl te’kîdini ayırmak', 'Zamiri «نَفْس» ile doğru te’kîd etmek']),
+ ('Bedel ve atf-ı beyân', 'البدل وعطف البيان', R(23, 0, 2), T[1], ['Dört bedeli tanımak', 'Bedel ile atf-ı beyânı lafızda ayırmak']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. kısım denemesi: merfûât', 'اختبار المرفوعات', 'd', ['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (IKI, '2. kısım denemesi: mansûbât', 'اختبار المنصوبات', 'd2', ['8.0', '10.1', '12.0', '14.0', '15.0', '16.1', '17.3'], 'Mansûbâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mef‘ûl-i mutlaktan «مَا» haberine kadar bütün mansûbâttan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (UC, '3. kısım denemesi: mecrûrât ve tâbiler', 'اختبار المجرورات والتوابع', 'd3', ['18.1', '18.3', '20.2', '21.1', '22.1', '23.0'], 'İzâfeti ve beş tâbiyi karışık cümlelerde tanımak ve i‘râb etmek', 'Mecrûrât ve beş tâbiden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
 ]
 if __name__ == '__main__':
     import irab
