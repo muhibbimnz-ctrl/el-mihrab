@@ -330,6 +330,7 @@ function route(){
   const h = (location.hash || '#/').slice(2).split('/').map(decodeURIComponent);
   scrollTo(0, 0);
   const [p0, p1, p2, p3, p4] = h;
+  if((['calisma', 'oku', 'kitap'].includes(p0) && CALISMA.includes(p1)) || (p0 === 'emsile' && p1 !== 'alistirma')) return void location.replace('medreseler.html#eski/' + h.join('/'));
   vidKur(h);
   if(!p0) return home();
   if(p0 === 'kitap') return kitap(p1);
@@ -388,9 +389,11 @@ function home(){
    </div>
    <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" onclick="$('#src').classList.remove('hide');return false">Kaynaklar ve lisans</a></p></div>`;
 }
+/* Çalışma kitapları tek kitap hâline getirildi (medreseler.html): eski adresler yeni kitabın aynı ünitesine gider */
+function TEKK(id){ return { ajurrumiyye: 'acur', kavaid: 'kavirab' }[id] || id }
 /* ---- Yaptığımız çalışmalar: yalnız Medrese bölümünde hazırladığımız kitaplar (çalışma kitapları ve geniş şerhliler), raf raf ----
    Yeni kitap hazırlanınca ilgili rafa bir satır eklenir: [adres, ad, Arapça ad, ünite sayısı] */
-const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['#/calisma/' + id, b.ad, b.ar, n] };
+const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['medreseler.html#k-' + TEKK(id), b.ad, b.ar, n] };
 const cSerh = (id, ad, ar, n) => ['medreseler.html#k-' + id, ad, ar, n];
 const CALISMALAR = [
   ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26), cSerh('mizan', 'Mîzânü’s-Sarf', 'ميزان الصرف', 20), cSerh('munsaib', 'Münşaib', 'المنشعب', 14)], 'yesil'],
@@ -410,7 +413,7 @@ function calismalar(k){
 function yolSayfa(y){
   const rozet = LS.get('medrese.rozet', {}), B = BOOKS.filter(b => b.yol === y).sort((a, b) => a.sira - b.sira);
   V.innerHTML = bar(YOL[y] ? YOL[y][0] : 'Medrese', '/') + `<div class="wrap"><div class="hero"><div class="hero-ar" lang="ar">${YOL[y][1]}</div><p>Kitaplar medresedeki okunuş sırasıyla.</p></div>
-   <div class="ylist">${B.map((b, i) => `<div class="ykw"><a class="yk" href="#/kitap/${b.id}"><i>${i + 1}</i><span lang="ar">${b.ar}</span><b>${b.ad}</b><small>${rozet[b.id] ? '✦ bitirildi' : b.durum === 'hazir' ? 'açık' : 'yakında'}</small></a>${CALISMA.includes(b.id) ? `<a class="ykc" href="#/calisma/${b.id}">Çalışma kitabı ›</a>` : ''}</div>`).join('')}</div></div>`;
+   <div class="ylist">${B.map((b, i) => `<div class="ykw"><a class="yk" href="${CALISMA.includes(b.id) ? 'medreseler.html#k-' + TEKK(b.id) : '#/kitap/' + b.id}"><i>${i + 1}</i><span lang="ar">${b.ar}</span><b>${b.ad}</b><small>${rozet[b.id] ? '✦ bitirildi' : b.durum === 'hazir' ? 'açık' : 'yakında'}</small></a></div>`).join('')}</div></div>`;
 }
 function oyunlar(){
   V.innerHTML = bar('Oyunlar', '/') + `<div class="wrap"><div class="games">
@@ -1204,7 +1207,7 @@ async function irabOyunu(){
 async function harita(){
   await YUK; const o = LS.get('medrese.okundu', {}), rz = LS.get('medrese.rozet', {});
   const yuzde = id => { if(id === 'emsile'){ const ks = emsile('نصر', 1).map(s => s.key); return Math.round(ks.filter(k => o['نصر' + k]).length / ks.length * 100) } const K = KC[id]; if(!K) return 0; return Math.round(K.bolumler.filter((s, i) => o[id + '#' + i]).length / K.bolumler.length * 100) };
-  const node = id => { const b = BOOKS.find(x => x.id === id), p = yuzde(id); return `<a class="hn ${rz[id] ? 'rz' : p ? 'go' : ''}" href="#/kitap/${id}"><span class="hc" style="--p:${p}"><i lang="ar">${b.ar.replace(/^(شرح|متن|التصريف) /, '').replace(/ .*/, '')}</i></span><b>${b.ad}</b><small>${rz[id] ? '✦ bitirildi' : '%' + p}</small></a>` };
+  const node = id => { const b = BOOKS.find(x => x.id === id), p = yuzde(id); return `<a class="hn ${rz[id] ? 'rz' : p ? 'go' : ''}" href="${CALISMA.includes(id) ? 'medreseler.html#k-' + TEKK(id) : '#/kitap/' + id}"><span class="hc" style="--p:${p}"><i lang="ar">${b.ar.replace(/^(شرح|متن|التصريف) /, '').replace(/ .*/, '')}</i></span><b>${b.ad}</b><small>${rz[id] ? '✦ bitirildi' : '%' + p}</small></a>` };
   V.innerHTML = bar('Öğrenme haritam', '/') + `<div class="wrap"><p class="lead">Medrese yolunda neredesiniz? Her kitap, okunan bâbların oranıyla dolar; kitap bitince rozet alır.</p>
    <h2>Sarf</h2><div class="hyol">${['emsile', 'bina', 'maksud', 'izzi'].map(node).join('<span class="hl"></span>')}</div>
    <h2>Nahiv</h2><div class="hyol">${['avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'serhkatr', 'kafiye'].map(node).join('<span class="hl"></span>')}</div>
