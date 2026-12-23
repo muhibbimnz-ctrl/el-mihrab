@@ -41,12 +41,24 @@ UC = [
  ('«لَوْ»: geçmişte şart', 'لو الشرطية', R(13, 2, 5), G3, ['Cevabın hükmünü sebep sayısından çıkarmak', 'Müellifin tarifini savunmak']),
  ('«لَوْ»: öteki vecihler', 'لو المصدرية والتمني وغيرهما', R(13, 6, 9), G3, ['Masdariyye, temennî, arz ve taklîli ayırmak', 'Gizli «أَنْ» ile nasbın iki sebebini bilmek']),
  ('«قَدْ»', 'قد', R(14, 0, 4), G3, ['«قَدْ»in yedi vechini tanımak', 'Kasem ve hâldeki «قَدْ»i açıklamak']),
+ ('Vâv', 'الواو', R(15, 0, 4), G3, ['Sekiz vâvı ardındaki i‘râbdan tanımak', '“Sekiz vâvı” iddiasını cevaplamak']),
+ ('İsim olan «مَا»', 'ما الاسمية', R(16, 0, 3), G3, ['Yedi vechi ayırmak', 'İstifhâm «مَا»sının elifini düşürmek']),
+ ('Harf olan «مَا»', 'ما الحرفية', R(16, 4, 6), G3, ['Masdariyye ile mevsûlü ayırmak', 'Kâffe ile zâideyi amelden ayırmak']),
+]
+G4 = '4. Bâb: İ‘râb ibareleri'
+DORT = [
+ ('Doğru ibare: fiil, edat, izâfet', 'عبارات الإعراب', R(17, 0, 2), G4, ['Her kelime için kısa ve eksiksiz ibareyi söylemek', 'Yanlış ibarenin kusurunu göstermek']),
+ ('Atıf harfleri ve «إِنَّ»nin ibareleri', 'عبارات العطف وإن', R(17, 3, 4), G4, ['Dört atıf harfini mânâsıyla söylemek', 'Kısa söyleyişi yerinde kullanmak']),
+ ('İ‘râb yapanın borçları', 'وصايا المعرب', R(18, 0, 4), G4, ['Beş borcu her cümlede ödemek', 'Çeşit ile görevi ayırmak']),
+ ('Kur’an’da te’kîd harfi', 'الزائد في القرآن', R(18, 5, 7), G4, ['“Zâid” sözünün ıstılah mânâsını bilmek', 'Bir i‘râb iddiasını adım adım sınamak']),
 ]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. Bâb denemesi: cümle', 'اختبار باب الجملة', 'd', ['1.1', '2.3', '2.7', '3.6', '4.0', '4.3'], 'Her cümlenin mahallini karışık misallerde bulmak', 'Birinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (IKI, '2. Bâb denemesi: câr-mecrûr ve zarf', 'اختبار باب الجار والمجرور', 'd2', ['5.0', '5.2', '6.0', '7.0', '8.1', '8.3'], 'Her câr-mecrûrun ve zarfın müteallakını bulmak', 'İkinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
- (UC, '', '', None, [], '', ''),
+ (UC, '3. Bâb denemesi: edatlar', 'اختبار باب الأدوات', 'd3', ['9.3', '11.5', '12.3', '13.4', '15.1', '16.4'], 'Yirmi kelimeyi karışık misallerde mânâsıyla tanımak', 'Üçüncü Bâb’ın yirmi kelimesinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (DORT, '4. Bâb denemesi: i‘râb ibareleri', 'اختبار باب العبارات', 'd4', ['17.0', '17.1', '17.3', '18.0', '18.3', '18.5'], 'İ‘râbı kısa, açık ve eksiksiz söylemek', 'Dördüncü Bâb’dan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ ([], 'Bitiriş denemesi: bütün Kavâid', 'اختبار القواعد كلها', 'd5', ['1.1', '2.4', '3.8', '5.2', '8.1', '11.7', '13.2', '16.1', '18.0'], 'Cümlenin mahallini, müteallakı ve edatın mânâsını karışık misallerde bulmak', 'Mukaddimeden hâtimeye kadar bütün kitaptan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; %80’e ulaşınca Kavâid’i bitirmiş sayılırsınız.'),
 ]
 GIRIS = 'Kitap dört bâbdır: cümle ve mahalli, câr-mecrûr ve zarf, mu‘ribin muhtaç olduğu yirmi kelime, i‘râb ibareleri. Her bâbın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, cümlenin mahallini veya edatın mânâsını bulma, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle dönüştürme, kendi i‘râbınızı yazma ve metinden boşluk doldurma.'
 if __name__ == '__main__':

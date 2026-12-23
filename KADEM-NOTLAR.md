@@ -822,5 +822,19 @@ Hedef: Emsile, Binâ, Maksûd, İzzî’yi bitiren biri **sarf ilmini bitirmiş*
   - Şerh: `tools/calisma/kafiye1–9.kisa`; banka: `banka_kafiye.kisa`; `cal_kafiye.py` `KISIM` listesi (7 kısım, her birinin denemesi + bitiriş denemesi, 74 ünite). Hep `HAREKE=1` ile çalıştırılır (ortam değişkeni her komutta yeniden verilmeli).
   - 505 cümle (449 Kur’an) şerhte, 499 cümle çalışmada; denetim 0 uyarı. `kisa.py` artık bitişik merfû‘ zamirli mâzîyi (كَتَبْتُ) kendiliğinden “sükûn üzere” yazar, `irab.py` bunu denetler.
 - **et-Tatbîku’n-nahvî kaldırıldı** (kullanıcı isteği, v1092).
-- **SIRADAKİ:** Kavâidü'l-i‘râb'ın şerhi yok; metni de yalnız Mukaddime ve 1. Bâb.
 - **Hoca kontrolü bekler:** 3.0 ve 3.5 ibareleri (nüsha farkı), `kt:` işaretli maddeler.
+
+## 54. oturum — 23 Aralık 2026 (Kavâidü'l-i‘râb tamamlandı)
+- **KAVÂİD BİTTİ** (`kavaid`, 19 bölüm, 131 paragraf, 76 soru; v1099–v1103). 2., 3. ve 4. bâbın metni eklendi, bütün kitap (1. Bâb dahil) şerh edildi, çalışma kitabı yazıldı.
+- **Metin:** 1. Bâb `tools/kitap_kavaid.py` içinde, 2.–4. bâb `tools/kavaid2.txt` (## p: t: s:) → `python3 tools/kitap_kavaid.py`. Metin iki şerhten çıkarıldı (OpenITI: Hâlid el-Ezherî, Muvassılu't-tullâb, Şâmile 6973; Şeyhzâde, Şerhu Kavâidi'l-i‘râb, Şâmile 19236). `tools/kavaid_karsilastir.py`: iki şerh metniyle kelime kelime karşılaştırma (şerh dosyaları depoda yok; çalışma klasöründe `azh2.txt` ve `zade2.txt` ister).
+- **Şerh:** `tools/calisma/kavaid1–5.kisa` (1. Bâb · 2. Bâb · 3. Bâb 1.–3. nev‘ · 4.–6. nev‘ · 7.–8. nev‘ ve 4. Bâb). 229 cümle (195 Kur’an), `HAREKE=1` ile 0 uyarı. **Yeni şerh alanları** (serh.py + medrese.js `serhHtml`): `sb:` sebebi, `mi:` adım adım misal, `ht:` sık yapılan hata, `ns:` “i‘râb yaparken nasıl söylenir?”. `ns` varsa tablolar kâideden hemen sonra gösterilir; öteki kitapların görünümü değişmedi.
+- **Çalışma kitabı:** `banka_kavaid.kisa` + `cal_kavaid.py`: 35 ünite + 4 bâb denemesi + bitiriş = 40 ünite, ~2850 madde, 303 cümle (183 Kur’an, 44 hadis), 0 uyarı. **Yeni banka satırları** (cal_nahiv.py): `mh:` cümlenin mahalli / müteallak (99 soru), `ed:` edatın mânâsı (122 soru); biçim `mh: [s:a] | parça | soru | doğru | yanlış … || açıklama`, âyetler mushafla denetlenir. Denemeler bu soruları ünitelerden de toplar.
+- `kavaid`, medrese.js `CALISMA` ve medreseler.js `CAL` listelerine eklendi; tanıtım yazısı güncellendi. 390 px: 40 ünite + 131 şerh kutusu, hata ve yatay taşma yok.
+- **Hoca kontrolü bekler (nüsha):**
+  - 3.3 eski metindeki «ومن مثلهما» iki şerhe göre «ومن مُثُلِها» yapıldı.
+  - 11.0 «وقد تستعمل للمستقبل…» cümlesi metinden mi şerhten mi belli değil → köşeli ayraçta.
+  - 10.1 müfâcee «إذا»sının “harf mi, zarf mı” cümlesi şerh sözü sayıldı, metne alınmadı.
+  - 15.4 sekiz vâvı: Zümer/Tevbe sıralamasında iki şerh ters; Şeyhzâde'ninki alındı.
+  - 17.1 «لن» ibaresindeki «ونصب» yalnız Şeyhzâde'de; 17.4 «كأن، لكن، لعل، ليت» ibareleri yalnız Ezherî'de (metne alınmadı).
+  - 18.4 (tek harfli kelime) ve 18.7'nin sonu (hâtime) yalnız Ezherî'de; 3.18 (Ferezdak beyti) bazı nüshalarda yok.
+  - 13.3 «لو لم يخف الله لم يعصه» sözünün kaynağı; `kt:` işaretli öteki maddeler; bütün hareke, tercüme ve i‘râb.
