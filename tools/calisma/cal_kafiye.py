@@ -6,10 +6,11 @@ from cal_nahiv import Nahiv
 N = Nahiv('kafiye', 'Kâfiye')
 R = lambda b, a, z: [f'{b}.{i}' for i in range(a, z + 1)]
 G = ['Mukaddime', 'Gayr-i munsarif', 'Fâil bahisleri', 'Mübtedâ ve haber', 'Merfûâtın kalanı']
+S = ['Sayı, cins, cemi', 'Fiile benzeyen isimler']
 B = ['Zamir ve işaret', 'Mevsûl, ism-i fiil, zarf']
 T = ['Mecrûrât', 'Tâbiler']
 M = ['Mef‘ûller', 'Zarf, leh, maah', 'Hâl ve temyîz', 'İstisnâ', 'Mansûbâtın kalanı']
-GIRIS = 'Dört kısım hazır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38) ve mebnî isimler (40–46); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
+GIRIS = 'Bütün isim bahisleri hazır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38), mebnî isimler (40–46), sayı, cemi ve türemiş isimler (48–55); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
 BIR = [
  ('Kelime ve kelâm', 'الكلمة والكلام', R(0, 0, 3), G[0], ['Tarifin her kaydının neyi çıkardığını söylemek', 'Kelâmı altı ihtimalden ayırmak']),
  ('İsim ve mu‘reb', 'الاسم والمعرب', R(0, 4, 5), G[0], ['İsmin beş hâssasını bilmek', 'Mu‘rebin tarifi ile hükmünü ayırmak']),
@@ -64,12 +65,24 @@ DORT = [
  ('«كَمْ» ve kinayeler', 'كم والكنايات', R(29, 0, 1), B[1], ['İki «كَمْ»i ayırmak', '«كَمْ»in mahallini üç soruyla bulmak']),
  ('Mebnî zarflar', 'الظروف المبنية', R(29, 2, 4), B[1], ['«قَبْلُ» ve «بَعْدُ»nün hâllerini bilmek', '«مُذْ», «قَطُّ», «عَوْضُ»yu yerinde kullanmak']),
 ]
+# 5. kısım: ma‘rife-nekre, sayı, cins, cemi, türemiş isimler
+BES = [
+ ('Ma‘rife, nekre ve sayılar', 'المعرفة والعدد', ['30.0'] + R(31, 0, 1), S[0], ['Altı ma‘rifeyi saymak', 'Sayıyı sayılanın cinsine göre kurmak']),
+ ('Sayının temyîzi ve sıra sayıları', 'تمييز العدد', R(31, 2, 3), S[0], ['Üç grubun temyîzini doğru okumak', '«ثَالِثُ اثْنَيْنِ» ile «ثَالِثُ ثَلَاثَةٍ»yi ayırmak']),
+ ('Müzekker ve müennes', 'المذكر والمؤنث', R(32, 0, 1), S[0], ['Hakikî ve lafzî müennesi ayırmak', 'Fiilde tâ’nın gerekli ve serbest olduğu yerleri bilmek']),
+ ('Tesniye ve cemi', 'المثنى والمجموع', R(33, 0, 2), S[0], ['Maksûr ve memdûdun tesniyesini yapmak', '«قَاضُونَ» ve «مُصْطَفَوْنَ»yi açıklamak']),
+ ('Cem‘in şartları ve çeşitleri', 'شروط الجمع وأنواعه', R(33, 3, 4), S[0], ['Vâv-nûn ile cemi olacak kelimeyi seçmek', 'Azlık ve çokluk vezinlerini bilmek']),
+ ('Masdar, ism-i fâil, ism-i mef‘ûl', 'المصدر واسم الفاعل والمفعول', R(34, 0, 3), S[1], ['Amel şartlarını uygulamak', 'Kisâî ihtilafını açıklamak']),
+ ('Sıfat-ı müşebbehe', 'الصفة المشبهة', R(35, 0, 2), S[1], ['İsm-i fâilden ayırmak', 'On sekiz meseleyi zamir hesabıyla çözmek']),
+ ('İsm-i tafdîl', 'اسم التفضيل', R(36, 0, 3), S[1], ['Üç kullanışı ve uyumu bilmek', '«مَسْأَلَةُ الْكُحْلِ»yi açıklamak']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. kısım denemesi: merfûât', 'اختبار المرفوعات', 'd', ['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (IKI, '2. kısım denemesi: mansûbât', 'اختبار المنصوبات', 'd2', ['8.0', '10.1', '12.0', '14.0', '15.0', '16.1', '17.3'], 'Mansûbâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mef‘ûl-i mutlaktan «مَا» haberine kadar bütün mansûbâttan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (UC, '3. kısım denemesi: mecrûrât ve tâbiler', 'اختبار المجرورات والتوابع', 'd3', ['18.1', '18.3', '20.2', '21.1', '22.1', '23.0'], 'İzâfeti ve beş tâbiyi karışık cümlelerde tanımak ve i‘râb etmek', 'Mecrûrât ve beş tâbiden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (DORT, '4. kısım denemesi: mebnî isimler', 'اختبار المبنيات', 'd4', ['24.0', '25.3', '26.1', '27.2', '28.2', '29.2'], 'Mebnî isimleri tanımak ve mahallini söylemek', 'Sekiz mebnî çeşidinden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (BES, '5. kısım denemesi: sayı, cemi, türemiş isimler', 'اختبار الأسماء', 'd5', ['31.2', '32.1', '33.2', '34.2', '35.0', '36.1'], 'Sayı, cemi ve türemiş isimleri karışık cümlelerde i‘râb etmek', 'Ma‘rifeden ism-i tafdîle kadar olan bahislerden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
 ]
 if __name__ == '__main__':
     import irab
