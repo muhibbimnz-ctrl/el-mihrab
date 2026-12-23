@@ -7,8 +7,7 @@ n=$(grep -o "mihrab-v[0-9]*" sw.js | head -1 | grep -o '[0-9]*'); sed -i "s/mihr
 git add sw.js data/kadem "$@" 2>/dev/null || git add sw.js data/kadem
 git commit -q -m "$m
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01DAGge6ebw3CnbMEg1aucTQ"
+Co-Authored-By: Claude <noreply@anthropic.com>"
 git fetch -q --depth=20 origin main && git rebase -q origin/main   # otomatik haber güncellemeleri main’e itildiği için önce üstüne al
 git -c push.negotiate=true push -q origin HEAD:kadem 2>&1 | grep -v negotiat || true
 git -c push.negotiate=true push -q origin HEAD:main 2>&1 | grep -v negotiat || true

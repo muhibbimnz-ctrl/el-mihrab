@@ -15,7 +15,7 @@ Biçim:
 Kitaplarda her paragrafın şerhi olup olmadığı denetlenir.
 """
 import json, sys, os, re
-NAHIV = {'avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'serhkatr', 'tatbik', 'kafiye'}
+NAHIV = {'avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'serhkatr', 'kafiye'}
 K = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../')
 
 def oku(yollar):
