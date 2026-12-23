@@ -262,7 +262,7 @@ function git(){const h=location.hash.slice(1)||'medreseler',p=h.split('-');kapa(
 addEventListener('hashchange',git);git();
 /* Geri: gidilecek ekran geçmişte hemen gerideyse ona dönülür (yeniden yükleme yok, kaldığın yer durur) */
 document.addEventListener('click',x=>{const a=x.target.closest('#geri,.lgeri');if(!a||x.ctrlKey||x.metaKey)return;const N=window.navigation;if(!N||!N.entries||!N.currentEntry)return;
- const L=N.entries(),i=N.currentEntry.index,h=new URL(a.href),mdr=/\/medrese(\.html)?$/;for(let j=i-1;j>=0;j--){const u=new URL(L[j].url);
+ const L=N.entries(),i=N.currentEntry.index,h=new URL(a.href),mdr=/\/medrese(\.html)?$/;if(i>0&&/^#\/calismalar/.test(new URL(L[i-1].url).hash)){x.preventDefault();history.back();return}for(let j=i-1;j>=0;j--){const u=new URL(L[j].url);
   if(mdr.test(h.pathname)){if(mdr.test(u.pathname)){x.preventDefault();N.traverseTo(L[j].key);return}if(u.pathname!==location.pathname)return}
   else{if(j===i-1&&u.pathname===h.pathname&&(u.hash||'#medreseler')===h.hash){x.preventDefault();history.back()}return}}});
 }

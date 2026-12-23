@@ -291,7 +291,7 @@ function go(h){ location.hash = h }
 /* Geri düğmesi: bir önceki ekran zaten orasıysa geçmişte ona dönülür (kaldığın yer durur); değilse o ekran açılır. */
 const IZ = [], YERI = {}; let ESKI = null, GERI = false, SONY = 0;
 const yalinH = h => String(h || '').replace(/^#?\/?/, '');
-function geriGit(h){ if(IZ.length > 1 && yalinH(IZ[IZ.length - 2]) === yalinH(h)) history.back(); else go(h) }
+function geriGit(h){ const o = IZ.length > 1 ? yalinH(IZ[IZ.length - 2]) : null; if(o !== null && (o === yalinH(h) || o.startsWith('calismalar'))) history.back(); else go(h) }
 function izle(){ const h = yalinH(location.hash); if(ESKI !== null && ESKI !== h) YERI[ESKI] = SONY; GERI = IZ.length > 1 && IZ[IZ.length - 2] === h; if(GERI) IZ.pop(); else if(IZ[IZ.length - 1] !== h) IZ.push(h); ESKI = h }
 addEventListener('scroll', () => { SONY = scrollY }, { passive: true });
 function yerineDon(){ const y = GERI ? YERI[ESKI] || 0 : 0; GERI = false; if(y) scrollTo(0, y); SONY = y }
@@ -367,8 +367,7 @@ function home(){
     <a href="#/rapor"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></b><span>Zayıf konularım</span></a>
     <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
    </div>
-   <section class="cl-a"><a class="cl-b" href="#/calismalar"><span><b>Yaptığımız Çalışmalar</b><small>Sarf, nahiv, akaid, fıkıh, edep… hepsi konu konu burada</small></span><i>${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} çalışma ›</i></a>
-    <div class="cl-g">${CALISMALAR.map(c => `<a href="#/calismalar/${c[0]}" style="--r:${c[3]}"><span lang="ar">${c[2]}</span>${c[1]}</a>`).join('')}</div></section>
+   <a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true">${[['#1d5b48', 'صرف'], ['#6b1f2d', 'فقه'], ['#6b4a2b', 'نحو']].map(x => `<i style="--r:${x[0]}" lang="ar">${x[1]}</i>`).join('')}</span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Medrese’de hazırladığımız ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
     ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre · Arapça tefsir metni')}
@@ -389,46 +388,23 @@ function home(){
    </div>
    <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" onclick="$('#src').classList.remove('hide');return false">Kaynaklar ve lisans</a></p></div>`;
 }
-/* ---- Yaptığımız çalışmalar: ayrı ayrı sayfalarda duran bütün çalışmalar, konu konu tek yerde ----
-   Yeni bir çalışma eklenince buraya bir satır yazılır: [adres, ad, Arapça ad, açıklama, etiket] */
-const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['#/calisma/' + id, b.ad, b.ar, 'Şerhi, temrinleri ve cevaplarıyla çalışma kitabı', n + ' ünite'] };
+/* ---- Yaptığımız çalışmalar: yalnız Medrese bölümünde hazırladığımız kitaplar (çalışma kitapları ve geniş şerhliler), raf raf ----
+   Yeni kitap hazırlanınca ilgili rafa bir satır eklenir: [adres, ad, Arapça ad, ünite sayısı] */
+const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['#/calisma/' + id, b.ad, b.ar, n] };
+const cSerh = (id, ad, ar, n) => ['medreseler.html#k-' + id, ad, ar, n];
 const CALISMALAR = [
-  ['kuran', 'Kur’an ve Tecvid', 'القرآن', '#0e5a43', [
-    ['#/kk', 'Kelime Kelime Kur’an', 'كلمة كلمة', 'Her kelimenin mânâsı, sarfı ve i‘râbı', '114 sûre'],
-    ['index.html?dirase=kuran', 'Kur’an Dirâsesi', 'القرآن', 'Âyet âyet tefsir, i‘râb, belâgat ve kıraat', 'Dirâset'],
-    ['medreseler.html#k-tuhfe', 'Tuhfetü’l-etfâl', 'تحفة الأطفال', 'Geniş şerhli tecvid manzumesi: oku, ezberle, sına', '10 ünite'],
-    ['medreseler.html#k-cezeriyye', 'el-Mukaddimetü’l-Cezeriyye', 'الجزرية', 'Geniş şerhli tecvid manzumesi: oku, ezberle, sına', '24 ünite'],
-    ['elifba.html', 'Elif-Bâ', 'ألف باء', 'Kur’an okumayı baştan öğren', 'Başlangıç']]],
-  ['tefsir', 'Tefsir', 'التفسير', '#7a2e26', [
-    ['safvet.html', 'Safvetü’t-Tefâsîr', 'صفوة التفاسير', 'Sâbûnî’nin tefsiri; kelime meali, sarf, i‘râb ve kıraat', '114 sûre']]],
-  ['sarf', 'Sarf', 'الصرف', '#2f5d50', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26)]],
+  ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26)]],
   ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74)]],
-  ['akaid', 'Akaid', 'العقيدة', '#24506a', [
-    ['akaid.html', 'Akaid Dirâsesi', 'العقيدة', 'Akîdetü’t-Tahâviyye: metin, çeviri ve açıklama; kelâm kitapları', 'Dirâset'],
-    ['medreseler.html#k-tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 'Geniş şerhli: oku, kelime, alıştır, ezberle, sına', '18 ünite']]],
-  ['fikih', 'Fıkıh', 'الفقه', '#5b4a7a', [
-    ['fikih.html', 'Fıkıh Dirâsesi', 'الفقه', 'Kudûrî ibareleriyle meseleler, rehberler ve kitaplar', 'Dirâset'],
-    ['medreseler.html#k-sefine', 'Sefînetü’n-necât', 'سفينة النجاة', 'Geniş şerhli Şâfiî fıkhı: oku, ezberle, sına', '22 ünite']]],
-  ['hadis', 'Hadis', 'الحديث', '#8a6a2c', [
-    ['hadis.html', 'Hadis Dirâsesi', 'الحديث', 'Hadis kitapları, Kırk Hadis ve usûl', 'Dirâset'],
-    ['medreseler.html#k-beykuni', 'el-Manzûmetü’l-Beykūniyye', 'البيقونية', 'Geniş şerhli hadis usûlü manzumesi', '12 ünite']]],
-  ['edep', 'Edep ve Ahlak', 'الأدب', '#7a3b4e', [
-    ['ahlak.html', 'Ahlak Dirâsesi', 'الأخلاق', 'Riyâzü’s-Sâlihîn düzeninde konular ve nefis muhasebesi', 'Dirâset'],
-    ['medreseler.html#k-bhidaye', 'Bidâyetü’l-hidâye', 'بداية الهداية', 'İmam Gazzâlî’nin edep kitabı; kelimeye dokun, mânâsını gör', '48 bölüm'],
-    ['delail.html', 'Delâilü’l-Hayrât', 'دلائل الخيرات', 'Salavat ve dualar', 'Dua']]],
-  ['siyer', 'Siyer', 'السيرة', '#1f5b6e', [
-    ['siyer.html', 'Siyer Dirâsesi', 'السيرة', 'Siyer kitabı, günlük ders, sahâbe kartları ve şecere', 'Dirâset']]],
-  ['arapca', 'Arapça', 'العربية', '#8a4b2a', [
-    ['arapca-unite.html', 'Arapça Ders Kitabı', 'العربية', 'Elifbâ’dan C2’ye: dilbilgisi, diyalog, okuma', 'Ders kitabı'],
-    ['arapca-kelime.html', 'Arapça Kelime Hazinesi', 'المفردات', 'Ünite ünite kelime, metin ve test', 'Kelime']]]
+  ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24)]],
+  ['akaid', 'Akaid', 'العقيدة', '#24406a', [cSerh('tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 18)]],
+  ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22)]],
+  ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12)]]
 ];
 function calismalar(k){
-  V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><div class="hero"><div class="hero-ar" lang="ar">أَعْمَالُنَا</div><p>Uygulamada hazırladığımız bütün çalışmalar, konu konu tek yerde.</p></div>
-   <div class="cl-c">${CALISMALAR.map(c => `<button data-c="${c[0]}" style="--r:${c[3]}">${c[1]}<i>${c[4].length}</i></button>`).join('')}</div>
-   ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="md-l">${c[4].map(x => `<a class="cl-k" href="${x[0]}"><span class="cl-r" lang="ar">${x[2]}</span><span class="cl-i"><b>${x[1]}</b><small>${x[3]}</small></span><em>${x[4]}</em></a>`).join('')}</div></section>`).join('')}</div>`;
-  const git = (x, y) => { const s = $('#c-' + x); if(s) s.scrollIntoView(y) };
-  $$('[data-c]').forEach(x => x.onclick = () => git(x.dataset.c, { behavior: 'smooth' }));
-  if(k && !GERI) git(k);
+  const say = CALISMALAR.reduce((n, c) => n + c[4].length, 0);
+  V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><p class="cl-g">Medrese’de hazırladığımız ${say} kitap. Kitabı seç, ünite ünite şerhi, temrini ve cevaplarıyla çalış.</p>
+   ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="cl-raf">${c[4].map(x => `<a class="cl-kt" href="${x[0]}"><span class="cl-kp"><span lang="ar">${x[2]}</span></span><b>${x[1]}</b><small>${x[3]} ünite</small></a>`).join('')}</div></section>`).join('')}</div>`;
+  const s = k && !GERI && $('#c-' + k); if(s) s.scrollIntoView();
 }
 function yolSayfa(y){
   const rozet = LS.get('medrese.rozet', {}), B = BOOKS.filter(b => b.yol === y).sort((a, b) => a.sira - b.sira);
