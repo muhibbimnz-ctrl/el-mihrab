@@ -10,7 +10,7 @@ S = ['Sayı, cins, cemi', 'Fiile benzeyen isimler']
 B = ['Zamir ve işaret', 'Mevsûl, ism-i fiil, zarf']
 T = ['Mecrûrât', 'Tâbiler']
 M = ['Mef‘ûller', 'Zarf, leh, maah', 'Hâl ve temyîz', 'İstisnâ', 'Mansûbâtın kalanı']
-GIRIS = 'Bütün isim bahisleri hazır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38), mebnî isimler (40–46), sayı, cemi ve türemiş isimler (48–55); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
+GIRIS = 'İsim ve fiil bahisleri hazır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38), mebnî isimler (40–46), sayı, cemi ve türemiş isimler (48–55), fiiller (57–62); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
 BIR = [
  ('Kelime ve kelâm', 'الكلمة والكلام', R(0, 0, 3), G[0], ['Tarifin her kaydının neyi çıkardığını söylemek', 'Kelâmı altı ihtimalden ayırmak']),
  ('İsim ve mu‘reb', 'الاسم والمعرب', R(0, 4, 5), G[0], ['İsmin beş hâssasını bilmek', 'Mu‘rebin tarifi ile hükmünü ayırmak']),
@@ -76,6 +76,15 @@ BES = [
  ('Sıfat-ı müşebbehe', 'الصفة المشبهة', R(35, 0, 2), S[1], ['İsm-i fâilden ayırmak', 'On sekiz meseleyi zamir hesabıyla çözmek']),
  ('İsm-i tafdîl', 'اسم التفضيل', R(36, 0, 3), S[1], ['Üç kullanışı ve uyumu bilmek', '«مَسْأَلَةُ الْكُحْلِ»yi açıklamak']),
 ]
+# 6. kısım: fiiller
+ALTI = [
+ ('Fiil, mâzî ve muzâri', 'الفعل الماضي والمضارع', R(37, 0, 2), 'Fiiller', ['Mâzînin üç binâsını bilmek', 'Muzârinin i‘râbını dört grupta vermek']),
+ ('Muzârinin nasbı', 'نواصب المضارع', R(38, 0, 2), 'Fiiller', ['«أَنْ»in çeşitlerini ayırmak', '«حَتَّى»dan sonra nasb ve ref‘i sebebiyle seçmek']),
+ ('Muzârinin cezmi ve emir', 'جوازم المضارع والأمر', R(39, 0, 3), 'Fiiller', ['Cezâda fâ’nın gerektiği yerleri bilmek', 'Muzâriden emir yapmak']),
+ ('Meçhul, müteaddî ve kalp fiilleri', 'المجهول والمتعدي وأفعال القلوب', R(40, 0, 3), 'Fiiller', ['Meçhulü doğru kurmak', 'İlgâ ile ta‘lîki ayırmak']),
+ ('Nâkıs fiiller', 'الأفعال الناقصة', R(41, 0, 3), 'Fiiller', ['Her fiilin mânâsını söylemek', 'Haberin yerini sebebiyle bilmek']),
+ ('Mukārebe, taaccüb, medih ve zem', 'أفعال المقاربة والتعجب والمدح', R(42, 0, 4), 'Fiiller', ['«مَا كَادَ» ihtilafını açıklamak', 'Taaccüb ve medih cümlesini i‘râb etmek']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. kısım denemesi: merfûât', 'اختبار المرفوعات', 'd', ['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
@@ -83,6 +92,7 @@ KISIM = [
  (UC, '3. kısım denemesi: mecrûrât ve tâbiler', 'اختبار المجرورات والتوابع', 'd3', ['18.1', '18.3', '20.2', '21.1', '22.1', '23.0'], 'İzâfeti ve beş tâbiyi karışık cümlelerde tanımak ve i‘râb etmek', 'Mecrûrât ve beş tâbiden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (DORT, '4. kısım denemesi: mebnî isimler', 'اختبار المبنيات', 'd4', ['24.0', '25.3', '26.1', '27.2', '28.2', '29.2'], 'Mebnî isimleri tanımak ve mahallini söylemek', 'Sekiz mebnî çeşidinden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (BES, '5. kısım denemesi: sayı, cemi, türemiş isimler', 'اختبار الأسماء', 'd5', ['31.2', '32.1', '33.2', '34.2', '35.0', '36.1'], 'Sayı, cemi ve türemiş isimleri karışık cümlelerde i‘râb etmek', 'Ma‘rifeden ism-i tafdîle kadar olan bahislerden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (ALTI, '6. kısım denemesi: fiiller', 'اختبار الأفعال', 'd6', ['37.2', '38.0', '39.1', '40.2', '41.1', '42.3'], 'Fiil bahislerini karışık cümlelerde tanımak ve i‘râb etmek', 'Mâzîden medih ve zem fiillerine kadar karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
 ]
 if __name__ == '__main__':
     import irab
