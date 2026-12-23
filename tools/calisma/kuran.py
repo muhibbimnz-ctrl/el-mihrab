@@ -1,7 +1,7 @@
 """Kur'an'dan örnek kelime bulucu (data/morph + data/kk). Betikler tools/calisma içinden çalıştırılır."""
 import json, re, os
 K = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../')
-_ust = open(K + 'ust.js', encoding='utf8').read()
+_ust = open(K + 'index.html', encoding='utf8').read()
 SURE = [None] + re.search(r'Fâtiha\|Bakara.*?\|Nâs', _ust).group(0).replace("'", '’').split('|')
 HAR = re.compile('[ً-ْٰـۜ-ۭ]')
 def yalin(s): return HAR.sub('', s).replace('ٱ','ا').replace('أ','ا').replace('إ','ا').replace('آ','ا')
