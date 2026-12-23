@@ -278,7 +278,7 @@ async function alistir(k,n,A){const Z=A[n],G=[],h1=location.hash;let ET=[];if(GO
   $('ile').firstChild.onclick=ge;if($('etg'))$('etg').onclick=()=>{i--;ciz()};if(!so)return;$('etb').firstChild.onclick=ge;
   q('.etsc button',b=>b.onclick=()=>{const g=b.closest('.etsc');if(g.dataset.b)return;g.querySelectorAll('button').forEach(z=>z.classList.remove('sec2'));b.classList.add('sec2')});
   q('.ci',c=>c.onkeydown=y=>{if(y.key!=='Enter')return;y.preventDefault();y.stopPropagation();const L=[...$('ic').querySelectorAll('.ci')],z=L[L.indexOf(c)+1];z?z.focus():$('etk').click()});
-  $('etk').onclick=()=>{const p=etBak(E,0),P=etPuan(k,n);ep[x.j]=P[x.j]=Math.max(P[x.j]||0,p);yaz();bugun();bit()};$('etc').onclick=()=>{etBak(E,1);const P=etPuan(k,n);if(P[x.j]==null){ep[x.j]=P[x.j]=0;yaz()}bit()}};
+  $('etk').onclick=()=>{const p=etBak(E,0),P=etPuan(k,n);ep[x.j]=P[x.j]=Math.max(P[x.j]||0,p);yaz();bugun();bit()};$('etc').onclick=()=>{etBak(E,1);$('etk').hidden=true;const P=etPuan(k,n);if(P[x.j]==null){ep[x.j]=P[x.j]=0;yaz()}bit()}};
  ciz()}
 /* ——— sınav (bölüm ve bitirme denemesi) ——— */
 const soru=x=>{const o=x.slice(1,-1);return{s:yz(x[0]),d:x[1],o:o.length===2&&o.includes('Doğru')?['Doğru','Yanlış']:kar(o),z:x[x.length-1]}};

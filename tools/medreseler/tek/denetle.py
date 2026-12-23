@@ -81,6 +81,13 @@ def cekimler(k):
             ham+=json.dumps(e,ensure_ascii=False)
             if e['tip'] in('tablo','cekim'):T.append((u,e['baslik'],e['satirlar']))
     ko={tuple(x.split()) for x in re.findall('(?<![\u0621-\u0652])[\u0621-\u064a](?: [\u0621-\u064a]){2,3}(?![\u0621-\u0652])',ham)}|{tuple(r) for r in('نصر','ضرب','فتح','علم','حسب','كرم')};ko|={tuple('و' if c=='ا' else c for c in r) for r in ko}
+    for _,b,t in T:   # başlıkta ve ilk hücrede geçen mâzîden kök: illetli ve muzaaf harfler açılır
+        for w in re.findall('[\u0621-\u0652]+',b+' '+' '.join(map(str,t[1][1:]))):
+            h=re.sub('[\u064b-\u0650\u0652]','',w).replace('آ','أا');h=re.sub('(.)\u0651',r'\1\1',h);h=re.sub('[أإؤئ]','ء',h)
+            for q in ({h} if len(h)==3 else set())|({h[1:]} if len(h)==4 and h[0] in 'يتا' else set())|({'و'+h} if len(h)==2 else set()):
+                for x in 'وي':
+                    r=[c if c not in 'اى' or i==0 else x for i,c in enumerate(q)]
+                    ko|={tuple(r),tuple('أ' if c=='ء' else c for c in r)}
     U,nr=motor(sorted(ko));top=0;kotu=[]
     for u,b,t in T:
         for r in t[1:]:
