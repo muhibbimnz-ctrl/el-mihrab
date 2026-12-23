@@ -9,6 +9,7 @@ tek/<k>.txt:
  m: 0.4-0.7, 1.2            bu üniteye düşen paragraflar (bölüm.paragraf). Yazılmazsa şerh ve boşluk metinlerinden kendisi eşler
  q: 4, 7                    bu üniteye düşen kitap soruları (data/kitap/<k>.json > sorular sırası). Yazılmazsa benzerlikle eşler
  g: ünite girişi · oz: özet maddesi · w: 0.4 | كلمة = mânâ; كلمة = mânâ · s: soru | doğru | yanlış | yanlış | yanlış || izah
+ h: 0.4 | paragrafın tamamı, harekeli  (kaynak metin harekesizse; harfleri kaynakla aynı olmalıdır, denetlenir)
  @@ duzelt
  metin 0.4 | eski | yeni    (tr, serh, not <bölüm>, baslik <bölüm>, cal <ünite>, soru <no>, unite <ünite>, giris, tanitim aynı biçimde; Emsile şerhinde yer adı bölüm anahtarıdır)
 """
@@ -17,7 +18,7 @@ AN={'ajurrumiyye':'acur','kavaid':'kavirab'};HEP='emsile bina maksud izzi avamil
 SARF={'emsile','bina','maksud','izzi'};PARCA=10
 HR=re.compile('[\u0610-\u061a\u064b-\u065f\u0670\u0640]')
 yal=lambda t:' '.join(re.findall('[\u0621-\u064a]+',HR.sub('',t)))
-oku=lambda y:json.load(open(y,encoding='utf8'))
+oku=lambda y:json.loads(open(y,encoding='utf8').read().replace('i\u0307','i'))   # Python'un İ→i̇ küçültmesinden kalan fazla nokta
 def yazj(y,v):
     os.makedirs(os.path.dirname(y),exist_ok=True);json.dump(v,open(y,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 EMS=['muhtelife','mazi','maziM','maziN','maziMN','muz','muzM','muzN','muzMN','lam','lamM','lamma','lammaM','lan','lanM','emrG','emrGM','nehy','nehyM','emr','tekS','tekH','emrT','fail','meful','zaman','alet','tafdil','teaccub']
@@ -30,7 +31,7 @@ def tek(k):
         if l[:2]=='@@':c=l[2:].strip();continue
         if c=='duzelt':
             p=[x.strip() for x in l.split(' | ')];assert len(p)==3,f'{y}:{no}: üç alan ister';D.append(p+[no]);continue
-        m=re.match(r'(m|q|g|oz|w|s): *(.*)',l);assert m and c is not None,f'{y}:{no}: tanınmayan satır';U[int(c)][m[1]].append((m[2],no))
+        m=re.match(r'(m|q|g|oz|w|s|h): *(.*)',l);assert m and c is not None,f'{y}:{no}: tanınmayan satır';U[int(c)][m[1]].append((m[2],no))
     return U,D
 def aralik(t):
     L=[]
@@ -106,7 +107,26 @@ def birlestir(k,ayrinti=False,fark=False):
         elif t=='giris':cal['giris'],n=degis(cal['giris'],a,b)
         else:raise SystemExit(f'tek/{k}.txt:{no}: tanınmayan yer {t}')
         if not n:raise SystemExit(f'tek/{k}.txt:{no}: bulunamadı: {a[:60]}')
-    P=[(i,j) for i,b in enumerate(B) for j in range(len(b['p']))]
+    P=[(i,j) for i,b in enumerate(B) for j in range(len(b['p']))];HL=[]
+    for u in U:
+        for t,no in U[u]['h']:
+            a,_,v=t.partition('|');i,j=map(int,a.strip().split('.'));e_=yal(B[i]['p'][j]);y_=yal(v)
+            if e_!=y_:
+                import difflib;raise SystemExit(f'tek/{k}.txt:{no}: {a}harfleri kaynaktan farklı: '+str([(' '.join(e_.split()[p:q]),' '.join(y_.split()[r:s_])) for o_,p,q,r,s_ in difflib.SequenceMatcher(None,e_.split(),y_.split(),autojunk=False).get_opcodes() if o_!='equal'][:6]))
+            HL.append((e_.split(),re.findall('[\u0621-\u0652\u0670]+',v)));B[i]['p'][j]=v.strip()
+    if HL:   # metinden boşluk etkinlikleri de aynı harekeyi alsın
+        HS=[[yal(w) for w in v] for _,v in HL]
+        for x in X:
+            for e in x['etkinlik']:
+                if e['tip']!='bosluk' or not e.get('ar'):continue
+                for m in e['maddeler']:
+                    tam=m['s'].replace('___',' '+m['c'].split('|')[0]+' ');w=yal(tam).split()
+                    for hv,(_,v) in zip(HS,HL):
+                        q=next((q for q in range(len(hv)-len(w)+1) if hv[q:q+len(w)]==w),None)
+                        if w and q is not None:
+                            it=iter(v[q:q+len(w)]);say_=[0];n_=len(yal(m['c'].split('|')[0]).split());on=len(yal(m['s'].split('___')[0]).split());V=v[q:q+len(w)]
+                            f=lambda t,L:(lambda I:re.sub('[\u0621-\u0652\u0670]+',lambda _:next(I),t))(iter(L))
+                            m['s']=f(m['s'].split('___')[0],V[:on])+'___'+f(m['s'].split('___',1)[1],V[on+n_:]);m['c']='|'.join([f(m['c'].split('|')[0],V[on:on+n_])]+m['c'].split('|')[1:]);break
     # 1) metin → ünite
     yer={}
     if k=='emsile':yer={(i,0):i for i in range(len(EMS))}
@@ -190,7 +210,7 @@ def birlestir(k,ayrinti=False,fark=False):
             print(f'{u:>2} {x["ad"]} · bölüm {x.get("bolum")} · metin '+' '.join(f'{a[0]}.{a[1]}' for a in PU[u])+' · soru '+','.join(map(str,QU[u])))
     if fark:
         A=C.Counter(' '.join(yal(p) for b in B for p in b['p']).split());N=C.Counter(' '.join(yal(p) for z in Z for q in z['o'] for p in q['p']).split());print(k,'metin kelimesi: eski',sum(A.values()),'yeni',sum(N.values()),'eksik',dict(A-N),'fazla',dict(N-A))
-    return dict(K=K,B=B,S=S,X=X,Q=Q,Z=Z,ET=ET,G=G,PU=PU,T=T,yeni={q:sum(len(U[u][q]) for u in U) for q in('g','oz','w','s')},duz=len(DZ))
+    return dict(K=K,B=B,S=S,X=X,Q=Q,Z=Z,ET=ET,G=G,PU=PU,T=T,yeni={q:sum(len(U[u][q]) for u in U) for q in('g','oz','w','s','h')},duz=len(DZ))
 def topla(L,q):return sum(len(x.get(q,[])) for x in L)
 def say(k,r):
     """eski ↔ yeni sayımı; ayrıca eskideki her metin parçasının yenide aynen durduğunu denetler"""
