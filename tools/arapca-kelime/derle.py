@@ -17,13 +17,15 @@ def govdeler(b):
     return o
 def hk(U,metinler):
     """metindeki hedef kelimeler: harekesiz biçim -> kelime no"""
-    m={}
+    m={};gorulen=set()
+    R=[(i,re.compile('[وف]?(?:ب?ال|لل|[بلك])?(?:'+'|'.join(sorted(govdeler(k[7])))+')(?:ا|ه|ها|هم|هما|ي|ك|كم|نا|ني)?')) for i,k in enumerate(U['kelimeler']) if k[7].split()]
     for t in metinler:
         for w in re.findall('['+AR+']+',t):
             c=ciplak(w)
-            for i,k in enumerate(U['kelimeler']):
-                for g in govdeler(k[7]):
-                    if re.fullmatch('[وف]?(?:ب?ال|لل|[بلك])?'+g+'(?:ا|ه|ها|هم|هما|ي|ك|كم|نا|ني)?',c): m[c]=i
+            if c in gorulen: continue
+            gorulen.add(c)
+            for i,r in R:
+                if r.fullmatch(c): m[c]=i
     return m
 gor={};H=[]
 _kur={}
