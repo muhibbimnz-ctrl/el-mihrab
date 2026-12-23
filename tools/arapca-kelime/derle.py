@@ -81,8 +81,8 @@ for f in sorted(glob.glob(K+'/kaynak/*.py')):
     if c1:
         J['tahlil']=tahlil(T,b,P,Q)
         if len(ps)!=5: hata.append(f'{b}: {len(ps)} mini metin, 5 olmalı')
-        for i,q in enumerate(ps): aralik(say(q['p']),65,130,f'{b} mini metin {i+1}')
-        aralik(say(h['p']),330,900,b+' uzun metin')
+        for i,q in enumerate(ps): aralik(say(q['p']),40,130,f'{b} mini metin {i+1}')
+        aralik(say(h['p']),180,900,b+' uzun metin')
         if len(h['sorular'])!=8: hata.append(f"{b}: uzun metinde {len(h['sorular'])} soru, 8 olmalı")
     json.dump(J,open(R+f'data/arapca-kelime/{b}.json','w'),ensure_ascii=False,separators=(',',':'))
     H.append(dict(id=b,no=U['no'],seviye=U['seviye'],alt=U['alt'],tr=U['tr'],ad=U['ad'],alan=U['alan'],hazir=True))
