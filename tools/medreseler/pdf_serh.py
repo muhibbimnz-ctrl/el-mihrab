@@ -6,7 +6,7 @@ k,ad,ar,mu=sys.argv[1:5];Z=json.load(open(f'data/medreseler/serh/{k}.json',encod
 js=open('medreseler.js',encoding='utf8').read()
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(re.findall(r"(\w+):'([^']*)'",re.search(r'const HDA=\{(.*?)\}',js)[1]))
 def yz(t):
-    t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t,False));return re.sub('[\u0621-\u064a][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t)
+    t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t,False));return re.sub('[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t)
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
 css=''.join(f"@font-face{{font-family:Am;font-weight:{w};src:url({f(A+'arabic-'+str(w)+'-normal.woff2')})}}" for w in(400,700))+f"@font-face{{font-family:Se;src:url({f('fonts/mx-serif.woff2')});font-weight:200 900}}@font-face{{font-family:Sa;src:url({f('fonts/mx-sans.woff2')});font-weight:200 900}}"+"""
@@ -15,12 +15,12 @@ css=''.join(f"@font-face{{font-family:Am;font-weight:{w};src:url({f(A+'arabic-'+
 .ic a{display:flex;justify-content:space-between;text-decoration:none;color:inherit;border-bottom:.5pt dotted #bba;padding:4pt 0}section.b{page-break-before:always}h2{font-size:17pt;line-height:1.25;margin:0;text-align:center}h2+.ar{text-align:center;font-size:17pt;color:#8a6420;margin-bottom:9pt}
 .o{border-top:.7pt solid #d8c493;padding-top:9pt;margin-top:11pt}.by{display:grid;grid-template-columns:1fr 1fr;gap:0 9pt;font-size:15.5pt;line-height:1.95;text-align:center;break-inside:avoid}.ns{font-size:16pt;line-height:2;text-align:justify}.tc{font-weight:650;margin-top:5pt;break-inside:avoid}.by{break-after:avoid}.kw{font-size:9.6pt;color:#4c5a4e}.kw span{margin-inline-end:11pt}
 .q{background:#f3f6ee;border-radius:5pt;padding:7pt 10pt;margin:8pt 0}.q.dk{background:#fbf3de}.q b.h{display:block;color:#0f4a35}.q p:last-child{margin:0}.m{border-top:.5pt solid #d5dccb;padding:4pt 0;break-inside:avoid}.m>.ar{display:block;font-size:14.5pt;line-height:1.85}.m small{font-size:9.4pt}
-table{width:100%;border-collapse:collapse;font-size:9.4pt;line-height:1.35}td,th{border-bottom:.5pt solid #cbb98d;padding:4pt 5pt;text-align:left;vertical-align:top}tr{break-inside:avoid}li{margin-bottom:3pt}ol,ul{margin:4pt 0;padding-left:17pt}h3{font-size:12.5pt;margin:12pt 0 4pt}.cv li{margin-bottom:5pt}.not{font:8.6pt Sa;color:#6b6350}"""
+table{width:100%;border-collapse:collapse;font-size:9.4pt;line-height:1.35}td,th{border-bottom:.5pt solid #cbb98d;padding:4pt 5pt;text-align:left;vertical-align:top}tr{break-inside:avoid}li{margin-bottom:3pt}ol,ul{margin:4pt 0;padding-left:17pt}h3{font-size:12.5pt;margin:12pt 0 4pt}.cv li{margin-bottom:5pt}.lt{font-style:italic;text-align:center;margin:3pt 0}.not{font:8.6pt Sa;color:#6b6350}"""
 h=[f'<div class="kp"><div class="ar">{ar}</div><h1>{e(ad)}</h1><p>{e(mu)}</p><p>Harekeli metin, tercüme, geniş şerh, temrinler ve sorular</p><br><small>el-Mihrâb · el-mihrab.com</small></div><h2>İçindekiler</h2><div class="ic">'+''.join(f'<a href="#b{i}"><span>{i+1}. {e(z["t"])}</span><span class="ar">{z["a"]}</span></a>' for i,z in enumerate(Z))+'</div><p class="not" style="margin-top:14pt">Hareke, tercüme ve şerh el-Mihrâb’da hazırlandı. Âyetler mushaftan, hadisler uygulamadaki hadis kitaplarından alındı. Ücretsizdir; değiştirmeden paylaşabilirsin. Yanlış görürsen el-mihrab.com üzerinden bildir.</p>']
 for i,z in enumerate(Z):
     h.append(f'<section class="b" id="b{i}"><h2>{i+1}. {e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g']))
     for o in z['o']:
-        h.append('<div class="o">'+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+''.join(f'<p class="ns ar">{x}</p>' for x in o.get('p',[]))+f'<p class="tc">{yz(o["t"])}</p>')
+        h.append('<div class="o">'+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+''.join(f'<p class="ns ar">{x}</p>' for x in o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'<p class="tc">{yz(o["t"])}</p>')
         if o.get('w'):h.append('<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>')
         h+=[f'<p>{yz(x)}</p>' for x in o['k']]
         for t,b in(('kd','Kaide ve istisna'),('dk','Dikkat et')):

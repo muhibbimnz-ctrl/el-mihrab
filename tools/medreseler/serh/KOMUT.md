@@ -47,6 +47,20 @@ s: soru | doğru | yanlış | yanlış | yanlış || kısa izah   ← her bölü
 ## Bitince
 Derleyici hatasız geçmeli. Yazdığın dosyaları bir kere baştan sona okuyup tercüme, hareke ve şıkları kontrol et; yanlışları düzelt. Sonra tek paragraflık rapor ver: bölüm, öbek, âyet, hadis, temrin, soru, şerh kelimesi sayıları; kaynaktan ayrıldığın yerler; emin olamadığın için bıraktığın veya bir hocanın bakmasını istediğin noktalar.
 
+# İkinci tur ek kuralları (Nûbihar, Nehcü’l-enâm ve sonrası)
+- Çalışma kitabı uygulamada olan kitaplara (`CAL`: emsile, bina, maksud, izzi, avamil, birgivi, izhar…) yeni şerh yazılmaz; var olan kullanılır.
+Yukarıdaki biçim ve doğruluk kuralları aynen geçerlidir; ek olarak:
+- **Kaynak metin:** `tools/medreseler/kaynak/<kitap>.txt` (ilk satırlar `#` ile nüsha bilgisi; `~a~b` beyit). `--fark` bununla karşılaştırır; "sende" fazla veya eksik kelime kalmaz, kalan her fark raporda gerekçesiyle yazılır.
+- **Klasik şerh:** İzah klasik şerh üzerine kurulur. Şerhten tercüme/özet olan `k:` paragrafının sonuna `(Müellif)` yazılır: `(Teftâzânî)`, `(Kefevî)`. Atıf yalnız **kendi gözünle okuduğun** yer için konur; okuduğun bölümün Arapçasını kısa hâlde `tools/medreseler/kaynak/<kitap>-serh-<sen>.txt` içine sayfa numarasıyla not et (denetçi oradan bakacak). Atıfsız paragraf bizim izahımızdır. İhtilafta her görüş sahibine verilir. Yeni tahkik dipnotu, yeni şerh, hazır Türkçe tercüme, ders notu kopyalanmaz.
+- **Her öbekte** en az bir gündelik misal veya sade izah; kaide varsa istisnası (`kd:`), sık hata (`dk:`), âyet misali (`or:`), gereken yerde tablo. Aynı şeyi iki yerde anlatma: her paragraf yeni bir şey öğretsin.
+- **Çekim elle yazılmaz:** `ck: tip | kök | mazi,maziM,muz,… | başlık` → `cekim.py` üretir (`python3 tools/medreseler/cekim.py goster <tip> <kök>` ile bak; tipler ve anahtarlar dosyanın başında). Motorun üretemediği (isim çekimi, i‘lâl basamakları) `tb:` ile yazılır. Kitabın ilk dosyasının başına kullandığın kökleri `# kok: nasara نصر; ifal كرم` diye yaz; sonra `python3 tools/medreseler/cekim.py denet <kitap>` çıktısındaki her kelimeye tek tek bak.
+- **İ‘lâl** adım adım: `tb:` içinde Asıl | Değişen | Sebep (kaide) | Son hâl.
+- Bölüm sonunda `oz:` 3–6, `al:` 4–6, `s:` 5–8; her sorunun **tek** doğru cevabı olsun, yanlış şıklar bariz veya başka açıdan doğru olmasın.
+- Türkçe metinde şablon cümle yok; "çok önemli", "dikkat çekicidir" gibi boş söz yok.
+- Yalnız kendi dosyaların; git komutu yok; `serh.py`, `cekim.py`, `medreseler.*` dosyalarına dokunma (hata bulursan raporda yaz).
+- Derleme bütün kitabı okur. Aynı kitabı başkası da yazıyorsa hata onun dosyasında olabilir; kendi dosyanı `SERH_N=2 python3 tools/medreseler/serh.py <kitap>` ile tek başına denetle (bu kipte çıktı yazılmaz).
+- Kürtçe veya Arapça metnin yanına **Latin harfli okunuş konmaz** (kullanıcı kararı); Kürtçe kelime Arap harfli aslıyla verilir.
+
 ## İki kontrol şartı
 1. **Yazan kontrolü:** kendi kitabını baştan sona okur, düzeltir.
 2. **Hoca gözü:** kitabı yazmamış ayrı bir çalışan satır satır okur: hareke, tercüme, hüküm, delil, nisbet, soru şıkları, imlâ, tekrar. Her yanlışı kaynağıyla yazar; düzeltilen yere bir daha bakılır.
