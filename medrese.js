@@ -41,7 +41,7 @@ const BOOKS = [
   { id: 'tatbik', ad: 'et-Tatbîku’n-Nahvî', ar: 'التطبيق النحوي', yol: 'nahiv', sira: 5, durum: 'hazir',
     tanitim: { muellif: 'Dr. Abduh er-Râcihî (1937–2010), Mısır. Arap dünyasında üniversitelerde okutulan çağdaş, uygulamalı nahiv kitabı.', amac: 'Nahiv bâblarını klasik terimlerle, her örneğin tam i‘râbını yaparak öğretmek; her bâbı Kur’ân-ı Kerîm’den alıştırmalarla pekiştirmek.', yontem: 'Kitabın metni telifli olduğu için alınmadı; kitabın bâb ve fasıl düzeni ile yöntemi izlendi. Her bâbda önce Arapça kural, sonra tam i‘râblı örnekler gelir; paragrafa dokununca Türkçe açıklama açılır. Sonda Kur’an’dan i‘râb soruları var.' } },
   { id: 'zuruf', ad: 'Zurûf', ar: 'الظروف', yol: 'nahiv', sira: 3, durum: 'hazir',
-    tanitim: { muellif: 'Molla Yûnus el-Erkutînî’nin risâlesi; Arapçaya Muhammed Şîrîn el-Bitlîsî aktarmış ve faydalar ekleyerek şerh gibi genişletmiştir. Doğu medreselerinde Avâmil’den sonra okutulur.', amac: 'Zarfın kısımlarını (hakikî–mecâzî, zaman–mekân, mübhem–muayyen), taallukunu, lağv ve müstekarr zarfı; sonunda nahvin tarifini ve i‘râbın kısımlarını vermek.', yontem: 'Harekeli metni okuyun, Türkçesi için paragrafa dokunun; bölüm sonlarındaki sorularla pekiştirin.' } },
+    tanitim: { muellif: 'Molla Yûnus el-Erkutînî’nin risâlesi; Arapçaya Muhammed Şîrîn el-Bitlîsî aktarmış ve faydalar ekleyerek şerh gibi genişletmiştir. Doğu medreselerinde Avâmil’den sonra okutulur.', amac: 'Zarfın kısımlarını (hakikî–mecâzî, zaman–mekân, mübhem–muayyen), taallukunu, lağv ve müstekarr zarfı; sonunda nahvin tarifini ve i‘râbın kısımlarını vermek.', yontem: 'Harekeli metni okuyun; her paragrafın altındaki Şerh kutusunda izah, kâideler, âyet ve hadislerden tam i‘râb vardır. Sonra çalışma kitabında o bölümün ünitesini çözün.' } },
   { id: 'ajurrumiyye', ad: 'Âcurrûmiyye', ar: 'الآجرومية', yol: 'nahiv', sira: 4, durum: 'hazir',
     tanitim: { muellif: 'İbn Âcurrûm es-Sanhâcî (ö. 723/1323), Fas. “Tuhfetü’s-seniyye” bu matnin şerhidir.', amac: 'Nahvin bütün temel bâblarını (i‘râb, alâmetler, merfûlar, mansûblar, mecrûrlar) en kısa yoldan vermek. Asırlardır nahve başlangıç metni olarak ezberlenir.', yontem: 'Her bâbı önce Arapça okuyun, sonra Türkçesine bakın; tanımları ezberleyin. Bâb sonundaki sorularla pekiştirin ve öğrendiğiniz i‘râbı Kur’an modülünde deneyin. Not: Tuhfetü’s-seniyye şerhi (M. Muhyiddîn Abdülhamîd, ö. 1972) telif kapsamında olduğu için uygulamaya matn ve bizim Türkçe açıklamamız konuldu.' } },
   { id: 'katr', ad: 'Katru’n-nedâ', ar: 'قطر الندى', yol: 'nahiv', sira: 4.2, durum: 'hazir',
@@ -425,7 +425,7 @@ function kitap(id){
    etkinlik tipleri: bilgi · tablo · bosluk · sec · dy · eslestir · cekim · acik
    tabloda ve boşlukta cevap "?cevap|başka doğru" biçiminde
    ====================================================================== */
-const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi', 'izhar', 'ajurrumiyye', 'katr'];
+const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi', 'izhar', 'zuruf', 'ajurrumiyye', 'katr'];
 const CP = {};
 const calYukle = id => CP[id] || (CP[id] = getJSON(`data/kitap/calisma/${id}.json`, j => Array.isArray(j.uniteler)).catch(e => { delete CP[id]; throw e }));
 const HAR = /[ً-ْٰـ]/g;

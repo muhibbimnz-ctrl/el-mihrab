@@ -13,7 +13,7 @@ const bugun=()=>{if(!D.g[gun()]){D.g[gun()]=1;yaz()}};
 const seri=()=>{let n=0,t=new Date();if(!D.g[gun(t)])t.setDate(t.getDate()-1);while(D.g[gun(t)]){n++;t.setDate(t.getDate()-1)}return n};
 const ts=m=>{const t=$('ts');t.textContent=m;t.classList.add('on');clearTimeout(ts.z);ts.z=setTimeout(()=>t.classList.remove('on'),2200)};
 const TUR={resmi:'Resmî müfredat',kurum:'Kurum müfredatı',sira:'Geleneksel sıra',taslak:'Taslak'},KISA={resmi:'Resmî',kurum:'Kurum',sira:'Geleneksel',taslak:'Taslak'};
-const CAL=window.MEDRESE_CAL||['emsile','bina','maksud','izzi','avamil','birgivi','izhar','ajurrumiyye','katr'],SIRA=Object.keys(ILIM),DERS=['kuran','amme','meal'];
+const CAL=window.MEDRESE_CAL||['emsile','bina','maksud','izzi','avamil','birgivi','izhar','zuruf','ajurrumiyye','katr'],SIRA=Object.keys(ILIM),DERS=['kuran','amme','meal'];
 const kl=(m,i)=>m.s[i][0].split(' ').filter(Boolean),tum=m=>[...new Set([0,1,2,3].flatMap(i=>kl(m,i)))],Mb=id=>M.find(m=>m.id===id);
 const nerede={};M.forEach(m=>[0,1,2,3].forEach(i=>kl(m,i).forEach(k=>{const n=nerede[k]=nerede[k]||{};(n[m.id]=n[m.id]||[]).push(i+1)})));
 const nz=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652‘’'\-]/g,'').replace(/ı/g,'i').replace(/[أإآ]/g,'ا');

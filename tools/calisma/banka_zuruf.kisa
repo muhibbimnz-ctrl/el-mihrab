@@ -1,0 +1,213 @@
+# ZURÛF ÇALIŞMA KİTABI — cümle bankası. Açılışı: python3 kisa.py banka_zuruf.kisa banka_zuruf.txt
+
+@@ 1
+c: ~Zeyd cuma günü yolculuk etti. | سَافَرَ M ; زَيْدٌ F ; يَوْمَ ZR ; الْجُمُعَةِ I
+a: 2:187 ~Oruç gecesi size helâl kılındı. | أُحِلَّ MM ; لَ+ HC ; كُمْ CZ ; لَيْلَةَ ZR @أُحِلَّ ; الصِّيَامِ I
+a: 18:19 ~Bir gün kaldık. | لَبِثْ+ M:su ; نَا FZ ; يَوْمًا ZR
+sh: 12:16 | وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ | «عِشَاءً» hakikî zarftır (zaman) | «عِشَاءً» hakikî zarftır (mekân) | «عِشَاءً» mef‘ûlün bihtir
+sh: 18:79 | وَكَانَ وَرَاءَهُمْ مَلِكٌ | «وَرَاءَ» hakikî zarftır (mekân) | «وَرَاءَ» kâne’nin ismidir | «وَرَاءَ» harf-i cerdir
+sh: 30:4 | مِنْ قَبْلُ وَمِنْ بَعْدُ | Muzâfun ileyhi niyetli zarf damm üzere mebnîdir | Zarf her zaman mansûbdur | «مِنْ» burada zâiddir
+dn: Hangi cümlede «يَوْم» zarftır? | صُمْتُ يَوْمَ الْخَمِيسِ | يَوْمُ الْخَمِيسِ مُبَارَكٌ | أُحِبُّ يَوْمَ الْخَمِيسِ
+dn: «سَاعَة، يَوْم، سَنَة» sırasında «سَنَة» nedir? | gün ve geceden oluşan toplam | günün parçası | mekân
+dn: Mecâzî zarf hangisidir? | فِي الدَّارِ | أَمَامَ الدَّارِ | يَوْمَ السَّبْتِ
+dy: + Zarf lügatte kap demektir. |
+dy: - Zaman bildiren her isim cümlede zarftır. | «يَوْمُ الْجُمُعَةِ مُبَارَكٌ»de mübtedâdır.
+dy: + Hakikî zarf zaman ve mekân ismidir. |
+dy: - Câr-mecrûr hakikî zarftır. | Mecâzî zarftır.
+dy: + «لَحْظَة» gün ve gecenin parçasıdır. |
+
+@@ 2
+c: ~Hâlid evde uyuyor. | خَالِدٌ MU ; نَائِمٌ H ; فِي HC #Müteallakı ism-i fâil «نَائِمٌ». ; الْبَيْتِ C
+a: 2:30 ~Ben yeryüzünde bir halife yaratacağım. | إِنِّ+ X=inne ; ي IIZ ; جَاعِلٌ IH ; فِي HC #Müteallakı ism-i fâil «جَاعِلٌ». ; الْأَرْضِ C ; خَلِيفَةً MB @جَاعِلٌ
+h: bukhari ~Sizin en hayırlınız Kur’an’ı öğrenendir. | خَيْرُ+ MU ; كُمْ IZ ; مَنْ HZ:su ; تَعَلَّمَ M ; الْقُرْآنَ MB
+sh: 43:84 | فِي السَّمَاءِ إِلَهٌ | Müteallak, vasıfla te’vil edilen isimdir | Müteallak açık bir fiildir | Zarfın müteallakı yoktur
+sh: 11:61 | وَإِلَى ثَمُودَ أَخَاهُمْ صَالِحًا | Hususî müteallak karine ile gizlenmiştir | Müteallak söylenmiştir | Genel fiil takdir edilir
+sh: 1:7 | غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ | Müteallak ism-i mef‘ûldür | Müteallak masdardır | Müteallak fiildir
+dn: «عَمْرٌو مَضْرُوبٌ فِي الدَّارِ» – müteallak: | مَضْرُوبٌ | عَمْرٌو | الدَّارِ
+dn: «أَعْجَبَنِي ضَرْبُ زَيْدٍ دُونَكَ» – «دُونَ»nin müteallakı: | ضَرْبُ | زَيْدٍ | الْكَافُ
+dn: Hangisi müteallak olamaz? | حَجَرٌ | قَائِمٌ | أَفْضَلُ
+dy: + Her zarfın bir müteallakı vardır. |
+dy: - Müteallak mutlaka fiil olmalıdır. | Fiil mânâsındaki beş isim de olur.
+dy: + Masdar müteallak olabilir. |
+dy: - Hususî fiil karine olmadan da gizlenir. | Karine şarttır; karinesiz gizlenen genel fiildir.
+dy: + «إِلَهٌ» kelimesi «مَعْبُودٌ» mânâsıyla müteallak olur. |
+
+@@ 3
+c: ~Dostun yakınında oturdum. | جَلَسْ+ M:su ; تُ FZ ; قُرْبَ ZR @جَلَسْ #Mekânın yerine geçen masdar. ; الصَّدِيقِ I
+a: 73:20 ~Gecenin üçte ikisinden azında kalkıyorsun. | تَقُومُ Z ; أَدْنَى ZR:tf @تَقُومُ ; مِنْ HC ; ثُلُثَيِ C:y ; اللَّيْلِ I
+a: 97:1 ~Kadir gecesinde. | فِي HC ; لَيْلَةِ C ; الْقَدْرِ I
+sh: 97:1 | أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ | İbnü’l-Hâcib’e göre bu da mef‘ûlün fîhtir | İttifakla mef‘ûlün leh | Cumhura göre mef‘ûl-i mutlak
+sh: 52:49 | وَإِدْبَارَ النُّجُومِ | Masdar zaman zarfının yerine geçmiştir | Masdar mekânın yerine geçmiştir | Mef‘ûlün lehtir
+sh: 5:3 | الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ | «فِي» gizli: iki görüşe göre de mef‘ûlün fîh | «الْيَوْمَ» mef‘ûlün bih | «الْيَوْمَ» mübtedâ
+dn: «آتِيكَ طُلُوعَ الشَّمْسِ» – takdiri: | آتِيكَ وَقْتَ طُلُوعِ الشَّمْسِ | آتِيكَ مَكَانَ طُلُوعِ الشَّمْسِ | آتِيكَ لِطُلُوعِ الشَّمْسِ
+dn: «صُمْتُ يَوْمًا» – «فِي»yi açıkça söyleyin: | صُمْتُ فِي يَوْمٍ | صُمْتُ فِي يَوْمًا | صُمْتُ فِي يَوْمٌ
+dn: Cumhura göre «صُمْتُ فِي يَوْمٍ»deki zarfın adı: | gayr-i sarîh mef‘ûlün bih | mef‘ûlün fîh | mef‘ûlün maah
+dy: + İbnü’l-Hâcib’e göre «فِي» takdiri nasbın şartıdır. |
+dy: - Cumhura göre «فِي» söylenince de mef‘ûlün fîh denir. | Gayr-i sarîh mef‘ûlün bih denir.
+dy: + Bu ihtilaf i‘râbı değiştirmez. |
+dy: - Masdar yalnız mekânın yerine geçer. | Zamanın yerine geçmesi daha çoktur.
+dy: + «جِئْتُ صَلَاةَ الْعَصْرِ»de masdar zaman bildirir. |
+
+@@ 4
+c: ~Bir ay bekledim. | انْتَظَرْ+ M:su ; تُ FZ ; شَهْرًا ZR @انْتَظَرْ
+a: 71:5 ~Gece gündüz davet ettim. | دَعَوْ+ M:su ; تُ FZ ; قَوْمِ+ MB:tf ; ي IZ ; لَيْلًا ZR ; وَ+ A ; نَهَارًا TN
+a: 30:17 ~Sabaha çıkarken. | حِينَ ZR @سُبْحَانَ ; تُصْبِحُونَ =tâm_fiil_(muzâri‘)/merfû‘:nûnun_sübûtu @tecerrüd
+sh: 5:3 | الْيَوْمَ أَكْمَلْتُ | Muayyen ve ma‘rife zaman nasb kabul eder | Mübhem zaman nasb kabul etmez | Ma‘rife zaman «فِي» ister
+sh: 30:17 | حِينَ تُمْسُونَ | Mübhem zaman nasb kabul eder | Mübhem mekân nasb kabul eder | Muayyen mekân «فِي» ister
+sh: 2:281 | وَاتَّقُوا يَوْمًا | «يَوْمًا» mef‘ûlün bihtir; günün kendisi kastedilir | «يَوْمًا» zaman zarfıdır | «يَوْمًا» temyîzdir
+dn: Hangisi mübhem zamandır? | حِينٌ | شَهْرٌ | يَوْمٌ
+dn: «سَافَرْتُ فِي لَيْلَةٍ» – «فِي»siz söyleyin: | سَافَرْتُ لَيْلَةً | سَافَرْتُ لَيْلَةٍ | سَافَرْتُ لَيْلَةٌ
+dn: «صُمْتُ الْيَوْمَ»de «الْيَوْمَ»: | muayyen, ma‘rife | mübhem, nekre | mübhem, ma‘rife
+dy: + Zaman isimlerinin hepsi nasb kabul eder. |
+dy: - Muayyen zamanın «فِي» ile söylenmesi vâcibdir. | Mansûb da olur.
+dy: + «دَهْر» mübhem zamandır. |
+dy: - Zaman isminin nasbı için nekre olması şarttır. | Ma‘rife de mansûb olur.
+dy: + Fiil zamanı içinde taşıdığı için zaman ismi harfsiz bağlanır. |
+
+@@ 5
+c: ~Kedi sofranın altında durdu. | وَقَفَ M ; الْقِطُّ F ; تَحْتَ ZR @وَقَفَ ; الْمَائِدَةِ I
+a: 12:76 ~Her ilim sahibinin üstünde. | فَوْقَ ZR @mahzûf_«مُسْتَقِرٌّ» ; كُلِّ I ; ذِي I:y ; عِلْمٍ I
+a: 67:19 ~Üstlerindeki kuşları görmediler mi? | أَ+ X=soru ; وَ+ A ; لَمْ X=cezm ; يَرَوْا ZJ:nh ; إِلَى HC ; الطَّيْرِ C ; فَوْقَ+ ZR @mahzûf #Hâl yerinde. ; هُمْ IZ
+sh: 48:18 | يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ | Altı cihet mübhemdir, «فِي»siz mansûb olur | Muayyen mekân mansûb olur | «تَحْتَ» harf-i cerdir
+sh: 70:37 | عَنِ الْيَمِينِ وَعَنِ الشِّمَالِ | Cihet ismi harf-i cerle mecrûr olmuştur | Cihet ismi mansûbdur | Cihet ismi mebnîdir
+sh: 58:11 | تَفَسَّحُوا فِي الْمَجَالِسِ | Muayyen mekân «فِي» ile söylenir | Mübhem mekân «فِي» ister | Zaman ismi «فِي» ister
+dn: «جَلَسْتُ ___ الْمَسْجِدِ» – muayyen mekân: | فِي | أَمَامَ | فَوْقَ
+dn: «أَمَامَ»nin eş anlamlısı: | قُدَّامَ | وَرَاءَ | يَسَارَ
+dn: Hangisi doğrudur? | صَلَّيْتُ فِي الْمَسْجِدِ | صَلَّيْتُ الْمَسْجِدَ | صَلَّيْتُ الْمَسْجِدِ
+dy: + Mübhem mekân adını başka bir şeye göre alır. |
+dy: - «دَار» mübhem mekândır. | Muayyendir; sınırı kendindedir.
+dy: + «وَرَاءَ» bazen “ön” mânâsına gelir. |
+dy: - Altı cihet mecrûr olamaz. | Harf-i cerle mecrûr olur: «مِنْ فَوْقِهِمْ».
+dy: + Altı cihetten sonra gelen isim muzâfun ileyhtir. |
+
+@@ 6
+c: ~Eve girdim. | دَخَلْ+ M:su ; تُ FZ ; الدَّارَ ZR @دَخَلْ #Risâlenin yoluna göre zarf.
+a: 18:65 ~Ona katımızdan bir ilim öğrettik. | عَلَّمْ+ M:su ; نَا+ FZ ; هُ B1Z ; مِنْ HC ; لَدُنَّ+ =mecrûr/mebnî,_mahallen_mecrûr:sükûn_üzere @مِنْ ; ا IZ:su ; عِلْمًا B2 @عَلَّمْ
+a: 9:40 ~Üzülme, Allah bizimledir. | لَا X=nehiy ; تَحْزَنْ ZJ ; إِنَّ X=inne ; اللَّهَ II ; مَعَ+ ZR @mahzûf_«مُسْتَقِرٌّ» ; نَا IZ
+sh: 48:27 | لَتَدْخُلُنَّ الْمَسْجِدَ الْحَرَامَ | «دَخَلَ»den sonra muayyen mekân da «فِي»siz mansûb olur | Mescit mübhem mekândır | Altı cihetten biridir
+sh: 72:9 | نَقْعُدُ مِنْهَا مَقَاعِدَ | Fiille aynı kökten mekân ismi mansûb olur | Masdar zamanın yerine geçmiştir | Mesafe ölçüsüdür
+sh: 28:22 | تَوَجَّهَ تِلْقَاءَ مَدْيَنَ | «تِلْقَاءَ» mübhem mekân zarfıdır | «تِلْقَاءَ» muayyen mekândır | «تِلْقَاءَ» fâildir
+dn: «الْمَالُ لَدَى + كَ»: | الْمَالُ لَدَيْكَ | الْمَالُ لَدَاكَ | الْمَالُ لَدَىكَ
+dn: Zarf olan hangisidir? | جَلَسْتُ وَسْطَ الْقَوْمِ | وَسَطُ الدَّارِ وَاسِعٌ | حَفَرْتُ وَسَطَ الدَّارِ
+dn: «عِنْدَ» hangi harfle mecrûr olur? | مِنْ | إِلَى | فِي
+dy: + «فَرْسَخ»ın miktarı belli, yeri belirsizdir. |
+dy: - «لَدَى» uzaktaki şey için de kullanılır. | Yalnız yanında hazır olan için söylenir.
+dy: + «مَكَان» çok kullanıldığı için «فِي»siz mansûb olur. |
+dy: - «سَكَنْتُ الْبَلَدَ» yanlıştır. | «سَكَنَ» çok kullanılan üç fiilden biridir.
+dy: + «قُمْتُ مَقَامَهُ»de fiil ile zarf aynı köktendir. |
+
+@@ 7
+c: ~Namaz kılan salih bir adama uğradım. | مَرَرْ+ M:su ; تُ FZ ; بِ+ HC ; رَجُلٍ C ; صَالِحٍ SC ; يُصَلِّي Z:td #Cümle ikinci sıfat veya hâldir.
+a: 13:43 ~Yanında kitabın ilmi bulunan kimse. | مَنْ =ma‘tûf/mebnî,_mahallen_merfû‘:sükûn_üzere @tâbi #Mahalle atıf; lafza göre mecrûr da sayılır. ; عِنْدَ+ ZR @mahzûf_«اسْتَقَرَّ» #Sıla: fiil takdir edilir. ; هُ IZ ; عِلْمُ =zarfın_fâili/merfû‘:damme @عِنْدَ ; الْكِتَابِ I
+h: bukhari ~Birinizin duası kabul olunur. | يُسْتَجَابُ ZM ; لِ+ HC ; أَحَدِ+ C ; كُمْ IZ
+sh: 8:42 | وَالرَّكْبُ أَسْفَلَ مِنْكُمْ | Zarf haber yerindedir | Zarf sıfat yerindedir | Zarf sıla yerindedir
+sh: 2:19 | كَصَيِّبٍ مِنَ السَّمَاءِ | Halis nekreden sonra: sıfat | Halis ma‘rifeden sonra: hâl | Mevsûlden sonra: sıla
+sh: 74:6 | وَلَا تَمْنُنْ تَسْتَكْثِرُ | Ma‘rifeden sonra cümle: hâl | Nekreden sonra cümle: sıfat | Cümle haberdir
+sh: 16:96 | مَا عِنْدَكُمْ يَنْفَدُ | Zarf sıla: ittifakla fiil takdir edilir | Zarf hâl: ism-i fâil takdir edilir | Zarf haber: ihtilaflıdır
+dn: «رَأَيْتُ طَائِرًا فَوْقَ الْغُصْنِ» – zarfın yeri: | sıfat | hâl | haber
+dn: «رَأَيْتُ الطَّائِرَ فَوْقَ الْغُصْنِ» (belli kuş) – zarfın yeri: | hâl | sıfat | sıla
+dn: «رَأَيْتُ ثَمَرَةً يَانِعَةً فَوْقَ غُصْنٍ» – zarfın yeri: | sıfat veya hâl | yalnız haber | yalnız sıla
+dy: + Sılada takdir edilen ittifakla fiildir. |
+dy: - Nekreden sonraki cümle hâldir. | Halis nekreden sonra sıfattır.
+dy: + Cins bildiren «أَلْ» ile gelen isim mânâca nekreye yakındır. |
+dy: - Mübtedâ varken de önce “nekre mi, ma‘rife mi” diye bakılır. | Zarfı isteyen mübtedâ varsa zarf haberdir.
+dy: + «يَوْمًا تُرْجَعُونَ فِيهِ»de cümle sıfattır. |
+
+@@ 8
+c: ~Evde Zeyd mi var? | أَ+ X=soru ; فِي HC ; الدَّارِ C ; زَيْدٌ =zarfın_fâili/merfû‘:damme @فِي_الدَّارِ
+a: 14:10 ~Allah hakkında şüphe mi var? | أَ+ X=soru ; فِي HC ; اللَّهِ C ; شَكٌّ =zarfın_fâili/merfû‘:damme @فِي_اللَّهِ
+a: 2:7 ~Gözlerinde perde vardır. | عَلَى HC #Mukaddem haber. ; أَبْصَارِ+ C ; هِمْ IZ ; غِشَاوَةٌ MM2
+sh: 14:10 | أَفِي اللَّهِ شَكٌّ | İstifhâma dayanan zarf fâil alabilir | Dayanaksız zarf | Zarf sıladır
+sh: 7:59 | مَا لَكُمْ مِنْ إِلَهٍ غَيْرُهُ | Nefye dayanan zarf fâil alabilir | Zarf hâl yerindedir | «مَا» mevsûldür
+sh: 2:10 | فِي قُلُوبِهِمْ مَرَضٌ | Dayanak yok: Basra’ya göre yalnız mukaddem haber | İstifhâma dayanmıştır | Nefye dayanmıştır
+dn: «زَيْدٌ عِنْدَهُ مَالٌ» – müellifin tercihine göre «مَالٌ»: | zarfın fâili | muahhar mübtedâ | haber
+dn: Aynı cümlede cumhura göre «مَالٌ»: | muahhar mübtedâ | zarfın fâili | sıfat
+dn: Hangisi zarfın dayanağı değildir? | tenvîn | nefiy | istifhâm
+dy: + Dayanaklar altıdır: haber, sıfat, hâl, sıla, nefiy, istifhâm. |
+dy: - Kûfelilere göre de dayanak şarttır. | Onlara göre şart değildir.
+dy: + Birinci i‘râbın tercih sebebi takdîm-te’hîr gerektirmemesidir. |
+dy: - «عِنْدَكَ مَالٌ»de Basra’ya göre «مَالٌ» fâildir. | Dayanak yoktur; muahhar mübtedâdır.
+dy: + Zarfiyye cümlesi, zarfın açık ismi ref‘ ettiği cümledir. |
+
+@@ 9
+c: ~Kalemle yazdım. | كَتَبْ+ M:su ; تُ FZ ; بِ+ HC #Lağv (hâs) zarf. ; الْقَلَمِ C
+a: 96:4 ~Kalemle öğreten. | الَّذِي =sıfat/mebnî,_mahallen_merfû‘:sükûn_üzere @tâbi ; عَلَّمَ M ; بِ+ HC ; الْقَلَمِ C
+h: bukhari ~Din kolaylıktır. | الدِّينَ II @إِنَّ ; يُسْرٌ IH @إِنَّ
+sh: 2:17 | ذَهَبَ اللَّهُ بِنُورِهِمْ | Âmili söylenmiş: lağv (hâs) zarf | Âmili genel ve gizli: müstekarr | Hakikî zarf
+sh: 23:3 | عَنِ اللَّغْوِ مُعْرِضُونَ | Müteallakı ism-i fâil olan hâs zarf | Müstekarr zarf, haber | Mübhem mekân zarfı
+sh: 11:61 | وَإِلَى ثَمُودَ أَخَاهُمْ | Âmil gizli ama hususî: lağv hükmünde | Âmil genel: müstekarr | Müteallakı yok
+dn: Âyet ve hadis i‘râbında “lağv” yerine tercih edilen ad: | hâs | âmm | bâtıl
+dn: «مَرَرْتُ بِزَيْدٍ»de ince i‘râbda mahal kimindir? | yalnız mecrûrun | câr ile mecrûrun toplamının | harfin
+dn: Câr-mecrûr silinince cümle bozulmuyorsa: | lağv | müstekarr | sıla
+dy: + Lağv zarf hakikî zarfla yalnız müteallak istemede ortaktır. |
+dy: - Lağv zarf haber olabilir. | Haber olan müstekarrdır.
+dy: + “Lâ müşâhhate fi’l-ıstılâh”: terimde çekişilmez. |
+dy: - Mecâzî zarf yalnız «فِي» ile kurulur. | Her câr-mecrûrdur.
+dy: + «مَرَرْتُ بِزَيْدٍ»de «زَيْدٍ» mebnî değildir. |
+
+@@ 10
+c: ~Talebe mescittedir. | الطَّالِبُ MU ; فِي HC #Müstekarr, haber. ; الْمَسْجِدِ C
+a: 2:115 ~Doğu da batı da Allah’ındır. | لِ+ HC #Müstekarr, mukaddem haber. ; لَّهِ C ; الْمَشْرِقُ MM2 ; وَ+ A ; الْمَغْرِبُ TR
+h: bukhari ~Hayâ imandandır. | الْحَيَاءُ MU ; مِنَ HC ; الْإِيمَانِ C
+sh: 1:2 | الْحَمْدُ لِلَّهِ | Müstekarr: âmil genel, gizli, zarfın içinde | Lağv: âmil söylenmiş | Hakikî zarf
+sh: 27:40 | الَّذِي عِنْدَهُ عِلْمٌ | Burada yalnız fiil («اسْتَقَرَّ») takdir edilir | Yalnız ism-i fâil takdir edilir | Müteallak söylenmiştir
+sh: 51:22 | وَفِي السَّمَاءِ رِزْقُكُمْ | Müstekarr zarf mukaddem haberdir | Müstekarr zarf hâldir | Lağv zarftır
+dn: Müstekarrın öteki adı: | zarf-ı âmm | zarf-ı hâs | zarf-ı mübhem
+dn: «زَيْدٌ عَلَى الْفَرَسِ» – karine varken takdir: | رَاكِبٌ | نَائِمٌ | ضَارِبٌ
+dn: Müellifin tercihi: haber olan zarfta takdir edilen: | ism-i fâil | mâzî fiil | masdar
+dy: + Müstekarrın üç şartı vardır: âmil genel, gizli ve zarfta mündemiç. |
+dy: - «مُسْتَقَرّ» zarfın adı, kāf’ın kesrasıyla okunur. | Fethasıyla okunur; kesralısı takdir edilen âmildir.
+dy: + Âmil düşünce zamiri zarfın içine geçer. |
+dy: - Basralılar ism-i fâil takdir eder. | Risâleye göre fiil takdir ederler.
+dy: + Sılada bütün nahivciler fiil takdir eder. |
+
+@@ 11
+c: ~Kadı mescide geldi. | جَاءَ M ; الْقَاضِي F:td ; إِلَى HC ; الْمَسْجِدِ C
+a: 12:8 ~Yûsuf ve kardeşi. | يُوسُفُ MU ; وَ+ A ; أَخُو+ TR:v ; هُ IZ
+a: 22:19 ~Bunlar iki hasımdır. | هَذَانِ MU:e ; خَصْمَانِ H:e
+sh: 9:3 | أَنَّ اللَّهَ بَرِيءٌ مِنَ الْمُشْرِكِينَ وَرَسُولُهُ | İ‘râb yanlışı mânâyı bozar; nahvin faydası | Cümle zarfiyyedir | «رَسُولُهُ» mecrûrdur
+sh: 21:60 | سَمِعْنَا فَتًى | Maksûr isimde i‘râb takdîrîdir | Harfle i‘râb | Eksik hareke ile i‘râb
+sh: 20:72 | أَنْتَ قَاضٍ | Menkūsta ref‘ gizlidir | Damme açıktır | Vâv ile merfû‘dur
+dn: «جَاءَ أَحْمَدُ» → «مَرَرْتُ بِـ...»: | مَرَرْتُ بِأَحْمَدَ | مَرَرْتُ بِأَحْمَدِ | مَرَرْتُ بِأَحْمَدٍ
+dn: «جَاءَ أَبُوهُ» → «رَأَيْتُ ...»: | رَأَيْتُ أَبَاهُ | رَأَيْتُ أَبِيهِ | رَأَيْتُ أَبُوهُ
+dn: «جَاءَ مُسْلِمُونَ» → «نَظَرْتُ إِلَى ...»: | نَظَرْتُ إِلَى مُسْلِمِينَ | نَظَرْتُ إِلَى مُسْلِمَيْنِ | نَظَرْتُ إِلَى مُسْلِمُونَ
+dy: + İ‘râbda asıl olan harekedir. |
+dy: - Sarf, kelime sonlarını inceler. | Kelimenin yapısını inceler; sonları nahvin konusudur.
+dy: + Bu risâlede cümle dört kısımdır. |
+dy: - «أَحْمَد» tam hareke ile i‘râb edilir. | Cerri fetha ile olduğu için eksik harekelidir.
+dy: + «فَتًى»nın üç hâli de takdîrîdir. |
+
+@@ 12
+c: ~Öğrenciler yazmadılar. | الطُّلَّابُ MU ; لَمْ X=cezm ; يَكْتُبُوا ZJ:nh #Vâv fâildir; cümle haberdir.
+a: 112:3 ~Doğurmamış ve doğurulmamıştır. | لَمْ X=cezm ; يَلِدْ ZJ ; وَ+ A ; لَمْ X=cezm ; يُولَدْ ZJM
+a: 18:14 ~O’ndan başka bir ilâha asla yalvarmayız. | لَنْ X=nasb ; نَدْعُوَ ZN ; مِنْ HC ; دُونِ+ C ; هِ IZ ; إِلَهًا MB @نَدْعُوَ
+sh: 28:77 | وَلَا تَنْسَ نَصِيبَكَ | Sonu illetli muzâri harfin düşmesiyle meczûmdur | Sükûn ile meczûmdur | Nûnun düşmesiyle meczûmdur
+sh: 2:24 | وَلَنْ تَفْعَلُوا | Ef‘âl-i hamsenin nasbı nûnun düşmesiyledir | Nasbı fetha iledir | Mebnîdir
+sh: 2:233 | وَالْوَالِدَاتُ يُرْضِعْنَ | Nûn-ı nisveli muzâri mebnîdir | Nûn i‘râb alâmetidir | Meczûmdur
+dn: «يَرْمِي» + «لَمْ»: | لَمْ يَرْمِ | لَمْ يَرْمِي | لَمْ يَرْمِيَ
+dn: «يَغْزُوَانِ» + «لَنْ»: | لَنْ يَغْزُوَا | لَنْ يَغْزُوَانِ | لَنْ يَغْزُوَ
+dn: «يَصُونُ» + «لَمْ»: | لَمْ يَصُنْ | لَمْ يَصُونْ | لَمْ يَصُونَ
+dy: + Cer isme, cezm fiile mahsustur. |
+dy: - «لَنْ يَرْضَى»de fetha açıktır. | Elif hareke kabul etmez; takdîrîdir.
+dy: + «لَنْ يَغْزُوَ»de fetha vâv üzerinde açıktır. |
+dy: - Emr-i hâzır mu‘rebdir. | Bu risâleye göre mebnîdir.
+dy: + Zurûf risâlesi Arapçaya sonradan çevrilmiştir. |
+
+@@ d
+c: ~Çocuk ağacın altında oturuyor. | الْوَلَدُ MU ; جَالِسٌ H ; تَحْتَ ZR @جَالِسٌ ; الشَّجَرَةِ I
+c: ~Hocanın yanında bir kitap var. | عِنْدَ ZR @mahzûf_«مُسْتَقِرٌّ» ; الْأُسْتَاذِ I ; كِتَابٌ MM2
+a: 13:43 ~Allah benimle sizin aranızda şahit olarak yeter. | كَفَى M:mf ; بِ+ X=zaid ; اللَّهِ =fâil/lafzen_mecrûr,_mahallen_merfû‘:kesra @كَفَى ; شَهِيدًا TY @كَفَى ; بَيْنِ+ ZR:tf @شَهِيدًا ; ي IZ ; وَ+ A ; بَيْنَ+ TN ; كُمْ IZ
+a: 54:55 ~Kudretli bir hükümdarın katında. | عِنْدَ ZR @mahzûf ; مَلِيكٍ I ; مُقْتَدِرٍ SC
+h: bukhari ~Bilin ki cennet kılıçların gölgesi altındadır. | أَنَّ X=inne ; الْجَنَّةَ II ; تَحْتَ ZR @mahzûf_«مُسْتَقِرَّةٌ» ; ظِلَالِ I ; السُّيُوفِ I
+sh: 24:35 | الْمِصْبَاحُ فِي زُجَاجَةٍ | Müstekarr zarf, haber | Lağv zarf | Hakikî zarf, sıla
+sh: 28:79 | فَخَرَجَ عَلَى قَوْمِهِ فِي زِينَتِهِ | «فِي زِينَتِهِ» hâl yerindedir | «فِي زِينَتِهِ» sıfattır | «فِي زِينَتِهِ» haberdir
+sh: 2:35 | اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ | «سَكَنَ»den sonra muayyen mekân «فِي»siz mansûb | Mübhem mekân mansûb | Zaman zarfı mansûb
+sh: 3:19 | إِنَّ الدِّينَ عِنْدَ اللَّهِ الْإِسْلَامُ | «عِنْدَ» mübhem mekân zarfıdır | «عِنْدَ» muayyen mekândır | «عِنْدَ» harf-i cerdir
+dn: «جَلَسْتُ فَوْقَ الْكُرْسِيِّ»de âmil: | جَلَسَ | فَوْقَ | الْكُرْسِيِّ
+dn: «زَيْدٌ فِي الدَّارِ»de âmil: | mahzûf genel âmil | زَيْدٌ | فِي
+dy: + Mansûb zarfta «فِي» gizlidir. |
+dy: - Müstekarr zarfın i‘râbdan mahalli hiç yoktur. | Sıla dışında vardır.
+dy: + Halis nekreden sonra zarf sıfattır. |
+dy: - Muayyen mekân her fiille «فِي»siz mansûb olur. | Yalnız «دَخَلَ، نَزَلَ، سَكَنَ» gibi fiillerle.
+dy: + Zarfın müteallakı olmadan mânâsı tamamlanmaz. |
+dy: - Zaman zarfında mübhem ile muayyen farklı hüküm alır. | İkisi de nasb kabul eder; fark mekândadır.
