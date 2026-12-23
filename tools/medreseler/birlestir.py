@@ -11,6 +11,7 @@ tek/<k>.txt:
  g: ünite girişi · oz: özet maddesi · w: 0.4 | كلمة = mânâ; كلمة = mânâ · s: soru | doğru | yanlış | yanlış | yanlış || izah
  h: 0.4 | paragrafın tamamı, harekeli  (kaynak metin harekesizse; harfleri kaynakla aynı olmalıdır, denetlenir)
  @@ duzelt
+ cevap 1.4.0 | Alâmeti | doğru şık   (tahlil sorusunun cevabı: ünite.etkinlik.madde, 0'dan) · aciklama 7.1 | . | .   (kt notu şerh paragrafına döner)
  irab 3.9 | kelime: eski | yeni   (yalnız o kelimenin i‘râb satırında, hücre tam uyuşursa)
  metin 0.4 | eski | yeni    (tr, serh, not <bölüm>, baslik <bölüm>, cal <ünite>, soru <no>, unite <ünite>, giris, tanitim aynı biçimde; Emsile şerhinde yer adı bölüm anahtarıdır)
 """
@@ -108,6 +109,15 @@ def birlestir(k,ayrinti=False,fark=False):
                     if x[0]==kl:
                         for q in range(1,len(x)):
                             if x[q]==es:x[q]=b;n+=1
+        elif t=='cevap':   # cevap ünite.etkinlik.madde | alan adı | doğru şık → tahlil cevabını düzeltir, izahtaki eski sözü de değiştirir
+            u_,e_,m_=map(int,r.split('.'));m=X[u_]['etkinlik'][e_]['maddeler'][m_]
+            for y in m['alan']:
+                if y[0]==a:
+                    es=y[1][y[2]]
+                    if b not in y[1]:y[1][next(q for q in range(len(y[1])) if q!=y[2])]=b
+                    y[2]=y[1].index(b);m['a']=m.get('a','').replace(es,b);n+=1
+        elif t=='aciklama':   # aciklama 7.1 | . | . → soru olmayan “kontrol” notu şerh paragrafı olur
+            i,j=map(int,r.split('.'));q=S[i][j].pop('kt',[]);S[i][j].setdefault('k',[]).extend(q);n=len(q)
         elif t=='baslik':B[int(r)],n=degis({**B[int(r)]},a,b)
         elif t=='cal':X[int(r)]['etkinlik'],n=degis(X[int(r)]['etkinlik'],a,b)
         elif t=='unite':
@@ -119,6 +129,22 @@ def birlestir(k,ayrinti=False,fark=False):
         elif t=='giris':cal['giris'],n=degis(cal['giris'],a,b)
         else:raise SystemExit(f'tek/{k}.txt:{no}: tanınmayan yer {t}')
         if not n:raise SystemExit(f'tek/{k}.txt:{no}: bulunamadı: {a[:60]}')
+    # sâkin harfin sonu iltikâ sebebiyle harekelenince (مِنَ الْ، عَنِ الْ، أَوِ الْ) alâmet yine sükûndur; «إِنِّي»deki kesre de yâ içindir, aslı fethtir
+    AL={**{w:'sükûn üzere' for w in('مِنَ','مِنِ','عَنِ','أَنِ','أَوِ','أَمِ','قَدِ','هَلِ','بَلِ','لَكِنِ')},'إِنِّ':'feth üzere'}
+    def alamet(v):
+        if isinstance(v,dict):
+            if v.get('k') in AL and isinstance(v.get('alan'),list):
+                for y in v['alan']:
+                    e_=y[1][y[2]];d_=AL[v['k']]
+                    if y[0]=='Alâmeti' and e_ in('feth üzere','kesr üzere') and e_!=d_:
+                        if d_ in y[1]:y[2]=y[1].index(d_)
+                        else:y[1][y[2]]=d_
+                        v['a']=v.get('a','').replace(e_,d_);SAY[0]+=1
+            for q in v.values():alamet(q)
+        elif isinstance(v,list):
+            if len(v) in(5,6) and v[0].__class__ is str and v[0] in AL and v[3] in('feth üzere','kesr üzere') and v[3]!=AL[v[0]]:v[3]=AL[v[0]];SAY[0]+=1
+            for q in v:alamet(q)
+    SAY=[0];alamet(S);alamet(X)
     P=[(i,j) for i,b in enumerate(B) for j in range(len(b['p']))];HL=[]
     for u in U:
         for t,no in U[u]['h']:
@@ -222,7 +248,7 @@ def birlestir(k,ayrinti=False,fark=False):
             print(f'{u:>2} {x["ad"]} · bölüm {x.get("bolum")} · metin '+' '.join(f'{a[0]}.{a[1]}' for a in PU[u])+' · soru '+','.join(map(str,QU[u])))
     if fark:
         A=C.Counter(' '.join(yal(p) for b in B for p in b['p']).split());N=C.Counter(' '.join(yal(p) for z in Z for q in z['o'] for p in q['p']).split());print(k,'metin kelimesi: eski',sum(A.values()),'yeni',sum(N.values()),'eksik',dict(A-N),'fazla',dict(N-A))
-    return dict(K=K,B=B,S=S,X=X,Q=Q,Z=Z,ET=ET,G=G,PU=PU,T=T,yeni={q:sum(len(U[u][q]) for u in U) for q in('g','oz','w','s','h')},duz=len(DZ))
+    return dict(K=K,B=B,S=S,X=X,Q=Q,Z=Z,ET=ET,G=G,PU=PU,T=T,yeni={q:sum(len(U[u][q]) for u in U) for q in('g','oz','w','s','h')},duz=len(DZ),al=SAY[0])
 def topla(L,q):return sum(len(x.get(q,[])) for x in L)
 def say(k,r):
     """eski ↔ yeni sayımı; ayrıca eskideki her metin parçasının yenide aynen durduğunu denetler"""
@@ -258,7 +284,7 @@ if __name__=='__main__':
     R={}
     for k in(HEP if a==['hepsi'] else a):
         r=R[k]=birlestir(k,'--esleme' in sys.argv,'--fark' in sys.argv);t,kay=say(k,r)
-        print(f'{k}: {len(r["Z"])} ünite ·',' · '.join(f'{q} {x}→{y}{"" if x==y else " !!"}' for q,(x,y) in t.items()),'· yeni yazılan',r['yeni'],'· düzeltme',r['duz'])
+        print(f'{k}: {len(r["Z"])} ünite ·',' · '.join(f'{q} {x}→{y}{"" if x==y else " !!"}' for q,(x,y) in t.items()),'· yeni yazılan',r['yeni'],'· düzeltme',r['duz'],'· alâmet',r['al'])
         bos=[u for u,z in enumerate(r['Z']) if not z['o']];eks=[u for u,z in enumerate(r['Z']) if z['o'] and not any(o.get('w') for o in z['o'])];print('  metinsiz ünite:',bos,'· kelimesiz:',len(eks),'· özetsiz:',sum(not z['oz'] for z in r['Z']),'· girişsiz:',sum(not z['g'] for z in r['Z']))
         if kay:print('  YENİDE BULUNMAYAN:',len(kay),[x[:50] for x in kay[:12]])
     if '--veri' in sys.argv:veri(R)
