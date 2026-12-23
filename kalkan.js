@@ -4,6 +4,7 @@
    3) Sayfa açılırken bozulursa (boş ekran) "Onar" düğmesi çıkar; bozuk önbellek temizlenir, veriler korunur.
    4) Adrese ?onar yazılırsa aynı onarım kendiliğinden yapılır.
    5) Tarayıcıdan, indirilen Kur'an ve ders verisini silmemesi istenir.
+   12) Yeni sürüm telefona inince altta "Yenilik hazır · Yenile" düğmesi çıkar.
    Bu dosya hiçbir koşulda hata fırlatmamalıdır; her şey try içindedir. */
 (function(){
   'use strict';
@@ -201,6 +202,18 @@
 
   /* 7) Uygulamanın bir bölümünü açan kişi, ana sayfaya dönünce tanıtım sayfasına yönlendirilmez */
   try{if(!/\/(index(\.html)?)?$/.test(location.pathname)&&!/tanitim/.test(location.pathname))W.localStorage.setItem('mihrab.tanitim','1')}catch(e){}
+
+  /* 12) Yeni sürüm inince (service worker değişince) düğme gösterilir; sayfa habersiz yenilenmez, çalan ses kesilmez */
+  try{var SW=navigator.serviceWorker;if(SW&&SW.controller){
+    var yeniVar=false,bak=function(){try{SW.getRegistration().then(function(r){if(r)return r.update()}).catch(function(){})}catch(e){}};
+    SW.addEventListener('controllerchange',function(){if(yeniVar)return;yeniVar=true;setTimeout(function(){try{
+      if(!document.body||document.getElementById('mhYeni'))return;var d=document.createElement('div');d.id='mhYeni';d.setAttribute('role','status');
+      d.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:2147483646;background:#0e3b2b;color:#fff;border:1.5px solid #c8a052;border-radius:28px;padding:5px 6px 5px 18px;display:flex;align-items:center;gap:8px;white-space:nowrap;font:600 15px/1.2 system-ui,sans-serif;box-shadow:0 8px 26px rgba(0,0,0,.35)';
+      d.innerHTML='<span>Yenilik hazır</span><button type="button" style="min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#e6c27a;color:#1d2a20;font:700 15px system-ui,sans-serif">Yenile</button><button type="button" aria-label="Kapat" style="width:40px;height:44px;border:0;background:none;color:#fff;font:20px system-ui">×</button>';
+      var b=d.getElementsByTagName('button');b[0].onclick=function(){try{W.sessionStorage.setItem('mihrab.salavat','1')}catch(e){}location.reload()};b[1].onclick=function(){d.remove()};
+      document.body.appendChild(d)}catch(e){}},1200)});
+    W.addEventListener('load',function(){setTimeout(bak,3000)});document.addEventListener('visibilitychange',function(){if(!document.hidden)bak()});
+  }}catch(e){}
 
   /* 6) Sayfadan çıkınca sesli okuma durur (Android'de başka sayfaya geçince ses devam edebiliyordu) */
   try{W.addEventListener('pagehide',function(){try{if(W.speechSynthesis)W.speechSynthesis.cancel()}catch(e){}})}catch(e){}
