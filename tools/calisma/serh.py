@@ -9,6 +9,7 @@ Biçim:
   th: kelime | aslî | zâid | bâb | kısım | not
   tb: başlık          ardından "| a | b | c" satırları (ilk satır başlık)
   kt: madde           kontrol bekleyen bilgi
+  sb: / mi: / ht: / ns:  sebebi · adım adım misal · sık yapılan hata · i‘râb yaparken nasıl söylenir (Kavâid'den itibaren)
   ir: [s:a | · h:bukhari | · ş |] cümle [~~ meâl]   (nahiv; h: hadis kitabı, ş: şâhid beyti) tam i‘râb edilecek cümle; künye varsa Kur’an (irab.py morph ile denetler)
   i:  kelime | görevi | i‘râbı | alâmeti | âmili [| not]   (ir: altındaki her kelime/parça)
   #  yorum
@@ -30,7 +31,7 @@ def oku(yollar):
             if s.startswith('|'):
                 if tb is None: raise SystemExit(f'{yol}:{n}: tb: başlığı yok')
                 tb['t'].append([c.strip() for c in s.strip('|').split('|')]); continue
-            m = re.match(r'(k|kd|is|th|tb|kt|ir|i):\s*(.*)', s)
+            m = re.match(r'(kd|k|sb|mi|is|ht|ns|th|tb|kt|ir|i):\s*(.*)', s)
             if not m: raise SystemExit(f'{yol}:{n}: tanınmayan satır: {s[:60]}')
             t, v = m.groups()
             if t == 'th':

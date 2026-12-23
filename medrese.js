@@ -37,7 +37,7 @@ const BOOKS = [
   { id: 'izhar', ad: 'İzhâr', ar: 'إظهار الأسرار', yol: 'nahiv', sira: 2.5, durum: 'hazir',
     tanitim: { muellif: 'İmam Birgivî Mehmed Efendi (ö. 981/1573) — “İzhâru’l-esrâr fi’n-nahv”, kendi Avâmil’inin şerhi gibidir; Osmanlı medreselerinde Avâmil’den sonra okutulmuştur.', amac: 'Âmil, ma‘mûl ve i‘râbı Avâmil’den daha ayrıntılı, şartları ve istisnâlarıyla vermek: cer harfleri, nevâsih, kıyâsî âmiller, merfûât, mansûbât, tâbiler, takdîrî/mahallî i‘râb ve mebnîler.', yontem: '49 derse bölündü. Harekeli metni okuyun, Türkçe açıklama için paragrafa dokunun; her dersin sonunda o dersin sorusu var. Birgivî Avâmil’inden sonra okuyun.' } },
   { id: 'kavaid', ad: 'Kavâidü’l-i‘râb', ar: 'قواعد الإعراب', yol: 'nahiv', sira: 3.5, durum: 'hazir',
-    tanitim: { muellif: 'İbn Hişâm el-Ensârî (ö. 761/1360) — “el-İ‘râb ‘an Kavâ‘idi’l-i‘râb”; Muğni’l-lebîb’in özü sayılan küçük bir risâle. Medreselerde İzhâr’dan sonra okutulmuştur.', amac: 'Cümlenin i‘râbını öğretmek: hangi cümlenin mahalli vardır, hangisinin yoktur; câr-mecrûrun müteallakı; i‘râb yaparken sık geçen edatlar ve dikkat edilecek ifadeler.', yontem: 'Şimdilik Mukaddime ve 1. Bâb (cümle ve hükümleri, dört mesele) hazır; diğer bâblar eklenecek. Harekeli metni okuyun, Türkçe açıklama için paragrafa dokunun; sonunda sorular var.' } },
+    tanitim: { muellif: 'İbn Hişâm el-Ensârî (ö. 761/1360) — “el-İ‘râb ‘an Kavâ‘idi’l-i‘râb”; Muğni’l-lebîb’in özü sayılan küçük bir risâle. Medreselerde İzhâr’dan sonra okutulmuştur.', amac: 'Cümlenin i‘râbını öğretmek: hangi cümlenin mahalli vardır, hangisinin yoktur; câr-mecrûrun müteallakı; i‘râb yaparken sık geçen edatlar ve dikkat edilecek ifadeler.', yontem: 'Metnin dört bâbı da tamamdır. Her paragrafın altındaki Şerh kutusunda konu izahı, kâide ve sebebi, adım adım misal, ihtilaflar, sık yapılan hata, “i‘râb yaparken nasıl söylenir?” kalıbı ve kelime kelime i‘râb vardır (bâb bâb ekleniyor). Bir bölümü okuduktan sonra çalışma kitabında o bölümün ünitesini çözün.' } },
   { id: 'zuruf', ad: 'Zurûf', ar: 'الظروف', yol: 'nahiv', sira: 3, durum: 'hazir',
     tanitim: { muellif: 'Molla Yûnus el-Erkutînî’nin risâlesi; Arapçaya Muhammed Şîrîn el-Bitlîsî aktarmış ve faydalar ekleyerek şerh gibi genişletmiştir. Doğu medreselerinde Avâmil’den sonra okutulur.', amac: 'Zarfın kısımlarını (hakikî–mecâzî, zaman–mekân, mübhem–muayyen), taallukunu, lağv ve müstekarr zarfı; sonunda nahvin tarifini ve i‘râbın kısımlarını vermek.', yontem: 'Harekeli metni okuyun; her paragrafın altındaki Şerh kutusunda izah, kâideler, âyet ve hadislerden tam i‘râb vardır. Sonra çalışma kitabında o bölümün ünitesini çözün.' } },
   { id: 'ajurrumiyye', ad: 'Âcurrûmiyye', ar: 'الآجرومية', yol: 'nahiv', sira: 4, durum: 'hazir',
@@ -425,7 +425,7 @@ function kitap(id){
    etkinlik tipleri: bilgi · tablo · bosluk · sec · dy · eslestir · cekim · acik
    tabloda ve boşlukta cevap "?cevap|başka doğru" biçiminde
    ====================================================================== */
-const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi', 'izhar', 'zuruf', 'ajurrumiyye', 'katr', 'kafiye'];
+const CALISMA = ['emsile', 'bina', 'maksud', 'izzi', 'avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'kafiye'];
 const CP = {};
 const calYukle = id => CP[id] || (CP[id] = getJSON(`data/kitap/calisma/${id}.json`, j => Array.isArray(j.uniteler)).catch(e => { delete CP[id]; throw e }));
 const HAR = /[ً-ْٰـ]/g;
@@ -449,14 +449,19 @@ const serhYukle = id => SRH[id] || (SRH[id] = getJSON(`data/kitap/serh/${id}.jso
 const irabHtml = C => `<div class="srh-ir"><p class="srh-irc"><span lang="ar" class="cal-ar">${esc(C.c)}</span>${C.qa ? ` <small>(${esc(C.qa)})</small>` : ''}${C.m ? `<small class="srh-me">${esc(C.m)}</small>` : ''}</p><ol class="irb">${C.k.map(([k, g, i, a, m, n]) => `<li><span lang="ar" class="cal-ar">${esc(k)}</span><div><b>${calMetin(g)}</b> · ${calMetin(i)}${a && a !== '—' ? ` · <i>${calMetin(a)}</i>` : ''}${m && m !== '—' ? `<small>Âmili: ${calMetin(m)}</small>` : ''}${n ? `<small>${calMetin(n)}</small>` : ''}</div></li>`).join('')}</ol></div>`;
 function serhHtml(S, bas, tur){
   if(!S) return '';
-  const h = t => `<h4>${t}</h4>`, nh = tur === 'nahiv';
+  const h = t => `<h4>${t}</h4>`, nh = tur === 'nahiv', tbl = (S.tb || []).map(T => h(esc(T.b || 'Karşılaştırma tablosu')) + calTablo(T.t, false)).join('');
   return `<details class="serh" onclick="event.stopPropagation()"><summary>${bas || (nh ? 'Şerh · Konu izahı, nahiv kâideleri ve i‘râb' : 'Şerh · Konu izahı ve sarf kâideleri')}</summary><div class="serh-i">
    ${S.k && S.k.length ? h('Konu izahı ve müellifin maksadı') + S.k.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
    ${S.kd && S.kd.length ? h(nh ? 'Nahiv kâideleri' : 'Sarf kâideleri') + `<ol class="srh-kd">${S.kd.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
+   ${S.sb ? h('Sebebi') + S.sb.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
+   ${S.ns ? tbl : ''}
+   ${S.mi ? h('Adım adım misal') + `<ol class="srh-kd">${S.mi.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
    ${S.is && S.is.length ? h(nh ? 'İstisnalar, ihtilaflar ve şâzlar' : 'İstisnalar ve şâzlar') + S.is.map(k => `<div class="cal-kd ist">${calMetin(k)}</div>`).join('') : ''}
+   ${S.ht ? h('Sık yapılan hata') + S.ht.map(k => `<div class="cal-kd ist">${calMetin(k)}</div>`).join('') : ''}
+   ${S.ns ? h('İ‘râb yaparken nasıl söylenir?') + S.ns.map(k => `<div class="cal-kd">${calMetin(k)}</div>`).join('') : ''}
    ${S.ir && S.ir.length ? (S.ir.some(C => C.h || C.m) ? [['Âyetlerden tam i‘râb', C => C.q], ['Hadislerden tam i‘râb', C => C.h], ['Şâhid beyti ve örnek cümle', C => !C.q && !C.h]].map(([t, f]) => { const L = S.ir.filter(f); return L.length ? h(t) + L.map(irabHtml).join('') : '' }).join('') : h('Tam i‘râb') + S.ir.map(irabHtml).join('')) : ''}
    ${S.th && S.th.length ? h('Kelime tahlilleri') + `<div class="srh-th">${S.th.map(([k, as, z, b, q, n]) => `<div><span lang="ar" class="cal-ar">${esc(k)}</span><dl><dt>Aslî harfler</dt><dd>${arS(as || '—')}</dd><dt>Zâid harfler</dt><dd>${calMetin(z || 'yok')}</dd><dt>Bâb</dt><dd>${calMetin(b || '—')}</dd><dt>Kısım</dt><dd>${calMetin(q || '—')}</dd></dl>${n ? `<p>${calMetin(n)}</p>` : ''}</div>`).join('')}</div>` : ''}
-   ${(S.tb || []).map(T => h(esc(T.b || 'Karşılaştırma tablosu')) + calTablo(T.t, false)).join('')}
+   ${S.ns ? '' : tbl}
    ${(S.kt || []).map(k => `<div class="srh-kt">⚑ <b>Kontrol bekliyor:</b> ${calMetin(k)}</div>`).join('')}
   </div></details>`;
 }

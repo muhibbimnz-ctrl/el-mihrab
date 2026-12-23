@@ -13,7 +13,7 @@ const bugun=()=>{if(!D.g[gun()]){D.g[gun()]=1;yaz()}};
 const seri=()=>{let n=0,t=new Date();if(!D.g[gun(t)])t.setDate(t.getDate()-1);while(D.g[gun(t)]){n++;t.setDate(t.getDate()-1)}return n};
 const ts=m=>{const t=$('ts');t.textContent=m;t.classList.add('on');clearTimeout(ts.z);ts.z=setTimeout(()=>t.classList.remove('on'),2200)};
 const TUR={resmi:'Resmî müfredat',kurum:'Kurum müfredatı',sira:'Geleneksel sıra',taslak:'Taslak'},KISA={resmi:'Resmî',kurum:'Kurum',sira:'Geleneksel',taslak:'Taslak'};
-const CAL=window.MEDRESE_CAL||['emsile','bina','maksud','izzi','avamil','birgivi','izhar','zuruf','ajurrumiyye','katr','kafiye'],SIRA=Object.keys(ILIM),DERS=['kuran','amme','meal'];
+const CAL=window.MEDRESE_CAL||['emsile','bina','maksud','izzi','avamil','birgivi','izhar','zuruf','kavaid','ajurrumiyye','katr','kafiye'],SIRA=Object.keys(ILIM),DERS=['kuran','amme','meal'];
 M.forEach(m=>{if(m.ek){m.eki=m.s.length;m.s.push([m.ek,''])}});
 /* Basamak sayısı medreseye göre değişir; ek varsa son sekme "Ek kitaplar"dır */
 const yl=m=>m.s.map((x,i)=>i),sad=(m,n)=>m.eki===n-1?'Ek kitaplar':n+'. '+(m.brm||'sınıf'),yer1=(m,L)=>{const a=L.filter(n=>m.eki!==n-1);return [a.length&&a.join(', ')+'. '+(m.brm||'sınıf'),a.length<L.length&&'ek kitap'].filter(Boolean).join(', ')};

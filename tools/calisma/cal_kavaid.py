@@ -1,0 +1,47 @@
+"""Kavâidü'l-i‘râb çalışma kitabı (Nahiv.unite_ayetli düzeni; ek etkinlikler: mh = cümlenin mahalli, ed = edatın mânâsı). Yeni bâb hep SONA eklenir (banka anahtarı = ünite sırası).
+Çalıştır: export HAREKE=1; for n in 1 2 3 4 5; do python3 kisa.py kavaid$n.kisa serh_kavaid$n.txt; done; python3 serh.py kavaid serh_kavaid[1-9].txt
+          python3 kisa.py banka_kavaid.kisa banka_kavaid.txt && python3 cal_kavaid.py"""
+from ortak import yaz
+from cal_nahiv import Nahiv
+N = Nahiv('kavaid', 'Kavâid')
+R = lambda b, a, z: [f'{b}.{i}' for i in range(a, z + 1)]
+G1 = '1. Bâb: Cümle'
+BIR = [
+ ('Cümle ve kelâm', 'الجملة والكلام', R(1, 0, 1) + ['0.0'], G1, ['Bir sözün cümle mi, kelâm mı olduğunu söylemek', 'Şart cümlesinin niçin kelâm olmadığını açıklamak']),
+ ('İsim ve fiil cümlesi', 'الاسمية والفعلية', R(1, 2, 3), G1, ['Baştaki harfi atlayıp cümleyi adlandırmak', 'Nidâ ve iştigālde gizli fiili bulmak']),
+ ('Büyük ve küçük cümle', 'الكبرى والصغرى', R(1, 4, 6), G1, ['İç içe mübtedâları sondan başa çözmek', 'Haber cümlesinin bağını göstermek']),
+ ('Haber ve hâl olan cümle', 'الواقعة خبرا وحالا', R(2, 0, 1), G1, ['Haber cümlesinin mahallini bâbına göre vermek', 'Hâl cümlesinin sahibini ve bağını bulmak']),
+ ('Mef‘ûl ve muzâfun ileyh olan cümle', 'الواقعة مفعولا ومضافا إليه', R(2, 2, 3), G1, ['Mekûlü ve ta‘lîki tanımak', 'Cümleye muzâf olan zarfları bilmek']),
+ ('Şartın cevabı olan cümle', 'الواقعة جوابا لشرط جازم', R(2, 4, 6), G1, ['Cezmin fiilde mi cümlede mi olduğunu söylemek', 'Merfû‘ cevap hakkındaki iki görüşü açıklamak']),
+ ('Tâbi olan cümleler', 'التابعة لمفرد ولجملة', R(2, 7, 9), G1, ['Sıfat cümlesinin mahallini mevsûfa göre vermek', 'Vâvın çeşidine göre mahalli değiştirmek']),
+ ('İbtidâiyye cümlesi', 'الابتدائية', R(3, 0, 4), G1, ['Mânâya bakıp istînâfı tanımak', '«حَتَّى»dan sonraki cümle ihtilafını açıklamak']),
+ ('Sıla ve ara cümle', 'الصلة والمعترضة', R(3, 5, 7), G1, ['İsim ve harf mevsûlü ayırmak', 'Ara cümleyi çıkararak bulmak']),
+ ('Tefsîriyye cümlesi', 'التفسيرية', R(3, 8, 14), G1, ['Açıklayan cümleyi haberden ayırmak', 'Şelevbîn’in görüşünü uygulamak']),
+ ('Kasemin ve câzim olmayan şartın cevabı', 'جواب القسم والشرط غير الجازم', R(3, 15, 20), G1, ['Kasemin cevabını tanımak', 'Hangi şart cevabının mahalli olmadığını söylemek']),
+ ('Nekre ve ma‘rifeden sonra gelen cümle', 'الجمل بعد النكرات والمعارف', R(4, 0, 4), G1, ['Sıfat, hâl ve iki ihtimali ayırmak', 'Kâidenin şartlarını saymak']),
+]
+# (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
+KISIM = [
+ (BIR, '1. Bâb denemesi: cümle', 'اختبار باب الجملة', 'd', ['1.1', '2.3', '2.7', '3.6', '4.0', '4.3'], 'Her cümlenin mahallini karışık misallerde bulmak', 'Birinci Bâb’ın bütün meselelerinden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+]
+GIRIS = 'Kitap dört bâbdır: cümle ve mahalli, câr-mecrûr ve zarf, mu‘ribin muhtaç olduğu yirmi kelime, i‘râb ibareleri. Her bâbın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, cümlenin mahallini veya edatın mânâsını bulma, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle dönüştürme, kendi i‘râbınızı yazma ve metinden boşluk doldurma.'
+if __name__ == '__main__':
+    import irab
+    UN, PROG = [], []
+    OKU = ['Kavâid’de ilgili bölümü şerhiyle okuyun', '#/oku/kavaid']; TEK = [['Bugünün tekrarı', '#/tekrar'], ['Yanlışlarım', '#/yanlislar']]
+    for no, (L, ad, ar, ak, kz, hd, ac) in enumerate(KISIM):
+        ilk = len(UN)
+        for j, u in enumerate(L):
+            i = len(UN); UN.append(N.unite_ayetli(i, *u))
+            PROG.append({"ad": u[0], "is": [OKU, [f'Ünite {i + 1}: {u[0]}', f'#/calisma/kavaid/{i}']]})
+            if j % 4 == 3: PROG.append({"ad": "Tekrar", "is": TEK + [['Kavâid alıştırması', '#/oku/kavaid/alistirma']]})
+        D = N.deneme(kz, ac, '', ak, {str(k + 1) for k in range(ilk, len(UN))} if L else None)
+        D.update(ad=ad, ar=ar, grup='Deneme', hedef=[hd]); UN.append(D)
+        PROG.append({"ad": ad, "is": [[f'Ünite {len(UN)}: {ad}', f'#/calisma/kavaid/{len(UN) - 1}']]})
+    PROG.append({"ad": "Bitiriş", "is": [['Kavâid alıştırması: %80 üstü', '#/oku/kavaid/alistirma'], ['Zayıf ünitelere dönün', '#/kitap/kavaid']]})
+    L = [(f'ü{u + 1}.e{e}', E['irab']) for u, U in enumerate(UN) for e, E in enumerate(U['etkinlik']) if E.get('irab')]
+    uy, nq = irab.denetle(L); print(f'{len(UN)} ünite, {len(L)} cümle ({nq} Kur’an, {sum(1 for _, C in L if C.get("h"))} hadis) denetlendi; {len(uy)} uyarı', *uy, sep='\n  ')
+    print('mahal sorusu', sum(len(U['mh']) for U in N.BK.values()), '· edat sorusu', sum(len(U['ed']) for U in N.BK.values()))
+    for U in UN:
+        for E in U['etkinlik']: E.pop('irab', None)
+    yaz('kavaid', {"id": "kavaid", "baslik": "Kavâidü’l-i‘râb Çalışma Kitabı", "giris": GIRIS, "uniteler": UN, "program": PROG})

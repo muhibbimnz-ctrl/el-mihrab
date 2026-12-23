@@ -9,7 +9,7 @@ def banka(yol):
     for n, sat in enumerate(open(yol, encoding='utf8'), 1):
         s = sat.strip()
         if not s or s.startswith('#'): continue
-        if s.startswith('@@'): cur = B.setdefault(s[2:].strip(), {'ir': [], 'dn': [], 'dy': [], 'sh': []}); continue
+        if s.startswith('@@'): cur = B.setdefault(s[2:].strip(), {'ir': [], 'dn': [], 'dy': [], 'sh': [], 'mh': [], 'ed': []}); continue
         t, v = s.split(':', 1); v = v.strip()
         if t == 'ir':
             cur['ir'].append(irab.bas(v))
@@ -19,18 +19,22 @@ def banka(yol):
             cur['ir'][-1]['k'].append(p[:6])
         elif t == 'sh':
             p = [x.strip() for x in v.split('|')]; cur['sh'].append((irab.bas(p[0] + ' | ' + p[1]), p[2:]))
+        elif t in ('mh', 'ed'):   # [s:a] | parça | soru | doğru | yanlış … || açıklama   (mh: cümlenin mahalli, ed: edatın mânâsı)
+            v, _, ac = v.partition('||'); p = [x.strip() for x in v.split('|')]
+            if len(p) < 5: raise SystemExit(f'{yol}:{n}: {t}: en az 5 alan')
+            cur[t].append((irab.bas(f'{p[0]} | {p[1]}') if p[0] else irab.bas(p[1]), p[2], p[3:], ac.strip()))
         elif t == 'dn':
             p = [x.strip() for x in v.split('|')]; cur['dn'].append(p)
         elif t == 'dy':
             d = v[0] == '+'; p = [x.strip() for x in v[1:].split('|')]; cur['dy'].append((p[0], d, p[1] if len(p) > 1 else ''))
         else: raise SystemExit(f'{yol}:{n}: tanınmayan {t}')
     for k, U in B.items():
-        for C in U['ir'] + [x[0] for x in U['sh']]:
+        for C in U['ir'] + [x[0] for x in U['sh'] + U['mh'] + U['ed']]:
             if C.get('h'):
                 for u in irab.hadis(C, k): print('  ⚠', u)
             if C['q']: a, b = map(int, C['q'].split(':')); C['qa'] = f'{Q.SURE[a]} {a}/{b}'
     for k, U in B.items():
-        for C, _ in U['sh']:
+        for C, *_ in U['sh'] + [x for x in U['mh'] + U['ed'] if x[0]['q']]:
             for u in irab.kuran(C, f'{k} sh') + irab.hareke(C, f'{k} sh'): print('  ⚠', u)
     return B
 
@@ -117,10 +121,20 @@ def hatirla(refs, S_):
         S = S_(r); kd += S.get('kd', [])[:2]; ist += S.get('is', [])[:1]
         if not tb and S.get('tb'): tb = S['tb'][0]['t']
     E = {"tip": "bilgi", "baslik": "Hatırla", "p": [S_(refs[0])['k'][0], 'Her paragrafın ayrıntılı şerhi ve örneklerin tam i‘râbı kitapta paragrafın altındaki **Şerh** kutusundadır.'], "kaide": kd[:7], "istisna": ist[:3]}
+    ns = [n for r in refs for n in S_(r).get('ns', [])[:1]][:3]
+    if ns: E["p"] = E["p"] + ['**İ‘râb yaparken nasıl söylenir?** ' + ' · '.join(ns)]
     if tb: E["tablo"] = tb
     return E
 def serh_cumleleri(refs, kuran, S_):
     return [C for r in refs for C in S_(r).get('ir', []) if bool(C.get('q')) == kuran]
+def mahal(L, baslik, yon, rnd):
+    M = []
+    for C, so, k, ac in L:
+        o = k[:]; rnd.shuffle(o); kn = f' ({C["qa"]})' if C.get('qa') and C['qa'] != 'şâhid beyti' else ''
+        M.append({"s": f'«{C["c"]}»{kn} – {so}', "k": o, "d": o.index(k[0]), "a": f'Doğrusu: {k[0]}.' + (f' {ac}' if ac else '')})
+    return {"tip": "sec", "baslik": baslik, "yon": yon, "maddeler": M}
+MH = ('Cümlenin mahallini bulun', 'Önce cümlenin görevini bulun (haber, hâl, sıfat, sıla…); mahalli ona göre belli olur.')
+ED = ('Edat hangi mânâda?', 'Edatın girdiği kelimeye, i‘râba ve cümlenin mânâsına bakın.')
 def ARA(ad): return {"tip": "ara", "baslik": "Pekiştirme", "p": [f'Cümle i‘râbı (her kelimenin görevi, i‘râbı ve alâmeti), âmili bulma, doğru harekeyi seçme, âmil girince cümleyi dönüştürme, Kur’an’dan âyet i‘râbı ve {ad} metninden boşluk doldurma.']}
 
 
@@ -163,6 +177,8 @@ class Nahiv:
         def sec_(L, n, enaz=3):
             L = [C for C in L if enaz <= len(C['k']) <= 10]; return rnd.sample(L, min(n, len(L)))
         E = [hatirla(refs, self.S_), dy(B['dy'][:3])]
+        if B['mh']: E.append(mahal(B['mh'], *(MH if any('mahal' in x[1] for x in B['mh']) else ('Cümleyi tanıyın', 'İsnâda, baştaki kelimeye ve sözün tamam olup olmadığına bakın.')), rnd))
+        if B['ed']: E.append(mahal(B['ed'], *ED, rnd))
         E.append(ara('Âyetlerde nahiv', 'Önce âyetin hangi kâideye delil olduğunu bulun, sonra her kelimenin görevini, i‘râbını ve alâmetini seçin.'))
         E.append({"tip": "sec", "baslik": "Âyet hangi kâideye delildir?", "maddeler": []})
         for C, (d, *y) in B['sh']:
@@ -197,6 +213,9 @@ class Nahiv:
             E.append({"tip": "sec", "baslik": "Âyet hangi kâideye delildir?", "maddeler": []})
             for C, (d, *y) in B['sh']:
                 o = [d] + y; rnd.shuffle(o); E[-1]["maddeler"].append({"s": f'«{C["c"]}» ({C["qa"]})', "k": o, "d": o.index(d), "a": f'Doğrusu: {d}.'})
+        for t, b in (('mh', MH), ('ed', ED)):
+            hv = B[t] + [x for k, U in sorted(BK.items()) if k != ak for x in U[t]]
+            if hv: E.append(mahal(rnd.sample(hv, min(12, len(hv))), *b, rnd))
         tum = [C for k, U in BK.items() for C in U['ir'] if not C['q']]
         E.append(amil(rnd.sample(tum, min(20, len(tum))), rnd, 10)); E.append(hareke(rnd.sample(tum, min(30, len(tum))), rnd, 10))
         dn = B['dn'] + [rnd.choice(U['dn']) for k, U in sorted(BK.items()) if k != ak and U['dn']][:8]
