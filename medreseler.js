@@ -131,7 +131,7 @@ function okuSek(){const S=Object.keys(K).filter(k=>nerede[k]);ust('');
  $('ara').oninput=x=>{ara=x.target.value;ciz()};$('dal').onchange=x=>{dal=x.target.value;ciz()};$('ilm').onclick=x=>{const b=x.target.closest('button');if(b){ilim=b.dataset.i;ciz()}};q('[data-h]',b=>b.onclick=x=>{x.preventDefault();hepsi=+b.dataset.h;ciz()});ciz()}
 /* geniş şerhli kitap: altta tek düğme, adımları sırayla açar */
 const adimSon=(k,n,mod)=>{const i=ADIM.findIndex(x=>x[0]===mod);return i<4?[n,ADIM[i+1][0],ADIM[i+1][1]]:n<OKU[k]-1?[n+1,'o',(n+2)+'. ünite']:null};
-const adimCubugu=(k,n,mod)=>{const i=ADIM.findIndex(x=>x[0]===mod),z=adimSon(k,n,mod),g=i?`#${ADIM[i-1][0]}-${k}-${n}`:n?`#s-${k}-${n-1}`:'',t='oe'.includes(mod)||yapildi(k,n,mod);return `<div class="ab iki"><a class="${g?'':'bos'}" href="${g||'#'}" aria-label="Önceki adım">‹</a><button id="bt" class="${t?'ok':'gec'}">${!z?'Kitabı tamamla':(t?'Devam: ':'Geç: ')+z[2]+' ›'}</button></div>`};
+const adimCubugu=(k,n,mod)=>{const i=ADIM.findIndex(x=>x[0]===mod),z=adimSon(k,n,mod),g=i?`#${ADIM[i-1][0]}-${k}-${n}`:n?`#s-${k}-${n-1}`:'',t='oe'.includes(mod)||yapildi(k,n,mod);const u=mod==='o'&&n<OKU[k]-1;/* okurken iki yol: küçük düğme sıradaki adıma, büyük düğme sonraki üniteye */if(u)return `<div class="ab iki uc"><a class="${g?'':'bos'}" href="${g||'#'}" aria-label="Önceki adım">‹</a><button id="bt" class="kcd" aria-label="Devam: ${z[2]}">${z[2]} ›</button><button id="su" class="ok">Sonraki ünite ›</button></div>`;return `<div class="ab iki"><a class="${g?'':'bos'}" href="${g||'#'}" aria-label="Önceki adım">‹</a><button id="bt" class="${t?'ok':'gec'}">${!z?'Kitabı tamamla':(t?'Devam: ':'Geç: ')+z[2]+' ›'}</button></div>`};
 function adimIleri(k,n,mod){const z=adimSon(k,n,mod);if(mod==='o')(D.t[k]=D.t[k]||{})[n]=1;if(mod==='e')(D.ez[k]=D.ez[k]||{})[n]=1;bugun();
  if(!z){if(Object.keys(D.t[k]||{}).length===OKU[k]){D.d[k]=2;ts('Kitabı bitirdin, mübarek olsun!')}yaz();location.hash='k-'+k;return}yaz();location.hash=`${z[1]}-${k}-${z[0]}`}
 /* okuyucu simgeleri ve görünüm ayarı: D.rn zemin (boş = uygulamanın kendi ayarı) · D.vr düğme rengi · D.pt yazı boyu */
@@ -165,6 +165,7 @@ async function okuyucu(mod,k,n){if(!OKU[k])return kitap(k);n=Math.max(0,Math.min
  sagCiz(k,n);
  $('blm').onchange=x=>location.hash=`${mod}-${k}-${x.target.value}`;
  $('ayr').onclick=x=>{x.stopPropagation();ayarlar()};
+ if($('su'))$('su').onclick=()=>{(D.t[k]=D.t[k]||{})[n]=1;bugun();yaz();location.hash=`o-${k}-${n+1}`};
  $('bt').onclick=SERH[k]?()=>adimIleri(k,n,mod):()=>{const t=D.t[k]=D.t[k]||{};if(t[n]){delete t[n]}else{t[n]=1;bugun();if(Object.keys(t).length===A.length){D.d[k]=2;ts('Kitabı bitirdin, mübarek olsun!')}else if(n<A.length-1){yaz();location.hash=`${mod}-${k}-${n+1}`;return}}yaz();$('bt').textContent=t[n]?'✓ Bölüm okundu':'Bu bölümü bitirdim';$('bt').classList.toggle('tm',!!t[n]);solCiz()};
  const metin=ek=>`<article class="mt ar" lang="${dil(k)}" style="--pt:${D.pt}px"><h2>${e(A[n][0])}</h2>${bicim(p)}</article>${ek||''}`;
  if(SERH[k]&&mod!=='e'){let Z;try{Z=await al('../serh/'+k)}catch(x){Z=null}if(location.hash!==h0)return;if(Z){if(mod==='o')sagCiz(k,n,Z[n]);mod==='o'?serhCiz(k,n,p,Z[n]):mod==='w'?kartlar(k,n,Z[n]):mod==='a'?alistir(k,n,Z):serhSina(k,n,Z[n]);return}}
