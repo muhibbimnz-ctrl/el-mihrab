@@ -1,0 +1,233 @@
+# ÂCURRÛMİYYE ÇALIŞMA KİTABI — cümle bankası (elle i‘râb). Açılışı: python3 kisa.py banka_acur.kisa banka_ajurrumiyye.txt
+
+@@ 1
+ir: الصَّبْرُ جَمِيلٌ
+i: الصَّبْرُ MU
+i: جَمِيلٌ H
+ir: كَتَبَ التِّلْمِيذُ الدَّرْسَ
+i: كَتَبَ M
+i: التِّلْمِيذُ F
+i: الدَّرْسَ MB
+ir: 1:2 | ﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ﴾
+i: الْحَمْدُ MU
+i: لِ HC #Câr-mecrûr haber.
+i: لَّهِ C
+i: رَبِّ SC
+i: الْعَالَمِينَ I:yâ
+dn: «قَامَتْ» kelimesini fiil yapan alâmet hangisidir? | sâkin te’nîs tâ’sı | tenvîn | elif-lâm
+dn: Hangisi kelâmdır? | قَامَ زَيْدٌ | إِنْ قَامَ زَيْدٌ | غُلَامُ زَيْدٍ
+dn: «سَوْفَ» hangi kelimenin başına gelir? | يَكْتُبُ | كَتَبَ | كِتَابٌ
+dy: + Tenvîn yalnız isimde bulunur. |
+dy: - «قُمْ» tek kelime olduğu için kelâm sayılmaz. | İçinde müstetir «أَنْتَ» vardır; kelâmdır.
+dy: + «قَدْ» hem mâzîye hem muzâriye girer. |
+dy: - Yemin harfleri cer etmez. | «وَاللَّهِ»de olduğu gibi cer ederler.
+dy: + “Hafz” ile “cer” aynı şeydir; biri Kûfe, öbürü Basra terimidir. |
+dy: - Harfin alâmeti sonunun sâkin olmasıdır. | Harfin alâmeti, isim ve fiil alâmetlerini kabul etmemesidir.
+
+@@ 2
+ir: زَارَ الْقَاضِي الْمَرِيضَ
+i: زَارَ M
+i: الْقَاضِي F:takdîrî_damme #Yâ üzerinde damme ağırdır (sıkal).
+i: الْمَرِيضَ MB
+ir: قَرَأَ مُوسَى الْكِتَابَ
+i: قَرَأَ M
+i: مُوسَى F:takdîrî_damme #Elif hareke kabul etmez (taazzür).
+i: الْكِتَابَ MB
+ir: 108:1 | ﴿إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ﴾
+i: إِنَّ X=inne
+i: ا =inne’nin_ismi/mebnî,_mahallen_mansûb @إِنَّ #Aslı «إِنَّنَا»; zamir «نَا»dır.
+i: أَعْطَيْ M
+i: نَا FZ
+i: كَ B1Z
+i: الْكَوْثَرَ B2
+dn: «جَاءَ الْقَاضِي» – «رَأَيْتُ» gelince: | رَأَيْتُ الْقَاضِيَ | رَأَيْتُ الْقَاضِي | رَأَيْتُ الْقَاضِيُ
+dn: «زَيْدٌ» – «مَرَرْتُ بِ» gelince: | مَرَرْتُ بِزَيْدٍ | مَرَرْتُ بِزَيْدًا | مَرَرْتُ بِزَيْدٌ
+dn: Hangisi mümkün değildir? | muzârinin mecrûr olması | muzârinin mansûb olması | ismin mecrûr olması
+dy: + İ‘râb kelimenin sonundadır; başı ve ortası i‘râbla değişmez. |
+dy: - «الْفَتَى» mebnî olduğu için sonu değişmez. | Mu‘rebdir; i‘râbı takdîrîdir.
+dy: + Cezm yalnız fiilde bulunur. |
+dy: - Ref‘ yalnız isme mahsustur. | Muzâri de merfû‘ olur.
+dy: + «غُلَامِي»de hareke münâsebet sebebiyle takdîrîdir. |
+dy: - «الْقَاضِي» nasb hâlinde de takdîrî i‘râb alır. | Fetha hafiftir, açıkça okunur: «الْقَاضِيَ».
+
+@@ 3
+ir: حَضَرَ أَخُوكَ
+i: حَضَرَ M
+i: أَخُو F:vâv
+i: كَ IZ
+ir: الْمُسْلِمَاتُ صَائِمَاتٌ
+i: الْمُسْلِمَاتُ MU
+i: صَائِمَاتٌ H
+ir: يَلْعَبُ الْوَلَدَانِ
+i: يَلْعَبُ Z
+i: الْوَلَدَانِ F:elif
+ir: 2:5 | ﴿وَأُولَئِكَ هُمُ الْمُفْلِحُونَ﴾
+i: وَ A
+i: أُولَئِكَ MUZ
+i: هُمُ =zamîr-i_fasl/mebnî #İkinci mübtedâ da sayılabilir.
+i: الْمُفْلِحُونَ H:vâv
+dn: «الْمُؤْمِنُ صَادِقٌ» cümlesinin cemisi: | الْمُؤْمِنُونَ صَادِقُونَ | الْمُؤْمِنِينَ صَادِقِينَ | الْمُؤْمِنُونَ صَادِقِينَ
+dn: «الطَّالِبُ مُجْتَهِدٌ» cümlesinin tesniyesi: | الطَّالِبَانِ مُجْتَهِدَانِ | الطَّالِبَيْنِ مُجْتَهِدَيْنِ | الطَّالِبَانِ مُجْتَهِدَيْنِ
+dn: «أَنْتَ تَكْتُبُ» – muhâtab kadın olursa: | أَنْتِ تَكْتُبِينَ | أَنْتِ تَكْتُبُونَ | أَنْتِ تَكْتُبُ
+dy: + Tesniyede ref‘ alâmeti eliftir. |
+dy: - «يَكْتُبَانِ»de elif ref‘ alâmetidir. | Elif fâildir; alâmet nûnun sübûtudur.
+dy: + Esmâ-i hamse muzâf olmayınca hareke ile i‘râb edilir. |
+dy: - «هَذَا أَبِي»de alâmet vâvdır. | Mütekellim yâ’sına muzâf olduğundan damme takdîrîdir.
+dy: + Cem‘-i mükesserin ref‘ alâmeti dammedir. |
+dy: - «يَكْتُبْنَ» nûnun sübûtuyla merfû‘dur. | Nisâ nûnu bitişince fiil mebnî olur.
+
+@@ 4
+ir: أَكْرَمْتُ أَخَاكَ
+i: أَكْرَمْ M
+i: تُ FZ
+i: أَخَا MB:elif
+i: كَ IZ
+ir: لَنْ يَنْجَحَ الْكَسُولُ
+i: لَنْ X=nasb
+i: يَنْجَحَ ZN
+i: الْكَسُولُ F
+ir: قَرَأْتُ الْمَقَالَاتِ
+i: قَرَأْ M
+i: تُ FZ
+i: الْمَقَالَاتِ MB:kesra_(cem‘-i_müennes_sâlim)
+ir: 110:2 | ﴿وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا﴾
+i: وَ A
+i: رَأَيْ M
+i: تَ FZ
+i: النَّاسَ MB
+i: يَدْخُلُونَ Z:nûnun_sübûtu #Fâili vâv; cümle hâldir.
+i: فِي HC
+i: دِينِ C
+i: اللَّهِ I
+i: أَفْوَاجًا HN @يَدْخُلُونَ
+dn: «جَاءَتِ الطَّالِبَاتُ» – «رَأَيْتُ» gelince: | رَأَيْتُ الطَّالِبَاتِ | رَأَيْتُ الطَّالِبَاتَ | رَأَيْتُ الطَّالِبَاتُ
+dn: «تَكْتُبُونَ» – «لَنْ» gelince: | لَنْ تَكْتُبُوا | لَنْ تَكْتُبُونَ | لَنْ تَكْتُبَ
+dn: «حَضَرَ أَبُوكَ» – «رَأَيْتُ» gelince: | رَأَيْتُ أَبَاكَ | رَأَيْتُ أَبُوكَ | رَأَيْتُ أَبِيكَ
+dy: + Nasbın beş alâmeti vardır. |
+dy: - Cem‘-i müennes sâlim fetha ile mansûb olur. | Kesra ile mansûb olur.
+dy: + Tesniyede yâ’dan önceki harf fethalıdır. |
+dy: - Nûnun hazfi yalnız cezm alâmetidir. | Ef‘âl-i hamsede nasb alâmeti de odur.
+dy: + «تَكْتُبُوا»daki elif okunmaz; elif-i fârikadır. |
+dy: - «لَنْ يَخْشَى» fiilinde fetha açıkça okunur. | Elif hareke kabul etmez; fetha takdîrîdir.
+
+@@ 5
+ir: سَلَّمْتُ عَلَى أَبِيكَ
+i: سَلَّمْ M
+i: تُ FZ
+i: عَلَى HC
+i: أَبِي C:yâ
+i: كَ IZ
+ir: سَافَرَ زَيْدٌ إِلَى مَكَّةَ
+i: سَافَرَ M
+i: زَيْدٌ F
+i: إِلَى HC
+i: مَكَّةَ C:fetha_(gayr-i_munsarif)
+ir: لَمْ يَدْعُ الْمَظْلُومُ
+i: لَمْ X=cezm
+i: يَدْعُ ZJ:harf-i_illetin_hazfi #Aslı «يَدْعُو».
+i: الْمَظْلُومُ F
+ir: 105:1 | ﴿أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ﴾
+i: أَ X=soru
+i: لَمْ X=cezm
+i: تَرَ ZJ:harf-i_illetin_hazfi #Aslı «تَرَى»; fâili müstetir.
+i: كَيْفَ =hâl_(istifhâm_ismi)/mebnî,_mahallen_mansûb @فَعَلَ
+i: فَعَلَ M
+i: رَبُّ F
+i: كَ IZ
+dn: «يَرْمِي» – «لَمْ» gelince: | لَمْ يَرْمِ | لَمْ يَرْمِي | لَمْ يَرْمْ
+dn: «مَسَاجِدُ» – «فِي» gelince (elif-lâmsız): | فِي مَسَاجِدَ | فِي مَسَاجِدٍ | فِي مَسَاجِدُ
+dn: «الْمَسَاجِدُ» – «فِي» gelince: | فِي الْمَسَاجِدِ | فِي الْمَسَاجِدَ | فِي الْمَسَاجِدُ
+dy: + Cerrin üç alâmeti vardır: kesra, yâ, fetha. |
+dy: - Gayr-i munsarif isim elif-lâm alsa da fetha ile mecrûr olur. | Elif-lâm alınca kesraya döner.
+dy: + «لَمْ يَخْشَ»de alâmet elifin hazfidir. |
+dy: - «نُوحٍ» yabancı isim olduğu için gayr-i munsariftir. | Üç harfli ve ortası sâkin olduğundan munsariftir.
+dy: + Sükûn, sonu sahîh muzâride cezm alâmetidir. |
+dy: - «لَمْ يَكُنِ اللَّهُ»de cezm alâmeti kesradır. | Alâmet sükûndur; kesra sâkinlerin birleşmesinden doğmuştur.
+
+@@ 6
+ir: الْمُهَنْدِسُونَ يَعْمَلُونَ
+i: الْمُهَنْدِسُونَ MU:vâv
+i: يَعْمَلُونَ Z:nûnun_sübûtu #Fâili vâv; cümle haberdir.
+ir: اشْتَرَيْتُ كِتَابَيْنِ
+i: اشْتَرَيْ M
+i: تُ FZ
+i: كِتَابَيْنِ MB:yâ
+ir: أَخُوكَ ذُو عِلْمٍ
+i: أَخُو MU:vâv
+i: كَ IZ
+i: ذُو H:vâv
+i: عِلْمٍ I
+ir: 90:8 | ﴿أَلَمْ نَجْعَلْ لَهُ عَيْنَيْنِ﴾
+i: أَ X=soru
+i: لَمْ X=cezm
+i: نَجْعَلْ ZJ #Fâili müstetir «نَحْنُ».
+i: لَ HC
+i: هُ CZ
+i: عَيْنَيْنِ MB:yâ
+dn: Üç hâli üç ayrı harfle gelen hangisidir? | esmâ-i hamse | tesniye | cem‘-i müzekker sâlim
+dn: «هَذَانِ كِتَابَانِ لِزَيْدٍ» – izâfetle: | كِتَابَا زَيْدٍ | كِتَابَانِ زَيْدٍ | كِتَابَيْنِ زَيْدٍ
+dn: «الْمُعَلِّمُونَ» – «مَرَرْتُ بِ» gelince: | مَرَرْتُ بِالْمُعَلِّمِينَ | مَرَرْتُ بِالْمُعَلِّمُونَ | مَرَرْتُ بِالْمُعَلِّمَيْنِ
+dy: + Mu‘reb kelimeler sekiz çeşittir. |
+dy: - Harfle i‘râb asıl, hareke ile i‘râb fer‘dir. | Asıl olan harekedir.
+dy: + Asıldan üç şey ayrılır: müennes cemi, gayr-i munsarif, mu‘tel muzâri. |
+dy: - Ef‘âl-i hamse beş belirli fiildir. | Beş kalıptır; her fiil bu kalıplara girer.
+dy: + «لَنْ تَفْعَلُوا» ile «لَمْ تَفْعَلُوا»nun şekli aynı, i‘râbı farklıdır. |
+dy: - Cem‘-i müzekker sâlimin nasbı elif iledir. | Nasbı yâ iledir.
+
+@@ 7
+ir: نَذْهَبُ إِلَى الْمَسْجِدِ
+i: نَذْهَبُ Z #Fâili müstetir «نَحْنُ».
+i: إِلَى HC
+i: الْمَسْجِدِ C
+ir: جِئْتُ لِأَتَعَلَّمَ
+i: جِئْ M
+i: تُ FZ
+i: لِ =lâm-ı_key/mebnî
+i: أَتَعَلَّمَ ZN @لِ #Basra’ya göre âmil gizli «أَنْ»dir.
+ir: احْفَظِ الْقُرْآنَ
+i: احْفَظِ E:sükûn_üzere #Kesra, sâkinlerin birleşmesindendir; fâili müstetir «أَنْتَ».
+i: الْقُرْآنَ MB
+ir: 17:37 | ﴿إِنَّكَ لَنْ تَخْرِقَ الْأَرْضَ﴾
+i: إِنَّ X=inne
+i: كَ =inne’nin_ismi/mebnî,_mahallen_mansûb @إِنَّ
+i: لَنْ X=nasb
+i: تَخْرِقَ ZN #Fâili müstetir; cümle inne’nin haberi.
+i: الْأَرْضَ MB
+dn: «يَكْتُبُ» – «أَنْ» gelince: | أَنْ يَكْتُبَ | أَنْ يَكْتُبُ | أَنْ يَكْتُبْ
+dn: «مَا كَانَ زَيْدٌ …» cümlesini lâm-ı cuhûd ile tamamlayın: | لِيَكْذِبَ | لِيَكْذِبُ | لِيَكْذِبْ
+dn: «تَدْعُو» fiilinin emri: | ادْعُ | ادْعُو | ادْعَ
+dy: + Muzâraat harfleri «أَنَيْتُ» sözünde toplanır. |
+dy: - «نَصَرَ» nûn ile başladığı için muzâridir. | Nûn aslîdir; fiil mâzîdir.
+dy: + Basralılara göre emir mebnîdir. |
+dy: - Basra’ya göre on edatın hepsi kendisi nasbeder. | Dördü kendisi, ötekiler gizli «أَنْ» ile nasbeder.
+dy: + Lâm-ı cuhûd menfî «كَانَ»den sonra gelir. |
+dy: - «لَنْ» geçmişi nefyeder. | Geleceği nefyeder.
+
+@@ 8
+ir: لَا تُهْمِلْ دَرْسَكَ
+i: لَا X=nehiy
+i: تُهْمِلْ ZJ #Fâili müstetir «أَنْتَ».
+i: دَرْسَ MB
+i: كَ IZ
+ir: مَنْ يَزْرَعْ يَحْصُدْ
+i: مَنْ MUZ #Şart ismi.
+i: يَزْرَعْ =şart_fiili_(muzâri‘)/meczûm:sükûn @مَنْ
+i: يَحْصُدْ =cevâb_fiili_(muzâri‘)/meczûm:sükûn @مَنْ
+ir: 99:7 | ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ﴾
+i: فَ A
+i: مَنْ MUZ #Şart ismi.
+i: يَعْمَلْ =şart_fiili_(muzâri‘)/meczûm:sükûn @مَنْ
+i: مِثْقَالَ MB @يَعْمَلْ
+i: ذَرَّةٍ I
+i: خَيْرًا =temyîz/mansûb:fetha @مِثْقَالَ
+i: يَرَ =cevâb_fiili_(muzâri‘)/meczûm:harf-i_illetin_hazfi @مَنْ #Aslı «يَرَى».
+i: هُ MBZ @يَرَ
+dn: «إِنْ تَدْرُسُ تَنْجَحُ» sözünün doğrusu: | إِنْ تَدْرُسْ تَنْجَحْ | إِنْ تَدْرُسَ تَنْجَحَ | إِنْ تَدْرُسْ تَنْجَحُ
+dn: «يَكْذِبُ» – nehiy «لَا»sı gelince: | لَا يَكْذِبْ | لَا يَكْذِبَ | لَا يَكْذِبُ
+dn: Cevabı emir olan şart cümlesi hangi harfi ister? | fâ | vâv | lâm
+dy: + Şart edatları iki fiil cezmeder. |
+dy: - «إِذَا» nesirde de cezmeder. | Yalnız şiirde cezmeder.
+dy: + «أَلَمْ», istifhâm hemzesi almış «لَمْ»dir. |
+dy: - Nefiy «لَا»sı muzâriyi cezmeder. | Amel etmez; cezmeden nehiy ve duâ «لَا»sıdır.
+dy: + «لَمَّا» nefyi konuşma anına kadar uzatır. |
+dy: - «مَنْ» şart edatı harftir. | İsimdir; harf olan «إِنْ» ve «إِذْمَا»dır.
