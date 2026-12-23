@@ -133,7 +133,7 @@ def birlestir(k,ayrinti=False,fark=False):
     AL={**{w:'sükûn üzere' for w in('مِنَ','مِنِ','عَنِ','أَنِ','أَوِ','أَمِ','قَدِ','هَلِ','بَلِ','لَكِنِ')},'إِنِّ':'feth üzere'}
     def alamet(v):
         if isinstance(v,dict):
-            if v.get('k') in AL and isinstance(v.get('alan'),list):
+            if isinstance(v.get('alan'),list) and v.get('k') in AL:
                 for y in v['alan']:
                     e_=y[1][y[2]];d_=AL[v['k']]
                     if y[0]=='Alâmeti' and e_ in('feth üzere','kesr üzere') and e_!=d_:
