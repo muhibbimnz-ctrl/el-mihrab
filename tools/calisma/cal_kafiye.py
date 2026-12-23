@@ -6,9 +6,10 @@ from cal_nahiv import Nahiv
 N = Nahiv('kafiye', 'Kâfiye')
 R = lambda b, a, z: [f'{b}.{i}' for i in range(a, z + 1)]
 G = ['Mukaddime', 'Gayr-i munsarif', 'Fâil bahisleri', 'Mübtedâ ve haber', 'Merfûâtın kalanı']
+B = ['Zamir ve işaret', 'Mevsûl, ism-i fiil, zarf']
 T = ['Mecrûrât', 'Tâbiler']
 M = ['Mef‘ûller', 'Zarf, leh, maah', 'Hâl ve temyîz', 'İstisnâ', 'Mansûbâtın kalanı']
-GIRIS = 'Üç kısım hazır: merfûât (1–15. üniteler), mansûbât (17–30) ve mecrûrât ile tâbiler (32–38); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
+GIRIS = 'Dört kısım hazır: merfûât (1–15. üniteler), mansûbât (17–30), mecrûrât ile tâbiler (32–38) ve mebnî isimler (40–46); her kısmın sonunda deneme vardır. Her ünitede sıra şöyledir: kâideyi hatırlama, âyetin hangi kâideye delil olduğunu bulma, âyet ve hadis i‘râbı, cümle ve dönüştürme, seçeneksiz kendi i‘râbınız ve metinden boşluk doldurma.'
 BIR = [
  ('Kelime ve kelâm', 'الكلمة والكلام', R(0, 0, 3), G[0], ['Tarifin her kaydının neyi çıkardığını söylemek', 'Kelâmı altı ihtimalden ayırmak']),
  ('İsim ve mu‘reb', 'الاسم والمعرب', R(0, 4, 5), G[0], ['İsmin beş hâssasını bilmek', 'Mu‘rebin tarifi ile hükmünü ayırmak']),
@@ -53,11 +54,22 @@ UC = [
  ('Te’kîd', 'التأكيد', R(22, 0, 3), T[1], ['Nisbet ve şümûl te’kîdini ayırmak', 'Zamiri «نَفْس» ile doğru te’kîd etmek']),
  ('Bedel ve atf-ı beyân', 'البدل وعطف البيان', R(23, 0, 2), T[1], ['Dört bedeli tanımak', 'Bedel ile atf-ı beyânı lafızda ayırmak']),
 ]
+# 4. kısım: mebnî isimler
+DORT = [
+ ('Mebnî ve zamirin nev‘ileri', 'المبني والمضمر', ['24.0'] + R(25, 0, 2), B[0], ['Binâ sebeplerini saymak', 'Zamirin beş nev‘ini ve gizlendiği yerleri bilmek']),
+ ('Munfasıl zamir ve nûn-ı vikâye', 'المنفصل ونون الوقاية', R(25, 3, 4) + ['26.0'], B[0], ['Munfasılın altı yerini saymak', 'Nûnun gerekli, câiz ve tercihli olduğu yerleri ayırmak']),
+ ('Fasl, zamîr-i şe’n ve ism-i işaret', 'الفصل والشأن والإشارة', R(26, 1, 2) + R(27, 0, 1), B[0], ['Faslı mübtedâ olan zamirden ayırmak', 'İşaret edileni ve muhâtabı birlikte göstermek']),
+ ('Mevsûl', 'الموصول', R(27, 2, 4), B[1], ['Sıla ve âidi bulmak', '«الَّذِي» ile haber verme alıştırmasını yapmak']),
+ ('İsm-i fiil, sesler, mürekkebler', 'أسماء الأفعال والمركبات', R(28, 0, 2), B[1], ['«فَعَالِ»nin dört kullanışını ayırmak', '«خَمْسَةَ عَشَرَ» ile «بَعْلَبَكَّ»yi karşılaştırmak']),
+ ('«كَمْ» ve kinayeler', 'كم والكنايات', R(29, 0, 1), B[1], ['İki «كَمْ»i ayırmak', '«كَمْ»in mahallini üç soruyla bulmak']),
+ ('Mebnî zarflar', 'الظروف المبنية', R(29, 2, 4), B[1], ['«قَبْلُ» ve «بَعْدُ»nün hâllerini bilmek', '«مُذْ», «قَطُّ», «عَوْضُ»yu yerinde kullanmak']),
+]
 # (üniteler, deneme adı, Arapçası, bankadaki anahtarı, boşluk paragrafları, hedef, açıklama)
 KISIM = [
  (BIR, '1. kısım denemesi: merfûât', 'اختبار المرفوعات', 'd', ['0.1', '1.4', '2.9', '3.2', '6.0', '6.6'], 'Merfûâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mukaddimeden merfûâtın sonuna kadar bütün bahislerden karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (IKI, '2. kısım denemesi: mansûbât', 'اختبار المنصوبات', 'd2', ['8.0', '10.1', '12.0', '14.0', '15.0', '16.1', '17.3'], 'Mansûbâtı karışık cümlelerde tanımak ve i‘râb etmek', 'Mef‘ûl-i mutlaktan «مَا» haberine kadar bütün mansûbâttan karışık âyet, hadis ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
  (UC, '3. kısım denemesi: mecrûrât ve tâbiler', 'اختبار المجرورات والتوابع', 'd3', ['18.1', '18.3', '20.2', '21.1', '22.1', '23.0'], 'İzâfeti ve beş tâbiyi karışık cümlelerde tanımak ve i‘râb etmek', 'Mecrûrât ve beş tâbiden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
+ (DORT, '4. kısım denemesi: mebnî isimler', 'اختبار المبنيات', 'd4', ['24.0', '25.3', '26.1', '27.2', '28.2', '29.2'], 'Mebnî isimleri tanımak ve mahallini söylemek', 'Sekiz mebnî çeşidinden karışık âyet ve cümleler. Kitaba bakmadan çözün; her etkinlikte hedef %80.'),
 ]
 if __name__ == '__main__':
     import irab

@@ -32,6 +32,13 @@ HARF = {'tahkik': 'tahkik harfi', 'soru': 'istifhâm harfi', 'cezm': 'cezm harfi
 def ses(w):
     s = w[-2:] if w[-1] == 'ّ' else w[-1:]
     return 'damm üzere' if 'ُ' in s else 'feth üzere' if 'َ' in s else 'kesr üzere' if 'ِ' in s else 'sükûn üzere'
+def mazi(w):
+    """mâzînin binâ alâmeti: bitişik merfû‘ zamirle sükûn, vâvla damm, diğerlerinde feth"""
+    if re.search(r'(ْ|تّ)(تُ|تَ|تِ|تُمْ|تُمُ|تُمَا|تُنَّ|نَا|نَ|ُ|َ)$', w): return 'sükûn üzere'
+    if re.search(r'وْ?ا?$', w): return 'damm üzere'
+    if re.search(r'َ(تْ|تِ|تَا)$', w): return 'feth üzere'
+    if re.search(r'َ[اى]$', w): return 'mukadder feth üzere'
+    return ses(w)
 def ac(s, D):
     m = re.match(r'(\S+) (\S+?)(?::(\S+))?(?: @(\S+))?(?: #(.*))?$', s)
     if not m: raise SystemExit('anlaşılmadı: ' + s)
@@ -40,7 +47,7 @@ def ac(s, D):
         g, i = k[1:].replace('_', ' ').split('/'); am = am or '—'; al = al or ses(w)
     elif k.startswith('X='): g, i = HARF[k[2:]], 'mebnî'; al = al or ses(w); am = '—'
     else:
-        g, i, a0, a = KOD[k]; al = al or a0 or ses(w)
+        g, i, a0, a = KOD[k]; al = al or a0 or (mazi(w) if k in ('M', 'MM', 'NK', 'SFM', 'CFM') else ses(w))
         am = am or {'V': D.get('V', '?'), 'C': D.get('C', '?'), 'P': D.get('P', '?'), 'H': D.get('H', '?'), 'N': D.get('N', 'إِنَّ')}.get(a, a)
     if am == '?': raise SystemExit('âmil yok: ' + s)
     if k in ('M', 'MM', 'E', 'Z', 'ZN', 'ZJ', 'ZJM', 'ZM', 'NK', 'ZS', 'SF', 'CF', 'SFM', 'CFM', 'IF', 'NKZ', 'NKJ', 'NKN', 'NKE'): D['V'] = w
