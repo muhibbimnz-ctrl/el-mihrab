@@ -46,3 +46,9 @@ s: soru | doğru | yanlış | yanlış | yanlış || kısa izah   ← her bölü
 
 ## Bitince
 Derleyici hatasız geçmeli. Yazdığın dosyaları bir kere baştan sona okuyup tercüme, hareke ve şıkları kontrol et; yanlışları düzelt. Sonra tek paragraflık rapor ver: bölüm, öbek, âyet, hadis, temrin, soru, şerh kelimesi sayıları; kaynaktan ayrıldığın yerler; emin olamadığın için bıraktığın veya bir hocanın bakmasını istediğin noktalar.
+
+## İki kontrol şartı
+1. **Yazan kontrolü:** kendi kitabını baştan sona okur, düzeltir.
+2. **Hoca gözü:** kitabı yazmamış ayrı bir çalışan satır satır okur: hareke, tercüme, hüküm, delil, nisbet, soru şıkları, imlâ, tekrar. Her yanlışı kaynağıyla yazar; düzeltilen yere bir daha bakılır.
+
+Satır satır okunmamış kitaba “bitti” denmez. Fıkıh hükmü, sarf kaidesi, kişi ve kitap nisbeti ezberden yazılmaz; güvenilir kaynaktan doğrulanır.
