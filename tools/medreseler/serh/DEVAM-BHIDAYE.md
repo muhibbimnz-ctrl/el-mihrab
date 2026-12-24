@@ -26,3 +26,10 @@
 - “Hidâyeti artmayan” (Irâkī s. 72). · “En şiddetli azap” (Irâkī s. 8). · Taş hazırlama hadisi (M s. 46 n. 55).
 - Boyun meshi hadisi (Irâkī s. 158). · “Kim abdestinde Allah’ı anarsa” (Irâkī s. 159). · Velhân hadisi (Irâkī s. 905). · “Yetmiş namaz” ihtilaflı (Irâkī s. 156). · Güneş suyu hadisi (M s. 71 n. 85).
 - Deve sağımı kadar itikâf (M s. 93 n. 116). · Hz. Fâtıma ve Âişe duaları sahih sayılmıştır (Irâkī s. 373).
+
+## Kaldığım yer (24 Aralık 2026)
+- Yazılan: 21 ünite, metnin ilk 3.720 kelimesi (toplam 14.211). Sıradaki metin: “فإذا طلعت الشمس وارتفعت قدر رمح” (M s. 119).
+- **İkinci okuma hiçbir dosyada yapılmadı.** kayit.py, PDF, X görseli, dene.py ve node --check de yapılmadı; kitap bitince.
+- Bölümlemesi bozuk yerler henüz işlenmedi: oruç/namaz arasındaki “والجمعة” kırığı (bhidaye5), dilin “السادس” başlığı (bhidaye7), haset ve riyâ parçaları (bhidaye8). İlk düzeltme: “آداب الخروج إلى المسجد” ayrı ünite yapıldı.
+- hd: satırında ء taşıyan ؤ ve ئ harfli kelime seçme; veride sade yazılı, bulunmaz. Arama: `kaynak/hadis-ara.py`.
+- Kullanıcı Şâmile dışı bir kaynak istemedi; hadis derecesinde önce Irâkī (21550), yoksa Merâkı’l-ubûdiyye nâşirinin dipnotu verilir ve “nâşirin dipnotu” diye yazılır.
