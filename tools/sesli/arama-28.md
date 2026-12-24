@@ -1123,6 +1123,15 @@ Biçim: toplam kayıt / ders olmayan ve kitaplıkta bulunmayan. İkinci sayı yo
 | حمد الدريهم | 38 |
 | فيصل الحليبي | 14 |
 
-## Durum
+## Sonuç
 
-Arama bitti; adaylar konuşma tanımayla dinleniyor. Hiçbir kitap eklenmedi, liste kullanıcı onayı bekliyor. Kabul, ret ve şüpheli listeleri dinleme bitince buraya yazılacak.
+48 eser eklendi, Minhâcü't-Tâlibîn tam kayıtla değişti, el-Maksûd'un adı düzeltildi. Ayrıntı ve alınmayanlar README'de, "28. tur" notunda.
+
+Dinleme: her eserin başı, uzunların ortası konuşma tanımayla denetlendi. Bütün bölümler dinlenmedi. İstizkâr, Tabakāt gibi uzun kitaplarda aralarda kısa sözler olabilir.
+
+## Bakılmayan ya da yarım kalan adaylar
+
+- `lamiyyat_ul_mansookh` (düz okuma; müellifi bulunamadı), `mathrat` (Matharatü'l-Kulûb), `20260623_20260623_1937` (el-Muharrer; ortası denetlenemedi), `20260619_20260619_1702` (Hameviyye; ortası denetlenemedi, metin Fetâvâ 5. ciltte var)
+- `6_20260701_20260701_2025` (İbn Mübârek, er-Rekāik; bir kısmı `islami-540_202604` içinde var), `04_20260701` (Fezâilü's-Sahâbe)
+- `20240111_20240111_1720trytyty`, `20250603_20250603_1939`, `islami-453_202507` (nazımlar), `Koutoub_masmou3a`
+- Farsça: `luxurylibraryOmarPS` (Hayyâm), `chand786_xtra_20190123` (Pendnâme; ses 403 verdi)
