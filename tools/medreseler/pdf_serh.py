@@ -67,6 +67,7 @@ for i,z in enumerate(Z):
         if o.get('or'):h.append('<div class="q"><b class="h">Kur’an’dan</b>'+''.join(f'<div class="m"><span class="ar">{x[1]}</span><small>{SURE[int(x[0].split(":")[0])]} {x[0].replace(":","/")}{" · "+yz(x[2]) if x[2] not in("","-") else ""}</small></div>' for x in o['or'])+'</div>')
         if o.get('hd'):h.append('<div class="q"><b class="h">Hadisten</b>'+''.join(f'<div class="m"><span class="ar">{x[2]}</span><small>{HD.get(x[0],x[0])} {x[1]} · {yz(x[3])}</small></div>' for x in o['hd'])+'</div>')
         for t in o.get('tb',[]):h.append(f'<div class="q"><b class="h">{yz(t["b"])}</b>'+tab(t['t'])+'</div>')
+        if o.get('ky'):h.append('<div class="q"><b class="h">Kaynak</b>'+''.join(f'<p class="not"><b>{e(x[0])}</b>{": "+yz(x[1]) if x[1] else ""}</p>' for x in o['ky'])+'</div>')
         h.append(kut('Hocaya sor',o.get('kt',[]))+'</div>')
     h+=[orn(x) for x in z.get('om',[])]
     if z['oz']:h.append('<h3>Bölümün özeti</h3><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['oz'])+'</ul>')
