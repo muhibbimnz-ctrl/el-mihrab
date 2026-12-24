@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**20 ünite, 1–66. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest, mest). **Sıradaki: باب نواقض الوضوء, 67. hadis** (`bt 2/5`’ten başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**25 ünite, 1–85. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest, mest, abdesti bozanlar). **Sıradaki: باب قضاء الحاجة, 86. hadis** (`bt 2/57`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -22,10 +22,13 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Tezad: el-Hidâye 1/22 Şâfiî’ye “sinek suyu bozar” der; Mugni’l-muhtâc 1/126’da meşhur görüş bozmadığıdır. Mezhep kendi kitabından yazıldı.
 
 ## Kaynağı bulunamayanlar
+- Mâlikîlerde özür sahibinin abdesti (ünite 21) ve namazda abdesti bozulanın kaldığı yerden devam etmesi (24): kendi kitabından okunmadı, Mağribî’den nakledildi. Mâlikîlerde kusmak ve kan (24): el-Mugnî’den. Ovmanın şart oluşu (16): Mağribî’den.
 - Kendi kitabından okunamayıp Nevevî veya Mağribî’den nakledilen mezhep görüşleri: Hanbelîlerde şarabın sirkeye çevrilmesi (ünite 11), Mâlikîlerde bebek idrarı (12) ve köpekte toprak (5), Hanefîlerde ehl-i kitabın kabı (10).
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 77. hadis: Mağribî (2/48) Abdullah b. Ebî Bekir’i Hz. Ebû Bekir’in oğlu diye tanıtır; metindeki «رحمه الله» ve mektubun Amr b. Hazm’e oluşu, onun Amr’ın torunlarından olduğunu düşündürür. Tanıtım şerhe alınmadı.
+- 80–81 ve 82–85. hadisler birlikte (tek tercüme altında) işlendi.
 - Hareke: `bulug.txt`’de `°`/`¿` işareti olmayan hadislerde de yanlış hareke çıkıyor (32–57 arasında 12 yer düzeltildi: «سَمِعْتَ»→«سَمِعْتُ», «أَتَى»→«أُتِيَ» gibi). Her babda metin yazmadan önce baştan okunur.
 - 36. hadis: Mağribî (1/204) Ahmed ile Mâlik’i “kulaklar başın suyuyla” diyenlerden sayar; el-Mugnî 1/79 ikisini “yeni su” diyenlerden sayar. Şerhte bildirildi.
 - 45. hadis: Mağribî sağdan başlamayı gerekli görmeye meyleder; dört mezhep öyle değildir. Şerhte bildirildi.
@@ -51,7 +54,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الطهارة · باب إزالة النجاسة وبيانها | 24–31 | 8 | 2 | yazıldı |
 | كتاب الطهارة · باب الوضوء | 32–57 | 26 | 6 | yazıldı |
 | كتاب الطهارة · باب المسح على الخفين | 58–66 | 9 | 2 | yazıldı |
-| كتاب الطهارة · باب نواقض الوضوء | 67–85 | 19 | 5 | |
+| كتاب الطهارة · باب نواقض الوضوء | 67–85 | 19 | 5 | yazıldı |
 | كتاب الطهارة · باب قضاء الحاجة | 86–107 | 22 | 5 | |
 | كتاب الطهارة · باب الغسل وحكم الجنب | 108–125 | 18 | 4 | |
 | كتاب الطهارة · باب التيمم | 126–137 | 12 | 3 | |
