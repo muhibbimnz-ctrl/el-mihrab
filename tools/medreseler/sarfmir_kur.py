@@ -37,7 +37,7 @@ for f in sorted(glob.glob(sys.argv[1]+'/m[0-9].txt')):
             i=max(j for j,l in enumerate(O) if l[:2] in('k:','kd','dk','or','hd','| ') or l[:3] in('tb:','ck:'));O[i+1:i+1]=[f'ky: {a} | {b}' for a,b in ky];ky=[]
     for l in open(f,encoding='utf8'):
         l=l.rstrip('\n')
-        if l.startswith('##') or l.startswith('oz:') or (l.startswith('p:') and O and not O[-1].startswith('p:')):bos()
+        if l.startswith('##') or l.startswith('oz:') or l.startswith('b:') or (l.startswith('p:') and O and not O[-1].startswith('p:')):bos()
         def r(m):
             s,_,w=m[1].partition('|');a,_,b=s.strip().partition(' ');t=(KIS[a]+b,w.strip());assert w.strip(),l
             if t not in ky:ky.append(t)
