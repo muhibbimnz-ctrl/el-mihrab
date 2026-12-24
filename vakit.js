@@ -14,7 +14,7 @@
   var VK = ['Fajr', 'Sunrise', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
   var AD = { Fajr: 'İmsak', Sunrise: 'Güneş', Dhuhr: 'Öğle', Asr: 'İkindi', Maghrib: 'Akşam', Isha: 'Yatsı' };
   var LS = {
-    get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v) } catch (e) { return d } },
+    get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d) } catch (e) { return d } },
     set: function (k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)) } catch (e) { } }
   };
   function p2(n) { return String(n).padStart(2, '0') }
@@ -173,7 +173,7 @@
   /* o: vakitten kaç dakika önce hatırlatılacağı (birden çok olabilir); varsayılan 30, 20 ve 10 dakika önce + vakit girince */
   var BIL0 = { acik: 0, Fajr: { v: 1, o: [30, 20, 10] }, Sunrise: { v: 0, o: [] }, Dhuhr: { v: 1, o: [30, 20, 10] }, Asr: { v: 1, o: [30, 20, 10] }, Maghrib: { v: 1, o: [30, 20, 10] }, Isha: { v: 1, o: [30, 20, 10] } };
   function onceler(o) { return (Array.isArray(o) ? o : o > 0 ? [o] : []).map(Number).filter(function (x, i, A) { return x > 0 && A.indexOf(x) === i }).sort(function (a, b) { return b - a }) }
-  function bil() { var b = LS.get('mihrab.vk.bil', null) || JSON.parse(JSON.stringify(BIL0)); VK.forEach(function (k) { if (!b[k]) b[k] = { v: 0, o: [] }; b[k].o = onceler(b[k].o) }); return b }
+  function bil() { var b = LS.get('mihrab.vk.bil', null); if (!b || typeof b !== 'object') b = JSON.parse(JSON.stringify(BIL0)); VK.forEach(function (k) { if (!b[k] || typeof b[k] !== 'object') b[k] = { v: 0, o: [] }; b[k].o = onceler(b[k].o) }); return b }
   function bilKaydet(b) { LS.set('mihrab.vk.bil', b); planla() }
   function ramazanMi(d) { try { return +new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { month: 'numeric' }).format(d) === 9 } catch (e) { return false } }
   function plan(gunSay) {

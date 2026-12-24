@@ -150,7 +150,7 @@ try{document.querySelector('meta[name=theme-color]').content=C.renk}catch(e){}
 Q.placeholder=C.ph;Q.dir=D==='en'?'ltr':'auto';
 document.getElementById('kay').innerHTML='<p class="ozet" id="ozet"></p><details><summary>Kaynakça ▾</summary><ol>'+C.kay.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></details>';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var st={};try{st=JSON.parse(localStorage.getItem('mihrab.roman'))||{}}catch(e){}st.d=st.d||{};st.ok=st.ok||{};
+var st={};try{st=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.roman')))}catch(e){}st.d=st.d||{};st.ok=st.ok||{};
 function sv(){try{localStorage.setItem('mihrab.roman',JSON.stringify(st))}catch(e){}}
 function norm(w,d){if(d==='en'){w=w.toLowerCase().trim().replace(/^['".,!?;:]+|['".,!?;:]+$/g,'');return /'s$/.test(w)?w.slice(0,-2):w}
  w=w.replace(/[«»،.؟!:؛()\-"]/g,'').replace(H,'').trim();if(d==='ar')w=w.replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي');if(d==='fa')w=w.replace(/ي/g,'ی').replace(/ك/g,'ک');return w}
@@ -223,7 +223,7 @@ function kokListe(r,gor,ekle){var o=G.ar,L=KOK[r].map(function(k){return o[norm(
  var p=M.querySelector('#kokb');if(p){p.nextSibling&&p.nextSibling.remove();p.remove()}
  var n=M.querySelector('.note');if(n&&!M.querySelector('.madde,.r'))n.remove();M.insertAdjacentHTML('beforeend',h)}
 var HRF={ar:'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي',fa:'ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی',en:'a b c d e f g h i j k l m n o p q r s t u v w x y z'};
-function sonAl(){try{return JSON.parse(localStorage.getItem('mihrab.sozlukSon'))||{}}catch(e){return {}}}
+function sonAl(){try{return (function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.sozlukSon')))}catch(e){return {}}}
 function sonEkle(q){var o=sonAl(),L=(o[D]||[]).filter(function(x){return x!==q});L.unshift(q);o[D]=L.slice(0,12);try{localStorage.setItem('mihrab.sozlukSon',JSON.stringify(o))}catch(e){}}
 function gunSayi(){var t=new Date();return t.getFullYear()*372+t.getMonth()*31+t.getDate()}
 function ev(){var d=D,K=KEYS[d],o=G[d],n=Object.keys(st.d).filter(function(k){return k.indexOf(d+'|')===0}).length,sd=gunSayi(),h='';

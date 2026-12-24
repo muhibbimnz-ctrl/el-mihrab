@@ -48,7 +48,7 @@ h2{font-size:17px;margin:16px 4px 6px}
 <script>
 var M=document.getElementById('m'),Q=new URLSearchParams(location.search),DIL=Q.get('dil')||'',LIST=[],K=null,CUR=null;
 var AD={ar:'Arapça',fa:'Farsça',en:'İngilizce'},BACK={ar:'diller.html#arapca',fa:'diller.html#farsca',en:'diller.html#ingilizce'};
-var st={};try{st=JSON.parse(localStorage.getItem('mihrab.roman'))||{}}catch(e){}st.d=st.d||{};st.ok=st.ok||{};st.son=st.son||{};
+var st={};try{st=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.roman')))}catch(e){}st.d=st.d||{};st.ok=st.ok||{};st.son=st.son||{};
 function sv(){try{localStorage.setItem('mihrab.roman',JSON.stringify(st))}catch(e){}dfn.textContent=Object.keys(st.d).length}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var H=/[ً-ْٰـ]/g;

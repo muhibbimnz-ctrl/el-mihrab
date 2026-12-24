@@ -72,7 +72,7 @@ var TIP={kelime:['Kelime bilgisi','Cümlede boşluğa uygun sözcük'],gramer:['
 var SIRA=Object.keys(TIP);
 function $(s){return document.querySelector(s)}function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
 function faMi(s){var a=(String(s).match(/[؀-ۿ]/g)||[]).length,l=(String(s).match(/[A-Za-zÇĞİÖŞÜçğıöşüâîû]/g)||[]).length;return a>l}
 function kelimele(h){return h.replace(/[ء-ۿ‌]+/g,function(w){return'<span class="w">'+w+'</span>'})}
 function satirlar(s){return String(s).split('\n').map(function(l){var f=faMi(l),h=esc(l).replace(/----/g,'<span class="bos">-----</span>').replace(/\((\d+|I{1,3}|IV|V)\)/g,'<b class="pn">($1)</b>');return'<div'+(f?' class="rtl" lang="fa"':'')+'>'+(f?kelimele(h):h)+'</div>'}).join('')}
@@ -198,4 +198,4 @@ function yol(){var h=location.hash.replace(/^#\/?/,'').split('/');clearInterval(
 addEventListener('hashchange',yol);yol();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});
 </script>
-<script src="yarisma.js?v=4" defer></script></body></html>
+<script src="yarisma.js?v=5" defer></script></body></html>

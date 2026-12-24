@@ -93,12 +93,12 @@ table.pt td{padding:6px 0;border-bottom:1px solid #F1ECE0;vertical-align:top}tab
 <div class="alt"><button type="button" id="ptB">Puanlar ve ünvanlar nasıl hesaplanır?</button></div>
 <p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin. <a href="gizlilik.html">Gizlilik</a></p>
 </main>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10"></script><script src="yarisma.js?v=4"></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10"></script><script src="yarisma.js?v=5"></script>
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)},Y=window.Yarisma;
 function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function J(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(x){return d}}
+function J(k,d){try{var v=localStorage.getItem(k);return v?(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d):d}catch(x){return d}}
 function S(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(x){}}
 function tost(m){var t=document.createElement('div');t.className='tost';t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},3000)}
 function sayi(n){return Number(n||0).toLocaleString('tr-TR')}

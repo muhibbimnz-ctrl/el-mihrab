@@ -7,7 +7,7 @@
 'use strict';
 {
 const $=id=>document.getElementById(id),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const AN='medreseler';let D={};try{D=JSON.parse(localStorage.getItem(AN))||{}}catch(x){}
+const AN='medreseler';let D={};try{D=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(AN)))}catch(x){}
 for(const k of['d','n','b','t','s','g','kw','a','ez'])D[k]=D[k]||{};for(const k of['i','w'])D[k]=D[k]||[];D.pt=D.pt||25;D.m=D.m||'dogu';
 const yaz=()=>{try{localStorage.setItem(AN,JSON.stringify(D))}catch(x){}};
 const gun=t=>{const d=new Date(t||Date.now());return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
@@ -83,7 +83,7 @@ function medrese(id,s){const m=Mb(id);if(!m)return medreseler();s=Math.min(m.s.l
 }
 /* ——— kitap sayfası ——— */
 let pdfP;const pdfler=()=>pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=6',{cache:'no-cache'}).then(r=>r.json()).then(j=>j.k).catch(x=>{pdfP=null;throw x}));
-let okP;const okuyucuJs=()=>window.Kitaplik?Promise.resolve():okP||(okP=new Promise((o,n)=>{const s=document.createElement('script');s.src='kitaplik.js?v=9';s.onload=o;s.onerror=()=>{okP=null;n()};document.head.appendChild(s)}));
+let okP;const okuyucuJs=()=>window.Kitaplik?Promise.resolve():okP||(okP=new Promise((o,n)=>{const s=document.createElement('script');s.src='kitaplik.js?v=10';s.onload=o;s.onerror=()=>{okP=null;n()};document.head.appendChild(s)}));
 const APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
 async function pdfAc(k,i,indir){try{const A=await pdfler();let P=A[bag(k).p];while(P&&P.r)P=A[P.r];const c=P.c[i];await okuyucuJs();const il=/^mds:/.test(bag(k).p)?K[k][4]:bag(k).p.replace(/^kut:/,'').replace(/[:\d].*$/,'').replace('usul','fikih');
  Kitaplik[indir?'acUrl':'acCanli'](P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1],{id:'ihk-'+bag(k).p+'-'+i,ad:K[k][0]+(c[0]?' — '+c[0]:''),ilim:il,ilimAd:ILIM[K[k][4]],boyut:c[2]*1024});bugun()}catch(x){ts('Kitap açılamadı; internet bağlantını kontrol et')}}
@@ -243,7 +243,7 @@ const hakkinda=(k,Z)=>{if(!GOC[k])return'';const P=Z.pr||[],o=(D.pg||{})[k]||{},
 const ESK=Object.fromEntries(Object.entries(GOC).map(([k,g])=>[g.c,k]));
 function eskiBag(h){const p=String(h).replace(/^(medrese\.html)?#\/?/,'').split('/'),k=ESK[p[0]==='emsile'?'emsile':p[1]];if(p[0]==='tekrar'||p[0]==='yanlislar'||p[0]==='rapor')return'medrese.html#/'+p[0];if(!k||p[p.length-1]==='alistirma'&&p[0]==='emsile')return null;if(p[0]==='calisma')return p[2]?`#o-${k}-${p[2]}`:'#k-'+k;if(p[0]==='oku'&&p[2]==='alistirma')return'#deneme-'+k;if(p[0]==='oku'&&p[2]){const n=GOC[k].u.findIndex(u=>u[0].includes(+p[2]));return`#o-${k}-${Math.max(0,n)}`}return'#k-'+k}
 /* eski kayıtlar: puanlar, okunan bölümler, rozetler ve program işaretleri yeni kitaba eklenir; eski kayıt silinmez, her açılışta en iyisi alınır */
-function gocEt(){const ls=a=>{try{return JSON.parse(localStorage.getItem('medrese.'+a))||{}}catch(x){return{}}},S=ls('calisma'),O=ls('okundu'),R=ls('rozet'),P=ls('program'),mx=(a,k,n,v)=>{const x=(D[a]=D[a]||{})[k]=(D[a]||{})[k]||{};if(x[n]==null||x[n]<v)x[n]=v};
+function gocEt(){const ls=a=>{try{return (function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('medrese.'+a)))}catch(x){return{}}},S=ls('calisma'),O=ls('okundu'),R=ls('rozet'),P=ls('program'),mx=(a,k,n,v)=>{const x=(D[a]=D[a]||{})[k]=(D[a]||{})[k]||{};if(x[n]==null||x[n]<v)x[n]=v};
  if(!localStorage.getItem('medrese.calgoc')&&(Object.keys(S).some(x=>/^(emsile|bina)\|/.test(x))))return;/* önce medrese.js eski numaraları düzeltir */
  if(GOC.kafiye&&!D.kfg){D.kfg=1;const E=GOC.kafiye.e,t=(D.t.kafiye),A={};if(t){E.forEach((u,i)=>{(A[u]=A[u]||[]).push(!!t[i])});D.t.kafiye={};for(const u in A)if(A[u].every(Boolean))D.t.kafiye[u]=1}if(D.b.kafiye!=null)D.b.kafiye=E[D.b.kafiye]||0;if(D.son&&D.son[0]==='kafiye')D.son[1]=E[D.son[1]]||0;const s=D.s.kafiye;if(s){D.s.kafiye={};for(const i in s)if(E[i]!=null)mx('s','kafiye',E[i],s[i])}
   D.i=D.i.map(x=>x.k==='kafiye'?{...x,n:E[x.n]||0,p:0}:x);D.w=D.w.map(x=>x.k==='kafiye'?{...x,n:E[x.n]||0}:x);(D.pl||[]).forEach(p=>{if(p.k==='kafiye')p.t=''})}

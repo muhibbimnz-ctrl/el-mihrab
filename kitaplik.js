@@ -149,7 +149,7 @@ function szAra(w){w=(w||'').normalize('NFKC').trim();if(!w)return Promise.resolv
 
 /* ---------- Okuyucu ---------- */
 var AY='ihtisas.okuyucu.v2';
-function ayarA(){try{return JSON.parse(localStorage.getItem(AY))||{}}catch(x){return{}}}
+function ayarA(){try{return (function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(AY)))}catch(x){return{}}}
 function ayarY(a){try{localStorage.setItem(AY,JSON.stringify(a))}catch(x){}}
 var ARAC=[['el','✋','Kaydır'],['sz','📖','Sözlük'],['k','✏️','Kalem'],['f','🖍️','Fosforlu'],['c','〰️','Altını çiz'],['n','📝','Not'],['s','🧽','Silgi']];
 var RENK={k:['#1f3f8f','#b3261e','#1d7a43','#222222','#7b3fa0'],f:['#ffd84a','#8fe08a','#7cc8ff','#ff9ec2','#ffb56b'],c:['#b3261e','#1f3f8f','#1d7a43','#222222','#c07a00']};

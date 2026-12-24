@@ -39,7 +39,7 @@ var GUN=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 /* Hafta pazartesi başlar; okunan hizbler her hafta sıfırlanır */
 function hafta(){var d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
-var st={};try{st=JSON.parse(localStorage.getItem('mihrab.delail'))||{}}catch(e){}
+var st={};try{st=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.delail')))}catch(e){}
 st.im=st.im||{};if(st.h!==hafta()){st.h=hafta();st.ok={}}
 function sv(){try{localStorage.setItem('mihrab.delail',JSON.stringify(st))}catch(e){}}
 function fs(){document.body.style.setProperty('--fs',(st.fs||26)+'px')}

@@ -49,7 +49,7 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.FIKIH_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script src="kitap-rafi.js?v=6"></script><script>window.FIKIH_HAZIR=1;
+<script src="kitap-rafi.js?v=7"></script><script>window.FIKIH_HAZIR=1;
 var M=document.getElementById('m'),MS=[],KL=[],KC={},acik='';
 var MZ=[['maliki','Mâlikî'],['safii','Şâfiî'],['hanbeli','Hanbelî']];
 var KAD={nurizah:'Nûru’l-Îzâh',meraki:'Merâki’l-Felâh',lubab:'el-Lübâb',bedai:'Bedâi‘',mebsut:'Mebsût',reddulmuhtar:'İbn Âbidîn',kuduri:'Kudûrî',hidaye:'Hidâye',ihtiyar:'el-İhtiyâr',kenz:'Kenz',bidaye:'Bidâyetü’l-Müctehid',risale:'er-Risâle',minhac:'Minhâc',umde:'Umde'};
@@ -108,7 +108,7 @@ function adim(i){var a=AD[i];sek('M');document.getElementById('ttl').textContent
   M.innerHTML=h;[].forEach.call(M.querySelectorAll('.am'),function(d){d.onclick=function(){mesele(+d.getAttribute('data-m'))}});
   document.getElementById('ön').onclick=function(){if(i>0)adim(i-1)};document.getElementById('sn').onclick=function(){if(i<AD.length-1)adim(i+1)};document.getElementById('ls').onclick=function(){meseleListe()};
   history.replaceState(null,'','#a='+a.id);scrollTo(0,0)}
-var KK='mihrab.fikihKayit';function kayitlar(){try{return JSON.parse(localStorage.getItem(KK)||'[]')}catch(e){return []}}
+var KK='mihrab.fikihKayit';function kayitlar(){try{return (function(v){return Array.isArray(v)?v:[]})(JSON.parse(localStorage.getItem(KK)))}catch(e){return []}}
 function kayitDegis(id){var L=kayitlar(),i=L.indexOf(id);if(i>=0)L.splice(i,1);else L.unshift(id);try{localStorage.setItem(KK,JSON.stringify(L))}catch(e){}return i<0}
 function ibIsle(p,ph){var e=esc(p),g=anrm(ph),n=anrm(e);if(n.length!==e.length)return e;var j=n.indexOf(g);if(j<0)return e;return e.slice(0,j)+'<mark style="background:#f3d98b;color:inherit;border-radius:4px">'+e.slice(j,j+g.length)+'</mark>'+e.slice(j+g.length)}
 /* Meselenin dayandığı kaynaklar: klasik metinler (metin alanındaki kitaplar) ve deliller */

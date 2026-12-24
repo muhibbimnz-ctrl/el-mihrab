@@ -217,7 +217,7 @@ function yerelBolum(b,sec,hedef){document.getElementById('ttl').textContent=b.ad
       ak.insertAdjacentHTML('beforeend',parca);ls.forEach(function(z){apiBagla(ak,b,z[0],z[1])});bas=son;document.getElementById('dm').style.display=bas<A.length?'':'none'}
     ekle();document.getElementById('dm').onclick=ekle;document.getElementById('ub').onclick=function(){kitap(b.k)}}).catch(function(){M.innerHTML='<p class="not">Yüklenemedi.</p>'})}
 var KK='mihrab.hadisKayit';
-function kayitlar(){try{return JSON.parse(localStorage.getItem(KK)||'[]')}catch(e){return []}}
+function kayitlar(){try{return (function(v){return Array.isArray(v)?v:[]})(JSON.parse(localStorage.getItem(KK)))}catch(e){return []}}
 function kayitVar(k,n){return kayitlar().some(function(x){return x.k===k&&x.n===n})}
 function kayitDegis(o){var L=kayitlar(),i=-1;L.forEach(function(x,j){if(x.k===o.k&&x.n===o.n)i=j});if(i>=0)L.splice(i,1);else L.unshift(o);try{localStorage.setItem(KK,JSON.stringify(L.slice(0,500)))}catch(e){}return i<0}
 function kayitListe(){document.getElementById('ttl').textContent='Kaydettiklerim';var L=kayitlar(),h='';

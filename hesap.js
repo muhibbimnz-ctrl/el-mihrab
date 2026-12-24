@@ -14,7 +14,7 @@ var CDN = 'https://www.gstatic.com/firebasejs/10.12.2/';
 var HARIC = /^(kadem\.anahtar|hesap\.|firebase:|mihrab\.sonhata|mihrab\.persist|mihrab\.ozel|__)/;     // mihrab.ozel: kadın özel hâller kaydı yalnız telefonda kalır
 var SINIR = 900000;                                      // Firestore belge sınırı 1 MB; pay bırakılır
 var LS; try { LS = window.localStorage; LS.getItem('x') } catch (e) { return }
-function J(k, d) { try { var v = LS.getItem(k); return v ? JSON.parse(v) : d } catch (e) { return d } }
+function J(k, d) { try { var v = LS.getItem(k); return v ? (function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d):d } catch (e) { return d } }
 function Y(k, v) { try { LS.setItem(k, JSON.stringify(v)) } catch (e) {} }
 function ozet(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) } return (h >>> 0).toString(36) + ':' + s.length }
 

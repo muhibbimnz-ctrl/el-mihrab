@@ -34,7 +34,7 @@ main{max-width:760px;margin:0 auto;padding:12px 12px 80px}
 var M=document.getElementById('m'),D=null,T=null;
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function gun(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
-var st={};try{st=JSON.parse(localStorage.getItem('mihrab.zikir'))||{}}catch(e){}
+var st={};try{st=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.zikir')))}catch(e){}
 if(st.g!==gun())st={g:gun(),c:{},htr:st.htr};
 function sv(){try{localStorage.setItem('mihrab.zikir',JSON.stringify(st))}catch(e){}}
 var CH=null;/* Bütün dualar: seçili bölüm [kategori,bölüm] */

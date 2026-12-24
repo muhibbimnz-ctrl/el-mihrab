@@ -9,7 +9,7 @@ const K = window.Kelime = {};
 K.cfg = { irab: null, jump: null };
 const $q = (s, r) => (r || document).querySelector(s);
 const E = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const store = { get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v) }catch(e){ return d } }, set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)) }catch(e){} } };
+const store = { get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d) }catch(e){ return d } }, set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)) }catch(e){} } };
 
 /* ---------------- veri ---------------- */
 const cache = {};
