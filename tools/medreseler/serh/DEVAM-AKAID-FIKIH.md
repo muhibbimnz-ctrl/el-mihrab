@@ -5,7 +5,7 @@ Komut: `KOMUT-AKAID-FIKIH.md`. Her seferinde tek kitap.
 |---|---|---|---|---|
 | berahin | tamam, kaynakla yalnız imlâ farkı var | 19 / 19 | evet, düzeltildi | tamam, yayında (sw v1121) |
 | gaye | **bitti** (`gaye1`–`gaye9`) | 65 ünite, 262 paragraf | evet (şerh satırları); mu‘temed denetimi yalnız seçme meselelerde | tamam, yayında (sw v1122) |
-| nurizah | metin hazırlanacak | – | – | – |
+| nurizah | metin hazır (91 fasıl) | tamamı yazıldı (`nurizah1`–`nurizah9`), kullanıcı onayıyla yayınlandı | 2. okuma bitti (68 ünite, 547 dipnot); PDF hazır; X görseli gönderildi | tamam, yayında (sw v1126) |
 
 ## Notlar
 - `gaye` (dal: `gaye`): yazıldı, kayıt, PDF ve ekran denemesi yapıldı. 24 Aralık 2026’da yayınlandı.
