@@ -401,7 +401,7 @@ const CALISMALAR = [
   ['mantik', 'Mantık', 'المنطق', '#4e2b66', [cSerh('tmantik', 'Teysîrü’l-Mantık', 'تيسير المنطق', 28)], 'siyah'],
   ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24), cSerh('cemal', 'Cemâlü’l-Kur’ân', 'جمال القرآن', 21)], 'petrol'],
   ['akaid', 'Akaid', 'العقيدة', '#24406a', [cSerh('tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 18), cSerh('nehc', 'Nehcü’l-Enâm', 'نهج الأنام', 28), cSerh('berahin', 'Ümmü’l-Berâhîn', 'أم البراهين', 19)], 'lacivert'],
-  ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22)], 'bordo'],
+  ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22), cSerh('gaye', 'Metnü’l-Gāye', 'متن الغاية والتقريب', 65)], 'bordo'],
   ['lugat', 'Lügat', 'اللغة', '#1f5b6e', [cSerh('nubihar', 'Nûbihar', 'نوبهار', 18)], 'petrol'],
   ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12)], 'siyah']
 ];
