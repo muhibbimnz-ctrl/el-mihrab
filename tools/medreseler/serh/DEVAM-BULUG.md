@@ -27,7 +27,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
-- 77. hadis: Mağribî (2/48) Abdullah b. Ebî Bekir’i Hz. Ebû Bekir’in oğlu diye tanıtır; metindeki «رحمه الله» ve mektubun Amr b. Hazm’e oluşu, onun Amr’ın torunlarından olduğunu düşündürür. Tanıtım şerhe alınmadı.
+- 77. hadis: Mağribî (2/48) Abdullah b. Ebî Bekir’i Hz. Ebû Bekir’in oğlu diye tanıtır; Muvatta’daki sened (uygulamadaki no 1552) onun Abdullah b. Ebî Bekir b. Muhammed b. Amr b. Hazm olduğunu gösterir. Tanıtım şerhe alınmadı.
 - 80–81 ve 82–85. hadisler birlikte (tek tercüme altında) işlendi.
 - Hareke: `bulug.txt`’de `°`/`¿` işareti olmayan hadislerde de yanlış hareke çıkıyor (32–57 arasında 12 yer düzeltildi: «سَمِعْتَ»→«سَمِعْتُ», «أَتَى»→«أُتِيَ» gibi). Her babda metin yazmadan önce baştan okunur.
 - 36. hadis: Mağribî (1/204) Ahmed ile Mâlik’i “kulaklar başın suyuyla” diyenlerden sayar; el-Mugnî 1/79 ikisini “yeni su” diyenlerden sayar. Şerhte bildirildi.
