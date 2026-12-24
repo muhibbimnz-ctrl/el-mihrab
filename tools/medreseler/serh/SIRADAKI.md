@@ -10,17 +10,13 @@ Depo baştan incelenmez. Biten iş yeniden yapılmaz.
 ## Sıra
 | | Anahtar | Kitap | Yapılacak |
 |---|---|---|---|
-| 1 | hnahv | Hidâyetü'n-nahv | Yazıldı (87 ünite). Baştan sona bir kere okunacak, düzeltilecek, kaydedilip yayınlanacak |
-| 2 | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | Asıl metin hazır (`kaynak/mirkat.txt`). Şerh yazılacak, en az 14.000 kelime |
+| 1 | hnahv | Hidâyetü'n-nahv | **Bitti, yayında** (24 Aralık 2026); dokunma |
+| 2 (sıradaki) | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | Asıl metin hazır (`kaynak/mirkat.txt`). Şerh yazılacak, en az 14.000 kelime |
 | 3 | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | Baştan, en az 12.000 kelime |
 | 4 | fusulekb | Fusûl-i Ekberî (Farsça sarf) | Baştan; müellif ve vefat doğrulanır |
 | 5 | ahdari | Muhtasarü'l-Ahdarî (Mâlikî fıkhı) | Metin uygulamada hazır; şerh yazılacak |
 
 Nûru'l-îzâh ayrı işte: `KOMUT-AKAID-FIKIH.md`. Başlamadan `medreseler-veri.js` > `SERH` listesine bak; kitap oradaysa atla.
-
-## hnahv
-- `serh/hnahv1–9.txt` okunur; yazma yoktur. Sırayla yaklaşık 20 ünite oku, düzelt, kaydet, `BES-DEVAM.md`'ye “okundu 1–20” diye yaz. Limit dolarsa sonraki sohbet oradan sürer.
-- Bakılacaklar: hareke, tercüme, kaide, i‘râb tabloları, soruların tek doğru cevabı. Müellif ihtilafı kesin yazılmasın.
 
 ## mirkat
 - Teysîr'i ve Îsâgūcî'yi tekrar etme, bağla; terim farklarını tabloyla göster. Kıyas şekilleri ve müveccihât tabloyla; geçerli ve geçersiz misal ayrı. Her aks ve kıyas tek tek denetlenir.
@@ -46,3 +42,4 @@ Ayrıntı `kaynak/<kitap>-notlar.txt`.
 - **penc:** mechûl mâzîde «قُلْنَ» / «قِلْنَ»; ظ ذ ث ile ط د ت mahreçlerinin Şâfiye'ye ters verilmesi; «بَارِعٌ»in imâleye engel misali sayılması; «الموءودة»nin «الوائدة» diye yorumlanması; müellif nisbeti.
 - **tmantik:** muttasıla sâlibe misalinin aslında mûcibe olması; kuyuya düşen farede yirmi / otuz kova; “Hintli insan” hâssa mı araz-ı âm mı; Urduca harekeyi bilen biri görmeli.
 - **siga:** «رَهِبَ يَرْهَبُ»nün fetaha bâbından sayılması; şemsî harflerde ت ve ث eksikliği; s. 66, 74, 85, 103, 104'teki kıyasla yapılan tashihler; «أَئِمَّة» kıraati.
+- **hnahv:** Molla Câmî sayfa numaraları uygulamadaki dijital metinden, basılı nüshayla karşılaştırılmalı; s. 30 “ilk dokuz” fiil; s. 56 «مَا أَنْتَ إِلَّا قَائِمًا»; s. 77 ism-i mef‘ûl misalinde «أَمْسِ»; s. 90 nefy misalinin nehy oluşu; s. 113–114 olumsuzdan sonra «بَلْ»; s. 124 «لَا أَفْعَلُ هَذَا قَطُّ».
