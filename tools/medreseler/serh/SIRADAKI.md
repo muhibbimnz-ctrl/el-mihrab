@@ -11,16 +11,17 @@ Depo baştan incelenmez. Biten iş yeniden yapılmaz.
 | | Anahtar | Kitap | Yapılacak |
 |---|---|---|---|
 | 1 | hnahv | Hidâyetü'n-nahv | **Bitti, yayında** (24 Aralık 2026); dokunma |
-| 2 (sıradaki) | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | Asıl metin hazır (`kaynak/mirkat.txt`). Şerh yazılacak, en az 14.000 kelime |
-| 3 | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | Baştan, en az 12.000 kelime |
+| 2 | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | **Bitti, yayında** (24 Aralık 2026); dokunma |
+| 3 (sıradaki) | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | Baştan, en az 12.000 kelime |
 | 4 | fusulekb | Fusûl-i Ekberî (Farsça sarf) | Baştan; müellif ve vefat doğrulanır |
 | 5 | ahdari | Muhtasarü'l-Ahdarî (Mâlikî fıkhı) | Metin uygulamada hazır; şerh yazılacak |
 
 Nûru'l-îzâh ayrı işte: `KOMUT-AKAID-FIKIH.md`. Başlamadan `medreseler-veri.js` > `SERH` listesine bak; kitap oradaysa atla.
 
-## mirkat
-- Teysîr'i ve Îsâgūcî'yi tekrar etme, bağla; terim farklarını tabloyla göster. Kıyas şekilleri ve müveccihât tabloyla; geçerli ve geçersiz misal ayrı. Her aks ve kıyas tek tek denetlenir.
-- Şerhler: Kutbî ve Seyyid Şerîf hâşiyesi, Habîsî, Îsâgūcî'nin eski şerhleri (Şâmile). Okunan yerlerin listesi `kaynak/tmantik-serh-notlar.txt`. Müellifin vefatı doğrulanır.
+## sarfmir
+- Seyyid Şerîf el-Cürcânî (ö. 816/1413), Farsça sarf. Asıl metin henüz yok: baştan, eksiksiz yazılır; en az iki nüsha karşılaştırılır. Raf `sarf`, dil `fa`.
+- Penc Genc, İlmü's-sîga ve Mîzân'ı tekrar etme, bağla. Çekimler `cekim.py`/`hint.py` ile. Şerh en az 12.000 kelime, dipnotlu.
+- Kolaylık: el-Mirkāt'ta kullanılan satır içi `{{KISALTMA sayfa|ne alındı}}` yazımı `tools/medreseler/ham_dipnot.py` ile `[^n]` + `ky:` biçimine çevrilir. Eski eserlerin sayfalı metinleri OpenITI'nin raw.githubusercontent.com adresinden okunabilir.
 
 ## Kurallar
 - Asıl metin eksiksiz; hâşiye, dipnot, naşir önsözü alınmaz. archive.org kabuktan kapalıysa bulut tarayıcıyla `https://archive.org/download/KİMLİK/page/n5_w1500.jpg`. Hazır OCR'a güvenilmez.
@@ -42,4 +43,5 @@ Ayrıntı `kaynak/<kitap>-notlar.txt`.
 - **penc:** mechûl mâzîde «قُلْنَ» / «قِلْنَ»; ظ ذ ث ile ط د ت mahreçlerinin Şâfiye'ye ters verilmesi; «بَارِعٌ»in imâleye engel misali sayılması; «الموءودة»nin «الوائدة» diye yorumlanması; müellif nisbeti.
 - **tmantik:** muttasıla sâlibe misalinin aslında mûcibe olması; kuyuya düşen farede yirmi / otuz kova; “Hintli insan” hâssa mı araz-ı âm mı; Urduca harekeyi bilen biri görmeli.
 - **siga:** «رَهِبَ يَرْهَبُ»nün fetaha bâbından sayılması; şemsî harflerde ت ve ث eksikliği; s. 66, 74, 85, 103, 104'teki kıyasla yapılan tashihler; «أَئِمَّة» kıraati.
+- **mirkat:** «الغيم والغيث»in müterâdif misali oluşu; «المركب التقييدي كـ في الدار»da «غير» düşmüş olabilir; munfasıla neticesinde «كل د ز» yerine «كل ج ز»; «قتل السارق» yerine «قطع» ihtimali; iki Farsça beytin yeri; dijital sayfa numaralarının basılı nüshayla karşılaştırılması.
 - **hnahv:** Molla Câmî sayfa numaraları uygulamadaki dijital metinden, basılı nüshayla karşılaştırılmalı; s. 30 “ilk dokuz” fiil; s. 56 «مَا أَنْتَ إِلَّا قَائِمًا»; s. 77 ism-i mef‘ûl misalinde «أَمْسِ»; s. 90 nefy misalinin nehy oluşu; s. 113–114 olumsuzdan sonra «بَلْ»; s. 124 «لَا أَفْعَلُ هَذَا قَطُّ».
