@@ -6,7 +6,10 @@ Biten ünite burada işaretlenir; işaretsiz olan bitmemiştir.
 | penc | tamam (s. 2–71 gözle okundu) | 1–43 (43) | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 | tmantik | tamam (Büşrâ baskısı; 1920 baskısına ulaşılamadı) | 1–28 / 28 | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 | siga | tamam (s. 2–104 gözle okundu) | 1–47 (47) | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
-| hnahv | s. 2–100 yazıldı, metnin tamamı (s. 128) okundu (esas: eski Hint metni) | 1–68 (dosya 1–8) | hayır | hayır |
-| mirkat | – | – | hayır | hayır |
+| hnahv | tamam (s. 2–128, esas: eski Hint metni) | HEPSİ yazıldı (dosya 1–9) | **HAYIR: sıradaki iş** | hayır; sayfada henüz açılmadı |
+| mirkat | asıl metin tamam (kaynak/mirkat.txt, Büşrâ s. 3–113; notları mirkat-notlar.txt) | şerh yazılmadı | hayır | hayır |
 
 ## Notlar
+- Penc Genc, Teysîrü'l-mantık ve İlmü's-sîga yayında (24 Aralık 2026); dokunma.
+- Bundan sonra kitaplar TEK TEK yazılır: her sohbette bir kitap, alt çalışan yok.
+- Hidâyetü'n-nahv yazıldı ama baştan sona okunmadı; okunmadan `kayit.py` ile açılmaz.
