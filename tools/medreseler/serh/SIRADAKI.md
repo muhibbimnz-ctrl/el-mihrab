@@ -28,6 +28,8 @@ Nûru'l-îzâh ayrı işte: `KOMUT-AKAID-FIKIH.md`. Başlamadan `medreseler-veri
 
 ## Kurallar
 - Asıl metin eksiksiz; hâşiye, dipnot, naşir önsözü alınmaz. archive.org kabuktan kapalıysa bulut tarayıcıyla `https://archive.org/download/KİMLİK/page/n5_w1500.jpg`. Hazır OCR'a güvenilmez.
+- **Dipnot şartı (kullanıcı, 24 Aralık 2026):** Yeni eser şerhlere göre yazılır, kafadan yazılmaz. Şerhten alınan her bilgi `[^n]` ile işaretlenir, yeri öbek sonunda `ky: Müellif, Eser, cilt, sayfa | ne alındı` ile verilir. Şerhte bulunmayan izah yazılmaz; yalnız sade misal ve i‘râb tablosu bizdendir. Türkçe güzel ve açıklayıcı olur.
+- hnahv'de dipnot: `python3 tools/medreseler/dipnot_hnahv.py serh/hnahvN.txt yerler.txt` parantezli atıfları çevirir. Molla Câmî sayfası, `metin/cami.json` içinde sözden **sonra** gelen ilk `[c/ s]` işaretidir.
 - Yalnız gözle okunan şerhe atıf. Latin harfli okunuş hiçbir yerde yok. “Sen” hitabı.
 - Çekimler `cekim.py`/`hint.py` ile. Şerh dosyaları `<kitap>0–9.txt` (tek rakam).
 - Yazan bir kere baştan sona okur; ikinci kontrol yok. Okunmayan ünite “okundu” denmez.
