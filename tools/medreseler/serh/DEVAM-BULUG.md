@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**18 ünite, 1–57. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest). **Sıradaki: باب المسح على الخفين, 58. hadis** (`bt 1/251`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**20 ünite, 1–66. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest, mest). **Sıradaki: باب نواقض الوضوء, 67. hadis** (`bt 2/5`’ten başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -17,6 +17,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - `medrese.js` > `CALISMALAR`’a yeni satır: `['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [], 'kahve'],` («Hadis usûlü» satırının altına; o satıra dokunulmaz). Sonra `kayit.py bulug hadiskitap ar "Bulûğu’l-merâm" "بلوغ المرام"`, `pdf_serh.py`, `dene.py bulug`, `?v=` ve `sw.js` sürümü, `main` ve `kadem`.
 
 ## Dikkat
+- el-Hidâye’nin dijital metninde “Mest” babının başı (1/31) eksiktir; o yerler el-Binâye 1/570–588’den verildi.
 - Mağribî Zeydî muhitindendir: “الهادي، المؤيد بالله، أبو طالب، الناصر، القاسم، المهدي، العترة، المذهب” Zeydî görüşleridir, alınmaz. Dört mezhep **kendi kitabından** verilir; Mağribî’nin mezhep nakli tek başına yetmez.
 - Tezad: el-Hidâye 1/22 Şâfiî’ye “sinek suyu bozar” der; Mugni’l-muhtâc 1/126’da meşhur görüş bozmadığıdır. Mezhep kendi kitabından yazıldı.
 
@@ -49,7 +50,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الطهارة · باب الآنية | 16–23 | 8 | 3 | yazıldı |
 | كتاب الطهارة · باب إزالة النجاسة وبيانها | 24–31 | 8 | 2 | yazıldı |
 | كتاب الطهارة · باب الوضوء | 32–57 | 26 | 6 | yazıldı |
-| كتاب الطهارة · باب المسح على الخفين | 58–66 | 9 | 2 | |
+| كتاب الطهارة · باب المسح على الخفين | 58–66 | 9 | 2 | yazıldı |
 | كتاب الطهارة · باب نواقض الوضوء | 67–85 | 19 | 5 | |
 | كتاب الطهارة · باب قضاء الحاجة | 86–107 | 22 | 5 | |
 | كتاب الطهارة · باب الغسل وحكم الجنب | 108–125 | 18 | 4 | |
