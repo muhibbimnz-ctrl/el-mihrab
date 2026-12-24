@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**12 ünite, 1–31. hadis bitti** (mukaddime, sular, kaplar, necâset). **Sıradaki: باب الوضوء, 32. hadis** (`bt 1/177`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu 12 ünite yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**18 ünite, 1–57. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest). **Sıradaki: باب المسح على الخفين, 58. hadis** (`bt 1/251`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -25,6 +25,9 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- Hareke: `bulug.txt`’de `°`/`¿` işareti olmayan hadislerde de yanlış hareke çıkıyor (32–57 arasında 12 yer düzeltildi: «سَمِعْتَ»→«سَمِعْتُ», «أَتَى»→«أُتِيَ» gibi). Her babda metin yazmadan önce baştan okunur.
+- 36. hadis: Mağribî (1/204) Ahmed ile Mâlik’i “kulaklar başın suyuyla” diyenlerden sayar; el-Mugnî 1/79 ikisini “yeni su” diyenlerden sayar. Şerhte bildirildi.
+- 45. hadis: Mağribî sağdan başlamayı gerekli görmeye meyleder; dört mezhep öyle değildir. Şerhte bildirildi.
 - 4. hadis: Züheyrî «الماء طاهر», Fahl ve el-Bedrü’t-temâm «الماء طهور». Metinde birincisi bırakıldı, şerhte bildirildi.
 - 1. hadisin sonundaki «ورواه مالك والشافعي وأحمد» ve 34. hadisteki «وأخرجه النسائي والترمذي بإسناد صحيح…» yalnız Züheyrî neşrindedir; öteki iki nüshada yok, metne alınmadı.
 - 15. hadis: «فهو ميت» (Züheyrî, Fahl) / «فهو ميتة» (Mağribî).
@@ -45,7 +48,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الطهارة · باب المياه | 1–15 | 15 | 6 | yazıldı |
 | كتاب الطهارة · باب الآنية | 16–23 | 8 | 3 | yazıldı |
 | كتاب الطهارة · باب إزالة النجاسة وبيانها | 24–31 | 8 | 2 | yazıldı |
-| كتاب الطهارة · باب الوضوء | 32–57 | 26 | 6 | |
+| كتاب الطهارة · باب الوضوء | 32–57 | 26 | 6 | yazıldı |
 | كتاب الطهارة · باب المسح على الخفين | 58–66 | 9 | 2 | |
 | كتاب الطهارة · باب نواقض الوضوء | 67–85 | 19 | 5 | |
 | كتاب الطهارة · باب قضاء الحاجة | 86–107 | 22 | 5 | |
