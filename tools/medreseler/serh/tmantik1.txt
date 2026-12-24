@@ -1,0 +1,202 @@
+# TEYSÎRÜ'L-MANTIK — 1. kısım (dîbâce ve tasavvurların ilk üç dersi). Biçim: ../serh.py
+## دیباچہ | Dîbâce: kitap niçin yazıldı?
+g: Teysîrü’l-mantık, “mantığı kolaylaştırma” demektir. Müellifi Muhammed Abdullah Gengûhî, Hindistan’ın Kândehle kasabasındaki Arapça medresesinde hocaydı; dîbâcenin altındaki tarih 1336’dır (1917–1918). 1339 Recebinde (Mart 1921) vefat etti. Tasavvufa dair «إكمال الشيم» adlı şerhin de sahibidir. Bu risâleyi, mantık okumaya yeni oturan ve daha ilk sayfada boğulan talebeleri için Urduca yazdı.
+g: Kitap iki kapılı bir eve benzer. Birinci kapı **tasavvurlar**dır: bir şeyi doğru tanımak ve tarif etmek (on üç ders). İkinci kapı **tasdikler**dir: bir hükmü doğru delille ispat etmek (on ders). Yolu bir cümlede tut: kelimeden tarife, cümleden delile.
+g: Nasıl çalışacaksın? Her derste önce misali anla, sonra tarifi ezberle, ardından müellifin sorularını kendin cevapla; cevapları tabloda bulacaksın. Müellif talebeden terimleri ezberlemesini ister ve kitabın sonunda onları sayar: yüz on dokuz terim. Sen de defterine bir terim listesi aç.
+p: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ بَعْدْ الْحَمْدْ وَالصَّلٰوٰۃْ عَرْضْ ہَے کِہ اِسْ زَمَانِے مِیں عُمُومًا طَلَبَہ کِی اِسْتِعْدَادِیں بَہُتْ کَمْ ہُوگَئِی ہَیں، خُصُوصًا جُو مَضَامِینْ فَہْمْ سِے تَعَلُّقْ رَکھْتِے ہَیں اُنْ کُو کَمَاحَقُّہ نَہِیں سَمَجھْتِے اَوْرْ یِہ حَالَتْ اِبْتِدَائِی دَرْجُوں سِے اِنْتِہَائِی سِلْسِلَہ تَکْ ہَے۔ اِسْ مِیں تُو شَکّْ نَہِیں ہَے کِہ اِسْ کَا سَبَبْ ضُعْفِ فَہْمْ وَ اِسْتِعْدَادْ ہَے لِیکِنْ اَگَرْ اِبْتِدَائِی کُتُبْ صَرْفْ وَ نَحْوْ وَ مَنْطِقْ خُوبْ سَمْجھَا کَرْ یَادْ کَرَا دِی جَائِیں تُو اِسْ ضُعْفْ کَا بَہُتْ کُچھْ مُدَاوَا ہُو جَاتَا ہَے۔
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Hamd ve salâttan sonra arz olunur ki bu zamanda talebenin kabiliyetleri umumiyetle çok azalmıştır; bilhassa anlayışla ilgili konuları hakkıyla kavrayamıyorlar ve bu hâl ilk sınıflardan son basamağa kadar sürüyor. Bunun sebebinin anlayış ve kabiliyet zayıflığı olduğunda şüphe yoktur; fakat sarf, nahiv ve mantığın ilk kitapları iyice anlatılıp ezberletilirse bu zayıflığa büyük ölçüde çare olur.
+w: اِسْتِعْدَادِیں = kabiliyetler; مَضَامِینْ = konular; کَمَاحَقُّہ = hakkıyla, gereği gibi; ضُعْفْ = zayıflık; مُدَاوَا = tedavi, çare
+k: Müellif söze şikâyetle değil, teşhisle başlar. Hastalık: anlama zayıflığı. İlaç: başlangıç kitaplarının **anlatılarak** ezberletilmesi. İki kelimeyi yan yana koyduğuna dikkat et: «سَمْجھَا کَرْ یَادْ کَرَا دِی جَائِیں», “anlatılıp ezberletilirse”. Anlamadan ezber de, ezbersiz anlama da yarım kalır.
+k: Üç ilim birlikte anılıyor: sarf kelimenin yapısını, nahiv cümlenin düzenini, mantık düşüncenin düzenini öğretir. Eskiler mantığa bu yüzden “düşüncenin nahvi” gözüyle bakmıştır: nahiv dili hatadan korur, mantık zihni.
+or: 94:6 | إن مع العسر يسرا | “Teysîr” kelimesinin kökü: «يُسْر», kolaylık. Kitabın adı bu ümitle konmuştur: her güçlüğün yanında bir kolaylık vardır.
+p: اِبْتِدَائِی عُلُومْ مِیں صَرْفْ وَ نَحْوْ سِے تُو طَلَبَہ کُو کُچھْ مُنَاسَبَتْ ہُوتِی بھِی ہَے اَوْرْ اُسْ کُو سَمَجھْ جَاتِے ہَیں لِیکِنْ مَنْطِقْ اِیکْ اَیْسَا عِلْمْ ہَے جِسْ کَا تَعَلُّقْ صِرْفْ ذِہْنْ اَوْرْ فَہْمْ سِے ہَے۔ اِسْ لِئِے بَہُتْ کَمْ اِسْ سِے مُنَاسَبَتْ ہُوتِی ہَے اَوْرْ نَوْ آمُوزْ طَلَبَہ کُچھْ نَہِیں سَمَجھْتِے، کُچھْ اِسْتِعْدَادْ کِی کَمِی وُہ بھِی مُشْکِلْ اِصْطِلَاحَاتْ مِیں اُلْجھِی ہُوئِی مَزِیدْ فَنّْ بِالْکُلْ نَیَا اَوْرْ اِسْ پَرْ یِہ اِشْکَالْ کِہ رَسَائِلْ مَنْطِقْ سَبْ غَیْرْ زَبَانْ کِے، کِہ فَارْسِی مِیں ہَیں یَا عَرَبِی مِیں، اَبْ بَچُّوں کَا فَہْمْ مُتَحَیِّرْ ہُوتَا ہَے کِہ زَبَانْ کَا اِشْکَالْ رَفْعْ کَرِے اَوْرْ مُبْتَدَا وَ خَبَرْ وَ فَاعِلْ کُو سَمْجھِے یَا مَضَامِینْ کُو مَحْفُوظْ کَرِے۔
+t: Talebenin ilk ilimlerden sarf ve nahve biraz yatkınlığı olur, onu anlarlar. Fakat mantık yalnız zihin ve anlayışla ilgili bir ilimdir. Bu yüzden ona yatkınlık pek az olur ve yeni başlayan talebe hiçbir şey anlamaz: biraz kabiliyet azlığı, üstüne zor terimlere dolanmış, büsbütün yeni bir ilim. Bir de şu güçlük var: mantık risâleleri hep yabancı dildedir, ya Farsça ya Arapça. Çocuğun zihni şaşırıp kalır: dilin güçlüğünü mü çözsün, mübtedayı, haberi, fâili mi anlasın, yoksa konuları mı ezberlesin?
+w: مُنَاسَبَتْ = yatkınlık, ilgi; نَوْ آمُوزْ = yeni başlayan; رَسَائِلْ = risâleler; مُتَحَیِّرْ = şaşkın; رَفْعْ کَرِے = gidersin; مَحْفُوظْ کَرِے = ezberlesin
+k: Mantığın zorluğu konusunun görünmez oluşundandır. Sarfta elinde bir kelime, nahivde bir cümle vardır; gösterebilirsin. Mantıkta incelenen şey **düşüncenin kendisidir**. Gözün her şeyi görür ama kendini görmez; aynaya ihtiyaç duyar. Mantık, aklın kendine bakmak için tuttuğu aynadır.
+k: Müellif iki yükü birbirinden ayırıyor: dilin yükü ve ilmin yükü. Yabancı dilde yeni bir ilim okuyan, iki çuvalı tek omuza almış olur. O, birinci çuvalı indirmek için ana dilde yazdı. Senin elindeki tercüme de aynı işi görür: önce mânâyı Türkçe kavra, sonra Arapça ve Urduca terimi yerine oturt.
+dk: “Terimleri sonra ezberlerim, önce konuyu anlayayım” deme. Mantıkta konu terimin kendisidir. “Tasdik”in ne olduğunu bilmeyen, “tasdik iki kısımdır” cümlesinden hiçbir şey anlamaz.
+p: اِسْ وَجْہْ سِے ضَرُورِی مَسَائِلِ مَنْطِقْ اُرْدُو مِیں لِکھِے گَئِے اَوْرْ اُنْ کُو رِسَالَہ کِی صُورَتْ مِیں لَا کَرْ ”تَیْسِیرُ الْمَنْطِقْ“ کِے نَامْ سِے مَوْسُومْ کِیَا گَیَا، اَوْرْ چَنْدْ اِبْتِدَائِی طَلَبَہ کُو خُودْ اِسْ اَحْقَرْ نِے پَڑْھَایَا تُو نِہَایَتْ مُفِیدْ وَ نَافِعْ پَایَا کِہ رَسَائِلْ مَنْطِقْ فَارْسِی وَ عَرَبِی کِے اِسْ کِے ذَرِیعَہ سِے بِالْکُلْ سَہْلْ ہُوگَئِے۔
+t: Bu sebeple mantığın gerekli meseleleri Urduca yazıldı ve bir risâle hâline getirilip “Teysîrü’l-mantık” diye adlandırıldı. Bu fakir onu birkaç başlangıç talebesine bizzat okuttu ve pek faydalı buldu: Farsça ve Arapça mantık risâleleri onun sayesinde büsbütün kolaylaştı.
+w: مَوْسُومْ کِیَا گَیَا = adlandırıldı; اَحْقَرْ = bu en hakir kul (müellif kendini kasteder); نَافِعْ = faydalı; سَہْلْ = kolay
+k: Kitap masa başında değil, derste sınanmıştır. Müellif onu önce okutmuş, faydasını görmüş, sonra yaymıştır. Kitabın hedefini de burada öğreniyoruz: Teysîr son durak değil, Arapça ve Farsça mantık metinlerine açılan kapıdır. Bu sebeple Deobend tertibinde ardından «الْمِرْقَاةُ» ve benzeri metinler gelir.
+p: لِیکِنْ بَوَجْہِ کَمْ اِسْتِعْدَادِی وَ بِے بِضَاعَتِی کِے اِسْ پَرْ اِعْتِبَارْ نَہ ہُوَا کِہ جُو کُچھْ لِکھَا گَیَا ہَے صَحِیحْ ہُو۔ اِسْ لِئِے اِسْ رِسَالَہ کُو تَصْحِیحْ کِے لِئِے مَوْلَانَا صِدِّیقْ اَحْمَدْ صَاحِبْ مُفْتِی رِیَاسَتْ مَالِیرْ کُوٹْلَہ کِی خِدْمَتْ مِیں بھِیجَا۔ مَوْلَانَا مَمْدُوحْ نِے اِسْ نَاچِیزْ کِی تَحْرِیرْ کُو پَسَنْدْ فَرْمَایَا اَوْرْ اَحْقَرْ کِی عِزَّتْ اَفْزَائِی فَرْمَائِی اَوْرْ جَابَجَا اِسْ مِیں اِصْلَاحْ وَ تَرْمِیمْ فَرْمَا کَرْ آخِرْ مِیں تَصْدِیقْ وَ تَقْرِیظْ کِے طَوْرْ پَرْ چَنْدْ کَلِمَاتْ بھِی تَحْرِیرْ فَرْمَائِے، جُو تَبَرُّکًا اِسْ رِسَالَہ مِیں نَقْلْ کِئِے گَئِے ہَیں۔
+t: Fakat kabiliyetimin ve ilim sermayemin azlığından, yazılanların doğru olduğuna güvenemedim. Bunun için risâleyi, düzeltilmesi maksadıyla Mâlîr Kotla eyaletinin müftüsü Mevlânâ Sıddîk Ahmed Beyefendi’ye gönderdim. Kendisi bu değersizin yazısını beğendi, bu fakiri şereflendirdi, yer yer düzeltmeler yaptı; sonuna da tasdik ve takriz yollu birkaç söz yazdı. Bu sözler bereket umularak risâleye alınmıştır.
+w: بِے بِضَاعَتِی = sermayesizlik (ilim azlığı); تَصْحِیحْ = düzeltme; مَمْدُوحْ = adı övgüyle geçen kişi; تَرْمِیمْ = düzeltip tamamlama; تَقْرِیظْ = kitabı öven, onaylayan yazı
+k: Burada bir ilim âdâbı dersi var. Müellif derste denediği kitabı yine de kendi başına yayınlamaz; ehil bir göze gösterir. Mantık kitabının başında bu tavrı görmek ayrıca yerindedir: bir delilin sağlamlığını, sahibinin ona güvenmesi değil, sınanması gösterir.
+k: Sözü geçen takriz, kitabın aslına ait olmadığı için buraya alınmadı. Eski baskılarda ayrıca sayfa kenarına yazılmış Urduca hâşiyeler bulunur; onlar da başka kalemlerindir. Okuduğun metin yalnız Gengûhî’nin sözüdür.
+p: اُمِّیدْ ہَے کِہ حَضَرَاتِ مُدَرِّسِینِ مَدَارِسِ عَرَبِیَّہ اِسْ کُو قَبُولْ فَرْمَا کَرْ طَلَبَہ کُو اِسْ کِی طَرَفْ مُتَوَجِّہْ فَرْمَائِیں گِے اَوْرْ جُو کُچھْ غَلَطِی وَ سَہْوْ اِسْ مِیں پَائِیں تُو اَحْقَرْ کُو مُطَّلِعْ فَرْمَائِیں تَاکِہ اِشَاعَتْ ثَانِی کِے وَقْتْ اِسْ کُو دُرُسْتْ کَرْ دِیَا جَائِے۔ اَحْقَرْ مُحَمَّدْ عَبْدُ اللّٰہْ گَنْگُوہِی مُدَرِّسْ مَدْرَسَہ عَرَبِیَّہ کَانْدْھْلَہ، مُظَفَّرْ نَگَرْ ۱۳۳۶ھ
+t: Umulur ki Arapça medreselerinin değerli hocaları bunu kabul buyurup talebeyi ona yöneltirler ve içinde bir hata veya yanılma bulurlarsa bu fakire bildirirler ki ikinci baskıda düzeltilsin. Fakir Muhammed Abdullah Gengûhî, Kândehle Arapça medresesi müderrisi, Muzaffarnagar, 1336.
+w: مُتَوَجِّہْ فَرْمَائِیں = yöneltsinler; سَہْوْ = yanılma; مُطَّلِعْ فَرْمَائِیں = haber versinler; اِشَاعَتْ ثَانِی = ikinci baskı
+k: «غَلَطِی» ile «سَہْوْ» aynı şey değildir. Birincisi bilgiden gelen yanlıştır, ikincisi bildiği hâlde dalgınlıkla yapılan yanılma. Mantık birinciye çare olur; ikinciye çare tekrar okumaktır.
+k: Şu soruyu şimdiden cebine koy: Her akıllı insan mantık okumadan da düşünmüyor mu? Düşünür; çoğu zaman da doğru düşünür. Tıpkı Arabın nahiv okumadan doğru konuşması gibi. Fakat yanıldığında **nerede** yanıldığını göstermek için kaideye ihtiyaç vardır. Üçüncü derste müellif bunu mantığın tarifine koyacak.
+or: 16:78 | أخرجكم من بطون أمهاتكم لا تعلمون | İnsan bilgisiz doğar; sonra kulak, göz ve gönülle öğrenir. İlk ders tam buradan başlayacak: bir şeyin sûretinin zihne gelmesi.
+oz: Teysîr, mantığa yeni başlayanlar için yazılmış, derste denenmiş bir giriş risâlesidir.
+oz: Müellif Muhammed Abdullah Gengûhî’dir; dîbâce 1336 tarihlidir.
+oz: Tavsiyesi: ilk kitaplar anlatılarak ezberletilmelidir.
+oz: Kitabın birinci yarısı tasavvurlar ve tarif, ikinci yarısı tasdikler ve delildir.
+al: Müellife göre mantık niçin sarf ve nahivden daha zor gelir? | Konusu yalnız zihin ve anlayışla ilgilidir; üstelik risâleler yabancı dildedir.
+al: Müellif, kitabını yayınlamadan önce hangi iki yolla sınadı? | Talebeye bizzat okuttu ve bir âlime düzeltmesi için gönderdi.
+al: Şu cümledeki yanlışı bul: “Mantık bilmeyen hiç doğru düşünemez.” | Doğru düşünebilir; mantık hatayı fark edip yerini göstermeye yarar.
+al: Kendi cümlenle yaz: Sarf, nahiv ve mantığın her biri neyi hatadan korur? | Sarf kelimeyi, nahiv cümleyi, mantık düşünceyi.
+s: Müellif talebenin zayıflığına hangi çareyi gösterir? | İlk kitapların anlatılarak ezberletilmesi | Mantığın tamamen bırakılması | Doğrudan büyük kitaplara geçilmesi | Yalnız Farsça okunması || Dîbâcenin ilk paragrafındaki tavsiyedir.
+s: Kitap niçin Urduca yazılmıştır? | Dil yükünü kaldırıp konuyu öne çıkarmak için | Arapça mantık kitabı bulunmadığı için | Hocalar Arapça bilmediği için | Talebe Farsça şiir öğrensin diye || Müellif dil güçlüğü ile konu güçlüğünü ayırır.
+s: «تَيْسِير» kelimesinin mânâsı nedir? | Kolaylaştırma | Kısaltma | Düzeltme | Toplama || Kökü «يُسْر», kolaylıktır.
+s: «تَقْرِیظْ» ne demektir? | Kitabı onaylayan övgü yazısı | Kitabın fihristi | Kenar notu | Kitabın özeti || Sıddîk Ahmed’in yazdığı kısa yazı böyledir.
+s: Dîbâcenin sonundaki tarih hangisidir? | 1336 | 1236 | 1386 | 1439 || Müellif imzasının altına bu hicrî yılı koymuştur.
+## سبق اوّل | 1. ders: İlim nedir? Tasavvur ve tasdik
+g: Gözünü kapat ve bir elma düşün. Elma elinde değil, ama rengi ve biçimi zihninde. İşte mantığın ilk kelimesi olan **ilim** budur. Bu derste ilmi ikiye ayıracağız: yalnız resim çeken bilgi ve “evet, öyledir” diyen bilgi.
+p: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ۔ رَبِّ يَسِّرْ وَلَا تُعَسِّرْ وَتَمِّمْ بِالْخَيْرِ سَبَقْ اَوَّلْ: عِلْمْ کِی تَعْرِیفْ اَوْرْ اِسْ کِی قِسْمِیں۔ عِلْمْ: کِسِی شَئِے کِی صُورَتْ کَا تُمْہَارِے ذِہْنْ مِیں آنَا، جَیْسِے: ”زَیْدْ“ کِسِی نِے بُولَا اَوْرْ تُمْہَارِے ذِہْنْ مِیں اُسْ کِی صُورَتْ آئِی، یِہ زَیْدْ کَا عِلْمْ ہَے۔
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Rabbim, kolaylaştır, zorlaştırma ve hayırla tamamla! **Birinci ders: ilmin tarifi ve kısımları.** İlim: bir şeyin sûretinin zihnine gelmesidir. Meselâ biri “Zeyd” dedi ve zihnine onun sûreti geldi; bu, Zeyd’in ilmidir.
+w: سَبَقْ = ders; شَئِے = şey; صُورَتْ = sûret, resim; ذِہْنْ = zihin; بُولَا = söyledi
+k: “İlim” gündelik Türkçede çok bilgi, okumuşluk demektir. Mantıkçı ise kelimeyi en geniş mânâsında kullanır: tek bir şeyin zihindeki izi bile ilimdir. Çocuk annesinin sesini tanıyorsa, onda annesinin sesine dair ilim vardır.
+k: “Sûret” yalnız gözle görülen resim değildir. Balın tadı, gülün kokusu, bir ezginin sesi, “adalet”in mânâsı da zihinde birer iz bırakır; hepsi sûrettir. Ayna yalnız görüneni alır, zihin ise tadı, sesi ve mânâyı da alır.
+k: Tarifte «تُمْہَارِے ذِہْنْ مِیں», “senin zihninde” deniyor. Aynı elmayı sen de ben de biliyoruz; elma birdir, ilimler ikidir. Dışarıdaki şey **ma‘lûm**, sendeki iz **ilim**dir.
+or: 96:5 | علم الإنسان ما لم يعلم | İlim insana sonradan verilir: “İnsana bilmediğini öğretti.”
+p: عِلْمْ کِی دُو قِسْمِیں ہَیں: تَصَوُّرْ، تَصْدِیقْ۔ تَصْدِیقْ: یِہ عِلْمْ اِسْ بَاتْ کَا ہَے کِہ فُلَاں شَئِے ہَے۔ جَیْسِے کِہ تُمْ کُو اِسْ بَاتْ کَا عِلْمْ ہُو کِہ زَیْدْ عَمْرو کِے وَالِدْ ہَیں۔
+t: İlmin iki kısmı vardır: tasavvur ve tasdik. **Tasdik**, “falan şey öyledir” diye bilmektir. Meselâ Zeyd’in, Amr’ın babası olduğunu bilmen gibi.
+w: تَصَوُّرْ = tasavvur, zihinde canlandırma; تَصْدِیقْ = tasdik, hüküm verip onaylama; فُلَاں = falan; وَالِدْ = baba
+k: Tasdikte üç şey bir araya gelir: hakkında konuşulan (Zeyd), ona yüklenen (Amr’ın babası olmak) ve ikisini bağlayan “-dır”. Bağ kurulmadıkça tasdik doğmaz. “-dır” yerine “değildir” gelse de tasdiktir; çünkü reddetmek de bir hükümdür. “Zeyd, Amr’ın babası değildir” bilgisi de bu kısma girer.
+k: Kutbî bu ayrımı tek ölçüye bağlar: hüküm varsa tasdik, yoksa tasavvur. Hüküm ise bir şeyi bir şeye olumlu veya olumsuz bağlamaktır. Dersin bütün soruları bu ölçüyle çözülür: “Bu sözde bir hüküm verildi mi?”
+kd: Tasdikin tam ne olduğunda eski bir ihtilaf vardır. Filozoflara göre tasdik yalnız **hükmün** kendisidir; Fahreddîn er-Râzî’ye göre ise iki tarafın ve bağın tasavvuruyla hükmün **toplamıdır**. Bizim için sonuç değişmez: her iki görüşte de hükümsüz tasdik olmaz.
+or: 48:29 | محمد رسول الله | Tam bir hüküm: “Muhammed Allah’ın resûlüdür.” Bu cümleyi bilip benimsemek tasdiktir.
+p: تَصَوُّرْ: وُہ عِلْمْ ہَے جِسْ مِیں اِسْ قِسْمْ کَا عِلْمْ نَہ ہُو۔ جَیْسِے: صِرْفْ زَیْدْ کَا عِلْمْ، یَا مَثَلًا: زَیْدْ کَا غُلَامْ۔
+t: **Tasavvur**, içinde bu türlü bir bilgi bulunmayan ilimdir. Meselâ yalnız Zeyd’i bilmek, yahut “Zeyd’in kölesi” sözünü bilmek gibi.
+w: صِرْفْ = yalnız; غُلَامْ = köle, hizmetçi; مَثَلًا = meselâ
+k: Müellif iki misal veriyor ve ikincisi bilerek seçilmiştir: “Zeyd’in kölesi” iki kelimedir, fakat hâlâ tasavvurdur. Demek ki ölçü kelime sayısı değil, hükümdür. “Zeyd’in kölesi” deyip sussan karşındaki “Eee, ne olmuş?” diye sorar. O soru, hükmün gelmediğini gösterir.
+k: Emir, dua, soru ve temenni de tasdik değildir. “Kapıyı aç!”, “Keşke gelse!” dediğinde bir olayı haber vermiş olmazsın; kimse sana “yalan söyledin” diyemez. Tereddüt de böyledir: “Acaba yağmur yağdı mı?” diyenin zihninde taraflar vardır, karar yoktur. Kararsız bilgi tasavvurda kalır.
+dk: “Tasavvur zayıf bilgi, tasdik kuvvetli bilgidir” sanma. Fark kuvvette değil çeşittedir. Mekke’yi defalarca görmüş birinin ondaki resmi çok canlıdır, ama yine tasavvurdur; “Mekke Hicaz’dadır” dediğinde tasdike geçer.
+tb: Tasavvur ile tasdik yan yana
+| Ölçü | Tasavvur | Tasdik |
+| Zihindeki | Resim, mânâ | Verilmiş hüküm |
+| Doğru mu yanlış mı diye sorulur mu? | Hayır | Evet |
+| Misal | Soğuk su | Su soğuktur |
+| Olumsuzu | — | Su soğuk değildir |
+| Nasıl kazanılır? | Tarifle | Delille |
+p: سُوَالَاتْ: اِنْ مِثَالُوں مِیں غَوْرْ کَرُو اَوْرْ بَتَاؤْ کِہ تَصَوُّرْ کَوْنْ ہَے اَوْرْ تَصْدِیقْ کَوْنْ؟ ۱۔ زَیْدْ کَا گھُوڑَا؟ ۲۔ عَمْرو کِی بِیٹِی؟ ۳۔ عَمْرو زَیْدْ کَا غُلَامْ؟ ۴۔ بَکْرْ خَالِدْ کَا بِیٹَا ہُوگَا؟ ۵۔ سَرْدْ پَانِی؟ ۶۔ مُحَمَّدْ ﷺ اللّٰہْ کِے سَچِّے رَسُولْ ہَیں؟ ۷۔ جَنَّتْ حَقّْ ہَے؟ ۸۔ دُوزَخْ کَا عَذَابْ؟ ۹۔ قَبْرْ کَا عَذَابْ حَقّْ ہَے؟ ۱۰۔ مَکَّہ مُعَظَّمَہ؟
+t: **Sorular:** Bu misalleri düşün ve hangisinin tasavvur, hangisinin tasdik olduğunu söyle: 1. Zeyd’in atı. 2. Amr’ın kızı. 3. Amr, Zeyd’in kölesi. 4. Bekir, Hâlid’in oğlu olsa gerek. 5. Soğuk su. 6. Muhammed (sallallâhu aleyhi ve sellem) Allah’ın hak resûlüdür. 7. Cennet haktır. 8. Cehennem azabı. 9. Kabir azabı haktır. 10. Mekke-i Mükerreme.
+w: غَوْرْ کَرُو = düşün, incele; سَرْدْ = soğuk; دُوزَخْ = cehennem; سَچِّے = doğru, hak
+k: Dördüncü soruya dikkat et. Urduca «ہُوگَا» burada kesinlik değil, ihtimal bildirir: “olsa gerek, herhâlde odur.” Söyleyen karar vermemiştir; bu yüzden cümle biçiminde olduğu hâlde tasavvurda kalır. Üçüncüde ise cümleyi bitiren «ہَے» (“-dır”) yoktur; bağ kurulmadığı için tasavvurdur.
+k: Bir işaret: Urducada tasdiklerin sonunda «ہَے» veya «ہَیں» bulur, Türkçede “-dır” veya “-dir” ararsın. Arapçada bu bağ çoğu zaman yazılmaz: «الْجَنَّةُ حَقٌّ» “cennet haktır” demektir; bağ gizlidir. Bu bağın adını tasdikler bölümünde öğreneceksin.
+tb: Müellifin sorularının cevapları
+| No | Söz | Cevap |
+| 1, 2 | Zeyd’in atı; Amr’ın kızı | Tasavvur |
+| 3 | Amr, Zeyd’in kölesi (hükümsüz) | Tasavvur |
+| 4 | Olsa gerek (tereddüt) | Tasavvur |
+| 5, 8, 10 | Soğuk su; cehennem azabı; Mekke | Tasavvur |
+| 6, 7, 9 | Hak resûldür; haktır; haktır | Tasdik |
+oz: İlim, bir şeyin sûretinin zihne gelmesidir.
+oz: İçinde hüküm bulunan ilim tasdik, bulunmayan tasavvurdur.
+oz: Hüküm olumlu da olumsuz da olabilir; ikisi de tasdiktir.
+oz: Tamlama, emir, soru ve tereddüt tasavvurda kalır.
+al: “Yağmur yağmıyor” bilgisi tasavvur mu, tasdik mi? | Tasdik; olumsuz da olsa hüküm vardır.
+al: “Arkadaşımın mavi kapaklı kitabı” kaç kelimedir ve hangi kısma girer? | Dört kelimedir; hüküm olmadığı için tasavvurdur.
+al: “Soğuk su” sözünü tasdike çevir. | “Su soğuktur”; bağ eklenince hüküm doğar.
+al: «اِغْفِرْ لِي» (beni bağışla) duasını bilmek niçin tasdik sayılmaz? | Bir olayı haber vermez, ister; doğru veya yanlış denemez.
+s: Mantıkta ilim nedir? | Bir şeyin sûretinin zihne gelmesi | Çok kitap okumuş olmak | Bir şeyi gözle görmek | Bir hükmü ispat etmek || Tarif en basit bilgiyi de içine alır.
+s: Tasdiki tasavvurdan ayıran nedir? | Hüküm bulunması | Kelime sayısı | Bilginin kuvveti | Söyleyenin âlim olması || Kutbî de ölçüyü hükme bağlar.
+s: Hangisi tasdiktir? | Kabir azabı haktır | Zeyd’in atı | Soğuk su | Keşke gelse || Yalnız birincide hüküm verilmiştir.
+s: “Bekir herhâlde Hâlid’in oğludur” niçin tasavvurdur? | Söyleyen karar vermemiştir | İki isim geçmiştir | Söz olumsuzdur | Bekir tanınmamaktadır || Tereddütte hüküm yoktur.
+s: “Zeyd ayakta değildir” bilgisi nedir? | Tasdik | Tasavvur | İkisi de değil | Yalnız lafız || Bir şeyi nefyetmek de hükümdür.
+## سبق دوم | 2. ders: Bedîhî ve nazarî
+g: Bazı bilgiler kapıyı çalmadan girer, bazıları için yol yürümek gerekir. “Ateş” denince kimseden açıklama istemezsin; “mu‘reb” denince istersin. Bu ders tasavvuru da tasdiki de bu bakımdan ikiye ayırır. Mantığa niçin muhtaç olduğumuz da buradan çıkacak.
+p: سَبَقْ دُوُمْ: تَصَوُّرْ وَ تَصْدِیقْ کِی قِسْمِیں۔ تَصَوُّرْ کِی دُو قِسْمِیں ہَیں: تَصَوُّرْ بَدِیہِی، تَصَوُّرْ نَظَرِی۔ تَصَوُّرْ بَدِیہِی: اَیْسِی شَئِے کَا عِلْمْ ہَے کِہ اُسْ کِی تَعْرِیفْ بَتَانِے کِی ضَرُورَتْ نَہ ہُو اَوْرْ بِغَیْرْ تَعْرِیفْ کِے سَمَجھْ مِیں آ جَائِے۔ جَیْسِے: پَانِی، آگْ، گَرْمِی، سَرْدِی، کِہ سُنْتِے ہِی یِہ چِیزِیں ہَمَارِی سَمَجھْ مِیں آ جَاتِی ہَیں جِسْ کِی تَعْرِیفْ کِی ضَرُورَتْ نَہِیں۔
+t: **İkinci ders: tasavvur ve tasdikin kısımları.** Tasavvurun iki kısmı vardır: bedîhî tasavvur, nazarî tasavvur. **Bedîhî tasavvur**, tarifini bildirmeye ihtiyaç olmayan, tarifsiz anlaşılan şeyin ilmidir. Su, ateş, sıcak, soğuk gibi: bunları duyar duymaz anlarız, tariflerine ihtiyaç yoktur.
+w: بَدِیہِی = apaçık, kendiliğinden bilinen; تَعْرِیفْ = tarif; بِغَیْرْ = -sız, olmadan; سُنْتِے ہِی = duyar duymaz
+k: «بَدِيهِيّ» kökünde “ansızın gelmek” mânâsı vardır. Bedîhî bilgi düşünce yolculuğu gerektirmeden gelir. Kutbî tarifi şöyle verir: bedîhî, elde edilmesi düşünmeye ve kazanmaya bağlı olmayandır; misali de sıcaklık ve soğukluktur (Kutbî).
+k: Suyu tarif etmeye kalkan ne der? “Renksiz, kokusuz, akıcı cisim.” Dinleyen suyu bu sözden değil, bardaktan tanımıştır; tarif ona yeni bir şey öğretmez. Bedîhî budur: tarif **edilemez** demek değil, tarife **muhtaç değildir** demektir.
+p: تَصَوُّرْ نَظَرِی: اُسْ شَئِے کَا عِلْمْ ہَے کِہ بِغَیْرْ تَعْرِیفْ کِئِے وُہ ہَمَارِی سَمَجھْ مِیں نَہ آئِے جَیْسِے: اِسْمْ، فِعْلْ، حَرْفْ، مُعْرَبْ، مَبْنِی، جِنّْ، فِرِشْتَہ، بھُوتْ، دِیوْ وَغَیْرَہ۔
+t: **Nazarî tasavvur**, tarif edilmeden anlayamadığımız şeyin ilmidir. İsim, fiil, harf, mu‘reb, mebnî, cin, melek, hortlak, dev ve benzerleri gibi.
+w: نَظَرِی = düşünmeyle, tarifle kazanılan; مُعْرَبْ = sonu değişen kelime; مَبْنِی = sonu değişmeyen kelime; فِرِشْتَہ = melek; بھُوتْ = hortlak, hayalet; دِیوْ = dev
+k: Misaller iki kümeden seçilmiş. Birincisi ilim terimleri: isim, fiil, mu‘reb. Bunların mânâsını o ilmin sahipleri koyar; anlatılmadan bilinmez. İkincisi duyularla görülmeyenler: cin, melek. Bunlar da habere ve tarife dayanır.
+kd: Hortlak ve dev halkın hayalinde yaşayan şeylerdir. Müellif onları “vardır” diye değil, **adını duyunca açıklama isteyen** kelimeler diye anar. Tasavvur bir şeyin varlığını iddia etmez; olmayan şey de tasavvur edilebilir.
+dk: Bedîhîlik kişiye göre değişebilir. Denizi hiç görmeyen biri için “gelgit” nazarîdir, balıkçı için bedîhî. Nahiv okumuş biri “fâil” deyince düşünmez. Bu, kelimenin aslen nazarî oluşunu bozmaz; o, yolu bir kere yürümüş, artık kapının önünde oturuyordur.
+p: تَصْدِیقْ کِی بھِی اِسِی طَرَحْ دُو قِسْمِیں ہَیں: تَصْدِیقْ بَدِیہِی، تَصْدِیقْ نَظَرِی۔ تَصْدِیقْ بَدِیہِی: وُہ تَصْدِیقْ ہَے جِسْ کِے لِئِے دَلِیلْ بَتَانِے کِی ضَرُورَتْ نَہ ہُو۔ جَیْسِے: دُو چَارْ کَا آدْھَا اَوْرْ اِیکْ چَارْ کَا چَوْتھَائِی ہَے۔
+t: Tasdikin de aynı şekilde iki kısmı vardır: bedîhî tasdik, nazarî tasdik. **Bedîhî tasdik**, delil göstermeye ihtiyaç olmayan tasdiktir. İki, dördün yarısıdır; bir, dördün çeyreğidir gibi.
+w: دَلِیلْ = delil; آدْھَا = yarım; چَوْتھَائِی = dörtte bir, çeyrek
+k: Farka dikkat et: tasavvurda “tarife muhtaç mı?” diye sorduk, tasdikte “**delile** muhtaç mı?” diye soruyoruz. Tarif resmi netleştirir, delil hükmü ispat eder. Birine “ateş nedir?” diye sorulur, ötekine “niçin öyledir?”
+k: Kutbî’nin tasdik misali daha da temeldir: olumlu ile olumsuzun ikisi birden bulunmaz, ikisi birden kalkmaz (Kutbî). “Bu kapı ya açıktır ya açık değildir” sözüne kimse delil istemez. Bu cümle, tasdikler bölümündeki tenâkuz dersinin de temelidir.
+p: تَصْدِیقْ نَظَرِی: وُہ تَصْدِیقْ ہَے جِسْ کِے لِئِے دَلِیلْ بَتَانِے کِی ضَرُورَتْ ہُو۔ جَیْسِے: پَرِیَاں مَوْجُودْ ہَیں۔ عَالَمْ بَنَانِے وَالَا اَوْرْ تَصَرُّفْ کَرْنِے وَالَا اِیکْ ذَاتْ پَاکْ ہَے۔
+t: **Nazarî tasdik**, delil göstermeye ihtiyaç olan tasdiktir. “Periler vardır” ve “Âlemi yaratan ve onda tasarruf eden, tek bir pâk zâttır” gibi.
+w: پَرِیَاں = periler; عَالَمْ = âlem, evren; تَصَرُّفْ کَرْنِے وَالَا = tasarruf eden, işleri çeviren; ذَاتْ پَاکْ = noksandan uzak zât
+k: İkinci misal bize şunu öğretir: nazarî olmak “şüpheli” olmak değildir. Yaratıcının birliği kesin bilgidir; fakat bu kesinliğe **delille** varılır. Kur’an’ın insanı göğe, yere ve kendi nefsine bakmaya çağırması bu yüzdendir.
+k: Kısa bir delil kuralım. Âlemde her şey birbirine uyan tek bir düzen içindedir. İki müstakil idareci olsaydı ve iradeleri çatışsaydı düzen bozulurdu. Düzen bozulmamıştır; öyleyse idare eden birdir. İşte tek bir hükmü üç cümle taşıdı. Nazarî hüküm, böyle bir taşıyıcı isteyen hükümdür.
+k: Her bilgi bedîhî olsaydı kimse öğrenmeye muhtaç olmaz, hiçbir şey bize meçhul kalmazdı. Her bilgi nazarî olsaydı bilinene varmak için bir bilinen, ona varmak için bir başkası gerekir, iş ya dönüp başa gelir ya sonsuza uzanırdı. Demek ki bir kısmı bedîhî, bir kısmı nazarîdir; nazarîler bedîhîler üzerine kurulur (Kutbî). Bina gibi: temel yerde hazırdır, katlar çıkılır.
+or: 52:35 | أم خلقوا من غير شيء | Nazarî bir hükme delille götüren soru: “Yoksa onlar yaratıcısız mı yaratıldılar?”
+or: 51:21 | وفي أنفسكم أفلا تبصرون | Delilin malzemesi yakındadır: “Kendi nefislerinizde de; görmüyor musunuz?”
+p: سُوَالَاتْ: دَرْجْ ذَیْلْ مِثَالُوں مِیں بَتَاؤْ کِہ تَصَوُّرْ وَ تَصْدِیقْ کِسْ قِسْمْ کَا ہَے؟ ۱۔ پُلِ صِرَاطْ؟ ۲۔ جَنَّتْ؟ ۳۔ قَبْرْ کَا عَذَابْ؟ ۴۔ چَانْدْ؟ ۵۔ آسْمَانْ؟ ۶۔ دُوزَخْ مَوْجُودْ ہَے؟ ۷۔ تَرَازُو اَعْمَالْ کَا؟ ۸۔ جَنَّتْ کِے خَزَانِے؟ ۹۔ عَمْرو کَا بِیٹَا کھَڑَا ہَے؟ ۱۰۔ کَوْثَرْ جَنَّتْ کَا حَوْضْ ہَے؟ ۱۱۔ آفْتَابْ رَوْشَنْ ہَے؟
+t: **Sorular:** Aşağıdaki misallerde tasavvur ve tasdikin hangi kısım olduğunu söyle: 1. Sırat köprüsü. 2. Cennet. 3. Kabir azabı. 4. Ay. 5. Gök. 6. Cehennem vardır. 7. Amellerin terazisi. 8. Cennetin hazineleri. 9. Amr’ın oğlu ayaktadır. 10. Kevser cennetin havuzudur. 11. Güneş parlaktır.
+w: دَرْجْ ذَیْلْ = aşağıdaki; تَرَازُو = terazi; خَزَانِے = hazineler; حَوْضْ = havuz; آفْتَابْ = güneş
+k: Her soruda iki adım at. **Bir:** hüküm var mı? Yoksa tasavvur, varsa tasdik. **İki:** tasavvursa “tarife muhtaç mı?”, tasdikse “delile muhtaç mı?” diye sor. Âhiretle ilgili hükümlerin delili vahiydir; aklın tek başına varacağı veya gözün göreceği şeyler değildir. O yüzden nazarî kısma girerler.
+tb: Müellifin sorularının cevapları
+| No | Söz | Cevap |
+| 1, 2, 3, 7, 8 | Sırat, cennet, kabir azabı, amel terazisi, cennet hazineleri | Nazarî tasavvur |
+| 4, 5 | Ay, gök | Bedîhî tasavvur |
+| 6, 10 | Cehennem vardır; Kevser cennetin havuzudur | Nazarî tasdik |
+| 9, 11 | Amr’ın oğlu ayaktadır (görene göre); güneş parlaktır | Bedîhî tasdik |
+oz: Tarifsiz anlaşılan tasavvur bedîhî, tarif isteyen nazarîdir.
+oz: Delilsiz kabul edilen tasdik bedîhî, delil isteyen nazarîdir.
+oz: Nazarî, şüpheli demek değildir; kesinliğe delille varılan demektir.
+oz: Nazarî bilgiler bedîhîlerin üzerine kurulur.
+al: “Üçgen üç kenarlıdır” ile “Üçgenin iç açıları toplamı iki dik açıdır” hükümlerini karşılaştır. | Birincisi bedîhî, ikincisi ispat istediği için nazarî tasdiktir.
+al: “Tuz” ve “idgam” tasavvurlarını ayır. | Tuz bedîhî; idgam sarf terimidir, tarif ister, nazarîdir.
+al: Biri “Allah’ın birliği nazarîdir” derse bu küfür müdür, terim midir? | Terimdir; “delille bilinir” demektir, şüphe bildirmez.
+al: Bedîhî bir tasdik ve ona dayanan nazarî bir tasdik söyle. | Meselâ “bütün parçasından büyüktür” bedîhî; “bu sandık odaya sığmaz” ölçüp ona dayanarak varılan hükümdür.
+s: Bedîhî tasavvur hangisidir? | Sıcaklık | Mebnî | Melek | Harf || Duyulur duyulmaz anlaşılır, tarif istemez.
+s: Nazarî tasdik neye muhtaçtır? | Delile | Tarife | Ezbere | Resme || Tarif tasavvurun, delil tasdikin ihtiyacıdır.
+s: “Âlemin yaratıcısı birdir” hükmü için hangisi doğrudur? | Nazarî ve kesindir | Bedîhî ve kesindir | Nazarî ve şüphelidir | Tasavvurdur || Delille varılır, sonunda kesindir.
+s: “İki, dördün yarısıdır” nedir? | Bedîhî tasdik | Nazarî tasdik | Bedîhî tasavvur | Nazarî tasavvur || Hüküm vardır, delil istemez.
+s: Bütün bilgiler nazarî olsaydı ne olurdu? | Hiçbir bilgiye varılamazdı | Her şey kolayca bilinirdi | Delile gerek kalmazdı | Yalnız tasavvur kalırdı || Her bilgi başka bir bilgiye muhtaç olur, zincir kopmazdı.
+## سبق سوم | 3. ders: Nazar, fikir ve mantık
+g: Nazarî bilgiye bir yolculukla varıldığını söyledik. Bu yolculuğun adı **fikir**, yol haritası **mantık**tır. Bu derste bir ilme başlarken sorulan üç soruyu mantık için cevaplayacağız: Nedir? Ne işe yarar? Neyi inceler?
+p: سَبَقْ سِوُمْ: نَظَرْ وَ فِکْرْ وَ مَنْطِقْ کِی تَعْرِیفْ اَوْرْ مَنْطِقْ کِی غَرَضْ وَ مَوْضُوعْ۔ دُو یَا زِیَادَہ تَصَوُّرْ کُو آپَسْ مِیں مِلَا کَرْ کِسِی نَا مَعْلُومْ تَصَوُّرْ کُو حَاصِلْ کَرْتِے ہَیں۔ جَیْسِے: مَثَلًا ہَمْ کُو حَیْوَانْ کَا عِلْمْ ہَے اَوْرْ نَاطِقْ کَا، دُونُوں کُو مِلَایَا تُو حَیْوَانْ نَاطِقْ ہُوَا۔ اِنْ دُو تَصَوُّرُوں سِے ہَمْ کُو اِنْسَانْ نَا مَعْلُومْ کَا عِلْمْ ہُو گَیَا اَوْرْ اِنْ دُو تَصَوُّرُوں مَعْلُومْ کُو جِنْ سِے نَا مَعْلُومْ تَصَوُّرْ کَا عِلْمْ ہُوَا ہَے تَعْرِیفْ اَوْرْ مُعَرِّفْ کَہْتِے ہَیں۔
+t: **Üçüncü ders: nazar, fikir ve mantığın tarifi; mantığın gayesi ve konusu.** İki veya daha çok tasavvuru birbirine ekleyerek bilinmeyen bir tasavvur elde ederiz. Meselâ hayvanı biliyoruz, nâtıkı da biliyoruz; ikisini birleştirince “hayvân-ı nâtık” oldu. Bu iki tasavvurdan, bilmediğimiz “insan”ın bilgisi çıktı. Bilinmeyen tasavvuru bize öğreten bu iki bilinen tasavvura **tarif** ve **muarrif** denir.
+w: مِلَا کَرْ = birleştirerek; نَا مَعْلُومْ = bilinmeyen; نَاطِقْ = düşünüp konuşan; مُعَرِّفْ = tarif eden, tanıtan
+k: “Hayvân-ı nâtık” ifadesini bugünkü Türkçeyle okuma. Mantıkta **hayvan**, “canlı; duyan ve iradesiyle hareket eden varlık” demektir; hakaret değildir. **Nâtık** da yalnız “konuşan” değil, “düşünen, mânâları kavrayan”dır. Konuşma bu düşünmenin dışa vuran işaretidir. Papağan ses çıkarır ama nâtık değildir.
+k: İşleyişi gündelik bir misalde gör. Bir çocuk “zürafa” kelimesini ilk defa duydu. Ona “uzun boyunlu, benekli, otçul bir hayvan” dersin. “Uzun”, “boyun”, “benek”, “ot” onun bildiği şeylerdi; sen onları yan yana dizdin, bilmediği bir varlık zihninde belirdi. Yeni malzeme vermedin, eski malzemeyi **dizdin**.
+p: اِسِی طَرَحْ دُو تَصْدِیقْ یَا زِیَادَہ کُو مِلَا کَرْ کِسِی نَا مَعْلُومْ تَصْدِیقْ کُو مَعْلُومْ کَرْتِے ہَیں۔ جَیْسِے: ہَمْ کُو یِہ بَاتْ مَعْلُومْ ہَے کِہ اِنْسَانْ جَانْدَارْ ہَے اَوْرْ یِہ بھِی عِلْمْ ہَے کِہ ہَرْ جَانْدَارْ جِسْمْ وَالَا ہَے۔ اِنْ دُونُوں بَاتُوں کُو ہَمْ نِے مِلَایَا تُو ہَمْ کُو اِسْ بَاتْ کَا عِلْمْ ہُوَا کِہ اِنْسَانْ جِسْمْ وَالَا ہَے اَوْرْ اِنْ دُو تَصْدِیقْ مَعْلُومْ کُو جِنْ سِے نَا مَعْلُومْ تَصْدِیقْ حَاصِلْ کَرْتِے ہَیں، دَلِیلْ اَوْرْ حُجَّتْ کَہْتِے ہَیں۔
+t: Aynı şekilde iki veya daha çok tasdiki birleştirerek bilinmeyen bir tasdiki öğreniriz. Meselâ insanın canlı olduğunu biliyoruz; her canlının cisim sahibi olduğunu da biliyoruz. Bu iki bilgiyi birleştirince insanın cisim sahibi olduğunu öğrendik. Bilinmeyen tasdiki elde ettiğimiz bu iki bilinen tasdike **delil** ve **hüccet** denir.
+w: جَانْدَارْ = canlı; جِسْمْ وَالَا = cismi olan; دَلِیلْ = delil; حُجَّتْ = hüccet, ispat vesilesi
+k: İki yol birbirine paraleldir. Bilinen tasavvurlar → **tarif** → yeni tasavvur. Bilinen tasdikler → **delil** → yeni tasdik. Kitabın iki yarısı bu iki satırdan doğar; kalan her ders bu satırlardan birinin parçasını hazırlar.
+kd: Kutbî’nin aynı yerdeki delil misali şudur: âlem değişmektedir, her değişen sonradan olmadır; öyleyse âlem sonradan olmadır (Kutbî). “Değişen” kelimesi iki bilgiyi birbirine bağlayan halkadır. Kıyas dersinde bu halkaya **hadd-i evsat** diyeceğiz.
+tb: İki paralel yol
+| Elde olan | Yaptığımız iş | Adı | Varılan |
+| Hayvan + nâtık | Tasavvurları dizmek | Tarif, muarrif | İnsan tasavvuru |
+| İnsan canlıdır + her canlı cisimdir | Tasdikleri dizmek | Delil, hüccet | “İnsan cisimdir” tasdiki |
+p: اِسْ طَرَحْ دُو عِلْمُوں یَا زِیَادَہ کُو مِلَا کَرْ کِسِی شَئِے نَا مَعْلُومْ کِے مَعْلُومْ کَرْنِے کُو فِکْرْ اَوْرْ نَظَرْ کَہْتِے ہَیں۔ کَبھِی اِسْ مِلَانِے اَوْرْ تَرْتِیبْ مِیں غَلَطِی بھِی ہُو جَاتِی ہَے۔ اَیْسِی غَلَطِی کِی اِصْلَاحْ جِسْ عِلْمْ سِے ہُو، وُہ مَنْطِقْ ہَے۔ پَسْ مَنْطِقْ: وُہ عِلْمْ ہَے جِسْ سِے کِسِی شَئِے کِی تَعْرِیفْ اَوْرْ دَلِیلْ بَنَانِے مِیں خَطَا ہُونِے سِے حِفَاظَتْ ہُو اَوْرْ غَرَضْ: اِسْ عِلْمْ کِی فِکْرْ اَوْرْ غَوْرْ کَا صَحِیحْ ہُونَا ہُوَا۔
+t: Böylece iki veya daha çok bilgiyi birleştirip bilinmeyen bir şeyi bilinir kılmaya **fikir** ve **nazar** denir. Bazen bu birleştirme ve sıralamada yanlışlık da olur. Böyle bir yanlışın düzeltilmesi hangi ilimle oluyorsa o, mantıktır. Öyleyse **mantık**, bir şeyin tarifini ve delilini kurarken hataya düşmekten koruyan ilimdir. **Gayesi**, bu ilimle düşünmenin doğru olmasıdır.
+w: فِکْرْ = fikir, düşünme; نَظَرْ = nazar, düşünerek araştırma; تَرْتِیبْ = dizme, sıralama; خَطَا = hata; غَرَضْ = gaye, maksat
+k: Fikrin tarifinde can alıcı kelime «تَرْتِیبْ», tertiptir. Kutbî onu şöyle açar: sözlükte her şeyi yerine koymak; terimde çok şeyi, hepsine tek ad verilebilecek ve aralarında önce–sonra bağı bulunacak şekilde dizmek. Dizmek için en az iki şey gerekir; tek şey dizilmez (Kutbî).
+k: Hata iki yerden girer: **malzemeden** ve **dizilişten**. Çürük tuğla ile düzgün duvar örülmez; sağlam tuğla eğri dizilirse duvar yine yıkılır. Malzeme hatası: “Her uçan kuştur, yarasa uçar, öyleyse yarasa kuştur.” İlk cümle yanlıştır. Diziliş hatası: “Her at canlıdır, her insan canlıdır, öyleyse her insan attır.” İki cümle de doğrudur, sonuç yanlıştır; kusur dizilişte. Kitabın sonunda birincisine **madde**, ikincisine **sûret** diyeceğiz.
+k: Mantığın tarifi bir alet tarifidir: marangozun gönyesi gibi. Gönye tahta vermez, tahtanın eğri kesilip kesilmediğini gösterir. Mantık da sana bilgi vermez; bildiklerinden çıkardığın sonucun eğri olup olmadığını gösterir. Bunun için ona **âlet ilmi** denir.
+dk: “Mantık bilen yanılmaz” deme. Koruyan şey kaideyi bilmek değil, **gözetmektir**. Trafik kaidesini bilen sürücü de ona uymazsa kaza yapar.
+p: اِسْ کِے بَعْدْ یِہ سَمْجھُو کِہ جِسْ شَئِے کِے حَالَاتْ سِے کِسِی عِلْمْ مِیں بَحْثْ ہُو، وُہ شَئِے اُسْ عِلْمْ کَا مَوْضُوعْ ہَے۔ مَنْطِقْ کَا مَوْضُوعْ: وُہ تَعْرِیفَاتْ اَوْرْ دَلِیلِیں ہَیں، جِنْ سِے نَہ جَانِے ہُوئِے تَصَوُّرْ اَوْرْ نَہ جَانِی ہُوئِی تَصْدِیقْ کَا عِلْمْ حَاصِلْ ہُو۔
+t: Bundan sonra şunu anla: bir ilimde hangi şeyin hâlleri inceleniyorsa o şey, o ilmin **konusudur**. Mantığın konusu, bilinmeyen tasavvuru ve bilinmeyen tasdiki öğreten tarifler ve delillerdir.
+w: حَالَاتْ = hâller, durumlar; بَحْثْ ہُو = söz konusu edilir, incelenir; مَوْضُوعْ = konu; دَلِیلِیں = deliller
+k: Tıp insan bedenini sağlık ve hastalık bakımından inceler; konusu bedendir. Nahvin konusu kelimenin cümle içindeki hâlidir. Bir ilmin konusunu bilmek, ona hangi soruyu soracağını bilmektir. Nahivciye “bu haber doğru mu?” diye sormazsın.
+k: Mantık her tarifi ve delili tek tek incelemez; “insanın tarifi budur, suyun tarifi şudur” demez. Genel şartları koyar: sağlam tarif nasıl kurulur, hangi diziliş sonuç verir? Bir terzi kalıbı gibi; kumaş değişir, kalıp aynıdır.
+kd: «مَوْضُوعْ» kelimesi bu kitapta üç yerde, üç ayrı mânâda karşına çıkacak: ilmin konusu (bu ders), mânâ için konulmuş lafız (dördüncü ders), cümlenin hakkında konuşulan tarafı (tasdiklerin ikinci dersi). Hangi derste olduğuna bak, ona göre anla.
+p: سُوَالَاتْ: ۱۔ نَظَرْ اَوْرْ فِکْرْ کِی تَعْرِیفْ کَرُو؟ ۲۔ مَنْطِقْ کِی تَعْرِیفْ کَرُو؟ ۳۔ مَنْطِقْ کِی غَرَضْ کِیَا ہَے؟ ۴۔ مَوْضُوعْ کِسِے کَہْتِے ہَیں؟ ۵۔ مَنْطِقْ کَا مَوْضُوعْ کِیَا ہَے؟
+t: **Sorular:** 1. Nazar ve fikri tarif et. 2. Mantığı tarif et. 3. Mantığın gayesi nedir? 4. Konu neye denir? 5. Mantığın konusu nedir?
+w: کَرُو = yap, et; کِسِے کَہْتِے ہَیں = neye derler
+k: Bu beş sorunun cevabı dersin içindedir; ama kitaba bakmadan, kendi cümlenle söylemeyi dene. Şu iki soruyu karıştırmadığını kontrol et: “Mantık neyi inceler?” (konu) ve “Mantık ne işe yarar?” (gaye). Çoğu talebe ikisine aynı cevabı verir.
+tb: Kısa cevaplar
+| Soru | Cevap |
+| Nazar ve fikir | Bilinenleri dizip bilinmeyene varmak |
+| Mantık | Tarif ve delil kurarken hatadan koruyan ilim |
+| Gayesi | Düşünmenin doğru olması |
+| Konu | Hâlleri o ilimde incelenen şey |
+| Mantığın konusu | Bilinmeyene götüren tarifler ve deliller |
+oz: Bilinen tasavvurların dizilişi tarif, bilinen tasdiklerin dizilişi delildir.
+oz: Bilinenleri dizerek bilinmeyene varmaya fikir ve nazar denir.
+oz: Mantık bu dizişte hatadan korur; gayesi doğru düşünmedir.
+oz: Bir ilmin konusu, hâlleri o ilimde incelenen şeydir; mantığınki tarif ve delildir.
+al: “Kelime tek mânâ için konulmuş lafızdır” sözü tarif mi, delil mi? | Tarif; bilinmeyen bir tasavvuru öğretir.
+al: “Bu su kaynıyor, her kaynayan su sıcaktır, öyleyse sıcaktır” sözünde dizilen nedir? | İki tasdik; bu bir delildir.
+al: “Her kedi canlıdır, her köpek canlıdır, öyleyse her kedi köpektir.” Hata nerede? | Cümleler doğru, diziliş yanlış; hata sûrettedir.
+al: Tıbbın konusu ile gayesini ayır. | Konusu insan bedeni, gayesi sağlığı korumak ve hastalığı gidermektir.
+s: Bilinen iki tasdiki birleştirip yeni bir tasdik veren şeye ne denir? | Delil | Tarif | Tasavvur | Konu || Tasdiklerin yolu delil, tasavvurların yolu tariftir.
+s: Fikrin tarifinde “dizmek” niçin en az iki bilgi ister? | Tek şey dizilemez | Tek bilgi yanlıştır | İki bilgi daha kolaydır | Delil üç cümledir || Kutbî tertibi böyle açıklar.
+s: “Her uçan kuştur” cümlesiyle kurulan yanlış sonuçta hata nerededir? | Malzemede | Dizilişte | Dilde | Hiçbir yerde || Öncüllerden biri baştan yanlıştır.
+s: Mantığın gayesi hangisidir? | Düşünmenin doğru olması | Kelimenin sonunu bilmek | Tartışmada galip gelmek | Çok terim ezberlemek || Müellif gayeyi böyle belirler.
+s: Bir ilmin konusu nedir? | Hâlleri o ilimde incelenen şey | O ilmin faydası | O ilmi kuran kişi | O ilmin en meşhur kitabı || Fayda gayedir, konu değildir.
+s: Mantıkta “hayvan” ne demektir? | Duyan ve iradesiyle hareket eden canlı | Yalnız dört ayaklılar | Aklı olmayan varlık | Büyüyen her cisim || Bitki de büyür ama duymaz, iradesiyle hareket etmez.
