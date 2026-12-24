@@ -4,7 +4,7 @@
 
 ## Sıra (her seferinde tek kitap)
 1. `berahin` Ümmü’l-berâhîn: **bitti, yayında**
-2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı): **bitti**, yayın onayı bekliyor
+2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı): **bitti, yayında**
 3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı): **sırada**
 
 Mâlikî kitapları (Ahdarî, Aşmâviyye) durur. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.

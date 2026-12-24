@@ -4,11 +4,11 @@ Komut: `KOMUT-AKAID-FIKIH.md`. Her seferinde tek kitap.
 | Kitap | Metin | Ünite | Baştan sona okundu | Kayıt, PDF, ekran |
 |---|---|---|---|---|
 | berahin | tamam, kaynakla yalnız imlâ farkı var | 19 / 19 | evet, düzeltildi | tamam, yayında (sw v1121) |
-| gaye | **bitti** (`gaye1`–`gaye9`), yayın onayı bekliyor | 65 ünite, 262 paragraf | evet (şerh satırları); mu‘temed denetimi yalnız seçme meselelerde | – |
+| gaye | **bitti** (`gaye1`–`gaye9`) | 65 ünite, 262 paragraf | evet (şerh satırları); mu‘temed denetimi yalnız seçme meselelerde | tamam, yayında (sw v1122) |
 | nurizah | metin hazırlanacak | – | – | – |
 
 ## Notlar
-- `gaye` (dal: `gaye`): yazıldı, kayıt, PDF ve ekran denemesi yapıldı. Kalan tek iş yayın: onay gelince `?v=` ve `sw.js` sürümü yükseltilip `main` ve `kadem`’e gönderilir.
+- `gaye` (dal: `gaye`): yazıldı, kayıt, PDF ve ekran denemesi yapıldı. 24 Aralık 2026’da yayınlandı.
 - `gaye` için mu‘temed denetimi sınırlı (seçme meseleler). Hanefî farkı zekâttan sonra Muhtasaru’l-Kudûrî’den (124336). Okunan sayfalar: `kaynak/gaye-serh-notlar.txt`. Dipnotsuz paragraf kalmadı (`dipnot.py`).
 - `ky:` satırı `serh.py`, `pdf_serh.py` ve `medreseler.js`’e eklendi; eski kitapları etkilemez.
 - Dipnot (`[^1]`) desteği kuruldu; `berahin` eski usulde “Kaynak” kutusuyla kaldı.
