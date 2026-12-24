@@ -6,7 +6,7 @@ Biten ünite burada işaretlenir; işaretsiz olan bitmemiştir.
 | penc | tamam (s. 2–71 gözle okundu) | 1–43 (43) | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 | tmantik | tamam (Büşrâ baskısı; 1920 baskısına ulaşılamadı) | 1–28 / 28 | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 | siga | tamam (s. 2–104 gözle okundu) | 1–16 (yaklaşık 46) | hayır | hayır |
-| hnahv | s. 2–47 okundu ve yazıldı (esas: eski Hint metni, 128 yaprak) | 1–31 (dosya 1–4) | hayır | hayır |
+| hnahv | s. 2–66 okundu ve yazıldı (esas: eski Hint metni, 128 yaprak) | 1–44 (dosya 1–6) | hayır | hayır |
 | mirkat | – | – | hayır | hayır |
 
 ## Notlar
