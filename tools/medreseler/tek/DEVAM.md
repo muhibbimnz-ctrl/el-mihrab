@@ -1,6 +1,6 @@
 # Tek kitap: kalan iş (24 Aralık 2026)
 
-Her şey `tek-kitap` dalındadır; `main`'e hiçbir şey konmadı, yayın için kullanıcının onayı beklenir. Biten işi yeniden yapma, ekranı ve aracı yeniden yazma.
+Her şey `tek-kitap` dalındadır; 24 Aralık 2026'da kullanıcının onayıyla `main`'e konup yayımlandı. Biten işi yeniden yapma, ekranı ve aracı yeniden yazma.
 
 ## Biten
 - Birleştirici, okuma ekranı, eski etkinliklerin Alıştır/Sına karşılığı, eski adresler, eski kayıt aktarımı, parça parça indirme, PDF üreticisi, otomatik denetim (`denetle.py`, `dene.py`), README ve KOMUT notları.
@@ -11,7 +11,7 @@ Her şey `tek-kitap` dalındadır; `main`'e hiçbir şey konmadı, yayın için 
 - İzhâr 22-24 tamam; on iki kitabın hepsinde giriş, özet ve kelime var.
 - Kullanıcı kararı: tek kontrol yeterli, 2. kontrol yapılmayacak. (Katr'ın 2. kontrolü bitmiş ve işlenmişti.) Emsile, Binâ, Maksûd, İzzî, Kâfiye ve İzhâr 0-21'in 1. kontrol raporu alınamamıştı; bunlarda okunmamış ünite olabilir.
 - Derleme, `denetle.py`, `dene.py` (7.500 ekran, sorun 0) ve on iki PDF tamam; `main` ile birleşik.
-- **Kalan tek iş:** kullanıcının yayın onayı, sonra `main`.
+- Yayımlandı. Kalan: hocaya sorulacaklar.
 
 ## Hocaya sorulacaklar (şimdiye kadar)
 - Katr: 1.1 «محذوفين», 11.8 «بثنة» (matbu nüsha); rivayet farkı 7.8 هزة, 7.9 نضت, 11.6 أتاك, 2.12 الخور; 0.13 “وجزم في فعل” ibaresi.

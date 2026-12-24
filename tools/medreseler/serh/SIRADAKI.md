@@ -1,60 +1,67 @@
-el-Mihrâb uygulamamda (GitHub: muhibbimnz-ctrl/el-mihrab, dal: main) Dünya Medreseleri bölümü için DEOBEND BİRİNCİ SENE kitaplarını geniş şerhle yazacaksın. Örnek düzey: Mîzân, Münşaib, Nahv-i Mîr, Şerhu Mieti âmil ve Cemâlü'l-Kur'ân şerhleri. Yenileri onlardan daha iyi olmalı.
+# Sıradaki iş: beş yeni kitap (Dünya Medreseleri)
 
-DEOBEND 1. SENE LİSTESİNİN DURUMU
-- Hazır (yeniden yazma): mizan, munsaib, nmir, serhmie.
-- Yazılacak: penc, tmantik.
-- Telifi sürüyor, metni konmaz: sirehatem (Müftî Muhammed Şefî', ö. 1976), miftah (Nûr Âlem Halîl el-Emînî, ö. 2021), vadiha (Vahîdüzzamân el-Kîrânevî, ö. 1995), primer.
+el-Mihrâb (GitHub: muhibbimnz-ctrl/el-mihrab). Çalışma dalı: **bes-kitap** (yoksa son `main`'den aç). `main`'e doğrudan bir şey konmaz.
+Örnek düzey: Mîzân, Münşaib, Nahv-i Mîr, Şerhu Mieti âmil ve Cemâlü'l-Kur'ân şerhleri. Yeniler onlardan daha iyi olmalı.
 
-KİTAPLAR (bir daha sormadan başla; bir kitabı bitir, yayınla, ötekine geç)
-1. Penc Genc (penc) — Farsça sarf: kelimenin yedi kısmı ve i'lâl kaideleri. Müellifi ihtilaflı; ihtilafı kaynağıyla anlat.
-2. Teysîrü'l-mantık (tmantik) — Abdullah Gengûhî, mantığa giriş. ÖNCE vefat yılını iki ayrı kaynaktan doğrula. Vefatının üzerinden yetmiş yıl geçmemişse veya vefatı bulunamazsa metnini koyma; bana bildir, TELIF'e ekle.
+## Önce oku (yalnız bunlar)
+1. Bu dosya ve `tools/medreseler/serh/BES-DEVAM.md` (varsa: biten ve kalan işler; biten iş yeniden yapılmaz).
+2. `tools/medreseler/serh/KOMUT.md`: biçim, ölçü, doğruluk kuralları.
+3. Üslup için `serh/munsaib4.txt`, `mizan3.txt`, `nmir2.txt`. Mantık kitaplarında da biçim aynıdır.
+Depo baştan incelenmez. Araçlar: `serh.py`, `cekim.py`, `hint.py`, `pdf_serh.py`, `dene.py`.
 
-İKİSİ BİTER VE LİMİT KALIRSA Deobend 2. seneye geç: İlmü's-sîga (siga), Fusûl-i Ekberî (fusulekb), Hidâyetü'n-nahv (hnahv), el-Kudûrî (kuduri), Mirkāt (mirkat). Her birinin müellifini, vefatını ve telifini önce doğrula.
+## Kitaplar (bu sırayla)
+| | Anahtar | Kitap | Dil | Nerede okunur | En az şerh |
+|---|---|---|---|---|---|
+| 1 | penc | Penc Genc: kelimenin yedi kısmı ve i‘lâl (müellifi ihtilaflı) | Farsça | Deobend 1 | 14.000 kelime |
+| 2 | tmantik | Teysîrü'l-mantık (Abdullah Gengûhî) | Urduca | Deobend 1, Ders-i Nizâmî 2 | 10.000 |
+| 3 | siga | İlmü's-sîga (İnâyet Ahmed Kâkûrevî, ö. 1279/1863) | Farsça | Deobend, Ders-i Nizâmî ve Pondok 2 | 16.000 |
+| 4 | hnahv | Hidâyetü'n-nahv (müellifi ihtilaflı) | Arapça | Deobend ve Ders-i Nizâmî 2, Kum–Necef 1 | 18.000 |
+| 5 | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | Arapça | Deobend ve Ders-i Nizâmî 2 | 14.000 |
 
-YAZILMAYACAKLAR
-- Çalışma kitabı veya geniş şerhi uygulamada hazır olan hiçbir kitap yeniden yazılmaz. Başlamadan önce medreseler-veri.js'teki SERH listesine ve medrese.js'teki CALISMALAR raflarına bak; başka sohbette yazılan varsa onu da atla.
+- Başlamadan `medreseler-veri.js` > `SERH` listesine bak; kitap orada varsa atla.
+- **Teysîrü'l-mantık'ta telif şartı:** önce müellifin vefat yılını iki ayrı kaynaktan doğrula. Vefatının üzerinden yetmiş yıl geçmemişse veya yıl bulunamazsa metni konmaz, `TELIF`'e eklenir; yerine **Sarf-ı Mîr** (`sarfmir`, Seyyid Şerîf el-Cürcânî, ö. 816/1413, Farsça, Pondok 1; en az 12.000 kelime) yazılır.
+- Ötekilerin de müellif ve vefatını doğrula. Müellifi ihtilaflı kitapta ihtilafı kaynağıyla anlat, birini kesinmiş gibi yazma.
 
-ÖNCE OKU
-- README.md "Dünya Medreseleri" bölümü, tools/medreseler/serh/KOMUT.md, tools/medreseler/serh.py, hint.py, cekim.py, pdf_serh.py, dene.py.
-- Üslup örneği: tools/medreseler/serh/ içindeki munsaib4.txt, mizan3.txt, cemal2.txt, nmir2.txt.
+## Metin
+- `medreseler-veri.js` > `DIS` listesindeki ve `K` kaydında `p` bağı olan taranmış baskılardan başla. Penc Genc taraması: archive.org `20230719_20230719_0530`. Teysîrü'l-mantık'ın Farsça tercümesi: `abu-abdurahman-kurdi-f_barid_20180209_1823`; Urduca aslını ayrıca ara.
+- Kabuktan archive.org kapalı olabilir. O zaman bulut tarayıcıyla `https://archive.org/download/KİMLİK/page/n5_w1500.jpg` biçiminde sayfa sayfa aç.
+- Mümkünse ikinci nüshayla karşılaştır. Yeni baskının tahkiki, dipnotu, önsözü, hâşiyesi ve tercümesi alınmaz. Hiçbir cümle atlanmaz; okunamayan yer uydurulmaz, işaretlenir.
+- Metin `tools/medreseler/kaynak/<kitap>.txt` olarak saklanır. Dizgi hatası metinde baştan düzeltilir, okuyucuya “dizgi hatası” notu yazılmaz; nüsha farkları `kaynak/<kitap>-notlar.txt` dosyasına gider.
 
-METNE ULAŞ
-- Penc Genc taraması: archive.org kimliği 20230719_20230719_0530 ("پنج گنج.pdf"). Teysîrü'l-mantık'ın Farsça tercümesi: abu-abdurahman-kurdi-f_barid_20180209_1823; Urduca aslını ayrıca ara.
-- Kabuktan archive.org kapalıdır. Bulut tarayıcıyla https://archive.org/download/KİMLİK/page/n5_w1500.jpg biçiminde sayfa sayfa aç; resim net gelir. Aynı anda birkaç sayfa istenebilir.
-- Yeni baskının tahkikini, dipnotunu, önsözünü, hâşiyesini ve tercümesini alma. Taranmış metni mümkünse ikinci nüshayla karşılaştır. Okunamayan yeri uydurma, işaretle. Hiçbir cümle atlanmasın.
-- Kaynak metni tools/medreseler/kaynak/<kitap>.txt olarak sakla; "serh.py <kitap> --fark" bununla karşılaştırsın, fark sıfıra yakın olsun.
+## Dayanılacak şerhler
+- **penc, siga (sarfmir):** Radî, Şerhu'ş-Şâfiye (Şâmile); Merâhu'l-ervâh ve Dikunkuz şerhi (uygulamada `merah`); Teftâzânî'nin İzzî şerhi (`serhizzi`).
+- **hnahv:** Molla Câmî, Radî'nin Kâfiye şerhi, İbn Akîl; tertibi Kâfiye'ninkidir.
+- **tmantik, mirkat:** Îsâgūcî ve eski şerhleri, Kutbî (Kutbüddîn er-Râzî), Tehzîbü'l-mantık şerhleri.
+- Yalnız gözünle okuduğun yere atıf koy. Ulaşamadığın şerhi ulaşmış gibi yazma; girişte ve özette söyle.
 
-MUTEBER ŞERHLERE DAYAN
-- Penc Genc: Radî'nin Şerhu'ş-Şâfiye'si (Şâmile'de), Merâhu'l-ervâh ve Dikunkuz şerhi (uygulamada merah), Teftâzânî'nin İzzî şerhi (uygulamada serhizzi), varsa eski Farsça hâşiyeler.
-- Teysîrü'l-mantık: Îsâgūcî ve eski şerhleri, Kutbî (Kutbüddîn er-Râzî), Tehzîbü'l-mantık şerhleri; uygulamadaki Îsâgūcî şerhiyle terim farklarını tabloyla göster.
-- Klasik şerhten önemli yerleri akıcı Türkçeye çevir, sonuna kaynağını yaz. Yalnız gözünle okuduğun yere atıf koy. Kendi izahını âlimin sözü gibi gösterme. İhtilafı görüş sahiplerine vererek yaz.
-- Ulaşamadığın şerhi ulaşmış gibi yazma; kitabın girişinde ve özette dürüstçe söyle.
+## Yazım
+- Hiç bilmeyen, hocasız açınca anlasın; bilen de istifade etsin. Açıklama geniş olsun ama tekrar olmasın.
+- Her öbekte: harekeli asıl metin (Farsça ve Urduca kitapta aslı), tercüme, zor kelimeler, klasik şerhten nakil, sade izah, gündelik misal, kaide ve istisna, sık hata, âyet misali, gereken yerde tablo.
+- **Latin harfli okunuş hiçbir yerde olmaz**, tercümenin içinde de: misal Türkçe mânâsı ve harekeli Arapçasıyla verilir, «ضَرَبَ زَيْدٌ» gibi.
+- Baştan sona “sen” hitabı.
+- Ünite sonunda 3–6 özet, 4–6 temrin, 5–8 soru; her sorunun tek doğru cevabı olsun.
+- Mukaddime kendiliğinden gelir, yazılmaz.
 
-NASIL YAZILACAK
-- Hiç bilmeyen, hocasız açtığında anlasın; bilen de istifade etsin.
-- Her öbekte: harekeli asıl metin (Farsça ve Urduca kitapta aslı), Türkçe tercüme, zor kelimeler, klasik şerhten nakil, sade izah, gündelik misal, kaide ve istisna, sık yapılan hata, âyet misali ve tablo.
-- HİÇBİR YERDE LATİN HARFLİ OKUNUŞ YOK.
-- Her ünitenin sonunda özet, 4-6 temrin, 5-8 soru; her sorunun tek doğru cevabı olsun.
-- Şerhler açıklayıcı olsun, kısa olmasın; ama sayfa doldurmak için tekrar da etme. Sade, sıcak, düzgün Türkçe.
-- En az şerh hacmi: Penc Genc 14.000, Teysîrü'l-mantık 10.000 kelime. İkinci seneye geçilirse İlmü's-sîga 16.000, Hidâyetü'n-nahv 18.000, Mirkāt 14.000.
-- Mukaddime (el-Mihrâb tarafından yazıldığı, okunmasının caiz, haklarının mahfuz olduğu) bütün kitaplara kendiliğinden gelir; ayrıca yazma.
+## Kitaba göre
+- **penc:** Maksûd, İzzî ve Merâh'taki dersi tekrar etme, bağlantı ver. Her i‘lâl kaidesi aslı, işlemi, sebebi ve sonucuyla gösterilsin; en az bir misal ve varsa istisna olsun. Hint ve Osmanlı terimlerini tabloyla karşılaştır.
+- **siga:** Penc Genc'ten sonra okunduğunu gözet; bâbların hususiyetlerini misalle ver. Çekimler `cekim.py` ile üretilir, elle yazılmaz.
+- **hnahv:** Âcurrûmiyye, Katr ve Kâfiye'deki yerine bağla; Kâfiye'den ayrıldığı yerleri tabloyla göster. Her ünitede en az bir tam i‘râb.
+- **tmantik, mirkat:** her terimi önce gündelik misalle aç, sonra tarif et. Kıyas şekillerini tabloyla ver; geçerli ve geçersiz misali ayır. Mirkāt'ta Teysîr'i ve Îsâgūcî'yi tekrar etme, terim farklarını göster.
 
-KİTABA GÖRE DİKKAT
-- Penc Genc: Maksûd, İzzî ve Merâh'taki dersleri tekrar etme, bağlantı ver. Her i'lâl kaidesini aslı, işlemi ve sonucuyla üç adımda göster; en az bir âyet ve bir istisna ver. Osmanlı ve Hint terimlerini tabloyla karşılaştır.
-- Teysîrü'l-mantık: her terimi gündelik bir misalle aç, sonra tarif et. Kıyas şekillerini tabloyla ver; geçerli ve geçersiz misalleri ayrı göster.
+## Çalışma düzeni
+- En çok **iki** alt çalışan aynı anda; her çalışana bir kitap. Limit çabuk bitmesin.
+- **Tek kontrol yeterli:** kitabı yazan, bitince baştan sona bir kere okur ve düzeltir. İkinci kontrol yapılmaz (KOMUT.md'deki “iki kontrol” şartının yerine geçer). Okunmayan ünite “okundu” denmez.
+- Her birkaç ünitede derle (`serh.py <kitap> --fark`), kaydet, `bes-kitap` dalına gönder. `BES-DEVAM.md` dosyasında kitap ve ünite olarak bitenleri işaretle.
+- Arada onay sorma. Limit yaklaşırsa biteni ve kalanı yaz; yarım kitabı bitmiş gösterme.
+- Başka oturumların işini ezme.
 
-DOĞRULUK
-- Âyetler mushaftan, hadisler uygulamadaki hadis kitaplarından otomatik doğrulansın. Kaide, hüküm, kişi ve kitap nisbeti ezberden yazılmasın.
-- Kontrol aşamasında uzun durma, ama kitap bitince baştan sona bir kere oku. İkinci bir göz okumadıysa bunu özette açıkça söyle.
+## Her kitap bitince
+- `medreseler-veri.js`: `SERH`, `OKU`, `KEL`, gerekiyorsa `K`; `medrese.js`: `CALISMALAR` rafı; `medreseler.js`: Farsça kitap için `FAR` kümesi, Urduca için dil.
+- PDF: `pdf_serh.py`; birkaç sayfasına gözle bak, 25 MB altında kalsın.
+- `dene.py`: 390×844, 820×1180, 1180×820, 1440×900; gündüz ve gece. Tasarım değişmez. Kitaplar uygulama paketine girmez.
 
-ÇALIŞMA DÜZENİ
-- Kitapları sırayla kendin yaz; ayrı ikincil bir çalışma olmasın. Her biten bölüm hemen dosyaya yazılsın.
-- Başka oturumlar da bu depoda çalışıyor olabilir; göndermeden önce son hâli çek, kimsenin işini ezme. Yarım kitabı bitmiş gibi gösterme.
-
-UYGULAMAYA EKLEME (her kitap bitince)
-- medreseler-veri.js: SERH, OKU, KEL ve gereken K kaydı; medrese.js: CALISMALAR rafı; medreseler.js: FAR kümesi veya dil. PDF: pdf_serh.py. ?v= numaralarını ve sw.js sürümünü yükselt, README'ye not düş, main'e gönder.
-- dene.py ile 390×844, 820×1180, 1180×820 ve 1440×900 boyutlarında, gündüz ve gece görünümünde dene. Tasarımı değiştirme. Kitaplar uygulama paketine girmesin, siteden gelsin.
-
-BİTİNCE
-1. Kısa özet: kitap başına ünite, şerh kelimesi, âyet ve soru sayısı; kullanılan klasik şerhler; bir hocaya sorulması gereken yerler.
-2. SIRADAKİ KOMUT: Pondok'un ilk senesi için bu komutla aynı kapsamda yeni bir komut yaz (hazır kitapları çıkararak) ve onu bu dosyaya da koy. Sıra: Pondok, Pesantren, Ezher, Mahzara, Karaviyyîn, Nedve, Kum ve Necef; sonra Doğu ve Karadeniz medreselerinin ikinci basamağı. Yeni komutun sonuna da bu "sıradaki komutu yaz" maddesini koy.
+## Beş kitap bitince
+1. Son `main`'i al, birleştir; `?v=` numaralarını (`medreseler.html` ve `sw.js` aynı olsun) ve `sw.js` sürümünü yükselt, README'ye not düş, `bes-kitap` dalına gönder.
+2. Özet tablo: kitap başına ünite, şerh kelimesi, âyet, temrin, soru, PDF sayfası. Kullanılan şerhler, okunmayan ünite varsa hangileri, hocaya sorulacaklar.
+3. Yayın için kullanıcıdan onay iste; onaydan önce `main`'e koyma.
+4. Bu dosyayı sıradaki beş kitap için aynı kapsamda yenile. Adaylar: el-Kudûrî, Nûru'l-îzâh, Fusûl-i Ekberî, Sarf-ı Mîr; metni uygulamada hazır olanlar: el-Aşmâviyye, el-Ahdarî, Ümmü'l-berâhîn, Mütemmimetü'l-Âcurrûmiyye, Metnü'l-Gāye. Sonra Pondok, Pesantren, Ezher, Mahzara, Karaviyyîn, Nedve, Kum–Necef; en son Doğu ve Karadeniz'in ikinci basamağı.
