@@ -8,3 +8,6 @@ Kaynaklar, nüsha farkları ve hocaya sorulacaklar: `../kaynak/dbelaga-notlar.tx
 | dbelaga4 | zikir, hazif, takdim, tehir, zamir, alem, işaret | 15–20 | 73–83 (ta‘rif H’de yok; Cevâhir) | yazıldı |
 | dbelaga5 | mevsul, elif-lâm, izafet, nekre, ıtlak, takyid | 20–26 | H’de yok; Cevâhir 114–155 | yazıldı |
 | dbelaga6 | kasr, vasıl-fasıl, îcâz-ıtnâb, meânînin hâtimesi | 26–35 | 84–131 (hâtime H’de yok; Cevâhir 204–215) | yazıldı |
+| dbelaga7 | beyân: teşbih, mecâz, kinâye | 36–46 | 135–189 | yazıldı |
+| dbelaga8 | bedî‘: manevî güzellikler | 47–53 | 190–208 | yazılacak |
+| dbelaga9 | bedî‘: lafzî güzellikler, hâtime (serikat, iktibas… intihâ), tenbih temrinleri | 53–66 | 208–232 | yazılacak |
