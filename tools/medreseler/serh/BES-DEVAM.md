@@ -8,9 +8,9 @@ Biten ünite burada işaretlenir; işaretsiz olan bitmemiştir.
 | siga | tamam (s. 2–104 gözle okundu) | 1–47 (47) | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 | hnahv | tamam (s. 2–128, esas: eski Hint metni) | 1–87 (87) | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 | mirkat | asıl metin tamam (kaynak/mirkat.txt, Büşrâ s. 3–113; notları mirkat-notlar.txt) | 1–47 (47) | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
-| nuhbe | asıl metin tamam (kaynak/nuhbe.txt; esas Kāsım, Ruhaylî ve Itr ile karşılaştırıldı) | 1–60 / 60 | — | — |
+| nuhbe | asıl metin tamam (kaynak/nuhbe.txt; esas Kāsım, Ruhaylî ve Itr ile karşılaştırıldı) | 1–60 / 60 | evet | kaydedildi, PDF basıldı, ekran denemesi tamam |
 
 ## Notlar
-- Penc Genc, Teysîrü'l-mantık, İlmü's-sîga, Hidâyetü'n-nahv ve el-Mirkāt yayında (24 Aralık 2026); dokunma.
+- Penc Genc, Teysîrü'l-mantık, İlmü's-sîga, Hidâyetü'n-nahv, el-Mirkāt ve Nüzhetü'n-nazar yayında (24 Aralık 2026); dokunma.
 - Bundan sonra kitaplar TEK TEK yazılır: her sohbette bir kitap, alt çalışan yok.
 - Hidâyetü’n-nahv bitti: 87 ünite okundu, düzeltildi; atıflar dipnota çevrildi. el-Mirkāt da bitti (47 ünite; dayanaklar `kaynak/mirkat-serh-notlar.txt`). **Sıradaki kitap: sarfmir.**

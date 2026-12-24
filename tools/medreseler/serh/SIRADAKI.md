@@ -12,6 +12,7 @@ Depo baştan incelenmez. Biten iş yeniden yapılmaz.
 |---|---|---|---|
 | 1 | hnahv | Hidâyetü'n-nahv | **Bitti, yayında** (24 Aralık 2026); dokunma |
 | 2 | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | **Bitti, yayında** (24 Aralık 2026); dokunma |
+| 2b | nuhbe | Nüzhetü'n-nazar (İbn Hacer) | **Bitti, yayında** (24 Aralık 2026); dokunma |
 | 3 (sıradaki) | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | Baştan, en az 12.000 kelime |
 | 4 | fusulekb | Fusûl-i Ekberî (Farsça sarf) | Baştan; müellif ve vefat doğrulanır |
 | 5 | ahdari | Muhtasarü'l-Ahdarî (Mâlikî fıkhı) | Metin uygulamada hazır; şerh yazılacak |
@@ -45,3 +46,4 @@ Ayrıntı `kaynak/<kitap>-notlar.txt`.
 - **siga:** «رَهِبَ يَرْهَبُ»nün fetaha bâbından sayılması; şemsî harflerde ت ve ث eksikliği; s. 66, 74, 85, 103, 104'teki kıyasla yapılan tashihler; «أَئِمَّة» kıraati.
 - **mirkat:** «الغيم والغيث»in müterâdif misali oluşu; «المركب التقييدي كـ في الدار»da «غير» düşmüş olabilir; munfasıla neticesinde «كل د ز» yerine «كل ج ز»; «قتل السارق» yerine «قطع» ihtimali; iki Farsça beytin yeri; dijital sayfa numaralarının basılı nüshayla karşılaştırılması.
 - **hnahv:** Molla Câmî sayfa numaraları uygulamadaki dijital metinden, basılı nüshayla karşılaştırılmalı; s. 30 “ilk dokuz” fiil; s. 56 «مَا أَنْتَ إِلَّا قَائِمًا»; s. 77 ism-i mef‘ûl misalinde «أَمْسِ»; s. 90 nefy misalinin nehy oluşu; s. 113–114 olumsuzdan sonra «بَلْ»; s. 124 «لَا أَفْعَلُ هَذَا قَطُّ».
+- **nuhbe:** kötü hâfıza tarifinde «كإصابته» / «أن لا يكون غلطه أقل من إصابته»; «أعراض» / «أغراض الدنيا»; İsrâ bahsinde «من جانبه» / «في حياته»; özel isimlerin harekesi; 20. ünitede bulaşma bahsinin kürsüde anlatılışı; dijital sayfa numaralarının basılı nüshayla karşılaştırılması.
