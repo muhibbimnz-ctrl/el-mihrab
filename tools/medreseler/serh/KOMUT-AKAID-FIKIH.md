@@ -4,8 +4,8 @@
 
 ## Sıra (her seferinde tek kitap)
 1. `berahin` Ümmü’l-berâhîn: **bitti, yayında**
-2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı): **sırada**
-3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı)
+2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı): **bitti**, yayın onayı bekliyor
+3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı): **sırada**
 
 Mâlikî kitapları (Ahdarî, Aşmâviyye) durur. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.
 
@@ -14,6 +14,9 @@ Mâlikî kitapları (Ahdarî, Aşmâviyye) durur. `hnahv` ve `mirkat` öbür otu
 - Kaynağı bulunamayan bilgi yazılmaz; “kaynağı bulunamadı” listesine konur ve raporda söylenir.
 - Çalışma sırası: önce o babın şerh sayfaları okunur ve `kaynak/<kitap>-serh-notlar.txt` dosyasına sayfa numarasıyla not alınır, **sonra** yazılır.
 - Kendi izahımız yalnız dil, benzetme ve gündelik misalde olur; bunlar yeni hüküm bildirmez.
+- **Dipnotsuz `k:`, `kd:`, `dk:` paragrafı olmaz** (kullanıcı kararı). Bir paragraf ya `[^n]` taşır ya da başında `**İzah:**` yazar. “İzah” içinde hüküm, rivayet, tarih ve nisbet bulunmaz. Dipnotlu paragrafta bugüne dair söz varsa o da `**İzah:**` ile ayrılır.
+- Arama önizlemesi kaynak sayılmaz: dipnot verilen sayfa **açılıp okunur**. Dipnot, cümlenin söylediğini gerçekten taşımalıdır.
+- Bitirmeden önce `python3 tools/medreseler/dipnot.py <kitap>` çalıştırılır; çıktısı boş olmalıdır.
 
 ## Dipnot
 ```

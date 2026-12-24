@@ -9,7 +9,7 @@ Komut: `KOMUT-AKAID-FIKIH.md`. Her seferinde tek kitap.
 
 ## Notlar
 - `gaye` (dal: `gaye`): yazıldı, kayıt, PDF ve ekran denemesi yapıldı. Kalan tek iş yayın: onay gelince `?v=` ve `sw.js` sürümü yükseltilip `main` ve `kadem`’e gönderilir.
-- `gaye` için mu‘temed denetimi sınırlı: el-İknâ‘ 1/19, 22, 34, 35, 68; Büceyrimî 1/255, 2/447, 2/450, 4/182, 4/217, 4/247–248. Hanefî farkı zekâttan sonra Muhtasaru’l-Kudûrî’den (124336). Ayrıntı: `kaynak/gaye-serh-notlar.txt`.
+- `gaye` için mu‘temed denetimi sınırlı (seçme meseleler). Hanefî farkı zekâttan sonra Muhtasaru’l-Kudûrî’den (124336). Okunan sayfalar: `kaynak/gaye-serh-notlar.txt`. Dipnotsuz paragraf kalmadı (`dipnot.py`).
 - `ky:` satırı `serh.py`, `pdf_serh.py` ve `medreseler.js`’e eklendi; eski kitapları etkilemez.
 - Dipnot (`[^1]`) desteği kuruldu; `berahin` eski usulde “Kaynak” kutusuyla kaldı.
 - Hocaya sorulacaklar (berahin): taklitle inananın imanı, istivâ, sebeplerin tesiri.
