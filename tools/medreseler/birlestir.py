@@ -111,7 +111,7 @@ def birlestir(k,ayrinti=False,fark=False):
                             if x[q]==es:x[q]=b;n+=1
         elif t=='cevap':   # cevap ünite.etkinlik.madde | alan adı | doğru şık → tahlil cevabını düzeltir, izahtaki eski sözü de değiştirir
             u_,e_,m_=map(int,r.split('.'));m=X[u_]['etkinlik'][e_]['maddeler'][m_]
-            for y in m['alan']:
+            for y in m.get('alan',[]):
                 if y[0]==a:
                     es=y[1][y[2]]
                     if b not in y[1]:y[1][next(q for q in range(len(y[1])) if q!=y[2])]=b
