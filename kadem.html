@@ -521,7 +521,7 @@ function gunAnahtar(t){var d=new Date(t);return d.getFullYear()*10000+(d.getMont
 function gunKaydet(S){var g=gunAnahtar(Date.now());guncelle(function(o){var L=o['gn.'+S.id]||[];if(L[L.length-1]!==g){L.push(g);if(L.length>400)L=L.slice(-400)}o['gn.'+S.id]=L})}
 function seri(S){var L=oku()['gn.'+S.id]||[],n=0,t=Date.now();if(L.indexOf(gunAnahtar(t))<0)t-=GUN;while(L.indexOf(gunAnahtar(t))>=0){n++;t-=GUN}return n}
 temaUygula();
-function hash(){var o={};location.hash.replace(/^#/,'').split('&').forEach(function(p){var a=p.split('=');if(a[0])o[a[0]]=decodeURIComponent(a[1]||'')});return o}
+function hash(){var o={};location.hash.replace(/^#/,'').split('&').forEach(function(p){var a=p.split('=');if(a[0])o[a[0]]=(window.mihrabCoz||decodeURIComponent)(a[1]||'')});return o}
 function git(h){location.hash=h}
 function karistir(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 function hata(x){if(x==='sifre')Kilit.sil();if(x==='sifre'||x==='yok'||x==='kilit')return giris();M.innerHTML='<div class="bos-kutu">İçerik yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.</div>'}
@@ -1027,4 +1027,4 @@ function ac(){var H=hash();saatGizle();altnav(null);if(H.giris)return giris();if
 addEventListener('hashchange',ac);ac();
 })();
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=3" defer></script><script src="nasil.js?v=2" data-b="kadem"></script><script src="kisayol.js?v=4" data-b="kadem" data-ana="^#?$" defer></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=4" defer></script><script src="nasil.js?v=2" data-b="kadem"></script><script src="kisayol.js?v=4" data-b="kadem" data-ana="^#?$" defer></script></body></html>

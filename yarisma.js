@@ -76,10 +76,14 @@ if(!document.documentElement.hasAttribute('data-yarisma-sayfa')&&!/\/(index(\.ht
   document.addEventListener('visibilitychange',function(){if(kalan<=0)return;document.visibilityState==='visible'?bas():dur()});bas();
 }
 
+/* BAKIM: puanı telefon gönderdiği için kodla istenen puan yazılabiliyordu. Puanı sunucu hesaplayana kadar buluta yazılmaz
+   (firestore.rules de kapalı). Puan telefonda birikmeye devam eder. */
+var BAKIM=true;
 var gidiyor=null,sonAn=0;
 function kayit(ad,r,f){var k={ad:ad,guncel:f.fs.serverTimestamp(),unite:r.unite,kadem:r.kadem,gun:r.gun};
   ALANLAR.forEach(function(a){var e=a==='puan'?'':KISA[a];k[a]=r[a];k['hf'+e+r.W]=r.h[a];k['ay'+e+r.M]=r.a[a]});return k}
 function gonder(zorla){
+  if(BAKIM)return Promise.resolve(false);
   if(gidiyor)return gidiyor;
   var ad=J('yarisma.ad','');if(!ad||!window.Hesap||!Hesap.kullanici())return Promise.resolve(false);
   var r=hesapla(),imza=ad+'|'+ALANLAR.map(function(a){return r[a]}).join(',')+'|'+r.W+'|'+r.M;
@@ -102,5 +106,5 @@ function adSorun(ad){ad=String(ad||'').trim().replace(/\s+/g,' ');
   if(YASAK.some(function(y){return k.indexOf(y)>=0}))return 'Bu takma ad kullanılamaz; başka bir ad seç.';
   return ''}
 
-window.Yarisma={isle:isle,hesapla:hesapla,gonder:gonder,ayril:ayril,adSorun:adSorun,alan:alan,unvan:unvan,UNVAN:UNVAN,KAT:KAT,haftaSonu:haftaSonu,aySonu:aySonu};
+window.Yarisma={BAKIM:BAKIM,isle:isle,hesapla:hesapla,gonder:gonder,ayril:ayril,adSorun:adSorun,alan:alan,unvan:unvan,UNVAN:UNVAN,KAT:KAT,haftaSonu:haftaSonu,aySonu:aySonu};
 })();

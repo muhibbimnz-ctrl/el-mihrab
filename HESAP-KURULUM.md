@@ -80,5 +80,15 @@ Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkke
 - `functions/api/namaz/[[yol]].js` (/api/namaz/vakitler/<ilçe>): Diyanet’in ülke/il/ilçe listeleri ve ilçe vakitleri (ezanvakti.emushaf.net Diyanet aynası; olmazsa namazvakitleri.diyanet.gov.tr). 6 saat önbellek.
 - `functions/api/sapma.js`: kıble pusulası için manyetik sapma (NOAA WMM-2025), 30 gün önbellek.
 
-## Yarışma (21 Aralık 2026)
-`yarisma.html` + `yarisma.js`. Firestore'da `siralama/{uid}` (takma ad, puanlar; tüm zamanlar `puan/dil/kad`, hafta `hf<W>/hfd<W>/hfk<W>`, ay `ay<M>/ayd<M>/ayk<M>`) ve `bildirimler` (uygunsuz ad bildirimleri, yalnız yönetici okur). **Güncel `firestore.rules` Firestore → Kurallar'a yapıştırılıp yayınlanmalı**, yoksa katılım kaydedilemez. Hesap silinince `siralama` kaydı da silinir (`hesap.js`).
+## Yarışma (21 Aralık 2026) · BAKIMDA (24 Aralık 2026)
+`yarisma.html` + `yarisma.js`. Tablo Firestore'da `siralama/{uid}` içinde durur (takma ad, puanlar; hafta `hf<k><W>`, ay `ay<k><M>`).
+**Yazma kapalıdır:** puanı telefon gönderdiği için kodla istenen puan yazılabiliyordu. Kapalı olan yerler: `firestore.rules` → `siralama` (`create, update: if false`) ve `yarisma.js` → `BAKIM=true`. Puanı sunucu hesaplayana kadar ikisi de açılmaz. Puan telefonda birikir.
+`bildirimler`: belge kimliği `<bildiren>_<hedef>`; aynı kişi aynı kaydı bir kez bildirir, yalnız yönetici okur. Hesap silinince `siralama` kaydı da silinir (`hesap.js`).
+
+## Güvenlik (24 Aralık 2026)
+- **Kurallar:** `firestore.rules` değişince önce `cd tools/guvenlik && npm install && npm run kural`; bütün testler geçince Firebase → Firestore → Kurallar'a yapıştırılıp yayınlanır.
+- **/api/\*:** her istek `functions/api/_middleware.js` → `functions/_ortak/guvenlik.js` içinden geçer (kaynak, yöntem, IP başına dakikalık sınır; `KURAL` tablosu). Yeni işlev eklenince adı `KURAL`'a yazılmalıdır, yoksa 404 döner. Test: `node tools/guvenlik/api-test.mjs`.
+- **Günlük sınırlar:** D1 `sayac` tablosu (fetva: kişi 30, toplam 500; bildirim kaydı: IP başına 200). Fetva için `VAKIT_DB` bağlantısı da gerekir; yoksa model çağrılmaz, cevap telefonda kurulur.
+- **Bildirim adresleri:** yalnız FCM, Mozilla, Apple ve Windows; liste `functions/api/bildirim.js` ve `tools/bildirim/worker.js` içinde aynı olmalıdır (test denetler).
+- **Bozuk adresler:** `node tools/guvenlik/adres-test.cjs` (`--csp` ile CSP ihlallerini de yazar).
+- **CSP:** `_headers` içinde deneme modundadır (Report-Only), hiçbir şeyi engellemez. Yeni bir dış servis eklenince listeye de yazılmalıdır. HSTS şimdilik 1 gündür.

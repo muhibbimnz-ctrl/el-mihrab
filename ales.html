@@ -204,7 +204,7 @@ function ust(){var p=yol();if(!p.length)return 'diller.html';
 $('#geriB').onclick=function(){var u=ust();if(u.charAt(0)==='#')location.hash=u;else location.href=u};
 function baslik(t){$('#bsl').textContent=t;document.title=t+' · el-Mihrâb'}
 function ciz(h,yerinde){V.innerHTML='<div'+(yerinde?'':' class="gir"')+'>'+h+'</div>';if(!yerinde)scrollTo(0,0)}
-function yonlendir(){var p=yol();
+function yonlendir(){var p=yol();if(p.some(function(x){return x in Object.prototype}))p=[];
  if(!(p[0]==='deneme'&&p[1]&&!p[2])){if(TMR){clearInterval(TMR);TMR=null;yarimKaydet()}HAR=false}
  $('#geriB').setAttribute('aria-label',p.length?'Geri':'Diller');
  var f={'':ana,konular:konular,konu:konu,banka:banka,coz:coz,mini:mini,tekrar:tekrar,deneme:deneme,osym:deneme,ilerleme:ilerleme}[p[0]||''];(f||ana)(p)}

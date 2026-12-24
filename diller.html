@@ -247,7 +247,7 @@ var BSL={diller:'Diller',arapca:'Arapça',farsca:'Farsça',ingilizce:'İngilizce
 var UST={arapca:'diller',farsca:'diller',ingilizce:'diller',yds:'diller','yds-ar':'arapca','yds-fa':'farsca','yds-en':'ingilizce',sozluk:'diller',cocuk:'diller'};
 var onceki='';
 function ustu(s){return UST[s]&&s.indexOf('yds-')===0&&onceki==='yds'?'yds':UST[s]}
-function sekme(){var s=(location.hash||'#diller').slice(1);return BSL[s]?s:'diller'}
+function sekme(){var s=(location.hash||'#diller').slice(1);return Object.prototype.hasOwnProperty.call(BSL,s)?s:'diller'}
 $('#geriB').onclick=function(){var u=ustu(sekme());if(u)location.hash=u==='diller'?'':'#'+u;else if(!(window.MX&&MX.eveGit&&MX.eveGit()))location.href='./'};
 
 /* YDS */

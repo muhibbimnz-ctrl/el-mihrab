@@ -327,7 +327,9 @@ function vidKapat(){ const box = $('#vp'); if(!box) return; VP.open = false; box
 function route(){
   sesDur();
   if(window.Kelime) Kelime.close(); const sh = $('#sh'); if(sh) sh.classList.add('hide');
-  const h = (location.hash || '#/').slice(2).split('/').map(decodeURIComponent);
+  const ham = (location.hash || '#/').slice(2).split('/');
+  let h = ham.map(x => (window.mihrabCoz || decodeURIComponent)(x));
+  if(h.some((x, i) => ham[i] && !x)) h = ['']; /* bozuk adres: Medrese ana ekranı */
   scrollTo(0, 0);
   const [p0, p1, p2, p3, p4] = h;
   if((['calisma', 'oku', 'kitap'].includes(p0) && CALISMA.includes(p1)) || (p0 === 'emsile' && p1 !== 'alistirma')) return void location.replace('medreseler.html#eski/' + h.join('/'));
@@ -350,7 +352,7 @@ function route(){
   if(p0 === 'gunluk') return gunluk();
   if(p0 === 'irab') return irabOyunu();
   if(p0 === 'harita') return harita();
-  if(p0 === 'kuran') return p1 ? kuranSure(+p1, +p2 || 0, p3 ? +p3 : null) : kuranListe();
+  if(p0 === 'kuran') return Number.isInteger(+p1) && +p1 >= 1 && +p1 <= 114 ? kuranSure(+p1, +p2 || 0, p3 ? +p3 : null) : kuranListe();
   if(p0 === 'kk') return window.KK ? KK.route(p1, p2, p3, p4) : void setTimeout(guvenliRoute, 60);
   home();
 }
@@ -410,9 +412,10 @@ function calismalar(k){
   const say = CALISMALAR.reduce((n, c) => n + c[4].length, 0);
   V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><p class="cl-g">Medrese’de hazırladığımız ${say} kitap. Kitabı seç, ünite ünite şerhi, temrini ve cevaplarıyla çalış.</p>
    ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="cl-raf">${c[4].map((x, i) => `<a class="cl-kt" href="${x[0]}"><span class="cl-kp" lang="ar">${Cilt(x[2], '', c[2], x[0], c[5], { sus: 'acbd'[i % 4] })}</span><b>${x[1]}</b><small>${x[3]} ünite</small></a>`).join('')}</div></section>`).join('')}</div>`;
-  const s = k && !GERI && $('#c-' + k); if(s) s.scrollIntoView();
+  const s = !GERI && CALISMALAR.some(c => c[0] === k) && $('#c-' + k); if(s) s.scrollIntoView();
 }
 function yolSayfa(y){
+  if(!Object.prototype.hasOwnProperty.call(YOL, y)) return home();
   const rozet = LS.get('medrese.rozet', {}), B = BOOKS.filter(b => b.yol === y).sort((a, b) => a.sira - b.sira);
   V.innerHTML = bar(YOL[y] ? YOL[y][0] : 'Medrese', '/') + `<div class="wrap"><div class="hero"><div class="hero-ar" lang="ar">${YOL[y][1]}</div><p>Kitaplar medresedeki okunuş sırasıyla.</p></div>
    <div class="ylist">${B.map((b, i) => `<div class="ykw"><a class="yk" href="${CALISMA.includes(b.id) ? 'medreseler.html#k-' + TEKK(b.id) : '#/kitap/' + b.id}"><i>${i + 1}</i><span lang="ar">${b.ar}</span><b>${b.ad}</b><small>${rozet[b.id] ? '✦ bitirildi' : b.durum === 'hazir' ? 'açık' : 'yakında'}</small></a></div>`).join('')}</div></div>`;
@@ -889,7 +892,7 @@ function bolumeGit(ciz, n){
   const hz = () => { if(!d.isConnected || dokundu || k++ > 8) return; if(Math.abs(d.getBoundingClientRect().top - (parseFloat(getComputedStyle(d).scrollMarginTop) || 0)) > 4) d.scrollIntoView(); setTimeout(hz, 60) }; setTimeout(hz, 60);
 }
 async function kitapOku(id, bi){
-  const b = BOOKS.find(x => x.id === id);
+  const b = BOOKS.find(x => x.id === id); if(!b) return home();
   if(!KC[id]) V.innerHTML = bar(b ? b.ad : 'Kitap', '/kitap/' + id) + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
   const h0 = location.hash; let K; try{ K = await kitapYukle(id) }catch(e){ V.querySelector('.lead').textContent = 'Kitap yüklenemedi; internet bağlantınızı kontrol edin.'; return }
   const [SR, CV] = await Promise.all([CALISMA.includes(id) ? serhYukle(id) : null, id === 'bina' ? BC || getJSON('data/kitap/bina_cetvel.json').then(x => (BC = x)).catch(() => null) : null]), SB = SR && SR.b || [];
@@ -925,7 +928,7 @@ async function kitapOku(id, bi){
   const kt = $('#ktr'); if(kt) kt.onchange = e => { LS.set('medrese.ktr', e.target.checked); kitapOku(id) };
   if(bi != null && bi !== '' && $('#b-' + bi)) bolumeGit(ciz, +bi);
 }
-async function kitapAlistirma(id){ const K = await kitapYukle(id).catch(() => null); if(!K || !K.sorular) return go('/kitap/' + id); alistirma({ ids: shuffle(K.sorular.map((q, i) => `kitap|${id}|${i}`)).slice(0, 12), title: (BOOKS.find(b => b.id === id) || {}).ad + ' alıştırması' }) }
+async function kitapAlistirma(id){ if(!BOOKS.some(b => b.id === id)) return home(); const K = await kitapYukle(id).catch(() => null); if(!K || !K.sorular) return go('/kitap/' + id); alistirma({ ids: shuffle(K.sorular.map((q, i) => `kitap|${id}|${i}`)).slice(0, 12), title: (BOOKS.find(b => b.id === id) || {}).ad + ' alıştırması' }) }
 function kitapRozet(id){
   const K = KC[id]; if(!K) return; const o = LS.get('medrese.okundu', {}), hepsi = K.bolumler.every((s, i) => o[id + '#' + i]);
   const S = SRS.all(), ks = Object.keys(S).filter(k => k.startsWith('kitap|' + id + '|')), dog = ks.reduce((n, k) => n + S[k].ok, 0), yan = ks.reduce((n, k) => n + S[k].bad, 0);

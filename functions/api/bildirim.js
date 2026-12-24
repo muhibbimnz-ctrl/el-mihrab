@@ -6,6 +6,8 @@
      GET    /api/bildirim?anahtar=1     → {anahtar}  (VAPID açık anahtarı; ilk çağrıda üretilir)
      POST   /api/bildirim  {abonelik, zamanlar:[unix saniye]}
      DELETE /api/bildirim  {endpoint} */
+import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
+const GOVDE = 32768, GUNLUK = 200; /* IP başına günde en çok 200 kayıt: her kayıt D1'e yüzlerce satır yazar. Mobil operatörde çok kişi aynı IP'yi paylaşır. */
 let hazir = false;
 async function kur(db) {
   if (hazir) return;
@@ -27,8 +29,15 @@ export async function vapid(db) {
   const r2 = await db.prepare("SELECT v FROM ayar WHERE k='vapid'").first();
   return JSON.parse(r2.v);
 }
-function cevap(o, durum) { return new Response(JSON.stringify(o), { status: durum || 200, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } }); }
-function gecerli(ep) { try { const u = new URL(ep); return u.protocol === 'https:' && ep.length < 1200; } catch (e) { return false; } }
+/* Yalnız tarayıcıların gerçek bildirim sunucuları (Chrome/Android, Firefox, Safari, Windows). Aynı liste functions/api/bildirim.js ve
+   tools/bildirim/worker.js içinde durur (Worker ayrı yayımlanır); tools/guvenlik/api-test.mjs ikisinin aynı olduğunu denetler. */
+export function gecerli(ep) {
+  try {
+    const u = new URL(ep), h = u.hostname;
+    return typeof ep === 'string' && ep.length < 1200 && u.protocol === 'https:' && !u.port && !u.username && !u.password &&
+      (h === 'fcm.googleapis.com' || h === 'android.googleapis.com' || /^([a-z0-9-]+\.)*push\.services\.mozilla\.com$/.test(h) || /^([a-z0-9-]+\.)*push\.apple\.com$/.test(h) || /^([a-z0-9-]+\.)+notify\.windows\.com$/.test(h));
+  } catch (e) { return false; }
+}
 
 export async function onRequestGet({ request, env }) {
   if (!env.VAKIT_DB) return cevap({ hata: 'kurulmadi' }, 503);
@@ -39,10 +48,11 @@ export async function onRequestGet({ request, env }) {
 
 export async function onRequestPost({ request, env }) {
   if (!env.VAKIT_DB) return cevap({ hata: 'kurulmadi' }, 503);
-  const db = env.VAKIT_DB; await kur(db);
-  let g; try { g = await request.json(); } catch (e) { return cevap({ hata: 'istek' }, 400); }
-  const ab = g && g.abonelik, ep = ab && ab.endpoint;
+  const { veri: g, cevap: olmaz } = await govde(request, GOVDE); if (olmaz) return olmaz;
+  const ab = g.abonelik, ep = ab && ab.endpoint;
   if (!ep || !gecerli(ep)) return cevap({ hata: 'abonelik' }, 400);
+  const db = env.VAKIT_DB; await kur(db);
+  const bekle = await gunlukSay(db, 'bildirim', ipAnahtar(request), GUNLUK); if (bekle) return cokIstek(bekle);
   const simdi = Math.floor(Date.now() / 60000), ust = simdi + 31 * 1440;
   const dk = [...new Set((Array.isArray(g.zamanlar) ? g.zamanlar : []).map(z => Math.floor(+z / 60)).filter(d => d > simdi && d < ust))].slice(0, 400);
   const is = [
@@ -56,9 +66,9 @@ export async function onRequestPost({ request, env }) {
 
 export async function onRequestDelete({ request, env }) {
   if (!env.VAKIT_DB) return cevap({ hata: 'kurulmadi' }, 503);
+  const { veri: g, cevap: olmaz } = await govde(request, GOVDE); if (olmaz) return olmaz;
+  if (typeof g.endpoint !== 'string' || !g.endpoint || g.endpoint.length > 1200) return cevap({ hata: 'endpoint' }, 400);
   const db = env.VAKIT_DB; await kur(db);
-  let g; try { g = await request.json(); } catch (e) { return cevap({ hata: 'istek' }, 400); }
-  if (!g || !g.endpoint) return cevap({ hata: 'endpoint' }, 400);
   await db.batch([db.prepare('DELETE FROM plan WHERE endpoint = ?').bind(g.endpoint), db.prepare('DELETE FROM abone WHERE endpoint = ?').bind(g.endpoint)]);
   return cevap({ tamam: 1 });
 }

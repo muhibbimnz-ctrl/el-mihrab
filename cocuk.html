@@ -302,7 +302,7 @@ function oyun(k){
   else oyunlar()}
 
 /* ---------- yönlendirme ---------- */
-function yonlen(){var h=decodeURIComponent(location.hash.slice(1)),p=h.split('/');try{
+function yonlen(){var h=(window.mihrabCoz||decodeURIComponent)(location.hash.slice(1)),p=h.split('/');try{
   if(!V)return;
   if(p[0]==='dersler')dersler();else if(p[0]==='ders')ders(p[1]);
   else if(p[0]==='hikayeler')hikayeler();else if(p[0]==='hikaye')hikaye(p[1]);

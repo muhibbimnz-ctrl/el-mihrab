@@ -22,9 +22,18 @@ async function jwt(aud, k) {
   const imza = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, k.imza, enc.encode(govde));
   const t = govde + '.' + b64u(imza); jwtOnbellek.set(aud, { t, exp }); return t;
 }
+/* Yalnız tarayıcıların gerçek bildirim sunucuları (Chrome/Android, Firefox, Safari, Windows). Aynı liste functions/api/bildirim.js ve
+   tools/bildirim/worker.js içinde durur (Worker ayrı yayımlanır); tools/guvenlik/api-test.mjs ikisinin aynı olduğunu denetler. */
+function gecerli(ep) {
+  try {
+    const u = new URL(ep), h = u.hostname;
+    return typeof ep === 'string' && ep.length < 1200 && u.protocol === 'https:' && !u.port && !u.username && !u.password &&
+      (h === 'fcm.googleapis.com' || h === 'android.googleapis.com' || /^([a-z0-9-]+\.)*push\.services\.mozilla\.com$/.test(h) || /^([a-z0-9-]+\.)*push\.apple\.com$/.test(h) || /^([a-z0-9-]+\.)+notify\.windows\.com$/.test(h));
+  } catch (e) { return false; }
+}
 async function gonder(ep, k) {
   const t = await jwt(new URL(ep).origin, k);
-  const r = await fetch(ep, { method: 'POST', headers: { 'Authorization': `vapid t=${t}, k=${k.acik}`, 'TTL': '600', 'Urgency': 'high', 'Content-Length': '0' } });
+  const r = await fetch(ep, { method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(10000), headers: { 'Authorization': `vapid t=${t}, k=${k.acik}`, 'TTL': '600', 'Urgency': 'high', 'Content-Length': '0' } });
   return r.status;
 }
 async function calis(env) {
@@ -34,6 +43,7 @@ async function calis(env) {
   const { results } = await db.prepare('SELECT DISTINCT endpoint FROM plan WHERE dakika <= ? AND dakika >= ?').bind(dk, dk - 3).all();
   const olu = [];
   await Promise.all((results || []).map(async x => {
+    if (!gecerli(x.endpoint)) { console.warn('geçersiz abonelik adresi, gönderilmedi'); return; }
     try { const s = await gonder(x.endpoint, k); if (s === 404 || s === 410) olu.push(x.endpoint); } catch (e) { }
   }));
   const is = [db.prepare('DELETE FROM plan WHERE dakika <= ?').bind(dk)];
@@ -41,6 +51,8 @@ async function calis(env) {
   /* 40 günden uzun süredir güncellenmeyen abonelikler silinir */
   is.push(db.prepare('DELETE FROM abone WHERE guncel < ?').bind(Date.now() - 40 * 864e5));
   await db.batch(is);
+  /* /api hız sayaçları: iki günden eskiler saatte bir silinir (tablo ilk istekte kurulur, henüz yoksa geç) */
+  if (dk % 60 === 0) try { await db.prepare('DELETE FROM sayac WHERE gun < ?').bind(Math.floor((Date.now() + 108e5) / 864e5) - 1).run(); } catch (e) { }
 }
 export default {
   async scheduled(olay, env, ctx) { ctx.waitUntil(calis(env)); },

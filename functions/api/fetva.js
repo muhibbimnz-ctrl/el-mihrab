@@ -4,6 +4,9 @@
    cevap vermesi söylenir. Ücretsiz kullanım için Pages projesinde "AI" adlı Workers AI bağlantısı gerekir
    (Settings → Bindings → Add → Workers AI → Variable name: AI). Bağlantı yoksa 503 döner ve uygulama
    cevabı telefonda kendisi kurar. */
+import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
+/* Günlük sınırlar VAKIT_DB (D1) içinde sayılır; sayılamazsa model çağrılmaz, uygulama cevabı telefonda kurar. */
+const GUN_KISI = 30, GUN_TOPLAM = 500;
 const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 const MZ = [['maliki', 'Mâlikî'], ['safii', 'Şâfiî'], ['hanbeli', 'Hanbelî']];
 let MS = null, AD = null;
@@ -25,11 +28,9 @@ function mesele(m) {
 }
 function adim(a) { return `### ${a.baslik} (adım adım, Hanefî)\n${a.giris}\n${a.adim.map((s, i) => `${i + 1}. ${s[0]}${s[1] ? ' (' + s[1] + ')' : ''}`).join('\n')}`; }
 
-function cevap(o, durum) { return new Response(JSON.stringify(o), { status: durum || 200, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } }); }
-
 export async function onRequestPost({ request, env }) {
   if (!env.AI) return cevap({ hata: 'ai-yok' }, 503);
-  let g; try { g = await request.json(); } catch (e) { return cevap({ hata: 'istek' }, 400); }
+  const { veri: g, cevap: olmaz } = await govde(request, 65536); if (olmaz) return olmaz;
   const soru = String(g.soru || '').trim().slice(0, 600);
   if (soru.length < 3) return cevap({ hata: 'bos' }, 400);
   try {
@@ -41,17 +42,22 @@ export async function onRequestPost({ request, env }) {
   } catch (e) { return cevap({ hata: 'veri' }, 500); }
   const ids = (Array.isArray(g.ids) ? g.ids : []).slice(0, 5).map(String);
   const bagl = ids.map(id => { const m = MS.find(x => x.id === id); if (m) return mesele(m); const a = AD.find(x => x.id === id); return a ? adim(a) : null; }).filter(Boolean);
-  const gecmis = (Array.isArray(g.gecmis) ? g.gecmis : []).slice(-4).map(x => ({ role: x.r === 'a' ? 'assistant' : 'user', content: String(x.t || '').slice(0, 900) }));
+  /* Önceki sorular yalnız bağlam içindir. Telefondan gelen "asistan cevabı" kabul edilmez: uydurma cevapla model yönlendirilebiliyordu. */
+  const onceki = (Array.isArray(g.gecmis) ? g.gecmis : []).filter(x => x && x.r === 'k' && typeof x.t === 'string').slice(-2).map(x => x.t.trim().slice(0, 600)).filter(Boolean);
   const messages = [
     { role: 'system', content: SISTEM + '\n\nMESELELER:\n' + (bagl.length ? bagl.join('\n\n') : '(Bu soruya uyan mesele bulunamadı.)') },
-    ...gecmis,
-    { role: 'user', content: soru }
+    { role: 'user', content: (onceki.length ? 'Daha önce sorduklarım: ' + onceki.join(' | ') + '\n\nŞimdiki sorum: ' : '') + soru }
   ];
+  try {
+    if (!env.VAKIT_DB) return cevap({ hata: 'ai-yok' }, 503);
+    const bekle = await gunlukSay(env.VAKIT_DB, 'fetva', ipAnahtar(request), GUN_KISI) || await gunlukSay(env.VAKIT_DB, 'fetva', '', GUN_TOPLAM);
+    if (bekle) return cokIstek(bekle);
+  } catch (e) { console.error('fetva sayaç', e); return cevap({ hata: 'ai-yok' }, 503); }
   try {
     const r = await env.AI.run(MODEL, { messages, max_tokens: 700, temperature: 0.2 });
     const t = (r && (r.response || r.result && r.result.response) || '').trim();
     if (!t) return cevap({ hata: 'model' }, 502);
     return cevap({ cevap: t, model: MODEL });
-  } catch (e) { return cevap({ hata: 'model', ayrinti: String(e).slice(0, 200) }, 502); }
+  } catch (e) { console.error('fetva model', e); return cevap({ hata: 'model' }, 502); }
 }
 export async function onRequestGet({ env }) { return cevap({ hazir: !!env.AI }); }

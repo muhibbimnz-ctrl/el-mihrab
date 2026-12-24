@@ -34,6 +34,9 @@
     }
   }catch(e){}
 
+  /* 13) Adresten (# ve ?) gelen değeri çözer. Bozuk değerde (ör. #/%) sayfayı çökertmez, boş metin döner; sayfa ana ekranını açar. */
+  W.mihrabCoz=function(x){try{return decodeURIComponent(x)}catch(e){return ''}};
+
   /* 6) Ekran yönü (Ayarlar › Ekran yönü): 'oto' | 'portrait' | 'landscape'. Yüklü uygulamada çalışır; tarayıcı sekmesinde desteklenmezse sessizce geçilir. */
   try{
     var yon=function(v){try{var o=W.screen&&W.screen.orientation;if(!o)return;

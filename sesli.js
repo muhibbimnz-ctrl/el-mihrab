@@ -138,7 +138,7 @@ function secIH(L){var en={},out=[];L.forEach(function(k){var t=normA(k.t),m=null
   var o=en[m];if(o==null){en[m]=out.length;out.push(k)}else if(k.p.length>out[o].p.length||(k.pdf&&!out[o].pdf&&k.p.length===out[o].p.length))out[o]=k});return out}
 /* Uygulamanın kendi bölümlerinden açılış: sesli.html?bolum=… (yalnız o bölümün rafları; geri o bölüme döner) */
 var BOLUM={medrese:{ad:'Sesli Mütûn',ust:'Medrese',r:['nahiv','mutun'],geri:'medrese.html'},tefsir:{ad:'Tefsir · Sesli',ust:'İhtisas',r:['tefsir'],geri:'ihtisas.html#tefsir'},fikih:{ad:'Fıkıh · Sesli',ust:'İhtisas',r:['fikih','usul'],geri:'ihtisas.html#fikih'},hadis:{ad:'Hadis · Sesli',ust:'İhtisas',r:['hadis'],geri:'ihtisas.html#hadis'},akaid:{ad:'Akaid · Sesli',ust:'İhtisas',r:['akaid'],geri:'ihtisas.html#akaid'},arapca:{ad:'Arapça sesli kitaplar',ust:'Diller',r:['arapca','roman','kitap'],geri:'diller.html'},farsca:{ad:'Farsça sesli kitaplar',ust:'Diller',r:['farsca'],geri:'diller.html'},ingilizce:{ad:'English audiobooks',ust:'Diller',r:['ingilizce','klasik'],geri:'diller.html'}};
-var BK=new URLSearchParams(location.search).get('bolum'),B=BOLUM[BK]||null;
+var BK=new URLSearchParams(location.search).get('bolum'),B=Object.prototype.hasOwnProperty.call(BOLUM,BK)?BOLUM[BK]:null;
 /* İngilizce kitaplar (~1000) ana listede, Kategoriler'de, Müellifler'de ve Okuyucular'da görünmez; yalnız English bölümünde (?bolum=ingilizce) */
 function bolumde(k){if(!B)return k.dil!=='en';return k.r.some(function(r){return B.r.indexOf(r)>=0})}
 var SERH=/^\s*(شرح|التقريرات|التعليق|تعليق|حواشي|حاشية|دروس|درس|مقامات|منارات|أسهل طريقة|دورة|مجالس|تقريب|توضيح|فوائد)/;
@@ -208,7 +208,7 @@ function librivox(){return getJ('data/sesli/librivox.json?v='+KSURUM).then(funct
 var TURKCE=[[63987,'tefsir',"İbn Kesîr Tefsiri (Türkçe okuma)",'İbn Kesîr'],[63884,'hadis',"Sünen-i Dârimî (Türkçe okuma)",'İmam Dârimî'],[63746,'hadis',"Sünen-i Nesâî (Türkçe okuma)",'İmam Nesâî']];
 function turkce(){return Promise.all(TURKCE.map(function(e){return getJ(API+'get-item/'+e[0]+'/tr/json').then(function(x){var k=donustur(x,e[1]);if(!k)return null;
   k.kay='ih';k.dil='tr';k.t=e[2];k.tr='';k.y=[e[3]];k.yz=[];k.d=(x.description||'').trim();k.serh=false;k.o=3;k.r=[e[1],'turkce'];
-  k.p.forEach(function(p){if(!p.d||p.d==='null')p.d=decodeURIComponent(String(p.u).split('/').pop()).replace(/\.mp3$/i,'').replace(/^tk_/,'').replace(/ibn_katheer_?/,'').replace(/[_-]+/g,' ').trim()});return k}).catch(function(){return null})})).then(function(L){return L.filter(Boolean)})}
+  k.p.forEach(function(p){if(!p.d||p.d==='null')p.d=(window.mihrabCoz||decodeURIComponent)(String(p.u).split('/').pop()).replace(/\.mp3$/i,'').replace(/^tk_/,'').replace(/ibn_katheer_?/,'').replace(/[_-]+/g,' ').trim()});return k}).catch(function(){return null})})).then(function(L){return L.filter(Boolean)})}
 function saat(sn){sn=+sn||0;var s=Math.floor(sn/3600),d=Math.round(sn%3600/60);return s?s+' sa'+(d?' '+d+' dk':''):d+' dk'}
 function boy(k){return k.iaar?saat(k.sn||k.p.reduce(function(a,p){return a+(p.sn||0)},0)):mb(k.p.reduce(function(a,p){return a+(p.s||0)},0))}
 function ltr(k){return k.dil==='en'||k.dil==='tr'}
@@ -472,7 +472,7 @@ yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.i
  /* bölüm düğmeleri için kitap sayıları (şerhsiz) */
  try{var say={toplam:j.kitaplar.length};Object.keys(BOLUM).forEach(function(b){say[b]=j.kitaplar.filter(function(k){return k.r.some(function(r){return BOLUM[b].r.indexOf(r)>=0})}).length});localStorage.setItem('sesli.say',JSON.stringify(say))}catch(e){}
  $('#skNot').innerHTML='';
- var hs=new URLSearchParams(location.search).get('k');if(hs&&BYID[hs])detay(BYID[hs]);
+ var hs=new URLSearchParams(location.search).get('k');if(hs&&Object.prototype.hasOwnProperty.call(BYID,hs))detay(BYID[hs]);
  /* son dinlenen kitabı oynatıcıda hazır beklet (çalmadan) */
  var son=Object.keys(S.k).map(function(i){return[BYID[i],S.k[i]]}).filter(function(x){return x[0]&&x[1].son}).sort(function(a,b){return b[1].son-a[1].son})[0];
  try{if(son)cal_(son[0],son[1].p,son[1].t,false)}catch(e){}

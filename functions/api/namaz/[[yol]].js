@@ -14,7 +14,6 @@ function cevap(veri, durum, sure) {
     status: durum || 200,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
-      'Access-Control-Allow-Origin': '*',
       'Cache-Control': durum && durum !== 200 ? 'no-store' : `public, max-age=${Math.min(sure || 3600, 21600)}`
     }
   });
@@ -50,9 +49,9 @@ async function diyanettenOku(id) {
 
 export async function onRequestGet({ request, params }) {
   const u = new URL(request.url), y = [].concat(params && params.yol || []);
-  const t = y[0] || u.searchParams.get('t') || '', id = String(y[1] || u.searchParams.get('id') || '').replace(/\D/g, '');
+  const t = y[0] || u.searchParams.get('t') || '', id = String(y[1] || u.searchParams.get('id') || '').replace(/\D/g, '').slice(0, 7);
   if (t === 'ping') return cevap({ tamam: 1 });
-  if (!SURE[t]) return cevap({ hata: 'tur', t }, 200);
+  if (!SURE[t]) return cevap({ hata: 'tur' }, 200);
   if (t !== 'ulkeler' && !id) return cevap({ hata: 'id' }, 400);
   const yol = t === 'ulkeler' ? '/ulkeler' : `/${t}/${id}`;
   try {
@@ -63,13 +62,10 @@ export async function onRequestGet({ request, params }) {
     return cevap(j, 200, SURE[t]);
   } catch (e) {
     if (t === 'vakitler') {
-      try { return cevap(await diyanettenOku(id), 200, SURE[t]); } catch (e2) { globalThis.__son = e2 && e2.message; }
+      try { return cevap(await diyanettenOku(id), 200, SURE[t]); } catch (e2) { console.error('namaz yedek', e2); }
     }
-    /* 200 + no-store: uygulama dizi olmayan cevabı hata sayar; ayrıntı tarayıcıdan okunabilsin */
-    return new Response(JSON.stringify({ hata: 'kaynak', ayrinti: String(e && e.message || e), ikinci: String(globalThis.__son || '') }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' } });
+    /* 200 + no-store: uygulama dizi olmayan cevabı hata sayar; ayrıntı yalnız günlükte */
+    console.error('namaz', t, id, e);
+    return new Response(JSON.stringify({ hata: 'kaynak' }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
   }
-}
-
-export async function onRequestOptions() {
-  return new Response(null, { headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, OPTIONS' } });
 }

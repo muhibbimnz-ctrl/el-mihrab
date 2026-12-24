@@ -384,9 +384,11 @@ function baglaYol(A){
    var P=(window.__PD&&__PD.k||{})[k.dataset.id];if(P){var b=tumK(A).filter(function(x){return x.id===k.dataset.id})[0];kitapAc(A,b,P,inr);return}
    k.classList.toggle('acik')}})
 }
-function yonlen(){var h=location.hash.slice(1).split('/');if(h[0])alan(h[0],h[1]);else liste()}
+function yonlen(){var h=location.hash.slice(1).split('/');if(!h[0])return liste();
+ /* listede olmayan alan (bozuk adres): İhtisas ana ekranı */
+ al('data/ihtisas/liste.json').then(function(L){return L.some(function(x){return x.id===h[0]})},function(){return true}).then(function(var_){if(location.hash.slice(1).split('/')[0]!==h[0])return;if(var_)alan(h[0],h[1]);else liste()})}
 addEventListener('hashchange',function(){var x=document.getElementById('ihs');if(x)x.remove();yonlen()});yonlen();
 })();
 </script>
 <script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!had||done)return;done=true;if(performance.now()<10000||document.hidden)location.reload();else document.addEventListener('visibilitychange',function(){if(document.hidden)location.reload()})});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update()})}).catch(function(){})})();</script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=3" defer></script><script src="nasil.js?v=2" data-b="ihtisas"></script><script src="kisayol.js?v=4" data-b="ihtisas" data-ana="^#?$" defer></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=4" defer></script><script src="nasil.js?v=2" data-b="ihtisas"></script><script src="kisayol.js?v=4" data-b="ihtisas" data-ana="^#?$" defer></script></body></html>
