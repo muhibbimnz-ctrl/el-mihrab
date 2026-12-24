@@ -10,4 +10,4 @@ Kaynaklar, nüsha farkları ve hocaya sorulacaklar: `../kaynak/dbelaga-notlar.tx
 | dbelaga6 | kasr, vasıl-fasıl, îcâz-ıtnâb, meânînin hâtimesi | 26–35 | 84–131 (hâtime H’de yok; Cevâhir 204–215) | yazıldı |
 | dbelaga7 | beyân: teşbih, mecâz, kinâye | 36–46 | 135–189 | yazıldı |
 | dbelaga8 | bedî‘: manevî güzellikler | 47–53 | 190–208 | yazıldı |
-| dbelaga9 | bedî‘: lafzî güzellikler, hâtime (serikat, iktibas… intihâ), tenbih temrinleri | 53–66 | 208–232 | yazılacak |
+| dbelaga9 | bedî‘: lafzî güzellikler, hâtime (serikat, iktibas… intihâ), tenbih temrinleri | 53–66 | 208–234 | yazıldı |
