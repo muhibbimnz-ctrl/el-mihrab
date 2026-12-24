@@ -286,7 +286,7 @@ function newIds(n, scope){
    ARAYÜZ
    ====================================================================== */
 const V = $('#v');
-const bar = (title, back) => `<div class="mh"><button class="ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `geriGit('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
+const bar = (title, back) => `<div class="mh"><button class="gyv ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `geriGit('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
 function go(h){ location.hash = h }
 /* Geri düğmesi: bir önceki ekran zaten orasıysa geçmişte ona dönülür (kaldığın yer durur); değilse o ekran açılır. */
 const IZ = [], YERI = {}; let ESKI = null, GERI = false, SONY = 0;

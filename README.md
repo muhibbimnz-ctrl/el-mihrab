@@ -6,6 +6,14 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Bilgisayar genişliği, geri düğmeleri ve Google sayfaları (25 Aralık 2026, sw v1138)
+- `genis.css`: Sesli Kitaplık dışında bütün sayfalarda `</head>`'den hemen önce. Genişlik kuralları yalnız fareli ve 1100px+ ekranda çalışır; telefon ve tablet değişmez. `<html data-gs="…">` sayfanın türünü söyler (dosyanın başındaki açıklama). Dosya değişince `?v=` bütün sayfalarda ve `sw.js`'te artırılır.
+- Dünya Medreseleri okuma ekranı bilgisayarda PDF sayfası gibi tek geniş sayfadır; yandaki ünite ve kelime panelleri orada gizlidir (ünite üstteki listeden seçilir).
+- Geri düğmesi: `class="gyv"` (42px yuvarlak, oklu; içindeki yazı ekran okuyucu için kalır). Yazılı geri düğmelerinde `<i class="gok"></i>`.
+- `node tools/arama/uret.js`: `ders/*.html`, `dersler.html`, `sitemap.xml`, `robots.txt` üretir. **Yeni medrese kitabı ya da dil ünitesi eklenince çalıştırılır.**
+- Tanıtım resimleri `img/tanitim/2026-12-*.webp`; yenilenirken dosya adı değiştirilir ki telefonda eskisi kalmasın.
+- `sw.js`: yeni sürümde değişmeyen resimler eski önbellekten taşınır, listede olmayan eski sayfalar da yenilenir (`liste()`).
+
 ## Sesli Kitaplık (15 Aralık 2026)
 - Ana ekrandaki **Sesli Kitaplık** kutucuğu `sesli.html` + `sesli.js` açar: kapaklı katalog, raflar (Sesli Kitaplar, Akaid, Hadis, Fıkıh, Usûl, Nahiv, Tecvid, Tefsir, Diğer Mütûn), arama, "Dinlemeye devam et", Kitaplığım (♡ kaydedilenler + dinlenenler), İşaretlerim (zamanlı işaret + not).
 - Oynatıcı: kaldığın yerden devam (kitap ve bölüm bazında), hız 0,75–2×, ±15/30 sn, uyku zamanlayıcısı (dakika ya da bölüm sonu), bölüm tekrarı, bölüm listesi, kilit ekranı denetimleri (Media Session).

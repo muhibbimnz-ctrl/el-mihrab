@@ -69,7 +69,7 @@ function defs(){if(document.getElementById('mxDefs'))return;
 /* Ortak üst başlık: geri · kemerli el-Mihrâb sekmesi · sağ düğmeler */
 function ust(o){o=o||{};
  var h=el('<header class="mx-ust"><div class="mx-ust-in">'+
-  '<button type="button" class="mx-ib mx-geri" aria-label="Geri">'+ik('geri')+'</button>'+
+  '<button type="button" class="gyv mx-ib mx-geri" aria-label="Geri">'+ik('geri')+'</button>'+
   '<a class="mx-sekme" href="index.html" aria-label="el-Mihrâb ana sayfa"><img src="icon-192.png" alt="" width="34" height="34"><b>el-Mihrâb</b></a>'+
   '<span class="mx-sag"></span></div><i class="mx-sus mx-sus-l"></i><i class="mx-sus mx-sus-r"></i></header>');
  h.querySelector('.mx-geri').onclick=o.geri||function(){if(history.length>1&&document.referrer&&document.referrer.indexOf(location.host)>=0)history.back();else location.href='index.html'};

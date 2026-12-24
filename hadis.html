@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hadis Dirâsesi — el-Mihrâb</title><meta name="theme-color" content="#2f5d4e">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hadis Dirâsesi: Kütüb-i Sitte ve Kırk Hadis | el-Mihrâb</title><meta name="description" content="Buhârî, Müslim ve diğer hadis kitaplarında Arapça ve Türkçe arama; Kırk Hadis şerhi ve hadis usûlü."><link rel="canonical" href="https://el-mihrab.com/hadis"><meta property="og:title" content="Hadis Dirâsesi: Kütüb-i Sitte ve Kırk Hadis | el-Mihrâb"><meta property="og:description" content="Buhârî, Müslim ve diğer hadis kitaplarında Arapça ve Türkçe arama; Kırk Hadis şerhi ve hadis usûlü."><meta property="og:url" content="https://el-mihrab.com/hadis"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#2f5d4e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef1ec;color:#22302a}
@@ -42,8 +42,8 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 @media(prefers-color-scheme:dark){body{background:#121815;color:#e2e8e2}#hd{background:#18201c;border-color:#2a352f}#hd a.bk{background:#24302a;color:#9fd1bd}
 .lst,.kart,.nev,.not,.sek button,.sek a,#pop{background:#1b231f;color:#e2e8e2;border-color:#2a352f}.pnl,.nev .tn{background:#222c27}.btns button{background:#1f2823;color:#e2e8e2;border-color:#34413a}
 .mtn{color:#bfe3d3}.meal{color:#cfd8d2}.zn .rv{background:#1f2823;border-color:#34413a}#pop .x{background:#2a352f;color:#e2e8e2}}
-</style></head><body>
-<div id="hd"><div class="top"><a class="bk" href="./">‹ el-Mihrâb</a><h1 id="ttl">Hadis Dirâsesi</h1><span style="width:70px"></span></div>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="hd"><div class="top"><a class="gyv bk" href="./">‹ el-Mihrâb</a><h1 id="ttl">Hadis Dirâsesi</h1><span style="width:70px"></span></div>
 <div class="sek"><a href="./?dirase=kuran">Kur'an Dirâsesi</a><button id="sH" class="on">Hadis</button><button id="sU">Usûl · Bâis</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.HADIS_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar" style="margin-left:6px">Uygulamayı onar</a></p>'}},9000)</script>
@@ -67,7 +67,7 @@ var PN=[['serh','Şerh'],['meal','Meâl'],['vurud','Vürûd sebebi'],['tahric','
 function liste(){document.getElementById('ttl').textContent='Kırk Hadis';acik='';
   var h='<p class="not"><b>'+esc(E.kitap)+'</b> — '+esc(E.aciklama)+'</p>';
   E.h.forEach(function(x,i){h+='<div class="lst" data-i="'+i+'"><div class="no">'+x.n+'</div><div class="t"><b>'+esc(x.baslik)+'</b><small>'+esc(x.kaynak||'')+'</small></div><div class="a ar">'+esc(x.kisa||'')+'</div></div>'});
-  if(E.yakinda)h+='<p class="not">'+esc(E.yakinda)+'</p>';h+='<div class="nav"><button onclick="kutuphane()">‹ Kütüphane</button></div>';
+  if(E.yakinda)h+='<p class="not">'+esc(E.yakinda)+'</p>';h+='<div class="nav"><button onclick="kutuphane()"><i class="gok"></i>Kütüphane</button></div>';
   M.innerHTML=h;[].forEach.call(M.querySelectorAll('.lst'),function(d){d.onclick=function(){hadis(+d.getAttribute('data-i'))}});
   history.replaceState(null,'','#k=erbain');scrollTo(0,0)}
 function panel(x,k){var p=x.p||{},v=p[k],h='';
@@ -98,7 +98,7 @@ function hadis(i){cur=i;var x=E.h[i];document.getElementById('ttl').textContent=
 function usul(n){document.getElementById('pop').classList.remove('on');sek('U');
   var h='<p class="not"><b>'+esc(B.kitap)+'</b><br>'+esc(B.aciklama)+'</p>';
   B.nev.forEach(function(x){h+='<div class="nev'+(x.ozet?'':' kisa')+'" id="nv'+x.n+'"><h3>'+x.n+'. '+esc(x.tr)+'</h3><div class="ar t">'+esc(x.ar)+'</div>'+(x.tanim?'<div class="tn ar">'+esc(x.tanim)+'</div>':'')+(x.ozet?'<p>'+zen(x.ozet)+'</p>':'<p style="color:#6d7a72">Özeti hazırlanıyor.</p>')+(x.ornek?'<p><b>Kırk Hadis’ten örnek:</b> '+zen(x.ornek)+'</p>':'')+'</div>'});
-  h+='<div class="nav"><button onclick="usulKutup()">‹ Usûl kütüphanesi</button></div>';  M.innerHTML=h;document.getElementById('ttl').textContent='Usûl · el-Bâis el-Hasîs';
+  h+='<div class="nav"><button onclick="usulKutup()"><i class="gok"></i>Usûl kütüphanesi</button></div>';  M.innerHTML=h;document.getElementById('ttl').textContent='Usûl · el-Bâis el-Hasîs';
   if(n){var e=document.getElementById('nv'+n);e&&e.scrollIntoView({block:'start'});history.replaceState(null,'','#u='+n)}else{scrollTo(0,0);history.replaceState(null,'','#u')}}
 function sek(w){document.getElementById('sH').classList.toggle('on',w==='H');document.getElementById('sU').classList.toggle('on',w==='U')}
 
@@ -180,26 +180,26 @@ function bolum(k,s){var b=kitapBul(k),sec=null;b.b.forEach(function(z){if(z[0]==
   document.getElementById('ttl').textContent=sec[1];M.innerHTML='<p class="not">'+esc(b.ad)+' · '+esc(sec[1])+' yükleniyor…</p>';history.replaceState(null,'','#k='+k+'&b='+s);scrollTo(0,0);
   Promise.all([apiJ('ara-'+k+'/sections/'+s+'.min.json'),apiJ((b.tr?'tur-':'eng-')+k+'/sections/'+s+'.min.json').catch(function(){return {hadiths:[]}})]).then(function(r){
     var A=r[0].hadiths||[],T={};(r[1].hadiths||[]).forEach(function(t){T[t.hadithnumber]=t});var bas=0,kac=12;
-    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> · '+esc(sec[1])+' · '+A.length+' hadis</p><div id="ak"></div><div class="nav"><button id="ub">‹ Bölümler</button><button id="dm">Daha fazla</button></div>';
+    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> · '+esc(sec[1])+' · '+A.length+' hadis</p><div id="ak"></div><div class="nav"><button id="ub"><i class="gok"></i>Bölümler</button><button id="dm">Daha fazla</button></div>';
     var ak=document.getElementById('ak');
     function ekle(){var son=Math.min(A.length,bas+kac),parca='',ls=[];for(var i=bas;i<son;i++){var o=apiKart(b,A[i],T[A[i].hadithnumber],sec[1]);parca+=kartHtml(o);ls.push([A[i],o])}
       ak.insertAdjacentHTML('beforeend',parca);ls.forEach(function(z){apiBagla(ak,b,z[0],z[1])});bas=son;document.getElementById('dm').style.display=bas<A.length?'':'none'}
     ekle();document.getElementById('dm').onclick=ekle;document.getElementById('ub').onclick=function(){kitap(k)};
-  }).catch(function(){M.innerHTML='<p class="not">Bölüm yüklenemedi. İnternet bağlantınızı kontrol edin.</p><div class="nav"><button onclick="kitap(\''+k+'\')">‹ Bölümler</button><button onclick="bolum(\''+k+'\','+JSON.stringify(s)+')">Tekrar dene</button></div>'})}
+  }).catch(function(){M.innerHTML='<p class="not">Bölüm yüklenemedi. İnternet bağlantınızı kontrol edin.</p><div class="nav"><button onclick="kitap(\''+k+'\')"><i class="gok"></i>Bölümler</button><button onclick="bolum(\''+k+'\','+JSON.stringify(s)+')">Tekrar dene</button></div>'})}
 function tekHadis(k,n){var b=kitapBul(k);M.innerHTML='<p class="not">Yükleniyor…</p>';history.replaceState(null,'','#k='+k+'&n='+n);
   Promise.all([apiJ('ara-'+k+'/'+n+'.min.json'),apiJ((b.tr?'tur-':'eng-')+k+'/'+n+'.min.json').catch(function(){return {hadiths:[]}})]).then(function(r){
     var a=r[0].hadiths[0],t=(r[1].hadiths||[])[0],sa='';b.b.forEach(function(z){if(n>=z[2]&&n<=z[3])sa=z[1]});
     var o=apiKart(b,a,t,sa);document.getElementById('ttl').textContent=b.ad+' '+n;
     M.innerHTML=kartHtml(o)+'<div class="nav"><button id="ön">‹ '+(n-1)+'</button><button id="ub">Bölümler</button><button id="sn">'+(n+1)+' ›</button></div>';apiBagla(M,b,a,o);
     document.getElementById('ön').onclick=function(){if(n>1)tekHadis(k,n-1)};document.getElementById('sn').onclick=function(){tekHadis(k,n+1)};document.getElementById('ub').onclick=function(){kitap(k)};scrollTo(0,0)
-  }).catch(function(){M.innerHTML='<p class="not">Bu numarada hadis bulunamadı.</p><div class="nav"><button onclick="kitap(\''+k+'\')">‹ Bölümler</button></div>'})}
+  }).catch(function(){M.innerHTML='<p class="not">Bu numarada hadis bulunamadı.</p><div class="nav"><button onclick="kitap(\''+k+'\')"><i class="gok"></i>Bölümler</button></div>'})}
 
 /* ===== hadith-json kitapları, kayıtlar, sesli okuma ===== */
 var HJ=['https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/','https://fastly.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/'];
 function hjJ(yol){var i=0;function dene(){return fetch(HJ[i]+yol).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(++i<HJ.length)return dene();throw e})}return dene()}
 function hjBolum(b,sec,hedef){document.getElementById('ttl').textContent=sec[1];M.innerHTML='<p class="not">'+esc(b.ad)+' · '+esc(sec[1])+' yükleniyor…</p>';history.replaceState(null,'','#k='+b.k+'&b='+sec[0]);scrollTo(0,0);
   hjJ(b.g+'/'+b.k+'/'+sec[0]+'.json').then(function(d){var A=d.hadiths||[],bas=0,kac=12,bab=d.chapter&&d.chapter.arabic||'';if(hedef){A.forEach(function(x,i){if((x.idInBook||x.id)==hedef)bas=i})}
-    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> · '+esc(sec[1])+' · '+A.length+' hadis'+(bab?'<br><span class="ar" style="font-size:19px">'+esc(bab)+'</span>':'')+'</p><div id="ak"></div><div class="nav"><button id="ub">‹ Bölümler</button><button id="dm">Daha fazla</button></div>';
+    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> · '+esc(sec[1])+' · '+A.length+' hadis'+(bab?'<br><span class="ar" style="font-size:19px">'+esc(bab)+'</span>':'')+'</p><div id="ak"></div><div class="nav"><button id="ub"><i class="gok"></i>Bölümler</button><button id="dm">Daha fazla</button></div>';
     var ak=document.getElementById('ak');
     function ekle(){var son=Math.min(A.length,bas+kac),parca='',ls=[];for(var i=bas;i<son;i++){var x=A[i],no=x.idInBook||x.id||i+1,en=x.english?((x.english.narrator||'')+' '+(x.english.text||'')).trim():'';
         var a={hadithnumber:no,text:x.arabic||'',grades:[]},o=apiKart(b,a,null,sec[1]);o.tr={m:en,serh:'',fikh:'',tah:''};o.link='#k='+b.k+'&b='+sec[0];o.rk=JSON.stringify([sec[0],no]);
@@ -207,11 +207,11 @@ function hjBolum(b,sec,hedef){document.getElementById('ttl').textContent=sec[1];
         parca+=kartHtml(o);ls.push([a,o])}
       ak.insertAdjacentHTML('beforeend',parca);ls.forEach(function(z){apiBagla(ak,b,z[0],z[1])});bas=son;document.getElementById('dm').style.display=bas<A.length?'':'none'}
     ekle();document.getElementById('dm').onclick=ekle;document.getElementById('ub').onclick=function(){kitap(b.k)};
-  }).catch(function(){M.innerHTML='<p class="not">Bölüm yüklenemedi. İnternet bağlantınızı kontrol edin.</p><div class="nav"><button onclick="kitap(\''+b.k+'\')">‹ Bölümler</button></div>'})}
+  }).catch(function(){M.innerHTML='<p class="not">Bölüm yüklenemedi. İnternet bağlantınızı kontrol edin.</p><div class="nav"><button onclick="kitap(\''+b.k+'\')"><i class="gok"></i>Bölümler</button></div>'})}
 
 function yerelBolum(b,sec,hedef){document.getElementById('ttl').textContent=b.ad;M.innerHTML='<p class="not">Yükleniyor…</p>';history.replaceState(null,'','#k='+b.k+'&b='+sec[0]);scrollTo(0,0);
   getJ('data/hadis/'+b.k+'/'+sec[0]+'.json').then(function(D){var C=D.c||[],A=D.h||D,bas=0,kac=12;if(hedef){A.forEach(function(x,i){if(x[0]===hedef)bas=i})}
-    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> · '+esc(sec[1])+'<br><small>Veri: '+esc(b.kaynak||'')+'</small></p><div id="ak"></div><div class="nav"><button id="ub">‹ Bölümler</button><button id="dm">Daha fazla</button></div>';
+    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> · '+esc(sec[1])+'<br><small>Veri: '+esc(b.kaynak||'')+'</small></p><div id="ak"></div><div class="nav"><button id="ub"><i class="gok"></i>Bölümler</button><button id="dm">Daha fazla</button></div>';
     var ak=document.getElementById('ak');
     function ekle(){var son=Math.min(A.length,bas+kac),parca='',ls=[];for(var i=bas;i<son;i++){var a={hadithnumber:A[i][0],text:A[i][1],grades:[]},o=apiKart(b,a,null,A[i].length>2&&C[A[i][2]]?C[A[i][2]].slice(0,70):sec[1]);o.link='#k='+b.k+'&b='+sec[0];o.rk=JSON.stringify([sec[0],A[i][0]]);parca+=kartHtml(o);ls.push([a,o])}
       ak.insertAdjacentHTML('beforeend',parca);ls.forEach(function(z){apiBagla(ak,b,z[0],z[1])});bas=son;document.getElementById('dm').style.display=bas<A.length?'':'none'}
@@ -223,7 +223,7 @@ function kayitDegis(o){var L=kayitlar(),i=-1;L.forEach(function(x,j){if(x.k===o.
 function kayitListe(){document.getElementById('ttl').textContent='Kaydettiklerim';var L=kayitlar(),h='';
   if(!L.length)h='<p class="not">Henüz kaydedilmiş hadis yok. Bir hadisin altındaki “Kaydet” kutucuğuna dokunun.</p>';
   L.forEach(function(x,i){h+='<div class="kart"><div class="bas"><span>'+esc(x.e)+'</span><button data-sil="'+i+'" style="border:0;background:none;color:#b23a48;font:600 13px system-ui;cursor:pointer">Sil</button></div><div class="ar" style="font-size:21px;line-height:1.9">'+esc(x.ar.length>500?x.ar.slice(0,500)+'…':x.ar)+'</div><div class="meal" style="font-style:normal;font-family:system-ui;font-size:15px">'+esc(x.tr)+'</div><div class="btns"><button data-git="'+esc(x.l)+'">Aç ›</button></div></div>'});
-  h+='<div class="nav"><button onclick="kutuphane()">‹ Kütüphane</button></div>';M.innerHTML=h;
+  h+='<div class="nav"><button onclick="kutuphane()"><i class="gok"></i>Kütüphane</button></div>';M.innerHTML=h;
   [].forEach.call(M.querySelectorAll('[data-sil]'),function(d){d.onclick=function(){var L=kayitlar();L.splice(+d.getAttribute('data-sil'),1);try{localStorage.setItem(KK,JSON.stringify(L))}catch(e){}kayitListe()}});
   [].forEach.call(M.querySelectorAll('[data-git]'),function(d){d.onclick=function(){location.hash=d.getAttribute('data-git');location.reload()}});
   history.replaceState(null,'','#kayit');scrollTo(0,0)}
@@ -274,7 +274,7 @@ function ara(q,kap){q=(q||'').trim();if(q.length<2){pop('<p>En az iki harf yazı
       if(!confirm('Bütün kitaplarda ilk arama yaklaşık 24 MB veri indirir (bir kez; sonra internetsiz de çalışır).'+(mob?' Mobil veri kullanıyorsunuz; Wi-Fi önerilir.':'')+' Devam edilsin mi?\n\nVazgeçerseniz yalnız Kütüb-i Sitte\'de arayabilirsiniz.'))return;
       try{localStorage.setItem('mihrab.hadisTum','1')}catch(e){}}}
   var bulunan=[],gos=0;sek('H');document.getElementById('ttl').textContent='Arama';history.replaceState(null,'','#');
-  M.innerHTML='<p class="not">“'+esc(q)+'” aranıyor… <span id="ad"></span><br><button id="adur" style="margin-top:6px;border:0;border-radius:10px;padding:6px 12px;background:#e3eae2;font:600 13px system-ui;cursor:pointer">Durdur</button></p><div id="ar"></div><div class="nav"><button id="akut">‹ Kütüphane</button><button id="am" style="display:none">Daha fazla</button></div>';
+  M.innerHTML='<p class="not">“'+esc(q)+'” aranıyor… <span id="ad"></span><br><button id="adur" style="margin-top:6px;border:0;border-radius:10px;padding:6px 12px;background:#e3eae2;font:600 13px system-ui;cursor:pointer">Durdur</button></p><div id="ar"></div><div class="nav"><button id="akut"><i class="gok"></i>Kütüphane</button><button id="am" style="display:none">Daha fazla</button></div>';
   var AR=document.getElementById('ar'),AD=document.getElementById('ad');
   document.getElementById('akut').onclick=function(){araDur();kutuphane()};document.getElementById('adur').onclick=function(){araDur();AD.textContent='— durduruldu, '+bulunan.length+' sonuç';this.remove()};
   function isaretle(x){x=esc(x);W.forEach(function(w){x=x.split(esc(w)).join('<mark style="background:#f3d98b;color:inherit">'+esc(w)+'</mark>')});return x}
@@ -307,7 +307,7 @@ var UK={};
 function usulKitap(k,si){var b=(UL||[]).filter(function(x){return x.k===k})[0];M.innerHTML='<p class="not">Yükleniyor…</p>';
   (UK[k]?Promise.resolve(UK[k]):getJ('data/usul/'+k+'.json').then(function(d){UK[k]=d;return d})).then(function(D){var S=D.s;
     if(si!=null)return usulBolum(k,b,S,si);document.getElementById('ttl').textContent=b?b.ad:'Usûl';
-    var h='<p class="not"><b>'+esc(b?b.ad:'')+'</b> <span class="ar" style="font-size:18px">'+esc(b?b.ar:'')+'</span><br>'+esc(b?b.muellif:'')+'</p><input id="uf" type="search" placeholder="Bölüm başlıklarında ara" style="width:100%;border:1px solid #c9d3c6;border-radius:14px;padding:10px 12px;font:16px system-ui;margin:4px 0 8px"><div id="ul"></div><div class="nav"><button onclick="usulKutup()">‹ Usûl kütüphanesi</button></div>';
+    var h='<p class="not"><b>'+esc(b?b.ad:'')+'</b> <span class="ar" style="font-size:18px">'+esc(b?b.ar:'')+'</span><br>'+esc(b?b.muellif:'')+'</p><input id="uf" type="search" placeholder="Bölüm başlıklarında ara" style="width:100%;border:1px solid #c9d3c6;border-radius:14px;padding:10px 12px;font:16px system-ui;margin:4px 0 8px"><div id="ul"></div><div class="nav"><button onclick="usulKutup()"><i class="gok"></i>Usûl kütüphanesi</button></div>';
     M.innerHTML=h;var UL2=document.getElementById('ul');
     function ciz(f,lim){lim=lim||250;var g=anrm(f),x='',say=0,fazla=false;S.forEach(function(s,i){if(fazla)return;if(g&&anrm(s[0]+' '+s[1].slice(0,400)).indexOf(g)<0)return;if(++say>lim){fazla=true;return}x+='<div class="lst" data-i="'+i+'" style="padding:10px 12px"><div class="no" style="width:34px;height:34px;font-size:13px">'+(i+1)+'</div><div class="t"><b class="ar" style="font-size:18px;font-weight:400">'+esc(s[0])+'</b></div></div>'});UL2.innerHTML=(x||'<p class="not">Bulunamadı.</p>')+(fazla?'<div class="nav"><button id="udf">Daha fazla bölüm</button></div>':'');if(fazla)document.getElementById('udf').onclick=function(){ciz(f,lim+500)};
       [].forEach.call(UL2.querySelectorAll('[data-i]'),function(d){d.onclick=function(){usulBolum(k,b,S,+d.getAttribute('data-i'))}})}

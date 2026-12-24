@@ -125,7 +125,7 @@
   if(oran>=.75)yeni=bitti('dil.'+L+'.'+u.id+'.'+akt,1);
   $('#m').innerHTML='<div class="dk-kart"><div class="em">'+(oran>=.75?'🏆':oran>=.5?'👍':'💪')+'</div><div class="yb" style="font-size:34px">'+(hamle?hamle+' hamlede bitirdin!':d+' / '+n+' doğru')+'</div>'+
    '<div class="tr">'+(oran>=.75?(yeni?'Bir yıldız kazandın! ⭐':'Harikasın, mâşallah!'):oran>=.5?'Güzel! Bir daha denersen yıldızı alırsın.':'Kartları bir daha dinleyip tekrar dene.')+'</div></div>'+
-   '<button class="btn pri dk-buyuk" id="dkT">🔁 Tekrar oyna</button><button class="btn dk-buyuk" id="dkG">‹ Derse dön</button>';
+   '<button class="btn pri dk-buyuk" id="dkT">🔁 Tekrar oyna</button><button class="btn dk-buyuk" id="dkG"><i class="gok"></i>Derse dön</button>';
   $('#dkT').onclick=tekrar;$('#dkG').onclick=function(){location.hash=L+'/'+u.id}}
 
  window.DilKosesi=function(p){stil();var L=p[0];

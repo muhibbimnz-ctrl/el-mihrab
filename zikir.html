@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Zikirler ve Dualar (Hısnü’l-Müslim) — el-Mihrâb</title><meta name="theme-color" content="#0e5a43">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Zikirler ve dualar: Hısnü’l-Müslim | el-Mihrâb</title><meta name="description" content="Sabah, akşam ve namaz sonrası zikirleri ile Hısnü’l-Müslim duaları: Arapça, Türkçe anlam ve kaynak."><link rel="canonical" href="https://el-mihrab.com/zikir"><meta property="og:title" content="Zikirler ve dualar: Hısnü’l-Müslim | el-Mihrâb"><meta property="og:description" content="Sabah, akşam ve namaz sonrası zikirleri ile Hısnü’l-Müslim duaları: Arapça, Türkçe anlam ve kaynak."><meta property="og:url" content="https://el-mihrab.com/zikir"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#0e5a43">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4efe3;color:#24302b}
@@ -24,8 +24,8 @@ main{max-width:760px;margin:0 auto;padding:12px 12px 80px}
 .kt{font-size:15px;color:#0e5a43;margin:16px 4px 8px;font-weight:700}.bl{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;border:0;background:#fffdf8;border-radius:14px;padding:12px 14px;margin:0 0 7px;font:600 15px system-ui;color:inherit;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.05)}.bl small{color:#8a8578;font-weight:400;white-space:nowrap}.ara{width:100%;border:0;border-radius:14px;padding:12px 14px;font-size:16px;margin:0 0 6px;box-shadow:0 1px 4px rgba(0,0,0,.06)}.geri{border:0;background:#e9e3d4;border-radius:12px;padding:9px 13px;font:600 14px system-ui;cursor:pointer;margin:0 0 10px}@media(prefers-color-scheme:dark){.bl,.ara{background:#1b231f;color:#e4ece7}.geri{background:#2a3530;color:#e4ece7}.kt{color:#8fd0b2}}
 .note{font-size:12.5px;color:#7a7266;line-height:1.5;padding:4px 6px}
 @media(prefers-color-scheme:dark){body{background:#121815;color:#e4ece7}.z{background:#1b231f}.tr{color:#b7c4bc}.f{background:#22302a;color:#cfe2d6}.c button.rs{background:#2a3530;color:#e4ece7}.z h3{color:#8fd0b2}}
-</style></head><body>
-<div id="hd"><div class="top"><a href="./" id="bk">‹ Geri</a><h1>Zikir ve Dualar · Hısnü’l-Müslim</h1></div>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="hd"><div class="top"><a class="gyv" href="./" id="bk"><i class="gok"></i>Geri</a><h1>Zikir ve Dualar · Hısnü’l-Müslim</h1></div>
 <div class="tabs"><button data-t="sabah">☀️ Sabah</button><button data-t="aksam">🌙 Akşam</button><button data-t="namaz">🕌 Namaz sonrası</button><button data-t="hepsi">📚 Bütün dualar</button></div>
 <div class="pg"><div id="pg"></div></div>
 <div class="ops"><button id="ttr">Meâli gizle</button><button id="rst">↺ Sıfırla</button></div></div>
@@ -49,7 +49,7 @@ function fihrist(q){var h='<input class="ara" id="ara" type="search" placeholder
  return h}
 function ciz(t,q){T=t;document.querySelectorAll('.tabs button').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});var h='';
  if(t==='hepsi'&&!CH){M.innerHTML=fihrist(q)+'<p class="note">'+esc(D.kaynak)+'</p>';var a=document.getElementById('ara');a.oninput=function(){var v=a.value,p=a.selectionStart;ciz('hepsi',v);var n=document.getElementById('ara');n.focus();try{n.setSelectionRange(p,p)}catch(_){}};pg();return}
- if(t==='hepsi'){var c=D.bolumler[CH[0]],b=c.b[CH[1]];h='<button class="geri" id="geri">‹ Bütün bölümler</button><div class="kt">'+esc(c.k)+' · '+esc(b.b)+'</div>'}
+ if(t==='hepsi'){var c=D.bolumler[CH[0]],b=c.b[CH[1]];h='<button class="geri" id="geri"><i class="gok"></i>Bütün bölümler</button><div class="kt">'+esc(c.k)+' · '+esc(b.b)+'</div>'}
  liste(t).forEach(function(x,i){h+=kart(x,i,t)});
  h+='<p class="note">'+esc(D.kaynak)+' Sayaçlar her gün kendiliğinden sıfırlanır.</p>';
  M.innerHTML=h;var g=document.getElementById('geri');if(g)g.onclick=function(){history.back()};pg();scrollTo(0,0)}

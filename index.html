@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html data-gs="ana" lang="tr">
 <head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -684,8 +684,8 @@ html.web #home #hKadem b,
 html.web #home #hDiller b{font-size:22px!important}
 @media (min-aspect-ratio:1/1){html.web #home .hmgrid{grid-template-columns:repeat(4,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important}html.web #home .hmgrid .tile svg{width:64px!important;height:52px!important}html.web #home .hmgrid .tile b{font-size:20px!important}html.web #home .hm-sub{font-size:13.5px!important}}
 }
-</style><link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=8"></script>
-</head>
+</style><link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=9"></script>
+<link rel="stylesheet" href="genis.css?v=1"></head>
 <body>
 <header class="top">
   <div class="brand">
@@ -835,7 +835,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
   A.querySelector('[data-g=hak]').onclick=function(){hak(o)};var hb=A.querySelector('[data-g=hes]');if(hb)hb.onclick=function(){kapat();Hesap.ac()};A.scrollTop=0}
  function hak(o){var A=o.querySelector('.aa'),L=(typeof LANG!=='undefined'?LANG:'tr'),ab='';
   try{if(typeof ABOUT_PG!=='undefined')ab=ABOUT_PG[L]||ABOUT_PG.tr}catch(e){}
-  A.innerHTML='<div class="aa-u"><button class="aa-g" type="button">‹ Ayarlar</button><b style="text-align:center">Hakkında</b><button class="aa-x" type="button">Kapat</button></div>'+
+  A.innerHTML='<div class="aa-u"><button class="aa-g" type="button"><i class="gok"></i>Ayarlar</button><b style="text-align:center">Hakkında</b><button class="aa-x" type="button">Kapat</button></div>'+
    '<div class="aa-h">'+ab+'</div>'+
    '<h5 style="margin-top:22px">Dirâsetlerin kaynakları</h5>'+KAYNAK.map(function(k){return '<div class="aa-k"><b>'+k[0]+'</b><p>'+k[1]+'</p></div>'}).join('');
   A.querySelector('.aa-x').onclick=kapat;A.querySelector('.aa-g').onclick=function(){ana(o)};
@@ -850,7 +850,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
 
 <section class="scr hide" id="namaz">
   <div class="nm-in nmm">
-    <div class="nmm-h"><button class="ib" id="nmX" title="Ana sayfa"></button><h1>Namaz ve Kur'an</h1></div>
+    <div class="nmm-h"><button class="gyv ib" id="nmX" title="Ana sayfa"></button><h1>Namaz ve Kur'an</h1></div>
     <label class="nmm-ara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="nmAra" type="search" placeholder="Ara" autocomplete="off"></label>
     <button class="nmm-vk" id="nmVk"></button>
     <div id="gDevam" class="nmdv" hidden></div>
@@ -860,7 +860,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
 </section>
 
 <section class="izp hide" id="vakit">
-  <div class="rd-h"><button class="ib" id="vkX" title="Geri"></button><b>Ezan Vakti</b><span style="flex:1"></span><button class="ib vk-ayb" id="vkAyr" title="Vakit ayarları" aria-label="Vakit ayarları"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button></div>
+  <div class="rd-h"><button class="gyv ib" id="vkX" title="Geri"></button><b>Ezan Vakti</b><span style="flex:1"></span><button class="ib vk-ayb" id="vkAyr" title="Vakit ayarları" aria-label="Vakit ayarları"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button></div>
   <div class="nm-in vk-in">
     <div id="pt" class="pt"></div>
     <div id="vkAy"></div>
@@ -870,7 +870,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
 </section>
 
 <section class="izp hide" id="izle">
-  <div class="rd-h"><button class="ib" id="izX" title="Kapat"></button><b id="izT">İzle · Dinle</b><span style="flex:1"></span></div>
+  <div class="rd-h"><button class="gyv ib" id="izX" title="Kapat"></button><b id="izT">İzle · Dinle</b><span style="flex:1"></span></div>
   <div class="nm-in">
     <div class="izb" data-p="hutbe"><div class="dl-h">Cuma hutbesi · Vaaz</div>
     <div class="gl">
@@ -888,7 +888,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
 </section>
 
 <section class="scr hide" id="okuma">
-  <div class="okh"><button class="okb1" id="okX" title="Ana sayfa" aria-label="Ana sayfa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h5v-5.5h3V20h5V9.5"/></svg></button><b id="okT" class="okt"></b><button class="okb1 okpl" id="okCz" title="Cüz seç">1. Cüz</button><button class="okb1 okpl okgr" id="okSy" title="Sayfaya git"><b id="okPn">1</b></button><button class="okb1" id="okYr" title="Bu sayfaya ayraç koy" aria-label="Ayraç"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg></button><button class="okb1" id="okTm" title="Tam ekran" aria-label="Tam ekran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+  <div class="okh"><button class="gyv okb1" id="okX" title="Ana sayfa" aria-label="Ana sayfa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h5v-5.5h3V20h5V9.5"/></svg></button><b id="okT" class="okt"></b><button class="okb1 okpl" id="okCz" title="Cüz seç">1. Cüz</button><button class="okb1 okpl okgr" id="okSy" title="Sayfaya git"><b id="okPn">1</b></button><button class="okb1" id="okYr" title="Bu sayfaya ayraç koy" aria-label="Ayraç"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg></button><button class="okb1" id="okTm" title="Tam ekran" aria-label="Tam ekran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
   <div class="ok-body"><div class="mus" id="okB" lang="ar"></div></div>
   <div class="okse hide" id="okSe"><b id="okSeT"></b><button data-a="dinle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l11-7z"/></svg>Dinle</button><button data-a="meal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Meâl</button><button data-a="kopya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>Kopyala</button></div>
   <nav class="okalt">
@@ -902,7 +902,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
 </section>
 
 <section class="scr hide" id="ezber">
-  <div class="rd-h"><button class="ib" id="ezX" title="Ana sayfa"></button><b>Ezber (Hıfz)</b><span style="flex:1"></span></div>
+  <div class="rd-h"><button class="gyv ib" id="ezX" title="Ana sayfa"></button><b>Ezber (Hıfz)</b><span style="flex:1"></span></div>
   <div class="ez-cfg">
     <label>Sûre <select id="ezS"></select></label>
     <label>Âyet <input id="ezA" type="number" min="1" value="1"> – <input id="ezB" type="number" min="1" value="5"></label>
@@ -932,7 +932,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
   <div class="hd"><h2>Ayarlar</h2><button class="ib x"></button></div>
   <div class="bd" id="ovAB"></div></div></div>
 <div class="rd hide" id="rd">
-  <div class="rd-h"><button class="ib" id="rdX" title="Sûreye dön"></button><b id="rdKey"></b><span style="flex:1"></span><button class="ib" id="rdT" title="Sekmeleri ve kitap seçimini göster/gizle">☰</button><button class="pill" id="rdF" title="Okuma modu: sekmeler ve alt çubuk gizlenir, kitap bütün ekranı kaplar">📖<span class="lb">Okuma modu</span></button><button class="pill" id="rdW" title="Âyeti gizle, tefsiri tam ekran oku"></button><button class="ib" id="rdPlay" title="Bu âyeti dinle"></button></div>
+  <div class="rd-h"><button class="gyv ib" id="rdX" title="Sûreye dön"></button><b id="rdKey"></b><span style="flex:1"></span><button class="ib" id="rdT" title="Sekmeleri ve kitap seçimini göster/gizle">☰</button><button class="pill" id="rdF" title="Okuma modu: sekmeler ve alt çubuk gizlenir, kitap bütün ekranı kaplar">📖<span class="lb">Okuma modu</span></button><button class="pill" id="rdW" title="Âyeti gizle, tefsiri tam ekran oku"></button><button class="ib" id="rdPlay" title="Bu âyeti dinle"></button></div>
   <div class="rd-ay" id="rdAy" lang="ar" title="Daraltmak / genişletmek için dokunun"></div>
   <div class="rd-tabs" id="rdTabs"></div>
   <div class="rd-body"><div class="rd-ml hide" id="rdMl"></div><div class="box" id="rdBox"></div></div>

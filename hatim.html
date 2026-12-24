@@ -1,9 +1,9 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hatim Takibi — el-Mihrâb</title><meta name="theme-color" content="#efe7d6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=2"></script>
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=3"></script>
 <style>
 .cz{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 4px;margin:14px 0 6px}
 .cz button{aspect-ratio:1;border:1.5px solid var(--line2);background:none;border-radius:50%;font-weight:600;font-size:15px;color:var(--ink2);cursor:pointer;font-variant-numeric:tabular-nums;width:100%;max-width:52px;justify-self:center}
@@ -15,7 +15,7 @@
 .gc .n{width:34px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}.gc .k{flex:1}.gc input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
 .gc input.gir{padding:4px 2px;font-size:15px}
 textarea.gir{resize:vertical;min-height:110px;font-family:inherit;line-height:1.5}
-</style></head><body>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <div class="ust"><a class="geri"></a></div>
 <main>
 <h1>Hatim Takibi</h1>
@@ -57,7 +57,7 @@ function grup(){var S=$('#s-grup');if(acikG!=null&&H.gruplar[acikG])return grupA
   $('#gOl').onclick=function(){var ad=$('#gAd').value.trim(),ks=$('#gKs').value.split('\n').map(function(x){return x.trim()}).filter(Boolean);if(!ad){toast('Bir ad yazın');return}if(!ks.length)ks=['—'];
     var c=[];for(var i=0;i<30;i++)c.push({k:ks[Math.floor(i*ks.length/30)],ok:false});H.gruplar.unshift({ad:ad,bas:bugun(),c:c});kay();grupAc(0)}}
 function grupAc(i){acikG=i;var g=H.gruplar[i],S=$('#s-grup'),n=g.c.filter(function(x){return x.ok}).length;
-  S.innerHTML='<p style="margin:14px 0 2px"><a href="#" id="gGeri">‹ Grup hatimleri</a></p><h2 style="font-family:var(--disp);font-size:26px;margin:6px 0 2px">'+esc(g.ad)+'</h2><p class="kucuk">'+n+'/30 cüz okundu</p><div class="cubuk"><i style="width:'+Math.round(n/30*100)+'%"></i></div>'+
+  S.innerHTML='<p style="margin:14px 0 2px"><a href="#" id="gGeri"><i class="gok"></i>Grup hatimleri</a></p><h2 style="font-family:var(--disp);font-size:26px;margin:6px 0 2px">'+esc(g.ad)+'</h2><p class="kucuk">'+n+'/30 cüz okundu</p><div class="cubuk"><i style="width:'+Math.round(n/30*100)+'%"></i></div>'+
    '<div class="satirlar"><button class="dg" id="gPay">Listeyi paylaş</button><button class="dg ince" id="gSil">Sil</button></div>'+
    g.c.map(function(x,j){return '<div class="gc"><span class="n">'+(j+1)+'.</span><span class="k"><input class="gir" data-k="'+j+'" value="'+esc(x.k)+'"></span><input type="checkbox" data-o="'+j+'"'+(x.ok?' checked':'')+' aria-label="'+(j+1)+'. cüz okundu"></div>'}).join('');
   $('#gGeri').onclick=function(e){e.preventDefault();acikG=null;grup()};
