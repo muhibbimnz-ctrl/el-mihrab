@@ -4,7 +4,7 @@ Biçim: ## Arapça | Türkçe · g: bölüm girişi · b: صدر | عجز (yeni 
  k: şerh paragrafı · kd: kaide/istisna · dk: dikkat · or: sûre:âyet | kelimeler | izah (Kur'an'dan doğrulanır, mushaf yazısı alınır)
  p: harekeli nesir paragrafı (b: yerine) · hd: kitap | hadis parçası (Arapça) | tercüme ve izah (data/hadis/ara/<kitap>.json'da aranır)
  oz: bölüm özeti maddesi · al: açık uçlu temrin | cevap
- ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir)
+ ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir). k/kd/dk içinde [^1] yazılırsa kutu “Dipnotlar” olur, ky: satırları sırayla numaralanır
  ar: Arapça karşılığı (isteğe bağlı, tek satır)
  ck: tip | kök | mazi,muz,lam… | tablo başlığı → çekim tablosunu tools/medreseler/cekim.py üretir (elle çekim yazılmaz)
  tb: başlık + "| a | b |" satırları · s: soru | doğru | yanlış… || izah"""
@@ -63,6 +63,8 @@ if X:raise SystemExit(f'{X} misal bulunamadı')
 for b in B:
     for x in b['o']:
         assert x.get('t') and x.get('k'),x
+        dn={int(q) for u in('k','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
+        assert not dn or dn==set(range(1,len(x.get('ky',[]))+1)),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),x['t'][:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
         for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
 y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))

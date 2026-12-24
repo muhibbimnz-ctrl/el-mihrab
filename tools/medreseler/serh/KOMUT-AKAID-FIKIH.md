@@ -1,30 +1,43 @@
-# Akaid ve fıkıh kitabı şerh komutu (dal: umm-berahin)
+# Akaid ve fıkıh kitabı şerh komutu
 
-Önce `KOMUT.md` okunur: satır biçimi, doğruluk ve üslup kuralları oradaki gibidir. Bu dosya yalnız **kaynağı yerinde gösterilen** kitapların ek kurallarıdır (24 Aralık 2026, kullanıcı kararı). Sarf, nahiv ve mantık kitapları eski usulde kalır.
+Önce `KOMUT.md` okunur: satır biçimi, ölçü ve doğruluk kuralları oradaki gibidir. Bu dosya akaid, fıkıh ve bundan sonraki bütün yeni kitapların ek kurallarıdır (24 Aralık 2026, kullanıcı kararı). Örnek kitap: `berahin1.txt`–`berahin3.txt`.
 
 ## Sıra (her seferinde tek kitap)
-1. `berahin` Ümmü’l-berâhîn (akaid, Eş‘arî)
-2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı)
-3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı; metin ayrıca bulunup hazırlanacak)
+1. `berahin` Ümmü’l-berâhîn: **bitti, yayında**
+2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı): **sırada**
+3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı)
 
-Mâlikî kitapları (Ahdarî, Aşmâviyye) şimdilik durur. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.
+Mâlikî kitapları (Ahdarî, Aşmâviyye) durur. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.
 
-## Şerh nasıl yazılır
-- Kitabın **kendi şerhi** esastır. Yazmadan önce ilgili bahis o şerhten okunur.
-- Her kelime şerh edilmez. Şerh; mânâsı kapalı terime, hükmün sebebine, delile, ihtilafa ve yanlış anlaşılacak yere yazılır. Gerisini tercüme taşır.
-- Sıra: ne diyor → niçin böyle → gündelik misal → delil → kim ayrılıyor → sık hata.
-- Tercüme tam ve düzgün Türkçedir; terim ilk geçtiği yerde açılır.
+## Ezberden yazılmaz
+- Hüküm, sebep, delil, ihtilaf, tarif ve nisbet **yalnız açılıp okunan sayfadan** yazılır. Hafızadan bilgi eklenmez.
+- Kaynağı bulunamayan bilgi yazılmaz; “kaynağı bulunamadı” listesine konur ve raporda söylenir.
+- Çalışma sırası: önce o babın şerh sayfaları okunur ve `kaynak/<kitap>-serh-notlar.txt` dosyasına sayfa numarasıyla not alınır, **sonra** yazılır.
+- Kendi izahımız yalnız dil, benzetme ve gündelik misalde olur; bunlar yeni hüküm bildirmez.
 
-## Kaynak: `ky:` satırı
+## Dipnot
 ```
-ky: Eser, sayfa | bu öbekte ondan ne alındı
+k: Yüzü yıkamak farzdır; sınırı saç bitiminden çene altına kadardır.[^1] Sık sakalın altına su ulaştırmak gerekmez.[^2]
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 23 | yüzün sınırı
+ky: Şirbînî, el-İknâ‘, 1/41 | sık sakalın hükmü
 ```
-- Okuyucuya “Kaynak” başlığıyla gösterilir (ekran ve PDF).
-- Yalnız **gözle okunan sayfa** yazılır. Başka kitaptan naklediliyorsa “naklen” denir. Atıfsız paragraf bizim izahımızdır.
-- Fıkıhta her hüküm öbeğinde en az bir `ky:` bulunur; mezhep içindeki mu‘temed görüş ve öteki mezheplerin ayrıldığı yer kendi kaynağıyla verilir.
+(Yukarıdaki sayfa numaraları örnektir.)
+- `[^n]` şerhin içine yazılır, öbeğin sonundaki `ky:` satırları sırayla 1, 2, 3 diye numaralanır. Okuyucu altta “Dipnotlar” kutusunu görür.
+- Her öbekte numara 1’den başlar; numara sayısı `ky:` sayısına eşit olmalı, derleyici denetler.
+- Hüküm bildiren her cümlenin dipnotu olur. Başka kitaptan nakil varsa “… naklen” denir. Çağdaş eser olduğu belirtilir.
 - Kullanılan baskı `kaynak/<kitap>-notlar.txt` dosyasına yazılır.
 
+## Dil
+- Uzun ve açıklayıcı, ama akıcı ve güzel bir Türkçe. Cümleler birbirine bağlansın; madde madde kuru bilgi yığılmasın.
+- Hocasının karşısında oturan talebeye anlatır gibi, “sen” diye. Önce mesele, sonra hüküm, sonra sebebi, sonra gündelik bir misal.
+- Terim ilk geçtiği yerde açılır. Tercüme tam ve düzgün Türkçedir. Süslü ama boş söz, şablon cümle, tekrar yok.
+- Her kelime şerh edilmez; kapalı terim, hükmün sebebi, delil, ihtilaf ve yanlış anlaşılacak yer şerh edilir.
+
+## Fıkıhta ayrıca
+- Kitabın mezhebinde **mu‘temed** görüş kaynağıyla verilir; metin ondan ayrılıyorsa söylenir.
+- Okuyucunun çoğu Hanefîdir: Hanefî mezhebi ayrılıyorsa kısaca ve **Hanefî kitabından** dipnotla yazılır.
+- Âyet `or:`, hadis `hd:` ile doğrulanır. Bugün uygulanmayan hükümler (kölelik, had gibi) tarihî bağlamıyla ve sakin bir dille anlatılır.
+
 ## Öteki şartlar
-- Latin harfli okunuş yok, “sen” hitabı, tek kontrol, `or:` ve `hd:` derleyicide doğrulanır.
-- Eş‘arî ve Mâtürîdî ayrıldığında ikisi de sakin bir dille söylenir; okuyucunun çoğu Hanefî-Mâtürîdî’dir.
-- Onaysız `main`’e konmaz.
+- Latin harfli okunuş yok. Bitince baştan sona satır satır bir kere okunur; okunmayan ünite “okundu” denmez.
+- Kitap ayrı dalda yazılır, birkaç ünitede bir kaydedilir. Onaysız `main`’e konmaz. Yayın: `?v=` ve `sw.js` sürümü yükseltilir, `main` ve `kadem`’e gönderilir.
