@@ -4,7 +4,7 @@ Komut: `KOMUT-AKAID-FIKIH.md`. Her seferinde tek kitap.
 | Kitap | Metin | Ünite | Baştan sona okundu | Kayıt, PDF, ekran |
 |---|---|---|---|---|
 | berahin | tamam, kaynakla yalnız imlâ farkı var | 19 / 19 | evet, düzeltildi | tamam, yayında (sw v1121) |
-| gaye | uygulamada harekesiz metin var | – | – | – |
+| gaye | 1. kısmın tahâret bölümü tamam (`gaye1`, `gaye2`) | 13 ünite yazıldı | hayır | – |
 | nurizah | metin hazırlanacak | – | – | – |
 
 ## Notlar

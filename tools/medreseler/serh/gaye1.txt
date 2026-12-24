@@ -1,0 +1,365 @@
+# METNÜ'L-GĀYE VE'T-TAKRÎB — 1. kısım, tahâret (mukaddime … istincâ). Biçim: ../serh.py · kaynak kuralı: KOMUT-AKAID-FIKIH.md · okunan sayfalar: ../kaynak/gaye-serh-notlar.txt
+## مقدمة | Mukaddime: kitap niçin yazıldı?
+g: Elindeki kitap, Şâfiî fıkhının tamamını birkaç on sayfaya sığdıran bir muhtasardır. Suyun hükmünden başlar, köle âzadıyla biter; arada namaz, zekât, alışveriş, miras, nikâh ve dava vardır. Müellifi Kadı Ebû Şücâ‘ Ahmed b. Hüseyin el-İsfahânî’dir.
+g: Kitabın iki adı vardır. Bazı nüshalarda **et-Takrîb** (yaklaştırma), bazılarında **Gāyetü’l-ihtisâr** (kısaltmanın son sınırı) diye geçer. Şârih İbn Kāsım el-Gazzî bu yüzden kendi şerhine de iki ad koymuştur. İkisi de kitabı iyi tarif eder: mesele kısadır, ama talebeye yakındır.
+g: Şöyle çalış: önce harekeli metni sesli oku, sonra tercümeyle karşılaştır, sonra şerhe geç. Müellif hemen her bahiste bir sayı verir: “farzları altıdır”, “bozanlar beştir”. O sayıyı parmaklarınla sayabiliyorsan dersi almışsın demektir. Şerhteki küçük numaralar altta kaynağını gösterir; numarasız cümleler bizim misal ve izahımızdır.
+g: Okuyucuların çoğu Hanefî olduğu için, iki mezhebin ayrıldığı yerde Hanefî görüşünü de kendi kitabından kısaca yazdık. Maksat yarıştırmak değil, kendi amelini karıştırmadan ötekini anlamandır.
+p: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+p: الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ وَآلِهِ الطَّاهِرِينَ وَصَحَابَتِهِ أَجْمَعِينَ.
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Hamd, âlemlerin Rabbi olan Allah’adır. Allah, efendimiz Peygamber Muhammed’e, onun tertemiz âline ve bütün ashabına salât eylesin.
+w: رَبِّ = sahip, terbiye edip yetiştiren; الْعَالَمِينَ = âlemler, Allah’tan başka bütün varlıklar; آلِهِ = Peygamber’in yakınları; صَحَابَتِهِ = onun arkadaşları, sahâbe
+k: Bir işe besmele ve hamd ile başlamak, işin sahibini baştan anmaktır. Müellif bir hâkimdir; yine de kitabını kendi adıyla değil, Allah’ın adıyla açar. Hamd, Allah’ı güzelliğiyle ve yücelterek övmektir.[^1]
+k: **Âl** kimdir? İmam Şâfiî’ye göre Peygamber’in (sallallâhu aleyhi ve sellem) Hâşim ve Muttalib oğullarından iman etmiş akrabasıdır. Nevevî’nin tercih ettiği başka bir görüşe göre ise burada bütün Müslümanlar kastedilir.[^2] İkinci görüşü alırsan, her salât getirişinde bu duanın içine sen de girersin.
+k: Müellifin “tertemiz” (الطَّاهِرِينَ) demesi boşuna değildir; şârih bu kelimenin Ahzâb sûresindeki âyetten alınmış olabileceğini söyler.[^2] Bir incelik daha var: ilk bahis zaten tahâret, yani temizliktir. Kelime, kitabın kapısını aralar gibi durur.
+or: 33:33 | ويطهركم تطهيرا | “Sizi tertemiz kılmak ister.” Metindeki “tertemiz âl” sözünün dayandığı âyet.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 20 | hamdin tarifi
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 21 | âl hakkındaki iki görüş; “tâhirîn” kelimesinin âyetten alınması
+p: قَالَ الْقَاضِي أَبُو شُجَاعٍ أَحْمَدُ بْنُ الْحُسَيْنِ بْنِ أَحْمَدَ الْأَصْفَهَانِيُّ رَحْمَةُ اللَّهِ تَعَالَى: سَأَلَنِي بَعْضُ الْأَصْدِقَاءِ حَفِظَهُمُ اللَّهُ تَعَالَى أَنْ أَعْمَلَ مُخْتَصَرًا فِي الْفِقْهِ عَلَى مَذْهَبِ الْإِمَامِ الشَّافِعِيِّ رَحْمَةُ اللَّهِ تَعَالَى عَلَيْهِ وَرِضْوَانُهُ، فِي غَايَةِ الِاخْتِصَارِ وَنِهَايَةِ الْإِيجَازِ، لِيَقْرُبَ عَلَى الْمُتَعَلِّمِ دَرْسُهُ، وَيَسْهُلَ عَلَى الْمُبْتَدِئِ حِفْظُهُ.
+t: Kadı Ebû Şücâ‘ Ahmed b. Hüseyin b. Ahmed el-İsfahânî (Allah Teâlâ’nın rahmeti üzerine olsun) der ki: Dostlarımdan bazıları (Allah Teâlâ onları korusun) benden, İmam Şâfiî’nin (Allah Teâlâ’nın rahmeti ve rızası üzerine olsun) mezhebi üzere fıkıhta bir muhtasar yazmamı istedi. Son derece kısa ve öz olsun ki öğrenen onu kolayca ders edinsin, yeni başlayan kolayca ezberlesin.
+w: مُخْتَصَرًا = sözü az, mânâsı çok kitap; الْإِيجَازِ = az sözle anlatmak; الْمُتَعَلِّمِ = öğrenen; الْمُبْتَدِئِ = yeni başlayan
+k: **Muhtasar**, lafzı az, mânâsı çok olan kitaptır.[^1] Onu bir yolculuk haritasına benzetebilirsin: şehirlerin adını ve sırasını gösterir, sokakları göstermez. Sokaklar şerhtedir. Bu yüzden eskiler önce haritayı ezberletir, sonra şehirleri gezdirirdi.
+k: **Fıkıh** lugatte anlamak demektir. Terim olarak da, amele dair şer‘î hükümleri tek tek delillerinden elde ederek bilmektir.[^1] “Namaz farzdır” hükmü ameldir, fıkha girer; “Allah birdir” inançtır, akaide girer. Buradaki ilk ders budur: fıkıh, “ne yapacağım?” sorusunun ilmidir.
+k: Mezhebin imamı Muhammed b. İdrîs eş-Şâfiî hicrî 150’de Gazze’de doğmuş, 204 yılının receb ayı sonunda bir cuma günü vefat etmiştir.[^1] Ebû Şücâ‘ kendi görüşlerini değil, bu imamın mezhebini özetler; “bana göre” demez.
+hd: bukhari | من يرد الله به خيرا يفقهه في الدين | “Allah kimin hakkında hayır dilerse onu dinde anlayış sahibi kılar.” Şârih İbn Kāsım da kitabını bu hadisle açar.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 22 | muhtasar ve fıkhın tarifi; İmam Şâfiî’nin doğumu ve vefatı
+p: وَأَنْ أُكْثِرَ فِيهِ مِنَ التَّقْسِيمَاتِ وَحَصْرِ الْخِصَالِ، فَأَجَبْتُهُ إِلَى ذَلِكَ طَالِبًا لِلثَّوَابِ، رَاغِبًا إِلَى اللَّهِ تَعَالَى فِي التَّوْفِيقِ لِلصَّوَابِ، إِنَّهُ عَلَى مَا يَشَاءُ قَدِيرٌ، وَبِعِبَادِهِ لَطِيفٌ خَبِيرٌ.
+t: Bir de bölümlere ayırmayı ve maddeleri sayıya bağlamayı çok yapmamı istedi. Ben de sevap umarak, doğruya ulaştırması için Allah Teâlâ’ya yönelerek bu isteğini kabul ettim. Şüphesiz O, dilediğine gücü yetendir; kullarına karşı latîftir, her şeyden haberdardır.
+w: التَّقْسِيمَاتِ = kısımlara ayırmalar; حَصْرِ = sınırlamak, sayıyla tutmak; الْخِصَالِ = hasletler; burada: vâcip, mendup gibi maddeler; التَّوْفِيقِ = Allah’ın kulu doğruya eriştirmesi
+k: Kitabın usulü bu cümlede saklıdır: **taksim** (bölme) ve **hasr** (sayıyla sınırlama). Müellif “abdestin farzları şunlardır” demez, “altıdır” der. Sayı, hâfızaya takılan bir çengeldir; altı deyip beşini sayabildiysen birini unuttuğunu hemen anlarsın.
+k: Hasr edilen maddeler yalnız vâcipler değildir; mendup olanlar ve ötekiler de aynı şekilde sayılacaktır.[^1] O hâlde bir liste gördüğünde önce başlığına bak: farz mı sayılıyor, sünnet mi, bozan şey mi?
+k: Cümle iki güzel isimle biter. **Latîf**, işlerin en ince yanını bilen ve kullarına yumuşak davranan demektir; **Habîr** de buna yakındır, her şeyden haberdar olan mânâsına gelir.[^1] Az sonra su bulamayana toprağın, ayağını yıkayamayana meshin kolaylaştırıldığını okurken bu “Latîf” ismini hatırla.
+or: 42:19 | الله لطيف بعباده | “Allah kullarına karşı latîftir.” Müellif duasını bu âyetten almıştır.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 23 | hasrın vâcip, mendup ve ötekileri içine alması; Latîf ve Habîr isimleri
+oz: Kitap, Şâfiî mezhebinin tamamını özetleyen bir muhtasardır; et-Takrîb ve Gāyetü’l-ihtisâr diye anılır.
+oz: Fıkıh, amele dair şer‘î hükümleri delillerinden elde ederek bilmektir.
+oz: Müellifin usulü taksim ve hasrdır: önce sayı, sonra maddeler.
+al: “Allah her şeyi bilir” cümlesi ile “zekât vermek farzdır” cümlesinden hangisi fıkhın konusudur, niçin? | İkincisi. Fıkıh amele dair hükümleri konu edinir; birincisi inanca dairdir.
+al: Müellif “mezhebin tamamını bileyim” diyen birine niçin önce bu kadar kısa bir kitap verir? | Baştan ayrıntıya dalan, bütün resmi kaybeder. Kısa metin hâfızada iskelet kurar; şerh ve delil sonra o iskelete giydirilir.
+al: Şu anda ezbere bildiğin bir ibadetin farzlarını sayıyla söylemeyi dene: “… şu kadardır.” Kaçını saydın? | Cevap sana ait. Maksat hasrın ne işe yaradığını kendi üzerinde görmen: sayıyı bilince eksiği kendin fark edersin.
+s: Muhtasar ne demektir? | Sözü az, mânâsı çok kitap | Yarım kalmış kitap | Yalnız delilleri toplayan kitap | Bir kitabın şerhi || Muhtasar kısadır ama eksik değildir.
+s: İmam Şâfiî nerede doğmuştur? | Gazze | Bağdat | İsfahan | Medine || İsfahânî olan müelliftir; imam Gazze’de doğmuştur.
+s: “Hasr” bu kitapta ne işe yarar? | Maddeleri sayıya bağlayıp ezberi kolaylaştırır | Delilleri uzun uzun anlatır | Mezhepleri karşılaştırır | Hadisleri senediyle verir || Müellif “altıdır, beştir” diyerek ilerler.
+s: İmam Şâfiî’ye göre “âl” kimlerdir? | Hâşim ve Muttalib oğullarından mümin akrabalar | Yalnız Peygamber’in hanımları | Bütün Kureyş | Medineliler || Bütün Müslümanlar diyen görüş de nakledilir, ama o İmam Şâfiî’nin sözü değildir.
+## كتاب الطهارة: المياه | Tahâret: sular ve kısımları
+g: Fıkıh kitapları namazla değil, suyla başlar. Çünkü namaza giden kapı abdesttir, abdestin malzemesi de sudur. Bu derste iki soruya cevap arıyoruz: Hangi suyla temizlenilir? Suyun hâli bozulursa ne olur?
+p: كِتَابُ الطَّهَارَةِ. الْمِيَاهُ الَّتِي يَجُوزُ التَّطْهِيرُ بِهَا سَبْعُ مِيَاهٍ: مَاءُ السَّمَاءِ، وَمَاءُ الْبَحْرِ، وَمَاءُ النَّهْرِ، وَمَاءُ الْبِئْرِ، وَمَاءُ الْعَيْنِ، وَمَاءُ الثَّلْجِ، وَمَاءُ الْبَرَدِ.
+t: Tahâret kitabı. Kendisiyle temizlenmenin câiz olduğu sular yedidir: gök suyu, deniz suyu, nehir suyu, kuyu suyu, pınar suyu, kar suyu ve dolu suyu.
+w: الْمِيَاهُ = sular (tekili: su); الْبِئْرِ = kuyu; الْعَيْنِ = pınar, kaynak; الثَّلْجِ = kar; الْبَرَدِ = dolu
+k: **Kitâb** kelimesi toplamak ve bir araya getirmek kökünden gelir; fıkıhta aynı cinsten hükümlerin toplandığı ana bölüme denir. **Tahâret** lugatte temizliktir.[^1] Şeriatta ise hadesi kaldırmak veya necaseti gidermek, yahut bunların mânâsında olan işlerdir; abdest üstüne abdest almak gibi.[^2]
+k: İki kelimeyi baştan ayır. **Hades**, gözle görülmeyen hükmî bir hâldir: abdestin bozulduğunda elin kirli değildir ama namaza duramazsın. **Necaset** ise pisliğin kendisidir: elbiseye sıçrayan idrar gibi. Birincisini abdest ve gusül, ikincisini yıkamak giderir.
+k: Yedi suyu ezberlemenin kısa bir yolu var: yaratılıştan geldiği hâl üzere, gökten inen veya yerden çıkan her su.[^3] Yağmur, kar, dolu gökten; nehir, kuyu, pınar, deniz yerdendir. Musluğundan akan su da bunlardan birinin borudan geçmiş hâlidir.
+k: Deniz suyunu ayrıca saymanın sebebi, tuzlu ve tadı farklı olduğu için insanın aklına “acaba?” gelmesidir. Peygamber’e de sorulmuş, denizin suyunun temizleyici, ölüsünün helâl olduğu cevabı alınmıştır.[^2]
+k: Kar ve dolu eriyince sudur. Bunların delili, namazın başında okunan bir duadır: “Allah’ım, beni hatalarımdan kar suyuyla, dolu suyuyla yıka.”[^4]
+or: 8:11 | من السماء ماء ليطهركم به | “Sizi onunla temizlemek için gökten su indiriyor.” Yağmur suyunun temizleyici olduğunun delili.
+hd: abudawud | إن الماء طهور لا ينجسه شيء | “Su temizleyicidir, onu hiçbir şey pisletmez.” Budâa kuyusu sorulunca söylenmiştir; kuyu suyunun delilidir. Az ve çok su ayrımını birazdan göreceksin.
+tb: Yedi su
+| Nereden? | Sular |
+| Gökten inen | Yağmur, kar, dolu |
+| Yerden çıkan | Deniz, nehir, kuyu, pınar |
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 24 | kitâb ve tahâretin mânâsı
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 11 | tahâretin şer‘î tarifi; deniz ve kuyu suyunun delilleri
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 25 | yedi suyu toplayan kaide
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 12 | kar ve dolu suyunun delili
+p: ثُمَّ الْمِيَاهُ عَلَى أَرْبَعَةِ أَقْسَامٍ: طَاهِرٌ مُطَهِّرٌ غَيْرُ مَكْرُوهٍ، وَهُوَ الْمَاءُ الْمُطْلَقُ، وَطَاهِرٌ مُطَهِّرٌ مَكْرُوهٌ، وَهُوَ الْمَاءُ الْمُشَمَّسُ.
+t: Sonra sular dört kısımdır. Birincisi: temiz, temizleyici ve kullanılması mekruh olmayan sudur; bu mutlak sudur. İkincisi: temiz, temizleyici, fakat kullanılması mekruh olan sudur; bu da güneşte ısınmış sudur.
+w: طَاهِرٌ = kendisi temiz; مُطَهِّرٌ = başkasını temizleyen; الْمُطْلَقُ = kayıtsız, yalnız “su” denince anlaşılan; الْمُشَمَّسُ = güneşle ısınmış
+k: Bu bahsin anahtarı iki kelimedir: **tâhir** kendisi temiz olan, **mutahhir** başkasını da temizleyen demektir. Her mutahhir tâhirdir, ama her tâhir mutahhir değildir. Çay temizdir, içersin; ama onunla abdest alamazsın.
+k: **Mutlak su**, ayrılmaz bir kaydı bulunmayan sudur. “Kuyu suyu” derken “kuyu” kaydı ayrılabilir; aynı suyu bardağa koyunca ona sadece “su” dersin. “Gül suyu”ndaki kayıt ise ayrılmaz; ona hiçbir zaman yalnız “su” demezsin. Hadesi kaldıran ve necaseti gideren yalnız mutlak sudur.[^1]
+k: **Müşemmes** su, güneşin tesiriyle ısınmış sudur. Metin mekruh der; Râfiî’ye göre sahih olan da budur.[^1] el-İknâ‘ bunun tenzîhen mekruh olduğunu söyler ve üç şart koyar: sıcak bir memleket olacak, su altın ve gümüş dışında demir ve bakır gibi dövülebilir bir kapta ısınmış olacak, sıcakken bedende kullanılacak.[^2]
+k: Sebep dinî bir kirlilik değil, sağlık endişesidir: güneşin bu kaplardan çıkardığı yağımsı tabakanın cilt hastalığı yapmasından korkulmuştur.[^2] Bu yüzden kiremit veya toprak kapta, havuzda, soğuduktan sonra ve elbise yıkarken kerahet yoktur.[^2] Hükmün sebebini bilince sınırını da kendin çizebiliyorsun.
+kd: Nevevî keraheti kabul etmez; delil bakımından ağır basanın bu olduğunu ve bu kerahetin dayanılacak bir delili bulunmadığını söyler. Rivayet edilen Hz. Âişe hadisi de zayıftır.[^3] Kerahet diyenlere göre bile bu tenzîhîdir, abdestin sahih olmasına engel değildir.[^3]
+kd: Aşırı sıcak ve aşırı soğuk su da mekruhtur, çünkü uzuvları güzelce yıkamaya engel olur.[^2]
+dk: “Mekruh su” ile “temizlemeyen su”yu karıştırma. Güneşte ısınmış suyla abdest alan kimse “abdestim olmadı” diye namazını iade etmez.
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 12 | mutlak suyun tarifi ve kaydın iki çeşidi; müşemmesin Râfiî’ye göre mekruh oluşu
+ky: Şirbînî, el-İknâ‘, 1/22 | müşemmesin tenzîhen mekruh oluşu, şartları ve sebebi; çok sıcak ve çok soğuk su
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 13 | Nevevî’nin görüşü; hadisin zayıflığı; kerahetin sıhhate engel olmaması
+p: وَطَاهِرٌ غَيْرُ مُطَهِّرٍ، وَهُوَ الْمَاءُ الْمُسْتَعْمَلُ وَالْمُتَغَيِّرُ بِمَا خَالَطَهُ مِنَ الطَّاهِرَاتِ.
+t: Üçüncüsü: temiz olan, fakat temizleyici olmayan sudur. Bu da kullanılmış su ile, içine karışan temiz bir şeyle değişmiş sudur.
+w: الْمُسْتَعْمَلُ = kullanılmış; الْمُتَغَيِّرُ = değişmiş; خَالَطَهُ = ona karıştı, ayrılmaz oldu
+k: Üçüncü kısımda iki su var. İlki **müstamel**, yani bir hadesi kaldırmakta veya necaset gidermekte kullanılmış sudur. Değişmemiş ve ağırlığı artmamışsa temizdir ama artık temizlemez.[^1] Abdest alırken elbisene damlayan su elbiseni pisletmez; o suyu leğende toplayıp ikinci bir abdest alamazsın.
+k: Niçin? Sahâbe dine o kadar düşkün olduğu hâlde, abdest suyunu ikinci kez kullanmak için toplamamıştır; câiz olsaydı yaparlardı. Sebebi de o suyla bir farzın yerine getirilmiş olmasıdır.[^1] Bundan şu çıkar: ikinci ve üçüncü yıkamanın suyu müstamel sayılmaz, çünkü farz birinci yıkamada yerine gelmiştir.[^1]
+k: Su uzuv üzerinde dolaştığı sürece kullanılmış sayılmaz.[^1] Yoksa avucundaki suyla kolunu yıkayamazdın.
+k: İkincisi, içine temiz bir şey karışıp adını kaybeden sudur. Ölçü şudur: değişiklik ona “su” denmesine engel oluyorsa temizleyiciliğini giderir, olmuyorsa gidermez. Az değişmek zarar vermez.[^2] Bir kovaya bir damla safran düşse o hâlâ sudur; şerbet kıvamına gelmişse artık “safranlı su”dur.
+kd: İki istisna var. Değiştiren şey suya **karışmayıp yanında duruyorsa** (yağ veya mum gibi) su temizleyici kalır. Suyun kendisinden ayrılmadığı şeyler de zarar vermez: yosun, çamur, yatağındaki maddeler ve uzun beklemekten gelen değişiklik.[^2] Bulanık bir dere suyuyla abdest alabilmen bundandır.
+kd: Dört mezhepte hüküm her noktada aynı değildir. Hanefî’de müstamel su yine temiz fakat temizlemeyen sudur; ancak abdestliyken sevap niyetiyle alınan ikinci abdestin suyu da müstamel sayılır.[^3] Karışan şey safran veya yaprak gibi katı ise, suyun inceliği ve akıcılığı gitmedikçe bütün vasıfları değişse de Hanefîlere göre zarar vermez.[^4]
+dk: “Suyun rengi değişmiş, demek ki pistir” deme. Önce sor: değiştiren temiz bir şey mi, pis bir şey mi? Temizse su da temizdir, yalnız temizleyiciliği tartışılır.
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 14 | müstamel suyun hükmü, delili ve sebebi; ikinci ve üçüncü yıkamanın suyu; uzuv üstünde dolaşan su
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 15 | karışmayla değişmenin ölçüsü ve istisnaları
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 13 | Hanefî’de müstamel su
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 14 | Hanefî’de katı şeylerin karışması
+p: وَمَاءٌ نَجِسٌ، وَهُوَ الَّذِي حَلَّتْ فِيهِ نَجَاسَةٌ وَهُوَ دُونَ الْقُلَّتَيْنِ، أَوْ كَانَ قُلَّتَيْنِ فَتَغَيَّرَ. وَالْقُلَّتَانِ: خَمْسُمِائَةِ رِطْلٍ بَغْدَادِيٍّ تَقْرِيبًا فِي الْأَصَحِّ.
+t: Dördüncüsü necis sudur. O da iki kulleden az olup içine necaset düşen, yahut iki kulle olduğu hâlde necasetle değişen sudur. İki kulle, sahih olan görüşe göre yaklaşık beş yüz Bağdat rıtlıdır.
+w: حَلَّتْ = düştü, girdi; الْقُلَّتَيْنِ = iki büyük küp; suda azlık ve çokluk ölçüsü; رِطْلٍ = bir ağırlık ölçüsü; تَقْرِيبًا = yaklaşık olarak
+k: Şâfiî fıkhında suyun sınırı **iki kulle**dir. Az su, içine necaset düşünce değişsin değişmesin necis olur. Çok su ise ancak tadı, rengi veya kokusu değişirse necis olur.[^1] Bir sürahiye bir damla idrar düşse gözle bir şey görmezsin, su yine necistir; büyük bir havuza düşse ve su değişmese havuz temiz kalır.
+k: Delil, “su iki kulle olunca pislik taşımaz” hadisidir. Hadisin sözü çok suyu anlatır; sözün ters tarafından da az suyun necasetten etkilendiği anlaşılır.[^1]
+k: Ölçünün büyüklüğü ne kadar? Boyu, eni ve derinliği birer arşın ve bir çeyrek olan bir çukur kadar.[^2] “Yaklaşık” sözü şu demektir: bir iki rıtıl eksik diye hüküm değişmez.[^2]
+kd: Az su bazı hâllerde necis olmaz: sinek gibi kesilince kanı akmayan hayvanın suda ölmesi ve gözün seçemeyeceği kadar küçük necaset bunlardandır. Bunlardan sakınmak zor olduğu için af vardır.[^1]
+kd: Suyun iki kulle olup olmadığında şüphe edersen ve içine necaset düşmüşse, Nevevî’ye göre doğrusu suyun temiz sayılmasıdır; çünkü asıl olan temizliktir.[^2]
+kd: Bir de haram olduğu hâlde temizleyen su vardır: başkasından gasbedilmiş su veya yalnız içilsin diye vakfedilmiş çeşme suyu.[^3] Abdest olur, ama hakka girilmiştir.
+kd: İmam Mâlik’e göre az su da ancak değişirse necis olur.[^1] Hanefî’de azlık ölçüsü kulle değil, yüz ölçümüdür: ona on arşından küçük durgun su azdır ve necaset düşünce, eseri görünmese de necis olur.[^4]
+dk: “Kulle” burada kule değil, küp demektir.
+hd: abudawud | إذا كان الماء قلتين لم يحمل الخبث | “Su iki kulle olunca pislik taşımaz.” İki kulle ölçüsünün delili.
+tb: Dört su
+| Kısım | Temiz mi? | Temizler mi? | Misal |
+| Mutlak su | Evet | Evet | Yağmur, musluk suyu |
+| Müşemmes su | Evet | Evet, mekruh | Sıcak yerde, bakır kapta güneşte ısınan |
+| Müstamel veya karışık su | Evet | Hayır | Farz yıkamanın suyu, gül suyu |
+| Necis su | Hayır | Hayır | İçine necaset düşen az su |
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 16 | az ve çok suyun hükmü, delili, affedilenler; Mâlik’in görüşü
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 17 | iki kullenin ölçüsü, “yaklaşık” sözü, şüphe hâli
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 27 | temizleyen fakat haram olan su
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 14 | Hanefî’de az suyun ölçüsü
+oz: Gökten inen ve yerden çıkan her su, yaratıldığı hâl üzere temizleyicidir.
+oz: Tâhir kendisi temiz, mutahhir başkasını da temizleyen demektir.
+oz: Farz bir temizlikte kullanılan su temizdir ama artık temizlemez.
+oz: İki kulleden az su necasetin düşmesiyle, çok su ancak değişmesiyle necis olur.
+al: Bir bardak suya bir tutam tuzsuz un karışıp su bulanıklaştı ama hâlâ “su” diyorsun. Bununla abdest alınır mı? | Alınır. Ölçü, suyun adını kaybetmesidir; az değişmek temizleyiciliği gidermez.
+al: Abdest alırken lavaboda biriken suyla elbiseni ıslattın. Elbise pis mi oldu? | Hayır. Müstamel su temizdir; yalnız onunla yeniden abdest alınmaz.
+al: Şâfiî bir talebe “kovaya necaset düştü ama rengi değişmedi, demek ki temiz” dedi. Hatası nerede? | Değişme şartı iki kulle ve fazlası içindir. Kova iki kulleden azdır; necasetin düşmesiyle necis olur.
+al: Yalnız içmek için konmuş hayrat suyuyla abdest almanın iki hükmünü ayır. | Su temizleyicidir, abdest sahihtir; fakat vakfedilen maksadın dışına çıkıldığı için bu iş haramdır.
+s: “Tâhir” olup “mutahhir” olmayan su hangisidir? | Farz abdestte kullanılmış su | Deniz suyu | Kar suyu | Bekleyip yosun tutmuş su || Yosun suyun ayrılamadığı bir şeydir; temizleyiciliğe zarar vermez.
+s: Şâfiî mezhebinde çok suyun sınırı nedir? | İki kulle | Bir sâ‘ | Bir müd | Yedi kova || Sâ‘ ve müd, gusül ve abdest suyunun ölçüsünde geçecek.
+s: İki kulleden çok su ne zaman necis olur? | Tadı, rengi veya kokusu necasetle değişince | İçine necaset düşer düşmez | Güneşte ısınınca | Bir gece bekleyince || Az suda düşmek yeter, çok suda değişmek gerekir.
+s: Nevevî güneşte ısınan su hakkında ne der? | Mekruh değildir | Haramdır | Necistir | Yalnız kışın mekruhtur || Kerahet için dayanılacak delil bulunmadığını söyler.
+s: Sinek az suda ölürse su ne olur? | Temiz kalır | Necis olur | Müstamel olur | Dökülmesi farz olur || Kanı akmayan küçük hayvanlar affedilmiştir.
+## الجلود والآنية والسواك | Deri, kap ve misvak
+g: Bu derste üç küçük fasıl var. İlk bakışta ayrı görünürler ama aynı soruya bağlıdırlar: Suyu neyin içine koyarım, ağzımı neyle temizlerim? Kırba deridendir, leğen madendendir, misvak ağaçtandır.
+p: وَجُلُودُ الْمَيْتَةِ تَطْهُرُ بِالدِّبَاغِ إِلَّا جِلْدَ الْكَلْبِ وَالْخِنْزِيرِ وَمَا تَوَلَّدَ مِنْهُمَا أَوْ مِنْ أَحَدِهِمَا. وَعَظْمُ الْمَيْتَةِ وَشَعْرُهَا نَجِسٌ إِلَّا الْآدَمِيَّ.
+t: Köpek, domuz ve bu ikisinden veya birinden doğanın derisi hariç, ölü hayvanların derileri tabaklamakla temiz olur. Ölü hayvanın kemiği ve kılı necistir; insan bunun dışındadır.
+w: الْمَيْتَةِ = şer‘î usulle kesilmeden ölmüş hayvan; الدِّبَاغِ = tabaklama; عَظْمُ = kemik; شَعْرُهَا = onun kılı
+k: **Meyte**, şer‘î bir kesim olmadan hayatı sona ermiş hayvandır.[^1] Usulünce kesilmiş koyunun derisi zaten temizdir; söz, kendiliğinden ölen hayvanın derisinedir.
+k: **Dibâğ**, deriyi çürüten kan ve yağ gibi fazlalıkların nar kabuğu, şap, mazı gibi buruk ve keskin maddelerle sökülmesidir. Yalnız toprağa serip güneşte kurutmak Şâfiîlere göre yetmez.[^2] Ölçü şudur: deri tekrar suya konsa bir daha bozulup kokmayacak hâle gelmelidir.[^2]
+k: Tabaklanan derinin içi de dışı da temiz olur; üstünde namaz kılınır, içine su konur, satılır. Tabaklama bittikten sonra deri bir kere de su ile yıkanır.[^2]
+k: Köpek ve domuz niçin dışarıda? Çünkü bu ikisi diriyken de necistir. Tabaklamak ancak **ölümle** kirlenen deriyi temizler. Hayat, deriyi bozulmaktan tabaklamadan daha iyi korur; hayat bile onu temiz kılmamışsa tabak hiç kılamaz.[^2]
+k: Kemik, kıl, yün ve tüy de hayvanın parçasıdır; hayvan ölünce onlar da necis olur. İnsan bunun dışındadır; ölümüyle necis olmaz, saçı da temizdir.[^3]
+kd: Hanefî mezhebi burada üç noktada ayrılır. Toprakla veya güneşle kurutmak da tabaklama sayılır; kıl, tüy, boynuz ve kemik gibi içinde kan dolaşmayan parçalar, üstünde yağ kalmamışsa ölümle necis olmaz.[^4] Köpek derisi de tabaklanınca temizlenir, çünkü sahih görüşte köpeğin kendisi necis değildir; domuz derisi ise temizlenmez.[^5]
+dk: “Tabaklandı, temiz oldu” demek “eti yenir oldu” demek değildir. Konu derinin kullanılmasıdır.
+hd: muslim | إذا دبغ الإهاب فقد طهر | “Ham deri tabaklandığında temizlenmiş olur.” Bu bahsin ana delili.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 28 | meytenin tarifi
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 18 | tabaklamanın tarifi, ölçüsü, sonucu; köpek ve domuzun istisna sebebi
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 19 | kemik ve kılın hükmü; insanın istisnası
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 42–43 | Hanefî’de hükmî tabaklama; kıl ve kemik
+ky: Şürünbülâlî, Merâkı’l-felâh, s. 69 | Hanefî’de köpek ve domuz derisi
+p: وَلَا يَجُوزُ اسْتِعْمَالُ أَوَانِي الذَّهَبِ وَالْفِضَّةِ، وَيَجُوزُ اسْتِعْمَالُ غَيْرِهِمَا مِنَ الْأَوَانِي.
+t: Altın ve gümüş kapları kullanmak câiz değildir. Bu ikisinden başka kapları kullanmak câizdir.
+w: أَوَانِي = kaplar; الذَّهَبِ = altın; الْفِضَّةِ = gümüş
+k: Yasak yalnız yemek ve içmekle sınırlı değildir. Kaşığı, buhurdanı, sürmedanı ve abdest ibriği de buna girer; kap büyük olsun küçük olsun fark etmez.[^1] Kadın ile erkek de burada eşittir. Kadına serbest olan, süslenmek için takı takmasıdır, altın tabaktan yemek değil.[^1]
+k: Kullanmadan vitrine koymak da sahih görüşe göre haramdır; çünkü kullanılması haram olanın edinilmesi de haramdır.[^1] Zaruret hâli ise bunun dışındadır.[^2]
+k: Altın kaptan abdest alan günaha girer.[^1] Kap günahı ayrı, suyun temizleyiciliği ayrı meseledir; sular bahsindeki gasp suyunu hatırla.
+k: Değerli diye her kap yasak değildir. Yakut, fîrûze gibi taşlardan yapılan kap sahih görüşte haram olmaz; değeri işçiliğinden gelen cam veya porselen ise hiç tartışma olmadan serbesttir.[^1]
+kd: Altın veya gümüşle **kaplanmış** kapta ölçü ateştir: kap ısıtıldığında üzerinden altın veya gümüş ayrılıyorsa haramdır.[^2] Çatlağı gümüşle yamanmış kapta ise büyüklük ve ihtiyaç gözetilir: süs için büyük yama haram, ihtiyaç için küçük yama mekruh bile değildir. Altın yama her hâlde haramdır.[^2]
+hd: muslim | يجرجر في بطنه نار جهنم | “Gümüş kaptan içen, karnına ancak cehennem ateşi lıkırdatmış olur.” Yasağın ne kadar ağır olduğunu gösterir.
+tb: Yamalı kap
+| Yama | Süs için | İhtiyaç için |
+| Büyük gümüş | Haram | Mekruh |
+| Küçük gümüş | Mekruh | Serbest |
+| Altın | Haram | Haram |
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 20 | yasağın kapsamı, kadın ve erkeğin eşitliği, edinmek, altın kaptan abdest, değerli taşlar
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 29 | zaruret; kaplama ve yama hükümleri
+p: وَالسِّوَاكُ مُسْتَحَبٌّ فِي كُلِّ حَالٍ إِلَّا بَعْدَ الزَّوَالِ لِلصَّائِمِ. وَهُوَ فِي ثَلَاثَةِ مَوَاضِعَ أَشَدُّ اسْتِحْبَابًا: عِنْدَ تَغَيُّرِ الْفَمِ مِنْ أَزْمٍ وَغَيْرِهِ، وَعِنْدَ الْقِيَامِ مِنَ النَّوْمِ، وَعِنْدَ الْقِيَامِ إِلَى الصَّلَاةِ.
+t: Misvak kullanmak her hâlde müstehaptır; yalnız oruçlu için zevalden sonra müstehap değildir. Üç yerde daha kuvvetle müstehaptır: açlık, uzun susma ve benzeri bir sebeple ağız kokusu değiştiğinde, uykudan kalkınca ve namaza kalkınca.
+w: السِّوَاكُ = misvak kullanmak ve misvakın kendisi; الزَّوَالِ = güneşin tepe noktasından batıya kayması; أَزْمٍ = uzun susmak veya yemeği kesmek; أَشَدُّ = daha kuvvetli
+k: **Sivâk** hem dişi ovmak işinin, hem de ovulan çubuğun adıdır.[^1] Erak ağacının dalı en iyisidir; fakat kiri gideren her sert şeyle, bez parçasıyla bile sünnet yerine gelir.[^2] Bugün diş fırçası kullanan kimse bu ölçüyü elinde tutsun: aranan şey, sert olması ve temizlemesidir.
+k: Oruçluya öğleden sonra mekruh olmasının sebebi ilginçtir. Orucun ağızda bıraktığı kokuya **hulûf** denir ve hadiste Allah katında misk kokusundan daha güzel olduğu bildirilmiştir; güzel görülen şeyin giderilmesi hoş karşılanmaz. Bu koku da genellikle öğleden sonra belirir.[^1] Güneş batınca kerahet kalkar.[^1]
+k: Üç yerin ortak noktası, ağzın ya bozulmuş ya da büyük bir huzura çıkmak üzere olmasıdır. Namazda ağız kokmasa bile misvak müstehaptır ve bu, her iki rekâtta bir selâm verilen namazlarda iki rekâtta bir tekrarlanır.[^3]
+k: Edebi şudur: sağ elle, ağzın sağından başlanır, dişlerin enine sürülür.[^2] Abdest alırken, Kur’an okurken, eve girerken ve yatmadan önce de sünnettir.[^2]
+kd: Oruçlu, uyumak gibi oruçtan başka bir sebeple değişen ağzını temizlemek için misvak kullanırsa mekruh olmaz. Nevevî bir kitabında oruçluya hiçbir vakitte mekruh olmadığını tercih etmiştir; öteki üç imamın görüşü de budur.[^4]
+dk: Müstehap olması “önemsiz” demek değildir. Hadis, ümmete zor gelmesinden çekinilmeseydi her namazda emredileceğini söyler.
+hd: bukhari | لأمرتهم بالسواك مع كل صلاة | “Ümmetime zor geleceğini bilmeseydim her namazda misvak kullanmalarını emrederdim.”
+ky: Şirbînî, el-İknâ‘, 1/34 | sivâkın mânâsı; oruçluya zevalden sonra kerahetin sebebi ve batınca kalkması
+ky: Şirbînî, el-İknâ‘, 1/35 | misvakın aleti, kullanma şekli, müstehap olduğu öteki yerler
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 22 | namazda misvakın tekrarı
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 21 | başka sebeple değişen ağız; Nevevî’nin ve üç imamın görüşü
+oz: Tabaklanan deri temiz olur; Şâfiî’de köpek ve domuz derisi bunun dışındadır.
+oz: Altın ve gümüş kabı kullanmak da edinmek de haramdır; hüküm erkek ve kadın için aynıdır.
+oz: Misvak her zaman müstehaptır; Şâfiî’de oruçluya öğleden sonra mekruhtur.
+al: Bir hanım “altın bana helâl, o hâlde altın fincandan içebilirim” diyor. Ne dersin? | Ona helâl olan süs takısıdır. Kap kullanmak süslenmek değildir; yasakta kadın ile erkek birdir.
+al: Köpek derisi Şâfiî’de niçin tabakla temizlenmez, bir cümleyle anlat. | Çünkü ölümle değil, aslından necistir; tabak ise yalnız ölümden gelen necaseti giderir.
+al: Oruçlu biri öğle uykusundan ağzı kokarak kalktı. Misvak kullanması mekruh mudur? | Değildir. Bu koku oruçtan değil uykudandır.
+s: Tabaklamada aranan ölçü nedir? | Derinin suya konunca bir daha bozulmaması | Rengin beyazlaması | Üç gün güneşte kalması | Tüylerinin tamamen dökülmesi || Maksat, çürüten fazlalıkların sökülmesidir.
+s: Altın kabı süs için vitrinde tutmanın sahih görüşe göre hükmü nedir? | Haramdır | Mubahtır | Yalnız erkeğe haramdır | Müstehaptır || Kullanılması haram olanın edinilmesi de haramdır.
+s: Misvak Şâfiî’de kime, ne zaman mekruhtur? | Oruçluya, zevalden sonra | Oruçluya, sahurda | Herkese, yatarken | İhramlıya, her zaman || Batınca kerahet kalkar.
+s: Yakuttan yapılmış bardağın sahih görüşe göre hükmü nedir? | Kullanılması câizdir | Haramdır | Yalnız kadına câizdir | Ancak zarurette câizdir || Yasak altın ve gümüşe mahsustur.
+## فروض الوضوء | Abdestin farzları
+g: Abdest, günde beş kere kurduğun bir binadır. Altı direği var; biri eksikse bina yoktur. Hanefî olan okuyucu dört farz bilir; bu derste fazladan iki maddeyi, niyet ile tertibi, niçin farz saydıklarını da göreceksin.
+p: وَفُرُوضُ الْوُضُوءِ سِتَّةُ أَشْيَاءَ: النِّيَّةُ عِنْدَ غَسْلِ الْوَجْهِ، وَغَسْلُ الْوَجْهِ،
+t: Abdestin farzları altıdır: yüzü yıkarken niyet etmek, yüzü yıkamak,
+w: الْوُضُوءِ = abdest alma işi; النِّيَّةُ = bir işi, yaparken kastetmek; غَسْلِ = yıkamak
+k: **Vudû’** kelimesi vav ötreliyse abdest almanın, üstünlüyse abdest suyunun adıdır.[^1] Küçük bir hareke, işi malzemeden ayırır.
+k: **Niyet**, bir şeyi yapmaya başlarken onu kastetmektir. İşten önceki isteğe niyet değil, azim denir.[^1] “Birazdan abdest alacağım” demek azimdir; suyu yüzüne vururken kalbinde “abdest alıyorum” bilincinin bulunması niyettir.
+k: Yeri, yüzün ilk yıkanan parçasıdır; ne ondan önce ne de sonra.[^1] Çünkü farzların ilki yüzdür. Bu yüzden Şâfiî bir talebe eline ve ağzına su verirken değil, suyu yüzüne götürdüğü anda niyetini hazır tutar.
+k: Şu üçünden birine niyet edilir: hadesi kaldırmaya, namaz gibi abdestsiz yapılamayan bir işi kendine helâl kılmaya, yahut abdestin farzına veya abdeste. Yalnız “temizlik” demek yetmez; çünkü necaset gidermek de temizliktir, hangisini kastettiğin belli olmaz.[^2]
+k: Sebebi, abdestin **ibadet** olmasıdır. Necaset gidermekte maksat pisliğin gitmesidir, su onu götürür ve iş biter; bu yüzden orada niyet aranmaz. Hadesten temizlenmek ise ibadettir, ibadet niyetsiz olmaz.[^2]
+k: **Yüzün sınırı** boyuna, saçın normalde bittiği yerden çene kemiğinin altına; enine, bir kulaktan öteki kulağa kadardır.[^3] Kaş, kirpik ve bıyık gibi kılların altı da yıkanır. Sakal sıksa yalnız dışını yıkamak yeter; karşısında konuşan kişi altındaki deriyi görebiliyorsa deriye de su ulaştırılır.[^3]
+kd: Abdeste niyet eden biri “serinlemiş de olurum” diye düşünse abdesti yine sahihtir.[^1] İkinci maksat birinciyi silmez.
+kd: Yüzü tam yıkadığından emin olman için başın, boynun ve çene altının küçük bir parçasını da yıkaman gerekir.[^3] Sınıra varmak için sınırı azıcık geçersin.
+kd: Hanefî mezhebinde niyet farz değil, abdestin sünnetlerindendir.[^4]
+hd: bukhari | إنما الأعمال بالنيات | “Ameller ancak niyetlere göredir.” Niyetin farz oluşunun delili.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 31 | kelimenin iki okunuşu; niyetin tarifi, yeri; serinleme niyetinin eklenmesi
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 23 | niyetin farz oluşunun sebebi ve şekilleri
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 24 | yüzün sınırı, sakal ve kıllar, başın bir parçasını yıkamak
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 22 | Hanefî’de niyetin sünnet oluşu
+p: وَغَسْلُ الْيَدَيْنِ مَعَ الْمِرْفَقَيْنِ، وَمَسْحُ بَعْضِ الرَّأْسِ،
+t: elleri dirseklerle birlikte yıkamak, başın bir kısmını meshetmek,
+w: الْمِرْفَقَيْنِ = iki dirsek; مَسْحُ = ıslak eli sürmek; بَعْضِ = bir kısmı
+k: Âyet “dirseklere kadar” der, müellif “dirseklerle birlikte” diye yazar. İki söz çelişmez; Arapçada “ilâ” (kadar) kelimesi “ile birlikte” mânâsına da gelir. Peygamber’in suyu dirseklerinin üzerinde dolaştırdığı da rivayet edilmiştir.[^1]
+k: Koldaki kıl, tırnak ve fazladan parmak da yıkanır.[^2] Tırnak altındaki kir suyun deriye ulaşmasını engelliyorsa abdest olmaz.[^1] Oje ve hamur gibi tabaka yapan şeyleri bu ölçüye vur: su altına geçiyor mu, geçmiyor mu?
+k: Başta farz olan, **mesh** denecek kadar bir şeydir; bir tek saç kılının bir parçası bile yeter. Çünkü âyet “başınızı meshedin” der; yetimin başına elini süren kimseye de “başını okşadı” denir, elini her yerine değdirmesi beklenmez. Peygamber de bir defasında yalnız alnının üstündeki saçı ve sarığını meshetmiştir.[^1]
+k: Tek şart, meshedilen saçın başın sınırı içinde kalmasıdır. Uzayıp omza inen saçın ucunu meshetmek yetmez.[^1]
+kd: Meshte el şart değildir; bezle de olur. Baş meshedilecek yerde yıkansa da câizdir.[^2]
+kd: Hanefî’de farz olan miktar başın dörtte biridir.[^3]
+dk: Farzın azı, sünnetin azı değildir. Bir kıl kadar mesh farzı kurtarır; başın tamamını meshetmek ise birazdan göreceğin gibi sünnettir.
+or: 5:6 | وأيديكم إلى المرافق | “Ellerinizi dirseklere kadar yıkayın.” Abdest âyetinin parçası.
+or: 5:6 | وامسحوا برءوسكم | “Başlarınızı meshedin.”
+hd: muslim | ومسح بناصيته وعلى العمامة | Muğîre’nin rivayeti: Peygamber alnının üstündeki saçı ve sarığını meshetti. Başın bir kısmının yettiğine delil.
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 24–25 | dirseğin dâhil oluşu; tırnak altı; başın bir kısmının yetmesi ve sınırı
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 32 | koldaki kıl ve parmak; bezle mesh; yıkamanın yetmesi
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 20 | Hanefî’de abdestin dört farzı ve başın dörtte biri
+p: وَغَسْلُ الرِّجْلَيْنِ إِلَى الْكَعْبَيْنِ، وَالتَّرْتِيبُ عَلَى مَا ذَكَرْنَاهُ.
+t: ayakları topuklara kadar yıkamak ve söylediğimiz sıraya uymak.
+w: الْكَعْبَيْنِ = ayağın iki yanındaki çıkık kemikler; التَّرْتِيبُ = sıraya koymak, sırayla yapmak
+k: **Kâ‘b**, baldır ile ayağın birleştiği yerde iki yandan çıkan kemiktir; her ayakta iki tane bulunur.[^1] Bizim gündelik dilde “topuk” dediğimiz arka kısım değildir. Yıkama bu kemikleri de içine alır.
+k: Ayağında mest varsa onu meshetmek veya ayağı yıkamak arasında seçme hakkın vardır; mest yoksa yıkamak farzdır.[^2]
+k: Ayaktaki çatlağın içine konmuş mum veya tabaka hâlindeki kına suyu engellerse abdest olmaz. Abdestten sonra bunu fark eden, o yeri ve **ondan sonraki** uzuvları yıkar, kıldığı namazı iade eder.[^3]
+k: **Tertip**, altıncı farzdır: yüz, kollar, baş, ayaklar. Peygamber’in sırasız abdest aldığı nakledilmemiştir; abdest de namaz gibi kendi içinde düzeni olan bir ibadettir.[^3] Bir binanın önce temeli sonra çatısı yapılır; çatıdan başlayanın elinde bina kalmaz.
+kd: Dört uzvu aynı anda yıkanan kimsenin yalnız yüzü sayılır.[^4] Hem abdestsiz hem cünüp olan ise bütün bedenini gusül niyetiyle yıkayınca ikisi birden kalkar; ayrıca abdest alması ve sıra gözetmesi gerekmez.[^3]
+kd: Hanefî’de tertip sünnettir; önce ayağını sonra yüzünü yıkayanın abdesti olur, sünneti kaçırmış sayılır.[^5]
+or: 5:6 | وأرجلكم إلى الكعبين | “Ayaklarınızı da iki topuk kemiğine kadar yıkayın.”
+tb: Abdestin farzları iki mezhepte
+| Fiil | Şâfiî | Hanefî |
+| Niyet | Farz | Sünnet |
+| Yüzü yıkamak | Farz | Farz |
+| Kolları dirseklerle yıkamak | Farz | Farz |
+| Başı meshetmek | Farz, en azı yeter | Farz, dörtte biri |
+| Ayakları yıkamak | Farz | Farz |
+| Tertip | Farz | Sünnet |
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 25 | topuk kemiğinin tarifi
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 32 | mest giyenin seçme hakkı
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 26 | çatlaktaki mum; tertibin delili; iki hadesin bir gusülle kalkması
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 33 | dört uzvun birden yıkanması
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 20 ve 22 | Hanefî’de dört farz; tertibin sünnet oluşu
+oz: Farzlar altıdır: niyet, yüz, kollar, başın bir kısmı, ayaklar, tertip.
+oz: Niyetin yeri, yüzün ilk yıkanan parçasıdır.
+oz: Suyun deriye ulaşmasını engelleyen tabaka abdeste engeldir.
+oz: Hanefî’de niyet ve tertip sünnettir.
+al: Şâfiî biri ellerini yıkarken niyet etti, yüzüne geçince aklı tamamen başka yerdeydi. Ne eksik kaldı? | Farz olan niyet, yüzün ilk parçasıyla beraber olandır. O anda niyet yoksa abdest başlamamıştır; yüzünü niyetle yeniden yıkaması gerekir.
+al: Abdesti bitirince tırnağında hamur parçası gördün. Şâfiî’ye göre neyi yeniden yaparsın? | Hamuru çıkarır, kolun o yerini yıkar, sonra tertip farz olduğu için başı mesheder ve ayakları yıkarsın.
+al: Denize abdest niyetiyle değil de gusül niyetiyle dalan cünüp, çıkınca ayrıca abdest alır mı? | Almaz. Büyük hades kalkınca küçük hades de onunla kalkar.
+al: Âyetteki “ilâ” kelimesini “kadar” diye çeviren, dirseği yıkamazsa ne kaybeder? | Farzı kaybeder. Kelime burada “ile birlikte” mânâsındadır; uygulama da bunu gösterir.
+s: Şâfiî’de niyet ne zaman farzdır? | Yüzün ilk parçasını yıkarken | Musluğu açarken | Abdestin sonunda | Elleri bileğe kadar yıkarken || Farzların ilki yüzdür; niyet onunla birleşir.
+s: Hangisi Şâfiî’de farz, Hanefî’de sünnettir? | Tertip | Yüzü yıkamak | Ayakları yıkamak | Başı meshetmek || Niyet de böyledir.
+s: Şâfiî’de başın ne kadarını meshetmek farzı yerine getirir? | Mesh denecek en az miktarı | Dörtte birini | Tamamını | Yarısını || Bir kılın parçası bile yeter; tamamı sünnettir.
+s: Necaset gidermekte niyet niçin aranmaz? | Maksat pisliğin gitmesidir | Necaset ibadetle ilgisizdir, yıkanması da gerekmez | Niyet yalnız namazda olur | Su her şeyi temizler || Hadesten temizlenmek ise ibadettir.
+s: Yüzün enine sınırı neresidir? | İki kulak arası | İki göz arası | İki kaş arası | Boynun iki yanı || Boyuna ise saç bitiminden çene altına kadardır.
+## سنن الوضوء | Abdestin sünnetleri
+g: Farzlar abdesti ayakta tutar, sünnetler onu güzelleştirir. Bir evin duvarı ve çatısı varsa içinde oturulur; ama perdesi, halısı, boyası olmayınca ev eksik görünür. Bu derste o perdeleri sayıyoruz.
+p: وَسُنَنُهُ عَشَرَةُ أَشْيَاءَ: التَّسْمِيَةُ، وَغَسْلُ الْكَفَّيْنِ قَبْلَ إِدْخَالِهِمَا الْإِنَاءَ، وَالْمَضْمَضَةُ، وَالِاسْتِنْشَاقُ، وَمَسْحُ جَمِيعِ الرَّأْسِ، وَمَسْحُ الْأُذُنَيْنِ ظَاهِرِهِمَا وَبَاطِنِهِمَا بِمَاءٍ جَدِيدٍ،
+t: Sünnetleri ondur: besmele çekmek, elleri kaba sokmadan önce yıkamak, ağza su vermek, burna su çekmek, başın tamamını meshetmek, kulakların dışını ve içini yeni bir suyla meshetmek,
+w: التَّسْمِيَةُ = besmele çekmek; الْمَضْمَضَةُ = ağza su vermek; الِاسْتِنْشَاقُ = burna su çekmek; ظَاهِرِهِمَا = ikisinin dışı; بَاطِنِهِمَا = ikisinin içi
+k: **Besmele** başta çekilir. En azı “bismillâh”, tamı “bismillâhirrahmânirrahîm”dir. Unutan, abdestin ortasında hatırlayınca söyler; abdest bittikten sonra artık söylemez.[^1] Yemeğe besmelesiz başlayıp sonra hatırlayan gibi.[^2]
+k: **Elleri kaba sokmadan yıkamak**, musluktan önceki zamanın meselesi gibi görünür; bugün de kovadan veya leğenden abdest alan için geçerlidir. Elinin temizliğinden şüphe eden, meselâ uykudan yeni kalkan kimsenin elini üç kere yıkamadan az suya daldırması mekruhtur.[^2] Elinin temiz olduğundan eminse daldırmak mekruh olmaz.[^1]
+k: **Ağza ve burna su vermek** suyun oraya ulaşmasıyla yerine gelir; çalkalayıp tükürmek ve sümkürmek daha tamdır.[^3] İkisini üç avuçta, her avuçtan hem ağza hem burna vererek yapmak, ayrı ayrı yapmaktan daha faziletlidir.[^3] Oruçlu değilsen suyu iyice dolaştırırsın.[^4]
+k: **Başın tamamını meshetmek** sünnettir. Şekli şöyledir: eller başın önünden başlar, enseye kadar gider, sonra başladığı yere döner. Gidiş ve dönüş bir sayılır; bu, saçın altı ve üstü ıslansın diyedir.[^4]
+k: **Kulaklar** baştan ayrı bir suyla meshedilir; Peygamber’in başı için aldığı sudan başka su aldığı rivayet edilir. Şehadet parmakları kulak deliğine girer, kıvrımlarda dolaşır; başparmaklar arkadan geçer.[^5]
+kd: Mazmaza ile istinşakta sıra şarttır: önce ağız, sonra burun.[^4]
+kd: Başından sarığını veya örtüsünü çıkarmak istemeyen, başının bir kısmını meshettikten sonra örtünün üzerinden tamamlayabilir. Yalnız örtüyü meshetmek ise yetmez.[^5]
+kd: Hanefî’de kulakları başın suyuyla meshetmek de yeterlidir.[^6] Ahmed b. Hanbel’e göre mazmaza ve istinşak vâciptir.[^4]
+hd: muslim | فإنه لا يدري أين باتت يده | “Biriniz uykudan kalkınca elini üç kere yıkamadan kaba daldırmasın; çünkü elinin geceyi nerede geçirdiğini bilmez.”
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 33 | besmelenin yeri; eli temiz olanın kaba daldırması
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 27 | besmelenin sonradan söylenmesi; elin üç hâli
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 33–34 | mazmaza ve istinşakın azı, tamamı ve birleştirilmesi
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 28 | sıra, oruçlunun hâli, başın tamamını meshin şekli; Ahmed b. Hanbel’in görüşü
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 28–29 | sarık üzerinden tamamlamak; kulakların meshi
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 22 | Hanefî’de kulakların meshi
+p: وَتَخْلِيلُ اللِّحْيَةِ الْكَثَّةِ، وَتَخْلِيلُ أَصَابِعِ الْيَدَيْنِ وَالرِّجْلَيْنِ، وَتَقْدِيمُ الْيُمْنَى عَلَى الْيُسْرَى، وَالطَّهَارَةُ ثَلَاثًا ثَلَاثًا، وَالْمُوَالَاةُ.
+t: sık sakalın arasını parmaklarla açmak, el ve ayak parmaklarının arasını açmak, sağı soldan önce yıkamak, temizliği üçer üçer yapmak ve ara vermeden devam etmek.
+w: تَخْلِيلُ = arasına girmek, aralamak; الْكَثَّةِ = sık; الْمُوَالَاةُ = peş peşe yapmak
+k: **Tahlîl** araya girmektir. Sık sakalda parmaklar alttan yukarı sokulur. Seyrek sakalda deriye suyu ulaştırmak zaten vâciptir, orada tahlîl sünnet olmaktan çıkar.[^1]
+k: El parmakları birbirine geçirilerek açılır. Ayakta sol elin serçe parmağı kullanılır: sağ ayağın serçesinden başlanır, sol ayağın serçesinde bitirilir.[^2] Parmakların bitişik durduğu için su araya girmiyorsa bu iş vâcip olur; derileri birbirine yapışık doğmuşsa ayırmaya çalışmak câiz değildir.[^2]
+k: **Sağdan başlamak** eller ve ayaklar içindir. Yanaklar ve kulaklar ise birlikte temizlenir.[^3]
+k: **Üçlemek** hem yıkanan hem meshedilen uzuvda sünnettir; Şâfiî’nin meşhur görüşünde baş da üç kere meshedilir.[^3]
+k: **Müvâlât**, havanın ve bedenin normal olduğu bir hâlde, bir uzuv kurumadan ötekine geçmektir. Çalan telefona bakıp abdestine devam eden biri bu ölçüyü kullanır. Sağlıklı kimse için sünnettir; idrarını tutamayan gibi özür sahibi için ise vâciptir.[^4]
+kd: Boynu meshetmek Nevevî’ye göre sünnet değildir; bu konudaki rivayet sabit olmamıştır.[^3] Hanefîler ise abdestin sünnetleri arasında sayar; bir görüşte de müstehaptır.[^5]
+kd: Müellif “ondur” deyip bazı nüshalarda on birinciyi de zikreder. Şârihin nüshasında “üçer üçer” onuncu maddedir, müvâlât ondan sonra gelir.[^4] Ezberlerken sayıya değil maddelere tutun.
+dk: Hanefî’de baş **bir** kere meshedilir; yeni suyla üçlemek mekruh sayılmıştır.[^6] Camide yanındaki Şâfiî’nin üç kere meshettiğini görürsen yanlış yaptığını sanma, sen de ona bakıp kendi usulünü değiştirme.
+hd: bukhari | يعجبه التيمن في تنعله وترجله وطهوره | Hz. Âişe: “Peygamber ayakkabısını giyerken, saçını tararken, temizlenirken sağdan başlamayı severdi.”
+hd: muslim | توضأ ثلاثا ثلاثا | Hz. Osman’ın rivayeti: Peygamber uzuvlarını üçer kere yıkayarak abdest almıştır.
+tb: Bir bakışta abdest (Şâfiî)
+| Sıra | Uzuv | Farz olan | Sünnet olan |
+| 1 | Eller, ağız, burun | – | Besmeleyle, üçer kere |
+| 2 | Yüz | Niyetle bir kere | Üçlemek, sık sakalı açmak |
+| 3 | Kollar | Dirseklerle bir kere | Sağdan, üç kere |
+| 4 | Baş ve kulaklar | Başın az bir kısmı | Başın tamamı, kulaklara yeni su |
+| 5 | Ayaklar | Topuk kemikleriyle bir kere | Sağdan, parmak arası, üç kere |
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 34–35 | sık ve seyrek sakalın farkı, tahlîlin şekli
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 29 | parmak aralamanın şekli ve vâcip olduğu yer
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 30 | sağdan başlamak, üçlemek, başı üç kere meshetmek; boyun meshi
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 35–36 | on maddenin sayılışı; müvâlâtın tarifi ve özür sahibi
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 22 | Hanefî’de boyun meshi
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 22 ve 24 | Hanefî’de başın bir kere meshi, yeni suyla üçlemenin mekruh oluşu
+oz: Farz başın bir kısmı, sünnet başın tamamıdır.
+oz: Kulaklar yeni suyla meshedilir.
+oz: Parmak arası ve sakal, su kendiliğinden ulaşmıyorsa sünnet olmaktan çıkıp vâcip olur.
+oz: Müvâlât sağlıklı kimseye sünnet, özür sahibine vâciptir.
+al: Acelesi olan biri yalnız farzları yaptı: niyetle yüz, kollar, başın bir parçası, ayaklar. Namaz kılabilir mi? | Kılabilir, abdesti tamdır. Sünnetlerin sevabını kaçırmıştır.
+al: Aynı iş bir yerde sünnet, bir yerde vâcip olabilir mi? Bu dersten misal ver. | Olur. Parmak aralamak, su zaten giriyorsa sünnet; bitişik parmaklarda su girmiyorsa vâciptir.
+al: Kovadan abdest alırken elinin temiz olduğundan eminsin. Elini daldırman mekruh mudur? | Değildir. Kerahet şüphe hâlindedir; yine de önce yıkamak güzeldir.
+s: Besmeleyi unutan ne yapar? | Abdest bitmeden hatırlarsa söyler | Abdesti baştan alır | Namazdan sonra söyler | Bir uzvu fazladan yıkar || Abdest bittikten sonra söylemenin yeri kalmaz.
+s: Şâfiî’de kulaklar hangi suyla meshedilir? | Yeni suyla | Yalnız başın artan suyuyla | Ayaktan artan suyla | Kulaklar meshedilmez || Hanefî’de başın suyuyla da olur.
+s: Müvâlât kime vâciptir? | İdrarını tutamayan gibi özür sahibine | Yolcuya | Genç olana | Cemaatle kılana || Sağlıklı kimseye sünnettir.
+s: Hangisi birlikte temizlenir, sağı öne alınmaz? | Yanaklar | Kollar | Ayaklar | Eller || Kulaklar da böyledir.
+## الاستنجاء وآداب قاضي الحاجة | İstincâ ve tuvalet edebi
+g: Bir din insana büyük işleri öğretirken en gizli ve en gündelik işini de unutmuyorsa, onun hayatın tamamına baktığını anlarsın. Bu derste iki konu var: temizlenmenin hükmü ve ihtiyaç giderirken gözetilecek edep. İkincisinin yarısı aslında başka insanların hakkıdır.
+p: وَالِاسْتِنْجَاءُ وَاجِبٌ مِنَ الْبَوْلِ وَالْغَائِطِ. وَالْأَفْضَلُ أَنْ يَسْتَنْجِيَ بِالْأَحْجَارِ ثُمَّ يُتْبِعَهَا بِالْمَاءِ، وَيَجُوزُ أَنْ يَقْتَصِرَ عَلَى الْمَاءِ أَوْ عَلَى ثَلَاثَةِ أَحْجَارٍ يُنَقِّي بِهِنَّ الْمَحَلَّ، فَإِذَا أَرَادَ الِاقْتِصَارَ عَلَى أَحَدِهِمَا فَالْمَاءُ أَفْضَلُ.
+t: Küçük ve büyük abdestten sonra istincâ vâciptir. En faziletlisi önce taşlarla temizlenmek, arkasından su kullanmaktır. Yalnız suyla veya yeri temizleyen üç taşla yetinmek de câizdir. Yalnız birini kullanmak isterse su daha faziletlidir.
+w: الِاسْتِنْجَاءُ = tuvaletten sonra temizlenmek; الْغَائِطِ = büyük abdest; الْأَحْجَارِ = taşlar; يُنَقِّي = tertemiz eder; الِاقْتِصَارَ = yetinmek
+k: **İstincâ** “kesmek” kökünden gelir; kişi onunla pisliği kendinden keser, uzaklaştırır.[^1] Yalnız yaş necaset çıkınca gerekir; yellenmekten sonra istincâ yoktur.[^2]
+k: Önce taş, sonra su kullanmanın hikmeti şudur: taş pisliğin kendisini, su kalan izini alır; böylece el necasete doğrudan bulaşmaz.[^2] Bugün önce tuvalet kâğıdı, sonra su kullanan kimse aynı usulü uygular.
+k: “Taş” bir misaldir. Temiz, kuru, pisliği söken ve saygıdeğer olmayan her katı şey onun yerini tutar.[^3] Cam gibi kaygan şey pisliği sökmez; ekmek ve kemik gibi yiyecek olan şeyle temizlenmek ise günahtır ve yetmez.[^4]
+k: En az **üç kere** silmek gerekir; tek taşın üç ayrı kenarı da üç sayılır. Üçle temizlenmezse temizlenene kadar artırılır, tek sayıda bırakmak müstehaptır.[^2]
+kd: Yalnız taşla yetinmenin şartı var: çıkan şey kurumamış, çıktığı yerden başka yere bulaşmamış ve üzerine dışarıdan başka necaset gelmemiş olmalıdır. Biri eksikse su gerekir.[^5]
+kd: Hanefî’de istincâ, necaset çıktığı yeri aşmadıkça sünnettir. Aşar ve dirhem miktarına varırsa suyla yıkamak vâcip, dirhemi geçerse farz olur.[^6] Taşın üç olması da Hanefî’de menduptur, asıl olan temizlenmektir.[^7]
+dk: Kâğıtla temizlenip suyu bulamayan kişinin “namazım olmaz” diye korkması yersizdir. Üç silme ve yukarıdaki şartlar tamamsa temizlik gerçekleşmiştir.
+or: 9:108 | فيه رجال يحبون أن يتطهروا | “Orada temizlenmeyi seven adamlar vardır.” Kubâ halkının suyla temizlenmesini öven âyet. Hısnî, taşla suyu birleştirdiklerini anlatan rivayetin zayıf olduğunu, sabit olanın suyla temizlenmek olduğunu nakleder.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 36 | kelimenin aslı
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 32 | yellenmekten istincâ gerekmemesi; taşla suyun hikmeti; üç silme; Kubâ rivayeti
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 36 | taşın yerini tutan şeyler
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 32–33 | kaygan ve saygıdeğer şeyler
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 37 | taşla yetinmenin şartları
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 17 | Hanefî’de istincânın hükmü
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 18 | Hanefî’de taşın sayısı
+p: وَيَجْتَنِبُ اسْتِقْبَالَ الْقِبْلَةِ وَاسْتِدْبَارَهَا فِي الصَّحْرَاءِ.
+t: Açık arazide kıbleye önünü ve arkasını dönmekten sakınır.
+w: يَجْتَنِبُ = sakınır; اسْتِقْبَالَ = önünü dönmek; اسْتِدْبَارَ = arkasını dönmek; الصَّحْرَاءِ = açık arazi
+k: Buradaki sakınma edep değil, **vâcip**tir. Ölçü “bina mı, kır mı?” diye sorulup geçilmez; asıl bakılan şey örtüdür. Önünde en az üçte iki arşın yüksekliğinde ve üç arşından uzak olmayan bir siper varsa haramlık kalkar. İhtiyaç gidermek için yapılmış tuvalette ise hiçbir şekilde haram değildir.[^1]
+k: Sebep, kıble yönünün tazim edilen bir yön olmasıdır. Binada ruhsat verilmesi de zorluktan dolayıdır.[^2] Evini yaparken tuvaletin yönünü seçemeyen kişi günahkâr olmaz.
+kd: Hanefî mezhebinde kıbleye önünü veya arkasını dönmek, bina içinde de olsa tahrîmen mekruhtur.[^3] Hanefî bir ailenin tuvaletini kıbleden çevirmeye özen göstermesi bundandır.
+hd: bukhari | فلا تستقبلوا القبلة ولا تستدبروها | “Tuvalete gittiğinizde kıbleye önünüzü de arkanızı da dönmeyin; doğuya veya batıya dönün.” Yasağın ana delili budur.
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 37 | sakınmanın vâcip oluşu, siperin ölçüsü, tuvaletin hükmü
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 33 | yasağın sebebi ve binadaki ruhsat
+ky: Şürünbülâlî, Nûru’l-îzâh, s. 19 | Hanefî’de binada da mekruh oluşu
+p: وَيَجْتَنِبُ الْبَوْلَ وَالْغَائِطَ فِي الْمَاءِ الرَّاكِدِ، وَتَحْتَ الشَّجَرَةِ الْمُثْمِرَةِ، وَفِي الطَّرِيقِ وَالظِّلِّ وَالثُّقْبِ. وَلَا يَتَكَلَّمُ عَلَى الْبَوْلِ وَالْغَائِطِ، وَلَا يَسْتَقْبِلُ الشَّمْسَ وَالْقَمَرَ وَلَا يَسْتَدْبِرُهُمَا.
+t: Durgun suya, meyve veren ağacın altına, yola, gölgeliğe ve yerdeki deliğe küçük ve büyük abdest bozmaktan sakınır. İhtiyaç giderirken konuşmaz; güneşe ve aya önünü ve arkasını dönmez.
+w: الرَّاكِدِ = durgun; الْمُثْمِرَةِ = meyve veren; الظِّلِّ = gölge; الثُّقْبِ = yerdeki delik
+k: Listeye dikkatle bak: su, ağaç, yol, gölge… Hepsi **insanların ortaklaşa kullandığı** yerlerdir. Meyve ağacının altı, düşen meyve kirlenmesin ve insanlar tiksinmesin diye korunur.[^1] Kışın güneşlenilen yer de yazın gölgelik gibidir.[^2] Bugün parkta, piknik yerinde, otobüs durağında çevreyi kirletmemek bu dersin devamıdır.
+k: Durgun suda yasak azı da çoğu da kaplar; az suda daha ağırdır, çünkü su necis olur.[^1] Deliğe bozmamak hakkında da rivayet vardır, orası başka canlıların yuvasıdır.[^1]
+k: **Konuşmamak** edeptir. Selâm almak ve aksırana dua etmek de konuşmaya girer; kişi aksırırsa hamdini içinden yapar.[^2] Ama birinin üzerine yılan geldiğini gören elbette seslenir; zaruret kerahetin üstündedir.[^3]
+k: Güneşe ve aya dönmemek, bunların Allah’ın büyük âyetlerinden olması sebebiyledir.[^2]
+kd: Arkasını güneşe ve aya dönmek, Nevevî’nin nakline göre cumhurun meşhur görüşünde mekruh değildir. O, bir kitabında önünü dönmeyi de mubah saymıştır.[^2] Bu sebeple bu son maddeyi hafif bir edep olarak bil; kıble hükmüyle aynı kefeye koyma.
+kd: Üzerinde Allah’ın adı yazılı bir şeyle tuvalete girmek mekruhtur; Peygamber de yüzüğünü çıkarırdı.[^2]
+dk: Metnin bu parçasında maddelerin hükmü aynı değildir. Kıble meselesi vâcip bir sakınma, ötekilerin çoğu edeptir. Hepsine “haram” veya hepsine “önemsiz” demek iki ayrı hatadır.
+hd: muslim | الذي يتخلى في طريق الناس أو في ظلهم | “Lânet getiren iki işten sakının: insanların yoluna veya gölgeliğine abdest bozmak.”
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 34 | durgun su, meyve ağacı, yol ve delik
+ky: Hısnî, Kifâyetü’l-ahyâr, s. 35 | güneşli yer, konuşmamak, yüzük, güneşe ve aya dönmek
+ky: İbn Kāsım el-Gazzî, Fethu’l-karîb, s. 38 | zaruret hâlinde konuşmak
+oz: İstincâ Şâfiî’de vâciptir; önce taş veya kâğıt, sonra su en faziletlisidir.
+oz: Yalnız taşla yetinmek için en az üç silme ve necasetin kurumamış, dağılmamış olması gerekir.
+oz: Açık yerde kıbleye dönmek haram, siper varsa veya tuvaletteyse değildir.
+oz: Su, yol, gölge ve ağaç altı başkalarının hakkıdır.
+al: Uçakta su yok, yalnız kâğıt mendil var. Şâfiî bir yolcu nasıl temizlenir? | Necaset kurumadan ve yayılmadan, kuru ve temiz mendille en az üç kere siler; temizlenmezse artırır. Bu yeterlidir.
+al: Metindeki yasaklı yerlerin ortak sebebini tek cümleyle söyle. | İnsanlara ve çevreye eziyet vermemek ve ortak malı kirletmemek.
+al: Ağaçta meyve yokken altına bozmanın durumu nedir? | Yine sakınılır, ama hüküm hafiftir; ağacın meyve vermesi beklenen türden olması yeter.
+s: Yellenmekten sonra Şâfiî’de istincâ gerekir mi? | Gerekmez | Vâciptir | Yalnız namazdan önce gerekir | Üç taşla gerekir || İstincâ yaş necaset içindir.
+s: Hangisiyle temizlenmek yeterli olmaz? | Cam parçası | Kuru taş | Kâğıt mendil | Kuru bez || Kaygan şey pisliği sökmez.
+s: Hanefî’de bina içinde kıbleye dönerek ihtiyaç gidermenin hükmü nedir? | Tahrîmen mekruhtur | Mubahtır | Müstehaptır | Yalnız geceleyin mekruhtur || Şâfiî’de ihtiyaç için yapılmış yerde sakınca yoktur.
+s: Aksıran kişi tuvaletteyse ne yapar? | İçinden hamdeder | Yüksek sesle hamdeder | Hemen dışarı çıkar | Abdestini yeniler || Dilini oynatmaz.
