@@ -6,6 +6,7 @@
 1. `berahin` Ümmü’l-berâhîn: **bitti, yayında**
 2. `gaye` Metnü’l-Gāye (Şâfiî fıkhı): **bitti, yayında**
 3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı): **bitti, yayında**
+4. `bhidaye` Bidâyetü’l-hidâye (Gazzâlî, âdâb): **bitti, yayında**
 
 Mâlikî kitapları (Ahdarî, Aşmâviyye) durur. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.
 

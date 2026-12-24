@@ -14,7 +14,6 @@
 ## Çalışma usulü
 - Tarama bulut tarayıcısıyla okunur; bir çağrıda en çok 7 sayfa döner. Resim numarası n = basılı sayfa numarası.
 - Metin düzeltmesi `kaynak/bhidaye-duzeltme.txt` dosyasına satır satır yazılır, sonra `python3 tools/medreseler/kaynak/bhidaye-kaynak.py` çalıştırılır.
-- Yayın (kayit.py, PDF, ?v, sw.js, main ve kadem) kitap bitince yapılır; bu daldaki data/ çıktısı yarımdır, main’e alınmaz.
 
 ## Kaynağı bulunamayanlar
 - “Men eâne alâ ma‘siye velev bi-şatri kelime” (M s. 16 n. 1). · “Kötü âlimler” lafzı (M s. 31 n. 32).
@@ -31,5 +30,5 @@
 
 ## Durum (24 Aralık 2026)
 - Metin tamam (62 ünite), `--fark` yalnız bir yazım farkı gösterir (عصا/عصي). Dokuz dosya bitirilince baştan okundu.
-- Kayıt, PDF ve sürüm numaraları bu dalda hazırdır; `main` ve `kadem` için kullanıcının onayı beklenir.
+- **Yayında** (kullanıcı onayıyla, 24 Aralık 2026; sw v1128). Tercüme, şerh ve sorular ikinci kez okundu; X görseli hazırlanmadı.
 - “أبو تمام” diye verilen beyit İbnü’r-Rûmî’nindir (el-Uzle s. 40); metin olduğu gibi bırakıldı, şerhte düzeltildi.
