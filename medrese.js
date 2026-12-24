@@ -396,7 +396,7 @@ function TEKK(id){ return { ajurrumiyye: 'acur', kavaid: 'kavirab' }[id] || id }
 const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['medreseler.html#k-' + TEKK(id), b.ad, b.ar, n] };
 const cSerh = (id, ad, ar, n) => ['medreseler.html#k-' + id, ad, ar, n];
 const CALISMALAR = [
-  ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26), cSerh('mizan', 'Mîzânü’s-Sarf', 'ميزان الصرف', 20), cSerh('munsaib', 'Münşaib', 'المنشعب', 14), cSerh('safve', 'Safvetü’l-Mesâdir', 'صفوة المصادر', 16), cSerh('penc', 'Penc Genc', 'پنج گنج', 43)], 'yesil'],
+  ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26), cSerh('mizan', 'Mîzânü’s-Sarf', 'ميزان الصرف', 20), cSerh('munsaib', 'Münşaib', 'المنشعب', 14), cSerh('safve', 'Safvetü’l-Mesâdir', 'صفوة المصادر', 16), cSerh('penc', 'Penc Genc', 'پنج گنج', 43), cSerh('siga', 'İlmü’s-Sîga', 'علم الصيغة', 47)], 'yesil'],
   ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74), cSerh('nmir', 'Nahv-i Mîr', 'نحو مير', 28), cSerh('serhmie', 'Şerhu Mieti Âmil', 'شرح مائة عامل', 28)], 'kahve'],
   ['mantik', 'Mantık', 'المنطق', '#4e2b66', [cSerh('tmantik', 'Teysîrü’l-Mantık', 'تيسير المنطق', 28)], 'siyah'],
   ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24), cSerh('cemal', 'Cemâlü’l-Kur’ân', 'جمال القرآن', 21)], 'petrol'],
