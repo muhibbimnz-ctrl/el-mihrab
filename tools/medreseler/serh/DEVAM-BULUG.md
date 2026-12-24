@@ -1,6 +1,9 @@
 # Bulûğu’l-merâm: devam çizelgesi (dal: bulug)
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
+## Nerede kalındı (25 Aralık 2026)
+**12 ünite, 1–31. hadis bitti** (mukaddime, sular, kaplar, necâset). **Sıradaki: باب الوضوء, 32. hadis** (`bt 1/177`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu 12 ünite yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
 2. Kaynak metinleri indir: `python3 tools/medreseler/kaynak/bulug-indir.py /home/claude/kay` (OpenITI, Şâmile sayfa numaralı; 28 kitap, 2 dk).
@@ -10,11 +13,15 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 6. Denetim: `SERH_N=0 python3 tools/medreseler/serh.py bulug`; `python3 tools/medreseler/dipnot.py bulug`; `python3 tools/medreseler/kaynak/bulug-not.py` (okunan sayfa listesini yeniler).
 7. Her babdan sonra bu çizelgeyi işaretle, kaydet, `bulug` dalına gönder. Kitap bitmeden `main`’e konmaz.
 
+## Yayın (yalnız kitap bitince)
+- `medrese.js` > `CALISMALAR`’a yeni satır: `['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [], 'kahve'],` («Hadis usûlü» satırının altına; o satıra dokunulmaz). Sonra `kayit.py bulug hadiskitap ar "Bulûğu’l-merâm" "بلوغ المرام"`, `pdf_serh.py`, `dene.py bulug`, `?v=` ve `sw.js` sürümü, `main` ve `kadem`.
+
 ## Dikkat
 - Mağribî Zeydî muhitindendir: “الهادي، المؤيد بالله، أبو طالب، الناصر، القاسم، المهدي، العترة، المذهب” Zeydî görüşleridir, alınmaz. Dört mezhep **kendi kitabından** verilir; Mağribî’nin mezhep nakli tek başına yetmez.
 - Tezad: el-Hidâye 1/22 Şâfiî’ye “sinek suyu bozar” der; Mugni’l-muhtâc 1/126’da meşhur görüş bozmadığıdır. Mezhep kendi kitabından yazıldı.
 
 ## Kaynağı bulunamayanlar
+- Kendi kitabından okunamayıp Nevevî veya Mağribî’den nakledilen mezhep görüşleri: Hanbelîlerde şarabın sirkeye çevrilmesi (ünite 11), Mâlikîlerde bebek idrarı (12) ve köpekte toprak (5), Hanefîlerde ehl-i kitabın kabı (10).
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
@@ -22,6 +29,10 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - 1. hadisin sonundaki «ورواه مالك والشافعي وأحمد» ve 34. hadisteki «وأخرجه النسائي والترمذي بإسناد صحيح…» yalnız Züheyrî neşrindedir; öteki iki nüshada yok, metne alınmadı.
 - 15. hadis: «فهو ميت» (Züheyrî, Fahl) / «فهو ميتة» (Mağribî).
 - 10. hadiste «طهور» zamme ile harekelendi (Nevevî 3/184: meşhuru zamme, fetha da câiz).
+- 31. hadisi müellif Tirmizî’ye nisbet eder; elimizdeki Tirmizî metninde bulunamadı, Ebû Dâvûd 365’tedir.
+- 19. hadisin «دباغ جلود الميتة طهورها» lafzı İbn Hibbân’da Hz. Âişe’dendir; Seleme’nin lafzı Ebû Dâvûd 4125’te «دباغها طهورها».
+- 25. hadiste «الأهلية» Züheyrî’de köşeli ayraçta; metinde bırakıldı.
+- 26. hadis: «على كتفي» / Müsned’de «بين كتفي».
 - 35. hadis: Züheyrî’de «عبد الله بن يزيد بن عاصم» dizgi hatası; «زيد» yapıldı (Fahl).
 - Sayfa numaraları dijital metindendir (Şâmile/OpenITI); basılı nüshayla karşılaştırılmalı.
 
@@ -32,8 +43,8 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 |---|---|---|---|---|
 | Mukaddime | M1–M6 | – | 1 | yazıldı |
 | كتاب الطهارة · باب المياه | 1–15 | 15 | 6 | yazıldı |
-| كتاب الطهارة · باب الآنية | 16–23 | 8 | 2 | |
-| كتاب الطهارة · باب إزالة النجاسة وبيانها | 24–31 | 8 | 2 | |
+| كتاب الطهارة · باب الآنية | 16–23 | 8 | 3 | yazıldı |
+| كتاب الطهارة · باب إزالة النجاسة وبيانها | 24–31 | 8 | 2 | yazıldı |
 | كتاب الطهارة · باب الوضوء | 32–57 | 26 | 6 | |
 | كتاب الطهارة · باب المسح على الخفين | 58–66 | 9 | 2 | |
 | كتاب الطهارة · باب نواقض الوضوء | 67–85 | 19 | 5 | |
