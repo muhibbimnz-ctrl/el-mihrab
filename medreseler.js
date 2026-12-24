@@ -150,7 +150,7 @@ const yazB=()=>{q('.mt',m=>m.style.setProperty('--pt',D.pt+'px'));document.docum
 const BAS={},ON={},al=u=>ON[u]||(ON[u]=fetch('data/medreseler/metin/'+u+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(x=>{delete ON[u];throw x}));
 const parca=async(k,n)=>{const A=await al(k),c=A[n][1];return Array.isArray(c)?c:(await al(k+'-'+c))[n]};
 /* Arapça + Kürtçe/Farsça harfleri (پ چ ژ ڤ گ ک ێ ۆ ە ی); kelime içinde yarım boşluk (U+200C) olabilir */
-const KUR=new Set(['nubihar','nehc']),FAR=new Set(['nmir','mizan','munsaib','penc','siga']),URD=new Set(['cemal','tmantik']),dil=k=>KUR.has(k)?'ku-Arab':FAR.has(k)?'fa':URD.has(k)?'ur':'ar';
+const KUR=new Set(['nubihar','nehc']),FAR=new Set(['nmir','mizan','munsaib','penc','siga','sarfmir']),URD=new Set(['cemal','tmantik']),dil=k=>KUR.has(k)?'ku-Arab':FAR.has(k)?'fa':URD.has(k)?'ur':'ar';
 const KL=/[\u0621-\u065f\u066e-\u06d3\u06d5]+(?:\u200c[\u0621-\u065f\u066e-\u06d3\u06d5]+)*/g,sozc=x=>e(x).replace(KL,w=>w.length>1?`<u>${w}</u>`:w);
 /* Nüzhe: parantez içi Nuhbe metnidir, renkle ayrılır */
 const nb=(k,h)=>k==='nuhbe'?h.replace(/\(([^()]*)\)/g,'<b class="nb">($1)</b>'):h;
