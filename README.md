@@ -11,6 +11,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Dünya Medreseleri okuma ekranı bilgisayarda PDF sayfası gibi tek geniş sayfadır; yandaki ünite ve kelime panelleri orada gizlidir (ünite üstteki listeden seçilir).
 - Geri düğmesi: `class="gyv"` (42px yuvarlak, oklu; içindeki yazı ekran okuyucu için kalır). Yazılı geri düğmelerinde `<i class="gok"></i>`.
 - `node tools/arama/uret.js`: `ders/*.html`, `dersler.html`, `sitemap.xml`, `robots.txt` üretir. **Yeni medrese kitabı ya da dil ünitesi eklenince çalıştırılır.**
+- **İndirme düğmeleri (sw v1139, `indir.js?v=2`):** tanıtımın en üstünde ve `ders/` sayfalarında "Android’e indir" / "iPhone’a indir" (`data-indir="android|ios"`); ziyaretçinin telefonu öne gelir. Mağaza bağlantısı yok; Play'de yayına çıkınca Android düğmesi oraya bağlanır.
 - Tanıtım resimleri `img/tanitim/2026-12-*.webp`; yenilenirken dosya adı değiştirilir ki telefonda eskisi kalmasın.
 - `sw.js`: yeni sürümde değişmeyen resimler eski önbellekten taşınır, listede olmayan eski sayfalar da yenilenir (`liste()`).
 
