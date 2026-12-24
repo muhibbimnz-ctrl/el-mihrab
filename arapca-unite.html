@@ -2,7 +2,7 @@
 <html lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><script src="dil-ders.js?v=3"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="dil-ders.js?v=4"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arapça Ders Kitabı (Elifbâ–C2) · el-Mihrâb</title>
 <meta name="description" content="Sıfırdan C2'ye fasîh Arapça: alfabe, dilbilgisi, sesli diyaloglar, okuma, sıfır klavye cümle kurma, her ünitede 20 kelime ve uzun hikâye.">
@@ -354,7 +354,7 @@ main{padding:10px 6px calc(30px + env(safe-area-inset-bottom,0px))}
 (function(){
 'use strict';
 var KEY='ar.ders.v1',S={},KOK='data/arapca-ders/';
-try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
+try{S=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(KEY)))}catch(e){S={}}
 /* 2026-12-22: YDS bölümü C1'den C2'ye taşındı; eski kayıtlı ilerleme de taşınır (bir kez) */
 if(!S.ydsC2){['d','og'].forEach(function(a){var o=S[a];if(o)Object.keys(o).forEach(function(k){if(k.indexOf('c1-')===0){o['c2-'+k.slice(3)]=o[k];delete o[k]}})});if((S.son||'').indexOf('c1-')===0)S.son='c2-'+S.son.slice(3);S.ydsC2=1;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 S.xp=S.xp||0;S.d=S.d||{};S.og=S.og||{};if(S.tr==null)S.tr=true;if(S.ok==null)S.ok=true;if(S.hr==null)S.hr=false;S.hz=S.hz||1;
@@ -390,7 +390,7 @@ function oku(liste,btn,sesNo){ /* liste: [metin] veya [[metin,sesNo]] */
  var p=[];q.forEach(function(x){parcala(x.t).forEach(function(c){p.push({t:c,v:x.s%2?'m':'f'})})});
  if(!AU){AU=new Audio();AU.preload='auto'}
  var a=AU,j=0,oldu=false;
- function url(x){return 'api/ses?d=ar&v='+x.v+'&t='+encodeURIComponent(x.t)}
+ function url(x){return (window.mihrabApi?window.mihrabApi+'/':'')+'api/ses?d=ar&v='+x.v+'&t='+encodeURIComponent(x.t)}
  (function cal(){if(t!==tok)return;if(j>=p.length){bitti(btn);return}var x=p[j];
   a.onended=function(){if(t!==tok)return;oldu=true;j++;setTimeout(cal,200)};
   a.onerror=function(){if(t!==tok)return;if(!oldu){dur();toast(navigator.onLine===false?'Arapça ses için internet gerekli':'Arapça ses şu an alınamadı');return}j++;cal()};
@@ -669,6 +669,6 @@ getir(KOK+'harita.json').then(function(h){H=h;var hs=(location.hash||'').slice(1
 .catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 })();
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="yarisma.js?v=3" defer></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10" defer></script><script src="yarisma.js?v=5" defer></script>
 </body>
 </html>

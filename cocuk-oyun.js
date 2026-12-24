@@ -203,6 +203,6 @@ window.BUYUK_OYUN = {
   ['yolculuk', '🧭', 'İyilik Yolculuğu', 'Evden camiye iyilik seç', '#2a9d8f', '6-8 yaş'],
   ['tren', '🚂', 'Peygamberler Treni', 'Kıssaları eşleştir, treni diz', '#3a0ca3', '8-9 yaş']],
  calis: { balon: balonlar, yolculuk: yolculuk, tren: tren, 'tren-es': eslestir, 'tren-sira': sirala },
- ac: function (k) { var m = /^balon-(\d)$/.exec(k || ''); if (m && SEV[+m[1]]) { balonOyna(+m[1]); return true; } if (this.calis[k]) { this.calis[k](); return true; } return false; }
+ ac: function (k) { var m = /^balon-(\d)$/.exec(k || ''); if (m && SEV[+m[1]]) { balonOyna(+m[1]); return true; } if (Object.prototype.hasOwnProperty.call(this.calis, k)) { this.calis[k](); return true; } return false; }
 };
 })();

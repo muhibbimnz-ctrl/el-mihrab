@@ -2,7 +2,7 @@
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Akaid Dirâsesi — el-Mihrâb</title><meta name="theme-color" content="#24506a">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef1f3;color:#1f2a30}
 #hd{background:#f6f8f9;border-bottom:1px solid #d6dee3;padding:10px 12px;position:sticky;top:0;z-index:5}
@@ -43,21 +43,21 @@ input#ara{width:100%;border:1px solid #c9d6de;border-radius:14px;padding:11px 14
 <div class="sek"><button id="sK">Metin</button><button id="sS">Sorular</button><button id="sH">Hakkında</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.AKAID_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
-<script src="kitap-rafi.js?v=6"></script><script>window.AKAID_HAZIR=1;
+<script src="kitap-rafi.js?v=7"></script><script>window.AKAID_HAZIR=1;
 const HV='2';const KYN='<p class="not" style="margin-top:14px;font-size:13.5px;color:#5f6f78">📜 Arapça metin: <a href="https://github.com/OpenITI/0325AH/tree/master/data/0321Tahawi/0321Tahawi.MatnCaqida" target="_blank" rel="noopener">OpenITI dijital külliyatı — Tahâvî, <i>Matnu’l-ʿAkîde</i> (JK000126)</a> ile karşılaştırılmıştır. Türkçe çeviri, açıklamalar ve sorular el-Mihrâb için hazırlanmıştır.</p>';let D=null;const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
-const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 function sek(id){['sK','sS','sH'].forEach(x=>$('#'+x).classList.toggle('on',x===id))}
 const ok=()=>LS.get('mihrab.akaidOkundu',{});
 function bolumu(no){return D.bolumler.find(b=>no>=b.maddeler[0]&&no<=b.maddeler[1])}
-function liste(f){sek('sK');$('#bs').textContent='Akaid Dirâsesi';const O=ok(),MD=D.maddeler,n=MD.filter(x=>O[x.no]).length,son=LS.get('mihrab.akaidKaldim',0);f=(f||'').toLocaleLowerCase('tr');
+function liste(f){sek('sK');$('#bs').textContent='Akaid Dirâsesi';const O=ok(),MD=D.maddeler,n=MD.filter(x=>O[x.no]).length,son=+LS.get('mihrab.akaidKaldim',0)||0;f=(f||'').toLocaleLowerCase('tr');
  let h=`<div class="not" style="margin-bottom:6px"><b>${esc(D.bilgi.baslik)}</b> <span class="ar" style="font-size:20px">${esc(D.bilgi.ar)}</span><br><small>${esc(D.bilgi.musannif)} · ${MD.length} madde · ${n} okundu</small><div class="ilr"><div style="width:${MD.length?n*100/MD.length:0}%"></div></div>${son?`<button id="dv" style="margin-top:6px;border:0;background:#24506a;color:#fff;border-radius:12px;padding:8px 12px;font:600 14px system-ui">Kaldığın yerden: madde ${son} ›</button>`:''}</div><input id="ara" placeholder="Ara (kader, şefaat, rü’yet, الكلام…)" value="${esc(f)}">`;
  D.bolumler.forEach(b=>{const L=MD.filter(x=>x.no>=b.maddeler[0]&&x.no<=b.maddeler[1]&&(!f||(x.tr+' '+x.ar+' '+(x.serh||[]).join(' ')+' '+b.baslik).toLocaleLowerCase('tr').includes(f)));if(!L.length)return;
   h+=`<h2 class="gr">${esc(b.baslik)} <span class="ar" style="font-weight:400">${esc(b.ar||'')}</span></h2>`;
   L.forEach(x=>{h+=`<div class="lst" data-n="${x.no}"><div class="no${O[x.no]?' ok':''}">${O[x.no]?'✓':x.no}</div><div class="t"><b>${esc(x.tr.length>90?x.tr.slice(0,88)+'…':x.tr)}</b></div></div>`})});
  h+=KYN;M.innerHTML=h;if(window.KitapRafi)KitapRafi.koy(M,'akaid');M.querySelectorAll('.lst').forEach(e=>e.onclick=()=>{location.hash='m='+e.dataset.n});if($('#dv'))$('#dv').onclick=()=>{location.hash='m='+son};
  const a=$('#ara');a.oninput=()=>{const v=a.value,p=a.selectionStart;liste(v);const b=$('#ara');b.focus();b.setSelectionRange(p,p)};if(f)a.focus()}
-function madde(no){sek('sK');const MD=D.maddeler,i=MD.findIndex(x=>x.no===no),x=MD[i];if(!x)return liste();const b=bolumu(no);$('#bs').textContent='Madde '+no;LS.set('mihrab.akaidKaldim',no);const yz=LS.get('mihrab.akaidYazi',17.5),ez=LS.get('mihrab.akaidEzber',0);
+function madde(no){sek('sK');const MD=D.maddeler,i=MD.findIndex(x=>x.no===no),x=MD[i];if(!x)return liste();const b=bolumu(no);$('#bs').textContent='Madde '+no;LS.set('mihrab.akaidKaldim',no);const yz=(+LS.get('mihrab.akaidYazi',17.5)||17.5),ez=LS.get('mihrab.akaidEzber',0);
  let h=`<div class="kart mad${ez?' gz':''}" style="--yz:${yz}px"><small style="color:#8a6a2c;font-weight:600">${esc(b?b.baslik:'')} · ${no}/${MD[MD.length-1].no}</small><div class="arm">${esc(x.ar)}</div><p class="trm">${esc(x.tr)}</p>`;
  if(x.serh&&x.serh.length)h+=`<div class="pnl"><h3>Açıklama</h3>${x.serh.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`;
  if(x.mezhep)h+=`<div class="mez"><b>Mâtürîdî – Eş‘arî:</b> ${esc(x.mezhep)}</div>`;
@@ -70,7 +70,7 @@ function madde(no){sek('sK');const MD=D.maddeler,i=MD.findIndex(x=>x.no===no),x=
  M.querySelectorAll('.gz .arm,.gz .trm').forEach(e=>e.onclick=()=>e.classList.toggle('ac'));
  $('#okb').onclick=()=>{const O=ok();if(O[no])delete O[no];else O[no]=1;LS.set('mihrab.akaidOkundu',O);const bb=$('#okb');bb.classList.toggle('on',!!O[no]);bb.textContent=O[no]?'✓ Okundu':'Okudum'};
  $('#ezb').onclick=()=>{LS.set('mihrab.akaidEzber',ez?0:1);madde(no)};
- const yaz=d=>{const v=Math.max(14,Math.min(28,LS.get('mihrab.akaidYazi',17.5)+d));LS.set('mihrab.akaidYazi',v);M.querySelector('.kart').style.setProperty('--yz',v+'px')};$('#km').onclick=()=>yaz(-1.5);$('#bu').onclick=()=>yaz(1.5);
+ const yaz=d=>{const v=Math.max(14,Math.min(28,(+LS.get('mihrab.akaidYazi',17.5)||17.5)+d));LS.set('mihrab.akaidYazi',v);M.querySelector('.kart').style.setProperty('--yz',v+'px')};$('#km').onclick=()=>yaz(-1.5);$('#bu').onclick=()=>yaz(1.5);
  $('#dn').onclick=e=>oku(x.ar,'ar-SA',e.target);
  $('#kp').onclick=()=>{const t='Tahâviyye, madde '+no+'\n\n'+x.ar+'\n\n'+x.tr+'\n\n'+(x.serh||[]).join('\n\n')+'\n\n— el-Mihrâb Akaid Dirâsesi';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$('#kp').textContent='Kopyalandı'}).catch(()=>{})};
  $('#ls').onclick=()=>{location.hash=''};if($('#on'))$('#on').onclick=()=>{location.hash='m='+MD[i-1].no};if($('#sn'))$('#sn').onclick=()=>{location.hash='m='+MD[i+1].no}}
@@ -84,9 +84,9 @@ function sorular(bid){sek('sS');$('#bs').textContent='Sorular';const S=D.sorular
  M.querySelectorAll('.soru').forEach(k=>{const i=+k.dataset.i,q=S[i];k.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{if(k.dataset.c)return;k.dataset.c=1;const j=+bt.dataset.j,d=j===q.d;bt.classList.add(d?'d':'y');k.querySelectorAll('button')[q.d].classList.add('d');const Y=LS.get('mihrab.akaidSoru',{});Y[i]=d?1:0;LS.set('mihrab.akaidSoru',Y);const a=k.querySelector('.ac');a.style.display='block';a.innerHTML=(d?'✓ Doğru. ':'✗ ')+esc(q.a||'')+` <a href="#m=${q.no}">Madde ${q.no} ›</a>`})})}
 function hakkinda(){sek('sH');$('#bs').textContent='Hakkında';M.innerHTML=`<div class="not">${D.bilgi.giris.map(p=>`<p>${esc(p)}</p>`).join('')}<p><small>Arapça metin kaynağı: <a href="${esc(D.bilgi.kaynak)}" target="_blank" rel="noopener">${esc(D.bilgi.kaynak)}</a>. Türkçe çeviri, açıklamalar ve sorular el-Mihrâb için hazırlanmıştır. İnanç konularını bir hocaya danışarak okumanı tavsiye ederiz. Okuma ve soru kayıtların yalnız bu cihazda tutulur.</small></p></div>`}
 let okuyan=null;function oku(t,dil,bt){if(!('speechSynthesis' in window))return;const ss=speechSynthesis;if(okuyan===bt){ss.cancel();okuyan=null;bt.textContent='Dinle';return}ss.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=dil;u.rate=.9;const v=ss.getVoices().filter(x=>x.lang&&x.lang.slice(0,2)===dil.slice(0,2))[0];if(v)u.voice=v;u.onend=()=>{okuyan=null;bt.textContent='Dinle'};okuyan=bt;bt.textContent='Durdur';ss.speak(u)}
-function yol(){const h=decodeURIComponent(location.hash.slice(1));if(window.speechSynthesis)speechSynthesis.cancel();okuyan=null;
+function yol(){const h=(window.mihrabCoz||decodeURIComponent)(location.hash.slice(1));if(window.speechSynthesis)speechSynthesis.cancel();okuyan=null;
  if(h.startsWith('m='))return madde(+h.slice(2));if(h==='s')return sorular();if(h==='h')return hakkinda();liste()}
 $('#sK').onclick=()=>{location.hash=''};$('#sS').onclick=()=>{location.hash='s'};$('#sH').onclick=()=>{location.hash='h'};
 addEventListener('hashchange',yol);
 fetch('data/akaid/tahavi.json?v='+HV).then(r=>r.json()).then(d=>{D=d;yol()}).catch(()=>{M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantını kontrol edip <button onclick="location.reload()">Yenile</button></p>'});
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="nasil.js?v=2" data-b="akaid"></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10" defer></script><script src="nasil.js?v=2" data-b="akaid"></script></body></html>

@@ -13,16 +13,16 @@ Depo baştan incelenmez. Biten iş yeniden yapılmaz.
 | 1 | hnahv | Hidâyetü'n-nahv | **Bitti, yayında** (24 Aralık 2026); dokunma |
 | 2 | mirkat | el-Mirkāt (Fazl-ı İmâm el-Hayrâbâdî) | **Bitti, yayında** (24 Aralık 2026); dokunma |
 | 2b | nuhbe | Nüzhetü'n-nazar (İbn Hacer) | **Bitti, yayında** (24 Aralık 2026); dokunma |
-| 3 (sıradaki) | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | Baştan, en az 12.000 kelime |
-| 4 | fusulekb | Fusûl-i Ekberî (Farsça sarf) | Baştan; müellif ve vefat doğrulanır |
+| 3 | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | **Bitti, yayında** (24 Aralık 2026); dokunma |
+| 4 (sıradaki) | fusulekb | Fusûl-i Ekberî (Farsça sarf) | Baştan; müellif ve vefat doğrulanır |
 | 5 | ahdari | Muhtasarü'l-Ahdarî (Mâlikî fıkhı) | Metin uygulamada hazır; şerh yazılacak |
 
 Nûru'l-îzâh ayrı işte: `KOMUT-AKAID-FIKIH.md`. Başlamadan `medreseler-veri.js` > `SERH` listesine bak; kitap oradaysa atla.
 
-## sarfmir
-- Seyyid Şerîf el-Cürcânî (ö. 816/1413), Farsça sarf. Asıl metin henüz yok: baştan, eksiksiz yazılır; en az iki nüsha karşılaştırılır. Raf `sarf`, dil `fa`.
-- Penc Genc, İlmü's-sîga ve Mîzân'ı tekrar etme, bağla. Çekimler `cekim.py`/`hint.py` ile. Şerh en az 12.000 kelime, dipnotlu.
-- Kolaylık: el-Mirkāt'ta kullanılan satır içi `{{KISALTMA sayfa|ne alındı}}` yazımı `tools/medreseler/ham_dipnot.py` ile `[^n]` + `ky:` biçimine çevrilir. Eski eserlerin sayfalı metinleri OpenITI'nin raw.githubusercontent.com adresinden okunabilir.
+## fusulekb
+- Fusûl-i Ekberî, Farsça sarf. Müellif ve vefat tarihi kaynaktan doğrulanır. Asıl metin henüz yok: baştan, eksiksiz yazılır; en az iki nüsha karşılaştırılır. Raf `sarf`, dil `fa`.
+- Sarf-ı Mîr, Penc Genc, İlmü's-sîga ve Mîzân'da anlatılanı tekrar etme, bağla. Çekimler `cekim.py`/`hint.py` ile. Şerh en az 12.000 kelime, dipnotlu.
+- Kolaylık: `sarfmir_kur.py` Farsça kelimeleri `kaynak/sarfmir-soz.txt` sözlüğünden harekeler, `{tip kök anahtar 1-3}` ile çekim dizer, `{{KISALTMA sayfa|ne alındı}}` ile dipnot kurar; yeni kitaba kopyalanıp uyarlanabilir. Radî ve İbn Cinnî'nin sayfalı metni OpenITI'nin raw.githubusercontent.com adresinden okunabilir.
 
 ## Kurallar
 - Asıl metin eksiksiz; hâşiye, dipnot, naşir önsözü alınmaz. archive.org kabuktan kapalıysa bulut tarayıcıyla `https://archive.org/download/KİMLİK/page/n5_w1500.jpg`. Hazır OCR'a güvenilmez.
@@ -47,3 +47,4 @@ Ayrıntı `kaynak/<kitap>-notlar.txt`.
 - **mirkat:** «الغيم والغيث»in müterâdif misali oluşu; «المركب التقييدي كـ في الدار»da «غير» düşmüş olabilir; munfasıla neticesinde «كل د ز» yerine «كل ج ز»; «قتل السارق» yerine «قطع» ihtimali; iki Farsça beytin yeri; dijital sayfa numaralarının basılı nüshayla karşılaştırılması.
 - **hnahv:** Molla Câmî sayfa numaraları uygulamadaki dijital metinden, basılı nüshayla karşılaştırılmalı; s. 30 “ilk dokuz” fiil; s. 56 «مَا أَنْتَ إِلَّا قَائِمًا»; s. 77 ism-i mef‘ûl misalinde «أَمْسِ»; s. 90 nefy misalinin nehy oluşu; s. 113–114 olumsuzdan sonra «بَلْ»; s. 124 «لَا أَفْعَلُ هَذَا قَطُّ».
 - **nuhbe:** kötü hâfıza tarifinde «كإصابته» / «أن لا يكون غلطه أقل من إصابته»; «أعراض» / «أغراض الدنيا»; İsrâ bahsinde «من جانبه» / «في حياته»; özel isimlerin harekesi; 20. ünitede bulaşma bahsinin kürsüde anlatılışı; dijital sayfa numaralarının basılı nüshayla karşılaştırılması.
+- **sarfmir:** s. 29 «وَسُمَ يَوْسُمُ» damga misalinin aslında «الوسامة» olması ihtimali; mechûlde ötreli «قُلْنَ»; s. 32 hafif nûnda «لِيَبِيعِنْ»; s. 35 “yedi lafız” / “beş lafız”; s. 40 «اُرْخُونَ», s. 43 «وأي»de “mefrûk”, s. 45 «مَجْزِر» ve s. 66 «يَحْيَى» tashihleri; s. 43 «زَأَرَ يَزْئِرُ»; s. 68 Meryem 25'in Hamza okuyuşuyla ve mâzî gibi açıklanması; s. 72 «ذَهَبَ بِهِ» / «ذُهِبَ بِهِ»; Farsça harekelere Farsça bilen biri bakmalı; Radî ve İbn Cinnî sayfa numaraları dijital metinden.

@@ -2,7 +2,7 @@
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sözlük — el-Mihrâb</title><meta name="theme-color" content="#0d3b2e">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 /* Üç ayrı sözlük, üç ayrı karakter: el-Lügat (Arapça), Ferheng (Farsça), Dictionary (İngilizce) */
 *{box-sizing:border-box}
@@ -124,7 +124,7 @@ body.t-en .hrf button{font:700 17px Lora,serif}
 <div class="sr"><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"><button id="git">Ara</button></div></div>
 <main id="m"></main>
 <footer id="kay"></footer>
-<script src="arkok.js?v=2"></script><script src="beyit.js?v=13"></script>
+<script src="arkok.js?v=3"></script><script src="beyit.js?v=13"></script>
 <script>
 var M=document.getElementById('m'),Q=document.getElementById('q'),P=new URLSearchParams(location.search),D=P.get('dil')||'ar',G={},KEYS={},ORN={},HZ={},KOK=null;
 var T={
@@ -144,13 +144,13 @@ var T={
   kay:['<b>Kelime anlamları:</b> el-Mihrâb İngilizce–Türkçe sözlüğü; uygulamadaki ders ve roman sözlüklerinden derlendi.',
    '<b>Örnek cümleler (In context):</b> uygulamadaki sadeleştirilmiş İngilizce romanlar — Baskervillerin Köpeği, Küçük Prens, Robinson Crusoe, Bir Noel Şarkısı, Gulliver, Verne, Ezop.',
    '<b>Telaffuz (🔊):</b> cihazınızın ses motoru.']}};
-if(!T[D])D='ar';var C=T[D],H=/[ً-ْٰـ]/g;
+if(!Object.prototype.hasOwnProperty.call(T,D))D='ar';var C=T[D],H=/[ً-ْٰـ]/g;
 document.body.className='t-'+D;document.title=C.ad+' — '+C.alt;document.getElementById('ad').textContent=C.ad;document.getElementById('altad').textContent=C.alt;document.getElementById('hat').textContent=C.hat;
 try{document.querySelector('meta[name=theme-color]').content=C.renk}catch(e){}
 Q.placeholder=C.ph;Q.dir=D==='en'?'ltr':'auto';
 document.getElementById('kay').innerHTML='<p class="ozet" id="ozet"></p><details><summary>Kaynakça ▾</summary><ol>'+C.kay.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol></details>';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var st={};try{st=JSON.parse(localStorage.getItem('mihrab.roman'))||{}}catch(e){}st.d=st.d||{};st.ok=st.ok||{};
+var st={};try{st=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.roman')))}catch(e){}st.d=st.d||{};st.ok=st.ok||{};
 function sv(){try{localStorage.setItem('mihrab.roman',JSON.stringify(st))}catch(e){}}
 function norm(w,d){if(d==='en'){w=w.toLowerCase().trim().replace(/^['".,!?;:]+|['".,!?;:]+$/g,'');return /'s$/.test(w)?w.slice(0,-2):w}
  w=w.replace(/[«»،.؟!:؛()\-"]/g,'').replace(H,'').trim();if(d==='ar')w=w.replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي');if(d==='fa')w=w.replace(/ي/g,'ی').replace(/ك/g,'ک');return w}
@@ -165,7 +165,7 @@ function hz(w){return w.replace(/[ءؤئ]/g,'ا').replace(/ة/g,'ه').replace(/�
 function J(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()})}
 var HR={};function hw(k){return HR[k]||k}
 function yukle(d){if(KEYS[d])return Promise.resolve();if(d==='ar')J('data/roman/hareke_ar.json?v=1').then(function(h){HR=h;if(M.querySelector('[data-hw]'))[].forEach.call(M.querySelectorAll('[data-hw]'),function(e){e.textContent=hw(e.dataset.hw)})}).catch(function(){});return J('data/roman/sozluk_'+d+'.json?v=12').then(function(g){
- var o={};for(var k in g){var n=norm(k,d);if(!(n in o))o[n]=[k,g[k]]}G[d]=o;KEYS[d]=Object.keys(o).sort();HZ[d]={};for(var n2 in o){var z=hz(n2);if(!HZ[d][z])HZ[d][z]=n2}})}
+ var o=Object.create(null);for(var k in g){var n=norm(k,d);if(!(n in o))o[n]=[k,g[k]]}G[d]=o;KEYS[d]=Object.keys(o).sort();HZ[d]=Object.create(null);for(var n2 in o){var z=hz(n2);if(!HZ[d][z])HZ[d][z]=n2}})}
 function ornAl(){if(ORN[D])return Promise.resolve(ORN[D]);return J('data/roman/ornek_'+D+'.json?v=1').then(function(x){return ORN[D]=x}).catch(function(){return ORN[D]={k:[],s:[],w:{}}})}
 function kokAl(){if(KOK)return Promise.resolve(KOK);return J('data/roman/kok_ar.json?v=2').then(function(k){return KOK=k}).catch(function(){return KOK={}})}
 function kokBul(w){if(!KOK)return null;w=w.replace(/^(وال|بال|فال|كال|لل|ال)/,'');var best=null;
@@ -208,7 +208,7 @@ function kurEk(q,lat){if(D!=='ar')return;Promise.all([kurAl(),kokAl()]).then(fun
   var ilk=M.querySelector('.madde');if(ilk&&!lat)ilk.insertAdjacentHTML('afterend',h);else if(n2)n2.insertAdjacentHTML('afterend',h);else M.insertAdjacentHTML('afterbegin',h)}).catch(function(){})}
 function ara(){var q=Q.value.trim(),d=D,h='';try{history.replaceState(null,'','?dil='+d+(q?'&q='+encodeURIComponent(q):''))}catch(e){}
  if(!q){ev();return}sonEkle(q);
- var o=G[d],bul=[],gor={},lat=d!=='en'&&/^[A-Za-zÇĞİÖŞÜçğıöşüâîû'’ \-]+$/.test(q),n=norm(q,d);
+ var o=G[d],bul=[],gor=Object.create(null),lat=d!=='en'&&/^[A-Za-zÇĞİÖŞÜçğıöşüâîû'’ \-]+$/.test(q),n=norm(q,d);
  function at(k){if(!o[k]&&d!=='en'&&HZ[d]){var z=HZ[d][hz(k)];if(z)k=z}if(!gor[k]&&o[k]){gor[k]=1;bul.push(o[k])}}
  var tam1=0;if(!lat){kokler(n,d).forEach(at);tam1=bul.length;var i=bs(KEYS[d],n);for(var j=i;j<KEYS[d].length&&bul.length<60&&KEYS[d][j].indexOf(n)===0;j++)at(KEYS[d][j])}
  var tam=bul.length;
@@ -223,7 +223,7 @@ function kokListe(r,gor,ekle){var o=G.ar,L=KOK[r].map(function(k){return o[norm(
  var p=M.querySelector('#kokb');if(p){p.nextSibling&&p.nextSibling.remove();p.remove()}
  var n=M.querySelector('.note');if(n&&!M.querySelector('.madde,.r'))n.remove();M.insertAdjacentHTML('beforeend',h)}
 var HRF={ar:'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي',fa:'ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی',en:'a b c d e f g h i j k l m n o p q r s t u v w x y z'};
-function sonAl(){try{return JSON.parse(localStorage.getItem('mihrab.sozlukSon'))||{}}catch(e){return {}}}
+function sonAl(){try{return (function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.sozlukSon')))}catch(e){return {}}}
 function sonEkle(q){var o=sonAl(),L=(o[D]||[]).filter(function(x){return x!==q});L.unshift(q);o[D]=L.slice(0,12);try{localStorage.setItem('mihrab.sozlukSon',JSON.stringify(o))}catch(e){}}
 function gunSayi(){var t=new Date();return t.getFullYear()*372+t.getMonth()*31+t.getDate()}
 function ev(){var d=D,K=KEYS[d],o=G[d],n=Object.keys(st.d).filter(function(k){return k.indexOf(d+'|')===0}).length,sd=gunSayi(),h='';
@@ -264,8 +264,9 @@ document.body.addEventListener('click',function(e){
  var b=e.target.closest('button[data-k]');if(b){var k=b.dataset.k;if(st.d[k])delete st.d[k];else st.d[k]=[b.dataset.w,b.dataset.m,'Sözlük'];sv();b.classList.toggle('on',!!st.d[k]);b.textContent=st.d[k]?'✓':'＋';return}
  var tb=e.target.closest('[data-tum]');if(tb){[].forEach.call(tb.parentNode.querySelectorAll('a[hidden]'),function(a){a.hidden=false});tb.remove();return}
  var kb=e.target.closest('[data-kok]');if(kb){kokAl().then(function(){kokListe(kb.dataset.kok,{},true);var t=document.getElementById('kokb');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});return}
- var hb=e.target.closest('[data-h]');if(hb){harf(hb.dataset.h,+(hb.dataset.l||0)||150);return}
- var qb=e.target.closest('[data-q]');if(qb){Q.value=qb.dataset.q;ara();scrollTo(0,0);return}});
+ var hb=e.target.closest('[data-h]');if(hb){if(!(history.state&&history.state.sz))history.pushState({sz:1},'');harf(hb.dataset.h,+(hb.dataset.l||0)||150);return}
+ var qb=e.target.closest('[data-q]');if(qb){history.pushState({sz:1},'');Q.value=qb.dataset.q;ara();scrollTo(0,0);return}});
+addEventListener('popstate',function(){if(!G[D])return;Q.value=new URLSearchParams(location.search).get('q')||'';ara()});
 var bk=document.getElementById('bk');bk.href=C.geri;bk.textContent='‹ '+C.dil;bk.onclick=function(e){if(document.referrer.indexOf(location.origin)===0&&history.length>1){e.preventDefault();history.back()}};
 Q.value=P.get('q')||'';M.innerHTML='<p class="note">Sözlük yükleniyor…</p>';
 function sonra(f){var go=function(){(window.requestIdleCallback||function(c){setTimeout(c,400)})(function(){setTimeout(f,0)},{timeout:2500})};if(document.readyState==='complete')setTimeout(go,900);else addEventListener('load',function(){setTimeout(go,900)},{once:true})}
@@ -273,4 +274,4 @@ function sonra(f){var go=function(){(window.requestIdleCallback||function(c){set
 function gorunce(id,f){var e=document.getElementById(id);if(!e||!('IntersectionObserver' in window))return sonra(f);var o=new IntersectionObserver(function(L){if(L.some(function(x){return x.isIntersecting})){o.disconnect();sonra(f)}},{rootMargin:'300px'});o.observe(e)}
 yukle(D).then(function(){ara();var e=document.getElementById('ozet');if(e&&KEYS[D])e.innerHTML='<b>'+esc(C.ad)+'</b> · '+fmt(KEYS[D].length)+' kelime · <a href="#" id="ozA">ayrıntı</a>';var oa=document.getElementById('ozA');if(oa)oa.onclick=function(ev){ev.preventDefault();bilgiAc()}}).catch(function(){M.innerHTML='<p class="note">Sözlük yüklenemedi; internet bağlantınızı kontrol edin.</p>'});
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10" defer></script></body></html>

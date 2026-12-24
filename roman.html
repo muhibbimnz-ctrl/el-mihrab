@@ -2,7 +2,7 @@
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Roman okuma — el-Mihrâb</title><meta name="theme-color" content="#3b2a5a">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;600&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;600&family=Lora:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 .hk{font-size:.62em;opacity:.75;margin-inline-start:6px;font-weight:400}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f2e8;color:#2a2620}
@@ -48,7 +48,7 @@ h2{font-size:17px;margin:16px 4px 6px}
 <script>
 var M=document.getElementById('m'),Q=new URLSearchParams(location.search),DIL=Q.get('dil')||'',LIST=[],K=null,CUR=null;
 var AD={ar:'Arapça',fa:'Farsça',en:'İngilizce'},BACK={ar:'diller.html#arapca',fa:'diller.html#farsca',en:'diller.html#ingilizce'};
-var st={};try{st=JSON.parse(localStorage.getItem('mihrab.roman'))||{}}catch(e){}st.d=st.d||{};st.ok=st.ok||{};st.son=st.son||{};
+var st={};try{st=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('mihrab.roman')))}catch(e){}st.d=st.d||{};st.ok=st.ok||{};st.son=st.son||{};
 function sv(){try{localStorage.setItem('mihrab.roman',JSON.stringify(st))}catch(e){}dfn.textContent=Object.keys(st.d).length}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var H=/[ً-ْٰـ]/g;
@@ -140,5 +140,5 @@ dfb.onclick=function(){git('#defter')};function defter(){M.classList.remove('lst
 sv();J('data/roman/liste.json').then(function(l){LIST=l;var id=Q.get('id');if(id&&!location.hash)location.replace('#k='+id);else rota()}).catch(function(){M.innerHTML='<p class="note">Liste yüklenemedi. İnternet bağlantınızı kontrol edin.</p>'});
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e3f9665447b64c6f8d89efca8e6de38f"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="arkok.js?v=2"></script><script src="beyit.js?v=13"></script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script><script src="nasil.js?v=2" data-b="roman"></script></body></html>
+<script src="arkok.js?v=3"></script><script src="beyit.js?v=13"></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10" defer></script><script src="nasil.js?v=2" data-b="roman"></script></body></html>

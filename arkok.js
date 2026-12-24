@@ -5,8 +5,8 @@ var PR=['وال','فال','بال','كال','لل','ال','وب','ول','فب','
 var SF=['تموها','تموه','تما','هما','كما','تم','تن','هم','هن','ها','كم','كن','نا','ني','ون','ين','ات','ان','وا','ه','ك','ي','ت','ن','ة','ا'];
 var OZ={'ابا':'اب','ابي':'اب','ابو':'اب','اخا':'اخ','اخي':'اخ','اخو':'اخ','ذي':'ذو','ذا':'ذو','فا':'فو'};
 function sw(a,b){return a.slice(0,b.length)===b}function ew(a,b){return b.length<=a.length&&a.slice(a.length-b.length)===b}
-function oz(s){return OZ[s.replace(/[أإآ]/g,'ا')]}
-window.arAday=function(n){var out=[],seen={};function add(x){if(x&&x.length>=2&&!seen[x]){seen[x]=1;out.push(x)}}
+function oz(s){s=s.replace(/[أإآ]/g,'ا');return Object.prototype.hasOwnProperty.call(OZ,s)?OZ[s]:undefined}
+window.arAday=function(n){var out=[],seen=Object.create(null);function add(x){if(x&&x.length>=2&&!seen[x]){seen[x]=1;out.push(x)}}
  var bases=[n];PR.forEach(function(p){if(sw(n,p)&&n.length-p.length>=2){var r=n.slice(p.length);bases.push(r);if(sw(r,'ال')&&r.length>4)bases.push(r.slice(2))}});
  bases.forEach(function(b){add(b);if(!sw(b,'ال'))add('ال'+b)});
  var stems=[];bases.forEach(function(b){var t=sw(b,'ال')&&b.length>4?b.slice(2):b;stems.push(t);var lv=[t];

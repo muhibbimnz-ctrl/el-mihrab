@@ -28,7 +28,7 @@ var css=''+
 '.okuma.ok-beyaz{background:#fff!important;color:#14213d!important}'+
 'body.okuma-genis .wrap{max-width:1080px!important}';
 function ekleCss(){if(document.getElementById('okumaAyarCss'))return;var s=document.createElement('style');s.id='okumaAyarCss';s.textContent=css;document.head.appendChild(s)}
-function al(k){try{return JSON.parse(localStorage.getItem('okuma.'+k)||'{}')||{}}catch(e){return{}}}
+function al(k){try{return (function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem('okuma.'+k)))}catch(e){return{}}}
 function yaz(k,v){try{localStorage.setItem('okuma.'+k,JSON.stringify(v))}catch(e){}}
 window.okumaAyar=function(el,anahtar,o){
  if(!el)return;ekleCss();o=o||{};var dil=o.dil||'en',taban=TABAN[dil]||19;

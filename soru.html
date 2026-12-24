@@ -2,8 +2,8 @@
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fetva Sor — el-Mihrâb</title><meta name="theme-color" content="#efe7d6">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=1"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=2"></script>
 <style>
 html,body{height:100%}
 body{display:flex;flex-direction:column;overflow:hidden}
@@ -48,9 +48,9 @@ var MS=null,AD=[],IX=[],MZ=[['maliki','Mâlikî'],['safii','Şâfiî'],['hanbeli
 function nz(s){return String(s||'').toLocaleLowerCase('tr').replace(/[âàá]/g,'a').replace(/[îì]/g,'i').replace(/[ûù]/g,'u').replace(/ç/g,'c').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ü/g,'u').replace(/[’'‘`ʿʾ]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
 var DUR=nz('mi mı mu mü midir mıdır mudur müdür ne nedir neler nasıl niye neden hangi hangisi kaç bir ve veya ile için icin olur olurmu olarak hükmü hukmu var yok ben benim bana beni biz bu şu o de da ki gibi kadar ise ama acaba lazım gerekir gerekiyor yapılır yapmak etmek eder edilir mıdır caiz mi sence hocam diye olan olanın kişi kimse vardır yoktur durumunda zaman ne zaman peki ya eğer şayet iyi tamam hocam efendim lütfen merhaba selam sence bana söyler misin söyle açıkla anlat bilgi istiyorum öğrenmek').split(' ');
 var ES=[['adet','regl','aybasi','period','hayiz','hayz','hayizli'],['lohusa','lohusalik','nifas','dogum'],['istihaze','ozur','akinti'],['yolcu','yolculuk','seyahat','sefer','seferi','misafir'],['kisalt','kasr','kisaltma'],['gusul','boy','cunup','yikanma'],['mesh','meshetmek'],['oruc','oruclu','savm'],['zekat','zekati'],['fitre','fitir','fitra'],['bosanma','bosamak','talak','bosanmak'],['nikah','evlilik','evlenmek','evlenme'],['faiz','riba'],['kurban','kurbanlik','udhiye'],['sehiv','yanilma','unutma','unutarak','unutursa'],['abdest','vudu'],['bozar','bozulur','bozar','bozan','bozmak'],['teravih','terav'],['cenaze','olu','olum','meyyit'],['kaza','kazasi','telafi'],['altin','ziynet','taki','bilezik'],['kuran','mushaf','kurani'],['hasta','hastalik'],['kadin','kadinin','bayan'],['imam','imamlik','imamet'],['namaz','salat','namazi'],['kiraat','okumak','okuma','okuyabilir'],['kan','kanama'],['hamile','gebe'],['emzik','emzikli','emzirme','emziren'],['kahkaha','gulmek'],['necaset','pislik','necis','kirli'],['kopek','kopegin'],['kedi'],['et','eti'],['kesim','kesmek','kesilir','kesilen'],['gun','gunu','gunler','sure','suresi'],['hac','hacca'],['umre'],['ihram','ihramli'],['tavaf'],['kible'],['ezan'],['kamet'],['cuma'],['bayram'],['vitir'],['kunut'],['secde'],['fatiha'],['rukat','rekat','rekati']];
-var EM={};ES.forEach(function(g,i){g.forEach(function(w){EM[nz(w)]=i})});
+var EM=Object.create(null);ES.forEach(function(g,i){g.forEach(function(w){EM[nz(w)]=i})});
 function kok(w){return w.length>5?w.slice(0,5):w}
-function kavram(q){var T=nz(q).split(' ').filter(function(w){return w&&w.length>1&&DUR.indexOf(w)<0}),K=[],gor={};
+function kavram(q){var T=nz(q).split(' ').filter(function(w){return w&&w.length>1&&DUR.indexOf(w)<0}),K=[],gor=Object.create(null);
   T.forEach(function(w){var g=EM[w];if(g==null){for(var k in EM)if(k.length>3&&w.length>3&&(w.indexOf(k)===0||k.indexOf(w)===0)){g=EM[k];break}}
     var v=g!=null?ES[g].map(nz):[w],key=g!=null?'g'+g:w;if(gor[key])return;gor[key]=1;K.push(v.map(kok))});return K}
 function sozler(s){return nz(s).split(' ').filter(Boolean)}
@@ -64,6 +64,7 @@ function ara(q){var K=kavram(q);if(!K.length)return[];var R=[];
 var AV='<span class="av"><svg viewBox="0 0 24 24"><path d="M5 21V11a7 7 0 0 1 14 0v10"/><path d="M9 21v-5a3 3 0 0 1 6 0v5M12 4V2.5M3 21h18"/></svg></span>';
 var ORN=['Kan aldırmak orucu bozar mı?','Yolculukta namaz nasıl kısaltılır?','Çorap üzerine mesh olur mu?','Âdetli kadın Kur’an okuyabilir mi?','Takılan altına zekât düşer mi?','Abdest nasıl alınır?'];
 var SH=LS.get('mihrab.fetva',[]),AI=null,mesgul=false; /* AI: null bilinmiyor, true açık, false kapalı */
+function kopyala(t){try{navigator.clipboard.writeText(t).then(function(){toast('Kopyalandı')},function(){toast('Kopyalanamadı; metni basılı tutup seçin')})}catch(e){toast('Kopyalanamadı; metni basılı tutup seçin')}}
 function kaydet(){if(SH.length>40)SH=SH.slice(-40);LS.set('mihrab.fetva',SH)}
 function md(t){return esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#+\s*/gm,'').split(/\n{2,}/).map(function(p){return '<p>'+p.replace(/\n/g,'<br>')+'</p>'}).join('')}
 function asagi(){var a=$('#akis');a.scrollTop=a.scrollHeight}
@@ -75,8 +76,8 @@ function balon(m,anim){var d=document.createElement('div');d.className='ms '+(m.
   else{d.innerHTML=AV+'<div class="bl"><div class="tx"></div>'+(m.ids?kaynakHTML(m.ids,m.yk):'')+'<div class="ara"><button data-k="1">Kopyala</button><button data-p="1">Paylaş</button></div></div>';
     var tx=d.querySelector('.tx'),h=md(m.t);
     if(anim){var ham=m.t,i=0,adim=Math.max(3,Math.round(ham.length/90));(function yaz(){i=Math.min(ham.length,i+adim);tx.innerHTML=md(ham.slice(0,i));asagi();if(i<ham.length)setTimeout(yaz,16);else tx.innerHTML=h})()}else tx.innerHTML=h;
-    d.querySelector('[data-k]').onclick=function(){try{navigator.clipboard.writeText(m.t);toast('Kopyalandı')}catch(e){}};
-    d.querySelector('[data-p]').onclick=function(){var t=m.t+'\n\n— el-Mihrâb Fetva Asistanı';if(navigator.share)navigator.share({text:t}).catch(function(){});else{try{navigator.clipboard.writeText(t);toast('Kopyalandı')}catch(e){}}}}
+    d.querySelector('[data-k]').onclick=function(){kopyala(m.t)};
+    d.querySelector('[data-p]').onclick=function(){var t=m.t+'\n\n— el-Mihrâb Fetva Asistanı';if(navigator.share)navigator.share({text:t}).catch(function(){});else{kopyala(t)}}}
   $('#akis').appendChild(d);asagi();return d}
 function karsila(){$('#akis').innerHTML='';balon({r:'a',t:'Selâmün aleyküm! Ben el-Mihrâb’ın fetva asistanıyım.\n\nAbdest, namaz, oruç, zekât, hac, kurban, nikâh, alışveriş… aklınıza takılan dinî soruyu yazın. Cevabı **Hanefî mezhebine** göre, diğer mezheplerin görüşü ve delilleriyle birlikte veririm.'});
   var o=document.createElement('div');o.className='oneri';o.id='orn';o.innerHTML=ORN.map(function(x){return '<button>'+esc(x)+'</button>'}).join('');$('#akis').appendChild(o);
@@ -104,7 +105,7 @@ function sor(q){q=String(q||'').trim();if(!q||mesgul)return;if(!MS){toast('Mesel
   if(AI===false||navigator.onLine===false)return yerel();
   var ctl=new AbortController(),zm=setTimeout(function(){ctl.abort()},25000);
   fetch('/api/fetva',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({soru:q,ids:ids,gecmis:SH.slice(-6,-1).map(function(x){return{r:x.r,t:x.t}})}),signal:ctl.signal})
-   .then(function(r){clearTimeout(zm);if(r.status===503||r.status===404||r.status===405){AI=false;durum();throw 0}if(!r.ok)throw 0;return r.json()})
+   .then(function(r){clearTimeout(zm);if(r.status===503||r.status===404||r.status===405){AI=false;durum();throw 0}if(r.status===429)toast('Çok soru geldi; bu cevap telefonundaki bilgilerden hazırlandı');if(!r.ok)throw 0;return r.json()})
    .then(function(j){if(!j||!j.cevap)throw 0;AI=true;durum();bitir({t:j.cevap,ids:ids})})
    .catch(function(){clearTimeout(zm);yerel()})}
 var T=$('#q');T.oninput=function(){T.style.height='auto';T.style.height=Math.min(130,T.scrollHeight)+'px';$('#gn').disabled=mesgul||!T.value.trim()};

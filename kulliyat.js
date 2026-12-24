@@ -26,8 +26,9 @@ function ref(n){ /* doğrusal kelime no → [s, a, w] (1 tabanlı) */
 const LEMS = () => KK.lemmas();
 const toAr = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);
 
+const coz = x => (window.mihrabCoz || decodeURIComponent)(x);
 KL.route = (p1, p2, p3, p4) => {
-  if(p1 === 'sozluk') return p2 === 'k' ? kok(decodeURIComponent(p3 || '')) : p2 === 'l' ? lemmaSayfa(+p3, +p4 || 1) : sozluk(p2 ? decodeURIComponent(p2) : '');
+  if(p1 === 'sozluk') return p2 === 'k' ? kok(coz(p3 || '')) : p2 === 'l' ? lemmaSayfa(+p3, +p4 || 1) : sozluk(p2 ? coz(p2) : '');
   if(p1 === 'ara') return ara(+p2 || 1);
   if(p1 === 'kavram') return p2 ? kavram(p2) : kavramListe();
   if(p1 === 'irab') return cizelge(+p2 || 1, +p3 || 1);

@@ -131,9 +131,9 @@ function pdfler(){return pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=6',{ca
 function pdfBul(id){return pdfler().then(function(K){var P=K[id];if(P&&P.r)P=K[P.r];if(!P||!P.c)throw 0;return P})}
 var APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
 function pdfUrl(P,c){return P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1]}
-function okuyucu(){if(window.Kitaplik&&Kitaplik.acCanli)return Promise.resolve();return okP||(okP=new Promise(function(ok,no){var s=D.createElement('script');s.src='kitaplik.js?v=8';s.onload=function(){ok()};s.onerror=function(){okP=null;s.remove();no()};D.head.appendChild(s)}))}
+function okuyucu(){if(window.Kitaplik&&Kitaplik.acCanli)return Promise.resolve();return okP||(okP=new Promise(function(ok,no){var s=D.createElement('script');s.src='kitaplik.js?v=10';s.onload=function(){ok()};s.onerror=function(){okP=null;s.remove();no()};D.head.appendChild(s)}))}
 function hazirla(){pdfler().catch(function(){});okuyucu().catch(function(){})}
-function defter(il){return function(x){var a='ihtisas.defter.v1',d={};try{d=JSON.parse(localStorage.getItem(a))||{}}catch(y){}(d[il]=d[il]||[]).push({t:new Date().toISOString().slice(0,10),k:x.k,s:x.s,n:x.n});try{localStorage.setItem(a,JSON.stringify(d))}catch(y){}}}
+function defter(il){return function(x){var a='ihtisas.defter.v1',d={};try{d=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(a)))}catch(y){}(d[il]=d[il]||[]).push({t:new Date().toISOString().slice(0,10),k:x.k,s:x.s,n:x.n});try{localStorage.setItem(a,JSON.stringify(d))}catch(y){}}}
 
 /* Açılan pencereler (tam liste, kitap penceresi) geçmişe birer adım ekler; geri tuşu en üsttekini kapatır. Okuyucu kendi adımını kendisi yönetir. */
 function ac(el){if(!yigin.length)ac.ov=D.body.style.overflow;yigin.push(el);el._od=D.activeElement;D.body.appendChild(el);D.body.style.overflow='hidden';history.pushState({mkr:yigin.length},'')}
@@ -155,8 +155,8 @@ function pencere(b,tur){hazirla();var o=D.createElement('div');o.className='mkr 
  function hata(){dg.innerHTML='<p class="n">Kitap şu an açılamadı. İnternet bağlantını kontrol et.</p><div class="d"><button class="o">Tekrar dene</button></div>';dg.querySelector('button').onclick=function(){hazirla();yukle()}}
  yukle()}
 
-var SK='mihrab.rafSon';function sonlar(tur){try{return(JSON.parse(localStorage.getItem(SK))||{})[tur]||[]}catch(x){return[]}}
-function sonEkle(tur,k){try{var d=JSON.parse(localStorage.getItem(SK))||{},L=(d[tur]||[]).filter(function(x){return x!==k});L.unshift(k);d[tur]=L.slice(0,3);localStorage.setItem(SK,JSON.stringify(d))}catch(x){}}
+var SK='mihrab.rafSon';function sonlar(tur){try{return((function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(SK))))[tur]||[]}catch(x){return[]}}
+function sonEkle(tur,k){try{var d=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(SK))),L=(d[tur]||[]).filter(function(x){return x!==k});L.unshift(k);d[tur]=L.slice(0,3);localStorage.setItem(SK,JSON.stringify(d))}catch(x){}}
 function bul(tur,k){var z=null;gez(tur,function(a,g,c){g[1].forEach(function(b){if(b[0]===k)z=[b,c]})});return z}
 function gez(tur,f){var r=0;V[tur].forEach(function(a){a[1].forEach(function(g){f(a,g,RENK[r++%RENK.length])})})}
 function bagla(kok,tur){kok.addEventListener('click',function(v){var d=v.target.closest('[data-k]');if(!d)return;gez(tur,function(a,g){g[1].forEach(function(b){if(b[0]===d.dataset.k)pencere(b,tur)})})})}

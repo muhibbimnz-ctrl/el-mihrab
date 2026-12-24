@@ -10,19 +10,15 @@ async function izinler(env, url) {
   for (const v of Object.values(j.k || {})) if (v.k === 'ia') v.c.forEach(c => { const id = c[3] || v.ia, s = m.get(id) || new Set(); s.add(c[1]); m.set(id, s); });
   IZIN = m; IZIN_Z = Date.now(); return m;
 }
-const BAS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'content-length, content-range, accept-ranges, x-kaynak, x-hata' };
+const BAS = { 'access-control-expose-headers': 'content-length, content-range, accept-ranges, x-kaynak, x-hata' };
 const hata = (d, m) => new Response(JSON.stringify({ hata: m }), { status: d, headers: { ...BAS, 'content-type': 'application/json', 'cache-control': 'no-store' } });
-
-export async function onRequestOptions() {
-  return new Response(null, { headers: { ...BAS, 'access-control-allow-methods': 'GET, OPTIONS', 'access-control-allow-headers': 'range', 'access-control-max-age': '86400' } });
-}
 
 const SUNUCU = new Map();
 const saklaH = (l) => { const h = { 'content-type': 'application/pdf', 'cache-control': 'public, max-age=2592000' }; if (l) h['content-length'] = l; return h; };
 async function adres(ia, yol) {
   let s = SUNUCU.get(ia);
   if (!s || Date.now() - s.z > 864e5) {
-    try { const m = await (await fetch('https://archive.org/metadata/' + ia, { cf: { cacheTtl: 86400, cacheEverything: true } })).json();
+    try { const m = await (await fetch('https://archive.org/metadata/' + ia, { signal: AbortSignal.timeout(10000), cf: { cacheTtl: 86400, cacheEverything: true } })).json();
       if (m && m.d1 && m.dir) { s = { u: 'https://' + m.d1 + m.dir + '/', z: Date.now() }; SUNUCU.set(ia, s); } } catch (e) {}
   }
   return s ? s.u + yol : 'https://archive.org/download/' + ia + '/' + yol;
@@ -51,7 +47,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
     const hd = { 'user-agent': 'el-Mihrab/1.0 (+https://el-mihrab.com)' };
     if (rg) hd.range = rg;
     const r = await fetch(kaynak, { redirect: 'follow', headers: hd });
-    if (!r.ok) return hata(502, 'kaynak ' + r.status);
+    if (!r.ok) { console.log('pdf kaynak', r.status, ia); return hata(502, 'kaynak'); }
     if (rg && ctx && ctx.waitUntil) ctx.waitUntil(fetch(kaynak, { redirect: 'follow', headers: { 'user-agent': hd['user-agent'] } }).then(t => t.ok ? onb.put(anahtar, new Response(t.body, { headers: saklaH(t.headers.get('content-length')) })) : null).catch(() => {}));
     else if (!rg && ctx && ctx.waitUntil) { const [a, b] = r.body.tee(); ctx.waitUntil(onb.put(anahtar, new Response(b, { headers: saklaH(r.headers.get('content-length')) })).catch(() => {})); return cevap(new Response(a, { status: 200, headers: r.headers })); }
     return cevap(r);

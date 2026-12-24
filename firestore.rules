@@ -18,11 +18,20 @@ service cloud.firestore {
       return uye() && (!('paketler' in d) || d.paketler.hasAny([p, 'max']));
     }
 
+    // Alanlar hesap.js'in yazdıklarıyla aynıdır. Güncellemede yalnız değişen alanlara bakılır: eski belgede fazladan alan varsa eşitleme kırılmaz.
+    function hesapAlan() { return ['veri', 'ad', 'eposta', 'foto', 'sonGiris', 'cihaz', 'kayitTarihi'] }
+    function metin(d, k, ust) { return !(k in d) || (d[k] is string && d[k].size() <= ust) }
+    function hesapKaydi(d) {
+      return d.veri is string && d.veri.size() < 1000000
+        && metin(d, 'ad', 300) && metin(d, 'eposta', 320) && metin(d, 'foto', 2048) && metin(d, 'cihaz', 200)
+        && (!('sonGiris' in d) || d.sonGiris is timestamp) && (!('kayitTarihi' in d) || d.kayitTarihi is timestamp);
+    }
     match /kullanicilar/{uid} {
       allow read, delete: if request.auth != null && request.auth.uid == uid;
-      allow create, update: if request.auth != null && request.auth.uid == uid
-                            && request.resource.data.veri is string
-                            && request.resource.data.veri.size() < 1000000;
+      allow create: if request.auth != null && request.auth.uid == uid && hesapKaydi(request.resource.data)
+        && request.resource.data.keys().hasOnly(hesapAlan());
+      allow update: if request.auth != null && request.auth.uid == uid && hesapKaydi(request.resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(hesapAlan());
     }
     match /uyeler/{e} {
       allow read: if (girisli() && eposta() == e) || yonetici();
@@ -44,40 +53,21 @@ service cloud.firestore {
       allow read: if girisli() && eposta() == e;
       allow write: if false;
     }
-    // Yarışma: takma ad + puan herkese açık; her kullanıcı yalnız kendi kaydını yazar. Yönetici uygunsuz kaydı silebilir.
-    // Panolar: puan (genel), kur (Kur'an), kit (kitap), dil, med (Medrese), iht (İhtisas), kad (Kadem · YDS).
-    // Hafta: hf<k><W>, ay: ay<k><M> (k: genel için boş, q t d m i k). W: Türkiye saatiyle pazartesi başlayan hafta numarası, M: yıl*100+ay.
-    function haftaK() { return string(int((request.time.toMillis() + 10800000 - 345600000) / 604800000)) }
-    function ayK() { let t = request.time + duration.value(3, 'h'); return string(t.year() * 100 + t.month()) }
-    function sayiAlan(d, k, ust) { return d[k] is int && d[k] >= 0 && d[k] <= ust }
-    function donemAlan(d, on, s) {
-      return sayiAlan(d, on + s, d.puan) && sayiAlan(d, on + 'q' + s, d[on + s]) && sayiAlan(d, on + 't' + s, d[on + s])
-        && sayiAlan(d, on + 'd' + s, d[on + s]) && sayiAlan(d, on + 'm' + s, d[on + s])
-        && sayiAlan(d, on + 'i' + s, d[on + s]) && sayiAlan(d, on + 'k' + s, d[on + s]);
-    }
-    function yarismaKaydi(d) {
-      let h = haftaK(); let a = ayK();
-      return d.keys().hasOnly(['ad', 'guncel', 'unite', 'kadem', 'gun', 'puan', 'kur', 'kit', 'dil', 'med', 'iht', 'kad',
-                               'hf' + h, 'hfq' + h, 'hft' + h, 'hfd' + h, 'hfm' + h, 'hfi' + h, 'hfk' + h,
-                               'ay' + a, 'ayq' + a, 'ayt' + a, 'ayd' + a, 'aym' + a, 'ayi' + a, 'ayk' + a])
-        && d.ad is string && d.ad.size() >= 2 && d.ad.size() <= 20
-        && sayiAlan(d, 'puan', 3000000)
-        && sayiAlan(d, 'kur', d.puan) && sayiAlan(d, 'kit', d.puan) && sayiAlan(d, 'dil', d.puan)
-        && sayiAlan(d, 'med', d.puan) && sayiAlan(d, 'iht', d.puan) && sayiAlan(d, 'kad', d.puan)
-        && sayiAlan(d, 'unite', 100000) && sayiAlan(d, 'kadem', 100000) && sayiAlan(d, 'gun', 100000)
-        && donemAlan(d, 'hf', h) && donemAlan(d, 'ay', a)
-        && d.guncel == request.time;
-    }
+    // Yarışma BAKIMDA (24 Aralık 2026): puanı telefon gönderdiği için kodla istenen puan yazılabiliyordu. Yazma kapalıdır;
+    // puanı sunucu hesaplayana kadar AÇILMAZ. Tablo görünür, herkes kendi kaydını silebilir, yönetici her kaydı silebilir.
     match /siralama/{uid} {
       allow read: if true;
       allow delete: if (request.auth != null && request.auth.uid == uid) || yonetici();
-      allow create, update: if request.auth != null && request.auth.uid == uid && yarismaKaydi(request.resource.data)
-        && (resource == null || request.resource.data.puan - resource.data.puan <= 5000);
+      allow create, update: if false;
     }
-    // Uygunsuz ad bildirimleri: giriş yapan bildirir, yalnız yönetici okur
+    // Uygunsuz ad bildirimleri: kimlik <bildiren>_<hedef>; bir kişi bir kaydı bir kez bildirir, ad tablodakiyle aynı olmalıdır. Yalnız yönetici okur.
     match /bildirimler/{id} {
-      allow create: if request.auth != null && request.resource.data.bildiren == request.auth.uid
-        && request.resource.data.keys().hasOnly(['hedef', 'ad', 'bildiren', 'zaman']) && request.resource.data.zaman == request.time;
+      allow create: if request.auth != null && request.resource.data.keys().hasOnly(['hedef', 'ad', 'bildiren', 'zaman'])
+        && request.resource.data.bildiren == request.auth.uid && request.resource.data.zaman == request.time
+        && request.resource.data.hedef is string && request.resource.data.hedef.size() <= 128
+        && id == request.auth.uid + '_' + request.resource.data.hedef
+        && request.resource.data.ad is string && request.resource.data.ad.size() <= 40
+        && get(/databases/$(database)/documents/siralama/$(request.resource.data.hedef)).data.ad == request.resource.data.ad;
       allow read, delete: if yonetici();
     }
     match /{document=**} { allow read, write: if false; }

@@ -43,7 +43,9 @@ final class VakitVeri {
         for (String p : s.split(",")) {
             if (!p.matches("\\d{32}")) continue;
             JSONArray a = new JSONArray();
-            for (int i = 0; i < 6; i++) { String h = p.substring(8 + i * 4, 12 + i * 4); a.put(h.substring(0, 2) + ":" + h.substring(2)); }
+            boolean gecerli = true;
+            for (int i = 0; i < 6; i++) { String h = p.substring(8 + i * 4, 12 + i * 4); if (!h.matches("([01]\\d|2[0-3])[0-5]\\d")) gecerli = false; a.put(h.substring(0, 2) + ":" + h.substring(2)); }
+            if (!gecerli) continue;
             try { g.put(p.substring(0, 8), a); n++; } catch (Exception ignored) { }
         }
         kaydet(c, g);
@@ -79,7 +81,7 @@ final class VakitVeri {
                     String l; while ((l = r.readLine()) != null) sb.append(l);
                 }
                 JSONArray J = new JSONArray(sb.toString());
-                JSONObject g = gunler(c);
+                JSONObject g = new JSONObject(); /* bağlantıyla gelmiş vakitler kalmasın: yalnız kaynaktan inen günler */
                 int n = 0;
                 for (int i = 0; i < J.length(); i++) {
                     JSONObject o = J.getJSONObject(i);

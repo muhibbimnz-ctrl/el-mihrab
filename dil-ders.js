@@ -7,7 +7,7 @@
 (function(){
 'use strict';
 var AK='dil.ayar',HIZ=[[0.75,'Yavaş'],[1,'Orta'],[1.25,'Hızlı']],TEMA=[['','Otomatik'],['beyaz','Beyaz'],['sepya','Sepya (kâğıt)'],['gece','Gece']];
-function J(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v)||d:d}catch(e){return d}}
+function J(k,d){try{var v=localStorage.getItem(k);return v?(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d):d}catch(e){return d}}
 function Y(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var A=J(AK,{});if([0.75,1,1.25].indexOf(+A.hz)<0)A.hz=1;A.yz=+A.yz||1;if(A.yz<0.8||A.yz>1.5)A.yz=1;if(['beyaz','sepya','gece'].indexOf(A.tm)<0)A.tm='';
 var de=document.documentElement;

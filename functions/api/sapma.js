@@ -3,12 +3,12 @@
    NOAA'nın WMM-2025 modelinden alınır ve kıble pusulasında düzeltilir. Cevap 30 gün önbellekte tutulur. */
 export async function onRequestGet({ request }) {
   const u = new URL(request.url), lat = +u.searchParams.get('lat'), lng = +u.searchParams.get('lng');
-  const h = { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' };
+  const h = { 'Content-Type': 'application/json; charset=utf-8' };
   if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 90 || Math.abs(lng) > 180) return new Response('{"hata":"konum"}', { status: 400, headers: h });
   const d = new Date(), la = lat.toFixed(1), lo = lng.toFixed(1);
   const url = `https://www.ngdc.noaa.gov/geomag-web/calculators/calculateDeclination?lat1=${la}&lon1=${lo}&key=zNEw7&resultFormat=json&startYear=${d.getUTCFullYear()}&startMonth=${d.getUTCMonth() + 1}&startDay=1`;
   try {
-    const r = await fetch(url, { cf: { cacheTtl: 2592000, cacheEverything: true } });
+    const r = await fetch(url, { signal: AbortSignal.timeout(10000), cf: { cacheTtl: 2592000, cacheEverything: true } });
     if (!r.ok) throw new Error('noaa ' + r.status);
     const j = await r.json(), x = j && j.result && j.result[0];
     const s = x && +x.declination;

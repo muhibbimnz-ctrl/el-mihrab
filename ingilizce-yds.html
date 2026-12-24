@@ -72,7 +72,7 @@ var TIP={kelime:['Kelime bilgisi','Cümlede boşluğa uygun sözcük'],gramer:['
 var SIRA=Object.keys(TIP);
 function $(s){return document.querySelector(s)}function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
 function faMi(s){return false}
 var ROMA_={I:1,II:1,III:1,IV:1,V:1};
 function kelimele(h){return h.split(/(<[^>]+>|&[#a-z0-9]+;)/i).map(function(p){if(!p||p.charAt(0)==='<'||p.charAt(0)==='&')return p;return p.replace(/[A-Za-z][A-Za-z'’-]*[A-Za-z]|[A-Za-z]/g,function(w){return ROMA_[w]?w:'<span class="w">'+w+'</span>'})}).join('')}
@@ -188,4 +188,4 @@ function yol(){var h=location.hash.replace(/^#\/?/,'').split('/');clearInterval(
 addEventListener('hashchange',yol);yol();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});
 </script>
-<script src="yarisma.js?v=3" defer></script></body></html>
+<script src="yarisma.js?v=5" defer></script></body></html>

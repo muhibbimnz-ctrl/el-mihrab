@@ -35,7 +35,7 @@ async function imza(url) {
 async function jeton() {
   if (JETON && JETON.son > Date.now() / 1000 + 180) return JETON;
   const url = 'https://dev.microsofttranslator.com/apps/endpoint?api-version=1.0';
-  const r = await fetch(url, { method: 'POST', headers: {
+  const r = await fetch(url, { method: 'POST', signal: AbortSignal.timeout(8000), headers: {
     'Accept-Language': 'en-US', 'X-ClientVersion': '4.0.530a 5fe1dc6c', 'X-UserId': '0f04d16a175c411e',
     'X-HomeGeographicRegion': 'en-US', 'X-ClientTraceId': uuid(), 'X-MT-Signature': await imza(url),
     'User-Agent': UA, 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '0' } });
@@ -47,7 +47,7 @@ async function jeton() {
 }
 async function yol1(metin, ses) {
   const j = await jeton();
-  const r = await fetch(`https://${j.r}.tts.speech.microsoft.com/cognitiveservices/v1`, { method: 'POST', headers: {
+  const r = await fetch(`https://${j.r}.tts.speech.microsoft.com/cognitiveservices/v1`, { method: 'POST', signal: AbortSignal.timeout(20000), headers: {
     Authorization: j.t, 'Content-Type': 'application/ssml+xml', 'User-Agent': UA, 'X-Microsoft-OutputFormat': BICIM }, body: ssml(metin, ses) });
   if (!r.ok) { if (r.status === 401) JETON = null; throw new Error('tts ' + r.status); }
   const b = await r.arrayBuffer();
@@ -111,7 +111,7 @@ export async function onRequestGet({ request, waitUntil }) {
   let ses_ = null;
   for (const yol of [yol1, yol2]) { try { ses_ = await yol(metin, ses); break; } catch (e) { console.log('ses', yol.name, String(e)); } }
   if (!ses_) return hata('uretilemedi', 502);
-  const cevap = new Response(ses_, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'public, max-age=31536000, immutable', 'Access-Control-Allow-Origin': '*' } });
+  const cevap = new Response(ses_, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'public, max-age=31536000, immutable' } });
   waitUntil(onb.put(anahtar, cevap.clone()));
   return cevap;
 }

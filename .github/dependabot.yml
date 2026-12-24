@@ -1,0 +1,8 @@
+# GitHub Action'larının sabitlendiği commit özetlerini ayda bir günceller (öneri olarak PR açar, kendisi birleştirmez)
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups: { hepsi: { patterns: ['*'] } }
+    ignore: [{ dependency-name: '*', update-types: ['version-update:semver-major'] }]
