@@ -19,10 +19,11 @@ function Y(k, v) { try { LS.setItem(k, JSON.stringify(v)) } catch (e) {} }
 function ozet(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) } return (h >>> 0).toString(36) + ':' + s.length }
 
 /* Yerel değişiklikleri işaretle: her anahtarın son değiştiği an (hesap.zaman) */
+var OZET = Object.create(null);                          // değişmeyen kayıt yeniden özetlenmez
 function yerel() {
   var son = J('hesap.son', {}), z = J('hesap.zaman', {}), o = {}, now = Date.now(), k, i;
-  for (i = 0; i < LS.length; i++) { k = LS.key(i); if (k && !HARIC.test(k) && !(k === 'mihrab.loc' && /"vars":1/.test(LS.getItem(k)))) o[k] = LS.getItem(k) }   // varsayılan İstanbul, hesaptaki gerçek konumu ezmesin
-  for (k in o) { var h = ozet(o[k]); if (son[k] !== h) { son[k] = h; z[k] = now } }
+  for (i = 0; i < LS.length; i++) { k = LS.key(i); if (!k || HARIC.test(k)) continue; var v = LS.getItem(k); if (v != null && !(k === 'mihrab.loc' && /"vars":1/.test(v))) o[k] = v }   // varsayılan İstanbul, hesaptaki gerçek konumu ezmesin
+  for (k in o) { var m = OZET[k], h = m && m.v === o[k] ? m.h : ozet(o[k]); OZET[k] = { v: o[k], h: h }; if (son[k] !== h) { son[k] = h; z[k] = now } }
   for (k in son) if (!(k in o)) { delete son[k]; z[k] = now }          // silinen anahtar: silinme anı tutulur
   Y('hesap.son', son); Y('hesap.zaman', z);
   return { o: o, z: z };
@@ -233,7 +234,11 @@ function kur() {
   }).catch(function (x) { console.warn('Hesap yüklenemedi', x) }) });
   /* Değişiklik olunca: sayfadan çıkarken ve en geç 2 dakikada bir eşitle */
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && U) esitle('cikis-sayfa') });
-  setInterval(function () { if (U && document.visibilityState === 'visible') { var L = yerel(), d = false; for (var k in L.z) if ((L.z[k] || 0) > sonEsit) { d = true; break } if (d) esitle('aralik') } }, 120000);
+  /* Parmak ekrandayken ya da kaydırma sürerken eşitlenmez; son dokunuştan 2 sn sonra, telefon boşta kalınca çalışır */
+  var sonDokunus = 0; ['pointerdown', 'touchmove', 'scroll', 'keydown'].forEach(function (x) { addEventListener(x, function () { sonDokunus = Date.now() }, { passive: true, capture: true }) });
+  function bosta(f, n) { var bek = function () { if (Date.now() - sonDokunus < 2000 && (n = (n || 0) + 1) < 30) return setTimeout(bek, 2000); f() };
+    if (window.requestIdleCallback) requestIdleCallback(bek, { timeout: 5000 }); else setTimeout(bek, 300) }
+  setInterval(function () { bosta(function () { if (U && document.visibilityState === 'visible') { var L = yerel(), d = false; for (var k in L.z) if ((L.z[k] || 0) > sonEsit) { d = true; break } if (d) esitle('aralik') } }) }, 120000);
 }
 /* Kadem üyeliği için: Firebase'e erişim ve oturum değişikliği bildirimi (kadem.html, yonetim.html) */
 var dinleyen = [];

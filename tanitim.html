@@ -17,7 +17,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script src="kalkan.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{--bg:#f7f1e3;--kart:#fffaf0;--yazi:#2b2418;--soluk:#6d6250;--yesil:#1f5f4f;--yesil2:#2f7a63;--altin:#a8823a;--cizgi:#e6dcc5}
 @media (prefers-color-scheme:dark){:root{--bg:#15130f;--kart:#1f1c16;--yazi:#efe7d6;--soluk:#a99f8b;--yesil:#3f9c80;--yesil2:#55b394;--altin:#d0a95a;--cizgi:#332e25}}
@@ -163,5 +163,5 @@ footer a{color:var(--soluk)}
 /* Uygulamaya geçen kişi bir daha tanıtım sayfasına yönlendirilmez */
 document.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('mihrab.tanitim','1')}catch(e){}})});
 </script>
-<script src="indir.js?v=1" defer></script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=9" defer></script></body>
+<script src="indir.js?v=1" defer></script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10" defer></script></body>
 </html>

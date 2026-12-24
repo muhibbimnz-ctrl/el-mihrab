@@ -20,7 +20,23 @@
     }catch(x){}
   }
 
-  /* 1) Zaman aşımı olan fetch */
+  /* 1) Zaman aşımı olan fetch. Cevap başladıktan sonra da izlenir: 25 sn boyunca hiç veri gelmezse bırakılır (toplam süre sınırsız,
+        yavaş ama ilerleyen büyük dosya kesilmez). */
+  function govde(r,c){
+    try{
+      if(!r||!r.body||!r.body.getReader)return r;
+      var oku=function(){
+        var o,L=[],n=0;try{o=r.body.getReader()}catch(e){return Promise.reject(e)}
+        return new Promise(function(tamam,red){
+          var t,kur=function(){clearTimeout(t);t=setTimeout(function(){try{c.abort()}catch(e){}red(new Error('zaman aşımı'))},25000)};
+          (function sira(){kur();o.read().then(function(x){if(x.done){clearTimeout(t);return tamam({L:L,n:n})}L.push(x.value);n+=x.value.length;sira()},function(e){clearTimeout(t);red(e)})})()})};
+      var bir=function(x){if(x.L.length===1&&x.L[0].byteLength===x.L[0].buffer.byteLength)return x.L[0];var u=new Uint8Array(x.n),i=0;x.L.forEach(function(p){u.set(p,i);i+=p.length});return u};
+      var metin=function(){return oku().then(function(x){return new TextDecoder().decode(bir(x))})};
+      r.text=metin;r.json=function(){return metin().then(JSON.parse)};
+      r.arrayBuffer=function(){return oku().then(function(x){return bir(x).buffer})};
+      r.blob=function(){var tur=r.headers.get('content-type')||'';return oku().then(function(x){return new Blob(x.L,{type:tur})})};
+    }catch(e){}
+    return r}
   try{
     var F=W.fetch;
     if(F&&typeof AbortController==='function'){
@@ -29,7 +45,7 @@
         if(o.signal)return F.call(this,u,o);
         var c=new AbortController(),t=setTimeout(function(){try{c.abort()}catch(e){}},25000);
         var o2={};for(var p in o)o2[p]=o[p];o2.signal=c.signal;
-        return F.call(this,u,o2).then(function(r){clearTimeout(t);return r},function(e){clearTimeout(t);throw e});
+        return F.call(this,u,o2).then(function(r){clearTimeout(t);return govde(r,c)},function(e){clearTimeout(t);throw e});
       };
     }
   }catch(e){}

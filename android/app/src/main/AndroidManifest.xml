@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
-    <application android:label="@string/appName" android:icon="@mipmap/ic_launcher" android:allowBackup="true"
+    <application android:label="@string/appName" android:icon="@mipmap/ic_launcher" android:allowBackup="false"
         android:supportsRtl="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
         <meta-data android:name="asset_statements" android:resource="@string/assetStatements" />
         <activity android:name="com.google.androidbrowserhelper.trusted.LauncherActivity"

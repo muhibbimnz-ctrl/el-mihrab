@@ -32,7 +32,7 @@ public class VakitAyarActivity extends Activity {
             e.putString("ilce", ilce);
         }
         String ad = u.getQueryParameter("ad");
-        if (ad != null) e.putString("ad", ad.length() > 60 ? ad.substring(0, 60) : ad);
+        if (ad != null) e.putString("ad", ad.replaceAll("[^\\p{L}\\p{N} .,()'’/-]", "").replaceAll("(?s)^(.{60}).*", "$1"));
         e.commit();
         VakitVeri.ekleSikisik(this, u.getQueryParameter("g"));
         if (!ac) {
@@ -60,8 +60,8 @@ public class VakitAyarActivity extends Activity {
     private void devam() {
         VakitBildirim.guncelle(this);
         final android.content.Context ac = getApplicationContext();
-        if (VakitBildirim.tazelenmeli(ac) || VakitVeri.kalanGun(ac) < 20)
-            new Thread(() -> { if (VakitVeri.indir(ac)) VakitBildirim.guncelle(ac); }).start();
+        /* Bağlantıyı herhangi bir site de açabilir: gelen vakitler yalnız ilk gösterim içindir, hemen resmî kaynaktan yenilenir */
+        new Thread(() -> { if (VakitVeri.indir(ac)) VakitBildirim.guncelle(ac); }).start();
         Toast.makeText(this, "Vakitler bildirim panelinde", Toast.LENGTH_SHORT).show();
         /* Vakit tam dakikasında yenilensin diye bir kez “Alarm ve hatırlatıcılar” izni istenir (Android 12+) */
         SharedPreferences p = VakitVeri.sp(this);
