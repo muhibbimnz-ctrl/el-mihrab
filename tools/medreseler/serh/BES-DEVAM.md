@@ -3,7 +3,7 @@ Biten ünite burada işaretlenir; işaretsiz olan bitmemiştir.
 
 | Kitap | Metin (kaynak) | Yazılan üniteler | Baştan sona okundu | Kayıt, PDF, ekran denemesi |
 |---|---|---|---|---|
-| penc | tamam (s. 2–71 gözle okundu) | 1–9 | hayır | hayır |
+| penc | tamam (s. 2–71 gözle okundu) | 1–12 | hayır | hayır |
 | tmantik | tamam (Büşrâ baskısı; 1920 baskısına ulaşılamadı) | 1–21 / 28 | hayır | hayır |
 | siga | – | – | hayır | hayır |
 | hnahv | – | – | hayır | hayır |
