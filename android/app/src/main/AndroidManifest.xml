@@ -9,7 +9,7 @@
         <meta-data android:name="asset_statements" android:resource="@string/assetStatements" />
         <activity android:name="com.google.androidbrowserhelper.trusted.LauncherActivity"
             android:label="@string/appName" android:exported="true">
-            <meta-data android:name="android.support.customtabs.trusted.DEFAULT_URL" android:value="https://muhibbimnz-ctrl.github.io/el-mihrab/" />
+            <meta-data android:name="android.support.customtabs.trusted.DEFAULT_URL" android:value="https://el-mihrab.com/" />
             <meta-data android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR" android:resource="@color/durum" />
             <meta-data android:name="android.support.customtabs.trusted.NAVIGATION_BAR_COLOR" android:resource="@color/paper" />
             <meta-data android:name="android.support.customtabs.trusted.SPLASH_IMAGE_DRAWABLE" android:resource="@drawable/splash" />
@@ -29,7 +29,7 @@
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-                <data android:scheme="https" android:host="muhibbimnz-ctrl.github.io" android:pathPrefix="/el-mihrab/" />
+                <data android:scheme="https" android:host="el-mihrab.com" />
             </intent-filter>
         </activity>
         <activity android:name="com.google.androidbrowserhelper.trusted.FocusActivity" />

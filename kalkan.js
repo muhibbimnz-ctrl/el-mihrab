@@ -20,7 +20,13 @@
     }catch(x){}
   }
 
-  /* 0) Android uygulaması siteyi github.io'dan açar; orada sunucu işlevi yoktur. Fetva, ses, kıble ve vakit istekleri asıl siteye gider.
+  /* 14) Android uygulaması artık el-mihrab.com'u açar. Uygulamadan ilk açılışta, eski adresteki (github.io) ilerleme bir kez buraya taşınır (tasi.html).
+         İnternet yoksa beklemez, sonraki açılışta yeniden dener. */
+  try{if(location.hostname==='el-mihrab.com'&&document.referrer.indexOf('android-app://app.elmihrab.quran')===0&&navigator.onLine!==false&&
+      !W.localStorage.getItem('mihrab.tasindi')&&!W.sessionStorage.getItem('mihrab.tasiAtla')&&!/^\/tasi/.test(location.pathname)){
+    W.sessionStorage.setItem('mihrab.uyg','1');W.localStorage.setItem('mihrab.twa','1');W.sessionStorage.setItem('mihrab.tasiDon',location.pathname+location.search+location.hash);location.replace('/tasi.html')}}catch(e){}
+
+  /* 0) Android uygulamasının eski sürümü siteyi github.io'dan açar; orada sunucu işlevi yoktur. Fetva, ses, kıble ve vakit istekleri asıl siteye gider.
         Bildirim hariç: uygulama ezan bildirimini kendisi verir, ikinci kez gelmesin. */
   try{if(/\.github\.io$/.test(location.hostname))W.mihrabApi='https://el-mihrab.com'}catch(e){}
 

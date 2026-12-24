@@ -17,7 +17,7 @@ import android.widget.Toast;
  *  Görünmez; ShortcutManager.requestPinShortcut ile bölümü kendi adı ve ikonuyla ana ekrana ekletir ve kapanır.
  *  Ana ekrandaki kısayol, LauncherActivity'yi bölümün adresiyle (…?k=ana) açar; TWA o sayfayı doğrudan açar. */
 public class KisayolActivity extends Activity {
-    static final String SITE = "https://muhibbimnz-ctrl.github.io/el-mihrab/";
+    static final String SITE = "https://el-mihrab.com/";
 
     /** b → { sayfa, kısa ad, uzun ad, ikon (tam zemin, 108dp), kimlik } */
     private static Object[] bolum(String b) {

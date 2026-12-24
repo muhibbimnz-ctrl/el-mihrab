@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<title>el-Mihrâb</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b4a37;color:#f7f1e3;font:18px/1.5 system-ui,sans-serif;text-align:center}img{width:88px;border-radius:20px}</style></head>
+<body><div><img src="icon-192.png" alt=""><p>Kayıtların hazırlanıyor…</p></div>
+<script>
+/* Android uygulaması github.io adresinden el-mihrab.com'a geçince telefondaki ilerlemeyi bir kez taşır (kalkan.js yönlendirir).
+   1) el-mihrab.com: bir defalık anahtar çifti üretir, açık anahtarla eski adrese gider.
+   2) github.io: kayıtları o anahtarla şifreleyip geri yollar (adresteki veri # sonrasındadır, sunucuya gitmez; geçmişte kalsa da okunamaz).
+   3) el-mihrab.com: çözer, yalnız burada OLMAYAN kayıtları yazar, kaldığı sayfaya döner. Anahtarı bilmeyen hiçbir bağlantı kayıt yazamaz. */
+(async function(){
+var YENI='https://el-mihrab.com/',ESKI='https://muhibbimnz-ctrl.github.io/el-mihrab/',EG={name:'ECDH',namedCurve:'P-256'},S=crypto.subtle;
+var ALMA=/^(firebase:|hesap\.|__|mihrab\.(sonhata|persist|twa|tasi))/;
+function b64(b){var u=new Uint8Array(b),s='';for(var i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function coz(t){var s=atob(t.replace(/-/g,'+').replace(/_/g,'/')),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u}
+function aes(oz,acik,ne){return S.deriveKey({name:'ECDH',public:acik},oz,{name:'AES-GCM',length:256},false,[ne])}
+async function akit(u,T,b){return new Response(new Blob([u]).stream().pipeThrough(new T(b))).arrayBuffer()}
+var P=new URLSearchParams(location.hash.slice(1));history.replaceState(null,'',location.pathname);
+if(location.href.indexOf(ESKI)===0){
+ try{var L=[],i,k;for(i=0;i<localStorage.length;i++){k=localStorage.key(i);if(!ALMA.test(k))L.push([k,localStorage.getItem(k)])}
+  L.sort(function(a,b){return a[1].length-b[1].length});var o={},n=0;L.forEach(function(x){n+=x[0].length+x[1].length;if(n<4e6)o[x[0]]=x[1]});
+  var z=new Uint8Array(await akit(new TextEncoder().encode(JSON.stringify(o)),CompressionStream,'gzip'));
+  var c=await S.generateKey(EG,false,['deriveKey']),A=await S.importKey('raw',coz(P.get('a')),EG,false,[]),iv=crypto.getRandomValues(new Uint8Array(12));
+  var d=b64(await S.encrypt({name:'AES-GCM',iv:iv},await aes(c.privateKey,A,'encrypt'),z));if(d.length>15e5)throw 0;
+  location.replace(YENI+'tasi.html#b='+b64(await S.exportKey('raw',c.publicKey))+'&i='+b64(iv)+'&d='+d)
+ }catch(e){location.replace(YENI+'tasi.html#yok=1')}
+ return}
+function don(bitti){var y='';try{if(bitti)localStorage.setItem('mihrab.tasindi','1');else{var h=(+localStorage.getItem('mihrab.tasiHata')||0)+1;localStorage.setItem(h>4?'mihrab.tasindi':'mihrab.tasiHata',h)}
+  sessionStorage.setItem('mihrab.tasiAtla','1');y=sessionStorage.getItem('mihrab.tasiDon')||'';sessionStorage.removeItem('mihrab.tasiAn')}catch(e){}
+ location.replace(/^\/(?!\/)/.test(y)?y:'/')}
+try{
+ var an=sessionStorage.getItem('mihrab.tasiAn');
+ if(P.get('d')&&an){
+  var oz=await S.importKey('jwk',JSON.parse(an),EG,false,['deriveKey']),B=await S.importKey('raw',coz(P.get('b')),EG,false,[]);
+  var g=await akit(await S.decrypt({name:'AES-GCM',iv:coz(P.get('i'))},await aes(oz,B,'decrypt'),coz(P.get('d'))),DecompressionStream,'gzip'),v=JSON.parse(new TextDecoder().decode(g));
+  Object.keys(v).forEach(function(k){if(!ALMA.test(k)&&typeof v[k]==='string'&&localStorage.getItem(k)===null)try{localStorage.setItem(k,v[k])}catch(e){}});return don(1)}
+ if(P.get('yok')||P.get('d')||!sessionStorage.getItem('mihrab.tasiDon'))return don(0);
+ var ac=new AbortController();setTimeout(function(){ac.abort()},5000);
+ var r=await fetch(ESKI+'tasi.html',{signal:ac.signal,cache:'no-store',credentials:'omit'});if(!r.ok)return don(0);
+ var K=await S.generateKey(EG,true,['deriveKey']);sessionStorage.setItem('mihrab.tasiAn',JSON.stringify(await S.exportKey('jwk',K.privateKey)));
+ location.replace(ESKI+'tasi.html#a='+b64(await S.exportKey('raw',K.publicKey)))
+}catch(e){don(0)}
+})();
+</script></body></html>
