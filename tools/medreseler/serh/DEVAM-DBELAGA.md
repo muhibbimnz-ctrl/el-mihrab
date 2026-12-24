@@ -7,3 +7,4 @@ Kaynaklar, nüsha farkları ve hocaya sorulacaklar: `../kaynak/dbelaga-notlar.tx
 | dbelaga3 | nehiy, istifham, temenni, nidâ | 10–15 | 51–73 | yazıldı |
 | dbelaga4 | zikir, hazif, takdim, tehir, zamir, alem, işaret | 15–20 | 73–83 (ta‘rif H’de yok; Cevâhir) | yazıldı |
 | dbelaga5 | mevsul, elif-lâm, izafet, nekre, ıtlak, takyid | 20–26 | H’de yok; Cevâhir 114–155 | yazıldı |
+| dbelaga6 | kasr, vasıl-fasıl, îcâz-ıtnâb, meânînin hâtimesi | 26–35 | 84–131 (hâtime H’de yok; Cevâhir 204–215) | yazıldı |
