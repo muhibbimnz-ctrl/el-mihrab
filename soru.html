@@ -64,6 +64,7 @@ function ara(q){var K=kavram(q);if(!K.length)return[];var R=[];
 var AV='<span class="av"><svg viewBox="0 0 24 24"><path d="M5 21V11a7 7 0 0 1 14 0v10"/><path d="M9 21v-5a3 3 0 0 1 6 0v5M12 4V2.5M3 21h18"/></svg></span>';
 var ORN=['Kan aldırmak orucu bozar mı?','Yolculukta namaz nasıl kısaltılır?','Çorap üzerine mesh olur mu?','Âdetli kadın Kur’an okuyabilir mi?','Takılan altına zekât düşer mi?','Abdest nasıl alınır?'];
 var SH=LS.get('mihrab.fetva',[]),AI=null,mesgul=false; /* AI: null bilinmiyor, true açık, false kapalı */
+function kopyala(t){try{navigator.clipboard.writeText(t).then(function(){toast('Kopyalandı')},function(){toast('Kopyalanamadı; metni basılı tutup seçin')})}catch(e){toast('Kopyalanamadı; metni basılı tutup seçin')}}
 function kaydet(){if(SH.length>40)SH=SH.slice(-40);LS.set('mihrab.fetva',SH)}
 function md(t){return esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#+\s*/gm,'').split(/\n{2,}/).map(function(p){return '<p>'+p.replace(/\n/g,'<br>')+'</p>'}).join('')}
 function asagi(){var a=$('#akis');a.scrollTop=a.scrollHeight}
@@ -75,8 +76,8 @@ function balon(m,anim){var d=document.createElement('div');d.className='ms '+(m.
   else{d.innerHTML=AV+'<div class="bl"><div class="tx"></div>'+(m.ids?kaynakHTML(m.ids,m.yk):'')+'<div class="ara"><button data-k="1">Kopyala</button><button data-p="1">Paylaş</button></div></div>';
     var tx=d.querySelector('.tx'),h=md(m.t);
     if(anim){var ham=m.t,i=0,adim=Math.max(3,Math.round(ham.length/90));(function yaz(){i=Math.min(ham.length,i+adim);tx.innerHTML=md(ham.slice(0,i));asagi();if(i<ham.length)setTimeout(yaz,16);else tx.innerHTML=h})()}else tx.innerHTML=h;
-    d.querySelector('[data-k]').onclick=function(){try{navigator.clipboard.writeText(m.t);toast('Kopyalandı')}catch(e){}};
-    d.querySelector('[data-p]').onclick=function(){var t=m.t+'\n\n— el-Mihrâb Fetva Asistanı';if(navigator.share)navigator.share({text:t}).catch(function(){});else{try{navigator.clipboard.writeText(t);toast('Kopyalandı')}catch(e){}}}}
+    d.querySelector('[data-k]').onclick=function(){kopyala(m.t)};
+    d.querySelector('[data-p]').onclick=function(){var t=m.t+'\n\n— el-Mihrâb Fetva Asistanı';if(navigator.share)navigator.share({text:t}).catch(function(){});else{kopyala(t)}}}
   $('#akis').appendChild(d);asagi();return d}
 function karsila(){$('#akis').innerHTML='';balon({r:'a',t:'Selâmün aleyküm! Ben el-Mihrâb’ın fetva asistanıyım.\n\nAbdest, namaz, oruç, zekât, hac, kurban, nikâh, alışveriş… aklınıza takılan dinî soruyu yazın. Cevabı **Hanefî mezhebine** göre, diğer mezheplerin görüşü ve delilleriyle birlikte veririm.'});
   var o=document.createElement('div');o.className='oneri';o.id='orn';o.innerHTML=ORN.map(function(x){return '<button>'+esc(x)+'</button>'}).join('');$('#akis').appendChild(o);

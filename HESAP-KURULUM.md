@@ -91,4 +91,5 @@ Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkke
 - **Günlük sınırlar:** D1 `sayac` tablosu (fetva: kişi 30, toplam 500; bildirim kaydı: IP başına 200). Fetva için `VAKIT_DB` bağlantısı da gerekir; yoksa model çağrılmaz, cevap telefonda kurulur.
 - **Bildirim adresleri:** yalnız FCM, Mozilla, Apple ve Windows; liste `functions/api/bildirim.js` ve `tools/bildirim/worker.js` içinde aynı olmalıdır (test denetler).
 - **Bozuk adresler:** `node tools/guvenlik/adres-test.cjs` (`--csp` ile CSP ihlallerini de yazar).
+- **Öbür testler:** `kayit-test.cjs` (bozuk ve zararlı localStorage), `ag-test.cjs` (takılan ağ ve eşitleme), `gezinti-test.cjs` (dokunma, geri tuşu, donma), `donma-olc.cjs` (yavaş işlemcide açılış).
 - **CSP:** `_headers` içinde deneme modundadır (Report-Only), hiçbir şeyi engellemez. Yeni bir dış servis eklenince listeye de yazılmalıdır. HSTS şimdilik 1 gündür.

@@ -20,6 +20,10 @@
     }catch(x){}
   }
 
+  /* 0) Android uygulaması siteyi github.io'dan açar; orada sunucu işlevi yoktur. Fetva, ses, kıble ve vakit istekleri asıl siteye gider.
+        Bildirim hariç: uygulama ezan bildirimini kendisi verir, ikinci kez gelmesin. */
+  try{if(/\.github\.io$/.test(location.hostname))W.mihrabApi='https://el-mihrab.com'}catch(e){}
+
   /* 1) Zaman aşımı olan fetch. Cevap başladıktan sonra da izlenir: 25 sn boyunca hiç veri gelmezse bırakılır (toplam süre sınırsız,
         yavaş ama ilerleyen büyük dosya kesilmez). */
   function govde(r,c){
@@ -41,7 +45,7 @@
     var F=W.fetch;
     if(F&&typeof AbortController==='function'){
       W.fetch=function(u,o){
-        o=o||{};
+        o=o||{};if(W.mihrabApi&&typeof u==='string'&&/^\/api\/(?!bildirim)/.test(u))u=W.mihrabApi+u;
         if(o.signal)return F.call(this,u,o);
         var c=new AbortController(),t=setTimeout(function(){try{c.abort()}catch(e){}},25000);
         var o2={};for(var p in o)o2[p]=o[p];o2.signal=c.signal;
@@ -158,10 +162,40 @@
     }
   }catch(e){}
 
+  /* 13) Geri dönünce aynı yer: listeden bir kayda girip geri gelince liste başa sarmaz, bırakılan yere iner.
+        İçerik sonradan çizilebildiği için hedefe 3 sn boyunca yaklaşılır; kullanıcı ekrana dokunursa hemen bırakılır. */
+  var yereDon=function(){};
+  try{(function(){
+    var YK=function(){return 'mihrab.yer:'+location.pathname+location.search},yig=[location.href],pos={},is=0,boy=history.length;
+    var ust=function(){return Math.round(W.pageYOffset||0)};
+    var birak=function(){is++};
+    ['pointerdown','touchstart','wheel','keydown'].forEach(function(t){W.addEventListener(t,birak,{passive:true,capture:true})});
+    yereDon=function(y){if(!(y>0))return;var no=++is,bas=Date.now(),tamam=0;(function sira(){if(no!==is)return;
+      try{var enc=(document.scrollingElement||document.documentElement).scrollHeight-W.innerHeight;
+        if(enc>=y-4){if(Math.abs(ust()-y)>2){W.scrollTo({top:y,left:0,behavior:'instant'});tamam=0}else tamam++}
+        if(tamam>7||Date.now()-bas>3000){is++;return}}catch(e){return}
+      setTimeout(sira,60)})()};
+    /* adres değişti: geri mi dönüldü, ileri mi gidildi, yoksa adres yerinde mi değiştirildi? */
+    var degis=function(olay){var u=location.href,n=yig.length;if(u===yig[n-1])return;
+      if(n>1&&yig[n-2]===u){yig.pop();if(olay)yereDon(pos[u])}
+      else if(!olay&&history.length===boy)yig[n-1]=u;
+      else{yig.push(u);if(yig.length>30)yig.shift()}
+      boy=history.length};
+    var yaz=function(){if(location.href===yig[yig.length-1])pos[location.href]=ust()};
+    var bek=0;W.addEventListener('scroll',function(){if(bek)return;bek=1;setTimeout(function(){bek=0;if(location.href!==yig[yig.length-1])degis(false);else yaz()},120)},{passive:true});
+    document.addEventListener('click',yaz,true);
+    W.addEventListener('popstate',function(){degis(true)});W.addEventListener('hashchange',function(){degis(true)});
+    W.addEventListener('pagehide',function(){try{yaz();var o={};yig.forEach(function(u){if(pos[u])o[u]=pos[u]});W.sessionStorage.setItem(YK(),JSON.stringify({y:yig,p:o}))}catch(e){}});
+    /* başka sayfaya gidip geri gelince ya da sayfa yenilenince */
+    var gt='';try{gt=performance.getEntriesByType('navigation')[0].type}catch(e){}
+    if(gt==='back_forward'||gt==='reload'){var k=JSON.parse(W.sessionStorage.getItem(YK())||'null');
+      if(k&&Array.isArray(k.y)&&k.y[k.y.length-1]===location.href&&k.p&&typeof k.p==='object'){yig=k.y;pos=k.p;yereDon(+pos[location.href])}}
+  })()}catch(e){}
+
   /* 9) Geri tuşu (adresi değişmeden ekran değiştiren sayfalar): ekran değişince geçmişe bir adım yazılır;
         telefonun geri tuşuna basılınca sayfanın kendi "‹ … / ← Geri" düğmesine basılır, sayfadan çıkılmaz */
   try{if(/\/(almanca|fransizca|ispanyolca|siyer|fikih|hadis)(\.html)?$/.test(location.pathname)){
-    var derin=0,ici=false;
+    var derin=0,ici=false,yerler=[];
     var ozet=function(){var m=document.querySelector('main')||document.body;return m?(m.innerText||'').slice(0,300):''};
     var yer=function(){return location.pathname+location.search};
     var gorunur=function(x){var r=x.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(x).visibility!=='hidden'};
@@ -171,10 +205,10 @@
       return null};
     document.addEventListener('click',function(e){try{if(ici)return;var a=e.target.closest&&e.target.closest('a');
       if(a&&a.getAttribute('href')&&!/^#/.test(a.getAttribute('href')))return;if(e.target.closest&&e.target.closest('input,select,textarea'))return;
-      var once=ozet(),y=yer();setTimeout(function(){try{if(yer()!==y||ozet()===once)return;derin++;history.pushState({mhg:derin},'',location.href)}catch(x){}},400)}catch(x){}},true);
-    W.addEventListener('popstate',function(){try{if(derin<=0)return;derin--;var b=geriBul();if(!b)return;
+      var once=ozet(),y=yer(),py=W.pageYOffset||0;setTimeout(function(){try{if(yer()!==y||ozet()===once)return;derin++;yerler[derin]=py;history.pushState({mhg:derin},'',location.href)}catch(x){}},400)}catch(x){}},true);
+    W.addEventListener('popstate',function(){try{if(derin<=0)return;var py=yerler[derin];derin--;var b=geriBul();if(!b)return;
       if(b.tagName==='A'&&!b.onclick&&b.getAttribute('href')&&!/^#/.test(b.getAttribute('href')))return;
-      ici=true;b.click();setTimeout(function(){ici=false},600)}catch(x){ici=false}});
+      ici=true;b.click();yereDon(py);setTimeout(function(){ici=false},600)}catch(x){ici=false}});
   }}catch(e){}
 
   /* 10) Donma önleyici (bütün sayfalar).

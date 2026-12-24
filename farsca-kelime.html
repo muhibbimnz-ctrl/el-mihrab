@@ -385,7 +385,7 @@ function oku(liste,btn,sesNo){ /* liste: [metin] veya [[metin,sesNo]] */
  var p=[];q.forEach(function(x){parcala(x.t).forEach(function(c){p.push({t:c,v:x.s%2?'m':'f'})})});
  if(!AU){AU=new Audio();AU.preload='auto'}
  var a=AU,j=0,oldu=false;
- function url(x){return 'api/ses?v='+x.v+'&t='+encodeURIComponent(x.t)}
+ function url(x){return (window.mihrabApi?window.mihrabApi+'/':'')+'api/ses?v='+x.v+'&t='+encodeURIComponent(x.t)}
  (function cal(){if(t!==tok)return;if(j>=p.length){bitti(btn);return}var x=p[j];
   a.onended=function(){if(t!==tok)return;oldu=true;j++;setTimeout(cal,200)};
   a.onerror=function(){if(t!==tok)return;if(!oldu){dur();toast(navigator.onLine===false?'Farsça ses için internet gerekli':'Farsça ses şu an alınamadı');return}j++;cal()};
