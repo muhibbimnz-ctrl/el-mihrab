@@ -42,7 +42,38 @@ function yukle() {
   return F;
 }
 
-/* Eşitleme: buluttaki ile yereli birleştir, sonucu iki tarafa yaz */
+/* İki cihazda birden ilerlenmişse (son eşitlemeden beri ikisi de değişmiş) ilerleme kayıtları birleştirilir: yeni kayıt esas alınır,
+   öbüründe olup bunda olmayan bölüm, ünite, test ve denemeler eklenir. Ayarlar ve yarım kalan sınavlar birleştirilmez, yenisi kalır. */
+var BIRLESIR = /^(ar\.ders\.v1|fa\.ders\.v1|ing\.v1|os\.ders\.v2|arak\.v1|fark\.v1|ingk\.v1|medrese\.(okundu|calisma|ydsSonlar)|ihtisas\.(okudum|defter)\.v1|kadem\.v1|sesli\.v1|(fyds|eyds)\.(sonlar|metinOk|kart)|ales\.(coz|denemeler|gunler)|yarisma\.gunler|mihrab\.(akaidOkundu|siyerOkundu|fikihKayit|hadisKayit|roman))$/;
+function duz(x) { return x && typeof x === 'object' && !Array.isArray(x) }
+function kat(a, b, anahtar, derin) {                       // a esas, b'den eksikler gelir
+  if (Array.isArray(a) && Array.isArray(b)) {
+    var var_ = {}, son = []; a.concat(b).forEach(function (x) { var s = typeof x + JSON.stringify(x); if (!var_['$' + s]) { var_['$' + s] = 1; son.push(x) } });
+    if (/gunler$/.test(anahtar)) son.sort();
+    else if (son.length && son.every(function (x) { return x && typeof x.t === 'number' })) son.sort(function (x, y) { return a.length > 1 && a[0].t > a[a.length - 1].t ? y.t - x.t : x.t - y.t });
+    return son;
+  }
+  if (!duz(a) || !duz(b) || derin > 5) return a;
+  Object.keys(b).forEach(function (k) {
+    if (k === '__proto__' || (anahtar === 'kadem.v1' && /^(a|pl)\./.test(k)) || (k === '_bitti' && a._elle0)) return;
+    if (!Object.prototype.hasOwnProperty.call(a, k)) a[k] = b[k];
+    else if (!(anahtar === 'kadem.v1' && !/^dn\./.test(k))) a[k] = kat(a[k], b[k], anahtar, derin + 1);
+  });
+  return a;
+}
+function birlestir(k, esas, obur) {
+  if (esas == null || obur == null || !BIRLESIR.test(k)) return esas;
+  try { var a = JSON.parse(esas), b = JSON.parse(obur); if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return esas; return JSON.stringify(kat(a, b, k, 0)) } catch (e) { return esas }
+}
+/* Yazı yazarken ya da ses çalarken sayfa yenilenmesin */
+function mesgul() {
+  var e = document.activeElement; if (e && /^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName)) return true;
+  return [].some.call(document.querySelectorAll('audio,video'), function (x) { return !x.paused });
+}
+
+/* Eşitleme: buluttaki ile yereli birleştir, sonucu iki tarafa yaz.
+   Açık sayfa ilerlemeyi hafızasında da tutar; altından değiştirilirse eskisini geri yazar. Bu yüzden öbür cihazdan gelen değişiklik
+   yalnız sayfa açılırken (ardından bir kez yenilenerek), girişte ve düğmeyle uygulanır; öbür zamanlarda bulutta bekletilir. */
 var esitleniyor = null;
 function esitle(neden) {
   if (!U) return Promise.resolve();
@@ -54,22 +85,31 @@ function esitle(neden) {
       try { if (bulut && bulut.veri) b = JSON.parse(bulut.veri) } catch (e) {}
       var L = yerel(), son = J('hesap.son', {}), uygulanan = 0, k;
       var anahtar = {}; for (k in L.z) anahtar[k] = 1; for (k in b.z) anahtar[k] = 1;
-      var d = {}, z = {}, ilkKez = J('hesap.esitUid', null) !== U.uid, yedek = J('hesap.yedek', {});
+      var d = {}, z = {}, ilkKez = J('hesap.esitUid', null) !== U.uid, yedek = J('hesap.yedek', {}), taban = ilkKez ? {} : J('hesap.taban', {});
+      var yenileT = +sessionStorage.getItem('hesap.yenilendi') || 0;
+      var uygula = ilkKez || neden === 'giris' || neden === 'cikis' || neden === 'dugme' || (neden === 'acilis' && Date.now() - yenileT > 60000 && !mesgul());
       for (k in anahtar) {
         if (HARIC.test(k)) continue;
         var lt = L.z[k] || 0, bt = b.z[k] || 0, bulutta = k in b.d, yerelde = k in L.o;
         /* Bu cihazın bu hesapla ilk eşitlemesi: zamana değil içeriğe bak; iki tarafta da varsa dolu olan kazanır */
         var bulutKazanir = ilkKez && bulutta ? (b.d[k] != null && (!yerelde || b.d[k].length > L.o[k].length)) : bt > lt;
         if (ilkKez && bulutta && !bulutKazanir) lt = Math.max(lt, bt + 1);
+        var catisma = bulutta && yerelde && b.d[k] != null && b.d[k] !== L.o[k] && (ilkKez || (k in taban && bt !== taban[k] && lt !== taban[k]));
+        if (!uygula && bulutta && (bulutKazanir || (catisma && BIRLESIR.test(k)))) { d[k] = b.d[k]; z[k] = bt; continue }   // sonraki açılışa kalır
+        if (catisma && BIRLESIR.test(k)) {
+          var bir = bulutKazanir ? birlestir(k, b.d[k], L.o[k]) : birlestir(k, L.o[k], b.d[k]), an = Math.max(lt, bt) + 1;
+          if (bir !== L.o[k]) { yedek[k] = L.o[k]; try { LS.setItem(k, bir) } catch (e) { d[k] = b.d[k]; z[k] = bt; continue } uygulanan++ }
+          son[k] = ozet(bir); L.z[k] = taban[k] = an; d[k] = bir; z[k] = an; continue;
+        }
         if (bulutKazanir) {                                      // buluttaki → cihaza yaz
           var v = b.d[k];
           if (yerelde && L.o[k] !== v) yedek[k] = L.o[k];
           try { if (v == null) LS.removeItem(k); else LS.setItem(k, v) } catch (e) { continue }
           if (v == null) delete son[k]; else son[k] = ozet(v);
           L.z[k] = bt; uygulanan++;
-          d[k] = v == null ? null : v; z[k] = Math.max(bt, 1);
+          d[k] = v == null ? null : v; z[k] = taban[k] = Math.max(bt, 1); L.z[k] = z[k];
         } else {
-          d[k] = k in L.o ? L.o[k] : null; z[k] = lt; L.z[k] = lt;
+          d[k] = k in L.o ? L.o[k] : null; z[k] = lt; L.z[k] = taban[k] = lt;
         }
       }
       Y('hesap.son', son); Y('hesap.zaman', L.z); try { LS.setItem('hesap.yedek', JSON.stringify(yedek)) } catch (e) {}
@@ -86,8 +126,9 @@ function esitle(neden) {
       if (!bulut) kayit.kayitTarihi = f.fs.serverTimestamp();
       return f.fs.setDoc(ref, kayit, { merge: true }).then(function () {
         sonEsit = Date.now(); Y('hesap.sonEsit', sonEsit); Y('hesap.esitUid', U.uid); degisti = false; durum = 'tamam'; ciz();
-        if (uygulanan && neden === 'acilis' && !sessionStorage.getItem('hesap.yenilendi')) {
-          sessionStorage.setItem('hesap.yenilendi', '1');
+        Y('hesap.taban', taban);
+        if (uygulanan && neden !== 'cikis' && neden !== 'cikis-sayfa') {
+          sessionStorage.setItem('hesap.yenilendi', String(Date.now()));
           setTimeout(function () { location.reload() }, 300);
         }
         if (disari.length) console.warn('Hesap: çok büyük olduğu için eşitlenmeyen kayıtlar', disari);
@@ -132,7 +173,7 @@ function hesapSil() {
     return f.fs.deleteDoc(f.fs.doc(f.db, 'siralama', uid)).catch(function () {})
       .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)) }).then(kullaniciSil);
   }).then(function () {
-    ['yarisma.ad', 'yarisma.son', 'hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
+    ['yarisma.ad', 'yarisma.son', 'hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek', 'hesap.taban'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
     U = null; ciz(); bildir('Hesabın ve buluttaki kayıtların silindi. Bu cihazdaki ilerlemen duruyor.');
   }).catch(function (e) {
     if (e && /popup-closed-by-user|cancelled-popup-request/.test(e.code || '')) { bildir('Silme iptal edildi'); return }
@@ -196,7 +237,7 @@ function pencere(yenile) {
       var x = b.dataset.x;
       if (x === 'kap') ov.remove();
       else if (x === 'gir') { b.disabled = true; giris().then(function () { b.disabled = false }) }
-      else if (x === 'es') { b.textContent = 'Eşitleniyor…'; esitle('el').then(function () { bildir(durum === 'hata' ? 'Eşitlenemedi; internet bağlantını kontrol et' : 'Eşitlendi') }) }
+      else if (x === 'es') { b.textContent = 'Eşitleniyor…'; esitle('dugme').then(function () { bildir(durum === 'hata' ? 'Eşitlenemedi; internet bağlantını kontrol et' : 'Eşitlendi') }) }
       else if (x === 'cik') { ov.remove(); cikis() }
       else if (x === 'sil') { b.hidden = true; ov.querySelector('.hs-silo').hidden = false }
       else if (x === 'silH') { ov.querySelector('.hs-silo').hidden = true; ov.querySelector('.hs-sil').hidden = false }

@@ -12,4 +12,4 @@ Kaynaklar, nüsha farkları ve hocaya sorulacaklar: `../kaynak/dbelaga-notlar.tx
 | dbelaga8 | bedî‘: manevî güzellikler | 47–53 | 190–208 | yazıldı, ikinci kez okundu |
 | dbelaga9 | bedî‘: lafzî güzellikler, hâtime (serikat, iktibas… intihâ), tenbih temrinleri | 53–66 | 208–234 | yazıldı, ikinci kez okundu |
 
-**Bitti, yayında** (25 Aralık 2026): 60 ünite, 684 dipnot, 288 soru, 208 temrin, PDF 768 sayfa, sw v1136.
+**Bitti, yayında** (25 Aralık 2026): 60 ünite, 684 dipnot, 288 soru, 208 temrin, PDF 768 sayfa, sw v1137.

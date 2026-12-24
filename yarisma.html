@@ -84,7 +84,7 @@ table.pt td{padding:6px 0;border-bottom:1px solid #F1ECE0;vertical-align:top}tab
  <div class="donem" id="dS"><button data-d="tum" class="on">Tüm zamanlar</button><button data-d="ay">Bu ay</button><button data-d="hafta">Bu hafta</button></div>
 </header>
 <main>
-<div class="kart bakim" id="bakim" role="status" hidden><b>Yarışma bakımda, puanın telefonunda duruyor.</b><span>Çalışmaya devam et; puanın birikiyor. Bakım bitene kadar sıralama değişmez, yeni katılım ve ad değiştirme kapalıdır.</span></div>
+<div class="kart bakim" id="bakim" role="status" hidden><b>Yarışma bakımda, puanın telefonunda duruyor.</b><span>Çalışmaya devam et; puanın birikiyor. Bakım bitene kadar sıralama gösterilmez, yeni katılım ve ad değiştirme kapalıdır.</span></div>
 <div class="kat" id="tS"><button data-t="puan" class="on">Genel</button><button data-t="kur">Kur’an</button><button data-t="kit">Kitap</button><button data-t="dil">Diller</button><button data-t="med">Medrese</button><button data-t="iht">İhtisas</button><button data-t="kad">Kadem · YDS</button></div>
 <p class="sure" id="sure"></p>
 <div id="benK"></div>
@@ -93,7 +93,7 @@ table.pt td{padding:6px 0;border-bottom:1px solid #F1ECE0;vertical-align:top}tab
 <div class="alt"><button type="button" id="ptB">Puanlar ve ünvanlar nasıl hesaplanır?</button></div>
 <p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin. <a href="gizlilik.html">Gizlilik</a></p>
 </main>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=10"></script><script src="yarisma.js?v=5"></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11"></script><script src="yarisma.js?v=5"></script>
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)},Y=window.Yarisma;
@@ -175,6 +175,8 @@ function menu(uid){
     else if(a==='sil'){F.fs.deleteDoc(F.fs.doc(F.db,'siralama',uid)).then(function(){tost('Kaldırıldı');yukle()}).catch(function(){tost('Kaldırılamadı')})}}})
 }
 function yukle(){
+  /* Bakımda tablo gösterilmez: kural Firebase'de yayınlanana kadar kodla yazılmış sahte puan ya da ad kimsenin önüne çıkmasın */
+  if(BAKIM){$('#sure').textContent='';kayitlar=[];sira=null;benCiz();$('#liste').innerHTML='<div class="bos"><b>Sıralama bakım bitince görünecek.</b><p>Puanın ve kayıtların silinmedi.</p></div>';return}
   if(!window.Hesap||!Hesap.hazir()){$('#liste').innerHTML='<div class="bos">Yarışma şu an açılamıyor.</div>';return}
   ALAN=Y.alan(DON,TUR);
   $('#sure').textContent=(TUR==='puan'?'Bütün çalışmalar':KADI[TUR]+' çalışmaları')+' · '+(DON==='hafta'?'haftanın bitmesine '+kalan(Y.haftaSonu(Date.now())):DON==='ay'?'ayın bitmesine '+kalan(Y.aySonu(Date.now())):'puanlar hiç sıfırlanmaz');
