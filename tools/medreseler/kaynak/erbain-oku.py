@@ -7,4 +7,4 @@ H=re.compile('[\u064b-\u0652\u0640]')
 for a in sys.argv[2].split(','):
     a,_,b=a.partition('-')
     for p in range(int(a),int(b or a)+1):
-        if p in S:print(f'[{p}]',re.sub(r'\s+',' ',H.sub('',S[p])).strip()[:1500])
+        if p in S:print(f'[{p}]',re.sub(r'\s+',' ',H.sub('',S[p])).strip()[:int(sys.argv[3]) if len(sys.argv)>3 else 1500])
