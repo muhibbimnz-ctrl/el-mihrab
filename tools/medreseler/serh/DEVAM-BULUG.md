@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**68 ünite, 1–264. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere, **dosya tamam**). **Sıradaki: كتاب الصلاة · باب صفة الصلاة, 265. hadis**; yeni dosya `bulug2.txt` açılır (ilk satırı `bulug1.txt`’deki gibi), şerh `bt 2/415`’ten sonradır. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**84 ünite, 1–325c. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışı babı tamam, 16 ünite). **Sıradaki: كتاب الصلاة · باب سجود السهو وغيره, 326. hadis**; `bulug2.txt`’nin sonuna eklenir, şerh `bt 3/187`’den sonradır. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -30,6 +30,15 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 325c. hadis: metinde yastığın “üzerine secde” kısmı, 439. hadiste ve şerhte (3/183) geldiği gibi okunup harekelendi.
+- 318. hadis: elimizdeki Ebû Dâvûd metninde (no 997) ikinci selâmda «وبركاته» yok; Züheyrî neşrinde köşeli ayraçta.
+- 311. hadis: Hanefîlerde parmakla işaret: Reddü’l-muhtâr metninde “fetva işaret etmemek üzerinedir”, mu‘temed olan ise işaret etmek (1/508–509). İkisi de yazıldı.
+- 308–309. hadisler: müellif Ebû Hüreyre hadisini, Hattâbî (el-Mugnî 1/370) Vâil hadisini daha kuvvetli bulur; ikisi de yazıldı.
+- 303–305. hadisler: Mağribî (3/125) sabah kunutunda dört halifeyi hem “sünnet sayanlar” arasında anar hem 305. hadis aksini söyler; şerhte rivayetler yan yana verildi.
+- 299. hadis: Hanbelî hükmü el-Mugnî’nin nâfile bahsinden (2/105) alındı; hastanın farzdaki oturuşuna ayrıca bakılmalı.
+- 285. hadis: Züheyrî neşrindeki «والأخريين من الظهر» dizgi hatası; Fahl neşrine ve Mağribî’ye (3/86) göre «على النصف من ذلك» yapıldı.
+- 271. hadis: Mâlikîlerde istiâze, 267. hadis: Mâlikîlerde oturuş, 273–276: Mâlik’in el bağlama rivayetleri kendi kitabından değil el-Mugnî ve Mağribî’den nakledildi.
+- 278. hadis: Şâfiîlerde besmelenin sesli okunması el-Mugnî 1/345’ten naklen verildi; Mugni’l-muhtâc’dan bakılmalı.
 - 259. hadis: müellif “muttefekun aleyh” der; elimizdeki Müslim metninde bulunamadı, Buhârî 439’dadır. Şerhte bildirildi.
 - 256. hadis: Ebû Dâvûd’daki lafız (no 4490) «نهى … أن يستقاد في المسجد…» şeklindedir. Şerhte bildirildi.
 - 255. hadis: Züheyrî neşrinde «قال» düşmüş; Fahl neşrine göre eklendi. 253. hadiste «ينشد/أنشد» şiir mânâsına göre «يُنْشِدُ/أُنْشِدُ» harekelendi.
@@ -110,7 +119,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ### bulug2.txt — Namaz: kılınışı, sehiv secdesi, nâfile (hadis 265–392)
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
 |---|---|---|---|---|
-| كتاب الصلاة · باب صفة الصلاة | 265–325c | 63 | 14 | |
+| كتاب الصلاة · باب صفة الصلاة | 265–325c | 63 | 16 | yazıldı |
 | كتاب الصلاة · باب سجود السهو وغيره | 326–334 | 9 | 2 | |
 | كتاب الصلاة · فصل | 335–345 | 11 | 3 | |
 | كتاب الصلاة · باب صلاة التطوع | 346–392 | 46 | 11 | |
