@@ -4,7 +4,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Nerede kalındı (25 Aralık 2026, ikinci tur)
 **Metin ve tercüme 1–1582 tamam (165 ünite). ŞERH TAMAM DEĞİLDİR.** 473’ten sonraki 62 ünitenin şerhi aceleyle, hadis başına 5–40 kelimeyle yazılmıştı; kullanıcı bunu kabul etmedi: “oldu bitti olmasın, kısa şerhleri yeniden yaz, dipnotlara dikkat et.” 1–472 arası hadis başına 40–350 kelimedir; ölçü orasıdır.
 
-**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen, 553–567 Cenaze namazı, 568–583 Cenazeyi taşıma ve gömme, 584–597 Kabir ziyareti ve yas, 613–626 Ekin, ziynet, ticaret malı ve define, 598–612 Zekât: hayvanlar, para ve şartlar, 627–630 Fıtır sadakası, 631–649 Gönüllü sadaka, istemek ve zekâtın verileceği yerler, 650–664 Oruç: hilâl, niyet, iftar ve sahur, 665–679 Orucu bozan, bozmayan ve izinliler, 680–696 Nâfile oruç ve oruç tutulmayan günler, 697–707 Terâvih, itikâf ve Kadir gecesi, 708–721 Hac: fazileti ve kime farz olduğu, 722–741 Mîkat, ihram ve harem, 742–783 Haccın yapılışı, 784–799 Neyin satışı helâl?, 800–827 Belirsizlik, aldatma ve pazara müdahale, 828–831 Satıştan dönme hakkı, 832–849 Ribâ, 850–856 Ağaç ve meyve satışı, 857–866 Selem, borç ve rehin, 867–883 İflas, kısıtlama, sulh ve kefalet, 884–903 Ortaklık, vekâlet, ödünç ve gasp, 904–920 Şuf‘a, emek–sermaye ve kira, 921–951 Boş arazi, vakıf, bağış ve buluntu, 952–964 Miras, 965–973 Vasiyet ve emanet, 974–988 Evlilik: teşvik, seçim ve söz kesme, 989–1008 Velî, rıza ve yasak nikâhlar, 1009–1022 Denklik ve nikâhı bozma hakkı, 1023–1036 Eşlerin birlikte yaşaması, 1037–1058 Mehir ve düğün yemeği, 1059–1079 Sofra âdâbı, eşler arasında adalet ve hul‘, 1080–1098 Boşama ve geri dönme, 1099–1113 Yaklaşmama yemini, zıhâr ve liân, 1114–1137 İddet ve yas, 1138–1168 Süt akrabalığı, nafaka ve çocuğun bakımı. **Kalan: 19 ünite** (aşağıdaki liste). Sıradaki: 1169–1187 Cana karşı suçlar ve kısas.
+**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen, 553–567 Cenaze namazı, 568–583 Cenazeyi taşıma ve gömme, 584–597 Kabir ziyareti ve yas, 613–626 Ekin, ziynet, ticaret malı ve define, 598–612 Zekât: hayvanlar, para ve şartlar, 627–630 Fıtır sadakası, 631–649 Gönüllü sadaka, istemek ve zekâtın verileceği yerler, 650–664 Oruç: hilâl, niyet, iftar ve sahur, 665–679 Orucu bozan, bozmayan ve izinliler, 680–696 Nâfile oruç ve oruç tutulmayan günler, 697–707 Terâvih, itikâf ve Kadir gecesi, 708–721 Hac: fazileti ve kime farz olduğu, 722–741 Mîkat, ihram ve harem, 742–783 Haccın yapılışı, 784–799 Neyin satışı helâl?, 800–827 Belirsizlik, aldatma ve pazara müdahale, 828–831 Satıştan dönme hakkı, 832–849 Ribâ, 850–856 Ağaç ve meyve satışı, 857–866 Selem, borç ve rehin, 867–883 İflas, kısıtlama, sulh ve kefalet, 884–903 Ortaklık, vekâlet, ödünç ve gasp, 904–920 Şuf‘a, emek–sermaye ve kira, 921–951 Boş arazi, vakıf, bağış ve buluntu, 952–964 Miras, 965–973 Vasiyet ve emanet, 974–988 Evlilik: teşvik, seçim ve söz kesme, 989–1008 Velî, rıza ve yasak nikâhlar, 1009–1022 Denklik ve nikâhı bozma hakkı, 1023–1036 Eşlerin birlikte yaşaması, 1037–1058 Mehir ve düğün yemeği, 1059–1079 Sofra âdâbı, eşler arasında adalet ve hul‘, 1080–1098 Boşama ve geri dönme, 1099–1113 Yaklaşmama yemini, zıhâr ve liân, 1114–1137 İddet ve yas, 1138–1168 Süt akrabalığı, nafaka ve çocuğun bakımı, 1169–1187 Cana karşı suçlar ve kısas, 1188–1202 Diyet ve kasâme, 1203–1215 İsyan, nefis müdafaası ve dinden dönme, 1216–1234 Zinanın cezası, 1235–1252 İftira ve hırsızlık cezası, 1253–1270 İçki cezası ve ta‘zîr, 1271–1319 Savaşın hukuku, 1320–1332 Cizye, barış ve yarış, 1333–1359 Yenenler, av ve kesim, 1360–1373 Kurban ve akîka, 1374–1396 Yemin ve adak, 1397–1432 Yargı, şahitlik ve dava, 1433–1451 Köle azadı, 1452–1467 Edep: selâm, sofra, giyim, 1468–1481 İyilik ve akrabalık, 1482–1492 Dünyaya bağlanmamak ve şüpheliden sakınmak, 1493–1532 Kötü huylar, 1533–1551 Güzel huylar, 1552–1582 Zikir ve dua. **Kalan: 0 ünite** (aşağıdaki liste). Sıradaki: yok; dipnot denetimi.
 
 **Kullanıcı kararı (25 Aralık 2026):** kelimeler geri gelmeyecek; şerh geniş ve güzel olacak, kitap aldı bittiye gelmeyecek. Kısaltılmış tercümeler de tam yazılır (503 böyle düzeltildi).
 
@@ -16,25 +16,6 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
 
 ### Yeniden yazılacaklar (ünite: kelime / dipnot)
-- 147. Cana karşı suçlar ve kısas (1169–1187): 177 / 12
-- 148. Diyet ve kasâme (1188–1202): 151 / 5
-- 149. İsyan, nefis müdafaası ve dinden dönme (1203–1215): 147 / 7
-- 150. Zinanın cezası (1216–1234): 183 / 9
-- 151. İftira ve hırsızlık cezası (1235–1252): 151 / 8
-- 152. İçki cezası ve ta‘zîr (1253–1270): 140 / 8
-- 153. Savaşın hukuku (1271–1319): 247 / 14
-- 154. Cizye, barış ve yarış (1320–1332): 156 / 7
-- 155. Yenenler, av ve kesim (1333–1359): 196 / 13
-- 156. Kurban ve akîka (1360–1373): 187 / 8
-- 157. Yemin ve adak (1374–1396): 206 / 10
-- 158. Yargı, şahitlik ve dava (1397–1432): 235 / 14
-- 159. Köle azadı (1433–1451): 123 / 6
-- 160. Edep: selâm, sofra, giyim (1452–1467): 137 / 5
-- 161. İyilik ve akrabalık (1468–1481): 123 / 4
-- 162. Dünyaya bağlanmamak ve şüpheliden sakınmak (1482–1492): 131 / 3
-- 163. Kötü huylar (1493–1532): 195 / 8
-- 164. Güzel huylar (1533–1551): 131 / 5
-- 165. Zikir ve dua (1552–1582): 170 / 5
 
 Bunlar bitince: 1–472 ünitelerinin dipnotları da sayfası açılarak denetlenir, sonra yayın (kullanıcının onayıyla).
 
