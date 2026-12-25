@@ -65,6 +65,7 @@ if X:raise SystemExit(f'{X} misal bulunamadı')
 for b in B:
     for x in b['o']:
         assert (x.get('k') or x.get('kd')) if 'sh' in x else x.get('t') and (x.get('k') or any('sh' in q for q in b['o'])),x
+        x.setdefault('k',[]) if 'sh' in x else 0
         dn={int(q) for u in('k','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
         assert not dn or dn==set(range(1,len(x.get('ky',[]))+1)),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
