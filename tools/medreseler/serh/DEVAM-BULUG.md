@@ -4,7 +4,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Nerede kalındı (25 Aralık 2026, ikinci tur)
 **Metin ve tercüme 1–1582 tamam (165 ünite). ŞERH TAMAM DEĞİLDİR.** 473’ten sonraki 62 ünitenin şerhi aceleyle, hadis başına 5–40 kelimeyle yazılmıştı; kullanıcı bunu kabul etmedi: “oldu bitti olmasın, kısa şerhleri yeniden yaz, dipnotlara dikkat et.” 1–472 arası hadis başına 40–350 kelimedir; ölçü orasıdır.
 
-**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası. **Kalan: 58 ünite** (aşağıdaki liste). Sıradaki: 522–531 giyim.
+**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen. **Kalan: 55 ünite** (aşağıdaki liste). Sıradaki: 553–567 cenaze namazı.
 
 **Kullanıcı kararı (25 Aralık 2026):** kelimeler geri gelmeyecek; şerh geniş ve güzel olacak, kitap aldı bittiye gelmeyecek. Kısaltılmış tercümeler de tam yazılır (503 böyle düzeltildi).
 
@@ -16,9 +16,6 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
 
 ### Yeniden yazılacaklar (ünite: kelime / dipnot)
-- 108. Giyim (522–531): 148 / 10
-- 109. Cenazeler: ölüm anı (532–541): 156 / 8
-- 110. Yıkama, kefen ve şehit (542–552): 220 / 12
 - 111. Cenaze namazı (553–567): 217 / 15
 - 112. Cenazeyi taşıma ve gömme (568–583): 189 / 13
 - 113. Kabir ziyareti ve yas (584–597): 199 / 10
@@ -112,6 +109,10 @@ Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adı
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 551–552. hadisler: Mağribî (4/168) Ahmed’in “kadın kocasını yıkamaz” dediğini nakleder; el-Mugnî 2/390 aksini, ihtilafsız yıkadığını yazar. Şerhte mezhebin kendi kitabı esas alındı.
+- 522. hadis: «الحر» (zina) / «الخز» (ipekli kumaş) okunuşları (Mağribî 4/105–106); metin ve tercüme birincisine göredir, şerhte ikisi de bildirildi.
+- 529–530: aspurlu elbise Hanefîlerde mekruh; tahrîmen mi tenzîhen mi olduğu ihtilaflı (Reddü’l-muhtâr 6/358). İkisi de yazıldı.
+- 542–552: Şâfiî ve Hanbelîlerde kadının kefeni kendi kitaplarından okunmadı, çizelgede boş bırakıldı.
 - 518. hadis: müellif “أخرجاه” der, Mağribî (4/100) Buhârî ve Müslim diye açıklar; elimizdeki Müslim metninde bu lafız yok, “رحمة” dediği geçer. Şerhte bildirildi.
 - 521: Hanefîlerde ridâ hakkında fetva Muhammed’in görüşünedir (Reddü’l-muhtâr 2/184), el-Hidâye yalnız Ebû Hanîfe ile Muhammed’in sözlerini verir.
 - 346. hadisten sonraki konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
