@@ -2,7 +2,7 @@
 <html data-gs="w" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://api.quran.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://fonts.googleapis.com https://fonts.gstatic.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#0e5a43">
 <link rel="manifest" href="ks-medrese.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="img/ks/medrese-180.png"><meta name="apple-mobile-web-app-title" content="Medrese">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi><noscript><link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi></noscript>
 <style>
 :root{
   --bg:#f3ead4;--paper:#fbf6e8;--card:#fffaf0;--ink:#2a2216;--ink2:#4a3f2c;--muted:#857455;
@@ -514,12 +514,12 @@ html.mx[data-theme="gece"] body:not(:has(.md-ana)){background:var(--bg)!importan
 <link rel="stylesheet" href="genis.css?v=1"></head><body>
 <main id="v"></main>
 <div class="toast" id="toast" role="status"></div>
-<div class="ov hide" id="src" onclick="if(event.target===this)this.classList.add('hide')"><div class="in"><h2 style="margin-top:0">Kaynaklar ve lisans</h2>
+<div class="ov hide" id="src" data-olay="perde"><div class="in"><h2 style="margin-top:0">Kaynaklar ve lisans</h2>
 <table>
 <tr><th>Kur’an metni</th><td>Tanzil projesi (Hafs rivâyeti, Osmânî resm) — AlQuran.cloud üzerinden, uygulamaya gömülü.</td></tr>
 <tr><th>Kelime Kelime Kur’an</th><td>Türkçe okunuş: Tanzil Türkçe transliterasyonundan kelimelere ayrılarak üretildi. Kelime anlamları: QAC morfolojisi ve Türkçe sözlükle otomatik üretildi (<code>tools/kk/</code>, <code>data/kk/</code>). Âyet sesi: Mişârî Râşid el-Afâsî (everyayah.com); kelime sesi: Quran.com.</td></tr>
 <tr><th>Kelime verisi</th><td><i>Quranic Arabic Corpus</i> morfoloji verisi v0.4 (Kais Dukes, Leeds Üniversitesi; corpus.quran.com), <b>GNU GPL</b> lisanslı; düzeltilmiş çatalı mustafa0x/quran-morphology. Dağıtılan türetilmiş veri: <code>data/morph/</code>.</td></tr>
-</table><p style="text-align:center"><button class="btn" onclick="$('#src').classList.add('hide')">Kapat</button></p></div></div>
+</table><p style="text-align:center"><button class="btn" data-olay="kaynakKapat">Kapat</button></p></div></div>
 <script>
 const S_TR="Fâtiha|Bakara|Âl-i İmrân|Nisâ|Mâide|En'âm|A'râf|Enfâl|Tevbe|Yûnus|Hûd|Yûsuf|Ra'd|İbrâhîm|Hicr|Nahl|İsrâ|Kehf|Meryem|Tâhâ|Enbiyâ|Hac|Mü'minûn|Nûr|Furkân|Şuarâ|Neml|Kasas|Ankebût|Rûm|Lokmân|Secde|Ahzâb|Sebe'|Fâtır|Yâsîn|Sâffât|Sâd|Zümer|Mü'min (Gâfir)|Fussılet|Şûrâ|Zuhruf|Duhân|Câsiye|Ahkâf|Muhammed|Fetih|Hucurât|Kâf|Zâriyât|Tûr|Necm|Kamer|Rahmân|Vâkıa|Hadîd|Mücâdele|Haşr|Mümtehine|Saf|Cum'a|Münâfikûn|Teğâbün|Talâk|Tahrîm|Mülk|Kalem|Hâkka|Meâric|Nûh|Cin|Müzzemmil|Müddessir|Kıyâme|İnsân|Mürselât|Nebe'|Nâziât|Abese|Tekvîr|İnfitâr|Mutaffifîn|İnşikâk|Bürûc|Târık|A'lâ|Gâşiye|Fecr|Beled|Şems|Leyl|Duhâ|İnşirâh|Tîn|Alak|Kadr|Beyyine|Zilzâl|Âdiyât|Kâria|Tekâsür|Asr|Hümeze|Fîl|Kureyş|Mâûn|Kevser|Kâfirûn|Nasr|Tebbet|İhlâs|Felak|Nâs".split("|");
 const S_AR="الفاتحة|البقرة|آل عمران|النساء|المائدة|الأنعام|الأعراف|الأنفال|التوبة|يونس|هود|يوسف|الرعد|إبراهيم|الحجر|النحل|الإسراء|الكهف|مريم|طه|الأنبياء|الحج|المؤمنون|النور|الفرقان|الشعراء|النمل|القصص|العنكبوت|الروم|لقمان|السجدة|الأحزاب|سبأ|فاطر|يس|الصافات|ص|الزمر|غافر|فصلت|الشورى|الزخرف|الدخان|الجاثية|الأحقاف|محمد|الفتح|الحجرات|ق|الذاريات|الطور|النجم|القمر|الرحمن|الواقعة|الحديد|المجادلة|الحشر|الممتحنة|الصف|الجمعة|المنافقون|التغابن|الطلاق|التحريم|الملك|القلم|الحاقة|المعارج|نوح|الجن|المزمل|المدثر|القيامة|الإنسان|المرسلات|النبأ|النازعات|عبس|التكوير|الانفطار|المطففين|الانشقاق|البروج|الطارق|الأعلى|الغاشية|الفجر|البلد|الشمس|الليل|الضحى|الشرح|التين|العلق|القدر|البينة|الزلزلة|العاديات|القارعة|التكاثر|العصر|الهمزة|الفيل|قريش|الماعون|الكوثر|الكافرون|النصر|المسد|الإخلاص|الفلق|الناس".split("|");

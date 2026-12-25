@@ -130,7 +130,7 @@
 
  window.DilKosesi=function(p){stil();var L=p[0];
   if(!D){$('#m').innerHTML='<div class="card"><p>Yükleniyor…</p></div>';
-   return yukle().then(function(){window.DilKosesi(p)},function(){$('#m').innerHTML='<div class="card"><p>Dersler yüklenemedi. İnternet bağlantını kontrol et.</p><button class="btn pri" onclick="location.reload()">Yenile</button></div>'})}
+   return yukle().then(function(){window.DilKosesi(p)},function(){$('#m').innerHTML='<div class="card"><p>Dersler yüklenemedi. İnternet bağlantını kontrol et.</p><button class="btn pri" data-olay="yenile">Yenile</button></div>'})}
   var u=p[1]&&uniteBul(L,p[1]);if(!u)return liste(L);
   if(p[2]==='ogren')return ogren(L,u);if(p[2]==='dinle')return dinle(L,u);if(p[2]==='eslestir')return eslestir(L,u);if(p[2]==='yaz')return yaz(L,u);
   unite(L,u)};

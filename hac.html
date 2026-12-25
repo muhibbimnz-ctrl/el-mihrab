@@ -1,8 +1,8 @@
 <!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hac ve Umre rehberi (Hanefî) | el-Mihrâb</title><meta name="description" content="Adım adım umre ve hac: ihram, tavaf, sa‘y, vakfe, Medine ziyareti ve dualar, Hanefî mezhebine göre."><link rel="canonical" href="https://el-mihrab.com/hac"><meta property="og:title" content="Hac ve Umre rehberi (Hanefî) | el-Mihrâb"><meta property="og:description" content="Adım adım umre ve hac: ihram, tavaf, sa‘y, vakfe, Medine ziyareti ve dualar, Hanefî mezhebine göre."><meta property="og:url" content="https://el-mihrab.com/hac"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#efe7d6">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hac ve Umre rehberi (Hanefî) | el-Mihrâb</title><meta name="description" content="Adım adım umre ve hac: ihram, tavaf, sa‘y, vakfe, Medine ziyareti ve dualar, Hanefî mezhebine göre."><link rel="canonical" href="https://el-mihrab.com/hac"><meta property="og:title" content="Hac ve Umre rehberi (Hanefî) | el-Mihrâb"><meta property="og:description" content="Adım adım umre ve hac: ihram, tavaf, sa‘y, vakfe, Medine ziyareti ve dualar, Hanefî mezhebine göre."><meta property="og:url" content="https://el-mihrab.com/hac"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#efe7d6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi>
 <link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=3"></script>
 <style>
 .kap{position:relative;margin:4px -18px 10px;height:210px;background:linear-gradient(135deg,#1f3d33,#6b5a2c);overflow:hidden}
@@ -27,7 +27,7 @@ ul.y{padding-left:20px;line-height:1.7;color:var(--ink2);margin:6px 0}
 </style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <div class="ust"><a class="geri"></a></div>
 <main>
-<div class="kap"><img id="kapI" alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Kaaba_during_Hajj_-_edited.jpg?width=1000" onerror="this.remove()"><div class="yz"><h1>Hac ve Umre</h1><span>Adım adım rehber · Hanefî mezhebine göre</span></div></div>
+<div class="kap"><img id="kapI" alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Kaaba_during_Hajj_-_edited.jpg?width=1000" data-hata="sil"><div class="yz"><h1>Hac ve Umre</h1><span>Adım adım rehber · Hanefî mezhebine göre</span></div></div>
 <div class="sekme" id="sk"><button data-s="umre" class="on">Umre</button><button data-s="hac">Hac</button><button data-s="ihram">İhram</button><button data-s="medine">Medine</button><button data-s="dua">Dualar</button></div>
 <section id="s-umre"></section><section id="s-hac" class="hide"></section><section id="s-ihram" class="hide"></section><section id="s-medine" class="hide"></section><section id="s-dua" class="hide"></section>
 <p class="kucuk" style="margin-top:20px">Fotoğraflar Wikimedia Commons’tan, serbest lisanslıdır; her fotoğrafın altındaki bağlantıda yazar ve lisans bilgisi vardır. Hükümler el-Mihrâb Fıkıh Dirâsesi’ndeki Hanefî ölçülerine göredir. <a href="fikih.html?ilmihal&bab=Hac">Hac meseleleri ›</a> · <a href="soru.html">Fetva sor ›</a></p>
@@ -45,7 +45,7 @@ var RES={
  nebevi:F('Al-Masjid_an_Nabawi.jpg','Meshari Alawfi'),
  kubbe:F('The_Green_Dome,_Masjid_Nabawi,_Madina.jpg','Muhammad Mahdi Karim')
 };
-function res(k,alt){var r=RES[k];if(!r)return '';return '<figure><img loading="lazy" alt="'+esc(alt)+'" src="'+r.src+'" onerror="this.parentNode.classList.add(\'yok\')"><figcaption>'+esc(alt)+' · <a href="'+r.sayfa+'" target="_blank" rel="noopener">'+(r.yazar?esc(r.yazar)+', ':'')+'Wikimedia Commons</a></figcaption></figure>'}
+function res(k,alt){var r=RES[k];if(!r)return '';return '<figure><img loading="lazy" alt="'+esc(alt)+'" src="'+r.src+'" data-hata="yok"><figcaption>'+esc(alt)+' · <a href="'+r.sayfa+'" target="_blank" rel="noopener">'+(r.yazar?esc(r.yazar)+', ':'')+'Wikimedia Commons</a></figcaption></figure>'}
 function hk(h){return h?'<span class="hk '+h.replace('â','a').replace('ü','u')+'">'+h+'</span>':''}
 function adimlar(L){return L.map(function(a,i){return '<div class="ad"><span class="n">'+(i+1)+'</span><div class="g">'+(a.gun?'<div class="gun">'+a.gun+'</div>':'')+'<h3>'+a.t+'</h3>'+(a.h||[]).map(hk).join('')+a.p.map(function(p){return '<p>'+p+'</p>'}).join('')+(a.r?res(a.r,a.ra):'')+'</div></div>'}).join('')}
 var UMRE=[

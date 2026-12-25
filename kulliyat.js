@@ -9,6 +9,7 @@
 (function(){
 'use strict';
 const KL = window.KL = {};
+Olay({ kokAra(k){ KL.kokAra(k); return false } });
 const E = s => esc(s);
 const getJ = u => fetch(u).then(r => { if(!r.ok) throw new Error(r.status); return r.json() });
 let DZ = null, DZP = null, PRE = null, KV = null, KVP = null, AG = null;
@@ -90,7 +91,7 @@ async function kok(k){
    <div class="kl-bas"><div class="hero-ar" lang="ar">${[...k].join(' ')}</div><p>Bu kökten ${ls.length} kelime, Kur’an’da toplam ${top} kez.</p></div>
    ${fiil.length ? `<h2 class="md-h">Fiiller (${fiil.length})</h2>${lemListe(fiil)}` : ''}
    ${isim.length ? `<h2 class="md-h">İsimler (${isim.length})</h2>${lemListe(isim)}` : ''}
-   <p style="text-align:center;margin-top:16px"><a class="btn" href="#/kk/ara?k=${encodeURIComponent(k)}" onclick="KL.kokAra('${E(k)}');return false">Bu kökü biçim aramasında aç ›</a></p></div>`;
+   <p style="text-align:center;margin-top:16px"><a class="btn" href="#/kk/ara?k=${encodeURIComponent(k)}" ${olay('kokAra', k)}>Bu kökü biçim aramasında aç ›</a></p></div>`;
 }
 KL.kokAra = k => { const q = LS.get('medrese.klAra', {}); LS.set('medrese.klAra', { kok: k }); go('/kk/ara'); };
 async function lemmaSayfa(id, sayfa){
@@ -317,7 +318,7 @@ async function cizelge(s, a){
   const roller = nd.filter(n => !n.hide && (n.rol && ROL2[n.rol] && ROL2[n.rol][0] || n.gizli)).map(n => `<li>${ad(n)}: ${n.gizli ? 'fâili gizli zamir (müstetir)' : ROL2[n.rol][0] + ' <span lang="ar" class="kar">' + ROL2[n.rol][1] + '</span>'}</li>`).join('');
   const prev = a > 1 ? [s, a - 1] : s > 1 ? [s - 1, S_CNT[s - 2]] : null, next = a < S_CNT[s - 1] ? [s, a + 1] : s < 114 ? [s + 1, 1] : null;
   const ag = (await agac())[s + ':' + a];
-  const qac = ag ? Array.from({ length: ag[1] }, (_, i) => `<div class="kl-qac"><img loading="lazy" src="https://corpus.quran.com/graphimage?id=${ag[0] + i}" alt="${S_TR[s - 1]} ${s}:${a} i‘râb çizelgesi${ag[1] > 1 ? ' — bölüm ' + (i + 1) : ''}" onerror="this.closest('.kl-qac').innerHTML='<p class=knote style=padding:10px>Çizelge resmi açılamadı (internet gerekli).</p>'"></div>`).join('') : '';
+  const qac = ag ? Array.from({ length: ag[1] }, (_, i) => `<div class="kl-qac"><img loading="lazy" src="https://corpus.quran.com/graphimage?id=${ag[0] + i}" alt="${S_TR[s - 1]} ${s}:${a} i‘râb çizelgesi${ag[1] > 1 ? ' — bölüm ' + (i + 1) : ''}" data-hata="cizelge"></div>`).join('') : '';
   const otomatik = `<div class="kl-gk"><div class="kl-gsc">${svgCiz(ay, G, kel)}</div></div>
    <p class="knote" style="text-align:center">Çizelge sağdan sola okunur; ok, kelimeden bağlı olduğu kelimeye gider. Yana kaydırabilirsiniz.</p>
    <h2 class="md-h">İlişkiler</h2>

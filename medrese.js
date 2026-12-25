@@ -286,7 +286,12 @@ function newIds(n, scope){
    ARAYÜZ
    ====================================================================== */
 const V = $('#v');
-const bar = (title, back) => `<div class="mh"><button class="gyv ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `geriGit('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
+const bar = (title, back) => `<div class="mh"><button class="gyv ib" ${olay('barGeri', back || '')} aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
+/* Düğme olayları (olay.js): HTML içine onclick yazılmaz */
+Olay({ go(h){ go(h) }, barGeri(b){ if(b && !b.includes('.html')) geriGit(b); else location.href = b || 'index.html' },
+  perde(e){ if(e.target === this) this.classList.add('hide') }, kaynakAc(){ $('#src').classList.remove('hide'); return false }, kaynakKapat(){ $('#src').classList.add('hide') },
+  ayetAc(h){ $('#sh').classList.add('hide'); go(h) }, vezinYine(){ go('/oyun/vezin'); route() }, yeniSet(){ setTimeout(route) }, irabYine(){ irabOyunu() }, babYine(){ babOyunu(true); return false },
+  kuranKok(r){ kuranKok(r) }, kuranKokGor(r){ go('/kuran'); setTimeout(() => kuranKokAc(r), 300) } });
 function go(h){ location.hash = h }
 /* Geri düğmesi: bir önceki ekran zaten orasıysa geçmişte ona dönülür (kaldığın yer durur); değilse o ekran açılır. */
 const IZ = [], YERI = {}; let ESKI = null, GERI = false, SONY = 0;
@@ -385,7 +390,7 @@ function home(){
    <h2 class="md-h">Pekiştir</h2><div class="md-l">
     ${k('#/oyunlar', '#5a6b2e', 'أَلْعَاب', 'Oyunlar', 'Günün sorusu, i‘râb bulmaca, bâb bul', '')}
    </div>
-   <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" onclick="$('#src').classList.remove('hide');return false">Kaynaklar ve lisans</a></p></div>`;
+   <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" data-olay="kaynakAc">Kaynaklar ve lisans</a></p></div>`;
 }
 /* Çalışma kitapları tek kitap hâline getirildi (medreseler.html): eski adresler yeni kitabın aynı ünitesine gider */
 function TEKK(id){ return { ajurrumiyye: 'acur', kavaid: 'kavirab' }[id] || id }
@@ -422,11 +427,11 @@ function yolSayfa(y){
 }
 function oyunlar(){
   V.innerHTML = bar('Oyunlar', '/') + `<div class="wrap"><div class="games">
-   <button onclick="go('/gunluk')"><b>Günün sorusu</b><span>☀</span><small>Herkes aynı soruyu çözer</small></button>
-   <button onclick="go('/irab')"><b>İ‘râb oyunu</b><span lang="ar">رفع؟ نصب؟</span><small>Kur’an âyetleriyle</small></button>
-   <button onclick="go('/oyun')"><b>Bâb bul</b><span lang="ar">نَصَرَ؟ ضَرَبَ؟</span><small>Kur’an fiillerinden</small></button>
-   <button onclick="go('/oyun/vezin')"><b>Vezin bul</b><span lang="ar">فَاعِل؟ مَفْعُول؟</span><small>En iyi: ${LS.get('medrese.vezinBest', 0)}/10</small></button>
-   <button onclick="go('/oyun/hizli')"><b>Hızlı tur</b><span>60 saniye</span><small>En iyi: ${LS.get('medrese.babBest', 0)}</small></button></div></div>`;
+   <button data-olay="go" data-oa='["/gunluk"]'><b>Günün sorusu</b><span>☀</span><small>Herkes aynı soruyu çözer</small></button>
+   <button data-olay="go" data-oa='["/irab"]'><b>İ‘râb oyunu</b><span lang="ar">رفع؟ نصب؟</span><small>Kur’an âyetleriyle</small></button>
+   <button data-olay="go" data-oa='["/oyun"]'><b>Bâb bul</b><span lang="ar">نَصَرَ؟ ضَرَبَ؟</span><small>Kur’an fiillerinden</small></button>
+   <button data-olay="go" data-oa='["/oyun/vezin"]'><b>Vezin bul</b><span lang="ar">فَاعِل؟ مَفْعُول؟</span><small>En iyi: ${LS.get('medrese.vezinBest', 0)}/10</small></button>
+   <button data-olay="go" data-oa='["/oyun/hizli"]'><b>Hızlı tur</b><span>60 saniye</span><small>En iyi: ${LS.get('medrese.babBest', 0)}</small></button></div></div>`;
 }
 /* ---- Vezin bul oyunu ---- */
 const VEZIN = 'كاتِب فاعِل|شاكِر فاعِل|مَكْتُوب مَفْعُول|مَنْصُور مَفْعُول|رَحِيم فَعِيل|عَلِيم فَعِيل|غَفّار فَعّال|صَبّار فَعّال|مِفْتاح مِفْعال|مِحْراب مِفْعال|مَسْجِد مَفْعِل|مَنْزِل مَفْعِل|مَذْهَب مَفْعَل|مَكْتَب مَفْعَل|مِنْبَر مِفْعَل|أَكْبَر أَفْعَل|أَعْلَم أَفْعَل|كُبْرَى فُعْلَى|حُسْنَى فُعْلَى|رَحْمان فَعْلان|عَطْشان فَعْلان|إِسْلام إِفْعال|إِكْرام إِفْعال|تَعْلِيم تَفْعِيل|تَسْبِيح تَفْعِيل|مُجاهَدَة مُفاعَلَة|مُشاوَرَة مُفاعَلَة|اِنْقِلاب اِنْفِعال|اِنْكِسار اِنْفِعال|اِجْتِماع اِفْتِعال|اِخْتِلاف اِفْتِعال|تَكَبُّر تَفَعُّل|تَعَلُّم تَفَعُّل|تَعاوُن تَفاعُل|تَباعُد تَفاعُل|اِسْتِغْفار اِسْتِفْعال|اِسْتِخْراج اِسْتِفْعال|مُؤْمِن مُفْعِل|مُرْسِل مُفْعِل|مُعَلِّم مُفَعِّل|مُسَبِّح مُفَعِّل|مُسْتَغْفِر مُسْتَفْعِل|مُسْتَخْرِج مُسْتَفْعِل|مُجْتَهِد مُفْتَعِل|مُخْتَلِف مُفْتَعِل|كِتابَة فِعالَة|تِجارَة فِعالَة|مَساجِد مَفاعِل|مَنازِل مَفاعِل|عُلَماء فُعَلاء|شُعَراء فُعَلاء|مُكْرَم مُفْعَل|مُنْزَل مُفْعَل|مُكَرَّم مُفَعَّل|مُعَلَّم مُفَعَّل|مُقاتِل مُفاعِل|مُجاهِد مُفاعِل|مُتَكَلِّم مُتَفَعِّل|مُتَعَلِّم مُتَفَعِّل'.split('|').map(s => s.split(' '));
@@ -435,7 +440,7 @@ function vezinOyunu(){
   const sorular = shuffle(VEZIN).slice(0, 10); let i = 0, dogru = 0;
   const ciz = () => {
     if(i >= sorular.length){ const best = Math.max(LS.get('medrese.vezinBest', 0), dogru); LS.set('medrese.vezinBest', best);
-      V.innerHTML = bar('Vezin bul', '/oyunlar') + `<div class="wrap" style="text-align:center"><h1>${dogru} / ${sorular.length}</h1><p class="lead">En iyi skorun: ${best}/10</p><p><button class="btn pri big" onclick="go('/oyun/vezin');route()">Yeniden oyna</button> <a class="btn big" href="#/oyunlar">Oyunlar</a></p></div>`; return }
+      V.innerHTML = bar('Vezin bul', '/oyunlar') + `<div class="wrap" style="text-align:center"><h1>${dogru} / ${sorular.length}</h1><p class="lead">En iyi skorun: ${best}/10</p><p><button class="btn pri big" data-olay="vezinYine">Yeniden oyna</button> <a class="btn big" href="#/oyunlar">Oyunlar</a></p></div>`; return }
     const [k, v] = sorular[i]; const sec = shuffle([v, ...shuffle(tum.filter(x => x !== v)).slice(0, 3)]);
     V.innerHTML = bar('Vezin bul', '/oyunlar') + `<div class="wrap" style="text-align:center"><p class="lead">${i + 1} / ${sorular.length} · Doğru: ${dogru}</p><p class="lead">Bu kelime hangi vezindedir?</p><div lang="ar" style="font-size:52px;margin:18px 0">${k}</div><div class="vzs" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${sec.map(s => `<button class="btn big" lang="ar" style="font-size:26px" data-s="${s}">${s}</button>`).join('')}</div><p id="vzm" class="lead" style="min-height:2em"></p></div>`;
     V.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { const ok = b.dataset.s === v; if(ok) dogru++;
@@ -487,7 +492,7 @@ const irabHtml = C => `<div class="srh-ir"><p class="srh-irc"><span lang="ar" cl
 function serhHtml(S, bas, tur){
   if(!S) return '';
   const h = t => `<h4>${t}</h4>`, nh = tur === 'nahiv', tbl = (S.tb || []).map(T => h(esc(T.b || 'Karşılaştırma tablosu')) + calTablo(T.t, false)).join('');
-  return `<details class="serh" onclick="event.stopPropagation()"><summary>${bas || (nh ? 'Şerh · Konu izahı, nahiv kâideleri ve i‘râb' : 'Şerh · Konu izahı ve sarf kâideleri')}</summary><div class="serh-i">
+  return `<details class="serh"><summary>${bas || (nh ? 'Şerh · Konu izahı, nahiv kâideleri ve i‘râb' : 'Şerh · Konu izahı ve sarf kâideleri')}</summary><div class="serh-i">
    ${S.k && S.k.length ? h('Konu izahı ve müellifin maksadı') + S.k.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
    ${S.kd && S.kd.length ? h(nh ? 'Nahiv kâideleri' : 'Sarf kâideleri') + `<ol class="srh-kd">${S.kd.map(k => `<li>${calMetin(k)}</li>`).join('')}</ol>` : ''}
    ${S.sb ? h('Sebebi') + S.sb.map(p => `<p>${calMetin(p)}</p>`).join('') : ''}
@@ -520,7 +525,7 @@ function calListe(id, b, C){
    ${CAL_MUK}
    <div class="ylist" style="margin-top:16px">${C.uniteler.map((U, i) => { const p = calUnitYuzde(id, i, U); return `${U.grup && (!i || C.uniteler[i - 1].grup !== U.grup) ? `<h3 class="cal-grup">${esc(U.grup)}</h3>` : ''}<a class="yk cal-u" href="#/calisma/${id}/${i}"><i>${i + 1}</i><span lang="ar">${esc(U.ar || '')}</span><b>${esc(U.ad)}</b><small>${p ? '%' + p : U.etkinlik.filter(calSorulu).length + ' etkinlik'}</small><em class="cal-bar"><u style="width:${p}%"></u></em></a>` }).join('')}</div>
    ${calProgramHtml(id, C)}
-   <div class="end"><a class="btn" href="#${id === 'emsile' ? '/emsile' : '/oku/' + id}">Kitabı oku</a> <button class="btn" onclick="print()">Yazdır</button></div></div>`;
+   <div class="end"><a class="btn" href="#${id === 'emsile' ? '/emsile' : '/oku/' + id}">Kitabı oku</a> <button class="btn" data-olay="yazdir">Yazdır</button></div></div>`;
   $$('[data-pg]').forEach(x => x.onchange = () => { const P = LS.get('medrese.program', {}), o = P[id] || (P[id] = {}); if(x.checked) o[x.dataset.pg] = today(); else delete o[x.dataset.pg]; LS.set('medrese.program', P); calListe(id, b, C) });
 }
 function calProgram(id, C){
@@ -675,7 +680,7 @@ function sheet(html){
 function kuranKok(root){
   const R = ROOTS[root]; if(!R) return;
   const refs = Object.entries(R).sort((a, b) => b[1].length - a[1].length);
-  $('#sh .shb').innerHTML = `<p class="knote"><b class="kar" lang="ar">${[...root].join(' ')}</b> kökü Kur’an’da:</p>` + refs.map(([l, rs]) => `<details class="kkd"><summary><span lang="ar">${esc(l)}</span> <small>${rs.length}</small></summary><div class="kref">${rs.map(x => { const [s, a, w] = x.split(':'); return `<button onclick="$('#sh').classList.add('hide');go('/kuran/${s}/${a}/${w - 1}')">${s}:${a}</button>` }).join('')}</div></details>`).join('');
+  $('#sh .shb').innerHTML = `<p class="knote"><b class="kar" lang="ar">${[...root].join(' ')}</b> kökü Kur’an’da:</p>` + refs.map(([l, rs]) => `<details class="kkd"><summary><span lang="ar">${esc(l)}</span> <small>${rs.length}</small></summary><div class="kref">${rs.map(x => { const [s, a, w] = x.split(':'); return `<button ${olay('ayetAc', `/kuran/${s}/${a}/${w - 1}`)}>${s}:${a}</button>` }).join('')}</div></details>`).join('');
 }
 function rozetKontrol(){
   const o = LS.get('medrese.okundu', {}), keys = emsile('نصر', 1).map(s => s.key), hepsi = keys.every(k => o['نصر' + k]);
@@ -694,7 +699,7 @@ function alistirma(opt){
   let i = 0, dogru = 0;
   const title = opt.title || (opt.scope === 'tekrar' ? 'Bugünün tekrarı' : opt.scope === 'yanlis' ? 'Yanlışlarım' : 'Emsile alıştırması');
   const next = () => {
-    if(i >= ids.length){ V.innerHTML = bar(title, opt.geri || '/') + `<div class="wrap"><div class="empty"><div class="score">${dogru} / ${ids.length}</div><p>${dogru === ids.length ? 'Mükemmel.' : 'Yanlışlar “Yanlışlarım” listesine ve tekrar takvimine eklendi.'}</p><a class="btn pri" href="#/emsile/alistirma" onclick="setTimeout(route)">Yeni set</a> <a class="btn" href="#/">Medrese</a></div></div>`; rozetKontrol(); return }
+    if(i >= ids.length){ V.innerHTML = bar(title, opt.geri || '/') + `<div class="wrap"><div class="empty"><div class="score">${dogru} / ${ids.length}</div><p>${dogru === ids.length ? 'Mükemmel.' : 'Yanlışlar “Yanlışlarım” listesine ve tekrar takvimine eklendi.'}</p><a class="btn pri" href="#/emsile/alistirma" data-olay="yeniSet">Yeni set</a> <a class="btn" href="#/">Medrese</a></div></div>`; rozetKontrol(); return }
     const q = makeQ(ids[i]); if(!q){ i++; return next() }
     V.innerHTML = bar(title, opt.geri || '/') + `<div class="wrap"><div class="prog"><i style="width:${i / ids.length * 100}%"></i></div><div class="q"><div class="qn">${i + 1} / ${ids.length} · ${TAGS[q.tag] || (String(q.tag).startsWith('kitap:') ? ((BOOKS.find(b => b.id === q.tag.slice(6)) || {}).ad || '') : '')}</div>
       ${q.kelime ? `<div class="qw" lang="ar">${q.kelime}</div>` : ''}<div class="qs">${q.soru}</div>
@@ -742,7 +747,7 @@ fetch('data/morph/babs.json').then(r => r.json()).then(j => { BABS = j; BABS_REA
 /* Kök sözlüğü (≈600 KB) açılışta değil, ilk gerektiğinde indirilir */
 function kokYukle(){ return ROOTS ? Promise.resolve(ROOTS) : (ROOTS_P || (ROOTS_P = fetch('data/morph/roots.json').then(r => { if(!r.ok) throw new Error(r.status); return r.json() }).then(j => (ROOTS = j)).catch(e => { ROOTS_P = null; throw e }))) }
 function kokSay(root){ return ROOTS && ROOTS[root] ? Object.values(ROOTS[root]).reduce((n, v) => n + v.length, 0) : 0 }
-function kokBtn(root, n){ return n ? `<button class="pill" onclick="kuranKok('${root}')">Kur’an’da bu kök (${n} yer) ›</button>` : '' }
+function kokBtn(root, n){ return n ? `<button class="pill" ${olay('kuranKok', root)}>Kur’an’da bu kök (${n} yer) ›</button>` : '' }
 function babHavuz(){ return Object.keys(BABS).filter(k => BABS[k][1] && k.length === 3 && !/[ويأإآءؤئى]/.test(k) && k[1] !== k[2]) }
 function babOyunu(hizli){
   kokYukle().catch(() => {});
@@ -760,12 +765,12 @@ function babOyunu(hizli){
       if(ok){ seri++; puan += 10 + Math.min(seri, 10) } else { seri = 0; $$('.opts button').forEach((x, k) => { if(q.secenek[k].v === q.dogru) x.classList.add('ok') }) }
       SRS.grade(id, ok, 'bab');
       if(hizli && ok) return setTimeout(tur, 250);
-      $('.qa').innerHTML = `<p class="${ok ? 'okt' : 'badt'}">${q.aciklama}</p><div class="qf"><button class="btn pri" id="nx">Sonraki ›</button> <button class="btn" onclick="go('/kuran');setTimeout(()=>kuranKokAc('${root}'),300)">Kur’an’da gör</button></div>`;
+      $('.qa').innerHTML = `<p class="${ok ? 'okt' : 'badt'}">${q.aciklama}</p><div class="qf"><button class="btn pri" id="nx">Sonraki ›</button> <button class="btn" ${olay('kuranKokGor', root)}>Kur’an’da gör</button></div>`;
       $('#nx').onclick = tur; $('#nx').focus();
     });
   };
   const son = () => { clearInterval(tm); const best = LS.get('medrese.babBest', 0); if(puan > best) LS.set('medrese.babBest', puan);
-    V.innerHTML = bar('Hızlı tur', '/') + `<div class="wrap"><div class="empty"><div class="score">${puan}</div><p>${sayi} fiil · ${puan > best ? 'Yeni rekor!' : 'En iyi: ' + best}</p><a class="btn pri" href="#" onclick="babOyunu(true);return false">Tekrar oyna</a> <a class="btn" href="#/">Medrese</a></div></div>` };
+    V.innerHTML = bar('Hızlı tur', '/') + `<div class="wrap"><div class="empty"><div class="score">${puan}</div><p>${sayi} fiil · ${puan > best ? 'Yeni rekor!' : 'En iyi: ' + best}</p><a class="btn pri" href="#" data-olay="babYine">Tekrar oyna</a> <a class="btn" href="#/">Medrese</a></div></div>` };
   if(hizli) tm = setInterval(() => { const s = $('#sure'); if(!s) return clearInterval(tm); const k = Math.max(0, Math.ceil((bitis - Date.now()) / 1000)); if(s) s.textContent = k; if(k <= 0){ clearInterval(tm); son() } }, 250);
   tur();
 }
@@ -799,7 +804,8 @@ async function kuranSure(s, focus, w){
   LS.set('medrese.kuranSon', { s, a: focus || 1 });
   kuranSure.s = s;
 }
-V.addEventListener('click', e => kuranTap(e));
+const serhte = e => !!(e.target.closest && e.target.closest('.serh')); /* şerhin içindeki dokunuş dışarıya sayılmaz */
+V.addEventListener('click', e => serhte(e) || kuranTap(e));
 function kuranTap(e){ if(!location.hash.startsWith('#/kuran/')) return; const ay = e.target.closest('.ay'); if(!ay) return; LS.set('medrese.kuranSon', { s: kuranSure.s, a: +ay.dataset.a }); Kelime.onTap(e, kuranSure.s) }
 if(window.Kelime){ Kelime.cfg.jump = (s, a, w) => go(`/kuran/${s}/${a}/${w}`); Kelime.cfg.irab = null }
 
@@ -986,6 +992,7 @@ function kelPop(el){
 }
 function kelKapat(){ const p = $('#kpop'); if(p) p.classList.remove('show'); $$('.w.wsel').forEach(x => x.classList.remove('wsel')) }
 document.addEventListener('click', e => {
+  if(serhte(e)) return;
   const w = e.target.closest && e.target.closest('.w');
   if(w && w.closest('.pas, .mtext, .qar')) return kelPop(w);
   if(!(e.target.closest && e.target.closest('#kpop'))) kelKapat();
@@ -1203,7 +1210,7 @@ async function irabOyunu(){
   const SEC = ['merfû', 'mansûb', 'mecrûr', 'meczûm', 'mebnî'];
   V.innerHTML = bar('İ‘râb oyunu', '/') + `<div class="wrap"><p class="lead">Her kelimenin i‘râb hâlini seçin. Harfler ve mâzî fiiller <b>mebnî</b>dir. <small>(${S_TR[s - 1]} ${s}:${an})</small></p>
    <div class="iro">${A.map((W, i) => `<div class="irw"><b lang="ar">${esc(tok[i] || W.map(x => x[0]).join(''))}</b><div class="irs">${SEC.map(x => `<button data-w="${i}" data-v="${x}">${x}</button>`).join('')}</div></div>`).join('')}</div>
-   <div class="qf"><button class="btn pri" id="irk">Kontrol et</button><button class="btn" onclick="irabOyunu()">Yeni âyet</button></div><div class="qa"></div></div>`;
+   <div class="qf"><button class="btn pri" id="irk">Kontrol et</button><button class="btn" data-olay="irabYine">Yeni âyet</button></div><div class="qa"></div></div>`;
   $$('.irs button').forEach(b => b.onclick = () => { sec[b.dataset.w] = b.dataset.v; $$(`.irs button[data-w="${b.dataset.w}"]`).forEach(x => x.classList.toggle('on', x === b)) });
   $('#irk').onclick = () => { let n = 0; A.forEach((W, i) => { const ok = sec[i] === dog[i]; if(ok) n++; $$(`.irs button[data-w="${i}"]`).forEach(x => { x.classList.remove('ok', 'bad'); if(x.dataset.v === dog[i]) x.classList.add('ok'); else if(x.dataset.v === sec[i]) x.classList.add('bad') }) });
     const best = LS.get('medrese.irabSkor', { d: 0, t: 0 }); best.d += n; best.t += A.length; LS.set('medrese.irabSkor', best);

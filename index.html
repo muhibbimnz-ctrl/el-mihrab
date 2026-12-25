@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script>
+<script src="kalkan.js"></script><script src="olay.js"></script>
 <script>/* el-mihrab.com'a ilk kez tarayıcıdan gelene tanıtım sayfası; yüklü uygulama, Android uygulaması ve ?uygulama ile gelenler etkilenmez */
 (function(){try{if(!/(^|\.)el-mihrab\.com$/.test(location.hostname))return;if(location.search||location.hash)return;
 if(sessionStorage.getItem('mihrab.uyg')==='1'||matchMedia('(display-mode: standalone)').matches||navigator.standalone||document.referrer.indexOf('android-app://')===0)return;
@@ -23,7 +23,7 @@ if(localStorage.getItem('mihrab.tanitim'))return;location.replace('tanitim')}cat
 <title>el-Mihrâb — Kur'ân-ı Kerîm ve Tefsîri</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi><noscript><link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi></noscript>
 <style>
 :root{
   --bg:#f3ead4;--paper:#fbf6e8;--card:#fffaf0;--ink:#2a2216;--ink2:#4a3f2c;--muted:#857455;
@@ -763,7 +763,7 @@ html.web #home #hDiller b{font-size:22px!important}
   /* İkinci çizimden itibaren yalnız değişen yazılar güncellenir: başlık baştan kurulmaz (logo bir an boş görünüp titremesin) */
   var yeni=el.__kuruldu?document.createElement('div'):el;
   yeni.innerHTML='<div class="mh-in"><span class="mh-arb" lang="ar">المِحْرَاب</span><div class="mh-sel">'+(h<5?'Hayırlı geceler':h<11?'Hayırlı sabahlar':h<17?'Hayırlı günler':h<22?'Hayırlı akşamlar':'Hayırlı geceler')+'</div>'+
-   '<div class="mh-sat"><a class="mh-ad" href="index.html"><img class="mh-lg" src="icon-192.png" alt="" width="34" height="34">El-Mihrâb</a>'+(document.getElementById('home')&&el.closest&&el.closest('#home')?'<button class="mh-ay" type="button" aria-label="Ayarlar" title="Ayarlar" onclick="window.anaAyar&&anaAyar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>':'')+'</div><div class="mh-slo">İlimle aydınlanan yol…</div><div class="mh-dua">Beni dualarınızda unutmayın</div><div class="mh-slo2">İlim, İbadet ve Huzur</div><div class="mh-oz">'+
+   '<div class="mh-sat"><a class="mh-ad" href="index.html"><img class="mh-lg" src="icon-192.png" alt="" width="34" height="34">El-Mihrâb</a>'+(document.getElementById('home')&&el.closest&&el.closest('#home')?'<button class="mh-ay" type="button" aria-label="Ayarlar" title="Ayarlar" data-olay="anaAyar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>':'')+'</div><div class="mh-slo">İlimle aydınlanan yol…</div><div class="mh-dua">Beni dualarınızda unutmayın</div><div class="mh-slo2">İlim, İbadet ve Huzur</div><div class="mh-oz">'+
    '<a href="index.html#namaz"><b>'+(v?v.s:'—')+'</b><small>'+(v?v.ad+' · '+sure(v.kal):'Ezan vakti')+'</small></a>'+
    '<a href="index.html#'+s+'-'+a+'"><b>'+s+':'+a+'</b><small>'+SN[s-1]+'</small></a>'+
    '<a href="kadem.html"><b>'+kadem()+'</b><small>Kadem konusu</small></a></div></div>';
@@ -1328,6 +1328,7 @@ async function offDownload(btn,info){
 /* keep===2: sessiz. Ana ekran (ya da Namaz, Okuma) öndeyken sûrenin verisi alınır ama çizilmez; kullanıcı Dirâset'e geçince cizGerek() çizer. */
 function cizGerek(){if(!st.bekle)return;if(st.ay.length){const l=LS.get('beyan2.last',{s:1,a:1});render();if(set.tajweed&&set.script!=='simple'&&!st.fontFail)loadTajweed(st.s,st.tok);if(l.s===st.s&&l.a>1)setTimeout(()=>{const e=$('#a'+l.a);e&&e.scrollIntoView({block:'center'})},50)}else{const l=LS.get('beyan2.last',{s:1,a:1});loadSurah(l.s||1,l.a>1?l.a:null,1)}}
 const ekranYok=()=>['home','namaz','okuma','ezber'].every(i=>$('#'+i).classList.contains('hide'));
+Olay({anaAyar:function(){if(window.anaAyar)anaAyar()},sure:function(s,f){loadSurah(s,typeof f==='number'?f:undefined)},indir:function(){offDownload(this)},kaynaklar:function(){openOv('ovK');return false},hakkinda:function(){about();return false},okSayfa:function(p){okPage(p)}});
 async function loadSurah(s,focus,keep){
   if(!keep)hideScr();
   const sessiz=keep===2;st.bekle=sessiz?1:0;
@@ -1339,7 +1340,7 @@ async function loadSurah(s,focus,keep){
   catch(e){
     try{data=(await getJSON(`${AQ}/surah/${s}/editions/${eds.join(',')}`,12000)).data}catch(e2){
     if(tok!==st.tok||sessiz&&st.bekle)return;
-    $('#main').innerHTML=head(s)+`<div class="banner">${MSG.loadErr[LANG]}<br><br>${MSG.offHint[LANG]}<br><br><button class="pill" onclick="loadSurah(${s},${focus||0})">Tekrar dene</button> <button class="pill" onclick="offDownload(this)">İnternetsiz kullanım için indir</button></div>`;return}}
+    $('#main').innerHTML=head(s)+`<div class="banner">${MSG.loadErr[LANG]}<br><br>${MSG.offHint[LANG]}<br><br><button class="pill" ${olay('sure',s,focus||0)}>Tekrar dene</button> <button class="pill" data-olay="indir">İnternetsiz kullanım için indir</button></div>`;return}}
   if(tok!==st.tok)return;
   st.ay=data[0].ayahs.map((a,i)=>({n:a.numberInSurah,g:a.number,juz:a.juz,page:a.page,sajda:a.sajda,text:stripBasmala(s,a.numberInSurah,a.text),tr:Object.fromEntries(data.slice(1).map(d=>[d.edition.identifier,d.ayahs[i]?.text]))}));
   if(sessiz&&st.bekle)return;
@@ -1371,8 +1372,8 @@ function devamAc(){const r=LS.get('mihrab.rdSon',null);if(!r)return;r.acik=1;LS.
   if(r.s===st.s&&st.ay.length){if(st.bekle)cizGerek();rdDevam(1)||openReader(r.n,r.c||'tefsir')}else loadSurah(r.s,r.n).then(()=>{rdDevam(1)||openReader(r.n,r.c||'tefsir')})}
 function render(){
   const s=st.s;st.bekle=0;ahkYukle();
-  $('#main').innerHTML=head(s)+devamHTML()+st.ay.map(ayHTML).join('')+`<div class="nav">${s>1?`<button onclick="loadSurah(${s-1})">‹ ${SN()[s-2]}</button>`:''}${s<114?`<button onclick="loadSurah(${s+1})">${SN()[s]} ›</button>`:''}</div>
-   <div class="credit"><a href="#" onclick="openOv('ovK');return false">Kaynaklar ve güvenilirlik</a> · <a href="#" onclick="about();return false">Hakkında</a></div>`;
+  $('#main').innerHTML=head(s)+devamHTML()+st.ay.map(ayHTML).join('')+`<div class="nav">${s>1?`<button ${olay('sure',s-1)}>‹ ${SN()[s-2]}</button>`:''}${s<114?`<button ${olay('sure',s+1)}>${SN()[s]} ›</button>`:''}</div>
+   <div class="credit"><a href="#" data-olay="kaynaklar">Kaynaklar ve güvenilirlik</a> · <a href="#" data-olay="hakkinda">Hakkında</a></div>`;
   devamBagla();
   setTimeout(()=>qcfEnhance(st.s),0);
   if(st.playing&&st.playA)markPlay(st.playA);
@@ -1783,7 +1784,7 @@ async function okFont(){try{if(!document.fonts||okFont.ok)return;await Promise.r
 async function okPage(p,yon){p=Math.min(604,Math.max(1,p||1));await okFont();okP=p;LS.set('mihrab.okP',p);try{window.Yarisma&&Yarisma.isle('kuran','s'+p)}catch(x){}const n=++okNesil;okBaslik(p);okSec(null);
   const B=$('#okB');if(!B.querySelector('.okp'))B.innerHTML=loading();const r=await okSayfa(p);if(n!==okNesil)return;
   B.classList.toggle('ml',!!r.ml);B.classList.toggle('qcf',!!r.qcf);B.style.fontSize='';const s0=PG[p-1][0];
-  B.innerHTML=r.hata?`<section class="okp" data-p="${p}"><div class="okhata">${r.h}<p><button class="okon" onclick="okPage(${p})">${trS('Tekrar dene')}</button></p></div></section>`:
+  B.innerHTML=r.hata?`<section class="okp" data-p="${p}"><div class="okhata">${r.h}<p><button class="okon" ${olay('okSayfa',p)}>${trS('Tekrar dene')}</button></p></div></section>`:
    `<section class="okp" data-p="${p}"><div class="okpu"><span>الجزء ${toAr(okCuz(p))}</span><span>سُورَةُ ${S_AR[s0-1]}</span><span>${toAr(p)}</span></div><div class="okcer"><div class="okc2"><div class="okic">${r.h}</div></div></div><div class="okpa">${p>=604?'صَدَقَ ٱللَّهُ ٱلْعَظِيمُ':toAr(p)}</div></section>`;
   if(r.qcf)qcfFit();okSigdir();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(n===okNesil){if(r.qcf)qcfFit();okSigdir()}});
   if(yon)try{B.animate([{transform:Math.abs(yon)>1?`translateY(${yon>0?50:-50}px)`:`translateX(${yon>0?-46:46}px)`,opacity:.25},{transform:'none',opacity:1}],{duration:230,easing:'cubic-bezier(.2,.7,.3,1)'})}catch(e){}

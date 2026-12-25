@@ -2,13 +2,13 @@
 <html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="ks-cocuk.webmanifest"><link rel="apple-touch-icon" href="img/ks/cocuk-180.png"><title>Çocuk Köşesi: dinimi öğreniyorum | el-Mihrâb</title><meta name="description" content="Çocuklar için peygamber kıssaları, namaz öğrenme, sûre ve dualar, sesli hikâyeler ve oyunlar."><link rel="canonical" href="https://el-mihrab.com/cocuk"><meta property="og:title" content="Çocuk Köşesi: dinimi öğreniyorum | el-Mihrâb"><meta property="og:description" content="Çocuklar için peygamber kıssaları, namaz öğrenme, sûre ve dualar, sesli hikâyeler ve oyunlar."><meta property="og:url" content="https://el-mihrab.com/cocuk"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png">
 <meta name="theme-color" content="#1f8a70">
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Noto+Naskh+Arabic:wght@400;600&family=Amiri:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Noto+Naskh+Arabic:wght@400;600&family=Amiri:wght@400;700&display=swap" media="print" data-yazi>
 <style>
 :root{--bg:#fff7e8;--card:#ffffff;--ink:#2b2a33;--muted:#6f6a7a;--line:#f0e2c6;--pri:#1f8a70;--priS:#dff3ec;--sun:#ffb703;--sunS:#fff1c7;--sky:#3a86ff;--rose:#ef476f;--ok:#16a34a;--okS:#dcfce7;--bad:#dc2626;--badS:#fee2e2}
 @media (prefers-color-scheme:dark){:root{--bg:#141821;--card:#1d2230;--ink:#f1efe8;--muted:#a6a2b0;--line:#2c3344;--pri:#4fd1a5;--priS:#173a31;--sun:#ffc94a;--sunS:#3a3014;--okS:#12351f;--badS:#3b1515}}
@@ -77,7 +77,7 @@ footer{color:var(--muted);text-align:center;font-size:13px;margin:30px 0 10px}
 <div id="top"><a class="gyv" id="geri" href="index.html">←</a><b id="baslik">Çocuk Köşesi</b><span class="yz" id="yz">⭐ 0</span></div>
 <main id="m"><p>Yükleniyor…</p></main>
 <div id="toast"></div>
-<script src="cocuk-oyun.js"></script><script src="cocuk-dil.js?v=3"></script><script src="cocuk-giydir.js?v=1"></script><script src="cocuk-savas.js?v=1"></script>
+<script src="cocuk-oyun.js"></script><script src="cocuk-dil.js?v=4"></script><script src="cocuk-giydir.js?v=1"></script><script src="cocuk-savas.js?v=1"></script>
 <script>
 'use strict';
 var V=null,$=function(s){return document.querySelector(s)};
@@ -318,7 +318,7 @@ window.addEventListener('hashchange',yonlen);
 window.addEventListener('pagehide',durdur);
 document.addEventListener('visibilitychange',function(){if(document.hidden)durdur()});
 kaydet();
-fetch('data/cocuk/icerik.json?v=2').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){V=j;yonlen()}).catch(function(){$('#m').innerHTML='<div class="card"><p>Çocuk Köşesi yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</p><button class="btn pri" onclick="location.reload()">Yenile</button></div>'});
+fetch('data/cocuk/icerik.json?v=2').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){V=j;yonlen()}).catch(function(){$('#m').innerHTML='<div class="card"><p>Çocuk Köşesi yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</p><button class="btn pri" data-olay="yenile">Yenile</button></div>'});
 </script>
 <script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!had||done)return;done=true;if(performance.now()<10000||document.hidden)location.reload();else document.addEventListener('visibilitychange',function(){if(document.hidden)location.reload()})});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update()})}).catch(function(){})})();</script>
 <script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="kisayol.js?v=5" data-b="cocuk" defer></script></body></html>
