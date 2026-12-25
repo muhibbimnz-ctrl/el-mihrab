@@ -1,5 +1,5 @@
 """Celâleyn metnini beş nüshadan kurar → kaynak/celaleyn/metin.json  {"s:a":[["k"|"m", metin],…]}  (k: âyet lafzı, mushaf harekesiyle; m: müellifin sözü)
-Esas: data/medreseler/metin/celaleyn-1/2.json (JK). Karşılaştırılan: ar.jalalayn (Tanzil), altafsir 1008 (cl3), Şâmile 12876 (cl2), Shia 2669 (cl4).
+Esas: kaynak/celaleyn/esas-1/2.json (önceden data/medreseler/metin/celaleyn-1/2.json) (JK). Karşılaştırılan: ar.jalalayn (Tanzil), altafsir 1008 (cl3), Şâmile 12876 (cl2), Shia 2669 (cl4).
 Esasın ayrıldığı yerde ötekilerin birleştiği okuyuş alınır; her değişiklik nusha-farklari.txt'ye yazılır. KAY=<openiti klasörü>"""
 import json,re,os,sys,collections
 from rapidfuzz.distance import Levenshtein as Lv
@@ -38,7 +38,7 @@ N['alt']=T
 def dizi(t,ac,ka):return ton(tz(t),ac,ka)
 es=[]
 for f in('1','2'):
-    d=json.load(open(f'data/medreseler/metin/celaleyn-{f}.json',encoding='utf8'))
+    d=json.load(open(f'tools/medreseler/kaynak/celaleyn/esas-{f}.json',encoding='utf8'))
     for k in d:es+=dizi(' '.join(re.sub(r'^[>=] ?|= \d+ سورة \S+( \S+)? <','',p) for p in d[k]),'{','}')
 x=open(K+'cl2.txt',encoding='utf8').read().split('#META#Header#End#')[1];x=re.sub(r'# PageV\d+P\d+','',x);x=re.sub(r'^#+ ?(\|.*)?','',x,flags=re.M);shm=dizi(x,'{','}')
 x=open(K+'cl4.txt',encoding='utf8').read().split('#META#Header#End#')[1];x=re.sub(r'PageV\d+P\d+','',x);x=re.sub(r'^#+ ?(\|.*)?','',x,flags=re.M);x=tz(x).replace('* (','{').replace(') *','}').replace('*',' ');x=re.sub(r'\(\d+\)','',x);sh=dizi(x,'{','}')

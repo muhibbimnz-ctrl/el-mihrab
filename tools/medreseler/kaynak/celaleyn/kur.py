@@ -37,7 +37,7 @@ def oku(f):
         if not l:continue
         y=f'{os.path.basename(f)}:{no}'
         if l[0]=='#':
-            m=re.match(r'# (\d+):(\d+)-(\d+) \| (.+)$',l);assert m,y;U={'s':int(m[1]),'a':int(m[2]),'b':int(m[3]),'t':m[4],'g':[],'o':[]};continue
+            m=re.match(r'# (\d+):(\d+)-(\d+) \| (.+)$',l);assert m,y;U={'s':int(m[1]),'a':int(m[2]),'b':int(m[3]),'t':({'i':'İ','ı':'I'}.get(m[4][0]) or m[4][0].upper())+m[4][1:],'g':[],'o':[]};continue
         if l[:3]=='b: ':U['g'].append((l[3:],y));continue
         m=re.match(r'@(\d+)(?:-(\d+))?$',l)
         if m:c={'n':int(m[1]),'m':int(m[2] or m[1]),'t':[],'k':[]};U['o'].append(c);continue
@@ -45,6 +45,7 @@ def oku(f):
         if l[:3]=='k: ':c['k'].append((l[3:],y))
         else:c['t'].append((l,y))
     return U
+SAR=['']+re.search(r'(الفاتحة\|البقرة[^"\']*)',open('index.html',encoding='utf8').read())[1].split('|')
 M=json.load(open(D+'metin.json',encoding='utf8'));BA=json.load(open(D+'basliklar.json',encoding='utf8'));SY={}
 def say(s):
     if s not in SY:
@@ -63,7 +64,7 @@ for u in U:
         if '[[' in t or ']]' in t:HATA.append(y+' dipnot biçimi')
         return t
     z={'s':s,'a':u['a'],'b':u['b'],'t':u['t'],'g':[],'d':[],'o':[]}
-    if u['a']==1 and s:z['h']=BA[str(s)]
+    if u['a']==1 and s:z['h']=BA[str(s)];z['ad']=SAR[s]
     for t,y in u['g']:z['g'].append(isle(t,y,z['d']))
     if u['a']==1 and s>0 and not u['g']:HATA.append(f'{s} sûre bilgisi yok')
     for c in u['o']:

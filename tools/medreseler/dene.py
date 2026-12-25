@@ -66,12 +66,13 @@ with sync_playwright() as P:
             g.evaluate('''k=>{const t=new Date(),s=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');localStorage.setItem('medreseler',JSON.stringify({d:{[k]:1,emsile:2},b:{[k]:1},t:{[k]:{0:1}},s:{[k]:{0:80}},a:{[k]:{0:75}},son:[k,1],pl:[{k,b:s,g:30}],
               i:[{k,n:0,p:0,x:'يَقُولُ رَاجِي رَحْمَةِ الْغَفُورِ دَوْمًا سُلَيْمَانُ هُوَ الْجَمْزُورِي'}],w:[{w:'رَاجِي',m:'uman, ümit eden',k,n:0,g:s,z:0}]}))}''',k0);g.reload();g.wait_for_selector('.mk')
             n=dict((k,g.evaluate(f'OKU["{k}"]||0')) for k in A.kitap);SR=dict((k,g.evaluate(f'!!SERH["{k}"]')) for k in A.kitap)
+            TF=dict((k,g.evaluate(f'!!TEF["{k}"]')) for k in A.kitap)  # tefsir düzeni: yalnız Oku
             MD=g.evaluate('M.map(m=>[m.id,m.s.length])')
             L=[('medreseler',1),('oku',1),('calismam',1),('kelime',1),('karsilastir',1),('rehber',1),(f'plan-{k0}',1)]+[(f'm-{m}-{i}',m=='dogu' and i==1) for m,s in MD for i in range(1,s+1)]
             for k in A.kitap:
-                L+=[(f'k-{k}-dogu',1)]+([(f'deneme-{k}',1)] if SR[k] else [])
+                L+=[(f'k-{k}-dogu',1)]+([(f'deneme-{k}',1)] if SR[k] and not TF[k] else [])
                 if not n[k]:print('METİN YOK',k);continue
-                L+=[(f'{m}-{k}-{i}',i==0 or A.hepsi) for i in range(n[k]) for m in ('owaes' if SR[k] else 'oes')]
+                L+=[(f'{m}-{k}-{i}',i==0 or A.hepsi) for i in range(n[k]) for m in ('o' if TF[k] else 'owaes' if SR[k] else 'oes')]
             def cek(ad):g.screenshot(path=os.path.join(D,ad+'.png'))
             def olc(ek=''):
                 global say
