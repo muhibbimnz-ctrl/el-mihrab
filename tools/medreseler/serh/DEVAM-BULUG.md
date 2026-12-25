@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**58 ünite, 1–225. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitler, ezan ve namazın şartları babları). **Sıradaki: كتاب الصلاة · باب سترة المصلي, 226. hadis**; `bulug1.txt`’nin sonuna eklenir (şerh `bt 2/353`’ten başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**68 ünite, 1–264. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere, **dosya tamam**). **Sıradaki: كتاب الصلاة · باب صفة الصلاة, 265. hadis**; yeni dosya `bulug2.txt` açılır (ilk satırı `bulug1.txt`’deki gibi), şerh `bt 2/415`’ten sonradır. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -30,6 +30,10 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 259. hadis: müellif “muttefekun aleyh” der; elimizdeki Müslim metninde bulunamadı, Buhârî 439’dadır. Şerhte bildirildi.
+- 256. hadis: Ebû Dâvûd’daki lafız (no 4490) «نهى … أن يستقاد في المسجد…» şeklindedir. Şerhte bildirildi.
+- 255. hadis: Züheyrî neşrinde «قال» düşmüş; Fahl neşrine göre eklendi. 253. hadiste «ينشد/أنشد» şiir mânâsına göre «يُنْشِدُ/أُنْشِدُ» harekelendi.
+- 250–251. hadisler: kabir üstüne mescit yapmanın hükmü yalnız Hanbelî kitabından (el-Mugnî 2/379) okundu; öteki üç mezhep yazılmadı.
 - 226. hadis: «من الإثم» sözü Buhârî’nin yalnız Küşmîhenî rivayetindedir (Mağribî 2/355); müellif “lafız Buhârî’nindir” der. Şerhte bildirildi.
 - 227. hadis: üç arşın ile koyun geçimi rivayetlerinin birleştirilmesini Mağribî (2/357) ile ez-Zahîre (2/157) ters yönde nakleder; ikisi de yazıldı.
 - 233. hadis: «فإن معه القرين» Müslim’de (no 1130) Ebû Saîd’in değil İbn Ömer’in rivayetidir. Şerhte bildirildi.
@@ -101,7 +105,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الصلاة · باب شروط الصلاة | 204–225 | 23 | 6 | yazıldı |
 | كتاب الصلاة · باب سترة المصلي | 226–235 | 10 | 3 | yazıldı |
 | كتاب الصلاة · باب الحث على الخشوع في الصلاة | 236–248 | 13 | 3 | yazıldı |
-| كتاب الصلاة · باب المساجد | 249–264 | 16 | 4 | |
+| كتاب الصلاة · باب المساجد | 249–264 | 16 | 4 | yazıldı |
 
 ### bulug2.txt — Namaz: kılınışı, sehiv secdesi, nâfile (hadis 265–392)
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
