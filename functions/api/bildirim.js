@@ -5,7 +5,9 @@
    Gerekenler (HESAP-KURULUM.md → "Namaz vakti bildirimleri"): D1 veritabanı, Pages projesinde VAKIT_DB bağlantısı.
      GET    /api/bildirim?anahtar=1     → {anahtar}  (VAPID açık anahtarı; ilk çağrıda üretilir)
      POST   /api/bildirim  {abonelik, zamanlar:[unix saniye]}
-     DELETE /api/bildirim  {endpoint} */
+     DELETE /api/bildirim  {endpoint, auth}
+   Bildirimler girişsiz de çalışır; bu yüzden aboneliğin sahibi Google hesabıyla değil, aboneliğin gizli anahtarıyla (keys.auth) tanınır.
+   Bu anahtarı yalnız o telefon bilir: adresi öğrenen biri aboneliği silemez, planını da değiştiremez. */
 import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
 const GOVDE = 32768, GUNLUK = 200; /* IP başına günde en çok 200 kayıt: her kayıt D1'e yüzlerce satır yazar. Mobil operatörde çok kişi aynı IP'yi paylaşır. */
 let hazir = false;
@@ -39,6 +41,20 @@ export function gecerli(ep) {
   } catch (e) { return false; }
 }
 
+/* Tarayıcının ürettiği gerçek anahtarlar: p256dh 65 baytlık P-256 noktası (0x04 ile başlar), auth 16 bayt */
+function anahtarlar(k) {
+  const al = (s, n) => { if (typeof s !== 'string' || !/^[A-Za-z0-9_-]+={0,2}$/.test(s) || s.length > 100) return null;
+    s = s.replace(/=+$/, ''); try { const b = atob(s.replace(/-/g, '+').replace(/_/g, '/')); return b.length === n ? [s, b] : null; } catch (e) { return null; } };
+  const p = al(k && k.p256dh, 65), a = al(k && k.auth, 16);
+  return p && a && p[1].charCodeAt(0) === 4 ? { p256dh: p[0], auth: a[0] } : null;
+}
+/* Kayıtlı aboneliğin gizli anahtarı: kayıt yoksa undefined, eski kayıtta anahtar yoksa null */
+async function kayitliAuth(db, ep) {
+  const r = await db.prepare('SELECT abonelik FROM abone WHERE endpoint = ?').bind(ep).first();
+  if (!r) return undefined;
+  try { const a = JSON.parse(r.abonelik).keys.auth; return typeof a === 'string' ? a.replace(/=+$/, '') : null; } catch (e) { return null; }
+}
+
 export async function onRequestGet({ request, env }) {
   if (!env.VAKIT_DB) return cevap({ hata: 'kurulmadi' }, 503);
   await kur(env.VAKIT_DB);
@@ -51,12 +67,15 @@ export async function onRequestPost({ request, env }) {
   const { veri: g, cevap: olmaz } = await govde(request, GOVDE); if (olmaz) return olmaz;
   const ab = g.abonelik, ep = ab && ab.endpoint;
   if (!ep || !gecerli(ep)) return cevap({ hata: 'abonelik' }, 400);
+  const keys = anahtarlar(ab.keys); if (!keys) return cevap({ hata: 'anahtar' }, 400);
+  if (!Array.isArray(g.zamanlar) || g.zamanlar.length > 1000 || !g.zamanlar.every(z => Number.isFinite(z))) return cevap({ hata: 'zamanlar' }, 400);
   const db = env.VAKIT_DB; await kur(db);
   const bekle = await gunlukSay(db, 'bildirim', ipAnahtar(request), GUNLUK); if (bekle) return cokIstek(bekle);
-  const simdi = Math.floor(Date.now() / 60000), ust = simdi + 31 * 1440;
-  const dk = [...new Set((Array.isArray(g.zamanlar) ? g.zamanlar : []).map(z => Math.floor(+z / 60)).filter(d => d > simdi && d < ust))].slice(0, 400);
+  const eski = await kayitliAuth(db, ep); if (eski && eski !== keys.auth) return cevap({ hata: 'sahip' }, 403);
+  const simdi = Math.floor(Date.now() / 60000), ust = simdi + 15 * 1440; /* telefon en çok 14 günlük plan yollar */
+  const dk = [...new Set(g.zamanlar.map(z => Math.floor(z / 60)).filter(d => d > simdi && d < ust))].slice(0, 400);
   const is = [
-    db.prepare('INSERT INTO abone (endpoint, abonelik, guncel) VALUES (?, ?, ?) ON CONFLICT(endpoint) DO UPDATE SET abonelik = excluded.abonelik, guncel = excluded.guncel').bind(ep, JSON.stringify(ab).slice(0, 2000), Date.now()),
+    db.prepare('INSERT INTO abone (endpoint, abonelik, guncel) VALUES (?, ?, ?) ON CONFLICT(endpoint) DO UPDATE SET abonelik = excluded.abonelik, guncel = excluded.guncel').bind(ep, JSON.stringify({ endpoint: ep, keys }), Date.now()),
     db.prepare('DELETE FROM plan WHERE endpoint = ?').bind(ep)
   ];
   dk.forEach(d => is.push(db.prepare('INSERT OR IGNORE INTO plan (endpoint, dakika) VALUES (?, ?)').bind(ep, d)));
@@ -69,6 +88,10 @@ export async function onRequestDelete({ request, env }) {
   const { veri: g, cevap: olmaz } = await govde(request, GOVDE); if (olmaz) return olmaz;
   if (typeof g.endpoint !== 'string' || !g.endpoint || g.endpoint.length > 1200) return cevap({ hata: 'endpoint' }, 400);
   const db = env.VAKIT_DB; await kur(db);
+  /* Cevap her durumda aynıdır: adresin kayıtlı olup olmadığı anlaşılmaz. Anahtarı yollamayan eski sürümde telefon aboneliği
+     kendisi kapatır; bildirim sunucusu 410 döndürünce Worker kaydı siler. */
+  const auth = await kayitliAuth(db, g.endpoint);
+  if (auth && (typeof g.auth !== 'string' || g.auth.replace(/=+$/, '') !== auth)) return cevap({ tamam: 1 });
   await db.batch([db.prepare('DELETE FROM plan WHERE endpoint = ?').bind(g.endpoint), db.prepare('DELETE FROM abone WHERE endpoint = ?').bind(g.endpoint)]);
   return cevap({ tamam: 1 });
 }

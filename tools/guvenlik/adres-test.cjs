@@ -2,10 +2,10 @@
    Çalıştırma: node tools/guvenlik/adres-test.cjs [--csp] [--parca=1/2]   (playwright gerekir). Dış adreslere istek gitmez. */
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), p = require('path');
 const R = p.resolve(__dirname, '../..'), T = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.wasm': 'application/wasm' };
-const CSP = process.argv.includes('--csp') && fs.readFileSync(R + '/_headers', 'utf8').match(/Content-Security-Policy-Report-Only: (.*)/)[1];
+const CSP = process.argv.includes('--csp') && fs.readFileSync(R + '/_headers', 'utf8').match(/Content-Security-Policy: (.*)/)[1];
 const sunucu = http.createServer((q, r) => { let u; try { u = decodeURIComponent(q.url.split('?')[0]) } catch (e) { r.writeHead(400); return r.end() }
   const f = p.join(R, u === '/' ? 'index.html' : u); if (!f.startsWith(R) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end() }
-  r.writeHead(200, { 'content-type': T[p.extname(f)] || 'application/octet-stream', ...(CSP ? { 'content-security-policy-report-only': CSP } : {}) }); fs.createReadStream(f).pipe(r) });
+  r.writeHead(200, { 'content-type': T[p.extname(f)] || 'application/octet-stream', ...(CSP ? { 'content-security-policy': CSP } : {}) }); fs.createReadStream(f).pipe(r) });
 const X = '<img src=x onerror=window.__xss=1>', E = encodeURIComponent(X), KOTU = ['%', '__proto__', 'constructor', E, X];
 /* {} yerine kötü değerler konur; ilk adres sayfanın normal hâlidir */
 const YOL = { 'index.html': ['#{}', '?b={}', '#kuran/{}', '?s={}&a={}'], 'medrese.html': ['#/{}', '#/kitap/{}', '#/oku/{}/{}', '#/calisma/{}/{}', '#/yds/{}/{}', '#/modern/{}', '#/kuran/{}/{}', '#/kk/s/{}/{}', '#/kk/sozluk/k/{}', '#/kk/kavram/{}', '#/yol/{}', '#/calismalar/{}'],

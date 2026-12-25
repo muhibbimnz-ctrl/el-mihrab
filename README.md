@@ -6,6 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Güvenlik düzeltmeleri (26 Aralık 2026, sw v1152)
+- Kitaplık yedeği yüklenirken süzülür (`kitaplik.js?v=11`), bildirim aboneliği yalnız sahibince değiştirilir (`functions/api/bildirim.js`, `vakit.js?v=8`), CSP zorunlu, HSTS 1 yıl, geliştirme dosyaları siteden verilmez. Ayrıntı ve kurallar: `HESAP-KURULUM.md` > Güvenlik.
+
 ## Bilgisayar genişliği, geri düğmeleri ve Google sayfaları (25 Aralık 2026, sw v1138)
 - `genis.css`: Sesli Kitaplık dışında bütün sayfalarda `</head>`'den hemen önce. Genişlik kuralları yalnız fareli ve 1100px+ ekranda çalışır; telefon ve tablet değişmez. `<html data-gs="…">` sayfanın türünü söyler (dosyanın başındaki açıklama). Dosya değişince `?v=` bütün sayfalarda ve `sw.js`'te artırılır.
 - Dünya Medreseleri okuma ekranı bilgisayarda PDF sayfası gibi tek geniş sayfadır; yandaki ünite ve kelime panelleri orada gizlidir (ünite üstteki listeden seçilir).

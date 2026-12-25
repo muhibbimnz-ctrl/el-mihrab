@@ -84,7 +84,7 @@ function medrese(id,s){const m=Mb(id);if(!m)return medreseler();s=Math.min(m.s.l
 }
 /* ——— kitap sayfası ——— */
 let pdfP;const pdfler=()=>pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=6',{cache:'no-cache'}).then(r=>r.json()).then(j=>j.k).catch(x=>{pdfP=null;throw x}));
-let okP;const okuyucuJs=()=>window.Kitaplik?Promise.resolve():okP||(okP=new Promise((o,n)=>{const s=document.createElement('script');s.src='kitaplik.js?v=10';s.onload=o;s.onerror=()=>{okP=null;n()};document.head.appendChild(s)}));
+let okP;const okuyucuJs=()=>window.Kitaplik?Promise.resolve():okP||(okP=new Promise((o,n)=>{const s=document.createElement('script');s.src='kitaplik.js?v=11';s.onload=o;s.onerror=()=>{okP=null;n()};document.head.appendChild(s)}));
 const APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
 async function pdfAc(k,i,indir){try{const A=await pdfler();let P=A[bag(k).p];while(P&&P.r)P=A[P.r];const c=P.c[i];await okuyucuJs();const il=/^mds:/.test(bag(k).p)?K[k][4]:bag(k).p.replace(/^kut:/,'').replace(/[:\d].*$/,'').replace('usul','fikih');
  Kitaplik[indir?'acUrl':'acCanli'](P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1],{id:'ihk-'+bag(k).p+'-'+i,ad:K[k][0]+(c[0]?' — '+c[0]:''),ilim:il,ilimAd:ILIM[K[k][4]],boyut:c[2]*1024});bugun()}catch(x){ts('Kitap açılamadı; internet bağlantını kontrol et')}}

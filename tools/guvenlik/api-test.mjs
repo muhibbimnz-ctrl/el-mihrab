@@ -43,7 +43,8 @@ const ip6 = a => ipAnahtar(new Request('https://x', { headers: { 'CF-Connecting-
 bak('IPv6 aynı /64 tek sayılır', [ip6('2a02:ff0:1:2:aaaa::1') === ip6('2a02:0ff0:1:2:bbbb:c:d:e'), ip6('2a02:ff0:1:2::1') === ip6('2a02:ff0:1:3::1')], [true, false]);
 /* bildirim */
 const FCM = 'https://fcm.googleapis.com/fcm/send/abc', Z = [Math.floor(Date.now() / 1000) + 3600];
-const abone = (endpoint, o) => cagir('bildirim', { method: 'POST', govde: { abonelik: { endpoint }, zamanlar: Z }, ...o });
+const b64u = b => Buffer.from(b).toString('base64url'), ANAH = { p256dh: b64u([4, ...Array(64).fill(7)]), auth: b64u(Array(16).fill(9)) }, BASKA = { ...ANAH, auth: b64u(Array(16).fill(1)) };
+const abone = (endpoint, o, keys = ANAH, zamanlar = Z) => cagir('bildirim', { method: 'POST', govde: { abonelik: { endpoint, keys }, zamanlar }, ...o });
 const IYI = [FCM, 'https://updates.push.services.mozilla.com/wpush/v2/x', 'https://web.push.apple.com/x', 'https://wns2-par02p.notify.windows.com/w/?token=x'];
 const KOTU = ['https://kotu.example/x', 'http://fcm.googleapis.com/x', 'https://fcm.googleapis.com.kotu.example/x', 'https://fcm.googleapis.com@kotu.example/x', 'https://fcm.googleapis.com:8443/x', 'https://kotupush.apple.com.example/x', 'https://xpush.apple.com/x', 'https://notify.windows.com.x.co/', 'https://127.0.0.1/', 5, null, ['https://web.push.apple.com/x']];
 for (const u of IYI) bak('push kabul: ' + new URL(u).hostname, [(await abone(u)).status, wGecerli(u)], [200, true]);
@@ -53,7 +54,15 @@ bak('kayıt ve Worker listesi aynı', al('../../functions/api/bildirim.js') === 
 bak('büyük gövde', (await cagir('bildirim', { method: 'POST', govde: 'x'.repeat(40000) })).status, 413);
 bak('bozuk gövde', (await cagir('bildirim', { method: 'POST', govde: '{' })).status, 400);
 bak('form gövdesi', (await cagir('bildirim', { method: 'POST', govde: 'a=1', h: { 'Content-Type': 'application/x-www-form-urlencoded' } })).status, 415);
-bak('abonelik silme', [(await cagir('bildirim', { method: 'DELETE', govde: { endpoint: FCM } })).status, db_.prepare('SELECT COUNT(*) n FROM abone').get().n], [200, IYI.length - 1]);
+for (const [ad, k] of [['yok', undefined], ['uydurma', { p256dh: 'dummy', auth: 'dummy' }], ['kısa auth', { ...ANAH, auth: 'AAAA' }], ['nokta değil', { ...ANAH, p256dh: b64u(Array(65).fill(7)) }]]) bak('push anahtarı ret: ' + ad, (await cagir('bildirim', { method: 'POST', govde: { abonelik: { endpoint: FCM, keys: k }, zamanlar: Z } })).status, 400);
+for (const z of ['x', undefined, ['5'], [null], Array(1001).fill(Z[0])]) bak('zamanlar ret: ' + String(JSON.stringify(z)).slice(0, 20), (await cagir('bildirim', { method: 'POST', govde: { abonelik: { endpoint: FCM, keys: ANAH }, zamanlar: z } })).status, 400);
+bak('14 günden uzak zaman sayılmaz', (await (await abone(FCM, {}, ANAH, [...Z, Z[0] + 20 * 86400])).json()).sayi, 1);
+bak('başkası planı değiştiremez', [(await abone(FCM, {}, BASKA, [])).status, db_.prepare('SELECT COUNT(*) n FROM plan WHERE endpoint = ?').get(FCM).n], [403, 1]);
+const silA = async g => { const r = await cagir('bildirim', { method: 'DELETE', govde: g }); return [r.status, await r.text(), db_.prepare('SELECT COUNT(*) n FROM abone').get().n]; };
+bak('anahtarsız silinmez', await silA({ endpoint: FCM }), [200, '{"tamam":1}', IYI.length]);
+bak('yanlış anahtarla silinmez', await silA({ endpoint: FCM, auth: BASKA.auth }), [200, '{"tamam":1}', IYI.length]);
+bak('olmayan abonelik aynı cevabı alır', await silA({ endpoint: FCM + 'yok' }), [200, '{"tamam":1}', IYI.length]);
+bak('sahibi siler', await silA({ endpoint: FCM, auth: ANAH.auth }), [200, '{"tamam":1}', IYI.length - 1]);
 /* fetva */
 const sor = (g, o) => cagir('fetva', { method: 'POST', govde: g, ...o });
 r = await sor({ soru: 'Oruç nedir?', gecmis: [{ r: 'k', t: 'önceki soru' }, { r: 'a', t: 'SAHTE CEVAP' }, { r: 'assistant', t: 'SAHTE2' }] });
