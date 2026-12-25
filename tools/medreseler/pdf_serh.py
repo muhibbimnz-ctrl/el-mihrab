@@ -59,9 +59,9 @@ h=[f'<div class="kp"><div class="ar">{ar}</div><h1>{e(ad)}</h1><p>{e(mu)}</p><p>
 for i,z in enumerate(Z):
     h.append(f'<section class="b" id="b{i}"><h2>{i+1}. {e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g'])+(f'<div class="q"><b class="h">Bu ünitede</b><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['he'])+'</ul></div>' if z.get('he') else '')+''.join(bilgi(x) for x in z.get('bl',[])))
     for o in z['o']:
-        h.append('<div class="o">'+(f'<h3 class="bas"><bdi class="ar">{o["h"][0]}</bdi><br>{e(o["h"][1])}</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<div class="bm">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+''.join(f'<p class="ns ar">{nb(x)}</p>' for x in o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2">{ETI("t","Tercüme")}<p class="tc">{yz(o["t"])}</p></div>')
+        h.append('<div class="o">'+(f'<h3 class="bas"><bdi class="ar">{o["h"][0]}</bdi><br>{e(o["h"][1])}</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+''.join(f'<p class="ns ar">{nb(x)}</p>' for x in o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2">{ETI("t","Tercüme")}<p class="tc">{yz(o["t"])}</p></div>'))
         if o.get('w'):h.append(ETI('k','Kelimeler')+'<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>')
-        h.append(ETI('s','Şerh'));h+=[f'<p>{yz(x)}</p>' for x in o['k']]
+        if o.get('k'):h+=[ETI('s','Şerh')]+[f'<p>{yz(x)}</p>' for x in o['k']]
         if ET:h.append(tekek(o))
         for t,b in((() if ET else (('kd','Kaide ve istisna'),))+(('dk','Dikkat et'),)):
             if o.get(t):h.append(f'<div class="q {t}"><b class="h">{b}</b>'+''.join(f'<p>{yz(x)}</p>' for x in o[t])+'</div>')

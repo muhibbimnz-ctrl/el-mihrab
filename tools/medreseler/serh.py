@@ -3,6 +3,7 @@ Kullanım (depo kökünden):  python3 tools/medreseler/serh.py tuhfe
 Biçim: ## Arapça | Türkçe · g: bölüm girişi · b: صدر | عجز (yeni öbek; art arda b: aynı öbek) · t: tercüme · w: kelime = mânâ; …
  k: şerh paragrafı · kd: kaide/istisna · dk: dikkat · or: sûre:âyet | kelimeler | izah (Kur'an'dan doğrulanır, mushaf yazısı alınır)
  p: harekeli nesir paragrafı (b: yerine) · hd: kitap | hadis parçası (Arapça) | tercüme ve izah (data/hadis/ara/<kitap>.json'da aranır)
+ sr: alt başlık → metinsiz şerh öbeği (konu ünitesi: önce bütün p:/t: çiftleri, sonra sr: öbekleri; w: k: hd: ky: … sr: altındadır)
  oz: bölüm özeti maddesi · al: açık uçlu temrin | cevap
  ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir). k/kd/dk içinde [^1] yazılırsa kutu “Dipnotlar” olur, ky: satırları sırayla numaralanır
  ar: Arapça karşılığı (isteğe bağlı, tek satır)
@@ -34,13 +35,14 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
         if not l or (l[0]=='#' and l[:2]!='##'):continue
         if l[:2]=='##':a,t=[x.strip() for x in l[2:].split('|')];c={'a':a,'t':t,'g':[],'o':[],'s':[],'oz':[],'al':[]};B.append(c);o=None;continue
         if l[0]=='|':tb['t'].append([x.strip() for x in l.strip('|').split('|')]);continue
+        if l[:4]=='sr: ':o={'sh':l[4:].strip()};c['o'].append(o);continue
         m=re.match(r'(g|b|p|t|w|kd|k|dk|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
         if t=='g':c['g'].append(v)
         elif t=='b':
             if o is None or 't' in o:o={'b':[]};c['o'].append(o)
             p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';o['b'].append(p)
         elif t=='p':
-            if o is None or 't' in o:o={'p':[]};c['o'].append(o)
+            if o is None or 't' in o or 'sh' in o:o={'p':[]};c['o'].append(o)
             o['p'].append(v)
         elif t=='l':
             p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';o.setdefault('l',[]).append(p)
@@ -62,9 +64,9 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
 if X:raise SystemExit(f'{X} misal bulunamadı')
 for b in B:
     for x in b['o']:
-        assert x.get('t') and x.get('k'),x
+        assert x.get('k') if 'sh' in x else x.get('t') and (x.get('k') or any('sh' in q for q in b['o'])),x
         dn={int(q) for u in('k','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
-        assert not dn or dn==set(range(1,len(x.get('ky',[]))+1)),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),x['t'][:60])
+        assert not dn or dn==set(range(1,len(x.get('ky',[]))+1)),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
         for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
 y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
