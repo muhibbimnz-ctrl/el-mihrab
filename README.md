@@ -16,7 +16,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Tanıtım resimleri `img/tanitim/2026-12-*.webp`; yenilenirken dosya adı değiştirilir ki telefonda eskisi kalmasın.
 - `sw.js`: yeni sürümde değişmeyen resimler eski önbellekten taşınır, listede olmayan eski sayfalar da yenilenir (`liste()`).
 
-## Yarışma açıldı, telefon ölçüleri, bölüm simgeleri (25 Aralık 2026, sw v1142)
+## Yarışma açıldı, telefon ölçüleri, bölüm simgeleri (25 Aralık 2026, sw v1143)
 - **Yarışma açık** (`BAKIM=false`): sıralama Firestore'dan D1'e taşındı, puanı sunucu yazar (`functions/api/yarisma.js`; ayrıntı `HESAP-KURULUM.md`). `Yarisma.liste/istek`.
 - **Sesli Kitaplık:** kategoriler yatay satır; büyük başlık kayınca sabit logo şeridi (`#skYap`).
 - **Ana sayfa:** arama simgesi kalktı, ayar en sağda 36px.

@@ -481,5 +481,6 @@ yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.i
 
 /* Sabit logo şeridi: büyük başlık yukarı kayınca görünür (kalp ve geri düğmeleri başlıktakilerle aynı işi yapar) */
 (function(){var h=document.querySelector('.sk-hd'),y=document.getElementById('skYap');if(!h||!y||!window.IntersectionObserver)return;
+ y.querySelector('a').onclick=function(e){e.preventDefault();h.querySelector('.geri').click()};
  y.querySelector('.kalp').onclick=function(){document.getElementById('skKut').click()};
  new IntersectionObserver(function(e){var v=e[e.length-1].isIntersecting;y.classList.toggle('on',!v);y.inert=v},{rootMargin:'-54px 0px 0px 0px'}).observe(h)})();
