@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**34 ünite, 1–125. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest, mest, abdesti bozanlar, tuvalet âdâbı, gusül). **Sıradaki: باب التيمم, 126. hadis** (`bt 2/135`’ten başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**37 ünite, 1–137. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest, mest, abdesti bozanlar, tuvalet âdâbı, gusül, teyemmüm). **Sıradaki: باب الحيض, 138. hadis** (`bt 2/171`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -30,6 +30,8 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - 77. hadis: Mağribî (2/48) Abdullah b. Ebî Bekir’i Hz. Ebû Bekir’in oğlu diye tanıtır; Muvatta’daki sened (uygulamadaki no 1552) onun Abdullah b. Ebî Bekir b. Muhammed b. Amr b. Hazm olduğunu gösterir. Tanıtım şerhe alınmadı.
 - 80–81 ve 82–85. hadisler birlikte (tek tercüme altında) işlendi.
 - Hareke: `bulug.txt`’de `°`/`¿` işareti olmayan hadislerde de yanlış hareke çıkıyor (32–57 arasında 12 yer düzeltildi: «سَمِعْتَ»→«سَمِعْتُ», «أَتَى»→«أُتِيَ» gibi). Her babda metin yazmadan önce baştan okunur.
+- 133. hadis: Mağribî (2/160) vakit içinde su bulanın namazı yeniden kılmasını “çoğunluğun” görüşü sayar; el-Mugnî 1/179 dört mezhebin aksini söylediğini yazar. Şerhte dört mezhebin görüşü verildi.
+- el-Hidâye 1/32’de «ولا يجوز المسح على الجبائر» dizgi hatasıdır; gerekçesi ve devamı «ويجوز» olduğunu gösterir.
 - 113. hadis: Sümâme’ye guslün **emredildiği** Buhârî–Müslim’de yoktur, yalnız guslettiği anlatılır (Mağribî 2/109). Şerhte bildirildi.
 - 116. hadis: Tirmizî sahih, Şâfiî ve Nevevî’ye göre çoğunluk zayıf sayar.
 - 94. hadis: «رواه» sözünün sahibi üç nüshada da boştur; metinde öyle bırakıldı, şerhte bildirildi.
@@ -62,7 +64,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الطهارة · باب نواقض الوضوء | 67–85 | 19 | 5 | yazıldı |
 | كتاب الطهارة · باب قضاء الحاجة | 86–107 | 22 | 5 | yazıldı |
 | كتاب الطهارة · باب الغسل وحكم الجنب | 108–125 | 18 | 4 | yazıldı |
-| كتاب الطهارة · باب التيمم | 126–137 | 12 | 3 | |
+| كتاب الطهارة · باب التيمم | 126–137 | 12 | 3 | yazıldı |
 | كتاب الطهارة · باب الحيض | 138–150 | 13 | 3 | |
 
 ### bulug1.txt — Namaz: vakitler, ezan, şartlar, sütre, huşû, mescitler (hadis 151–264)
