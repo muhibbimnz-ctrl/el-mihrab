@@ -122,11 +122,13 @@ body,button,input[type=text],table.pt td{font-family:"MX Sans",system-ui,-apple-
 <div class="kart bakim" id="bakim" role="status" hidden><b>Sıralama geçici olarak kapalı</b><span>Puanların doğruluğunu güvenceye alıyoruz. Çalışmaların kaydedilmeye devam ediyor, puanın silinmez. Bu sürede yeni katılım ve ad değişikliği yapılamaz.</span></div>
 <div class="kat" id="tS"><button data-t="puan" class="on">Genel</button><button data-t="kur">Kur’an</button><button data-t="kit">Kitap</button><button data-t="dil">Diller</button><button data-t="med">Medrese</button><button data-t="iht">İhtisas</button><button data-t="kad">Kadem · YDS</button></div>
 <p class="sure" id="sure"></p>
-<div id="benK"></div>
+<div id="ustK"></div>
 <div id="kursu"></div>
 <div class="liste" id="liste"><div class="bos">Yükleniyor…</div></div>
+<div id="benK" style="margin-top:14px"></div>
 <section class="kart esas" style="margin-top:14px"><h2>Yarışmanın esasları</h2><ol><li>Puan yalnız uygulamadaki çalışmadan hesaplanır.</li><li>Sıralama puanını sunucu verir ve günde en çok 500 puan sayar; acele değil, devamlılık kazandırır.</li><li>Sıralama 25 Aralık 2026’da herkes için yeniden başladı. Künyendeki puan bütün birikimini, sıralama katıldığın günden sonrasını gösterir.</li><li>Haftalık sıralama pazartesi, aylık sıralama ayın ilk günü yeniden başlar.</li><li>Hile yapanın kaydı silinir.</li></ol><button type="button" class="btn ikinci" id="ptB">Puan cetveli ve ünvanlar</button></section>
-<p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin. <a href="gizlilik.html">Gizlilik</a></p>
+<p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin.</p>
+<div id="takK"></div>
 </main>
 <script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12"></script><script src="yarisma.js?v=7"></script>
 <script>
@@ -139,7 +141,7 @@ function tost(m){var t=document.createElement('div');t.className='tost';t.textCo
 function sayi(n){return Number(n||0).toLocaleString('tr-TR')}
 function bas(ad){var p=String(ad||'?').trim().split(/[\s._\-]+/).filter(Boolean);return e(((p[0]||'?')[0]+(p[1]?p[1][0]:'')).toLocaleUpperCase('tr'))}
 var BAKIM=!!(Y&&Y.BAKIM);$('#bakim').hidden=!BAKIM;$('#tS').hidden=BAKIM;
-var U=null,yonetici=false,BIL={},sira=null,ben=null,kayitlar=[],DON='tum',TUR='puan',no=0;
+var TUMU=false,U=null,yonetici=false,BIL={},sira=null,ben=null,kayitlar=[],DON='tum',TUR='puan',no=0;
 function benMi(x){return !!U&&x.kid===J('yarisma.kid','')}
 var KADI={puan:'Genel',kur:'Kur’an',kit:'Kitap',dil:'Diller',med:'Medrese',iht:'İhtisas',kad:'Kadem · YDS'},DADI={tum:'Tüm zamanlar',ay:'Bu ay',hafta:'Bu hafta'};
 (function(){var q=new URLSearchParams(location.search).get('pano');if(q&&KADI[q]){TUR=q;return}var x=J('yarisma.sekme',null);if(x&&KADI[x[1]]&&DADI[x[0]]){DON=x[0];TUR=x[1]}})();
@@ -149,11 +151,11 @@ function ic(r){return {puan:sayi(r.gun)+' çalışma günü',kur:sayi(r.kuranSay
   dil:sayi(r.unite)+' ünite',med:sayi(r.medOkundu)+' bölüm · '+sayi(r.medAlistirma)+' alıştırma',iht:sayi(r.defterSayfa)+' sayfa · '+sayi(r.ihtOkundu)+' bölüm',kad:sayi(r.konu)+' konu testi · '+sayi(r.deneme)+' deneme'}[TUR]}
 
 /* Künye: ad, puan, alan alan döküm ve ünvan basamakları (girişsiz ve bakımda da görünür) */
-function kunye(r,ad,alt){var u=Y.unvan(r.puan),x=DON==='tum'?r:DON==='hafta'?r.h:r.a,ix=0;Y.UNVAN.forEach(function(v,i){if(r.puan>=v[0])ix=i});
-  return '<div class="kart kun"><div class="bs"><div><small>'+(ad?'Ünvanın: '+u.ad:'Ünvanın')+'</small><b>'+e(ad||u.ad)+'</b>'+(sira?'<small>'+KADI[TUR]+' sıralamasında '+sira+'. sıradasın · '+sayi(ben&&ben.d)+' puan</small>':'')+'</div><div class="pn"><small>'+DADI[DON]+'</small><b>'+sayi(x.puan)+'</b><small>puan</small></div></div>'+
+function kunye(r,ad){var u=Y.unvan(r.puan),x=DON==='tum'?r:DON==='hafta'?r.h:r.a,ix=0;Y.UNVAN.forEach(function(v,i){if(r.puan>=v[0])ix=i});
+  return '<div class="kart kun"><div class="bs"><div><small>'+(ad?'Ünvanın: '+u.ad:'Ünvanın')+'</small><b>'+e(ad||u.ad)+'</b>'+(sira?'<small>'+KADI[TUR]+' sıralamasında '+sira+'. sıradasın</small>':'')+'</div><div class="pn"><small>'+DADI[DON]+'</small><b>'+sayi(x.puan)+'</b><small>puan</small></div></div>'+
    '<dl aria-label="Alanlara göre puan">'+Y.KAT.map(function(k){return '<a href="'+YER[k[0]]+'"><dt>'+k[1]+'</dt><dd>'+sayi(x[k[0]])+'</dd></a>'}).join('')+'</dl>'+
    '<ol class="rutbe" aria-label="Ünvan basamakları">'+Y.UNVAN.map(function(v,i){return '<li class="'+(i<ix?'gec':i===ix?'su':'')+'"'+(i===ix?' aria-current="step"':'')+'>'+v[1]+'<small>'+sayi(v[0])+'</small></li>'}).join('')+'</ol>'+
-   '<p class="hed">'+(u.sonraki?u.sonraki[1]+' ünvanı için '+sayi(u.sonraki[0]-r.puan)+' puan kaldı.':'En yüksek ünvandasın.')+'</p>'+(alt||'')+'</div>'+takvim()}
+   '<p class="hed">'+(u.sonraki?u.sonraki[1]+' ünvanı için '+sayi(u.sonraki[0]-r.puan)+' puan kaldı.':'En yüksek ünvandasın.')+'</p>'+'</div>'}
 /* Çalışma takvimi: son 5 hafta, pazartesiden pazara */
 var YER={kur:'index.html?uygulama#okuma',kit:'sesli.html',dil:'diller.html',med:'medreseler.html',iht:'ihtisas.html',kad:'kadem.html'};
 function takvim(){var G=J('yarisma.gunler',[]);if(!Array.isArray(G))G=[];var v={},ad=function(t){return new Date(t+108e5).toISOString().slice(0,10)},n=Date.now(),gun=864e5,b=ad(n);G.forEach(function(g){v[g]=1});
@@ -163,12 +165,13 @@ function takvim(){var G=J('yarisma.gunler',[]);if(!Array.isArray(G))G=[];var v={
   return '<section class="kart tkv"><h2>Çalışma takvimi</h2><p>'+(seri?'<b>'+seri+' gündür</b> aralıksız çalışıyorsun.':'Bugün iki dakika çalışırsan yeni bir seri başlar.')+' Son beş haftada '+say+' gün.</p><div class="gn" role="img" aria-label="Son beş haftada '+say+' gün çalışıldı"><b>Pt</b><b>Sa</b><b>Ça</b><b>Pe</b><b>Cu</b><b>Ct</b><b>Pz</b>'+h+'</div></section>'}
 function benCiz(){
   var r=Y.hesapla(),ad=J('yarisma.ad',''),K=$('#benK');$('#ayarB').classList.toggle('var',!!(U&&ad));
-  if(BAKIM||!window.Hesap||!Hesap.hazir()){K.innerHTML=kunye(r,U&&ad);return}
-  if(!U){K.innerHTML=kunye(r,'','<button class="btn" id="gir">Sıralamaya girmek için Google ile giriş yap</button>');$('#gir').onclick=function(){Hesap.ac()};return}
-  if(!ad){katilCiz(r);return}
-  K.innerHTML=kunye(r,ad)}
+  var A=$('#ustK');K.innerHTML=kunye(r,U&&ad);$('#takK').innerHTML=takvim();
+  if(BAKIM||!window.Hesap||!Hesap.hazir()){A.innerHTML='';return}
+  if(!U){A.innerHTML='<button class="btn" id="gir" style="margin-bottom:14px">Sıralamaya girmek için Google ile giriş yap</button>';$('#gir').onclick=function(){Hesap.ac()};return}
+  if(!ad){if(!$('#kt'))katilCiz(r);return}
+  A.innerHTML=sira?'<p class="kart" style="display:flex;justify-content:space-between;gap:12px"><b>'+sira+'. sıradasın</b><span>'+sayi(ben&&ben.d)+' puan</span></p>':''}
 function katilCiz(r,eski){
-  var K=$('#benK');
+  var K=$('#ustK');
   K.innerHTML='<div class="kart katil"><h3>'+(eski?'Takma adını değiştir':'Yarışmaya katıl')+'</h3><p>Sıralamada görünecek takma adını yaz. Şu anki puanın <b>'+sayi(r.puan)+'</b>.</p>'+
    '<input type="text" id="ad" maxlength="20" autocomplete="off" placeholder="Takma ad (2–20 harf)" value="'+e(eski||'')+'"><div class="hata" id="hata"></div>'+
    (eski?'':'<div class="kural"><b>Yarışma kuralları</b><ul><li>Takma ad küfür, hakaret, müstehcen ifade ya da başka bir kişinin veya kurumun adını içeremez.</li><li>Bildirilen uygunsuz adlar incelenir ve sıralamadan kaldırılır.</li><li>Puan yalnız uygulamadaki çalışmadan hesaplanır; hile yapanların kaydı silinir.</li><li>Takma adın ve puanın herkese görünür; istediğin zaman ayrılabilirsin.</li></ul></div>'+
@@ -205,9 +208,11 @@ function nisan(i){var c=['#9A7433','#7C848E','#8F5A33'][i];return '<svg class="n
 function listeCiz(){
   var giz=J('yarisma.gizli',[]),L=kayitlar.filter(function(x){return giz.indexOf(x.kid)<0});
   $('#kursu').innerHTML='';
+  var toplam=L.length;if(!TUMU)L=L.slice(0,20);
   $('#liste').innerHTML=L.length?'<div class="lb"><span>Sıra</span><span>Ad ve ünvan</span><span>Puan</span><span></span></div>'+L.map(function(x,i){var b=benMi(x);
     return '<div class="sat'+(b?' benim':'')+'"><div class="n">'+(i<3?nisan(i):i+1)+'</div><div class="ad"><b>'+e(x.ad)+(b?' (sen)':'')+'</b><small>'+Y.unvan(x.puan||0).ad+'</small></div><div class="pu">'+sayi(x.d)+'</div>'+
-      (b?'<span></span>':'<button class="m" data-u="'+e(x.kid)+'" aria-label="Seçenekler">'+(BIL[x.kid]?'⚑':'⋯')+'</button>')+'</div>'}).join('')+(L.length<5?davetH(true):''):davetH(false);
+      (b?'<span></span>':'<button class="m" data-u="'+e(x.kid)+'" aria-label="Seçenekler">'+(BIL[x.kid]?'⚑':'⋯')+'</button>')+'</div>'}).join('')+(toplam>L.length?'<button class="btn ikinci" id="tum" type="button" style="margin:12px;width:calc(100% - 24px)">Bütün sıralamayı göster ('+toplam+')</button>':'')+(L.length<5?davetH(true):''):davetH(false);
+  var tm=$('#tum');if(tm)tm.onclick=function(){TUMU=true;listeCiz()};
   var dv=$('#dv');if(dv)dv.onclick=function(){var t={title:'el-Mihrâb Yarışma',text:'el-Mihrâb’da Kur’an, kitap ve dil çalışmalarımızla yarışalım.',url:location.origin+'/yarisma.html'};
     if(navigator.share)navigator.share(t).catch(function(){});else{try{navigator.clipboard.writeText(t.url);tost('Bağlantı kopyalandı')}catch(x){}}};
   [].forEach.call(document.querySelectorAll('[data-u]'),function(b){b.onclick=function(){menu(b.getAttribute('data-u'))}})
@@ -232,7 +237,7 @@ function sekmeCiz(){[].forEach.call(document.querySelectorAll('#dS button'),func
   [].forEach.call(document.querySelectorAll('#tS button'),function(c){var on=c.getAttribute('data-t')===TUR;c.classList.toggle('on',on);if(on){var K=$('#tS');K.scrollLeft=c.offsetLeft-K.clientWidth/2+c.clientWidth/2}})}
 [].forEach.call(document.querySelectorAll('#dS button,#tS button'),function(b){b.onclick=function(){var d=b.getAttribute('data-d'),t=b.getAttribute('data-t');if(d)DON=d;if(t)TUR=t;sira=null;S('yarisma.sekme',[DON,TUR]);sekmeCiz();yukle()}});
 sekmeCiz();benCiz();
-if(window.Hesap&&Hesap.dinle){Hesap.dinle(function(u){U=u;yonetici=false;
+if(window.Hesap&&Hesap.dinle){Hesap.dinle(function(u){U=u;yonetici=false;benCiz();
   if(u)Hesap.firebase().then(function(f){return f.fs.getDoc(f.fs.doc(f.db,'yoneticiler',(u.email||'').toLowerCase()))}).then(function(d){yonetici=!!(d&&d.exists());if(yonetici)return Y.istek({islem:'yonetim'}).then(function(v){v.bildirim.forEach(function(x){BIL[x.kid]=x.n});listeCiz()})}).catch(function(){});
   if(u&&J('yarisma.ad',''))Y.gonder().then(yukle);else yukle()});
   yukle()}
