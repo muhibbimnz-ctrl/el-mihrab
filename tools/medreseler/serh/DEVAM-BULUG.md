@@ -112,7 +112,6 @@ Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adı
 - 551–552. hadisler: Mağribî (4/168) Ahmed’in “kadın kocasını yıkamaz” dediğini nakleder; el-Mugnî 2/390 aksini, ihtilafsız yıkadığını yazar. Şerhte mezhebin kendi kitabı esas alındı.
 - 522. hadis: «الحر» (zina) / «الخز» (ipekli kumaş) okunuşları (Mağribî 4/105–106); metin ve tercüme birincisine göredir, şerhte ikisi de bildirildi.
 - 529–530: aspurlu elbise Hanefîlerde mekruh; tahrîmen mi tenzîhen mi olduğu ihtilaflı (Reddü’l-muhtâr 6/358). İkisi de yazıldı.
-- 542–552: Şâfiî ve Hanbelîlerde kadının kefeni kendi kitaplarından okunmadı, çizelgede boş bırakıldı.
 - 518. hadis: müellif “أخرجاه” der, Mağribî (4/100) Buhârî ve Müslim diye açıklar; elimizdeki Müslim metninde bu lafız yok, “رحمة” dediği geçer. Şerhte bildirildi.
 - 521: Hanefîlerde ridâ hakkında fetva Muhammed’in görüşünedir (Reddü’l-muhtâr 2/184), el-Hidâye yalnız Ebû Hanîfe ile Muhammed’in sözlerini verir.
 - 346. hadisten sonraki konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
