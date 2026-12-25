@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**40 ünite, 1–150. hadis bitti: Tahâret kitabı tamam** (`bulug0.txt`). **Sıradaki: كتاب الصلاة · باب المواقيت, 151. hadis**; yeni dosya `bulug1.txt` açılır (şerh yaklaşık `bt 2/201`’den başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**46 ünite, 1–177. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitler babı). **Sıradaki: كتاب الصلاة · باب الأذان, 178. hadis**; `bulug1.txt`’nin sonuna eklenir (şerh `bt 2/251`’den başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -22,12 +22,19 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Tezad: el-Hidâye 1/22 Şâfiî’ye “sinek suyu bozar” der; Mugni’l-muhtâc 1/126’da meşhur görüş bozmadığıdır. Mezhep kendi kitabından yazıldı.
 
 ## Kaynağı bulunamayanlar
+- Vakitler babında (41–46) Mâlikî görüşleri İbn Rüşd’den alındı; Mâlikî kitabından ayrıca okunmadı. Kaçan sünnetin ikindiden sonra kazâsında Hanefîlerin görüşü el-Mugnî 2/89’dan naklen verildi.
 - Mâlikîlerde özür sahibinin abdesti (ünite 21) ve namazda abdesti bozulanın kaldığı yerden devam etmesi (24): kendi kitabından okunmadı, Mağribî’den nakledildi. Mâlikîlerde kusmak ve kan (24): el-Mugnî’den. Ovmanın şart oluşu (16): Mağribî’den.
 - Kendi kitabından okunamayıp Nevevî veya Mağribî’den nakledilen mezhep görüşleri: Hanbelîlerde şarabın sirkeye çevrilmesi (ünite 11), Mâlikîlerde bebek idrarı (12) ve köpekte toprak (5), Hanefîlerde ehl-i kitabın kabı (10).
 - Mâlikîlerde özür kanında kanın ayırt edilmesi (ünite 38): el-Mugnî’den naklen. Hacamat guslünün mezheplerdeki hükmü (ünite 32) ve cünübün yatmadan önceki abdesti (33): mezhep kitaplarından ayrı ayrı okunmadı, Mağribî ve İbn Rüşd’den.
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 163. hadis: metinde «حتى تطلع الشمس»; elimizdeki Buhârî metninde «حتى ترتفع الشمس». Şerhte bildirildi.
+- 164–165. hadisler: “ikinci hüküm” sözünü Mağribî (2/231) üç vakitteki namaz yasağı diye açıklar; Ebû Hüreyre hadisi ise yalnız öğle tepe vaktini anar (İbn Rüşd 1/110). Tercüme sözün aslına bırakıldı.
+- 164. hadis: Mâlik’in tepe vaktindeki görüşü: İbn Rüşd (1/109) “câiz”, el-Mugnî (2/91) “bildiğimde mekruh görürüm” diye nakleder. Şerhte İbn Rüşd’ünki yazıldı; Mâlikî kitabından bakılmalı.
+- 151. hadis: el-Hidâye (1/40–41) Şâfiî’ye “akşam üç rekâtlık vakittir, yatsı üçte birde biter” der; Mugni’l-muhtâc 1/301–302’de tercih edilen, akşamın şafağa ve yatsının fecre kadar sürmesidir. Kendi kitabından yazıldı.
+- 171. hadis: «في أول وقتها» lafzı tartışmalıdır (Mağribî 2/243); aslı «على وقتها». Şerhte bildirildi.
+- 176. hadis: «أفنقضيهما … لا» ziyadesini Mağribî (2/226) zayıf sayar. Şerhte bildirildi.
 - 77. hadis: Mağribî (2/48) Abdullah b. Ebî Bekir’i Hz. Ebû Bekir’in oğlu diye tanıtır; Muvatta’daki sened (uygulamadaki no 1552) onun Abdullah b. Ebî Bekir b. Muhammed b. Amr b. Hazm olduğunu gösterir. Tanıtım şerhe alınmadı.
 - 80–81 ve 82–85. hadisler birlikte (tek tercüme altında) işlendi.
 - Hareke: `bulug.txt`’de `°`/`¿` işareti olmayan hadislerde de yanlış hareke çıkıyor (32–57 arasında 12 yer düzeltildi: «سَمِعْتَ»→«سَمِعْتُ», «أَتَى»→«أُتِيَ» gibi). Her babda metin yazmadan önce baştan okunur.
@@ -73,7 +80,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ### bulug1.txt — Namaz: vakitler, ezan, şartlar, sütre, huşû, mescitler (hadis 151–264)
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
 |---|---|---|---|---|
-| كتاب الصلاة · باب المواقيت | 151–177 | 27 | 6 | |
+| كتاب الصلاة · باب المواقيت | 151–177 | 27 | 6 | yazıldı |
 | كتاب الصلاة · باب الأذان | 178–203b | 26 | 6 | |
 | كتاب الصلاة · باب شروط الصلاة | 204–225 | 23 | 6 | |
 | كتاب الصلاة · باب سترة المصلي | 226–235 | 10 | 3 | |
