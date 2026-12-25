@@ -407,6 +407,7 @@ const CALISMALAR = [
   ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22), cSerh('gaye', 'Metnü’l-Gāye', 'متن الغاية والتقريب', 65), cSerh('nurizah', 'Nûru’l-îzâh', 'نور الإيضاح', 68)], 'bordo'],
   ['lugat', 'Lügat', 'اللغة', '#1f5b6e', [cSerh('nubihar', 'Nûbihar', 'نوبهار', 18)], 'petrol'],
   ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12), cSerh('nuhbe', 'Nüzhetü’n-nazar (Şerhu’n-Nuhbe)', 'نزهة النظر شرح نخبة الفكر', 60)], 'siyah'],
+  ['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [cSerh('bulug', 'Bulûğu’l-merâm', 'بلوغ المرام', 165)], 'kahve'],
   ['adab', 'Ahlâk ve âdâb', 'الآداب', '#6b1f2d', [cSerh('bhidaye', 'Bidâyetü’l-hidâye', 'بداية الهداية', 62)], 'bordo'],
 ];
 function calismalar(k){
