@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**37 ünite, 1–137. hadis bitti** (mukaddime, sular, kaplar, necâset, abdest, mest, abdesti bozanlar, tuvalet âdâbı, gusül, teyemmüm). **Sıradaki: باب الحيض, 138. hadis** (`bt 2/171`’den başlar), `bulug0.txt`’nin sonuna eklenir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**40 ünite, 1–150. hadis bitti: Tahâret kitabı tamam** (`bulug0.txt`). **Sıradaki: كتاب الصلاة · باب المواقيت, 151. hadis**; yeni dosya `bulug1.txt` açılır (şerh yaklaşık `bt 2/201`’den başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -24,12 +24,15 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Kaynağı bulunamayanlar
 - Mâlikîlerde özür sahibinin abdesti (ünite 21) ve namazda abdesti bozulanın kaldığı yerden devam etmesi (24): kendi kitabından okunmadı, Mağribî’den nakledildi. Mâlikîlerde kusmak ve kan (24): el-Mugnî’den. Ovmanın şart oluşu (16): Mağribî’den.
 - Kendi kitabından okunamayıp Nevevî veya Mağribî’den nakledilen mezhep görüşleri: Hanbelîlerde şarabın sirkeye çevrilmesi (ünite 11), Mâlikîlerde bebek idrarı (12) ve köpekte toprak (5), Hanefîlerde ehl-i kitabın kabı (10).
+- Mâlikîlerde özür kanında kanın ayırt edilmesi (ünite 38): el-Mugnî’den naklen. Hacamat guslünün mezheplerdeki hükmü (ünite 32) ve cünübün yatmadan önceki abdesti (33): mezhep kitaplarından ayrı ayrı okunmadı, Mağribî ve İbn Rüşd’den.
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
 - 77. hadis: Mağribî (2/48) Abdullah b. Ebî Bekir’i Hz. Ebû Bekir’in oğlu diye tanıtır; Muvatta’daki sened (uygulamadaki no 1552) onun Abdullah b. Ebî Bekir b. Muhammed b. Amr b. Hazm olduğunu gösterir. Tanıtım şerhe alınmadı.
 - 80–81 ve 82–85. hadisler birlikte (tek tercüme altında) işlendi.
 - Hareke: `bulug.txt`’de `°`/`¿` işareti olmayan hadislerde de yanlış hareke çıkıyor (32–57 arasında 12 yer düzeltildi: «سَمِعْتَ»→«سَمِعْتُ», «أَتَى»→«أُتِيَ» gibi). Her babda metin yazmadan önce baştan okunur.
+- 145–149. hadisler: göbekle diz arasında Mâlik’i İbn Rüşd (1/62) “yasak” diyenlerden, Mağribî (2/190) “câiz” diyenlerden sayar; şerhte İbn Rüşd’ünki yazıldı, Mâlikî kitabından bakılmalı.
+- 140. hadis: el-Hidâye’ye göre ilk defa görüp kanı kesilmeyen on gün sayar; Hamne hadisindeki altı–yedi gün Hanefî ölçüsü değildir.
 - 133. hadis: Mağribî (2/160) vakit içinde su bulanın namazı yeniden kılmasını “çoğunluğun” görüşü sayar; el-Mugnî 1/179 dört mezhebin aksini söylediğini yazar. Şerhte dört mezhebin görüşü verildi.
 - el-Hidâye 1/32’de «ولا يجوز المسح على الجبائر» dizgi hatasıdır; gerekçesi ve devamı «ويجوز» olduğunu gösterir.
 - 113. hadis: Sümâme’ye guslün **emredildiği** Buhârî–Müslim’de yoktur, yalnız guslettiği anlatılır (Mağribî 2/109). Şerhte bildirildi.
@@ -65,7 +68,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الطهارة · باب قضاء الحاجة | 86–107 | 22 | 5 | yazıldı |
 | كتاب الطهارة · باب الغسل وحكم الجنب | 108–125 | 18 | 4 | yazıldı |
 | كتاب الطهارة · باب التيمم | 126–137 | 12 | 3 | yazıldı |
-| كتاب الطهارة · باب الحيض | 138–150 | 13 | 3 | |
+| كتاب الطهارة · باب الحيض | 138–150 | 13 | 3 | yazıldı |
 
 ### bulug1.txt — Namaz: vakitler, ezan, şartlar, sütre, huşû, mescitler (hadis 151–264)
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
