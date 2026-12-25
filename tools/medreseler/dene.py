@@ -42,7 +42,7 @@ S=collections.OrderedDict();say=0
 def bas(yer,L):
     for x in L:S.setdefault(x,[]).append(yer)
 with sync_playwright() as P:
-    b=P.chromium.launch()
+    b=P.chromium.launch(executable_path=os.environ.get('CHROME') or None)
     for boy in A.boy.split(','):
         w,h=map(int,boy.split('x'))
         for th in A.gorunum.split(','):

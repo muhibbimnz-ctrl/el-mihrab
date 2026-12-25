@@ -3,6 +3,7 @@ Kullanım (depo kökünden):  python3 tools/medreseler/serh.py tuhfe
 Biçim: ## Arapça | Türkçe · g: bölüm girişi · b: صدر | عجز (yeni öbek; art arda b: aynı öbek) · t: tercüme · w: kelime = mânâ; …
  k: şerh paragrafı · kd: kaide/istisna · dk: dikkat · or: sûre:âyet | kelimeler | izah (Kur'an'dan doğrulanır, mushaf yazısı alınır)
  p: harekeli nesir paragrafı (b: yerine) · hd: kitap | hadis parçası (Arapça) | tercüme ve izah (data/hadis/ara/<kitap>.json'da aranır)
+ bs: öbek başlığı (Türkçe; ardından p: t: k: …)
  sr: alt başlık → metinsiz şerh öbeği (konu ünitesi: önce bütün p:/t: çiftleri, sonra sr: öbekleri; w: k: hd: ky: … sr: altındadır)
  oz: bölüm özeti maddesi · al: açık uçlu temrin | cevap
  ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir). k/kd/dk içinde [^1] yazılırsa kutu “Dipnotlar” olur, ky: satırları sırayla numaralanır
@@ -36,8 +37,9 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
         if l[:2]=='##':a,t=[x.strip() for x in l[2:].split('|')];c={'a':a,'t':t,'g':[],'o':[],'s':[],'oz':[],'al':[]};B.append(c);o=None;continue
         if l[0]=='|':tb['t'].append([x.strip() for x in l.strip('|').split('|')]);continue
         if l[:4]=='sr: ':o={'sh':l[4:].strip()};c['o'].append(o);continue
-        m=re.match(r'(g|b|p|t|w|kd|k|dk|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
+        m=re.match(r'(g|bs|b|p|t|w|kd|k|dk|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
         if t=='g':c['g'].append(v)
+        elif t=='bs':o={'h':['',v],'p':[]};c['o'].append(o)   # öbek başlığı (metnin üstünde), ardından p:
         elif t=='b':
             if o is None or 't' in o:o={'b':[]};c['o'].append(o)
             p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';o['b'].append(p)
