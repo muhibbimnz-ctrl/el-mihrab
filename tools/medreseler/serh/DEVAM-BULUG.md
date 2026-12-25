@@ -112,7 +112,7 @@ Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adı
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
-- 518. hadis: müellif “أخرجاه” der, Mağribî (4/100) Buhârî ve Müslim diye açıklar; elimizdeki Müslim metninde bulunamadı. Şerhte bildirildi.
+- 518. hadis: müellif “أخرجاه” der, Mağribî (4/100) Buhârî ve Müslim diye açıklar; elimizdeki Müslim metninde bu lafız yok, “رحمة” dediği geçer. Şerhte bildirildi.
 - 521: Hanefîlerde ridâ hakkında fetva Muhammed’in görüşünedir (Reddü’l-muhtâr 2/184), el-Hidâye yalnız Ebû Hanîfe ile Muhammed’in sözlerini verir.
 - 346. hadisten sonraki konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
 - 443. hadis: Züheyrî neşrindeki «نَجْمَعُ» harekesi mânâya göre «نُجَمِّعُ» (cuma kılardık) yapıldı. 367: «فلما يخرج» → «فلم يخرج» (Mağribî 3/256).
