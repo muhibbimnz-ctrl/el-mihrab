@@ -4,7 +4,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Nerede kalındı (25 Aralık 2026, ikinci tur)
 **Metin ve tercüme 1–1582 tamam (165 ünite). ŞERH TAMAM DEĞİLDİR.** 473’ten sonraki 62 ünitenin şerhi aceleyle, hadis başına 5–40 kelimeyle yazılmıştı; kullanıcı bunu kabul etmedi: “oldu bitti olmasın, kısa şerhleri yeniden yaz, dipnotlara dikkat et.” 1–472 arası hadis başına 40–350 kelimedir; ölçü orasıdır.
 
-**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen. **Kalan: 55 ünite** (aşağıdaki liste). Sıradaki: 553–567 cenaze namazı.
+**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen, 553–567 Cenaze namazı, 568–583 Cenazeyi taşıma ve gömme, 584–597 Kabir ziyareti ve yas. **Kalan: 52 ünite** (aşağıdaki liste). Sıradaki: 598–612 Zekât: hayvanlar, para ve şartlar.
 
 **Kullanıcı kararı (25 Aralık 2026):** kelimeler geri gelmeyecek; şerh geniş ve güzel olacak, kitap aldı bittiye gelmeyecek. Kısaltılmış tercümeler de tam yazılır (503 böyle düzeltildi).
 
@@ -16,9 +16,6 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
 
 ### Yeniden yazılacaklar (ünite: kelime / dipnot)
-- 111. Cenaze namazı (553–567): 217 / 15
-- 112. Cenazeyi taşıma ve gömme (568–583): 189 / 13
-- 113. Kabir ziyareti ve yas (584–597): 199 / 10
 - 114. Zekât: hayvanlar, para ve şartlar (598–612): 191 / 9
 - 115. Ekin, ziynet, ticaret malı ve define (613–626): 183 / 10
 - 116. Fıtır sadakası (627–630): 163 / 7
