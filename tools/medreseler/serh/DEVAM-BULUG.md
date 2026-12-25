@@ -1,9 +1,81 @@
 # Bulûğu’l-merâm: devam çizelgesi (dal: bulug)
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Konu usulüyle toplam yaklaşık 225 ünite.
 
-## Nerede kalındı (25 Aralık 2026)
-**Metin, tercüme ve şerh tamam: 165 ünite, 1–1582. hadis** (`bulug0.txt` Tahâret; `bulug1.txt` vakitlerden mescitlere; `bulug2.txt` namazın kılınışından nâfileye; `bulug3.txt` cemaatten haccın sonuna, 783. hadise; `bulug4.txt` alışverişten kitabın sonuna). Eksik ve çift numara yok (`bulug-denet.py`).
-**Kalan:** (1) baştan sona ikinci okuma: özellikle 473’ten sonrası hızlı yazıldı; atıf sayfalarının varlığı makineyle, içeriği yalnız bir kısmında okunarak denetlendi. (2) Yayın (aşağıda), kullanıcının onayıyla.
+## Nerede kalındı (25 Aralık 2026, ikinci tur)
+**Metin ve tercüme 1–1582 tamam (165 ünite). ŞERH TAMAM DEĞİLDİR.** 473’ten sonraki 62 ünitenin şerhi aceleyle, hadis başına 5–40 kelimeyle yazılmıştı; kullanıcı bunu kabul etmedi: “oldu bitti olmasın, kısa şerhleri yeniden yaz, dipnotlara dikkat et.” 1–472 arası hadis başına 40–350 kelimedir; ölçü orasıdır.
+
+**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları. **Kalan: 60 ünite** (aşağıdaki liste). Sıradaki: 500–510 güneş tutulması.
+
+### Yeniden yazma usulü
+1. Babın bütün el-Bedrü’t-temâm sayfaları (`bulug-oku.py bt …`, süzülmüş `bulug-suz.py` DEĞİL) ve dört mezhebin kendi kitabı açılıp okunur: `hid`/`red`, `zah`, `mug`, `kud`; gerekince `feth`, `nev`.
+2. Yeni şerh `sr:`’den ünite sonuna kadar ayrı dosyaya yazılır. Dipnot `[[bt 4/13]]`, sonda `N bt 4/13 | ne alındı`. Sonra: `python3 tools/medreseler/kaynak/bulug-yenile.py serh/bulugN.txt <ilk hadis no> yeni.txt`
+3. Her hadis şerhte ele alınır: kapalı söz, sebep, hüküm, dört mezhep, yanlış anlaşılacak yer, gündelik misal. Ünite başına yaklaşık 1000–1500 kelime; hadisi çok olan üniteler (712, 742, 921, 1138, 1271, 1397, 1493, 1552 gibi) önce bölünür.
+4. Eski şerhteki hüküm olduğu gibi taşınmaz, kaynaktan yeniden bakılır. (Örnek: eski 473 özeti Ebû Hanîfe’nin şiddetli korkuda namazı geciktirdiğini söylüyordu; el-Hidâye 1/88’e göre binekte, tek tek, ima ile kılınır; yalnız çarpışırken kılınmaz.)
+5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
+
+### Yeniden yazılacaklar (ünite: kelime / dipnot)
+- 106. Güneş ve ay tutulması (500–510): 179 / 9
+- 107. Yağmur duası ve namazı (511–521): 186 / 9
+- 108. Giyim (522–531): 148 / 10
+- 109. Cenazeler: ölüm anı (532–541): 156 / 8
+- 110. Yıkama, kefen ve şehit (542–552): 220 / 12
+- 111. Cenaze namazı (553–567): 217 / 15
+- 112. Cenazeyi taşıma ve gömme (568–583): 189 / 13
+- 113. Kabir ziyareti ve yas (584–597): 199 / 10
+- 114. Zekât: hayvanlar, para ve şartlar (598–612): 191 / 9
+- 115. Ekin, ziynet, ticaret malı ve define (613–626): 183 / 10
+- 116. Fıtır sadakası (627–630): 163 / 7
+- 117. Gönüllü sadaka, istemek ve zekâtın verileceği yerler (631–649): 292 / 14
+- 118. Oruç: hilâl, niyet, iftar ve sahur (650–664): 225 / 13
+- 119. Orucu bozan, bozmayan ve izinliler (665–679): 197 / 12
+- 120. Nâfile oruç ve oruç tutulmayan günler (680–696): 154 / 10
+- 121. Terâvih, itikâf ve Kadir gecesi (697–707): 175 / 8
+- 122. Hac: fazileti ve kime farz olduğu (708–721): 162 / 7
+- 123. Mîkat, ihram ve harem (722–741): 213 / 17
+- 124. Haccın yapılışı (742–783): 284 / 19
+- 125. Neyin satışı helâl? (784–799): 228 / 11
+- 126. Belirsizlik, aldatma ve pazara müdahale (800–827): 267 / 16
+- 127. Satıştan dönme hakkı (828–831): 129 / 8
+- 128. Ribâ (832–849): 163 / 10
+- 129. Ağaç ve meyve satışı (850–856): 145 / 6
+- 130. Selem, borç ve rehin (857–866): 148 / 7
+- 131. İflas, kısıtlama, sulh ve kefalet (867–883): 231 / 12
+- 132. Ortaklık, vekâlet, ödünç ve gasp (884–903): 188 / 8
+- 133. Şuf‘a, emek–sermaye ve kira (904–920): 181 / 9
+- 134. Boş arazi, vakıf, bağış ve buluntu (921–951): 219 / 12
+- 135. Miras (952–964): 129 / 6
+- 136. Vasiyet ve emanet (965–973): 104 / 6
+- 137. Evlilik: teşvik, seçim ve söz kesme (974–988): 138 / 11
+- 138. Velî, rıza ve yasak nikâhlar (989–1008): 208 / 11
+- 139. Denklik ve nikâhı bozma hakkı (1009–1022): 144 / 6
+- 140. Eşlerin birlikte yaşaması (1023–1036): 133 / 8
+- 141. Mehir ve düğün yemeği (1037–1058): 182 / 11
+- 142. Sofra âdâbı, eşler arasında adalet ve hul‘ (1059–1079): 152 / 8
+- 143. Boşama ve geri dönme (1080–1098): 181 / 9
+- 144. Yaklaşmama yemini, zıhâr ve liân (1099–1113): 190 / 8
+- 145. İddet ve yas (1114–1137): 151 / 8
+- 146. Süt akrabalığı, nafaka ve çocuğun bakımı (1138–1168): 227 / 14
+- 147. Cana karşı suçlar ve kısas (1169–1187): 177 / 12
+- 148. Diyet ve kasâme (1188–1202): 151 / 5
+- 149. İsyan, nefis müdafaası ve dinden dönme (1203–1215): 147 / 7
+- 150. Zinanın cezası (1216–1234): 183 / 9
+- 151. İftira ve hırsızlık cezası (1235–1252): 151 / 8
+- 152. İçki cezası ve ta‘zîr (1253–1270): 140 / 8
+- 153. Savaşın hukuku (1271–1319): 247 / 14
+- 154. Cizye, barış ve yarış (1320–1332): 156 / 7
+- 155. Yenenler, av ve kesim (1333–1359): 196 / 13
+- 156. Kurban ve akîka (1360–1373): 187 / 8
+- 157. Yemin ve adak (1374–1396): 206 / 10
+- 158. Yargı, şahitlik ve dava (1397–1432): 235 / 14
+- 159. Köle azadı (1433–1451): 123 / 6
+- 160. Edep: selâm, sofra, giyim (1452–1467): 137 / 5
+- 161. İyilik ve akrabalık (1468–1481): 123 / 4
+- 162. Dünyaya bağlanmamak ve şüpheliden sakınmak (1482–1492): 131 / 3
+- 163. Kötü huylar (1493–1532): 195 / 8
+- 164. Güzel huylar (1533–1551): 131 / 5
+- 165. Zikir ve dua (1552–1582): 170 / 5
+
+Bunlar bitince: 1–472 ünitelerinin dipnotları da sayfası açılarak denetlenir, sonra yayın (kullanıcının onayıyla).
 
 ## KONU ÜNİTELERİ (geçerli düzen; 473. hadisten itibaren)
 - Hadisler teker teker şerh edilmez. Ünite = bir konu; önce **bütün hadisler, her birinin hemen altında tercümesi** (`p: ##1023` + `t: **1023.** …`), şerh ve her şey **en sonda**.
@@ -22,7 +94,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 7. Her babdan sonra bu çizelgeyi işaretle, kaydet, `bulug` dalına gönder. Kitap bitmeden `main`’e konmaz.
 
 ## Yayın (yalnız kitap bitince)
-Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adımı bu kitapta kapatıldı (`KELSIZ`), örnek üniteler telefonda denendi. Kalan: ikinci okuma, `pdf_serh.py`, `dene.py`, `?v=`/`sw.js`, `data/medreseler/{serh,metin}/bulug.json`, `main` ve `kadem`.
+Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adımı bu kitapta kapatıldı (`KELSIZ`), örnek üniteler telefonda denendi. Kalan: şerhlerin yeniden yazımı ve dipnot denetimi, `pdf_serh.py`, `dene.py`, `?v=`/`sw.js`, `data/medreseler/{serh,metin}/bulug.json`, `main` ve `kadem`.
 
 - `medrese.js` > `CALISMALAR`’a yeni satır: `['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [], 'kahve'],` («Hadis usûlü» satırının altına; o satıra dokunulmaz). Sonra `kayit.py bulug hadiskitap ar "Bulûğu’l-merâm" "بلوغ المرام"`, `pdf_serh.py`, `dene.py bulug`, `?v=` ve `sw.js` sürümü, `main` ve `kadem`.
 
