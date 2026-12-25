@@ -1,6 +1,6 @@
 # Tefsîrü’l-Celâleyn: tam tercüme ve şerh
 
-**Durum: YAZILDI, `celaleyn` dalında (25 Aralık 2026).** `main`’e yalnız kullanıcı onayıyla alınır; `sw` v1151, `medreseler-veri.js?v=27`, `medreseler.js?v=30` hazırdır (main ilerlemişse sayılar yeniden artırılır).
+**Durum: YAYINDA (kullanıcı onayı, 25 Aralık 2026; `sw` v1151, `medreseler-veri.js?v=27`, `medreseler.js?v=30`).** Kitabın tamamı Arapça asılla ikinci defa okundu, 336 satır düzeltildi (`kaynak/celaleyn/notlar.txt`).
 
 - 161 ünite (mukaddime, 114 sûre, 17. sûreden sonra Süyûtî’nin hâtimesi), 6236 âyet, 870 dipnot. PDF yedi cilt, 3776 sayfa.
 - Bağlayıcı dil: `SERH-DILI.md`. Düzen: âyet → Elmalılı meali → Celâleyn metni (iki renk) → tercüme → gerekiyorsa şerh.
@@ -13,4 +13,4 @@
 - Kaynaklar, nüshalar, denetim: `kaynak/celaleyn/notlar.txt` · terimler: `terimler.txt` · hocaya sorulacaklar: `hocaya-sorulacaklar.txt`.
 
 ## Yapılabilecek
-Baştan sona ikinci okuma (tercümeyi Arapçasıyla), basılı nüshayla sûre başlıklarının doğrulanması.
+Bir hocanın okuması (önce `hocaya-sorulacaklar.txt` 7. maddedeki dört yer), basılı nüshayla sûre başlıklarının doğrulanması.

@@ -12,4 +12,4 @@ Bakılıp dipnotta anılmayanlar: İbnü'l-Arabî (1464), ed-Dürrü'l-masûn (9
 
 DENETİM
 kur.py her dipnottaki ibareyi o cildin o sayfasında arar; bulunmazsa derlemez. Bulunanlar dogrulanan.json'dadır; kaynak klasörü (KAY) olmadan da derlenir, yalnız yeni dipnot eklemek için kaynak gerekir (ara.py okur: <kısaltma>.txt).
-İkinci okuma: kitabın tamamı kelime kelime ikinci defa OKUNMADI. Otomatik taramalar (boş yer, parantez, uzunluk nispeti, kıraat ve i‘râb kayıtları) bütün âyetlerde yapıldı; ayrıca rastgele seçilen 89 âyet asılla karşılaştırıldı: bir yanlış mânâ (7:166), bir atlanmış kayıt (2:243) ve birkaç ifade pürüzü çıktı, düzeltildi.
+İkinci okuma (25 Aralık 2026): kitabın tamamı (mukaddime, 6236 âyet, Süyûtî'nin hâtimesi) Arapça asılla baştan sona ikinci defa okundu; hiçbir âyetin okuma dışında kalmadığı sayılarak denetlendi. 336 satır düzeltildi: çoğu âyet lafzı ile müellif sözü arasındaki sınırın kaymasıdır, bir kısmı yanlış mânâ, birkaçı atlanmış kelimedir. Bu okumayı da tercümeyi yapan (yapay zekâ) yaptı; bir hocanın okuması değildir.
