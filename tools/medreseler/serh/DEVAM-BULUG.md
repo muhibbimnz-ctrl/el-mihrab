@@ -4,7 +4,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Nerede kalındı (25 Aralık 2026, ikinci tur)
 **Metin ve tercüme 1–1582 tamam (165 ünite). ŞERH TAMAM DEĞİLDİR.** 473’ten sonraki 62 ünitenin şerhi aceleyle, hadis başına 5–40 kelimeyle yazılmıştı; kullanıcı bunu kabul etmedi: “oldu bitti olmasın, kısa şerhleri yeniden yaz, dipnotlara dikkat et.” 1–472 arası hadis başına 40–350 kelimedir; ölçü orasıdır.
 
-**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen, 553–567 Cenaze namazı, 568–583 Cenazeyi taşıma ve gömme, 584–597 Kabir ziyareti ve yas, 613–626 Ekin, ziynet, ticaret malı ve define, 598–612 Zekât: hayvanlar, para ve şartlar, 627–630 Fıtır sadakası, 631–649 Gönüllü sadaka, istemek ve zekâtın verileceği yerler, 650–664 Oruç: hilâl, niyet, iftar ve sahur, 665–679 Orucu bozan, bozmayan ve izinliler, 680–696 Nâfile oruç ve oruç tutulmayan günler, 697–707 Terâvih, itikâf ve Kadir gecesi, 708–721 Hac: fazileti ve kime farz olduğu, 722–741 Mîkat, ihram ve harem, 742–783 Haccın yapılışı. **Kalan: 41 ünite** (aşağıdaki liste). Sıradaki: 784–799 Neyin satışı helâl?.
+**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası, 522–531 giyim, 532–541 ölüm anı, 542–552 yıkama ve kefen, 553–567 Cenaze namazı, 568–583 Cenazeyi taşıma ve gömme, 584–597 Kabir ziyareti ve yas, 613–626 Ekin, ziynet, ticaret malı ve define, 598–612 Zekât: hayvanlar, para ve şartlar, 627–630 Fıtır sadakası, 631–649 Gönüllü sadaka, istemek ve zekâtın verileceği yerler, 650–664 Oruç: hilâl, niyet, iftar ve sahur, 665–679 Orucu bozan, bozmayan ve izinliler, 680–696 Nâfile oruç ve oruç tutulmayan günler, 697–707 Terâvih, itikâf ve Kadir gecesi, 708–721 Hac: fazileti ve kime farz olduğu, 722–741 Mîkat, ihram ve harem, 742–783 Haccın yapılışı, 784–799 Neyin satışı helâl?, 800–827 Belirsizlik, aldatma ve pazara müdahale, 828–831 Satıştan dönme hakkı, 832–849 Ribâ. **Kalan: 37 ünite** (aşağıdaki liste). Sıradaki: 850–856 Ağaç ve meyve satışı.
 
 **Kullanıcı kararı (25 Aralık 2026):** kelimeler geri gelmeyecek; şerh geniş ve güzel olacak, kitap aldı bittiye gelmeyecek. Kısaltılmış tercümeler de tam yazılır (503 böyle düzeltildi).
 
@@ -16,10 +16,6 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
 
 ### Yeniden yazılacaklar (ünite: kelime / dipnot)
-- 125. Neyin satışı helâl? (784–799): 228 / 11
-- 126. Belirsizlik, aldatma ve pazara müdahale (800–827): 267 / 16
-- 127. Satıştan dönme hakkı (828–831): 129 / 8
-- 128. Ribâ (832–849): 163 / 10
 - 129. Ağaç ve meyve satışı (850–856): 145 / 6
 - 130. Selem, borç ve rehin (857–866): 148 / 7
 - 131. İflas, kısıtlama, sulh ve kefalet (867–883): 231 / 12
