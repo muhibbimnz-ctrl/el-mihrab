@@ -2,19 +2,11 @@
 
 ## Nerede kalındı (25 Aralık 2026)
 Metin tamam: `../kaynak/erbain.txt` (M1–M5 mukaddime, 1–42, N37 müellifin notu, H1 hâtime; hepsi harekeli, iki nüshayla karşılaştırıldı).
-**18 ünitenin 10’u yazıldı ve denetlendi** (`../kaynak/erbain-unite/00–09.txt`): mukaddime · 1, 37 · 2–3 · 4 · 5, 28, 41 · 6, 10, 11, 30 · 7, 13, 35 · 9, 39 · 8, 14 · 12, 15, 29.
+İlk 10 ünite (`../kaynak/erbain-unite/00–09.txt`): mukaddime · 1, 37 · 2–3 · 4 · 5, 28, 41 · 6, 10, 11, 30 · 7, 13, 35 · 9, 39 · 8, 14 · 12, 15, 29.
 
-### Kalan 8 ünite (dosya adı: hadisler; İbn Dakīk sayfaları)
-- 10: öfke, hayâ, güzel ahlâk: 16, 18, 20, 27 (dak 70–71, 73–74, 78–79, 94–95; cam 404–405, 410 öfkenin tarifi, 597 hayâ iki tür, 739 “fetva verseler de”; red 3/244 öfkeliyken boşama)
-- 11: ihsan ve merhamet: 17 (dak 72; cam 428, 448; hid 4/350 bıçağı hayvanın önünde bilememek)
-- 12: Allah’a güven, zühd, yolculuk: 19, 31, 40 (dak 75–77, 104–105, 132–133; cam 562, 857–858, 863, 1124)
-- 13: istikamet ve cennet yolu: 21, 22, 23 (dak 80–81, 82–83, 84–86; cam 608; erb lafız notları 23)
-- 14: kudsî hadis, zulüm yasağı: 24 (dak 87–90; cam 662; erb notları 24)
-- 15: her iyilik sadaka: 25, 26, 36 (dak 91–93, 119–121; cam 684, 1004, 1028)
-- 16: zarar yok, delil-yemin, kötülüğü değiştirmek: 32, 33, 34 (dak 106–108, 109–110, 111–115; cam 911, 952; hid 3/155 yemin davacıya döndürülmez)
-- 17: Allah dostları, bağışlanma, hâtime: 38, 42 + H1 (dak 127–129, 137–139; cam 1157, 1167, 1175). Son ünitede kitap kapanışı ve sıradaki kitap.
-
-**Tamamlanacak küçük iş:** 12. hadisin mürsel sayıldığı (05 değil 09. ünite) ve 30. hadisin senedindeki kopukluk (05. ünite) şerhe birer dipnotlu cümleyle eklenmeli; önce `cam`’daki sayfası bulunacak.
+### Durum (25 Aralık 2026)
+**18 ünitenin 18’i yazıldı**, 12 ve 30. hadislerin sened notu eklendi. `kayit.py`, `KELSIZ`, PDF (qpdf), `?v=` ve `sw.js` (v1148), README bu dalda hazır; ekran denemesi yapıldı.
+**Kalan tek iş:** kullanıcı onayından sonra `main`’e almak (dal `main`’in önünde; `main` ilerlediyse önce birleştir, `sw.js` sürümünü yükselt).
 
 ## Usul
 1. `git checkout erbain`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, `DEVAM-BULUG.md` “Konu üniteleri”; üslup için `../kaynak/erbain-unite/05.txt` ve `07.txt`.
