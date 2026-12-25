@@ -17,7 +17,9 @@
 var S = document.currentScript, B = S && S.getAttribute('data-b');
 if (!B) return;
 var ANA = S.getAttribute('data-ana'), anaRe = ANA ? new RegExp(ANA) : null, KOSUL = S.getAttribute('data-kosul'), TARAYICI = S.getAttribute('data-tarayici') !== '0';
-var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', namaz: 'Namaz', ihtisas: 'İhtisas' };
+var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', namaz: 'Namaz', ihtisas: 'İhtisas', sesli: 'Sesli Kitaplık', sozluk: 'Sözlük', zikir: 'Zikir ve Dua', cocuk: 'Çocuk Köşesi' };
+/* Yüklü Android uygulaması yalnız bu bölümlere kısayol açabilir (KisayolActivity) */
+var UYGDE = /^(medrese|diraset|kadem|diller|namaz|ihtisas)$/;
 var ad = AD[B] || 'Bu bölüm';
 var PAKET = 'app.elmihrab.quran';
 function lg(k) { try { return localStorage.getItem(k) } catch (e) { return null } }
@@ -27,12 +29,17 @@ function sy(k, v) { try { sessionStorage.setItem(k, v) } catch (e) {} }
 
 /* Adresteki k= ve kisayol= parametrelerini oku, sonra adresten sil (sayfanın kendi parametrelerine dokunmadan) */
 /* Aynı sayfada birden çok düğme olabilir (index.html: Namaz, Dirâset); adres bir kez okunur, ortak saklanır. ?b= kısayolun bölümü. */
+/* Sayfa kendi adresini bizden önce sadeleştirebilir (ör. sozluk.html); açılıştaki adres tarayıcının gezinme kaydından okunur */
+var ILK = location.search; try { ILK = new URL(performance.getEntriesByType('navigation')[0].name).search || ILK } catch (e) {}
 var KQ = window.mihrabKsQ;
-if (!KQ) { var q0 = new URLSearchParams(location.search); KQ = window.mihrabKsQ = { k: q0.get('k'), b: q0.get('b'), eski: q0.get('kisayol') === 'eski' } }
+if (!KQ) { var q0 = new URLSearchParams(ILK); KQ = window.mihrabKsQ = { k: q0.get('k'), b: q0.get('b'), eski: q0.get('kisayol') === 'eski' } }
 var q = new URLSearchParams(location.search), k = KQ.k, eski = KQ.eski && !KQ.uyarildi;
 if (eski) KQ.uyarildi = 1;
 if (k === 'ana' && (KQ.b || B) === B) ly('mihrab.ks.' + B, '1');
-if (q.has('k') || q.has('kisayol')) {
+var EKLE = new URLSearchParams(ILK).has('ekle');                                 // indir.html'deki bölüm listesinden gelindi: düğme gizlenmişse yeniden açılır
+if (EKLE) try { localStorage.removeItem('mihrab.ks.' + B + '.gizle'); sessionStorage.removeItem('mihrab.ks.' + B + '.basti') } catch (e) {}
+if (q.has('k') || q.has('kisayol') || q.has('ekle')) {
+  q.delete('ekle');
   q.delete('k'); q.delete('kisayol'); if (KQ.b) q.delete('b');
   var qs = q.toString().replace(/=(&|$)/g, '$1');
   try { history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : '') + location.hash) } catch (e) {}
@@ -78,7 +85,7 @@ function gizli() { var z = +lg('mihrab.ks.' + B + '.gizle') || 0; return Date.no
 /* Hangi yol? null = düğme yok */
 var yol = null, istem = null;
 if (eklendi()) yol = null;
-else if (twa) yol = (androidSurum && +androidSurum < 8) ? null : 'android';
+else if (twa) yol = (androidSurum && +androidSurum < 8) || !UYGDE.test(B) ? null : 'android';
 else if (standalone) yol = null;
 else if (ios) yol = TARAYICI ? 'ios' : null;
 /* tarayıcı: yalnız tarayıcı "yüklenebilir" derse (beforeinstallprompt) */
@@ -154,6 +161,11 @@ function iosNot() {
   p.querySelector('button').focus();
 }
 function bas() {
+  if (EKLE) setTimeout(function () {
+    if (eklendi()) toast(ad + ' zaten ana ekranda.');
+    else if (yol === 'ios') iosNot();
+    else if (!yol) toast(standalone && !twa ? 'Bölümü ayrı eklemek için el-mihrab.com’u tarayıcıda açın.' : twa ? 'Bu bölüm uygulamanın sonraki sürümünde ana ekrana eklenebilecek.' : 'Tarayıcı menüsünden (⋮) “Ana ekrana ekle”yi seçin.', 7000);
+  }, 3500);
   document.body.appendChild(d); hazir = true;
   setTimeout(guncelle, 1200);
   addEventListener('hashchange', guncelle);

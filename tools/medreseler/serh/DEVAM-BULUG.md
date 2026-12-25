@@ -6,7 +6,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 
 **Dipnot denetimi:** Bütün kitabın 2620 dipnotu `kaynak/bulug-dipdenet.py` ile tarandı: cümlede adı geçen imam, “çoğunluk” ve “birleşilmiştir” sözünün o sayfada karşılığı var mı? Şüpheli çıkanların sayfası açılıp bakıldı, kaymış olanlar düzeltildi. Kalan şüpheliler, bir cümlede birkaç mezhep sayılıp her birine kendi kitabı ayrı gösterildiği içindir. Bu tarama yalnız imam adlarına bakar; her cümlenin sayfasıyla kelime kelime karşılaştırılması değildir.
 
-**Kalan:** kullanıcının okuyup onaylaması, sonra yayın.
+**Yayınlandı:** 25 Aralık 2026, kullanıcının onayıyla (sw v1147).
 
 **Kullanıcı kararı (25 Aralık 2026):** kelimeler geri gelmeyecek; şerh geniş ve güzel olacak, kitap aldı bittiye gelmeyecek. Kısaltılmış tercümeler de tam yazılır (503 böyle düzeltildi).
 

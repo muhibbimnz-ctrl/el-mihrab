@@ -9,7 +9,7 @@ function bugun(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()
 function trTarih(s,o){var d=typeof s==='string'?new Date(s.length<=10?s+'T12:00':s):s;return d.toLocaleDateString('tr-TR',o||{day:'numeric',month:'long',year:'numeric'})}
 /* Geri: uygulamanın içinden gelindiyse geri git, değilse Namaz ve Kur'an menüsünü aç */
 document.addEventListener('DOMContentLoaded',function(){var g=$('a.geri');if(!g)return;
-  g.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>';
+  g.classList.add('gyv');
   g.setAttribute('href','./#namaz');g.setAttribute('aria-label','Geri');
   g.onclick=function(e){try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}}});
 /* Konum: ezan vakti ile aynı kayıt (mihrab.loc) */

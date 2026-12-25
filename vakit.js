@@ -229,6 +229,8 @@
         if (sub) { try { await fetch('/api/bildirim', { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: sub.endpoint }) }) } catch (e) { } try { await sub.unsubscribe() } catch (e) { } }
         return durum('kapali');
       }
+      /* Android uygulaması ezan bildirimini kendisi verir: aynı telefona sunucudan ikinci bildirim gelmesin */
+      if (/Android/i.test(navigator.userAgent) && localStorage.getItem('mihrab.twa') === '1') { if (sub) { try { await fetch('/api/bildirim', { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: sub.endpoint }) }) } catch (e) { } await sub.unsubscribe() } return durum('kurulmadi') }
       var a = await fetch('/api/bildirim?anahtar=1', { cache: 'no-cache' }); if (!a.ok) return durum('kurulmadi');
       var key = (await a.json()).anahtar; if (!key) return durum('kurulmadi');
       if (sub && sub.options && sub.options.applicationServerKey) {

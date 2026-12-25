@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="tr"><head>
+<html data-gs="diller z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preload" href="fonts/mx-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/mx-serif.woff2" as="font" type="font/woff2" crossorigin>
-<title>Diller · el-Mihrâb</title><link rel="manifest" href="ks-diller.webmanifest"><link rel="apple-touch-icon" href="img/ks/diller-180.png"><meta name="apple-mobile-web-app-title" content="Diller">
+<title>Arapça, Farsça, İngilizce ve Osmanlıca dersleri | el-Mihrâb</title><meta name="description" content="Sıfırdan ileri seviyeye Arapça, Farsça, İngilizce ve Osmanlıca: ders kitabı, kelime, hikâye, YDS denemeleri ve sözlük. Ücretsiz."><link rel="canonical" href="https://el-mihrab.com/diller"><meta property="og:title" content="Arapça, Farsça, İngilizce ve Osmanlıca dersleri | el-Mihrâb"><meta property="og:description" content="Sıfırdan ileri seviyeye Arapça, Farsça, İngilizce ve Osmanlıca: ders kitabı, kelime, hikâye, YDS denemeleri ve sözlük. Ücretsiz."><meta property="og:url" content="https://el-mihrab.com/diller"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><link rel="manifest" href="ks-diller.webmanifest"><link rel="apple-touch-icon" href="img/ks/diller-180.png"><meta name="apple-mobile-web-app-title" content="Diller">
 <meta name="theme-color" content="#11181A">
 <link rel="icon" href="icon-192.png">
 <style>
@@ -84,9 +84,6 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
 #sek a svg.i{width:22px;height:22px}
 #sek a.on{color:var(--ink);font-weight:600}#sek a.on svg.i{stroke-width:2}
 
-/* Son açılanlar (Diller sayfasının sonunda) */
-.son a{display:flex;align-items:center;gap:12px;padding:11px 16px;border-top:1px solid var(--cizgi);font-size:14.5px;color:var(--ink2)}
-.son a:first-child{border-top:0}.son a:active{background:var(--alt)}.son a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* YDS seçimi: her dil kendi sayfasında */
 .ysec{display:grid;gap:12px}
 .ysec a{display:block;background:var(--yuz);border:1px solid var(--cizgi);border-radius:18px;padding:20px 18px;position:relative;overflow:hidden}
@@ -101,11 +98,11 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
 .dg.acik{background:transparent;color:var(--ink);border:1px solid var(--cizgi)}
 .sinav+.sinav{margin-top:12px}.kit .not:empty{display:none}
 .kz.la{font-family:var(--seri);font-style:italic;font-size:20px}
-</style><link rel="stylesheet" href="mihrab-ui.css?v=12"><script src="mihrab-ui.js?v=8"></script>
-</head><body>
+</style><link rel="stylesheet" href="mihrab-ui.css?v=14"><script src="mihrab-ui.js?v=10"></script>
+<link rel="stylesheet" href="genis.css?v=1"></head><body>
 
 <header id="ust">
- <button class="ib" id="geriB" aria-label="Geri"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <button class="gyv ib" id="geriB" aria-label="Geri"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
  <h1 id="bsl">Diller</h1>
  <a class="ev" href="./">el-Mihrâb</a>
 </header>
@@ -121,9 +118,8 @@ h3.dl em{font-style:normal;font-weight:500;font-size:17px;color:var(--vurgu);fon
    <a href="#ingilizce"><div class="ust2"><div><div class="ad">İngilizce</div><small>Ders kitabı, 4000 kelime, romanlar, YDS, sözlük, çocuk</small></div><div class="kz la" lang="en">English</div></div></a>
    <a href="osmanlica-unite.html" data-ad="Osmanlıca"><div class="ust2"><div><div class="ad">Osmanlıca</div><small>Ders kitabı · 6 bölüm, 50 ünite · 50 ünite açık</small></div><div class="kz fa" lang="ota">عثمانلیجه</div></div></a>
    <a href="ales.html" data-ad="ALES"><div class="ust2"><div><div class="ad">ALES</div><small id="dOzAles">Sözel: konu kartları, soru bankası, denemeler</small></div><div class="kz la" lang="tr">Sözel</div></div></a>
-   <a href="yarisma.html?pano=dil" data-ad="Yarışma"><div class="ust2"><div><div class="ad">Yarışma</div><small>Diller sıralaması · haftalık, aylık, tüm zamanlar</small></div><div class="kz la" lang="tr">Sıralama</div></div></a>
+   <a href="yarisma.html?pano=dil" data-ad="Yarışma"><div class="ust2"><div><div class="ad">Yarışma</div><small>Puanın, ünvanın ve diller sıralaması</small></div><div class="kz la" lang="tr">Sıralama</div></div></a>
   </div>
-  <div id="sonK" hidden><h3>Son açılanlar</h3><div class="liste son" id="son"></div></div>
  </section>
 
  <!-- ARAPÇA -->
@@ -306,12 +302,9 @@ function ozet(){['ar','fa','en'].forEach(function(k){var D=durum(k),t=D.yr?D.yr+
 function kitOzet(){$$('[data-kit]').forEach(function(k){var v=LS.get(k.dataset.kit,null);if(!v||!v.son)return;var d=v.d||{},n=Object.keys(d).filter(function(x){return d[x]&&d[x]._bitti}).length;
  $('[data-kt="dev"]',k).textContent='Devam et ›';$('[data-kt="dur"]',k).textContent=n?n+' ünite bitti':''})}
 
-/* Son açılanlar */
-function sonCiz(){var L=LS.get('diller.son',[]);if(!Array.isArray(L))L=[];L=L.filter(function(x){return Array.isArray(x)&&typeof x[1]==='string'&&/^[a-z-]+\.html/.test(x[1])}).slice(0,6);
- $('#sonK').hidden=!L.length;$('#son').innerHTML=L.map(function(x){var y=$$('main a[data-ad]').filter(function(a){return a.getAttribute('href')===x[1]&&!a.closest('#son')})[0];if(y)x=[y.dataset.ad,x[1]];return '<a href="'+esc(x[1])+'"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg><span>'+esc(x[0])+'</span></a>'}).join('')}
+try{localStorage.removeItem('diller.son')}catch(e){}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
- if(h.charAt(0)==='#'){if(h===location.hash)setTimeout(goster,0);return}
- if(a.dataset.ad&&/^[a-z-]+\.html/.test(h)){var L=LS.get('diller.son',[]);if(!Array.isArray(L))L=[];L=L.filter(function(x){return x[1]!==h});L.unshift([a.dataset.ad,h]);LS.set('diller.son',L.slice(0,6))}});
+ if(h.charAt(0)==='#'){if(h===location.hash)setTimeout(goster,0);return}});
 
 /* Sekmeler */
 function goster(){var s=sekme();
@@ -322,7 +315,7 @@ function goster(){var s=sekme();
  if(s==='yds-ar')ydsCiz('ar');else if(s==='yds-fa')ydsCiz('fa');else if(s==='yds-en')ydsCiz('en');else{ozet();alesOzet();kitOzet()}
  if(s.indexOf('yds-')!==0)onceki=s;
  scrollTo(0,0)}
-addEventListener('hashchange',goster);sonCiz();goster();
+addEventListener('hashchange',goster);goster();
 })();
 </script>
-<script src="kisayol.js?v=4" data-b="diller" data-ana="^(#(diller)?)?$" defer></script></body></html>
+<script src="kisayol.js?v=5" data-b="diller" data-ana="^(#(diller)?)?$" defer></script></body></html>

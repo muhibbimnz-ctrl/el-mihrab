@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Delâilü’l-Hayrât — el-Mihrâb</title><meta name="theme-color" content="#0e5a43">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Delâilü’l-Hayrât: Arapça metin | el-Mihrâb</title><meta name="description" content="Delâilü’l-Hayrât salavat kitabını bölüm bölüm okuyun."><link rel="canonical" href="https://el-mihrab.com/delail"><meta property="og:title" content="Delâilü’l-Hayrât: Arapça metin | el-Mihrâb"><meta property="og:description" content="Delâilü’l-Hayrât salavat kitabını bölüm bölüm okuyun."><meta property="og:url" content="https://el-mihrab.com/delail"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#0e5a43">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4efe3;color:#24302b;--fs:26px}
@@ -28,8 +28,8 @@ main{max-width:760px;margin:0 auto;padding:12px 12px 90px}
 .note{font-size:12.5px;color:#7a7266;line-height:1.5;padding:4px 6px}
 .ipucu{font-size:13px;color:#5f6b64;background:#eef5f0;border-radius:12px;padding:8px 10px;margin:0 0 10px;line-height:1.5}
 @media(prefers-color-scheme:dark){body{background:#121815;color:#e4ece7}.bl,.p,.isim{background:#1b231f;color:#e4ece7}.isim span{background:#24302a}.p.im{background:#2b2817}.geri,.son .sn,.hf span{background:#2a3530;color:#e4ece7}.kt{color:#8fd0b2}.ipucu{background:#22302a;color:#cfe2d6}.bl .ar2,.yo,.bas{color:#e2c27a}}
-</style></head><body>
-<div id="hd"><div class="top"><a href="./" id="bk">‹ Geri</a><h1>Delâilü’l-Hayrât</h1></div>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="hd"><div class="top"><a class="gyv" href="./" id="bk"><i class="gok"></i>Geri</a><h1>Delâilü’l-Hayrât</h1></div>
 <div class="tabs"><button data-t="bugun">📅 Bugünün hizbi</button><button data-t="hepsi">📚 Bütün bölümler</button></div>
 <div class="ops"><button id="kk" title="Yazıyı küçült">A−</button><button id="kb" title="Yazıyı büyüt">A+</button></div></div>
 <main id="m"></main>
@@ -56,7 +56,7 @@ function listele(){var bg=bugunku(),h='';
   h+=satir(bg,bg);if(new Date().getDay()===1)h+=satir(bg,bul('monday-part-2'))+satir(bg,bul('the-dua-of-completion'))}
  else{h+='<div class="kt">Açılış</div>';D.bolumler.forEach(function(x,i){if(i===5)h+='<div class="kt">Hizbler</div>';if(x.id==='the-dua-of-completion')h+='<div class="kt">Hatim</div>';h+=satir(bg,i)})}
  h+='<p class="note">'+esc(D.kaynak)+' Harekeler kaynaktaki gibidir.</p>';return h}
-function oku(i){var x=D.bolumler[i],h='<button class="geri" id="geri">‹ Bölümler</button><div class="kt">'+esc(x.ad)+'</div><div class="bas">'+esc(x.ar)+'</div>'+
+function oku(i){var x=D.bolumler[i],h='<button class="geri" id="geri"><i class="gok"></i>Bölümler</button><div class="kt">'+esc(x.ad)+'</div><div class="bas">'+esc(x.ar)+'</div>'+
  '<p class="ipucu">Bir paragrafa dokunursan kaldığın yer olarak işaretlenir; sayfayı yeniden açınca oradan devam edersin.</p>',isim=[];
  function bosalt(){if(isim.length){h+='<div class="isim">'+isim.join('')+'</div>';isim=[]}}
  x.m.forEach(function(p,k){var kisa=p.a.length<40&&!p.y&&(p.s||x.id==='the-names-of-allah')&&!/^بِسْمِ/.test(p.a);
@@ -86,4 +86,4 @@ document.getElementById('bk').onclick=function(e){if(document.referrer.indexOf(l
 fs();
 fetch('data/delail.json?v=1').then(function(r){return r.json()}).then(function(d){D=d;hash()}).catch(function(){M.innerHTML='<p class="note">Metin yüklenemedi; internet bağlantınızı kontrol edin.</p>'});
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script></body></html>

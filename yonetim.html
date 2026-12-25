@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr" data-hesap-yukle><head>
+<html data-gs="z" lang="tr" data-hesap-yukle><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
@@ -17,12 +17,12 @@ button{padding:10px 16px;border:0;border-radius:8px;background:var(--acc);color:
 .satir{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.satir:last-child{border:0}
 .satir small{display:block;color:var(--muted)}.bitmis{opacity:.55}.ust{display:flex;justify-content:space-between;align-items:center;gap:10px}
 #msg{min-height:22px;color:var(--muted);font-size:14px;margin-top:8px}.ara{display:flex;gap:8px}.ara input{flex:1}
-</style></head><body><main>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body><main>
 <div class="ust"><div><h1>Kadem üyelikleri</h1><div style="color:var(--muted);font-size:14px">Yalnız yöneticiler içindir.</div></div><a href="kadem.html" style="color:var(--acc)">Kadem ›</a></div>
 <div id="kok" class="kutu" style="margin-top:18px">Yükleniyor…</div>
 <p id="msg"></p>
 </main>
-<script src="kilit.js?v=1"></script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11"></script>
+<script src="kilit.js?v=1"></script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12"></script>
 <script>
 /* Üye ekleme, uzatma ve kaldırma; Kadem anahtarının Firestore'a konması. Yetki firestore.rules ile sınırlıdır:
    yalnız "yoneticiler/{eposta}" belgesi bulunan hesaplar yazabilir. */

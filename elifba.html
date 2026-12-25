@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="tr"><head>
+<html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kur'an Öğren · Elif-Bâ · el-Mihrâb</title>
+<title>Elif-Bâ: Kur’an okumayı öğren | el-Mihrâb</title><meta name="description" content="Harflerden başlayarak Kur’an okumayı öğreten sıralı Elif-Bâ dersleri."><link rel="canonical" href="https://el-mihrab.com/elifba"><meta property="og:title" content="Elif-Bâ: Kur’an okumayı öğren | el-Mihrâb"><meta property="og:description" content="Harflerden başlayarak Kur’an okumayı öğreten sıralı Elif-Bâ dersleri."><meta property="og:url" content="https://el-mihrab.com/elifba"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png">
 <meta name="theme-color" content="#0e5a43">
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,8 +140,8 @@ html[data-g=gece] .hero .btn{color:#123a2c}
 #yazk canvas{display:block;width:100%;aspect-ratio:1;border-radius:16px;background:var(--paper);border:1px dashed var(--line);touch-action:none;cursor:crosshair}
 </style>
 <script>try{var g0=JSON.parse(localStorage.getItem('mihrab.elifba')||'{}');if(g0.g)document.documentElement.dataset.g=g0.g;if(g0.fs)document.documentElement.style.setProperty('--fs',g0.fs)}catch(e){}</script>
-</head><body>
-<div id="top"><a id="geri" href="./">‹ el-Mihrâb</a><b id="ttl">Kur'an Öğren</b><button id="okb" type="button" title="Türkçe okunuşu göster/gizle">Okunuş ✓</button><button id="ana" type="button" hidden>Dersler</button><button id="ayb" type="button" title="Görünüm ve yazı boyutu" aria-label="Görünüm ayarları">Aa</button></div>
+<link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="top"><a class="gyv" id="geri" href="./">‹ el-Mihrâb</a><b id="ttl">Kur'an Öğren</b><button id="okb" type="button" title="Türkçe okunuşu göster/gizle">Okunuş ✓</button><button id="ana" type="button" hidden>Dersler</button><button id="ayb" type="button" title="Görünüm ve yazı boyutu" aria-label="Görünüm ayarları">Aa</button></div>
 <div id="ayar" hidden role="dialog" aria-label="Görünüm ayarları">
  <h3>Görünüm</h3><div class="sec" id="gsec"><button data-g="" type="button"><i style="background:linear-gradient(90deg,#f3ead4 50%,#0c1311 50%)"></i>Otomatik</button><button data-g="krem" type="button"><i style="background:#f3ead4"></i>Mushaf kremi</button><button data-g="beyaz" type="button"><i style="background:#fff"></i>Sade beyaz</button><button data-g="gece" type="button"><i style="background:#0c1311"></i>Gece</button></div>
  <h3>Arapça yazı boyutu</h3><div class="bo"><button type="button" id="fsk" aria-label="Küçült">A−</button><div class="on">بِسْمِ<small id="fsd">%100</small></div><button type="button" id="fsb" aria-label="Büyüt">A+</button></div>
@@ -270,7 +270,7 @@ function tekrarSayfa(){
   var B=D.filter(function(x){return x.q&&bitirildi(x.id)});if(B.length<2)B=D.filter(function(x){return x.q}).slice(0,Math.max(2,B.length+1));
   var d={id:'tekrar',t:'Günlük tekrar',q:function(){var Q=[];B.forEach(function(x){Q=Q.concat(x.q().slice(0,4))});return shuffle(Q).slice(0,10)},
     bitti:function(dg,n){var b=gun(0);if(S.gun!==b){S.seri=S.gun===gun(-1)?(S.seri||0)+1:1;S.gun=b;sv(S);toast('🔥 Seri: '+S.seri+' gün')}}};
-  V.innerHTML='<div class="ly">'+yanListe(null)+'<div><span class="etk">🔥 Seri: '+(S.gun===gun(0)||S.gun===gun(-1)?(S.seri||0):0)+' gün</span><h1>Günlük tekrar</h1><p class="lead">'+esc(B.map(function(x){return x.t}).join(' · '))+' derslerinden karışık 10 soru. Bitirince günün tekrarı sayılır.</p><div id="quiz" class="card quiz"></div><div class="nav"><a class="btn" href="#">‹ Dersler</a></div></div></div>';
+  V.innerHTML='<div class="ly">'+yanListe(null)+'<div><span class="etk">🔥 Seri: '+(S.gun===gun(0)||S.gun===gun(-1)?(S.seri||0):0)+' gün</span><h1>Günlük tekrar</h1><p class="lead">'+esc(B.map(function(x){return x.t}).join(' · '))+' derslerinden karışık 10 soru. Bitirince günün tekrarı sayılır.</p><div id="quiz" class="card quiz"></div><div class="nav"><a class="btn" href="#"><i class="gok"></i>Dersler</a></div></div></div>';
   quiz(d,d.q());scrollTo(0,0)}
 function yanListe(d){var n=D.filter(function(x){return bitirildi(x.id)}).length,u='',h='<div class="ust"><span>Dersler</span><span>'+n+' / '+D.length+'</span></div>';
   D.forEach(function(x){if(x.u!==u){u=x.u;h+='<div class="u">'+esc(u)+'</div>'}
@@ -281,7 +281,7 @@ function sayfa(d,ic){
   var i=D.indexOf(d),on=D[i-1],ar=D[i+1];
   document.body.classList.add('dersde');
   V.innerHTML='<div class="ly">'+yanListe(d)+'<div><span class="etk">'+esc(d.u)+' · Ders '+d.no+' / '+D.length+'</span><h1>'+esc(d.t)+'</h1><p class="lead">'+esc(d.s)+'</p>'+(/class="cell/.test(ic)?'<div class="ipucu"><span>Kendini sınamak için Türkçe okunuşu gizle; okuyup dokunarak kontrol et.</span><button type="button" data-okd="1"></button></div>':'')+ic+(d.q?'<h2>Kendini dene</h2><div id="quiz" class="card quiz"></div>':'<div class="row"><button class="btn pri" id="bitir">'+(bitirildi(d.id)?'✓ Tamamlandı':'Bu dersi tamamladım')+'</button></div>')+
-   '<div class="nav">'+(on?'<a class="btn" href="#'+on.id+'">‹ '+esc(on.t)+'</a>':'<span></span>')+(ar?'<a class="btn pri" href="#'+ar.id+'">'+esc(ar.t)+' ›</a>':'')+'</div></div></div>';
+   '<div class="nav">'+(on?'<a class="btn" href="#'+on.id+'"><i class="gok"></i>'+esc(on.t)+'</a>':'<span></span>')+(ar?'<a class="btn pri" href="#'+ar.id+'">'+esc(ar.t)+' ›</a>':'')+'</div></div></div>';
   var cur=V.querySelector('.yan .cur');if(cur)try{cur.scrollIntoView({block:'nearest'})}catch(x){}
   okAyarla();if(d.q)quiz(d,d.q());
   var b=document.getElementById('bitir');if(b)b.onclick=function(){S.ok[d.id]=1;sv(S);b.textContent='✓ Tamamlandı';toast('Aferin! Ders tamamlandı.')};
@@ -422,4 +422,4 @@ addEventListener('hashchange',yol);yol();
 })();
 </script>
 <script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;navigator.serviceWorker.register('sw.js').catch(function(){})})();</script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script><script src="nasil.js?v=2" data-b="elifba"></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="nasil.js?v=3" data-b="elifba"></script></body></html>

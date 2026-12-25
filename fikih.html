@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fıkıh Dirâsesi — el-Mihrâb</title><meta name="theme-color" content="#2f5d4e">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fıkıh Dirâsesi: Hanefî fıkhı meseleleri ve ilmihal | el-Mihrâb</title><meta name="description" content="Abdest, namaz, oruç, zekât, hac ve muâmelât meseleleri: Hanefî hükmü, delilleri ve diğer mezheplerin görüşleri."><link rel="canonical" href="https://el-mihrab.com/fikih"><meta property="og:title" content="Fıkıh Dirâsesi: Hanefî fıkhı meseleleri ve ilmihal | el-Mihrâb"><meta property="og:description" content="Abdest, namaz, oruç, zekât, hac ve muâmelât meseleleri: Hanefî hükmü, delilleri ve diğer mezheplerin görüşleri."><meta property="og:url" content="https://el-mihrab.com/fikih"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#2f5d4e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef1ec;color:#22302a}
@@ -43,13 +43,13 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 .lst,.kart,.nev,.not,.sek button,.sek a,#pop{background:#1b231f;color:#e2e8e2;border-color:#2a352f}.pnl,.nev .tn{background:#222c27}.btns button{background:#1f2823;color:#e2e8e2;border-color:#34413a}
 .mtn{color:#bfe3d3}.meal{color:#cfd8d2}.zn .rv{background:#1f2823;border-color:#34413a}#pop .x{background:#2a352f;color:#e2e8e2}}
 .sek a,.sek button{font-size:13.5px;padding:9px 4px}.kyn{border-top:1px solid #e3dccb;margin:4px 0 10px;padding-top:8px;font-size:13px;line-height:1.6;color:#5d564a}.kyn b{display:block;font-size:11.5px;letter-spacing:.8px;text-transform:uppercase;color:#8a6a2c;margin-bottom:2px}.kyn span{color:#8a8172}.kyn-a{font-size:12px;color:#8a8172;margin-top:3px}
-</style></head><body>
-<div id="hd"><div class="top"><a class="bk" href="./">‹ el-Mihrâb</a><h1 id="ttl">Fıkıh Dirâsesi</h1><span style="width:70px"></span></div>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="hd"><div class="top"><a class="gyv bk" href="./">‹ el-Mihrâb</a><h1 id="ttl">Fıkıh Dirâsesi</h1><span style="width:70px"></span></div>
 <div class="sek"><a href="./?dirase=kuran">Kur'an</a><a href="hadis.html">Hadis</a><button id="sM" class="on">Meseleler</button><button id="sK">Kütüphane</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.FIKIH_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script src="kitap-rafi.js?v=7"></script><script>window.FIKIH_HAZIR=1;
+<script src="kitap-rafi.js?v=8"></script><script>window.FIKIH_HAZIR=1;
 var M=document.getElementById('m'),MS=[],KL=[],KC={},acik='';
 var MZ=[['maliki','Mâlikî'],['safii','Şâfiî'],['hanbeli','Hanbelî']];
 var KAD={nurizah:'Nûru’l-Îzâh',meraki:'Merâki’l-Felâh',lubab:'el-Lübâb',bedai:'Bedâi‘',mebsut:'Mebsût',reddulmuhtar:'İbn Âbidîn',kuduri:'Kudûrî',hidaye:'Hidâye',ihtiyar:'el-İhtiyâr',kenz:'Kenz',bidaye:'Bidâyetü’l-Müctehid',risale:'er-Risâle',minhac:'Minhâc',umde:'Umde'};
@@ -93,7 +93,7 @@ function ilmihal(){document.getElementById('ttl').textContent='İlmihal';
 function ayetListe(k){var p=k.split('-'),L=[];MS.forEach(function(x,i){x.delil.forEach(function(d){if(d[0]==='ayet'&&d[2]==='./#'+k&&L.indexOf(i)<0)L.push(i)})});
   sek('M');document.getElementById('ttl').textContent='Âyetü’l-ahkâm';
   var et='';MS.some(function(x){return x.delil.some(function(d){if(d[0]==='ayet'&&d[2]==='./#'+k){et=d[1];return true}})});
-  var h='<div class="kart"><div class="bas"><span>Âyetü’l-ahkâm</span><span>'+L.length+' mesele</span></div><div style="font:600 20px system-ui;margin:2px 0 6px">'+esc(et||('Kur’an '+p[0]+':'+p[1]))+'</div><p style="font-size:15px;line-height:1.6;margin:0 0 10px">Bu âyet aşağıdaki fıkıh meselelerinde delil olarak kullanılmıştır.</p><a href="./#'+esc(k)+'" style="display:inline-block;border:1px solid #c9d3c6;border-radius:12px;padding:6px 12px;text-decoration:none;color:#2f5d4e;font:600 14px system-ui">‹ Âyete dön</a></div>';
+  var h='<div class="kart"><div class="bas"><span>Âyetü’l-ahkâm</span><span>'+L.length+' mesele</span></div><div style="font:600 20px system-ui;margin:2px 0 6px">'+esc(et||('Kur’an '+p[0]+':'+p[1]))+'</div><p style="font-size:15px;line-height:1.6;margin:0 0 10px">Bu âyet aşağıdaki fıkıh meselelerinde delil olarak kullanılmıştır.</p><a href="./#'+esc(k)+'" style="display:inline-block;border:1px solid #c9d3c6;border-radius:12px;padding:6px 12px;text-decoration:none;color:#2f5d4e;font:600 14px system-ui"><i class="gok"></i>Âyete dön</a></div>';
   L.forEach(function(i){var x=MS[i];h+='<div class="lst" data-i="'+i+'"><div class="no">'+(i+1)+'</div><div class="t"><b>'+esc(x.baslik)+'</b><small>'+esc(x.yol.join(' › '))+'</small></div><div class="a ar">'+esc(x.ar)+'</div></div>'});
   h+='<div class="nav"><button id="ls">Bütün meseleler</button></div>';M.innerHTML=h;
   [].forEach.call(M.querySelectorAll('.lst'),function(d){d.onclick=function(){mesele(+d.getAttribute('data-i'))}});document.getElementById('ls').onclick=function(){meseleListe()};
@@ -155,7 +155,7 @@ function kutuphane(){sek('K');document.getElementById('ttl').textContent='Fıkı
 function kitapAl(k){return KC[k]?Promise.resolve(KC[k]):getJ('data/fikih/'+k+'.json').then(function(d){KC[k]=d.s;return d.s})}
 function kitap(k){var b=KL.filter(function(x){return x.k===k})[0]||{ad:k,ar:'',muellif:''};M.innerHTML='<p class="not">Yükleniyor…</p>';
   kitapAl(k).then(function(S){document.getElementById('ttl').textContent=b.ad;
-    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> <span class="ar" style="font-size:18px">'+esc(b.ar)+'</span><br>'+esc(b.muellif)+'</p><input id="uf" type="search" placeholder="Bölümlerde ara (Arapça)" style="width:100%;border:1px solid #c9d3c6;border-radius:14px;padding:10px 12px;font:16px system-ui;margin:4px 0 8px"><div id="ul"></div><div class="nav"><button onclick="kutuphane()">‹ Kütüphane</button></div>';
+    M.innerHTML='<p class="not"><b>'+esc(b.ad)+'</b> <span class="ar" style="font-size:18px">'+esc(b.ar)+'</span><br>'+esc(b.muellif)+'</p><input id="uf" type="search" placeholder="Bölümlerde ara (Arapça)" style="width:100%;border:1px solid #c9d3c6;border-radius:14px;padding:10px 12px;font:16px system-ui;margin:4px 0 8px"><div id="ul"></div><div class="nav"><button onclick="kutuphane()"><i class="gok"></i>Kütüphane</button></div>';
     var UL=document.getElementById('ul');
     function ciz(f,lim){lim=lim||250;var g=anrm(f),x='',say=0,faz=false;S.forEach(function(s,i){if(faz)return;if(g&&anrm(s[0]+' '+s[1]).indexOf(g)<0)return;if(++say>lim){faz=true;return}x+='<div class="lst" data-i="'+i+'" style="padding:10px 12px"><div class="no" style="width:34px;height:34px;font-size:13px">'+(i+1)+'</div><div class="t"><b class="ar" style="font-size:18px;font-weight:400">'+esc(s[0])+'</b></div></div>'});
       UL.innerHTML=(x||'<p class="not">Bulunamadı.</p>')+(faz?'<div class="nav"><button id="udf">Daha fazla</button></div>':'');if(faz)document.getElementById('udf').onclick=function(){ciz(f,lim+500)};
@@ -167,7 +167,7 @@ function kitapBolum(k,i,vurgu,donus){var b=KL.filter(function(x){return x.k===k}
   kitapAl(k).then(function(S){return parcaDoldur(k,S,i)}).then(function(S){var s=S[i];document.getElementById('ttl').textContent=b.ad;
     var v=vurgu?anrm(vurgu):'';
     function isle(p){var e=esc(p).replace(/\*\*([^*]+)\*\*/g,'<b style="color:#8a6a2c">$1</b>');if(!v)return e;var n=anrm(e);if(n.length!==e.length)return e;var o='',j=0,q;while((q=n.indexOf(v,j))>=0){o+=e.slice(j,q)+'<mark style="background:#f3d98b;color:inherit">'+e.slice(q,q+v.length)+'</mark>';j=q+v.length}return o+e.slice(j)}
-    M.innerHTML=(donus!=null?'<div class="nav" style="margin-top:0"><button id="geri">‹ Meseleye dön</button></div>':'')+'<div class="kart"><div class="bas"><span>'+esc(b.ad)+'</span><span>'+(i+1)+' / '+S.length+'</span></div><h3 class="ar" style="font-size:24px;color:#2f5d4e;margin:4px 0 10px">'+esc(s[0])+'</h3>'+s[1].split('\n\n').map(function(p){return '<p class="ar" style="font-size:21px;line-height:2;margin:0 0 12px;text-align:justify">'+isle(p)+'</p>'}).join('')+'<div class="btns"><button id="ud">Dinle</button><button id="uc">Kopyala</button></div></div>'+
+    M.innerHTML=(donus!=null?'<div class="nav" style="margin-top:0"><button class="gyv" id="geri"><i class="gok"></i>Meseleye dön</button></div>':'')+'<div class="kart"><div class="bas"><span>'+esc(b.ad)+'</span><span>'+(i+1)+' / '+S.length+'</span></div><h3 class="ar" style="font-size:24px;color:#2f5d4e;margin:4px 0 10px">'+esc(s[0])+'</h3>'+s[1].split('\n\n').map(function(p){return '<p class="ar" style="font-size:21px;line-height:2;margin:0 0 12px;text-align:justify">'+isle(p)+'</p>'}).join('')+'<div class="btns"><button id="ud">Dinle</button><button id="uc">Kopyala</button></div></div>'+
       '<div class="nav"><button id="up">‹ Önceki</button><button id="ux">Bölümler</button><button id="un">Sonraki ›</button></div>';
     var mk=M.querySelector('mark');if(mk)setTimeout(function(){mk.scrollIntoView({block:'center'})},50);else scrollTo(0,0);
     if(donus!=null)document.getElementById('geri').onclick=function(){mesele(donus)};
@@ -186,4 +186,4 @@ Promise.all([getJ('data/fikih/meseleler.json'),getJ('data/fikih/liste.json'),get
   if((m=/^#m=([a-z]+)/.exec(hs))){for(var i=0;i<MS.length;i++)if(MS[i].id===m[1])return mesele(i)}
   if((m=/^#kt=([a-z]+)(?:&s=(\d+))?/.exec(hs))){return m[2]!=null?kitapBolum(m[1],+m[2]):kitap(m[1])}
   if(hs==='#kt')return kutuphane();meseleListe()}).catch(function(){M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.</p>'});
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script><script src="nasil.js?v=2" data-b="fikih"></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="nasil.js?v=3" data-b="fikih"></script></body></html>

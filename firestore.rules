@@ -53,8 +53,7 @@ service cloud.firestore {
       allow read: if girisli() && eposta() == e;
       allow write: if false;
     }
-    // Yarışma BAKIMDA (24 Aralık 2026): puanı telefon gönderdiği için kodla istenen puan yazılabiliyordu. Yazma kapalıdır;
-    // puanı sunucu hesaplayana kadar AÇILMAZ. Tablo görünür, herkes kendi kaydını silebilir, yönetici her kaydı silebilir.
+    // Eski yarışma tablosu. Sıralama artık sunucuda (functions/api/yarisma.js, D1); burası yazmaya kapalı KALIR.
     match /siralama/{uid} {
       allow read: if true;
       allow delete: if (request.auth != null && request.auth.uid == uid) || yonetici();

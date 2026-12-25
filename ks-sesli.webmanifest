@@ -1,0 +1,36 @@
+{
+  "id": "./kisayol/sesli",
+  "name": "Sesli Kitaplık — el-Mihrâb",
+  "short_name": "Sesli Kitaplık",
+  "description": "Arapça ilim kitapları ve mütûn: dinle, metnini takip et",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./sesli.html?k=ana",
+  "scope": "./sesli",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3ead4",
+  "theme_color": "#0f5239",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "img/ks/sesli-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/sesli-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/sesli-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

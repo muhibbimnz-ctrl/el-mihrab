@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Akaid Dirâsesi — el-Mihrâb</title><meta name="theme-color" content="#24506a">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Akaid Dirâsesi: Akîdetü’t-Tahâviyye metni ve açıklaması | el-Mihrâb</title><meta name="description" content="Akîdetü’t-Tahâviyye’nin Arapça metni, Türkçe tercümesi ve açıklaması; Mâtürîdî ve Eş‘arî görüşleri."><link rel="canonical" href="https://el-mihrab.com/akaid"><meta property="og:title" content="Akaid Dirâsesi: Akîdetü’t-Tahâviyye metni ve açıklaması | el-Mihrâb"><meta property="og:description" content="Akîdetü’t-Tahâviyye’nin Arapça metni, Türkçe tercümesi ve açıklaması; Mâtürîdî ve Eş‘arî görüşleri."><meta property="og:url" content="https://el-mihrab.com/akaid"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#24506a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef1f3;color:#1f2a30}
@@ -38,12 +38,12 @@ input#ara{width:100%;border:1px solid #c9d6de;border-radius:14px;padding:11px 14
 .tm{display:flex;gap:8px;padding:6px 0;border-bottom:1px dashed #d5e0e6}.tm:last-child{border:0}.tm span.ar{font-size:19px;color:#24506a}.gz .arm,.gz .trm{filter:blur(6px);cursor:pointer;transition:filter .2s}.gz .arm.ac,.gz .trm.ac{filter:none}
 .soru{background:#fff;border-radius:18px;padding:14px;border:1px solid #dde5ea;margin:10px 0}.soru b{display:block;margin-bottom:8px;font-size:16.5px}.soru button{display:block;width:100%;text-align:left;border:1px solid #c9d6de;background:#f7fafb;border-radius:12px;padding:10px 12px;margin:6px 0;font:15.5px system-ui;color:#1f2a30;cursor:pointer}.soru button.d{background:#dff3e6;border-color:#58a777}.soru button.y{background:#fbe3e1;border-color:#d06a5f}.soru small{color:#5f6f78}
 .lst .a.no2{font:600 13px system-ui;color:#24506a}
-</style></head><body>
-<div id="hd"><div class="top"><a class="bk" href="./?dirase=kuran">‹ Kur'an</a><h1 id="bs">Akaid Dirâsesi</h1><a class="bk" href="ihtisas.html#akaid">İhtisas</a></div>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="hd"><div class="top"><a class="gyv bk" href="./?dirase=kuran">‹ Kur'an</a><h1 id="bs">Akaid Dirâsesi</h1><a class="bk" href="ihtisas.html#akaid">İhtisas</a></div>
 <div class="sek"><button id="sK">Metin</button><button id="sS">Sorular</button><button id="sH">Hakkında</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.AKAID_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
-<script src="kitap-rafi.js?v=7"></script><script>window.AKAID_HAZIR=1;
+<script src="kitap-rafi.js?v=8"></script><script>window.AKAID_HAZIR=1;
 const HV='2';const KYN='<p class="not" style="margin-top:14px;font-size:13.5px;color:#5f6f78">📜 Arapça metin: <a href="https://github.com/OpenITI/0325AH/tree/master/data/0321Tahawi/0321Tahawi.MatnCaqida" target="_blank" rel="noopener">OpenITI dijital külliyatı — Tahâvî, <i>Matnu’l-ʿAkîde</i> (JK000126)</a> ile karşılaştırılmıştır. Türkçe çeviri, açıklamalar ve sorular el-Mihrâb için hazırlanmıştır.</p>';let D=null;const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -89,4 +89,4 @@ function yol(){const h=(window.mihrabCoz||decodeURIComponent)(location.hash.slic
 $('#sK').onclick=()=>{location.hash=''};$('#sS').onclick=()=>{location.hash='s'};$('#sH').onclick=()=>{location.hash='h'};
 addEventListener('hashchange',yol);
 fetch('data/akaid/tahavi.json?v='+HV).then(r=>r.json()).then(d=>{D=d;yol()}).catch(()=>{M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantını kontrol edip <button onclick="location.reload()">Yenile</button></p>'});
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script><script src="nasil.js?v=2" data-b="akaid"></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="nasil.js?v=3" data-b="akaid"></script></body></html>

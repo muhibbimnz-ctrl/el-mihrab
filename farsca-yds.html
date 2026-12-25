@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="tr"><head>
+<html data-gs="w" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><script src="okuma-ayar.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Farsça YDS · el-Mihrâb</title>
+<title>Farsça YDS denemeleri ve hazırlık dersleri | el-Mihrâb</title><meta name="description" content="Farsça YDS için 10 açıklamalı deneme, konu konu sorular ve hazırlık dersleri. Ücretsiz."><link rel="canonical" href="https://el-mihrab.com/farsca-yds"><meta property="og:title" content="Farsça YDS denemeleri ve hazırlık dersleri | el-Mihrâb"><meta property="og:description" content="Farsça YDS için 10 açıklamalı deneme, konu konu sorular ve hazırlık dersleri. Ücretsiz."><meta property="og:url" content="https://el-mihrab.com/farsca-yds"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{--bg:#eef2f7;--card:#fff;--ink:#14213d;--muted:#55627a;--line:#cfd8e6;--accent:#1f6f8b;--a2:#10284d;--gold:#b8892f;--ok:#1e7a4c;--okb:#e4f4ea;--bad:#b3261e;--badb:#fbe9e7;--sel:#e6eefc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -59,8 +59,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px
 .mq{margin:14px 0;padding-top:12px;border-top:1px solid var(--line)}.mq .opts button .t{font-size:16px}.dayanak{font-size:15px;background:var(--sel);border-radius:10px;padding:8px 12px;margin-top:8px}
 .destek{font-size:14px;color:var(--muted);text-align:center;margin-top:26px}
 </style>
-</head><body>
-<div class="top"><a id="geri" href="diller.html#yds-fa">‹ Diller</a><b id="baslik">Farsça YDS</b><span id="saat"></span></div>
+<link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div class="top"><a class="gyv" id="geri" href="diller.html#yds-fa">‹ Diller</a><b id="baslik">Farsça YDS</b><span id="saat"></span></div>
 <div class="wrap" id="V"><p class="lead">Yükleniyor…</p></div>
 <div id="kpop"></div>
 <script>
@@ -182,7 +182,7 @@ function metinSayfa(id){mtYukle().then(function(M){var m=M.metinler.filter(funct
  '<div class="kart mt">'+m.fa.map(function(p,i){return'<p class="fa" lang="fa" dir="rtl">'+kelimele(esc(p))+'</p>'+(trG?'<p class="tr">'+esc(m.tr[i]||'')+'</p>':'')}).join('')+'</div>'+
  '<h2>Sözlük</h2><div class="kart"><table>'+m.sozluk.map(function(x){return'<tr><td class="fa" lang="fa" dir="rtl" style="font-size:18px">'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>'}).join('')+'</table></div>'+
  '<h2>Sorular</h2><div class="kart">'+m.sorular.map(function(q,i){return'<div class="mq" data-i="'+i+'"><b>'+(i+1)+'. '+esc(q.s)+'</b><div class="opts" style="margin-top:8px">'+q.k.map(function(x,j){return'<button data-j="'+j+'"><span class="h">'+HARF[j]+'</span><span class="t">'+esc(x)+'</span></button>'}).join('')+'</div><div class="sn"></div></div>'}).join('')+'</div>'+
- '<div class="nav"><a class="btn" href="#/alan/'+m.alan+'">‹ Metinler</a><span id="mtSkor" class="kucuk"></span></div>';
+ '<div class="nav"><a class="btn" href="#/alan/'+m.alan+'"><i class="gok"></i>Metinler</a><span id="mtSkor" class="kucuk"></span></div>';
  if(window.okumaAyar)okumaAyar($('.mt'),'yds-fa',{dil:'fa'});
  $('#mtr').onchange=function(e){LS.set('fyds.metinTr',e.target.checked);metinSayfa(id)};
  var dog=0,cev=0;
@@ -198,4 +198,4 @@ function yol(){var h=location.hash.replace(/^#\/?/,'').split('/');clearInterval(
 addEventListener('hashchange',yol);yol();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});
 </script>
-<script src="yarisma.js?v=5" defer></script></body></html>
+<script src="yarisma.js?v=7" defer></script></body></html>

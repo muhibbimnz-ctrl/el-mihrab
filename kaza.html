@@ -1,16 +1,16 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kaza Namazı Takibi — el-Mihrâb</title><meta name="theme-color" content="#efe7d6">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kaza namazı takibi ve hesaplama | el-Mihrâb</title><meta name="description" content="Kaza namazı ve oruç borcunu hesaplayın, kıldıkça işaretleyin."><link rel="canonical" href="https://el-mihrab.com/kaza"><meta property="og:title" content="Kaza namazı takibi ve hesaplama | el-Mihrâb"><meta property="og:description" content="Kaza namazı ve oruç borcunu hesaplayın, kıldıkça işaretleyin."><meta property="og:url" content="https://el-mihrab.com/kaza"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#efe7d6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=2"></script>
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=3"></script>
 <style>
 .ozet{display:flex;align-items:baseline;gap:10px;margin:6px 0 2px}.ozet b{font-family:var(--disp);font-size:48px;color:var(--acc);line-height:1;font-variant-numeric:tabular-nums}.ozet span{color:var(--muted)}
 .sat .sayi{font-size:26px}
 .sat .ad b{font-size:17px}
 .gun{display:flex;justify-content:space-between;padding:8px 2px;border-bottom:1px solid var(--line);font-size:14.5px}.gun span{color:var(--muted)}
 .iki{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
-</style></head><body>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <div class="ust"><a class="geri"></a><div class="sag"><button id="hesB">Hesapla</button></div></div>
 <main>
 <h1>Kaza Namazı</h1>
@@ -35,7 +35,7 @@
 </main>
 
 <div id="hes" class="hide" style="position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto">
-<div class="ust"><a href="#" id="hesX" style="color:var(--acc);font-weight:600;text-decoration:none;padding:8px 0">‹ Vazgeç</a></div>
+<div class="ust"><a href="#" id="hesX" style="color:var(--acc);font-weight:600;text-decoration:none;padding:8px 0"><i class="gok"></i>Vazgeç</a></div>
 <main>
 <h1>Kazayı hesapla</h1>
 <p class="alt">Ergenlikten, namaza düzenli başladığın güne kadar geçen günler sayılır. Sonuç, şimdiki sayıların yerine yazılır.</p>
@@ -90,4 +90,4 @@ $('#hesX').onclick=function(e){e.preventDefault();$('#hes').classList.add('hide'
 $('#hOk').onclick=function(){if(hs==null)return;if(toplam()&&!confirm('Şimdiki sayılar silinip her vakit için '+hs.toLocaleString('tr-TR')+' yazılacak. Devam edilsin mi?'))return;
   NV.forEach(function(v){K.s[v[0]]=hs});K.son=[];K.hes={};['hD','hE','hC','hB','hA','hL','hN','hY'].forEach(function(i){K.hes[i]=$('#'+i).value});kay();ciz();$('#hes').classList.add('hide');toast('Kaydedildi')};
 ciz();if(!toplam()&&!K.kilinan)$('#ilk').textContent='Kaza borcunu bilmiyorsan sağ üstteki “Hesapla” ile bul; biliyorsan “+” ile ekle.';
-</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script></body></html>
+</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script></body></html>

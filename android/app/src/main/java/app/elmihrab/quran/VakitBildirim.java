@@ -24,7 +24,7 @@ final class VakitBildirim {
     static final String KANAL = "vakit_sabit";
     static final int ID = 7001;
     static final String EYLEM = "app.elmihrab.quran.VAKIT_YENILE";
-    static final String ADRES = "https://muhibbimnz-ctrl.github.io/el-mihrab/?vakit";
+    static final String ADRES = "https://el-mihrab.com/?vakit";
     private static final int[] K = {R.id.k0, R.id.k1, R.id.k2, R.id.k3, R.id.k4, R.id.k5};
     private static final int[] A = {R.id.a0, R.id.a1, R.id.a2, R.id.a3, R.id.a4, R.id.a5};
     private static final int[] S = {R.id.s0, R.id.s1, R.id.s2, R.id.s3, R.id.s4, R.id.s5};

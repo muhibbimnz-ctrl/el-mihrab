@@ -1,9 +1,9 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Özel Haller Takibi — el-Mihrâb</title><meta name="theme-color" content="#efe7d6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=2"></script>
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=3"></script>
 <style>
 .durum{margin:8px 0 4px}.durum b{display:block;font-family:var(--disp);font-size:30px;line-height:1.15;color:var(--acc)}.durum span{color:var(--ink2);font-size:15px;line-height:1.5}
 .durum.h b{color:var(--red)}
@@ -17,7 +17,7 @@
 .cizgi{display:flex;gap:2px;margin:14px 0 2px;height:10px}.cizgi i{flex:1;border-radius:2px;background:var(--line)}.cizgi i.h{background:var(--red)}.cizgi i.n{background:var(--gold)}.cizgi i.s{background:color-mix(in srgb,var(--acc) 45%,transparent)}.cizgi i.bu{outline:2px solid var(--ink);outline-offset:1px}
 .lej{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}.lej span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
 #frm{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto}
-</style></head><body>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <div class="ust"><a class="geri"></a><div class="sag"><button id="ayB">Âdetim</button></div></div>
 <main>
 <h1>Özel Haller</h1>
@@ -39,7 +39,7 @@
 <div class="satirlar"><button class="dg ince" id="silB">Bütün kayıtları sil</button></div>
 </main>
 
-<div id="frm" class="hide"><div class="ust"><a href="#" id="frmX" style="color:var(--acc);font-weight:600;text-decoration:none;padding:8px 0">‹ Vazgeç</a></div><main>
+<div id="frm" class="hide"><div class="ust"><a href="#" id="frmX" style="color:var(--acc);font-weight:600;text-decoration:none;padding:8px 0"><i class="gok"></i>Vazgeç</a></div><main>
 <h1 id="frmT">Kayıt</h1>
 <label class="etk">Tür</label><select class="gir" id="fT"><option value="hayiz">Âdet kanı</option><option value="nifas">Doğum sonrası (lohusalık)</option></select>
 <label class="etk">Başladığı an</label><input class="gir" type="datetime-local" id="fB">
@@ -47,7 +47,7 @@
 <div class="satirlar"><button class="dg" id="fOk">Kaydet</button></div>
 </main></div>
 
-<div id="ayr" class="hide" style="position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto"><div class="ust"><a href="#" id="ayX" style="color:var(--acc);font-weight:600;text-decoration:none;padding:8px 0">‹ Tamam</a></div><main>
+<div id="ayr" class="hide" style="position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto"><div class="ust"><a href="#" id="ayX" style="color:var(--acc);font-weight:600;text-decoration:none;padding:8px 0"><i class="gok"></i>Tamam</a></div><main>
 <h1>Âdetim</h1>
 <p class="alt">Âdet, son geçerli hayız ve temizlik sürelerinden kendiliğinden çıkarılır. Biliyorsanız elle de yazabilirsiniz; boş bırakılırsa kayıtlardan hesaplanır.</p>
 <label class="etk">Hayız âdeti (gün)</label><input class="gir" type="number" id="aH" min="3" max="10" step="0.5" inputmode="decimal">

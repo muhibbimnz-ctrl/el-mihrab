@@ -6,6 +6,34 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Bilgisayar genişliği, geri düğmeleri ve Google sayfaları (25 Aralık 2026, sw v1138)
+- `genis.css`: Sesli Kitaplık dışında bütün sayfalarda `</head>`'den hemen önce. Genişlik kuralları yalnız fareli ve 1100px+ ekranda çalışır; telefon ve tablet değişmez. `<html data-gs="…">` sayfanın türünü söyler (dosyanın başındaki açıklama). Dosya değişince `?v=` bütün sayfalarda ve `sw.js`'te artırılır.
+- Dünya Medreseleri okuma ekranı bilgisayarda PDF sayfası gibi tek geniş sayfadır; yandaki ünite ve kelime panelleri orada gizlidir (ünite üstteki listeden seçilir).
+- Geri düğmesi: `class="gyv"` (42px yuvarlak, oklu; içindeki yazı ekran okuyucu için kalır). Yazılı geri düğmelerinde `<i class="gok"></i>`.
+- `node tools/arama/uret.js`: `ders/*.html`, `dersler.html`, `sitemap.xml`, `robots.txt` üretir. **Yeni medrese kitabı ya da dil ünitesi eklenince çalıştırılır.**
+- **İndirme düğmeleri (sw v1139, `indir.js?v=2`):** tanıtımın en üstünde ve `ders/` sayfalarında "Android’e indir" / "iPhone’a indir" (`data-indir="android|ios"`); ziyaretçinin telefonu öne gelir. Mağaza bağlantısı yok; Play'de yayına çıkınca Android düğmesi oraya bağlanır.
+- **Android uygulaması el-mihrab.com'a taşındı (paket 1.0.28, sw v1140):** eski paketler github.io'yu açar; herkes 1.0.28'e geçmeden depo gizlenmez, GitHub Pages kapatılmaz. İlk açılışta `kalkan.js` > 14 `tasi.html`'e gider, eski adresteki kayıtları bir kez şifreli taşır (`mihrab.tasindi`). Doğrulama: `.well-known/assetlinks.json` (yükleme anahtarı + Play'in üç imza anahtarı).
+- Tanıtım resimleri `img/tanitim/2026-12-*.webp`; yenilenirken dosya adı değiştirilir ki telefonda eskisi kalmasın.
+- `sw.js`: yeni sürümde değişmeyen resimler eski önbellekten taşınır, listede olmayan eski sayfalar da yenilenir (`liste()`).
+
+## Yarışma sırası, Gizlilik'te Kadem ödemesi (25 Aralık 2026, sw v1146)
+- Medrese > Yaptığımız Çalışmalar: telefonda kapaklar dörtlü. Dünya Medreseleri > Kitaplar rafları telefonda `content-visibility:auto` (4 kat yavaş işlemcide en uzun iş 275 → 73 ms).
+- `yarisma.html`: önce giriş/katılma (`#ustK`) ve sıralama (ilk 20, düğmeyle hepsi), sonra künye, esaslar, takvim (`#takK`), en altta kapalı puan cetveli (`#cet`); alttaki Gizlilik bağlantısı kalktı.
+- `gizlilik.html`: "Kadem üyeliği ve ödeme" bölümü kaldırıldı (satış yok). Satış açılırsa ÖNCE geri konmalıdır.
+
+## Yarışma açıldı, telefon ölçüleri, bölüm simgeleri (25 Aralık 2026, sw v1143)
+- **Yarışma açık** (`BAKIM=false`): sıralama Firestore'dan D1'e taşındı, puanı sunucu yazar (`functions/api/yarisma.js`; ayrıntı `HESAP-KURULUM.md`). `Yarisma.liste/istek`.
+- **Sesli Kitaplık:** kategoriler yatay satır; büyük başlık kayınca sabit logo şeridi (`#skYap`).
+- **Ana sayfa:** arama simgesi kalktı, ayar en sağda 36px.
+- **Dünya Medreseleri:** `max-width:699px` ölçüleri `medreseler.html` stilinin sonunda; başlıklardaki Arapça `bsl()` ile yalıtılır (karışık yönde ters sıralanmasın).
+- **Ana ekrana ekle:** Sesli Kitaplık, Sözlük, Zikir, Çocuk eklendi (`ks-*.webmanifest`, `tools/kisayol/ikon.py --web`); liste `indir.html#bolumler`, Ayarlar'dan açılır, `?ekle=1` gizlenmiş düğmeyi geri getirir. Yüklü Android uygulaması bu dördünü tanımaz (`UYGDE`); sonraki sürümde `KisayolActivity`'ye eklenmeli.
+
+## İlim Yarışması, sabit logo ve hız (25 Aralık 2026, sw v1141)
+- **Yarışma** (`yarisma.html`): künye (puanın alan alan dökümü, satırlar bölüme götürür), ünvan basamakları, çalışma takvimi (`yarisma.gunler`), esaslar. Sıralama hâlâ kapalı (`yarisma.js` > `BAKIM`). Medrese puanına Dünya Medreseleri üniteleri de girer (`medreseler` kaydı; eski kayıtla toplanmaz, büyük olan alınır). Sunucu puanı yazılırken aynı kural kullanılmalı.
+- **Medrese ana ekranı** (kullanıcı kararı): en üstte Dünya Medreseleri; Sarf ve Nahiv kartları kaldırıldı (`#/yol/…` adresleri çalışır, kitaplar Yaptığımız Çalışmalar'da). Diller'deki "Son açılanlar" kaldırıldı.
+- Kemerli logo (`.mx-ust`) bütün bölümlerde kaydırınca üstte kalır.
+- Hız: uzun sûrelerde ekranda olmayan âyet çizilmez (`content-visibility`); `nasil.js` âyet başlıklarını ölçmez (Bakara'daki kilitlenmenin sebebi buydu). Yeni kodda `article` içindeki başlıkları topluca ölçmeyin.
+
 ## Sesli Kitaplık (15 Aralık 2026)
 - Ana ekrandaki **Sesli Kitaplık** kutucuğu `sesli.html` + `sesli.js` açar: kapaklı katalog, raflar (Sesli Kitaplar, Akaid, Hadis, Fıkıh, Usûl, Nahiv, Tecvid, Tefsir, Diğer Mütûn), arama, "Dinlemeye devam et", Kitaplığım (♡ kaydedilenler + dinlenenler), İşaretlerim (zamanlı işaret + not).
 - Oynatıcı: kaldığın yerden devam (kitap ve bölüm bazında), hız 0,75–2×, ±15/30 sn, uyku zamanlayıcısı (dakika ya da bölüm sonu), bölüm tekrarı, bölüm listesi, kilit ekranı denetimleri (Media Session).
@@ -107,6 +135,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **Nûru'l-îzâh (24 Aralık 2026):** Şürünbülâlî'nin Hanefî ilmihali geniş şerhle eklendi (68 ünite, 547 dipnot; sw v1126, `medreseler-veri.js?v=19`). Metin tahâretle başlar, itikâfla biter; zekât ve hac yoktur.
 - **Bidâyetü'l-hidâye (24 Aralık 2026):** Gazzâlî'nin kitabı geniş şerhle eklendi (62 ünite, 255 paragraf ve beyit; sw v1128, `medreseler-veri.js?v=21`). `medrese.js` > `CALISMALAR`'a **Ahlâk ve âdâb** rafı açıldı. Şerhin kaynağı Merâkı'l-ubûdiyye; hadis dereceleri Irâkī ve nâşirin notlarından. Ayrıntı `tools/medreseler/serh/DEVAM-BHIDAYE.md`.
 - **Dürûsü'l-belâga (25 Aralık 2026):** Belâgat rafı açıldı; Hıfnî Nâsıf ve arkadaşlarının ders kitabı geniş şerhle eklendi (60 ünite, 684 dipnot, 539 âyet, 288 soru, 208 temrin; PDF 768 sayfa; sw v1137, `medreseler-veri.js?v=23`). Metin Bulak baskılarının sayfa resminden okundu, Hüsnü's-sıyâga metniyle karşılaştırıldı; nüsha farkları ve hocaya sorulacaklar `tools/medreseler/kaynak/dbelaga-notlar.txt`.
+- **Bulûğu'l-merâm (25 Aralık 2026):** Hadis rafı açıldı; İbn Hacer'in ahkâm hadisleri (1582 hadis, 165 ünite, 2620 dipnot; PDF 2216 sayfa; sw v1147, `medreseler-veri.js?v=24`, `medreseler.js?v=27`) tercüme ve geniş şerhle eklendi. Bu kitapta Kelime adımı yoktur (`KELSIZ`). PDF `pdf_serh.py`'den sonra `qpdf --object-streams=generate --recompress-flate --compression-level=9` ile küçültülür (barındırmada dosya sınırı 25 MB). Usul, denetim ve hocaya sorulacaklar `tools/medreseler/serh/DEVAM-BULUG.md`.
 - **Sarf-ı Mîr (24 Aralık 2026):** Seyyid Şerîf el-Cürcânî'nin Farsça sarf kitabı geniş şerhle eklendi (49 ünite, 218 dipnot; sw v1130, `medreseler-veri.js?v=22`, `medreseler.js?v=22`). Metin iki nüshanın sayfa resminden okundu (`tools/medreseler/kaynak/sarfmir-notlar.txt`); Farsça kelimeler `sarfmir-soz.txt` sözlüğünden, çekimler `cekim.py`'den gelir. Sıradaki kitap Fusûl-i Ekberî (`serh/SIRADAKI.md`).
 - **Penc Genc, Teysîrü'l-mantık, İlmü's-sîga (24 Aralık 2026):** Penc Genc (Farsça, 43 ünite), Teysîrü'l-mantık (Urduca, 28 ünite) ve İlmü's-sîga (Farsça, 47 ünite) geniş şerhle eklendi; Hidâyetü'n-nahv aynı gün yayınlandı (87 ünite, 263 dipnot; sw v1123, `medreseler-veri.js?v=17`); el-Mirkāt da yayınlandı (47 ünite, eski şerhlere dayalı dipnotlu şerh; sw v1124, `medreseler-veri.js?v=18`); Nüzhetü'n-nazar da yayınlandı (60 ünite, Nuhbe metni renkli, dipnotlu şerh; ham dosyadan derleme `nuhbe_kur.py`; sw v1127, `medreseler-veri.js?v=20`, `medreseler.js?v=21`); sıra `serh/SIRADAKI.md`'de. Biten kitap `python3 tools/medreseler/kayit.py <kitap> <raf> <dil> "<ad>" "<Arapça ad>"` ile sayfalara kaydedilir. Çalışmalar rafına Mantık eklendi; Urduca kitaplar `URD` kümesindedir.
 

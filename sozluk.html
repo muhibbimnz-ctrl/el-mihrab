@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="tr"><head>
+<!DOCTYPE html><html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sözlük — el-Mihrâb</title><meta name="theme-color" content="#0d3b2e">
+<script src="kalkan.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="manifest" href="ks-sozluk.webmanifest"><link rel="apple-touch-icon" href="img/ks/sozluk-180.png"><title>Arapça, Farsça ve İngilizce sözlük | el-Mihrâb</title><meta name="description" content="Arapça yazıp anlamını, Türkçe yazıp karşılığını bulun; çekimli kelimeleri de tanıyan sözlük."><link rel="canonical" href="https://el-mihrab.com/sozluk"><meta property="og:title" content="Arapça, Farsça ve İngilizce sözlük | el-Mihrâb"><meta property="og:description" content="Arapça yazıp anlamını, Türkçe yazıp karşılığını bulun; çekimli kelimeleri de tanıyan sözlük."><meta property="og:url" content="https://el-mihrab.com/sozluk"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><meta name="theme-color" content="#0d3b2e">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 /* Üç ayrı sözlük, üç ayrı karakter: el-Lügat (Arapça), Ferheng (Farsça), Dictionary (İngilizce) */
@@ -119,8 +119,8 @@ body.t-en .hrf button{font:700 17px Lora,serif}
  .orn .o b{background:none}
 }
 .gunb-ac{display:block;width:100%;margin:10px 0;padding:12px 14px;border-radius:14px;border:1px dashed var(--line,#ccc);background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer;text-align:left}
-</style></head><body>
-<div id="hd"><div class="top"><a href="./" id="bk">‹</a><div class="bas"><b id="ad">Sözlük</b><small id="altad"></small></div><span class="hat" id="hat"></span><button id="bilgi" title="Bu sözlükte neler var?">?</button><a href="roman.html#defter" title="Kelime defterim">📒</a></div>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div id="hd"><div class="top"><a class="gyv" href="./" id="bk">‹</a><div class="bas"><b id="ad">Sözlük</b><small id="altad"></small></div><span class="hat" id="hat"></span><button id="bilgi" title="Bu sözlükte neler var?">?</button><a href="roman.html#defter" title="Kelime defterim">📒</a></div>
 <div class="sr"><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false"><button id="git">Ara</button></div></div>
 <main id="m"></main>
 <footer id="kay"></footer>
@@ -274,4 +274,4 @@ function sonra(f){var go=function(){(window.requestIdleCallback||function(c){set
 function gorunce(id,f){var e=document.getElementById(id);if(!e||!('IntersectionObserver' in window))return sonra(f);var o=new IntersectionObserver(function(L){if(L.some(function(x){return x.isIntersecting})){o.disconnect();sonra(f)}},{rootMargin:'300px'});o.observe(e)}
 yukle(D).then(function(){ara();var e=document.getElementById('ozet');if(e&&KEYS[D])e.innerHTML='<b>'+esc(C.ad)+'</b> · '+fmt(KEYS[D].length)+' kelime · <a href="#" id="ozA">ayrıntı</a>';var oa=document.getElementById('ozA');if(oa)oa.onclick=function(ev){ev.preventDefault();bilgiAc()}}).catch(function(){M.innerHTML='<p class="note">Sözlük yüklenemedi; internet bağlantınızı kontrol edin.</p>'});
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script></body></html>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="kisayol.js?v=5" data-b="sozluk" defer></script></body></html>

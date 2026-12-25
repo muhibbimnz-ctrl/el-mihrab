@@ -1,0 +1,36 @@
+{
+  "id": "./kisayol/zikir",
+  "name": "Zikir ve Dua — el-Mihrâb",
+  "short_name": "Zikir ve Dua",
+  "description": "Sabah akşam zikirleri ve günlük dualar",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./zikir.html?k=ana",
+  "scope": "./zikir",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3ead4",
+  "theme_color": "#0f3d4a",
+  "categories": [
+    "lifestyle",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "img/ks/zikir-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/zikir-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/zikir-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

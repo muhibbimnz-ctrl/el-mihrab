@@ -286,7 +286,7 @@ function newIds(n, scope){
    ARAYÜZ
    ====================================================================== */
 const V = $('#v');
-const bar = (title, back) => `<div class="mh"><button class="ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `geriGit('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
+const bar = (title, back) => `<div class="mh"><button class="gyv ib" onclick="${back ? (back.includes('.html') ? `location.href='${back}'` : `geriGit('${back}')`) : `location.href='index.html'`}" aria-label="Geri">‹</button><b>${title}</b><span class="sp"></span><a class="chip" href="#/tekrar" title="Bugünün tekrarı">Tekrar <i>${SRS.due().length}</i></a></div>`;
 function go(h){ location.hash = h }
 /* Geri düğmesi: bir önceki ekran zaten orasıysa geçmişte ona dönülür (kaldığın yer durur); değilse o ekran açılır. */
 const IZ = [], YERI = {}; let ESKI = null, GERI = false, SONY = 0;
@@ -362,28 +362,24 @@ function home(){
   const due = SRS.due().length, wr = SRS.wrong().length;
   const k = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk" lang="ar">${ar}</span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
   V.innerHTML = bar('Medrese') + `<div class="wrap md-ana">
-   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Medrese usûlüyle sarf ve nahiv, kelime kelime Kur’an ve Arapça. Oku, anla, tekrar et.</p></div>
-   <a href="yarisma.html?pano=med" style="display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px 14px;background:#fff;border:1px solid #E6DFCF;border-left:3px solid #B8913F;border-radius:12px;text-decoration:none;color:#22262c"><span style="flex:1;min-width:0"><b style="display:block;font-size:15px;color:#1F4A3A">Yarışma</b><small style="color:#7b7466;font-size:12.5px">Medrese sıralaması · haftalık, aylık, tüm zamanlar</small></span><span style="color:#B8913F;font-size:20px">›</span></a>
+   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Dünya medreselerinin kitapları, kelime kelime Kur’an ve Arapça. Oku, anla, tekrar et.</p></div>
+   <a href="yarisma.html?pano=med" style="display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px 14px;background:#fff;border:1px solid #E6DFCF;border-left:3px solid #B8913F;border-radius:12px;text-decoration:none;color:#22262c"><span style="flex:1;min-width:0"><b style="display:block;font-size:15px;color:#1F4A3A">İlim Yarışması</b><small style="color:#7b7466;font-size:12.5px">Puanın, ünvanın ve Medrese sıralaması</small></span><span style="color:#B8913F;font-size:20px">›</span></a>
    <div class="md-gun">
     <a href="#/tekrar" class="${due ? 'var' : ''}"><b>${due}</b><span>Bugünün tekrarı</span></a>
     <a href="#/yanlislar"><b>${wr}</b><span>Yanlışlarım</span></a>
     <a href="#/rapor"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></b><span>Zayıf konularım</span></a>
     <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
    </div>
+   <h2 class="md-h">Dünya Medreseleri</h2><div class="md-l">
+    ${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Deobend’den Ezher’e, Karaviyyîn’den Doğu medreselerine: sınıf sınıf kitaplar. Oku, ezberle, kendini sına', '11 medrese · 298 kitap')}
+   </div>
    <a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true"><img src="img/kapak/a-yesil.webp" alt=""><img src="img/kapak/b-bordo.webp" alt=""><img src="img/kapak/c-lacivert.webp" alt=""></span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Medrese’de hazırladığımız ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
     ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre · Arapça tefsir metni')}
    </div>
-   <h2 class="md-h">Sıra kitapları</h2><div class="md-l">
-    ${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Deobend’den Ezher’e, Karaviyyîn’den Doğu medreselerine: sınıf sınıf kitaplar. Oku, ezberle, kendini sına', '11 medrese · 298 kitap')}
-   </div>
-   <h2 class="md-h">Dil bilgisi</h2><div class="md-l">
-    ${k('#/yol/sarf', '#2f5d50', 'الصَّرْف', 'Sarf', 'Kelimenin yapısı: bâblar, çekimler, kalıplar', 'Emsile · Binâ · Maksûd · İzzî')}
-    ${k('#/yol/nahiv', '#6b4a2b', 'النَّحْو', 'Nahiv', 'Cümlenin yapısı ve i‘râb', 'Avâmil · Katru’n-nedâ · el-Kâfiye')}
+   <h2 class="md-h">Arapça ve mütûn</h2><div class="md-l">
     ${k('sesli.html?bolum=medrese', '#6b4a2a', 'مُتُونٌ مَسْمُوعَة', 'Sesli Mütûn', 'Âcurrûmiyye ve ilmî metinler okunuşuyla: dinle, takip et, ezberle', '🎧 Sesli Kitaplık')}
-   </div>
-   <h2 class="md-h">Arapça</h2><div class="md-l">
     ${k('diller.html#arapca', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Ders kitabı, YDS denemeleri, sesli kitaplar ve Arapça sözlük', 'YDS Arapça · el-Lügat sözlük içinde')}
    </div>
    <h2 class="md-h">Pekiştir</h2><div class="md-l">
@@ -452,7 +448,7 @@ function kitap(id){
   const b = BOOKS.find(x => x.id === id); if(!b) return home();
   const T = b.tanitim, hedef = b.durum !== 'hazir' ? null : id === 'emsile' ? '/emsile' : id === 'kuran' ? '/kuran' : id === 'yds' ? 'diller.html#yds-ar' : id === 'modern' ? '/modern' : '/oku/' + id;
   const seen = LS.get('medrese.tanitim', {});
-  V.innerHTML = bar(b.ad, ['sarf','nahiv'].includes(b.yol) ? '/yol/' + b.yol : '/') + `<div class="wrap"><div class="intro"><div class="intro-ar" lang="ar">${b.ar}</div><h1>${b.ad}</h1><div class="yolt">${YOL[b.yol][0]}</div>
+  V.innerHTML = bar(b.ad, '/') + `<div class="wrap"><div class="intro"><div class="intro-ar" lang="ar">${b.ar}</div><h1>${b.ad}</h1><div class="yolt">${YOL[b.yol][0]}</div>
     <dl><dt>Müellif ve dönem</dt><dd>${T.muellif}</dd><dt>Bu kitaptan maksat</dt><dd>${T.amac}</dd><dt>Nasıl çalışılır</dt><dd>${T.yontem}</dd></dl>
     ${hedef ? `<a class="btn pri big" href="#${hedef}">${seen[id] ? 'Devam et' : 'Başla'} ›</a>${id === 'emsile' ? ' <a class="btn big" href="#/emsile/alistirma">Alıştırma</a>' : KITAPLAR.includes(id) ? ` <a class="btn big" href="#/oku/${id}/alistirma">Alıştırma</a>` : ''}${CALISMA.includes(id) ? ` <a class="btn big" href="#/calisma/${id}">Çalışma kitabı</a>` : ''}` : '<p class="soon">Bu kitap hazırlanıyor. Matn, Türkçe açıklama ve alıştırmalar Emsile ile aynı kalıpta eklenecek.</p>'}</div></div>`;
   seen[id] = 1; LS.set('medrese.tanitim', seen);

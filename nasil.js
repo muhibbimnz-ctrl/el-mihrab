@@ -149,7 +149,7 @@ function dugme(b) {
   /* Diğer sayfalar: üst çubuğun içine yalnız küçük bir “?” simgesi (yazı ve düğmelerin üstüne binmez) */
   btn.innerHTML = SV; btn.classList.add('nsl-i');
   var bar = null, A = document.querySelectorAll('#top, header, .top, .bar, .ust, nav');
-  for (var x = 0; x < A.length; x++) { var r = A[x].getBoundingClientRect(), st = getComputedStyle(A[x]);
+  for (var x = 0; x < A.length; x++) { if (A[x].closest('article')) continue; /* âyet başlıkları: ölçmek uzun sûrede sayfayı kilitliyordu */ var r = A[x].getBoundingClientRect(), st = getComputedStyle(A[x]);
     if (r.top < 12 && r.height > 30 && r.height < 130 && r.width > innerWidth * .8 && (st.position === 'fixed' || st.position === 'sticky' || r.top >= 0) && st.display !== 'none') { bar = A[x]; break; } }
   if (bar) { var sag = bar.querySelector('.sag'); if (sag) sag.insertBefore(btn, sag.firstChild); else { bar.appendChild(btn); } }
   else { btn.classList.add('nsl-y'); document.body.appendChild(btn); }
