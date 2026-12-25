@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Konu usulüyle toplam yaklaşık 225 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**103 ünite, 1–472. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışından nâfileye; `bulug3.txt`: cemaat, yolcu, cuma). **Sıradaki: كتاب الصلاة · باب صلاة الخوف, 473. hadis**; `bulug3.txt`’nin sonuna eklenir, şerh `bt 3/475`’ten başlar. Yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**103 ünite, 1–472. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışından nâfileye; `bulug3.txt`: cemaat, yolcu, cuma). **Sıradaki: كتاب الصلاة · باب صلاة الخوف, 473. hadis**; `bulug3.txt`’nin sonuna eklenir, şerh `bt 3/477`’den başlar. Yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## KONU ÜNİTELERİ (kullanıcı kararı, 25 Aralık 2026; 346. hadisten itibaren)
 Hadisler teker teker şerh edilmez. **Konu ele alınır**, o konunun hadisleri bir araya konur, şerh meseleye göre akar; hadis sözü geçtiği yerde açıklanır. Genişlik azaltılmaz (kullanıcı “kısa değil” dedi).
@@ -39,7 +39,7 @@ Hadisler teker teker şerh edilmez. **Konu ele alınır**, o konunun hadisleri b
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
-- 471–472 arası dâhil konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
+- 346. hadisten sonraki konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
 - 443. hadis: Züheyrî neşrindeki «نَجْمَعُ» harekesi mânâya göre «نُجَمِّعُ» (cuma kılardık) yapıldı. 367: «فلما يخرج» → «فلم يخرج» (Mağribî 3/256).
 - 400. hadis: «ترعد» Mağribî’nin zabtına göre (3/305) «تُرْعَدُ» harekelendi.
 - 380–381. hadisler: Hanefînin vitirde iki rekâtta selâm veren imama uyması Reddü’l-muhtâr 2/8’e göre daha doğru görüşte sahih değildir; şerhte böyle yazıldı.
