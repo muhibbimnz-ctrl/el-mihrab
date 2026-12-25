@@ -1,0 +1,15 @@
+TEFSÎRÜ'L-CELÂLEYN: kaynaklar ve metin
+
+METİN
+esas-1.json, esas-2.json: uygulamadaki eski metin (OpenITI JK000818). Dört nüshayla kelime kelime karşılaştırıldı: ar.jalalayn (Tanzil, depoda data/q), altafsir (Şâmile 1008), Şâmile 12876, Shia002669.
+metin-kur.py karşılaştırır → metin.json; metin-son.py + metin-duzelt.txt elle düzeltmeleri uygular. Değişen her yer nusha-farklari.txt'te, destekleyen nüsha sayısıyla yazılıdır.
+Âyet lafzı mushaftan (data/q/quran-uthmani), meal data/q/tr.yazir'dan olduğu gibi alınır. Mukaddime metni Abdurrahman el-Berrâk'ın et-Ta‘lîk'indeki metinden (Şâmile 288, s. 31).
+Sûre başlıkları (basliklar.json) Cemel'in şerh ettiği metindendir; 80, 108 ve 114. sûrelerin başlığı ile 68 ve 82. sûrelerin âyet sayısı Cemel'de okunamadı, dijital nüshadan alındı.
+
+ŞERHİN DAYANDIĞI KİTAPLAR (kısaltma, dipnot sayısı) — OpenITI'nin Şâmile nüshaları; sayfa numarası bu nüshalarındır
+kes İbn Kesîr (8473) 294 · sav Sâvî (Shia nüshası, cilt ve sayfası YOK; dipnotta sûre ve âyet yazılır) 208 · hid el-Hidâye (11820) 65 · krt Kurtubî (20855) 62 · byz Beyzâvî (23588) 58 · lub Lübâbü'n-nukûl (2247) 54 · ces Cessâs (7370) 53 · raz Râzî (23635) 12 · nes Nesefî (1394) 10 · tbr Taberî (43) 8 · bgv Begavî (41) 7 · bhm el-Bahrü'l-muhît (23591) 7 · nsr en-Neşr (22642) 7 · cml Cemel (sayfa resminden okutulmuş, harf hatalı) 5 · ebs Ebüssuûd (1429) 5 · ksf Keşşâf (23627) 4 · vah Vâhidî (11314) 4 · dur ed-Dürrü'l-mensûr (12884) 3 · als Âlûsî (22835) 3 · ati İbn Atıyye (23632) 1
+Bakılıp dipnotta anılmayanlar: İbnü'l-Arabî (1464), ed-Dürrü'l-masûn (9057), Müfredât (23636), el-İtkān (11728), Tahrîcü ehâdîsi'l-Keşşâf (8636), Elmalılı Hak Dini (okutulmuş metni bozuk, sayfası güvenilir değil).
+
+DENETİM
+kur.py her dipnottaki ibareyi o cildin o sayfasında arar; bulunmazsa derlemez. Bulunanlar dogrulanan.json'dadır; kaynak klasörü (KAY) olmadan da derlenir, yalnız yeni dipnot eklemek için kaynak gerekir (ara.py okur: <kısaltma>.txt).
+İkinci okuma: kitabın tamamı kelime kelime ikinci defa OKUNMADI. Otomatik taramalar (boş yer, parantez, uzunluk nispeti, kıraat ve i‘râb kayıtları) bütün âyetlerde yapıldı; ayrıca rastgele seçilen 89 âyet asılla karşılaştırıldı: bir yanlış mânâ (7:166), bir atlanmış kayıt (2:243) ve birkaç ifade pürüzü çıktı, düzeltildi.

@@ -5,7 +5,7 @@ Biçim:  # 2:1-20 | ünite konusu     · b: sûre bilgisi (yalnız ilk ünitede)
  k: şerh paragrafı … [[byz 1/35|sayfadaki Arapça ibare]]   (Sâvî: [[sav 2:7|ibare]])
 Arapça metin metin.json'dan, sûre başlıkları basliklar.json'dan (Cemel'deki asıl ibare), âyet mushaftan, meal data/q/tr.yazir'dan gelir; elle yazılmaz. Her dipnot ibaresi sayfada aranır."""
 import json,re,sys,os,glob
-D='tools/medreseler/kaynak/celaleyn/';KD=os.environ.get('KAY','');sys.path.insert(0,os.path.dirname(KD.rstrip('/')) if KD else '.')
+D='tools/medreseler/kaynak/celaleyn/';KD=os.environ.get('KAY','');sys.path.insert(0,D)
 AD={'sav':'Sâvî, Hâşiye','cml':'Cemel, el-Fütûhâtü’l-ilâhiyye','tbr':'Taberî, Câmiu’l-beyân','kes':'İbn Kesîr, Tefsîr','bgv':'Begavî, Meâlimü’t-tenzîl','dur':'Süyûtî, ed-Dürrü’l-mensûr','ksf':'Zemahşerî, el-Keşşâf','byz':'Beyzâvî, Envârü’t-tenzîl','nes':'Nesefî, Medârikü’t-tenzîl','ebs':'Ebüssuûd, İrşâdü’l-akli’s-selîm','raz':'Râzî, Mefâtîhu’l-gayb','als':'Âlûsî, Rûhu’l-meânî','ces':'Cessâs, Ahkâmü’l-Kur’ân','krt':'Kurtubî, el-Câmi‘','iar':'İbnü’l-Arabî, Ahkâmü’l-Kur’ân','bhm':'Ebû Hayyân, el-Bahrü’l-muhît','drm':'Semîn el-Halebî, ed-Dürrü’l-masûn','ati':'İbn Atıyye, el-Muharrerü’l-vecîz','vah':'Vâhidî, Esbâbü’n-nüzûl','lub':'Süyûtî, Lübâbü’n-nukûl','rag':'Râgıb, el-Müfredât','itk':'Süyûtî, el-İtkān','nsr':'İbnü’l-Cezerî, en-Neşr','hid':'Mergīnânî, el-Hidâye','zeb':'Zeylaî, Tahrîcü ehâdîsi’l-Keşşâf','elm':'Elmalılı, Hak Dini Kur’an Dili'}
 TEK={'vah','lub','rag'}
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',open('medreseler.js',encoding='utf8').read())[1])
