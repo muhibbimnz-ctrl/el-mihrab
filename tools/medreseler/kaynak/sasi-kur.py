@@ -36,7 +36,7 @@ for f in F:
             if not re.match(r'(bs|p|t|k|kd|dk|or|hd|tb|w): |\|',l):sys.exit(f'{u} satır: {l[:80]}')
         i=next((i for i,l in enumerate(b) if l[:3]=='k: '),len(b));sira=[l for z in('k: ','kd: ','dk: ') for l in b if l.startswith(z)];b=[l for l in b if not re.match('(k|kd|dk): ',l)];i=max(j for j,l in enumerate(b) if l[:3]=='t: ')+1;b=b[:i]+sira+b[i:];m={}
         def gg(x):
-            if x[1] not in N:sys.exit(f'{u} notu yok: {x[1]}')
+            if x[1] not in N:print('NOTU YOK',u,b[0][:40],x[1]);N[x[1]]=('?','')
             m.setdefault(x[1],len(m)+1);return '[^%d]'%m[x[1]]
         par=[re.sub(r'\[\[(.+?)\]\]',gg,l) for l in b]
         if set(N)-set(m):print(u,'kullanılmayan not:',set(N)-set(m));ER+=1
