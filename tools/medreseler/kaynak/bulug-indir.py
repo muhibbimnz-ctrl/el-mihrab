@@ -30,6 +30,13 @@ subul 1182IbnIsmacilSancani.SubulSalam.Shamela0021590-ara1
 tak 0852IbnHajarCasqalani.TaqribTahdhib.Shamela0008609-ara1
 isa 0852IbnHajarCasqalani.IsabaFiTamyiz.Shamela0009767-ara4
 zur 1122MuhammadZurqani.SharhCalaMuwatta.Shamela0000551-ara1
-nev 0676Nawawi.MinhajFiSharhMuslim.Shamela0001711-ara1'''
+nev 0676Nawawi.MinhajFiSharhMuslim.Shamela0001711-ara1
+erb 0676Nawawi.ArbacunaNawawiyya.Shamela0012836-ara1
+erb2 0676Nawawi.ArbacunaNawawiyya.Sham19Y0147927-ara2
+dak 0702IbnDaqiqCidQushayri.SharhArbacinaNawawiyya.Shamela0011244-ara1
+cam 0795IbnRajabHanbali.JamicCulumWaHikam.Shamela0010443-ara1
+tuf 0716NajmDinTufi.Tacyin.Sham19Y0018568-ara1'''
 for l in S.split('\n'):
-    a,u=l.split();print(a,end=' ',flush=True);C(R[u],f'{D}/{a}.txt')
+    a,u=l.split()
+    if len(sys.argv)>2 and a not in sys.argv[2:]:continue   # yalnız istenen kitaplar
+    print(a,end=' ',flush=True);C(R[u],f'{D}/{a}.txt')
