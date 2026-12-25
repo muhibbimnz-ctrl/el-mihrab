@@ -1,12 +1,8 @@
 # Kırk Hadis (el-Erbaûn): BAŞTAN ŞERH (dal: erbain)
 
-## Durum (25 Aralık 2026)
-İlk yazım 18 konulu üniteydi (`../kaynak/erbain-unite/00–17.txt`). **Kullanıcı reddetti, yayınlanmayacak.** Sebepleri:
-1. 3–4 hadisin metni ve tercümesi üst üste konup şerhi sonda topluca verilmiş. “Her hadis ayrı bir konudur; her hadis ayrı şerh edilecek.” Konulu birleştirme yalnız Bulûğ için istenmişti.
-2. Dili vaaz ve hikâye dili olmuş; şerh dili istiyor → **`SERH-DILI.md` (bağlayıcı, önce oku).**
-3. Sayfa düzeni bozuk, numaralar yerinden kaymış.
-
-Hazır olanlar: harekeli metin `../kaynak/erbain.txt` (M1–M5, 1–42, N37, H1); araçlar; eski ünitelerdeki **doğrulanmış dipnotlar** (`N dak 70 | …` satırları). Eski üniteler yalnız dipnot ve bilgi kaynağıdır; cümleleri taşınmaz.
+## Durum (25 Aralık 2026, akşam)
+**44 ünite yazıldı, derlendi (hata 0, metin farkı 0), ikinci defa okundu, PDF kullanıcıya gönderildi. Onay bekleniyor.** Kullanıcının son sözü: “baştan yazıp limit kaybetme; şerhi olmayan hadisi tamamla, hadisleri ayır, dili hepsinde aynı yap.” Eski ünitelerin doğrulanmış dipnotları kullanıldı; eski dosyalar `../kaynak/erbain-unite-eski/`’dedir.
+Onay gelince: son `main` bu dala birleştirilir, `medreseler*.js ?v=` ve `sw.js` sürümü yükseltilir, `dene.py erbain` çalıştırılır, sonra `main`’e alınır.
 
 ## Yeni kuruluş: 44 ünite, kitabın kendi sırasıyla
 `00` mukaddime · `01`–`42` her hadis **tek başına bir ünite** · `43` hâtime. N37 (müellifin notu) 37. hadisin ünitesindedir. Hiçbir hadis başka hadisle birleştirilmez; benzer hadise yalnız “bk. 6. hadis” diye gönderilir. Eski dosyalar `../kaynak/erbain-unite-eski/`’ye taşınır; `erbain-kur.py`’deki `GR`/`AC` listeleri 44 üniteye göre değiştirilir (serh dosyası numarası tek rakam: erbain1–9).
