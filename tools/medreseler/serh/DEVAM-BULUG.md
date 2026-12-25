@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**84 ünite, 1–325c. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışı babı tamam, 16 ünite). **Sıradaki: كتاب الصلاة · باب سجود السهو وغيره, 326. hadis**; `bulug2.txt`’nin sonuna eklenir, şerh `bt 3/187`’den sonradır. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**89 ünite, 1–345. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışı, sehiv, tilâvet ve şükür secdeleri, 21 ünite). **Sıradaki: كتاب الصلاة · باب صلاة التطوع, 346. hadis** (46 hadis, 11 ünite); `bulug2.txt`’nin sonuna eklenir, şerh `bt 3/233`’tedir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -30,6 +30,10 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 343. hadis: Ebû Hanîfe’nin şükür secdesi hakkındaki iki görüşü Mağribî’den (3/230) nakledildi; Hanefî fetvasına ayrıca bakılmalı.
+- 335. hadis: Hanbelîlerde on beş secde Mağribî’den (3/219) naklen verildi; tilâvet secdesinin Hanbelî hükmü ayrıca yazılmadı.
+- 334. hadis: müellif zayıf der, Mağribî (3/216) zayıf saymaya itiraz eder; ikisi de yazıldı.
+- 331. ve 333. hadisler: Züheyrî neşrinde düşmüş kelimeler eklendi («عبد الله بن جعفر», «رضي الله عنه عن النبي»).
 - 325c. hadis: metinde yastığın “üzerine secde” kısmı, 439. hadiste ve şerhte (3/183) geldiği gibi okunup harekelendi.
 - 318. hadis: elimizdeki Ebû Dâvûd metninde (no 997) ikinci selâmda «وبركاته» yok; Züheyrî neşrinde köşeli ayraçta.
 - 311. hadis: Hanefîlerde parmakla işaret: Reddü’l-muhtâr metninde “fetva işaret etmemek üzerinedir”, mu‘temed olan ise işaret etmek (1/508–509). İkisi de yazıldı.
@@ -120,8 +124,8 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
 |---|---|---|---|---|
 | كتاب الصلاة · باب صفة الصلاة | 265–325c | 63 | 16 | yazıldı |
-| كتاب الصلاة · باب سجود السهو وغيره | 326–334 | 9 | 2 | |
-| كتاب الصلاة · فصل | 335–345 | 11 | 3 | |
+| كتاب الصلاة · باب سجود السهو وغيره | 326–334 | 9 | 2 | yazıldı |
+| كتاب الصلاة · فصل | 335–345 | 11 | 3 | yazıldı |
 | كتاب الصلاة · باب صلاة التطوع | 346–392 | 46 | 11 | |
 
 ### bulug3.txt — Namaz: cemaat, yolcu, cuma, korku, bayram, küsuf, istiskā, elbise; Cenâiz (hadis 393–597)
