@@ -53,7 +53,7 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
         elif t=='hd':
             p=[x.strip() for x in v.split('|')];assert len(p)==3,f'{f}:{no}';o.setdefault('hd',[]).append([p[0],hadis(p[0],p[1],f'{f}:{no}'),p[1],p[2]]);HD+=1
         elif t=='w':o['w']=[[y.strip() for y in x.split(' = ')] for x in re.split(r'; (?=[\u0621-\u064a\u066e-\u06d5])',v)];assert all(len(x)==2 for x in o['w']),f'{f}:{no}'
-        elif t=='t':o['t']=v
+        elif t=='t':o['t']=o['t']+'\n'+v if 't' in o else v   # art arda t: aynı tercümenin yeni satırı
         elif t=='or':
             p=[x.strip() for x in v.split('|')];assert len(p)==3,f'{f}:{no}';o.setdefault('or',[]).append([p[0],ayet(p[0],p[1]),p[2]]);H+=1
         elif t=='tb':tb={'b':v,'t':[]};o.setdefault('tb',[]).append(tb)

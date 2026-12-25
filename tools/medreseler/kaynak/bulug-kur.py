@@ -1,6 +1,6 @@
 """Bulûğu'l-merâm yazım kolaylığı (depo kökünden): python3 tools/medreseler/kaynak/bulug-kur.py serh/bulug1.txt
 Şerh dosyasındaki kısaltmaları yerinde açar (ikinci kez çalıştırmak zarar vermez):
-  p: #12        → harekeli metni kaynak/bulug.txt'den alır (12. hadis); p: #M3 → mukaddimenin 3. parçası
+  p: #12        → harekeli metni kaynak/bulug.txt'den alır (12. hadis); p: #M3 → mukaddimenin 3. parçası; p: ##12 → aynısı, başına ١٢ numarası konur (konu üniteleri)
   ky: @bt 1/56 | not   → kaynağın tam adı (KAY sözlüğü)
 Üniteler [°¿] işareti kalmış hadisi alırsa durur: önce kaynak/bulug.txt'de harekesine bakılır."""
 import re,sys
@@ -18,6 +18,11 @@ if __name__=='__main__':
             t=M[m[1]].strip()
             if re.search('[°¿]',t):print('HAREKE BEKLİYOR',m[1],t);e=1
             l='p: '+t
+        m=re.match(r'p: ##(\d+)([bc]?)$',l)
+        if m:   # konu ünitesi: metnin başına hadis numarası konur
+            t=M[m[1]+m[2]].strip()
+            if re.search('[°¿]',t):print('HAREKE BEKLİYOR',m[1],t);e=1
+            l='p: '+m[1].translate(AR)+({'b':'ب','c':'ج'}.get(m[2],''))+' - '+t
         m=re.match(r'ky: @(\w+) (\S+) \| *(.*)$',l)
         if m:l=f'ky: {KAY[m[1]]}, '+(m[2] if '/' in m[2] else 's. '+m[2])+' | '+m[3]
         assert not l.startswith('ky: @'),(no,l);S.append(l)
