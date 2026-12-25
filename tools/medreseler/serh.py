@@ -6,7 +6,7 @@ Biçim: ## Arapça | Türkçe · g: bölüm girişi · b: صدر | عجز (yeni 
  bs: öbek başlığı (Türkçe; ardından p: t: k: …)
  sr: alt başlık → metinsiz şerh öbeği (konu ünitesi: önce bütün p:/t: çiftleri, sonra sr: öbekleri; w: k: hd: ky: … sr: altındadır)
  oz: bölüm özeti maddesi · al: açık uçlu temrin | cevap
- ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir). k/kd/dk içinde [^1] yazılırsa kutu “Dipnotlar” olur, ky: satırları sırayla numaralanır
+ ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir). k/kd/dk içinde [^1] yazılırsa kutu “Dipnotlar” olur, ky: satırları sırayla numaralanır (öbekteki en küçük [^n]’den başlar; sayı ünite boyunca sürebilir)
  ar: Arapça karşılığı (isteğe bağlı, tek satır)
  ck: tip | kök | mazi,muz,lam… | tablo başlığı → çekim tablosunu tools/medreseler/cekim.py üretir (elle çekim yazılmaz)
  tb: başlık + "| a | b |" satırları · s: soru | doğru | yanlış… || izah"""
@@ -19,11 +19,11 @@ def isk(s):
 def ayet(r,q):
     s,a=map(int,r.split(':'));KK.setdefault(s,json.load(open(f'data/kk/{s}.json',encoding='utf8'))['a']);W=[w[0] for w in KK[s][a-1]['w']];h=isk(q)
     for i in range(len(W)):
-        for j in range(i+1,min(len(W),i+6)+1):
+        for j in range(i+1,min(len(W),i+9)+1):
             if isk(''.join(W[i:j]))==h:return ' '.join(W[i:j])
     print('BULUNAMADI',r,q,'|',' '.join(W)[:300]);global X;X+=1;return q
 HA={};HD=0
-def hduz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه');return ' '.join(re.findall('[\u0621-\u064a]+',t))
+def hduz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه').replace('ؤ','و').replace('ئ','ي');return ' '.join(re.findall('[\u0621-\u064a]+',t))
 def hadis(kt,q,yer):
     global X
     if kt not in HA:HA[kt]=[(x[0][-1] if isinstance(x[0],list) else x[0],' '+hduz(x[1])+' ') for x in json.load(open(f'data/hadis/ara/{kt}.json',encoding='utf8'))]
@@ -69,7 +69,7 @@ for b in B:
         assert (x.get('k') or x.get('kd')) if 'sh' in x else x.get('t') and (x.get('k') or any('sh' in q for q in b['o'])),x
         x.setdefault('k',[]) if 'sh' in x else 0
         dn={int(q) for u in('k','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
-        assert not dn or dn==set(range(1,len(x.get('ky',[]))+1)),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
+        assert not dn or dn==set(range(min(dn),min(dn)+len(x.get('ky',[])))),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
         for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
 y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
