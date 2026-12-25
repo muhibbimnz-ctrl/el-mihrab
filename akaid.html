@@ -43,7 +43,7 @@ input#ara{width:100%;border:1px solid #c9d6de;border-radius:14px;padding:11px 14
 <div class="sek"><button id="sK">Metin</button><button id="sS">Sorular</button><button id="sH">Hakkında</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.AKAID_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button onclick="location.reload()">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
-<script src="kitap-rafi.js?v=8"></script><script>window.AKAID_HAZIR=1;
+<script src="kitap-rafi.js?v=9"></script><script>window.AKAID_HAZIR=1;
 const HV='2';const KYN='<p class="not" style="margin-top:14px;font-size:13.5px;color:#5f6f78">📜 Arapça metin: <a href="https://github.com/OpenITI/0325AH/tree/master/data/0321Tahawi/0321Tahawi.MatnCaqida" target="_blank" rel="noopener">OpenITI dijital külliyatı — Tahâvî, <i>Matnu’l-ʿAkîde</i> (JK000126)</a> ile karşılaştırılmıştır. Türkçe çeviri, açıklamalar ve sorular el-Mihrâb için hazırlanmıştır.</p>';let D=null;const $=s=>document.querySelector(s),M=$('#m');
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:(function(v,d){return d&&typeof d==='object'&&(!v||typeof v!=='object')?d:v})(JSON.parse(v),d)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
