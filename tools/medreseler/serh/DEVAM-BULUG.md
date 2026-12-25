@@ -30,6 +30,10 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 226. hadis: «من الإثم» sözü Buhârî’nin yalnız Küşmîhenî rivayetindedir (Mağribî 2/355); müellif “lafız Buhârî’nindir” der. Şerhte bildirildi.
+- 227. hadis: üç arşın ile koyun geçimi rivayetlerinin birleştirilmesini Mağribî (2/357) ile ez-Zahîre (2/157) ters yönde nakleder; ikisi de yazıldı.
+- 233. hadis: «فإن معه القرين» Müslim’de (no 1130) Ebû Saîd’in değil İbn Ömer’in rivayetidir. Şerhte bildirildi.
+- 246. hadis: Müslim’de «أقوام»; Hanefî ve Mâlikîlerin göğe bakma hükmü kendi kitaplarından okunmadı, yazılmadı.
 - 215. hadis: Mağribî (2/331) tanıtımda Ebû Mersed ile oğlu Mersed’i karıştırır (Recî‘ şehidi oğludur); râvi Kennâz b. Husayn’dır (el-İsâbe 1/280). Şerhte yalnız doğrulanan kısım yazıldı.
 - 206. hadis: “darsa belden bağla” kısmını müellif Müslim’e nisbet eder; aynı lafız Buhârî’de de vardır (no 361). Şerhte bildirildi.
 - 214. hadis: el-Hidâye (1/93) Kâbe’nin üstünde namazı câiz sayar; Reddü’l-muhtâr’daki metin (1/379) mekruh yerler arasında anar. İkisi de yazıldı.
@@ -95,8 +99,8 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الصلاة · باب المواقيت | 151–177 | 27 | 6 | yazıldı |
 | كتاب الصلاة · باب الأذان | 178–203b | 26 | 6 | yazıldı |
 | كتاب الصلاة · باب شروط الصلاة | 204–225 | 23 | 6 | yazıldı |
-| كتاب الصلاة · باب سترة المصلي | 226–235 | 10 | 3 | |
-| كتاب الصلاة · باب الحث على الخشوع في الصلاة | 236–248 | 13 | 3 | |
+| كتاب الصلاة · باب سترة المصلي | 226–235 | 10 | 3 | yazıldı |
+| كتاب الصلاة · باب الحث على الخشوع في الصلاة | 236–248 | 13 | 3 | yazıldı |
 | كتاب الصلاة · باب المساجد | 249–264 | 16 | 4 | |
 
 ### bulug2.txt — Namaz: kılınışı, sehiv secdesi, nâfile (hadis 265–392)
