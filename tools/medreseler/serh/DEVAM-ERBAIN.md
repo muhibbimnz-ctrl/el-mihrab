@@ -14,6 +14,8 @@ Metin tamam: `../kaynak/erbain.txt` (M1–M5 mukaddime, 1–42, N37 müellifin n
 - 16: zarar yok, delil-yemin, kötülüğü değiştirmek: 32, 33, 34 (dak 106–108, 109–110, 111–115; cam 911, 952; hid 3/155 yemin davacıya döndürülmez)
 - 17: Allah dostları, bağışlanma, hâtime: 38, 42 + H1 (dak 127–129, 137–139; cam 1157, 1167, 1175). Son ünitede kitap kapanışı ve sıradaki kitap.
 
+**Tamamlanacak küçük iş:** 12. hadisin mürsel sayıldığı (05 değil 09. ünite) ve 30. hadisin senedindeki kopukluk (05. ünite) şerhe birer dipnotlu cümleyle eklenmeli; önce `cam`’daki sayfası bulunacak.
+
 ## Usul
 1. `git checkout erbain`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, `DEVAM-BULUG.md` “Konu üniteleri”; üslup için `../kaynak/erbain-unite/05.txt` ve `07.txt`.
 2. Kaynak: `python3 tools/medreseler/kaynak/bulug-indir.py /home/claude/kay erb erb2 dak cam hid red` (1 dk).
