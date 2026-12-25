@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**52 ünite, 1–203b. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitler ve ezan babları). **Sıradaki: كتاب الصلاة · باب شروط الصلاة, 204. hadis**; `bulug1.txt`’nin sonuna eklenir (şerh `bt 2/306`’dan sonra başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**58 ünite, 1–225. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitler, ezan ve namazın şartları babları). **Sıradaki: كتاب الصلاة · باب سترة المصلي, 226. hadis**; `bulug1.txt`’nin sonuna eklenir (şerh `bt 2/353`’ten başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -22,6 +22,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Tezad: el-Hidâye 1/22 Şâfiî’ye “sinek suyu bozar” der; Mugni’l-muhtâc 1/126’da meşhur görüş bozmadığıdır. Mezhep kendi kitabından yazıldı.
 
 ## Kaynağı bulunamayanlar
+- Hanbelîlerde ayakkabının silinerek temizlenmesi (ünite 57) ve Hanefîlerde kadının el çırpması (58): kendi kitabından okunmadı; birincisi yazılmadı, ikincisi Mağribî’den verildi.
 - Vakitler babında (41–46) Mâlikî görüşleri İbn Rüşd’den alındı; Mâlikî kitabından ayrıca okunmadı. Kaçan sünnetin ikindiden sonra kazâsında Hanefîlerin görüşü el-Mugnî 2/89’dan naklen verildi.
 - Mâlikîlerde özür sahibinin abdesti (ünite 21) ve namazda abdesti bozulanın kaldığı yerden devam etmesi (24): kendi kitabından okunmadı, Mağribî’den nakledildi. Mâlikîlerde kusmak ve kan (24): el-Mugnî’den. Ovmanın şart oluşu (16): Mağribî’den.
 - Kendi kitabından okunamayıp Nevevî veya Mağribî’den nakledilen mezhep görüşleri: Hanbelîlerde şarabın sirkeye çevrilmesi (ünite 11), Mâlikîlerde bebek idrarı (12) ve köpekte toprak (5), Hanefîlerde ehl-i kitabın kabı (10).
@@ -29,6 +30,11 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 215. hadis: Mağribî (2/331) tanıtımda Ebû Mersed ile oğlu Mersed’i karıştırır (Recî‘ şehidi oğludur); râvi Kennâz b. Husayn’dır (el-İsâbe 1/280). Şerhte yalnız doğrulanan kısım yazıldı.
+- 206. hadis: “darsa belden bağla” kısmını müellif Müslim’e nisbet eder; aynı lafız Buhârî’de de vardır (no 361). Şerhte bildirildi.
+- 214. hadis: el-Hidâye (1/93) Kâbe’nin üstünde namazı câiz sayar; Reddü’l-muhtâr’daki metin (1/379) mekruh yerler arasında anar. İkisi de yazıldı.
+- 218. hadis: Mâlikîlerde bilmeyenin konuşması: ez-Zahîre 2/138 iki görüş, 2/139 “meşhur olan bozmasıdır” der; meşhuru yazıldı.
+- 205. hadis: ez-Zahîre (2/101–105) Mâlikîlerde örtünmenin şart olup olmadığında ihtilaf nakleder; şerhte yalnız “vakit içinde yeniden kılar” yazıldı.
 - 203b. hadis: müellif “dörtler” der, hadis Buhârî’dedir (uygulamadaki no 614). Şerhte bildirildi.
 - 181. hadis: müellif “Müslim istisnayı zikretmedi” der; elimizdeki Müslim metninde (no 838) istisna Eyyûb’un sözü olarak geçer. Şerhte bildirildi.
 - 187. hadis: el-Hidâye (1/143) Câbir’den “bir ezan, **bir** kamet” nakleder; Müslim’deki Câbir metninde kamet **ikidir**. Şerhte bildirildi.
@@ -88,7 +94,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 |---|---|---|---|---|
 | كتاب الصلاة · باب المواقيت | 151–177 | 27 | 6 | yazıldı |
 | كتاب الصلاة · باب الأذان | 178–203b | 26 | 6 | yazıldı |
-| كتاب الصلاة · باب شروط الصلاة | 204–225 | 23 | 6 | |
+| كتاب الصلاة · باب شروط الصلاة | 204–225 | 23 | 6 | yazıldı |
 | كتاب الصلاة · باب سترة المصلي | 226–235 | 10 | 3 | |
 | كتاب الصلاة · باب الحث على الخشوع في الصلاة | 236–248 | 13 | 3 | |
 | كتاب الصلاة · باب المساجد | 249–264 | 16 | 4 | |
