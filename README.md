@@ -16,7 +16,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Tanıtım resimleri `img/tanitim/2026-12-*.webp`; yenilenirken dosya adı değiştirilir ki telefonda eskisi kalmasın.
 - `sw.js`: yeni sürümde değişmeyen resimler eski önbellekten taşınır, listede olmayan eski sayfalar da yenilenir (`liste()`).
 
-## Yarışma sırası, Gizlilik'te Kadem ödemesi (25 Aralık 2026, sw v1145)
+## Yarışma sırası, Gizlilik'te Kadem ödemesi (25 Aralık 2026, sw v1146)
+- Medrese > Yaptığımız Çalışmalar: telefonda kapaklar dörtlü. Dünya Medreseleri > Kitaplar rafları telefonda `content-visibility:auto` (4 kat yavaş işlemcide en uzun iş 275 → 73 ms).
 - `yarisma.html`: önce giriş/katılma (`#ustK`) ve sıralama (ilk 20, düğmeyle hepsi), sonra künye, esaslar, takvim (`#takK`), en altta kapalı puan cetveli (`#cet`); alttaki Gizlilik bağlantısı kalktı.
 - `gizlilik.html`: "Kadem üyeliği ve ödeme" bölümü kaldırıldı (satış yok). Satış açılırsa ÖNCE geri konmalıdır.
 
