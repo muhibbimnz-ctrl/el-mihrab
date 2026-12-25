@@ -2,13 +2,13 @@
 <html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Elif-Bâ: Kur’an okumayı öğren | el-Mihrâb</title><meta name="description" content="Harflerden başlayarak Kur’an okumayı öğreten sıralı Elif-Bâ dersleri."><link rel="canonical" href="https://el-mihrab.com/elifba"><meta property="og:title" content="Elif-Bâ: Kur’an okumayı öğren | el-Mihrâb"><meta property="og:description" content="Harflerden başlayarak Kur’an okumayı öğreten sıralı Elif-Bâ dersleri."><meta property="og:url" content="https://el-mihrab.com/elifba"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png">
 <meta name="theme-color" content="#0e5a43">
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Amiri:wght@400;700&display=swap" media="print" data-yazi>
 <style>
 :root{--bg:#f3ead4;--paper:#fbf6e8;--card:#fffaf0;--ink:#2a2216;--muted:#857455;--accent:#0e5a43;--accentSoft:#e3efe7;--gold:#b0852f;--goldSoft:#f3e6c4;--line:#e3d4ad;--ok:#059669;--okS:#d1fae5;--bad:#dc2626;--badS:#fee2e2;--kalin:#9a3412;--hero:linear-gradient(135deg,#0b4a37,#0e5a43 55%,#3d6b3a);--golge:0 1px 2px rgba(60,40,10,.05),0 6px 18px -10px rgba(60,40,10,.25);--fs:1}
 @media (prefers-color-scheme:dark){:root{--bg:#0c1311;--paper:#111a16;--card:#15201b;--ink:#ece3cc;--muted:#958c75;--accent:#4cc196;--accentSoft:#173328;--gold:#d6ab52;--goldSoft:#2a2414;--line:#24312b;--okS:#0f3b2c;--badS:#3b1515;--kalin:#fb923c;--hero:linear-gradient(135deg,#0d2a20,#123a2c 60%,#2a2a16);--top:#123a2c;--golge:0 1px 2px rgba(0,0,0,.3),0 8px 22px -12px rgba(0,0,0,.6)}}
@@ -417,7 +417,7 @@ AY.addEventListener('click',function(e){e.stopPropagation();var g=e.target.close
 document.getElementById('fsk').onclick=function(){fsDegis(-.1)};document.getElementById('fsb').onclick=function(){fsDegis(.1)};
 document.addEventListener('click',function(){AY.hidden=true});document.addEventListener('keydown',function(e){if(e.key==='Escape')AY.hidden=true});
 try{if(/medrese=1/.test(location.search)){var g=document.getElementById('geri');g.href='medrese.html';g.textContent='‹ Medrese'}}catch(e){}
-function yol(){try{durdur();var id=(location.hash||'').slice(1),d=D.filter(function(x){return x.id===id})[0];if(d)d.f.call(d);else if(id==='tekrar')tekrarSayfa();else anaSayfa()}catch(e){V.innerHTML='<div class="card"><p>Bir sorun oluştu. <a href="#" onclick="location.reload()">Yenile</a></p></div>';try{console.warn(e)}catch(x){}}}
+function yol(){try{durdur();var id=(location.hash||'').slice(1),d=D.filter(function(x){return x.id===id})[0];if(d)d.f.call(d);else if(id==='tekrar')tekrarSayfa();else anaSayfa()}catch(e){V.innerHTML='<div class="card"><p>Bir sorun oluştu. <a href="#" data-olay="yenile">Yenile</a></p></div>';try{console.warn(e)}catch(x){}}}
 addEventListener('hashchange',yol);yol();
 })();
 </script>

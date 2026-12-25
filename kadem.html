@@ -2,7 +2,7 @@
 <html data-gs="z" lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preload" href="fonts/mx-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/mx-serif.woff2" as="font" type="font/woff2" crossorigin>
 <title>Kadem: MBSTS, DHBT ve Diyanet sınavlarına hazırlık | el-Mihrâb</title><meta name="description" content="MBSTS, DHBT, müftü yardımcılığı, vaizlik ve diğer Diyanet sınavları için konu anlatımı, açıklamalı test ve denemeler. Ücretsiz."><link rel="canonical" href="https://el-mihrab.com/kadem"><meta property="og:title" content="Kadem: MBSTS, DHBT ve Diyanet sınavlarına hazırlık | el-Mihrâb"><meta property="og:description" content="MBSTS, DHBT, müftü yardımcılığı, vaizlik ve diğer Diyanet sınavları için konu anlatımı, açıklamalı test ve denemeler. Ücretsiz."><meta property="og:url" content="https://el-mihrab.com/kadem"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png"><link rel="manifest" href="ks-kadem.webmanifest"><link rel="apple-touch-icon" href="img/ks/kadem-180.png"><meta name="apple-mobile-web-app-title" content="Kadem">
@@ -708,7 +708,7 @@ function sayfaBas(et,bas,lead,oz){return'<div class="sbas"><div class="ust-etike
  (oz&&oz.length?'<div class="sozet">'+oz.map(function(x){return'<div><b>'+x[0]+'</b><small>'+e(x[1])+'</small></div>'}).join('')+'</div>':'')+'</div>'}
 function ozetSayfa(S,V,adi){var L=adi?[adi]:dersler(V),KN=V.konular.filter(function(x){return(!adi||x.ders===adi)&&(x.ozet||[]).length}),
   h=sayfaBas(S.ad,adi?e(adi)+' özeti':'Son tekrar kitapçığı','Konuların en çok sorulan bilgileri, dersler sırasıyla. Sınavdan önceki son günlerde baştan sona okuman için hazırlandı.',
-   [[KN.length,'konu'],[KN.reduce(function(a,x){return a+x.ozet.length},0),'madde'],[adi?1:L.length,'ders']])+'<div class="dugmeler"><button class="btn ik kucuk" onclick="print()">Yazdır / PDF</button></div>';
+   [[KN.length,'konu'],[KN.reduce(function(a,x){return a+x.ozet.length},0),'madde'],[adi?1:L.length,'ders']])+'<div class="dugmeler"><button class="btn ik kucuk" data-olay="yazdir">Yazdır / PDF</button></div>';
  L.forEach(function(d){var KK=V.konular.filter(function(x){return x.ders===d&&(x.ozet||[]).length});if(!KK.length)return;
   if(!adi)h+='<h2>'+e(d)+'</h2>';
   KK.forEach(function(x){h+='<h3 class="ozet-bas"><a href="#s='+e(S.id)+'&k='+e(x.id)+'">'+e(x.ad)+'</a></h3><ol class="ozet">'+x.ozet.map(function(s){return'<li>'+e(s)+'</li>'}).join('')+'</ol>'})});

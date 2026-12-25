@@ -10,14 +10,14 @@ BAS = """<!DOCTYPE html>
 <html lang="tr"><head>
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="kalkan.js"></script><script src="dil-ders.js?v=3"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="olay.js"></script><script src="dil-ders.js?v=3"></script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Farsça Ders Kitabı (Elifbâ–C2) · el-Mihrâb</title>
 <meta name="description" content="Sıfırdan C2'ye Farsça: alfabe, dilbilgisi, sesli diyaloglar, okuma, sıfır klavye cümle kurma, her ünitede 20 kelime ve uzun hikâye.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141B1D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" data-yazi>
 <style>"""
 
 EK = """

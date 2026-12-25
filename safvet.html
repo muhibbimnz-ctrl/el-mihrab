@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html data-gs="z" lang="tr"><head>
-<script src="kalkan.js"></script><meta charset="utf-8">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://api.quranpedia.net https://web.wahy.net https://el-mihrab.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0e5a43">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi>
 <style>
 :root{
   --bg:#f3ead4;--paper:#fbf6e8;--card:#fffaf0;--ink:#2a2216;--ink2:#4a3f2c;--muted:#857455;
@@ -327,12 +327,13 @@ function seciliGoster(e){const k=$('.kh .sek',e),b=k&&$('.tb.on',k);if(b&&k.scro
 async function bolumYukle(a){const s=st.s;const e=$('#a'+a);if(!e||e.dataset.bol)return;
   try{const o=await safvet(s,a);if(st.s!==s||!st.kk)return;const r=bolumle(o);(o.ayet.includes(a)?o.ayet:[a]).forEach(x=>dugmeGoster(x,r))}catch(err){}}
 function konum(a){LS.set('safvet.son',{s:st.s,a});history.replaceState(null,'',`#${st.s}:${a}`)}
+Olay({sureYine:function(){sureAc(st.s,1)},sureAc:function(s){sureAc(s,1)}});
 async function sureAc(s,a,ac){
   s=Math.max(1,Math.min(114,s|0||1));st.s=s;st.acik=null;document.body.classList.remove('ana-ekran');
   $('#sTr').textContent=`${S_TR[s-1]}`;$('#sAr').textContent=S_AR[s-1];$('#oncS').disabled=s===1;$('#sonS').disabled=s===114;
   document.title=`${S_TR[s-1]} — Safvetü’t-Tefâsîr`;
   $('#ana').innerHTML='<div class="yuk"></div><div class="yuk"></div><div class="yuk"></div>';
-  try{[st.kk,st.meal]=await Promise.all([KK(s),MEAL(s).catch(()=>null)])}catch(e){$('#ana').innerHTML=`<p class="bos">Kur’an verisi yüklenemedi. <button class="pill" onclick="sureAc(st.s,1)">Tekrar dene</button></p>`;return}
+  try{[st.kk,st.meal]=await Promise.all([KK(s),MEAL(s).catch(()=>null)])}catch(e){$('#ana').innerHTML=`<p class="bos">Kur’an verisi yüklenemedi. <button class="pill" data-olay="sureYine">Tekrar dene</button></p>`;return}
   if(st.s!==s)return;
   const K=st.kk;
   $('#ana').innerHTML=`<div class="sbas"><div class="ar" lang="ar">سُورَةُ ${S_AR[s-1]}</div><div class="tr">${esc(S_TR[s-1])} Sûresi</div><small>${S_CNT[s-1]} âyet</small></div>`+
@@ -343,7 +344,7 @@ async function sureAc(s,a,ac){
        <button class="dot" data-men aria-label="Çalış: Safvet, Sarf, Nahiv, Anlam" title="Safvet · Sarf · Nahiv · Anlam">⋯</button></div>
        <div class="men hide">${sekHtml()}</div>
        ${m?`<div class="mal"><button class="mb" data-meal aria-expanded="false">Meal</button></div><p class="mealt"><b>Elmalılı</b>${esc(m.t)}</p>`:''}<div class="kyer"></div></article>`}).join('')+
-    `<div class="son"><button class="pill" ${s>1?'':'disabled'} onclick="sureAc(${s-1},1)">‹ ${s>1?esc(S_TR[s-2]):''}</button><button class="pill" ${s<114?'':'disabled'} onclick="sureAc(${s+1},1)">${s<114?esc(S_TR[s]):''} ›</button></div>
+    `<div class="son"><button class="pill" ${s>1?'':'disabled'} ${olay('sureAc',s-1)}>‹ ${s>1?esc(S_TR[s-2]):''}</button><button class="pill" ${s<114?'':'disabled'} ${olay('sureAc',s+1)}>${s<114?esc(S_TR[s]):''} ›</button></div>
      <p class="kay">Safvetü’t-Tefâsîr: Muhammed Ali es-Sâbûnî (Dâru’s-Sâbûnî, 1417/1997), Quranpedia üzerinden · Sarf, i‘râb ve kelime anlamı: Vahiy (Merkez Tefsir) · Meal: Elmalılı Hamdi Yazır (sade).</p>`;
   a=Math.max(1,Math.min(S_CNT[s-1],a|0||1));
   const el=$('#a'+a);if(el&&a>1)el.scrollIntoView({block:'start'});else scrollTo(0,0);
