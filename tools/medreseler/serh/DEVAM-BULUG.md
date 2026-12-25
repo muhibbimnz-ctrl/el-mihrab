@@ -1,8 +1,17 @@
 # Bulûğu’l-merâm: devam çizelgesi (dal: bulug)
-Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
+Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Konu usulüyle toplam yaklaşık 225 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**89 ünite, 1–345. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışı, sehiv, tilâvet ve şükür secdeleri, 21 ünite). **Sıradaki: كتاب الصلاة · باب صلاة التطوع, 346. hadis** (46 hadis, 11 ünite); `bulug2.txt`’nin sonuna eklenir, şerh `bt 3/233`’tedir. Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**103 ünite, 1–472. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitlerden mescitlere; `bulug2.txt`: namazın kılınışından nâfileye; `bulug3.txt`: cemaat, yolcu, cuma). **Sıradaki: كتاب الصلاة · باب صلاة الخوف, 473. hadis**; `bulug3.txt`’nin sonuna eklenir, şerh `bt 3/475`’ten başlar. Yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+
+## KONU ÜNİTELERİ (kullanıcı kararı, 25 Aralık 2026; 346. hadisten itibaren)
+Hadisler teker teker şerh edilmez. **Konu ele alınır**, o konunun hadisleri bir araya konur, şerh meseleye göre akar; hadis sözü geçtiği yerde açıklanır. Genişlik azaltılmaz (kullanıcı “kısa değil” dedi).
+- Ünite = bir konu (ör. “Vitir”, “Saf düzeni”); 5–15 hadis. İçinde 2–3 öbek = konunun alt soruları (hükmü, kılınışı, vakti). Aynı konunun hadisleri bab içinde dağınıksa öbeğe toplanır (sıra bozulabilir; her hadis **bir kere** geçer).
+- Öbek: art arda `p: ##346` satırları (`##` başına hadis numarası koyar), sonra her hadise ayrı `t: **346.** …` satırı (ekranda alt alta çıkar), sonra tek `w:`, sonra konunun şerhi.
+- Şerh sırası: mesele → hadislerin birlikte dediği → ihtilaf ve delilleri (`kd:`) → uzlaştırma → `dk:` → `İzah`. Mezhep farkı çoksa `tb:` tablo.
+- Yalnız düğümü olan hadisin senedi, kıssası, kelimesi anlatılır; anlatacak ayrı şeyi olmayan hadise zorla paragraf açılmaz.
+- Kaynak okuma toplu yapılır: babın şerhi baştan sona bir kerede (`bulug-oku.py bt a/b c/d`), sonra dört mezhep `-a` aramasıyla. `hd:` lafızları tek komutta: `python3 tools/medreseler/kaynak/hadis-coklu.py -1 "ibare" "ibare" …` (0,5 sn).
+- Bab bitince: her hadisin bir kere geçtiği ve `t:` numaralarının `p:` ile aynı olduğu denetlenir.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -30,6 +39,18 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 471–472 arası dâhil konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
+- 443. hadis: Züheyrî neşrindeki «نَجْمَعُ» harekesi mânâya göre «نُجَمِّعُ» (cuma kılardık) yapıldı. 367: «فلما يخرج» → «فلم يخرج» (Mağribî 3/256).
+- 400. hadis: «ترعد» Mağribî’nin zabtına göre (3/305) «تُرْعَدُ» harekelendi.
+- 380–381. hadisler: Hanefînin vitirde iki rekâtta selâm veren imama uyması Reddü’l-muhtâr 2/8’e göre daha doğru görüşte sahih değildir; şerhte böyle yazıldı.
+- 390. hadis: müellif yalnız Tirmizî’ye bağlar; hadis Müslim’dedir (uygulamadaki no 1746).
+- 396–399: Mâlikîlerde cemaatin hükmü ez-Zahîre 2/265’ten; Hanefîlerde sünnet/vâcip farkı Reddü’l-muhtâr 1/552’den.
+- 409, 420: Mâlikîlerde fâsığın imamlığı ez-Zahîre 2/239’a göre kabul edilmez; mezhepteki mu‘temed görüşe ayrıca bakılmalı.
+- 415. hadis: metinde köşeli ayraçta «الجهني»; Mağribî (3/350) Vâbisa’yı Esed kabilesinden sayar.
+- 424–437: yolculuk mesafesinin bugünkü kilometre karşılığı yazılmadı, müftülüğe havale edildi.
+- 430: Şâfiî ve Mâlikîlerde dört gün ölçüsü Mağribî 3/381’den; ez-Zahîre 2/361 üç günü aşanı ikamet sayar.
+- 445–447: hutbede ayakta durmanın Mâlikî ve Şâfiî hükmü Mağribî’den (3/411) nakledildi.
+- 456: bayramla cumanın birleşmesinde Mâlikî görüşü okunmadı, yazılmadı. 455. hadiste cumada okunan sûrelerin mezhep hükümleri yazılmadı.
 - 343. hadis: Ebû Hanîfe’nin şükür secdesi hakkındaki iki görüşü Mağribî’den (3/230) nakledildi; Hanefî fetvasına ayrıca bakılmalı.
 - 335. hadis: Hanbelîlerde on beş secde Mağribî’den (3/219) naklen verildi; tilâvet secdesinin Hanbelî hükmü ayrıca yazılmadı.
 - 334. hadis: müellif zayıf der, Mağribî (3/216) zayıf saymaya itiraz eder; ikisi de yazıldı.
@@ -126,14 +147,14 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | كتاب الصلاة · باب صفة الصلاة | 265–325c | 63 | 16 | yazıldı |
 | كتاب الصلاة · باب سجود السهو وغيره | 326–334 | 9 | 2 | yazıldı |
 | كتاب الصلاة · فصل | 335–345 | 11 | 3 | yazıldı |
-| كتاب الصلاة · باب صلاة التطوع | 346–392 | 46 | 11 | |
+| كتاب الصلاة · باب صلاة التطوع | 346–392 | 46 | 5 | yazıldı |
 
 ### bulug3.txt — Namaz: cemaat, yolcu, cuma, korku, bayram, küsuf, istiskā, elbise; Cenâiz (hadis 393–597)
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
 |---|---|---|---|---|
-| كتاب الصلاة · باب صلاة الجماعة والإمامة | 393–423 | 31 | 7 | |
-| كتاب الصلاة · باب صلاة المسافر والمريض | 424–440 | 17 | 4 | |
-| كتاب الصلاة · باب صلاة الجمعة | 441–472 | 31 | 7 | |
+| كتاب الصلاة · باب صلاة الجماعة والإمامة | 393–423 | 31 | 4 | yazıldı |
+| كتاب الصلاة · باب صلاة المسافر والمريض | 424–440 | 17 | 2 | yazıldı |
+| كتاب الصلاة · باب صلاة الجمعة | 441–472 | 31 | 3 | yazıldı |
 | كتاب الصلاة · باب صلاة الخوف | 473–482 | 9 | 2 | |
 | كتاب الصلاة · باب صلاة العيدين | 483–499 | 17 | 4 | |
 | كتاب الصلاة · باب صلاة الكسوف | 500–510 | 11 | 3 | |

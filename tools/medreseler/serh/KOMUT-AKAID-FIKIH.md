@@ -45,3 +45,4 @@ ky: Şirbînî, el-İknâ‘, 1/41 | sık sakalın hükmü
 ## Öteki şartlar
 - Latin harfli okunuş yok. Bitince baştan sona satır satır bir kere okunur; okunmayan ünite “okundu” denmez.
 - Kitap ayrı dalda yazılır, birkaç ünitede bir kaydedilir. Onaysız `main`’e konmaz. Yayın: `?v=` ve `sw.js` sürümü yükseltilir, `main` ve `kadem`’e gönderilir.
+- **Hadis kitabında konu ünitesi:** hadis hadis değil konu konu yazılır; usul ve biçim `DEVAM-BULUG.md` > “Konu üniteleri”ndedir (kullanıcı kararı, 25 Aralık 2026).
