@@ -31,7 +31,7 @@ const ust=h=>{$('ust').innerHTML=h},ana=h=>{$('ana').innerHTML=h},q=(s,f)=>$('an
 const kz='<svg class="kz" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M1 99.300V37C1 24 11 18 26 13.500 37 10 45 5.500 50 .8 55 5.500 63 10 74 13.500 89 18 99 24 99 37V99.300Z" fill="#fdf7ea" stroke="#c39a4e" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M5.500 96V38C5.500 26.500 15 21 29 16.500 39 13 46 9 50 5.500 54 9 61 13 71 16.500 85 21 94.500 26.500 94.500 38V96Z" fill="none" stroke="#d0ac68" stroke-width="1.100" vector-effect="non-scaling-stroke"/></svg>';
 
 /* ——— tek düğme: sıradaki kitap ve sıradaki adım ——— */
-const ADIM=[['o','Oku'],['w','Kelime'],['a','Alıştır'],['e','Ezber'],['s','Sına']],ADN=Object.fromEntries(ADIM),KELSIZ=new Set(['bulug']),adimlar=k=>KELSIZ.has(k)?ADIM.filter(x=>x[0]!=='w'):ADIM;/* KELSIZ: kelime listesi olmayan kitaplar, Kelime adımı çıkmaz */
+const ADIM=[['o','Oku'],['w','Kelime'],['a','Alıştır'],['e','Ezber'],['s','Sına']],ADN=Object.fromEntries(ADIM),KELSIZ=new Set(['bulug','sasi']),adimlar=k=>KELSIZ.has(k)?ADIM.filter(x=>x[0]!=='w'):ADIM;/* KELSIZ: kelime listesi olmayan kitaplar, Kelime adımı çıkmaz */
 const metinsiz=(k,n)=>!!(GOC[k]&&GOC[k].u[n]&&!GOC[k].u[n][0].length);/* deneme ünitesi: Kelime ve Ezber adımı yoktur */
 const yapildi=(k,n,x)=>(x==='w'||x==='e')&&metinsiz(k,n)?true:x==='o'?!!(D.t[k]||{})[n]:((D[{w:'kw',a:'a',e:'ez',s:'s'}[x]]||{})[k]||{})[n]!=null;
 const eksik=(k,n)=>{const x=adimlar(k).find(x=>!yapildi(k,n,x[0]));return x&&x[0]};
