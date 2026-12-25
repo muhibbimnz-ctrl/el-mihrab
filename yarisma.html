@@ -112,6 +112,7 @@ body,button,input[type=text],table.pt td{font-family:"MX Sans",system-ui,-apple-
 .esas button{margin-top:12px}.not{font-size:13.5px}.bos{font-size:15px}.bos b{font:700 17px/1.35 var(--srf);color:var(--yesil)}
 @media(max-width:480px){.kun dl{grid-template-columns:1fr}.rutbe li{font-size:12px}}
 .gyv{color:#F3EAD3!important}
+.cetvel{padding:0 20px}.cetvel summary{display:flex;align-items:center;justify-content:space-between;min-height:54px;cursor:pointer;list-style:none;font:700 17px/1.3 var(--srf);color:var(--yesil)}.cetvel summary::-webkit-details-marker{display:none}.cetvel summary::after{content:"";width:9px;height:9px;margin:-4px 4px 0;border:solid var(--altin);border-width:0 2.2px 2.2px 0;transform:rotate(45deg)}.cetvel[open] summary::after{transform:rotate(225deg);margin-top:4px}#cetI{padding-bottom:18px}
 </style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <header class="ust">
  <div class="ust-s"><a class="gyv" href="index.html">‹ el-Mihrâb</a><button class="ayar" id="ayarB" type="button" aria-label="Yarışma ayarları"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
@@ -126,9 +127,10 @@ body,button,input[type=text],table.pt td{font-family:"MX Sans",system-ui,-apple-
 <div id="kursu"></div>
 <div class="liste" id="liste"><div class="bos">Yükleniyor…</div></div>
 <div id="benK" style="margin-top:14px"></div>
-<section class="kart esas" style="margin-top:14px"><h2>Yarışmanın esasları</h2><ol><li>Puan yalnız uygulamadaki çalışmadan hesaplanır.</li><li>Sıralama puanını sunucu verir ve günde en çok 500 puan sayar; acele değil, devamlılık kazandırır.</li><li>Sıralama 25 Aralık 2026’da herkes için yeniden başladı. Künyendeki puan bütün birikimini, sıralama katıldığın günden sonrasını gösterir.</li><li>Haftalık sıralama pazartesi, aylık sıralama ayın ilk günü yeniden başlar.</li><li>Hile yapanın kaydı silinir.</li></ol><button type="button" class="btn ikinci" id="ptB">Puan cetveli ve ünvanlar</button></section>
+<section class="kart esas" style="margin-top:14px"><h2>Yarışmanın esasları</h2><ol><li>Puan yalnız uygulamadaki çalışmadan hesaplanır.</li><li>Sıralama puanını sunucu verir ve günde en çok 500 puan sayar; acele değil, devamlılık kazandırır.</li><li>Sıralama 25 Aralık 2026’da herkes için yeniden başladı. Künyendeki puan bütün birikimini, sıralama katıldığın günden sonrasını gösterir.</li><li>Haftalık sıralama pazartesi, aylık sıralama ayın ilk günü yeniden başlar.</li><li>Hile yapanın kaydı silinir.</li></ol></section>
 <p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin.</p>
 <div id="takK"></div>
+<details class="kart cetvel" id="cet"><summary>Puan cetveli ve ünvanlar</summary><div id="cetI"></div></details>
 </main>
 <script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12"></script><script src="yarisma.js?v=7"></script>
 <script>
@@ -192,14 +194,14 @@ $('#ayarB').onclick=function(){var giz=J('yarisma.gizli',[]),p=perde('<h3>Yarı�
   var g=p.querySelector('#aG');if(g)g.onclick=function(){S('yarisma.gizli',[]);p.remove();listeCiz();tost('Gizlenen kişiler yeniden görünüyor')};
   p.querySelector('#aA').onclick=function(){var b=this;if(b.dataset.e){b.disabled=true;Y.ayril().then(function(){p.remove();tost('Yarışmadan ayrıldın');sira=null;yukle()}).catch(function(){b.disabled=false;tost('Ayrılamadı; internet bağlantını kontrol et')});return}
     b.dataset.e=1;b.textContent='Eminim, ayrıl'}};
-$('#ptB').onclick=function(){
+(function(){
   var R=[['Kur’an',[['Mushafta okunan her sayfa (günde en çok 40)',2],['Tamamlanan her hatim',100]]],['Kitap',[['Sesli Kitaplık’ta biten her bölüm',3],['PDF okuyucuda okunan her sayfa (günde en çok 60)',1]]],
     ['Diller',[['Arapça, Farsça, İngilizce ya da Osmanlıca ünitesi (günde en çok 10)',20]]],['Medrese',[['“Okundu” işaretlenen her bölüm',10],['Çözülen her alıştırma',5]]],
     ['İhtisas',[['Okuma defterine yazılan her sayfa (günde en çok 100)',1],['Okundu işaretlenen her bölüm',10]]],['Kadem · YDS',[['Biten her konu testi',5],['Kadem ya da YDS (Arapça, Farsça, İngilizce) denemesi',15]]],
     ['Genel',[['Yukarıdakilerin toplamı',''],['Çalışılan her gün (bir ders sayfasında en az 2 dakika ya da bir okuma)',5]]]];
-  perde('<h3>Puan cetveli ve ünvanlar<button data-kapat>Kapat</button></h3><table class="pt">'+R.map(function(g){return '<tr><th colspan="2">'+g[0]+'</th></tr>'+g[1].map(function(x){return '<tr><td>'+x[0]+'</td><td>'+(x[1]===''?'':'+'+x[1])+'</td></tr>'}).join('')}).join('')+'</table>'+
+  $('#cetI').innerHTML='<table class="pt">'+R.map(function(g){return '<tr><th colspan="2">'+g[0]+'</th></tr>'+g[1].map(function(x){return '<tr><td>'+x[0]+'</td><td>'+(x[1]===''?'':'+'+x[1])+'</td></tr>'}).join('')}).join('')+'</table>'+
     '<table class="pt"><tr><th>Ünvanlar</th></tr></table><div class="un">'+Y.UNVAN.map(function(u){return '<span>'+u[1]+'<small>'+sayi(u[0])+'</small></span>'}).join('')+'</div>'+
-    '<p class="not" style="text-align:left;margin:14px 0 0">Ünvan, tüm zamanlar genel puanına göre verilir. Haftalık panolar pazartesi, aylık panolar ayın ilk günü yeniden başlar; tüm zamanlar puanı hiç silinmez.</p>')};
+    '<p class="not" style="text-align:left;margin:14px 0 0">Ünvan, tüm zamanlar genel puanına göre verilir. Haftalık panolar pazartesi, aylık panolar ayın ilk günü yeniden başlar; tüm zamanlar puanı hiç silinmez.</p>'})();
 
 function davetH(ek){if(BAKIM)return ek?'':'<div class="bos">'+(DON==='tum'?'Henüz kayıt yok.':'Bu dönemin sıralaması bakım bitince görünecek.')+'</div>';return '<div class="bos'+(ek?' ek':'')+'"><b>'+(ek?'Sıralamada yer açık':DON==='tum'?'Henüz kayıt yok':DADI[DON]+' henüz puan alan yok')+'</b>'+
   (ek?'Birlikte çalışmak istediğin kişileri davet edebilirsin.':DON==='tum'?'İlk kayıt sahiplerinden olabilirsin.':'Bu dönemin ilk kaydı henüz oluşmadı.')+'<br><button class="davet" id="dv" type="button">Davet et</button></div>'}
