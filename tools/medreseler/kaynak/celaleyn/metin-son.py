@@ -20,6 +20,11 @@ for k,P in M.items():
         elif (w+b.split(' ')[0]) in ayt(k).split(' ') and w not in ayt(k).split(' '):
             m=re.match(f'^([وفأبلك]{H}|مِن?|عَن?)(.*)$',w)
             print('BÖLÜK',k,w,'|',b[:20])
+    # sonraki parçanın başına kaymış kelime artıkları: الرب|وا
+    for i,j in zip(K,K[1:]):
+        w=P[i][1].split(' ')[-1];h=P[j][1].split(' ')[0]
+        if d(h) in('وا','و۟ا') and (w+h) in ayt(k).split(' '):
+            P[i][1]+=h;P[j][1]=P[j][1][len(h):].strip();n+=1
     M[k]=[p for p in P if p[1].strip()]
 c=0
 try:L=open(D+'metin-duzelt.txt',encoding='utf8').read().splitlines()
@@ -28,7 +33,17 @@ for l in L:
     if not l.strip() or l[0]=='#':continue
     m=re.match(r'(\d+:\d+) (\||=) (.*)$',l);k=m[1]
     if m[2]=='=':
-        M[k]=[['k' if x[0]=='{' else 'm',x.strip('{} ')] for x in re.findall(r'\{[^}]*\}|[^{}]+',m[3]) if x.strip()];c+=1;continue
+        W=ayt(k).split(' ');i=0;Q=[]
+        for x in re.findall(r'\{[^}]*\}|[^{}]+',m[3]):
+            if not x.strip():continue
+            if x[0]!='{':Q.append(['m',x.strip()]);continue
+            z=len(x.strip('{} ').split());g=[]
+            while i<len(W) and (z or len(d(W[i]))==0 or not re.search('[\u0621-\u064a]',W[i])):
+                if re.search('[\u0621-\u064a\u0671]',W[i]):z-=1
+                g.append(W[i]);i+=1
+            Q.append(['k',' '.join(g)])
+        if i!=len(W):print('KELİME SAYISI TUTMADI',k,W[i:])
+        M[k]=Q;c+=1;continue
     e,y=m[3].split('=>') if '=>' in m[3] else (m[3],'');e=e.strip();y=y.strip()
     for p in M[k]:
         if p[0]=='m' and e in p[1] and not(y and y in p[1] and len(y)>len(e)):p[1]=re.sub(' +',' ',p[1].replace(e,y)).strip();c+=1;break
