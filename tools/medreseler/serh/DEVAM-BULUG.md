@@ -10,7 +10,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 
 ### Yeniden yazma usulü
 1. Babın bütün el-Bedrü’t-temâm sayfaları (`bulug-oku.py bt …`, süzülmüş `bulug-suz.py` DEĞİL) ve dört mezhebin kendi kitabı açılıp okunur: `hid`/`red`, `zah`, `mug`, `kud`; gerekince `feth`, `nev`.
-2. Yeni şerh `sr:`’den ünite sonuna kadar ayrı dosyaya yazılır. Dipnot `[[bt 4/13]]`, sonda `N bt 4/13 | ne alındı`. Sonra: `python3 tools/medreseler/kaynak/bulug-yenile.py serh/bulugN.txt <ilk hadis no> yeni.txt`
+2. Yeni şerh `sr:`’den ünite sonuna kadar ayrı dosyaya yazılır. Dipnot `[[bt 4/13]]`, aynı `sr:` öbeğinin sonunda `N bt 4/13 | ne alındı`. Sonra: `python3 tools/medreseler/kaynak/bulug-yenile.py serh/bulugN.txt <ilk hadis no> yeni.txt`
 3. Her hadis şerhte ele alınır: kapalı söz, sebep, hüküm, dört mezhep, yanlış anlaşılacak yer, gündelik misal. Ünite başına yaklaşık 1000–1500 kelime; hadisi çok olan üniteler (712, 742, 921, 1138, 1271, 1397, 1493, 1552 gibi) önce bölünür.
 4. Eski şerhteki hüküm olduğu gibi taşınmaz, kaynaktan yeniden bakılır. (Örnek: eski 473 özeti Ebû Hanîfe’nin şiddetli korkuda namazı geciktirdiğini söylüyordu; el-Hidâye 1/88’e göre binekte, tek tek, ima ile kılınır; yalnız çarpışırken kılınmaz.)
 5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
