@@ -186,7 +186,7 @@ function ciz(focus){
       if(on && a < S_CNT[s - 1]){ const nx = document.getElementById('oka' + (a + 1)); if(nx) nx.scrollIntoView({ block: 'start', behavior: 'smooth' }) } }
   });
   if(!dinliyor){ addEventListener('scroll', kaydirma, { passive: true }); dinliyor = true }
-  if(focus){ const e = document.getElementById('oka' + focus); if(e) setTimeout(() => { e.scrollIntoView({ block: 'start' }); bilgiGuncelle() }, 40) }
+  if(focus){ const e = document.getElementById('oka' + focus); if(e) { const gotur = () => { if(e.isConnected) e.scrollIntoView({ block: 'start' }) }; setTimeout(() => { gotur(); requestAnimationFrame(() => { gotur(); requestAnimationFrame(() => { gotur(); bilgiGuncelle() }) }) }, 40) } }
   const st3 = ST(); if(!st3.son || st3.son.s !== s){ st3.son = { s, a: focus || 1 }; save() }
   dugme();
 }

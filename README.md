@@ -16,6 +16,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Tanıtım resimleri `img/tanitim/2026-12-*.webp`; yenilenirken dosya adı değiştirilir ki telefonda eskisi kalmasın.
 - `sw.js`: yeni sürümde değişmeyen resimler eski önbellekten taşınır, listede olmayan eski sayfalar da yenilenir (`liste()`).
 
+## İlim Yarışması, sabit logo ve hız (25 Aralık 2026, sw v1141)
+- **Yarışma** (`yarisma.html`): künye (puanın alan alan dökümü, satırlar bölüme götürür), ünvan basamakları, çalışma takvimi (`yarisma.gunler`), esaslar. Sıralama hâlâ kapalı (`yarisma.js` > `BAKIM`). Medrese puanına Dünya Medreseleri üniteleri de girer (`medreseler` kaydı; eski kayıtla toplanmaz, büyük olan alınır). Sunucu puanı yazılırken aynı kural kullanılmalı.
+- **Medrese ana ekranı** (kullanıcı kararı): en üstte Dünya Medreseleri; Sarf ve Nahiv kartları kaldırıldı (`#/yol/…` adresleri çalışır, kitaplar Yaptığımız Çalışmalar'da). Diller'deki "Son açılanlar" kaldırıldı.
+- Kemerli logo (`.mx-ust`) bütün bölümlerde kaydırınca üstte kalır.
+- Hız: uzun sûrelerde ekranda olmayan âyet çizilmez (`content-visibility`); `nasil.js` âyet başlıklarını ölçmez (Bakara'daki kilitlenmenin sebebi buydu). Yeni kodda `article` içindeki başlıkları topluca ölçmeyin.
+
 ## Sesli Kitaplık (15 Aralık 2026)
 - Ana ekrandaki **Sesli Kitaplık** kutucuğu `sesli.html` + `sesli.js` açar: kapaklı katalog, raflar (Sesli Kitaplar, Akaid, Hadis, Fıkıh, Usûl, Nahiv, Tecvid, Tefsir, Diğer Mütûn), arama, "Dinlemeye devam et", Kitaplığım (♡ kaydedilenler + dinlenenler), İşaretlerim (zamanlı işaret + not).
 - Oynatıcı: kaldığın yerden devam (kitap ve bölüm bazında), hız 0,75–2×, ±15/30 sn, uyku zamanlayıcısı (dakika ya da bölüm sonu), bölüm tekrarı, bölüm listesi, kilit ekranı denetimleri (Media Session).

@@ -256,7 +256,7 @@
     var resim=function(){try{var h=(W.innerHeight||800)*1.5;[].forEach.call(document.images,function(i){
       if(!i.hasAttribute('decoding'))i.decoding='async';
       if(!i.hasAttribute('loading')&&!i.complete){var r=i.getBoundingClientRect();if(r.top>h)i.loading='lazy'}})}catch(e){}};
-    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',resim);else resim();
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){requestAnimationFrame(resim)});else resim();
   }catch(e){}
 
   /* 7) Uygulamanın bir bölümünü açan kişi, ana sayfaya dönünce tanıtım sayfasına yönlendirilmez */

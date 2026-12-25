@@ -37,7 +37,7 @@ html.mx{
 html.mx body{background:var(--mx-bg) var(--mx-desen)!important;color:var(--mx-ink)}
 
 /* ——— Ortak üst başlık ——— */
-.mx-ust{position:relative;z-index:40;background:var(--mx-bg) var(--mx-desen);padding-top:env(safe-area-inset-top,0px)}
+.mx-ust{position:sticky;top:0;z-index:40;background:var(--mx-bg) var(--mx-desen);padding-top:env(safe-area-inset-top,0px)}
 .mx-ust-in{display:grid;grid-template-columns:48px 1fr auto;align-items:end;height:62px;padding:0 10px;border-bottom:1.5px solid var(--mx-altin2);max-width:900px;margin:0 auto}
 .mx-ust .mx-sag{display:flex;gap:2px;justify-content:flex-end;min-width:48px;align-self:center;padding-top:6px}
 .mx-ib{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:0;background:none;color:var(--mx-koyu);border-radius:50%;cursor:pointer;text-decoration:none;padding:0}
@@ -155,7 +155,7 @@ html.mx.mx-evde #home{bottom:calc(66px + env(safe-area-inset-bottom,0px))!import
 
 /* ═════════════ NAMAZ VE KUR'AN (index #namaz) ═════════════ */
 html.mx #namaz{background:var(--mx-bg) var(--mx-desen)!important}
-html.mx #namaz .mx-ust{margin:0 -14px 0}
+html.mx #namaz .mx-ust{margin:0 -14px 0;top:-6px}
 html.mx #namaz .nmm-h.mx-nm-bas{justify-content:center!important;padding:20px 0 4px!important;margin:0!important}
 html.mx #namaz .nmm-h.mx-nm-bas #nmX{display:none!important}
 html.mx #namaz .nmm-h.mx-nm-bas h1{font:700 34px/1.1 var(--mx-serif)!important;color:var(--mx-koyu)!important;text-align:center;flex:1}
@@ -176,7 +176,7 @@ html.mx #namaz .nmm-g .ni small{color:var(--mx-muted)!important}
 html.mx[data-mxs=medrese] #v .mh.mx-eski{display:none!important}
 html.mx[data-mxs=ihtisas].mx-ana #top,html.mx[data-mxs=kadem].mx-ana #top{display:none!important}
 html.mx[data-mxs=diller] #ust{display:none!important}
-html.mx[data-mxs=diller] .mx-ust{position:sticky;top:0}
+
 
 /* ═════════════ MEDRESE ═════════════ */
 html.mx[data-mxs=medrese] body,html.mx[data-mxs=medrese] #v{background:var(--mx-bg) var(--mx-desen)!important}

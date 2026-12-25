@@ -96,6 +96,8 @@ body,button,input[type=text],table.pt td{font-family:"MX Sans",system-ui,-apple-
 .kun .bs>div{min-width:0}.kun .bs small{display:block;font-size:13.5px;color:var(--soluk)}.kun .bs b{display:block;font:700 21px/1.25 var(--srf);color:var(--yesil);overflow:hidden;text-overflow:ellipsis}
 .kun .bs .pn{text-align:right;flex:none}.kun .bs .pn b{font-size:32px;line-height:1.1}
 .kun dl{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin:8px 0 0}.kun dl div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #EDE3CB;font-size:15px}.kun dt{color:var(--soluk)}.kun dd{margin:0;font-weight:700;color:var(--yesil)}
+.kun dl a{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid #EDE3CB;font-size:15.5px;text-decoration:none;color:inherit}.kun dl a dd::after{content:"›";color:var(--altin);margin-left:9px;font-weight:400}.kun dl a:active{background:#F6EBCB}
+.tkv{padding:18px 20px}.tkv h2{font:700 19px/1.3 var(--srf);color:var(--yesil);margin:0 0 4px}.tkv p{margin:0 0 12px;font-size:15px}.gn{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:440px;margin:0 auto;text-align:center}.gn b{font-size:13px;color:var(--soluk)}.gn i{font:600 14px/34px "MX Sans",system-ui,sans-serif;height:36px;border:1px solid #E6DBBE;border-radius:4px;color:var(--soluk)}.gn .var{background:var(--yesil);border-color:var(--yesil);color:#F6EBCB}.gn .bu{outline:2px solid var(--altin);outline-offset:1px}.gn .gel{opacity:.35;border-style:dashed}
 .rutbe{display:grid;grid-template-columns:repeat(5,1fr);margin:18px 0 0;padding:0;list-style:none}
 .rutbe li{position:relative;text-align:center;padding-top:22px;font-size:13px;line-height:1.25;color:var(--soluk)}
 .rutbe li::before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:var(--cizgi)}.rutbe li:first-child::before{left:50%}.rutbe li:last-child::before{right:50%}
@@ -126,7 +128,7 @@ body,button,input[type=text],table.pt td{font-family:"MX Sans",system-ui,-apple-
 <section class="kart esas" style="margin-top:14px"><h2>Yarışmanın esasları</h2><ol><li>Puan yalnız uygulamadaki çalışmadan hesaplanır.</li><li>Günlük üst sınırlar vardır; acele değil, devamlılık kazandırır.</li><li>Haftalık sıralama pazartesi, aylık sıralama ayın ilk günü yeniden başlar.</li><li>Hile yapanın kaydı silinir.</li></ol><button type="button" class="btn ikinci" id="ptB">Puan cetveli ve ünvanlar</button></section>
 <p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin. <a href="gizlilik.html">Gizlilik</a></p>
 </main>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11"></script><script src="yarisma.js?v=5"></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11"></script><script src="yarisma.js?v=6"></script>
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)},Y=window.Yarisma;
@@ -148,9 +150,16 @@ function ic(r){return {puan:sayi(r.gun)+' çalışma günü',kur:sayi(r.kuranSay
 /* Künye: ad, puan, alan alan döküm ve ünvan basamakları (girişsiz ve bakımda da görünür) */
 function kunye(r,ad,alt){var u=Y.unvan(r.puan),x=DON==='tum'?r:DON==='hafta'?r.h:r.a,ix=0;Y.UNVAN.forEach(function(v,i){if(r.puan>=v[0])ix=i});
   return '<div class="kart kun"><div class="bs"><div><small>'+(ad?'Ünvanın: '+u.ad:'Ünvanın')+'</small><b>'+e(ad||u.ad)+'</b>'+(sira&&deger(r)?'<small>'+KADI[TUR]+' sıralamasında '+sira+'. sıradasın</small>':'')+'</div><div class="pn"><small>'+DADI[DON]+'</small><b>'+sayi(x.puan)+'</b><small>puan</small></div></div>'+
-   '<dl>'+Y.KAT.map(function(k){return '<div><dt>'+k[1]+'</dt><dd>'+sayi(x[k[0]])+'</dd></div>'}).join('')+'</dl>'+
+   '<dl aria-label="Alanlara göre puan">'+Y.KAT.map(function(k){return '<a href="'+YER[k[0]]+'"><dt>'+k[1]+'</dt><dd>'+sayi(x[k[0]])+'</dd></a>'}).join('')+'</dl>'+
    '<ol class="rutbe" aria-label="Ünvan basamakları">'+Y.UNVAN.map(function(v,i){return '<li class="'+(i<ix?'gec':i===ix?'su':'')+'"'+(i===ix?' aria-current="step"':'')+'>'+v[1]+'<small>'+sayi(v[0])+'</small></li>'}).join('')+'</ol>'+
-   '<p class="hed">'+(u.sonraki?u.sonraki[1]+' ünvanı için '+sayi(u.sonraki[0]-r.puan)+' puan kaldı.':'En yüksek ünvandasın.')+'</p>'+(alt||'')+'</div>'}
+   '<p class="hed">'+(u.sonraki?u.sonraki[1]+' ünvanı için '+sayi(u.sonraki[0]-r.puan)+' puan kaldı.':'En yüksek ünvandasın.')+'</p>'+(alt||'')+'</div>'+takvim()}
+/* Çalışma takvimi: son 5 hafta, pazartesiden pazara */
+var YER={kur:'index.html?uygulama#okuma',kit:'sesli.html',dil:'diller.html',med:'medreseler.html',iht:'ihtisas.html',kad:'kadem.html'};
+function takvim(){var G=J('yarisma.gunler',[]);if(!Array.isArray(G))G=[];var v={},ad=function(t){return new Date(t+108e5).toISOString().slice(0,10)},n=Date.now(),gun=864e5,b=ad(n);G.forEach(function(g){v[g]=1});
+  var seri=0,t=v[b]?n:n-gun;while(v[ad(t)]){seri++;t-=gun}
+  var hs=(new Date(n+108e5).getUTCDay()+6)%7,ilk=n-(hs+28)*gun,h='',say=0;
+  for(var i=0;i<35;i++){var d=ad(ilk+i*gun),gel=i>28+hs;if(v[d])say++;h+='<i class="'+(v[d]?'var':'')+(gel?' gel':'')+(d===b?' bu':'')+'"'+(gel?'':' title="'+d.split('-').reverse().join('.')+(v[d]?' · çalışıldı':'')+'"')+'>'+(+d.slice(8))+'</i>'}
+  return '<section class="kart tkv"><h2>Çalışma takvimi</h2><p>'+(seri?'<b>'+seri+' gündür</b> aralıksız çalışıyorsun.':'Bugün iki dakika çalışırsan yeni bir seri başlar.')+' Son beş haftada '+say+' gün.</p><div class="gn" role="img" aria-label="Son beş haftada '+say+' gün çalışıldı"><b>Pt</b><b>Sa</b><b>Ça</b><b>Pe</b><b>Cu</b><b>Ct</b><b>Pz</b>'+h+'</div></section>'}
 function benCiz(){
   var r=Y.hesapla(),ad=J('yarisma.ad',''),K=$('#benK');$('#ayarB').classList.toggle('var',!!(U&&ad));
   if(BAKIM||!window.Hesap||!Hesap.hazir()){K.innerHTML=kunye(r,U&&ad);return}

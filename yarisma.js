@@ -40,7 +40,9 @@ function hesapla(){
   var SV=J('sesli.v1',{})||{},bol=0;Object.keys(SV.k||{}).forEach(function(id){var b=SV.k[id]&&SV.k[id].b;if(Array.isArray(b))bol+=b.length});
   var ps=(K.kitap&&K.kitap.n)||0;r.sesliBolum=bol;r.pdfSayfa=ps;r.kit=bol*3+ps;
   r.unite=0;DILLER.forEach(function(x){r[x[0]]=uniteSay(x[1]);r.unite+=r[x[0]]});r.dil=r.unite*20;
-  var mo=say(J('medrese.okundu',{})),mc=say(J('medrese.calisma',{}));r.medOkundu=mo;r.medAlistirma=mc;r.med=mo*10+mc*5;
+  var mo=say(J('medrese.okundu',{})),mc=say(J('medrese.calisma',{}));
+  /* Dünya Medreseleri: eski çalışma kayıtları oraya da taşındığı için toplanmaz, büyük olan alınır */
+  var DM=J('medreseler',{})||{},mt=0,ma=0;['t','a','s'].forEach(function(b){var X=DM[b]||{};Object.keys(X).forEach(function(k){var n=say(X[k]);if(b==='t')mt+=n;else ma+=n})});mo=Math.max(mo,mt);mc=Math.max(mc,ma);r.medOkundu=mo;r.medAlistirma=mc;r.med=mo*10+mc*5;
   var D=J('ihtisas.defter.v1',{})||{},gs={};Object.keys(D).forEach(function(a){(Array.isArray(D[a])?D[a]:[]).forEach(function(x){var s=Math.max(0,+x.s||0),t=x.t||'';gs[t]=(gs[t]||0)+s})});
   var dp=0;Object.keys(gs).forEach(function(t){dp+=Math.min(gs[t],100)});var io=say(J('ihtisas.okudum.v1',{}));
   r.defterSayfa=dp;r.ihtOkundu=io;r.iht=dp+io*10;
