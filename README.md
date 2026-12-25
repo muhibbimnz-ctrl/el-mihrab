@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Dünya Medreseleri: hızlı açılış ve geri tuşu (26 Aralık 2026, sw v1154)
+- **Kitaplar yayında ünite ünite bölünür:** `tools/yayin.sh` > `tools/medreseler/parcala.mjs` (`serh|metin/<kitap>/_l.json` + `u<n>.json`, yalnız `dist`te; depoya yazılmaz, içerik değişince bir şey yapmak gerekmez). Kitap sayfası yalnız listeyi, okuyucu yalnız o üniteyi indirir (`dilim()`); okunan kitabın tamamı arkada telefona alınır. Pages sınırı 20000 dosya: yer azalınca küçük kitaplar bölünmez.
+- **Geri:** okuyucuda ünite/sekme ve medresede sınıf sekmesi geçmişe adım eklemez (`gec()`); geri düğmeleri geçmişteki asıl ekrana döner (`don()`, `kalkan.js` > `mihrabGit`, `mihrabGeri`). Bu ekranlarda `location.hash=` kullanmayın.
+- Test: `bash tools/yayin.sh`, sonra `KOK=dist node tools/guvenlik/medrese-test.cjs` ve `KOK=dist node tools/guvenlik/medrese-hiz.cjs`.
+
 ## Güvenlik düzeltmeleri (26 Aralık 2026, sw v1152)
 - Kitaplık yedeği yüklenirken süzülür (`kitaplik.js?v=11`), bildirim aboneliği yalnız sahibince değiştirilir (`functions/api/bildirim.js`, `vakit.js?v=8`), CSP zorunlu, HSTS 1 yıl, geliştirme dosyaları siteden verilmez. sw v1153: satır içi olay kodu yasak, düğmeler `olay.js` (`data-olay`) ile bağlanır; HTML içine `onclick=` yazılmaz. Ayrıntı ve kurallar: `HESAP-KURULUM.md` > Güvenlik.
 

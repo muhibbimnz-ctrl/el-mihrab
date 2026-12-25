@@ -182,12 +182,20 @@
         if(tamam>7||Date.now()-bas>3000){is++;return}}catch(e){return}
       setTimeout(sira,60)})()};
     /* adres değişti: geri mi dönüldü, ileri mi gidildi, yoksa adres yerinde mi değiştirildi? */
+    var yerine=false,atla=-1;
     var degis=function(olay){var u=location.href,n=yig.length;if(u===yig[n-1])return;
+      if(yerine){yerine=false;yig[n-1]=u;boy=history.length;return}
+      if(atla>=0){var h=atla;atla=-1;if(yig[h]===u){yig.length=h+1;boy=history.length;if(olay)yereDon(pos[u]);return}}
       if(n>1&&yig[n-2]===u){yig.pop();if(olay)yereDon(pos[u])}
       else if(!olay&&history.length===boy)yig[n-1]=u;
       else{yig.push(u);if(yig.length>30)yig.shift()}
       boy=history.length};
     var yaz=function(){if(location.href===yig[yig.length-1])pos[location.href]=ust()};
+    /* mihrabGit(#x): geçmişe adım eklemeden ekran değiştirir (okuyucuda ünite ve sekme değişimi; geri tuşu kitaba döner).
+       mihrabGeri(#x, uygun): geçmişte o ekran (ya da uygun(adres) olan en yakın ekran) varsa ona döner, yoksa bulunulan adımın yerine onu açar. */
+    W.mihrabGit=function(h){var u=new URL(h,location.href).href;if(u===location.href)return;yaz();yerine=true;location.replace(u)};
+    W.mihrabGeri=function(h,uygun){var u=new URL(h,location.href).href,i=yig.length-2;yaz();
+      for(;i>=0;i--)if(uygun?uygun(yig[i]):yig[i]===u){atla=i;history.go(i-yig.length+1);return}W.mihrabGit(h)};
     var bek=0;W.addEventListener('scroll',function(){if(bek)return;bek=1;setTimeout(function(){bek=0;if(location.href!==yig[yig.length-1])degis(false);else yaz()},120)},{passive:true});
     document.addEventListener('click',yaz,true);
     W.addEventListener('popstate',function(){degis(true)});W.addEventListener('hashchange',function(){degis(true)});
