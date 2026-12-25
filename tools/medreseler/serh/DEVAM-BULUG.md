@@ -4,7 +4,9 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Nerede kalındı (25 Aralık 2026, ikinci tur)
 **Metin ve tercüme 1–1582 tamam (165 ünite). ŞERH TAMAM DEĞİLDİR.** 473’ten sonraki 62 ünitenin şerhi aceleyle, hadis başına 5–40 kelimeyle yazılmıştı; kullanıcı bunu kabul etmedi: “oldu bitti olmasın, kısa şerhleri yeniden yaz, dipnotlara dikkat et.” 1–472 arası hadis başına 40–350 kelimedir; ölçü orasıdır.
 
-**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları. **Kalan: 60 ünite** (aşağıdaki liste). Sıradaki: 500–510 güneş tutulması.
+**Yeniden yazıldı:** 473–482 korku namazı, 483–499 bayram namazları, 500–510 güneş tutulması, 511–521 yağmur duası. **Kalan: 58 ünite** (aşağıdaki liste). Sıradaki: 522–531 giyim.
+
+**Kullanıcı kararı (25 Aralık 2026):** kelimeler geri gelmeyecek; şerh geniş ve güzel olacak, kitap aldı bittiye gelmeyecek. Kısaltılmış tercümeler de tam yazılır (503 böyle düzeltildi).
 
 ### Yeniden yazma usulü
 1. Babın bütün el-Bedrü’t-temâm sayfaları (`bulug-oku.py bt …`, süzülmüş `bulug-suz.py` DEĞİL) ve dört mezhebin kendi kitabı açılıp okunur: `hid`/`red`, `zah`, `mug`, `kud`; gerekince `feth`, `nev`.
@@ -14,8 +16,6 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 5. `serh.py bulug`, `dipnot.py bulug`, `bulug-denet.py`; kaydet, `bulug` dalına gönder, listeden sil.
 
 ### Yeniden yazılacaklar (ünite: kelime / dipnot)
-- 106. Güneş ve ay tutulması (500–510): 179 / 9
-- 107. Yağmur duası ve namazı (511–521): 186 / 9
 - 108. Giyim (522–531): 148 / 10
 - 109. Cenazeler: ölüm anı (532–541): 156 / 8
 - 110. Yıkama, kefen ve şehit (542–552): 220 / 12
@@ -112,6 +112,8 @@ Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adı
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 518. hadis: müellif “أخرجاه” der, Mağribî (4/100) Buhârî ve Müslim diye açıklar; elimizdeki Müslim metninde bulunamadı. Şerhte bildirildi.
+- 521: Hanefîlerde ridâ hakkında fetva Muhammed’in görüşünedir (Reddü’l-muhtâr 2/184), el-Hidâye yalnız Ebû Hanîfe ile Muhammed’in sözlerini verir.
 - 346. hadisten sonraki konu ünitelerinde hadis sırası konuya göre değişmiştir; numaralar metnin başındadır.
 - 443. hadis: Züheyrî neşrindeki «نَجْمَعُ» harekesi mânâya göre «نُجَمِّعُ» (cuma kılardık) yapıldı. 367: «فلما يخرج» → «فلم يخرج» (Mağribî 3/256).
 - 400. hadis: «ترعد» Mağribî’nin zabtına göre (3/305) «تُرْعَدُ» harekelendi.
