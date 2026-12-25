@@ -170,10 +170,13 @@ function hesapSil() {
         return f.au.reauthenticateWithPopup(u, p).then(function () { return f.au.deleteUser(u) });
       });
     }
-    return f.fs.deleteDoc(f.fs.doc(f.db, 'siralama', uid)).catch(function () {})
+    return u.getIdToken().then(function (j) {
+      return fetch((/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://el-mihrab.com') + '/api/yarisma',
+        { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ islem: 'ayril', jeton: j }) }) }).catch(function () {})
+      .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'siralama', uid)).catch(function () {}) })
       .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)) }).then(kullaniciSil);
   }).then(function () {
-    ['yarisma.ad', 'yarisma.son', 'hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek', 'hesap.taban'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
+    ['yarisma.ad', 'yarisma.son', 'yarisma.kid', 'hesap.uid', 'hesap.son', 'hesap.esitUid', 'hesap.sonEsit', 'hesap.yedek', 'hesap.taban'].forEach(function (k) { try { LS.removeItem(k) } catch (e) {} });
     U = null; ciz(); bildir('Hesabın ve buluttaki kayıtların silindi. Bu cihazdaki ilerlemen duruyor.');
   }).catch(function (e) {
     if (e && /popup-closed-by-user|cancelled-popup-request/.test(e.code || '')) { bildir('Silme iptal edildi'); return }

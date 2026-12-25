@@ -80,10 +80,13 @@ Bu kurulum yapılmadan da bildirimler çalışır, ama yalnız uygulama açıkke
 - `functions/api/namaz/[[yol]].js` (/api/namaz/vakitler/<ilçe>): Diyanet’in ülke/il/ilçe listeleri ve ilçe vakitleri (ezanvakti.emushaf.net Diyanet aynası; olmazsa namazvakitleri.diyanet.gov.tr). 6 saat önbellek.
 - `functions/api/sapma.js`: kıble pusulası için manyetik sapma (NOAA WMM-2025), 30 gün önbellek.
 
-## Yarışma (21 Aralık 2026) · BAKIMDA (24 Aralık 2026)
-`yarisma.html` + `yarisma.js`. Tablo Firestore'da `siralama/{uid}` içinde durur (takma ad, puanlar; hafta `hf<k><W>`, ay `ay<k><M>`).
-**Yazma kapalıdır:** puanı telefon gönderdiği için kodla istenen puan yazılabiliyordu. Kapalı olan yerler: `firestore.rules` → `siralama` (`create, update: if false`) ve `yarisma.js` → `BAKIM=true`. Puanı sunucu hesaplayana kadar ikisi de açılmaz. Puan telefonda birikir.
-`bildirimler`: belge kimliği `<bildiren>_<hedef>`; aynı kişi aynı kaydı bir kez bildirir, yalnız yönetici okur. Hesap silinince `siralama` kaydı da silinir (`hesap.js`).
+## Yarışma (AÇIK · 25 Aralık 2026)
+Sayfa `yarisma.html` + `yarisma.js`; sıralama sunucuda: `functions/api/yarisma.js`, D1 `VAKIT_DB` (tablolar `yarisma`, `yarisma_bildirim`, `yarisma_engel`; ilk istekte kendiliğinden kurulur).
+- **Puanı sunucu yazar.** Telefon alan toplamlarını Firebase kimlik jetonuyla bildirir; sunucu jetonun imzasını doğrular, önceki toplamla farkı alır, `SINIR` (alan başına günlük) ve `GENEL` (günde 500) ile kırpar. Kullanılmayan hak en çok 3 gün birikir.
+- **Kalan risk:** ilerleme telefonda tutulduğu için uydurma ilerleme gönderen biri yine günde en çok 500 puan alabilir; bir anda tepeye çıkamaz. Yönetici “⋯ → Kaldır ve bir daha alma” ile çıkarır.
+- Yönetici: Firestore `yoneticiler/{eposta}` belgesi olan hesap; bildirilen adlar ona ⚑ ile görünür. Kişi başı IP sınırı: günde 20 yeni kayıt.
+- Eski Firestore `siralama` koleksiyonu artık okunmaz; kuralı yazmaya KAPALI kalır, açılmasına gerek yoktur.
+- Test: `node tools/guvenlik/api-test.mjs`.
 
 ## Güvenlik (24 Aralık 2026)
 - **Kurallar:** `firestore.rules` değişince önce `cd tools/guvenlik && npm install && npm run kural`; bütün testler geçince Firebase → Firestore → Kurallar'a yapıştırılıp yayınlanır.

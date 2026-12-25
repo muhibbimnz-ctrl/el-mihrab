@@ -149,9 +149,7 @@ function evHazirla(){
  /* Üst alan: index.html her 30 sn'de yeniden çizer → gözle, sonra kendi parçalarımızı ekle */
  function ustDuzen(){var u=$('#home .mh-ust');if(!u||u.querySelector('.mx-vb'))return;
   var dua=u.querySelector('.mh-dua');if(dua&&!dua.querySelector('.mx-dal')){dua.innerHTML='<i class="mx-dal"></i><span>'+dua.textContent+'</span><i class="mx-dal mx-dal-r"></i>'}
-  var sat=u.querySelector('.mh-sat');if(sat&&!u.querySelector('.mx-ara')){var ay=sat.querySelector('.mh-ay');
-   var ara=el('<button type="button" class="mh-ay mx-ara" aria-label="Ara" title="Ara">'+ik('ara')+'</button>');
-   ara.onclick=function(){var b=$('#searchB');if(b)b.click()};if(ay)ay.after(ara);else sat.appendChild(ara)}
+  var sat=u.querySelector('.mh-sat');
   var ad=u.querySelector('.mh-ad');if(ad&&!ad.querySelector('.mx-ad-t')){var img=ad.querySelector('img');var sel=u.querySelector('.mh-sel');
    ad.innerHTML='';if(img)ad.appendChild(img);ad.appendChild(el('<span class="mx-ad-t"><small>'+(sel?sel.textContent:'')+'</small><b>El-Mihrâb</b></span>'))}
   if(sat&&!sat.querySelector('.ind-pill')&&!kurulu()){var ip=el('<button type="button" class="ind-pill" title="el-Mihrâb’ı telefonuna uygulama olarak indir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ind-uz">Uygulamayı indir</span><span class="ind-ks">İndir</span></button>');

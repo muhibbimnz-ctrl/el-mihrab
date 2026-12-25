@@ -560,3 +560,7 @@ html.mx-gecis::before{content:"";position:fixed;left:0;top:0;height:3px;width:10
  animation:mxGecis .9s linear infinite}
 @keyframes mxGecis{from{background-position:-50% 0}to{background-position:150% 0}}
 @media (prefers-reduced-motion:reduce){html.mx-gecis::before{animation:none;background:var(--mx-altin,#B8924A);opacity:.6}}
+
+/* Ana sayfa: ayar düğmesi en sağda, ölçülü ve çerçeveli (arama simgesi kalktı) */
+html.mx #home .mh-sat .mh-ay{flex:none;width:36px!important;height:36px!important;margin:0 0 0 6px!important;border-radius:50%!important;border:1px solid var(--mx-cizgi)!important;background:var(--mx-kart)!important;color:var(--mx-koyu)!important}
+html.mx #home .mh-sat .mh-ay svg{width:19px!important;height:19px!important}

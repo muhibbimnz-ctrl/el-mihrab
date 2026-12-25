@@ -125,10 +125,10 @@ body,button,input[type=text],table.pt td{font-family:"MX Sans",system-ui,-apple-
 <div id="benK"></div>
 <div id="kursu"></div>
 <div class="liste" id="liste"><div class="bos">Yükleniyor…</div></div>
-<section class="kart esas" style="margin-top:14px"><h2>Yarışmanın esasları</h2><ol><li>Puan yalnız uygulamadaki çalışmadan hesaplanır.</li><li>Günlük üst sınırlar vardır; acele değil, devamlılık kazandırır.</li><li>Haftalık sıralama pazartesi, aylık sıralama ayın ilk günü yeniden başlar.</li><li>Hile yapanın kaydı silinir.</li></ol><button type="button" class="btn ikinci" id="ptB">Puan cetveli ve ünvanlar</button></section>
+<section class="kart esas" style="margin-top:14px"><h2>Yarışmanın esasları</h2><ol><li>Puan yalnız uygulamadaki çalışmadan hesaplanır.</li><li>Sıralama puanını sunucu verir ve günde en çok 500 puan sayar; acele değil, devamlılık kazandırır.</li><li>Sıralama 25 Aralık 2026’da herkes için yeniden başladı. Künyendeki puan bütün birikimini, sıralama katıldığın günden sonrasını gösterir.</li><li>Haftalık sıralama pazartesi, aylık sıralama ayın ilk günü yeniden başlar.</li><li>Hile yapanın kaydı silinir.</li></ol><button type="button" class="btn ikinci" id="ptB">Puan cetveli ve ünvanlar</button></section>
 <p class="not">Sıralamada yalnız takma ad ve puan görünür. Uygunsuz bir adı “⋯” ile bildirebilirsin. <a href="gizlilik.html">Gizlilik</a></p>
 </main>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11"></script><script src="yarisma.js?v=6"></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12"></script><script src="yarisma.js?v=7"></script>
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)},Y=window.Yarisma;
@@ -139,7 +139,8 @@ function tost(m){var t=document.createElement('div');t.className='tost';t.textCo
 function sayi(n){return Number(n||0).toLocaleString('tr-TR')}
 function bas(ad){var p=String(ad||'?').trim().split(/[\s._\-]+/).filter(Boolean);return e(((p[0]||'?')[0]+(p[1]?p[1][0]:'')).toLocaleUpperCase('tr'))}
 var BAKIM=!!(Y&&Y.BAKIM);$('#bakim').hidden=!BAKIM;$('#tS').hidden=BAKIM;
-var U=null,yonetici=false,F=null,sira=null,kayitlar=[],DON='tum',TUR='puan',ALAN='puan';
+var U=null,yonetici=false,BIL={},sira=null,ben=null,kayitlar=[],DON='tum',TUR='puan',no=0;
+function benMi(x){return !!U&&x.kid===J('yarisma.kid','')}
 var KADI={puan:'Genel',kur:'Kur’an',kit:'Kitap',dil:'Diller',med:'Medrese',iht:'İhtisas',kad:'Kadem · YDS'},DADI={tum:'Tüm zamanlar',ay:'Bu ay',hafta:'Bu hafta'};
 (function(){var q=new URLSearchParams(location.search).get('pano');if(q&&KADI[q]){TUR=q;return}var x=J('yarisma.sekme',null);if(x&&KADI[x[1]]&&DADI[x[0]]){DON=x[0];TUR=x[1]}})();
 function deger(r){return DON==='tum'?r[TUR]:(DON==='hafta'?r.h:r.a)[TUR]}
@@ -149,7 +150,7 @@ function ic(r){return {puan:sayi(r.gun)+' çalışma günü',kur:sayi(r.kuranSay
 
 /* Künye: ad, puan, alan alan döküm ve ünvan basamakları (girişsiz ve bakımda da görünür) */
 function kunye(r,ad,alt){var u=Y.unvan(r.puan),x=DON==='tum'?r:DON==='hafta'?r.h:r.a,ix=0;Y.UNVAN.forEach(function(v,i){if(r.puan>=v[0])ix=i});
-  return '<div class="kart kun"><div class="bs"><div><small>'+(ad?'Ünvanın: '+u.ad:'Ünvanın')+'</small><b>'+e(ad||u.ad)+'</b>'+(sira&&deger(r)?'<small>'+KADI[TUR]+' sıralamasında '+sira+'. sıradasın</small>':'')+'</div><div class="pn"><small>'+DADI[DON]+'</small><b>'+sayi(x.puan)+'</b><small>puan</small></div></div>'+
+  return '<div class="kart kun"><div class="bs"><div><small>'+(ad?'Ünvanın: '+u.ad:'Ünvanın')+'</small><b>'+e(ad||u.ad)+'</b>'+(sira?'<small>'+KADI[TUR]+' sıralamasında '+sira+'. sıradasın · '+sayi(ben&&ben.d)+' puan</small>':'')+'</div><div class="pn"><small>'+DADI[DON]+'</small><b>'+sayi(x.puan)+'</b><small>puan</small></div></div>'+
    '<dl aria-label="Alanlara göre puan">'+Y.KAT.map(function(k){return '<a href="'+YER[k[0]]+'"><dt>'+k[1]+'</dt><dd>'+sayi(x[k[0]])+'</dd></a>'}).join('')+'</dl>'+
    '<ol class="rutbe" aria-label="Ünvan basamakları">'+Y.UNVAN.map(function(v,i){return '<li class="'+(i<ix?'gec':i===ix?'su':'')+'"'+(i===ix?' aria-current="step"':'')+'>'+v[1]+'<small>'+sayi(v[0])+'</small></li>'}).join('')+'</ol>'+
    '<p class="hed">'+(u.sonraki?u.sonraki[1]+' ünvanı için '+sayi(u.sonraki[0]-r.puan)+' puan kaldı.':'En yüksek ünvandasın.')+'</p>'+(alt||'')+'</div>'+takvim()}
@@ -176,10 +177,10 @@ function katilCiz(r,eski){
   if(eski)$('#vz').onclick=benCiz;
   $('#kt').onclick=function(){var ad=$('#ad').value.trim().replace(/\s+/g,' '),h=Y.adSorun(ad);
     if(!h&&!eski&&!$('#kb').checked)h='Katılmak için kuralları kabul etmelisin.';
-    if(!h&&kayitlar.some(function(x){return x.uid!==(U&&U.uid)&&String(x.ad).toLocaleLowerCase('tr')===ad.toLocaleLowerCase('tr')}))h='Bu takma ad alınmış; başka bir ad seç.';
+    if(!h&&kayitlar.some(function(x){return !benMi(x)&&String(x.ad).toLocaleLowerCase('tr')===ad.toLocaleLowerCase('tr')}))h='Bu takma ad alınmış; başka bir ad seç.';
     $('#hata').textContent=h;if(h)return;
     var b=this;b.disabled=true;S('yarisma.ad',ad);if(!eski)S('yarisma.kabul',Date.now());
-    Y.gonder(true).then(function(ok){b.disabled=false;if(!ok){$('#hata').textContent='Kaydedilemedi; internet bağlantını kontrol edip yeniden dene.';if(!eski)try{localStorage.removeItem('yarisma.ad')}catch(x){}else S('yarisma.ad',eski);return}
+    Y.gonder(true).then(function(ok){b.disabled=false;if(!ok){$('#hata').textContent={'ad-alinmis':'Bu takma ad alınmış; başka bir ad seç.',ad:'Bu takma ad kullanılamaz; başka bir ad seç.',engel:'Bu hesap yarışmadan çıkarılmış.',giris:'Oturumun kapanmış; yeniden giriş yap.','cok-istek':'Çok deneme yapıldı; biraz sonra yeniden dene.'}[Y.hata()]||'Kaydedilemedi; internet bağlantını kontrol edip yeniden dene.';if(!eski)try{localStorage.removeItem('yarisma.ad')}catch(x){}else S('yarisma.ad',eski);return}
       tost(eski?'Takma adın değişti':'Yarışmaya katıldın');yukle()})};
 }
 function perde(h){var p=document.createElement('div');p.className='perde';p.innerHTML='<div>'+h+'</div>';p.onclick=function(ev){if(ev.target===p||ev.target.hasAttribute('data-kapat'))p.remove()};document.body.appendChild(p);return p}
@@ -202,47 +203,39 @@ function davetH(ek){if(BAKIM)return ek?'':'<div class="bos">'+(DON==='tum'?'Hen�
 /* İlk üç: sekiz köşeli nişan */
 function nisan(i){var c=['#9A7433','#7C848E','#8F5A33'][i];return '<svg class="ny" viewBox="0 0 38 38" role="img" aria-label="'+(i+1)+'. sıra"><g fill="'+c+'"><rect x="7" y="7" width="24" height="24"/><rect x="7" y="7" width="24" height="24" transform="rotate(45 19 19)"/></g><circle cx="19" cy="19" r="10.500" fill="none" stroke="#fff" stroke-opacity=".7"/><text x="19" y="23.500">'+(i+1)+'</text></svg>'}
 function listeCiz(){
-  var giz=J('yarisma.gizli',[]),L=kayitlar.filter(function(x){return giz.indexOf(x.uid)<0&&typeof x[ALAN]==='number'&&x[ALAN]>0});
+  var giz=J('yarisma.gizli',[]),L=kayitlar.filter(function(x){return giz.indexOf(x.kid)<0});
   $('#kursu').innerHTML='';
-  $('#liste').innerHTML=L.length?'<div class="lb"><span>Sıra</span><span>Ad ve ünvan</span><span>Puan</span><span></span></div>'+L.map(function(x,i){var b=U&&x.uid===U.uid;
-    return '<div class="sat'+(b?' benim':'')+'"><div class="n">'+(i<3?nisan(i):i+1)+'</div><div class="ad"><b>'+e(x.ad)+(b?' (sen)':'')+'</b><small>'+Y.unvan(x.puan||0).ad+'</small></div><div class="pu">'+sayi(x[ALAN])+'</div>'+
-      (b?'<span></span>':'<button class="m" data-u="'+e(x.uid)+'" aria-label="Seçenekler">⋯</button>')+'</div>'}).join('')+(L.length<5?davetH(true):''):davetH(false);
+  $('#liste').innerHTML=L.length?'<div class="lb"><span>Sıra</span><span>Ad ve ünvan</span><span>Puan</span><span></span></div>'+L.map(function(x,i){var b=benMi(x);
+    return '<div class="sat'+(b?' benim':'')+'"><div class="n">'+(i<3?nisan(i):i+1)+'</div><div class="ad"><b>'+e(x.ad)+(b?' (sen)':'')+'</b><small>'+Y.unvan(x.puan||0).ad+'</small></div><div class="pu">'+sayi(x.d)+'</div>'+
+      (b?'<span></span>':'<button class="m" data-u="'+e(x.kid)+'" aria-label="Seçenekler">'+(BIL[x.kid]?'⚑':'⋯')+'</button>')+'</div>'}).join('')+(L.length<5?davetH(true):''):davetH(false);
   var dv=$('#dv');if(dv)dv.onclick=function(){var t={title:'el-Mihrâb Yarışma',text:'el-Mihrâb’da Kur’an, kitap ve dil çalışmalarımızla yarışalım.',url:location.origin+'/yarisma.html'};
     if(navigator.share)navigator.share(t).catch(function(){});else{try{navigator.clipboard.writeText(t.url);tost('Bağlantı kopyalandı')}catch(x){}}};
   [].forEach.call(document.querySelectorAll('[data-u]'),function(b){b.onclick=function(){menu(b.getAttribute('data-u'))}})
 }
 function menu(uid){
-  var x=kayitlar.filter(function(k){return k.uid===uid})[0];if(!x)return;
-  var p=perde('<h3>'+e(x.ad)+'<button data-kapat>Kapat</button></h3>'+(U?'<button class="btn ikinci" data-a="bil">Uygunsuz ad olarak bildir</button>':'')+'<button class="btn ikinci" data-a="giz">Bu kişiyi benden gizle</button>'+(yonetici?'<button class="btn kirmizi" data-a="sil">Sıralamadan kaldır (yönetici)</button>':''));
+  var x=kayitlar.filter(function(k){return k.kid===uid})[0];if(!x)return;
+  var p=perde('<h3>'+e(x.ad)+'<button data-kapat>Kapat</button></h3>'+(U?'<button class="btn ikinci" data-a="bil">Uygunsuz ad olarak bildir</button>':'')+'<button class="btn ikinci" data-a="giz">Bu kişiyi benden gizle</button>'+(yonetici?''+(BIL[uid]?'<p class="not">'+BIL[uid]+' kişi bu adı bildirdi.</p>':'')+'<button class="btn ikinci" data-a="sil">Sıralamadan kaldır (yönetici)</button><button class="btn kirmizi" data-a="engelle">Kaldır ve bir daha alma (yönetici)</button>':''));
   [].forEach.call(p.querySelectorAll('[data-a]'),function(b){b.onclick=function(){var a=b.getAttribute('data-a');p.remove();
     if(a==='giz'){var g=J('yarisma.gizli',[]);g.push(uid);S('yarisma.gizli',g);listeCiz();tost('Bu kişi artık sana görünmüyor')}
-    else if(a==='bil'){F.fs.setDoc(F.fs.doc(F.db,'bildirimler',U.uid+'_'+uid),{hedef:uid,ad:String(x.ad),bildiren:U.uid,zaman:F.fs.serverTimestamp()}).then(function(){tost('Bildirdin, teşekkürler')}).catch(function(x){tost(x&&x.code==='permission-denied'?'Bu kaydı zaten bildirdin':'Bildirilemedi; yeniden dene')})}
-    else if(a==='sil'){F.fs.deleteDoc(F.fs.doc(F.db,'siralama',uid)).then(function(){tost('Kaldırıldı');yukle()}).catch(function(){tost('Kaldırılamadı')})}}})
+    else if(a==='bil')Y.istek({islem:'bildir',kid:uid}).then(function(){tost('Bildirdin, teşekkürler')}).catch(function(x){tost(x&&x.kod==='zaten'?'Bu kaydı zaten bildirdin':'Bildirilemedi; yeniden dene')});
+    else Y.istek({islem:a,kid:uid}).then(function(){tost('Kaldırıldı');yukle()}).catch(function(){tost('Kaldırılamadı')})}})
 }
 function yukle(){
   /* Bakımda tablo gösterilmez: kural Firebase'de yayınlanana kadar kodla yazılmış sahte puan ya da ad kimsenin önüne çıkmasın */
   if(BAKIM){$('#sure').textContent='';kayitlar=[];sira=null;benCiz();$('#liste').hidden=true;return}
   if(!window.Hesap||!Hesap.hazir()){$('#liste').innerHTML='<div class="bos">Yarışma şu an açılamıyor.</div>';return}
-  ALAN=Y.alan(DON,TUR);
   $('#sure').textContent=(TUR==='puan'?'Bütün çalışmalar':KADI[TUR]+' çalışmaları')+' · '+(DON==='hafta'?'haftanın bitmesine '+kalan(Y.haftaSonu(Date.now())):DON==='ay'?'ayın bitmesine '+kalan(Y.aySonu(Date.now())):'puanlar hiç sıfırlanmaz');
-  Hesap.firebase().then(function(f){F=f;var fs=f.fs,col=fs.collection(f.db,'siralama');
-    return fs.getDocs(fs.query(col,fs.orderBy(ALAN,'desc'),fs.limit(100))).then(function(s){
-      kayitlar=s.docs.map(function(d){var v=d.data();v.uid=d.id;return v});listeCiz();
-      var ad=J('yarisma.ad','');if(!U||!ad){sira=null;benCiz();return}
-      var L=kayitlar.filter(function(x){return typeof x[ALAN]==='number'&&x[ALAN]>0}),i=L.map(function(x){return x.uid}).indexOf(U.uid);
-      if(i>=0){sira=i+1;benCiz();return}
-      var p=deger(Y.hesapla());if(!p){sira=null;benCiz();return}benCiz();
-      return fs.getCountFromServer(fs.query(col,fs.where(ALAN,'>',p))).then(function(c){sira=c.data().count+1;benCiz()})})
-  }).catch(function(x){console.warn(x);$('#liste').innerHTML='<div class="bos">Sıralama yüklenemedi; internet bağlantını kontrol et.</div>'})
+  var bu=++no;Y.liste(DON,TUR).then(function(v){if(bu!==no)return;kayitlar=v.liste;ben=v.ben;sira=U&&J('yarisma.ad','')?v.sira:null;listeCiz();benCiz()})
+   .catch(function(x){if(bu!==no)return;console.warn(x);$('#liste').innerHTML='<div class="bos">Sıralama yüklenemedi; internet bağlantını kontrol et.</div>'})
 }
 function sekmeCiz(){[].forEach.call(document.querySelectorAll('#dS button'),function(c){c.classList.toggle('on',c.getAttribute('data-d')===DON)});
   [].forEach.call(document.querySelectorAll('#tS button'),function(c){var on=c.getAttribute('data-t')===TUR;c.classList.toggle('on',on);if(on){var K=$('#tS');K.scrollLeft=c.offsetLeft-K.clientWidth/2+c.clientWidth/2}})}
 [].forEach.call(document.querySelectorAll('#dS button,#tS button'),function(b){b.onclick=function(){var d=b.getAttribute('data-d'),t=b.getAttribute('data-t');if(d)DON=d;if(t)TUR=t;sira=null;S('yarisma.sekme',[DON,TUR]);sekmeCiz();yukle()}});
 sekmeCiz();benCiz();
 if(window.Hesap&&Hesap.dinle){Hesap.dinle(function(u){U=u;yonetici=false;
-  if(u)Hesap.firebase().then(function(f){return f.fs.getDoc(f.fs.doc(f.db,'yoneticiler',(u.email||'').toLowerCase()))}).then(function(d){yonetici=!!(d&&d.exists())}).catch(function(){});
+  if(u)Hesap.firebase().then(function(f){return f.fs.getDoc(f.fs.doc(f.db,'yoneticiler',(u.email||'').toLowerCase()))}).then(function(d){yonetici=!!(d&&d.exists());if(yonetici)return Y.istek({islem:'yonetim'}).then(function(v){v.bildirim.forEach(function(x){BIL[x.kid]=x.n});listeCiz()})}).catch(function(){});
   if(u&&J('yarisma.ad',''))Y.gonder().then(yukle);else yukle()});
-  setTimeout(function(){if(!F)yukle()},2500)}
+  yukle()}
 else yukle();
 })();
 </script></body></html>

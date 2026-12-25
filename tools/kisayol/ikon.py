@@ -19,12 +19,14 @@ def maske(im, yuvarlak):
     if yuvarlak: d.ellipse((0, 0, n * 4 - 1, n * 4 - 1), fill=255)
     else: d.rounded_rectangle((0, 0, n * 4 - 1, n * 4 - 1), radius=int(n * 4 * .22), fill=255)
     im.putalpha(m.resize((n, n), Image.LANCZOS)); return im
-for b in sys.argv[1:]:
+WEB = '--web' in sys.argv      # --web: Android kaynaklarına yazma (uygulamada kısayolu olmayan bölümler)
+for b in [x for x in sys.argv[1:] if x != '--web']:
     svg = Path(__file__).with_name(b + '.svg')
     (K / 'img/ks').mkdir(parents=True, exist_ok=True)
     for n in (96, 192, 512): maske(ciz(svg, n), False).save(K / f'img/ks/{b}-{n}.png')
     ciz(svg, 512).save(K / f'img/ks/{b}-maskable-512.png')
     ciz(svg, 180).save(K / f'img/ks/{b}-180.png')
+    if WEB: print(b, 'tamam (yalnız site)'); continue
     for d in ('drawable-nodpi', 'drawable-xxxhdpi'): (RES / d).mkdir(parents=True, exist_ok=True)
     ciz(svg, 432).save(RES / f'drawable-nodpi/ks_{b}_zemin.png')
     maske(ciz(svg, 192), True).save(RES / f'drawable-xxxhdpi/ks_{b}.png')

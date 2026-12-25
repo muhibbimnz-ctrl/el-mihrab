@@ -467,6 +467,6 @@ trAyarla();DilDers.ustCubuk($('#dug'),{toast:toast});
 fetch('data/ingilizce-kelime/harita.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(h){H=h.uniteler;var id=(location.hash||'').slice(1),sec=id==='uniteler';if(sec)id='';yukle(id||S.son||H[0].id,id?1:S.sek||1);if(sec)haritaAc()}).catch(function(){m.innerHTML='<div class="yuk">İçerik yüklenemedi. İnternet bağlantını kontrol et.</div>'});
 })();
 </script>
-<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script>
+<script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script>
 </body>
 </html>

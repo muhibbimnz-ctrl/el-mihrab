@@ -13,7 +13,8 @@ export const KURAL = {
   vahiy:    { yontem: ['GET'], dk: 60 },
   namaz:    { yontem: ['GET'], dk: 60 },
   sapma:    { yontem: ['GET'], dk: 60 },
-  pdf:      { yontem: ['GET'], dk: 300 }
+  pdf:      { yontem: ['GET'], dk: 300 },
+  yarisma:  { yontem: ['GET', 'POST'], dk: 40 }
 };
 
 export function json(o, durum, ek) {

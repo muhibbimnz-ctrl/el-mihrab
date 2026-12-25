@@ -6,6 +6,7 @@ import { koru, hizSay, ipAnahtar, KURAL } from '../../functions/_ortak/guvenlik.
 import * as bildirim from '../../functions/api/bildirim.js';
 import * as fetva from '../../functions/api/fetva.js';
 import * as vahiy from '../../functions/api/vahiy.js';
+import * as yarisma from '../../functions/api/yarisma.js';
 const al = f => readFileSync(new URL(f, import.meta.url), 'utf8').match(/function gecerli[\s\S]*?\n}\n/)[0];
 const wGecerli = new Function(al('../bildirim/worker.js') + 'return gecerli')();
 const db_ = new DatabaseSync(':memory:');
@@ -13,7 +14,7 @@ const D1 = { prepare(q) { const y = (v) => ({ bind: (...x) => y(x), run: async (
 let sonMesaj = null, aiSayisi = 0;
 const env = { VAKIT_DB: D1, AI: { run: async (m, o) => { aiSayisi++; sonMesaj = o.messages; return { response: 'cevap' }; } }, ASSETS: { fetch: async u => new Response(readFileSync(new URL('../..' + new URL(u).pathname, import.meta.url))) } };
 let hata = 0; const bak = (ad, olan, beklenen) => { const t = JSON.stringify(olan) === JSON.stringify(beklenen); if (!t) hata++; console.log((t ? 'tamam ' : 'BOZUK ') + ad + (t ? '' : ` → ${JSON.stringify(olan)}, beklenen ${JSON.stringify(beklenen)}`)); };
-const MOD = { bildirim, fetva, vahiy }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
+const MOD = { bildirim, fetva, vahiy, yarisma }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
 function cagir(yol, { method = 'GET', govde, ip = yeniIp(), h = {} } = {}) {
   const request = new Request('https://el-mihrab.com/api/' + yol, { method, body: govde === undefined ? undefined : typeof govde === 'string' ? govde : JSON.stringify(govde), headers: { ...(govde !== undefined ? { 'Content-Type': 'application/json' } : {}), 'CF-Connecting-IP': ip, ...h } });
   const f = MOD[yol.split(/[?/]/)[0]], ad = 'onRequest' + method[0] + method.slice(1).toLowerCase();
@@ -68,4 +69,37 @@ bak('sınır dolunca model çağrılmaz', aiSayisi, once);
 bak('sayaç yoksa model çağrılmaz', [(await fetva.onRequestPost({ request: new Request('https://x/api/fetva', { method: 'POST', body: '{"soru":"deneme"}', headers: { 'Content-Type': 'application/json' } }), env: { ...env, VAKIT_DB: undefined } })).status, aiSayisi], [503, once]);
 bak('IP açık yazılmaz', db_.prepare("SELECT COUNT(*) n FROM sayac WHERE k LIKE '%10.0.%'").get().n, 0);
 bak('vahiy geçersiz sayı', (await cagir('vahiy?s=1.5&from=1&to=2')).status, 400);
+/* yarışma: puanı sunucu yazar */
+{
+  const { generateKeyPairSync, createSign } = await import('node:crypto');
+  const { SINIR, YASAK } = yarisma, IL = readFileSync(new URL('../../yarisma.js', import.meta.url), 'utf8');
+  const cift = generateKeyPairSync('rsa', { modulusLength: 2048 }), sahte = generateKeyPairSync('rsa', { modulusLength: 2048 }), b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url');
+  const jeton = (uid, ek = {}, k = cift, bas = {}) => { const sn = Math.floor(Date.now() / 1000), g = b64({ alg: 'RS256', kid: 'a1', ...bas }) + '.' + b64({ aud: 'el-mihrab', iss: 'https://securetoken.google.com/el-mihrab', sub: uid, email: uid + '@x.com', email_verified: true, iat: sn - 5, exp: sn + 3000, ...ek }); return g + '.' + createSign('RSA-SHA256').update(g).sign(k.privateKey).toString('base64url'); };
+  const asil = globalThis.fetch; globalThis.fetch = async u => String(u).includes('/jwk/') ? new Response(JSON.stringify({ keys: [{ ...cift.publicKey.export({ format: 'jwk' }), kid: 'a1' }] })) : new Response('{}', { status: String(u).includes('yonetici%40') ? 200 : 403 });
+  const saat = Date.now; let kay = 0; Date.now = () => saat() + kay;
+  const T = o => ({ kur: 0, kit: 0, dil: 0, med: 0, iht: 0, kad: 0, gun: 0, ...o });
+  const at = async (uid, o, j) => { const r = await cagir('yarisma', { method: 'POST', govde: { jeton: j || jeton(uid), islem: 'kaydet', ad: 'Ad ' + uid, t: T(), ...o } }); return [r.status, await r.json()]; };
+  const liste = async s => (await cagir('yarisma?' + (s || ''))).json();
+  bak('yasak ad listesi aynı', IL.match(/var YASAK=(\[.*?\]);/)[1].replace(/'/g, '"'), JSON.stringify(YASAK));
+  bak('jetonsuz', (await at('u1', { jeton: '' })) [0], 401);
+  for (const [ad, j] of [['sahte imza', jeton('u1', {}, sahte)], ['alg none', jeton('u1', {}, cift, { alg: 'none' })], ['başka proje', jeton('u1', { aud: 'baska' })], ['süresi dolmuş', jeton('u1', { exp: 1000 })], ['doğrulanmamış e-posta', jeton('u1', { email_verified: false })], ['bilinmeyen anahtar', jeton('u1', {}, cift, { kid: 'constructor' })]]) bak('jeton ret: ' + ad, (await at('u1', { jeton: j }))[0], 401);
+  bak('ilk kayıtta milyon puan → bir günlük sınır', [(await at('u1', { t: T({ kur: 1e6, dil: 1e6, med: 1e6, kad: 1e6 }) }))[0], (await liste()).liste[0].puan], [200, 500]);
+  await at('u1', { t: T({ kur: 9e6, dil: 9e6, med: 9e6, kad: 9e6 }) }); bak('hemen ikinci istek puan getirmez', (await liste()).liste[0].puan, 500);
+  bak('bozuk sayı', [(await at('u2', { t: T({ kur: -5 }) }))[0], (await at('u2', { t: T({ kur: '9' }) }))[0], (await at('u2', { t: T({ kur: 1e9 }) }))[0]], [400, 400, 400]);
+  await at('u2', { t: T({ dil: 40, gun: 5 }) }); await at('u2', { t: T({ dil: 60, gun: 5 }) }); bak('dürüst puan aynen yazılır', (await liste('tur=dil&don=hafta')).liste.map(x => x.d), [200, 60]);
+  await at('u2', { t: T({ dil: 20, gun: 5 }) }); await at('u2', { t: T({ dil: 60, gun: 5 }) }); bak('düşüp çıkan toplam iki kez sayılmaz', (await liste('tur=dil')).liste[1].d, 60);
+  bak('aynı ad alınamaz', (await at('u3', { ad: 'ad U2' })), [409, { hata: 'ad-alinmis' }]);
+  bak('uygunsuz ad', [(await at('u3', { ad: 'Admin' }))[0], (await at('u3', { ad: '<b>x' }))[0], (await at('u3', { ad: 5 }))[0]], [400, 400, 400]);
+  const L = await liste(); bak('kimlik ve e-posta sızmaz', [Object.keys(L.liste[0]), JSON.stringify(L).includes('u1@')], [['kid', 'ad', 'puan', 'd'], false]);
+  const K1 = L.liste[0].kid, K2 = L.liste[1].kid; bak('kendi sırası', (await liste('kid=' + K2)).sira, 2);
+  const is = async (uid, o) => (await cagir('yarisma', { method: 'POST', govde: { jeton: jeton(uid), ...o } })).status;
+  bak('bildirme bir kez', [await is('u2', { islem: 'bildir', kid: K1 }), await is('u2', { islem: 'bildir', kid: K1 })], [200, 409]);
+  bak('yönetici olmayan silemez', [await is('u2', { islem: 'sil', kid: K1 }), await is('u2', { islem: 'engelle', kid: K1 })], [403, 403]);
+  kay = 9 * 864e5; await at('u1', { t: T({ kur: 1e7, kit: 1e7, dil: 1e7, med: 1e7, iht: 1e7, kad: 1e7 }) }); bak('9 gün sonra en çok 3 günlük hak', (await liste('don=hafta')).liste[0].d <= 1500, true);
+  bak('hafta değişince eski puan düşer', (await liste('don=hafta')).liste.length, 1);
+  bak('yönetici çıkarır, dönemez', [await is('yonetici', { islem: 'engelle', kid: K1 }), (await at('u1', {}))[0]], [200, 403]);
+  bak('ayrılınca silinir', [await is('u2', { islem: 'ayril' }), (await liste()).liste.length], [200, 0]);
+  bak('geçersiz sütun', (await cagir('yarisma?tur=uid')).status, 400);
+  Date.now = saat; globalThis.fetch = asil;
+}
 console.log(hata ? hata + ' test BOZUK' : 'bütün API testleri geçti'); process.exit(hata ? 1 : 0);

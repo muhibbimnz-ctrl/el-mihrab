@@ -332,7 +332,7 @@ function ciz(){var ic=$('#skIc');if(!KAT){return}basYaz();
  if(sek==='kitaplik'||sek==='isaret')return kitaplik(ic);
  var nq=norm(q),h='',BK_=KAT.kitaplar.filter(bolumde);
  if(sek==='kat'){var RL=RAFLAR.map(function(r){return[r,BK_.filter(function(k){return k.r.indexOf(r[0])>=0}).length]}).filter(function(x){return x[1]&&(!B||B.r.indexOf(x[0][0])>=0)&&(!nq||norm(x[0][1]+' '+RAF_AR[x[0][0]]).indexOf(nq)>=0)});
-  sayiYaz(RL.length);ic.innerHTML=RL.length?'<div class="sk-kat">'+RL.map(function(x){var r=x[0][0],_;return'<button type="button" data-r="'+r+'" style="--kr:'+(KAT_RENK[r]||KAT_RENK.kitap)+'">'+katIkon(r)+(RAF_AR[r]&&RAF_AR[r]!==x[0][1]?'<span class="sk-ar" lang="ar">'+esc(RAF_AR[r])+'</span>':'')+'<b>'+esc(x[0][1])+'</b><small>'+x[1].toLocaleString('tr-TR')+' kitap</small></button>'}).join('')+'</div>'+(!B&&!nq?'<a class="sk-en" href="sesli.html?bolum=ingilizce" dir="ltr"><b>English audiobooks</b><span>İngilizce sesli kitaplar ayrı bölümde ›</span></a>':''):'<div class="sk-bos">Bu aramaya uyan kategori yok.</div>';
+  sayiYaz(RL.length);ic.innerHTML=RL.length?'<div class="sk-kat">'+RL.map(function(x){var r=x[0][0],_;return'<button type="button" data-r="'+r+'" style="--kr:'+(KAT_RENK[r]||KAT_RENK.kitap)+'"><span class="sk-kem">'+katIkon(r)+'</span><span class="sk-kad"><b>'+esc(x[0][1])+'</b><small>'+x[1].toLocaleString('tr-TR')+' kitap</small></span>'+(RAF_AR[r]&&RAF_AR[r]!==x[0][1]?'<span class="sk-ar" lang="ar">'+esc(RAF_AR[r])+'</span>':'<span></span>')+'<i class="sk-ok" aria-hidden="true"></i></button>'}).join('')+'</div>'+(!B&&!nq?'<a class="sk-en" href="sesli.html?bolum=ingilizce" dir="ltr"><b>English audiobooks</b><span>İngilizce sesli kitaplar ayrı bölümde ›</span></a>':''):'<div class="sk-bos">Bu aramaya uyan kategori yok.</div>';
   $$('[data-r]',ic).forEach(function(d){d.onclick=function(){raf=d.dataset.r;mul='';oku='';sekGec('kitap');rafY=katAc(function(){rafY=null;raf='';sekGec('kat')})}});return}
  if(sek==='mul'||sek==='oku'){var M={};BK_.forEach(function(k){(sek==='mul'?[muellif(k)]:okuyucular(k)).forEach(function(a){if(a&&a!=='—')M[a]=(M[a]||0)+1})});
   var A_=Object.keys(M).filter(function(a){return!nq||eslesir(ararMetin({t:'',y:[a],d:'',r:[]}),nq)}).sort(function(a,b){return(M[b]-M[a])||a.localeCompare(b,'ar')});sayiYaz(A_.length);
@@ -478,3 +478,8 @@ yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.i
  try{if(son)cal_(son[0],son[1].p,son[1].t,false)}catch(e){}
  ciz();slvBit()});
 })();
+
+/* Sabit logo şeridi: büyük başlık yukarı kayınca görünür (kalp ve geri düğmeleri başlıktakilerle aynı işi yapar) */
+(function(){var h=document.querySelector('.sk-hd'),y=document.getElementById('skYap');if(!h||!y||!window.IntersectionObserver)return;
+ y.querySelector('.kalp').onclick=function(){document.getElementById('skKut').click()};
+ new IntersectionObserver(function(e){var v=e[e.length-1].isIntersecting;y.classList.toggle('on',!v);y.inert=v},{rootMargin:'-54px 0px 0px 0px'}).observe(h)})();

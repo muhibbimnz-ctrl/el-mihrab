@@ -38,6 +38,7 @@ h1{font-size:26px;line-height:1.25;margin:6px 0 8px}
 .not{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;color:var(--soluk);font-size:14.5px;margin-top:18px}
 .kurulu{display:none}
 html.kurulu-mu .kurulu{display:block}html.kurulu-mu .kurma{display:none}
+.bolum{margin:26px 0 0;text-align:left}.bolum h2{font-size:19px;margin:0 0 4px}.bolum>p{margin:0 0 12px;color:var(--soluk);font-size:15px}.bolum ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:9px}.bolum a{display:flex;align-items:center;gap:10px;min-height:58px;padding:8px 11px;border:1px solid var(--cizgi);border-radius:15px;background:var(--kart);color:inherit;text-decoration:none;font-weight:600;font-size:15.5px;line-height:1.2}.bolum img{width:40px;height:40px;border-radius:10px;flex:none}
 </style>
 </head>
 <body>
@@ -53,6 +54,7 @@ html.kurulu-mu .kurulu{display:block}html.kurulu-mu .kurma{display:none}
   </div>
   <div class="kurulu"><p>el-Mihrâb bu cihazda uygulama olarak açık ✓</p><a class="btn ana" href="./">Ana sayfaya git</a></div>
   <div class="not"><span>✓ Mağaza gerekmez</span><span>✓ Birkaç saniyede kurulur</span><span>✓ İnternetsiz de açılır</span></div>
+  <section class="bolum" id="bolumler"><h2>Yalnız bir bölümü ekle</h2><p>Seçtiğin bölüm kendi simgesiyle ana ekranına gelir ve doğrudan açılır.</p><ul><li><a href="medrese.html?ekle=1"><img src="img/ks/medrese-96.png" width="40" height="40" alt="">Medrese</a></li><li><a href="kadem.html?ekle=1"><img src="img/ks/kadem-96.png" width="40" height="40" alt="">Kadem</a></li><li><a href="diller.html?ekle=1"><img src="img/ks/diller-96.png" width="40" height="40" alt="">Diller</a></li><li><a href="ihtisas.html?ekle=1"><img src="img/ks/ihtisas-96.png" width="40" height="40" alt="">İhtisas</a></li><li><a href="sesli.html?ekle=1"><img src="img/ks/sesli-96.png" width="40" height="40" alt="">Sesli Kitaplık</a></li><li><a href="sozluk.html?ekle=1"><img src="img/ks/sozluk-96.png" width="40" height="40" alt="">Sözlük</a></li><li><a href="zikir.html?ekle=1"><img src="img/ks/zikir-96.png" width="40" height="40" alt="">Zikir ve Dua</a></li><li><a href="cocuk.html?ekle=1"><img src="img/ks/cocuk-96.png" width="40" height="40" alt="">Çocuk Köşesi</a></li></ul></section>
 </main>
 <script>
 try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)document.documentElement.classList.add('kurulu-mu')}catch(e){}

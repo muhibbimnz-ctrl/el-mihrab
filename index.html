@@ -684,7 +684,7 @@ html.web #home #hKadem b,
 html.web #home #hDiller b{font-size:22px!important}
 @media (min-aspect-ratio:1/1){html.web #home .hmgrid{grid-template-columns:repeat(4,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important}html.web #home .hmgrid .tile svg{width:64px!important;height:52px!important}html.web #home .hmgrid .tile b{font-size:20px!important}html.web #home .hm-sub{font-size:13.5px!important}}
 }
-</style><link rel="stylesheet" href="mihrab-ui.css?v=13"><script src="mihrab-ui.js?v=9"></script>
+</style><link rel="stylesheet" href="mihrab-ui.css?v=14"><script src="mihrab-ui.js?v=10"></script>
 <link rel="stylesheet" href="genis.css?v=1"></head>
 <body>
 <header class="top">
@@ -823,6 +823,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
    '<h5>Diğer</h5>'+
    '<button class="aa-l" type="button" data-g="oku"><span>Okuma ayarları<small>Kur’an hattı, yazı boyutu, meâller, kâri, dil</small></span>›</button>'+
    '<a class="aa-l" href="yarisma.html" style="text-decoration:none"><span>Yarışma<small>Kur’an, kitap, dil, Medrese, İhtisas ve Kadem sıralamaları</small></span>›</a>'+
+   '<a class="aa-l" href="indir.html#bolumler" style="text-decoration:none"><span>Bölümleri ana ekrana ekle<small>Medrese, Kadem, Diller, Sesli Kitaplık… kendi simgesiyle açılsın</small></span>›</a>'+
    '<button class="aa-l" type="button" data-g="hak"><span>Hakkında<small>Dirâsetlerin kaynakları, bağış, iletişim</small></span>›</button>'+
    (window.Hesap&&Hesap.hazir&&Hesap.hazir()?'<button class="aa-l" type="button" data-g="hes"><span>Hesabım<small>'+(Hesap.kullanici()?esc(Hesap.kullanici().email||''):'Google ile giriş yap, ilerlemen kaybolmasın')+'</small></span>›</button>':'')+
    '<h5>Gizlilik</h5>'+
@@ -2235,5 +2236,5 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
  EK.forEach(function(i){if($i(i))g.observe($i(i),{attributes:true,attributeFilter:['class']})});
  [].forEach.call(document.querySelectorAll('.ov,#okPan'),function(e){g.observe(e,{attributes:true,attributeFilter:['class']})});
  g.observe(document.body,{childList:true});
-}catch(e){if(window.console)console.warn('geri',e)}})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=11" defer></script><script src="yarisma.js?v=6" defer></script><script src="nasil.js?v=3"></script><script>try{if(window.Nasil&&!Nasil.gorulduMu('app')){if(localStorage.getItem('mihrab.tanitim'))Nasil.gorulduYap('app');else Nasil.bosta(function(){if(!Nasil.gorulduMu('app'))Nasil.ac('app')})}}catch(e){}</script><script src="kisayol.js?v=4" data-b="namaz" data-tarayici="0" data-kosul="mihrabNamazAcik" defer></script><script src="kisayol.js?v=4" data-b="diraset" data-tarayici="0" data-kosul="mihrabDiraseAcik" defer></script><script>window.mihrabNamazAcik=function(){var e=document.getElementById('namaz');return !!e&&!e.classList.contains('hide')};window.mihrabDiraseAcik=function(){try{return sessionStorage.getItem('mihrab.scr')==='study'&&['home','namaz','okuma','ezber','vakit'].every(function(i){var e=document.getElementById(i);return !e||e.classList.contains('hide')})}catch(e){return false}}</script></body>
+}catch(e){if(window.console)console.warn('geri',e)}})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="yarisma.js?v=7" defer></script><script src="nasil.js?v=3"></script><script>try{if(window.Nasil&&!Nasil.gorulduMu('app')){if(localStorage.getItem('mihrab.tanitim'))Nasil.gorulduYap('app');else Nasil.bosta(function(){if(!Nasil.gorulduMu('app'))Nasil.ac('app')})}}catch(e){}</script><script src="kisayol.js?v=5" data-b="namaz" data-tarayici="0" data-kosul="mihrabNamazAcik" defer></script><script src="kisayol.js?v=5" data-b="diraset" data-tarayici="0" data-kosul="mihrabDiraseAcik" defer></script><script>window.mihrabNamazAcik=function(){var e=document.getElementById('namaz');return !!e&&!e.classList.contains('hide')};window.mihrabDiraseAcik=function(){try{return sessionStorage.getItem('mihrab.scr')==='study'&&['home','namaz','okuma','ezber','vakit'].every(function(i){var e=document.getElementById(i);return !e||e.classList.contains('hide')})}catch(e){return false}}</script></body>
 </html>
