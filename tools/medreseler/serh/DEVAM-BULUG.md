@@ -2,7 +2,7 @@
 Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Züheyrî numarası). Nüsha farkları: `../kaynak/bulug-nusha.txt`. Yaklaşık 390 ünite.
 
 ## Nerede kalındı (25 Aralık 2026)
-**46 ünite, 1–177. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitler babı). **Sıradaki: كتاب الصلاة · باب الأذان, 178. hadis**; `bulug1.txt`’nin sonuna eklenir (şerh `bt 2/251`’den başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
+**52 ünite, 1–203b. hadis bitti** (`bulug0.txt`: Tahâret; `bulug1.txt`: vakitler ve ezan babları). **Sıradaki: كتاب الصلاة · باب شروط الصلاة, 204. hadis**; `bulug1.txt`’nin sonuna eklenir (şerh `bt 2/306`’dan sonra başlar). Bu üniteler yazarken denetlendi; baştan sona **ikinci okuma henüz yapılmadı**, kitap bitince yapılacak. Kitap yayında değil.
 
 ## Çalışma usulü (yeni sohbet buradan başlar)
 1. `git checkout bulug`. Oku: `KOMUT.md`, `KOMUT-AKAID-FIKIH.md`, bu dosya, üslup için `bulug0.txt`’nin 2. ve 6. ünitesi.
@@ -29,6 +29,12 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 - Mâlikîlerde yerin güneşle temizlenmesi: kendi kitabından henüz okunmadı, Mağribî’den nakledildi (ünite 6).
 
 ## Hocanın bakması gereken yerler
+- 203b. hadis: müellif “dörtler” der, hadis Buhârî’dedir (uygulamadaki no 614). Şerhte bildirildi.
+- 181. hadis: müellif “Müslim istisnayı zikretmedi” der; elimizdeki Müslim metninde (no 838) istisna Eyyûb’un sözü olarak geçer. Şerhte bildirildi.
+- 187. hadis: el-Hidâye (1/143) Câbir’den “bir ezan, **bir** kamet” nakleder; Müslim’deki Câbir metninde kamet **ikidir**. Şerhte bildirildi.
+- 191. hadis: hadis imamları merfû oluşunu hata sayar, Mağribî (2/280) yollarının birbirini kuvvetlendirdiğini söyler; ikisi de yazıldı.
+- 198. hadis: Mağribî (2/297) Ebû Hanîfe’ye “cünübün ezanı sahih değildir” der; el-Hidâye (1/44) mekruh sayar, iadesini güzel görür. Kendi kitabından yazıldı.
+- 178. hadis: İbn Rüşd (1/114) Şâfiî’nin “namaz uykudan hayırlıdır” demediğini nakleder; Mugni’l-muhtâc (1/322) sünnet sayar. Kendi kitabından yazıldı.
 - 163. hadis: metinde «حتى تطلع الشمس»; elimizdeki Buhârî metninde «حتى ترتفع الشمس». Şerhte bildirildi.
 - 164–165. hadisler: “ikinci hüküm” sözünü Mağribî (2/231) üç vakitteki namaz yasağı diye açıklar; Ebû Hüreyre hadisi ise yalnız öğle tepe vaktini anar (İbn Rüşd 1/110). Tercüme sözün aslına bırakıldı.
 - 164. hadis: Mâlik’in tepe vaktindeki görüşü: İbn Rüşd (1/109) “câiz”, el-Mugnî (2/91) “bildiğimde mekruh görürüm” diye nakleder. Şerhte İbn Rüşd’ünki yazıldı; Mâlikî kitabından bakılmalı.
@@ -81,7 +87,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 | Kitap / bab | Hadis | Adet | Tahmini ünite | Durum |
 |---|---|---|---|---|
 | كتاب الصلاة · باب المواقيت | 151–177 | 27 | 6 | yazıldı |
-| كتاب الصلاة · باب الأذان | 178–203b | 26 | 6 | |
+| كتاب الصلاة · باب الأذان | 178–203b | 26 | 6 | yazıldı |
 | كتاب الصلاة · باب شروط الصلاة | 204–225 | 23 | 6 | |
 | كتاب الصلاة · باب سترة المصلي | 226–235 | 10 | 3 | |
 | كتاب الصلاة · باب الحث على الخشوع في الصلاة | 236–248 | 13 | 3 | |
