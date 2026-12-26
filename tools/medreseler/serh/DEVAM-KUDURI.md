@@ -22,8 +22,12 @@ PDF: `python3 tools/medreseler/pdf_serh.py kuduri "Muhtasarü’l-Kudûrî" "م�
 | Vakitler, ezan, şartlar | 23–30 | evet | yazarken yapıldı | hayır |
 | Sıfatü's-salât, cemaat, hades | 31–45 | evet | yazarken yapıldı | hayır |
 | Kazâ, mekruh vakitler, nâfile, sehiv, hasta, tilâvet | 46–57 | evet | yazarken yapıldı | hayır |
+| Yolcu, cuma, bayram, küsûf, istiskā, terâvih, havf, cenaze, şehîd, Kâbe | 58–73 | evet | yazarken yapıldı | hayır |
+| Zekât, öşür, fitre | 74–84 | evet | yazarken yapıldı | hayır |
+| Oruç, itikâf | 85–92 | evet | yazarken yapıldı | hayır |
+| Hac (bütünü) | 93–115 | evet | yazarken yapıldı | hayır |
 
-**Tilâvet secdesinin sonuna gelindi.** Sıradaki: yolcu namazı (Lübâb 1/105'ten, Cevhere 1/84, Hidâye 1/80, Tashîh s. 182), sonra cuma, bayram, küsûf, istiskā, terâvih, havf, cenaze, şehîd, Kâbe'de namaz. Tashîh'in alınmayan sayfaları `shamela_open_many` ile alınır (sayfa numarası − 15 = Şâmile sayfası). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+**Hac kitabının sonuna gelindi (Lübâb 1/227).** Sıradaki: Kitâbü'l-Büyû' (Lübâb 2/3'ten, Tashîh s. 219). Tashîh'in alınmayan sayfaları `shamela_open_many` ile alınır (sayfa numarası − 15 = Şâmile sayfası). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
 
