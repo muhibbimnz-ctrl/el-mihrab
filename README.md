@@ -6,8 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Fusûl-i Ekberî (26 Aralık 2026, sw v1166)
-- 51 ünite, 506 dipnot, PDF (372 sayfa); Farsça metin, rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Müellif kaydı düzeltildi: Ali el-Ekber el-Hüseynî el-İlâhâbâdî, ö. 1090/1679 (Nüzhetü'l-havâtır, 5/590). Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-FUSULEKB.md`. `medreseler-veri.js?v=40`, `medreseler.js?v=43`.
+## Fusûl-i Ekberî (26 Aralık 2026, sw v1167)
+- 51 ünite, 506 dipnot, PDF (372 sayfa); Farsça metin, rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Müellif kaydı düzeltildi: Ali el-Ekber el-Hüseynî el-İlâhâbâdî, ö. 1090/1679 (Nüzhetü'l-havâtır, 5/590). Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-FUSULEKB.md`. `medreseler-veri.js?v=41`, `medreseler.js?v=43`.
+- Yayın geçişi sırasında yeni `?v=` adresi istenirse Cloudflare eski dosyayı o adrese kaydedebilir (v=40'ta oldu). Canlı kontrolde önce rastgele sorguyla (`?x=`) bakılır; adres eskiyi veriyorsa numara bir daha artırılır.
 - Beş kitap (`lamiye`, `safsalat`, `samediyye`, `mutem`, `fusulekb`) yayındadır; `claude/sira-*` dallarında bekleyen iş yoktur.
 
 ## Mütemmimetü'l-Âcurrûmiyye (26 Aralık 2026, sw v1165)
