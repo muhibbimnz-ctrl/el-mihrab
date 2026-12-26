@@ -1,7 +1,7 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–125. ünite yazıldı (hata 0, 1519 dipnot, 547 soru). Meânî fenni terim cetveliyle bitti (125). Kalan metin 35.809 kelime.
-**Sıradaki:** 126. ünite, beyân fenni: `قدمه على البديع` (Desûkî 3. cilt başı). 2. cilt sonuna kadar okundu.
+**Durum:** 1–151. ünite yazıldı (hata 0, 1779 dipnot, 653 soru). Meânî fenni terim cetveliyle bitti (125); beyânın teşbih bahsi bitti (151). Kalan metin 27.311 kelime.
+**Sıradaki:** 152. ünite, hakikat ve mecaz: `هذا هو المقصد الثاني` (Desûkî 3/232). 3/247'ye kadar okundu.
 **Uzun öbekler:** `python3 tools/medreseler/kaynak/meani-arac/olc.py 1` listeler; bölme mizanpaj aşamasında, PDF’te gerçekten taşanlara yapılır.
 **92 sonrası yenilikler:** `meani-ayet.txt` (`s:a | metindeki ibare`, metin sırasıyla; meani-metin.py harekeli âyetle değiştirir). Harekeli Telhîs (`meani-telhis.txt`) hâl bahsinde “دون الحصول لكونه منفيا”ya kadar hazır; Kur’an kelimeleri ve beyitler oraya yazılmaz. Her öbekte en az bir `k:` bulunur. `p:` satırında harekesiz yazılır, ة→ه, ى→ي; ؤ ve ئ kalır. `or:` satırında ة kalır. Sayfa okumak: `python3 /tmp/yaz.py 2 513-526` → /tmp/d1.txt, Read aracıyla açılır.
 **Yapılmayanlar:** hiçbir ünitenin ikinci (yalnız Türkçe) okuması; 58–91’in PDF’i, uzun öbek ve doluluk ölçümü; PDF sayfalarından 1–29’un bir kısmına ve 39–91’e bakılması; telefon ekranında yalnız 8, 11, 32, 34, 36–38’e bakıldı; `--fark`, `dene.py`, `kontrol.py`; mukaddime; `meani-notlar.txt`’de 58 ve sonrasının nüsha farkları; el-Mutavvel ile Şürûhu’t-Telhîs’in dahili tarayıcıda aranması (Şâmile ad aramasında çıkmadı).
