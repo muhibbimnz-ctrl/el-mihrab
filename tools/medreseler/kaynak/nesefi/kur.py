@@ -37,7 +37,7 @@ def say(s):
     return SY[s]
 def metin(s):
     M={};c=None
-    for l in open(f'{D}metin/{s:03d}.txt',encoding='utf8'):
+    for l in (l for f in sorted(glob.glob(f'{D}metin/{s:03d}*.txt')) if 'fark' not in f for l in open(f,encoding='utf8')):
         l=l.strip()
         if not l:continue
         m=re.match(r'@(\d+):(\d+)(?:-(\d+))?$',l)
@@ -55,7 +55,10 @@ def lafiz(s,n,m,L,yer):
             if not x:continue
             if j%2==0:P.append(['m',x]);continue
             if x=='آمين':P.append(['k',x]);continue
-            K=[w for w in (MK.isk(z) for z in x.replace('*',' ').split()) if w];p=MK.bul(W,i,K,200);p=p if p>=0 else MK.bul(W,0,K,999)
+            K0=[MK.isk(z) for z in x.replace('*',' ').split() if MK.isk(z) or re.search('[\u0621-\u064a]',z)];K1=[w for w in K0 if w];p=-1
+            for K,b,n_ in((K0,i,200),(K1,i,200),(K0,0,999),(K1,0,999)):
+                p=MK.bul(W,b,K,n_) if K else -1
+                if p>=0:break
             if p<0:HATA.append(f'{yer} LAFIZ MUSHAFTA YOK {x}');P.append(['k',x]);continue
             i=p+len(K);P.append(['k',' '.join(w[1] for w in W[p:i])])
         R.append(P)

@@ -12,7 +12,7 @@ def indir():
 HR='[\u0610-\u061a\u064b-\u065f\u0670\u0640\u06d6-\u06ed\u08d3-\u08ff]'
 def isk(t):
     """iskelet: hareke, elif, hemze ve yazım farkı atılır; mushaf hattı ile imlâ hattı buluşur"""
-    t=re.sub(HR,'',t);t=re.sub('[أإآٱاءىيئؤوﻻ]','',t).replace('ة','ت');return re.sub('[^\u0621-\u064a]','',t)
+    t=re.sub(HR,'',t).replace('الليل','اليل');t=re.sub('[أإآٱاءىيئؤوﻻ]','',t).replace('ة','ت');return re.sub('[^\u0621-\u064a]','',t)
 def nz(t):
     t=re.sub(HR,'',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه').replace('ؤ','و').replace('ئ','ي').replace('ء','');return re.findall('[\u0621-\u064a]+',t)
 def ham(k):
@@ -95,7 +95,7 @@ def kur(s):
                 if P and P[-1][0]=='m':P[-1]=('m',P[-1][1]+' '+x)
                 else:P.append(('m',x))
                 continue
-            L=[isk(w) for w in x.replace('*',' ').split()];L=[w for w in L if w];p=-1
+            L=[isk(w) for w in x.replace('*',' ').split() if isk(w) or re.search('[\u0621-\u064a]{2}',w)];p=-1
             sonra=T[j+1].strip() if j+1<len(T) else '';once=T[j-1].strip() if j else ''
             kay=re.match(r'[\[(]',sonra) or re.search(r'(قوله|كقوله|لقوله|بقوله|وقوله|تعالى|تعالى:|قوله:|قال:|يقال|قرأ|أو|على)\s*:?$',once)
             if L:

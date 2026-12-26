@@ -1,9 +1,9 @@
-"""oku.py SSS a b : metin satırları (dosya satır no ile) ve ilgili nüsha farkları"""
+"""oku.py <sûre veya sûre-parça, ör. 3 / 3-96> a b : metin satırları (dosya satır no ile) ve ilgili nüsha farkları"""
 import sys,re,importlib.util
-s,a,b=map(int,sys.argv[1:4]);D='tools/medreseler/kaynak/nesefi/metin/'
+s,_,ek=sys.argv[1].partition("-");s=int(s);a,b=map(int,sys.argv[2:4]);MF=f"{s:03d}"+(f"-{int(ek):03d}" if ek else "");D='tools/medreseler/kaynak/nesefi/metin/'
 sp=importlib.util.spec_from_file_location('MK','tools/medreseler/kaynak/nesefi/metin-kur.py');MK=importlib.util.module_from_spec(sp);sp.loader.exec_module(MK)
 c=None;T=[];n=0
-for i,l in enumerate(open(f'{D}{s:03d}.txt',encoding='utf8'),1):
+for i,l in enumerate(open(f'{D}{MF}.txt',encoding='utf8'),1):
     l=l.strip();m=re.match(r'@\d+:(\d+)(?:-(\d+))?$',l)
     if m:c=(int(m[1]),int(m[2] or m[1]))
     if c and c[0]>=a and c[0]<=b:

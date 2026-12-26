@@ -1,6 +1,6 @@
 """metin yaması: yama.py SSS < json-benzeri satırlar.  'n§eski§yeni' (\\n satır böler) · 'n§=§yeni satır' · 'n§-' siler · 'n§<' önceki satıra ekler"""
 import sys
-s=int(sys.argv[1]);f=f'tools/medreseler/kaynak/nesefi/metin/{s:03d}.txt';L=open(f,encoding='utf8').read().split('\n');H=0
+s,_,ek=sys.argv[1].partition('-');f=f'tools/medreseler/kaynak/nesefi/metin/{int(s):03d}'+(f'-{int(ek):03d}' if ek else '')+'.txt';L=open(f,encoding='utf8').read().split('\n');H=0
 for r in sys.stdin.read().split('\n'):
     if not r.strip():continue
     p=r.split('§');n=int(p[0])-1
