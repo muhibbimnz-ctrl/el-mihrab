@@ -21,7 +21,7 @@ Mukaddime ve 46 ünite yazıldı: 317 beyit, 610 dipnot, 55 âyet, 106 hadis, 18
 - Dipnotların çoğu Meyyâre'dendir (dur). İkinci kaynak (semr, savi) fıkıh ünitelerinin hepsinde değil, yirmi kadar yerde vardır. Desûkî, İbn Cüzey, Nesefî ve Senûsî'nin Mukaddimât şerhi indirildi, fakat bunlara atıf yapılmadı.
 - `muhtasar` ve `umm` tarama metnidir. Muhtasarın sayfa numarası bir iki sayfa oynayabilir.
 - `data/medreseler/metin/mursid.json` daha önce Meyyâre'nin harekesiz şerh metnini taşıyordu; `serh.py` onun üzerine bu kitabın metnini yazdı. Eski içerik git geçmişindedir. `mursid-1`, `mursid-2` kayıt sırasında silindi.
-- Yayında: 26 Aralık 2026, sw v1158. İkinci okuma yapıldı; kelime listesi (ل) kaldırıldı, terimler tercümede parantezle açıklandı, imlâ kitabın kendi içinde birleştirildi (rekât, selâm, mânâ).
+- Yayında: 26 Aralık 2026, sw v1159. İkinci okuma yapıldı; kelime listesi (ل) kaldırıldı, terimler tercümede parantezle açıklandı, imlâ kitabın kendi içinde birleştirildi (rekât, selâm, mânâ).
 
 ## Ulaşılamayan ve kullanılmayan kaynaklar
 - Nüshaların sayfa görüntüleri açılamadı (archive.org'un indirme yolu bu ortamda kapalı); karşılaştırma tarama metinleriyle yapıldı. habous.gov.ma da açılmadı.
