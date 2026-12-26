@@ -1,6 +1,6 @@
 # el-Fevâidü's-Samediyye: devam notu
 
-Dal: `claude/sira-samediyye`. Komut: `KOMUT-RUMUZLU.md`. **Yazım bitti; kayda alınmadı, `main`'e konmadı.** Kalan iş ana oturumundur: kayıt, KELSIZ, PDF, ekran denemesi, yayın.
+Dal: `claude/sira-samediyye`. Komut: `KOMUT-RUMUZLU.md`. **Yazım bitti, kitap yayında (v1164; dipnot düzeltmesi v1165).**
 
 ## Durum
 Mukaddime (00) ve 55 ünite yazıldı; metin tamdır, `samediyye-ham.txt`'te işlenmemiş yer kalmadı.

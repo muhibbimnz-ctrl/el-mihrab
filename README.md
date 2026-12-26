@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Mütemmimetü'l-Âcurrûmiyye (26 Aralık 2026, sw v1165)
+- 72 ünite, 609 dipnot, PDF (600 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-MUTEM.md`. `medreseler-veri.js?v=39`, `medreseler.js?v=42`.
+- es-Samediyye ve Mütemmime'nin dipnot ve başlıklarındaki Latin harfli Arapça kelimeler Arap harfine çevrildi; Samediyye PDF'i yenilendi (`PDFS`).
+
 ## es-Samediyye (26 Aralık 2026, sw v1164)
 - 55 ünite, 836 dipnot, PDF (483 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-SAMEDIYYE.md`. `medreseler-veri.js?v=38`, `medreseler.js?v=41`.
 - Kitap dallarına her push Cloudflare'da ayrı derleme açar ve `main` yayınını bekletir. Ara kayıt az gönderilir, commit mesajı `[CF-Pages-Skip] ` ile başlar.
