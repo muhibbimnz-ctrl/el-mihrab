@@ -28,6 +28,7 @@ for n,l in enumerate(open(K+'-duzelt.txt',encoding='utf8'),1):
     if c!=1:print('DÜZELTME',n,'yer sayısı',c,a[:60])
     t=t.replace(a,b,1)
 t=re.sub(r'"\s*([^"\n]{1,90}?)\s*"',r'«\1»',t)   # Hindâvî'nin düz tırnağı
+t=re.sub(r'(?<=[\u0621-\u0652])«',' «',t)
 if os.path.exists(K+'-telhis.txt'):
     H=[w for l in open(K+'-telhis.txt',encoding='utf8') if l.strip() and l[0]!='#' for w in l.split()];HN=[nz(w) for w in H];H=[w for w,n in zip(H,HN) if n];HN=[n for n in HN if n]
     T=re.split(r'(\s+|[(){}~])',t);ic=0;Y=[]

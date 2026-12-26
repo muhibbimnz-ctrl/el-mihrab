@@ -1,6 +1,6 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1. ve 2. ünite yazıldı, derlendi, ekranı ve PDF'i görüldü. Metnin 82.200 kelimesinden yaklaşık 750'si işlendi. Sıradaki yer: `(أما بعد) هو من الظروف المبنية` (Desûkî 1/91). Ünitelerin ikinci okuması henüz yapılmadı.
+**Durum:** 1–4. ünite (Teftâzânî'nin mukaddimesi ve Telhîs'in hutbesi) yazıldı, derlendi, ekranı ve PDF'i görüldü. Metnin 82.200 kelimesinden yaklaşık 1.400'ü işlendi. Sıradaki yer: `(مقدمة) رتب المختصر` (Desûkî 1/124). Ünitelerin ikinci okuması henüz yapılmadı.
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
 ## Kaynakları kurma (her yeni oturumda)
@@ -13,7 +13,7 @@ Desûkî böylece Şâmile'yi sayfa sayfa açmadan okunur: `KAY=… python3 tool
 
 ## Biçim (KOMUT-RUMUZLU.md'ye ek)
 - Metinde ( ) Telhîs, dışı Teftâzânî; `{sadr ~ acz}` beyit. Tercümede `{…}` Telhîs'in karşılığı; beytin tercümesi ayrı `t:` satırında “… / …”.
-- Öbek 35–80 kelime: PDF'te Arapça ile tercüme aynı sayfada durur (`.cift`).
+- Öbek 35–75 kelime, tercümesi 90 kelimeyi geçmesin (geçerse PDF'te taşar): PDF'te Arapça ile tercüme aynı sayfada durur (`.cift`).
 - Tahlil tablosu: Söz | Sanat | Sebep. Mukaddime (`00.txt`) şimdilik yalnız rumuzlar; kitap bitince yazılır, kullanılan her kaynağın rumuzu oraya eklenir.
 - Latin harfli okunuş yok; dipnot açıklamasında da Arapça kelime Arap harfiyle.
 - `meani-ham.txt`'de 80 kadar `%~%` (satır içi beyit) kaldı; yeri gelince `duzelt` ile beyte çevrilir.
