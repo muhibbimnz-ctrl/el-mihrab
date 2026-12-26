@@ -18,13 +18,15 @@ Dal: `claude/1sinif-mursid` (yalnız bu dala gönderilir). Komut: `KOMUT-RUMUZLU
 Mukaddime ve 46 ünite yazıldı: 317 beyit, 610 dipnot, 55 âyet, 106 hadis, 186 soru. `serh-kur.py mursid` hata 0; `serh.py mursid --fark` fark 0. Tercüme Arapça metinle karşılaştırıldı, Türkçesi baştan okundu; ikisi de yapay zekâ okumasıdır, bir hoca görmedi.
 
 ## Bilinmesi gerekenler
-- Dipnotların çoğu Meyyâre'dendir (dur). İkinci kaynak (semr, savi) fıkıh ünitelerinin hepsinde değil, yirmi kadar yerde vardır. Desûkî, İbn Cüzey ve Senûsî şerhi tarandı, atıf yapılmadı.
+- Dipnotların çoğu Meyyâre'dendir (dur). İkinci kaynak (semr, savi) fıkıh ünitelerinin hepsinde değil, yirmi kadar yerde vardır. Desûkî, İbn Cüzey, Nesefî ve Senûsî'nin Mukaddimât şerhi indirildi, fakat bunlara atıf yapılmadı.
 - `muhtasar` ve `umm` tarama metnidir. Muhtasarın sayfa numarası bir iki sayfa oynayabilir.
 - `data/medreseler/metin/mursid.json` daha önce Meyyâre'nin harekesiz şerh metnini taşıyordu; `serh.py` onun üzerine bu kitabın metnini yazdı. Eski içerik git geçmişindedir. Kayıt sırasında `mursid-1`, `mursid-2` dosyalarının durumuna da bakılmalıdır.
 - Kayıt (`medreseler-veri.js`), PDF ve yayın yapılmadı.
 
-## Bulunamayan kaynaklar
-İbn Hamdûn hâşiyesi, İbnü'l-Hâcc ve Muhtâr eş-Şinkītî şerhi açılamadı (archive.org indirmesi ve bazı siteler bu ortamda kapalıydı). Tasavvufta Gazzâlî'nin sözleri Meyyâre'nin naklinden alındı.
+## Ulaşılamayan ve kullanılmayan kaynaklar
+- Nüshaların sayfa görüntüleri açılamadı (archive.org'un indirme yolu bu ortamda kapalı); karşılaştırma tarama metinleriyle yapıldı. habous.gov.ma da açılmadı.
+- Meyyâre dışında ikinci bir Mürşid şerhi kullanılmadı. Amrâvî'nin el-Mübîn'inden yalnız metin nüshası olarak yararlanıldı.
+- Gazzâlî'nin sözleri İhyâ'dan değil, Meyyâre'nin naklinden alındı.
 
 ## Hocaya sorulacaklar
 1. Beyit 268: Meyyâre baskısının metninde “الصبح”, öbür nüshalarda ve kendi şerhinde “الظهر”. Öğle alındı.
