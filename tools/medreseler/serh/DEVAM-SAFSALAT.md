@@ -13,8 +13,10 @@ Metin: `kaynak/safsalat.txt` (harekeli, 2065 kelime). Nüsha farkları, kaynak a
 | Metin | tamam (fark 0) |
 | Üniteler | 24 / 24 |
 | Mukaddime (00.txt) | tamam |
-| Arapça–tercüme okuması | DURUM1 |
-| Türkçe okuma | DURUM2 |
+| Arapça–tercüme okuması | tamam |
+| Türkçe okuma | tamam |
+
+PDF komutu: `python3 tools/medreseler/pdf_serh.py safsalat "Sefînetü’s-salât" "سفينة الصلاة" "Abdullah b. Ömer el-Hadramî"`
 
 Kayıt (KELSIZ dahil), PDF, ekran denemesi ve yayın yapılmadı; ana oturum yapacak. Kaynak metinleri depoda değildir.
 Düzeltme önerisi: `medreseler-veri.js`te pesantren listesinde safsalat ikinci sınıfta; Lirboyo'nun sayfasında dördüncü sınıftadır.
