@@ -1,6 +1,6 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–13. ünite (mukaddime: fesâhat ve belâgat) yazıldı, derlendi (hata 0), ekranı ve PDF'i görüldü. Metnin 82.200 kelimesinden 4.700'ü işlendi. Sıradaki yer: `(الفن الأول: علم المعاني)` (Desûkî 1/279). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
+**Durum:** 1–29. ünite (mukaddime, isnâd-ı haberî, müsnedün ileyhin hazfi, zikri, zamir ve alemle ta‘rîfi) yazıldı, derlendi (hata 0), PDF görüntülerine bakıldı (380 sayfa). Metnin 82.200 kelimesinden 10.500'ü işlendi. Sıradaki yer: `(وبالموصولية)` (Desûkî 1/514; 520. sayfaya kadar okundu). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
 ## Kaynakları kurma (her yeni oturumda)
@@ -21,6 +21,9 @@ Desûkî böylece Şâmile'yi sayfa sayfa açmadan okunur: `KAY=… python3 tool
 
 ## Terimler (tek karşılık)
 te’kîd = pekiştirme · istiare · mecâz-ı aklî · iktibas · telmih · tıbâk · mürâat-ı nazîr · berâat-i istihlâl · ta‘zîm = yüceltme · mevrid = çıktığı yer · taalluk = karşılığında yapıldığı şey · hazif
+
+Terim ekleri: müsnedün ileyh · müsned · müteallak · taalluk (fiilin mef‘ûle bağlanması) · itibâr-ı münâsib · muktezâ-yı hâl · muktezâ-yı zâhir · darb (ibtidâî, talebî, inkârî) · aklî hakikat / aklî mecâz · mülâbis = ilgili · te’evvül · istiâre-i mekniyye · müşebbeh / müşebbehün bih · hazif · zikir · alem · melzûm = gerektiren, lâzım = gereken · kasîm = karşısına konan bölüm.
+İlk öbek uzunsa ünite başlığı sayfada yalnız kalır: ünitenin ilk `p:` parçası 45 kelimeyi geçmesin. Boş sayfa ölçüsü: sayfaların doluluk oranı görüntüden hesaplanır.
 
 ## Açık sorular
 - `شربنا شرابا` beyitlerinin sahibi bulunamadı: Desûkî “birinin sözü” der; Şâmile'de Ravzu'l-ahyâr (s. 286) da ad vermez. Rapora girer.
