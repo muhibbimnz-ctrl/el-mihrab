@@ -7,12 +7,13 @@ Biçim: ## Arapça | Türkçe · g: bölüm girişi · b: صدر | عجز (yeni 
  sr: alt başlık → metinsiz şerh öbeği (konu ünitesi: önce bütün p:/t: çiftleri, sonra sr: öbekleri; w: k: hd: ky: … sr: altındadır)
  oz: bölüm özeti maddesi · al: açık uçlu temrin | cevap
  ky: eser, sayfa | ondan ne alındı (isteğe bağlı; “Kaynak” kutusunda gösterilir). k/kd/dk içinde [^1] yazılırsa kutu “Dipnotlar” olur, ky: satırları sırayla numaralanır (öbekteki en küçük [^n]’den başlar; sayı ünite boyunca sürebilir)
+ mh: el-Mihrâb'ın kendi kısa izahı (dipnotsuz; hüküm vermez, yalnız anlatır) · ms: misal (fıkıhta vak‘a, nahivde misal cümle) · mk:/mt: kitabın mukaddimesi (## satırından önce; “mk: # başlık”, mt: tablo adı + | satırlar)
  ar: Arapça karşılığı (isteğe bağlı, tek satır)
  ck: tip | kök | mazi,muz,lam… | tablo başlığı → çekim tablosunu tools/medreseler/cekim.py üretir (elle çekim yazılmaz)
  tb: başlık + "| a | b |" satırları · s: soru | doğru | yanlış… || izah"""
 import re,json,sys,glob,os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-k=sys.argv[1];B=[];c=o=tb=None;H=0
+k=sys.argv[1];MK=[];B=[];c=o=tb=None;H=0
 KK={};X=0
 def isk(s):
     s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
@@ -34,15 +35,17 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
     for no,l in enumerate(open(f,encoding='utf8'),1):
         l=l.strip()
         if not l or (l[0]=='#' and l[:2]!='##'):continue
+        if l[:4]=='mk: ':MK.append(l[4:].strip());continue   # kitabın kendi mukaddimesi (ilk ünitede ve PDF'te); 'mk: # başlık'
+        if l[:4]=='mt: ':tb={'b':l[4:].strip(),'t':[]};MK.append(tb);continue   # mukaddimede tablo
         if l[:2]=='##':a,t=[x.strip() for x in l[2:].split('|')];c={'a':a,'t':t,'g':[],'o':[],'s':[],'oz':[],'al':[]};B.append(c);o=None;continue
         if l[0]=='|':tb['t'].append([x.strip() for x in l.strip('|').split('|')]);continue
         if l[:4]=='sr: ':o={'sh':l[4:].strip()};c['o'].append(o);continue
-        m=re.match(r'(g|bs|b|p|t|w|kd|k|dk|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
+        m=re.match(r'(g|bs|b|p|t|w|kd|k|dk|ms|mh|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
         if t=='g':c['g'].append(v)
         elif t=='bs':o={'h':['',v],'p':[]};c['o'].append(o)   # öbek başlığı (metnin üstünde), ardından p:
         elif t=='b':
             if o is None or 't' in o:o={'b':[]};c['o'].append(o)
-            p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';o['b'].append(p)
+            p=[x.strip() for x in v.split('|')];assert len(p)==2,f'{f}:{no}';o.setdefault('b',[]).append(p)
         elif t=='p':
             if o is None or 't' in o or 'sh' in o:o={'p':[]};c['o'].append(o)
             o['p'].append(v)
@@ -63,12 +66,13 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
         elif t=='tb':tb={'b':v,'t':[]};o.setdefault('tb',[]).append(tb)
         elif t=='s':q,_,z=v.partition('||');q=[x.strip() for x in q.split('|')];assert len(q)==5,f'{f}:{no}';c['s'].append(q+[z.strip()])
         else:o.setdefault(t,[]).append(v)
+if MK:B[0]['mk']=MK
 if X:raise SystemExit(f'{X} misal bulunamadı')
 for b in B:
     for x in b['o']:
         assert (x.get('k') or x.get('kd')) if 'sh' in x else x.get('t') and (x.get('k') or any('sh' in q for q in b['o'])),x
         x.setdefault('k',[]) if 'sh' in x else 0
-        dn={int(q) for u in('k','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
+        dn={int(q) for u in('k','ms','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
         assert not dn or dn==set(range(min(dn),min(dn)+len(x.get('ky',[])))),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
         for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
@@ -78,7 +82,7 @@ if TEK:y=lambda f,v:None
 os.makedirs('data/medreseler/serh',exist_ok=True)
 y(f'data/medreseler/serh/{k}.json',B);y(f'data/medreseler/metin/{k}.json',[[b['a'],['~'+'~'.join(x) for q in b['o'] for x in q.get('b',[])]+[x for q in b['o'] for x in q.get('p',[])]] for b in B])
 print(len(B),'bölüm',sum(len(q.get('b',[])+q.get('p',[])) for b in B for q in b['o']),'beyit/paragraf',sum(len(b['o']) for b in B),'şerh öbeği',H,'âyet,',HD,'hadis doğrulandı',sum(len(b['s']) for b in B),'soru')
-print(sum(len(b['al']) for b in B),'temrin',sum(len(b['oz']) for b in B),'özet maddesi',sum(len(' '.join(sum((q.get(t,[]) for q in b['o'] for t in('k','kd','dk')),[])+b['g']).split()) for b in B),'şerh kelimesi')
+print(sum(len(b['al']) for b in B),'temrin',sum(len(b['oz']) for b in B),'özet maddesi',sum(len(' '.join(sum((q.get(t,[]) for q in b['o'] for t in('k','ms','kd','dk')),[])+b['g']).split()) for b in B),'şerh kelimesi')
 import subprocess,difflib
 # karşılaştırma kaynağı: önce tools/medreseler/kaynak/<kitap>.txt (# ile başlayan satır açıklama, ~a~b beyit), yoksa ilk eklenen harekesiz metin
 KY=f'tools/medreseler/kaynak/{k}.txt';E=None
