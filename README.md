@@ -8,6 +8,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 ## Nazmü'l-Âcurrûmiyye (26 Aralık 2026, sw v1157)
 - 154 beyit, 33 ünite, 396 dipnot, PDF; rumuzlu düzen. Nâzım kaydı düzeltildi: Muhammed b. Übbe el-Müzemmirî et-Tevâtî. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-NACUR.md`.
+- Kelime listesi (ل) kullanıcının kararıyla beş rumuzlu kitapta yok (`KELSIZ`); terim, tercümede parantezle açıklanır.
 - `pdf_serh.py` rumuzlu düzeninde uzun mısra kutuya sığdırılır, satır içi hareke sayfa sınırında kesilmez. `medreseler-veri.js?v=31`.
 
 ## el-Aşmâviyye (26 Aralık 2026, sw v1156)

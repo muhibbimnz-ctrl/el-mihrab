@@ -29,3 +29,5 @@ Kayıt, PDF ve yayın yapıldı (26 Aralık 2026, sw v1156). `serh.py asmavi` ç
 - Moritanya mahzarasında okutulması: el-Vasît s. 518 ilk basamakta Ahdarî, İbn Âşir, er-Risâle ve Halîl'i sayar, el-Aşmâviyye'yi anmaz. Mukaddimeye yazılmadı. `medreseler-veri.js` mahzara satırından da çıkarıldı.
 - Müellifin doğum ve vefat yılı.
 - İbn Türkî şerhinin temiz dijital metni (tarama okundu; bu yüzden dipnotların çoğu Feyşî, Şernûbî ve Sâvî'dendir).
+
+Kelime listeleri (`w:`) kullanıcının kararıyla kaldırıldı, ikinci okuma yapıldı ve yazım birliği sağlandı (26 Aralık 2026). `w:` satırı yeniden eklenmez.
