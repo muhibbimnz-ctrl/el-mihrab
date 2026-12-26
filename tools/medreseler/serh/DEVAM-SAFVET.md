@@ -6,7 +6,8 @@ Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAY
 |---|---|
 | 1, 78–114 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı, yayında |
 | 2 (Bakara) | yazıldı (59 öbek, 941 dipnot), iki defa okundu, yayında; PDF `mihrab-2.pdf` 190 sayfa |
-| **3'ten (Âl-i İmrân) itibaren** | **sıradaki iş** |
+| 3 (Âl-i İmrân) | 1–32 yazıldı (`unite/003-001.txt`), ikinci okuma yapılmadı; sırada 33'ten itibaren `003-033.txt`. Sûre bitmeden YAYIN.txt'ye eklenmez |
+| 4'ten itibaren | bekliyor |
 
 Toplam 39 sûre, 857 âyet, 133 öbek, 2161 dipnot; ilk PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (49 ünite).
 
