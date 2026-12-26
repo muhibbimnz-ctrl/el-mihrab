@@ -6,6 +6,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Tefsîrü'n-Nesefî, 1. cilt (26 Aralık 2026, sw v1171)
+- Mukaddime, Fâtiha – Bakara 39: 17 ünite, 46 âyet, 140 dipnot, PDF `nesefi-1.pdf` (219 sayfa); iki okuması yapıldı. Âyet, Elmalılı meali, iki renkli metin, tam tercüme, gereken yerde izah. Esas şerh el-İklîl (İlâhâbâdî). Bir hoca görmedi.
+- Tefsir düzenindedir (`TEF`), fakat metin parça parça verilir: ünitede `o.f` varsa `medreseler.js` > `tefParca` çizer, Celâleyn'in çizimi değişmedi. PDF: `tools/medreseler/nesefi_pdf.py`. Kaynak ve derleme: `tools/medreseler/kaynak/nesefi/` (`kur.py`), plan ve kalınan yer: `tools/medreseler/serh/DEVAM-NESEFI.md`.
+- Uygulamadaki eski 475 bölümlük Arapça metin, kitap bitene kadar `nesefiar` anahtarında durur; okuma kaydı bir defada oraya taşınır (`D.nsf`). Son cilt yayınlanınca kaldırılacak.
+- Yeni cilt: `TEF.nesefi` listesine eklenir, `OKU`, `SERH`, `KEL`, kitap açıklaması, `medrese.js` rafı, `node tools/arama/uret.js`. `medreseler-veri.js?v=43`, `medreseler.js?v=45`.
+
 ## Beş kitabın açık soruları (26 Aralık 2026, sw v1168)
 - `lamiye`, `safsalat`, `samediyye`, `mutem`, `fusulekb` için hocaya bırakılan sorular kaynaklardan araştırıldı, bulunanlar dipnotuyla ünitelere yazıldı. Çizelge ve kapanmayan üç konu: `tools/medreseler/serh/SORULAR-COZUM.md`. PDF'ler yenilendi (`PDFS`). `medreseler-veri.js?v=42`, `medreseler.js?v=44`.
 

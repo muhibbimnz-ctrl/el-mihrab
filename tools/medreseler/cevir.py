@@ -20,7 +20,7 @@ for f in sorted(glob.glob('/tmp/ham/*.txt')):
             h=re.sub(r'^\d+\s*\(?|\)?\s*\d*$','',tem(m[1])).strip(' |()[]:-')
             if 'EDITOR' in h: continue
             q=re.match(r'(.{2,25}?) ?: ?\( ?\d+ ?\)(.*)',h)
-            if q and k in('celaleyn','nesefi'):
+            if q and k in('celaleyn','nesefiar'):
                 h='سورة '+q[1].strip()
                 if cur and cur[0]==h: continue
             if len(h)>1 and not re.fullmatch(r'[\d\W]*',h):
