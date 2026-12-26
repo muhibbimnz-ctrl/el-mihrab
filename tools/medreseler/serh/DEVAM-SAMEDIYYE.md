@@ -3,10 +3,10 @@
 Dal: `claude/sira-samediyye`. Komut: `KOMUT-RUMUZLU.md`. **YARIM: kayda alınmadı, `main`'e konmadı.** Bitmeden konmaz.
 
 ## Durum
-Yazıldı: mukaddime (00) ve 01–06. `serh-kur.py samediyye` hata 0, `serh.py samediyye --fark` fark 0.
-Metin (`kaynak/samediyye.txt`) yalnız bu altı ünite kadar harekelidir. Kalanı `kaynak/samediyye-ham.txt`'ten (s. 571 "توضيح: علائم الرفع"dan) harekelenip eklenir; H ile karşılaştırılır.
-Şerh: yazılan ünitelerin karşılığı olan s. 32–43, 47, 51–60, 62–69, 71–103, 105–115 okundu. Kitabın tamamı (947 s.) okunmadı; her ünitede kendi sayfaları okunarak gidilir.
-Yalnız yazarken okundu; iki okuma (Arapça–tercüme, yalnız Türkçe) kitap bitince yapılacak.
+Yazıldı: mukaddime (00) ve 01–20. `serh-kur.py samediyye` hata 0, `serh.py samediyye --fark` fark 0.
+Metin (`kaynak/samediyye.txt`) yazılan ünite kadar harekelidir. Kalanı `kaynak/samediyye-ham.txt`'ten harekelenip eklenir. C ile H'nin bütün kitaptaki farkları kelime kelime çıkarıldı: `kaynak/samediyye-notlar.txt`.
+Şerh: el-Hadâik'in tamamı (s. 1–930) KAY/hada.txt'e alındı. Yazılan ünitelerin şerh sayfaları okundu: s. 32–43, 47, 51–60, 62–69, 71–103, 105–334. Sonraki ünite kendi sayfaları okunarak yazılır.
+İki okuma kitap bitince yapılacak.
 
 ## Ünite planı
 01 Dîbâce · 02 Nahiv, kelime, kelâm · 03 İsim, fiil, harf · 04 İsmin kısımları · 05 Fiilin kısımları · 06 İ‘râb ve binâ · 07 Ref‘ alâmetleri · 08 Nasb, cer, cezm alâmetleri · 09 Takdirî i‘râb
