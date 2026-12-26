@@ -8,7 +8,7 @@
 3. `nurizah` Nûru’l-îzâh (Hanefî fıkhı): **bitti, yayında**
 4. `bhidaye` Bidâyetü’l-hidâye (Gazzâlî, âdâb): **bitti, yayında**
 
-Mâlikî kitapları (Ahdarî, Aşmâviyye) durur. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.
+Muhtasarü’l-Ahdarî bitti (26 Aralık 2026); Aşmâviyye, el-Mürşidü’l-muîn, Nazmü’l-Âcurrûmiyye ve Şerhu’l-Ezheriyye `KOMUT-RUMUZLU.md` ile yazılıyor. `hnahv` ve `mirkat` öbür oturumun işidir, dokunulmaz.
 
 ## Ezberden yazılmaz
 - Hüküm, sebep, delil, ihtilaf, tarif ve nisbet **yalnız açılıp okunan sayfadan** yazılır. Hafızadan bilgi eklenmez.

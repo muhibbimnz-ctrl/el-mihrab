@@ -15,7 +15,7 @@ Depo baştan incelenmez. Biten iş yeniden yapılmaz.
 | 2b | nuhbe | Nüzhetü'n-nazar (İbn Hacer) | **Bitti, yayında** (24 Aralık 2026); dokunma |
 | 3 | sarfmir | Sarf-ı Mîr (Seyyid Şerîf, ö. 816/1413, Farsça) | **Bitti, yayında** (24 Aralık 2026); dokunma |
 | 4 (sıradaki) | fusulekb | Fusûl-i Ekberî (Farsça sarf) | Baştan; müellif ve vefat doğrulanır |
-| 5 | ahdari | Muhtasarü'l-Ahdarî (Mâlikî fıkhı) | Metin uygulamada hazır; şerh yazılacak |
+| 5 | ahdari | Muhtasarü'l-Ahdarî (Mâlikî fıkhı) | **Bitti, yayında** (26 Aralık 2026); dokunma. Düzen: `KOMUT-RUMUZLU.md`, durum: `DEVAM-AHDARI.md` |
 
 Nûru'l-îzâh ayrı işte: `KOMUT-AKAID-FIKIH.md`. Başlamadan `medreseler-veri.js` > `SERH` listesine bak; kitap oradaysa atla.
 
