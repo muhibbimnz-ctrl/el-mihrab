@@ -16,7 +16,7 @@ Metin: `kaynak/asmavi.txt` (hazır, harekeli). Nüsha farkları ve kaynakların 
 | Arapça–tercüme okuması | yapıldı |
 | Türkçe okuma | yapıldı |
 
-Kayıt, PDF ve yayın ana oturumdadır. `serh.py asmavi` çıktısı olan `data/medreseler/serh/asmavi.json` ve `data/medreseler/metin/asmavi.json` bu dalda commit edilmiştir; ünite değişirse yeniden üretilir.
+Kayıt, PDF ve yayın yapıldı (26 Aralık 2026, sw v1156). `serh.py asmavi` çıktısı olan `data/medreseler/serh/asmavi.json` ve `data/medreseler/metin/asmavi.json` bu dalda commit edilmiştir; ünite değişirse yeniden üretilir.
 
 ## Hocaya sorulacaklar
 1. Fevr: gücü yetmeyen kimse uzun ara verince kaldığı yerden mi tamamlar, baştan mı alır? Şernûbî ile Feyşî ayrılıyor (4. ünite).
@@ -26,6 +26,6 @@ Kayıt, PDF ve yayın ana oturumdadır. `serh.py asmavi` çıktısı olan `data/
 5. Şek gününü ihtiyaten tutmak: Şernûbî ve Sâvî mekruh der, haram diyen de vardır (24. ünite).
 
 ## Kaynağı bulunamayanlar
-- Moritanya mahzarasında okutulması: el-Vasît s. 518 ilk basamakta Ahdarî, İbn Âşir, er-Risâle ve Halîl'i sayar, el-Aşmâviyye'yi anmaz. Mukaddimeye yazılmadı. `medreseler-veri.js` mahzara satırında `asmavi` var; kaynağı gözden geçirilmeli.
+- Moritanya mahzarasında okutulması: el-Vasît s. 518 ilk basamakta Ahdarî, İbn Âşir, er-Risâle ve Halîl'i sayar, el-Aşmâviyye'yi anmaz. Mukaddimeye yazılmadı. `medreseler-veri.js` mahzara satırından da çıkarıldı.
 - Müellifin doğum ve vefat yılı.
 - İbn Türkî şerhinin temiz dijital metni (tarama okundu; bu yüzden dipnotların çoğu Feyşî, Şernûbî ve Sâvî'dendir).

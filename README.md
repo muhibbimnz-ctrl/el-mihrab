@@ -6,6 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Aşmâviyye (26 Aralık 2026, sw v1156)
+- 28 ünite, 437 dipnot, PDF; rumuzlu düzen. Durum ve hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-ASMAVI.md`. Moritanya mahzarasında okutulduğuna kaynak bulunmadığı için oradan çıkarıldı, Ezher İ‘dâdî 1'de durur. `medreseler-veri.js?v=30`.
+
 ## Muhtasarü'l-Ahdarî ve rumuzlu düzen (26 Aralık 2026, sw v1155)
 - 36 ünite, 489 dipnot, PDF. Kaynak `tools/medreseler/kaynak/ahdari-unite/`, derleme `ahdari-kur.py` + `serh.py`, durum `tools/medreseler/serh/DEVAM-AHDARI.md`.
 - **Rumuzlu kitap:** `medreseler.js` > `RUMUZLU` kümesindedir; "Metin, Şerh…" yerine kenarda ص ت ل ش مح مث ق ن آ ح حا durur, `.rzl` düzeni (`medreseler.html`) ve `pdf_serh.py` içindeki `RZ` düzeni uygulanır. Kitabın kendi mukaddimesi ilk ünitenin `mk` alanındadır (`00.txt`). Kurallar: `tools/medreseler/serh/KOMUT-RUMUZLU.md`.
