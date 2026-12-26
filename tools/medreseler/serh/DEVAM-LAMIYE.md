@@ -3,3 +3,5 @@
 - Düzeltme `kaynak/lamiye-unite/NN.txt` içinde yapılır; `serh/lamiyeN.txt` ve `data/` çıktısı elle değiştirilmez. Kaynak metinler depoda değildir; derleme için `KAY` klasörü gerekir: feth, mutal, kasim, akil, seza (Şâmile numaraları notlarda).
 - Kelime listesi (`w:`) yoktur.
 - Yayında: 26 Aralık 2026, sw v1162. Kayıt, PDF (199 sayfa) ve ekran denemesi yapıldı.
+
+**Açık sorular araştırıldı:** sonuç `tools/medreseler/serh/SORULAR-COZUM.md` (sw v1168).

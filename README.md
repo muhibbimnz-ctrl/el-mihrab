@@ -6,6 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Beş kitabın açık soruları (26 Aralık 2026, sw v1168)
+- `lamiye`, `safsalat`, `samediyye`, `mutem`, `fusulekb` için hocaya bırakılan sorular kaynaklardan araştırıldı, bulunanlar dipnotuyla ünitelere yazıldı. Çizelge ve kapanmayan üç konu: `tools/medreseler/serh/SORULAR-COZUM.md`. PDF'ler yenilendi (`PDFS`). `medreseler-veri.js?v=42`, `medreseler.js?v=44`.
+
 ## Fusûl-i Ekberî (26 Aralık 2026, sw v1167)
 - 51 ünite, 506 dipnot, PDF (372 sayfa); Farsça metin, rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Müellif kaydı düzeltildi: Ali el-Ekber el-Hüseynî el-İlâhâbâdî, ö. 1090/1679 (Nüzhetü'l-havâtır, 5/590). Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-FUSULEKB.md`. `medreseler-veri.js?v=41`, `medreseler.js?v=43`.
 - Yayın geçişi sırasında yeni `?v=` adresi istenirse Cloudflare eski dosyayı o adrese kaydedebilir (v=40'ta oldu). Canlı kontrolde önce rastgele sorguyla (`?x=`) bakılır; adres eskiyi veriyorsa numara bir daha artırılır.

@@ -30,3 +30,5 @@ Metin, `kaynak/fusulekb-ham.txt` ile `fusulekb-soz.txt` (Farsça hareke sözlü�
 ## Kaynakların indirilişi (KAY klasörü; depoya konmaz)
 - bus = archive.org fusool_e_akbari_al_bushra, hug = in.ernet.dli.2015.351953: sayfa görüntüsünden okundu.
 - rad = Şâmile 21567, ruk = Şâmile 11750.
+
+**Açık sorular araştırıldı:** sonuç `tools/medreseler/serh/SORULAR-COZUM.md` (sw v1168).

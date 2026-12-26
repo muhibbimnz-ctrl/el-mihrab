@@ -4,3 +4,5 @@
 - Durum: bitti. 00 mukaddime, 1–72 üniteler, notlar, iki okuma (Arapça–tercüme; yalnız Türkçe) tamam. serh-kur hata 0, `--fark` 0.
 - Yayında: v1165 (26 Aralık 2026).
 - Ana şerh: Fâkihî, el-Fevâkihü'l-ceniyye (kaynak anahtarı fev, sayfa = tarama sırası; okunabilen 32 baskı numarasıyla aynı çıktı, yani basılı sayfadır).
+
+**Açık sorular araştırıldı:** sonuç `tools/medreseler/serh/SORULAR-COZUM.md` (sw v1168).

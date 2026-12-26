@@ -22,3 +22,5 @@ Kayıt (KELSIZ dahil), PDF, ekran denemesi ve yayın yapılmadı; ana oturum yap
 Düzeltme önerisi: `medreseler-veri.js`te pesantren listesinde safsalat ikinci sınıfta; Lirboyo'nun sayfasında dördüncü sınıftadır.
 
 - Yayında: 26 Aralık 2026, sw v1163. Kayıt, PDF (165 sayfa) ve ekran denemesi yapıldı.
+
+**Açık sorular araştırıldı:** sonuç `tools/medreseler/serh/SORULAR-COZUM.md` (sw v1168).

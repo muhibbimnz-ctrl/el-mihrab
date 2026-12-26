@@ -32,3 +32,5 @@ Kaynak dosyaları: `hada.txt`, `akil.txt`, `katr.txt` (her sayfanın sonunda Pag
 8. Ünite 50 ve 51'de Medenî'nin hadis olarak naklettiği iki söz (sûret yapanlar; «ليس من امبر…») yalnız onun nakliyle verildi, hadis kaynağından ayrıca bakılmadı.
 
 Yayında: 26 Aralık 2026, sw v1164. Kayıt, PDF (483 sayfa) ve ekran denemesi yapıldı.
+
+**Açık sorular araştırıldı:** sonuç `tools/medreseler/serh/SORULAR-COZUM.md` (sw v1168).
