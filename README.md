@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Şerhu'l-Ezheriyye (26 Aralık 2026, sw v1160)
+- 72 ünite, 575 dipnot, PDF (660 sayfa); rumuzlu düzen, kelime listesi yok, ikinci okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-EZHERIYYE.md`. `medreseler-veri.js?v=34`.
+- 1. sınıfın bulunamayan 12 kitabının arama sonucu: `tools/medreseler/BULUNAMAYANLAR.md`.
+
 ## el-Mürşidü'l-muîn (26 Aralık 2026, sw v1159)
 - 317 beyit, 46 ünite, PDF (296 sayfa); rumuzlu düzen, kelime listesi yok, ikinci okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-MURSID.md`. Eski harekesiz Meyyâre metni (`mursid-1`, `mursid-2`) kaldırıldı.
 - Bir PDF yeniden üretilince `medreseler.js` içindeki `PDFS` sayısı artırılır: adres `?v=N` olur, eski baskı önbellekten gelmez. Cihaza inmiş eski baskıda not, çizim veya yer imi varsa ona dokunulmaz (`kitaplik.js` `acUrl`, `yeni`). `medreseler-veri.js?v=33`, `kitaplik.js?v=12`.
