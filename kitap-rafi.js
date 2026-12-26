@@ -131,7 +131,7 @@ function pdfler(){return pdfP||(pdfP=fetch('data/ihtisas/kitap-pdf.json?v=6',{ca
 function pdfBul(id){return pdfler().then(function(K){var P=K[id];if(P&&P.r)P=K[P.r];if(!P||!P.c)throw 0;return P})}
 var APIK=/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname)?'':'https://el-mihrab.com';
 function pdfUrl(P,c){return P.k==='ia'?APIK+'/api/pdf?ia='+encodeURIComponent(c[3]||P.ia)+'&f='+encodeURIComponent(c[1]):c[1]}
-function okuyucu(){if(window.Kitaplik&&Kitaplik.acCanli)return Promise.resolve();return okP||(okP=new Promise(function(ok,no){var s=D.createElement('script');s.src='kitaplik.js?v=11';s.onload=function(){ok()};s.onerror=function(){okP=null;s.remove();no()};D.head.appendChild(s)}))}
+function okuyucu(){if(window.Kitaplik&&Kitaplik.acCanli)return Promise.resolve();return okP||(okP=new Promise(function(ok,no){var s=D.createElement('script');s.src='kitaplik.js?v=12';s.onload=function(){ok()};s.onerror=function(){okP=null;s.remove();no()};D.head.appendChild(s)}))}
 function hazirla(){pdfler().catch(function(){});okuyucu().catch(function(){})}
 function defter(il){return function(x){var a='ihtisas.defter.v1',d={};try{d=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(a)))}catch(y){}(d[il]=d[il]||[]).push({t:new Date().toISOString().slice(0,10),k:x.k,s:x.s,n:x.n});try{localStorage.setItem(a,JSON.stringify(d))}catch(y){}}}
 

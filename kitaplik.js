@@ -364,7 +364,8 @@ function oku(id,o,kapaninca){stil();var A=ayarA();A.duzen=A.duzen||'dikey';A.tem
    o: {id, ad, ilim, ilimAd} — aynı id ikinci kez indirilmez; kaldığın sayfa hatırlanır. */
 var inenler={};
 function acUrl(url,o,kapaninca){stil();if(inenler[o.id])return;
- al(o.id).then(function(k){if(k&&veriBlob(k))return oku(o.id,o,kapaninca);
+ al(o.id).then(function(k){if(!k||!veriBlob(k)||!o.yeni||k.kaynak===url||navigator.onLine===false)return[k,true];/* yeni baskı: üzerinde not, çizim veya yer imi olan eski dosyaya dokunulmaz */
+  return notAl(o.id).then(function(N){return[k,!!(N&&(Object.keys(N.n||{}).length||Object.keys(N.s||{}).length||(N.y||[]).length))]},function(){return[k,true]})}).then(function(kr){var k=kr[0],eskisi=k&&veriBlob(k);if(eskisi&&kr[1])return oku(o.id,o,kapaninca);
   inenler[o.id]=1;var w=document.createElement('div');w.style.cssText='position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);z-index:90;background:rgba(28,24,21,.95);color:#f3ece2;padding:16px 20px;border-radius:16px;font:15px system-ui,sans-serif;text-align:center;min-width:240px;box-shadow:0 10px 30px rgba(0,0,0,.4)';
   w.innerHTML='Kitap indiriliyor…<div style="height:6px;background:rgba(255,255,255,.15);border-radius:3px;margin:10px 0 4px;overflow:hidden"><i style="display:block;height:100%;width:0;background:#f5c76b"></i></div><small>%0</small>';document.body.appendChild(w);
   var cub=w.querySelector('i'),yz=w.querySelector('small');
@@ -374,7 +375,7 @@ function acUrl(url,o,kapaninca){stil();if(inenler[o.id])return;
   .then(function(blob){if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
    var k={id:o.id,ilim:o.ilim||'sesli',ilimAd:o.ilimAd||'Sesli Kitaplık',ad:o.ad||'Kitap',boyut:blob.size,eklendi:Date.now(),sayfa:1,blob:blob,kaynak:url};
    return al(o.id).then(function(e0){if(e0&&e0.sayfa)k.sayfa=e0.sayfa;return koy(k)},function(){return koy(k)})}).then(function(){w.remove();delete inenler[o.id];oku(o.id,o,kapaninca)})
-  .catch(function(x){w.remove();delete inenler[o.id];console.error(x);tost(x&&x.name==='QuotaExceededError'?'Cihazda yer yetmiyor':'Kitap indirilemedi; internet bağlantını kontrol et');if(kapaninca)kapaninca()})}).catch(function(x){tost(hataMetni(x));if(kapaninca)kapaninca()})}
+  .catch(function(x){w.remove();delete inenler[o.id];console.error(x);if(eskisi)return oku(o.id,o,kapaninca);tost(x&&x.name==='QuotaExceededError'?'Cihazda yer yetmiyor':'Kitap indirilemedi; internet bağlantını kontrol et');if(kapaninca)kapaninca()})}).catch(function(x){tost(hataMetni(x));if(kapaninca)kapaninca()})}
 /* Bağlantıdan doğrudan oku (İhtisas kitap rehberi): dosya indirilmez; kitap Okuma alanında kayıtlı kalır, kaldığın sayfa ve notlar saklanır.
    o: {id, ad, ilim, ilimAd, boyut} */
 function acCanli(url,o,kapaninca){stil();al(o.id).then(function(k){

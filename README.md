@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Mürşidü'l-muîn (26 Aralık 2026, sw v1158)
+- 317 beyit, 46 ünite, PDF (295 sayfa); rumuzlu düzen, kelime listesi yok, ikinci okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-MURSID.md`. Eski harekesiz Meyyâre metni (`mursid-1`, `mursid-2`) kaldırıldı.
+- Bir PDF yeniden üretilince `medreseler.js` içindeki `PDFS` sayısı artırılır: adres `?v=N` olur, eski baskı önbellekten gelmez. Cihaza inmiş eski baskıda not, çizim veya yer imi varsa ona dokunulmaz (`kitaplik.js` `acUrl`, `yeni`). `medreseler-veri.js?v=32`, `kitaplik.js?v=12`.
+
 ## Nazmü'l-Âcurrûmiyye (26 Aralık 2026, sw v1157)
 - 154 beyit, 33 ünite, 396 dipnot, PDF; rumuzlu düzen. Nâzım kaydı düzeltildi: Muhammed b. Übbe el-Müzemmirî et-Tevâtî. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-NACUR.md`.
 - Kelime listesi (ل) kullanıcının kararıyla beş rumuzlu kitapta yok (`KELSIZ`); terim, tercümede parantezle açıklanır.
