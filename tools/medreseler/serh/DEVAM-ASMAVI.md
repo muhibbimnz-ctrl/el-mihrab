@@ -11,7 +11,7 @@ Metin: `kaynak/asmavi.txt` (hazır, harekeli). Nüsha farkları ve kaynakların 
 | İş | Durum |
 |---|---|
 | Metin | tamam |
-| Üniteler | 7 / 28 |
+| Üniteler | 13 / 28 |
 | Mukaddime (00.txt) | geçici; sonunda yazılacak |
 | Arapça–tercüme okuması | – |
 | Türkçe okuma | – |
