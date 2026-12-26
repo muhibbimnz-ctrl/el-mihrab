@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Muhtasarü'l-Ahdarî ve rumuzlu düzen (26 Aralık 2026, sw v1155)
+- 36 ünite, 489 dipnot, PDF. Kaynak `tools/medreseler/kaynak/ahdari-unite/`, derleme `ahdari-kur.py` + `serh.py`, durum `tools/medreseler/serh/DEVAM-AHDARI.md`.
+- **Rumuzlu kitap:** `medreseler.js` > `RUMUZLU` kümesindedir; "Metin, Şerh…" yerine kenarda ص ت ل ش مح مث ق ن آ ح حا durur, `.rzl` düzeni (`medreseler.html`) ve `pdf_serh.py` içindeki `RZ` düzeni uygulanır. Kitabın kendi mukaddimesi ilk ünitenin `mk` alanındadır (`00.txt`). Kurallar: `tools/medreseler/serh/KOMUT-RUMUZLU.md`.
+- Bu sürümde `medreseler-veri.js?v=29`, `medreseler.js?v=33`.
+
 ## Dünya Medreseleri: hızlı açılış ve geri tuşu (26 Aralık 2026, sw v1154)
 - **Kitaplar yayında ünite ünite bölünür:** `tools/yayin.sh` > `tools/medreseler/parcala.mjs` (`serh|metin/<kitap>/_l.json` + `u<n>.json`, yalnız `dist`te; depoya yazılmaz, içerik değişince bir şey yapmak gerekmez). Kitap sayfası yalnız listeyi, okuyucu yalnız o üniteyi indirir (`dilim()`); okunan kitabın tamamı arkada telefona alınır. Pages sınırı 20000 dosya: yer azalınca küçük kitaplar bölünmez.
 - **Geri:** okuyucuda ünite/sekme ve medresede sınıf sekmesi geçmişe adım eklemez (`gec()`); geri düğmeleri geçmişteki asıl ekrana döner (`don()`, `kalkan.js` > `mihrabGit`, `mihrabGeri`). Bu ekranlarda `location.hash=` kullanmayın.
