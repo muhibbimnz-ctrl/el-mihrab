@@ -1,6 +1,6 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–38. ünite (mukaddime, isnâd-ı haberî, müsnedün ileyhin hazfi, zikri; zamir, alem, mevsûl, ism-i işaret, lâm ve izafetle ta‘rîfi; tenkîri, vasfı, te’kidi, atf-ı beyanı, bedeli) yazıldı, derlendi (hata 0), PDF görüntülerine bakıldı (483 sayfa). Metnin 82.200 kelimesinden 13.500'ü işlendi. Sıradaki yer: `(وأما العطف)` (Desûkî 1/611). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
+**Durum:** 1–57. ünite (mukaddime, isnâd-ı haberî, müsnedün ileyhin hazfi, zikri; zamir, alem, mevsûl, ism-i işaret, lâm ve izafetle ta‘rîfi; tenkîri, vasfı, te’kidi, atf-ı beyanı, bedeli, atfı, faslı, takdîmi, te’hiri; zâhirin gereğine aykırı söz, iltifât, üslûb-i hakîm, kalb) yazıldı, derlendi (hata 0), PDF görüntülerine bakıldı (647 sayfa). Metnin 82.200 kelimesinden 19.700'ü işlendi. Sıradaki yer: müsned, `(أما تركه: فلما مر)` (Desûkî 2/3). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
 ## Kaynakları kurma (her yeni oturumda)
@@ -34,4 +34,6 @@ Terim ekleri: müsnedün ileyh · müsned · müteallak · taalluk (fiilin mef�
 - Beyit `ms:` satırında dipnot beyitten ÖNCE yazılır (`… nindir:[[mea 1/9]] {sadr ~ acz}`), yoksa numara tek başına alta düşer.
 - `or:` satırında ة olduğu gibi yazılır (`المدينة`), hemze ve elif önemli değildir.
 - `والمؤمن العائذات الطير`: Nâbiga ez-Zübyânî (Hizânetü'l-edeb 5/183).
-- 1–38'in ikinci (yalnız Türkçe) okuması yapılmadı.
+- 1–57'nin ikinci (yalnız Türkçe) okuması yapılmadı.
+- `or:` parçası en çok 9 kelime olur; uzun olursa bulunamaz.
+- `تطاول ليلك`: Desûkî babasına mersiye sayar; Me‘âhid sahâbî İmruü’l-Kays el-Kindî'ye verir; ikisi de yazıldı.
