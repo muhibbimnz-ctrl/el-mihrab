@@ -30,6 +30,7 @@ for n,l in enumerate(re.split(r'(?<= # )[^\n]*\n|(?<=\n)#[^\n]*\n',open(K+'-duze
     if c!=1:print('DÜZELTME',n,'yer sayısı',c,a[:60])
     t=t.replace(a,b,1)
 t=re.sub(r'"\s*([^"\n]{1,90}?)\s*"',r'«\1»',t)   # Hindâvî'nin düz tırnağı
+t=re.sub(r'\[\s*([^\[\]\n]{1,120}?)\s*\]',r'«\1»',t)   # Hindâvî'nin köşeli ayraçla gösterdiği söz
 t=re.sub(r'(?<=[\u0621-\u0652])«',' «',t)
 t=re.sub(r'(?<![\u0621-\u0652])(أ|ه|الت|الذ|و?ه)ى(?![\u0621-\u0652])',r'\1ي',t)   # أى، هى، التى، الذى → Kum imlâsı
 def ayetler(t):
