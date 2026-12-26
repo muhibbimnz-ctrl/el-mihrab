@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Nazmü'l-Âcurrûmiyye (26 Aralık 2026, sw v1157)
+- 154 beyit, 33 ünite, 396 dipnot, PDF; rumuzlu düzen. Nâzım kaydı düzeltildi: Muhammed b. Übbe el-Müzemmirî et-Tevâtî. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-NACUR.md`.
+- `pdf_serh.py` rumuzlu düzeninde uzun mısra kutuya sığdırılır, satır içi hareke sayfa sınırında kesilmez. `medreseler-veri.js?v=31`.
+
 ## el-Aşmâviyye (26 Aralık 2026, sw v1156)
 - 28 ünite, 437 dipnot, PDF; rumuzlu düzen. Durum ve hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-ASMAVI.md`. Moritanya mahzarasında okutulduğuna kaynak bulunmadığı için oradan çıkarıldı, Ezher İ‘dâdî 1'de durur. `medreseler-veri.js?v=30`.
 
