@@ -5,9 +5,10 @@ Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAY
 | Sûreler | Durum |
 |---|---|
 | 1, 78–114 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı, yayında |
-| **2'den itibaren** | **sıradaki iş** |
+| 2 (Bakara) | yazıldı (59 öbek, 941 dipnot), iki defa okundu, yayında; PDF `mihrab-2.pdf` 190 sayfa |
+| **3'ten (Âl-i İmrân) itibaren** | **sıradaki iş** |
 
-38 sûre, 571 âyet, 74 öbek, 1220 dipnot; PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (39 ünite).
+Toplam 39 sûre, 857 âyet, 133 öbek, 2161 dipnot; ilk PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (49 ünite).
 
 ## Nasıl çalışılır (depo kökünden; klasör `tools/medreseler/kaynak/safvet/`)
 1. `python3 …/ara.py indir` kaynakları `/home/claude/kay`'a indirir. `ara.py s byz 5/286 3` sayfa okur, `ara.py kes "ibare"` arar, `ara.py h bhr 4474` hadis okur, `ara.py hb bhr "ibare"` hadis arar.
@@ -36,3 +37,4 @@ Taberî (Türkî, Hicr) · el-Keşşâf (Dâru'l-kitâbi'l-Arabî) · Râzî (İ
 - Felak–Nâs: sûrelerin büyü olayı üzerine indiği rivayeti Buhârî'de yok; İbn Kesîr ayrıntılı anlatımı garip buluyor. Nüzûl'e konmadı.
 - Tefsir kitaplarının sûre sonlarındaki “kim bu sûreyi okursa…” rivayetleri alınmadı.
 - Metni bir hoca görmedi.
+- Bakara 2/282 tek başına A5 sayfadan uzundur; PDF'te meali sonraki sayfaya geçer. Bakara'da belâgat Beyzâvî ve Nesefî'den alındı; Ebüssuûd ve Râzî'ye bakılmadı.
