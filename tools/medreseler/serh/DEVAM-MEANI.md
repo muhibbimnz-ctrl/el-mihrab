@@ -1,17 +1,18 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–100. ünite yazıldı ve derlendi (hata 0, 1251 dipnot, 440 soru). 92–100: istifham, emir, nehiy, nida, fasıl–vasıl (tarif ve altı hâl). Metnin 82.174 kelimesinden 45.384’ü kaldı.
-**Sıradaki:** 101. ünite, metinde `(أَمَّا كَمَالُ الِانْقِطَاعِ)` (Desûkî 2/474; 2/512’ye kadar okundu, 2/513’ten devam).
+**Durum:** 1–125. ünite yazıldı (hata 0, 1519 dipnot, 547 soru). Meânî fenni terim cetveliyle bitti (125). Kalan metin 35.809 kelime.
+**Sıradaki:** 126. ünite, beyân fenni: `قدمه على البديع` (Desûkî 3. cilt başı). 2. cilt sonuna kadar okundu.
+**Uzun öbekler:** `python3 tools/medreseler/kaynak/meani-arac/olc.py 1` listeler; bölme mizanpaj aşamasında, PDF’te gerçekten taşanlara yapılır.
 **92 sonrası yenilikler:** `meani-ayet.txt` (`s:a | metindeki ibare`, metin sırasıyla; meani-metin.py harekeli âyetle değiştirir). Harekeli Telhîs (`meani-telhis.txt`) hâl bahsinde “دون الحصول لكونه منفيا”ya kadar hazır; Kur’an kelimeleri ve beyitler oraya yazılmaz. Her öbekte en az bir `k:` bulunur. `p:` satırında harekesiz yazılır, ة→ه, ى→ي; ؤ ve ئ kalır. `or:` satırında ة kalır. Sayfa okumak: `python3 /tmp/yaz.py 2 513-526` → /tmp/d1.txt, Read aracıyla açılır.
 **Yapılmayanlar:** hiçbir ünitenin ikinci (yalnız Türkçe) okuması; 58–91’in PDF’i, uzun öbek ve doluluk ölçümü; PDF sayfalarından 1–29’un bir kısmına ve 39–91’e bakılması; telefon ekranında yalnız 8, 11, 32, 34, 36–38’e bakıldı; `--fark`, `dene.py`, `kontrol.py`; mukaddime; `meani-notlar.txt`’de 58 ve sonrasının nüsha farkları; el-Mutavvel ile Şürûhu’t-Telhîs’in dahili tarayıcıda aranması (Şâmile ad aramasında çıkmadı).
 
 ## Kalan üniteler
-92 هل basit/mürekkeb, ما ve من · 93 أي, كم, كيف, أين, متى, أيان, أنى · 94 istifhamın başka mânâları («أيقتلني والمشرفي مضاجعي» İmruülkays: mea 2/7, idah 138, del 117) · emir, nehiy, nidâ · fasıl–vasıl · îcâz, ıtnâb, müsâvât · **meânî terim cetveli** · beyân ve **cetveli** · bedî‘ ve **cetveli** · hâtime. Sonra bütün kitabın ikinci okuması, mukaddime, görüntü denetimi, kayıt, yayın.
+Beyân ve **cetveli** · bedî‘ ve **cetveli** · serikât, hâtime. Sonra bütün kitabın ikinci okuması, mukaddime, görüntü denetimi, kayıt, yayın.
 
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
 ## Kaynakları kurma (her yeni oturumda, bir defa)
-`bash tools/medreseler/kaynak/meani-kur.sh` — OpenITI metinlerini `/home/claude/kay`’a indirir, Şâmile alıntılarını (hiz, yak, teb, mun) yazar, betikleri `/tmp`’ye koyar. Yeni bir Şâmile alıntısı eklenince bu dosyaya da eklenir. Kontrol: `bash /tmp/der.sh` → 91 ünite, hata 0.
+`bash tools/medreseler/kaynak/meani-kur.sh` — OpenITI metinlerini `/home/claude/kay`’a indirir, Şâmile alıntılarını (hiz, yak, teb, mun) yazar, betikleri `/tmp`’ye koyar. Yeni bir Şâmile alıntısı eklenince bu dosyaya da eklenir. Kontrol: `bash /tmp/der.sh` → hata 0.
 - `python3 /tmp/yaz.py 2 363-373 374-384` → Desûkî sayfaları `/tmp/d1.txt`, `/tmp/d2.txt` (bir parça 27 KB’ı geçmesin, çıktı kesilir).
 - `bash /tmp/der.sh` metin + üniteler + JSON. `bash /tmp/pdf.sh <ilk sayfa>` PDF ve doluluk. `CHROME=… python3 /tmp/ayrik.py | grep uzun` → [] olmalı.
 - `CHROME=… python3 /tmp/cek.py 32,34 <toplam ünite> /tmp/ek [gece]` telefon ekranı.
