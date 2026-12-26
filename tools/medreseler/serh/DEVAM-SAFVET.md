@@ -1,6 +1,6 @@
 # Safvet Dirâsesi: Türkçe tefsir (el-Mihrâb Tefsiri)
 
-Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAYINDA** (sw v1171). Sıradaki iş: **Bakara 1'den** başlamak. Yarım sûre yayınlanmaz.
+Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAYINDA** (sw v1172). Sıradaki iş: **Bakara 1'den** başlamak. Yarım sûre yayınlanmaz.
 
 | Sûreler | Durum |
 |---|---|
