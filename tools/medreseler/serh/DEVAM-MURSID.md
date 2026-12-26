@@ -14,5 +14,24 @@ Dal: `claude/1sinif-mursid` (yalnız bu dala gönderilir). Komut: `KOMUT-RUMUZLU
 37 Haccın rükün ve vâcipleri 229–236 · 38 İhramdan sa‘ye 237–255 · 39 Minâ, Arafat, Müzdelife 256–271 · 40 İhram yasakları 272–281 · 41 Umre ve ziyaret 282–290
 42 Tevbe ve takvâ 291–294 · 43 Uzuvları korumak 295–299 · 44 Kalbi temizlemek 300–304 · 45 Muhasebe ve makamlar 305–312 · 46 Hâtime 313–317
 
-## Durum
-Metin kuruldu (317 beyit, `kaynak/mursid.txt`). Üniteler yazılıyor.
+## Durum: bitti (hoca okuması bekliyor)
+Mukaddime ve 46 ünite yazıldı: 317 beyit, 610 dipnot, 55 âyet, 106 hadis, 186 soru. `serh-kur.py mursid` hata 0; `serh.py mursid --fark` fark 0. Tercüme Arapça metinle karşılaştırıldı, Türkçesi baştan okundu; ikisi de yapay zekâ okumasıdır, bir hoca görmedi.
+
+## Bilinmesi gerekenler
+- Dipnotların çoğu Meyyâre'dendir (dur). İkinci kaynak (semr, savi) fıkıh ünitelerinin hepsinde değil, yirmi kadar yerde vardır. Desûkî, İbn Cüzey ve Senûsî şerhi tarandı, atıf yapılmadı.
+- `muhtasar` ve `umm` tarama metnidir. Muhtasarın sayfa numarası bir iki sayfa oynayabilir.
+- `data/medreseler/metin/mursid.json` daha önce Meyyâre'nin harekesiz şerh metnini taşıyordu; `serh.py` onun üzerine bu kitabın metnini yazdı. Eski içerik git geçmişindedir. Kayıt sırasında `mursid-1`, `mursid-2` dosyalarının durumuna da bakılmalıdır.
+- Kayıt (`medreseler-veri.js`), PDF ve yayın yapılmadı.
+
+## Bulunamayan kaynaklar
+İbn Hamdûn hâşiyesi, İbnü'l-Hâcc ve Muhtâr eş-Şinkītî şerhi açılamadı (archive.org indirmesi ve bazı siteler bu ortamda kapalıydı). Tasavvufta Gazzâlî'nin sözleri Meyyâre'nin naklinden alındı.
+
+## Hocaya sorulacaklar
+1. Beyit 268: Meyyâre baskısının metninde “الصبح”, öbür nüshalarda ve kendi şerhinde “الظهر”. Öğle alındı.
+2. Beyit 314: nâzım 314 der, metin 317 beyittir. Muhtasarın nâşiri fazlayı hâtimeye verir.
+3. Beyit 215 (`أو أنف ورد`) ve 224 (`لرفض ما بني`): nüsha farkı; seçilen okuyuş uygun mu?
+4. Beyit 45: “kader”in cümledeki yeri ve tercümesi.
+5. Mukallidin imanı bahsi (ünite 3) ilk sınıf için bu ölçüde kalsın mı?
+6. Çalgı hükmü (ünite 43) Meyyâre'nin naklettiği gibi verildi; ayrıca açıklansın mı?
+7. Ünite 46: vesile ile dua ve Hidâye'deki “hakkı için” kaydı bir arada uygun mu?
+8. Ünite 1'deki “ilim talep etmek” hadisi: sıhhat kaydı yeterli mi?
