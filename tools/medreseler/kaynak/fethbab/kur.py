@@ -4,7 +4,7 @@ Biçim:  # Ünite adı            · mk: / mt: el-Mihrâb mukaddimesi (yalnız i
  h: > son kelimeler | Türkçe başlık     (şerhin kendi ara başlığı)
  m: harekeli en-Nukāye parçası          (depodaki %% metniyle ve şerhteki parantezlerle kelime kelime karşılaştırılır)
  mt: parçanın tercümesi
- a: > son kelimeler                     (şerhten sıradaki parça, bu kelimelerin sonuna kadar)
+ a: > son kelimeler                     (şerhten sıradaki parça, bu kelimelerin sonuna kadar; a: > +N = sıradaki N paragraf)
  t: tercüme; {…} = en-Nukāye'nin sözü   · k: izah … [[anahtar c/s|sayfadaki ibare]]  ·  [[h:bukhari 71|ibare]]
  oz: özet · al: mesele | cevabı"""
 import json,re,sys,os,glob,importlib.util
@@ -46,6 +46,14 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
     def al(son,y):
         global yer
         q=nz(son).split();i=yer
+        if son[0]=='+':   # +N = sıradaki N paragraf
+            n=int(son[1:]);j=yer+1
+            while j<len(T):
+                if T[j][2] and T[j-1][1]==T[j][1]:
+                    n-=1
+                    if not n:break
+                j+=1
+            r=T[yer:j];yer=j;return r
         while i<len(T):
             j=i;k=0
             while j<len(T) and k<len(q):
@@ -110,7 +118,7 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
             elif k=='al':U['al'].append([x.strip() for x in v.split(' | ')])
             else:HATA.append(f'{y} satır türü? {k}')
         for o in U['o']:
-            ar=sum(len(x[1].split()) for c in o['c'] for x in c);tr=sum(len(x.split()) for x in o['t'])
+            ar=sum(len(x[1].split())-2*x[1].count('صلى الله عليه وسلم')-x[1].count('عليه الصلاة والسلام') for c in o['c'] for x in c);tr=sum(len(x.split()) for x in o['t'])
             if o['c'] and (not tr or ar>12 and tr<ar*.8):HATA.append(f'{os.path.basename(f)} KISA TERCÜME {tr}/{ar} {o["s"]}')
             if o['c'] and len(o['t'])!=len(o['c']):HATA.append(f'{os.path.basename(f)} paragraf sayısı {len(o["c"])}≠{len(o["t"])} {o["s"]} {o["t"][0][:40] if o["t"] else ""}')
         if len(U['al'])<3 or not U['oz']:HATA.append(os.path.basename(f)+' özet/mesele eksik')
