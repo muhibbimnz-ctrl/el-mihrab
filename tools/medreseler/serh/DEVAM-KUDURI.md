@@ -18,13 +18,14 @@ PDF: `python3 tools/medreseler/pdf_serh.py kuduri "Muhtasarü’l-Kudûrî" "م�
 | Abdest, gusül | 1–5 | evet | yazarken yapıldı | hayır |
 | Sular, kuyu, artık | 6–10 | evet | yazarken yapıldı | hayır |
 | Teyemmüm, mest | 11–14 | evet | yazarken yapıldı | hayır |
+| Hayız, nifas, necâset, istincâ | 15–22 | evet | yazarken yapıldı | hayır |
 
-Sıradaki: hayız, istihâze, nifas (Lübâb 1/42–49), necâsetler ve istincâ (1/49–54); sonra Kitâbü's-Salât (1/55). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+**Kitâbü't-Tahâret bitti.** Sıradaki: Kitâbü's-Salât (Lübâb 1/55'ten, Cevhere 1/41, Hidâye 1/40, Tashîh s. 153). Tashîh'in alınmayan sayfaları `shamela_open_many` ile alınır (sayfa numarası − 15 = Şâmile sayfası). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
 
 ## Mizanpaj notu
 Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler ve boşluk bırakır. `hd:` için adı `medreseler.js` > `HDA`'da bulunan kitap seçilir.
 
-## Boy hesabı
-İlk 14 ünite metnin 1237 kelimesidir (bütünün yaklaşık %3'ü) ve PDF'te 108 sayfadır. Aynı sıklıkla kitap 450'den çok ünite, 3500 sayfa kadar olur. Sıklık kullanıcıya soruldu (cevap gelince buraya yazılır).
+## Boy (kullanıcı kararı, 26 Aralık 2026)
+Kitabın TAMAMI ilk 14 ünitenin genişliğinde yazılır; muamelât ve ukûbât bahisleri dahil hiçbir yer kısaltılmaz. Boy tekrar sorulmaz. Ünite sayısı artınca `kaynak.json` > `basi` büyütülür (en çok 10 dosya; 450 ünite için 50).
