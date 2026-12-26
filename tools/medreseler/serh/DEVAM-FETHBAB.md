@@ -18,42 +18,42 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 
 | Ünite | Konu | Sayfa | Yazıldı | Birinci okuma | İkinci okuma |
 |---|---|---|---|---|---|
-| 1-001 | Ali el-Kārî'nin mukaddimesi | 1/31–35 | evet | yapılmadı | yapılmadı |
-| 1-002 | en-Nukāye'nin hutbesi | 1/35–40 | evet | yapılmadı | yapılmadı |
-| 1-003 | Abdestin farzları | 1/41–46 | evet | yapılmadı | yapılmadı |
-| 1-004 | Sünnetler: besmele, eller, misvak | 1/46–49 | evet | yapılmadı | yapılmadı |
-| 1-005 | Mazmaza, hilâlleme, teslîs | 1/50–53 | evet | yapılmadı | yapılmadı |
-| 1-006 | Mesh, niyet, tertip, vilâ, müstehaplar | 1/53–57 | evet | yapılmadı | yapılmadı |
-| 1-007 | Edepler, mekruhlar, abdesti bozan çıkışlar | 1/58–62 | evet | yapılmadı | yapılmadı |
-| 1-008 | Kusma, uyku, bayılma | 1/62–68 | evet | yapılmadı | yapılmadı |
-| 1-009 | Kahkaha, dokunma | 1/68–71 | evet | yapılmadı | yapılmadı |
-| 1-010 | Guslün farzları ve sünnetleri | 1/71–75 | evet | yapılmadı | yapılmadı |
-| 1-011 | Guslü gerektirenler, sünnet gusüller | 1/75–81 | evet | yapılmadı | yapılmadı |
-| 1-012 | Suların kısımları | 1/81–87 | evet | yapılmadı | yapılmadı |
-| 1-013 | Suda ölen canlı, sıkılmış ve kullanılmış su | 1/87–90 | evet | yapılmadı | yapılmadı |
-| 1-014 | Tabaklama; ölü hayvanın parçaları | 1/90–94 | evet | yapılmadı | yapılmadı |
-| 1-015 | Kuyunun boşaltılması | 1/95–98 | evet | yapılmadı | yapılmadı |
-| 1-016 | Kuyuya düşenler, necis sayılma vakti | 1/98–101 | evet | yapılmadı | yapılmadı |
-| 1-017 | Temiz ve necis artık | 1/101–104 | evet | yapılmadı | yapılmadı |
-| 1-018 | Mekruh ve şüpheli artık, ter | 1/104–108 | evet | yapılmadı | yapılmadı |
-| 1-019 | Teyemmüm: mahiyeti ve özürler | 1/108–112 | evet | yapılmadı | yapılmadı |
-| 1-020 | Teyemmümün yapılışı, neyle ve niyeti | 1/112–116 | evet | yapılmadı | yapılmadı |
-| 1-021 | Teyemmümün vakti, bozulması, suyun aranması | 1/116–121 | evet | yapılmadı | yapılmadı |
-| 1-022 | Mestler üzerine mesh | 1/121–124 | evet | yapılmadı | yapılmadı |
-| 1-023 | Meshin şartı, sargı, sarık | 1/124–128 | evet | yapılmadı | yapılmadı |
-| 1-024 | Meshin süresi, bozulması, yırtık | 1/128–132 | evet | yapılmadı | yapılmadı |
-| 1-025 | Hayız: tarif, süre, temizlik | 1/132–138 | evet | yapılmadı | yapılmadı |
-| 1-026 | Hayızlının sakınacakları | 1/138–143 | evet | yapılmadı | yapılmadı |
-| 1-027 | Hayzın kesilmesi, nifas | 1/143–146 | evet | yapılmadı | yapılmadı |
-| 1-028 | İstihâza ve özür sahipleri | 1/146–150 | evet | yapılmadı | yapılmadı |
-| 1-029 | Necâsetin giderilmesi, meni | 1/151–155 | evet | yapılmadı | yapılmadı |
-| 1-030 | Mest, yer; hafif ve ağır necâset | 1/156–162 | evet | yapılmadı | yapılmadı |
-| 1-031 | Affedilen miktar, öteki temizlenmeler | 1/162–165 | evet | yapılmadı | yapılmadı |
-| 1-032 | İstincâ | 1/165–170 | evet | yapılmadı | yapılmadı |
-| 1-033 | Kıble ve helâ âdâbı | 1/170–174 | evet | yapılmadı | yapılmadı |
+| 1-001 | Ali el-Kārî'nin mukaddimesi | 1/31–35 | evet | yapıldı (26.12) | yapılmadı |
+| 1-002 | en-Nukāye'nin hutbesi | 1/35–40 | evet | yapıldı (26.12) | yapılmadı |
+| 1-003 | Abdestin farzları | 1/41–46 | evet | yapıldı (26.12) | yapılmadı |
+| 1-004 | Sünnetler: besmele, eller, misvak | 1/46–49 | evet | yapıldı (26.12) | yapılmadı |
+| 1-005 | Mazmaza, hilâlleme, teslîs | 1/50–53 | evet | yapıldı (26.12) | yapılmadı |
+| 1-006 | Mesh, niyet, tertip, vilâ, müstehaplar | 1/53–57 | evet | yapıldı (26.12) | yapılmadı |
+| 1-007 | Edepler, mekruhlar, abdesti bozan çıkışlar | 1/58–62 | evet | yapıldı (26.12) | yapılmadı |
+| 1-008 | Kusma, uyku, bayılma | 1/62–68 | evet | yapıldı (26.12) | yapılmadı |
+| 1-009 | Kahkaha, dokunma | 1/68–71 | evet | yapıldı (26.12) | yapılmadı |
+| 1-010 | Guslün farzları ve sünnetleri | 1/71–75 | evet | yapıldı (26.12) | yapılmadı |
+| 1-011 | Guslü gerektirenler, sünnet gusüller | 1/75–81 | evet | yapıldı (26.12) | yapılmadı |
+| 1-012 | Suların kısımları | 1/81–87 | evet | yapıldı (26.12) | yapılmadı |
+| 1-013 | Suda ölen canlı, sıkılmış ve kullanılmış su | 1/87–90 | evet | yapıldı (26.12) | yapılmadı |
+| 1-014 | Tabaklama; ölü hayvanın parçaları | 1/90–94 | evet | yapıldı (26.12) | yapılmadı |
+| 1-015 | Kuyunun boşaltılması | 1/95–98 | evet | yapıldı (26.12) | yapılmadı |
+| 1-016 | Kuyuya düşenler, necis sayılma vakti | 1/98–101 | evet | yapıldı (26.12) | yapılmadı |
+| 1-017 | Temiz ve necis artık | 1/101–104 | evet | yapıldı (26.12) | yapılmadı |
+| 1-018 | Mekruh ve şüpheli artık, ter | 1/104–108 | evet | yapıldı (26.12) | yapılmadı |
+| 1-019 | Teyemmüm: mahiyeti ve özürler | 1/108–112 | evet | yapıldı (26.12) | yapılmadı |
+| 1-020 | Teyemmümün yapılışı, neyle ve niyeti | 1/112–116 | evet | yapıldı (26.12) | yapılmadı |
+| 1-021 | Teyemmümün vakti, bozulması, suyun aranması | 1/116–121 | evet | yapıldı (26.12) | yapılmadı |
+| 1-022 | Mestler üzerine mesh | 1/121–124 | evet | yapıldı (26.12) | yapılmadı |
+| 1-023 | Meshin şartı, sargı, sarık | 1/124–128 | evet | yapıldı (26.12) | yapılmadı |
+| 1-024 | Meshin süresi, bozulması, yırtık | 1/128–132 | evet | yapıldı (26.12) | yapılmadı |
+| 1-025 | Hayız: tarif, süre, temizlik | 1/132–138 | evet | yapıldı (26.12) | yapılmadı |
+| 1-026 | Hayızlının sakınacakları | 1/138–143 | evet | yapıldı (26.12) | yapılmadı |
+| 1-027 | Hayzın kesilmesi, nifas | 1/143–146 | evet | yapıldı (26.12) | yapılmadı |
+| 1-028 | İstihâza ve özür sahipleri | 1/146–150 | evet | yapıldı (26.12) | yapılmadı |
+| 1-029 | Necâsetin giderilmesi, meni | 1/151–155 | evet | yapıldı (26.12) | yapılmadı |
+| 1-030 | Mest, yer; hafif ve ağır necâset | 1/156–162 | evet | yapıldı (26.12) | yapılmadı |
+| 1-031 | Affedilen miktar, öteki temizlenmeler | 1/162–165 | evet | yapıldı (26.12) | yapılmadı |
+| 1-032 | İstincâ | 1/165–170 | evet | yapıldı (26.12) | yapılmadı |
+| 1-033 | Kıble ve helâ âdâbı | 1/170–174 | evet | yapıldı (26.12) | yapılmadı |
 
 
-**Sıradaki:** Tahâret kitabı (1. PDF cildi, 33 ünite, 1/31–174) yazıldı; şimdi birinci ve ikinci okuma. Yazmaya 1/175, Kitâbü’s-Salât’tan (page_id 170) devam edilir. PDF bölmesi fethbab_pdf.py’ye yazılacak.
+**Sıradaki:** Tahâret kitabı (1. PDF cildi, 33 ünite, 1/31–174): birinci okuma bitti, şimdi ikinci okuma (yalnız Türkçe), sonra görüntü denetimi ve yayın. Yazmaya 1/175, Kitâbü’s-Salât’tan (page_id 170) devam edilir. PDF ciltleri `pdf-cilt.txt`’dedir.
 Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
 
 ## Yayın günü yapılacak

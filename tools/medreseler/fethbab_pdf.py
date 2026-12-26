@@ -24,7 +24,7 @@ CSS=FONT+"""
 """
 dip=lambda L:'<p class="dp">'+' '.join(f'<span><b>{a}.</b> {e(b)}</span>' for a,b in L)+'</p>' if L else ''
 def birim(i,z):
-    h=[f'<div class="un" id="u{i}"><h3>{e(z["t"])}</h3><p class="yr">{z["c"]}. cilt, s. {z["sf"].split("/")[1]}</p>']
+    h=[f'<div class="un" id="u{i}"><h3>{e(z["t"])}</h3><p class="yr">Basılı nüsha: {z["c"]}. cilt, s. {z["sf"].split("/")[1]}</p>']
     for o in z['o']:
         if o.get('h'):h.append(f'<h4 class="b">{e(o["h"][1])}</h4><p class="ar mbs">{e(o["h"][0])}</p>')
         if o.get('m'):h.append(f'<div class="mtn"><p class="et">EN-NUKĀYE</p><p class="ar">{e(o["m"])}</p><p class="t">{yz(o["mt"])}</p></div>')
@@ -33,14 +33,14 @@ def birim(i,z):
         if o['k']:h.append('<div class="iz"><p class="et">İZAH</p>'+''.join(f'<p>{yz(x)}</p>' for x in o['k'])+dip(o['d'])+'</div>')
     h.append('<div class="oz"><h4 class="b">Özet</h4><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['oz'])+'</ul><h4 class="b">Meseleler</h4>'+''.join(f'<div class="ms"><b>{j+1}. {yz(a)}</b><br>{yz(b)}</div>' for j,(a,b) in enumerate(z['al']))+'</div></div>');return ''.join(h)
 def cilt(c,sy):
-    U=[(i,z) for i,z in enumerate(D) if z['c']==c];css=CSS+f'@page{{@top-center{{content:"Fethu bâbi’l-inâye · {c}. cilt";font:8pt Sa;color:#6b6350}}}}'
+    U=[(i,z) for i,z in enumerate(D) if z['p']==c];css=CSS+f'@page{{@top-center{{content:"Fethu bâbi’l-inâye · {c}. cilt";font:8pt Sa;color:#6b6350}}}}'
     h=f'<div class="kp"><div class="ar">فتح باب العناية<br>بشرح النقاية</div><h1>Fethu bâbi’l-inâye<br>bi-şerhi’n-Nukāye</h1><p>Metin: Sadrüşşerîa<br>Şerh: Ali el-Kārî</p><p>Arapça metin, tam tercüme ve izah</p><div class="ci">{c}. cilt<br>{e(CILT[c-1])}</div><br><small>el-Mihrâb · el-mihrab.com</small></div>'
     mk=next((z for _,z in U if z.get('mk')),None)
     if mk:h+='<div class="on"><h2>Mukaddime</h2>'+''.join(f'<h4>{e(b)}</h4>' if a=='mb' and b!='Mukaddime' else '' if a=='mb' else f'<p>{yz(b)}</p>' for a,b in mk['mk'])+dip(mk.get('md',{}).get('d',[]))+'</div>'
     h+='<div class="on ic"><h2>İçindekiler</h2>'+''.join(f'<a href="#u{i}"><span>{e(z["t"])}</span><i>{sy.get(f"u{i}","000")}</i></a>' for i,z in U)+'</div>'+''.join(birim(i,z) for i,z in U)
     return f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>Fethu bâbi’l-inâye, {c}. cilt</title><style>{css}</style>{h}',[f'u{i}' for i,_ in U]
 if __name__=='__main__':
-    for c in map(int,sys.argv[1:] or sorted({z['c'] for z in D})):
+    for c in map(int,sys.argv[1:] or sorted({z['p'] for z in D})):
         sy={}
         with sync_playwright() as p:
             for tur in(1,2):

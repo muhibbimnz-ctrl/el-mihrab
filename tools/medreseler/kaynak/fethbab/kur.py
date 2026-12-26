@@ -30,6 +30,7 @@ def dip(q,y):
         if len(z)<8 or z not in YK[k].get(c,''):HATA.append(f'{y} İBARE YOK {q} → {[a for a in YK[k] if z in YK[k][a]][:4]}')
         else:OK.add(q)
     return AD[k][0]+', '+(p if not AD[k][1] else 's. '+p.split('/')[1])
+PC=[[y.strip() for y in x.split('|')] for x in open(D+'pdf-cilt.txt',encoding='utf8') if x.strip() and x[0]!='#']   # PDF ciltleri
 Z=[];say=dict(a=0,t=0,d=0,k=0,m=0)
 for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'unite/*.txt')})):
     T=[];M=[];pg=''
@@ -113,10 +114,12 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
             if o['c'] and len(o['t'])!=len(o['c']):HATA.append(f'{os.path.basename(f)} paragraf sayısı {len(o["c"])}≠{len(o["t"])} {o["s"]} {o["t"][0][:40] if o["t"] else ""}')
         if len(U['al'])<3 or not U['oz']:HATA.append(os.path.basename(f)+' özet/mesele eksik')
         if mk:U['mk']=mk
+        ad=os.path.basename(f)[:-4];U['p']=next((i for i,x in enumerate(PC,1) if x[1]<=ad<=x[2]),0)
+        if not U['p']:HATA.append(ad+' hiçbir PDF cildinde değil')
         U['c']=int(C);sy=[o['s'] for o in U['o']];U['sf']=sy[0].split('–')[0]+'–'+re.split('[/–]',sy[-1])[-1];Z.append(U)
     if py!=len(''.join(MM)):HATA.append(f'{C}. cilt: şerh parantezlerinde geçmeyen metin: {"".join(MM)[py:py+40]}')
     print(f'{C}. cilt: kalan şerh {len(T)-yer} kelime, kalan metin {len(M)-my} kelime · sıradaki:',' '.join(x[0] for x in T[yer:yer+8]))
 os.makedirs('data/medreseler/serh/fethbab',exist_ok=True);W=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 for i,u in enumerate(Z):W(f'data/medreseler/serh/fethbab/{i}.json',u)
-W('data/medreseler/serh/fethbab.json',[{'t':u['t'],'c':u['c'],'sf':u['sf']} for u in Z]);json.dump(sorted(OK),open(OB,'w',encoding='utf8'),ensure_ascii=False,indent=0)
+W('data/medreseler/serh/fethbab.json',[{'t':u['t'],'c':u['c'],'p':u['p'],'sf':u['sf']} for u in Z]);json.dump(sorted(OK),open(OB,'w',encoding='utf8'),ensure_ascii=False,indent=0)
 print(len(Z),'ünite ·',say,'· hata',len(HATA));[print('  ',h) for h in HATA[:60]]
