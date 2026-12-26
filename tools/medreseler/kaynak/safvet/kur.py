@@ -54,7 +54,7 @@ def oku(f):
         t=re.sub(r'\s*\[\[(.+?)\]\]',f2,t).replace("'",'’')
         if '[[' in t or ']]' in t:HATA.append(y+' dipnot biçimi')
         if k=='l:':
-            a,_,b=t.partition(' | ');assert b,y;c['lu'].append([a.strip(),b.strip()])
+            a,_,b=t.partition(' | ');assert b,y;c['lu'].append([a.strip().replace('\u06df',''),b.strip()])
         else:H[{'g:':'g','n:':'nu','t:':'te','b:':'be','f:':'fa'}[k]].append(t)
     return U
 U={}
@@ -77,10 +77,10 @@ for s,u in sorted(U.items()):
     else:tam.append(s)
     ds+=len(u['d']);ay+=b-1;kel+=len(re.sub(r'\[\^\d+\]','',' '.join(u['g']+[x if isinstance(x,str) else x[1] for o in u['o'] for z in('nu','lu','te','be','fa') for x in o.get(z,[])])).split())
     json.dump(u,open(f'data/safvet-tr/{s}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-yf=D+'YAYIN.txt';PD={}   # YAYIN.txt: her satır "1 78-114 | safvet-tr-1" (yayındaki sûreler | PDF cildi)
+yf=D+'YAYIN.txt';PD={}   # YAYIN.txt: her satır "1 78-114 | mihrab-1" (yayındaki sûreler | PDF cildi)
 for l in (open(yf,encoding='utf8') if os.path.exists(yf) else []):
     if not l.strip() or l[0]==';':continue
-    a,_,b=l.strip().partition(' | ')
+    a,b=l.strip().split(' | ')[:2]
     for x in a.split():
         i,_,j=x.partition('-')
         for n in range(int(i),int(j or i)+1):PD[n]=b

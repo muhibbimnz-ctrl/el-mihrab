@@ -1,27 +1,25 @@
 # Safvet Dirâsesi: Türkçe tefsir (el-Mihrâb Tefsiri)
 
-Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): YAYINDA DEĞİL.** Fâtiha ile Amme cüzünden 12 sûre yazıldı; cüz bitmeden yayınlanmaz.
+Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAYINDA** (sw v1171). Sıradaki iş: **Bakara 1'den** başlamak. Yarım sûre yayınlanmaz.
 
 | Sûreler | Durum |
 |---|---|
-| 1 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı |
-| 78, 79, 105–114 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı |
-| **80–104** | **sıradaki iş** (80'den başla) |
-| 2'den itibaren | Amme cüzü yayınlandıktan sonra |
+| 1, 78–114 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı, yayında |
+| **2'den itibaren** | **sıradaki iş** |
 
-13 sûre, 141 âyet, 26 öbek, 420 dipnot. Taslak PDF 67 sayfa.
+38 sûre, 571 âyet, 74 öbek, 1220 dipnot; PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (39 ünite).
 
 ## Nasıl çalışılır (depo kökünden; klasör `tools/medreseler/kaynak/safvet/`)
 1. `python3 …/ara.py indir` kaynakları `/home/claude/kay`'a indirir. `ara.py s byz 5/286 3` sayfa okur, `ara.py kes "ibare"` arar, `ara.py h bhr 4474` hadis okur, `ara.py hb bhr "ibare"` hadis arar.
 2. Metin `unite/SSS.txt`'ye yazılır (biçim `kur.py` başında). `kur.py` derler; dipnot ibaresini o sayfada arar, dipnotsuz paragrafı, 38 kelimeyi aşan cümleyi, tek tefsire dayanan öbeği ve “sen” hitabını hata sayar.
 3. `CHROME=… python3 …/ekran.py [sûre]` telefon, tablet, bilgisayar, gece ve cihaza kaydı dener (yazılmış bütün sûreleri yayında sayar). Görüntüler `/tmp/sfv`.
-4. `CHROME=… python3 …/pdf.py safvet-tr-1 "Fâtiha ve Amme cüzü" 1 78-114` PDF üretir. Yazı tipleri: `/tmp/amiri` (`npm pack @fontsource/amiri`), `/tmp/amiriq` (`@fontsource/amiri-quran`).
+4. `CHROME=… python3 …/pdf.py mihrab-1 "Fâtiha ve Amme cüzü" 1 78-114` PDF üretir. Yazı tipleri: `/tmp/amiri` (`npm pack @fontsource/amiri`), `/tmp/amiriq` (`@fontsource/amiri-quran`).
 5. Terimler: `terimler.txt`.
 
 Çalışma sırası: Beyzâvî ve Nesefî o sûrede baştan sona okunur; ihtilafta Taberî ve İbn Kesîr'e, belâgatta Ebüssuûd ve el-Keşşâf'a, sûreler arası bağda Ebû Hayyân'a (10. cilt), hükümde el-Hidâye'ye, hadiste asıl kitaba bakılır.
 
 ## Cüz bitince (yayın)
-`YAYIN.txt` satırının başındaki `;` kaldırılır → `kur.py` → `pdf.py` → son `main` birleştirilir → `sw.js` sürümü artırılır → `medrese.js`'teki Safvet kartının açıklamasına Türkçe tefsir eklenir → README notu → `kontrol.py`, `ekran.py`, `bash tools/yayin.sh`, `medreseler/dene.py` → `main`. Liste boşken sayfada hiçbir şey değişmez.
+`YAYIN.txt`'in **sonuna** `2 | mihrab-2 | Bakara` gibi bir satır eklenir → `kur.py` → `mds.py` (kitap üniteleri ve sayılar) → `pdf.py` → son `main` birleştirilir → `sw.js`, `medreseler.js?v=`, `medreseler-veri.js?v=` artırılır (sw.js ve medreseler.html) → `medrese.js`'te Safvet kartının açıklaması → `node tools/arama/uret.js` → README notu → `kontrol.py`, `ekran.py`, `medreseler/dene.py mihrab celaleyn`, `bash tools/yayin.sh` → `main`.
 
 ## Kaynaklar (OpenITI; Şâmile nüshaları, basılı cilt/sayfa)
 Taberî (Türkî, Hicr) · el-Keşşâf (Dâru'l-kitâbi'l-Arabî) · Râzî (İhyâü't-türâs) · Kurtubî (Dâru'l-kütübi'l-Mısriyye) · Beyzâvî (Mar'aşlî) · Ebüssuûd (İhyâü't-türâs) · İbn Kesîr (Sâmî Selâme, Taybe) · Ebû Hayyân (Dâru'l-fikr) · Nesefî (Büdeyvî) · el-Hidâye (Tallâl Yûsuf).

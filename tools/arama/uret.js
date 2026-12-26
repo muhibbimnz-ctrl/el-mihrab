@@ -48,13 +48,13 @@ for(const k of Object.keys(OKU)){const [ad,ar,mu,vf,il,tan]=K[k],yol='ders/'+slu
  B=B.filter(b=>b[0]);
  const med=M.filter(m=>m.s.some(s=>s[0].split(' ').includes(k))).map(m=>m.ad),kisi=mu&&!/bilinmiyor|nisbet/.test(mu);
  const govde=`<h1>${e(ad)}</h1><p class="ar buyuk" lang="ar" dir="rtl" style="text-align:left">${e(ar)}</p><p class="kunye">${e([mu,vf&&(/yy/.test(vf)?vf:'ö. '+vf),ILIM[il]].filter(Boolean).join(' · '))}</p>
-<p>${e(tan)}</p><p>${SERH[k]?`El-Mihrâb’da ${OKU[k]} ünite hâlinde Arapça metni, Türkçe tercümesi ve geniş açıklamasıyla okunur; her ünitede kelime, alıştırma ve ezber çalışması vardır.`:`El-Mihrâb’da Arapça metni ${OKU[k]} bölüm hâlinde okunur.`}</p>
+<p>${e(tan)}</p><p>${k==='mihrab'?`El-Mihrâb’da ${OKU[k]} ünite hâlinde okunur: âyet, Elmalılı meali, lügat, tefsir ve belâgat; her bilginin kaynağı dipnotta.`:SERH[k]?`El-Mihrâb’da ${OKU[k]} ünite hâlinde Arapça metni, Türkçe tercümesi ve geniş açıklamasıyla okunur; her ünitede kelime, alıştırma ve ezber çalışması vardır.`:`El-Mihrâb’da Arapça metni ${OKU[k]} bölüm hâlinde okunur.`}</p>
 <a class="btn" href="../medreseler.html#k-${k}">Kitabı aç ve oku</a>
 ${med.length?`<h2>Okutulduğu medreseler</h2><p>${e(med.join(', '))}</p>`:''}
 <h2>${SERH[k]?'Üniteler':'Bölümler'}</h2><ul class="liste">${B.slice(0,150).map((b,i)=>`<li${arapca(b[0])&&!/[a-zçğıöşü]/i.test(b[0])?' class="ar" lang="ar" dir="rtl"':''}>${e(b[0])}${b[1]?`<small>${e(b[1])}</small>`:''}</li>`).join('')}</ul>${B.length>150?`<p>…ve ${B.length-150} bölüm daha.</p>`:''}`;
- yaz({yol,kok:'../',baslik:`${ad} (${ar}) ${SERH[k]?'– Arapça metin, tercüme ve şerh':'– Arapça metin'} | el-Mihrâb`,tanim:`${ad}: ${tan} ${SERH[k]?'Arapça metin, Türkçe tercüme, açıklama ve alıştırmalar':'Arapça metni'} el-Mihrâb Medrese bölümünde ücretsiz.`,govde,
+ yaz({yol,kok:'../',baslik:`${ad} (${ar}) ${k==='mihrab'?'– Türkçe tefsir':SERH[k]?'– Arapça metin, tercüme ve şerh':'– Arapça metin'} | el-Mihrâb`,tanim:`${ad}: ${tan} ${k==='mihrab'?'':SERH[k]?'Arapça metin, Türkçe tercüme, açıklama ve alıştırmalar':'Arapça metni'} el-Mihrâb Medrese bölümünde ücretsiz.`,govde,
   ld:Object.assign({'@context':'https://schema.org','@type':'Book',name:ad,alternateName:ar,about:ILIM[il],url:SITE+'/'+yol,isAccessibleForFree:true,publisher:yayinci},kisi?{author:{'@type':'Person',name:mu}}:{})});
- (RAF[il]=RAF[il]||[]).push([yol,ad,ar,SERH[k]?'Metin, tercüme ve şerh':'Arapça metin'])}
+ (RAF[il]=RAF[il]||[]).push([yol,ad,ar,k==='mihrab'?'Türkçe tefsir':SERH[k]?'Metin, tercüme ve şerh':'Arapça metin'])}
 /* Dil dersleri */
 const DIL=[['arapca-ders','arapca-dersleri','Arapça Dersleri','Sıfırdan C2’ye Arapça ders kitabı','arapca-unite.html','Arapça'],['arapca-kelime','arapca-kelime-ogren','Arapça Kelime Öğren','Hikâyelerle Arapça kelime hazinesi','arapca-kelime.html','Arapça'],
 ['farsca-ders','farsca-dersleri','Farsça Dersleri','Sıfırdan C2’ye Farsça ders kitabı','farsca-unite.html','Farsça'],['farsca-kelime','farsca-kelime-ogren','Farsça Kelime Öğren','Hikâyelerle Farsça kelime hazinesi','farsca-kelime.html','Farsça'],

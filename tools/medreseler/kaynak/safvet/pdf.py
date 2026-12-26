@@ -21,7 +21,7 @@ CSS=''.join(f"@font-face{{font-family:Am;font-weight:{w};{AR}src:url({F(A+str(w)
 .aym{font-family:Aq;font-size:15.5pt;line-height:2.05;text-align:center;direction:rtl;margin:0 0 4pt}.aym span{font:.7em Am;color:#b0852f;white-space:nowrap}.mea{font-size:9.8pt;color:#4a3f2c;text-align:center;margin:0}
 h4{font:700 9.4pt Sa;color:#8a6420;margin:9pt 0 3pt;break-after:avoid}.lu{break-inside:avoid;margin-bottom:-2pt;padding-top:8pt}.lu bdi{font-weight:700;color:#0f4a35;font-size:1.22em}
 sup{font:600 .64em Sa;line-height:0;vertical-align:baseline;position:relative;top:-.42em;color:#857455}.tk{white-space:nowrap}
-.dp{font:7.8pt/1.45 Sa;color:#6b6350;border-top:.5pt solid #d6c391;margin-top:7pt;padding-top:3pt}.dp span{margin-right:7pt}
+.dp{orphans:3;widows:3;font:7.8pt/1.45 Sa;color:#6b6350;border-top:.5pt solid #d6c391;margin-top:7pt;padding-top:3pt}.dp span{margin-right:7pt}
 """
 def yz(t):
     t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t));t=re.sub('[\u0621-\u064a\u0671][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a]',lambda m:f'<bdi dir="rtl" lang="ar">{m[0]}</bdi>',t)
@@ -38,10 +38,10 @@ def sureH(s,kisa):
         h+=dip(o['d'])+'</div>'
     return h
 def belge(sy):
-    h=f'<div class="kp"><div class="ar">صفوة التفاسير</div><h1>Safvet Dirâsesi<br>Türkçe Tefsir</h1><p>{e(BAS)}</p><br><small>Klasik tefsirlerden hazırlanmıştır. Meal: Elmalılı Muhammed Hamdi Yazır.<br>Bir hoca tarafından görülmemiştir.<br><br>el-Mihrâb · el-mihrab.com</small></div><div class="on ic"><h2>İçindekiler</h2>'+''.join(f'<a href="#s{s}"><span>{e(SURE[s-1])} sûresi</span><i>{sy.get(s,"000")}</i></a>' for s in SU)+'</div>'
+    h=f'<div class="kp"><div class="ar">تفسير المحراب</div><h1>el-Mihrâb Tefsiri</h1><p>{e(BAS)}</p><br><small>Klasik tefsirlerden hazırlanmıştır. Meal: Elmalılı Muhammed Hamdi Yazır.<br>Bir hoca tarafından görülmemiştir.<br><br>el-Mihrâb · el-mihrab.com</small></div><div class="on ic"><h2>İçindekiler</h2>'+''.join(f'<a href="#s{s}"><span>{e(SURE[s-1])} sûresi</span><i>{sy.get(s,"000")}</i></a>' for s in SU)+'</div>'
     for i,s in enumerate(SU):
-        k=i>0 and s>104 and SU[i-1]==s-1;h+=('' if k else '<div class="on"></div>')+sureH(s,k)
-    return f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>Safvet Dirâsesi Türkçe Tefsir: {e(BAS)}</title><style>{CSS}</style>{h}'
+        k=i>0 and s>77 and SU[i-1]==s-1;h+=('' if k else '<div class="on"></div>')+sureH(s,k)
+    return f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>el-Mihrâb Tefsiri: {e(BAS)}</title><style>{CSS}</style>{h}'
 sy={};y=C or f'data/medreseler/pdf/{AD}.pdf'
 with sync_playwright() as p:
     for tur in(1,2):
