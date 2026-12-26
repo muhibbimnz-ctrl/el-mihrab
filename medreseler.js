@@ -234,7 +234,15 @@ const HDA={bukhari:'Buhârî',muslim:'Müslim',abudawud:'Ebû Dâvûd',tirmidhi:
 /* tefsir düzeni: âyet · Elmalılı meali · Celâleyn metni (âyet lafzı ile müellif sözü iki renk) · tercüme ({…} âyetin mânâsı) · gerekiyorsa şerh ve dipnotları */
 const drk=t=>t.replace(/ +(?=[\u06d6-\u06dc])/g,'');/* durak işareti son harfin üstüne gelir */
 const tefDuz=c=>c.map(x=>x[1]).join(' '),rkm=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]),ayB=t=>yz(t).replace(/\{/g,'<b class="ay">').replace(/\}/g,'</b>');
-function tefCiz(k,n,p,Z){let i=0;const S=SURE[Z.s];
+/* parçalı tefsir (Nesefî): uzun metin kısa parçalara bölünür, her parçanın altında tercümesi, gerekiyorsa izahı; iki renk (o.f[j], o.c[j] ile aynı sırada) */
+const beyt=h=>h.replace(/¦([^¦]*)¦/g,(m,x)=>`<span class="byt">${x.replace(' … ','<br>')}</span>`);
+function tefParca(k,n,p,Z){let i=0;const S=SURE[Z.s];
+ $('ic').innerHTML=`<article class="mt sr tef nsf" style="--pt:${D.pt}px">${Z.mk?mukCiz(Z.mk):''}
+ ${Z.h!=null?`<div class="sbas"><h2>${S} sûresi</h2><p class="ar" lang="ar">سورة ${e(Z.ad)}</p></div>`:''}<h3>${bsl(Z.t)}</h3>${Z.g.map(x=>`<p>${yz(x)}</p>`).join('')}${Z.d.length?tefDip(Z.d):''}
+ ${Z.o.map(o=>`<section>${o.y.length?`<h4 class="ayn" id="a${o.n}">${S} ${Z.s}/${o.n}${o.m>o.n?'–'+o.m:''}</h4><p class="ar aym" lang="ar">${o.y.map((y,j)=>`${e(drk(y[0]))}\u00a0<span class="anu">﴿${rkm(o.n+j)}﴾</span>`).join(' ')}</p><p class="mea">${o.y.map((y,j)=>`${o.y.length>1?`<b>${o.n+j}.</b> `:''}${e(y[1])}`).join(' ')}<small>Elmalılı meali</small></p>`:''}
+ ${o.f.map((f,j)=>`<div class="prc"><p class="ns ar" lang="ar" data-x="${i++}">${beyt(o.c[j].map(x=>x[0]==='k'?`<span class="kl">${sozc(drk(x[1]))}</span>`:sozc(x[1])).join(' ').replace(/<\/span> (?=[،.؛:])/g,'</span>'))}</p><p class="tc">${beyt(ayB(f.t))}</p>${f.k.length?`<div class="izh"><b>İzah</b>${f.k.map(x=>`<p>${yz(x)}</p>`).join('')}${f.d.length?tefDip(f.d):''}</div>`:''}</div>`).join('')}</section>`).join('')}</article><p class="nt">Âyetler mushaftan, meal Elmalılı Hamdi Yazır’dan alındı; tercüme ve izah el-Mihrâb’da hazırlandı, bir hoca görmedi. Yanlış görürsen bildir; dersini bir hocayla da oku.</p>`;
+ isaretle(k,n);kelimeBag(k,n,p)}
+function tefCiz(k,n,p,Z){if(Z.o[0].f)return tefParca(k,n,p,Z);let i=0;const S=SURE[Z.s];
  $('ic').innerHTML=`<article class="mt sr rk tef" style="--pt:${D.pt}px">${n?'':`<div class="sk2 kd mkd"><b>Mukaddime</b>${MUKADDIME.map(x=>`<p>${yz(x.replace('hareke, tercüme, şerh, tablo, temrin ve sorular','tercüme ve şerh'))}</p>`).join('')}</div>`}
  ${Z.h!=null?`<div class="sbas"><h2>${S} sûresi</h2><p class="ar" lang="ar">سورة ${e(Z.ad)}</p>${Z.h?`<p class="ar sbh" lang="ar">${e(Z.h)}</p>`:''}</div>${Z.g.map(x=>`<p>${yz(x)}</p>`).join('')}`:''}<h3>${bsl(Z.t)}</h3>${Z.h!=null?'':Z.g.map(x=>`<p>${yz(x)}</p>`).join('')}${Z.d.length?tefDip(Z.d):''}
  ${Z.o.map(o=>`<section>${Z.s?`<h4 class="ayn" id="a${o.n}">${S} ${Z.s}/${o.n}${o.m>o.n?'–'+o.m:''}</h4><p class="ar aym" lang="ar">${o.y.map((y,j)=>`${e(drk(y[0]))}\u00a0<span class="anu">﴿${rkm(o.n+j)}﴾</span>`).join(' ')}</p>${etk('k','Elmalılı meali')}<p class="mea">${o.y.map((y,j)=>`${o.y.length>1?`<b>${o.n+j}.</b> `:''}${e(y[1])}`).join(' ')}</p>`:''}

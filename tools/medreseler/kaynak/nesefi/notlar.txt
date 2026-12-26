@@ -1,0 +1,22 @@
+NESEFÎ TEFSİRİ: kaynaklar ve metin tashihi
+
+METİN
+Esas: altafsir nüshası (OpenITI Tafsir02017; noktalamalı). Karşılaştırılan: Dârü'n-Nefâis (ShamAY0034061), Şâmile 1394, uygulamadaki metnin kolu (JK000876), el-İklîl'in şerh ettiği basılı metin (gözle).
+metin-kur.py metni âyet âyet ayırır ve metin/SSS.txt'ye yazar; öbür nüshaların birleştiği farklar SSS.fark.txt'dedir. {…} lafız derlenirken mushaf hattına (data/q/quran-uthmani) çevrilir; mushafta bulunmayan lafız derlemeyi durdurur.
+el-İklîl: archive.org AlEkleel.n; çalışma alanından erişilemez, bilgisayardaki dahili tarayıcıda okunur (iklil.js).
+
+TASHİHLER (esas nüshadaki → alınan; dayanak)
+1:1 آية في القرآن → آية من القرآن (üç nüsha) · والأول أوجه → والأول الوجه (üç nüsha, el-İklîl 1/30)
+1:2 وآداب الجوارح → وإدآب الجوارح "uzuvları yormak" (el-İklîl 1/33 kelimeyi "إتعابها" diye açıklar; dijital nüshaların hepsi hatalı)
+1:5 وقال للكوفيون → وقال الكوفيون · القبوب → القبول · جاءك: çoğu nüsha ve el-İklîl; وجاءه Dârü'n-Nefâis; el-İklîl 1/44 beklenenin جاءه olduğunu söyler (metin değiştirilmedi, izahta yazıldı)
+1:7 المؤمنون و الأنبياء → المؤمنون والأنبياء · Şâmile'deki وليس منه القرآن burada zaten doğru: وليس من القرآن
+2:1 أسماء السورة → أسماء السور · الخلافة → الخلاقة (el-Keşşâf 1/28, el-İklîl 1/59) · من اشتهار → مع اشتهار · المنخفضة نصفها [الألف] واللام · يستيقنوا أن لم (el-İklîl 1/59) · ثم ابتدأ فقال: [الله] لا إله إلا هو
+2:2 لأن والمراد → لأن المراد · إذا الهاء → إذ الهاء، لأنها الهاء → لأن الهاء (el-İklîl 1/73) · افتضاها → افتضاحا · والرمز إن → والرمز إلى
+2:3 يتقضي → يقتضي · 2:4 لأنه الإيمان → لأن الإيمان · 2:5 محمل → محل · فلز → فلذ · كيف قرر → كيف كرر (üç nüsha)
+Müellifin mukaddimesi ve Fâtiha'nın başı altafsir'de yoktur; Şâmile 1394 ile el-İklîl'den alındı.
+
+EL-KEŞŞÂF'TAN AYRILDIĞI YERLER
+1:2 istiğrak (Keşşâf 1/10) · 1:7 "âsîler" → "yalanlayanlar" (1/17) · 2:3 iman tarifi (1/39) · 2:3 rızık ve haram (1/40)
+
+HOCAYA SORULACAKLAR
+1:5 وجاءك / وجاءه · 1:2 وإدآب okuyuşu
