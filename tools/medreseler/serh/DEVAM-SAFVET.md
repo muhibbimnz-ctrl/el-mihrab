@@ -9,7 +9,7 @@ Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): YAYINDA DEĞİL.** Fâtiha
 | **80–104** | **sıradaki iş** (80'den başla) |
 | 2'den itibaren | Amme cüzü yayınlandıktan sonra |
 
-13 sûre, 141 âyet, 26 öbek, 420 dipnot. Taslak PDF 66 sayfa.
+13 sûre, 141 âyet, 26 öbek, 420 dipnot. Taslak PDF 67 sayfa.
 
 ## Nasıl çalışılır (depo kökünden; klasör `tools/medreseler/kaynak/safvet/`)
 1. `python3 …/ara.py indir` kaynakları `/home/claude/kay`'a indirir. `ara.py s byz 5/286 3` sayfa okur, `ara.py kes "ibare"` arar, `ara.py h bhr 4474` hadis okur, `ara.py hb bhr "ibare"` hadis arar.
