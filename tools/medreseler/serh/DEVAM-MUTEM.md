@@ -1,6 +1,6 @@
 # DEVAM — Mütemmimetü'l-Âcurrûmiyye (k = mutem)
 
-- Dal: `claude/sira-mutem`. Metin: `kaynak/mutem.txt`; üniteler: `kaynak/mutem-unite/NN.txt`; derleme: `KAY=… python3 tools/medreseler/kaynak/serh-kur.py mutem && python3 tools/medreseler/serh.py mutem`.
-- Biten: 1–72 (kitabın sonuna kadar) ilk yazım.
-- Kalan: 00 mukaddime, notlar, iki okuma.
+- Dal: `claude/sira-mutem`. Metin: `kaynak/mutem.txt`; üniteler: `kaynak/mutem-unite/NN.txt`; metin notları: `kaynak/mutem-notlar.txt`; derleme: `KAY=… python3 tools/medreseler/kaynak/serh-kur.py mutem && python3 tools/medreseler/serh.py mutem`.
+- Durum: bitti. 00 mukaddime, 1–72 üniteler, notlar, iki okuma (Arapça–tercüme; yalnız Türkçe) tamam. serh-kur hata 0, `--fark` 0.
+- Kalan (ana oturumda): kayıt, PDF, ekran denemesi, yayın.
 - Ana şerh: Fâkihî, el-Fevâkihü'l-ceniyye (kaynak anahtarı fev, sayfa = tarama görüntü sırası).
