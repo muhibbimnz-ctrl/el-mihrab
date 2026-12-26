@@ -10,7 +10,7 @@ Biçim:  # Ünite adı            · mk: / mt: el-Mihrâb mukaddimesi (yalnız i
 import json,re,sys,os,glob,importlib.util
 D='tools/medreseler/kaynak/fethbab/';os.environ.setdefault('KAY','/home/claude/kay')
 s=importlib.util.spec_from_file_location('a','tools/medreseler/kaynak/serh-ara.py');A=importlib.util.module_from_spec(s);s.loader.exec_module(A);nz=A.nz
-AD=json.load(open(D+'kaynak.json',encoding='utf8'));HK={'bukhari':'Buhârî','muslim':'Müslim','abudawud':'Ebû Dâvûd','tirmidhi':'Tirmizî','nasai':'Nesâî','ibnmajah':'İbn Mâce','malik':'Muvatta','ahmed':'Ahmed, Müsned'}
+AD=json.load(open(D+'kaynak.json',encoding='utf8'));HK={'bukhari':'Buhârî','muslim':'Müslim','abudawud':'Ebû Dâvûd','tirmidhi':'Tirmizî','nasai':'Nesâî','ibnmajah':'İbn Mâce','malik':'Muvatta','ahmed':'Ahmed, Müsned','darekutni':'Dârekutnî','mustedrek':'Hâkim, el-Müstedrek','beyhaki':'Beyhakī','darimi':'Dârimî','ibnhuzeyme':'İbn Huzeyme'}
 HATA=[];OB=D+'dogrulanan.json';OK=set(json.load(open(OB,encoding='utf8'))) if os.path.exists(OB) else set();HD={};YK={}
 def dip(q,y):
     r,_,ib=q.partition('|');z=nz(ib)

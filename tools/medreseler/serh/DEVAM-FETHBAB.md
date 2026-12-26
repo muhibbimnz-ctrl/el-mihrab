@@ -24,8 +24,23 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-004 | Sünnetler: besmele, eller, misvak | 1/46–49 | evet | yapılmadı | yapılmadı |
 | 1-005 | Mazmaza, hilâlleme, teslîs | 1/50–53 | evet | yapılmadı | yapılmadı |
 | 1-006 | Mesh, niyet, tertip, vilâ, müstehaplar | 1/53–57 | evet | yapılmadı | yapılmadı |
+| 1-007 | Edepler, mekruhlar, abdesti bozan çıkışlar | 1/58–62 | evet | yapılmadı | yapılmadı |
+| 1-008 | Kusma, uyku, bayılma | 1/62–68 | evet | yapılmadı | yapılmadı |
+| 1-009 | Kahkaha, dokunma | 1/68–71 | evet | yapılmadı | yapılmadı |
+| 1-010 | Guslün farzları ve sünnetleri | 1/71–75 | evet | yapılmadı | yapılmadı |
+| 1-011 | Guslü gerektirenler, sünnet gusüller | 1/75–81 | evet | yapılmadı | yapılmadı |
+| 1-012 | Suların kısımları | 1/81–87 | evet | yapılmadı | yapılmadı |
+| 1-013 | Suda ölen canlı, sıkılmış ve kullanılmış su | 1/87–90 | evet | yapılmadı | yapılmadı |
+| 1-014 | Tabaklama; ölü hayvanın parçaları | 1/90–94 | evet | yapılmadı | yapılmadı |
+| 1-015 | Kuyunun boşaltılması | 1/95–98 | evet | yapılmadı | yapılmadı |
+| 1-016 | Kuyuya düşenler, necis sayılma vakti | 1/98–101 | evet | yapılmadı | yapılmadı |
+| 1-017 | Temiz ve necis artık | 1/101–104 | evet | yapılmadı | yapılmadı |
+| 1-018 | Mekruh ve şüpheli artık, ter | 1/104–108 | evet | yapılmadı | yapılmadı |
+| 1-019 | Teyemmüm: mahiyeti ve özürler | 1/108–112 | evet | yapılmadı | yapılmadı |
+| 1-020 | Teyemmümün yapılışı, neyle ve niyeti | 1/112–116 | evet | yapılmadı | yapılmadı |
+| 1-021 | Teyemmümün vakti, bozulması, suyun aranması | 1/116–121 | evet | yapılmadı | yapılmadı |
 
-**Sıradaki:** 1/58, abdesti bozan şeyler (Şâmile page_id 53'ten). Denetimler geçti: kur.py hata 0, fark.py açıklanmayan 0.
+**Sıradaki:** 1/121, mestler üzerine mesh (metin page_id 116’ya kadar indirildi). Denetimler geçti: kur.py hata 0, fark.py açıklanmayan 0. Kullanıcı (26.12.2026) PDF’lerin ciltlere bölünmesine izin verdi; birinci PDF cildi Tahâret kitabı olacak, o cilt bitip iki defa okununca yayınlanır.
 Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
 
 ## Yayın günü yapılacak
