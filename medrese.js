@@ -381,7 +381,7 @@ function home(){
    <a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true"><img src="img/kapak/a-yesil.webp" alt=""><img src="img/kapak/b-bordo.webp" alt=""><img src="img/kapak/c-lacivert.webp" alt=""></span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Medrese’de hazırladığımız ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
    <h2 class="md-h">Kur’an</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
-    ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb, kıraat ve Türkçe tefsir', '114 sûre · Türkçe tefsir: Fâtiha, Bakara, Âl-i İmrân ve Amme cüzü')}
+    ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre')}
    </div>
    <h2 class="md-h">Arapça ve mütûn</h2><div class="md-l">
     ${k('sesli.html?bolum=medrese', '#6b4a2a', 'مُتُونٌ مَسْمُوعَة', 'Sesli Mütûn', 'Âcurrûmiyye ve ilmî metinler okunuşuyla: dinle, takip et, ezberle', '🎧 Sesli Kitaplık')}
@@ -408,7 +408,7 @@ const CALISMALAR = [
   ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22), cSerh('gaye', 'Metnü’l-Gāye', 'متن الغاية والتقريب', 65), cSerh('nurizah', 'Nûru’l-îzâh', 'نور الإيضاح', 68), cSerh('ahdari', 'Muhtasarü’l-Ahdarî', 'مختصر الأخضري', 36), cSerh('asmavi', 'el-Aşmâviyye', 'العشماوية', 28), cSerh('mursid', 'el-Mürşidü’l-muîn', 'المرشد المعين', 46), cSerh('safsalat', 'Sefînetü’s-salât', 'سفينة الصلاة', 24), cSerh('fethbab', 'Fethu bâbi’l-inâye (1. cilt)', 'فتح باب العناية', 33)], 'bordo'],
   ['usul', 'Fıkıh usulü', 'أصول الفقه', '#1f5b6e', [cSerh('sasi', 'Usûlü’ş-Şâşî', 'أصول الشاشي', 70)], 'petrol'],
   ['lugat', 'Lügat', 'اللغة', '#1f5b6e', [cSerh('nubihar', 'Nûbihar', 'نوبهار', 18)], 'petrol'],
-  ['tefsir', 'Tefsir', 'التفسير', '#1d5b48', [cSerh('celaleyn', 'Tefsîrü’l-Celâleyn', 'تفسير الجلالين', 161), cSerh('nesefi', 'Tefsîrü’n-Nesefî (1. cilt)', 'تفسير النسفي', 17), cSerh('mihrab', 'el-Mihrâb Tefsiri', 'تفسير المحراب', 53)], 'yesil'],
+  ['tefsir', 'Tefsir', 'التفسير', '#1d5b48', [cSerh('celaleyn', 'Tefsîrü’l-Celâleyn', 'تفسير الجلالين', 161), cSerh('nesefi', 'Tefsîrü’n-Nesefî (1. cilt)', 'تفسير النسفي', 17)], 'yesil'],
   ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12), cSerh('nuhbe', 'Nüzhetü’n-nazar (Şerhu’n-Nuhbe)', 'نزهة النظر شرح نخبة الفكر', 60)], 'siyah'],
   ['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [cSerh('bulug', 'Bulûğu’l-merâm', 'بلوغ المرام', 165), cSerh('erbain', 'Kırk Hadis (el-Erbaûn)', 'الأربعون النووية', 44)], 'kahve'],
   ['adab', 'Ahlâk ve âdâb', 'الآداب', '#6b1f2d', [cSerh('bhidaye', 'Bidâyetü’l-hidâye', 'بداية الهداية', 62)], 'bordo'],

@@ -1,3 +1,5 @@
+> **DURDURULDU (kullanıcı kararı, 27 Aralık 2026):** Bu tefsir siteden kaldırıldı. Sürdürülmez, yeniden yayınlanmaz. Kullanıcı Safvetü't-Tefâsîr'in kendisini `KOMUT-TEFSIR.md` düzeninde istiyor.
+
 # Safvet Dirâsesi: Türkçe tefsir (el-Mihrâb Tefsiri)
 
 Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha, Bakara, Âl-i İmrân ve Amme cüzü YAYINDA** (sw v1176). Sıradaki iş: **Nisâ 1** (`unite/004-001.txt`). Yarım sûre yayınlanmaz.
