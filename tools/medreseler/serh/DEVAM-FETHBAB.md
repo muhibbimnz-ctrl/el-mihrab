@@ -9,7 +9,7 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 - `terimler.txt`, `notlar.txt` (nüsha farkları, sorular), `kaynak.json` (dipnot adları).
 
 ## Metin alma
-`shamela_open_many` book 1141, sayfa no = basılı sayfa − 5 (1. cilt), 8'erli, `_save_result_to_file:true`; sonra `al.py` benzeri betikle `$KAY/sm/NNNN.json`. Neşrin dipnotları `field:"footnotes"`.
+`shamela_open_many` book 1141, sayfa no = basılı sayfa − 5 (1. cilt); iki orta sayfa, `context:3` ile 14'erli, `_save_result_to_file:true`; sonra `al.py` benzeri betikle `$KAY/sm/NNNN.json`. Neşrin dipnotları `field:"footnotes"`.
 
 ## Nüshalar
 Şâmile 1141, OpenITI ShamAY0033181, archive.org `fathbab3inaya` ve `fath_bab_inayah`: dördü de aynı neşirdir (Dârü'l-Erkam, Beyrut 1418/1997). Bağımsız şahit: neşrin dipnotlarındaki yazma ve eski baskı farkları; hutbe için Kefevî, Ketâib 3/391–392.
@@ -53,10 +53,12 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-033 | Kıble ve helâ âdâbı | 1/170–174 | evet | yapıldı (26.12) | yapıldı (26.12) |
 
 
-**Sıradaki:** Tahâret kitabı (1. PDF cildi, 33 ünite, 1/31–174) iki defa okundu; görüntü denetimi ve yayın. Yazmaya 1/175, Kitâbü’s-Salât’tan (page_id 170) devam edilir. PDF ciltleri `pdf-cilt.txt`’dedir.
+**Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
+
+**Sıradaki:** 2. PDF cildi, Kitâbü’s-Salât: 1/175 (page_id 170). PDF ciltleri `pdf-cilt.txt`’dedir; cilt bitip iki defa okununca yayınlanır.
 Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
 
-## Yayın günü yapılacak
-`medreseler-veri.js` (OKU, SERH, TEF.fethbab cilt adları), `medreseler.js` memCiz, `medreseler.html` `.mem` stili bu daldadır; son `main` alınır, `?v=` ve `sw.js` üstüne artırılır. 1. cildin TEF adı ("Tahâret – Hac") ve sınırı cilt bitince doğrulanacak: basılı 1. cildin son bâbına bakılmadı.
+## Yeni cilt yayını
+Son `main` alınır; `medreseler-veri.js` (OKU, SERH = derlenmiş kelime/47, KEL = Arapça kelime, `TEF.fethbab` listesine cilt adı, kitap açıklaması), `medrese.js` rafındaki ünite sayısı ve "(1. cilt)" yazısı, `medreseler.html` ve `sw.js` `?v=`, `node tools/arama/uret.js`, README; `kontrol.py`, `dene.py fethbab`.
 Kaynak klasörü (KAY) her yeni oturumda yeniden indirilir: OpenITI adresleri `kaynak-adres.txt`.
 Test sorusu: bu düzende (`TEF`) zaten yoktur; derleyicide kapatma gerekmedi, öbür kitaplar etkilenmedi.

@@ -120,7 +120,35 @@ body.meal-yok .ay:not(.mac) .mealt,body:not(.meal-yok) .ay.mac .mealt{display:no
 @keyframes sh{from{background-position:100% 0}to{background-position:0 0}}
 .son{display:flex;justify-content:space-between;gap:10px;margin:24px 0}
 .kay{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.5}
+/* Türkçe tefsir (el-Mihrâb): iki sakin renk, bol boşluk */
+.sbas .tgb{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.tgb .pill{color:var(--accent);text-decoration:none;padding:8px 16px}
+.tgp{max-width:760px;margin:12px auto 18px;padding:6px 22px 12px;background:var(--card);border:1px solid var(--line);border-radius:18px;text-align:start}
+.trt{max-width:760px;margin:0 auto;padding:8px 0 4px;color:var(--ink)}
+.trt .ob{text-align:center;font:600 calc(19px * var(--tz))/1.35 var(--serif);color:var(--accent);margin:8px 0 2px}
+.trt .on2{text-align:center;color:var(--muted);font-size:14px;margin:0 0 10px}
+.trt .aym{direction:rtl;text-align:center;font-family:var(--qfont),'Amiri Quran',serif;font-size:calc(var(--qsize) * var(--qz) * .92);line-height:2.05;margin:0 0 8px;color:var(--ink)}
+.trt .aym span{font-family:'Amiri',serif;font-size:.68em;color:var(--gold);white-space:nowrap}
+.trt .mea{font:calc(17px * var(--tz))/1.65 var(--serif);color:var(--ink2);text-align:center;margin:0 0 6px;padding-bottom:14px;border-bottom:1px solid var(--line2)}
+.trt .mea small{display:block;font:600 13px var(--ui);color:var(--muted);margin-top:4px}
+.trt h4{font:700 calc(15.5px * var(--tz)) var(--ui);color:var(--gold);margin:26px 0 8px;scroll-margin-top:80px}
+.trt p,.tgp p{font:calc(17.5px * var(--tz))/1.72 var(--serif);margin:0 0 .85em;overflow-wrap:break-word}
+.trt dl{margin:0}.trt dt{font-family:'Amiri',serif;font-weight:700;font-size:calc(22px * var(--tz));line-height:1.6;color:var(--accent);direction:rtl;text-align:left;margin-top:8px}
+.trt dd{margin:0 0 .7em;font:calc(16.5px * var(--tz))/1.65 var(--serif)}
+.trt bdi,.tgp bdi{font-family:'Amiri',serif;font-size:1.16em;line-height:1.3}
+.trt b,.tgp b{font-weight:600;color:var(--accent)}
+.trt sup,.tgp sup{line-height:0;font:600 .68em var(--ui);vertical-align:baseline;position:relative;top:-.45em;margin-inline-start:1px}
+.tk{white-space:nowrap}
+.dn{border:0;background:none;padding:6px 3px;margin:-6px -1px;color:var(--muted);font:inherit}
+.kyn{margin:22px 0 4px;border-top:1px solid var(--line);padding-top:10px}
+.kyn summary{cursor:pointer;color:var(--muted);font:600 14px var(--ui);padding:6px 0}
+.kyn ol{margin:6px 0 0;padding-inline-start:26px;color:var(--ink2);font:14px/1.6 var(--ui)}
+.tnav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0 0}
+.tnav button{border:0;background:none;color:var(--accent);font:600 14.5px var(--ui);padding:8px 10px;border-radius:10px}
+.tnav button:hover{background:var(--accentSoft)}
+.dnb{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;max-width:560px;margin:0 auto;background:var(--paper);color:var(--ink);border:1px solid var(--line2);border-radius:14px;padding:12px 16px;font:15px/1.5 var(--ui);box-shadow:0 14px 34px -18px rgba(0,0,0,.6)}
 @media (max-width:700px){
+  .tgp{padding:4px 14px 8px}.trt{padding-top:2px}
   .kh{padding:10px 10px;gap:6px}.kh .sp{display:none}.kh small{display:none}
   /* telefonda düğmeler tek satır, yatay kaydırılır */
   .men,.kh .sek{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
@@ -212,6 +240,18 @@ async function agJ(url){
   try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error('HTTP '+r.status);if(cache)cache.put(url,r.clone()).catch(()=>{});const j=await r.json();clearTimeout(t);return j}
   catch(e){clearTimeout(t);if(cache){try{const h=await sure(cache.match(url),3000);if(h)return await h.json()}catch(x){}}throw e}
 }
+/* Türkçe tefsir: data/safvet-tr/liste.json {v, s:[yayındaki sûreler], p:{sûre: PDF cildi}} ve data/safvet-tr/<sûre>.json.
+   Kaynağı tools/medreseler/kaynak/safvet/unite; kur.py derler. Önce telefondaki kopya okunur (adres ?v= ile değişir), internetsiz açılır. */
+let TRL={v:'',s:[],p:{}};
+const TRH=(async()=>{const u='data/safvet-tr/liste.json';let c=null;try{c=await sure(caches.open('safvet-v1'),2000)}catch(e){}
+  try{const r=await sure(fetch(u,{cache:'no-cache'}),5000);if(!r.ok)throw 0;if(c)c.put(u,r.clone()).catch(()=>{});TRL=await r.json()}
+  catch(e){try{const h=c&&await c.match(u);if(h)TRL=await h.json()}catch(x){}}})();
+const TR=memo(async s=>{const u=`data/safvet-tr/${s}.json?v=${TRL.v}`;let c=null;try{c=await sure(caches.open('safvet-v1'),2000);const h=await sure(c.match(u),2000);if(h)return await h.json()}catch(e){}
+  try{const r=await fetch(u);if(!r.ok)throw new Error('HTTP '+r.status);if(c){c.keys().then(ks=>ks.forEach(k=>{const x=new URL(k.url);if(x.pathname.endsWith(`/safvet-tr/${s}.json`)&&!k.url.endsWith(u))c.delete(k)})).catch(()=>{});c.put(u,r.clone()).catch(()=>{})}return await r.json()}
+  catch(e){const h=c&&await c.match(u,{ignoreSearch:true});if(h)return h.json();throw e}});
+const trVar=s=>TRL.s.includes(s);
+/* yayındaki bütün Türkçe tefsir, âyet metni ve meal boş vakitte cihaza alınır (sürüm başına bir kez) */
+async function trIndir(){if(!TRL.v||LS.get('safvet.tr',null)===TRL.v||!navigator.onLine)return;try{for(const s of TRL.s){await TR(s);await KK(s);await MEAL(s)}LS.set('safvet.tr',TRL.v)}catch(e){}}
 /* Vahiy kelime verisi: [kıraat, i‘râb, anlam, sarf]. Vahiy’in kelime numaraları ardışık değil (aralarda boşluk var),
    bu yüzden her âyetin numaraları Vahiy’in kendi mushaf sayfasından okunur. Önce doğrudan, olmazsa el-mihrab.com aracı. */
 const PG=[[1,1],[2,1],[2,6],[2,17],[2,25],[2,30],[2,38],[2,49],[2,58],[2,62],[2,70],[2,77],[2,84],[2,89],[2,94],[2,102],[2,106],[2,113],[2,120],[2,127],[2,135],[2,142],[2,146],[2,154],[2,164],[2,170],[2,177],[2,182],[2,187],[2,191],[2,197],[2,203],[2,211],[2,216],[2,220],[2,225],[2,231],[2,234],[2,238],[2,246],[2,249],[2,253],[2,257],[2,260],[2,265],[2,270],[2,275],[2,282],[2,283],[3,1],[3,10],[3,16],[3,23],[3,30],[3,38],[3,46],[3,53],[3,62],[3,71],[3,78],[3,84],[3,92],[3,101],[3,109],[3,116],[3,122],[3,133],[3,141],[3,149],[3,154],[3,158],[3,166],[3,174],[3,181],[3,187],[3,195],[4,1],[4,7],[4,12],[4,15],[4,20],[4,24],[4,27],[4,34],[4,38],[4,45],[4,52],[4,60],[4,66],[4,75],[4,80],[4,87],[4,92],[4,95],[4,102],[4,106],[4,114],[4,122],[4,128],[4,135],[4,141],[4,148],[4,155],[4,163],[4,171],[4,176],[5,3],[5,6],[5,10],[5,14],[5,18],[5,24],[5,32],[5,37],[5,42],[5,46],[5,51],[5,58],[5,65],[5,71],[5,77],[5,83],[5,90],[5,96],[5,104],[5,109],[5,114],[6,1],[6,9],[6,19],[6,28],[6,36],[6,45],[6,53],[6,60],[6,69],[6,74],[6,82],[6,91],[6,95],[6,102],[6,111],[6,119],[6,125],[6,132],[6,138],[6,143],[6,147],[6,152],[6,158],[7,1],[7,12],[7,23],[7,31],[7,38],[7,44],[7,52],[7,58],[7,68],[7,74],[7,82],[7,88],[7,96],[7,105],[7,121],[7,131],[7,138],[7,144],[7,150],[7,156],[7,160],[7,164],[7,171],[7,179],[7,188],[7,196],[8,1],[8,9],[8,17],[8,26],[8,34],[8,41],[8,46],[8,53],[8,62],[8,70],[9,1],[9,7],[9,14],[9,21],[9,27],[9,32],[9,37],[9,41],[9,48],[9,55],[9,62],[9,69],[9,73],[9,80],[9,87],[9,94],[9,100],[9,107],[9,112],[9,118],[9,123],[10,1],[10,7],[10,15],[10,21],[10,26],[10,34],[10,43],[10,54],[10,62],[10,71],[10,79],[10,89],[10,98],[10,107],[11,6],[11,13],[11,20],[11,29],[11,38],[11,46],[11,54],[11,63],[11,72],[11,82],[11,89],[11,98],[11,109],[11,118],[12,5],[12,15],[12,23],[12,31],[12,38],[12,44],[12,53],[12,64],[12,70],[12,79],[12,87],[12,96],[12,104],[13,1],[13,6],[13,14],[13,19],[13,29],[13,35],[13,43],[14,6],[14,11],[14,19],[14,25],[14,34],[14,43],[15,1],[15,16],[15,32],[15,52],[15,71],[15,91],[16,7],[16,15],[16,27],[16,35],[16,43],[16,55],[16,65],[16,73],[16,80],[16,88],[16,94],[16,103],[16,111],[16,119],[17,1],[17,8],[17,18],[17,28],[17,39],[17,50],[17,59],[17,67],[17,76],[17,87],[17,97],[17,105],[18,5],[18,16],[18,21],[18,28],[18,35],[18,46],[18,54],[18,62],[18,75],[18,84],[18,98],[19,1],[19,12],[19,26],[19,39],[19,52],[19,65],[19,77],[19,96],[20,13],[20,38],[20,52],[20,65],[20,77],[20,88],[20,99],[20,114],[20,126],[21,1],[21,11],[21,25],[21,36],[21,45],[21,58],[21,73],[21,82],[21,91],[21,102],[22,1],[22,6],[22,16],[22,24],[22,31],[22,39],[22,47],[22,56],[22,65],[22,73],[23,1],[23,18],[23,28],[23,43],[23,60],[23,75],[23,90],[23,105],[24,1],[24,11],[24,21],[24,28],[24,32],[24,37],[24,44],[24,54],[24,59],[24,62],[25,3],[25,12],[25,21],[25,33],[25,44],[25,56],[25,68],[26,1],[26,20],[26,40],[26,61],[26,84],[26,112],[26,137],[26,160],[26,184],[26,207],[27,1],[27,14],[27,23],[27,36],[27,45],[27,56],[27,64],[27,77],[27,89],[28,6],[28,14],[28,22],[28,29],[28,36],[28,44],[28,51],[28,60],[28,71],[28,78],[28,85],[29,7],[29,15],[29,24],[29,31],[29,39],[29,46],[29,53],[29,64],[30,6],[30,16],[30,25],[30,33],[30,42],[30,51],[31,1],[31,12],[31,20],[31,29],[32,1],[32,12],[32,21],[33,1],[33,7],[33,16],[33,23],[33,31],[33,36],[33,44],[33,51],[33,55],[33,63],[34,1],[34,8],[34,15],[34,23],[34,32],[34,40],[34,49],[35,4],[35,12],[35,19],[35,31],[35,39],[35,45],[36,13],[36,28],[36,41],[36,55],[36,71],[37,1],[37,25],[37,52],[37,77],[37,103],[37,127],[37,154],[38,1],[38,17],[38,27],[38,43],[38,62],[38,84],[39,6],[39,11],[39,22],[39,32],[39,41],[39,48],[39,57],[39,68],[39,75],[40,8],[40,17],[40,26],[40,34],[40,41],[40,50],[40,59],[40,67],[40,78],[41,1],[41,12],[41,21],[41,30],[41,39],[41,47],[42,1],[42,11],[42,16],[42,23],[42,32],[42,45],[42,52],[43,11],[43,23],[43,34],[43,48],[43,61],[43,74],[44,1],[44,19],[44,40],[45,1],[45,14],[45,23],[45,33],[46,6],[46,15],[46,21],[46,29],[47,1],[47,12],[47,20],[47,30],[48,1],[48,10],[48,16],[48,24],[48,29],[49,5],[49,12],[50,1],[50,16],[50,36],[51,7],[51,31],[51,52],[52,15],[52,32],[53,1],[53,27],[53,45],[54,7],[54,28],[54,50],[55,17],[55,41],[55,68],[56,17],[56,51],[56,77],[57,4],[57,12],[57,19],[57,25],[58,1],[58,7],[58,12],[58,22],[59,4],[59,10],[59,17],[60,1],[60,6],[60,12],[61,6],[62,1],[62,9],[63,5],[64,1],[64,10],[65,1],[65,6],[66,1],[66,8],[67,1],[67,13],[67,27],[68,16],[68,43],[69,9],[69,35],[70,11],[70,40],[71,11],[72,1],[72,14],[73,1],[73,20],[74,18],[74,48],[75,20],[76,6],[76,26],[77,20],[78,1],[78,31],[79,16],[80,1],[81,1],[82,1],[83,7],[83,35],[85,1],[86,1],[87,16],[89,1],[89,24],[91,1],[92,15],[95,1],[97,1],[98,8],[100,10],[103,1],[106,1],[109,1],[112,1]]; /* her mushaf sayfasının ilk âyeti [sûre, âyet] (Medine 1441, 604 sayfa) */
@@ -314,9 +354,11 @@ function vBicim(t){return esc(String(t||'').trim()).replace(/﴿([^﴾]*)﴾/g,'
 
 /* ---------- durum ---------- */
 const st={s:1,kk:null,meal:null,acik:null};/* acik: {a, t, w} */
+const TRS=['tr','Türkçe Tefsir',''];
 const SEK=[['safvet','Safvet','صفوة التفاسير'],['sarf','Sarf','صرف'],['irab','Nahiv','إعراب'],['anlam','Anlam','معنى']];
 /* düğme şeridi: dört ana düğme + Safvet bölüm düğmeleri (bölüm metni gelene kadar gizli) */
 function sekHtml(t){return SEK.map(([k,t2,ar2])=>`<button class="tb${k===t?' on':''}" data-t="${k}">${t2} <i lang="ar">${ar2}</i></button>`).join('')+
+  (trVar(st.s)?`<button class="tb${t==='tr'?' on':''}" data-t="tr">${TRS[1]}</button>`:'')+
   BOL.map(([k,t2])=>`<button class="tb tbb hide${k===t?' on':''}" data-t="${k}">${t2}</button>`).join('')}
 /* bir âyetin Safvet bölümlerini getir, düğmeleri göster (aynı Safvet bölümündeki bütün âyetlere birden) */
 const bolKey=o=>o.s+':'+o.ayet[0];
@@ -333,10 +375,10 @@ async function sureAc(s,a,ac){
   $('#sTr').textContent=`${S_TR[s-1]}`;$('#sAr').textContent=S_AR[s-1];$('#oncS').disabled=s===1;$('#sonS').disabled=s===114;
   document.title=`${S_TR[s-1]} — Safvetü’t-Tefâsîr`;
   $('#ana').innerHTML='<div class="yuk"></div><div class="yuk"></div><div class="yuk"></div>';
-  try{[st.kk,st.meal]=await Promise.all([KK(s),MEAL(s).catch(()=>null)])}catch(e){$('#ana').innerHTML=`<p class="bos">Kur’an verisi yüklenemedi. <button class="pill" data-olay="sureYine">Tekrar dene</button></p>`;return}
+  try{[st.kk,st.meal]=await Promise.all([KK(s),MEAL(s).catch(()=>null),TRH])}catch(e){$('#ana').innerHTML=`<p class="bos">Kur’an verisi yüklenemedi. <button class="pill" data-olay="sureYine">Tekrar dene</button></p>`;return}
   if(st.s!==s)return;
   const K=st.kk;
-  $('#ana').innerHTML=`<div class="sbas"><div class="ar" lang="ar">سُورَةُ ${S_AR[s-1]}</div><div class="tr">${esc(S_TR[s-1])} Sûresi</div><small>${S_CNT[s-1]} âyet</small></div>`+
+  $('#ana').innerHTML=`<div class="sbas"><div class="ar" lang="ar">سُورَةُ ${S_AR[s-1]}</div><div class="tr">${esc(S_TR[s-1])} Sûresi</div><small>${S_CNT[s-1]} âyet</small>${trVar(s)?`<div class="tgb"><button class="pill" data-tg aria-expanded="false">Sûreye giriş</button>${TRL.p[s]?`<a class="pill" href="data/medreseler/pdf/${TRL.p[s]}.pdf?v=${TRL.v}">Türkçe tefsir PDF</a>`:''}</div>`:''}</div><div id="tgp" class="tgp hide"></div>`+
     (s!==1&&s!==9?'<div class="besmele" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>':'')+
     K.a.map((A,i)=>{const a=i+1,m=st.meal&&st.meal.a&&st.meal.a[i];
       return `<article class="ay" id="a${a}" data-a="${a}"><div class="ay-g">
@@ -345,10 +387,11 @@ async function sureAc(s,a,ac){
        <div class="men hide">${sekHtml()}</div>
        ${m?`<div class="mal"><button class="mb" data-meal aria-expanded="false">Meal</button></div><p class="mealt"><b>Elmalılı</b>${esc(m.t)}</p>`:''}<div class="kyer"></div></article>`}).join('')+
     `<div class="son"><button class="pill" ${s>1?'':'disabled'} ${olay('sureAc',s-1)}>‹ ${s>1?esc(S_TR[s-2]):''}</button><button class="pill" ${s<114?'':'disabled'} ${olay('sureAc',s+1)}>${s<114?esc(S_TR[s]):''} ›</button></div>
-     <p class="kay">Safvetü’t-Tefâsîr: Muhammed Ali es-Sâbûnî (Dâru’s-Sâbûnî, 1417/1997), Quranpedia üzerinden · Sarf, i‘râb ve kelime anlamı: Vahiy (Merkez Tefsir) · Meal: Elmalılı Hamdi Yazır (sade).</p>`;
+     <p class="kay">Safvetü’t-Tefâsîr: Muhammed Ali es-Sâbûnî (Dâru’s-Sâbûnî, 1417/1997), Quranpedia üzerinden · Sarf, i‘râb ve kelime anlamı: Vahiy (Merkez Tefsir) · Meal: Elmalılı Hamdi Yazır (sade).${trVar(s)?' Türkçe tefsir: el-Mihrâb; klasik tefsirlerden hazırlanmıştır, bir hoca tarafından görülmemiştir.':''}</p>`;
   a=Math.max(1,Math.min(S_CNT[s-1],a|0||1));
   const el=$('#a'+a);if(el&&a>1)el.scrollIntoView({block:'start'});else scrollTo(0,0);
   konum(a);if(ac)kutuAc(a,ac.t,ac.w);
+  setTimeout(trIndir,4000);
 }
 /* ---------- kutu ---------- */
 function kutuKapat(){if(!st.acik)return;const e=$('#a'+st.acik.a);if(e){e.classList.remove('on');$('.kyer',e).innerHTML='';$$('.tb',e).forEach(b=>b.classList.remove('on'));$$('.k.sel',e).forEach(b=>b.classList.remove('sel'))}st.acik=null}
@@ -370,6 +413,11 @@ async function doldur(a,t,w){
   /* 8 sn sonra hâlâ bekliyorsa: ekran donmuş görünmesin */
   setTimeout(()=>{if(hala()&&$('.yuk',kb)&&!$('.gec',kb))kb.insertAdjacentHTML('beforeend','<p class="bos gec">Bilgi yavaş geliyor… <button class="pill" data-k="tekrar">Tekrar dene</button></p>')},8000);
   try{
+    if(t==='tr'){
+      const d=await TR(s);if(!hala())return;const o=d.o.find(o=>o.n<=a&&a<=o.m);
+      if(!o){kb.innerHTML='<p class="bos">Bu âyetin Türkçe tefsiri henüz yayınlanmadı.</p>';return}
+      kb.innerHTML=trCiz(s,o);const g=$$('.kf [data-go]',e),n=S_CNT[s-1];
+      g[0].dataset.go=o.n-1;g[0].disabled=o.n<2;g[0].textContent='‹ Önceki bölüm';g[1].dataset.go=o.m+1;g[1].disabled=o.m>=n;g[1].textContent='Sonraki bölüm ›';return}
     if(t==='safvet'){
       if(kb.dataset.dolu==='safvet'){return}
       const o=await safvet(s,a);if(!hala())return;
@@ -393,6 +441,21 @@ async function doldur(a,t,w){
     kb.dataset.dolu='';
   }catch(err){if(hala())kb.innerHTML='<p class="bos">Bilgi alınamadı; internet bağlantınızı kontrol edin. <button class="pill" data-k="tekrar">Tekrar dene</button></p>'}
 }
+/* ---------- Türkçe tefsir çizimi ---------- */
+const TRB=[['nu','Nüzûl'],['lu','Lügat'],['te','Tefsir'],['be','Belâgat'],['fa','Fâide']];
+const trY=(t,D)=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/[\u0621-\u064a\u0671][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a]/g,m=>`<bdi lang="ar" dir="rtl">${m}</bdi>`).replace(/([^\s<>]{1,14})\[\^(\d+)\]/g,'<span class="tk">$1[^$2]</span>').replace(/\[\^(\d+)\]/g,(m,n)=>`<sup><button class="dn" data-dn="${esc((D[n-1]||[])[1]||'')}" aria-label="Kaynak ${n}">${n}</button></sup>`);
+const trKy=D=>D.length?`<details class="kyn"><summary>Kaynaklar (${D.length})</summary><ol>${D.map(x=>`<li>${esc(x[1])}</li>`).join('')}</ol></details>`:'';
+function trCiz(s,o){
+  const ay=[],me=[];for(let a=o.n;a<=o.m;a++){ay.push(st.kk.a[a-1].w.map(w=>esc(w[0])).join(' ')+`\u00a0<span>﴿${toAr(a)}﴾</span>`);const m=st.meal&&st.meal.a&&st.meal.a[a-1];if(m)me.push((o.m>o.n?`<b>${a}.</b> `:'')+esc(m.t))}
+  const B=TRB.filter(([k])=>o[k]);
+  return `<div class="trt"><p class="ob">${esc(o.t)}</p><p class="on2">${esc(S_TR[s-1])} sûresi, ${o.m>o.n?`${o.n}–${o.m}. âyetler`:`${o.n}. âyet`}</p><p class="aym" lang="ar">${ay.join(' ')}</p>${me.length?`<p class="mea">${me.join(' ')}<small>Elmalılı meali</small></p>`:''}
+   ${B.length>1?`<div class="tnav">${B.map(([k,n])=>`<button data-bl="${k}">${n}</button>`).join('')}</div>`:''}`+
+   B.map(([k,n])=>`<h4 data-bs="${k}">${n}</h4>`+(k==='lu'?`<dl>${o.lu.map(x=>`<dt lang="ar">${esc(x[0])}</dt><dd>${trY(x[1],o.d)}</dd>`).join('')}</dl>`:o[k].map(x=>`<p>${trY(x,o.d)}</p>`).join(''))).join('')+trKy(o.d)+'</div>'}
+function notGoster(m){let b=$('.dnb');if(!b){b=document.createElement('div');b.className='dnb';b.setAttribute('role','status');document.body.appendChild(b)}b.textContent=m}
+document.addEventListener('click',e=>{const d=e.target.closest('[data-dn]');if(d)return notGoster(d.dataset.dn);const b=$('.dnb');if(b)b.remove();
+  const bl=e.target.closest('[data-bl]');if(bl){const h=$(`[data-bs="${bl.dataset.bl}"]`,bl.closest('.trt'));if(h)h.scrollIntoView({block:'start',behavior:'smooth'});return}
+  const g=e.target.closest('[data-tg]');if(g){const p=$('#tgp'),ac=p.classList.contains('hide'),s=st.s;p.classList.toggle('hide',!ac);g.setAttribute('aria-expanded',ac);
+    if(ac&&!p.dataset.dolu)TR(s).then(d=>{if(st.s===s){p.innerHTML=d.g.map(x=>`<p>${trY(x,d.d)}</p>`).join('')+trKy(d.d);p.dataset.dolu=1}}).catch(()=>{p.innerHTML='<p class="bos">Giriş yüklenemedi; internet bağlantınızı kontrol edin.</p>'})}});
 $('#ana').addEventListener('click',e=>{
   const ay=e.target.closest('.ay');if(!ay)return;const a=+ay.dataset.a;
   if(e.target.closest('[data-men]')){const m=$('.men',ay);if(st.acik&&st.acik.a===a){kutuKapat();return}m.classList.toggle('hide');if(!m.classList.contains('hide'))bolumYukle(a);return}
