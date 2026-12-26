@@ -5,9 +5,9 @@ Metin, `kaynak/fusulekb-ham.txt` ile `fusulekb-soz.txt` (Farsça hareke sözlü�
 
 ## Durum
 **Yazımı bitti:** 51 ünite + mukaddime (00.txt), metnin tamamı (9675 kelime), 506 dipnot, 254 âyet, 253 soru, 197 temrin. `serh-kur.py fusulekb` hata 0, `serh.py fusulekb --fark` fark 0. İki okuma (Farsça–tercüme, yalnız Türkçe) bütün ünitelerde yapıldı. Dipnot açıklamalarındaki kelimeler Arap harfiyle yazıldı.
-**Kaldı (ana oturum):** kayıt, `KELSIZ` kümesine `fusulekb`, PDF, ekran denemesi, main'e yayın.
+**Yayında:** v1166 (26 Aralık 2026).
 
-## Kayıttaki yanlış
+## Kayıtta düzeltilen (v1166)
 - `medreseler-veri.js` `fusulekb` kaydında müellif "Ali Ekber el-Hüseynî", tarih "XI/XVII. yy" yazılıdır. Doğrusu: **Ali el-Ekber el-Hüseynî el-İlâhâbâdî (ö. 1090/1679)**. Kaynak: Abdülhay el-Hasenî, Nüzhetü'l-havâtır, 5/590.
 
 ## Ulaşılamayan kaynaklar
