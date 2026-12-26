@@ -79,6 +79,7 @@ for s,u in sorted(U.items()):
     json.dump(u,open(f'data/safvet-tr/{s}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 yf=D+'YAYIN.txt';PD={}   # YAYIN.txt: her satır "1 78-114 | safvet-tr-1" (yayındaki sûreler | PDF cildi)
 for l in (open(yf,encoding='utf8') if os.path.exists(yf) else []):
+    if not l.strip() or l[0]==';':continue
     a,_,b=l.strip().partition(' | ')
     for x in a.split():
         i,_,j=x.partition('-')

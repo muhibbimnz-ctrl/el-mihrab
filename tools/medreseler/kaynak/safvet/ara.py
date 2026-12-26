@@ -16,7 +16,10 @@ def yukle(k):
     t=open(D+k+'.txt',encoding='utf8').read().split('#META#Header#End#')[-1];t=re.sub(r'ms\d+','',t);R={}
     P=re.split(r'PageV(\d+)P(\d+)',t)   # sayfa işareti sayfanın sonundadır
     for i in range(0,len(P)-1,3):
-        a=(int(P[i+1]),int(P[i+2]));x=re.sub(r'\s+',' ',re.sub(r'\n(~~|#+)?',' ',P[i])).strip('# =');R[a]=(R.get(a,'')+' '+x).strip()
+        v,p=int(P[i+1]),int(P[i+2]);Q=re.split(r'PageEndV\d+P(\d+)',P[i])   # Taberî: PageEnd = o sayfanın sonu; son parça bir sonraki sayfadadır
+        for j in range(0,len(Q),2):
+            n=int(Q[j+1]) if j+1<len(Q) else int(Q[j-1])+1 if j else p
+            x=re.sub(r'\s+',' ',re.sub(r'\n(~~|#+)?',' ',Q[j])).strip('# =');R[(v,n)]=(R.get((v,n),'')+' '+x).strip()
     pickle.dump(R,open(f,'wb'));return R
 HNO={'bhr':r'\n### \|+ (\d+) - ','msl':r'\n#+ (?:\$ \d+ -\s*)?(?:\n?# )?\((\d+)\)','trm':r'\n### \|+ ([٠-٩]+) - ','ebd':r'\n### \| (\d+) - ','mac':r'\n### \| (\d+) - '}
 def had(k):

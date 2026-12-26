@@ -443,7 +443,7 @@ async function doldur(a,t,w){
 }
 /* ---------- Türkçe tefsir çizimi ---------- */
 const TRB=[['nu','Nüzûl'],['lu','Lügat'],['te','Tefsir'],['be','Belâgat'],['fa','Fâide']];
-const trY=(t,D)=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/[\u0621-\u064a\u0671][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a]/g,m=>`<bdi lang="ar" dir="rtl">${m}</bdi>`).replace(/(\S{1,14})\[\^(\d+)\]/g,'<span class="tk">$1[^$2]</span>').replace(/\[\^(\d+)\]/g,(m,n)=>`<sup><button class="dn" data-dn="${esc((D[n-1]||[])[1]||'')}" aria-label="Kaynak ${n}">${n}</button></sup>`);
+const trY=(t,D)=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/[\u0621-\u064a\u0671][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a]/g,m=>`<bdi lang="ar" dir="rtl">${m}</bdi>`).replace(/([^\s<>]{1,14})\[\^(\d+)\]/g,'<span class="tk">$1[^$2]</span>').replace(/\[\^(\d+)\]/g,(m,n)=>`<sup><button class="dn" data-dn="${esc((D[n-1]||[])[1]||'')}" aria-label="Kaynak ${n}">${n}</button></sup>`);
 const trKy=D=>D.length?`<details class="kyn"><summary>Kaynaklar (${D.length})</summary><ol>${D.map(x=>`<li>${esc(x[1])}</li>`).join('')}</ol></details>`:'';
 function trCiz(s,o){
   const ay=[],me=[];for(let a=o.n;a<=o.m;a++){ay.push(st.kk.a[a-1].w.map(w=>esc(w[0])).join(' ')+`\u00a0<span>﴿${toAr(a)}﴾</span>`);const m=st.meal&&st.meal.a&&st.meal.a[a-1];if(m)me.push((o.m>o.n?`<b>${a}.</b> `:'')+esc(m.t))}

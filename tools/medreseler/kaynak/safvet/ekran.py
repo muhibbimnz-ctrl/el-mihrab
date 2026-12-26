@@ -6,7 +6,9 @@ from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
 a=sys.argv[1:];C='/tmp/sfv'
 if '--cikti' in a:i=a.index('--cikti');C=a[i+1];del a[i:i+2]
-L=json.load(open('data/safvet-tr/liste.json'))['s'];SU=[int(x) for x in a] or L;os.makedirs(C,exist_ok=True)
+import glob,re
+L=sorted(int(re.search(r'(\d+)\.json',f)[1]) for f in glob.glob('data/safvet-tr/[0-9]*.json'));LJ=json.dumps({'v':'deneme','s':L,'p':{'1':'safvet-tr-1'}})   # denemede yazılmış bütün sûreler yayında sayılır
+SU=[int(x) for x in a] or L;os.makedirs(C,exist_ok=True)
 class S(SimpleHTTPRequestHandler):
     def log_message(self,*x):pass
 srv=ThreadingHTTPServer(('127.0.0.1',0),S);threading.Thread(target=srv.serve_forever,daemon=True).start();U=f'http://127.0.0.1:{srv.server_port}/safvet.html'
@@ -29,6 +31,7 @@ with sync_playwright() as P:
             c.add_init_script("localStorage.setItem('beyan2.set',JSON.stringify({theme:'%s'}))"%th)
             def yol(r):
                 u=r.request.url
+                if 'safvet-tr/liste.json' in u:return r.fulfill(status=200,content_type='application/json',body=LJ)
                 if '127.0.0.1' in u:return r.continue_()
                 return r.fulfill(status=200,content_type='text/css',body=CSS) if 'fonts.googleapis' in u else r.abort()
             c.route('**/*',yol);g=c.new_page();g.on('pageerror',lambda x:print('SAYFA HATASI',str(x)[:200]))
