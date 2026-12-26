@@ -97,6 +97,7 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
                             if a[0]=='(' and w:HATA.append(f'{y} PARANTEZ METİNDE YOK {a} (beklenen {''.join(MM)[py:py+25]})')
                             if c and c[-1][0]=='m':c[-1][1]+=' '+a
                             else:c.append(['m',a])
+                    c=[[x,re.sub(r' (?=[.،؛:؟!])','',y)] for x,y in c]   # noktalama satır başına düşmesin
                     o['c'].append(c)
                 U['o'].append(o);continue
             if k=='t':
