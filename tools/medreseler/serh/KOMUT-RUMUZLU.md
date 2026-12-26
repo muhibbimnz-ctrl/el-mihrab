@@ -28,7 +28,8 @@ Araçlar: `serh-ara.py` (kaynaklarda arama ve sayfa okuma), `serh-kur.py <k>` (d
 Sıra: hamdele ve salvele → bu kitabın niçin seçildiği (el-Mihrâb’ın ağzından) → `# Kitap` → `# Müellif` → `# Hangi medreselerde okunur?` (medrese adı ve sınıfı; okuma sırası tablosu) → `# Bu çalışmada tutulan yol` → `# Rumuzlar` (iki cetvel: “Bölümlerin rumuzları”, “Kaynakların rumuzları”; ilk sütunun adı tam olarak `Rumuz` olmalı) → `# Hakları` → `mk: — el-Mihrâb`. Üslup vakarlı ve akıcıdır. Müellifin hayatı ve medrese bilgisi kaynağıyla yazılır (Ziriklî, Kehhâle, tabakat kitapları; medreseler için `medreseler-veri.js` M listesi ve `kaynak/mukaddime-kaynaklari.md`). Kitabın kendisine uymayan cümle Ahdarî’den kopyalanmaz. Hamdele ve giriş her kitapta o ilme göre yeniden yazılır.
 
 ## Bölüm rumuzları (bütün kitaplarda aynı)
-ص metin · ت tercüme · ل kelimeler (`w:`) · ش şerh (`k:`) · مح el-Mihrâb’ın izahı (`mh:`) · مث misal (`ms:`) · ق kaide, istisna, ihtilaf (`kd:`) · ن tenbih (`dk:`) · آ âyet (`or:`) · ح hadis (`hd:`) · حا dipnotlar.
+ص metin · ت tercüme · ش şerh (`k:`) · مح el-Mihrâb’ın izahı (`mh:`) · مث misal (`ms:`) · ق kaide, istisna, ihtilaf (`kd:`) · ن tenbih (`dk:`) · آ âyet (`or:`) · ح hadis (`hd:`) · حا dipnotlar.
+Kelime listesi (`w:`, ل) konmaz: kullanıcının kararı, 26 Aralık 2026. Tercümede açıklanmadan anlaşılmayan terim, tercümenin içinde parantezle açıklanır. Kitap `medreseler.js`deki `KELSIZ`e eklenir.
 Kaynak rumuzu iki harftir, bölüm rumuzlarıyla karışmaz: هد, عم, ثم, صا, در, فو, دس, قو, هن, مر Ahdarî’de kullanılmıştır; aynı eser başka kitapta da aynı rumuzu alır.
 
 ## İlme göre şerh
