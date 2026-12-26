@@ -1,6 +1,6 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–35. ünite (mukaddime, isnâd-ı haberî, müsnedün ileyhin hazfi, zikri; zamir, alem, mevsûl, ism-i işaret, lâm ve izafetle ta‘rîfi; tenkîri) yazıldı, derlendi (hata 0), PDF görüntülerine bakıldı (456 sayfa). Metnin 82.200 kelimesinden 12.800'ü işlendi. Sıradaki yer: `(وأما وصفه)` (Desûkî 1/584). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
+**Durum:** 1–38. ünite (mukaddime, isnâd-ı haberî, müsnedün ileyhin hazfi, zikri; zamir, alem, mevsûl, ism-i işaret, lâm ve izafetle ta‘rîfi; tenkîri, vasfı, te’kidi, atf-ı beyanı, bedeli) yazıldı, derlendi (hata 0), PDF görüntülerine bakıldı (483 sayfa). Metnin 82.200 kelimesinden 13.500'ü işlendi. Sıradaki yer: `(وأما العطف)` (Desûkî 1/611). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
 ## Kaynakları kurma (her yeni oturumda)
@@ -28,8 +28,10 @@ Terim ekleri: müsnedün ileyh · müsned · müteallak · taalluk (fiilin mef�
 ## Açık sorular
 - `شربنا شرابا` beyitlerinin sahibi bulunamadı: Desûkî “birinin sözü” der; Şâmile'de Ravzu'l-ahyâr (s. 286) da ad vermez. Rapora girer.
 - Kapandı: `يوما بحزوى` beyti Ebû Muhammed el-Hâzin'indir (el-Müntahal, s. 218; Şâmile 21105). O sayfa `KAY/mun.txt` olarak kaydedilir (metnin sonuna `PageV01P218`).
-- `إن التي ضربت بيتا مهاجرة` beytinin sahibi: Desûkî, Me‘âhid ve Arûs ad vermiyor; Şâmile'de aranacak.
+- `إن التي ضربت بيتا مهاجرة`: Abde b. et-Tabîb (Mu‘cemü'l-büldân 4/491, Şâmile'de açıldı). Yeni küçük kaynaklar: `yak.txt`, `hiz.txt` (Şâmile'den bir sayfalık alıntı; ibareler ünitelerin N satırlarında).
 - `ولقد أمر على اللئيم يسبني`: Arûs (s. 178) Umeyre b. Câbir el-Hanefî'ye verir.
 - Uzun öbek denetimi: Arapça + tercüme bir PDF sayfasını (yaklaşık 665 px) geçerse sayfa ortasından bölünür; böyle öbek ikiye ayrılır. 1–35'te kalmadı.
 - Beyit `ms:` satırında dipnot beyitten ÖNCE yazılır (`… nindir:[[mea 1/9]] {sadr ~ acz}`), yoksa numara tek başına alta düşer.
 - `or:` satırında ة olduğu gibi yazılır (`المدينة`), hemze ve elif önemli değildir.
+- `والمؤمن العائذات الطير`: Nâbiga ez-Zübyânî (Hizânetü'l-edeb 5/183).
+- 1–38'in ikinci (yalnız Türkçe) okuması yapılmadı.
