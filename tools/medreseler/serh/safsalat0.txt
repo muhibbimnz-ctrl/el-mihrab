@@ -1,0 +1,226 @@
+# SEFÎNETÜ'S-SALÂT — 1. kısım. kaynak/safsalat-unite'den serh-kur.py ile derlenir, elle değiştirilmez
+mk: Hamd, namazı müminlere belli vakitlerde farz kılan ve onu zikri için ikame etmeyi emreden Allah’a mahsustur. Salât ve selâm, gözünün nûru namazda olan Efendimiz Muhammed Mustafâ’ya, onun temiz âline ve namazı ondan gördükleri gibi bize ulaştıran ashâbına olsun.
+mk: Bir yapının sağlamlığı temelinden, bir namazın sıhhati şartlarından belli olur. Farzını sünnetinden, bozanını mekruhundan ayırmayan kimse yıllarca kıldığı namazdan emin olamaz. Bu sebeple âlimler, her Müslümanın bilmesi gereken bu miktarı kısa metinlerde toplamış, talebenin önüne ilk ders olarak koymuşlardır. **el-Mihrâb**, dünya medreselerinin ilk sınıflarında okunan kitapları Türkçe okuyan talebeye sunarken, Şâfiî fıkhının bu yoldaki kısa ve düzenli metinlerinden birini, Sefînetü’s-salât’ı seçmiştir.
+mk: # Kitap
+mk: **Sefînetü’s-salât**, “namaz gemisi” demektir. İki şehâdetin mânâsıyla başlar, sonra yalnız namazı anlatır: on iki şart, on dokuz rükün, on iki bozucu ve namazda okunan zikirler. Müellif delil ve ihtilaf zikretmez; hükmü sayarak ve kaydıyla verir. Oruç, zekât, hac ve cenaze bahisleri kitapta yoktur. Abdest ile gusül, namazın ikinci şartı olarak onun içinde anlatılır; teyemmüme yer verilmez.
+mk: Müellifin bu küçük risâleyi namaza yeni başlayanlar için yazdığı, kendi kurtuluşuna vesile olmasını dileyerek ona gemi adını verdiği nakledilir (es-Süyûfü’l-bevâtir, neşredenin girişi, s. 34).
+mk: Bu kitap **Sefînetü’n-necât** ile karıştırılmamalıdır. O, müellifin dostlarından Sâlim b. Abdullah b. Sümeyr’in eseridir (aynı yer, s. 17); İslâm’ın ve imanın rükünlerinden cenaze, zekât ve oruca kadar daha çok bahis içerir. Sefînetü’s-salât ise bir tek ibadetin kitabıdır, fakat her maddenin kaydını daha açık söyler. İki metin Mısır’da bir arada da basılmıştır.
+mk: Metnin en tanınmış şerhi, Câvâlı âlim **Muhammed Nevevî el-Câvî el-Bentenî**’nin **Süllemü’l-münâcât** adlı eseridir. Nevevî Mekke’ye yerleşmiş, 1316 (1898) yılında orada vefat etmiştir (Ziriklî, el-A‘lâm, 6/318). Çağdaş âlimlerden **Muhammed Abdurrahman Şümeyle el-Ehdel** metni delilleriyle şerhetmiş, **Ebû Erşed el-Bentenî** de Süllem’e bir hâşiye yazmıştır.
+mk: # Müellif
+mk: Seyyid **Abdullah b. Ömer b. Ebî Bekr b. Yahyâ** el-Alevî el-Hadramî, 20 Cemâziyelevvel 1209 (Aralık 1794) tarihinde Hadramut’ta, Terîm’in güneyindeki Mesîle köyünde doğdu (es-Süyûfü’l-bevâtir, neşredenin girişi, s. 8). Onu babası ile iki dayısı, Tâhir ve Abdullah b. Hüseyin b. Tâhir yetiştirdi (s. 9). Gençliğinde geceleri kitap okumaya öyle dalardı ki annesi, uykusuz kalmasına acıyarak kandili elinden alırdı (s. 10). Mekke ve Zebîd âlimlerinden de ders aldı (s. 13).
+mk: Şâfiî mezhebinin Hadramut’taki önde gelen müftülerindendi (s. 18). Hicaz, Yemen, Mısır, Şam, Hindistan ve Câvâ’ya gitti; insanları İslâm’a çağırdı ve fetvalarının çoğunu bu yolculuklarda yazdı (s. 21). Endonezya müftüsü Osman b. Abdullah b. Akīl b. Yahyâ da onun talebesidir (s. 41).
+mk: Namaza düşkünlüğüyle tanınırdı. Oğlu Akīl, onun namaz vaktini susuzun suyu beklemesinden daha çok beklediğini, hastalığında bile ayakta kıldığını anlatır (s. 32–34). 1265 (1849) yılında vefat etti (s. 25). Fetvaları, hac ibadetine dair risâlesi ve sabah namazının vaktine dair **es-Süyûfü’l-bevâtir** adlı kitabı da vardır.
+mk: # Hangi medreselerde okunur?
+mk: Endonezya’da pesantren denilen medreseler Şâfiî fıkhını okutur. Bunların büyüklerinden, Doğu Câvâ’daki **Lirboyo Pesantreni**’nde Sefînetü’s-salât, altı yıllık ibtidâiyye kısmının **dördüncü sınıfında** fıkıh dersi olarak okunur. Medresenin yayımladığı ders listesinde ondan önce namazın kılınışını öğreten Câvâca bir kitap, ondan sonra Sefînetü’n-necât ve onun nazmı vardır (lirboyo.net, ibtidâiyye ders listesi). Böylece talebe önce namazın hükümlerini, sonra öbür ibadetleri öğrenir.
+mt: Lirboyo’nun ibtidâiyye kısmında fıkhın okuma sırası
+| Sınıf | Kitap |
+| İbtidâiyye 3 | Fasholatan (namazın kılınışı, Câvâca), Hidâyetü’l-mübtedî |
+| İbtidâiyye 4 | **Sefînetü’s-salât**, Fasholatan |
+| İbtidâiyye 5 | Sefînetü’n-necât |
+| İbtidâiyye 6 | Tenvîrü’l-hicâ (Sefînetü’n-necât’ın nazmı) |
+mk: # Bu çalışmada tutulan yol
+mk: Metin iki harekeli baskıdan kuruldu ve şerhin içindeki metinle karşılaştırıldı; mânâyı ilgilendiren farklar notlarda gösterildi. Bir kelimesi atlanmadan yirmi dört derse ayrıldı. Her parçanın önce tercümesi, sonra şerhi verildi. Hüküm bildiren kelimelere her yerde aynı karşılık verildi. Tercümeye anlam için eklenen kelimeler köşeli ayraçla gösterildi.
+mk: Şerhin aslı Süllemü’l-münâcât’tır; baştan sona okundu, el-Ehdel’in şerhi ve Şâfiî mezhebinin itimat edilen kitaplarıyla karşılaştırıldı. Hüküm bildiren her paragrafın altında, alındığı eser ve sayfa vardır. Türkçe okuyanların çoğu Hanefî olduğundan, iki mezhebin ayrıldığı yerlerde Hanefîlerin hükmü de kısaca yazıldı. el-Mihrâb’ın kendi izahı ayrı bir rumuzla gösterildi; onda yeni hüküm verilmez.
+mk: Bu bir ders kitabıdır, fetva kitabı değildir. Kendi başına bir mesele gelen kimse onu mezhebini bilen bir âlime sormalıdır.
+mk: # Rumuzlar
+mk: Eski şerhlerde metin ص, şerh ش harfiyle gösterilirdi. Bu kitapta da bölümlerin ve kaynakların adı yerine rumuzları konulmuştur.
+mt: Bölümlerin rumuzları
+| Rumuz | Mânâsı |
+| ص | Metin: musannifin sözü |
+| ت | Tercüme |
+| ش | Şerh |
+| مح | el-Mihrâb’ın izahı |
+| مث | Misal: meselenin bir vak‘aya uygulanması |
+| ق | Kaide, istisna ve ihtilaf |
+| ن | Tenbih: karıştırılan veya dikkat isteyen yer |
+| آ | Âyet |
+| ح | Hadis |
+| حا | Hâşiye: dipnotlar ve kaynaklar |
+mt: Kaynakların rumuzları
+| Rumuz | Eser | Yeri |
+| سل | Nevevî el-Câvî, Süllemü’l-münâcât (bu metnin şerhi) | Sayfa |
+| دو | Ebû Erşed el-Bentenî, Devâmü’l-hâce (Süllem’in hâşiyesi) | Sayfa |
+| شم | Muhammed Şümeyle el-Ehdel, Şerhu Sefîneti’s-salât (bu metnin şerhi) | Sayfa |
+| كف | Hısnî, Kifâyetü’l-ahyâr (Şâfiî fıkhı) | Sayfa |
+| قن | Hatîb eş-Şirbînî, el-İknâ‘ (Şâfiî fıkhı) | Cilt ve sayfa |
+| مغ | Hatîb eş-Şirbînî, Muğni’l-muhtâc (Şâfiî fıkhı) | Cilt ve sayfa |
+| هن | Mergīnânî, el-Hidâye (Hanefî fıkhı) | Cilt ve sayfa |
+| مر | Şürünbülâlî, Merâkı’l-felâh (Hanefî fıkhı) | Sayfa |
+mk: # Hakları
+mk: Asıl metin müellifinindir; hareke, tercüme, şerh, tablo ve sorular el-Mihrâb’ın emeğidir. Okunması, ders halkasında okutulması ve şahsî kullanım için çıktısının alınması serbesttir. Yazılı izin olmadan satılamaz, çoğaltılıp yayımlanamaz, değiştirilemez ve başka bir ad altında sunulamaz.
+mk: Kitap hocanın yerini tutmaz; hocanın önünde açılan bir ders olsun diye hazırlanmıştır. Doğrusu Allah’ın lutfundan, kusuru bizdendir; yanlış görenin bildirmesi en güzel yardımdır. Rabbimiz müellife ve şârihlere rahmet eylesin; okuyana ve okutana, şartı ve rüknü tam, kalbi huzurda olan namazlar nasip buyursun.
+mk: — el-Mihrâb
+## مَعْنَى لَا إِلَهَ إِلَّا اللَّهُ | Kelime-i şehâdetin birinci kısmının mânâsı
+g: Müellif namaz kitabına iman ile başlar. Namaz, kelime-i şehâdeti bilen ve ona inanan kimsenin ibadetidir; bu sebeple önce iki şehâdetin mânâsı anlatılır, namazın hükümleri bundan sonra gelir.
+bs: Hamdele ve salvele
+p: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Hamd, âlemlerin Rabbi olan Allah’a mahsustur. Salât ve selâm Efendimiz Muhammed’e, onun âline ve bütün ashâbına olsun.
+k: **Âlem**, Allah’tan başka her varlığın adıdır; insanların, cinlerin, meleklerin ve hayvanların her biri bir âlemdir. “Âlemlerin Rabbi”, bütün mahlûkatın sahibi demektir.[^1] **Hamd**, saygı göstererek güzel bir vasfı dil ile övmektir.[^2]
+k: **Âl**, Nevevî el-Câvî’ye göre burada Hz. Peygamber’e uyanların hepsidir; günahkâr olanlar da buna dahildir. **Sahâbî**, peygamberlikten sonra onunla dünya hayatında iman etmiş olarak bir an bile karşılaşan kimsedir.[^3] Âl kelimesinin günahkârları da içine alması, onların duaya başkalarından daha çok muhtaç olmasındandır.[^4] el-Ehdel ise âli, Hâşim ve Muttalib oğullarından iman eden akrabası diye açıklar.[^5]
+ky: سل 11 | âlem ve Rab kelimeleri
+ky: قن 1/7 | hamdin mânâsı
+ky: سل 12 | âl ve sahâbînin tarifi
+ky: دو 12 | günahkârların duaya ihtiyacı
+ky: شم 32 | âlin öbür açıklaması
+bs: Mükellefin ilk borcu
+p: أَوَّلُ مَا يَجِبُ عَلَى كُلِّ مُسْلِمٍ: اعْتِقَادُ مَعْنَى الشَّهَادَتَيْنِ، وَتَصْمِيمُ قَلْبِهِ عَلَيْهِ.
+t: Her Müslümana vâcip olan ilk şey, iki şehâdetin mânâsına inanmak ve kalbini bu mânâ üzerinde kesin karara bağlamaktır.
+k: Buradaki hüküm, bulûğa ermiş ve aklı yerinde olan kimse içindir. **Tasmîm**, kesin karar vermektir: şehâdetin mânâsı kalpte şüphenin sarsamayacağı şekilde yerleşir. Âlimler, iki şehâdetin mânâsını anlamanın vâcip olduğunu, anlamadan söyleyenin bu sözle ebedî azaptan kurtulamayacağını açıkça bildirmişlerdir.[^1]
+k: İman, tahkik ehlinin çoğuna göre kalbin tasdikidir. Dil ile söylemek ise dünyada mümin muamelesi görmenin, yani miras, nikâh, cenaze namazı gibi hükümlerin şartıdır. Bazı âlimler ikrarı imanın sahih olmasının şartı saymış, Ebû Hanîfe ile Eş‘arîlerden bir cemaat ise imanın ikrar ve tasdikten birlikte meydana geldiğini söylemiştir.[^2]
+kd: Bu ihtilaf, Müslüman olmak isteyen ve söylemeye gücü yeten kâfir hakkındadır. Müslüman çocukları kesin olarak mümindir; dili dönmeyen kimseden de söz istenmez.[^2]
+dk: Müslüman olmak isteyen kimse “eşhedü” (şehâdet ederim) sözünü veya kendi dilindeki karşılığını söyler; bunun yerine “bilirim” demesi yetmez. Şehâdet bilmekten daha dar bir mânâ taşır: gözle veya kalp gözüyle görülerek elde edilen bilgiden doğan bir fiildir.[^2]
+or: 47:19 | فاعلم انه لا اله الا الله | Âyet bilmeyi emreder. Şehâdetin mânâsını öğrenmenin söylemekten önce geldiğine delildir.
+hd: muslim | مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لَا إِلَهَ إِلَّا اللَّهُ دَخَلَ الْجَنَّةَ | “Allah’tan başka ilâh olmadığını bilerek ölen cennete girer.” Kurtuluş, sözün yanında o sözün bilinmesine bağlanmıştır.
+ky: سل 14 | hükmün kime ait olduğu ve mânâyı anlamanın vâcip oluşu
+ky: سل 15 | imanın tarifi, ihtilafın yeri, “eşhedü” lafzı
+bs: “Lâ ilâhe illallah”ın mânâsı
+p: وَمَعْنَى أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ: أَعْلَمُ وَأَعْتَقِدُ بِقَلْبِي وَأُبَيِّنُ لِغَيْرِي أَنْ لَا مَعْبُودَ بِحَقٍّ فِي الْوُجُودِ إِلَّا اللَّهُ.
+t: “Allah’tan başka ilâh olmadığına şehâdet ederim” sözünün mânâsı şudur: Bilir, kalbimle inanır ve başkasına da bildiririm ki varlıkta Allah’tan başka, kendisine hak olarak ibadet edilen hiçbir mâbûd yoktur.
+k: Müellif şehâdeti üç kelimeyle açar. **Bilirim**: delile dayanan kesin bilgiyle. **İnanırım**: içinde tereddüt bulunmayan bir inançla. **Bildiririm**: insanlar duyacak şekilde dilimle ikrar ederim.[^1]
+k: “Hak olarak” kaydının sebebi, Allah’tan başka tapılanların mâbûd oluşunun bâtıl olmasıdır. Cümlenin birinci yarısı ortakları ve benzerleri Allah’tan nefyeder, ikinci yarısı O’nun zâtını ve lâyık olduğu kemal sıfatlarını ispat eder.[^1]
+k: Yaratan ve yöneten yalnız Allah’tır. Kulun kendi iradesiyle yaptığı işler de Allah’ın kudretiyle meydana gelir; Allah, âdeti gereği kulda bir kudret ve irade yaratır.[^1]
+or: 21:22 | لو كان فيهما الهة الا الله لفسدتا | Göklerde ve yerde Allah’tan başka ilâhlar bulunsaydı düzenin bozulacağı bildirilir. Allah’ın birliğinin aklî delili bu âyette verilmiştir.
+or: 21:25 | انه لا اله الا انا فاعبدون | Bütün peygamberlere aynı sözün vahyedildiği bildirilir.
+ky: سل 14 | üç kelimenin izahı; nefiy ve ispat; yaratmanın Allah’a ait oluşu
+bs: Allah’ın kemal sıfatları
+p: وَأَنَّهُ غَنِيٌّ عَمَّا سِوَاهُ، مُفْتَقِرٌ إِلَيْهِ كُلُّ مَا عَدَاهُ، مُتَّصِفٌ بِكُلِّ كَمَالٍ، مُنَزَّهٌ عَنْ كُلِّ نَقْصٍ وَمَا خَطَرَ بِالْبَالِ، لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا، وَلَا يُمَاثِلُ فِي ذَاتِهِ وَصِفَاتِهِ وَأَفْعَالِهِ أَحَدًا.
+t: O, kendisinden başka her şeyden müstağnîdir (hiçbirine muhtaç değildir); O’nun dışındaki her şey O’na muhtaçtır. Her kemal ile vasıflanmıştır; her eksiklikten ve akla gelen her tasavvurdan uzaktır. Ne eş edinmiştir ne çocuk. Zâtında, sıfatlarında ve fiillerinde hiç kimseye benzemez.
+k: “Müstağnî olmak” ve “herkesin O’na muhtaç olması” akaidin iki temel mânâsıdır. Allah’ın işitme, görme ve kelâm sıfatları istiğnâdan anlaşılır; bunların zıddı bulunsaydı kendisini tamamlayacak birine muhtaç olurdu. Birliği ise her şeyin O’na muhtaç oluşundan anlaşılır; iki ilâh bulunsaydı mahlûkat her birinden müstağnî kalırdı. Öbür sıfatlar her iki mânâdan da çıkarılabilir.[^1]
+k: Allah’ın kemal sıfatlarının sonu yoktur; buna topluca inanılır. Mükellefin tek tek bilmesi gereken yirmi sıfattır: bir **nefsî**, beş **selbî** (O’ndan eksikliği nefyeden), yedi **meânî** ve yedi **mânevî** sıfat.[^2]
+k: Akla ve hayale gelen her şey ya sonradan yaratılmıştır ya da yoktur; Allah ikisi de değildir. Bu sebeple O’nun zâtının mahiyeti kavranamaz ve kul bununla mükellef tutulmamıştır. Varlığı ise mahlûkattaki tasarrufundan kesin delille bilinir.[^3]
+k: Eş ve çocuktan uzak oluşunun sebebi, varlığının zorunlu, zâtının kâmil ve başkasından müstağnî olmasıdır. Hz. Îsâ Allah’ın oğlu değildir; Allah onu babasız yaratmıştır.[^3]
+mh: Eş ve çocuk edinen, yardıma ve neslinin sürmesine ihtiyaç duyar. İhtiyacı olmayan için eş ve çocuk düşünülmez. Metindeki cümleler bu sırayla birbirine bağlıdır.
+tb: Bilinmesi gereken yirmi sıfat
+| Kısım | Sayısı | Sıfatlar |
+| Nefsî | 1 | Vücûd (var olmak) |
+| Selbî | 5 | Kıdem (başlangıcı olmamak), bekā (sonu olmamak), sonradan yaratılanlara benzememek, varlığı kendinden olmak, vahdâniyet (bir olmak) |
+| Meânî | 7 | Kudret, irade, ilim, sem‘ (işitme), basar (görme), kelâm, hayat |
+| Mânevî | 7 | Kādir, mürîd, âlim, semî‘, basîr, mütekellim ve hay oluşu |
+or: 35:15 | انتم الفقراء الي الله | İnsanların Allah’a muhtaç, Allah’ın ise hiçbir şeye muhtaç olmadığı bildirilir.
+or: 42:11 | ليس كمثله شيء | Allah’a hiçbir şeyin benzemediğinin delilidir.
+or: 112:3 | لم يلد ولم يولد | Eş ve çocuk edinmediğinin delilidir.
+ky: سل 16 | istiğnâ ve iftikārdan çıkan sıfatlar
+ky: سل 17 | sıfatların kısımları
+ky: سل 18 | zâtın mahiyetinin bilinemeyişi; eş ve çocuktan tenzih
+oz: Mükellefe ilk vâcip olan, iki şehâdetin mânâsına kesin olarak inanmaktır.
+oz: Şehâdet, bilmek, inanmak ve dil ile bildirmek demektir.
+oz: Hak olarak ibadet edilen yalnız Allah’tır.
+oz: Allah hiçbir şeye muhtaç değildir, her şey O’na muhtaçtır.
+oz: Mükellefin yirmi sıfatı tek tek, sonsuz kemali topluca bilmesi gerekir.
+al: Kelime-i şehâdeti söyleyen, fakat mânâsını hiç bilmeyen bir yetişkinin yapması gereken nedir? | Mânâsını öğrenip ona kesin olarak inanmasıdır. Âlimler mânâyı anlamanın vâcip olduğunu açıkça söylemişlerdir.
+al: Metinde “hiçbir mâbûd yoktur” sözüne niçin “hak olarak ibadet edilen” kaydı eklenmiştir? | İnsanlar Allah’tan başka şeylere de tapmıştır. Onların mâbûd oluşu bâtıldır; nefyedilen, hak olan mâbûddur.
+al: Allah’ın zâtının nasıl olduğunu düşünüp bir şekil bulamayan kimse bundan dolayı imanından şüphe etmeli midir? | Hayır. Zâtın mahiyeti kavranamaz ve kul bununla mükellef değildir. Akla gelen her şekil yaratılmış olanlardandır.
+s: Metne göre her Müslümana vâcip olan ilk şey nedir? | İki şehâdetin mânâsına inanmak | Namazın sünnetlerini öğrenmek | Zekât vermek | Abdest almak || Namazın hükümlerini öğrenmek bundan sonra gelir.
+s: “Bildiririm” sözüyle ne kastedilir? | Dil ile ikrar etmek | Kitap yazmak | Kalbinden geçirmek | İşaretle göstermek || Kalpteki inanç insanlara sözle duyurulur.
+s: Aşağıdakilerden hangisi selbî sıfatlardandır? | Kıdem | İlim | Kudret | İrade || Öbürleri meânî sıfatlarındandır.
+s: Allah’ın birliği, metindeki hangi cümleden doğrudan anlaşılır? | Her şeyin O’na muhtaç oluşundan | Hamdelenin başından | Salât cümlesinden | Âl kelimesinden || İki ilâh bulunsaydı mahlûkat birine muhtaç, öbüründen müstağnî olurdu.
+s: Şerhe göre imanın aslı nedir? | Kalbin tasdiki | Yalnız dilin sözü | Yalnız namaz | Mirasçı olmak || İkrar, dünyada mümin hükümlerinin uygulanmasının şartıdır.
+
+## مَعْنَى مُحَمَّدٌ رَسُولُ اللَّهِ | Kelime-i şehâdetin ikinci kısmının mânâsı
+g: Birinci şehâdet Allah’ın birliğini, ikincisi Hz. Muhammed’in O’nun elçisi olduğunu bildirir. Müellif bu şehâdetin gereğini iki kelimeyle anlatır: tasdik ve uymak.
+bs: Risâlete inanmak
+p: وَمَعْنَى أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ: أَعْلَمُ وَأَعْتَقِدُ بِقَلْبِي وَأُبَيِّنُ لِغَيْرِي أَنَّ سَيِّدَنَا مُحَمَّدَ بْنَ عَبْدِ اللَّهِ عَبْدُ اللَّهِ وَرَسُولُهُ إِلَى كَافَّةِ الْخَلْقِ، صَادِقٌ فِي كُلِّ مَا أَخْبَرَ بِهِ.
+t: “Muhammed’in Allah’ın Resûlü olduğuna şehâdet ederim” sözünün mânâsı şudur: Bilir, kalbimle inanır ve başkasına da bildiririm ki Efendimiz Muhammed b. Abdullah, Allah’ın kulu ve O’nun bütün mahlûkata gönderdiği elçisidir; haber verdiği her şeyde doğrudur.
+k: Müellif önce “kul”, sonra “elçi” der. Hz. Peygamber Allah’a itaat eden, O’nun önünde boyun eğen bir kuldur; bununla beraber elçiliği bütün mahlûkatadır ve son peygamberdir.[^1] Ona inanmak bütün peygamberlere inanmayı da içine alır, çünkü o hepsini doğrulamıştır.[^2]
+k: Haberinde doğru olması **ismetin** (Allah’ın onu günah ve yalandan korumasının) gereğidir. Kıyamet alâmetleri, kabir suali, haşir, amellerin tartılması, havz, şefaat, cennet ve cehennem hakkında bildirdiklerine inanmak vâciptir.[^3] Mubah işlere dair verdiği haberlerde de doğrudur.[^1]
+or: 7:158 | اني رسول الله اليكم جميعا | Elçiliğinin bütün insanlara oluşunun delilidir.
+or: 34:28 | وما ارسلناك الا كافة للناس | Aynı mânâyı bildiren ikinci âyettir.
+or: 53:3 | وما ينطق عن الهوي | Allah’tan getirdiği haberde kendi arzusuna göre konuşmadığını bildirir.
+ky: سل 19 | kulluğu, elçiliği, son peygamber oluşu; mubahlarda da doğruluğu
+ky: شم 36 | bütün peygamberlere imanı içine alması
+ky: سل 20 | haber verdiği gayb bilgilerine inanmak
+bs: Tasdik, uymak ve bunların zıddı
+p: يَجِبُ عَلَى كَافَّةِ الْخَلْقِ تَصْدِيقُهُ وَمُتَابَعَتُهُ، وَيَحْرُمُ عَلَيْهِمْ تَكْذِيبُهُ وَمُخَالَفَتُهُ؛ فَمَنْ كَذَّبَهُ فَهُوَ ظَالِمٌ كَافِرٌ، وَمَنْ خَالَفَهُ فَهُوَ عَاصٍ خَاسِرٌ.
+t: Bütün mahlûkata onu tasdik etmek ve ona uymak vâcip; onu yalanlamak ve ona karşı gelmek haramdır. Onu yalanlayan zalimdir ve kâfirdir. Ona karşı gelen ise günahkârdır, ziyandadır.
+k: **Tasdik**, getirdiği dinde kesin olarak bilinen her şeyi kalple kabul etmektir. Ayrıntısıyla bildirilenlere ayrıntısıyla, topluca bildirilenlere topluca inanılır: Kur’an’da adı geçen yirmi beş peygamber, dört kitap ve dört büyük melek birinci kısımdandır; öbür peygamber, kitap ve melekler ikinci kısımdandır.[^1]
+k: **Uymak**, sözünde, fiilinde ve onayladığı işlerde onun yolunu tutmaktır. İki şey bunun dışındadır: oturmak, kalkmak, yürümek gibi yaratılıştan gelen hareketler ve dörtten fazla kadınla evli kalmak gibi yalnız ona mahsus hükümler.[^1]
+mh: Metindeki cümleler, kişinin kendi inancını ve amelini tartması içindir. Belli bir insan hakkında hüküm vermek bu dersin konusu değildir.
+kd: Metin iki hâli birbirinden ayırır. **Yalanlayan**, haberini kabul etmeyendir ve iman dairesinden çıkar.[^1] **Karşı gelen** ise onu doğruladığı hâlde nefsine uyup emrini tutmayandır; günahkârdır, tevbe etmesi vâciptir, fakat kâfir olmaz.[^2] Tevhidi terk etmeyen mümin, bütün günahları işlese bile Allah’ın düşmanı sayılmaz.[^3]
+or: 59:7 | وما اتيكم الرسول فخذوه | Hz. Peygamber’in verdiğini almak ve yasakladığından kaçınmak emredilir. Ona uymanın vâcip oluşunun delilidir.
+or: 24:63 | فليحذر الذين يخالفون عن امره | Emrine karşı gelenler uyarılır.
+hd: muslim | لَا يَسْمَعُ بِي أَحَدٌ مِنْ هَذِهِ الْأُمَّةِ يَهُودِيٌّ وَلَا نَصْرَانِيٌّ | Hadis, onu işittiği hâlde getirdiği dine inanmadan ölenin cehennem ehlinden olacağını bildirir. Elçiliğinin herkesi kapsadığına delildir.
+tb: Üç hâlin hükmü
+| Hâl | Hükmü |
+| Tasdik eder ve uyar | Mümindir, itaatkârdır |
+| Tasdik eder, uymaz | Mümindir, günahkârdır |
+| Yalanlar ve uymaz | Kâfirdir |
+ky: سل 20 | tasdik, uymak ve yalanlayanın hükmü
+ky: شم 39 | karşı gelenin günahkâr oluşu ve tevbe borcu
+ky: سل 21 | müminin günahla dinden çıkmaması
+bs: Dua
+p: وَفَّقَنَا اللَّهُ لِكَمَالِ مُتَابَعَتِهِ، وَرَزَقَنَا كَمَالَ التَّمَسُّكِ بِسُنَّتِهِ، وَجَعَلَنَا مِمَّنْ يُحْيِي أَحْكَامَ شَرِيعَتِهِ، وَتَوَفَّانَا عَلَى مِلَّتِهِ، وَحَشَرَنَا فِي زُمْرَتِهِ، وَوَالِدِينَا وَأَوْلَادَنَا وَإِخْوَانَنَا وَأَحْبَابَنَا وَجَمِيعَ الْمُسْلِمِينَ، آمِينَ.
+t: Allah bizi ona tam olarak uymaya muvaffak eylesin, sünnetine tam sarılmayı nasip etsin. Bizi onun şeriatının hükümlerini diriltenlerden kılsın, onun dini üzere vefat ettirsin ve onun topluluğu içinde haşretsin. Ana babamızı, çocuklarımızı, kardeşlerimizi, sevdiklerimizi ve bütün Müslümanları da böyle eylesin. Âmin.
+k: Duada geçen **millet**, din ve şeriat ile aynı mânâdadır. “Şeriatın hükümlerini diriltmek” onları ortaya çıkarmak ve uygulamaktır. Bazı nüshalarda buraya “bize dünyada onu ziyareti, âhirette şefaatini nasip etsin” cümlesi eklenmiştir.[^1] **Âmin**, “Allahım, kabul eyle” demektir.[^1]
+hd: bukhari | مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ | “Allah kimin hakkında hayır dilerse onu dinde anlayış sahibi kılar.” Bundan sonraki derslerde öğrenilecek ilmin değerini bildirir.
+ky: سل 21 | millet kelimesi, diriltmek, nüsha farkı, âmin
+oz: Hz. Muhammed Allah’ın kulu ve bütün mahlûkata gönderdiği son elçisidir.
+oz: Haber verdiği her şeyde doğrudur.
+oz: Onu tasdik etmek ve ona uymak vâciptir.
+oz: Yalanlayan kâfir, tasdik ettiği hâlde emrini tutmayan günahkârdır.
+oz: Yaratılıştan gelen hareketlerine ve yalnız ona mahsus hükümlere uymak emredilmemiştir.
+al: Namazın farz olduğuna inanan, fakat tembellikle bazı vakitleri kılmayan kimse metindeki hangi kısma girer? | “Karşı gelen” kısmına girer: günahkârdır ve tevbe etmesi gerekir. Yalanlama bulunmadığı için bununla kâfir olmaz.
+al: Hz. Peygamber’in yürüyüşü veya oturuşu gibi yaratılıştan gelen hareketlerini yapmayan kimse ona uymayı terk etmiş olur mu? | Olmaz. Bu hareketlerde ona uymak emredilmemiştir.
+al: Kabir suali haberini duyup “buna aklım ermez, kabul etmem” diyen kimse neyi ihlâl etmiştir? | Hz. Peygamber’in haberini tasdik etme borcunu. Onun bildirdiği gayb haberlerine inanmak vâciptir.
+s: Müellif Hz. Peygamber’i hangi iki vasıfla anar? | Kul ve elçi | Hükümdar ve kumandan | Şair ve hatip | Tüccar ve yolcu || Kulluk ve elçilik birlikte zikredilmiştir.
+s: Metne göre onu yalanlayanın hükmü nedir? | Kâfirdir | Yalnız günahkârdır | Mekruh işlemiştir | Ona bir şey gerekmez || Karşı gelen ile yalanlayan ayrı hükümdedir.
+s: Uymanın dışında kalan hangisidir? | Yalnız ona mahsus hükümler | Namazı kılış şekli | Yasakladığı işler | Emrettiği ibadetler || Yaratılıştan gelen hareketler de böyledir.
+s: Kur’an’da adı geçen peygamberlere nasıl inanılır? | Tek tek | Yalnız topluca | İnanmak gerekmez | Yalnız beşine || Sayıları yirmi beştir; öbürlerine topluca inanılır.
+
+## النَّجَاسَاتُ | Namazın şartları ve necâsetler
+g: Müellif şehâdetten sonra ikinci borca geçer: namazın şartlarını, rükünlerini ve bozanlarını öğrenmek. İlk şart necâsetten temizliktir; bunun için önce nelerin necis olduğu sayılır.
+bs: Namaz ilminin vâcip oluşu
+p: ثُمَّ يَجِبُ عَلَيْهِ أَنْ يَتَعَلَّمَ شُرُوطَ الصَّلَاةِ وَأَرْكَانَهَا وَمُبْطِلَاتِهَا.
+t: Bundan sonra ona, namazın şartlarını, rükünlerini ve onu bâtıl kılan şeyleri öğrenmek vâcip olur.
+k: **Şart**, namazın mahiyetinin dışında kalan, fakat namazın sahih olması için bulunması gereken şeydir. **Rükün** ise mahiyetin içindedir; farz da aynı mânâda kullanılır.[^1] Şartların bir kısmı namazdan önce yerine getirilip sonuna kadar sürdürülür: temizlik böyledir. Bir kısmı namaza başladıktan sonra aranır: konuşmamak ve yememek böyledir.[^2]
+kd: Kelimeler mezhebe göre değişir. Şâfiîlerde farz, rükün ve vâcip aynı şeyi bildirir.[^3] Hanefîlerde farz ile vâcip ayrıdır: namazın farzları altıdır, Fâtiha okumak gibi bazı işler ise vâciptir.[^4] Bu kitapta vâcip kelimesi farz mânâsındadır.
+hd: ibnmajah | طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ | “İlim öğrenmek her Müslümana farzdır.” Namaz gibi herkese farz olan ibadetin ilmi de farzdır.
+ky: سل 21 | şart ile rüknün farkı
+ky: دو 22 | şartların iki kısmı
+ky: سل 80 | farz, rükün ve vâcibin bir oluşu
+ky: هن 1/47 | Hanefîlerde farz ve vâcip
+bs: Birinci şart: necâsetten temizlik
+p: فَشُرُوطُهَا اثْنَا عَشَرَ: الْأَوَّلُ: طَهَارَةُ الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ مِنَ النَّجَاسَاتِ.
+t: Namazın şartları on ikidir. Birincisi, elbisenin, bedenin ve namaz kılınan yerin necâsetlerden temiz olmasıdır.
+k: **Necâset**, namazın sahih olmasına engel olan ve ruhsat verilmemiş pisliktir. Elbiseden maksat namaz kılanın üzerinde taşıdığı her şeydir. Bedene ağzın, burnun, gözün ve kulağın içi de girer.[^1] Meselâ necis bir şey yiyen kimse ağzını yıkamadıkça namazı sahih olmaz.[^2]
+k: Bu şart unutmakla ve bilmemekle düşmez. Affedilmeyen bir necâset ile namaz kıldığını sonradan anlayan kimse, o hâlde kıldığını kesin bildiği namazları yeniden kılar.[^2]
+kd: Hanefîlerde ağır (galîz) necâsetin bir dirhem veya daha az miktarı affedilir ve namaza engel olmaz.[^3] Şâfiîlerde her necâsete ait böyle genel bir miktar yoktur; affedilenler tek tek bildirilmiştir.[^4]
+or: 74:4 | وثيابك فطهر | Elbiseyi temizleme emridir. Bu şartın delili olarak getirilir.
+ky: سل 22 | necâsetin tarifi; elbise ve bedene girenler
+ky: دو 22 | ağzın yıkanması; unutanın ve bilmeyenin iadesi
+ky: هن 1/37 | Hanefîlerde dirhem miktarı
+ky: سل 36 | necâsetin affedilen kısımları
+bs: Necâsetler ve istisnaları
+p: وَهِيَ: الْخَمْرُ وَالْبَوْلُ وَالْغَائِطُ وَالرَّوْثُ وَالدَّمُ وَالْقَيْحُ وَالْقَيْءُ وَالْكَلْبُ وَالْخِنْزِيرُ وَفَرْعُ أَحَدِهِمَا وَالْمَيْتَةُ وَشَعْرُهَا وَظِلْفُهَا وَجِلْدُهَا وَعَظْمُهَا، إِلَّا مَيْتَةَ الْآدَمِيِّ وَالسَّمَكِ وَالْجَرَادِ، وَالْمُذَكَّاةَ الْمُبَاحَ أَكْلُهَا.
+t: Necâsetler şunlardır: şarap, bevl, gāit (insan dışkısı), revs (hayvan dışkısı), kan, irin, kusmuk, köpek, domuz ve bu ikisinden birinin yavrusu, meyte (dinin gösterdiği şekilde kesilmeden ölen hayvan) ile onun kılı, tırnağı, derisi ve kemiği. Yalnız insan ölüsü, balık ve çekirge ile eti yenen ve dine uygun kesilmiş hayvan bunun dışındadır.
+k: **Hamr**, sarhoş eden her içkidir; kuru üzümden, hurmadan veya pirinçten yapılmış olması hükmü değiştirmez.[^1] Sarhoş edicinin sıvı olması kayıttır: uyuşturucu bitkiler haram olmakla beraber necis değildir.[^2]
+k: Bevl ve dışkı, eti yenen hayvandan gelse de necistir.[^3] Şâfiîlerden bir cemaat ile İmam Mâlik ve Ahmed ise eti yenenlerinkini temiz saymıştır.[^4]
+k: Kan necistir. Etin ve kemiğin üzerinde kalan kan, suya karışmadıkça affedilir. Karaciğer, dalak ve misk bundan ayrılır.[^5] İrin, bozulmuş kan olduğu için necistir. Kusmuk, mideden geldiği için değişmemiş olsa bile necistir; uyuyanın ağzından akan ve mideden geldiği bilinmeyen su ise temizdir.[^6]
+k: Köpek, av için eğitilmiş olsa da necistir. Hayvandan diri iken kopan parça, o hayvanın ölüsü hükmündedir; eti yenen hayvanın kılı, yünü, tüyü ve yapağısı bundan ayrılır, çünkü bunlara herkesin ihtiyacı vardır.[^7] İnsan ölüsünün temiz oluşunda Müslüman ile kâfir arasında fark yoktur.[^7]
+ms: Kesilmiş koyunun etinden elbiseye biraz kan bulaşsa, bu kan necistir ve yıkanır. Etin üzerinde kalan ve suya karışmayan kan ise affedilir.[^5]
+kd: Menî Şâfiîlerde temizdir.[^8] Hanefîlerde necistir; yaş ise yıkanır, elbisede kurumuşsa ovalamak yeter.[^9] Hanefîlerde eti yenen hayvanın bevli hafif necâsetlerdendir; elbisenin dörtte birine ulaşmadıkça namaza engel olmaz.[^10]
+or: 5:90 | رجس من عمل الشيطان فاجتنبوه | Şarap hakkındadır. Şâfiîler “rics” kelimesini necâsete delil saymıştır.
+or: 6:145 | فانه رجس | Domuz etinin “rics” diye anıldığı âyettir.
+or: 5:3 | حرمت عليكم الميتة | Yenmesinde zarar ve hürmet sebebi bulunmayan meytenin haram kılınması, necis oluşuna delil getirilmiştir.
+ky: سل 22 | hamrın şümulü
+ky: شم 46 | sarhoş edicinin sıvı olması
+ky: سل 23 | bevl ve dışkının hükmü
+ky: شم 47 | eti yenenin bevlindeki ihtilaf
+ky: سل 24 | kan, affı ve istisnaları
+ky: سل 25 | kusmuk, köpek ve meyte
+ky: سل 26 | insan ölüsü; kopan parça ve kıl
+ky: قن 1/89 | Şâfiîlerde menînin temizliği
+ky: هن 1/36 | Hanefîlerde menî
+ky: هن 1/37 | Hanefîlerde eti yenenin bevli
+oz: Şart namazın dışında, rükün içindedir.
+oz: Elbise, beden ve namaz yeri necâsetten temiz olmalıdır.
+oz: Unutmak ve bilmemek necâsetle kılınan namazı sahih yapmaz.
+oz: Köpek, domuz ve bunlardan doğan necistir.
+oz: İnsan ölüsü, balık, çekirge ve usulünce kesilmiş eti yenen hayvan temizdir.
+al: Cebinde necis bir şey taşıyarak namaz kılan kimsenin elbisesi temizdir. Namazı sahih midir? | Sahih değildir. Namaz kılanın üzerinde taşıdığı her şey elbise hükmündedir.
+al: Koyundan sağ iken kırkılan yün ile sağ iken kesilen kuyruk parçasının hükmü aynı mıdır? | Değildir. Kuyruk parçası ölü hükmündedir ve necistir; eti yenen hayvanın yünü temizdir.
+al: Namazdan sonra elbisesinde affedilmeyen bir necâset gören kimse, bunun namazdan sonra bulaşmış olabileceğini düşünüyorsa ne yapar? | Necâsetle kıldığını kesin bildiği namazı iade eder; sonradan bulaşmış olması mümkünse iade vâcip değildir.
+s: Namazın şartları metne göre kaçtır? | On iki | On dokuz | Altı | Beş || On dokuz, rükünlerin sayısıdır.
+s: Aşağıdakilerden hangisi temizdir? | Balık ölüsü | Koyun kanı | İrin | Köpek || Balık ve çekirge istisna edilmiştir.
+s: Revs kelimesi neyi bildirir? | Hayvan dışkısını | İnsan dışkısını | İrini | Kusmuğu || İnsanınkine gāit denir.
+s: Şâfiîlerde menînin hükmü nedir? | Temizdir | Ağır necâsettir | Hafif necâsettir | Yalnız kurusu temizdir || Hanefîlerde necistir.
+s: Affedilmeyen necâsetle unutarak namaz kılan ne yapar? | Yeniden kılar | Sehiv secdesi yapar | Ona bir şey gerekmez | Yalnız tevbe eder || Şartın bulunmaması unutmakla telafi edilmez.
