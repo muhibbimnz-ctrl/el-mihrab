@@ -6,10 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Fethu bâbi'l-inâye, 1. cilt: Tahâret (26 Aralık 2026, sw v1174)
+## Fethu bâbi'l-inâye, 1. cilt: Tahâret (26 Aralık 2026, sw v1175)
 - Ali el-Kārî'nin en-Nukāye şerhi, basılı 1. cilt s. 31–174: 33 ünite, 519 dipnot, PDF `fethbab-1.pdf`; iki okuması yapıldı. en-Nukāye kırmızı, şerh mavi; ikisi de tam tercüme, gereken yerde izah, ünite sonunda özet ve meseleler. Bir hoca görmedi.
 - Kaynak ve derleme: `tools/medreseler/kaynak/fethbab/` (`metin-kur.py`, `kur.py`, `fark.py`), PDF `tools/medreseler/fethbab_pdf.py <cilt>`, çizim `medreseler.js` > `memCiz`. Plan ve kalınan yer: `tools/medreseler/serh/DEVAM-FETHBAB.md`; nüsha farkları ve sorular `notlar.txt`.
-- `medreseler-veri.js?v=46`, `medreseler.js?v=47`.
+- `medreseler-veri.js?v=47`, `medreseler.js?v=47`.
 
 ## Tefsîrü'n-Nesefî, 1. cilt (26 Aralık 2026, sw v1171)
 - Mukaddime, Fâtiha – Bakara 39: 17 ünite, 46 âyet, 140 dipnot, PDF `nesefi-1.pdf` (219 sayfa); iki okuması yapıldı. Âyet, Elmalılı meali, iki renkli metin, tam tercüme, gereken yerde izah. Esas şerh el-İklîl (İlâhâbâdî). Bir hoca görmedi.
