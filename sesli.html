@@ -359,8 +359,32 @@ body.sk-tam{overflow:hidden}
 .sk-yap a,.sk-yap button{position:absolute;left:4px;bottom:4px;width:42px;height:42px;display:grid;place-items:center;border:0;background:none;color:inherit;font-size:20px;cursor:pointer}.sk-yap button{left:auto;right:4px}.sk-yap svg{width:23px;height:23px}
 .sk-tab{top:calc(50px + env(safe-area-inset-top,0px))}
 @media(prefers-reduced-motion:reduce){.sk-yap{transition:none}}
+/* 30. tur: yalnız telefon (≤600px) — başlık, sekmeler, kategoriler ve kitap satırları küçük; tablet ve bilgisayar değişmez */
+@media(max-width:600px){
+.fk>.km{height:84px}.fk .fn{width:6%;left:14.5%}.fk .fn+.fn{right:14.5%}
+.fk .or{top:calc(env(safe-area-inset-top,0px) + 14px)}.fk .or img{width:27px}.fk .or b{font-size:19px}.fk .or .sus{display:none}
+.fk .geri,.fk .sag button,.fk .sag button+button{top:calc(env(safe-area-inset-top,0px) + 1px)}.fk .sag button{right:0}.fk .sag button+button{right:36px;width:36px}
+.sk-hd .yr{padding-top:0}.sk-hd .yr h1{font-size:20px}.sk-hd .yr p{font-size:14px;line-height:1.35}.sk-hd .yr p .sk-ar{font-size:16px}
+.sk{padding-top:0}.sk-tab{gap:6px!important;padding:5px 12px!important;margin-bottom:4px!important}
+.sk-tab button{gap:1px;padding:5px 2px!important;font-size:11.5px!important;border-radius:18px!important}.sk-tab button svg{width:16px;height:16px}
+.sk-ara2{padding:7px 14px;margin:4px 0}.sk-ara2 .say{font-size:13px}.sk-ara2 svg{width:17px;height:17px}
+.sk-cip{margin-top:8px;gap:6px}.sk-cip button{padding:7px 12px;font-size:12.5px}.sk-fil span{font-size:12.5px}
+.sk-bas.ss{margin:12px 0 8px}.sk-bas.ss .kt8{height:11px}.sk-bas.ss h2{font-size:18px}
+.sk-raf{gap:10px}.sk-raf .sk-k{width:86px}.sk-k .ad{font-size:12px;margin-top:5px}.sk-k .alt{font-size:11px;margin-top:1px}
+.sk-ls{gap:7px}.sk-sat.kt{padding:8px 9px!important;gap:10px;border-radius:15px}.sk-sat.kt .kpm{width:54px}
+.sk-sat.kt .bil b{font-size:15px}.sk-sat.kt .bil b.ar{font-size:16.5px;line-height:1.4}.sk-sat.kt .bil .ar2{font-size:14.5px;line-height:1.4}.sk-sat.kt .bil .yz{font-size:12.5px;line-height:1.35}
+.sk-sat.kt .bil .mt{font-size:11.5px;margin-top:2px}.sk-sat .bil .mt i{font-size:10.5px;padding:0 6px}
+.sk-sat.kt .dgm{gap:0}.sk-sat.kt .oy{width:38px;height:38px}.sk-sat.kt .oy svg{width:15px;height:15px}.sk-sat.kt .ek{width:38px!important;height:30px!important;font-size:19px!important}
+.sk-kat,.sk-kat:is(*){gap:6px}.sk-kat button{grid-template-columns:36px minmax(0,1fr) auto 8px;gap:10px;min-height:54px;padding:5px 14px 5px 9px;border-radius:12px}
+.sk-kem{width:36px;height:41px;border-radius:18px 18px 5px 5px}.sk-kat button .gk{width:28px;height:27px;margin-top:3px}
+.sk-kat button b{font-size:15px}.sk-kat button small{font-size:12px;margin-top:0}.sk-kat button .sk-ar{font-size:16px}
+.sk-sat.ks{padding:7px 12px!important;border-radius:13px;gap:10px}.sk-sat.ks .hr{width:34px;height:34px;font-size:16px}.sk-sat.ks .bil b,.sk-sat.ks .bil b.ar{font-size:15.5px;line-height:1.4}.sk-sat.ks .bil small{font-size:12px}
+.sk-ust{padding:16px 16px 14px}.sk-det .cilt{width:92px;margin-bottom:10px}.sk-det h3{font-size:20px}.sk-det .ar3{font-size:17px;line-height:1.5}.sk-det>.yz{font-size:14.5px}.sk-det .ozt{margin-top:8px}.sk-det .ozt span{font-size:12px;padding:4px 10px}
+.sk-bt{margin-top:12px}.sk-bt .a[data-dinle]{padding:11px;font-size:15px}.sk-bt button,.sk-bt a{padding:10px 12px;font-size:14px}.sk-bl .p{padding:9px 2px}.sk-bl .p .n{width:28px;height:28px}.sk-bl .p .d{font-size:15px}
+.sk-yap{height:calc(44px + env(safe-area-inset-top,0px))}.sk-yap b{font-size:18px}.sk-yap b img{width:23px;height:26px}.sk-yap a,.sk-yap button{bottom:1px}.sk-tab{top:calc(44px + env(safe-area-inset-top,0px))}
+}
 </style><link rel="stylesheet" href="kapak.css?v=1"><link rel="preload" as="font" type="font/woff2" href="fonts/aref-ruqaa-700.woff2" crossorigin></head><body>
-<header class="sk-hd ana"><div class="fk"><svg class="km" viewBox="0 0 841 262" aria-hidden="true"><defs><linearGradient id="skY" x2="0" y2="1"><stop stop-color="#0c4a34"/><stop offset="1" stop-color="#0f5239"/></linearGradient><linearGradient id="skAl" x2="0" y2="1"><stop stop-color="#e9c98e"/><stop offset="1" stop-color="#cfa362"/></linearGradient></defs><path d="M0 0H841V180C815 212 780 236 742 236C716 236 700 226 690 205C666 158 640 145 578 145C568 92 522 60 480 42C455 31 435 22 420.500 9C406 22 386 31 361 42C319 60 273 92 263 145C201 145 175 158 151 205C141 226 125 236 99 236C61 236 26 212 0 180Z" fill="url(#skY)"/><path d="M841 180C815 212 780 236 742 236C716 236 700 226 690 205C666 158 640 145 578 145C568 92 522 60 480 42C455 31 435 22 420.500 9C406 22 386 31 361 42C319 60 273 92 263 145C201 145 175 158 151 205C141 226 125 236 99 236C61 236 26 212 0 180" fill="none" stroke="url(#skAl)" stroke-width="9" stroke-linejoin="round"/><g fill="#1b6a4c" opacity=".35"><path d="M228 96V52l5-14 5 14v44zM604 96V52l5-14 5 14v44z"/><path d="M186 104V84c0-14 12-20 20-28 8 8 20 14 20 28v20zM616 104V84c0-14 12-20 20-28 8 8 20 14 20 28v20z"/></g></svg><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt=""><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt="">
+<header class="sk-hd ana"><div class="fk"><svg class="km" viewBox="0 0 841 262" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="skY" x2="0" y2="1"><stop stop-color="#0c4a34"/><stop offset="1" stop-color="#0f5239"/></linearGradient><linearGradient id="skAl" x2="0" y2="1"><stop stop-color="#e9c98e"/><stop offset="1" stop-color="#cfa362"/></linearGradient></defs><path d="M0 0H841V180C815 212 780 236 742 236C716 236 700 226 690 205C666 158 640 145 578 145C568 92 522 60 480 42C455 31 435 22 420.500 9C406 22 386 31 361 42C319 60 273 92 263 145C201 145 175 158 151 205C141 226 125 236 99 236C61 236 26 212 0 180Z" fill="url(#skY)"/><path d="M841 180C815 212 780 236 742 236C716 236 700 226 690 205C666 158 640 145 578 145C568 92 522 60 480 42C455 31 435 22 420.500 9C406 22 386 31 361 42C319 60 273 92 263 145C201 145 175 158 151 205C141 226 125 236 99 236C61 236 26 212 0 180" fill="none" stroke="url(#skAl)" stroke-width="9" stroke-linejoin="round"/><g fill="#1b6a4c" opacity=".35"><path d="M228 96V52l5-14 5 14v44zM604 96V52l5-14 5 14v44z"/><path d="M186 104V84c0-14 12-20 20-28 8 8 20 14 20 28v20zM616 104V84c0-14 12-20 20-28 8 8 20 14 20 28v20z"/></g></svg><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt=""><img class="fn" src="img/sesli/fener.webp" width="64" height="204" alt="">
  <div class="or"><img src="img/sesli/amblem.svg" width="304" height="346" alt=""><b>el-Mihrâb</b><svg class="sus" viewBox="0 0 220 26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 13h78M142 13h78"/><path d="M110 2c5 5 5 9 0 11-5-2-5-6 0-11zM110 24c5-5 5-9 0-11-5 2-5 6 0 11z" fill="currentColor" fill-opacity=".25"/><path d="M110 13c-8-9-20-8-22-3-2 6 6 8 10 3M110 13c8-9 20-8 22-3 2 6-6 8-10 3M110 13c-8 9-20 8-22 3M110 13c8 9 20 8 22 3"/></svg></div>
  <a class="geri" href="./" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
  <div class="sag"><button type="button" id="skKut" aria-label="Kitaplığım">♡</button><button type="button" id="skBilgi" aria-label="Bilgi">?</button></div></div>
@@ -402,5 +426,5 @@ body.sk-tam{overflow:hidden}
  </div>
 </div></div>
 <audio id="skA" preload="metadata"></audio>
-<script src="kapak.js?v=1"></script><script src="sesli.js?v=37"></script>
+<script src="kapak.js?v=1"></script><script src="sesli.js?v=38"></script>
 <script src="yarisma.js?v=7" defer></script><script src="kisayol.js?v=5" data-b="sesli" defer></script></body></html>
