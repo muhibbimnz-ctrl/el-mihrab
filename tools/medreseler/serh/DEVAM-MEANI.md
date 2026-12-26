@@ -1,6 +1,6 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–4. ünite (Teftâzânî'nin mukaddimesi ve Telhîs'in hutbesi) yazıldı, derlendi, ekranı ve PDF'i görüldü. Metnin 82.200 kelimesinden yaklaşık 1.400'ü işlendi. Sıradaki yer: `(مقدمة) رتب المختصر` (Desûkî 1/124). Ünitelerin ikinci okuması henüz yapılmadı.
+**Durum:** 1–13. ünite (mukaddime: fesâhat ve belâgat) yazıldı, derlendi (hata 0), ekranı ve PDF'i görüldü. Metnin 82.200 kelimesinden 4.700'ü işlendi. Sıradaki yer: `(الفن الأول: علم المعاني)` (Desûkî 1/279). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
 ## Kaynakları kurma (her yeni oturumda)

@@ -21,14 +21,15 @@ if not os.path.exists(K+'-ham.txt'):
     t=re.sub(r'(?m)^(?!.*%~%.*%~%)([^()\n]{8,75}) %~% ([^()\n]{8,75})$',r'{\1 ~ \2}',t)
     open(K+'-ham.txt','w',encoding='utf8').write('\n'.join(x.strip() for x in t.split('\n') if x.strip())+'\n')
 t=open(K+'-ham.txt',encoding='utf8').read()
-for n,l in enumerate(open(K+'-duzelt.txt',encoding='utf8'),1):
-    l=l.split(' # ')[0].rstrip('\n')
+for n,l in enumerate(re.split(r'(?<= # )[^\n]*\n|(?<=\n)#[^\n]*\n',open(K+'-duzelt.txt',encoding='utf8').read()+'\n'),1):   # “eski” birden çok satır olabilir; kayıt “ # sebep” ile biter
+    l=l.split(' # ')[0].strip('\n')
     if not l.strip() or l[0]=='#':continue
     a,b=[x.strip() for x in l.split('=>')];c=t.count(a)
     if c!=1:print('DÜZELTME',n,'yer sayısı',c,a[:60])
     t=t.replace(a,b,1)
 t=re.sub(r'"\s*([^"\n]{1,90}?)\s*"',r'«\1»',t)   # Hindâvî'nin düz tırnağı
 t=re.sub(r'(?<=[\u0621-\u0652])«',' «',t)
+t=re.sub(r'(?<![\u0621-\u0652])(أ|ه|الت|الذ|و?ه)ى(?![\u0621-\u0652])',r'\1ي',t)   # أى، هى، التى، الذى → Kum imlâsı
 if os.path.exists(K+'-telhis.txt'):
     H=[w for l in open(K+'-telhis.txt',encoding='utf8') if l.strip() and l[0]!='#' for w in l.split()];HN=[nz(w) for w in H];H=[w for w,n in zip(H,HN) if n];HN=[n for n in HN if n]
     T=re.split(r'(\s+|[(){}~])',t);ic=0;Y=[]

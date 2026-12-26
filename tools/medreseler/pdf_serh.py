@@ -49,7 +49,9 @@ def etk(E,no):
         return b+tab([['Kelime']+A]+[[m['k']]+[BOS]*len(A) for m in M]).replace(e(BOS),BO),' · '.join(f'{hc(m["k"])}: '+', '.join(yz(a[1][a[2]]) for a in m['alan']) for m in M)
     if t=='acik':return b+liste([yz(m['s'])+'<br>'+BO*3 for m in M]),'<br>'.join(f'{i+1}) {yz(m["c"])}' for i,m in enumerate(M))
     raise SystemExit('basılamayan etkinlik: '+t)
-nb=lambda x:re.sub(r'\(([^()]*)\)',r'<b class="nb">(\1)</b>',x) if k in('nuhbe','meani') else x   # Nüzhe: parantez içi Nuhbe metnidir
+def par(m):   # parantez içindeki beytin iki yanında tek kalan parantez basılmaz
+    return '<b class="nb">'+' '.join(p if p[0]=='{' else f'({p.strip()})' for p in re.split(r'(\{[^{}]* ~ [^{}]*\})',m[1]) if p.strip())+'</b>'
+nb=lambda x:re.sub(r'\(([^()]*)\)',par,x) if k in('nuhbe','meani') else x   # Nüzhe: parantez içi Nuhbe metnidir
 def metin(L):   # uzun metin cümle öbeklerine ayrılır, öbek sayfa sonunda bölünmez; kısa metnin kutusu bütün kalır
     T=[]
     for x in L:

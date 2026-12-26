@@ -168,7 +168,7 @@ const KUR=new Set(['nubihar','nehc']),FAR=new Set(['nmir','mizan','munsaib','pen
 const KL=/[\u0621-\u065f\u066e-\u06d3\u06d5]+(?:\u200c[\u0621-\u065f\u066e-\u06d3\u06d5]+)*/g,sozc=x=>e(x).replace(KL,w=>w.length>1?`<u>${w}</u>`:w);
 /* Nüzhe: parantez içi Nuhbe metnidir, renkle ayrılır */
 const IKR=new Set(['nuhbe','meani']);
-const nb=(k,h)=>IKR.has(k)?h.replace(/\(([^()]*)\)/g,'<b class="nb">($1)</b>').replace(/\{([^{}~]+) ~ ([^{}~]+)\}/g,BYT):h;
+const nb=(k,h)=>IKR.has(k)?h.replace(/\(([^()]*)\)/g,(m,c)=>'<b class="nb">'+c.split(/(\{[^{}]* ~ [^{}]*\})/).filter(p=>p.trim()).map(p=>p[0]==='{'?p:`(${p.trim()})`).join(' ')+'</b>').replace(/\{([^{}~]+) ~ ([^{}~]+)\}/g,BYT):h;
 /* Muhtasaru'l-meânî tercümesi: {…} Telhîs'in karşılığıdır; “… / …” satırı beytin iki mısraıdır */
 const tnb=(k,h)=>k!=='meani'?h:h.split('\n').map(x=>x.includes(' / ')?`<span class="byt trc"><span>${x.replace(' / ','</span><span>')}</span></span>`:x).join('\n').replace(/\{([^{}]*)\}/g,'<b class="nb">$1</b>');
 const bicim=p=>p.map((x,i)=>x[0]==='~'?`<p class="by" data-x="${i}">${x.slice(1).split('~').map(y=>`<span>${sozc(y)}</span>`).join('')}</p>`:`<p data-x="${i}">${sozc(x)}</p>`).join('');
