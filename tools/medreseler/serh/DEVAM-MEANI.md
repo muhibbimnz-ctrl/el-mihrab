@@ -1,12 +1,21 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–57. ünite (mukaddime, isnâd-ı haberî, müsnedün ileyhin hazfi, zikri; zamir, alem, mevsûl, ism-i işaret, lâm ve izafetle ta‘rîfi; tenkîri, vasfı, te’kidi, atf-ı beyanı, bedeli, atfı, faslı, takdîmi, te’hiri; zâhirin gereğine aykırı söz, iltifât, üslûb-i hakîm, kalb) yazıldı, derlendi (hata 0), PDF görüntülerine bakıldı (647 sayfa). Metnin 82.200 kelimesinden 19.700'ü işlendi. Sıradaki yer: müsned, `(أما تركه: فلما مر)` (Desûkî 2/3). Ünitelerin ikinci okuması (yalnız Türkçe) henüz yapılmadı.
+**Durum:** 1–91. ünite yazıldı ve derlendi (hata 0, 1146 dipnot, 404 soru). 58–91: müsnedin hâlleri, müteallaklar, kasr, inşâ (temenni, hemze, هل). Metnin 82.177 kelimesinden 48.859’u kaldı.
+**Sıradaki:** 92. ünite, metinde `(وَهِيَ) أي: هل (قِسْمَانِ: بَسِيطَةٌ` (Desûkî 2/353–363; 2/360’a kadar okundu).
+**Yapılmayanlar:** hiçbir ünitenin ikinci (yalnız Türkçe) okuması; 58–91’in PDF’i, uzun öbek ve doluluk ölçümü; PDF sayfalarından 1–29’un bir kısmına ve 39–91’e bakılması; telefon ekranında yalnız 8, 11, 32, 34, 36–38’e bakıldı; `--fark`, `dene.py`, `kontrol.py`; mukaddime; `meani-notlar.txt`’de 58 ve sonrasının nüsha farkları; el-Mutavvel ile Şürûhu’t-Telhîs’in dahili tarayıcıda aranması (Şâmile ad aramasında çıkmadı).
+
+## Kalan üniteler
+92 هل basit/mürekkeb, ما ve من · 93 أي, كم, كيف, أين, متى, أيان, أنى · 94 istifhamın başka mânâları («أيقتلني والمشرفي مضاجعي» İmruülkays: mea 2/7, idah 138, del 117) · emir, nehiy, nidâ · fasıl–vasıl · îcâz, ıtnâb, müsâvât · **meânî terim cetveli** · beyân ve **cetveli** · bedî‘ ve **cetveli** · hâtime. Sonra bütün kitabın ikinci okuması, mukaddime, görüntü denetimi, kayıt, yayın.
+
 **Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
 
-## Kaynakları kurma (her yeni oturumda)
-`mkdir -p /home/claude/kay`, sonra OpenITI metadata dosyasından (kitab-metadata-automation, `OpenITI_Github_clone_metadata_light.csv`) url alınıp raw.githubusercontent.com'dan indirilir:
-muh1 `Sham19Y0147062BK1` · muh2 `ShamAY0033799` · muh3 `Shia003956` · des `Sham19Y0147062BK2` · telhis `Shamela0042822BK1` (sonuna `.completed`) · idah `JK001001` · arus `Sham19Y0011151` · mea `Shamela0006951` · mif `Shamela0026581` · del `Shamela0012055`.
-Desûkî böylece Şâmile'yi sayfa sayfa açmadan okunur: `KAY=… python3 tools/medreseler/kaynak/serh-ara.py "des|s 1/91"`.
+## Kaynakları kurma (her yeni oturumda, bir defa)
+`bash tools/medreseler/kaynak/meani-kur.sh` — OpenITI metinlerini `/home/claude/kay`’a indirir, Şâmile alıntılarını (hiz, yak, teb, mun) yazar, betikleri `/tmp`’ye koyar. Yeni bir Şâmile alıntısı eklenince bu dosyaya da eklenir. Kontrol: `bash /tmp/der.sh` → 91 ünite, hata 0.
+- `python3 /tmp/yaz.py 2 363-373 374-384` → Desûkî sayfaları `/tmp/d1.txt`, `/tmp/d2.txt` (bir parça 27 KB’ı geçmesin, çıktı kesilir).
+- `bash /tmp/der.sh` metin + üniteler + JSON. `bash /tmp/pdf.sh <ilk sayfa>` PDF ve doluluk. `CHROME=… python3 /tmp/ayrik.py | grep uzun` → [] olmalı.
+- `CHROME=… python3 /tmp/cek.py 32,34 <toplam ünite> /tmp/ek [gece]` telefon ekranı.
+- Arama: `KAY=/home/claude/kay python3 tools/medreseler/kaynak/serh-ara.py "des|s 1/91" "mea|ibare|adet|önce|sonra"`.
+- Ara kayıt: `git add -A . ':!data/medreseler/pdf/meani.pdf'`, ileti `[CF-Pages-Skip] meani: …`. Birleştirmeden önce `git fetch --unshallow origin main`.
 
 ## Sıra
 1. `des` sayfaları okunur. 2. `meani-telhis.txt`'ye o bölümün harekeli Telhîs'i eklenir (Hindâvî lafzıyla). 3. Beyit, tırnak ve nüsha düzeltmesi `meani-duzelt.txt`'ye (her satır metinde tam bir yerde geçmeli). 4. `python3 tools/medreseler/kaynak/meani-metin.py`. 5. `meani-unite/NN.txt`. 6. `KAY=… python3 tools/medreseler/kaynak/serh-kur.py meani && python3 tools/medreseler/serh.py meani`.
@@ -34,6 +43,14 @@ Terim ekleri: müsnedün ileyh · müsned · müteallak · taalluk (fiilin mef�
 - Beyit `ms:` satırında dipnot beyitten ÖNCE yazılır (`… nindir:[[mea 1/9]] {sadr ~ acz}`), yoksa numara tek başına alta düşer.
 - `or:` satırında ة olduğu gibi yazılır (`المدينة`), hemze ve elif önemli değildir.
 - `والمؤمن العائذات الطير`: Nâbiga ez-Zübyânî (Hizânetü'l-edeb 5/183).
-- 1–57'nin ikinci (yalnız Türkçe) okuması yapılmadı.
 - `or:` parçası en çok 9 kelime olur; uzun olursa bulunamaz.
 - `تطاول ليلك`: Desûkî babasına mersiye sayar; Me‘âhid sahâbî İmruü’l-Kays el-Kindî'ye verir; ikisi de yazıldı.
+
+## Biçim dersleri (58–91)
+- `p:` satırı metindeki son kelimelerdir: harekesiz, ة→ه, ى→ي, hemzeli elif→ا; başa bitişik و varsa ya onunla yazılır ya ilk kelime atlanır.
+- Her öbekte en az bir `k:` bulunur; `N` satırının ibaresi o sayfadan kopyalanır (nz’li).
+- `meani-duzelt.txt`: `eski => yeni # sebep`; ham metindeki # burada ⌗; âyet ﴿ ﴾, beyit {… ~ …}. Ayraç dışındaki gramer ayraçları «» yapılır.
+- `meani-telhis.txt` harekeli Telhîs “وَالتَّحْقِيرِ نَحْوُ مَنْ هَذَا”ya kadar; “والتهويل كقراءة ابن عباس”dan devam edilir.
+- Kaynakta sahibi bulunamayan: «سعدت بغرة وجهك الأيام» (rapora).
+- `سأغسل عني العار`: Sa‘d b. Nâşib el-Mâzinî (Hizâne 8/141).
+- Kullanıcı ara rapor, bildirim ve durma istemiyor; alt çalışan açılmaz.
