@@ -1,17 +1,18 @@
 # Muhtasarü'l-Kudûrî: devam notu
 
 Dal: `claude/sira-kuduri`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, `SERH-DILI.md`. Bitmeden `main`'e konmaz.
-Metin yaklaşık 42.300 kelimedir; 12.432 kelimesi derlendi (138 ünite, 1383 dipnot, hata 0, fark 0). `basi` 50 yapıldı; yeterlidir, bir daha değişmez.
+Metin yaklaşık 42.300 kelimedir; <!--SAY-->14.439 kelimesi derlendi (155 ünite, 1554 dipnot, hata 0, fark 0)<!--/SAY-->. `basi` 50 yapıldı; yeterlidir, bir daha değişmez.
 
 ## Yeni oturumda ilk işler (sırayla)
 1. `git checkout claude/sira-kuduri`; betikler depo `/home/claude/el-mihrab` içinde, kaynaklar `/home/claude/kay` içinde diye yazılmıştır.
 2. `python3 tools/medreseler/kaynak/kuduri-indir.py /home/claude/kay` (kud, lub, cev, hid, rad; 1 dk, sınandı).
-3. Tashîh (`tas`, Şâmile kitap 985) indirilmez; `shamela_open_many` ile alınır: Şâmile sayfası = basılı sayfa − 15. Çağrı başına en çok 5 sayfa numarası (3 arayla), `context:1`, `max_total_chars:64000`, `_save_result_to_file:true`; bu 15 sayfa eder. Eski ünitelerin denetimi için basılı 120–250 (Şâmile 105–235) yeniden gerekir, sonra 251'den kitap sonuna kadar. Her birkaç çağrıdan sonra `python3 tools/medreseler/kaynak/kuduri-tashih.py`.
+3. `python3 tools/medreseler/kaynak/kuduri-tashih.py 105 471` (Tashîh; siteden doğrudan iner, 1–2 dk; basılı sayfa = Şâmile + 15; 471'den sonrası yoktur, geçilmez).
 4. `bash tools/medreseler/kaynak/kuduri-dr.sh` → hata 0, fark 0 görülmeden yeni ünite yazılmaz.
 
 ## Araçlar (`tools/medreseler/kaynak/`)
 - `kuduri-oku.py lub 2/54 2/70`: sayfaları okur (lub, cev, hid, rad). `kuduri-tas.py 239 245`: Tashîh.
 - `kuduri-hadis.sh "harekesiz ibare" …` (ه, ي ile; depo kökünden), âyet için `or:` satırında mushaf imlası.
+- `kuduri-bahis.sh` (bir bahsin bütün kaynağı + A metni + nüsha farkı tek dosyada; içinde `kuduri-paket.py`), `kuduri-dizin.py lub|cev|hid|tas` (başlık sayfaları), `kuduri-ibare.py` (bulunamayan ibareye en yakını gösterir; dr içinde çalışır).
 - `kuduri-dr.sh`: derle ve denetle. `kuduri-pdf.sh`: PDF ve küçük sayfa görüntüleri (/tmp/pg), geçici kayıtları kendisi geri alır. `kuduri-bosluk.py`: yarısı boş sayfalar. `kuduri-tel.py <üniteindex 0'dan> 0 4 cikti.png`: telefon.
 - A metni: `kud.txt` içinde `كتاب الرهن` … ; `~~` birleştirilir, `ms123` işaretleri silinir. B metni Lübâb'ın üst metnidir.
 - `kuduri-unite/00.txt` mukaddime taslağıdır.
@@ -34,8 +35,11 @@ En kolay yol: `kuduri-unite/136.txt`'yi örnek al. `p: > son kelimeler` metni im
 | Oruç, itikâf | 85–92 | evet | yazarken yapıldı | hayır |
 | Hac (bütünü) | 93–115 | evet | yazarken yapıldı | hayır |
 | Büyû', ribâ, selem, sarf | 116–138 | evet | yazarken yapıldı | hayır |
+| Rehn | 139–143 | evet | yazarken yapıldı | hayır |
+| Hacr | 144–148 | evet | yazarken yapıldı | hayır |
+| İkrar | 149–155 | evet | yazarken yapıldı | hayır |
 
-**Sarfın sonuna gelindi (Lübâb 2/53, Hidâye 3/86, Tashîh s. 238).** Sıradaki: Kitâbü'r-Rehn (Lübâb 2/54, Tashîh s. 239), sonra Hacr, İkrar, İcâre, Şüf'a, Şirket, Mudârabe, Vekâlet, Kefâlet, Havâle, Sulh, Hibe, Vakıf, Gasb, Vedîa, Âriyet, Lakît, Lukata, Hunsâ, Mefkūd, İbâk, İhyâ-i mevât, Me'zûn, Müzâraa, Müsâkāt, Nikâh, Radâ, Talâk ve tâbileri, Nafaka, Itâk, Mükâteb, Velâ, Cinâyât, Diyât, Hudûd, Serika, Eşribe, Sayd ve zebâih, Udhiyye, Eymân, Da'vâ, Şehâdât, Edebü'l-kādî, Kısmet, İkrâh, Siyer, Hazr ve ibâha, Vesâyâ, Ferâiz. Sıra A nüshasından teyit edilir. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+**Kalınan yer: <!--YER-->İkrarın sonu (Lübâb 2/87). Sıradaki: İcâre (156. ünite)<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
 
@@ -45,4 +49,4 @@ Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler v
 ## Boy (kullanıcı kararı, 26 Aralık 2026)
 Kitabın TAMAMI ilk 14 ünitenin genişliğinde yazılır; muamelât ve ukûbât bahisleri dahil hiçbir yer kısaltılmaz. Boy tekrar sorulmaz. Ünite sayısı artınca `kaynak.json` > `basi` büyütülür (en çok 10 dosya; 450 ünite için 50).
 
-PDF'te Arapça parçanın tercümesinden ayrılması 26 Aralık'ta düzeltildi (yalnız kuduri için; `pdf_serh.py`). 1–115 bu düzenle basıldı, küçük görüntülerin yalnız bir kısmına bakıldı. 116–138 için PDF ve telefon görüntüsüne HENÜZ BAKILMADI. Cevhere hac ve büyû'da (birkaç sayfa dışında) okunmadı. Birinci ve ikinci okuma hiçbir ünitede yapılmadı.
+PDF'te Arapça parçanın tercümesinden ayrılması 26 Aralık'ta düzeltildi (yalnız kuduri için; `pdf_serh.py`). 1–115 bu düzenle basıldı, küçük görüntülerin yalnız bir kısmına bakıldı. 116 ve sonrası için PDF ve telefon görüntüsüne HENÜZ BAKILMADI. Cevhere hac ve büyû'da (birkaç sayfa dışında) okunmadı. Birinci ve ikinci okuma hiçbir ünitede yapılmadı.

@@ -1832,3 +1832,615 @@ s: Fels ne ile para olur? | İnsanların kabulüyle | Yaratılıştan | Ağırl�
 s: Para değer kaybederse satış ne olur? | Olduğu gibi kalır | Bâtıl olur | Alıcı vazgeçebilir | Satıcı bozabilir || Bunda ittifak vardır.
 s: Geçmeyen bakır parayla almak ne zaman câizdir? | Belirlenirse | Sayılırsa | Vadeli olursa | Hiçbir zaman || Artık maldır.
 s: Sarraf meselesinde hepsinin fâsid olmasının sebebi nedir? | Akdin tek olması | Paranın az olması | Vade | Tartılmaması || Ebû Hanîfe’ye göre bozukluk yayılır.
+
+## اِنْعِقَادُ الرَّهْنِ وَضَمَانُهُ | Rehnin kurulması ve yok olmasının hükmü
+g: Rehin, borca karşılık bırakılan maldır. Alışverişten sonra gelir, çünkü çoğu zaman bir satışın veresiye kalan bedeli için verilir. Bu ünite rehnin ne zaman tamam olduğunu ve elde yok olunca borcun ne olacağını anlatır.
+bs: Rehnin kurulması ve teslimi
+p: الرَّهْنُ يَنْعَقِدُ بِالْإِيجَابِ وَالْقَبُولِ، وَيَتِمُّ بِالْقَبْضِ. فَإِذَا قَبَضَ الْمُرْتَهِنُ الرَّهْنَ مَحُوزًا مُفْرَغًا مُمَيَّزًا تَمَّ الْعَقْدُ فِيهِ. وَمَا لَمْ يَقْبِضْهُ فَالرَّاهِنُ بِالْخِيَارِ: إِنْ شَاءَ سَلَّمَهُ، وَإِنْ شَاءَ رَجَعَ عَنِ الرَّهْنِ. فَإِذَا سَلَّمَهُ إِلَيْهِ وَقَبَضَهُ دَخَلَ فِي ضَمَانِهِ.
+t: Rehin îcap ve kabul ile kurulur, teslim alınmakla tamam olur. Rehin alan (mürtehin) onu toplu, boşaltılmış ve ayrılmış hâlde teslim alınca akit tamamlanır. Teslim almadıkça rehin veren (râhin) serbesttir: isterse teslim eder, isterse rehinden döner. Rehni ona teslim eder, o da alırsa mal rehin alanın tazmin sorumluluğuna girer.
+k: **Rehin** lugatte alıkoymaktır. Istılahta, bir malı ondan alınması mümkün olan bir hak karşılığında alıkoymaktır.[^1] Kefâlet borcun kimden isteneceğini, rehin ise borcun nereden alınacağını sağlama bağlar.[^2]
+k: **Teslim almanın yeri.** Rehin karşılıksız bir taahhüttür; rehin veren, buna karşılık bir şeye hak kazanmaz. Bu sebeple hibe gibi, teslimle kesinleşir.[^2] Rehin veren teslimden önce ölürse mirasçıları teslime zorlanmaz.[^3] el-Müctebâ teslimi kesinleşmenin değil câiz olmanın şartı sayar; el-Lübâb metnin bundan ayrıldığını belirtir.[^1]
+k: **Üç nitelik.** “Toplu” kaydı ağaçtaki meyve gibi dağınık olanı, “boşaltılmış” kaydı rehin verenin malıyla dolu olanı, “ayrılmış” kaydı hisseli malı dışarıda bırakır.[^1] Bu nitelikler akit sırasında değil, teslim sırasında aranır.[^4]
+kd: **Taşınır malda teslim.** Zâhirü’r-rivâyeye göre malı alabileceği şekilde önüne bırakmak yeter. Ebû Yûsuf’tan gelen rivayete göre taşınır malın yerinden kaldırılması gerekir. el-Hidâye birincisine “daha sahih” der, et-Tashîh de bunu nakleder.[^2][^5]
+or: 2:283 | فرهن مقبوضة | “Yolculukta olup kâtip bulamazsanız teslim alınmış rehinler yeter.” Rehin, âyette teslim alınmış olmakla anılmıştır.
+hd: bukhari | اشْتَرَى طَعَامًا مِنْ يَهُودِيٍّ إِلَى أَجَلٍ وَرَهَنَهُ دِرْعًا مِنْ حَدِيدٍ | Hz. Peygamber bir yahudiden vadeyle yiyecek almış ve ona demir bir zırhını rehin vermiştir. Âyet yolculuğu anar; bu hadis rehnin yolculuk dışında da câiz olduğunu gösterir.
+ky: لب 2/54 | lugat ve ıstılah mânâsı; el-Müctebâ’nın görüşü; üç nitelik
+ky: هن 4/412 | kefâletle farkı; teslimin şart oluşunun sebebi; önüne bırakmak
+ky: جو 1/226 | teslimden önce ölüm
+ky: جو 1/227 | niteliklerin arandığı vakit
+ky: تص 239 | önüne bırakmanın yeterli oluşu
+bs: Yok olan rehnin hükmü
+p: وَلَا يَصِحُّ الرَّهْنُ إِلَّا بِدَيْنٍ مَضْمُونٍ، وَهُوَ مَضْمُونٌ بِالْأَقَلِّ مِنْ قِيمَتِهِ وَمِنَ الدَّيْنِ. فَإِذَا هَلَكَ فِي يَدِ الْمُرْتَهِنِ وَقِيمَتُهُ وَالدَّيْنُ سَوَاءٌ صَارَ الْمُرْتَهِنُ مُسْتَوْفِيًا لِدَيْنِهِ حُكْمًا. وَإِنْ كَانَتْ قِيمَةُ الرَّهْنِ أَكْثَرَ مِنَ الدَّيْنِ فَالْفَضْلُ أَمَانَةٌ فِي يَدِهِ. وَإِنْ كَانَتْ أَقَلَّ سَقَطَ مِنَ الدَّيْنِ بِقَدْرِهَا، وَرَجَعَ الْمُرْتَهِنُ بِالْفَضْلِ.
+t: Rehin ancak tazmin edilen bir borç karşılığında sahih olur. Rehin, değeri ile borçtan hangisi azsa o kadarıyla tazmin edilir. Değeri borca eşit iken rehin alanın elinde yok olursa, rehin alan alacağını hükmen tahsil etmiş olur. Değeri borçtan çoksa fazlası onun elinde emanettir. Değeri azsa borçtan o kadarı düşer; rehin alan kalanını [rehin verenden] ister.
+k: Rehin borcu sağlama bağlamak için konmuştur; ödenmesi gerekmeyen şeyde bunun faydası yoktur.[^1] Gasbedilen mal, mehir ve kasten öldürmede anlaşılan sulh bedeli gibi, yok olunca misli veya değeri ödenen şeyler için de rehin alınır.[^2]
+k: **Sebebi.** Rehin alanın eli, alacağını tahsil eden bir eldir. Mal yok olunca tahsil gerçekleşmiş sayılır; bu da borç miktarı kadardır. Fazlası, aslı onsuz alıkonamadığı için eldedir ve tazmin edilmez.[^3] Rehin alan kusurlu davranırsa fazlası da tazmin edilir.[^1]
+k: Değer, malın rehin verildiği günkü değeridir.[^1] Rehin alan borçluyu ibrâ ettikten sonra, geri istendiğinde vermemezlik etmeden, mal elinde yok olursa istihsana göre bir şey ödemez.[^4]
+ms: Yüz liralık borç için bırakılan malın değeri yüz elli lira ise ve mal kusursuz olarak yok olursa borç düşer, elli lira istenmez. Değeri altmış lira ise altmış lira düşer, kırk lira istenir.[^1]
+kd: Züfer’e göre rehin bütün değeriyle tazmin edilir. Şâfiî’ye göre rehin emanettir, yok olmakla borçtan bir şey düşmez.[^3][^5] Hanefîlerin delili, rehin at öldüğünde Hz. Peygamber’in rehin alana “Hakkın gitti” buyurmasıdır; sahâbe ve tâbiîn de tazminde birleşmiş, yalnız nasıl olacağında ayrılmıştır.[^5][^6]
+hd: ibnmajah | لَا يَغْلَقُ الرَّهْنُ | “Rehin kapanıp kalmaz.” Hanefîler bunu, borç ödenmeyince malın rehin alanın mülkü olmayacağı şeklinde açıklar. Şâfiî ise rehnin borca karşılık tazmin edilmeyeceğine delil sayar.
+tb: Rehin, alanın elinde kusursuz olarak yok olursa
+| Rehnin değeri | Borç | Sonuç |
+| Borca eşit | Düşer | Kimse bir şey istemez |
+| Borçtan çok | Düşer | Fazlası emanettir, ödenmez |
+| Borçtan az | Değer kadarı düşer | Kalanı rehin verenden istenir |
+ky: لب 2/55 | rehnin faydası; kusur; değerin günü; azlık ve çokluk
+ky: هن 4/419 | yok olunca karşılığı ödenen şeyler
+ky: هن 4/414 | tahsil eden el; Züfer’in görüşü
+ky: جو 1/228 | ibrâdan sonra yok olmak
+ky: هن 4/412 | Şâfiî’nin görüşü; at hadisi
+ky: هن 4/413 | sahâbe ve tâbiînin birleştiği nokta
+oz: Rehin îcap ve kabul ile kurulur, teslimle tamam olur; teslimden önce rehin veren dönebilir.
+oz: Rehin teslim sırasında toplu, boş ve ayrılmış olmalıdır.
+oz: Rehin yalnız ödenmesi gereken bir borç için sahihtir.
+oz: Yok olan rehin, değeri ile borçtan az olanı kadar borcu düşürür.
+oz: Rehnin borçtan fazla olan kısmı, rehin alanın elinde emanettir.
+al: Borçlu, “Saatimi sana rehin verdim” der, alacaklı kabul eder; fakat saat verilmeden borçlu vazgeçer. Zorlanır mı? | Zorlanmaz. Teslimden önce rehin kesinleşmemiştir.
+al: Bin liralık borç için bırakılan yedi yüz liralık mal, rehin alanın elinde kusursuz yanar. Ne istenir? | Yedi yüz lira borçtan düşer, üç yüz lira istenir.
+al: Beş yüz liralık borç için bırakılan bin liralık mal kaybolur, rehin alanın kusuru yoktur. Fazlasını öder mi? | Ödemez. Borç düşer, fazlası emanettir.
+al: Rehin alan malı hoyratça kullanıp yok eder. Hüküm nedir? | Fazlasını da öder; kusur, emaneti de tazmin ettirir.
+s: Rehin ne ile tamam olur? | Teslim almakla | Yalnız sözle | Şahitle | Yazıyla || Söz akdi kurar, teslim kesinleştirir.
+s: Rehnin borçtan fazla olan kısmı rehin alanın elinde nedir? | Emanet | Kendi mülkü | Borcun faizi | Hibe || Fazlası, aslı onsuz alıkonamadığı için eldedir.
+s: “Ayrılmış” kaydı hangi malı dışarıda bırakır? | Hisseli malı | Taşınır malı | Parayı | Değerli malı || Ayrılmış, hissesi belirsiz olmayan demektir.
+s: Rehnin değerinin tamamıyla tazmin edileceğini kim söyler? | Züfer | Şâfiî | Ebû Hanîfe | Muhammed || Şâfiî’ye göre ise emanettir.
+
+## مَا يَجُوزُ رَهْنُهُ وَالرَّهْنُ عَلَى يَدِ الْعَدْلِ | Rehin verilebilen mallar ve üçüncü kişiye bırakılan rehin
+g: Rehin alıkoymaya dayanır; alıkonamayan mal rehin verilemez. Karşılığında tazmin gerekmeyen hak için de rehin alınmaz. Bu ünite bu iki kaideyi, sonra üçüncü kişinin elindeki rehni ve para rehnini anlatır.
+bs: Rehin olmayan mal ve rehin alınmayan hak
+p: وَلَا يَجُوزُ رَهْنُ الْمُشَاعِ، وَلَا رَهْنُ ثَمَرَةٍ عَلَى رُؤُوسِ النَّخْلِ دُونَ النَّخْلِ، وَلَا زَرْعٍ فِي الْأَرْضِ دُونَ الْأَرْضِ. وَلَا يَجُوزُ رَهْنُ الْأَرْضِ وَالنَّخْلِ دُونَهُمَا. وَلَا يَصِحُّ الرَّهْنُ بِالْأَمَانَاتِ، كَالْوَدَائِعِ وَالْمُضَارَبَاتِ وَمَالِ الشَّرِكَةِ.
+t: Hisseli malın rehin verilmesi câiz değildir. Ağaç hariç tutularak ağaçtaki meyvenin, toprak hariç tutularak topraktaki ekinin rehin verilmesi de câiz değildir. [Meyve ve ekin] hariç tutularak toprağın ve hurma ağacının rehin verilmesi de câiz olmaz. Vedîa, mudârabe malı ve ortaklık malı gibi emanetler karşılığında rehin sahih değildir.
+k: **Hisseli mal** (müşâ‘), bölünebilsin bölünmesin, ortağa verilsin yabancıya verilsin, rehin olmaz.[^1] Rehnin hükmü sürekli alıkoymaktır; hisseli mal sırayla kullanılacağından, “Bir gün rehin, bir gün değil” demek gibi olur.[^2] Böyle verilen rehin sahih görüşe göre fâsiddir ve alınınca tazmin edilir.[^1]
+k: Meyve ağaca, ekin toprağa yaratılıştan bitişiktir. Rehin olan, rehin olmayana bitişik bulununca hisseli mala benzer; tek başına teslim edilemez.[^3] Ağaçlar yerleriyle birlikte rehin verilirse câizdir, üzerlerindeki meyve de sözü edilmese bile rehne girer.[^3]
+k: **Emanetler** yok olunca ödenmez; bu yüzden onlar için rehin alınmaz. Alınmışsa rehin veren geri ister. İstemeden önce mal yok olursa bir şey gerekmez.[^1] İstedikten sonra alıkonup yok olursa gasp gibi tazmin edilir.[^4]
+kd: Şâfiî hisseli malın rehnini câiz görür, çünkü ona göre rehnin hükmü malın satışa ayrılmasıdır.[^2] el-Hidâye, ağaçları hariç tutarak toprağı rehin vermenin câiz olduğuna dair Ebû Hanîfe’den bir rivayet de nakleder.[^3]
+ky: لب 2/56 | hisseli malın kapsamı ve hükmü; emanet için alınan rehin
+ky: هن 4/417 | sürekli alıkoyma; Şâfiî
+ky: هن 4/418 | bitişik mal; ağacın yeriyle rehni; Ebû Hanîfe’den rivayet
+ky: جو 1/229 | istendikten sonra alıkoymak
+bs: Selem ve sarfta rehin
+p: وَيَصِحُّ الرَّهْنُ بِرَأْسِ مَالِ السَّلَمِ وَثَمَنِ الصَّرْفِ وَالْمُسْلَمِ فِيهِ. فَإِنْ هَلَكَ فِي مَجْلِسِ الْعَقْدِ تَمَّ الصَّرْفُ وَالسَّلَمُ، وَصَارَ الْمُرْتَهِنُ مُسْتَوْفِيًا لِدَيْنِهِ.
+t: Selemin peşin parası, sarfın bedeli ve selemde teslimi borçlanılan mal karşılığında rehin sahihtir. Rehin akit meclisinde yok olursa sarf ve selem tamam olur, rehin alan da alacağını tahsil etmiş olur.
+k: Rehinden maksat malın karşılığını güvenceye almaktır. Rehin olan mal, mal oluşta alacakla aynı cinstendir; tahsil bu yönden gerçekleşir.[^1] Züfer’e göre câiz değildir; ona göre bu, teslimden önce bedeli başka malla değiştirmektir.[^2]
+k: Peşin para veya sarf bedeli için alınan rehin yok olmadan taraflar ayrılırsa akit bâtıl olur; gerçekte de hükmen de teslim yoktur.[^1]
+k: Selem malı için alınan rehin yok olunca alıcı malını almış sayılır ve selem sona erer. Selem karşılıklı bozulursa aynı rehin, peşin paranın geri verilmesine karşılık kalır.[^1]
+ky: لب 2/56 | tahsilin yönü; ayrılmak; selem malı için rehin
+ky: هن 4/419 | Züfer’in görüşü
+bs: Güvenilir üçüncü kişi
+p: وَإِذَا اتَّفَقَا عَلَى وَضْعِ الرَّهْنِ عَلَى يَدِ عَدْلٍ جَازَ، وَلَيْسَ لِلْمُرْتَهِنِ وَلَا لِلرَّاهِنِ أَخْذُهُ مِنْ يَدِهِ. فَإِنْ هَلَكَ فِي يَدِهِ هَلَكَ مِنْ ضَمَانِ الْمُرْتَهِنِ.
+t: Rehni güvenilir bir üçüncü kişinin (adl) eline bırakmakta anlaşırlarsa câizdir. Ne rehin alan ne de rehin veren onu bu kişinin elinden alabilir. Mal onun elinde yok olursa rehin alanın tazmin sorumluluğundan yok olur.
+k: Bu kişi, iki tarafça adaletli bilindiği için “adl” adını almıştır.[^1] Rehin verenin hakkı malın onun elinde korunmasına, rehin alanın hakkı alacağını ondan tahsile bağlıdır. Biri öbürünün hakkını düşüremez.[^2]
+k: Bu el, malı koruma bakımından rehin verenin, değeri bakımından rehin alanın eli yerindedir. Tazmin edilen şey değer olduğu için mal rehin alanın hesabından yok olur.[^3] Üçüncü kişi malı taraflardan birine verirse kendisi tazmin eder.[^3]
+ky: لب 2/56 | adın sebebi
+ky: لب 2/57 | iki tarafın hakkı
+ky: هن 4/426 | elin iki yönü; birine vermenin hükmü
+bs: Para rehni ve iki malın birlikte rehni
+p: وَيَجُوزُ رَهْنُ الدَّرَاهِمِ وَالدَّنَانِيرِ وَالْمَكِيلِ وَالْمَوْزُونِ. فَإِنْ رُهِنَتْ بِجِنْسِهَا وَهَلَكَتْ هَلَكَتْ بِمِثْلِهَا مِنَ الدَّيْنِ، وَإِنِ اخْتَلَفَا فِي الْجَوْدَةِ وَالصِّنَاعَةِ. وَمَنْ كَانَ لَهُ دَيْنٌ عَلَى غَيْرِهِ، فَأَخَذَ مِنْهُ مِثْلَ دَيْنِهِ فَأَنْفَقَهُ، ثُمَّ عَلِمَ أَنَّهُ كَانَ زُيُوفًا، فَلَا شَيْءَ لَهُ عِنْدَ أَبِي حَنِيفَةَ. وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: يَرُدُّ مِثْلَ الزُّيُوفِ وَيَرْجِعُ بِالْجِيَادِ. وَمَنْ رَهَنَ عَبْدَيْنِ بِأَلْفِ دِرْهَمٍ، فَقَضَى حِصَّةَ أَحَدِهِمَا، لَمْ يَكُنْ لَهُ أَنْ يَقْبِضَهُ حَتَّى يُؤَدِّيَ بَاقِيَ الدَّيْنِ.
+t: Dirhem, dinar, ölçülen ve tartılan malların rehin verilmesi câizdir. Kendi cinslerinden bir borç için verilip yok olurlarsa, iyilikte ve işçilikte farklı da olsalar, borçtan misilleri kadarıyla yok olurlar. Birinde alacağı olan kimse alacağı kadarını alıp harcar, sonra paranın düşük ayarlı (züyûf) olduğunu öğrenirse, Ebû Hanîfe’ye göre bir şey isteyemez. Ebû Yûsuf ve Muhammed, düşük ayarlının mislini geri verip iyisini ister, demiştir. İki köleyi bin dirheme rehin veren kimse, birinin payını öderse, kalan borcu ödemedikçe onu geri alamaz.
+k: Aynı cinsler karşılaşınca iyilik hesaba katılmaz. Bu Ebû Hanîfe’nin görüşüdür; ona göre tahsil tartıyla olur.[^1][^2] Ebû Yûsuf ve Muhammed’e göre değeri başka cinsten tazmin edilir. Borç başka cinstense mal, öbür mallar gibi değeriyle hesaplanır.[^1]
+k: Bu ihtilaf, harcadıktan sonra öğrenen içindir. Alırken bildiği hâlde geri vermeyenin iade hakkı ittifakla yoktur.[^3]
+k: **İki malın birlikte rehni.** Bütün borç için alıkonan mal, borcun her parçası için de alıkonmuştur; bu, borcu ödemeye daha çok sevk eder.[^4] Her birinin karşılığı ayrı söylenmişse ez-Ziyâdât’a göre payı ödenen alınır, el-Asl’a göre yine alınmaz. el-Lübâb birincisine “daha sahih” der.[^5][^4]
+kd: **Düşük ayarlı parayı harcayan.** Ebû Hanîfe’ye göre miktar bakımından hakkını almıştır, iyiliğin ayrıca bir değeri yoktur.[^1] İsbîcâbî, Muhammed’in Ebû Hanîfe ile birlikte olduğunu ve sahihin bu olduğunu söyler; el-Hidâye ve el-Cevhere de Muhammed’i bu tarafta anar. el-Uyûn sahibi ise Ebû Yûsuf’un sözünü fetvaya seçmiştir.[^6][^3]
+tb: Bir hak karşılığında rehin alınır mı?
+| Hak | Rehin | Sebep |
+| Borç, satış parası | Alınır | Ödenmesi gerekir |
+| Gasbedilen mal, mehir | Alınır | Yok olunca karşılığı ödenir |
+| Vedîa, mudârabe, ortaklık malı | Alınmaz | Emanettir |
+| Selemin parası veya malı, sarf bedeli | Alınır | Mal oluşta aynı cinstendir |
+ky: لب 2/57 | iyiliğin sayılmaması; iki imamın görüşü; harcanan para
+ky: هن 4/422 | tahsilin tartıyla olması
+ky: جو 1/232 | Muhammed’in yeri; alırken bilmek
+ky: لب 2/58 | borcun her parçası; ayrı söylenen pay
+ky: هن 4/425 | iki rivayet
+ky: تص 240 | sahih görüş ve fetva
+oz: Hisseli mal ve başka mala yaratılıştan bitişik olan rehin verilmez.
+oz: Emanetler karşılığında rehin alınmaz.
+oz: Üçüncü kişinin elindeki rehni taraflardan biri tek başına alamaz; yok olursa rehin alanın hesabından gider.
+oz: Kendi cinsinden borca rehin verilen para, Ebû Hanîfe’ye göre tartısı kadar borcu düşürür.
+oz: Birlikte rehin verilen mallardan biri, borcun tamamı ödenmeden alınamaz.
+al: İki kardeşin ortak tarlasındaki yarı hissesini biri rehin vermek ister. Câiz midir? | Câiz değildir; hisseli maldır.
+al: Emanetçi, “Malıma bir şey olursa” diye malın sahibine rehin verir, rehin yok olur. Hüküm nedir? | Rehin bâtıldır, bir şey gerekmez.
+al: Rehin yediemin yanındadır. Alacaklı, borçluya sormadan malı ondan ister ve alır, mal elinde kaybolur. Yedieminin durumu nedir? | Tazmin eder; malı birine tek başına vermeye yetkisi yoktur.
+s: Hisseli mal neden rehin olmaz? | Sürekli alıkonamadığı için | Değersiz olduğu için | Satılamadığı için | Ortak istemediği için || Sırayla kullanma, alıkoymayı keser.
+s: Üçüncü kişinin elinde yok olan rehin kimin hesabından gider? | Rehin alanın | Rehin verenin | Üçüncü kişinin | Kimsenin || Değer bakımından onun eli sayılır.
+s: Aşağıdakilerden hangisi için rehin alınmaz? | Ortaklık malı | Satış parası | Mehir | Selem malı || Emanetler tazmin edilmez.
+s: Ağacı hariç tutarak yalnız üzerindeki meyveyi rehin vermek nasıldır? | Câiz değildir | Câizdir | Sahibine göre değişir | Yalnız ortağa câizdir || Bitişik mal tek başına teslim edilemez.
+
+## بَيْعُ الرَّهْنِ وَالتَّصَرُّفُ فِيهِ | Rehnin satılması ve üzerinde tasarruf
+g: Rehin, rehin verenin mülküdür; fakat rehin alanın onda alıkoyma hakkı vardır. Bu iki hak yan yana durduğu için her tasarrufta öbürünün hakkına bakılır.
+bs: Rehnin satışına vekil etmek
+p: وَإِذَا وَكَّلَ الرَّاهِنُ الْمُرْتَهِنَ أَوِ الْعَدْلَ أَوْ غَيْرَهُمَا بِبَيْعِ الرَّهْنِ عِنْدَ حُلُولِ الدَّيْنِ فَالْوَكَالَةُ جَائِزَةٌ. فَإِنْ شُرِطَتْ فِي عَقْدِ الرَّهْنِ فَلَيْسَ لِلرَّاهِنِ عَزْلُهُ عَنْهَا، فَإِنْ عَزَلَهُ لَمْ يَنْعَزِلْ. وَإِنْ مَاتَ الرَّاهِنُ لَمْ يَنْعَزِلْ.
+t: Rehin veren, borcun vadesi gelince rehni satması için rehin alanı, üçüncü kişiyi veya başka birini vekil ederse vekâlet câizdir. Vekâlet rehin akdinde şart koşulmuşsa rehin veren onu azledemez; azletse de azlolmaz. Rehin veren ölse de vekil azlolmaz.
+k: Bir kimse kendi malının satışına vekil etmiştir, bu câizdir.[^1] Akitte şart koşulan vekâlet rehnin niteliklerinden ve haklarından biri olur; azil, rehin alanın hakkını yok eder.[^2]
+k: Peşin veya veresiye satmaya genel olarak vekil ettikten sonra “Veresiye satma” dese bu yasak hükümsüzdür. Rehin alan da vekili azledemez, çünkü onu o vekil etmemiştir.[^1]
+k: **Öbür vekâletlerden farkı.** Bu vekil satmaktan kaçınırsa satmaya zorlanır.[^1] Vekâlet akitten sonra verilmişse bazıları zorlanmaz demiştir; el-Hidâye zorlanacağını daha sahih bulur.[^3] Vekilin kendisi ölünce vekâlet biter; mirasçısı yerine geçmez.[^2]
+ky: لب 2/58 | vekâletin câiz oluşu; veresiye yasağı; vekilin zorlanması
+ky: هن 4/427 | azlin hükümsüz olması; vekilin ölümü
+ky: هن 4/428 | sonradan verilen vekâlet
+bs: Borcu istemek ve rehni elde tutmak
+p: وَلِلْمُرْتَهِنِ أَنْ يُطَالِبَ الرَّاهِنَ بِدَيْنِهِ وَيَحْبِسَهُ بِهِ. وَإِنْ كَانَ الرَّهْنُ فِي يَدِهِ فَلَيْسَ عَلَيْهِ أَنْ يُمَكِّنَهُ مِنْ بَيْعِهِ حَتَّى يَقْضِيَهُ الدَّيْنَ مِنْ ثَمَنِهِ. فَإِذَا قَضَاهُ الدَّيْنَ قِيلَ لَهُ: سَلِّمِ الرَّهْنَ إِلَيْهِ.
+t: Rehin alan, alacağını rehin verenden isteyebilir ve onu bu yüzden hapsettirebilir. Rehin elindeyse, bedelinden borcunu ödemesi için rehin verene satma imkânı tanımak zorunda değildir. Borcu ödeyince ona “Rehni ona teslim et” denir.
+k: Rehin bir güvencedir, kefâlet gibi, borcun istenmesine engel olmaz. Hapis, ödeme gücü varken oyalamanın karşılığıdır.[^1] Kararı hâkim verir; borcu istemek için rehin alana önce rehni getirmesi emredilir.[^2]
+k: Rehnin hükmü borç ödeninceye kadar alıkoymaktır; satışa izin vermek bunu ortadan kaldırır.[^3] Borcun bir kısmı ödenirse rehin alan, kalanı için malın tamamını elinde tutar.[^4]
+k: Borç ödendikten sonra, fakat geri verilmeden, mal yok olursa rehin alan aldığını iade eder. Mal yok olunca ilk teslimle tahsil etmiş sayılır; ikinci ödeme fazladan kalır.[^3]
+ky: لب 2/58 | istemenin ve hapsin sebebi
+ky: هن 4/414 | rehnin getirilmesi
+ky: لب 2/60 | alıkoymanın süresi; ödemeden sonra yok olmak
+ky: هن 4/415 | borcun bir kısmını ödemek
+bs: Rehin verenin rehni satması
+p: وَإِذَا بَاعَ الرَّاهِنُ الرَّهْنَ بِغَيْرِ إِذْنِ الْمُرْتَهِنِ فَالْبَيْعُ مَوْقُوفٌ. فَإِنْ أَجَازَهُ الْمُرْتَهِنُ جَازَ، وَإِنْ قَضَاهُ الرَّاهِنُ دَيْنَهُ جَازَ الْبَيْعُ.
+t: Rehin veren, rehin alanın izni olmadan rehni satarsa satış askıdadır. Rehin alan onaylarsa câiz olur; rehin veren borcunu öderse de satış câiz olur.
+k: Mala başkasının hakkı bağlıdır.[^1] Onayla hak sahibi hakkından vazgeçmiş, ödemeyle engel kalkmış olur. Onay hâlinde satış parası rehnin yerine geçer.[^1][^2]
+kd: Rehin alan onaylamayıp bozarsa, bir rivayete göre satış bozulur. İki rivayetin daha sahihine göre bozulmaz: alıcı isterse rehnin çözülmesini bekler, isterse hâkime başvurup satışı bozdurur.[^3]
+ky: لب 2/60 | satışın askıda oluşu; paranın yeri
+ky: هن 4/429 | onay ve ödeme
+ky: هن 4/430 | onaylamazsa
+bs: Azat etmek ve malı yok etmek
+p: وَإِنْ أَعْتَقَ الرَّاهِنُ عَبْدَ الرَّهْنِ نَفَذَ عِتْقُهُ. فَإِنْ كَانَ الدَّيْنُ حَالًّا طُولِبَ بِأَدَاءِ الدَّيْنِ، وَإِنْ كَانَ مُؤَجَّلًا أُخِذَ مِنْهُ قِيمَةُ الْعَبْدِ، فَجُعِلَتْ رَهْنًا مَكَانَهُ حَتَّى يَحِلَّ الدَّيْنُ. وَإِنْ كَانَ الرَّاهِنُ مُعْسِرًا اسْتُسْعِيَ الْعَبْدُ فِي قِيمَتِهِ، فَقُضِيَ بِهَا دَيْنُهُ. وَكَذَلِكَ إِذَا اسْتَهْلَكَ الرَّاهِنُ الرَّهْنَ. وَإِنِ اسْتَهْلَكَهُ أَجْنَبِيٌّ فَالْمُرْتَهِنُ هُوَ الْخَصْمُ فِي تَضْمِينِهِ، وَيَأْخُذُ الْقِيمَةَ فَتَكُونُ رَهْنًا فِي يَدِهِ.
+t: Rehin veren rehin köleyi azat ederse azadı geçerlidir. Borcun vadesi gelmişse borcu ödemesi istenir. Vadeliyse ondan kölenin değeri alınır ve borcun vadesi gelinceye kadar onun yerine rehin yapılır. Rehin veren darda ise köle değeri için çalıştırılır ve bununla borcu ödenir. Rehin veren rehni tüketip yok ederse de böyledir. Onu bir yabancı yok ederse, tazmin davasında hasım rehin alandır; değerini alır ve bu, elinde rehin olur.
+k: Kölelik bahisleri fıkıh kitaplarının yazıldığı devrin hukukunu anlatır. Rehin veren kendi mülkünü azat etmiştir; rehin alanın izni olmaması bu sözü boşa çıkarmaz.[^1] Vadesi gelmiş borçta değeri alıp rehin yapmanın faydası yoktur, borcun kendisi istenir.[^2]
+k: **Çalıştırma** (istis‘â), rehin veren darda olduğunda azattan faydalanana dönmektir. Köle, değeri ile borçtan az olanı kadar çalışır; efendisi genişleyince ödediğini ondan ister, çünkü onun borcunu mecburen ödemiştir.[^3] Azat rehin alanın izniyle olmuşsa köle çalıştırılmaz.[^4]
+k: “De böyledir” sözü ödeme ve değerin rehin edilmesi içindir. Yok edilen malın çalıştırılması düşünülemez.[^3] Yabancı, malın yok edildiği günkü değerini öder.[^3] Rehin alan malı elde tutmaya en çok hakkı olandır, yerine geçeni istemekte de öyledir.[^3]
+kd: Şâfiî’nin bazı sözlerine göre darda olanın azadı geçerli değildir; rehin alanın hakkını yok eder.[^1]
+tb: Rehin veren rehni azat eder veya yok ederse
+| Hâl | Hüküm |
+| Borcun vadesi gelmiş | Borcu ödemesi istenir |
+| Borç vadeli | Değeri alınır, rehin olarak tutulur |
+| Rehin veren darda, köle azat edilmiş | Köle, değer ile borçtan az olanı için çalışır, sonra efendisinden ister |
+ky: هن 4/430 | azadın geçerliliği; Şâfiî
+ky: لب 2/60 | vadesi gelmiş borç
+ky: لب 2/59 | çalıştırma; yok etme; yabancının ödediği değer
+ky: جو 1/234 | izinle azat
+oz: Rehin akdinde şart koşulan satış vekâleti azille veya rehin verenin ölümüyle bitmez.
+oz: Rehin, alacaklının borcu istemesine engel değildir.
+oz: Rehin verenin izinsiz satışı, onaya veya borcun ödenmesine kadar askıdadır.
+oz: Rehin veren rehni yok ederse, borç vadeliyse değeri yerine rehin olur.
+oz: Yabancının yok ettiği rehnin değerini rehin alan ister ve elinde rehin tutar.
+al: Borçlu, rehin akdinde alacaklıyı satışa vekil etmiş, vade gelince “Seni azlettim” demiştir. Alacaklı satabilir mi? | Satabilir. Akitte şart koşulan vekâletten azledilemez.
+al: Borçlu, rehindeki arabasını alacaklıya sormadan satar, ertesi gün borcunu öder. Satış ne olur? | Geçerli olur; engel kalkmıştır.
+al: Borcun yarısını ödeyen kimse, rehnin yarısını geri ister. Alabilir mi? | Alamaz. Rehin alan kalan borç için hepsini tutar.
+al: Komşunun kırdığı rehin malı kim dava eder? | Rehin alan dava eder, aldığı değer elinde rehin olur.
+s: Rehin verenin izinsiz satışı nasıldır? | Askıda | Geçerli | Bâtıl | Haram ve bâtıl || Rehin alanın hakkı bağlıdır.
+s: Borç ödendikten sonra rehin geri verilmeden yok olursa ne olur? | Rehin alan aldığını iade eder | Bir şey gerekmez | Rehin veren yeniden öder | Yarısını iade eder || İlk teslimle tahsil etmiş sayılır.
+s: Akitte şart koşulan vekâlet ne zaman biter? | Vekil ölünce | Rehin veren azledince | Rehin veren ölünce | Rehin alan azledince || Vekâlet vekilin mirasçısına geçmez.
+s: Yabancının ödeyeceği değer hangi günün değeridir? | Malı yok ettiği günün | Rehin verildiği günün | Borcun doğduğu günün | Vade gününün || Yok edenin sorumluluğu o gün doğar.
+
+## جِنَايَةُ الرَّهْنِ وَنَفَقَتُهُ وَنَمَاؤُهُ | Rehne verilen zarar, masrafı ve ürünü
+g: Rehin elde dururken zarar görebilir, masraf ister, ürün verir. Kaide şudur: malın kendisine ait olan rehin verene, alıkoymaya ait olan rehin alana döner.
+bs: Zarar verme
+p: وَجِنَايَةُ الرَّاهِنِ عَلَى الرَّهْنِ مَضْمُونَةٌ، وَجِنَايَةُ الْمُرْتَهِنِ عَلَيْهِ تُسْقِطُ مِنْ دَيْنِهِ بِقَدْرِهَا، وَجِنَايَةُ الرَّهْنِ عَلَى الرَّاهِنِ وَعَلَى الْمُرْتَهِنِ وَعَلَى مَالِهِمَا هَدَرٌ.
+t: Rehin verenin rehne verdiği zarar tazmin edilir. Rehin alanın ona verdiği zarar, miktarı kadar alacağından düşer. Rehnin rehin verene, rehin alana ve bu ikisinin mallarına verdiği zarar ise hederdir (karşılığı istenmez).
+k: Rehin veren malın sahibidir; fakat onda başkasının kesinleşmiş bir hakkı vardır. Bu hak, tazminde sahibini yabancı gibi yapar.[^1]
+k: Rehin alan başkasının mülküne zarar vermiştir, onu öder. Ödeyeceği, alacağıyla aynı cinsten ve borcun vadesi gelmişse karşılıklı düşülür. Cinsler ayrıysa kendiliğinden düşmez.[^1] İki tarafın razı olması gerekir.[^2]
+k: **Rehnin verdiği zarar.** Söz konusu olan, malî karşılık gerektiren köle fiilidir. Efendi aleyhine olanda alacaklı ile borçlu aynı kişi olur. Rehin alan aleyhine olanda mal onun sorumluluğundadır; tazmini gerekseydi ondan kurtarmak yine kendisine düşerdi.[^1] Kısas gerektiren fiil ise ittifakla geçerlidir.[^1]
+kd: Rehin alanın şahsına karşı işlenen fiilin heder olması Ebû Hanîfe’nin görüşüdür. Ebû Yûsuf ve Muhammed’e göre bu, kölenin üzerinde sâbit olur.[^2]
+ky: لب 2/61 | hakkın sahibini yabancı gibi yapması; rehin alanın zararı; hederin sebebi; kısas
+ky: جو 1/235 | cinslerin ayrılması; iki imamın görüşü
+bs: Masraflar
+p: وَأُجْرَةُ الْبَيْتِ الَّذِي يُحْفَظُ فِيهِ الرَّهْنُ عَلَى الْمُرْتَهِنِ، وَأُجْرَةُ الرَّاعِي وَنَفَقَةُ الرَّهْنِ عَلَى الرَّاهِنِ.
+t: Rehnin saklandığı evin kirası rehin alana, çobanın ücreti ve rehnin nafakası rehin verene aittir.
+k: **Kaide.** Rehnin kendi yararına ve varlığını sürdürmesine lâzım olan her şey rehin verene aittir, çünkü mal onundur. Onu korumaya lâzım olan her şey rehin alana aittir, çünkü alıkoymak onun içindir.[^1][^2]
+k: Yem, su, sulama, aşılama ve hasat birinci kısımdandır; bekçi ücreti ve malı geri getirme masrafı ikincidendir. Rehnin borçtan fazla olup olmaması fark etmez.[^3] Tedavi ve yara bakımı, tazmin edilen kısım ile emanet kısmı arasında bölünür.[^3][^4]
+k: Rehin verenin, malı saklaması için rehin alana ücret şart koşması hükümsüzdür; saklamak zaten onun borcudur.[^5] Birinin öbürüne düşeni kendiliğinden ödemesi bağış sayılır. Hâkimin emriyle öderse geri ister.[^4]
+ky: لب 2/61 | saklama masrafı
+ky: لب 2/62 | mülk masrafı
+ky: هن 4/416 | iki kısmın örnekleri; tedavi
+ky: هن 4/417 | tedavinin bölünmesi; kendiliğinden ödemek
+ky: جو 1/235 | saklama ücreti şartı
+bs: Rehnin ürünü
+p: وَنَمَاؤُهُ لِلرَّاهِنِ، فَيَكُونُ رَهْنًا مَعَ الْأَصْلِ. فَإِنْ هَلَكَ هَلَكَ بِغَيْرِ شَيْءٍ. وَإِنْ هَلَكَ الْأَصْلُ وَبَقِيَ النَّمَاءُ افْتَكَّهُ الرَّاهِنُ بِحِصَّتِهِ. وَيُقْسَمُ الدَّيْنُ عَلَى قِيمَةِ الرَّهْنِ يَوْمَ الْقَبْضِ وَقِيمَةِ النَّمَاءِ يَوْمَ الْفَكَاكِ. فَمَا أَصَابَ الْأَصْلَ سَقَطَ مِنَ الدَّيْنِ، وَمَا أَصَابَ النَّمَاءَ افْتَكَّهُ الرَّاهِنُ بِهِ.
+t: Rehnin ürünü rehin verenindir ve asılla birlikte rehin olur. Ürün yok olursa karşılıksız yok olur. Asıl yok olup ürün kalırsa rehin veren onu payına düşen borçla çözer. Borç, rehnin teslim alındığı günkü değeri ile ürünün çözüldüğü günkü değerine bölünür. Asla düşen kadarı borçtan düşer; ürüne düşen kadarını ödeyerek rehin veren onu çözer.
+k: **Ürün** (nemâ) yavru, meyve, süt ve yün gibi, malın kendisinden doğandır. Asla tâbi olduğu için rehin olur. Kira ve kazanç gibi, menfaatin bedeli olan şey rehne girmez, rehin verenindir.[^1]
+k: Ürün akitte kasten konu edilmemiştir; tâbi olana bedelden pay düşmez, bu yüzden yok olunca borçtan bir şey düşmez.[^1] Asıl yok olunca ürün çözülmek üzere kendi başına kastedilmiş olur ve pay alır.[^1]
+k: Asıl teslim alındığı gün tazmin sorumluluğuna girmiştir, o günkü değeri esastır. Ürün çözüldüğü gün pay aldığından onun da o günkü değerine bakılır.[^1] Çözülmeden ürün de yok olursa karşılıksız gider.[^2]
+ms: Borç on, aslın teslim günkü değeri on, ürünün çözüm günkü değeri beş dirhemdir. Borç on beşe bölünür; üçte ikisi aslın payıdır ve düşer, kalan üçte biriyle ürün çözülür.[^1]
+dk: Rehin alan, izin olmadıkça rehinden faydalanamaz: hizmetinde kullanamaz, içinde oturamaz, giyemez, kiraya veya âriyete veremez. Sahibi izin verirse, muteber kitapların çoğuna göre helâldir. İzinle bile helâl olmadığı, çünkü bunun ribâya izin vermek olduğu da söylenmiştir. Bir görüşe göre şart koşulursa ribâdır, koşulmazsa değildir. İbn Âbidîn bu ayrımı uygun bulur; Tahtâvî’den de, halkın âdeti bu faydayı gözetmek olduğu için âdetin şart yerine geçtiğini nakleder.[^3]
+tb: Rehnin masrafı kime aittir?
+| Masraf | Rehin veren | Rehin alan |
+| Yem, su, çoban, sulama, hasat | Öder | – |
+| Saklama yeri, bekçi | – | Öder |
+| Tedavi | Emanet olan kısmı | Tazmin edilen kısmı |
+ky: لب 2/62 | ürünün tarifi; tâbi olması; iki değerin günü; hesap örneği
+ky: جو 1/236 | ürünün de yok olması
+ky: رد 6/482 | rehinden faydalanma ve izin
+oz: Rehne zarar veren, sahibi de olsa tazmin eder.
+oz: Rehin alanın verdiği zarar alacağından düşülür.
+oz: Malın varlığı için gereken masraf rehin verene, saklama masrafı rehin alana aittir.
+oz: Rehnin kendisinden doğan ürün rehin verenindir ve asılla birlikte rehindir.
+oz: Ürün yok olunca borçtan bir şey düşmez; asıl yok olunca borç ikisinin değerine bölünür.
+al: Rehin ineğin bakıcısının ücretini kim öder? | Rehin veren öder; hayvanın yaşaması ve gelişmesi içindir.
+al: Rehin koyun kuzular, sonra kuzu ölür. Borçtan düşülür mü? | Düşülmez. Ürün asla tâbidir.
+al: Borç yüz, koyunun teslim günkü değeri yüz, yaşayan kuzunun çözüm günkü değeri yüzdür; koyun ölmüştür. Kuzu kaça çözülür? | Elliye. Borcun yarısı koyunun payı olarak düşer.
+al: Rehin evin kirası rehin midir? | Hayır. Kira menfaatin bedelidir, rehin verenindir ve rehne girmez.
+s: Saklama yerinin kirası kime aittir? | Rehin alana | Rehin verene | İkisine yarı yarıya | Hâkime || Alıkoymak onun içindir.
+s: Aşağıdakilerden hangisi rehne girmez? | Kira bedeli | Yavru | Süt | Yün || Kira malın kendisinden doğmaz.
+s: Ürün için hangi günkü değere bakılır? | Çözüldüğü günkü | Doğduğu günkü | Aslın teslim günkü | Borcun doğduğu günkü || Pay almaya o gün hak kazanır.
+s: Rehin alan, rehin verene düşen masrafı hâkimin emri olmadan öderse ne olur? | Bağış sayılır | Borca eklenir | Malın yarısı onun olur | Rehin bozulur || Hâkim emriyle öderse geri ister.
+
+## الزِّيَادَةُ فِي الرَّهْنِ وَحِفْظُهُ | Rehni artırmak, iki alacaklı ve rehnin saklanması
+g: Rehin akdi yapıldıktan sonra taraflar onu genişletmek isteyebilir; bir mal iki alacaklıya da verilebilir. Bahis, rehnin saklanması, geri istenmesi ve rehin verenin ölümüyle biter.
+bs: Rehni ve borcu artırmak
+p: وَتَجُوزُ الزِّيَادَةُ فِي الرَّهْنِ، وَلَا تَجُوزُ فِي الدَّيْنِ عِنْدَ أَبِي حَنِيفَةَ وَمُحَمَّدٍ، وَلَا يَصِيرُ الرَّهْنُ رَهْنًا بِهِمَا. وَقَالَ أَبُو يُوسُفَ: تَجُوزُ الزِّيَادَةُ فِي الدَّيْنِ أَيْضًا.
+t: Rehni artırmak câizdir. Ebû Hanîfe ve Muhammed’e göre borcu artırmak câiz değildir; rehin iki borca karşılık olmaz. Ebû Yûsuf, borcu artırmak da câizdir, demiştir.
+k: **Rehni artırmak**, on dirheme bir kumaş bırakıp sonra aynı on dirhem için bir kumaş daha bırakmaktır.[^1] Borç, ilk malın ve eklenenin kendi teslim günlerindeki değerlerine bölünür.[^2]
+k: **Borcu artırmak**, “Bana beş dirhem daha ver, elindeki kumaş on beşe rehin olsun” demektir. Ebû Hanîfe ve Muhammed’e göre bu, rehnin içinde hisse doğurur, hisseli rehin ise câiz değildir. Rehni artırmak yalnız borçta hisse doğurur; bu zarar vermez.[^3]
+kd: Ebû Yûsuf iki artırmayı bir tutup ikisini de câiz görür. Züfer ikisini de câiz görmez.[^2] et-Tashîh’e göre Nesefî ve Burhânü’l-eimme el-Mahbûbî, Ebû Hanîfe ile Muhammed’in sözüne dayanmıştır.[^4]
+ky: لب 2/62 | rehni artırmanın misali
+ky: جو 1/237 | borcun bölünmesi; Ebû Yûsuf ve Züfer
+ky: لب 2/63 | borcu artırmak ve iki halin farkı
+ky: تص 240 | tercih
+bs: Bir malı iki alacaklıya rehin vermek
+p: وَإِذَا رَهَنَ عَيْنًا وَاحِدَةً عِنْدَ رَجُلَيْنِ بِدَيْنٍ لِكُلِّ وَاحِدٍ مِنْهُمَا جَازَ، وَجَمِيعُهَا رَهْنٌ عِنْدَ كُلِّ وَاحِدٍ مِنْهُمَا، وَالْمَضْمُونُ عَلَى كُلِّ وَاحِدٍ مِنْهُمَا حِصَّةُ دَيْنِهِ مِنْهَا. فَإِنْ قَضَى أَحَدَهُمَا دَيْنَهُ كَانَتْ كُلُّهَا رَهْنًا فِي يَدِ الْآخَرِ حَتَّى يَسْتَوْفِيَ دَيْنَهُ.
+t: Bir malı, her birine olan borcu karşılığında iki kişiye rehin verirse câizdir. Malın tamamı her birinin yanında rehindir. Her birinin tazmin edeceği, maldan kendi alacağının payıdır. Rehin veren birinin borcunu öderse, malın tamamı, alacağını tahsil edinceye kadar öbürünün elinde rehin olur.
+k: Rehin bir akitle malın bütününe verilmiştir, hisse yoktur. Alıkoymak bölünmez; mal her birinin alacağına karşılık bütünüyle alıkonur. İki kişiye yapılan hibe ise Ebû Hanîfe’ye göre câiz değildir. Hibeden maksat mülktür; bir mal iki kişinin her birine bütünüyle mülk olamaz.[^1]
+k: Bölünmeyen malı sırayla tutarlarsa her biri kendi sırasında öbürü adına üçüncü kişi gibidir. Bölünen malda her biri yarısını tutar.[^1] Tahsil bölünebildiği için, mal yok olunca her biri kendi payını tahsil etmiş olur.[^2]
+ky: لب 2/63 | alıkoymanın bölünmemesi; hibeden farkı; sırayla tutmak
+ky: هن 4/425 | tazminin bölünmesi
+bs: Satışta rehin şartı
+p: وَمَنْ بَاعَ عَبْدًا عَلَى أَنْ يَرْهَنَهُ الْمُشْتَرِي بِالثَّمَنِ شَيْئًا بِعَيْنِهِ، فَامْتَنَعَ الْمُشْتَرِي مِنْ تَسْلِيمِ الرَّهْنِ، لَمْ يُجْبَرْ عَلَيْهِ. وَكَانَ الْبَائِعُ بِالْخِيَارِ: إِنْ شَاءَ رَضِيَ بِتَرْكِ الرَّهْنِ، وَإِنْ شَاءَ فَسَخَ الْبَيْعَ، إِلَّا أَنْ يَدْفَعَ الْمُشْتَرِي الثَّمَنَ حَالًّا، أَوْ يَدْفَعَ قِيمَةَ الرَّهْنِ رَهْنًا مَكَانَهُ.
+t: Bir kimse, alıcının satış parasına karşılık belirli bir şeyi kendisine rehin vermesi şartıyla köle satar da alıcı rehni teslim etmekten kaçınırsa buna zorlanmaz. Satıcı serbesttir: isterse rehinden vazgeçmeye razı olur, isterse satışı bozar. Alıcı parayı peşin öder veya onun yerine rehnin değerini rehin verirse bozamaz.
+k: Kıyasa göre bu şart satışı bozardı. İstihsana göre câizdir, çünkü rehin parayı sağlama bağlar ve borcun gereğine uyar.[^1] Rehin teslimle tamam olduğu için alıcı zorlanmaz; satıcı ise aradığı niteliği bulamadığı için serbesttir.[^2]
+k: Rehin veya kefil belirli olmalıdır. Belirsizse, yahut kefil mecliste bulunmayıp ayrılık olursa satış bozulur.[^2]
+kd: Züfer’e göre rehin akitte şart koşulunca vaat değil bir hak olur, alıcı teslime zorlanır.[^1]
+ky: هن 4/424 | kıyas ve istihsan; Züfer
+ky: لب 2/64 | zorlanmaması; belirli olması
+bs: Rehnin saklanması
+p: وَلِلْمُرْتَهِنِ أَنْ يَحْفَظَ الرَّهْنَ بِنَفْسِهِ وَزَوْجَتِهِ وَوَلَدِهِ وَخَادِمِهِ الَّذِي فِي عِيَالِهِ. وَإِنْ حَفِظَهُ بِغَيْرِ مَنْ فِي عِيَالِهِ أَوْ أَوْدَعَهُ ضَمِنَ.
+t: Rehin alan rehni kendisi, karısı, çocuğu ve bakımı altındaki hizmetçisi ile saklayabilir. Bakımı altında olmayan biriyle saklar veya onu emanet bırakırsa tazmin eder.
+k: Rehnin kendisi onun elinde emanettir; insan malını âdeten bu kişilerle korur. Çocuktan maksat, bakımı altında olandır.[^1][^2]
+k: Rehni âriyet veya kiraya vermek de emanet bırakmak gibidir; başkasının eli onun eli sayılmaz.[^3] Emanet bıraktığı kimseyi de rehin verenin sorumlu tutup tutamayacağında ihtilaf vardır: Ebû Hanîfe’ye göre tutamaz, Ebû Yûsuf ve Muhammed’e göre tutabilir.[^4]
+ky: لب 2/64 | saklayabilecek kişiler
+ky: هن 4/415 | çocuğun bakımı altında olması
+ky: لب 2/65 | âriyet ve kira
+ky: جو 1/238 | ikinci kişinin sorumluluğu
+bs: Haddi aşmak, âriyet ve ölüm
+p: وَإِذَا تَعَدَّى الْمُرْتَهِنُ فِي الرَّهْنِ ضَمِنَهُ ضَمَانَ الْغَصْبِ بِجَمِيعِ قِيمَتِهِ. وَإِذَا أَعَارَ الْمُرْتَهِنُ الرَّهْنَ لِلرَّاهِنِ فَقَبَضَهُ خَرَجَ مِنْ ضَمَانِ الْمُرْتَهِنِ. فَإِنْ هَلَكَ فِي يَدِ الرَّاهِنِ هَلَكَ بِغَيْرِ شَيْءٍ. وَلِلْمُرْتَهِنِ أَنْ يَسْتَرْجِعَهُ إِلَى يَدِهِ، فَإِذَا أَخَذَهُ عَادَ الضَّمَانُ. وَإِذَا مَاتَ الرَّاهِنُ بَاعَ وَصِيُّهُ الرَّهْنَ وَقَضَى الدَّيْنَ. فَإِنْ لَمْ يَكُنْ لَهُ وَصِيٌّ نَصَبَ الْقَاضِي لَهُ وَصِيًّا وَأَمَرَهُ بِبَيْعِهِ.
+t: Rehin alan rehinde haddi aşarsa, bütün değeriyle, gasp tazmini gibi tazmin eder. Rehin alan rehni rehin verene âriyet verir, o da alırsa mal rehin alanın sorumluluğundan çıkar; rehin verenin elinde yok olursa karşılıksız yok olur. Rehin alan onu geri isteyebilir; alınca sorumluluk döner. Rehin veren ölürse vasîsi rehni satar ve borcu öder. Vasîsi yoksa hâkim ona bir vasî tayin eder ve satmasını emreder.
+k: Borçtan fazla olan kısım emanettir ve emanet, haddi aşınca tazmin edilir.[^1] Rehin yüzüğü serçe parmağına takmak kullanmaktır, tazmin gerektirir; öbür parmağa takmak saklamaktır. Ölçü âdettir.[^1]
+k: Âriyetle, tazmini gerektiren teslim ortadan kalkar; mal sahibinin elinde yok olmuştur.[^2] Rehin akdi ise sürer. Rehin veren mal elinde âriyetken ölürse rehin alan o malda öbür alacaklılardan önce gelir.[^2] Kiralama ve üçüncü kişiye hibe ise iki tarafın izniyle yapılınca malı rehinden çıkarır.[^3]
+k: Vasî ölenin yerine geçer. Hâkim, kendi işine bakamayanların hakkını gözetmek için tayin edilmiştir.[^2] Bu, mirasçılar küçükse böyledir; büyükseler malda ölenin yerine kendileri geçer ve rehni çözmek onlara düşer.[^4]
+ky: هن 4/416 | emanetin tazmini; yüzük misali
+ky: لب 2/65 | âriyetin etkisi; öncelik hakkı; vasî
+ky: جو 1/238 | kiralama ve hibeyle farkı
+ky: جو 1/239 | mirasçılar büyükse
+oz: Rehni artırmak câizdir; borcu artırmak Ebû Hanîfe ve Muhammed’e göre câiz değildir, Ebû Yûsuf’a göre câizdir.
+oz: İki alacaklıya rehin verilen mal, her birinin yanında bütünüyle rehindir.
+oz: Satışta şart koşulan belirli rehin verilmezse satıcı satışı bozabilir; alıcı zorlanmaz.
+oz: Rehin alan rehni kendisi ve bakımı altındakilerle saklar, başkasına bırakırsa tazmin eder.
+oz: Rehin verene âriyet verilen rehin sorumluluktan çıkar, geri alınınca sorumluluk döner.
+al: Rehin bıraktığı bilezik için alacaklıdan yeni bir borç daha alıp “Bilezik ikisine de rehin olsun” diyen kimsenin sözü geçerli midir? | Ebû Hanîfe ve Muhammed’e göre geçerli değildir, bilezik yalnız ilk borca rehindir. Ebû Yûsuf’a göre geçerlidir.
+al: Rehin alan, traktörü sahibine bir haftalığına âriyet verir, traktör orada yanar. Borç düşer mi? | Düşmez. Mal sahibinin elinde yok olmuştur.
+al: Rehin alan malı komşusuna emanet eder, mal kaybolur. Hüküm nedir? | Tazmin eder; komşusu bakımı altında değildir.
+al: İki alacaklıdan birine borç ödenmiştir. Borçlu malın yarısını isteyebilir mi? | İsteyemez. Mal öbürünün alacağı için bütünüyle rehindir.
+s: Borcu artırmayı câiz gören kimdir? | Ebû Yûsuf | Ebû Hanîfe | Muhammed | Züfer || Ebû Hanîfe ve Muhammed’e göre rehinde hisse doğurur.
+s: Satışta şart koşulan rehni vermeyen alıcıya ne yapılır? | Zorlanmaz, satıcı serbest olur | Hapsedilir | Satış kendiliğinden bozulur | Bedel artırılır || Rehin teslimden önce kesinleşmez.
+s: Rehin alan haddi aşarsa ne öder? | Bütün değeri | Borç kadarını | Yarısını | Hiçbir şey || Gasp gibi tazmin edilir.
+s: Vasî bırakmadan ölen borçlunun rehnini kim sattırır? | Hâkimin tayin ettiği vasî | Alacaklı kendisi | Komşular | Hiç kimse || Hâkim hakları gözetmek için tayin edilmiştir.
+
+## أَسْبَابُ الْحَجْرِ | Kısıtlamanın sebepleri: çocukluk, kölelik, delilik
+g: Bir kimsenin sözünün hüküm doğurması, aklının ve hakkının tam olmasına bağlıdır. Akıl eksikse kişiyi, başkasının hakkı varsa o hakkı korumak için tasarrufu durdurulur. Buna kısıtlama (hacr) denir.
+bs: Üç sebep
+p: الْأَسْبَابُ الْمُوجِبَةُ لِلْحَجْرِ ثَلَاثَةٌ: الصِّغَرُ، وَالرِّقُّ، وَالْجُنُونُ. وَلَا يَجُوزُ تَصَرُّفُ الصَّغِيرِ إِلَّا بِإِذْنِ وَلِيِّهِ، وَلَا تَصَرُّفُ الْعَبْدِ إِلَّا بِإِذْنِ سَيِّدِهِ. وَلَا يَجُوزُ تَصَرُّفُ الْمَجْنُونِ الْمَغْلُوبِ عَلَى عَقْلِهِ بِحَالٍ. وَمَنْ بَاعَ مِنْ هَؤُلَاءِ شَيْئًا أَوِ اشْتَرَاهُ، وَهُوَ يَعْقِلُ الْبَيْعَ وَيَقْصِدُهُ، فَالْوَلِيُّ بِالْخِيَارِ: إِنْ شَاءَ أَجَازَهُ إِذَا كَانَ فِيهِ مَصْلَحَةٌ، وَإِنْ شَاءَ فَسَخَهُ.
+t: Kısıtlamayı gerektiren sebepler üçtür: çocukluk, kölelik ve delilik. Çocuğun tasarrufu ancak velisinin izniyle, kölenin tasarrufu ancak efendisinin izniyle câizdir. Aklı tamamen örtülmüş delinin tasarrufu hiçbir hâlde câiz değildir. Bunlardan biri, alışverişi anlayarak ve kastederek bir şey satar veya satın alırsa veli serbesttir: faydalıysa isterse onaylar, isterse bozar.
+k: **Hacr** lugatte engellemektir. Istılahta, sözle yapılan bir tasarrufun geçerlilik kazanmasını engellemektir.[^1]
+k: Çocuk, iyiyi kötüden ayırmıyorsa (gayr-i mümeyyiz) aklı yok hükmündedir, izinle de tasarrufu câiz olmaz. Ayırıyorsa (mümeyyiz) aklı eksiktir; velinin izni ehliyetine işarettir.[^1] Ayırmanın ölçüsü, satmanın malı elden çıkardığını, almanın ele geçirdiğini bilmektir.[^2]
+k: Köle kendi başına ehildir; efendisinin hakkı için kısıtlanır, izin verilince bu hak düşürülmüş olur.[^1] Hiç ayılmayan delinin tasarrufu velinin izniyle de olmaz. Bazen ayılanın, ayıkken yaptığı tasarruf câizdir.[^3]
+k: “Bunlardan biri” sözü çocuk ile köleyi, bir açıklamaya göre bir de bazen ayılan deliyi içine alır. Akit, zarar ihtimalinden dolayı askıda kurulur; yetkili onaylayınca geçerli olur.[^4] Şaka ile yapılan satış, veli onaylasa da sahih olmaz. Aşırı aldanma (gabn-i fâhiş) bulunan satışı da veli onaylayamaz.[^3]
+hd: tirmidhi | رُفِعَ الْقَلَمُ عَنْ ثَلَاثَةٍ عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ وَعَنِ الصَّبِيِّ حَتَّى يَشِبَّ وَعَنِ الْمَعْتُوهِ حَتَّى يَعْقِلَ | “Üç kimseden sorumluluk kaldırılmıştır: uyanıncaya kadar uyuyandan, büyüyünceye kadar çocuktan, aklı başına gelinceye kadar aklı bozuk olandan.”
+ky: لب 2/66 | lugat ve ıstılah mânâsı; iki çocuk; kölenin durumu
+ky: جو 1/239 | ayırmanın ölçüsü
+ky: جو 1/240 | ayılan deli; şaka ve aşırı aldanma
+ky: لب 2/67 | “bunlar”ın kapsamı; aktin askıda oluşu
+bs: Söz ile fiilin farkı
+p: وَهَذِهِ الْمَعَانِي الثَّلَاثَةُ تُوجِبُ الْحَجْرَ فِي الْأَقْوَالِ دُونَ الْأَفْعَالِ. فَالصَّبِيُّ وَالْمَجْنُونُ لَا تَصِحُّ عُقُودُهُمَا وَلَا إِقْرَارُهُمَا، وَلَا يَقَعُ طَلَاقُهُمَا وَلَا عَتَاقُهُمَا. وَإِنْ أَتْلَفَا شَيْئًا لَزِمَهُمَا ضَمَانُهُ.
+t: Bu üç sebep, fiillerde değil sözlerde kısıtlamayı gerektirir. Çocuk ile delinin akitleri ve ikrarları sahih olmaz, boşamaları ve azatları da geçerli olmaz. Bir şeyi telef ederlerse tazmin etmeleri gerekir.
+k: Fiil gözle görülür ve var olmuştur, geri çevrilemez. Söz ise dinin ona değer vermesiyle hüküm doğurur, bunun da şartı kasıttır. Şüpheyle düşen had ve kısas gibi hükümlerde ise kastın yokluğu çocuk ile deli için şüphe sayılır.[^1]
+k: Telef etmekte kasıt aranmaz; uykuda bir malın üstüne dönüp onu bozan da tazmin eder.[^1]
+k: Azat yalnız zarardır. Boşamada çocuk faydayı bilemez, velisi de onun adına bilemez; bu yüzden velinin onayı bunları geçerli kılmaz.[^2] Hibe kabul etmek gibi yalnız faydalı olan sözleri ise sahihtir.[^3]
+hd: tirmidhi | كُلُّ طَلَاقٍ جَائِزٌ إِلَّا طَلَاقَ الْمَعْتُوهِ الْمَغْلُوبِ عَلَى عَقْلِهِ | “Aklı örtülmüş bunağınki dışında her boşama geçerlidir.” Tirmizî hadisin yalnız Atâ b. Aclân yoluyla merfû olarak bilindiğini söyler. el-Hidâye’deki lafızda çocuk da anılır.
+ky: لب 2/67 | söz ve fiilin farkı; telefte kasıt
+ky: هن 3/277 | boşama ve azadın onaya bağlı olmaması
+ky: جو 1/240 | yalnız faydalı olan sözler
+bs: Kölenin sözleri
+p: وَأَمَّا الْعَبْدُ فَأَقْوَالُهُ نَافِذَةٌ فِي حَقِّ نَفْسِهِ، غَيْرُ نَافِذَةٍ فِي حَقِّ مَوْلَاهُ. فَإِنْ أَقَرَّ بِمَالٍ لَزِمَهُ بَعْدَ الْحُرِّيَّةِ وَلَمْ يَلْزَمْهُ فِي الْحَالِ. وَإِنْ أَقَرَّ بِحَدٍّ أَوْ قِصَاصٍ لَزِمَهُ فِي الْحَالِ. وَيَنْفُذُ طَلَاقُهُ.
+t: Kölenin sözleri kendi hakkında geçerlidir, efendisi hakkında geçerli değildir. Bir mal ikrar ederse hürriyetten sonra öder, hemen ödemesi gerekmez. Had veya kısas ikrar ederse hemen gerekir. Boşaması geçerlidir.
+k: Kölenin ehliyeti vardır. Mal ikrarı hemen geçerli olsaydı borç onun şahsına veya kazancına bağlanırdı, bu da efendinin malını telef etmek olurdu. Hürriyetle engel kalkar.[^1][^2]
+k: Can bakımından hürlük aslı üzere bırakılmıştır; bu yüzden efendisi onun aleyhine had ve kısas ikrar edemez, kendisi edebilir. Boşamada efendinin mülkü ve menfaati eksilmez.[^2]
+tb: Kısıtlının tasarrufları
+| Tasarruf | Mümeyyiz çocuk | Hiç ayılmayan deli | Köle |
+| Alışveriş | Velinin onayına bağlı | Sahih değil | Efendinin onayına bağlı |
+| Mal ikrarı | Sahih değil | Sahih değil | Hürriyetten sonra öder |
+| Boşama | Geçerli değil | Geçerli değil | Geçerli |
+| Telef etme | Tazmin edilir | Tazmin edilir | Fiilden sorumludur |
+ky: لب 2/67 | sözünün efendi hakkında geçmemesi
+ky: لب 2/68 | hürriyetten sonra ödeme; can ve boşama
+oz: Kısıtlamanın sebepleri çocukluk, kölelik ve deliliktir.
+oz: Mümeyyiz çocuğun alışverişi velinin onayına bağlıdır; ayırt edemeyen çocuğun ve ayılmayan delinin alışverişi olmaz.
+oz: Kısıtlama sözlerdedir; telef edilen mal her hâlde tazmin edilir.
+oz: Çocuğun ve delinin boşaması geçerli değildir.
+oz: Kölenin mal ikrarı hürriyetten sonra, had ve kısas ikrarı hemen hüküm doğurur.
+al: On yaşındaki, alışverişi bilen çocuk bisikletini gerçek değerine satar. Satış geçerli midir? | Velisinin onayına bağlıdır; faydalıysa onaylayabilir.
+al: Beş yaşında, satışın ne olduğunu bilmeyen çocuk telefonunu satar; babası onaylar. Hüküm nedir? | Sahih olmaz. Onay, alışverişi anlayan çocuk içindir.
+al: Çocuk komşunun camını kırar. Babası “Çocuktur, sorumlu değildir” diyebilir mi? | Günahı yoktur; fakat zarar çocuğun malından ödenir.
+s: Kısıtlama niçin fiillerde değildir? | Fiil var olmuştur, geri çevrilemez | Fiil önemsizdir | Fiilin şahidi olmaz | Fiil velinindir || Söz ise kasıtla ve dinin değer vermesiyle hüküm doğurur.
+s: Velinin onayı aşağıdakilerden hangisini geçerli kılmaz? | Çocuğun boşamasını | Çocuğun kârlı satışını | Çocuğun satın almasını | Çocuğun değeriyle satışını || Boşama ve azat onaya bağlanmaz.
+s: Kölenin mal ikrarı ne zaman yerine getirilir? | Hür olduktan sonra | Hemen | Hiçbir zaman | Efendisi ölünce || Efendinin malı korunur.
+s: Ayırt etmenin ölçüsü nedir? | Satmanın elden çıkardığını, almanın kazandırdığını bilmek | On beş yaşında olmak | Okuma bilmek | Kâr edebilmek || el-Cevhere’nin verdiği ölçü budur.
+
+## الْحَجْرُ عَلَى السَّفِيهِ | Malını saçıp savuranın kısıtlanması
+g: Sefih, aklı yerinde olduğu hâlde malını boşa harcayan kimsedir. Kısıtlanıp kısıtlanamayacağında imamlar ayrılmıştır; bir yanda insanın ehliyeti, öbür yanda malının korunması gözetilir.
+bs: Ebû Hanîfe’nin görüşü
+p: وَقَالَ أَبُو حَنِيفَةَ: لَا يُحْجَرُ عَلَى السَّفِيهِ إِذَا كَانَ بَالِغًا عَاقِلًا حُرًّا، وَتَصَرُّفُهُ فِي مَالِهِ جَائِزٌ، وَإِنْ كَانَ مُبَذِّرًا مُفْسِدًا يُتْلِفُ مَالَهُ فِيمَا لَا غَرَضَ لَهُ فِيهِ وَلَا مَصْلَحَةَ، إِلَّا أَنَّهُ قَالَ: إِذَا بَلَغَ الْغُلَامُ غَيْرَ رَشِيدٍ لَمْ يُسَلَّمْ إِلَيْهِ مَالُهُ حَتَّى يَبْلُغَ خَمْسًا وَعِشْرِينَ سَنَةً. فَإِنْ تَصَرَّفَ فِيهِ قَبْلَ ذَلِكَ نَفَذَ تَصَرُّفُهُ. فَإِذَا بَلَغَ خَمْسًا وَعِشْرِينَ سَنَةً سُلِّمَ إِلَيْهِ مَالُهُ، وَإِنْ لَمْ يُؤْنَسْ مِنْهُ الرُّشْدُ.
+t: Ebû Hanîfe şöyle demiştir: Sefih, bâliğ, akıllı ve hür olduğunda kısıtlanmaz. Malını hiçbir amacı ve faydası olmayan yerde telef eden bir savurgan ve bozguncu da olsa, malındaki tasarrufu câizdir. Ancak Ebû Hanîfe, çocuk reşit olmadan bâliğ olursa yirmi beş yaşına varıncaya kadar malının ona verilmeyeceğini söylemiştir. Bundan önce malında tasarruf ederse tasarrufu geçerlidir. Yirmi beş yaşına varınca, reşit olduğu görülmese de malı kendisine verilir.
+k: **Sefih**, aklı hafif olan, malını amaçsız ve faydasız telef eden kimsedir.[^1] Hayra mı şerre mi saçtığı fark etmez.[^2] **Reşit**, malını düzgün idare edendir.[^1]
+k: **Sebebi.** Yetkisini almak insanlığını yok saymaktır; bu, savurganlıktan daha ağır bir zarardır. Büyük zarar küçük zararı gidermek için yüklenilmez. Umumî bir zarar varsa kısıtlanır: bilgisiz hekim, hile öğreten müftü (müftî-i mâcin) ve malı olmadan deve kiraya veren kimse gibi.[^1][^2]
+k: Malın yirmi beş yaşına kadar verilmemesi, çocukluğun izi sürdüğü için bir terbiyedir. Bu yaştan sonra çoğunlukla terbiye fayda vermez; insan bu yaşta dede bile olabilir.[^3] Bâliğ olduğu ilk zamanda malın verilmemesinde ittifak vardır; ihtilaf yirmi beşten sonrasındadır.[^1]
+or: 4:6 | فان ءانستم منهم رشدا فادفعوا اليهم اموالهم | “Onlarda bir olgunluk görürseniz mallarını kendilerine verin.” Malın teslimi rüşde bağlanmıştır; bu yaştan sonrası için iki taraf âyeti ayrı anlamıştır.
+ky: لب 2/68 | sefih ve reşit; Ebû Hanîfe’nin delili; kısıtlananlar; ittifak edilen kısım
+ky: جو 1/242 | hayra saçmanın hükmü; deve kiralayanın açıklaması
+ky: لب 2/69 | yirmi beş yaşın sebebi
+bs: Ebû Yûsuf ve Muhammed’in görüşü
+p: وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: يُحْجَرُ عَلَى السَّفِيهِ، وَيُمْنَعُ مِنَ التَّصَرُّفِ فِي مَالِهِ. فَإِنْ بَاعَ لَمْ يَنْفُذْ بَيْعُهُ، فَإِنْ كَانَ فِيهِ مَصْلَحَةٌ أَجَازَهُ الْحَاكِمُ. وَإِنْ أَعْتَقَ عَبْدًا نَفَذَ عِتْقُهُ، وَكَانَ عَلَى الْعَبْدِ أَنْ يَسْعَى فِي قِيمَتِهِ. وَإِنْ تَزَوَّجَ امْرَأَةً جَازَ نِكَاحُهُ، فَإِنْ سَمَّى لَهَا مَهْرًا جَازَ مِنْهُ مِقْدَارُ مَهْرِ مِثْلِهَا وَبَطَلَ الْفَضْلُ. وَقَالَا فِيمَنْ بَلَغَ غَيْرَ رَشِيدٍ: لَا يُدْفَعُ إِلَيْهِ مَالُهُ أَبَدًا حَتَّى يُؤْنَسَ مِنْهُ الرُّشْدُ، وَلَا يَجُوزُ تَصَرُّفُهُ فِيهِ.
+t: Ebû Yûsuf ve Muhammed şöyle demiştir: Sefih kısıtlanır ve malında tasarruftan alıkonur. Satarsa satışı geçerli olmaz; onda fayda varsa hâkim onaylar. Köle azat ederse azadı geçerlidir, kölenin değeri için çalışması gerekir. Bir kadınla evlenirse nikâhı câizdir; ona mehir belirlerse, bunun mehr-i misli kadarı câiz, fazlası bâtıl olur. İkisi, reşit olmadan bâliğ olan hakkında, reşit olduğu görülünceye kadar malının ona asla verilmeyeceğini, malında tasarrufunun da câiz olmadığını söylemiştir.
+k: **Sebebi.** Çocukta savurma ihtimali, sefihte savurmanın kendisi vardır; çocuk kısıtlanınca bu daha çok kısıtlanır. Malı eline vermemek yetmez, eline verilmeyeni diliyle telef eder.[^1] Malı alıkoymanın sebebi sefihliktir, sebep sürdükçe hüküm sürer.[^2]
+k: **Kaide.** Şakanın geçersiz kıldığı tasarrufu kısıtlama da geçersiz kılar. Azat ve nikâhta şaka etkili olmadığı için bunlar kısıtlıdan da geçerlidir.[^2] Azat geri çevrilemediği için mal, kölenin değerini ödemesiyle korunur. Mehrin mehr-i misil kadarı nikâhın zaruretidir, fazlasında zaruret yoktur.[^2]
+kd: **İki imamın ayrıldığı nokta.** Ebû Yûsuf’a göre sefih ancak hâkimin kararıyla kısıtlanır, yine kararla çözülür. Muhammed’e göre sefihlik kendiliğinden kısıtlar, karar beklenmez.[^3][^4]
+kd: **Fetvaya esas görüş.** el-Mahbûbî, Sadrüşşerîa, Nesefî ve başkaları Ebû Hanîfe’nin sözüne dayanmıştır. Kādîhan ise “Fetva ikisinin sözüyledir” der. et-Tashîh bunun açık bir tercih olduğunu ve metinlere almakla yapılan dolaylı tercihten kuvvetli bulunduğunu söyler.[^5] el-Lübâb da itimat edilenin bu olduğunu nakleder.[^1]
+ky: لب 2/69 | iki imamın delili; fetva
+ky: لب 2/70 | alıkoymanın sebebi; kaide; azat ve mehir
+ky: جو 1/242 | kararın gerekip gerekmediği
+ky: تص 243 | iki imamın ayrılığı, neşredenin notunda
+ky: تص 242 | tercih
+bs: Sefihin malından ödenenler
+p: وَتُخْرَجُ الزَّكَاةُ مِنْ مَالِ السَّفِيهِ، وَيُنْفَقُ مِنْهُ عَلَى أَوْلَادِهِ وَزَوْجَتِهِ وَمَنْ تَجِبُ نَفَقَتُهُ عَلَيْهِ مِنْ ذَوِي أَرْحَامِهِ. فَإِنْ أَرَادَ حَجَّةَ الْإِسْلَامِ لَمْ يُمْنَعْ مِنْهَا، وَلَا يُسَلِّمُ الْقَاضِي النَّفَقَةَ إِلَيْهِ، وَيُسَلِّمُهَا إِلَى ثِقَةٍ مِنَ الْحَاجِّ يُنْفِقُهَا عَلَيْهِ فِي طَرِيقِ الْحَجِّ. فَإِنْ مَرِضَ وَأَوْصَى بِوَصَايَا فِي الْقُرَبِ وَأَبْوَابِ الْخَيْرِ جَازَ ذَلِكَ فِي ثُلُثِ مَالِهِ.
+t: Sefihin malından zekât çıkarılır; çocuklarının, karısının ve akrabasından nafakası ona vâcip olanların nafakası verilir. Farz haccını yapmak isterse ondan alıkonmaz. Hâkim nafakayı kendisine vermez, onu hac yolunda ona harcayacak güvenilir bir hacıya verir. Hastalanır ve sevap işlerine, hayır yollarına vasiyette bulunursa, bu malının üçte birinde câizdir.
+k: Zekâtı Allah vâcip kılmıştır, sefihlik onu düşürmez. Hâkim zekât miktarını ona verir, çünkü zekât ibadettir ve onun niyeti gerekir. Başka yere harcamasın diye yanına güvenilir birini katar.[^1] Nafaka ibadet olmadığı için bu güvenilir kişiye verilir.[^2]
+k: Çoluk çocuğun nafakası onun ihtiyacıdır, akrabanınki onların hakkıdır; sefihlik kul haklarını kaldırmaz.[^1] Bir kere umre yapmak isterse istihsanen alıkonmaz, çünkü vâcip olup olmadığında ihtilaf vardır. Farzdan fazla olan hac için ise izin verilmez.[^2]
+k: Kısıtlama hayattayken onu gözetmek içindi; ölümünden sonra onun yararı vasiyetinin yerine getirilmesindedir.[^3]
+tb: Bâliğ, akıllı fakat savurgan olan kimse
+| Mesele | Ebû Hanîfe | Ebû Yûsuf | Muhammed |
+| Kısıtlanır mı? | Hayır | Hâkim kararıyla | Kendiliğinden |
+| Satışı | Geçerli | Karardan sonra onaya bağlı | Onaya bağlı |
+| Malı ne zaman verilir? | Reşit olunca, en geç yirmi beşinde | Reşit olunca | Reşit olunca |
+| Azadı ve nikâhı | Geçerli | Geçerli | Geçerli |
+ky: لب 2/70 | zekât; nafaka
+ky: هن 3/280 | nafakanın kime verileceği; umre
+ky: لب 2/71 | vasiyetin sebebi
+oz: Ebû Hanîfe’ye göre bâliğ, akıllı, hür kimse savurganlıktan dolayı kısıtlanmaz.
+oz: Ebû Yûsuf ve Muhammed’e göre kısıtlanır; Kādîhan’a göre fetva bu görüşledir.
+oz: Reşit olmadan bâliğ olana malı, Ebû Hanîfe’ye göre en geç yirmi beş yaşında, iki imama göre reşit olunca verilir.
+oz: Kısıtlanan sefihin azadı ve nikâhı geçerlidir, mehrin mehr-i misilden fazlası bâtıldır.
+oz: Sefihin zekâtı, nafaka borçları ve farz haccı malından karşılanır.
+al: Otuz yaşında, akıllı fakat mirasını saçıp savuran biri evini satar. Satışı geçerli midir? | Ebû Hanîfe’ye göre geçerlidir. Ebû Yûsuf’a göre hâkim kısıtlamışsa onaya bağlıdır; Muhammed’e göre karar olmasa da onaya bağlıdır.
+al: Kısıtlanan genç hacca gitmek ister. Para eline verilir mi? | Farz hacsa engellenmez; para, yolda ona harcayacak güvenilir bir hacıya verilir.
+al: Kısıtlı kimse mehr-i misli yüz olan kadına üç yüz mehir belirler. Ne kadarı gerekir? | Yüz. Fazlası iki imama göre bâtıldır.
+s: Ebû Hanîfe sefihi niçin kısıtlamaz? | Ehliyetini yok saymak daha büyük zarardır | Malı azdır | Şahit gerekir | Velisi yoktur || Büyük zarar küçüğünü gidermek için yüklenilmez.
+s: Sefihin kısıtlanması için hâkim kararını şart koşan kimdir? | Ebû Yûsuf | Muhammed | Ebû Hanîfe | Züfer || Muhammed’e göre kendiliğinden kısıtlanır.
+s: Kısıtlının azadı neden geçerlidir? | Şaka da azadı geçersiz kılmadığı için | Köle değersiz olduğu için | Hâkim emrettiği için | Zekât sayıldığı için || Kaide şakaya kıyastır.
+s: Zekât neden sefihin eline verilir? | İbadettir, niyeti gerekir | Malı çoktur | Hâkim istemez | Fakir odur || Yanına güvenilir biri katılır.
+
+## الْبُلُوغُ | Bulûğ
+g: Bulûğ, çocukluk kısıtlamasının bittiği ve dinî sorumluluğun başladığı zamandır. Alâmetle, alâmet yoksa yaşla bilinir.
+bs: Alâmet ve yaş
+p: وَبُلُوغُ الْغُلَامِ بِالِاحْتِلَامِ وَالْإِحْبَالِ وَالْإِنْزَالِ إِذَا وَطِئَ. فَإِنْ لَمْ يُوجَدْ ذَلِكَ فَحَتَّى يَتِمَّ لَهُ ثَمَانِيَ عَشْرَةَ سَنَةً عِنْدَ أَبِي حَنِيفَةَ. وَبُلُوغُ الْجَارِيَةِ بِالْحَيْضِ وَالِاحْتِلَامِ وَالْحَبَلِ. فَإِنْ لَمْ يُوجَدْ ذَلِكَ فَحَتَّى يَتِمَّ لَهَا سَبْعَ عَشْرَةَ سَنَةً. وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: إِذَا تَمَّ لِلْغُلَامِ وَالْجَارِيَةِ خَمْسَ عَشْرَةَ سَنَةً فَقَدْ بَلَغَا.
+t: Erkek çocuk ihtilâm olmakla, [kadını] gebe bırakmakla ve cinsî münasebette inzâl ile bâliğ olur. Bunlar bulunmazsa Ebû Hanîfe’ye göre on sekiz yaşını tamamlayınca bâliğ olur. Kız çocuk hayız görmekle, ihtilâm olmakla ve gebe kalmakla bâliğ olur. Bunlar bulunmazsa on yedi yaşını tamamlayınca bâliğ olur. Ebû Yûsuf ve Muhammed, erkek ve kız çocuk on beş yaşını tamamlayınca bâliğ olmuştur, demiştir.
+k: Asıl alâmet meninin gelmesidir; gebelik buna delildir. İhtilâm, uykuda olup ıslaklık görülünce sayılır.[^1] Kızda da asıl olan inzâl ile hayızdır; metin inzâli kızda az bilindiği için ayrıca söylememiştir.[^1]
+k: Ebû Hanîfe’nin on sekiz yaşı, yetim malıyla ilgili âyetteki “güçlü çağına erinceye kadar” sözünün İbn Abbas’tan nakledilen en az karşılığıdır. Kızlar daha erken büyüdüğü için bir yıl düşülmüştür.[^2] Ebû Yûsuf ve Muhammed’in delili âdettir: bulûğ çoğunlukla on beşten sonraya kalmaz.[^1]
+kd: **Fetvaya esas görüş on beş yaştır.** Burhânü’l-eimme, Nesefî ve Sadrüşşerîa fetvanın bununla verildiğini söyler; el-Ba‘lebekkî bunun Ebû Hanîfe’den de rivayet edildiğini ekler.[^3][^4] Tüylenmeye itibar edilmez; Ebû Yûsuf’tan bir rivayette sert kasık tüyü bulûğ sayılmıştır.[^5]
+or: 6:152 | حتي يبلغ اشده | Yetimin malına “güçlü çağına erişinceye kadar” ancak en güzel şekilde yaklaşılması emredilir.
+hd: bukhari | ثُمَّ عَرَضَنِي يَوْمَ الْخَنْدَقِ وَأَنَا ابْنُ خَمْسَ عَشْرَةَ فَأَجَازَنِي | İbn Ömer on dört yaşında Uhud savaşına kabul edilmemiş, on beş yaşında Hendek’e kabul edilmiştir. Hadisi işiten Ömer b. Abdülazîz bunun küçük ile büyük arasındaki sınır olduğunu söylemiştir.
+ky: لب 2/71 | alâmetlerin aslı; iki imamın delili
+ky: جو 1/244 | on sekiz ve on yedi yaşın sebebi
+ky: تص 243 | fetva
+ky: تص 244 | Ebû Hanîfe’den rivayet ve fetva
+ky: جو 1/245 | tüylenme
+bs: “Bâliğ oldum” diyenin sözü
+p: وَإِذَا رَاهَقَ الْغُلَامُ وَالْجَارِيَةُ، وَأَشْكَلَ أَمْرُهُمَا فِي الْبُلُوغِ، وَقَالَا: قَدْ بَلَغْنَا، فَالْقَوْلُ قَوْلُهُمَا، وَأَحْكَامُهُمَا أَحْكَامُ الْبَالِغِينَ.
+t: Erkek veya kız çocuk bulûğa yaklaşır (mürâhik), bâliğ olup olmadıkları belli olmaz ve “Bâliğ olduk” derlerse, söz onların sözüdür; hükümleri bâliğlerin hükümleridir.
+k: Bulûğ ancak onların bildirmesiyle bilinir. Görünen hâl onları yalanlamıyorsa, hayızda kadının sözü kabul edildiği gibi, sözleri kabul edilir.[^1]
+k: Sözüne inanılacak en küçük yaş, erkekte on iki, kızda dokuzdur. Başka yaşlar da söylenmiştir; el-Mevsılî seçilen görüşün bu olduğunu belirtir.[^1][^2]
+tb: Alâmet görülmezse bulûğ yaşı
+| Çocuk | Ebû Hanîfe | Ebû Yûsuf ve Muhammed | Sözüne inanılan en küçük yaş |
+| Erkek | On sekiz | On beş | On iki |
+| Kız | On yedi | On beş | Dokuz |
+ky: لب 2/72 | sözlerinin kabulü; en küçük yaş
+ky: تص 244 | en küçük yaşta tercih
+oz: Erkekte ihtilâm, inzâl ve gebe bırakma; kızda hayız, ihtilâm ve gebelik bulûğ alâmetidir.
+oz: Alâmet yoksa Ebû Hanîfe’ye göre erkek on sekiz, kız on yedi yaşını tamamlayınca bâliğ olur.
+oz: Ebû Yûsuf ve Muhammed’e göre ikisi de on beş yaşını tamamlayınca bâliğdir; fetva bununla verilmiştir.
+oz: Bulûğa yaklaşmış çocuğun “Bâliğ oldum” sözü, görünen hâl yalanlamıyorsa kabul edilir.
+al: On altı yaşındaki erkek çocukta hiçbir alâmet görülmemiştir. Namaz ona farz mıdır? | Fetvaya esas olan görüşe göre bâliğdir, farzdır. Ebû Hanîfe’ye göre on sekizini tamamlamamıştır.
+al: On yaşındaki erkek çocuk “Bâliğ oldum” diyerek malını ister. Kabul edilir mi? | Edilmez. Erkekte sözüne inanılacak en küçük yaş on ikidir.
+al: On üç yaşındaki kız hayız görür. Bulûğu için on beş yaşı beklenir mi? | Beklenmez; alâmet bulununca yaşa bakılmaz.
+s: Bulûğda yaşa ne zaman bakılır? | Alâmet görülmeyince | Her zaman | Yalnız kızlarda | Veli isteyince || Asıl olan alâmettir.
+s: Fetvaya esas olan bulûğ yaşı kaçtır? | On beş | On iki | On yedi | On sekiz || Alâmet bulunmadığında böyledir.
+s: Bulûğda asıl alâmet nedir? | İnzâl | Boy uzaması | Tüylenme | Ses kalınlaşması || Gebelik ona delildir.
+s: Mürâhikin sözü niçin kabul edilir? | Bulûğ ancak ondan öğrenilir | Çocuk yalan söylemez | Şahit gerekmez | Velisi izin verir || Hayızda kadının sözü de böyledir.
+
+## الْحَجْرُ بِسَبَبِ الدَّيْنِ | Borç yüzünden kısıtlama
+g: Borçları malını aşan kimseye müflis denir. Alacaklılar onun kısıtlanmasını ve malının satılmasını isteyebilir. İmamların ayrılığı sefih meselesindekine benzer: ehliyet mi, alacaklının hakkı mı öne alınacaktır?
+bs: Ebû Hanîfe’nin görüşü
+p: وَقَالَ أَبُو حَنِيفَةَ: لَا أَحْجُرُ فِي الدَّيْنِ. وَإِذَا وَجَبَتِ الدُّيُونُ عَلَى رَجُلٍ، وَطَلَبَ غُرَمَاؤُهُ حَبْسَهُ وَالْحَجْرَ عَلَيْهِ، لَمْ أَحْجُرْ عَلَيْهِ. وَإِنْ كَانَ لَهُ مَالٌ لَمْ يَتَصَرَّفْ فِيهِ الْحَاكِمُ، وَلَكِنْ يَحْبِسُهُ أَبَدًا حَتَّى يَبِيعَهُ فِي دَيْنِهِ. فَإِنْ كَانَ لَهُ دَرَاهِمُ وَدَيْنُهُ دَرَاهِمُ قَضَاهَا الْقَاضِي بِغَيْرِ أَمْرِهِ. وَإِنْ كَانَ دَيْنُهُ دَرَاهِمَ وَلَهُ دَنَانِيرُ بَاعَهَا الْقَاضِي فِي دَيْنِهِ.
+t: Ebû Hanîfe “Borç yüzünden kısıtlamam” demiştir. Bir kimsenin üzerinde borçlar sâbit olur, alacaklıları hapsedilmesini ve kısıtlanmasını isterlerse “Onu kısıtlamam” [der]. Malı varsa hâkim onda tasarruf etmez; borcu için onu kendisi satıncaya kadar sürekli hapseder. Dirhemleri varsa ve borcu da dirhemse, hâkim emri olmadan onlarla borcu öder. Borcu dirhem olup dinarları varsa, hâkim borcu için onları satar.
+k: Kısıtlamak ehliyetini yok saymaktır; tek alacaklının özel zararını gidermek için bu yapılmaz. Malını izinsiz satmak da bir kısıtlamadır, ayrıca rızaya dayanmayan ticarettir ki âyet onu yasaklar.[^1]
+k: Hapis, ödemeyi geciktirmenin zulüm olmasındandır; hak sahibine hakkı ulaşsın diye yapılır.[^1] Bu hüküm borçlu hayattayken geçerlidir; ölünce hâkim, sâbit borçlar için taşınır taşınmaz mallarını satar.[^2]
+k: Alacaklı, kendi hakkının cinsini bulunca rızasız alabilir; hâkim onu öncelikle verebilir. Bunda ittifak vardır.[^1][^3] Dirhem ile dinar, para oluşta tek cins sayıldığı için birbirine çevrilir. Bu Ebû Hanîfe’ye göre istihsandır; kıyasa göre, eşyada olduğu gibi, satılmazdı.[^4][^3]
+or: 4:29 | تجرة عن تراض منكم | “Mallarınızı aranızda bâtıl yolla yemeyin; karşılıklı rızanızla yapılan ticaret bunun dışındadır.”
+hd: abudawud | لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوبَتَهُ | “Ödeme gücü olanın geciktirmesi, kınanmasını ve cezalandırılmasını helâl kılar.” İbnü’l-Mübârek cezayı hapis diye açıklamıştır.
+ky: لب 2/72 | kısıtlamamanın sebebi; hapsin sebebi; kendi cinsinden almak
+ky: جو 1/245 | ölen borçlu
+ky: هن 3/282 | ittifak ve istihsan
+ky: لب 2/73 | dirhem ile dinarın bir sayılması
+bs: Ebû Yûsuf ve Muhammed’in görüşü
+p: وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: إِذَا طَلَبَ غُرَمَاءُ الْمُفْلِسِ الْحَجْرَ عَلَيْهِ حَجَرَ الْقَاضِي عَلَيْهِ، وَمَنَعَهُ مِنَ الْبَيْعِ وَالتَّصَرُّفِ وَالْإِقْرَارِ حَتَّى لَا يُضِرَّ بِالْغُرَمَاءِ، وَبَاعَ مَالَهُ إِنِ امْتَنَعَ مِنْ بَيْعِهِ، وَقَسَمَهُ بَيْنَ غُرَمَائِهِ بِالْحِصَصِ. فَإِنْ أَقَرَّ فِي حَالِ الْحَجْرِ بِإِقْرَارٍ لَزِمَهُ ذَلِكَ بَعْدَ قَضَاءِ الدُّيُونِ. وَيُنْفَقُ عَلَى الْمُفْلِسِ مِنْ مَالِهِ، وَعَلَى زَوْجَتِهِ وَأَوْلَادِهِ الصِّغَارِ وَذَوِي أَرْحَامِهِ.
+t: Ebû Yûsuf ve Muhammed şöyle demiştir: Müflisin alacaklıları kısıtlanmasını isterse hâkim onu kısıtlar; alacaklılara zarar vermesin diye satıştan, tasarruftan ve ikrardan alıkoyar. Malını satmaktan kaçınırsa hâkim satar ve alacaklıları arasında hisselerine göre böler. Kısıtlıyken bir ikrarda bulunursa, borçlar ödendikten sonra onu yerine getirmesi gerekir. Müflise, karısına, küçük çocuklarına ve akrabasına onun malından nafaka verilir.
+k: Alıkonan satış, değerinden aşağı olandır; değeriyle satabilir.[^1][^2] Satmak zaten onun borcudur; kaçınınca hâkim yerine geçer.[^3]
+k: Önce para, sonra eşya, sonra taşınmaz satılır; kolay olandan başlanır, böylece borç çabuk ödenir. Kendisine bir takım elbise bırakılır; yıkayınca giyecek bulsun diye iki takım diyen de vardır.[^1]
+k: Kısıtlanınca mala ilk alacaklıların hakkı bağlanmıştır; yeni ikrarıyla bu hakkı düşüremez. Sonradan kazandığı malda ise ikrarı geçerlidir. Aslî ihtiyacı alacaklıların hakkından önce gelir.[^1] Kısıtlıyken bir malı telef ederse durum ayrıdır; fiil gözle görülür, geri çevrilemez.[^4]
+kd: **Fetvaya esas görüş.** et-Tashîh’in anlattığına göre delil kitapları Ebû Hanîfe’nin delillerini tercih etmiştir. el-İhtiyâr’da ise eşya ve taşınmazı hâkimin satacağı, fetvanın Ebû Yûsuf ile Muhammed’in bu sözüyle verildiği yazılıdır.[^5]
+tb: Malı olduğu hâlde ödemeyen borçlu
+| Mesele | Ebû Hanîfe | Ebû Yûsuf ve Muhammed |
+| Kısıtlanır mı? | Hayır | Alacaklılar isterse evet |
+| Parası varsa | Hâkim ondan öder | Hâkim ondan öder |
+| Eşyası ve evi | Kendisi satıncaya kadar hapsedilir | Hâkim satar |
+| Yeni ikrarı | Geçerli | Borçlardan sonra ödenir |
+ky: لب 2/73 | alıkonan satış; satış sırası; ikrar; nafaka
+ky: جو 1/245 | değeriyle satmak
+ky: هن 3/282 | hâkimin yerine geçmesi
+ky: هن 3/283 | malı telef etmek
+ky: تص 244 | tercih ve fetva
+oz: Ebû Hanîfe’ye göre borçlu kısıtlanmaz; malını satıncaya kadar hapsedilir.
+oz: Borçlunun parası varsa hâkim borcu ondan öder, dinarı dirheme çevirir.
+oz: Ebû Yûsuf ve Muhammed’e göre alacaklılar isterse hâkim onu kısıtlar, malını satıp hisselere böler; fetva satış meselesinde bununla verilmiştir.
+oz: Kısıtlı müflisin yeni ikrarı eski borçlardan sonra ödenir.
+oz: Müflisin ve bakmakla yükümlü olduklarının nafakası borçtan önce gelir.
+al: Borçlunun iki dükkânı vardır, satmaya yanaşmaz. Ne yapılır? | Ebû Hanîfe’ye göre satıncaya kadar hapsedilir; Ebû Yûsuf ve Muhammed’e göre hâkim satar.
+al: Kısıtlanan müflis, bir dostuna da borcu olduğunu söyler. Dostu ötekilerle birlikte pay alır mı? | İki imama göre almaz; önce ilk alacaklılar ödenir. Sonradan kazanılan maldan alabilir.
+al: Borcu lira olanın yalnız dövizi vardır. Hâkim ne yapar? | Dirhem–dinar meselesine göre onu çevirip borcu öder.
+s: Müflisin malı satılırken neden paradan başlanır? | En kolayı odur, borç çabuk ödenir | En değerlisi odur | Alacaklı öyle ister | Taşınmaz satılamaz || Kolaydan zora gidilir.
+s: Ebû Hanîfe’ye göre malını satmayan borçluya ne yapılır? | Hapsedilir | Malı satılır | Kısıtlanır | Serbest bırakılır || Kısıtlamayı ehliyetin yok sayılması görür.
+s: Kısıtlıyken yaptığı ikrar iki imama göre ne zaman ödenir? | Önceki borçlardan sonra | Hemen | Hiçbir zaman | Hapisten sonra || Mala ilk alacaklıların hakkı bağlanmıştır.
+s: Ailesinin nafakası ile borç çatışırsa hangisi önce gelir? | Nafaka | Borç | Yarı yarıya | Hâkim kura çeker || Aslî ihtiyaç önce gelir.
+
+## حَبْسُ الْمُفْلِسِ وَمُلَازَمَتُهُ | Müflisin hapsi ve takibi
+g: Borçlu “Malım yok” dediğinde sözüne inanılıp inanılmayacağı borcun çeşidine göre değişir. Hapis ceza değil, gizlenen malı ortaya çıkarma yoludur; mal bulunmadığı anlaşılınca biter.
+bs: Hangi borçta hapsedilir?
+p: وَإِنْ لَمْ يُعْرَفْ لِلْمُفْلِسِ مَالٌ، وَطَلَبَ غُرَمَاؤُهُ حَبْسَهُ، وَهُوَ يَقُولُ: لَا مَالَ لِي، حَبَسَهُ الْحَاكِمُ فِي كُلِّ دَيْنٍ الْتَزَمَهُ بَدَلًا عَنْ مَالٍ حَصَلَ فِي يَدِهِ، كَثَمَنِ مَبِيعٍ وَبَدَلِ الْقَرْضِ، وَفِي كُلِّ دَيْنٍ الْتَزَمَهُ بِعَقْدٍ، كَالْمَهْرِ وَالْكَفَالَةِ. وَلَمْ يَحْبِسْهُ فِيمَا سِوَى ذَلِكَ، كَعِوَضِ الْمَغْصُوبِ وَأَرْشِ الْجِنَايَاتِ، إِلَّا أَنْ تَقُومَ الْبَيِّنَةُ أَنَّ لَهُ مَالًا.
+t: Müflisin bilinen bir malı yoksa, alacaklıları hapsedilmesini isterse ve kendisi “Malım yok” derse, hâkim onu eline geçen bir malın karşılığı olarak üstlendiği her borçta hapseder: satış parası ve ödünç bedeli gibi. Mehir ve kefâlet gibi akitle üstlendiği her borçta da hapseder. Gasbedilen malın karşılığı ve yaralamaların diyeti gibi bunların dışındaki borçlarda hapsetmez; ancak malı olduğuna dair delil (beyyine) getirilirse hapseder.
+k: Eline mal geçmiş olması varlıklı olduğunu gösterir. Mehir ve kefâlet gibi borcu kendi isteğiyle üstlenmesi de ödeyebileceğine işarettir. Bu hâllerde ödememesi zulüm sayılır.[^1]
+k: Öbür borçlarda aslolan darlıktır. Bunun aksi sâbit olmadıkça zulmü sâbit olmaz, zulmü sâbit olmayan hapsedilmez.[^1]
+kd: et-Tashîh bu ayrımın müteahhirlerce seçildiğini, el-Akta‘ın da buna sahih dediğini bildirir. Hassâf her borçta borçlunun sözüne inanılacağını söylemiştir.[^2][^3]
+hd: bukhari | مَطْلُ الْغَنِيِّ ظُلْمٌ | “Varlıklı kimsenin borcunu geciktirmesi zulümdür.” Hapsin dayanağı bu zulümdür; ödeyemeyen kimse bu hükmün dışındadır.
+ky: لب 2/74 | varlığa işaret eden borçlar; aslın darlık oluşu
+ky: تص 245 | müteahhirlerin seçimi; Hassâf
+ky: تص 246 | el-Akta‘ın sözü
+bs: Hapsin süresi ve sonrası
+p: وَإِذَا حَبَسَهُ الْقَاضِي شَهْرَيْنِ أَوْ ثَلَاثَةً سَأَلَ الْقَاضِي عَنْ حَالِهِ. فَإِنْ لَمْ يَنْكَشِفْ لَهُ مَالٌ خَلَّى سَبِيلَهُ، وَكَذَلِكَ إِذَا أَقَامَ الْبَيِّنَةَ أَنَّهُ لَا مَالَ لَهُ. وَلَا يَحُولُ بَيْنَهُ وَبَيْنَ غُرَمَائِهِ بَعْدَ خُرُوجِهِ مِنَ الْحَبْسِ، وَيُلَازِمُونَهُ وَلَا يَمْنَعُونَهُ مِنَ التَّصَرُّفِ وَالسَّفَرِ، وَيَأْخُذُونَ فَضْلَ كَسْبِهِ فَيُقْسَمُ بَيْنَهُمْ بِالْحِصَصِ. وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: إِذَا فَلَّسَهُ الْحَاكِمُ حَالَ بَيْنَهُ وَبَيْنَ غُرَمَائِهِ، إِلَّا أَنْ يُقِيمُوا الْبَيِّنَةَ أَنَّهُ قَدْ حَصَلَ لَهُ مَالٌ.
+t: Hâkim onu iki veya üç ay hapsedince durumunu sorar. Malı ortaya çıkmazsa salıverir. Malı bulunmadığına delil getirirse de böyledir. Hâkim, hapisten çıktıktan sonra onunla alacaklılarının arasına girmez. Alacaklılar onu takip eder (mülâzeme), fakat tasarruftan ve yolculuktan alıkoymaz. Kazancının fazlasını alırlar, bu aralarında hisselere göre bölünür. Ebû Yûsuf ve Muhammed, hâkim iflâsına hükmedince onunla alacaklıların arasına girer, ancak onun mal edindiğine delil getirirlerse girmez, demiştir.
+k: Süre bağlayıcı değildir. el-Hidâye, el-Muhît, el-Cevâhir ve el-İhtiyâr’da sahih olanın, süreyi hâkimin takdirine bırakmak olduğu yazılıdır; insanların hâli farklıdır.[^1][^2] Hâkim onu tanıyan komşularından sorar; malı olsaydı ortaya çıkardı kanaatine varınca salıverir, çünkü darda olana genişliğe kadar mühlet vermek vâciptir.[^1]
+k: Malsızlığa delil, hapisten sonra getirilirse kabul edilir. Hapisten önce getirilirse iki rivayet vardır; âlimlerin çoğu kabul edilmeyeceği görüşündedir.[^1]
+k: **Takip**, gizlenmesin diye borçlunun gittiği yere gitmektir. Evine girince içeri girilmez, kapıda beklenir.[^1] Alacaklının borçluyu bir yerde tutması ise hapistir, buna yetkisi yoktur.[^3] Borçlu kadınsa, yabancı erkekle yalnız kalmasın diye onu güvenilir bir kadın takip eder.[^4] Alınan kazanç, kendisinin ve ailesinin nafakasından artandır.[^3]
+kd: Ebû Yûsuf ve Muhammed’e göre iflâsa hüküm verilebilir, darlık sâbit olunca mühlet hak edilir. Ebû Hanîfe’ye göre böyle bir hüküm gerçekleşmez, çünkü mal gelip geçicidir; şahitlerin malsızlığı bilmesi görünüşe dayanır. Bu, borçluyu hapisten kurtarır, alacaklının takip hakkını düşürmez.[^5]
+or: 2:280 | وان كان ذو عسرة فنظرة الي ميسرة | “Borçlu darda ise genişliğe kadar beklemek gerekir.”
+hd: bukhari | إِنَّ لِصَاحِبِ الْحَقِّ مَقَالًا | “Hak sahibinin söz söyleme hakkı vardır.” Alacaklının istemesi ve takip etmesi buna dayandırılır.
+ky: لب 2/74 | sürenin takdiri; salıverme; delilin vakti; takip
+ky: تص 246 | sürede sahih görüş
+ky: جو 1/247 | takibin sınırı; kazancın fazlası
+ky: هن 3/284 | borçlu kadının takibi
+ky: لب 2/75 | iflâs hükmünde ihtilaf
+bs: Fâsık ve müflisin elindeki satılık mal
+p: وَلَا يُحْجَرُ عَلَى الْفَاسِقِ إِذَا كَانَ مُصْلِحًا لِمَالِهِ، وَالْفِسْقُ الْأَصْلِيُّ وَالطَّارِئُ سَوَاءٌ. وَمَنْ أَفْلَسَ وَعِنْدَهُ مَتَاعٌ لِرَجُلٍ بِعَيْنِهِ ابْتَاعَهُ مِنْهُ فَصَاحِبُ الْمَتَاعِ أُسْوَةُ الْغُرَمَاءِ فِيهِ.
+t: Malını düzgün idare ediyorsa fâsık kısıtlanmaz; asıldan olan fâsıklık ile sonradan ortaya çıkanı birdir. Bir kimse iflâs eder ve yanında bir adamdan satın aldığı belirli bir mal bulunursa, malın sahibi o malda öbür alacaklılarla eşittir.
+k: Kısıtlama israfı ve savurganlığı önlemek içindir; fâsık ise malını koruyordur.[^1] Asıldan olan, fâsık olarak bâliğ olanınkidir.[^1] Şâfiî’ye göre fâsık, vazgeçirmek ve cezalandırmak için kısıtlanır. Hanefîlere göre yetimlerle ilgili âyetteki “bir olgunluk” sözü onu da içine alır.[^2]
+k: **Müflisin elindeki mal.** Alıcı malı teslim almışsa satıcının hakkı onun zimmetindedir ve öbür alacaklılar gibidir. Teslim etmemişse mala en çok hakkı olan odur; parasını alıncaya kadar onu tutar.[^1]
+kd: Şâfiî’ye göre satıcı satışı bozup malını geri alabilir. Hanefîlere göre iflâs, akitte borçlanılmayan belirli bir malı vermekten âciz bırakır; borçlanılan ise zimmetteki paradır. Bu yüzden bozma hakkı doğmaz.[^3]
+hd: bukhari | مَنْ أَدْرَكَ مَالَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ أَوْ إِنْسَانٍ قَدْ أَفْلَسَ فَهُوَ أَحَقُّ بِهِ مِنْ غَيْرِهِ | “Malını, iflâs etmiş birinin yanında aynen bulan, ona başkasından daha çok hak sahibidir.” Satıcının malını geri alacağını söyleyenler bu hadise dayanır.
+tb: “Malım yok” diyen borçlu
+| Borcun çeşidi | Örnek | Hapsedilir mi? |
+| Eline geçen malın karşılığı | Satış parası, ödünç | Evet |
+| Akitle üstlenilen | Mehir, kefâlet | Evet |
+| Öbür borçlar | Gasp tazmini, yaralama diyeti | Malı olduğu delille sâbit olursa |
+ky: لب 2/75 | kısıtlamanın amacı; teslimden önce ve sonra
+ky: هن 3/281 | Şâfiî’nin görüşü ve âyet
+ky: هن 3/284 | satışı bozmak
+oz: Mal karşılığı veya akitle üstlenilen borçta “Malım yok” diyen hapsedilir.
+oz: Öbür borçlarda aslolan darlıktır; malı olduğu ispat edilmeden hapsedilmez.
+oz: Hapis süresi hâkimin takdirindedir; malı olmadığı anlaşılan salıverilir.
+oz: Ebû Hanîfe’ye göre alacaklılar hapisten çıkanı takip edebilir; Ebû Yûsuf ve Muhammed’e göre iflâsına hükmedilince edemez.
+oz: Teslim edilmiş malın satıcısı, müflisin öbür alacaklılarıyla eşittir.
+al: Trafikte birini yaralayıp diyet borçlanan kimse “Param yok” der. Hemen hapsedilir mi? | Hapsedilmez; malı olduğu delille gösterilirse hapsedilir.
+al: Buzdolabını veresiye alıp teslim alan kimse iflâs eder, dolap evindedir. Satıcı “Benimdir” diyerek alabilir mi? | Hanefîlere göre alamaz, öbür alacaklılarla payına razı olur. Teslim etmemiş olsaydı elinde tutardı.
+al: Hapisten çıkan borçluyu alacaklısı dükkânına kilitler. Buna hakkı var mıdır? | Yoktur. Takip edebilir, bir yerde tutamaz.
+s: Hangi borçta “Malım yok” sözüne ilk anda inanılır? | Gasp tazmini | Satış parası | Ödünç | Mehir || Bu borç, varlığa işaret etmez.
+s: Hapis süresi neye göre belirlenir? | Hâkimin kanaatine | Borcun miktarına | Alacaklının isteğine | Borçlunun yaşına || İki üç ay bağlayıcı bir ölçü değildir.
+s: Borçlu evine girince alacaklı ne yapar? | Kapıda bekler | İçeri girer | Kapıyı kilitler | Eşyasını alır || Takip, borçluyu evinde sıkıştırmak değildir.
+s: Fâsık niçin kısıtlanmaz? | Malını koruduğu için | Tövbe ettiği için | Bâliğ olduğu için | Şahitliği geçtiği için || Kısıtlama savurganlık içindir.
+
+## الْإِقْرَارُ بِالْمَجْهُولِ | İkrar ve miktarı belirsiz söz
+g: İkrar, kişinin kendi aleyhine verdiği haberdir. Miktarı belirsiz de olsa hüküm doğurur; sonra açıklaması istenir. Bu ünite belirsiz sözlerin en az hangi miktara yorumlandığını anlatır.
+bs: İkrarın hükmü
+p: إِذَا أَقَرَّ الْحُرُّ الْبَالِغُ الْعَاقِلُ بِحَقٍّ لَزِمَهُ إِقْرَارُهُ، مَجْهُولًا كَانَ مَا أَقَرَّ بِهِ أَوْ مَعْلُومًا، وَيُقَالُ لَهُ: بَيِّنِ الْمَجْهُولَ. فَإِنْ قَالَ: لِفُلَانٍ عَلَيَّ شَيْءٌ، لَزِمَهُ أَنْ يُبَيِّنَ مَا لَهُ قِيمَةٌ، وَالْقَوْلُ فِيهِ قَوْلُهُ مَعَ يَمِينِهِ إِنِ ادَّعَى الْمُقَرُّ لَهُ أَكْثَرَ مِنْ ذَلِكَ. وَإِذَا قَالَ: لَهُ عَلَيَّ مَالٌ، فَالْمَرْجِعُ فِي بَيَانِهِ إِلَيْهِ، وَيُقْبَلُ قَوْلُهُ فِي الْقَلِيلِ وَالْكَثِيرِ.
+t: Hür, bâliğ ve akıllı kimse bir hak ikrar ederse, ikrar ettiği şey belirsiz de olsa belli de olsa ikrarı onu bağlar; ona “Belirsiz olanı açıkla” denir. “Falanın bende bir şeyi var” (üzerimde bir şey var) derse değeri olan bir şey açıklaması gerekir. Lehine ikrar edilen bundan fazlasını iddia ederse, söz yeminiyle birlikte ikrar edenindir. “Ona bir mal borcum var” derse açıklamada ona başvurulur; azda da çokta da sözü kabul edilir.
+k: **İkrar** lugatte itiraf etmektir. Istılahta, kişinin üzerindeki bir hakkı haber vermesidir. Yalnız ikrar edeni bağlayan bir delildir; başkasına geçmez.[^1]
+k: **Şartlar.** Hürlük kaydı, ikrarın her konuda sahih olması içindir: kısıtlı kölenin mal ikrarı azattan sonraya kalır. Çocuk ile delinin üstlenme ehliyeti yoktur; ticarete izin verilmiş çocuk ise bâliğ gibidir.[^1]
+k: **Belirsizlik neden zarar vermez?** İnsan değerini bilmediği bir malı telef etmiş, diyetini bilmediği bir yara açmış olabilir; hak üzerine belirsiz olarak da gelir. Kime borçlu olunduğu bilinmezse ikrar sahih olmaz.[^1] Açıklamazsa hâkim zorlar; değersiz bir şeyle açıklamak ikrardan dönmek olur, kabul edilmez.[^1]
+k: Yeminle sözünün kabul edilmesi, fazlasını inkâr edenin o olmasındandır.[^1][^2] “Mal” sözünde açıklaması kabul edilir, fakat bir dirhemden azı örfte mal sayılmadığı için bundan azında ona inanılmaz.[^2]
+hd: bukhari | وَاغْدُ يَا أُنَيْسُ إِلَى امْرَأَةِ هَذَا فَإِنِ اعْتَرَفَتْ فَارْجُمْهَا | Hz. Peygamber Üneys’i bir kadına göndermiş ve hükmü onun itirafına bağlamıştır. Bu, ikrarın bağlayıcı bir delil olduğunu gösterir.
+ky: لب 2/76 | tarif; şartlar; belirsizlik; açıklamaya zorlamak
+ky: لب 2/77 | fazlasını inkâr; bir dirhem sınırı
+bs: Belirsiz miktarların en azı
+p: فَإِنْ قَالَ: لَهُ عَلَيَّ مَالٌ عَظِيمٌ، لَمْ يُصَدَّقْ فِي أَقَلَّ مِنْ مِائَتَيْ دِرْهَمٍ. وَإِنْ قَالَ: دَرَاهِمُ كَثِيرَةٌ، لَمْ يُصَدَّقْ فِي أَقَلَّ مِنْ عَشَرَةِ دَرَاهِمَ. وَإِنْ قَالَ: دَرَاهِمُ، فَهِيَ ثَلَاثَةٌ، إِلَّا أَنْ يُبَيِّنَ أَكْثَرَ مِنْهَا. وَإِنْ قَالَ: لَهُ عَلَيَّ كَذَا كَذَا دِرْهَمًا، لَمْ يُصَدَّقْ فِي أَقَلَّ مِنْ أَحَدَ عَشَرَ دِرْهَمًا. وَإِنْ قَالَ: كَذَا وَكَذَا دِرْهَمًا، لَمْ يُصَدَّقْ فِي أَقَلَّ مِنْ أَحَدٍ وَعِشْرِينَ دِرْهَمًا.
+t: “Ona büyük bir mal borcum var” derse iki yüz dirhemden azında ona inanılmaz. “Çok dirhemler” derse on dirhemden azında inanılmaz. “Dirhemler” derse bu üçtür; ancak daha çoğunu açıklarsa o kadardır. “Ona şu kadar bu kadar (kezâ kezâ) dirhem borcum var” derse on bir dirhemden azında inanılmaz. “Şu kadar ve bu kadar (kezâ ve kezâ) dirhem” derse yirmi bir dirhemden azında inanılmaz.
+k: “Büyük” bir niteliktir, boşa çıkarılmaz. Zekât nisabı büyüktür, sahibi zengin sayılır; gümüşte bu iki yüz dirhemdir.[^1] Dinarda yirmi esas alınır.[^2]
+k: “Çok dirhemler” için on denmesi, Arapçada dirhem kelimesinin çoğul hâlinin en çok on sayıyla söylenmesindendir; on birden sonra tekil söylenir. “Dirhemler” sözünde çoğulun en azı olan üç alınır.[^1]
+k: “Kezâ kezâ” iki belirsiz sayıdır ve aralarında “ve” yoktur; böyle sayıların en küçüğü on birdir. “Kezâ ve kezâ”da “ve” vardır, bunun da en küçüğü yirmi birdir. Her söz benzeri olan açık sayıya yorulur.[^1] En küçüğü alınır, çünkü kesin olan odur.[^3]
+kd: **İhtilaf.** “Çok dirhemler”de on, Ebû Hanîfe’nin görüşüdür; Ebû Yûsuf ve Muhammed’e göre iki yüz dirhemden azında inanılmaz. Nesefî, el-Mahbûbî ve Sadrüşşerîa Ebû Hanîfe’nin sözüne dayanmıştır.[^1][^4] “Büyük mal”da metindeki iki yüz dirhem için el-İhtiyâr “daha sahih” der. Ebû Hanîfe’den on dirhem de rivayet edilmiştir. İsbîcâbî, onun sözüne göre daha sahih olanın ikrar edenin zenginliğine ve fakirliğine bakmak olduğunu söyler; et-Tashîh sahibi bunu daha isabetli bulur.[^5][^4]
+tb: Belirsiz ikrarın en az karşılığı
+| Söz | En azı |
+| “Bir şey” | Değeri olan herhangi bir şey |
+| “Mal” | Bir dirhem |
+| “Dirhemler” | Üç dirhem |
+| “Çok dirhemler” | Ebû Hanîfe’ye göre on, iki imama göre iki yüz dirhem |
+| “Büyük mal” | İki yüz dirhem |
+| “Kezâ kezâ dirhem” | On bir dirhem |
+| “Kezâ ve kezâ dirhem” | Yirmi bir dirhem |
+ky: لب 2/77 | “büyük”, “çok”, “dirhemler” ve “kezâ” sözlerinin sebepleri
+ky: هن 3/179 | dinarda ölçü
+ky: جو 1/250 | en küçüğün alınması
+ky: تص 248 | “çok dirhemler”de tercih; İsbîcâbî’nin sözü
+ky: تص 247 | “büyük mal”da rivayetler
+oz: Hür, bâliğ ve akıllı kimsenin ikrarı, miktarı belirsiz olsa da onu bağlar.
+oz: Belirsiz ikrarı kendisi açıklar; açıklamazsa hâkim zorlar.
+oz: Lehine ikrar edilen daha fazlasını iddia ederse, ikrar edenin sözü yeminiyle kabul edilir.
+oz: Sözün en az mânâsı alınır; çünkü kesin olan odur.
+oz: İkrar yalnız ikrar edeni bağlar.
+al: “Komşuma borcum var ama ne kadar olduğunu hatırlamıyorum” diyen kimseye ne denir? | Açıklaması istenir, açıklamazsa zorlanır. Komşu daha çok iddia ederse borçlunun yeminli sözü geçer.
+al: “İkinizden birine yüz lira borcum var” diyen kimsenin ikrarı geçerli midir? | Kime borçlu olunduğu belirsizdir; böyle bir ikrar sahih olmaz.
+al: “Ona dirhemler borçluyum” deyip sonra “İki taneydi” diyen kimseye inanılır mı? | İnanılmaz. Çoğulun en azı üçtür.
+s: İkrar kimi bağlar? | Yalnız ikrar edeni | Mirasçıyı da kesin olarak | Herkesi | Şahitleri || Eksik kapsamlı bir delildir.
+s: “Bir şey borcum var” sözü neyle açıklanır? | Değeri olan bir şeyle | Hiçbir şeyle | Yalnız parayla | En az on dirhemle || Değersiz şey borç olmaz.
+s: “Büyük mal” sözünde neden iki yüz dirhem alınır? | Nisap sahibi zengin sayıldığı için | Diyet olduğu için | Mehir olduğu için | Âdet olduğu için || Gümüşün nisabı iki yüz dirhemdir.
+s: Fazlasını iddia eden karşısında kimin sözü geçer? | Yeminiyle ikrar edenin | Yeminsiz ikrar edenin | İddia edenin | Hâkimin || İnkâr eden ikrar edendir.
+
+## أَلْفَاظُ الْإِقْرَارِ وَالِاسْتِثْنَاءُ | İkrar sözleri ve istisna
+g: Hangi sözün borç, hangisinin emanet ikrarı olduğu dilin kullanımına bakılarak bulunur. İkrarın bir kısmını istisna etmek de sözle birlikte söylenmesine bağlıdır.
+bs: Borç ve emanet sözleri
+p: وَإِنْ قَالَ: لَهُ عَلَيَّ أَوْ قِبَلِي، فَقَدْ أَقَرَّ بِدَيْنٍ. وَإِنْ قَالَ: عِنْدِي أَوْ مَعِي، فَهُوَ إِقْرَارٌ بِأَمَانَةٍ فِي يَدِهِ. وَإِنْ قَالَ لَهُ رَجُلٌ: لِي عَلَيْكَ أَلْفٌ، فَقَالَ: اتَّزِنْهَا، أَوِ انْتَقِدْهَا، أَوْ أَجِّلْنِي بِهَا، أَوْ قَدْ قَضَيْتُكَهَا، فَهُوَ إِقْرَارٌ. وَمَنْ أَقَرَّ بِدَيْنٍ مُؤَجَّلٍ، فَصَدَّقَهُ الْمُقَرُّ لَهُ فِي الدَّيْنِ وَكَذَّبَهُ فِي التَّأْجِيلِ، لَزِمَهُ الدَّيْنُ حَالًّا، وَيُسْتَحْلَفُ الْمُقَرُّ لَهُ فِي الْأَجَلِ.
+t: “Onun benim üzerimde” veya “tarafımda” derse borç ikrar etmiştir. “Yanımda” veya “beraberimde” derse bu, elinde emanet bulunduğunu ikrardır. Bir adam ona “Senden bin alacağım var” der, o da “Onu tart”, “Onu say al”, “Ona vade ver” veya “Onu sana ödedim” derse bu ikrardır. Vadeli bir borç ikrar eden kimseyi, lehine ikrar ettiği kişi borçta doğrular, vadede yalanlarsa, borç peşin olarak gerekir; lehine ikrar edilene vade hakkında yemin ettirilir.
+k: “Üzerimde” sözü borç yükler, “tarafımda” (kıbelî) sözü de tazmini bildirir. Hemen ardından “Emanettir” derse kabul edilir, çünkü söz mecazen buna da gelir. Ara verirse kabul edilmez; susunca borç yerleşmiştir.[^1] “Yanımda, evimde, sandığımda” sözleri malın elinde olduğunu bildirir. Bu, tazmin edilen de emanet olan da olabilir; en azı olan emanet sâbit olur.[^1]
+k: “Onu tart” sözündeki “onu”, söylenen bine döner; “Üzerimdeki bini tart” demiş gibidir. Vade istemek ve ödediğini söylemek ancak borç varsa olur. Zamir söylenmez de yalnız “Tart” denirse ikrar olmaz; söz başka bir şeye başlamak sayılır.[^1]
+k: Vade iddiası ikrar edenin kendi lehinedir; alacaklı bunu inkâr eder, yemin de inkâr edene düşer.[^1]
+kd: el-Hidâye, Muhtasar’ın bazı nüshalarında “tarafımda” sözünün emanet ikrarı sayıldığını bildirir; “Tarafında hakkım yok” sözü ikisini de içine alır. Metindeki borç sayılması ise zâhir olandır.[^2]
+kd: el-Vâkıât’ta vade meselesinin, vadenin sözden sonra söylendiği hâlde olduğu; bitişik söylenirse kabul edileceği yazılıdır.[^3]
+ky: لب 2/78 | borç ve emanet sözleri; zamir; vade
+ky: هن 3/179 | nüsha farkı
+ky: جو 1/251 | vadenin bitişik söylenmesi
+bs: İkrardan bir kısmı istisna etmek
+p: وَمَنْ أَقَرَّ وَاسْتَثْنَى مُتَّصِلًا بِإِقْرَارِهِ صَحَّ الِاسْتِثْنَاءُ وَلَزِمَهُ الْبَاقِي، سَوَاءٌ اسْتَثْنَى الْأَقَلَّ أَوِ الْأَكْثَرَ. فَإِنِ اسْتَثْنَى الْجَمِيعَ لَزِمَهُ الْإِقْرَارُ وَبَطَلَ الِاسْتِثْنَاءُ. وَإِنْ قَالَ: لَهُ عَلَيَّ مِائَةُ دِرْهَمٍ إِلَّا دِينَارًا، أَوْ إِلَّا قَفِيزَ حِنْطَةٍ، لَزِمَهُ مِائَةُ دِرْهَمٍ إِلَّا قِيمَةَ الدِّينَارِ أَوِ الْقَفِيزِ.
+t: Bir kimse ikrar edip ikrarına bitişik olarak istisna yaparsa istisna sahih olur ve geri kalanı öder; azı da çoğu da istisna etse birdir. Hepsini istisna ederse ikrar onu bağlar, istisna bâtıl olur. “Ona yüz dirhem borcum var, bir dinar hariç” veya “bir kafiz buğday hariç” derse, dinarın veya kafizin değeri düşülerek yüz dirhem öder.
+k: **İstisna**, sözden bir kısmı çıkarınca kalanı söylemektir. Sözü değiştirdiği için bitişik olması şarttır.[^1] Hepsini istisna etmek ikrardan dönmektir, ikrardan sonra kabul edilmez.[^2]
+k: İstisnadan istisna yapılırsa ikincisi geri katar: “On, dokuz hariç, sekiz hariç” diyen dokuz öder; çünkü dokuz düşülünce bir kalmış, sekiz geri eklenmiştir.[^3]
+kd: Yüzden çoğunu istisna etmek, el-Yenâbî‘e göre Ebû Yûsuf’a göre bâtıldır; el-Muhît bunun ondan bir rivayet olduğunu söyler. Hepsinin dayandığı, metindeki hükümdür.[^4]
+kd: **Başka cinsten istisna.** Dinarın ve buğdayın değerini düşmek istihsandır ve Ebû Hanîfe ile Ebû Yûsuf’un görüşüdür. Kıyasa göre sahih olmaz, Muhammed ve Züfer böyle söyler. İsbîcâbî sahih olanın istihsan olduğunu bildirir.[^2] Ölçülen veya tartılan cinsten olmayan kumaş ise istisna edilemez.[^5]
+tb: Söz neyi ikrar eder?
+| Söz | Hüküm |
+| “Üzerimde”, “tarafımda” | Borç |
+| “Yanımda”, “evimde”, “sandığımda” | Emanet |
+| “Onu tart”, “ona vade ver”, “onu ödedim” | İddia edilen borcu ikrar |
+| Yalnız “Tart” | İkrar değil |
+ky: لب 2/78 | istisnanın mahiyeti
+ky: لب 2/79 | hepsini istisna; başka cins
+ky: جو 1/251 | istisnadan istisna
+ky: تص 248 | çoğu istisna etmekte tercih
+ky: جو 1/252 | kumaşı istisna etmek
+oz: “Üzerimde” ve “tarafımda” borç, “yanımda” ve “beraberimde” emanet ikrarıdır.
+oz: İstenen borç hakkında “Onu ödedim” veya “Ona vade ver” demek ikrardır.
+oz: Vade iddiası, alacaklının yeminiyle düşer ve borç peşin olur.
+oz: Bitişik istisna sahihtir; hepsini istisna bâtıldır.
+oz: Dirhemden dinar veya buğday istisna edilirse Ebû Hanîfe ile Ebû Yûsuf’a göre değeri düşülür, Muhammed’e göre istisna sahih olmaz.
+al: Alacaklı “Bana bin lira borçlusun” der, öteki “Onu geçen ay ödedim” diye cevap verir. Bu sözün hükmü nedir? | Borcu ikrardır; ödediğini delille göstermesi gerekir.
+al: “Ona yüz lira borcum var, doksanı hariç” diyen ne öder? | On lira. Bu, metindeki hükümdür; Ebû Yûsuf’tan çoğun istisnasının bâtıl olduğu da rivayet edilmiştir.
+al: “Ona bin lira borcum var” deyip bir saat sonra “İki yüzü hariç” diyen ne öder? | Bin lira. İstisna bitişik değildir.
+al: “Yanımda onun bir saati var” diyen kimsenin elinde saat kusursuz kaybolur. Öder mi? | Ödemez; söz emanet ikrarıdır.
+s: “Yanımda” sözü neyi ikrar eder? | Emaneti | Borcu | Gaspı | Rehni || İki ihtimalden en azı alınır.
+s: İstisnanın sahih olması için ne şarttır? | Söze bitişik olması | Azı istisna etmesi | Şahit bulunması | Yazılması || Sözü değiştirdiği için ara verilmez.
+s: Hepsini istisna eden ne öder? | İkrar ettiğinin tamamını | Hiçbir şey | Yarısını | Bir dirhem || Bu, ikrardan dönmektir.
+s: Vadeli borç ikrar edip alacaklının vadede yalanladığı kimsenin borcu ne olur? | Peşin olur, alacaklı yemin eder | Vadeli kalır | Düşer | Yarısı peşin olur || Vadeyi inkâr eden alacaklıdır.
