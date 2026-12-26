@@ -3,8 +3,8 @@
 Dal `claude/sira-nesefi`. Anahtar `nesefi`, raf `tefsir`. **Yayında değil; hiçbir cilt bitmedi.** Dil: `SERH-DILI.md`; düzen Celâleyn'inki, metin parça parça, iki renk.
 
 ## Kalınan yer
-- [x] Müellifin mukaddimesi, Fâtiha (yazıldı, kullanıcıya gösterildi) · [x] Bakara 1–5
-- [ ] **Sıradaki: Bakara 6** (`metin/002.txt` hazır; 2:6'dan itibaren tashih edilmedi, `002.fark.txt`'ye bakılır)
+- [x] Müellifin mukaddimesi, Fâtiha (yazıldı, kullanıcıya gösterildi) · [x] Bakara 1–39 (1. cildin metni tamam)
+- [ ] **Sıradaki: 1. cildin iki okuması, PDF, ekran, yayın; sonra Bakara 40** (`metin/002.txt` 2:40'tan itibaren tashih edilmedi, `002.fark.txt`'ye bakılır)
 - İkinci okuma: hiçbir bölüm için yapılmadı.
 
 ## Ciltler (`nesefi_pdf.py` > `CILT`; biten cilt oradaki sıraya göre eklenir)
