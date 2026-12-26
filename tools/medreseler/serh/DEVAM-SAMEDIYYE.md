@@ -30,3 +30,5 @@ Kaynak dosyaları: `hada.txt`, `akil.txt`, `katr.txt` (her sayfanın sonunda Pag
 6. Ünite 32: C'de «إما» ile on atıf harfi vardır; Medenî'nin nüshasında dokuzdur. Hangisi tutulsun?
 7. Ünite 55: hâtime duasındaki “ma‘sûm imamlar” ve tevessül ifadesi aynen tercüme edildi, İmâmiyye inancı olduğu tek cümleyle belirtildi. Not yeterli mi?
 8. Ünite 50 ve 51'de Medenî'nin hadis olarak naklettiği iki söz (sûret yapanlar; «ليس من امبر…») yalnız onun nakliyle verildi, hadis kaynağından ayrıca bakılmadı.
+
+Yayında: 26 Aralık 2026, sw v1164. Kayıt, PDF (483 sayfa) ve ekran denemesi yapıldı.

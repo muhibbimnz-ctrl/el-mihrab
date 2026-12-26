@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## es-Samediyye (26 Aralık 2026, sw v1164)
+- 55 ünite, 836 dipnot, PDF (483 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-SAMEDIYYE.md`. `medreseler-veri.js?v=38`, `medreseler.js?v=41`.
+- Kitap dallarına her push Cloudflare'da ayrı derleme açar ve `main` yayınını bekletir. Ara kayıt az gönderilir, commit mesajı `[CF-Pages-Skip] ` ile başlar.
+
 ## Sefînetü's-salât (26 Aralık 2026, sw v1163)
 - 24 ünite, 301 dipnot, PDF (165 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Eski eksik ve harekesiz metin yenilendi. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-SAFSALAT.md`. `medreseler-veri.js?v=37`, `medreseler.js?v=40`.
 - **Açık iş:** `medreseler-veri.js` pesantren satırında kitap 2. sınıftadır; Lirboyo'nun kendi listesinde ibtidâiyye 4. sınıftadır (mukaddimede böyle yazılı). Listenin tamamı kaymış görünüyor; kullanıcıya soruldu, düzeltilmedi.
