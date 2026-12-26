@@ -6,7 +6,7 @@
 
 ## Kalınan yer
 Hangi bölümün bittiği dosyalardan anlaşılır: `python3 tools/medreseler/kaynak/nesefi/kur.py <sûre>` (yazmadan denetler) ve `unite/` klasörü. Bakara 40–141 eski sohbetin kabında kalıp kaybolduğu için yeniden yazılmaktadır.
-Pay dağıtımı: `GOREV.md` (yazan), `OKUMA.md` (ayrı okuyucu), bağlayıcı kılavuz `YAZIM.md`. Büyük sûrelerin metni parçalara bölünmüştür (`metin/SSS-NNN.txt`). Sûre notları ve hocaya sorular: `notlar/SSS.txt` (`SORU:` satırları).
+**Kullanıcının kararı: işi tek sohbet, tek başına yapar; yardımcı ajan açılmaz.** Bağlayıcı kılavuz `YAZIM.md`. Büyük sûrelerin metni parçalara bölünmüştür (`metin/SSS-NNN.txt`). Sûre notları ve hocaya sorular: `notlar/SSS.txt` (`SORU:` satırları).
 Argümansız `kur.py`, `data/` dosyalarını yazar; ancak bütün kitap bitince çalıştırılır.
 
 ## Ciltler (`nesefi_pdf.py` > `CILT`; biten cilt oradaki sıraya göre eklenir)
