@@ -24,6 +24,6 @@ for a in sys.argv[2:]:
     k,s,e,*n=a.split();o.append(f'===== {k}')
     for c,x in (tas(s,e) if k=='tas' else oku(k,s,e)):
         if n:
-            n0=int(n[0]);x=re.sub(r'"([^"]{18,}?)"',r'«\1»',x) if k=='hid' else x;P=re.split(r'(?=\(?قوله: ?\(?|قال: ?["(]|«)',x);x=' ¶'.join(p if len(p)<=n0 else p[:n0]+'…' for p in P)
+            n0=int(n[0]);x=re.sub(r'"([^"]{18,}?)"',r'«\1»',x) if k=='hid' else x;P=re.split(r'(?=\(?قوله:? ?\(?|قال: ?["(]|«)',x);x=' ¶'.join(p if len(p)<=n0 else p[:n0]+'…' for p in P)
         o.append(f'[{c[0]}/{c[1]}] {x}')
 s='\n'.join(o);open(sys.argv[1],'w').write(s);print(len(s))
