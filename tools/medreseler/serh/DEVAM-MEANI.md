@@ -1,7 +1,8 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–91. ünite yazıldı ve derlendi (hata 0, 1146 dipnot, 404 soru). 58–91: müsnedin hâlleri, müteallaklar, kasr, inşâ (temenni, hemze, هل). Metnin 82.177 kelimesinden 48.859’u kaldı.
-**Sıradaki:** 92. ünite, metinde `(وَهِيَ) أي: هل (قِسْمَانِ: بَسِيطَةٌ` (Desûkî 2/353–363; 2/360’a kadar okundu).
+**Durum:** 1–100. ünite yazıldı ve derlendi (hata 0, 1251 dipnot, 440 soru). 92–100: istifham, emir, nehiy, nida, fasıl–vasıl (tarif ve altı hâl). Metnin 82.174 kelimesinden 45.384’ü kaldı.
+**Sıradaki:** 101. ünite, metinde `(أَمَّا كَمَالُ الِانْقِطَاعِ)` (Desûkî 2/474; 2/512’ye kadar okundu, 2/513’ten devam).
+**92 sonrası yenilikler:** `meani-ayet.txt` (`s:a | metindeki ibare`, metin sırasıyla; meani-metin.py harekeli âyetle değiştirir). Harekeli Telhîs (`meani-telhis.txt`) hâl bahsinde “دون الحصول لكونه منفيا”ya kadar hazır; Kur’an kelimeleri ve beyitler oraya yazılmaz. Her öbekte en az bir `k:` bulunur. `p:` satırında harekesiz yazılır, ة→ه, ى→ي; ؤ ve ئ kalır. `or:` satırında ة kalır. Sayfa okumak: `python3 /tmp/yaz.py 2 513-526` → /tmp/d1.txt, Read aracıyla açılır.
 **Yapılmayanlar:** hiçbir ünitenin ikinci (yalnız Türkçe) okuması; 58–91’in PDF’i, uzun öbek ve doluluk ölçümü; PDF sayfalarından 1–29’un bir kısmına ve 39–91’e bakılması; telefon ekranında yalnız 8, 11, 32, 34, 36–38’e bakıldı; `--fark`, `dene.py`, `kontrol.py`; mukaddime; `meani-notlar.txt`’de 58 ve sonrasının nüsha farkları; el-Mutavvel ile Şürûhu’t-Telhîs’in dahili tarayıcıda aranması (Şâmile ad aramasında çıkmadı).
 
 ## Kalan üniteler
