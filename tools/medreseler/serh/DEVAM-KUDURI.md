@@ -1,7 +1,7 @@
 # Muhtasarü'l-Kudûrî: devam notu
 
 Dal: `claude/sira-kuduri`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, `SERH-DILI.md`. Bitmeden `main`'e konmaz.
-Metin yaklaşık 42.300 kelimedir; <!--SAY-->14.439 kelimesi derlendi (155 ünite, 1554 dipnot, hata 0, fark 0)<!--/SAY-->. `basi` 50 yapıldı; yeterlidir, bir daha değişmez.
+Metin yaklaşık 42.300 kelimedir; <!--SAY-->15.9xx kelimesi derlendi (166 ünite, 1638 dipnot, hata 0, fark 0)<!--/SAY-->. `basi` 50 yapıldı; yeterlidir, bir daha değişmez.
 
 ## Yeni oturumda ilk işler (sırayla)
 1. `git checkout claude/sira-kuduri`; betikler depo `/home/claude/el-mihrab` içinde, kaynaklar `/home/claude/kay` içinde diye yazılmıştır.
@@ -38,8 +38,9 @@ En kolay yol: `kuduri-unite/136.txt`'yi örnek al. `p: > son kelimeler` metni im
 | Rehn | 139–143 | evet | yazarken yapıldı | hayır |
 | Hacr | 144–148 | evet | yazarken yapıldı | hayır |
 | İkrar | 149–155 | evet | yazarken yapıldı | hayır |
+| İcâre | 156–166 | evet | yazarken yapıldı | hayır |
 
-**Kalınan yer: <!--YER-->İkrarın sonu (Lübâb 2/87). Sıradaki: İcâre (156. ünite)<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+**Kalınan yer: <!--YER-->İcârenin sonu (Lübâb 2/106). Sıradaki: Şüf'a (167. ünite)<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
 
