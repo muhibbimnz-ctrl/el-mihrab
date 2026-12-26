@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Fusûl-i Ekberî (26 Aralık 2026, sw v1166)
+- 51 ünite, 506 dipnot, PDF (372 sayfa); Farsça metin, rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Müellif kaydı düzeltildi: Ali el-Ekber el-Hüseynî el-İlâhâbâdî, ö. 1090/1679 (Nüzhetü'l-havâtır, 5/590). Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-FUSULEKB.md`. `medreseler-veri.js?v=40`, `medreseler.js?v=43`.
+- Beş kitap (`lamiye`, `safsalat`, `samediyye`, `mutem`, `fusulekb`) yayındadır; `claude/sira-*` dallarında bekleyen iş yoktur.
+
 ## Mütemmimetü'l-Âcurrûmiyye (26 Aralık 2026, sw v1165)
 - 72 ünite, 609 dipnot, PDF (600 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-MUTEM.md`. `medreseler-veri.js?v=39`, `medreseler.js?v=42`.
 - es-Samediyye ve Mütemmime'nin dipnot ve başlıklarındaki Latin harfli Arapça kelimeler Arap harfine çevrildi; Samediyye PDF'i yenilendi (`PDFS`).
