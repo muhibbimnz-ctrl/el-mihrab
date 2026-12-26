@@ -4,6 +4,7 @@ Dal: `claude/1sinif-nacur`. Metin: `kaynak/nacur.txt` (154 beyit), farklar ve n�
 
 ## Durum
 **Bitti:** 33 ünite + mukaddime (00.txt), 154 beytin tamamı, 396 dipnot. `serh-kur.py nacur` hata 0, `serh.py nacur --fark` fark 0. İki okuma (Arapça–tercüme, yalnız Türkçe) yapıldı. Kayıt, PDF ve yayın ana oturumda yapılacak.
+Kullanıcı kararı (26 Aralık 2026): kelime listesi (`w:`, ل) kaldırıldı ve konmayacak; yayında `nacur` `KELSIZ` kümesine eklenir. Listesiz hâliyle bir okuma daha yapıldı.
 
 ## Ana oturuma: kayıttaki yanlış
 - `medreseler-veri.js` `nacur` kaydında nâzım "İbn Übbe el-Kallâvî eş-Şinkîtî" yazılıdır. Doğrusu: **Muhammed b. Übbe el-Müzemmirî et-Tevâtî (ö. 1160/1747)**. Kendi imzasında Müzemmirî ve Tevâtî nisbetleri vardır; "eş-Şinkîtî" nisbetini Ahmed Sâlim eş-Şinkîtî vehim sayar. Vefat yılı doğrudur. "Ubeydü Rabbih" ayrı bir kişi değildir. Ayrıntı: 00.txt "Müellif" ve nacur-notlar.txt.
