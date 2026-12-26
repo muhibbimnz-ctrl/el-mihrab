@@ -42,8 +42,18 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-022 | Mestler üzerine mesh | 1/121–124 | evet | yapılmadı | yapılmadı |
 | 1-023 | Meshin şartı, sargı, sarık | 1/124–128 | evet | yapılmadı | yapılmadı |
 | 1-024 | Meshin süresi, bozulması, yırtık | 1/128–132 | evet | yapılmadı | yapılmadı |
+| 1-025 | Hayız: tarif, süre, temizlik | 1/132–138 | evet | yapılmadı | yapılmadı |
+| 1-026 | Hayızlının sakınacakları | 1/138–143 | evet | yapılmadı | yapılmadı |
+| 1-027 | Hayzın kesilmesi, nifas | 1/143–146 | evet | yapılmadı | yapılmadı |
+| 1-028 | İstihâza ve özür sahipleri | 1/146–150 | evet | yapılmadı | yapılmadı |
+| 1-029 | Necâsetin giderilmesi, meni | 1/151–155 | evet | yapılmadı | yapılmadı |
+| 1-030 | Mest, yer; hafif ve ağır necâset | 1/156–162 | evet | yapılmadı | yapılmadı |
+| 1-031 | Affedilen miktar, öteki temizlenmeler | 1/162–165 | evet | yapılmadı | yapılmadı |
+| 1-032 | İstincâ | 1/165–170 | evet | yapılmadı | yapılmadı |
+| 1-033 | Kıble ve helâ âdâbı | 1/170–174 | evet | yapılmadı | yapılmadı |
 
-**Sıradaki:** 1/132, hayız bâbı (metin page_id 132’ye kadar indirildi, metin-1.txt 1/132’ye kadar kurulu; önce al.py, metin-kur.py). Denetimler geçti: kur.py hata 0, fark.py açıklanmayan 0. Kullanıcı (26.12.2026) PDF’lerin ciltlere bölünmesine izin verdi; 24 ünite 396 PDF sayfası tuttu, basılı cilt tek PDF’e sığmaz; birinci PDF cildi Tahâret kitabı olacak (fethbab_pdf.py’ye bölme henüz yazılmadı), o cilt bitip iki defa okununca yayınlanır.
+
+**Sıradaki:** Tahâret kitabı (1. PDF cildi, 33 ünite, 1/31–174) yazıldı; şimdi birinci ve ikinci okuma. Yazmaya 1/175, Kitâbü’s-Salât’tan (page_id 170) devam edilir. PDF bölmesi fethbab_pdf.py’ye yazılacak.
 Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
 
 ## Yayın günü yapılacak
