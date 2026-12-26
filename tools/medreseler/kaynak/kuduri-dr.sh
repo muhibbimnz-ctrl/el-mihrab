@@ -1,0 +1,1 @@
+cd /home/claude/el-mihrab; export KAY=/home/claude/kay; python3 tools/medreseler/kaynak/serh-kur.py kuduri | cut -c1-300; python3 tools/medreseler/serh.py kuduri | grep -v "^$" | grep -i "yok\|bulunamad\|hata\|BİLİN\|bozuk\|bölüm" | cut -c1-260 | tail -12;python3 tools/medreseler/serh.py kuduri --fark|tail -1
