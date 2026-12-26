@@ -6,8 +6,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Şerhu'l-Ezheriyye (26 Aralık 2026, sw v1160)
-- 72 ünite, 575 dipnot, PDF (660 sayfa); rumuzlu düzen, kelime listesi yok, ikinci okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-EZHERIYYE.md`. `medreseler-veri.js?v=34`.
+## Şerhu'l-Ezheriyye (26 Aralık 2026, sw v1161)
+- 72 ünite, 575 dipnot, PDF (660 sayfa); rumuzlu düzen, kelime listesi yok, ikinci okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-EZHERIYYE.md`. `medreseler-veri.js?v=35`.
 - 1. sınıfın bulunamayan 12 kitabının arama sonucu: `tools/medreseler/BULUNAMAYANLAR.md`.
 
 ## el-Mürşidü'l-muîn (26 Aralık 2026, sw v1159)
