@@ -17,7 +17,14 @@ PDF: `python3 tools/medreseler/pdf_serh.py kuduri "Muhtasarü’l-Kudûrî" "م�
 |---|---|---|---|---|
 | Abdest, gusül | 1–5 | evet | yazarken yapıldı | hayır |
 | Sular, kuyu, artık | 6–10 | evet | yazarken yapıldı | hayır |
+| Teyemmüm, mest | 11–14 | evet | yazarken yapıldı | hayır |
 
-Sıradaki: Teyemmüm, mest, hayız, necâsetler; sonra Kitâbü's-Salât. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+Sıradaki: hayız, istihâze, nifas (Lübâb 1/42–49), necâsetler ve istincâ (1/49–54); sonra Kitâbü's-Salât (1/55). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
+
+## Mizanpaj notu
+Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler ve boşluk bırakır. `hd:` için adı `medreseler.js` > `HDA`'da bulunan kitap seçilir.
+
+## Boy hesabı
+İlk 14 ünite metnin 1237 kelimesidir (bütünün yaklaşık %3'ü) ve PDF'te 108 sayfadır. Aynı sıklıkla kitap 450'den çok ünite, 3500 sayfa kadar olur. Sıklık kullanıcıya soruldu (cevap gelince buraya yazılır).
