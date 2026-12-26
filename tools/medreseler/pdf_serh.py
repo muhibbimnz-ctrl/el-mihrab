@@ -10,8 +10,13 @@ SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(r
 MUK=json.loads(re.search(r'const MUKADDIME=(\[.*?\]);\n',js)[1])
 RZ=k in re.search(r"RUMUZLU=new Set\(\[(.*?)\]",js)[1].replace("'",'').split(',');RM=dict((a,(b,c)) for a,b,c in re.findall(r"(\w+):\['([^']*)','([^']*)'\]",re.search(r'RMZ=\{(.*?)\}',js)[1]))
 ad_=lambda c,b:f'<bdi class="ar rz">{RM[c][0]}</bdi>' if RZ else b
+IKR=k=='meani'   # iki renk: ( ) Telhîs, dışı Teftâzânî; tercümede {…} Telhîs; {sadr ~ acz} beyit; tercümede “… / …” satırı beyit
+byt=lambda h:re.sub(r'\{([^{}~]+) ~ ([^{}~]+)\}',r'<span class="byt"><span>\1</span><span>\2</span></span>',h)
+def tnb(h):
+    if not IKR:return h
+    h='<br>'.join('<span class="byt"><span>'+x.replace(' / ','</span><span>')+'</span></span>' if ' / ' in x else x for x in h.split('\n'));return re.sub(r'\{([^{}]*)\}',r'<b class="nb">\1</b>',h).replace('<br><span class="byt">','<span class="byt">').replace('</span></span><br>','</span></span>')
 def yz(t):
-    t=re.sub(r'\[\^(\d+)\]',r'<sup>\1</sup>',re.sub(r'(\[\^\d+\]) ?(?=\[\^)',r'\1<sup>,</sup>',re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t,False))));return re.sub('﴿[^﴾<]*﴾|[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t)
+    t=re.sub(r'\[\^(\d+)\]',r'<sup>\1</sup>',re.sub(r'(\[\^\d+\]) ?(?=\[\^)',r'\1<sup>,</sup>',re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t,False))));return re.sub('﴿[^﴾<]*﴾|[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t) if '{' not in t else byt(re.sub('﴿[^﴾<]*﴾|[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t))
 AR=re.compile('[ء-ي]');LT=re.compile('[A-Za-zçğıöşüâîûÇĞİÖŞÜ]')
 def hc(c):
     c=str(c);return f'<span class="ar ha">{e(c,False)}</span>' if AR.search(c) and not LT.search(c) else yz(c)
@@ -44,11 +49,11 @@ def etk(E,no):
         return b+tab([['Kelime']+A]+[[m['k']]+[BOS]*len(A) for m in M]).replace(e(BOS),BO),' · '.join(f'{hc(m["k"])}: '+', '.join(yz(a[1][a[2]]) for a in m['alan']) for m in M)
     if t=='acik':return b+liste([yz(m['s'])+'<br>'+BO*3 for m in M]),'<br>'.join(f'{i+1}) {yz(m["c"])}' for i,m in enumerate(M))
     raise SystemExit('basılamayan etkinlik: '+t)
-nb=lambda x:re.sub(r'\(([^()]*)\)',r'<b class="nb">(\1)</b>',x) if k=='nuhbe' else x   # Nüzhe: parantez içi Nuhbe metnidir
+nb=lambda x:re.sub(r'\(([^()]*)\)',r'<b class="nb">(\1)</b>',x) if k in('nuhbe','meani') else x   # Nüzhe: parantez içi Nuhbe metnidir
 def metin(L):   # uzun metin cümle öbeklerine ayrılır, öbek sayfa sonunda bölünmez; kısa metnin kutusu bütün kalır
     T=[]
     for x in L:
-        if len(x)<700 or k in('nuhbe','sasi'):T.append(nb(x));continue
+        if len(x)<700 or k in('nuhbe','sasi','meani'):T.append(byt(nb(x)));continue
         c=''
         for y in re.split(r'(?<=[.؟!:؛،»]) ',x):
             if c and len(c)>220 and c[-1] in '.؟!:؛»' or len(c)>430:T.append(c);c=''
@@ -69,6 +74,7 @@ if RZ:EK+='''.ns{break-inside:auto;orphans:3;widows:3}h2:has(bdi.ar){padding-top
 .rk{padding-top:2pt}.rk .kw,.rk>.kw{margin:0;padding-top:2pt}.rk>p{orphans:3;widows:2}.rk p:last-child{margin-bottom:0}.q.rk{background:none;padding:2pt 0 0 31pt;margin:0 0 7pt;border-radius:0}.q.rk.dk{background:#fbf3e2;padding:6pt 9pt 6pt 31pt;border-radius:4pt}.q.rk.dk>b.h{left:4pt;top:4pt;color:#9c2f1f;border-color:#9c2f1f}.q.rk.mh p{font-style:normal;color:#3b4a3e}.q.rk .m:first-of-type{border-top:0;padding-top:3pt}.q.rk .m .ar{line-height:1.7}
 .q.rk.ky{border-top:.5pt solid #cfd6c6;padding-top:5pt;margin-top:9pt}.q.rk.ky>b.h{top:3pt;width:19pt;height:19pt;border-color:#b9c3b0;color:#6b6350}.q.rk.ky>b.h .rz{font-size:11pt}.q.rk.ky p.not{margin:0 0 1pt;font-size:8pt;line-height:1.38}.q.rk.ky bdi.ar{font-size:10pt;line-height:1}
 .tk{break-inside:avoid}.tk bdi.ar,.tk .ha{font-size:14pt;line-height:1.15}.tk .on{margin:7pt 0 3pt}.tk td,.tk th{padding:2.4pt 5pt;vertical-align:middle}.tk td:last-child{white-space:nowrap}.tk:not(:has(td:nth-child(3))) td:last-child{white-space:normal}.ic a{padding:2.6pt 0}.ic .ar{line-height:1.5}'''
+if IKR:EK+='''.cift{break-inside:avoid}.byt{display:block;text-align:center;margin:3pt 0}.byt>span{display:block}.bm .ns,.bt2 .tc{color:#1d4a57}.nb{color:#8f3b1c}.bm .ns{font-size:14.5pt;line-height:1.9;text-align:start}.bt2 .tc{font-weight:500}.tc .nb{font-weight:700}.q:has(>table),.q.rk.dk,.q.rk.kd,.q.rk.ms{break-inside:avoid}.q.rk.ky{break-before:avoid;break-inside:avoid}'''
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
 css=''.join(f"@font-face{{font-family:Am;unicode-range:U+0-27,U+2A-10FFFF;font-weight:{w};src:url({f(A+'arabic-'+str(w)+'-normal.woff2')})}}" for w in(400,700))+f"@font-face{{font-family:Se;src:url({f('fonts/mx-serif.woff2')});font-weight:200 900}}@font-face{{font-family:Sa;src:url({f('fonts/mx-sans.woff2')});font-weight:200 900}}"+"""
@@ -83,7 +89,7 @@ h=[f'<div class="kp"><div class="ar">{ar}</div><h1>{e(ad)}</h1><p>{e(mu)}</p><p>
 for i,z in enumerate(Z):
     h.append(f'<section class="b" id="b{i}"><h2>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g'])+(f'<div class="q"><b class="h">Bu ünitede</b><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['he'])+'</ul></div>' if z.get('he') else '')+''.join(bilgi(x) for x in z.get('bl',[])))
     for o in z['o']:
-        h.append('<div class="o">'+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+yz(o["h"][1])+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{yz(o["t"])}</p></div>'))
+        h.append('<div class="o">'+'<div class="cift">'*IKR+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+yz(o["h"][1])+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{tnb(yz(o["t"]))}</p></div>')+'</div>'*IKR)
         if o.get('w'):h.append('<div class="rk">'*RZ+ETI('k','Kelimeler')+'<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>'+'</div>'*RZ)
         if 'k' in o:h+=['<div class="rk">'*RZ]+([] if k=='erbain' and o.get('sh') else [ETI('s','Şerh')])+[f'<p>{yz(x)}</p>' for x in o['k'] if not(o.get('kd') and x.startswith('**İzah:**') and k in('bulug','erbain'))]+['</div>'*RZ]
         if ET:h.append(tekek(o))

@@ -1,0 +1,47 @@
+"""Muhtasaru'l-meânî metnini kurar (depo kökünden): python3 tools/medreseler/kaynak/meani-metin.py  →  kaynak/meani.txt
+Girdi: meani-ham.txt (Hindâvî neşri, Şâmile 147062; yoksa KAY/muh1.txt'den çıkarılır), meani-duzelt.txt (eski => yeni; # sebep), meani-telhis.txt (harekeli Telhîs).
+( ) içi Telhîs metnidir. {sadr ~ acz} beyittir. Harekeli Telhîs, parantezli kelimelere sırayla giydirilir; uymayan kelime haber verilir."""
+import re,os,difflib
+K='tools/medreseler/kaynak/meani';D=os.environ.get('KAY','/home/claude/kay')+'/'
+def nz(w):
+    w=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',w);w=re.sub('[أإآٱ]','ا',w).replace('ى','ي').replace('ة','ه').replace('ؤ','و').replace('ئ','ي');return ''.join(re.findall('[\u0621-\u064a]',w))
+if not os.path.exists(K+'-ham.txt'):
+    t=open(D+'muh1.txt',encoding='utf8').read().split('#META#Header#End#')[1];t=re.sub(r'\n~~',' ',t);t=re.sub(r'ms\d+|PageV\d+P\d+|\(\*\)|### \|+[^\n]*','',t)
+    t=re.sub(r'\n# ','\n¶',t);t=re.sub(r'\s*\n\s*(?!¶)',' ',t).replace('¶','');t=re.sub(r'[ \t]+',' ',t);t=re.sub(r'\bفى\b','في',t);t=re.sub(r' ([،؛:.)؟])',r'\1',re.sub(r'\( ','(',t))
+    # son yâ imlâsı Kum neşrinden (Hindâvî ى yazar): aynı kelimenin karşılığı ي ise ي; شىء → شيء
+    u=re.sub(r'ms\d+|PageV\d+P\d+','',re.sub(r'\n~~',' ',open(D+'muh3.txt',encoding='utf8').read().split('#META#Header#End#')[1]))
+    R='[\u0621-\u065f\u0670]+';A=list(re.finditer(R,t));B=re.findall(R,u);E={}
+    for o,i,j,a,b in difflib.SequenceMatcher(None,[nz(x[0]) for x in A],[nz(x) for x in B],autojunk=False).get_opcodes():
+        if o=='equal':
+            for q in range(j-i):
+                if A[i+q][0][-1]=='ى' and B[a+q][-1]=='ي':E[i+q]=A[i+q][0][:-1]+'ي'
+    c=[];p=0
+    for i,x in enumerate(A):c+=[t[p:x.start()],E.get(i,x[0])];p=x.end()
+    t=re.sub('ىء','يء',''.join(c)+t[p:])
+    t=re.sub(r'(?m)^(?!.*%~%.*%~%)([^()\n]{8,75}) %~% ([^()\n]{8,75})$',r'{\1 ~ \2}',t)
+    open(K+'-ham.txt','w',encoding='utf8').write('\n'.join(x.strip() for x in t.split('\n') if x.strip())+'\n')
+t=open(K+'-ham.txt',encoding='utf8').read()
+for n,l in enumerate(open(K+'-duzelt.txt',encoding='utf8'),1):
+    l=l.split(' # ')[0].rstrip('\n')
+    if not l.strip() or l[0]=='#':continue
+    a,b=[x.strip() for x in l.split('=>')];c=t.count(a)
+    if c!=1:print('DÜZELTME',n,'yer sayısı',c,a[:60])
+    t=t.replace(a,b,1)
+t=re.sub(r'"\s*([^"\n]{1,90}?)\s*"',r'«\1»',t)   # Hindâvî'nin düz tırnağı
+if os.path.exists(K+'-telhis.txt'):
+    H=[w for l in open(K+'-telhis.txt',encoding='utf8') if l.strip() and l[0]!='#' for w in l.split()];HN=[nz(w) for w in H];H=[w for w,n in zip(H,HN) if n];HN=[n for n in HN if n]
+    T=re.split(r'(\s+|[(){}~])',t);ic=0;Y=[]
+    for i,x in enumerate(T):
+        if x=='(':ic=1
+        elif x==')':ic=0
+        elif ic and nz(x):Y.append(i)
+    Y=Y[:int(len(HN)*1.3)+40];P=[nz(T[i]) for i in Y];s=difflib.SequenceMatcher(None,P,HN,autojunk=False);son=0
+    for o,i,j,a,b in s.get_opcodes():
+        if o=='equal':
+            for q in range(j-i):
+                h=re.sub('[^\u0621-\u065f\u0670]','',H[a+q]);x=T[Y[i+q]];m=re.search('[\u0621-\u065f\u0670]+',x);T[Y[i+q]]=x[:m.start()]+h+x[m.end():]
+            son=b
+        elif a<len(HN):print('TELHÎS FARKI  metin:',' '.join(P[i:j])[:120],'| telhîs:',' '.join(H[a:b])[:120])
+    print('harekeli Telhîs',len(HN),'kelime');t=''.join(T)
+b='# Muhtasaru\'l-meânî (مختصر المعاني), Sa‘düddîn et-Teftâzânî (ö. 792/1390); metin: Kazvînî, Telhîsü\'l-Miftâh\n# Nüshalar ve farklar: meani-notlar.txt. ( ) içi Telhîs, dışı Teftâzânî; {sadr ~ acz} beyit. meani-metin.py kurar, elle değiştirilmez.\n'
+open(K+'.txt','w',encoding='utf8').write(b+t);print(len(t.split()),'kelime')
