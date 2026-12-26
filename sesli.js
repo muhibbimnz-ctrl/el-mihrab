@@ -329,7 +329,14 @@ var mul='',oku='',sira='one',SIRA={one:'Önerilen',ad:'Ada göre (elif-bâ)',bol
 function okuyucular(k){if(k.iaar)return[];if(k.kay==='ia')return['LibriVox gönüllüleri'];var a=normA(k.y[0]||'');return(k.yz||[]).filter(function(x){return x&&normA(x)!==a&&k.y.indexOf(x)<0})}
 function muellif(k){return k.y[0]||'—'}
 function uygun(k){var nq=norm(q);return bolumde(k)&&(!raf||k.r.indexOf(raf)>=0)&&(!mul||muellif(k)===mul)&&(!oku||okuyucular(k).indexOf(oku)>=0)&&(!nq||eslesir(ararMetin(k),nq))}
-function sirala(L){var c=L.slice();if(sira==='ad')c.sort(function(a,b){return String(a.t).localeCompare(String(b.t),'ar')});else if(sira==='bol')c.sort(function(a,b){return(b.lz&&b.n||b.p.length)-(a.lz&&a.n||a.p.length)});else if(sira==='yeni')c.sort(function(a,b){return(+b.z||0)-(+a.z||0)});return c}
+/* 30. tur (26 Aralık 2026, kullanıcı kararı): Selefî müelliflerin kitap ve şerhleri her rafta, aramada, “Yeni eklenenler”de, Müellifler'de ve Okuyucular'da en altta durur.
+   ihg listesi (IslamHouse geniş) bütünüyle Selefî sayılır; yalnız KLASIK_IH'e uyan düz metin okumaları (Tuhfetü'l-Etfâl, Cezeriyye, Şâtıbiyye, Riyâzü's-Sâlihîn…) yerinde kalır.
+   Öteki kaynaklarda müellif adına bakılır (İbn Teymiyye ve İbnü'l-Kayyim dahil). Yeni ad gerekirse SELEFI'ye eklenir. */
+var SELEFI=/ابن تيميه|ابن (ال)?قيم|ابن باز|العثيمين|الفوزان|الالباني|ناصر السعدي|ابن جبرين|العصيمي|العنقري|البراك|الراجحي|ال الشيخ|ابن مانع|احمد الحكمي|حافظ الحكمي|الوادعي|المدخلي|عبد المحسن البدر|العباد|بكر بن عبد الله ابو زيد|بن وهف القحطاني|ابن ضويان|مجمع الملك فهد|مركز تفسير|السويلم/;
+var KLASIK_IH=/الجمزوري|ابن الجزري|خلف الشاطبي|ابن البنا الحنبلي|زكريا النووي|رياض الصالحين|الالبيري|بلوغ المرام|^تفسير ابن كثير ابن كثير$/;
+function selefi(k){if(k._sl==null){var y=normA((k.y||[]).join(' ')),m=normA(k.t)+' '+y;k._sl=SELEFI.test(y)||!!k.ihg&&(!!k.serh||!KLASIK_IH.test(m))?1:0}return k._sl}
+function altaAl(L,f){f=f||selefi;return L.filter(function(x){return!f(x)}).concat(L.filter(function(x){return f(x)}))}
+function sirala(L){var c=L.slice();if(sira==='ad')c.sort(function(a,b){return String(a.t).localeCompare(String(b.t),'ar')});else if(sira==='bol')c.sort(function(a,b){return(b.lz&&b.n||b.p.length)-(a.lz&&a.n||a.p.length)});else if(sira==='yeni')c.sort(function(a,b){return(+b.z||0)-(+a.z||0)});return altaAl(c)}
 var SV_K='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>',SV_B='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 7c-2.5-1.6-5.5-2-9-2v13c3.5 0 6.5.4 9 2 2.5-1.6 5.5-2 9-2V5c-3.5 0-6.5.4-9 2zM12 7v13"/></svg>',SV_O='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 function satir(k){var st=S.k[k.id],y=0,en=ltr(k),fav=S.fav.indexOf(k.id)>=0;if(st&&k.p.length&&!k.lz)y=Math.round(100*((st.b||[]).length)/k.p.length);
  var n=k.p.length,bt=boy(k),ust=k.tr&&!en?'<b>'+esc(k.tr)+'</b><span class="ar2" lang="ar">'+esc(k.t)+'</span>':'<b'+(en?'':' class="ar" lang="ar"')+'>'+esc(k.t)+'</b>';
@@ -347,8 +354,8 @@ function ciz(){var ic=$('#skIc');if(!KAT){return}basYaz();
  if(sek==='kat'){var RL=RAFLAR.map(function(r){return[r,BK_.filter(function(k){return k.r.indexOf(r[0])>=0}).length]}).filter(function(x){return x[1]&&(!B||B.r.indexOf(x[0][0])>=0)&&(!nq||norm(x[0][1]+' '+RAF_AR[x[0][0]]).indexOf(nq)>=0)});
   sayiYaz(RL.length);ic.innerHTML=RL.length?'<div class="sk-kat">'+RL.map(function(x){var r=x[0][0],_;return'<button type="button" data-r="'+r+'" style="--kr:'+(KAT_RENK[r]||KAT_RENK.kitap)+'"><span class="sk-kem">'+katIkon(r)+'</span><span class="sk-kad"><b>'+esc(x[0][1])+'</b><small>'+x[1].toLocaleString('tr-TR')+' kitap</small></span>'+(RAF_AR[r]&&RAF_AR[r]!==x[0][1]?'<span class="sk-ar" lang="ar">'+esc(RAF_AR[r])+'</span>':'<span></span>')+'<i class="sk-ok" aria-hidden="true"></i></button>'}).join('')+'</div>'+(!B&&!nq?'<a class="sk-en" href="sesli.html?bolum=ingilizce" dir="ltr"><b>English audiobooks</b><span>İngilizce sesli kitaplar ayrı bölümde ›</span></a>':''):'<div class="sk-bos">Bu aramaya uyan kategori yok.</div>';
   $$('[data-r]',ic).forEach(function(d){d.onclick=function(){raf=d.dataset.r;mul='';oku='';sekGec('kitap');rafY=katAc(function(){rafY=null;raf='';sekGec('kat')})}});return}
- if(sek==='mul'||sek==='oku'){var M={};BK_.forEach(function(k){(sek==='mul'?[muellif(k)]:okuyucular(k)).forEach(function(a){if(a&&a!=='—')M[a]=(M[a]||0)+1})});
-  var A_=Object.keys(M).filter(function(a){return!nq||eslesir(ararMetin({t:'',y:[a],d:'',r:[]}),nq)}).sort(function(a,b){return(M[b]-M[a])||a.localeCompare(b,'ar')});sayiYaz(A_.length);
+ if(sek==='mul'||sek==='oku'){var M={},US={};BK_.forEach(function(k){(sek==='mul'?[muellif(k)]:okuyucular(k)).forEach(function(a){if(a&&a!=='—'){M[a]=(M[a]||0)+1;if(!selefi(k))US[a]=1}})});
+  var A_=Object.keys(M).filter(function(a){return!nq||eslesir(ararMetin({t:'',y:[a],d:'',r:[]}),nq)}).sort(function(a,b){return(US[b]||0)-(US[a]||0)||(M[b]-M[a])||a.localeCompare(b,'ar')});sayiYaz(A_.length);
   ic.innerHTML=A_.length?'<div class="sk-ls">'+A_.slice(0,goster).map(function(a,i){return adSatir(a,M[a],'data-a="'+i+'"',/[؀-ۿ]/.test(a))}).join('')+'</div>'+(A_.length>goster?'<button class="sk-dh" id="skDh">Daha fazla göster ('+(A_.length-goster)+')</button>':''):'<div class="sk-bos">'+(sek==='mul'?'Müellif':'Okuyucu')+' bulunamadı.</div>';
   $$('[data-a]',ic).forEach(function(d){d.onclick=function(){var a=A_[+d.dataset.a];if(sek==='mul'){mul=a;oku=''}else{oku=a;mul=''}raf='';sekGec('kitap')}});daha(ic);return}
  /* Kitaplar */
@@ -357,7 +364,7 @@ function ciz(){var ic=$('#skIc');if(!KAT){return}basYaz();
  if(F.length)h+='<div class="sk-fil">'+F.map(function(f){return'<span dir="auto">'+esc(f[1])+'<button data-f="'+f[0]+'" aria-label="Kaldır">✕</button></span>'}).join('')+'</div>';
  var devam=Object.keys(S.k).map(function(i){return[BYID[i],S.k[i]]}).filter(function(x){return x[0]&&x[1].son&&bolumde(x[0])}).sort(function(a,b){return b[1].son-a[1].son}).slice(0,2);
  if(!q&&!F.length&&devam.length)h+=susBas('Dinlemeye devam et')+'<div class="sk-ls">'+devam.map(function(x){return satir(x[0])}).join('')+'</div>';
- if(!q&&!F.length&&!B){var YN=KAT.kitaplar.filter(function(k){return k.yeni}).sort(function(a,b){return b.yeni-a.yeni});
+ if(!q&&!F.length&&!B){var YN=altaAl(KAT.kitaplar.filter(function(k){return k.yeni}).sort(function(a,b){return b.yeni-a.yeni}));
   h+='<div class="sk-cip">'+RAFLAR.filter(function(r){return KAT.kitaplar.some(function(k){return k.r.indexOf(r[0])>=0})}).map(function(r){return'<button type="button" data-cr="'+r[0]+'">'+esc(r[1])+'</button>'}).join('')+'</div>';
   if(YN.length)h+=susBas('Yeni eklenenler','<button type="button" class="sk-tm" data-yn>Tümü ›</button>')+'<div class="sk-raf">'+YN.slice(0,14).map(kart).join('')+'</div>';
   h+=susBas('Bütün kitaplar')}
