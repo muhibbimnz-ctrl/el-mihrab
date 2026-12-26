@@ -39,8 +39,11 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-019 | Teyemmüm: mahiyeti ve özürler | 1/108–112 | evet | yapılmadı | yapılmadı |
 | 1-020 | Teyemmümün yapılışı, neyle ve niyeti | 1/112–116 | evet | yapılmadı | yapılmadı |
 | 1-021 | Teyemmümün vakti, bozulması, suyun aranması | 1/116–121 | evet | yapılmadı | yapılmadı |
+| 1-022 | Mestler üzerine mesh | 1/121–124 | evet | yapılmadı | yapılmadı |
+| 1-023 | Meshin şartı, sargı, sarık | 1/124–128 | evet | yapılmadı | yapılmadı |
+| 1-024 | Meshin süresi, bozulması, yırtık | 1/128–132 | evet | yapılmadı | yapılmadı |
 
-**Sıradaki:** 1/121, mestler üzerine mesh (metin page_id 116’ya kadar indirildi). Denetimler geçti: kur.py hata 0, fark.py açıklanmayan 0. Kullanıcı (26.12.2026) PDF’lerin ciltlere bölünmesine izin verdi; birinci PDF cildi Tahâret kitabı olacak, o cilt bitip iki defa okununca yayınlanır.
+**Sıradaki:** 1/132, hayız bâbı (metin page_id 132’ye kadar indirildi, metin-1.txt 1/132’ye kadar kurulu; önce al.py, metin-kur.py). Denetimler geçti: kur.py hata 0, fark.py açıklanmayan 0. Kullanıcı (26.12.2026) PDF’lerin ciltlere bölünmesine izin verdi; 24 ünite 396 PDF sayfası tuttu, basılı cilt tek PDF’e sığmaz; birinci PDF cildi Tahâret kitabı olacak (fethbab_pdf.py’ye bölme henüz yazılmadı), o cilt bitip iki defa okununca yayınlanır.
 Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
 
 ## Yayın günü yapılacak
