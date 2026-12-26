@@ -1,58 +1,4 @@
 # ŞERHU'L-EZHERİYYE — 2. kısım. kaynak/ezheriyye-unite'den serh-kur.py ile derlenir, elle değiştirilmez
-## الْمُرَكَّبُ وَالْمُعْرَبُ | Mürekkebin kısımları; mu‘reb ve mebnî isim
-g: Mürekkeb lafız üç kısımdır. Bunların ardından nahvin asıl konusuna, kelimenin sonunun değişmesine geçilir.
-bs: İzâfî, mezcî ve isnâdî terkip
-p: (وَالْمُرَكَّبُ ثَلَاثَةُ أَقْسَامٍ): الْأَوَّلُ: (إِضَافِيٌّ)، وَهُوَ كُلُّ كَلِمَتَيْنِ نُزِّلَتْ ثَانِيَتُهُمَا مَنْزِلَةَ التَّنْوِينِ مِمَّا قَبْلَهَا (كَـ«غُلَامِ زَيْدٍ»)، بِجَامِعِ أَنَّ الْمُضَافَ إِلَيْهِ وَالتَّنْوِينَ كُلٌّ مِنْهُمَا مُلَازِمٌ حَالَةً وَاحِدَةً وَالْإِعْرَابُ عَلَى مَا قَبْلَهُ. وَالثَّانِي: (مَزْجِيٌّ)، وَهُوَ كُلُّ كَلِمَتَيْنِ نُزِّلَتْ ثَانِيَتُهُمَا مَنْزِلَةَ تَاءِ التَّأْنِيثِ مِمَّا قَبْلَهَا (كَـ«بَعْلَبَكَّ»)، بِجَامِعِ أَنَّ الْجُزْءَ الْأَوَّلَ مُلَازِمٌ حَالَةً وَاحِدَةً وَهِيَ الْفَتْحُ وَالْإِعْرَابُ عَلَى الْجُزْءِ الثَّانِي. وَالثَّالِثُ: (إِسْنَادِيٌّ)، وَهُوَ كُلُّ كَلِمَتَيْنِ أُسْنِدَتْ إِحْدَاهُمَا إِلَى الْأُخْرَى (كَـ «قَامَ زَيْدٌ»).
-t: **Mürekkeb üç kısımdır.** Birincisi **izâfîdir**. O, ikincisi kendisinden önceki kelimeye göre tenvinin yerine konmuş olan iki kelimedir: «غُلَامُ زَيْدٍ» **gibi**. Aralarındaki ortak yön, muzâfun ileyh ile tenvinin her birinin tek bir hâl üzere kalması ve i‘râbın ondan öncekinde olmasıdır. İkincisi **mezcîdir**. O, ikincisi kendisinden önceki kelimeye göre te’nîs tâsının yerine konmuş olan iki kelimedir: «بَعْلَبَكُّ» **gibi**. Ortak yön, birinci cüzün tek bir hâl, yani fetha üzere kalması ve i‘râbın ikinci cüzde olmasıdır. Üçüncüsü **isnâdîdir**. O, biri öbürüne isnâd edilmiş iki kelimedir: «قَامَ زَيْدٌ» **gibi**.
-w: إِضَافِيٌّ = tamlama yoluyla olan; مَزْجِيٌّ = kaynaştırma yoluyla olan; إِسْنَادِيٌّ = hüküm bağıyla olan; نُزِّلَتْ مَنْزِلَةَ = onun yerine kondu; بِجَامِعِ = ortak yön şu olmak üzere; مُلَازِمٌ = üzerinden ayrılmayan
-k: Benzetmenin faydası i‘râbın nerede görüneceğini öğretmesidir. İzâfî terkipte değişen birinci kelimedir: «جَاءَ غُلَامُ زَيْدٍ», «رَأَيْتُ غُلَامَ زَيْدٍ». Mezcî terkipte ise iki kelime tek kelime gibi olur, birincinin sonu fetha üzere kalır, değişen ikincinin sonudur.[^1]
-k: «بَعْلَبَكّ» Şam diyarında bir şehrin adıdır; «بَعْل» bir putun, «بَكّ» o yerin sahibinin adıdır.[^2] Bu tür isimler gayr-i munsariftir: damme ile merfû‘, fetha ile mansûb ve mecrûr olur, tenvin almaz.[^1]
-kd: Birinci cüzün sonu yâ ise fetha değil sükûn üzere kalır: «مَعْدِي كَرِبَ». İkinci cüz «وَيْهِ» ise meşhur söyleyişte kesre üzere mebnîdir: «سِيبَوَيْهِ».[^1]
-kd: İsnâdî terkip bir kişiye ad olursa değişmez, eski hâli üzere hikâye edilir: «تَأَبَّطَ شَرًّا» ve «شَابَ قَرْنَاهَا» gibi.[^3]
-tb: Üç terkipte i‘râbın yeri
-| Terkip | Misal | İ‘râb nerede görünür? |
-| İzâfî | غُلَامُ زَيْدٍ | Birinci kelimede |
-| Mezcî | بَعْلَبَكُّ | İkinci cüzde |
-| İsnâdî | قَامَ زَيْدٌ | Ad olunca hiçbirinde, takdir edilir |
-ky: تص 1/130 | mezcî terkibin tarifi ve i‘râbı
-ky: عط 244 | Ba‘lebek adının açıklaması
-ky: عط 245 | isnâdî terkibin ad olması
-bs: Mu‘reb isim
-p: ثُمَّ الِاسْمُ قِسْمَانِ: مُعْرَبٌ وَمَبْنِيٌّ، وَلَا ثَالِثَ لَهُمَا، خِلَافًا لِقَوْمٍ ذَهَبُوا إِلَى أَنَّ الْمُضَافَ إِلَى يَاءِ الْمُتَكَلِّمِ لَيْسَ مُعْرَبًا وَلَا مَبْنِيًّا وَسَمَّوْهُ خَصِيًّا. (وَالْمُعْرَبُ مِنَ الْأَسْمَاءِ مَا تَغَيَّرَ آخِرُهُ) حَقِيقَةً كَآخِرِ «زَيْدٍ»، أَوْ مَجَازًا كَآخِرِ «يَدٍ» (بِعَامِلٍ يَقْتَضِي رَفْعَهُ أَوْ نَصْبَهُ أَوْ جَرَّهُ)، تَقُولُ: «جَاءَ زَيْدٌ» وَ«رَأَيْتُ زَيْدًا» وَ«مَرَرْتُ بِزَيْدٍ»، وَتَقُولُ: «طَالَتْ يَدٌ» وَ«قَبَّلْتُ يَدًا» وَ «نَظَرْتُ إِلَى
-t: Sonra isim iki kısımdır: mu‘reb ve mebnî. Bu ikisinin üçüncüsü yoktur. Bir topluluk buna muhaliftir; onlar mütekellim yâsına muzâf olan ismin ne mu‘reb ne de mebnî olduğunu söylemiş ve ona “hasî” adını vermiştir. **İsimlerden mu‘reb, onun ref‘ini, nasbını veya cerrini gerektiren bir âmil sebebiyle sonu değişendir.** Bu son, «زَيْد»in sonu gibi hakikaten son olabilir veya «يَد»in sonu gibi mecazen son olabilir. «جَاءَ زَيْدٌ», «رَأَيْتُ زَيْدًا» ve «مَرَرْتُ بِزَيْدٍ» dersin. «طَالَتْ يَدٌ» (bir el uzandı), «قَبَّلْتُ يَدًا» (bir el öptüm) ve «نَظَرْتُ إِلَى يَدٍ» (bir ele baktım) dersin.
-w: مُعْرَبٌ = i‘râb alan, sonu değişen; مَبْنِيٌّ = sonu değişmeyen; عَامِلٍ = kendisinden sonraki kelimenin i‘râbını gerektiren; يَقْتَضِي = gerektirir; آخِرُهُ = sonu
-k: Tarifte iki kayıt vardır: sonun değişmesi ve bunun bir âmil sebebiyle olması. **Âmil**, i‘râbı isteyen mânâyı meydana getiren kelimedir. «رَأَيْتُ زَيْدًا»da «رَأَيْتُ» fiili Zeyd’i görülen, yani mef‘ûl yapmıştır; mef‘ûl olmak da nasb ister.[^1] “Değişme” harekenin değişmesi olduğu gibi, «أَبُوكَ - أَبَاكَ - أَبِيكَ» misalinde olduğu gibi harfin değişmesi de olur.
-k: «يَد»in aslı «يَدْيٌ»dür. Son harfi olan yâ düşmüş, i‘râb dâl harfine geçmiştir. Bu yüzden dâl, hakikatte kelimenin ortası olduğu hâlde hükmen sonudur. Müellif “mecazen” derken bunu kasteder.[^2]
-kd: Mütekellim yâsına muzâf olan isim («غُلَامِي») cumhûra göre mukadder harekelerle mu‘rebdir. Ne mu‘reb ne mebnî diyenler, sonunda i‘râb görünmediğine ve mebnî olması için sebep de bulunmadığına bakmışlardır. Mebnî bir kelimeye muzâf olduğu için mebnî sayanlar da vardır.[^3]
-tb: Misalin i‘râbı: قَبَّلْتُ يَدًا
-| Kelime | Görevi | İ‘râbı | Alâmeti |
-| قَبَّلْ | Mâzî fiil | Mebnî | Sükûn üzere |
-| ـتُ | Fâil | Mahallen merfû‘ | Damme üzere mebnî |
-| يَدًا | Mef‘ûlün bih | Mansûb | Fetha |
-ky: عط 252 | âmilin tarifi ve misali
-ky: عط 251 | yed kelimesinin aslı
-ky: عط 249 | mütekellim yâsına muzâf ismin hükmü
-bs: İki yerden değişen isim ve mebnî isim
-p: يَدٍ». وَاخْتُلِفَ فِي «امْرِئٍ» وَ«ابْنِمٍ» فِي قَوْلِكَ: «جَاءَ امْرُؤٌ وَابْنُمٌ» وَ«رَأَيْتُ امْرَأً وَابْنَمًا» وَ«مَرَرْتُ بِامْرِئٍ وَابْنِمٍ»، فَقَالَ الْبَصْرِيُّونَ: حَرَكَةُ مَا قَبْلَ الْآخِرِ إِتْبَاعٌ لِحَرَكَةِ الْآخِرِ، وَهُوَ الصَّحِيحُ، وَقَالَ الْكُوفِيُّونَ: مُعْرَبٌ مِنْ مَكَانَيْنِ. (وَالْمَبْنِيُّ) - وَسَيَأْتِي بَيَانُهُ - (بِخِلَافِهِ)، وَهُوَ مَا لَمْ يَتَغَيَّرْ آخِرُهُ لَفْظًا أَوْ تَقْدِيرًا نَحْوُ: «جَاءَ هٰؤُلَاءِ» وَ«رَأَيْتُ هٰؤُلَاءِ» وَ«مَرَرْتُ بِهٰؤُلَاءِ» بِكَسْرِ الْهَمْزَةِ فِي الْأَحْوَالِ الثَّلَاثَةِ.
-t: «امْرُؤٌ» (kişi) ve «ابْنُمٌ» (oğul) kelimelerinde ihtilaf edilmiştir. «جَاءَ امْرُؤٌ وَابْنُمٌ», «رَأَيْتُ امْرَأً وَابْنَمًا» ve «مَرَرْتُ بِامْرِئٍ وَابْنِمٍ» dersin. Basralılar, “Sondan bir önceki harfin harekesi, sonun harekesine uymaktan ibarettir” demiştir; sahih olan budur. Kûfeliler ise “İki yerden mu‘rebdir” demiştir. **Mebnî** ise, ileride açıklanacağı üzere, **bunun aksidir**; sonu lafzen veya takdiren değişmeyendir. «جَاءَ هٰؤُلَاءِ», «رَأَيْتُ هٰؤُلَاءِ» ve «مَرَرْتُ بِهٰؤُلَاءِ» gibi; hemze üç hâlde de kesrelidir.
-w: امْرُؤٌ = kişi, adam; ابْنُمٌ = oğul («ابْن»in mîm eklenmiş şekli); إِتْبَاعٌ = bir harekeyi başkasına uydurmak; مِنْ مَكَانَيْنِ = iki yerden
-k: Bu iki kelimede sondan önceki harf de değişir: «امْرُؤٌ, امْرَأً, امْرِئٍ». Basralılara göre i‘râb bir tanedir ve sondadır. Önceki harfin değişmesi yalnız ses uyumu içindir. et-Tasrîh de bu iki kelimeyi, bir harekenin kendisinden sonrakine uymasına misal gösterir.[^1]
-k: «هٰؤُلَاءِ» fâil, mef‘ûl veya mecrûr olduğunda hep kesrelidir. Bu kesre cer alâmeti değildir. Böyle isimler için “mahallen merfû‘, mahallen mansûb, mahallen mecrûr” denir; i‘râbın yeri vardır, fakat kelime onu göstermez. İsm-i işaretin mebnî oluşu, işaret mânâsı bir harfin hakkı olduğundan ismin harfe benzemesine bağlanır.[^2]
-ky: تص 2/216 | imru ve ibnümde öncekinin sonrakine uyması
-ky: عط 301 | ism-i işaretin mebnî oluşunun sebebi
-oz: İzâfî terkipte i‘râb birinci kelimede, mezcî terkipte ikinci cüzdedir.
-oz: Mu‘reb, âmil sebebiyle sonu değişen; mebnî, sonu değişmeyen kelimedir.
-oz: «غُلَامِي» gibi isimler cumhûra göre mukadder hareke ile mu‘rebdir.
-oz: «امْرُؤٌ» kelimesinde sondan önceki hareke, sonun harekesine uyar; i‘râb tektir.
-oz: Mebnî isim cümlede mahallen i‘râb alır.
-al: «بَعْلَبَكّ» kelimesini «فِي»den sonra okuyunuz ve i‘râbını söyleyiniz. | «فِي بَعْلَبَكَّ» denir; gayr-i munsarif olduğu için fetha ile mecrûrdur.
-al: «رَأَيْتُ هٰؤُلَاءِ» cümlesinde «هٰؤُلَاءِ» niçin fethalı okunmaz? | Mebnîdir, sonu değişmez. Kesre üzere mebnî, mahallen mansûbdur.
-al: «سَمِعْتُ كَلَامَ امْرِئٍ» cümlesinde râ harfi niçin kesrelidir? | Son harf olan hemze muzâfun ileyh olduğu için kesrelidir; râ ona uymuştur.
-s: «غُلَامُ زَيْدٍ» hangi terkiptir? | İzâfî | Mezcî | İsnâdî | Atfî || İkinci kelime muzâfun ileyhtir.
-s: «يَدٌ» kelimesinde i‘râb niçin “mecazen son” olan harftedir? | Asıl son harfi düştüğü için | Mebnî olduğu için | Harf olduğu için | Müennes olduğu için || Aslı «يَدْيٌ»dür.
-s: Mebnî ismin tarifi nedir? | Sonu âmil sebebiyle değişmeyen isim | Tenvin alan isim | Üç harfli isim | Yalnız fâil olan isim || «هٰؤُلَاءِ» gibi.
-s: «حَضَرَ امْرُؤٌ» cümlesindeki i‘râb Basralılara göre nerededir? | Hemzede | Râda | İkisinde | Hiçbirinde || Râ hemzeye uymuştur.
-
 ## الْإِعْرَابُ الظَّاهِرُ وَالْمُقَدَّرُ فِي الْأَسْمَاءِ | İsimlerde görünen ve takdir edilen i‘râb
 g: Mu‘reb ismin i‘râbı ya söylenir ya da takdir edilir. Takdirin sebebi ya imkânsızlık ya da ağırlıktır.
 bs: İ‘râbı görünen isimler
@@ -435,3 +381,118 @@ s: Dammenin ref‘ alâmeti olduğu yerler kaçtır? | Dört | Üç | İki | Bir
 s: Cem‘-i müennes sâlimde hangi aslî alâmet bulunmaz? | Fetha | Damme | Kesre | İkisi de || Nasbı kesre iledir.
 s: «يَعُوذُونَ بِرِجَالٍ» ibaresinde «رِجَال» nasıl bir kelimedir? | Munsarif cem‘-i teksîr | Gayr-i munsarif | Tesniye | Cem‘-i müennes sâlim || Bu yüzden kesre ile mecrûrdur.
 s: «عَرَفَات» gibi bir özel isim gayr-i munsarif sayılırsa cerri ne ile olur? | Tenvinsiz fetha | Tenvinli kesre | Yâ | Damme || Cemi mânâsı gözetilmemiş olur.
+
+## الْعَلَامَاتُ الْفَرْعِيَّةُ: الْوَاوُ وَالْأَلِفُ | Fer‘î alâmetler; vâv ve elif
+g: Aslî alâmetin mümkün olmadığı yerde başka bir şey onun yerine geçer. Bunlara fer‘î alâmetler denir ve sayıları yedidir.
+bs: Yedi fer‘î alâmet
+p: (وَأَمَّا الْعَلَامَاتُ الْفُرُوعُ فَسَبْعٌ): أَرْبَعَةُ أَحْرُفٍ وَحَرَكَتَانِ وَحَذْفٌ، فَالْأَحْرُفُ (الْوَاوُ وَالْأَلِفُ وَالْيَاءُ وَالنُّونُ)، وَالْحَرَكَتَانِ (الْكَسْرَةُ نِيَابَةً عَنِ الْفَتْحَةِ) فِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ، (وَالْفَتْحَةُ نِيَابَةً عَنِ الْكَسْرَةِ) فِيمَا لَا يَنْصَرِفُ، وَالسَّابِعَةُ (الْحَذْفُ). فَهٰذِهِ السَّبْعَةُ تَنُوبُ عَنِ الْحَرَكَاتِ الثَّلَاثِ وَعَنِ السُّكُونِ، فَمِنْهَا مَا يَنُوبُ عَنِ الضَّمَّةِ، وَمِنْهَا مَا يَنُوبُ عَنِ الْفَتْحَةِ، وَمِنْهَا مَا يَنُوبُ عَنِ الْكَسْرَةِ، وَمِنْهَا مَا يَنُوبُ عَنِ السُّكُونِ. (فَيَنُوبُ عَنِ الضَّمَّةِ ثَلَاثَةٌ: الْوَاوُ وَالْأَلِفُ وَالنُّونُ)، وَسَيَأْتِي أَمْثِلَتُهَا، (وَيَنُوبُ عَنِ الْفَتْحَةِ أَرْبَعَةٌ: الْكَسْرَةُ وَالْيَاءُ وَالْأَلِفُ وَحَذْفُ النُّونِ) كَمَا سَيَأْتِي، (وَيَنُوبُ عَنِ الْكَسْرَةِ اثْنَتَانِ: الْفَتْحَةُ وَالْيَاءُ، وَيَنُوبُ عَنِ السُّكُونِ وَاحِدَةٌ وَهِيَ حَذْفُ الْحَرْفِ) الْأَخِيرِ. وَلَهَا مَوَاضِعُ تَكُونُ فِيهَا.
+t: **Fer‘î alâmetler yedidir:** dört harf, iki hareke ve bir hazif. Harfler **vâv, elif, yâ ve nûndur**. İki hareke, cem‘-i müennes sâlimde **fethanın yerine geçen kesre** ve gayr-i munsarifte **kesrenin yerine geçen fethadır**. Yedincisi **haziftir**. Bu yedisi üç harekenin ve sükûnun yerine geçer: bir kısmı dammenin, bir kısmı fethanın, bir kısmı kesrenin, bir kısmı da sükûnun yerine geçer. **Dammenin yerine üçü geçer: vâv, elif ve nûn;** misalleri gelecektir. **Fethanın yerine dördü geçer: kesre, yâ, elif ve nûnun hazfi;** bunlar da gelecektir. **Kesrenin yerine ikisi geçer: fetha ve yâ. Sükûnun yerine biri geçer; o da son harfin hazfidir.** Bunların bulunduğu yerler vardır.
+w: الْفُرُوعُ = fer‘î olanlar, asıldan sonra gelenler; نِيَابَةً عَنْ = -in yerine; تَنُوبُ = yerine geçer; الْحَذْفُ = düşürme
+k: Vâv, elif ve yâ sırasıyla damme, fetha ve kesrenin uzatılmasından doğar; bu yüzden harekelerin yerini en kolay bunlar tutar. Nûn da ses gizliliği ve gunnede bu harflere benzediği için onlara katılmıştır.[^1]
+tb: Hangi alâmet neyin yerine geçer?
+| Asıl | Yerine geçenler |
+| Damme (ref‘) | Vâv, elif, nûn |
+| Fetha (nasb) | Kesre, yâ, elif, nûnun hazfi |
+| Kesre (hafd) | Fetha, yâ |
+| Sükûn (cezm) | Son harfin hazfi (illet harfi veya nûn) |
+ky: عط 328 | harflerin harekelerin yerine geçmesinin sebebi
+bs: Vâvın birinci yeri: cem‘-i müzekker sâlim
+p: (فَالْوَاوُ تَكُونُ عَلَامَةً لِلرَّفْعِ نِيَابَةً عَنِ الضَّمَّةِ فِي مَوْضِعَيْنِ) لَا ثَالِثَ لَهُمَا: الْأَوَّلُ: (فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ) اسْمًا كَانَ أَوْ صِفَةً (نَحْوُ: «جَاءَ الزَّيْدُونَ الْمُسْلِمُونَ»، فَالزَّيْدُونَ الْمُسْلِمُونَ فَاعِلٌ وَالْفَاعِلُ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الْوَاوُ نِيَابَةً عَنِ الضَّمَّةِ)، هٰذَا هُوَ الْمَشْهُورُ.
+t: **Vâv, iki yerde dammenin yerine geçerek ref‘ alâmeti olur;** üçüncüsü yoktur. Birincisi, isim olsun sıfat olsun, **cem‘-i müzekker sâlimdedir:** «جَاءَ الزَّيْدُونَ الْمُسْلِمُونَ» (Müslüman Zeydler geldi) **gibi. «الزَّيْدُونَ الْمُسْلِمُونَ» fâildir, fâil merfû‘dur, ref‘inin alâmeti dammenin yerine geçen vâvdır.** Meşhur olan budur.
+w: الْمُذَكَّرِ السَّالِمِ = müfredi bozulmayan müzekker cemi; الْمَشْهُورُ = âlimler arasında yaygın olan görüş
+k: Bu cemi, müfredin sonuna vâv ve nûn yahut yâ ve nûn eklenerek yapılır. Nûn müfreddeki tenvinin karşılığıdır, i‘râb alâmeti değildir; alâmet vâvdır.[^1]
+kd: Her isim bu şekilde cemilenmez. Özel isim ise akıllı bir müzekkerin adı olmalı, te’nîs tâsından ve terkipten uzak bulunmalıdır: «رَجُلُونَ», «زَيْنَبُونَ», «طَلْحَتُونَ» ve «سِيبَوَيْهُونَ» denmez.[^1]
+kd: “Meşhur olan” sözü başka görüşlerin bulunduğunu bildirir. Bir görüşe göre i‘râb harflerin kendisi değil, onlarda takdir edilen harekelerdir.[^2]
+ky: عق 1/60 | cem‘-i müzekker sâlimin şartları
+ky: عق 1/58 | mukadder harekeyle i‘râb görüşü
+bs: Vâvın ikinci yeri: altı isim
+p: وَالثَّانِي: (فِي الْأَسْمَاءِ السِّتَّةِ، وَهِيَ: أَبُوكَ وَأَخُوكَ وَحَمُوكِ وَفُوكَ وَذُو مَالٍ وَهَنُوكَ)، بِشَرْطِ أَنْ تَكُونَ مُفْرَدَةً مُكَبَّرَةً مُضَافَةً لِغَيْرِ يَاءِ الْمُتَكَلِّمِ (نَحْوُ: «هٰذَا أَبُوكَ وَأَخُوكَ وَحَمُوكِ وَفُوكَ وَذُو مَالٍ وَهَنُوكَ») فِي لُغَةٍ قَلِيلَةٍ حَكَاهَا سِيبَوَيْهِ. فَهٰذِهِ الْأَسْمَاءُ السِّتَّةُ مَرْفُوعَةٌ عَلَى الْخَبَرِيَّةِ، وَعَلَامَةُ رَفْعِهَا الْوَاوُ نِيَابَةً عَنِ الضَّمَّةِ عَلَى الْمَشْهُورِ.
+t: İkincisi **altı isimdedir. Onlar «أَبُوكَ» (baban), «أَخُوكَ» (kardeşin), «حَمُوكِ» (kocanın yakını), «فُوكَ» (ağzın), «ذُو مَالٍ» (mal sahibi) ve «هَنُوكَ»dir** (adı açıkça söylenmeyen şey). Şartı, müfred olmaları, ism-i tasgîr olmamaları ve mütekellim yâsından başkasına muzâf olmalarıdır: «هٰذَا أَبُوكَ وَأَخُوكَ وَحَمُوكِ وَفُوكَ وَذُو مَالٍ وَهَنُوكَ» **gibi**. Sonuncusu, Sîbeveyhi’nin naklettiği az kullanılan bir söyleyişe göredir. Bu altı isim haber olmakla merfû‘dur; meşhur görüşe göre ref‘lerinin alâmeti dammenin yerine geçen vâvdır.
+w: حَمُوكِ = kocanın baban, kardeşin gibi yakını (kadına hitap); فُوكَ = ağzın; ذُو = sahip; هَنُوكَ = anılması hoş görülmeyen şey için kullanılan kinaye; مُكَبَّرَةً = küçültme kalıbında olmayan
+k: Kaydın her kelimesi bir şekli çıkarır. Tesniye veya cemi olursa («أَبَوَانِ», «آبَاءٌ») kendi i‘râbını alır. İzâfetsiz kullanılırsa «جَاءَ أَبٌ» denir, damme ile merfû‘ olur. Mütekellim yâsına muzâf olursa («أَبِي») mukadder hareke alır.[^1] «ذُو» daima açık bir cins isme muzâf olur; «ذُو مَالٍ» misali bu şartı gösterir.[^2]
+k: «حَمُوكِ» kesreli kâf ile okunur, çünkü «حَم» yaygın mânâsıyla kadının kocasının yakınıdır; muhatap kadın olur.[^2]
+kd: «هَن» kelimesinde daha fasih olan, harfle değil hareke ile i‘râbdır: «هَنُكَ, هَنَكَ, هَنِكَ».[^1] İbn Akīl altı ismin harfle i‘râbını meşhur görüş, harfler üzerinde takdir edilen harekelerle i‘râbını ise sahih görüş olarak verir.[^3]
+ky: عط 335 | altı ismin şartları; hen kelimesinin fasih i‘râbı
+ky: عط 334 | zû kelimesinin izâfeti; hamû kelimesindeki kâf
+ky: عق 1/44 | altı ismin i‘râbı hakkındaki iki görüş
+bs: Elifin iki yeri
+p: (وَالْأَلِفُ) تَكُونُ عَلَامَةً لِلرَّفْعِ نِيَابَةً عَنِ الضَّمَّةِ (فِي الْمُثَنَّى) الْمَرْفُوعِ (نَحْوُ: ﴿قَالَ رَجُلَانِ﴾)، فَرَجُلَانِ فَاعِلٌ وَالْفَاعِلُ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الْأَلِفُ نِيَابَةً عَنِ الضَّمَّةِ عَلَى الْمَشْهُورِ. (وَتَكُونُ الْأَلِفُ عَلَامَةً لِلنَّصْبِ نِيَابَةً عَنِ الْفَتْحَةِ فِي الْأَسْمَاءِ السِّتَّةِ) الْمُتَقَدِّمِ ذِكْرُهَا (نَحْوُ: «رَأَيْتُ أَبَاكَ وَأَخَاكَ وَحَمَاكِ وَفَاكَ وَذَا مَالٍ وَهَنَاكَ») فِي لُغَةٍ قَلِيلَةٍ، فَأَبَاكَ وَمَا عُطِفَ عَلَيْهِ مَفْعُولٌ وَالْمَفْعُولُ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْأَلِفُ نِيَابَةً عَنِ الْفَتْحَةِ.
+t: **Elif**, merfû‘ **tesniyede** dammenin yerine geçerek ref‘ alâmeti olur: ﴿قَالَ رَجُلَانِ﴾ (İki adam dedi) **gibi**. «رَجُلَانِ» fâildir, fâil merfû‘dur; meşhur görüşe göre ref‘inin alâmeti dammenin yerine geçen eliftir. **Elif**, daha önce anılan **altı isimde fethanın yerine geçerek nasb alâmeti olur:** «رَأَيْتُ أَبَاكَ وَأَخَاكَ وَحَمَاكِ وَفَاكَ وَذَا مَالٍ وَهَنَاكَ» **gibi**; sonuncusu az kullanılan söyleyişe göredir. «أَبَاكَ» ve ona atfedilenler mef‘ûldür, mef‘ûl mansûbdur, nasbının alâmeti fethanın yerine geçen eliftir.
+w: الْمُثَنَّى = tesniye, iki kişiyi veya şeyi bildiren isim; عُطِفَ عَلَيْهِ = ona atfedildi
+k: **Tesniye**, müfredin sonuna elif ve nûn yahut yâ ve nûn eklenerek “iki” mânâsı veren isimdir. Müfredi mu‘reb olmalı, terkipten uzak bulunmalı ve lafzı ile mânâsı ikincisine uymalıdır. «الْقَمَرَانِ» sözünün güneş ile ay için kullanılması, birini öbürüne galip sayma yoluyladır (tağlîb).[^1]
+kd: Bir görüşe göre tesniyenin i‘râbı elifte değil, eliften önceki harfte takdir edilen dammededir.[^2]
+or: 5:23 | قال رجلان من الذين يخافون | «رَجُلَانِ» fâildir, elif ile merfû‘dur; metindeki misal bu âyettendir.
+tb: Misalin i‘râbı: رَأَيْتُ أَبَاكَ وَأَخَاكَ
+| Kelime | Görevi | İ‘râbı | Alâmeti |
+| رَأَيْتُ | Fiil ve fâil | Fiil mebnî, tâ mahallen merfû‘ | – |
+| أَبَا | Mef‘ûlün bih, muzâf | Mansûb | Elif |
+| ـكَ | Muzâfun ileyh | Mahallen mecrûr | Fetha üzere mebnî |
+| وَ | Atıf harfi | Mebnî | Fetha üzere |
+| أَخَاكَ | «أَبَاكَ»ye ma‘tûf | Mansûb | Elif |
+ky: عط 338 | tesniyenin şartları ve tağlîb
+ky: عط 339 | tesniyenin i‘râbı hakkındaki öbür görüş
+oz: Fer‘î alâmetler vâv, elif, yâ, nûn, kesre, fetha ve haziftir.
+oz: Vâv, cem‘-i müzekker sâlimde ve altı isimde ref‘ alâmetidir.
+oz: Elif, tesniyede ref‘, altı isimde nasb alâmetidir.
+oz: Altı isim müfred, küçültmesiz ve mütekellim yâsından başkasına muzâf olmalıdır.
+al: «جَاءَ أَبِي» cümlesinde «أَبِي» vâv ile merfû‘ mudur? | Değildir. Mütekellim yâsına muzâf olduğundan mukadder damme ile merfû‘dur.
+al: «شَجَرَةٌ» kelimesi niçin vâv ve nûn ile cemilenmez? | Akıllı bir müzekkerin adı veya sıfatı değildir, sonunda te’nîs tâsı da vardır.
+al: «الْأَلِفُ» aynı kelimede hem ref‘ hem nasb alâmeti olur mu? | Aynı kelimede olmaz; tesniyede ref‘, altı isimde nasb alâmetidir.
+al: «رَأَيْتُ أَخًا» denince «أَخ» niçin elif ile değil fetha ile mansûbdur? | İzâfet yoktur; altı isim harfle ancak muzâf olduğunda i‘râb edilir. Buradaki elif, tenvinli fethanın yazı şeklidir.
+s: Fethanın yerine kaç alâmet geçer? | Dört | Üç | İki | Bir || Kesre, yâ, elif ve nûnun hazfi.
+s: «ذُو» neye muzâf olur? | Açık cins isme | Zamire | Fiile | Harfe || «ذُو مَالٍ» gibi.
+s: «قَالَ رَجُلَانِ» ibaresinde ref‘ alâmeti nedir? | Elif | Nûn | Damme | Vâv || Nûn tenvinin karşılığıdır.
+s: Cem‘-i müzekker sâlimdeki nûn nedir? | Müfreddeki tenvinin karşılığı | Ref‘ alâmeti | Te’kid nûnu | Fâil zamiri || Ref‘ alâmeti vâvdır.
+s: Altı isimden hangisinde harekeyle i‘râb daha fasihtir? | هَنٌ | أَبٌ | أَخٌ | ذُو || Vâv ile söylenişini Sîbeveyhi az bir söyleyiş olarak nakletmiştir.
+
+## الْيَاءُ وَالنُّونُ وَنِيَابَةُ الْكَسْرَةِ | Yâ, nûn ve fethanın yerine geçen kesre
+g: Fer‘î alâmetlerden yânın beş, nûnun ve kesrenin birer yeri vardır.
+bs: Yâ ile hafd
+p: (وَالْيَاءُ تَكُونُ عَلَامَةً لِلْخَفْضِ نِيَابَةً عَنِ الْكَسْرَةِ فِي ثَلَاثَةِ مَوَاضِعَ): الْأَوَّلُ: (فِي الْمُثَنَّى) الْمَخْفُوضِ (نَحْوُ: «مَرَرْتُ بِالزَّيْدَيْنِ»)، فَالزَّيْدَيْنِ مَخْفُوضٌ وَعَلَامَةُ خَفْضِهِ الْيَاءُ الْمَفْتُوحُ مَا قَبْلَهَا الْمَكْسُورُ مَا بَعْدَهَا. وَالثَّانِي: (فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ نَحْوُ: «مَرَرْتُ بِالزَّيْدِينَ»)، فَالزَّيْدِينَ مَخْفُوضٌ وَعَلَامَةُ خَفْضِهِ الْيَاءُ الْمَكْسُورُ مَا قَبْلَهَا الْمَفْتُوحُ مَا بَعْدَهَا نِيَابَةً عَنِ الْكَسْرَةِ. وَالثَّالِثُ: (فِي الْأَسْمَاءِ السِّتَّةِ) الْمُتَقَدِّمِ ذِكْرُهَا (نَحْوُ: «مَرَرْتُ بِأَبِيكَ وَأَخِيكَ وَحَمِيكِ وَفِيكَ وَذِي مَالٍ وَهَنِيكَ») فِي لُغَةٍ قَلِيلَةٍ، فَأَبِيكَ وَمَا عُطِفَ عَلَيْهِ مَخْفُوضٌ وَعَلَامَةُ خَفْضِهِ الْيَاءُ نِيَابَةً عَنِ الْكَسْرَةِ.
+t: **Yâ, üç yerde kesrenin yerine geçerek hafd alâmeti olur.** Birincisi mecrûr **tesniyededir:** «مَرَرْتُ بِالزَّيْدَيْنِ» (İki Zeyd’e uğradım) **gibi**. «الزَّيْدَيْنِ» mecrûrdur; hafdının alâmeti, öncesi fethalı, sonrası kesreli yâdır. İkincisi **cem‘-i müzekker sâlimdedir:** «مَرَرْتُ بِالزَّيْدِينَ» (Zeydlere uğradım) **gibi**. «الزَّيْدِينَ» mecrûrdur; hafdının alâmeti, öncesi kesreli, sonrası fethalı, kesrenin yerine geçen yâdır. Üçüncüsü daha önce anılan **altı isimdedir:** «مَرَرْتُ بِأَبِيكَ وَأَخِيكَ وَحَمِيكِ وَفِيكَ وَذِي مَالٍ وَهَنِيكَ» **gibi**; sonuncusu az kullanılan söyleyişe göredir. «أَبِيكَ» ve ona atfedilenler mecrûrdur; hafdının alâmeti kesrenin yerine geçen yâdır.
+w: الْمَفْتُوحُ مَا قَبْلَهَا = öncesi fethalı olan; الْمَكْسُورُ مَا بَعْدَهَا = sonrası kesreli olan; الْمُتَقَدِّمِ ذِكْرُهَا = daha önce anılan
+k: Tesniye ile cemi yâ ile yazılınca harfleri aynı olur: «الزيدين». Onları ayıran harekedir: tesniyede yâdan önce fetha, nûnda kesre; cemide yâdan önce kesre, nûnda fetha bulunur. Cemi daha ağır olduğu için nûnuna hafif olan fetha verilmiştir.[^1]
+kd: Şiirde bunun tersi de gelmiştir: tesniye nûnu fetha ile, cemi nûnu kesre ile okunmuştur.[^1] Bunlar kaide değil, nakledilen söyleyişlerdir.
+ky: عط 340 | iki nûnun harekesi ve şiirdeki istisnaları
+bs: Yâ ile nasb
+p: (وَتَكُونُ الْيَاءُ عَلَامَةً لِلنَّصْبِ نِيَابَةً عَنِ الْفَتْحَةِ فِي الْمُثَنَّى الْمَنْصُوبِ نَحْوُ: «رَأَيْتُ الزَّيْدَيْنِ»)، فَالزَّيْدَيْنِ مَفْعُولٌ وَهُوَ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْيَاءُ الْمَفْتُوحُ مَا قَبْلَهَا الْمَكْسُورُ مَا بَعْدَهَا نِيَابَةً عَنِ الْفَتْحَةِ، (وَفِي جَمْعِ الْمُذَكَّرِ السَّالِمِ نَحْوُ: «رَأَيْتُ الزَّيْدِينَ»)، فَالزَّيْدِينَ مَفْعُولٌ وَهُوَ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْيَاءُ الْمَكْسُورُ مَا قَبْلَهَا الْمَفْتُوحُ مَا بَعْدَهَا.
+t: **Yâ, mansûb tesniyede fethanın yerine geçerek nasb alâmeti olur:** «رَأَيْتُ الزَّيْدَيْنِ» **gibi**. «الزَّيْدَيْنِ» mef‘ûldür ve mansûbdur; nasbının alâmeti, öncesi fethalı, sonrası kesreli, fethanın yerine geçen yâdır. **Cem‘-i müzekker sâlimde de böyledir:** «رَأَيْتُ الزَّيْدِينَ» **gibi**. «الزَّيْدِينَ» mef‘ûldür ve mansûbdur; nasbının alâmeti, öncesi kesreli, sonrası fethalı yâdır.
+w: مَفْعُولٌ = mef‘ûl; الْمَنْصُوبِ = mansûb olan
+k: Tesniye ve cemide nasb ile hafdın lafzı birdir; hangisi olduğu cümledeki görevden anlaşılır. «بِـ»den sonra gelen mecrûr, «رَأَيْتُ»nün mef‘ûlü mansûbdur. Müellif ileride nasbın hafda bağlandığını (mahmûl olduğunu) söyleyecektir. Altı isimde ise nasb ayrıdır, elif ile olur.[^1]
+ky: عق 1/60 | cemide yânın nasb ve cerde ortak oluşu
+bs: Nûnun sâbit kalmasıyla ref‘
+p: (وَالنُّونُ تَكُونُ عَلَامَةً لِلرَّفْعِ نِيَابَةً عَنِ الضَّمَّةِ فِي الْأَفْعَالِ الْخَمْسَةِ، وَهِيَ كُلُّ فِعْلٍ مُضَارِعٍ اتَّصَلَ بِهِ أَلِفُ اثْنَيْنِ أَوْ وَاوُ جَمْعٍ أَوْ يَاءُ مُخَاطَبَةٍ نَحْوُ: «تَفْعَلَانِ» وَ«يَفْعَلَانِ») بِالتَّاءِ وَالْيَاءِ الْفَوْقَانِيَّةِ وَالتَّحْتَانِيَّةِ، (وَ«تَفْعَلُونَ» وَ«يَفْعَلُونَ») بِالتَّاءِ وَالْيَاءِ الْفَوْقَانِيَّةِ وَالتَّحْتَانِيَّةِ، (وَ«تَفْعَلِينَ») بِالتَّاءِ الْمُثَنَّاةِ فَوْقُ لَا غَيْرُ. فَهٰذِهِ الْأَفْعَالُ الْخَمْسَةُ مَرْفُوعَةٌ وَعَلَامَةُ رَفْعِهَا ثُبُوتُ النُّونِ نِيَابَةً عَنِ الضَّمَّةِ، هٰذَا هُوَ الْمَشْهُورُ، وَقِيلَ: عَلَامَةُ رَفْعِهَا ضَمَّةٌ مُقَدَّرَةٌ عَلَى لَامِ الْفِعْلِ، وَيُقَالُ فِيهَا كُلِّهَا: فِعْلٌ وَفَاعِلٌ وَعَلَامَةُ رَفْعٍ.
+t: **Nûn, beş fiilde dammenin yerine geçerek ref‘ alâmeti olur. Beş fiil, kendisine tesniye elifi, cemi vâvı veya muhâtaba yâsı bitişmiş her muzâri fiildir:** üstten noktalı tâ ve alttan noktalı yâ ile «تَفْعَلَانِ» ve «يَفْعَلَانِ», üstten noktalı tâ ve alttan noktalı yâ ile «تَفْعَلُونَ» ve «يَفْعَلُونَ», yalnız üstten iki noktalı tâ ile «تَفْعَلِينَ» **gibi**. Bu beş fiil merfû‘dur; ref‘lerinin alâmeti, dammenin yerine geçen nûnun sâbit kalmasıdır. Meşhur olan budur. Ref‘lerinin alâmetinin fiilin son aslî harfinde takdir edilen damme olduğu da söylenmiştir. Hepsinin i‘râbında “fiil, fâil ve ref‘ alâmeti” denir.
+w: الْأَفْعَالِ الْخَمْسَةِ = beş fiil; الْفَوْقَانِيَّةِ = üstten noktalı (tâ); التَّحْتَانِيَّةِ = alttan noktalı (yâ); ثُبُوتُ النُّونِ = nûnun yerinde durması; لَامِ الْفِعْلِ = fiilin üçüncü aslî harfi
+k: “Beş fiil” adı belli beş fiili değil, beş kalıbı anlatır; hangi muzâri bu kalıplara girerse hükmü odur. Bunun için “beş misal” de denir. et-Tasrîh, iki kadına hitap ayrıca sayılırsa kalıpların altı olacağını da nakleder.[^1]
+k: «تَضْرِبَانِ» kelimesinde son aslî harf olan bâ, elife uymak için fethalanmıştır; i‘râb harekesi alamaz. Ref‘ alâmeti bu yüzden sondaki nûna geçmiştir.[^2]
+kd: Damme takdir edilir diyen görüş Ahfeş’e nisbet edilmiştir.[^3]
+tb: Misalin i‘râbı: تَضْرِبُونَ
+| Parça | Görevi | Hükmü |
+| تَضْرِبُ | Muzâri fiil | Merfû‘; alâmeti nûnun sâbit kalması |
+| ـو | Fâil | Mahallen merfû‘ zamir |
+| ـنَ | Ref‘ alâmeti | Nasb ve cezmde düşer |
+ky: تص 1/85 | beş fiil adının mânâsı
+ky: عط 343 | aslî harfin uyum harekesiyle meşgul olması
+ky: عط 342 | mukadder damme görüşünün sahibi
+bs: Kesre ile nasb
+p: (وَالْكَسْرَةُ تَكُونُ عَلَامَةً لِلنَّصْبِ نِيَابَةً عَنِ الْفَتْحَةِ فِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ)، وَهُوَ مَا جُمِعَ بِأَلِفٍ وَتَاءٍ مَزِيدَتَيْنِ (نَحْوُ: «رَأَيْتُ الْهِنْدَاتِ»)، فَالْهِنْدَاتِ مَفْعُولٌ وَهُوَ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْكَسْرَةُ نِيَابَةً عَنِ الْفَتْحَةِ، حَمَلُوا نَصْبَهُ عَلَى جَرِّهِ كَمَا فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ لِيَلْحَقَ الْفَرْعُ بِأَصْلِهِ.
+t: **Kesre, cem‘-i müennes sâlimde fethanın yerine geçerek nasb alâmeti olur.** Bu cemi, kelimenin aslından olmayan bir elif ve tâ ile yapılandır: «رَأَيْتُ الْهِنْدَاتِ» (Hindleri gördüm) **gibi**. «الْهِنْدَاتِ» mef‘ûldür ve mansûbdur; nasbının alâmeti fethanın yerine geçen kesredir. Fer‘ olan aslına uysun diye, cem‘-i müzekker sâlimde olduğu gibi, bunun da nasbını cerrine bağlamışlardır.
+w: مَزِيدَتَيْنِ = ikisi de sonradan eklenmiş; حَمَلُوا = bağladılar, ona kıyas ettiler; الْفَرْعُ = burada: müennes cemi; بِأَصْلِهِ = burada: müzekker cemiye
+k: “Sonradan eklenmiş” kaydı gereklidir. «قُضَاة» kelimesinin elifi asıldan dönmüştür, «أَبْيَات»ın tâsı ise kelimenin aslındandır. Bunlar cem‘-i teksîrdir ve fetha ile mansûb olur: «رَأَيْتُ قُضَاةً», «سَمِعْتُ أَبْيَاتًا».[^1]
+mh: Cem‘-i müzekker sâlimde nasb da cer de yâ iledir. Müennes cemi müzekker cemiye uydurulmuş ve ikisi için tek alâmet, kesre, seçilmiştir. Fetha söylenmesine bir engel olmadığı hâlde kesre alması bu uyum içindir.
+kd: Bazı Araplardan «سَمِعْتُ لُغَاتَهُمْ» sözünün fetha ile söylendiği nakledilmiştir; Kisâî bunu rivayet eder.[^2]
+or: 29:44 | خلق الله السماوات والارض بالحق | «السَّمٰوَاتِ» mef‘ûlün bihtir; mansûb olduğu hâlde kesrelidir. Hemen ardındaki «الْأَرْضَ» fetha ile mansûbdur.
+ky: قط 51 | aslî elif ve tânın fetha ile nasbı
+ky: عط 343 | cem‘-i müennes sâlimin fetha ile nasbı hakkındaki rivayet
+oz: Yâ, tesniye ve cem‘-i müzekker sâlimde hem hafd hem nasb, altı isimde yalnız hafd alâmetidir.
+oz: Tesniye nûnu kesreli, cemi nûnu fethalıdır.
+oz: Beş fiilde ref‘ alâmeti nûnun sâbit kalmasıdır.
+oz: Cem‘-i müennes sâlim kesre ile mansûb olur.
+al: Harekesiz «مررت بالمعلمين» yazısı kaç şekilde okunabilir? | İki şekilde: «بِالْمُعَلِّمَيْنِ» (iki öğretmene) ve «بِالْمُعَلِّمِينَ» (öğretmenlere).
+al: «أَصْوَاتٌ» kelimesi «سَمِعْتُ»dan sonra nasıl okunur? | «سَمِعْتُ أَصْوَاتًا». Tâ kelimenin aslındandır; cem‘-i teksîrdir, fetha ile mansûb olur.
+al: «أَنْتِ تَكْتُبِينَ» fiilinde fâil ve ref‘ alâmeti hangileridir? | Fâil muhâtaba yâsı, ref‘ alâmeti nûnun sâbit kalmasıdır.
+s: Tesniyede yâdan önceki harfin harekesi nedir? | Fetha | Kesre | Damme | Sükûn || Cemide kesredir.
+s: «رَأَيْتُ الْمُسْلِمَاتِ» cümlesinde kesre ne alâmetidir? | Nasb | Hafd | Cezm | Binâ || Fethanın yerine geçmiştir.
+s: Beş fiilin ortak özelliği nedir? | Elif, vâv veya yâ bitişmesi | Beş harfli olması | Mâzî olması | Meczûm olması || Muzârinin beş kalıbıdır.
+s: «مَرَرْتُ بِأَخِيكَ» cümlesinde hafd alâmeti nedir? | Yâ | Kesre | Kâf | Elif || Altı isimdendir.
