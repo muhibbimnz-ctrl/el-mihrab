@@ -24,7 +24,8 @@ t=open(K+'-ham.txt',encoding='utf8').read()
 for n,l in enumerate(re.split(r'(?<= # )[^\n]*\n|(?<=\n)#[^\n]*\n',open(K+'-duzelt.txt',encoding='utf8').read()+'\n'),1):   # “eski” birden çok satır olabilir; kayıt “ # sebep” ile biter
     l=l.split(' # ')[0].strip('\n')
     if not l.strip() or l[0]=='#':continue
-    a,b=[x.strip() for x in l.split('=>')];c=t.count(a)
+    a,b=[x.strip().replace('⌗','#') for x in l.split('=>')]   # ham metindeki # burada ⌗ yazılır
+    c=t.count(a)
     if c!=1:print('DÜZELTME',n,'yer sayısı',c,a[:60])
     t=t.replace(a,b,1)
 t=re.sub(r'"\s*([^"\n]{1,90}?)\s*"',r'«\1»',t)   # Hindâvî'nin düz tırnağı
