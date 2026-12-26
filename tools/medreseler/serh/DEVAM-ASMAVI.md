@@ -16,7 +16,7 @@ Metin: `kaynak/asmavi.txt` (hazır, harekeli). Nüsha farkları ve kaynakların 
 | Arapça–tercüme okuması | yapıldı |
 | Türkçe okuma | yapıldı |
 
-Kayıt, PDF ve yayın ana oturumdadır. `data/medreseler/serh/asmavi.json` ile `data/medreseler/metin/asmavi.json` commit edilmedi; `python3 tools/medreseler/serh.py asmavi` ikisini de üretir.
+Kayıt, PDF ve yayın ana oturumdadır. `serh.py asmavi` çıktısı olan `data/medreseler/serh/asmavi.json` ve `data/medreseler/metin/asmavi.json` bu dalda commit edilmiştir; ünite değişirse yeniden üretilir.
 
 ## Hocaya sorulacaklar
 1. Fevr: gücü yetmeyen kimse uzun ara verince kaldığı yerden mi tamamlar, baştan mı alır? Şernûbî ile Feyşî ayrılıyor (4. ünite).
