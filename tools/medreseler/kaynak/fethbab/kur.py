@@ -91,9 +91,9 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
                     for g in re.split(r'(\([^()]*\))',' '.join(P)):
                         if not g.strip():continue
                         w=nz(g).split();a=g.strip()
-                        if a[0]=='(' and MM[py:py+len(w)]==w and w:py+=len(w);c.append(['k',a[1:-1]])
+                        if a[0]=='(' and w and ''.join(MM).startswith(''.join(w),py):py+=len(''.join(w));c.append(['k',a[1:-1]])
                         else:
-                            if a[0]=='(' and w:HATA.append(f'{y} PARANTEZ METİNDE YOK {a} (beklenen {MM[py:py+4]})')
+                            if a[0]=='(' and w:HATA.append(f'{y} PARANTEZ METİNDE YOK {a} (beklenen {''.join(MM)[py:py+25]})')
                             if c and c[-1][0]=='m':c[-1][1]+=' '+a
                             else:c.append(['m',a])
                     o['c'].append(c)
@@ -114,7 +114,7 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
         if len(U['al'])<3 or not U['oz']:HATA.append(os.path.basename(f)+' özet/mesele eksik')
         if mk:U['mk']=mk
         U['c']=int(C);sy=[o['s'] for o in U['o']];U['sf']=sy[0].split('–')[0]+'–'+re.split('[/–]',sy[-1])[-1];Z.append(U)
-    if py!=len(MM):HATA.append(f'{C}. cilt: şerh parantezlerinde {py}, metinde {len(MM)} kelime; sırada {MM[py:py+5]}')
+    if py!=len(''.join(MM)):HATA.append(f'{C}. cilt: şerh parantezlerinde geçmeyen metin: {"".join(MM)[py:py+40]}')
     print(f'{C}. cilt: kalan şerh {len(T)-yer} kelime, kalan metin {len(M)-my} kelime · sıradaki:',' '.join(x[0] for x in T[yer:yer+8]))
 os.makedirs('data/medreseler/serh/fethbab',exist_ok=True);W=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 for i,u in enumerate(Z):W(f'data/medreseler/serh/fethbab/{i}.json',u)

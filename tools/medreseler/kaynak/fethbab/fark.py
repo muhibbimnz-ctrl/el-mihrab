@@ -14,6 +14,7 @@ for i in range(len(glob.glob('data/medreseler/serh/fethbab/*.json'))):
 H=H[:len(U)+400];S=difflib.SequenceMatcher(None,U,H,autojunk=False);B=S.get_opcodes()
 if B[-1][0]=='insert':B=B[:-1]
 DZ=[(nz(l.split('|')[1]),nz(l.split('|')[2])) for l in open('tools/medreseler/kaynak/fethbab/metin-duzelt.txt',encoding='utf8') if '|' in l and l[0]!='#']
+DZ+=[(nz(l.split('|')[1]),nz(l.split('|')[0])) for l in open('tools/medreseler/kaynak/fethbab/fark-bilinen.txt',encoding='utf8') if '|' in l and l[0]!='#']
 n=0
 for k,a,b,c,d in B:
     if k=='equal':continue

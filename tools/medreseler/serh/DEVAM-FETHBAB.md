@@ -15,4 +15,20 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 Şâmile 1141, OpenITI ShamAY0033181, archive.org `fathbab3inaya` ve `fath_bab_inayah`: dördü de aynı neşirdir (Dârü'l-Erkam, Beyrut 1418/1997). Bağımsız şahit: neşrin dipnotlarındaki yazma ve eski baskı farkları; hutbe için Kefevî, Ketâib 3/391–392.
 
 ## Durum
-Aşağıdaki çizelge her kayıtta güncellenir.
+
+| Ünite | Konu | Sayfa | Yazıldı | Birinci okuma | İkinci okuma |
+|---|---|---|---|---|---|
+| 1-001 | Ali el-Kārî'nin mukaddimesi | 1/31–35 | evet | yapılmadı | yapılmadı |
+| 1-002 | en-Nukāye'nin hutbesi | 1/35–40 | evet | yapılmadı | yapılmadı |
+| 1-003 | Abdestin farzları | 1/41–46 | evet | yapılmadı | yapılmadı |
+| 1-004 | Sünnetler: besmele, eller, misvak | 1/46–49 | evet | yapılmadı | yapılmadı |
+| 1-005 | Mazmaza, hilâlleme, teslîs | 1/50–53 | evet | yapılmadı | yapılmadı |
+| 1-006 | Mesh, niyet, tertip, vilâ, müstehaplar | 1/53–57 | evet | yapılmadı | yapılmadı |
+
+**Sıradaki:** 1/58, abdesti bozan şeyler (Şâmile page_id 53'ten). Denetimler geçti: kur.py hata 0, fark.py açıklanmayan 0.
+Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
+
+## Yayın günü yapılacak
+`medreseler-veri.js` (OKU, SERH, TEF.fethbab cilt adları), `medreseler.js` memCiz, `medreseler.html` `.mem` stili bu daldadır; son `main` alınır, `?v=` ve `sw.js` üstüne artırılır. 1. cildin TEF adı ("Tahâret – Hac") ve sınırı cilt bitince doğrulanacak: basılı 1. cildin son bâbına bakılmadı.
+Kaynak klasörü (KAY) her yeni oturumda yeniden indirilir: OpenITI adresleri `kaynak-adres.txt`.
+Test sorusu: bu düzende (`TEF`) zaten yoktur; derleyicide kapatma gerekmedi, öbür kitaplar etkilenmedi.

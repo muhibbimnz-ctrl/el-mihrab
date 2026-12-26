@@ -20,3 +20,11 @@ for f in sorted(glob.glob(K+'/sm/*.json')):
     C.setdefault(y.split('/')[0],[]).append('\n'.join(['@@'+y]+['%% '+l.strip() for l in mt.split('\n') if l.strip()]+[l.strip() for l in sr.split('\n') if l.strip()]))
 for c,L in C.items():open(f'{D}metin-{c}.txt','w',encoding='utf8').write('\n'.join(L)+'\n');print('cilt',c,len(L),'sayfa')
 if DZ:print('KULLANILMAYAN DÜZELTME',DZ)
+# kitabın kendi sayfaları dipnotta [[feb c/s|ibare]] ile gösterilir: $KAY/feb.txt her kuruluşta yenilenir
+L=[]
+for f in sorted(glob.glob(D+'metin-[0-9].txt')):
+    for l in open(f,encoding='utf8'):
+        if l[:2]=='@@':L.append(['',*map(int,l[2:].split('/'))])
+        elif l[0]!='%':L[-1][0]+=l
+open(K+'/feb.txt','w',encoding='utf8').write('#META#Header#End#\n'+'\n'.join(f'{t}\nPageV{c:02d}P{s:03d}' for t,c,s in L)+'\n')
+if os.path.exists(K+'/feb.ara.pkl'):os.remove(K+'/feb.ara.pkl')
