@@ -60,6 +60,18 @@ def ayetler(t):
         t=t[:b]+o+t[e:];k=b+len(o)
     return t
 t=ayetler(t)
+def ayrac(t):
+    """Beyân fenninden sonra: ham metinde kapanmamış “(نحو: ﴿…﴾ şerh” ayracını âyetin (yahut beytin) sonunda kapatır."""
+    k=t.index('قدمه على البديع');a,r=t[:k],t[k:];o='';p=0;ac=None
+    for m in re.finditer('[()]',r):
+        if m[0]=='(':
+            if ac is not None:
+                g=r[ac+1:m.start()];q=re.search('[﴾}]',g)
+                if q:o+=r[p:ac+1+q.end()]+')';p=ac+1+q.end()
+            ac=m.start()
+        else:ac=None
+    return a+o+r[p:]
+t=ayrac(t)
 if os.path.exists(K+'-telhis.txt'):
     H=[w for l in open(K+'-telhis.txt',encoding='utf8') if l.strip() and l[0]!='#' for w in l.split()];HN=[nz(w) for w in H];H=[w for w,n in zip(H,HN) if n];HN=[n for n in HN if n]
     T=re.split(r'(\s+|[(){}~])',t);ic=0;Y=[]
@@ -73,7 +85,13 @@ if os.path.exists(K+'-telhis.txt'):
             for q in range(j-i):
                 h=re.sub('[^\u0621-\u065f\u0670]','',H[a+q]);x=T[Y[i+q]];m=re.search('[\u0621-\u065f\u0670]+',x);T[Y[i+q]]=x[:m.start()]+h+x[m.end():]
             son=b
-        elif a<len(HN) and (a<b or any(not re.search('[ً-ْ]',T[y]) for y in Y[i:j])):print('TELHÎS FARKI  metin:',' '.join(P[i:j])[:120],'| telhîs:',' '.join(H[a:b])[:120])
+            continue
+        if b>a and j-i>1:   # metinde ayrı yazılan “و” + kelime
+            for q in {i,j-2}:
+                for g in {a,b-1}:
+                    if P[q]=='و' and P[q]+P[q+1]==HN[g]:
+                        h=re.sub('[^\u0621-\u065f\u0670]','',H[g]);T[Y[q]]=T[Y[q]].replace('و','وَ',1);x=T[Y[q+1]];m=re.search('[\u0621-\u065f\u0670]+',x);T[Y[q+1]]=x[:m.start()]+h[2:]+x[m.end():]
+        if a<len(HN) and (a<b or any(not re.search('[ً-ْ]',T[y]) for y in Y[i:j])):print('TELHÎS FARKI  metin:',' '.join(P[i:j])[:120],'| telhîs:',' '.join(H[a:b])[:120])
     print('harekeli Telhîs',len(HN),'kelime');t=''.join(T)
 b='# Muhtasaru\'l-meânî (مختصر المعاني), Sa‘düddîn et-Teftâzânî (ö. 792/1390); metin: Kazvînî, Telhîsü\'l-Miftâh\n# Nüshalar ve farklar: meani-notlar.txt. ( ) içi Telhîs, dışı Teftâzânî; {sadr ~ acz} beyit. meani-metin.py kurar, elle değiştirilmez.\n'
 open(K+'.txt','w',encoding='utf8').write(b+t);print(len(t.split()),'kelime')
