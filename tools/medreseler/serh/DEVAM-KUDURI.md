@@ -1,7 +1,7 @@
 # Muhtasarü'l-Kudûrî: devam notu
 
 Dal: `claude/sira-kuduri`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, `SERH-DILI.md`. Bitmeden `main`'e konmaz.
-Metin yaklaşık 42.300 kelimedir. Bölüm sınırı: `serh-kur.py` en çok 10 dosya yazar, `basi` 16 (160 üniteye yeter).
+Metin yaklaşık 42.300 kelimedir. 99'dan sonraki üniteler üç haneli adla (`100.txt`) yazılır, betik buna göre düzeltildi. Bölüm sınırı: `serh-kur.py` en çok 10 dosya yazar, `basi` 16 (160 üniteye yeter).
 
 ## Kaynakları yeniden kurmak (depoya konmaz, `KAY=/home/claude/kay`)
 OpenITI (raw.githubusercontent.com, master): `kud` 0450AH …Quduri.Mukhtasar.Sham19Y0124336-ara1 · `lub` 1300AH …LubabFiSharhKitab.Shamela0021496-ara1 · `cev` 0800AH …JawharaNayyira.Shamela0021596-ara1 · `hid` 0600AH …HidayaFiSharhBidaya.Shamela0011820-ara1 · `rad` 1275AH …RaddMukhtar.Shamela0021613-ara1.
@@ -19,13 +19,16 @@ PDF: `python3 tools/medreseler/pdf_serh.py kuduri "Muhtasarü’l-Kudûrî" "م�
 | Sular, kuyu, artık | 6–10 | evet | yazarken yapıldı | hayır |
 | Teyemmüm, mest | 11–14 | evet | yazarken yapıldı | hayır |
 | Hayız, nifas, necâset, istincâ | 15–22 | evet | yazarken yapıldı | hayır |
+| Vakitler, ezan, şartlar | 23–30 | evet | yazarken yapıldı | hayır |
+| Sıfatü's-salât, cemaat, hades | 31–45 | evet | yazarken yapıldı | hayır |
+| Kazâ, mekruh vakitler, nâfile, sehiv, hasta, tilâvet | 46–57 | evet | yazarken yapıldı | hayır |
 
-**Kitâbü't-Tahâret bitti.** Sıradaki: Kitâbü's-Salât (Lübâb 1/55'ten, Cevhere 1/41, Hidâye 1/40, Tashîh s. 153). Tashîh'in alınmayan sayfaları `shamela_open_many` ile alınır (sayfa numarası − 15 = Şâmile sayfası). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+**Tilâvet secdesinin sonuna gelindi.** Sıradaki: yolcu namazı (Lübâb 1/105'ten, Cevhere 1/84, Hidâye 1/80, Tashîh s. 182), sonra cuma, bayram, küsûf, istiskā, terâvih, havf, cenaze, şehîd, Kâbe'de namaz. Tashîh'in alınmayan sayfaları `shamela_open_many` ile alınır (sayfa numarası − 15 = Şâmile sayfası). Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
 
 ## Mizanpaj notu
-Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler ve boşluk bırakır. `hd:` için adı `medreseler.js` > `HDA`'da bulunan kitap seçilir.
+Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler ve boşluk bırakır. Her `bs:` öbeğinin kendi `p:` ve `t:` satırı olmalıdır; aynı öbekte bir sayfa için tek `N` satırı yazılır. `hd:` için adı `medreseler.js` > `HDA`'da bulunan kitap seçilir.
 
 ## Boy (kullanıcı kararı, 26 Aralık 2026)
 Kitabın TAMAMI ilk 14 ünitenin genişliğinde yazılır; muamelât ve ukûbât bahisleri dahil hiçbir yer kısaltılmaz. Boy tekrar sorulmaz. Ünite sayısı artınca `kaynak.json` > `basi` büyütülür (en çok 10 dosya; 450 ünite için 50).
