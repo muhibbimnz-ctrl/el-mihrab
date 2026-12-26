@@ -751,3 +751,415 @@ s: Hangi ölüm icâreyi bozmaz? | Vakıf mütevellisinin ölümü | Ev sahibini
 s: Özür nedir? | Akitte üstlenilmemiş fazla zarar | Her türlü isteksizlik | Kiranın pahalı olması | Komşuyu sevmemek || Sürdürmek bu zararı getirir.
 s: İflas edenin kiradaki evi borç için nasıl satılır? | Hâkim akdi bozup satar | Kiracı satar | Satılamaz | Alacaklı el koyar || Borcu ödeyecek başka mal yoktur.
 s: Değirmenin suyu kesilince ücret ne olur? | Düşer | Artar | Aynı kalır | Yarıya iner || Fayda ortadan kalkmıştır.
+
+## مَنْ تَجِبُ لَهُ الشُّفْعَةُ | Şüf’a hakkı kimindir?
+g: Şüf’a, satılan taşınmazı alıcıya mal olduğu bedelle, onun rızası aranmadan almaktır. Bu hak, kötü komşuluğun zararını önlemek içindir ve sırayla verilir.
+bs: Hak sahiplerinin sırası
+p: الشُّفْعَةُ وَاجِبَةٌ لِلْخَلِيطِ فِي نَفْسِ الْمَبِيعِ، ثُمَّ لِلْخَلِيطِ فِي حَقِّ الْمَبِيعِ كَالشِّرْبِ وَالطَّرِيقِ، ثُمَّ لِلْجَارِ.
+t: Şüf’a, satılan şeyin kendisinde ortak olana, sonra su payı ve yol gibi satılanın haklarında ortak olana, sonra komşuya sâbittir.
+k: **Şüf’a** lugatte bir şeyi ötekine eklemektir. Istılahta, taşınmazı alıcıya kaça mal olduysa o bedelle, onu zorlayarak mülk edinmektir. Buradaki “vâcip” sözü “sâbit” demektir.[^1] Bu hakkı bırakan günaha girmez; hak onun lehinedir.[^2]
+k: Komşu, bitişik olandır; kapısı başka sokakta olsa da fark etmez.[^1] Arada işlek bir yol varsa, kapılar yakın da olsa, komşuluk hakkı yoktur.[^3]
+k: Hak ortaklığında yolun ve suyun **özel** olması gerekir. Özel yol çıkmaz sokaktır; özel su, içinde gemi yürümeyen sudur. Bu, Ebû Hanîfe ile Muhammed’in ölçüsüdür. Ebû Yûsuf’a göre iki veya üç bahçeyi sulayan nehir özeldir. Âlimlerin çoğuna göre ortakları sayılabilen nehir küçüktür.[^4]
+dk: Şâfiî’ye göre yalnız malın kendisinde ortak olana şüf’a vardır; hak ortağına ve komşuya yoktur.[^2]
+hd: bukhari | الْجَارُ أَحَقُّ بِسَقَبِهِ | Komşu, yakınındaki yere daha çok hak sahibidir. Hidâye bu hadisi komşunun şüf’a hakkına delil getirir.
+hd: tirmidhi | الْجَارُ أَحَقُّ بِشُفْعَتِهِ يُنْتَظَرُ بِهِ وَإِنْ كَانَ غَائِبًا إِذَا كَانَ طَرِيقُهُمَا وَاحِدًا | Komşu şüf’asına daha çok hak sahibidir; yolları bir ise, yok olsa da beklenir.
+ky: لب 2/106 | tarif; bitişik komşu
+ky: جو 1/274 | “vâcip” sözü; Şâfiî’nin görüşü
+ky: جو 1/275 | arada yol bulunması
+ky: لب 2/107 | özel yol ve özel su
+bs: Sıra nasıl işler?
+p: وَلَيْسَ لِلشَّرِيكِ فِي الطَّرِيقِ وَالشِّرْبِ وَالْجَارِ شُفْعَةٌ مَعَ الْخَلِيطِ، فَإِنْ سَلَّمَ فَالشُّفْعَةُ لِلشَّرِيكِ فِي الطَّرِيقِ، فَإِنْ سَلَّمَ أَخَذَهَا الْجَارُ.
+t: Yolda ve suda ortak olana ve komşuya, malın kendisinde ortak olan varken şüf’a yoktur. O hakkını bırakırsa şüf’a yolda ortak olanındır; o da bırakırsa komşu alır.
+k: Ortaklıktaki bağ malın her parçasındadır, bu yüzden en kuvvetlisidir. Hak ortağı da kullanımda ortaktır, komşudan öne geçer.[^1]
+kd: Ebû Yûsuf’tan bir rivayete göre malın kendisinde ortak varsa, hakkını bıraksa da başkasına şüf’a kalmaz. Zâhir görüşe göre sebep hepsinde vardır; ortak yalnız öne geçer, o bırakınca sıra ötekine gelir.[^2]
+tb: Şüf’a sırası
+| Sıra | Hak sahibi | Örnek |
+| 1 | Malın kendisinde ortak | Evin yarısına sahip olan |
+| 2 | Malın hakkında ortak | Aynı çıkmaz sokağı veya özel suyu kullanan |
+| 3 | Bitişik komşu | Duvarı bitişik, kapısı başka sokakta olan |
+ky: لب 2/107 | sıranın sebebi
+ky: هن 4/309 | Ebû Yûsuf’un rivayeti
+oz: Şüf’a, taşınmazı alıcıya mal olduğu bedelle almaktır.
+oz: Önce malda ortak, sonra yol ve su hakkında ortak, sonra bitişik komşu gelir.
+oz: Önceki hakkını bırakınca sıra sonrakine geçer.
+oz: Yol ve suyun ortaklara özel olması gerekir.
+al: İki kardeşin ortak evinde biri payını yabancıya satar. Şüf’ayı bitişik komşu isteyebilir mi? | Kardeş hakkını bırakmadıkça isteyemez.
+al: Evleri ana caddenin iki yanında karşı karşıya olan iki kişiden birinin evi satılır. Ötekinin şüf’a hakkı var mıdır? | Yoktur; aradaki işlek yol komşuluğu keser.
+al: Çıkmaz sokaktaki altı evden biri satılır. Bitişik olmayan evin sahibi hak sahibi midir? | Yolda ortak olduğu için hak sahibidir ve başka sokaktan bitişik komşudan önce gelir.
+s: Şüf’ada ilk sıra kimindir? | Malın kendisinde ortak olanın | Bitişik komşunun | Yol ortağının | Kiracının || Bağı malın her parçasındadır.
+s: Özel yol nedir? | Çıkmaz sokak | Ana cadde | Pazar yolu | Nehir kıyısı || İşlek olmayan yoldur.
+s: Şüf’a hangi hikmetle konmuştur? | Kötü komşuluğun zararını önlemek için | Fiyatı artırmak için | Vergi için | Satışı yasaklamak için || Zarar taşınmazda süreklidir.
+s: Komşu ne zaman şüf’a ile alır? | Ondan öncekiler hakkını bırakınca | Her zaman | Hiçbir zaman | Alıcı akrabaysa || Sıra bağın kuvvetine göredir.
+
+## طَلَبُ الشُّفْعَةِ | Şüf’anın istenmesi
+g: Şüf’a zayıf bir haktır; ilgisizlikle düşer. Bu yüzden hak sahibi satışı duyunca hemen istediğini bildirmeli, sonra bunu şahitle sağlamlaştırmalıdır.
+bs: Hakkın üç basamağı
+p: وَالشُّفْعَةُ تَجِبُ بِعَقْدِ الْبَيْعِ، وَتَسْتَقِرُّ بِالْإِشْهَادِ، وَتُمْلَكُ بِالْأَخْذِ إِذَا سَلَّمَهَا الْمُشْتَرِي أَوْ حَكَمَ بِهَا حَاكِمٌ.
+t: Şüf’a satış akdiyle gerekir, şahit tutmakla yerleşir, alıcı teslim ettiğinde veya bir hâkim hükmettiğinde almakla mülk edinilir.
+k: “Satışla” demek, satıştan sonra demektir.[^1] Satıştan önce “Vazgeçtim” demek hükümsüzdür; satıştan sonra derse, satışı bilmese de hak düşer.[^2]
+k: Alıcının mülkü tamamlanmıştır; ondan ancak karşılıklı rıza veya hâkim kararıyla geçer.[^1] Bu yüzden hak sahibi, karardan önce ölür veya kendi evini satarsa şüf’a düşer.[^3]
+ky: لب 2/107 | üç basamak
+ky: جو 1/275 | satıştan önce vazgeçmek
+ky: هن 4/310 | karardan önce ölmek
+bs: Hemen istemek ve şahit tutmak
+p: وَإِذَا عَلِمَ الشَّفِيعُ بِالْبَيْعِ أَشْهَدَ فِي مَجْلِسِهِ ذَلِكَ عَلَى الْمُطَالَبَةِ، ثُمَّ يَنْهَضُ مِنْهُ فَيُشْهِدُ عَلَى الْبَائِعِ إِنْ كَانَ الْمَبِيعُ فِي يَدِهِ، أَوْ عَلَى الْمُبْتَاعِ، أَوْ عِنْدَ الْعَقَارِ.
+t: Hak sahibi satışı öğrenince, o mecliste istediğine şahit tutar. Sonra oradan kalkar; satılan şey satıcının elindeyse satıcıya karşı, yahut alıcıya karşı veya taşınmazın yanında şahit tutar.
+k: İlk isteğe **talebü’l-müvâsebe** (hemen isteme) denir. Şahit burada şart değildir, inkârı önlemek içindir. İkincisi şöyle yapılır: “Falan bu evi satın aldı, ben onun şüf’a hakkı sahibiyim. Onu istemiştim, şimdi de istiyorum; buna şahit olun.”[^1][^2]
+k: Mal teslim edilmişse satıcıya karşı şahit tutmak sahih olmaz; o artık ne sahiptir ne de elinde tutandır.[^2] Haber duyunca “Kim aldı?”, “Kaça satıldı?” demek vazgeçmek değildir.[^3]
+kd: **Ne kadar sürede istenir?** el-Hakāik’e göre istek hemen olmalıdır; zâhir mezhep budur ve sahihtir. Kerhî ise haberi aldığı meclis boyunca süre tanır; metinlerin zâhiri böyledir ve el-Îzâh bunu daha sahih sayar.[^2]
+ky: لب 2/107 | ilk istek
+ky: لب 2/108 | ikinci istek; süre
+ky: هن 4/311 | soru sormanın vazgeçmek olmaması
+bs: Dava açmayı geciktirmek
+p: فَإِذَا فَعَلَ ذَلِكَ اسْتَقَرَّتْ شُفْعَتُهُ وَلَمْ تَسْقُطْ بِالتَّأْخِيرِ عِنْدَ أَبِي حَنِيفَةَ. وَقَالَ مُحَمَّدٌ: إِنْ تَرَكَهَا شَهْرًا بَعْدَ الْإِشْهَادِ بَطَلَتْ شُفْعَتُهُ.
+t: Bunu yapınca şüf’ası yerleşir ve Ebû Hanîfe’ye göre gecikmekle düşmez. Muhammed, şahit tuttuktan sonra bir ay bırakırsa şüf’ası bâtıl olur, demiştir.
+k: Ebû Hanîfe’ye göre yerleşen hak ancak diliyle açıkça düşürmekle düşer. Muhammed’e göre alıcı zarar görür; mülk elinden alınır diye tasarruf edemez. Bir ay uzun, daha azı kısa süredir. Bu, özürsüz bırakıldığı hâldedir.[^1]
+kd: Ebû Yûsuf’tan Ebû Hanîfe gibi bir rivayet vardır; ondan, hâkimin meclislerinden birinde davayı bırakırsa düşeceği de nakledilir.[^2] el-Hidâye fetvanın Ebû Hanîfe’nin sözüyle olduğunu yazar. et-Tashîh sahibi ise Kādîhân, ez-Zahîre, el-Hulâsa, el-Muhît, el-İhtiyâr ve başkalarından fetvanın Muhammed’in sözüyle olduğunu nakleder. Bunun sebebi, insanların zarar verme kastının çoğalmasıdır.[^1][^3]
+tb: Hak sahibinin yapacakları
+| Basamak | Ne yapar? | Ne zaman? |
+| Hemen isteme | “Şüf’ayı istiyorum” der | Satışı duyunca |
+| Şahitle sağlamlaştırma | Satıcı, alıcı veya mal yanında şahit tutar | Meclisten kalkınca |
+| Dava | Hâkime başvurur | Muhammed’e göre bir ay içinde |
+ky: لب 2/108 | iki görüşün delili
+ky: هن 4/311 | Ebû Yûsuf’un rivayetleri
+ky: لب 2/109 | Muhammed’in sözüyle fetva
+oz: Şüf’a satışla doğar, şahitle yerleşir, teslim veya hükümle mülk olur.
+oz: Satışı duyan hak sahibi hemen isteğini söylemelidir.
+oz: Sonra satıcı, alıcı veya taşınmaz yanında şahit tutar.
+oz: Dava gecikmesinde Ebû Hanîfe’ye göre hak düşmez, Muhammed’e göre özürsüz bir ayda düşer; birçok kaynak fetvayı ikincisiyle verir.
+al: Komşu evin satıldığını duyan kişi “Hayırlı olsun” deyip üç gün sonra şüf’a ister. Sonuç nedir? | Hak düşmüştür; hemen istemesi gerekirdi.
+al: Hak sahibi haberi duyunca “Kaça satılmış?” diye sorar, ardından ister. Hakkı sürer mi? | Sürer; fiyat sormak vazgeçmek değildir.
+al: Satıştan bir hafta önce “Ben almam” diyen ortak, satıştan sonra isteyebilir mi? | İsteyebilir; satıştan önceki vazgeçme hükümsüzdür.
+s: Şüf’a ne zaman yerleşir? | Şahit tutmakla | Evi görmekle | Parayı hazırlamakla | Komşu olmakla || Şahit, isteğin sağlam olduğunu gösterir.
+s: Hemen isteme meclisinde şahit neden tutulur? | İnkârı önlemek için | Şart olduğu için | Fiyatı bilmek için | Alıcıyı korkutmak için || İlk istekte şahit gerekli değildir.
+s: Muhammed’e göre hak ne kadar beklemekle düşer? | Özürsüz bir ay | Bir gün | Bir yıl | Hiç düşmez || Süre alıcının zararını önler.
+s: Alıcı teslim etmezse mülk neyle geçer? | Hâkim kararıyla | Şahitle | Kendiliğinden | Komşuların kararıyla || Alıcının mülkü tamamlanmıştır.
+
+## مَا تَجِبُ فِيهِ الشُّفْعَةُ | Hangi malda şüf’a vardır?
+g: Şüf’a taşınmaza bağlıdır ve malın mal karşılığında el değiştirmesiyle doğar. Mehir ve kan bedeli gibi karşılıklar bu ölçünün dışında kalır.
+bs: Taşınmaz ve taşınır mal
+p: وَالشُّفْعَةُ وَاجِبَةٌ فِي الْعَقَارِ وَإِنْ كَانَ مِمَّا لَا يُقْسَمُ، وَلَا شُفْعَةَ فِي الْعُرُوضِ وَالسُّفُنِ. وَالْمُسْلِمُ وَالذِّمِّيُّ فِي الشُّفْعَةِ سَوَاءٌ.
+t: Şüf’a, bölünemeyen cinsten olsa da taşınmazda gerekir. Ticaret mallarında ve gemilerde şüf’a yoktur. Müslüman ile zimmî şüf’ada birdir.
+k: Sebep, mülkün bitişik olmasıdır; hamam ve kuyu gibi bölünemeyen yer de böyledir. Üst kat da taşınmaz sayılır.[^1][^2]
+k: Taşınır malda mülk, taşınmazdaki gibi sürekli değildir; zarar da sürekli olmaz.[^1] Arsasız satılan bina ve hurma ağacı taşınır mal sayılır.[^1]
+k: Sebep ve hikmette Müslüman ile zimmî eşittir.[^3] Kadın–erkek, küçük–büyük de birdir; küçüğün hakkını babası, dedesi, vasîsi veya hâkim arar.[^2]
+dk: Mâlik’e göre gemide de şüf’a vardır; Şâfiî’ye göre bölünemeyen taşınmazda yoktur.[^4]
+hd: muslim | قَضَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالشُّفْعَةِ فِي كُلِّ شِرْكَةٍ لَمْ تُقْسَمْ رَبْعَةٍ أَوْ حَائِطٍ | Hz. Peygamber, bölünmemiş her ortaklıkta, ev veya bahçede, şüf’a ile hükmetmiştir.
+ky: لب 2/109 | sebep; taşınır mal; arsasız bina
+ky: جو 1/277 | hamam ve kuyu; küçüğün hakkı
+ky: لب 2/110 | Müslüman ve zimmî
+ky: هن 4/318 | Mâlik ve Şâfiî
+bs: Karşılığın mal olması
+p: وَإِذَا مُلِكَ الْعَقَارُ بِعِوَضٍ هُوَ مَالٌ وَجَبَتْ فِيهِ الشُّفْعَةُ. وَلَا شُفْعَةَ فِي الدَّارِ الَّتِي يَتَزَوَّجُ الرَّجُلُ عَلَيْهَا، أَوْ يُخَالِعُ الْمَرْأَةَ بِهَا، أَوْ يَسْتَأْجِرُ بِهَا دَارًا، أَوْ يُصَالِحُ بِهَا عَنْ دَمِ عَمْدٍ، أَوْ يُعْتِقُ عَلَيْهَا عَبْدًا.
+t: Taşınmaz, mal olan bir karşılıkla mülk edinilirse onda şüf’a gerekir. Adamın mehir yaparak evlendiği, karısıyla hul‘ yaptığı, karşılığında bir ev kiraladığı, kasten öldürme davasında sulh bedeli verdiği veya karşılığında köle azat ettiği evde şüf’a yoktur.
+k: Hak sahibi malı, alıcının ödediğinin dengi veya değeriyle alır; karşılık mal değilse bu ölçü bulunmaz.[^1] “Satılırsa” değil “mülk edinilirse” denmesi, bedel şartlı hibeyi de içine almak içindir.[^1]
+k: Kasten öldürme kaydı önemlidir: hatayla öldürmenin karşılığı maldır, orada şüf’a vardır.[^1]
+kd: Şâfiî’ye göre bunlarda da şüf’a vardır; çünkü ona göre bu karşılıkların bir değeri bulunur.[^2]
+ky: لب 2/110 | mal karşılığı; hata kaydı
+ky: هن 4/318 | Şâfiî’nin görüşü
+bs: Ev hakkında sulh
+p: أَوْ يُصَالِحُ عَنْهَا بِإِنْكَارٍ أَوْ سُكُوتٍ. فَإِنْ صَالَحَ عَنْهَا بِإِقْرَارٍ وَجَبَتْ فِيهَا الشُّفْعَةُ.
+t: Yahut inkâr veya susma üzerine ev hakkında sulh yaparsa, şüf’a yoktur. İkrar ederek ev hakkında sulh yaparsa onda şüf’a gerekir.
+k: İnkâr eden, evin zaten kendisinin olduğunu söyler; verdiği para yemin etmemek içindir. İkrar eden ise evin davacının olduğunu kabul etmiş, sulhla almıştır; bu mal değişimidir.[^1]
+k: Muhtasar’ın çoğu nüshasında “ev üzerine (aleyhâ) sulh” yazılıdır; sahih olan “ev hakkında (anhâ)” sözüdür. Evin kendisi sulh bedeli olarak verilirse, ikrar, inkâr ve susma hâllerinin hepsinde şüf’a vardır.[^1][^2]
+tb: Şüf’a var mı?
+| Evin el değiştirme sebebi | Şüf’a |
+| Satış | Var |
+| Bedel şartlı hibe | Var |
+| Mehir, hul‘ bedeli | Yok |
+| Kira bedeli, azat bedeli | Yok |
+| Kasten öldürme sulhu | Yok |
+| Hatayla öldürme sulhu | Var |
+| Ev hakkında inkârla sulh | Yok |
+| Ev hakkında ikrarla sulh | Var |
+ky: لب 2/110 | inkâr ve ikrarın farkı; nüsha
+ky: لب 2/111 | evin bedel olması
+oz: Şüf’a yalnız taşınmazda vardır, bölünemeyen cinsten olsa da.
+oz: Taşınmazın mal karşılığında el değiştirmesi gerekir.
+oz: Mehir, hul‘, kira, azat ve kasten öldürme bedeli olan evde şüf’a yoktur.
+oz: Sulhta, davalının ikrar edip etmediğine bakılır.
+al: Ortak otomobilden payını satana karşı ortağın şüf’ası var mıdır? | Yoktur; araba taşınır maldır.
+al: Adam evini karısına mehir olarak verir. Bitişik komşu şüf’a isteyebilir mi? | İsteyemez; karşılık mal değildir.
+al: Zimmî komşu, Müslümanın aldığı evi şüf’a ile isteyebilir mi? | İsteyebilir; bu hakta eşittirler.
+s: Hangisinde şüf’a vardır? | Hamamda | Gemide | Atta | Arsasız ağaçta || Hamam taşınmazdır.
+s: Mehir verilen evde neden şüf’a yoktur? | Karşılığı mal olmadığı için | Ev küçük olduğu için | Kadın komşu olduğu için | Şahit olmadığı için || Şüf’a malın mala değişiminde doğar.
+s: Davalı ikrar edip ev için sulh bedeli verirse ne olur? | Şüf’a doğar | Şüf’a doğmaz | Sulh bozulur | Ev bölünür || Evi sulhla almış olur.
+s: Küçük çocuğun şüf’asını kim arar? | Babası veya vasîsi | Hiç kimse | Alıcı | Satıcı || Çocuğun hakkı büyüğünki gibidir.
+
+## الْخُصُومَةُ فِي الشُّفْعَةِ | Şüf’a davası
+g: Hâkim önce hak sahibinin dayandığı mülkü, sonra satışın olup olmadığını araştırır. İkisi sâbit olunca şüf’aya hükmeder.
+bs: Dayanılan mülkün sâbit olması
+p: وَإِذَا تَقَدَّمَ الشَّفِيعُ إِلَى الْقَاضِي فَادَّعَى الشِّرَاءَ وَطَلَبَ الشُّفْعَةَ سَأَلَ الْقَاضِي الْمُدَّعَى عَلَيْهِ، فَإِنِ اعْتَرَفَ بِمِلْكِهِ الَّذِي يَشْفَعُ بِهِ، وَإِلَّا كَلَّفَهُ إِقَامَةَ الْبَيِّنَةِ. فَإِنْ عَجَزَ عَنِ الْبَيِّنَةِ اسْتَحْلَفَ الْمُشْتَرِيَ بِاللَّهِ مَا يَعْلَمُ أَنَّهُ مَالِكٌ لِلَّذِي ذَكَرَهُ مِمَّا يَشْفَعُ بِهِ.
+t: Hak sahibi hâkime gelip satın almayı iddia eder ve şüf’a isterse, hâkim davalıya sorar. Davalı, onun şüf’aya dayanak yaptığı mülkü kabul ederse mesele yoktur; etmezse hâkim ondan delil getirmesini ister. Delil getiremezse hâkim alıcıya, “Onun şüf’aya dayanak yaptığını söylediği şeyin sahibi olduğunu bilmiyorum” diye Allah adına yemin ettirir.
+k: Evin elinde bulunması, hak kazanmaya yetmez; mülk olduğu sâbit olmalıdır.[^1] Hâkim evden, hak sahibi onu satmış olabilir diye sorar.[^2]
+k: Alıcı başkasının elindeki bir şey hakkında yemin ettiğinden, bildiğine göre yemin eder.[^1]
+ky: لب 2/111 | mülkün delille sâbit olması; bilgiye göre yemin
+ky: جو 1/278 | sormanın sebebi
+bs: Satışın sâbit olması
+p: فَإِنْ نَكَلَ أَوْ قَامَتْ بَيِّنَةٌ سَأَلَهُ الْقَاضِي: هَلِ ابْتَاعَ أَمْ لَا؟ فَإِنْ أَنْكَرَ الِابْتِيَاعَ قِيلَ لِلشَّفِيعِ: أَقِمِ الْبَيِّنَةَ. فَإِنْ عَجَزَ عَنْهَا اسْتَحْلَفَ الْمُشْتَرِيَ بِاللَّهِ مَا ابْتَاعَ، أَوْ بِاللَّهِ مَا يَسْتَحِقُّ عَلَيَّ فِي هَذِهِ الدَّارِ شُفْعَةً مِنَ الْوَجْهِ الَّذِي ذَكَرَهُ.
+t: Yeminden kaçınır veya delil getirilirse, hâkim ona “Satın aldın mı, almadın mı?” diye sorar. Satın almayı inkâr ederse hak sahibine “Delil getir” denir. Getiremezse alıcıya, “Allah’a yemin ederim ki satın almadım” veya “Allah’a yemin ederim ki bu evde, söylediği yoldan benden şüf’a hakkı yoktur” diye yemin ettirir.
+k: Şüf’a ancak satış sâbit olunca doğar. Bu kez kendi işi ve kendi elindeki mal hakkında yemin eder; “bilmiyorum” demesi yetmez, kesin söyler. Kaçınır, ikrar eder veya delil getirilirse şüf’aya hükmedilir.[^1]
+k: Alıcı, hak sahibinin zamanında istediğini inkâr ederse yeminiyle onun sözü geçer.[^2]
+ky: لب 2/111 | satışın sâbit olması; kesin yemin
+ky: لب 2/112 | istemeyi inkâr
+bs: Bedelin getirilmesi ve malı geri verme
+p: وَتَجُوزُ الْمُنَازَعَةُ فِي الشُّفْعَةِ وَإِنْ لَمْ يُحْضِرِ الشَّفِيعُ الثَّمَنَ إِلَى مَجْلِسِ الْقَاضِي، فَإِذَا قَضَى الْقَاضِي لَهُ بِالشُّفْعَةِ لَزِمَهُ إِحْضَارُ الثَّمَنِ. وَلِلشَّفِيعِ أَنْ يَرُدَّ الدَّارَ بِخِيَارِ الْعَيْبِ وَالرُّؤْيَةِ.
+t: Hak sahibi bedeli hâkimin meclisine getirmese de şüf’a davası görülebilir. Hâkim onun lehine şüf’aya hükmedince bedeli getirmesi gerekir. Hak sahibi evi ayıp ve görme muhayyerliğiyle geri verebilir.
+k: Hükümden önce üzerinde bedel borcu yoktur, getirmesi şart olmaz. Şüf’a ile almak satın almak gibidir; iki muhayyerlik de vardır.[^1]
+kd: Bedelin sonradan getirilmesi zâhir rivayettir ve fetva için seçilmiştir. Muhammed’den, bedel getirilmedikçe hükmedilmeyeceği nakledilir; Hasan bunu Ebû Hanîfe’den de rivayet etmiştir.[^1][^2] Alıcı bedeli alıncaya kadar evi elinde tutabilir.[^3]
+ky: لب 2/112 | bedel ve muhayyerlik
+ky: تص 264 | tercih
+ky: هن 4/313 | alıcının evi tutması
+bs: Mal satıcının elindeyse
+p: فَإِنْ أَحْضَرَ الشَّفِيعُ الْبَائِعَ وَالْمَبِيعُ فِي يَدِهِ فَلَهُ أَنْ يُخَاصِمَهُ فِي الشُّفْعَةِ، وَلَا يَسْمَعُ الْقَاضِي الْبَيِّنَةَ حَتَّى يَحْضُرَ الْمُشْتَرِي، فَيَفْسَخُ الْبَيْعَ بِمَشْهَدٍ مِنْهُ، وَيَقْضِي بِالشُّفْعَةِ عَلَى الْبَائِعِ، وَيَجْعَلُ الْعُهْدَةَ عَلَيْهِ.
+t: Mal satıcının elindeyken hak sahibi onu getirirse, şüf’a konusunda onunla davalaşabilir. Ancak hâkim, alıcı hazır olmadıkça delili dinlemez; alıcının huzurunda satışı bozar, şüf’aya satıcı aleyhine hükmeder ve sorumluluğu (uhde) ona yükler.
+k: El satıcınındır, mülk alıcınındır; hüküm ikisini de ilgilendirir. **Uhde**, mal başkasının çıkarsa bedeli geri verme sorumluluğudur. Alıcı malı teslim almışsa hak sahibi ondan alır ve sorumluluk alıcınındır.[^1]
+k: Hâkim “Satışı bozdum” demez, “Alıcının alımını bozdum” der; satış bütünüyle bozulursa şüf’a da kalmaz.[^2]
+tb: Alıcı neye, nasıl yemin eder?
+| Konu | Yemin |
+| Hak sahibinin mülkü | “Bilmiyorum” diye |
+| Kendi satın alması | “Almadım” diye kesin |
+| Kendisinden şüf’a hakkı | “Yoktur” diye kesin |
+ky: لب 2/112 | alıcının hazır olması; sorumluluk
+ky: جو 1/279 | bozmanın sözü
+oz: Hâkim önce hak sahibinin mülkünü, sonra satışı sorar.
+oz: Delil yoksa alıcıya yemin ettirilir.
+oz: Bedel, hükümden sonra getirilir; fetva böyledir.
+oz: Hak sahibinin ayıp ve görme muhayyerliği vardır.
+oz: Mal satıcının elindeyse iki taraf da mahkemede bulunur, sorumluluk satıcınındır.
+al: Kiracı, oturduğu evi göstererek yandaki satılan evi şüf’a ile ister. Alabilir mi? | Alamaz; dayandığı evin mülk olması gerekir.
+al: Hak sahibinin parası mahkeme günü hazır değildir. Dava düşer mi? | Düşmez; hükümden sonra getirir.
+al: Şüf’a ile alınan evin temelinde çatlak çıkar. Geri verilebilir mi? | Verilebilir; ayıp muhayyerliği vardır.
+s: Hak sahibinin mülkü hakkında alıcı nasıl yemin eder? | Bildiğine göre | Kesin olarak | Yemin etmez | Şahidiyle || Konu başkasının elindeki maldır.
+s: Şüf’a ile almak neye benzer? | Satın almaya | Hibeye | Mirasa | Kiraya || Bu yüzden muhayyerlik vardır.
+s: Mal satıcının elindeyken alıcı neden çağrılır? | Mülk onun olduğu için | Parası olmadığı için | Şahit olduğu için | Komşu olduğu için || Hüküm onun mülkünü kaldırır.
+s: Uhde ne demektir? | Mal başkasının çıkarsa bedeli geri verme sorumluluğu | Kira borcu | Vergi | Yemin || Bedeli kim aldıysa o sorumludur.
+
+## مَا تَبْطُلُ بِهِ الشُّفْعَةُ | Şüf’ayı düşüren hâller
+g: Şüf’a; istemeyi bırakmakla, karşılık alıp vazgeçmekle, ölümle ve dayanılan mülkün satılmasıyla düşer. Hak sahibinin satışta aracı olması da onu düşürebilir.
+bs: Vazgeçmek sayılan hâller
+p: وَإِذَا تَرَكَ الشَّفِيعُ الْإِشْهَادَ حِينَ عَلِمَ وَهُوَ يَقْدِرُ عَلَى ذَلِكَ بَطَلَتْ شُفْعَتُهُ، وَكَذَلِكَ إِنْ أَشْهَدَ فِي الْمَجْلِسِ وَلَمْ يُشْهِدْ عَلَى أَحَدِ الْمُتَبَايِعَيْنِ وَلَا عِنْدَ الْعَقَارِ. وَإِنْ صَالَحَ مِنْ شُفْعَتِهِ عَلَى عِوَضٍ أَخَذَهُ بَطَلَتْ شُفْعَتُهُ وَيَرُدُّ الْعِوَضَ.
+t: Hak sahibi, öğrendiğinde gücü yettiği hâlde şahit tutmayı bırakırsa şüf’ası bâtıl olur. Mecliste şahit tutup iki taraftan birine karşı veya taşınmaz yanında şahit tutmazsa da böyledir. Şüf’ası için bir karşılık üzerine sulh yapıp onu alırsa şüf’ası bâtıl olur ve karşılığı geri verir.
+k: Vazgeçmek ancak seçme gücü varken olur. Ağzı kapatılmış veya namazda olan kişinin hakkı düşmez.[^1][^2]
+k: Şüf’a, sadece mülk edinme hakkıdır; karşılığında mal alınmaz, alınan rüşvet olur. Hak ise düşer, çünkü vazgeçmiştir.[^2] Alıcıya “Onu bana sat” veya “kirala” diyen de hakkını düşürür.[^3]
+ky: لب 2/112 | şahit tutmayı bırakmak
+ky: لب 2/113 | seçme gücü; karşılık almak
+ky: جو 1/280 | satın alma veya kiralama isteği
+bs: Ölüm ve dayanılan mülkün satılması
+p: وَإِذَا مَاتَ الشَّفِيعُ بَطَلَتْ شُفْعَتُهُ، وَإِنْ مَاتَ الْمُشْتَرِي لَمْ تَسْقُطْ. وَإِنْ بَاعَ الشَّفِيعُ مَا يَشْفَعُ بِهِ قَبْلَ أَنْ يُقْضَى لَهُ بِالشُّفْعَةِ بَطَلَتْ شُفْعَتُهُ.
+t: Hak sahibi ölürse şüf’ası bâtıl olur; alıcı ölürse düşmez. Hak sahibi, şüf’a ile hükmedilmeden önce dayandığı mülkü satarsa şüf’ası bâtıl olur.
+k: Dayanılan mülkün satıştan hükme kadar sürmesi şarttır; ölümle mülk mirasçıya geçer. Bu, satıştan sonra ve hükümden önce ölürse böyledir. Hükümden sonra ölürse alım mirasçıları bağlar.[^1] Şâfiî’ye göre şüf’a miras kalır.[^2]
+k: Alıcının ölmesi hakkı düşürmez; hak, borçlunun ölümüyle düşmez.[^1] Satışta kendisi için muhayyerlik şart koşmuşsa mülkü sürer, hakkı da sürer.[^1]
+ky: لب 2/113 | mülkün sürmesi; alıcının ölümü
+ky: هن 4/321 | Şâfiî’nin görüşü
+bs: Vekil ve kefil olan hak sahibi
+p: وَوَكِيلُ الْبَائِعِ إِذَا بَاعَ وَكَانَ هُوَ الشَّفِيعَ فَلَا شُفْعَةَ لَهُ، وَكَذَلِكَ إِنْ ضَمِنَ الدَّرَكَ عَنِ الْبَائِعِ الشَّفِيعُ. وَوَكِيلُ الْمُشْتَرِي إِذَا ابْتَاعَ فَلَهُ الشُّفْعَةُ.
+t: Satıcının vekili satar ve hak sahibi de kendisi olursa ona şüf’a yoktur. Hak sahibi, satıcı adına malın başkasına ait çıkmasından doğacak zararı (derek) üstlenmişse de böyledir. Alıcının vekili satın alırsa ona şüf’a vardır.
+k: Satan veya satışı sağlamlaştıran kişi, şüf’a isteyince kendi yaptığını bozmaya çalışmış olur. Satın alma ise şüf’a ile bozulmaz; şüf’a da bir satın almadır.[^1]
+ky: لب 2/113 | vekil ve kefilin durumu
+bs: Muhayyerlik ve fâsid satış
+p: وَمَنْ بَاعَ بِشَرْطِ الْخِيَارِ فَلَا شُفْعَةَ لِلشَّفِيعِ، فَإِنْ أَسْقَطَ الْخِيَارَ وَجَبَتِ الشُّفْعَةُ. وَمَنِ اشْتَرَى بِشَرْطِ الْخِيَارِ وَجَبَتِ الشُّفْعَةُ. وَمَنِ ابْتَاعَ دَارًا شِرَاءً فَاسِدًا فَلَا شُفْعَةَ فِيهَا، وَلِكُلِّ وَاحِدٍ مِنَ الْمُتَعَاقِدَيْنِ الْفَسْخُ، فَإِنْ سَقَطَ الْفَسْخُ وَجَبَتِ الشُّفْعَةُ.
+t: Muhayyerlik şartıyla satılırsa hak sahibine şüf’a yoktur; satıcı muhayyerliği düşürürse şüf’a gerekir. Muhayyerlik şartıyla satın alan olursa şüf’a gerekir. Fâsid akitle alınan evde şüf’a yoktur; iki tarafın her birinin bozma hakkı vardır. Bozma hakkı düşerse şüf’a gerekir.
+k: Satıcının muhayyerliği mülkün ondan çıkmasını engeller, alıcınınki engellemez. Muhayyerlik düşünce şüf’ayı o anda yeniden istemek gerekir; sahih olan budur.[^1]
+k: Fâsid satışta teslimden önce mülk satıcınındır; teslimden sonra akit bozulmalıdır. Şüf’a vermek bozuk akdi yerleştirmek olurdu.[^1]
+tb: Şüf’a durur mu, düşer mi?
+| Olay | Şüf’a |
+| Hükümden önce hak sahibinin ölmesi | Düşer |
+| Alıcının ölmesi | Durur |
+| Hükümden önce dayandığı evi satması | Düşer |
+| Şüf’a karşılığında para alması | Düşer, para geri verilir |
+| Satıcının vekili olarak satması | Yoktur |
+| Alıcının vekili olarak alması | Vardır |
+| Satıcının muhayyerliği | Düşünceye kadar yoktur |
+ky: لب 2/114 | muhayyerlik; fâsid satış
+oz: Gücü yettiği hâlde istemeyi bırakan hakkını kaybeder.
+oz: Şüf’a para karşılığında satılamaz; alınan geri verilir ve hak düşer.
+oz: Hükümden önce hak sahibinin ölümü şüf’ayı düşürür, alıcının ölümü düşürmez.
+oz: Satışı yapan veya güvence veren hak sahibinin şüf’ası yoktur.
+oz: Satıcının muhayyerliği ve fâsid satış sürdükçe şüf’a yoktur.
+al: Alıcı, komşuya “On bin lira vereyim, vazgeç” der, komşu parayı alır. Hüküm nedir? | Şüf’a düşer, para geri verilir.
+al: Emlakçı değil de satıcının vekili olan ortak evi satar, sonra şüf’a ister. İsteyebilir mi? | İsteyemez; kendi yaptığını bozmuş olur.
+al: Hak sahibi haberi uçakta duyar, isteğini söyler; indikten sonra gidip şahit tutar. Hakkı düşer mi? | Düşmez; gücü yetince gereğini yapmıştır.
+s: Şüf’a karşılığında alınan para nedir? | Geri verilecek rüşvet | Helâl kazanç | Kira | Mehir || Yalın bir mülk edinme hakkıdır.
+s: Hak sahibi hükümden sonra ölürse ne olur? | Alım mirasçıları bağlar | Şüf’a düşer | Satıcı evi geri alır | Alıcı seçer || Mülk hükümle ona geçmiştir.
+s: Alıcının muhayyerliği şüf’ayı engeller mi? | Engellemez | Engeller | Yarısını engeller | Hâkime kalır || Mal satıcının mülkünden çıkmıştır.
+s: Fâsid satışta şüf’a ne zaman doğar? | Bozma hakkı düşünce | Akit anında | Teslimde | Hiçbir zaman || Engel kalkmış olur.
+
+## الثَّمَنُ فِي الشُّفْعَةِ | Şüf’a bedeli
+g: Hak sahibi malı alıcının ödediğiyle alır. Bedel şarap ise, taraflar miktarda ayrı düşerse veya sonradan indirim yapılırsa ne ödeneceği bu ünitededir.
+bs: Şarap ve domuzla alınan ev, hibe
+p: وَإِذَا اشْتَرَى ذِمِّيٌّ دَارًا بِخَمْرٍ أَوْ خِنْزِيرٍ وَشَفِيعُهَا ذِمِّيٌّ أَخَذَهَا بِمِثْلِ الْخَمْرِ وَقِيمَةِ الْخِنْزِيرِ، وَإِنْ كَانَ شَفِيعُهَا مُسْلِمًا أَخَذَهَا بِقِيمَةِ الْخَمْرِ وَالْخِنْزِيرِ. وَلَا شُفْعَةَ فِي الْهِبَةِ إِلَّا أَنْ تَكُونَ بِعِوَضٍ مَشْرُوطٍ.
+t: Bir zimmî şarap veya domuz karşılığında ev alır ve hak sahibi zimmî olursa, onu şarabın misliyle ve domuzun değeriyle alır. Hak sahibi Müslüman ise şarabın ve domuzun değeriyle alır. Hibede şüf’a yoktur; ancak karşılık şart koşulmuşsa vardır.
+k: Bu satış onların aralarında sahihtir. Şarap onlar için sirke gibi misli, domuz koyun gibi değerli maldır. Müslümana şarap üzerinde tasarruf yasaktır, bu yüzden değer öder.[^1]
+k: Hibe malı mala değiştirmek değildir. Karşılık şart koşulan hibe ise sonunda satış olur; iki tarafın da teslim alması gerekir.[^1]
+ky: لب 2/114 | şarap ve domuz; hibe
+bs: Bedelin miktarında ayrılık
+p: وَإِذَا اخْتَلَفَ الشَّفِيعُ وَالْمُشْتَرِي فِي الثَّمَنِ فَالْقَوْلُ قَوْلُ الْمُشْتَرِي، فَإِنْ أَقَامَا الْبَيِّنَةَ فَالْبَيِّنَةُ بَيِّنَةُ الشَّفِيعِ عِنْدَ أَبِي حَنِيفَةَ وَمُحَمَّدٍ.
+t: Hak sahibi ile alıcı bedelde ayrı düşerse söz alıcınındır. İkisi de delil getirirse Ebû Hanîfe ve Muhammed’e göre delil hak sahibinindir.
+k: Hak sahibi daha az bedelle alma hakkı iddia eder, alıcı bunu inkâr eder; söz yeminiyle inkâr edenindir. Hak sahibi dilerse alıcının dediğiyle alır, dilerse bırakır. Yalnız hak sahibi delil getirirse ona göre hükmedilir.[^1]
+kd: Ebû Yûsuf’a göre alıcının delili alınır; o daha çok şey sâbit kılar. Ebû Hanîfe ile Muhammed’e göre hak sahibinin delili bağlayıcıdır, deliller de bağlamak içindir. Şerhler bu ikisinin delilini üstün tutmuş, Nesefî, el-Mahbûbî, Mevsılî ve Sadrüşşerîa buna dayanmıştır.[^1]
+ky: لب 2/115 | inkâr edenin sözü; delillerin çatışması
+bs: Satıcı daha azını söylerse
+p: وَإِذَا ادَّعَى الْمُشْتَرِي ثَمَنًا أَكْثَرَ وَادَّعَى الْبَائِعُ أَقَلَّ مِنْهُ وَلَمْ يَقْبِضِ الثَّمَنَ أَخَذَهَا الشَّفِيعُ بِمَا قَالَ الْبَائِعُ، وَكَانَ ذَلِكَ حَطًّا عَنِ الْمُشْتَرِي، وَإِنْ كَانَ قَبَضَ الثَّمَنَ أَخَذَهَا بِمَا قَالَ الْمُشْتَرِي وَلَمْ يَلْتَفِتْ إِلَى قَوْلِ الْبَائِعِ.
+t: Alıcı daha çok bedel iddia eder, satıcı daha azını söyler ve bedeli almamış olursa, hak sahibi satıcının dediğiyle alır; bu, alıcıdan indirim sayılır. Satıcı bedeli almışsa hak sahibi alıcının dediğiyle alır, satıcının sözüne bakılmaz.
+k: Satıcı bedeli isteyebildikçe miktarda söz onundur. Bedeli alınca akitle ilgisi biter, yabancı gibi olur; ayrılık hak sahibi ile alıcı arasında kalır.[^1]
+ky: لب 2/115 | satıcının sözü ne zaman geçer
+bs: İndirim ve artırma
+p: وَإِذَا حَطَّ الْبَائِعُ عَنِ الْمُشْتَرِي بَعْضَ الثَّمَنِ سَقَطَ ذَلِكَ عَنِ الشَّفِيعِ، وَإِنْ حَطَّ جَمِيعَ الثَّمَنِ لَمْ يَسْقُطْ عَنِ الشَّفِيعِ. وَإِذَا زَادَ الْمُشْتَرِي الْبَائِعَ فِي الثَّمَنِ لَمْ تَلْزَمِ الزِّيَادَةُ الشَّفِيعَ.
+t: Satıcı alıcıdan bedelin bir kısmını indirirse bu hak sahibinden de düşer. Bedelin hepsini indirirse hak sahibinden düşmez. Alıcı satıcıya bedeli artırırsa artış hak sahibini bağlamaz.
+k: Bir kısmını indirmek asıl akde katılır, bedel kalandır. Hak sahibi evi aldıktan sonra indirim yapılırsa farkı geri alır. Hepsini indirmek akde katılamaz; geriye bedel denecek bir şey kalmaz.[^1][^2]
+k: Artışı ona yüklemek zarardır; daha azıyla alma hakkı doğmuştur.[^2]
+tb: Hak sahibi ne öder?
+| Durum | Ödeyeceği |
+| Alıcı yüz, hak sahibi doksan der, delil yok | Yüz (veya bırakır) |
+| Alıcı yüz, bedeli almamış satıcı doksan der | Doksan |
+| Alıcı yüz, bedeli almış satıcı doksan der | Yüz |
+| Yüze satıldı, on indirildi | Doksan |
+| Yüze satıldı, hepsi bağışlandı | Yüz |
+| Yüze satıldı, on artırıldı | Yüz |
+ky: لب 2/115 | bir kısmını indirmek
+ky: لب 2/116 | hepsini indirmek; artırma
+oz: Şarapla alınan evi Müslüman hak sahibi şarabın değeriyle alır.
+oz: Bedelde ayrılıkta alıcının yeminli sözü geçer; delil varsa Ebû Hanîfe ile Muhammed’e göre hak sahibininki üstündür.
+oz: Bedeli almamış satıcının daha az demesi indirim sayılır.
+oz: Kısmî indirim hak sahibine yansır; tam indirim ve artırma yansımaz.
+al: Alıcı ile satıcı tapuda yüz bin gösterir, gerçek bedel seksen bindir ve satıcı bunu parayı almadan söyler. Hak sahibi ne öder? | Seksen bin.
+al: Satıcı, satıştan sonra alıcıya “Bedelin tamamını bağışladım” der. Hak sahibi evi bedelsiz alır mı? | Almaz; akitte söylenen bedeli öder.
+al: Karşılık istenmeden kardeşe hibe edilen evde komşunun şüf’ası var mıdır? | Yoktur.
+s: Bedelde ayrılık olur, delil bulunmazsa kimin sözü geçer? | Alıcının, yeminiyle | Hak sahibinin | Satıcının | Hâkimin || Alıcı inkâr edendir.
+s: İndirim, hak sahibi evi aldıktan sonra yapılırsa ne olur? | Farkı geri alır | Değişmez | Ev geri verilir | Fark satıcıda kalır || İndirim asıl akde katılır.
+s: Ebû Yûsuf iki delilden hangisini alır? | Alıcınınkini | Hak sahibininkini | İkisini de | Hiçbirini || Daha çok şey sâbit kıldığı içindir.
+s: Hangi hibede şüf’a vardır? | Karşılık şart koşulanda | Çocuğa yapılanda | Ortağa yapılanda | Hiçbirinde || Bu hibe sonunda satış olur.
+
+## اجْتِمَاعُ الشُّفَعَاءِ وَالْعِوَضُ وَالتَّسْلِيمُ | Birkaç hak sahibi, bedelin cinsi ve yanlış haber
+g: Aynı derecede birkaç hak sahibi varsa pay başa göre bölünür. Yanlış habere dayanarak vazgeçen de bazı hâllerde hakkını korur.
+bs: Birkaç hak sahibi
+p: وَإِذَا اجْتَمَعَ الشُّفَعَاءُ فَالشُّفْعَةُ بَيْنَهُمْ عَلَى عَدَدِ رُؤُوسِهِمْ، وَلَا يُعْتَبَرُ اخْتِلَافُ الْأَمْلَاكِ.
+t: Hak sahipleri birden çok olursa şüf’a aralarında baş sayısına göredir; mülklerin farklı olmasına bakılmaz.
+k: Sebep bağdır, bağda eşittirler; biri tek kalsaydı hepsini alırdı.[^1] Şâfiî’ye göre pay miktarıncadır.[^2]
+k: Biri hakkını bırakırsa hepsi ötekilerin olur. Biri yoksa hazır olanlara hükmedilir; gelince payı verilir. Hazır olan, hepsi ona hükmedildikten sonra bırakırsa, gelen yalnız yarısını alır.[^1]
+ky: لب 2/116 | eşitlik; hazır olmayan hak sahibi
+ky: هن 4/309 | Şâfiî’nin görüşü
+bs: Bedel para değilse
+p: وَمَنِ اشْتَرَى دَارًا بِعَرْضٍ أَخَذَهَا الشَّفِيعُ بِقِيمَتِهِ، وَإِنِ اشْتَرَاهَا بِمَكِيلٍ أَوْ مَوْزُونٍ أَخَذَهَا بِمِثْلِهِ. وَإِذَا بَاعَ عَقَارًا بِعَقَارٍ أَخَذَ الشَّفِيعُ كُلَّ وَاحِدٍ مِنْهُمَا بِقِيمَةِ الْآخَرِ.
+t: Ev bir eşya karşılığında alınmışsa hak sahibi onu eşyanın değeriyle alır. Ölçülen veya tartılan bir şeyle alınmışsa mislini vererek alır. Taşınmaz taşınmaz karşılığında satılmışsa hak sahibi her birini ötekinin değeriyle alır.
+k: Eşya (arz) burada değerine göre ödenen maldır. Sayıyla satılan ve birbirine yakın olan mallar misli sayılır. İki taşınmazın hak sahipleri ayrıysa, her biri kendi hakkı olanı ötekinin değeriyle alır.[^1]
+ky: لب 2/116 | misli ve değerli mal
+bs: Yanlış haber üzerine vazgeçmek
+p: وَإِذَا بَلَغَ الشَّفِيعَ أَنَّهَا بِيعَتْ بِأَلْفٍ فَسَلَّمَ، ثُمَّ عَلِمَ أَنَّهَا بِيعَتْ بِأَقَلَّ، أَوْ بِحِنْطَةٍ أَوْ شَعِيرٍ قِيمَتُهَا أَلْفٌ أَوْ أَكْثَرُ، فَتَسْلِيمُهُ بَاطِلٌ وَلَهُ الشُّفْعَةُ. وَإِنْ بَانَ أَنَّهَا بِيعَتْ بِدَنَانِيرَ قِيمَتُهَا أَلْفٌ فَلَا شُفْعَةَ لَهُ. وَإِذَا قِيلَ لَهُ: إِنَّ الْمُشْتَرِيَ فُلَانٌ، فَسَلَّمَ الشُّفْعَةَ، ثُمَّ عَلِمَ أَنَّهُ غَيْرُهُ، فَلَهُ الشُّفْعَةُ.
+t: Hak sahibine evin bine satıldığı haberi gelir ve vazgeçer, sonra daha aza veya değeri bin ya da daha çok olan buğday veya arpaya satıldığını öğrenirse, vazgeçmesi bâtıldır, şüf’a hakkı vardır. Değeri bin olan dinarlara satıldığı ortaya çıkarsa şüf’a yoktur. Ona “Alıcı falandır” denir, vazgeçer ve sonra başkası olduğunu öğrenirse şüf’a hakkı vardır.
+k: Bedeli çok bulduğu veya o cinsi bulamayacağı için vazgeçmişti. Dirhem ile dinar para olmada bir cinstir. Değeri bin olan bir eşyayla satılmışsa da fark etmez; çünkü yine para öder.[^1] Dinarların değeri binden azsa şüf’a vardır.[^2]
+k: Komşular birbirinden farklıdır. Alıcının o kişi ile birlikte başkası olduğunu öğrenirse, başkasının payını alabilir. “Yarısı satıldı” diye vazgeçip hepsinin satıldığını öğrenenin hakkı vardır.[^1]
+kd: Züfer’e göre dinar meselesinde de şüf’a hakkı sürer; ona göre dirhem ile dinar ayrı cinstir.[^2]
+tb: Vazgeçtikten sonra gerçek ortaya çıkarsa
+| Duyduğu | Gerçek | Şüf’a |
+| Bine | Dokuz yüze | Var |
+| Bine | Bin değerinde buğdaya | Var |
+| Bine | Bin değerinde dinara | Yok |
+| Alıcı Ali | Alıcı Veli | Var |
+| Yarısı satıldı | Hepsi satıldı | Var |
+ky: لب 2/117 | bedel, cins ve alıcıda yanılma
+ky: جو 1/282 | dinarların değeri; Züfer
+oz: Eşit derecedeki hak sahipleri evi baş sayısına göre paylaşır.
+oz: Misli malla alınan evde misli, eşyayla alınanda değeri ödenir.
+oz: Yanlış bedele veya alıcıya dayanan vazgeçme bağlamaz.
+oz: Dirhem yerine aynı değerde dinar olması vazgeçmeyi bozmaz.
+al: Evin üç bitişik komşusundan birinin bahçesi çok geniştir. Payı da büyük olur mu? | Olmaz; üçü eşittir.
+al: “İki milyona satıldı” diye vazgeçen komşu, tapuda bir buçuk milyon görür ve gerçek bedel budur. Hakkı var mıdır? | Vardır.
+al: Alıcının sevdiği bir akrabası olduğunu sanıp vazgeçen, sonra yabancı olduğunu öğrenir. Ne yapabilir? | Şüf’ayı isteyebilir.
+s: Hak sahipleri evi nasıl paylaşır? | Baş sayısına göre | Mülklerinin büyüklüğüne göre | Kur’ayla | Yaşa göre || Sebepte eşittirler.
+s: Buğdayla alınan ev için ne verilir? | Aynı miktar buğday | Altın | Hiçbir şey | Evin yarısı || Buğday misli maldır.
+s: Dirhem duyup dinar çıkarsa ve değer aynıysa ne olur? | Vazgeçme geçerlidir | Şüf’a yeniden doğar | Satış bozulur | Bedel yarıya iner || İkisi de paradır.
+s: Yanlış alıcı haberiyle vazgeçen neden hakkını korur? | Komşular farklı olduğu için | Haber geç geldiği için | Satıcı kızdığı için | Ev pahalı olduğu için || Birine razı olmak ötekine razı olmak değildir.
+
+## الْحِيلَةُ فِي الشُّفْعَةِ وَتَصَرُّفُ الْمُشْتَرِي | Şüf’ayı düşürme yolları ve alıcının yaptığı bina
+g: Metin, şüf’ayı düşürmek için kullanılan yolları ve bunlar hakkındaki görüşleri verir. Ardından alıcının eve yaptığı ekleme ve yıkımın hükmü gelir.
+bs: Davada karşı taraf
+p: وَمَنِ اشْتَرَى دَارًا لِغَيْرِهِ فَهُوَ الْخَصْمُ فِي الشُّفْعَةِ، إِلَّا أَنْ يُسَلِّمَهَا إِلَى الْمُوَكِّلِ.
+t: Başkası için ev satın alan, şüf’ada karşı taraf odur; ancak evi vekâlet verene teslim ederse böyle değildir.
+k: Akdi yapan odur; şüf’a akdin haklarındandır. Teslim edince elinde ne mülk ne mal kalır.[^1]
+ky: لب 2/117 | vekilin karşı taraf olması
+bs: Şüf’ayı düşürme yolları
+p: وَإِذَا بَاعَ دَارًا إِلَّا مِقْدَارَ ذِرَاعٍ فِي طُولِ الْحَدِّ الَّذِي يَلِي الشَّفِيعَ فَلَا شُفْعَةَ لَهُ. وَإِنِ ابْتَاعَ مِنْهَا سَهْمًا بِثَمَنٍ ثُمَّ ابْتَاعَ بَقِيَّتَهَا فَالشُّفْعَةُ لِلْجَارِ فِي السَّهْمِ الْأَوَّلِ دُونَ الثَّانِي. وَإِذَا ابْتَاعَهَا بِثَمَنٍ ثُمَّ دَفَعَ إِلَيْهِ ثَوْبًا عَنْهُ فَالشُّفْعَةُ بِالثَّمَنِ دُونَ الثَّوْبِ. وَلَا تُكْرَهُ الْحِيلَةُ فِي إِسْقَاطِ الشُّفْعَةِ عِنْدَ أَبِي يُوسُفَ. وَقَالَ مُحَمَّدٌ رَحِمَهُ اللَّهُ: تُكْرَهُ.
+t: Evin, hak sahibine bitişik sınır boyunca bir arşınlık kısmını ayırıp gerisini satarsa ona şüf’a yoktur. Evden önce bir payı bir bedelle, sonra kalanını satın alırsa komşunun şüf’ası ilk paydadır, ikincide değildir. Bir bedelle satın alıp sonra onun yerine bir kumaş verirse şüf’a kumaşla değil, bedelledir. Şüf’ayı düşürmek için çare aramak Ebû Yûsuf’a göre mekruh değildir. Muhammed, mekruhtur, demiştir.
+k: Birincide bitişiklik kesilir. İkincide alıcı ilk payla ortak olmuştur, komşudan öne geçer. Üçüncüde kumaş ayrı bir akitle verilmiştir; bedel yüksek söylenir, hak sahibi yüksek bedeli ödemek zorunda kalır.[^1][^2]
+kd: Ebû Yûsuf’a göre bu, hakkın doğmasını önlemektir, zarar sayılmaz. Muhammed’e göre şüf’a zararı önlemek için konmuştur; yol açılırsa zarar önlenmez. Bu ihtilaf satıştan öncedir; hak doğduktan sonra çare aramak ittifakla mekruhtur.[^2] Fetva, satıştan önce Ebû Yûsuf’un sözüyledir; Kādîhân da böyle söyler.[^2][^3] es-Sirâciyye bunu komşunun o yere muhtaç olmamasıyla kayıtlar.[^2]
+ky: لب 2/117 | ilk yol
+ky: لب 2/118 | öteki yollar; hükmü
+ky: جو 1/283 | fetva
+bs: Alıcının ve hak sahibinin binası
+p: وَإِذَا بَنَى الْمُشْتَرِي أَوْ غَرَسَ ثُمَّ قُضِيَ لِلشَّفِيعِ بِالشُّفْعَةِ فَهُوَ بِالْخِيَارِ: إِنْ شَاءَ أَخَذَهَا بِالثَّمَنِ وَقِيمَةِ الْبِنَاءِ وَالْغَرْسِ مَقْلُوعًا، وَإِنْ شَاءَ كَلَّفَ الْمُشْتَرِيَ قَلْعَهُ. وَإِذَا أَخَذَهَا الشَّفِيعُ فَبَنَى أَوْ غَرَسَ ثُمَّ اسْتُحِقَّتْ رَجَعَ بِالثَّمَنِ، وَلَا يَرْجِعُ بِقِيمَةِ الْبِنَاءِ وَالْغَرْسِ.
+t: Alıcı bina yapar veya ağaç diker, sonra hak sahibi lehine hükmedilirse, hak sahibi serbesttir: dilerse evi, bedeli ile binanın ve ağacın sökülmüş değerini vererek alır, dilerse alıcıyı sökmeye zorlar. Hak sahibi evi alıp bina yapar veya ağaç diker de ev başkasının çıkarsa, bedeli geri alır, binanın ve ağacın değerini isteyemez.
+k: Alıcı, başkasının hakkı bağlanmış yere izinsiz yapmıştır. İkinci hâlde hak sahibini kimse aldatmamıştır; alıcı evi ona zorla vermiştir. Normal alıcı ise satıcıdan binanın değerini de ister; çünkü onu satıcı aldatmıştır.[^1][^2]
+kd: Ebû Yûsuf’tan bir rivayete göre alıcı sökmeye zorlanmaz; hak sahibi ya bina değerini de verip alır ya bırakır.[^3]
+ky: لب 2/118 | sökme sebebi
+ky: لب 2/119 | aldatılma farkı
+ky: هن 4/316 | Ebû Yûsuf’un rivayeti
+bs: Yıkım ve yangın
+p: وَإِذَا انْهَدَمَتِ الدَّارُ أَوِ احْتَرَقَ بِنَاؤُهَا أَوْ جَفَّ شَجَرُ الْبُسْتَانِ بِغَيْرِ فِعْلِ أَحَدٍ فَالشَّفِيعُ بِالْخِيَارِ: إِنْ شَاءَ أَخَذَهَا بِجَمِيعِ الثَّمَنِ، وَإِنْ شَاءَ تَرَكَ. وَإِنْ نَقَضَ الْمُشْتَرِي الْبِنَاءَ قِيلَ لِلشَّفِيعِ: إِنْ شِئْتَ فَخُذِ الْعَرْصَةَ بِحِصَّتِهَا، وَإِنْ شِئْتَ فَدَعْ، وَلَيْسَ لَهُ أَنْ يَأْخُذَ النِّقْضَ.
+t: Ev yıkılır, binası yanar veya bahçenin ağacı kimsenin fiili olmadan kurursa, hak sahibi serbesttir: dilerse bütün bedelle alır, dilerse bırakır. Binayı alıcı yıkarsa hak sahibine “Dilersen arsayı payına düşenle al, dilersen bırak” denir; enkazı alamaz.
+k: Bina ve ağaç arsaya tâbidir, kendi başına bedelden pay almaz. Alıcı yıkınca ayrı bir şey olur ve payı düşer; ayrılmış enkaz artık tâbi değildir. Arazinin yarısı sular altında kalırsa asıl eksilmiştir, kalanı payıyla alınır.[^1]
+tb: Eve bir şey olursa
+| Olay | Hak sahibi ne yapar? |
+| Kendiliğinden yıkıldı, yandı | Bütün bedelle alır veya bırakır |
+| Alıcı yıktı | Arsayı payıyla alır, enkaz alıcınındır |
+| Alıcı bina yaptı | Sökülmüş değerini verir veya söktürür |
+| Kendisi yaptı, ev başkasının çıktı | Yalnız bedeli geri alır |
+ky: لب 2/119 | tâbi olmak ve ayrılmak
+oz: Vekil, evi teslim edinceye kadar şüf’a davasında karşı taraftır.
+oz: Satıştan önce şüf’ayı önleme yolları Ebû Yûsuf’a göre mekruh değil, Muhammed’e göre mekruhtur; fetva birincisiyledir.
+oz: Hak doğduktan sonra onu düşürmeye çalışmak ittifakla mekruhtur.
+oz: Alıcının yaptığı bina, sökülmüş değeriyle alınır veya söktürülür.
+oz: Kendiliğinden yıkılan ev bütün bedelle, alıcının yıktığı ev arsa payıyla alınır.
+al: Satıcı, komşu tarafında bir metrelik şeridi satmaz. Komşu şüf’a isteyebilir mi? | İsteyemez; sattığı yer artık komşuya bitişik değildir.
+al: Alıcı eve kat çıkar, sonra şüf’aya hükmedilir. Harcadığı parayı alır mı? | Harcadığını değil, katın sökülmüş değerini alabilir; hak sahibi söktürmeyi de seçebilir.
+al: Deprem evi yıkar. Hak sahibi yalnız arsa değerini ödeyebilir mi? | Ödeyemez; bütün bedelle alır veya bırakır.
+s: Hangi yolda bedel yüksek gösterilir? | Bedelin yerine kumaş verilende | Bir arşın ayrılanda | Pay alınanda | Vekille alınanda || Hak sahibi ilk bedelle almak zorundadır.
+s: Satıştan sonra şüf’ayı düşürmek için çare aramak nedir? | İttifakla mekruh | Vâcip | Sünnet | İhtilaflı || Hak artık doğmuştur.
+s: Alıcının yıktığı binanın enkazı kimindir? | Alıcının | Hak sahibinin | Satıcının | Beytülmâlin || Ayrılınca arsaya tâbi olmaktan çıkar.
+s: Muhammed çareyi neden mekruh görür? | Zararı önleme amacı bozulduğu için | Para kaybı olduğu için | Akit uzadığı için | Şahit gerektiği için || Şüf’a zararı önlemek için konmuştur.
+
+## مَسَائِلُ خِتَامِيَّةٌ فِي الشُّفْعَةِ | Meyve, vade, taksim ve geri verme
+g: Şüf’a bahsi, satılan arazideki meyve, vadeli bedel, ortakların taksimi ve malın geri verilmesi meseleleriyle biter.
+bs: Ağaçtaki meyve
+p: وَمَنِ ابْتَاعَ أَرْضًا وَعَلَى نَخْلِهَا ثَمَرٌ أَخَذَهَا الشَّفِيعُ بِثَمَرِهَا، فَإِنْ أَخَذَهُ الْمُشْتَرِي سَقَطَ عَنِ الشَّفِيعِ حِصَّتُهُ.
+t: Üzerindeki hurmada meyve bulunan bir arazi satın alınırsa hak sahibi onu meyvesiyle alır. Meyveyi alıcı toplarsa payı hak sahibinden düşer.
+k: Bu, satışta meyve de söylenmişse böyledir; söylenmeden satışa girmez. Hak sahibinin alması istihsandır: meyve bağlı oldukça taşınmaza tâbidir. Kıyasa göre alamazdı. Toplanınca satışta kendi başına yer aldığı için bedelden payı düşer.[^1][^2]
+k: Satışta meyve yokken alıcının elinde oluşmuşsa ve henüz ağaçtaysa hak sahibi onu da alır. Alıcı onu toplamışsa hak sahibi kalanı bütün bedelle alır; bu meyve satışta yoktu.[^3]
+ky: لب 2/119 | meyvenin satışta söylenmesi
+ky: لب 2/120 | istihsan; payın düşmesi
+ky: هن 4/317 | sonradan oluşan meyve
+bs: Görme, ayıp ve vade
+p: وَإِذَا قُضِيَ لِلشَّفِيعِ بِالدَّارِ وَلَمْ يَكُنْ رَآهَا فَلَهُ خِيَارُ الرُّؤْيَةِ، وَإِنْ وَجَدَ بِهَا عَيْبًا فَلَهُ أَنْ يَرُدَّهَا بِهِ، وَإِنْ كَانَ الْمُشْتَرِي شَرَطَ الْبَرَاءَةَ مِنْهُ. وَإِذَا ابْتَاعَ بِثَمَنٍ مُؤَجَّلٍ فَالشَّفِيعُ بِالْخِيَارِ: إِنْ شَاءَ أَخَذَهَا بِثَمَنٍ حَالٍّ، وَإِنْ شَاءَ صَبَرَ حَتَّى يَنْقَضِيَ الْأَجَلُ ثُمَّ يَأْخُذُهَا.
+t: Hak sahibine ev hükmedilir ve onu görmemiş olursa görme muhayyerliği vardır. Evde kusur bulursa, alıcı kusurdan sorumsuzluğu şart koşmuş olsa da onunla geri verebilir. Ev vadeli bedelle alınmışsa hak sahibi serbesttir: dilerse peşin bedelle alır, dilerse vade doluncaya kadar bekler, sonra alır.
+k: Alıcı, hak sahibinin vekili değildir; onun hakkını düşüremez.[^1]
+k: Vade şartla olur; hak sahibi ile arasında böyle bir şart yoktur. Satıcının alıcıya güvenmesi, ona da güvenmesi demek değildir.[^1] Beklemek almayı geciktirmektir; istemeyi geciktirirse Ebû Hanîfe ve Muhammed’e göre hakkı düşer. Ebû Yûsuf’un son görüşü bunun aksinedir.[^2]
+kd: Züfer’e göre vadeli olarak da alabilir; vade bedelin bir niteliğidir.[^3]
+ky: لب 2/120 | muhayyerlikler; vade
+ky: هن 4/316 | istemeyi geciktirmemek
+ky: هن 4/315 | Züfer’in görüşü
+bs: Taksim ve geri verme
+p: وَإِذَا قَسَمَ الشُّرَكَاءُ الْعَقَارَ فَلَا شُفْعَةَ لِجَارِهِمْ بِالْقِسْمَةِ. وَإِذَا اشْتَرَى دَارًا فَسَلَّمَ الشَّفِيعُ الشُّفْعَةَ، ثُمَّ رَدَّهَا الْمُشْتَرِي بِخِيَارِ رُؤْيَةٍ أَوْ شَرْطٍ أَوْ عَيْبٍ بِقَضَاءِ قَاضٍ، فَلَا شُفْعَةَ لِلشَّفِيعِ. وَإِنْ رَدَّهَا بِغَيْرِ قَضَاءٍ أَوْ تَقَايَلَا فَلِلشَّفِيعِ الشُّفْعَةُ.
+t: Ortaklar taşınmazı taksim ederse, komşularına taksimden dolayı şüf’a yoktur. Bir ev satın alınır, hak sahibi şüf’adan vazgeçer, sonra alıcı onu görme veya şart muhayyerliğiyle yahut hâkim kararıyla ayıptan geri verirse, hak sahibine şüf’a yoktur. Karar olmadan geri verir veya iki taraf akdi karşılıklı bozarsa hak sahibine şüf’a vardır.
+k: Taksim tam bir mal değişimi değildir, payları ayırmaktır.[^1]
+k: Muhayyerlikle veya kararla geri verme akdi her bakımdan bozar, mal eski mülküne döner; şüf’a ise yeni akitte doğar.[^1] Kararsız geri verme ve ikāle, iki taraf için bozma, üçüncü kişi için yeni satıştır. Hak sahibi üçüncü kişidir. Bu, ayıpla geri vermenin teslim almadan sonra olduğu hâldedir; önce olursa akit aslından bozulur.[^2]
+tb: Vazgeçtikten sonra ev satıcıya dönerse
+| Dönüş yolu | Yeni şüf’a |
+| Görme veya şart muhayyerliği | Yok |
+| Ayıptan, hâkim kararıyla | Yok |
+| Ayıptan, kararsız (teslimden sonra) | Var |
+| Karşılıklı bozma (ikāle) | Var |
+ky: لب 2/120 | taksim; tam bozma
+ky: لب 2/121 | üçüncü kişi için yeni satış
+oz: Satışta söylenen meyve ağaçta durdukça araziyle birlikte alınır, toplanınca payı düşer.
+oz: Hak sahibi, alıcının kabul ettiği kusurdan sorumsuzluk şartıyla bağlı değildir.
+oz: Vadeli bedelde hak sahibi peşin alır veya vadeyi bekler, fakat istemeyi geciktirmez.
+oz: Ortakların taksimi şüf’a doğurmaz.
+oz: Karşılıklı bozma, hak sahibi için yeni bir satıştır.
+al: Alıcı “Evi kusurlarıyla kabul ettim” diye imza atmıştır. Hak sahibi ayıp bulursa geri verebilir mi? | Verebilir; imza onu bağlamaz.
+al: Ev beş yıl taksitle satılmıştır. Hak sahibi de taksitle ödeyebilir mi? | Bunu isteme hakkı yoktur; peşin alır veya vadeyi bekler. Züfer’e göre isteyebilir.
+al: Üç kardeş miras kalan araziyi paylaşır. Komşu şüf’a ister. Hakkı var mıdır? | Yoktur.
+s: Alıcının topladığı meyvenin payı ne olur? | Bedelden düşer | Artırılır | Hak sahibi öder | Satıcıya kalır || Satışta kendi başına yer almıştı.
+s: İkāle üçüncü kişi için nedir? | Yeni satış | Tam bozma | Hibe | Kira || Bu yüzden şüf’a doğar.
+s: Vadeyi bekleyen hak sahibi neyi geciktiremez? | İstemeyi | Ödemeyi | Taşınmayı | Evi görmeyi || İstemezse Ebû Hanîfe ve Muhammed’e göre hak düşer.
+s: Taksim neden şüf’a doğurmaz? | Payları ayırmak olduğu için | Mal az olduğu için | Kardeşler arasında olduğu için | Yazılı olduğu için || Tam bir mal değişimi değildir.
