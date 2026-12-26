@@ -63,6 +63,7 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
                 j+=1;k+=len(w)
             if k==len(q):
                 while j<len(T) and not TN[j]:j+=1
+                if j-yer>1500:HATA.append(f'{y} METİN YERİ ÇOK UZAK {son}');return []
                 r=T[yer:j];yer=j;return r
             i+=1
         HATA.append(f'{y} METİN YERİ YOK {son}');return []
