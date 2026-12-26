@@ -51,11 +51,26 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-031 | Affedilen miktar, öteki temizlenmeler | 1/162–165 | evet | yapıldı (26.12) | yapıldı (26.12) |
 | 1-032 | İstincâ | 1/165–170 | evet | yapıldı (26.12) | yapıldı (26.12) |
 | 1-033 | Kıble ve helâ âdâbı | 1/170–174 | evet | yapıldı (26.12) | yapıldı (26.12) |
+| 1-034 | Namaz vakitleri: sabah ve öğle | 1/175–179 | evet | yapılmadı | yapılmadı |
+| 1-035 | İkindi, akşam, yatsı, vitir; cem | 1/179–184 | evet | yapılmadı | yapılmadı |
+| 1-036 | Müstehap vakitler | 1/184–188 | evet | yapılmadı | yapılmadı |
+| 1-037 | Üç vakit; hutbe sırasında namaz | 1/188–192 | evet | yapılmadı | yapılmadı |
+| 1-038 | Nâfilenin mekruh olduğu vakitler; vaktin sonunda ehil olan | 1/192–197 | evet | yapılmadı | yapılmadı |
+| 1-039 | Ezan: meşruiyeti, hükmü, vakti | 1/198–202 | evet | yapılmadı | yapılmadı |
+| 1-040 | Ezan ve kāmetin okunuşu | 1/202–206 | evet | yapılmadı | yapılmadı |
+| 1-041 | İcabet, tesvîb, geçmiş namaz, mekruhlar | 1/206–211 | evet | yapılmadı | yapılmadı |
+| 1-042 | Namazın şartları | 1/212–215 | evet | yapılmadı | yapılmadı |
+| 1-043 | Avretin sınırları | 1/215–219 | evet | yapılmadı | yapılmadı |
+| 1-044 | Kıble, elbise bulamayan, niyet | 1/220–224 | evet | yapılmadı | yapılmadı |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
 
-**Sıradaki:** 2. PDF cildi, Kitâbü’s-Salât: 1/175 (page_id 170). PDF ciltleri `pdf-cilt.txt`’dedir; cilt bitip iki defa okununca yayınlanır.
+**Sıradaki:** 1-045, namazın kılınışı (`بابُ صِفَةِ الصَّلَاةِ`), 1/225'ten. Metin 1/260'a kadar indirildi (page_id 255); sonraki indirme page_id 256'dan. 1-034–1-044 yalnız yazıldı ve derlendi (hata 0, açıklanmayan fark 0); iki okuması yapılmadı, yayınlanmadı. 2. PDF cildi `pdf-cilt.txt`'de geçici olarak 1-070'te bitiyor; asıl bitiş yazım oraya gelince belirlenir.
+
+## Yeni oturumda kurulum
+`yardimci/` klasörü: `sm-1.tar.gz` (1/6–260 sayfaları) `$KAY` içine açılır; **açmadan `metin-kur.py` çalıştırma**, metni eksik sayfalarla yeniden kurar. `al.py` Şâmile çıktılarını `sm`'ye alır, `hq.py` hadis arar (`kitap|ibare` satırları), `sa` fıkıh kitaplarında arar, `met.py cilt ilk son` metni döker, `kurf` derleyip farka bakar, `oku.py` okuma dökümü, `ek.py` neşrin yazma farkları, `sayfa.sh`/`kirpik.py` PDF, `tel.py` telefon görüntüsü. Betiklerde yollar `/home/claude/kay` ve `/home/claude/el-mihrab`dır.
+
 Bir ünite yaklaşık 700–1700 Arapça kelimedir; kitabın tamamı 537 bin kelime (nâşir başlıkları dahil).
 
 ## Yeni cilt yayını

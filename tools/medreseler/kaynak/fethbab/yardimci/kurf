@@ -1,0 +1,5 @@
+#!/bin/sh
+cd /home/claude/el-mihrab && export KAY=/home/claude/kay
+python3 tools/medreseler/kaynak/fethbab/metin-kur.py | cut -c1-900
+python3 tools/medreseler/kaynak/fethbab/kur.py
+python3 tools/medreseler/kaynak/fethbab/fark.py | tail -${1:-15}
