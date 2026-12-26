@@ -8,6 +8,7 @@ Derleme (depo kökünden): `KAY=<kaynak klasörü> python3 tools/medreseler/kayn
 
 ## Durum
 Metin, tercüme ve şerh tamam: 72 ünite. 575 dipnot, 253 öbek, 300 soru, 220 temrin. İki okuma yapıldı (Arapça–tercüme; Türkçe şerh, sorular, temrinler). `kaynak.json`da `basi` 8 → 9 derleme dosyası (0..8). Sayı değişirse artan eski `serh/ezheriyyeN.txt` silinmelidir, yoksa `serh.py` onu da okur.
+Kelime listeleri (`w:`) kullanıcının kararıyla kaldırıldı; `w:` satırı yeniden eklenmez. Ayrı bir oturum kitabın Türkçe metnini baştan sona bir kez daha okudu, terim ve yazım birliğini sağladı (26 Aralık 2026).
 Kalan (ana oturumda): kitaplığa kayıt, PDF, yayın. Ortak dosyalara dokunulmadı; onlarda hata görülmedi.
 
 ## Hocaya sorulacaklar
