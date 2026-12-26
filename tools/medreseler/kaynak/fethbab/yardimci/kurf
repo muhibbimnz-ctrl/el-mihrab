@@ -1,5 +1,9 @@
 #!/bin/sh
+# metin derlenir; sonra ünite derlemesi ile nüsha farkı aynı anda çalışır
 cd /home/claude/el-mihrab && export KAY=/home/claude/kay
-python3 tools/medreseler/kaynak/fethbab/metin-kur.py | cut -c1-900
-python3 tools/medreseler/kaynak/fethbab/kur.py
-python3 tools/medreseler/kaynak/fethbab/fark.py | tail -${1:-15}
+D=tools/medreseler/kaynak/fethbab
+python3 $D/metin-kur.py | cut -c1-900
+python3 $D/fark.py > /tmp/fark.out 2>&1 &
+python3 $D/kur.py
+wait
+tail -${1:-15} /tmp/fark.out
