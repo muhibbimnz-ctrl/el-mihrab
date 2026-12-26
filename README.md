@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Lâmiyyetü'l-ef'âl (26 Aralık 2026, sw v1162)
+- 114 beyit, 35 ünite, 232 dipnot, PDF (199 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/kaynak/lamiye-notlar.txt` ve `tools/medreseler/serh/DEVAM-LAMIYE.md`. `medreseler-veri.js?v=36`, `medreseler.js?v=39`.
+- Aynı anda yazılan öbür kitaplar kendi dallarındadır: `claude/sira-samediyye`, `sira-safsalat`, `sira-mutem`, `sira-fusulekb`. Bitmeden `main`'e konmaz.
+
 ## Şerhu'l-Ezheriyye (26 Aralık 2026, sw v1161)
 - 72 ünite, 575 dipnot, PDF (660 sayfa); rumuzlu düzen, kelime listesi yok, ikinci okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-EZHERIYYE.md`. `medreseler-veri.js?v=35`.
 - 1. sınıfın bulunamayan 12 kitabının arama sonucu: `tools/medreseler/BULUNAMAYANLAR.md`.
