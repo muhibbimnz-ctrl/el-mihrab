@@ -1,0 +1,465 @@
+# FUSÛL-İ EKBERÎ — 6. kısım. kaynak/fusulekb-unite'den serh-kur.py ile derlenir, elle değiştirilmez
+## أُصُولُ الْمُضَاعَفِ | Muzâ‘afın kaideleri: aynı cinsten iki harfin idgamı
+g: İdgam, iki harfi bir çıkışta okumaktır. Bu ünite idgamın bir ve iki kelimede ne zaman vâcip, ne zaman câiz, ne zaman yasak olduğunu anlatır.
+bs: İdgamın vâcip olduğu yer
+p: اُصُولِ مُضَاعَفْ: چُونْ دُو حَرْفِ يَکْ جِنْسْ دَرْ يَکْ كَلِمَه بَهَمْ آيَنْدْ وَ اَوَّلْ سَاكِنْ بُوَدْ اِدْغَامْ وَاجِبْ سْتْ، وَ اَگَرْ مُتَحَرِّکْ سْتْ وَ دُوُمْ سَاكِنْ بَسُكُونِ وَقْفْ يَا مُتَحَرِّکْ نَه بَعَارِضْ نِيزْ لَازِمْ سْتْ، چُونْ: فَرَّ وَدَوَابُّ.
+t: Muzâ‘afın kaideleri: Aynı cinsten iki harf bir kelimede birleşir ve birincisi sâkin olursa idgam vâciptir. Birincisi harekeli olup ikincisi vakıf sebebiyle sâkin ise yahut geçici olmayan bir harekeyle harekeli ise yine lâzımdır: «فَرَّ» “kaçtı”, «دَوَابُّ» “hayvanlar” gibi.
+k: İdgam, iki harfi bir defada tek mahreçten okumaktır; hafifleme bundan gelir.[^1] Radî daha dakik söyler: harf harfin içine girmez; iki harf arada ayrılma olmadan bitişir ve mahrece bir defa dayanılır.[^2]
+k: «فَرَّ» aslında «فَرَرَ»dir. «دَوَابُّ» aslında «دَوَابِبُ»dür; ikinci harfin sükûnu vakıftandır.[^1] Muzâ‘af fiile “asamm” da denir.[^3]
+tb: «مَدَّ» fiilinin çekimi
+| Sîga | Mâzî ma‘lûm | Muzâri‘ ma‘lûm | Emr-i hâzır |
+| o (erkek) | مَدَّ | يَمُدُّ | - |
+| o ikisi (erkek) | مَدَّا | يَمُدَّانِ | - |
+| onlar (erkek) | مَدُّوا | يَمُدُّونَ | - |
+| o (kadın) | مَدَّتْ | تَمُدُّ | - |
+| o ikisi (kadın) | مَدَّتَا | تَمُدَّانِ | - |
+| onlar (kadın) | مَدَدْنَ | يَمْدُدْنَ | - |
+| sen (erkek) | مَدَدْتَ | تَمُدُّ | مُدَّ |
+| siz ikiniz (erkek) | مَدَدْتُمَا | تَمُدَّانِ | مُدَّا |
+| siz (erkek) | مَدَدْتُمْ | تَمُدُّونَ | مُدُّوا |
+| sen (kadın) | مَدَدْتِ | تَمُدِّينَ | مُدِّي |
+| siz ikiniz (kadın) | مَدَدْتُمَا | تَمُدَّانِ | مُدَّا |
+| siz (kadın) | مَدَدْتُنَّ | تَمْدُدْنَ | اُمْدُدْنَ |
+| ben | مَدَدْتُ | أَمُدُّ | - |
+| biz | مَدَدْنَا | نَمُدُّ | - |
+or: 80:34 | يوم يفر المرء من اخيه | İdgamlı muzâri‘dir.
+ky: نو 72 | idgamın tarifi; iki misalin asılları
+ky: رض 3/235 | idgamın hakikati
+ky: نو 71 | muzâ‘afın öbür adı
+bs: İki istisna
+p: مَگَرْ دَرْ نَحْوِ اِقْتَتَلَ وَحَيِيَ كِه جَائِزْ سْتْ.
+t: «اِقْتَتَلَ» “savaştılar” ve «حَيِيَ» “yaşadı” gibilerde idgam câizdir, vâcip değildir.
+k: Birincisi, orta harfi tâ olan iftiâl fiilleridir. İki tâ ayrı kelimelerden gelmiş gibidir; idgam edilse tef‘îl mâzîsiyle de karışırdı. İkincisi, mâzînin sonunda iki yâ bulunan fiildir; burada nâkısın orta harfini değiştirmekten sakınılmıştır.[^1]
+or: 8:42 | ويحيي من حي عن بينة | «حَيَّ» bu kırâatte idgamlıdır; idgamsız okunuşu da vardır.
+or: 2:253 | ولو شاء الله ما اقتتلوا | İki tâ idgam edilmeden okunmuştur.
+ky: نو 72 | iki istisnanın sebebi
+bs: Geçici hareke ve sükûn
+p: وَ دُوُمْ اَگَرْ چُنَانْ نَبُوَدْ، پَسْ اَگَرْ حَرَكَتِ عَارِضْ دَارَدْ اِدْغَامْ جَائِزْ سْتْ، نَحْوْ: اُمْدُدِ الْقَوْمَ، وَ اَگَرْ سُكُونِ لَازِمْ مُمْتَنِعْ سْتْ نَحْوْ: مَدَدْنَ، وَ اَگَرْ عَارِضْ جَائِزْ سْتْ بَتَحْرِيکِ كَسْرَه يَا فَتْحَه يَا ضَمَّه اَگَرْ حَرْفِ اَوَّلْ ضَمَّه دَارَدْ، وَ بِلَا تَحْرِيکْ دَرْ حَالِ وَقْفْ نَحْوْ: مُدّ.
+t: İkinci harf böyle değilse bakılır. Harekesi geçici ise idgam câizdir: «اُمْدُدِ الْقَوْمَ» “topluluğa yardım et” gibi. Sükûnu lâzım ise idgam yasaktır: «مَدَدْنَ» “uzattılar” gibi. Sükûnu geçici ise idgam câizdir; ikinci harf esre veya üstünle, birinci harf ötreli ise ötreyle de harekelenir. Vakıf hâlinde hareke verilmez: «مُدّ» gibi.
+k: «اُمْدُدِ الْقَوْمَ» misalinde dâlın esresi sonraki kelime yüzünden gelmiştir. Buna bakılırsa «مُدَّ الْقَوْمَ» de denir.[^1] Esre, sâkini harekelemede asıl olduğu için; üstün, en hafif hareke olduğu için; ötre, öne uyduğu için verilir.[^1]
+k: Sükûnu geçici olan fiilde Hicaz ehli idgam etmez, başkaları eder. İkinci harfin aslı harekeli olmaktır; cezm ve emirle giden hareke yerine başka bir hareke gelebilir.[^2]
+or: 2:217 | ومن يرتدد منكم عن دينه | İdgamsız okunuştur.
+or: 5:54 | من يرتد منكم عن دينه | Aynı fiilin idgamlı okunuşudur.
+ky: نو 72 | geçici harekeye itibar; üç hareke
+ky: رض 3/246 | iki lehçe
+bs: İdgamın yapılışı
+p: اِدْغَامِ مُتَحَرِّکْ بَاِسْكَانْ بِلَا نَقْلْ سْتْ اَگَرْ مَا قَبْلِ اَوْ مُتَحَرِّکْ سْتْ يَا مَدَّه، وَ گَرْ نَه بَا نَقْلْ نَحْوْ: يَمُدُّ.
+t: Harekeli harfin idgamı onu sâkin kılmakla olur. Önündeki harf harekeli veya med harfi ise hareke öne geçirilmez; değilse geçirilir: «يَمُدُّ» “uzatır” gibi.
+k: «يَمُدُّ» aslında «يَمْدُدُ»dür. Dâlın ötresi mîme verilmiştir; verilmeseydi iki sâkin birleşirdi.[^1] «حَابَّ» “sevişti” fiilinde ön harf med harfidir. «دُوَيْبَّةٌ» “küçük hayvan” kelimesindeki tasğîr yâsı da med harfi hükmündedir.[^2]
+ky: نو 73 | harekenin öne geçirilmesi
+ky: نو 72 | tasğîr yâsının hükmü
+bs: İki kelimede idgam
+p: وَ دَرْ دُو حَرْفْ اَزْ دُو كَلِمَه اِدْغَامِ سَاكِنِ غَيْرِ مَدَّه وَاجِبْ سْتْ، وَ اِدْغَامِ مُتَحَرِّکْ جَائِزْ اَگَرْ مَا قَبْلِ اَوْ مُتَحَرِّکْ سْتْ يَا مَدَّه وَ دُوُمْ مُتَحَرِّکْ وَ اِلَّا نَه.
+t: İki kelimeden gelen iki harfte, med harfi olmayan sâkinin idgamı vâciptir. Harekelinin idgamı, önündeki harf harekeli veya med harfi olup ikinci harf harekeli ise câizdir; değilse câiz değildir.
+k: Vâcibin misali «وَاذْكُرْ رَبَّكَ» “Rabbini an” sözüdür. Med harfi olan «قَالُوا وَمَا لَنَا» ve «فِي يَوْمٍ» gibi sözlerde idgam yapılmaz.[^1] Câizin misali «حَمِيدُ دَهْرٍ» ve «ثَوْبُ بَشِيرٍ»dir. Önü sâkin olan «قَرْمُ مَالِكٍ» ile ikincisi sâkin olan «قَالَ الْحَسَنُ» câiz değildir.[^1]
+or: 3:41 | واذكر ربك كثيرا | İki râ ayrı kelimelerdedir, birincisi sâkindir.
+or: 2:246 | قالوا وما لنا الا نقاتل في سبيل الله | Birinci vâv med harfidir, idgam edilmez.
+ky: نو 73 | iki kelimede vâcip, câiz ve yasak
+bs: İ‘lâl ve karışma engeli
+p: شَرْطِ اِدْغَامْ سْتْ كِه اِعْلَالْ مُزَاحِمْ نَشَوَدْ، نَحْوْ: اِرْعَوَى، وَ لُبْسْ نَبُوَدْ أَيْ دَرْ اِسْمْ بَا تَحَرُّکِ اَوَّلْ نَحْوْ: سَبَبٌ.
+t: İdgamın şartı, i‘lâlin ona engel olmamasıdır: «اِرْعَوَى» “vazgeçti” gibi. Karışma da bulunmamalıdır; bu, ilk harfi harekeli olan isimler içindir: «سَبَبٌ» “sebep” gibi.
+k: İ‘lâl ile idgam ikisi de mümkün ise i‘lâl öne alınır. «اِرْعَوَى» aslında «اِرْعَوَوَ»dir; ikinci vâv değişince idgama yer kalmamıştır.[^1]
+k: «سَبَبٌ» idgam edilse “sövmek” mânâsındaki «سَبٌّ» ile karışırdı. Fiilde böyle bir karışma engel sayılmaz.[^1] Radî ikinci bir sebep daha söyler: iki üstünlü isim çok hafiftir, idgama ihtiyaç duymaz.[^2]
+or: 18:84 | واتيناه من كل شيء سببا | İdgam edilmeyen isimdir.
+ky: نو 73 | i‘lâlin öne alınması; karışma
+ky: رض 3/242 | üstünlü ismin hafifliği
+bs: Yasak olduğu yerler
+p: وَ حَرْفِ اَوَّلْ هَاىِ سَكْتَه وَ بَدَلْ اَزْ هَمْزَه وَ اَلِفْ وَ مُدْغَمِ فِيهِ نَبَاشَدْ وَ دُوُمْ بَرَاىِ اِلْحَاقْ بَا تَحَرُّکِ اَوَّلْ. مُمْتَنِعْ سْتْ دَرْ نَحْوِ دَدَنٍ وَبِبَدْرٍ مَگَرْ تَتَنَزَّلُ وَتَتَبَاعَدُ كِه بَعْدِ مُتَحَرِّکْ اُفْتَدْ يَا مَدَّه، وَ دَرْ دُو هَمْزَه مَگَرْ دَرْ مُشَدَّدُ الْوَضْعِ كِه وَاجِبَسْتْ نَحْوْ: سَأَّلَ.
+t: Birinci harf sekt hâsı, hemzeden veya eliften dönmüş harf yahut içine idgam yapılmış harf olmayacak; ikinci harf, birincisi harekeli iken ilhak için gelmiş olmayacak. İdgam «دَدَنٌ» “oyun” ve «بِبَدْرٍ» “Bedir’de” gibilerde yasaktır. «تَتَنَزَّلُ» “iner” ve «تَتَبَاعَدُ» “uzaklaşır” gibiler, harekeliden veya med harfinden sonra gelirse bunun dışındadır. İki hemzede de yasaktır; yalnız şeddeli konmuş kelimede vâciptir: «سَأَّلَ» “çok sordu” gibi.
+k: Misaller: eliften dönen vâv «قُووِلَ» fiilindedir. İçine idgam yapılmış harf «حَبَّبَ» “sevdirdi” fiilindedir; yeni idgam için eskisini çözmek gerekirdi. İlhak harfi «قَرْدَدٌ» “engebeli yer” kelimesindedir; idgam, veznin faydasını yok ederdi.[^1]
+k: Kelime başındaki iki harfte idgam yapılırsa söze sâkinle başlamak gerekir; «دَدَنٌ» bu yüzden idgam edilmez.[^1] Muzâri‘deki iki tâ ise önce gelen harekeliye bitişir: «فَتَنَزَّلُ» ve «قَالُوا تَّنَزَّلُ» gibi.[^2]
+kd: İki ayrı kelimedeki iki hemzede idgam çoğunluğa göre yasaktır.[^2] Kelime kuruluşta şeddeli ise idgam yapılmazsa vezin bozulur; vâcip olması bundandır.[^3]
+ky: نو 73 | idgama engel olan harfler
+ky: نو 74 | iki tânın ve iki hemzenin hükmü
+ky: رض 3/236 | şeddeli kuruluş
+oz: Birinci harf sâkin, ikincisi harekeli ise idgam vâciptir.
+oz: İkinci harfin sükûnu lâzım ise idgam yasaktır, geçici ise câizdir.
+oz: Harekeli harf sâkin kılınıp idgam edilir; önü sâkin ise harekesi öne geçer.
+oz: İki kelimede med harfi idgam edilmez.
+oz: İ‘lâl idgamdan önce gelir; isimde karışma idgama engeldir.
+oz: İlhak harfinde ve kelime başındaki iki harfte idgam yapılmaz.
+al: «رَدَدْتُ» “geri çevirdim” sîgasında idgam niçin yoktur? | İkinci dâlın sükûnu lâzımdır.
+al: «لَمْ يَرُدَّ» cümlesinin idgamsız şeklini söyleyin. | «لَمْ يَرْدُدْ»; Hicaz lehçesidir.
+al: «طَلَلٌ» “ev kalıntısı” niçin idgam edilmez? | İdgam edilse «طَلٌّ» “çiy” ile karışır.
+al: «يَفِرُّ» fiilinin aslını söyleyin. | «يَفْرِرُ»; râ’nın esresi fâya geçmiştir.
+s: «مَدَدْنَ» sîgasında idgamın hükmü nedir? | Yasak | Vâcip | Câiz | Daha iyi || İkinci dâlın sükûnu zamir sebebiyle lâzımdır.
+s: «مُدُّ» emrinde ötre nereden gelir? | Öndeki ötreye uymaktan | Meçhûllükten | Vakıftan | İzâfetten || Birinci harfi ötreli olan fiilde câizdir.
+s: «اِرْعَوَى» fiilinde idgam niçin yapılmamıştır? | İ‘lâl öne alındığı için | Harfler ayrı kelimede olduğu için | Kelime isim olduğu için | İlk harf hemze olduğu için || İkinci vâv yâya, sonra elife dönmüştür.
+s: «قَرْدَدٌ» kelimesinde idgam niçin yapılmaz? | İlhakın vezni bozulacağı için | Fiil olduğu için | Hemzeli olduğu için | Vakıf olduğu için || Kelime «جَعْفَرٌ» veznine mülhaktır.
+s: «سَأَّلَ» kelimesinde iki hemzenin idgamı niçin vâciptir? | Kelime şeddeli kurulduğu için | İki kelimede olduğu için | Hemze zâid olduğu için | Hicaz lehçesi olduğu için || Tef‘îl bâbının orta harfi şeddelidir.
+
+## مَخَارِجُ الْحُرُوفِ وَصِفَاتُهَا | Harflerin mahreçleri ve sıfatları
+g: Birbirine yakın harflerin idgamını anlatabilmek için önce harflerin nereden çıktığı ve nasıl bir ses verdiği bilinmelidir. Müellif mahreçleri boğazdan dudağa doğru sıralar, sonra sıfatları verir.
+bs: Boğaz ve dilin gerisi
+p: بَيَانِ مَخَارِجْ وَ صِفَاتِ حُرُوفْ: بِدَانْكِه حَلْقْ مَخْرَجِ هَفْتْ حَرْفْ سْتْ، اَقْصَاشْ مَرْ هَمْزَه وَ هَاءْ وَ اَلِفْ رَا، وَ مِيَانَشْ مَرْ عَيْنْ وَ حَاءْ رَا، وَ اَدْنَاشْ مَرْ غَيْنْ وَ خَاءْ رَا. مَخْرَجِ قَافْ اَقْصَاىِ زَبَانْ سْتْ وَ مُحَاذِىِ آنْ اَزْ حَنَکِ اَعْلٰى، وَ كَافْ مُقَارِنِ آنْ، وَ جِيمْ وَ شِينْ وَ يَاءْ وَسَطِ زَبَانْ وَ مُحَاذِىِ آنْ اَزْ حَنَکِ اَعْلٰى، وَ ضَادْ اَوَّلِ يَكِى اَزْ دُو حَافَّهٔ زَبَانْ بَا اَضْرَاسِ مُتَّصِلِ آنْ.
+t: Harflerin mahreçleri (çıkış yerleri) ve sıfatları: Bil ki boğaz yedi harfin mahrecidir. En gerisi hemze, hâ ve elifin; ortası ayın ve noktasız hânın; en önü gayın ve hınındır. Kāfın mahreci dilin en gerisi ile karşısındaki üst damaktır. Kâf ona yakındır. Cîm, şîn ve yânın mahreci dilin ortası ile karşısındaki üst damaktır. Dâdın mahreci dilin iki kenarından birinin başlangıcı ile ona bitişen azı dişleridir.
+k: Bir harfin mahreci şöyle bulunur: harf sâkin okunur, önüne hemze getirilir; sesin bittiği yer mahreçtir.[^1] On altı mahreç sayısı yaklaşıktır; gerçekte her harfin kendine ait bir yeri vardır.[^1]
+k: Dâd, dilin sağ kenarından da sol kenarından da çıkarılabilir.[^1] Dil kenarının büyük kısmını kapladığı için mahreci bütün harflerinkinden uzundur.[^2]
+kd: Halîl’den elif, vâv ve yânın havada kaldığı, belli bir mahreçlerinin olmadığı nakledilir. Ahfeş ise hâ ile elifin mahrecini bir sayar.[^1]
+ky: نو 74 | mahrecin bulunması; sayı; Halîl ve Ahfeş
+ky: رض 3/253 | dâdın mahrecinin uzunluğu
+bs: Dilin ucu, dişler ve dudak
+p: وَ لَامْ اَسْفَلِ آنْ تَا آخِرْ وَ مُحَاذِىِ آنْ اَزْ حَنَکِ اَعْلٰى، وَ رَاءْ مُقَارِنِ آنْ، وَ نُونْ مُقَارِنِ رَاءْ وَ خَيْشُومْ، وَ طَاءْ وَ تَاءْ وَ دَالِ مُهْمَلَه طَرَفِ زَبَانْ وَ اَصْلِ دُو ثَنِيَّهٔ عُلْيَا، وَ صَادْ وَ زَا وَ سِينْ طَرَفِ زَبَانْ وَ طَرَفِ دُو ثَنِيَّهٔ سُفْلٰى، وَ ظَاءْ وَ ذَالْ وَ ثَاءْ طَرَفِ زَبَانْ وَ طَرَفِ دُو ثَنِيَّهٔ عُلْيَا، وَ فَاءْ بَاطِنِ لَبِ زِيرِينْ وَ طَرَفِ دُو ثَنِيَّهٔ بَالَا، وَ بَاءْ وَ مِيمْ وَ وَاوْ مَا بَيْنِ دُو لَبْ.
+t: Lâmın mahreci dil kenarının dâddan aşağıdaki kısmından sonuna kadar olan yer ile karşısındaki üst damaktır. Râ ona yakındır. Nûn, râya yakın olup genizle birliktedir. Tı, tâ ve noktasız dâlın mahreci dil ucu ile üst iki ön dişin dibidir. Sâd, zây ve sînin mahreci dil ucu ile alt iki ön dişin ucudur. Zı, zâl ve peltek sânın mahreci dil ucu ile üst iki ön dişin ucudur. Fânın mahreci alt dudağın içi ile üst iki ön dişin ucudur. Bâ, mîm ve vâvın mahreci iki dudağın arasıdır.
+k: Öndeki dört dişe “senâyâ”, onların yanındakilere “rebâiyât”, sonrakilere “enyâb” denir. Sonra gülerken görünen “davâhik”, öğüten “tavâhin” ve akıl dişi olan “nevâciz” gelir.[^1]
+k: Bâ ve mîmde iki dudak birbirine yapışır, vâvda yapışmaz.[^1]
+kd: Sâd, zây ve sîn için ifadeler değişiktir. Sîbeveyhi bunların dil ucu ile dişlerin uçları arasından çıktığını söyler.[^2] Bazıları “iki ön diş” der, üst veya alt kaydı koymaz.[^1]
+tb: Mahreçler
+| Yer | Harfler |
+| Boğazın gerisi | ء ه ا |
+| Boğazın ortası | ع ح |
+| Boğazın önü | غ خ |
+| Dilin gerisi | ق ك |
+| Dilin ortası | ج ش ي |
+| Dilin kenarı ve azı dişleri | ض |
+| Dil ucu ve damak | ل ر ن |
+| Dil ucu ve üst ön dişlerin dibi | ط ت د |
+| Dil ucu ve ön dişlerin ucu, ıslıklı | ص ز س |
+| Dil ucu ve üst ön dişlerin ucu | ظ ذ ث |
+| Alt dudak ve üst ön dişler | ف |
+| İki dudak | ب م و |
+or: 90:9 | ولسانا وشفتين | Mahreçlerin çoğunun bulunduğu iki uzuv yan yana zikredilmiştir.
+ky: نو 75 | diş adları; dudak harfleri; kayıtsız ifade
+ky: رض 3/254 | Sîbeveyhi’nin ifadesi
+bs: Geniz
+p: وَ مَرْ خَيْشُومْ رَا دَخْلِيسْتْ دَرْ مِيمْ. مَخْرَجِ نُونِ خَفِى خَيْشُومْ سْتْ.
+t: Genzin mîmde de payı vardır. Gizli nûnun mahreci genizdir.
+k: Mîmde bir gunne bulunur.[^1] Gizli nûn, gunneden başka bir şeyi kalmamış nûndur; «عَنْكَ» ve «مِنْكَ» kelimelerinde olduğu gibi.[^1]
+ky: نو 76 | mîmin gunnesi ve gizli nûn
+bs: Sıfatlar: cehr, hems, şiddet ve rehâvet
+p: مَجْهُورَه حَرْفِيسْتْ كِه دَمْ اَزْ جَرَيَانْ بَنْدَدْ، وَ مَهْمُوسَه ضِدِّ آنْ سَتَشْحَثُكَ خَصَفَةُ. شَدِيدَه: حَرْفِى سْتْ كِه صَوْتَشْ دَرْ مَخْرَجِ اَوْ بَسْتَه شَوَدْ اَگَرْ سَاكِنَشْ خَوَانِى أَجِدُكَ قَطَبْتَ. رِخَوَه: خِلَافِ آنْ. مُتَوَسِّطَه: مَا بَيْنِ هَرْ دُو وَ لِمَ يَرُوعُنَا.
+t: Mechûre, nefesin akmasını tutan harftir. Mehmûse onun zıddıdır; «سَتَشْحَثُكَ خَصَفَةُ» sözünün harfleridir. Şedîde, sâkin okunduğunda sesi mahrecinde kapanan harftir; «أَجِدُكَ قَطَبْتَ» sözünün harfleridir. Rihve bunun tersidir. Mütevassıta ikisinin arasındadır; «لِمَ يَرُوعُنَا» sözünün harfleridir.
+k: Mechûre harfler mahrece kuvvetle dayanır, ancak kuvvetli bir sesle çıkar.[^1] Mehmûsede dayanma zayıftır, nefes kesilmez.[^1]
+k: Cehr ile şiddet aynı şey değildir. Şedîdede ölçü sesin akmaması, mechûrede nefesin akmamasıdır.[^2]
+k: Ezber sözlerinin mânâları: “Hasafe senden ısrarla isteyecek” (Hasafe bir kadın adıdır), “seni yüzünü asmış buluyorum”, “bizi niçin korkutuyor”.[^1]
+kd: Orta harfler, müellifin seçtiği görüşe göre sekizdir. Kimi âlim bunları beş sayar; o zaman rihve on üç değil on altı olur.[^1]
+ky: نو 76 | sıfatların tarifi ve ezber sözleri
+ky: رض 3/260 | cehr ile şiddetin farkı
+bs: Sıfatlar: ıtbâk, isti‘lâ, zelâka, kalkale ve safîr
+p: مُطْبَقَه: آنْكِه زَبَانْ رَا بَرْ حَنَکِ اَعْلٰى مُنْطَبِقْ گَرْدَانَدْ صطظض. وَ مُنْفَتِحَه: غَيْرِ آنْ. مُسْتَعْلِيَه: آنْچِه زَبَانْ رَا بَحَنَکْ بَرْ دَارَدْ صطظض خغق. مُنْخَفِضَه: جُزِ آنْ. حُرُوفُ الذَّلَاقَةِ: كِه هَرْ رُبَاعِى وَ خُمَاسِى اَزَانْ حَرْفِى دَارَدْ مُرْ بِنَفَلٍ، مُصْمَتَه: مُقَابِلِ آنْ. حُرُوفُ الْقَلْقَلَةِ: كِه دَرُو بَا شِدَّتْ ضَغْطَه بُوَدْ قَدْ طُبِجَ. حُرُوفُ الصَّفِيرِ: مَا يُشْبِهُ الصَّفِيرَ ص ز س. رَاءْ حَرْفِ مُكَرَّرْ سْتْ وَ لَامْ مُنْحَرِفْ.
+t: Mutbaka, dili üst damağa kapatan harftir: sâd, tı, zı ve dâd. Münfetiha bunların dışındakilerdir. Müsta‘liye, dili damağa doğru kaldıran harftir: mutbaka harfleri ile hı, gayın ve kāf. Münhafida bunların dışındakilerdir. Zelâka harfleri, dört ve beş harfli her aslî kelimede en az biri bulunan harflerdir: «مُرْ بِنَفَلٍ». Musmete bunların karşılığıdır. Kalkale harfleri, şiddetle birlikte bir sıkışma taşıyan harflerdir: «قَدْ طُبِجَ». Safîr harfleri, ıslığa benzer ses verenlerdir: sâd, zây ve sîn. Râ tekrarlanan, lâm sapan harftir.
+k: Isti‘lâ ıtbâktan geniştir: dilin kalkması yeterlidir, damağa kapanması gerekmez.[^1]
+k: Zelâka harfleri çok hafiftir, dört ve beş harfli kelimeler ise ağırdır; bu yüzden böyle bir kelimede en az biri aranır. Hiçbiri yoksa kelime yabancıdır veya şâzdır; «عَسْجَدٌ» “altın” gibi.[^1] Ezber sözünün mânâsı “ganimetle hükmet”tir.[^1]
+k: Kalkale harfleri hem mechûre hem şedîdedir. Nefes de ses de tutulduğundan sıkışma olur.[^1] Râ bir defa söylendiği hâlde iki defa söylenmiş gibi duyulur. Lâmda dil ucu damağın içine doğru yönelir.[^1]
+tb: Sıfat harfleri
+| Sıfat | Harfler |
+| Mehmûse | س ت ش ح ث ك خ ص ف ه |
+| Şedîde | ء ج د ك ق ط ب ت |
+| Mütevassıta | ل م ي ر و ع ن ا |
+| Mutbaka | ص ط ظ ض |
+| Müsta‘liye | ص ط ظ ض خ غ ق |
+| Zelâka | م ر ب ن ف ل |
+| Kalkale | ق د ط ب ج |
+| Safîr | ص ز س |
+ky: نو 77 | sıfatların açıklaması
+oz: Boğaz yedi harfin mahrecidir ve üç kısma ayrılır.
+oz: Harfin mahreci, sâkin okunup önüne hemze getirilerek bulunur.
+oz: Mechûrede nefes, şedîdede ses tutulur.
+oz: Mutbaka dört, müsta‘liye yedi harftir; her mutbaka müsta‘liyedir.
+oz: Dört ve beş harfli aslî kelimede zelâka harflerinden biri bulunur.
+al: Bâ harfi hangi sıfatları taşır? | Mechûre, şedîde, münfetiha, münhafida, zelâka ve kalkale.
+al: Sîn ile sâd arasındaki başlıca sıfat farkı nedir? | Sâd mutbaka ve müsta‘liyedir, sîn değildir.
+al: «جَعْفَرٌ» kelimesindeki zelâka harflerini gösterin. | Fâ ve râ.
+al: Tı ile dâl arasında ortak olan nedir? | Mahreçleri birdir; ikisi de şedîde ve mechûredir.
+s: Ayın harfinin mahreci neresidir? | Boğazın ortası | Boğazın gerisi | Dilin ortası | İki dudak || Noktasız hâ ile aynı yerdendir.
+s: Şedîde harfin alâmeti nedir? | Sâkin okununca sesin kapanması | Nefesin akması | Dilin yatması | Islık sesi || Tarif sesin akmamasına bakar.
+s: Mutbaka olmadığı hâlde müsta‘liye olan harf hangisidir? | قاف | صاد | طاء | ظاء || Hı ve gayın da böyledir.
+s: Safîr harfleri hangileridir? | Sâd, zây, sîn | Bâ, mîm, vâv | Kāf, dâl, cîm | Lâm, râ, nûn || Islığa benzer ses verirler.
+s: Gizli nûn nereden çıkar? | Genizden | Boğazdan | Dudaktan | Azı dişlerinden || «عَنْكَ» kelimesindeki gibidir.
+
+## إِدْغَامُ الْمُتَقَارِبَيْنِ | Yakın harflerin idgamı
+g: Mahreçleri veya sıfatları yakın olan iki harf, biri öbürüne çevrilerek idgam edilir. Bu ünite hangi harfin hangisine girebileceğini, hangisine giremeyeceğini bildirir.
+bs: Genel kaide
+p: پَسْ بِدَانْكِه اِدْغَامِ مُتَقَارِبَيْنْ دَرْ مَخْرَجْ يَا صِفَتْ بَقَلْبِ اَوَّلْ بَثَانِى سْتْ مَگَرْ بَعَارِضْ.
+t: Bil ki mahreç veya sıfatta birbirine yakın iki harfin idgamı, bir engel olmadıkça birinciyi ikinciye çevirmekle yapılır.
+k: Kıyas budur, çünkü idgamda değişen birinci harftir.[^1] Engel iki şeydir. Biri, birinci harfin daha hafif olmasıdır; «سَيْوِدٌ» kelimesinde ikinci harf birinciye çevrilmiş, «سَيِّدٌ» olmuştur. Öbürü, ikinci harfte korunması gereken bir sıfat bulunmasıdır; «اِسْتَمَعَ» “dinledi” fiilinde sînin ıslığı korunur, «اِسَّمَعَ» denir.[^2]
+ky: نو 77 | kıyasın sebebi
+ky: نو 78 | iki engel
+bs: Karışma engeli
+p: وَ لُبْسِ حَرْفِى بَحَرْفِى دَرْ يَکْ كَلِمَه مَانِعِ اِدْغَامْ سْتْ نَحْوْ: وَطْدٌ وَوَتْدٌ.
+t: Bir kelimede bir harfin başka bir harfle karışması idgama engeldir: «وَطْدٌ» “sağlamlaştırma” ve «وَتْدٌ» “kazık çakma” gibi.
+k: İkisi de idgam edilse «وَدٌّ» olur, hangisinin kastedildiği anlaşılmaz.[^1] Temîm kabilesi “kazık” mânâsındaki «وَتِدٌ» isminde tânın esresini atıp «وَدٌّ» der.[^2]
+or: 78:7 | والجبال اوتادا | «وَتِدٌ» isminin cemisidir.
+ky: نو 78 | iki masdarın karışması
+ky: رض 3/268 | Temîm’in kullanışı
+bs: Boğaz harfleri
+p: وَ حَرْفِ حَلْقِى دَرْ حَرْفِ حَلْقِى كِه اَزَانْ اَدْخَلْ سْتْ مُدْغَمْ نَشَوَدْ مَگَرْ حَاءْ دَرْ عَيْنْ وَ هَاءْ بَقَلْبِ هَرْ دُو بَحَاءْ نَحْوْ: اِذْبَحَّتُودًا وَاذْبَحَّاذِهِ، وَ مَگَرْ خَاءْ دَرْ غَيْنْ.
+t: Bir boğaz harfi, kendisinden daha içeride olan boğaz harfine idgam edilmez. Yalnız noktasız hâ, ayın ile hâya ikisi de noktasız hâya çevrilerek idgam edilir: «اِذْبَحَّتُودًا» “bir oğlak kes”, «اِذْبَحَّاذِهِ» “bunu kes” gibi. Bir de hı, gayna idgam edilir.
+k: İçerideki harf daha ağırdır, ona idgam etmek ağırlığı artırır.[^1] İki misalin aslı «اِذْبَحْ عَتُودًا» ve «اِذْبَحْ هٰذِهِ»dir.[^1] Hının gayna idgamına misal «اِسْلَخْ غَنَمِي» “koyunumu yüz” sözüdür.[^1]
+k: Boğaz harflerinde idgam zaten kuvvetli değildir; son iki harfi ayın veya hâ olan muzâ‘af kelimeler azdır.[^2]
+ky: نو 78 | daha içerideki harfe idgam
+ky: رض 3/275 | boğaz harflerinde idgamın zayıflığı
+bs: İdgamı yasak olanlar
+p: وَ اِدْغَامِ ضَوِيَ مِشْفَرٌ دَرْ مُتَقَارِبْ، وَ صَفِيرِيَه دَرْ غَيْرَشْ، وَ تَاءْ دَرْ اِسْتِفْعَالٌ، وَ اَلِفْ وَ هَمْزَه مُمْتَنِعْ سْتْ.
+t: «ضَوِيَ مِشْفَرٌ» “devenin dudağı inceldi” sözünün harfleri yakınlarına, ıslıklı harfler ıslıklı olmayana, istif‘âl bâbının tâsı ile elif ve hemze başkasına idgam edilmez.
+k: Bu harflerin her birinde kaybolması istenmeyen bir sıfat vardır: dâdda uzunluk, vâv ile yâda yumuşaklık, mîmde gunne, şînde yayılma, fâda üfleme sesi, râda tekrar.[^1] Yasak yakın harf içindir; bu harfler kendi benzerlerine idgam edilir.[^1]
+k: İstif‘âl tâsı idgam edilse ya sâkin kalması gereken sîn harekelenirdi yahut iki sâkin birleşirdi.[^1]
+or: 77:20 | الم نخلقكم من ماء مهين | Kāfın kâfa idgamı bu ünitenin câiz saydığı yerlerdendir.
+ky: نو 78 | korunan sıfatlar; istif‘âl tâsı
+bs: İdgamı doğru olanlar
+p: صَحِيحْ سْتْ اِدْغَامِ هَاءْ وَ عَيْنْ دَرْ خَاءْ، وَ حَاءْ دَرْ هَرْ دُو بَقَلْبِ آنْ بَحَاءْ، وَ جِيمْ دَرْ شِينْ، وَ بَاءْ دَرْ مِيمْ وَ فَاءْ، وَ مِيَانِ غَيْنْ وَ خَاءْ، وَ مِيَانِ قَافْ وَ كَافْ، وَ مِيَانِ طَاءْ وَ ظَاءْ وَ دَالْ وَ ذَالْ وَ تَاءْ وَ ثَاءْ، وَ هَرْ شَشْ دَرْ صَادْ وَ زَا وَ سِينْ، وَ دَرْ مِيَانِ هَرْ سِه.
+t: Şu idgamlar doğrudur: hâ ile aynın hıya, hının da bu ikisine noktasız hâya çevrilerek; cîmin şîne; bânın mîme ve fâya; gayın ile hının birbirine; kāf ile kâfın birbirine; tı, zı, dâl, zâl, tâ ve peltek sânın birbirine; bu altısının sâd, zây ve sîne; bu üçünün de birbirine idgamı.
+k: Misaller: «أَخْرَجَ شَيْئًا» “bir şey çıkardı”, «اِضْرِبْ مَاكِرًا» “hilekâra vur”, «خَلَقَ كُلَّ شَيْءٍ» ve «ذٰلِكَ قَالَ», «فَرَطَ ظَالِمٌ» “zalim ileri gitti”, «سَكَتَ صَالِحٌ» “Sâlih sustu”, «بَرَزَ صَالِحٌ» “Sâlih ortaya çıktı”.[^1]
+kd: Boğaz harflerinde idgam etmemek daha iyidir, çünkü bunlar ağırdır.[^1] Mutbaka harflerinden biri başka harfe idgam edilince kapanma sesini korumak, bırakmaktan daha fasihtir.[^2]
+or: 11:42 | يا بني اركب معنا | Bâdan sonra mîm gelmiştir; bânın mîme idgamının yeridir.
+or: 3:72 | وقالت طائفة من اهل الكتاب | Tâdan sonra gelen tı ile iki harf aynı mahreçtendir.
+ky: نو 79 | misaller; boğaz harflerinde izhârın üstünlüğü
+ky: رض 3/275 | kapanma sesinin korunması
+oz: Yakın iki harfte kıyas, birinciyi ikinciye çevirmektir.
+oz: Tek kelimede mânâ karışacaksa idgam yapılmaz.
+oz: Boğaz harfi, daha içerideki boğaz harfine idgam edilmez; birkaç istisnası vardır.
+oz: Kendine mahsus sıfatı olan harfler yakınlarına idgam edilmez.
+oz: Mahreci bir veya çok yakın olan diş harfleri birbirine idgam edilir.
+al: «سَيِّدٌ» kelimesinde idgam niçin birinciye doğru yapılmıştır? | Birinci harf olan yâ, ikinci harf olan vâvdan hafiftir.
+al: «اِغْفِرْ لِي» sözünde râ lâma idgam edilir mi? | Metindeki kaideye göre edilmez; râ’nın tekrarı korunur.
+al: Kāf ile kâfın birbirine idgamına bir misal verin. | «خَلَقَ كُلَّ شَيْءٍ».
+al: Dâdın cîme idgamı niçin yasaktır? | Dâdın uzunluğu kaybolur.
+s: Yakın harflerin idgamında kıyas nedir? | Birinciyi ikinciye çevirmek | İkinciyi birinciye çevirmek | İkisini düşürmek | Araya elif koymak || Engel bulunmadıkça böyledir.
+s: «وَتْدٌ» kelimesinde idgam niçin yapılmaz? | «وَطْدٌ» ile karışacağı için | Boğaz harfi bulunduğu için | Cemi olduğu için | Hemzeli olduğu için || İkisi de aynı şekle girerdi.
+s: Şînin yakınlarına idgam edilmeme sebebi nedir? | Yayılma sıfatı | Tekrar sıfatı | Gunne | Yumuşaklık || Sesin ağızda yayılması korunur.
+s: Bâ hangi harflere idgam edilebilir? | Mîm ve fâ | Lâm ve râ | Kāf ve kâf | Ayın ve hâ || Metinde bu ikisi sayılmıştır.
+s: Islıklı üç harf için hangisi doğrudur? | Birbirine idgam edilir, başkasına edilmez | Hiç idgam edilmez | Her harfe idgam edilir | Yalnız lâma idgam edilir || Islık sesi böylece korunur.
+
+## تَاءُ الِافْتِعَالِ وَاللَّامُ وَالنُّونُ | İftiâl tâsı, lâm ve nûnun idgamı
+g: İdgamın en çok kullanılan yerleri iftiâl, tefa‘‘ul ve tefâul bâblarının tâsı, lâm-ı ta‘rîf ve sâkin nûndur.
+bs: İftiâl tâsının değişmesi
+p: وَ تَاىِ اِفْتِعَالٌ بَعْدِ حُرُوفِ مُطْبَقَه طَاءْ گَرْدَدْ، پَسْ اِدْغَامِ صَادْ وَ ضَادْ جَائِزْ سْتْ بَقَلْبِ طَاءْ بَجِنْسِ مَا قَبْلْ، وَ اِدْغَامِ طَاءْ وَاجِبْ، وَ اِدْغَامِ ظَاءْ جَائِزْ بَقَلْبِ طَاءْ بَآنْ وَ بَعَكْسْ، وَ بَعْدِ دَالْ وَ ذَالْ وَ زَاىْ دَالْ شَوَدْ، پَسْ اِدْغَامِ دَالْ وَاجِبْ سْتْ، وَ ذَالْ جَائِزْ بَقَلْبِ آنْ بَدَالْ وَ بَعَكْسْ، وَ زَاىْ هَمْ بَقَلْبِ دَالْ بَآنْ.
+t: İftiâl bâbının tâsı mutbaka harflerinden (sâd, dâd, tı, zı) sonra tı olur. Bundan sonra sâd ve dâdın idgamı, tı önceki harfin cinsine çevrilerek câizdir; tının idgamı vâciptir; zının idgamı, tıyı zıya veya zıyı tıya çevirerek câizdir. Dâl, zâl ve zâydan sonra dâl olur. Dâlın idgamı vâciptir; zâlın idgamı onu dâla veya dâlı ona çevirerek câizdir; zâyın idgamı da dâlı zâya çevirerek câizdir.
+k: Misaller: «اِصْطَفَى» ve «اِصَّفَى» “seçti”, «اِضْطَرَبَ» ve «اِضَّرَبَ» “çalkalandı”, «اِظْطَلَمَ», «اِظَّلَمَ» ve «اِطَّلَمَ» “haksızlığa katlandı”.[^1] Sâd ile dâd tıya çevrilmez, çünkü birinin ıslığı, öbürünün uzunluğu kaybolurdu.[^1]
+k: «اِدَّانَ» “borç aldı” aslında «اِدْتَانَ», «اِدَّكَرَ» “hatırladı” aslında «اِذْتَكَرَ»dir.[^1] «اِذَّكَرَ» de denir, fakat kıyasa aykırıdır. «اِزْدَانَ» “süslendi” fiilinde idgam etmemek daha fasihtir.[^2]
+k: Tânın değişmesi, sesler arasındaki uzaklığı gidermek içindir. Tı, tânın mutbaka şeklidir; dâl ise mechûre oluşuyla zâl ve zâya yakındır.[^3]
+or: 2:173 | فمن اضطر غير باغ ولا عاد فلا اثم عليه | Dâddan sonra tâ tı olmuş, idgam yapılmamıştır.
+or: 54:15 | فهل من مدكر | Aslı «مُذْتَكِرٌ»dir; iki harf dâlda birleşmiştir.
+ky: نو 79 | mutbaka harflerinden sonraki şekiller
+ky: نو 80 | zâl ve zâydan sonraki şekiller
+ky: رض 3/287 | tânın tı ve dâl oluşu
+bs: Sâdan, sîn ve şînden sonra
+p: وَ بَعْدِ ثَاءْ رَوَا كِه تَاءْ شَوَدْ يَا عَكْسْ بُوَدْ فَالْإِدْغَامُ، وَاسَّمَعَ وَاشَّبَهَ شَاذٌّ.
+t: Peltek sâdan sonra ya sâ tâya veya tâ sâya çevrilir, sonra idgam edilir. «اِسَّمَعَ» “dinledi” ve «اِشَّبَهَ» “benzedi” şâzdır.
+k: «اِثْتَارَ» “öç aldı” fiilinde «اِثَّارَ» de «اِتَّارَ» da denir. Sîbeveyhi idgamı bırakmayı da câiz görür, Zemahşerî idgamı vâcip sayar.[^1] Son iki kelimede asıl «اِسْتَمَعَ» ve «اِشْتَبَهَ»dir. Müellif, şerhinde sînin iki yönden kural dışı kaldığını söyler: ıslıklı harf ıslıklı olmayanla birleşmiş, ikinci harf birinciye çevrilmiştir.[^1]
+ky: نو 80 | sâdan sonraki iki şekil; iki şâz kelime
+bs: Tâ orta harfin önünde
+p: وَ قَبْلِ ثَاءْ وَ زَاءْ وَ دَالْ وَ ذَالْ وَ سِينْ وَ شِينْ وَ صَادْ وَ ضَادْ وَ طَاءْ وَ ظَاءْ رَوَا كِه بَمَا بَعْدْ بَدَلْ شَوَدْ فَيُدْغَمُ نَحْوْ: خَصَّمَ وَخِصَّمَ، وَيَتْبَعُهُمَا يَخِصِّمُ وَخِصِّمْ فَتْحًا وَكَسْرًا، وَجَاءَ أَيْضًا مُخُصِّمٌ بِضَمِّ الْخَاءِ لِضَمِّ الْمِيمِ، وَالْمَصْدَرُ خِصَّامٌ خَصَّامٌ اِخِصَّامٌ اِخَصَّامٌ، وَإِثْبَاتُ الْهَمْزَةِ طَرِيقٌ ضَعِيفٌ شَاذٌّ.
+t: İftiâl tâsı; peltek sâ, zây, dâl, zâl, sîn, şîn, sâd, dâd, tı ve zıdan önce gelirse kendinden sonrakine çevrilebilir, sonra idgam edilir: «خَصَّمَ» ve «خِصَّمَ» “çekişti” gibi. Muzâri‘i «يَخِصِّمُ» ve emri «خِصِّمْ», hının üstün veya esreli oluşunda mâzîye uyar. İsm-i fâilde mîmin ötresine uyularak hının ötresiyle «مُخُصِّمٌ» de gelmiştir. Masdarı «خِصَّامٌ», «خَصَّامٌ», «اِخِصَّامٌ» ve «اِخَصَّامٌ»dır. Baştaki hemzeyi bırakmak zayıf ve şâz bir yoldur.
+k: Asıl «اِخْتَصَمَ»dir. Tânın harekesi hıya geçer, tâ sâda çevrilip idgam edilir. Hı harekelenince vasıl hemzesine gerek kalmaz. Hının esrelenmesi, fiilin tef‘îl mâzîsine benzememesi içindir.[^1]
+k: Bu harflerden önce tânın geldiği başka fiiller «اِنْتَثَرَ» “saçıldı”, «اِهْتَدَى» “doğru yolu buldu”, «اِعْتَذَرَ» “özür diledi”, «اِنْتَشَرَ» “yayıldı” ve «اِنْتَظَرَ» “bekledi”dir.[^1]
+or: 36:49 | تاخذهم وهم يخصمون | Bu şeklin muzâri‘idir.
+or: 10:35 | امن لا يهدي الا ان يهدي | «يَهِدِّي», «يَهْتَدِي» fiilinin idgamlı şeklidir.
+ky: نو 80 | «خَصَّمَ» şeklinin yapılışı
+bs: Tefa‘‘ul ve tefâul tâsı
+p: وَ هَمْچُنِينْ تَاىِ تَفَعُّلٌ وَتَفَاعُلٌ بَاِجْتِلَابِ هَمْزَهٔ وَصْلْ دَرْ مَصْدَرْ وَ مَاضِى وَ اَمْرْ نَحْوْ: اِطَّهَّرَ وَاثَّاقَلَ.
+t: Tefa‘‘ul ve tefâul bâblarının tâsı da böyledir; masdar, mâzî ve emirde başa vasıl hemzesi getirilir: «اِطَّهَّرَ» “iyice temizlendi”, «اِثَّاقَلَ» “ağır davrandı” gibi.
+k: Asılları «تَطَهَّرَ» ve «تَثَاقَلَ»dir. Tâ idgam için sâkin olunca söze sâkinle başlamamak için hemze gelir. Muzâri‘de başta zaten harekeli harf bulunduğundan hemze gerekmez.[^1]
+or: 9:38 | اثاقلتم الي الارض | Müellifin ikinci misalinin çoğul muhatap sîgasıdır.
+or: 5:6 | وان كنتم جنبا فاطهروا | Birinci misalin emridir.
+ky: نو 81 | hemzenin gelme sebebi
+bs: Lâmın idgamı
+p: وَ اِدْغَامِ لَامِ اَلْ دَرْ حُرُوفِ مَذْكُورَه وَ دَرْ تَاءْ وَ نُونْ وَ رَاءْ وَاجِبْ سْتْ، وَ لَامِ سَاكِنْ دَرْ رَا لَازِمْ وَ دَرْ بَوَاقِى جَائِزْ.
+t: Lâm-ı ta‘rîfin anılan harflere, bir de tâ, nûn ve râya idgamı vâciptir. Sâkin lâmın râya idgamı lâzım, geri kalanlara câizdir.
+k: Bu harflerin çoğu, lâm gibi dil ucundandır; lâm-ı ta‘rîf de çok kullanılır.[^1] Dâd ile şîn dil ucundan değildir, fakat yayılarak dil ucunun mahrecine ulaşır.[^2]
+kd: Ta‘rîf için olmayan lâmın râya idgamında Sîbeveyhi, idgam etmemeyi de câiz görür. Radî’ye göre Kur’an’da vâcip, başka sözde daha güzeldir.[^1] Câizin misalleri «هَلْ تَأْتِي» ve «هَلْ دُعِيتَ» sözleridir.[^1]
+or: 83:14 | كلا بل ران علي قلوبهم | Lâmdan sonra râ gelen misaldir.
+ky: نو 81 | lâmın idgamı ve görüşler
+ky: رض 3/280 | dâd ve şînin durumu
+bs: Nûnun idgamı
+p: وَ نُونِ سَاكِنْ دَرْ حُرُوفِ لَمْ يُرْوَ وَاجِبْ وَ مُتَحَرِّکْ جَائِزْ.
+t: Sâkin nûnun «لَمْ يُرْوَ» sözündeki harflere idgamı vâcip, harekeli nûnun idgamı câizdir.
+k: Sâkin nûnun hâlleri şöyledir: bâdan önce mîm olur, «عَنْبَرٌ» gibi. «يَرْمَلُونَ» harflerinden önce onlara çevrilip idgam edilir. Boğaz harflerinden önce açık okunur. Kalan harflerden önce gizlenir.[^1] Yâ, vâv, mîm ve nûnda gunne kalır, lâm ile râda kalmaz.[^1]
+k: «دُنْيَا» ve «قِنْوَانٌ» “hurma salkımları” gibi tek kelimede idgam yapılmaz.[^1] Misaller: «مِنْ لَدُنْ», «مِنْ مَاءٍ», «مِنْ يَوْمٍ», «مِنْ رِزْقٍ», «مِنْ وَالٍ».[^2]
+kd: Müellifin sözünde nûn harfi yoktur. Kendisi Usûl-i Ekberî’de, başka âlimler gibi, altı harfli «يَرْمَلُونَ» sözünü kullanır.[^2]
+or: 13:11 | وما لهم من دونه من وال | Sondaki iki kelimede nûn vâva idgam edilir.
+or: 6:99 | قنوان دانية | Tek kelimede nûn ile vâv yan yanadır, idgam yoktur.
+ky: نو 81 | sâkin nûnun hâlleri
+ky: نو 82 | misaller; harflerin sayısı
+oz: İftiâl tâsı mutbakalardan sonra tı, dâl, zâl ve zâydan sonra dâl olur.
+oz: Tı ve dâlda idgam vâcip, öbürlerinde câizdir.
+oz: Tefa‘‘ul ve tefâul tâsı idgam edilince mâzî, emir ve masdarın başına vasıl hemzesi gelir.
+oz: Lâm-ı ta‘rîf dil ucu harflerine vâcip olarak idgam edilir.
+oz: Sâkin nûn idgam, izhâr, iklâb ve ihfâ ile okunur.
+al: «صَبَرَ» kökünden iftiâl mâzîsini kurun. | «اِصْطَبَرَ»; tâ, sâddan sonra tı olmuştur.
+al: «اِزْدَادَ» “arttı” fiilinin aslı nedir? | «اِزْتَيَدَ»; tâ dâla, yâ elife dönmüştür.
+al: «اِدَّارَكَ» “birbirine yetişti” hangi bâbdandır? | Tefâul; aslı «تَدَارَكَ»dir.
+al: «الشَّمْسُ» kelimesinde lâm niçin okunmaz? | Şîne vâcip olarak idgam edilmiştir.
+s: «اِطَّلَعَ» fiilinde idgamın hükmü nedir? | Vâcip | Câiz | Yasak | Şâz || Tâ tıya dönünce iki tı birleşmiştir.
+s: «اِدَّكَرَ» fiilinin aslı hangisidir? | اِذْتَكَرَ | اِدْتَكَرَ | تَدَكَّرَ | أَدْكَرَ || Tâ dâla, zâl da dâla çevrilmiştir.
+s: «اِثَّاقَلَ» başındaki hemze niçin gelmiştir? | Sâkinle başlamamak için | Soru için | Müenneslik için | Ta‘diye için || İdgam sebebiyle ilk harf sâkin olmuştur.
+s: «مِنْ رِزْقٍ» sözünde nûn nasıl okunur? | Râya idgam edilir | Açık okunur | Mîm olur | Gizlenir || Râda gunne kalmaz.
+s: «قِنْوَانٌ» kelimesinde nûn niçin idgam edilmez? | Tek kelimede olduğu için | Vâv harekeli olduğu için | Nûn zâid olduğu için | Kelime cemi olduğu için || «دُنْيَا» da böyledir.
+
+## اِجْتِمَاعُ السَّاكِنَيْنِ | İki sâkinin birleşmesi
+g: Arapçada iki sâkin harf ancak belli yerlerde yan yana gelir. Başka yerde ya birincisi düşer ya birine hareke verilir. Bu ünite verilen harekenin nasıl seçildiğini de anlatır.
+bs: Birleşmenin câiz olduğu yerler
+p: فَصْلْ صَحِيحْ سْتْ جَمْعِ دُو يَا سِه سَاكِنْ دَرْ وَقْفْ نَحْوْ: دَوَابّْ، وَ دُو سَاكِنْ دَرْ نَحْوِ مِيمْ وَ عَيْنْ وَ قَافْ مُطْلَقًا، وَ دَرْ كَلِمَه كِه سَاكِنِ اَوَّلَشْ مَدَّه يَا يَاىِ تَصْغِيرْ سْتْ وَ دُوُمْ مُدْغَمْ چُونْ: خَاصَّةٌ وَخُوَيْصَّةٌ، وَ دَرْ آلْحَسَنُ وَاضْرِبَانِّ وَ دَرْ لَا هَا اللّٰهِ وَإِي اللّٰهِ، وَ حَذْفِ اَلِفْ وَ يَا وَ فَتْحِ آنْ نِيزْ رَوَاسْتْ. وَحَلْقَتَا الْبِطَانِ شَاذٌّ.
+t: Fasıl. Vakıfta iki veya üç sâkinin birleşmesi doğrudur: «دَوَابّْ» “hayvanlar” gibi. İki sâkinin birleşmesi şu yerlerde de doğrudur: mîm, ayın ve kāf gibi harf adlarında her durumda; birinci sâkini med harfi veya tasğîr yâsı, ikincisi idgam edilmiş harf olan kelimede, «خَاصَّةٌ» “özel” ve «خُوَيْصَّةٌ» “özel hâl” gibi; «آلْحَسَنُ» “Hasan mı?” ve «اِضْرِبَانِّ» “ikiniz mutlaka vurun” kelimelerinde; «لَا هَا اللّٰهِ» ve «إِي اللّٰهِ» yeminlerinde. Bu yeminlerde elif ve yâyı düşürmek, yâyı üstünlemek de câizdir. «حَلْقَتَا الْبِطَانِ» “kolanın iki halkası” sözü şâzdır.
+k: Vakıfta sükûn hareke yerini tutar.[^1] Üç sâkinin misali «دَوَابّْ», iki sâkinin misali «جَاءَ زَيْدْ»dir.[^1] Harf adları gibi sayılarak söylenen kelimeler birbirine bağlanmadığından sâkin kalabilir.[^1]
+k: Soru cümlesinde elif düşürülse soru habere karışırdı. «اِضْرِبَانِّ» fiilinde elif düşürülse nûn üstünlenir, sîga tekil fiile benzerdi.[^1] «لَا هَا اللّٰهِ» aslında «لَا وَاللّٰهِ», «إِي اللّٰهِ» aslında «إِي وَاللّٰهِ»dir; yemin vâvı düşmüştür.[^1]
+kd: Son söz bir meselin parçasıdır, iş çok darlaşınca söylenir. Basralılar elifi okuyarak nakletmiştir.[^1] Radî, bu misalin yerinin elifin düştüğü örneklerden sonra olması gerektiğini söyler; kıyas elifi düşürmektir.[^2]
+or: 1:7 | غير المغضوب عليهم ولا الضالين | «الضَّالِّينَ»: med harfinden sonra şeddeli lâm gelmiştir.
+or: 10:51 | الان وقد كنتم به تستعجلون | Soru hemzesinden sonra vasıl hemzesi elife dönmüştür.
+ky: نو 82 | iki sâkinin birleştiği yerler ve sebepleri
+ky: رض 2/225 | «حَلْقَتَا» sözünün kıyası
+bs: Birinci sâkini düşürme veya harekeleme
+p: وَ دَرْ غَيْرِ صُوَرِ مَذْكُورَه سَاكِنِ اَوَّلْ اَگَرْ مَدَّه اَسْتْ يَا نُونِ خَفِيفَه بِيَفْگَنَنْدْ، وَ اَگَرْ نَه حَرَكَتْ دِهَنْدْ أَيْ اَوَّلْ رَا دَرْ نَحْوِ لَمْ أُبَلِهْ وَ دُوُمْ رَا دَرْ اِنْطَلْقَ وَلَمْ يَلْدَهْ وَرُدَّ وَلَمْ يَرُدَّ
+t: Anılanların dışında birinci sâkin med harfi veya hafif nûn ise düşürülür. Değilse harekelenir: «لَمْ أُبَلِهْ» “aldırmadım” gibilerde birincisi; «اِنْطَلْقَ» “yürü”, «لَمْ يَلْدَهْ» “onu doğurmadı”, «رُدَّ» “geri çevir” ve «لَمْ يَرُدَّ» “geri çevirmedi” gibilerde ikincisi harekelenir.
+k: Med harfinin düşmesine misal «قُلْ» ve «بِعْ»; hafif nûnun düşmesine misal «لَا تُهِينَ الْفَقِيرَ» “yoksulu hor görme” sözüdür, aslı «لَا تُهِينَنْ»dir.[^1]
+k: «لَمْ أُبَلِهْ» aslında «أُبَالِي»dir. Yâ cezmle düşmüş, çok kullanıldığı için düşen unutulmuş gibi bir daha cezm uygulanmıştır. Sekt hâsı gelince iki sâkin birleşmiş, birincisi esrelenmiştir.[^1]
+k: «اِنْطَلِقْ» ve «لَمْ يَلِدْ» kelimelerinde orta kısım «كَتِفٌ» “omuz” kelimesine benzetilip sâkin okunmuştur.[^1] Burada birincisi harekelense hafifletme boşa giderdi; bu yüzden ikincisi harekelenir.[^2]
+or: 12:25 | واستبقا الباب | İkilik elifi, sonraki sâkinle birleştiği için okunmaz.
+ky: نو 83 | dört misalin yapılışı
+ky: رض 2/231 | ikincisinin harekelenmesi
+bs: Asıl hareke esredir
+p: كَسْرَه دَرِينْ بَابْ اَصْلْ سْتْ عُدُولْ اَزَانْ نَبُوَدْ مَگَرْ بَرَاىِ وَجْهِى.
+t: Bu konuda asıl olan esredir. Ondan ancak bir sebeple dönülür.
+k: Cezm, fiilde ismin cerri yerindedir. Sükûnun yerine hareke gerekince cerrin harekesi olan esre seçilir.[^1] Radî ikinci bir sebep daha söyler: dil, başka bir harekeye zorlanmadıkça sâkinden esre ile kurtulur.[^2]
+or: 73:2 | قم اليل الا قليلا | Mîm esrelenmiştir.
+ky: نو 83 | esrenin asıl oluşu
+ky: رض 2/235 | esrenin tabiî oluşu
+bs: Ötrenin vâcip veya tercih edildiği yer
+p: چُنَانْچِه وُجُوبِ ضَمَّه دَرْ مُذْ وَ مِيمِ جَمْعْ، نَه دَرْ مَانَنْدِ عَلَيْهِمْ وَبِهِمْ، وَ اِخْتِيَارِ ضَمَّه دَرْ وَاوِ ضَمِيرْ وَ جَمْعْ، نَحْوْ: اِخْشَوُا اللّٰهَ وَمُصْطَفَوُ اللّٰهِ.
+t: Sebep bulunan yerlerden biri «مُذْ» “-den beri” ile cemi mîminde ötrenin vâcip olmasıdır; «عَلَيْهِمْ» ve «بِهِمْ» gibiler böyle değildir. Zamir ve cemi vâvında da ötre tercih edilir: «اِخْشَوُا اللّٰهَ» “Allah’tan korkun”, «مُصْطَفَوُ اللّٰهِ» “Allah’ın seçkin kulları” gibi.
+k: «مُذْ» aslında «مُنْذُ»dür; hareke gerekince aslındaki ötre geri gelir. «هُمْ» ve «كُمْ» kelimelerinin aslı da vâvlıdır.[^1] Esreli hâdan sonra gelen mîmde ise esre de okunur.[^1]
+k: Vâvın ötresi, önünden düşen harfi ve vâvın cemi alâmeti olduğunu duyurur; esre de câizdir. Vâv zamir ve cemi için değilse esre tercih edilir: «لَوِ اسْتَطَعْنَا» “gücümüz yetseydi” gibi.[^1]
+kd: «عَلَيْهِمُ» ve «بِهِمُ» kelimelerinde Ebû Amr esreyi, kırâat imamlarının çoğu ötreyi okumuştur.[^2]
+or: 2:237 | ولا تنسوا الفضل بينكم | Cemi vâvı ötrelenmiştir.
+or: 9:42 | لو استطعنا لخرجنا معكم | Vâv zamir değildir, esrelenmiştir.
+ky: نو 83 | ötrenin sebepleri
+ky: رض 2/241 | kırâatlerdeki okunuş
+bs: Ötrenin câiz olduğu yer
+p: وَ جَوَازَشْ دَرْ جَائِيكِه بَعْدِ سَاكِنِ دُوُمْ ضَمَّهٔ اَصْلِى سْتْ دَرْ كَلِمَهٔ آنْ نَحْوْ: قَالَتُ اخْرُجْ وَقَالَتُ اغْزِي، نَه قَالَتِ ارْمُوا وَإِنِ امْرُؤٌ وَإِنِ الْحُكْمُ.
+t: İkinci sâkinden sonra, aynı kelimede aslî bir ötre bulunan yerde ötre câizdir: «قَالَتُ اخْرُجْ» “çık dedi”, «قَالَتُ اغْزِي» “savaş dedi” gibi. «قَالَتِ ارْمُوا», «إِنِ امْرُؤٌ» ve «إِنِ الْحُكْمُ» böyle değildir.
+k: İlk iki misalde esre asla göre, ötre râ ve zâya uymak içindir. «اُغْزِي» aslında «اُغْزُوِي» olduğundan ötresi aslî sayılır.[^1]
+k: Dışarıda kalanlarda ötre aslî değildir: «اِرْمُوا» aslında esreli «اِرْمِيُوا»dur; «اِمْرُؤٌ» kelimesindeki ötre hemzeye uymaktan gelir; lâm-ı ta‘rîf ise ayrı bir kelimedir.[^1]
+or: 12:31 | وقالت اخرج عليهن | Tâ, bu kırâatte esreli okunmuştur.
+or: 4:176 | ان امرؤ هلك | Ötre aslî olmadığı için nûn esrelenmiştir.
+ky: نو 84 | ötrenin aslî olması şartı
+bs: Üstünün ve ötrenin öbür yerleri
+p: وَ وُجُوبِ فَتْحَه دَرْ نُونِ مِنْ بَا لَامِ تَعْرِيفْ، وَ دَرْ نَحْوِ رُدَّهَا، وَ ضَمَّه دَرْ نَحْوِ رُدُّهُ، وَ اِخْتِيَارِ فَتْحَه دَرْ الٓمّ اللّٰهُ وَ جَوَازِ فَتْحَه وَ ضَمَّه دَرْ نَحْوِ رُدَّ وَلَمْ يَرُدَّ
+t: Lâm-ı ta‘rîften önce «مِنْ» harfinin nûnunda ve «رُدَّهَا» gibilerde üstün, «رُدُّهُ» gibilerde ötre vâciptir. «الٓمّ اللّٰهُ» okunuşunda üstün tercih edilir. «رُدَّ» ve «لَمْ يَرُدَّ» gibilerde üstün ve ötre câizdir.
+k: «مِنَ اللّٰهِ» çok kullanılır, çokluk hafiflik ister; esre verilse iki esre birleşirdi.[^1] Radî, «رُدَّهَا» gibi kelimelerde üstünde bütün Arapların birleştiğini nakleder.[^1]
+k: Âl-i İmrân’ın başında üstün, Allah lafzının kalın okunmasını korur. Ahfeş esreyi de câiz görür.[^1] Son iki fiilde üstün hafiflik, ötre orta harfe uymak içindir; bâbın aslına göre esre de câizdir.[^1]
+or: 3:2 | الله لا اله الا هو الحي القيوم | Önceki âyetin sonundaki mîm, bitişik okunuşta üstünlenir.
+ky: نو 84 | üstün ve ötrenin sebepleri
+bs: Düşen harfin geri gelmesi
+p: چُونْ سَاكِنِ دُوُمْ مُتَحَرِّکْ شَوَدْ بَاتِّصَالِ ضَمِيرِ فَاعِلْ، وَ نُونِ تَاكِيدْ بَكَلِمَه كِه اَزَانْ سَاكِنِ اَوَّلْ اُفْتَادَه اَسْتْ بَازْ آيَدْ نَحْوْ: قُولَا وَقُولَنَّ، نَه رَمَتَا وَقُلِ الْحَقَّ وَفَلَحْمَرِ وَمِنَ لَحْمَرِ أَكْثَرُ مِنْ فِي لَحْمَرِ وَمِنْ لَحْمَرِ.
+t: İkinci sâkin, fâil zamirinin veya te’kid nûnunun birinci sâkini düşmüş olan kelimeye bitişmesiyle harekelenirse düşen harf geri gelir: «قُولَا» “ikiniz söyleyin”, «قُولَنَّ» “mutlaka söyle” gibi. «رَمَتَا» “ikisi attı” ve «قُلِ الْحَقَّ» “hakkı söyle” böyle değildir. «فَلَحْمَرِ» ve «مِنَ لَحْمَرِ» okuyuşu, «فِي لَحْمَرِ» ve «مِنْ لَحْمَرِ» okuyuşundan çoktur.
+k: Fâil zamiri ile te’kid nûnu bitiştiği kelimenin parçası gibidir.[^1] «رَمَتَا» sîgasında zamir, elifi düşen fiile değil müenneslik tâsına bitişmiştir. Zayıf bir lehçede «رَمَاتَا» da denir.[^2] «قُلِ الْحَقَّ» sözünde lâmın harekesi ayrı kelimeden gelen geçici bir harekedir.[^2]
+k: Son misaller, «الْأَحْمَرُ» kelimesinin hemzesi düşünce lâmın aldığı harekeyle ilgilidir. Çoğunluk bu harekeyi yok sayar; önceki med harfini geri getirmez, sâkini harekeli bırakır.[^2]
+or: 20:44 | فقولا له قولا لينا | Vâv geri gelmiştir.
+or: 18:29 | وقل الحق من ربكم | Hareke geçici olduğu için vâv geri gelmemiştir.
+ky: نو 84 | fâil zamirinin hükmü
+ky: نو 85 | geçici hareke ve son misaller
+oz: İki sâkin vakıfta, harf adlarında ve med harfinden sonra şeddede birleşebilir.
+oz: Başka yerde birinci sâkin med harfi ise düşer, değilse harekelenir.
+oz: Harekelemede asıl esredir; ötre ve üstün bir sebeple gelir.
+oz: Cemi vâvı ötreyle, «مِنْ» nûnu lâm-ı ta‘rîften önce üstünle okunur.
+oz: Fâil zamiri ve te’kid nûnu bitişince düşen harf geri gelir.
+al: «يَدْعُو اللّٰهَ» sözünde vâv niçin okunmaz? | Med harfidir; sonraki sâkinle birleşince okunuşta düşer.
+al: «لَمْ يَكُنِ الَّذِينَ» sözünde nûn niçin esrelidir? | Med harfi olmayan sâkin, asla uyularak esrelenmiştir.
+al: «بِيعَا» sîgasında yâ niçin geri gelmiştir? | Fâil zamiri olan elif bitişmiş, ayın harekelenmiştir.
+al: «اِشْتَرَوُا الضَّلَالَةَ» sözünde vâvın ötresi neye işaret eder? | Vâvın cemi zamiri olduğuna ve önünden harf düştüğüne.
+s: «خَاصَّةٌ» kelimesinde iki sâkin niçin birleşebilir? | Birincisi med harfi, ikincisi idgamlı olduğu için | Vakıf olduğu için | Harf adı olduğu için | Şâz olduğu için || Tek kelimede bu birleşme doğrudur.
+s: «مِنَ النَّاسِ» sözünde nûnun üstünü niçindir? | İki esre birleşmesin diye | Müenneslik için | Nûn düşmesin diye | Vakıf için || Çok kullanılan söz hafifletilmiştir.
+s: Sâkini harekelemede asıl hangisidir? | Esre | Üstün | Ötre | Tenvin || Başka harekeye bir sebeple geçilir.
+s: «قَالَتُ اخْرُجْ» okuyuşunda ötrenin sebebi nedir? | Râ’nın aslî ötresine uymak | Tânın aslının ötreli olması | Hemzenin üstünü | Fiilin meçhûl olması || Esre de câizdir.
+s: «قُلِ الْحَقَّ» sözünde vâv niçin geri gelmez? | Lâmın harekesi geçici olduğu için | Vâv zâid olduğu için | Fiil müennes olduğu için | Hâ boğaz harfi olduğu için || Hareke ayrı kelimeden doğmuştur.
+
+## اَلْوَقْفُ | Vakıf
+g: Vakıf, bir kelimenin üzerinde durup onu sonrakine bağlamamaktır. Durulan yerde kelimenin sonu hafifler; bunun hangi yollarla olduğu bu ünitede sırasıyla verilir.
+bs: Vakfın tarifi, iskân, revm ve işmâm
+p: فَصْلْ بِدَانْكِه اَزْ جُمْلَهٔ تَصْرِيفَاتْ وَقْفْ سْتْ أَيْ كَلِمَه رَا بَمَا بَعْدْ نَه پَيْوَسْتَنْ، دَرِينْ حَالْ آخِرَشْ جُزْ سَاكِنْ نَبُوَدْ، وَفِيهِ وُجُوهٌ: تَنْوِينْ وَ حَرَكَتِ آخِرْ رَا بِيَفْگَنَنْدْ بَا جَوَازِ رَوْمِ حَرَكَتْ وَ اِشْمَامِ ضَمَّه.
+t: Fasıl. Bil ki sarf işlemlerinden biri vakıftır, yani kelimeyi sonrakine bitiştirmemektir. Bu hâlde kelimenin sonu ancak sâkin olur. Vakfın birkaç yolu vardır: tenvin ile son harekeyi atarlar; bununla birlikte harekede revm, ötrede işmâm câizdir.
+k: Ebû Hayyân vakfı “konuşmayı kesmek” diye tarif eder.[^1] Bu yollar hem güzellik derecesi hem de kullanıldığı yer bakımından farklıdır.[^1]
+k: Revm, harekeyi yanındakinin duyabileceği kadar zayıf söylemektir. İşmâm, ötreyi attıktan sonra ses çıkarmadan iki dudağı birleştirmektir; yalnız ötrede olur.[^1]
+kd: Kırâat imamları üstünde revmi câiz görmez, çünkü üstün çok hafiftir ve bölünerek söylenemez.[^1] Nahivciler onu az görülen bir kullanış sayar.[^2]
+ky: نو 85 | vakfın tarifi; revm ve işmâm
+ky: رض 2/271 | üstünde revm
+bs: Tenvinin med harfine dönmesi
+p: يَا حَرَكَتْ بِمَانَنْدْ وَ تَنْوِينْ رَا بَاُخْتَشْ بَدَلْ كُنَنْدْ مُطْلَقًا، يَا دَرْ مَنْصُوبِ مُجَرَّدْ اَزْ تَاءْ نَه مَرْفُوعْ وَ مَجْرُورْ، وَ اِينْ اَفْصَحْ سْتْ.
+t: Yahut harekeyi bırakır, tenvini onun kız kardeşi olan harfe çevirirler. Bu ya her durumda yapılır ya yalnız tâsız mansûbda yapılır, merfû ve mecrûrda yapılmaz. İkincisi daha fasihtir.
+k: Birinci yolda merfûda vâv, mansûbda elif, mecrûrda yâ gelir.[^1] Bu, Yemen’den bir topluluğun lehçesidir ve fasih değildir.[^1] İkinci yolun misali «رَأَيْتُ زَيْدَا» “Zeyd’i gördüm” sözüdür.[^1]
+k: Elifin seçilmesi hafifliğindendir. Vâv ile yâ ise durulan yere ağırlık getirir.[^2]
+or: 78:6 | الم نجعل الارض مهادا | Âyet sonunda tenvin elife döner.
+ky: نو 86 | iki yol ve misalleri
+ky: رض 2/279 | elifin hafifliği
+bs: Maksûr isim
+p: وَقْفِ عَصَا وَرَحَى بَرْ اَلِفْ آيَدْ.
+t: «عَصَا» “asâ” ve «رَحَى» “değirmen” üzerinde vakıf elif iledir.
+k: Bağlayarak okunurken kelimenin elifi tenvinle birleştiği için düşer. Durulunca tenvin gider, elif geri gelir.[^1]
+kd: Bu elifin ne olduğu ihtilaflıdır. Sîbeveyhi’ye göre mansûbda tenvinin bedeli, merfû ve mecrûrda kelimenin aslî harfidir. Müberred’e göre her durumda aslî harftir. Mâzinî ile Ferrâ’ya göre her durumda tenvinin bedelidir.[^2]
+ky: رض 2/283 | elifin geri gelmesi
+ky: نو 86 | elifin aslında üç görüş
+bs: Hafif nûn ve «إِذَنْ»
+p: نُونِ خَفِيفَه بَعْدِ ضَمَّه وَ كَسْرَه بِيُفْتَدْ وَ مَحْذُوفْ بَازْ آيَدْ، وَ بَعْدِ فَتْحَه اَلِفْ گَرْدَدْ چُنَانْچِه نُونِ إِذَنْ.
+t: Hafif te’kid nûnu ötre ve esreden sonra düşer, düşen harf geri gelir. Üstünden sonra ise elif olur; «إِذَنْ» “öyleyse” kelimesinin nûnu da böyledir.
+k: «اِضْرِبُنْ» üzerinde durulunca «اِضْرِبُوا», «اِضْرِبِنْ» üzerinde durulunca «اِضْرِبِي» denir.[^1]
+kd: Mâzinî «إِذَنْ» üzerinde nûn ile durur. Kelimenin yazısında da ihtilaf vardır: kimi nûn ile, kimi tenvin ile yazar.[^1]
+or: 96:15 | لئن لم ينته لنسفعا بالناصية | Hafif nûn üstünden sonradır ve elifle yazılmıştır.
+ky: نو 86 | hafif nûnda vakıf; «إِذَنْ» kelimesi
+bs: Müenneslik tâsı
+p: تَاىِ تَانِيثِ اِسْمِيَّه نَه دَرْ نَحْوِ بِنْتٌ وَمُسْلِمَاتٌ هَاءْ شَوَدْ، وَجَاءَ الرَّحْمَتْ.
+t: İsme gelen müenneslik tâsı hâ olur; «بِنْتٌ» “kız” ve «مُسْلِمَاتٌ» “Müslüman kadınlar” gibilerde olmaz. «اَلرَّحْمَتْ» de gelmiştir.
+k: Dönüşme, müenneslik tâsını «وَقْتٌ» gibi kelimelerin aslî tâsından ayırır. «بِنْتٌ» kelimesinde tâ son harfin bedelidir; cemi müenneste ise cemi müzekkerin nûnuna karşılıktır.[^1]
+or: 7:56 | ان رحمت الله قريب من المحسنين | Mushafta bu kelime açık tâ ile yazılıdır.
+ky: نو 86 | tânın hâ oluşu ve dışarıda kalanlar
+bs: Harekenin öne geçirilmesi
+p: رَوَاسْتْ نَقْلِ حَرَكَتْ اَزْ هَمْزَه بَسَاكِنِ صَحِيحْ، وَ اَزْ غَيْرِ هَمْزَه جُزْ فَتْحَه، نَه دَرْ نَحْوِ هٰذَا حِبْرٌ وَمِنْ قُفْلٍ.
+t: Hemzenin harekesini öndeki sahih sâkine geçirmek câizdir. Hemzeden başkasında üstün geçirilmez. «هٰذَا حِبْرٌ» “bu mürekkeptir” ve «مِنْ قُفْلٍ» “kilitten” gibilerde hiç yapılmaz.
+k: Hemzede üç hareke de geçirilir, çünkü sâkinden sonra hemze üzerinde durmak ağırdır. Öndeki sâkin illet harfi ise geçirme yapılmaz.[^1]
+k: Son iki misalde hareke geçirilse Arapçada bulunmayan ağır vezinler doğardı: birinde esreden sonra ötre, öbüründe ötreden sonra esre gelirdi.[^1]
+ky: نو 87 | nakil ve yasak olduğu yer
+bs: Hemzenin med harfine dönmesi
+p: وَ قَلْبِ هَمْزَه بَاُخْتِ حَرَكَتَشْ بَنَقْلِ آنْ بَمَا قَبْلَشْ اَگَرْ سَاكِنْ سْتْ، وَ بِلَا نَقْلْ اَگَرْ مَفْتُوحْ، وَ بَاُخْتِ حَرَكَتِ مَا قَبْلْ اَگَرْ مَضْمُومْ سْتْ يَا مَكْسُورْ.
+t: Hemze, önündeki harf sâkin ise harekesi öne geçirilerek, üstünlü ise geçirilmeden kendi harekesinin kız kardeşine; önü ötreli veya esreli ise öndeki harekenin kız kardeşine çevrilir.
+k: Sâkinden sonra: «هٰذَا جُزُو», «رَأَيْتُ جُزَا», «مَرَرْتُ بِجُزِي» “parça”. Üstünden sonra: «هٰذَا كَلَوْ», «رَأَيْتُ كَلَا», «مَرَرْتُ بِكَلَيْ» “ot”. Ötreden sonra: «أَكْمُو» “mantarlar”.[^1]
+k: Hemze boğazın en gerisinden çıkar, durulunca iyice gizlenir. Bu yüzden daha belli bir harfe çevrilir.[^2]
+ky: نو 87 | üç hâlin misalleri
+ky: رض 2/311 | hemzenin gizliliği
+bs: Şeddeleme
+p: وَ تَشْدِيدِ آخِرِى كِه مُتَحَرِّکْ سْتْ وَ بَعْدِ مُتَحَرِّکْ وَ صَحِيحْ سْتْ، نَه هَمْزَه
+t: Harekeli olan, harekeliden sonra gelen ve sahih olan son harfi şeddelemek câizdir; hemzede olmaz.
+k: «جَعْفَرّْ» gibi. Önü sâkin olan «بَكْرٌ» şeddelenmez, yoksa üç sâkin birleşirdi. Hemze zaten ağırdır, şeddesi daha da ağır olur.[^1]
+ky: نو 87 | şeddelemenin şartları
+bs: Elif katma ve sekt hâsı
+p: دَرْ أَنْ وَ أَنَ دُو لُغَتِ أَنَا اَلِفْ اَفْزَايَنْدْ، وَقَلَّ مَهْ وَأَنَهْ.
+t: «أَنَا» “ben” zamirinin «أَنْ» ve «أَنَ» şeklindeki iki okunuşunda elif katarlar. «مَهْ» ve «أَنَهْ» azdır.
+k: Elif, gizli bir harf olan nûnu veya son harekeyi belli etmek içindir. «مَهْ» sözünde soru edatı «مَا»nın elifi hâya dönmüştür.[^1]
+or: 18:38 | لكنا هو الله ربي | «لٰكِنَّا», «لٰكِنْ أَنَا» sözünden gelir ve elifle yazılır.
+ky: نو 87 | elif katmanın sebebi
+bs: Sekt hâsının lâzım ve câiz olduğu yerler
+p: لَازِمْ سْتْ هَاىِ سَكْتَه دَرْ قِ وَ مِثْلِ مَ، وَ جَائِزْ سْتْ دَرْ إِلَامَ وَغُلَامِي وَهُوَ وَلَمْ يَخْشَ، وَ هَرْ كَلِمَه كِه حَرَكَتِ آخِرِ وَىْ نَه اِعْرَابَسْتْ وَ نَه شِبْهِ اِعْرَابْ يَعْنِى حَرَكَتِ نَحْوِ ضَرَبَ وَيَا زَيْدُ! وَلَا رَجُلَ، وَ دَرْ هُنَا وَهٰؤُلَا وَيَا رَبَّا.
+t: Sekt hâsı «قِ» “koru” ve «مِثْلَ مَ» “ne gibi” sözlerinde lâzımdır. Şunlarda câizdir: «إِلَامَ» “neye kadar”, «غُلَامِي» “hizmetçim”, «هُوَ», «لَمْ يَخْشَ» “korkmadı” ve son harekesi i‘râb ve i‘râba benzer olmayan her kelime. İ‘râba benzeyen hareke «ضَرَبَ», «يَا زَيْدُ» ve «لَا رَجُلَ» gibilerin harekesidir. «هُنَا» “burada”, «هٰؤُلَا» “bunlar” ve «يَا رَبَّا» “ey Rabbim” kelimelerinde de câizdir.
+k: Lâzım olduğu yerde tek harf kalmıştır. Üzerinde hâsız durulsa ya söze sâkinle başlanır ya harekeli harf üzerinde durulurdu.[^1]
+k: İ‘râba benzer üç hareke hâ almaz. Mâzînin üstünü ism-i fâile benzemesinden, nidânın ötresi nidâ harfinden, «لَا رَجُلَ» üstünü «لَا»dan gelir.[^2] Son üç kelimede hâ, gizli bir harf olan elifi belli eder.[^2] «هُوَهْ» ve «لَمْ يَخْشَهْ» denir.[^2]
+or: 69:19 | هاؤم اقرءوا كتابيه | Sekt hâsı, yânın üstününü belli eder.
+or: 101:10 | ما هيه | «هِيَ» zamirine sekt hâsı gelmiştir.
+ky: نو 87 | hânın lâzım olma sebebi
+ky: نو 88 | i‘râba benzer hareke; elifin belirtilmesi
+bs: Zamirlerin vâv ve yâsı
+p: وَاوْ وَ يَاءْ اَزْ ضَرَبَهُ وَمِنْهُ وَضَرَبَهُمْ وَبِهِ وَفِيهِ وَبِهِمْ بِيُفْتَدْ، وَ دَرْ وَصْلْ جَائِزْ سْتْ.
+t: «ضَرَبَهُ», «مِنْهُ», «ضَرَبَهُمْ», «بِهِ», «فِيهِ» ve «بِهِمْ» sözlerinden vâv ve yâ düşer; vaslda (bağlayarak okumada) düşürülmesi câizdir.
+k: Asılları «ضَرَبَهُو», «مِنْهُو», «ضَرَبَهُمُو», «بِهِي», «فِيهِي» ve «بِهِمِي»dir. Tekil müzekker zamirinin önündeki harf harekeli ise vaslda vâv ve yâyı okumak daha güzeldir.[^1]
+ky: نو 88 | zamirlerin asılları
+bs: Sondaki vâv ve yâ
+p: فَصِيحْ سْتْ يَغْزُ وَيَرْمِ، وَلَمْ يَغْزُو وَلَمْ يَرْمِي، وَ قَلِيلْ سْتْ حَذْفِ ضَمِيرْ اَزْ لَمْ تَغْزُو وَلَمْ تَرْمِي دَرْ فَوَاصِلْ وَ قَوَافِى. وَ بَعْضِى يَاىِ مُرٍ وَقَاضٍ رَا بَازْ آرَنْدْ، وَ يَاىِ غُلَامِي وَ يَاىِ سَاكِنِ الْقَاضِي وَيَا قَاضِي! بِيَفْگَنَنْدْ، بَخِلَافِ الْمُرِي وَيَا مُرِي!
+t: «يَغْزُ» ve «يَرْمِ», «لَمْ يَغْزُو» ve «لَمْ يَرْمِي» fasihtir. «لَمْ تَغْزُو» ve «لَمْ تَرْمِي» sîgalarından zamirin âyet ve beyit sonlarında düşürülmesi azdır. Bazıları «مُرٍ» “gösteren” ve «قَاضٍ» “hâkim” kelimelerinin yâsını geri getirir; «غُلَامِي» kelimesinin yâsını, «الْقَاضِي» ve «يَا قَاضِي» kelimelerinin sâkin yâsını düşürür. «الْمُرِي» ve «يَا مُرِي» böyle değildir.
+k: Hüküm âyet ve beyit sonları içindir; buralar değişme yeridir. Zamir olmayan vâv ve yâ düşürülebilir. Fâil zamirinin düşmesi ise sîgayı bozduğu için azdır.[^1]
+k: «مُرٍ» aslında «مُرْئِيٌ»dir, «أَرَى» fiilinin ism-i fâilidir. Orta harfi zaten düşmüştür; yâ da düşse tek aslî harf kalırdı. «الْمُرِي» bu yüzden ayrı tutulmuştur.[^1]
+k: Çoğunluk «قَاضٍ» üzerinde yâyı geri getirmeden durur, çünkü vakıf hafifletme yeridir.[^1]
+or: 89:4 | واليل اذا يسر | Âyet sonunda fiilin yâsı düşmüştür.
+or: 13:9 | الكبير المتعال | Lâmlı ismin yâsı düşmüştür.
+ky: نو 89 | yânın düşmesi ve kalması
+oz: Vakıfta kelimenin sonu sâkin olur; revm ve işmâm harekeyi sezdirir.
+oz: Fasih yolda tenvin yalnız tâsız mansûbda elife döner.
+oz: Üstünden sonraki hafif nûn elif olur, ötre ve esreden sonraki düşer.
+oz: İsimdeki müenneslik tâsı vakıfta hâ olur.
+oz: Tek harf kalan kelimede sekt hâsı lâzımdır.
+oz: Âyet ve beyit sonlarında zamir olmayan yâ ve vâv düşebilir.
+al: «جَاءَ رَجُلٌ» ve «رَأَيْتُ رَجُلًا» cümlelerinde nasıl durulur? | «رَجُلْ» ve «رَجُلَا».
+al: «شَجَرَةٌ» “ağaç” kelimesinde nasıl durulur? | «شَجَرَهْ»; tâ hâ olur.
+al: «عِ» “kavra” emrinde nasıl durulur? | «عِهْ»; sekt hâsı lâzımdır.
+al: «نَسْتَعِينُ» kelimesinde işmâm yapılabilir mi? | Yapılabilir; son hareke ötredir.
+s: İşmâm hangi harekede olur? | Ötrede | Üstünde | Esrede | Hepsinde || Dudakların birleşmesi ötreye mahsustur.
+s: «رَأَيْتُ زَيْدًا» üzerinde fasih vakıf nasıldır? | Elifle | Tenvinle | Hâ ile | Nûnla || Tâsız mansûbda tenvin elif olur.
+s: «بِنْتٌ» kelimesinin tâsı vakıfta niçin hâ olmaz? | Düşen harfin bedeli olduğu için | Cemi olduğu için | Fiil olduğu için | Tâ sâkin olduğu için || Yalnız müenneslik için gelmiş tâ hâ olur.
+s: «كِتَابِيَهْ» sonundaki hâ nedir? | Sekt hâsı | Zamir | Aslî harf | Müenneslik tâsı || Son harekeyi belli eder.
+s: «بَكْرٌ» kelimesinde niçin şeddeleyerek durulmaz? | Üç sâkin birleşeceği için | Hemzeli olduğu için | İllet harfi olduğu için | Fiil olduğu için || Şeddeleme, harekeliden sonra olur.
