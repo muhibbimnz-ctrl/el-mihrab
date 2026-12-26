@@ -1,67 +1,229 @@
 # ŞERHU'L-EZHERİYYE — 9. kısım. kaynak/ezheriyye-unite'den serh-kur.py ile derlenir, elle değiştirilmez
-## تَقْدِيمُ الْمُسْتَثْنَى، وَالْمُفَرَّغُ، وَبَقِيَّةُ الْأَدَوَاتِ | Müstesnânın öne geçmesi, müferrağ ve öbür edatlar
-g: Geriye «إِلَّا» ile iki durum daha kalır: müstesnânın önce gelmesi ve müstesnâ minhin söylenmemesi. Sonra öbür edatlara geçilir.
-bs: Müstesnâ önce gelirse
-p: (فَإِنْ تَقَدَّمَ) الْمُسْتَثْنَى (وَجَبَ نَصْبُهُ) وَامْتَنَعَ إِتْبَاعُهُ؛ لِأَنَّ التَّابِعَ لَا يَتَقَدَّمُ عَلَى الْمَتْبُوعِ مَا دَامَ بَاقِيًا عَلَى تَبَعِيَّتِهِ، (نَحْوُ «مَا قَامَ إِلَّا زَيْدًا الْقَوْمُ» وَ«مَا قَامَ إِلَّا حِمَارًا أَحَدٌ»)، وَإِعْرَابُهُ: «مَا» نَافِيَةٌ، وَ«قَامَ» فِعْلٌ مَاضٍ، وَ«إِلَّا» حَرْفُ اسْتِثْنَاءٍ، وَ«زَيْدًا» أَوْ «حِمَارًا» نُصِبَا عَلَى الِاسْتِثْنَاءِ، وَ«الْقَوْمُ» وَ«أَحَدٌ» فَاعِلٌ. وَاحْتَرَزْنَا بِقَوْلِنَا «مَا دَامَ بَاقِيًا عَلَى تَبَعِيَّتِهِ» مِنْ نَحْوِ «مَا مَرَرْتُ بِمِثْلِكَ أَحَدٍ»، فَإِنَّ الْمَتْبُوعَ أُخِّرَ وَصَارَ تَابِعًا، وَبِذٰلِكَ يُوَجَّهُ قَوْلُهُمْ: «مَا لِي إِلَّا أَبُوكَ نَاصِرٌ» بِرَفْعِ الْمُسْتَثْنَى مَعَ تَقَدُّمِهِ عَلَى الْمُسْتَثْنَى مِنْهُ.
-t: **Müstesnâ önce gelirse nasbı vâcip olur** ve uyması yasak olur; çünkü tâbi‘, tâbi‘likte kaldığı sürece uyduğu kelimeden önce gelmez: **«مَا قَامَ إِلَّا زَيْدًا الْقَوْمُ» (Topluluktan Zeyd dışında kimse kalkmadı) ve «مَا قَامَ إِلَّا حِمَارًا أَحَدٌ» (Bir eşek dışında kimse kalkmadı) gibi.** İ‘râbı şöyledir: «مَا» nefy edatı, «قَامَ» mazi fiil, «إِلَّا» istisna harfi, «زَيْدًا» veya «حِمَارًا» istisna üzere mansûb, «الْقَوْمُ» ve «أَحَدٌ» fâildir. “Tâbi‘likte kaldığı sürece” sözümüzle «مَا مَرَرْتُ بِمِثْلِكَ أَحَدٍ» (Senin gibi kimseye uğramadım) gibisinden sakındık; burada kendisine uyulan geriye alınmış ve tâbi‘ olmuştur. «مَا لِي إِلَّا أَبُوكَ نَاصِرٌ» (Senin babandan başka yardımcım yok) sözünün, müstesnânın müstesnâ minhten önce gelmesine rağmen ref‘ ile söylenmesi de bununla açıklanır.
-w: امْتَنَعَ = yasak oldu; احْتَرَزْنَا = sakındık, dışarıda bıraktık; يُوَجَّهُ = açıklanır, bir yola bağlanır; نَاصِرٌ = yardımcı
-k: Son misalde «أَبُوكَ», önündeki âmile verilmiştir: «لِي» öne geçmiş haber, «أَبُوكَ» mübtedadır; «نَاصِرٌ» ise ondan bedeldir. Böylece söz, müstesnâ minhi olmayan istisnaya dönmüştür.[^1]
-kd: Sîbeveyhi, Yûnus’tan, Arapçasına güvenilen bir topluluğun «مَا لِي إِلَّا أَخُوكَ نَاصِرٌ» dediğini nakleder. Seçilen ise nasbdır.[^2] [^3]
-ky: عط 613 | misalin i‘râbı
-ky: عق 2/217 | Yûnus’un nakli
-ky: عق 2/216 | nasbın seçilmesi
-bs: Müferrağ istisna
-p: (وَإِنْ كَانَ مَا قَبْلَ «إِلَّا» غَيْرَ تَامٍّ)، بِأَنْ لَمْ يُذْكَرْ فِيهِ الْمُسْتَثْنَى مِنْهُ، (وَغَيْرَ مُوجَبٍ)، بِأَنْ تَقَدَّمَهُ نَفْيٌ أَوْ شِبْهُهُ، (كَانَ مَا بَعْدَ «إِلَّا» عَلَى حَسَبِ مَا قَبْلَهَا)، وَسُمِّيَ الِاسْتِثْنَاءُ مُفَرَّغًا لِأَنَّ مَا قَبْلَ «إِلَّا» مِنَ الْعَوَامِلِ تَفَرَّغَ لِلْعَمَلِ فِيمَا بَعْدَهَا. (فَإِنْ كَانَ مَا قَبْلَ «إِلَّا» يَحْتَاجُ إِلَى مَرْفُوعٍ رَفَعْنَا مَا بَعْدَ «إِلَّا») وَقُلْنَا: («مَا قَامَ إِلَّا زَيْدٌ»)، فَ«زَيْدٌ» مَرْفُوعٌ عَلَى الْفَاعِلِيَّةِ بِ«قَامَ»، (وَإِنْ كَانَ مَا قَبْلَ «إِلَّا» يَحْتَاجُ إِلَى مَنْصُوبٍ نَصَبْنَا مَا بَعْدَ «إِلَّا») وَقُلْنَا: («مَا رَأَيْتُ إِلَّا زَيْدًا»)، فَ«زَيْدًا» مَنْصُوبٌ عَلَى الْمَفْعُولِيَّةِ بِ«رَأَيْتُ»، (وَإِنْ كَانَ) مَا قَبْلَ «إِلَّا» (يَحْتَاجُ إِلَى مَخْفُوضٍ خَفَضْنَا مَا بَعْدَ «إِلَّا») وَقُلْنَا: («مَا مَرَرْتُ إِلَّا بِزَيْدٍ»)، فَ«زَيْدٍ» مَخْفُوضٌ بِالْبَاءِ الْمُتَعَلِّقَةِ بِ«مَرَّ». هٰذَا حُكْمُ الْمُسْتَثْنَى بِ «إِلَّا».
-t: **«إِلَّا»dan önceki söz tam değilse,** yani onda müstesnâ minh anılmamışsa, **ve olumlu da değilse,** yani önünde nefy veya nefye benzeyen varsa, **«إِلَّا»dan sonraki, öncekinin gereğine göre i‘râb alır.** Bu istisnaya müferrağ (boşaltılmış) denir; çünkü «إِلَّا»dan önceki âmil, sonrakinde amel etmek üzere boş kalmıştır. **«إِلَّا»dan öncesi merfû‘ istiyorsa sonrasını ref‘ ederiz** ve **«مَا قَامَ إِلَّا زَيْدٌ» (Zeyd’den başkası kalkmadı)** deriz; Zeyd, «قَامَ»nin fâili olarak merfû‘dur. **«إِلَّا»dan öncesi mansûb istiyorsa sonrasını nasb ederiz** ve **«مَا رَأَيْتُ إِلَّا زَيْدًا» (Zeyd’den başkasını görmedim)** deriz; Zeyd, «رَأَيْتُ»nun mef‘ûlü olarak mansûbdur. **«إِلَّا»dan öncesi mecrûr istiyorsa sonrasını cer ederiz** ve **«مَا مَرَرْتُ إِلَّا بِزَيْدٍ» (Zeyd’den başkasına uğramadım)** deriz; Zeyd, «مَرَّ»ye müteallak bâ ile mecrûrdur. «إِلَّا» ile istisna edilenin hükmü budur.
-w: مُفَرَّغًا = boşaltılmış; تَفَرَّغَ = boş kaldı, yöneldi; عَلَى حَسَبِ = göre, uygun olarak
-k: Müferrağda i‘râbı bulmak için nefy ve «إِلَّا» kaldırılır: «قَامَ زَيْدٌ», «رَأَيْتُ زَيْدًا», «مَرَرْتُ بِزَيْدٍ». Kalan sözdeki i‘râb ne ise odur.[^1]
-kd: Müferrağ istisna olumlu sözde olmaz; «ضَرَبْتُ إِلَّا زَيْدًا» denmez.[^2]
-or: 3:144 | وما محمد الا رسول | «مُحَمَّدٌ» mübteda, «رَسُولٌ» haberdir; «إِلَّا» i‘râba tesir etmemiştir.
-ky: عق 2/218 | «إِلَّا» yokmuş gibi i‘râb
-ky: عق 2/219 | olumlu sözde olmaması
-bs: Gayr ve sivâ
-p: (وَأَمَّا الْمُسْتَثْنَى بِ«غَيْرٍ» وَ«سِوًى») بِلُغَاتِهَا (فَهُوَ مَجْرُورٌ دَائِمًا) بِالْإِضَافَةِ، (وَيُحْكَمُ لِ«غَيْرٍ» وَ«سِوًى» بِمَا حُكِمَ بِهِ لِلِاسْمِ الْوَاقِعِ بَعْدَ «إِلَّا»: مِنْ وُجُوبِ النَّصْبِ مَعَ التَّمَامِ وَالْإِيجَابِ)، نَحْوُ «قَامَ الْقَوْمُ غَيْرَ زَيْدٍ» وَ«سِوَى زَيْدٍ»، بِنَصْبِ «غَيْرَ» لَفْظًا وَ«سِوَى» تَقْدِيرًا، (وَمِنْ جَوَازِ الْوَجْهَيْنِ)، وَهُمَا النَّصْبُ وَالْإِتْبَاعُ، (مَعَ النَّفْيِ وَالتَّمَامِ)، نَحْوُ «مَا قَامَ الْقَوْمُ غَيْرُ زَيْدٍ» وَ«سِوَى زَيْدٍ»، بِرَفْعِ «غَيْرٍ» وَ«سِوًى» وَنَصْبِهِمَا، (وَمِنَ الْإِجْرَاءِ عَلَى حَسَبِ الْعَوَامِلِ مَعَ النَّفْيِ وَعَدَمِ التَّمَامِ)، نَحْوُ «مَا قَامَ غَيْرُ زَيْدٍ» وَ«سِوَى زَيْدٍ»، بِرَفْعِ «غَيْرٍ» وَ«سِوًى» عَلَى الْفَاعِلِيَّةِ، وَ«مَا رَأَيْتُ غَيْرَ زَيْدٍ» وَ«سِوَى زَيْدٍ»، بِنَصْبِ «غَيْرٍ» وَ«سِوًى» عَلَى الْمَفْعُولِيَّةِ، وَ«مَا مَرَرْتُ بِغَيْرِ زَيْدٍ» وَ«سِوَى زَيْدٍ»، بِجَرِّ «غَيْرٍ» وَ «سِوًى» بِالْبَاءِ.
-t: **«غَيْرٌ» ve** bütün okunuşlarıyla **«سِوًى» ile istisna edilen,** izâfetle **her zaman mecrûrdur. «إِلَّا»dan sonra gelen isme verilen hüküm, «غَيْرٌ» ve «سِوًى»nın kendisine verilir. Tam ve olumlu sözde nasb vâciptir:** «قَامَ الْقَوْمُ غَيْرَ زَيْدٍ» ve «سِوَى زَيْدٍ» gibi; «غَيْرَ» lafzen, «سِوَى» takdiren mansûbdur. **Tam ve olumsuz sözde iki vecih,** yani nasb ve uyma **câizdir:** «مَا قَامَ الْقَوْمُ غَيْرُ زَيْدٍ» ve «سِوَى زَيْدٍ» gibi; «غَيْرٌ» ve «سِوًى» hem ref‘ hem nasb edilir. **Tam olmayan olumsuz sözde ise âmillerin gereğine göre i‘râb verilir:** «مَا قَامَ غَيْرُ زَيْدٍ» ve «سِوَى زَيْدٍ»de fâil olarak merfû‘, «مَا رَأَيْتُ غَيْرَ زَيْدٍ» ve «سِوَى زَيْدٍ»de mef‘ûl olarak mansûb, «مَا مَرَرْتُ بِغَيْرِ زَيْدٍ» ve «سِوَى زَيْدٍ»de bâ ile mecrûrdur.
-w: دَائِمًا = her zaman; الْإِجْرَاءِ = yürütmek, uygulamak; لَفْظًا = görünen harekeyle; تَقْدِيرًا = görünmeyen, takdir edilen harekeyle
-k: «إِلَّا» harf olduğu için i‘râb almaz ve i‘râb sonrasında görünür. «غَيْرٌ» isim olduğu için i‘râbı kendisi alır, sonrasını izâfetle cer eder.[^1]
-kd: «سِوًى» hakkında iki görüş vardır. Sîbeveyhi’ye ve çoğunluğa göre yalnız zarf olarak mansûb gelir; şiir zarureti dışında bundan çıkmaz. İbn Mâlik onu «غَيْرٌ» gibi sayar; metin de böyledir.[^2] [^3]
-or: 11:101 | وما زادوهم غير تتبيب | «غَيْرَ» ikinci mef‘ûl olarak mansûb, «تَتْبِيبٍ» muzâfun ileyhtir; söz tam değildir.
-ky: عق 2/225 | «غَيْرٌ»in i‘râbı
-ky: عق 2/226 | «سِوًى» hakkındaki görüşler
-ky: عق 2/230 | çoğunluğun görüşü
-bs: Leyse ve lâ yekûnü
-p: (وَأَمَّا الْمُسْتَثْنَى بِ«لَيْسَ» وَ«لَا يَكُونُ» فَهُوَ وَاجِبُ النَّصْبِ)؛ لِأَنَّهُ خَبَرُهُمَا، وَاسْمُهُمَا ضَمِيرٌ مُسْتَتِرٌ فِيهِمَا عَائِدٌ عَلَى اسْمِ الْفَاعِلِ الْمَفْهُومِ مِنَ الْفِعْلِ السَّابِقِ عِنْدَ سِيبَوَيْهِ، أَوْ عَلَى الْبَعْضِ الْمَدْلُولِ عَلَيْهِ بِكُلِّهِ السَّابِقِ عِنْدَ جُمْهُورِ الْبَصْرِيِّينَ، أَوْ عَلَى الْمَصْدَرِ الْمَدْلُولِ عَلَيْهِ بِالْفِعْلِ تَضَمُّنًا عِنْدَ الْكُوفِيِّينَ، (نَحْوُ «قَامُوا لَيْسَ زَيْدًا» وَ«لَا يَكُونُ زَيْدًا»)، وَالتَّقْدِيرُ: لَيْسَ هُوَ وَلَا يَكُونُ هُوَ، أَيِ الْقَائِمُ أَوْ بَعْضُهُمْ زَيْدًا، أَوْ قِيَامُهُمْ قِيَامَ زَيْدٍ، فَحُذِفَ الْمُضَافُ وَأُقِيمَ الْمُضَافُ إِلَيْهِ مُقَامَهُ.
-t: **«لَيْسَ» ve «لَا يَكُونُ» ile istisna edilenin nasbı vâciptir;** çünkü o ikisinin haberidir. İsimleri ise içlerinde gizli bir zamirdir. Bu zamir Sîbeveyhi’ye göre önceki fiilden anlaşılan ism-i fâile döner; Basralıların çoğunluğuna göre önceki “bütün”ün gösterdiği “bir kısım”a döner; Kûfelilere göre fiilin içinde taşıdığı masdara döner: **«قَامُوا لَيْسَ زَيْدًا» ve «لَا يَكُونُ زَيْدًا» (Zeyd dışında kalktılar) gibi.** Takdiri «لَيْسَ هُوَ» ve «لَا يَكُونُ هُوَ»dir; yani “kalkan”, yahut “onların bir kısmı” Zeyd değildir, yahut “kalkmaları” Zeyd’in kalkması değildir. Son takdirde muzâf hazfedilmiş, muzâfun ileyh onun yerine konmuştur.
-w: عَائِدٌ عَلَى = ona dönen; الْمَدْلُولِ عَلَيْهِ = kendisine delâlet edilen; تَضَمُّنًا = içinde taşıma yoluyla
-k: Bu iki fiil, «كَانَ» bâbındaki amellerini burada da yapar: isimleri merfû‘, haberleri mansûbdur. İbn Akīl meşhur olarak zamirin “bir kısım”a dönmesini anar: «لَيْسَ بَعْضُهُمْ زَيْدًا».[^1] [^2]
-kd: «يَكُونُ» istisnada yalnız «لَا» ile kullanılır; «لَمْ يَكُنْ» gibi başka nefy edatlarıyla istisna yapılmaz.[^1]
-ky: عق 2/233 | takdir ve «لَا» şartı
-ky: عق 2/232 | haber olarak nasb
-bs: Halâ, adâ ve hâşâ
-p: (وَأَمَّا الْمُسْتَثْنَى بِ«خَلَا» وَ«عَدَا» وَ«حَاشَا» فَيَجُوزُ نَصْبُهُ عَلَى الْمَفْعُولِيَّةِ)، وَفَاعِلُهَا ضَمِيرٌ مُسْتَتِرٌ فِيهَا وُجُوبًا، وَفِي مُفَسِّرِهِ الْخِلَافُ السَّابِقُ، (إِنْ قَدَّرْتَهَا أَفْعَالًا، وَجَرُّهُ إِنْ قَدَّرْتَهَا حُرُوفًا) جَارَّةً لِلْمُسْتَثْنَى، (نَحْوُ «قَامَ الْقَوْمُ خَلَا زَيْدًا» وَ«زَيْدٍ»، وَ«عَدَا زَيْدًا» وَ«زَيْدٍ»، وَ«حَاشَا زَيْدًا» وَ«زَيْدٍ») بِنَصْبِ «زَيْدٍ» وَجَرِّهِ، (مَا لَمْ تَتَقَدَّمْ «مَا» الْمَصْدَرِيَّةُ عَلَى «خَلَا» وَ«عَدَا»، فَإِنْ تَقَدَّمَتْ عَلَيْهِمَا وَجَبَ النَّصْبُ) لِتَعَيُّنِ الْفِعْلِيَّةِ حِينَئِذٍ؛ لِأَنَّ «مَا» الْمَصْدَرِيَّةَ مُخْتَصَّةٌ بِالْأَفْعَالِ، (مَا لَمْ يُحْكَمْ بِزِيَادَتِهَا)، فَإِنَّهُ يَجُوزُ الْجَرُّ عَلَى تَقْدِيرِ الْحَرْفِيَّةِ.
-t: **«خَلَا», «عَدَا» ve «حَاشَا» ile istisna edilenin, onları fiil sayarsan mef‘ûl olarak nasbı câizdir;** fâilleri içlerinde vâcip olarak gizli bir zamirdir ve onun neye döndüğünde geçen ihtilaf vardır. **Onları** müstesnâyı cer eden **harf sayarsan cerri câizdir: «قَامَ الْقَوْمُ خَلَا زَيْدًا» ve «زَيْدٍ», «عَدَا زَيْدًا» ve «زَيْدٍ», «حَاشَا زَيْدًا» ve «زَيْدٍ» gibi;** Zeyd hem nasb hem cer edilir. **Bu, «خَلَا» ve «عَدَا»nın önüne masdariyye «مَا»sı gelmedikçe böyledir. Gelirse nasb vâcip olur;** çünkü o zaman fiil oldukları kesinleşir, zira masdariyye «مَا»sı fiillere mahsustur. **Zâide (fazladan) sayılmazsa hüküm budur;** zâide sayılırsa, harf oldukları takdir edilerek cer câizdir.
-w: تَعَيُّنِ = kesinleşmek; الْمَصْدَرِيَّةُ = sonrasını masdara çeviren; زِيَادَتِهَا = zâide sayılması
-k: «قَامَ الْقَوْمُ خَلَا زَيْدًا» sözünün takdiri “onların bir kısmı Zeyd’i geçti”dir; Zeyd bu yüzden mef‘ûldür.[^1] Masdariyye «مَا»sından sonra cerri Kisâî câiz görmüştür.[^2]
-kd: «حَاشَا»nın meşhur olan kullanımı harf-i cer olmaktır; Ahfeş, Müberred ve başkaları onu «خَلَا» gibi hem fiil hem harf sayar. Önüne «مَا» gelmesi azdır.[^3] [^4]
-tb: Edatlar ve müstesnânın i‘râbı
-| Edat | Cinsi | Müstesnâ |
-| إِلَّا | Harf | Söze göre değişir |
-| غَيْرٌ، سِوًى | İsim | Her zaman mecrûr |
-| لَيْسَ، لَا يَكُونُ | Fiil | Her zaman mansûb |
-| خَلَا، عَدَا، حَاشَا | Fiil veya harf | Mansûb veya mecrûr |
-| مَا خَلَا، مَا عَدَا | Fiil | Mansûb |
-ky: عق 2/233 | takdir
-ky: عق 2/237 | «مَا»dan sonra nasb ve cer
-ky: عق 2/238 | «حَاشَا»
-ky: عق 2/239 | «مَا حَاشَا»
-oz: Müstesnâ, müstesnâ minhten önce gelirse mansûb olur.
-oz: Müferrağ istisnada «إِلَّا» yokmuş gibi i‘râb verilir.
-oz: «غَيْرٌ» ve «سِوًى» müstesnâyı cer eder; «إِلَّا»dan sonraki ismin hükmünü kendileri alır.
-oz: «لَيْسَ» ve «لَا يَكُونُ»den sonra nasb vâciptir; «خَلَا», «عَدَا», «حَاشَا»dan sonra nasb ve cer câizdir.
-al: «مَا نَجَحَ إِلَّا الْمُجْتَهِدُونَ» cümlesinde son kelimeyi i‘râb ediniz. | Müferrağ istisnadır; «نَجَحَ»nin fâilidir, vâv ile merfû‘dur.
-al: «حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا» cümlesini «غَيْرٌ» ile söyleyiniz. | «حَضَرَ الطُّلَّابُ غَيْرَ خَالِدٍ»; «غَيْرَ» mansûb, «خَالِدٍ» mecrûrdur.
-al: «قَامَ الْقَوْمُ مَا عَدَا زَيْد» sözünde Zeyd’in harekesi nedir? | Fetha: «زَيْدًا»; «مَا» masdariyye olunca «عَدَا» fiildir.
-s: «مَا قَامَ إِلَّا ___ الْقَوْمُ» boşluğuna metne göre hangisi gelir? | زَيْدًا | زَيْدٌ | زَيْدٍ | زَيْدْ || Müstesnâ önce gelmiştir.
-s: «مَا سَلَّمْتُ إِلَّا ___» boşluğuna hangisi gelir? | عَلَى زَيْدٍ | زَيْدٌ | زَيْدًا | زَيْدٍ || Âmil harf-i cerle mecrûr ister.
-s: «قَامُوا لَيْسَ زَيْدًا» sözünde «زَيْدًا» nedir? | «لَيْسَ»nin haberi | Fâil | Hâl | Muzâfun ileyh || İsmi gizli zamirdir.
-s: «مَا جَاءَ الْقَوْمُ غَيْر زَيْدٍ» sözünde «غَيْر» nasıl okunur? | Ref‘ veya nasb ile | Yalnız ref‘ ile | Yalnız cer ile | Yalnız nasb ile || Söz tam ve olumsuzdur.
+## مَا يَجْزِمُ فِعْلًا وَاحِدًا | Tek fiili cezm edenler
+g: Nâsiblerden sonra câzimler anlatılır. Bir kısmı tek bir muzâriyi, bir kısmı iki fiili birden cezm eder.
+bs: Altı harf
+p: (وَجَوَازِمُ الْمُضَارِعِ قِسْمَانِ: مَا يَجْزِمُ فِعْلًا وَاحِدًا)، وَمَا يَجْزِمُ فِعْلَيْنِ. فَالَّذِي يَجْزِمُ فِعْلًا وَاحِدًا: («لَمْ») نَحْوُ ﴿لَمْ يَلِدْ وَلَمْ يُولَدْ﴾، (وَ«لَمَّا») بِتَشْدِيدِ الْمِيمِ أُخْتُهَا فِي الْجَزْمِ نَحْوُ ﴿وَلَمَّا يَأْتِكُمْ﴾، بِخِلَافِ «لَمَّا» الْحِينِيَّةِ نَحْوُ ﴿فَلَمَّا قَضَيْنَا﴾، وَ«لَمَّا» الْإِيجَابِيَّةِ نَحْوُ «أَقْسَمْتُ عَلَيْكَ لَمَّا فَعَلْتَ»، أَيْ إِلَّا فَعَلْتَ، فَإِنَّهُمَا يَدْخُلَانِ عَلَى الْمَاضِي، (وَلَامُ الْأَمْرِ) نَحْوُ ﴿لِيُنْفِقْ﴾، (وَلَامُ الدُّعَاءِ) نَحْوُ ﴿لِيَقْضِ عَلَيْنَا﴾، (وَ«لَا» فِي النَّهْيِ) نَحْوُ ﴿لَا تَخَفْ﴾، (وَ«لَا» فِي الدُّعَاءِ) نَحْوُ ﴿لَا تُؤَاخِذْنَا﴾.
+t: **Muzâriyi cezm edenler iki kısımdır: tek fiili cezm edenler** ve iki fiili cezm edenler. Tek fiili cezm edenler şunlardır: **«لَمْ»:** ﴿لَمْ يَلِدْ وَلَمْ يُولَدْ﴾ (doğurmamış ve doğurulmamıştır) gibi. Mîmin şeddesiyle **«لَمَّا»;** cezmde onun kardeşidir: ﴿وَلَمَّا يَأْتِكُمْ﴾ (henüz size gelmeden) gibi. Zaman bildiren «لَمَّا» böyle değildir: ﴿فَلَمَّا قَضَيْنَا﴾ (hükmettiğimiz zaman) gibi. Îcâb için olan «لَمَّا» da böyle değildir: «أَقْسَمْتُ عَلَيْكَ لَمَّا فَعَلْتَ», yani “sana yemin verdim, mutlaka yapacaksın” gibi; çünkü bu ikisi mazinin başına gelir. **Emir lâmı:** ﴿لِيُنْفِقْ﴾ (harcasın) gibi. **Dua lâmı:** ﴿لِيَقْضِ عَلَيْنَا﴾ (hükmünü versin) gibi. **Nehy için olan «لَا»:** ﴿لَا تَخَفْ﴾ (korkma) gibi. **Dua için olan «لَا»:** ﴿لَا تُؤَاخِذْنَا﴾ (bizi sorumlu tutma) gibi.
+w: جَوَازِمُ = cezm edenler; الْحِينِيَّةِ = “-dığı zaman” mânâsında zaman bildiren; الْإِيجَابِيَّةِ = «إِلَّا» mânâsında olan; لَا تُؤَاخِذْنَا = bizi sorumlu tutma
+k: Tek fiili cezm edenlerin hepsi harftir. İki fiili cezm edenlerin ise «إِنْ» ve «إِذْ مَا» dışında hepsi isimdir.[^1]
+kd: «لَمَّا»nın üç çeşidi, sonrasına bakılarak ayrılır: ardından muzâri gelirse câzimdir, mazi gelirse “-dığı zaman” yahut «إِلَّا» mânâsındadır.[^2]
+or: 112:3 | لم يلد ولم يولد | İki fiil de sükûn ile meczûmdur; «يُولَدْ» meçhuldür.
+or: 2:214 | ولما ياتكم مثل | «يَأْتِ» yâ’nın hazfiyle meczûmdur; «كُمْ» mef‘ûldür.
+or: 34:14 | فلما قضينا عليه الموت | «لَمَّا»dan sonra mazi geldiği için câzim değildir.
+ky: عق 4/31 | harf ve isim olanlar
+ky: قط 42 | «لَمَّا»nın üç çeşidi
+bs: Mânâları
+p: وَأَمَّا مَعَانِيهَا (فَ«لَمْ» لِنَفْيِ الْفِعْلِ فِي الْمَاضِي مُطْلَقًا، وَ«لَمَّا» لِنَفْيِ الْفِعْلِ فِي الْمَاضِي مُتَّصِلًا بِالْحَالِ، نَحْوُ ﴿لَمَّا يَذُوقُوا عَذَابِ﴾)، أَيْ إِلَى الْآنَ مَا ذَاقُوهُ، (وَقَدْ تَلْحَقُ «لَمْ» وَ«لَمَّا» هَمْزَةُ الِاسْتِفْهَامِ) فَيَتَقَرَّرُ الْكَلَامُ مَعَهُمَا، (نَحْوُ ﴿أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ﴾ وَ«أَلَمَّا يَقُمْ زَيْدٌ»، وَلَامُ الْأَمْرِ وَالدُّعَاءِ لِطَلَبِ الْفِعْلِ، وَ«لَا» فِي النَّهْيِ وَالدُّعَاءِ لِطَلَبِ التَّرْكِ)، فَمِنَ الْأَعْلَى إِلَى الْأَدْنَى أَمْرٌ وَنَهْيٌ، وَمِنَ الْأَدْنَى إِلَى الْأَعْلَى دُعَاءٌ.
+t: Mânâlarına gelince: **«لَمْ» fiili geçmişte mutlak olarak nefyeder. «لَمَّا» fiili geçmişte, şimdiki zamana kadar uzanarak nefyeder: ﴿لَمَّا يَذُوقُوا عَذَابِ﴾ (Azabımı henüz tatmadılar) gibi;** yani şu âna kadar onu tatmadılar. **«لَمْ» ve «لَمَّا»nın başına bazen istifhâm hemzesi gelir;** o zaman söz bu ikisiyle birlikte ikrar bildirir: **﴿أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ﴾ (Senin göğsünü açmadık mı?) ve «أَلَمَّا يَقُمْ زَيْدٌ» (Zeyd hâlâ kalkmadı mı?) gibi. Emir ve dua lâmı fiilin yapılmasını istemek, nehy ve dua için olan «لَا» bırakılmasını istemek içindir.** Yukarıdan aşağıya olursa emir ve nehy, aşağıdan yukarıya olursa duadır.
+w: مُطْلَقًا = kayıtsız; مُتَّصِلًا بِالْحَالِ = şimdiye kadar süren; يَتَقَرَّرُ = ikrar edilir, sabit olur; طَلَبِ التَّرْكِ = bırakılmasını istemek
+k: “Mutlak” sözü, nefyin bitmiş de sürmüş de olabileceğini anlatır. ﴿لَمْ يَكُنْ شَيْئًا مَذْكُورًا﴾ âyetindeki yokluk sonradan bitmiştir, ﴿لَمْ يَلِدْ﴾deki ise süreklidir. «لَمَّا»da nefy hâlâ sürer; bunun için «لَمْ يَقُمْ ثُمَّ قَامَ» denir, «لَمَّا يَقُمْ ثُمَّ قَامَ» denmez.[^1] [^2]
+mh: Emir ile dua aynı harflerle söylenir; aralarındaki fark lafızda değil, isteyen ile istenenin mertebesindedir.
+kd: «لَمَّا» çoğunlukla nefyedilen şeyin beklendiğini de bildirir: “henüz tatmadılar”, yani tadacaklar. «لَمَّا»dan sonra fiil hazfedilebilir: «قَارَبْتُهَا وَلَمَّا» (Ona yaklaştım, henüz girmedim).[^1]
+or: 94:1 | الم نشرح لك صدرك | Hemze ikrar içindir; «نَشْرَحْ» sükûn ile meczûmdur.
+or: 38:8 | بل لما يذوقوا عذاب | «يَذُوقُوا» nûnun hazfiyle meczûmdur; «عَذَابِ»nin sonundaki kesre hazfedilen mütekellim yâsını gösterir.
+tb: «لَمْ» ile «لَمَّا»
+| | لَمْ | لَمَّا |
+| Ortak | Nefy, cezm, mazi mânâsına çevirme | Aynı |
+| Nefyin sonu | Bitmiş veya süren | Şimdiye kadar süren |
+| Beklenti | Bildirmez | Çoğunlukla bildirir |
+| Şart edatından sonra | إِنْ لَمْ تَقُمْ | Gelmez |
+ky: قط 84 | «لَمْ» ile «لَمَّا»nın farkları
+ky: قط 83 | nefyin sürüp bitmesi
+oz: Tek fiili «لَمْ», «لَمَّا», emir ve dua lâmı, nehy ve dua «لَا»sı cezm eder.
+oz: «لَمْ» geçmişte mutlak, «لَمَّا» şimdiye kadar süren nefy bildirir.
+oz: Maziden önce gelen «لَمَّا» câzim değildir.
+oz: Lâm yapılmasını, «لَا» yapılmamasını ister.
+al: «لَمَّا يَصِلِ الْقِطَارُ» sözünün «لَمْ يَصِلِ الْقِطَارُ»dan farkını söyleyiniz. | Birincide tren henüz gelmemiştir ve gelmesi beklenir; ikincide yalnız gelmediği söylenir.
+al: «لِيَكْتُبْ كُلُّ طَالِبٍ اسْمَهُ» cümlesinde fiili i‘râb ediniz. | Lâm emir içindir; «يَكْتُبْ» sükûn ile meczûm muzâridir, fâili «كُلُّ»dür.
+al: «لَمَّا حَضَرَ الْمُعَلِّمُ سَكَتْنَا» cümlesindeki «لَمَّا» hangi çeşittir? | Zaman bildiren «لَمَّا»dır; mazinin başında olduğu için cezm etmez.
+s: ﴿لَا تُؤَاخِذْنَا﴾ sözünde «لَا» niçin nehy değil dua sayılır? | Kuldan Rabbine olduğu için | Fiil mazi olduğu için | Cezm etmediği için | Haber olduğu için || Aşağıdan yukarıya istek duadır.
+s: «لَمَّا يَقُمْ ثُمَّ قَامَ» niçin denmez? | «لَمَّا»nın nefyi şimdiye kadar sürdüğü için | «ثُمَّ» atıf harfi olduğu için | Fiil lâzım olduğu için | «لَمَّا» isim olduğu için || Söz kendisiyle çelişir.
+s: Hangisi tek fiili cezm eder? | لَمْ | إِنْ | مَنْ | مَتَى || Ötekiler iki fiili cezm eder.
+s: ﴿أَلَمْ نَشْرَحْ﴾ âyetinde hemze ne bildirir? | İkrar | Bilgi isteme | Emir | Nehy || “Elbette açtık” demektir.
+
+## مَا يَجْزِمُ فِعْلَيْنِ وَأَقْسَامُهُ | İki fiili cezm edenler ve kısımları
+g: Şart sözünde iki iş vardır; biri öbürüne bağlanır. Bunu kuran edatlar iki muzâriyi birden cezm eder.
+bs: Harf ve isim olanlar
+p: (وَالَّذِي يَجْزِمُ فِعْلَيْنِ حَرْفٌ وَاسْمٌ، فَالْحَرْفُ: «إِنْ») بِكَسْرِ الْهَمْزَةِ وَسُكُونِ النُّونِ (بِاتِّفَاقِ النُّحَاةِ، وَ«إِذْ مَا» عَلَى الْأَصَحِّ)، وَقِيلَ: هِيَ اسْمٌ، (وَهُمَا مَوْضُوعَانِ لِمُجَرَّدِ الدَّلَالَةِ عَلَى تَعْلِيقِ الْجَوَابِ عَلَى الشَّرْطِ، وَالِاسْمُ) نَوْعَانِ: (ظَرْفٌ وَغَيْرُ ظَرْفٍ، فَغَيْرُ الظَّرْفِ: «مَنْ») بِفَتْحِ الْمِيمِ (وَ«مَا» وَ«مَهْمَا» وَ«أَيٌّ» وَ«كَيْفَمَا»، وَالظَّرْفُ زَمَانِيٌّ وَمَكَانِيٌّ، فَالزَّمَانِيُّ: «مَتَى» وَ«أَيَّانَ»، وَالْمَكَانِيُّ: «أَيْنَ» وَ «أَنَّى» وَ «حَيْثُمَا»).
+t: **İki fiili cezm eden, harf ve isimdir. Harf, nahivcilerin ittifakıyla** hemzenin kesresi ve nûnun sükûnu ile **«إِنْ», en sahih görüşe göre de «إِذْ مَا»dır;** bunun isim olduğu da söylenmiştir. **İkisi, yalnız cevabın şarta bağlandığını göstermek için konulmuştur. İsim** iki çeşittir: **zarf ve zarf olmayan. Zarf olmayanlar** mîmin fethasıyla **«مَنْ», «مَا», «مَهْمَا», «أَيٌّ» ve «كَيْفَمَا»dır. Zarf, zaman ve mekân zarfıdır. Zaman zarfları «مَتَى» ve «أَيَّانَ», mekân zarfları «أَيْنَ», «أَنَّى» ve «حَيْثُمَا»dır.**
+w: تَعْلِيقِ = bağlamak; الشَّرْطِ = şart; الْجَوَابِ = şartın karşılığı; مَوْضُوعَانِ = konulmuş iki kelime
+k: Şart ismi, birçok «إِنْ» cümlesinin yerini tutar. «مَنْ تَضْرِبْ أَضْرِبْ» sözü olmasaydı «إِنْ تَضْرِبْ زَيْدًا أَضْرِبْ زَيْدًا، وَإِنْ تَضْرِبْ عَمْرًا…» diye saymak gerekirdi. «مَنْ» hepsini içine alır ve «إِنْ»in mânâsını taşıdığı için mebnîdir.[^1]
+kd: İbn Hişâm iki fiili cezm eden on bir edat sayar ve «كَيْفَمَا»yı anmaz.[^2] «كَيْفَ» ile cezm, Basralılardan Kutrub dışındakilere göre câiz değildir; bazıları mutlak olarak câiz görmüştür.[^3]
+ky: عط 676 | şart isminin faydası
+ky: قط 85 | on bir edat
+ky: مغ 270 | «كَيْفَ» ile cezm
+bs: Altı kısım
+p: (وَهِيَ تَنْقَسِمُ سِتَّةَ أَقْسَامٍ): أَحَدُهَا: (مَا وُضِعَ لِلدَّلَالَةِ عَلَى مُجَرَّدِ تَعْلِيقِ الْجَوَابِ عَلَى الشَّرْطِ، وَهُوَ «إِنْ» وَ«إِذْ مَا»، وَالثَّانِي: مَا وُضِعَ لِلدَّلَالَةِ عَلَى مُجَرَّدِ مَنْ يَعْقِلُ ثُمَّ ضُمِّنَ مَعْنَى الشَّرْطِ، وَهُوَ «مَنْ»، وَالثَّالِثُ: مَا وُضِعَ لِلدَّلَالَةِ عَلَى مَا لَا يَعْقِلُ ثُمَّ ضُمِّنَ مَعْنَى الشَّرْطِ، وَهُوَ «مَا» وَ«مَهْمَا»)، وَالرَّابِعُ: (مَا وُضِعَ لِلدَّلَالَةِ عَلَى الزَّمَانِ ثُمَّ ضُمِّنَ مَعْنَى الشَّرْطِ، وَهُوَ «مَتَى» وَ«أَيَّانَ»)، وَالْخَامِسُ: (مَا وُضِعَ لِلدَّلَالَةِ عَلَى الْمَكَانِ ثُمَّ ضُمِّنَ مَعْنَى الشَّرْطِ، وَهُوَ «أَيْنَ» وَ«أَنَّى» وَ«حَيْثُمَا»)، وَالسَّادِسُ: (مَا هُوَ مُتَرَدِّدٌ بَيْنَ الْأَقْسَامِ الْأَرْبَعَةِ، وَهُوَ «أَيٌّ»، فَإِنَّهَا بِحَسَبِ مَا تُضَافُ إِلَيْهِ)، فَهِيَ فِي قَوْلِكَ «أَيُّهُمْ يَقُمْ أَقُمْ مَعَهُ» مِنْ بَابِ «مَنْ»، وَفِي قَوْلِكَ «أَيَّ الدَّوَابِّ تَرْكَبْ أَرْكَبْ» مِنْ بَابِ «مَا»، وَفِي قَوْلِكَ «أَيَّ يَوْمٍ تَصُمْ أَصُمْ» مِنْ بَابِ «مَتَى»، وَفِي قَوْلِكَ «أَيَّ مَكَانٍ تَجْلِسْ أَجْلِسْ» مِنْ بَابِ «أَيْنَ».
+t: **Bunlar altı kısma ayrılır.** Birincisi **yalnız cevabın şarta bağlandığını göstermek için konulan; bu «إِنْ» ve «إِذْ مَا»dır. İkincisi yalnız akıl sahibini göstermek için konulup sonra kendisine şart mânâsı yüklenen; bu «مَنْ»dir. Üçüncüsü akıl sahibi olmayanı göstermek için konulup sonra kendisine şart mânâsı yüklenen; bu «مَا» ve «مَهْمَا»dır.** Dördüncüsü **zamanı göstermek için konulup sonra kendisine şart mânâsı yüklenen; bu «مَتَى» ve «أَيَّانَ»dir.** Beşincisi **mekânı göstermek için konulup sonra kendisine şart mânâsı yüklenen; bu «أَيْنَ», «أَنَّى» ve «حَيْثُمَا»dır.** Altıncısı **dört kısım arasında gidip gelen; bu «أَيٌّ»dür, çünkü o, muzâf olduğu kelimeye göredir.** «أَيُّهُمْ يَقُمْ أَقُمْ مَعَهُ» (Hangisi kalkarsa onunla kalkarım) sözünde «مَنْ», «أَيَّ الدَّوَابِّ تَرْكَبْ أَرْكَبْ» (Hangi hayvana binersen ona binerim) sözünde «مَا», «أَيَّ يَوْمٍ تَصُمْ أَصُمْ» (Hangi gün oruç tutarsan ben de tutarım) sözünde «مَتَى», «أَيَّ مَكَانٍ تَجْلِسْ أَجْلِسْ» (Hangi yerde oturursan orada otururum) sözünde «أَيْنَ» bâbındandır.
+w: ضُمِّنَ مَعْنَى الشَّرْطِ = şart mânâsı yüklendi; مُتَرَدِّدٌ = gidip gelen; الدَّوَابِّ = binek hayvanları; بِحَسَبِ = göre
+k: Kısımlar, şart mânâsı bir yana bırakılınca kelimenin ne gösterdiğine göre ayrılmıştır. “Şart mânâsı yüklenmek”, kelimenin asıl mânâsını koruyarak «إِنْ»in işini de görmesidir: «مَتَى» hem “ne zaman” hem “eğer” demektir.[^1]
+mh: Nüshalarda «أَيٌّ»ün “beş kısım arasında” ve “dört kısım arasında” gidip geldiği yazılıdır. Verilen dört misal ikinci okuyuşa uyar; metin buna göre alınmıştır.
+kd: «أَيٌّ» bu edatlar içinde mu‘reb olandır. Muzâf olduğu kelime zaman ise zaman zarfı, mekân ise mekân zarfı, şahıs ise yerine göre mübteda veya mef‘ûl olur.[^2]
+tb: İki fiili cezm edenler
+| Gösterdiği | Edat |
+| Yalnız şart | إِنْ، إِذْ مَا |
+| Akıl sahibi | مَنْ |
+| Akıl sahibi olmayan | مَا، مَهْمَا |
+| Zaman | مَتَى، أَيَّانَ |
+| Mekân | أَيْنَ، أَنَّى، حَيْثُمَا |
+| Muzâf olduğu şey | أَيٌّ |
+| Durum | كَيْفَمَا |
+ky: عط 676 | şart mânâsının yüklenmesi
+ky: مغ 607 | şart isimlerinin i‘râbı
+oz: İki fiili cezm edenlerden «إِنْ» ve «إِذْ مَا» harf, ötekiler isimdir.
+oz: Şart isimleri kendi mânâlarının yanında «إِنْ»in mânâsını da taşır.
+oz: «أَيٌّ», muzâf olduğu kelimenin mânâsını alır.
+al: «مَنْ» ile «مَا» arasındaki farkı birer cümleyle gösteriniz. | «مَنْ يَجْتَهِدْ يَنْجَحْ» akıl sahibi, «مَا تَزْرَعْ تَحْصُدْ» akıl sahibi olmayan içindir.
+al: «أَيَّ سَاعَةٍ تَأْتِ أَجِدْكَ» sözünde «أَيَّ» hangi bâbdandır, i‘râbı nedir? | «مَتَى» bâbındandır; zaman zarfı olarak fetha ile mansûbdur.
+al: «مَنْ» niçin mebnî, «أَيٌّ» niçin mu‘rebdir? | «مَنْ» harf olan «إِنْ»in mânâsını taşıdığı için mebnîdir; «أَيٌّ» isimlere mahsus olan izâfetle geldiği için mu‘reb kalmıştır.
+s: İttifakla harf olan câzim hangisidir? | إِنْ | إِذْ مَا | مَهْمَا | مَنْ || «إِذْ مَا»da ihtilaf vardır.
+s: Mekân için olan hangisidir? | أَنَّى | مَتَى | أَيَّانَ | مَهْمَا || «أَيْنَ» ve «حَيْثُمَا» da böyledir.
+s: «أَيَّ مَكَانٍ تَجْلِسْ» sözünde «أَيَّ» hangi edat gibidir? | أَيْنَ | مَنْ | مَا | مَتَى || Mekâna muzâftır.
+s: Akıl sahibi olmayanlar için hangileri konulmuştur? | مَا، مَهْمَا | مَنْ، أَيٌّ | إِنْ، إِذْ مَا | أَيْنَ، أَنَّى || Metin üçüncü kısımda sayar.
+
+## أَمْثِلَةُ الْجَوَازِمِ: مِنْ لَمْ إِلَى إِذْ مَا | Câzimlerin misalleri: «لَمْ»den «إِذْ مَا»ya
+g: Metin her câzim için bir misal verir ve i‘râbını yapar. Bu ünitede harf olan câzimlerin misalleri vardır.
+bs: Lem, lemmâ, emir lâmı ve dua lâmı
+p: أَمْثِلَةُ ذٰلِكَ: مِثَالُ «لَمْ» نَحْوُ ﴿لَمْ تَكُنْ آمَنَتْ﴾، إِعْرَابُهُ: «لَمْ» حَرْفُ نَفْيٍ وَجَزْمٍ، وَ«تَكُنْ» فِعْلٌ مُضَارِعٌ مَجْزُومٌ بِ«لَمْ»، وَعَلَامَةُ جَزْمِهِ السُّكُونُ. (وَمِثَالُ «لَمَّا» نَحْوُ ﴿لَمَّا يَذُوقُوا عَذَابِ﴾)، إِعْرَابُهُ: «لَمَّا» حَرْفُ نَفْيٍ وَجَزْمٍ، وَ«يَذُوقُوا» فِعْلٌ مُضَارِعٌ مَجْزُومٌ بِ«لَمَّا»، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ؛ لِأَنَّهُ مِنَ الْأَفْعَالِ الْخَمْسَةِ. (وَمِثَالُ لَامِ الْأَمْرِ نَحْوُ ﴿لِيُنْفِقْ ذُو سَعَةٍ﴾)، إِعْرَابُهُ: اللَّامُ لَامُ الْأَمْرِ، وَ«يُنْفِقْ» مَجْزُومٌ بِلَامِ الْأَمْرِ، وَعَلَامَةُ جَزْمِهِ سُكُونُ آخِرِهِ، وَ«ذُو» فَاعِلٌ، وَ«سَعَةٍ» مُضَافٌ إِلَيْهِ. (وَمِثَالُ لَامِ الدُّعَاءِ نَحْوُ ﴿لِيَقْضِ عَلَيْنَا رَبُّكَ﴾)، فَ«يَقْضِ» مَجْزُومٌ بِلَامِ الدُّعَاءِ، وَعَلَامَةُ جَزْمِهِ حَذْفُ الْيَاءِ؛ لِأَنَّهُ مِنَ الْأَفْعَالِ الْمُعْتَلَّةِ، وَ«عَلَيْنَا» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقٌ بِ«يَقْضِ»، وَ«رَبُّكَ» فَاعِلٌ وَمُضَافٌ إِلَيْهِ.
+t: Bunların misalleri: «لَمْ»in misali ﴿لَمْ تَكُنْ آمَنَتْ﴾ (iman etmemişti) gibidir. İ‘râbı: «لَمْ» nefy ve cezm harfidir; «تَكُنْ» «لَمْ» ile meczûm muzâri fiildir, cezm alâmeti sükûndur. **«لَمَّا»nın misali ﴿لَمَّا يَذُوقُوا عَذَابِ﴾ gibidir.** İ‘râbı: «لَمَّا» nefy ve cezm harfidir; «يَذُوقُوا» «لَمَّا» ile meczûm muzâri fiildir; beş fiilden olduğu için cezm alâmeti nûnun hazfidir. **Emir lâmının misali ﴿لِيُنْفِقْ ذُو سَعَةٍ﴾ (Genişlik sahibi harcasın) gibidir.** İ‘râbı: lâm emir lâmıdır; «يُنْفِقْ» emir lâmıyla meczûmdur, cezm alâmeti sonunun sükûnudur; «ذُو» fâil, «سَعَةٍ» muzâfun ileyhtir. **Dua lâmının misali ﴿لِيَقْضِ عَلَيْنَا رَبُّكَ﴾ (Rabbin bizim hakkımızda hükmünü versin) gibidir.** «يَقْضِ» dua lâmıyla meczûmdur; mu‘tel fiillerden olduğu için cezm alâmeti yâ’nın hazfidir; «عَلَيْنَا» «يَقْضِ»ye müteallak câr-mecrûr, «رَبُّكَ» fâil ve muzâfun ileyhtir.
+w: سَعَةٍ = genişlik, varlık; الْأَفْعَالِ الْمُعْتَلَّةِ = sonu illet harfi olan fiiller; مُتَعَلِّقٌ = bağlı
+k: Dört misal, cezmin üç alâmetini gösterir: sonu sahih olan fiilde sükûn, beş fiilde nûnun hazfi, sonu illet harfi olanda o harfin hazfi. «تَكُنْ»in aslı «تَكُونُ»dür; cezm nûnu sükûnlu yapınca iki sâkin karşılaşmış, vâv düşmüştür.[^1]
+kd: Dua lâmının misalini Cehennem’dekiler Mâlik’e söyler: “Rabbin bizi öldürsün.” İstek kuldan Rabbine olduğu için lâm emir değil dua lâmıdır.[^2]
+or: 6:158 | لم تكن امنت | «تَكُنْ»in ismi gizli «هِيَ», haberi «آمَنَتْ» cümlesidir.
+or: 65:7 | لينفق ذو سعة | «ذُو» beş isimden olduğu için vâv ile merfû‘ fâildir.
+or: 43:77 | ليقض علينا ربك | «يَقْضِ» yâ’nın hazfiyle meczûm, «رَبُّ» damme ile merfû‘ fâildir.
+ky: قط 55 | harf hazfiyle cezm
+ky: قط 84 | emir ve dua lâmı
+bs: Nehy ve dua «لَا»sı
+p: (وَمِثَالُ «لَا» فِي النَّهْيِ نَحْوُ ﴿لَا تَخَفْ وَلَا تَحْزَنْ﴾)، فَ«لَا» حَرْفُ نَهْيٍ، وَ«تَخَفْ» وَ«تَحْزَنْ» مَجْزُومَانِ، وَعَلَامَةُ جَزْمِهِمَا السُّكُونُ. (وَمِثَالُ «لَا» فِي الدُّعَاءِ نَحْوُ ﴿لَا تُؤَاخِذْنَا﴾)، فَ«لَا» حَرْفُ دُعَاءٍ، وَ«تُؤَاخِذْ» مَجْزُومٌ بِهَا، وَعَلَامَةُ جَزْمِهِ السُّكُونُ، وَفَاعِلُهُ مُسْتَتِرٌ فِيهِ وُجُوبًا تَقْدِيرُهُ «أَنْتَ»، وَ «نَا» مَفْعُولٌ بِهِ.
+t: **Nehy için olan «لَا»nın misali ﴿لَا تَخَفْ وَلَا تَحْزَنْ﴾ (Korkma ve üzülme) gibidir.** «لَا» nehy harfidir; «تَخَفْ» ve «تَحْزَنْ» meczûmdur, cezm alâmetleri sükûndur. **Dua için olan «لَا»nın misali ﴿لَا تُؤَاخِذْنَا﴾ gibidir.** «لَا» dua harfidir; «تُؤَاخِذْ» onunla meczûmdur, cezm alâmeti sükûndur; fâili içinde vâcip olarak gizlidir, takdiri «أَنْتَ»dir; «نَا» mef‘ûlün bihtir.
+w: لَا تَحْزَنْ = üzülme; مُسْتَتِرٌ وُجُوبًا = vâcip olarak gizli
+k: «لَا» edatının ameli mânâsına göredir. Nehy ve dua için olursa cezm eder: «لَا تَخَفْ». Yalnız nefy için olursa fiil merfû‘ kalır: «لَا تَخَافُ» (korkmazsın). Cinsi nefyederse ismin başına gelir ve onu nasb eder.[^1]
+or: 29:33 | لا تخف ولا تحزن | «تَخَفْ»in aslı «تَخَافُ»dür; iki sâkin karşılaştığı için elif düşmüştür.
+or: 2:286 | لا تؤاخذنا | «نَا» nasb mahallindedir; fâil gizli «أَنْتَ»dir.
+ky: قط 84 | nehy ve dua için «لَا»
+bs: İn ve iz mâ
+p: (وَمِثَالُ «إِنْ» نَحْوُ ﴿إِنْ تُؤْمِنُوا وَتَتَّقُوا يُؤْتِكُمْ﴾)، فَ«إِنْ» حَرْفُ شَرْطٍ يَجْزِمُ فِعْلَيْنِ، وَ«تُؤْمِنُوا» فِعْلُ الشَّرْطِ، وَهُوَ مَجْزُومٌ بِ«إِنْ»، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ، وَ«تَتَّقُوا» مَعْطُوفٌ عَلَيْهِ، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ أَيْضًا، وَ«يُؤْتِكُمْ» جَوَابُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ حَذْفُ الْيَاءِ.
+t: **«إِنْ»in misali ﴿إِنْ تُؤْمِنُوا وَتَتَّقُوا يُؤْتِكُمْ﴾ (İman eder ve sakınırsanız size verir) gibidir.** «إِنْ» iki fiili cezm eden şart harfidir. «تُؤْمِنُوا» şart fiilidir, «إِنْ» ile meczûmdur, cezm alâmeti nûnun hazfidir; «تَتَّقُوا» onun üzerine atfedilmiştir, cezm alâmeti yine nûnun hazfidir; «يُؤْتِكُمْ» şartın cevabıdır, meczûmdur, cezm alâmeti yâ’nın hazfidir. **«إِذْ مَا»nın misali şu beyit gibidir: “Emrettiğin şeyi sen yaparsan, onu emrettiğin kimseyi de yapıyor bulursun.”** «إِذْ مَا» iki fiili cezm eden şart harfidir. «تَأْتِ» şart fiilidir, meczûmdur, cezm alâmeti yâ’nın hazfidir; «تُلْفِ» şartın cevabıdır, meczûmdur, cezm alâmeti yâ’nın hazfidir.
+w: فِعْلُ الشَّرْطِ = şartı bildiren birinci fiil; جَوَابُ الشَّرْطِ = şarta bağlanan ikinci fiil; تُلْفِ = bulursun; آتِيَا = yapan, getiren
+k: «تَأْتِ» burada “gelmek” değil, bir işi yapmaktır. Bazı nüshalarda beyit «آبِيَا» (kaçınan) diye bitmiştir; bu doğru değildir, çünkü mânâyı tersine çevirir.[^1]
+kd: Beyitte «مَا أَنْتَ آمِرٌ بِهِ» «تَأْتِ»nin mef‘ûlüdür: ismi mevsûl ve sılasıdır. «مَنْ إِيَّاهُ تَأْمُرُ» «تُلْفِ»nin birinci mef‘ûlü, «آتِيَا» ikinci mef‘ûlüdür. Bu beyti İbn Akīl ve İbn Hişâm da «إِذْ مَا» için şâhit getirir.[^2] [^3]
+or: 47:36 | وان تؤمنوا وتتقوا يؤتكم اجوركم | «يُؤْتِ» yâ’nın hazfiyle meczûm; «كُمْ» birinci, «أُجُورَ» ikinci mef‘ûldür.
+tb: Cezm alâmetleri
+| Fiil | Alâmet | Misal |
+| Sonu sahih | Sükûn | لَا تَحْزَنْ |
+| Beş fiil | Nûnun hazfi | إِنْ تُؤْمِنُوا |
+| Sonu yâ | Yâ’nın hazfi | لِيَقْضِ، يُؤْتِ |
+| Sonu elif | Elifin hazfi | يُجْزَ |
+ky: عط 677 | beytin son kelimesi
+ky: عق 4/29 | «إِذْ مَا»nın şâhidi
+ky: قط 89 | aynı şâhit
+oz: Cezm alâmeti sonu sahih fiilde sükûn, beş fiilde nûnun hazfi, mu‘tel fiilde son harfin hazfidir.
+oz: «إِنْ» ve «إِذْ مَا» şart harfleridir; birinci fiil şart, ikincisi cevaptır.
+oz: Şart fiili üzerine atfedilen fiil de meczûm olur.
+al: «إِنْ تَصْبِرْ تَظْفَرْ» cümlesini i‘râb ediniz. | «إِنْ» şart harfi; «تَصْبِرْ» şart fiili, sükûn ile meczûm; «تَظْفَرْ» cevap, sükûn ile meczûm; fâilleri gizli «أَنْتَ».
+al: «لِتَسْعَ إِلَى الْخَيْرِ» sözünde cezm alâmeti nedir? | Elifin hazfidir; aslı «تَسْعَى»dır.
+al: «لَا تَقُلْ» sözünde vâv nerededir? | «تَقُولُ» cezm olunca lâm sâkin olmuş, iki sâkin karşılaştığı için vâv düşmüştür.
+s: ﴿لَمَّا يَذُوقُوا عَذَابِ﴾ âyetinde fiilin cezm alâmeti nedir? | Nûnun hazfi | Sükûn | Vâvın hazfi | Yâ’nın hazfi || Beş fiildendir.
+s: ﴿لِيُنْفِقْ ذُو سَعَةٍ﴾ âyetinde fâil hangisidir? | ذُو | سَعَةٍ | Lâm | Gizli zamir || Vâv ile merfû‘dur.
+s: ﴿إِنْ تُؤْمِنُوا وَتَتَّقُوا يُؤْتِكُمْ﴾ âyetinde cevap hangisidir? | يُؤْتِكُمْ | تُؤْمِنُوا | تَتَّقُوا | Yoktur || Şarta bağlanan odur.
+s: «إِذْ مَا» beytinde meczûm fiiller hangileridir? | تَأْتِ، تُلْفِ | آمِرٌ، آتِيَا | تَأْمُرُ، تُلْفِ | تَأْتِ، تَأْمُرُ || «تَأْمُرُ» sıladadır, merfû‘dur.
+
+## أَمْثِلَةُ الْجَوَازِمِ: مِنْ مَنْ إِلَى كَيْفَمَا | Câzimlerin misalleri: «مَنْ»den «كَيْفَمَا»ya
+g: Şart isimleri cezm etmekle kalmaz, cümlede kendileri de bir görev alır. Metin her birinin mahallini gösterir.
+bs: Men ve mâ
+p: (وَمِثَالُ «إِذْ مَا» نَحْوُ: وَإِنَّكَ إِذْ مَا تَأْتِ مَا أَنْتَ آمِرٌ ٭ بِهِ تُلْفِ مَنْ إِيَّاهُ تَأْمُرُ آتِيَا) فَ«إِذْ مَا» حَرْفُ شَرْطٍ يَجْزِمُ فِعْلَيْنِ، وَ«تَأْتِ» فِعْلُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ حَذْفُ الْيَاءِ، وَ«تُلْفِ» جَوَابُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ حَذْفُ الْيَاءِ. (وَمِثَالُ «مَنْ» نَحْوُ ﴿مَنْ يَعْمَلْ سُوءًا يُجْزَ بِهِ﴾)، فَ«مَنْ» اسْمُ شَرْطٍ يَجْزِمُ فِعْلَيْنِ، مَحَلُّهَا رَفْعٌ عَلَى الِابْتِدَاءِ، وَ«يَعْمَلْ» فِعْلُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ السُّكُونُ، وَ«يَعْمَلْ» وَفَاعِلُهُ الْعَائِدُ عَلَى «مَنْ» فِي مَوْضِعِ رَفْعٍ عَلَى الْخَبَرِيَّةِ، وَقِيلَ: الْخَبَرُ جَوَابُ الشَّرْطِ، وَقِيلَ: هُمَا، وَ«يُجْزَ» جَوَابُ الشَّرْطِ، وَعَلَامَةُ جَزْمِهِ حَذْفُ الْأَلِفِ. (وَمِثَالُ «مَا» نَحْوُ ﴿وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللّٰهُ﴾)، فَ«مَا» اسْمُ شَرْطٍ وَمَوْضِعُهَا نَصْبٌ عَلَى الْمَفْعُولِيَّةِ لِلْفِعْلِ الَّذِي بَعْدَهَا، فَهُوَ عَامِلٌ فِي مَحَلِّهَا النَّصْبَ، وَهِيَ عَامِلَةٌ فِي لَفْظِهِ الْجَزْمَ، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ، وَ«مِنْ خَيْرٍ» بَيَانٌ لِ«مَا»، وَ«يَعْلَمْهُ اللّٰهُ» جَوَابُ الشَّرْطِ، وَعَلَامَةُ جَزْمِهِ السُّكُونُ. (وَمِثَالُ
+t: **«مَنْ»in misali ﴿مَنْ يَعْمَلْ سُوءًا يُجْزَ بِهِ﴾ (Kim bir kötülük yaparsa onunla cezalandırılır) gibidir.** «مَنْ» iki fiili cezm eden şart ismidir, mübteda olarak ref‘ mahallindedir. «يَعْمَلْ» şart fiilidir, meczûmdur, cezm alâmeti sükûndur. «يَعْمَلْ» ile «مَنْ»e dönen fâili haber olarak ref‘ mahallindedir. Haberin şartın cevabı olduğu da, ikisi birden olduğu da söylenmiştir. «يُجْزَ» şartın cevabıdır, cezm alâmeti elifin hazfidir. **«مَا»nın misali ﴿وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللّٰهُ﴾ (Ne hayır işlerseniz Allah onu bilir) gibidir.** «مَا» şart ismidir; kendinden sonraki fiilin mef‘ûlü olarak nasb mahallindedir. Fiil onun mahallinde nasb, o da fiilin lafzında cezm yapar. Fiilin cezm alâmeti nûnun hazfidir. «مِنْ خَيْرٍ» «مَا»yı açıklar. «يَعْلَمْهُ اللّٰهُ» şartın cevabıdır, cezm alâmeti sükûndur.
+w: سُوءًا = kötülük; يُجْزَ = cezalandırılır; بَيَانٌ = açıklama; فِي مَحَلِّهَا = onun mahallinde
+k: Şart isminin mahallini bulmak için fiile bakılır. Fiil mef‘ûlünü almışsa isim mübtedadır; almamışsa isim onun mef‘ûlüdür. «يَعْمَلْ سُوءًا»de mef‘ûl vardır, «تَفْعَلُوا»nun mef‘ûlü ise yoktur.[^1]
+kd: Haberin hangisi olduğundaki üç görüşten birincisini Muğnî sahibi sahih sayar: haber yalnız şart cümlesidir.[^1]
+or: 4:123 | من يعمل سوءا يجز به | «يُجْزَ» meçhul fiildir; aslı «يُجْزَى».
+or: 2:197 | وما تفعلوا من خير يعلمه الله | «تَفْعَلُوا» nûnun hazfiyle, «يَعْلَمْ» sükûn ile meczûmdur.
+ky: مغ 608 | şart isminin mahalli ve haberi
+bs: Mehmâ
+p: «مَهْمَا» نَحْوُ): أَغَرَّكِ مِنِّي أَنَّ حُبَّكِ قَاتِلِي ٭ (وَأَنَّكِ مَهْمَا تَأْمُرِي الْقَلْبَ يَفْعَلِ) فَ«مَهْمَا» اسْمُ شَرْطٍ مُبْتَدَأٌ، وَ«تَأْمُرِي» خَبَرُهَا، وَهُوَ مَجْزُومٌ بِهَا، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ؛ لِأَنَّهُ مِنَ الْأَفْعَالِ الْخَمْسَةِ، وَ«الْقَلْبَ» مَفْعُولٌ بِهِ، وَ«يَفْعَلِ» جَوَابُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ السُّكُونُ وَكُسِرَ لِمُوَافَقَةِ حَرَكَةِ الرَّوِيِّ، وَالشَّرْطُ وَجَوَابُهُ خَبَرُ «أَنَّ».
+t: **«مَهْمَا»nın misali şu beyit gibidir:** “Seni bana karşı aldatan, sevginin beni öldürdüğü **ve kalbe ne emredersen yapacağı** mıdır?” «مَهْمَا» şart ismidir, mübtedadır. «تَأْمُرِي» onun haberidir ve onunla meczûmdur; beş fiilden olduğu için cezm alâmeti nûnun hazfidir. «الْقَلْبَ» mef‘ûlün bihtir. «يَفْعَلِ» şartın cevabıdır, meczûmdur, cezm alâmeti sükûndur; kafiye harfinin harekesine uysun diye kesrelenmiştir. Şart ve cevabı «أَنَّ»nin haberidir.
+w: أَغَرَّكِ = seni aldattı mı, mağrur etti mi; الرَّوِيِّ = kafiye harfi; لِمُوَافَقَةِ = uyması için
+k: «مَهْمَا»nın isim olduğunun delili, kendisine zamir dönmesidir: ﴿مَهْمَا تَأْتِنَا بِهِ مِنْ آيَةٍ﴾ âyetinde «بِهِ»deki zamir ona döner, zamir ise yalnız isme döner.[^1]
+kd: Beyit İmruü’l-Kays’ındır.[^2] Metin «مَهْمَا»yı mübteda yapmıştır; “emretmek” iki mef‘ûl alabildiği için onun ikinci mef‘ûl olması da düşünülebilir, bu durumda nasb mahallinde olur.
+or: 7:132 | مهما تاتنا به من اية | «تَأْتِ» yâ’nın hazfiyle meczûmdur; «بِهِ»deki zamir «مَهْمَا»ya döner.
+ky: عط 677 | isim oluşunun delili
+ky: قط 85 | beytin sahibi
+bs: Ey ve keyfemâ
+p: (وَمِثَالُ «أَيٍّ» نَحْوُ ﴿أَيًّا مَا تَدْعُوا فَلَهُ الْأَسْمَاءُ الْحُسْنَى﴾)، فَ«أَيًّا» اسْمُ شَرْطٍ مَفْعُولٌ مَنْصُوبٌ بِ«تَدْعُوا»، وَ«مَا» صِلَةٌ، وَ«تَدْعُوا» مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ، وَ«فَلَهُ» جَارٌّ وَمَجْرُورٌ خَبَرٌ مُقَدَّمٌ، وَ«الْأَسْمَاءُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«الْحُسْنَى» نَعْتُ «الْأَسْمَاءِ»، وَمَحَلُّ الْجُمْلَةِ الِابْتِدَائِيَّةِ جَزْمٌ عَلَى أَنَّهَا جَوَابُ الشَّرْطِ. (وَمِثَالُ «كَيْفَمَا» نَحْوُ «كَيْفَمَا تَتَوَجَّهْ تُصَادِفْ خَيْرًا»)، فَ«كَيْفَمَا» فِي مَحَلِّ نَصْبٍ بِالْفِعْلِ، وَ«تَتَوَجَّهْ» فِعْلُ الشَّرْطِ، وَ«تُصَادِفْ» جَوَابُ الشَّرْطِ، وَلَمْ أَقِفْ لَهُ عَلَى شَاهِدٍ مِنْ شِعْرٍ وَلَا نَثْرٍ.
+t: **«أَيٌّ»ün misali ﴿أَيًّا مَا تَدْعُوا فَلَهُ الْأَسْمَاءُ الْحُسْنَى﴾ (Hangisiyle çağırırsanız çağırın, en güzel isimler O’nundur) gibidir.** «أَيًّا» şart ismidir, «تَدْعُوا» ile mansûb mef‘ûldür. «مَا» sıladır (zâidedir). «تَدْعُوا» meczûmdur, cezm alâmeti nûnun hazfidir. «فَلَهُ» câr-mecrûr olup öne geçmiş haberdir; «الْأَسْمَاءُ» sonraya kalmış mübteda, «الْحُسْنَى» «الْأَسْمَاءِ»nin na‘tıdır. Mübteda ile başlayan cümle, şartın cevabı olduğu için cezm mahallindedir. **«كَيْفَمَا»nın misali «كَيْفَمَا تَتَوَجَّهْ تُصَادِفْ خَيْرًا» (Nasıl yönelirsen hayırla karşılaşırsın) gibidir.** «كَيْفَمَا» fiil sebebiyle nasb mahallindedir; «تَتَوَجَّهْ» şart fiili, «تُصَادِفْ» şartın cevabıdır. Bunun için şiirden de nesirden de bir şâhit bulamadım.
+w: صِلَةٌ = burada: te’kid için eklenen zâide kelime; الْحُسْنَى = en güzel; تُصَادِفْ = karşılaşırsın; شَاهِدٍ = kaideye delil getirilen Arap sözü
+k: Cevap isim cümlesi olursa kendisi cezm kabul etmez; bu yüzden başına fâ gelir ve cümle cezm mahallinde sayılır.[^1] «أَيًّا»nin sonundaki tenvin, hazfedilen muzâfun ileyhin yerinedir: “hangi ismi…”[^2]
+kd: Fâ yalnız isim cümlesinde değil, cevap emir, câmid fiil, «مَا», «لَنْ», «قَدْ» veya istikbal harfiyle başlayan bir cümle olduğunda da gerekir.[^3] Müellif «كَيْفَمَا»yı kıyasa dayanan bir görüş olarak vermiş, şâhidi bulunmadığını kendisi söylemiştir.
+or: 17:110 | ايا ما تدعوا فله الاسماء الحسني | «أَيًّا» fetha ile mansûb öne geçmiş mef‘ûldür.
+tb: Şart isimlerinin mahalli
+| İsim | Misal | Mahalli |
+| مَنْ | مَنْ يَعْمَلْ سُوءًا | Mübteda, ref‘ |
+| مَا | مَا تَفْعَلُوا | Mef‘ûl, nasb |
+| مَهْمَا | مَهْمَا تَأْمُرِي الْقَلْبَ | Mübteda, ref‘ |
+| أَيًّا | أَيًّا مَا تَدْعُوا | Mef‘ûl, lafzen mansûb |
+| كَيْفَمَا | كَيْفَمَا تَتَوَجَّهْ | Nasb |
+ky: عق 4/37 | fâ gereken cevaplar
+ky: عط 678 | «أَيًّا»nin tenvini
+ky: قط 92 | fâ gereken cevapların sayılması
+oz: Şart ismi hem cezm eder hem cümlede mübteda, mef‘ûl veya zarf olur.
+oz: «مَنْ» mübteda olduğunda haberi şart cümlesidir; cevap veya ikisi birden olduğu da söylenmiştir.
+oz: Cevap isim cümlesi ise başına fâ gelir ve cezm mahallinde olur.
+oz: «كَيْفَمَا» ile cezmin şâhidi bulunamamıştır.
+al: «مَنْ تُكْرِمْ أُكْرِمْ» cümlesinde «مَنْ»in mahalli nedir? | Nasb; «تُكْرِمْ»in mef‘ûlü yoktur, «مَنْ» onun öne geçmiş mef‘ûlüdür.
+al: «إِنْ تَجْتَهِدْ ___ نَاجِحٌ» sözünü «أَنْتَ» ile tamamlayınız. | «فَأَنْتَ نَاجِحٌ»; cevap isim cümlesi olduğu için fâ gelir.
+al: «مَا تَزْرَعْ تَحْصُدْ» cümlesini i‘râb ediniz. | «مَا» şart ismi, nasb mahallinde mef‘ûl; «تَزْرَعْ» şart fiili, «تَحْصُدْ» cevap; ikisi sükûn ile meczûmdur.
+s: ﴿مَنْ يَعْمَلْ سُوءًا يُجْزَ بِهِ﴾ âyetinde «يُجْزَ»nin cezm alâmeti nedir? | Elifin hazfi | Sükûn | Nûnun hazfi | Yâ’nın hazfi || Aslı «يُجْزَى»dır.
+s: «مَهْمَا»nın isim olduğuna delil nedir? | Ona zamir dönmesi | Cezm etmesi | Mebnî olması | Başta gelmesi || Zamir yalnız isme döner.
+s: ﴿فَلَهُ الْأَسْمَاءُ الْحُسْنَى﴾ cümlesinin mahalli nedir? | Cezm | Ref‘ | Nasb | Mahalli yoktur || Şartın cevabıdır.
+s: «يَفْعَلِ» fiilinin sonundaki kesre nedendir? | Kafiyeye uymak için | Cer sebebiyle | Binâ sebebiyle | Yâ’nın hazfinden || Fiil sükûn ile meczûmdur.
+
+## أَمْثِلَةُ الْجَوَازِمِ: الظُّرُوفُ، وَتَسْمِيَةُ الْفِعْلَيْنِ | Câzimlerin misalleri: zarflar ve iki fiilin adı
+g: Son edatlar zaman ve mekân zarflarıdır; hepsi nasb mahallindedir. Bâb, iki fiilin adlarıyla biter.
+bs: Metâ ve eyyâne
+p: (وَمِثَالُ «مَتَى» نَحْوُ «مَتَى أَضَعِ الْعِمَامَةَ تَعْرِفُونِي»)، فَ«مَتَى» اسْمُ شَرْطٍ فِي مَوْضِعِ نَصْبٍ عَلَى الظَّرْفِيَّةِ الزَّمَانِيَّةِ، وَنَاصِبُهُ «أَضَعِ»، وَ«أَضَعِ» فِعْلُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ السُّكُونُ وَكُسِرَ لِالْتِقَاءِ السَّاكِنَيْنِ، وَ«تَعْرِفُونِي» جَوَابُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ، وَالْأَصْلُ «تَعْرِفُونَنِي». (وَمِثَالُ «أَيَّانَ» نَحْوُ: أَيَّانَ نُؤْمِنْكَ تَأْمَنْ غَيْرَنَا وَإِذَا ٭ لَمْ تُدْرِكِ الْأَمْنَ مِنَّا لَمْ تَزَلْ حَذِرَا) فَ«أَيَّانَ» فِي مَوْضِعِ نَصْبٍ عَلَى الظَّرْفِيَّةِ الزَّمَانِيَّةِ وَنَاصِبُهُ «نُؤْمِنْكَ»، وَ«نُؤْمِنْكَ» فِعْلُ الشَّرْطِ، وَ«تَأْمَنْ» جَوَابُ الشَّرْطِ، وَعَلَامَةُ جَزْمِهِمَا السُّكُونُ، وَ «غَيْرَنَا» مَفْعُولٌ بِهِ.
+t: **«مَتَى»nın misali «مَتَى أَضَعِ الْعِمَامَةَ تَعْرِفُونِي» (Sarığı ne zaman çıkarırsam beni tanırsınız) gibidir.** «مَتَى» zaman zarfı olarak nasb mahallinde şart ismidir; onu nasb eden «أَضَعِ»dir. «أَضَعِ» şart fiilidir, meczûmdur, cezm alâmeti sükûndur; iki sâkin karşılaştığı için kesrelenmiştir. «تَعْرِفُونِي» şartın cevabıdır, meczûmdur, cezm alâmeti nûnun hazfidir; aslı «تَعْرِفُونَنِي»dir. **«أَيَّانَ»nin misali şu beyit gibidir: “Ne zaman sana eman verirsek başkasından güvende olursun; bizden güvene kavuşamazsan hep sakınıp durursun.”** «أَيَّانَ» zaman zarfı olarak nasb mahallindedir; onu nasb eden «نُؤْمِنْكَ»dir. «نُؤْمِنْكَ» şart fiili, «تَأْمَنْ» şartın cevabıdır; ikisinin cezm alâmeti sükûndur. «غَيْرَنَا» mef‘ûlün bihtir.
+w: أَضَعِ = koyarım, çıkarırım; الْعِمَامَةَ = sarık; نُؤْمِنْكَ = sana güven veririz; حَذِرَا = sakınan; الْتِقَاءِ السَّاكِنَيْنِ = iki sâkinin karşılaşması
+k: «تَعْرِفُونِي»de kalan nûn, ref‘ alâmeti olan nûn değil, fiil ile yâ arasındaki vikāye nûnudur. Ref‘ nûnu cezmle düşmüştür.[^1]
+kd: Birinci misal, «أَنَا ابْنُ جَلَا وَطَلَّاعُ الثَّنَايَا» (Ben açık seçik tanınan ve tepelere tırmanan kimseyim) diye başlayan bir beytin ikinci yarısıdır.[^2] İkinci beyti İbn Akīl de «أَيَّانَ» için getirir.[^3]
+ky: قط 86 | «مَتَى»nın şâhidi
+ky: عط 678 | beytin başı
+ky: عق 4/28 | «أَيَّانَ»nin şâhidi
+bs: Eyne, ennâ ve haysumâ
+p: (وَمِثَالُ «أَيْنَ» نَحْوُ ﴿أَيْنَمَا تَكُونُوا يُدْرِكْكُمُ الْمَوْتُ﴾)، فَ«أَيْنَ» فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ الْمَكَانِيَّةِ وَنَاصِبُهُ «تَكُونُوا»، وَ«مَا» صِلَةٌ، وَ«تَكُونُوا» فِعْلُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ حَذْفُ النُّونِ، وَ«يُدْرِكْكُمْ» جَوَابُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ السُّكُونُ، وَ«الْمَوْتُ» فَاعِلٌ. (وَمِثَالُ «أَنَّى» نَحْوُ: أَنَّى تَأْتِهَا تَسْتَجِرْ بِهَا ٭ تَجِدْ حَطَبًا جَزْلًا وَنَارًا تَأَجَّجَا) فَ«أَنَّى» بِفَتْحِ الْهَمْزَةِ وَتَشْدِيدِ النُّونِ الْمَفْتُوحَةِ فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ الْمَكَانِيَّةِ وَنَاصِبُهَا «تَأْتِهَا»، وَ«تَأْتِهَا» فِعْلُ الشَّرْطِ، وَ«تَسْتَجِرْ» بَدَلٌ مِنْهُ بَدَلَ اشْتِمَالٍ، وَ«تَجِدْ» جَوَابُ الشَّرْطِ، وَهُوَ مَجْزُومٌ، وَعَلَامَةُ جَزْمِهِ السُّكُونُ. (وَمِثَالُ «حَيْثُمَا» نَحْوُ: حَيْثُمَا تَسْتَقِمْ يُقَدِّرْ لَكَ اللّٰهُ ٭ نَجَاحًا فِي غَابِرِ الْأَزْمَانِ) فَ«حَيْثُمَا» فِي مَوْضِعِ نَصْبٍ عَلَى الظَّرْفِيَّةِ الْمَكَانِيَّةِ وَنَاصِبُهُ «تَسْتَقِمْ»، وَ«مَا» زَائِدَةٌ، وَ«تَسْتَقِمْ» فِعْلُ الشَّرْطِ، وَ«يُقَدِّرْ» جَوَابُ الشَّرْطِ، وَعَلَامَةُ جَزْمِهِمَا السُّكُونُ. (وَيُسَمَّى
+t: **«أَيْنَ»nin misali ﴿أَيْنَمَا تَكُونُوا يُدْرِكْكُمُ الْمَوْتُ﴾ (Nerede olursanız olun ölüm size ulaşır) gibidir.** «أَيْنَ» mekân zarfı olarak nasb mahallindedir, onu nasb eden «تَكُونُوا»dur; «مَا» sıladır (zâidedir). «تَكُونُوا» şart fiilidir, meczûmdur, cezm alâmeti nûnun hazfidir; «يُدْرِكْكُمْ» şartın cevabıdır, meczûmdur, cezm alâmeti sükûndur; «الْمَوْتُ» fâildir. **«أَنَّى»nın misali şu söz gibidir: “Ona nereden gelip sığınırsan bol odun ve alevlenen bir ateş bulursun.”** «أَنَّى» hemzenin fethası, nûnun şeddesi ve fethasıyladır; mekân zarfı olarak nasb mahallindedir, onu nasb eden «تَأْتِهَا»dır. «تَأْتِهَا» şart fiili, «تَسْتَجِرْ» ondan iştimâl bedelidir; «تَجِدْ» şartın cevabıdır, meczûmdur, cezm alâmeti sükûndur. **«حَيْثُمَا»nın misali şu beyit gibidir: “Nerede dosdoğru olursan, Allah gelecek zamanlarda sana başarı takdir eder.”** «حَيْثُمَا» mekân zarfı olarak nasb mahallindedir, onu nasb eden «تَسْتَقِمْ»dir; «مَا» zâidedir. «تَسْتَقِمْ» şart fiili, «يُقَدِّرْ» şartın cevabıdır; ikisinin cezm alâmeti sükûndur.
+w: تَسْتَجِرْ = sığınırsın; جَزْلًا = kalın, bol odun; تَأَجَّجَا = alevlendi; غَابِرِ = gelecek, kalan; يُدْرِكْكُمُ = size yetişir
+k: Zarf olan şart isimleri, kendilerinden sonraki şart fiiliyle mansûbdur. «حَيْثُ» tek başına şart ismi değildir; kendisine «مَا» bitişince şart mânâsını taşır ve iki fiili cezm eder.[^1]
+kd: Müellifin «أَنَّى» için getirdiği söz bu diziliyle nahiv kitaplarında bulunamamıştır; muhakkik böyle der. Benzeri, «فَأَصْبَحْتَ أَنَّى تَأْتِهَا تَسْتَجِرْ بِهَا» diye başlayan beyittir.[^2] «حَيْثُمَا» beyti ise İbn Akīl ve İbn Hişâm’da vardır.[^3]
+or: 4:78 | اينما تكونوا يدرككم الموت | «كُمْ» öne geçmiş mef‘ûl, «الْمَوْتُ» fâildir; «تَكُونُوا» burada tamdır.
+ky: مغ 178 | «حَيْثُ»ya «مَا»nın bitişmesi
+ky: قط 90 | «أَنَّى»nın şâhidi
+ky: عق 4/30 | «حَيْثُمَا»nın şâhidi
+bs: Şart fiili ve cevabı
+p: الْأَوَّلُ مِنَ الْفِعْلَيْنِ فِعْلَ الشَّرْطِ، وَ) يُسَمَّى (الثَّانِي مِنْهُمَا جَوَابَ الشَّرْطِ)، وَيُسَمَّى أَيْضًا (جَزَاءَ الشَّرْطِ)، سَوَاءٌ كَانَا مُضَارِعَيْنِ كَمَا مَثَّلْنَا، أَوْ مَاضِيَيْنِ نَحْوُ ﴿وَإِنْ عُدْتُمْ عُدْنَا﴾، أَوِ الْأَوَّلُ مُضَارِعًا وَالثَّانِي مَاضِيًا نَحْوُ «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ»، وَبِالْعَكْسِ نَحْوُ ﴿مَنْ كَانَ يُرِيدُ حَرْثَ الْآخِرَةِ نَزِدْ لَهُ فِي حَرْثِهِ﴾.
+t: **İki fiilden birincisine şart fiili,** ikincisine **şartın cevabı** denir; buna **şartın cezası** (karşılığı) da denir. Bu, ikisi de muzâri olunca, misallerde olduğu gibi; ikisi de mazi olunca, ﴿وَإِنْ عُدْتُمْ عُدْنَا﴾ (Siz dönerseniz biz de döneriz) gibi; yahut birincisi muzâri, ikincisi mazi olunca, «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ» (Kim Kadir gecesini inanarak ve sevabını Allah’tan umarak ihya ederse bağışlanır) gibi; bunun tersi olunca da, ﴿مَنْ كَانَ يُرِيدُ حَرْثَ الْآخِرَةِ نَزِدْ لَهُ فِي حَرْثِهِ﴾ (Kim âhiret kazancını isterse onun kazancını artırırız) gibi, aynıdır.
+w: جَزَاءَ = karşılık; احْتِسَابًا = sevabını yalnız Allah’tan umarak; حَرْثَ = ekin, kazanç; بِالْعَكْسِ = tersi
+k: “Cevap” denmesi, soruya verilen cevap gibi birincinin ardından gelmesinden; “ceza” denmesi, işe verilen karşılık gibi birinciye bağlı olmasındandır.[^1] Mazi mebnî olduğu için cezm lafzında görünmez; cezm mahallinde sayılır.[^2]
+kd: Dört durumdan şartın muzâri, cevabın mazi olması azdır.[^2] Şart mazi, cevap muzâri olursa cevabın ref‘i de cezmi de güzeldir: «إِنْ قَامَ زَيْدٌ يَقُمْ عَمْرٌو» ve «يَقُومُ عَمْرٌو».[^3]
+or: 17:8 | وان عدتم عدنا | İki mazi de cezm mahallindedir.
+or: 42:20 | من كان يريد حرث الاخرة نزد له في حرثه | «كَانَ» cezm mahallinde şart fiili, «نَزِدْ» sükûn ile meczûm cevaptır.
+tb: Şart ve cevabın zamanı
+| Şart | Cevap | Misal |
+| Muzâri | Muzâri | إِنْ تَصْبِرْ تَظْفَرْ |
+| Mazi | Mazi | وَإِنْ عُدْتُمْ عُدْنَا |
+| Mazi | Muzâri | مَنْ كَانَ يُرِيدُ… نَزِدْ لَهُ |
+| Muzâri | Mazi (az) | مَنْ يَقُمْ… غُفِرَ لَهُ |
+ky: عط 679 | cevap ve ceza adları
+ky: عق 4/33 | dört durum
+ky: عق 4/35 | cevabın ref‘i
+oz: Zaman ve mekân bildiren şart isimleri, şart fiiliyle mansûb zarflardır.
+oz: Birinci fiil şart fiili, ikincisi şartın cevabı ve cezasıdır.
+oz: İki fiil muzâri, iki mazi veya biri mazi biri muzâri olabilir.
+oz: Mazi, şartta cezm mahallinde sayılır.
+al: «أَيْنَ تَجْلِسْ أَجْلِسْ» cümlesinde «أَيْنَ»nin mahalli nedir? | Nasb; mekân zarfıdır, âmili «تَجْلِسْ»tir.
+al: «مَتَى تَدْرُسُوا تَنْجَحُوا» cümlesindeki fiillerin cezm alâmeti nedir? | İkisinde de nûnun hazfidir.
+al: «إِنْ جَاءَ زَيْدٌ أُكْرِمْهُ» cümlesinde hangi fiil lafzen, hangisi mahallen meczûmdur? | «أُكْرِمْ» lafzen, «جَاءَ» mahallen meczûmdur.
+s: «تَعْرِفُونِي» fiilinde düşen nûn hangisidir? | Ref‘ nûnu | Vikāye nûnu | Te’kid nûnu | Müennes nûnu || Aslı «تَعْرِفُونَنِي»dir.
+s: ﴿أَيْنَمَا تَكُونُوا﴾ sözünde «مَا» nedir? | Zâide | Nefy edatı | Mevsûl | Şart ismi || Metin buna sıla der.
+s: Şart fiilinin karşılığına başka ne ad verilir? | Ceza | Haber | Sıla | Hâl || Cevap da denir.
+s: Hangi durum azdır? | Şart muzâri, cevap mazi | İkisi muzâri | İkisi mazi | Şart mazi, cevap muzâri || İbn Akīl bunu belirtir.
