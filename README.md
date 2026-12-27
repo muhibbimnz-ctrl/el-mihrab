@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Minhâcü’t-tâlibîn, 2. cilt (27 Aralık 2026, sw v1208)
+- Alışveriş ve muâmelât, ferâiz, vasiyetler, vedîa, fey ve ganimet, zekâtın dağıtılması: 316 ünite, 4248 dipnot, 1580 soru, 1264 temrin, PDF (1766 sayfa). Kitap şimdi 593 ünite. Ferâiz meseleleri hesap tablolarıyla verildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=76`.
+- Kalan iki cilt (nikâh ve aile bahisleri; cinâyetler ve yargı) hazırlanıyor. Nüsha farkları: `tools/medreseler/kaynak/minhactalib-notlar.txt`. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`.
+
 ## el-Muhtâr ve el-İhtiyâr, 5. cüz; kitap tamamlandı (27 Aralık 2026, sw v1207)
 - Av, kesilen hayvanlar, kurban, cinayetler, diyet, kasâme, âkıle, vasiyet ve ferâiz: 107 ünite, 570 dipnot, 428 soru, 428 temrin, PDF (868 sayfa). Kitabın tamamı 527 ünite, 4963 dipnot, 2122 soru, 2107 temrin, beş ciltlik PDF. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=75`.
 - Kaynak ve durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
