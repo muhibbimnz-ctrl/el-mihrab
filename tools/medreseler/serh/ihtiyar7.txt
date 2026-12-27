@@ -1,295 +1,432 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 4-029
-## أَلْفَاظُ الْيَمِينِ وَتَحْرِيمُ الْحَلَالِ | Yemin sayılan sözler ve helâli haram kılmak
-g: “Şöyle yaparsam dinden uzağım”, “yemin ederim”, “bana haram olsun” sözleri yemin midir?
-bs: Uzak olma sözü ve “hak”
-p: وَأَمَّا الْبَرَاءَةُ مِنْ ذَلِكَ فَيَمِينٌ كَقَوْلِهِ: إِنْ فَعَلْتُ كَذَا فَأَنَا بَرِيءٌ مِنَ الْقُرْآنِ أَوْ مِنَ الْكَعْبَةِ أَوْ مِنْ هَذِهِ الْقِبْلَةِ أَوْ مِنَ النَّبِيِّ، لِأَنَّ الْبَرَاءَةَ مِنْ هَذِهِ الْأَشْيَاءِ كُفْرٌ، وَكَذَا إِذَا قَالَ: أَنَا بَرِيءٌ مِمَّا فِي الْمُصْحَفِ أَوْ مِنْ صَوْمِ رَمَضَانَ أَوْ مِنَ الصَّلَاةِ أَوْ مِنَ الْحَجِّ،
-p: وَأَصْلُهُ أَنَّ كُلَّ مَا يَكُونُ اعْتِقَادُهُ كُفْرًا وَلَا تُحِلُّهُ الشَّرِيعَةُ فَفِيهِ الْكَفَّارَةُ إِذَا حَنِثَ، لِأَنَّ الْكُفْرَ لَا تَجُوزُ اسْتِبَاحَتُهُ عَلَى التَّأْبِيدِ لِحَقِّ اللَّهِ تَعَالَى فَصَارَ كَحُرْمَةِ اسْمِهِ، وَمِنْ هَذَا: أَنَا أَعْبُدُ الصَّلِيبَ أَوْ أَعْبُدُ مِنْ دُونِ اللَّهِ إِنْ فَعَلْتُ كَذَا، وَلَوْ قَالَ الطَّالِبُ الْغَالِبُ: إِنْ فَعَلْتَ كَذَا، فَهُوَ يَمِينٌ لِلْعُرْفِ. وَلَوْ قَالَ: (وَحَقِّ اللَّهِ، لَيْسَ بِيَمِينٍ)،
-p: وَرُوِيَ عَنْ أَبِي يُوسُفَ أَنَّهُ يَمِينٌ، لِأَنَّ الْحَقَّ مِنْ صِفَاتِ اللَّهِ تَعَالَى وَهُوَ حَقِيقَةٌ كَأَنَّهُ قَالَ: وَاللَّهِ الْحَقِّ، وَلِأَنَّ الْحَلِفَ بِهِ مُعْتَادٌ وَهُوَ الْمُخْتَارُ اعْتِبَارًا لِلْعُرْفِ، وَلَهُمَا مَا رُوِيَ، أَنَّ رَسُولَ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ سُئِلَ عَنْ حَقِّ اللَّهِ تَعَالَى عَلَى عِبَادِهِ، فَقَالَ: «أَنْ تَعْبُدُوهُ وَلَا تُشْرِكُوا بِهِ شَيْئًا»، فَصَارَ كَقَوْلِهِ وَالطَّاعَاتِ وَالْعِبَادَاتِ، وَلَوْ قَالَ كَذَلِكَ لَيْسَ يَمِينًا.
-p: قَالَ: (وَالْحَقِّ يَمِينٌ) لِأَنَّهُ مِنْ أَسْمَاءِ اللَّهِ تَعَالَى، وَلَوْ قَالَ حَقًّا لَا يَكُونُ يَمِينًا لِأَنَّهُ يُرَادُ بِهِ تَأْكِيدُ الْكَلَامِ وَتَحْقِيقُ الْوَعْدِ. وَقَالَ الطَّحَاوِيُّ: حَقًّا كَقَوْلِهِ وَاجِبًا عَلَيَّ فَهُوَ يَمِينٌ. قَالَ: (وَلَوْ قَالَ: إِنْ فَعَلْتُ كَذَا فَعَلَيْهِ لَعْنَةُ اللَّهِ أَوْ هُوَ زَانٍ أَوْ شَارِبُ خَمْرٍ، فَلَيْسَ بِيَمِينٍ)، وَكَذَلِكَ غَضَبُ اللَّهِ وَسَخَطُ اللَّهِ عَلَيْهِ لِأَنَّهُ غَيْرُ مُتَعَارَفٍ فِي الْأَيْمَانِ،
-t: Bunlardan uzak olduğunu söylemek ise yemindir: “Şunu yaparsam Kur’an’dan, Kâbe’den, bu kıbleden veya Peygamber’den uzağım” gibi. Bunlardan uzaklaşmak küfürdür. “Mushaftakinden, ramazan orucundan, namazdan veya hacdan uzağım” demesi de böyledir.
-t: ¶Asıl şudur: Küfür olduğuna inanılan ve dinin helâl kılmadığı her sözde, bozunca kefaret vardır. Allah Teâlâ’nın hakkı için küfrü mubah kılmak hiçbir zaman câiz değildir, adının saygınlığı gibi olur. “Şunu yaparsam haça taparım” veya “Allah’tan başkasına taparım” bundandır. “İsteyen, Galip olana andolsun, şunu yaparsam” derse örf sebebiyle yemindir. {“Allah’ın hakkı için” derse yemin değildir.}
-t: ¶Ebû Yûsuf’tan yemin olduğu rivayet edilir; “hak” Allah Teâlâ’nın sıfatlarındandır, gerçek anlamıdır, “Hak olan Allah’a andolsun” demiş gibidir. Onunla yemin de âdettir. Örfe bakılarak tercih edilen budur. İkisinin delili şu rivayettir: Allah’ın Resûlü’ne Allah Teâlâ’nın kulları üzerindeki hakkı soruldu, “O’na kulluk etmeniz ve hiçbir şeyi ortak koşmamanızdır” buyurdu. “İtaatlere ve ibadetlere andolsun” demiş gibi olur; böyle dese yemin değildir.
-t: ¶Müellif dedi ki: {“Hakk’a andolsun” yemindir}; Allah Teâlâ’nın adlarındandır. “Hakikaten” derse yemin olmaz; onunla sözü pekiştirmek ve vaadi gerçekleştirmek kastedilir. Tahâvî der ki: “Hakikaten” sözü “üzerime vâciptir” gibidir, yemindir. Müellif dedi ki: {“Şunu yaparsam Allah’ın lâneti üzerime olsun”, “zina etmiş” veya “şarap içmiş olayım” derse yemin değildir}. “Allah’ın gazabı ve hoşnutsuzluğu üzerime olsun” da böyledir; yeminlerde âdet değildir.
-k: “Allah’ın hakkıyla” sözü **bâ harfiyle** söylenirse ittifakla yemindir.[^1]
-k: “Zina etmiş olayım” sözünün yemin olmamasının bir sebebi, bu haramların zorunlulukta kalkabilir veya değişebilir olmasıdır; **küfür böyle değildir**.[^2]
-kd: “Allah’ın hakkı için” sözünde metin ile şerhin tercihi ayrılır: el-İhtiyâr örfe bakıp **yemin sayar**; et-Tashîh, Ebû Hanîfe’nin yemin değildir sözünü sahih kabul eder. Fetva metni de metindeki gibidir ve müellifin tercihini anar.[^3][^1]
-ky: رد 3/720 | müellifin tercihi
-ky: هن 2/319 | haramların değişebilmesi
-ky: تص 420 | hakkı için sözü
-bs: “Yahudi olayım” sözü
-p: (وَلَوْ قَالَ: هُوَ يَهُودِيٌّ أَوْ نَصْرَانِيٌّ فَهُوَ يَمِينٌ) لِقَوْلِ ابْنِ عَبَّاسٍ: مَنْ حَلَفَ بِالْيَهُودِيَّةِ وَالنَّصْرَانِيَّةِ فَهُوَ يَمِينٌ، وَلِأَنَّهُ لَمَّا جَعَلَ الشَّرْطَ دَلِيلًا عَلَى الْكُفْرِ فَقَدِ اعْتَقَدَ الشَّرْطَ وَاجِبَ الِامْتِنَاعِ، وَقَدْ أَمْكَنَ جَعْلُهُ وَاجِبًا لِغَيْرِهِ بِجَعْلِهِ يَمِينًا كَمَا قُلْنَا فِي تَحْرِيمِ الْحَلَالِ، وَلَوْ قَالَ ذَلِكَ لِشَيْءٍ فَعَلَهُ فَهُوَ غَمُوسٌ، ثُمَّ قِيلَ: لَا يُكَفِّرُ اعْتِبَارًا بِالْمُسْتَقْبَلِ، وَقِيلَ: يُكَفِّرُ كَأَنَّهُ قَالَ: هُوَ يَهُودِيٌّ.
-p: إِذِ التَّعْلِيقُ بِالْمَاضِي بَاطِلٌ، وَالصَّحِيحُ أَنَّهُ إِنْ عَلِمَ أَنَّهُ يَمِينٌ لَا يُكَفِّرُ فِيهَا، وَإِنْ كَانَ يَعْتَقِدُ أَنَّهُ يُكَفِّرُ بِالْحِنْثِ يُكَفِّرُ فِيهِمَا، لِأَنَّهُ لَمَّا أَقْدَمَ عَلَى الْحِنْثِ فَقَدْ رَضِيَ بِالْكُفْرِ، وَعَلَى هَذَا هُوَ مَجُوسِيٌّ أَوْ كَافِرٌ وَنَحْوُهُ.
-t: {“Yahudi veya Hristiyan olayım” derse yemindir}; İbn Abbas, “Yahudilik ve Hristiyanlıkla yemin edenin sözü yemindir” der. Şartı küfrün işareti yapınca şarttan kaçınmanın vâcip olduğuna inanmıştır. Helâli haram kılmada söylediğimiz gibi, onu yemin sayarak başka bir sebeple vâcip kılmak mümkündür. Bunu yaptığı bir şey için derse gamûstur. Geleceğe kıyasla kâfir olmayacağı söylendi. Kâfir olacağı da söylendi, “o Yahudi’dir” demiş gibidir;
-t: ¶geçmişe bağlamak bâtıldır. Sahih olan şudur: Yemin olduğunu biliyorsa ikisinde de kâfir olmaz; bozmakla kâfir olacağına inanıyorsa ikisinde de kâfir olur. Çünkü bozmaya kalkışınca küfre razı olmuştur. “Mecûsî” veya “kâfir olayım” ve benzeri de böyledir.
-k: et-Tashîh ve fetva metni de küfürde **kişinin inancına** bakan bu ayrımı tercih eder.[^1][^2]
-dk: İbn Abbas’ın sözü için et-Ta‘rîf **kaynak göstermez**.[^3]
-ky: تص 421 | inanca bakmak
-ky: رد 3/718 | fetva metni
-ky: عر 3/153 | İbn Abbas’ın sözü
-bs: Açık yemin sözleri
-p: قَالَ: (وَلَوْ قَالَ: لَعَمْرُ اللَّهِ، أَوْ وَايْمُ اللَّهِ، أَوْ وَعَهْدِ اللَّهِ، أَوْ وَمِيثَاقِهِ، أَوْ عَلَيَّ نَذْرٌ، أَوْ نَذْرُ اللَّهِ فَهُوَ يَمِينٌ)، أَمَّا عَمْرُ اللَّهِ فَهُوَ بَقَاءٌ، وَالْبَقَاءُ مِنْ صِفَاتِ اللَّهِ، وَلِأَنَّ اللَّهَ تَعَالَى أَقْسَمَ بِهِ فَقَالَ: ﴿لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ﴾، وَأَمَّا وَايْمُ اللَّهِ فَمَعْنَاهُ أَيْمَنُ اللَّهِ وَهُوَ جَمْعُ يَمِينٍ وَأَنَّهُ مُتَعَارَفٌ،
-p: وَأَمَّا عَهْدُ اللَّهِ فَلِقَوْلِهِ تَعَالَى: ﴿وَأَوْفُوا بِعَهْدِ اللَّهِ إِذَا عَاهَدْتُمْ﴾، ثُمَّ قَالَ: ﴿وَلا تَنْقُضُوا الأَيْمَانَ﴾ سَمَّى الْعَهْدَ يَمِينًا، وَالْمِيثَاقُ هُوَ الْعَهْدُ عُرْفًا وَالنَّذْرُ يَمِينٌ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «النَّذْرُ يَمِينٌ وَكَفَّارَتُهُ كَفَّارَةُ يَمِينٍ». وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ نَذَرَ نَذْرًا وَسَمَّاهُ فَعَلَيْهِ الْوَفَاءُ بِهِ، وَمَنْ نَذَرَ وَلَمْ يُسَمِّ فَعَلَيْهِ كَفَّارَةُ يَمِينٍ».
-p: قَالَ: (وَلَوْ قَالَ: أَحْلِفُ، أَوْ أُقْسِمُ، أَوْ أَشْهَدُ، أَوْ زَادَ فِيهَا ذِكْرَ اللَّهِ تَعَالَى فَهُوَ يَمِينٌ) وَكَذَا قَوْلُهُ أَعْزِمُ، أَوْ أَعْزِمُ بِاللَّهِ، أَوْ عَلَيَّ يَمِينٌ، أَوْ يَمِينُ اللَّهِ. وَعَنْ مُحَمَّدٍ: إِذَا قَالَ أَعْزِمُ أَوْ أَعْزِمُ بِاللَّهِ لَا أَعْرِفُهُ عَنْ أَبِي حَنِيفَةَ.
-p: وَقَالَ زُفَرُ: أَحْلِفُ وَأُقْسِمُ وَأَشْهَدُ لَا يَكُونُ يَمِينًا إِلَّا أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى لِأَنَّهُ احْتَمَلَ الْحَلِفَ وَالْقَسَمَ بِاللَّهِ، وَيُحْتَمَلُ بِغَيْرِهِ فَلَا يَكُونُ يَمِينًا بِالشَّكِّ وَلَنَا قَوْله تَعَالَى: ﴿يَحْلِفُونَ لَكُمْ لِتَرْضَوْا عَنْهُمْ﴾، وَقَالَ: ﴿قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ﴾، ثُمَّ قَالَ: ﴿اتَّخَذُوا أَيْمَانَهُمْ جُنَّةً﴾، وَقَالَ: ﴿إِذْ أَقْسَمُوا لَيَصْرِمُنَّهَا مُصْبِحِينَ﴾ ﴿وَلا يَسْتَثْنُونَ﴾، قَالَ مُحَمَّدٌ:
-p: لَا يَكُونُ الِاسْتِثْنَاءُ فِي الْيَمِينِ، وَلِأَنَّ حَذْفَ بَعْضِ الْكَلَامِ جَائِزٌ عِنْدَ الْعَرَبِ تَخْفِيفًا، وَلِأَنَّ ذَلِكَ كَالْمَعْلُومِ لِأَنَّ الْحَلِفَ لَا يَكُونُ إِلَّا بِاللَّهِ فَكَأَنَّهُمْ ذَكَرُوهُ، وَأَمَّا أَعْزِمُ أَوْ أَعْزِمُ بِاللَّهِ فَالْعَزْمُ هُوَ الْإِيجَابُ، قَالَ تَعَالَى: ﴿وَإِنْ عَزَمُوا الطَّلاقَ﴾، وَالْإِيجَابُ هُوَ الْيَمِينُ. وَقَوْلُ مُحَمَّدٍ لَا أَعْرِفُهُ عَنْ أَبِي حَنِيفَةَ فَقَدْ رَوَاهُ عَنْهُ الْحَسَنُ،
-p: وَأَمَّا عَلَيَّ يَمِينٌ أَوْ يَمِينُ اللَّهِ فَلِأَنَّهُ تَصْرِيحٌ بِإِيجَابِ الْيَمِينِ عَلَيْهِ، وَالْيَمِينُ لَا يَكُونُ إِلَّا بِاللَّهِ، وَهُوَ مُعْتَادٌ عِنْدَ الْعَرَبِ، قَالَ: فَقَالَتْ يَمِينُ اللَّهِ مَا لَكَ حِيلَةُ وَوَجْهِ اللَّهِ يَمِينٌ، رَوَاهُ ابْنُ سَمَاعَةَ عَنْ أَبِي يُوسُفَ عَنْ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ لِأَنَّهُ يُذْكَرُ وَيُرَادُ بِهِ الذَّاتُ، قَالَ تَعَالَى: ﴿وَيَبْقَى وَجْهُ رَبِّكَ﴾، وَقَالَ: ﴿كُلُّ شَيْءٍ هَالِكٌ إِلا وَجْهَهُ﴾.
-p: وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ أَنَّهُ لَيْسَ بِيَمِينٍ لِعَدَمِ الْعُرْفُ بِذَلِكَ، وَلِأَنَّهُ يُذْكَرُ وَيُرَادُ بِهِ غَيْرُ اللَّهِ تَعَالَى، يُقَالُ: فَعَلَهُ ابْتِغَاءَ وَجْهِ اللَّهِ تَعَالَى: أَيْ ثَوَابِهِ فَلَا يَكُونُ يَمِينًا بِالشَّكِّ. وَرَوَى ابْنُ شُجَاعٍ عَنْ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ أَنَّهَا مِنْ أَيْمَانِ السَّفَلَةِ. يَعْنِي أَنَّهُمْ يَقْصِدُونَ الْجَارِحَةَ فَيَكُونُ يَمِينًا بِغَيْرِ اللَّهِ تَعَالَى.
-t: Müellif dedi ki: {“Allah’ın ömrüne”, “Allah’ın yeminine”, “Allah’ın ahdine”, “mîsakına andolsun”, “üzerime adak olsun” veya “Allah’a adak olsun” derse yemindir.} “Allah’ın ömrü” bekadır, beka Allah’ın sıfatlarındandır. Allah Teâlâ da onunla yemin edip, “Ömrüne andolsun, onlar sarhoşlukları içinde bocalıyorlar” buyurdu. “Allah’ın yemini”, Allah’ın yeminleri demektir, yeminin çoğuludur, âdettir.
-t: ¶Allah’ın ahdi, Allah Teâlâ’nın, “Sözleştiğinizde Allah’ın ahdini yerine getirin” sözü sebebiyledir; sonra “Yeminleri bozmayın” buyurdu, ahde yemin dedi. Mîsak örfte ahittir. Adak yemindir. Hz. Peygamber, “Adak yemindir, kefareti yemin kefaretidir” ve “Bir şey adayıp adını söyleyenin onu yerine getirmesi gerekir; adını söylemeden adayana yemin kefareti gerekir” buyurur.
-t: ¶Müellif dedi ki: {“Ant içerim”, “yemin ederim” veya “şahitlik ederim” derse yahut bunlara Allah Teâlâ’nın adını eklerse yemindir.} “Azmederim”, “Allah’a azmederim”, “üzerime yemin olsun” ve “Allah’ın yemini” de böyledir. Muhammed’den, “Azmederim” veya “Allah’a azmederim” sözü için, “Ebû Hanîfe’den bunu bilmiyorum” dediği nakledilir.
-t: ¶Züfer der ki: “Ant içerim”, “yemin ederim” ve “şahitlik ederim” Allah Teâlâ’nın adını anmadıkça yemin olmaz; Allah’a da başkasına da yemini taşır, şüpheyle yemin olmaz. Delilimiz Allah Teâlâ’nın, “Onlardan hoşnut olasınız diye size yemin ederler” sözü, “Şahitlik ederiz ki sen Allah’ın elçisisin, dediler” sözü, sonra “Yeminlerini kalkan edindiler” sözü ve “Sabahleyin devşireceklerine yemin etmişlerdi, istisna da etmiyorlardı” sözüdür. Muhammed der ki:
-t: ¶İstisna ancak yeminde olur. Sözün bir kısmını düşürmek Araplarda kısaltma için câizdir. Bu bilinmiş gibidir; yemin ancak Allah’a olur, anmış gibidirler. “Azmederim” ve “Allah’a azmederim” sözünde azim, vâcip kılmaktır. Allah Teâlâ, “Talâka azmederlerse” buyurur; vâcip kılmak yemindir. Muhammed’in “Ebû Hanîfe’den bilmiyorum” sözüne karşı Hasan onu ondan rivayet etmiştir.
-t: ¶“Üzerime yemin olsun” ve “Allah’ın yemini” sözleri yemini üzerine vâcip kıldığını açıkça söylemektir, yemin de ancak Allah’a olur. Bu Araplarda âdettir; şair, “Allah’ın yemini, senin çaren yok, dedi” der. “Allah’ın vechine andolsun” yemindir; İbn Semâa bunu Ebû Yûsuf’tan, o Ebû Hanîfe’den rivayet eder. “Vech” söylenir, zât kastedilir; Allah Teâlâ, “Rabbinin vechi kalır” ve “O’nun vechinden başka her şey yok olacaktır” buyurur.
-t: ¶Hasan, Ebû Hanîfe’den âdet olmadığı için yemin olmadığını rivayet eder. “Vech” söylenip Allah Teâlâ’dan başkası da kastedilir: “Allah Teâlâ’nın vechini isteyerek yaptı”, yani sevabını denir; şüpheyle yemin olmaz. İbn Şücâ‘, Ebû Hanîfe’den bunun ayaktakımının yeminlerinden olduğunu rivayet eder; organı kastederler demektir, Allah Teâlâ’dan başkasıyla yemin olur.
-k: “Üzerime adak olsun” derken belli bir **ibadeti niyet ederse** o ibadet, etmezse yemin kefareti gerekir.[^1]
-k: “Allah biliyor ki yaptım” diye yalan söyleyen hakkında çoğunluk küfrüne hükmeder; Şümünnî, maksadın **yalanı geçerli kılmak** olduğunu, küfür olmadığını sahih sayar.[^2]
-dk: “Bir şey adayıp adını söyleyen” hadisinin **baş tarafını** araştıranlar bulamamıştır; adı söylenmeyen adağın kefareti hadisini Tirmizî sahih sayar.[^3]
-or: 63:1 | قالوا نشهد انك لرسول الله | “Şahitlik ederiz” sözüne sonraki âyette yemin dendiği için delildir.
-ky: رد 3/716 | adakta niyet
-ky: رد 3/719 | Allah biliyor sözü
-ky: عر 3/153 | adak hadisi
-bs: Helâli kendine haram kılmak
-p: قَالَ: (وَمَنْ حَرَّمَ عَلَى نَفْسِهِ مَا يَمْلِكُهُ فَإِنِ اسْتَبَاحَهُ أَوْ شَيْئًا مِنْهُ لَزِمَتْهُ الْكَفَّارَةُ) وَذَلِكَ مِثْلُ قَوْلِهِ: مَالِي عَلَيَّ حَرَامٌ، أَوْ ثَوْبِي، أَوْ جَارِيَتِي فُلَانَةٌ، أَوْ رُكُوبُ هَذِهِ الدَّابَّةِ وَنَحْوُهُ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «تَحْرِيمُ الْحَلْالِ يَمِينٌ، وَكَفَّارَتُهُ كَفَّارَةُ يَمِينٍ»، وَلِأَنَّهُ أَخْبَرَ عَنْ حُرْمَتِهِ عَلَيْهِ فَقَدْ مَنَعَ نَفْسَهُ عَنْهُ، وَأَمْكَنَ جَعْلُهُ حَرَامًا لِغَيْرِهِ بِإِثْبَاتِ مُوجَبِ الْيَمِينِ،
-p: لِأَنَّ الْيَمِينَ أَيْضًا يَمْنَعُهُ عَنْهُ فَيُجْعَلُ كَذَلِكَ تَحَرُّزًا عَنْ إِلْغَاءِ كَلَامِهِ، وَهَذَا أَوْلَى مِنَ الْحُرْمَةِ الْمُؤَبَّدَةِ، لِأَنَّ لَهُ نَظِيرًا فِي الشَّرْعِ وَهُوَ أَرْفَقُ، ثُمَّ الْحُرْمَةُ تَتَنَاوَلُ الْكُلَّ جُزْءًا جُزْءًا، فَأَيُّ جُزْءٍ اسْتَبَاحَ مِنْهُ حَنِثَ، كَقَوْلِهِ: لَا أَشْرَبُ الْمَاءَ، وَلَوْ وَهَبَهُ أَوْ تَصَدَّقُ بِهِ لَا حَنِثَ عَلَيْهِ، لِأَنَّ الْمُرَادَ بِالتَّحْرِيمِ حُرْمَةُ الِاسْتِمْتَاعِ عُرْفًا لَا حُرْمَةُ الصَّدَقَةِ وَالْهِبَةِ.
-p: قَالَ: (وَلَوْ قَالَ: كُلُّ حَلَالٍ عَلَيَّ حَرَامٌ فَهُوَ عَلَى الطَّعَامِ وَالشَّرَابِ إِلَّا أَنْ يَنْوِيَ غَيْرَهُمَا)، وَقَالَ زُفَرُ: يَحْنَثُ كَمَا فَرَغَ لِأَنَّهُ بَاشَرَ فِعْلًا حَلَالًا وَهُوَ التَّنَفُّسُ.
-p: وَلَنَا أَنَّ الْمَقْصُودَ الْبِرُّ وَلَا يَحْصُلُ عَلَى اعْتِبَارِ الْعُمُومِ فَيَسْقُطُ الْعُمُومُ فَيَنْصَرِفُ إِلَى الطَّعَامِ وَالشَّرَابِ لِأَنَّهُ يُسْتَعْمَلُ فِيمَا يُتَنَاوَلُ عَادَةً، وَلَوْ نَوَى امْرَأَتَهُ دَخَلَتْ مَعَ الْمَأْكُولِ وَالْمَشْرُوبِ وَصَارَ مُولِيًا، وَإِنْ نَوَى امْرَأَتَهُ وَحْدَهَا صُدِّقَ وَلَا يَحْنَثُ بِالْأَكْلِ وَالشُّرْبِ. قَالَ مَشَايِخُنَا هَذَا فِي عُرْفِهِمْ، أَمَّا فِي عُرْفِنَا يَكُونُ طَلَاقًا عُرْفًا، وَيَقَعُ بِغَيْرِ نِيَّةٍ لِأَنَّهُمْ تَعَارَفُوهُ فَصَارَ كَالصَّرِيحِ وَعَلَيْهِ الْفَتْوَى، وَلَوْ قَالَ:
-p: مَالُ فُلَانٍ عَلَيَّ حَرَامٌ فَأَكَلَهُ أَوْ أَنْفَقَهُ حَنِثَ إِلَّا أَنْ يَنْوِيَ أَنَّهُ لَا يَحِلُّ لِيَ لِأَنَّهُ حَرَامٌ فَلَا حِنْثَ عَلَيْهِ، وَلَوْ حَلَفَ لَا يَرْتَكِبُ حَرَامًا فَهُوَ عَلَى الزِّنَا، وَإِنْ كَانَ مَجْبُوبًا فَعَلَى الْقُبْلَةِ الْحَرَامِ وَأَشْبَاهِهَا، وَلَوْ حَلَفَ لَا يَطَأُ حَرَامًا فَوَطِئَ امْرَأَتَهُ حَالَةَ الْحَيْضِ وَالظِّهَارِ لَمْ يَحْنَثْ إِلَّا أَنْ يَنْوِيَهُ، لِأَنَّ الْحُرْمَةَ لِعَارِضٍ لَا أَنَّ الْوَطْءَ حَرَامٌ فِي نَفْسِهِ.
-t: Müellif dedi ki: {Mâlik olduğu bir şeyi kendine haram kılan, onu veya bir kısmını mubah sayarsa kefaret gerekir.} “Malım bana haram”, “elbisem”, “falan câriyem” veya “bu hayvana binmek bana haram” demesi gibidir. Hz. Peygamber, “Helâli haram kılmak yemindir, kefareti yemin kefaretidir” buyurur. Ona haram olduğunu haber vermekle kendini ondan alıkoymuştur. Yeminin gereğini sabit kılarak onu başka sebeple haram kılmak mümkündür;
-t: ¶yemin de onu ondan alıkoyar. Sözü boşa çıkmasın diye böyle sayılır. Bu sürekli haramlıktan daha uygundur; dinde benzeri vardır ve daha kolaydır. Haramlık bütünü parça parça kapsar; hangi parçasını mubah saysa “Suyu içmem” demiş gibi yemini bozar. Onu hibe eder veya sadaka verirse bir şey gerekmez; haram kılmaktan örfte yararlanmanın haramlığı kastedilir, sadakanın ve hibenin değil.
-t: ¶Müellif dedi ki: {“Her helâl bana haram olsun” derse, başkasını niyet etmedikçe yiyecek ve içecek üzerinedir.} Züfer der ki: Sözünü bitirince yemini bozar; helâl bir iş yapmıştır, o da nefes almaktır.
-t: ¶Delilimiz şudur: Maksat yemini tutmaktır; genellikle alınırsa olmaz, genellik düşer, yiyecek ve içeceğe yönelir, âdette ele alınan şeylerde kullanılır. Karısını niyet ederse yenilen ve içilenle birlikte girer, îlâ etmiş olur. Yalnız karısını niyet ederse sözü kabul edilir, yemek ve içmekle bozmaz. Meşâyihimiz dedi ki: Bu onların örfündedir. Bizim örfümüzde âdete göre talâk olur, niyetsiz gerçekleşir; onu âdet edindiler, açık söz gibi oldu, fetva buna göredir. Şöyle derse:
-t: ¶“Falanın malı bana haram olsun” der, sonra ondan yer veya harcarsa bozar; ancak “O bana helâl değildir, çünkü haramdır” demeyi niyet ederse bir şey gerekmez. “Haram işlemem” diye yemin ederse zina üzerinedir; organı kesikse haram öpmek ve benzeri üzerinedir. “Haram birleşmem” der, karısıyla hayız veya zıhâr hâlinde birleşirse niyet etmedikçe bozmaz; haramlık ârızîdir, birleşme kendi özünde haram değildir.
-k: **Şâfiî** burada kefaret gerekmediğini söyler; helâli haram kılmak meşru olanı ters çevirmektir.[^1]
-k: “Şu yemeği **yersem** bana haram olsun” deyip yerse kefaret gerekmez.[^2]
-k: Karısı olmayan kişinin “her helâl bana haram” sözü **yemin** sayılır; yiyip içince kefaret verir.[^3][^4]
-dk: “Helâli haram kılmak yemindir” hadisi için et-Ta‘rîf **kaynak göstermez**.[^5]
-ky: هن 2/320 | Şâfiî
-ky: رد 3/729 | yersem haram olsun
-ky: رد 3/733 | fetva
-ky: رد 3/734 | karısı olmayan
-ky: عر 3/154 | hadis
-bs: Kâfirin yemini ve “Allah dilerse”
-p: قَالَ: (وَمَنْ حَلَفَ حَالَةَ الْكُفْرِ لَا كَفَّارَةَ فِي حِنْثِهِ) لِأَنَّ الْكَافِرَ لَيْسَ بِأَهْلٍ لِلْيَمِينِ لِأَنَّهَا تَعْظِيمُ اللَّهِ تَعَالَى، وَلَا تَعْظِيمَ مَعَ الْكُفْرِ وَلَيْسَ أَهْلًا لِلْكَفَّارَةِ لِأَنَّهَا عِبَادَةٌ حَتَّى تَتَأَدَّى بِالصَّوْمِ، وَلَيْسَ مِنْ أَهْلِهَا وَتَبْطُلُ الْيَمِينُ بِالرِّدَّةِ، فَلَوْ أَسْلَمَ بَعْدَهَا لَا يَلْزَمُهُ حُكْمُهَا لِأَنَّ الرِّدَّةَ تُبْطِلُ الْأَعْمَالَ.
-p: قَالَ: (وَمَنْ قَالَ إِنْ شَاءَ اللَّهُ مُتَّصِلًا بِيَمِينِهِ فَلَا حِنْثَ عَلَيْهِ) وَقَدْ مَرَّ فِي الطَّلَاقِ، وَلَا بُدَّ مِنَ الِاتِّصَالِ لِأَنَّ بِالسُّكُوتِ يَتِمُّ الْكَلَامُ فَالِاسْتِثْنَاءُ بَعْدَهُ يَكُونُ رُجُوعًا وَلَا رُجُوعَ فِي الْيَمِينِ.
-t: Müellif dedi ki: {Küfür hâlinde yemin edene, yemini bozunca kefaret yoktur.} Kâfir yemine ehil değildir; yemin Allah Teâlâ’yı ululamaktır, küfürle ululama olmaz. Kefarete de ehil değildir; kefaret ibadettir, oruçla da ödenir, o buna ehil değildir. Dinden dönmekle yemin bâtıl olur; sonra Müslüman olsa hükmü gerekmez, dinden dönmek amelleri bâtıl kılar.
-t: ¶Müellif dedi ki: {Yeminine bitişik olarak “Allah dilerse” diyene bozma yoktur.} Talâkta geçti. Bitişik olmalıdır; susunca söz tamamlanır, ondan sonraki istisna dönmek olur, yeminde dönmek yoktur.
-k: “Allah dilerse” sözü yalnız yemini değil, **sözle olan** bütün işleri bâtıl kılar; niyet gibi kalple olanı etkilemez.[^1]
-tb: Sözün hükmü
-| Söz | Hüküm |
-| Yemin ederim, ant içerim | Yemin |
-| Üzerime adak olsun | Yemin |
-| Şunu yaparsam dinden uzağım | Yemin |
-| Şunu yaparsam Allah’ın lâneti üzerime | Yemin değil |
-| Bu yemek bana haram | Yiyince kefaret |
-| Yemin ederim, Allah dilerse | Bağlamaz |
-ky: رد 3/742 | istisna
-oz: Küfür olan bir şeye bağlanan söz yemindir, bozunca kefaret gerekir.
-oz: Allah adı anılmadan “yemin ederim” demek de yemindir.
-oz: Helâli kendine haram kılan ondan yararlanınca kefaret verir.
-oz: “Allah dilerse” yemine bitişik olursa yemin bağlamaz.
-al: “Şu evi satarsam kâfir olayım” dedim, sattım. | Yemin olduğunu bilerek dediysen kâfir olmazsın, kefaret verirsin.
-al: “Bir daha kahve bana haram olsun” dedim, içtim. | Kefaret verirsin; kahve haram olmaz.
-al: Yemin ettim, bir süre susup “Allah dilerse” dedim. | Yemin geçerlidir.
-al: “Şunu yaparsam Allah’ın gazabı üzerime olsun” dedim. | Yemin değildir, kefaret gerekmez.
-s: “Zina etmiş olayım” niçin yemin değildir? | Âdet değildir | Haramdır | Uzundur | Gelecektedir || Küfür gibi hiç değişmeyen bir haram da değildir.
-s: “Yemin ederim” sözü niçin yeter? | Yemin Allah’a edilir | Kısadır | Şiirde geçer | Şahit vardır || Anılmasa da bilinmiş sayılır.
-s: Haram kılınan mal niçin sadaka verilebilir? | Maksat yararlanmaktır | Mal azdır | Yoksul ister | Yemin yoktur || Örfte kastedilen kullanmaktır.
-s: Kâfirin yemininde niçin kefaret yoktur? | Kefaret ibadettir | Fakirdir | Bilmez | Küçüktür || İbadete ve ululamaya ehil değildir.
+# 4-043
+## الْإِقْرَارُ بِالزِّنَا | Zinayı ikrar etmek
+g: Zinayı ikrar eden kaç kere söylemelidir? İkrarından dönebilir mi? Devlet başkanı ona ne telkin eder?
+bs: Dört mecliste dört ikrar
+p: (وَيَثْبُتُ بِالْإِقْرَارِ، وَهُوَ أَنْ يُقِرَّ الْعَاقِلُ الْبَالِغُ أَرْبَعَ مَرَّاتٍ فِي أَرْبَعِ مَجَالِسَ يَرُدُّهُ الْقَاضِي فِي كُلِّ مَرَّةٍ حَتَّى لَا يَرَاهُ ثُمَّ يَسْأَلُهُ كَمَا يَسْأَلُ الشُّهُودَ إِلَّا عَنِ الزَّمَانِ، فَإِذَا بَيَّنَ ذَلِكَ لَزِمَهُ الْحَدُّ) أَمَّا اشْتِرَاطُ الْعَقْلِ وَالْبُلُوغِ فَلِأَنَّهُمَا شَرْطٌ لِلتَّكَالِيفِ،
+p: وَأَمَّا اشْتِرَاطُ الْأَرْبَعِ فَلِمَا رُوِيَ «أَنَّ مَاعِزَ بْنَ مَالِكٍ أَقَرَّ عِنْدَ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَأَعْرَضَ عَنْهُ، فَعَادَ فَأَقَرَّ فَأَعْرَضَ عَنْهُ، فَعَادَ الثَّالِثَةَ فَأَقَرَّ فَأَعْرَضَ عَنْهُ، فَعَادَ الرَّابِعَةَ فَأَقَرَّ، فَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: الْآنَ أَقْرَرْتَ أَرْبَعًا فَبِمَنْ؟
+p: وَفِي رِوَايَةٍ: فَأَعْرَضَ عَنْهُ حَتَّى خَرَجَ مِنَ الْمَسْجِدِ ثُمَّ عَادَ» وَالْتَمَسُّكُ بِهِ مِنْ وُجُوهٍ: أَحَدُهَا أَنَّ الْحَدَّ لَوْ وَجَبَ بِالْمَرَّةِ الْوَاحِدَةِ لَمْ يُؤَخِّرْهُ إِلَى الرَّابِعَةِ لِأَنَّهُ لَا يَجُوزُ تَأْخِيرُ الْحَدِّ إِذَا وَجَبَ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَا يَنْبَغِي لِوَالِي حَدٍّ أُتِيَ فِي حَدٍّ مِنْ حُدُودِ اللَّهِ تَعَالَى إِلَّا إِقَامَتُهُ».
+p: الثَّانِي أَنَّ قَوْلَهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْآنَ أَقْرَرْتَ أَرْبَعًا» دَلِيلٌ عَلَى أَنَّ الْمُوجِبَ هُوَ الْإِقْرَارُ أَرْبَعًا، هَذَا هُوَ الْمَفْهُومُ مِنْ فَحْوَى هَذَا الْكَلَامِ. الثَّالِثُ مَا رُوِيَ أَنَّ أَبَا بَكْرٍ رَضِيَ اللَّهُ عَنْهُ لَمَّا أَقَرَّ الثَّالِثَةَ قَالَ لَهُ إِنْ أَقْرَرْتَ الرَّابِعَةَ رَجَمَكَ رَسُولُ اللَّهِ، وَهَذَا دَلِيلٌ عَلَى أَنَّهُمْ عَلِمُوا أَنَّ الرَّابِعَةَ شَرْطٌ لِوُجُوبِ الرَّجْمِ، وَمِثْلُ هَذَا لَا يُعْلَمُ إِلَّا تَوْقِيفًا.
+p: وَكَذَلِكَ رُوِيَ عَنْ أَبِي بُرَيْدَةَ أَنَّهُ قَالَ: «كُنَّا نَتَحَدَّثُ بَيْنَ يَدَيْ رَسُولِ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَنَّ مَاعِزًا لَوْ قَعَدَ فِي بَيْتِهِ بَعْدَ الْمَرَّةِ الثَّالِثَةِ وَلَمْ يُقِرَّ لَمْ يَرْجُمْهُ ﷺ» وَهَذَا دَلِيلٌ عَلَى أَنَّهُمْ عَرَفُوهُ شَرِيعَةً قَبْلَ رَجْمِ مَاعِزٍ؛
+p: وَلِأَنَّ الزِّنَا اخْتُصَّ بِزِيَادَةِ تَأْكِيدٍ لَمْ يَجِبْ فِي غَيْرِهِ مِنَ الْحُدُودِ إِعْظَامًا لِأَمْرِهِ وَتَحْقِيقًا لِمَعْنَى السَّتْرِ كَزِيَادَةِ عَدَدِ الشُّهُودِ وَالسُّؤَالِ عَنْ حَالِ الْمُقِرِّ، فَيُنَاسِبُ أَنْ يَخْتَصَّ بِزِيَادَةِ الْعَدَدِ فِي الْأَقَارِيرِ أَيْضًا وَاشْتِرَاطُ اخْتِلَافِ الْمَجَالِسِ لِمَا رَوَيْنَا، وَلِأَنَّ اتِّحَادَ الْمَجْلِسِ يُؤَثِّرُ فِي جَمِيعِ الْمُتَفَرِّقَاتِ فَتَثْبُتُ شُبْهَةُ الِاتِّحَادِ فِي الْإِقْرَارِ، وَالْمُعْتَبَرُ اخْتِلَافُ مَجْلِسِ الْمُقِرِّ لِأَنَّ الْإِقْرَارَ قَائِمٌ بِهِ دُونَ الْقَاضِي.
+t: {İkrarla da sabit olur; bu, akıllı ve bâliğ kişinin dört mecliste dört kere ikrar etmesidir. Kadı her defasında onu, göremeyeceği yere kadar geri çevirir. Sonra ona zaman dışında, şahitlere sorduğu gibi sorar; bunu açıklarsa had gerekir.} Akıl ve bulûğun şart olması, yükümlülüğün şartı olmalarındandır.
+t: ¶Dört kere şart olması şu rivayet sebebiyledir: Mâiz b. Mâlik Hz. Peygamber’in yanında ikrar etti, o yüz çevirdi. Döndü, ikrar etti, yine yüz çevirdi. Üçüncü kere döndü, ikrar etti, yine yüz çevirdi. Dördüncü kere dönüp ikrar edince Hz. Peygamber, “Şimdi dört kere ikrar ettin, kiminle?” buyurdu.
+t: ¶Bir rivayette, “Mescitten çıkıncaya kadar ondan yüz çevirdi, sonra döndü” denir. Buna birkaç yönden dayanılır. Birincisi: Had bir kereyle vâcip olsaydı onu dördüncüye bırakmazdı; vâcip olunca haddi geciktirmek câiz değildir. Hz. Peygamber, “Bir had valisine, Allah Teâlâ’nın hadlerinden biri getirilince onu uygulamaktan başkası yaraşmaz” buyurur.
+t: ¶İkincisi: Hz. Peygamber’in “Şimdi dört kere ikrar ettin” sözü, gerektirenin dört kere ikrar olduğunun delilidir; bu sözün gidişinden anlaşılan budur. Üçüncüsü: Ebû Bekir’in, üçüncü ikrarından sonra ona, “Dördüncüyü ikrar edersen Allah’ın Resûlü seni recmeder” dediği rivayet edilir. Bu, dördüncünün recmin vâcip olmasının şartı olduğunu bildiklerinin delilidir; böylesi ancak bildirilmekle bilinir.
+t: ¶Ebû Büreyde’den de şöyle dediği rivayet edilir: “Biz Allah’ın Resûlü’nün huzurunda, Mâiz üçüncü kereden sonra evinde oturup ikrar etmeseydi onu recmetmezdi diye konuşurduk.” Bu, Mâiz’in recminden önce bunu bir hüküm olarak bildiklerinin delilidir.
+t: ¶Zina, işinin büyüklüğü ve örtme anlamının gerçekleşmesi için öbür hadlerde vâcip olmayan fazla bir sağlamlaştırmayla ayrılmıştır; şahit sayısının artması ve ikrar edenin hâlinin sorulması gibi. İkrarda da sayı fazlasıyla ayrılması uygundur. Meclislerin değişmesi rivayet ettiğimiz sebeple şarttır. Bir meclis, ayrı şeylerin hepsinde etkilidir, ikrarda birlik şüphesi doğar. Dikkate alınan ikrar edenin meclisidir; ikrar kadı ile değil onunla ayakta durur.
+k: Şâfiî bir kere ikrarı **yeterli** görür; ikrarın tekrarı açıklığı artırmaz, der.[^1]
+dk: Müellifin “Ebû Büreyde” dediği sahâbî, et-Ta‘rîf’in aktardığı rivayetlerde **Büreyde**’dir.[^2]
+dk: “Had valisine … yaraşmaz” rivayetinin aslını et-Ta‘rîf Ebû Hanîfe’nin **senediyle, İbn Mes‘ûd’dan** yakın sözlerle bulmuştur.[^3]
+hd: muslim | أَبِكَ جُنُونٌ | Hz. Peygamber dört ikrardan sonra ikrar edenin aklını sormuştur.
+ky: هن 2/340 | bir ikrar
+ky: عر 3/166 | Büreyde
+ky: عر 3/165 | haddi geciktirmemek
+bs: İkrar edene sorulanlar
+p: فَإِذَا أَقَرَّ أَرْبَعًا عَلَى مَا وَصَفْنَا يَسْأَلُ الْقَاضِي عَنْ حَالِهِ، لِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَالَ لِمَاعِزٍ: أَبِكَ دَاءٌ؟ أَبِكَ خَبَلٌ؟ أَبِكَ جُنُونٌ؟ فَقَالَ لَا، وَبَعَثَ إِلَى قَوْمِهِ فَسَأَلَهُمْ هَلْ تُنْكِرُونَ مِنْ حَالِهِ شَيْئًا؟
+p: قَالُوا: لَا، فَأَمَرَ بِهِ فَرُجِمَ» فَإِذَا عَرَفَ صِحَّةَ عَقْلِهِ سَأَلَهُ عَنِ الزِّنَا لِمَا تَقَدَّمَ فِي الشُّهُودِ، وَلِاحْتِمَالِ أَنَّهُ وَطِئَهَا فِيمَا دُونَ الْفَرْجِ وَاعْتَقَدَهُ زِنًا، «وَلِأَنَّهُ ﷺ قَالَ لِمَاعِزٍ: لَعَلَّكَ لَمَسْتَ، لَعَلَّكَ قَبَّلْتَ، لَعَلَّكَ بَاشَرْتَ»، فَلَمَّا ذَكَرَ مَاعِزٌ النُّونَ وَالْكَافَ قَبِلَ إِقْرَارَهُ، وَيَسْأَلُهُ عَنِ الْمَزْنِيِّ بِهَا لِأَنَّهُ ﷺ قَالَ لِمَاعِزٍ: فَبِمَنْ؟
+p: وَلِجَوَازِ أَنَّهُ وَطِئَ مَنْ لَا يَجِبُ الْحَدُّ بِوَطْئِهَا كَجَارِيَةِ الِابْنِ وَالْجَارِيَةِ الْمُشْتَرَكَةِ وَنَحْوَهِمَا وَهُوَ لَا يَعْلَمُ ذَلِكَ، وَيَسْأَلُهُ عَنِ الْمَكَانِ لِمَا بَيَّنَّا وَلَا يَسْأَلُهُ عَنِ الزَّمَانِ، لِأَنَّ التَّقَادُمَ لَا يَمْنَعُ قَبُولَ الْإِقْرَارِ لِمَا بَيَّنَّا، وَقِيلَ يَسْأَلُهُ لِجَوَازِ أَنَّهُ زَنَى حَالَةَ الصِّغَرِ، فَإِذَا بَيَّنَ ذَلِكَ لَزِمَهُ الْحَدُّ لِتَمَامِ الْحُجَّةِ وَلِمَا رَوَيْنَا.
+t: Anlattığımız gibi dört kere ikrar edince kadı hâlini sorar. Rivayete göre Hz. Peygamber Mâiz’e, “Sende bir hastalık mı var? Aklında bozukluk mu var? Delilik mi var?” dedi. O, “Hayır” dedi. Kavmine haber gönderip, “Hâlinde yadırgadığınız bir şey var mı?” diye sordu.
+t: ¶“Hayır” dediler; emretti, recmedildi. Aklının sağlam olduğunu öğrenince, şahitlerde geçtiği gibi ona zinayı sorar. Fercin dışında birleşip onu zina sanmış olabilir. Hz. Peygamber Mâiz’e, “Belki dokundun, belki öptün, belki tenine değdin” dedi; Mâiz açık sözü anınca ikrarını kabul etti. Kiminle zina ettiğini de sorar; Hz. Peygamber Mâiz’e, “Kiminle?” dedi.
+t: ¶Oğlunun câriyesi ve ortak câriye gibi, birleşmesiyle had gerekmeyen biriyle birleşmiş ve bunu bilmiyor da olabilir. Açıkladığımız sebeple yeri de sorar, zamanı sormaz; zamanın geçmesi açıkladığımız gibi ikrarın kabulünü engellemez. Soracağı da söylendi; çocukken zina etmiş olabilir. Bunu açıklarsa delil tamamlandığı ve rivayet ettiğimiz için had gerekir.
+k: Öbür taraf zinayı **inkâr ederse** veya “karım” diye iddia edilirse şüphe doğar, had düşer.[^1][^2]
+dk: Müellif açık sözü Mâiz’in söylediğini yazar; et-Ta‘rîf, rivayetlerde onu **Hz. Peygamber’in sorduğunu** belirtir.[^3]
+hd: bukhari | لَعَلَّكَ قَبَّلْتَ أَوْ غَمَزْتَ أَوْ نَظَرْتَ | İkrar edene sözünü geri alacak yol gösterilmesinin delilidir.
+ky: رد 4/29 | inkâr
+ky: رد 4/10 | “karım” iddiası
+ky: عر 3/167 | açık söz
+bs: İkrardan dönmek
+p: قَالَ: (وَإِذَا رَجَعَ عَنْ إِقْرَارِهِ قَبْلَ الْحَدِّ أَوْ فِي وَسَطِهِ خُلِّيَ سَبِيلُهُ) لِأَنَّ رُجُوعَهُ إِخْبَارٌ يَحْتَمِلُ الصِّدْقَ كَالْإِقْرَارِ وَلَا مُكَذِّبَ لَهُ. فَتَحَقَّقَتِ الشُّبْهَةُ لِتَعَارُضِ الْإِقْرَارِ بِالرُّجُوعِ، بِخِلَافِ الْقِصَاصِ وَحَدِّ الْقَذْفِ لِأَنَّهُ حَقُّ الْعَبْدِ فَإِنَّهُ يُكَذِّبُهُ فَلَا مُعَارِضَ لِإِقْرَارِ الْأَوَّلِ.
+p: وَرُوِيَ: «أَنَّ مَاعِزًا لَمَّا مَسَّهُ حَرُّ الْحِجَارَةِ هَرَبَ، فَذُكِرَ ذَلِكَ لِلنَّبِيِّ ﷺ، فَقَالَ: هَلَّا خَلَّيْتُمْ سَبِيلَهُ» فَجَعَلَ الْهَرَبَ الدَّالَّ عَلَى الرُّجُوعِ مُسْقِطًا لِلْحَدِّ فَلَأَنْ يَسْقُطَ بِصَرِيحِ الرُّجُوعِ أَوْلَى.
+p: (وَيُسْتَحَبُّ لِلْإِمَامِ أَنْ يُلَقِّنَهُ الرُّجُوعَ كَقَوْلِهِ لَهُ: لَعَلَّكَ وَطِئْتَ بِشُبْهَةٍ، أَوْ قَبَّلْتَ، أَوْ لَمَسْتَ) لِمَا رَوَيْنَا وَاحْتِيَالًا لِلدَّرْءِ. وَرُوِيَ «أَنَّهُ ﷺ أُتِيَ بِسَارِقٍ فَقَالَ لَهُ: مَا إِخَالُكَ سَرَقْتَ» وَفِيهِ دَلِيلٌ عَلَى جَوَازِ التَّلْقِينِ وَعَلَى سُقُوطِ الْحَدِّ بِالرُّجُوعِ وَإِلَّا لَمَا أَفَادَ التَّلْقِينُ.
+p: وَإِذَا أَقَرَّ الْخَصِيُّ بِالزِّنَا يُحَدُّ لِأَنَّهُ قَادِرٌ عَلَى الْإِيلَاجِ لِسَلَامَةِ آلَتِهِ، وَلَوْ أَقَرَّ الْمَجْبُوبُ لَا يُحَدُّ لِكَذِبِهِ قَطْعًا، وَكَذَلِكَ الشَّهَادَةُ عَلَيْهِمَا، وَلَا يُحَدُّ الْأَخْرَسُ بِالْإِقْرَارِ إِشَارَةً لِلشُّبْهَةِ، وَإِذَا أَقَرَّ أَنَّهُ زَنَى بِامْرَأَةٍ غَائِبَةٍ أُقِيمَ عَلَيْهِ الْحَدُّ اسْتِحْسَانًا، وَالْقِيَاسُ أَنْ لَا يُحَدَّ حَتَّى تَحْضُرَ لِجَوَازِ أَنَّهَا تَدَّعِي شُبْهَةً لِسُقُوطِ الْحَدِّ.
+p: وَجْهُ الِاسْتِحْسَانِ أَنَّ مَاعِزًا أَقَرَّ بِالزِّنَا بِامْرَأَةٍ غَائِبَةٍ فَرَجَمَهُ ﷺ قَبْلَ إِحْضَارِهَا. الْمَقْضِيُّ بِرَجْمِهِ إِذَا قَتَلَهُ إِنْسَانٌ أَوْ فَقَأَ عَيْنَهُ لَا شَيْءَ عَلَيْهِ، وَلَوْ قَتَلَهُ قَبْلَ الْقَضَاءِ يَجِبُ الْقِصَاصُ فِي الْعَمْدِ وَالدِّيَةُ فِي الْخَطَأِ لِأَنَّهُ إِنَّمَا يَصِيرُ مُبَاحَ الدَّمِ بِالْقَضَاءِ.
+t: Müellif dedi ki: {Hadden önce veya ortasında ikrarından dönerse salıverilir}; dönmesi, ikrar gibi doğru olabilecek bir haberdir, onu yalanlayan yoktur. İkrarla dönme çatıştığı için şüphe gerçekleşir. Kısas ve iftira cezası böyle değildir; kul hakkıdır, kul onu yalanlar, ilk ikrarın karşıtı yoktur.
+t: ¶Rivayete göre Mâiz’e taşların acısı değince kaçtı, bu Hz. Peygamber’e anlatılınca, “Onu bıraksaydınız ya” buyurdu. Dönmeyi gösteren kaçışı haddi düşüren saydı; açıkça dönmekle düşmesi öncelikle olur.
+t: ¶{Devlet başkanının ona, “Belki şüpheyle birleştin, belki öptün veya dokundun” gibi dönmeyi telkin etmesi müstehaptır}; rivayet ettiğimiz ve düşürmeye çare aramak içindir. Rivayete göre Hz. Peygamber’e bir hırsız getirildi, ona, “Çaldığını sanmıyorum” dedi. Bunda telkinin câiz olduğunun ve haddin dönmekle düştüğünün delili vardır; yoksa telkin fayda vermezdi.
+t: ¶Hadım edilmiş kişi zinayı ikrar ederse had vurulur, organı sağlamdır, birleşebilir. Organı kesik kişi ikrar ederse vurulmaz, kesin yalandır; ikisi aleyhine şahitlik de böyledir. Dilsize işaretle ikrarı sebebiyle şüpheden dolayı had vurulmaz. Gâib bir kadınla zina ettiğini ikrar ederse istihsanla had vurulur; kıyas kadın gelinceye kadar vurulmamasıdır, haddi düşürecek bir şüphe iddia edebilir.
+t: ¶İstihsanın sebebi şudur: Mâiz gâib bir kadınla zinayı ikrar etti, Hz. Peygamber kadın getirilmeden onu recmetti. Recmine hükmedileni bir insan öldürür veya gözünü çıkarırsa ona bir şey gerekmez. Hükümden önce öldürürse kasıtta kısas, hatada diyet vâcip olur; kanı ancak hükümle mubah olur.
+k: İkrarı **inkâr etmek** ve muhsanlık ikrarından dönmek de dönmedir; içki ve hırsızlıkta da böyledir, çalınan mal yine ödenir.[^1]
+k: Hükümden sonra izinsiz öldürene kısas ve diyet gerekmese de devlet başkanının önüne geçtiği için **ta‘zîr edilir**.[^2]
+hd: abudawud | هَلاَّ تَرَكْتُمُوهُ لَعَلَّهُ أَنْ يَتُوبَ | Kaçışın haddi düşürdüğünü gösterir.
+hd: abudawud | مَا إِخَالُكَ سَرَقْتَ | Hırsızlıkta da dönmenin telkin edildiğini gösterir.
+tb: İkrar edenin hâli
+| Hâl | Had |
+| Dört ayrı mecliste ikrar | Vurulur |
+| Bir mecliste dört ikrar | Vurulmaz |
+| Had sırasında dönme veya kaçma | Düşer |
+| Dilsizin işareti | Vurulmaz |
+| Üzerinden yıllar geçen ikrar | Vurulur |
+ky: رد 4/10 | inkâr etmek
+ky: رد 4/11 | ta‘zîr
+oz: Zinada ikrar dört ayrı mecliste dört keredir.
+oz: Kadı ikrar edeni geri çevirir, aklını ve işin ayrıntısını sorar.
+oz: Dönmek ve kaçmak haddi düşürür.
+oz: Dönmeyi telkin etmek müstehaptır.
+al: Zinayı bir kere ikrar ettim. | Had gerekmez, dört ayrı mecliste ikrar şarttır.
+al: Dört kere ikrar ettim, sonra pişman olup vazgeçtim. | Had düşer.
+al: Yirmi yıl önceki günahımı ikrar etsem süre geçmiş sayılır mı? | Sayılmaz, süre ikrarı engellemez. İkrardan sonra dönersen had düşer.
+al: Hırsızlığımı ikrar ettim, sonra döndüm. | El kesilmez, malı ödersin.
+s: İkrar niçin dört keredir? | Mâiz hadisi | Kolaylık | Kıyas | Örf || Hz. Peygamber ilk üçünde yüz çevirdi.
+s: İkrarda zaman niçin sorulmaz? | Süre ikrarı düşürmez | Unutulmuştur | Kadı bilir | Gizlidir || İnsan kendine düşmanlık etmez.
+s: Kısasta ikrardan dönmek niçin geçersizdir? | Kul onu yalanlar | Süre geçer | Azdır | Yemindir || Kul hakkında karşı taraf vardır.
+s: Dilsizin işareti niçin yetmez? | Şüphe vardır | Kabadır | Uzundur | Geçtir || Hadler şüpheyle düşer.
 
-# 4-030
-## الْيَمِينُ فِي الْخُرُوجِ وَالْإِذْنِ | Çıkmak, gitmek ve izin üzerine yemin
-g: Çıkmamaya yemin eden taşınarak çıkarılırsa ne olur? “İznim olmadan” sözü her çıkışı kapsar mı?
-bs: Çıkmak ve gitmek
-p: فَصْلٌ الْخُرُوجُ: هُوَ الِانْفِصَالُ مِنَ الدَّاخِلِ إِلَى الْخَارِجِ، وَالدُّخُولُ: الِانْفِصَالُ مِنَ الْخَارِجِ إِلَى الدَّاخِلِ، فَعَلَى أَيِّ وَصْفٍ وُجِدَ كَانَ خُرُوجًا، سَوَاءٌ كَانَ رَاكِبًا أَوْ مَاشِيًا مِنَ الْبَابِ أَوْ مِنَ السَّطْحِ أَوْ مِنْ ثُقْبٍ فِي الْحَائِطِ أَوْ تَسَوَّرَ الْحَائِطَ، إِلَّا أَنْ يَقُولَ مِنْ بَابِ الدَّارِ، فَلَا يَحْنَثُ إِلَّا بِالْخُرُوجِ مِنَ الْبَابِ.
-p: قَالَ: (حَلَفَ لَا يَخْرُجُ فَأَمَرَ رَجُلًا فَأَخْرَجَهُ حَنِثَ) لِأَنَّ الْفِعْلَ مُضَافٌ إِلَيْهِ بِالْأَمْرِ كَمَا إِذَا رَكِبَ دَابَّةً فَخَرَجَتْ بِهِ. (وَإِنْ أَخْرَجَهُ مُكْرَهًا لَا يَحْنَثُ) لِعَدَمِ إِضَافَةِ الْفِعْلِ إِلَيْهِ لِعَدَمِ الْأَمْرِ وَهُوَ مُخْرَجٌ وَلَيْسَ بِخَارِجٍ. وَقِيلَ إِنْ قَدَرَ عَلَى الِامْتِنَاعِ حَنِثَ عِنْدَ مُحَمَّدٍ لِأَنَّهُ لَمَّا لَمْ يَمْتَنِعْ مَعَ الْقُدْرَةِ صَارَ كَأَنَّهُ فَعَلَ الدُّخُولَ كَرُكُوبِ الدَّابَّةِ.
-p: وَعَنْ أَبِي يُوسُفَ رَحِمَهُ اللَّهُ أَنَّهُ لَا يَحْنَثُ، وَهُوَ الصَّحِيحُ لِأَنَّهُ لَيْسَ بِدَاخِلٍ. وَرَوَى مُحَمَّدٌ عَنْ أَبِي يُوسُفَ لَوْ حَمَلَهُ بِرِضَاهُ لَا بِأَمْرِهِ لَا يَحْنَثُ لِأَنَّهُ لَيْسَ بِفَاعِلٍ لِلدُّخُولِ، وَالْيَمِينُ مُنْعَقِدَةٌ عَلَى الْفِعْلِ دُونَ الرِّضَا وَالْإِرَادَةُ، أَوْ نَقُولُ: الْفِعْلُ إِنَّمَا يُضَافُ إِلَيْهِ بِأَمْرِهِ. وَقِيلَ: يَحْنَثُ وَالْحَلِفُ عَلَى الدُّخُولِ عَلَى هَذِهِ الْوُجُوهِ.
-p: قَالَ: (حَلَفَ لَا يَخْرُجُ إِلَّا إِلَى جِنَازَةٍ فَخَرَجَ إِلَيْهَا ثُمَّ أَتَى حَاجَةً أُخْرَى لَمْ يَحْنَثْ) لِأَنَّهُ لَمْ يُوجَدِ الْخُرُوجُ لِغَيْرِ مَا حَلَفَ عَلَيْهِ، وَإِنَّمَا خَرَجَ إِلَى الْجِنَازَةِ وَأَنَّهُ مُسْتَثْنًى مِنَ الْيَمِينِ، وَالْإِتْيَانُ بَعْدَ ذَلِكَ لَيْسَ بِخُرُوجٍ. (حَلَفَ لَا يَخْرُجُ إِلَى مَكَّةَ فَخَرَجَ يُرِيدُهَا ثُمَّ رَجَعَ حَنِثَ) لِوُجُودِ الْخُرُوجِ قَاصِدًا إِلَيْهَا.
-p: قَالَ: (وَكَذَلِكَ الذَّهَابُ فِي الْأَصَحِّ) لِأَنَّهُ عِبَارَةٌ عَنِ الِانْتِقَالِ وَالذَّهَابِ مِنْ مَوْضِعِهِ، قَالَ تَعَالَى: ﴿إِنَّمَا يُرِيدُ اللَّهُ لِيُذْهِبَ عَنْكُمُ الرِّجْسَ أَهْلَ الْبَيْتِ﴾ أَيْ يُزِيلَهُ عَنْكُمْ فَأَشْبَهَ الْخُرُوجَ، (وَفِي الْإِتْيَانِ لَا يَحْنَثُ حَتَّى يَدْخُلَهَا) لِأَنَّ الْإِتْيَانَ الْوُصُولُ، قَالَ تَعَالَى: ﴿فَأْتِيَا فِرْعَوْنَ﴾ وَالْمُرَادُ الْوُصُولُ إِلَيْهِ، وَيُقَالُ فِي الْعُرْفِ: خَرَجْتُ إِلَى بَلَدِ كَذَا وَلَمْ آتِهِ،
-p: أَيْ قَصَدْتُهُ بِالْخُرُوجِ وَلَمْ أَصِلْ إِلَيْهِ، وَالذَّهَابُ كَالْخُرُوجِ فِي الِاسْتِعْمَالِ أَيْضًا. حَلَفَ لَا يَخْرُجُ مِنْ هَذَا الْبَيْتِ فَأَخْرَجَ يَدَيْهِ وَقَدَمَيْهِ وَهُوَ قَاعِدٌ لَمْ يَحْنَثْ لِأَنَّهُ لَا يُسَمَّى خَارِجًا، وَلَوْ كَانَ مُسْتَلْقِيًا عَلَى ظَهْرِهِ أَوْ بَطْنِهِ أَوْ عَلَى جَنْبِهِ يَحْنَثُ بِخُرُوجِ أَكْثَرِ جَسَدِهِ إِقَامَةً لِلْأَكْثَرِ مَقَامَ الْكُلِّ.
-t: Fasıl. Çıkmak, içeriden dışarıya ayrılmaktır; girmek, dışarıdan içeriye ayrılmaktır. Hangi biçimde olursa olsun çıkıştır: binekli veya yaya, kapıdan, damdan, duvardaki delikten veya duvarı aşarak olması birdir. Ancak “evin kapısından” derse yalnız kapıdan çıkmakla yemini bozar.
-t: ¶Müellif dedi ki: {Çıkmamaya yemin eder, birine emreder, o da onu çıkarırsa bozar}; iş emirle ona izafe edilir, bineğe binip onunla çıkması gibi. {Onu zorla çıkarırsa bozmaz}; emir olmadığı için iş ona izafe edilmez, o çıkarılmıştır, çıkmış değildir. Karşı koyabiliyorsa Muhammed’e göre bozacağı söylendi; gücü varken karşı koymayınca bineğe binmek gibi girme işini yapmış gibidir.
-t: ¶Ebû Yûsuf’tan bozmadığı nakledilir, sahih olan budur; o girmiş değildir. Muhammed, Ebû Yûsuf’tan, emriyle değil rızasıyla taşırsa bozmayacağını rivayet eder; girme işini yapan değildir. Yemin fiil üzerine kurulmuştur, rıza ve istek üzerine değil. Yahut deriz ki: Fiil ona ancak emriyle izafe edilir. Bozacağı da söylendi. Girmek üzerine yemin de bu biçimlere göredir.
-t: ¶Müellif dedi ki: {Cenaze dışında çıkmamaya yemin eder, cenazeye çıkar, sonra başka bir ihtiyacını görürse bozmaz}; yemin ettiği şeyden başkası için çıkmak bulunmamıştır, cenazeye çıkmıştır, bu yeminden istisna edilmiştir. Ondan sonra gitmek çıkmak değildir. {Mekke’ye çıkmamaya yemin eder, oraya gitmek isteyerek çıkar, sonra dönerse bozar}; oraya niyetle çıkış bulunmuştur.
-t: ¶Müellif dedi ki: {En sahih görüşe göre gitmek de böyledir}; taşınmak ve yerinden gitmek demektir. Allah Teâlâ, “Allah ancak sizden kiri gidermek ister, ey ev halkı” buyurur, yani onu sizden kaldırmak; çıkmaya benzer. {Varmakta oraya girmedikçe bozmaz}; varmak ulaşmaktır. Allah Teâlâ, “Firavun’a varın” buyurur, maksat ona ulaşmaktır. Örfte, “Falan beldeye çıktım, varamadım” denir;
-t: ¶yani çıkmakla ona yöneldim, ulaşamadım. Gitmek de kullanımda çıkmak gibidir. Bu evden çıkmamaya yemin edip otururken iki elini ve iki ayağını çıkarırsa bozmaz, ona çıkmış denmez. Sırtüstü, yüzüstü veya yan yatıyorsa bedeninin çoğu çıkmakla bozar; çok, bütünün yerine konur.
-k: Zorla çıkarılan kişinin yemini **sona ermez**: Sonra kendi isteğiyle çıkarsa bozar.[^1][^2]
-k: “Gitmek” sözünün çıkmak gibi olduğunu el-Hidâye de **en sahih** görüş sayar.[^3]
-or: 26:16 | فاتيا فرعون فقولا | Varmanın ulaşmak demek olduğunu gösterir.
-ky: رد 3/754 | zorla çıkarılma
-ky: رد 3/755 | niyetin vakti
-ky: هن 2/323 | gitmek
-bs: Evden ayrılma ve geçerli sebep
-p: وَعَنْ أَبِي يُوسُفَ فِيمَنْ حَلَفَ لَا يَخْرُجُ مِنْ دَارِ كَذَا فَهُوَ عَلَى الْخُرُوجِ بِبَدَنِهِ، وَلَوْ قَالَ: مِنْ هَذِهِ الدَّارِ فَهُوَ عَلَى النُّقْلَةِ بِبَدَنِهِ وَأَهْلِهِ، هَذَا هُوَ الْعُرْفُ. وَلَوْ حَلَفَ عَلَى امْرَأَتِهِ أَنْ لَا تَخْرُجَ فِي غَيْرِ حَقٍّ فَهُوَ مَا يَعُدُّهُ النَّاسُ حَقًّا فِي اسْتِعْمَالِهِمْ دُونَ الْوَاجِبِ كَزِيَارَةِ الْوَالِدَيْنِ وَذَوِي الْأَرْحَامِ وَأَعْرَاسِهِمْ وَعِيَادَتِهِمْ وَنَحْوِهِ.
-p: وَعَنْ أَبِي يُوسُفَ حَلَفَ لَا تَخْرُجُ إِلَّا إِلَى أَهْلِهَا فَأَبَوَاهَا لَا غَيْرُ، فَإِنْ عُدِمَا فَكُلُّ ذِي رَحِمٍ مَحْرَمٍ مِنْهَا وَأُمُّهَا الْمُطَلَّقَةُ أَهْلُهَا، فَإِنْ كَانَ أَبُوهَا مُتَزَوِّجًا بِغَيْرِ أُمِّهَا وَأُمُّهَا كَذَلِكَ فَأَهْلُ مَنْزِلِ أَبِيهَا لَا مَنْزِلِ أُمِّهَا.
-p: حَلَفَ لَا يَخْرُجُ إِلَى بَغْدَادَ فَخَرَجَ مِنْ بَيْتِهِ لَا يَحْنَثُ مَا لَمْ يُجَاوِزِ الْعِمْرَانَ قَاصِدًا بَغْدَادَ، بِخِلَافِ الْخُرُوجِ إِلَى الْجِنَازَةِ حَيْثُ يَحْنَثُ بِنَفْسِ الْخُرُوجِ، لِأَنَّ الْخُرُوجَ إِلَى بَغْدَادَ سَفَرٌ، وَلَا سَفَرَ حَتَّى يُجَاوِزَ الْعُمْرَانَ، وَلَا كَذَلِكَ الْخُرُوجُ إِلَى الْجِنَازَةِ.
-t: Ebû Yûsuf’tan, “Falan evden çıkmam” diye yemin edenin bedeniyle çıkmasına, “Bu evden” derse bedeni ve ailesiyle taşınmasına yorulacağı nakledilir; örf budur. Karısına haksız yere çıkmaması için yemin ederse, bu insanların kullanımda hak saydığıdır, vâcip olan değil: anneyi babayı ve yakınları ziyaret, düğünleri, hastalıkta yoklamaları ve benzeri gibi.
-t: ¶Ebû Yûsuf’tan, karısının ancak ailesine çıkmasına yemin ederse bunun yalnız anne ve babası olduğu nakledilir. Onlar yoksa bütün mahrem yakınlarıdır; boşanmış annesi de ailesidir. Babası annesinden başkasıyla, annesi de başkasıyla evliyse ailesi babasının evidir, annesinin evi değildir.
-t: ¶Bağdat’a çıkmamaya yemin eder, evinden çıkarsa Bağdat’a niyetle yapıları geçmedikçe bozmaz. Cenazeye çıkmak böyle değildir, onda çıkmakla bozar. Bağdat’a çıkmak yolculuktur, yapıları geçmedikçe yolculuk olmaz; cenazeye çıkmak böyle değildir.
-k: Fetva metni yapıları geçme şartını orayla arasında **yolculuk mesafesi** varsa arar; daha yakınsa evden ayrılmakla bozar.[^1]
-ky: رد 3/756 | yapıları geçmek
-bs: “İznim olmadan”
-p: (حَلَفَ لَا تَدْخُلُ امْرَأَتُهُ إِلَّا بِإِذْنِهِ فَلَا بُدَّ مِنَ الْإِذْنِ فِي كُلِّ مَرَّةٍ) لِأَنَّ النَّهْيَ يَتَنَاوَلُ عُمُومَ الدَّخَلَاتِ إِلَّا دَخْلَةً مَقْرُونَةً بِإِذْنِهِ فَصَارَ كَقَوْلِهِ: إِلَّا رَاكِبَةً، وَإِلَّا مُنْتَقِبَةً فَإِنَّهُ يَشْتَرِطُ ذَلِكَ فِي كُلِّ مَرَّةٍ كَذَا هَذَا، وَلَوْ نَوَى الْإِذْنَ مَرَّةً صُدِّقَ لِأَنَّهُ مُحْتَمَلُ كَلَامِهِ.
-p: وَعَنْ أَبِي يُوسُفَ أَنَّهُ لَا يُصَدَّقُ قَضَاءً لِأَنَّهُ خِلَافُ الظَّاهِرِ، وَكَذَلِكَ الْيَمِينُ عَلَى الْخُرُوجِ، وَلَوْ قَالَ: كُلَّمَا أَرَدْتِ. فَخَرَجَتْ مَرَّةً بَعْدَ أُخْرَى لَا يَحْنَثُ، وَإِنْ نَهَاهَا بَعْدَ ذَلِكَ فَخَرَجَتْ حَنِثَ.
-p: (وَلَوْ قَالَ: إِلَّا أَنْ آذَنَ لَكِ يَكْفِيهِ إِذْنٌ وَاحِدٌ) وَكَذَلِكَ حَتَّى آذَنَ لَكِ لِأَنَّهُ جَعَلَ الْإِذْنَ غَايَةً لِيَمِينِهِ لِأَنَّهَا كَلِمَةُ الْغَايَةِ فَانْتَهَتِ الْيَمِينُ لِوُجُودِ الْغَايَةِ، وَلَوْ أَذِنَ لَهَا وَهِيَ نَائِمَةٌ صَحَّ كَمَا لَوْ كَانَتْ صَمَّاءَ، وَقِيلَ: لَا يَصِحُّ لِعَدَمِ حُصُولِ الْعِلْمِ، وَلَوْ أَذِنَ لَهَا وَلَمْ تَعْلَمْ فَدَخَلَتْ حَنِثَ، قَالَ أَبُو يُوسُفَ: لَا يَحْنَثُ لِأَنَّ الْإِذْنَ إِطْلَاقٌ وَإِنَّهُ يَتِمُّ الْإِذْنُ كَالرِّضَا.
-p: وَلَهُمَا أَنَّ الْإِذْنَ هُوَ الْإِعْلَامُ وَلَمْ يُوجَدْ لِأَنَّهُ لَا يَتَحَقَّقُ الْإِعْلَامُ بِدُونِ الْعِلْمِ وَالْإِفْهَامِ، بِخِلَافِ الرِّضَا فِيمَا إِذَا قَالَ: إِلَّا بِرِضَايَ، ثُمَّ قَالَ: رَضِيتُ وَلَمْ تَسْمَعْ، لِأَنَّ الرِّضَا إِزَالَةُ الْكَرَاهَةِ، وَأَنَّهُ يَتَحَقَّقُ بِدُونِ السَّمَاعِ وَالْعِلْمِ لِأَنَّهُ فِعْلُ الْقَلْبِ، وَلَوْ قَالَ: إِلَّا بِأَمْرِي فَأَمَرَهَا وَلَمْ تَسْمَعْ فَدَخَلَتْ حَنِثَ بِالْإِجْمَاعِ، لِأَنَّ الْأَمْرَ إِلْزَامُ الْمَأْمُورِ فَلَا بُدَّ مِنَ السَّمَاعِ كَأَوَامِرِ الشَّرْعِ.
-p: حَلَفَ لَا تَخْرُجُ بِغَيْرِ عِلْمِهِ فَخَرَجَتْ وَهُوَ يَرَاهَا فَلَمْ يَمْنَعْهَا لَمْ يَحْنَثْ، فَإِنْ أَذِنَ لَهَا بِالْخُرُوجِ فَخَرَجَتْ بِغَيْرِ عِلْمِهِ. قَالَ مُحَمَّدٌ: لَا يَحْنَثُ لِأَنَّهُ لَمَّا أَذِنَ لَهَا فَقَدْ عَلِمَ أَنَّهَا تَخْرُجُ فَكَانَ الْخُرُوجُ بِعِلْمِهِ.
-t: {Karısının izni olmadan girmemesine yemin ederse her defasında izin gerekir}; yasak bütün girişleri kapsar, iznine bitişik giriş dışında. “Binekli olarak dışında” veya “peçeli olarak dışında” demesi gibidir, her defasında şarttır, bu da böyledir. Bir kere izni niyet ederse sözü kabul edilir, sözü bunu taşır.
-t: ¶Ebû Yûsuf’tan hükümde kabul edilmeyeceği nakledilir, görünene aykırıdır. Çıkmak üzerine yemin de böyledir. “Her istediğinde” derse, kadın arka arkaya çıksa bozmaz; bundan sonra yasaklar da çıkarsa bozar.
-t: ¶{“Sana izin vermem dışında” derse bir izin yeter.} “Sana izin verene kadar” da böyledir; izni yeminin sonu yapmıştır, bu sonu gösteren sözdür, son bulununca yemin biter. Uyurken izin verirse sahihtir, sağır olması gibi. Bilgi olmadığı için sahih olmadığı da söylendi. İzin verir, kadın bilmeden girerse bozar. Ebû Yûsuf der ki: Bozmaz; izin serbest bırakmaktır, rıza gibi izin verenle tamamlanır.
-t: ¶İkisinin delili: İzin bildirmektir, bulunmamıştır; bilgi ve anlatma olmadan bildirme gerçekleşmez. “Rızam olmadan” deyip sonra “razı oldum” dese, kadın duymasa rıza böyle değildir; rıza hoşnutsuzluğu gidermektir, duyma ve bilme olmadan gerçekleşir, kalbin işidir. “Emrim olmadan” deyip emreder, kadın duymadan girerse icmâ ile bozar; emir emredileni bağlamaktır, dinin emirlerinde olduğu gibi duyma gerekir.
-t: ¶Bilgisi olmadan çıkmamasına yemin eder, kadın onun gözü önünde çıkar, o da engel olmazsa bozmaz. Çıkmasına izin verir, kadın onun bilgisi olmadan çıkarsa Muhammed der ki: Bozmaz; izin verince çıkacağını bilmiştir, çıkış bilgisiyle olmuştur.
-k: Bir kere izni niyet etmek **Allah ile arasında** kabul edilir, hükümde edilmez.[^1][^2]
-k: Yangın, boğulma ve **ayrılmayı gerektiren** durumda çıkış bu yemine girmez. Kadın bir kere izinsiz çıkınca yemin biter.[^2][^3]
-k: “Her çıktığında izin verdim” dedikten sonra yasaklarsa yasağın geçerli olduğu Muhammed’in sözüdür, **fetva da buna göredir**.[^3]
-tb: İzin sözleri
-| Söz | Kaç izin? |
-| “İznim olmadan” | Her defa |
-| “İzin vermem dışında” | Bir kere |
-| “İzin verene kadar” | Bir kere |
-| “Bilgim olmadan” | Görüp engellememek yeter |
-ky: هن 2/323 | izne niyet
-ky: رد 3/759 | girmeyen çıkışlar
-ky: رد 3/760 | sonradan yasaklama
-oz: Kendi emriyle taşınarak çıkan yemini bozar, zorla çıkarılan bozmaz.
-oz: “Çıkmam” niyetle ayrılınca, “varmam” ulaşınca bozulur.
-oz: “İznim olmadan” sözü her çıkış için izin ister.
-oz: İzin bildirilmedikçe izin sayılmaz.
-al: “Ankara’ya çıkmam” dedim, yola çıkıp döndüm. | Yapıları o niyetle geçtiysen bozdun.
-al: “Ankara’ya varmam” dedim, yarı yoldan döndüm. | Bozmadın.
-al: “İznim olmadan çıkarsan” dedim, bir kere izin verdim, ikinci kere kendisi çıktı. | Yemin bozulur.
-al: İzin verdim ama ona söylemedim, çıktı. | Bozulur; Ebû Yûsuf bozulmaz der.
-s: Zorla çıkarılan niçin bozmaz? | İş ona ait değildir | Uyuyordur | Yemin boştur | Niyet yoktur || Emretseydi iş ona geçerdi.
-s: Cenazeden sonra çarşıya giden niçin bozmaz? | Çıkışı cenaze içindir | Çarşı yakındır | Unutmuştur | Yemin bitmiştir || Sonraki yürüyüş yeni çıkış değildir.
-s: “Varmak” ile “çıkmak” niçin ayrılır? | Varmak ulaşmaktır | Uzaklık farkı | Binek farkı | Dil farkı yoktur || Çıkmakta ayrılmak yeter.
-s: Rıza niçin duyulmadan geçerlidir? | Kalbin işidir | Yazılıdır | Âdettir | Kısadır || İzin ise bildirmektir.
+# 4-044
+## إِقَامَةُ حَدِّ الزِّنَا | Zina haddinin uygulanması
+g: Recm nasıl başlar? Şahitler taş atmaktan kaçınırsa ne olur? Celde nasıl vurulur?
+bs: Recm ve şahitlerin başlaması
+p: فَصْلٌ (وَحَدُّ الزَّانِي إِنْ كَانَ مُحْصَنًا الرَّجْمُ بِالْحِجَارَةِ حَتَّى يَمُوتَ) لِحَدِيثِ مَاعِزٍ أَنَّهُ ﷺ رَجَمَهُ وَكَانَ مُحْصَنًا. وَقَالَ ﷺ: «لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِثَلَاثٍ وَذَكَرَ مِنْهَا أَوْ زِنًا بَعْدَ إِحْصَانٍ» وَالنَّبِيُّ ﷺ رَجَمَ الْغَامِدِيَّةَ.
+p: وَعَنْ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَالَ: مِمَّا أَنْزَلَ اللَّهُ آيَةَ الرَّجْمِ الشَّيْخُ وَالشَّيْخَةُ إِذَا زَنَيَا فَارْجُمُوهُمَا أَلْبَتَّةَ وَهَذَا مِمَّا قَالُوا إِنَّهُ قُرْآنٌ نُسِخَ لَفْظُهُ وَبَقِيَ مَعْنَاهُ، وَعَلَى ذَلِكَ إِجْمَاعُ الْعُلَمَاءِ. قَالَ: (يُخْرَجُ إِلَى أَرْضٍ فَضَاءٍ) كَمَا فَعَلَ النَّبِيُّ ﷺ بِمَاعِزٍ أَمَرَ بِرَجْمِهِ وَلَمْ يَحْفِرْ لَهُ.
+p: قَالَ: (فَإِنْ كَانَ ثَبَتَ بِالْبَيِّنَةِ يَبْتَدِئُ الشُّهُودُ ثُمَّ الْإِمَامُ ثُمَّ النَّاسُ) لِمَا رُوِيَ عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ بَدَأَ بِرَجْمِ الْهَمْدَانَيَّةِ لَمَّا أَقَرَّتْ عِنْدَهُ بِالزِّنَا وَقَالَ: الرَّجْمُ رَجْمَانِ: رَجْمُ سِرٍّ، وَرَجْمُ عَلَانِيَةٍ، فَالْعَلَانِيَةُ أَنْ يَشْهَدَ عَلَى الْمَرْأَةِ مَا فِي بَطْنِهَا، وَالسِّرُّ أَنْ يَشْهَدَ الشُّهُودُ فَتَرْجُمُ الشُّهُودُ ثُمَّ الْإِمَامُ ثُمَّ النَّاسُ، وَلِأَنَّ الْبُدَاءَةَ بِالشُّهُودِ ضَرْبُ احْتِيَالٍ لِلدَّرْءِ؛
+p: لِأَنَّ الشَّاهِدَ قَدْ يَتَجَاسَرُ عَلَى الْأَدَاءِ وَتَتَعَاظَمُ الْمُبَاشِرَةُ حُرْمَةً لِلنَّفْسِ فَيَرْجِعُ عَنِ الشَّهَادَةِ. قَالَ: (فَإِذَا امْتَنَعَ الشُّهُودُ أَوْ بَعْضُهُمْ لَا يُرْجَمُ) لِأَنَّهُ دَلِيلُ رُجُوعِهِمْ، وَكَذَا إِذَا غَابُوا فِي ظَاهِرِ الرِّوَايَةِ لِفَوَاتِ الشَّرْطِ، وَكَذَا إِذَا مَاتُوا أَوْ مَاتَ بَعْضُهُمْ، وَكَذَا إِذَا جُنُّوا أَوْ فَسَقَوْا أَوْ قَذَفُوا فَحُدُّوا أَوْ حُدَّ أَحَدُهُمْ أَوْ عَمِيَ أَوْ خَرِسَ أَوِ ارْتَدَّ،
+p: لِأَنَّ الطَّارِئَ عَلَى الْحَدِّ قَبْلَ الِاسْتِيفَاءِ كَالْمَوْجُودِ فِي الِابْتِدَاءِ كَمَا فِي رُجُوعِ الْمُقِرِّ فَصَارَ كَأَنَّهُمْ شَهِدُوا وَهُمْ بِهَذِهِ الصِّفَةِ فَلَا يُحَدُّ. وَعَنْ أَبِي يُوسُفَ: إِذَا غَابَ الشُّهُودُ رُجِمَ وَلَمْ يُنْتَظَرُوا، وَكَذَا إِذَا امْتَنَعُوا أَوِ امْتَنَعَ بَعْضُهُمْ لِأَنَّهُ حَدٌّ فَلَا يُشْتَرَطُ فِيهِ مُبَاشَرَةُ الشُّهُودِ كَالْجَلْدِ.
+p: قُلْنَا الْجَلْدُ لَا يُحْسِنُهُ كُلُّ أَحَدٍ فَرُبَّمَا وَقَعَ مُهْلِكًا، وَلَا كَذَلِكَ الرَّجْمُ لِأَنَّهُ إِتْلَافٌ. وَعَنْ مُحَمَّدٍ: إِذَا كَانُوا مَرْضَى أَوْ مَقْطُوعِي الْأَيْدِي يَبْتَدِئُ الْإِمَامُ ثُمَّ النَّاسُ لِأَنَّ الِامْتِنَاعَ إِذَا كَانَ بِعُذْرٍ ظَاهِرٍ زَالَتِ التُّهْمَةُ، وَلَا كَذَلِكَ لَوْ مَاتُوا لِاحْتِمَالِ الرُّجُوعِ أَوِ الِامْتِنَاعِ فَكَانَ ذَلِكَ شُبْهَةً؛
+p: وَلَا بَأْسَ لِكُلِّ مَنْ رَمَى أَنْ يَتَعَمَّدَ مَقْتَلَهُ لِأَنَّهُ وَاجِبُ الْقَتْلِ إِلَّا أَنْ يَكُونَ ذَا رَحِمٍ مِنْهُ، فَالْأَوْلَى أَنْ لَا يَتَعَمَّدَ مَقْتَلَهُ وَيُوَلِّيَ ذَلِكَ غَيْرَهُ لِأَنَّهُ نَوْعٌ مِنْ قَطِيعَةِ الرَّحِمِ مِنْ غَيْرِ حَاجَةٍ. قَالَ: (وَإِنْ ثَبَتَ بِالْإِقْرَارِ ابْتَدَأَ الْإِمَامُ ثُمَّ النَّاسُ) لِمَا رُوِيَ «أَنَّهُ ﷺ حَفَرَ لِلْغَامِدِيَّةِ حُفْرَةً إِلَى صَدْرِهَا وَأَخَذَ حَصَاةً مِثْلَ الْحِمَّصَةِ فَرَمَاهَا بِهَا وَقَالَ: ارْمُوا وَاتَّقُوا الْوَجْهَ،
+p: فَلَمَّا طَعَنَتْ أَخْرَجَهَا وَصَلَّى عَلَيْهَا وَقَالَ: لَقَدْ تَابَتْ تَوْبَةً لَوْ قُسِّمَتْ عَلَى أَهْلِ الْحِجَازِ لَوَسِعَتْهُمْ» وَلِحَدِيثِ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، وَلَا يَنْبَغِي أَنْ يُرْبَطَ الْمَرْجُومُ وَلَا يُمْسَكَ وَلَا يُحْفَرَ لِلرَّجُلِ لَكِنَّهُ يُقَامُ قَائِمًا ثُمَّ يُرْجَمُ لِأَنَّهُ ﷺ لَمْ يَفْعَلْ شَيْئًا مِنْ ذَلِكَ بِمَاعِزٍ، وَمَا نُقِلَ أَنَّهُ هَرَبَ دَلِيلٌ عَلَيْهِ، وَيُغْسَلُ وَيُكَفَّنُ وَيُصَلَّى عَلَيْهِ لِمَا مَرَّ مِنْ حَدِيثِ الْغَامِدِيَّةِ.
+p: «وَقَالَ ﷺ فِي مَاعِزٍ: اصْنَعُوا بِهِ مَا تَصْنَعُونَ بِمَوْتَاكُمْ، فَقَدْ تَابَ تَوْبَةً لَوْ تَابَهَا صَاحِبُ مَكْسٍ غُفِرَ لَهُ، وَلَقَدْ رَأَيْتُهُ يَنْغَمِسُ فِي أَنْهَارِ الْجَنَّةِ» وَلِأَنَّهُ مَقْتُولٌ بِحَقٍّ فَصَارَ كَالْمَقْتُولِ قِصَاصًا.
+t: Fasıl. {Zina eden muhsan ise haddi, ölünceye kadar taşla recmdir}; Mâiz hadisinde Hz. Peygamber onu recmetti, o muhsandı. Hz. Peygamber, “Müslüman kişinin kanı ancak üç şeyden biriyle helâl olur” buyurdu ve “ihsandan sonra zina”yı bunlardan saydı. Hz. Peygamber Gāmidiyye’yi de recmetti.
+t: ¶Ömer’den şöyle dediği rivayet edilir: “Allah’ın indirdiklerinden biri recm âyetidir: Yaşlı erkek ve yaşlı kadın zina ederlerse onları mutlaka recmedin.” Bu, sözü kaldırılıp anlamı kalan Kur’an’dır dediklerindendir; âlimlerin icmâı buna göredir. Müellif dedi ki: {Geniş bir araziye çıkarılır}; Hz. Peygamber Mâiz’e böyle yaptı, recmini emretti, ona çukur kazmadı.
+t: ¶Müellif dedi ki: {Delille sabit olduysa şahitler başlar, sonra devlet başkanı, sonra halk}; Ali’nin, yanında zinayı ikrar eden Hemdanlı kadının recmine kendisinin başladığı ve şöyle dediği rivayet edilir: “Recm ikidir: gizlinin recmi, açığın recmi. Açık, kadının karnındakinin aleyhine tanık olmasıdır. Gizli, şahitlerin şahitlik etmesidir; önce şahitler, sonra devlet başkanı, sonra halk recmeder.” Şahitlerle başlamakta haddi düşürmeye bir çare vardır;
+t: ¶şahit şahitliğe cesaret eder de, canın saygınlığı sebebiyle işi kendisi yapmak ağır gelir, şahitlikten döner. Müellif dedi ki: {Şahitler veya bir kısmı kaçınırsa recmedilmez}; bu dönmelerinin delilidir. Zâhirü’r-rivâye’de, şart yok olduğu için gâib olurlarsa, ölürlerse veya biri ölürse de böyledir. Akılları giderse, günahkâr olurlarsa, iftira edip hepsine veya birine had vurulursa, kör veya dilsiz kalırsa veya dinden dönerse de böyledir;
+t: ¶had yerine getirilmeden sonradan çıkan, ikrar edenin dönmesinde olduğu gibi başta varmış gibidir. Bu sıfatla şahitlik etmiş gibi olurlar, had vurulmaz. Ebû Yûsuf’tan: Şahitler gâib olursa recmedilir, beklenmezler; hepsi veya bir kısmı kaçınırsa da böyledir. Hadlerden biridir, celde gibi şahitlerin kendilerinin yapması şart değildir.
+t: ¶Deriz ki: Celdeyi herkes güzel vuramaz, öldürücü olabilir; recm böyle değildir, o zaten can almadır. Muhammed’den: Hasta veya elleri kesik olurlarsa devlet başkanı, sonra halk başlar; kaçınma açık bir özürle ise töhmet kalkar. Ölürlerse böyle değildir; dönmüş veya kaçınmış olabilirler, bu şüphe olur.
+t: ¶Taş atanın öldürücü yeri hedeflemesinde sakınca yoktur, öldürülmesi vâciptir. Ancak yakını ise hedeflememesi ve bunu başkasına bırakması daha uygundur; gereksiz bir akrabalık koparma türüdür. Müellif dedi ki: {İkrarla sabit olduysa devlet başkanı başlar, sonra halk}; Hz. Peygamber’in Gāmidiyye için göğsüne kadar çukur kazdırdığı, nohut kadar bir taş alıp attığı ve “Atın, yüzden sakının” buyurduğu rivayet edilir.
+t: ¶Ölünce onu çıkardı, namazını kıldı ve “Öyle bir tövbe etti ki Hicaz halkına bölünse onlara yeterdi” buyurdu. Ali hadisi de vardır. Recmedilen bağlanmaz, tutulmaz, erkeğe çukur kazılmaz; ayakta durdurulur, sonra recmedilir. Hz. Peygamber Mâiz’e bunların hiçbirini yapmadı, kaçtığının nakledilmesi de bunun delilidir. Geçen Gāmidiyye hadisi sebebiyle yıkanır, kefenlenir ve namazı kılınır.
+t: ¶Hz. Peygamber Mâiz hakkında, “Ona ölülerinize yaptığınızı yapın; öyle bir tövbe etti ki haraç alan etse bağışlanırdı, onu cennet ırmaklarına dalarken gördüm” buyurdu. Hak ile öldürülmüştür, kısasla öldürülen gibi olur.
+k: Şahitlerin başlaması sahih görüşte **şarttır**; kaçınırlarsa had düşer, kendilerine en sahih görüşte had vurulmaz.[^1][^2]
+dk: Müellif iki kadının olayını birleştirmiştir: **Çukur kazdırıp taş attığı** ve “Hicaz halkına bölünse” dediği rivayette kadının adı Gāmidiyye diye geçmez; senedinde kesiklik olduğu söylenmiştir.[^3][^4]
+dk: Müslim’deki bir rivayette **Mâiz için çukur** kazıldığı geçer; et-Ta‘rîf bunu daha güvenilir ravilere aykırı bulur. Hz. Peygamber’in Mâiz’in namazını kılıp kılmadığında rivayetler ayrıdır.[^4][^5]
+hd: muslim | لَقَدْ تَابَتْ تَوْبَةً لَوْ تَابَهَا صَاحِبُ مَكْسٍ لَغُفِرَ لَهُ | Hz. Peygamber’in recmedilen Gāmidiyye hakkındaki sözüdür.
+ky: تص 397 | şahitlerin başlaması
+ky: رد 4/11 | kaçınan şahit
+ky: عر 3/174 | çukur ve taş
+ky: عر 3/175 | senet ve Mâiz’in çukuru
+ky: عر 3/176 | cenaze namazı
+bs: Celdenin vurulması
+p: قَالَ: (وَإِنْ لَمْ يَكُنْ مُحْصَنًا فَحَدُّهُ الْجَلْدُ مِائَةٌ لِلْحُرِّ وَخَمْسُونَ لِلْعَبْدِ) قَالَ تَعَالَى: ﴿الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِائَةَ جَلْدَةٍ﴾ وَقَالَ تَعَالَى فِي حَقِّ الْإِمَاءِ: ﴿فَإِنْ أَتَيْنَ بِفَاحِشَةٍ فَعَلَيْهِنَّ نِصْفُ مَا عَلَى الْمُحْصَنَاتِ مِنَ الْعَذَابِ﴾.
+p: قَالَ: (يُضْرَبُ بِسَوْطٍ لَا ثَمَرَةَ لَهُ ضَرْبًا مُتَوَسَّطًا يُفَرِّقُهُ عَلَى أَعْضَائِهِ إِلَّا رَأْسَهُ وَوَجْهَهُ وَفَرْجَهُ) لِأَنَّ عَلِيًّا رَضِيَ اللَّهُ عَنْهُ كَسَرَ ثَمَرَةَ السَّوْطِ لَمَّا أَرَادَ إِقَامَةَ الْحَدِّ بِهِ وَالْمُتَوَسِّطُ مِنَ الضَّرْبِ بَيْنَ الْمُتْلِفِ وَغَيْرِ الْمُؤْلِمِ لِيَحْصُلَ الْمَقْصُودُ، وَهُوَ الِانْزِجَارُ بِدُونِ الْهَلَاكِ.
+p: وَأَمَّا التَّفْرِيقُ عَلَى الْأَعْضَاءِ لِأَنَّهُ إِذَا جَمَعَ الضَّرْبَ فِي مَكَانٍ وَاحِدٍ رُبَّمَا أَدَّى إِلَى التَّلَفِ، وَالْحَدُّ غَيْرُ مُتْلِفٍ، وَلِيُدْخِلَ الْأَلَمَ عَلَى كُلِّ عُضْوٍ كَمَا وَصَلَتِ اللَّذَّةُ إِلَيْهِ، إِلَّا أَنَّهُ يَتَّقِي الْأَعْضَاءَ الَّتِي لَا يُؤْمَنُ فِيهَا التَّلَفُ، أَوْ تَلَفُ مَا لَيْسَ بِمُسْتَحَقٍّ، إِذِ التَّلَفُ لَيْسَ بِمُسْتَحَقٍّ فَالرَّأْسُ وَالْفَرْجُ مَقْتَلٌ، وَالْوَجْهُ مَكَانُ الْبَصَرِ وَالشَّمِّ.
+p: وَعَنْ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَالَ لِلْجَلَّادِ: اتَّقِ الرَّأْسَ وَالْوَجْهَ. وَعَنْ أَبِي يُوسُفَ أَنَّهُ يَضْرِبُ الرَّأْسَ، فَقَدْ رُوِيَ عَنْ أَبِي بَكْرٍ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَالَ: اضْرِبُوا الرَّأْسَ فَإِنَّ الشَّيْطَانَ فِيهِ وَلِأَنَّهُ لَا يُخْشَى التَّلَفُ بِسَوْطٍ وَسَوْطَيْنِ، وَجَوَابُهُ مَا مَرَّ، وَأَثَرُ الصِّدِّيقِ وَرَدَ فِي حَرْبِيٍّ كَانَ رَاعِيًا وَهُوَ مُسْتَحِقٌّ الْقَتْلَ.
+t: Müellif dedi ki: {Muhsan değilse haddi, hür için yüz, köle için elli celdedir.} Allah Teâlâ, “Zina eden kadın ve zina eden erkeğin her birine yüz celde vurun” buyurur; câriyeler hakkında, “Bir fuhuş yaparlarsa onlara hür kadınlara verilen cezanın yarısı vardır” buyurur.
+t: ¶Müellif dedi ki: {Düğümü olmayan bir kırbaçla orta şiddette vurulur, uzuvlarına dağıtılır; başına, yüzüne ve fercine vurulmaz.} Ali had uygulamak isteyince kırbacın düğümünü kırdı. Orta vuruş, öldürenle acıtmayan arasındadır; amaç olan yok olmadan caydırma onunla gerçekleşir.
+t: ¶Uzuvlara dağıtılması, vuruş bir yerde toplanırsa ölüme götürebileceği içindir; had öldürücü değildir. Zevk her uzva ulaştığı gibi acı da her birine ulaşsın diyedir. Ancak ölümden veya hak edilmeyen bir kayıptan emin olunmayan uzuvlardan sakınılır; kayıp hak edilmiş değildir. Baş ve ferç öldürücü yerdir; yüz görme ve koklamanın yeridir.
+t: ¶Ömer’den, celdeyi vurana, “Baştan ve yüzden sakın” dediği nakledilir. Ebû Yûsuf’tan başa vurulacağı nakledilir; Ebû Bekir’in, “Başa vurun, şeytan ondadır” dediği rivayet edilir, bir veya iki kırbaçla ölümden korkulmaz. Cevabı geçendir; Ebû Bekir’in sözü çobanlık yapan bir harbî hakkında gelmiştir, o öldürülmeyi hak etmişti.
+k: Yüz celde iki güne bölünürse, her gün **elli peş peşe** vurulursa yeter.[^1]
+dk: Ali’nin **kırbacın düğümünü kırdığını** tahrîc edenler bulamamıştır; Enes bunun Ömer zamanında yapıldığını nakleder.[^2]
+dk: Ömer’in “baştan ve yüzden sakın” sözü **bulunamamıştır**; benzerini Ali söylemiştir. Ebû Bekir’in sözü bir harbî için değil, babasını inkâr eden bir adam için nakledilmiştir.[^3]
+or: 4:25 | فعليهن نصف ما على المحصنت من العذاب | Kölelikle cezanın yarıya indiğinin delilidir.
+ky: رد 4/13 | bölünen celde
+ky: عر 3/177 | kırbacın düğümü
+ky: عر 3/178 | baş ve yüz
+bs: Elbise, oturuş ve çukur
+p: قَالَ: (وَيُجَرَّدُ عَنْ ثِيَابِهِ إِلَّا الْإِزَارَ) هَكَذَا نُقِلَ عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، وَلِأَنَّهُ أَبْلَغُ فِي إِيصَالِ الْأَلَمِ إِلَيْهِ، وَحَدُّ الزِّنَا مَبْنَاهُ عَلَى شِدَّةِ الضَّرْبِ فَيَقَعُ أَبْلَغَ فِي الزَّجْرِ، وَنَزْعُ الْإِزَارِ يُؤَدِّي إِلَى كَشْفِ الْعَوْرَةِ فَلَا يُنْزَعُ.
+p: قَالَ: (وَلَا تُجَرَّدُ الْمَرْأَةُ إِلَّا عَنِ الْفَرْوِ وَالْحَشْوِ) لِأَنَّ مَبْنَى حَالِهِنَّ عَلَى السَّتْرِ، وَفِي نَزْعِ ثِيَابِهَا كَشْفُ عَوْرَتِهَا، وَالسِّتْرُ يَحْصُلُ بِدُونِ الْحَشْوِ وَالْفَرْوَ، وَفِيهِمَا مَنْعٌ مِنْ وُصُولِ الْأَلَمِ فَيُنْزَعَانِ وَتُضْرَبُ جَالِسَةً لِأَنَّهُ أَسْتَرُ لَهَا.
+p: وَعَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ: يُضْرَبُ الرِّجَالُ فِي الْحُدُودِ قِيَامًا وَالنِّسَاءِ قُعُودًا (وَإِنْ حُفِرَ لَهَا فِي الرَّجْمِ جَازَ) لِمَا رَوَيْنَا مِنْ حَدِيثِ الْغَامِدِيَّةِ، وَعَلِيٌّ رَضِيَ اللَّهُ عَنْهُ حَفَرَ لِلْهَمْدَانِيَّةِ، وَإِنَّ تَرْكَهُ لَا يَضُرُّ لِأَنَّهُ غَيْرُ مَأْمُورٍ بِهِ. (وَيُضْرَبُ الرَّجُلُ قَائِمًا فِي جَمِيعِ الْحُدُودِ) لِحَدِيثِ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، وَلَا يُمَدُّ وَلَا يُشَدُّ لِأَنَّهُ زِيَادَةُ عُقُوبَةٍ غَيْرُ مُسْتَحَقَّةٍ عَلَيْهِ.
+t: Müellif dedi ki: {Belden aşağısını örten örtü dışında elbisesi çıkarılır}; Ali’den böyle nakledilmiştir. Acının ona ulaşmasında daha etkilidir. Zina haddi vuruşun şiddeti üzerine kuruludur, caydırmada daha etkili olur. Örtünün çıkarılması edep yerinin açılmasına götürür, çıkarılmaz.
+t: ¶Müellif dedi ki: {Kadının yalnız kürkü ve pamuklu kalın elbisesi çıkarılır}; onların hâli örtünme üzerine kuruludur, elbisesinin çıkarılmasında edep yerinin açılması vardır. Örtünme kalın elbise ve kürk olmadan da gerçekleşir, ikisi acının ulaşmasını engeller, çıkarılırlar. Oturarak vurulur, onu daha çok örter.
+t: ¶Ali’den: “Hadlerde erkeklere ayakta, kadınlara oturarak vurulur.” {Recmde kadına çukur kazılırsa câizdir}; Gāmidiyye hadisini rivayet ettik, Ali de Hemdanlı kadına çukur kazdı. Bırakılması zarar vermez, emredilmiş değildir. Ali’nin sözü sebebiyle {erkeğe bütün hadlerde ayakta vurulur}. Yere uzatılmaz, bağlanmaz; hak etmediği fazla bir cezadır.
+k: Kırbacın baş üstüne kaldırılıp **vurduktan sonra çekilmesi** de yapılmaz.[^1]
+dk: Ali’nin elbiseyi çıkarttığını tahrîc edenler **bulamamıştır**, ondan nakledilen bunun aksidir. Ebû Ubeyde elbiseyle vurdurmuştur. “Erkek ayakta, kadın oturarak” sözünün senedi zayıftır.[^2][^3]
+tb: Erkek ve kadında uygulama
+| İş | Erkek | Kadın |
+| Celdede duruş | Ayakta | Oturarak |
+| Çıkarılan elbise | Alt örtü dışında hepsi | Kürk ve kalın elbise |
+| Recmde çukur | Kazılmaz | Kazılabilir |
+ky: هن 2/342 | kırbacı çekmek
+ky: عر 3/179 | elbise
+ky: عر 3/180 | ayakta ve oturarak
+oz: Recme şahitle sabitse şahitler, ikrarla sabitse devlet başkanı başlar.
+oz: Şahit taş atmaktan kaçınırsa had düşer.
+oz: Celde orta şiddettedir; baş, yüz ve ferç dışında dağıtılır.
+oz: Recmedilen yıkanır, kefenlenir, namazı kılınır.
+al: Şahitlik ettim ama taş atamadım. | Had düşer; en sahih görüşte sana da ceza yoktur.
+al: Recmedilen babamın namazı kılınır mı? | Kılınır; yıkanır ve kefenlenir.
+al: Celdeyi vuran, vuruşları tek yere topladı. | Yanlıştır, uzuvlara dağıtması gerekir.
+al: Celde vurulacak kişi kürk giymiş. | Kürk çıkarılır, acıyı engeller.
+s: Şahitler niçin ilk başlar? | Dönebilirler | Güçlüdürler | Yakındırlar | Adettir || İşi kendisi yapmak ağır gelir.
+s: Başa niçin vurulmaz? | Ölüm olabilir | Görünür | Küçüktür | Serttir || Had öldürmek için değildir.
+s: Köleye niçin elli celde vurulur? | Ceza yarıya iner | Zayıftır | Küçüktür | Efendisi ister || Âyet yarı cezayı bildirir.
+s: Kadına niçin oturarak vurulur? | Daha örtülüdür | Kolaydır | Hızlıdır | Az acır || Onların hâli örtünme üzerinedir.
 
-# 4-031
-## الْيَمِينُ فِي الدُّخُولِ | Eve girmek üzerine yemin
-g: Ev yıkılırsa, dama çıkılırsa veya eşiğe basılırsa yemin bozulur mu? “Falanın evi” hangi evdir?
-bs: Yıkılan ev ve oda
-p: قَالَ: (حَلَفَ لَا يَدْخُلُ هَذِهِ الدَّارَ فَصَارَتْ صَحْرَاءَ وَدَخَلَهَا حَنِثَ، وَلَوْ قَالَ دَارًا لَمْ يَحْنَثْ، وَفِي الْبَيْتِ لَا يَحْنَثُ فِي الْوَجْهَيْنِ) لِأَنَّ الدَّارَ اسْمٌ لِلْعَرْصَةِ حَقِيقَةً وَعُرْفًا، وَالْبِنَاءُ صِفَةٌ فِيهَا، لِأَنَّ قِوَامَ الْبِنَاءِ بِالْعَرْصَةِ، وَلِهَذَا يَنْطَلِقُ اسْمُ الدَّارِ عَلَيْهَا بَعْدَ ذَهَابِ الْبِنَاءِ، وَفِي أَشْعَارِ الْعَرَبِ فِي نَدْبِهِمُ الدُّورَ الدَّارِسَةَ أَقْوَى شَاهِدٍ،
-p: غَيْرَ أَنَّ الْوَصْفَ مُعْتَبَرٌ فِي الْغَائِبِ وَهُوَ مُنْكَرُ لَغْوٌ فِي الْحَاضِرِ لِحُصُولِ التَّعْرِيفِ بِالْإِشَارَةِ عَلَى مَا عُرِفَ، وَأَمَّا الْبَيْتُ فَهُوَ اسْمٌ لِمَا يُبَاتُ فِيهِ، وَالْعَرْصَةُ إِنَّمَا تَصِيرُ صَالِحَةً لِلْبَيْتُوتَةِ بِالْبِنَاءِ وَأَنَّهُ لَا يَبْقَى بَعْدَ زَوَالِهِ حَتَّى قَالُوا: لَوْ خَرِبَ السَّقْفُ وَبَقِيَتِ الْحِيطَانُ يَحْنَثُ لِإِمْكَانِ الْبَيْتُوتَةِ فِيهِ، وَلَوْ بُنِيَ الْبَيْتُ بَعْدَ مَا انْهَدَمَ لَمْ يَحْنَثْ بِدُخُولِهِ.
-p: وَفِي الدَّارِ يَحْنَثُ لِزَوَالِ اسْمِ الْبَيْتِ بَعْدَ الِانْهِدَامِ، وَبَقَاءِ اسْمِ الدَّارِ عَلَى مَا بَيَّنَّا، وَلَوْ جُعِلَتِ الدَّارُ بُسْتَانًا أَوْ حَمَّامًا أَوْ مَسْجِدًا أَوْ بَيْتًا فَدَخَلَهُ لَمْ يَحْنَثْ لِتَبَدُّلِ الِاسْمِ وَالصِّفَةِ بِاعْتِرَاضِ اسْمٍ آخَرَ وَصِفَةٍ أُخْرَى، وَكَذَا لَوْ صَارَتْ بَحْرًا أَوْ نَهْرًا، وَكَذَا لَوْ بُنِيَتْ دَارًا أُخْرَى بَعْدَ الْبُسْتَانِ وَالْحَمَّامِ لَا يَحْنَثُ لِمَا بَيَّنَّا.
-p: قَالَ: (حَلَفَ لَا يَدْخُلُ بَيْتًا لَمْ يَحْنَثْ بِالْكَعْبَةِ وَالْمَسْجِدِ وَالْبَيْعَةِ وَالْكَنِيسَةِ) لِعَدَمِ إِطْلَاقِ اسْمِ الْبَيْتِ عَلَيْهَا عُرْفًا، وَلِمَا بَيَّنَّا أَنَّهُ اسْمٌ لِمَا يُبَاتُ فِيهِ وَأُعِدَّ لِلْبَيْتُوتَةِ، وَهَذَا الْمَعْنَى مَعْدُومٌ فِيهَا. حَلَفَ لَا يَدْخُلُ دَارَ فُلَانٍ وَهُمَا فِي سَفَرٍ عَلَى الْخَيْمَةِ وَالْفُسْطَاطِ وَالْقُبَّةِ فِي كُلِّ مَنْزِلٍ، فَإِنْ نَوَى أَحَدَ هَذِهِ الْأَشْيَاءَ صُدِّقَ دِيَانَةً لَا قَضَاءً.
-t: Müellif dedi ki: {Bu eve girmemeye yemin eder, ev boş arsa olur, girerse bozar. “Bir ev” derse bozmaz, “oda”da iki hâlde de bozmaz.} “Dâr”, gerçekte ve örfte arsanın adıdır; yapı onun sıfatıdır, yapı arsayla durur. Bu yüzden yapı gittikten sonra da ona ev denir. Arapların yıkılmış yurtlara ağıt şiirlerinde bunun en güçlü tanığı vardır.
-t: ¶Ancak sıfat, bilindiği gibi hazır olmayanda, yani belirsizde dikkate alınır, hazır olanda boştur; tanıtma göstermekle olmuştur. Oda ise içinde gecelenenin adıdır; arsa gecelemeye ancak yapıyla elverişli olur, yapı gidince kalmaz. Hatta tavan yıkılıp duvarlar kalsa bozar, dediler; içinde gecelemek mümkündür. Oda yıkıldıktan sonra yapılırsa girmekle bozmaz.
-t: ¶Evde bozar; yıkılınca oda adı gider, ev adı açıkladığımız gibi kalır. Ev bostan, hamam, mescit veya oda yapılır da girerse bozmaz; başka bir ad ve sıfat araya girip ad ve sıfat değişmiştir. Deniz veya ırmak olsa da böyledir. Bostan ve hamamdan sonra başka ev yapılsa da açıkladığımız sebeple bozmaz.
-t: ¶Müellif dedi ki: {Odaya girmemeye yemin ederse Kâbe, mescit, havra ve kilise ile bozmaz}; örfte onlara oda denmez. Oda, açıkladığımız gibi içinde gecelenen ve gecelemek için hazırlanandır, bu anlam onlarda yoktur. Yolculuktayken falanın evine girmemeye yemin ederse her konakta çadır, otağ ve kubbeye yorulur. Bunlardan birini niyet ederse Allah ile arasında kabul edilir, hükümde edilmez.
-k: Tavanı yıkılıp duvarı kalan odada bozma, **gösterilen oda** içindir; “bir oda” diye belirsiz söylenmişse bozmaz.[^1]
-k: “Bu mescide girmem” diyen, mescit yıkıldıktan sonra girse de bozar; orası kıyamete kadar mescittir, **fetva buna göredir**.[^1]
-ky: رد 3/747 | tavanı yıkılan oda
-bs: Dam, dehliz ve eşik
-p: قَالَ: (حَلَفَ لَا يَدْخُلُ هَذِهِ الدَّارَ فَقَامَ عَلَى سَطْحِهَا حَنِثَ) لِأَنَّهُ مِنَ الدَّارِ كَسَطْحِ الْمَسْجِدِ فِي حَقِّ الْمُعْتَكِفِ، وَكُلُّ مَوْضِعٍ إِذَا أُغْلِقَ الْبَابُ لَا يُمْكِنُهُ الْخُرُوجُ فَهُوَ مِنَ الدَّارِ.
-p: (وَلَوْ دَخَلَ دِهْلِيزَهَا إِنْ كَانَ لَوْ أَغْلَقَ الْبَابَ كَانَ دَاخِلًا حَنِثَ) لِأَنَّهُ مِنَ الدَّارِ (وَإِلَّا فَلَا) لِأَنَّهُ لَيْسَ مِنَ الدَّارِ، وَلَوْ أَدْخَلَ إِحْدَى رِجْلَيْهِ دُونَ الْأُخْرَى إِنِ اسْتَوَى الْجَانِبَانِ أَوْ كَانَ الْجَانِبُ الْآخَرُ أَسْفَلَ لَا يَحْنَثُ، وَإِنْ كَانَ الْجَانِبُ الدَّاخِلُ أَسْفَلَ حَنِثَ، لِأَنَّ اعْتِمَادَ جَمِيعِ بَدَنِهِ يَكُونُ عَلَى رِجْلِهِ الدَّاخِلَةِ فَيَكُونُ دَاخِلًا.
-p: (وَلَوْ كَانَ فِي الدَّارِ لَمْ يَحْنَثْ بِالْقُعُودِ) لِأَنَّهُ لَمْ يُوجَدْ مِنْهُ الدُّخُولُ عَلَى مَا ذَكَرْنَا بَعْدَ الْيَمِينِ.
-t: Müellif dedi ki: {Bu eve girmemeye yemin eder, damında durursa bozar}; dam, itikâfa giren hakkında mescidin damı gibi evdendir. Kapı kapanınca çıkması mümkün olmayan her yer evdendir.
-t: ¶{Dehlizine girerse, kapı kapansa içeride kalacaksa bozar}; evdendir, {yoksa bozmaz}; evden değildir. Bir ayağını sokup öbürünü sokmazsa, iki taraf eşitse veya öbür taraf daha aşağıdaysa bozmaz. İç taraf daha aşağıdaysa bozar; bütün bedeninin ağırlığı içerideki ayağında olur, içeri girmiş sayılır.
-t: ¶{Evdeyken otursa bozmaz}; yeminden sonra, söylediğimiz gibi girme onda bulunmamıştır.
-k: el-Hidâye de Ebü’l-Leys’in “bizim örfümüzde dama çıkan bozmaz” **tercihini** nakleder.[^1]
-kd: Dam için fetva metni sonraki âlimlerin **bozmaz** sözünü anar ve bunu daha açık bulan sözü aktarır; örfte dama çıkana girmiş denmez. Bir ayağı içeride olan da her durumda bozmaz, sahih olan budur.[^2][^3]
-ky: هن 2/322 | dam ve örf
-ky: رد 3/748 | dam
-ky: رد 3/749 | bir ayakla girmek
-bs: “Falanın evi”
-p: حَلَفَ لَا يَدْخُلُ بَيْتَ فُلَانٍ وَلَا نِيَّةَ لَهُ فَدَخَلَ بَيْتًا هُوَ سَاكِنُهُ حَنِثَ، سَوَاءٌ كَانَ مِلْكَهُ أَوْ لَمْ يَكُنْ لِأَنَّهُ يُضَافُ إِلَيْهِ عُرْفًا، بِخِلَافِ مَا إِذَا حَلَفَ لَا يَرْكَبُ دَابَّةَ فُلَانٍ أَوْ لَا يَسْتَخْدِمُ عَبْدَهُ حَيْثُ لَا يَحْنَثُ بِالْعَبْدِ وَالدَّابَّةِ الْمُسْتَأْجَرَيْنِ فَإِنَّهُ لَا يُضَافُ إِلَيْهِ عَادَةً.
-p: وَلَوْ دَخَلَ دَارًا هِيَ مِلْكُ فُلَانٍ يَسْكُنُهَا غَيْرُهُ فِي رِوَايَةٍ لَا يَحْنَثُ لِأَنَّ الْإِضَافَةَ بِالسُّكْنَى، وَعَنْ مُحَمَّدٍ أَنَّهُ يَحْنَثُ لِأَنَّهَا مُضَافَةٌ إِلَى الْمَالِكِ بِمِلْكِ الرَّقَبَةِ، وَإِلَى الْمُسْتَأْجِرِ بِمِلْكِ الْمَنْفَعَةِ، وَكِلَاهُمَا حَقِيقَةٌ.
-p: حَلَفَ لَا يَدْخُلُ دَارَ فُلَانٍ فَدَخَلَ دَارًا مُشْتَرَكَةً بَيْنَهُ وَبَيْنَ فُلَانٍ، وَفُلَانٌ سَاكِنُهَا لَا يَحْنَثُ، وَإِنْ حَلَفَ لَا يَزْرَعُ أَرْضَهُ فَزَرَعَ أَرْضًا مُشْتَرَكَةً حَنِثَ لِأَنَّ كُلَّ جُزْءٍ مِنَ الْأَرْضِ أَرْضٌ وَلَيْسَ بَعْضُ الدَّارِ دَارًا تَسْمِيَةً وَعُرْفًا. حَلَفَ لَا يَدْخُلُ دَارَ فُلَانَةٍ فَدَخَلَ دَارَهَا وَزَوْجُهَا يَسْكُنُهَا لَا يَحْنَثُ لِأَنَّ الدَّارَ تُنْسَبُ إِلَى السَّاكِنِ.
-p: حَلَفَ لَا يَدْخُلُ دَارَ فُلَانٍ وَلَهُ دَارٌ يَسْكُنُهَا وَدَارُ غَلَّةٍ فَدَخَلَ دَارَ الْغَلَّةِ لَا يَحْنَثُ. حَلَفَ لَا يَدْخُلُ دَارًا فَدَخَلَ بُسْتَانًا فِي تِلْكَ الدَّارِ، إِنْ كَانَ مُتَّصِلًا بِهَا لَمْ يَحْنَثْ، وَإِنْ كَانَ فِي وَسَطِهَا حَنِثَ.
-t: Falanın evine girmemeye yemin eder, niyeti de yoktur, onun oturduğu eve girerse bozar; onun mülkü olması veya olmaması birdir, örfte ona izafe edilir. Falanın hayvanına binmemeye veya kölesini çalıştırmamaya yemin ederse böyle değildir; kiralanmış köle ve hayvanla bozmaz, âdette ona izafe edilmez.
-t: ¶Falanın mülkü olup başkasının oturduğu bir eve girerse bir rivayette bozmaz; izafe oturmayladır. Muhammed’den bozacağı nakledilir; ev malın kendisine mâlik olduğu için mâlikine, yararına mâlik olduğu için kiracıya izafe edilir, ikisi de gerçektir.
-t: ¶Falanın evine girmemeye yemin eder, kendisiyle falan arasında ortak, falanın da oturduğu eve girerse bozmaz. Onun tarlasını ekmemeye yemin eder, ortak tarlayı ekerse bozar; tarlanın her parçası tarladır, evin bir kısmı adlandırmada ve örfte ev değildir. Falan kadının evine girmemeye yemin eder, kocasının oturduğu kadının evine girerse bozmaz; ev oturana nisbet edilir.
-t: ¶Falanın evine girmemeye yemin eder, onun oturduğu bir evi ve bir gelir evi olur, gelir evine girerse bozmaz. Bir eve girmemeye yemin eder, o evdeki bostana girerse, bostan eve bitişikse bozmaz, evin ortasındaysa bozar.
-k: Fetva metninde “falanın evi” sözüyle, örfte **oturduğu ev** kastedilir; ödünç veya başkasına bağlı oturması da yeter.[^1]
-k: “Ayağımı onun evine basmam” sözü **girmek** demektir: Yalınayak, ayakkabılı veya binekli girse bozar; yatıp ayaklarını uzatsa bozmaz.[^2]
-tb: Yıkılan ev veya odaya girmek
-| Söz | Arsa olduktan sonra | Yeniden yapıldıktan sonra |
-| Bu eve | Bozar | Bozar |
-| Bir eve | Bozmaz | – |
-| Bu odaya | Bozmaz | Bozmaz |
-ky: رد 3/760 | evin nisbeti
-ky: رد 3/761 | ayak basmak
-oz: Gösterilen ev arsa olsa da ev adını korur; oda yıkılınca adını kaybeder.
-oz: Mescit, Kâbe ve kilise oda sayılmaz.
-oz: Kapı kapanınca içeride kalan yer evdendir.
-oz: “Falanın evi” onun oturduğu evdir.
-al: “Bu eve girmem” dedim, yıkıldı, arsadan geçtim. | Bozdun.
-al: “Bir eve girmem” dedim, camiye girdim. | Bozmadın.
-al: “Ahmed’in evine girmem” dedim, kirada oturduğu eve girdim. | Bozdun; ev oturana nisbet edilir.
-al: “Bu eve girmem” dedim, içindeyken söyledim ve oturdum. | Bozmadın; çıkıp girersen bozarsın.
-s: Ev yıkılınca adı niçin kalır? | Ad arsanındır | Duvar kalır | Âdet yoktur | Sahibi aynıdır || Yapı sıfattır.
-s: Belirsiz evde niçin bozulmaz? | Sıfat dikkate alınır | Ev uzaktır | Sahibi yoktur | Yemin boştur || Belirsizde yapı aranır.
-s: Kiralık hayvan niçin farklıdır? | Kiracıya nisbet edilmez | Yaşlıdır | Pahalıdır | Köledir || Örf evle hayvanı ayırır.
-s: Oturmaya devam niçin girmek değildir? | Girmek ayrılmadır | Uzun sürer | Niyet yoktur | Ev küçüktür || Dışarıdan içeriye geçmektir.
+# 4-045
+## جَمْعُ الْجَلْدِ وَالنَّفْيِ وَتَأْخِيرُ الْحَدِّ | Sürgün, hasta ve gebe
+g: Celdeyle birlikte sürgün verilir mi? Efendi kölesine had uygulayabilir mi? Hasta ve gebeye ne zaman uygulanır?
+bs: Celde, recm ve sürgün
+p: قَالَ: (وَلَا يُجْمَعُ عَلَى الْمُحْصَنِ الْجَلْدُ وَالرَّجْمُ) لِأَنَّهُ ﷺ رَجَمَ مَاعِزًا وَلَمْ يَجْلِدْهُ، وَلِأَنَّهُ لَا فَائِدَةَ فِي الْجَلْدِ، لِأَنَّ الْمُرَادَ مِنَ الْحَدِّ الزَّجْرُ وَهُوَ لَا يَنْزَجِرُ بَعْدَ هَلَاكِهِ، وَزَجْرُ غَيْرِهِ يَحْصُلُ بِالرَّجْمِ إِذِ الْقَتْلُ أَبْلَغُ الْعُقُوبَاتِ، وَهُوَ مَذْهَبُ عَامَّةِ الْعُلَمَاءِ.
+p: قَالَ: (وَلَا يَجْمَعُ عَلَى غَيْرِ الْمُحْصَنِ الْجَلْدُ وَالنَّفْيُ) لِقَوْلِهِ تَعَالَى: ﴿الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا﴾ الْآيَةَ، وَأَنَّهُ بَيَانٌ لِجَمِيعِ الْحُكْمِ لِأَنَّهُ كُلُّ الْمَذْكُورِ، أَوْ لِأَنَّهُ ذَكَرَهُ بِحَرْفِ الْفَاءِ وَهُوَ الْجَزَاءُ، فَلَا يُزَادُ عَلَيْهِ إِلَّا بِدَلِيلٍ يُسَاوِيهِ أَوْ يَتَرَجَّحُ عَلَيْهِ، إِذِ الزِّيَادَةُ عَلَى النَّصِّ نَسْخٌ،
+p: وَلِأَنَّ النَّفْيَ يَفْتَحُ عَلَيْهَا بَابَ الزِّنَا لِقِلَّةِ اسْتِحْيَائِهَا مِنْ عَشِيرَتِهَا وَفِيهِ قَطْعُ الْمَادَّةِ عَنْهَا فَرُبَّمَا اتَّخَذَتْ ذَلِكَ مَكْسَبًا وَفِيهِ مِنَ الْفَسَادِ مَا لَا يَخْفَى، وَإِلَيْهِ الْإِشَارَةُ بِقَوْلِ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ: كَفَى بِالتَّغْرِيبِ فِتْنَةً وَأَمَّا قَوْلُهُ ﷺ: «الْبِكْرُ بِالْبِكْرِ جَلْدُ مِائَةٍ وَتَغْرِيبُ عَامٍ» قُلْنَا: الْآيَةُ مُتَأَخِّرَةٌ عَنْهُ فَنَسَخَتْهُ. بَيَانُهُ أَنَّ الْجَلْدَ فِي الْأَصْلِ كَانَ الْإِيذَاءَ لِقَوْلِهِ تَعَالَى:
+p: ﴿فَآذُوهُمَا﴾ ثُمَّ نُسِخَ بِالْحَبْسِ بِقَوْلِهِ تَعَالَى: ﴿فَأَمْسِكُوهُنَّ فِي الْبُيُوتِ﴾ إِلَى قَوْلِهِ: ﴿أَوْ يَجْعَلَ اللَّهُ لَهُنَّ سَبِيلا﴾ ثُمَّ قَالَ ﷺ «خُذُوا عَنِّي قَدْ جَعَلَ اللَّهُ لَهُنَّ سَبِيلًا» الْحَدِيثَ فَكَانَ بَيَانًا لِلسَّبِيلِ الْمَوْعُودِ فِي الْآيَةِ، وَذَلِكَ قَبْلَ نُزُولِ آيَةِ الْجَلْدِ، فَكَانَتْ نَاسِخَةً لِلْكُلِّ، أَوْ نَقُولُ: هُوَ حَدِيثُ آحَادٍ فَلَا يُزَادُ بِهِ عَلَى الْكِتَابِ لِمَا بَيَّنَّا.
+p: قَالَ: (إِلَّا أَنْ يَرَاهُ الْإِمَامُ مَصْلَحَةً فَيَفْعَلُهُ بِمَا يَرَاهُ) فَيَكُونُ سِيَاسَةً وَتَعْزِيرًا لَا حَدًّا، وَهُوَ تَأْوِيلُ مَا رُوِيَ مِنَ التَّغْرِيبِ عَنِ النَّبِيِّ ﷺ وَعَنْ أَبِي بَكْرٍ وَعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، فَإِنَّهُ رُوِيَ عَنْ عُمَرَ أَنَّهُ نَفَى رَجُلًا فَلَحِقَ بِالرُّومِ فَقَالَ: لَا أَنْفِي بَعْدَهَا أَحَدًا؛
+p: وَلَوْ كَانَ النَّفْيُ حَدًّا لَمْ يَجُزْ تَرْكُهُ، قَالَ تَعَالَى: ﴿وَلا تَأْخُذْكُمْ بِهِمَا رَأْفَةٌ فِي دِينِ اللَّهِ إِنْ كُنْتُمْ تُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الآخِرِ﴾ فَدَلَّ أَنَّهُ كَانَ سِيَاسَةً وَتَعْزِيرًا، وَلِأَنَّهُ لَوْ كَانَ حَدًّا لَاشْتُهِرَ بَيْنَ الصَّحَابَةِ كَسَائِرِ الْحُدُودِ، وَلَوِ اشْتُهِرَ لَمَا اخْتَلَفُوا فِيهِ؛ وَقَدِ اخْتَلَفُوا لِمَا تَقَدَّمَ مِنْ قَوْلِ عَلِيٍّ وَرُجُوعِ عُمَرَ فَدَلَّ عَلَى أَنَّهُ لَيْسَ بِحَدٍّ، وَلَا يُقَامُ الْحَدُّ فِي مَسْجِدٍ.
+t: Müellif dedi ki: {Muhsana celde ile recm birlikte uygulanmaz}; Hz. Peygamber Mâiz’i recmetti, ona celde vurmadı. Celdede fayda yoktur; hadden istenen caydırmaktır, öldükten sonra caydırılmaz. Başkasını caydırmak recmle gerçekleşir, öldürmek cezaların en ağırıdır. Âlimlerin çoğunun mezhebi budur.
+t: ¶Müellif dedi ki: {Muhsan olmayana celde ile sürgün birlikte uygulanmaz}; Allah Teâlâ, “Zina eden kadın ve zina eden erkeğe celde vurun” buyurur. Bu hükmün hepsinin açıklamasıdır, anılanın tamamı odur; yahut onu, karşılık bildiren “fâ” harfiyle anmıştır. Ona ancak eşit veya daha üstün bir delille ekleme yapılır; nassa ekleme onu kaldırmaktır.
+t: ¶Sürgün kadına zina kapısını açar; kendi çevresinden uzakta utanması azalır. Geçimi de kesilir, bunu kazanç yolu edinebilir; bundaki bozgunculuk gizli değildir. Ali’nin “Fitne olarak sürgün yeter” sözü buna işaret eder. Hz. Peygamber’in “Bekârla bekâra yüz celde ve bir yıl sürgün” sözüne deriz ki: Âyet ondan sonradır, onu kaldırmıştır. Açıklaması şudur: Ceza aslında incitmekti, Allah Teâlâ buyurur:
+t: ¶“O ikisini incitin.” Sonra bu, “Onları evlerde tutun … veya Allah onlara bir yol açıncaya kadar” sözüyle hapse çevrilerek kaldırıldı. Sonra Hz. Peygamber, “Benden alın, Allah onlara bir yol açtı” buyurdu, âyette söz verilen yolu açıkladı. Bu, celde âyetinin inmesinden öncedir, celde âyeti hepsini kaldırdı. Yahut deriz ki: Haber-i vâhiddir, açıkladığımız sebeple Kitap’a onunla ekleme yapılmaz.
+t: ¶Müellif dedi ki: {Ancak devlet başkanı bunda yarar görürse uygun gördüğü kadar yapar}; had değil, siyaset ve ta‘zîr olur. Hz. Peygamber’den, Ebû Bekir’den ve Ömer’den rivayet edilen sürgün böyle yorumlanır. Ömer’in bir adamı sürgün ettiği, onun Rumlara katıldığı, bunun üzerine “Bundan sonra kimseyi sürgün etmem” dediği rivayet edilir.
+t: ¶Sürgün had olsaydı bırakılması câiz olmazdı. Allah Teâlâ, “Allah’a ve âhiret gününe inanıyorsanız, Allah’ın dininde onlara acımanız tutmasın” buyurur. Siyaset ve ta‘zîr olduğunu gösterdi. Had olsaydı öbür hadler gibi sahâbe arasında yayılırdı, yayılsaydı onda ayrılmazlardı. Ali’nin geçen sözü ve Ömer’in dönmesiyle ayrılmışlardır; had olmadığını gösterir. Mescitte had uygulanmaz.
+k: Şâfiî sürgünü haddin parçası sayar; yabancı yerde **tanıdıkların azlığının** zina kapısını kapattığını söyler.[^1]
+k: Sürgünü **hapis** diye açıklamak fitneyi daha çok yatıştırır; gurbet, maksadın tersine döner.[^2]
+dk: Ömer’in “artık sürgün etmem” sözü zinada değil, **içki içen Rebîa b. Ümeyye** olayındadır; Hayber’e sürülmüş, Herakleios’a katılmıştı.[^3][^4]
+or: 4:16 | والذان ياتينها منكم فاذوهما | İlk cezanın incitmek olduğunu bildirir.
+or: 4:15 | فامسكوهن فى البيوت حتى يتوفىهن الموت | Kaldırılmadan önceki hapis hükmüdür.
+hd: muslim | خُذُوا عَنِّي خُذُوا عَنِّي قَدْ جَعَلَ اللَّهُ لَهُنَّ سَبِيلاً | Hadisin devamında bekâr için celde ve sürgün, evlenmiş için celde ve recm geçer.
+ky: هن 2/343 | Şâfiî
+ky: رد 4/14 | hapis
+ky: عر 3/182 | sürgün olayı
+ky: عر 3/183 | Ömer’in sözü
+bs: Haddi kim ve nerede uygular?
+p: وَرَوَى ابْنُ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «لَا تُقَامُ الْحُدُودُ فِي الْمَسَاجِدِ» وَرَوَى حَكِيمُ بْنُ حِزَامٍ قَالَ: «نَهَى رَسُولُ اللَّهِ ﷺ أَنْ يُسْتَقَادَ فِي الْمَسَاجِدِ أَوْ يُنْشَدَ فِيهَا الشِّعْرُ أَوْ يُقَامَ فِيهَا الْحُدُودُ» وَلِأَنَّهُ عَسَاهُ يَنْفَصِلُ مِنْهُ مَا يُنَجِّسُ الْمَسْجِدَ، وَلِلْإِمَامِ أَنْ يُخْرِجَهُ إِلَى بَابِ الْمَسْجِدِ وَيَأْمُرَ مَنْ يَجْلِدُهُ وَهُوَ يُشَاهِدُهُ،
+p: وَيَجُوزُ لَهُ أَنْ يَبْعَثَ بِأَمِينٍ وَيَأْمُرَهُ بِإِقَامَةِ الْحَدِّ قَالَ ﷺ فِي حَدِيثِ الْعَسِيفِ: «وَاغْدُ يَا أُنَيْسُ إِلَى امْرَأَةِ هَذَا فَإِنِ اعْتَرَفَتْ فَارْجُمْهَا» قَالَ: (وَلَا يُقِيمُ الْمَوْلَى الْحَدَّ عَلَى عَبْدِهِ إِلَّا بِإِذْنِ الْإِمَامِ) لِأَنَّ الْحَدَّ حَقُّ اللَّهِ تَعَالَى فَلَا يَسْتَوْفِيهِ إِلَّا نَائِبُهُ، وَهُوَ الْإِمَامُ أَوْ نَائِبُهُ؛
+p: بِخِلَافِ التَّعْزِيرِ لِأَنَّهُ حَقُّ الْعَبْدِ حَتَّى جَازَ تَعْزِيرُ الصَّبِيِّ، وَحُقُوقُ الشَّرْعِ مَوْضُوعَةٌ عَنْهُ، وَيُؤَيِّدُ ذَلِكَ قَوْلُهُ ﷺ: «أَرْبَعٌ إِلَى الْوُلَاةِ» وَعَدَّ مِنْهَا إِقَامَةَ الْحُدُودِ، وَلِأَنَّ الْمَوْلَى مُتَّهَمٌ فِي إِقَامَةِ الْحَدِّ عَلَى عَبْدِهِ لِأَنَّهُ يَخَافُ نُقْصَانَ مَالِيَّتِهِ فَلَا يَضْرِبُ الضَّرْبَ الْمَشْرُوعَ فَلَا تَحْصُلُ مُصْلِحَةُ الزَّجْرِ فَلَا يَكُونُ لَهُ ذَلِكَ.
+t: İbn Abbas, Allah’ın Resûlü’nün, “Hadler mescitlerde uygulanmaz” buyurduğunu rivayet eder. Hakîm b. Hizâm, “Allah’ın Resûlü mescitlerde kısas yapılmasını, şiir okunmasını ve had uygulanmasını yasakladı” der. Ondan mescidi kirleten bir şey çıkabilir. Devlet başkanı onu mescidin kapısına çıkarıp celde vurana emreder, kendisi görür.
+t: ¶Güvendiği birini gönderip had uygulamasını emretmesi de câizdir. Hz. Peygamber, ücretli işçi hadisinde, “Üneys, bu adamın karısına git, ikrar ederse recmet” buyurdu. Müellif dedi ki: {Efendi kölesine ancak devlet başkanının izniyle had uygular}; had Allah Teâlâ’nın hakkıdır, onu ancak nâibi yerine getirir, o da devlet başkanı veya onun nâibidir.
+t: ¶Ta‘zîr böyle değildir; kul hakkıdır, hatta çocuğun ta‘zîri câizdir, dinin hakları ise ondan kaldırılmıştır. Hz. Peygamber’in “Dört şey valilere aittir” sözü bunu destekler; hadlerin uygulanmasını onlardan saymıştır. Efendi kölesine had uygulamada töhmet altındadır; malının değerinin düşmesinden korkar, meşru vuruşla vurmaz, caydırma yararı gerçekleşmez. Bu yetki onun değildir.
+k: Şâfiî’ye göre efendi, köle üzerindeki geniş yetkisi sebebiyle **kendisi** had uygulayabilir; ta‘zîrde olduğu gibidir.[^1]
+dk: “Dört şey valilere aittir” sözü Hz. Peygamber’den **bulunamamıştır**; benzeri tâbiîn sözüdür. Buhârî ve Müslim’de, câriyesi zina edenin ona celde vurmasını emreden hadis bunun karşısındadır.[^2][^3]
+dk: Mescitte had yasağının rivayetleri ayrı ayrı **zayıftır**; et-Ta‘rîf, Mekhûl’ün mürsel rivayetini iyi bulur, onlara destek sayar.[^4][^5]
+hd: tirmidhi | لاَ تُقَامُ الْحُدُودُ فِي الْمَسَاجِدِ | Haddin mescitte uygulanmayacağını bildirir; senedindeki İsmâil b. Müslim zayıftır.
+hd: bukhari | وَاغْدُ يَا أُنَيْسُ إِلَى امْرَأَةِ هَذَا فَإِنِ اعْتَرَفَتْ فَارْجُمْهَا | Haddin nâib eliyle uygulanabileceğinin delilidir.
+ky: هن 2/342 | efendinin yetkisi
+ky: عر 3/185 | dört şey
+ky: عر 3/186 | câriyeye celde
+ky: عر 3/183 | mescitte had
+ky: عر 3/184 | Mekhûl’ün mürseli
+bs: Hasta ve gebe
+p: قَالَ: (وَإِذَا كَانَ الزَّانِي مَرِيضًا فَإِنْ كَانَ مُحْصَنًا رُجِمَ) لِأَنَّ الْإِتْلَافَ مُسْتَحَقٌّ عَلَيْهِ فَلَا مَعْنَى لِلتَّأْخِيرِ. قَالَ: (وَإِلَّا لَا يُجْلَدُ حَتَّى يَبْرَأَ) لِأَنَّهُ رُبَّمَا أَفْضَى إِلَى، الْهَلَاكِ وَلَيْسَ مَشْرُوعًا، وَلِهَذَا «أَمَرَ ﷺ بِحَسْمِ يَدِ السَّارِقِ» وَلِهَذَا لَا يُقْطَعُ فِي الْبَرْدِ الشَّدِيدِ وَالْحَرِّ الشَّدِيدِ.
+p: قَالَ: (وَالْمَرْأَةُ الْحَامِلُ لَا تُحَدُّ حَتَّى تَضَعَ حَمْلَهَا) لِأَنَّهُ يُخَافُ مِنَ الْحَدِّ هَلَاكُ وَلَدِهَا الْبَرِيءِ عَنِ الْجِنَايَةِ. وَرُوِيَ أَنَّ عُمَرَ رَضِيَ اللَّهُ عَنْهُ هَمَّ بِرَجْمِ حَامِلٍ، فَقَالَ لَهُ عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ: إِنْ كَانَ لَكَ عَلَيْهَا سَبِيلٌ فَلَا سَبِيلَ لَكَ عَلَى مَا فِي بَطْنِهَا فَخَلَّى عَنْهَا،
+p: فَإِذَا وَلَدَتْ (فَإِنْ كَانَ حَدُّهَا الْجِلْدُ فَحَتَّى تَتَعَالَى مِنْ نِفَاسِهَا) لِأَنَّهَا مَرِيضَةٌ ضَعِيفَةٌ (وَإِنْ كَانَ الرَّجْمُ فَعَقِيبَ الْوِلَادَةِ) لِأَنَّ التَّأْخِيرَ كَانَ بِسَبَبِ الْوَلَدِ وَقَدِ انْفَصَلَ عَنْهَا (وَإِنْ لَمْ يَكُنْ لِلصَّغِيرِ مَنْ يُرَبِّيهِ فَحَتَّى يَسْتَغْنِيَ عَنْهَا)
+p: لِأَنَّ فِي ذَلِكَ صِيَانَةَ الْوَلَدِ عَنِ الْهَلَاكِ. وَرُوِيَ «أَنَّهُ ﷺ قَالَ لِلْغَامِدِيَّةِ لَمَّا أَقَرَّتْ بِالزِّنَا وَهِيَ حَامِلٌ اذْهَبِي حَتَّى تَضَعِي فَلَمَّا وَضَعَتْ جَاءَتْ، فَقَالَ لَهَا: ارْجِعِي حَتَّى يَسْتَغْنِيَ وَلَدُكِ، فَجَاءَتْ وَفِي يَدِهِ خُبْزٌ فَقَالَتْ: يَا رَسُولَ اللَّهِ هَذَا وَلَدِي قَدِ اسْتَغْنَى، فَأَمَرَ بِهَا فَرُجِمَتْ» وَيُحْبَسُ الْمَرِيضُ حَتَّى يَبْرَأَ وَالْحَامِلُ حَتَّى تَضَعَ إِنْ ثَبَتَ بِالْبَيِّنَةِ مَخَافَةَ أَنْ تَهْرُبَ،
+p: وَإِنْ ثَبَتَ بِالْإِقْرَارِ لَا يُحْبَسُ لِأَنَّ الرُّجُوعَ عَنْهُ صَحِيحٌ فَلَا فَائِدَةَ فِي الْحَبْسِ، وَالنَّبِيُّ ﷺ لَمْ يَحْبِسِ الْغَامِدِيَّةَ؛ وَلَوْ قَالَتِ الزَّانِيَةُ: أَنَا حُبْلَى يُرِيهَا النِّسَاءَ، فَإِنْ قُلْنَ هِيَ حُبْلَى حَبَسَهَا سَنَتَيْنِ ثُمَّ رَجَمَهَا، وَهَذَا التَّقَادُمُ لَا يَمْنَعُ الْإِقَامَةَ لِأَنَّهُ بِعُذْرٍ، وَلَوْ كَانَ مَنْ عَلَيْهِ الْحَدُّ ضَعِيفُ الْخِلْقَةِ يُخَافُ عَلَيْهِ الْهَلَاكُ لَوْ ضُرِبَ شَدِيدًا يُضْرَبُ مِقْدَارَ مَا يَتَحَمَّلُهُ مِنَ الضَّرْبِ.
+t: Müellif dedi ki: {Zina eden hasta ise, muhsansa recmedilir}; canının alınması hak edilmiştir, geciktirmenin anlamı yoktur. Müellif dedi ki: {Değilse iyileşinceye kadar celde vurulmaz}; ölüme götürebilir, bu meşru değildir. Bu yüzden Hz. Peygamber hırsızın elinin dağlanmasını emretti; yine bu yüzden şiddetli soğukta ve sıcakta el kesilmez.
+t: ¶Müellif dedi ki: {Gebe kadına, doğuruncaya kadar had uygulanmaz}; suçu olmayan çocuğunun hadden ölmesinden korkulur. Rivayete göre Ömer bir gebeyi recmetmek istedi. Ali ona, “Onun üzerinde yetkin varsa karnındaki üzerinde yetkin yoktur” dedi, onu bıraktı.
+t: ¶Doğurunca, {haddi celde ise nifasından çıkıncaya kadar beklenir}; hasta ve zayıftır. {Recm ise doğumun ardından uygulanır}; gecikme çocuk sebebiyleydi, ondan ayrıldı. {Küçüğü yetiştirecek kimse yoksa çocuk ona muhtaç olmayıncaya kadar beklenir};
+t: ¶bunda çocuğu ölümden korumak vardır. Rivayete göre Hz. Peygamber, gebe iken zinayı ikrar eden Gāmidiyye’ye, “Git, doğuruncaya kadar” dedi. Doğurup gelince, “Dön, çocuğun sana muhtaç olmayıncaya kadar” dedi. Çocuğun elinde ekmekle geldi, “Allah’ın Resûlü, bu çocuğum, artık bana muhtaç değil” dedi; emretti, recmedildi. Delille sabitse hasta iyileşinceye, gebe doğuruncaya kadar kaçmasın diye hapsedilir.
+t: ¶İkrarla sabitse hapsedilmez; ondan dönmek sahihtir, hapiste fayda yoktur. Hz. Peygamber Gāmidiyye’yi hapsetmedi. Zina eden kadın, “Gebeyim” derse kadınlara gösterilir; “Gebedir” derlerse iki yıl hapsedilir, sonra recmedilir. Bu zaman aşımı uygulamayı engellemez, özürledir. Had gereken kişi zayıf yaratılışlıysa ve şiddetli vurulursa ölmesinden korkulursa dayanabileceği kadar vurulur.
+k: Hastanın iyileşmesinden **ümit kesilirse** celde vurulur.[^1]
+dk: Ömer’i gebeyi recmetmekten döndüren kişi bilinen rivayette Ali değil **Muâz**’dır. “Çocuğun sana muhtaç olmayıncaya kadar” lafzı da bu sözle bulunamamıştır; Müslim’de sütten kesinceye kadar beklemesi emredilir.[^2][^3]
+hd: malik | اذْهَبِي حَتَّى تَضَعِي | Gebeye doğumdan önce had uygulanmadığının delilidir.
+tb: Had ne zaman uygulanır?
+| Kişi | Recm | Celde |
+| Hasta | Hemen | İyileşince |
+| Gebe | Doğumun ardından | Nifastan sonra |
+| Çocuğuna bakan yok | Çocuk büyüyünce | Nifastan sonra |
+ky: رد 4/16 | iyileşme ümidi
+ky: عر 3/188 | Muâz
+ky: عر 3/171 | sütten kesmek
+oz: Muhsana celde ile recm, muhsan olmayana celde ile sürgün birlikte uygulanmaz.
+oz: Sürgün had değil, devlet başkanının ta‘zîridir.
+oz: Haddi devlet başkanı veya nâibi, mescidin dışında uygular.
+oz: Gebeye doğumdan önce had uygulanmaz.
+al: Devlet başkanı celde vurulanı sürgün etti. | Yarar gördüyse ta‘zîr olarak yapabilir.
+al: Kölem zina etti, haddini ben vurayım mı? | Hayır, devlet başkanının izni gerekir; terbiye için ta‘zîr edebilirsin.
+al: Ağır hastaya celde cezası verildi. | İyileşmesi beklenir.
+al: Gebe kadına recm gerekti, doğurdu, bebeğe bakacak kimse yok. | Çocuk ona muhtaç olmayıncaya kadar beklenir.
+s: Sürgün niçin had sayılmaz? | Âyet yalnız celdeyi anar | Pahalıdır | Uzaktır | Uzundur || Nassa ekleme ancak dengi delille olur.
+s: Efendi niçin had uygulayamaz? | Had Allah hakkıdır | Gücü yetmez | Köle kaçar | Bilmez || Nâibi devlet başkanıdır.
+s: Ömer’in sürgünden dönmesi neyi gösterir? | Had olmadığını | Haram olduğunu | Farz olduğunu | Unutulduğunu || Had olsaydı bırakılmazdı.
+s: İkrar eden gebe niçin hapsedilmez? | Dönebilir | Zayıftır | Evlidir | Yaşlıdır || Dönmesi sahih olunca hapis fayda vermez.
 
-# 4-032
-## الْيَمِينُ فِي اللُّبْسِ وَالسُّكْنَى وَيَمِينُ الْفَوْرِ | Giymek, oturmak ve o ana bağlı yemin
-g: Giydiği elbiseyi giymemeye yemin eden ne yapmalı? Evden nasıl taşınılır? “Yemek yersem” sözü hangi yemektir?
-bs: Süren iş ve oturmak
-p: فَصْلٌ (حَلَفَ لَا يَلْبَسُ هَذَا الثَّوْبَ وَهُوَ لَابِسُهُ فَنَزَعَهُ لِلْحَالِ لَمْ يَحْنَثْ، وَإِنْ لَبِثَ سَاعَةً حَنِثَ، وَكَذَلِكَ رُكُوبُ الدَّابَّةِ وَسُكْنَى الدَّارِ) وَقَالَ زُفَرُ: يَحْنَثُ فِي الْوَجْهَيْنِ لِوُجُودِ الْمَحْلُوفِ عَلَيْهِ وَإِنْ قَلَّ. وَلَنَا أَنَّ زَمَانَ تَحَقُّقِ الْبِرِّ مُسْتَثْنًى لِأَنَّ الْيَمِينَ تُعْقَدُ لِلْبِرِّ، بِخِلَافِ مَا إِذَا لَبِثَ عَلَى تِلْكَ الْحَالَةِ لِأَنَّهُ يُسَمَّى لَابِسًا وَرَاكِبًا وَسَاكِنًا فَيَتَحَقَّقُ الشَّرْطُ فَيَحْنَثُ.
-p: (حَلَفَ لَا يَسْكُنُ هَذِهِ الدَّارَ فَلَا بُدَّ مِنْ خُرُوجِهِ بِأَهْلِهِ وَمَتَاعِهِ أَجْمَعَ) لِأَنَّ السُّكْنَى الْكَوْنُ فِي الْمَكَانِ عَلَى طَرِيقِ الِاسْتِقْرَارِ، حَتَّى إِنَّ مَنْ جَلَسَ فِي مَسْجِدٍ أَوْ خَانٍ أَوْ بَاتَ فِيهِمَا لَا يُعَدُّ سَاكِنًا، وَالسُّكْنَى عَلَى وَجْهِ الِاسْتِقْرَارِ إِنَّمَا تَكُونُ بِالْأَهْلِ وَالْمَتَاعِ وَالْأَثَاثِ، فَإِنَّ الرَّجُلَ يُعَدُّ سَاكِنًا فِي الدَّارِ بِاعْتِبَارِ أَهْلِهِ، يُقَالُ:
-p: فُلَانٌ يَسْكُنُ فِي مَحَلَّةِ كَذَا أَوْ سِكَّةِ كَذَا أَوْ دَارِ كَذَا وَأَكْثَرُ نَهَارِهِ فِي السُّوقِ فَمَهْمَا بَقِيَ فِي الدَّارِ شَيْءٌ مِنْ ذَلِكَ فَالسُّكْنَى بَاقِيَةٌ، لِأَنَّ السُّكْنَى تَثْبُتُ بِجَمِيعِ ذَلِكَ فَلَا تَنْتَفِي إِلَّا بِنَفْيِ الْكُلِّ حَتَّى قَالَ أَبُو حَنِيفَةَ: لَوْ بَقِيَ وَتَدٌ حَنِثَ لِمَا قُلْنَا، وَعَنْهُ لَوْ بَقِيَ مَا لَا يُعْتَدُّ بِهِ كَالْمِكْنَسَةِ وَالْوَتَدِ لَمْ يَحْنَثْ لِانْتِفَاءِ اسْمِ السُّكْنَى بِذَلِكَ.
-p: وَأَبُو يُوسُفَ اعْتَبَرَ الْأَكْثَرَ إِقَامَةً لَهُ مَقَامَ الْكُلِّ، وَلِأَنَّهُ قَدْ يَتَعَذَّرُ نَقْلُ الْكُلِّ. وَمُحَمَّدٌ اعْتَبَرَ نَقْلَ مَا لَا بُدَّ مِنْهُ فِي الْبَيْتِ مِنْ آلَاتِ الِاسْتِعْمَالِ دُونَ مَا لَا حَاجَةَ إِلَيْهِ فِي الِاسْتِعْمَالِ، وَقَدِ اسْتَحْسَنُوا ذَلِكَ لِأَنَّهُ أَرْفَقُ بِالنَّاسِ.
-p: وَلَوْ كَانَ غَنِيًّا فَأَخَذَ فِي نَقْلِ الْأَمْتِعَةِ مِنْ حِينِ حَلَفَ حَتَّى بَقِيَ عَلَى ذَلِكَ شَهْرًا لَمْ يَحْنَثْ. هَكَذَا رُوِيَ عَنْ مُحَمَّدٍ، وَكَذَلِكَ لَوْ كَانَ فِي طَلَبِ مَسْكَنٍ آخَرَ أَيَّامًا حَتَّى وَجَدَهُ لَمْ يَحْنَثْ إِذَا لَمْ يَتْرُكِ الطَّلَبَ فِي هَذِهِ الْأَيَّامِ، وَيَنْبَغِي أَنْ يَنْتَقِلَ إِلَى مَنْزِلٍ آخَرَ بِلَا تَأْخِيرٍ،
-p: وَلَوِ انْتَقَلَ إِلَى السِّكَّةِ أَوْ إِلَى الْمَسْجِدِ قِيلَ يَبَرُّ كَمَا فِي مَنْزِلٍ آخَرَ، وَقِيلَ يَحْنَثُ لِأَنَّهُ لَمَّا لَمْ يَتَّخِذْ وَطَنًا آخَرَ بَقِيَ وَطَنُهُ الْأَوَّلُ كَالْمُسَافِرِ إِذَا خَرَجَ بِعِيَالِهِ مِنْ مِصْرِهِ، فَمَا لَمْ يَتَّخِذْ وَطَنًا آخَرَ حَتَّى مَرَّ بِمِصْرِهِ أَتَمَّ الصَّلَاةَ لِأَنَّ وَطَنَهُ لَمْ يَتَغَيَّرْ كَذَا هَذَا.
-p: وَذَكَرَ أَبُو اللَّيْثِ: لَوِ انْتَقَلَ إِلَى السِّكَّةِ وَسَلَّمَ الدَّارَ إِلَى صَاحِبِهَا أَوْ آجَرَهَا وَسَلَّمَهَا بَرَّ فِي يَمِينِهِ، وَإِنْ لَمْ يَتَّخِذْ دَارًا أُخْرَى لِأَنَّهُ لَمْ يَبْقَ سَاكِنًا. وَلَوْ حَلَفَ لَا يَسْكُنُ فِي هَذَا الْمِصْرِ فَانْتَقَلَ بِنَفْسِهِ وَتَرَكَ أَهْلَهُ وَمَتَاعَهُ لَمْ يَحْنَثْ، لِأَنَّ الرَّجُلَ يَكُونُ أَهْلُهُ فِي مِصْرٍ وَهُوَ سَاكِنٌ فِي مِصْرٍ آخَرَ، وَالْقَرْيَةُ بِمَنْزِلَةِ الدَّارِ، وَالْمُخْتَارُ أَنَّهَا بِمَنْزِلَةِ الْمِصْرِ.
-t: Fasıl. {Bu elbiseyi giymemeye üzerindeyken yemin eder, hemen çıkarırsa bozmaz, bir süre durursa bozar. Hayvana binmek ve evde oturmak da böyledir.} Züfer der ki: İki hâlde de bozar; az da olsa yemin edilen bulunmuştur. Delilimiz şudur: Yemini tutmanın gerçekleştiği süre istisna edilmiştir, yemin tutmak için edilir. O hâlde durursa böyle değildir; ona giyen, binen ve oturan denir, şart gerçekleşir, bozar.
-t: ¶{Bu evde oturmamaya yemin ederse ailesiyle ve eşyasının tamamıyla çıkması gerekir}; oturmak bir yerde yerleşerek bulunmaktır. Hatta mescitte veya handa oturan ya da geceleyen orada oturuyor sayılmaz. Yerleşerek oturmak ancak aile, eşya ve mobilyayla olur; kişi ailesi itibarıyla evde oturuyor sayılır. Şöyle denir:
-t: ¶“Falan şu mahallede, şu sokakta veya şu evde oturur”; gününün çoğu çarşıdadır. Evde bunlardan bir şey kaldıkça oturma sürer; bunların hepsiyle sabit olur, ancak hepsinin kalkmasıyla kalkar. Hatta Ebû Hanîfe söylediğimiz sebeple, “Bir kazık kalsa bozar” dedi. Ondan, süpürge ve kazık gibi önemsenmeyen bir şey kalırsa bununla oturma adı kalktığı için bozmayacağı da nakledilir.
-t: ¶Ebû Yûsuf, bütünün yerine koyarak çoğunu dikkate aldı; bütününü taşımak güç de olabilir. Muhammed evde mutlaka gereken kullanma araçlarının taşınmasını dikkate aldı, kullanmada gerekmeyenleri değil. İnsanlara daha kolay olduğu için bunu güzel buldular.
-t: ¶Zengin olur, yemin ettiği andan eşyayı taşımaya başlar, bu bir ay sürse bozmaz; Muhammed’den böyle rivayet edilir. Bir başka ev aramaya günlerce uğraşıp bulsa, bu günlerde aramayı bırakmazsa yine bozmaz. Gecikmeden başka bir eve taşınması gerekir.
-t: ¶Sokağa veya mescide taşınırsa başka evde olduğu gibi yeminini tuttuğu söylendi. Bozduğu da söylendi; başka yurt edinmeyince ilk yurdu kalır. Ailesiyle şehrinden çıkan yolcu gibidir; başka yurt edinmeden şehrine uğrarsa namazı tam kılar, yurdu değişmemiştir, bu da böyledir.
-t: ¶Ebü’l-Leys, sokağa taşınıp evi sahibine teslim ederse yahut kiraya verip teslim ederse, başka ev edinmese de yeminini tuttuğunu söyler; oturan olarak kalmamıştır. Bu şehirde oturmamaya yemin eder, kendisi taşınır, ailesini ve eşyasını bırakırsa bozmaz; kişinin ailesi bir şehirde, kendisi başka şehirde oturabilir. Köyün ev gibi olduğu söylendi, tercih edilen şehir gibi olmasıdır.
-k: Fetva, **Muhammed’in** sözüne göredir: Oturmayı sağlayan eşyanın taşınması yeter; insanlara daha kolaydır.[^1][^2]
-k: Çıkmaya gücü yetmezse, kapı kilitliyse veya **gece vakti** hemen çıkamamışsa bozmaz.[^1][^3]
-k: “Kimi iş sürer, sürmesi baştan yapmak gibidir” kuralı giymek, binmek ve oturmakta geçerlidir; **girmek ve çıkmak** sürmez.[^4][^5]
-ky: رد 3/751 | taşınma ölçüsü
-ky: هن 2/323 | taşınma ölçüsü
-ky: رد 3/752 | özür
-ky: رد 3/750 | süren iş
-ky: هن 2/322 | süren iş
-bs: O ana bağlı yemin
-p: (قَالَ لَهُ: اجْلِسْ فَتَغَدَّ عِنْدِي، فَقَالَ: إِنْ تَغَدَّيْتُ فَعَبْدِي حُرٌّ، فَرَجَعَ وَتَغَدَّى فِي بَيْتِهِ لَمْ يَحْنَثْ، وَلَوْ أَرَادَتِ الْخُرُوجَ فَقَالَ لَهَا: إِنْ خَرَجْتِ فَأَنْتِ طَالِقٌ، فَجَلَسَتْ ثُمَّ خَرَجَتْ لَمْ تَطْلُقْ)، وَكَذَا لَوْ أَرَادَ ضَرْبَ عَبْدِهِ فَقَالَ لَهُ آَخَرُ: إِنْ ضَرَبْتَهُ فَعَبْدِي حُرٌّ،
-p: فَتَرَكَهُ ثُمَّ ضَرَبَهُ لَمْ يَعْتِقْ، وَهَذِهِ تُسَمَّى يَمِينُ الْفَوْرِ، وَأَوَّلُ مَنْ أَظْهَرَهَا أَبُو حَنِيفَةَ، وَوَجْهُهُ أَنَّ الْمَقْصُودَ هُوَ الِامْتِنَاعُ عَنِ الْغَدَاءِ الْمَدْعُوِّ إِلَيْهِ وَهُوَ الْغَدَاءُ عِنْدَهُ، لِأَنَّ الْجَوَابَ يُطَابِقُ السُّؤَالَ، وَكَذَلِكَ قَصْدُهُ مَنْعُهَا عَنِ الْخُرُوجِ الَّذِي هَمَّتْ بِهِ وَالضَّرْبِ الَّذِي هَمَّ وَبِذَلِكَ يَشْهَدُ الْعُرْفُ وَالْعَادَةُ.
-p: وَعَنْ مُحَمَّدٍ: لَوْ قَالَ: إِنْ ضَرَبْتَنِي فَلَمْ أَضْرِبْكَ، أَوْ إِنْ لَقَيْتُكَ فَلَمْ أُسَلِّمْ عَلَيْكَ، أَوْ إِنْ كَلَّمْتَنِي فَلَمْ أُجِبْكَ، أَوْ إِنِ اسْتَعَرْتُ دَابَّتَكَ فَلَمْ تُعِرْنِي، أَوْ إِنْ دَخَلْتُ الدَّارَ فَلَمْ أَقْعُدْ، أَوْ إِنْ رَكِبْتُ دَابَّتَكَ فَلَمْ أُعْطِكَ دَابَّتِي - فَهُوَ عَلَى الْفَوْرِ اعْتِبَارًا لِلْعُرْفِ، وَهَكَذَا الْحُكْمُ فِي نَظَائِرِهِ.
-p: وَلَوْ أَرَادَ أَنْ يُجَامِعَ امْرَأَتَهُ فَلَمْ تُطَاوِعْهُ فَقَالَ: إِنْ لَمْ تَدْخُلِي مَعِي الْبَيْتَ فَأَنْتِ طَالِقٌ، فَدَخَلَتْ بَعْدَ مَا سَكَنَتْ شَهْوَتُهُ طَلُقَتْ، لِأَنَّ مَقْصُودَهُ الدُّخُولُ لِقَضَاءِ الشَّهْوَةِ وَقَدْ فَاتَ فَصَارَ شَرْطُ الْحِنْثِ عَدَمَ الدُّخُولِ لِقَضَاءِ الشَّهْوَةِ وَقَدْ وُجِدَ. قَالَ: (وَمَنْ حَلَفَ لَا يَرْكَبُ دَابَّةَ فُلَانٍ فَرَكِبَ دَابَّةَ عَبْدِهِ الْمَأْذُونِ لَمْ يَحْنَثْ مَدْيُونًا كَانَ أَوْ غَيْرَ مَدْيُونٍ) عِنْدَ أَبِي حَنِيفَةَ،
-t: {Ona, “Otur, benimle yemek ye” der, o da, “Yemek yersem kölem hürdür” der, dönüp evinde yerse bozmaz. Kadın çıkmak ister, ona, “Çıkarsan boşsun” der, kadın oturup sonra çıkarsa boş olmaz.} Kölesini dövmek ister, biri ona, “Onu döversen kölem hürdür” derse de böyledir;
-t: ¶onu bırakır, sonra döverse köle âzat olmaz. Buna fevr yemini denir, onu ilk ortaya koyan Ebû Hanîfe’dir. Sebebi şudur: Maksat, çağrıldığı yemekten, yani onun yanındaki yemekten kaçınmaktır; cevap soruya uygundur. Maksadı, kadını o sırada niyetlendiği çıkıştan ve o kişinin niyetlendiği dövmeden alıkoymaktır. Örf ve âdet de buna tanıktır.
-t: ¶Muhammed’den: “Beni döversen ben de seni dövmezsem”, “Seninle karşılaşıp selâm vermezsem”, “Benimle konuşursan cevap vermezsem”, “Hayvanını ödünç istersem bana vermezsen”, “Eve girer de oturmazsam” veya “Hayvanına biner de hayvanımı sana vermezsem” derse, örfe bakılarak hemen yapmaya yorulur. Benzerlerinde de hüküm böyledir.
-t: ¶Karısıyla birleşmek ister, kadın kabul etmez, “Benimle odaya girmezsen boşsun” der, kadın onun isteği dindikten sonra girerse boş olur; maksadı isteğini gidermek için girmesidir, geçmiştir. Bozma şartı bunun için girmemektir, o bulunmuştur. Müellif dedi ki: {Falanın hayvanına binmemeye yemin eder, onun izinli kölesinin hayvanına binerse, köle borçlu olsun olmasın bozmaz}; bu Ebû Hanîfe’ye göredir.
-k: “**Bugün** yemek yersem” veya “seninle yersem” derse söz cevaptan fazladır; evinde yemekle de bozar.[^1][^2][^3]
-k: Uzayan tartışma ve **vakti çıkacak farz namazı** kılmak, o ana bağlılığı kesmez.[^4]
-ky: رد 3/762 | çağrılan yemek
-ky: رد 3/763 | cevaptan fazlası
-ky: هن 2/324 | cevaptan fazlası
-ky: رد 3/764 | araya giren iş
-bs: Kölenin hayvanı, kazanç ve miras
-p: أَمَّا إِذَا كَانَ مُسْتَغْرَقًا بِالدُّيُونِ فَلِأَنَّ عِنْدَهُ لَا مِلْكَ لِلْمَوْلَى فِيهِ عَلَى مَا عُرِفَ فِي بَابِهِ، وَأَمَّا إِذَا لَمْ يَكُنْ مُسْتَغْرَقًا أَوْ لَمْ يَكُنْ عَلَيْهِ دَيْنٌ فَإِنَّ الْمِلْكَ وَإِنْ كَانَ لِلْمَوْلَى فَإِنَّهُ يُضَافُ إِلَى الْعَبْدِ فَلَا يَحْنَثُ إِلَّا أَنْ يَنْوِيَهُ لِاخْتِلَالِ الْإِضَافَةِ إِلَى الْمَوْلَى. وَقَالَ أَبُو يُوسُفَ: يَحْنَثُ فِي جَمِيعِ ذَلِكَ إِذَا نَوَاهُ.
-p: وَعِنْدَ مُحَمَّدٍ يَحْنَثُ بِدُونِ النِّيَّةِ، لِأَنَّ الْمِلْكَ عِنْدَهُمَا لِلْمَوْلَى وَإِنْ كَانَ مَدْيُونًا، إِلَّا أَنَّ أَبَا يُوسُفَ يَقُولُ: الْإِضَافَةُ إِلَى الْمَوْلَى اخْتَلَّتْ فَاحْتَاجَ إِلَى النِّيَّةِ. حَلَفَ لَا يَأْكُلُ مِنْ كَسْبِ فُلَانٍ فَهُوَ مَالُهُ صَنَعَ فِي اكْتِسَابِهِ، وَذَلِكَ فِيمَا مَلَكَهُ بِفِعْلِهِ كَالْقَبُولِ فِي الْعُقُودِ كَالْبَيْعِ وَالشِّرَاءِ أَوِ الْإِجَارَةِ وَالْهِبَةِ وَالصَّدَقَةِ وَالْوَصِيَّةِ وَنَحْوِهَا وَأَخْذِ الْمُبَاحَاتِ.
-p: فَأَمَّا الْمِيرَاثُ فَيَدْخُلُ فِي مِلْكِهِ بِغَيْرِ فِعْلِهِ فَلَا يَكُونُ كَسْبَهُ. وَلَوْ مَاتَ الْمَحْلُوفُ عَلَيْهِ وَانْتَقَلَ كَسْبُهُ إِلَى وَارِثِهِ فَأَكَلَهُ الْحَالِفُ حَنِثَ لِأَنَّهُ كَسَبَهُ وَلَمْ يَعْتَرِضْ عَلَيْهِ كَسْبٌ، وَلَوِ انْتَقَلَ إِلَى غَيْرِهِ بِغَيْرِ الْمِيرَاثِ لَمْ يَحْنَثْ لِأَنَّهُ صَارَ كَسْبَ الثَّانِي، وَكَذَلِكَ لَوْ قَالَ: لَا آكُلُ مِمَّا تَمْلِكُ أَوْ مِمَّا مَلَكْتَ أَوْ مِنْ مِلْكِكَ،
-p: فَإِذَا خَرَجَ مِنْ مِلْكِ الْمَحْلُوفِ عَلَيْهِ إِلَى مِلْكِ غَيْرِهِ فَأَكَلَ مِنْهُ الْحَالِفُ لَمْ يَحْنَثْ، لِأَنَّ الْمِلْكَ إِذَا تَجَدَّدَ عَلَى عَيْنٍ بَطَلَتِ الْإِضَافَةُ الْأُولَى وَصَارَ مِلْكًا لِلثَّانِي، وَكَذَا لَوْ حَلَفَ لَا يَأْكُلُ مِنْ مِيرَاثِ فُلَانٍ فَمَاتَ فَأَكَلَ مِنْ مِيرَاثِهِ حَنِثَ، وَإِنْ مَاتَ وَارِثُهُ فَانْتَقَلَ إِلَى وَارِثِهِ لَمْ يَحْنَثْ، لِأَنَّ الْمِيرَاثَ الْآخَرَ نَسَخَ الْمِيرَاثَ الْأَوَّلَ فَبَطَلَتِ الْإِضَافَةُ إِلَى الْأَوَّلِ.
-t: Borç kölenin bütününü kaplıyorsa, bâbında bilindiği gibi ona göre efendinin onda mülkü yoktur. Kaplamıyorsa veya borcu yoksa mülk efendinin olsa da köleye izafe edilir; efendiye izafesi bozulduğu için niyet etmedikçe bozmaz. Ebû Yûsuf der ki: Bunların hepsinde niyet ederse bozar.
-t: ¶Muhammed’e göre niyetsiz de bozar; ikisine göre köle borçlu olsa da mülk efendinindir. Ancak Ebû Yûsuf der ki: Efendiye izafesi bozulmuştur, niyet gerekir. Falanın kazancından yememeye yemin ederse, bu onun kazanmakta işi olan malıdır; satış, alış, kiralama, hibe, sadaka, vasiyet ve benzeri akitlerdeki kabul ve mubah malları almak gibi kendi işiyle mâlik olduğudur.
-t: ¶Miras kendi işi olmadan mülküne girer, kazancı olmaz. Yemine konu kişi ölür, kazancı mirasçısına geçer, yemin eden ondan yerse bozar; onun kazancıdır, araya başka kazanç girmemiştir. Mirastan başka yolla başkasına geçerse bozmaz, ikincinin kazancı olmuştur. “Mâlik olduğundan”, “mâlik olduklarından” veya “mülkünden yemem” derse de böyledir;
-t: ¶onun mülkünden başkasının mülküne çıkar, yemin eden ondan yerse bozmaz. Bir malda mülk yenilenince ilk izafe düşer, ikincinin mülkü olur. Falanın mirasından yememeye yemin eder, o ölür, mirasından yerse bozar. Mirasçısı ölür, onun mirasçısına geçerse bozmaz; sonraki miras ilkini kaldırmış, ilkine izafe düşmüştür.
-k: Kölenin hayvanı meselesinde et-Tashîh ve fetva metni **Ebû Hanîfe’nin** sözüne göredir: Borç kaplamıyor ve efendi niyet edilmişse bozar.[^1][^2]
-tb: Kölenin hayvanına binmek
-| Kim | Hüküm |
-| Ebû Hanîfe | Borç kaplıyorsa bozmaz; kaplamıyorsa niyetle bozar |
-| Ebû Yûsuf | Her durumda niyetle bozar |
-| Muhammed | Niyetsiz de bozar |
-ky: تص 424 | kölenin hayvanı
-ky: رد 3/764 | iki şart
-oz: Giyileni hemen çıkaran yemini bozmaz, bekleyen bozar.
-oz: Evde oturmamak, aile ve gerekli eşyayla taşınmaktır.
-oz: Bir teklife cevap olarak edilen yemin o işe özgüdür.
-oz: Başkasının mülküne geçen mal, ilk sahibinin malı sayılmaz.
-al: “Bu ceketi giymem” dedim, üstümdeydi, akşama kadar çıkarmadım. | Bozdun; hemen çıkarmalıydın.
-al: “Bu evde oturmam” dedim, ev bulmam bir hafta sürdü. | Aramayı bırakmadıysan bozmadın.
-al: “Gel yemek yiyelim” dediler, “yersem kefaretim olsun” anlamında yemin ettim, evde yedim. | Bozmadın.
-al: “Bu şehirde oturmam” dedim, ailem kaldı. | Kendin taşındıysan bozmadın.
-s: Hemen çıkaran niçin bozmaz? | O süre istisnadır | Unutmuştur | Elbise eskidir | Niyet yoktur || Yemin tutulmak için edilir.
-s: Evde yalnız kendisi çıkmak niçin yetmez? | Oturmak aileyledir | Ev büyüktür | Kapı açıktır | Kira sürer || Aile ve eşya kaldıkça oturma sürer.
-s: Fevr yemini neye bağlıdır? | O andaki maksada | Yıla | Yazıya | Şahide || Cevap soruya uyar.
-s: Miras niçin kazanç değildir? | Kendi işi yoktur | Azdır | Borçludur | Geçicidir || Mülke işi olmadan girer.
+# 4-046
+## إِحْصَانُ الرَّجْمِ | Recmin şartı olan ihsan
+g: Muhsan kimdir? Eşi köle, çocuk veya Müslüman olmayan kişi muhsan olur mu? İhsan nasıl sabit olur?
+bs: Hürlük, akıl, bulûğ ve Müslüman olmak
+p: قَالَ: (وَإِحْصَانُ الرَّجْمِ: الْحُرِّيَّةُ وَالْعَقْلُ وَالْبُلُوغُ وَالْإِسْلَامُ وَالدُّخُولُ، وَهُوَ الْإِيلَاجُ فِي الْقُبُلِ فِي نِكَاحٍ صَحِيحٍ وَهُمَا بِصِفَةِ الْإِحْصَانِ) أَمَّا الْحُرِّيَّةُ فَلِقَوْلِهِ تَعَالَى: ﴿فَعَلَيْهِنَّ نِصْفُ مَا عَلَى الْمُحْصَنَاتِ مِنَ الْعَذَابِ﴾ أَوْجَبَ عَلَيْهِنَّ عُقُوبَةً تَتَنَصَّفُ وَالرَّجْمَ لَا يَتَنَصَّفُ فَلَا يَجِبُ عَلَى الْإِمَاءِ،
+p: وَأَمَّا الْعَقْلُ وَالْبُلُوغُ فَلِأَنَّهُ لَا خِطَابَ بِدُونِهِمَا، وَأَمَّا الْإِسْلَامُ فَلِقَوْلِهِ ﷺ: «مَنْ أَشْرَكَ بِاللَّهِ فَلَيْسِ بِمُحْصَنٍ» وَمَا رُوِيَ «أَنَّهُ ﷺ: رَجَمَ يَهُودِيَّيْنِ» فَإِنَّمَا رَجَمَهُمَا بِحُكْمِ التَّوْرَاةِ وَالْقِصَّةُ مَشْهُورَةٌ. وَأَمَّا النِّكَاحُ الصَّحِيحُ وَالدُّخُولُ فَلِقَوْلِهِ ﷺ: «الْبِكْرُ بِالْبِكْرِ جَلْدُ مِائَةٍ» وَالْبِكْرُ اسْمٌ لِمَنْ لَمْ يَتَزَوَّجْ وَلِأَنَّ بِهِ يُتَوَصَّلُ إِلَى الْوَطْءِ الْحَلَالِ،
+p: وَإِنَّمَا يُشْتَرَطُ الدُّخُولُ لِقَوْلِهِ ﷺ «الثَّيِّبُ بِالثَّيِّبِ جَلْدُ مِائَةٍ وَرَجْمٌ بِالْحِجَارَةِ» وَالثَّيِّبُ هُوَ الْوَاطِئُ فِي النِّكَاحِ الْحَلَالِ فِي الْقُبُلِ، وَلِأَنَّ هَذِهِ نِعَمٌ مُتَوَافِرَةٌ مُتَكَامِلَةٌ صَادَّةٌ لَهُ عَنِ الْفَاحِشَةِ فَكَانَتْ جِنَايَتُهُ عِنْدَ وُجُودِهَا مُتَغَلِّظَةً، فَإِنَّ الْجِنَايَةَ وَالْمَعْصِيَةَ عِنْدَ تَكَامُلِ نِعَمِ الْمُنْعِمِ أَقْبَحُ وَأَفْحَشُ فَيُنَاسِبُ تَغْلِيظُ الْعُقُوبَةِ فِي حَقِّهِ.
+t: Müellif dedi ki: {Recmde ihsan; hürlük, akıl, bulûğ, Müslüman olmak ve birleşmedir. Birleşme, sahih bir nikâhta, ikisi de ihsan sıfatında iken önden birleşmektir.} Hürlük, Allah Teâlâ’nın “Onlara hür kadınlara verilen cezanın yarısı vardır” sözü sebebiyledir; onlara yarıya bölünen bir ceza vâcip kıldı, recm yarıya bölünmez, câriyelere vâcip olmaz.
+t: ¶Akıl ve bulûğ, ikisi olmadan yükümlülük bulunmadığı içindir. Müslüman olmak, Hz. Peygamber’in “Allah’a ortak koşan muhsan değildir” sözü sebebiyledir. Hz. Peygamber’in iki Yahudi’yi recmettiği rivayeti ise onları Tevrat’ın hükmüyle recmetmesidir, olay meşhurdur. Sahih nikâh ve birleşme, Hz. Peygamber’in “Bekârla bekâra yüz celde” sözü sebebiyledir; “bikr” evlenmemiş kişinin adıdır. Helâl birleşmeye de onunla ulaşılır.
+t: ¶Birleşme, Hz. Peygamber’in “Evlenmişle evlenmişe yüz celde ve taşla recm” sözü sebebiyle şarttır; “seyyib”, helâl nikâhta önden birleşen kişidir. Bunlar onu fuhuştan alıkoyan bol ve tamamlanmış nimetlerdir. Hepsi varken suçu ağırlaşır; nimet verenin nimetleri tamamlanınca suç ve günah daha çirkin ve ağırdır, hakkında cezanın ağırlaşması uygundur.
+k: Şâfiî ve bir rivayette Ebû Yûsuf **Müslüman olmayı şart koşmaz**; itimat, metindeki söze göredir.[^1]
+dk: “Allah’a ortak koşan muhsan değildir” sözünün Hz. Peygamber’e ulaşması tartışmalıdır: Dârekutnî onu **sahâbî sözü** olarak doğru bulur.[^2]
+ky: تص 398 | itimat edilen
+ky: عر 3/189 | sahâbî sözü
+bs: Eşlerin sıfatı
+p: وَأَمَّا كَوْنُهُمَا عَلَى صِفَةِ الْإِحْصَانِ فَلِأَنَّ كُلَّ وَطْءٍ لَا يُوجِبُ إِحْصَانَ أَحَدِ الْوَاطِئِينَ لَا يُوجِبُ إِحْصَانَ الْآخَرِ كَالْمَمْلُوكَيْنِ وَالْمَجْنُونَيْنِ. وَصُورَتُهُ: لَوْ تَزَوَّجَ بِأَمَةٍ أَوْ صَبِيَّةٍ أَوْ مَجْنُونَةٍ أَوْ كَافِرَةٍ وَدَخَلَ بِهَا لَمْ يَصِرْ مُحْصَنًا، وَكَذَا لَوْ كَانَتْ حُرَّةً عَاقِلَةً بَالِغَةً وَهُوَ عَبْدٌ أَوْ صَبِيٌّ أَوْ مَجْنُونٌ لَا تَصِيرُ مُحْصَنَةً إِلَّا إِذَا دَخَلَ بِهَا بَعْدَ الْإِسْلَامِ وَالْعِتْقِ وَالْبُلُوغِ وَالْإِفَاقَةِ،
+p: فَحِينَئِذٍ يَصِيرُ مُحْصَنًا بِهَذِهِ الْإِصَابَةِ لَا بِمَا قَبْلَهَا، لِأَنَّ نِعَمَ الزَّوْجِيَّةِ لَا تَتَكَامَلُ مَعَ هَؤُلَاءِ، لِأَنَّ هَذِهِ الْمَعَانِيَ تُنَفِّرُ الطِّبَاعَ إِمَّا لِعَدَاوَةِ الدِّينِ أَوْ لِذُلِّ الرِّقِّ أَوْ لِعَدَمِ الْعَقْلِ أَوْ لِنُقْصَانِهِ وَعَدَمِ مَيْلِ الصَّبِيَّةِ إِلَيْهِ فَلَا تَتَغَلَّظُ جِنَايَتَهُ.
+p: وَعَنْ أَبِي يُوسُفَ أَنَّهُ لَا يُشْتَرَطُ الدُّخُولُ عَلَى صِفَةِ الْإِحْصَانِ، وَعَنْهُ أَنَّ الْوَطْءَ إِذَا حَصَلَ قَبْلَ الْعِتْقِ ثُمَّ أُعْتِقَا صَارَا مُحْصَنَيْنِ بِالْوَطْءِ الْأَوَّلِ. وَالْجَوَابُ عَنِ الْأَوَّلِ أَنَّ كُلَّ وَطْءٍ لَا يُوجِبُ إِحْصَانَ أَحَدِهِمَا لَا يُوجِبُ إِحْصَانَ الْآخَرِ كَمَا بَيَّنَّا.
+p: وَعَنِ الْأُخْرَى أَنَّ كُلَّ وَطْءٍ لَا يُوجِبُ الْإِحْصَانَ عِنْدَ وُجُودِهِ لَا يُوجِبُهُ فِي الثَّانِي مِنَ الزَّمَانِ كَوَطْءِ الْمَوْلَى. وَعَنْ أَبِي يُوسُفَ إِذَا دَخَلَ بِامْرَأَتِهِ ثُمَّ جُنَّ أَوْ صَارَ مَعْتُوهًا ثُمَّ أَفَاقَ لَا يَكُونُ مُحْصَنًا حَتَّى يَدْخُلَ بِهَا بَعْدَ الْإِفَاقَةِ، لِأَنَّ الْإِحْصَانَ الْأَوَّلَ بَطَلَ فَلَا يَثْبُتُ إِحْصَانٌ مُسْتَأْنَفٌ إِلَّا بِدُخُولٍ مُسْتَأْنَفٍ.
+t: İkisinin de ihsan sıfatında olması, birleşenlerden birinin ihsanını gerektirmeyen her birleşmenin, iki köle ve iki akıl hastasında olduğu gibi öbürünün ihsanını da gerektirmemesindendir. Örneği: Bir câriye, çocuk, akıl hastası veya kâfirle evlenip birleşirse muhsan olmaz. Kadın hür, akıllı ve bâliğ, erkek köle, çocuk veya akıl hastası ise kadın da muhsan olmaz. Ancak Müslüman olduktan, âzattan, bulûğdan ve ayıldıktan sonra birleşirse,
+t: ¶o zaman öncekiyle değil bu birleşmeyle muhsan olur. Evliliğin nimetleri bunlarla tamamlanmaz; bu anlamlar din düşmanlığı, kölelik zilleti, aklın yokluğu veya eksikliği ve çocuğun ona meyletmemesi sebebiyle tabiatı uzaklaştırır, suçu ağırlaşmaz.
+t: ¶Ebû Yûsuf’tan, birleşmenin ihsan sıfatında olmasının şart olmadığı nakledilir. Ondan, birleşme âzattan önce olup sonra ikisi âzat edilirse ilk birleşmeyle muhsan olacakları da nakledilir. İlkine cevap: Birinin ihsanını gerektirmeyen her birleşme, açıkladığımız gibi öbürününkini de gerektirmez.
+t: ¶Öbürüne cevap: Bulunduğu anda ihsanı gerektirmeyen her birleşme, efendinin birleşmesi gibi sonraki zamanda da gerektirmez. Ebû Yûsuf’tan: Karısıyla birleşir, sonra aklını yitirir veya bunar, sonra ayılırsa, ayıldıktan sonra birleşmedikçe muhsan olmaz; ilk ihsan bâtıl olmuştur, yeni ihsan ancak yeni birleşmeyle sabit olur.
+k: İhsanın kalması için evliliğin **sürmesi gerekmez**; bir kere evlenip boşanan da muhsandır.[^1]
+kd: Fetva metni bunun tersini öne alır: Aklını yitirmekle giden ihsan **ayılınca geri döner**. Dinden dönmekle giden ise ancak yeni birleşmeyle döner.[^2]
+ky: رد 4/18 | evliliğin sürmesi
+ky: رد 4/17 | ayılınca
+bs: İhsanın sabit olması
+p: قَالَ: (وَيَثْبُتُ الْإِحْصَانُ بِالْإِقْرَارِ) لِأَنَّهُ غَيْرُ مُتَّهَمٍ فِي حَقِّ نَفْسِهِ (أَوْ بِشَهَادَةِ رَجُلَيْنِ، أَوْ رَجُلٍ وَامْرَأَتَيْنِ) لِأَنَّ الْإِحْصَانَ لَيْسَ عِلَّةً لِوُجُوبِ الرَّجْمِ لِأَنَّهُ عِبَارَةٌ عَنْ خِصَالٍ حَمِيدَةٍ وَأَوْصَافٍ جَمِيلَةٍ وَذَلِكَ لَا أَثَرَ لَهُ فِي الْعُقُوبَةِ فَلَا يُشْتَرَطُ لِثُبُوتِهِ مَا يُشْتَرَطُ لِوُجُوبِ الرَّجْمِ، وَإِنَّمَا الْإِحْصَانُ شَرْطٌ مَحْضٌ.
+p: (وَكَذَلِكَ إِنْ كَانَ بَيْنَهُمَا وَلَدٌ مَعْرُوفٌ) لِأَنَّهُ دَلِيلٌ ظَاهِرٌ عَلَى الدُّخُولِ فِي النِّكَاحِ الصَّحِيحِ وَذَلِكَ يَثْبُتُ بِهِ الْإِحْصَانُ؛ وَيَكْفِي فِي الْإِحْصَانِ أَنْ يَقُولَ الشُّهُودُ دَخَلَ بِهَا. وَقَالَ مُحَمَّدٌ: لَا بُدَّ أَنْ يَقُولُوا بَاضَعَهَا أَوْ جَامَعَهَا، لِأَنَّ الدُّخُولَ مُشْتَرَكٌ فَلَا يَثْبُتُ الْإِحْصَانُ بِالشَّكِّ. وَلَهُمَا أَنَّ الدُّخُولَ مَتَى أُضِيفَ إِلَى الْمَرْأَةِ بِحَرْفِ الْبَاءِ لَا يُرَادُ بِهِ إِلَّا الْجِمَاعُ.
+p: قَالَ تَعَالَى: ﴿فَإِنْ لَمْ تَكُونُوا دَخَلْتُمْ بِهِنَّ﴾ وَالْمُرَادُ الْجِمَاعُ، وَلَوْ دَخَلَ بِامْرَأَةٍ ثُمَّ طَلَّقَهَا وَقَالَ: وَطِئْتُهَا وَأَنْكَرَتْ صَارَ مُحْصَنًا وَلَا تَكُونُ مُحْصَنَةً لِجُحُودِهَا، وَكَذَا لَوْ قَالَتْ بَعْدَ الطَّلَاقِ: كُنْتُ نَصْرَانِيَّةً، وَقَالَ: كَانَتْ حُرَّةً مُسْلِمَةً، وَإِذَا كَانَ أَحَدُهُمَا مُحْصَنًا دُونَ الْآخَرِ خُصَّ كُلُّ وَاحِدٍ بِحِدِّهِ، لِأَنَّ جِنَايَةَ أَحَدِهِمَا أَخَفُّ وَالْآخَرِ أَغْلَظُ، فَإِذَا اخْتَلَفَا فِي الْجِنَايَةِ اخْتَلَفَا فِي مُوجِبِهَا ضَرُورَةً.
+t: Müellif dedi ki: {İhsan ikrarla}, kendisi hakkında töhmetli olmadığı için, {veya iki erkeğin yahut bir erkekle iki kadının şahitliğiyle sabit olur}. İhsan recmin vâcip olmasının illeti değildir; övülen huylar ve güzel sıfatlardır, bunun cezada etkisi yoktur. Sabit olması için recmin vâcip olmasında şart olan aranmaz; ihsan sırf bir şarttır.
+t: ¶{Aralarında bilinen bir çocuk varsa da böyledir}; sahih nikâhta birleşmenin görünen delilidir, ihsan onunla sabit olur. İhsanda şahitlerin “Onunla dühul etti” demesi yeter. Muhammed der ki: Açıkça birleştiğini söylemeleri gerekir; dühul çok anlamlıdır, ihsan şüpheyle sabit olmaz. İkisinin delili: Dühul kadına “bâ” harfiyle izafe edilince onunla ancak birleşme kastedilir.
+t: ¶Allah Teâlâ, “Onlarla dühul etmediyseniz” buyurur, birleşmeyi kasteder. Bir kadınla birleşip onu boşar, “Birleştim” der, kadın inkâr ederse erkek muhsan olur, kadın inkârı sebebiyle olmaz. Boşamadan sonra kadın, “Hristiyandım” der, erkek, “Hür ve Müslümandı” derse de böyledir. Biri muhsan, öbürü değilse her birine kendi haddi uygulanır; birinin suçu hafif, öbürünün ağırdır. Suçta ayrılınca gereğinde de zorunlu olarak ayrılırlar.
+k: Bu şahitlikten **dönen** ihsan şahitlerine bir ödeme gerekmediği gibi, ihsanını ikrar eden de sözünden dönebilir.[^1]
+or: 4:23 | فان لم تكونوا دخلتم بهن | “Dühul” sözünün birleşme anlamında kullanıldığını gösterir.
+tb: Kim muhsan olur?
+| Kişi ve eşi | Muhsan mı? |
+| Hür Müslüman, hür Müslüman eşiyle | Evet |
+| Hür Müslüman, Hristiyan eşiyle | Hayır |
+| Hür erkek, câriye eşiyle | Hayır |
+| Nikâhlı fakat birleşmemiş | Hayır |
+| Boşanmış, önceden birleşmiş | Evet |
+ky: رد 4/10 | ihsan ikrarı
+oz: Muhsan; hür, akıllı, bâliğ, Müslüman ve sahih nikâhta birleşmiş kişidir.
+oz: Birleşme anında iki eş de bu sıfatta olmalıdır.
+oz: İhsan iki şahitle, bir erkek ve iki kadınla veya ikrarla sabit olur.
+oz: Biri muhsan, öbürü değilse her birinin haddi ayrıdır.
+al: Nikâhlıyım, henüz birleşmedim. | Muhsan değilsin.
+al: Eşimden yıllar önce boşandım. | Birleşmiştin; ihsanın sürer.
+al: Eşim Hristiyan. | Onunla birleşmekle muhsan olmazsın.
+al: Evlilikten çocuğum var, birleşmeyi inkâr ediyorum. | Bilinen çocuk birleşmenin delilidir, ihsan sabit olur.
+s: Câriyeye niçin recm yoktur? | Recm yarıya bölünmez | Zayıftır | Bilmez | Küçüktür || Onun cezası hürün yarısıdır.
+s: İhsan niçin iki şahitle yeter? | Cezanın illeti değildir | Gizlidir | Kolaydır | Eskidir || Güzel sıfatlardır, sırf şarttır.
+s: İki Yahudi’nin recmi nasıl açıklanır? | Tevrat hükmüyle | Örfle | Yanlışla | Kıyasla || Hz. Peygamber onlara kendi kitaplarıyla hükmetti.
+s: Ceza niçin muhsan için ağırdır? | Nimet tamamdır | Yaşlıdır | Zengindir | Bilgindir || Alıkoyan nimetler çoğaldıkça suç ağırlaşır.
+
+# 4-047
+## الشُّبْهَةُ الَّتِي تُسْقِطُ الْحَدَّ | Haddi düşüren şüpheler
+g: Haddi düşüren üç şüphe nedir? “Helâl sandım” demek ne zaman işe yarar? Haram nikâhla birleşmede üç imam ne der?
+bs: Metindeki hüküm ve aslı
+p: فَصْلٌ (وَمَنْ وَطِئَ جَارِيَةَ وَلَدِهِ وَإِنْ سَفَلَ وَقَالَ: عَلِمْتُ أَنَّهَا عَلَيَّ حَرَامٌ، أَوْ وَطِئَ جَارِيَةَ أَبِيهِ وَإِنْ عَلَا أَوْ أُمِّهُ أَوْ زَوْجَتِهِ أَوْ سَيِّدِهِ أَوْ مُعْتَدَّتِهِ عَنْ ثَلَاثٍ وَقَالَ: ظَنَنْتُ أَنَّهَا حَلَالٌ لَمْ يُحَدَّ؛
+p: وَلَوْ قَالَ: عَلِمْتُ أَنَّهَا حَرَامٌ حُدَّ؛ وَفِي جَارِيَةِ الْأَخِ وَالْعَمِّ يُحَدُّ بِكُلِّ حَالٍ) وَالْأَصْلُ فِي ذَلِكَ قَوْلُهُ ﷺ: «ادْرَءُوا الْحُدُودَ بِالشُّبُهَاتِ». ثُمَّ الشُّبْهَةُ أَنْوَاعٌ: شُبْهَةٌ فِي الْمَحَلِّ، وَشُبْهَةٌ فِي الْفِعْلِ، وَهِيَ شُبْهَةُ الِاشْتِبَاهِ، وَشُبْهَةٌ فِي الْعَقْدِ.
+t: Fasıl. {Ne kadar aşağı inerse insin çocuğunun câriyesiyle birleşip, “Bana haram olduğunu bildim” diyene yahut ne kadar yukarı çıkarsa çıksın babasının, annesinin, karısının veya efendisinin câriyesiyle veya üç talâkla boşayıp iddet bekleyen kadınla birleşip, “Helâl olduğunu sandım” diyene had vurulmaz.}
+t: ¶{“Haram olduğunu bildim” derse had vurulur. Kardeşinin ve amcasının câriyesinde her hâlde had vurulur.} Bunda asıl, Hz. Peygamber’in “Hadleri şüphelerle düşürün” sözüdür. Şüphe birkaç türdür: yerdeki şüphe, işteki şüphe ki karışma şüphesidir, akitteki şüphe.
+k: Şüphe, gerçekte sabit olmadığı hâlde **sabite benzeyen** şeydir. Fetva metni şüphe iddiasının delilsiz de haddi düşürdüğünü söyler; yalnız zorlanma iddiasında delil ister.[^1][^2]
+ky: رد 4/18 | şüphenin tarifi
+ky: رد 4/19 | şüphe iddiası
+bs: Yerdeki şüphe
+p: أَمَّا الشُّبْهَةُ فِي الْمَحَلِّ فَهُوَ أَنْ يَطَأَ جَارِيَةَ ابْنِهِ أَوْ عَبْدِهِ الْمَأْذُونِ الْمَدْيُونِ أَوْ مُكَاتَبِهِ، أَوْ وَطِئَ الْبَائِعُ الْجَارِيَةَ الْمَبِيعَةَ بَيْعًا فَاسِدًا قَبْلَ الْقَبْضِ وَبَعْدَهُ، أَوْ كَانَ بِشَرْطِ الْخِيَارِ، أَوْ وَطِئَ الْجَارِيَةَ الَّتِي جَعَلَهَا صَدَاقًا قَبْلَ التَّسْلِيمِ، أَوْ وَطِئَ الْمُبَانَةِ بِالْكِنَايَاتِ فِي عِدَّتِهَا، أَوْ وَطِئَ الْجَارِيَةَ الْمُشْتَرَكَةَ فَإِنَّهُ لَا يَجِبُ الْحَدُّ فِي جَمِيعِ هَذِهِ الصُّوَرِ.
+p: وَإِنْ قَالَ: عَلِمْتُ أَنَّهَا حَرَامٌ لِأَنَّ الشُّبْهَةَ فِي الْمِلْكِ وَهُوَ الْمَحَلُّ مَوْجُودَةٌ سَوَاءٌ عَلِمَ بِالتَّحْرِيمِ أَوْ لَمْ يَعْلَمْ. وَأَمَّا شُبْهَةُ الْفِعْلِ فَفِيمَا إِذَا وَطِئَ جَارِيَةَ أَبِيهِ أَوْ أُمِّهِ أَوْ جَارِيَةَ زَوْجَتِهِ وَالْمُطَلَّقَةَ ثَلَاثًا أَوْ عَلَى مَالٍ فِي الْعِدَّةِ أَوْ أُمَّ وَلَدِهِ بَعْدَ الْعِتْقِ فِي الْعِدَّةِ أَوْ جَارِيَةَ مَوْلَاهُ، وَالْمُرْتَهَنُ يَطَأُ جَارِيَةَ الرَّهْنِ فِي إِحْدَى الرِّوَايَتَيْنِ،
+p: وَفِي رِوَايَةٍ يَجِبُ الْحَدُّ، فَإِنْ قَالَ: ظَنَنْتُ أَنَّهَا حَلَالٌ لَا حَدَّ عَلَيْهِ، وَإِنْ قَالَ: عَلِمْتُ أَنَّهَا حَرَامٌ حُدَّ لِأَنَّهُ ظَنَّ أَنَّ الْفِعْلَ مُبَاحٌ لَهُ كَمَا يُبَاحُ لَهُ الِانْتِفَاعُ بِمَالِهِ، أَوْ لَهُ نَوْعُ حَقٍّ فِي الْمَحَلِّ بِبَقَاءِ الْعِدَّةِ فَظَنَّ أَنَّ ذَلِكَ يُبِيحُ وَطْأَهَا فَكَانَ ظَنُّهُ مُسْتَنَدًا إِلَى دَلِيلٍ فَكَانَ شُبْهَةً فِي دَرْءِ الْحَدِّ إِذَا ادَّعَى الْحِلَّ،
+p: وَبِدُونِ الدَّعْوَى انْعَدَمَتِ الشُّبْهَةُ وَلَا يَثْبُتُ النَّسَبُ وَإِنِ ادَّعَاهُ لِأَنَّهُ زِنًا مَحْضٌ، لِأَنَّ سُقُوطَ الْحَدِّ لِاشْتِبَاهِ الْأَمْرِ عَلَيْهِ لَا لِلشُّبْهَةِ فِي نَفْسِ الْأَمْرِ، فَإِنْ حَضَرَا فَقَالَ أَحَدُهُمَا: ظَنَنْتُ أَنَّهُ حَلَالٌ لَا حَدَّ عَلَى وَاحِدٍ مِنْهُمَا حَتَّى يُقِرَّا جَمِيعًا بِالْحُرْمَةِ، لِأَنَّ أَحَدَهُمَا إِذَا ادَّعَى الشُّبْهَةَ خَرَجَ فِعْلُهُ عَنْ أَنْ يَكُونَ زِنًا فَخَرَجَ فِعْلُ الْآخَرِ فَسَقَطَ الْحَدُّ عَنْهُمَا،
+p: وَلَوْ وَطِئَ الْجَارِيَةَ الْمُسْتَأْجَرَةِ أَوِ الْمُسْتَعَارَةَ أَوْ جَارِيَةَ أَخِيهِ أَوْ عَمِّهِ أَوْ ذِي رَحِمٍ مُحَرَّمٍ غَيْرِ الْوِلَادِ حُدَّ فِي الْوَجْهَيْنِ جَمِيعًا لِأَنَّهُ لَمْ يَسْتَنِدْ ظَنُّهُ إِلَى شُبْهَةٍ صَحِيحَةٍ لِأَنَّهُ لَا يَحِلُّ لَهُ الِانْتِفَاعُ بِمَالِ هَؤُلَاءِ، وَمِلْكُ الْمَنْفَعَةِ لَا يَكُونُ سَبَبًا لِمِلْكِ الْمُتْعَةِ بِحَالٍ.
+t: Yerdeki şüphe şunlarla birleşmektir: oğlunun câriyesi, borçlu izinli kölesinin veya mükâtebinin câriyesi; satanın, fâsit satışla sattığı câriyesi, teslim almadan önce ve sonra; muhayyerlik şartıyla satılmışsa da böyledir; mehir yaptığı câriye, teslimden önce; kinayeli sözlerle bâin boşadığı, iddetindeki kadın; ortak câriye. Bütün bu hâllerde had vâcip olmaz,
+t: ¶“Haram olduğunu bildim” dese de; mülkteki, yani yerdeki şüphe, haramlığı bilsin bilmesin vardır. İşteki şüphe ise şunlarla birleştiğindedir: babasının, annesinin veya karısının câriyesi; üç talâkla veya mal karşılığı boşadığı, iddetindeki kadın; âzattan sonra iddetindeki ümmüveledi; efendisinin câriyesi; rehin alanın, iki rivayetten birinde rehin câriyesi.
+t: ¶Öbür rivayette had vâcip olur. “Helâl olduğunu sandım” derse had yoktur, “Haram olduğunu bildim” derse had vurulur. Malından yararlanması mubah olduğu gibi bu işin de ona mubah olduğunu sanmıştır; yahut iddetin sürmesiyle yerde bir tür hakkı vardır, bunun birleşmeyi mubah kıldığını sanmıştır. Sanması bir delile dayanmıştır; helâlliği iddia edince haddi düşürmede şüphe olur.
+t: ¶İddia olmadan şüphe yok olur. İddia etse de nesep sabit olmaz; sırf zinadır. Haddin düşmesi, işin kendisindeki bir şüpheden değil işin ona karışmasındandır. İkisi gelip biri, “Helâl olduğunu sandım” derse, ikisi de haramlığı ikrar etmedikçe hiçbirine had yoktur. Biri şüpheyi iddia edince onun işi zina olmaktan çıkar, öbürünün işi de çıkar, had ikisinden düşer.
+t: ¶Kiraladığı veya ödünç aldığı câriyeyle, kardeşinin, amcasının veya doğum bağı dışında bir yakınının câriyesiyle birleşirse iki hâlde de had vurulur; sanması sahih bir şüpheye dayanmamıştır. Bunların malından yararlanması ona helâl değildir; yarar mülkü de hiçbir hâlde yararlanma mülküne sebep olmaz.
+k: Yerdeki şüphede iddia edilirse **nesep sabit olur**; işteki şüphede olmaz. Üç talâkla boşanan kadın iki yıldan önce doğurursa istisnadır.[^1][^2]
+hd: ibnmajah | أَنْتَ وَمَالُكَ لأَبِيكَ | Çocuğun malında baba için yerde şüphe doğduğunun delilidir.
+ky: هن 2/344 | nesep
+ky: رد 4/23 | istisna
+bs: Akitteki şüphe
+p: وَأَمَّا شُبْهَةُ الْعَقْدِ بِأَنْ وَطِئَ امْرَأَةً تَزَوَّجَهَا بِغَيْرِ شُهُودٍ أَوْ أَمَةً بِغَيْرِ إِذَنِ مَوْلَاهَا أَوْ تَزَوَّجَ الْعَبْدُ بِغَيْرِ إِذَنِ مَوْلَاهُ، أَوْ أَمَةً عَلَى حُرَّةٍ لَا حَدَّ عَلَيْهِ؛ وَلَوْ تَزَوَّجَ مَجُوسِيَّةً أَوْ خَمْسَةً فِي عُقْدَةٍ، أَوْ جَمَعَ بَيْنَ أُخْتَيْنِ أَوْ تَزَوَّجَ بِمَحَارِمِهِ فَوَطِئَهَا فَإِنَّهُ لَا يُحَدُّ عِنْدَ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ، وَإِنْ قَالَ عَلِمْتُ أَنَّهَا عَلَيَّ حَرَامٌ.
+p: وَعِنْدَهُمَا يُحَدُّ إِذَا كَانَ عَالِمًا بِالْحُرْمَةِ لِأَنَّهُ عَقْدٌ لَمْ يُصَادِفْ مَحَلَّهِ، لِأَنَّ مَحَلَّهُ مَا يَثْبُتُ فِيهِ حُكْمُهُ، وَحُكْمُهُ الْحِلُّ وَهُوَ غَيْرُ ثَابِتٍ بِالْإِجْمَاعِ فَصَارَ كَإِضَافَةِ الْعَقْدِ إِلَى الذَّكَرِ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّهُ عَقْدٌ صَادَفَ مَحَلَّهُ، لِأَنَّ مَحَلَّهُ مَا هُوَ صَالِحٌ لِحُصُولِ الْمَقْصُودِ، وَالْمَقْصُودُ مِنَ النِّكَاحِ التَّوَالُدُ وَالتَّنَاسُلُ وَالْأُنْثَى مِنَ الْآدَمِيَّاتِ قَابِلَةٌ لِذَلِكَ، وَقَضِيَّتُهُ ثُبُوتُ الْحِلِّ أَيْضًا إِلَّا أَنَّهُ تَقَاعَدَ عَنْهُ فَأَوْرَثَ شُبْهَةً وَأَنَّهَا تَكْفِي لِسُقُوطِ الْحَدِّ إِلَّا أَنَّهُ يَجِبُ عَلَيْهِ التَّعْزِيرُ وَيُوجَعُ عُقُوبَةً لِأَنَّهُ ارْتَكَبَ جِنَايَةً لَيْسَ فِيهَا حَدٌّ مُقَدَّرٌ فَيُعَزَّرُ.
+t: Akitteki şüphe: Şahitsiz evlendiği kadınla, efendisinin izni olmadan bir câriyeyle birleşir, köle efendisinin izni olmadan evlenir veya hür eşi üzerine câriyeyle evlenirse had yoktur. Mecûsî bir kadınla, bir akitte beş kadınla, iki kız kardeşle veya mahremleriyle evlenip birleşirse, “Bana haram olduğunu bildim” dese de Ebû Hanîfe’ye göre had vurulmaz.
+t: ¶İkisine göre haramlığı biliyorsa had vurulur; akit yerini bulmamıştır. Yeri, hükmünün sabit olduğu yerdir; hükmü helâlliktir, icmâ ile sabit değildir. Akdin erkeğe izafe edilmesi gibi olur.
+t: ¶Ebû Hanîfe’nin delili: Akit yerini bulmuştur; yeri maksadın gerçekleşmesine elverişli olandır. Nikâhtan maksat çocuk ve soyun çoğalmasıdır, insan dişisi buna elverişlidir. Bunun gereği helâlliğin de sabit olmasıydı, ancak ondan geri kalmıştır, şüphe doğurur; bu, haddin düşmesine yeter. Ancak ta‘zîr vâcip olur, ağır cezalandırılır; miktarı belirli haddi olmayan bir suç işlemiştir.
+k: Başkasının eşiyle veya iddet bekleyen kadınla evlenip helâl sanarak birleşene had vurulmaz, **ta‘zîr edilir**.[^1]
+kd: Haram nikâhta fetva **ikiye ayrılmıştır**: Birçok kitap iki imamın sözüne göre had vurulmasını, et-Tashîh ise Ebû Hanîfe’nin sözünü daha uygun bulur.[^2][^1]
+tb: Kiminle birleşti?
+| Kadın | “Helâl sandım” | “Haram bildim” |
+| Oğlunun câriyesi | Had yok | Had yok |
+| Babasının câriyesi | Had yok | Had |
+| Üç talâkla boşadığı | Had yok | Had |
+| Kinayeyle boşadığı | Had yok | Had yok |
+| Kardeşinin câriyesi | Had | Had |
+| Nikâhladığı mahremi | Had yok | Ebû Hanîfe: yok, ikisi: had |
+ky: رد 4/24 | iki imamın sözü
+ky: تص 399 | Ebû Hanîfe’nin sözü
+oz: Yerdeki şüphe, kişi haramlığı bilse de haddi düşürür.
+oz: İşteki şüphe yalnız helâl sandığını söyleyen içindir.
+oz: Haram nikâhta Ebû Hanîfe ağır ta‘zîr, iki imam had der.
+oz: Haddin düşmesi işi helâl kılmaz.
+al: Üç talâkla boşadığım eşimle iddetinde birleştim, helâl sandım. | Had gerekmez, iş haramdır.
+al: Aynı işi haram olduğunu bilerek yaptım. | Had gerekir.
+al: Kinayeli sözle boşadığım eşimle iddetinde birleştim, haram olduğunu biliyordum. | Yerdeki şüphe sebebiyle had gerekmez.
+al: Kardeşimin malını helâl sandım. | Onun câriyesinde bu sanma dikkate alınmaz.
+s: Oğlun câriyesinde niçin bilgi sorulmaz? | Şüphe yerdedir | Bilinmez | Küçüktür | Uzaktır || Hadis babaya malda hak tanır.
+s: Kardeşin câriyesinde niçin had vardır? | Malı ona açık değildir | Yakındır | Evlidir | Uzaktır || Sanması bir delile dayanmaz.
+s: Bir taraf şüphe iddia ederse öbürü ne olur? | Ondan da düşer | Had vurulur | Hapsedilir | Yemin eder || İş zina olmaktan çıkar.
+s: Haram nikâhta Ebû Hanîfe niçin had demez? | Akit yerini bulmuştur | Helâldir | Azdır | Bilinmez || İnsan dişisi nikâhın maksadına elverişlidir.
+
+# 4-048
+## مَا لَا حَدَّ فِيهِ وَمِقْدَارُ التَّعْزِيرِ | Had gerekmeyen işler ve ta‘zîrin ölçüsü
+g: Hangi haram birleşmelerde had yerine ta‘zîr vardır? Livatada üç imam ne der? Ta‘zîr kaç kırbaca kadar çıkar?
+bs: Ücretle zina
+p: قَالَ: (وَلَوِ اسْتَأْجَرَ امْرَأَةً لِيَزْنِيَ بِهَا وَزَنَا بِهَا أَوْ وَطِئَ أَجْنَبِيَّةً فِيمَا دُونَ الْفَرْجِ، أَوْ لَاطَ فَلَا حَدَّ عَلَيْهِ وَيُعَزَّرُ) وَقَالَا: يُحَدُّ فِي الْمَسَائِلِ كُلِّهَا. لَهُمَا فِي الْإِجَارَةِ أَنَّ مَنَافِعَ الْبُضْعِ لَا تُمْلَكُ بِالْإِجَارَةِ فَصَارَ وُجُودُ الْإِجَارَةِ وَعَدَمُهَا سَوَاءً، فَصَارَ كَأَنَّهُ وَطِئَهَا مِنْ غَيْرِ شَرْطٍ.
+p: وَلَهُ مَا رُوِيَ أَنَّ امْرَأَةً اسْتَسْقَتْ رَاعِيًا لَبَنًا فَأَبَى أَنْ يَسْقِيَهَا حَتَّى تُمَكِّنَهُ مِنْ نَفْسِهَا فَفَعَلَتْ، ثُمَّ رُفِعَ الْأَمْرُ إِلَى عُمَرَ رَضِيَ اللَّهُ عَنْهُ، فَدَرَأَ الْحَدَّ عَنْهُمَا وَقَالَ ذَلِكَ مَهْرُهَا، وَلِأَنَّ الْإِجَارَةَ تَمْلِيكُ الْمَنَافِعِ، وَمَنَافِعُ الْبُضْعِ مَنَافِعُ فَأَوْرَثَ شُبْهَةً وَصَارَ كَالْمُتْعَةِ.
+t: Müellif dedi ki: {Zina etmek için bir kadını kiralar, onunla zina eder veya yabancı bir kadınla fercin dışında birleşir yahut livata yaparsa had yoktur, ta‘zîr edilir.} İkisi der ki: Bu meselelerin hepsinde had vurulur. İkisinin kiralamadaki delili: Cinsel yararlanma kiralamayla mülk edilmez, kiralamanın varlığı ve yokluğu birdir, şartsız birleşmiş gibi olur.
+t: ¶Ebû Hanîfe’nin delili şu rivayettir: Bir kadın bir çobandan süt istedi. Çoban, kadın kendisine imkân vermedikçe vermeyi reddetti, kadın bunu yaptı. İş Ömer’e götürüldü, ikisinden haddi düşürdü ve “Bu onun mehridir” dedi. Kiralama yararları mülk etmektir, cinsel yararlanma da yararlardandır, şüphe doğurur, mut‘a gibi olur.
+k: Yabancı kadınla fercin dışında birleşmede ittifakla **ta‘zîr** vardır, iki imamın “had vurulur” sözü öbür iki mesele içindir.[^1]
+kd: Fetva metni, zina için kiralanan kadında **haddin vâcip olmasını** doğru bulur; bu iki imamın sözüdür.[^2]
+dk: Ömer olayının aslını Muhammed el-Asl’da nakleder. Kadın **susuzluktan zorda kaldığı** için bırakılmıştır, Muhammed böyle açıklar; “mehir” sözü ayrı bir olaydadır.[^3]
+ky: هن 2/346 | fercin dışında
+ky: رد 4/29 | kiralanan kadın
+ky: عر 3/192 | süt isteyen kadın
+bs: Livata
+p: وَلَهُمَا فِي اللُّوَاطَةِ أَنَّهَا كَالزِّنَا لِأَنَّهَا قَضَاءُ الشَّهْوَةِ فِي مَحَلٍّ مُشْتَهًى عَلَى وَجْهِ الْكَمَالِ وَقَدْ تَمَحَّضَ حَرَامًا فَيَجِبُ الْحَدُّ كَالزِّنَا، وَالصَّحَابَةُ رَضِيَ اللَّهُ عَنْهُمْ أَجْمَعُوا عَلَى وُجُوبِ الْحَدِّ فِيهَا، لَكِنِ اخْتَلَفُوا فِيهِ. قَالَ أَبُو بَكْرٍ: يُحْرَقُ بِالنَّارِ. وَقَالَ عَلِيٌّ: عَلَيْهِ حَدُّ الزِّنَا. وَقَالَ بَعْضُهُمْ: يُحْبَسَانِ فِي أَنْتَنِ مَوْضِعٍ حَتَّى يَمُوتَا.
+p: وَقَالَ بَعْضُهُمْ: يُهْدَمُ عَلَيْهِمَا جِدَارٌ. وَقَالَ ابْنُ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا: يُنَكَّسُ مِنْ مَكَانٍ مُرْتَفِعٍ. وَلَهُ أَنَّهُ لَا يُسَمَّى زِنًا لُغَةً وَلَا شَرْعًا، لِأَنَّ كُلَّ وَاحِدٍ مِنْهُمَا اخْتَصَّ بِاسْمٍ، وَأَنَّهُ يَنْفِي الِاشْتِرَاكَ كَاسْمِ الْحِمَارِ وَالْفَرَسِ فَلَا يَكُونُ زِنًا فَلَا يَلْحَقُ بِالزِّنَا فِي الْحَدِّ، إِذِ الْحُدُودُ لَا تَثْبُتُ قِيَاسًا،
+p: وَلِأَنَّهُ لَا يُوجِبُ الْمَالَ بِحَالٍ مَا فَلَا يَتَعَلَّقُ بِهِ الْحَدُّ كَمَا إِذَا فَعَلَ فِيمَا دُونَ السَّبِيلَيْنِ، وَلِأَنَّهُ لَوْ كَانَ زِنًا لَمَا اخْتَلَفَتِ الصَّحَابَةُ رَضِيَ اللَّهُ عَنْهُمْ فِي حَدِّهِ، فَإِنَّ حَدَّ الزِّنَا مَنْصُوصٌ عَلَيْهِ فِي مُحْكَمِ الْقُرْآنِ وَمُتَوَاتِرِ السُّنَّةِ، وَلَيْسَ هُوَ فِي مَعْنَى الزِّنَا لِأَنَّهُ لَيْسَ فِيهِ إِضَاعَةُ الْوَلَدِ وَلَا اشْتِبَاهُ الْأَنْسَابِ فَلَا يَلْحَقُ بِهِ.
+p: وَقَوْلُهُ ﷺ: «اقْتُلُوا الْفَاعِلَ وَالْمَفْعُولَ بِهِ» مَحْمُولٌ عَلَى الِاسْتِحْلَالِ أَوِ السِّيَاسَةِ لِوُجُوبِ الْقَتْلِ مُطْلَقًا مِنْ غَيْرِ اشْتِرَاطِ الْإِحْصَانِ، وَيَجِبُ التَّعْزِيرُ عِنْدَ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ لِمَا قُلْنَا، وَيُسْجَنُ زِيَادَةً فِي الْعُقُوبَةِ لِغِلَظِ الْجِنَايَةِ. وَأَمَّا وَطْءُ الْأَجْنَبِيَّةِ فِيمَا دُونَ الْفَرْجِ، فَإِنْ كَانَ فِي الدُّبُرِ فَهُوَ كَاللُّواطَةِ حُكْمًا وَاخْتِلَافًا وَتَعْلِيلًا، وَإِنْ كَانَ فِيمَا دُونَ السَّبِيلَيْنِ فَإِنَّهُ يُعَزَّرُ بِالْإِجْمَاعِ.
+t: İkisinin livatadaki delili: Zina gibidir; istenen bir yerde tam olarak arzuyu gidermektir, sırf haramdır, zina gibi had vâcip olur. Sahâbe onda haddin vâcip olmasında icmâ etti, yalnız biçiminde ayrıldı. Ebû Bekir, “Ateşle yakılır”, Ali, “Ona zina haddi gerekir” dedi. Bir kısmı, “Ölünceye kadar en pis kokulu yerde hapsedilirler” dedi.
+t: ¶Bir kısmı, “Üzerlerine duvar yıkılır”, İbn Abbas, “Yüksek bir yerden baş aşağı atılır” dedi. Ebû Hanîfe’nin delili: Dilde de dinde de zina diye anılmaz; her birinin kendi adı vardır. Bu, eşek ve at adları gibi ortaklığı kaldırır, zina olmaz. Hadde zinaya katılmaz; hadler kıyasla sabit olmaz.
+t: ¶Hiçbir hâlde malı gerektirmez; iki yolun dışında olduğu gibi ona had bağlanmaz. Zina olsaydı sahâbe haddinde ayrılmazdı; zina haddi Kur’an’ın açık hükmünde ve mütevâtir sünnette bildirilmiştir. Zina anlamında da değildir; onda çocuğun sahipsiz kalması ve neseplerin karışması yoktur, ona katılmaz.
+t: ¶Hz. Peygamber’in “Yapanı da yapılanı da öldürün” sözü, helâl saymaya veya siyasete yorulur; ihsanı şart koşmadan kayıtsız öldürmeyi vâcip kılmıştır. Söylediğimiz sebeple Ebû Hanîfe’ye göre ta‘zîr vâciptir; suç ağır olduğundan ceza artırılarak hapsedilir. Yabancı kadınla fercin dışında birleşme arkadan ise hüküm, ihtilaf ve sebep bakımından livata gibidir. İki yolun dışında ise icmâ ile ta‘zîr edilir.
+k: Ebû Hanîfe’nin sözü et-Tashîh’te **sahih** sayılır.[^1]
+kd: Fetva metni livatayı **alışkanlık edinenin** devlet başkanınca siyaset olarak öldürülebileceğini, had konmamasının suçu hafif saymaktan olmadığını söyler.[^2][^3]
+dk: Ebû Bekir’in yaktığı rivayet **çok zayıftır**. Hapsetmek ve duvar yıkmak sözleri bulunamamıştır. Ali’den livata yapanı recmettiği nakledilir.[^4]
+hd: tirmidhi | مَنْ وَجَدْتُمُوهُ يَعْمَلُ عَمَلَ قَوْمِ لُوطٍ فَاقْتُلُوا الْفَاعِلَ وَالْمَفْعُولَ بِهِ | Ebû Hanîfe bunu had değil siyaset sayar; sabit oluşunda ihtilaf vardır.
+ky: تص 400 | sahih olan
+ky: رد 4/27 | alışkanlık edinen
+ky: رد 4/28 | haramlığı
+ky: عر 3/193 | sahâbe sözleri
+bs: Karıştırma, dârülharp ve hayvan
+p: قَالَ: (وَلَوْ زُفَّتْ إِلَيْهِ غَيْرُ امْرَأَتِهِ فَوَطِئَهَا لَا يُحَدُّ وَعَلَيْهِ الْمَهْرُ) بِذَلِكَ حَكَمَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَلِأَنَّ الرَّجُلَ لَا يَعْرِفُ امْرَأَتَهُ أَوَّلَ مَرَّةٍ إِلَّا بِإِخْبَارِ النِّسَاءِ فَقَدِ اعْتَمَدَ دَلِيلًا، لِأَنَّ الْمِلْكَ ثَابِتٌ مِنْ حَيْثُ الظَّاهِرِ بِإِخْبَارِهِنَّ، وَلَا يُحَدُّ قَاذِفُهُ لِأَنَّ الْمِلْكَ مَعْدُومٌ حَقِيقَةً.
+p: قَالَ: (وَلَوْ وَجَدَ عَلَى فِرَاشِهِ امْرَأَةً فَوَطِئَهَا حُدَّ) لِأَنَّهُ يُمْكِنُهُ مَعْرِفَةُ زَوْجَتِهِ بِكَلَامِهَا وَصَوْتِهَا وَجَسِّهَا وَحَرَكَتِهَا وَمَسِّهَا، فَإِذَا لَمْ يَتَفَحَّصْ عَنْ ذَلِكَ لَمْ يُعْذَرْ بِخِلَافِ مَا تَقَدَّمَ، وَكَذَلِكَ الْأَعْمَى إِلَّا إِذَا دَعَاهَا فَقَالَتْ أَنَا زَوْجَتُكَ لِأَنَّهُ اعْتَمَدَ إِخْبَارَهَا وَهُوَ دَلِيلٌ، وَلَوْ أَجَابَتْهُ وَلَمْ تَقُلْ أَنَا فُلَانَةٌ حُدَّ لِأَنَّهُ يُمْكِنُهُ التَّفَحُّصُ بِالسُّؤَالِ وَغَيْرِهِ،
+p: لِأَنَّ الْجَوَابَ قَدْ يَكُونُ مِنْ غَيْرِ مَنْ نَادَاهَا فَيَجِبُ عَلَيْهِ التَّفَحُّصُ عَنْ حَالِهَا. قَالَ: (وَالزِّنَا فِي دَارِ الْحَرْبِ وَالْبَغْيِ لَا يُوجِبُ الْحَدَّ) إِذِ الْمَقْصُودُ هُوَ الِانْزِجَارُ وَهُوَ غَيْرُ حَاصِلٍ لِانْقِطَاعِ الْوِلَايَةِ، لِأَنَّهُ إِذَا لَمْ يَنْعَقِدْ مُوجِبًا لَا يَنْقَلِبُ مُوجِبًا، حَتَّى لَوْ غَزَا الْإِمَامُ أَوْ مَنْ لَهُ وِلَايَةُ الْإِقَامَةِ فَإِنَّهُ يُقِيمُ الْحَدَّ عَلَيْهِمْ لِأَنَّهُمْ تَحْتَ وِلَايَتِهِ.
+p: قَالَ: (وَوَاطِئُ الْبَهِيمَةِ يُعَزَّرُ) لِأَنَّهُ لَيْسَ بِزِنَا وَلَا مَعْنَاهُ فَلَا يَجِبُ الْحَدُّ فَيُعَزَّرُ لِمَا بَيَّنَّا. وَذَكَرَ ابْنُ سَمَاعَةَ عَنْ أَصْحَابِنَا رَحِمَهُمُ اللَّهُ أَنَّ كُلَّ مَا لَا يُؤْكَلُ لَحْمُهُ يُحْرَقُ بِالنَّارِ،
+p: لِمَا رَوَى أَبُو يُوسُفَ بِإِسْنَادِهِ إِلَى عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ أُتِيَ بِرَجُلٍ وَقَعَ عَلَى بَهِيمَةٍ فَعَزَّرَهُ وَأَمَرَ بِالْبَهِيمَةِ فَذُبِحَتْ وَأُحْرِقَتْ بِالنَّارِ وَإِنْ كَانَ مِمَّا يُؤْكَلُ تُذْبَحُ وَتُؤْكَلُ وَلَا تُحْرَقُ، وَقَالَا: يُحْرَقُ أَيْضًا هَذَا إِذَا كَانَتِ الْبَهِيمَةُ لِلْفَاعِلِ، فَإِنْ كَانَتْ لِغَيْرِهِ يُطَالِبُ صَاحِبَهَا أَنْ يَدْفَعَهَا إِلَيْهِ بِقِيمَتِهَا ثُمَّ يَذْبَحُهَا، وَهَذَا إِنَّمَا يُعْرَفُ سَمَاعًا لَا قِيَاسًا.
+t: Müellif dedi ki: {Gerdekte ona karısından başkası getirilir de birleşirse had vurulmaz, mehir gerekir.} Ömer böyle hükmetti. Erkek karısını ilk defada ancak kadınların haber vermesiyle tanır, bir delile dayanmıştır; mülk onların haberiyle görünüşte sabittir. Ona zina isnat edene de iftira cezası vurulmaz; gerçekte mülk yoktur.
+t: ¶Müellif dedi ki: {Yatağında bir kadın bulup birleşirse had vurulur}; karısını sözünden, sesinden, dokunmasından ve hareketinden tanıyabilir, araştırmayınca özürlü sayılmaz, önceki böyle değildir. Kör de böyledir; ancak karısını çağırır, kadın, “Ben senin karınım” derse had yoktur, haberine dayanmıştır, bu delildir. Kadın cevap verir de, “Ben falancayım” demezse vurulur; sormakla ve başka yolla araştırabilir.
+t: ¶Cevap, çağrılandan başkasından olabilir, hâlini araştırması vâciptir. Müellif dedi ki: {Dârülharpte ve bâğîlerin yurdunda zina haddi gerektirmez}; maksat caydırmaktır, velâyet kesildiği için gerçekleşmez. Gerektirici olarak doğmayınca sonra gerektiriciye dönmez. Hatta devlet başkanı veya had uygulama yetkisi olan kişi sefere çıkarsa onlara had uygular; velâyeti altındadırlar.
+t: ¶Müellif dedi ki: {Hayvanla birleşen ta‘zîr edilir}; zina değildir, anlamında da değildir, had vâcip olmaz, açıkladığımız sebeple ta‘zîr edilir. İbn Semâa âlimlerimizden, eti yenmeyen hayvanın ateşle yakılacağını nakletti;
+t: ¶Ebû Yûsuf’un senediyle Ömer’den rivayet ettiğine göre, ona hayvanla birleşen bir adam getirildi, onu ta‘zîr etti, hayvanı emretti, kesildi ve yakıldı. Eti yenen hayvan kesilir ve yenir, yakılmaz. İkisi der ki: O da yakılır. Hayvan yapanınsa böyledir. Başkasınınsa sahibinden, değeriyle ona vermesi istenir, sonra keser. Bu ancak işitmekle bilinir, kıyasla değil.
+k: Sahibinden hayvanı istemek **vâcip değil**, daha uygun olandır; yapan değerini öder.[^1]
+dk: Gerdekte karışma hükmünü verenin Ömer değil **Ali** olması doğrudur; et-Ta‘rîf bunu Abdürrezzâk ve Muhammed’in naklettiğini söyler.[^2][^3]
+ky: رد 4/26 | hayvan
+ky: عر 3/194 | Ömer’in hükmü
+ky: عر 3/195 | Ali’nin hükmü
+bs: Çocuk, akıl hastası ve ta‘zîrin ölçüsü
+p: قَالَ: (وَلَوْ زَنَا بِصَبِيَّةٍ أَوْ مَجْنُونَةٍ حُدَّ) خَاصَّةً (وَلَوْ طَاوَعَتِ الْعَاقِلَةُ الْبَالِغَةُ صَبَيًّا أَوْ مَجْنُونًا لَا يُحَدُّ) وَالْفَرْقُ أَنَّ الْحَدَّ يَجِبُ عَلَى الرَّجُلِ بِفِعْلِ الزِّنَا، وَعَلَى الْمَرْأَةِ بِالتَّمْكِينِ مِنَ الزِّنَا، وَالْمَأْخُوذُ فِي حَدِّ الزِّنَا الْحُرْمَةُ الْمَحْضَةُ.
+p: وَذَلِكَ غَيْرُ مَوْجُودٍ فِي فِعْلِ الصَّبِيِّ لِعَدَمِ الْمُخَاطَبَةِ نَحْوِهِ، فَلَا يَكُونُ فِعْلُهَا تَمْكِينًا مِنَ الزِّنَا فَلَا يَجِبُ الْحَدُّ، وَفِعْلُ الْعَاقِلِ الْبَالِغِ تَمَحَّضَ حَرَامًا فَوَجَبَ عَلَيْهِ الْحَدُّ، وَلَمْ يَجِبْ عَلَى الصَّبِيَّةِ وَالْمَجْنُونَةِ لِعَدَمِ التَّكْلِيفِ.
+p: قَالَ: (وَأَكْثَرُ التَّعْزِيرِ تِسْعَةٌ وَثَلَاثُونَ سَوْطًا، وَأَقَلُّهُ ثَلَاثَةٌ) وَقِيلَ مَا يَرَاهُ الْإِمَامُ، وَقِيلَ بِقَدْرِ الْجِنَايَةِ؛ وَالْأَصْلُ أَنْ يُعَزِّرَهُ بِمَا يَنْزَجِرُ بِهِ فِي أَكْبَرِ رَأْيِهِ لِاخْتِلَافِ طِبَاعِ النَّاسِ فِي ذَلِكَ، وَإِنْ رَأَى الْإِمَامُ أَنْ يَضُمَّ الْحَبْسَ إِلَى التَّعْزِيرِ فَعَلَ، لِأَنَّهُ يَصْلُحُ زَاجِرًا حَتَّى يَكْتَفِيَ بِهِ وَقَدْ وَرَدَ الشَّرْعُ بِهِ. وَقَالَ أَبُو يُوسُفَ: أَكْثَرُهُ خَمْسَةٌ وَسَبْعُونَ سَوْطًا، وَفِي رِوَايَةٍ تِسْعَةٌ وَسَبْعُونَ.
+p: وَالْأَصْلُ فِي ذَلِكَ قَوْلُهُ ﷺ: «مَنْ بَلَغَ حَدًّا فِي غَيْرِ حَدٍّ فَهُوَ مِنَ الْمُعْتَدِينَ» فَهُمَا اعْتَبَرَا أَدْنَى الْحَدِّ، وَهُوَ حَدُّ الْعَبْدِ فِي الشُّرْبِ وَالْقَذْفِ وَهُوَ أَرْبَعُونَ فَنَقْصَا مِنْهُ سَوْطًا، وَأَبُو يُوسُفَ اعْتَبَرَ الْأَقَلَّ مِنْ حَدِّ الْأَحْرَارِ وَهُوَ ثَمَانُونَ فَنَقَصَ عَنْهُ خَمْسَةً فِي رِوَايَةٍ، وَهُوَ مَأْثُورٌ عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، وَفِي رِوَايَةٍ سَوْطًا،
+p: وَهُوَ قَوْلُ زُفَرَ، وَهُوَ الْقِيَاسُ، لِأَنَّهُ نُقْصَانٌ حَقِيقَةً، وَتَعْزِيرُ الْعَبْدِ أَكْثَرُهُ خَمْسَةٌ وَثَلَاثُونَ عِنْدَ أَبِي يُوسُفَ فَلَا يَبْلُغُ فِي تَعْزِيرِهِ حَدَّ الْعَبِيدِ، وَلَا فِي تَعْزِيرِ الْحُرِّ حَدَّ الْأَحْرَارِ. قَالَ: (وَالتَّعْزِيرُ أَشَدُّ الضَّرْبِ) لِأَنَّهُ خُفِّفَ مِنْ جِهَةِ الْعَدَدِ فَيَثْقُلُ مِنْ جِهَةِ الْوَصْفِ كَيْلَا يَفُوتَ الْمَقْصُودُ وَهُوَ الِانْزِجَارُ، وَلِهَذَا قُلْنَا لَا يُفَرِّقُ عَلَى الْأَعْضَاءِ.
+p: قَالَ: (ثُمَّ حَدُّ الزِّنَا) لِأَنَّهُ ثَبَتَ بِدَلِيلٍ مَقْطُوعٍ بِهِ وَهُوَ الْكِتَابُ، وَلِأَنَّهُ أَعْظَمُ جَرِيمَةً حَتَّى وَجَبَ فِيهِ الرَّجْمُ. قَالَ: (ثُمَّ حَدُّ الشُّرْبِ) لِأَنَّ سَبَبَهُ مُتَيَقَّنٌ بِهِ. قَالَ: (ثُمَّ حَدُّ الْقَذْفِ) لِأَنَّ سَبَبَهُ مُحْتَمَلٌ، لِأَنَّهُ يَحْتَمِلُ صِدْقَ القَاذِفِ، وَاللَّهُ أَعْلَمُ.
+t: Müellif dedi ki: {Çocukla veya akıl hastası kadınla zina ederse} yalnız ona {had vurulur; akıllı, bâliğ kadın bir çocuğa veya akıl hastasına istekle uyarsa had vurulmaz.} Fark şudur: Had erkeğe zina işiyle, kadına zinaya imkân vermekle vâcip olur; zina haddinde aranan sırf haramlıktır.
+t: ¶Bu, ona yönelen bir hitap olmadığı için çocuğun işinde yoktur; kadının işi zinaya imkân vermek olmaz, had vâcip olmaz. Akıllı ve bâliğin işi sırf haramdır, ona had vâcip olur; yükümlülük bulunmadığı için çocuğa ve akıl hastası kadına vâcip olmaz.
+t: ¶Müellif dedi ki: {Ta‘zîrin çoğu otuz dokuz kırbaç, azı üçtür.} Devlet başkanının gördüğü kadar olduğu da, suça göre olduğu da söylendi. Aslı, insanların tabiatı ayrı olduğundan üstün kanaatine göre kendisiyle caydırılacağı şeyle ta‘zîr etmesidir. Ta‘zîre hapsi katmayı uygun görürse yapar; caydırıcı olmaya elverişlidir, onunla yetinebilir de, din onu bildirmiştir. Ebû Yûsuf der ki: Çoğu yetmiş beş kırbaçtır, bir rivayette yetmiş dokuzdur.
+t: ¶Bunda asıl, Hz. Peygamber’in “Had olmayanda hadde ulaşan haddi aşanlardandır” sözüdür. İkisi haddin en azını, yani içki ve iftirada kölenin haddi olan kırkı dikkate alıp ondan bir kırbaç eksilttiler. Ebû Yûsuf hürlerin hadlerinin en azını, yani sekseni dikkate alıp bir rivayette ondan beş eksiltti; bu Ali’den nakledilmiştir. Bir rivayette bir kırbaç eksiltti;
+t: ¶bu Züfer’in sözü ve kıyastır, gerçekte eksiltmedir. Ebû Yûsuf’a göre kölenin ta‘zîrinin çoğu otuz beştir; kölenin ta‘zîrinde kölelerin haddine, hürün ta‘zîrinde hürlerin haddine ulaşılmaz. Müellif dedi ki: {Ta‘zîr vuruşu en şiddetlisidir}; sayı yönünden hafifletilmiştir, maksat olan caydırma kaçmasın diye nitelik yönünden ağırlaştırılır. Bu yüzden uzuvlara dağıtılmaz dedik.
+t: ¶Müellif dedi ki: {Sonra zina haddi} gelir; kesin delille, Kitap’la sabittir, suçu da en büyüğüdür, onda recm vâcip olmuştur. Müellif dedi ki: {Sonra içki haddi}; sebebi kesin bilinir. Müellif dedi ki: {Sonra iftira cezası}; sebebi ihtimallidir, iftira eden doğru söylemiş olabilir.
+k: Züfer ve Şâfiî, çocuğa istekle uyan kadına da **had vurulur** der; onun özrü yoktur.[^1]
+kd: Ta‘zîrin miktarı fetva metninde **kadı’nın görüşüne** bırakılmıştır; tokat, sert söz ve asık yüzle bakmak da olabilir. Mezhepte mal almakla olmaz.[^2][^3]
+dk: “Hadde ulaşan” hadisi **mürseldir**; Ali’den yetmiş beş kırbaç nakli bulunamamıştır.[^4]
+hd: ahmed | لاَ يُجْلَدُ فَوْقَ عَشْرَةِ أَسْوَاطٍ فِيمَا دُونَ حَدٍّ | On kırbacı aşmamayı söyleyen bu hadisin sahâbe uygulamasıyla kaldırıldığı veya vali dışındakilere ait olduğu söylendi.
+tb: Had mi, ta‘zîr mi?
+| İş | Ebû Hanîfe | Ebû Yûsuf ve Muhammed |
+| Zina için kiralama | Ta‘zîr | Had |
+| Livata | Ta‘zîr | Had |
+| Hayvanla birleşme | Ta‘zîr | Ta‘zîr |
+| Yatağındaki yabancı kadın | Had | Had |
+| Gerdekte karışma | Yok | Yok |
+ky: هن 2/348 | Züfer ve Şâfiî
+ky: رد 4/61 | biçimleri
+ky: رد 4/62 | kadı’nın görüşü
+ky: عر 3/196 | hadde ulaşmak
+oz: Had gerekmeyen haramlarda ceza ta‘zîrdir.
+oz: Livatada Ebû Hanîfe ta‘zîr ve hapis, iki imam had der.
+oz: Araştırma imkânı olan kişi karıştırdım diyemez.
+oz: Ta‘zîrin çoğu otuz dokuz kırbaçtır, vuruşu en şiddetlisidir.
+al: Gerdekte yanlış gelini getirdiler. | Had yoktur, mehir gerekir.
+al: Yatağımdaki kadını eşim sandım, hiç konuşmadım. | Had gerekir; tanıma imkânın vardı.
+al: Dârülharpte zina ettim, sonra döndüm. | Orada işlenen zina haddi gerektirmez; iş yine haramdır.
+al: Bir suçluya elli kırbaç ta‘zîr verdiler. | Ebû Hanîfe ve Muhammed’e göre otuz dokuzu aşamaz.
+s: Ebû Hanîfe livataya niçin had demez? | Hadler kıyasla olmaz | Hafiftir | Helâldir | Gizlidir || Zina adıyla anılmaz.
+s: Çocuğa uyan kadına niçin had yoktur? | Çocuğun işi zina değil | Küçüktür | Gizlidir | Unutur || Zinaya imkân verme gerçekleşmez.
+s: Ta‘zîr niçin şiddetli vurulur? | Sayısı azdır | Suçu ağırdır | Kısadır | Gizlidir || Eksik sayı nitelikle tamamlanır.
+s: Otuz dokuz nereden çıkar? | Kırkın bir eksiği | Seksenin yarısı | Yüzün azı | Örf || En az had kölenin kırkıdır.
 
