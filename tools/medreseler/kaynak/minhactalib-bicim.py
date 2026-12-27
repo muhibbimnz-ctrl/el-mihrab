@@ -4,7 +4,7 @@ for f in sorted(glob.glob(__file__.rsplit('/',1)[0]+'/minhactalib-unite/[1-9]*.t
     n=f.split('/')[-1][:-4];t=open(f).read()
     if len(sys.argv)>1 and int(n)<int(sys.argv[1]): continue
     for b in re.split(r'^bs: ',t,flags=re.M)[1:]:
-        b=re.split(r'^(?:oz|tb|al|s): ?',b,flags=re.M)[0];h=b.split('\n')[0];L=b.split('\n')[1:]
+        b=re.split(r'^(?:oz|al|s): ?',b,flags=re.M)[0];h=b.split('\n')[0];L=b.split('\n')[1:]
         c=lambda k:sum(x.startswith(k+':') for x in L)
         if c('p')!=c('t') or not c('k') or c('p')>1: print(n,h,'| p',c('p'),'t',c('t'),'k',c('k'))
         a=set(re.findall(r'\[\[(\S+ \S+?)\]\]',b));N=[' '.join(x.split()[1:3]) for x in L if x.startswith('N ')]

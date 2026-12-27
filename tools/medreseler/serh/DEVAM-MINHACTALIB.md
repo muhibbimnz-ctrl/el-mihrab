@@ -21,7 +21,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 
 ## Durum
 <!--DURUM-->
-- Yazılan son ünite: 100 (Teravih, mutlak nafile, gece namazı). Sıradaki: 101 cemaatle namaz (Muğnî 1/465)
+- Yazılan son ünite: 116 (İmamdan ayrılmak, sonradan uymak, rekâta yetişmek). Sıradaki: 117 yolcu namazı (Muğnî 1/515)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 - `minhactalib-unite/00.txt` geçicidir; gerçek mukaddime birinci cilt bitince yazılır.
