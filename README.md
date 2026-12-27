@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Tefsîrü'n-Nesefî, bütün kitap (27 Aralık 2026, sw v1187)
+- 502 ünite, 6236 âyet, 2495 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. Arapça–tercüme okuması yapıldı; baştan sona ikinci (Türkçe) okuma yapılmadı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
+- Eski 475 bölümlük Arapça metin (`nesefiar`) kaldırıldı; okuma kaydı yeni ünitelere bir defada taşınır (`D.nsg`). Durum: `tools/medreseler/serh/DEVAM-NESEFI.md`. `medreseler-veri.js?v=58`, `medreseler.js?v=53`.
+
 ## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)
 - Kitabın tamamı: 500 ünite, 3865 dipnot, 2017 soru, PDF (2678 sayfa). Metin üç dijital nüshadan kurulup harekelendi (42.614 kelime). Esas şerh el-Lübâb; yanında el-Cevhere, el-Hidâye, et-Tashîh, Reddü'l-muhtâr. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
 - Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=52`.
