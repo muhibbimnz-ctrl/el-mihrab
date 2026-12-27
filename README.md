@@ -6,6 +6,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Dünya Medreseleri: Çalışma Alanım ve ilim kutucukları (28 Aralık 2026, sw v1206)
+- "Derslerim" sekmesi **Çalışma Alanım** oldu (`#calismam`): kaldığın yer, Çalışma masam (kişinin seçtiği kitaplar `D.cm` + okudukları `D.d=1`; `#ekle` ile eklenir, kitap sayfasında "Masama ekle"), günün dersi, bitirdiklerim ve altında ilim kutucukları. Takip edilen medrese, notlar ve işaretler kapalı başlıklarda.
+- **İlim sayfası** `#i-<ilim>[-<bölüm>]`: kitaplar baştan sona sıralı; numaraya dokununca bitti sayılır. Fıkıh mezheplere, usûl Hanefî/cumhur, hadis ve tefsir metin/usûl diye ayrılır. Sıra `medreseler-veri.js` > `SILSILE`; yazılmayan kitap "Diğer kitaplar"a düşer. **Sırayı bir hoca görmedi.**
+- Her medresenin sayfasında "İlim ilim kitaplar" (`#i-<ilim>-<medrese>`); oradaki sıra medresenin kendi sınıf sırasıdır. `medreseler-veri.js?v=74`, `medreseler.js?v=60`.
+- Test: `KOK=dist node tools/guvenlik/medrese-alan.cjs`.
+
 ## Cem‘u'l-cevâmi‘, Mahallî şerhiyle (27 Aralık 2026, sw v1205)
 - Tâceddîn es-Sübkî'nin metni ve Celâleddîn el-Mahallî'nin şerhi baştan sona: mukaddimeler, yedi kitap, akaid ve tasavvuf. 311 ünite; metin ve şerh iki renkle, tam tercüme, izah; 3848 dipnot, 1252 soru, 1241 temrin, iki ciltlik PDF (1613 + 1372 sayfa). İki okuması yapıldı; bir hoca görmedi. Eski harekesiz metnin yerini aldı. `medreseler-veri.js?v=73`, `medreseler.js?v=59`.
 - Kaynak ve durum: `tools/medreseler/serh/DEVAM-CEM.md`.
