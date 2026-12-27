@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Muhtâr ve el-İhtiyâr, 3. cüz (27 Aralık 2026, sw v1204)
+- Havâle, sulh, şirket, mudârebe, emanet, buluntu, vakıf, hibe, âriyet, gasp, su ve arazi, müzâraa, nikâh, süt emme, talâk, îlâ, hul‘, zıhâr, liân, iddet ve nesep: 109 ünite, 840 dipnot, 436 soru, 436 temrin, PDF (1061 sayfa). Kitap şimdi 316 ünite. İki okuması yapıldı; bir hoca görmedi. 1. ve 2. cüzde yazım ve terimler birleştirildi, PDF'leri yenilendi. `medreseler-veri.js?v=72`.
+- Kalan iki cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
+
 ## Minhâcü’t-tâlibîn, 1. cilt (27 Aralık 2026, sw v1202)
 - İmam Nevevî'nin Şâfiî fıkhındaki ana metni; mukaddime, tahâret, namaz, cenaze, zekât, oruç, i‘tikâf ve hac: 277 ünite, 2423 dipnot, 1379 soru, 1105 temrin, PDF (1468 sayfa). Metin Muğni'l-muhtâc'taki harekeli nüshadan, üç nüsha ile karşılaştırılarak kuruldu; tam tercümesi var. Şerh Muğnî, Tuhfe ve Nihâye'den, sayfa numaralarıyla yazıldı; üç şârih ayrıldığında üçü de söylenir. İki okuması yapıldı. Bir hoca görmedi.
 - Kalan üç cilt (alışveriş, nikâh, cinâyetler ve yargı) hazırlanıyor. Nüsha farkları: `tools/medreseler/kaynak/minhactalib-notlar.txt`. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`. `medreseler-veri.js?v=70`, `medreseler.js?v=57`.
