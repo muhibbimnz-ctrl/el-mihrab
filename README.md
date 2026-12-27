@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Muhtasaru'l-meânî (27 Aralık 2026, sw v1180)
+- 229 ünite, 2567 dipnot, 965 soru, PDF (2466 sayfa); Telhîs bir renk, Teftâzânî'nin şerhi öbür renk; ikisi de tam tercüme edildi. Esas hâşiye Desûkî. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
+- Kaynak: `tools/medreseler/kaynak/meani-unite/`, kurma `meani-kur.sh`, nüsha farkları `meani-notlar.txt`; durum ve kapanmayan sorular `tools/medreseler/serh/DEVAM-MEANI.md`. `medreseler-veri.js?v=51`, `medreseler.js?v=50`.
+
 ## Dünya Medreseleri doğrulaması ve dört yeni medrese (27 Aralık 2026, sw v1179)
 - 11 medresenin sınıf listeleri kaynaklarıyla karşılaştırıldı. Ezher, Pakistan ve Malezya aynen doğru çıktı. Düzeltilenler: Deobend (resmî 2020 nisâbı), Nedve (2026 programı), Lirboyo (liste kaymıştı), Fas (Vakıflar Bakanlığı kitapları, sınıf sınıf), Karadeniz (makale; artık taslak değil), Doğu, Mahzara, Havza (bir müellif).
 - Yeni: Medine Üniversitesi, Zeytûne, Terîm Ribâtı, Osmanlı Medresesi. Kaynak adresleri `M` içinde `src` alanındadır.

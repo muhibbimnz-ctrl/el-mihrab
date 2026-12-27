@@ -1,15 +1,19 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–229. ünite yazıldı; metin BİTTİ (hata 0, 2559 dipnot, kalan 0 kelime). Desûkî baştan sona okundu. Sırada: ikinci okuma, uzun öbekler, notlar 58+, mukaddime, mizanpaj, denetim, yayın.
-**Okuma ilerlemesi:** birinci okuma (Arapça–tercüme) 1–229 BİTTİ; ikinci okuma (yalnız Türkçe): 1–229 okundu. Döküm: `python3 meani-arac/okut.py 1|2 ilk son` → `/tmp/o1`, `/tmp/o2`. Yazım birliği: mecaz, karîne, te’kid, kinaye, itiraz, istiâre, hakikî, belîğ, tahyîliyye; denetim `meani-arac/tutar.py`.
-**Uzun öbekler:** `python3 tools/medreseler/kaynak/meani-arac/olc.py 1` listeler; bölme mizanpaj aşamasında, PDF’te gerçekten taşanlara yapılır.
+**Durum:** KİTAP BİTTİ: 229 ünite, 2567 dipnot, 965 soru, hata 0, `--fark` 0. İki okuma 1–229 yapıldı; mukaddime (`00.txt`), nüsha farkları (`meani-notlar.txt`, 1–229) ve terim cetvelleri (125 meânî, 188 beyân, 216 bedî‘) yazıldı. Bütün PDF sayfalarına ve 229 ünitenin telefon görünümüne bakıldı. Kitabı bir hoca görmedi.
+**Yayın:** 27 Aralık 2026, sw v1180 (`medreseler-veri.js?v=51`, `medreseler.js?v=50`). PDF yeniden üretilince `medreseler.js` > `PDFS` içine `meani:2` yazılır.
 **92 sonrası yenilikler:** `meani-ayet.txt` (`s:a | metindeki ibare`, metin sırasıyla; meani-metin.py harekeli âyetle değiştirir). Harekeli Telhîs (`meani-telhis.txt`) hâl bahsinde “دون الحصول لكونه منفيا”ya kadar hazır; Kur’an kelimeleri ve beyitler oraya yazılmaz. Her öbekte en az bir `k:` bulunur. `p:` satırında harekesiz yazılır, ة→ه, ى→ي; ؤ ve ئ kalır. `or:` satırında ة kalır. Sayfa okumak: `python3 /tmp/yaz.py 2 513-526` → /tmp/d1.txt, Read aracıyla açılır.
-**Yapılmayanlar:** hiçbir ünitenin ikinci (yalnız Türkçe) okuması; 58–91’in PDF’i, uzun öbek ve doluluk ölçümü; PDF sayfalarından 1–29’un bir kısmına ve 39–91’e bakılması; telefon ekranında yalnız 8, 11, 32, 34, 36–38’e bakıldı; `--fark`, `dene.py`, `kontrol.py`; mukaddime; `meani-notlar.txt`’de 58 ve sonrasının nüsha farkları; el-Mutavvel ile Şürûhu’t-Telhîs’in dahili tarayıcıda aranması (Şâmile ad aramasında çıkmadı).
 
-## Kalan işler
-İki okuma, notlar 58+, mukaddime, görüntü denetimi, kayıt, yayın.
+## Son biçim kuralları
+- Bir öbekte ikinci ve sonraki `p:` parçasının tercümesi `t: ¶…` ile başlar; sayfada her parça kendi tercümesiyle durur.
+- Beytin tercümesi kendi `t:` satırında “… / …” olur (ortalanır); düzyazıyla aynı satırda ` / ` kullanılmaz.
+- `serh.py` > `dengele`: parçaya bölünen Telhîs parantezini iki yanda tamamlar (yalnız `meani`).
+- `pdf_serh.py`: künye notu mukaddimenin sonundadır; uzun cetveller dışında tablo bölünmez; çıktı `pikepdf` ile sıkıştırılır (25 MB sınırı).
+- Beyit sahipleri için eklenen kaynaklar: has, nef, tem, env, fut (rumuzları mukaddimededir).
 
-**Yayında değil.** Bu dalda `data/medreseler/metin/meani.json` yarım yeni metindir; kitap bitmeden main'e konmaz.
+## Kapanmayanlar
+- Sahibi bulunamayan 10 beyit: شربنا شرابا طيبا · لاح أنوار الهدى · واعلم فعلم المرء · إلهي عبدك العاصي · قال لي كيف أنت · وتظن سلمى · أقول له ارحل · زعم العواذل · صدغ الحبيب · سعدت بغرة وجهك الأيام.
+- el-Mutavvel ve Şürûhu’t-Telhîs Şâmile’de ve OpenITI’de bulunamadı. “بيد أني من قريش” sözünün isnadı bilinmez. Deobend’de okutulduğu yer ikinci elden kaynağa dayanır.
 
 ## Kaynakları kurma (her yeni oturumda, bir defa)
 `bash tools/medreseler/kaynak/meani-kur.sh` — OpenITI metinlerini `/home/claude/kay`’a indirir, Şâmile alıntılarını (hiz, yak, teb, mun) yazar, betikleri `/tmp`’ye koyar. Yeni bir Şâmile alıntısı eklenince bu dosyaya da eklenir. Kontrol: `bash /tmp/der.sh` → hata 0.
