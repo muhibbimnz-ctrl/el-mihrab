@@ -4,16 +4,20 @@ Tek kitap (birlestir.py çıktısı) ise şerhin bütün parçaları, çalışma
 import json,sys,re,html,os,base64,glob
 from playwright.sync_api import sync_playwright
 k,ad,ar,mu=sys.argv[1:5];Z=json.load(open(f'data/medreseler/serh/{k}.json',encoding='utf8'));e=html.escape
+CILT=int(sys.argv[5]) if len(sys.argv)>5 else 0;U0=0   # cilt cilt PDF (ihtiyar): beşinci değişken cilt no; ünite numarası kitap boyunca sürer
+if CILT:
+    SY=[len(glob.glob(f'tools/medreseler/kaynak/{k}-unite/{c}/[0-9]*.txt')) for c in range(1,CILT+1)];U0=sum(SY[:-1]);MK0=Z[0].get('mk');Z=Z[U0:U0+SY[-1]];Z[0]['mk']=MK0
 ET=[u for i in range(99) for u in (json.load(open(f'data/medreseler/serh/{k}-et-{i}.json',encoding='utf8')) if os.path.exists(f'data/medreseler/serh/{k}-et-{i}.json') else [])]
 js=open('medreseler.js',encoding='utf8').read()
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(re.findall(r"(\w+):'([^']*)'",re.search(r'const HDA=\{(.*?)\}',js)[1]))
 MUK=json.loads(re.search(r'const MUKADDIME=(\[.*?\]);\n',js)[1])
 RZ=k in re.search(r"RUMUZLU=new Set\(\[(.*?)\]",js)[1].replace("'",'').split(',');RM=dict((a,(b,c)) for a,b,c in re.findall(r"(\w+):\['([^']*)','([^']*)'\]",re.search(r'RMZ=\{(.*?)\}',js)[1]))
 ad_=lambda c,b:f'<bdi class="ar rz">{RM[c][0]}</bdi>' if RZ else b
-IKR=k=='meani'   # iki renk: ( ) Telhîs, dışı Teftâzânî; tercümede {…} Telhîs; {sadr ~ acz} beyit; tercümede “… / …” satırı beyit
+IKR=k in('meani','ihtiyar')   # iki renk: ( ) Telhîs, dışı Teftâzânî; tercümede {…} Telhîs; {sadr ~ acz} beyit; tercümede “… / …” satırı beyit
 byt=lambda h:re.sub(r'\{([^{}~]+) ~ ([^{}~]+)\}',r'<span class="byt"><span>\1</span><span>\2</span></span>',h)
 def tnb(h):
     if not IKR:return h
+    if k=='ihtiyar':return re.sub(r'\{([^{}]*)\}',r'<b class="nb">\1</b>',h)
     h='<br>'.join('<span class="byt"><span>'+x.replace(' / ','</span><span>')+'</span></span>' if ' / ' in x else x for x in h.split('\n'));return re.sub(r'\{([^{}]*)\}',r'<b class="nb">\1</b>',h).replace('<br><span class="byt">','<span class="byt">').replace('</span></span><br>','</span></span>')
 def yz(t):
     t=re.sub(r'\[\^(\d+)\]',r'<sup>\1</sup>',re.sub(r'(\[\^\d+\]) ?(?=\[\^)',r'\1<sup>,</sup>',re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(t,False))));return re.sub('﴿[^﴾<]*﴾|[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t) if '{' not in t else byt(re.sub('﴿[^﴾<]*﴾|[\u0621-\u064a\u066e-\u06d5][\u0600-\u06ff ]*[\u0621-\u06ff]|[\u0621-\u064a\u066e-\u06d5]',lambda m:f'<bdi class="ar">{m[0]}</bdi>',t))
@@ -51,11 +55,11 @@ def etk(E,no):
     raise SystemExit('basılamayan etkinlik: '+t)
 def par(m):   # parantez içindeki beytin iki yanında tek kalan parantez basılmaz
     return '<b class="nb">'+' '.join(p if p[0]=='{' else f'({p.strip()})' for p in re.split(r'(\{[^{}]* ~ [^{}]*\})',m[1]) if p.strip())+'</b>'
-nb=lambda x:re.sub(r'\(([^()]*)\)',par,x) if k in('nuhbe','meani') else x   # Nüzhe: parantez içi Nuhbe metnidir
+nb=lambda x:re.sub(r'\(([^()]*)\)',par,x) if k in('nuhbe','meani','ihtiyar') else x   # Nüzhe: parantez içi Nuhbe metnidir
 def metin(L):   # uzun metin cümle öbeklerine ayrılır, öbek sayfa sonunda bölünmez; kısa metnin kutusu bütün kalır
     T=[]
     for x in L:
-        if len(x)<700 or k in('nuhbe','sasi','meani'):T.append(byt(nb(x)));continue
+        if len(x)<700 or k in('nuhbe','sasi','meani','ihtiyar'):T.append(byt(nb(x)));continue
         c=''
         for y in re.split(r'(?<=[.؟!:؛،»]) ',x):
             if c and len(c)>220 and c[-1] in '.؟!:؛»' or len(c)>430:T.append(c);c=''
@@ -64,7 +68,7 @@ def metin(L):   # uzun metin cümle öbeklerine ayrılır, öbek sayfa sonunda b
         else:T.append(c)
     return ''.join(f'<p class="ns ar">{x}</p>' for x in T)
 kisa=lambda o:sum(map(len,o.get('p',[])))<(520 if RZ else 900) and not o.get('b')
-UN=lambda i:'' if k=='erbain' else f'{i+1}. '   # Kırk Hadis: numara ünite adında (1. hadis …)
+UN=lambda i:'' if k=='erbain' else f'{U0+i+1}. '   # Kırk Hadis: numara ünite adında (1. hadis …)
 BOS='@@BOS@@'
 KS=lambda L,n:(' kisa' if sum(map(len,L))<n else ' uz') if k=='sasi' else ''
 ETI=lambda c,b:f'<b class="etik e-{c}">{ad_(c,b)}</b>'   # her parçanın adı yazılır; renk bundan sonra basılan PDF'lerdedir
@@ -78,6 +82,7 @@ if RZ:EK+='''.ns{break-inside:auto;orphans:3;widows:3}h2:has(bdi.ar){padding-top
 .tk{break-inside:avoid}.tk bdi.ar,.tk .ha{font-size:14pt;line-height:1.15}.tk .on{margin:7pt 0 3pt}.tk td,.tk th{padding:2.4pt 5pt;vertical-align:middle}.tk td:last-child{white-space:nowrap}.tk:not(:has(td:nth-child(3))) td:last-child{white-space:normal}.ic a{padding:2.6pt 0}.ic .ar{line-height:1.5}'''
 if k=='kuduri':EK+='.q:has(table){break-inside:avoid}.q table{break-inside:avoid}.bm{break-after:avoid}.bm,.bt2,.tc{break-inside:avoid!important}.ns{font-size:14.8pt;line-height:1.88;break-inside:avoid!important}.o.dv{border-top:0;margin-top:0;padding-top:0}.rk,.bt2{min-height:27pt;box-sizing:border-box}.q.rk.ky:not(:has(p.not+p.not)),.q.rk.kd:not(:has(p+p)),.q.rk.ms:not(:has(p+p)),.q.rk.mh:not(:has(p+p)),.q.rk.dk:not(:has(p+p)){display:inline-block;width:100%;box-sizing:border-box;vertical-align:top}'   # tablo bölünmez, metin tercümesinden ayrılmaz
 if IKR:EK+='''.cift{break-inside:avoid}.byt{display:block;text-align:center;margin:3pt 0}.byt>span{display:block}.bm .ns,.bt2 .tc{color:#1d4a57}.nb{color:#8f3b1c}.bm .ns{font-size:14.5pt;line-height:1.9;text-align:start}.bt2 .tc{font-weight:500}.tc .nb{font-weight:700}.q:has(>table),.q.rk.dk,.q.rk.kd,.q.rk.ms{break-inside:avoid}.q.rk.ky{break-before:avoid;break-inside:avoid;min-height:26pt}.q.rk:has(>.m){break-inside:avoid}'''
+if k=='ihtiyar':EK+='''@page{margin:13mm 13mm 14mm}.bm .ns{font-size:13.7pt;line-height:1.76}.bm{padding:4pt 34pt 2pt 10pt;margin-bottom:5pt}.bt2 .tc{font-size:10.1pt;line-height:1.46}.o{margin-top:11pt}.rk{margin-bottom:5pt}.rk>p{margin-bottom:5pt}.q.rk.dk{margin-bottom:6pt}.tc bdi.ar,.rk>p bdi.ar{line-height:1}h2+.ar{margin-top:4pt}.rk>.tek{min-height:23pt;break-inside:avoid}.ic .ar{line-height:1.62}.ic a{padding:1.6pt 0;break-inside:avoid}body{font-size:10.3pt;line-height:1.5}'''   # metin ile tercümesi aynı sayfada: iki öbek bir sayfaya sığsın diye sıkı dizgi
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
 css=''.join(f"@font-face{{font-family:Am;unicode-range:U+0-27,U+2A-10FFFF;font-weight:{w};src:url({f(A+'arabic-'+str(w)+'-normal.woff2')})}}" for w in(400,700))+f"@font-face{{font-family:Se;src:url({f('fonts/mx-serif.woff2')});font-weight:200 900}}@font-face{{font-family:Sa;src:url({f('fonts/mx-sans.woff2')});font-weight:200 900}}"+"""
@@ -135,22 +140,23 @@ for i,z in enumerate(Z):
         c=x[1:-1];r=(i*3+j*5)%len(c);c=c[-r:]+c[:-r] if r else c;c=['Doğru','Yanlış'] if set(c)=={'Doğru','Yanlış'} else c;x.append('ABCDEFGH'[c.index(x[1])]);sr.append(f'<li style="break-inside:avoid">{yz(x[0])}<br>'+''.join(f'<span class="sk"><b>{"ABCDEFGH"[q]})</b> {yz(y)}</span>' for q,y in enumerate(c))+'</li>')
     h.append('<h3>Sorular</h3><ol>'+''.join(sr)+'</ol></section>')
 h.append('<section class="b cv"><h2>Cevaplar</h2>'+''.join(f'<h3>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</h3>'+(''.join(z.get('cv',[])))+('<p class="on"><b>Temrinler</b></p><ol>'+''.join(f'<li>{yz(x[1])}</li>' for x in z['al'])+'</ol>' if z['al'] else '')+'<p><b>Sorular:</b> '+', '.join(f'{j+1}-{x[-1]}' for j,x in enumerate(z['s']))+'</p>' for i,z in enumerate(Z))+'</section>')
-os.makedirs('data/medreseler/pdf',exist_ok=True);y=f'data/medreseler/pdf/{k}.pdf'
+os.makedirs('data/medreseler/pdf',exist_ok=True);y=f'data/medreseler/pdf/{k}{f"-{CILT}" if CILT else ""}.pdf'
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path=os.environ.get('CHROME') or None);g=b.new_page();g.set_default_timeout(900000);g.set_content(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e(ad)}</title><style>{css}</style>'+''.join(h));g.evaluate('document.fonts.ready');g.wait_for_timeout(500)
     # rumuzlu düzende uzun mısra alta kaymasın: o kutunun yazısı sığıncaya kadar küçülür
     if RZ:g.evaluate('''()=>{document.body.style.width='120mm';document.querySelectorAll('.bm').forEach(m=>{const B=[...m.querySelectorAll('.by')];for(let s=15.5;s>11.5&&B.some(b=>b.scrollWidth>b.clientWidth+1);){s-=.4;B.forEach(b=>b.style.fontSize=s+'pt')}});document.body.style.width=''}''')
+    if k=='ihtiyar':g.evaluate('''()=>{document.body.style.width='122mm';document.querySelectorAll('.rk>.etik+p').forEach(p=>{if(p.offsetHeight<30)p.classList.add('tek')});document.body.style.width=''}''')   # tek satırlık şerhin yuvarlağı sayfa dibinde kesilmesin
     g.pdf(path=y,prefer_css_page_size=True,print_background=True,display_header_footer=True,header_template='<span></span>',footer_template='<div style="width:100%;text-align:center;font-size:8px;color:#777"><span class="pageNumber"></span></div>',outline=True,tagged=not ET);b.close()
-if k in('meani','kuduri'):   # nesneler sıkıştırılır (pip: pikepdf); yoksa dosya barındırma sınırını aşar
+if k in('meani','kuduri','ihtiyar'):   # nesneler sıkıştırılır (pip: pikepdf); yoksa dosya barındırma sınırını aşar
     import pikepdf;q=pikepdf.open(y,allow_overwriting_input=True);
     # bölünmeyen kutu sonraki sayfaya geçerken bu sayfanın dibinde kıl kadar iz bırakabiliyor; iz, yazı alanının sınırında örtülür
     for s in q.pages:
-        W,H=float(s.mediabox[2]),17*72/25.4
+        W,H=float(s.mediabox[2]),(14 if k=='ihtiyar' else 17)*72/25.4
         s.contents_coalesce();s.Contents=q.make_stream(b'q '+s.Contents.read_bytes()+f' Q q 1 g 0 {H-1:.2f} {W:.2f} 1.6 re f Q'.encode())
-    if k=='kuduri':   # önceki sayfanın dipnot rozetinden sayfa başına düşen kıl kadar iz (yazısı üst sınırın dışında başlar) örtülür
-        import fitz;fz=fitz.open(y)
+    if k in('kuduri','ihtiyar'):   # önceki sayfanın dipnot rozetinden sayfa başına düşen kıl kadar iz (yazısı üst sınırın dışında başlar) örtülür
+        import fitz;fz=fitz.open(y);us=8.5 if k=='ihtiyar' else 0
         for i,s in enumerate(fz):
-            if min([w[1] for w in s.get_text('words')] or [99])<38:q.pages[i].Contents=q.make_stream(q.pages[i].Contents.read_bytes()+f' q 1 g 72 {float(q.pages[i].mediabox[3])-47:.2f} 18 4.5 re f Q'.encode());print('iz',i+1)
+            if min([w[1] for w in s.get_text('words')] or [99])<38-us:q.pages[i].Contents=q.make_stream(q.pages[i].Contents.read_bytes()+f' q 1 g 72 {float(q.pages[i].mediabox[3])-47+us:.2f} 18 4.5 re f Q'.encode());print('iz',i+1,end=' ')
         fz.close()
-    pikepdf.settings.set_flate_compression_level(9);q.save(y,recompress_flate=k=='kuduri',object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
+    pikepdf.settings.set_flate_compression_level(9);q.save(y,recompress_flate=k in('kuduri','ihtiyar'),object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
 print(y,os.path.getsize(y)//1024,'KB')
