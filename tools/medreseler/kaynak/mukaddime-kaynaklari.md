@@ -17,3 +17,10 @@ Buraya yalnız açılıp okunan sayfa yazılır.
 - Leknevî, el-Fevâidü'l-behiyye s. 30–31 (132617/30–31): hocası Muhammed b. Yahyâ el-Cürcânî ve silsile; Kudûre köyü veya tencere satıcılığı; eserleri.
 - Kâtib Çelebi, Keşfü'z-zunûn 2/1631 (İstanbul baskısı 2118/1703; metin 259/3800'den okundu): "el-Kitâb"; on iki bin mesele nakli.
 - Okutulduğu yer: medreseler-veri.js M listesi (deobend 2–3. yıl, nedve Sâneviye 4–5, pakistan Sâniye–Sâlise, zeytune Ehliyye, osmanli fıkıh sırası).
+
+## el-Muhtâr ve el-İhtiyâr
+- Ziriklî, el-A‘lâm 4/135 (shamela 12286/3373): 599–683 / 1203–1284; Musul'da doğdu, Kûfe kadılığı, Bağdat'ta müderris; "fakīhun Hanefî, min kibârihim".
+- Leknevî, el-Fevâidü'l-behiyye s. 106–107 (132617/106–107): babası, Cemâleddin el-Hasîrî, Kûfe kadılığı, Meşhedü Ebî Hanîfe'de ders, 19 Muharrem 683 Cumartesi; üç kardeşi; "kitâbâni mu‘teberâni"; dört metin (el-Muhtâr, el-Kenz, el-Vikāye, Mecma‘u'l-bahreyn).
+- Kâtib Çelebi, Keşfü'z-zunûn 2/1622 (2118/1694): metin ve şerhin tanıtımı.
+- Baskı: Şâmile 1066 künyesi: Matbaatü'l-Halebî, Kahire 1356/1937, ta‘lik Mahmûd Ebû Dakîka, beş cüz.
+- Okutulduğu yer: medreseler-veri.js M ve EZ listesi (Ezher lise 1–3, "el-Muhtâr mine'l-İhtiyâr", 2026–2027 öğrenci kitaplığı).
