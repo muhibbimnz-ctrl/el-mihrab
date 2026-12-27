@@ -6,9 +6,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Muhtâr ve el-İhtiyâr, 5. cüz; kitap tamamlandı (27 Aralık 2026, sw v1207)
+- Av, kesilen hayvanlar, kurban, cinayetler, diyet, kasâme, âkıle, vasiyet ve ferâiz: 107 ünite, 570 dipnot, 428 soru, 428 temrin, PDF (868 sayfa). Kitabın tamamı 527 ünite, 4963 dipnot, 2122 soru, 2107 temrin, beş ciltlik PDF. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=75`.
+- Kaynak ve durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
+
 ## el-Muhtâr ve el-İhtiyâr, 4. cüz (27 Aralık 2026, sw v1206)
 - Nafaka, çocuğun bakımı, âzat, kitâbet, velâ, yemin, adak, hadler, içkiler, hırsızlık, yol kesme, siyer, cizye ve harac, mürted, bâğîler ve kerâhiyye: 104 ünite, 874 dipnot, 416 soru, 415 temrin, PDF (1070 sayfa). Kitap şimdi 420 ünite. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=74`.
-- Kalan bir cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
 
 ## Cem‘u'l-cevâmi‘, Mahallî şerhiyle (27 Aralık 2026, sw v1205)
 - Tâceddîn es-Sübkî'nin metni ve Celâleddîn el-Mahallî'nin şerhi baştan sona: mukaddimeler, yedi kitap, akaid ve tasavvuf. 311 ünite; metin ve şerh iki renkle, tam tercüme, izah; 3848 dipnot, 1252 soru, 1241 temrin, iki ciltlik PDF (1613 + 1372 sayfa). İki okuması yapıldı; bir hoca görmedi. Eski harekesiz metnin yerini aldı. `medreseler-veri.js?v=73`, `medreseler.js?v=59`.
