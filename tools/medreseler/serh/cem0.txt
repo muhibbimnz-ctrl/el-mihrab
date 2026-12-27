@@ -2186,7 +2186,7 @@ kd: Irâkī aynı ayrımı kısaca söyler: kesin hüküm ne işin aslında ne d
 ky: عط 1/200 | sahih itikad
 ky: غي 64 | bilgi ile itikadın farkı
 bs: Zan, vehim, şek
-p: (وَ) التَّصْدِيقُ أَيِ الْحُكْمُ، (غَيْرُ الْجَازِمِ) إِنْ كَانَ مَعَهُ احْتِمَالُ نَقِيضِ الْمَحْكُومِ بِهِ، مِنْ وُقُوعِ النِّسْبَةِ أَوْ لَا وُقُوعِهَا، (ظَنٌّ وَوَهْمٌ وَشَكٌّ لِأَنَّهُ) أَيْ غَيْرَ الْجَازِمِ، (إِمَّا رَاجِحٌ) لِرُجْحَانِ الْمَحْكُومِ بِهِ عَلَى نَقِيضِهِ فَالظَّنُّ، (أَوْ مَرْجُوحٌ) لِمَرْجُوحِيَّةِ الْمَحْكُومِ بِهِ لِنَقِيضِهِ فَالْوَهْمُ، (أَوْ مُسَاوٍ) لِمُسَاوَاةِ الْمَحْكُومِ بِهِ مِنْ كُلِّ النَّقِيضَيْنِ عَلَى الْبَدَلِ لِلْآخَرِ فَالشَّكُّ
+p: (وَ) التَّصْدِيقُ أَيِ الْحُكْمُ، (غَيْرُ الْجَازِمِ) بِأَنْ كَانَ مَعَهُ احْتِمَالُ نَقِيضِ الْمَحْكُومِ بِهِ، مِنْ وُقُوعِ النِّسْبَةِ أَوْ لَا وُقُوعِهَا، (ظَنٌّ وَوَهْمٌ وَشَكٌّ لِأَنَّهُ) أَيْ غَيْرَ الْجَازِمِ، (إِمَّا رَاجِحٌ) لِرُجْحَانِ الْمَحْكُومِ بِهِ عَلَى نَقِيضِهِ فَالظَّنُّ، (أَوْ مَرْجُوحٌ) لِمَرْجُوحِيَّةِ الْمَحْكُومِ بِهِ لِنَقِيضِهِ فَالْوَهْمُ، (أَوْ مُسَاوٍ) لِمُسَاوَاةِ الْمَحْكُومِ بِهِ مِنْ كُلِّ النَّقِيضَيْنِ عَلَى الْبَدَلِ لِلْآخَرِ فَالشَّكُّ
 t: {Kesin olmayan} tasdik, yani hüküm, kendisiyle hüküm verilenin nakîzinin, yani nisbetin vâki olması veya olmamasının ihtimali beraberinde bulunandır; {zan, vehim ve şektir. Çünkü o}, yani kesin olmayan, {ya râcihtir}, hüküm verilen nakîzine ağır bastığı için, zan budur; {ya mercûhtur}, hüküm verilen nakîzine göre hafif kaldığı için, vehim budur; {ya da eşittir}, iki nakîzden her birinde hüküm verilen, birbirinin yerine geçerek öbürüne eşit olduğu için, şek budur.
 k: Zanda nakîzin o anda hatıra gelmesi şart değildir; akla getirilse mercûh kalacak olması yeter.[^1]
 kd: Bu ayrım usûlcülerindir. Fakihler çoğu yerde şekki, bir taraf ağır bassa bile kesin olmayan her şey için kullanır.[^2]
@@ -2513,3 +2513,473 @@ s: Hasenin kısımları hangileridir? | Vâcip, mendup, mubah | Vâcip, mekruh, 
 s: İmâmü’l-Haremeyn’e göre mekruh niçin kabih değildir? | Ondan dolayı kınanmadığı için | Övüldüğü için | Emredildiği için | Mubah olduğu için || Övülmediği için hasen de değildir.
 s: Terki câiz olan niçin vâcip olmaz? | Vâcip olsaydı terki imkânsız olurdu | Çünkü mubahtır | Çünkü niyetsizdir | Çünkü zannîdir || Aynı şeyin terki hem câiz hem yasak olmaz.
 s: Râzî yolcunun orucunu neye benzetir? | Yemin kefâretinin çeşitlerine | Geniş vakitli namaza | Hayızlının orucuna | Zekâta || İki aydan hangisini tutarsa vâcibi yerine getirir.
+
+## هَلِ الْمَنْدُوبُ وَالْمُبَاحُ مَأْمُورٌ بِهِمَا؟ | Mendup ve mubah emredilmiş midir?
+g: Mendup ve mubah hakkında altı soru ele alınır: emredilmiş sayılırlar mı, mükellef olunan şey midirler, mubah vâcibin cinsi midir, ibâha şer‘î hüküm müdür ve vücûb neshedilince ne kalır?
+bs: Sübkî’nin metni
+p: (وَفِي كَوْنِ الْمَنْدُوبِ مَأْمُورًا بِهِ خِلَافٌ وَالْأَصَحُّ لَيْسَ مُكَلَّفًا بِهِ، وَكَذَا الْمُبَاحُ وَمِنْ ثَمَّ كَانَ التَّكْلِيفُ إِلْزَامَ مَا فِيهِ كُلْفَةٌ لَا طَلَبُهُ خِلَافًا لِلْقَاضِي وَالْأَصَحُّ أَنَّ الْمُبَاحَ لَيْسَ بِجِنْسٍ لِلْوَاجِبِ وَأَنَّهُ غَيْرُ مَأْمُورٍ بِهِ مِنْ حَيْثُ هُوَ وَالْخُلْفُ لَفْظِيٌّ وَأَنَّ الْإِبَاحَةَ حُكْمٌ شَرْعِيٌّ وَأَنَّ الْوُجُوبَ إِذَا نُسِخَ بَقِيَ الْجَوَازُ أَيْ عَدَمُ الْحَرَجِ وَقِيلَ الْإِبَاحَةَ وَقِيلَ الِاسْتِحْبَابُ)
+t: {Mendubun emredilmiş olmasında ihtilaf vardır. Esah olan, onunla mükellef olunmadığıdır; mubah da böyledir. Bundan dolayı teklif, içinde külfet olanı gerekli kılmaktır, onu istemek değildir; Kādî’ye göre böyle değildir. Esah olan, mubahın vâcibin cinsi olmadığıdır; kendisi olarak emredilmediğidir, ihtilaf lafzîdir; ibâhanın şer‘î hüküm olduğudur; vücûb neshedilince cevâzın, yani güçlük bulunmamasının kaldığıdır. İbâha da denmiştir, istihbâb da denmiştir.}
+bs: Mendup emredilmiş midir?
+p: (وَفِي كَوْنِ الْمَنْدُوبِ مَأْمُورًا بِهِ) أَيْ مُسَمًّى بِذَلِكَ حَقِيقَةً (خِلَافٌ)، مَبْنِيٌّ عَلَى أَنَّ أ م ر حَقِيقَةٌ فِي الْإِيجَابِ، كَصِيغَةِ أَفْعَلَ فَلَا يُسَمَّى، وَرَجَّحَهُ الْإِمَامُ الرَّازِيّ، أَوْ فِي الْقَدْرِ الْمُشْتَرَكِ بَيْنَ الْإِيجَابِ وَالنَّدْبِ، أَيْ طَلَبِ الْفِعْلِ فَيُسَمَّى، وَرَجَّحَهُ الْآمِدِيُّ.
+t: {Mendubun emredilmiş olmasında}, yani hakikat olarak bu adla anılmasında {ihtilaf vardır}. Bu, “emr” sözünün “yap” kalıbı gibi îcâbda hakikat olup olmamasına dayanır. Böyleyse mendup o adla anılmaz; İmam Râzî bunu tercih etti. Yahut îcâb ile nedb arasında ortak olan şeyde, yani fiili istemekte hakikattir; o zaman anılır, bunu da Âmidî tercih etti.
+k: Mendubun mecaz olarak “emredilmiş” diye anılmasında ihtilaf yoktur; soru hakikat olup olmadığındadır.[^1] Zerkeşî, Şâfiîlerin çoğunun hakikat dediğini, Kādî Ebü’t-Tayyib’in bunu Şâfiî’nin nassı olarak naklettiğini söyler; bu yüzden emri vâcip ve mendup diye ayırmışlardır.[^2]
+kd: Hakikat değildir diyenler misvak hadisini delil getirir: Peygamber (s.a.v.) misvakı mendup kıldığı halde onu emretmediğini bildirmiştir.[^3]
+kd: Hanefîlerden İbnü’l-Hümâm da hakikat olmadığını daha yerinde bulur; ona göre lugatte emir vücûba hastır. Mendubu emredilmiş sayan, nahivcilerin emir kalıbını “emir” diye adlandırmasına bakmıştır.[^4]
+hd: bukhari | لولا أن أشق على أمتي | Misvak menduptur; hadiste ise emredilmediği bildirilir. “Mendup hakikat olarak emredilmiş değildir” diyenlerin delilidir.
+ky: نص 1/48 | ihtilafın yeri
+ky: تش 1/235 | çoğunluğun görüşü
+ky: تش 1/236 | misvak delili
+ky: تق 2/142 | Hanefî usûlünde
+bs: “Yap” kalıbının taalluku
+p: أَمَّا كَوْنُهُ مَأْمُورًا بِهِ بِمَعْنَى أَنَّهُ مُتَعَلِّقُ الْأَمْرِ أَيْ صِيغَةُ أَفْعَلَ فَلَا نِزَاعَ فِيهِ، سَوَاءٌ قُلْنَا: إِنَّهَا مَجَازٌ فِي النَّدْبِ، أَمْ حَقِيقَةٌ فِيهِ كَالْإِيجَابِ، خِلَافٌ يَأْتِي.
+t: Emrin, yani “yap” kalıbının taalluk ettiği şey olması mânâsında emredilmiş olmasında ise çekişme yoktur. O kalıbın nedbde mecaz olduğunu da söylesek, îcâb gibi onda hakikat olduğunu da söylesek böyledir; bu, ileride gelecek bir ihtilaftır.
+k: Söz iki ayrı kelime hakkındadır: “emr” adı ve “yap” kalıbı. “Yap” kalıbının mendup için de geldiğinde kimse ihtilaf etmez.[^1]
+ky: در 1/322 | iki ayrı söz
+bs: Onunla mükellef olunur mu?
+p: (وَالْأَصَحُّ لَيْسَ) الْمَنْدُوبُ (مُكَلَّفًا بِهِ، وَكَذَا الْمُبَاحُ): أَيِ الْأَصَحُّ لَيْسَ مُكَلَّفًا بِهِ، (وَمِنْ ثَمَّ) أَيْ مِنْ هُنَا، وَهُوَ أَنَّ الْمَنْدُوبَ لَيْسَ مُكَلَّفًا بِهِ، أَيْ مِنْ أَجْلِ ذَلِكَ (كَانَ التَّكْلِيفُ إِلْزَامَ مَا فِيهِ كُلْفَةٌ)، مِنْ فِعْلٍ أَوْ تَرْكٍ، (لَا طَلَبُهُ) أَيْ طَلَبُ مَا فِيهِ كُلْفَةٌ عَلَى وَجْهِ الْإِلْزَامِ أَوْ لَا
+t: {Esah olan}, mendubun {kendisiyle mükellef olunan bir şey olmadığıdır; mubah da böyledir}, yani esah olan onunla da mükellef olunmadığıdır. {Bundan dolayı}, yani mendupla mükellef olunmadığı için, {teklif, içinde külfet olan} bir fiili veya terki {gerekli kılmaktır; onu}, yani içinde külfet olanı, gerekli kılarak veya kılmayarak {istemek değildir}.
+k: İmâmü’l-Haremeyn’in delili şudur: teklif, muhatabın boynuna, tercih hakkı bırakmadan bir külfet geçirmeyi anlatır; mendupta ise tercih vardır.[^1]
+kd: Attâr sözün sırasını ters bulur: mendupla mükellef olunmaması, teklifin böyle tarif edilmesinden çıkar; tarif ondan çıkmaz.[^2]
+ky: عط 1/223 | delil
+ky: عط 1/222 | sıraya itiraz
+bs: Kādî ile Üstâd’ın görüşü
+p: (خِلَافًا لِلْقَاضِي) أَبِي بَكْرٍ الْبَاقِلَّانِيِّ فِي قَوْلِهِ بِالثَّانِي، فَعِنْدَهُ الْمَنْدُوبُ وَالْمَكْرُوهُ بِالْمَعْنَى الشَّامِلِ لِخِلَافِ الْأَوْلَى مُكَلَّفٌ بِهِمَا كَالْوَاجِبِ وَالْحَرَامِ، وَزَادَ الْأُسْتَاذُ أَبُو إِسْحَاقَ الْإِسْفَرايِينِيّ عَلَى ذَلِكَ الْمُبَاحَ، فَقَالَ: إِنَّهُ مُكَلَّفٌ بِهِ مِنْ حَيْثُ اعْتِقَادُ إِبَاحَتِهِ، تَتْمِيمًا لِلْأَقْسَامِ، وَإِلَّا فَغَيْرُهُ مِثْلُهُ فِي وُجُوبِ الِاعْتِقَادِ.
+t: Bunda {Kādî} Ebû Bekr el-Bâkıllânî {ayrılır}; ikincisini söyler. Ona göre mendup ile, hilâf-ı evlâyı içine alan mânâsıyla mekruh, vâcip ve haram gibi mükellef olunan şeylerdir. Üstâd Ebû İshâk el-İsferâyînî buna mubahı ekledi. Kısımları tamamlamak için, mubah olduğuna itikad etmek bakımından onunla mükellef olunduğunu söyledi. Yoksa itikad etmenin vâcip olmasında öbürleri de onun gibidir.
+k: Kādî’ye göre teklif, “içinde külfet olan şeye çağırmak”tır; çağrı, gerekli kılmadan da olabilir.[^1] İmâmü’l-Haremeyn bu ihtilafı ibare üzerindeki bir çekişme sayar.[^1]
+kd: Üstâd’ın sözüne şu cevap verilir: mubahın hükmünü bilmek, mubahın kendisinin dışındadır.[^2] Irâkī, bu tarifin Kādî’den el-Burhân’da nakledildiğini, et-Takrîb’in özetinde ise “gerekli kılmaktır” dediğini söyler.[^3]
+ky: عط 1/223 | Kādî’nin tarifi; ihtilafın derecesi
+ky: تش 1/238 | Üstâd’a cevap
+ky: غي 75 | Kādî’den iki nakil
+bs: Mubah, vâcibin cinsi midir?
+p: (وَالْأَصَحُّ أَنَّ الْمُبَاحَ لَيْسَ بِجِنْسٍ لِلْوَاجِبِ) وَقِيلَ: إِنَّهُ جِنْسٌ لَهُ، لِأَنَّهُمَا مَأْذُونٌ فِي فِعْلِهِمَا، وَاخْتَصَّ الْوَاجِبُ بِفَصْلِ الْمَنْعِ مِنَ التَّرْكِ. قُلْنَا: وَاخْتَصَّ الْمُبَاحُ أَيْضًا بِفَصْلِ الْإِذْنِ فِي التَّرْكِ عَلَى السَّوَاءِ.
+t: {Esah olan, mubahın vâcibin cinsi olmadığıdır}. Onun cinsi olduğu da söylenmiştir; çünkü ikisinin de işlenmesine izin verilmiştir ve vâcip, terkin yasaklanması faslıyla ayrılmıştır. Deriz ki: mubah da, eşit olmak üzere, terke izin faslıyla ayrılmıştır.
+k: Cins, çeşitlerinin hepsinde bulunan ortak parçadır; “canlı” insanın ve atın cinsidir. Mubah vâcibin cinsi olsaydı, her vâcipte mubahın bütün mânâsı bulunurdu; o zaman her vâcibin terki câiz olurdu.[^1]
+kd: Ensârî’ye göre ikisi, tek bir cinsin iki çeşididir; o cins, hakkında şer‘î hüküm bulunan mükellef fiilidir.[^2] İbnü’l-Hümâm da mubahı vâcibin karşılığı sayar.[^3]
+ky: در 1/324 | cins olmamasının delili
+ky: نص 1/49 | ortak cins
+ky: تق 2/146 | Hanefî usûlünde
+bs: İhtilaf mânâda değildir
+p: فَلَا خِلَافَ فِي الْمَعْنَى، إِذِ الْمُبَاحُ بِالْمَعْنَى الْأَوَّلِ أَيِ الْمَأْذُونِ فِيهِ جِنْسٌ لِلْوَاجِبِ اتِّفَاقًا، وَبِالْمَعْنَى الثَّانِي أَيِ الْمُخَيَّرِ فِيهِ وَهُوَ الْمَشْهُورُ غَيْرُ جِنْسٍ لَهُ اتِّفَاقًا.
+t: Öyleyse mânâda ihtilaf yoktur. Çünkü birinci mânâdaki, yani hakkında izin verilen mubah, ittifakla vâcibin cinsidir; meşhur olan ikinci mânâdaki, yani arasında tercih hakkı verilen mubah ise ittifakla onun cinsi değildir.
+kd: Karâfî’ye göre birinci mânâ öncekilerin, ikinci mânâ sonrakilerin tarifidir; birincisine göre yalnız haram dışarıda kalır.[^1]
+ky: عط 1/224 | iki tarifin sahipleri
+bs: Mubah emredilmiş midir?
+p: (وَ) الْأَصَحُّ (أَنَّهُ) أَيِ الْمُبَاحَ (غَيْرُ مَأْمُورٍ بِهِ مِنْ حَيْثُ هُوَ) فَلَيْسَ بِوَاجِبٍ وَلَا مَنْدُوبٍ.
+t: Esah olan, {onun}, yani mubahın, {kendisi olarak emredilmediğidir}; öyleyse vâcip de mendup da değildir.
+k: Emir istemektir; istemek, istenenin öbür taraftan ağır basmasını gerektirir. Mubahta ise işlemek ile bırakmak eşittir.[^1]
+ky: در 1/325 | cumhurun delili
+bs: Kâ‘bî’nin delili
+p: وَقَالَ الْكَعْبِيُّ: إِنَّهُ مَأْمُورٌ بِهِ، أَيْ وَاجِبٌ، إِذْ مَا مِنْ مُبَاحٍ إِلَّا وَيَتَحَقَّقُ بِهِ تَرْكُ حَرَامٍ مَا، فَيَتَحَقَّقُ بِالسُّكُوتِ تَرْكُ الْقَذْفِ، وَبِالسُّكُونِ تَرْكُ الْقَتْلِ، وَمَا يَتَحَقَّقُ بِالشَّيْءِ لَا يَتِمُّ إِلَّا بِهِ، وَتَرْكُ الْحَرَامِ وَاجِبٌ، وَمَا لَا يَتِمُّ الْوَاجِبُ إِلَّا بِهِ فَهُوَ وَاجِبٌ كَمَا سَيَأْتِي، فَالْمُبَاحُ وَاجِبٌ، وَيَأْتِي ذَلِكَ فِي غَيْرِهِ كَالْمَكْرُوهِ.
+t: Kâ‘bî onun emredilmiş, yani vâcip olduğunu söyledi. Çünkü hiçbir mubah yoktur ki onunla bir haramın terki gerçekleşmesin: susmakla iftiranın terki, durmakla öldürmenin terki gerçekleşir. Bir şey kendisiyle gerçekleşen, ancak onunla tamamlanır; haramı terk etmek vâciptir; vâcibin ancak kendisiyle tamamlandığı şey de, ileride geleceği gibi vâciptir. Öyleyse mubah vâciptir. Bu, mekruh gibi başkasında da geçer.
+k: Kâ‘bî’ye göre haramın terki vâciple de, mendupla da, mubahla da gerçekleşir; bu yüzden mubah belirli bir vâcip değil, muhayyer bir vâcip olur.[^1]
+kd: Kâ‘bî’ye itiraz edilir: aynı delille, başka bir haramın terkine sebep olan haram da vâcip olurdu; bir şey hem vâcip hem haram olmaz.[^2]
+kd: İbnü’l-Hümâm’ın cevabı: Terk, nefsi bir işten alıkoymaktır; bunun için o işin hatıra gelmesi ve nefsin ona çekilmesi gerekir. Mubahların sayısız örneğinde hatırda hiçbir günah yoktur, öyleyse onlar bir haramın terki değildir.[^3]
+ky: نص 1/49 | muhayyer vâcip oluşu
+ky: تش 1/239 | çelişki itirazı
+ky: تق 2/146 | Hanefî usûlünde cevap
+bs: İhtilaf lafzîdir
+p: (وَالْخُلْفُ لَفْظِيٌّ) أَيْ رَاجِعٌ إِلَى اللَّفْظِ دُونَ الْمَعْنَى، فَإِنَّ الْكَعْبِيَّ قَدْ صَرَّحَ بِمَا يُؤْخَذُ مِنْ دَلِيلِهِ، مِنْ أَنَّهُ غَيْرُ مَأْمُورٍ بِهِ مِنْ حَيْثُ ذَاتُهُ، فَلَمْ يُخَالِفْ غَيْرَهُ، وَمِنْ أَنَّهُ مَأْمُورٌ بِهِ مِنْ حَيْثُ مَا عَرَضَ لَهُ، مِنْ تَحَقُّقِ تَرْكِ الْحَرَامِ بِهِ، وَغَيْرُهُ لَا يُخَالِفُهُ فِي ذَلِكَ، كَمَا أَشَارَ إِلَيْهِ الْمُصَنِّفُ بِقَوْلِهِ: مِنْ حَيْثُ هُوَ.
+t: {İhtilaf lafzîdir}, yani mânâya değil lafza döner. Çünkü Kâ‘bî, delilinden alınan şeyi açıkça söylemiştir: mubah, kendisi bakımından emredilmemiştir; bunda başkasından ayrılmaz. Ona ârız olan, kendisiyle haramın terkinin gerçekleşmesi bakımından ise emredilmiştir; başkaları da bunda ona karşı çıkmaz. Musannif buna “kendisi olarak” sözüyle işaret etti.
+kd: Kûrânî lafzî olduğunu kabul etmez: mubah hiçbir halde vâciple vasıflanmaz; bir işin haramın terkini gerektirmesi, onun şer‘î hükmüyle ilgili değildir.[^1]
+kd: Kâ‘bî’den iki nakil vardır: Bâkıllânî ve Gazzâlî, mubahı nedbin altında bir emirle emredilmiş saydığını; İmâmü’l-Haremeyn ve Âmidî ise şeriatta mubah bulunduğunu hiç kabul etmediğini nakleder. Irâkī ikincisini icmâa aykırı bulur.[^2]
+ky: در 1/326 | Kûrânî’nin itirazı
+ky: غي 76 | Kâ‘bî’den nakil
+bs: İbâha şer‘î hüküm müdür?
+p: (وَ) الْأَصَحُّ (أَنَّ الْإِبَاحَةَ حُكْمٌ شَرْعِيٌّ)، إِذْ هِيَ التَّخْيِيرُ بَيْنَ الْفِعْلِ وَالتَّرْكِ، الْمُتَوَقِّفُ وُجُودُهُ، كَغَيْرِهِ مِنَ الْحُكْمِ عَلَى الشَّرْعِ، كَمَا تَقَدَّمَ. وَقَالَ بَعْضُ الْمُعْتَزِلَةِ: لَا، إِذْ هِيَ انْتِفَاءُ الْحَرَجِ عَنِ الْفِعْلِ وَالتَّرْكِ، وَهُوَ ثَابِتٌ قَبْلَ وُرُودِ الشَّرْعِ، مُسْتَمِرٌّ بَعْدَهُ.
+t: Esah olan, {ibâhanın şer‘î hüküm olduğudur}. Çünkü o, işlemek ile bırakmak arasında tercih hakkı vermektir; bunun bulunması, geçtiği gibi, öbür hükümler gibi şeriata dayanır. Mu‘tezile’den bazıları “değildir” dedi; çünkü ibâha, işlemekte ve bırakmakta güçlük bulunmamasıdır. Bu ise şeriat gelmeden önce de sabittir, geldikten sonra da sürer.
+k: İki taraf aynı şeyi tarif etmez. Zekeriyyâ el-Ensârî ve Irâkī bu ihtilafı da lafzî sayar ve musannif “ihtilaf lafzîdir” sözünü bu meseleden sonra söyleseydi üç meseleyi birden içine alırdı der.[^1] [^2]
+ky: نص 1/50 | sözün yeri
+ky: غي 76 | üç mesele
+bs: Neshedilen vücûbdan ne kalır?
+p: (وَ) الْأَصَحُّ (أَنَّ الْوُجُوبَ) لِشَيْءٍ (إِذَا نُسِخَ)، كَأَنْ قَالَ الشَّارِعُ: نَسَخْتُ وُجُوبَهُ. (بَقِيَ الْجَوَازُ) لَهُ الَّذِي كَانَ فِي ضِمْنِ وُجُوبِهِ. مِنَ الْإِذْنِ فِي الْفِعْلِ بِمَا يُقَوِّمُهُ، مِنَ الْإِذْنِ فِي التَّرْكِ، الَّذِي خَلَفَ الْمَنْعَ مِنْهُ، إِذْ لَا قِوَامَ لِلْجِنْسِ بِدُونِ فَصْلٍ.
+t: Esah olan, bir şeyin {vücûbu neshedilince}, meselâ şâri‘ “vücûbunu neshettim” deyince, onun vücûbunun içinde bulunan {cevâzın}, yani işlemeye iznin, onu ayakta tutan şeyle beraber {kalmasıdır}. O şey, terkin yasaklanmasının yerine geçen terke izindir. Çünkü cins, fasılsız ayakta durmaz.
+k: Vücûb iki parçadan meydana gelir: işlemeye izin ve terkin yasağı. Bütün, bir parçası kalkınca kalkar; öbür parçanın da kalkması gerekmez. Nesih terkin yasağını kaldırır, işlemeye izin durur.[^1]
+kd: Söz, hükmün neye çevrildiği açıklanmadığı zamandır; açıklanmışsa ona uyulur.[^2]
+ky: در 1/328 | delil
+ky: عط 1/226 | meselenin sınırı
+bs: Cevâzdan ne kastedilir?
+p: وَلِإِرَادَةِ ذَلِكَ قَالَ: (أَيْ عَدَمُ الْحَرَجِ) يَعْنِي فِي الْفِعْلِ وَالتَّرْكِ، مِنَ الْإِبَاحَةِ أَوِ النَّدْبِ أَوِ الْكَرَاهَةِ، بِالْمَعْنَى الشَّامِلِ لِخِلَافِ الْأَوْلَى، إِذْ لَا دَلِيلَ عَلَى تَعْيِينِ أَحَدِهِمَا
+t: Bunu kastettiği için “{yani güçlük bulunmaması}” dedi; işlemekte ve bırakmakta demektir. Bu ibâha, nedb veya hilâf-ı evlâyı içine alan mânâsıyla kerâhet olabilir; çünkü birini belirleyen bir delil yoktur.
+k: Öyleyse kalan, üç hükmün ortak yanıdır: haram da vâcip de değildir. Hangisi olduğu ayrı bir delille bilinir.[^1]
+ky: در 1/329 | kalan mânâ
+bs: İbâha veya istihbâb diyenler
+p: (وَقِيلَ): الْجَوَازُ الْبَاقِي بِمُقَوِّمِهِ (الْإِبَاحَةَ)، إِذْ بِارْتِفَاعِ الْوُجُوبِ يَنْتَفِي الطَّلَبُ فَيَثْبُتُ التَّخْيِيرُ. (وَقِيلَ) هُوَ (الِاسْتِحْبَابُ) إِذِ الْمُتَحَقِّقُ بِارْتِفَاعِ الْوُجُوبِ، انْتِفَاءُ الطَّلَبِ الْجَازِمِ، فَيَثْبُتُ الطَّلَبُ غَيْرُ الْجَازِمِ.
+t: Kalan cevâzın, onu ayakta tutanla beraber {ibâha olduğu da söylenmiştir}; çünkü vücûb kalkınca istek kalkar, tercih hakkı sabit olur. Onun {istihbâb olduğu da söylenmiştir}; çünkü vücûbun kalkmasıyla gerçekleşen, kesin isteğin kalkmasıdır; öyleyse kesin olmayan istek sabit olur.
+kd: İbnü’l-Kuşeyrî ve Gazzâlî, istihbâb kalır diyen kimse bulunmadığını söyler. Zerkeşî, musannifin bunu Mecdüddîn İbn Teymiyye’nin el-Müsevvede’sinden aldığını düşünür; Irâkī bu çıkarmayı doğru bulmaz.[^1] [^2]
+ky: تش 1/242 | görüşün kaynağı
+ky: غي 77 | Irâkī’nin itirazı
+bs: Gazzâlî’nin görüşü
+p: وَقَالَ الْغَزَالِيُّ: لَا يَبْقَى الْجَوَازُ، لِأَنَّ نَسْخَ الْوُجُوبِ يَجْعَلُهُ كَأَنْ لَمْ يَكُنْ، وَيَرْجِعُ الْأَمْرُ لِمَا كَانَ قَبْلَهُ، مِنْ تَحْرِيمٍ أَوْ إِبَاحَةٍ، أَيْ لِكَوْنِ الْفِعْلِ مَضَرَّةً أَوْ مَنْفَعَةً، كَمَا سَيَأْتِي فِي الْكِتَابِ الْخَامِسِ.
+t: Gazzâlî “cevâz kalmaz” dedi; çünkü vücûbun neshi onu hiç olmamış gibi yapar. İş, ondan önce bulunan tahrîm veya ibâhaya döner. Yani beşinci kitapta geleceği gibi, fiilin zarar veya fayda olmasına göre döner.
+kd: Zerkeşî, Şâfiîlerin önce gelenlerinden çoğunun sözünü böyle bulduğunu, musannifin seçtiği görüşün ise Râzî ve ona tâbi olanlara ait olduğunu söyler.[^1]
+kd: Bu ihtilafı lafzî sayanlar da vardır: cevâzla “işlemekte güçlük yok” kastedilirse vücûbun içindedir; “işlemekte de bırakmakta da güçlük yok” kastedilirse ona zıttır.[^2]
+tb: Vücûb neshedilince
+| Görüş | Kalan |
+| Musannifin esah gördüğü | Cevâz: mubah, mendup veya mekruh olabilir |
+| “Denmiştir” | İbâha |
+| “Denmiştir” | İstihbâb |
+| Gazzâlî | Hiçbiri; vücûbdan önceki hükme dönülür |
+ky: تش 1/243 | öncekilerin sözü
+ky: غي 77 | lafzî diyenler
+oz: Mendubun hakikat olarak “emredilmiş” diye anılması, “emr” sözünün neye konduğuna dayanır.
+oz: Esah görüşe göre mendup ve mubahla mükellef olunmaz; teklif gerekli kılmaktır.
+oz: Mubah vâcibin cinsi değildir; “izin verilen” mânâsında alınırsa cinsidir, ihtilaf lafzîdir.
+oz: Kâ‘bî mubahı, haramın terkine yaradığı için vâcip sayar; kendisi bakımından vâcip saymaz.
+oz: Vücûb neshedilince esah görüşe göre cevâz kalır, hangi hüküm olduğu belirlenmez.
+al: Bir vâiz “misvak emredilmiştir” dedi. Bu söz kimin görüşüne göre hakikattir? | “Emr” sözünü fiili istemekte hakikat sayan Âmidî ve Şâfiîlerin çoğuna göredir.
+al: Bir kimse susup dinleniyor; Kâ‘bî’ye göre bu vâcip midir? | Kendisi bakımından mubahtır; iftirayı terk etmeye yaradığı yönden vâciptir.
+al: Bir fiilin vücûbu neshedildi, başka bir açıklama gelmedi. O fiil haram mı oldu? | Esah görüşe göre haram olmadı, işlemekte güçlük yoktur. Gazzâlî’ye göre vücûbdan önceki hükmüne bakılır.
+al: Mubahla mükellef olunmadığı halde ibâha nasıl şer‘î hüküm olur? | Şer‘î hüküm olmak için şeriattan gelmek yeter; külfet bulunması gerekmez.
+s: Esah görüşe göre teklif nedir? | İçinde külfet olanı gerekli kılmak | İçinde külfet olanı istemek | Her şer‘î hüküm | Yalnız yasaklamak || İkincisi Kādî’nin görüşüdür.
+s: Mendubun emredilmiş sayılmasını tercih eden kimdir? | Âmidî | İmam Râzî | Kâ‘bî | Gazzâlî || Emri fiili istemekte hakikat sayar.
+s: Kâ‘bî ile cumhur neyde birleşir? | Mubahın kendisi bakımından emredilmediğinde | Mubahın her yönden vâcip olduğunda | Haramın terkinin mendup olduğunda | İbâhanın bulunmadığında || Bu yüzden ihtilaf lafzî sayılmıştır.
+s: Vücûb neshedilince Gazzâlî’ye göre ne olur? | Önceki hükme dönülür | İbâha kalır | İstihbâb kalır | Kerâhet kalır || Nesih vücûbu hiç olmamış gibi yapar.
+
+## الْوَاجِبُ الْمُخَيَّرُ | Muhayyer vâcip
+g: Belirli birkaç şeyden biri emredilince, yemin kefâretindeki gibi, neyin vâcip olduğu ele alınır. Sonra hepsini yapanın sevabı, hepsini bırakanın cezası açıklanır.
+bs: Sübkî’nin metni
+p: (مَسْأَلَةٌ: الْأَمْرُ بِوَاحِدٍ مِنْ أَشْيَاءَ يُوجِبُ وَاحِدًا لَا بِعَيْنِهِ وَقِيلَ الْكُلَّ وَيَسْقُطُ بِوَاحِدٍ وَقِيلَ الْوَاجِبُ مُعَيَّنٌ فَإِنْ فَعَلَ غَيْرَهُ سَقَطَ وَقِيلَ: هُوَ مَا يَخْتَارُهُ الْمُكَلَّفُ فَإِنْ فَعَلَ الْكُلَّ فَقِيلَ الْوَاجِبُ أَعْلَاهَا وَإِنْ تَرَكَهَا فَقِيلَ: يُعَاقَبُ عَلَى أَدْنَاهَا)
+t: {Mesele: Birkaç şeyden birini emretmek, belirlemeden birini vâcip kılar. “Hepsini; biriyle düşer” de denmiştir. “Vâcip belirlidir; başkasını yaparsa düşer” de denmiştir. “O, mükellefin seçtiğidir” de denmiştir. Hepsini yaparsa, “vâcip en üstünüdür” denmiştir. Onları bırakırsa, “en aşağısından dolayı cezalandırılır” denmiştir.}
+bs: Belirlenmemiş bir
+p: (مَسْأَلَةٌ: الْأَمْرُ بِوَاحِدٍ) مُبْهَمٍ (مِنْ أَشْيَاءَ) مُعَيَّنَةٍ، كَمَا فِي كَفَّارَةِ الْيَمِينِ، فَإِنَّ فِي آيَتِهَا الْأَمْرَ بِذَلِكَ تَقْدِيرًا (يُوجِبُ وَاحِدًا) مِنْهَا (لَا بِعَيْنِهِ)، وَهُوَ الْقَدْرُ الْمُشْتَرَكُ بَيْنَهَا. فِي ضِمْنِ أَيِّ مُعَيَّنٍ مِنْهَا لِأَنَّهُ الْمَأْمُورُ بِهِ.
+t: {Mesele: Belirli birkaç şeyden}, belirsiz {birini emretmek}, onlardan {birini, belirlemeden vâcip kılar}; yemin kefâretinde olduğu gibi. Çünkü onun âyetinde takdiren bu emir vardır. O, aralarında ortak olandır ve onlardan herhangi belirli birinin içinde bulunur; çünkü emredilen odur.
+k: Âyet haber kalıbındadır, mânâsı emirdir; “takdiren” sözü bunun içindir.[^1] İbnü’l-Hâcib’e göre vücûb, “üçünden biri” olmaya taalluk eder; bunda tercih yoktur, terki câiz değildir. Tercih, yedirmek, giydirmek ve köle âzat etmek gibi hususî fiillerdedir; bunların hiçbiri tek başına vâcip değildir.[^2]
+kd: Kādî Ebû Bekr, bu görüşte ümmetin selefinin ve fıkıh imamlarının icmâını nakleder.[^3] Aklen câiz olduğuna da delil getirilir: “Size şu işlerden birini vâcip kıldım; hangisini yaparsanız isteğim olur, hepsini bırakırsanız kınanırsınız” demekten bir muhal çıkmaz.[^4]
+or: 5:89 | اطعام عشرة مساكين من اوسط ما تطعمون اهليكم او كسوتهم او تحرير رقبة | Yemin kefâretinde üç şeyden biri istenir; muhayyer vâcibin misalidir.
+ky: عط 1/227 | takdiren emir
+ky: غي 77 | vücûb ile tercihin yeri
+ky: تش 1/244 | icmâ nakli
+ky: در 1/331 | aklî delil
+bs: Hepsi vâciptir diyenler
+p: (وَقِيلَ) يُوجِبُ (الْكُلَّ) فَيُثَابُ بِفِعْلِهَا ثَوَابَ فِعْلِ وَاجِبَاتٍ، وَيُعَاقَبُ بِتَرْكِهَا عِقَابَ تَرْكِ وَاجِبَاتٍ، (وَيَسْقُطُ) الْكُلُّ الْوَاجِبُ (بِوَاحِدٍ) مِنْهَا، حَيْثُ اقْتَصَرَ عَلَيْهِ، لِأَنَّ الْأَمْرَ تَعَلَّقَ بِكُلٍّ مِنْهَا بِخُصُوصِهِ عَلَى وَجْهِ الِاكْتِفَاءِ بِوَاحِدٍ مِنْهَا، قُلْنَا: إِنْ سُلِّمَ ذَلِكَ لَا يَلْزَمُ مِنْهُ وُجُوبُ الْكُلِّ الْمُرَتَّبِ عَلَيْهِ مَا ذُكِرَ.
+t: {Hepsini} vâcip kılar {da denmiştir}. Öyleyse hepsini yapmakla birkaç vâcibi yapmanın sevabı verilir, hepsini bırakmakla birkaç vâcibi bırakmanın cezası verilir. Yalnız {biriyle} yetinirse vâcip olan hepsi {düşer}. Çünkü emir, biriyle yetinilmek üzere, her birine hususiyetiyle taalluk etmiştir. Deriz ki: Bu teslim edilse de, anılan şeylerin kendisine bağlandığı hepsinin vücûbu bundan lâzım gelmez.
+k: Her birine taalluk, birinin öbürünün yerine geçmesi yoluyla olabilir; böyle olunca hepsi birden vâcip olmaz.[^1]
+kd: İmâmü’l-Haremeyn ve Râzî’ye göre bu ihtilaf lafzîdir; bu görüşü nakledilen Ebû Hâşim de hepsini bırakanın birkaç vâcip bırakmış gibi günahkâr olmadığını kabul eder.[^1] Âmidî ve İbnü’l-Hâcib mânevî sayar.[^2]
+ky: عط 1/229 | cevabın mânâsı; lafzî diyenler
+ky: نص 1/51 | mânevî diyenler
+bs: Allah katında belirlidir diyenler
+p: (وَقِيلَ الْوَاجِبُ) فِي ذَلِكَ وَاحِدٌ مِنْهَا (مُعَيَّنٌ) عِنْدَ اللَّهِ تَعَالَى، إِذْ يَجِبُ أَنْ يَعْلَمَ الْآمِرُ الْمَأْمُورَ بِهِ؛ لِأَنَّهُ طَالِبُهُ وَيَسْتَحِيلُ طَلَبُ الْمَجْهُولِ. (فَإِنْ فَعَلَ) الْمُكَلَّفُ الْمُعَيَّنَ فَذَاكَ، وَإِنْ فَعَلَ (غَيْرَهُ) مِنْهَا (سَقَطَ) الْوَاجِبُ بِفِعْلِ ذَلِكَ الْغَيْرِ، لِأَنَّ الْأَمْرَ فِي الظَّاهِرِ بِغَيْرِ مُعَيَّنٍ.
+t: Bunda {vâcip}, onlardan Allah Teâlâ katında {belirli} biridir {de denmiştir}. Çünkü emredenin, emredileni bilmesi gerekir; onu isteyen odur, bilinmeyeni istemek ise muhaldir. Mükellef belirli olanı {yaparsa} tamamdır; onlardan {başkasını} yaparsa, bu başkasını yapmakla vâcip {düşer}. Çünkü görünüşte emir belirli olmayanadır.
+kd: Buna “terâcim sözü” denir; çünkü Eş‘arîler Mu‘tezile’den, Mu‘tezile Eş‘arîlerden nakleder, ikisi de kabul etmez. Takıyyüddîn es-Sübkî bunu söyleyen kimse bulunmadığını düşünür.[^1] Zerkeşî, Ebü’l-Hüseyin İbnü’l-Kattân’ın onu bazı usûlcülerden naklettiğini söyler.[^2]
+ky: غي 78 | görüşün adı
+ky: تش 1/246 | bir nakil
+bs: Cevap
+p: قُلْنَا: لَا يَلْزَمُ مِنْ وُجُوبِ عِلْمِ الْآمِرِ الْمَأْمُورَ بِهِ أَنْ يَكُونَ مُعَيَّنًا عِنْدَهُ، بَلْ يَكْفِي فِي عِلْمِهِ بِهِ أَنْ يَكُونَ مُتَمَيِّزًا عِنْدَهُ عَنْ غَيْرِهِ، وَذَلِكَ حَاصِلٌ عَلَى قَوْلِنَا، لِتَمَيُّزِ أَحَدِ الْمُعَيَّنَاتِ الْمُبْهَمِ عَنْ غَيْرِهِ مِنْ حَيْثُ تَعَيُّنُهَا.
+t: Deriz ki: Emredenin emredileni bilmesi gerekmesinden, onun yanında belirli olması lâzım gelmez. Onu bilmesinde, yanında başkasından ayrılmış olması yeter. Bu, bizim sözümüze göre hâsıldır; çünkü belirli şeylerin belirsiz biri, onların belirli olması bakımından başkasından ayrılmıştır.
+k: Emreden, vâcibi nasıl vâcip kıldıysa öyle bilir: belirli kıldıysa belirli, belirsiz kıldıysa belirsiz.[^1]
+ky: در 1/332 | ilmin emre uyması
+bs: Mükellefin seçtiğidir diyenler
+p: (وَقِيلَ: هُوَ) أَيِ الْوَاجِبُ فِي ذَلِكَ (مَا يَخْتَارُهُ الْمُكَلَّفُ) لِلْفِعْلِ، مِنْ أَيِّ وَاحِدٍ مِنْهَا، بِأَنْ يَفْعَلَهُ دُونَ غَيْرِهِ، وَإِنْ اُخْتُلِفَ بِاخْتِلَافِ اخْتِيَارِ الْمُكَلَّفِينَ لِلِاتِّفَاقِ عَلَى الْخُرُوجِ عَنْ عُهْدَةِ الْوَاجِبِ بِأَيٍّ مِنْهَا يَفْعَلُ، قُلْنَا: الْخُرُوجُ بِهِ عَنْ عُهْدَةِ الْوَاجِبِ، لِكَوْنِهِ أَحَدَهَا، لَا لِخُصُوصِهِ، لِلْقَطْعِ بِاسْتِوَاءِ الْمُكَلَّفِينَ فِي الْوَاجِبِ عَلَيْهِمْ.
+t: Bunda vâcip, {o}, yani onlardan herhangi birinden, başkasını değil onu yaparak {mükellefin} yapmak için {seçtiğidir de denmiştir}; mükelleflerin seçmesinin değişmesiyle değişse de. Çünkü onlardan hangisini yaparsa vâcibin uhdesinden çıktığında ittifak vardır. Deriz ki: Onunla vâcibin uhdesinden çıkmak, hususiyetinden değil, onlardan biri olduğundandır. Zira mükelleflerin, üzerlerine vâcip olanda eşit olduğu kesindir.
+k: Bu görüşe göre vâcip kişiden kişiye değişir: köle âzat edene bu, yemek yedirene o vâcip olmuş olurdu. Kesin olan ise hepsine aynı şeyin vâcip olduğudur.[^1]
+ky: عط 1/231 | görüşün gereği
+bs: Bu görüşlerin sahipleri
+p: وَالْأَقْوَالُ غَيْرُ الْأَوَّلِ لِلْمُعْتَزِلَةِ، وَهِيَ مُتَّفِقَةٌ عَلَى نَفْيِ إِيجَابِ وَاحِدٍ لَا بِعَيْنِهِ، كَنَفْيِهِمْ تَحْرِيمَ وَاحِدٍ لَا بِعَيْنِهِ كَمَا سَيَأْتِي، لِمَا قَالُوا مِنْ أَنَّ تَحْرِيمَ الشَّيْءِ أَوْ إِيجَابَهُ، لِمَا فِي فِعْلِهِ أَوْ تَرْكِهِ مِنَ الْمَفْسَدَةِ الَّتِي يُدْرِكُهَا الْعَقْلُ، وَإِنَّمَا يُدْرِكُهَا فِي الْمُعَيَّنِ.
+t: Birincisinden başka görüşler Mu‘tezile’nindir. Bunlar, belirlemeden birini haram kılmayı nefyettikleri gibi, belirlemeden birini vâcip kılmayı nefyetmekte birleşir. Çünkü onlar şöyle demiştir: Bir şeyin haram veya vâcip kılınması, işlenmesinde veya terkinde aklın idrak ettiği kötülükten dolayıdır; akıl onu ancak belirli olanda idrak eder.
+k: Vücûb, onlara göre fiilin kendi güzelliğine tâbidir. Üç şeyden birinde vücûbu gerektiren bir vasıf bulunup öbürlerinde bulunmasaydı, vâcip ile vâcip olmayan arasında tercih hakkı verilmiş olurdu.[^1]
+dk: Şâmile nüshasında “belirleyerek birini vâcip kılmayı” diye okunur; “lâ” sözü düşmüştür. Ensârî’nin nüshasında “belirlemeden birini” diyedir; karşılaştırma ve sözün devamı bunu gerektirir.[^2]
+ky: تش 1/245 | ihtilafın kaynağı
+ky: نص 1/52 | düşen “lâ”
+bs: Meselenin adı
+p: وَتُعْرَفُ الْمَسْأَلَةُ عَلَى جَمِيعِ الْأَقْوَالِ: بِالْوَاجِبِ الْمُخَيَّرِ، لِتَخْيِيرِ الْمُكَلَّفِ فِي الْخُرُوجِ عَنْ عُهْدَةِ الْوَاجِبِ بِأَيٍّ مِنَ الْأَشْيَاءِ يَفْعَلُهُ، وَإِنْ لَمْ يَكُنْ مِنْ حَيْثُ خُصُوصُهُ وَاجِبًا عِنْدَنَا.
+t: Mesele bütün görüşlere göre “muhayyer vâcip” diye bilinir; çünkü mükellef, o şeylerden hangisini yaparsa vâcibin uhdesinden çıkmakta tercih hakkına sahiptir. Bize göre hususiyeti bakımından vâcip olmasa da böyledir.
+k: Hanefîlerden İbnü’l-Hümâm da vâcibin belirsiz bir olduğunu söyler: vücûb belirli birine taalluk etmez, tercih de belirsizde olmaz. Belirli birini yapmak, içinde “onlardan biri” mânâsını taşıdığı için vücûbu düşürür.[^1]
+ky: تق 2/135 | Hanefî usûlünde
+bs: Hepsini yapan
+p: (فَإِنْ فَعَلَ) الْمُكَلَّفُ عَلَى قَوْلِنَا (الْكُلَّ) وَفِيهَا أَعْلَى ثَوَابًا وَعِقَابًا وَأَدْنَى كَذَلِكَ، (فَقِيلَ الْوَاجِبُ) أَيِ الْمُثَابُ عَلَيْهِ ثَوَابُ الْوَاجِبِ، الَّذِي هُوَ كَثَوَابِ سَبْعِينَ مَنْدُوبًا، أَخْذًا مِنْ حَدِيثٍ رَوَاهُ ابْنُ خُزَيْمَةَ وَالْبَيْهَقِيُّ فِي شُعَبِ الْإِيمَانِ. (أَعْلَاهَا) ثَوَابًا. لِأَنَّهُ لَوِ اقْتَصَرَ عَلَيْهِ لَأُثِيبَ عَلَيْهِ ثَوَابَ الْوَاجِبِ، فَضَمُّ غَيْرِهِ إِلَيْهِ مَعًا أَوْ مُرَتَّبًا لَا يُنْقِصُهُ عَنْ ذَلِكَ.
+t: Mükellef, bizim sözümüze göre {hepsini yaparsa}, onlarda da sevabı ve cezası daha yüksek olan ile daha aşağı olan bulunursa, {vâcip}, yani kendisine vâcip sevabı verilen, onların sevabı {en üstün olanıdır denmiştir}. Vâcibin sevabı, İbn Huzeyme’nin ve Şu‘abü’l-îmân’da Beyhakī’nin rivayet ettiği bir hadisten alınarak, yetmiş mendubun sevabı gibidir. Çünkü yalnız onunla yetinseydi ona vâcip sevabı verilirdi; başkasını ona birlikte veya sırayla katmak bunu eksiltmez.
+k: Yemin kefâretinde en üstün olan köle âzat etmek, en aşağı olan yedirmektir.[^1] Mesele, hepsini yapmanın câiz olduğu yerdedir. Boşalan imamet makamına ehil birkaç kişiden biri getirilir; hepsini birden getirmek câiz değildir.[^1]
+kd: Irâkī bu sözü, hepsini bir defada yapana hasreder; sırayla yapana ilk yaptığı vâcip olur.[^2]
+ky: عط 1/232 | misal; sınırı
+ky: غي 79 | birlikte yapmak
+bs: Hepsini bırakan
+p: (وَإِنْ تَرَكَهَا) بِأَنْ لَمْ يَأْتِ بِوَاحِدٍ مِنْهَا، (فَقِيلَ: يُعَاقَبُ عَلَى أَدْنَاهَا) عِقَابًا إِنْ عُوقِبَ، لِأَنَّهُ لَوْ فَعَلَهُ فَقَطْ لَمْ يُعَاقَبْ.
+t: Onları {bırakırsa}, yani hiçbirini yapmazsa, cezalandırılırsa, {onların en aşağısından dolayı cezalandırılır denmiştir}. Çünkü yalnız onu yapsaydı cezalandırılmazdı.
+k: “Cezalandırıldığı takdirde” denmesi, cezanın Allah’ın dilemesine bağlı olmasındandır.[^1]
+kd: Kādî Ebü’t-Tayyib’in ibaresi, cezanın en aşağısının cezası kadar olduğunu söyler; bu, onun kendi cezasıdır demek değildir.[^2]
+ky: عط 1/233 | cezanın kaydı
+ky: تش 1/249 | bir incelik
+bs: Eşit olanlar ve sıra
+p: فَإِنْ تَسَاوَتْ فَثَوَابُ الْوَاجِبِ وَالْعِقَابُ عَلَى وَاحِدٍ مِنْهَا، فُعِلَتْ مَعًا أَوْ مُرَتَّبًا، وَقِيلَ: فِي الْمُرَتَّبِ الْوَاجِبُ ثَوَابًا أَوَّلُهَا، تَفَاوَتَتْ أَوْ تَسَاوَتْ، لِتَأَدِّي الْوَاجِبِ بِهِ قَبْلَ غَيْرِهِ، وَيُثَابُ ثَوَابَ الْمَنْدُوبِ عَلَى كُلٍّ مِنْ غَيْرِ مَا ذُكِرَ لِثَوَابِ الْوَاجِبِ.
+t: Eşit iseler, birlikte veya sırayla yapılsınlar, vâcibin sevabı ve ceza onlardan biri üzerinedir. Sırayla yapılanda, farklı veya eşit olsunlar, sevap bakımından vâcibin birincisi olduğu da söylenmiştir; çünkü vâcip başkasından önce onunla edâ edilmiştir. Vâcip sevabı için anılandan başka her birine mendup sevabı verilir.
+k: Bu ikinci görüş, ilk yapılanla borcun ödendiğine bakar; sonra yapılanlar fazladan bir hayırdır.[^1]
+ky: عط 1/233 | ikinci görüşün yeri
+bs: Tahkik
+p: وَهَذَا كُلُّهُ مَبْنِيٌّ عَلَى أَنَّ مَحَلَّ ثَوَابِ الْوَاجِبِ وَالْعِقَابِ أَحَدُهَا، مِنْ حَيْثُ خُصُوصُهُ الَّذِي يَقَعُ، نَظَرًا لِتَأَدِّي الْوَاجِبِ بِهِ. وَالتَّحْقِيقُ الْمَأْخُوذُ مِمَّا تَقَدَّمَ أَنَّهُ أَحَدُهَا، لَا مِنْ حَيْثُ ذَلِكَ الْخُصُوصُ، وَإِلَّا لَكَانَ مِنْ تِلْكَ الْحَيْثِيَّةِ وَاجِبًا، حَتَّى أَنَّ الْوَاجِبَ ثَوَابًا فِي الْمُرَتَّبِ أَوَّلُهَا مِنْ حَيْثُ إِنَّهُ أَحَدُهَا، لَا مِنْ حَيْثُ خُصُوصُهُ.
+t: Bütün bunlar, vâcibin edâsının kendisiyle vuku bulduğuna bakılarak, vâcip sevabının ve cezanın yerinin, hususiyeti bakımından onlardan biri olduğuna dayanır. Yukarıda geçenden alınan tahkik ise, onun bu hususiyet bakımından değil, onlardan biri olmasıdır; yoksa bu bakımdan vâcip olurdu. Hatta sırayla yapılanda sevap bakımından vâcip, hususiyetinden değil, onlardan biri olduğundan birincisidir.
+k: Köle âzat edene vâcip sevabı, “âzat ettiği için” değil, “üç şeyden birini yaptığı için” verilir; âzadın fazla sevabı ayrıca verilir.[^1]
+ky: عط 1/232 | vâcibin yeri
+bs: Vâcipten fazlası
+p: وَكَذَا يُقَالُ فِي كُلٍّ مِنَ الزَّائِدِ عَلَى مَا يَتَأَدَّى بِهِ الْوَاجِبُ أَنَّهُ يُثَابُ عَلَيْهِ ثَوَابَ الْمَنْدُوبِ مِنْ حَيْثُ إِنَّهُ أَحَدُهَا، لَا مِنْ حَيْثُ خُصُوصِهِ.
+t: Vâcibin kendisiyle edâ edildiğinden fazla olanların her biri hakkında da böyle denir: ona, hususiyeti bakımından değil, onlardan biri olması bakımından mendup sevabı verilir.
+kd: Attâr, burada “birden fazla olması bakımından” demenin daha uygun olacağını söyler; “onlardan biri” olmak vâcibin sıfatıdır.[^1]
+tb: Birkaç şeyden biri emredilince vâcip olan
+| Görüş | Sahibi | Dayanağı |
+| Belirsiz biri | Musannif, selefin ve fakihlerin çoğu | Emredilen, aralarında ortak olandır |
+| Hepsi, biriyle düşer | Mu‘tezile’den | Emir her birine taalluk eder |
+| Allah katında belirli biri | İki tarafın birbirine nisbet ettiği | Emreden, istediğini bilir |
+| Mükellefin seçtiği | Mu‘tezile’den | Seçilenle uhdeden çıkılır |
+ky: عط 1/234 | ibareye itiraz
+oz: Muhayyer vâcipte vâcip olan, belirli şeylerden belirsiz biridir.
+oz: Vücûb “onlardan biri” olmaya, tercih her birinin kendine taalluk eder.
+oz: Emredenin belirsizi bilmesi muhal değildir; onu nasıl istediyse öyle bilir.
+oz: Tahkike göre vâcip sevabı, yapılanın hususiyetine değil, onlardan biri olmasına verilir.
+al: Yemin kefâretinde on yoksulu doyuran kimse vâcibi yerine getirdi mi? | Getirdi; yaptığı, üç şeyden biridir.
+al: Bir kimse kefâret için hem yedirdi hem giydirdi hem köle âzat etti. Kaç vâcip işlemiştir? | Bir vâcip; “en üstünü vâciptir” denmiştir, öbürlerine mendup sevabı verilir.
+al: Kefâretin üçünü de bırakan kimse üç günah mı işledi? | Hayır; musannifin naklettiğine göre en aşağısından dolayı cezalandırılır.
+al: “Vâcip, seçtiğin şeydir” denirse iki kişi arasında ne olur? | Vâcipleri ayrı olur; halbuki mükelleflerin bunda eşit olduğu kesindir.
+s: Muhayyer vâcipte tercih neye taalluk eder? | Her bir hususî fiile | “Onlardan biri” olmaya | Terke | Vakte || Vücûb ise ortak olana taalluk eder.
+s: “Terâcim sözü” hangisidir? | Vâcibin Allah katında belirli olduğu | Hepsinin vâcip olduğu | Mükellefin seçtiğinin vâcip olduğu | Belirsiz birinin vâcip olduğu || İki fırka da onu öbürüne nisbet eder.
+s: Hepsini bırakan niçin en aşağısından dolayı cezalandırılır? | Yalnız onu yapsaydı kurtulacağı için | En kolay olduğu için | İlk emredildiği için | Mendup olduğu için || Onu yapmak vâcibi edâya yeterdi.
+s: Mu‘tezile belirsiz birin vücûbunu niçin kabul etmez? | Akıl iyilik ve kötülüğü belirli olanda idrak eder | Âyet bulunmadığı için | Emir haber kalıbında olduğu için | İcmâ bulunduğu için || Vücûbu fiilin kendi güzelliğine bağlarlar.
+
+## الْحَرَامُ الْمُخَيَّرُ وَفَرْضُ الْكِفَايَةِ | Muhayyer haram; farz-ı kifâye
+g: Birkaç şeyden belirsiz birinin haram kılınıp kılınamayacağı ele alınır. Sonra farz-ı kifâyenin tarifi ve farz-ı ayından üstün olup olmadığı açıklanır.
+bs: Sübkî’nin metni
+p: (وَيَجُوزُ تَحْرِيمُ وَاحِدٍ لَا بِعَيْنِهِ خِلَافًا لِلْمُعْتَزِلَةِ وَهِيَ كَالْمُخَيَّرِ وَقِيلَ لَمْ تَرِدْ بِهِ اللُّغَةُ مَسْأَلَةٌ: فَرْضُ الْكِفَايَةِ مُهِمٌّ يُقْصَدُ حُصُولُهُ مِنْ غَيْرِ نَظَرٍ بِالذَّاتِ إِلَى فَاعِلِهِ وَزَعَمَهُ الْأُسْتَاذُ وَإِمَامُ الْحَرَمَيْنِ، وَأَبُوهُ أَفْضَلَ مِنْ الْعَيْنِ)
+t: {Belirlemeden birini haram kılmak câizdir; Mu‘tezile’ye göre değildir. Bu da muhayyer gibidir. “Lugat bununla gelmemiştir” de denmiştir. Mesele: Farz-ı kifâye, doğrudan yapanına bakılmadan hâsıl olması kastedilen önemli iştir. Üstâd, İmâmü’l-Haremeyn ve babası onun farz-ı ayından üstün olduğunu söylemiştir.}
+bs: Belirlemeden birini haram kılmak
+p: (وَيَجُوزُ تَحْرِيمُ وَاحِدٍ لَا بِعَيْنِهِ) مِنْ أَشْيَاءَ مُعَيَّنَةٍ، وَهُوَ الْقَدْرُ الْمُشْتَرَكُ بَيْنَهَا فِي ضِمْنِ أَيِّ مُعَيَّنٍ مِنْهَا، فَعَلَى الْمُكَلَّفِ تَرْكُهُ فِي أَيِّ مُعَيَّنٍ مِنْهَا. وَلَهُ فِعْلُهُ فِي غَيْرِهِ، إِذْ لَا مَانِعَ مِنْ ذَلِكَ.
+t: Belirli birkaç şeyden {birini belirlemeden haram kılmak câizdir}. O, aralarında ortak olandır ve onlardan herhangi belirli birinin içindedir. Öyleyse mükellefe, onlardan herhangi belirli birinde onu terk etmek düşer; başkasında işlemek hakkıdır, çünkü buna mâni yoktur.
+k: “Zeyd ile veya Amr ile konuşma” sözü böyledir: biriyle konuşmak câizdir, ikisiyle konuşup ikisini birleştirmek yasaktır.[^1]
+kd: Takıyyüddîn es-Sübkî, iki kız kardeşi nikâhlamayı misal vermeyi kabul etmez; orada haram olan birleştirmenin kendisidir. O, iki câriyesinden birini belirlemeden âzat eden ile iki hanımından birini belirlemeden boşayanı misal verir; birinin haram olduğu bellidir, hangisi olduğu belli değildir.[^2]
+ky: تش 1/249 | misal
+ky: غي 79 | misallerin seçilmesi
+bs: Mu‘tezile’nin görüşü
+p: (خِلَافًا لِلْمُعْتَزِلَةِ) فِي مَنْعِهِمْ ذَلِكَ، كَمَنْعِهِمْ إِيجَابَ وَاحِدٍ لَا بِعَيْنِهِ، لِمَا تَقَدَّمَ عَنْهُمْ فِيهِمَا
+t: {Mu‘tezile’ye göre böyle değildir}; onlar bunu men eder, belirlemeden birini vâcip kılmayı men ettikleri gibi. Bunun sebebi ikisi hakkında onlardan geçendir.
+k: Nehiy onlara göre ancak çirkin olandan gelir. Birinden nehyedilmesi onun çirkinliğini gösterirse öbüründen nehyedilmesi de gösterir; öyleyse ikisinden de kaçınmak gerekir.[^1]
+ky: غي 79 | delilleri
+bs: Muhayyer vâcip gibidir
+p: (وَهِيَ كَالْمُخَيَّرِ) أَيْ وَالْمَسْأَلَةُ كَمَسْأَلَةِ الْوَاجِبِ الْمُخَيَّرِ فِيمَا تَقَدَّمَ، فِيهَا فَيُقَالُ عَلَى قِيَاسِهِ: النَّهْيُ عَنْ وَاحِدٍ مُبْهَمٍ مِنْ أَشْيَاءَ مُعَيَّنَةٍ نَحْوَ: لَا تَتَنَاوَلِ السَّمَكَ أَوِ اللَّبَنَ أَوِ الْبَيْضَ، يَحْرُمُ وَاحِدٌ مِنْهَا لَا بِعَيْنِهِ بِالْمَعْنَى السَّابِقِ.
+t: {Bu da muhayyer gibidir}, yani bu mesele, onda geçen şeylerde muhayyer vâcip meselesi gibidir. Ona kıyasla şöyle denir: “Balık veya süt veya yumurta yeme” gibi, belirli birkaç şeyden belirsiz birini nehyetmek, geçen mânâda, belirlemeden onlardan birini haram kılar.
+kd: Zerkeşî iki meselenin her yönden bir tutulmasını doğru bulmaz: Mu‘tezile vâcipte hepsinin yapılmasını istemez, haramda ise hepsinden kaçınmayı gerekli görür.[^1] [^2]
+kd: Karâfî vâcip ile haramı ayırır: ortak olanı vâcip kılmak fertlerini vâcip kılmaz, ortak olanı haram kılmak ise bütün fertlerini haram kılar.[^2] Ensârî buna benzer bir itirazı şöyle karşılar: ortak olan, ancak belirli birinin içinde bulunur; onu birinde işlemek, öbüründe ondan kaçınmaya aykırı değildir.[^3]
+ky: تش 1/249 | iki mesele arasındaki fark
+ky: تش 1/250 | bir tutmanın yanlışlığı; Karâfî’nin ayırması
+ky: نص 1/54 | cevap
+bs: “Hepsi haramdır” diyenler
+p: وَقِيلَ: يَحْرُمُ جَمِيعُهَا، فَيُعَاقَبُ بِفِعْلِهَا عِقَابَ فِعْلِ مُحَرَّمَاتٍ، وَيُثَابُ بِتَرْكِهَا امْتِثَالًا ثَوَابَ تَرْكِ مُحَرَّمَاتٍ، وَيَسْقُطُ تَرْكُهَا الْوَاجِبُ بِتَرْكِ وَاحِدٍ مِنْهَا.
+t: Hepsini haram kıldığı da söylenmiştir. Öyleyse onları işlemekle birkaç haramı işlemenin cezası, emre uyarak onları terk etmekle birkaç haramı terk etmenin sevabı verilir. Vâcip olan terkleri, onlardan birini terk etmekle düşer.
+k: Terkte “emre uyarak” kaydı vardır; nehyin uhdesinden çıkmak için işi bırakmak yeter, sevap için ise emre uymayı kastetmek gerekir.[^1]
+ky: عط 1/234 | uymak kaydı
+bs: Öbür iki görüş
+p: وَقِيلَ: الْمُحَرَّمُ فِي ذَلِكَ وَاحِدٌ مِنْهَا مُعَيَّنٌ عِنْدَ اللَّهِ تَعَالَى، وَيَسْقُطُ تَرْكُهُ الْوَاجِبُ بِتَرْكِهِ، أَوْ تَرْكِ غَيْرِهِ مِنْهَا، وَقِيلَ: الْمُحَرَّمُ فِي ذَلِكَ مَا يَخْتَارُهُ الْمُكَلَّفُ لِلتَّرْكِ مِنْهَا، بِأَنْ يَتْرُكَهُ دُونَ غَيْرِهِ. وَإِنْ اُخْتُلِفَ بِاخْتِلَافِ اخْتِيَارِ الْمُكَلَّفِينَ.
+t: Bunda haram kılınanın, onlardan Allah Teâlâ katında belirli biri olduğu, vâcip olan terkinin, onu veya onlardan başkasını terk etmekle düştüğü de söylenmiştir. Bunda haram kılınanın, onlardan, başkasını değil onu terk ederek mükellefin terk için seçtiği olduğu, mükelleflerin seçmesinin değişmesiyle değişse de böyle olduğu da söylenmiştir.
+k: Hanefîlerden İbn Emîru Hâc bu görüşleri aynı sırayla anar. İbnü’l-Hümâm’a göre de belirli şeylerden birini haram kılmak câizdir; mükellef biri dışında hepsini işleyebilir, birleştiremez.[^1]
+ky: تق 2/138 | Hanefî usûlünde
+bs: Sevap ve ceza
+p: وَعَلَى الْأَوَّلِ إِنْ تُرِكَتْ كُلُّهَا امْتِثَالًا، أَوْ فُعِلَتْ وَهِيَ مُتَسَاوِيَةٌ، أَوْ بَعْضُهَا أَخَفُّ عِقَابًا وَثَوَابًا. فَقِيلَ: ثَوَابُ الْوَاجِبِ وَالْعِقَابُ فِي الْمُتَسَاوِيَةِ عَلَى تَرْكِ وَفِعْلِ وَاحِدٍ مِنْهَا، وَفِي الْمُتَفَاوِتَةِ عَلَى تَرْكِ أَشَدِّهَا وَفِعْلِ أَخَفِّهَا، سَوَاءٌ أَفُعِلَتْ مَعًا أَوْ مُرَتَّبًا.
+t: Birinciye göre hepsi emre uyularak terk edilir yahut işlenirse, ve eşit iseler veya bir kısmının cezası ve sevabı daha hafifse, şöyle denmiştir: Vâcibin sevabı ve ceza, eşit olanlarda onlardan birinin terki ve işlenmesi üzerinedir; farklı olanlarda en ağırının terki ve en hafifinin işlenmesi üzerinedir. Birlikte veya sırayla işlensinler böyledir.
+k: “Birlikte veya sırayla” sözü yalnız işlemek hakkındadır; terkte sıra olmaz.[^1]
+ky: عط 1/235 | sıranın yeri
+bs: Sırayla işleyen
+p: وَقِيلَ: الْعِقَابُ فِي الْمُرَتَّبِ عَلَى فِعْلِ آخِرِهَا تَفَاوَتَتْ أَوْ تَسَاوَتْ لِارْتِكَابِ الْحَرَامِ بِهِ، وَيُثَابُ ثَوَابَ الْمَنْدُوبِ عَلَى تَرْكِ كُلٍّ مِنْ غَيْرِ مَا ذُكِرَ تَرْكُهُ لِثَوَابِ الْوَاجِبِ.
+t: Sırayla işlenende cezanın, farklı veya eşit olsunlar, onların sonuncusunun işlenmesi üzerine olduğu da söylenmiştir; çünkü haram onunla işlenmiştir. Terki vâcip sevabı için anılandan başka her birinin terkine mendup sevabı verilir.
+k: Haram kılınan belirsiz bir olduğu için, sonuncuya gelene kadar haram gerçekleşmez. Muhayyer vâcipten ayrıldığı yer budur; orada ilk işlenene bakılır.[^1]
+ky: عط 1/235 | vâcipten farkı
+bs: Tahkik
+p: وَالتَّحْقِيقُ أَنَّ ثَوَابَ الْوَاجِبِ وَالْعِقَابَ عَلَى تَرْكِ وَفِعْلِ أَحَدِهَا، مِنْ حَيْثُ إِنَّهُ أَحَدُهَا، حَتَّى أَنَّ الْعِقَابَ فِي الْمُرَتَّبِ عَلَى آخِرِهَا، مِنْ حَيْثُ إِنَّهُ أَحَدُهَا، وَيُثَابُ ثَوَابَ الْمَنْدُوبِ عَلَى تَرْكِ كُلٍّ، مِنْ غَيْرِ مَا يَتَأَدَّى بِتَرْكِهِ الْوَاجِبُ مِنْهَا، مِنْ حَيْثُ إِنَّهُ أَحَدُهَا.
+t: Tahkik şudur: vâcibin sevabı ve ceza, onlardan biri olması bakımından, onlardan birinin terki ve işlenmesi üzerinedir. Hatta sırayla işlenende ceza, onlardan biri olması bakımından sonuncusu üzerinedir. Terkiyle vâcibin edâ edildiğinden başka her birinin terkine de, onlardan biri olması bakımından mendup sevabı verilir.
+k: Bu, muhayyer vâcipte geçen tahkikin aynısıdır; “onlardan biri” demek, en ağırı veya sonuncusu olduğu için değil demektir.[^1]
+ky: عط 1/235 | kaydın mânâsı
+bs: “Lugat bununla gelmemiştir”
+p: (وَقِيلَ) زِيَادَةٌ عَلَى مَا فِي الْمُخَيَّرِ مِنْ طَرَفِ الْمُعْتَزِلَةِ: (لَمْ تَرِدْ بِهِ)، أَيْ بِتَحْرِيمِ مَا ذُكِرَ (اللُّغَةُ) حَيْثُ لَمْ تَرِدْ بِطَرِيقِهِ مِنَ النَّهْيِ عَنْ وَاحِدٍ مُبْهَمٍ مِنْ أَشْيَاءَ مُعَيَّنَةٍ، كَمَا وَرَدَتْ بِالْأَمْرِ بِوَاحِدٍ مُبْهَمٍ مِنْ أَشْيَاءَ مُعَيَّنَةٍ.
+t: Mu‘tezile tarafından, muhayyer vâciptekine fazladan olarak, {lugatin bununla}, yani anılanı haram kılmakla {gelmediği de söylenmiştir}. Çünkü lugat, belirli birkaç şeyden belirsiz birini emretmekle geldiği gibi, onun yolu olan, belirli birkaç şeyden belirsiz birini nehyetmekle gelmemiştir.
+k: Mu‘tezile’den bir kısmı muhayyer haramı akıl yönünden, bir kısmı lugat yönünden men eder. İmâmü’l-Haremeyn lugat yönünden men edilmesini boş bulur; ihtilaf bir lafızda değil, nehyin tercih hakkıyla gelmesinin tasavvur edilmesindedir.[^1]
+ky: تش 1/251 | İmâmü’l-Haremeyn’in cevabı
+bs: Âyetle cevap ve karşılığı
+p: وقَوْله تَعَالَى: ﴿وَلا تُطِعْ مِنْهُمْ آثِمًا أَوْ كَفُورًا﴾ نَهْيٌ عَنْ طَاعَتِهِمَا إِجْمَاعًا. قُلْنَا: الْإِجْمَاعُ لِمُسْتَنَدِهِ صَرَفَهُ عَنْ ظَاهِرِهِ.
+t: Allah Teâlâ’nın “Onlardan hiçbir günahkâra veya nanköre itaat etme” sözü ise icmâ ile ikisine de itaatten nehiydir. Deriz ki: Onu zâhirinden çeviren, dayandığı delilden dolayı icmâdır.
+k: Âyet, Mu‘tezile’nin sözüne karşı getirilecek bir misaldir; onlar “burada maksat ikisi birdendir” diye cevap verir. Karşı cevaba göre âyetin zâhiri yine birini nehyetmektir; ikisinin birden nehyedildiği ayrı bir delille bilinmiştir.[^1]
+or: 76:24 | ولا تطع منهم آثما او كفورا | “Veya” ile gelen bir nehiydir; muhayyer haramın lugatte bulunup bulunmadığı bu âyet üzerinden konuşulur.
+ky: نص 1/54 | sözün gelişi
+bs: Farz-ı kifâye
+p: (مَسْأَلَةٌ: فَرْضُ الْكِفَايَةِ) الْمُنْقَسِمِ إِلَيْهِ وَإِلَى فَرْضِ الْعَيْنِ مُطْلَقُ الْفَرْضِ الْمُتَقَدِّمُ حَدُّهُ (مُهِمٌّ يُقْصَدُ حُصُولُهُ مِنْ غَيْرِ نَظَرٍ بِالذَّاتِ إِلَى فَاعِلِهِ) أَيْ يُقْصَدُ حُصُولُهُ فِي الْجُمْلَةِ، فَلَا يُنْظَرُ إِلَى فَاعِلِهِ إِلَّا بِالتَّبَعِ لِلْفِعْلِ ضَرُورَةَ أَنَّهُ لَا يَحْصُلُ بِدُونِ فَاعِلٍ
+t: {Mesele:} Tarifi geçen mutlak farzın, kendisine ve farz-ı ayına bölündüğü {farz-ı kifâye, doğrudan yapanına bakılmadan hâsıl olması kastedilen önemli iştir}. Yani genel olarak hâsıl olması kastedilir; yapanına ancak fiile tâbi olarak bakılır, çünkü iş, yapan olmadan hâsıl olmaz.
+k: Tarif aslında Gazzâlî’nindir. O “dinî” demişti; musannif bunu, dünya işleri de girsin diye kaldırdı, “doğrudan” sözünü de ekledi. Yapan da sevap ve ceza bakımından gözetilir, fakat asıl kastedilen o değildir.[^1] [^2]
+ky: غي 80 | tarifin aslı
+ky: تش 1/252 | “doğrudan” kaydı
+bs: Neleri içine alır?
+p: فَيَتَنَاوَلُ مَا هُوَ دِينِيٌّ، كَصَلَاةِ الْجِنَازَةِ وَالْأَمْرِ بِالْمَعْرُوفِ، وَدُنْيَوِيٌّ كَالْحِرَفِ وَالصَّنَائِعِ.
+t: Böylece cenaze namazı ve iyiliği emretmek gibi dinî olanı, meslekler ve sanatlar gibi dünyevî olanı içine alır.
+k: Hanefîlerden İbn Emîru Hâc da aynı misalleri verir ve “ihtiyaç duyulan sanatlar” der.[^1]
+ky: تق 2/135 | Hanefî usûlünde
+bs: Farz-ı ayın dışarıda kalır
+p: وَخَرَجَ فَرْضُ الْعَيْنِ، فَإِنَّهُ مَنْظُورٌ بِالذَّاتِ إِلَى فَاعِلِهِ، حَيْثُ قُصِدَ حُصُولُهُ مِنْ كُلِّ عَيْنٍ، أَيْ وَاحِدٍ مِنَ الْمُكَلَّفِينَ. أَوْ مِنْ عَيْنٍ مَخْصُوصَةٍ كَالنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِيمَا فُرِضَ عَلَيْهِ، دُونَ أُمَّتِهِ.
+t: Farz-ı ayın çıktı; çünkü onda doğrudan yapanına bakılır. Zira onun, her bir şahıstan, yani mükelleflerin her birinden; yahut ümmetine değil yalnız kendisine farz kılınanlarda Peygamber (s.a.v.) gibi hususî bir şahıstan hâsıl olması kastedilmiştir.
+k: “Ayın” burada zât, şahıs demektir.[^1] Beş vakit namaz her mükelleften istenir; birinin kılması öbürünü kurtarmaz.
+ky: عط 1/237 | kelimenin mânâsı
+bs: “Kesin” kaydının konmaması
+p: وَلَمْ يُقَيِّدْ قَصْدَ الْحُصُولِ بِالْجَزْمِ، احْتِرَازًا عَنِ السُّنَّةِ، لِأَنَّ الْغَرَضَ تَمْيِيزُ فَرْضِ الْكِفَايَةِ عَنْ فَرْضِ الْعَيْنِ، وَذَلِكَ حَاصِلٌ بِمَا ذُكِرَ.
+t: Sünneti çıkarmak için hâsıl olmasının kastedilmesini “kesin olarak” diye kayıtlamadı. Çünkü maksat, farz-ı kifâyeyi farz-ı ayından ayırmaktır; bu da anılanla hâsıldır.
+kd: Hanefî usûlünde İbn Emîru Hâc tarife “kesin gerekli” kaydını koyar ve sünneti onunla çıkarır.[^1]
+ky: تق 2/135 | kesinlik kaydı
+bs: Farz-ı ayından üstün müdür?
+p: (وَزَعَمَهُ) أَيْ فَرْضَ الْكِفَايَةِ (الْأُسْتَاذُ) أَبُو إِسْحَاقَ الْإِسْفَرايِينِيّ، (وَإِمَامُ الْحَرَمَيْنِ، وَأَبُوهُ) الشَّيْخُ أَبُو مُحَمَّدٍ الْجُوَيْنِيُّ: (أَفْضَلَ مِنْ) فَرْضِ (الْعَيْنِ). لِأَنَّهُ يُصَانُ بِقِيَامِ الْبَعْضِ بِهِ الْكَافِي فِي الْخُرُوجِ عَنْ عُهْدَتِهِ جَمِيعُ الْمُكَلَّفِينَ عَنِ الْإِثْمِ، الْمُرَتَّبِ عَلَى تَرْكِهِمْ لَهُ.
+t: {Üstâd} Ebû İshâk el-İsferâyînî, {İmâmü’l-Haremeyn ve babası} Şeyh Ebû Muhammed el-Cüveynî {onun}, yani farz-ı kifâyenin, {farz-ı ayından üstün olduğunu söylemiştir}. Çünkü uhdesinden çıkmaya yeten bir kısmın onu yerine getirmesiyle bütün mükellefler, onu bırakmalarına bağlanan günahtan korunur.
+k: İmâmü’l-Haremeyn’in sözü şudur: farz-ı kifâyeyi yapan, bütün ümmeti günahtan korumaya çalışır; dinin mühim işlerinde Müslümanların hepsinin yerine geçenin üstünlüğünde şüphe yoktur.[^1]
+kd: Zerkeşî bir inceliğe dikkat çeker: bu imamlar “farz-ı kifâyeyi yerine getirmek üstündür” demiştir, “farz-ı kifâye üstündür” dememiştir. Irâkī ikisini bir sayar; maksat zaten yerine getirmenin sevabıdır.[^2] [^3]
+ky: غي 80 | İmâmü’l-Haremeyn’in sözü
+ky: تش 1/253 | ibare farkı
+ky: غي 81 | Irâkī’nin cevabı
+bs: Farz-ı ayının üstünlüğü
+p: وَفَرْضُ الْعَيْنِ إِنَّمَا يُصَانُ بِالْقِيَامِ بِهِ عَنِ الْإِثْمِ الْقَائِمُ بِهِ فَقَطْ، وَالْمُتَبَادَرُ إِلَى الْأَذْهَانِ وَإِنْ لَمْ يَتَعَرَّضُوا لَهُ فِيمَا عَلِمْت أَنَّ فَرْضَ الْعَيْنِ أَفْضَلُ، لِشِدَّةِ اعْتِنَاءِ الشَّارِعِ بِهِ، بِقَصْدِ حُصُولِهِ مِنْ كُلِّ مُكَلَّفٍ فِي الْأَغْلَبِ.
+t: Farz-ı ayını yerine getirmekle ise yalnız onu yerine getiren günahtan korunur. Zihinlere ilk gelen, bildiğim kadarıyla ona dokunmamış olsalar da, farz-ı ayının üstün olduğudur. Çünkü şâri‘, çoğu yerde her mükelleften hâsıl olmasını kastederek ona şiddetle önem vermiştir.
+k: Şâfiî ve ashabı bunu açıkça değil, dolaylı söylemiştir: farz olan tavafı cenaze namazı için kesmek mekruhtur, çünkü farz-ı kifâye için farz-ı ayını bırakmak uygun değildir.[^1]
+kd: Boğulmak üzere olanı kurtarmak için oruç bozulur; Ensârî bunun farz-ı kifâyenin üstünlüğünden değil, fırsatın kaçmasından korkulduğundan olduğunu söyler.[^2]
+kd: Kûrânî mutlak hüküm vermez; üstünlük işine göre değişir. Cuma ve sabah namazı, kötülüğüyle tanınan birinin cenaze namazından daha büyüktür.[^3]
+ky: عط 1/238 | dolaylı söz
+ky: نص 1/55 | boğulan misali
+ky: در 1/339 | Kûrânî’nin görüşü
+bs: “Söylemiştir” sözünün seçilmesi
+p: وَلِمُعَارَضَةِ هَذَا دَلِيلَ الْأَوَّلِ، أَشَارَ الْمُصَنِّفُ إِلَى النَّظَرِ فِيهِ بِقَوْلِهِ: زَعَمَهُ، وَإِنْ أَشَارَ كَمَا قَالَ إِلَى تَقْوِيَتِهِ بِعَزْوِهِ إِلَى قَائِلِيهِ الْأَئِمَّةِ الْمَذْكُورِينَ الْمُفِيدُ أَنَّ لِلْإِمَامِ سَلَفًا عَظِيمًا فِيهِ، فَإِنَّهُ الْمَشْهُورُ عَنْهُ فَقَطْ، كَمَا اقْتَصَرَ عَلَى عَزْوِهِ إِلَيْهِ النَّوَوِيُّ وَالْأَكْثَرُ
+t: Bu, birincinin delilini karşıladığı için musannif Arapçadaki “زَعَمَ” (söylemiştir) sözüyle ona itiraz bulunduğuna işaret etti. Bununla beraber, kendisinin dediği gibi, onu anılan imamlara, söyleyenlerine nisbet ederek kuvvetlendirmeye de işaret etti. Bu, İmâmü’l-Haremeyn’in bunda büyük bir selefi bulunduğunu bildirir; çünkü bu görüş yalnız ondan meşhurdur. Nevevî ve çoğunluk da onu yalnız ona nisbet etmiştir.
+k: Bu söz çoğu yerde, doğruluğu şüpheli bir iddiayı nakletmek için kullanılır. İtiraz delil yönündendir, kuvvetlendirme ise söyleyenlerin büyüklüğü yönündendir; ikisi birbirine aykırı değildir.[^1]
+tb: Farz-ı kifâye ve farz-ı ayın
+| | Farz-ı kifâye | Farz-ı ayın |
+| Kastedilen | İşin hâsıl olması | Her mükellefin yapması |
+| Misal | Cenaze namazı, sanatlar | Beş vakit namaz |
+| Üstün diyen | Üstâd, İmâmü’l-Haremeyn, babası | Mahallî’ye göre zihne ilk gelen |
+ky: عط 1/238 | iki işaretin uyuşması
+oz: Belirli şeylerden belirsiz birini haram kılmak câizdir; Mu‘tezile bunu aklen, bir kısmı lugaten men eder.
+oz: Muhayyer haramda sırayla işleyenin cezası, haramın gerçekleştiği sonuncuya bağlanmıştır.
+oz: Farz-ı kifâyede kastedilen işin hâsıl olmasıdır; yapanına fiile tâbi olarak bakılır.
+oz: Farz-ı kifâyenin farz-ı ayından üstün olduğu söylenmiştir; Mahallî tersini zihne daha yakın bulur.
+al: “Bu iki kaptan birinden içme” denilen kimse birinden içip öbürünü bıraktı. Haram işledi mi? | İşlemedi; haram olan, ikisini birleştirmektir.
+al: Aynı kimse sırayla ikisinden de içti. Ceza hangisine bağlanır? | Bir görüşe göre en hafifine, bir görüşe göre sonuncusuna bağlanır; tahkike göre onlardan biri olmasına bağlanır.
+al: Bir şehirde hiç ekmekçi yoksa bu ne hükme girer? | İhtiyaç duyulan sanatlar farz-ı kifâyedir; hâsıl olmaları istenir.
+al: Farz olan tavafı yaparken cenaze geldi. Tavafı kesmek hakkında ne söylenmiştir? | Mekruh olduğu söylenmiştir; farz-ı kifâye için farz-ı ayın bırakılmaz.
+s: Muhayyer haramda haram kılınan nedir? | Belirli şeylerden belirsiz biri | Hepsi | Allah katında belirli biri | Mükellefin seçtiği || Musannifin görüşü budur; öbürleri nakledilen görüşlerdir.
+s: Musannif Gazzâlî’nin tarifinden “dinî” sözünü niçin kaldırdı? | Sanatlar da girsin diye | Kısaltmak için | Cenaze namazı çıksın diye | Sünnet girsin diye || Meslekler de farz-ı kifâyedir.
+s: Farz-ı kifâyeyi üstün sayanların delili nedir? | Yapanın herkesi günahtan koruması | Daha kolay olması | Vaktinin geniş olması | Dünyaya yaraması || Farz-ı ayında yalnız yapan kurtulur.
+s: Mahallî niçin farz-ı ayını üstün görmeye meyleder? | Şâri‘ onu her mükelleften istediği için | Âyetle geldiği için | Daha zor olduğu için | İcmâ bulunduğu için || Şiddetle önem verilmiş olması buna işarettir.
+
+## عَلَى مَنْ يَجِبُ فَرْضُ الْكِفَايَةِ؟ | Farz-ı kifâye kimin üzerinedir?
+g: Farz-ı kifâyenin herkese mi, bir kısma mı vâcip olduğu ele alınır. Sonra başlamakla tamamlamanın gerekip gerekmediği ve sünnet-i kifâye açıklanır.
+bs: Sübkî’nin metni
+p: (وَهُوَ عَلَى الْبَعْضِ. وِفَاقًا لِلْإِمَامِ لَا الْكُلِّ خِلَافًا لِلشَّيْخِ الْإِمَامِ وَالْجُمْهُورِ وَالْمُخْتَارُ الْبَعْضُ مُبْهَمٌ وَقِيلَ مُعَيَّنٌ عِنْدَ اللَّهِ تَعَالَى وَقِيلَ مَنْ قَامَ بِهِ وَيَتَعَيَّنُ بِالشُّرُوعِ عَلَى الْأَصَحِّ وَسُنَّةُ الْكِفَايَةِ كَفَرْضِهَا)
+t: {O, İmam’a uyarak, bir kısım üzerinedir; hepsi üzerine değildir. Şeyh İmam ve cumhur buna muhaliftir. Muhtar olan, bir kısmın belirsiz olduğudur. “Allah Teâlâ katında belirlidir” de denmiştir, “onu yerine getirendir” de denmiştir. Esah görüşe göre başlamakla taayyün eder. Sünnet-i kifâye de farzı gibidir.}
+bs: Bir kısım üzerinedir
+p: (وَهُوَ) أَيْ فَرْضُ الْكِفَايَةِ (عَلَى الْبَعْضِ. وِفَاقًا لِلْإِمَامِ) الرَّازِيّ لِلِاكْتِفَاءِ بِحُصُولِهِ مِنَ الْبَعْضِ.
+t: {O}, yani farz-ı kifâye, {İmam} Râzî’ye {uyarak, bir kısım üzerinedir}; çünkü bir kısımdan hâsıl olmasıyla yetinilir.
+k: Delil şudur: hepsine vâcip olsaydı, bir kısmın yapmasıyla yetinilmezdi; bir kimsenin vâcibinin başkasının fiiliyle düşmesi uzak görülür.[^1]
+kd: Musannifin bunu Râzî’ye nisbet etmesine itiraz edilmiştir. Kûrânî, el-Mahsûl’ün sözünü nakledip onun bunun aksini açıkça söylediğini belirtir; Ensârî de el-Mahsûl’de herkese vâcip olduğunun bulunduğunu söyler. Irâkī ise kitabın bir yerinde bunun, başka yerinde cumhurun görüşünün bulunduğunu bildirir.[^2] [^3] [^4]
+ky: عط 1/238 | delilin açıklaması
+ky: در 1/336 | nisbete itiraz
+ky: نص 1/56 | aynı itiraz
+ky: غي 81 | iki yer
+bs: Hepsi üzerinedir
+p: (لَا) عَلَى (الْكُلِّ خِلَافًا لِلشَّيْخِ الْإِمَامِ) وَالِدِ الْمُصَنِّفِ، (وَالْجُمْهُورِ) فِي قَوْلِهِمْ: إِنَّهُ عَلَى الْكُلِّ، لِإِثْمِهِمْ بِتَرْكِهِ، وَيَسْقُطُ بِفِعْلِ الْبَعْضِ.
+t: {Hepsi} üzerine {değildir}. Musannifin babası {Şeyh İmam ve cumhur buna muhaliftir}; onu bırakmakla hepsi günahkâr olduğu için, “hepsi üzerinedir, bir kısmın yapmasıyla düşer” dediler.
+k: Bir kimseye vâcip olmayan şeyden dolayı onu günahkâr saymak anlaşılmaz; cumhurun delili budur.[^1] Şâfiî el-Ümm’ün birkaç yerinde bunu açıkça söylemiştir.[^2]
+kd: Başkasının fiiliyle düşmek uzak değildir; bir kimsenin borcu, onun izni olmadan başkasının ödemesiyle de düşer.[^3]
+kd: Hanefîlerden İbnü’l-Hümâm’ın muhtar gördüğü de cumhurun sözüdür. Belirsiz bir şeyle mükellef olmak anlaşılır, belirsiz bir kimseyi günahkâr saymak anlaşılmaz; muhayyer vâciple farkı budur.[^4] [^5]
+ky: در 1/337 | cumhurun delili
+ky: نص 1/56 | Şâfiî’nin nassı
+ky: در 1/338 | düşmenin benzeri
+ky: تق 2/135 | Hanefî usûlünde
+ky: تق 2/136 | farkın sebebi
+bs: Birinci görüşün cevabı
+p: وَأُجِيبَ: بِأَنَّ إِثْمَهُمْ بِالتَّرْكِ لِتَفْوِيتِهِمْ مَا قُصِدَ حُصُولُهُ مِنْ جِهَتِهِمْ فِي الْجُمْلَةِ، لَا لِلْوُجُوبِ عَلَيْهِمْ.
+t: Şöyle cevap verildi: Terk etmekle günahkâr olmaları, üzerlerine vâcip olduğundan değil, genel olarak onların tarafından hâsıl olması kastedilen şeyi kaçırdıklarındandır.
+kd: Ensârî bu cevabı uzak bulur: bir topluluk, başkasının bıraktığı şeyden dolayı nasıl günahkâr sayılsın?[^1]
+ky: نص 1/56 | cevaba itiraz
+bs: Musannifin delili
+p: قَالَ الْمُصَنِّفُ وَيَدُلُّ لِمَا اخْتَرْنَاهُ قَوْله تَعَالَى: ﴿وَلْتَكُنْ مِنْكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنْكَرِ﴾. وَذَكَرَ وَالِدُهُ مَعَ الْجُمْهُورِ مُقَدَّمًا عَلَيْهِمْ، قَالَ: تَقْوِيَةً لَهُمْ، فَإِنَّهُ أَهْلٌ لِذَلِكَ.
+t: Musannif dedi ki: Seçtiğimize Allah Teâlâ’nın şu sözü delâlet eder: “Sizden hayra çağıran, iyiliği emreden ve kötülükten men eden bir topluluk bulunsun.” Babasını cumhurla beraber ve onlardan önce andı; “onları kuvvetlendirmek için” dedi, çünkü babası buna ehildir.
+k: “Sizden” sözü bir kısmı anlatır; musannif bunu, istenenin bir topluluğun yapması olduğuna delil sayar.[^1]
+kd: Cumhur cevap verir: böyle âyetler, bir topluluğun yapmasıyla vücûbun hepsinden düştüğü mânâsına alınır.[^2] Karâfî, aynı âyetten vücûbun topluluklar arasında ortak olana taalluk ettiğini çıkarır.[^3]
+or: 3:104 | ولتكن منكم امة يدعون الي الخير ويامرون بالمعروف وينهون عن المنكر | Farz-ı kifâyenin bir kısım üzerine olduğuna musannifin getirdiği delildir.
+or: 9:122 | فلولا نفر من كل فرقة منهم طائفة | Aynı görüş için getirilen ikinci âyettir; ilim öğrenmeye her fırkadan bir topluluğun çıkması istenir.
+ky: عط 1/239 | delâlet yönü
+ky: در 1/338 | cumhurun cevabı
+ky: غي 82 | Karâfî’nin çıkarması
+bs: Hangi kısım?
+p: (وَالْمُخْتَارُ) عَلَى الْأَوَّلِ: (الْبَعْضُ مُبْهَمٌ)، إِذْ لَا دَلِيلَ عَلَى أَنَّهُ مُعَيَّنٌ، فَمَنْ قَامَ بِهِ سَقَطَ الْفَرْضُ بِفِعْلِهِ.
+t: Birinciye göre {muhtar olan, bir kısmın belirsiz olduğudur}; çünkü belirli olduğuna delil yoktur. Öyleyse onu kim yerine getirirse farz, onun fiiliyle düşer.
+k: “Farzın düşmesi”, bırakmaktan gelen günahın kalkmasıdır. Bir topluluktan sonra ikinci bir topluluk cenaze namazını kılsa, onunki de farz olur; farza niyet eder ve sevabını alır.[^1]
+ky: عط 1/240 | düşmenin mânâsı
+bs: Allah katında belirlidir
+p: (وَقِيلَ): الْبَعْضُ (مُعَيَّنٌ عِنْدَ اللَّهِ تَعَالَى)، يَسْقُطُ الْفَرْضُ بِفِعْلِهِ وَبِفِعْلِ غَيْرِهِ، كَمَا يَسْقُطُ الدَّيْنُ عَنِ الشَّخْصِ بِأَدَاءِ غَيْرِهِ عَنْهُ.
+t: Bir kısmın {Allah Teâlâ katında belirli olduğu}, farzın hem onun hem de başkasının fiiliyle düştüğü {de söylenmiştir}; bir şahsın borcunun, başkasının onun yerine ödemesiyle düşmesi gibi.
+kd: “Başkası” mükellef olandır; bir topluluğa verilen selâmı içlerinden bir çocuğun alması yetmez. Bir iş çocuğun yapmasıyla bütünüyle hâsıl oluyorsa düşer; ölüyü taşıması ve gömmesi böyledir.[^1]
+ky: عط 1/240 | çocuğun fiili
+bs: Yerine getirendir
+p: (وَقِيلَ): الْبَعْضُ (مَنْ قَامَ بِهِ)، لِسُقُوطِهِ بِفِعْلِهِ.
+t: Bir kısmın, {onu yerine getiren olduğu da söylenmiştir}; çünkü onun fiiliyle düşer.
+kd: Bu üç söz, muhayyer vâcipteki ihtilafın benzeridir.[^1] Kûrânî’ye göre sonuncusu musannifin seçtiğine döner; ikisinde de bir kısım belirlenmiş değildir.[^2]
+ky: غي 82 | benzerlik
+ky: در 1/340 | iki sözün birleşmesi
+bs: Zanna bağlıdır
+p: ثُمَّ مَدَارُهُ عَلَى الظَّنِّ، فَعَلَى قَوْلِ الْبَعْضِ مَنْ ظَنَّ أَنَّ غَيْرَهُ لَمْ يَفْعَلْهُ وَجَبَ عَلَيْهِ. وَمَنْ لَا، فَلَا، وَعَلَى قَوْلِ الْكُلِّ مَنْ ظَنَّ أَنَّ غَيْرَهُ فَعَلَهُ سَقَطَ عَنْهُ، وَمَنْ لَا، فَلَا.
+t: Sonra bu, zanna bağlıdır. Bir kısım üzerinedir sözüne göre, başkasının onu yapmadığını zanneden kimseye vâcip olur, zannetmeyene olmaz. Hepsi üzerinedir sözüne göre, başkasının onu yaptığını zannedenden düşer, zannetmeyenden düşmez.
+k: İki söz, hiçbir zannı bulunmayan kimsede ayrılır: bir kısım üzerinedir diyene göre ona vâcip olmaz, hepsi üzerinedir diyene göre ondan düşmez.[^1]
+kd: Birinci söze göre herkes “başkası yapar” diye bırakırsa kimse günahkâr olmaz. İbn Emîru Hâc bunu, vücûbun mânâsını bozmakla itiraz konusu eder; sonra, vücûbun yalnız zannedene ait olduğu söylenirse bozulmayacağını belirtir.[^2]
+ky: نص 1/57 | ihtilafın neticesi
+ky: تق 2/136 | itiraz ve cevabı
+bs: Başlamakla taayyün eder
+p: (وَيَتَعَيَّنُ) فَرْضُ الْكِفَايَةِ (بِالشُّرُوعِ) فِيهِ، أَيْ يَصِيرُ بِذَلِكَ فَرْضَ عَيْنٍ، يَعْنِي مِثْلَهُ فِي وُجُوبِ الْإِتْمَامِ (عَلَى الْأَصَحِّ)، بِجَامِعِ الْفَرْضِيَّةِ. وَقِيلَ: لَا يَجِبُ إِتْمَامُهُ، وَالْفَرْقُ أَنَّ الْقَصْدَ بِهِ حُصُولُهُ فِي الْجُمْلَةِ، فَلَا يَتَعَيَّنُ حُصُولُهُ مِمَّنْ شَرَعَ فِيهِ.
+t: Farz-ı kifâye, {esah görüşe göre}, ona {başlamakla taayyün eder}; yani bununla farz-ı ayın olur. Demek istediği, farz olmak ikisinde ortak olduğu için, tamamlamanın vâcip olmasında onun gibi olmasıdır. Tamamlanmasının vâcip olmadığı da söylenmiştir. Farkı şudur: onunla kastedilen genel olarak hâsıl olmasıdır; öyleyse ona başlayandan hâsıl olması taayyün etmez.
+k: Bu bir fıkıh meselesidir, usûlcüler ona dokunmamıştır. Râfiî ve Nevevî bu kaidede bir tercih söylemez; fürû meselelerinde tercih değiştiği için mutlak hüküm verilmeyen kaidelerdendir.[^1] [^2]
+ky: غي 82 | meselenin yeri
+ky: تش 1/256 | tercih verilmemesi
+bs: Cenaze namazı ve savaş safı
+p: فَيَجِبُ إِتْمَامُ صَلَاةِ الْجِنَازَةِ عَلَى الْأَصَحِّ، كَمَا يَجِبُ الِاسْتِمْرَارُ فِي صَفِّ الْقِتَالِ جَزْمًا، لِمَا فِي الِانْصِرَافِ عَنْهُ مِنْ كَسْرِ قُلُوبِ الْجُنْدِ.
+t: Öyleyse esah görüşe göre cenaze namazını tamamlamak vâciptir. Nitekim savaş safında kalmak kesin olarak vâciptir; çünkü oradan ayrılmakta askerin kalbini kırmak vardır.
+k: “Kesin olarak” sözü, cihadda ihtilaf bulunmadığını gösterir.[^1] Yasak olan, kaçmak için ayrılmaktır; özür için veya dönmek niyetiyle başka bir topluluğa katılmak için ayrılmak haram değildir.[^1]
+ky: عط 1/241 | ihtilafsız yer; ayrılmanın sınırı
+bs: İlim öğrenmek
+p: وَإِنَّمَا لَمْ يَجِبِ الِاسْتِمْرَارُ فِي تَعَلُّمِ الْعِلْمِ لِمَنْ آنَسَ الرُّشْدَ فِيهِ مِنْ نَفْسِهِ عَلَى الْأَصَحِّ، لِأَنَّ كُلَّ مَسْأَلَةٍ مَطْلُوبَةٌ بِرَأْسِهَا مُنْقَطِعَةٌ عَنْ غَيْرِهَا، بِخِلَافِ صَلَاةِ الْجِنَازَةِ.
+t: Kendisinde ilme istidat gören kimseye, esah görüşe göre, ilim öğrenmeyi sürdürmek vâcip olmaz. Çünkü istenen her mesele, cenaze namazının aksine, kendi başına ve başkasından ayrıdır.
+k: Cenaze namazı tek bir iştir; yarıda bırakılırsa yapılmamış olur. İlimde öğrenilen her mesele kendi başına bir netice verir; bırakan, öğrendiğini iptal etmiş olmaz. Ensârî, bu gerekçeye göre başlanan tek bir meselenin tamamlanması gerektiğini söyler.[^1]
+ky: نص 1/57 | tek bir mesele
+bs: İki ibarenin karşılaştırılması
+p: وَمَا ذَكَرَهُ تَبَعًا لِابْنِ الرِّفْعَةِ فِي مَطْلَبِهِ فِي بَابِ الْوَدِيعَةِ مِنْ أَنَّهُ يَتَعَيَّنُ بِالشُّرُوعِ عَلَى الْأَصَحِّ، بِالنَّظَرِ إِلَى الْأُصُولِ أَقْعَدُ، مِمَّا ذَكَرَهُ الْبَارِزِيُّ فِي التَّمْيِيزِ تَبَعًا لِلْغَزَالِيِّ مِنْ أَنَّهُ لَا يَتَعَيَّنُ بِالشُّرُوعِ عَلَى الْأَصَحِّ إِلَّا الْجِهَادَ وَصَلَاةَ الْجِنَازَةِ، وَإِنْ كَانَ بِالنَّظَرِ إِلَى الْفُرُوعِ أَضْبَطَ.
+t: Vedîa bâbında el-Matlab’ında İbnü’r-Rif‘a’ya uyarak söylediği “esah görüşe göre başlamakla taayyün eder” sözü, asla bakılınca, el-Bârizî’nin Gazzâlî’ye uyarak et-Temyîz’de söylediği “esah görüşe göre başlamakla taayyün etmez, cihad ve cenaze namazı müstesna” sözünden daha yerindedir; fürûa bakılınca öbürü daha sağlam olsa da.
+k: Birinci söz kaideyi farz olmaya bağlar; istisnaları ilim gibi ayrı işlerdir. İkincisi, fıkıh kitaplarında tamamlanması gerekli görülen iki işi sayar.[^1]
+ky: غي 82 | el-Bârizî’nin sözü
+bs: Sünnet-i kifâye
+p: (وَسُنَّةُ الْكِفَايَةِ) الْمُنْقَسِمُ إِلَيْهَا وَإِلَى سُنَّةِ الْعَيْنِ، مُطْلَقُ السُّنَّةِ الْمُتَقَدِّمِ حَدُّهُ (كَفَرْضِهَا) فِيمَا تَقَدَّمَ وَهُوَ أُمُورٌ.
+t: Tarifi geçen mutlak sünnetin, kendisine ve sünnet-i ayına bölündüğü {sünnet-i kifâye}, yukarıda geçende {farzı gibidir}. Bunlar birkaç şeydir.
+kd: Zerkeşî bundan üç şey çıkarır, Irâkī da onu izler; Mahallî dördüncü olarak başlamakla taayyün etmeyi ekler.[^1]
+ky: تش 1/257 | çıkarılanlar
+bs: Birincisi: tarif
+p: أَحَدُهَا: أَنَّهَا مِنْ حَيْثُ التَّمْيِيزُ عَنْ سُنَّةِ الْعَيْنِ مُهِمٌّ يُقْصَدُ حُصُولُهُ، مِنْ غَيْرِ نَظَرٍ بِالذَّاتِ إِلَى فَاعِلِهِ، كَابْتِدَاءِ السَّلَامِ، وَتَشْمِيتِ الْعَاطِسِ، وَالتَّسْمِيَةِ لِلْأَكْلِ، مِنْ جِهَةِ جَمَاعَةٍ فِي الثَّلَاثِ مَثَلًا.
+t: Birincisi: O, sünnet-i ayından ayrılması bakımından, doğrudan yapanına bakılmadan hâsıl olması kastedilen önemli iştir. Meselâ üçünde de bir topluluk tarafından olmak üzere, selâma başlamak, aksırana dua etmek ve yemekte besmele çekmek gibi.
+k: Bir topluluktan birinin selâm vermesi veya aksırana “Allah rahmet etsin” demesi, sünneti yerine getirir. Zerkeşî, bir ev halkından birinin kurban kesmesini de sayar.[^1]
+ky: تش 1/257 | kurban misali
+bs: İkincisi: üstünlük
+p: ثَانِيهَا: أَنَّهَا أَفْضَلُ مِنْ سُنَّةِ الْعَيْنِ عِنْدَ الْأُسْتَاذِ وَمَنْ ذُكِرَ مَعَهُ، لِسُقُوطِ الطَّلَبِ بِقِيَامِ الْبَعْضِ بِهَا عَنِ الْكُلِّ الْمَطْلُوبِينَ بِهَا.
+t: İkincisi: O, Üstâd’a ve onunla anılanlara göre sünnet-i ayından üstündür. Çünkü bir kısmın onu yerine getirmesiyle istek, kendisinden istenenlerin hepsinden düşer.
+kd: Irâkī buna itiraz eder: farzda üstünlüğün sebebi ümmetten günahı düşürmekti; sünnette ise bırakmakta günah yoktur.[^1] Attâr da sünnet-i ayını üstün saymayı daha uygun bulur.[^2]
+ky: غي 83 | Irâkī’nin itirazı
+ky: عط 1/242 | Attâr’ın sözü
+bs: Üçüncüsü: kimden istenir?
+p: ثَالِثُهَا: أَنَّهَا مَطْلُوبَةٌ مِنَ الْكُلِّ عِنْدَ الْجُمْهُورِ، وَقِيلَ: مِنْ بَعْضٍ مُبْهَمٍ، وَهُوَ الْمُخْتَارُ، وَقِيلَ: مُعَيَّنٌ عِنْدَ اللَّهِ تَعَالَى، يَسْقُطُ الطَّلَبُ بِفِعْلِهِ وَبِفِعْلِ غَيْرِهِ، وَقِيلَ: مِنْ بَعْضٍ قَامَ بِهَا.
+t: Üçüncüsü: O, cumhura göre hepsinden istenir. Belirsiz bir kısımdan istendiği de söylenmiştir; muhtar budur. Allah Teâlâ katında belirli bir kısımdan istendiği, isteğin hem onun hem başkasının fiiliyle düştüğü de söylenmiştir. Onu yerine getiren bir kısımdan istendiği de söylenmiştir.
+k: Zerkeşî, bu ihtilafı sünnette ayrıca konuşan kimse görmediğini söyler; buradaki, farzdaki ihtilafın sünnete taşınmasıdır.[^1]
+ky: تش 1/257 | sünnette ihtilaf
+bs: Dördüncüsü: başlamak
+p: رَابِعُهَا: أَنَّهَا تَتَعَيَّنُ بِالشُّرُوعِ فِيهَا، أَيْ تَصِيرُ بِهِ سُنَّةَ عَيْنٍ يَعْنِي مِثْلَهَا فِي تَأَكُّدِ طَلَبِ الْإِتْمَامِ عَلَى الْأَصَحِّ.
+t: Dördüncüsü: O, esah görüşe göre, ona başlamakla taayyün eder; yani bununla sünnet-i ayın olur. Demek istediği, tamamlama isteğinin kuvvetlenmesinde onun gibi olmasıdır.
+k: Burada tamamlamak vâcip olmaz; yalnız istek kuvvetlenir.[^1]
+tb: Farz-ı kifâye kimin üzerinedir?
+| Görüş | Sahibi | Delili |
+| Hepsi üzerine, bir kısımla düşer | Cumhur, Takıyyüddîn es-Sübkî, İbnü’l-Hümâm | Bırakılınca hepsi günahkâr olur |
+| Belirsiz bir kısım üzerine | Musannif | Bir kısmın yapması yeter; Âl-i İmrân 3/104 |
+| Allah katında belirli bir kısım | “Denmiştir” | Borcun başkasınca ödenmesi gibi |
+| Onu yerine getiren | “Denmiştir” | Onun fiiliyle düşer |
+ky: عط 1/242 | farzdan farkı
+oz: Musannif farz-ı kifâyeyi belirsiz bir kısım, babası ve cumhur hepsi üzerine vâcip sayar.
+oz: Vücûb da düşmek de zanna bağlıdır; iki görüş, zannı bulunmayan kimsede ayrılır.
+oz: Esah görüşe göre farz-ı kifâyeye başlayanın onu tamamlaması gerekir; ilim öğrenmek bundan ayrılır.
+oz: Sünnet-i kifâye tarif, üstünlük, muhatap ve başlamak bakımından farzı gibidir.
+al: Bir köyde cenaze var; herkes başkasının kıldığını zannediyor. Cumhura göre günahkâr olurlar mı? | Olmazlar; başkasının yaptığını zannedenden vücûb düşer.
+al: Bir yolcu bir cenazeye rastladı, namazının kılınıp kılınmadığı hakkında hiçbir zannı yok. İki görüş ne der? | Cumhura göre ondan düşmez; bir kısım üzerinedir diyene göre ona vâcip olmaz.
+al: Cenaze namazına başlayan biri, kılanlar yeterli diye bırakabilir mi? | Esah görüşe göre bırakamaz; başlamakla tamamlaması gerekir.
+al: Üç kişiden biri “selâmün aleyküm” dedi. Öbürlerinden selâma başlama isteği düştü mü? | Düştü; selâma başlamak topluluk için sünnet-i kifâyedir.
+s: Musannifin babası farz-ı kifâyeyi kimin üzerine sayar? | Hepsi üzerine | Belirsiz bir kısım üzerine | Yalnız âlimler üzerine | Onu yerine getiren üzerine || Bunda cumhurla beraberdir.
+s: Savaş safından kaçmak için ayrılmak niçin yasaktır? | Askerin kalbini kırdığı için | Sünnet olduğu için | Niyeti bozduğu için | İlmi bıraktığı için || Safta kalmak kesin olarak vâciptir.
+s: İlim öğrenmeyi sürdürmek niçin vâcip görülmemiştir? | Her mesele kendi başına olduğu için | Mendup olduğu için | Vakti geniş olduğu için | Zor olduğu için || Cenaze namazı ise tek bir iştir.
+s: Hangisi sünnet-i kifâyedir? | Topluluktan birinin aksırana dua etmesi | Sabahın sünneti | Kuşluk namazı | Abdestin sünnetleri || Öbürleri her şahıstan istenir.
