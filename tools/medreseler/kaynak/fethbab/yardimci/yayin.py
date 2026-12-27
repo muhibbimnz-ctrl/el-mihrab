@@ -24,7 +24,7 @@ def veri(s):
     s,k=re.subn(r"fethbab:\['Tahâret'[^\]]*\]","fethbab:["+','.join(f"'{x[0]}'" for x in PC)+"]",s,count=1);assert k
     s,k=re.subn(r"(fethbab:\['Fethu[^\n]*?tam tercüme ve izahla\. )[^']*'",lambda m:m[1]+AC+"'",s,count=1);assert k;return s
 yaz('medreseler-veri.js',veri)
-yaz('medrese.js',lambda s:re.sub(r"cSerh\('fethbab', 'Fethu bâbi’l-inâye[^']*', ('[^']*'), \d+\)",lambda m:f"cSerh('fethbab', 'Fethu bâbi’l-inâye{'' if N==len(PC) and 'tamam' in AC else ' ('+str(L[-1]['c'])+'. cilt)'}', {m[1]}, {n})",s))
+yaz('medrese.js',lambda s:re.sub(r"cSerh\('fethbab', 'Fethu bâbi’l-inâye[^']*', ('[^']*'), \d+\)",lambda m:f"cSerh('fethbab', 'Fethu bâbi’l-inâye{'' if N==len(PC) and 'Kitap tamam' in AC else ' ('+str(L[-1]['c'])+'. cilt)'}', {m[1]}, {n})",s))
 v=int(re.search(r"medreseler-veri\.js\?v=(\d+)",open(f'{W}/sw.js',encoding='utf8').read())[1])
 for f in('medreseler.html','sw.js'):yaz(f,lambda s:s.replace(f'medreseler-veri.js?v={v}',f'medreseler-veri.js?v={v+1}'))
 sv=[]
