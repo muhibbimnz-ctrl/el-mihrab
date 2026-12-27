@@ -24,7 +24,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 Okuma: Muğnî tamamı `minhactalib-oku.py`; Tuhfe ve Nihâye'nin farkları `minhactalib-nihfark.py 'nih a b' 'thf a b' 'mug a b'` (ilk kaynağın ötekilerde bulunmayan yerleri).
 
 <!--DURUM-->
-- Yazılan son ünite: 593 (Borcu ve ailesi olanın sadakası). Sıradaki: 2. cilt: kısa üniteleri genişletme, sonra iki okuma
+- Yazılan son ünite: 593 (Borcu ve ailesi olanın sadakası). Sıradaki: 2. cildin kısa ünitelerinin genişletilmesi: sıradaki 334
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 <!--/DURUM-->
