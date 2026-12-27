@@ -10,7 +10,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **Ders halkası** (`#halka`, `functions/api/halka.js`, D1 `VAKIT_DB`: `halka`, `halka_uye`, `halka_engel`; tablolar ilk istekte kurulur): Google girişi gerekir. 8 harfli kodla girilir, en çok 30 kişi, kişi başı 10 halka. Üyeler yalnız takma adı ve okunan ünite sayısını görür; sayıyı telefon bildirir, puana girmez. Hesap silinince halkalardan da çıkılır (`hesap.js?v=13`), `gizlilik.html` güncellendi. `hesap.js` bu sayfada yalnız halka açılınca yüklenir.
 - **Hocaya sor** (`#sor`, `D.hs`): ünitede ve kitap sayfasında "Hocaya soracağım"; hepsi tek mesajla paylaşılır, cevap altına yazılır. Sunucuya gitmez.
 - **Tamamlama belgesi** (`#belge`, `#belge-<ilim>-<bölüm>`): `SILSILE` ana sırasında metni/baskısı olan bütün kitaplar bitince resim olarak iner; en az 3 kitaplık bölümde çıkar. Üstünde icâzet olmadığı yazar.
-- **Tarihçe ve harita** (`#hk-<medrese>`, `#harita`): `data/medreseler/tarih.json` (kaynaklarıyla). Değişince `medreseler.js` içindeki `tarih.json?v=` artırılır.
+- **Tarihçe ve harita** (`#hk-<medrese>`, `#harita`): `data/medreseler/tarih.json` (kaynaklarıyla). **Kaynak sayfaları tam okunamadı, bilgiler arama sonucu özetlerinden alındı; kontrol edilmeli** (zayıf olanlar: mahzara, malezya, terim, pesantren). Değişince `medreseler.js` içindeki `tarih.json?v=` artırılır.
 - Hanbelî fıkhına yeni kitap: `K`'ye yaz, `SILSILE.fikih` içindeki `n` satırına sırasıyla ekle.
 - Test: `node tools/guvenlik/api-test.mjs`, `KOK=dist node tools/guvenlik/medrese-halka.mjs`. `medreseler.js?v=61`.
 
