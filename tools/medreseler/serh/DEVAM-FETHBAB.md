@@ -51,52 +51,52 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-031 | Affedilen miktar, öteki temizlenmeler | 1/162–165 | evet | yapıldı (26.12) | yapıldı (26.12) |
 | 1-032 | İstincâ | 1/165–170 | evet | yapıldı (26.12) | yapıldı (26.12) |
 | 1-033 | Kıble ve helâ âdâbı | 1/170–174 | evet | yapıldı (26.12) | yapıldı (26.12) |
-| 1-034 | Namaz vakitleri: sabah ve öğle | 1/175–179 | evet | yapılmadı | yapılmadı |
-| 1-035 | İkindi, akşam, yatsı, vitir; cem | 1/179–184 | evet | yapılmadı | yapılmadı |
-| 1-036 | Müstehap vakitler | 1/184–188 | evet | yapılmadı | yapılmadı |
-| 1-037 | Üç vakit; hutbe sırasında namaz | 1/188–192 | evet | yapılmadı | yapılmadı |
-| 1-038 | Nâfilenin mekruh olduğu vakitler; vaktin sonunda ehil olan | 1/192–197 | evet | yapılmadı | yapılmadı |
-| 1-039 | Ezan: meşruiyeti, hükmü, vakti | 1/198–202 | evet | yapılmadı | yapılmadı |
-| 1-040 | Ezan ve kāmetin okunuşu | 1/202–206 | evet | yapılmadı | yapılmadı |
-| 1-041 | İcabet, tesvîb, geçmiş namaz, mekruhlar | 1/206–211 | evet | yapılmadı | yapılmadı |
-| 1-042 | Namazın şartları | 1/212–215 | evet | yapılmadı | yapılmadı |
-| 1-043 | Avretin sınırları | 1/215–219 | evet | yapılmadı | yapılmadı |
-| 1-044 | Kıble, elbise bulamayan, niyet | 1/220–224 | evet | yapılmadı | yapılmadı |
-| 1-045 | Namazın kılınışı: tahrîme, kıyam ve kıraat farzı | 1/225–227 | evet | yapılmadı | yapılmadı |
-| 1-046 | Rükû, secde, son oturuş ve namazdan çıkış | 1/227–231 | evet | yapılmadı | yapılmadı |
-| 1-047 | Namazın vâcipleri: Fâtiha, sûre, tertip, ilk oturuş, teşehhüt, selâm | 1/231–234 | evet | yapılmadı | yapılmadı |
-| 1-048 | Vâcipler: rükünleri tam yapmak, açıktan ve gizli okumak | 1/234–237 | evet | yapılmadı | yapılmadı |
-| 1-049 | Sünnetler: iftitah tekbiri ve elleri kaldırmak | 1/237–241 | evet | yapılmadı | yapılmadı |
-| 1-050 | Arapçadan başka dille kıraat, okuma hataları ve elleri bağlamak | 1/241–243 | evet | yapılmadı | yapılmadı |
-| 1-051 | Sübhâneke, istiâze ve besmelenin yeri | 1/244–246 | evet | yapılmadı | yapılmadı |
-| 1-052 | Besmele: Kur’an’dan oluşu ve gizli okunması | 1/246–250 | evet | yapılmadı | yapılmadı |
-| 1-053 | Besmelenin gizliliği, Fâtiha ve âmin | 1/250–252 | evet | yapılmadı | yapılmadı |
-| 1-054 | Rükû | 1/253–255 | evet | yapılmadı | yapılmadı |
-| 1-055 | Rükûdan kalkış ve ellerin kaldırılması | 1/255–258 | evet | yapılmadı | yapılmadı |
-| 1-056 | Secdeye varış ve secdenin şekli | 1/258–260 | evet | yapılmadı | yapılmadı |
-| 1-057 | Secde edilecek yer, kadının secdesi ve secdeden kalkış | 1/260–264 | evet | yapılmadı | yapılmadı |
-| 1-058 | İlk oturuş ve teşehhüt | 1/264–267 | evet | yapılmadı | yapılmadı |
-| 1-059 | Son oturuş: salavat, dua ve selâm | 1/267–270 | evet | yapılmadı | yapılmadı |
-| 1-060 | Açıktan ve gizli okuma | 1/270–273 | evet | yapılmadı | yapılmadı |
-| 1-061 | Sünnet olan kıraat miktarı | 1/273–274 | evet | yapılmadı | yapılmadı |
-| 1-062 | İmama uyanın kıraati | 1/274–278 | evet | yapılmadı | yapılmadı |
-| 1-063 | Cemaatle namazın hükmü | 1/278–280 | evet | yapılmadı | yapılmadı |
-| 1-064 | İmamlığa en lâyık olan | 1/280–282 | evet | yapılmadı | yapılmadı |
-| 1-065 | İmamlığı mekruh olanlar ve kadınların cemaati | 1/282–284 | evet | yapılmadı | yapılmadı |
-| 1-066 | Kimin kime uyacağı: uyulması câiz olanlar | 1/285–286 | evet | yapılmadı | yapılmadı |
-| 1-067 | Uyulması câiz olmayanlar | 1/286–289 | evet | yapılmadı | yapılmadı |
-| 1-068 | İmamın namazı uzatmaması ve safların düzeni | 1/289–291 | evet | yapılmadı | yapılmadı |
-| 1-069 | Kadının erkekle aynı hizada durması | 1/291–294 | evet | yapılmadı | yapılmadı |
-| 1-070 | Namazda abdesti bozulanın hâli | 1/294–297 | evet | yapılmadı | yapılmadı |
-| 1-071 | Binaya engel olan hâller ve on iki mesele | 1/297–299 | evet | yapılmadı | yapılmadı |
-| 1-072 | Namazı bozan söz ve selâm | 1/299–302 | evet | yapılmadı | yapılmadı |
-| 1-073 | İnleme, ağlama, öksürük, cevap ve imama hatırlatma | 1/302–304 | evet | yapılmadı | yapılmadı |
-| 1-074 | Namazı bozan işler: necis yere secde, dünya duası, yeme ve çok amel | 1/304–305 | evet | yapılmadı | yapılmadı |
-| 1-075 | Namazın mekruhları: huşûa aykırı hâller | 1/305–307 | evet | yapılmadı | yapılmadı |
-| 1-076 | Namazın mekruhları: secde yeri, kollar, saç ve elbise | 1/307–310 | evet | yapılmadı | yapılmadı |
-| 1-077 | Namazın mekruhları: imamın yeri, saf ve suretler | 1/310–312 | evet | yapılmadı | yapılmadı |
-| 1-078 | Elbise, baş açıklığı, sayma ve mescide dair hükümler | 1/312–315 | evet | yapılmadı | yapılmadı |
-| 1-079 | Namaz kılanın önünden geçmek ve sütre | 1/315–318 | evet | yapılmadı | yapılmadı |
+| 1-034 | Namaz vakitleri: sabah ve öğle | 1/175–179 | evet | yapıldı (27.12) | yapılmadı |
+| 1-035 | İkindi, akşam, yatsı, vitir; cem | 1/179–184 | evet | yapıldı (27.12) | yapılmadı |
+| 1-036 | Müstehap vakitler | 1/184–188 | evet | yapıldı (27.12) | yapılmadı |
+| 1-037 | Üç vakit; hutbe sırasında namaz | 1/188–192 | evet | yapıldı (27.12) | yapılmadı |
+| 1-038 | Nâfilenin mekruh olduğu vakitler; vaktin sonunda ehil olan | 1/192–197 | evet | yapıldı (27.12) | yapılmadı |
+| 1-039 | Ezan: meşruiyeti, hükmü, vakti | 1/198–202 | evet | yapıldı (27.12) | yapılmadı |
+| 1-040 | Ezan ve kāmetin okunuşu | 1/202–206 | evet | yapıldı (27.12) | yapılmadı |
+| 1-041 | İcabet, tesvîb, geçmiş namaz, mekruhlar | 1/206–211 | evet | yapıldı (27.12) | yapılmadı |
+| 1-042 | Namazın şartları | 1/212–215 | evet | yapıldı (27.12) | yapılmadı |
+| 1-043 | Avretin sınırları | 1/215–219 | evet | yapıldı (27.12) | yapılmadı |
+| 1-044 | Kıble, elbise bulamayan, niyet | 1/220–224 | evet | yapıldı (27.12) | yapılmadı |
+| 1-045 | Namazın kılınışı: tahrîme, kıyam ve kıraat farzı | 1/225–227 | evet | yapıldı (27.12) | yapılmadı |
+| 1-046 | Rükû, secde, son oturuş ve namazdan çıkış | 1/227–231 | evet | yapıldı (27.12) | yapılmadı |
+| 1-047 | Namazın vâcipleri: Fâtiha, sûre, tertip, ilk oturuş, teşehhüt, selâm | 1/231–234 | evet | yapıldı (27.12) | yapılmadı |
+| 1-048 | Vâcipler: rükünleri tam yapmak, açıktan ve gizli okumak | 1/234–237 | evet | yapıldı (27.12) | yapılmadı |
+| 1-049 | Sünnetler: iftitah tekbiri ve elleri kaldırmak | 1/237–241 | evet | yapıldı (27.12) | yapılmadı |
+| 1-050 | Arapçadan başka dille kıraat, okuma hataları ve elleri bağlamak | 1/241–243 | evet | yapıldı (27.12) | yapılmadı |
+| 1-051 | Sübhâneke, istiâze ve besmelenin yeri | 1/244–246 | evet | yapıldı (27.12) | yapılmadı |
+| 1-052 | Besmele: Kur’an’dan oluşu ve gizli okunması | 1/246–250 | evet | yapıldı (27.12) | yapılmadı |
+| 1-053 | Besmelenin gizliliği, Fâtiha ve âmin | 1/250–252 | evet | yapıldı (27.12) | yapılmadı |
+| 1-054 | Rükû | 1/253–255 | evet | yapıldı (27.12) | yapılmadı |
+| 1-055 | Rükûdan kalkış ve ellerin kaldırılması | 1/255–258 | evet | yapıldı (27.12) | yapılmadı |
+| 1-056 | Secdeye varış ve secdenin şekli | 1/258–260 | evet | yapıldı (27.12) | yapılmadı |
+| 1-057 | Secde edilecek yer, kadının secdesi ve secdeden kalkış | 1/260–264 | evet | yapıldı (27.12) | yapılmadı |
+| 1-058 | İlk oturuş ve teşehhüt | 1/264–267 | evet | yapıldı (27.12) | yapılmadı |
+| 1-059 | Son oturuş: salavat, dua ve selâm | 1/267–270 | evet | yapıldı (27.12) | yapılmadı |
+| 1-060 | Açıktan ve gizli okuma | 1/270–273 | evet | yapıldı (27.12) | yapılmadı |
+| 1-061 | Sünnet olan kıraat miktarı | 1/273–274 | evet | yapıldı (27.12) | yapılmadı |
+| 1-062 | İmama uyanın kıraati | 1/274–278 | evet | yapıldı (27.12) | yapılmadı |
+| 1-063 | Cemaatle namazın hükmü | 1/278–280 | evet | yapıldı (27.12) | yapılmadı |
+| 1-064 | İmamlığa en lâyık olan | 1/280–282 | evet | yapıldı (27.12) | yapılmadı |
+| 1-065 | İmamlığı mekruh olanlar ve kadınların cemaati | 1/282–284 | evet | yapıldı (27.12) | yapılmadı |
+| 1-066 | Kimin kime uyacağı: uyulması câiz olanlar | 1/285–286 | evet | yapıldı (27.12) | yapılmadı |
+| 1-067 | Uyulması câiz olmayanlar | 1/286–289 | evet | yapıldı (27.12) | yapılmadı |
+| 1-068 | İmamın namazı uzatmaması ve safların düzeni | 1/289–291 | evet | yapıldı (27.12) | yapılmadı |
+| 1-069 | Kadının erkekle aynı hizada durması | 1/291–294 | evet | yapıldı (27.12) | yapılmadı |
+| 1-070 | Namazda abdesti bozulanın hâli | 1/294–297 | evet | yapıldı (27.12) | yapılmadı |
+| 1-071 | Binaya engel olan hâller ve on iki mesele | 1/297–299 | evet | yapıldı (27.12) | yapılmadı |
+| 1-072 | Namazı bozan söz ve selâm | 1/299–302 | evet | yapıldı (27.12) | yapılmadı |
+| 1-073 | İnleme, ağlama, öksürük, cevap ve imama hatırlatma | 1/302–304 | evet | yapıldı (27.12) | yapılmadı |
+| 1-074 | Namazı bozan işler: necis yere secde, dünya duası, yeme ve çok amel | 1/304–305 | evet | yapıldı (27.12) | yapılmadı |
+| 1-075 | Namazın mekruhları: huşûa aykırı hâller | 1/305–307 | evet | yapıldı (27.12) | yapılmadı |
+| 1-076 | Namazın mekruhları: secde yeri, kollar, saç ve elbise | 1/307–310 | evet | yapıldı (27.12) | yapılmadı |
+| 1-077 | Namazın mekruhları: imamın yeri, saf ve suretler | 1/310–312 | evet | yapıldı (27.12) | yapılmadı |
+| 1-078 | Elbise, baş açıklığı, sayma ve mescide dair hükümler | 1/312–315 | evet | yapıldı (27.12) | yapılmadı |
+| 1-079 | Namaz kılanın önünden geçmek ve sütre | 1/315–318 | evet | yapıldı (27.12) | yapılmadı |
 | 1-080 | Vitir namazının vâcipliği ve üç rek‘at oluşu | 1/318–321 | evet | yapılmadı | yapılmadı |
 | 1-081 | Vitirde kunut | 1/321–324 | evet | yapılmadı | yapılmadı |
 | 1-082 | Vitirde kıraat ve sabah namazında kunut | 1/324–327 | evet | yapılmadı | yapılmadı |
