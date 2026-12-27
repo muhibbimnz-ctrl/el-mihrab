@@ -1,0 +1,36 @@
+## الِانْكِسَارُ عَلَى فَرِيقَيْنِ | İki grupta kesir
+g: İki ayrı grubun payı da kendine tam bölünmüyorsa asıl sayı neyle çarpılır?
+bs: Yol
+843 {Kesir iki grupta olursa her grubun sehimleriyle sayısı arasında, sonra iki sayı arasında uyuşma ara. Eşitlerse birini meselenin aslıyla çarp. Biri ötekinin katıysa büyüğünü çarp. Uyuşuyorlarsa birinin bölünmüşünü ötekiyle, çıkanı meseleyle çarp. Ayrıysalar her birini ötekiyle, sonra toplamı meseleyle çarp.}
+mh: Son cümledeki “toplam”, iki sayının çarpımından çıkandır; toplama işlemi değildir.
+k: Önce her grup kendi payıyla karşılaştırılır; uyuşuyorsa sayının **yalnız bölünmüşü** akılda tutulur, sonra akılda tutulan sayılar birbiriyle karşılaştırılır.[[red 6/806]]
+N red 6/806 | sıra | وان توافقا فاثبت وفق الفريق
+bs: Eşit ve biri ötekinin katı
+844 Örneği: Üç amca ve üç kız. Kızlara üçte iki, amcalara bir sehim kalır. Kesir iki gruptadır, ikisi eşittir; birinin sayısını, üçü meselenin aslıyla çarp, dokuz olur, ondan sahih olur. Başka: Beş büyükanne, beş öz kız kardeş ve amca; aslı altıdandır. Sehimlerle sayılar arasında uyuşma yoktur, fakat sayılar eşittir; birini, beşi meseleyle çarp, otuz olur, ondan sahih olur.
+845 Başka: Büyükanne, altı öz kız kardeş ve anne bir dokuz kız kardeş; altıdandır, yediye avl eder. Büyükanneye bir sehim; anne bir kız kardeşlere iki sehim, uyuşma yoktur. Öz kız kardeşlere dört, aralarında yarıda uyuşma vardır; üçe iner, o da dokuzun içindedir. Dokuzu meselenin aslı olan yediyle çarp, altmış üç olur, ondan sahih olur.
+k: Eşit sayılardan biri **ötekinin yerine geçer**; ikisi çarpılsa sonuç gereksiz büyür.[[teb 6/245]]
+N teb 6/245 | eşitlik | فهي المماثله فيكتفي بضرب احدهما عن الاخر
+bs: Uyuşma ve ayrılık
+846 Başka: Kız, altı büyükanne, oğlun dört kızı ve amca; altıdandır. Sehimlerle sayılar arasında uyuşma yoktur, fakat kişi sayıları olan altı ile dört arasında yarıda uyuşma vardır. Birinin yarısını ötekiyle çarp, on iki olur; sonra on ikiyi meseleyle çarp, yetmiş iki olur, ondan sahih olur. Başka: Karı, anne bir on altı kız kardeş ve yirmi beş amca; dörtte bir, üçte bir ve kalan; aslı on ikidendir.
+847 Kız kardeşlerin sehimleriyle sayıları arasında dörtte birde uyuşma vardır, dörde iner. Amcalarla sehimleri arasında beşte birde uyuşma vardır, beşte birine, beşe iner. Sayılar arasında uyuşma yoktur. İki sayıdan birini, dördü ötekiyle, beşle çarp, yirmi olur; sonra onu meselenin aslı olan on ikiyle çarp, iki yüz kırk olur, ondan sahih olur.
+k: Kudûrî uyuşmaya dört karı, bir kız kardeş ve altı amcayı örnek verir: **İki ile altı çarpılır**, on iki çıkar, mesele kırk sekizden sahih olur.[[tas 475]]
+N tas 475 | uyuşma | كاربع نسوه واخت وسته اعمام فالسته توافق
+tb: Örneklerin özeti
+| İki sayı | İlişki | Çarpılan | Sonuç |
+| 3 ve 3 | Eşit | 3 | 3 × 3 = 9 |
+| 5 ve 5 | Eşit | 5 | 5 × 6 = 30 |
+| 3 ve 9 | Kat | 9 | 9 × 7 = 63 |
+| 6 ve 4 | Uyuşan | 12 | 12 × 6 = 72 |
+| 4 ve 5 | Ayrı | 20 | 20 × 12 = 240 |
+oz: Önce pay ile kişi sayısı, sonra iki kişi sayısı karşılaştırılır.
+oz: Eşitse biri, kat ise büyüğü alınır.
+oz: Uyuşuyorsa birinin bölünmüşü ötekiyle çarpılır.
+oz: Ayrıysa ikisi çarpılır.
+al: İki kız ve iki amca var. | Kızların payı bölünür, amcalarınki bölünmez: 2 × 3 = 6.
+al: Kalan sayılar 2 ve 6. | Yalnız 6 çarpılır.
+al: Kalan sayılar 6 ve 9. | 18 çarpılır.
+al: Kalan sayılar 3 ve 7. | 21 çarpılır.
+s: 3 ile 9’da niçin 9 yeter? | Üçe de tam bölünür | Büyük sayı uğurludur | Avl vardır | Kural değildir || Küçüğün ihtiyacını karşılar.
+s: 6 ile 4’te niçin 24 çarpılmaz? | 12 ikisine de yeter | Yasaktır | Pay azalır | Borç çıkar || En küçük ortak sayı aranır.
+s: On altı kız kardeş niçin dörde iner? | Payları dörttür, dörtte birde uyuşur | Dördü mirasçıdır | Avl eder | Hacbedilir || 16 ÷ 4 = 4.
+s: Yirmi beş amca niçin beşe iner? | Payları beştir | Beşi mirasçıdır | Borç vardır | Red vardır || 25 ÷ 5 = 5.

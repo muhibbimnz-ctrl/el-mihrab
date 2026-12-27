@@ -76,7 +76,7 @@ def kur(c):
                     if b==e:b=y
                 if re.match(r'[^()]*\)|،',x):x='('+b+('' if x[0]=='،' else ' ')+x
                 else:x='('+b+') '+x
-        if x:out.append(['m',x])
+        if x:out.append(['m',x.replace(') :','):')])
     for y,L in DZ.items():
         if y.startswith(f'{c}/'):
             for e,_ in L:print('DÜZELTME YERLEŞMEDİ',y,'|',e)
@@ -115,7 +115,7 @@ def kur(c):
     os.makedirs(KK+'ihtiyar-metin',exist_ok=True)
     with open(KK+f'ihtiyar-metin/{c}.txt','w',encoding='utf8') as f:
         f.write(f'# el-İhtiyâr, {c}. cüz; ihtiyar-metin.py ile kuruldu, elle değiştirilmez (düzeltme: ihtiyar-duzelt.txt). s: Halebî baskısının sayfası · b: nâşirin başlığı\n')
-        for k,x in out:f.write((f'# {k} ' if k!='m' else '')+x+'\n')
+        for k,x in out:f.write((f'# {k} ' if k!='m' else '')+(re.sub(r'^\(فصل [^()]*\) \] ','',x) if k=='m' else x)+'\n')
     open(f'{KAY}/ust-fark-{c}.txt','w').write('\n'.join(F))
     print(c,'cilt · kelime',sum(len(nz(re.sub('⁅.*?⁆|‹.*?›','',x))) for k,x in out if k=='m'),'metin kelimesi',len(M),'üst',len(U),'harf',sum(len(u[1]) for u in U),'yersiz',ky,'fark',len(F))
 for c in map(int,sys.argv[1:] or range(1,6)):kur(c)
