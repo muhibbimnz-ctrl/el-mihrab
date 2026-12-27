@@ -21,11 +21,13 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 
 ## Durum
 <!--DURUM-->
-- Yazılan son ünite: 277 (Kazâ borcu ve hacca yetişemeyen). Sıradaki: cilt 1 kapanışı: notlar, mukaddime, PDF, yayın
+- Yazılan son ünite: 277 (Kazâ borcu ve hacca yetişemeyen). Sıradaki: 1. cildin yayını, sonra 2. cilt: 278. ünite, Kitâbü'l-Bey‘ (Muğnî 2/321)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
-- `minhactalib-unite/00.txt` geçicidir; gerçek mukaddime birinci cilt bitince yazılır.
 <!--/DURUM-->
+- Mukaddime `minhactalib-unite/00.txt`; cilt sınırları `minhactalib-unite/ciltler.txt` (her cildin ünite sayısı). Nüsha farkları `minhactalib-notlar.txt`.
+- PDF (depo kökünden): `KAY=/home/claude/kay CHROME=/opt/pw-browsers/chromium python3 tools/medreseler/pdf_serh.py minhactalib "Minhâcü’t-tâlibîn" "منهاج الطالبين" "İmam Nevevî (ö. 676/1277)" <cilt>`
+- Öbek içinde `ms: Başlık` yazılmaz (tek satır olarak kopuk basılır); `al:`/`s:` satırına [[ ]] konmaz.
 
 ## Plan: bütün bab ve fasıllar
 Sıra kitabın sırasıdır. Sayfa: Muğni’l-muhtâc (Şâmile 11444). Kelime: o bölümün Arapça kelime sayısı. “Kitâbü’l-Büyû‘” (2/321) metinde âyetsiz başladığı için dizinde kendisinden önceki satırdan ayrıca gösterildi.
