@@ -23,48 +23,48 @@ En kolay yol: `kuduri-unite/136.txt`'yi örnek al. `p: > son kelimeler` metni im
 ## Durum
 | Bahis | Ünite | Yazıldı | Arapça–tercüme okuması | Türkçe okuma |
 |---|---|---|---|---|
-| Abdest, gusül | 1–5 | evet | yazarken yapıldı | hayır |
-| Sular, kuyu, artık | 6–10 | evet | yazarken yapıldı | hayır |
-| Teyemmüm, mest | 11–14 | evet | yazarken yapıldı | hayır |
-| Hayız, nifas, necâset, istincâ | 15–22 | evet | yazarken yapıldı | hayır |
-| Vakitler, ezan, şartlar | 23–30 | evet | yazarken yapıldı | hayır |
-| Sıfatü's-salât, cemaat, hades | 31–45 | evet | yazarken yapıldı | hayır |
-| Kazâ, mekruh vakitler, nâfile, sehiv, hasta, tilâvet | 46–57 | evet | yazarken yapıldı | hayır |
-| Yolcu, cuma, bayram, küsûf, istiskā, terâvih, havf, cenaze, şehîd, Kâbe | 58–73 | evet | yazarken yapıldı | hayır |
-| Zekât, öşür, fitre | 74–84 | evet | yazarken yapıldı | hayır |
-| Oruç, itikâf | 85–92 | evet | yazarken yapıldı | hayır |
-| Hac (bütünü) | 93–115 | evet | yazarken yapıldı | hayır |
-| Büyû', ribâ, selem, sarf | 116–138 | evet | yazarken yapıldı | hayır |
-| Rehn | 139–143 | evet | yazarken yapıldı | hayır |
-| Hacr | 144–148 | evet | yazarken yapıldı | hayır |
-| İkrar | 149–155 | evet | yazarken yapıldı | hayır |
-| İcâre | 156–166 | evet | yazarken yapıldı | hayır |
-| Şüf’a | 167–175 | evet | yazarken yapıldı | hayır |
-| Şirket | 176–181 | evet | yazarken yapıldı | hayır |
-| Mudârabe | 182–186 | evet | yazarken yapıldı | hayır |
-| Vekâlet | 187–194 | evet | yazarken yapıldı | hayır |
-| Kefâlet ve Havâle | 195–202 | evet | yazarken yapıldı | hayır |
-| Sulh | 203–209 | evet | yazarken yapıldı | hayır |
-| Hibe ve Vakıf | 210–219 | evet | yazarken yapıldı | hayır |
-| Gasb, Vedîa ve Âriyet | 220–227 | evet | yazarken yapıldı | hayır |
-| Lakît, Lukata, Hunsâ, Mefkūd, İbâk, İhyâ-i mevât, Me'zûn | 228–238 | evet | yazarken yapıldı | hayır |
-| Müzâraa ve Müsâkāt | 239–242 | evet | yazarken yapıldı | hayır |
-| Nikâh | 243–264 | evet | yazarken yapıldı | hayır |
-| Radâ' ve Talâk | 265–283 | evet | yazarken yapıldı | hayır |
-| Ric'at, Îlâ, Hul' | 284–294 | evet | yazarken yapıldı | hayır |
-| Zıhâr, Liân, İddet | 295–309 | evet | yazarken yapıldı | hayır |
-| Nafakāt, Hadâne, Itâk, Tedbîr, İstîlâd, Mükâteb, Velâ | 310–336 | evet | yazarken yapıldı | hayır |
-| Cinâyât, Diyât, Kasâme, Meâkıl | 337–354 | evet | yazarken yapıldı | hayır |
-| Hudûd, İçki, Kazf, Serika | 355–378 | evet | yazarken yapıldı | hayır |
-| İçkiler, Av-Zebâih, Kurban | 379–392 | evet | yazarken yapıldı | hayır |
-| Eymân (yemin) | 393–405 | evet | yazarken yapıldı | hayır |
-| Da'vâ (dava) | 406–420 | evet | yazarken yapıldı | hayır |
-| Şehâdât, Rücû', Edebü'l-kādî, Kısmet, İkrâh | 421–455 | evet | yazarken yapıldı | hayır |
-| Siyer, Buğât | 456–477 | evet | yazarken yapıldı | hayır |
-| Hazr ve İbâha, Vesâyâ | 478–490 | evet | yazarken yapıldı | hayır |
-| Ferâiz | 491–500 | evet | yazarken yapıldı | hayır |
+| Abdest, gusül | 1–5 | evet | evet | hayır |
+| Sular, kuyu, artık | 6–10 | evet | evet | hayır |
+| Teyemmüm, mest | 11–14 | evet | evet | hayır |
+| Hayız, nifas, necâset, istincâ | 15–22 | evet | evet | hayır |
+| Vakitler, ezan, şartlar | 23–30 | evet | evet | hayır |
+| Sıfatü's-salât, cemaat, hades | 31–45 | evet | evet | hayır |
+| Kazâ, mekruh vakitler, nâfile, sehiv, hasta, tilâvet | 46–57 | evet | evet | hayır |
+| Yolcu, cuma, bayram, küsûf, istiskā, terâvih, havf, cenaze, şehîd, Kâbe | 58–73 | evet | evet | hayır |
+| Zekât, öşür, fitre | 74–84 | evet | evet | hayır |
+| Oruç, itikâf | 85–92 | evet | evet | hayır |
+| Hac (bütünü) | 93–115 | evet | evet | hayır |
+| Büyû', ribâ, selem, sarf | 116–138 | evet | evet | hayır |
+| Rehn | 139–143 | evet | evet | hayır |
+| Hacr | 144–148 | evet | evet | hayır |
+| İkrar | 149–155 | evet | evet | hayır |
+| İcâre | 156–166 | evet | evet | hayır |
+| Şüf’a | 167–175 | evet | evet | hayır |
+| Şirket | 176–181 | evet | evet | hayır |
+| Mudârabe | 182–186 | evet | evet | hayır |
+| Vekâlet | 187–194 | evet | evet | hayır |
+| Kefâlet ve Havâle | 195–202 | evet | evet | hayır |
+| Sulh | 203–209 | evet | evet | hayır |
+| Hibe ve Vakıf | 210–219 | evet | evet | hayır |
+| Gasb, Vedîa ve Âriyet | 220–227 | evet | evet | hayır |
+| Lakît, Lukata, Hunsâ, Mefkūd, İbâk, İhyâ-i mevât, Me'zûn | 228–238 | evet | evet | hayır |
+| Müzâraa ve Müsâkāt | 239–242 | evet | evet | hayır |
+| Nikâh | 243–264 | evet | evet | hayır |
+| Radâ' ve Talâk | 265–283 | evet | evet | hayır |
+| Ric'at, Îlâ, Hul' | 284–294 | evet | evet | hayır |
+| Zıhâr, Liân, İddet | 295–309 | evet | evet | hayır |
+| Nafakāt, Hadâne, Itâk, Tedbîr, İstîlâd, Mükâteb, Velâ | 310–336 | evet | evet | hayır |
+| Cinâyât, Diyât, Kasâme, Meâkıl | 337–354 | evet | evet | hayır |
+| Hudûd, İçki, Kazf, Serika | 355–378 | evet | evet | hayır |
+| İçkiler, Av-Zebâih, Kurban | 379–392 | evet | evet | hayır |
+| Eymân (yemin) | 393–405 | evet | evet | hayır |
+| Da'vâ (dava) | 406–420 | evet | evet | hayır |
+| Şehâdât, Rücû', Edebü'l-kādî, Kısmet, İkrâh | 421–455 | evet | evet | hayır |
+| Siyer, Buğât | 456–477 | evet | evet | hayır |
+| Hazr ve İbâha, Vesâyâ | 478–490 | evet | evet | hayır |
+| Ferâiz | 491–500 | evet | evet | hayır |
 
-**Kalınan yer: <!--YER-->bütün üniteler yazıldı; sırada PDF ve telefon bakışı, iki okuma, yayın<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+**Kalınan yer: <!--YER-->bütün üniteler yazıldı, birinci okuma bitti; sırada ikinci okuma, PDF ve telefon bakışı, mukaddime, yayın<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
 Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
 Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
 
@@ -74,4 +74,4 @@ Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler v
 ## Boy (kullanıcı kararı, 26 Aralık 2026)
 Kitabın TAMAMI ilk 14 ünitenin genişliğinde yazılır; muamelât ve ukûbât bahisleri dahil hiçbir yer kısaltılmaz. Boy tekrar sorulmaz. Ünite sayısı artınca `kaynak.json` > `basi` büyütülür (en çok 10 dosya; 450 ünite için 50).
 
-PDF'te Arapça parçanın tercümesinden ayrılması 26 Aralık'ta düzeltildi (yalnız kuduri için; `pdf_serh.py`). 1–115 bu düzenle basıldı, küçük görüntülerin yalnız bir kısmına bakıldı. 116 ve sonrası için PDF ve telefon görüntüsüne HENÜZ BAKILMADI. Cevhere hac ve büyû'da (birkaç sayfa dışında) okunmadı. Birinci ve ikinci okuma hiçbir ünitede yapılmadı.
+PDF'te Arapça parçanın tercümesinden ayrılması 26 Aralık'ta düzeltildi (yalnız kuduri için; `pdf_serh.py`). 1–115 bu düzenle basıldı, küçük görüntülerin yalnız bir kısmına bakıldı. 116 ve sonrası için PDF ve telefon görüntüsüne HENÜZ BAKILMADI. Cevhere hac ve büyû'da (birkaç sayfa dışında) okunmadı. Birinci okuma (Arapça–tercüme) 1–500 ünitede yapıldı, bulunanlar düzeltildi. İkinci okuma (yalnız Türkçe): <!--O2-->hiçbir ünitede yapılmadı<!--/O2-->.
