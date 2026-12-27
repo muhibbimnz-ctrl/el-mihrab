@@ -6,6 +6,14 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Muhtâr ve el-İhtiyâr, 4. cüz (27 Aralık 2026, sw v1206)
+- Nafaka, çocuğun bakımı, âzat, kitâbet, velâ, yemin, adak, hadler, içkiler, hırsızlık, yol kesme, siyer, cizye ve harac, mürted, bâğîler ve kerâhiyye: 104 ünite, 874 dipnot, 416 soru, 415 temrin, PDF (1070 sayfa). Kitap şimdi 420 ünite. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=74`.
+- Kalan bir cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
+
+## Cem‘u'l-cevâmi‘, Mahallî şerhiyle (27 Aralık 2026, sw v1205)
+- Tâceddîn es-Sübkî'nin metni ve Celâleddîn el-Mahallî'nin şerhi baştan sona: mukaddimeler, yedi kitap, akaid ve tasavvuf. 311 ünite; metin ve şerh iki renkle, tam tercüme, izah; 3848 dipnot, 1252 soru, 1241 temrin, iki ciltlik PDF (1613 + 1372 sayfa). İki okuması yapıldı; bir hoca görmedi. Eski harekesiz metnin yerini aldı. `medreseler-veri.js?v=73`, `medreseler.js?v=59`.
+- Kaynak ve durum: `tools/medreseler/serh/DEVAM-CEM.md`.
+
 ## el-Muhtâr ve el-İhtiyâr, 3. cüz (27 Aralık 2026, sw v1204)
 - Havâle, sulh, şirket, mudârebe, emanet, buluntu, vakıf, hibe, âriyet, gasp, su ve arazi, müzâraa, nikâh, süt emme, talâk, îlâ, hul‘, zıhâr, liân, iddet ve nesep: 109 ünite, 840 dipnot, 436 soru, 436 temrin, PDF (1061 sayfa). Kitap şimdi 316 ünite. İki okuması yapıldı; bir hoca görmedi. 1. ve 2. cüzde yazım ve terimler birleştirildi, PDF'leri yenilendi. `medreseler-veri.js?v=72`.
 - Kalan iki cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.

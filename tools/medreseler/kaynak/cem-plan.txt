@@ -1,0 +1,322 @@
+# Ünite planı: metinde aranmaya başlanan kelime sırası | Sübkî metninde ünitenin başladığı söz | Türkçe başlık. cem-metin.py okur. # = kitap/bahis başlığı
+# MUKADDİMELER
+0 | - | Şerhin girişi ve hamd
+223 | ونصلي على نبيك | Salât ve kitabın adı
+900 | بالقواعد القواطع | Kitabın kaynakları ve tertibi
+1300 | الكلام في المقدمات | Usûl-i fıkhın tarifi
+1500 | والأصولي | Usûlcü kimdir?
+1900 | والفقه العلم | Fıkhın tarifi
+2150 | والحكم خطاب الله | Hükmün tarifi
+2470 | ومن ثم لا حكم إلا لله | Hüküm Allah’ındır; güzellik ve çirkinlik
+2700 | وشكر المنعم | Nimet verene şükür ve şeriattan önce hüküm
+3090 | والصواب امتناع | Gafilin, mecbur kalanın ve zorlananın teklifi
+3400 | ويتعلق الأمر بالمعدوم | Emrin var olmayana taalluku; hükmün kısımları
+3730 | وإن ورد سببا | Vaz‘î hüküm; farz ile vâcip
+4160 | والمندوب والمستحب | Mendup ve adları; başlayınca tamamlamak gerekir mi?
+4470 | والسبب ما يضاف | Sebep, şart ve mâni
+4780 | والصحة موافقة | Sıhhat ve iczâ
+5140 | ويقابلها البطلان | Butlân ve fesad
+5330 | والأداء فعل | Edâ ve vakit
+5440 | والقضاء فعل كل | Kazâ
+5850 | والإعادة فعله | İade
+6070 | والحكم الشرعي إن تغير | Ruhsat ve azîmet
+6480 | والدليل ما يمكن | Delil
+6735 | واختلف أئمتنا هل العلم | Delilden sonra gelen bilgi; had
+7085 | والكلام في الأزل | Ezelde kelâm ve nazar
+7340 | والإدراك بلا حكم | Tasavvur ve tasdikin kısımları
+7680 | والعلم قال الإمام | İlmin tarifi
+8090 | والجهل انتفاء | Cehalet ve sehiv
+8300 | مسألة الحسن المأذون | Hasen, kabih ve terki câiz olanın vâcip olmayışı
+8600 | وفي كون المندوب | Mendup ve mubah emredilmiş midir?
+9000 | مسألة الأمر بواحد | Muhayyer vâcip
+9510 | ويجوز تحريم واحد | Muhayyer haram; farz-ı kifâye
+10020 | وهو على البعض | Farz-ı kifâye kimin üzerinedir?
+10400 | مسألة الأكثر أن جميع | Geniş vakitli vâcip
+10755 | ومن أخر مع ظن | Tehir edenin hükmü
+10950 | مسألة المقدور الذي | Vâcibin kendisiyle tamamlandığı şey
+11280 | مسألة مطلق الأمر | Mutlak emir mekruhu içine almaz
+11520 | أما الواحد بالشخص | İki yönü olan fiil: gasbedilmiş yerde namaz
+11830 | والساقط على جريح | Yaralının üstüne düşen; muhâl ile teklif
+12200 | والحق وقوع الممتنع | Muhâl ile teklifin vukuu
+12470 | مسألة الأكثر أن حصول | Kâfirlerin fer‘î hükümlerle mükellef oluşu
+12800 | مسألة لا تكليف إلا | Teklif yalnız fiille olur
+13030 | مسألة يصح التكليف | Şartın bulunmayacağı bilinirken teklif
+13370 | خاتمة الحكم قد | Hükmün iki şeye taalluku
+# BİRİNCİ KİTAP: KİTAP VE SÖZÜN BAHİSLERİ
+13650 | الكتاب الأول | Kur’an’ın tarifi
+13890 | ومنه البسملة | Besmele; âhâd nakil ve yedi kıraat
+14400 | ولا تجوز القراءة | Şâz kıraat
+14630 | ولا يجوز ورود | Mânasız söz; mücmelin beyansız kalması
+14950 | المنطوق والمفهوم | Mantûk: nas, zâhir ve delâlet
+15230 | ثم المنطوق إن | İktizâ ve işaret
+15420 | والمفهوم ما دل | Mefhûm-i muvâfaka
+15830 | وإن خالف حكم | Mefhûm-i muhâlefet ve şartları
+16260 | ولا يمنع قياس | Mefhûm-i sıfat
+16580 | ومنها العلة | Öbür mefhumlar
+16850 | مسألة المفاهيم إلا | Mefhumların hüccet oluşu
+17280 | مسألة الغاية قيل | Mefhumların sırası; ma‘mûlü öne almak
+17490 | مسألة إنما | «إِنَّمَا» hasr bildirir mi?
+17930 | مسألة من الألطاف | Dil lafızları ve delâleti
+18300 | ولا يشترط مناسبة | Lafız ile mâna; vaz‘ın konusu
+18560 | وليس لكل معنى | Muhkem ve müteşâbih
+18760 | مسألة قال ابن فورك | Dillerin kaynağı
+19000 | مسألة قال القاضي وإمام | Dilde kıyas
+19185 | ومسألة اللفظ والمعنى | Lafız ile mânanın nisbetleri
+19480 | والعلم ما وضع | Alem, alem-i cins ve ism-i cins
+19800 | مسألة الاشتقاق | İştikak
+20180 | ومن بنائهم | Vasıf bulunmadan isim türetmek
+20430 | والجمهور وعلى اشتراط | Müştakın hakikat oluşu
+20800 | مسألة المترادف | Müterâdif
+21150 | مسألة المشترك واقع | Müşterek lafzın varlığı
+21380 | مسألة المشترك يصح | Müşterekin iki mânada kullanılması
+21765 | وفي الحقيقة والمجاز | Hakikat ile mecazı birleştirmek
+21950 | الحقيقة لفظ | Hakikat ve kısımları
+22270 | والمجاز اللفظ | Mecazın tarifi
+22560 | وهو واقع خلافا | Mecazın varlığı ve sebepleri
+22830 | وهو والنقل خلاف | Mecaz, nakil, iştirak ve tahsis
+23500 | وقد يكون بالشكل | Mecazın alâkaları
+23780 | وقد يكون في الإسناد | İsnadda, fiilde ve harfte mecaz
+24080 | ويعرف بتبادر | Mecazın alâmetleri
+24350 | مسألة المعرب | Muarreb kelime
+24490 | مسألة اللفظ إما | Lafzın yorulduğu örf
+24880 | وفي تعارض المجاز | Râcih mecaz ile mercuh hakikat
+25170 | مسألة الكناية | Kinaye ve ta‘riz
+25330 | الحروف أحدها | Harfler (1): «إِذَنْ», «إِنْ», «أَوْ», «أَيْ»
+25700 | الخامس أي بالتشديد | Harfler (2): «أَيُّ» ve «إِذْ»
+26005 | السابع إذا | Harfler (3): «إِذَا»
+26200 | الثامن الباء | Harfler (4): «بِ», «بَلْ», «بَيْدَ»
+26490 | الحادي عشر ثم | Harfler (5): «ثُمَّ», «حَتَّى», «رُبَّ»
+26800 | الرابع عشر على | Harfler (6): «عَلَى» ve «فَ»
+27080 | وللسببية | Harfler (7): «فِي», «كَيْ», «كُلّ»
+27350 | التاسع عشر اللام | Harfler (8): «لِ» ve «لَوْلَا»
+27650 | الحادي والعشرون لو | Harfler (9): «لَوْ»
+28100 | أو المساواة كلو | Harfler (10): «لَوْ»in öbür mânaları
+28625 | الثاني والعشرون لن | Harfler (11): «لَنْ» ve «مَا»
+28950 | الرابع والعشرون من | Harfler (12): «مِنْ» ve «مَنْ»
+29310 | السادس والعشرون هل | Harfler (13): «هَلْ» ve «وَ»
+29640 | الأمر أم | Emir lafzı
+29780 | وحده اقتضاء | Emrin tarifi
+30080 | مسألة القائلون بالنفسي | Emrin sîgası ve mânaları
+30520 | والجمهور حقيقة | «اِفْعَلْ» sîgasının hakikati
+30850 | وفي وجوب اعتقاد | Yasaktan sonra gelen emir
+31050 | مسألة الأمر لطلب | Emir tekrar bildirir mi?
+31330 | ولا لفور | Emir fevr bildirir mi?
+31460 | مسألة الرازي | Emir kazâyı gerektirir mi?
+31820 | مسألة قال الشيخ | Bir şeyi emretmek zıddını nehyetmek midir?
+32150 | مسألة الأمران | İki emrin art arda gelmesi
+32370 | النهي اقتضاء | Nehiy ve sîgasının mânaları
+32650 | وقد يكون عن واحد | Nehyin fesadı gerektirmesi
+33000 | فإن كان لخارج | Dıştan gelen sebeple nehiy
+33400 | العام يستغرق | Âmmın tarifi
+33680 | والصحيح أنه من | Umûmun mahalli ve âmmın delâleti
+34020 | وعموم الأشخاص | Şahısların umûmu; umûm sîgaları
+34420 | والجمع المعرف | Mârife çoğul ve tekil
+34785 | والنكرة في سياق | Olumsuz sözde nekre; örf ve akılla umûm
+35200 | ومعيار العموم | Umûmun ölçüsü; çoğulun en azı
+35410 | و أنه يصدق على الواحد | Övme sözü, eşitliğin nefyi, fiilin nefyi
+35750 | لا المقتضي | Umûmu olmayanlar
+36130 | و أن نحو يا أيها | Hitabın Hz. Peygamber’e ve ümmete şümûlü
+36330 | و أن من الشرطية | Kadınlara, tek kişiye ve Ehl-i kitaba hitap
+36610 | التخصيص قصر | Tahsis ve sınırı
+36790 | والعام المخصوص | Tahsis edilmiş âmm ile kendisiyle hâs kastedilen âmm
+37050 | والمخصص قال | Tahsisten sonra âmmın hücceti
+37330 | ويتمسك بالعام | Tahsis edeni araştırmak; istisna
+37560 | ويجب اتصاله | İstisnanın bitişik olması
+37770 | أما المنقطع | Munkatı‘ istisna ve istisnanın takdiri
+38120 | ولا يجوز المستغرق | Tamamını kaplayan istisna; nefiyden istisna
+38330 | و المتعددة | Birden çok istisna ve atıflı cümlelerden sonra istisna
+38690 | و الوارد بعد مفردات | Müfredlerden sonra istisna; şart
+39030 | الثالث الصفة | Sıfat, gaye ve bedel ile tahsis
+39400 | القسم الثاني المنفصل | Ayrı delille tahsis: his, akıl, Kitap
+39760 | وكذا بخبر الواحد | Haber-i vâhid ve kıyas ile tahsis
+40160 | و بالفحوى | Mefhum, fiil ve takrirle tahsis
+40375 | و رجوع الضمير | Tahsis etmeyenler (1)
+40620 | و أن العادة | Tahsis etmeyenler (2): âdet ve hikâye
+40905 | مسألة جواب السائل | Soruya cevap ve özel sebep
+41260 | وصورة السبب | Sebebin sureti
+41580 | مسألة إن تأخر | Âmm ile hâssın çatışması
+41860 | المطلق والمقيد المطلق | Mutlakın tarifi
+42130 | مسألة المطلق والمقيد | Mutlakı mukayyede hamletmek
+42600 | الظاهر والمؤول | Zâhir ve müevvel
+42830 | و ستين مسكينا | Uzak te’viller (1)
+43032 | و على القضاء | Uzak te’viller (2)
+43520 | والسارق يسرق | Uzak te’viller (3); mücmel
+43800 | ونحو حرمت عليكم | Mücmel sayılmayanlar
+44210 | وإنما الإجمال في | Mücmelin misalleri
+44450 | والأصح وقوعه | Mücmelin vukuu ve şer‘î mâna
+44700 | البيان إخراج | Beyan
+44990 | مسألة تأخير البيان | Beyanı geciktirmek
+45360 | وعلى المنع المختار | Tebliği ve tahsis edeni geciktirmek
+45690 | النسخ اختلف | Neshin tarifi
+45960 | ويجوز على الصحيح | Tilâvetin ve hükmün neshi; yapmadan önce nesih
+46180 | و بالسنة للقرآن | Kur’an ile sünnetin birbirini neshi
+46650 | و بالقياس | Kıyas ile nesih
+46850 | و نسخ الفحوى | Mefhumun neshi
+47280 | و نسخ الإنشاء | Ebedîlik kaydı ve haberin neshi
+47660 | ويجوز النسخ ببدل | Bedelli ve bedelsiz nesih; neshin vukuu
+47930 | والمختار أن نسخ | Aslın neshi ve neshin ulaşması
+48190 | أما الزيادة | Nas üzerine ziyade
+48390 | خاتمة للنسخ | Nâsihi bilmenin yolları
+# İKİNCİ KİTAP: SÜNNET
+48700 | الكتاب الثاني | Sünnet ve peygamberlerin ismeti
+49000 | وفعله غير مجرم | Hz. Peygamber’in fiilleri
+49330 | إذا تعارض القول | Söz ile fiilin çatışması
+49790 | الكلام في الأخبار | Mürekkep söz ve kelâm
+50050 | فإن أفاد بالوضع | Taleb, inşâ ve haber
+50330 | ولا مخرج له | Doğru ile yalan arasında vasıta
+50550 | ومدلول الخبر | Haberin medlûlü
+50850 | مسألة الخبر إما | Yalanlığı kesin haber
+51290 | وإما بصدقه | Doğruluğu kesin haber ve mütevâtir
+51790 | والأصح لا يشترط | Mütevâtirin bildirdiği bilgi
+52200 | و أن الإجماع على وفق | Haberin doğruluğunu göstermeyenler
+52430 | وافتراق العلماء | Âlimlerin ihtilafı ve susulan haber
+52800 | وأما مظنون | Haber-i vâhid
+53060 | مسألة يجب العمل | Haber-i vâhidle amel
+53355 | و قوم فيما عمل | Haber-i vâhidin terk edildiği söylenen yerler
+53840 | و عبد الجبار | Aslın fer‘i yalanlaması
+54080 | وزيادة العدل | Adl râvinin ziyadesi
+54570 | وحذف بعض الخبر | Haberin bir kısmını hazfetmek; râvinin te’vili
+54950 | مسألة لا يقبل مجنون | Rivayeti kabul edilenler
+55220 | وشرط الراوي | Adâlet ve meçhul râvi
+55700 | وقد اضطرب | Büyük günah
+56060 | و القذف | Büyük günahlar (1)
+56440 | و قطيعة الرحم | Büyük günahlar (2)
+56770 | و الدياثة | Büyük günahlar (3)
+57110 | مسألة الإخبار عن | Rivayet ile şahitlik
+57380 | قال القاضي يثبت | Cerh ve ta‘dîl
+57690 | ومن التعديل | Ta‘dîl sayılan ve cerh sayılmayanlar
+57960 | مسألة الصحابي | Sahâbî
+58220 | على عدالة | Sahâbenin adâleti; mürsel
+58560 | وإن عضد | Mürselin desteklenmesi
+58800 | مسألة الأكثر على جواز | Hadisi mâna ile nakletmek
+59050 | مسألة الصحيح يحتج بقول | Sahâbînin rivayet sözleri
+59230 | خاتمة مستند | Rivayet yolları
+# ÜÇÜNCÜ KİTAP: İCMÂ
+59430 | الكتاب الثالث | İcmâın tarifi ve ehli
+59750 | و أنه لا بد من الكل | Herkesin ittifakı; sahâbe devri
+60000 | و إجماع كل | Medine ehlinin ve başkalarının icmâı
+60330 | و أن انقراض العصر | Asrın sona ermesi
+60620 | و أن اتفاقهم على | İhtilaftan sonra ittifak
+60850 | و التمسك بأقل | En az söylenen; sükûtî icmâ
+61150 | والصحيح حجة | Sükûtî icmâın hükmü
+61540 | و أنه قد يكون | İcmâın konusu ve dayanağı
+61740 | مسألة الصحيح إمكانه | İcmâın hücceti ve icmâa aykırılık
+62060 | و أنه يجوز إحداث | Yeni delil; ümmetin irtidadı
+62390 | خاتمة جاحد | İcmâı inkâr edenin hükmü
+# DÖRDÜNCÜ KİTAP: KIYAS
+62540 | الكتاب الرابع | Kıyasın tarifi ve hücceti
+62980 | و ابن عبدان | Kıyası bazı yerlerde kabul etmeyenler
+63430 | والصحيح حجة إلا | Kıyasın yürümediği yerler
+63720 | وأركانه أربعة | Kıyasın rükünleri: asıl
+64010 | الثاني حكم الأصل | Aslın hükmünün şartları (1)
+64290 | و غير فرع | Aslın hükmünün şartları (2)
+64890 | وكون الحكم متفقا | Aslın hükmünde ittifak
+65300 | الثالث الفرع | Fer‘ ve illetin onda bulunması
+65630 | والمختار قبول | Fer‘in şartları (1)
+66060 | ولا يكون منصوصا | Fer‘in şartları (2)
+66370 | الرابع العلة | İlletin tarifi
+66690 | و وصفا حقيقيا | İllet olan vasıflar
+66940 | ومن شروط الإلحاق | İlletin hikmeti içine alması
+67290 | ويجوز التعليل بما | Hikmeti bilinmeyen illet; kāsır illet
+67600 | ويصح التعليل بمجرد | İsimle ve birden çok illetle ta‘lîl
+68000 | والمختار وقوع حكمين | Bir illetle iki hüküm
+68240 | ومنها أن لا تعود | İlletin asla dönmesi
+68500 | و أن لا تخالف | İlletin öbür şartları
+68940 | أما انتفاء المعارض | Muârızın bulunmaması
+69300 | وللمستدل الدفع | Muârazayı savmak
+69690 | ويكفي رجحان | Vasfın üstünlüğü; mâniin illet oluşu
+69980 | مسالك العلة الأول | İlletin yolları: icmâ ve nas
+70340 | الثالث الإيماء | Îmâ
+70690 | وكترتيب الحكم | Îmânın öbür çeşitleri
+70990 | الرابع السبر | Sebr ve taksim
+71220 | فإن أبدى المعترض وصفا | Sebrde itiraz ve iptal yolları
+71440 | الخامس المناسبة | Münâsebet
+71690 | وقد يحصل المقصود | Maksadın gerçekleşmesi
+72020 | والمناسب ضروري | Zarûrî, hâcî, tahsînî
+72330 | ثم المناسب إن | Müessir, mülâyim, mürsel
+72680 | وليس منه مصلحة | Zarûrî küllî maslahat; münâsebetin bozulması
+72960 | السادس الشبه | Şebeh
+73150 | السابع الدوران | Deverân ve tard
+73420 | التاسع تنقيح | Tenkîhu’l-menât, ilgâü’l-fârik ve hâtime
+73690 | القوادح منها | Kādihler: nakz (1)
+74000 | والخلاف معنوي | Nakz (2)
+74250 | وليس له الاستدلال على تخلف | Nakz (3)
+74500 | ومنها الكسر | Kesr
+74790 | ومنها العكس | Aks
+75020 | ومنها عدم التأثير | Te’sirin bulunmaması (1)
+75250 | و في الحكم وهو | Te’sirin bulunmaması (2)
+75560 | ومنها القلب | Kalb (1)
+75860 | الثاني لإبطال مذهب | Kalb (2)
+76040 | ومنها القول بالموجب | Kavl bi’l-mûceb
+76330 | ومنها القدح في | Münâsebete itiraz ve fark
+76650 | ومنها فساد الوضع | Fesâd-ı vaz‘
+77025 | ومنها فساد الاعتبار | Fesâd-ı i‘tibâr ve illeti men etmek
+77440 | و منع حكم الأصل | Aslın hükmünü men etmek
+77800 | ومنها اختلاف الضابط | Zâbitin farklılığı; istifsar
+78230 | ومنها التقسيم | Taksim ve men
+78640 | خاتمة القياس من | Kıyasın yeri ve kısımları
+# BEŞİNCİ KİTAP: İSTİDLÂL
+78970 | الكتاب الخامس | İstidlâl
+79300 | مسألة الاستقراء | İstikrâ ve istishâb (1)
+79560 | ولا يحتج باستصحاب | İstishâb (2)
+79850 | مسألة لا يطالب | Nefyedenden delil istenir mi? Önceki şeriat
+80100 | مسألة حكم المنافع | Faydalı ve zararlı şeylerin aslı; istihsan
+80430 | مسألة قول الصحابي | Sahâbî kavli
+80930 | مسألة الإلهام | İlham ve fıkhın dayandığı kaideler
+# ALTINCI KİTAP: TEÂDÜL VE TERCİH
+81190 | الكتاب السادس | Delillerin denkliği
+81410 | وإن نقل عن مجتهد | Bir müctehidden iki söz
+81740 | والترجيح تقوية | Tercih ve iki delille amel
+82040 | فإن تعذر وعلم | Birleştirmek mümkün olmayınca
+82240 | مسألة يرجح بعلو | Senedle tercih (1)
+82600 | وكونه من أكابر | Senedle tercih (2)
+82790 | والقول فالفعل | Metinle tercih (1)
+83110 | وما كان فيه تهديد | Metinle tercih (2)
+83460 | والناقل عن الأصل | Hükmün medlûlüyle tercih
+83750 | والموافق دليلا | Dışarıdan bir delille tercih
+83935 | والإجماع على النص | İcmâların tercihi; kıyasların tercihi (1)
+84280 | والمقتضية احتياطا | Kıyasların tercihi (2)
+84560 | وفي المتعدية والقاصرة | Hadlerin tercihi
+# YEDİNCİ KİTAP: İCTİHAD
+84800 | الكتاب السابع | İctihad ve müctehid
+85150 | ويعتبر قال الشيخ | İctihadın şartları ve müctehidin dereceleri
+85560 | والصحيح جواز تجزؤ | İctihadın bölünmesi; Hz. Peygamber’in ictihadı
+85860 | مسألة المصيب في | İctihadda isabet
+86160 | مسألة لا ينقض | İctihadla verilen hükmün bozulması
+86420 | مسألة يجوز أن يقال | Tefvîz
+86590 | مسألة التقليد | Taklid
+86870 | مسألة إذا تكررت | Hâdisenin tekrarı; mefdûlü taklid
+87220 | ويجوز استفتاء | Fetva sorulacak kimse
+87480 | مسألة يجوز للقادر | Mezheple fetva; müctehidsiz zaman
+87720 | وإذا عمل العامي | Mezhebe bağlanmak ve ruhsatları aramak
+# USÛLÜ’D-DÎN
+88050 | مسألة اختلف في التقليد | Akaidde taklid
+88480 | فليجزم عقده | Âlemin hudûsu ve Allah’ın birliği
+88650 | واختلفوا هل يمكن | Tenzih; kader, ilim ve kudret
+88980 | لم يزل بأسمائه | Allah’ın isimleri ve sıfatları
+89340 | القرآن كلامه | Kelâm; sevap ve azap
+89660 | يراه المؤمنون | Rü’yet
+90095 | السعيد من كتبه | Saadet, rıza ve rızık
+90440 | بيده الهداية | Hidayet, tevfik ve lutuf
+90650 | أرسل الرب تعالى | Peygamberler ve mucize
+90860 | والإيمان تصديق | İman, İslâm ve ihsan
+91120 | والميت مؤمنا | Günahkâr mümin ve şefaat
+91330 | والنفس باقية | Nefis, acbü’z-zeneb ve ruh
+91545 | وكرامات الأولياء | Keramet, tekfir ve isyan
+91820 | ونعتقد أن عذاب | Kabir, haşir, sırat, mîzan
+92035 | والجنة والنار | Cennet ve cehennem; imâmet ve meâd
+92290 | ونعتقد أن خير | Hulefâ-yi râşidîn ve sahâbe
+92500 | و أن الشافعي | Mezhep imamları, Eş‘arî ve Cüneyd
+92820 | ومما لا يضر | Vücûd, ma‘dûm, isim ve müsemmâ
+93080 | و أن المرء يقول | İstisnalı iman; cevher ve hâl
+93340 | و أن النسب والإضافات | Nisbetler, araz ve zıtlar
+93620 | و أن أحد طرفي | Mümkün ve sebep
+93820 | والمكان قيل | Mekân ve zaman
+94080 | ويمتنع تداخل | Cisimler, illet ile ma‘lûl, lezzet
+# TASAVVUF HÂTİMESİ
+94400 | خاتمة أول الواجبات | İlk vâcip ve yüksek himmet
+94600 | ودنيء الهمة | Düşük himmet; hatıra gelen iş
+94950 | وحديث النفس | Hatıra, nefs-i emmâre ve tövbe
+95420 | وتصح ولو بعد | Tövbenin sıhhati ve şüpheli iş
+95600 | وكل واقع بقدرة | Kesb, tevekkül ve sebepler
+96030 | والموفق يبحث | Kitabın sonu
