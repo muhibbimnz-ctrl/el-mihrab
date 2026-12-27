@@ -58,11 +58,11 @@ var N = {
   ['🎧', 'Dinle ve tekrar et', 'Metni sesli dinle, cümleleri yüksek sesle tekrar et.'],
   ['🔤', 'Kelimeler', 'Bilmediğin kelimede “Anlamını göster”; kelimeleri cümle içinde öğren.'],
   ['✍️', 'Alıştırmalar', 'Doğru-yanlış ve diğer soruları çöz, “Kontrol et”, sonra “Sonraki gün”.']] },
- medrese: { ad: 'Medrese', renk: '#6b5a2c', s: [
-  ['🏛️', 'Medrese usûlü', 'Emsile, Binâ ve Avâmil sırasıyla okunur; biri bitmeden ötekine geçilmez.'],
-  ['🧠', 'Ezberle', 'Emsile çekimlerini ve kuralları yüksek sesle tekrar ederek ezberle.'],
-  ['🔍', 'Kur’an i‘râbı', 'Öğrendiğin kuralları Kur’an âyetlerinin i‘râbında uygula.'],
-  ['⏱️', 'Az ve düzenli', 'Her gün kısa bir ders, ertesi gün dünkünün tekrarı. Medrese usûlünde esas, az ve düzenli ilerlemektir.']] },
+ medrese: { ad: 'Medrese', renk: '#0f4735', sessiz: 1, s: [
+  ['', 'Kitabını seç', '“Başla” düğmesi üç soru sorar ve okuyacağın kitapları sıraya koyar. Dilersen bir ilme dokunup kitabını kendin seç.'],
+  ['', 'Her gün kaldığın yerden', 'Bugünkü dersin sayfanın en üstünde durur. “Derse devam et” seni kaldığın üniteye götürür.'],
+  ['', 'Tekrar et', 'Yanlış yaptığın sorular günü gelince yeniden çıkar. İlerlemeni “Durumum” sayfasında görürsün.'],
+  ['', 'Hocana sor', 'Burası bir hocanın yerini tutmaz. Takıldığın yerleri biriktir, hocana sor.']] },
  elifba: { ad: 'Kur’an Öğren', renk: '#0e5a43', s: [
   ['🔤', 'Dersler sırayla', 'Harflerden başla, dersleri sırayla bitir.'],
   ['🔊', 'Dinle', 'Harfin adını ve okunuşunu dinle; “Hepsini dinle” ile dersin tamamını çal.'],
@@ -160,7 +160,7 @@ function bosta(f) { var go = function () { (window.requestIdleCallback || functi
   if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); }
 window.Nasil = { ac: ac, gorulduMu: gorulduMu, gorulduYap: gorulduYap, bosta: bosta, N: N };
 if (B && N[B]) {
-  var bas = function () { bosta(function () { try { if (!document.querySelector('.nsl-b')) dugme(B); } catch (e) {} if (!gorulduMu(B)) ac(B); }); };
+  var bas = function () { bosta(function () { try { if (!document.querySelector('.nsl-b')) dugme(B); } catch (e) {} if (!N[B].sessiz && !gorulduMu(B)) ac(B); }); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bas); else bas();
 }
 })();

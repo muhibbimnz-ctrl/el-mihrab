@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Medrese ana sayfası yenilendi (28 Aralık 2026, sw v1211)
+- `medrese.js` `home()`: Bugünkü dersin (tek kart) → İlimler → Günün dersi → Kitaplar → Kur’an ve Arapça → Pekiştirme. Yeni gelene kart "Nereden başlayayım" (`medreseler.html#rehber`) açar; rehberdeki "… ile başla" ilk kitabı ve günlük planı hazırlar.
+- Ana sayfa Dünya Medreseleri kaydını (`localStorage.medreseler`) **yalnız okur**. `medreseler.html#devam` kalınan üniteyi açar.
+- "Öğrenme haritam" → **Durumum** (`#/harita`): ilerleme artık Dünya Medreseleri kaydından gelir, eski kayıtlar da sayılır. "Oyunlar" → **Alıştırmalar** (adres aynı).
+- `tools/medrese/ana-veri.mjs`: `medrese-ana-veri.js` (kitap adları, sayılar) ve `data/medrese-gunun.json` (70 günlük ders). `yayin.sh` her yayında yeniden üretir; kitap eklenince sayılar kendiliğinden düzelir. Günün dersi listesi değişirse `medrese-gunun.json?v=` artırılır.
+- `nasil.js?v=4`: Medrese tanıtımı kendiliğinden açılmaz (`sessiz`), “?” ile açılır. `medreseler.js?v=62`. Test: `KOK=dist node tools/guvenlik/medrese-ana.cjs`.
+
 ## Dünya Medreseleri: ders halkası, hocaya sor, belge, tarihçe ve harita (28 Aralık 2026, sw v1210)
 - **Ders halkası** (`#halka`, `functions/api/halka.js`, D1 `VAKIT_DB`: `halka`, `halka_uye`, `halka_engel`; tablolar ilk istekte kurulur): Google girişi gerekir. 8 harfli kodla girilir, en çok 30 kişi, kişi başı 10 halka. Üyeler yalnız takma adı ve okunan ünite sayısını görür; sayıyı telefon bildirir, puana girmez. Hesap silinince halkalardan da çıkılır (`hesap.js?v=13`), `gizlilik.html` güncellendi. `hesap.js` bu sayfada yalnız halka açılınca yüklenir.
 - **Hocaya sor** (`#sor`, `D.hs`): ünitede ve kitap sayfasında "Hocaya soracağım"; hepsi tek mesajla paylaşılır, cevap altına yazılır. Sunucuya gitmez.
