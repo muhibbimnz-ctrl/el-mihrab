@@ -148,7 +148,7 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-128 | Yıkanan şehitler, bâğî ve kendini öldüren | 1/463–465 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-129 | Korku namazı | 1/465–470 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-130 | Kâbe’nin içinde, üstünde ve çevresinde namaz | 1/470–474 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 1-131 | Zekâtın mânâsı ve farzlığı | 1/474–475 | evet | yapılmadı | yapılmadı |
+| 1-131 | Zekâtın mânâsı ve farzlığı | 1/474–475 | evet | yapıldı (27.12) | yapılmadı |
 | 1-132 | Zekât kime ve hangi malda farzdır | 1/475–479 | evet | yapılmadı | yapılmadı |
 | 1-133 | Ele geçmesi umulmayan mal ve zekâtta niyet | 1/479–481 | evet | yapılmadı | yapılmadı |
 | 1-134 | Develerin zekâtı ve zekât mektupları | 1/482–486 | evet | yapılmadı | yapılmadı |

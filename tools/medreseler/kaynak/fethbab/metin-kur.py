@@ -27,7 +27,9 @@ for f in sorted(glob.glob(K+'/sm/*.json')):
         if a not in t:print('DÜZELTME YERİ YOK',y,a)
         t=t.replace(a,b)
     t=re.sub(r'\s*\(\s*[٠-٩\d]+\s*\)','',t);t=re.sub(r'\.(\s?\.){4,}','',t)
+    t=re.sub(r'\s*\n\s*(?=[،؛])','',t)  # virgülle başlayan satır öncekinin devamıdır
     t=HM(t)
+    if t.startswith('===\n'):t=t[4:]  # metin bölümü boş sayfa: ayraç başta kalır
     mt,_,sr=t.partition('\n===\n') if '\n===' in t else ('','',t)
     C.setdefault(y.split('/')[0],[]).append('\n'.join(['@@'+y]+['%% '+l.strip() for l in mt.split('\n') if l.strip()]+[l.strip() for l in sr.split('\n') if l.strip()]))
 for c,L in C.items():open(f'{D}metin-{c}.txt','w',encoding='utf8').write('\n'.join(L)+'\n');print('cilt',c,len(L),'sayfa')
