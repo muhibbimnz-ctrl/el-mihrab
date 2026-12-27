@@ -537,61 +537,61 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 3-047 | Alâmetle teslim, faydalanma ve hayvan bulmak | 3/97–99 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 3-048 | Kaçak kölenin geri getirilmesi | 3/99–102 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 3-049 | Mefkūd | 3/103–105 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 3-050 | Kadılığın şartları, fısk ve rüşvet | 3/106–108 | evet | yapılmadı | yapılmadı |
-| 3-051 | Kadılığı istemek ve üstlenmek | 3/108–111 | evet | yapılmadı | yapılmadı |
-| 3-052 | Görevi devralmak, yetim malı ve kadının bilgisi | 3/111–112 | evet | yapılmadı | yapılmadı |
-| 3-053 | Mahkeme yeri, hediye ve davet | 3/112–114 | evet | yapılmadı | yapılmadı |
-| 3-054 | İki hasma eşit davranmak | 3/114–115 | evet | yapılmadı | yapılmadı |
-| 3-055 | Borçlunun hapsedilmesi | 3/115–117 | evet | yapılmadı | yapılmadı |
-| 3-056 | Kadının kadıya yazısı | 3/117–119 | evet | yapılmadı | yapılmadı |
-| 3-057 | Kadının kadılığı ve yerine vekil bırakmak | 3/119–120 | evet | yapılmadı | yapılmadı |
-| 3-058 | İçtihada açık meselede hüküm | 3/120–122 | evet | yapılmadı | yapılmadı |
-| 3-059 | Yalancı şahitlikle verilen hüküm | 3/122–123 | evet | yapılmadı | yapılmadı |
-| 3-060 | Gāib aleyhine hüküm | 3/123–124 | evet | yapılmadı | yapılmadı |
-| 3-061 | Hakem tayini | 3/124–125 | evet | yapılmadı | yapılmadı |
-| 3-062 | Yakını lehine hüküm, haber ve kadının sözü | 3/125–127 | evet | yapılmadı | yapılmadı |
-| 3-063 | Şahitliğin mahiyeti ve gerekliliği | 3/128–129 | evet | yapılmadı | yapılmadı |
-| 3-064 | Şahitlerin sayısı | 3/129–131 | evet | yapılmadı | yapılmadı |
-| 3-065 | Adalet ve şahitlerin tezkiyesi | 3/131–133 | evet | yapılmadı | yapılmadı |
-| 3-066 | Görmeden şahitlik: işitme, yazı ve elde bulundurma | 3/133–135 | evet | yapılmadı | yapılmadı |
-| 3-067 | Şahitliği kabul edilenler | 3/135–137 | evet | yapılmadı | yapılmadı |
-| 3-068 | Sünnetsiz, hadım, veled-i zina ve memurlar; âmâ, köle ve iftiracı | 3/138–139 | evet | yapılmadı | yapılmadı |
-| 3-069 | Töhmet ve fısk sebebiyle reddedilenler | 3/139–142 | evet | yapılmadı | yapılmadı |
-| 3-070 | Şahitleri cerhetmek | 3/142–143 | evet | yapılmadı | yapılmadı |
-| 3-071 | Şahitliğin davaya uyması ve şahitlerin birbirine uyması | 3/143–145 | evet | yapılmadı | yapılmadı |
-| 3-072 | Miras davasında şahitlik | 3/145–145 | evet | yapılmadı | yapılmadı |
-| 3-073 | Şahitlik üzerine şahitlik | 3/146–147 | evet | yapılmadı | yapılmadı |
-| 3-074 | Yalancı şahit | 3/147–148 | evet | yapılmadı | yapılmadı |
-| 3-075 | Şahitlikten dönmek | 3/148–150 | evet | yapılmadı | yapılmadı |
-| 3-076 | Fer‘, tezkiye eden, yemin ve kısas şahitlerinin dönmesi | 3/150–151 | evet | yapılmadı | yapılmadı |
-| 3-077 | İkrarın mahiyeti ve şartları | 3/152–153 | evet | yapılmadı | yapılmadı |
-| 3-078 | Miktarı kapalı ikrarlar | 3/153–154 | evet | yapılmadı | yapılmadı |
-| 3-079 | Borç, emanet ve sayı bildiren sözler | 3/154–156 | evet | yapılmadı | yapılmadı |
-| 3-080 | Kap ve ekler, ana karnındaki çocuk, muhayyerlik | 3/156–157 | evet | yapılmadı | yapılmadı |
-| 3-081 | İkrarda istisna | 3/157–158 | evet | yapılmadı | yapılmadı |
-| 3-082 | Hastanın ikrarı | 3/158–160 | evet | yapılmadı | yapılmadı |
-| 3-083 | Nesep ikrarı ve ortak borçta ikrar | 3/160–161 | evet | yapılmadı | yapılmadı |
-| 3-084 | Davanın tarifi ve sıhhat şartları | 3/162–164 | evet | yapılmadı | yapılmadı |
-| 3-085 | Soru, beyyine ve yeminden kaçınma | 3/164–166 | evet | yapılmadı | yapılmadı |
-| 3-086 | Yemin verdirilmeyen davalar | 3/166–167 | evet | yapılmadı | yapılmadı |
-| 3-087 | Hazır beyyine, kefil ve hasmın yanında bulunma | 3/167–168 | evet | yapılmadı | yapılmadı |
-| 3-088 | Yeminin şekli ve ağırlaştırılması | 3/168–169 | evet | yapılmadı | yapılmadı |
-| 3-089 | Yeminin konusu, fidyesi ve hakkını ele geçirme | 3/169–171 | evet | yapılmadı | yapılmadı |
-| 3-090 | Alıcı ile satıcının karşılıklı yemini | 3/171–173 | evet | yapılmadı | yapılmadı |
-| 3-091 | Malın helâkinden sonra ve icârede ihtilaf | 3/173–175 | evet | yapılmadı | yapılmadı |
-| 3-092 | Ev eşyasında ihtilaf ve davanın elden savılması | 3/175–176 | evet | yapılmadı | yapılmadı |
-| 3-093 | Elinde bulunduranla dışarıdakinin beyyinesi | 3/176–177 | evet | yapılmadı | yapılmadı |
-| 3-094 | Nikâh ve satın alma davalarında iki beyyine | 3/177–179 | evet | yapılmadı | yapılmadı |
-| 3-095 | Evin hepsi ile yarısı ve yavrulama davası | 3/179–180 | evet | yapılmadı | yapılmadı |
-| 3-096 | Elin kime ait olduğu | 3/180–181 | evet | yapılmadı | yapılmadı |
-| 3-097 | Satılan cariyenin çocuğunda nesep davası | 3/182–183 | evet | yapılmadı | yapılmadı |
-| 3-098 | Kocasının ölüm haberiyle evlenen kadının çocuğu | 3/183–184 | evet | yapılmadı | yapılmadı |
-| 3-099 | Sulhun mahiyeti ve cevazı | 3/185–185 | evet | yapılmadı | yapılmadı |
-| 3-100 | İkrarla sulh: satış ve icâre gibi olması | 3/185–187 | evet | yapılmadı | yapılmadı |
-| 3-101 | Susma ve inkârla sulh | 3/187–188 | evet | yapılmadı | yapılmadı |
-| 3-102 | Sulh yapılabilen ve yapılamayan davalar | 3/188–190 | evet | yapılmadı | yapılmadı |
-| 3-103 | Vekilin ve fuzûlînin sulhu | 3/190–191 | evet | yapılmadı | yapılmadı |
-| 3-104 | Borçtan sulh | 3/191–193 | evet | yapılmadı | yapılmadı |
+| 3-050 | Kadılığın şartları, fısk ve rüşvet | 3/106–108 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-051 | Kadılığı istemek ve üstlenmek | 3/108–111 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-052 | Görevi devralmak, yetim malı ve kadının bilgisi | 3/111–112 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-053 | Mahkeme yeri, hediye ve davet | 3/112–114 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-054 | İki hasma eşit davranmak | 3/114–115 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-055 | Borçlunun hapsedilmesi | 3/115–117 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-056 | Kadının kadıya yazısı | 3/117–119 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-057 | Kadının kadılığı ve yerine vekil bırakmak | 3/119–120 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-058 | İçtihada açık meselede hüküm | 3/120–122 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-059 | Yalancı şahitlikle verilen hüküm | 3/122–123 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-060 | Gāib aleyhine hüküm | 3/123–124 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-061 | Hakem tayini | 3/124–125 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-062 | Yakını lehine hüküm, haber ve kadının sözü | 3/125–127 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-063 | Şahitliğin mahiyeti ve gerekliliği | 3/128–129 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-064 | Şahitlerin sayısı | 3/129–131 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-065 | Adalet ve şahitlerin tezkiyesi | 3/131–133 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-066 | Görmeden şahitlik: işitme, yazı ve elde bulundurma | 3/133–135 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-067 | Şahitliği kabul edilenler | 3/135–137 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-068 | Sünnetsiz, hadım, veled-i zina ve memurlar; âmâ, köle ve iftiracı | 3/138–139 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-069 | Töhmet ve fısk sebebiyle reddedilenler | 3/139–142 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-070 | Şahitleri cerhetmek | 3/142–143 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-071 | Şahitliğin davaya uyması ve şahitlerin birbirine uyması | 3/143–145 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-072 | Miras davasında şahitlik | 3/145–145 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-073 | Şahitlik üzerine şahitlik | 3/146–147 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-074 | Yalancı şahit | 3/147–148 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-075 | Şahitlikten dönmek | 3/148–150 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-076 | Fer‘, tezkiye eden, yemin ve kısas şahitlerinin dönmesi | 3/150–151 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-077 | İkrarın mahiyeti ve şartları | 3/152–153 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-078 | Miktarı kapalı ikrarlar | 3/153–154 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-079 | Borç, emanet ve sayı bildiren sözler | 3/154–156 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-080 | Kap ve ekler, ana karnındaki çocuk, muhayyerlik | 3/156–157 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-081 | İkrarda istisna | 3/157–158 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-082 | Hastanın ikrarı | 3/158–160 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-083 | Nesep ikrarı ve ortak borçta ikrar | 3/160–161 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-084 | Davanın tarifi ve sıhhat şartları | 3/162–164 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-085 | Soru, beyyine ve yeminden kaçınma | 3/164–166 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-086 | Yemin verdirilmeyen davalar | 3/166–167 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-087 | Hazır beyyine, kefil ve hasmın yanında bulunma | 3/167–168 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-088 | Yeminin şekli ve ağırlaştırılması | 3/168–169 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-089 | Yeminin konusu, fidyesi ve hakkını ele geçirme | 3/169–171 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-090 | Alıcı ile satıcının karşılıklı yemini | 3/171–173 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-091 | Malın helâkinden sonra ve icârede ihtilaf | 3/173–175 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-092 | Ev eşyasında ihtilaf ve davanın elden savılması | 3/175–176 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-093 | Elinde bulunduranla dışarıdakinin beyyinesi | 3/176–177 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-094 | Nikâh ve satın alma davalarında iki beyyine | 3/177–179 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-095 | Evin hepsi ile yarısı ve yavrulama davası | 3/179–180 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-096 | Elin kime ait olduğu | 3/180–181 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-097 | Satılan cariyenin çocuğunda nesep davası | 3/182–183 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-098 | Kocasının ölüm haberiyle evlenen kadının çocuğu | 3/183–184 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-099 | Sulhun mahiyeti ve cevazı | 3/185–185 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-100 | İkrarla sulh: satış ve icâre gibi olması | 3/185–187 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-101 | Susma ve inkârla sulh | 3/187–188 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-102 | Sulh yapılabilen ve yapılamayan davalar | 3/188–190 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-103 | Vekilin ve fuzûlînin sulhu | 3/190–191 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-104 | Borçtan sulh | 3/191–193 | evet | yapıldı (27.12) | yapıldı (27.12) |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
