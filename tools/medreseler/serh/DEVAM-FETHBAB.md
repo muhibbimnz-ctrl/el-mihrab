@@ -202,76 +202,76 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-182 | İtikâfın en azı ve Kadir gecesi | 1/594–595 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-183 | İtikâfta mescitten çıkmak | 1/595–597 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-184 | İtikâfı bozan; kadının itikâfı; itikâf adamak | 1/597–599 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 1-185 | Hac: mânası, farz oluşu; hür, Müslüman ve mükellef olmak | 1/600–601 | evet | yapılmadı | yapılmadı |
-| 1-186 | Haccın farz olması için sıhhat, azık ve binek | 1/601–604 | evet | yapılmadı | yapılmadı |
-| 1-187 | Yol emniyeti; kadının mahremi | 1/604–606 | evet | yapılmadı | yapılmadı |
-| 1-188 | Haccın ömürde bir defa ve hemen farz olması; çocuğun ve kölenin ihramı | 1/606–608 | evet | yapılmadı | yapılmadı |
-| 1-189 | Haccın farzları ve vâcipleri | 1/608–611 | evet | yapılmadı | yapılmadı |
-| 1-190 | Haccın sünnetleri; metinde sayılmayan vâcipler | 1/611–615 | evet | yapılmadı | yapılmadı |
-| 1-191 | Hac ayları; umrenin hükmü ve vakti | 1/615–618 | evet | yapılmadı | yapılmadı |
-| 1-192 | Mîkatlar: nerede ihrama girilir | 1/618–620 | evet | yapılmadı | yapılmadı |
-| 1-193 | Mîkatı ihramsız geçmek; mîkatın içinde ve Mekke’de oturanın ihram yeri | 1/620–623 | evet | yapılmadı | yapılmadı |
-| 1-194 | İhrama hazırlık: temizlik, elbise, koku ve namaz | 1/623–626 | evet | yapılmadı | yapılmadı |
-| 1-195 | Niyet ve telbiye | 1/626–629 | evet | yapılmadı | yapılmadı |
-| 1-196 | İhramın yasakları: ilişki, günah, çekişme ve av | 1/629–631 | evet | yapılmadı | yapılmadı |
-| 1-197 | İhramlının yüzünü ve başını örtmesi; saç, sakal ve tıraş | 1/631–632 | evet | yapılmadı | yapılmadı |
-| 1-198 | İhramlının giyemeyeceği elbise | 1/632–634 | evet | yapılmadı | yapılmadı |
-| 1-199 | İhramlıya mubah olanlar; telbiyeyi çok getirmek | 1/634–637 | evet | yapılmadı | yapılmadı |
-| 1-200 | Mekke’ye ve Mescid-i Harâm’a giriş | 1/637–639 | evet | yapılmadı | yapılmadı |
-| 1-201 | Hacerülesved’i selamlamak | 1/639–642 | evet | yapılmadı | yapılmadı |
-| 1-202 | Kudûm tavafı ve Hatîm | 1/642–643 | evet | yapılmadı | yapılmadı |
-| 1-203 | Tavafta remel, ıztıbâ ve dua | 1/643–646 | evet | yapılmadı | yapılmadı |
-| 1-204 | Rüknülyemânî; tavaf namazı | 1/646–649 | evet | yapılmadı | yapılmadı |
-| 1-205 | Safâ ile Merve arasında sa‘y | 1/649–651 | evet | yapılmadı | yapılmadı |
-| 1-206 | Mekke’de ihramlı kalmak; hutbeler; Mina’ya çıkış | 1/651–653 | evet | yapılmadı | yapılmadı |
-| 1-207 | Arafat’ta öğle ile ikindiyi birleştirmek ve vakfe | 1/653–655 | evet | yapılmadı | yapılmadı |
-| 1-208 | Vakfenin vakti ve yeten miktarı | 1/655–656 | evet | yapılmadı | yapılmadı |
-| 1-209 | Müzdelife’de akşam ile yatsı | 1/656–659 | evet | yapılmadı | yapılmadı |
-| 1-210 | Müzdelife vakfesi | 1/659–660 | evet | yapılmadı | yapılmadı |
-| 1-211 | Akabe cemresini taşlamak | 1/660–662 | evet | yapılmadı | yapılmadı |
-| 1-212 | Bayram günü taşlamanın vakti; kurban, tıraş ve ihramdan çıkış | 1/662–664 | evet | yapılmadı | yapılmadı |
-| 1-213 | Ziyaret tavafı | 1/664–665 | evet | yapılmadı | yapılmadı |
-| 1-214 | Teşrik günlerinde taşlama ve Mina’da kalmak | 1/665–667 | evet | yapılmadı | yapılmadı |
-| 1-215 | Muhassab’a inmek ve vedâ tavafı | 1/667–670 | evet | yapılmadı | yapılmadı |
-| 1-216 | Mültezem ve Mescid-i Harâm’dan ayrılış | 1/670–671 | evet | yapılmadı | yapılmadı |
-| 1-217 | Hacda kadınlara ait hükümler | 1/671–672 | evet | yapılmadı | yapılmadı |
-| 1-218 | Haccı kaçıran; kurbanlığa gerdanlık takmak | 1/672–673 | evet | yapılmadı | yapılmadı |
-| 1-219 | Kırân: hangi hac daha faziletlidir? | 1/673–676 | evet | yapılmadı | yapılmadı |
-| 1-220 | Kırânın delilleri; rivayetleri birleştirmek | 1/676–678 | evet | yapılmadı | yapılmadı |
-| 1-221 | Kırânın yapılışı; bir tavaf mı, iki tavaf mı? | 1/678–680 | evet | yapılmadı | yapılmadı |
-| 1-222 | Kırân kurbanı ve bulamayanın orucu | 1/680–682 | evet | yapılmadı | yapılmadı |
-| 1-223 | Temettû haccı | 1/682–684 | evet | yapılmadı | yapılmadı |
-| 1-224 | Hedy sürerek temettû | 1/684–685 | evet | yapılmadı | yapılmadı |
-| 1-225 | Mekkelinin haccı; temettûun şartları | 1/685–687 | evet | yapılmadı | yapılmadı |
-| 1-226 | Bozulan nüsükü sürdürmek; iki nüsüke birden ihram | 1/687–688 | evet | yapılmadı | yapılmadı |
-| 1-227 | Cinayetler: koku ve yağ sürünmek | 1/688–690 | evet | yapılmadı | yapılmadı |
-| 1-228 | Dikişli giymek ve baş örtmek | 1/690–692 | evet | yapılmadı | yapılmadı |
-| 1-229 | Tıraş olmak ve tırnak kesmek | 1/692–694 | evet | yapılmadı | yapılmadı |
-| 1-230 | Tavafta abdestsizlik; vâcibi bırakmak ve sırayı bozmak | 1/694–696 | evet | yapılmadı | yapılmadı |
-| 1-231 | “Sakıncası yok” hadisi; farz tavafı eksik yahut cünüp yapmak | 1/696–697 | evet | yapılmadı | yapılmadı |
-| 1-232 | Sadaka gerektiren cinayetler | 1/697–699 | evet | yapılmadı | yapılmadı |
-| 1-233 | Mâzeretle işlenen cinayetin fidyesi | 1/699–700 | evet | yapılmadı | yapılmadı |
-| 1-234 | İhramda cinsî münasebet | 1/700–703 | evet | yapılmadı | yapılmadı |
-| 1-235 | Avret açık, ters ve binekli tavaf | 1/703–704 | evet | yapılmadı | yapılmadı |
-| 1-236 | Av cezası: kimlere, hangi hayvan için gerekir | 1/704–705 | evet | yapılmadı | yapılmadı |
-| 1-237 | Av cezasının ödenmesi: hedy, yiyecek, oruç | 1/705–707 | evet | yapılmadı | yapılmadı |
-| 1-238 | Avı göstermenin delili; “denk” ne demektir | 1/707–709 | evet | yapılmadı | yapılmadı |
-| 1-239 | Avı yaralamak, yumurtasını kırmak; Harem avı | 1/709–710 | evet | yapılmadı | yapılmadı |
-| 1-240 | Harem’in ağacı ve otu | 1/710–714 | evet | yapılmadı | yapılmadı |
-| 1-241 | Bit ve çekirge; öldürülmesinde ceza olmayanlar | 1/714–718 | evet | yapılmadı | yapılmadı |
-| 1-242 | Evcil hayvan kesmek; ihramlının av eti yemesi | 1/718–721 | evet | yapılmadı | yapılmadı |
-| 1-243 | Harem’e avla girmek; avı salmak ve satmak | 1/721–723 | evet | yapılmadı | yapılmadı |
-| 1-244 | İki ihramlının avı; kırân yapanın cezası; ihramlının kestiği av | 1/723–725 | evet | yapılmadı | yapılmadı |
-| 1-245 | Medine avı; Mekke ile Medine’nin fazileti | 1/725–726 | evet | yapılmadı | yapılmadı |
-| 1-246 | İhsâr: sebepleri | 1/726–727 | evet | yapılmadı | yapılmadı |
-| 1-247 | İhsârda hedy göndermek ve ihramdan çıkmak | 1/727–729 | evet | yapılmadı | yapılmadı |
-| 1-248 | İhsârdan sonra kaza; ihsârın kalkması | 1/729–730 | evet | yapılmadı | yapılmadı |
-| 1-249 | Bedel hac | 1/731–732 | evet | yapılmadı | yapılmadı |
-| 1-250 | Sevap bağışlamak; bedel haccın şartları | 1/732–734 | evet | yapılmadı | yapılmadı |
-| 1-251 | Bedel hacda kurbanlar, tazmin ve yolda ölüm | 1/734–737 | evet | yapılmadı | yapılmadı |
-| 1-252 | Hedy: hangi hayvan, nerede, ne zaman; etinin yenmesi | 1/737–739 | evet | yapılmadı | yapılmadı |
-| 1-253 | Hedye binmek, sağmak; yolda helâk olan yahut kusurlanan hedy | 1/739–741 | evet | yapılmadı | yapılmadı |
-| 1-254 | Vakfe günü hakkında şahitlik; yürüyerek hac adağı | 1/741–743 | evet | yapılmadı | yapılmadı |
+| 1-185 | Hac: mânası, farz oluşu; hür, Müslüman ve mükellef olmak | 1/600–601 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-186 | Haccın farz olması için sıhhat, azık ve binek | 1/601–604 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-187 | Yol emniyeti; kadının mahremi | 1/604–606 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-188 | Haccın ömürde bir defa ve hemen farz olması; çocuğun ve kölenin ihramı | 1/606–608 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-189 | Haccın farzları ve vâcipleri | 1/608–611 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-190 | Haccın sünnetleri; metinde sayılmayan vâcipler | 1/611–615 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-191 | Hac ayları; umrenin hükmü ve vakti | 1/615–618 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-192 | Mîkatlar: nerede ihrama girilir | 1/618–620 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-193 | Mîkatı ihramsız geçmek; mîkatın içinde ve Mekke’de oturanın ihram yeri | 1/620–623 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-194 | İhrama hazırlık: temizlik, elbise, koku ve namaz | 1/623–626 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-195 | Niyet ve telbiye | 1/626–629 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-196 | İhramın yasakları: ilişki, günah, çekişme ve av | 1/629–631 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-197 | İhramlının yüzünü ve başını örtmesi; saç, sakal ve tıraş | 1/631–632 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-198 | İhramlının giyemeyeceği elbise | 1/632–634 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-199 | İhramlıya mubah olanlar; telbiyeyi çok getirmek | 1/634–637 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-200 | Mekke’ye ve Mescid-i Harâm’a giriş | 1/637–639 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-201 | Hacerülesved’i selamlamak | 1/639–642 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-202 | Kudûm tavafı ve Hatîm | 1/642–643 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-203 | Tavafta remel, ıztıbâ ve dua | 1/643–646 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-204 | Rüknülyemânî; tavaf namazı | 1/646–649 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-205 | Safâ ile Merve arasında sa‘y | 1/649–651 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-206 | Mekke’de ihramlı kalmak; hutbeler; Mina’ya çıkış | 1/651–653 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-207 | Arafat’ta öğle ile ikindiyi birleştirmek ve vakfe | 1/653–655 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-208 | Vakfenin vakti ve yeten miktarı | 1/655–656 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-209 | Müzdelife’de akşam ile yatsı | 1/656–659 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-210 | Müzdelife vakfesi | 1/659–660 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-211 | Akabe cemresini taşlamak | 1/660–662 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-212 | Bayram günü taşlamanın vakti; kurban, tıraş ve ihramdan çıkış | 1/662–664 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-213 | Ziyaret tavafı | 1/664–665 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-214 | Teşrik günlerinde taşlama ve Mina’da kalmak | 1/665–667 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-215 | Muhassab’a inmek ve vedâ tavafı | 1/667–670 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-216 | Mültezem ve Mescid-i Harâm’dan ayrılış | 1/670–671 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-217 | Hacda kadınlara ait hükümler | 1/671–672 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-218 | Haccı kaçıran; kurbanlığa gerdanlık takmak | 1/672–673 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-219 | Kırân: hangi hac daha faziletlidir? | 1/673–676 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-220 | Kırânın delilleri; rivayetleri birleştirmek | 1/676–678 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-221 | Kırânın yapılışı; bir tavaf mı, iki tavaf mı? | 1/678–680 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-222 | Kırân kurbanı ve bulamayanın orucu | 1/680–682 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-223 | Temettû haccı | 1/682–684 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-224 | Hedy sürerek temettû | 1/684–685 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-225 | Mekkelinin haccı; temettûun şartları | 1/685–687 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-226 | Bozulan nüsükü sürdürmek; iki nüsüke birden ihram | 1/687–688 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-227 | Cinayetler: koku ve yağ sürünmek | 1/688–690 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-228 | Dikişli giymek ve baş örtmek | 1/690–692 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-229 | Tıraş olmak ve tırnak kesmek | 1/692–694 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-230 | Tavafta abdestsizlik; vâcibi bırakmak ve sırayı bozmak | 1/694–696 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-231 | “Sakıncası yok” hadisi; farz tavafı eksik yahut cünüp yapmak | 1/696–697 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-232 | Sadaka gerektiren cinayetler | 1/697–699 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-233 | Mâzeretle işlenen cinayetin fidyesi | 1/699–700 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-234 | İhramda cinsî münasebet | 1/700–703 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-235 | Avret açık, ters ve binekli tavaf | 1/703–704 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-236 | Av cezası: kimlere, hangi hayvan için gerekir | 1/704–705 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-237 | Av cezasının ödenmesi: hedy, yiyecek, oruç | 1/705–707 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-238 | Avı göstermenin delili; “denk” ne demektir | 1/707–709 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-239 | Avı yaralamak, yumurtasını kırmak; Harem avı | 1/709–710 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-240 | Harem’in ağacı ve otu | 1/710–714 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-241 | Bit ve çekirge; öldürülmesinde ceza olmayanlar | 1/714–718 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-242 | Evcil hayvan kesmek; ihramlının av eti yemesi | 1/718–721 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-243 | Harem’e avla girmek; avı salmak ve satmak | 1/721–723 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-244 | İki ihramlının avı; kırân yapanın cezası; ihramlının kestiği av | 1/723–725 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-245 | Medine avı; Mekke ile Medine’nin fazileti | 1/725–726 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-246 | İhsâr: sebepleri | 1/726–727 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-247 | İhsârda hedy göndermek ve ihramdan çıkmak | 1/727–729 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-248 | İhsârdan sonra kaza; ihsârın kalkması | 1/729–730 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-249 | Bedel hac | 1/731–732 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-250 | Sevap bağışlamak; bedel haccın şartları | 1/732–734 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-251 | Bedel hacda kurbanlar, tazmin ve yolda ölüm | 1/734–737 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-252 | Hedy: hangi hayvan, nerede, ne zaman; etinin yenmesi | 1/737–739 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-253 | Hedye binmek, sağmak; yolda helâk olan yahut kusurlanan hedy | 1/739–741 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-254 | Vakfe günü hakkında şahitlik; yürüyerek hac adağı | 1/741–743 | evet | yapıldı (27.12) | yapıldı (27.12) |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
