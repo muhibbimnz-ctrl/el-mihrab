@@ -2,6 +2,7 @@
 metin/SSS.txt (Arapça; her satır bir parça) + unite/SSS-NNN.txt (tercüme) → data/medreseler/serh/nesefi/<n>.json + serh/nesefi.json
 unite biçimi:  # 2:1-5 | konu    · b: sûre bilgisi    · @5 (veya @6-7; @0 sûre başlığı)
  Her düz satır, metindeki sıradaki parçanın tercümesidir; parça sayısı ile satır sayısı eşit değilse derlenmez. {…} âyetin mânâsı · ¦…¦ beyit
+ kur.py 3 4 → yalnız o sûreleri denetler, hiçbir dosyaya yazmaz (003-001 gibi ünite adı da olur).
  k: bir önceki parçanın izahı … [[ksf 1/10|sayfadaki ibare]]. el-İklîl (ikl) sayfaları tarayıcıda okunur: iklil.js; onaylananlar dogrulanan.json'a işlenir."""
 import json,re,sys,os,glob,importlib.util
 D='tools/medreseler/kaynak/nesefi/';C='data/medreseler/serh/nesefi'
@@ -36,7 +37,7 @@ def say(s):
     return SY[s]
 def metin(s):
     M={};c=None
-    for l in open(f'{D}metin/{s:03d}.txt',encoding='utf8'):
+    for l in (l for f in sorted(glob.glob(f'{D}metin/{s:03d}*.txt')) if 'fark' not in f for l in open(f,encoding='utf8')):
         l=l.strip()
         if not l:continue
         m=re.match(r'@(\d+):(\d+)(?:-(\d+))?$',l)
@@ -54,7 +55,10 @@ def lafiz(s,n,m,L,yer):
             if not x:continue
             if j%2==0:P.append(['m',x]);continue
             if x=='آمين':P.append(['k',x]);continue
-            K=[w for w in (MK.isk(z) for z in x.replace('*',' ').split()) if w];p=MK.bul(W,i,K,200);p=p if p>=0 else MK.bul(W,0,K,999)
+            K0=[MK.isk(z) for z in x.replace('*',' ').split() if MK.isk(z) or re.search('[\u0621-\u064a]',z)];K1=[w for w in K0 if w];p=-1
+            for K,b,n_ in((K0,i,200),(K1,i,200),(K0,0,999),(K1,0,999)):
+                p=MK.bul(W,b,K,n_) if K else -1
+                if p>=0:break
             if p<0:HATA.append(f'{yer} LAFIZ MUSHAFTA YOK {x}');P.append(['k',x]);continue
             i=p+len(K);P.append(['k',' '.join(w[1] for w in W[p:i])])
         R.append(P)
@@ -78,7 +82,8 @@ def oku(f):
             c['f'][-1][1].append((l[3:],y))
         else:c['f'].append(((l,y),[]))
     return U
-U=[oku(f) for f in sorted(glob.glob(D+'unite/*.txt'))];Z=[];kel=izk=ds=ark=0;kisa=[];son={}
+SEC=[x if '-' in x else f'{int(x):03d}-' for x in sys.argv[1:]]
+U=[oku(f) for f in sorted(glob.glob(D+'unite/*.txt')) if not SEC or any(os.path.basename(f).startswith(x) for x in SEC)];Z=[];kel=izk=ds=ark=0;kisa=[];son={}
 for u in U:
     s=u['s'];M=metin(s);n=[0]
     def isle(t,y,L):
@@ -111,6 +116,12 @@ for u in U:
         z['o'].append(o)
     if bek!=u['b']+1:HATA.append(f'{s}:{u["a"]} ünite {u["b"]}de bitmeli, {bek-1}de bitti')
     Z.append(z)
+def rapor():
+    print(len(Z),'ünite',sum(o['m']-o['n']+1 for z in Z for o in z['o'] if z['s'] and o['n']),'âyet',ark,'Arapça',kel,'tercüme',izk,'izah kelimesi',ds,'dipnot · hata',len(HATA))
+    for h in HATA:print(' ',h)
+    if kisa:print('KISA TERCÜME?',*kisa,sep='\n  ')
+    sys.exit(1 if HATA else 0)
+if SEC:rapor()
 mk=D+'mukaddime.txt'
 if Z and os.path.exists(mk):Z[0]['mk']=[tr_(l.strip()) for l in open(mk,encoding='utf8') if l.strip()]
 os.makedirs(C,exist_ok=True);yz=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
@@ -119,7 +130,4 @@ for i,z in enumerate(Z):yz(f'{C}/{i}.json',z)
 yz(C+'.json',[{'s':z['s'],'a':z['a'],'b':z['b'],'t':(f'{SURE[z["s"]]} {z["a"]}'+(f'-{z["b"]}' if z['b']>z['a'] else '')+': ' if z['s'] else '')+z['t']} for z in Z])
 json.dump(sorted(OK),open(OB,'w',encoding='utf8'),ensure_ascii=False,indent=0)
 json.dump([[q,nz(q.partition('|')[2])] for q in IKL],open('/tmp/iklil-bekleyen.json','w',encoding='utf8'),ensure_ascii=False)
-print(len(Z),'ünite',sum(o['m']-o['n']+1 for z in Z for o in z['o'] if z['s'] and o['n']),'âyet',ark,'Arapça',kel,'tercüme',izk,'izah kelimesi',ds,'dipnot · hata',len(HATA))
-for h in HATA:print(' ',h)
-if kisa:print('KISA TERCÜME?',*kisa,sep='\n  ')
-sys.exit(1 if HATA else 0)
+rapor()
