@@ -21,7 +21,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 
 ## Durum
 <!--DURUM-->
-- Yazılan son ünite: 044 (Teyemmümden sonra kazâ). Sıradaki: hayız babı (Muğnî 1/277)
+- Yazılan son ünite: 061 (Engelin vakit sonunda kalkması, vakit başında gelmesi). Sıradaki: ezan faslı (Muğnî 1/316)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 - `minhactalib-unite/00.txt` geçicidir; gerçek mukaddime birinci cilt bitince yazılır.
