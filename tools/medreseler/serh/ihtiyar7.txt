@@ -1,465 +1,4 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 3-057
-## الْوَاحِدُ يَتَوَلَّى طَرَفَيِ الْعَقْدِ | Tek kişinin nikâhın iki tarafını üstlenmesi ve fuzûlînin nikâhı
-g: Nikâhı tek kişi iki taraf adına kıyabilir mi? Yetkisi olmayan birinin kıydığı nikâh ne olur?
-bs: Tek kişinin iki tarafı üstlenmesi
-p: قَالَ: (وَالْوَاحِدُ يَتَوَلَّى طَرَفَيِ الْعَقْدِ وَلِيًّا كَانَ أَوْ وَكِيلًا، أَوْ وَلِيًّا وَوَكِيلًا، أَوْ أَصِيلًا وَوَكِيلًا، أَوْ وَلِيًّا وَأَصِيلًا). أَمَّا الْوَلِيُّ مِنَ الْجَانِبَيْنِ كَمَنْ زَوَّجَ ابْنَ ابْنِهِ بِنْتَ ابْنٍ لَهُ آخَرَ، أَوْ بِنْتَ أَخِيهِ ابْنَ أَخٍ لَهُ آخَرَ، أَوْ أَمَتَهُ عَبْدَهُ، وَنَحْوَ ذَلِكَ.
-p: وَالْوَكِيلُ ظَاهِرٌ. وَأَمَّا الْوَلِيُّ وَالْوَكِيلُ بِأَنْ وَكَّلَهُ رَجُلٌ أَنْ يُزَوِّجَهُ بِنْتَهُ الصَّغِيرَةَ، أَوْ وَكَّلَتْهُ امْرَأَةٌ أَنْ يُزَوِّجَهَا مِنِ ابْنِهِ الصَّغِيرِ. وَأَمَّا الْوَكِيلُ وَالْأَصِيلُ بِأَنْ وَكَّلَتْهُ امْرَأَةٌ أَنْ يُزَوِّجَهَا مِنْ نَفْسِهِ. وَأَمَّا الْوَلِيُّ وَالْأَصِيلُ أَنْ يُزَوِّجَ ابْنَةَ عَمِّهِ الصَّغِيرَةَ مِنْ نَفْسِهِ.
-p: وَصُورَتُهُ أَنْ يَقُولَ: اشْهَدُوا أَنِّي زَوَّجْتُ فُلَانَةَ مِنْ فُلَانٍ، أَوْ فُلَانَةَ مِنِّي، أَوْ تَزَوَّجْتُ فُلَانَةَ، وَلَا يَحْتَاجُ إِلَى الْقَبُولِ؛ لِأَنَّهُ تَضَمَّنَ الشَّطْرَيْنِ. وَقَالَ زُفَرُ: لَا يَجُوزُ ذَلِكَ؛ لِأَنَّهُ لَا يُمْكِنُ أَنْ يَكُونَ الْوَاحِدُ مُمَلِّكًا مُمْتَلِكًا كَالْبَيْعِ.
-p: وَلَنَا: أَنَّهُ مَعْبَرٌ وَسَفِيرٌ، وَالْمَانِعُ مِنْ ذَلِكَ فِي الْبَيْعِ رُجُوعُ الْحُقُوقِ إِلَى الْعَاقِدِ فَيَجْرِي فِيهِ التَّمَانُعُ؛ لِأَنَّهُ لَا يُمْكِنُ أَنْ يَكُونَ الْوَاحِدُ مُطَالِبًا وَمُطَالَبًا فِي حَقٍّ وَاحِدٍ، وَهُنَا الْحُقُوقُ لَا تَرْجِعُ إِلَيْهِ فَلَا تَمَانُعَ. قَالَ: (وَيَنْعَقِدُ نِكَاحُ الْفُضُولِيِّ مَوْقُوفًا كَالْبَيْعِ إِذَا كَانَ مِنْ جَانِبٍ وَاحِدٍ. أَمَّا مِنْ جَانِبَيْنِ ‹س›، أَوْ فُضُولِيًّا مِنْ جَانِبٍ أَصِيلًا مِنْ جَانِبٍ - فَلَا).
-t: Müellif dedi ki: {Tek kişi akdin iki tarafını üstlenir; veli veya vekil, yahut veli ve vekil, yahut asıl ve vekil, yahut veli ve asıl olur.} İki taraftan veli, oğlunun oğlunu öbür oğlunun kızıyla, kardeşinin kızını öbür kardeşinin oğluyla, cariyesini kölesiyle evlendiren ve benzeridir.
-t: ¶Vekil açıktır. Veli ve vekil, bir adamın onu küçük kızını evlendirmeye vekil etmesi veya bir kadının onu, kendisini küçük oğluyla evlendirmeye vekil etmesidir. Vekil ve asıl, kadının onu kendisini onunla evlendirmeye vekil etmesidir. Veli ve asıl, amcasının küçük kızını kendisiyle evlendirmesidir.
-t: ¶Sureti şöyle demesidir: “Şahit olun, falan kadını falanla evlendirdim” veya “falan kadını kendimle evlendirdim” yahut “falan kadınla evlendim.” Kabule muhtaç değildir, sözü iki yarıyı içerir. Züfer der ki: Bu câiz değildir; satışta olduğu gibi tek kişinin hem temlik eden hem temellük eden olması mümkün değildir.
-t: ¶Bizim delilimiz şudur: O, sözü aktaran ve elçidir. Satışta buna engel, hakların akdedene dönmesidir; onda çekişme doğar, tek kişi bir hakta hem isteyen hem istenen olamaz. Burada haklar ona dönmez, çekişme yoktur. Müellif dedi ki: {Fuzûlînin nikâhı, bir taraftansa satış gibi askıda kurulur. İki taraftansa ‹س› veya bir taraftan fuzûlî, bir taraftan asılsa kurulmaz.}
-k: **Harfler.** ‹س› iki taraftan fuzûlînin kıydığı nikâh, Ebû Yûsuf’a göre icâzete bağlı kurulur: **Ebû Yûsuf** ayrılır.
-k: Kadın birini kendisini **bir adamla** evlendirmeye vekil etse, vekil onu kendisiyle evlendiremez; onu evlendiren olarak tayin etmiştir, evlenen olarak değil.[^1]
-k: Amca kızı **büyükse** izni alınır; izinsiz kendisiyle evlendirir de kadın susar veya razı olduğunu söylerse Ebû Hanîfe ile Muhammed’e göre câiz olmaz, Ebû Yûsuf’a göre olur.[^2]
-ky: رد 3/99 | vekilin kendisiyle evlendirmesi
-ky: رد 3/98 | büyük amca kızı
-bs: Fuzûlînin nikâhı
-p: أَمَّا الْفُضُولِيُّ مِنْ جَانِبٍ بِأَنْ يُزَوِّجَ امْرَأَةً بِغَيْرِ أَمْرِهَا رَجُلًا، وَقَبِلَ الرَّجُلُ. أَوْ رَجُلًا بِغَيْرِ أَمْرِهِ امْرَأَةً، فَقَبِلَتْ - فَإِنَّهُ يَنْعَقِدُ، وَيَتَوَقَّفُ عَلَى إِجَازَةِ الْغَائِبِ. وَأَمَّا مِنَ الْجَانِبَيْنِ فَهُوَ أَنْ يَقُولَ: اشْهَدُوا أَنِّي زَوَّجْتُ فُلَانَةَ مِنْ فُلَانٍ، وَهُمَا غَائِبَانِ بِغَيْرِ أَمْرِهِمَا، فَهَذَا لَا يَنْعَقِدُ. وَقَالَ أَبُو يُوسُفَ: يَنْعَقِدُ مَوْقُوفًا عَلَى إِجَازَتِهِمَا.
-p: وَالْفُضُولِيُّ مِنْ جَانِبٍ أَصِيلٌ مِنْ جَانِبٍ بِأَنْ يَقُولَ الرَّجُلُ: اشْهَدُوا أَنِّي قَدْ تَزَوَّجْتُ فُلَانَةَ، وَهِيَ غَائِبَةٌ، وَلَمْ يَقْبَلْ عَنْهَا أَحَدٌ. فَهَذَا أَيْضًا عَلَى الْخِلَافِ. وَلَوْ جَرَى بَيْنَ فُضُولِيَّيْنِ جَازَ بِاتِّفَاقِنَا. وَذَكَرْنَا فِي الْبُيُوعِ الدَّلِيلَ عَلَى انْعِقَادِ تَصَرُّفَاتِ الْفُضُولِيِّ. لِأَبِي يُوسُفَ فِي الْخِلَافِيَّةِ أَنَّهُ لَوْ كَانَ وَكِيلًا انْعَقَدَ وَنَفَذَ، فَإِذَا كَانَ فُضُولِيًّا يَنْعَقِدُ وَيَقِفُ.
-p: وَلَهُمَا أَنَّ هَذَا شَطْرُ الْعَقْدِ، فَلَا يَتَوَقَّفُ عَلَى مَا وَرَاءَ الْمَجْلِسِ كَمَا إِذَا كَانَ أَصِيلًا، بِخِلَافِ الْوَكِيلِ؛ لِأَنَّهُ مُعَبِّرٌ، فَيَنْقُلُ كَلَامَهُ إِلَيْهِمَا. وَكَلَامُ الْفُضُولِيَّيْنِ عَقْدٌ تَامٌّ، فَلَا يُقَاسُ عَلَيْهِ. وَلَوْ زَوَّجَ الْأَبُ ابْنَهُ الْكَبِيرَ، فَجُنَّ قَبْلَ الْإِجَازَةِ، فَأَجَازَهُ الْأَبُ - جَازَ وَنَفَذَ؛ لِثُبُوتِ الْوِلَايَةِ عَلَيْهِ وَقْتَ الْإِجَازَةِ.
-t: Bir taraftan fuzûlî, bir kadını emri olmadan bir adamla evlendirip adamın kabul etmesi yahut bir adamı emri olmadan bir kadınla evlendirip kadının kabul etmesidir; kurulur ve gâibin icâzetini bekler. İki taraftan ise, “Şahit olun, falan kadını falanla evlendirdim” demesi, ikisinin de emirsiz ve gâib olmasıdır; bu kurulmaz. Ebû Yûsuf der ki: İkisinin icâzetine bağlı olarak kurulur.
-t: ¶Bir taraftan fuzûlî, bir taraftan asıl, adamın, “Şahit olun, falan kadınla evlendim” demesi, kadının gâib olması ve onun adına kimsenin kabul etmemesidir. Bu da aynı görüş ayrılığındadır. İki fuzûlî arasında geçerse görüş birliğimizle câizdir. Fuzûlînin tasarruflarının kurulmasının delilini Alışverişler’de andık. Ayrılıkta Ebû Yûsuf’un delili şudur: Vekil olsa kurulur ve yürürlüğe girerdi; fuzûlî olunca kurulur ve bekler.
-t: ¶İkisinin delili şudur: Bu, akdin yarısıdır; asıl olduğundaki gibi meclisin ötesine bağlı kalmaz. Vekil böyle değildir; aktarandır, sözü ikisine geçer. İki fuzûlînin sözü tam akittir, bu ona kıyas edilmez. Baba büyük oğlunu evlendirse, oğul icâzetten önce akıl hastası olsa ve baba icâzet verse câiz ve yürürlükte olur; icâzet vaktinde onun üzerinde velâyeti sabittir.
-k: Kurulmama, fuzûlî **iki ayrı söz** söylese de râcih görüşe göre böyledir; kabulü muteber değildir, îcap gâibin kabulüne bağlı kalmaz.[^1]
-k: “Falanla evlendim” diyen adamın sözüne kadının sonradan icâzet vermesi bâtıldır. Başka biri “onu onunla evlendirdim” derse kadının icâzeti câizdir.[^2]
-mh: Aradaki fark akdin tamam olup olmamasıdır: iki kişi konuşmuşsa îcap ve kabul vardır, yalnız hak sahibinin izni eksiktir.
-tb: İki tarafı tek kişi konuşursa
-| Konuşanın sıfatı | Hüküm |
-| Veli, vekil veya asıl | Câizdir; Züfer’e göre değildir |
-| İki taraftan fuzûlî | Kurulmaz; Ebû Yûsuf’a göre bekler |
-| Fuzûlî ve asıl | Kurulmaz; Ebû Yûsuf’a göre bekler |
-| İki ayrı fuzûlî | Kurulur, icâzet bekler |
-ky: رد 3/97 | iki söz
-ky: هن 1/198 | icâzetin iki hâli
-oz: Veli, vekil veya asıl olan tek kişi nikâhın iki tarafını üstlenir.
-oz: “Falanı falanla evlendirdim” sözü îcap ve kabulü içerir.
-oz: Bir taraftan fuzûlînin nikâhı gâibin icâzetini bekler.
-oz: Tek kişi iki taraftan fuzûlî ise nikâh kurulmaz, Ebû Yûsuf ayrılır.
-al: İki torunumu birbiriyle evlendireceğim, tek ben konuşsam olur mu? | İkisinin de velisi isen olur.
-al: Arkadaşım haberim yokken beni biriyle evlendirmiş, kız kabul etmiş. | İcâzet verirsen geçerli olur.
-al: Tek başıma, “Falanla evlendim” dedim, kız duyunca razı oldu. | Ebû Hanîfe ile Muhammed’e göre olmaz.
-al: Kadın bana, “Beni birine ver” dedi, kendime aldım. | Olmaz, evlendirmeye vekilsin.
-s: Tek kişi niçin satışta iki tarafı üstlenemez? | Haklar akdedene döner | Mal çoktur | Bedel azdır | Şahit yoktur || Hem isteyen hem istenen olur.
-s: Fuzûlînin nikâhı ne olur? | İcâzet bekler | Her zaman bâtıldır | Hemen geçerlidir | Boşanma sayılır || Satış gibidir.
-s: İki fuzûlî arasındaki akit niçin kurulur? | İki yarısı da vardır | Şahit çoktur | Mehir verilmiştir | İkisi velidir || Tam akittir.
-s: “Şahit olun, falan kadınla evlendim” sözüne kim icâzet beklenir der? | Ebû Yûsuf | Züfer | Muhammed | Ebû Hanîfe || Vekile kıyas eder.
-
-# 3-058
-## الْكَفَاءَةُ | Denklik
-g: Denklik kimde aranır, nelerde aranır? Bilginler hangisinde ayrılmıştır?
-bs: Denkliğin aranması ve soy
-p: (وَالْكَفَاءَةُ تُعْتَبَرُ فِي النِّكَاحِ)، وَتُعْتَبَرُ فِي الرِّجَالِ لِلنِّسَاءِ؛ لِلُزُومِهِ فِي حَقِّهِنَّ، وَلِأَنَّ الشَّرِيفَةَ تُعَيَّرُ وَيَغِيظُهَا كَوْنُهَا مُسْتَفْرَشَةً لِلْخَسِيسِ، وَلَا كَذَلِكَ الرَّجُلُ؛ لِأَنَّهُ هُوَ الْمُسْتَفْرِشُ. وَالْأَصْلُ فِيهِ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَلَا، لَا يُزَوِّجُ النِّسَاءَ إِلَّا الْأَوْلِيَاءُ، وَلَا يُزَوَّجْنَ إِلَّا مِنَ الْأَكْفَاءِ»، وَلِأَنَّ الْمَصَالِحَ إِنَّمَا تَتِمُّ بَيْنَ الْمُتَكَافِئِينَ غَالِبًا فَيُشْتَرَطُ؛ لِيَتِمَّ الْمَقْصُودُ مِنْهُ.
-p: قَالَ: وَتُعْتَبَرُ (فِي النَّسَبِ) فَقُرَيْشٌ بَعْضُهُمْ أَكْفَاءٌ لِبَعْضٍ، لَا يُكَافِئُهُمْ غَيْرُهُمْ مِنَ الْعَرَبِ. وَالْعَرَبُ بَعْضُهُمْ أَكْفَاءٌ لِبَعْضٍ، لَا يُكَافِئُهُمُ الْمَوَالِي، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «قُرَيْشٌ بَعْضُهُمْ أَكْفَاءٌ لِبَعْضٍ، وَالْعَرَبُ بَعْضُهُمْ أَكْفَاءٌ لِبَعْضٍ»، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «وَالْمَوَالِي بَعْضُهُمْ أَكْفَاءٌ لِبَعْضٍ».
-p: وَلَا يُعْتَبَرُ التَّفَاضُلُ فِي قُرَيْشٍ، وَإِنْ كَانَ أَفْضَلَهُمْ بَنُو هَاشِمٍ؛ لِمَا رَوَيْنَا، وَلِأَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ زَوَّجَ ابْنَتَهُ عُثْمَانَ وَكَانَ عَبْشَمِيًّا أُمَوِيًّا، وَعَلِيٌّ رَضِيَ اللَّهُ عَنْهُ زَوَّجَ ابْنَتَهُ عُمَرَ رَضِيَ اللَّهُ عَنْهُ وَكَانَ عَدَوِيًّا. قَالَ مُحَمَّدٌ: إِلَّا أَنْ يَكُونَ نَسَبًا مَشْهُورًا كَبَيْتِ الْخِلَافَةِ تَعْظِيمًا لَهَا.
-t: {Denklik nikâhta muteberdir}; kadınlar için erkeklerde aranır, nikâh kadın hakkında bağlayıcıdır. Şerefli kadın bununla ayıplanır, düşük birinin eşi olmak onu incitir; erkek böyle değildir. Bunda asıl, Hz. Peygamber’in “Dikkat edin, kadınları ancak veliler evlendirir, ancak denklerle evlendirilirler” sözüdür. Yararlar çoğunlukla denkler arasında tamamlanır; maksadın tamamlanması için şart koşulur.
-t: ¶Müellif dedi ki: Denklik {soyda} aranır. Kureyş birbirine denktir, başka Araplar onlara denk değildir. Araplar birbirine denktir, mevâlî onlara denk değildir. Hz. Peygamber, “Kureyş birbirine denktir, Araplar birbirine denktir” buyurmuş, “Mevâlî birbirine denktir” buyurmuştur.
-t: ¶Kureyş içinde üstünlük aranmaz, en üstünleri Hâşimoğulları olsa da. Rivayet ettiğimiz sebeple; ayrıca Hz. Peygamber kızını Osman’la evlendirmiştir, o Abdüşems ve Ümeyye soyundandı. Ali kızını Ömer’le evlendirmiştir, o Adî soyundandı. Muhammed der ki: Ancak halifelik evi gibi meşhur bir soy olursa ona saygı için aranır.
-k: Denklik nikâhın **bağlayıcı olması** için aranır ve velinin hakkıdır.[^1][^2]
-mh: Mevâlî, bu bahiste Arap olmayan Müslümanlardır.
-dk: “Kureyş birbirine denktir” hadisinin Hâkim’deki yolunda adı anılmayan bir râvi vardır, Ebû Hâtim onu **münker** bulmuştur. Bezzâr’ın senedi kopuktur, Dârekutnî’nin yolunda zayıf bir râvi vardır.[^3]
-ky: رد 3/86 | bağlayıcılık
-ky: رد 3/85 | velinin hakkı
-ky: عر 3/28 | hadisin senedi
-bs: Dindarlık ve sanat
-p: قَالَ: (وَفِي الدِّينِ وَالتَّقْوَى) حَتَّى إِنَّ بِنْتَ الرَّجُلِ الصَّالِحِ لَوْ تَزَوَّجَتْ فَاسِقًا كَانَ لِلْأَوْلِيَاءِ الرَّدُّ؛ لِأَنَّهُ مِنْ أَفْجَرِ الْأَشْيَاءِ، وَأَنَّهَا تُعَيَّرُ بِذَلِكَ. وَقَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «عَلَيْكَ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ» - إِشَارَةٌ إِلَى أَنَّهُ أَبْلَغُ فِي الْمَقْصُودِ.
-p: وَقَالَ مُحَمَّدٌ: لَا يُعْتَبَرُ إِلَّا أَنْ يَكُونَ فَاحِشًا، كَمَنْ يُصْفَعُ وَيُسْخَرُ مِنْهُ، أَوْ يَخْرُجُ سَكْرَانَ وَيَلْعَبُ بِهِ الصِّبْيَانُ؛ لِأَنَّهُ مِنْ أُمُورِ الْآخِرَةِ فَلَا يُبْتَنَى عَلَيْهِ أَحْكَامُ الدُّنْيَا. وَلِأَنَّ الْأَمِيرَ النَّسِيبَ كُفْءٌ لِلدَّنِيَّةِ، إِنْ كَانَ لَا يُبَالِي بِمَا يَقُولُونَ فِيهِ، وَلَا يَلْحَقُهَا بِهِ شَيْنٌ، بِخِلَافِ الْفَاحِشِ؛ لِأَنَّهُ يَلْحَقُهَا بِهِ شَيْنٌ.
-p: وَعَنْ أَبِي يُوسُفَ: إِذَا كَانَ الْفَاسِقُ ذَا مُرُوءَةٍ فَهُوَ كُفْءٌ، وَهُوَ أَنْ يَكُونَ مُتَسَتِّرًا؛ لِأَنَّهُ لَا يَظْهَرُ، فَلَا يَلْتَحِقُ بِهَا الشَّيْنُ. قَالَ: (وَفِي الصَّنَائِعِ)؛ لِأَنَّ النَّاسَ يُعَيَّرُونَ بِالدَّنِيءِ مِنْهَا. وَعَنْ أَبِي حَنِيفَةَ أَنَّهُ غَيْرُ مُعْتَبَرٍ؛ فَإِنَّهُ يُمْكِنُ الِانْتِقَالُ عَنْهَا، فَلَيْسَتْ وَصْفًا لَازِمًا.
-p: وَعَنْ أَبِي يُوسُفَ: لَا يُعْتَبَرُ، إِلَّا أَنْ يُفْحِشَ كَالْحَائِكِ وَالْحَجَّامِ وَالْكَنَّاسِ وَالدَّبَّاغِ؛ فَإِنَّهُ لَا يَكُونُ كُفْؤًا لِبِنْتِ الْبَزَّازِ وَالْعَطَّارِ وَالصَّيْرَفِيِّ وَالْجَوْهَرِيِّ. قَالَ: (وَفِي الْحُرِّيَّةِ) فَلَا يَكُونُ الْعَبْدُ كُفْؤًا لِلْحُرَّةِ؛ لِأَنَّهَا تُعَيَّرُ بِهِ؛ فَإِنَّهُ نَقْصٌ وَشَيْنٌ.
-t: Müellif dedi ki: {Dinde ve takvada} da aranır. Sâlih bir adamın kızı bir fâsıkla evlense velilerin geri çevirme hakkı vardır; bu en kötü şeylerdendir, kadın bununla ayıplanır. Hz. Peygamber’in “Dindar olanı seç, ellerin toprağa değsin” sözü, bunun maksada daha elverişli olduğuna işarettir.
-t: ¶Muhammed der ki: Aranmaz; ancak ensesine vurulup alay edilen veya sarhoş çıkıp çocukların eğlendiği kimse gibi ileri giderse aranır. Bu âhiret işlerindendir, dünya hükümleri onun üzerine kurulmaz. Soylu emir, hakkında söylenene aldırmıyorsa ve bu kadına leke getirmiyorsa düşük kadına denktir. İleri giden böyle değildir, kadına leke getirir.
-t: ¶Ebû Yûsuf’tan şöyle nakledilir: Fâsık mürüvvet sahibiyse, yani günahını gizliyorsa denktir; görünmez, kadına leke bulaşmaz. Müellif dedi ki: {Sanatlarda} da aranır; insanlar düşük olanıyla ayıplanır. Ebû Hanîfe’den muteber olmadığı nakledilir; ondan başkasına geçilebilir, ayrılmaz bir vasıf değildir.
-t: ¶Ebû Yûsuf’tan şu nakledilir: Aranmaz, ancak dokumacı, hacamatçı, çöpçü ve derici gibi çok düşük olursa aranır; bunlar kumaşçının, attarın, sarrafın ve mücevhercinin kızına denk olmaz. Müellif dedi ki: {Hürlükte} de aranır; köle hür kadına denk değildir. Kadın onunla ayıplanır, eksiklik ve lekedir.
-k: Sanatta **birbirine yakın olanlar** denktir. Dokumacı, hacamatçı, çöpçü ve derici attara, kumaşçıya, sarrafa denk değildir; fetva böyledir.[^1]
-mh: Hangi işin düşük sayıldığı kitabın yazıldığı zamanın örfüdür; gerekçe insanların onunla ayıplanmasıdır.
-kd: Dindarlıkta tashihler ayrıdır: el-İsbîcâbî **Ebû Hanîfe’nin** görüşünü sahih bulur, el-Muhît’te fetvanın Muhammed’in görüşünde olduğu yazılıdır; İbn Kutluboğa birincisini öne alır. Fetva metni de böyledir: günahı açık olsun olmasın fâsık denk değildir.[^2][^3]
-hd: bukhari | فَاظْفَرْ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ | Buhârî’nin lafzıdır; şerhteki lafız Müslim’dedir.
-ky: تص 325 | sanat
-ky: تص 324 | dindarlık
-ky: رد 3/89 | fâsık
-bs: Mal, Müslümanlıkta ve hürlükte geçmiş
-p: قَالَ: (وَفِي الْمَالِ) وَهُوَ مِلْكُ الْمَهْرِ الْمُعَجَّلِ وَالنَّفَقَةِ فِي ظَاهِرِ الرِّوَايَةِ حَتَّى لَوْ وُجِدَ أَحَدُهُمَا دُونَ الْآخَرِ لَا يَكُونُ كُفْؤًا؛ لَأَنَّ بِالنَّفَقَةِ تَقُومُ مَصَالِحُ النِّكَاحِ، وَيَدُومُ الِازْدِوَاجُ فَلَا بُدَّ مِنْهُ. وَالْمَهْرُ بَدَلُ الْبُضْعِ، فَلَا بُدَّ مِنْ إِيفَائِهِ. وَالْمُرَادُ بِهِ مَا تَعَارَفَ النَّاسُ تَعْجِيلَهُ حَتَّى يُسَمُّونَهُ نَقْدًا، وَالْبَاقِي بَعْدَهُ تَعَارَفُوهُ مُؤَجَّلًا.
-p: وَعَنْ أَبِي يُوسُفَ: إِنْ كَانَ يَمْلِكُ الْمَهْرَ دُونَ النَّفَقَةِ لَيْسَ بِكُفْءٍ، وَإِنْ كَانَ يَمْلِكُ النَّفَقَةَ دُونَ الْمَهْرِ فَهُوَ كُفْءٌ؛ لِأَنَّ الْمَهْرَ تَجْرِي فِيهِ الْمُسَاهَلَةُ، وَيُعَدُّ الرَّجُلُ قَادِرًا عَلَيْهِ بِقُدْرَةِ أَبِيهِ. أَمَّا النَّفَقَةُ لَا بُدَّ مِنْهَا فِي كُلِّ وَقْتٍ وَيَوْمٍ. وَفِي النَّوَادِرِ: عَنْ أَبِي حَنِيفَةَ وَمُحَمَّدٍ: امْرَأَةٌ فَائِقَةٌ فِي الْيَسَارِ زَوَّجَتْ نَفْسَهَا مِمَّنْ يَقْدِرُ عَلَى الْمَهْرِ وَالنَّفَقَةِ رُدَّ عَقْدُهَا.
-p: وَقَالَ أَبُو يُوسُفَ: إِذَا كَانَ قَادِرًا عَلَى إِيفَاءِ مَا يُعَجِّلُ، وَيَكْتَسِبُ مَا يُنْفِقُ عَلَيْهَا يَوْمًا بِيَوْمٍ - كَانَ كْفُؤًا لَهَا، وَلَا اعْتِبَارَ بِمَا زَادَ عَلَى ذَلِكَ؛ لِأَنَّ الْمَالَ غَادٍ وَرَائِحٌ. قَالَ: (وَمَنْ لَهُ أَبٌ فِي الْإِسْلَامِ أَوِ الْحُرِّيَّةِ لَا يُكَافِئُ مَنْ لَهُ أَبَوَانِ)؛ لِأَنَّ النَّسَبَ بِالْأَبِ وَتَمَامَهُ بِالْجَدِّ.
-p: (وَالْأَبَوَانِ ‹س› وَالْأَكْثَرُ سَوَاءٌ)؛ لِمَا بَيَّنَّا. وَعِنْدَ أَبِي يُوسُفَ الْوَاحِدُ وَالْأَكْثَرُ سَوَاءٌ، وَقَدْ سَبَقَ فِي الدَّعْوَى. وَمَنْ أَسْلَمَ بِنَفْسِهِ لَا يَكُونُ كُفْؤًا لِمَنْ لَهُ أَبٌ وَاحِدٌ فِي الْإِسْلَامِ؛ لِأَنَّ التَّفَاخُرَ بِالْإِسْلَامِ، وَالْكَفَاءَةُ فِي الْعَقْلِ - قِيلَ: لَا تُعْتَبَرُ، وَقِيلَ: تُعْتَبَرُ، فَلَا يَكُونُ الْمَجْنُونُ كُفْؤًا لِلْعَاقِلَةِ.
-t: Müellif dedi ki: {Malda} da aranır. Bu, zâhirü’r-rivâyede peşin mehre ve nafakaya sahip olmaktır; biri bulunup öbürü bulunmazsa denk olmaz. Nikâhın yararları nafakayla ayakta durur, evlilik onunla sürer, o gereklidir. Mehir evliliğin bedelidir, ödenmesi gerekir. Maksat insanların peşin vermeyi âdet edindiği, “nakit” dedikleridir; kalanını ertelenmiş sayarlar.
-t: ¶Ebû Yûsuf’tan şu nakledilir: Mehre sahip, nafakaya sahip değilse denk değildir; nafakaya sahip, mehre sahip değilse denktir. Mehirde kolaylık gösterilir, adam babasının gücüyle güçlü sayılır. Nafaka ise her vakit ve gün gerekir. en-Nevâdir’de Ebû Hanîfe ve Muhammed’den şu vardır: Zenginlikte üstün bir kadın kendini mehre ve nafakaya gücü yeten biriyle evlendirse akdi geri çevrilir.
-t: ¶Ebû Yûsuf der ki: Peşin verilecek olanı ödeyebiliyor, kadına harcayacağını gün gün kazanıyorsa ona denktir; bunun fazlasına bakılmaz, mal gelip gidicidir. Müellif dedi ki: {Müslümanlıkta veya hürlükte bir babası olan, iki babası olana denk değildir}; soy babayla olur, dedeyle tamamlanır.
-t: ¶{İki baba ‹س› ile daha çoğu eşittir}; açıkladığımız sebeple. Ebû Yûsuf’a göre bir ile daha çoğu eşittir, bu Dava’da geçti. Kendisi Müslüman olan, Müslümanlıkta bir babası olana denk değildir; övünme Müslümanlıkladır. Akılda denklik için aranmaz da aranır da denmiştir; aranırsa akıl hastası akıllı kadına denk olmaz.
-k: **Harfler.** ‹س› iki babanın sınır olması, Ebû Yûsuf’a göre bir baba yeter: **Ebû Yûsuf** ayrılır.
-k: Mehre ve nafakaya gücü yeten, **büyük servet sahibi** kadına da denktir; sahih olan budur.[^1]
-k: Fetva metni nafakayı, sanatı olmayan için **bir aylık** olarak ölçer; her gün yetecek kadar kazanan da güçlü sayılır.[^2]
-tb: Denkliğin arandığı yerler
-| Vasıf | Ayrılan |
-| Soy | Mâlik, Kerhî, Râzî hiç aramaz |
-| Dindarlık | Muhammed: yalnız ileri gidende |
-| Sanat | Ebû Hanîfe’den: aranmaz |
-| Hürlük | — |
-| Mal | Ebû Yûsuf’tan: yalnız nafaka |
-| Müslüman ve hür baba | Ebû Yûsuf: bir baba yeter |
-ky: تص 325 | zengin kadın
-ky: رد 3/90 | nafakanın ölçüsü
-oz: Denklik kadınlar için erkekte aranır.
-oz: Soyda, dindarlıkta, sanatta, hürlükte, malda ve Müslümanlığın geçmişinde bakılır.
-oz: Malda ölçü peşin mehir ve nafakadır, servetin büyüklüğü değildir.
-oz: Fâsık, sâlih adamın kızına denk değildir; Muhammed bunu ileri gidende kabul eder.
-al: Kocam benden fakir ama mehrimi verdi, evi geçindiriyor. | Denktir.
-al: Kendim Müslüman oldum, babası Müslüman olan biriyle evlenebilir miyim? | Müslümanlıkta denk değildir; veli razıysa nikâh sürer.
-al: Damat adayı içki içiyor, gizliyor. | Fetva metnine göre denk değildir.
-al: Oğlum kendinden aşağı biriyle evlendi. | Denklik erkek için aranmaz.
-s: Denklik niçin erkekte aranır? | Kadın düşükle ayıplanır | Erkek zengindir | Mehir azdır | Şahit yoktur || Erkek bununla incinmez.
-s: Mal denkliğinin ölçüsü nedir? | Peşin mehir ve nafaka | Büyük servet | Ev sahibi olmak | Ticaret || Zâhirü’r-rivâye böyledir.
-s: Muhammed dindarlığı niçin aramaz? | Âhiret işidir | Görünmez | Ölçülmez | Mal değildir || İleri gideni ayırır.
-s: Kureyş içinde üstünlük aranır mı? | Aranmaz | Her zaman aranır | Yalnız mehirde aranır | Yalnız kadında aranır || Muhammed halifelik evini ayırır.
-
-# 3-059
-## اعْتِرَاضُ الْأَوْلِيَاءِ | Denk olmayanla evlenmede velilerin hakkı
-g: Kadın denk olmayanla evlenirse veli ne yapabilir? Bu hak nasıl düşer? Denkliği hiç aramayanlar ne der?
-bs: Ayırma ve razı olma
-p: قَالَ: (وَإِذَا تَزَوَّجَتْ غَيْرَ كُفْءٍ فَلِلْوَلِيِّ أَنْ يُفَرِّقَ بَيْنَهُمَا) دَفْعًا لِلْعَارِ عَنْهُ، وَالتَّفْرِيقُ إِلَى الْقَاضِي كَمَا تَقَدَّمَ فِي خِيَارِ الْبُلُوغِ، وَمَا لَمْ يُفَرِّقْ فَأَحْكَامُ النِّكَاحِ ثَابِتَةٌ، وَلَا يَكُونُ الْفَسْخُ طَلَاقًا؛ لِأَنَّ الطَّلَاقَ تَصَرُّفٌ فِي النِّكَاحِ، وَهَذَا فَسْخٌ لِأَصْلِ النِّكَاحِ.
-p: وَلِأَنَّ الْفَسْخَ إِنَّمَا يَكُونُ طَلَاقًا إِذَا فَعَلَهُ الْقَاضِي نِيَابَةً عَنِ الزَّوْجِ، وَهَذَا لَيْسَ كَذَلِكَ. وَلِهَذَا لَا يَجِبُ لَهَا شَيْءٌ مِنَ الْمَهْرِ إِنْ كَانَ قَبْلَ الدُّخُولِ؛ لِمَا بَيَّنَّا. وَإِنْ دَخَلَ بِهَا فَلَهَا الْمُسَمَّى، وَعَلَيْهَا الْعِدَّةُ، وَلَهَا نَفَقَةُ الْعِدَّةِ لِلدُّخُولِ فِي عَقْدٍ صَحِيحٍ.
-p: قَالَ: (فَإِنْ قَبَضَ الْوَلِيُّ الْمَهْرَ، أَوْ جَهَّزَ بِهِ، أَوْ طَالَبَ بِالنَّفَقَةِ - فَقَدْ رَضِيَ)؛ لِأَنَّ ذَلِكَ تَقْرِيرٌ لِلنِّكَاحِ، وَأَنَّهُ رَضِيَ كَمَا إِذَا زَوَّجَهَا فَمَكَّنَتِ الزَّوْجَ مِنْ نَفْسِهَا. (وَإِنْ سَكَتَ لَا يَكُونُ رِضًى)، وَإِنْ طَالَتِ الْمُدَّةُ مَا لَمْ تَلِدْ؛ لِأَنَّ السُّكُوتَ عَنِ الْحَقِّ الْمُتَأَكِّدِ لَا يُبْطِلُهُ؛ لِاحْتِمَالِ تَأَخُّرِهِ إِلَى وَقْتٍ يَخْتَارُ فِيهِ الْخُصُومَةَ.
-p: (وَإِنْ رَضِيَ أَحَدُ الْأَوْلِيَاءِ فَلَيْسَ ‹س› لِغَيْرِهِ مِمَّنْ هُوَ فِي دَرَجَتِهِ أَوْ أَسْفَلَ مِنْهُ الِاعْتِرَاضُ، وَإِنْ كَانَ أَقْرَبَ مِنْهُ فَلَهُ ذَلِكَ). وَقَالَ أَبُو يُوسُفَ: لِلْبَاقِينَ حَقُّ الِاعْتِرَاضِ؛ لِأَنَّهُ حَقٌّ ثَبَتَ لِجَمَاعَتِهِمْ، فَإِذَا رَضِيَ أَحَدُهُمْ فَقَدْ أَسْقَطَ حَقَّهُ، وَبَقِيَ حَقُّ الْبَاقِينَ. وَلَنَا: أَنَّ هَذَا فِيمَا يَتَجَزَّأُ، وَهَذَا لَا يَتَجَزَّأُ، وَهُوَ دَفْعُ الْعَارِ، فَجُعِلَ كُلُّ وَاحِدٍ مِنْهُمَا كَالْمُنْفَرِدِ كَمَا مَرَّ.
-p: وَهَذَا؛ لِأَنَّهُ صَحَّ الْإِسْقَاطُ فِي حَقِّهِ، فَيَسْقُطُ فِي حَقِّ غَيْرِهِ ضَرُورَةَ عَدَمِ التَّجَزِّي كَالْعَفْوِ عَنِ الْقِصَاصِ، وَصَارَ كَالْأَمَانِ، بِخِلَافِ مَا إِذَا رَضِيَتْ؛ لِأَنَّ حَقَّهَا غَيْرُ حَقِّهِمْ؛ لِأَنَّ حَقَّهَا صِيَانَةُ نَفْسِهَا عَنْ ذُلِّ الِاسْتِفْرَاشِ، وَحَقَّهُمْ فِي دَفْعِ الْعَارِ، فَسُقُوطُ أَحَدِهِمَا لَا يَقْتَضِي سُقُوطَ الْآخَرِ.
-t: Müellif dedi ki: {Kadın denk olmayanla evlenirse veli aralarını ayırabilir}; kendisinden utancı giderir. Ayırma, bulûğ muhayyerliğinde geçtiği gibi kadıya aittir. Ayırmadıkça nikâhın hükümleri sabittir. Fesih talâk sayılmaz; talâk nikâh üzerinde tasarruftur, bu ise nikâhın aslını fesihtir.
-t: ¶Fesih ancak kadı kocanın yerine geçerek yaparsa talâk olur; bu böyle değildir. Bu yüzden birleşmeden önceyse kadına mehirden bir şey gerekmez, açıkladığımız sebeple. Birleşmişse belirlenen mehir kadınındır, iddet gerekir, iddet nafakası da vardır; sahih bir akitte birleşme olmuştur.
-t: ¶Müellif dedi ki: {Veli mehri alır veya onunla çeyiz düzer yahut nafaka isterse razı olmuştur}; bu nikâhı onaylamadır, kadını evlendirip kadının kocaya kendini teslim etmesi gibi rızadır. {Susarsa rıza olmaz}, süre uzasa da, kadın doğurmadıkça. Pekişmiş hakta susmak onu düşürmez; davayı seçeceği vakte erteliyor olabilir.
-t: ¶{Velilerden biri razı olursa ‹س› onun derecesinde veya altında olan itiraz edemez; ondan daha yakın olan edebilir.} Ebû Yûsuf der ki: Kalanların itiraz hakkı vardır; hepsine sabit bir haktır, biri razı olunca kendi hakkını düşürür, kalanların hakkı kalır. Bizim delilimiz şudur: Bu bölünende olur; bu bölünmez, utancı gidermektir. Geçtiği gibi her biri tek başına gibi sayılır.
-t: ¶Çünkü onun hakkında düşürme sahihtir; bölünmediği için kısası af gibi başkasının hakkında da zorunlu olarak düşer, eman gibi olur. Kadının razı olması böyle değildir; hakkı onlarınkinden başkadır. Onun hakkı kendini eş olmanın alçalmasından korumak, onlarınki utancı gidermektir; birinin düşmesi öbürünün düşmesini gerektirmez.
-k: **Harfler.** ‹س› bir velinin rızasıyla ötekilerin hakkının düşmesi, Ebû Yûsuf’a göre düşmez: **Ebû Yûsuf** ayrılır.
-k: Bir velinin rızasında el-İsbîcâbî **Ebû Hanîfe’nin** görüşünü sahih bulur; ötekiler itiraz edemez.[^1]
-k: Bakılacak vakit **akdin başlangıcıdır**; o sırada denk olan sonradan bozulsa nikâh feshedilmez.[^2]
-kd: Şerhteki “doğurmadıkça” kaydı zâhirü’r-rivâyeye göredir; çocuk zayi olmasın diye doğumdan sonra ayırma istenmez.[^3]
-ky: تص 324 | bir velinin rızası
-ky: رد 3/92 | akit vakti
-ky: رد 3/56 | doğumdan sonra
-bs: Akdin sahih olmaması ve soyda aldatma
-p: وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ إِذَا تَزَوَّجَتْ بِغَيْرِ كُفْءٍ لَمْ يَجُزْ. قَالَ شَمْسُ الْأَئِمَّةِ السَّرَخْسِيُّ: وَهُوَ أَحْوَطُ، فَلَيْسَ كُلُّ وَلِيٍّ يُحْسِنُ الْمُرَافَعَةَ إِلَى الْقَاضِي، وَلَا كُلُّ قَاضٍ يَعْدِلُ، فَكَانَ الْأَحْوَطُ سَدَّ هَذَا الْبَابِ. وَلَوِ انْتَسَبَ إِلَى غَيْرِ نَسَبِهِ، فَتَزَوَّجَتْهُ إِنْ كَانَ النَّسَبُ الْمَكْتُومُ أَفْضَلَ لَا خِيَارَ لَهَا وَلَا لِلْأَوْلِيَاءِ، كَمَا إِذَا اشْتَرَاهُ عَلَى أَنَّهُ مَعِيبٌ فَإِذَا هُوَ سَلِيمٌ.
-p: وَإِنْ كَانَ دُونَهُ فَلَهَا وَلَهُمُ الْخِيَارُ، وَإِنْ رَضِيَتْ فَلَهُمُ الْخِيَارُ؛ لِمَا تَقَدَّمَ. وَإِنْ كَانَ دُونَهُ إِلَّا أَنَّهُ كُفْءٌ بِالنَّسَبِ الْمَكْتُومِ فَلَا خِيَارَ لِلْأَوْلِيَاءِ؛ لِأَنَّهُ كُفْءٌ لَهُمْ، فَلَا عَارَ عَلَيْهِمْ، وَلَهَا الْخِيَارُ؛ لِأَنَّهُ شَرْطٌ لَهَا زِيَادَةُ مَنْفَعَةٍ وَقَدْ فَاتَتْ فَيَثْبُتُ الْخِيَارُ كَمَا إِذَا اشْتَرَى عَبْدًا عَلَى أَنَّهُ خَبَّازٌ أَوْ كَاتِبٌ فَوَجَدَهُ لَا يُحْسِنُهُ.
-p: وَهَذَا؛ لِأَنَّ الِاسْتِفْرَاشَ ذُلٌّ فِي جَانِبِهَا، وَهِيَ إِنَّمَا رَضِيَتْ بِاسْتِفْرَاشِ مَنْ هُوَ أَفْضَلُ مِنْهَا. وَإِنْ كَانَتْ هِيَ الَّتِي غَرَّتْهُ فَلَا خِيَارَ لَهُ؛ لِأَنَّهُ لَا يَفُوتُهُ شَيْءٌ مِنَ الْمَصَالِحِ. وَالْكَفَاءَةُ لَيْسَتْ بِشَرْطٍ مِنْ جَانِبِهَا، وَهُوَ قَادِرٌ عَلَى الطَّلَاقِ، وَصَارَ كَالْجَبِّ وَالْعُنَّةِ وَالرَّتْقِ.
-t: Hasan, Ebû Hanîfe’den kadının denk olmayanla evlenmesinin câiz olmadığını rivayet eder. Şemsüleimme Serahsî der ki: Bu daha ihtiyatlıdır; her veli kadıya başvurmayı beceremez, her kadı da âdil davranmaz, bu kapıyı kapatmak daha ihtiyatlıdır. Adam kendini başka soya nispet edip kadın onunla evlense, gizlenen soy daha üstünse ne kadının ne velilerin muhayyerliği vardır; kusurlu diye aldığının sağlam çıkması gibidir.
-t: ¶Gizlenen soy daha aşağıysa kadının da velilerin de muhayyerliği vardır. Kadın razı olsa velilerinki sürer, geçen sebeple. Daha aşağı ama gizlenen soyla da denkse velilerin muhayyerliği yoktur; onlara denktir, utanç yoktur. Kadının vardır; ona fazla bir yarar şart koşulmuş, kaçmıştır. Ekmekçi veya kâtip diye köle alıp bunu beceremediğini görmek gibi muhayyerlik sabit olur.
-t: ¶Çünkü eş olmak kadın tarafında alçalmadır; o ancak kendinden üstün birinin eşi olmaya razı olmuştur. Aldatan kadınsa kocanın muhayyerliği yoktur; yararlardan bir şey kaçırmaz. Kadın tarafında denklik şart değildir, koca boşamaya gücü yetendir; erkek organının kesik olması, iktidarsızlık ve kadındaki tıkanıklık gibi olur.
-k: Veliler denkliği **şart koşmuş** veya adam akitte denk olduğunu bildirmişse, sonra denk olmadığı ortaya çıkınca muhayyerlikleri vardır.[^1]
-kd: **Fetva** Hasan’ın rivayetindedir: velisi olan kadın denk olmayanla evlenirse, veli önceden razı değilse nikâh hiç câiz olmaz. Metin ise nikâhı kurulmuş sayıp veliye ayırma hakkı verir.[^2]
-ky: رد 3/86 | denkliği şart koşmak
-ky: رد 3/57 | fetvaya esas görüş
-bs: Denkliği aramayanlar; eksik mehir
-p: وَعَنْ أَبِي بَكْرٍ الرَّازِيِّ وَأَبِي الْحَسَنِ الْكَرْخِيِّ أَنَّهُ لَا تُعْتَبَرُ الْكَفَاءَةُ، وَهُوَ مَذْهَبُ مَالِكٍ؛ لِقَوْلِهِ تَعَالَى: ﴿إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَى﴾ إِلَى أَنْ قَالَ: ﴿إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ﴾، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيْسَ لِعَرَبِيٍّ عَلَى عَجَمِيٍّ فَضْلٌ إِلَّا بِالتَّقْوَى»، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِأَبِي هُرَيْرَةَ: «لَوْ كَانَ لِي بِنْتٌ لَزَوَّجْتُكَ».
-p: وَرُوِيَ «أَنَّ بِلَالًا خَطَبَ امْرَأَةً مِنَ الْأَنْصَارِ، فَأَبَوْا أَنْ يُزَوِّجُوهُ، فَقَالَ لَهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: قُلْ لَهُمْ: إِنَّ رَسُولَ اللَّهِ ﷺ أَمَرَكُمْ أَنْ تُزَوِّجُونِي»، وَجَوَابُهُ مَا تَقَدَّمَ.
-p: وَلِأَنَّ الْمُرَادَ بِالْآيَةِ حُكْمُ الْآخِرَةِ لَا الدُّنْيَا؛ لِأَنَّ التَّقْوَى لَا يَعْلَمُ حَقِيقَتَهَا إِلَّا اللَّهُ وَثَوَابَهَا فِي الْآخِرَةِ، وَكَذَا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ الْمُرَادُ بِهِ الْفَضْلُ عِنْدَ اللَّهِ تَعَالَى وَهُوَ جَوَابُ الْحَدِيثِ، وَيَجِبُ الْحَمْلُ عَلَيْهِ تَوْفِيقًا بَيْنَ الْأَدِلَّةِ.
-p: قَالَ: (وَإِنْ نَقَصَتْ مِنْ مَهْرِ مِثْلِهَا فَلِلْأَوْلِيَاءِ أَنْ يُفَرِّقُوا، أَوْ يُتَمِّمَهُ). وَلَا إِشْكَالَ فِي ذَلِكَ عَلَى قَوْلِهِمَا؛ لِأَنَّهُ يَجُوزُ نِكَاحُ الْمَرْأَةِ بِغَيْرِ إِذْنِ وَلِيِّهَا، أَمَّا عَلَى قَوْلِ مُحَمَّدٍ فَلَا إِشْكَالَ أَيْضًا عَلَى رِوَايَةِ رُجُوعِهِ إِلَى قَوْلِ أَبِي حَنِيفَةَ، وَعَلَى قَوْلِ الْأَوَّلِ فِيهِ إِشْكَالٌ؛ لِأَنَّهُ لَا يَصِحُّ نِكَاحُهَا عِنْدَهُ إِلَّا بِإِذْنِ الْوَلِيِّ.
-p: قَالُوا: صُورَتُهُ إِذَا أَكْرَهَ الْوَلِيُّ الْمَرْأَةَ عَلَى النِّكَاحِ بِدُونِ مَهْرِ الْمِثْلِ، ثُمَّ زَالَ الْإِكْرَاهُ، فَأَجَازَتِ النِّكَاحَ فَلِلْأَوْلِيَاءِ الِاعْتِرَاضُ عِنْدَ أَبِي حَنِيفَةَ خِلَافًا لَهُمَا عَلَى مَا تَقَدَّمَ.
-t: Ebû Bekir er-Râzî ve Ebü’l-Hasan el-Kerhî’den denkliğin aranmadığı nakledilir; Mâlik’in mezhebidir. Allah Teâlâ, “Sizi bir erkekle bir dişiden yarattık” buyurmuş, “Allah katında en değerliniz en çok sakınanınızdır” buyurmuştur. Hz. Peygamber, “Arabın Arap olmayana üstünlüğü yoktur, takva ile olan başka” buyurmuş, Ebû Hüreyre’ye, “Bir kızım olsa seni evlendirirdim” demiştir.
-t: ¶Bilâl’in ensardan bir kadına talip olduğu, onu evlendirmek istemedikleri, Hz. Peygamber’in ona, “Onlara de ki: Allah’ın elçisi size beni evlendirmenizi emretti” dediği de rivayet edilir. Cevabı geçendir.
-t: ¶Ayrıca âyetten maksat dünyanın değil âhiretin hükmüdür. Takvanın gerçeğini ancak Allah bilir, sevabı âhirettedir. Hz. Peygamber’in o sözünden maksat da Allah Teâlâ katındaki üstünlüktür; bu, hadisin cevabıdır. Delilleri uzlaştırmak için böyle yorumlamak gerekir.
-t: ¶Müellif dedi ki: {Kadın emsal mehrinden eksiltirse veliler ayırabilir veya koca onu tamamlar.} Bu, ikisinin görüşüne göre müşkil değildir; kadının velisinin izni olmadan nikâhı câizdir. Muhammed’in görüşüne göre de, Ebû Hanîfe’nin görüşüne döndüğü rivayetinde müşkil yoktur. İlk görüşüne göre müşkildir; ona göre kadının nikâhı ancak velinin izniyle sahihtir.
-t: ¶Dediler ki: Sureti, velinin kadını emsal mehirden azıyla nikâha zorlaması, sonra zorlamanın kalkıp kadının nikâha icâzet vermesidir. Ebû Hanîfe’ye göre veliler itiraz edebilir; geçtiği üzere ikisi ayrılır.
-k: Eksik mehirde itiraz hakkı fetva metninde de **asabe olan** velinindir: ya emsal mehir tamamlanır ya kadı ayırır.[^1]
-mh: “İkisinin görüşüne göre” sözüyle burada Ebû Hanîfe ile Ebû Yûsuf kastedilir; Muhammed ayrıca anılmıştır.
-dk: Üstünlük hadisinin râvileri **Sahih’in râvileridir**. Ebû Hüreyre’ye söylenen söz ile Bilâl’in haberi için İbn Kutluboğa **hiçbir kaynak vermez**.[^2]
-or: 49:13 | إن أكرمكم عند الله | Denkliği aramayanların delilidir; kitap onu âhiret hükmüne yorar.
-hd: ahmed | لَا فَضْلَ لِعَرَبِيٍّ عَلَى أَعْجَمِيٍّ | Hz. Peygamber’in Mina günlerindeki hutbesindendir.
-tb: Soyunu yanlış söyleyen koca
-| Gizlenen soy | Kadın | Veliler |
-| Söylenenden üstün | Muhayyer değil | Muhayyer değil |
-| Aşağı, kadına denk değil | Muhayyer | Muhayyer |
-| Aşağı ama kadına denk | Muhayyer | Muhayyer değil |
-ky: رد 3/94 | eksik mehir
-ky: عر 3/29 | hadisin râvileri
-oz: Kadın denk olmayanla evlenirse veli kadıdan ayırma ister; bu talâk değildir.
-oz: Mehri almak, çeyiz düzmek, nafaka istemek rızadır; susmak değildir.
-oz: Bir veli razı olursa aynı derecedekiler itiraz edemez, Ebû Yûsuf ayrılır.
-oz: Fetvaya esas görüşte böyle nikâh hiç câiz değildir.
-oz: Mâlik, Kerhî ve Râzî denkliği aramaz.
-al: Kız kardeşim dengi olmayanla evlendi, ağabeyim razı oldu. Ben itiraz edeyim mi? | Aynı derecedesiniz; Ebû Hanîfe’ye göre edemezsin.
-al: Kızım denksiz biriyle evlendi, üç ay sustum. | Metne göre hakkın düşmez, doğuruncaya kadar.
-al: Kocam soyunu yalan söylemiş, ama yine bize denk. | Senin muhayyerliğin vardır, velinin yoktur.
-al: Evlendiğimizde iyiydi, sonra kötü yola düştü, veliler ayırsın. | Akit vaktine bakılır, bu yüzden ayrılmaz.
-s: Kadının rızası niçin velinin hakkını düşürmez? | Hakları ayrı ayrıdır | Kadın küçüktür | Mehir azdır | Şahit yoktur || Veli utancı giderir.
-s: Hangisi velinin rızası değildir? | Susmak | Mehri almak | Çeyiz düzmek | Nafaka istemek || Hak susmakla düşmez.
-s: Hasan’ın rivayeti niçin ihtiyatlıdır? | Her veli dava edemez | Mehir artar | Şahit azalır | Kadın susar || Her kadı da âdil davranmaz.
-s: Takva âyetine nasıl cevap verilir? | Âhiretin hükmüdür | Kaldırılmıştır | Yalnız erkeklerdedir | Zayıftır || Gerçek takvayı Allah bilir.
-
-# 3-060
-## أَقَلُّ الْمَهْرِ وَالْمُسَمَّى وَالْمُتْعَةُ | Mehrin en azı, belirlenen mehir ve müt‘a
-g: Mehir en az ne kadardır? Hiç konuşulmamışsa ne gerekir? Birleşmeden boşanan kadına ne verilir?
-bs: Mehrin en azı
-p: (الْمَهْرُ أَقَلُّهُ عَشَرَةُ دَرَاهِمَ، أَوْ مَا قِيمَتُهُ عَشَرَةُ دَرَاهِمَ. وَلَا يَجُوزُ أَنْ يَكُونَ إِلَّا مَالًا)، وَالْأَصْلُ فِيهِ قَوْله تَعَالَى: ﴿وَأُحِلَّ لَكُمْ مَا وَرَاءَ ذَلِكُمْ أَنْ تَبْتَغُوا بِأَمْوَالِكُمْ﴾.
-p: عَلَّقَ الْحِلَّ بِشَرْطِ الِابْتِغَاءِ بِالْمَالِ فَلَا يَحِلُّ دُونَهُ، وَسُقُوطُهُ بِالطَّلَاقِ قَبْلَ الدُّخُولِ عِنْدَ عَدَمِ التَّسْمِيَةِ لَا يَدُلُّ عَلَى عَدَمِهِ؛ لِأَنَّهُ يُشْبِهُ الْفَسْخَ، وَسُقُوطُ الْعِوَضِ عِنْدَ وُجُودِ الْفَسْخِ لَا يَدُلُّ عَلَى عَدَمِ الْوُجُوبِ، وَلِأَنَّ سُقُوطَهُ يَدُلُّ عَلَى ثُبُوتِهِ؛ إِذْ لَا يَسْقُطُ إِلَّا مَا ثَبَتَ وَلَزِمَ.
-p: وَالتَّنْصِيفُ بِالطَّلَاقِ قَبْلَ الدُّخُولِ ثَبَتَ نَصًّا عَلَى خِلَافِ الْقِيَاسِ، وَالْمَذْكُورُ فِي الْآيَةِ مُطْلَقُ الْمَالِ فَكَانَ مُجْمَلًا، وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَسَّرَهُ بِالْعَشَرَةِ، فَقَالَ فِيمَا رَوَاهُ عَنْهُ جَابِرٌ وَعَبْدُ اللَّهِ بْنُ عُمَرَ: «لَا مَهْرَ أَقَلُّ مِنْ عَشَرَةِ دَرَاهِمَ». وَلِأَنَّ الْمَهْرَ ثَبَتَ حَقًّا لِلَّهِ تَعَالَى حَتَّى لَا يَكُونَ النِّكَاحُ بِدُونِهِ.
-p: وَلَوْ نَفَاهُ أَوْ سَكَتَ عَنْهُ، وَلِهَذَا كَانَ لَهَا الْمُطَالَبَةُ بِالْفَرْضِ وَالتَّقْدِيرِ، وَأَنَّهُ يَبْتَنِي عَلَى وُجُودِ الْأَصْلِ، وَمَا ثَبَتَ لِحَقِّ اللَّهِ تَعَالَى يَدْخُلُهُ التَّقْدِيرُ كَالزَّكَاةِ. قَالَ: (فَإِنْ سَمَّى أَقَلَّ مِنْ عَشَرَةٍ فَلَهَا عَشَرَةٌ ‹ز›)، وَقَالَ زُفَرُ: لَهَا مَهْرُ الْمِثْلِ؛ لِأَنَّهُ سَمَّى مَا لَا يَصْلُحُ مَهْرًا، فَصَارَ كَعَدَمِ التَّسْمِيَةِ. وَلَنَا: أَنَّ الْعَشَرَةَ لَا تَتَبَعَّضُ فِي حُكْمِ الْعَقْدِ، فَتَسْمِيَتُهُ بَعْضُهُ كَتَسْمِيَتِهِ كُلِّهِ كَالطَّلْقَةِ.
-p: وَكَمَا إِذَا تَزَوَّجَ نِصْفَهَا؛ لِأَنَّ الشَّرْعَ أَوْجَبَهُ إِظْهَارًا لِخَطَرِ النِّكَاحِ، وَلَا يَظْهَرُ بِأَصْلِ الْمَالِ؛ لِتَنَاوُلِهِ الْحَقِيرَ مِنْهُ. وَمَا أَوْجَبَهُ الشَّرْعُ تَوَلَّى بَيَانَ مِقْدَارِهِ كَالزَّكَاةِ، وَلِأَنَّهَا حَطَّتْ عَنْهُ مَا تَمْلِكُهُ وَمَا لَا تَمْلِكُهُ، فَيَسْقُطُ مَا تَمْلِكُهُ وَهُوَ الزِّيَادَةُ عَلَى الْعَشَرَةِ، وَلَا يَسْقُطُ مَا لَا تَمْلِكُهُ وَهُوَ تَمَامُ الْعَشَرَةِ، كَمَا إِذَا أَسْقَطَ أَحَدُ الشَّرِيكَيْنِ الدَّيْنَ الْمُشْتَرَكَ يَصِحُّ فِي نَصِيبِهِ خَاصَّةً.
-t: {Mehrin en azı on dirhem veya kıymeti on dirhem olandır. Mal olmayan şey mehir olamaz.} Bunda asıl Allah Teâlâ’nın “Bunların ötesindekiler, mallarınızla istemeniz üzere size helâl kılındı” sözüdür.
-t: ¶Helâlliği malla isteme şartına bağlamıştır, onsuz helâl olmaz. Belirleme yokken birleşmeden önce boşamayla düşmesi, bulunmadığını göstermez; bu feshe benzer, fesihte bedelin düşmesi gerekmediğini göstermez. Hatta düşmesi sabit olduğunu gösterir; ancak sabit ve gerekli olan düşer.
-t: ¶Birleşmeden önce boşamayla yarılanması nasla, kıyasa aykırı olarak sabit olmuştur. Âyette anılan mutlak maldır, mücmeldir. Hz. Peygamber onu on ile açıklamış, Câbir ve Abdullah b. Ömer’in ondan rivayet ettiğinde, “On dirhemden az mehir yoktur” buyurmuştur. Mehir Allah Teâlâ’nın hakkı olarak sabittir, nikâh onsuz olmaz.
-t: ¶Onu reddetse de susup anmasa da böyledir; bu yüzden kadın belirlenmesini ve ölçülmesini isteyebilir, bu aslın bulunmasına dayanır. Allah’ın hakkı olarak sabit olana zekâtta olduğu gibi ölçü girer. Müellif dedi ki: {Ondan az belirlerse ona on dirhem vardır ‹ز›.} Züfer der ki: Emsal mehir vardır; mehre elverişli olmayanı belirlemiştir, belirlememiş gibidir. Bizim delilimiz şudur: On, akdin hükmünde bölünmez; bir kısmını belirlemesi, bir talâk gibi, tamamını belirlemesidir.
-t: ¶Kadının yarısıyla evlenmesi gibidir. Şeriat mehri nikâhın önemini göstermek için gerekli kılmıştır; bu, önemsizi de içine alan malın aslıyla ortaya çıkmaz. Şeriatın gerekli kıldığının ölçüsünü zekâtta olduğu gibi şeriat açıklar. Kadın hem kendi hakkını hem hakkı olmayanı indirmiştir; ona ait olan, onun üstü düşer, ait olmayan onun tamamı düşmez. Ortak alacakta ortaklardan birinin düşürmesi yalnız kendi payında sahihtir.
-k: **Harfler.** ‹ز› ondan az belirlenen mehir, Züfer’e göre emsal mehir gerekir: **Züfer** ayrılır.
-k: Şâfiî’ye göre satışta bedel olabilen her şey **mehir de olabilir**; kadının hakkıdır, ölçüyü o belirler.[^1]
-k: On dirheme **akit vaktindeki** kıymetle bakılır; mal da alacak da olabilir. Az mehir bildiren rivayetler peşin verilen kısma yorulur.[^2][^3]
-dk: On dirhem hadisinin **sağlam yolu yoktur**: Tahâvî’nin “bu bâbda daha iyisini bilmiyoruz” dediği, Ali’nin sözüdür; onun senedindeki Dâvûd b. Yezîd zayıf bulunmuştur.[^4]
-or: 4:24 | أن تبتغوا بأموالكم | Mehrin mal olması buradan alınır.
-ky: هن 1/198 | Şâfiî’nin görüşü
-ky: رد 3/102 | kıymetin vakti
-ky: رد 3/101 | az mehir rivayetleri
-ky: عر 3/30 | on dirhem
-bs: Belirlenen ve emsal mehir
-p: قَالَ: (وَمَنْ سَمَّى مَهْرًا لَزِمَهُ بِالدُّخُولِ وَالْمَوْتِ)، أَمَّا الدُّخُولُ فَلِأَنَّهُ تَحَقَّقَ بِهِ تَسْلِيمُ الْمُبْدَلِ، وَبِالْمَوْتِ يَتَقَرَّرُ النِّكَاحُ بِانْتِهَائِهِ، فَيَجِبُ الْبَدَلُ. (وَإِنْ طَلَّقَهَا قَبْلَ الدُّخُولِ لَزِمَهُ نِصْفُهُ)؛ لِقَوْلِهِ تَعَالَى: ﴿فَنِصْفُ مَا فَرَضْتُمْ﴾. قَالَ: (وَإِنْ لَمْ يُسَمِّ لَهَا مَهْرًا، أَوْ شَرَطَ أَنْ لَا مَهْرَ لَهَا - فَلَهَا مَهْرُ الْمِثْلِ بِالدُّخُولِ وَالْمَوْتِ، وَالْمُتْعَةِ بِالطَّلَاقِ قَبْلَ الدُّخُولِ)؛ لِأَنَّ النِّكَاحَ صَحَّ، فَيَجِبُ الْعِوَضُ؛ لِأَنَّهُ عَقْدُ مُعَاوَضَةٍ.
-p: وَالْمَهْرُ وَجَبَ حَقًّا لِلشَّرْعِ عَلَى مَا بَيَّنَّا. وَالْوَاجِبُ الْأَصْلِيُّ مَهْرُ الْمِثْلِ؛ لِأَنَّهُ أَعْدَلُ، فَيُصَارُ إِلَيْهِ عِنْدَ عَدَمِ التَّسْمِيَةِ، بِخِلَافِ حَالَةِ التَّسْمِيَةِ؛ لِأَنَّهُمْ رَضُوا بِهِ. فَإِنْ كَانَ أَقَلَّ مِنْ مَهْرِ الْمِثْلِ فَقَدْ رَضِيَتْ بِالنُّقْصَانِ، وَإِنْ كَانَ أَكْثَرَ فَقَدْ رَضِيَ بِالزِّيَادَةِ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْمَهْرُ مَا تَرَاضَى عَلَيْهِ الْأَهْلُونَ».
-p: وَقَدْ صَحَّ «أَنَّ النَّبِيَّ ﷺ قَضَى فِي بَرْوَعَ بِنْتِ وَاشِقٍ الْأَشْجَعِيَّةِ بِمَهْرِ الْمِثْلِ»، وَقَدْ تَزَوَّجَتْ بِغَيْرِ مَهْرٍ، وَمَاتَ عَنْهَا قَبْلَ الدُّخُولِ. وَأَمَّا وُجُوبُ الْمُتْعَةِ بِالطَّلَاقِ قَبْلَ الدُّخُولِ فَلِقَوْلِهِ تَعَالَى فِيهِ: ﴿وَمَتِّعُوهُنَّ عَلَى الْمُوسِعِ قَدَرُهُ وَعَلَى الْمُقْتِرِ قَدَرُهُ﴾.
-t: Müellif dedi ki: {Mehir belirleyene birleşme ve ölümle gerekli olur}: Birleşmeyle karşılığı teslim gerçekleşir; ölümle nikâh sona erip kesinleşir, bedel gerekir. {Birleşmeden önce boşarsa yarısı gerekir}; Allah Teâlâ, “Belirlediğinizin yarısı” buyurur. {Mehir belirlemez veya mehri olmamasını şart koşarsa birleşme ve ölümle emsal mehir, birleşmeden önce boşamayla müt‘a vardır}; nikâh sahihtir, bedel gerekir, bu bedelleşme akdidir.
-t: ¶Mehir, açıkladığımız gibi şeriatın hakkı olarak gereklidir. Aslında gereken emsal mehirdir; daha âdildir, belirleme yoksa ona gidilir. Belirleme varsa böyle değildir; ona razı olmuşlardır. Emsal mehirden azsa kadın eksikliğe, çoksa koca fazlalığa razı olmuştur. Hz. Peygamber, “Mehir, ailelerin üzerinde anlaştığıdır” buyurmuştur.
-t: ¶Hz. Peygamber’in Eşca‘ kabilesinden Berva‘ bint Vâşık hakkında emsal mehre hükmettiği sahihtir; mehirsiz evlenmiş, kocası birleşmeden önce ölmüştü. Birleşmeden önce boşamayla müt‘anın gerekmesi Allah Teâlâ’nın “Onlara müt‘a verin; zengin gücüne göre, darda olan gücüne göre” sözü sebebiyledir.
-k: Şâfiî’ye göre mehir belirlenmemişken **ölümle bir şey** gerekmez; mehir yalnız kadının hakkıdır, baştan reddedebilir.[^1]
-k: Belirlenen mehir, birleşme gibi **sahih halvetle** de kesinleşir.[^2]
-dk: “Ailelerin anlaştığı” hadisinin **mürsel** yolu daha sahihtir.[^3]
-hd: tirmidhi | فِي بِرْوَعَ بِنْتِ وَاشِقٍ امْرَأَةٍ مِنَّا مِثْلَ الَّذِي قَضَيْتَ | Ölümle emsal mehrin gerekmesinin delilidir.
-ky: هن 1/199 | ölümde Şâfiî
-ky: رد 3/102 | kesinleşme
-ky: عر 3/30 | mürsel
-bs: Müt‘a
-p: قَالَ: (وَلَا تَجِبُ إِلَّا لِهَذِهِ)؛ لِأَنَّهَا قَائِمَةٌ مَقَامَ نِصْفِ الْمَهْرِ، وَهِيَ خَلَفٌ عَنْهُ، فَلَا تَجْتَمِعُ مَعَ الْأَصْلِ فِي حَقِّ غَيْرِهَا. وَلِهَذَا لَوْ كَانَتْ قِيمَتُهَا أَكْثَرَ مِنْ نِصْفِ مَهْرِ الْمِثْلِ وَجَبَ نِصْفُ مَهْرِ الْمِثْلِ، وَلَا يَنْقُصُ مِنْ خَمْسَةِ دَرَاهِمَ.
-p: (وَتُسْتَحَبُّ لِكُلِّ مُطَلَّقَةٍ سِوَاهَا)، قَالَ: (وَالْمُتْعَةُ دِرْعٌ وَخِمَارٌ وَمِلْحَفَةٌ)، هَكَذَا ذَكَرَهُ ابْنُ عَبَّاسٍ وَعَائِشَةُ رَضِيَ اللَّهُ عَنْهُمَا. (يُعْتَبَرُ ذَلِكَ بِحَالِهِ)؛ لِقَوْلِهِ تَعَالَى: ﴿عَلَى الْمُوسِعِ قَدَرُهُ﴾ (وَلَا تُزَادُ عَلَى قَدْرِ نِصْفِ مَهْرِ الْمِثْلِ)؛ لِأَنَّ النِّكَاحَ الَّذِي سُمِّيَ فِيهِ أَقْوَى، فَإِذَا لَمْ يَجِبْ فِي الْأَقْوَى أَكْثَرُ مِنْ نِصْفِ الْمَهْرِ لَا يَجِبُ فِي الْأَضْعَفِ بِطَرِيقِ الْأَوْلَى.
-t: Müellif dedi ki: Müt‘a {ancak bu kadına gerekir}; mehrin yarısının yerine geçer, onun halefidir, başkasında asılla birleşmez. Bu yüzden kıymeti emsal mehrin yarısından çoksa emsal mehrin yarısı gerekir; beş dirhemden aşağı inmez.
-t: ¶{Ondan başka her boşanan kadına müstehaptır.} Müellif dedi ki: {Müt‘a bir entari, bir baş örtüsü ve bir dış örtüdür}; İbn Abbas ve Âişe böyle anmıştır. {Bunda kocanın hâline bakılır}; Allah Teâlâ, “Zengin gücüne göre” buyurur. {Emsal mehrin yarısını geçmez}; mehrin belirlendiği nikâh daha kuvvetlidir. Daha kuvvetlide mehrin yarısından çoğu gerekmezse daha zayıfta öncelikle gerekmez.
-k: Müt‘a beş dirhemden **aşağı** inmez; mehrin en azı on dirhemdir, bu onun yarısıdır.[^1]
-mh: Buradaki müt‘a, boşanan kadına verilen örtü ve elbisedir; bâtıl olan süreli nikâhla yalnız adı ortaktır.
-kd: Müt‘ada kimin hâline bakılacağında tashihler ayrıdır: Hidâye **kocanın**, el-Yenâbî‘ ise kadının hâlini sahih bulur; fetva metninde **ikisinin** hâline bakılır.[^1][^2]
-dk: Üç örtü haberini İbn Abbas’tan Beyhakî rivayet eder; Âişe’den gelen için İbn Kutluboğa **kaynak vermemiştir**.[^3]
-or: 2:236 | على الموسع قدره وعلى المقتر قدره متاعا بالمعروف | Kocanın hâline bakılmasının delilidir.
-tb: Kadına ne verilir?
-| Hâl | Mehir belirlenmiş | Belirlenmemiş |
-| Birleşme veya halvet | Tamamı | Emsal mehir |
-| Kocanın veya kadının ölümü | Tamamı | Emsal mehir |
-| Birleşmeden önce boşama | Yarısı | Müt‘a |
-ky: تص 326 | kadının hâli
-ky: رد 3/111 | ikisinin hâli
-ky: عر 3/31 | örtülerin rivayeti
-oz: Mehrin en azı on dirhemdir; azı belirlenirse ona tamamlanır, Züfer’e göre emsal mehir gerekir.
-oz: Belirlenen mehir birleşme ve ölümle tamam olur, önceden boşamayla yarılanır.
-oz: Mehir hiç anılmasa da nikâh sahihtir, emsal mehir gerekir.
-oz: Mehirsiz nikâhta birleşmeden boşanana müt‘a vâciptir, başkalarına müstehaptır.
-al: Mehri konuşmadan evlendik, kocam öldü. | Emsal mehrini alırsın.
-al: Mehrimi yedi dirhem belirledik. | Ona tamamlanır.
-al: “Mehir istemem” dedim, nikâhtan sonra isteyebilir miyim? | Evet; baştan reddetmek onu düşürmez.
-al: Birleşmeden boşandım, mehrim yüz altındı. | Ellisi senindir.
-s: Mehir niçin kadının reddiyle düşmez? | Başta şeriatın hakkıdır | Koca zengindir | Şahit vardır | Veli ister || Gerektikten sonra kadın düşürebilir.
-s: Emsal mehir ne zaman aranır? | Belirleme yoksa | Koca isterse | Şahit yoksa | Veli uzaksa || Aslında gereken odur.
-s: Müt‘a kime vâciptir? | Mehri belirlenmeden ve birleşmeden boşanana | Her boşanana | Kocası ölene | Hiç kimseye || Mehrin yarısının halefidir.
-s: Müt‘anın üst sınırı nedir? | Emsal mehrin yarısı | On dirhem | Mehrin tamamı | Sınırı yoktur || Altı ise beş dirhemdir.
-
-# 3-061
-## الزِّيَادَةُ وَالْحَطُّ وَالْخَلْوَةُ الصَّحِيحَةُ | Mehri artırma, indirme ve sahih halvet
-g: Mehir sonradan artırılır veya indirilirse ne olur? Baş başa kalmak ne zaman birleşme sayılır? Fâsit nikâhta mehir var mıdır?
-bs: Artırma ve indirme
-p: قَالَ: (وَإِنْ زَادَهَا فِي الْمَهْرِ لَزِمَتْهُ الزِّيَادَةُ)؛ لِمَا مَرَّ فِي الْبُيُوعِ فِي الزِّيَادَةِ فِي الثَّمَنِ وَالْمُثَمَّنِ، (وَتَسْقُطُ بِالطَّلَاقِ قَبْلَ الدُّخُولِ ‹س›). وَعِنْدَ أَبِي يُوسُفَ: تَتَنَصَّفُ بِالطَّلَاقِ قَبْلَ الدُّخُولِ؛ لِأَنَّ عِنْدَهُ الْمَفْرُوضَ بَعْدَ الْعَقْدِ كَالْمَفْرُوضِ فِيهِ. وَعِنْدَهُمَا: التَّنْصِيفُ يَخْتَصُّ بِالْمَفْرُوضِ فِيهِ. وَأَصْلُهُ أَنَّهُ إِذَا تَزَوَّجَهَا، وَلَمْ يُسَمِّ لَهَا مَهْرًا، ثُمَّ اصْطَلَحَا عَلَى تَسْمِيَةٍ - فَهِيَ لَهَا إِنْ دَخَلَ بِهَا، أَوْ مَاتَ عَنْهَا.
-p: وَإِنْ طَلَّقَهَا قَبْلَ الدُّخُولِ فَالْمُتْعَةُ. وَقَالَ أَبُو يُوسُفَ: يَتَنَصَّفُ مَا اصْطَلَحَا عَلَيْهِ؛ لِقَوْلِهِ تَعَالَى: ﴿فَنِصْفُ مَا فَرَضْتُمْ﴾. وَلَهُمَا: أَنَّ هَذَا تَعْيِينٌ لِمَا وَجَبَ بِالْعَقْدِ مِنْ مَهْرِ الْمِثْلِ، وَمَهْرُ الْمِثْلِ لَا يَتَنَصَّفُ، فَكَذَا مَا يَقُومُ مَقَامَهُ. وَالْفَرْضُ الْمَعْرُوفُ هُوَ الْمَفْرُوضُ فِي الْعَقْدِ، وَهُوَ الْمُرَادُ بِالنَّصِّ.
-p: قَالَ: (وَإِنْ حَطَّتْ مِنْ مَهْرِهَا صَحَّ الْحَطُّ)؛ لِأَنَّهُ خَالِصُ حَقِّهَا بَقَاءً وَاسْتِيفَاءً، فَتَمْلِكُ حَطَّهُ كَسَائِرِ الْحُقُوقِ. قَالَ: (وَالْخَلْوَةُ الصَّحِيحَةُ فِي النِّكَاحِ الصَّحِيحِ كَالدُّخُولِ)؛ لِمَا رَوَى مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ ثَوْبَانَ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «مَنْ كَشَفَ خِمَارَ امْرَأَةٍ، وَنَظَرَ إِلَيْهَا - فَقَدْ وَجَبَ الصَّدَاقُ دَخَلَ بِهَا أَوْ لَمْ يَدْخُلْ».
-p: وَرَوَى زُرَارَةُ بْنُ أَبِي أَوْفَى قَالَ: قَضَى الْخُلَفَاءُ الرَّاشِدُونَ - رِضْوَانُ اللَّهِ عَلَيْهِمْ - أَنَّهُ إِذَا أَرْخَى سِتْرًا، أَوْ أَغْلَقَ الْبَابَ - فَلَهَا الصَّدَاقُ كَامِلًا، وَعَلَيْهَا الْعِدَّةُ. وَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ فِيهِ: مَا ذَنْبُهُنَّ إِذَا جَاءَ الْعَجْزُ مِنْ قِبَلِكُمْ. وَلِأَنَّهُ عَقْدٌ عَلَى الْمَنَافِعِ، فَيَسْتَقِرُّ بِالتَّخْلِيَةِ كَالْإِجَارَةِ، وَلِأَنَّهَا سَلَّمَتِ الْمُبْدَلَ إِلَيْهِ، فَيَجِبُ لَهَا الْبَدَلُ كَالْبَيْعِ.
-t: Müellif dedi ki: {Mehirde ona artırırsa fazlalık gerekli olur}; Alışverişler’de bedelde ve malda artırmada geçen sebeple. {Birleşmeden önce boşamayla düşer ‹س›.} Ebû Yûsuf’a göre yarılanır; ona göre akitten sonra belirlenen, akitte belirlenen gibidir. İkisine göre yarılanma akitte belirlenene özgüdür. Bunun aslı şudur: Mehir belirlemeden evlenir, sonra bir belirlemede anlaşırlarsa, birleşir veya ölürse o kadınındır.
-t: ¶Birleşmeden önce boşarsa müt‘a gerekir. Ebû Yûsuf der ki: Üzerinde anlaştıkları yarılanır; Allah Teâlâ, “Belirlediğinizin yarısı” buyurur. İkisinin delili şudur: Bu, akitle gereken emsal mehrin tayinidir; emsal mehir yarılanmaz, yerine geçen de böyledir. Bilinen belirleme akitte yapılandır, nastan maksat odur.
-t: ¶Müellif dedi ki: {Kadın mehrinden indirirse indirme sahihtir}; sürmesinde ve alınmasında yalnız onun hakkıdır, öbür hakları gibi indirebilir. Müellif dedi ki: {Sahih nikâhta sahih halvet birleşme gibidir.} Muhammed b. Abdurrahman b. Sevbân, Hz. Peygamber’in, “Kim bir kadının başörtüsünü açar ve ona bakarsa mehir gerekli olur, birleşse de birleşmese de” buyurduğunu rivayet eder.
-t: ¶Zürâre b. Ebû Evfâ şöyle rivayet eder: Hulefâ-yi Râşidîn, perde indirir veya kapıyı kapatırsa mehrin tamamının ve iddetin gerektiğine hükmetti. Ömer bunun hakkında, “Âcizlik sizin tarafınızdan gelmişse onların suçu nedir?” demiştir. Bu, yararlar üzerine akittir; icâre gibi serbest bırakmayla kesinleşir. Kadın karşılığı ona teslim etmiştir, satışta olduğu gibi bedel onun için gerekir.
-k: **Harfler.** ‹س› sonradan artırılanın önceden boşamayla düşmesi, Ebû Yûsuf’a göre yarılanır: **Ebû Yûsuf** ayrılır.
-k: Şâfiî’ye göre halvetten sonra boşamada **mehrin yarısı** gerekir; akdin konusu ancak birleşmeyle alınmış olur.[^1]
-dk: “Başörtüsünü açma” hadisi **mürseldir** ve senedinde İbn Lehîa vardır. Kapı ve perde hükmünü İbn Ebû Şeybe rivayet eder; İbn Mes‘ûd’dan **mehrin yarısı** da nakledilmiştir.[^2][^3]
-or: 2:237 | فنصف ما فرضتم | Ebû Yûsuf âyeti sonradan belirlenene de uygular, ikisi akitte belirlenene yorar.
-ky: هن 1/200 | halvette Şâfiî
-ky: عر 3/31 | mürsel hadis
-ky: عر 3/32 | İbn Mes‘ûd’un görüşü
-bs: Halvetin şartları
-p: (وَكَذَلِكَ الْعِنِّينُ وَالْخَصِيُّ)؛ لِمَا ذَكَرْنَا. (وَ) كَذَلِكَ (الْمَجْبُوبُ)، وَقَالَا: يَجِبُ عَلَيْهِ نِصْفُ الْمَهْرِ؛ لِوُجُودِ الْمَانِعِ قَطْعًا، وَهُوَ أَعْجَزُ مِنَ الْمَرِيضِ. وَلَهُ: أَنَّ الْمُسْتَحَقَّ لَهُ فِي هَذَا الْعَقْدِ إِنَّمَا هُوَ السَّحْقُ، وَقَدْ سَلَّمَتْ إِلَيْهِ ذَلِكَ.
-p: (وَالْخَلْوَةُ الصَّحِيحَةُ أَنْ لَا يَكُونَ ثَمَّ مَانِعٌ مِنَ الْوَطْءِ طَبْعًا وَشَرْعًا، فَالْمَرَضُ الْمَانِعُ مِنَ الْوَطْءِ مِنْ جِهَتِهِ أَوْ جِهَتِهَا مَانِعٌ طَبْعًا، وَكَذَلِكَ الرَّتْقُ وَالْقَرْنُ). وَكَذَا إِذَا كَانَ يَخَافُ زِيَادَةَ الْمَرَضِ، فَإِنَّهُ لَا يَعْرَى عَنْ نَوْعِ فُتُورٍ. (وَالْحَيْضُ) مَانِعٌ شَرْعًا وَطَبْعًا؛ إِذِ الطِّبَاعُ السَّلِيمَةُ تَنْفِرُ مِنْهُ. (وَالْإِحْرَامُ) بِالْحَجِّ أَوِ الْعُمْرَةِ فَرْضًا أَوْ نَفْلًا، (وَصَوْمُ رَمَضَانَ وَصَلَاةُ الْفَرْضِ) مَانِعٌ شَرْعًا.
-p: أَمَّا الْإِحْرَامُ فَلِمَا يَلْزَمُهُ مِنَ الدَّمِ، وَفِي الصَّوْمِ؛ لِمَا يَلْزَمُهُ مِنَ الْكَفَّارَةِ وَالْقَضَاءِ، بِخِلَافِ التَّطَوُّعِ؛ فَإِنَّهُ يَجُوزُ إِفْطَارُهُ بِعُذْرٍ يَتَعَلَّقُ بِحَقِّ الْآدَمِيِّ كَالضِّيَافَةِ. وَلَا كَذَلِكَ رَمَضَانُ وَالْمَنْذُورُ وَالْقَضَاءُ فِيهِ رِوَايَتَانِ. وَقِيلَ: فِي صَوْمِ يَوْمِ التَّطَوُّعِ رِوَايَتَانِ. وَكَذَلِكَ السُّنَنُ إِلَّا رَكْعَتَيِ الْفَجْرِ وَالْأَرْبَعِ قَبْلَ الظُّهْرِ؛ لِشِدَّةِ تَأْكِيدِهِمَا بِالْوَعِيدِ عَلَى تَرْكِهِمَا.
-p: وَالْمَكَانُ الَّذِي تَصِحُّ فِيهِ الْخَلْوَةُ أَنْ يَأْمَنَا فِيهِ اطِّلَاعَ غَيْرِهِمَا عَلَيْهِمَا حَتَّى لَوْ خَلَا بِهَا فِي مَسْجِدٍ أَوْ حَمَّامٍ أَوْ طَرِيقٍ أَوْ عَلَى سَطْحٍ لَا حِجَابَ لَهُ فَلَيْسَتْ صَحِيحَةً، وَكَذَلِكَ لَوْ كَانَ مَعَهُمَا أَعْمَى أَوْ صَبِيٌّ يَعْقِلُ أَوْ مَجْنُونٌ أَوْ كَلْبٌ عَقُورٌ أَوْ مَنْكُوحَةٌ لَهُ أُخْرَى أَوْ أَجْنَبِيَّةٌ.
-t: {İktidarsız ve hadım da böyledir}, andığımız sebeple. Erkek organı kesik olan {da} böyledir. İkisi der ki: Ona mehrin yarısı gerekir; engel kesin vardır, hastadan daha âcizdir. Ebû Hanîfe’nin delili şudur: Bu akitte onun hakkı yalnız sürtünmedir, kadın bunu ona teslim etmiştir.
-t: ¶{Sahih halvet, orada tabiat ve şeriat bakımından birleşmeye engel bulunmamasıdır. Erkek veya kadın tarafından birleşmeye engel hastalık tabiat bakımından engeldir; kadındaki tıkanıklık ve kemik çıkıntısı da böyledir.} Hastalığın artmasından korkarsa da böyledir, bir tür gevşeklikten uzak değildir. {Hayız} şeriat ve tabiat bakımından engeldir, sağlam tabiatlar ondan kaçınır. Farz veya nafile hac yahut umre için {ihram, Ramazan orucu ve farz namaz} şeriat bakımından engeldir.
-t: ¶İhram, dem gerektireceği için; oruç, kefâret ve kaza gerektireceği içindir. Nafile oruç böyle değildir; ziyafet gibi kul hakkına bağlı bir özürle bozulabilir. Ramazan, adak ve kaza böyle değildir; kaza hakkında iki rivayet vardır. Nafile oruç gününde de iki rivayet olduğu söylenmiştir. Sünnetler de böyledir; ancak sabahın iki rekâtı ve öğleden önceki dört, bırakılmalarına tehdit bulunduğundan çok pekiştirilmiştir.
-t: ¶Halvetin sahih olduğu yer, başkasının onları görmesinden emin oldukları yerdir. Mescitte, hamamda, yolda veya örtüsü olmayan damda baş başa kalsalar sahih değildir. Yanlarında kör, aklı eren çocuk, akıl hastası, saldırgan köpek, adamın öbür karısı veya yabancı kadın bulunması da böyledir.
-k: Fetva metninde **adak, kaza, kefâret ve nafile** orucu en sahih görüşe göre halvete engel değildir; bozulmasında kefâret gerekmez.[^1]
-k: Organı kesik olanın halvetinde el-İsbîcâbî **Ebû Hanîfe’nin** görüşünü sahih bulur; mehrin tamamı gerekir.[^2]
-ky: رد 3/116 | oruçlar
-ky: تص 328 | organı kesik olan
-bs: Halvette iddet ve fâsit nikâh
-p: وَفِي الْأَمَةِ فِيهِ رِوَايَتَانِ، وَعَلَيْهَا الْعِدَّةُ فِي جَمِيعِ ذَلِكَ احْتِيَاطًا؛ لِأَنَّهَا حَقُّ الشَّرْعِ. قَالَ: (وَفِي النِّكَاحِ الْفَاسِدِ لَا يَجِبُ إِلَّا مَهْرُ الْمِثْلِ، وَلَا يَجِبُ إِلَّا بِالدُّخُولِ حَقِيقَةً)؛ لِأَنَّ الْحُرْمَةَ قَائِمَةٌ، وَأَنَّهَا مَانِعَةٌ شَرْعًا، فَلَا يَجِبُ إِلَّا بِاسْتِيفَاءِ مَنَافِعِ الْبُضْعِ حَقِيقَةً، وَإِنَّمَا يَجِبُ مَهْرُ الْمِثْلِ؛ لِأَنَّهُ لَمَّا فَسَدَ الْمُسَمَّى صِرْنَا إِلَى مَهْرِ الْمِثْلِ؛ إِذْ هُوَ الْمُوجِبُ الْأَصْلِيُّ؛ لِمَا مَرَّ.
-p: (وَلَا يَتَجَاوَزُ بِهِ الْمُسَمَّى)؛ لِأَنَّ الْمُسْتَوْفَى لَيْسَ بِمَالٍ، وَإِنَّمَا يَتَقَوَّمُ بِالتَّسْمِيَةِ، فَإِنْ نَقَصَتْ عَنْ مَهْرِ الْمِثْلِ لَا تَجِبُ الزِّيَادَةُ عَلَيْهِمَا؛ لِعَدَمِ التَّسْمِيَةِ، وَإِنْ زَادَتْ لَا تَجِبُ الزِّيَادَةُ؛ لِفَسَادِ التَّسْمِيَةِ بِخِلَافِ الْبَيْعِ الْفَاسِدِ حَيْثُ تَجِبُ الْقِيمَةُ بَالِغَةً مَا بَلَغَتْ؛ لِأَنَّهُ مَالٌ مُتَقَوِّمٌ، فَيَتَقَدَّرُ بَدَلُهُ بِقِيمَتِهِ.
-p: (وَيَثْبُتُ فِيهِ النَّسَبُ)؛ لِأَنَّهُ مِمَّا يُحْتَاطُ فِي إِثْبَاتِهِ، وَأَوَّلُ مُدَّتِهِ وَقْتُ الدُّخُولِ، بِخِلَافِ النِّكَاحِ الصَّحِيحِ حَيْثُ يُعْتَبَرُ مِنْ وَقْتِ الْعَقْدِ؛ لِأَنَّ الصَّحِيحَ دَاعٍ إِلَى الْوَطْءِ، فَأُقِيمَ الْعَقْدُ مَقَامَهُ. وَالْفَاسِدُ لَيْسَ بِدَاعٍ؛ لِمَا بَيَّنَّا مِنَ الْحُرْمَةِ، فَلَا يُقَامُ الْعَقْدُ مَقَامَهُ. وَعَلَيْهَا الْعِدَّةُ احْتِيَاطًا وَتَحَرُّزًا عَنِ اشْتِبَاهِ النَّسَبِ، وَأَوَّلُهَا يَوْمُ التَّفْرِيقِ؛ لِأَنَّهَا وَجَبَتْ؛ لِشُبْهَةِ النِّكَاحِ، وَالشُّبْهَةُ إِنَّمَا تَرْتَفِعُ بِالتَّفْرِيقِ.
-t: Cariyenin bulunmasında iki rivayet vardır. Bunların hepsinde ihtiyaten iddet gerekir; o şeriatın hakkıdır. Müellif dedi ki: {Fâsit nikâhta yalnız emsal mehir gerekir ve ancak gerçek birleşmeyle gerekir.} Haramlık sürmektedir, şeriat bakımından engeldir; ancak gerçekten birleşmeyle gerekir. Emsal mehir gerekir; belirlenen fâsit olunca asıl gereken olan ona gideriz, geçen sebeple.
-t: ¶{Belirleneni aşmaz}; alınan mal değildir, ancak belirlemeyle kıymetlenir. Belirlenen emsal mehirden azsa fazlası gerekmez, belirlenmemiştir. Çoksa fazlası yine gerekmez, belirleme fâsittir. Fâsit satış böyle değildir, kıymet ne kadar olursa olsun gerekir; o kendi başına kıymetli maldır, bedeli kıymetiyle ölçülür.
-t: ¶{Onda nesep sabit olur}; sabit kılınmasında ihtiyat edilenlerdendir. Süresinin başı birleşme vaktidir. Sahih nikâhta akit vaktinden sayılır; sahih olan birleşmeye götürür, akit onun yerine konur. Fâsit olan haramlığı sebebiyle götürmez, akit onun yerine konmaz. Kadına ihtiyaten ve nesep karışmasından sakınmak için iddet gerekir; başı ayırma günüdür. Nikâh şüphesiyle gerekmiştir, şüphe ancak ayırmayla kalkar.
-k: Nesep süresinin **birleşme vaktinden** sayılması Muhammed’in görüşüdür ve fetva onunladır; Ebû Hanîfe ile Ebû Yûsuf akit vaktinden sayar.[^1][^2]
-k: Fâsit nikâhı **ikisinden her biri**, öbürü yanında olmasa da feshedebilir; ayrılmazlarsa kadının ayırması vâciptir.[^3][^4]
-tb: Halvete engel olanlar
-| Engel | Tür |
-| Hastalık, kadında tıkanıklık | Tabiat |
-| Hayız | Tabiat ve şeriat |
-| İhram, Ramazan orucu, farz namaz | Şeriat |
-| Yanlarında aklı eren biri | Yer |
-| Mescit, hamam, yol | Yer |
-ky: هن 1/205 | nesep süresi
-ky: رد 3/134 | fetvaya esas görüş
-ky: رد 3/132 | fesih hakkı
-ky: رد 3/133 | kadının ayırması
-oz: Akitten sonra artırılan mehir gerekli olur, birleşmeden boşamayla düşer; Ebû Yûsuf’a göre yarılanır.
-oz: Sahih halvet mehrin tamamını ve iddeti gerektirir.
-oz: Hastalık, hayız, ihram, Ramazan orucu, farz namaz ve üçüncü kişi halveti bozar.
-oz: Fâsit nikâhta mehir ancak birleşmeyle gerekir; emsal mehirle belirlenenden azı verilir.
-oz: Fâsit nikâhta nesep sabittir, iddet ayrılma gününden başlar.
-al: Nikâhtan sonra kocam mehrimi iki katına çıkardı, birleşmeden boşadı. | Yalnız akitteki mehrin yarısını alırsın.
-al: Otelde bir gece kaldık, birleşmeden boşandık. | Engel yoksa mehrin tamamı ve iddet gerekir.
-al: Baş başa kaldığımızda Ramazan orucu tutuyorduk. | Halvet sahih değildir; mehrin yarısı gerekir.
-al: Nikâhımız fâsitmiş, hiç birleşmeden ayrıldık. | Mehir gerekmez.
-s: Halvet niçin mehri gerektirir? | Kadın karşılığı teslim etmiştir | Koca zengindir | Şahit vardır | Mehir azdır || İcârede serbest bırakma gibidir.
-s: Sonradan artırılan mehir niçin yarılanmaz? | Âyet akitte belirleneni anlatır | Haramdır | Azdır | Veli istemez || Ebû Yûsuf ayrılır.
-s: Fâsit nikâhta mehrin sınırı nedir? | Belirleneni aşmaz | Sınırı yoktur | On dirhemdir | Yarısıdır || Fazlası için geçerli belirleme yoktur.
-s: Fâsit nikâhta iddet ne zaman başlar? | Ayrılma gününde | Akit gününde | Son birleşmede | Doğumda || Şüphe ayrılmayla kalkar.
-
-# 3-062
-## التَّزَوُّجُ عَلَى مَا لَا يَصْلُحُ مَهْرًا | Mehir olamayacak şeyle evlenmek
-g: Mehir olarak şarap, hür insan veya hizmet belirlenirse nikâh ne olur? Kadın ne alır?
-bs: Şarap, sirke küpü ve köle sanılan hür
-p: فَصْلٌ (وَإِنْ تَزَوَّجَهَا عَلَى خَمْرٍ أَوْ خِنْزِيرٍ، أَوْ عَلَى هَذَا الدَّنِّ مِنَ الْخَلِّ ‹سم› فَإِذَا هُوَ خَمْرٌ، أَوْ عَلَى هَذَا الْعَبْدِ فَإِذَا هُوَ حُرٌّ، أَوْ عَلَى خِدْمَتِهِ سَنَةً ‹س›، أَوْ تَعْلِيمِ الْقُرْآنِ - جَازَ النِّكَاحُ ‹م›، وَلَهَا مَهْرُ الْمِثْلِ). أَمَّا الْخَمْرُ وَالْخِنْزِيرُ فَلِأَنَّهُ شَرْطٌ فَاسِدٌ فَيَلْغُو، وَالنِّكَاحُ لَا يَبْطُلُ بِالشُّرُوطِ الْفَاسِدَةِ، بِخِلَافِ الْبَيْعِ. وَإِذَا بَطَلَتِ التَّسْمِيَةُ صَارَتْ كَالْعَدَمِ فَيَجِبُ مَهْرُ الْمِثْلِ؛ لِمَا تَقَدَّمَ.
-p: وَأَمَّا الدَّنُّ فَكَذَلِكَ عِنْدَ أَبِي حَنِيفَةَ؛ لِأَنَّ الْإِشَارَةَ أَبْلَغُ فِي التَّعْرِيفِ مِنَ التَّسْمِيَةِ، فَصَارَ كَأَنَّهُ تَزَوَّجَهَا عَلَى الْخَمْرِ، وَقَالَا: لَهَا مِثْلُ وَزْنِهِ خَلًّا. وَكَذَلِكَ الْعَبْدُ عِنْدَ أَبِي حَنِيفَةَ؛ لِمَا مَرَّ. وَقَالَ أَبُو يُوسُفَ: يَجِبُ فِيهِ مِثْلُ قِيمَتِهِ لَوْ كَانَ عَبْدًا؛ لِأَنَّهُ أَطْمَعَهَا فِي مَالٍ، وَقَدْ عَجَزَ عَنْ تَسْلِيمِهِ، فَيَجِبُ قِيمَتُهُ أَوْ مِثْلُهُ كَمَا إِذَا تَزَوَّجَهَا عَلَى عَبْدِ الْغَيْرِ.
-p: وَقَالَ مُحَمَّدٌ: يَجِبُ مَهْرُ الْمِثْلِ؛ لِأَنَّ الْأَصْلَ أَنَّ الْمُسَمَّى إِذَا كَانَ مِنْ جِنْسِ الْمُشَارِ إِلَيْهِ يَتَعَلَّقُ الْعَقْدُ بِالْمُشَارِ إِلَيْهِ؛ لِأَنَّ الْمُسَمَّى مَوْجُودٌ فِي الْمُشَارِ إِلَيْهِ ذَاتًا؛ أَلَا يَرَى أَنَّهُ لَوِ اشْتَرَى فَصًّا عَلَى أَنَّهُ يَاقُوتٌ أَحْمَرُ، فَإِذَا هُوَ أَخْضَرُ انْعَقَدَ الْعَقْدُ؛ لِاتِّحَادِ الْجِنْسِ.
-p: وَإِنْ كَانَ الْمُسَمَّى مِنْ خِلَافِ جِنْسِ الْمُشَارِ إِلَيْهِ يَتَعَلَّقُ الْعَقْدُ بِالْمُسَمَّى؛ لِأَنَّهُ لَيْسَ مَوْجُودًا فِيهِ لَا ذَاتًا وَلَا صِفَةً؛ أَلَا تَرَى أَنَّ مَنِ اشْتَرَى فَصًّا عَلَى أَنَّهُ يَاقُوتٌ فَإِذَا هُوَ زُجَاجٌ لَا يَنْعَقِدُ الْعَقْدُ؛ لِاخْتِلَافِ الْجِنْسِ.
-p: وَفِيمَا نَحْنُ فِيهِ الْعَبْدُ وَالْحُرُّ جِنْسٌ وَاحِدٌ، فَيَتَعَلَّقُ الْعَقْدُ بِالْمُشَارِ إِلَيْهِ كَأَنَّهُ تَزَوَّجَهَا عَلَى حُرٍّ فَيَلْزَمُهُ مَهْرُ الْمِثْلِ. أَمَّا الْخَلُّ وَالْخَمْرُ جِنْسَانِ؛ لِتَفَاحُشِ التَّفَاوُتِ بَيْنَهُمَا، فَيَتَعَلَّقُ الْعَقْدُ بِالْمُسَمَّى، وَهُوَ الْخَلُّ فَيَلْزَمُهُ. وَأَمَّا إِذَا تَزَوَّجَهَا عَلَى خِدْمَتِهِ سَنَةً، أَوْ تَعْلِيمِ الْقُرْآنِ - فَمَذْهَبُهُمَا وُجُوبُ مَهْرِ الْمِثْلِ.
-t: Fasıl. {Kadınla şarap veya domuz karşılığında, yahut şu küp sirke ‹سم› karşılığında evlenip şarap çıksa, yahut şu köle karşılığında evlenip hür çıksa, yahut bir yıl hizmeti ‹س› veya Kur’an öğretmek karşılığında evlense nikâh câizdir ‹م›, kadına emsal mehir vardır.} Şarap ve domuzda bu fâsit şarttır, geçersiz olur; satış böyle değildir, nikâh fâsit şartlarla bâtıl olmaz. Belirleme bâtıl olunca yok gibidir, geçen sebeple emsal mehir gerekir.
-t: ¶Küp de Ebû Hanîfe’ye göre böyledir; işaret, tanıtmada adlandırmadan daha açıktır, onunla şarap karşılığında evlenmiş gibi olur. İkisi der ki: Kadına onun ağırlığınca sirke vardır. Köle de Ebû Hanîfe’ye göre geçen sebeple böyledir. Ebû Yûsuf der ki: Köle olsaydı kıymeti ne idiyse o gerekir; kadını bir mala umutlandırmış, teslimden âciz kalmıştır. Başkasının kölesi karşılığında evlenmesindeki gibi kıymeti veya misli gerekir.
-t: ¶Muhammed der ki: Emsal mehir gerekir. Asıl şudur: Adlandırılan, işaret edilenin cinsindense akit işaret edilene bağlanır; adlandırılan, işaret edilende zat olarak vardır. Kırmızı yakut diye bir yüzük taşı alıp yeşil çıksa cins bir olduğu için akit kurulur.
-t: ¶Adlandırılan, işaret edilenin cinsinden değilse akit adlandırılana bağlanır; onda ne zat ne vasıf olarak vardır. Yakut diye bir taş alıp cam çıksa cins ayrı olduğu için akit kurulmaz.
-t: ¶Konumuzda köle ve hür tek cinstir; akit işaret edilene bağlanır, hür karşılığında evlenmiş gibi olur, emsal mehir gerekir. Sirke ile şarap ise iki cinstir, aralarındaki fark büyüktür; akit adlandırılana, yani sirkeye bağlanır, o gerekir. Bir yıl hizmeti veya Kur’an öğretmek karşılığında evlenirse ikisinin mezhebi emsal mehrin gerekmesidir.
-k: **Harfler.** ‹سم› sirke denen küpün şarap çıkması, ikisine göre ağırlığınca sirke gerekir: **Ebû Yûsuf ile Muhammed** ayrılır; ‹س› köle denenin hür çıkması, Ebû Yûsuf’a göre köle sayılıp kıymeti gerekir: **Ebû Yûsuf** ayrılır; ‹م› hizmet karşılığında evlenme, Muhammed’e göre hizmetin kıymeti gerekir: **Muhammed** ayrılır.
-k: Fetva metni bu yerlerde **Ebû Hanîfe’nin** görüşünü verir: şarapta, domuzda, köle sanılan hürde emsal mehir gerekir; teslim imkânsızdır.[^1]
-k: İki köle belirlenip biri hür çıksa Ebû Hanîfe’ye göre kadının mehri, on dirhem ediyorsa **yalnız köle olandır**; Ebû Yûsuf’a göre hürün köle sayıldığındaki kıymeti de vardır.[^2][^3]
-mh: “İkisinin mezhebi” burada Ebû Hanîfe ile Ebû Yûsuf’un mezhebidir; Muhammed’in görüşü hemen ardından gelir.
-ky: رد 3/109 | teslimin imkânsızlığı
-ky: رد 3/131 | biri hür çıkan iki köle
-ky: هن 1/204 | ikisinin görüşü
-bs: Hizmet ve Kur’an öğretmek
-p: وَقَالَ مُحَمَّدٌ: لَهَا قِيمَةُ خِدْمَتِهِ؛ لِأَنَّهُ مَالٌ، إِلَّا أَنَّهُ عَجَزَ عَنِ التَّسْلِيمِ؛ لِلْمُنَاقَضَةِ، فَصَارَ كَمَا إِذَا تَزَوَّجَهَا عَلَى عَبْدِ الْغَيْرِ، فَإِنَّهُ تَجِبُ الْقِيمَةُ. وَلَهُمَا أَنَّ الْخِدْمَةَ لَيْسَتْ بِمَالٍ؛ لِأَنَّهَا لَا تُسْتَحَقُّ بِحَالٍ، فَصَارَ كَتَسْمِيَةِ الْخَمْرِ. وَهَذَا؛ لِأَنَّ تَقَوُّمَ الْمَنَافِعِ بِالْعَقْدِ. فَإِذَا لَمْ يَجِبْ تَسْلِيمُهَا فِيهِ لَمْ يَظْهَرْ تَقَوُّمُهَا، فَيُصَارُ إِلَى مَهْرِ الْمِثْلِ؛ لِمَا بَيَّنَّا.
-p: أَوْ نَقُولُ: الْمَشْرُوعُ الِابْتِغَاءُ بِالْمَالِ، وَالتَّعْلِيمُ لَيْسَ بِمَالٍ وَكَذَا الْمَنَافِعُ؛ لِمَا بَيَّنَّا. أَوْ نَقُولُ: تَعْلِيمُ الْقُرْآنِ وَاجِبٌ، فَلَا يَجُوزُ أَنْ يَكُونَ مَهْرًا كَتَعْلِيمِ الشَّهَادَتَيْنِ، بِخِلَافِ خِدْمَةِ الْعَبْدِ؛ لِأَنَّهَا مَالٌ فَإِنَّهَا تَتَضَمَّنُ تَسْلِيمَ رَقَبَتِهِ، وَلِأَنَّ اسْتِحْقَاقَ الزَّوْجَةِ خِدْمَةَ الزَّوْجِ قَلْبُ الْمَوْضُوعِ؛ لِأَنَّ تَوْقِيرَ الزَّوْجِ وَاجِبٌ عَلَيْهَا، وَفِي اسْتِخْدَامِهِ إِهَانَتُهُ.
-p: قَالَ: (وَإِذَا تَزَوَّجَ الْعَبْدُ بِإِذْنِ مَوْلَاهُ عَلَى خِدْمَتِهِ سَنَةً جَازَ، وَلَهَا الْخِدْمَةُ)؛ لِأَنَّهَا مَالٌ عَلَى مَا بَيَّنَّا، وَلَا مُنَاقَضَةَ؛ فَإِنَّهُ يَخْدِمُ الْمَوْلَى مَعْنًى حَيْثُ كَانَ بِأَمْرِهِ. وَلَوْ تَزَوَّجَهَا عَلَى خِدْمَةِ حُرٍّ آخَرَ، الصَّحِيحُ أَنَّهُ يَصِحُّ؛ إِذْ لَا مُنَاقَضَةَ. وَتَرْجِعُ بِقِيمَةِ خِدْمَتِهِ عَلَى الزَّوْجِ. وَلَوْ تَزَوَّجَهَا عَلَى أَنْ يَرْعَى غَنَمَهَا، أَوْ يَزْرَعَ أَرْضَهَا فِيهِ رِوَايَتَانِ.
-t: Muhammed der ki: Kadına hizmetinin kıymeti vardır; o maldır, ancak çelişki sebebiyle teslimden âciz kalmıştır. Başkasının kölesi karşılığında evlenmiş gibi olur, kıymet gerekir. İkisinin delili şudur: Hizmet mal değildir, hiçbir hâlde hak edilmez; şarap belirlemek gibidir. Yararlar akitle kıymetlenir; akitte teslimi gerekmeyince kıymetlenmesi ortaya çıkmaz, açıkladığımız sebeple emsal mehre gidilir.
-t: ¶Veya deriz ki: Meşru olan malla istemektir; öğretmek mal değildir, açıkladığımız sebeple yararlar da böyledir. Veya deriz ki: Kur’an öğretmek vâciptir, şehadet kelimelerini öğretmek gibi mehir olamaz. Kölenin hizmeti böyle değildir; maldır, kölenin kendisini teslim etmeyi içerir. Kadının kocasının hizmetini hak etmesi işi tersine çevirmektir; kocaya saygı kadına vâciptir, onu hizmette kullanması aşağılamadır.
-t: ¶Müellif dedi ki: {Köle efendisinin izniyle bir yıl hizmeti karşılığında evlenirse câizdir, hizmet kadınındır}; açıkladığımız üzere maldır. Çelişki de yoktur; efendisinin emriyle olduğundan mânâ bakımından ona hizmet eder. Başka bir hürün hizmeti karşılığında evlense sahih olan câiz olduğudur, çelişki yoktur; kadın onun hizmetinin kıymetini kocadan alır. Koyunlarını gütmesi veya tarlasını ekmesi karşılığında evlenirse iki rivayet vardır.
-k: Hizmette seçilen, Ebû Hanîfe ile Ebû Yûsuf’un görüşüdür: **emsal mehir** gerekir.[^1]
-k: Şâfiî’ye göre karşılığında ücret alınabilen her şey mehir olabilir; **iki yerde de** belirlenen verilir.[^2]
-kd: Kur’an öğretmede fetva metninin aslı da böyledir; ancak en-Nehr’den, **sonrakilerin görüşüne** göre bunun mehir olmasının uygun olduğu nakledilir.[^3]
-ky: تص 329 | hizmette seçilen
-ky: هن 1/201 | Şâfiî’nin görüşü
-ky: رد 3/108 | sonrakilerin görüşü
-bs: Mal ile mal olmayanı birleştirme
-p: وَالْفَرْقُ عَلَى إِحْدَاهُمَا أَنَّهُ لَا مُنَاقَضَةَ؛ لِأَنَّهُ مِنْ بَابِ الْقِيَامِ بِمَصَالِحِ الزَّوْجِيَّةِ. وَلَوْ جَمَعَ بَيْنَ مَا هُوَ مَالٌ وَمَا لَيْسَ بِمَالٍ، فَإِنْ وَفَى الْمَالُ بِالْعَشَرَةِ فَهُوَ لَهَا لَا غَيْرُ. وَإِنْ لَمْ يَفِ فَلَهَا تَمَامُ مَهْرِ مِثْلِهَا، كَمَا لَوْ تَزَوَّجَهَا عَلَى عَشَرَةِ دَرَاهِمَ، وَرِطْلٍ مِنْ خَمْرٍ - فَلَهَا الْعَشَرَةُ، وَلَا يُكْمِلُ لَهَا مَهْرَ الْمِثْلِ.
-p: وَلَوْ تَزَوَّجَهَا عَلَى عَيْبِ عَبْدٍ اشْتَرَاهُ مِنْهَا جَازَ، فَإِنْ كَانَتْ قِيمَةُ الْعَيْبِ عَشَرَةً فَهُوَ لَهَا، وَإِلَّا يُكْمِلُ عَشَرَةً. قَالَ: (وَإِنْ تَزَوَّجَهَا عَلَى أَلْفٍ عَلَى أَنْ لَا يَتَزَوَّجَ عَلَيْهَا، فَإِنْ وَفَى فَلَهَا الْمُسَمَّى)؛ لِأَنَّهُ يَصْلُحُ مَهْرًا وَقَدْ تَرَاضَيَا بِهِ.
-t: İkisinden birine göre fark, çelişki olmamasıdır; bu evlilik işlerini görmek kabilindendir. Mal olanla mal olmayanı birleştirirse, mal on dirhemi karşılıyorsa kadına yalnız o vardır; karşılamıyorsa emsal mehrin tamamına tamamlanır. On dirhem ve bir rıtl şarap karşılığında evlense kadına on dirhem vardır, emsal mehre tamamlanmaz.
-t: ¶Kadından satın aldığı kölenin kusuru karşılığında evlense câizdir; kusurun kıymeti on dirhemse o kadınındır, değilse on dirheme tamamlanır. Müellif dedi ki: {Başka kadınla evlenmemek üzere bin dirhem karşılığında evlenirse, sözünde durursa kadına belirlenen vardır}; mehre elverişlidir, ikisi buna razı olmuştur.
-k: Belirlenen mal, **az da olsa** gerekli oldukça emsal mehri engeller; on dirhemi bulması yeter.[^1]
-k: Koca evlilikte bir şart koşup yerine getirmezse kadın kaçan yarara razı olmamıştır; bu yüzden **emsal mehir** gerekir.[^2]
-tb: Belirlenen mehir olamazsa
-| Belirlenen | Ebû Hanîfe | Ebû Yûsuf | Muhammed |
-| Şarap, domuz | Emsal | Emsal | Emsal |
-| Sirke denen şarap | Emsal | Sirke | Sirke |
-| Köle denen hür | Emsal | Kıymet | Emsal |
-| Kocanın hizmeti | Emsal | Emsal | Kıymet |
-| Kölenin hizmeti | Hizmet | Hizmet | Hizmet |
-ky: هن 1/204 | az mal
-ky: رد 3/125 | kaçan yarar
-oz: Mehir olamayacak şey belirlenirse nikâh sahihtir, emsal mehir gerekir.
-oz: Ebû Hanîfe’ye göre işaret, adlandırmadan önce gelir.
-oz: Muhammed cins birse işarete, ayrıysa ada bakar.
-oz: Hür kocanın hizmeti mehir olmaz, kölenin hizmeti olur.
-al: Mehrim için kocam bana bir yıl hizmet edecekti. | Hizmet gerekmez; emsal mehir alırsın.
-al: “Şu küp sirke” dedi, içinden şarap çıktı. | Ebû Hanîfe’ye göre emsal mehir, ikisine göre o ağırlıkta sirke vardır.
-al: Mehrimiz bir altın ve bir şişe şaraptı. | Altın on dirhemi karşılıyorsa yalnız o senindir.
-al: Mehrim tarlamı ekmesi olsun dedik. | Bunda iki rivayet vardır.
-s: Mehir şarapsa nikâh niçin bâtıl olmaz? | Fâsit şart nikâhı bozmaz | Şarap maldır | Şahit vardır | Kadın razıdır || Satış böyle değildir.
-s: Ebû Hanîfe niçin küpte emsal mehir der? | İşaret adlandırmadan güçlüdür | Sirke haramdır | Küp kırıktır | Kadın bilmez || Şarapla evlenmiş gibidir.
-s: Hür kocanın hizmeti niçin mehir olmaz? | Mal değildir | Uzun sürer | Azdır | Bilinmez || Ayrıca evliliğin işini tersine çevirir.
-s: Muhammed’e göre köle ile hür nedir? | Tek cins | İki cins | Mal | Mehir || Bu yüzden akit işaret edilene bağlanır.
-
-# 3-063
-## الْمَهْرُ الْمَشْرُوطُ وَالْمَجْهُولُ | Şartlı ve belirsiz mehir
-g: Mehir bir şarta göre değişirse ne olur? “Bir at” veya “şu ikisinden biri” denirse kadın ne alır?
-bs: Şarta bağlı mehir
-p: (وَإِلَّا فَمَهْرُ مِثْلِهَا)؛ لِأَنَّهَا مَا رَضِيَتْ بِالْأَلْفِ إِلَّا مَعَ مَا ذَكَرَ لَهَا مِنَ الْمَنْفَعَةِ، فَيُكْمِلُ لَهَا مَهْرَ الْمِثْلِ؛ لِأَنَّهَا لَمْ تَرْضَ بِهِ، فَكَأَنَّهُ مَا سَمَّى. وَلَوْ تَزَوَّجَهَا عَلَى أَلْفٍ وَكَرَامَتِهَا فَلَهَا مَهْرُ الْمِثْلِ لَا يَنْقُصُ مِنْ أَلْفٍ؛ لِأَنَّهُ رَضِيَ بِهَا، وَإِنْ طَلَّقَهَا قَبْلَ الدُّخُولِ لَهَا نِصْفُ الْأَلْفِ؛ لِأَنَّهَا أَكْثَرُ مِنَ الْمُتْعَةِ.
-p: (وَإِنْ قَالَ: عَلَى أَلْفٍ إِنْ أَقَامَ بِهَا، وَأَلْفَيْنِ إِنْ أَخْرَجَهَا - فَإِنْ أَقَامَ فَلَهَا الْأَلْفُ)؛ لِمَا بَيَّنَّا، (وَإِنْ أَخْرَجَهَا فَمَهْرُ مِثْلِهَا ‹سم› ‹ز›) لَا يُزَادُ عَلَى أَلْفَيْنِ وَلَا يُنْقَصُ مِنْ أَلْفٍ. وَقَالَا: الشَّرْطَانِ جَائِزَانِ، وَعِنْدَ زُفَرَ فَاسِدَانِ، وَلَهَا مَهْرُ الْمِثْلِ فِي الْوَجْهَيْنِ. وَعَلَى هَذَا عَلَى أَلْفٍ إِنْ لَمْ يَتَزَوَّجْ عَلَيْهَا، وَأَلْفَيْنِ إِنْ تَزَوَّجَ.
-p: لِزُفَرَ أَنَّ كُلَّ وَاحِدٍ مِنْهُمَا عَلَى خَطَرِ الْوُجُودِ، فَكَانَ الْمَهْرُ مَجْهُولًا. وَلَهُمَا أَنَّ كُلَّ وَاحِدٍ مِنْهُمَا فِيهِ غَرَضٌ صَحِيحٌ، وَقَدْ سَمَّى فِيهِ بَدَلًا مَعْلُومًا، فَصَارَ كَالْخِيَاطَةِ الْفَارِسِيَّةِ وَالرُّومِيَّةِ. وَلِأَبِي حَنِيفَةَ أَنَّ الشَّرْطَ الْأَوَّلَ صَحَّ وَمُوجِبُهُ الْمُسَمَّى؛ لِمَا بَيَّنَّا. وَالشَّرْطُ الثَّانِي يَنْفِي مُوجِبَ الْأَوَّلِ، وَالتَّسْمِيَةُ مَتَى صَحَّتْ لَا يَجُوزُ نَفْيُ مُوجِبِهَا، فَيَبْطُلُ الشَّرْطُ الثَّانِي.
-p: وَلَوْ تَزَوَّجَهَا عَلَى أَلْفٍ إِنْ كَانَتْ قَبِيحَةً، وَأَلْفَيْنِ إِنْ كَانَتْ جَمِيلَةً - صَحَّ الشَّرْطَانِ، وَالْفَرْقُ أَنَّهُ لَا مُخَاطَرَةَ هُنَا؛ لِأَنَّ الْمَرْأَةَ عَلَى صِفَةٍ وَاحِدَةٍ إِلَّا أَنَّ الزَّوْجَ يَجْهَلُهَا. وَفِي الْمَسْأَلَةِ الْأُولَى الْمُخَاطَرَةُ مَوْجُودَةٌ فِي التَّسْمِيَةِ الثَّانِيَةِ؛ لِأَنَّهُ لَا يُدْرَى أَنَّ الزَّوْجَ هَلْ يَفِي بِالشَّرْطِ الْأَوَّلِ أَمْ لَا؟
-t: {Durmazsa emsal mehir vardır}; kadın bin dirheme ancak kendisine söylenen yararla razı olmuştur. Razı olmadığı için emsal mehre tamamlanır, belirlenmemiş gibidir. Bin dirhem ve kadına ikram karşılığında evlenirse emsal mehir vardır, binden eksilmez, koca buna razı olmuştur. Birleşmeden önce boşarsa binin yarısı vardır; müt‘adan çoktur.
-t: ¶{Kadını orada oturtursa bin, çıkarırsa iki bin dese, oturtursa bin kadınındır}, açıkladığımız sebeple. {Çıkarırsa emsal mehir vardır ‹سم› ‹ز›}; iki bini aşmaz, binden eksilmez. İkisi der ki: İki şart da câizdir. Züfer’e göre ikisi de fâsittir, iki hâlde de emsal mehir vardır. Başka kadınla evlenmezse bin, evlenirse iki bin demesi de böyledir.
-t: ¶Züfer’in delili şudur: Her ikisi de olup olmayacağı belirsizdir, mehir bilinmez olur. İkisinin delili şudur: Her birinde sahih bir amaç vardır, karşılığında bilinen bir bedel belirlemiştir; İran ve Rum işi dikiş gibidir. Ebû Hanîfe’nin delili şudur: İlk şart sahihtir, gereği açıkladığımız gibi belirlenendir. İkinci şart ilkinin gereğini kaldırır; belirleme sahih olunca gereği kaldırılamaz, ikinci şart bâtıl olur.
-t: ¶Çirkinse bin, güzelse iki bin karşılığında evlense iki şart da sahihtir. Farkı şudur: Burada belirsiz bir ihtimal yoktur; kadın tek vasıf üzeredir, yalnız koca onu bilmez. İlk meselede ikinci belirlemede ihtimal vardır; kocanın ilk şarta uyup uymayacağı bilinmez.
-k: **Harfler.** ‹سم› çıkarırsa iki bin şartı, ikisine göre sahihtir: **Ebû Yûsuf ile Muhammed** ayrılır; ‹ز› aynı mesele, Züfer’e göre iki şart da fâsittir: **Züfer** ayrılır.
-k: Güzellik ve çirkinlik şartının sahih olması en sahih görüşe göre **görüş birliğiyledir**; bilinmezlik azdır.[^1]
-k: Birleşmeden önce boşarsa belirlenen, iki meselede de **yarılanır**; şart düşmüştür.[^1]
-mh: Buradaki “bin” ve “iki bin” dirhemdir.
-ky: رد 3/125 | iki şartın hükmü
-bs: Şu veya bu; hayvan ve kumaş
-p: (وَإِنْ تَزَوَّجَهَا عَلَى هَذَا الْعَبْدِ أَوْ هَذَا فَلَهَا أَشْبَهُهُمَا بِمَهْرِ الْمِثْلِ ‹سم›، وَإِنْ كَانَ مَهْرُ الْمِثْلِ بَيْنَهُمَا فَلَهَا مَهْرُ الْمِثْلِ ‹سم›). وَقَالَا: لَهَا الْأَوْكَسُ بِكُلِّ حَالٍ، وَإِنْ طَلَّقَهَا قَبْلَ الدُّخُولِ فَلَهَا نِصْفُ الْأَوْكَسِ بِالْإِجْمَاعِ. لَهُمَا أَنَّ الْأَوْكَسَ مُسَمًّى بِيَقِينٍ؛ لِأَنَّهُ أَقَلُّ، وَلَا يُصَارُ إِلَى مَهْرِ الْمِثْلِ مَعَ الْمُسَمَّى.
-p: وَلِأَبِي حَنِيفَةَ أَنَّ الْأَصْلَ مَهْرُ الْمِثْلِ، وَإِنَّمَا يُتْرَكُ عِنْدَ صِحَّةِ الْمُسَمَّى، وَأَنَّهُ مَجْهُولٌ لِدُخُولِ كَلِمَةِ أَوْ فَيَكُونُ فَاسِدًا، إِلَّا أَنَّ مَهْرَ الْمِثْلِ إِذَا كَانَ أَكْثَرَ مِنَ الْأَرْفَعِ فَقَدْ رَضِيَتْ بِالْحَطِّ، وَإِنْ كَانَ أَقَلَّ فَقَدْ رَضِيَ بِالزِّيَادَةِ. وَمَتَى جَهِلَ الْمُسَمَّى تَجِبُ الْمُتْعَةُ بِالطَّلَاقِ قَبْلَ الدُّخُولِ، إِلَّا أَنَّ نَصِفَ الْأَوْكَسِ يَزِيدُ عَلَيْهَا عَادَةً فَيَجِبُ؛ لِاعْتِرَافِهِ بِهِ.
-p: قَالَ: (وَإِنْ تَزَوَّجَهَا عَلَى حَيَوَانٍ؛ فَإِنْ سَمَّى نَوْعَهُ كَالْفَرَسِ جَازَ، وَإِنْ لَمْ يَصِفْهُ وَلَهَا الْوَسَطُ؛ فَإِنْ شَاءَ أَعْطَاهَا ذَلِكَ، وَإِنْ شَاءَ قِيمَتَهُ. وَالثَّوْبُ مِثْلُ الْحَيَوَانِ، إِلَّا أَنَّهُ إِنْ ذَكَرَ وَصْفَهُ لَزِمَهُ تَسْلِيمُهُ. وَكَذَلِكَ كُلُّ مَا يَثْبُتُ فِي الذِّمَّةِ).
-p: وَالْأَصْلُ فِي ذَلِكَ أَنَّ التَّسْمِيَةَ لَا تَصِحُّ مَعَ جَهَالَةِ الْجِنْسِ وَالنَّوْعِ وَالصِّفَةِ؛ لِأَنَّهَا تُؤَدِّي إِلَى الْمُنَازَعَةِ، وَتَصِحُّ مَعَ الْجَهَالَةِ الْيَسِيرَةِ كَجَهَالَةِ الْوَصْفِ؛ لِأَنَّ النِّكَاحَ يَحْتَمِلُ ضَرْبًا مِنَ الْجَهَالَةِ؛ لِأَنَّ مَبْنَاهُ عَلَى الْمُسَاهَلَةِ وَالْمُسَامَحَةِ؛ أَلَا تَرَى أَنَّهُ يَجُوزُ بِمَهْرِ الْمِثْلِ مَعَ جَهَالَتِهِ؛ لِمَا أَنَّهَا لَا تُوجِبُ الْمُنَازَعَةَ كَذَلِكَ جَهَالَةُ الْوَصْفِ، بِخِلَافِ الْبَيْعِ؛ لِأَنَّ مَبْنَاهُ عَلَى الْمُمَاكَسَةِ وَالْمُضَايَقَةِ.
-t: {Şu köle veya şu köle karşılığında evlenirse emsal mehre hangisi yakınsa o kadınındır ‹سم›; emsal mehir ikisinin arasındaysa kadına emsal mehir vardır ‹سم›.} İkisi der ki: Her hâlde ucuz olanı kadınındır. Birleşmeden önce boşarsa görüş birliğiyle ucuz olanın yarısı vardır. İkisinin delili şudur: Ucuzu kesin belirlenmiştir, azdır; belirlenen varken emsal mehre gidilmez.
-t: ¶Ebû Hanîfe’nin delili şudur: Asıl olan emsal mehirdir, belirlenen sahihse bırakılır. Bu ise “veya” sözü girdiğinden bilinmez, fâsit olur. Ancak emsal mehir pahalısından çoksa kadın indirmeye, ucuzundan azsa koca fazlalığa razı olmuştur. Belirlenen bilinmeyince birleşmeden önce boşamayla müt‘a gerekir; ancak ucuzun yarısı âdet olarak ondan çoktur, koca onu kabul ettiği için gerekir.
-t: ¶Müellif dedi ki: {Bir hayvan karşılığında evlenir de at gibi türünü belirlerse, vasfını söylemese de câizdir, kadına orta hâllisi vardır; isterse onu, isterse kıymetini verir. Kumaş da hayvan gibidir; ancak vasfını söylerse onu teslim gerekir. Zimmette sabit olan her şey böyledir.}
-t: ¶Bunda asıl şudur: Cinsi, türü ve vasfı bilinmeyenle belirleme sahih olmaz, çekişmeye götürür. Vasfın bilinmemesi gibi az bilinmezlikle sahihtir; nikâh bir tür bilinmezliği taşır, kolaylık ve hoşgörü üzerine kuruludur. Emsal mehirle, bilinmediği hâlde câiz olur; çünkü çekişme doğurmaz. Vasfın bilinmemesi de böyledir. Satış böyle değildir, pazarlık ve sıkı tutma üzerine kuruludur.
-k: **Harfler.** ‹سم› ikisinden birinin emsal mehre yakın olana göre verilmesi, ikisine göre ucuzu verilir: **Ebû Yûsuf ile Muhammed** ayrılır; ‹سم› emsal mehir arada kalınca emsal mehrin verilmesi, ikisine göre yine ucuzu verilir: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Şâfiî’ye göre hayvanda **iki hâlde de** emsal mehir gerekir; satışta bedel olamayan nikâhta belirlenen olamaz.[^1]
-k: Pahalısı emsal mehirden azsa veya ona eşitse **pahalısı**, ucuzu çoksa veya eşitse **ucuzu**, değilse emsal mehir kadınındır.[^2]
-kd: Metin kumaşın vasfı söylenince teslimin gerektiğini söyler; Hidâye zâhirü’r-rivâyede kocanın **yine muhayyer** olduğunu yazar.[^3]
-ky: هن 1/203 | Şâfiî’nin görüşü
-ky: رد 3/127 | şu veya bu
-ky: هن 1/204 | vasfı söylenen kumaş
-bs: Bilinmezliğin türleri
-p: ثُمَّ الْجَهَالَةُ أَنْوَاعٌ: مِنْهَا جَهَالَةُ النَّوْعِ وَالْوَصْفِ كَقَوْلِهِ: ثَوْبٌ أَوْ دَابَّةٌ أَوْ دَارٌ - فَلَا تَصِحُّ هَذِهِ التَّسْمِيَةُ؛ لِتَفَاوُتِهَا تَفَاوُتًا فَاحِشًا فِي الصُّوَرِ وَالْمَعَانِي، فَيَجِبُ مَهْرُ الْمِثْلِ. وَكَذَا التَّسْمِيَةُ مَعَ الْخَطَرِ كَقَوْلِهِ عَلَى مَا فِي بَطْنِ جَارِيَتِهِ أَوْ غَنَمِهِ أَوْ مَا يَحْمِلُهُ نَخْلُهُ هَذِهِ السَّنَةَ.
-p: وَمِنْهَا مَا هُوَ مَعْلُومُ النَّوْعِ مَجْهُولُ الصِّفَةِ مِثْلَ قَوْلِهِ: عَبْدٌ أَوْ فَرَسٌ أَوْ بَقَرَةٌ أَوْ شَاةٌ أَوْ ثَوْبٌ هَرَوِيٌّ؛ فَإِنَّهُ تَصِحُّ التَّسْمِيَةُ، وَيَجِبُ الْوَسَطُ مِنْهُ؛ لِأَنَّهُ إِذَا كَانَ مَعْلُومَ النَّوْعِ كَانَ لَهُ جَيِّدٌ وَرَدِيءٌ وَوَسَطٌ وَالْوَسَطُ أَعْدَلُ؛ لِأَنَّهُ ذُو حَظٍّ مِنَ الطَّرَفَيْنِ.
-p: وَعِنْدَ جَهَالَةِ النَّوْعِ لَا وَسَطَ؛ لِاخْتِلَافِ مَعَانِي الْأَنْوَاعِ؛ فَإِنَّ مَعْنَى الْفَرَسِ غَيْرُ مَعْنَى الْجَمَلِ، وَمَعْنَى الشَّاةِ غَيْرُ مَعْنَى الْجَامُوسِ. وَكَذَلِكَ اخْتِلَافُ أَنْوَاعِ الثِّيَابِ كَالْأَطْلَسِ وَالْقُطْنِ وَغَيْرِهِمَا. وَإِنَّمَا يَتَخَيَّرُ؛ لِأَنَّ الْوَسَطَ إِنَّمَا يُعْرَفُ بِالْقِيمَةِ، فَكَانَتْ أَصْلًا فِي حَقِّ الْإِيفَاءِ، وَالْعَيْنُ أَصْلٌ مِنْ حَيْثُ التَّسْمِيَةِ، فَيَتَخَيَّرُ وَتُجْبَرُ الْمَرْأَةُ عَلَى الْقَبُولِ.
-p: وَقَالَ زُفَرُ: إِذَا كَانَ الْمَهْرُ ثَوْبًا مَوْصُوفًا لَا تُجْبَرُ عَلَى أَخْذِ الْقِيمَةِ، وَهُوَ رِوَايَةٌ عَنْ أَبِي حَنِيفَةَ؛ لِأَنَّهَا اسْتَحَقَّتِ الثَّوْبَ بِالتَّسْمِيَةِ، فَلَا تُجْبَرُ عَلَى أَخْذِ غَيْرِهِ كَمَا فِي السَّلَمِ. وَجَوَابُهُ إِذَا لَمْ يَكُنْ مُعَيَّنًا فَهُوَ وَقِيمَتُهُ سَوَاءٌ فِي الْجَهَالَةِ، فَتُجْبَرُ عَلَى الْقَبُولِ كَمَا فِي الْحَيَوَانِ.
-p: وَاخْتَارَ بَعْضُهُمْ قَوْلَ زُفَرَ، وَقَالَ: هُوَ الْأَصَحُّ؛ لِأَنَّ الثَّوْبَ وَجَبَ فِي الذِّمَّةِ وُجُوبًا مُسْتَقِرًّا كَالسَّلَمِ، وَلَا كَذَلِكَ الْحَيَوَانُ؛ لِأَنَّهُ لَا يَجِبُ فِي الذِّمَّةِ وُجُوبًا مُسْتَقِرًّا فِي السَّلَمِ، فَكَذَا هُنَا. ثُمَّ عِنْدَ أَبِي حَنِيفَةَ قِيمَةُ الْعَبْدِ الْوَسَطِ أَرْبَعُونَ دِينَارًا، وَإِنْ سَمَّى أَبْيَضَ فَخَمْسُونَ وَهُوَ قِيمَةُ الْغُرَّةِ، وَالْمَهْرُ بِمَعْنَى الْغُرَّةِ.
-p: وَعِنْدَهُمَا عَلَى قَدْرِ الرُّخْصِ وَالْغَلَاءِ، وَقِيلَ: هَذَا اخْتِلَافُ زَمَانٍ لَا بُرْهَانٍ. وَمِنْهَا مَا هُوَ مَعْلُومُ الْجِنْسِ وَالصِّفَةِ، وَهُوَ غَيْرُ مُعَيَّنٍ كَمَا إِذَا تَزَوَّجَهَا عَلَى مَكِيلٍ أَوْ مَوْزُونٍ مَوْصُوفٍ فِي الذِّمَّةِ تَصِحُّ التَّسْمِيَةُ، وَيَلْزَمُهُ تَسْلِيمُ عَيْنِهِ؛ لِأَنَّ ذَلِكَ يَثْبُتُ فِي الذِّمَّةِ ثُبُوتًا صَحِيحًا، فَيَلْزَمُهُ تَسْلِيمُهُ كَالنُّقُودِ.
-t: Bilinmezlik türlüdür. Birincisi türün ve vasfın bilinmemesidir; “bir kumaş”, “bir hayvan” veya “bir ev” demesi gibi. Bu belirleme sahih değildir; görünüşte ve mânâda çok farklıdırlar, emsal mehir gerekir. Belirsiz ihtimalle belirleme de böyledir; cariyesinin veya koyununun karnındaki yahut hurmalarının bu yıl vereceği gibi.
-t: ¶Biri türü bilinen, vasfı bilinmeyendir; “bir köle, bir at, bir inek, bir koyun veya bir Herat kumaşı” demesi gibi. Belirleme sahihtir, ortası gerekir. Türü bilinince iyisi, kötüsü ve ortası olur; orta daha âdildir, iki uçtan da pay alır.
-t: ¶Tür bilinmeyince orta yoktur; türlerin mânâları ayrıdır. Atın mânâsı deveninkinden, koyunun mânâsı mandanınkinden başkadır. Atlas, pamuklu ve başkaları gibi kumaş türleri de böyledir. Kocanın muhayyer olması, ortanın ancak kıymetle bilinmesindendir; kıymet ödemede, malın kendisi belirlemede asıldır. Muhayyer olur, kadın kabule zorlanır.
-t: ¶Züfer der ki: Mehir vasfı söylenen kumaşsa kadın kıymeti almaya zorlanmaz; Ebû Hanîfe’den de bir rivayettir. Belirlemeyle kumaşı hak etmiştir, selemde olduğu gibi başkasını almaya zorlanmaz. Cevabı şudur: Belirli olmayınca kendisi ile kıymeti bilinmezlikte eşittir; hayvanda olduğu gibi kabule zorlanır.
-t: ¶Bazıları Züfer’in görüşünü seçmiş, “Daha sahihi budur” demiştir; kumaş zimmette selemdeki gibi kesinleşerek gerekir. Hayvan böyle değildir, selemde zimmette kesinleşerek gerekmez, burada da böyledir. Ebû Hanîfe’ye göre orta kölenin kıymeti kırk dinardır; beyaz diye belirlerse ellidir. Bu, gurrenin kıymetidir, mehir gurre mânâsındadır.
-t: ¶İkisine göre ucuzluk ve pahalılığa göredir. Bunun delil değil zaman ayrılığı olduğu da söylenmiştir. Biri de cinsi ve vasfı bilinen, ama belirli olmayandır; vasfı söylenen, zimmetteki ölçülür veya tartılır bir şeyle evlenmek gibi. Belirleme sahihtir, kendisini teslim gerekir; bu zimmette sahih olarak sabit olur, nakitler gibi teslimi gerekir.
-k: Kıymette fetva **ikisinin** görüşündedir; ucuzluğa ve pahalılığa bakılır.[^1]
-mh: Gurre, ana karnındaki çocuğun düşürülmesinde ödenen diyettir; Diyetler’de gelir.
-ky: تص 331 | kıymetin değişmesi
-bs: İki kadına bir mehir
-p: وَلَوْ تَزَوَّجَهَا عَلَى كُرِّ حِنْطَةٍ مُطْلَقًا، وَلَمْ يَصِفْهُ - يُخَيَّرُ الزَّوْجُ بَيْنَ الْوَسَطِ وَبَيْنَ قِيمَتِهِ. وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ أَنَّهُ يَلْزَمُهُ تَسْلِيمُ الْكُرِّ. وَلَوْ تَزَوَّجَ امْرَأَتَيْنِ عَلَى أَلْفٍ قُسِّمَتِ الْأَلْفُ عَلَى قَدْرِ مَهْرِ مِثْلَيْهِمَا رُجُوعًا إِلَى الْأَصْلِ؛ لِأَنَّهُ لَمَّا أَضَافَ إِلَيْهِمَا فَقَدْ أَضَافَ إِلَى كُلِّ وَاحِدَةٍ مَا تَسْتَحِقُّهُ.
-p: وَاسْتِحْقَاقُهُمَا فِي الْأَصْلِ مَهْرُ الْمِثْلِ كَمَنْ دَفَعَ إِلَى رَبَّيْ دَيْنٍ أَلْفًا بَيْنَهُمَا، فَإِنَّهُمَا يَقْتَسِمَانِهَا عَلَى قَدْرِ دَيْنَيْهِمَا كَذَلِكَ هَذَا. فَإِنْ طَلَّقَهُمَا قَبْلَ الدُّخُولِ فَنِصْفُ الْأَلْفِ بَيْنَهُمَا عَلَى قَدْرِ حَقَّيْهِمَا. فَإِنْ لَمْ يَصِحَّ نِكَاحُ إِحْدَاهُمَا صَحَّ نِكَاحُ الْأُخْرَى؛ لِأَنَّ الْمُبْطِلَ اخْتَصَّ بِهَا فَلَا يَتَعَدَّاهَا، وَالْأَلْفُ كُلُّهَا لِلَّتِي صَحَّ نِكَاحُهَا.
-p: وَقَالَا: يُقَسَّمُ عَلَى مَهْرِ مِثْلَيْهِمَا كَالْمَسْأَلَةِ الْأُولَى؛ لِأَنَّهُ أَضَافَهُ إِلَيْهِمَا كَهِيَ، فَمَا أَصَابَ الَّتِي صَحَّ نِكَاحُهَا فَهُوَ لَهَا، وَيَسْقُطُ الْبَاقِي. وَلِأَبِي حَنِيفَةَ أَنَّ إِضَافَةَ النِّكَاحِ إِلَى مَنْ لَا يَصِحُّ نِكَاحُهَا لَغْوٌ، فَصَارَ كَمَا إِذَا ضَمَّ إِلَيْهَا أُسْطُوَانَةً أَوْ دَابَّةً. وَالْبَدَلُ إِنَّمَا يَنْقَسِمُ بِحُكْمِ الْمُعَاوَضَةِ وَالْمُسَاوَاةِ وَالدُّخُولِ فِي الْعَقْدِ، وَلَا مُعَاوَضَةَ فِي الْمُحَرَّمَةِ، وَلَا مُسَاوَاةَ وَلَا دُخُولَ فِي الْعَقْدِ - فَصَارَتْ عَدَمًا.
-p: وَإِضَافَةُ الشَّيْءِ إِلَى اثْنَيْنِ وَاخْتِصَاصُهُ بِأَحَدِهِمَا جَائِزٌ، قَالَ تَعَالَى: ﴿يَا مَعْشَرَ الْجِنِّ وَالإِنْسِ أَلَمْ يَأْتِكُمْ رُسُلٌ مِنْكُمْ﴾ أَضَافَ الرُّسُلَ إِلَيْهِمَا، وَالرُّسُلُ مُخْتَصَّةٌ بِالْإِنْسِ دُونَ الْجِنِّ. فَإِنْ دَخَلَ بِالَّتِي لَمْ يَصِحَّ نِكَاحُهَا فَلَهَا مَهْرُ الْمِثْلِ عِنْدَ أَبِي حَنِيفَةَ، وَهُوَ الصَّحِيحُ؛ لِأَنَّهُ وَطْءٌ حَرَامٌ سَقَطَ فِيهِ الْحَدُّ؛ لِشُبْهَةِ الْعَقْدِ فَيَجِبُ مَهْرُ الْمِثْلِ. وَعِنْدَهُمَا الْأَقَلُّ مِنْ مَهْرِ الْمِثْلِ وَمِمَّا يَخُصُّهَا.
-t: Vasfını söylemeden mutlak olarak bir kür buğday karşılığında evlense koca orta ile kıymeti arasında muhayyerdir. Hasan, Ebû Hanîfe’den kürü teslimin gerektiğini rivayet eder. İki kadınla bin karşılığında evlenirse bin, asla dönülerek emsal mehirlerine göre bölünür. İkisine nispet edince her birine hak ettiğini nispet etmiştir.
-t: ¶Aslında hak ettikleri emsal mehirdir; iki alacaklıya aralarında bin veren gibidir, onu alacaklarına göre bölerler. Birleşmeden önce ikisini boşarsa binin yarısı haklarına göre aralarındadır. Birinin nikâhı sahih değilse öbürünün nikâhı sahihtir; bozan yalnız birine özgüdür, öbürüne geçmez. Bin, tamamıyla nikâhı sahih olanındır.
-t: ¶İkisi der ki: İlk meseledeki gibi emsal mehirlerine göre bölünür; ikisine nispet edilmiştir. Nikâhı sahih olana düşen onundur, kalan düşer. Ebû Hanîfe’nin delili şudur: Nikâhı sahih olmayana nispet boştur; ona bir direk veya hayvan katmak gibidir. Bedel ancak karşılık olma, eşitlik ve akde girme hükmüyle bölünür. Haram olanda karşılık, eşitlik ve akde girme yoktur, yok sayılır.
-t: ¶Bir şeyi ikiye nispet edip birine özgü kılmak câizdir; Allah Teâlâ, “Ey cinler ve insanlar topluluğu, içinizden size elçiler gelmedi mi?” buyurur. Elçileri ikisine nispet eder; elçiler cinlerin değil insanlarındır. Nikâhı sahih olmayanla birleşirse Ebû Hanîfe’ye göre emsal mehir vardır, sahih olan budur. Bu, akit şüphesiyle haddin düştüğü haram birleşmedir. İkisine göre emsal mehirle payından azı vardır.
-k: Tek akitte iki kadından birinin nikâhı helâl değilse **helâl olanın** nikâhı sahih, öbürününki bâtıldır.[^1]
-or: 6:130 | يا معشر الجن والإنس ألم يأتكم رسل | İki topluluğa söylenip birine özgü olana örnektir.
-tb: Belirsizliğe göre mehir
-| Belirleme | Kadının hakkı |
-| “Bir hayvan”, “bir kumaş” | Emsal mehir |
-| “Bir at”, “bir köle” | Ortası veya kıymeti |
-| Vasfı söylenen buğday | Kendisi |
-| “Karnındaki yavru” | Emsal mehir |
-ky: تص 332 | iki kadının nikâhı
-oz: İkinci şarta bağlı mehirde Ebû Hanîfe’ye göre emsal mehir gerekir, ikisi iki şartı da sahih görür.
-oz: “Şu veya bu” denirse Ebû Hanîfe emsal mehre, ikisi ucuz olana bakar.
-oz: Türü bilinen hayvanda ortası gerekir, türü bilinmezse emsal mehir.
-oz: İki kadına tek mehir emsal mehirlerine göre bölünür.
-al: “Memleketinden çıkarmazsam on, çıkarırsam yirmi altın” dedi, çıkardı. | Ebû Hanîfe’ye göre emsal mehir; yirmiyi aşmaz, ondan eksilmez.
-al: Mehrim “bir at” diye yazılmış. | Ortası veya kıymeti senindir.
-al: Mehrim “bir ev” dendi, hangisi belli değil. | Belirleme sahih değildir, emsal mehir gerekir.
-al: Kocam bir at yerine parasını vermek istiyor. | Verebilir, kabul edersin.
-s: Orta hâllisi niçin seçilir? | İki uçtan pay alır | Ucuzdur | Kolay bulunur | Kadın ister || Daha âdildir.
-s: Nikâhta az bilinmezlik niçin zarar vermez? | Hoşgörü üzerine kuruludur | Mehir azdır | Şahit vardır | Veli bilir || Satış pazarlık üzerinedir.
-s: Güzellik şartı niçin sahihtir? | Vasıf bellidir, yalnız koca bilmez | Kadın söyler | Şahit görür | Mehir azdır || Belirsiz ihtimal yoktur.
-s: Kocanın kıymet verebilmesi neden? | Orta kıymetle bilinir | Hayvan pahalıdır | Kadın istemez | Mehir ertelenmiştir || Kıymet ödemede asıldır.
-
 # 3-064
 ## مَهْرُ الْمِثْلِ وَمَنْعُ الْمَرْأَةِ نَفْسَهَا | Emsal mehrin ölçüsü, mehri alıncaya kadar engelleme ve kefalet
 g: Emsal mehir kime bakılarak bulunur? Kadın mehrini almadan kocasına engel olabilir mi? Mehre veli kefil olursa ne olur?
@@ -513,4 +52,551 @@ s: Emsal mehirde niçin babanın akrabasına bakılır? | Kişinin cinsi babası
 s: Kadın kendini niçin engelleyebilir? | Hakkı bedelde kesinleşsin diye | Nafaka için | Velisi istediği için | Şahit olmadığı için || İki tarafın hakkı eşitlenir.
 s: Fetvada yolculuk niçin engellenir? | Garip kimse eziyet görür | Mehir azdır | Yol uzundur | Şahit yoktur || Zaman bozulmuştur.
 s: Baba ölünce mirasçılar niçin geri alır? | Oğulun borcunu ortak maldan ödemişlerdir | Bağış değildir | Oğul büyüktür | Mehir çoktur || Züfer ayrılır.
+
+# 3-065
+## نِكَاحُ الْعَبْدِ وَالْأَمَةِ | Kölenin ve cariyenin nikâhı
+g: Köle ve cariye izinsiz evlenebilir mi? Mehir kimden alınır? Âzat edilen kadın ne yapabilir?
+bs: İzin, mehir ve âzat muhayyerliği
+p: فَصْلٌ (وَلَا يَجُوزُ نِكَاحُ الْعَبْدِ وَالْأَمَةِ وَالْمُدَبَّرِ وَأُمِّ الْوَلَدِ إِلَّا بِإِذْنِ الْمَوْلَى)، وَأَصْلُهُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَيُّمَا امْرَأَةٍ تَزَوَّجَتْ بِغَيْرِ إِذْنِ مَوْلَاهَا فَهِيَ عَاهِرَةٌ»، وَقَوْلُهُ: «أَيُّمَا عَبْدٍ تَزَوَّجَ بِغَيْرِ إِذْنِ مَوْلَاهُ فَهُوَ عَاهِرٌ»، وَلِأَنَّ النِّكَاحَ عَيْبٌ فِي الْعَبْدِ وَالْمُدَبَّرِ؛
+p: لِتَعَلُّقِ النَّفَقَةِ بِكَسْبِهِمَا، وَالْمَهْرِ بِرَقَبَتِهِمَا، فَلَا يَمْلِكُ غَيْرُ الْمَوْلَى ذَلِكَ دَفْعًا لِلضَّرَرِ عَنْهُ، وَلِأَنَّ مَنَافِعَ الْبُضْعِ لِلْمَوْلَى فَلَا يَمْلِكُهَا غَيْرُهُ بِغَيْرِ أَمْرِهِ. (وَيَمْلِكُ إِجْبَارَهُمْ عَلَى النِّكَاحِ) صِيَانَةً لِمِلْكِهِ، وَتَحْصِينًا لَهُ عَنِ الزِّنَا الَّذِي هُوَ سَبَبُ هَلَاكِهِمْ أَوْ نُقْصَانِهِمْ. وَهَذَا الْمَعْنَى يَشْمَلُ الْعَبْدَ وَالْأَمَةَ، وَلَيْسَ لِلْمَوْلَى أَنْ يُزَوِّجَ الْمُكَاتِبَ وَالْمُكَاتِبَةَ بِغَيْرِ رِضَاهُمَا؛ لِخُرُوجِهِمَا عَنْ يَدِهِ عَلَى مَا نُبَيِّنُهُ فِي الْمُكَاتِبِ.
+p: وَلَا يَجُوزُ نِكَاحُهُمَا إِلَّا بِإِذْنِ الْمَوْلَى؛ لِلرِّقِّ الثَّابِتِ فِيهِمَا بِالْحَدِيثِ. وَيَمْلِكُ الْمُكَاتِبُ تَزْوِيجَ أَمَتِهِ؛ لِأَنَّهُ مِنَ الِاكْتِسَابِ، وَلَا يَمْلِكُ تَزْوِيجَ الْعَبْدِ؛ لِأَنَّهُ خُسْرَانٌ لَا اكْتِسَابٌ. وَلَوْ زَوَّجَ أَمَتَهُ مِنْ عَبْدِهِ بِغَيْرِ مَهْرٍ جَازَ وَلَا مَهْرَ لَهَا، وَقِيلَ: يَجِبُ حَقًّا لِلشَّرْعِ، ثُمَّ يَسْقُطُ.
+p: قَالَ: (وَإِذَا تَزَوَّجَ الْعَبْدُ بِإِذْنِ مَوْلَاهُ فَالْمَهْرُ دَيْنٌ فِي رَقَبَتِهِ يُبَاعُ فِيهِ)؛ لِأَنَّهُ دَيْنٌ وَجَبَ فِي رَقَبَتِهِ بِفِعْلِهِ، وَقَدْ ظَهَرَ فِي حَقِّ الْمَوْلَى حَيْثُ وَقَعَ بِإِذْنِهِ، فَيَتَعَلَّقُ بِرَقَبَتِهِ دَفْعًا لِلضَّرَرِ عَنِ الْمَرْأَةِ، كَمَا فِي دُيُونِ الْمَأْذُونِ لِلتِّجَارَةِ. (وَالْمُدَبَّرُ يَسْعَى)؛ لِأَنَّهُ لَا يَجُوزُ بَيْعُهُ فَيُؤَدِّي مِنْ كَسْبِهِ، وَكَذَلِكَ وَلَدُ أُمِّ الْوَلَدِ مِنْ غَيْرِ سَيِّدِهَا.
+p: قَالَ: (وَإِذَا أُعْتِقَتِ الْأَمَةُ أَوِ الْمُكَاتِبَةُ، وَلَهَا زَوْجٌ حُرٌّ أَوْ عَبْدٌ - فَلَهَا الْخِيَارُ)؛ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِبَرِيرَةَ حِينَ أُعْتِقَتْ: «مَلَكْتِ بُضْعَكِ، فَاخْتَارِي». جَعَلَ الْعِلَّةَ الْمُثْبِتَةَ لِلْخِيَارِ مَعْنًى فِيهَا، وَهُوَ مِلْكُ الْبُضْعِ، فَيَتَرَتَّبُ عَلَيْهِ، وَيَسْتَوِي فِيهِ الْحُرُّ وَالْعَبْدُ؛ لِعُمُومِ الْعِلَّةِ.
+p: عَلَى أَنَّهُ رُوِيَ أَنَّ زَوْجَهَا كَانَ حُرًّا، وَهِيَ رَاجِحَةٌ عَلَى رِوَايَةِ أَنَّهُ كَانَ عَبْدًا؛ لِأَنَّ الْأَصْلَ الْحُرِّيَّةُ، وَلِأَنَّهُ ازْدَادَ الْمِلْكُ عَلَيْهَا فِي الْفَصْلَيْنِ، فَيَثْبُتُ لَهَا الْخِيَارُ فِيهِمَا دَفْعًا لِلضَّرَرِ عَنْهَا.
+t: Fasıl. {Kölenin, cariyenin, müdebberin ve ümmüveledin nikâhı ancak efendinin izniyle câizdir.} Aslı Hz. Peygamber’in, “Hangi kadın efendisinin izni olmadan evlenirse zina etmiştir” ve “Hangi köle efendisinin izni olmadan evlenirse zina etmiştir” sözleridir. Nikâh köle ve müdebberde kusurdur;
+t: ¶nafaka kazançlarına, mehir kendilerine bağlanır. Zararı gidermek için efendiden başkası buna sahip olmaz. Ayrıca birleşme yararı efendinindir, başkası onun emri olmadan sahip olmaz. {Efendi onları nikâha zorlayabilir}; mülkünü korur, helâk veya eksilmelerine sebep olan zinadan korur. Bu mânâ köleyi de cariyeyi de içine alır. Mükâteb erkeği ve kadını rızaları olmadan evlendiremez; Mükâteb’de açıklayacağımız gibi elinden çıkmışlardır.
+t: ¶İkisinin nikâhı da ancak efendinin izniyle câizdir; hadis gereği kölelikleri sürmektedir. Mükâteb cariyesini evlendirebilir, bu kazançtır; kölesini evlendiremez, bu kazanç değil zarardır. Efendi cariyesini kölesiyle mehirsiz evlendirirse câizdir, mehir yoktur. Şeriatın hakkı olarak gerekir, sonra düşer de denmiştir.
+t: ¶Müellif dedi ki: {Köle efendisinin izniyle evlenirse mehir boynuna borçtur, onun için satılır}; kendi fiiliyle boynuna gereken borçtur. Efendinin izniyle olduğundan onun hakkında da ortaya çıkar; kadından zararı gidermek için, ticarete izinlinin borçlarındaki gibi boynuna bağlanır. {Müdebber ise çalışır}; satışı câiz değildir, kazancından öder. Ümmüveledin efendisinden olmayan çocuğu da böyledir.
+t: ¶Müellif dedi ki: {Cariye veya mükâteb kadın âzat edilir de hür veya köle kocası varsa muhayyerdir}; Hz. Peygamber âzat edildiğinde Berîre’ye, “Kendine sahip oldun, seç” buyurmuştur. Muhayyerliği gerektiren illeti onda bir mânâ, kendine sahip olması kılmıştır; hüküm onun üzerine kurulur. İllet genel olduğu için hür ve köle bunda eşittir.
+t: ¶Kocasının hür olduğu da rivayet edilir; bu, köle olduğu rivayetinden ağır basar, asıl olan hürlüktür. Ayrıca iki hâlde de onun üzerindeki mülk artar; zararı gidermek için ikisinde de muhayyerlik sabit olur.
+k: Mâlik’e göre köle **izinsiz evlenebilir**; boşamaya sahip olan nikâha da sahiptir.[^1]
+k: İzin verilmeyen nikâh efendinin icâzetini **bekler**: verirse geçer, reddederse bâtıl olur.[^2]
+mh: Mülkün artması şudur: cariye iki talâkla, hür kadın üç talâkla boşanır; âzat edilince kocanın elinde bir talâk daha olur.
+dk: Köle hakkındaki hadisi Tirmizî **sahih** bulmuştur. Kitabın “hangi kadın, yani cariye” lafzı için İbn Kutluboğa **kaynak göstermez**.[^3]
+hd: abudawud | أَيُّمَا عَبْدٍ تَزَوَّجَ بِغَيْرِ إِذْنِ مَوَالِيهِ فَهُوَ عَاهِرٌ | Kölenin izinsiz nikâhının geçmemesinin delilidir.
+hd: nasai | فَخُيِّرَتْ فِي زَوْجِهَا | Berîre’nin âzat edilince kocası hakkında muhayyer bırakılmasıdır.
+ky: هن 1/209 | Mâlik’in görüşü
+ky: رد 3/163 | bekleyen nikâh
+ky: عر 3/33 | hadisin durumu
+bs: Eve yerleştirme; “onu boşa” sözü
+p: قَالَ: (وَمَنْ زَوَّجَ أَمَتَهُ فَلَيْسَ عَلَيْهِ أَنْ يُبَوِّئَهَا بَيْتَ الزَّوْجِ لَكِنَّهَا تَخْدِمُ الْمَوْلَى، وَيُقَالُ لَهُ: مَتَى ظَفِرْتَ بِهَا وَطِئْتَهَا)؛ لِأَنَّ حَقَّ الْمَوْلَى فِي الْخِدْمَةِ بَاقٍ، وَالتَّبْوِئَةُ إِبْطَالٌ لَهُ - فَلَا يَلْزَمُهُ ذَلِكَ. وَلَوْ شَرَطَ فِي الْعَقْدِ أَنْ لَا يَسْتَخْدِمَهَا بَطَلَ الشَّرْطُ، فَإِنْ بَوَّأَهَا بَيْتًا مَعَهُ فَلَهُ أَنْ يَسْتَخْدِمَهَا وَتَبْطُلُ التَّبْوِئَةُ؛ لِأَنَّ الْمُوجِبَ لِلْخِدْمَةِ الْمِلْكُ، وَهُوَ بَاقٍ؛ فَلَا تُبْطِلُهُ التَّبْوِئَةُ.
+p: قَالَ: (وَإِنْ تَزَوَّجَ عَبْدٌ بِغَيْرِ إِذْنِ مَوْلَاهُ فَقَالَ لَهُ الْمَوْلَى: طَلِّقْهَا - فَلَيْسَ بِإِجَازَةٍ)؛ لِأَنَّهُ يَحْتَمِلُ الرَّدَّ، وَهُوَ الظَّاهِرُ هُنَا حَيْثُ تَزَوَّجَ بِغَيْرِ أَمْرِهِ وَافْتَاتَ عَلَيْهِ. وَرَدُّ هَذَا الْعَقْدِ يُسَمَّى طَلَاقًا، فَيُحْمَلُ عَلَيْهِ. وَكَذَا لَوْ قَالَ: فَارِقْهَا، وَبَلْ أَوْلَى.
+p: (وَلَوْ قَالَ: طَلِّقْهَا تَطْلِيقَةً رَجْعِيَّةً - فَهُوَ إِجَازَةٌ)؛ لِأَنَّ الطَّلَاقَ الرَّجْعِيَّ إِنَّمَا يَكُونُ فِي النِّكَاحِ الصَّحِيحِ النَّافِذِ. وَلَوْ أَذِنَ الْعَبْدُ فِي النِّكَاحِ يَنْتَظِمُ الصَّحِيحَ وَالْفَاسِدَ. وَقَالَا: هُوَ عَلَى الصَّحِيحِ خَاصَّةً؛ لِأَنَّ الْمُرَادَ مِنَ النِّكَاحِ الْإِعْفَافُ، وَذَلِكَ بِالدَّوَامِ عَلَيْهِ، وَأَنَّهُ فِي الصَّحِيحِ دُونَ الْفَاسِدِ. وَلِأَنَّ الِاسْمَ عِنْدَ الْإِطْلَاقِ يَقَعُ عَلَى الصَّحِيحِ كَمَا فِي الْيَمِينِ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ اللَّفْظَ يَجْرِي عَلَى إِطْلَاقِهِ كَمَا مَرَّ فِي الْبَيْعِ. وَلَئِنْ قَالَ: الْبَيْعُ الْفَاسِدُ يُفِيدُ بَعْضَ التَّصَرُّفَاتِ كَالْعِتْقِ وَالْمِلْكِ وَغَيْرِهِ - قُلْنَا: وَالنِّكَاحُ الْفَاسِدُ أَيْضًا يُفِيدُ بَعْضَ التَّصَرُّفَاتِ كَالنَّسَبِ وَالْعِدَّةِ وَالْمَهْرِ. وَمَسْأَلَةُ الْيَمِينِ مَمْنُوعَةٌ، وَلَئِنْ سَلِمَتْ فَالْأَيْمَانُ مَبْنَاهَا عَلَى الْعُرْفِ.
+p: وَثَمَرَةُ الِاخْتِلَافِ أَنَّهُ لَوْ تَزَوَّجَ امْرَأَةً نِكَاحًا فَاسِدًا انْتَهَى الْأَمْرُ عِنْدَهُ، فَلَيْسَ لَهُ أَنْ يَتَزَوَّجَ أُخْرَى. وَعِنْدَهُمَا: لَهُ أَنْ يَتَزَوَّجَ غَيْرَهَا نِكَاحًا صَحِيحًا؛ لِأَنَّ الْأَوَّلَ لَمْ يَدْخُلْ تَحْتَ الْأَمْرِ، فَيَبْقَى الْأَمْرُ. وَلَيْسَ لَهُ أَنْ يَتَزَوَّجَ إِلَّا امْرَأَةً وَاحِدَةً؛ لِأَنَّ الْأَمْرَ لَا يَقْتَضَي التَّكْرَارَ إِلَّا أَنْ يَقُولَ لَهُ: تَزَوَّجْ مَا شِئْتَ، فَيَجُوزُ لَهُ أَنْ يَتَزَوَّجَ ثِنْتَيْنِ.
+t: Müellif dedi ki: {Cariyesini evlendirenin onu kocasının evine yerleştirmesi gerekmez, efendisine hizmet eder; kocaya, “Fırsat bulduğunda onunla birleşirsin” denir}; efendinin hizmet hakkı sürmektedir, yerleştirmek onu ortadan kaldırır, gerekmez. Akitte hizmet ettirmemesini şart koşsa şart bâtıldır. Onu kocasıyla bir eve yerleştirse yine hizmet ettirebilir, yerleştirme sona erer; hizmeti gerektiren mülktür, sürmektedir, yerleştirme onu kaldırmaz.
+t: ¶Müellif dedi ki: {Köle efendisinin izni olmadan evlenir de efendisi ona, “Onu boşa” derse bu icâzet değildir}; reddi taşır, burada görünen de odur. Emri olmadan evlenmiş, ona danışmadan iş görmüştür. Bu akdin reddine talâk denir, ona yorulur. “Ondan ayrıl” demesi de böyle, hatta önceliklidir.
+t: ¶{“Onu ric‘î bir talâkla boşa” derse bu icâzettir}; ric‘î talâk ancak sahih ve yürürlükteki nikâhta olur. Köleye nikâh izni verirse sahihi de fâsidi de içine alır. İkisi der ki: Yalnız sahihedir; nikâhtan maksat iffeti korumaktır, bu onda devamla olur, bu da fâsitte değil sahihte vardır. Ayrıca mutlak söylenince ad, yeminde olduğu gibi sahihe düşer.
+t: ¶Ebû Hanîfe’nin delili şudur: Söz, satışta geçtiği gibi mutlaklığı üzere yürür. “Fâsit satış âzat, mülk ve başkası gibi bazı tasarrufları sağlar” derse deriz ki: Fâsit nikâh da nesep, iddet ve mehir gibi bazı hükümleri sağlar. Yemin meselesi kabul edilmez; kabul edilse de yeminler örf üzerine kuruludur.
+t: ¶Ayrılığın sonucu şudur: Köle fâsit nikâhla evlenirse Ebû Hanîfe’ye göre iş bitmiştir, başkasıyla evlenemez. İkisine göre başkasıyla sahih nikâhla evlenebilir; ilki emrin altına girmemiştir, emir sürer. Köle yalnız bir kadınla evlenebilir; emir tekrarı gerektirmez. Ancak ona, “Dilediğin kadar evlen” derse iki kadınla evlenebilir.
+k: Yerleştirilen cariyenin nafakası ve evi **kocaya** aittir; efendi hizmetine geri alırsa nafaka düşer.[^1][^2]
+k: Nikâh izni fâsidi kapsar; nikâha **vekil etmek** ise onu kapsamaz, fetva böyledir.[^3]
+ky: رد 3/171 | nafaka
+ky: رد 3/172 | geri alma
+ky: رد 3/168 | vekâletle farkı
+bs: Azil ve âzadın nikâha etkisi
+p: قَالَ: (وَالْإِذْنُ فِي الْعَزْلِ لِمَوْلَى الْأَمَةِ ‹سم›) وَقَالَا: إِلَيْهَا؛ لِأَنَّ الْوَطْءَ حَقُّهَا، وَالْعَزْلَ تَنْقِيصٌ لَهُ؛ فَيُشْتَرَطُ رِضَاهَا. وَلِأَبِي حَنِيفَةَ أَنَّ الْعَزْلَ يُخِلُّ بِحَقِّ الْمَوْلَى وَهُوَ حُصُولُ الْوَلَدِ الَّذِي هُوَ مِلْكُهُ، فَيُشْتَرَطُ رِضَاهُ، بِخِلَافِ الْحُرَّةِ؛ لِأَنَّ الْوَلَدَ وَالْوَطْءَ حَقُّهَا.
+p: قَالَ: (وَإِذَا تَزَوَّجَ عَبْدٌ أَوْ أَمَةٌ بِغَيْرِ إِذْنِ الْمَوْلَى، ثُمَّ أُعْتِقَا - نَفَذَ النِّكَاحُ)؛ لِأَنَّهُمَا مِنْ أَهْلِ الْعِبَارَةِ، وَالتَّوَقُّفُ لِحَقِّ الْمَوْلَى وَقَدْ زَالَ. (وَلَا خِيَارَ لِلْأَمَةِ)؛ لِأَنَّهُ إِنَّمَا نَفَذَ بَعْدَ الْعِتْقِ، فَصَارَ كَأَنَّهَا تَزَوَّجَتْ بَعْدَ الْعِتْقِ.
+p: وَلَوْ تَزَوَّجَتْ، وَدَخَلَ بِهَا الزَّوْجُ، ثُمَّ أَعْتَقَهَا الْمَوْلَى - جَازَ النِّكَاحُ؛ لِمَا بَيَّنَّا، وَالْمَهْرُ لِلْمَوْلَى؛ لِأَنَّهُ اسْتَوْفَى مَنْفَعَةً مَمْلُوكَةً لِلْمَوْلَى. وَالْقِيَاسُ أَنْ يَجِبَ مَهْرٌ آخَرُ، إِلَّا أَنَّا اسْتَحْسَنَّا وَقُلْنَا: يَجِبُ مَهْرٌ وَاحِدٌ؛ لِأَنَّ الْجَوَازَ اسْتَنَدَ إِلَى أَصْلِ الْعَقْدِ. وَلَوْ أَعْتَقَهَا، ثُمَّ دَخَلَ بِهَا - فَالْمَهْرُ لَهَا؛ لِأَنَّهُ اسْتَوْفَى مَنْفَعَةً مَمْلُوكَةً لَهَا.
+t: Müellif dedi ki: {Azilde izin cariyenin efendisine aittir ‹سم›.} İkisi der ki: Cariyeye aittir; birleşme onun hakkıdır, azil onu eksiltir, rızası şarttır. Ebû Hanîfe’nin delili şudur: Azil efendinin hakkını, mülkü olan çocuğun olmasını bozar; onun rızası şarttır. Hür kadın böyle değildir; çocuk da birleşme de onun hakkıdır.
+t: ¶Müellif dedi ki: {Köle veya cariye efendinin izni olmadan evlenip sonra âzat edilirse nikâh yürürlüğe girer}; ikisinin sözü geçerlidir, bekleme efendinin hakkı içindi, o da kalkmıştır. {Cariyenin muhayyerliği yoktur}; nikâh âzattan sonra yürürlüğe girmiştir, âzattan sonra evlenmiş gibidir.
+t: ¶Evlenip kocası onunla birleşse, sonra efendi onu âzat etse açıkladığımız sebeple nikâh câizdir, mehir efendinindir; koca efendinin mülkü olan yararı almıştır. Kıyas başka bir mehrin de gerekmesidir. Ancak istihsan ettik, tek mehir gerekir dedik; câiz olma akdin aslına dayanır. Âzat edip sonra birleşirse mehir kadınındır; onun mülkü olan yararı almıştır.
+k: **Harfler.** ‹سم› azil izninin efendiye ait olması, ikisine göre cariyeye aittir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Hür kadında azil **onun izniyledir**; el-Hâniyye zamanın bozulması sebebiyle izinsizini mubah sayar.[^1]
+k: Âzat muhayyerliği kadının bulunduğu **mecliste** sınırlıdır, susmakla düşmez ve kadı hükmüne muhtaç değildir.[^2]
+tb: Efendinin sözü
+| Söz | Hüküm |
+| “Onu boşa”, “ondan ayrıl” | İcâzet değildir |
+| “Ric‘î talâkla boşa” | İcâzettir |
+| Nikâhtan sonra âzat eder | Nikâh yürürlüğe girer |
+ky: رد 3/175 | hür kadında azil
+ky: رد 3/178 | muhayyerliğin sınırı
+oz: Kölenin ve cariyenin nikâhı efendinin izniyle geçerlidir.
+oz: İzinle evlenen kölenin mehri boynuna borçtur, onun için satılır; müdebber çalışır.
+oz: Âzat edilen cariye, kocası hür de olsa muhayyerdir.
+oz: Nikâh izni Ebû Hanîfe’ye göre fâsidi de kapsar.
+oz: Azil izni Ebû Hanîfe’ye göre efendiye, ikisine göre cariyeye aittir.
+al: Köle izinsiz evlendi, efendisi “Ondan ayrıl” dedi. | Bu reddir, icâzet değildir.
+al: Cariye evliyken âzat edildi, kocası hürdü. | Yine muhayyerdir.
+al: İzinsiz evlenen cariye âzat edildi. | Nikâhı geçerli olur, muhayyerliği yoktur.
+al: Köle izinle fâsit nikâh yaptı, başka kadınla evlenmek istiyor. | Ebû Hanîfe’ye göre izin bitmiştir.
+s: Kölenin nikâhı niçin izne bağlıdır? | Mehir ve nafaka efendiye zarar verir | Yaşı küçüktür | Şahidi yoktur | Dini ayrıdır || Nikâh kölede kusurdur.
+s: Müdebber niçin mehir için satılmaz? | Satışı câiz değildir | Mehri azdır | Hürdür | Kadın istemez || Çalışıp öder.
+s: “Ric‘î talâkla boşa” niçin icâzettir? | Ric‘î talâk ancak geçerli nikâhta olur | Efendi kızmıştır | Kadın hürdür | Mehir verilmiştir || Söz nikâhı kabul eder.
+s: Âzat muhayyerliğinin illeti nedir? | Kadının kendine sahip olması | Kocanın köleliği | Mehrin azlığı | Yaşın küçüklüğü || İllet geneldir.
+
+# 3-066
+## نِكَاحُ أَهْلِ الذِّمَّةِ | Zimmîlerin nikâhı
+g: Zimmîlerin kendi dinlerine göre kıydıkları nikâh nasıl değerlendirilir? Müslüman olurlarsa ne olur? Dinden dönen evlenebilir mi?
+bs: Mehirsiz ve şahitsiz nikâhları
+p: فَصْلٌ (تَزَوَّجَ ذِمِّيٌّ ذِمِّيَّةً عَلَى أَنْ لَا مَهْرَ لَهَا، أَوْ عَلَى مَيْتَةٍ، وَذَلِكَ عِنْدَهُمْ جَائِزٌ - جَازَ، وَلَا مَهْرَ لَهَا ‹سم›). وَقَالَا: لَهَا مَهْرُ مِثْلِهَا إِنْ مَاتَ عَنْهَا، أَوْ دَخَلَ بِهَا. وَإِنْ طَلَّقَهَا قَبْلَ الدُّخُولِ فَلَهَا الْمُتْعَةُ؛ لِأَنَّهُمُ الْتَزَمُوا أَحْكَامَنَا فِي الْمُعَامَلَاتِ، فَصَارَ كَالرِّبَا.
+p: وَلَهُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اتْرُكُوهُمْ وَمَا يَدِينُونَ»، وَمَا الْتَزَمُوا أَحْكَامَنَا فِيمَا يَعْتَقِدُونَ خِلَافَهُ، وَعَقْدُ الذِّمَّةِ مَنَعَ إِلْزَامَهُمْ بِالسَّيْفِ. وَالْحُجَّةُ بِخِلَافِ الرِّبَا؛ لِأَنَّهُ مُسْتَثْنًى مِنْ عَقْدِهِمْ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِلَّا مَنْ أَرْبَى فَلَيْسَ بَيْنَنَا وَبَيْنَهُ عَهْدٌ»، وَكَذَلِكَ الزِّنَا فَإِنَّهُ مُحَرَّمٌ فِي جَمِيعِ الْأَدْيَانِ.
+p: (وَإِنْ تَزَوَّجَهَا بِغَيْرِ شُهُودٍ، أَوْ فِي عِدَّةِ ‹سم› كَافِرٍ آخَرَ - جَازَ إِنْ دَانُوهُ، وَلَوْ أَسْلَمَا أُقِرَّا عَلَيْهِ). وَقَالَا: إِذَا تَزَوَّجَهَا فِي الْعِدَّةِ فَهُوَ فَاسِدٌ. فَإِنْ أَسْلَمَا أَوْ أَحَدُهُمَا، أَوْ تَرَافَعَا إِلَيْنَا - فُرِّقَ بَيْنَهُمَا؛ لِأَنَّ نِكَاحَ الْمُعْتَدَّةِ حَرَامٌ بِالْإِجْمَاعِ، وَحُرْمَةُ النِّكَاحِ بِغَيْرِ شُهُودٍ مُخْتَلَفٌ فِيهِ، وَهُمُ الْتَزَمُوا أَحْكَامَنَا، وَلَمْ يَلْتَزِمُوهَا بِجَمِيعِ الِاخْتِلَافَاتِ.
+p: وَلَهُ: أَنَّهُمْ غَيْرُ مُخَاطَبِينَ بِفُرُوعِ الشَّرِيعَةِ، فَلَا تَثْبُتُ الْحُرْمَةُ حَقًّا لِلشَّرْعِ وَلَا لِلْمُطَلِّقِ؛ لِأَنَّهُ لَا يَعْتَقِدُهَا، بِخِلَافِ الْعِدَّةِ مِنَ الْمُسْلِمِ؛ لِأَنَّهُ يَعْتَقِدُهَا. وَحَالَةُ الْمُرَافَعَةِ أَوِ الْإِسْلَامِ حَالَةُ الْبَقَاءِ، وَالْعِدَّةُ لَا تُنَافِيهَا كَالْمَوْطُوءَةِ بِشُبْهَةٍ، وَكَذَا الشَّهَادَةُ لَيْسَتْ شَرْطًا حَالَةَ الْبَقَاءِ.
+t: Fasıl. {Bir zimmî, zimmî bir kadınla mehri olmamak üzere veya ölü hayvan karşılığında evlenir, bu da onlarca câiz olursa câizdir, kadına mehir yoktur ‹سم›.} İkisi der ki: Kocası ölür veya birleşirse emsal mehir vardır; birleşmeden önce boşarsa müt‘a vardır. Onlar muamelelerde hükümlerimizi üstlenmişlerdir, ribâ gibi olur.
+t: ¶Ebû Hanîfe’nin delili Hz. Peygamber’in, “Onları dinleriyle baş başa bırakın” sözüdür. Aksine inandıkları yerde hükümlerimizi üstlenmemişlerdir. Zimmet akdi onları kılıçla ve delille zorlamayı engellemiştir. Ribâ böyle değildir, akitlerinden istisna edilmiştir; Hz. Peygamber, “Ancak ribâ yapan başka; onunla aramızda ahit yoktur” buyurmuştur. Zina da böyledir, bütün dinlerde haramdır.
+t: ¶{Onunla şahitsiz veya başka bir kâfirin iddetinde ‹سم› evlenirse, bunu din edinmişlerse câizdir; Müslüman olurlarsa bu nikâhta bırakılırlar.} İkisi der ki: İddet içinde evlenirse fâsittir. İkisi veya biri Müslüman olur yahut birlikte bize başvururlarsa araları ayrılır. İddet bekleyenin nikâhı icmâ ile haramdır; şahitsiz nikâhın haramlığında ayrılık vardır. Hükümlerimizi üstlenmişler, bütün görüş ayrılıklarını üstlenmemişlerdir.
+t: ¶Ebû Hanîfe’nin delili şudur: Onlar şeriatın fer‘î hükümleriyle muhatap değildir; haramlık ne şeriatın ne boşayan kocanın hakkı olarak sabit olur, koca buna inanmaz. Müslümandan olan iddet böyle değildir, o buna inanır. Başvurma ve Müslüman olma hâli, nikâhın sürme hâlidir; iddet, şüpheyle birleşilen kadındaki gibi buna aykırı değildir. Şahitlik de sürme hâlinde şart değildir.
+k: **Harfler.** ‹سم› mehirsiz veya ölü hayvan karşılığındaki nikâh, ikisine göre emsal mehir veya müt‘a gerekir: **Ebû Yûsuf ile Muhammed** ayrılır; ‹سم› başka bir kâfirin iddetindeki nikâh, ikisine göre fâsittir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Şahitsiz ve iddet içindeki nikâhta **Ebû Hanîfe’nin** görüşü sahihtir; bırakılırlar.[^1][^2]
+k: Züfer iki hâlde de nikâhı **fâsit** sayar; Müslüman olmadan ve başvurmadan önce onlara dokunulmaz.[^3]
+dk: “Ancak ribâ yapan başka” hadisi için tahrîcciler **bu lafızla bulamadık** der; Necrân halkına ribâ yememe şartı Ebû Dâvûd’da mânâ olarak vardır.[^4]
+ky: تص 333 | iddet içindeki nikâh
+ky: رد 3/186 | bırakılmaları
+ky: هن 1/213 | Züfer’in görüşü
+ky: عر 3/34 | ribâ hadisi
+bs: Mehirleri şarap veya domuzsa
+p: قَالَ: (وَلَوْ تَزَوَّجَهَا عَلَى خَمْرٍ أَوْ خِنْزِيرٍ، ثُمَّ أَسْلَمَا أَوْ أَحَدُهُمَا - فَلَهَا ذَلِكَ ‹سم› إِنْ كَانَا عَيْنَيْنِ، وَإِلَّا فَقِيمَةُ الْخَمْرِ، وَمَهْرُ الْمِثْلِ فِي الْخِنْزِيرِ). وَقَالَ أَبُو يُوسُفَ: لَهَا مَهْرُ الْمِثْلِ فِي الْحَالَيْنِ. وَقَالَ مُحَمَّدٌ: الْقِيمَةُ فِيهِمَا. لَهُمَا: أَنَّ الْمِلْكَ يَتَأَكَّدُ بِالْقَبْضِ، فَأَشْبَهَ الْعَقْدَ. وَالْإِسْلَامُ مَانِعٌ مِنْهُ، فَصَارَا كَمَا إِذَا كَانَا دِينَيْنِ.
+p: وَإِذَا امْتَنَعَ الْقَبْضُ قَالَ أَبُو يُوسُفَ: لَوْ كَانَا مُسْلِمَيْنِ عِنْدَ الْعَقْدِ يَجِبُ مَهْرُ الْمِثْلِ، فَكَذَا عِنْدَ الْقَبْضِ. وَقَالَ مُحَمَّدٌ: صَحَّتِ التَّسْمِيَةُ، وَعَجَزَ عَنِ التَّسْلِيمِ بِالْإِسْلَامِ، فَتَجِبُ الْقِيمَةُ كَمَا إِذَا كَانَ عَبْدًا فَهَلَكَ قَبْلَ الْقَبْضِ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ الْمِلْكَ تَمَّ بِنَفْسِ الْعَقْدِ فِي الْمُعَيَّنِ حَتَّى جَازَ لَهَا التَّصَرُّفُ فِيهِ، وَبِالْقَبْضِ يَنْتَقِلُ إِلَى ضَمَانِهَا مِنْ ضَمَانِهِ، وَالْإِسْلَامُ غَيْرُ مَانِعٍ مِنْ ذَلِكَ كَاسْتِرْدَادِ الْخَمْرِ الْمَغْصُوبِ، وَخَمْرِ الْمُكَاتَبِ الذِّمِّيِّ إِذَا عَجَزَ، وَالْمَأْذُونِ إِذَا حُجِرَ عَلَيْهِ.
+p: وَفِي غَيْرِ الْمُعَيَّنِ إِنَّمَا يَمْلِكُهُ بِالْقَبْضِ، وَالْإِسْلَامُ مَانِعٌ مِنْهُ. وَإِذَا امْتَنَعَ الْقَبْضُ فَالْخَمْرُ مِنْ ذَوَاتِ الْأَمْثَالِ وَالْخِنْزِيرُ مِنْ ذَوَاتِ الْقِيَمِ، فَتَكُونُ الْقِيمَةُ مَقَامَهُ فَلَا يَجِبُ، فَتَعَيَّنَ مَهْرُ الْمِثْلِ، وَتَجِبُ الْقِيمَةُ فِي الْخَمْرِ؛ لِأَنَّهَا تَقُومُ مَقَامَهَا.
+t: Müellif dedi ki: {Onunla şarap veya domuz karşılığında evlenip sonra ikisi veya biri Müslüman olursa, belirli iseler kadına o vardır ‹سم›; değilse şarabın kıymeti, domuzda emsal mehir vardır.} Ebû Yûsuf der ki: İki hâlde de emsal mehir vardır. Muhammed der ki: İkisinde de kıymet vardır. İkisinin delili şudur: Mülk almayla pekişir, akde benzer; Müslümanlık buna engeldir, zimmette borç olmaları gibidir.
+t: ¶Alma imkânsız olunca Ebû Yûsuf der ki: Akit sırasında Müslüman olsalardı emsal mehir gerekirdi, alma sırasında da böyledir. Muhammed der ki: Belirleme sahihtir, Müslümanlıkla teslimden âciz kalınmıştır; belirlenen köle alınmadan önce helâk olmuş gibi kıymet gerekir.
+t: ¶Ebû Hanîfe’nin delili şudur: Belirli olanda mülk yalnız akitle tamamdır; kadın onda tasarruf edebilir. Almayla kocanın tazmininden kadının tazminine geçer. Müslümanlık buna engel değildir; gasbedilmiş şarabın geri alınması, zimmî mükâtebin ödeyemediğinde ve izinli kölenin kısıtlandığında şarabı gibi olur.
+t: ¶Belirli olmayana ise ancak almayla sahip olur, Müslümanlık buna engeldir. Alma imkânsız olunca, şarap misli olan, domuz kıymetiyle ölçülen mallardandır. Domuzda kıymet onun yerini tutar, gerekmez; emsal mehir belirlenir. Şarapta kıymet gerekir, şarabın yerini o tutar.
+k: **Harfler.** ‹سم› belirli şarap ve domuzun kadına verilmesi, Ebû Yûsuf’a göre emsal mehir, Muhammed’e göre kıymet vardır: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Farkın sebebini Hidâye açar: Domuzun kıymetini almak **kendisini almak gibidir**; şarabın kıymetini almak böyle değildir.[^1]
+mh: Son cümle elimizdeki üç nüshada da böyledir; anlatılmak istenen, kıymetin şarabı almak sayılmaması, onun bedeli olarak alınmasıdır.
+ky: هن 1/209 | domuz ve şarap farkı
+bs: Yakınlarla nikâh, dinden dönen ve aralarındaki evlilik
+p: قَالَ: (وَإِذَا أَسْلَمَ الْمَجُوسِيُّ فُرِّقَ بَيْنَهُ وَبَيْنَ مَنْ تَزَوَّجَ مِنْ مَحَارِمِهِ)، أَمَّا عِنْدَهُمَا فَظَاهِرٌ، وَأَمَّا عِنْدَ أَبِي حَنِيفَةَ فَلِأَنَّ الْمَحْرَمِيَّةَ إِذَا طَرَأَتْ عَلَى النِّكَاحِ الصَّحِيحِ تُبْطِلُهُ، وَلِأَنَّهَا تُنَافِي بَقَاءَ النِّكَاحِ وَلَا كَذَلِكَ الْعِدَّةُ عَلَى مَا بَيَّنَّا.
+p: وَيُفَرَّقُ بَيْنَهُمَا بِإِسْلَامِ أَحَدِهِمَا بِالْإِجْمَاعِ، وَلَا يُفَرَّقُ بِمُرَافَعَةِ أَحَدِهِمَا عِنْدَ أَبِي حَنِيفَةَ خِلَافًا لَهُمَا؛ لِقَوْلِهِ تَعَالَى: ﴿فَإِنْ جَاءُوكَ فَاحْكُمْ بَيْنَهُمْ﴾، وَلِأَنَّ مُرَافَعَةَ أَحَدِهِمَا لَا يُبْطِلُ حَقَّ صَاحِبِهِ؛ لِأَنَّهُ لَا يَعْتَقِدُهُ، بِخِلَافِ مَا إِذَا اتَّفَقَا حَيْثُ يُفَرَّقُ بَيْنَهُمْ؛ لِمَا تَلَوْنَا، وَلِأَنَّهُمَا رَضِيَا بِحُكْمِنَا فَيَلْزَمُهُمَا.
+p: قَالَ: (وَلَا يَجُوزُ نِكَاحُ الْمُرْتَدِّ وَالْمُرْتَدَّةِ) بِإِجْمَاعِ الصَّحَابَةِ، وَلِأَنَّهُ لَا فَائِدَةَ فِيهِ؛ لِأَنَّ الْمَقْصُودَ مِنْ شَرْعِ النِّكَاحِ مَصَالِحُهُ، وَلَا تُوجَدُ؛ لِأَنَّ الْمُرْتَدَّ يُقْتَلُ، وَالْمُرْتَدَّةُ تُحْبَسُ. أَوْ نَقُولُ: لَا مِلَّةَ لَهُمَا؛ لِأَنَّهُمَا خَرَجَا عَنِ الْإِسْلَامِ، وَلَا يُقَرَّانِ عَلَى مَا انْتَقَلَا إِلَيْهِ.
+p: وَيَجُوزُ نِكَاحُ النَّصْرَانِيِّ الْمَجُوسِيَّةَ وَالْيَهُودِيَّةَ، وَالْيَهُودِيِّ النَّصْرَانِيَّةَ وَالْمَجُوسِيَّةَ وَالْمَجُوسِيِّ الْيَهُودِيَّةَ وَالنَّصْرَانِيَّةَ؛ لِأَنَّ الْكُفْرَ كُلَّهُ مِلَّةٌ وَاحِدَةٌ، كَذَا رُوِيَ عَنْ عُمَرَ رَضِيَ اللَّهُ عَنْهُ، وَلَا كَفَاءَةَ بَيْنَ أَهْلِ الْكُفْرِ. قَالَ: (وَالْوَلَدُ يَتْبَعُ خَيْرَ الْأَبَوَيْنِ دِينًا) نَظَرًا لَهُ حَتَّى لَوْ كَانَ أَحَدُهُمَا مُسْلِمًا كَانَ مُسْلِمًا. وَلَوْ أَسْلَمَ أَحَدُهُمَا، وَلَهُمَا وَلَدٌ صَغِيرٌ - صَارَ مُسْلِمًا.
+t: Müellif dedi ki: {Mecûsi Müslüman olursa evlendiği yakınlarından ayrılır.} İkisine göre açıktır. Ebû Hanîfe’ye göre ise yakınlık haramlığı sahih nikâh üzerine sonradan gelse onu bâtıl kılar; nikâhın sürmesine aykırıdır. İddet böyle değildir, açıkladığımız üzere.
+t: ¶Birinin Müslüman olmasıyla araları icmâ ile ayrılır. Birinin başvurmasıyla Ebû Hanîfe’ye göre ayrılmaz, ikisi ayrılır der. Allah Teâlâ, “Sana gelirlerse aralarında hükmet” buyurur. Ayrıca birinin başvurması öbürünün hakkını kaldırmaz, o buna inanmaz. Birlikte gelirlerse böyle değildir, ayrılırlar; okuduğumuz âyet sebebiyledir, ayrıca hükmümüze razı olmuşlardır, onları bağlar.
+t: ¶Müellif dedi ki: {Dinden dönen erkeğin ve kadının nikâhı câiz değildir}; sahâbenin icmâı vardır. Bunda yarar da yoktur; nikâhın meşru olmasından maksat yararlarıdır, onlar bulunmaz. Dinden dönen erkek öldürülür, kadın hapsedilir. Veya deriz ki: İkisinin de dini yoktur; İslâm’dan çıkmışlar, geçtikleri dinde de bırakılmazlar.
+t: ¶Hristiyanın Mecûsi ve Yahudi kadınla, Yahudinin Hristiyan ve Mecûsi kadınla, Mecûsinin Yahudi ve Hristiyan kadınla nikâhı câizdir; küfür tek dindir, Ömer’den böyle rivayet edilir. Kâfirler arasında denklik yoktur. Müellif dedi ki: {Çocuk, ana ve babadan dini daha hayırlı olana uyar}; çocuk gözetilir. Biri Müslümansa Müslümandır; küçük çocukları varken biri Müslüman olsa çocuk da Müslüman olur.
+k: Fetva metninde de haram olan yakınla nikâhları **câiz vâki olmuş** sayılır; Irak meşâyihi fâsit der, ilki daha sahihtir.[^1]
+k: Birinin Müslüman olmasıyla ayrılmanın, birinin başvurmasıyla ayrılmamanın sebebi şudur: “**İslâm yücedir**, üstüne çıkılmaz.”[^2]
+k: Zimmîler arasında denklik, **fitne çıkması** dışında aranmaz.[^3]
+or: 5:42 | فإن جاءوك فاحكم بينهم أو أعرض عنهم | Başvurmada ikisinin birlikte gelmesi buradan alınır.
+tb: Mehir şarap veya domuzken Müslüman olurlarsa
+| Mehir | Ebû Hanîfe | Ebû Yûsuf | Muhammed |
+| Belirli şarap | Kendisi | Emsal mehir | Kıymeti |
+| Belirli domuz | Kendisi | Emsal mehir | Kıymeti |
+| Belirsiz şarap | Kıymeti | Emsal mehir | Kıymeti |
+| Belirsiz domuz | Emsal mehir | Emsal mehir | Kıymeti |
+ky: رد 3/185 | yakınla nikâh
+ky: رد 3/187 | başvurma ile Müslüman olma farkı
+ky: رد 3/88 | zimmîlerde denklik
+oz: Zimmîlerin kendi dinlerince câiz nikâhları Ebû Hanîfe’ye göre câizdir.
+oz: Müslüman olurlarsa şahitsiz ve iddet içindeki nikâhta bırakılırlar, ikisi iddet içindekinde ayrılır.
+oz: Haram olan yakınla evli olanlar Müslümanlıkla ayrılır.
+oz: Dinden dönen kimseyle nikâh câiz değildir.
+oz: Çocuk dini daha hayırlı olana uyar.
+al: Karı koca Müslüman oldular, nikâhlarında şahit yoktu. | Nikâhları sürer.
+al: Zimmî karısının mehri bir fıçı şaraptı, belirsizdi, Müslüman oldular. | Ebû Hanîfe’ye göre şarabın kıymetini alır.
+al: Mecûsi, kız kardeşiyle evliydi, Müslüman oldu. | Araları ayrılır.
+al: Annesi Müslüman, babası Hristiyan olan çocuk ne sayılır? | Müslüman.
+s: Zimmîler niçin kendi hâllerine bırakılır? | Zimmet akdi zorlamayı engeller | Mehirleri azdır | Şahitleri yoktur | Çokturlar || Ribâ ve zina ayrıdır.
+s: Dinden dönenin nikâhı niçin câiz değildir? | Nikâhın yararı bulunmaz | Mehri yoktur | Velisi yoktur | Uzaktadır || İcmâ da vardır.
+s: İddet Müslüman olunca niçin zarar vermez? | O an nikâhın sürme hâlidir | Süre bitmiştir | Kadın istemez | Şahit vardır || Şüpheyle birleşmede de böyledir.
+s: Belirli şarap niçin kadına verilir? | Mülk akitle tamamdır | Ucuzdur | Helâldir | Azdır || Alma yalnız tazmini geçirir.
+
+# 3-067
+## إِسْلَامُ أَحَدِ الزَّوْجَيْنِ وَرِدَّتُهُ | Eşlerden birinin Müslüman olması ve dinden dönmesi
+g: Eşlerden yalnız biri Müslüman olursa nikâh sürer mi? Ülke ayrılırsa, biri dinden dönerse ne olur?
+bs: Müslümanlığın arz edilmesi
+p: (وَالْكِتَابِيُّ خَيْرٌ مِنَ الْمَجُوسِيِّ) حَتَّى يَجُوزَ أَكْلُ ذَبِيحَةِ الْكِتَابِيِّ وَمُنَاكَحَتُهُ دُونَ الْمَجُوسِيِّ. قَالَ: (وَإِذَا أَسْلَمَتِ امْرَأَةُ الْكَافِرِ عُرِضَ عَلَيْهِ الْإِسْلَامُ) تَحْصِيلًا لِمَصَالِحِ النِّكَاحِ بِالْإِسْلَامِ؛ لِأَنَّهَا قَدْ فَاتَتْ بِإِسْلَامِهَا. (فَإِنْ أَسْلَمَ فَهِيَ امْرَأَتُهُ) كَمَا إِذَا أَسْلَمَا مَعًا، (وَإِلَّا فُرِّقَ بَيْنَهُمَا)؛ لِأَنَّ الْإِسْلَامَ لَا يَصْلُحُ أَنْ يَكُونَ سَبَبًا لِلْفُرْقَةِ؛ لِمَا أَنَّهُ طَاعَةٌ وَعِبَادَةٌ، فَيُجْعَلُ إِبَاؤُهُ سَبَبًا لِفَوَاتِ مَصَالِحِ النِّكَاحِ عُقُوبَةً.
+p: (وَتَكُونُ الْفُرْقَةُ طَلَاقًا ‹س›)، وَقَالَ أَبُو يُوسُفَ: لَا تَكُونُ طَلَاقًا؛ لِأَنَّهُ سَبَبٌ يَشْتَرِكُ فِيهِ الزَّوْجَانِ، فَلَا يَكُونُ طَلَاقًا كَمَا إِذَا مَلَكَهَا أَوْ مَلَكَتْهُ. وَلَهُمَا: أَنَّ الزَّوْجَ تَرَكَ الْإِمْسَاكَ بِالْمَعْرُوفِ مَعَ الْقُدْرَةِ عَلَيْهِ، فَيَنُوبُ عَنْهُ الْقَاضِي فِي التَّسْرِيحِ بِالْإِحْسَانِ، فَيَكُونُ قَوْلُهُ كَقَوْلِ الزَّوْجِ، فَيَكُونُ طَلَاقًا كَمَا فِي الْجَبِّ وَالْعُنَّةِ.
+p: قَالَ: (وَإِنْ أَسْلَمَ زَوْجُ الْمَجُوسِيَّةِ، فَإِنْ أَسْلَمَتْ، وَإِلَّا فُرِّقَ بَيْنَهُمَا بِغَيْرِ طَلَاقٍ)، وَالْفَرْقُ أَنَّ الْمَرْأَةَ لَيْسَتْ مِنْ أَهْلِ الطَّلَاقِ، فَلَا يَنْتَقِلُ قَوْلُ الْقَاضِي إِلَيْهَا. ثُمَّ إِنْ كَانَ قَبْلَ الدُّخُولِ فَلَا مَهْرَ لَهَا؛ لِأَنَّ الْفُرْقَةَ جَاءَتْ مِنْ قِبَلِهَا، وَإِنْ كَانَ قَدْ دَخَلَ بِهَا فَلَهَا الْمَهْرُ؛ لِأَنَّهُ تَأَكَّدَ بِالدُّخُولِ.
+p: (وَإِنْ كَانَ الْإِسْلَامُ فِي دَارِ الْحَرْبِ تَتَوَقَّفُ الْبَيْنُونَةُ فِي الْمَسْأَلَتَيْنِ عَلَى ثَلَاثِ حِيَضٍ قَبْلَ إِسْلَامِ الْآخَرِ)؛ لِأَنَّهُ لَا بُدَّ مِنَ الْفُرْقَةِ بَيْنَهُمَا، وَلَا قُدْرَةَ عَلَى الْعَرْضِ فِي دَارِ الْحَرْبِ، فَجَعَلْنَا ثَلَاثَ حِيَضٍ وَهُوَ شَرْطُ الْفُرْقَةِ مَقَامَ السَّبَبِ وَهُوَ الْعَرْضُ كَحَافِرِ الْبِئْرِ وَغَيْرِهِ. ثُمَّ إِذَا بَانَتْ بِثَلَاثِ حِيَضٍ ذَكَرَ فِي السِّيَرِ الْكَبِيرِ أَنَّهُ طَلَاقٌ عِنْدَهُمَا.
+p: وَرُوِيَ أَنَّهُ فُرْقَةٌ بِغَيْرِ طَلَاقٍ كَأَبِي يُوسُفَ. وَلَوْ أَسْلَمَ الْآخَرُ قَبْلَ مُضِيِّ ثَلَاثِ حِيَضٍ لَمْ تَبِنْ مِنْهُ، وَإِنْ أَسْلَمَ زَوْجُ الْكِتَابِيَّةِ فَلَا عَرْضَ وَلَا فُرْقَةَ؛ لِأَنَّهُ يَجُوزُ لَهُ نِكَاحُهَا ابْتِدَاءً، فَلِأَنْ يَبْقَى أَوْلَى. وَلَوْ أَسْلَمَ أَحَدُ الزَّوْجَيْنِ، وَهُمَا صَبِيَّانِ عَاقِلَانِ - عُرِضَ الْإِسْلَامُ عَلَى الْآخَرِ؛ لِأَنَّ الصَّبِيَّ يُخَاطَبُ بِالْإِسْلَامِ حَقًّا لِلْعِبَادِ حَتَّى إِنَّهُ يُؤَاخَذُ بِحُقُوقِ الْعِبَادِ.
+t: {Ehl-i kitap Mecûsiden hayırlıdır}; bu yüzden ehl-i kitabın kestiği yenir, kadınıyla evlenilir, Mecûsininki böyle değildir. Müellif dedi ki: {Kâfirin karısı Müslüman olursa ona Müslümanlık arz edilir}; kadının Müslümanlığıyla kaçan nikâh yararları Müslümanlıkla elde edilsin diye. {Müslüman olursa karısıdır}, birlikte Müslüman olmuş gibidirler; {değilse araları ayrılır}. Müslümanlık ayrılığa sebep olamaz, o itaat ve ibadettir; reddetmesi, ceza olarak yararların kaçmasına sebep kılınır.
+t: ¶{Ayrılık talâk olur ‹س›.} Ebû Yûsuf der ki: Talâk olmaz; bu, eşlerin ikisinde de bulunabilen bir sebeptir, birinin öbürüne sahip olması gibi talâk olmaz. İkisinin delili şudur: Koca gücü yettiği hâlde iyilikle tutmayı bırakmıştır; kadı güzelce bırakmada onun yerine geçer. Sözü kocanın sözü gibi olur; organ kesikliği ve iktidarsızlıkta olduğu gibi talâk olur.
+t: ¶Müellif dedi ki: {Mecûsi kadının kocası Müslüman olursa, kadın Müslüman olursa olur, değilse talâksız ayrılırlar.} Farkı şudur: Kadın talâka ehil değildir, kadının sözü ona geçmez. Birleşmeden önceyse mehir yoktur, ayrılık kadının tarafından gelmiştir. Birleşmişse mehir vardır, birleşmeyle kesinleşmiştir.
+t: ¶{Müslüman olma dârülharpte ise iki meselede de ayrılık, öbürü Müslüman olmadan üç hayız geçmesine bağlıdır.} Aralarında ayrılık gerekir; dârülharpte arz etmeye güç yetmez. Kuyu kazan ve başkasındaki gibi, ayrılığın şartı olan üç hayzı, sebep olan arzın yerine koyduk. es-Siyerü’l-kebîr’de, üç hayızla ayrılınca ikisine göre bunun talâk olduğu anılır.
+t: ¶Ebû Yûsuf gibi, talâksız ayrılık olduğu da rivayet edilir. Öbürü üç hayız geçmeden Müslüman olursa ayrılmaz. Ehl-i kitap kadının kocası Müslüman olursa ne arz ne ayrılık vardır; onunla baştan evlenmesi câizdir, sürmesi önceliklidir. Aklı eren çocuk olan eşlerden biri Müslüman olursa öbürüne Müslümanlık arz edilir; çocuk kul hakkı için Müslümanlıkla muhataptır, kul haklarından sorumlu tutulur.
+k: **Harfler.** ‹س› ayrılığın talâk olması, Ebû Yûsuf’a göre talâk değildir: **Ebû Yûsuf** ayrılır.
+k: Reddeden kocada ayrılığın talâk olması **sahihtir**, Ebû Hanîfe ile Muhammed’in görüşüdür.[^1]
+k: Şâfiî’ye göre arz edilmez; birleşmeden önceyse nikâh **hemen kesilir**, sonraysa üç hayzın bitmesine kadar bekler.[^2]
+k: Susan da **reddetmiş gibidir**; arada ayrılır.[^3]
+mh: 802’de “kadının sözü ona geçmez” cümlesindeki söz, kadı’nın sözüdür: talâka ehil olmayan kadının yerine kadı talâk veremez.
+ky: تص 332 | ayrılığın talâk olması
+ky: هن 1/214 | Şâfiî’nin görüşü
+ky: رد 3/189 | susmak
+bs: Ülkenin ayrılması
+p: فَإِنْ أَبَى فُرِّقَ بَيْنَهُمَا اسْتِحْسَانًا إِيفَاءً لِحَقِّ صَاحِبِهِ، وَدَفْعًا لِلضَّرَرِ عَنْهُ. قَالَ: (وَإِذَا خَرَجَ أَحَدُ الزَّوْجَيْنِ إِلَيْنَا مُسْلِمًا وَقَعَتِ الْبَيْنُونَةُ بَيْنَهُمَا، وَكَذَا إِنْ سُبِيَ أَحَدُهُمَا. وَلَوْ سُبِيَا مَعًا لَمْ تَقَعْ)، فَسَبَبُ الْبَيْنُونَةِ هُوَ التَّبَايُنُ دُونَ السَّبْيِ؛ لِأَنَّ مَصَالِحَ النِّكَاحِ لَا تَحْصُلُ مَعَ التَّبَايُنِ حَقِيقَةً وَحُكْمًا؛ لِأَنَّ مَصَالِحَهُ إِنَّمَا تَحْصُلُ بِالِاجْتِمَاعِ، وَالتَّبَايُنُ مَانِعٌ مِنْهُ.
+p: أَمَّا السَّبْيُ فَإِنَّهُ يَقْتَضِي مِلْكَ الرَّقَبَةِ، وَذَلِكَ لَا يُنَافِي النِّكَاحَ ابْتِدَاءً فَكَذَا بَقَاءً. وَأَمَّا الْمُسْتَأْمَنُ فَقَصْدُهُ الرُّجُوعُ فَلَمْ يُوجِدْ تَبَايُنُ الدَّارَيْنِ حُكْمًا. قَالَ: (وَإِذَا خَرَجَتِ الْمَرْأَةُ إِلَيْنَا مُهَاجِرَةً لَا عِدَّةَ ‹سم› عَلَيْهَا)، وَقَالَا: عَلَيْهَا الْعِدَّةُ؛ لِأَنَّهَا مِنْ أَحْكَامِ الْإِسْلَامِ، وَالْفُرْقَةُ حَصَلَتْ فِي دَارِ الْإِسْلَامِ.
+p: وَلَهُ: قَوْله تَعَالَى: ﴿وَلا تُمْسِكُوا بِعِصَمِ الْكَوَافِرِ﴾ نَزَلَتْ فِي هَذِهِ الْقَضِيَّةِ نَقْلًا عَنْ بَعْضِ الْمُفَسِّرِينَ، وَلِأَنَّهَا وَجَبَتْ إِظْهَارًا لِخَطَرِ النِّكَاحِ، وَلَا خَطَرَ لِنِكَاحِ الْحَرْبِيِّ. وَلِهَذَا قُلْنَا: لَا عِدَّةَ عَلَى الْمَسْبِيَّةِ. قَالَ: (وَإِذَا ارْتَدَّ أَحَدُ الزَّوْجَيْنِ وَقَعَتِ الْفُرْقَةُ بِغَيْرِ طَلَاقٍ ‹م›)، وَقَالَ مُحَمَّدٌ: إِنْ كَانَ الْمُرْتَدُّ الزَّوْجَ فَهِيَ طَلَاقٌ؛ لِمَا مَرَّ فِي الْإِبَاءِ، وَأَبُو يُوسُفَ مَرَّ عَلَى أَصْلِهِ أَيْضًا.
+t: Reddederse eşinin hakkını ödemek ve ondan zararı gidermek için istihsanla araları ayrılır. Müellif dedi ki: {Eşlerden biri bize Müslüman olarak çıkarsa aralarında ayrılık olur; biri esir alınsa da böyledir. İkisi birlikte esir alınırsa olmaz.} Ayrılığın sebebi esirlik değil ülkenin ayrılmasıdır. Ülke gerçekte ve hükümde ayrılınca nikâhın yararları elde edilmez; yararları ancak bir arada olmakla hâsıl olur, ayrılık buna engeldir.
+t: ¶Esirlik ise boyun mülkünü gerektirir; bu baştan nikâha aykırı değildir, sürmesine de aykırı değildir. Emanla gelenin maksadı dönmektir, ülke hükmen ayrılmamıştır. Müellif dedi ki: {Kadın bize hicret ederek çıkarsa iddeti yoktur ‹سم›.} İkisi der ki: İddet vardır; o İslâm’ın hükümlerindendir, ayrılık dârülislâmda olmuştur.
+t: ¶Ebû Hanîfe’nin delili Allah Teâlâ’nın “Kâfir kadınları nikâhınızda tutmayın” sözüdür; bazı tefsircilerden bu mesele hakkında indiği nakledilir. Ayrıca iddet nikâhın önemini göstermek için gerekir, harbînin nikâhının önemi yoktur; bu yüzden esir alınan kadına iddet yoktur dedik. Müellif dedi ki: {Eşlerden biri dinden dönerse talâksız ayrılık olur ‹م›.} Muhammed der ki: Dönen koca ise talâktır, reddetmede geçen sebeple; Ebû Yûsuf da asıl görüşünü sürdürmüştür.
+k: **Harfler.** ‹سم› hicret eden kadının iddet beklememesi, ikisine göre bekler: **Ebû Yûsuf ile Muhammed** ayrılır; ‹م› dinden dönmenin talâksız ayrılık olması, Muhammed’e göre dönen koca ise talâktır: **Muhammed** ayrılır.
+k: Hicret eden kadında **Ebû Hanîfe’nin** görüşü sahihtir. Gebeyse doğuruncaya kadar evlenmez, sahih olan budur.[^1]
+k: Şâfiî tersini söyler: ona göre sebep ülkenin ayrılması değil **esirliktir**.[^2]
+or: 60:10 | ولا تمسكوا بعصم الكوافر | Hicret eden kadının iddeti olmadığına delil getirilir.
+ky: تص 333 | hicret eden kadın ve gebe
+ky: هن 1/214 | Şâfiî’nin görüşü
+bs: Dinden dönmenin sonuçları
+p: وَالْفَرْقُ لِأَبِي حَنِيفَةَ أَنَّ الرِّدَّةَ تُنَافِي الْمَحَلِّيَّةَ كَالْمَحْرَمِيَّةِ، وَالطَّلَاقُ رَافِعٌ، فَتَعَذَّرَ أَنْ تَكُونَ الْفُرْقَةُ طَلَاقًا، وَلِهَذَا لَا يُحْتَاجُ فِي الْفُرْقَةِ هُنَا إِلَى الْقَضَاءِ. أَمَّا الْإِبَاءُ لَا يُنَافِي الْمَحَلِّيَّةَ وَالنِّكَاحَ، وَلِهَذَا تَتَوَقَّفُ الْفُرْقَةُ عَلَى الْقَضَاءِ، وَإِنَّمَا بِالْإِبَاءِ امْتَنَعَ عَنِ التَّسْرِيحِ بِالْإِحْسَانِ، فَنَابَ الْقَاضِي مَنَابَهُ عَلَى مَا بَيَّنَّا.
+p: (ثُمَّ إِنْ كَانَ الْمُرْتَدُّ الزَّوْجَةَ بَعْدَ الدُّخُولِ فَلَهَا الْمَهْرُ، وَقَبْلَهُ لَا شَيْءَ لَهَا وَلَا نَفَقَةَ) وَقَدْ مَرَّ. (وَإِنْ كَانَ الزَّوْجُ فَالْكُلُّ بَعْدَهُ وَالنِّصْفُ قَبْلَهُ)، وَذَكَرَ فِي الْفَتَاوَى: لَوِ ارْتَدَّتِ الْمَرْأَةُ قِيلَ: لَا يَفْسُدُ النِّكَاحُ؛ زَجْرًا لَهَا، وَالصَّحِيحُ أَنَّهُ يَفْسُدُ، وَتُجْبَرُ عَلَى تَجْدِيدِ النِّكَاحِ زَجْرًا لَهَا أَيْضًا.
+p: (وَإِنِ ارْتَدَّا مَعًا، ثُمَّ أَسْلَمَا مَعًا - فَهُمَا عَلَى نِكَاحِهِمَا)؛ لِأَنَّ بَنِي حَنِيفَةَ ارْتَدُّوا فِي زَمَنِ أَبِي بَكْرٍ رَضِيَ اللَّهُ عَنْهُ ثُمَّ أَسْلَمُوا، فَأَقَرَّهُمْ عَلَى أَنْكِحَتِهِمْ، وَلَمْ يَأْمُرْهُمْ بِتَجْدِيدِ الْأَنْكِحَةِ، وَذَلِكَ بِمَحْضَرٍ مِنَ الصَّحَابَةِ رَضِيَ اللَّهُ عَنْهُمْ مِنْ غَيْرِ نَكِيرٍ مِنْ أَحَدِهِمْ فَكَانَ إِجْمَاعًا. فَإِنْ أَسْلَمَ أَحَدُهُمَا بَعْدَ الرِّدَّةِ فَسَدَ النِّكَاحُ كَمَا فِي الِابْتِدَاءِ.
+p: وَلَوْ قَبَّلَهَا ابْنُ زَوْجِهَا أَوْ وَطِئَهَا حُرِّمَتْ عَلَى أَبِيهِ؛ لِمَا تَقَدَّمَ، وَسَقَطَ مَهْرُهَا إِذَا كَانَ قَبْلَ الدُّخُولِ إِنْ كَانَتْ مُطَاوِعَةً؛ لِأَنَّ الْفُرْقَةَ جَاءَتْ مِنْ قِبَلِهَا، فَقَدِ امْتَنَعَتْ عَنْ تَسْلِيمِ الْمُبْدَلِ، فَتُمْنَعُ الْبَدَلَ كَمَا فِي الْبَيْعِ. وَإِنْ كَانَتْ مُكْرَهَةً لَا يَسْقُطُ.
+p: وَفِي الصَّغِيرَةِ لَا يَسْقُطُ فِي الْوَجْهَيْنِ جَمِيعًا، وَإِنْ كَانَ يُجَامَعُ مِثْلُهَا؛ لِأَنَّهُ لَا اعْتِبَارَ بِفِعْلِهَا حَتَّى لَا يَتَعَلَّقَ بِهِ شَيْءٌ مِنَ الْأَحْكَامِ، فَلَا يَجِبُ عَلَيْهَا حَدٌّ وَلَا تَعْزِيرٌ وَلَا غُسْلٌ وَلَا مَأْثَمٌ؛ لِعَدَمِ الْخِطَابِ، فَكَذَا هَذَا. وَإِنِ ارْتَدَّتِ الصَّغِيرَةُ سَقَطَ مَهْرُهَا؛ لِأَنَّهُ إِذَا حُكِمَ بِرِدَّتِهَا بَطَلَتْ مَحَلِّيَّةُ النِّكَاحِ، فَصَارَتْ كَالْكَبِيرَةِ؛ إِذِ الْكَلَامُ فِي الَّتِي تَعْقِلُ الْإِسْلَامَ وَالرِّدَّةَ عَلَى مَا يَأْتِيكَ.
+t: Ebû Hanîfe’ye göre fark şudur: Dinden dönmek, yakınlık haramlığı gibi nikâha elverişliliğe aykırıdır; talâk ise nikâhı kaldırandır, ayrılığın talâk olması imkânsızdır. Bu yüzden buradaki ayrılıkta kadı hükmüne ihtiyaç yoktur. Reddetmek elverişliliğe ve nikâha aykırı değildir; ayrılık kadı hükmüne bağlıdır. Reddetmekle güzelce bırakmaktan kaçınmıştır, açıkladığımız gibi kadı onun yerine geçer.
+t: ¶{Dönen, birleşmeden sonra kadınsa mehir onundur; önceyse ne mehri ne nafakası vardır}, bu geçti. {Koca ise birleşmeden sonra tamamı, önce yarısı vardır.} el-Fetâvâ’da şu anılır: Kadın dinden dönerse, onu caydırmak için nikâhın bozulmayacağı söylenmiştir. Sahih olan bozulmasıdır; yine caydırmak için nikâhı yenilemeye zorlanır.
+t: ¶{İkisi birlikte dinden dönüp birlikte Müslüman olurlarsa nikâhlarında kalırlar.} Hanîfeoğulları Ebû Bekir zamanında dinden dönmüş, sonra Müslüman olmuşlardı; onları nikâhlarında bıraktı, yenilemelerini emretmedi. Bu, sahâbenin huzurunda olmuş, hiçbiri karşı çıkmamıştır, icmâ olmuştur. Dönüşten sonra yalnız biri Müslüman olursa baştaki gibi nikâh bozulur.
+t: ¶Kocasının oğlu kadını öpse veya onunla birleşse, geçen sebeple kadın babasına haram olur. Kadın isteyerek yapmışsa ve birleşmeden önceyse mehri düşer; ayrılık onun tarafından gelmiştir, karşılığı teslimden kaçınmıştır, satışta olduğu gibi bedel de verilmez. Zorlanmışsa düşmez.
+t: ¶Küçük kızda, emsaliyle birleşilebilir olsa da iki hâlde de düşmez; fiiline bakılmaz, ona hiçbir hüküm bağlanmaz. Ona had, ta‘zir, gusül ve günah gerekmez, hitap yoktur; bu da böyledir. Küçük kız dinden dönerse mehri düşer; dönüşüne hükmedilince nikâha elverişliliği kalkar, büyük gibi olur. Söz, ileride geleceği üzere Müslümanlığı ve dinden dönmeyi aklı eren kız hakkındadır.
+k: Dinden dönen kadın Müslüman olmaya ve küçük bir mehirle **nikâhı yenilemeye** zorlanır; fetva böyledir.[^1]
+k: Hangisinin önce döndüğü bilinmiyorsa **birlikte dönmüş** sayılırlar.[^2]
+dk: Hanîfeoğulları haberini bazıları **garip** bulmuş, İbn Hacer bunun **haberlerin taranmasıyla** çıkarıldığını söylemiştir.[^3]
+tb: Eşlerden birinin dini değişirse
+| Olay | Ayrılık | Talâk mı? |
+| Kadın Müslüman, koca reddeder | Kadı ayırır | Evet; Ebû Yûsuf: hayır |
+| Koca Müslüman, Mecûsi kadın reddeder | Kadı ayırır | Hayır |
+| Koca Müslüman, kadın ehl-i kitap | Yok | — |
+| Biri dinden döner | Hemen | Hayır; Muhammed: dönen koca ise evet |
+ky: رد 3/194 | nikâhı yenileme
+ky: رد 3/196 | bilinmeyen sıra
+ky: عر 3/35 | Hanîfeoğulları
+oz: Müslümanlık ayrılığa sebep değildir; öbürüne arz edilir, reddederse ayrılır.
+oz: Dârülharpte arz yerine üç hayız beklenir.
+oz: Ayrılığın sebebi esirlik değil ülkenin ayrılmasıdır.
+oz: Dinden dönmekle nikâh kadı hükmü beklemeden bozulur.
+oz: Birlikte dönüp birlikte Müslüman olanların nikâhı sürer.
+al: Müslüman oldum, kocam olmadı. | Ona arz edilir; reddederse kadı ayırır.
+al: Kocam Müslüman oldu, ben Hristiyanım. | Nikâhınız sürer.
+al: Kocam dinden döndü, birleşmemiştik. | Nikâh hemen bozulur, mehrin yarısı senindir.
+al: Kadın birleşmeden önce dinden döndü. | Mehri düşer.
+s: Müslümanlık niçin ayrılığın sebebi sayılmaz? | İtaat ve ibadettir | Gizlidir | Kısa sürer | Şahidi yoktur || Sebep reddetmektir.
+s: Kadın reddedince ayrılık niçin talâk değildir? | Kadın talâka ehil değildir | Mehri yoktur | Küçüktür | Uzaktadır || Kadı onun yerine talâk veremez.
+s: İkisi birlikte esir alınınca nikâh niçin sürer? | Ülke ayrılmamıştır | Mehir verilmiştir | Köledirler | Şahit vardır || Esirlik nikâha aykırı değildir.
+s: Dinden dönmede niçin kadı hükmü gerekmez? | Nikâha elverişlilik kalkar | Mehir yoktur | Kadın susar | Koca gâibdir || Yakınlık haramlığı gibidir.
+
+# 3-068
+## خِيَارُ الْعَيْبِ وَالْعِنِّينُ | Eşlerdeki kusur ve iktidarsız koca
+g: Eşlerden birinde kusur çıkarsa öbürü ayrılabilir mi? İktidarsız kocaya ne kadar süre verilir?
+bs: Kusur sebebiyle muhayyerlik
+p: فَصْلٌ (وَإِذَا كَانَ بِأَحَدِ الزَّوْجَيْنِ عَيْبٌ فَلَا خِيَارَ لِلْآخَرِ ‹م› إِلَّا فِي الْجَبِّ وَالْعُنَّةِ وَالْخَصْيِ)، أَمَّا عُيُوبُ الْمَرْأَةِ فَبِإِجْمَاعِ أَصْحَابِنَا؛ لِأَنَّ الْمُسْتَحَقَّ هُوَ التَّمْكِينُ، وَإِنَّهُ مَوْجُودٌ. وَالِاسْتِيفَاءُ مِنَ الثَّمَرَاتِ، وَاخْتِلَالُهُ بِالْعُيُوبِ لَا يُوجِبُ الْفَسْخَ؛ لِأَنَّ الْفَوَاتَ بِالْمَوْتِ لَا يُوجِبُهُ، فَهَذَا أَوْلَى.
+p: وَأَمَّا عُيُوبُ الرَّجُلِ وَهِيَ الْجُنُونُ وَالْجُذَامُ وَالْبَرَصُ فَكَذَلِكَ. وَقَالَ مُحَمَّدٌ: لَهَا الْخِيَارُ؛ لِأَنَّهُ لَا يَنْتَظِمُ بَيْنَهُمَا الْمَصَالِحُ، فَيَثْبُتُ لَهَا الْخِيَارُ دَفْعًا لِلضَّرَرِ عَنْهَا، بِخِلَافِ الزَّوْجِ؛ لِأَنَّهُ يَقْدِرُ عَلَى دَفْعِهِ بِالطَّلَاقِ، وَصَارَ كَالْجَبِّ وَالْعُنَّةِ. وَلَهُمَا: أَنَّ الْخِيَارَ يُبْطِلُ حَقَّ الزَّوْجِ، فَلَا يَثْبُتُ. وَإِنَّمَا ثَبَتَ فِي الْجَبِّ وَالْعُنَّةِ؛ لِإِخْلَالِهِمَا بِالْمَقْصُودِ مِنَ النِّكَاحِ، وَالْعُيُوبُ لَا تُخِلُّ بِهِ.
+t: Fasıl. {Eşlerden birinde kusur varsa öbürünün muhayyerliği yoktur ‹م›; ancak organ kesikliği, iktidarsızlık ve hadımlıkta vardır.} Kadının kusurlarında bu, arkadaşlarımızın icmâı iledir; hak edilen, kadının kendini teslimidir, o da vardır. Yararlanma sonuçlardandır; kusurlarla aksaması feshi gerektirmez. Ölümle kaçması bile onu gerektirmez, bu öncelikle gerektirmez.
+t: ¶Erkeğin akıl hastalığı, cüzzam ve alaca hastalığı olan kusurları da böyledir. Muhammed der ki: Kadının muhayyerliği vardır; aralarında yararlar düzene girmez, ondan zararı gidermek için sabit olur. Koca böyle değildir, onu talâkla giderebilir. Organ kesikliği ve iktidarsızlık gibi olur. İkisinin delili şudur: Muhayyerlik kocanın hakkını kaldırır, sabit olmaz. Kesiklik ve iktidarsızlıkta ancak nikâhın maksadını bozdukları için sabittir, bu kusurlar bozmaz.
+k: **Harfler.** ‹م› kocanın akıl hastalığı, cüzzam ve alacasında kadının muhayyerliği olmaması, Muhammed’e göre vardır: **Muhammed** ayrılır.
+k: Kocanın bu üç hastalığında **Ebû Hanîfe ile Ebû Yûsuf’un** görüşü sahihtir; kadın muhayyer değildir.[^1]
+k: Şâfiî’ye göre koca, kadını **beş kusurla** geri çevirebilir: cüzzam, alaca, akıl hastalığı, tıkanıklık ve kemik çıkıntısı.[^2][^3]
+k: Bu kusurlar sebebiyle ayrılığa **hükmeden kadı’nın** hükmü sahihtir.[^4]
+ky: تص 332 | sahih görüş
+ky: هن 2/273 | Şâfiî’ye göre kusurlar
+ky: هن 2/274 | öbür kusurlar
+ky: رد 3/501 | hükmün sahihliği
+bs: İktidarsıza süre verme
+p: وَالْعِنِّينُ الَّذِي لَا يَصِلُ إِلَى النِّسَاءِ، أَوْ يَصِلُ إِلَى الثَّيِّبِ دُونَ الْأَبْكَارِ، أَوْ يَصِلُ إِلَى غَيْرِ زَوْجَتِهِ وَلَا يَصِلُ إِلَيْهَا. وَتَكُونُ الْعُنَّةُ لَمَرِضٍ أَوْ ضَعْفٍ أَوْ كِبَرِ سِنٍّ، أَوْ مِنْ أَخْذٍ بِسِحْرٍ؛ فَإِذَا كَانَ الزَّوْجُ عِنِّينًا، وَخَاصَمَتْهُ الْمَرْأَةُ فِي ذَلِكَ - أَجَّلَهُ الْقَاضِي سَنَةً، فَإِنْ وَصَلَ إِلَيْهَا وَإِلَّا فُرِّقَ بَيْنَهُمَا إِنْ طَلَبَتِ الْمَرْأَةُ ذَلِكَ؛
+p: لِأَنَّ لَهَا حَقًّا فِي الْوَطْءِ، فَلَهَا الْمُطَالَبَةُ بِهِ. وَيَجُوزُ أَنْ يَكُونَ ذَلِكَ لِمَرَضٍ، وَيُحْتَمَلُ أَنْ يَكُونَ لِآفَةٍ أَصْلِيَّةٍ، فَجُعِلَتِ السَّنَةُ مُعَرِّفَةً لِذَلِكَ؛ لِاشْتِمَالِهَا عَلَى الْفُصُولِ الْأَرْبَعَةِ؛ فَإِنْ كَانَ الْمَرَضُ مِنْ بُرُودَةٍ أَزَالَهُ حَرُّ الصَّيْفِ، وَإِنْ كَانَ مِنْ رُطُوبَةٍ أَزَالُهُ يُبْسُ الْخَرِيفِ، وَإِنْ كَانَ مِنْ حَرَارَةٍ أَزَالَهُ بَرْدُ الشِّتَاءِ، وَإِنْ كَانَ مَنْ يُبْسٍ أَزَالَهُ رُطُوبَةُ الرَّبِيعِ عَلَى مَا عَلَيْهِ الْعَادَةُ.
+p: وَرُوِيَ ذَلِكَ عَنْ عُمَرَ وَعَلِيٍّ وَابْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُمْ. فَإِذَا مَضَتِ السَّنَةُ، وَلَمْ يَصِلْ إِلَيْهَا - عُلِمَ أَنَّهُ لِآفَةٍ أَصْلِيَّةٍ، فَتُخَيَّرُ؛ فَإِنِ اخْتَارَتْ نَفْسَهَا قَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: بَانَتْ، وَهُوَ ظَاهِرُ الرِّوَايَةِ. وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ: لَا تَبِينُ إِلَّا بِتَفْرِيقِ الْقَاضِي، وَهُوَ الْمَشْهُورُ مِنْ مَذْهَبِهِ.
+p: لَهُمَا: أَنَّ الشَّرْعَ خَيَّرَهَا عِنْدَ تَمَامِ الْحَوْلِ دَفْعًا لِلضَّرَرِ عَنْهَا، فَلَا يُحْتَاجُ إِلَى تَفْرِيقِ الْقَاضِي كَمَا إِذَا خَيَّرَهَا الزَّوْجُ. وَلَهُ: أَنَّ النِّكَاحَ عَقْدٌ لَازِمٌ، وَمِلْكُ الزَّوْجِ فِيهِ مَعْصُومٌ؛ فَلَا يَزُولُ إِلَّا بِإِزَالَتِهِ دَفْعًا لِلضَّرَرِ عَنْهُ.
+p: لَكِنْ لَمَّا وَجَبَ عَلَيْهِ الْإِمْسَاكُ بِالْمَعْرُوفِ أَوِ التَّسْرِيحُ بِالْإِحْسَانِ، وَقَدْ عَجَزَ عَنِ الْأَوَّلِ بِالْعُنَّةِ، وَلَا يُمْكِنُ الْقَاضِيَ النِّيَابَةُ فِيهِ - فَوَجَبَ عَلَيْهِ التَّسْرِيحُ بِالْإِحْسَانِ، فَإِذَا امْتَنَعَ عَنْهُ نَابَ الْقَاضِي مَنَابَهُ؛ لِأَنَّهُ نُصِّبَ لِدَفْعِ الظُّلْمِ، فَلَا تَبِينُ بِدُونِ تَفْرِيقِ الْقَاضِي. فَإِذَا فَرَّقَ يَصِيرُ كَأَنَّهُ طَلَّقَهَا بِنَفْسِهِ، فَتَكُونُ تَطْلِيقَةً بَائِنَةً؛ لِيَحْصُلَ مَقْصُودُهَا، وَهُوَ دَفْعُ الظُّلْمِ عَنْهَا بِمِلْكِهَا نَفْسَهَا. وَيُشْتَرَطُ طَلَبُهَا؛ لِأَنَّ الْفُرْقَةَ حَقُّهَا.
+p: وَالْمُرَادُ السَّنَةُ الْقَمَرِيَّةُ؛ لِأَنَّهَا الْمُرَادُ عِنْدَ الْإِطْلَاقِ. وَرَوَى ابْنُ سَمَاعَةَ عَنْ مُحَمَّدٍ أَنَّهَا سَنَةٌ شَمْسِيَّةٌ، وَتُعْتَبَرُ بِالْأَيَّامِ، وَتَزِيدُ عَلَى الْقَمَرِيَّةِ أَحَدَ عَشَرَ يَوْمًا، وَيُحْسَبُ مِنْهَا أَيَّامُ الْحَيْضِ وَشَهْرُ رَمَضَانَ؛ لِأَنَّ السَّنَةَ لَا تَخْلُو عَنْ ذَلِكَ، وَيُحْسَبُ مَرَضُهُ وَمَرَضُهَا إِنْ كَانَ نِصْفَ شَهْرٍ، وَإِنْ كَانَ أَكْثَرَ عَوَّضَهُ عَنْهُ.
+p: وَعَنْ أَبِي يُوسُفَ: إِنْ حَجَّتْ أَوْ هَرَبَتْ أَوْ غَابَتْ لَمْ تُحْتَسَبْ تِلْكَ الْمُدَّةُ مِنَ السَّنَةِ، وَإِنْ حَجَّ هُوَ أَوْ هَرَبَ أَوْ غَابَ احْتُسِبَ عَلَيْهِ مِنَ السَّنَةِ. وَالتَّأْجِيلُ إِنَّمَا يَكُونُ بَعْدَ دَعْوَى الْمَرْأَةِ عِنْدَ الْقَاضِي؛ فَإِنِ اخْتَارَتْ زَوْجَهَا لَمْ يَكُنْ لَهَا بَعْدَ ذَلِكَ خِيَارٌ؛ لِأَنَّهَا رَضِيَتْ بِبُطْلَانِ حَقِّهَا.
+t: İktidarsız, kadınlara ulaşamayan yahut dula ulaşıp bakireye ulaşamayan yahut karısından başkasına ulaşıp ona ulaşamayandır. Hastalıktan, zayıflıktan, yaşlılıktan veya sihirden olur. Koca iktidarsız olur, kadın bunu dava ederse kadı ona bir yıl süre verir. Birleşirse ne âlâ, değilse kadın isterse aralarını ayırır.
+t: ¶Çünkü kadının birleşmede hakkı vardır, isteyebilir. Bunun hastalıktan olması da asıl bir kusurdan olması da mümkündür; yıl bunu tanıtmak için konmuştur, dört mevsimi içerir. Hastalık soğuktansa yazın sıcağı, nemdense sonbaharın kuruluğu, sıcaktansa kışın soğuğu, kuruluktansa ilkbaharın nemi giderir; âdet böyledir.
+t: ¶Bu, Ömer, Ali ve İbn Mes‘ûd’dan rivayet edilir. Yıl geçer de ona ulaşamazsa asıl bir kusurdan olduğu bilinir, kadın muhayyer kalır. Kendini seçerse Ebû Yûsuf ve Muhammed, “Ayrılmış olur” der, zâhirü’r-rivâye budur. Hasan, Ebû Hanîfe’den ancak kadı’nın ayırmasıyla ayrıldığını rivayet eder; mezhebinin meşhuru budur.
+t: ¶İkisinin delili şudur: Şeriat, zararı gidermek için yıl dolunca kadını muhayyer kılmıştır; kocanın onu muhayyer bırakması gibi kadı’nın ayırmasına muhtaç değildir. Ebû Hanîfe’nin delili şudur: Nikâh bağlayıcı akittir, kocanın ondaki mülkü korunmuştur; zararı gidermek için ancak onun kaldırmasıyla kalkar.
+t: ¶Ancak ona iyilikle tutmak veya güzelce bırakmak gerekir. İktidarsızlıkla ilkinden âcizdir, kadı onda yerine geçemez; güzelce bırakması gerekir, kaçınırsa kadı yerine geçer. Kadı zulmü gidermek için konmuştur; onun ayırması olmadan ayrılmaz. Ayırınca koca kendisi boşamış gibi olur, bâin bir talâktır; maksat, kendine sahip olmasıyla zulmün gitmesidir. Kadının istemesi şarttır, ayrılık onun hakkıdır.
+t: ¶Yıldan maksat kamerî yıldır; mutlak söylenince o anlaşılır. İbn Semâa, Muhammed’den güneş yılı olduğunu rivayet eder; günlerle sayılır, kamerîden on bir gün fazladır. Hayız günleri ve Ramazan ayı yıldan sayılır, yıl bunlardan uzak olmaz. Kocanın ve kadının hastalığı yarım aysa sayılır, daha çoksa yerine gün eklenir.
+t: ¶Ebû Yûsuf’tan şu nakledilir: Kadın hacca gider, kaçar veya gâib olursa o süre yıldan sayılmaz. Koca hacca gider, kaçar veya gâib olursa yıldan sayılır. Süre verme ancak kadının kadıya dava etmesinden sonra olur. Kadın kocasını seçerse artık muhayyerliği olmaz; hakkının düşmesine razı olmuştur.
+k: Yıl mezhebe göre **kamerîdir**; güneş yılıyla fetva verildiği de söylenir.[^1]
+kd: Fetva metni hastalık günlerini **hiç saymaz**, kısa da olsa yıla eklenir. İbn Kutluboğa ise bir aydan azının sayılmasını daha sahih bulur.[^2][^3]
+dk: Süre verme Ömer ve İbn Mes‘ûd’dan rivayet edilmiştir. Ali’den gelen iki yolda **zayıf** râviler vardır.[^4][^5]
+ky: رد 3/497 | yılın türü
+ky: رد 3/498 | hastalık günleri
+ky: تص 332 | kısa hastalık
+ky: عر 3/36 | Ömer’den rivayet
+ky: عر 3/37 | İbn Mes‘ûd’dan rivayet
+bs: Muhayyerliğin düşmesi ve anlaşmazlık
+p: وَلَوْ خَيَّرَهَا الْقَاضِي، فَقَامَتْ مِنْ مَجْلِسِهَا قَبْلَ أَنْ تَخْتَارَ - فَلَا خِيَارَ لَهَا كَالْمُخَيَّرَةِ مِنْ زَوْجِهَا. فَإِنْ طَلَبَ الْعِنِّينُ أَنْ يُؤَجِّلَهُ الْقَاضِي سَنَةً أُخْرَى لَمْ يُؤَجِّلْهُ إِلَّا بِرِضَاهَا؛ فَإِنْ رَضِيَتْ جَازَ، وَلَهَا أَنْ تَرْجِعَ وَتَخْتَارَ قَبْلَ مُضِيِّ السَّنَةِ الْأُخْرَى. فَإِذَا فَرَّقَ الْقَاضِي بَيْنَهُمَا، ثُمَّ تَزَوَّجَهَا - فَلَا خِيَارَ لَهَا؛ لِأَنَّهَا رَضِيَتْ بِالْعُنَّةِ.
+p: وَلَوِ اخْتَلَفَا فِي الْوُصُولِ إِلَيْهَا؛ فَإِنْ كَانَتْ ثَيِّبًا فَالْقَوْلُ قَوْلُهُ مَعَ يَمِينِهِ؛ لِأَنَّهُ مُنْكِرٌ حَقَّ التَّفْرِيقِ، وَلِأَنَّ الْأَصْلَ السَّلَامَةُ، وَالْعَيْبُ عَارِضٌ. فَإِنْ حَلَفَ بَطَلَ حَقُّهَا، وَإِنْ نَكَلَ أُجِّلَ سَنَةً كَسَائِرِ الْحُقُوقِ. وَإِنْ كَانَتْ بِكْرًا نَظَرَهَا النِّسَاءُ؛ فَإِنْ قُلْنَ: هِيَ بِكْرٌ - أُجِّلَ سَنَةً، وَإِنْ قُلْنَ: هِيَ ثَيِّبٌ - حَلَفَ عَلَى الْوَجْهِ الَّذِي بَيَّنَّا.
+p: وَالْمَجْبُوبُ، وَهُوَ الَّذِي قُطِعَ ذَكَرُهُ أَصْلًا - فَإِنَّهُ يُفَرَّقُ بَيْنَهُمَا لِلْحَالِ؛ لِأَنَّهُ لَا فَائِدَةَ فِي التَّأْجِيلِ. وَالْخَصِيُّ كَالْعِنِّينِ؛ لِأَنَّ لَهُ آلَةً تَنْتَصِبُ وَيُجَامِعُ بِهَا، غَيْرَ أَنَّهُ لَا يُحْبِلُ، وَهُوَ الَّذِي سُلَّتْ أُنْثَيَاهُ. وَإِذَا أُجِّلَ سَنَةً، وَادَّعَى الْوُصُولَ إِلَيْهَا، وَأَنْكَرَتْ - فَالْحُكْمُ كَمَا إِذَا اخْتَلَفَا قَبْلَ التَّأْجِيلِ.
+p: وَإِذَا كَانَ زَوْجُ الْأَمَةِ عِنِّينًا فَالْخِيَارُ لِلْمَوْلَى كَالْعَزْلِ عِنْدَ أَبِي حَنِيفَةَ، وَإِذَا كَانَتِ الْمَرْأَةُ رَتْقَاءَ فَلَا وِلَايَةَ لَهَا فِي الطَّلَبِ؛ إِذْ لَا حَقَّ لَهَا فِي الْوَطْءِ، وَلَوْ وَطِئَهَا الزَّوْجُ مَرَّةً وَاحِدَةً، ثُمَّ عُنَّ، أَوْ جُبَّ - فَلَا طَلَبَ لَهَا، وَلَا خِيَارَ.
+t: Kadı onu muhayyer bırakır da seçmeden meclisinden kalkarsa muhayyerliği kalmaz; kocasının muhayyer bıraktığı kadın gibidir. İktidarsız, kadıdan bir yıl daha isterse ancak kadının rızasıyla verir. Razı olursa câizdir; öbür yıl geçmeden dönüp seçebilir. Kadı aralarını ayırır, sonra adam onunla evlenirse muhayyerliği yoktur; iktidarsızlığa razı olmuştur.
+t: ¶Birleşmede ayrılırlar da kadın dul ise söz yeminiyle kocanındır; ayrılma hakkını inkâr eder, asıl olan sağlamlıktır, kusur sonradan gelir. Yemin ederse kadının hakkı düşer; kaçınırsa öbür haklardaki gibi bir yıl süre verilir. Bakire ise kadınlar ona bakar; “Bakiredir” derlerse bir yıl süre verilir, “Duldur” derlerse açıkladığımız gibi yemin ettirilir.
+t: ¶Organı kesik olan, organı tümüyle kesilmiş olandır; araları hemen ayrılır, süre vermekte yarar yoktur. Hadım iktidarsız gibidir; organı kalkar, onunla birleşir, ancak gebe bırakamaz. Hadım, hayaları çıkarılmış olandır. Yıl verilir de ulaştığını iddia eder, kadın inkâr ederse hüküm süre vermeden önceki ayrılıktaki gibidir.
+t: ¶Cariyenin kocası iktidarsızsa Ebû Hanîfe’ye göre azilde olduğu gibi muhayyerlik efendinindir. Kadında tıkanıklık varsa isteme hakkı yoktur; birleşmede hakkı yoktur. Kocası bir kez birleşip sonra iktidarsız kalsa veya organı kesilse kadının ne istemesi ne muhayyerliği vardır.
+k: Muhayyerlik **hemen kullanılmak zorunda** değildir; bir süre dava etmemekle hak düşmez.[^1]
+kd: Durumunu bilerek evlenen kadında tashihler ayrıdır: et-Tashîh **dava hakkını** sahih bulur, fetva metni mezhebin **muhayyerlik vermediğini** yazar.[^2][^3]
+tb: Kocadaki kusur
+| Kusur | Hüküm |
+| Organ kesikliği | Hemen ayrılır |
+| İktidarsızlık, hadımlık | Bir yıl süre |
+| Akıl hastalığı, cüzzam, alaca | Muhayyerlik yok; Muhammed’e göre var |
+ky: رد 3/499 | gecikme
+ky: تص 332 | bilerek evlenme
+ky: رد 3/500 | bilerek evlenme
+oz: Kadındaki kusur kocaya muhayyerlik vermez.
+oz: İktidarsız ve hadım kocaya davadan sonra bir kamerî yıl süre verilir.
+oz: Yıl dolunca kadın isterse kadı ayırır, bu bâin talâktır.
+oz: Bir kez birleşmiş kocanın sonraki iktidarsızlığı muhayyerlik vermez.
+al: Kocam iktidarsız, on yıldır sustum, dava edebilir miyim? | Evet, süre davadan sonra başlar.
+al: Kadı bana, “Seç” dedi, kalkıp gittim. | Muhayyerliğin düştü.
+al: Kocam akıl hastası oldu. | Ebû Hanîfe ile Ebû Yûsuf’a göre muhayyerliğin yoktur, Muhammed’e göre vardır.
+al: Bir çocuğumuz var, kocam sonradan iktidarsız kaldı. | Ayrılma hakkın yoktur.
+s: Süre niçin bir yıldır? | Dört mevsimi içerir | Kısa olsun diye | Mehir için | Kadın istediği için || Hastalık mevsimle geçebilir.
+s: Organ kesikliğinde niçin süre verilmez? | Yararı yoktur | Kadın istemez | Mehir azdır | Şahit vardır || Düzelmesi beklenmez.
+s: Kadının kusurunda koca niçin muhayyer değildir? | Zararı talâkla giderebilir | Mehir azdır | Kusur gizlidir | Velisi yoktur || Hak edilen teslimdir.
+s: Ayırma niçin bâin talâktır? | Zulüm ancak onunla kalkar | Mehir çoktur | Kadın küçüktür | İddet yoktur || Kadın kendine sahip olmalıdır.
+
+# 3-069
+## الْقَسْمُ بَيْنَ الزَّوْجَاتِ | Eşler arasında geceleri paylaştırma
+g: Birden çok karısı olan erkek neyi eşit tutmalıdır? Kadın payını başkasına verebilir mi? Yolculukta ne olur?
+bs: Eşitlik
+p: فَصْلٌ (وَعَلَى الرَّجُلِ أَنْ يَعْدِلَ بَيْنَ نِسَائِهِ فِي الْبَيْتُوتَةِ)؛ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: مَنْ «كَانَ لَهُ امْرَأَتَانِ، فَمَالَ إِلَى إِحْدَاهُمَا - جَاءَ يَوْمَ الْقِيَامَةِ، وَأَحَدُ شِقَّيْهِ مَائِلٌ». (وَالْبِكْرُ وَالثَّيِّبُ وَالْجَدِيدَةُ وَالْعَتِيقَةُ وَالْمُسْلِمَةُ وَالْكِتَابِيَّةُ سَوَاءٌ)؛ لِإِطْلَاقِ مَا رَوَيْنَا، وَلِأَنَّ ذَلِكَ مِنْ حُقُوقِ النِّكَاحِ، وَلَا تَفَاوُتَ بَيْنَهُنَّ فِيهَا.
+p: وَلَا يَجِبُ عَلَيْهِ التَّسَاوِي بَيْنَهُنَّ فِي الْوَطْءِ وَالْمَحَبَّةِ؛ أَمَّا الْوَطْءُ فَلِأَنَّهُ يَنْبَنِي عَلَى النَّشَاطِ، وَأَمَّا الْمَحَبَّةُ فَلِأَنَّهَا فِعْلُ الْقَلْبِ. وَقَدْ رُوِيَ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ كَانَ يَعْدِلُ بَيْنَ نِسَائِهِ، وَيَقُولُ: «اللَّهُمَّ هَذَا قَسْمِي فِيمَا أَمْلِكُ فَلَا تُؤَاخِذْنِي فِيمَا لَا أَمْلِكُ»، يَعْنِي زِيَادَةَ الْمَحَبَّةِ لِبَعْضِهِنَّ. ثُمَّ إِنْ شَاءَ جَعَلَ الدَّوْرَ بَيْنَهُنَّ يَوْمًا أَوْ يَوْمَيْنِ أَوْ أَكْثَرَ، وَلَهُ الْخِيَارُ فِي ذَلِكَ؛
+p: لِأَنَّ الْمُسْتَحَقَّ عَلَيْهِ التَّسْوِيَةُ، وَقَدْ وُجِدَتْ. قَالَ: (وَلِلْحُرَّةِ ضِعْفُ الْأَمَةِ)؛ لِمَا عُرِفَ أَنَّ الرِّقَّ مُنْصِفٌ كَمَا فِي الْعِدَّةِ وَغَيْرِهَا. (وَمَنْ وَهَبَتْ نَصِيبَهَا لِصَاحِبَتِهَا جَازَ)؛ لِمَا رُوِيَ «أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ لِسَوْدَةَ بِنْتِ زَمْعَةَ: اعْتَدِّي. فَسَأَلَتْ رَسُولَ اللَّهِ ﷺ أَنْ يُرَاجِعَهَا، وَتَجْعَلَ يَوْمَهَا لِعَائِشَةَ، وَأَنْ تُحْشَرَ مَعَ نِسَائِهِ يَوْمَ الْقِيَامَةِ، فَفَعَلَ». وَلِأَنَّهُ حَقُّهَا، وَقَدْ أَبْطَلَتْهُ بِرِضَاهَا.
+t: Fasıl. {Erkek, geceleme bakımından karıları arasında eşit davranmalıdır}; Hz. Peygamber, “Kimin iki karısı olur da birine meylederse, kıyamet günü bir yanı eğik gelir” buyurmuştur. {Bakire ile dul, yeni ile eski, Müslüman ile ehl-i kitap eşittir}; rivayet ettiğimiz mutlaktır. Bu nikâhın haklarındandır, bunda aralarında fark yoktur.
+t: ¶Birleşmede ve sevgide eşitlik gerekmez; birleşme isteğe dayanır, sevgi kalbin işidir. Hz. Peygamber’in karıları arasında eşit davrandığı ve “Allahım, elimde olanda paylaştırmam budur; elimde olmayanda beni sorumlu tutma” dediği rivayet edilir; bazılarını daha çok sevmeyi kasteder. Dilerse nöbeti bir gün, iki gün veya daha çok yapar; bunda muhayyerdir.
+t: ¶Ona gereken eşitliktir, o da bulunmuştur. Müellif dedi ki: {Hür kadına cariyenin iki katı vardır}; iddette ve başkasında olduğu gibi köleliğin yarıya indirdiği bilinir. {Payını kumasına hibe ederse câizdir}; Hz. Peygamber’in Sevde bint Zem‘a’ya, “İddet bekle” dediği, onun da kendisine dönmesini, gününü Âişe’ye vermesini ve kıyamet günü eşleriyle haşrolmayı istediği, onun da yaptığı rivayet edilir. Bu onun hakkıdır, rızasıyla kaldırmıştır.
+k: Eşitlik giyecekte, yiyecekte ve **arkadaşlıkta** da aranır.[^1]
+k: Vâcip olan eşitlik **gecededir**: birine akşamdan sonra, öbürüne yatsıdan sonra giderse eşit davranmamış olur.[^2]
+dk: Sevde haberinin talâk geçen şeklini tahrîcciler **garip** bulmuştur. Hadisin aslı Buhârî ve Müslim’de **talâk anılmadan** vardır.[^3][^4]
+hd: nasai | جَاءَ يَوْمَ الْقِيَامَةِ أَحَدُ شِقَّيْهِ مَائِلٌ | Eşitliğin vâcip olduğunun delilidir.
+hd: abudawud | اللَّهُمَّ هَذَا قَسْمِي فِيمَا أَمْلِكُ فَلاَ تَلُمْنِي فِيمَا تَمْلِكُ وَلاَ أَمْلِكُ | Elde olmayan, kalbin sevgisidir.
+ky: رد 3/202 | öbür eşitlikler
+ky: رد 3/207 | gecenin ölçüsü
+ky: عر 3/38 | haberin garipliği
+ky: عر 3/39 | haberin aslı
+bs: Payı bırakma, hastalık ve ibadet
+p: (وَلَهَا الرُّجُوعُ فِي ذَلِكَ)؛ لِأَنَّهَا وَهَبَتْ حَقًّا لَمْ يَجِبْ بَعْدُ. وَإِنْ أَقَامَ عِنْدَ الْوَاحِدَةِ أَيَّامًا بِإِذْنِ الْأُخْرَى جَازَ مِنْ غَيْرِ مُسَاوَاةٍ؛ لِأَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لَمَّا مَرِضَ اسْتَأْذَنَ نِسَاءَهُ أَنْ يَكُونَ فِي بَيْتِ عَائِشَةَ، فَأَذِنَّ لَهُ. فَكَانَ فِي بَيْتِهَا حَتَّى قُبِضَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ.
+p: وَفِيهِ دَلِيلٌ عَلَى أَنَّ الْقَسْمَ يَجِبُ عَلَى الرَّجُلِ وَإِنْ كَانَ مَرِيضًا، وَيُؤْمَرُ الصَّائِمُ بِالنَّهَارِ وَالْقَائِمُ بِاللَّيْلِ أَنْ يَبِيتَ مَعَهَا إِذَا طَلَبَتْ. وَعَنْ أَبِي حَنِيفَةَ يَجْعَلُ لَهَا يَوْمًا مِنْ أَرْبَعَةِ أَيَّامٍ، وَلَيْسَ هَذَا بِوَاجِبٍ؛ لِأَنَّهُ يُؤَدِّي إِلَى فَوَاتِ النَّوَافِلِ أَصْلًا عَلَى مَنْ لَهُ أَرْبَعٌ مِنَ النِّسَاءِ.
+p: وَلَكِنْ يُؤْمَرُ بِإِيفَاءِ حَقِّهَا مِنْ نَفْسِهِ أَحْيَانًا، وَيَصُومُ وَيُصَلِّي مَا أَمْكَنَهُ. وَلَوْ أَعْطَتْ زَوْجَهَا مَالًا، أَوْ حَطَّتْهُ؛ لِيَزِيدَ فِي قَسْمِهَا - لَمْ يَجُزْ، وَتَرْجِعُ بِمَا أَعْطَتْهُ. وَكَذَا لَوْ زَادَهَا الزَّوْجُ فِي مَهْرِهَا؛ لِتَجْعَلَ يَوْمَهَا لِغَيْرِهَا، وَالْوَجْهُ فِيهِ مَا بَيَّنَّا.
+t: {Bundan dönebilir}; henüz gerekmemiş bir hakkı hibe etmiştir. Öbürünün izniyle birinin yanında günlerce kalsa, eşitlemeden câizdir; Hz. Peygamber hastalanınca Âişe’nin evinde kalmak için karılarından izin istemiş, izin vermişler, vefatına kadar onun evinde kalmıştır.
+t: ¶Bunda hasta da olsa erkeğe paylaştırmanın vâcip olduğuna delil vardır. Gündüz oruç tutan, gece namaz kılan erkeğe, kadın isterse onun yanında gecelemesi emredilir. Ebû Hanîfe’den kadına dört günde bir gün ayırdığı nakledilir. Bu vâcip değildir; dört karısı olanda nafilelerin tümüyle kaçmasına götürür.
+t: ¶Ancak ona arada bir kendisinden hakkını vermesi emredilir, gücü yettiğince oruç tutar ve namaz kılar. Kadın payını artırması için kocasına mal verse veya mehrinden indirse câiz olmaz, verdiğini geri alır. Koca, gününü başkasına vermesi için mehrini artırsa yine böyledir; sebebi açıkladığımızdır.
+k: Erkek birinin yanında **bir ay** kalıp öbürü dava ederse, bundan sonrası için eşitlik emredilir, geçen günah olsa da karşılıksız kalır. Yasaklandıktan sonra dönerse ta‘zir edilir.[^1]
+k: Hayızlı, hasta ve birleşilemeyen kadın da **paylaştırmada** eşittir.[^2]
+hd: bukhari | اسْتَأْذَنَ أَزْوَاجَهُ فِي أَنْ يُمَرَّضَ فِي بَيْتِي فَأَذِنَّ لَهُ | Hasta olanın da paylaştırdığının delilidir.
+ky: رد 3/205 | geçen günler
+ky: رد 3/204 | hasta ve hayızlı
+bs: Yolculuk
+p: قَالَ: (وَيُسَافِرُ بِمَنْ شَاءَ، وَالْقُرْعَةُ أَوْلَى)؛ لِأَنَّهُ لَا حَقَّ لَهُنَّ حَالَ السَّفَرِ حَتَّى كَانَ لَهُ أَنْ لَا يُسَافِرَ بِوَاحِدَةٍ مِنْهُنَّ أَصْلًا، وَيُقْرِعُ بَيْنَهُنَّ تَطْيِيبًا لِقُلُوبِهِنَّ. وَقَدْ وَرَدَ ذَلِكَ عَنْهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ. وَمَنْ سَافَرَ بِهَا لَيْسَ عَلَيْهِ قَضَاءُ حَقِّ الْبَاقِيَاتِ؛ لِأَنَّهُ كَانَ مُتَبَرِّعًا لَا مُوفِيًا حَقًّا. وَإِنْ ظَلَمَ بَعْضَهُنَّ يُوعَظُ، فَإِنْ لَمْ يَنْتَهِ يُوجَعُ عُقُوبَةً زَجْرًا لَهُ عَنِ الظُّلْمِ.
+t: Müellif dedi ki: {Dilediğiyle yolculuğa çıkar, kura çekmek daha iyidir}; yolculukta onların hakkı yoktur, hiçbirini götürmeyebilir. Gönüllerini hoş tutmak için kura çeker; bu Hz. Peygamber’den gelmiştir. Götürdüğü kadın için ötekilere hakkını kaza etmesi gerekmez; hak ödeyen değil bağışlayandır. Birine zulmederse öğüt verilir, vazgeçmezse zulümden caydırmak için cezayla incitilir.
+k: Şâfiî’ye göre kura **kadınların hakkıdır**; bize göre gönül almak içindir, müstehaptır.[^1]
+k: Yasaktan sonra dönene ta‘zir **hapissizdir**; hapis de öbürünün hakkını kaçırır.[^2]
+hd: bukhari | إِذَا أَرَادَ أَنْ يَخْرُجَ سَفَرًا أَقْرَعَ بَيْنَ أَزْوَاجِهِ | Kuranın dayanağıdır.
+ky: هن 1/216 | kurada ayrılık
+ky: رد 3/205 | ta‘zir
+oz: Erkek geceleri karıları arasında eşit paylaştırır; birleşme ve sevgide eşitlik gerekmez.
+oz: Hür kadının payı cariyenin iki katıdır.
+oz: Kadın payını kumasına verebilir, sonra dönebilir.
+oz: Payı artırmak için verilen mal geri alınır.
+oz: Yolculukta kura daha iyidir, geçen günler kaza edilmez.
+al: Kumama günümü bıraktım, pişman oldum. | Dönebilirsin.
+al: Kocama, günlerimi artırsın diye para verdim. | Câiz değildir, geri alırsın.
+al: Kocam hasta, yalnız öbür karısında kalıyor. | Hasta da paylaştırır; izninle orada kalabilir.
+al: Yolculuğa öbürünü götürdü, o günleri isterim. | Kaza gerekmez.
+s: Eşitlik nerede vâciptir? | Gecelemede | Sevgide | Birleşmede | Yolculukta || Sevgi kalbin işidir.
+s: Payını veren kadın niçin dönebilir? | Hak henüz gerekmemiştir | Kadın küçüktür | Şahit yoktur | Mal verilmiştir || İleriki günler ayrıca doğar.
+s: Yolculukta kura niçin vâcip değildir? | O sırada hakları yoktur | Kısa sürer | Pahalıdır | Koca hastadır || Hiçbirini götürmeyebilir.
+s: Yeni evlenilen bakireye fazla gün var mıdır? | Yoktur | Yedi gündür | Üç gündür | Bir aydır || Hadis mutlaktır.
+
+# 3-070
+## الرَّضَاعُ وَمُدَّتُهُ | Süt emme, miktarı ve süresi
+g: Ne kadar emmek evliliği haram kılar? Süresi nedir? Süt anne ve kocasının kimleri haram olur?
+bs: Miktar ve süre
+p: (كِتَابُ الرَّضَاعِ) وَهُوَ وَاجِبٌ إِحْيَاءً لِلْوَلَدِ؛ لِقَوْلِهِ تَعَالَى: ﴿وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلادَهُنَّ﴾ أَيْ لِيُرْضِعْنَ. (وَحُكْمُ الرَّضَاعِ يَثْبُتُ بِقَلِيلِهِ ‹ف› وَكَثِيرِهِ)؛ لِقَوْلِهِ سُبْحَانَهُ: ﴿وَأُمَّهَاتُكُمُ اللاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُمْ مِنَ الرَّضَاعَةِ﴾ مُطْلَقًا، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ» مِنْ غَيْرِ فَصْلٍ.
+p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الرَّضَاعُ مَا يُنْبِتُ اللَّحْمَ وَيَنْشُزُ الْعَظْمَ»، وَإِنَّهُ يَحْصُلُ بِالْقَلِيلِ؛ لِأَنَّ اللَّبَنَ مَتَى وَصَلَ إِلَى جَوْفِ الصَّبِيِّ أَنْبَتَ اللَّحْمَ وَأَنْشَزَ الْعَظْمَ. قَالَ: (إِذَا وُجِدَ فِي مُدَّتِهِ، وَهِيَ ثَلَاثُونَ ‹سم› شَهْرًا). وَقَالَا: سَنَتَانِ؛ لِقَوْلِهِ تَعَالَى: ﴿وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ لِمَنْ أَرَادَ أَنْ يُتِمَّ الرَّضَاعَةَ﴾، وَقَالَ تَعَالَى: ﴿وَحَمْلُهُ وَفِصَالُهُ ثَلاثُونَ شَهْرًا﴾، وَأَدْنَى مُدَّةِ الْحَمْلِ سِتَّةُ أَشْهُرٍ، فَبَقِيَ لِلْفِصَالِ سَنَتَانِ.
+p: وَلِأَبِي حَنِيفَةَ الْآيَةُ الثَّانِيَةُ، وَالتَّمَسُّكُ بِهَا أَنَّ اللَّهَ تَعَالَى ذَكَرَ الْحَمْلَ وَالْفِصَالَ، وَضَرَبَ لَهُمَا مُدَّةَ ثَلَاثِينَ شَهْرًا، فَتَكُونُ مُدَّةً لِكُلِّ وَاحِدٍ مِنْهُمَا، كَمَا إِذَا بَاعَهُ عَبْدًا وَأَمَةً إِلَى شَهْرٍ، فَإِنَّ الشَّهْرَ يَكُونُ أَجَلًا لِكُلِّ وَاحِدٍ مِنْهُمَا.
+p: وَكَذَا لَوْ بَاعَهُ شَيْئًا، وَأَجَرَهُ شَيْئًا آخَرَ صَفْقَةً وَاحِدَةً إِلَى مُدَّةٍ مَعْلُومَةٍ - كَانَتِ الْمُدَّةُ أَجَلًا لِكُلِّ وَاحِدٍ مِنْهُمَا، فَعُلِمَ أَنَّ الْآيَةَ تَقْتَضِي أَنْ يَكُونَ الثَّلَاثُونَ شَهْرًا أَجَلًا لِكُلِّ وَاحِدٍ مِنَ الْحَمْلِ وَالْفِصَالِ. خَرَجَ الْحَمْلُ عَنْ ذَلِكَ، فَبَقِيَ الْفِصَالُ عَلَى مُقْتَضَاهُ.
+p: وَالْآيَةُ الْأُولَى مَحْمُولَةٌ عَلَى مُدَّةِ الِاسْتِحْقَاقِ حَتَّى لَا يَكُونَ لِلْأُمِّ الْمَبْتُوتَةِ الْمُطَالَبَةُ بِأُجْرَةِ الرَّضَاعِ بَعْدَ الْحَوْلَيْنِ، فَعَمِلْنَا بِالْآيَةِ الْأُولَى فِي نَفْيِ الْأُجْرَةِ بَعْدَ الْحَوْلَيْنِ، وَبِالثَّانِيَةِ فِي الْحُرْمَةِ إِلَى ثَلَاثِينَ شَهْرًا أَخْذًا بِالِاحْتِيَاطِ فِيهِمَا. أَوْ نَقُولُ: الْمُرَادُ الْحَمْلُ عَلَى الْأَكُفِّ فِي الْحِجْرِ حَالَةَ الْإِرْضَاعِ؛ لِأَنَّ مُدَّةَ الْحَمْلِ غَيْرُ مُقَدَّرَةٍ بِثَلَاثِينَ شَهْرًا بِالْإِجْمَاعِ.
+p: فَإِذَا انْقَضَتْ مُدَّتُهُ لَا اعْتِبَارَ بِالرَّضَاعِ بَعْدَهُ؛ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا رَضَاعَ بَعْدَ الْفِصَالِ». وَالْمُرَادُ حُكْمُهُ. وَهَلْ يُبَاحُ الْإِرْضَاعُ بَعْدَ الْمُدَّةِ؟ فِيهِ خِلَافٌ. وَالْمُحَرَّمُ مِنَ الْإِرْضَاعِ مَا وَقَعَ فِي الْمُدَّةِ، سَوَاءٌ فُطِمَ أَوْ لَمْ يُفْطَمْ. وَقَالَ الْخَصَّافُ، وَهُوَ رِوَايَةٌ عَنْ أَبِي حَنِيفَةَ: إِنِ اسْتَغْنَى بِالْفِطَامِ عَنِ اللَّبَنِ، ثُمَّ رَضَعَ فِي الْمُدَّةِ - لَا تَثْبُتُ الْحُرْمَةُ، وَإِنْ لَمْ يَسْتَغْنِ تَثْبُتُ.
+t: {Radâ‘ kitabı.} Emzirmek, çocuğu yaşatmak için vâciptir; Allah Teâlâ, “Anneler çocuklarını emzirirler” buyurur, emzirsinler demektir. {Emmenin hükmü azıyla ‹ف› da çoğuyla da sabit olur}; Allah Teâlâ, “Sizi emziren analarınız ve süt kız kardeşleriniz” sözünü mutlak buyurur. Hz. Peygamber de, “Soydan haram olan sütten de haram olur” buyurmuş, ayırmamıştır.
+t: ¶Hz. Peygamber, “Süt emme, eti bitiren ve kemiği büyütendir” buyurmuştur. Bu azıyla da hâsıl olur; süt çocuğun karnına ulaşınca et bitirir, kemik büyütür. Müellif dedi ki: {Süresi içinde bulunursa; süresi otuz aydır ‹سم›.} İkisi der ki: İki yıldır. Allah Teâlâ, “Anneler çocuklarını, emmeyi tamamlamak isteyen için tam iki yıl emzirir” ve “Taşınması ve sütten kesilmesi otuz aydır” buyurur. Gebeliğin en azı altı aydır, sütten kesmeye iki yıl kalır.
+t: ¶Ebû Hanîfe’nin delili ikinci âyettir. Şöyle ki: Allah Teâlâ taşımayı ve sütten kesmeyi anmış, ikisine otuz ay süre koymuştur; bu her biri için süre olur. Ona bir köleyle bir cariyeyi bir ay vadeyle satsa, ay her birinin vadesi olduğu gibidir.
+t: ¶Bir şeyi satıp başka bir şeyi tek akitte bilinen süreyle kiraya verse de süre her birinin vadesi olur. Âyetin, otuz ayın taşıma ve sütten kesmenin her biri için süre olmasını gerektirdiği bilinir. Taşıma bundan çıkmıştır, sütten kesme gereği üzere kalır.
+t: ¶İlk âyet hak etme süresine yorulur; bâin talâkla ayrılan ana iki yıldan sonra emzirme ücreti isteyemez. İki yıldan sonra ücretin olmamasında ilk âyetle, otuz aya kadar haramlıkta ikincisiyle amel ettik, ikisinde de ihtiyatı aldık. Veya deriz ki: Maksat, emzirirken kucakta el üstünde taşımaktır; gebelik süresi icmâ ile otuz ayla ölçülmez.
+t: ¶Süresi bitince ondan sonraki emmeye bakılmaz; Hz. Peygamber, “Sütten kesmeden sonra süt emme yoktur” buyurur, maksat hükmüdür. Süreden sonra emzirmek mubah mıdır, ayrılık vardır. Haram kılan emme, sütten kesilsin kesilmesin süre içinde olandır. Hassâf der ki, bu Ebû Hanîfe’den bir rivayettir: Kesilip sütten müstağni olduktan sonra süre içinde emerse haramlık sabit olmaz, müstağni olmamışsa sabit olur.
+k: **Harfler.** ‹ف› azının da haram kılması, Şâfiî’ye göre beş emmeden azı haram kılmaz: **Şâfiî** ayrılır; ‹سم› sürenin otuz ay olması, ikisine göre iki yıldır: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Şâfiî’nin delili, “**Bir emme ve iki emme** haram kılmaz” hadisidir; bize göre âyetle reddedilir veya kaldırılmıştır.[^1]
+k: Sütten kesilip yemeğe geçen çocuğun **süre içinde** emmesi de haram kılar; mezhebin zâhiri budur, fetva onunladır.[^2]
+kd: Sürede **fetva ikisinin görüşündedir**: iki yıl. Otuz ayla fetva verildiği de nakledilir. Emzirme ücretinin iki yılla ölçülmesi icmâ iledir.[^3][^4][^2]
+dk: “Eti bitiren ve kemiği büyüten” hadisinin senedinde **bilinmeyen** iki râvi vardır. “Sütten kesmeden sonra” hadisinin öbür yollarında zayıflık vardır; sahâbeden iki yılın sözü olarak nakledilmiştir.[^5][^6]
+or: 4:23 | وأخواتكم من الرضاعة | Miktar anılmadan mutlak söylenmiştir.
+hd: bukhari | إِنَّ الرَّضَاعَةَ تُحَرِّمُ مَا يَحْرُمُ مِنَ الْوِلاَدَةِ | Süt haramlığının soy haramlığı gibi olduğunun delilidir.
+ky: هن 1/217 | Şâfiî’nin görüşü
+ky: رد 3/211 | ücret ve kesildikten sonra emme
+ky: رد 3/209 | fetvaya esas süre
+ky: تص 335 | tercih edilen süre
+ky: عر 3/40 | râvilerin hâli
+ky: عر 3/41 | sütten kesmeden sonra
+bs: Haram olanlar
+p: قَالَ: (وَيَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ)؛ لِمَا رَوَيْنَا (إِلَّا أُخْتَ ابْنِهِ، وَأُمَّ أُخْتِهِ) فَإِنَّهَا تَحْرُمُ مِنَ النَّسَبِ دُونَ الرَّضَاعِ؛ لِأَنَّ فِي النَّسَبِ لَمَّا وَطِئَ أُمَّ ابْنِهِ فَقَدْ حَرُمَتْ عَلَيْهِ بَنَاتُهَا. وَأُمُّ أُخْتِهِ مَوْطُوءَةُ أَبِيهِ، وَلَمْ يُوجَدْ ذَلِكَ فِي الرَّضَاعِ.
+p: قَالَ: (وَإِذَا أَرْضَعَتِ الْمَرْأَةُ صَبِيَّةً حَرُمَتْ عَلَى زَوْجِهَا وَآبَائِهِ وَأَبْنَائِهِ)، فَتَكُونُ الْمُرْضِعَةُ أُمَّ الرَّضِيعِ وَأَوْلَادُهَا إِخْوَتَهُ وَأَخَوَاتُهُ مَنْ تَقَدَّمَ وَمَنْ تَأَخَّرَ، فَلَا يَجُوزُ أَنْ يَتَزَوَّجَ شَيْئًا مِنْ وَلَدِهَا وَوَلَدِ وَلَدِهَا وَإِنْ سَفُلُوا، وَآبَاؤُهَا أَجْدَادُهُ وَأُمَّهَاتُهَا جَدَّاتُهُ مِنْ قِبَلِ الْأُمِّ. وَإِخْوَتُهَا وَأَخَوَاتُهَا أَخْوَالُهُ وَخَالَاتُهُ.
+p: وَيَكُونُ زَوْجُهَا الَّذِي نَزَلَ مِنْهُ اللَّبَنُ أَبَ الْمُرْضِعَةِ، وَأَوْلَادُهُ إِخْوَتَهَا، وَآبَاؤُهُ وَأُمَّهَاتُهُ أَجْدَادَهَا وَجَدَّاتِهَا مِنْ قِبَلِ الْأَبِ، وَإِخْوَتُهُ وَأَخَوَاتُهُ أَعْمَامَهَا وَعَمَّاتِهَا، لَا تَحِلُّ مُنَاكَحَةُ أَحَدٍ مِنْهُنَّ كَمَا فِي النَّسَبِ، «قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَائِشَةَ: لِيَلِجْ عَلَيْكِ أَفْلَحُ؛ فَإِنَّهُ عَمُّكِ مِنَ الرَّضَاعَةِ».
+p: وَلَوْ وَلَدَتْ مِنْ رَجُلٍ، وَأَرْضَعَتْ، ثُمَّ يَبِسَ اللَّبَنُ، ثُمَّ دَرَّ، فَأَرْضَعَتْ بِهِ صَبِيًّا - يَجُوزُ لِذَلِكَ الصَّبِيِّ أَنْ يَتَزَوَّجَ بِنْتَ الزَّوْجِ مِنْ غَيْرِهَا. وَكَذَا لَوْ لَمْ تَلِدْ مِنْهُ قَطُّ، فَنَزَلَ لَهَا لَبَنٌ. وَكَذَا لَبَنُ الْبِكْرِ إِذَا لَمْ تَتَزَوَّجْ إِذَا أَرْضَعَتْ بِهِ صَبِيًّا حَرُمَ عَلَيْهَا لَا غَيْرُ.
+t: Müellif dedi ki: {Sütten, soydan haram olan haram olur}; rivayet ettiğimiz sebeple. {Oğlunun kız kardeşi ve kız kardeşinin anası başkadır}; bunlar soydan haramdır, sütten değildir. Soyda oğlunun anasıyla birleşince kızları ona haram olur; kız kardeşinin anası da babasının birleştiği kadındır. Sütte bunlar bulunmaz.
+t: ¶Müellif dedi ki: {Kadın bir kız çocuğunu emzirirse çocuk onun kocasına, kocanın babalarına ve oğullarına haram olur.} Emziren, emenin anasıdır; önceki ve sonraki çocukları onun kardeşleridir. Onun çocuklarından ve aşağıya doğru torunlarından biriyle evlenmesi câiz olmaz. Babaları emenin dedeleri, anneleri ana tarafından nineleri, erkek ve kız kardeşleri dayıları ve teyzeleridir.
+t: ¶Sütün kendisinden indiği kocası emenin babası, çocukları kardeşleri, babaları ve anneleri baba tarafından dedeleri ve nineleri, erkek ve kız kardeşleri amcaları ve halalarıdır. Soyda olduğu gibi hiçbiriyle evlenmek helâl olmaz. Hz. Peygamber Âişe’ye, “Eflah yanına girsin; o senin süt amcandır” buyurmuştur.
+t: ¶Kadın bir adamdan doğurup emzirse, sonra süt kesilse, sonra yeniden gelip bir erkek çocuğu emzirse, o çocuk kocanın başka kadından kızıyla evlenebilir. Ondan hiç doğurmadan sütü gelirse de böyledir. Evlenmemiş bakirenin sütü de böyledir; bir çocuğu emzirirse yalnız kendisi ona haram olur.
+k: Sütün babaya nispeti, sütün **inmesine sebep** olmasındandır; Şâfiî’nin bir görüşünde baba tarafı haram olmaz.[^1]
+k: Süt kardeşin soydan olan kız kardeşiyle, **soy kardeşin süt kız kardeşiyle** evlenmek helâldir.[^2]
+mh: Eflah hadisinde sütü veren kadın, Eflah’ın kardeşinin karısıdır; amcalık sütün babası üzerinden doğar.
+hd: tirmidhi | فَإِنَّهُ عَمُّكِ فَلْيَلِجْ عَلَيْكِ | Süt babanın kardeşinin amca sayılmasının delilidir.
+ky: هن 1/218 | sütün babası
+ky: رد 3/217 | kardeşin kız kardeşi
+bs: Aynı memeden emenler
+p: وَلَوْ أَرْضَعَتْ صَبِيَّةً لَا تَحْرُمُ عَلَى وَلَدِ زَوْجِهَا مِنْ غَيْرِهَا، وَلَا يَحِلُّ لِلرَّضِيعِ أَنْ يَتَزَوَّجَ امْرَأَةً وَطِئَهَا زَوْجُ الْمُرْضِعَةِ؛ لِأَنَّهَا مَنْكُوحَةُ الْأَبِ، وَلَا لِلزَّوْجِ أَنْ يَتَزَوَّجَ امْرَأَةً وَطِئَهَا الرَّضِيعُ؛ لِأَنَّهَا مَوْطُوءَةُ الِابْنِ كَمَا فِي النَّسَبِ. قَالَ: (وَإِذَا رَضَعَ صَبِيَّانِ مِنْ ثَدْيِ امْرَأَةٍ فَهُمَا أَخَوَانِ)؛ لِأَنَّ أُمَّهُمَا وَاحِدَةٌ.
+p: فَلَوْ كَانَا بِنْتَيْنِ لَا يَجُوزُ لِأَحَدٍ الْجَمْعُ بَيْنَهُمَا. وَكَذَا لَوْ كَانَ لِرَجُلٍ زَوْجَتَانِ، وَلَدَتَا مِنْهُ، ثُمَّ أَرْضَعَتْ كُلُّ وَاحِدَةٍ صَغِيرَةً - صَارَ الرَّضِيعَانِ أَخَوَيْنِ مِنْ أَبٍ. (وَإِنِ اجْتَمَعَا عَلَى لَبَنِ شَاةٍ فَلَا رَضَاعَ بَيْنَهُمَا)؛ لِأَنَّهُ لَمْ تَثْبُتِ الْحُرْمَةُ بَيْنَهُ وَبَيْنَ الْأُمِّ لِتَنْتَقِلَ إِلَى الْأَخِ؛ إِذْ هِيَ الْأَصْلُ؛ لِأَنَّ الْحُرْمَةَ تَثْبُتُ فِي الْأُمِّ، ثُمَّ تَتَعَدَّى.
+p: رَجُلٌ طَلَّقَ امْرَأَتَهُ، وَلَهَا لَبَنٌ. فَتَزَوَّجَتْ آخَرَ، وَحَبِلَتْ، وَنَزَلَ لَهَا لَبَنٌ - فَهُوَ لِلْأَوَّلِ مَا لَمْ تَلِدْ. وَقَالَ أَبُو يُوسُفَ: هُوَ مِنْهُمَا إِلَّا أَنْ يُعْرَفَ أَنَّهُ مِنَ الثَّانِي وَإِنَّهُ يُعْرَفُ بِالْغِلَظِ وَالرِّقَّةِ. وَقَالَ مُحَمَّدٌ: هُوَ مِنْهُمَا مَا لَمْ تَضَعْ، فَإِذَا وَضَعَتْ فَمِنَ الثَّانِي؛ لِأَنَّهُ مِنَ الْأَوَّلِ بِيَقِينٍ.
+p: وَاحْتُمِلَ كَوْنُهُ مِنَ الثَّانِي فَيُجْعَلُ مِنْهُمَا احْتِيَاطًا لِلْمُحَرَّمَاتِ. وَكَذَلِكَ يَقُولُ أَبُو يُوسُفَ، إِلَّا إِذَا عَرَفْنَا أَنَّهُ مِنَ الثَّانِي، فَيُجْعَلُ مِنْهُ. وَأَبُو حَنِيفَةَ يَقُولُ: هُوَ مِنَ الْأَوَّلِ بِيَقِينٍ، وَوَقَعَ الشَّكُّ فِي كَوْنِهِ مِنَ الثَّانِي، وَالشَّكُّ لَا يُعَارِضُ الْيَقِينَ. فَإِذَا وَلَدَتْ تَيَقَّنَّا أَنَّهُ مِنَ الثَّانِي، وَلَا اعْتِبَارَ بِالْغِلَظِ وَالرِّقَّةِ؛ لِأَنَّ ذَلِكَ يَتَغَيَّرُ بِتَغَيُّرِ الْأَحْوَالِ وَالْأَغْذِيَةِ.
+t: Bir kız çocuğunu emzirse, çocuk o kadının kocasının başka kadından oğluna haram olmaz. Emen erkeğe, emzirenin kocasının birleştiği kadınla evlenmek helâl olmaz, babasının nikâhlısıdır. Kocaya da emenin birleştiği kadınla evlenmek helâl olmaz; soyda olduğu gibi oğlunun birleştiği kadındır. Müellif dedi ki: {İki çocuk bir kadının memesinden emerse kardeştir}; anaları birdir.
+t: ¶İkisi de kız ise hiç kimsenin ikisini nikâhta toplaması câiz olmaz. Bir adamın kendisinden doğuran iki karısının her biri küçük bir çocuğu emzirse, emenler baba bir kardeş olur. {Bir koyunun sütünde birleşirlerse aralarında süt kardeşliği yoktur}; emen ile ana arasında haramlık sabit olmamıştır ki kardeşe geçsin. Asıl odur; haramlık anada sabit olur, sonra geçer.
+t: ¶Bir adam sütü olan karısını boşasa, kadın başkasıyla evlenip gebe kalsa ve sütü inse, doğurmadıkça süt ilk kocanındır. Ebû Yûsuf der ki: İkisindendir; ikincisinden olduğu bilinirse başka, bu koyuluk ve incelikle bilinir. Muhammed der ki: Doğurmadıkça ikisindendir, doğurunca ikincisindendir; ilkinden olduğu kesindir,
+t: ¶ikincisinden olması da mümkündür, haramlıkta ihtiyaten ikisinden sayılır. Ebû Yûsuf da böyle der; ancak ikincisinden olduğunu bilirsek ondan sayılır. Ebû Hanîfe der ki: İlkinden olduğu kesindir, ikincisinden olmasında şüphe vardır; şüphe kesine karşı duramaz. Doğurunca ikincisinden olduğu kesinleşir. Koyuluğa ve inceliğe bakılmaz; bu, hâllerin ve gıdaların değişmesiyle değişir.
+k: Haram kılan, sütün **ağızdan veya burundan** karna ulaştığının bilinmesidir.[^1]
+kd: Müellifin “kocasının başka kadından oğluna haram olmaz” sözü, 842’deki gibi **sütün o kocadan olmadığı** hâle yorulmalıdır. Süt kocadan ise emen kız onun bütün oğullarına haramdır; bu hüküm Hidâye’de ve 840’ta açıktır.[^2]
+tb: Süt yoluyla kimler haramdır?
+| Kişi | Emen için |
+| Emziren | Ana |
+| Sütün indiği koca | Baba |
+| Kadının ve kocanın çocukları | Kardeş |
+| Kocanın kardeşi | Amca, hala |
+| Kadının kardeşi | Dayı, teyze |
+ky: رد 3/212 | ulaştığının bilinmesi
+ky: هن 1/218 | kocanın oğulları
+oz: Sütün azı da çoğu da haram kılar; Şâfiî beş emme arar.
+oz: Süre Ebû Hanîfe’ye göre otuz ay, ikisine göre iki yıldır; fetva ikisinin görüşündedir.
+oz: Süt, emziren kadını ana, sütün sahibi kocayı baba yapar.
+oz: Oğlun süt kız kardeşi ve kız kardeşin süt anası haram değildir.
+oz: Aynı kadından emenler kardeştir; hayvan sütü kardeşlik doğurmaz.
+al: Teyzem beni bir kez emzirmiş, kızıyla evlenebilir miyim? | Hayır, süt kardeşinizdir.
+al: Çocuk dört yaşında süt emdi. | Süre geçmiştir, haramlık olmaz.
+al: Süt annemin kocasının kardeşi mahremim midir? | Evet, süt amcandır.
+al: Kardeşim başka kadından emmiş, o kadının kızıyla evlenebilir miyim? | Evet, sen o kadından emmedin.
+s: Azı niçin haram kılar? | Âyet mutlaktır | Süt pahalıdır | Çocuk küçüktür | Şahit vardır || Az süt de et bitirir.
+s: Ebû Hanîfe otuz ayı nereden alır? | Taşınma ve sütten kesilme âyetinden | İki yıl âyetinden | Kıyastan | Örften || Süreyi her biri için sayar.
+s: Süt baba kimdir? | Sütün kendisinden indiği koca | Kadının babası | Veli | Emenin amcası || Süt ondan inmiştir.
+s: Koyun sütü niçin kardeşlik doğurmaz? | Haramlık önce anada sabit olur | Süt azdır | Koyun küçüktür | Süt pişmiştir || Asılda yoksa geçmez.
+
+# 3-071
+## اخْتِلَاطُ اللَّبَنِ وَإِرْضَاعُ الزَّوْجَةِ | Karışan süt ve eşin emzirilmesi
+g: Süt başka şeyle karışırsa, ölüden veya bakireden gelirse ne olur? Büyük eş küçük eşi emzirirse mehir kime düşer?
+bs: Karışan süt
+p: قَالَ: (وَإِذَا اخْتَلَطَ اللَّبَنُ بِخِلَافِ جِنْسِهِ كَالْمَاءِ وَالدُّهْنِ وَالنَّبِيذِ وَالدَّوَاءِ وَلَبَنِ الْبَهَائِمِ فَالْحُكْمُ لِلْغَالِبِ)؛ فَإِنْ غَلَبَ اللَّبَنُ تَثْبُتُ الْحُرْمَةُ، وَإِلَّا فَلَا. (وَكَذَلِكَ إِنِ اخْتَلَطَ بِجِنْسِهِ بِأَنِ اخْتَلَطَ لَبَنُ امْرَأَتَيْنِ ‹م› ‹ز›). وَقَالَ مُحَمَّدٌ وَزُفَرُ: تَثْبُتُ الْحُرْمَةُ بِهِمَا؛ لِأَنَّ الشَّيْءَ لَا يَصِيرُ مُسْتَهْلَكًا بِجِنْسِهِ، بَلْ يَتَقَوَّى بِهِ. وَكُلُّ وَاحِدٍ مِنْهُمَا سَبَبٌ لِإِنْبَاتِ اللَّحْمِ وَإِنْشَازِ الْعَظْمِ.
+p: وَلَنَا: أَنَّ مَنْفَعَةَ الْمَغْلُوبِ لَا تَظْهَرُ فِي مُقَابَلَةِ الْغَالِبِ؛ فَإِنَّ قَلِيلَ الْمَاءِ إِذَا وَقَعَ فِي الْبَحْرِ لَا يَبْقَى لِأَجْزَائِهِ مَنْفَعَةٌ؛ لِكَثْرَةِ التَّفَرُّقِ، وَإِذَا فَاتَتِ الْمَنْفَعَةُ بِسَبَبِ الْغَلَبَةِ بَقِيَ حُكْمُ الرَّضَاعِ لِلْكَثِيرِ. (وَإِنِ اخْتَلَطَ بِالطَّعَامِ فَلَا حُكْمَ لَهُ، وَإِنْ غَلَبَ ‹سم›)، وَقَالَا: إِنْ غَلَبَ تَعَلَّقَ بِهِ التَّحْرِيمُ. وَالْخِلَافُ فِي غَيْرِ الْمَطْبُوخِ.
+p: أَمَّا الْمَطْبُوخُ لَا تَثْبُتُ بِهِ الْحُرْمَةُ بِالْإِجْمَاعِ. لَهُمَا: أَنَّ حُكْمَ الْمَغْلُوبِ لَا يَظْهَرُ فِي مُقَابَلَةِ الْغَالِبِ، فَصَارَ الْحُكْمُ لِلَّبَنِ. وَلَهُ: أَنَّ الطَّعَامَ يَسْلُبُ قُوَّةَ اللَّبَنِ، وَلَا يَكْتَفِي الصَّبِيُّ بِشُرْبِهِ. وَالتَّغَذِّي يَحْصُلُ بِالطَّعَامِ؛ إِذْ هُوَ الْأَصْلُ، فَكَانَ اللَّبَنُ تَبَعًا، بِخِلَافِ الدَّوَاءِ؛ لِأَنَّهُ يُقَوِّي اللَّبَنَ وَيَزِيدُ فِي قُوَّتِهِ.
+t: Müellif dedi ki: {Süt su, yağ, nebîz, ilaç ve hayvan sütü gibi cinsinden olmayanla karışırsa hüküm çok olanındır}; süt çoksa haramlık sabit olur, değilse olmaz. {Cinsiyle, iki kadının sütünün karışması gibi karışırsa da böyledir ‹م› ‹ز›.} Muhammed ve Züfer der ki: İkisiyle de haramlık sabit olur; bir şey cinsinin içinde kaybolmaz, onunla güçlenir. Her biri et bitirmeye, kemik büyütmeye sebeptir.
+t: ¶Bizim delilimiz şudur: Az olanın yararı çok olanın karşısında görünmez. Az su denize düşse çok dağıldığından parçalarında yarar kalmaz. Çokluk sebebiyle yarar kaçınca süt emme hükmü çoğa kalır. {Yemekle karışırsa, çok da olsa ‹سم› hükmü yoktur.} İkisi der ki: Çoksa haramlık ona bağlanır. Ayrılık pişmemiş olandadır.
+t: ¶Pişmişle icmâ ile haramlık sabit olmaz. İkisinin delili şudur: Azın hükmü çoğun karşısında görünmez, hüküm sütün olur. Ebû Hanîfe’nin delili şudur: Yemek sütün gücünü giderir, çocuk onu içmekle yetinmez. Beslenme yemekle olur, asıl odur; süt ona uyar. İlaç böyle değildir, sütü güçlendirir ve gücünü artırır.
+k: **Harfler.** ‹م› iki kadının karışan sütü, Muhammed’e göre ikisiyle de haramlık sabit olur: **Muhammed** ayrılır; ‹ز› aynı mesele, Züfer’e göre de ikisiyle sabit olur: **Züfer** ayrılır; ‹سم› yemekle karışan sütün çok da olsa hükmü olmaması, ikisine göre çoksa haram kılar: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Yemekle karışan sütte **Ebû Hanîfe’nin** delili tercih edilmiştir; lokmadan süt damlasa da hüküm değişmez.[^1][^2]
+k: Süt ile karışan eşitse de **görüş birliğiyle** haram kılar.[^3]
+kd: İki kadının sütünde İbn Kutluboğa, Tahâvî’nin **Muhammed’in** görüşünü tercih ettiğini yazar ve haramlıkta ihtiyatlı olanın bu olduğunu söyler.[^2]
+ky: تص 336 | damlayan süt
+ky: تص 337 | iki kadının sütü
+ky: رد 3/218 | eşit karışım
+bs: Sütün kaynağı ve ulaşma yolu
+p: (وَتَتَعَلَّقُ الْحُرْمَةُ بِلَبَنِ الْمَرْأَةِ بَعْدَ مَوْتِهَا)؛ لِأَنَّهُ سَبَبٌ لِإِنْبَاتِ اللَّحْمِ وَإِنْشَازِ الْعَظْمِ، وَمَعْنَى الْغِذَاءِ لَا يَزُولُ بِالْمَوْتِ، وَصَارَ كَمَا إِذَا حَلَبَ مِنْهَا حَالَ حَيَاتِهَا. (وَكَذَلِكَ تَتَعَلَّقُ بِلَبَنِ الْبِكْرِ)؛ لِمَا بَيَّنَّا. (وَلَا تَتَعَلَّقُ بِلَبَنِ الرَّجُلِ) لَوْ نَزَلَ لَهُ؛ لِأَنَّهُ لَيْسَ بِلَبَنٍ حَقِيقَةً؛ لَأَنَّ اللَّبَنَ لَا يَكُونُ إِلَّا مِمَّنْ يُتَصَوَّرُ مِنْهُ الْوِلَادَةُ، كَذَا قَالُوا.
+p: قَالَ: (وَلَا بِالِاحْتِقَانِ)؛ لِأَنَّهُ لَا يَصِلُ إِلَى الْمَعِدَةِ، فَلَا يَحْصُلُ بِهِ النُّشُوُّ وَالنُّشُوزُ، وَكَذَا إِذَا أَقْطَرَ فِي إِحْلِيلِهِ أَوْ أُذُنِهِ أَوْ جَائِفَةٍ أَوْ آمَّةٍ؛ لِمَا قُلْنَا. وَعَنْ مُحَمَّدٍ أَنَّ الِاحْتِقَانَ تَثْبُتُ بِهِ الْحُرْمَةُ قِيَاسًا عَلَى فَسَادِ الصَّوْمِ. وَالْفَرْقُ أَنَّ الْمُفْسِدَ فِي الصَّوْمِ التَّغَذِّي أَوِ التَّدَاوِي، وَأَنَّهُ حَاصِلٌ بِالِاحْتِقَانِ.
+p: أَمَّا الرَّضَاعُ إِنَّمَا يَثْبُتُ بِمَعْنَى النُّشُوِّ، وَأَنَّهُ مَعْدُومٌ فِي الِاحْتِقَانِ. قَالَ: (وَتَتَعَلَّقُ بِالِاسْتِعَاطِ وَالْإِيجَارِ)؛ لِأَنَّهُ يَصِلُ إِلَى الْمَعِدَةِ، فَيَحْصُلُ بِهِ النُّشُوُّ. امْرَأَةٌ أَدْخَلَتْ حَلَمَةَ ثَدْيِهَا فِي فَمِ رَضِيعٍ، وَلَا يُدْرَى أَدَخَلَ اللَّبَنُ فِي حَلْقِهِ أَمْ لَا - لَا يَحْرُمُ النِّكَاحُ.
+p: وَكَذَا صَبِيَّةٌ أَرْضَعَهَا بَعْضُ أَهْلِ الْقَرْيَةِ، وَلَا يُدْرَى مَنْ هُوَ، فَتَزَوَّجَهَا رَجُلٌ مِنْ أَهْلِ تِلْكَ الْقَرْيَةِ - يَجُوزُ؛ لِأَنَّ إِبَاحَةَ النِّكَاحِ أَصْلٌ، فَلَا يَزُولُ بِالشَّكِّ. وَيَجِبُ عَلَى النِّسَاءِ أَنْ لَا يُرْضِعْنَ كُلَّ صَبِيٍّ مِنْ غَيْرِ ضَرُورَةٍ، فَإِنْ فَعَلْنَ فَلْيَحْفَظْنَهُ أَوْ يَكْتُبْنَهُ احْتِيَاطًا.
+t: {Haramlık kadının ölümünden sonraki sütüne de bağlanır}; o et bitirmeye ve kemik büyütmeye sebeptir, besleyiciliği ölümle kalkmaz, sağken sağılmış gibidir. {Bakirenin sütüne de bağlanır}, açıkladığımız sebeple. Sütü inse de {erkeğin sütüne bağlanmaz}; gerçekte süt değildir, süt ancak doğurması düşünülenden olur, böyle demişlerdir.
+t: ¶Müellif dedi ki: {Lavmana da bağlanmaz}; mideye ulaşmaz, onunla gelişme ve büyüme olmaz. Erkek organına, kulağa, karna işleyen yaraya veya beyin zarına varan yaraya damlatılsa da söylediğimiz sebeple böyledir. Muhammed’den, orucun bozulmasına kıyasla lavmanla haramlığın sabit olduğu nakledilir. Farkı şudur: Orucu bozan beslenme veya tedavidir, bu lavmanla olur.
+t: ¶Süt emme ise gelişme mânâsıyla sabit olur, lavmanda bu yoktur. Müellif dedi ki: {Burna çekmeye ve ağza dökmeye bağlanır}; mideye ulaşır, gelişme onunla olur. Kadın memesinin ucunu emen çocuğun ağzına koysa ve sütün boğazına girip girmediği bilinmese nikâh haram olmaz.
+t: ¶Bir köyden biri bir kızı emzirse, kim olduğu bilinmese ve o köyden bir adam onunla evlense câizdir; nikâhın mubahlığı asıldır, şüpheyle kalkmaz. Kadınların zorunlu olmadıkça her çocuğu emzirmemesi gerekir; emzirirlerse ihtiyaten akıllarında tutsunlar veya yazsınlar.
+k: Şâfiî’ye göre **ölü kadının** sütü haram kılmaz; haramlık kadından geçer, ölümle o elverişlilik kalkar.[^1]
+k: Emzireni bilinmeyen kızda evlenmek, bir **işaret belirmedikçe** ve buna şahitlik edilmedikçe câizdir.[^2]
+k: Süt emme iki erkeğin veya bir erkekle iki kadının **şahitliğiyle** sabit olur; yalnız kadınların şahitliği yetmez.[^3]
+ky: هن 1/219 | ölü kadının sütü
+ky: رد 3/213 | bilinmeyen emziren
+ky: تص 337 | şahitlik
+bs: Eşin eşi emzirmesi
+p: قَالَ: (وَإِذَا أَرْضَعَتِ امْرَأَتُهُ الْكَبِيرَةُ امْرَأَتَهُ الصَّغِيرَةَ حَرُمَتَا عَلَى الزَّوْجِ)؛ لِأَنَّهُمَا صَارَتَا أُمًّا وَبِنْتًا، وَالرَّضَاعُ الطَّارِئُ عَلَى النِّكَاحِ كَالْمُقَارَنِ فِي التَّحْرِيمِ كَحُرْمَةِ الْمُصَاهَرَةِ؛ لِأَنَّهُ لَا بَقَاءَ لِلشَّيْءِ مَعَ الْمُنَافِي. (وَلَا مَهْرَ لِلْكَبِيرَةِ إِنْ كَانَ قَبْلَ الدُّخُولِ)؛ لِأَنَّ الْفُرْقَةَ جَاءَتْ مِنْ قِبَلِهَا، (وَلِلصَّغِيرَةِ نِصْفُ الْمَهْرِ)؛ لِأَنَّ الْفُرْقَةَ لَيْسَتْ مِنْ قِبَلِهَا. وَلَا اعْتِبَارَ بِاخْتِيَارِهَا الْإِرْضَاعَ؛ لِأَنَّهَا مَجْبُولَةٌ عَلَيْهِ طَبْعًا.
+p: (وَيَرْجِعُ بِهِ عَلَى الْكَبِيرَةِ إِنْ كَانَتْ تَعَمَّدَتِ الْفَسَادَ)؛ لِأَنَّهَا مُسَبِّبَةٌ لِلْفُرْقَةِ؛ لِأَنَّ إِلْقَاءَ الثَّدْيِ فِي فَمِهَا سَبَبٌ لِوُصُولِ اللَّبَنِ إِلَى جَوْفِهَا، وَالتَّسْبِيبُ يُشْتَرَطُ فِيهِ التَّعَدِّي كَحَافِرِ الْبِئْرِ. وَإِنْ لَمْ تَتَعَمَّدِ الْفَسَادَ فَلَا شَيْءَ عَلَيْهَا وَإِنْ عَلِمَتْ أَنَّهَا زَوْجَتُهُ؛ لِمَا بَيَّنَّا أَنَّهَا مُسَبِّبَةٌ. وَالتَّعَدِّي يَثْبُتُ إِذَا عَلِمَتْ أَنَّهَا زَوْجَتُهُ، وَقَصَدَتْ وُقُوعَ الْفُرْقَةِ بَيْنَهُمَا.
+p: وَلَوْ لَمْ تَعْلَمْ بِالنِّكَاحِ فَلَا شَيْءَ عَلَيْهَا، وَكَذَلِكَ إِنْ عَلِمَتْ بِالنِّكَاحِ لَكِنْ قَصَدَتْ بِالْإِرْضَاعِ دَفْعَ الْجُوعِ وَالْهَلَاكِ عَنْهَا؛ لِأَنَّهَا مَأْمُورَةٌ بِذَلِكَ. وَكَذَلِكَ لَوْ عَلِمَتْ بِالنِّكَاحِ دُونَ الْفَسَادِ لَا تَكُونُ مُتَعَدِّيَةً. (وَالْقَوْلُ قَوْلُهَا فِي التَّعَمُّدِ مَعَ يَمِينِهَا)؛ لِأَنَّهَا تُنْكِرُ الضَّمَانَ. وَلَوْ أَرْضَعَتْ زَوْجَةُ الْأَبِ امْرَأَةَ ابْنِهِ تَحْرُمُ عَلَيْهِ؛ لِأَنَّهَا صَارَتْ أُخْتَهُ مِنَ الْأَبِ.
+p: تَزَوَّجَ صَغِيرَتَيْنِ، فَأَرْضَعَتْهُمَا مَعًا أَوْ مُتَعَاقِبًا حَرُمَتَا عَلَيْهِ، وَعَلَيْهِ؛ لِكُلِّ وَاحِدَةٍ نِصْفُ الْمَهْرِ؛ لِأَنَّهَا مَجْبُورَةٌ عَلَى الْإِرْضَاعِ بِحُكْمِ الطَّبْعِ، وَيَرْجِعُ عَلَى الْمُرْضِعَةِ إِنْ تَعَمَّدَتِ الْفَسَادَ عَلَى الْوَجْهِ الَّذِي بَيَّنَّا، وَإِنْ كُنَّ ثَلَاثًا فَأَرْضَعَتْهُنَّ عَلَى التَّعَاقُبِ حُرِّمَتِ الْأُولَى وَالثَّانِيَةُ دُونَ الثَّالِثَةِ؛
+p: لِأَنَّهَا لَمَّا صَارَتْ أُخْتًا لَهُمَا لَمْ يَبْقَ الْجَمْعُ فِي النِّكَاحِ، وَإِنْ أَرْضَعَتْهُنَّ مَعًا، بِأَنْ أَلْقَتْ ثَدْيَهَا فِي فَمِ اثْنَتَيْنِ وَكَانَتْ حَلَبَتْ قَبْلَ ذَلِكَ فَأَوْجَرَتِ الثَّالِثَةَ وَاتَّفَقَ وُصُولُ اللَّبَنِ إِلَيْهِنَّ مَعًا حَرُمْنَ جَمِيعًا، وَعَلَى هَذَا تُخَرَّجُ جَمِيعُ مَسَائِلِ هَذَا الْجِنْسِ، وَاللَّهُ أَعْلَمُ.
+t: Müellif dedi ki: {Büyük karısı küçük karısını emzirirse ikisi de kocaya haram olur}; ana kız olmuşlardır. Nikâh üzerine sonradan gelen süt emme, hısımlık haramlığı gibi baştan bulunan gibidir; bir şey aykırısıyla sürmez. {Birleşmeden önceyse büyüğe mehir yoktur}, ayrılık onun tarafından gelmiştir. {Küçüğe mehrin yarısı vardır}, ayrılık ondan gelmemiştir. Emmeyi seçmesine bakılmaz; tabiatıyla buna zorlanmıştır.
+t: ¶{Büyük bozmayı kastettiyse koca onu ondan alır}; ayrılığa sebep olmuştur, memeyi ağzına vermek sütün karnına ulaşmasına sebeptir. Sebep olmada, kuyu kazan gibi haksızlık şarttır. Bozmayı kastetmediyse, onun karısı olduğunu bilse de bir şey gerekmez; açıkladığımız gibi sebeptir. Haksızlık, onun karısı olduğunu bilip aralarında ayrılık olmasını kastetmekle sabit olur.
+t: ¶Nikâhı bilmiyorsa bir şey gerekmez. Nikâhı bilip emzirmekle açlığı ve helâki gidermeyi kastettiyse de böyledir, bununla emrolunmuştur. Nikâhı bilip bozduğunu bilmiyorsa da haksız olmaz. {Kastetmede söz yeminiyle büyüğündür}; tazmini inkâr eder. Babanın karısı, oğlunun karısını emzirse kocasına haram olur; baba bir kız kardeşi olmuştur.
+t: ¶Adam iki küçük kızla evlenip bir kadın onları birlikte veya ardı ardına emzirse ona haram olurlar, her birine mehrin yarısı vardır; tabiat hükmüyle emmeye zorlanmışlardır. Emziren açıkladığımız gibi bozmayı kastettiyse ondan alınır. Üç kız olup ardı ardına emzirirse birinci ve ikinci haram olur, üçüncü olmaz.
+t: ¶Çünkü o, ikisinin kardeşi olduğunda nikâhta toplama kalmamıştır. Birlikte emzirirse, mesela memelerini ikisinin ağzına verir, önceden sağdığını üçüncünün ağzına döker ve süt hepsine birlikte ulaşırsa hepsi haram olur. Bu cinsin bütün meseleleri böyle çıkarılır. En iyisini Allah bilir.
+k: Muhammed’den kocanın **iki hâlde de** büyükten alacağı nakledilir; sahih olan zâhirü’r-rivâyedir, kasıt aranır.[^1]
+k: Büyükle birleşilmişse ikisi **ebediyen** haramdır; birleşilmemiş ve süt ondan değilse küçükle yeniden evlenebilir.[^2][^3]
+mh: Küçük yaşta kıyılan nikâh burada yalnız emzirme ile doğan haramlığın hükmünü göstermek için konu edilir.
+tb: Süt ne ile karışırsa?
+| Karışan | Hüküm |
+| Su, ilaç, hayvan sütü | Çok olana göre |
+| Başka kadının sütü | Çok olana göre; Muhammed ve Züfer: ikisi de |
+| Çiğ yemek | Haram kılmaz; ikisi: çoksa kılar |
+| Pişmiş yemek | Görüş birliğiyle haram kılmaz |
+ky: هن 1/219 | kasıt aranması
+ky: رد 3/220 | ebedî haramlık
+ky: رد 3/221 | küçükle yeniden evlenme
+oz: Süt cinsinden olmayanla karışırsa çok olana bakılır.
+oz: Ölünün ve bakirenin sütü haram kılar, erkeğin sütü kılmaz.
+oz: Haramlık ağızdan ve burundan ulaşan sütle olur, lavmanla olmaz.
+oz: Sütün ulaştığında şüphe varsa haramlık sabit olmaz.
+oz: Büyük eş bozmak için emzirdiyse küçüğün yarım mehri ondan alınır.
+al: Annemin sütünü mamaya karıştırıp başka çocuğa yedirdiler. | Ebû Hanîfe’ye göre haramlık olmaz.
+al: Komşum memesini çocuğa verdi, süt gelip gelmediğini bilmiyor. | Haramlık sabit olmaz.
+al: Sağılmış anne sütü biberonla verildi. | Mideye ulaşır, haram kılar.
+al: Karım açlıktan ağlayan küçük eşimi emzirdi. | İkisi haram olur; kasıt yoksa ondan bir şey alınmaz.
+s: Yemekle karışan süt niçin haram kılmaz? | Beslenme yemekle olur | Süt haramdır | Çocuk büyüktür | Yemek pahalıdır || Süt yemeğe uyar.
+s: Lavman niçin haram kılmaz? | Gelişme sağlamaz | Orucu bozmaz | Azdır | Gizlidir || Süt emmede ölçü gelişmedir.
+s: Küçük eşin mehri niçin düşmez? | Emmeye tabiatıyla zorlanmıştır | Mehri azdır | Velisi vardır | Uzaktadır || Ayrılık ondan sayılmaz.
+s: Büyükten niçin ancak kasıtta alınır? | Doğrudan yapan değil sebeptir | Fakirdir | Anadır | Mehri vardır || Sebep olmada haksızlık aranır.
+
+# 3-072
+## الطَّلَاقُ وَأَحْسَنُهُ وَحَسَنُهُ | Talâk: mânâsı, hükmü ve sünnete uygun olanı
+g: Talâk nedir, niçin meşru kılınmıştır? En güzel ve güzel talâk nasıldır?
+bs: Mânâsı ve meşruluğu
+p: (كِتَابُ الطَّلَاقِ) وَهُوَ فِي اللُّغَةِ: إِزَالَةُ الْقَيْدِ وَالتَّخْلِيَةُ، تَقُولُ: أَطْلَقْتُ إِبِلِي وَأَطْلَقْتُ أَسِيرِي. وَفِي الشَّرْعِ: إِزَالَةُ النِّكَاحِ الَّذِي هُوَ قَيْدٌ مَعْنًى، وَهُوَ قَضِيَّةٌ مَشْرُوعَةٌ بِالْكِتَابِ وَالسُّنَّةِ وَالْإِجْمَاعِ وَضَرْبٌ مِنَ الْمَعْقُولِ. أَمَّا الْكِتَابُ فَلِقَوْلِهِ تَعَالَى: ﴿فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ﴾ وَقَوْلُهُ: ﴿الطَّلاقُ مَرَّتَانِ﴾، وَالسُّنَّةُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ:
+p: «كُلُّ طَلَاقٍ جَائِزٌ إِلَّا طَلَاقَ الْمَعْتُوهِ وَالصَّبِيِّ»، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَبْغَضُ الْمُبَاحَاتِ إِلَى اللَّهِ الطَّلَاقُ» وَعَلَى وُقُوعِهِ انْعَقَدَ الْإِجْمَاعُ، وَلِأَنَّ اسْتِبَاحَةَ الْبُضْعِ مِلْكُ الزَّوْجِ عَلَى الْخُصُوصِ، وَالْمَالِكُ الصَّحِيحُ الْقَوْلِ يَمْلِكُ إِزَالَةَ مِلْكِهِ كَمَا فِي سَائِرِ الْأَمْلَاكِ، وَلِأَنَّ مَصَالِحَ النِّكَاحِ قَدْ تَنْقَلِبُ مَفَاسِدَ، وَالتَّوَافُقَ بَيْنَ الزَّوْجَيْنِ قَدْ يَصِيرُ تَنَافُرًا،
+p: فَالْبَقَاءُ عَلَى النِّكَاحِ حِينَئِذٍ يَشْتَمِلُ عَلَى مَفَاسِدَ مِنَ التَّبَاغُضِ وَالْعَدَاوَةِ وَالْمَقْتِ وَغَيْرِ ذَلِكَ، فَشُرِعَ الطَّلَاقُ دَفْعًا لِهَذِهِ الْمَفَاسِدِ، وَمَتَى وَقَعَ لِغَيْرِ حَاجَةٍ فَهُوَ مُبَاحٌ مَبْغُوضٌ لِأَنَّهُ قَاطِعٌ لِلْمَصَالِحِ، وَإِنَّمَا أُبِيحَتِ الْوَاحِدَةُ لِلْحَاجَةِ وَهُوَ الْخَلَاصُ عَلَى مَا تَقَدَّمَ، وَفِي الْحَدِيثِ: «مَا خَلَقَ اللَّهُ تَعَالَى مُبَاحًا أَحَبَّ إِلَيْهِ مِنَ الْعَتَاقِ، وَلَا خَلَقَ مُبَاحًا أَبْغَضَ إِلَيْهِ مِنَ الطَّلَاقِ».
+t: {Talâk kitabı.} Sözlükte bağı kaldırmak ve salıvermektir; “devemi saldım, esirimi salıverdim” denir. Şeriatta, mânâda bir bağ olan nikâhı kaldırmaktır. Kitap, sünnet, icmâ ve akılla kavranan bir yolla meşrudur. Kitap, Allah Teâlâ’nın “Onları iddetleri vaktinde boşayın” ve “Talâk iki keredir” sözleridir. Sünnet Hz. Peygamber’in şu sözüdür:
+t: ¶“Bunağın ve çocuğun talâkı dışında her talâk câizdir.” Hz. Peygamber, “Mubahların Allah’a en sevimsizi talâktır” buyurmuştur. Vâki olduğunda icmâ kurulmuştur. Birleşmenin mubahlığı kocanın özel mülküdür; sözü sahih olan mâlik, öbür mülklerdeki gibi mülkünü kaldırabilir. Nikâhın yararları zarara, eşler arasındaki uyum uyumsuzluğa dönebilir.
+t: ¶O zaman nikâhta kalmak birbirine kin, düşmanlık ve nefret gibi zararlar içerir; talâk bunları gidermek için meşru kılınmıştır. İhtiyaçsız olursa mubah ama sevilmeyendir, yararları keser. Bir talâk ihtiyaç, geçtiği üzere kurtulmak için mubah kılınmıştır. Hadiste, “Allah Teâlâ kendisine âzattan daha sevimli bir mubah, talâktan daha sevimsiz bir mubah yaratmamıştır” buyrulur.
+k: Fetva metni talâkı âlimlerin çoğuna göre **mubah** sayar; Kemâl ihtiyaç olmadıkça yasak olduğunu daha sahih bulur.[^1]
+k: İyilikle tutmak **mümkün olmuyorsa** talâk vâcip, bid‘î ise haramdır.[^2]
+dk: “Çocuğun talâkı” geçen lafzı tahrîcciler **bulamamıştır**; Tirmizî’deki yakın lafzın senedinde terk edilmiş bir râvi vardır, Ali’nin sözü olarak sahihtir. “En sevimsiz helâl” hadisini Hâkim sahih, Ebû Hâtim **mürsel** sayar. “Allah âzattan…” hadisinde zayıflık ve kopukluk vardır.[^3][^4]
+or: 2:229 | الطلاق مرتان فإمساك بمعروف أو تسريح بإحسان | Talâkın meşruluğunun delilidir.
+hd: abudawud | أَبْغَضُ الْحَلاَلِ إِلَى اللَّهِ تَعَالَى الطَّلاَقُ | “Mubahların en sevimsizi” sözünün Sünen’deki lafzıdır.
+ky: رد 3/227 | mubah oluşu
+ky: رد 3/229 | vâcip ve haram talâk
+ky: عر 3/42 | talâk hadisleri
+ky: عر 3/43 | âzat ve talâk hadisi
+bs: En güzel ve güzel talâk
+p: (وَهُوَ عَلَى ثَلَاثَةِ أَوْجُهٍ: أَحْسَنُ، وَحَسَنٌ، وَبِدْعِيٌّ. فَأَحْسَنُهُ أَنْ يُطَلِّقَهَا وَاحِدَةً فِي طُهْرٍ لَا جِمَاعَ فِيهِ، وَيَتْرُكَهَا حَتَّى تَنْقَضِيَ عِدَّتُهَا) لِمَا رُوِيَ عَنْ إِبْرَاهِيمَ النَّخَعِيِّ أَنَّ أَصْحَابَ رَسُولِ اللَّهِ ﷺ كَانُوا يَسْتَحِبُّونَ أَنْ لَا يُطَلِّقُوا لِلسُّنَّةِ إِلَّا وَاحِدَةً، ثُمَّ لَا يُطَلِّقُوا غَيْرَهَا حَتَّى تَنْقَضِيَ عِدَّتُهَا.
+p: وَفِي رِوَايَةٍ: وَكَانَ ذَلِكَ أَحْسَنَ عِنْدَهُمْ مِنْ أَنْ يُطَلِّقَ الرَّجُلُ ثَلَاثًا فِي ثَلَاثَةِ أَطْهَارٍ، وَلِأَنَّهُ إِذَا جَامَعَهَا لَا يُؤْمَنُ الْحَبَلُ وَهُوَ لَا يَعْلَمُ بِهِ، فَإِذَا ظَهَرَ نَدِمَ فَكَانَ مَا ذَكَرْنَاهُ أَبْعَدَ مِنَ النَّدَمِ فَكَانَ أَوْلَى. وَفِي الَّتِي لَا تَحِيضُ لِصِغَرٍ أَوْ كِبَرٍ يُطَلِّقُهَا أَيَّ وَقْتٍ شَاءَ لِعَدَمِ مَا ذَكَرْنَا، وَلِأَنَّهُ أُبِيحَ لِلْحَاجَةِ عَلَى مَا تَقَدَّمَ، وَالْحَاجَةُ تَنْدَفِعُ بِالْوَاحِدَةِ.
+p: (وَحَسَنُهُ) طَلَاقُ السُّنَّةِ، وَهُوَ (أَنْ يُطَلِّقَهَا ثَلَاثًا فِي ثَلَاثَةِ أَطْهَارٍ لَا جِمَاعَ فِيهَا) لِمَا رُوِيَ: «أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ فَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: مَا هَكَذَا أَمَرَ رَبُّكَ يَا ابْنَ عُمَرَ، إِنَّمَا أَمَرَكَ أَنْ تَسْتَقْبِلَ الطُّهْرَ اسْتِقْبَالًا فَتُطَلِّقَهَا لِكُلِّ طُهْرٍ تَطْلِيقَةً».
+p: وَفِي رِوَايَةٍ قَالَ لِعُمَرَ: «أَخْطَأَ ابْنُكَ السُّنَّةَ مُرْهُ فَلْيُرَاجِعْهَا، فَإِنْ طَهُرَتْ فَإِنْ شَاءَ طَلَّقَهَا طَاهِرًا مِنْ غَيْرِ جِمَاعٍ أَوْ حَامِلًا قَدِ اسْتَبَانَ حَمْلُهَا، فَتِلْكَ الْعِدَّةُ الَّتِي أَمَرَ اللَّهُ أَنْ يُطَلَّقَ لَهَا النِّسَاءُ». (وَالشَّهْرُ لِلْآيِسَةِ وَالصَّغِيرَةِ وَالْحَامِلِ كَالْحَيْضَةِ) لِقِيَامِهِ مَقَامَهَا فِي الْعِدَّةِ بِنَصِّ الْكِتَابِ.
+t: {Talâk üç türlüdür: en güzel, güzel ve bid‘î. En güzeli, birleşme olmayan bir temizlikte bir kez boşayıp iddeti bitinceye kadar bırakmaktır.} İbrâhim en-Nehaî’den, sahâbenin sünnet üzere ancak bir kez boşamayı, sonra iddeti bitinceye kadar başka boşamamayı müstehap gördükleri rivayet edilir.
+t: ¶Bir rivayette, bunun onlarca üç temizlikte üç kez boşamaktan daha güzel olduğu vardır. Ayrıca birleşirse bilmeden gebe kalmasından emin olunmaz, ortaya çıkınca pişman olur; andığımız pişmanlıktan daha uzaktır, önceliklidir. Küçüklük veya yaşlılıktan hayız görmeyeni istediği vakit boşar; andığımız onda yoktur. İhtiyaç için mubahtır, ihtiyaç bir talâkla giderilir.
+t: ¶{Güzeli} sünnet talâkıdır; {birleşme olmayan üç temizlikte üç kez boşamaktır.} Abdullah b. Ömer hayızlıyken karısını boşayınca Hz. Peygamber’in, “Rabbin sana böyle emretmedi ey İbn Ömer. Sana ancak temizliği karşılayıp her temizlikte bir kez boşamanı emretti” buyurduğu rivayet edilir.
+t: ¶Bir rivayette Ömer’e, “Oğlun sünnette hata etti. Ona emret, karısına dönsün. Temizlenince dilerse birleşmeden temiz iken veya gebeliği belli iken boşasın. Allah’ın, kadınların boşanmasını emrettiği iddet budur” buyurmuştur. {Yaşlılıktan hayızdan kesilen, küçük ve gebe için ay hayız gibidir}; Kitabın nassıyla iddette onun yerini tutar.
+k: Mâlik’e göre üç temizlikte üç talâk da **bid‘attir**, yalnız bir talâk mubahtır.[^1]
+dk: “Rabbin sana böyle emretmedi” lafzını Dârekutnî rivayet eder; bir râvisi **yalanla suçlanmış**, Beyhakî de Atâ el-Horasânî’nin buradaki ilavelerinde yalnız kaldığını söylemiştir. Sahih olan Buhârî ve Müslim’deki lafızdır.[^2]
+hd: bukhari | مُرْهُ فَلْيُرَاجِعْهَا | Hayızda boşayanın dönmesinin emridir.
+ky: هن 1/221 | Mâlik’in görüşü
+ky: عر 3/44 | hadisin zayıf lafzı
+bs: Sayıda ve vakitte sünnet
+p: (وَيَجُوزُ طَلَاقُهُنَّ عَقِيبَ الْجِمَاعِ) لِمَا تَقَدَّمَ. وَأَمَّا الْحَامِلُ فَإِنَّهُ زَمَانُ الرَّغْبَةِ فِي الْوَطْءِ لِكَوْنِهِ غَيْرَ مُعَلَّقٍ، وَيُطَلِّقُهَا ثَلَاثًا لِلسُّنَّةِ يَفْصِلُ بَيْنَ كُلِّ تَطْلِيقَتَيْنِ بِشَهْرٍ. وَقَالَ مُحَمَّدٌ: لَا تُطَلَّقُ لِلسُّنَّةِ إِلَّا وَاحِدَةً، لِأَنَّ الشَّهْرَ إِنَّمَا قَامَ مَقَامَ الْحَيْضَةِ فِي الصَّغِيرَةِ وَالْآيِسَةِ، وَالْحَامِلُ لَيْسَتْ فِي مَعْنَاهُمَا لِأَنَّهَا مِنْ ذَوَاتِ الْحَيْضِ فَصَارَتْ كَالْمُمْتَدِّ طُهْرُهَا.
+p: وَلَهُمَا أَنَّ الشَّهْرَ دَلِيلُ الْحَاجَةِ لِأَنَّهُ زَمَانُ تَجَدُّدِ الرَّغْبَةِ عَلَى مَا عَلَيْهِ الطِّبَاعُ السَّلِيمَةُ فَصَارَتْ فِي مَعْنَى الْآيِسَةِ، وَالْإِبَاحَةُ بِقَدْرِ الْحَاجَةِ فَصَلُحَ الشَّهْرُ دَلِيلًا، بِخِلَافِ الْمُمْتَدِّ طُهْرُهَا، لِأَنَّ دَلِيلَ تَجَدُّدِ الرَّغْبَةِ الطُّهْرُ، وَهُوَ مَرْجُوٌّ فِي حَقِّهَا دُونَ الْحَامِلِ فَافْتَرَقَا. وَطَلَاقُ السُّنَّةِ فِي الْعَدَدِ وَالْوَقْتِ عَلَى مَا بَيَّنَّا، وَالسُّنَّةُ فِي الْعَدَدِ يَسْتَوِي فِيهَا الْمَدْخُولُ بِهَا وَغَيْرُ الْمَدْخُولِ بِهَا وَالصَّغِيرَةُ وَالْآيِسَةُ،
+p: وَالْحَامِلُ وَالْحَائِلُ لِمَا بَيَّنَّا أَنَّهَا شُرِعَتْ لِلْحَاجَةِ وَالْكُلُّ فِيهِ سَوَاءٌ، وَالسُّنَّةُ فِي الْوَقْتِ تَخْتَصُّ بِالْمَدْخُولِ بِهَا لِأَنَّ طُهْرًا لَا جِمَاعَ فِيهِ لَا يُتَصَوَّرُ فِي غَيْرِ الْمَدْخُولِ بِهَا، وَلِأَنَّ الْمَحْظُورَ هُوَ تَطْوِيلُ الْعِدَّةِ لَوْ وَقَعَ فِي الْحَيْضِ فَإِنَّهَا لَا تُحْتَسَبُ مِنَ الْعِدَّةِ، وَلَا عِدَّةَ عَلَى غَيْرِ الْمَدْخُولِ بِهَا.
+t: {Onları birleşmenin hemen ardından boşamak câizdir}, geçen sebeple. Gebeye gelince, bu birleşmeye rağbet vaktidir, birleşme yeni gebelik doğurmaz. Onu sünnet üzere üç kez, her iki talâk arasında bir ay bırakarak boşar. Muhammed der ki: Sünnet üzere ancak bir kez boşanır; ay küçükte ve hayızdan kesilende hayız yerine geçmiştir, gebe onların mânâsında değildir. O hayız görenlerdendir, temizliği uzayan gibidir.
+t: ¶İkisinin delili şudur: Ay ihtiyacın delilidir; sağlam tabiatlara göre rağbetin yenilendiği zamandır, gebe hayızdan kesilen mânâsında olur. Mubahlık ihtiyaç kadardır, ay delil olmaya elverişlidir. Temizliği uzayan böyle değildir; rağbetin yenilenmesinin delili temizliktir, onda umulur, gebede umulmaz. Talâkta sünnet açıkladığımız gibi sayıda ve vakittedir. Sayıda sünnette kendisiyle birleşilen ve birleşilmeyen, küçük, hayızdan kesilen,
+t: ¶gebe olan ve olmayan eşittir; açıkladığımız gibi ihtiyaç için meşru kılınmıştır, bunda hepsi aynıdır. Vakitte sünnet kendisiyle birleşilene özgüdür; birleşme olmayan temizlik, birleşilmeyende düşünülmez. Ayrıca sakıncalı olan, hayızda vâki olursa iddetin uzamasıdır; o hayız iddetten sayılmaz. Birleşilmeyene iddet yoktur.
+k: Gebeyi sünnet üzere boşamada **Ebû Hanîfe ile Ebû Yûsuf’un** görüşüne dayanılmıştır.[^1]
+k: Züfer’e göre küçük ve hayızdan kesilende birleşmeyle talâk arasında **bir ay** beklenir.[^2]
+tb: Talâkın üç türü
+| Tür | Nasıl olur? |
+| En güzel | Birleşmesiz temizlikte bir talâk, sonra iddeti beklenir |
+| Güzel | Üç temizlikte üç talâk |
+| Bid‘î | Hayızda, bir sözle veya bir temizlikte birden çok |
+ky: تص 339 | gebede tercih
+ky: هن 1/222 | Züfer’in görüşü
+oz: Talâk mânâda bağ olan nikâhı kaldırmaktır; mubahtır ama sevilmez.
+oz: En güzeli birleşme olmayan temizlikte bir kez boşayıp beklemektir.
+oz: Güzeli üç temizliğe dağıtılmış üç talâktır.
+oz: Hayız görmeyende ay, hayzın yerine geçer.
+oz: Vakitte sünnet yalnız kendisiyle birleşilende aranır.
+al: Karımla anlaşamıyorum, nasıl boşamalıyım? | Birleşmediğin bir temizlikte bir kez boşa, iddetini bekle.
+al: Karım gebe, boşamam sünnete uygun mu? | Evet; gebede birleşmeden sonra da câizdir.
+al: Nikâhtan sonra birleşmeden, hayızlıyken boşadım. | Bid‘î değildir, ona iddet yoktur.
+al: Her temizlikte bir kez olmak üzere üç kez boşadım. | Güzel talâktır; en güzeli birle yetinmekti.
+s: Talâk niçin bir kez olmalıdır? | İhtiyaç birle giderilir | Mehir azalır | Şahit yeter | Kadın ister || Pişmanlıktan da uzaktır.
+s: Birleşme olmayan temizlik niçin şarttır? | Gebelik şüphesi kalmaz | Kadın susar | Mehir artar | Koca yorulur || Sonra pişman olmaz.
+s: Hayızda boşamanın sakıncası nedir? | İddet uzar | Mehir düşer | Nikâh sürer | Veli karışır || O hayız iddetten sayılmaz.
+s: Talâk niçin meşru kılınmıştır? | Geçimsizliğin zararını gidermek için | Mal için | Şahit için | Ceza için || Nikâhın yararı zarara dönebilir.
 

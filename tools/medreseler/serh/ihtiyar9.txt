@@ -1,69 +1,190 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 3-073
-## الطَّلَاقُ الْبِدْعِيُّ وَعَدَدُ الطَّلَاقِ | Bid‘î talâk, “sünnet üzere” sözü ve talâkın sayısı
-g: Bid‘î talâk vâki olur mu? Hayızda boşayan ne yapar? Talâkın sayısı kime göre belirlenir?
-bs: Bid‘î talâk
-p: (وَالْبِدْعَةُ أَنْ يُطَلِّقَهَا ثَلَاثًا أَوْ ثِنْتَيْنِ بِكَلِمَةٍ وَاحِدَةٍ، أَوْ فِي طُهْرٍ لَا رَجْعَةَ فِيهِ، أَوْ يُطَلِّقَهَا وَهِيَ حَائِضٌ فَيَقَعُ وَيَكُونُ عَاصِيًا) أَمَّا الثَّلَاثُ وَالثِّنْتَانِ فَلِمَا بَيَّنَّا أَنَّهُ خِلَافُ السُّنَّةِ وَالْمَشْرُوعِيَّةِ لِلْحَاجَةِ وَهِيَ تَنْدَفِعُ بِالْوَاحِدَةِ.
-p: وَأَمَّا حَالَةُ الْحَيْضِ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي حَدِيثِ ابْنِ عُمَرَ: «قَدْ أَخْطَأَ السُّنَّةَ»، وَأَمَّا الْوُقُوعُ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعُمَرَ: «مُرِ ابْنَكَ فَلْيُرَاجِعْهَا»، وَكَانَ طَلَّقَهَا حَالَةَ الْحَيْضِ، وَلَوْلَا الْوُقُوعُ لَمَا رَاجَعَهَا. وَكَذَلِكَ رُوِيَ أَنَّ ابْنَ عُمَرَ قَالَ لِلنَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَرَأَيْتَ لَوْ طَلَّقْتُهَا ثَلَاثًا أَكَانَتْ تَحِلُّ لِي؟
-p: قَالَ: لَا وَيَكُونُ مَعْصِيَةً». وَرُوِيَ «أَنَّ بَعْضَ أَبْنَاءِ عُبَادَةَ بْنِ الصَّامِتِ طَلَّقَ امْرَأَتَهُ أَلْفًا، فَذَكَرَ عُبَادَةُ ذَلِكَ لِلنَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ، فَقَالَ: بَانَتْ بِثَلَاثٍ فِي مَعْصِيَةٍ، وَتِسْعُمِائَةٍ وَسَبْعٌ وَتِسْعُونَ فِيمَا لَا يَمْلِكُ» ، وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «كُلُّ طَلَاقٍ وَاقِعٌ» الْحَدِيثَ.
-p: وَأَمَّا كَوْنُهُ عَاصِيًا فَلِمُخَالَفَةِ السُّنَّةِ وَإِجْمَاعِ الصَّحَابَةِ، وَقَوْلُهُ: (فِي طُهْرٍ لَا رَجْعَةَ فِيهِ) إِشَارَةٌ إِلَى مَذْهَبِ أَبِي حَنِيفَةَ، وَهُوَ أَنَّهُ لَوْ طَلَّقَهَا فِي طُهْرٍ لَمْ يُجَامِعْهَا فِيهِ فَرَاجَعَهَا ثُمَّ طَلَّقَهَا لَا يُكْرَهُ فِيهِ، وَهُوَ قَوْلُ زُفَرَ، وَعِنْدَهُمَا يُكْرَهُ، وَعَلَى هَذَا لَوْ طَلَّقَهَا فِي الْحَيْضِ ثُمَّ رَاجَعَهَا فَطَهُرَتْ فَطَلَّقَهَا،
-t: {Bid‘î, onu bir sözle üç veya iki kez yahut dönüş olmayan bir temizlikte yahut hayızlıyken boşamaktır; vâki olur, günahkâr olur.} Üç ve iki, açıkladığımız gibi sünnete aykırıdır; meşruluk ihtiyaç içindir, o birle giderilir.
-t: ¶Hayız hâli, Hz. Peygamber’in İbn Ömer hadisindeki “Sünnette hata etti” sözü sebebiyledir. Vâki olması, Ömer’e, “Oğluna emret, karısına dönsün” sözü sebebiyledir; onu hayızda boşamıştı, vâki olmasaydı dönmezdi. İbn Ömer’in Hz. Peygamber’e, “Onu üç kez boşasaydım bana helâl olur muydu?” dediği de rivayet edilir;
-t: ¶“Hayır, günah olurdu” buyurdu. Ubâde b. Sâmit’in oğullarından birinin karısını bin kez boşadığı, Ubâde’nin bunu Hz. Peygamber’e andığı, onun, “Günah içinde üçle ayrıldı; dokuz yüz doksan yedisi sahip olmadığındadır” buyurduğu da rivayet edilir. Hz. Peygamber’in “Her talâk vâkidir” sözü de delildir.
-t: ¶Günahkâr olması, sünnete ve sahâbenin icmâına aykırılığı sebebiyledir. {Dönüş olmayan bir temizlikte} sözü Ebû Hanîfe’nin mezhebine işarettir: Birleşmediği bir temizlikte boşasa, dönse, sonra boşasa mekruh olmaz; Züfer’in de görüşüdür. İkisine göre mekruhtur. Hayızda boşayıp dönse, temizlenince boşasa da böyledir.
-k: Şâfiî’ye göre **üç talâk birden** de mubahtır; haram olan yalnız hayızda iddeti uzatmaktır.[^1]
-dk: Ubâde haberinin senedinde **zayıf** bir râvi vardır; Ta‘rîf kitapta “babalarından biri” yerine “oğullarından biri” yazıldığını, bunun yazım hatası olabileceğini söyler. Üçün vâki olduğu İbn Mes‘ûd, İbn Abbas, Osman ve İbn Ömer’den de nakledilir.[^2][^3]
-hd: bukhari | حُسِبَتْ عَلَىَّ بِتَطْلِيقَةٍ | İbn Ömer’in, hayızdaki talâkının vâki sayıldığını bildiren sözüdür.
-ky: هن 1/221 | Şâfiî’nin görüşü
-ky: عر 3/45 | Ubâde haberi
-ky: عر 3/46 | sahâbe sözleri
-bs: Dönüşün iki talâkı ayırması; hayızda dönüş
-p: وَكَذَا لَوْ مَسَّهَا بِشَهْوَةٍ ثُمَّ قَالَ لَهَا: أَنْتِ طَالِقٌ ثَلَاثًا لِلسُّنَّةِ وَقَعْنَ لِلْحَالِ عِنْدَهُ، لِأَنَّ الْأُولَى وَقَعَتْ فَصَارَ مُرَاجِعًا بِاللَّمْسِ بِشَهْوَةٍ فَوَقَعَتْ أُخْرَى، ثُمَّ صَارَ مُرَاجِعًا فَوَقَعَتِ الثَّالِثَةُ. وَالشَّهْرُ الْوَاحِدُ فِي حَقِّ الْآيِسَةِ وَالصَّغِيرَةِ عَلَى الْخِلَافِ. فَالْحَاصِلُ أَنَّ الرَّجْعَةَ فَاصِلَةٌ بَيْنَ الطَّلَاقَيْنِ عِنْدَهُ، وَالنِّكَاحُ فَاصِلٌ بِالْإِجْمَاعِ.
-p: لَهُمَا أَنَّ بِالطَّلَاقِ فِي الطُّهْرِ خَرَجَ مِنْ أَنْ يَكُونَ وَقْتًا لِطَلَاقِ السُّنَّةِ، وَلِهَذَا لَوْ أَوْقَعَهُ قَبْلَ الرَّجْعَةِ يُكْرَهُ. وَلَهُ أَنَّ بِالْمُرَاجَعَةِ ارْتَفَعَ حُكْمُ الطَّلَاقِ الْأَوَّلِ فَصَارَ كَأَنْ لَمْ يَكُنْ، فَإِذَا ارْتَفَعَ لَا يَصِيرُ جَامِعًا وَالْكَرَاهَةُ بِاعْتِبَاره، وَلِأَنَّهَا عَادَتْ إِلَى الْحَالَةِ الْأُولَى بِسَبَبٍ مِنْ جِهَتِهِ فَصَارَ كَمَا لَوْ أَبَانَهَا فِي الطُّهْرِ ثُمَّ تَزَوَّجَهَا.
-p: قَالَ: (وَطَلَاقُ غَيْرِ الْمَدْخُولِ بِهَا حَالَةَ الْحَيْضِ لَيْسَ بِبِدْعِيٍّ) لِمَا مَرَّ. قَالَ: (وَإِذَا طَلَّقَ امْرَأَتَهُ حَالَةَ الْحَيْضِ فَعَلَيْهِ أَنْ يُرَاجِعَهَا) لِوُرُودِ الْأَمْرِ بِهِ فِي حَدِيثِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُ عَلَى مَا تَقَدَّمَ، وَلِمَا فِيهِ مِنْ رَفْعِ الْفِعْلِ الْحَرَامِ بِرَفْعِ أَثَرِهِ (فَإِذَا طَهُرَتْ فَإِنْ شَاءَ طَلَّقَهَا وَإِنْ شَاءَ أَمْسَكَهَا) لِحَدِيثِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا.
-t: Kadına şehvetle dokunurken, “Sen sünnet üzere üç kez boşsun” dese Ebû Hanîfe’ye göre hepsi hemen vâki olur; ilki vâki olunca şehvetle dokunmakla dönmüş olur, öbürü vâki olur, yine döner, üçüncüsü vâki olur. Hayızdan kesilen ve küçük hakkında tek ay da bu ayrılıktadır. Kısacası dönüş, Ebû Hanîfe’ye göre iki talâkı ayırır; nikâh ise icmâ ile ayırır.
-t: ¶İkisinin delili şudur: Temizlikte boşamakla o temizlik sünnet talâkının vakti olmaktan çıkar; bu yüzden dönüşten önce boşasa mekruh olur. Ebû Hanîfe’nin delili şudur: Dönüşle ilk talâkın hükmü kalkar, olmamış gibi olur; kalkınca toplayan olmaz, mekruhluk toplama sebebiyledir. Ayrıca kadın kocanın bir fiiliyle ilk hâline dönmüştür; temizlikte bâin boşayıp sonra evlenmesi gibi olur.
-t: ¶Müellif dedi ki: {Kendisiyle birleşilmemiş kadını hayızda boşamak bid‘î değildir}, geçen sebeple. Müellif dedi ki: {Karısını hayızda boşarsa ona dönmesi gerekir}; İbn Ömer hadisinde emir gelmiştir, ayrıca haram fiilin izini kaldırarak onu kaldırmak vardır. {Temizlenince dilerse boşar, dilerse tutar}; İbn Ömer hadisi sebebiyledir.
-k: Dönmek bazı meşâyihe göre müstehaptır; daha sahih olan **vâcip** olduğudur, fetva metni de böyledir.[^1][^2]
-kd: Temizlenince boşama Ebû Hanîfe’den bir rivayete göre **hemen sonraki** temizlikte olabilir; asıl kitapta anılan ise ikinci hayızdan sonraki temizliktir.[^3]
-ky: تص 339 | dönmenin hükmü
-ky: رد 3/233 | dönmenin hükmü
-ky: هن 1/223 | hangi temizlik
-bs: “Sünnet üzere üç” sözü ve sayı
-p: قَالَ: (وَإِذَا قَالَ لِامْرَأَتِهِ الْمَدْخُولِ بِهَا: أَنْتِ طَالِقٌ ثَلَاثًا لِلسُّنَّةِ وَقَعَ عِنْدَ كُلِّ طُهْرٍ تَطْلِيقَةٌ) لِأَنَّ مَعْنَاهُ لِوَقْتِ السُّنَّةِ، وَوَقْتُهَا طُهْرٌ لَا جِمَاعَ فِيهِ لِمَا مَرَّ، (وَإِنْ نَوَى وُقُوعَهُنَّ السَّاعَةَ وَقَعْنَ ‹ز›) خِلَافًا لَزُفَرَ لِأَنَّ الْجَمْعَ بِدْعَةٌ فَلَا يَكُونُ سُنَّةً.
-p: وَلَنَا أَنَّهُ سُنِّيٌّ وُقُوعًا لَا إِيقَاعًا، لِأَنَّا إِنَّمَا عَرَفْنَا وُقُوعَ الثَّلَاثِ جُمْلَةً بِالسُّنَّةِ فَكَانَ مُحْتَمَلَ كَلَامِهِ فَيَنْتَظِمُهُ عِنْدَ النِّيَّةِ دُونَ الْإِطْلَاقِ. قَالَ: (وَطَلَاقُ الْحُرَّةِ ثَلَاثٌ وَالْأَمَةِ ثِنْتَانِ، وَلَا اعْتِبَارَ بِالرَّجُلِ فِي عِدَدِ الطَّلَاقِ) لِقَوْلِهِ تَعَالَى: ﴿فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ﴾ أَيْ لِأَطْهَارِ عِدَّتِهِنَّ، فَتَكُونُ الطَّلْقَاتُ عَلَى عَدَدِ الْأَطْهَارِ، وَأَطْهَارُ الْحُرَّةِ فِي الْعِدَّةِ ثَلَاثَةٌ وَالْأَمَةِ ثِنْتَانِ،
-p: فَيَكُونُ التَّطْلِيقُ كَذَلِكَ، وَلِأَنَّ الْحُرَّ لَوْ مَلَكَ عَلَى الْأَمَةِ ثَلَاثًا لَمَلَكَ تَفْرِيقَهُنَّ عَلَى أَوْقَاتِ السَّنَةِ وَلَا يَمْلِكُ بِالْإِجْمَاعِ، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «طَلَاقُ الْأَمَةِ ثِنْتَانِ وَعِدَّتُهَا حَيْضَتَانِ» وَأَمَّا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الطَّلَاقُ بِالرِّجَالِ وَالْعِدَّةُ بِالنِّسَاءِ» فَمَعْنَاهُ وُجُودُ الطَّلَاقِ أَوْ وُقُوعُ الطَّلَاقِ بِالرِّجَالِ، كَمَا أَنَّ الْعِدَّةَ بِالنِّسَاءِ، وَأَمَّا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ:
-p: «لَا يُطَلِّقُ الْعَبْدُ أَكْثَرَ مِنَ اثْنَتَيْنِ» يَعْنِي زَوْجَتَهُ الْأَمَةَ تَوْفِيقًا بَيْنَ الْأَحَادِيثِ وَالدَّلَائِلِ، أَوْ لِأَنَّ الْغَالِبَ أَنَّ الْعَبْدَ إِنَّمَا يَتَزَوَّجُ الْأَمَةَ، فَخَرَجَ مَخْرَجَ الْغَالِبِ، وَلِأَنَّ النِّكَاحَ نِعْمَةٌ فِي حَقِّهَا، وَالرِّقَّ مُؤَثِّرٌ فِي تَنْصِيفِ النِّعَمِ، فَوَجَبَ أَنْ يُعْتَبَرَ بِرِقِّهَا، وَقَضِيَّتُهُ طَلْقَةٌ وَنِصْفُ، لَكِنْ لَمَّا لَمْ تَتَنَصَّفُ الطَّلْقَةُ كُمِّلَتَا.
-t: Müellif dedi ki: {Kendisiyle birleştiği karısına, “Sen sünnet üzere üç kez boşsun” derse her temizlikte bir talâk vâki olur}; mânâsı sünnet vakti içindir, vakti geçtiği gibi birleşme olmayan temizliktir. {O an hepsinin vâki olmasına niyet ederse vâki olur ‹ز›.} Züfer ayrılır; toplamak bid‘attir, sünnet olmaz.
-t: ¶Bizim delilimiz şudur: Bu, vermede değil, vâki olmada sünnettir; üçün topluca vâki olduğunu sünnetle bildik. Sözün ihtimalidir; mutlak söylenince değil niyet edilince onu içerir. Müellif dedi ki: {Hür kadının talâkı üç, cariyeninki ikidir; talâkın sayısında erkeğe bakılmaz.} Allah Teâlâ, “Onları iddetleri vaktinde boşayın” buyurur, iddetlerinin temizliklerinde demektir. Talâklar temizlikler sayısınca olur; hür kadının iddetteki temizliği üç, cariyeninki ikidir,
-t: ¶talâk da öyledir. Ayrıca hür erkek cariyede üçe sahip olsaydı onları sünnet vakitlerine dağıtabilirdi; icmâ ile buna sahip değildir. Hz. Peygamber, “Cariyenin talâkı iki, iddeti iki hayızdır” buyurmuştur. “Talâk erkeklere, iddet kadınlara göredir” sözünün mânâsı, iddetin kadınlarla olması gibi talâkın erkeklerden vâki olmasıdır. Hz. Peygamber’in şu sözüne gelince:
-t: ¶“Köle ikiden çok boşayamaz”; cariye olan karısını demektir, hadisler ve deliller böyle uzlaştırılır. Veya köle çoğunlukla cariyeyle evlenir, söz çoğunluğa göre söylenmiştir. Ayrıca nikâh kadın hakkında nimettir, kölelik nimetleri yarıya indirir; onun köleliğine bakılması gerekir. Gereği bir buçuk talâktır, talâk yarılanmadığından iki olur.
-k: **Harfler.** ‹ز› “sünnet üzere üç” diyenin hepsine birden niyeti, Züfer’e göre sahih değildir: **Züfer** ayrılır.
-k: Şâfiî talâkın sayısını **erkeğe göre** belirler; bize göre kadına göredir.[^1][^2]
-dk: Cariyenin talâkı hadisinin senetlerinde **zayıf** görülen râviler vardır. “Talâk erkeklere göredir” sözünü tahrîcciler Hz. Peygamber’e varan yolla **bulamamıştır**; İbn Abbas’ın sözü olarak sahihtir. Kölenin ikiden çok boşayamaması haberinin senedinde yalanla suçlanan biri vardır.[^3][^4][^5]
-hd: tirmidhi | طَلاَقُ الأَمَةِ تَطْلِيقَتَانِ وَعِدَّتُهَا حَيْضَتَانِ | Sayının kadına göre olmasının delilidir.
-tb: Sayı kime göredir?
-| Karı | Hanefî | Şâfiî |
-| Hür, kocası hür | 3 | 3 |
-| Hür, kocası köle | 3 | 2 |
-| Cariye, kocası hür | 2 | 3 |
-| Cariye, kocası köle | 2 | 2 |
-ky: هن 1/224 | Şâfiî’nin görüşü
-ky: رد 3/246 | kadına bakılması
-ky: عر 3/46 | cariyenin talâkı
-ky: عر 3/48 | talâk erkeklere göre
-ky: عر 3/49 | kölenin talâkı
-oz: Bid‘î talâk vâki olur, boşayan günahkârdır.
-oz: Hayızda boşayan döner; temizlenince ister boşar ister tutar.
-oz: Ebû Hanîfe’ye göre dönüş iki talâkı ayırır, ikisine göre ayırmaz.
-oz: “Sünnet üzere üç” sözünde her temizlikte bir talâk olur.
-oz: Talâkın sayısı kadının hürlüğüne ve köleliğine göredir.
-al: Kızgınlıkla karıma, “Üç kez boşsun” dedim. | Üçü de vâki olur, günahkâr olursun.
-al: Karım hayızlıyken bir kez boşadım. | Vâkidir; dönmen gerekir.
-al: “Sünnet üzere üç kez boşsun” dedim, niyetim hemen hepsiydi. | Hemen üçü vâki olur; Züfer ayrılır.
-al: Temizlikte boşadım, döndüm, aynı temizlikte yine boşadım. | Vâkidir; Ebû Hanîfe’ye göre mekruh değildir.
-s: Hayızdaki talâkın vâki olduğu nereden anlaşılır? | Dönme emrinden | Mehirden | Kadının susmasından | Şahitten || Vâki olmasa dönülmezdi.
-s: Üç talâk birden niçin bid‘îdir? | İhtiyaç birle giderilir | Mehir artar | Süre uzar | Şahit azdır || Sünnete aykırıdır.
-s: Talâkın sayısında kime bakılır? | Kadına | Erkeğe | Veliye | Kadıya || Temizlik sayısı kadındadır.
-s: Dönüş ne yapar? | Ebû Hanîfe’ye göre iki talâkı ayırır | Mehri artırır | İddeti bitirir | Nikâhı yeniler || İlk talâkın hükmü kalkmış sayılır.
+# 3-082
+## الْأَمْرُ بِالْيَدِ وَطَلِّقِي نَفْسَكِ | “İşin elinde” ve “Kendini boşa”
+g: Kadın “ilkini seçtim” derse, işin elinde denilen kadın ne yapabilir? “Kendini boşa” sözünden dönülür mü?
+bs: Üç kez “Seç” demek ve kadının cevabı
+p: (وَلَوْ قَالَ لَهَا: اخْتَارِي اخْتَارِي اخْتَارِي، فَقَالَتْ: اخْتَرْتُ اخْتِيَارَةً، أَوْ قَالَتْ: اخْتَرْتُ الْأُولَى أَوِ الْوُسْطَى أَوِ الْأَخِيرَةَ فَهِيَ ثَلَاثٌ ‹سم›) وَلَا يُحْتَاجُ إِلَى نِيَّةِ الزَّوْجِ، لِأَنَّ تَكْرَارَ هَذَا الْكَلَامِ إِنَّمَا يَكُونُ فِي الطَّلَاقِ دُونَ غَيْرِهِ.
+p: أَمَّا قَوْلُهَا اخْتِيَارَةً فَلِأَنَّهَا لِلْمَرَّةِ، وَلَوْ صَرَّحَتْ بِالْمَرَّةِ كَانَتْ ثَلَاثًا فَكَذَا هَذَا، وَلِأَنَّهَا لِلتَّأْكِيدِ، وَالتَّأْكِيدُ بِوُقُوعِ الثَّلَاثِ. وَأَمَّا قَوْلُهَا الْأُولَى أَوِ الْوُسْطَى أَوِ الْأَخِيرَةَ فَمَذْهَبُ أَبِي حَنِيفَةَ. وَقَالَا: تَقَعُ وَاحِدَةٌ، لِأَنَّ ذِكْرَ الْأُولَى أَوِ الْوُسْطَى أَوِ الْأَخِيرَةِ إِنْ كَانَ لَا يُفِيدُ التَّرْتِيبَ يُفِيدُ الْإِفْرَادَ لِأَنَّهُ يَدُلُّ عَلَيْهِ فَيُعْتَبَرُ فِيهِ.
+p: وَلَهُ أَنَّهَا إِنَّمَا تَتَصَرَّفُ فِيمَا مَلَكَتْهُ، إِذِ الْمُجْتَمِعُ فِي الْمِلْكِ كَالْمُجْتَمِعِ فِي الْمَكَانِ، وَذَلِكَ لَا يَحْتَمِلُ التَّرْتِيبَ، فَإِنَّ الْقَوْمَ الْمُجْتَمِعِينَ فِي مَكَانٍ لَا يُقَالُ: هَذَا أَوَّلٌ وَهَذَا آخِرُ، وَيُقَالُ: هَذَا جَاءَ أَوَّلًا وَهَذَا آخِرًا، فَيَكُونُ التَّرْتِيبُ فِي مَجِيئِهِمَا لَا فِي ذَاتِهِمَا، وَإِذَا كَانَ كَذَلِكَ لَغَا قَوْلُهَا: الْأُولَى أَوِ الْوُسْطَى، فَبَقِيَ قَوْلُهَا: اخْتَرْتُ، وَلَوْ قَالَتْ: اخْتَرْتُ وَسَكَتَتْ وَقَعَتِ الثَّلَاثُ كَذَا هَذَا.
+p: (وَلَوْ قَالَتْ: طَلَّقْتُ نَفْسِي أَوِ اخْتَرْتُ نَفْسِي بِتَطْلِيقَةٍ فَهِيَ رَجْعِيَّةٌ) لِأَنَّهَا اخْتَارَتْ نَفْسَهَا بَعْدَ انْقِضَاءِ الْعِدَّةِ، لِأَنَّ هَذَا يُوجِبُ الِانْطَلَاقَ بَعْدَ انْقِضَاءِ الْعِدَّةِ. (وَلَوْ قَالَ: اخْتَارِي نَفْسَكِ، أَوْ أَمْرُكِ بِيَدِكِ بِتَطْلِيقَةٍ فَاخْتَارَتْ نَفْسَهَا فَهِيَ وَاحِدَةٌ رَجْعِيَّةٌ) لِأَنَّ ذِكْرَ الطَّلَاقِ يُعَقِّبُ الرَّجْعَةَ، وَصَارَ كَأَنَّهُ قَالَ: طَلِّقِي نَفْسَكِ.
+p: (وَلَوْ خَيَّرَهَا فَقَالَتْ: اخْتَرْتُ نَفْسِي لَا بَلْ زَوْجِي لَا يَقَعُ) لِأَنَّهُ لِلْإِضْرَابِ عَنِ الْأَوَّلِ فَلَا يَقَعُ. (وَلَوْ قَالَتْ: نَفْسِي أَوْ زَوْجِي لَا يَقَعُ) لِأَنَّ أَوْ لِلشَّكِّ فَلَا يَقَعُ الطَّلَاقُ بِالشَّكِّ، وَخَرَجَ الْأَمْرُ مِنْ يَدِهَا لِاشْتِغَالِهَا بِشَيْءٍ آخَرَ. (وَلَوْ قَالَتْ: نَفْسِي وَزَوْجِي طَلُقَتْ) وَلَا يَصِحُّ الْعَطْفُ (وَالْأَمْرُ بِالْيَدِ كَالتَّخْيِيرِ يَتَوَقَّفُ عَلَى الْمَجْلِسِ) عَلَى مَا ذَكَرْنَا،
+t: {Ona “Seç, seç, seç” derse, o da “Bir seçişle seçtim” yahut “İlkini, ortadakini” veya “sonuncusunu seçtim” derse üçtür ‹سم›}, kocanın niyetine ihtiyaç yoktur; bu sözün tekrarı ancak talâkta olur.
+t: ¶“Bir seçiş” sözü bir kez içindir; “bir kez” dese üç olurdu, bu da böyledir. Ayrıca pekiştirme içindir, pekiştirme üçün vâki olmasıyla olur. “İlkini”, “ortadakini”, “sonuncusunu” sözünde üç olması Ebû Hanîfe’nin mezhebidir. İkisi der ki: Bir vâki olur. Bunları anmak sıra bildirmese de teklik bildirir, buna bakılır.
+t: ¶Ebû Hanîfe’nin delili şudur: Kadın sahip olduğunda tasarruf eder; mülkte toplanan, yerde toplanan gibidir, sıraya ihtimalli değildir. Bir yerde toplanan topluluğa “Bu ilk, bu son” denmez, “Bu önce geldi, bu sonra” denir; sıra gelişlerindedir, kendilerinde değildir. Böyle olunca “ilkini”, “ortadakini” sözü hükümsüz kalır, “seçtim” sözü kalır. “Seçtim” deyip sussa üç vâki olurdu, bu da böyledir.
+t: ¶{“Kendimi boşadım” veya “Kendimi bir talâkla seçtim” derse ric‘îdir}; kendini iddet bittikten sonra seçmiştir, bu iddet bittikten sonra serbest kalmayı gerektirir. {“Kendini seç” veya “İşin bir talâkla elinde” der, o da kendini seçerse bir ric‘îdir}; talâkı anmak dönüş gerektirir, “Kendini boşa” demiş gibi olur.
+t: ¶{Onu muhayyer bırakır, o da “Kendimi seçtim, hayır, kocamı” derse vâki olmaz}, ilkinden dönmedir. {“Kendimi veya kocamı” derse vâki olmaz}; “veya” şüphe içindir, şüpheyle talâk olmaz, başka şeyle uğraştığından iş elinden çıkar. {“Kendimi ve kocamı” derse boş olur}, bağlaması sahih değildir. {“İşin elinde” demek muhayyer bırakmak gibidir, meclise bağlıdır}, andığımız gibidir;
+k: **Harfler.** ‹سم› “ilkini, ortadakini, sonuncusunu seçtim” sözünde üç olması, ikisine göre bir vâkidir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: İkisi arasında, **“bir seçişle seçtim”** cevabında ayrılık yoktur, üçüne göre de üçtür.[^1]
+kd: “İlkini seçtim” sözünde fetva **ikisinin** görüşündedir: bir bâin vâki olur.[^2]
+kd: “Kendimi boşadım” diye cevap verende daha sahih olan **bir bâin** olmasıdır; kocanın bıraktığı bâindir, kadın başkasına sahip olmaz.[^2]
+kd: Fetva metni “Kendimi seçtim, hayır, kocamı” sözünde talâkı **vâki** sayar, el-İhtiyâr’daki vâki olmaz sözünü yanılma olarak niteler. Önce kocasını anıp dönerse vâki olmaz.[^3]
+ky: هن 1/238 | bir seçiş
+ky: رد 3/322 | iki meselede tashih
+ky: رد 3/321 | dönen cevap
+bs: “İşin elinde”
+p: (إِلَّا أَنَّهُ إِذَا قَالَ: أَمْرُكِ بِيَدِكِ وَنَوَى الثَّلَاثَ صَحَّ) لِأَنَّهُ يَحْتَمِلُ الْعُمُومَ وَالْخُصُوصَ، وَالِاخْتِيَارُ لَا يَحْتَمِلُ الْعُمُومَ، فَإِنَّ الْأَمْرَ بِالْيَدِ يُنْبِئُ عَنِ التَّمْلِيكِ وَضْعًا، قَالَ تَعَالَى: ﴿وَالأَمْرُ يَوْمَئِذٍ لِلَّهِ﴾ وَالِاخْتِيَارُ عُرْفٌ تَمْلِيكًا شَرْعًا لَا وَضْعًا، وَالْإِجْمَاعُ انْعَقَدَ فِي الطَّلْقَةِ الْوَاحِدَةِ لَا غَيْرُ، فَلِهَذَا صَحَّتْ نِيَّةُ الثَّلَاثِ فِي الْأَمْرِ بِالْيَدِ دُونَ التَّخْيِيرِ.
+p: (وَلَوْ قَالَتْ فِي جَوَابِ الْأَمْرِ بِالْيَدِ: اخْتَرْتُ نَفْسِي بِوَاحِدَةٍ فَهِيَ ثَلَاثٌ) لِأَنَّهَا صِفَةُ الِاخْتِيَارَةِ، لِأَنَّ الِاخْتِيَارَةَ تَصْلُحُ جَوَابًا لِلْأَمْرِ بِالْيَدِ لِكَوْنِهِ تَمْلِيكًا كَالتَّخْيِيرِ فَصَارَ كَمَا إِذَا قَالَتْ: اخْتَرْتُ نَفْسِي مَرَّةً وَاحِدَةً، وَبِذَلِكَ يَقَعُ الثَّلَاثُ.
+p: (وَلَوْ قَالَ لَهَا: أَمْرُكِ بِيَدِكِ فَاخْتَارَتْ نَفْسَهَا) قِيلَ: لَا يَقَعُ، وَالْأَصَحُّ أَنَّهُ (يَقَعُ) وَلَوْ قَالَ لَهَا: إِنْ دَخَلْتِ الدَّارَ فَأَمْرُكِ بِيَدِكِ إِنْ طَلَّقَتْ نَفْسَهَا كَمَا وَقَعَتْ قَدَمُهَا فِيهَا طَلُقَتْ، وَإِنْ طَلُقَتْ بَعْدَمَا مَشَتْ خُطْوَتَيْنِ لَمْ تَطْلُقْ.
+t: {ancak “İşin elinde” deyip üçe niyet ederse sahihtir}; genele ve özele ihtimallidir, seçme genele ihtimalli değildir. İşin elinde olması dilde temlik bildirir; Allah Teâlâ, “O gün iş Allah’ındır” buyurur. Seçme ise dilde değil şeriatta temlik olarak bilinir, icmâ da yalnız bir talâkta kurulmuştur. Bu yüzden üçe niyet “işin elinde” sözünde sahihtir, muhayyer bırakmada değildir.
+t: ¶{“İşin elinde” sözüne cevapta “Kendimi birle seçtim” derse üçtür}; bu, seçişin niteliğidir. Seçiş, muhayyer bırakma gibi temlik olduğundan “işin elinde” sözüne cevap olmaya elverişlidir; “Kendimi bir kez seçtim” demiş gibi olur, bununla üç vâki olur.
+t: ¶{Ona “İşin elinde” der, o da kendini seçerse}, vâki olmadığı söylenmiştir, daha sahih olan {vâki olur}. Ona, “Eve girersen işin elinde” der, ayağını içeri basar basmaz kendini boşarsa boş olur, iki adım yürüdükten sonra boşarsa olmaz.
+k: “İşin elinde” sözünde kadının **bundan haberi olması** şarttır; bilmeden kendini boşarsa boş olmaz.[^1]
+k: “İşin bugün ve yarın elinde” sözünde aradaki **gece girer**; “bugün ve öbür gün” sözünde girmez, bunlar iki ayrı temliktir.[^2][^3]
+ky: رد 3/325 | bilme şartı
+ky: هن 1/239 | bugün ve yarın
+ky: رد 3/326 | bugün ve öbür gün
+bs: “Kendini boşa”
+p: (وَلَوْ قَالَ لَهَا: طَلِّقِي نَفْسَكِ فَلَهَا أَنْ تُطَلِّقَ فِي الْمَجْلِسِ) لِأَنَّ الْمَرْأَةَ لَا تَكُونُ وَكِيلَةً فِي حَقِّ نَفْسِهَا فَكَانَ تَمْلِيكًا، (وَتَقَعُ وَاحِدَةٌ رَجْعِيَّةٌ، وَلَيْسَ لَهُ أَنْ يَرْجِعَ عَنْهُ) لِأَنَّهُ تَمْلِيكٌ فِيهِ مَعْنَى التَّعْلِيقِ، لِأَنَّهُ عَلَّقَ الطَّلَاقَ بِتَطْلِيقِهَا، وَكَذَا قَوْلُهُ: أَنْتِ طَالِقٌ إِنْ شِئْتِ أَوْ أَحْبَبْتِ أَوْ هَوَيْتِ أَوْ أَرَدْتِ أَوْ رَضِيتِ، لِأَنَّ كُلَّهُ تَعْلِيقٌ بِفِعْلِ الْقَلْبِ فَهُوَ كَالْخِيَارِ.
+p: (وَإِنْ طَلَّقَتْ نَفْسَهَا ثَلَاثًا وَقَدْ أَرَادَهَا الزَّوْجُ وَقَعْنَ) لِأَنَّ مَعْنَاهُ افْعَلِي الطَّلَاقَ، وَهُوَ اسْمُ جِنْسٍ فَيَتَنَاوَلُ الْأَدْنَى مَعَ الْجَمِيعِ كَسَائِرِ أَسْمَاءِ الْأَجْنَاسِ فَتَصِحُّ نِيَّةُ الثَّلَاثِ وَيَنْصَرِفُ إِلَى الْأَدْنَى عِنْدَ عَدَمِهَا عَلَى مَا مَرَّ (وَلَا تَصِحُّ نِيَّةُ الثِّنْتَيْنِ ‹ز›) لِأَنَّهُ عَدَدٌ؛
+p: خِلَافًا لَزُفَرَ وَقَدْ بَيَّنَّاهُ، (إِلَّا أَنْ تَكُونَ أَمَةً فَيَصِحُّ) لِأَنَّهُ الْجِنْسُ فِي حَقِّهَا (وَلَوْ كَانَتْ حُرَّةً وَقَدْ طَلَّقَهَا وَاحِدَةً لَا تَصِحُّ نِيَّةُ الثِّنْتَيْنِ) لِأَنَّهُ لَيْسَ بِجِنْسٍ فِي حَقِّهَا.
+p: (وَلَوْ قَالَتْ: أَبَنْتُ نَفْسِي طَلُقَتْ وَاحِدَةً رَجْعِيَّةً) لِأَنَّ الْإِبَانَةَ مِنْ أَلْفَاظِ الطَّلَاقِ، إِلَّا أَنَّهَا زَادَتْ فِيهَا وَصْفَ الْإِبَانَةِ فَيَلْغُو، كَمَا إِذَا قَالَتْ طَلَّقْتُ نَفْسِي بَائِنَةً. وَعَنْ أَبِي حَنِيفَةَ: لَا يَقَعُ شَيْءٌ لِأَنَّهَا أَتَتْ بِغَيْرِ مَا فُوِّضَ إِلَيْهَا، وَيَتَقَيَّدُ بِالْمَجْلِسِ كَمَا فِي الْمُخَيَّرَةِ لِأَنَّهُ تَمْلِيكٌ أَيْضًا.
+p: (وَلَوْ قَالَ لَهَا: أَمْرُكِ بِيَدِكِ، فَقَالَتْ: أَنْتَ عَلَيَّ حَرَامٌ، أَوْ أَنْتَ مِنِّي بَائِنٌ، أَوْ أَنَا عَلَيْكَ حَرَامٌ، أَوْ أَنَا مِنْكَ بَائِنٌ، فَهُوَ جَوَابٌ وَطَلُقَتْ) لِأَنَّ هَذِهِ الْأَلْفَاظَ تُفِيدُ الطَّلَاقَ كَمَا إِذَا قَالَتْ طَلَّقْتُ نَفْسِي، وَلَوْ قَالَتْ: أَنْتَ مِنِّي طَالِقٌ لَمْ يَقَعْ شَيْءٌ.
+t: {Ona “Kendini boşa” derse kadın mecliste kendini boşayabilir}; kadın kendi hakkında vekil olmaz, bu temliktir. {Bir ric‘î vâki olur, koca bundan dönemez}; içinde bağlama mânâsı olan bir temliktir, talâkı onun boşamasına bağlamıştır. “Dilersen, istersen, seversen, arzu edersen, razı olursan boşsun” sözü de böyledir; hepsi kalbin fiiline bağlamadır, muhayyerlik gibidir.
+t: ¶{Kocası üçü kastettiği hâlde kendini üç kez boşarsa vâki olur}; mânâsı “talâk fiilini yap” demektir, o cins ismidir, bütün cins isimleri gibi en azı ve hepsini içerir. Üçe niyet sahihtir, geçtiği üzere niyetsiz en azına yorulur. {İkiye niyet sahih değildir ‹ز›}, sayıdır;
+t: ¶Züfer ayrılır, bunu açıkladık. {Ancak cariye ise sahihtir}, onun hakkında cinsin tamamı odur. {Hür olup onu bir kez boşamışsa ikiye niyet sahih değildir}; onun hakkında cinsin tamamı değildir.
+t: ¶{“Kendimi ayırdım” derse bir ric‘î boş olur}; ayırmak talâk sözlerindendir, ancak ona bâinlik niteliğini katmıştır, “Kendimi bâin olarak boşadım” demesi gibi hükümsüzdür. Ebû Hanîfe’den bir şey vâki olmadığı nakledilir; kendisine bırakılandan başkasını yapmıştır. Muhayyer bırakılanda olduğu gibi meclise bağlıdır, o da temliktir.
+t: ¶{Ona “İşin elinde” der, o da “Sen bana haramsın”, “Sen benden bâinsin”, “Ben sana haramım” veya “Ben senden bâinim” derse cevaptır, boş olur}; bu sözler “Kendimi boşadım” demesi gibi talâk bildirir. “Sen benden boşsun” derse bir şey vâki olmaz.
+k: **Harfler.** ‹ز› “Kendini boşa” sözünde ikiye niyetin sahih olmaması, Züfer’e göre sahihtir: **Züfer** ayrılır.
+k: “Kendini boşa” sözüne kadın **“Kendimi seçtim”** diye cevap verirse boş olmaz; seçme, talâk sözü değildir.[^1]
+k: “Kumanı boşa” demek ise **vekâlettir**; meclise bağlı değildir, koca dönebilir.[^2]
+tb: Üç söz arasındaki fark
+| Söz | Vâki olan | Üçe niyet |
+| “Seç” | Bir bâin | Sahih değil |
+| “İşin elinde” | Bâin | Sahih |
+| “Kendini boşa” | Bir ric‘î | Sahih |
+ky: هن 1/240 | seçtim cevabı
+ky: رد 3/317 | kuma hakkında
+oz: Üç kez “Seç” sözüne “ilkini” cevabı Ebû Hanîfe’ye göre üç, ikisine göre birdir; fetva ikisinindir.
+oz: “İşin elinde” sözünde üçe niyet sahihtir.
+oz: “Kendini boşa” sözüyle bir ric‘î olur, koca bundan dönemez.
+oz: Üçü de meclisle sınırlıdır.
+al: Karıma “Kendini boşa” dedim, sonra vazgeçtim. | O mecliste kendini boşayabilir, dönemezsin.
+al: “İşin elinde” dedim, haberi yokken kendini boşamış. | Vâki olmaz.
+al: Kocam “Kendini boşa” dedi, “Kendimi ayırdım” dedim. | Bir ric‘î olur.
+al: “Seç” dedi, “Kendimi veya kocamı” dedim. | Talâk olmaz, hakkın da biter.
+s: “Kendini boşa” niçin vekâlet değildir? | Kadın kendi hakkında vekil olmaz | Şahit yoktur | Mehir vardır | Söz kısadır || Temliktir, meclise bağlıdır.
+s: “İşin elinde” niçin üçe elverir? | Genele de ihtimallidir | Uzundur | Emirdir | Örftür || Temlik için konmuştur.
+s: Ebû Hanîfe “ilkini” sözünü niçin saymaz? | Mülkte toplananda sıra yoktur | Kısadır | Kadın yanılır | Koca susar || Yalnız “seçtim” sözü kalır.
+s: “Kendimi ayırdım” niçin ric‘îdir? | Bâinlik niteliği hükümsüz kalır | Koca ister | Kadın küçüktür | İddet yoktur || Kadına bırakılan açık talâktır.
+
+# 3-083
+## تَعْلِيقُ الطَّلَاقِ بِالْمَشِيئَةِ | Talâkı dilemeye bağlama
+g: “Dilediğin vakit”, “her diledikçe”, “dilediğin gibi” sözleri kadına ne verir? Başkasına “Karımı boşa” denirse?
+bs: Vakit sözleri ve başkasına bırakma
+p: (وَلَوْ قَالَتْ: أَنَا مِنْكَ طَالِقٌ أَوْ أَنَا طَالِقٌ، وَقَعَ) لِأَنَّ الْمَرْأَةَ تُوصَفُ بِالطَّلَاقِ دُونَ الرِّجَالِ، (وَلَوْ قَالَ لَهَا: طَلِّقِي نَفْسَكِ مَتَى شِئْتِ، أَوْ مَتَى مَا شِئْتِ، أَوْ إِذَا شِئْتِ، أَوْ إِذَا مَا شِئْتِ لَا يَتَقَيَّدُ بِالْمَجْلِسِ) لِأَنَّهَا لِعُمُومِ الْأَوْقَاتِ كَأَنَّهُ قَالَ: فِي أَيِّ وَقْتٍ شِئْتِ،
+p: وَهَذَا فِي مَتَى و مَتَى مَا ظَاهِرٌ، وَأَمَّا إِذَا و إِذَا مَا فَقَدَ سَبَقَ الْكَلَامُ فِيهِ وَالْعُذْرُ عَنْهُ، (وَلَوْ رَدَّتْهُ لَا يَرْتَدُّ) لِأَنَّهُ مَلَّكَهَا الطَّلَاقَ فِي أَيِّ وَقْتٍ شَاءَتْ فَلَمْ يَكُنْ تَمْلِيكًا قَبْلَ الْمَشِيئَةِ فَلَا يَرْتَدُّ بِالرَّدِّ، (وَكَذَا لَوْ قَالَ لِغَيْرِهِ: طَلِّقِ امْرَأَتِي) لَا يَتَقَيَّدُ بِالْمَجْلِسِ لِأَنَّهُ تَوْكِيلٌ.
+p: (وَلَوْ قَالَ لَهُ: إِنْ شِئْتَ، اقْتَصَرَ عَلَى الْمَجْلِسِ ‹ز›)، وَقَالَ زُفَرُ: هُوَ وَالْأَوَّلُ سَوَاءٌ لِأَنَّهُ تَوْكِيلٌ كَمَا إِذَا سَكَتَ عَنِ الْمَشِيئَةِ. وَلَنَا أَنَّهُ تَمْلِيكٌ حَيْثُ عَلَّقَهُ بِالْمَشِيئَةِ، وَالْمَالِكُ يَتَصَرَّفُ بِالْمَشِيئَةِ، وَالتَّمْلِيكُ يَقْتَصِرُ عَلَى الْمَجْلِسِ لِمَا عُرِفَ، وَلَوْ قَالَ لَهَا: أَنْتِ طَالِقٌ إِنْ أَحْبَبْتِ،
+p: فَقَالَتْ: شِئْتُ، وَقَعَ، وَلَوْ قَالَ: إِنْ شِئْتِ فَقَالَتْ أَحْبَبْتُ لَا يَقَعُ، وَالْفَرْقُ أَنَّ الْمَشِيئَةَ إِرَادَةٌ وَإِيجَابٌ وَفِيهَا مَعْنَى الْمَحَبَّةِ وَزِيَادَةٌ، فَقَدْ وُجِدَ الشَّرْطُ فِي الْأُولَى وَزِيَادَةٌ، وَالْمَحَبَّةُ لَيْسَ فِيهَا إِيجَابٌ فَلَمْ يُوجَدْ فِي الْمَسْأَلَةِ الثَّانِيَةِ الْمَشِيئَةُ بِتِلْكَ الصِّفَةِ فَلَمْ يُوجَدِ الشَّرْطُ.
+t: {Kadın “Ben senden boşum” veya “Ben boşum” derse vâki olur}; talâkla kadın nitelenir, erkek nitelenmez. {Ona “Dilediğin vakit kendini boşa” derse}, Arapça vakit bildiren dört sözün hangisiyle olursa olsun {meclise bağlı değildir}; bunlar vakitlerin genelliği içindir, “Hangi vakit dilersen” demiş gibidir.
+t: ¶Bu “metâ” ve “metâ mâ”da açıktır; “iz” ve “iz mâ”da söz ve özrü geçti. {Reddetse de reddolmaz}; ona dilediği vakitte talâkı temlik etmiştir, dilemeden önce temlik yoktur, retle reddolmaz. {Başkasına “Karımı boşa” demesi de böyledir}, meclise bağlı değildir, vekâlettir.
+t: ¶{Ona “Dilersen” derse meclisle sınırlıdır ‹ز›.} Züfer der ki: Bu ile ilki eşittir; dilemeyi anmaması gibi vekâlettir. Bizim delilimiz şudur: Dilemeye bağladığı için temliktir; dilemeyle tasarruf eden mâliktir, temlik bilindiği üzere meclisle sınırlıdır. Karısına, “Seversen boşsun” der,
+t: ¶o da “Diledim” derse vâki olur. “Dilersen” der, o da “Sevdim” derse olmaz. Farkı şudur: Dilemek istemek ve gerekli kılmaktır, içinde sevgi ve fazlası vardır; ilkinde şart fazlasıyla bulunmuştur. Sevgide gerekli kılmak yoktur; ikinci meselede dileme o nitelikle bulunmamış, şart bulunmamıştır.
+k: **Harfler.** ‹ز› başkasına “dilersen boşa” sözünün meclisle sınırlı olması, Züfer’e göre sınırlı değildir: **Züfer** ayrılır.
+k: Başkasına “Karımı boşa” diyen bundan **dönebilir**; “dilersen” eklerse dönemez.[^1][^2]
+ky: هن 1/241 | vekâletten dönme
+ky: رد 3/333 | dileme eklenirse
+bs: “Her diledikçe” ve sayıda uymama
+p: (وَلَوْ قَالَ لَهَا: طَلِّقِي نَفْسَكِ كُلَّمَا شِئْتِ فَلَهَا أَنْ تُفَرِّقَ الثَّلَاثَ) لِأَنَّ كُلَّمَا تَقْتَضِي تَكْرَارَ الْفِعْلِ، وَيَقْتَصِرُ عَلَى الْمَمْلُوكِ مِنَ الطَّلَاقِ فِي النِّكَاحِ الْقَائِمِ حَتَّى لَوْ طَلَّقَهَا ثَلَاثًا وَعَادَتْ إِلَيْهِ بَعْدَ زَوْجٍ آخَرَ لَا تَمْلِكُ التَّطْلِيقَ (وَلَيْسَ لَهَا أَنْ تَجْمَعَهَا) لِأَنَّهَا تُوجِبُ عُمُومَ الِانْفِرَادِ لَا عُمُومَ الِاجْتِمَاعِ، وَقَالَ زُفَرُ:
+p: لَا يَقْتَصِرُ عَلَى الْمَمْلُوكِ فِي النِّكَاحِ حَتَّى كَانَ لَهَا أَنْ تُطَلِّقَ نَفْسَهَا بَعْدَ زَوْجٍ آخَرَ عَمَلًا بِحَقِيقَةِ كَلِمَةِ كُلَّمَا وَلَنَا أَنَّهُ تَمْلِيكٌ فَلَا يَصِحُّ إِلَّا فِيمَا هُوَ فِي مِلْكِهِ، وَلَا يَمْلِكُ أَكْثَرَ مِنَ الثَّلَاثِ، وَعَلَى هَذَا، الْإِيلَاءُ إِذَا وَقَعَ بِهِ ثَلَاثُ طَلْقَاتٍ ثُمَّ عَادَتْ إِلَيْهِ لَا يَعُودُ الْإِيلَاءُ عِنْدَنَا، وَعِنْدَهُ يَعُودُ.
+p: (وَلَوْ قَالَ: طَلِّقِي نَفْسَكِ ثَلَاثًا فَطَلَّقَتْ وَاحِدَةً فَهِيَ وَاحِدَةٌ) لِأَنَّهَا أَوْقَعَتْ بَعْضَ مَا مَلَكَتْ، (وَلَوْ قَالَ: وَاحِدَةً فَطَلَّقَتْ ثَلَاثًا لَمْ يَقَعْ شَيْءٌ ‹سم›) عِنْدَ أَبِي حَنِيفَةَ، وَقَالَا: تَقَعُ وَاحِدَةٌ لِأَنَّهَا مَلَكَتِ الْوَاحِدَةَ، وَقَدْ أَتَتْ بِالزِّيَادَةِ عَلَيْهَا فَتَلْغُو كَمَا إِذَا قَالَ لَهَا: أَنْتِ طَالِقٌ أَرْبَعًا، فَإِنَّهُ يَقَعُ الثَّلَاثُ وَيَلْغُو الزَّائِدُ.
+p: وَلَهُ أَنَّ الْوَاحِدَةَ غَيْرُ الثَّلَاثِ لَفْظًا وَمَعْنًى، فَقَدْ أَتَتْ بِغَيْرِ مَا مَلَّكَهَا فَكَانَ كَلَامًا مُبْتَدَأً فَلَا يَقَعُ، بِخِلَافِ الزَّوْجِ لِأَنَّهُ يَمْلِكُ الثَّلَاثَ فَيَتَصَرَّفُ فِيهَا بِحُكْمِ الْمِلْكِ، وَالزَّائِدُ عَلَيْهَا لَغْوٌ فَبَطَلَ.
+p: (وَلَوْ قَالَ لَهَا: طَلِّقِي نَفْسَكِ وَاحِدَةً أَمْلِكُ الرَّجْعَةَ، فَقَالَتْ: طَلَّقْتُ نَفْسِي وَاحِدَةً بَائِنَةً فَهِيَ رَجْعِيَّةٌ) لِأَنَّهَا أَتَتْ بِالْأَصْلِ فَصَحَّ وَوَقَعَ مَا أَمَرَهَا بِهِ، ثُمَّ أَتَتْ بِزِيَادَةِ وَصْفٍ فَيَلْغُو إِذْ لَا حَاجَةَ إِلَيْهِ. (وَلَوْ قَالَ: وَاحِدَةً بَائِنَةً، فَقَالَتْ: طَلَّقْتُ رَجْعِيَّةً، فَهِيَ بَائِنَةٌ) لِمَا قُلْنَا.
+t: {Ona “Her diledikçe kendini boşa” derse üçü ayrı ayrı yapabilir}; bu söz fiilin tekrarını gerektirir. Kurulu nikâhtaki sahip olunan talâkla sınırlıdır; üç kez boşayıp başka kocadan sonra ona dönse boşamaya sahip olmaz. {Üçünü birlikte yapamaz}; söz tek tek olmanın genelliğini gerektirir, birlikte olmanınkini değil. Züfer der ki:
+t: ¶Nikâhta sahip olunanla sınırlı değildir, bu sözün hakikatiyle amel ederek başka kocadan sonra da kendini boşayabilir. Bizim delilimiz şudur: Temliktir, ancak mülkünde olanda sahihtir, üçten çoğuna sahip değildir. Îlâ da bunun üzerinedir; onunla üç talâk vâki olup kadın ona dönse bize göre îlâ geri dönmez, ona göre döner.
+t: ¶{“Kendini üç kez boşa” der, o da bir kez boşarsa birdir}; sahip olduğunun bir kısmını vermiştir. {“Bir kez” der, o üç kez boşarsa bir şey vâki olmaz ‹سم›}, Ebû Hanîfe’ye göredir. İkisi der ki: Bir vâki olur; bire sahip olmuş, fazlasını getirmiştir. “Sen dört kez boşsun” dediğinde üçün vâki olup fazlanın hükümsüz kalması gibi hükümsüzdür.
+t: ¶Ebû Hanîfe’nin delili şudur: Bir, lafızda da mânâda da üçten başkadır; kendisine temlik edilenden başkasını yapmıştır, yeni bir söz olur, vâki olmaz. Koca böyle değildir, üçe sahiptir, onda mülk hükmüyle tasarruf eder, fazlası hükümsüzdür, bâtıl olur.
+t: ¶{Ona “Dönüş hakkım olacak bir talâkla kendini boşa” der, o “Kendimi bir bâinle boşadım” derse ric‘îdir}; aslını yapmıştır, sahihtir, emrettiği vâki olur. Bir nitelik eklemiştir, ona ihtiyaç yoktur, hükümsüzdür. {“Bir bâinle” der, o “Ric‘î olarak boşadım” derse bâindir}, söylediğimiz sebeple.
+k: **Harfler.** ‹سم› “bir kez” denilen kadın üç kez boşarsa hiçbirinin vâki olmaması, ikisine göre bir vâkidir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Talâk kadının **dilemesine** bağlanmışsa nitelikte uymaması hâlinde de bir şey vâki olmaz.[^1]
+k: Üç talâk **ayrı ayrı** alınmamışsa kadın başka kocadan sonra kalanını “her diledikçe” sözüyle alabilir.[^2]
+ky: رد 3/335 | nitelikte uymama
+ky: رد 3/337 | kalan talâk
+bs: “Nasıl”, “ne kadar” ve “üçten dilediğini”
+p: (وَلَوْ قَالَ لَهَا: أَنْتِ طَالِقٌ كَيْفَ شِئْتِ وَقَعَتْ وَاحِدَةٌ رَجْعِيَّةٌ وَإِنْ لَمْ تَشَأْ، فَإِنْ شَاءَتْ بَائِنَةً أَوْ ثَلَاثًا وَقَدْ أَرَادَ الزَّوْجُ ذَلِكَ وَقَعَ) لِلِاتِّفَاقِ بَيْنَ إِرَادَتِهِ وَمَشِيئَتِهَا، (وَإِنِ اخْتَلَفَتْ مَشِيئَتُهَا وَإِرَادَتُهُ فَوَاحِدَةٌ ‹سم› رَجْعِيَّةٌ) لِأَنَّهَا لَمَّا خَالَفَتْهُ لَغَا تَصَرُّفُهَا فَبَقِيَ أَصْلُ الْإِيقَاعِ.
+p: وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: لَا يَقَعُ شَيْءٌ مَا لَمْ تُوقِعِ الْمَرْأَةُ فَتَشَاءُ ثَلَاثًا أَوْ وَاحِدَةً رَجْعِيَّةً أَوْ بَائِنَةً وَالْعِتْقُ عَلَى هَذَا الْخِلَافِ. لَهُمَا أَنَّهُ فَوَّضَ إِلَيْهَا التَّطْلِيقَ عَلَى أَيِّ صِفَةٍ شَاءَتْ فَوَجَبَ أَنْ يَتَعَلَّقَ بِمَشِيئَتِهَا أَصْلُ الطَّلَاقِ حَتَّى تَمْلِكَ ذَلِكَ قَبْلَ الدُّخُولِ وَبَعْدَهُ، وَلَوْ وَقَعَ بِمُجَرَّدِ إِيقَاعِهِ لَا يَمْلِكُ قَبْلَ الدُّخُولِ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ كَيْفَ لِلِاسْتِيصَافِ فَتَقْتَضِي ثُبُوتَ أَصْلِ الطَّلَاقِ، وَيَكُونُ التَّفْوِيضُ إِلَيْهَا فِي الصِّفَةِ عَمَلًا بِحَقِيقَةِ كَلِمَةِ كَيْفَ. (وَلَوْ قَالَ: أَنْتِ طَالِقٌ مَا شِئْتِ أَوْ كَمْ شِئْتِ فَلَهَا أَنْ تُطَلِّقَ نَفْسَهَا مَا شَاءَتْ) لِأَنَّهُمَا يُسْتَعْمَلَانِ لِلْعَدَدِ فَقَدْ فَوَّضَ إِلَيْهَا أَيَّ شَيْءٍ شَاءَتْ مِنَ الْعَدَدِ.
+p: (وَلَوْ قَالَ لَهَا: طَلِّقِي نَفْسَكِ مِنْ ثَلَاثٍ مَا شِئْتِ فَلَيْسَ لَهَا أَنْ تُطَلِّقَ ثَلَاثًا وَتُطَلِّقَ مَا دُونَهَا ‹سم›) وَقَالَا: لَهَا أَنْ تُطَلِّقَ ثَلَاثًا إِنْ شَاءَتْ، لِأَنَّ مَا لِلْعُمُومِ و مَنْ تُسْتَعْمَلُ لِلتَّمْيِيزِ فَيُحْمَلُ عَلَى تَمْيِيزِ الْجِنْسِ كَقَوْلِهِ: كُلْ مِنْ طَعَامِي مَا شِئْتَ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ مِنْ حَقِيقَةٌ لِلتَّبْعِيضِ، و مَا لِلتَّعْمِيمِ فَيُعْمَلُ بِهِمَا، فَجَعَلْنَا الْمُفَوَّضَ إِلَيْهَا بَعْضَ الثَّلَاثِ، لَكِنَّ بَعْضًا لَهُ عُمُومٌ وَهُوَ ثِنْتَانِ، وَإِنَّمَا تُرِكَ التَّبْعِيضُ فِي النَّظِيرِ لِدَلَالَةِ الْحَالِ، وَهُوَ إِظْهَارُ السَّمَاحَةِ وَالْكَرَمِ.
+p: وَلَوْ قَالَ: إِنْ شِئْتِ فَأَنْتِ طَالِقٌ إِذَا شِئْتِ، فَهُمَا مَشِيئَتَانِ: إِحْدَاهُمَا عَلَى الْمَجْلِسِ، وَالثَّانِيَةُ مُطْلَقَةٌ مُعَلَّقَةٌ بِالْوَقْتِ، فَإِنْ قَامَتْ بَطَلَتَا، أَمَّا الْمُؤَقَّتَةُ فَلِتَوَقُّتِهَا بِالْمَجْلِسِ، وَأَمَّا الْمُطْلَقَةُ فَلِتَعَلُّقِهَا بِهَا، وَإِنْ شَاءَتْ يَصِيرُ كَأَنَّهُ قَالَ لَهَا فِي ذَلِكَ الْوَقْتِ: أَنْتِ طَالِقٌ إِذَا شِئْتِ، وَلَوْ قِيلَ لَهُ: أَلَكَ امْرَأَةٌ؟
+t: {Ona “Nasıl dilersen boşsun” derse, dilemese de bir ric‘î vâki olur. Bâin veya üç diler, koca da onu kastetmişse vâki olur}; kocanın kastı ile onun dilemesi uymuştur. {Dilemesi ile kocanın kastı ayrılırsa bir ric‘îdir ‹سم›}; ona aykırı olunca tasarrufu hükümsüz olur, asıl talâk kalır.
+t: ¶Ebû Yûsuf ve Muhammed der ki: Kadın dileyip üç, bir ric‘î veya bâin vermedikçe bir şey vâki olmaz; âzat da bu ayrılıktadır. İkisinin delili şudur: Ona hangi nitelikte dilerse boşamayı bırakmıştır, talâkın aslı onun dilemesine bağlı olmalıdır ki birleşmeden önce de sonra da ona sahip olsun. Yalnız kocanın vermesiyle vâki olsa birleşmeden önce sahip olamaz.
+t: ¶Ebû Hanîfe’nin delili şudur: “Nasıl” sözü nitelik sormaktır, talâkın aslının sabit olmasını gerektirir. Bu sözün hakikatiyle amel edilince kadına bırakılan niteliktir. {“Dilediğin kadar” veya “kaç dilersen boşsun” derse kendini dilediği kadar boşayabilir}; bunlar sayı için kullanılır, ona sayıdan dilediğini bırakmıştır.
+t: ¶{Ona “Üçten dilediğin kadar kendini boşa” derse üç kez boşayamaz, daha azını boşar ‹سم›.} İkisi der ki: Dilerse üç kez boşayabilir; Arapça “mâ” genellik içindir, “min” ayırt etmek için kullanılır, “Yemeğimden dilediğin kadar ye” gibi cinsi ayırt etmeye yorulur.
+t: ¶Ebû Hanîfe’nin delili şudur: “Min” bir kısmını bildirmede, “mâ” genellikte hakikattir, ikisiyle amel edilir. Kadına bırakılanı üçün bir kısmı kıldık, ancak genelliği olan bir kısım, o da ikidir. Benzerinde bir kısım mânâsı hâlin delâletiyle bırakılmıştır; o da cömertlik ve ikram göstermektir.
+t: ¶“Dilersen, dilediğin vakit boşsun” derse bunlar iki dilemedir: biri mecliste, öbürü mutlaktır, vakte bağlıdır. Kalkarsa ikisi de bâtıl olur; süreli olan meclisle süreli olduğundan, mutlak olan ona bağlı olduğundan. Dilerse sanki o vakit ona “Dilediğin vakit boşsun” demiş olur.
+k: **Harfler.** ‹سم› “nasıl dilersen” sözünde dileme ile kasıt ayrılınca bir ric‘î olması, ikisine göre kadın dilemedikçe bir şey vâki değildir: **Ebû Yûsuf ile Muhammed** ayrılır; ‹سم› “üçten dilediğin kadar” sözünde üçün boşanamaması, ikisine göre üç de boşanabilir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: “Nasıl dilersen” sözünde koca **bir şeye niyet etmemişse** kadının dilediğine bakılır.[^1]
+k: “Dilediğin kadar” sözünde kadın **meclisten kalkarsa veya reddederse** iş biter.[^2]
+tb: Dileme sözleri
+| Söz | Meclis | Ne verir? |
+| “Dilersen” | Sınırlı | Bir |
+| “Dilediğin vakit” | Sınırsız | Bir |
+| “Her diledikçe” | Sınırsız | Üç, ayrı ayrı |
+| “Dilediğin kadar” | Sınırlı | Dilediği sayı |
+| “Üçten dilediğin” | Sınırlı | İki; ikisi: üç |
+ky: هن 1/243 | niyetsiz hâl
+ky: رد 3/339 | kalkma ve ret
+oz: Vakit bildiren sözle bırakılan talâk meclisle bitmez, retle düşmez.
+oz: Başkasına “Karımı boşa” vekâlettir; “dilersen” eklenirse temliktir.
+oz: “Her diledikçe” sözü bu nikâhtaki üç talâkla sınırlıdır.
+oz: “Bir kez” denilen üç kez boşarsa Ebû Hanîfe’ye göre hiçbiri vâki olmaz.
+oz: “Nasıl dilersen” sözünde Ebû Hanîfe’ye göre talâkın aslı hemen vâkidir.
+al: Arkadaşıma “Karımı boşa” dedim, vazgeçtim. | Boşamadan önce dönebilirsin.
+al: Kocam “Dilediğin vakit kendini boşa” dedi, “İstemem” dedim. | Hakkın yine sürer.
+al: “Bir kez boşa” dedi, üç kez boşadım. | Ebû Hanîfe’ye göre bir şey olmaz, ikisine göre bir vâkidir.
+al: “Seversen boşsun” dedi, “Diledim” dedim. | Vâkidir.
+s: “Sevdim” cevabı “dilersen”e niçin yetmez? | Sevgide gerekli kılmak yoktur | Kısadır | Kalptedir | Örf yoktur || Dileme daha kuvvetlidir.
+s: Vekil niçin mecliste kalmak zorunda değildir? | Başkası adına iş görür | Uzaktadır | Şahittir | Mâliktir || Temlikte meclis aranır.
+s: “Her diledikçe” ile üç talâk birden niçin verilmez? | Söz tek tek olmayı bildirir | Koca istemez | Mehir düşer | Yasaktır || Birlikte olmayı bildirmez.
+s: Koca “dört kez” derse üçü niçin vâkidir? | Üçe mülküyle sahiptir | Söz şakadır | Dört yakındır | Kadın ister || Fazlası hükümsüzdür.
+
+# 3-084
+## أَلْفَاظٌ مُتَفَرِّقَةٌ وَكِتَابَةُ الطَّلَاقِ | Çeşitli sözler ve talâkın yazılması
+g: “Karım yok” demek talâk mıdır? Soruya “evet” demek? Mektupla talâk ne zaman vâki olur?
+bs: Nikâhı inkâr ve cevap sözleri
+p: فَقَالَ: لَا وَنَوَى الطَّلَاقَ وَقَعَ، ذَكَرَهُ فِي الْمُحِيطِ وَقَالَ: هُوَ الصَّحِيحُ، وَكَذَا لَوْ قَالَتْ: لَسْتَ لِي بِزَوْجٍ، فَقَالَ الزَّوْجُ: صَدَقْتِ وَنَوَى الطَّلَاقَ. وَكَذَا قَوْلُهُ: لَسْتِ لِي بِامْرَأَةٍ، أَوْ مَا أَنْتِ لِي بِامْرَأَةٍ، أَوْ لَسْتُ لَكِ بِزَوْجٍ، أَوْ مَا أَنَا لَكِ بِزَوْجٍ وَنَوَى الطَّلَاقَ يَقَعُ، وَقَالَا: لَا يَقَعُ لِأَنَّهُ إِخْبَارٌ كَذِبٌ فَلَا يَقَعُ وَإِنْ نَوَى.
+p: وَلَهُ أَنَّهُ يَحْتَمِلُ الطَّلَاقَ بِالْإِضْمَارِ تَقْدِيرُهُ: لَسْتِ لِي بِامْرَأَةٍ لِأَنِّي طَلَّقْتُكِ، وَإِذَا احْتَمَلَ ذَلِكَ وَنَوَاهُ صَحَّتْ نِيَّتُهُ فَيَقَعُ الطَّلَاقُ، وَلَوْ قَالَ لَهُ آخَرُ: هَلِ امْرَأَتُكَ إِلَّا طَالِقٌ؟
+p: فَقَالَ الزَّوْجُ: لَا، طَلُقَتْ، وَلَوْ قَالَ: نَعَمْ، لَا تَطْلُقُ، لِأَنَّ قَوْلَهُ: نَعَمْ مَعْنَاهُ نَعَمْ، امْرَأَتِي غَيْرُ طَالِقٍ، وَقَوْلُهُ: لَا، مَعْنَاهُ لَيْسَ امْرَأَتِي إِلَّا طَالِقٌ، وَلَوْ قَالَ لِامْرَأَتِهِ: قُولِي أَنَا طَالِقٌ لَمْ تَطْلُقْ حَتَّى تَقُولَ لِأَنَّهُ أَمْرٌ بِالْإِنْشَاءِ.
+p: وَلَوْ قَالَ لِغَيْرِهِ: قُلْ لِامْرَأَتِي إِنَّهَا طَالِقٌ طَلُقَتْ قَالَ أَوْ لَمْ يَقُلْ، لِأَنَّهُ أَمَرَهُ بِالْإِخْبَارِ وَأَنَّهُ يَسْتَدْعِي سَبْقَ الْمُخْبَرِ بِهِ، وَلَوْ قَالَ لَهُ آخَرُ: إِنْ لَمْ تَقْضِ حَقِّي الْيَوْمَ فَامْرَأَتُكَ طَالِقٌ، قَالَ: نَعَمْ. وَأَرَادَ جَوَابَهُ انْعَقَدَتْ يَمِينُهُ، لِأَنَّ الْجَوَابَ يَسْتَدْعِي إِعَادَةَ السُّؤَالِ، فَكَأَنَّهُ قَالَ: نَعَم، امْرَأَتِي طَالِقٌ إِنْ لَمْ أَقْضِ حَقَّكَ.
+p: وَلَوْ قَالَ لَهَا: اعْتَدِّي اعْتَدِّي اعْتَدِّي، وَقَالَ: نَوَيْتُ وَاحِدَةً صُدِّقَ دِيَانَةً وَيَقَعُ ثَلَاثًا فِي الْقَضَاءِ، وَلَوْ قَالَ: عَنَيْتُ بِالثَّانِيَةِ الْعِدَّةَ صُدِّقَ قَضَاءً، وَلَوْ قَالَ: نَوَيْتُ بِالْأُولَى طَلَاقًا وَلَمْ أَنْوِ بِالثَّانِيَةِ وَالثَّالِثَةِ شَيْئًا فَهِيَ ثَلَاثٌ لِأَنَّهُمَا فِي حَالِ مُذَاكَرَةِ الطَّلَاقِ فَتَتَعَيَّنُ لَهُ.
+t: Ona “Karın var mı?” denir, o da talâka niyet ederek “Hayır” derse vâki olur; bunu el-Muhît’te anmış ve sahih olanın bu olduğunu söylemiştir. Kadın “Sen benim kocam değilsin” der, koca “Doğru söyledin” deyip talâka niyet ederse de böyledir. “Sen benim karım değilsin”, “ben senin kocan değilim” sözleriyle talâka niyet ederse de vâki olur. İkisi der ki: Olmaz; yalan haberdir, niyet etse de vâki olmaz.
+t: ¶Ebû Hanîfe’nin delili şudur: Gizli sözle talâka ihtimali vardır; mânâsı “Sen benim karım değilsin, çünkü seni boşadım” demektir. İhtimalli olup niyet edince niyeti sahihtir, talâk vâki olur. Biri ona, “Senin karın boştan başka bir şey midir?” der,
+t: ¶koca “Hayır” derse boş olur, “Evet” derse olmaz. “Evet” sözünün mânâsı “Evet, karım boş değildir”, “Hayır”ın mânâsı “Karım ancak boştur” demektir. Karısına, “De ki: Ben boşum” derse o söyleyinceye kadar boş olmaz; bu, sözü kurmayı emretmektir.
+t: ¶Başkasına, “Karıma söyle, o boştur” derse söylesin söylemesin boş olur; haber vermeyi emretmiştir, bu haber verilenin önceden olmasını gerektirir. Biri ona, “Bugün hakkımı ödemezsen karın boştur” der, o da ona cevap kastıyla “Evet” derse yemini kurulmuştur; cevap sorunun tekrarını gerektirir, “Evet, hakkını ödemezsem karım boştur” demiş gibidir.
+t: ¶Ona, “İddet bekle, iddet bekle, iddet bekle” deyip “Bire niyet ettim” derse Allah ile arasında doğrulanır, hükümde üç vâki olur. “İkinciyle iddeti kastettim” derse hükümde doğrulanır. “İlkiyle talâka niyet ettim, ikinci ve üçüncüyle bir şeye niyet etmedim” derse üçtür; ikisi talâkın konuşulduğu hâldedir, talâk için belirlenirler.
+k: Bir şeye niyet etmediği **bütün sözlerde** ise talâk yoktur; hâl, ancak ilkiyle talâka niyet edince talâk konuşması olur.[^1]
+kd: “Karın var mı?” sorusuna “Hayır” diyenin hükmünde fetva metni başka bir kaydı esas alır: soru veya yemin varsa niyet etse de talâk **görüş birliğiyle** vâki olmaz.[^2]
+ky: هن 1/236 | hiçbirine niyet etmeme
+ky: رد 3/283 | soruya cevap
+bs: Yazıyla talâk
+p: وَمِنَ الْكِنَايَاتِ الْكِتَابَةُ، فَإِذَا كَتَبَ طَلَاقَ امْرَأَتِهِ فِي كِتَابٍ أَوْ لَوْحٍ أَوْ عَلَى حَائِطٍ أَوْ أَرْضٍ لَا يَقَعُ إِلَّا بِنِيَّةٍ.
+p: وَأَصْلُهُ أَنَّ الْكِتَابَةَ حُرُوفٌ مَنْظُومَةٌ تَدُلُّ عَلَى مَعَانٍ مَفْهُومَةٍ كَالْكَلَامِ، وَكُتُبُ رَسُولِ اللَّهِ ﷺ قَامَتْ مَقَامَ قَوْلِهِ فِي الدُّعَاءِ إِلَى الْإِسْلَامِ حَتَّى وَجَبَ عَلَى كُلِّ مِمَّنْ بَلَغَتْهُ، فَنَقُولُ: إِذَا كَتَبَ مَا لَا يَسْتَبِينُ أَوْ كَتَبَ فِي الْهَوَاءِ فَلَيْسَ بِشَيْءٍ، لِأَنَّ مَا لَا يَسْتَبِينُ فِي الْكِتَابَةِ كَالْمَجْمَجَةِ وَالْكَلَامِ الْغَيْرِ الْمَفْهُومِ.
+p: وَإِذَا كَتَبَ مَا يَسْتَبِينُ فَلَا يَخْلُو إِمَّا إِنْ كَانَ عَلَى وَجْهِ الْمُخَاطَبَةِ أَوْ لَا، فَإِنْ لَمْ يَكُنْ عَلَى وَجْهِ الْمُخَاطَبَةِ مِثْلَ أَنْ يَكْتُبَ: امْرَأَتُهُ طَالِقٌ. فَإِنَّهُ يَتَوَقَّفُ عَلَى النِّيَّةِ، لِأَنَّ الْكِتَابَةَ تَقُومُ مَقَامَ الْكَلَامِ كَالْكِتَابَةِ مَعَ الصَّرِيحِ، وَإِنْ كَتَبَ عَلَى وَجْهِ الْخِطَابِ وَالرِّسَالَةِ مِثْلَ أَنْ يَقُولَ: يَا فُلَانَةُ أَنْتِ طَالِقٌ، أَوْ إِذَا وَصَلَ إِلَيْكِ كِتَابِي فَأَنْتِ طَالِقٌ،
+p: فَإِنَّهُ يَقَعُ بِهِ الطَّلَاقُ مِنْ غَيْرِ نِيَّةٍ، وَلَا يُصَدَّقُ أَنَّهُ مَا نَوَى لِأَنَّهُ ظَاهِرٌ فِيهِ، ثُمَّ إِنْ كَانَ بِغَيْرِ تَعْلِيقٍ وَقَعَ لِلْحَالِ كَأَنَّهُ قَالَ لَهَا: أَنْتِ طَالِقٌ، وَإِنْ كَانَ مُعَلَّقًا بِأَنْ كَتَبَ: إِذَا جَاءَكِ كِتَابِي فَأَنْتِ طَالِقٌ لَا يَقَعُ حَتَّى يَصِلَ إِلَيْهَا، لِأَنَّهُ عَلَّقَ الْوُقُوعَ بِشَرْطٍ فَلَا يَقَعُ قَبْلَهُ، كَمَا إِذَا عَلَّقَهُ بِدُخُولِ الدَّارِ،
+t: Yazı da kinayelerdendir. Karısının talâkını bir kâğıda, levhaya, duvara veya yere yazarsa ancak niyetle vâki olur.
+t: ¶Aslı şudur: Yazı, konuşma gibi anlaşılır mânâlara delâlet eden dizilmiş harflerdir. Hz. Peygamber’in mektupları İslâm’a çağırmada sözünün yerini tutmuş, ulaştığı herkese gerekli olmuştur. Deriz ki: Okunmayan bir şey yazar veya havaya yazarsa bir şey değildir; okunmayan yazı, mırıldanma ve anlaşılmaz söz gibidir.
+t: ¶Okunan yazarsa ya hitap yoluyla olur ya olmaz. Hitap yoluyla değilse, mesela “Karısı boştur” diye yazarsa niyete bağlıdır; yazı, kinayenin açık söze göre durumu gibi sözün yerine geçer. Hitap ve mektup yoluyla yazarsa, mesela “Ey falan, sen boşsun” veya “Mektubum sana ulaşınca boşsun” derse
+t: ¶bununla niyetsiz talâk vâki olur, niyet etmediğinde doğrulanmaz; bunda açıktır. Bağlamasızsa ona “Sen boşsun” demiş gibi hemen vâki olur. Bağlıysa, “Mektubum sana gelince boşsun” diye yazmışsa ulaşıncaya kadar vâki olmaz; vâki olmayı bir şarta bağlamıştır, eve girmeye bağlaması gibi ondan önce olmaz.
+k: Suya yazmak gibi **iz bırakmayan** yazıyla niyet etse de vâki olmaz.[^1]
+k: Mektupta talâkın dışında tuttuğu kadınlardan birinin **adını silip** gönderenin o kadını boş olmaz; sözün yazıldığı andaki hâline bakılır.[^2]
+tb: Yazıyla talâk
+| Yazı | Hüküm |
+| Havaya, suya | Vâki olmaz |
+| Okunan, hitapsız | Niyetle vâki |
+| Mektup, şartsız | Hemen vâki |
+| Mektup, “ulaşınca” | Ulaşınca vâki |
+ky: رد 3/246 | iz bırakmayan yazı
+ky: رد 3/247 | mektup hakkında
+oz: “Sen karım değilsin” sözü Ebû Hanîfe’ye göre niyetle talâktır, ikisine göre değildir.
+oz: Cevap, soruyu tekrar etmek sayılır.
+oz: Okunan yazı kinayedir, hitaplı mektup açık söz gibidir.
+oz: Ulaşmaya bağlanan mektupla talâk, mektup gelmeden vâki olmaz.
+al: Karıma mektupta şartsız “Sen boşsun” yazdım. | Hitaplı yazıdır, niyetsiz vâkidir.
+al: Duvara “Karım boştur” yazdım, niyetim yoktu. | Vâki olmaz.
+al: Alacaklı “Ödemezsen karın boştur” dedi, “Evet” dedim. | Yeminin kurulmuştur.
+al: Karıma, “De ki: Ben boşum” dedim, demedi. | Vâki olmaz.
+s: Hitaplı mektupta niyet niçin sorulmaz? | Açık söz yerindedir | Kâğıt pahalıdır | Postacı şahittir | Kadın okur || Talâkta açıktır.
+s: “Karıma söyle, o boştur” niçin hemen vâkidir? | Haber, olmuş şeyi bildirir | Vekâlettir | Şarttır | Yemindir || Emredilen haber vermektir.
+s: Hz. Peygamber’in mektupları neye delildir? | Yazının söz yerine geçtiğine | Mektubun haramlığına | Talâka | Yemine || Ulaştığı herkesi bağlamıştır.
+s: Üç kez “İddet bekle” diyen ikinciyle neyi kastederse doğrulanır? | İddeti | Mehri | Nafakayı | Şartı || Sözün hakikat mânâsıdır.
 
