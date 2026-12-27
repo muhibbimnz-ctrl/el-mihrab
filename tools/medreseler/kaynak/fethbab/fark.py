@@ -12,7 +12,7 @@ for i in range(len(glob.glob('data/medreseler/serh/fethbab/*.json'))):
         if o.get('h'):U+=nz(o['h'][0])
         for c in o['c']:
             for x in c:U+=nz(x[1])
-H=H[:len(U)+400]
+H=H[:len(U)+900]
 # hız: iki metinde de bir kere geçen 12 kelimelik parçalar dayanak alınır, araları ayrı ayrı karşılaştırılır (sonuç aynıdır)
 from collections import Counter
 G=12;gu=[' '.join(U[i:i+G]) for i in range(len(U)-G+1)];gh=[' '.join(H[i:i+G]) for i in range(len(H)-G+1)]
