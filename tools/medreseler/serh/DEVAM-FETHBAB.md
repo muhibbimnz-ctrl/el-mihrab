@@ -272,11 +272,228 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-252 | Hedy: hangi hayvan, nerede, ne zaman; etinin yenmesi | 1/737–739 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-253 | Hedye binmek, sağmak; yolda helâk olan yahut kusurlanan hedy | 1/739–741 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-254 | Vakfe günü hakkında şahitlik; yürüyerek hac adağı | 1/741–743 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-001 | Nikâh: mânâsı ve hükmü | 2/3–5 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-002 | Akdin sözleri: icap ve kabul | 2/5–6 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-003 | Nikâhta şahitler | 2/6–10 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-004 | Nikâhlanması haram olanlar: nesep, sıhriyet ve süt | 2/10–13 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-005 | Hürmet-i musâhere: zina, dokunma ve bakma | 2/13–15 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-006 | Bir arada nikâhlanamayan kadınlar | 2/16–18 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-007 | Ehl-i kitap, cariye ve ihramlı kadınla nikâh | 2/18–22 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-008 | Zinadan hamile kadının nikâhı; şigār | 2/22–24 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-009 | Sahih olmayan nikâhlar | 2/24–27 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-010 | Müt‘a ve süreli nikâh | 2/27–29 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-011 | Velîler ve denkler: hür kadının kendi nikâhı | 2/30–32 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-012 | Ergin kızın izni | 2/32–35 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-013 | Kızın sözü ve küçüklerin nikâhı | 2/35–39 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-014 | Velîlerin sırası | 2/39–42 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-015 | Denklik: nesep | 2/42–45 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-016 | Denklik: Müslümanlık, hürlük, dindarlık, mal ve meslek | 2/45–48 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-017 | Fudûlînin nikâhı ve tek kişinin akdetmesi | 2/48–50 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-018 | Mehrin en azı | 2/51–52 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-019 | Mehrin tamamı ve sahih halvet | 2/52–55 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-020 | Zifaftan önce boşama: yarım mehir ve müt‘a | 2/55–57 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-021 | Mehir anılmadan yahut geçersiz mehirle nikâh | 2/57–59 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-022 | Kesin olmayan ve şarta bağlanan mehir | 2/59–61 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-023 | Fâsit nikâh ve mehr-i mislin ölçüsü | 2/61–63 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-024 | Mehre kefil olmak; peşin ve ertelenmiş mehir | 2/63–65 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-025 | Gönderilen hediye ve çeyiz | 2/66–66 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-026 | Kölenin ve cariyenin nikâhı | 2/66–68 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-027 | Azat edilen cariyenin muhayyerliği | 2/69–70 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-028 | Azil ve oğlun cariyesi | 2/70–72 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-029 | Kâfirlerin nikâhı | 2/72–74 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-030 | Eşlerden birinin Müslüman olması | 2/74–76 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-031 | Hicret eden kadının nikâhı | 2/76–77 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-032 | Eşlerin dinden dönmesi; dörtten fazla kadınla evliyken Müslüman olmak | 2/77–79 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-033 | Kasm: eşler arasında geceleri bölüştürmek | 2/79–82 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-034 | Süt emmenin haram kılması: miktar ve süre | 2/83–85 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-035 | Süt emmeyle kimlerin haram olduğu | 2/85–87 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-036 | Talâkın mânâsı ve kimin talâkının vâki olduğu | 2/88–91 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-037 | Talâkın sünnete uygun olanı ve bid‘at olanı | 2/91–93 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-038 | Üç talâkı bir arada vermek; hayızda boşayanın dönmesi | 2/93–95 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-039 | Talâkın sayısı kadına göredir | 2/95–96 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-040 | Sarih talâk lafızları | 2/96–98 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-041 | Talâkı kadının bir kısmına izafe etmek; talâkın bir kısmı ve sınır bildirmek | 2/98–100 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-042 | Talâkı yere ve zamana izafe etmek | 2/100–102 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-043 | Boşamamaya bağlanan talâk; “gün” sözü | 2/102–104 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-044 | Zifaftan önce üç talâk; sayı ve parmakla işaret | 2/104–107 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-045 | Talâkı şiddet ve büyüklükle vasıflamak | 2/107–108 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-046 | Kinaye lafızlar | 2/108–111 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-047 | Tefvîz: talâkı kadına yahut başkasına bırakmak | 2/111–113 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-048 | “Seç” ve “işin elindedir” sözleri | 2/113–116 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-049 | Dilemeye bağlanan talâk | 2/116–118 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-050 | Talâkı şarta bağlamak: mülk yahut mülke izafe | 2/118–120 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-051 | Bağlama lafızları; mülkün kalkması; “her … -dıkça” | 2/120–122 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-052 | Şartta ihtilaf; hayız, oruç, doğum ve iki şart | 2/122–124 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-053 | Üçü derhal vermenin bağlamayı bozması; “inşallah” demek | 2/124–125 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-054 | Ölüm hastasının talâkı | 2/125–129 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-055 | Ric‘at: boşanan karısına dönmek | 2/129–132 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-056 | Üç talâktan sonra helâl olma; tahlil | 2/132–136 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-057 | Îlâ: karısına yaklaşmamaya yemin | 2/137–139 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-058 | Süreli ve süresiz îlâ; dille dönüş; “sen bana haramsın” | 2/139–142 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-059 | Hul‘: bedel karşılığı ayrılma | 2/142–145 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-060 | Mal karşılığı talâk; hul‘un hükümleri | 2/145–147 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-061 | Zıhar | 2/147–150 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-062 | Zıhar kefâreti: köle azadı, oruç, yemek yedirmek | 2/150–154 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-063 | Liân: şartları, sıfatı ve ayrılık | 2/154–158 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-064 | Liândan kaçınma, liânın düştüğü yerler, çocuğu reddetme | 2/158–161 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-065 | İnnîn, iğdiş ve kusur sebebiyle ayrılma | 2/162–166 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-066 | İddet: üç hayız, üç ay | 2/166–170 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-067 | İddet: ölüm, cariye ve hamile | 2/170–173 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-068 | İddet: hastanın karısı, hayızdan kesilen, iki iddetin birleşmesi | 2/173–176 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-069 | İhdâd (yas) ve iddetliye dünürlük | 2/176–179 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-070 | İddet bekleyenin evi ve yolculukta iddet | 2/179–181 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-071 | Hadâne: çocuğun bakımı kimindir | 2/181–184 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-072 | Hadâne: erkekler, müddet ve yolculuk | 2/184–187 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-073 | Nesebin sabit olması | 2/187–191 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-074 | Nafaka: kime vâcip olur, ne kadardır | 2/191–194 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-075 | Nafaka: hizmetçi, kocanın âcizliği, geçmiş nafaka | 2/194–198 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-076 | Mesken; gaip kocanın karısına nafaka | 2/198–200 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-077 | Bâin boşanmışın nafakası: Fâtıma bint Kays hadisi | 2/200–203 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-078 | Çocukların nafakası ve emzirme | 2/203–205 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-079 | Usulün ve mahrem akrabanın nafakası | 2/205–208 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-080 | Din farkı, gaip oğulun malı, geçen nafaka | 2/208–212 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-081 | Azat etmek: mânâsı, fazileti ve sarih lafızları | 2/213–215 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-082 | Azat etmek: kinâye lafızlar ve mahrem akrabaya mâlik olmak | 2/215–219 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-083 | Hamlin tâbi oluşu; kölenin bir kısmını azat etmek | 2/219–222 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-084 | Kapalı azat etme ve kura | 2/222–225 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-085 | Azatlığa yemin ve mal karşılığı azat etmek | 2/225–227 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-086 | Tedbîr: ölümden sonra azat etmek | 2/227–230 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-087 | İstîlâd: ümmüveled ve hükümleri | 2/230–234 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-088 | Velâ | 2/234–238 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-089 | Kitabet: mânâsı, akdi ve bedeli | 2/239–242 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-090 | Mükâtebin tasarrufları, âcizliği ve ölümü | 2/242–245 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-091 | Yeminin mânâsı ve üç çeşidi | 2/246–250 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-092 | Yemin lafızları: isimler, sıfatlar ve bağlama | 2/250–253 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-093 | Yemin sayılmayan sözler, yemin harfleri ve istisna | 2/253–255 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-094 | Yemin kefâreti ve helâli haram kılmak | 2/255–260 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-095 | Girmemeye ve oturmamaya yemin | 2/260–264 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-096 | Çıkmamaya, gelmeye ve izne yemin | 2/264–268 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-097 | Yemekte ve içmekte yemin | 2/268–272 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-098 | Hayatla kayıtlanan yeminler, yakın vakit ve katık | 2/272–275 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-099 | Yemekte vasıf ve cins; öğün vakitleri | 2/275–277 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-100 | Niyet, bağlı kalmanın mümkün olması ve süs eşyası | 2/277–280 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-101 | Uyumak, oturmak ve Kâbe’ye yürümek üzerine yemin | 2/280–282 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-102 | Oruç, namaz, doğum, borç ödeme ve koklama üzerine yemin | 2/282–286 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-103 | Konuşmamaya yemin; vekilin işi | 2/286–289 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-104 | Konuşmanın sınırı, gün ve gece, izafet ve vakitler | 2/289–291 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-105 | İlk ve son köle, müjde, kefâret niyeti ve “için” harfi | 2/291–296 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-106 | Satış: mânâsı, meşruiyeti ve lafızları | 2/296–298 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-107 | Îcaptan dönme, akdin bağlayıcılığı ve meclis muhayyerliği | 2/298–301 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-108 | Satılanı ve semeni bilmek; yığın ve arşınla satış | 2/301–304 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-109 | Başağındaki buğdayı ve ağacındaki meyveyi satmak | 2/304–308 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-110 | Şart muhayyerliği: müddeti ve mülke tesiri | 2/308–312 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-111 | Muhayyerliğin kullanılması, düşmesi ve tayin muhayyerliği | 2/312–314 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-112 | Görme muhayyerliği | 2/314–319 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-113 | Ayıp muhayyerliği: ayıbın mânâsı ve ayıp sayılanlar | 2/319–323 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-114 | Geri vermenin mümkün olmaması: eksikliği istemek | 2/323–326 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-115 | Ayıp davası, ayıba rızâ ve iki malın birinde ayıp | 2/326–329 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-116 | Ayıptan berî olma şartı ve sütü biriktirilen hayvan | 2/329–331 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-117 | Bâtıl ve fâsit satış; mülk edinilmeyen ve aldanma bulunan şeyler | 2/331–334 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-118 | Müzâbene, muhâkale, arâyâ ve dokunmakla satış | 2/334–336 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-119 | Otlak, arı, insan ve domuz parçaları, meyte derisi, üst kat | 2/336–339 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-120 | Sattığını daha ucuza geri almak ve kapla tartma | 2/339–342 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-121 | Akdin gerektirmediği şart ve belirsiz vade | 2/342–344 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-122 | Fâsit satışın hükümleri; ölçülenin yeniden ölçülmesi | 2/344–347 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-123 | Mekruh satışlar ve yakınları birbirinden ayırmak | 2/347–350 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-124 | Artırmayla satış ve vefâ satışı | 2/350–351 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-125 | İkāle | 2/351–353 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-126 | Tevliye ve murâbaha | 2/353–355 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-127 | Ribânın mânâsı ve haramlığının delilleri | 2/355–358 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-128 | Ribânın illeti: miktar ve cins | 2/358–359 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-129 | Fazlalık ile vadenin haram olduğu yerler; hayvanla et | 2/359–362 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-130 | Un, yaş hurma, üzüm ve ıslatılmış buğday | 2/362–364 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-131 | Etler, sütler, sirkeler, ekmek ve susam | 2/364–367 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-132 | Efendi ile kölesi ve dârülharpte harbî ile ribâ | 2/367–367 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-133 | Menkulü teslim almadan satmak; semende tasarruf ve vade | 2/368–370 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-134 | Satışa kendiliğinden giren şeyler | 2/370–372 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-135 | Fudûlînin satışı | 2/373–375 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-136 | Selem: meşruluğu ve hangi mallarda olduğu | 2/375–377 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-137 | Selemin sahih olmadığı mallar | 2/377–379 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-138 | Selemin şartları | 2/379–382 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-139 | Selemde borç, tasarruf ve istisnâ‘ | 2/382–384 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-140 | Köpek satışı, zimmî ve saçılan dirhem | 2/384–386 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-141 | Sarf | 2/386–388 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-142 | Şüf‘anın mânâsı ve sahipleri | 2/389–391 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-143 | Şüf‘anın istenmesi | 2/391–394 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-144 | Şüf‘ada hüküm, semen ve ihtilaf | 2/394–396 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-145 | Şüf‘anın bulunduğu ve bulunmadığı yerler | 2/396–398 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-146 | Şüf‘ayı bâtıl kılan şeyler | 2/398–400 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-147 | Kısmetin mânâsı ve taksim eden | 2/400–402 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-148 | Kimin isteğiyle ve neyin taksim edildiği | 2/402–404 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-149 | Mirasın taksimi, keyfiyet ve fesih | 2/404–406 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-150 | Menfaatin nöbetle taksimi | 2/406–408 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-151 | Hibenin mânâsı, sözleri ve teslim almak | 2/409–410 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-152 | Yaygın payın ve bitişik olanın hibesi | 2/410–412 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-153 | Hibede kimin teslim alacağı ve iki kişiye hibe | 2/412–413 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-154 | Hibeden dönmek ve engelleri | 2/413–417 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-155 | Umrâ, rukbâ ve sadaka | 2/417–420 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-156 | İcârenin mânâsı ve menfaatin bilinmesi | 2/421–422 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-157 | Ücretin ne zaman lâzım olduğu | 2/422–426 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-158 | İcâresi câiz olanların kuralları | 2/426–429 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-159 | İcâreyi bozan şeyler ve müddet | 2/429–432 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-160 | Hamam, hacamat ve sütanne ücreti | 2/432–434 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-161 | İbadet karşılığı ücret | 2/434–436 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-162 | Günah karşılığı ücret, yaygın pay ve değirmenci ölçeği | 2/436–439 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-163 | Ortak işçi ve hususi işçi | 2/439–442 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-164 | İcârenin ayıp, muhayyerlik ve özürle feshi | 2/442–444 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-165 | İcârenin ölümle bozulması ve gelecek zamana izafe | 2/444–447 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-166 | Âriyetin mânâsı, lafızları ve emanet oluşu | 2/448–450 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-167 | Âriyeti başkasına vermek ve geri vermek | 2/451–454 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-168 | Araziyi bina, ağaç ve ekin için âriyet vermek | 2/454–455 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-169 | Vedîanın mânâsı ve korunması | 2/456–458 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-170 | Vedîada haddi aşmak, karışmak ve ortak emanet | 2/458–461 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-171 | Gasbın mânâsı ve taşınmazda gasp | 2/462–464 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-172 | Gaspın hükmü, ödeme ve elde edilen kazanç | 2/464–467 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-173 | Gasbedileni değiştirmek ve yırtmak | 2/467–469 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-174 | Gasbedilen araziye bina, boyama, ziyadeler ve menfaatler | 2/469–473 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-175 | Rehnin mânâsı, meşruluğu ve teslimi | 2/474–476 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-176 | Helâk olan rehnin ödenmesi | 2/476–478 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-177 | Rehni korumak, getirmek ve masrafı | 2/478–481 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-178 | Yaygın payın rehni ve neyin karşılığında rehin sahih olur | 2/481–483 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-179 | Rehnin âdil kimseye bırakılması ve satışına vekil | 2/483–485 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-180 | Rehinde tasarruf: Satmak, azat etmek, âriyet vermek | 2/485–488 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-181 | Rehin vermek için âriyet almak ve rehinde cinâyet | 2/488–490 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-182 | Rehnin artışı, değiştirilmesi ve borç bittikten sonra helâki | 2/490–492 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-183 | Kefâletin mânâsı ve nefis kefâletinin kurulması | 2/493–496 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-184 | Nefis kefâletinin hükmü ve sona ermesi | 2/496–498 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-185 | Mala kefâlet: Sahih olması, şarta bağlanması ve hükmü | 2/499–501 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-186 | Kefilin sulhu ve kefâletin sahih olmadığı yerler | 2/501–503 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-187 | Kitabet bedeli, uhde, halâs, haraç ve nevâib | 2/503–505 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-188 | Köleye kefâlet, derek kefilinin davası ve îne satışı | 2/505–507 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-189 | Havâlenin mânâsı, şartları ve borcun geçmesi | 2/508–510 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-190 | Mutlak ve kayıtlı havâle, süftece | 2/510–511 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-191 | Vekâletin mânâsı, meşruluğu, şartı ve davaya vekil kılmak | 2/512–514 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-192 | Akdin hakları kime döner | 2/514–516 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-193 | Satış ve satın almada vekilin tasarrufu | 2/516–518 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-194 | İki vekil, satın almaya emirde bilinmezlik ve ihtilaf | 2/518–522 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-195 | Davaya ve teslim almaya vekil, vekili azletmek | 2/522–524 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-196 | Vekâletin bâtıl olması | 2/524–525 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-197 | Şirketin çeşitleri ve müfâvada şirketi | 2/526–528 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-198 | İnân şirketi, sermaye ve ortağın yetkileri | 2/529–531 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-199 | Sanat ve vücûh şirketleri | 2/532–533 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-200 | Şirketin sahih olmadığı yerler, bâtıl olması ve zekât | 2/534–535 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-201 | Mudârebenin mânâsı, meşruluğu ve hükmü | 2/536–539 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-202 | Mudârebenin şartları ve mudâribin yetkileri | 2/539–541 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-203 | Mudâribin yapamayacakları, nafakası ve başkasına mudârebe vermesi | 2/541–543 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-204 | Mudârebenin bâtıl olması, tasfiyesi ve ihtilaf | 2/543–545 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-205 | Müzâraanın mânâsı ve sıhhatindeki ihtilaf | 2/546–549 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-206 | Müzâraanın şartları ve çeşitleri | 2/549–551 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-207 | Müzâraanın fâsit olması, bâtıl olması ve masrafı | 2/551–553 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-208 | Müsâkāt: ağacı bakıma vermek | 2/554–556 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-209 | Ölü toprağın tarifi ve ihyâ ile mülk edinilmesi | 2/557–559 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-210 | Kuyunun, pınarın, kanalın ve ağacın harîmi | 2/559–560 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-211 | Şirb ve şefe hakkı, nehirleri temizlemek | 2/560–563 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-212 | Şirbde dava, taksim ve tasarruf | 2/563–564 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-213 | Vakfın mânâsı, bağlayıcılığı ve asılları | 2/565–567 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-214 | Vakıfta pay, gelir, velâyet, değiştirme ve ebedîlik şartları | 2/567–569 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-215 | Menkul malın vakfı | 2/569–571 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-216 | Vakfın korunması, imarı, eskiyeni ve kiraya verilmesi | 2/571–572 | evet | yapıldı (27.12) | yapıldı (27.12) |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
 
-**Sıradaki:** Birinci basılı cildin tercümesi bitti (1-254, 1/743). Önce 1-034'ten başlayarak iki okuma, her PDF cildi (`pdf-cilt.txt`) okununca yayın; sonra ikinci basılı cilt (2/3, Kitâbü'n-Nikâh). `durum.py 1 1-034 1-044 27.12` okumayı tabloya işler.
+**Sıradaki (27.12.2026):** Birinci basılı cilt (1-001…1-254, beş PDF cildi) okundu ve yayımlandı. İkinci basılı cildin yazımı bitti (2-001…2-216, nikâhtan vakfın sonuna; 2/572); metin hatası ve açıklanmayan fark yok. Yapılacaklar: (1) `pdf-cilt.txt`teki her cilt için iki okuma (`parca.py ilk son` döker, sıra numarasıyla: 2-001 = 255; `durum.py 1|2 ilk son gün.ay` işler), sonra yayın; (2) üçüncü basılı cilt. 3. ciltte yazmaya başlamadan ayraçlar: `onbak2.py 3 3` ile bakılır, `duz.py 3` ile düzeltilir.
+Yeni betikler: `sira.py cilt sayfa` (yazılmamış şerh paragrafları, numaralı), `hs.py cilt ilk son` (el-Hidâye sayfaları), `imla.py cilt` (yazım birliği; ünite yazdıktan sonra), `kars.py` (çeviri uzunluk oranı), `onbak.py`/`onbak2.py`/`gor.py`/`duz.py`/`ham.py` (ayraç ve dizgi düzeltmeleri, `metin-duzelt.txt`ye yazar), `kaydet.sh "ileti"` (derle, kaydet, gönder), `yayin.py <main ağacı> <kaç PDF cildi> "açıklama"` (yayın dosyalarını günceller; PDF için `KOK` ve `CHROME=/opt/pw-browsers/chromium` verilir), `kucuk.py` (PDF sayfalarını küçültüp dizer). Sayfa sınırı paragrafı birleştirir: başlık yeni sayfanın başındaysa önceki `a:` `> son kelimeler` ile biter.
 
 ## Yeni oturumda kurulum
 `yardimci/` klasörü: `sm-1.tar.gz` (1/6–260 sayfaları) `$KAY` içine açılır; **açmadan `metin-kur.py` çalıştırma**, metni eksik sayfalarla yeniden kurar. `al.py` Şâmile çıktılarını `sm`'ye alır, `hq.py` hadis arar (`kitap|ibare` satırları), `sa` fıkıh kitaplarında arar, `met.py cilt ilk son` metni döker, `kurf` derleyip farka bakar, `oku.py` okuma dökümü, `ek.py` neşrin yazma farkları, `sayfa.sh`/`kirpik.py` PDF, `tel.py` telefon görüntüsü. Betiklerde yollar `/home/claude/kay` ve `/home/claude/el-mihrab`dır.

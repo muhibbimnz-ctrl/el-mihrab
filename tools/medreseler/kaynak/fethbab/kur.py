@@ -84,13 +84,14 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
             if k=='m':
                 w=nz(v).split();MM+=w;say['m']+=len(w)
                 if M[my:my+len(w)]!=w:HATA.append(f'{y} METİN DEPODAN AYRI: {[ (a,b) for a,b in zip(M[my:my+len(w)],w) if a!=b][:3]}')
-                my+=len(w);bek=[v,''];continue
-            if k=='mt':bek[1]=v;continue
+                my+=len(w);bek=[bek[0]+(' ' if bek[0][-1] in '.،؛:' else '. ')+v,bek[1]] if bek else [v,''];continue # art arda iki m: birleşir
+            if k=='mt':bek[1]=(bek[1]+' '+v).strip();continue
             if k in('a','h'):
                 son,_,bas=v[2:].partition(' | ');r=al(son,y)
                 if not r:continue
                 say['a']+=len(r);o={'c':[],'t':[],'k':[],'d':[],'s':r[0][1] if r[0][1]==r[-1][1] else r[0][1]+'–'+r[-1][1].split('/')[1]}
                 if bek:o['m'],o['mt']=bek;bek=None
+                if k=='h' and len(r)>30:HATA.append(f'{y} BAŞLIK ŞERH YUTMUŞ {len(r)} kelime')
                 if k=='h':o['h']=[' '.join(x[0] for x in r).strip('()'),bas];U['o'].append(o);continue
                 par=[[]]
                 for j,x in enumerate(r):
