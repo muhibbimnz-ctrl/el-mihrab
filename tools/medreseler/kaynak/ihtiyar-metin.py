@@ -76,7 +76,7 @@ def kur(c):
                     if b==e:b=y
                 if re.match(r'[^()]*\)|،',x):x='('+b+('' if x[0]=='،' else ' ')+x
                 else:x='('+b+') '+x
-        if x:out.append(['m',x])
+        if x:out.append(['m',x.replace(') :','):')])
     for y,L in DZ.items():
         if y.startswith(f'{c}/'):
             for e,_ in L:print('DÜZELTME YERLEŞMEDİ',y,'|',e)
