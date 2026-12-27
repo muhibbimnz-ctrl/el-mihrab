@@ -307,51 +307,51 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-033 | Kasm: eşler arasında geceleri bölüştürmek | 2/79–82 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-034 | Süt emmenin haram kılması: miktar ve süre | 2/83–85 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-035 | Süt emmeyle kimlerin haram olduğu | 2/85–87 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 2-036 | Talâkın mânâsı ve kimin talâkının vâki olduğu | 2/88–91 | evet | yapılmadı | yapılmadı |
-| 2-037 | Talâkın sünnete uygun olanı ve bid‘at olanı | 2/91–93 | evet | yapılmadı | yapılmadı |
-| 2-038 | Üç talâkı bir arada vermek; hayızda boşayanın dönmesi | 2/93–95 | evet | yapılmadı | yapılmadı |
-| 2-039 | Talâkın sayısı kadına göredir | 2/95–96 | evet | yapılmadı | yapılmadı |
-| 2-040 | Sarih talâk lafızları | 2/96–98 | evet | yapılmadı | yapılmadı |
-| 2-041 | Talâkı kadının bir kısmına izafe etmek; talâkın bir kısmı ve sınır bildirmek | 2/98–100 | evet | yapılmadı | yapılmadı |
-| 2-042 | Talâkı yere ve zamana izafe etmek | 2/100–102 | evet | yapılmadı | yapılmadı |
-| 2-043 | Boşamamaya bağlanan talâk; “gün” sözü | 2/102–104 | evet | yapılmadı | yapılmadı |
-| 2-044 | Zifaftan önce üç talâk; sayı ve parmakla işaret | 2/104–107 | evet | yapılmadı | yapılmadı |
-| 2-045 | Talâkı şiddet ve büyüklükle vasıflamak | 2/107–108 | evet | yapılmadı | yapılmadı |
-| 2-046 | Kinaye lafızlar | 2/108–111 | evet | yapılmadı | yapılmadı |
-| 2-047 | Tefvîz: talâkı kadına yahut başkasına bırakmak | 2/111–113 | evet | yapılmadı | yapılmadı |
-| 2-048 | “Seç” ve “işin elindedir” sözleri | 2/113–116 | evet | yapılmadı | yapılmadı |
-| 2-049 | Dilemeye bağlanan talâk | 2/116–118 | evet | yapılmadı | yapılmadı |
-| 2-050 | Talâkı şarta bağlamak: mülk yahut mülke izafe | 2/118–120 | evet | yapılmadı | yapılmadı |
-| 2-051 | Bağlama lafızları; mülkün kalkması; “her … -dıkça” | 2/120–122 | evet | yapılmadı | yapılmadı |
-| 2-052 | Şartta ihtilaf; hayız, oruç, doğum ve iki şart | 2/122–124 | evet | yapılmadı | yapılmadı |
-| 2-053 | Üçü derhal vermenin bağlamayı bozması; “inşallah” demek | 2/124–125 | evet | yapılmadı | yapılmadı |
-| 2-054 | Ölüm hastasının talâkı | 2/125–129 | evet | yapılmadı | yapılmadı |
-| 2-055 | Ric‘at: boşanan karısına dönmek | 2/129–132 | evet | yapılmadı | yapılmadı |
-| 2-056 | Üç talâktan sonra helâl olma; tahlil | 2/132–136 | evet | yapılmadı | yapılmadı |
-| 2-057 | Îlâ: karısına yaklaşmamaya yemin | 2/137–139 | evet | yapılmadı | yapılmadı |
-| 2-058 | Süreli ve süresiz îlâ; dille dönüş; “sen bana haramsın” | 2/139–142 | evet | yapılmadı | yapılmadı |
-| 2-059 | Hul‘: bedel karşılığı ayrılma | 2/142–145 | evet | yapılmadı | yapılmadı |
-| 2-060 | Mal karşılığı talâk; hul‘un hükümleri | 2/145–147 | evet | yapılmadı | yapılmadı |
-| 2-061 | Zıhar | 2/147–150 | evet | yapılmadı | yapılmadı |
-| 2-062 | Zıhar kefâreti: köle azadı, oruç, yemek yedirmek | 2/150–154 | evet | yapılmadı | yapılmadı |
-| 2-063 | Liân: şartları, sıfatı ve ayrılık | 2/154–158 | evet | yapılmadı | yapılmadı |
-| 2-064 | Liândan kaçınma, liânın düştüğü yerler, çocuğu reddetme | 2/158–161 | evet | yapılmadı | yapılmadı |
-| 2-065 | İnnîn, iğdiş ve kusur sebebiyle ayrılma | 2/162–166 | evet | yapılmadı | yapılmadı |
-| 2-066 | İddet: üç hayız, üç ay | 2/166–170 | evet | yapılmadı | yapılmadı |
-| 2-067 | İddet: ölüm, cariye ve hamile | 2/170–173 | evet | yapılmadı | yapılmadı |
-| 2-068 | İddet: hastanın karısı, hayızdan kesilen, iki iddetin birleşmesi | 2/173–176 | evet | yapılmadı | yapılmadı |
-| 2-069 | İhdâd (yas) ve iddetliye dünürlük | 2/176–179 | evet | yapılmadı | yapılmadı |
-| 2-070 | İddet bekleyenin evi ve yolculukta iddet | 2/179–181 | evet | yapılmadı | yapılmadı |
-| 2-071 | Hadâne: çocuğun bakımı kimindir | 2/181–184 | evet | yapılmadı | yapılmadı |
-| 2-072 | Hadâne: erkekler, müddet ve yolculuk | 2/184–187 | evet | yapılmadı | yapılmadı |
-| 2-073 | Nesebin sabit olması | 2/187–191 | evet | yapılmadı | yapılmadı |
-| 2-074 | Nafaka: kime vâcip olur, ne kadardır | 2/191–194 | evet | yapılmadı | yapılmadı |
-| 2-075 | Nafaka: hizmetçi, kocanın âcizliği, geçmiş nafaka | 2/194–198 | evet | yapılmadı | yapılmadı |
-| 2-076 | Mesken; gaip kocanın karısına nafaka | 2/198–200 | evet | yapılmadı | yapılmadı |
-| 2-077 | Bâin boşanmışın nafakası: Fâtıma bint Kays hadisi | 2/200–203 | evet | yapılmadı | yapılmadı |
-| 2-078 | Çocukların nafakası ve emzirme | 2/203–205 | evet | yapılmadı | yapılmadı |
-| 2-079 | Usulün ve mahrem akrabanın nafakası | 2/205–208 | evet | yapılmadı | yapılmadı |
-| 2-080 | Din farkı, gaip oğulun malı, geçen nafaka | 2/208–212 | evet | yapılmadı | yapılmadı |
+| 2-036 | Talâkın mânâsı ve kimin talâkının vâki olduğu | 2/88–91 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-037 | Talâkın sünnete uygun olanı ve bid‘at olanı | 2/91–93 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-038 | Üç talâkı bir arada vermek; hayızda boşayanın dönmesi | 2/93–95 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-039 | Talâkın sayısı kadına göredir | 2/95–96 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-040 | Sarih talâk lafızları | 2/96–98 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-041 | Talâkı kadının bir kısmına izafe etmek; talâkın bir kısmı ve sınır bildirmek | 2/98–100 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-042 | Talâkı yere ve zamana izafe etmek | 2/100–102 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-043 | Boşamamaya bağlanan talâk; “gün” sözü | 2/102–104 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-044 | Zifaftan önce üç talâk; sayı ve parmakla işaret | 2/104–107 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-045 | Talâkı şiddet ve büyüklükle vasıflamak | 2/107–108 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-046 | Kinaye lafızlar | 2/108–111 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-047 | Tefvîz: talâkı kadına yahut başkasına bırakmak | 2/111–113 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-048 | “Seç” ve “işin elindedir” sözleri | 2/113–116 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-049 | Dilemeye bağlanan talâk | 2/116–118 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-050 | Talâkı şarta bağlamak: mülk yahut mülke izafe | 2/118–120 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-051 | Bağlama lafızları; mülkün kalkması; “her … -dıkça” | 2/120–122 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-052 | Şartta ihtilaf; hayız, oruç, doğum ve iki şart | 2/122–124 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-053 | Üçü derhal vermenin bağlamayı bozması; “inşallah” demek | 2/124–125 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-054 | Ölüm hastasının talâkı | 2/125–129 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-055 | Ric‘at: boşanan karısına dönmek | 2/129–132 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-056 | Üç talâktan sonra helâl olma; tahlil | 2/132–136 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-057 | Îlâ: karısına yaklaşmamaya yemin | 2/137–139 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-058 | Süreli ve süresiz îlâ; dille dönüş; “sen bana haramsın” | 2/139–142 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-059 | Hul‘: bedel karşılığı ayrılma | 2/142–145 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-060 | Mal karşılığı talâk; hul‘un hükümleri | 2/145–147 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-061 | Zıhar | 2/147–150 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-062 | Zıhar kefâreti: köle azadı, oruç, yemek yedirmek | 2/150–154 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-063 | Liân: şartları, sıfatı ve ayrılık | 2/154–158 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-064 | Liândan kaçınma, liânın düştüğü yerler, çocuğu reddetme | 2/158–161 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-065 | İnnîn, iğdiş ve kusur sebebiyle ayrılma | 2/162–166 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-066 | İddet: üç hayız, üç ay | 2/166–170 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-067 | İddet: ölüm, cariye ve hamile | 2/170–173 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-068 | İddet: hastanın karısı, hayızdan kesilen, iki iddetin birleşmesi | 2/173–176 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-069 | İhdâd (yas) ve iddetliye dünürlük | 2/176–179 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-070 | İddet bekleyenin evi ve yolculukta iddet | 2/179–181 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-071 | Hadâne: çocuğun bakımı kimindir | 2/181–184 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-072 | Hadâne: erkekler, müddet ve yolculuk | 2/184–187 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-073 | Nesebin sabit olması | 2/187–191 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-074 | Nafaka: kime vâcip olur, ne kadardır | 2/191–194 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-075 | Nafaka: hizmetçi, kocanın âcizliği, geçmiş nafaka | 2/194–198 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-076 | Mesken; gaip kocanın karısına nafaka | 2/198–200 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-077 | Bâin boşanmışın nafakası: Fâtıma bint Kays hadisi | 2/200–203 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-078 | Çocukların nafakası ve emzirme | 2/203–205 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-079 | Usulün ve mahrem akrabanın nafakası | 2/205–208 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-080 | Din farkı, gaip oğulun malı, geçen nafaka | 2/208–212 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-081 | Azat etmek: mânâsı, fazileti ve sarih lafızları | 2/213–215 | evet | yapılmadı | yapılmadı |
 | 2-082 | Azat etmek: kinâye lafızlar ve mahrem akrabaya mâlik olmak | 2/215–219 | evet | yapılmadı | yapılmadı |
 | 2-083 | Hamlin tâbi oluşu; kölenin bir kısmını azat etmek | 2/219–222 | evet | yapılmadı | yapılmadı |
