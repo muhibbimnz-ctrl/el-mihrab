@@ -11,7 +11,7 @@ Dal: `claude/sira-ihtiyar`. Anahtar `ihtiyar`, raf `fikih`. Düzen: RUMUZLU, KEL
 | 4 | – | – | – | – | – | – |
 | 5 | – | – | – | – | – | – |
 
-Kaldığı yer: `python3 tools/medreseler/kaynak/ihtiyar-kur.py 1` çıktısının ilk satırı (öbek N / 1105).
+Kaldığı yer: 2. cüz yayında (v1199); sıradaki 3. cüz (Havâle). `python3 tools/medreseler/kaynak/ihtiyar-kur.py 3` çıktısının ilk satırı.
 
 ## Kurallar (değişmez)
 - Hiçbir yer kısaltılmaz; ünite başına ≈450–650 Arapça kelime (9–12 öbek). Onay sorulmaz, ara rapor verilmez, bildirim/zamanlanmış görev/alt çalışan yok.
