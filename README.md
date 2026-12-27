@@ -15,11 +15,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 ## Tefsîrü'n-Nesefî, bütün kitap (27 Aralık 2026, sw v1187)
 - 502 ünite, 6236 âyet, 2527 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. İki okuması (Arapçasıyla karşılaştırma + baştan sona Türkçe) yapıldı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
-- Eski 475 bölümlük Arapça metin (`nesefiar`) kaldırıldı; okuma kaydı yeni ünitelere bir defada taşınır (`D.nsg`). Durum: `tools/medreseler/serh/DEVAM-NESEFI.md`. `medreseler-veri.js?v=58`, `medreseler.js?v=53`.
+- Eski 475 bölümlük Arapça metin (`nesefiar`) kaldırıldı; okuma kaydı yeni ünitelere bir defada taşınır (`D.nsg`). Durum: `tools/medreseler/serh/DEVAM-NESEFI.md`. `medreseler-veri.js?v=58`, `medreseler.js?v=56`.
 
-## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)
+## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1196)
 - Kitabın tamamı: 500 ünite, 3865 dipnot, 2017 soru, PDF (2678 sayfa). Metin üç dijital nüshadan kurulup harekelendi (42.614 kelime). Esas şerh el-Lübâb; yanında el-Cevhere, el-Hidâye, et-Tashîh, Reddü'l-muhtâr. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
-- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=52`.
+- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=56`.
 - v1186: hocaya sorulacak 28 madde kaynaklardan araştırıldı, dipnotuyla ünitelere yazıldı (`serh/SORULAR-COZUM.md`; hoca onayı değildir). Ek kaynak sayfaları `kuduri-ek.py` ile iner.
 - `ders/` sayfaları `node tools/arama/uret.js` ile yenilendi.
 
@@ -33,6 +33,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
 - 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
 - Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
+## Fethu bâbi'l-inâye: Kerâhiyet, kesim, av ve buluntu (27 Aralık 2026, sw v1197)
+- Basılı 3. cilt s. 3–105: 49 ünite daha (toplam 519 ünite, 3621 dipnot), PDF `fethbab-12.pdf`; iki okuması yapıldı. Bir hoca görmedi.
 
 ## Fethu bâbi'l-inâye: Rehin, vekâlet, şirket ve vakıf (27 Aralık 2026, sw v1195)
 
