@@ -97,57 +97,57 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-077 | Namazın mekruhları: imamın yeri, saf ve suretler | 1/310–312 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-078 | Elbise, baş açıklığı, sayma ve mescide dair hükümler | 1/312–315 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-079 | Namaz kılanın önünden geçmek ve sütre | 1/315–318 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 1-080 | Vitir namazının vâcipliği ve üç rek‘at oluşu | 1/318–321 | evet | yapılmadı | yapılmadı |
-| 1-081 | Vitirde kunut | 1/321–324 | evet | yapılmadı | yapılmadı |
-| 1-082 | Vitirde kıraat ve sabah namazında kunut | 1/324–327 | evet | yapılmadı | yapılmadı |
-| 1-083 | Müekked sünnetler | 1/327–329 | evet | yapılmadı | yapılmadı |
-| 1-084 | Müstehap nâfileler ve kuşluk namazı | 1/329–331 | evet | yapılmadı | yapılmadı |
-| 1-085 | Nâfilede rek‘at sayısı, kıyamın uzatılması ve şükür secdesi | 1/331–334 | evet | yapılmadı | yapılmadı |
-| 1-086 | Başlanan nâfilenin lâzım olması ve kıraatin terki | 1/334–337 | evet | yapılmadı | yapılmadı |
-| 1-087 | Binek üzerinde ve oturarak nâfile | 1/337–340 | evet | yapılmadı | yapılmadı |
-| 1-088 | Teravih namazı | 1/340–344 | evet | yapılmadı | yapılmadı |
-| 1-089 | Güneş ve ay tutulması namazı | 1/344–347 | evet | yapılmadı | yapılmadı |
-| 1-090 | Yağmur duası | 1/347–351 | evet | yapılmadı | yapılmadı |
-| 1-091 | Cemaate yetişmek için farzı kesmek | 1/351–354 | evet | yapılmadı | yapılmadı |
-| 1-092 | Sünnetlerin terki ve kazâsı | 1/354–356 | evet | yapılmadı | yapılmadı |
-| 1-093 | Kaçırılan namazların kazâsı ve tertip | 1/357–362 | evet | yapılmadı | yapılmadı |
-| 1-094 | Sehiv secdesinin hükmü ve yapılışı | 1/362–365 | evet | yapılmadı | yapılmadı |
-| 1-095 | Sehiv secdesini gerektiren şeyler | 1/365–367 | evet | yapılmadı | yapılmadı |
-| 1-096 | Oturuşu unutmak ve fazla rek‘at | 1/367–370 | evet | yapılmadı | yapılmadı |
-| 1-097 | Namazda şüphe | 1/370–372 | evet | yapılmadı | yapılmadı |
-| 1-098 | Tilâvet secdesinin hükmü ve yapılışı | 1/372–375 | evet | yapılmadı | yapılmadı |
-| 1-099 | On dört secde âyeti | 1/375–378 | evet | yapılmadı | yapılmadı |
-| 1-100 | Secde âyetini işitmek ve namazda okumak | 1/378–382 | evet | yapılmadı | yapılmadı |
-| 1-101 | Secde âyetinin tekrarı | 1/382–384 | evet | yapılmadı | yapılmadı |
-| 1-102 | Hastanın namazı | 1/384–388 | evet | yapılmadı | yapılmadı |
-| 1-103 | Yolculuğun tarifi ve mesafesi | 1/388–391 | evet | yapılmadı | yapılmadı |
-| 1-104 | Dört rek‘atlı farzı kısaltmak | 1/391–394 | evet | yapılmadı | yapılmadı |
-| 1-105 | Yolcunun ikameti ve namazı tamamlaması | 1/394–396 | evet | yapılmadı | yapılmadı |
-| 1-106 | Yolcu ile mukimin birbirine uyması ve vatanın kısımları | 1/396–399 | evet | yapılmadı | yapılmadı |
-| 1-107 | Cumanın farzlığı ve vâciplik şartları | 1/399–401 | evet | yapılmadı | yapılmadı |
-| 1-108 | Cumanın edasının şartları: şehir ve çevresi | 1/401–404 | evet | yapılmadı | yapılmadı |
-| 1-109 | Sultan, vakit ve hutbe | 1/404–407 | evet | yapılmadı | yapılmadı |
-| 1-110 | Cemaat, umumi izin ve cuma günü öğle | 1/407–411 | evet | yapılmadı | yapılmadı |
-| 1-111 | Cuma ezanı, hutbeyi dinlemek ve hutbenin yapılışı | 1/411–415 | evet | yapılmadı | yapılmadı |
-| 1-112 | Bayram namazı ve ramazan bayramında yapılması mendup olanlar | 1/415–419 | evet | yapılmadı | yapılmadı |
-| 1-113 | Bayram namazının şartları, vakti ve tekbirleri | 1/419–424 | evet | yapılmadı | yapılmadı |
-| 1-114 | Bayram namazının ertelenmesi ve kurban bayramı | 1/424–425 | evet | yapılmadı | yapılmadı |
-| 1-115 | Teşrik tekbiri | 1/425–427 | evet | yapılmadı | yapılmadı |
-| 1-116 | Ölüm hâlindeki kimseye yapılacaklar | 1/427–429 | evet | yapılmadı | yapılmadı |
-| 1-117 | Ölünün yıkanması | 1/429–432 | evet | yapılmadı | yapılmadı |
-| 1-118 | Hanût ve kefen | 1/432–437 | evet | yapılmadı | yapılmadı |
-| 1-119 | Cenaze namazının farzlığı ve kılınışı | 1/437–440 | evet | yapılmadı | yapılmadı |
-| 1-120 | Sevabı bağışlamak ve cenaze tekbirlerinin sayısı | 1/440–443 | evet | yapılmadı | yapılmadı |
-| 1-121 | Elleri kaldırmak ve imamın duracağı yer | 1/443–445 | evet | yapılmadı | yapılmadı |
-| 1-122 | Cenaze namazını kimin kıldıracağı ve tekrarı | 1/445–447 | evet | yapılmadı | yapılmadı |
-| 1-123 | Mescitte ve hazır bulunmayan ölü üzerine cenaze namazı | 1/447–449 | evet | yapılmadı | yapılmadı |
-| 1-124 | Cenazeyi taşımak ve arkasından yürümek | 1/449–452 | evet | yapılmadı | yapılmadı |
-| 1-125 | Defin: lahid, kabre indirmek ve kabrin şekli | 1/452–455 | evet | yapılmadı | yapılmadı |
-| 1-126 | Kabri kapatmak, toprak örtmek ve taziye | 1/455–459 | evet | yapılmadı | yapılmadı |
-| 1-127 | Şehit: tarifi, kefeni ve namazı | 1/459–463 | evet | yapılmadı | yapılmadı |
-| 1-128 | Yıkanan şehitler, bâğî ve kendini öldüren | 1/463–465 | evet | yapılmadı | yapılmadı |
-| 1-129 | Korku namazı | 1/465–470 | evet | yapılmadı | yapılmadı |
-| 1-130 | Kâbe’nin içinde, üstünde ve çevresinde namaz | 1/470–474 | evet | yapılmadı | yapılmadı |
+| 1-080 | Vitir namazının vâcipliği ve üç rek‘at oluşu | 1/318–321 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-081 | Vitirde kunut | 1/321–324 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-082 | Vitirde kıraat ve sabah namazında kunut | 1/324–327 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-083 | Müekked sünnetler | 1/327–329 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-084 | Müstehap nâfileler ve kuşluk namazı | 1/329–331 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-085 | Nâfilede rek‘at sayısı, kıyamın uzatılması ve şükür secdesi | 1/331–334 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-086 | Başlanan nâfilenin lâzım olması ve kıraatin terki | 1/334–337 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-087 | Binek üzerinde ve oturarak nâfile | 1/337–340 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-088 | Teravih namazı | 1/340–344 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-089 | Güneş ve ay tutulması namazı | 1/344–347 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-090 | Yağmur duası | 1/347–351 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-091 | Cemaate yetişmek için farzı kesmek | 1/351–354 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-092 | Sünnetlerin terki ve kazâsı | 1/354–356 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-093 | Kaçırılan namazların kazâsı ve tertip | 1/357–362 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-094 | Sehiv secdesinin hükmü ve yapılışı | 1/362–365 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-095 | Sehiv secdesini gerektiren şeyler | 1/365–367 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-096 | Oturuşu unutmak ve fazla rek‘at | 1/367–370 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-097 | Namazda şüphe | 1/370–372 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-098 | Tilâvet secdesinin hükmü ve yapılışı | 1/372–375 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-099 | On dört secde âyeti | 1/375–378 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-100 | Secde âyetini işitmek ve namazda okumak | 1/378–382 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-101 | Secde âyetinin tekrarı | 1/382–384 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-102 | Hastanın namazı | 1/384–388 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-103 | Yolculuğun tarifi ve mesafesi | 1/388–391 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-104 | Dört rek‘atlı farzı kısaltmak | 1/391–394 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-105 | Yolcunun ikameti ve namazı tamamlaması | 1/394–396 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-106 | Yolcu ile mukimin birbirine uyması ve vatanın kısımları | 1/396–399 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-107 | Cumanın farzlığı ve vâciplik şartları | 1/399–401 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-108 | Cumanın edasının şartları: şehir ve çevresi | 1/401–404 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-109 | Sultan, vakit ve hutbe | 1/404–407 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-110 | Cemaat, umumi izin ve cuma günü öğle | 1/407–411 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-111 | Cuma ezanı, hutbeyi dinlemek ve hutbenin yapılışı | 1/411–415 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-112 | Bayram namazı ve ramazan bayramında yapılması mendup olanlar | 1/415–419 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-113 | Bayram namazının şartları, vakti ve tekbirleri | 1/419–424 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-114 | Bayram namazının ertelenmesi ve kurban bayramı | 1/424–425 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-115 | Teşrik tekbiri | 1/425–427 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-116 | Ölüm hâlindeki kimseye yapılacaklar | 1/427–429 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-117 | Ölünün yıkanması | 1/429–432 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-118 | Hanût ve kefen | 1/432–437 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-119 | Cenaze namazının farzlığı ve kılınışı | 1/437–440 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-120 | Sevabı bağışlamak ve cenaze tekbirlerinin sayısı | 1/440–443 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-121 | Elleri kaldırmak ve imamın duracağı yer | 1/443–445 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-122 | Cenaze namazını kimin kıldıracağı ve tekrarı | 1/445–447 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-123 | Mescitte ve hazır bulunmayan ölü üzerine cenaze namazı | 1/447–449 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-124 | Cenazeyi taşımak ve arkasından yürümek | 1/449–452 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-125 | Defin: lahid, kabre indirmek ve kabrin şekli | 1/452–455 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-126 | Kabri kapatmak, toprak örtmek ve taziye | 1/455–459 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-127 | Şehit: tarifi, kefeni ve namazı | 1/459–463 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-128 | Yıkanan şehitler, bâğî ve kendini öldüren | 1/463–465 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-129 | Korku namazı | 1/465–470 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-130 | Kâbe’nin içinde, üstünde ve çevresinde namaz | 1/470–474 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-131 | Zekâtın mânâsı ve farzlığı | 1/474–475 | evet | yapılmadı | yapılmadı |
 | 1-132 | Zekât kime ve hangi malda farzdır | 1/475–479 | evet | yapılmadı | yapılmadı |
 | 1-133 | Ele geçmesi umulmayan mal ve zekâtta niyet | 1/479–481 | evet | yapılmadı | yapılmadı |
