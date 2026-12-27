@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Muhtâr ve el-İhtiyâr, 2. cüz (27 Aralık 2026, sw v1197)
+- Satış, şüf‘a, icâre, rehin, taksim, kadılık, kısıtlama, izinli köle, zorlama, dava, ikrar, şahitlik, vekâlet ve kefâlet: 112 ünite, 1054 dipnot, 448 soru, 448 temrin, PDF (1068 sayfa). Kitap şimdi 207 ünite. İki okuması yapıldı; bir hoca görmedi. 1. cüzde birkaç yazım birleştirildi, PDF'i yenilendi. `medreseler-veri.js?v=66`.
+- Kalan üç cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
+
 ## el-Muhtâr ve el-İhtiyâr, 1. cüz (27 Aralık 2026, sw v1188)
 - Tahâret, namaz, zekât, oruç ve hac: 95 ünite, 1625 dipnot, 394 soru, 380 temrin, PDF (1104 sayfa). Metin (el-Muhtâr) ve şerh (el-İhtiyâr) iki renk, ikisinin de tam tercümesi var; Arapçası dijital nüshalardan karşılaştırılıp harekelendi. Hadislerin tahrîci İbn Kutluboğa'nın et-Ta'rîf'inden, fetvaya esas görüş et-Tashîh ve Reddü'l-muhtâr'dan. İki okuması yapıldı. Bir hoca görmedi.
 - Kitap basılı beş cüzüne göre yayımlanır; kalan dört cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`. `medreseler-veri.js?v=59`, `medreseler.js?v=54`.

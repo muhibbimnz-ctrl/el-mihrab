@@ -6,7 +6,7 @@ Dal: `claude/sira-ihtiyar`. Anahtar `ihtiyar`, raf `fikih`. Düzen: RUMUZLU, KEL
 | Cüz | Öbek | Yazılan | 1. okuma | 2. okuma | PDF/telefon | Yayın |
 |---|---|---|---|---|---|---|
 | 1 | 1105 | 95 ünite | bitti | bitti | bitti (1104 sayfa) | v1188 |
-| 2 | 1224 | 112 ünite, öbek 1224 (tamam) | bitti | bitti | – | – |
+| 2 | 1224 | 112 ünite, öbek 1224 (tamam) | bitti | bitti | bitti (1068 sayfa) | v1197 |
 | 3 | – | – | – | – | – | – |
 | 4 | – | – | – | – | – | – |
 | 5 | – | – | – | – | – | – |
@@ -50,3 +50,4 @@ Mukaddime 5–6 · **Tahâret** 7 (T 1/7): abdestin farzları 7, sünnetleri 7, 
 - PDF: `python3 -W ignore tools/medreseler/pdf_serh.py ihtiyar "el-Muhtâr ve el-İhtiyâr" "الاختيار لتعليل المختار" "Abdullah b. Mahmûd el-Mevsılî (ö. 683/1284)" <cüz>`
 - Kayıt: `python3 tools/medreseler/kayit.py ihtiyar fikih ar "el-Muhtâr ve el-İhtiyâr (…)" "الاختيار لتعليل المختار"`; `node tools/arama/uret.js`; medreseler-veri.js içinde `CLT.ihtiyar` başlığı ve kayıt açıklaması.
 - Telefon tam sayfa görüntüsünde önce `*{content-visibility:visible!important}` eklenir, yoksa bölümler boş çıkar. Tablolar 390 px'te kaymadan sığmalı (`.sr.dar`, medreseler.html).
+- Telefon görüntüsünden ÖNCE `kayit.py` çalıştırılır: `OKU.ihtiyar` eski kalırsa yeni cüzün adresleri son eski üniteyi açar ve denetim boşuna “temiz” çıkar. Görüntülerin birbirinden farklı olduğu denetlenir.
