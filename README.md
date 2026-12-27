@@ -6,9 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)
+## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1187)
 - Kitabın tamamı: 500 ünite, 3865 dipnot, 2017 soru, PDF (2678 sayfa). Metin üç dijital nüshadan kurulup harekelendi (42.614 kelime). Esas şerh el-Lübâb; yanında el-Cevhere, el-Hidâye, et-Tashîh, Reddü'l-muhtâr. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
-- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=52`.
+- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=53`.
 - v1186: hocaya sorulacak 28 madde kaynaklardan araştırıldı, dipnotuyla ünitelere yazıldı (`serh/SORULAR-COZUM.md`; hoca onayı değildir). Ek kaynak sayfaları `kuduri-ek.py` ile iner.
 - `ders/` sayfaları `node tools/arama/uret.js` ile yenilendi.
 
