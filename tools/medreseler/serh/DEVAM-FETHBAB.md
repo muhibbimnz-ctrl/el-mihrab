@@ -692,6 +692,115 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 3-202 | İsyancıların davet edilmesi | 3/309–311 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 3-203 | İsyancılarla savaş | 3/311–313 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 3-204 | İsyancı ile âdilin birbirini öldürmesi | 3/313–314 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-205 | Cinayetin tarifi ve kasten öldürme | 3/314–315 | evet | yapıldı (27.12) | yapılmadı |
+| 3-206 | Kısasın vâcip olması ve velinin hakkı | 3/315–317 | evet | yapıldı (27.12) | yapılmadı |
+| 3-207 | Kısastan sulh ve af âyetinin tefsiri | 3/317–317 | evet | yapıldı (27.12) | yapılmadı |
+| 3-208 | Kasta benzer öldürme | 3/317–319 | evet | yapıldı (27.12) | yapılmadı |
+| 3-209 | Kasta benzer öldürmenin gereği ve yanlışlıkla öldürme | 3/319–320 | evet | yapıldı (27.12) | yapılmadı |
+| 3-210 | Sebep olarak öldürme ve mirastan mahrumiyet | 3/320–321 | evet | yapıldı (27.12) | yapılmadı |
+| 3-211 | Kısasta noksanlıklar ve hürün köleye karşılık öldürülmesi | 3/321–322 | evet | yapıldı (27.12) | yapılmadı |
+| 3-212 | Müslümanın zimmîye karşılık öldürülmesi | 3/322–324 | evet | yapıldı (27.12) | yapılmadı |
+| 3-213 | Ubeydullah b. Ömer kıssası ve “kâfir” sözünün mânâsı | 3/324–326 | evet | yapıldı (27.12) | yapılmadı |
+| 3-214 | Köle, evlât, evlâdın kölesi ve mükâteb sebebiyle kısas | 3/326–328 | evet | yapıldı (27.12) | yapılmadı |
+| 3-215 | Kısasın mirasla düşmesi ve ancak kılıçla yapılması | 3/328–329 | evet | yapıldı (27.12) | yapılmadı |
+| 3-216 | Küçük velinin beklenmesi ve savaşta Müslümanı öldürmek | 3/329–330 | evet | yapıldı (27.12) | yapılmadı |
+| 3-217 | Birkaç sebeple ölüm ve silah çekeni öldürmek | 3/330–331 | evet | yapıldı (27.12) | yapılmadı |
+| 3-218 | Evi gözetleyen, malını savunan ve boğarak öldüren | 3/331–333 | evet | yapıldı (27.12) | yapılmadı |
+| 3-219 | Candan aşağısında kısas | 3/333–334 | evet | yapıldı (27.12) | yapılmadı |
+| 3-220 | Câife, dil, zeker; sünnetçinin hatası ve tedip | 3/334–336 | evet | yapıldı (27.12) | yapılmadı |
+| 3-221 | Kesenin uzvunun kusurlu olması ve uzuvların karşılığı | 3/336–336 | evet | yapıldı (27.12) | yapılmadı |
+| 3-222 | Kısasın düşmesi: ölüm, af ve sulh | 3/336–338 | evet | yapıldı (27.12) | yapılmadı |
+| 3-223 | Bir kişiye karşılık topluluğun öldürülmesi ve tersi | 3/338–339 | evet | yapıldı (27.12) | yapılmadı |
+| 3-224 | El kesmede ortaklık, kölenin ikrarı ve iki kişiyi delen ok | 3/339–340 | evet | yapıldı (27.12) | yapılmadı |
+| 3-225 | Kesmeyi affedenin ölmesi ve kısasın cana geçmesi | 3/340–341 | evet | yapıldı (27.12) | yapılmadı |
+| 3-226 | Kısasın vârislere sabit olması ve atış hâlinin itibarı | 3/341–342 | evet | yapıldı (27.12) | yapılmadı |
+| 3-227 | Diyetin tarifi ve miktarı | 3/343–345 | evet | yapıldı (27.12) | yapılmadı |
+| 3-228 | Kasta benzer öldürmede ağırlaştırılmış diyet | 3/345–347 | evet | yapıldı (27.12) | yapılmadı |
+| 3-229 | Yanlışlık diyeti ve kefâret | 3/347–348 | evet | yapıldı (27.12) | yapılmadı |
+| 3-230 | Kadının diyeti | 3/348–349 | evet | yapıldı (27.12) | yapılmadı |
+| 3-231 | Zimmînin diyeti: ihtilaf ve karşı tarafın delilleri | 3/349–350 | evet | yapıldı (27.12) | yapılmadı |
+| 3-232 | Zimmînin diyetinde delillerimiz | 3/350–352 | evet | yapıldı (27.12) | yapılmadı |
+| 3-233 | Tam diyet gereken uzuvlar: burun | 3/352–354 | evet | yapıldı (27.12) | yapılmadı |
+| 3-234 | Haşefe, akıl ve duyular | 3/354–355 | evet | yapıldı (27.12) | yapılmadı |
+| 3-235 | Dil, sakal ve saç | 3/355–356 | evet | yapıldı (27.12) | yapılmadı |
+| 3-236 | Çift uzuvlar, göz kapakları, parmaklar ve dişler | 3/356–358 | evet | yapıldı (27.12) | yapılmadı |
+| 3-237 | Dişlerin eşitliği ve faydası giden uzuv | 3/358–358 | evet | yapıldı (27.12) | yapılmadı |
+| 3-238 | Baş yaraları | 3/358–360 | evet | yapıldı (27.12) | yapılmadı |
+| 3-239 | Hükûmet-i adl, fazla parmak ve çocuğun uzuvları | 3/360–362 | evet | yapıldı (27.12) | yapılmadı |
+| 3-240 | Yara iyileşmeden kısas alınmaması ve mükellef olmayanın kastı | 3/362–362 | evet | yapıldı (27.12) | yapılmadı |
+| 3-241 | Cenin için gurre | 3/362–364 | evet | yapıldı (27.12) | yapılmadı |
+| 3-242 | Ceninin diyeti, mirası ve kasten düşürme | 3/364–366 | evet | yapıldı (27.12) | yapılmadı |
+| 3-243 | Yolda yapılan çıkıntılar | 3/366–367 | evet | yapıldı (27.12) | yapılmadı |
+| 3-244 | Yolda yapılanın yol açtığı ölüm | 3/367–369 | evet | yapıldı (27.12) | yapılmadı |
+| 3-245 | Kuyuda açlıktan ölen, telef olan hayvan ve mescitte yapılanlar | 3/369–370 | evet | yapıldı (27.12) | yapılmadı |
+| 3-246 | Yola eğilmiş duvar | 3/370–371 | evet | yapıldı (27.12) | yapılmadı |
+| 3-247 | Satılan, komşuya eğilen ve ortak duvar | 3/371–372 | evet | yapıldı (27.12) | yapılmadı |
+| 3-248 | Hayvanın verdiği zarar: binen | 3/372–374 | evet | yapıldı (27.12) | yapılmadı |
+| 3-249 | Yolda pisleme, taş sıçratma, süren ve çeken; atlıların çarpışması | 3/374–376 | evet | yapıldı (27.12) | yapılmadı |
+| 3-250 | Salıverilen köpek, kuş ve kaçan hayvan | 3/376–378 | evet | yapıldı (27.12) | yapılmadı |
+| 3-251 | Hayvanı dürten ve hayvanın gözü | 3/378–379 | evet | yapıldı (27.12) | yapılmadı |
+| 3-252 | Kölenin cinayeti: vermek yahut fidye | 3/379–380 | evet | yapıldı (27.12) | yapılmadı |
+| 3-253 | Kölenin diyeti ve ona karşı cinayet | 3/380–382 | evet | yapıldı (27.12) | yapılmadı |
+| 3-254 | Müdebber ile ümmüveledin cinayeti | 3/382–383 | evet | yapıldı (27.12) | yapılmadı |
+| 3-255 | Gasbedilen çocuk ve çocuğa emanet | 3/383–384 | evet | yapıldı (27.12) | yapılmadı |
+| 3-256 | Kasâmenin tarifi ve delilleri | 3/384–387 | evet | yapıldı (27.12) | yapılmadı |
+| 3-257 | Kasâmenin gerekme şartları | 3/387–388 | evet | yapıldı (27.12) | yapılmadı |
+| 3-258 | Elli kişinin yemini ve diyetle hükmetmek | 3/388–390 | evet | yapıldı (27.12) | yapılmadı |
+| 3-259 | Yeminin tekrarı, yeminden kaçınma ve hayvan üzerinde bulunan ölü | 3/390–391 | evet | yapıldı (27.12) | yapılmadı |
+| 3-260 | İki köy arasında ve evde bulunan ölü | 3/391–392 | evet | yapıldı (27.12) | yapılmadı |
+| 3-261 | Gemi, çarşı, mescit, yol ve sahrada bulunan ölü | 3/392–393 | evet | yapıldı (27.12) | yapılmadı |
+| 3-262 | Yemin edenin öldüreni söylemesi, şahitlik ve kadının kasâmesi | 3/393–394 | evet | yapıldı (27.12) | yapılmadı |
+| 3-263 | Âkıle: divan ehli | 3/394–396 | evet | yapıldı (27.12) | yapılmadı |
+| 3-264 | Divan ehlinden olmayanın âkılesi ve alınacak miktar | 3/396–397 | evet | yapıldı (27.12) | yapılmadı |
+| 3-265 | Kabile yetmezse, azatlının ve Arap olmayanların âkılesi | 3/397–398 | evet | yapıldı (27.12) | yapılmadı |
+| 3-266 | Âkılesi olmayan ve âkılenin yüklenmediği diyetler | 3/398–400 | evet | yapıldı (27.12) | yapılmadı |
+| 3-267 | İkrahın tarifi, şartları ve zorla yapılan satış | 3/400–401 | evet | yapıldı (27.12) | yapılmadı |
+| 3-268 | Zorla satılanın mülkiyeti, zorla şarap içmek ve ölü hayvan yemek | 3/401–403 | evet | yapıldı (27.12) | yapılmadı |
+| 3-269 | Küfrü açığa vurmaya zorlanmak | 3/403–404 | evet | yapıldı (27.12) | yapılmadı |
+| 3-270 | Zorla mal telef etmek ve öldürmek | 3/404–406 | evet | yapıldı (27.12) | yapılmadı |
+| 3-271 | Zorla yapılan nikâh, boşama, azat, nezir ve İslâm’a girme | 3/406–407 | evet | yapıldı (27.12) | yapılmadı |
+| 3-272 | Hacrin tarifi, sebepleri ve kölenin ikrarı | 3/408–409 | evet | yapıldı (27.12) | yapılmadı |
+| 3-273 | Sefih, fâsık ve borçlunun hacredilmesi | 3/409–411 | evet | yapıldı (27.12) | yapılmadı |
+| 3-274 | İki imama göre sefihin hacredilmesi | 3/411–412 | evet | yapıldı (27.12) | yapılmadı |
+| 3-275 | Reşid olmadan bulûğa erene malının verilmesi | 3/412–413 | evet | yapıldı (27.12) | yapılmadı |
+| 3-276 | Borçlunun hapsi, malının satılması ve iflas | 3/413–414 | evet | yapıldı (27.12) | yapılmadı |
+| 3-277 | Bulûğ | 3/414–415 | evet | yapıldı (27.12) | yapılmadı |
+| 3-278 | Köleye ticaret izni | 3/416–417 | evet | yapıldı (27.12) | yapılmadı |
+| 3-279 | İzinli kölenin yapabilecekleri | 3/417–418 | evet | yapıldı (27.12) | yapılmadı |
+| 3-280 | İzinli kölenin borçları | 3/418–419 | evet | yapıldı (27.12) | yapılmadı |
+| 3-281 | İzinli kölenin hacredilmesi | 3/419–421 | evet | yapıldı (27.12) | yapılmadı |
+| 3-282 | Borca batmış izinli köle ile efendisi | 3/421–422 | evet | yapıldı (27.12) | yapılmadı |
+| 3-283 | Çocuğun tasarrufu ve velisi | 3/422–423 | evet | yapıldı (27.12) | yapılmadı |
+| 3-284 | Vasiyetin tarifi ve hükmü | 3/424–424 | evet | yapıldı (27.12) | yapılmadı |
+| 3-285 | Karnındaki çocuk ve zimmî için vasiyet | 3/424–425 | evet | yapıldı (27.12) | yapılmadı |
+| 3-286 | Üçte bir, vâris ve katil | 3/425–426 | evet | yapıldı (27.12) | yapılmadı |
+| 3-287 | Çocuğun vasiyeti, borç ve kabul | 3/426–427 | evet | yapıldı (27.12) | yapılmadı |
+| 3-288 | Vasiyetten dönmek | 3/427–428 | evet | yapıldı (27.12) | yapılmadı |
+| 3-289 | Hastanın hibesi ve ikrarı | 3/428–429 | evet | yapıldı (27.12) | yapılmadı |
+| 3-290 | Vasiyetler toplanınca sıra | 3/429–429 | evet | yapıldı (27.12) | yapılmadı |
+| 3-291 | Hac vasiyeti | 3/429–430 | evet | yapıldı (27.12) | yapılmadı |
+| 3-292 | Üçte biri aşan vasiyetlerin bölünmesi | 3/430–431 | evet | yapıldı (27.12) | yapılmadı |
+| 3-293 | Cüz ve sehim vasiyeti | 3/431–432 | evet | yapıldı (27.12) | yapılmadı |
+| 3-294 | Oğlun payı, hastanın tasarrufu | 3/432–433 | evet | yapıldı (27.12) | yapılmadı |
+| 3-295 | Komşuya ve kayın hısımına vasiyet | 3/433–434 | evet | yapıldı (27.12) | yapılmadı |
+| 3-296 | Damat, ehil, âl ve akraba | 3/434–435 | evet | yapıldı (27.12) | yapılmadı |
+| 3-297 | Çocuklara, oğullara ve mevlâlara vasiyet | 3/435–436 | evet | yapıldı (27.12) | yapılmadı |
+| 3-298 | Kölenin hizmeti ve evde oturma vasiyeti | 3/436–437 | evet | yapıldı (27.12) | yapılmadı |
+| 3-299 | Ölümle vasiyetin sonu; meyve ve gelir | 3/437–438 | evet | yapıldı (27.12) | yapılmadı |
+| 3-300 | Yün, yavru, süt; zimmînin vasiyeti | 3/438–438 | evet | yapıldı (27.12) | yapılmadı |
+| 3-301 | Allah yoluna, mescide ve âlimlere vasiyet | 3/438–439 | evet | yapıldı (27.12) | yapılmadı |
+| 3-302 | Vasî tayini, kabul ve red | 3/439–440 | evet | yapıldı (27.12) | yapılmadı |
+| 3-303 | Kölesi, âciz ve emin vasî | 3/440–441 | evet | yapıldı (27.12) | yapılmadı |
+| 3-304 | İki vasî | 3/441–441 | evet | yapıldı (27.12) | yapılmadı |
+| 3-305 | Vasînin vasîsi, yetimin malında alım satım | 3/441–442 | evet | yapıldı (27.12) | yapılmadı |
+| 3-306 | Yetim malını işletmek | 3/442–443 | evet | yapıldı (27.12) | yapılmadı |
+| 3-307 | Hünsânın tarifi ve belirmesi | 3/444–444 | evet | yapıldı (27.12) | yapılmadı |
+| 3-308 | Müşkil hünsânın namazı ve hâlleri | 3/444–445 | evet | yapıldı (27.12) | yapılmadı |
+| 3-309 | Hünsânın cenazesi ve mirası | 3/445–446 | evet | yapıldı (27.12) | yapılmadı |
+| 3-310 | Dilsizin yazısı ve işareti | 3/446–447 | evet | yapıldı (27.12) | yapılmadı |
+| 3-311 | Dilsize had, dili tutulan | 3/447–447 | evet | yapıldı (27.12) | yapılmadı |
+| 3-312 | Murdarla karışık koyunlar | 3/447–448 | evet | yapıldı (27.12) | yapılmadı |
+| 3-313 | Kitabın hâtimesi | 3/448–448 | evet | yapıldı (27.12) | yapılmadı |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
