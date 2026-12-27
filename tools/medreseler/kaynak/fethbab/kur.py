@@ -91,6 +91,7 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
                 if not r:continue
                 say['a']+=len(r);o={'c':[],'t':[],'k':[],'d':[],'s':r[0][1] if r[0][1]==r[-1][1] else r[0][1]+'–'+r[-1][1].split('/')[1]}
                 if bek:o['m'],o['mt']=bek;bek=None
+                if k=='h' and len(r)>30:HATA.append(f'{y} BAŞLIK ŞERH YUTMUŞ {len(r)} kelime')
                 if k=='h':o['h']=[' '.join(x[0] for x in r).strip('()'),bas];U['o'].append(o);continue
                 par=[[]]
                 for j,x in enumerate(r):
