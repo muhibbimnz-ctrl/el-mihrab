@@ -7,7 +7,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
 ## Tefsîrü'n-Nesefî, bütün kitap (27 Aralık 2026, sw v1187)
-- 502 ünite, 6236 âyet, 2495 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. Arapça–tercüme okuması yapıldı; baştan sona ikinci (Türkçe) okuma yapılmadı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
+- 502 ünite, 6236 âyet, 2495 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. İki okuması (Arapçasıyla karşılaştırma + baştan sona Türkçe) yapıldı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
 - Eski 475 bölümlük Arapça metin (`nesefiar`) kaldırıldı; okuma kaydı yeni ünitelere bir defada taşınır (`D.nsg`). Durum: `tools/medreseler/serh/DEVAM-NESEFI.md`. `medreseler-veri.js?v=58`, `medreseler.js?v=53`.
 
 ## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)

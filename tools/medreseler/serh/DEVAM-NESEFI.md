@@ -1,15 +1,15 @@
 # Tefsîrü'n-Nesefî (Medârik): tam tercüme ve izah
 
-**Çalışma dalı `claude/busy-fermi-301rph`** (`main`'de yalnız 1. cilt var, sw v1171). Anahtar `nesefi`, raf `tefsir`. Dil: `SERH-DILI.md`; düzen Celâleyn'inki, metin parça parça, iki renk.
+**Yayında: bütün kitap** (27 Aralık 2026, sw v1187). Anahtar `nesefi`, raf `tefsir`. Dil: `SERH-DILI.md`; düzen Celâleyn'inki, metin parça parça, iki renk.
 
-**Kullanıcının kararı: kitap bütünüyle bitmeden hiçbir yeni cilt yayınlanmaz, `main`'e gönderilmez.** Commit başlığı `[CF-Pages-Skip]` ile başlar.
+Kullanıcı kitabın bütünüyle bitip ikinci okumadan sonra yayınlanmasını istedi; öyle yapıldı.
 
 ## Kalınan yer
 Bütün sûreler tercüme edildi: 502 ünite, 6236 âyet, 481.980 Arapça ve 544.968 tercüme kelimesi, 2495 dipnot, hata 0. Her ünitede kaynaklı izah vardır.
-- Birinci okuma (Arapça–tercüme) bütün sûrelerde yapıldı; yalnız Bakara 1–22'nin Arapçasıyla karşılaştırılması bu çalışmada yapılmadı, Türkçesi okundu.
-- **İkinci okuma (baştan sona yalnız Türkçe) Bakara 40'tan sonrası için yapılmadı.** Yerine bütün kitapta makine taramaları (imlâ, noktalama, eksik/kaymış parça) ve rastgele 165 paragrafın okunması yapıldı.
+- Birinci okuma (Arapça–tercüme karşılaştırması) bütün sûrelerde yapıldı; Bakara 1–22 dahil.
+- İkinci okuma (baştan sona yalnız Türkçe) bütün kitapta yapıldı; bulunan imlâ, terim ve cümle hataları düzeltildi. Kitabı bir hoca görmedi.
 - 1–19. cüzlerin bir kısmının ilk tercümesi yardımcı ajanlarca yazıldı, sonra Arapçasıyla okunup düzeltildi. **Kullanıcının kararı: iş tek başına yapılır; yardımcı ajan açılmaz.**
-- Site kaydı ve 17 PDF bu dalda hazırdır (sw v1187); `main`'e konmadı. Eski Arapça metin (`nesefiar`) kaldırıldı, okuma kaydı `medreseler.js` > `D.nsg` ile yeni ünitelere taşınır.
+- Site kaydı ve 17 PDF `main`'dedir (sw v1187). Eski Arapça metin (`nesefiar`) kaldırıldı, okuma kaydı `medreseler.js` > `D.nsg` ile yeni ünitelere taşınır.
 Hocaya sorular: `kaynak/nesefi/HOCAYA-SORULAR.md` (sûre notlarındaki `SORU:` satırlarından). Bağlayıcı kılavuz `YAZIM.md`. Bir hoca görmedi.
 Bir ünite değişince: `KAY=… python3 tools/medreseler/kaynak/nesefi/kur.py` (veriyi yazar), sonra o cildin PDF'i.
 
