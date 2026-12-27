@@ -5,7 +5,7 @@ Dal: `claude/sira-ihtiyar`. Anahtar `ihtiyar`, raf `fikih`. Düzen: RUMUZLU, KEL
 ## Durum
 | Cüz | Öbek | Yazılan | 1. okuma | 2. okuma | PDF/telefon | Yayın |
 |---|---|---|---|---|---|---|
-| 1 | 1105 | 95 ünite; birinci ve ikinci okuma bitti; sırada mukaddime, PDF, telefon görüntüsü, yayın | – | – | – | – |
+| 1 | 1105 | 95 ünite | bitti | bitti | bitti (1104 sayfa) | v1188 |
 | 2 | – | – | – | – | – | – |
 | 3 | – | – | – | – | – | – |
 | 4 | – | – | – | – | – | – |
@@ -44,3 +44,9 @@ Mukaddime 5–6 · **Tahâret** 7 (T 1/7): abdestin farzları 7, sünnetleri 7, 
 
 ### 5. cüz (3–132)
 **Sayd** 3 · **Zebâih** 9: eti yenen ve yenmeyen 13 · **Udhiye** 16 · **Cinâyât** 22: kısas 26, uzuvlarda kısas 30 · **Diyât** 35: tam diyetler 37, baş yaraları 41, cenin 44, yola yapılanlar 45, kölenin cinayeti 50, kasâme 53, meâkıl 58 · **Vesâyâ** 62: vasiyet edilen 70, üçte bir vasiyetler 73, komşu ve akrabaya 77 · **Ferâiz** 84: farz sehimler 86, asabe 92, hacb 94, avl 96, red 99, zevi'l-erhâm 105, boğulanlar 112, mecûsî ve haml 113, münâsaha 117, hesap 119, tashih 124, tehâruc 126–132
+
+## Bitiş komutları
+- Kurulum: `pip install playwright pikepdf pymupdf`; Amiri: npm `@fontsource/amiri` → `/tmp/amiri`; `export CHROME=/opt/pw-browsers/chromium KAY=/home/claude/kay`.
+- PDF: `python3 -W ignore tools/medreseler/pdf_serh.py ihtiyar "el-Muhtâr ve el-İhtiyâr" "الاختيار لتعليل المختار" "Abdullah b. Mahmûd el-Mevsılî (ö. 683/1284)" <cüz>`
+- Kayıt: `python3 tools/medreseler/kayit.py ihtiyar fikih ar "el-Muhtâr ve el-İhtiyâr (…)" "الاختيار لتعليل المختار"`; `node tools/arama/uret.js`; medreseler-veri.js içinde `CLT.ihtiyar` başlığı ve kayıt açıklaması.
+- Telefon tam sayfa görüntüsünde önce `*{content-visibility:visible!important}` eklenir, yoksa bölümler boş çıkar. Tablolar 390 px'te kaymadan sığmalı (`.sr.dar`, medreseler.html).
