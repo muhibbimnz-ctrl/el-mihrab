@@ -1,172 +1,548 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 3-013
-## نَفَقَةُ الْمُضَارِبِ وَانْتِهَاءُ الْمُضَارَبَةِ | Mudâribin masrafı ve mudârabenin sona ermesi
-g: Mal için şehir dışına giden mudâribin yemeği ve oteli kimin parasındandır? Kâr bölüşüldükten sonra sermaye yok olursa ne olur?
-bs: Yolculuk masrafı
-p: فَصْلٌ وَنَفَقَةُ الْمُضَارِبِ فِي مَالِ الْمُضَارَبَةِ مَا دَامَ فِي سَفَرِهِ حَتَّى يَعُودَ إِلَى مِصْرِهِ، وَإِنْ كَانَ مَا دُونَ مُدَّةِ السَّفَرِ إِذَا كَانَ لَا يَبِيتُ بِأَهْلِهِ، وَإِنْ كَانَ يَبِيتُ فَلَا نَفَقَةَ لَهُ، وَكَذَا لَا نَفَقَةَ لَهُ مَا دَامَ فِي مِصْرِهِ؛ لِأَنَّ النَّفَقَةَ جَزَاءُ الِاحْتِبَاسِ، فَإِذَا كَانَ فِي مِصْرِهِ لَا يَكُونُ مُحْتَبِسًا فِي الْمُضَارَبَةِ،
-p: وَفِي السَّفَرِ يَكُونُ مُحْتَبِسًا فِيهَا، وَإِذَا اتَّخَذَ مِصْرًا آخَرَ دَارًا أَوْ تَزَوَّجَ بِهِ فَهُوَ كَمِصْرِهِ، وَنَفَقَتُهُ فِي الْحَاجَةِ الدَّارَّةِ كَالطَّعَامِ وَالشَّرَابِ وَالْكِسْوَةِ وَفِرَاشِ النَّوْمِ وَدَابَّةِ الرُّكُوبِ وَعَلَفِهَا وَمَنْ يَطْبُخُ لَهُ وَيَغْسِلُ ثِيَابَهُ وَأُجْرَةِ الْحَمَّامِ وَدُهْنِ السِّرَاجِ وَالْحَطَبِ، وَتَجِبُ نَفَقَةُ مِثْلِهِ بِالْمَعْرُوفِ وَنَفَقَةُ غِلْمَانِهِ وَدَوَابِّهِ الَّذِينَ يَعْمَلُونَ مَعَهُ فِي الْمَالِ.
-p: وَتُحْتَسَبُ النَّفَقَةُ مِنَ الرِّبْحِ، فَإِنْ لَمْ يَكُنْ فَمِنْ رَأْسِ الْمَالِ، وَلَوْ أَنْفَقَ مِنْ مَالِ نَفْسِهِ أَوِ اسْتَدَانَ لِنَفَقَتِهِ رَجَعَ فِي مَالِ الْمُضَارَبَةِ، وَلَوْ ضَارَبَ لِرَجُلَيْنِ فَنَفَقَتُهُ عَلَى قَدْرِ الْمَالَيْنِ، وَلَوْ كَانَ أَحَدُ الْمَالَيْنِ بِضَاعَةً فَالْجَمِيعُ عَلَى الْمُضَارَبَةِ؛ لِأَنَّ السَّفَرَ وَاقِعٌ لَهَا، وَلَوْ كَانَتِ الْمُضَارَبَةُ فَاسِدَةً لَا نَفَقَةَ لِلْمُضَارِبِ؛ لِأَنَّهُ أَجِيرٌ وَنَفَقَةُ الْأَجِيرِ عَلَى نَفْسِهِ.
-t: Fasıl. Mudâribin nafakası, yolculuğunda olduğu sürece şehrine dönünceye kadar mudârabe malındandır. Yolculuk süresinden az olsa da, ailesinin yanında gecelemiyorsa böyledir; geceliyorsa nafakası yoktur. Kendi şehrinde olduğu sürece de nafakası yoktur. Nafaka alıkonmanın karşılığıdır, şehrindeyken mudârabe için alıkonmuş olmaz,
-t: ¶yolculukta ise onun için alıkonmuştur. Başka bir şehirde ev edinir veya orada evlenirse orası kendi şehri gibidir. Nafakası sürekli ihtiyaçtandır: yiyecek, içecek, giyecek, yatak, binek ve yemi, yemek pişirenin ve elbisesini yıkayanın ücreti, hamam ücreti, kandil yağı, odun gibi. Örfe göre emsalinin nafakası, kendisiyle malda çalışan kölelerinin ve hayvanlarının nafakası da vâciptir.
-t: ¶Nafaka kârdan sayılır, kâr yoksa sermayedendir. Kendi malından harcar veya nafakası için borçlanırsa mudârabe malından geri alır. İki kişi için mudârabe yaparsa nafakası iki malın miktarına göredir. Mallardan biri bidâaysa hepsi mudârabededir; yolculuk onun içindir. Mudârabe fâsitse mudârib için nafaka yoktur; ücretlidir, ücretlinin nafakası kendisinedir.
-k: **İlâç** kendi malındandır; Ebû Hanîfe’den nafakaya girdiği de nakledilir. Artan yiyecek dönünce mala katılır, örfü aşan harcama tazmin edilir.[^1]
-k: Nafaka için harcadığı mal yok olursa mal sahibinden bir şey **isteyemez**.[^2]
-ky: هن 3/209 | ilâç ve örf
-ky: رد 5/658 | mal yok olursa
-bs: Ölüm, dinden dönme ve azil
-p: قَالَ: (وَتَبْطُلُ الْمُضَارَبَةُ بِمَوْتِ الْمُضَارِبِ وَبِمَوْتِ رَبِّ الْمَالِ)؛ لِأَنَّهَا وَكَالَةٌ وَأَنَّهَا تَبْطُلُ بِالْمَوْتِ لِمَا مَرَّ. قَالَ: (وَبِرِدَّةِ رَبِّ الْمَالِ وَلَحَاقِهِ مُرْتَدًّا)؛ لِأَنَّهُ مَوْتٌ حُكْمًا عَلَى مَا عُرِفَ (وَلَا تَبْطُلُ بِرِدَّةِ الْمُضَارِبِ)؛ لِأَنَّ مِلْكَ رَبِّ الْمَالِ بَاقٍ، وَعِبَارَةَ الْمُرْتَدِّ مُعْتَبَرَةٌ.
-p: قَالَ: (وَلَا يَنْعَزِلُ بِعَزْلِهِ مَا لَمْ يَعْلَمْ) كَالْوَكِيلِ (فَلَوْ بَاعَ وَاشْتَرَى بَعْدَ الْعَزْلِ قَبْلَ الْعِلْمِ نَفَذَ) لِبَقَاءِ الْوَكَالَةِ (فَإِنْ عَلِمَ بِالْعَزْلِ وَالْمَالُ مِنْ جِنْسِ رَأْسِ الْمَالِ لَمْ يَجُزْ لَهُ أَنْ يَتَصَرَّفَ فِيهِ)؛
-p: لِأَنَّهُ صَارَ أَجْنَبِيًّا بِالْعَزْلِ وَلَا ضَرَرَ عَلَيْهِ فِي ذَلِكَ (وَإِنْ كَانَ خِلَافَ جِنْسِهِ فَلَهُ أَنْ يَبِيعَهُ حَتَّى يَصِيرَ مِنْ جِنْسِهِ)؛ لِأَنَّ لَهُ حَقًّا فِي الرِّبْحِ، وَهُوَ إِنَّمَا يَظْهَرُ إِذَا عَلِمَ رَأْسَ الْمَالِ، وَإِنَّمَا يَعْلَمُ إِذَا نَضَّ، وَإِنَّمَا يَنِضُّ بِالْبَيْعِ، فَإِذَا نَضَّ لَا يَتَصَرَّفُ فِيهِ، وَمَوْتُ أَحَدِهِمَا وَلَحَاقُهُ بِدَارِ الْحَرْبِ كَالْعَزْلِ.
-t: Müellif dedi ki: {Mudârabe mudâribin ölümüyle ve mal sahibinin ölümüyle bâtıl olur}; vekâlettir, geçtiği üzere ölümle bâtıl olur. Müellif dedi ki: {Mal sahibinin dinden dönüp dönmüş olarak dârülharbe geçmesiyle de}; bilindiği üzere hükmen ölümdür. {Mudâribin dinden dönmesiyle bâtıl olmaz}; mal sahibinin mülkü durmaktadır, dinden dönenin sözü de geçerlidir.
-t: ¶Müellif dedi ki: {Bilmedikçe onu azletmesiyle azledilmiş olmaz}, vekil gibidir. {Azilden sonra, öğrenmeden önce satsa ve satın alsa geçerlidir}, vekâlet sürmektedir. {Azli öğrenir ve mal sermayenin cinsindense onda tasarruf etmesi câiz değildir};
-t: ¶çünkü azille yabancı olmuştur, bunda ona zarar yoktur. {Cinsinden değilse, cinsinden oluncaya kadar onu satabilir}; kârda hakkı vardır. Kâr ancak sermaye bilinince ortaya çıkar, sermaye nakde dönünce bilinir, nakde de satışla döner. Nakde dönünce onda tasarruf edemez. Birinin ölümü ve dârülharbe geçmesi azil gibidir.
-k: Azledilen mudârib eşyayı satınca bedeliyle **yeni bir şey alamaz**; satış yetkisi yalnız sermayeyi ortaya çıkarmak için kalmıştır.[^1]
-ky: هن 3/207 | yeni alım yasağı
-bs: Alacakları toplama
-p: قَالَ: (وَإِذَا افْتَرَقَا وَفِي الْمَالِ دُيُونٌ وَلَيْسَ فِيهِ رِبْحٌ وَكَّلَ رَبَّ الْمَالِ عَلَى اقْتِضَائِهَا)؛ لِأَنَّهُ وَكِيلٌ مُتَبَرِّعٌ بِالْعَمَلِ فَلَا يَلْزَمُهُ الِاقْتِضَاءُ إِلَّا أَنَّهُ لَمَّا كَانَ عَاقِدًا وَالْحُقُوقُ تَرْجِعُ إِلَيْهِ فَلَا بُدَّ مِنْ وَكَالَتِهِ (وَإِنْ كَانَ فِيهِ رِبْحٌ أُجْبِرَ عَلَى اقْتِضَائِهَا)، لِأَنَّ الرِّبْحَ بِمَنْزِلَةِ الْأُجْرَةِ فَكَانَ أَجِيرًا فَيَجِبُ عَلَيْهِ تَمَامُ الْعَمَلِ.
-t: Müellif dedi ki: {Ayrıldıklarında malda alacaklar varsa ve kâr yoksa, onları toplamaya mal sahibini vekil eder}; çalışmayı teberru eden bir vekildir, toplamak onu bağlamaz. Ancak akdi yapan odur, haklar ona döner, onu vekil etmesi gerekir. {Kâr varsa onları toplamaya zorlanır}; kâr ücret gibidir, ücretli olmuştur, işi tamamlaması vâcip olur.
-k: **Simsar** ve ücretle satan kişi de bedelleri toplamaya zorlanır; âdeten ücretle çalışırlar.[^1]
-ky: هن 3/207 | simsar
-bs: Kayıp önce kârdan düşer
-p: قَالَ: (وَمَا هَلَكَ مِنْ مَالِ الْمُضَارَبَةِ فَمِنَ الرِّبْحِ)؛ لِأَنَّهُ تَبَعٌ كَالْعَفْوِ فِي بَابِ الزَّكَاةِ (فَإِنْ زَادَ فَمِنْ رَأْسِ الْمَالِ)؛ لِأَنَّ الْمُضَارِبَ أَمِينٌ فَلَا ضَمَانَ عَلَيْهِ، فَإِنِ اقْتَسَمَا الرِّبْحَ وَالْمُضَارَبَةُ بِحَالِهَا ثُمَّ هَلَكَ الْمَالُ أَوْ بَعْضُهُ رَجَعَ فِي الرِّبْحِ حَتَّى يُسْتَوْفَى رَأْسُ الْمَالِ؛
-p: لِأَنَّ الرِّبْحَ فَضْلٌ عَلَى رَأْسِ الْمَالِ، وَلَا يُعْرَفُ الْفَضْلُ إِلَّا بَعْدَ سَلَامَةِ رَأْسِ الْمَالِ فَلَا يَصِحُّ قِسْمَتُهُ فَيَنْصَرِفُ الْهَلَاكُ إِلَيْهِ لِمَا بَيَّنَّا، وَيُبْتَدَأُ أَوَّلًا بِرَأْسِ الْمَالِ ثُمَّ بِالنَّفَقَةِ ثُمَّ بِالرِّبْحِ الْأَهَمِّ فَالْأَهَمِّ، وَلَوْ فَسَخَا الْمُضَارَبَةَ ثُمَّ اقْتَسَمَا الرِّبْحَ ثُمَّ عَقَدَا الْمُضَارَبَةَ فَهَلَكَ رَأْسُ الْمَالِ لَمْ يَتَرَادَّا الرِّبْحَ؛
-p: لِأَنَّ هَذِهِ الْمُضَارَبَةَ جَدِيدَةٌ، وَالْأُولَى قَدِ انْتَهَتْ فَانْتَهَى حُكْمُهَا، وَلَوْ مَرَّ الْمُضَارِبُ عَلَى السُّلْطَانِ فَأَخَذَ مِنْهُ شَيْئًا كُرْهًا لَا ضَمَانَ عَلَيْهِ، وَإِنْ دَفَعَ إِلَيْهِ شَيْئًا لِيَكُفَّ عَنْهُ ضَمِنَ؛ لِأَنَّهُ لَيْسَ مِنْ أُمُورِ التِّجَارَةِ، وَكَذَلِكَ إِذَا أَرَادَ الْعَاشِرُ أَنْ يَأْخُذَ مِنْهُ الْعُشْرَ فَصَالَحَهُ الْمُضَارِبُ بِشَيْءٍ مِنَ الْمَالِ حَتَّى كَفَّ عَنْهُ ضَمِنَ، وَاللَّهُ عَزَّ وَجَلَّ أَعْلَمُ.
-t: Müellif dedi ki: {Mudârabe malından yok olan kârdandır}; o zekâttaki af gibi bağlıdır. {Artarsa sermayedendir}; mudârib emanetçidir, ona tazmin yoktur. Mudârabe sürerken kârı bölüşür, sonra malın hepsi veya bir kısmı yok olursa, sermaye tam alınıncaya kadar kârdan geri verilir;
-t: ¶çünkü kâr sermayeden fazla olandır, fazla ancak sermaye sağlam kaldıktan sonra bilinir, bölünmesi sahih olmaz. Açıkladığımız gibi yok olma ona gider. Önem sırasına göre önce sermayeyle, sonra nafakayla, sonra kârla başlanır. Mudârabeyi bozup kârı bölüşür, sonra yeniden mudârabe kurar ve sermaye yok olursa kârı geri vermezler;
-t: ¶çünkü bu yeni bir mudârabedir, ilki bitmiş, hükmü de bitmiştir. Mudârib sultana uğrar, o da zorla bir şey alırsa tazmin gerekmez. Kendisini bıraksın diye bir şey verirse tazmin eder; ticaret işlerinden değildir. Âşir ondan öşür almak ister, mudârib de bıraksın diye maldan bir şeyle sulh yaparsa yine tazmin eder. En iyisini Allah azze ve celle bilir.
-k: Mal yok olduktan sonra geri verilecek miktar önce sermayeyi doldurur; **artan** aralarında bölünür, sermaye dolmazsa mudârib eksiği ödemez.[^1]
-kd: Fetva metni, zorla almak isteyene bir şey vermede şerhin sözünü **bu kitaptan** nakleder.[^2]
-tb: Kâr bölüşüldükten sonra yok olma
-| Durum | Kâr |
-| Mudârabe sürerken bölüşüldü | Sermaye dolana kadar geri verilir |
-| Bozuldu, bölüşüldü, yeniden kuruldu | Geri verilmez |
-ky: هن 3/207 | geri verme
-ky: رد 5/661 | bu kitaptan nakil
-oz: Mudârib yolculukta örfe göre masrafını maldan alır, kendi şehrinde alamaz.
-oz: Masraf önce kârdan düşer, kâr yoksa sermayeden.
-oz: Ölüm, mal sahibinin dinden dönüp dârülharbe geçmesi ve bilinen azil mudârabeyi bitirir.
-oz: Kayıp önce kârdan sayılır; mudârib kusursuzken sermayeyi ödemez.
-al: Mal almaya başka şehre gittim, otel ve yemek parasını sermayeden aldım. | Örfe uygun masraf câizdir.
-al: Kendi şehrimde çalışırken öğle yemeğini sermayeden ödedim. | Kendi şehrindeyken nafaka yoktur.
-al: Kârı altı ayda bir bölüşüyorduk, sonra depo yandı. | Mudârabe sürüyorsa bölüşülen kâr, sermaye dolana kadar geri verilir.
-al: Mal sahibi işi bitirdi ama elimde kumaşlar var. | Nakde dönünceye kadar satabilirsin, yeni mal alamazsın.
-s: Yolculuk masrafı niçin maldandır? | Mudârabe için alıkonmuştur | Yol tehlikelidir | Kâr çoktur | Mal ağırdır || Kendi şehrindeyken alıkonmuş olmaz.
-s: Kâr yokken alacakları kim toplar? | Vekil edilen mal sahibi | Kadı | Borçlu | Kefil || Mudârib teberru eden vekildir, zorlanmaz.
-s: Kayıp niçin önce kârdan sayılır? | Kâr sermayeye bağlıdır | Kâr azdır | Kâr haramdır | Kâr peşindir || Kâr ancak sermaye sağlam kalınca bilinir.
-s: Azli öğrenmeden yapılan alım niçin geçerlidir? | Vekâlet sürmektedir | Mal ucuzdur | Kâr vardır | Şahit vardır || Azil bilinince hüküm verir.
+# 3-033
+## الْعُمْرَى وَالرُّقْبَى وَالصَّدَقَةُ | Ömürlük verme, rukbâ, sadaka ve malını adama
+g: “Bu ev ömrün boyunca senin” sözüyle ev kimin olur? “Bütün malım sadaka olsun” diyen neyi verir?
+bs: Umrâ
+p: فَصْلٌ (الْعُمْرَى جَائِزَةٌ لِلْمُعْمَرِ حَالَ حَيَاتِهِ وَلِوَرَثَتِهِ) مِنْ (بَعْدِ مَمَاتِهِ) وَيَبْطُلُ الشَّرْطُ (وَهِيَ أَنْ يَجْعَلَ دَارَهُ لَهُ عُمُرَهُ، فَإِذَا مَاتَ تُرَدُّ عَلَيْهِ) لِمَا تَقَدَّمَ مِنَ الْحَدِيثِ، وَلِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَجَازَ الْعُمْرَى وَأَبْطَلَ شَرْطَ الْمُعْمِرِ»، وَلَوْ قَالَ:
+p: دَارِي لَكَ عُمْرَى سُكْنَى أَوْ نُحْلَى سُكْنَى أَوْ سُكْنَى صَدَقَةً أَوْ صَدَقَةً عَارِيَةً أَوْ عَارِيَةً هِبَةً أَوْ هِبَةً سُكْنَى أَوْ سُكْنَى هِبَةً فَهِيَ عَارِيَةٌ؛ لِأَنَّ ذِكْرَ الْمَنْفَعَةِ وَهِيَ السُّكْنَى حَقِيقَةٌ فِي الْعَارِيَةِ؛ لِأَنَّ الْعَارِيَةَ تَمْلِيكُ الْمَنْفَعَةِ وَتَحْتَمِلُ الْهِبَةَ، وَالْحَمْلُ عَلَى الْحَقِيقَةِ أَوْلَى، وَلَوْ قَالَ: هِبَةٌ تَسْكُنُهَا فَهِيَ هِبَةٌ؛ لِأَنَّ قَوْلَهُ تَسْكُنُهَا مَشُورَةٌ وَتَنْبِيهٌ عَلَى الْمَقْصُودِ وَلَيْسَ بِتَفْسِيرٍ، بِخِلَافِ قَوْلِهِ سُكْنَى.
+t: Fasıl. {Umrâ, verilen kişi için hayatı boyunca, ölümünden sonra da mirasçıları için câizdir}, şart bâtıl olur. {Umrâ, evini ona ömrü boyunca vermesi, ölünce kendisine dönmesidir}; geçen hadis sebebiyle câizdir. Ayrıca Hz. Peygamber’in umrâyı geçerli sayıp ömürlük verenin şartını iptal ettiği nakledilir. Şöyle derse:
+t: ¶“Evim sana ömürlük oturma”, “bağış oturma”, “oturma sadaka”, “sadaka âriyet”, “âriyet hibe”, “hibe oturma” veya “oturma hibe”; hepsi âriyettir. Çünkü oturma, yani yarar anılınca söz gerçekte âriyettir; âriyet yararı mülk vermektir. Hibeye de ihtimali vardır, gerçeğe yormak önceliklidir. “Hibe, içinde oturursun” derse hibedir; “oturursun” sözü öğüt ve maksada işarettir, açıklama değildir; “oturma” sözü böyle değildir.
+k: Umrâda mülk sahih, dönme şartı ise **fâsit şarttır**, hibeyi bozmaz.[^1]
+dk: “Şartı iptal etti” sözünü tahrîc edenler bu lafızla **bulamamıştır**; annesine ömürlük bahçe veren kişinin hadisi bu mânâyı destekler.[^2]
+hd: muslim | مَنْ أَعْمَرَ عُمْرَى فَهِيَ لِلَّذِي أُعْمِرَهَا حَيًّا وَمَيِّتًا وَلِعَقِبِهِ | Ömürlük verilen malın mirasçılara kaldığını bildirir.
+ky: هن 3/228 | fâsit şart
+ky: عر 2/457 | şart rivayeti
+bs: Rukbâ
+p: قَالَ: (وَالرُّقْبَى بَاطِلَةٌ ‹س›، وَهِيَ أَنْ تَقُولَ) دَارِي لَكَ رُقْبَى، وَمَعْنَاهُ: (إِنْ مِتَّ فَهِيَ لِي، وَإِنْ مِتُّ فَهِيَ لَكَ)، كَأَنَّ كُلَّ وَاحِدٍ مِنْهُمَا يَرْقُبُ مَوْتَ الْآخَرِ لِمَا رَوَى شُرَيْحٌ: «أَنَّ النَّبِيَّ ﷺ: أَجَازَ الْعُمْرَى وَرَدَّ الرُّقْبَى» وَمُرَادُهُ الرُّقْبَى مِنَ التَّرَقُّبِ، أَمَّا مِنَ الْإِرْقَابِ وَمَعْنَاهُ رَقَبَةُ دَارِي لَكَ فَإِنَّهُ يَجُوزُ، وَهُوَ مَحْمَلُ حَدِيثِ جَابِرٍ،
+p: «أَنَّ النَّبِيَّ ﷺ: أَجَازَ الْعُمْرَى وَالرُّقْبَى» إِلَّا أَنَّهُ مُحْتَمَلٌ، وَلَا تَثْبُتُ الْهِبَةُ بِالشَّكِّ فَتَكُونَ عَارِيَةً. وَقَالَ أَبُو يُوسُفَ: الرُّقْبَى جَائِزَةٌ لِحَدِيثِ جَابِرٍ، وَلِأَنَّ قَوْلَهُ: دَارِي لَكَ تَمْلِيكٌ، وَقَوْلُهُ رُقْبَى شَرْطٌ فَاسِدٌ لَا يُبْطِلُ الْهِبَةَ. وَلَهُمَا حَدِيثُ شُرَيْحٍ، وَلِأَنَّهُ تَعْلِيقُ الْمِلْكِ بِالْخَطَرِ فَلَا يَصِحُّ، وَإِذَا لَمْ يَصِحَّ يَكُونُ عَارِيَةً عِنْدَهُمَا؛
+p: لِأَنَّهُ يَقْتَضِي إِطْلَاقَ الِانْتِفَاعِ بِهِ، وَلَوْ قَالَ: جَمِيعُ مَالِي أَوْ كُلُّ شَيْءٍ أَمْلِكُهُ أَوْ جَمِيعُ مَا أَمْلِكُهُ لِفُلَانٍ فَهُوَ هِبَةٌ؛ لِأَنَّ مِلْكَهُ لَا يَصِيرُ لِغَيْرِهِ إِلَّا بِتَمْلِيكِهِ، وَلَوْ قَالَ: جَمِيعُ مَا يُعْرَفُ بِي أَوْ يُنْسَبُ إِلَيَّ لِفُلَانٍ فَهُوَ إِقْرَارٌ لِجَوَازِ أَنْ يَكُونَ لِلْمُقَرِّ لَهُ، وَهُوَ فِي يَدِ الْمُقِرِّ يُعْرَفُ بِهِ وَيُنْسَبُ إِلَيْهِ.
+t: Müellif dedi ki: {Rukbâ bâtıldır ‹س›.} “Evim sana rukbâ” demendir; mânâsı {“Ölürsem senin, ölürsen benimdir”} demektir. Sanki her biri öbürünün ölümünü gözler. Şüreyh, Hz. Peygamber’in umrâyı geçerli saydığını, rukbâyı reddettiğini nakleder. Bununla gözlemek mânâsındaki rukbâ kastedilir; “Evimin aslı senindir” mânâsındaysa câizdir. Câbir hadisi buna yorulur:
+t: ¶Hz. Peygamber umrâyı ve rukbâyı câiz saymıştır. Ancak bu iki ihtimallidir, hibe şüpheyle sabit olmaz, âriyet olur. Ebû Yûsuf der ki: Câbir hadisi sebebiyle rukbâ câizdir. “Evim sana” sözü mülk vermedir, “rukbâ” sözü ise hibeyi iptal etmeyen fâsit şarttır. İkisinin delili Şüreyh hadisidir. Ayrıca bu, mülkü tehlikeye bağlamaktır, sahih olmaz; sahih olmayınca ikisine göre âriyet olur;
+t: ¶çünkü ondan yararlanmaya izin vermeyi gerektirir. “Bütün malım”, “sahip olduğum her şey” veya “bütün mülküm falanındır” derse hibedir; mülkü ancak mülk vermekle başkasının olur. “Benim diye bilinen” veya “bana nispet edilen her şey falanındır” derse ikrardır; o mal, ikrar edilenin olup ikrar edenin elinde bulunabilir, ona nispet edilip onunla bilinebilir.
+k: **Harfler.** ‹س› rukbâ, Ebû Yûsuf’a göre câizdir: **Ebû Yûsuf** ayrılır.
+k: Rukbâ sözünün “Ben senden önce ölürsem” kısmı mülkü **olup olmayacağı belli olmayan** bir işe bağlar.[^1]
+kd: et-Tashîh, rukbâda **ikisinin** sözünün sahih sayıldığını nakleder; Şâfiî Ebû Yûsuf gibidir.[^2]
+dk: Şüreyh hadisini Hidâye’yi tahrîc edenler **bulamamıştır**; İbn Kutluboğa onu Muhammed’in el-Asl’ında bu lafızla bulmuştur.[^3]
+ky: هن 3/228 | tehlikeye bağlama
+ky: تص 287 | rukbâ
+ky: عر 2/463 | Şüreyh hadisi
+bs: Sadaka
+p: قَالَ: (وَالصَّدَقَةُ كَالْهِبَةِ) فِي جَمِيعِ أَحْكَامِهَا لِأَنَّهُ تَبَرُّعٌ (إِلَّا أَنَّهُ لَا رُجُوعَ فِيهَا) لِأَنَّ الْمَقْصُودَ مِنْهَا الثَّوَابُ وَقَدْ حَصَلَ، وَكَذَا الْهِبَةُ لِلْفَقِيرِ لِأَنَّ الْمَقْصُودَ الثَّوَابُ، وَكَذَا لَوْ تَصَدَّقَ عَلَى غَنِيٍّ لِأَنَّهُ قَدْ يَطْلُبُ مِنْهُ الثَّوَابَ بِأَنْ يُعِينَهُ عَلَى النَّفَقَةِ لِكَثْرَةِ عِيَالِهِ، وَيُؤَيِّدُ ذَلِكَ أَنَّهُ عَبَّرَ بِالصَّدَقَةِ عَنْهَا.
+t: Müellif dedi ki: Teberru olduğundan {sadaka} bütün hükümlerinde {hibe gibidir; ancak ondan dönülmez}; maksat sevaptır, o da olmuştur. Fakire hibe de böyledir, maksat sevaptır. Zengine sadaka ederse de böyledir; ailesi çok olduğundan nafakasına yardım ederek sevap istemiş olabilir. Onu sadaka diye anması da bunu destekler.
+k: Bu yüzden bölünebilen ortak payda sadaka da, **teslim almadan** da tamam olmaz.[^1]
+ky: هن 3/228 | sadakada teslim
+bs: Malını adama
+p: قَالَ: (وَمَنْ نَذَرَ أَنْ يَتَصَدَّقَ بِمَالِهِ فَهُوَ عَلَى جِنْسِ مَالِ الزَّكَاةِ ‹ز›)؛ لِأَنَّ إِيجَابَ الْعَبْدِ مُعْتَبَرٌ بِإِيجَابِ اللَّهِ - تَعَالَى -، وَإِيجَابُ اللَّهِ - تَعَالَى - الصَّدَقَةَ الْمُضَافَةَ إِلَى الْمَالِ يَتَنَاوَلُ أَمْوَالَ الزَّكَاةِ، قَالَ اللَّهُ - تَعَالَى -: ﴿خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ﴾ الْآيَةَ، فَكَذَا إِيجَابُ الْعَبْدِ، فَيَتَصَدَّقُ بِالذَّهَبِ وَالْفِضَّةِ وَعُرُوضِ التِّجَارَةِ وَالسَّوَائِمِ وَالْغَلَّةِ وَالثَّمَرَةِ الْعُشْرِيَّةِ وَالْأَرْضِ الْعُشْرِيَّةِ،
+p: خِلَافًا لِمُحَمَّدٍ لِأَنَّ الْغَالِبَ فِي الْعُشْرِ مَعْنَى الْعِبَادَةِ حَتَّى لَا تَجِبَ عَلَى الْكَافِرِ فَكَانَتْ فِي مَعْنَى الزَّكَاةِ، وَلَا يَتَصَدَّقُ بِغَيْرِ ذَلِكَ مِنَ الْأَمْوَالِ؛ لِأَنَّهَا لَيْسَتْ أَمْوَالَ الزَّكَاةِ. وَقَالَ زُفَرُ: يَتَنَاوَلُ جَمِيعَ مَالِهِ وَهُوَ الْقِيَاسُ عَمَلًا بِعُمُومِ اللَّفْظِ، وَجَوَابُهُ مَا مَرَّ، وَلَوْ نَذَرَ أَنْ يَتَصَدَّقَ بِمِلْكِهِ فَهُوَ عَلَى الْجَمِيعِ، وَذَكَرَ الْحَاكِمُ الشَّهِيدُ أَنَّهُ وَالْأَوَّلُ سَوَاءٌ فِي الِاسْتِحْسَانِ؛
+p: لِأَنَّ ذِكْرَ الْمَالِ وَالْمِلْكِ سَوَاءٌ، وَكَذَلِكَ ذَكَرَ النَّسَفِيُّ عَنْهُمَا. قَالَ: وَأَبُو يُوسُفَ فَرَّقَ بَيْنَهُمَا وَقَالَ: لَفْظَةُ الْمِلْكِ أَعَمُّ عُرْفًا، وَالْأَوَّلُ أَصَحُّ؛ لِأَنَّ الشَّرْعَ إِنَّمَا أَضَافَ الصَّدَقَةَ إِلَى الْمَالِ لَا إِلَى الْمِلْكِ وَذَلِكَ مُوجِبُ تَخْصِيصِ الْمَالِ فَبَقِيَ الْمِلْكُ عَلَى عُمُومِهِ، وَإِنْ لَمْ يَكُنْ سِوَى مَالِ الزَّكَاةِ لَزِمَهُ التَّصَدُّقُ بِالْكُلِّ بِالْإِجْمَاعِ.
+p: (وَيُمْسِكُ مَا يُنْفِقُهُ حَتَّى يَكْتَسِبَ ثُمَّ يَتَصَدَّقُ بِمِثْلِ مَا أَمْسَكَ)؛ لِأَنَّهُ لَوْ تَصَدَّقَ بِالْجَمِيعِ احْتَاجَ أَنْ يَسْأَلَ أَوْ يَمُوتَ جُوعًا وَأَنَّهُ ضَرَرٌ فَاحِشٌ، فَيُمْسِكُ قَدْرَ حَاجَتِهِ دَفْعًا لِلضَّرَرِ عَنْهُ، وَلَمْ نُقَدِّرْهُ بِشَيْءٍ لِأَنَّ النَّاسَ يَخْتَلِفُونَ فِي ذَلِكَ بِاخْتِلَافِ أَحْوَالِهِمْ فِي النَّفَقَاتِ فَالْحَاصِلُ أَنَّهُ يُمْسِكُ مِقْدَارَ كِفَايَتِهِ فِي نَفَقَتِهِ إِلَى أَنْ يَقْدِرَ عَلَى أَدَاءِ مِثْلِهِ،
+p: وَلَوْ قَالَ: دَارِي فِي الْمَسَاكِينِ صَدَقَةٌ فَعَلَيْهِ أَنْ يَتَصَدَّقَ بِهَا، وَإِنْ تَصَدَّقَ بِقِيمَتِهَا أَجْزَأَهُ، وَلَوْ قَالَ لِآخَرَ: كُلُّ مَا يَصِلُ إِلَيَّ مِنْ مَالِكَ فَعَلَيَّ أَنْ أَتَصَدَّقَ بِهِ فَوَهَبَهُ شَيْئًا فَعَلَيْهِ أَنْ يَتَصَدَّقَ بِهِ، وَلَوْ أَذِنَ لَهُ أَنْ يَأْكُلَ مِنْ طَعَامِهِ لَا يَتَصَدَّقُ بِهِ؛ لِأَنَّ الْإِبَاحَةَ لَا يَمْلِكُهُ إِلَّا بِالْأَكْلِ، وَبَعْدَ الْأَكْلِ لَا يُمْكِنُ التَّصَدُّقُ بِهِ.
+t: Müellif dedi ki: {Malını sadaka etmeyi adayanın adağı zekât malı cinsi üzerinedir ‹ز›}; kulun vâcip kılması Allah Teâlâ’nın vâcip kılmasıyla ölçülür. Onun mala bağlı sadakayı vâcip kılması zekât mallarını kapsar; “Onların mallarından, kendilerini temizleyecek bir sadaka al” buyurur. Kulunki de böyledir. Altın, gümüş, ticaret malları, otlayan hayvanlar, gelir, öşürlü meyve ve öşür arazisini sadaka eder;
+t: ¶Muhammed ayrılır; öşürde ağır basan ibadet mânâsıdır, hatta kâfire vâcip olmaz, zekât mânâsında olur. Bundan başka malları sadaka etmez, zekât malı değildir. Züfer der ki: Bütün malını kapsar; kıyas budur, sözün genelliğiyle amel edilir. Cevabı geçti. “Mülkümü sadaka edeyim” diye adarsa hepsi üzerinedir. Hâkim eş-Şehîd, istihsana göre bununla birincisinin eşit olduğunu söyler;
+t: ¶çünkü mal ile mülkü anmak eşittir. Nesefî ikisinden böyle nakleder. Der ki: Ebû Yûsuf ikisini ayırmış, “Mülk sözü örfte daha geneldir” demiştir. Birincisi daha sahihtir; şeriat sadakayı mülke değil mala bağlamıştır, bu malın özel sayılmasını gerektirir, mülk genel kalır. Zekât malından başkası yoksa icmâ ile hepsini sadaka etmesi gerekir.
+t: ¶{Kazanıncaya kadar harcayacağını tutar, sonra tuttuğu kadarını sadaka eder}; hepsini verse dilenmek veya açlıktan ölmek zorunda kalırdı, bu büyük bir zarardır. Zararı gidermek için ihtiyacı kadarını tutar. Bir miktar belirlemedik; insanlar nafaka hâllerinde farklıdır. Sonuç şudur: Aynısını ödemeye gücü yetinceye kadar yetecek nafakasını tutar.
+t: ¶“Evim yoksullara sadakadır” derse onu sadaka etmesi gerekir; kıymetini sadaka ederse yeter. Birine “Malından bana ulaşan her şeyi sadaka etmem borç olsun” der, o da ona bir şey hibe ederse sadaka etmesi gerekir. Yemeğinden yemesine izin verirse sadaka etmez; mübah kılınana ancak yemekle mâlik olur, yedikten sonra da sadaka edilemez.
+k: **Harfler.** ‹ز› malını sadaka etme adağı, Züfer’e göre bütün malını kapsar: **Züfer** ayrılır.
+k: Kudûrî metni de mülk adağında **hepsini** vermeyi, ailesine yetecek kadarını tutmayı esas alır.[^1]
+mh: 370’teki “Birincisi daha sahihtir” sözüyle mal ve mülkün **ayrı** sayıldığı görüş kastedilir: “Malım” diyen zekât malını, “mülküm” diyen her şeyini verir; ardındaki sebep de bunu gösterir.
+or: 9:103 | خذ من أموالهم صدقة تطهرهم وتزكيهم بها | Âyetteki “mallar” zekât mallarıdır; adaktaki mal sözü de böyle anlaşılır.
+tb: Adak sözüne göre
+| Söz | Ne verir |
+| “Malım sadaka” | Zekât malları |
+| “Mülküm sadaka” | Hepsi |
+| “Evim sadaka” | Evi veya kıymeti |
+| “Bana ulaşan malın sadaka” | Hibe edileni; yedirileni değil |
+ky: تص 287 | mülk adağı
+oz: Umrâda ev, verilenin ve mirasçılarının olur; dönme şartı bâtıldır.
+oz: Rukbâ Ebû Hanîfe ve Muhammed’e göre âriyettir, Ebû Yûsuf’a göre hibedir.
+oz: Sadakadan dönülmez, fakire hibeden de dönülmez.
+oz: “Malım sadaka” diyen zekât mallarını verir, kazanıncaya kadar yeteceğini tutar.
+al: “Bu ev ömrün boyunca senin, sonra bana döner” dedim, o öldü. | Ev mirasçılarınındır, şartın bâtıldır.
+al: Fakir komşuma hediye verdim, geri isteyebilir miyim? | Dönemezsin, maksat sevaptır.
+al: “Malımı sadaka edeyim” diye adadım, evim ve eşyam var. | Ev ve ev eşyası girmez; para, altın ve ticaret malı girer.
+al: “Bana ne verirsen sadaka edeceğim” dedim, yemeğe çağırdı. | Yediğini sadaka etmen gerekmez.
+s: Umrâda şart niçin bâtıldır? | Hibe fâsit şartla bozulmaz | Söz belirsizdir | Ev taşınmazdır | Şahit yoktur || Mülk kalır, dönme düşer.
+s: Rukbâ niçin hibe olmaz (ikisine göre)? | Mülk tehlikeye bağlanmıştır | Söz uzundur | Ev küçüktür | Kabul yoktur || Kimin önce öleceği bilinmez.
+s: “Malım” sözü niçin zekât malıdır? | Âyetteki sadaka emri ona yorulur | Azdır | Herkes ister | Ev maldır || Kulun vâcip kılması buna ölçülür.
+s: Sadakadan niçin dönülmez? | Maksat sevaptır, olmuştur | Fakir zengindir | Mal azdır | Kadı ister || Beklenen karşılık alınmıştır.
 
-# 3-014
-## كِتَابُ الْوَدِيعَةِ | Emanetin mânâsı ve korunması
-g: Bir eşyayı “Bu sende dursun” diye bırakan kişi neyi istemiş olur? Emanet alan onu evindekilere verebilir mi, komşuya bırakabilir mi?
-bs: Mânâsı ve delili
-p: (كِتَابُ الْوَدِيعَةِ) وَهِيَ مُشْتَقَّةٌ مِنَ الْوَدْعِ وَهُوَ التَّرْكُ، يُقَالُ: دَعْ هَذَا: أَيِ اتْرُكْهُ؛ وَمِنْهُ الْمُوَادَعَةُ فِي الْحَرْبِ؛ أَيْ أَنْ يَتْرُكَ كُلُّ وَاحِدٍ مِنَ الْفَرِيقَيْنِ الْحَرْبَ، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيَنْتَهِيَنَّ قَوْمٌ عَنْ وَدْعِهِمُ الْجَمَاعَاتِ أَوْ لَيُخْتَمَنَّ عَلَى قُلُوبِهِمْ ثُمَّ لَيُكْتَبُنَّ مِنَ الْغَافِلِينَ» أَيْ تَرْكِهِمُ الْجَمَاعَاتِ.
-p: وَمِنْهُ الْوَدَاعُ؛ لِأَنَّ كُلَّ وَاحِدٍ مِنْهُمَا يَتْرُكُ صَاحِبَهُ وَيُفَارِقُهُ، أَوْ هِيَ مِنَ الْحِفْظِ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي حَدِيثِ وَدَاعِ الْمُسَافِرِ: «أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ»؛ أَيْ أَسَتَحْفِظُ اللَّهَ: أَيْ أَطْلُبُ مِنْهُ حِفْظَهُمَا، فَكَأَنَّ الْوَدِيعَةَ تُتْرَكُ عِنْدَ الْمُودَعِ لِلْحِفْظِ، وَلِهَذَا لَا يُودَعُ عَادَةً إِلَّا عِنْدَ مَنْ يُعْرَفُ بِالْأَمَانَةِ وَالدِّيَانَةِ.
-p: وَهُوَ عَقْدٌ مَشْرُوعٌ أَمَانَةً لَا غَرَامَةً، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيْسَ عَلَى الْمُسْتَوْدَعِ غَيْرِ الْمُغِلِّ ضَمَانٌ، وَلَا عَلَى الْمُسْتَعِيرِ غَيْرِ الْمُغِلِّ ضَمَانٌ» وَيَجِبُ حِفْظُهَا عَلَى الْمُودَعِ إِذَا قَبِلَهَا؛
-t: {Vedîa kitabı.} Bırakmak demek olan “ved‘”den türemiştir. “Bunu bırak” denir. Savaşta bırakışma da bundandır, iki taraftan her biri savaşı bırakır. Hz. Peygamber, “Bazı kimseler cemaatleri bırakmaktan ya vazgeçecekler ya da kalpleri mühürlenecek, sonra gâfillerden yazılacaklardır” buyurmuştur, yani cemaatleri terk etmekten.
-t: ¶Vedalaşmak da bundandır; her biri arkadaşını bırakır, ondan ayrılır. Yahut korumaktandır. Hz. Peygamber yolcuyla vedalaşma hadisinde, “Dinini ve emanetini Allah’a emanet ediyorum” buyurmuştur; yani Allah’ın korumasına bırakıyorum, O’ndan bunları korumasını istiyorum. Emanet mal korunması için emanetçide bırakılmış olur. Bu yüzden âdeten ancak güvenilirliği ve dindarlığı bilinen kişiye emanet bırakılır.
-t: ¶Meşrû bir akittir, emanettir, ödeme değildir. Hz. Peygamber, “Hainlik etmeyen emanetçiye tazmin yoktur, hainlik etmeyen âriyet alana da tazmin yoktur” buyurmuştur. Emanetçi kabul edince onu koruması vâcip olur;
-k: Aynı mânâda, “Kendisine emanet bırakılana tazmin yoktur” hadisini İbn Mâce rivayet eder; Ebû Bekir de kaybolan bir emanette tazmin olmadığına **hükmetmiştir**.[^1][^2]
-dk: “Emanetçiye tazmin yoktur” hadisini Dârekutnî nakleder; senedindeki iki râvi **zayıftır**. Dârekutnî, bunun Hz. Peygamber’e varmayan, Kadı **Şüreyh’in** sözü olarak bilindiğini söyler.[^1]
-hd: ibnmajah | لَيَنْتَهِيَنَّ أَقْوَامٌ عَنْ وَدْعِهِمُ الْجَمَاعَاتِ | “Ved‘”in bırakmak mânâsına geldiğini gösterir.
-hd: abudawud | أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ | Yolcuyla vedalaşırken söylenen sözdür.
-ky: عر 2/425 | Şüreyh’in sözü
-ky: عر 2/426 | Ebû Bekir’in hükmü
-bs: Açık sözle ve hâlle kurulması
-p: لِأَنَّهُ الْتَزَمَ الْحِفْظَ بِالْعَقْدِ، وَالْوَدِيعَةُ تَارَةً تَكُونُ بِصَرِيحِ الْإِيجَابِ وَالْقَبُولِ وَتَارَةً بِالدَّلَالَةِ، فَالصَّرِيحُ قَوْلُهُ أَوْدَعْتُكَ وَقَوْلُ الْآخَرِ قَبِلْتُ، وَلَا يَتِمُّ فِي حَقِّ الْحِفْظِ إِلَّا بِذَلِكَ، وَيَتِمُّ بِالْإِيجَابِ وَحْدَهُ فِي حَقِّ الْأَمَانَةِ، حَتَّى لَوْ قَالَ لِلْغَاصِبِ أَوْدَعْتُكَ الْمَغْصُوبَ بَرِئَ عَنِ الضَّمَانِ وَإِنْ لَمْ يَقْبَلْ؛
-p: لَأَنَّ صَيْرُورَةَ الْمَالِ أَمَانَةُ حُكْمٍ يَلْزَمُ صَاحِبَ الْمَالِ لَا غَيْرُ فَيَثْبُتُ بِهِ وَحْدَهُ؛ فَأَمَّا وُجُوبُ الْحِفْظِ فَيَلْزَمُ الْمُودَعَ فَلَا بُدَّ مِنْ قَبُولِهِ، وَالدَّلَالَةُ إِذَا وَضَعَ عِنْدَهُ مَتَاعًا وَلَمْ يَقُلْ شَيْئًا، أَوْ قَالَ: هَذَا وَدِيعَةٌ عِنْدَكَ وَسَكَتَ الْآخَرُ صَارَ مُودَعًا حَتَّى لَوْ غَابَ الْمَالِكُ ثُمَّ غَابَ الْآخَرُ فَضَاعَ ضَمِنَ؛ لِأَنَّهُ إِيدَاعٌ وَقَبُولٌ عُرْفًا.
-t: çünkü akitle korumayı üstlenmiştir. Emanet bırakma bazen açık icap ve kabulle, bazen delâletle olur. Açık olan “Sana emanet bıraktım” demesi, öbürünün de “Kabul ettim” demesidir. Koruma bakımından ancak bununla tamam olur. Emanet olma bakımından ise yalnız icapla tamam olur. Gasbeden kişiye “Gasbedileni sana emanet bıraktım” dese, o kabul etmese de tazminden kurtulur;
-t: ¶çünkü malın emanet olması yalnız mal sahibini bağlayan bir hükümdür, yalnız onunla sabit olur. Korumanın vâcip olması ise emanetçiyi bağlar, kabulü gerekir. Delâlet, yanına bir eşya koyup bir şey söylememesi veya “Bu sende emanettir” deyip öbürünün susmasıdır; emanetçi olur. Mâlik gider, sonra öbürü de gider ve kaybolursa tazmin eder; bu örfte emanet bırakma ve kabuldür.
-k: Açık söz söylenmeden de eşyanın bırakıldığı yer mânâ taşır: Hancıya “Hayvanı **nereye bağlayayım?**” diye sorup “Oraya” cevabını almak emanet bırakmaktır.[^1]
-ky: رد 5/663 | sözsüz kabul
-bs: Tazmin etmemesi ve ev halkı
-p: قَالَ: (وَهِيَ أَمَانَةٌ إِذَا هَلَكَتْ مِنْ غَيْرِ تَعَدٍّ لَمْ يَضْمَنْ)؛ لِأَنَّهُ لَوْ وَجَبَ الضَّمَانُ لَامْتَنَعَ النَّاسُ مِنْ قَبُولِهَا وَفِيهِ مِنَ الْفَسَادِ مَا لَا يَخْفَى، وَلِمَا رَوَيْنَا مِنَ الْحَدِيثِ. قَالَ: (وَلَهُ أَنْ يَحْفَظَهَا بِنَفْسِهِ وَمَنْ فِي عِيَالِهِ وَإِنْ نَهَاهُ)؛ لِأَنَّهُ الْتَزَمَ أَنْ يَحْفَظَهَا بِمَا يَحْفَظُ بِهِ مَالَهُ، وَذَلِكَ بِالْحِرْزِ وَالْيَدِ.
-p: أَمَّا الْحِرْزُ فَدَارُهُ وَمَنْزِلُهُ وَحَانُوتُهُ، سَوَاءٌ كَانَ مِلْكًا لَهُ أَوْ إِجَارَةً أَوْ إِعَارَةً. وَأَمَّا الْيَدُ فَيَدُهُ وَزَوْجَتُهُ وَزَوْجُهَا وَأَمَتُهُ وَعَبْدُهُ وَأَجِيرُهُ الْخَاصُّ وَوَلَدُهُ الْكَبِيرُ إِنْ كَانَ فِي عِيَالِهِ عَلَى مَا مَرَّ فِي الرَّهْنِ؛ وَلِأَنَّ الْمُودِعَ رَضِيَ بِذَلِكَ لِأَنَّهُ يَعْلَمُ أَنَّ الْمُودَعَ لَا بُدَّ لَهُ مِنَ الْخُرُوجِ لِمَعَاشِهِ وَأَدَاءِ فَرَائِضِهِ،
-p: وَلَا يُمْكِنُهُ اسْتِصْحَابُ الْوَدِيعَةِ مَعَهُ فَيَتْرُكُهَا فِي مَنْزِلِهِ عِنْدَ مَنْ فِي عِيَالِهِ فَلَمْ يَكُنْ لَهُ بُدٌّ مِنْ ذَلِكَ، وَلِهَذَا لَا يَصِحُّ نَهْيُهُ لَوْ قَالَ لَا تَدْفَعْهَا إِلَى شَخْصٍ عَيَّنَهُ مِنْ عِيَالِهِ مِمَّنْ لَا بُدَّ لَهُ مِنْهُ، فَإِنْ لَمْ يَكُنْ لَهُ عِيَالٌ سِوَاهُ لَمْ يَضْمَنْ، وَإِنْ كَانَ لَهُ سِوَاهُ يَضْمَنُ؛ لِأَنَّ مِنَ الْعِيَالِ مَنْ لَا يُؤْتَمَنُ عَلَى الْمَالِ.
-t: Müellif dedi ki: {Emanettir, haddi aşmadan yok olursa tazmin etmez}; tazmin vâcip olsa insanlar onu kabul etmekten kaçınırdı, bunda açık bir bozukluk vardır; naklettiğimiz hadis de vardır. Müellif dedi ki: {Onu kendisi ve bakımı altındakilerle koruyabilir, yasaklasa da}; onu kendi malını koruduğu şeyle korumayı üstlenmiştir, bu da korunaklı yer ve eldir.
-t: ¶Korunaklı yer evi, konağı ve dükkânıdır; mülkü, kiralığı veya âriyeti olması birdir. El ise kendi eli, karısı, kocası, cariyesi, kölesi, özel ücretlisi ve rehinde geçtiği üzere bakımı altındaysa büyük çocuğudur. Emanet bırakan buna razı olmuştur; emanetçinin geçimi ve farzlarını yerine getirmek için dışarı çıkması gerektiğini bilir,
-t: ¶emanet malı yanında taşıyamaz, evinde bakımı altındakilerin yanında bırakır, bundan kaçamaz. Bu yüzden ona verilmesi zorunlu olan, bakımı altındaki belirli bir kişiye “Verme” diye yasaklaması sahih değildir. Bakımı altında ondan başkası yoksa tazmin etmez, varsa tazmin eder; bakımı altındakilerden mal emanet edilemeyecek olan vardır.
-k: “Bakımı altında” sözüyle kastedilen, nafakasını verdiği değil **birlikte oturduğu** kişidir.[^1]
-k: Emanetçi gibi kişilere “Kaybolursa **ödersin**” şartı koşmak bâtıldır; fetva buna göredir.[^1]
-ky: رد 5/664 | bakımı altındakiler ve şart
-bs: Başkasına bırakma ve zaruret
-p: قَالَ: (وَلَيْسَ لَهُ أَنْ يَحْفَظَهَا بِغَيْرِهِمْ)؛ لِأَنَّهُ مَا رَضِيَ بِحِفْظِ غَيْرِهِمْ، فَإِنَّ النَّاسَ يَتَفَاوَتُونَ فِي الْأَمَانَاتِ وَصَارَ كَالْوَكِيلِ وَالْمُضَارِبِ لَيْسَ لَهُ أَنْ يُوَكِّلَ وَلَا يُضَارِبَ لِمَا تَقَدَّمَ أَنَّ الشَّيْءَ لَا يَتَضَمَّنُ مِثْلَهُ.
-p: قَالَ: (إِلَّا أَنْ يَخَافَ الْحَرِيقَ فَيُسَلِّمَهَا إِلَى جَارِهِ، أَوِ الْغَرَقَ فَيُلْقِيَهَا إِلَى سَفِينَةٍ أُخْرَى)؛ لِأَنَّ الْحِفْظَ تَعَيَّنَ بِذَلِكَ، لَكِنْ لَا يُصَدَّقُ عَلَيْهِ إِلَّا بِبَيِّنَةٍ؛ لِأَنَّهُ يَدَّعِي سَبَبًا لِإِسْقَاطِ الضَّمَانِ فَيَحْتَاجُ إِلَى بَيِّنَةٍ.
-t: Müellif dedi ki: {Onu bunlardan başkasıyla koruyamaz}; başkasının korumasına razı olmamıştır, insanlar güvenilirlikte farklıdır. Vekil ve mudârib gibi olur, vekil tutamaz, mudârabe veremez; geçtiği gibi bir şey benzerini içermez.
-t: ¶Müellif dedi ki: {Ancak yangından korkup komşusuna teslim ederse veya batmaktan korkup başka gemiye atarsa böyle değildir}; koruma bununla belirli olmuştur. Fakat buna ancak delille inanılır; tazmini düşüren bir sebep iddia etmektedir, delile muhtaçtır.
-k: Malı başkasının korunaklı yerine koymak emanet bırakmaktır; o yeri **kiralarsa** kendi yeriyle korumuş olur.[^1]
-kd: Fetva metni ayırır: Yangının **evinde çıktığı biliniyorsa** sözüyle kabul edilir, bilinmiyorsa delil istenir.[^2]
-ky: هن 3/213 | kiralanan yer
-ky: رد 5/665 | yangın iddiası
-oz: Emanet mal, kasıt veya kusur olmadan yok olursa ödenmez.
-oz: Emanet, açık sözle de yanına bırakıp susmakla da kurulur.
-oz: Emanetçi malı kendisi ve birlikte oturduğu ev halkıyla korur.
-oz: Başkasına ancak yangın ve batma gibi zorunlu hâlde verebilir.
-al: Komşum tatile giderken altınını bana bıraktı, evime hırsız girdi. | Kendi malın gibi korumuşsan ödemezsin.
-al: Emanet telefonu eşime verdim, düşürüp kırdı. | Birlikte oturduğun eşine vermen câizdir; tazmin ancak kusurla olur.
-al: Emaneti arkadaşıma bıraktım, onda kayboldu. | Ev halkından değilse tazmin edersin.
-al: “Kaybolursa bana ödersin” deyip çantasını bıraktı. | Bu şart bâtıldır, kusursuzsan ödemezsin.
-s: Emanetçi niçin tazmin etmez? | İnsanlar emanet kabul etmekten kaçınırdı | Mal ucuzdur | Ücret alır | Kadı izin verir || Emanette ihtiyaç ve kolaylık gözetilir.
-s: Gasbeden “Emanet bıraktım” sözüyle ne zaman tazminden kurtulur? | Kabul etmese de | Kabul edince | Teslim edince | Yemin edince || Emanet olması yalnız mal sahibini bağlar.
-s: Eşine vermeyi yasaklamak ne zaman geçerlidir? | Evinde verebileceği başkası varsa | Her zaman | Hiçbir zaman | Yazılıysa || Başkası yoksa zorunludur.
-s: Yangında komşuya verme niçin câizdir? | Koruma ancak böyle olur | Komşu zengindir | Mal azdır | Komşu şahittir || Zorunluluk koruma yolunu belirler.
+# 3-034
+## كِتَابُ الْعَارِيَةِ | Âriyet: mânâsı, sözleri ve kullanma sınırı
+g: Komşudan ödünç alınan matkap bozulursa öder misin? Onu bir başkasına verebilir veya kiralayabilir misin?
+bs: Mânâsı ve teşviki
+p: (كِتَابُ الْعَارِيَةِ) وَهِيَ مُشْتَقَّةٌ مِنَ التَّعَاوُرِ: وَهُوَ التَّدَاوُلُ وَالتَّنَاوُبُ، يُقَالُ: تَعَاوَرْنَا الْكَلَامَ بَيْنَنَا: أَيْ تَدَاوَلْنَاهُ. وَسَمَّى الْعَقْدَ بِهِ؛ لِأَنَّهُمْ يَتَدَاوَلُونَ الْعَيْنَ وَيَتَدَافَعُونَهَا مِنْ يَدٍ إِلَى يَدٍ. أَوْ مِنَ الْعَرِيَّةِ وَهِيَ الْعَطِيَّةُ، إِلَّا أَنَّ الْعَرِيَّةَ اخْتَصَّتْ بِالْأَعْيَانِ، وَالْعَارِيَةَ بِالْمَنَافِعِ. وَسُمِّيَتْ بِهِ؛ لِتَعَرِّيهِ عَنِ الْعِوَضِ.
+p: وَهِيَ عَقْدٌ مُسْتَحَبٌّ شَرْعًا، مَنْدُوبٌ إِلَيْهِ؛ لِمَا فِيهِ مِنْ قَضَاءِ حَاجَةِ الْمُسْلِمِ، وَقَدْ نَدَبَ الشَّرْعُ إِلَيْهِ، قَالَ تَعَالَى: ﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى﴾. وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا يَزَالُ اللَّهُ فِي عَوْنِ الْمُسْلِمِ مَا دَامَ فِي عَوْنِ أَخِيهِ». وَذَمَّ تَعَالَى عَلَى مَنْعِهِ، فَقَالَ: ﴿وَيَمْنَعُونَ الْمَاعُونَ﴾، أَيِ الْعَوَارِي مِنَ الْقِدْرِ وَالْفَأْسِ وَنَحْوِهِ، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْعَارِيَةُ مَرْدُودَةٌ».
+p: وَاسْتَعَارَ ﷺ دُرُوعًا مِنْ صَفْوَانَ، وَلِأَنَّ التَّمْلِيكَ نَوْعَانِ: بِعِوَضٍ، وَغَيْرِ عِوَضٍ. وَالْأَعْيَانُ قَابِلَةٌ لِلنَّوْعَيْنِ بِالْبَيْعِ وَالْهِبَةِ، فَكَذَا الْمَنَافِعُ بِالْإِجَارَةِ وَالْإِعَارَةِ. قَالَ: (وَهِيَ هِبَةُ الْمَنَافِعِ)، وَقَالَ الْكَرْخِيُّ: إِبَاحَةُ الْمَنَافِعِ حَتَّى لَا يَمْلِكَ الْمُسْتَعِيرُ إِجَارَةَ مَا اسْتَعَارَ، وَلَوْ مَلَكَ الْمَنَافِعَ لَمَلَكَ إِجَارَتَهَا، وَالْأَوَّلُ الصَّحِيحُ؛ لِأَنَّ الْمُسْتَعِيرَ لَهُ أَنْ يُعِيرَ.
+t: {Âriyet kitabı.} Teâvürden türemiştir; elden ele, sırayla dolaştırmaktır. “Teâverna’l-kelâm” denir, sözü aramızda dolaştırdık demektir. Akde bu ad verildi; malı elden ele verip alırlar. Yahut ariyyeden türemiştir, o da bağıştır; ancak ariyye mallara, âriyet yararlara özgü olmuştur. Karşılıktan soyunmuş olduğu için de böyle adlandırılmıştır.
+t: ¶Âriyet, şeriatça müstehap ve mendup bir akittir; Müslümanın ihtiyacını gidermek vardır. Şeriat ona çağırmıştır; Allah Teâlâ, “İyilik ve takvâda yardımlaşın” buyurur. Hz. Peygamber de, “Müslüman kardeşine yardımda oldukça Allah da Müslümana yardımdadır” buyurmuştur. Allah Teâlâ onu engellemeyi yermiş, “Mâûnu engellerler” buyurmuştur; yani tencere, balta gibi âriyet verilenleri. Hz. Peygamber, “Âriyet geri verilir” buyurmuştur.
+t: ¶Hz. Peygamber Safvân’dan zırhlar âriyet almıştır. Ayrıca mülk verme iki çeşittir: Karşılıklı ve karşılıksız. Mallar satış ve hibeyle iki çeşidi de kabul eder; yararlar da icâre ve âriyetle böyledir. Müellif dedi ki: {O, yararların hibesidir.} Kerhî, “Yararları mübah kılmaktır” der; bu yüzden âriyet alan onu kiraya veremez, yarara mâlik olsaydı kiraya verebilirdi. Sahih olan birincisidir; âriyet alan onu âriyet verebilir.
+k: Kerhî ayrıca âriyetin **süresiz** de sahih olmasına dayanır; mülk verme olsa bilinmezlik onu bozardı. Bağlayıcı olmadığından bu bilinmezlik çekişmeye götürmez, cevabı budur.[^1]
+kd: et-Tashîh, **yararı mülk vermek** görüşünü sahih sayar, Kerhî’nin “mübah kılma” sözünü nakleder.[^2]
+dk: “Âriyet geri verilir” sözü bu lafızla İbn Ebî Ömer’in müsnedindedir, senedinde adı **verilmeyen** bir Ensarlı vardır; yaygın lafız “eda edilir”dir.[^3]
+or: 5:2 | وتعاونوا على البر والتقوى | Âriyet yardımlaşmaya girer; müstehaplığının delilidir.
+or: 107:7 | ويمنعون الماعون | Ev eşyasını ödünç vermemenin yerilmesidir.
+ky: هن 3/218 | Kerhî’nin delili ve cevabı
+ky: تص 303 | mülk verme
+ky: عر 2/464 | lafız
+bs: Kiralamaktan farkı ve konusu
+p: وَلَوْ كَانَتْ إِبَاحَةً لَمَا مَلَكَ ذَلِكَ، كَمَنْ أُبِيحَ لَهُ الطَّعَامُ لَيْسَ لَهُ أَنْ يُبِيحَهُ لِغَيْرِهِ، وَلِأَنَّ الْعَارِيَةَ مُشْتَقَّةٌ مِنَ الْعَرِيَّةِ وَهِيَ الْعَطِيَّةُ. وَإِنَّمَا لَمْ تَجُزِ الْإِجَارَةُ؛ لِأَنَّهَا تَمْلِيكٌ مُؤَقَّتٌ يَنْقَطِعُ حَقُّهُ عَنْهَا إِلَى انْتِهَاءِ الْمُدَّةِ، وَالْعَارِيَةُ تَمْلِيكٌ عَلَى وَجْهٍ لَا يَنْقَطِعُ عَنْهَا مَتَى شَاءَ.
+p: فَلَوْ جَازَتِ الْإِجَارَةُ يَلْزَمُ الْمُعِيرُ مِنَ الضَّرَرِ مَا لَمْ يَلْتَزِمْهُ، وَلَا رَضِيَ بِهِ - فَلَا يَجُوزُ. أَوْ نَقُولُ: الْإِجَارَةُ أَقْوَى وَأَلْزَمُ مِنَ الْإِعَارَةِ، وَالشَّيْءُ لَا يَسْتَتْبِعُ مَا هُوَ أَقْوَى مِنْهُ. قَالَ: (وَلَا تَكُونُ إِلَّا فِيمَا يُنْتَفَعُ بِهِ مَعَ بَقَاءِ عَيْنِهِ). اعْلَمْ أَنَّ الْإِعَارَةَ نَوْعَانِ: حَقِيقَةٌ، وَمَجَازٌ. فَالْحَقِيقَةُ: إِعَارَةُ الْأَعْيَانِ الَّتِي يُمْكِنُ الِانْتِفَاعُ بِهَا مَعَ بَقَاءِ عَيْنِهَا كَالثَّوْبِ وَالْعَبْدِ وَالدَّارِ وَالدَّابَّةِ.
+p: وَالْمَجَازُ: إِعَارَةُ مَا لَا يُمْكِنُ الِانْتِفَاعُ بِهِ إِلَّا بِاسْتِهْلَاكِهِ كَالدَّرَاهِمِ وَالدَّنَانِيرِ وَالْمَكِيلِ وَالْمَوْزُونِ وَالْعَدَدِيِّ الْمُتَقَارِبِ، فَيَكُونُ إِعَارَةً صُورَةً قَرْضًا مَعْنًى؛ لِأَنَّهُ رَضِيَ بِاسْتِهْلَاكِهِ بِبَدَلٍ، فَكَانَ تَمْلِيكًا بِبَدَلٍ وَهُوَ الْقَرْضُ. وَلَوِ اسْتَعَارَ دَرَاهِمَ؛ لِيُعَايِرَ بِهَا مِيزَانَهُ، أَوْ يُزَيِّنَ بِهَا حَانُوتَهُ - لَيْسَ لَهُ أَنْ يَتَعَدَّى مَا سَمَّى مِنَ الْمَنْفَعَةِ. وَلَا يَكُونُ قَرْضًا كَاسْتِعَارَةِ الْحُلِيِّ.
+t: Mübah kılma olsaydı buna mâlik olmazdı; kendisine yemek mübah kılınan onu başkasına mübah kılamaz. Ayrıca âriyet, bağış demek olan ariyyeden türemiştir. Kiraya vermek ise şundan câiz olmamıştır: İcâre süreli mülk vermedir, süre bitinceye kadar verenin hakkı ondan kesilir; âriyet, istediği vakit hakkı kesilmeyecek şekilde mülk vermektir.
+t: ¶İcâre câiz olsaydı, âriyet verene üstlenmediği ve razı olmadığı bir zarar gelirdi, câiz olmaz. Yahut deriz ki: İcâre âriyetten kuvvetli ve daha bağlayıcıdır, bir şey kendisinden kuvvetlisini ardına çekmez. Müellif dedi ki: {Ancak aslı kalarak yararlanılan şeyde olur.} Bil ki âriyet iki çeşittir: Gerçek ve mecaz. Gerçeği; kumaş, köle, ev ve hayvan gibi aslı kalarak yararlanılabilen malları âriyet vermektir.
+t: ¶Mecazı ise ancak tüketilerek yararlanılan şeyi vermektir; dirhem, dinar, ölçülen, tartılan ve birbirine yakın sayılan şeyler gibi. Görünüşte âriyet, mânâda ödünçtür; bedelle tüketilmesine razı olmuş, bedelli mülk verme, yani ödünç olmuştur. Terazisini ayarlamak veya dükkânını süslemek için dirhem âriyet alırsa, söylediği yararı aşamaz; süs eşyasını âriyet almak gibi, ödünç olmaz.
+k: Bunun sonucu şudur: Âriyet diye alınan para daha **kullanılmadan** yok olursa ödenir, çünkü ödünçtür.[^1]
+ky: رد 5/681 | para âriyeti
+bs: Emanet oluşu ve sözleri
+p: قَالَ: (وَهِيَ أَمَانَةٌ) لَا يَضْمَنُهَا مِنْ غَيْرِ تَعَدٍّ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيْسَ عَلَى الْمُسْتَعِيرِ غَيْرِ الْمُغِلِّ ضَمَانٌ»، وَلِأَنَّهُ قَبَضَهُ مِنْ يَدِ الْمَالِكِ لَا عَلَى وَجْهِ الضَّمَانِ؛ لِأَنَّ اللَّفْظَ يَقْتَضِي تَمْلِيكَ الْمَنَافِعِ بِغَيْرِ عِوَضٍ لُغَةً وَشَرْعًا؛ لِمَا بَيَّنَّا، فَلَمْ يَكُنْ مُتَعَدِّيًا.
+p: وَتَأْوِيلُ مَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ اسْتَعَارَ دُرُوعًا مِنْ صَفْوَانَ، فَقَالَ: أَغَصْبًا تَأْخُذُهَا يَا مُحَمَّدُ؟ فَقَالَ: لَا، بَلْ عَارِيَةٌ مُؤَدَّاةٌ مَضْمُونَةٌ» أَيْ وَاجِبَةُ الرَّدِّ مَضْمُونَةٌ بِمَئُونَةِ الرَّدِّ تَوْفِيقًا بَيْنَ الْحَدِيثَيْنِ بِالْقَدْرِ الْمُمْكِنِ. قَالَ: (وَتَصِحُّ بِقَوْلِهِ: أَعَرْتُكَ)؛ لِأَنَّهُ صَرِيحٌ فِيهِ. (وَأَطْعَمْتُكَ هَذِهِ الْأَرْضَ)؛ لِلِاسْتِعْمَالِ فِيهِ، (وَأَخْدَمْتُكَ هَذَا الْعَبْدَ)؛ لِأَنَّ مَنْفَعَةَ الْعَبْدِ خِدْمَتُهُ، وَقَدْ أَذِنَ لَهُ فِي اسْتِخْدَامِهِ.
+p: (وَمَنَحْتُكَ هَذَا الثَّوْبَ، وَحَمْلَتُكَ عَلَى هَذِهِ الدَّابَّةِ إِذَا لَمْ يُرِدْ بِهِمَا الْهِبَةَ)؛ لِمَا مَرَّ فِي الْهِبَةِ. (وَدَارِي لَكَ سُكْنَى)؛ لِأَنَّ مَعْنَاهُ سُكْنَاهَا لَكَ، (أَوْ سُكْنَى عُمْرَى)، أَيْ سُكْنَاهَا لَكَ عُمُرَكَ. قَالَ: (وَلِلْمُسْتَعِيرِ أَنْ يُعِيرَهَا إِنْ لَمْ يَخْتَلِفْ بِاخْتِلَافِ الْمُسْتَعْمِلِينَ، وَلَيْسَ لَهُ إِجَارَتُهَا)؛ لِأَنَّهُ مَلَكَ الْمَنَافِعَ، فَيُمَلِّكُهَا غَيْرَهُ كَالْمُوصَى لَهُ بِالْخِدْمَةِ، بِخِلَافِ الْإِجَارَةِ عَلَى مَا مَرَّ.
+t: Müellif dedi ki: {Emanettir}, haddi aşmadıkça tazmin etmez. Hz. Peygamber, “Hıyanet etmeyen âriyet alana tazmin yoktur” buyurmuştur. Ayrıca onu mâlikin elinden tazmin yoluyla almamıştır; açıkladığımız gibi söz, dilde ve şeriatta yararı karşılıksız mülk vermeyi gerektirir, haddi aşmış olmaz.
+t: ¶Hz. Peygamber’in Safvân’dan zırhlar âriyet aldığı, onun “Gasp mı ey Muhammed?” dediği, “Hayır, eda edilecek, tazmin edilecek âriyet” buyurduğu hadisin yorumu, iki hadisi mümkün olduğunca birleştirmek için şudur: Geri verilmesi vâcip, geri verme masrafı tazminlidir. Müellif dedi ki: Bunda açık olduğundan {“Sana âriyet verdim”}, onda kullanıldığından {“Bu araziyi yedirdim”} sözüyle sahih olur; {“Bu köleyi hizmetine verdim”} sözüyle de; kölenin yararı hizmetidir, buna izin vermiştir.
+t: ¶{Hibe kastetmezse “Bu elbiseyi sana menîha verdim”, “Seni bu hayvana bindirdim”} sözüyle de; Hibe’de geçti. {“Evim sana oturma”}, yani oturması senindir; {yahut “ömürlük oturma”}, yani ömrün boyunca senindir. Müellif dedi ki: {Kullananların farklılığıyla değişmiyorsa, alan onu âriyet verebilir; kiraya veremez}; yarara mâlik olmuştur, hizmeti kendisine vasiyet edilen gibi başkasına mülk verebilir. İcâre böyle değildir, geçti.
+k: **Şâfiî** tazmin gerekir der; mal başkasınındır ve hak edilmeden, kendi yararına alınmıştır.[^1]
+kd: “Bozulursa ödersin” **şartı** fetva metnine göre bâtıldır; Cevhere aksini söyler.[^2]
+dk: Darekutnî, “hıyanet etmeyene tazmin yoktur” hadisinin iki râvisini **zayıf** sayar ve bunun Şüreyh’ın sözü olarak nakledildiğini söyler.[^3]
+dk: “Eda edilecek” ile “tazmin edilecek” sözleri tek rivayette **bulunamamıştır**, ayrı rivayetlerdedir; iki ayrı âriyet alındığı da nakledilir.[^4]
+ky: هن 3/218 | Şâfiî
+ky: رد 5/679 | tazmin şartı
+ky: عر 2/425 | zayıf râviler
+ky: عر 2/465 | iki söz
+bs: Dört hâl
+p: ثُمَّ الْعَارِيَةُ عَلَى أَرْبَعَةِ أَوْجُهٍ: أَحَدُهَا: أَنْ تَكُونَ مُطْلَقَةً فِي الْوَقْتِ وَالِانْتِفَاعِ، كَمَنِ اسْتَعَارَ دَابَّةً أَوْ ثَوْبًا، وَلَمْ يُبَيِّنْ وَقْتًا مَعْلُومًا وَلَا عَيَّنَ مَنْ يَسْتَعْمِلُهُ - فَلَهُ أَنْ يَسْتَعْمِلَهُ فِي أَيِّ وَقْتٍ شَاءَ، فِي أَيِّ مَنْفَعَةٍ شَاءَ. وَيُرْكِبَ وَيُلْبِسَ غَيْرَهُ عَمَلًا بِالْإِطْلَاقِ، فَلَوْ رَكِبَ هُوَ، أَوْ لَبِسَ - لَيْسَ لَهُ أَنْ يُرْكِبَ غَيْرَهُ وَلَا يُلْبِسَهُ.
+p: وَكَذَا لَوْ رَكِبَ غَيْرُهُ لَا يَرْكَبُ هُوَ عَلَى مَا بَيَّنَّاهُ فِي الْإِجَارَةِ. وَالثَّانِي: أَنْ تَكُونَ مُقَيَّدَةً فِيهِمَا بِأَنِ اسْتَعَارَهُ يَوْمًا؛ لِيَسْتَعْمِلَهُ بِنَفْسِهِ، فَلَيْسَ لَهُ أَنْ يُرْكِبَ غَيْرَهُ وَلَا يُلْبِسَهُ غَيْرَهُ؛ لِاخْتِلَافِ ذَلِكَ بِاخْتِلَافِ الْمُسْتَعْمِلِينَ، وَلَهُ أَنْ يُعِيرَهَا لِلْحَمْلِ؛ لِأَنَّهُ لَا يَتَفَاوَتُ. وَكَذَا لَهُ أَنْ يُعِيرَ الْعَبْدَ وَالدَّارَ؛ لِعَدَمِ التَّفَاوُتِ.
+p: وَالثَّالِثُ: إِذَا كَانَتْ مُطْلَقَةً فِي الْوَقْتِ مُقَيَّدَةً فِي الِانْتِفَاعِ بِأَنِ اسْتَعَارَهَا؛ لِيَحْمِلَ عَلَيْهَا حِنْطَةً - فَلَهُ أَنْ يَحْمِلَ الْحِنْطَةَ مَتَى شَاءَ. وَالرَّابِعُ: إِذَا كَانَتْ مُقَيَّدَةً فِي الْوَقْتِ مُطْلَقَةً فِي الِانْتِفَاعِ، بِأَنِ اسْتَعَارَ دَابَّةً يَوْمًا، وَلَمْ يُسَمِّ مَا يُحْمَلُ عَلَيْهَا - فَلَهُ أَنْ يَحْمِلَ مَا شَاءَ فِي الْيَوْمِ.
+p: فَإِنْ أَمْسَكَهَا بَعْدَ الْوَقْتِ ضَمِنَ إِنِ انْتَفَعَ بِهَا فِي الْيَوْمِ الثَّانِي، وَقِيلَ: يَضْمَنُ بِمُجَرَّدِ الْإِمْسَاكِ؛ لِأَنَّهُ أَمْسَكَ مَالَ الْغَيْرِ بِغَيْرِ إِذْنِهِ، وَهُوَ الصَّحِيحُ. وَإِنِ اخْتَلَفَا فِي الْوَقْتِ وَالْمَكَانِ، وَمَا يُحْمَلُ عَلَيْهَا - فَالْقَوْلُ قَوْلُ الْمُعِيرِ مَعَ يَمِينِهِ؛ لِأَنَّ الْإِذْنَ مِنْهُ يُسْتَفَادُ، فَيَثْبُتُ بِقَدْرِ مَا أَقَرَّ بِهِ، وَمَا زَادَ فَالْمُسْتَعِيرُ مُسْتَعْمِلٌ فِيمَا لَمْ يُؤْذَنْ لَهُ فَيَضْمَنُ.
+p: قَالَ: (فَإِنْ آجَرَهَا، فَهَلَكَتْ - ضَمِنَ)؛ لِأَنَّهُ مُتَعَدٍّ حَيْثُ تَصَرَّفَ فِي مِلْكِ الْغَيْرِ بِغَيْرِ أَمْرِهِ فَكَانَ غَاصِبًا. (وَلِلْمُعِيرِ أَنْ يُضَمِّنَ الْمُسْتَعِيرَ)؛ لِمَا بَيَّنَّا. (وَلَا يَرْجِعُ عَلَى الْمُسْتَأْجِرِ)؛ لِأَنَّهُ تَبَيَّنَ أَنَّهُ آجَرَهُ مِلْكَهُ. وَلَهُ أَنْ يُضَمِّنَ الْمُسْتَأْجِرَ؛ لِأَنَّهُ قَبَضَ مَالَهُ بِغَيْرِ أَمْرِهِ، (وَيَرْجِعُ عَلَى الْمُسْتَعِيرِ) إِذَا لَمْ يَعْلَمْ أَنَّهُ عَارِيَةٌ دَفْعًا لِضَرَرِ الْغُرُورِ عَنْهُ بِخِلَافِ مَا إِذَا عَلِمَ.
+t: Sonra âriyet dört hâldedir. Birincisi, vakitte ve yararlanmada serbest olmasıdır; hayvan veya elbise alıp belli vakit ve kimin kullanacağını söylememek gibi. Bu serbestlikle amel ederek istediği vakit, istediği yararda kullanır; başkasını da bindirir ve giydirir. Fakat kendisi binmiş veya giymişse başkasını bindiremez, giydiremez.
+t: ¶İcâre’de açıkladığımız üzere, başkası binmişse kendisi de binmez. İkincisi, ikisinde de kayıtlı olmasıdır; bir gün, kendisi kullanmak üzere alması gibi. Başkasını bindiremez, giydiremez; kullananların farkıyla değişir. Yük için ise âriyet verebilir, fark etmez. Fark olmadığından köleyi ve evi de âriyet verebilir.
+t: ¶Üçüncüsü, vakitte serbest, yararlanmada kayıtlı olmasıdır; üzerine buğday yüklemek için alması gibi. Buğdayı istediği vakit yükler. Dördüncüsü, vakitte kayıtlı, yararlanmada serbest olmasıdır; hayvanı bir günlüğüne alıp ne yükleyeceğini söylememesi gibi. O gün içinde istediğini yükler.
+t: ¶Vakitten sonra elinde tutarsa, ikinci gün yararlanmışsa tazmin eder. Yalnız tutmakla da tazmin eder denmiştir, sahih olan budur; başkasının malını izinsiz tutmuştur. Vakitte, yerde ve yüklenen şeyde ayrılırlarsa söz yeminiyle âriyet verenindir; izin ondan alınır, ikrar ettiği kadar sabit olur. Fazlasında alan, izin verilmeyen şeyde kullanmıştır, tazmin eder.
+t: ¶Müellif dedi ki: {Onu kiraya verir de yok olursa tazmin eder}; başkasının mülkünde emri olmadan tasarruf etmiş, gasbeden olmuştur. Bu sebeple {âriyet veren, alana tazmin ettirebilir; o da kiracıya başvuramaz}, kendi mülkünü kiraladığı ortaya çıkmıştır. Kiracıya da tazmin ettirebilir; malını emri olmadan almıştır. O, aldanma zararını gidermek için {âriyet alana başvurur}; âriyet olduğunu bilmiyorsa böyledir, bilmişse değildir.
+k: **Şâfiî** âriyeti mübah kılma saydığı için alanın onu başkasına vermesini câiz görmez.[^1]
+kd: Fetva metni, **kullanan belirlenmişse** yalnız kullanana göre değişmeyen malı; belirlenmemişse değişeni de vermeye izin verir.[^2]
+tb: Âriyetin dört hâli
+| Vakit | Yarar | Alanın yetkisi |
+| Serbest | Serbest | Her vakit, her iş |
+| Kayıtlı | Kayıtlı | Söylenen kadar |
+| Serbest | Kayıtlı | O iş, her vakit |
+| Kayıtlı | Serbest | O vakitte her iş |
+ky: هن 3/219 | Şâfiî
+ky: رد 5/680 | belirleme
+oz: Âriyet, yararı karşılıksız mülk vermektir.
+oz: Tüketilerek yararlanılanı âriyet vermek mânâda ödünçtür.
+oz: Âriyet emanettir, haddi aşmadıkça tazmin edilmez.
+oz: Kullanana göre değişmeyen mal başkasına âriyet verilir; hiçbiri kiraya verilmez.
+oz: Vakti geçen âriyeti elde tutmak tazmin sebebidir.
+al: Komşunun matkabı ben kullanırken bozuldu. | Söylenen sınırda kullandıysan ödemezsin.
+al: Bir günlüğüne aldığım arabayı üç gün tuttum, çalındı. | Ödersin, vaktinden sonra tutmak haddi aşmaktır.
+al: Arkadaşımdan aldığım kamerayı kiraya verdim, kırıldı. | Tazmin edersin.
+al: Komşudan ödünç şeker aldım, dökülüp gitti. | Ödersin; tüketilen şeyde âriyet, ödünç demektir.
+s: Âriyet alan niçin kiraya veremez? | İcâre daha bağlayıcıdır | Mal azdır | Süre belirsizdir | Şahit yoktur || Verenin dönme hakkını keserdi.
+s: Para âriyeti niçin ödünçtür? | Tüketilmeden yararlanılmaz | Kıymetlidir | Sayılır | Küçüktür || Aslı kalmaz.
+s: Vakitte ihtilafta söz niçin verenindir? | İzin ondan alınır | Mal azdır | Alan gâibdir | Şahittir || Fazlasını kabul etmemiştir.
+s: Âriyet niçin tazmin edilmez? | İzinle, bedelsiz alınmıştır | Değersizdir | Alan fakirdir | Süre kısadır || Haddi aşma yoktur.
 
-# 3-015
-## خَلْطُ الْوَدِيعَةِ وَالتَّعَدِّي فِيهَا | Emaneti karıştırma ve haddi aşma
-g: Emanet buğdayı kendi buğdayına katan kişi neyi borçlanır? Emanet ata binip sonra vazgeçenin sorumluluğu sürer mi?
-bs: Kendi malına karıştırma
-p: قَالَ: (فَإِنْ خَلَطَهَا بِغَيْرِهَا حَتَّى لَا تَتَمَيَّزَ ضَمِنَهَا) عِنْدَ أَبِي حَنِيفَةَ ثُمَّ لَا سَبِيلَ لِلْمُودِعِ عَلَيْهَا. وَالْخَلْطُ عَلَى وُجُوهٍ: أَحَدُهَا الْجِنْسُ بِالْجِنْسِ كَالْحِنْطَةِ بِالْحِنْطَةِ، وَالشَّعِيرِ بِالشَّعِيرِ، وَالدَّرَاهِمِ الْبِيضِ بِالْبِيضِ، وَالسُّودِ بِالسُّودِ. وَالثَّانِي خَلْطُ الْجِنْسِ بِغَيْرِهِ كَالْحِنْطَةِ بِالشَّعِيرِ، وَالْخَلِّ بِالزَّيْتِ وَنَحْوِهِمَا.
-p: وَالثَّالِثُ خَلْطُ الْمَائِعِ بِجِنْسِهِ؛ فَعِنْدَ أَبِي حَنِيفَةَ هُوَ اسْتِهْلَاكٌ فِي الْوُجُوهِ كُلِّهَا فَيَضْمَنُهَا وَيَنْقَطِعُ حَقُّ الْمُودِعِ عَنْهَا، وَعِنْدَهُمَا كَذَلِكَ فِي الْوَجْهِ الثَّانِي؛ لِأَنَّهُ اسْتِهْلَاكٌ صُورَةً وَمَعْنًى؛ وَالْأَوَّلُ عِنْدَهُمَا إِنْ شَاءَ شَارَكَهُ فِيهَا، وَإِنْ شَاءَ ضَمِنَهُ؛ لِأَنَّهُ إِنْ تَعَذَّرَ أَخْذُ عَيْنِ حَقِّهِ لَمْ يَتَعَذَّرِ الْمَعْنَى فَكَانَ اسْتِهْلَاكًا مِنْ وَجْهٍ دُونَ وَجْهٍ فَيَخْتَارُ أَيَّهُمَا شَاءَ.
-p: وَأَمَّا الثَّالِثُ فَعِنْدَ أَبِي يُوسُفَ: يَجْعَلُ الْأَقَلَّ تَبَعًا لِلْأَكْثَرِ اعْتِبَارًا لِلْغَالِبِ. وَعِنْدَ مُحَمَّدٍ: هُوَ شَرِكَةٌ بَيْنَهُمَا بِكُلِّ حَالٍ؛ لِأَنَّ الْجِنْسَ لَا يَغْلِبُ الْجِنْسَ عِنْدَهُ عَلَى مَا عُرِفَ مِنْ أَصْلِهِ فِي الرَّضَاعِ، وَخَلْطُ الدَّرَاهِمِ بِالدَّرَاهِمِ، وَالدَّنَانِيرِ بِالدَّنَانِيرِ إِذَابَةٌ مِنَ الْوَجْهِ الثَّالِثِ؛ لِأَنَّهُ يَصِيرُ مَائِعًا بِالْإِذَابَةِ.
-p: وَجْهُ قَوْلِ أَبِي حَنِيفَةَ أَنَّهُ اسْتِهْلَاكٌ مِنْ كُلِّ وَجْهٍ لِتَعَذُّرِ وُصُولِهِ إِلَى عَيْنِ حَقِّهِ، وَالْقِسْمَةُ مُتَرَتِّبَةٌ عَلَى الشَّرِكَةِ فَلَا تَكُونُ مُوجِبَةً لَهَا، فَلَوْ أَبْرَأَ الْمُودِعُ الْخَالِطَ بَرِئَ أَصْلًا، وَعِنْدَهُمَا يَبْرَأُ مِنَ الضَّمَانِ فَتَتَعَيَّنُ الشَّرِكَةُ فِي الْمَخْلُوطِ.
-t: Müellif dedi ki: {Onu ayırt edilmeyecek biçimde başka şeyle karıştırırsa tazmin eder}, Ebû Hanîfe’ye göre. Sonra emanet bırakanın karışan üzerinde yolu kalmaz. Karıştırma çeşit çeşittir. Birincisi aynı cinsi karıştırmaktır: buğdayı buğdayla, arpayı arpayla, beyaz dirhemi beyazla, siyahı siyahla. İkincisi başka cinsle karıştırmaktır: buğdayı arpayla, sirkeyi zeytinyağıyla ve benzeri.
-t: ¶Üçüncüsü sıvıyı kendi cinsiyle karıştırmaktır. Ebû Hanîfe’ye göre hepsi yok etmedir; tazmin eder, emanet bırakanın hakkı ondan kesilir. İkisine göre ikincisinde de böyledir, görünüşte ve mânâda yok etmedir. Birincisinde ikisine göre dilerse ona ortak olur, dilerse tazmin ettirir; hakkının kendisini alamasa da mânâsını alması imkânsız değildir, bir yönden yok etmedir, dilediğini seçer.
-t: ¶Üçüncüsünde Ebû Yûsuf’a göre çoğunluğu esas alarak az olan çoğa bağlanır. Muhammed’e göre her hâlde aralarında ortaktır; süt hısımlığındaki kaidesinden bilindiği üzere cins kendi cinsine üstün gelmez. Dirhemi dirhemle, dinarı dinarla eriterek karıştırmak üçüncü çeşittendir; eritince sıvı olur.
-t: ¶Ebû Hanîfe’nin sözünün sebebi şudur: Hakkının kendisine ulaşmak imkânsız olduğundan her yönden yok etmedir. Bölüşme ortaklığa dayanır, onu gerektiren sebep olamaz. Emanet bırakan, karıştıranı ibrâ ederse tamamen kurtulur. İkisine göre tazminden kurtulur, karışanda ortaklık belirli olur.
-k: Karıştıran, tazmini **ödemeden** karışandan yiyemez.[^1]
-kd: Mahbûbî, Nesefî, Mevsılî ve Sadrüşşerîa **Ebû Hanîfe’nin** sözünü seçmiştir.[^2]
-tb: Emaneti kendi malına karıştırınca
-| Karışan | Ebû Hanîfe | Ebû Yûsuf | Muhammed |
-| Buğday, buğdayla | Öder | Sahibi seçer | Sahibi seçer |
-| Buğday, arpayla | Öder | Öder | Öder |
-| Yağ, aynı yağla | Öder | Az, çoğa uyar | Ortak olurlar |
-ky: رد 5/669 | ödemeden önce
-ky: تص 301 | seçilen söz
-bs: Harcama ve kendiliğinden karışma
-p: (وَكَذَا إِنْ أَنْفَقَ بَعْضَهَا ثُمَّ رَدَّ عِوَضَهُ وَخَلَطَهُ بِالْبَاقِي) فَهُوَ اسْتِهْلَاكٌ عَلَى الْوَجْهِ الَّذِي بَيَّنَّا. قَالَ: (وَلَوِ اخْتَلَطَ بِغَيْرِ صُنْعِهِ فَهُوَ شَرِيكٌ) بِالِاتِّفَاقِ لِأَنَّهُ لَا صُنْعَ لَهُ فِيهِ فَلَا ضَمَانَ عَلَيْهِ فَتَتَعَيَّنُ الشَّرِكَةُ.
-t: {Bir kısmını harcayıp yerine karşılığını koyar ve kalanla karıştırırsa da böyledir}; açıkladığımız biçimde yok etmedir. Müellif dedi ki: {Onun fiili olmadan karışırsa ortaktır}, ittifakla; onda bir fiili yoktur, tazmin gerekmez, ortaklık belirli olur.
-k: Kendiliğinden karışmanın örneği, iki **kesenin yırtılıp** içindekilerin birbirine karışmasıdır.[^1]
-ky: هن 3/214 | kesenin yırtılması
-bs: Haddi aşıp vazgeçme
-p: قَالَ: (وَلَوْ تَعَدَّى فِيهَا بِالرُّكُوبِ أَوِ اللُّبْسِ أَوِ الِاسْتِخْدَامِ أَوْ أَوْدَعَهَا ثُمَّ زَالَ التَّعَدِّي لَمْ يَضْمَنْ) لِزَوَالِ الْمُوجِبِ لِلضَّمَانِ، وَيَدُ الْأَمَانَةِ بَاقِيَةٌ بِإِطْلَاقِ الْأَمْرِ الْأَوَّلِ؛ لِأَنَّهُ لَمْ يَرْتَفِعْ مِنْ جِهَةِ صَاحِبِ الْحَقِّ، لَكِنِ ارْتَفَعَ حُكْمُهُ لِوُجُودِ مَا يُنَافِيهِ ثُمَّ زَالَ الْمُنَافِي فَعَادَ حُكْمُ الْأَمْرِ الْأَوَّلِ.
-p: (وَلَوْ أَوْدَعَهَا فَهَلَكَتْ عِنْدَ الثَّانِي فَالضَّمَانُ عَلَى الْأَوَّلِ ‹سم›) خَاصَّةً. وَقَالَا: يُضَمِّنُ أَيَّهُمَا شَاءَ؛ لِأَنَّ الْأَوَّلَ خَالَفَ لِمَا بَيَّنَّا، وَالثَّانِيَ تَعَدَّى حَيْثُ قَبَضَ مِلْكَ غَيْرِهِ بِغَيْرِ أَمْرِهِ، فَإِنْ ضَمِنَ الْأَوَّلُ لَا يَرْجِعُ عَلَى الثَّانِي؛ لِأَنَّهُ مَلَكَهُ بِالضَّمَانِ مُسْتَنِدًا فَيَكُونُ مُودَعًا مِلْكَهُ، وَإِنْ ضَمِنَ الثَّانِي رَجَعَ عَلَى الْأَوَّلِ؛ لِأَنَّهُ إِنَّمَا لَحِقَهُ ذَلِكَ بِسَبَبِهِ.
-p: وَلِأَبِي حَنِيفَةَ: أَنَّ التَّفْرِيطَ إِنَّمَا جَرَى مِنَ الْأَوَّلِ؛ لِأَنَّ مُجَرَّدَ الدَّفْعِ لَا يُوجِبُ الضَّمَانَ حَتَّى لَوْ هَلَكَتْ وَالْأَوَّلُ حَاضِرٌ لَا يَضْمَنُ، فَإِذَا غَابَ الْأَوَّلُ فَقَدْ تَرَكَ الْحِفْظَ فَيَضْمَنُ وَالثَّانِي لَمْ يَتْرُكْ.
-t: Müellif dedi ki: {Binmek, giymek, çalıştırmak veya başkasına emanet bırakmakla onda haddi aşar, sonra haddi aşma kalkarsa tazmin etmez}; tazmini gerektiren sebep kalkmıştır. İlk emir kayıtsız olduğundan emanet eli sürmektedir; hak sahibi tarafından kaldırılmamıştır. Fakat onu yok sayan şey bulunduğu için hükmü kalkmış, bu şey ortadan kalkınca ilk emrin hükmü geri dönmüştür.
-t: ¶{Onu başkasına emanet bırakır, ikincide yok olursa tazmin} yalnız {birincinindir ‹سم›}. İkisi der ki: Dilediğini tazmin ettirir. Birincisi, açıkladığımız sebeple aykırı davranmıştır; ikincisi başkasının mülkünü emri olmadan aldığı için haddi aşmıştır. Birinciye tazmin ettirirse o ikinciye dönemez; tazminle geriye dönük olarak ona mâlik olmuş, kendi mülkünü emanet bırakmıştır. İkinciye tazmin ettirirse o birinciye döner; bu ona onun yüzünden gelmiştir.
-t: ¶Ebû Hanîfe’nin delili şudur: Kusur yalnız birinciden gelmiştir. Sadece vermek tazmin gerektirmez; birincisi hazırken yok olsa tazmin etmez. Birincisi ayrılınca korumayı bırakmıştır, tazmin eder; ikincisi bırakmamıştır.
-k: **Harfler.** ‹سم› tazminin yalnız birinciye ait olması, ikisine göre mal sahibi dilediğine ödetir: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Bu dönüş kaidesi her emanetçiye uygulanmaz: **Âriyet alan ve kiracı** haddi aşarsa vazgeçmekle tazminden kurtulmaz; onlar kendileri için çalışır.[^1]
-k: Ebû Hanîfe ikinci emanetçiyi, rüzgârın kucağına **elbise attığı** kişiye benzetir; kendisinden bir fiil çıkmamıştır.[^2]
-ky: رد 5/670 | âriyet alan ve kiracı
-ky: هن 3/216 | rüzgâr örneği
-bs: İnkâr etme
-p: قَالَ: (فَإِنْ طَلَبَهَا صَاحِبُهَا فَجَحَدَهَا ثُمَّ عَادَ اعْتَرَفَ ضَمِنَ)؛ لِأَنَّ بِالطَّلَبِ ارْتَفَعَ عَقْدُ الْوَدِيعَةِ فَصَارَ غَاصِبًا بَعْدَهُ، وَبِالِاعْتِرَافِ بَعْدَ ذَلِكَ لَمْ يُوجَدِ الرَّدُّ إِلَى نَائِبِ الْمَالِكِ بِخِلَافِ مَسْأَلَةِ الْمُخَالَفَةِ ثُمَّ الْمُوَافَقَةِ؛ لِأَنَّ يَدَ الْوَدِيعَةِ لَمْ تَرْتَفِعْ فَوَجَدَ الرَّدَّ إِلَى يَدِ النَّائِبِ، وَلَوْ جَحَدَهَا عِنْدَ غَيْرِ الْمَالِكِ لَمْ يَضْمَنُ. وَقَالَ زُفَرُ: يَضْمَنُ لِأَنَّهُ جَحَدَ الْوَدِيعَةَ.
-p: وَلَنَا أَنَّهُ مِنْ بَابِ الْحِفْظِ لِمَا فِيهِ مِنْ قَطْعِ الْأَطْمَاعِ عَنْهَا، وَلِأَنَّهُ رُبَّمَا يُخَافُ عَلَيْهَا مِمَّنْ جَحَدَهَا عِنْدَهُ، وَهَذَا الْمَعْنَى مَعْدُومٌ إِذَا جَحَدَهَا عِنْدَ الْمَالِكِ، فَإِنْ جَحَدَهَا ثُمَّ جَاءَ بِهَا فَقَالَ لَهُ صَاحِبُهَا دَعْهَا وَدِيعَةً عِنْدَكَ فَهَلَكَتْ، فَإِنْ أَمْكَنَهُ أَخْذُهَا فَلَمْ يَأْخُذْهَا لَمْ يَضْمَنْ لِأَنَّهُ إِيدَاعٌ جَدِيدٌ كَأَنَّهُ أَخَذَهَا ثُمَّ أَوْدَعَهَا، وَإِنْ لَمْ يُمْكِنْهُ أَخْذُهَا ضَمِنَ لِأَنَّهُ لَمْ يَتِمَّ الرَّدُّ.
-t: Müellif dedi ki: {Sahibi isteyince inkâr eder, sonra dönüp itiraf ederse tazmin eder}; istemekle emanet akdi kalkmış, ondan sonra gasbeden olmuştur. Ondan sonra itirafla mâlikin yerine geçene geri verme bulunmamıştır. Aykırı davranıp sonra uyma meselesi böyle değildir; emanet eli kalkmamıştır, yerine geçenin eline dönüş bulunmuştur. Mâlikten başkasının yanında inkâr ederse tazmin etmez. Züfer der ki: Tazmin eder, emaneti inkâr etmiştir.
-t: ¶Bizim delilimiz şudur: Göz dikenlerin umudunu kestiği için bu korumadandır. Yanında inkâr ettiği kişiden de korkmuş olabilir. Mâlikin yanında inkârda bu mânâ yoktur. İnkâr edip sonra getirse, sahibi de “Sende emanet kalsın” dese ve yok olsa: Alabilirken almadıysa tazmin etmez, almış da yeniden bırakmış gibi yeni bir emanettir. Alamamışsa tazmin eder, geri verme tamam olmamıştır.
-k: Sahibi isteyince, verebilecekken **vermeyip alıkoyan** da tazmin eder; istemekle artık onun tutmasına razı değildir.[^1]
-k: Fetva metni, inkârda tazmin için ayrıca malın **taşınır** olmasını ve yanında ondan korkulan birinin bulunmamasını arar.[^2]
-ky: هن 3/213 | alıkoyma
-ky: رد 5/671 | taşınır olma
-oz: Emaneti ayırt edilmeyecek biçimde karıştıran Ebû Hanîfe’ye göre her hâlde öder.
-oz: Kendiliğinden karışırsa ikisi ortak olur, tazmin yoktur.
-oz: Emanette haddi aşan, vazgeçip malı koruyunca tazminden kurtulur.
-oz: Sahibine karşı inkâr eden, sonra itiraf etse de tazmin eder.
-al: Emanet paradan harcayıp yerine aynısını koydum ve geri kalanla karıştırdım. | Hepsinin sorumluluğu sana geçer.
-al: Emanet bırakılan arabayı bir gün kullandım, sonra garaja koydum; ertesi gün çalındı. | Haddi aşma bittiği için kusursuzsan ödemezsin.
-al: Tanımadığım biri “Sende altın varmış” dedi, “Yok” dedim. | Mal sahibine değil başkasına inkâr korumadır, tazmin gerektirmez.
-al: Sahibi isteyince “Bende emanet yok” dedim, sonra pişman oldum, o sırada çalındı. | Tazmin edersin; inkârla gasbeden oldun.
-s: Karıştırma Ebû Hanîfe’ye göre niçin yok etmedir? | Hakkının kendisine ulaşılamaz | Mal azalır | Mal bozulur | Kıymeti düşer || Bölüşme ortaklığın sonucudur, sebebi olamaz.
-s: Haddi aşıp vazgeçen niçin tazminden kurtulur? | İlk izin hâlâ sürer | Tövbe etmiştir | Mal azdır | Şahit vardır || Sahibi emaneti kaldırmamıştır.
-s: İnkârdan sonra itiraf niçin kurtarmaz? | Emanet akdi kalkmıştır | Şahit yoktur | Mal değişmiştir | Süre dolmuştur || İstemek ve inkâr akdi bitirir.
-s: Emanetçinin emanetçisi Ebû Hanîfe’ye göre niçin ödemez? | Korumayı bırakmamıştır | Fakirdir | Bilmiyordur | Akrabadır || Kusur, malı bırakıp ayrılan birincinindir.
+# 3-035
+## الرُّجُوعُ فِي الْعَارِيَةِ وَرَدُّهَا | Âriyetten dönmek ve onu geri vermek
+g: Arsasını “ev yap” diye veren kişi geri isterse yapılan ev ne olur? Ödünç eşyayı götürme masrafı kimindir?
+bs: Kayda uymamak
+p: قَالَ: (فَإِنْ قَيَّدَهَا بِوَقْتٍ، أَوْ مَنْفَعَةٍ، أَوْ مَكَانٍ - ضَمِنَ بِالْمُخَالَفَةِ إِلَّا إِلَى خَيْرٍ)، وَقَدْ بَيَّنَّاهُ بِتَمَامِهِ فِي الْإِجَارَةِ. (وَعِنْدَ الْإِطْلَاقِ لَهُ أَنْ يَنْتَفِعَ بِهَا فِي جَمِيعِ أَنْوَاعِ مَنْفَعَتِهَا مَا شَاءَ مَا لَمْ يُطَالِبْهُ بِالرَّدِّ) عَمَلًا بِالْإِطْلَاقِ.
+t: Müellif dedi ki: {Vakit, yarar veya yerle kayıtlarsa, aykırı davranınca tazmin eder; ancak daha hayırlısına aykırılık başkadır}; tamamını İcâre’de açıkladık. {Serbest bırakınca, geri vermesini istemedikçe, dilediği kadar her çeşit yararında kullanabilir}, serbestlikle amel edilir.
+k: Buğday yüklemek için aldığına **arpa** yüklemek daha hafif olduğundan, aynı ölçekte olursa hayırlısına aykırılıktır.[^1]
+ky: هن 3/220 | hayırlısı
+bs: Araziyi bina ve ağaç için vermek
+p: قَالَ: (وَلَوْ أَعَارَ أَرْضَهُ لِلْبِنَاءِ وَالْغَرْسِ فَلَهُ أَنْ يَرْجِعَ)؛ لِأَنَّهُ عَقْدٌ غَيْرُ لَازِمٍ، وَهَذَا؛ لِأَنَّ الْمَنَافِعَ تُوجَدُ شَيْئًا فَشَيْئًا وَتُمْلَكُ كَذَلِكَ، فَمَا لَمْ يُوجَدْ بَعْدُ لَمْ يُقْبَضْ، فَلَهُ الرُّجُوعُ فِيهِ. وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْعَارِيَةُ مَرْدُودَةٌ».
+p: قَالَ: (وَيُكَلِّفَهُ قَلْعَهُمَا)؛ لِأَنَّهُ لَمَّا صَحَّ الرُّجُوعُ بَقِيَ الْمُسْتَعِيرُ شَاغِلًا مِلْكَ الْمُعِيرِ، فَعَلَيْهِ تَفْرِيغُهَا. فَإِنْ لَمْ يَكُنْ وَقَّتَ فَلَا شَيْءَ عَلَيْهِ؛ لِأَنَّ مَا أَصَابَ الْمُسْتَعِيرَ إِنَّمَا أَصَابَهُ بِفِعْلِ نَفْسِهِ. (وَإِنْ وَقَّتَ، وَأَخَذَهَا قَبْلَ الْوَقْتِ - كُرِهَ لَهُ ذَلِكَ)؛ لِأَنَّهُ أَخْلَفَ وَعْدَهُ (وَيَضْمَنُ لِلْمُسْتَعِيرِ قِيمَتَهُ وَيَمْلِكُهُ) نَظَرًا لِلْجَانِبَيْنِ.
+p: وَقَالَ زُفَرُ: لَا ضَمَانَ عَلَيْهِ؛ لِأَنَّهُ لَمَّا عَلِمَ أَنَّ لَهُ وِلَايَةَ الْأَخْذِ فَقَدْ رَضِيَ بِذَلِكَ. وَلَنَا: أَنَّهُ غَرَّهُ بِالتَّأْقِيتِ؛ إِذِ الظَّاهِرُ الْوَفَاءُ بِالْوَعْدِ فَيَرْجِعُ إِلَيْهِ إِذَا أَخْلَفَ؛ لِأَنَّ مَا أَصَابَهُ إِنَّمَا أَصَابَهُ مِنْ جِهَتِهِ بِخِلَافِ غَيْرِ الْمُؤَقَّتِ.
+p: (وَلِلْمُسْتَعِيرِ قَلْعُهُ)؛ لِأَنَّهُ مَلَكَهُ (إِلَّا أَنْ يَكُونَ فِيهِ ضَرَرٌ كَثِيرٌ بِالْأَرْضِ) فَيُخَيَّرُ الْمُعِيرُ؛ لِأَنَّ الْأَصْلَ لَهُ، وَهُوَ رَاجِحٌ عَلَى التَّبَعِ. (فَإِنْ قَلَعَهُمَا فَلَا ضَمَانَ عَلَيْهِ)، وَقِيلَ: إِذَا كَلَّفَهُ الْمُعِيرُ قَلْعَهُمَا قَلَعَهُمَا، وَيُضَمَّنُ الْمُعِيرُ مَا نَقَصَا بِالْقَلْعِ؛ لِأَنَّهُ خَدَعَهُ حَيْثُ ضَمِنَ لَهُ الْوَفَاءَ إِلَى آخِرِ الْوَقْتِ الَّذِي وَقَّتَهُ وَلَمْ يَفِ لَهُ.
+t: Müellif dedi ki: {Arazisini bina ve ağaç için âriyet verirse dönebilir}, bağlayıcı olmayan bir akittir. Çünkü yararlar azar azar meydana gelir ve öylece mülk edinilir; henüz meydana gelmeyen teslim alınmamıştır, onda dönebilir. Hz. Peygamber, “Âriyet geri verilir” buyurmuştur.
+t: ¶Müellif dedi ki: {Onu ikisini sökmekle yükümlü tutar}; dönmesi sahih olunca âriyet alan onun mülkünü işgal etmiş kalır, boşaltması gerekir. Vakit belirlememişse ona bir şey yoktur; alanın başına gelen kendi fiilindendir. {Vakit belirlemiş, vaktinden önce almışsa bu ona mekruhtur}, sözünden dönmüştür; iki tarafı gözetmek için {alana kıymetini öder ve ona mâlik olur.}
+t: ¶Züfer der ki: Ona tazmin yoktur; onun alma yetkisini bildiğine göre buna razı olmuştur. Delilimiz şudur: Vakit belirleyerek onu aldatmıştır; sözde durmak görünen hâldir, dönünce ona başvurur. Başına gelen onun yüzündendir; vakti belirlenmeyen böyle değildir.
+t: ¶Mülkü olduğu için {âriyet alan sökebilir; ancak araziye çok zararı olursa başkadır}, o zaman veren seçer; asıl onundur ve asıl, bağlı olana ağır basar. {İkisini sökerse verene tazmin yoktur.} Şöyle de denmiştir: Veren sökmekle yükümlü tutunca söker, veren de sökmekle eksileni öder; belirlediği vaktin sonuna kadar vefa sözü verip durmayarak onu aldatmıştır.
+k: Fetva metninde kıymet, vakit sonuna kadar **ayakta** kalacak hâliyle ve geri alma günüyle ölçülür.[^1]
+kd: Şerhin sonda “denmiştir” diye verdiği **eksileni ödeme**, Kudûrî metninin hükmüdür; kıymetini ödeme ise Hâkim eş-Şehîd’den nakledilir.[^2]
+ky: رد 5/682 | kıymetin ölçüsü
+ky: هن 3/220 | iki nakil
+bs: Ekin, hamam tası ve kitap
+p: قَالَ: (فَإِنْ أَعَارَهَا؛ لِلزِّرَاعَةِ - فَلَيْسَ لَهُ أَخْذُهَا قَبْلَ حَصْدِهِ، وَإِنْ لَمْ يُوَقِّتْ) فَتَبْقَى بِالْأُجْرَةِ؛ لِأَنَّ فِيهِ مُرَاعَاةَ الْجَانِبَيْنِ وَدَفْعَ الضَّرَرِ عَنِ الْمُسْتَعِيرِ وَمُرَاعَاةَ حَقِّ الْمُعِيرِ؛ لِأَنَّ بَقَاءَهُ مُدَّةً قَلِيلَةً بِخِلَافِ الْغَرْسِ وَالْبِنَاءِ؛ لِأَنَّهُ لَا نِهَايَةَ لَهُمَا فَيُقْلَعُ دَفْعًا لِضَرَرِ الْمُعِيرِ.
+p: دَخَلَ الْحَمَّامَ، وَاسْتَعْمَلَ قِصَاعَ الْحَمَّامِيِّ، فَانْكَسَرَتْ. أَوْ أَخَذَ كُوزَ الْفُقَّاعِ؛ لِيَشْرَبَ، فَانْكَسَرَ. أَوْ دَخَلَ مَنْزِلَ رَجُلٍ بِإِذْنِهِ فَأَخَذَ مِنْهُ إِنَاءً بِغَيْرِ إِذْنِهِ؛ لِيَنْظُرَ إِلَيْهِ أَوْ لِيَشْرَبَ فَوَقَعَ مِنْ يَدِهِ، فَانْكَسَرَ - فَلَا ضَمَانَ عَلَيْهِ؛ لِأَنَّهُ مَأْذُونٌ فِي ذَلِكَ دَلَالَةً. اسْتَعَارَ كِتَابًا؛ لِيَقْرَأَ فِيهِ، فَوَجَدَ فِيهِ خَطَأً، إِنْ عَلِمَ أَنَّ صَاحِبَهُ لَا يَكْرَهُ إِصْلَاحَهُ أَصْلَحَهُ، وَإِلَّا فَلَا.
+p: وَالظَّاهِرُ أَنَّهُ لَا يُكْرَهُ، فَلَا بَأْسَ بِهِ. قَالَ: (وَأُجْرَةُ رَدِّ الْعَارِيَةِ عَلَى الْمُسْتَعِيرِ)؛ لِأَنَّ قَبْضَهُ؛ لِمَنْفَعَتِهِ، فَوَجَبَ الرَّدُّ عَلَيْهِ. وَالْأُجْرَةُ مَئُونَةُ الرَّدِّ (وَ) أُجْرَةُ رَدِّ (الْمُسْتَأْجِرِ عَلَى الْآجِرِ)؛ لِأَنَّ مَنْفَعَةَ الْقَبْضِ حَصَلَتْ لَهُ وَهِيَ الْأُجْرَةُ، فَلَا يَكُونُ الرَّدُّ وَاجِبًا عَلَى الْمُسْتَأْجِرِ، فَلَا يَلْزَمُهُ الْأُجْرَةُ.
+t: Müellif dedi ki: {Ekin için âriyet verirse, vakit belirlemese de biçilmeden alamaz}; ücretle kalır. Bunda iki taraf gözetilir, alandan zarar giderilir ve verenin hakkı korunur; kalması kısa bir süredir. Ağaç ve bina başkadır; sonları yoktur, verenin zararını gidermek için sökülür.
+t: ¶Hamama girip hamamcının taslarını kullanır da kırılırsa, içmek için arpa suyu testisini alır da kırılırsa yahut birinin evine izniyle girip bakmak veya içmek için izinsiz bir kap alır da elinden düşüp kırılırsa tazmin yoktur; hâlin delâletiyle buna izinlidir. Okumak için kitap âriyet alıp yanlış bulursa, sahibinin düzeltilmesinden rahatsız olmayacağını biliyorsa düzeltir, bilmiyorsa düzeltmez.
+t: ¶Görünen, rahatsız olmayacağıdır; düzeltmesinde sakınca yoktur. Müellif dedi ki: {Âriyetin geri verme ücreti alanındır}; yararı için almıştır, geri vermek ona vâciptir, ücret de geri vermenin masrafıdır. {Kiralananınki kiraya verenindir}; almanın yararı, yani ücret ona olmuştur, geri vermek kiracıya vâcip değildir, ücret ona gerekmez.
+k: Ekinin **emsal ücretle** biçilene kadar kalması fetva metninde de böyledir.[^1]
+k: Gasbedilenin geri verme ücreti **gasbedenindir**; geri vermek ona vâciptir.[^2]
+tb: Geri verme masrafı kimindir?
+| Mal | Masraf |
+| Âriyet | Alanın |
+| Kiralanan | Kiraya verenin |
+| Gasbedilen | Gasbedenin |
+ky: رد 5/682 | emsal ücret
+ky: هن 3/221 | gasbedilen
+bs: Ne zaman geri verilmiş sayılır?
+p: قَالَ: (وَإِذَا رَدَّ الدَّابَّةَ إِلَى اصْطَبْلِ مَالِكِهَا بَرِئَ) اسْتِحْسَانًا، وَالْقِيَاسُ أَنَّهُ لَا يَبْرَأُ؛ لِعَدَمِ الرَّدِّ إِلَى الْمَالِكِ. وَجْهُ الِاسْتِحْسَانِ أَنَّ الْعَادَةَ جَرَتْ بِالرَّدِّ إِلَى الِاصْطَبْلِ، فَإِنَّهُ لَوْ سَلَّمَهَا إِلَيْهِ رَدَّهَا إِلَى الِاصْطَبْلِ، وَالْمُعْتَادُ كَالْمَنْصُوصِ عَلَيْهِ.
+p: وَلَوْ كَانَ عَبْدًا، وَرَدَّهُ إِلَى دَارِ مَالِكِهِ - فَكَذَلِكَ. (وَكَذَا رَدُّ الثَّوْبِ إِلَى دَارِهِ)؛ لِمَا بَيَّنَّا. (وَ) لَوْ رَدَّ الْعَارِيَةَ (مَعَ مَنْ فِي عِيَالِهِ، أَوْ عَبْدِهِ، أَوْ أَجِيرِهِ الْخَاصِّ - بَرِئَ)؛ لِأَنَّهَا أَمَانَةٌ، فَصَارَتْ كَالْوَدِيعَةِ. وَكَذَا لَوْ رَدَّهَا إِلَى عَبْدِ الْمُعِيرِ، أَوْ مَنْ فِي عِيَالِهِ - بَرِئَ؛ لَأَنَّ الْمَالِكَ يَحْفَظُهَا بِهَؤُلَاءِ عَادَةً. وَقِيلَ: الْمُرَادُ بِالْعَبْدِ: الَّذِي يَقُومُ عَلَيْهَا.
+p: وَذَكَرَ فِي الْمُنْتَقَى: لَوْ كَانَتِ الْعَارِيَةُ شَيْئًا نَفِيسًا كَالْجَوْهَرِ وَنَحْوِهِ لَا يَبْرَأُ بِالرَّدِّ إِلَى هَؤُلَاءِ؛ لِأَنَّهُ لَمْ تَجْرِ الْعَادَةُ بِطَرْحِهِ فِي الدَّارِ وَتَسْلِيمِهِ إِلَى غِلْمَانِهِ، وَالْمُسْتَأْجِرُ فِي رَدِّ الْعَيْنِ الْمُسْتَأْجَرَةِ كَالْمُسْتَعِيرِ، وَفِي الْغَصْبِ لَا يَبْرَأُ فِي الْجَمِيعِ إِلَّا بِالرَّدِّ إِلَى مَالِكِهِ؛ لِأَنَّ ضَمَانَ الْغَصْبِ وَاجِبٌ فَلَا يَسْقُطُ إِلَّا بِالرَّدِّ إِلَى الْمَالِكِ أَوْ نَائِبِهِ حَقِيقَةً، بِخِلَافِ الْعَارِيَةِ؛ لِأَنَّهَا غَيْرُ مَضْمُونَةٍ.
+t: Müellif dedi ki: {Hayvanı mâlikinin ahırına geri verirse} istihsanen {kurtulur.} Kıyas kurtulmamasıdır, mâlike geri verilmemiştir. İstihsanın sebebi, âdetin ahıra geri vermek olmasıdır; ona teslim etse o da ahıra koyardı. Âdet olan, açıkça söylenmiş gibidir.
+t: ¶Köle olsa ve mâlikinin evine geri verse yine böyledir. {Elbiseyi evine geri vermek de böyledir.} Âriyeti {bakımı altındaki biriyle, kölesiyle veya kendisine özel işçisiyle} geri verirse {kurtulur}; emanettir, vedîa gibi olur. Verenin kölesine veya bakımı altındaki birine geri verirse de kurtulur; mâlik onu âdeten bunlarla korur. Köleden maksat, hayvana bakandır da denmiştir.
+t: ¶el-Müntekā’da şöyle denir: Âriyet mücevher gibi değerli bir şeyse bunlara vermekle kurtulmaz; onu evde bırakıp hizmetçilerine teslim etmek âdet olmamıştır. Kiracı, kiralananı geri vermede âriyet alan gibidir. Gaspta ise hepsinde ancak mâlikine geri vermekle kurtulur; gasbın tazmini vâciptir, ancak gerçekte mâlike veya vekiline geri vermekle düşer. Âriyet böyle değildir, tazminli değildir.
+k: Süresi geçmiş âriyeti **yabancı** biriyle gönderirse kurtulmaz; süresi içinde ise başkasına emanet bırakabilir, fetva buna göredir.[^1]
+k: Vedîa da mâlikin **evine** bırakmakla geri verilmiş olmaz; mâlik buna razı olsaydı zaten emanet bırakmazdı.[^2]
+ky: رد 5/683 | yabancıyla gönderme
+ky: هن 3/221 | vedîa
+oz: Âriyetten her vakit dönülebilir.
+oz: Bina ve ağaçta vakit belirlenmişse, erken dönmek mekruhtur ve ödemeyi gerektirir.
+oz: Ekin biçilinceye kadar emsal ücretle kalır.
+oz: Âriyetin geri verme masrafı alanındır.
+oz: Âdetçe konulduğu yere bırakmak geri vermektir; değerli eşya ve gasbedilen ise mâlike verilir.
+al: Bahçemi “ağaç dik” diye verdim, süre söylemedim. | İstediğin vakit söktürürsün, ödeme gerekmez.
+al: Beş yıl söyleyip ikinci yılda geri istedim. | Mekruhtur, kıymetini ödersin.
+al: Ödünç kitapta yanlış buldum. | Sahibinin hoş göreceğini biliyorsan düzeltirsin; asıl olan hoş görmesidir.
+al: Bisikleti komşunun avlusuna bıraktım, çalındı. | Âdet oraya bırakmaksa kurtulmuşsundur.
+s: Bina için veren niçin dönebilir? | Yararlar azar azar geçer | Arsa büyüktür | Şahit yoktur | Bina eskidir || Gelecek yarar henüz alınmamıştır.
+s: Ekin niçin beklenir? | Sonu bellidir | Kıymetlidir | Azdır | Kadı ister || Kısa sürede biçilir.
+s: Kiralananın masrafı niçin kiraya verenindir? | Ücret onundur | Zengindir | Mal ağırdır | Kiracı yoktur || Almanın yararı ona olmuştur.
+s: Gasbedilen niçin ancak mâlike verilir? | Tazmini vâciptir | Değerlidir | Uzaktır | Eskidir || Haksızlık ancak böyle kalkar.
+
+# 3-036
+## كِتَابُ الْغَصْبِ | Gasp: mânâsı ve geri verme borcu
+g: İzinsiz alınan eşya bozulursa ne ödenir? Bir malı kendisinin sanarak kullanan kişi de öder mi?
+bs: Gaspın mânâsı
+p: (كِتَابُ الْغَصْبِ) (وَهُوَ) فِي اللُّغَةِ: أَخْذُ الشَّيْءِ ظُلْمًا، يُقَالُ: غَصَبْتُهُ مِنْهُ، وَغَصَبْتُهُ عَلَيْهِ بِمَعْنًى، قَالَ تَعَالَى: ﴿يَأْخُذُ كُلَّ سَفِينَةٍ غَصْبًا﴾ أَيْ ظُلْمًا. وَيُسْتَعْمَلُ فِي كُلِّ شَيْءٍ، يُقَالُ: غَصَبْتُ وَلَدَهُ وَزَوْجَتَهُ. وَفِي الشَّرْعِ: (أَخْذُ مَالٍ مُتَقَوِّمٍ مُحْتَرِمٍ مَمْلُوكٍ لِلْغَيْرِ بِطَرِيقِ التَّعَدِّي)، وَاشْتَرَطَ أَبُو حَنِيفَةَ وَأَبُو يُوسُفَ كَوْنَ الْمَغْصُوبِ قَابِلًا لِلنَّقْلِ وَالتَّحْوِيلِ عَلَى وَجْهٍ يَتَضَمَّنُ تَفْوِيتَ يَدِ الْمَالِكِ.
+p: وَلَمْ يَشْتَرِطْ ذَلِكَ مُحَمَّدٌ. وَيَظْهَرُ فِي غَصْبِ الْعَقَارِ عَلَى مَا نُبَيِّنُهُ إِنْ شَاءَ اللَّهُ تَعَالَى. فَلَوِ اسْتَخْدَمَ مَمْلُوكَ غَيْرِهِ بِغَيْرِ أَمْرِهِ، أَوْ أَرْسَلَهُ فِي حَاجَتِهِ، أَوْ رَكِبَ دَابَّتَهُ، أَوْ حَمَلَ عَلَيْهَا، أَوْ سَاقَهَا، فَهَلَكَتْ - كَانَ غَاصِبًا؛ لِأَنَّهُ أَثْبَتَ الْيَدَ الْمُبْطِلَةَ الْمُفَوِّتَةَ.
+p: وَلَوْ جَلَسَ عَلَى بِسَاطِ الْغَيْرِ، أَوْ هَبَّتِ الرِّيحُ بِثَوْبِ إِنْسَانٍ، فَأَلْقَتْهُ فِي حِجْرِهِ - لَا يَكُونُ غَاصِبًا مَا لَمْ يَنْقُلْهُ أَوْ يُمْسِكْهُ، وَهُوَ تَصَرُّفٌ مَنْهِيٌّ عَنْهُ حَرَامٌ؛ لِكَوْنِهِ تَصَرُّفًا فِي مَالِ الْغَيْرِ بِغَيْرِ رِضَاهُ، قَالَ اللَّهُ تَعَالَى: ﴿لا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلا أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ﴾، وَلِأَنَّ حُرْمَةَ مَالِ الْمُسْلِمِ كَحُرْمَةِ دَمِهِ.
+t: {Gasp kitabı.} {O}, sözlükte bir şeyi zulümle almaktır; “gasabtühû minhü” ve “aleyhi” aynı mânâdadır. Allah Teâlâ, “Her gemiyi gasp olarak alır” buyurur, yani zulümle. Her şeyde kullanılır, “Çocuğunu ve karısını gasbettim” denir. Şeriatta {başkasının mülkü olan, değerli sayılan ve dokunulmaz bir malı haddi aşma yoluyla almaktır.} Ebû Hanîfe ve Ebû Yûsuf, gasbedilenin, mâlikin elini giderecek şekilde taşınabilir ve yeri değiştirilebilir olmasını şart koşmuştur;
+t: ¶Muhammed bunu şart koşmamıştır. İnşallah Teâlâ açıklayacağımız gibi, fark taşınmazın gasbında ortaya çıkar. Başkasının kölesini emri olmadan çalıştırsa veya ihtiyacına gönderse yahut hayvanına binse, yük vursa veya sürse de yok olsa gasbetmiş olur; mâlikin elini gideren haksız eli koymuştur.
+t: ¶Başkasının yaygısına oturursa veya rüzgâr birinin elbisesini kucağına atarsa, onu taşımadıkça veya tutmadıkça gasbetmiş olmaz. Gasp, yasaklanmış haram bir tasarruftur; başkasının malında rızası olmadan yapılır. Allah Teâlâ, “Mallarınızı aranızda haksızlıkla yemeyin; ancak karşılıklı rızanızla ticaret olması başkadır” buyurur. Ayrıca Müslümanın malının dokunulmazlığı kanınınki gibidir.
+k: Tarifteki kayıtlar şunları çıkarır: Leş **mal** değildir, Müslümanın şarabı **değerli** sayılmaz, harbînin malı **dokunulmaz** değildir, vedîa izinle alınmıştır.[^1]
+k: **Şâfiî** için yalnız el koymak yeter; farkı bahçenin meyvesi gibi artışlarda ortaya çıkar.[^2]
+or: 18:79 | يأخذ كل سفينة غصبا | Gasp sözünün “zulümle almak” mânâsını gösterir.
+or: 4:29 | لا تأكلوا أموالكم بينكم بالباطل | Başkasının malını rızası olmadan almanın haram oluşudur.
+ky: رد 6/179 | kayıtlar
+ky: رد 6/178 | Şâfiî
+bs: Günahı ve iki çeşidi
+p: قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ: دَمُهُ، وَعِرْضُهُ، وَمَالُهُ». وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا يَحِلُّ مَالُ امْرِئٍ مُسْلِمٍ إِلَّا بِطِيبِ نَفْسٍ مِنْهُ»، وَعَلَى حُرْمَتِهِ بِالْإِجْمَاعِ، وَهُوَ مِنَ الْمُحَرَّمَاتِ عَقْلًا؛ لِأَنَّ الظُّلْمَ حَرَامٌ عَقْلًا عَلَى مَا عُرِفَ فِي الْأُصُولِ.
+p: وَالْغَصْبُ عَلَى ضَرْبَيْنِ: أَحَدُهُمَا: لَا يَتَعَلَّقُ بِهِ إِثْمٌ، وَهُوَ مَا وَقَعَ عَنْ جَهْلٍ كَمَنْ أَتْلَفَ مَالَ الْغَيْرِ، وَهُوَ يَظُنُّ أَنَّهُ مِلْكُهُ. أَوْ مَلَكُهُ مِمَّنْ هُوَ فِي يَدِهِ، وَتَصَرَّفَ فِيهِ، وَاسْتَهْلَكَهُ، ثُمَّ ظَهَرَ أَنَّهُ لِغَيْرِ ذَلِكَ - فَلَا إِثْمَ عَلَيْهِ.
+p: قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «رُفِعَ عَنْ أُمَّتِي الْخَطَأُ وَالنِّسْيَانُ»، الْحَدِيثَ. مَعْنَاهُ الْإِثْمُ. وَالثَّانِي: يَتَعَلَّقُ بِهِ الْإِثْمُ، وَهُوَ مَا يَأْخُذُهُ عَلَى وَجْهِ التَّعَدِّي، فَإِنَّهُ يَأْثَمُ بِأَخْذِهِ وَإِمْسَاكِهِ.
+t: Hz. Peygamber, “Müslümanın her şeyi Müslümana haramdır: Kanı, ırzı ve malı” ve “Müslüman bir kişinin malı ancak gönül hoşluğuyla helâl olur” buyurmuştur. Haram olduğunda icmâ da vardır. Akılca da haramlardandır; usulde bilindiği gibi zulüm akılca haramdır.
+t: ¶Gasp iki çeşittir. Birine günah bağlanmaz; bilmeyerek olandır. Başkasının malını kendi mülkü sanıp telef eden veya malı elinde bulundurandan mülk edinip onda tasarruf eden ve tüketen, sonra malın başkasının olduğu ortaya çıkan kişi gibi; ona günah yoktur.
+t: ¶Hz. Peygamber, “Ümmetimden yanılma ve unutma kaldırıldı” buyurmuştur; mânâsı günahtır. İkincisine günah bağlanır; haddi aşarak aldığıdır. Onu almakla da tutmakla da günah işler.
+k: Bilmeyenden günah kalkar, **tazmin** kalkmaz; tazmin kul hakkıdır, kasta bağlı değildir.[^1]
+dk: “Ancak gönül hoşluğuyla helâl olur” hadisinin râvisi Ebû Hurre’yi Ebû Dâvûd güvenilir, İbn Maîn **zayıf** sayar.[^2]
+hd: muslim | كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ دَمُهُ وَمَالُهُ وَعِرْضُهُ | Malın dokunulmazlığı can ve ırzla birlikte anılır.
+ky: هن 4/296 | bilmeden alma
+ky: عر 2/466 | Ebû Hurre
+bs: Geri verme, misil ve kıymet
+p: قَالَ: (وَمَنْ غَصَبَ شَيْئًا فَعَلَيْهِ رَدُّهُ فِي مَكَانِ غَصْبِهِ)؛ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «عَلَى الْيَدِ مَا أَخَذْتَ حَتَّى تَرُدَّ»، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا يَأْخُذْ أَحَدُكُمْ مَتَاعَ أَخِيهِ لَا جَادًّا وَلَا لَاعِبًا، فَإِذَا أَخَذَ أَحَدُكُمْ عَصَا أَخِيهِ فَلْيَرُدَّهَا عَلَيْهِ»، وَلِأَنَّهُ يَجِبُ عَلَيْهِ رَفْعُ الظُّلْمِ، وَذَلِكَ بِمَا ذَكَرْنَا. وَيَرُدُّهُ فِي مَكَانِ غَصْبِهِ؛ لِأَنَّ الْقِيمَةَ تَتَفَاوَتُ بِتَفَاوُتِ الْأَمَاكِنِ، وَالْأَعْدَلُ مَا ذَكَرْنَا.
+p: قَالَ: (فَإِنْ هَلَكَ، وَهُوَ مِثْلِيٌّ - فَعَلَيْهِ مِثْلُهُ)، قَالَ تَعَالَى: ﴿فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ﴾. وَلِأَنَّ الْمِثْلَ أَعْدَلُ؛ لِوُجُودِ الْمَالِيَّةِ وَالْجِنْسِ. (وَإِنْ لَمْ يَكُنْ مِثْلِيًّا) كَالْحَيَوَانِ وَالْعَدَدِيِّ الْمُتَفَاوِتِ وَالْمَزْرُوعِ (فَعَلَيْهِ قِيمَتُهُ يَوْمَ غَصْبِهِ)؛ لِأَنَّ الْقِيمَةَ تَقُومُ مَقَامَ الْعَيْنِ مِنْ حَيْثُ الْمَالِيَّةِ عِنْدَ تَعَذُّرِ الْمُمَاثَلَةِ دَفْعًا لِلظُّلْمِ وَإِيصَالًا لِلْحَقِّ إِلَى مُسْتَحِقِّهِ بِقَدْرِ الْإِمْكَانِ.
+p: وَسَوَاءٌ عَجَزَ عَنْ رَدِّهِ بِفِعْلِهِ أَوْ فِعْلِ غَيْرِهِ، أَوْ بِآفَةٍ سَمَاوِيَّةٍ؛ لِأَنَّهُ بِالْغَصْبِ صَارَ مُتَعَدِّيًا، وَوَجَبَ عَلَيْهِ الرَّدُّ وَقَدِ امْتَنَعَ فَيَجِبُ الضَّمَانُ، وَتَجِبُ الْقِيمَةُ يَوْمَ الْغَصْبِ؛ لِأَنَّهُ السَّبَبُ، وَبِهِ يَدْخُلُ فِي ضَمَانِهِ. (وَإِنْ نَقَصَ ضَمِنَ النُّقْصَانَ) اعْتِبَارًا لِلْجُزْءِ بِالْكُلِّ.
+t: Müellif dedi ki: {Bir şeyi gasbedenin onu gasbettiği yerde geri vermesi gerekir}; Hz. Peygamber, “Alan el, geri verinceye kadar aldığından sorumludur” ve “Biriniz kardeşinin eşyasını ne ciddi ne şaka alsın; kardeşinin değneğini alan onu geri versin” buyurmuştur. Ayrıca zulmü kaldırması vâciptir, bu da andığımızla olur. Gasbettiği yerde geri verir; kıymet yerlerin değişmesiyle değişir, en âdili budur.
+t: ¶Müellif dedi ki: {Yok olursa ve misli bulunan bir malsa misli gerekir}; Allah Teâlâ, “Size saldırdığı kadarıyla siz de ona karşılık verin” buyurur. Misil en âdilidir, hem değer hem cins vardır. Hayvan, birbirinden farklı sayılan ve arşınla ölçülen gibi {misli yoksa gasbettiği günkü kıymeti gerekir}; benzerlik mümkün olmayınca zulmü gidermek, hakkı sahibine mümkün olduğunca ulaştırmak için kıymet değerde malın yerini tutar.
+t: ¶Geri vermekten kendi fiiliyle, başkasının fiiliyle veya gökten gelen bir âfetle âciz kalması eşittir; gasp ile haddi aşmış, geri vermek ona vâcip olmuştu, mümkün olmayınca tazmin gerekir. Gasp günkü kıymet vâciptir; sebep odur, malı tazminine onunla girer. Parçayı bütüne kıyasla {eksilirse eksileni öder.}
+k: Malı, mâlik **bilmese de** kesesine geri koymak yeter; hibe veya satış adıyla vermek de böyledir.[^1]
+k: Çarşıda, önemli bir fark olmadan benzeri bulunan mal **misli** sayılır; bulunmayan kıymetle ödenir.[^2]
+k: Pazar **fiyatının** düşmesi, gasp yerinde geri verilirse ödenmez; parça eksilmemiştir, rağbet azalmıştır.[^3]
+or: 2:194 | فاعتدوا عليه بمثل ما اعتدى عليكم | Misli bulunan malda misil ödemenin delilidir.
+hd: abudawud | عَلَى الْيَدِ مَا أَخَذَتْ حَتَّى تُؤَدِّيَ | Şerhteki “geri verinceye kadar” yerine kitaplarda “eda edinceye kadar” geçer, mânâ birdir.
+hd: abudawud | لاَ يَأْخُذَنَّ أَحَدُكُمْ مَتَاعَ أَخِيهِ لاَعِبًا وَلاَ جَادًّا | Şaka da olsa izinsiz almanın yasağıdır.
+ky: رد 6/182 | bilmeden geri verme
+ky: رد 6/185 | misli mal
+ky: هن 4/298 | fiyat düşmesi
+bs: Misli piyasada kalmazsa
+p: (و) أَمَّا الْمِثْلِيُّ (إِذَا انْقَطَعَ تَجِبُ قِيمَتُهُ يَوْمَ الْقَضَاءِ ‹سم›) عِنْدَ أَبِي حَنِيفَةَ. وَقَالَ أَبُو يُوسُفَ: يَوْمَ الْغَصْبِ. وَقَالَ مُحَمَّدٌ: يَوْمَ الِانْقِطَاعِ؛ لِأَنَّ الْوَاجِبَ الْمِثْلُ، وَيَنْتَقِلُ إِلَى الْقِيمَةِ بِالِانْقِطَاعِ فَيُعْتَبَرُ يَوْمَئَذٍ. وَلِأَبِي يُوسُفَ: أَنَّهُ لَمَّا انْقَطَعَ الْتَحَقَ بِذَوَاتِ الْقِيَمِ، فَتُعْتَبَرُ قِيمَتُهُ؛ إِذْ هُوَ السَّبَبُ الْمُوجِبُ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ الِانْتِقَالَ بِقَضَاءِ الْقَاضِي لَا بِالِانْقِطَاعِ حَتَّى لَوْ لَمْ يَتَخَاصَمَا حَتَّى عَادَ الْمِثْلُ وَجَبَ. فَإِذَا قَضَى الْقَاضِي تُعْتَبَرُ الْقِيمَةُ عِنْدَهُ بِخِلَافِ ذَوَاتِ الْقِيَمِ؛ لِأَنَّهُ مُطَالَبٌ بِهَا مِنْ وَقْتِ وُجُودِ السَّبَبِ وَهُوَ الْغَصْبُ، فَتُعْتَبَرُ قِيمَتُهُ عِنْدَ السَّبَبِ.
+t: {Misli bulunan malın benzeri kesilirse} Ebû Hanîfe’ye göre {hüküm günkü kıymeti vâciptir ‹سم›.} Ebû Yûsuf der ki: Gasp günkü kıymeti. Muhammed der ki: Kesildiği günkü kıymeti; vâcip olan misildir, kesilmekle kıymete geçer, o gün gözetilir. Ebû Yûsuf’un delili şudur: Kesilince kıymetle ödenen mallara katılmıştır, sebep gününün kıymeti gözetilir; gerektiren sebep odur.
+t: ¶Ebû Hanîfe’nin delili şudur: Geçiş kesilmekle değil kadının hükmüyle olur; davalaşmadan misil yeniden bulunsa misil vâcip olurdu. Kadı hükmedince o günkü kıymet gözetilir. Kıymetle ödenen mallar böyle değildir; onlardan, sebebin bulunduğu vakitten, yani gasptan itibaren kıymet istenir, sebep günkü kıymet gözetilir.
+k: **Harfler.** ‹سم› kıymetin hangi güne göre ölçüleceği, Ebû Yûsuf gasp gününü, Muhammed kesildiği günü alır: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Benzerin kesilmesi, evlerde bulunsa da satıldığı **çarşıda** bulunmamasıdır.[^1]
+kd: Fetva metni Ebû Hanîfe’nin görüşünü verir; Kuhistânî **Muhammed’in** görüşünü tercih eder.[^1]
+tb: Hangi günün kıymeti?
+| Mal | Kıymet günü |
+| Kıymetle ödenen | Gasp günü |
+| Misli kesilen: Ebû Hanîfe | Hüküm günü |
+| Misli kesilen: Ebû Yûsuf | Gasp günü |
+| Misli kesilen: Muhammed | Kesildiği gün |
+ky: رد 6/183 | kıymet günü
+oz: Gasp, başkasının dokunulmaz malını rızası olmadan almaktır.
+oz: Bilmeden alan günaha girmez, fakat tazmin eder.
+oz: Önce malın kendisi, gasbedildiği yerde geri verilir.
+oz: Yok olan malın misli varsa misli, yoksa gasp günkü kıymeti ödenir.
+oz: Gökten gelen âfetle yok olsa da gasbeden öder.
+al: Şaka olsun diye arkadaşımın telefonunu aldım, düştü kırıldı. | Tazmin edersin, şaka hükmü değiştirmez.
+al: Yanlışlıkla başkasının ayakkabısıyla çıktım. | Günah yoktur; geri verir, kaybolursa ödersin.
+al: Aldığım on kilo unu geri verirken fiyat arttı. | On kilo un verirsin, fiyatına bakılmaz.
+al: İzinsiz kullandığım arabaya yıldırım düştü. | Gasbettiğin günkü kıymetini ödersin.
+s: Misil niçin kıymetten önce gelir? | Değer ve cins birliktedir | Ucuzdur | Kolaydır | Herkeste vardır || En âdil karşılık odur.
+s: Gasp niçin yerinde geri verilir? | Kıymet yerle değişir | Şahit oradadır | Mal ağırdır | Kadı oradadır || Eksiklik böyle önlenir.
+s: Âfetle yok olan niçin ödenir? | Geri verme borcu gasp ile doğmuştur | Mal azdır | Gasbeden zengindir | Mâlik gâibdir || Sebep haksız almadır.
+s: Kıymetle ödenende niçin gasp günü alınır? | Tazmin sebebi o gündür | Fiyat düşer | Kadı böyle ister | Şahit vardır || Kıymet o anda borçlanılmıştır.
+
+# 3-037
+## غَصْبُ الْعَقَارِ وَنُقْصَانُ الْمَغْصُوبِ | Yok olma iddiası, taşınmaz ve eksilen mal
+g: Gasbeden “Mal yok oldu” derse ona inanılır mı? İzinsiz oturulan ev selden yıkılırsa ödenir mi? İzinsiz ekilen tarlanın kazancı kimindir?
+bs: Yok oldu iddiası ve mülke geçiş
+p: قَالَ: (وَإِنِ ادَّعَى الْهَلَاكَ حَبَسَهُ الْحَاكِمُ مُدَّةً يَعْلَمُ أَنَّهَا لَوْ كَانَتْ بَاقِيَةً أَظْهَرَهَا، ثُمَّ يَقْضِي عَلَيْهِ بِبَدَلِهَا)؛ لَأَنَّ الظَّاهِرَ بَقَاؤُهَا، وَقَدِ ادَّعَى خِلَافَهُ. وَنَظِيرُهُ إِذَا طُولِبَ بِثَمَنِ الْمَبِيعِ، فَادَّعَى الْإِفْلَاسَ، وَقَدْ مَرَّ فِي الْحَجْرِ، فَإِذَا حُبِسَ الْمُدَّةَ الْمَذْكُورَةَ قَضَى عَلَيْهِ بِالْبَدَلِ؛ لِمَا مَرَّ.
+p: قَالَ: (وَالْقَوْلُ فِي الْقِيمَةِ قَوْلُ الْغَاصِبِ مَعَ يَمِينِهِ)؛ لِأَنَّهُ يُنْكِرُ الزِّيَادَةَ، وَإِنْ أَقَامَ الْمَالِكُ الْبَيِّنَةَ عَلَى الزِّيَادَةِ قَضَى بِهَا؛ لِأَنَّهَا حُجَّةٌ مُلْزِمَةٌ. قَالَ: (فَإِذَا قُضِيَ عَلَيْهِ بِالْقِيمَةِ مَلَكَهُ مُسْتَنِدًا إِلَى وَقْتِ الْغَصْبِ)؛ لِأَنَّهُ قَابِلٌ لِلنَّقْلِ مِنْ مِلْكٍ إِلَى مِلْكٍ، وَقَدْ مَلَكَ الْمَالِكُ بَدَلَهُ فَيَمْلِكُ الْغَاصِبُ الْمُبْدَلَ؛ لِئَلَّا يَجْتَمِعَ الْبَدَلُ وَالْمُبْدَلُ فِي مِلْكٍ وَاحِدٍ دَفْعًا لِلضَّرَرِ عَنْهُ.
+p: (وَتَسْلَمُ لَهُ الْأَكْسَابُ)؛ لِلتَّبَعِيَّةِ، (وَلَا تَسْلَمُ لَهُ الْأَوْلَادُ)؛ لِأَنَّ تَبَعِيَّتَهُمْ فَوْقَ تَبَعِيَّةِ الْأَكْسَابِ؛ أَلَا يُرَى أَنَّ وَلَدَ الْمُدَبَّرِ وَالْمُكَاتِبِ مُدَبَّرٌ وَمَكَاتِبٌ، وَلَا تَكُونُ أَكْسَابُهُمَا مُدَبَّرًا وَمُكَاتِبًا؟ قَالَ: (فَإِذَا ظَهَرَتِ الْعَيْنُ، وَقِيمَتُهَا أَكْثَرُ، وَقَدْ ضَمِنَهَا بِنُكُولِهِ أَوْ بِالْبَيِّنَةِ أَوْ بِقَوْلِ الْمَالِكِ - سَلِمَتْ لِلْغَاصِبِ)؛ لِأَنَّهُ مَلَكَهَا بِرِضَى الْمَالِكِ حَيْثُ ادَّعَى هَذَا الْقَدْرَ.
+p: (وَإِنْ ضَمِنَهَا بِيَمِينِهِ فَالْمَالِكُ إِنْ شَاءَ أَمْضَى الضَّمَانَ، وَإِنْ شَاءَ أَخَذَ الْعَيْنَ وَرَدَّ الْعِوَضَ)؛ لِأَنَّهُ مَا رَضِيَ بِهِ، وَإِنَّمَا أَخَذَهُ؛ لِعَجْزِهِ عَنِ الْوُصُولِ إِلَى كَمَالِ حَقِّهِ كَالْمُكْرَهِ. وَكَذَا لَوْ ظَهَرَ وَقِيمَتُهُ مِثْلُ مَا ضَمِنَ أَوْ أَقَلُّ؛ لِأَنَّهُ لَمْ يَرْضَ حَيْثُ لَمْ يُعْطِهِ مَا ادَّعَاهُ، فَيَثْبُتُ لَهُ الْخِيَارُ.
+t: Müellif dedi ki: {Yok olduğunu iddia ederse, hâkim onu, dursaydı ortaya çıkaracağı bilinecek kadar hapseder, sonra bedeline hükmeder}; görünen, malın durmasıdır, o aksini iddia etmiştir. Benzeri, satılan malın bedeli istenince iflâs iddia etmesidir, Hacir’de geçti. Anılan süre hapsedilince, geçen sebeple bedele hükmeder.
+t: ¶Müellif dedi ki: {Kıymette söz yeminiyle gasbedenindir}, fazlayı inkâr eder. Mâlik fazlaya delil getirirse ona hükmeder, bağlayıcı delildir. Müellif dedi ki: {Kıymete hükmedilince, gasp vaktine dayanarak ona mâlik olur}; mal mülkten mülke geçebilir, mâlik bedeline mâlik olmuştur. Ondan zararı gidermek ve bedelle karşılığı bir mülkte birleşmesin diye gasbeden de malın kendisine mâlik olur.
+t: ¶Bağlı oldukları için {kazançlar ona kalır; çocuklar ona kalmaz}, onların bağlılığı kazançlardan üstündür. Müdebberin ve mükâtebin çocuğu müdebber ve mükâtebdir, kazançları ise müdebber ve mükâteb olmaz. Müellif dedi ki: {Mal ortaya çıkar, kıymeti daha çoktur ve yeminden kaçınmasıyla, delille veya mâlikin sözüyle tazmin etmişse gasbedene kalır}; mâlikin rızasıyla mâlik olmuştur, o bu kadarını iddia etmişti.
+t: ¶{Yeminiyle tazmin etmişse mâlik dilerse tazmini geçerli bırakır, dilerse malı alıp karşılığı geri verir}; buna razı olmamış, zorlanan gibi hakkının tamamına ulaşamadığı için almıştır. Mal ortaya çıkıp kıymeti ödenen kadar veya az olsa da böyledir; iddia ettiği ona verilmediğinden razı olmamıştır, seçme hakkı sabit olur.
+k: **Şâfiî’ye** göre gasbeden ödemekle mâlik olmaz; haksızlık mülke sebep olamaz.[^1]
+kd: Mal ortaya çıkınca ödenen kadar veya az ettiğinde seçim hakkı **daha sahih** görüştür; Kerhî bunu vermez.[^2]
+ky: هن 4/302 | Şâfiî
+ky: هن 4/303 | seçme hakkı
+bs: Taşınmazın gasbı
+p: قَالَ: (وَيَضْمَنُ مَا نَقَصَ الْعَقَارُ بِفِعْلِهِ، وَلَا يَضْمَنُهُ لَوْ هَلَكَ ‹م›). وَقَالَ مُحَمَّدٌ: يَضْمَنُ الْعَقَارَ بِالْغَصْبِ. وَصُورَتُهُ: أَنَّ مَنْ سَكَنَ دَارَ غَيْرِهِ، أَوْ زَرَعَ أَرْضَ غَيْرِهِ بِغَيْرِ إِذْنِهِ، ثُمَّ خَرِبَتِ الدَّارُ أَوْ غَرِقَ الْعَقَارُ - لِمُحَمَّدٍ أَنَّهُ تَحَقَّقَتِ الْيَدُ الْعَادِيَةُ، وَيَلْزَمُ مِنْ ذَلِكَ زَوَالُ يَدِ الْمَالِكِ؛ لِأَنَّ اجْتِمَاعَ الْيَدَيْنِ فِي مَحَلٍّ وَاحِدٍ فِي زَمَانٍ وَاحِدٍ مُحَالٌ، فَتَحَقَّقَ الْغَصْبُ.
+p: وَلِأَنَّ كُلَّ حُكْمٍ يَتَعَلَّقُ بِالنَّقْلِ فِيمَا يُنْقَلُ يَتَعَلَّقُ بِالتَّخْلِيَةِ فِيمَا لَا يُنْقَلُ كَدُخُولِ الْمَبِيعِ فِي ضَمَانِ الْمُشْتَرِي. وَلَهُمَا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ غَصَبَ شِبْرًا مِنْ أَرْضٍ طَوَّقَهُ اللَّهُ تَعَالَى مِنْ سَبْعِ أَرَضِينَ»، وَالنَّبِيُّ ﷺ ذَكَرَ الْجَزَاءَ فِي غَصْبِ الْعَقَارِ، وَلَمْ يَذْكُرِ الضَّمَانَ، وَلَوْ وَجَبَ لَذَكَرَهُ.
+p: وَلِأَنَّ هَذَا تَصَرُّفٌ فِي الْمَالِكِ؛ لِأَنَّ الْعَقَارَ لَمْ يَزُلْ عَنْ مَكَانِهِ الَّذِي كَانَتْ يَدُ الْمَالِكِ ثَابِتَةً عَلَيْهِ، وَالتَّصَرُّفُ فِي الْمَالِكِ لَا يُوجِبُ الضَّمَانَ كَمَا لَوْ مَنَعَهُ عَنْ حِفْظِ مَالِهِ حَتَّى هَلَكَ، وَلِأَنَّ مَا لَا يَجِبُ الْقَطْعُ بِسَرِقَتِهِ لَا يَتَعَلَّقُ بِهِ ضَمَانُ الْغَصْبِ كَالْحُرِّ. وَأَمَّا إِذَا هَدَمَ الْبِنَاءَ، وَحَفَرَ الْأَرْضَ - فَيَضْمَنُ؛ لِأَنَّهُ وُجِدَ مِنْهُ النَّقْلُ وَالتَّحْوِيلُ، وَأَنَّهُ إِتْلَافٌ.
+p: وَيَضْمَنُ بِالْإِتْلَافِ مَا لَا يَضْمَنُ بِالْغَصْبِ كَالْحُرِّ. وَمَا انْهَدَمَ بِسُكْنَاهُ فَقَدْ تَلِفَ بِفِعْلِهِ، وَالْعَقَارُ يُضْمَنُ بِالْإِتْلَافِ وَإِنْ لَمْ يُضْمَنْ بِالْغَصْبِ، وَلِأَنَّهُ تَصَرُّفٌ فِي الْعَيْنِ. (فَإِنْ نَقَصَ بِالزِّرَاعَةِ يَضْمَنُ النُّقْصَانَ)؛ لِمَا مَرَّ، (وَيَأْخُذُ رَأْسَ مَالِهِ وَيَتَصَدَّقُ بِالْفَضْلِ). مَعْنَاهُ: يَأْخُذُ مِنَ الزَّرْعِ مَا أَخْرَجَ عَلَيْهِ مِنَ الْبَذْرِ وَغَيْرِهِ، وَيَتَصَدَّقُ بِالْفَضْلِ.
+t: Müellif dedi ki: {Taşınmazda kendi fiiliyle eksileni tazmin eder, yok olursa tazmin etmez ‹م›.} Muhammed der ki: Taşınmazı gasp ile tazmin eder. Şekli, izinsiz başkasının evinde oturması veya tarlasını ekmesi, sonra evin harap olması yahut taşınmazın su altında kalmasıdır. Muhammed’in delili şudur: Haddi aşan el gerçekleşmiştir, bundan mâlikin elinin gitmesi gerekir; bir yerde bir anda iki elin birleşmesi imkânsızdır, gasp gerçekleşir.
+t: ¶Ayrıca taşınanda taşımaya bağlanan her hüküm, taşınmayanda serbest bırakmaya bağlanır; satılanın müşterinin tazminine girmesi gibi. İkisinin delili Hz. Peygamber’in, “Kim bir karış yer gasbederse Allah Teâlâ onu yedi kat yerden boynuna dolar” sözüdür. Hz. Peygamber taşınmazın gasbında cezayı anmış, tazmini anmamıştır; vâcip olsaydı anardı.
+t: ¶Ayrıca bu, mâlikte tasarruftur; taşınmaz, mâlikin elinin bulunduğu yerden ayrılmamıştır. Mâlikte tasarruf tazmini gerektirmez; malını korumaktan engelleyip malın yok olması gibi. Ayrıca çalınması el kesmeyi gerektirmeyene, hür kişi gibi, gasp tazmini bağlanmaz. Binayı yıkar veya yeri kazarsa tazmin eder; taşıma ve yer değiştirme bulunmuştur, telef etmedir.
+t: ¶Hür kişi gibi, gasp ile tazmin edilmeyen telef etmeyle tazmin edilir. Oturmasıyla yıkılan onun fiiliyle telef olmuştur; gasp ile tazmin edilmese de taşınmaz telef etmeyle tazmin edilir, malın kendisinde tasarruftur. Geçen sebeple {ekmekle eksilirse eksileni tazmin eder, anaparasını alır, fazlasını sadaka eder.} Mânâsı şudur: Ekinden, harcadığı tohum ve başkasını alır, fazlasını sadaka eder.
+k: **Harfler.** ‹م› taşınmaz yok olunca tazmin, Muhammed’e göre gerekir: **Muhammed** ayrılır.
+kd: et-Tashîh taşınmazda **ikisinin** görüşünü sahih sayar.[^1] Fetva metni **vakıf** taşınmazda Muhammed’in sözüyle tazmine fetva verildiğini söyler.[^2]
+dk: Hadis “gasbederse” lafzıyla **bulunamamıştır**; sahih rivayetlerde “haksız alırsa”, “zulmederse” geçer.[^3]
+hd: muslim | مَنْ أَخَذَ شِبْرًا مِنَ الأَرْضِ ظُلْمًا فَإِنَّهُ يُطَوَّقُهُ يَوْمَ الْقِيَامَةِ مِنْ سَبْعِ أَرَضِينَ | Şerhteki “kim gasbederse” sözüyle aynı mânâdadır.
+ky: تص 299 | taşınmaz
+ky: رد 6/186 | vakıf
+ky: عر 2/468 | lafız
+bs: Gasp ile elde edilen kazanç
+p: (وَكَذَا الْمُودَعُ وَالْمُسْتَعِيرُ إِذَا تَصَرَّفَا، وَرَبِحَا - تَصَدَّقَا بِالْفَضْلِ ‹س›)، وَقَالَ أَبُو يُوسُفَ: يَطِيبُ لَهُ الْفَضْلُ؛ لِأَنَّهُ حَصَلَ فِي ضَمَانِهِ؛ لِمِلْكِهِ الْأَصْلَ ظَاهِرًا؛ فَإِنَّ الْمَضْمُونَاتِ تُمَلَّكُ بِأَدَاءِ الضَّمَانِ مُسْتَنِدًا عَلَى مَا تَقَدَّمَ. وَلَهُمَا أَنَّهُ حَصَلَ بِسَبَبٍ خَبِيثٍ، وَهُوَ التَّصَرُّفُ فِي مِلْكِ الْغَيْرِ، وَالْفَرْعُ يَحْصُلُ عَلَى صِفَةِ الْأَصْلِ، وَالْمِلْكُ الْخَبِيثُ سَبِيلُهُ التَّصَدُّقُ بِهِ، وَلَوْ صَرَفَهُ فِي حَاجَةِ نَفْسِهِ جَازَ.
+p: ثُمَّ إِنْ كَانَ غَنِيًّا تَصَدَّقَ بِمِثْلِهِ، وَإِنْ كَانَ فَقِيرًا لَا يَتَصَدَّقُ. وَلَوْ لَقِيَ الْمَالِكُ الْغَاصِبَ فِي غَيْرِ بَلَدِ الْغَصْبِ، فَطَالَبَهُ بِالْمَغْصُوبِ - فَإِنْ كَانَ دَرَاهِمَ أَوْ دَنَانِيرَ دَفَعَهَا إِلَيْهِ؛ لِأَنَّهَا ثَمَنٌ فِي جَمِيعِ الْبِلَادِ، وَإِنْ كَانَتْ عَيْنًا وَهِيَ قَائِمَةٌ فِي يَدِهِ أُمِرَ بِتَسْلِيمِهَا إِلَيْهِ إِنْ كَانَتْ قِيمَتُهَا فِي الْمَوْضِعَيْنِ سَوَاءً؛
+p: لِأَنَّهُ لَا ضَرَرَ فِيهِ عَلَى الْمَالِكِ، وَإِنْ كَانَتْ قِيمَتُهُ أَقَلَّ مِنْ بَلَدِ الْغَصْبِ فَإِنْ شَاءَ أَخَذَهُ، وَإِنْ شَاءَ طَالَبَهُ بِالْقِيمَةِ، وَإِنْ شَاءَ صَبَرَ؛ لِيَأْخُذَهُ فِي بَلَدِهِ؛ لِأَنَّ نُقْصَانَ السِّعْرِ بِنَقْلِهِ فَيُخَيَّرُ الْمَالِكُ، بِخِلَافِ تَغَيُّرِ السِّعْرِ فِي بَلَدِ الْغَصْبِ؛ لِأَنَّهُ لَا بِصُنْعِهِ بَلْ بِقِلَّةِ الرَّغَبَاتِ.
+p: وَإِنْ لَمْ يَكُنْ فِي يَدِهِ وَقِيمَتِهِ أَقَلَّ فَالْمَالِكُ إِنْ شَاءَ أَخَذَ مِثْلَهُ إِنْ كَانَ مِثْلِيًّا أَوْ قِيمَتَهُ بِبَلَدِ الْغَصْبِ، أَوْ يَصْبِرُ؛ لِيَأْخُذَ مِثْلَهُ فِي بَلَدِهِ. وَإِنْ كَانَتْ قِيمَتُهُ هُنَا أَكْثَرَ فَالْغَاصِبُ إِنْ شَاءَ أَعْطَاهُ مِثْلَهُ أَوْ قِيمَتَهُ؛ لِأَنَّهُ هُوَ الَّذِي يَتَضَرَّرُ بِالدَّفْعِ. وَإِنْ كَانَتِ الْقِيمَةُ سَوَاءً فَلِلْمَالِكِ أَنْ يُطَالِبَ بِالْمِثْلِ؛ لِأَنَّهُ لَا ضَرَرَ عَلَى أَحَدٍ.
+t: {Emanetçi ve âriyet alan tasarruf edip kâr ederse yine böyledir, fazlasını sadaka ederler ‹س›.} Ebû Yûsuf der ki: Fazlası ona helâldir; tazmininde meydana gelmiştir, asla görünüşte mâliktir, tazmin edilenlere geçtiği gibi tazmini ödemekle geriye dayalı mâlik olunur. İkisinin delili şudur: Kötü bir sebeple, başkasının mülkünde tasarrufla meydana gelmiştir; dal, aslın sıfatıyla oluşur. Kötü mülkün yolu sadaka etmektir. Kendi ihtiyacına harcarsa câizdir;
+t: ¶sonra zenginse mislini sadaka eder, fakirse etmez. Mâlik gasbedenle gasp beldesinden başka yerde karşılaşıp malını isterse: Dirhem veya dinarsa ona verir, bunlar bütün beldelerde bedeldir. Elinde duran bir malsa, kıymeti iki yerde eşitse teslimiyle emredilir;
+t: ¶bunda mâlike zarar yoktur. Kıymeti gasp beldesindekinden azsa dilerse alır, dilerse kıymetini ister, dilerse kendi beldesinde almak için bekler; fiyatın düşmesi onun taşımasıyladır, mâlik seçer. Gasp beldesinde fiyatın değişmesi başkadır; onun fiiliyle değil rağbetin azalmasıyladır.
+t: ¶Mal elinde değil ve buradaki kıymeti azsa, mâlik dilerse misli varsa mislini, yoksa gasp beldesindeki kıymetini alır yahut beldesinde mislini almak için bekler. Buradaki kıymeti çoksa gasbeden dilerse mislini, dilerse kıymetini verir; vermekle zarar görecek olan odur. Kıymet eşitse mâlik misli isteyebilir; kimseye zarar yoktur.
+k: **Harfler.** ‹س› fazla kazancı sadaka etmek, Ebû Yûsuf’a göre gerekmez, kazanç helâldir: **Ebû Yûsuf** ayrılır.
+kd: Fetva metni sadaka etmeyi, **gösterilince belirlenen** mallara ve gasbedilen parayı gösterip onu ödeyerek yapılan alışverişe bağlar.[^1] Kerhî’nin bu ölçüsüne, haram çoğaldığı için fetva verenler de vardır.[^2]
+tb: Mal, gasp beldesi dışında istenirse
+| Hâl | Kim seçer |
+| Duruyor, kıymet eşit | Mal teslim edilir |
+| Duruyor, burada az | Mâlik |
+| Elinde yok, burada az | Mâlik |
+| Elinde yok, burada çok | Gasbeden |
+ky: رد 6/189 | belirlenen mal
+ky: رد 6/190 | Kerhî’nin ölçüsü
+bs: Ayıp ve kendiliğinden değişme
+p: وَلَوْ تَعَيَّبَ فِي يَدِ الْغَاصِبِ رَدَّهُ مَعَ قِيمَةِ النُّقْصَانِ، فَيُقَوَّمُ صَحِيحًا، وَيُقَوَّمُ وَبِهِ عَيْبٌ - فَيَضْمَنُ ذَلِكَ، هَذَا فِي غَيْرِ الرِّبَوِيَّاتِ؛ لِأَنَّ لِلْجَوْدَةِ قِيمَةً فِيهَا. فَأَمَّا الرِّبَوِيَّاتُ إِنْ شَاءَ أَخَذَهُ بِعَيْبِهِ، وَإِنْ شَاءَ ضَمَّنَهُ قِيمَتَهُ صَحِيحًا مِنْ غَيْرِ جِنْسِهِ، وَتَرَكَهُ؛ لِأَنَّ الْجَوْدَةَ لَا قِيمَةَ لَهَا عِنْدَ الْمُقَابَلَةِ بِالْجِنْسِ عَلَى مَا عُرِفَ.
+p: وَآنِيَةُ الصُّفْرِ وَالرَّصَاصِ إِنْ بِيعَتْ وَزْنًا مِنَ الرِّبَوِيَّاتِ وَعَدَدًا لَا. وَلَوْ غَصَبَ عِنَبًا فَصَارَ زَبِيبًا، أَوْ عَصِيرًا فَصَارَ خَلًّا، أَوْ رُطَبًا فَصَارَ تَمْرًا - فَالْمَالِكُ إِنْ شَاءَ أَخَذَ عَيْنَهُ، وَإِنْ شَاءَ ضَمَّنَهُ مِثْلَهُ. وَلَوْ غَصَبَ عَبْدًا أَوْ جَارِيَةً صَغِيرَةً، فَكَبِرَ - أَخَذَهُ، وَلَا شَيْءَ لِلْغَاصِبِ مِنَ النَّفَقَةِ.
+p: قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ وَجَدَ عَيْنَ مَالِهِ فَهُوَ أَحَقُّ بِهِ». وَلَوْ كَانَ شَابًّا فَصَارَ شَيْخًا، أَوْ شَابَّةً فَصَارَتْ عَجُوزًا - ضَمِنَ النُّقْصَانَ. وَالشَّلَلُ وَالْعَرَجُ وَذَهَابُ السَّمْعِ وَالْبَصَرِ وَنِسْيَانُ الْحِرْفَةِ وَالْقُرْآنِ وَالسَّرِقَةُ وَالْإِبَاقُ وَالْجُنُونُ وَالزِّنَا عَيْبٌ يُوجِبُ النُّقْصَانَ إِنْ حَدَثَتْ عِنْدَ الْغَاصِبِ ضَمِنَهَا.
+t: Gasbedenin elinde ayıplanırsa onu eksilenin kıymetiyle geri verir; sağlam ve ayıplı hâliyle kıymeti ölçülür, farkı tazmin eder. Bu, ribâ girmeyen mallardadır, onlarda iyiliğin değeri vardır. Ribâ giren mallarda ise dilerse ayıbıyla alır, dilerse cinsinden başkasıyla sağlam kıymetini tazmin ettirip bırakır; bilindiği gibi, cinsiyle karşılaşınca iyiliğin değeri yoktur.
+t: ¶Pirinç ve kurşun kap tartıyla satılırsa ribâ girenlerdendir, sayıyla satılırsa değildir. Üzüm gasbedip kuru üzüm, şıra gasbedip sirke, yaş hurma gasbedip kuru hurma olursa, mâlik dilerse malın kendisini alır, dilerse mislini tazmin ettirir. Küçük bir köle veya cariye gasbedip büyürse onu alır, gasbedene nafakadan bir şey yoktur;
+t: ¶Hz. Peygamber, “Malının kendisini bulan ona daha hak sahibidir” buyurmuştur. Genç erkek yaşlanır veya genç kadın kocarsa eksileni tazmin eder. Çolaklık, topallık, işitme ve görmenin gitmesi, sanatı ve Kur’ân’ı unutma, hırsızlık, kaçma, delilik ve zina eksilmeyi gerektiren ayıptır; gasbedenin yanında meydana gelirse tazmin eder.
+k: Ayıplı ribâ malında hem malı hem farkı almak **ribâya** götürdüğü için verilmez.[^1]
+ky: هن 4/298 | ribâ malı
+oz: Yok oldu diyen, durumu anlaşılıncaya kadar hapsedilir, sonra bedele hükmedilir.
+oz: Bedeli ödeyen mala gasp vaktinden mâlik olur.
+oz: Taşınmaz, Ebû Hanîfe ve Ebû Yûsuf’a göre âfetle yok olunca ödenmez; fiille eksilen herkese göre ödenir.
+oz: Haksız tasarrufun fazla kazancı sadaka edilir.
+oz: Elinde ayıplanan mal, eksilenin bedeliyle geri verilir.
+al: Boş evde izinsiz oturdum, deprem yıktı. | İkisine göre ödemezsin, Muhammed’e göre ödersin; vakıf eviyse fetva ödemeyedir.
+al: Başkasının tarlasını izinsiz ektim. | Tarlada eksileni ödersin, masrafını alır, fazlasını sadaka edersin.
+al: Çalınan bisikletim paslı olarak bulundu. | Bisikleti ve eksilen kıymetini alırsın.
+al: Bana kıymeti ödendi, sonra telefonum bulundu. | Kendi söylediğin kıymetle ödendiyse geri isteyemezsin; onun yeminiyle ödendiyse seçersin.
+s: Hâkim niçin hapseder? | Görünen, malın durmasıdır | Ceza içindir | Borç çoktur | Mâlik ister || Gasbeden aksini iddia eder.
+s: Oturmakla yıkılan niçin tazmin edilir? | Telef etmektir | Gasptır | Ev eskidir | Vakıftır || Zarar onun fiiliyledir.
+s: Fazla kazanç niçin sadaka edilir? | Kötü sebeple olmuştur | Azdır | Mâlik ister | Zekâttır || Dal aslın sıfatını alır.
+s: Çocuk ile kazanç niçin ayrılır? | Çocuğun bağlılığı daha güçlüdür | Kazanç azdır | Çocuk küçüktür | Kazanç haramdır || Çocuk annenin hükmünü taşır.
+
+# 3-038
+## تَغَيُّرُ الْمَغْصُوبِ بِفِعْلِ الْغَاصِبِ | Gasbedilenin işlenmesi ve yaralanan hayvan
+g: Gasbedilen buğday un, demir kılıç yapılırsa kimin olur? Başkasının elbisesini yırtan ne öder?
+bs: Adı ve yararı değişen mal
+p: قَالَ: (وَإِذَا تَغَيَّرَ الْمَغْصُوبُ بِفِعْلِ الْغَاصِبِ حَتَّى زَالَ اسْمُهُ وَأَكْثَرُ مَنَافِعِهِ مَلَكَهُ وَضَمِنَهُ. وَذَلِكَ كَذَبْحِ الشَّاةِ وَطَبْخِهَا أَوْ شَيِّهَا أَوْ تَقْطِيعِهَا، وَطَحْنِ الْحِنْطَةِ أَوْ زَرْعِهَا، وَخَبْزِ الدَّقِيقِ، وَجَعْلِ الْحَدِيدِ سَيْفًا وَالصُّفْرِ آنِيَةً، وَالْبِنَاءِ عَلَى السَّاجَةِ، وَاللَّبِنِ حَائِطًا، وَعَصْرِ الزَّيْتُونِ وَالْعِنَبِ، وَغَزْلِ الْقُطْنِ وَنَسْجِ الْغَزْلِ).
+p: وَالْوَجْهُ فِيهِ أَنَّهُ اسْتَهْلَكَهَا مِنْ وَجْهٍ؛ لِفَوَاتِ مُعْظَمِ الْمَقَاصِدِ وَتَبَدُّلِ الِاسْمِ، وَحَقُّهُ فِي الصَّنْعَةِ قَائِمٌ مِنْ كُلِّ وَجْهٍ فَتَرَجَّحَ عَلَى مَا فَاتَ مِنْ وَجْهٍ، بِخِلَافِ مَا إِذَا ذَبَحَ شَاةً وَسَلَخَهَا؛ لِأَنَّ الِاسْمَ بَاقٍ.
+p: (وَلَا يَنْتَفِعُ بِهِ حَتَّى يُؤَدِّيَ بَدَلَهُ ‹ز›) «لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي الشَّاةِ الْمَذْبُوحَةِ الْمَصْلِيَّةِ بِغَيْرِ رِضَا صَاحِبِهَا: أَطْعِمُوهَا الْأُسَارَى»، فِيهِ دَلِيلٌ عَلَى زَوَالِ مِلْكِ الْمَالِكِ، وَحُرْمَةِ الِانْتِفَاعِ قَبْلَ الْإِرْضَاءِ، وَلِأَنَّ إِبَاحَةَ الِانْتِفَاعِ قَبْلَ الْإِرْضَاءِ فَتَحَ بَابَ الْغَصْبِ.
+p: وَيَجُوزُ بَيْعُهُ وَهِبَتُهُ مَعَ الْحُرْمَةِ كَالْبَيْعِ الْفَاسِدِ. فَإِذَا أَدَّى بَدَلَهُ، أَوْ أَبْرَأَهُ الْمَالِكُ - جَازَ لَهُ الِانْتِفَاعُ بِهِ؛ لِأَنَّهُ صَارَ رَاضِيًا بِالْإِبْرَاءِ وَأَخْذِ الْبَدَلِ. وَالْقِيَاسُ أَنْ يَجُوزَ لَهُ الِانْتِفَاعُ قَبْلَ الْأَدَاءِ، وَهُوَ قَوْلُ زُفَرَ وَهُوَ رِوَايَةٌ عَنْ أَبِي حَنِيفَةَ؛ لِأَنَّهُ ثَبَتَ لَهُ الْمِلْكُ، فَيَجُوزُ لَهُ الِانْتِفَاعُ، وَلِهَذَا جَازَ بَيْعُهُ وَهِبَتُهُ.
+t: Müellif dedi ki: {Gasbedilen, gasbedenin fiiliyle değişip adı ve yararlarının çoğu giderse ona mâlik olur ve tazmin eder. Bu; koyunu kesip pişirmek, kızartmak veya parçalamak, buğdayı öğütmek veya ekmek, undan ekmek yapmak, demiri kılıç, pirinci kap yapmak, sâc kerestesi üzerine bina kurmak, kerpiçten duvar örmek, zeytini ve üzümü sıkmak, pamuğu eğirmek ve ipliği dokumak gibidir.}
+t: ¶Bunun sebebi şudur: Yararların çoğu gittiği ve ad değiştiği için malı bir yönden tüketmiştir; onun işçilikteki hakkı ise her yönden durur, bir yönden gidene ağır basar. Koyunu kesip yüzmesi böyle değildir, adı kalmıştır.
+t: ¶{Bedelini ödeyinceye kadar ondan yararlanamaz ‹ز›}; Hz. Peygamber, sahibinin rızası olmadan kesilip kızartılan koyun için, “Onu esirlere yedirin” buyurmuştur. Bunda mâlikin mülkünün gittiğine ve razı etmeden önce yararlanmanın haram olduğuna delil vardır. Ayrıca razı etmeden yararlanmayı mübah kılmak gasp kapısını açmaktır.
+t: ¶Haram olmakla birlikte satışı ve hibesi câizdir, fâsit satış gibidir. Bedelini öder veya mâlik onu ibrâ ederse yararlanması câizdir; ibrâ etmekle ve bedeli almakla razı olmuştur. Kıyas, ödemeden önce de yararlanmasının câiz olmasıdır; bu, Züfer’in sözüdür ve Ebû Hanîfe’den bir rivayettir. Mülkü sabit olmuştur, yararlanması câiz olur; satışı ve hibesi bunun için câizdir.
+k: **Harfler.** ‹ز› ödemeden önce yararlanma yasağı, Züfer’e göre yararlanabilir: **Züfer** ayrılır.
+k: **Şâfiî’ye** göre mal durduğu için mâlikin hakkı kesilmez, işçilik ona uyar.[^1]
+k: Mülkün geçmesi haram fiilden değil, ona değer katan **işçilikten** doğar.[^1]
+hd: abudawud | أَجِدُ لَحْمَ شَاةٍ أُخِذَتْ بِغَيْرِ إِذْنِ أَهْلِهَا | Koyunun etini yemeyip esirlere yedirmesini emrettiği hadistir.
+ky: هن 4/299 | iki taraf
+bs: Kereste, iplik, altın ve gümüş
+p: وَعَنْ أَبِي يُوسُفَ أَنَّهُ يَزُولُ مِلْكُ الْمَالِكِ عَنْهُ، لَكِنَّهُ يُبَاعُ فِي دَيْنِهِ، وَبَعْدَ الْمَوْتِ هُوَ أَحَقُّ بِهِ مِنْ بَاقِي الْغُرَمَاءِ. وَوَجْهٌ آخَرَ فِي السَّاجَةِ وَاللَّبِنِ أَنَّ ضَرَرَ الْمَالِكِ صَارَ مُنْجَبِرًا بِالْقِيمَةِ، وَضَرَرَ الْغَاصِبِ بِالْهَدْمِ لَا يَنْجَبِرُ فَكَانَ مَا قُلْنَاهُ رِعَايَةً لِلْجَانِبَيْنِ، فَكَانَ أَوْلَى.
+p: وَلَوْ غَصَبَ خَيْطًا، فَخَاطَ بِهِ بَطْنَ عَبْدِهِ أَوْ أَمَتِهِ، أَوْ لَوْحًا فَأَدْخَلَهُ فِي سَفِينَةٍ - انْقَطَعَ مِلْكُ الْمَالِكِ إِلَى الضَّمَانِ بِالْإِجْمَاعِ. (وَلَوْ غَصَبَ تِبْرًا، فَضَرَبَهُ دَرَاهِمَ أَوْ دَنَانِيرَ أَوْ آنِيَةً - لَمْ يَمْلِكْهُ ‹سم›)، فَيَأْخُذُهَا الْمَالِكُ، وَلَا شَيْءَ لِلْغَاصِبِ.
+p: وَقَالَا: يَمْلِكُهَا الْغَاصِبُ، وَعَلَيْهِ مِثْلُهَا؛ لِمَا تَقَدَّمَ أَنَّهُ اسْتِهْلَاكٌ بِصُنْعِهِ مِنْ وَجْهٍ؛ لِأَنَّ بِالْكَسْرِ فَاتَ بَعْضُ الْمَقَاصِدِ. وَلِأَبِي حَنِيفَةَ أَنَّ الْعَيْنَ بَاقِيَةٌ مِنْ كُلِّ وَجْهٍ نَظَرًا إِلَى بَقَاءِ الِاسْمِ وَالثَّمَنِيَّةِ وَالْوَزْنِ، وَجَرَيَانِ الرِّبَا فِيهِ، وَالصُّنْعِ فِيهَا غَيْرَ مُتَقَوِّمَةٍ؛ لِمَا بَيَّنَّا أَنَّهَا لَا قِيمَةَ لَهَا عِنْدَ الْمُقَابَلَةِ بِالْجِنْسِ.
+t: Ebû Yûsuf’tan şöyle nakledilir: Mâlikin mülkü ondan gider; fakat onun borcu için satılır, ölünce mâlik ona öteki alacaklılardan daha hak sahibidir. Kereste ve kerpiçte başka bir sebep de vardır: Mâlikin zararı kıymetle giderilir, gasbedenin yıkımla zararı ise giderilmez. Söylediğimiz iki tarafı gözetmektir, önceliklidir.
+t: ¶İplik gasbedip kölesinin veya cariyesinin karnını dikerse yahut tahta gasbedip gemiye yerleştirirse mâlikin mülkü icmâ ile tazmine döner. {İşlenmemiş altın veya gümüş gasbedip dirhem, dinar veya kap yaparsa ona mâlik olmaz ‹سم›}; mâlik onları alır, gasbedene bir şey yoktur.
+t: ¶İkisi der ki: Gasbeden ona mâlik olur, misli ona gerekir; geçtiği gibi işçiliğiyle bir yönden tüketmedir, kırılınca yararların bir kısmı gitmiştir. Ebû Hanîfe’nin delili şudur: Ad, bedel olma, tartı ve onda ribânın geçerliliği kaldığına göre mal her yönden durmaktadır. Bunlarda işçiliğin değeri yoktur; açıkladığımız gibi cinsiyle karşılaşınca kıymeti yoktur.
+k: **Harfler.** ‹سم› altın ve gümüşten para veya kap yapmak, ikisine göre gasbeden ona mâlik olur: **Ebû Yûsuf ile Muhammed** ayrılır.
+kd: Bina keresteden **kıymetçe fazlaysa** mülk gasbedene geçer; fetva metni bu ölçüyü koyar.[^1]
+kd: Altın ve gümüşte et-Tashîh’in saydığı âlimler **Ebû Hanîfe’nin** görüşünü seçer.[^2]
+ky: رد 6/192 | kıymet ölçüsü
+ky: تص 300 | altın ve gümüş
+bs: Elbise yırtmak
+p: قَالَ: (وَمَنْ خَرَقَ ثَوْبَ غَيْرِهِ، فَأَبْطَلَ عَامَّةَ مَنْفَعَتِهِ - ضَمِنَهُ)؛ لِأَنَّهُ اسْتَهْلَكَهُ مَعْنًى كَمَا إِذَا أَحْرَقَهُ. فَإِذَا ضَمَّنَهُ جَمِيعَ الْقِيمَةِ تَرَكَ الثَّوْبَ لِلْغَاصِبِ؛ لِئَلَّا يَجْتَمِعَ الْبَدَلَانِ فِي مِلْكٍ وَاحِدٍ. وَإِنْ أَمْسَكَ الثَّوْبَ ضَمَّنَهُ النُّقْصَانَ؛ لِبَقَاءِ الْعَيْنِ وَبَعْضِ الْمَنَافِعِ. وَإِنْ كَانَ خَرْقًا قَلِيلًا يُضَمَّنُ نُقْصَانَهُ؛ لِمَا أَنَّهُ لَمْ يُفَوِّتْ شَيْئًا، بَلْ عَيَّبَهُ.
+p: وَاخْتَلَفُوا فِي الْعَيْبِ الْفَاحِشِ، قِيلَ: هُوَ أَنْ يُوجِبَ نُقْصَانَ رُبْعِ الْقِيمَةِ فَمَا زَادَ، وَقِيلَ: مَا يُنْتَقَصُ بِهِ نِصْفُ الْقِيمَةِ، وَالصَّحِيحُ مَا يَفُوتُ بِهِ بَعْضُ الْمَنَافِعِ. وَالْيَسِيرُ مَا لَا يَفُوتُ بِهِ شَيْءٌ مِنَ الْمَنْفَعَةِ، بَلْ يَدْخُلُهُ نُقْصَانُ الْعَيْبِ.
+t: Müellif dedi ki: {Başkasının elbisesini yırtıp yararının çoğunu yok eden onu tazmin eder}; yakmış gibi mânâca tüketmiştir. Bütün kıymetini tazmin ettirince elbiseyi gasbedene bırakır, iki bedel bir mülkte birleşmesin. Elbiseyi elinde tutarsa eksileni tazmin ettirir; mal ve yararların bir kısmı kalmıştır. Az bir yırtıksa eksileni tazmin eder; bir şeyi yok etmemiş, ayıplamıştır.
+t: ¶Büyük ayıpta ayrıldılar. Kıymetin dörtte biri ve fazlasını eksiltmesidir denmiştir; yarısını eksiltmesidir de denmiştir. Sahih olan, yararların bir kısmının gitmesidir. Az olan ise yarardan bir şeyi götürmeyen, yalnız ayıp eksiği getirendir.
+k: Büyük yırtıkta **hem** malın bir parçası hem yararın bir çeşidi gider, bir kısmı kalır; Hidâye’nin sahih saydığı ölçü budur.[^1]
+ky: هن 4/301 | ölçü
+bs: Hayvana verilen zarar
+p: قَالَ: (وَمَنْ ذَبَحَ شَاةَ غَيْرِهِ، أَوْ قَطَعَ يَدَهَا - فَإِنْ شَاءَ الْمَالِكُ ضَمَّنَهُ نُقْصَانَهَا وَأَخَذَهَا، وَإِنْ شَاءَ سَلَّمَهُ وَضَمَّنَهُ قِيمَتَهَا)؛ لِأَنَّهُ إِتْلَافٌ مِنْ وَجْهٍ؛ لِتَفْوِيتِ بَعْضِ الْمَنَافِعِ مِنَ اللَّبَنِ وَالنَّسْلِ وَغَيْرِهِمَا، وَبَقَاءُ الْبَعْضِ وَهُوَ الْأَكْلُ، فَثَبَتَ لَهُ الْخِيَارُ كَمَا فِي الثَّوْبِ فِي الْخَرْقِ الْفَاحِشِ.
+p: قَالَ: (وَفِي غَيْرِ مَأْكُولِ اللَّحْمِ يُضَمَّنُ قِيمَتَهَا بِقَطْعِ الطَّرَفِ)؛ لِأَنَّهُ اسْتَهْلَكَهَا مِنْ كُلِّ وَجْهٍ. وَلَوْ غَصَبَ دَابَّةً، فَقَطَعَ رِجْلَهَا - ضَمِنَ قِيمَتَهَا. وَرَوَى هِشَامٌ: إِنْ أَخَذَهَا الْمَالِكُ لَا شَيْءَ لَهُ، وَإِنْ شَاءَ تَرَكَهَا، وَأَخَذَ الْقِيمَةَ عِنْدَ أَبِي حَنِيفَةَ كَمَا فِي الْجُثَّةِ الْعَمْيَاءِ خِلَافًا لَهُمَا.
+p: وَإِنْ قَلَعَ عَيْنَ الدَّابَّةِ فَعَلَيْهِ رُبْعُ الْقِيمَةِ اسْتِحْسَانًا، وَقِيمَةُ النُّقْصَانِ قِيَاسًا. وَفِي جِنَايَاتِ الْحَسَنِ عَنْ أَبِي حَنِيفَةَ: لَوْ فَقَأَ عَيْنَ بِرْذَوْنٍ أَوْ بَغْلٍ أَوْ حِمَارٍ عَلَيْهِ رُبْعُ قِيمَتِهِ، وَكَذَا كُلُّ مَا يُعْمَلُ عَلَيْهِ مِنَ الْبَقَرِ وَالْإِبِلِ، وَمَا لَا يُعْمَلُ عَلَيْهِ مَا نَقَصَ.
+p: وَقَالَ فِي الْجَامِعِ الصَّغِيرِ: وَفِي عَيْنِ بَقَرِ الْجَزَّارِ وَجَزُورِهِ رُبْعُ الْقِيمَةِ، وَفِي عَيْنِ شَاةِ الْقَصَّابِ مَا نَقَصَهَا، وَالْحَمَلُ وَالطَّيْرُ وَالدَّجَاجَةُ وَالْكَلْبُ مَا نَقَصَهُ. وَقَالَ أَبُو يُوسُفَ: عَلَيْهِ مَا نَقَصَهُ فِي جَمِيعِ الْبَهَائِمِ اعْتِبَارًا بِالشَّاةِ.
+p: وَلَنَا: مَا رُوِيَ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «قَضَى فِي عَيْنِ الدَّابَّةِ بِرُبْعِ الْقِيمَةِ»، وَكَذَا قَضَى عُمَرُ رَضِيَ اللَّهُ عَنْهُ. وَلِأَنَّهَا تَصْلُحُ لِلْحَمْلِ وَالرُّكُوبِ وَالْعَمَلِ، وَلَا تَقُومُ هَذِهِ الْمَصَالِحُ إِلَّا بِأَرْبَعَةِ أَعْيُنٍ: عَيْنَيْهَا، وَعَيْنَيِ الْمُسْتَعْمِلِ، فَصَارَتْ كَذَاتِ أَرْبَعَةِ أَعْيُنٍ، فَيَجِبُ فِي أَحَدِهَا رُبْعُ الْقِيمَةِ كَمَا قُلْنَا فِي أَحَدِ الْأَهْدَابِ رُبْعُ الدِّيَةِ لَمَّا كَانَتْ أَرْبَعَةً.
+t: Müellif dedi ki: {Başkasının koyununu kesen veya ayağını kesen kişiye mâlik dilerse eksileni tazmin ettirip onu alır, dilerse teslim edip kıymetini tazmin ettirir}; süt, yavru ve başkası gibi yararların bir kısmını yok edip bir kısmını, yani etini bıraktığından bir yönden telef etmedir. Büyük yırtıktaki elbise gibi ona seçme hakkı sabit olur.
+t: ¶Müellif dedi ki: {Eti yenmeyende uzvu kesince kıymetini tazmin eder}; onu her yönden tüketmiştir. Hayvan gasbedip ayağını keserse kıymetini tazmin eder. Hişâm şöyle nakleder: Mâlik onu alırsa bir şey yoktur; dilerse bırakıp kıymetini alır. Bu, kör gövdede olduğu gibi Ebû Hanîfe’ye göredir; ikisi ayrılır.
+t: ¶Hayvanın gözünü çıkarırsa istihsanen kıymetin dörtte biri, kıyasen eksilen gerekir. Hasan’ın Ebû Hanîfe’den cinayetlerdeki rivayeti şudur: Yük atının, katırın veya eşeğin gözünü çıkarana kıymetinin dörtte biri gerekir; çalıştırılan sığır ve deve de böyledir. Çalıştırılmayanda eksilen gerekir.
+t: ¶el-Câmiu’s-sağîr’de der ki: Kasabın sığırının ve kesimlik devesinin gözünde kıymetin dörtte biri, kasabın koyununun gözünde eksilen; kuzuda, kuşta, tavukta ve köpekte eksilen gerekir. Ebû Yûsuf, koyuna kıyasla bütün hayvanlarda eksileni öder, der.
+t: ¶Delilimiz, Hz. Peygamber’in hayvanın gözünde kıymetin dörtte biriyle hükmettiği rivayettir; Ömer de böyle hükmetmiştir. Ayrıca hayvan yüke, binmeye ve işe yarar; bu yararlar ancak dört gözle olur: Onun iki gözü ve kullananın iki gözü. Dört gözlü gibi olmuş, birinde kıymetin dörtte biri vâcip olmuştur; dört olan kirpiklerden birinde diyetin dörtte biri dediğimiz gibi.
+k: Kölede uzuv kesilince mâlik onu, uzvun bedeliyle **birlikte** alır; insan uzvu kesildikten sonra da yararlıdır.[^1]
+dk: Hayvanın gözündeki hadisin senedinde **zayıf** sayılan İsmâil Ebû Ümeyye vardır; Ömer’in hükmü ise sahih senetle nakledilir.[^2]
+tb: Gasbedenin yaptığı değişiklik
+| Değişiklik | Sonuç |
+| Buğdayı öğütmek | Gasbedenin, bedeli öder |
+| Koyunu yalnız kesip yüzmek | Mâlik seçer |
+| Altını para yapmak | Ebû Hanîfe: mâlikin; ikisi: gasbedenin |
+| Büyük yırtık | Mâlik seçer |
+| Az yırtık | Mal alınır, eksilen ödenir |
+ky: هن 4/301 | köle
+ky: عر 2/470 | râvi
+oz: Adı ve yararlarının çoğu değişen mal bedeliyle gasbedenin olur.
+oz: Bedelini ödemeden ondan yararlanmak helâl değildir.
+oz: Büyük yırtıkta ve kesilen koyunda mâlik seçer.
+oz: Çalıştırılan hayvanın bir gözünde kıymetin dörtte biri vardır.
+al: Komşunun tahtalarını izinsiz alıp masa yaptım. | Masa senin olur; tahtaların bedelini ödemeden kullanman haramdır.
+al: Arkadaşımın ceketine kahve döktüm, leke kaldı. | Yarar gitmediyse eksilen kıymeti ödersin.
+al: Altın bileziğimi alıp eriterek kolye yapmış. | Ebû Hanîfe’ye göre kolyeyi alırsın, ona bir şey ödemezsin.
+al: Arabayla komşunun koyununu ezdim, kesildi. | Eti yenecek hâldeyse kıymet ile koyunu ve eksileni almak arasında mâlik seçer.
+s: Un olan buğdaya niçin gasbeden mâlik olur? | İşçilik her yönden durur | Un ucuzdur | Buğday azdır | Kadı ister || Asıl bir yönden yok olmuştur.
+s: Kesilip yüzülen koyun niçin böyle değildir? | Adı kalmıştır | Küçüktür | Etlidir | Pişmemiştir || Hâlâ koyundur.
+s: Bedel ödenmeden yararlanmak niçin yasaktır? | Gasp kapısı açılırdı | Mal bozuktur | Bedel azdır | Şahit yoktur || Esirlere yedirme emri de delildir.
+s: Gözde niçin dörtte bir vardır? | Yarar dört gözle olur | Göz küçüktür | Hayvan ucuzdur | Âdettir || İkisi hayvanın, ikisi kullananındır.
+
+# 3-039
+## الْبِنَاءُ وَالزَّوَائِدُ وَالْمَنَافِعُ | Bina, artışlar, yararlar ve şarap
+g: Başkasının arsasına yapılan ev kimindir? Gasbedilen evde oturulan aylar için kira ödenir mi?
+bs: Bina, ağaç, boya ve sevîk
+p: قَالَ: (وَمَنْ بَنَى فِي أَرْضِ غَيْرِهِ، أَوْ غَرَسَ - لَزِمَهُ قَلْعُهُمَا وَرَدُّهَا) عَلَى مَا بَيَّنَّا فِي الْإِجَارَاتِ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيْسَ لِعِرْقٍ ظَالِمٍ حَقٌّ»، وَلِأَنَّهُ أَشْغَلَ مِلْكَ الْغَيْرِ، فَيُؤْمَرُ بِتَفْرِيغِهِ دَفْعًا لِلظُّلْمِ وَرَدًّا لِلْحَقِّ إِلَى مُسْتَحِقِّهِ.
+p: قَالَ: (وَمَنْ غَصَبَ ثَوْبًا فَصَبَغَهُ أَحْمَرَ، أَوْ سَوِيقًا فَلَتَّهُ بِسَمْنٍ - فَالْمَالِكُ إِنْ شَاءَ أَخَذَهُمَا، وَرَدَّ زِيَادَةَ الصَّبْغِ وَالسَّوِيقِ. وَإِنْ شَاءَ أَخَذَ قِيمَةَ الثَّوْبِ أَبْيَضَ وَمِثْلَ السَّوِيقِ وَسَلَّمَهُمَا)؛ لِأَنَّ فِي ذَلِكَ رِعَايَةَ الْجَانِبَيْنِ عَلَى مَا تَقَدَّمَ، وَصَاحِبُ الثَّوْبِ صَاحِبُ الْأَصْلِ فَكَانَ الْخِيَارُ لَهُ.
+p: وَقَالَ فِي الْأَصْلِ: تَجِبُ قِيمَةُ السَّوِيقِ بِنَاءً عَلَى أَنَّهُ يَتَغَيَّرُ بِالْقَلْيِ، فَلَمْ يَصِرْ مِثْلِيًّا، وَسَمَّاهُ هَهُنَا مِثْلِيًّا؛ لِقِيَامِ الْقِيمَةِ مَقَامَهُ، وَالْأَلْوَانُ كُلُّهَا سَوَاءٌ. وَقَالَ أَبُو حَنِيفَةَ: السَّوَادُ نُقْصَانٌ، قِيلَ: هُوَ اخْتِلَافُ عَصْرٍ وَزَمَانٍ، وَقِيلَ: إِنْ نَقَصَهُ السَّوَادُ فَهُوَ نُقْصَانٌ.
+t: Müellif dedi ki: İcâre’de açıkladığımız üzere {başkasının arazisinde bina yapan veya ağaç dikenin ikisini söküp araziyi geri vermesi gerekir.} Hz. Peygamber, “Zalim kökün hakkı yoktur” buyurmuştur. Ayrıca başkasının mülkünü işgal etmiştir; zulmü gidermek ve hakkı sahibine geri vermek için boşaltmakla emredilir.
+t: ¶Müellif dedi ki: {Kumaş gasbedip kırmızıya boyarsa veya sevîk gasbedip yağla karıştırırsa, mâlik dilerse ikisini alır, boyanın ve sevîkin fazlasını geri verir; dilerse beyaz kumaşın kıymetini ve sevîkin mislini alıp ikisini teslim eder}; bunda geçtiği gibi iki taraf gözetilir. Kumaş sahibi aslın sahibidir, seçme hakkı onundur.
+t: ¶el-Asl’da sevîkin kıymeti vâciptir denir; kavurmakla değişir, misli kalmaz. Kıymet onun yerini tuttuğu için burada misil diye adlandırılmıştır. Bütün renkler eşittir. Ebû Hanîfe, “Siyah eksikliktir” demiştir. Bu, devir ve zaman farkıdır denmiştir; siyah onu eksiltirse eksikliktir de denmiştir.
+k: Sökmek araziye zarar verirse mâlik, bina ve ağacın **sökülecek hâliyle** kıymetini ödeyip onlara mâlik olabilir.[^1]
+kd: Fetva metni renge değil **gerçek artış ve eksilmeye** bakar.[^2]
+hd: abudawud | مَنْ أَحْيَا أَرْضًا مَيْتَةً فَهِيَ لَهُ وَلَيْسَ لِعِرْقٍ ظَالِمٍ حَقٌّ | Haksız dikilen ağacın yerinde kalma hakkı yoktur.
+ky: هن 4/301 | sökülecek kıymet
+ky: رد 6/196 | renk
+bs: Artışlar emanettir
+p: فَصْلٌ (زَوَائِدُ الْغَصْبِ أَمَانَةٌ مُتَّصِلَةً كَانَتْ) كَالسِّمَنِ وَالْجَمَالِ وَالْحُسْنِ (أَوْ مُنْفَصِلَةً) كَالْوَلَدِ وَالْعُقْرِ وَالثَّمَرَةِ وَالصُّوفِ وَاللَّبَنِ؛ لِأَنَّ الْغَصْبَ لَمْ يَرِدْ عَلَيْهَا؛ لِأَنَّهُ إِزَالَةُ يَدِ الْمَالِكِ بِإِثْبَاتِ يَدِهِ، وَلَمْ يُوجَدْ - فَلَا يُضَمَّنُ؛ لِأَنَّ ضَمَانَ الْغَصْبِ، وَلَا غَصْبَ - مُحَالٌ.
+p: قَالَ: (وَيَضْمَنُهَا بِالتَّعَدِّي) بِأَنْ أَتْلَفَهُ أَوْ أَكَلَهُ أَوْ ذَبَحَهُ أَوْ بَاعَهُ وَسَلَّمَهُ، (أَوْ بِالْمَنْعِ بَعْدَ الطَّلَبِ)؛ لِأَنَّ الْمِلْكَ ثَابِتٌ لِلْغَيْرِ، وَقَدْ تَعَدَّى فِيهِ فَيَضْمَنُهُ؛ لِمَا مَرَّ. وَإِنْ طَلَبَ الْمُتَّصِلَةَ لَا يَضْمَنُ بِالْبَيْعِ؛ لِأَنَّ الطَّلَبَ غَيْرُ صَحِيحٍ؛ لِعَدَمِ إِمْكَانِ رَدِّ الزَّوَائِدِ بِدُونِ الْأَصْلِ.
+p: وَقَالَا: يَضْمَنُهَا بِالْبَيْعِ وَالتَّسْلِيمِ كَالْمُنْفَصِلَةِ. وَلِأَبِي حَنِيفَةَ أَنَّ سَبَبَ الضَّمَانِ إِخْرَاجُ الْمَحَلِّ مِنْ أَنْ يَكُونَ مُنْتَفَعًا بِهِ فِي حَقِّ الْمَالِكِ، وَلَمْ يُوجَدْ هُنَا؛ لِأَنَّ الزِّيَادَةَ الْمُتَّصِلَةَ مَا كَانَ مُنْتَفَعًا بِهَا فِي حَقِّ الْمَالِكِ؛ لِعَدَمِ يَدِهِ عَلَيْهَا، فَلَا يَجِبُ الضَّمَانُ. وَلَوْ زَادَتْ قِيمَتُهَا فَعَلَيْهِ قِيمَتُهَا يَوْمَ الْغَصْبِ لَا غَيْرُ؛ لِأَنَّهُ سَبَبُ الضَّمَانِ عَلَى مَا تَقَدَّمَ.
+p: قَالَ: (وَمَا نَقَصَتِ الْجَارِيَةُ بِالْوِلَادَةِ مَضْمُونٌ)؛ لِفَوَاتِ بَعْضِهَا. (وَيُجْبَرُ بِوَلَدِهَا وَبِالْغُرَّةِ)؛ لِانْعِدَامِ النُّقْصَانِ حُكْمًا، وَلِأَنَّ الْعُلُوقَ أَوِ الْوِلَادَةَ سَبَبٌ لِلزِّيَادَةِ وَالنُّقْصَانِ، فَلَا يُوجِبُ الضَّمَانَ كَمَا إِذَا سَقَطَتْ سِنُّهَا، ثُمَّ نَبَتَتْ، أَوْ هَزِلَتْ ثُمَّ سَمِنَتْ. أَوْ رَدَّ أَرْشَ الْيَدِ فَإِنَّهُ يَنْجَبِرُ بِهِ نَقْصُ الْقَطْعِ، كَذَا هُنَا، وَصَارَ كَثَمَنِ الْمَبِيعِ. وَإِنْ لَمْ يَكُنْ بِالْوَلَدِ وَفَاءٌ انْجَبَرَ بِقَدْرِهِ، وَضَمِنَ الْبَاقِيَ.
+p: وَالْغُرَّةُ كَالْوَلَدِ؛ لِأَنَّهَا قَائِمَةٌ مَقَامَهُ؛ لِوُجُوبِهَا بَدَلًا عَنْهُ. وَلَوْ مَاتَتْ، وَبِالْوَلَدِ وَفَاءٌ بِقِيمَتِهَا - لَا شَيْءَ عَلَيْهِ، هُوَ الصَّحِيحُ؛ لِأَنَّهُ لَمَّا ضَمِنَهَا يَوْمَ الْغَصْبِ مَلَكَهَا مِنْ ذَلِكَ الْوَقْتِ، فَتَبَيَّنَ أَنَّ النُّقْصَانَ حَصَلَ عَلَى مِلْكِهِ، فَلَا حَاجَةَ إِلَى الْجَابِرِ.
+t: Fasıl. {Gaspın artışları emanettir, bitişik olsun}, semizlik ve güzellik gibi, {ayrı olsun}, çocuk, cinsel ilişkinin bedeli, meyve, yün ve süt gibi. Gasp onlara rastlamamıştır; gasp kendi elini koyarak mâlikin elini gidermektir, bu bulunmamıştır. Tazmin etmez; gasp olmadan gasp tazmini imkânsızdır.
+t: ¶Müellif dedi ki: {Onları} telef edip yiyerek, kesip veya satıp teslim ederek {haddi aşmakla yahut istendikten sonra engellemekle tazmin eder}; mülk başkasınındır, haddi aşmıştır, geçen sebeple tazmin eder. Bitişik artışı isterse satmakla tazmin etmez; artışı asıl olmadan geri vermek mümkün olmadığından istemesi sahih değildir.
+t: ¶İkisi der ki: Ayrı artış gibi, satıp teslim etmekle tazmin eder. Ebû Hanîfe’nin delili şudur: Tazminin sebebi, malı mâlikin yararlanabileceği olmaktan çıkarmaktır; burada bulunmamıştır, bitişik artış mâlikin eli altında olmadığından onun yararlandığı bir şey değildi. Kıymeti artarsa yalnız gasp günkü kıymeti gerekir; geçtiği gibi tazminin sebebi odur.
+t: ¶Müellif dedi ki: {Cariyenin doğurmakla eksileni tazminlidir}, bir kısmı gitmiştir. {Çocuğuyla ve gurreyle telafi edilir}; eksiklik hükmen kalmamıştır. Ayrıca gebelik veya doğum artışın da eksilmenin de sebebidir, tazmini gerektirmez; dişinin düşüp yeniden bitmesi yahut zayıflayıp semirmesi gibi. Elin bedelinin geri verilmesiyle kesmenin eksiği de telafi edilir; satılanın bedeli gibi olur. Çocuk yetmezse o kadarı telafi edilir, kalanı tazmin eder.
+t: ¶Gurre çocuk gibidir; ona bedel vâcip olduğundan yerini tutar. Cariye ölür ve çocuk kıymetine yeterse ona bir şey yoktur, sahih olan budur. Gasp gününden tazmin edince o vakitten mâlik olmuştur; eksilmenin kendi mülkünde olduğu ortaya çıkar, telafi edene ihtiyaç kalmaz.
+k: **Şâfiî** artışları her hâlde tazminli sayar; ona göre başkasının malına rızasız el koymak gasptır.[^1]
+kd: Fetva metni bitişik artışın istenip verilmemesinde tazmin **görmez**.[^2]
+kd: Cariye ölünce **çocuğun yetmesini** Hidâye kabul etmez: Doğum genellikle ölüme götürmez, artış ile eksilmenin sebebi bir değildir.[^1]
+ky: هن 4/303 | Şâfiî
+ky: رد 6/204 | bitişik artış
+bs: Yararlar
+p: قَالَ: (وَمَنَافِعُ الْغَصْبِ غَيْرُ مَضْمُونَةٍ اسْتَوْفَاهَا أَوْ عَطَّلَهَا)، أَوِ اسْتَغَلَّ؛ لِعَدَمِ وُرُودِ الْغَصْبِ عَلَيْهَا، وَلَا مُمَاثَلَةَ بَيْنَهَا وَبَيْنَ الْأَعْيَانِ؛ لِبَقَاءِ الْأَعْيَانِ، وَهِيَ لَا تَبْقَى زَمَانَيْنِ، وَلِأَنَّهَا غَيْرُ مُتَقَوِّمَةٍ. وَإِنَّمَا تَقَوَّمَتْ بِالْإِجَارَةِ ضَرُورَةَ وُرُودِ الْعِقْدِ عَلَيْهَا، وَلَمْ يُوجَدْ. وَيَضْمَنُ مَا نَقَصَ بِاسْتِعْمَالِهِ؛ لِاسْتِهْلَاكِهِ بَعْضَ أَجْزَائِهِ.
+t: Müellif dedi ki: {Gaspın yararları tazminli değildir; ister kullansın ister boş bıraksın} yahut gelir elde etsin. Gasp onlara rastlamaz; mallarla aralarında benzerlik yoktur, mallar kalır, yararlar iki vakit kalmaz. Ayrıca değerli sayılmazlar; ancak akit üzerine yapıldığı için zaruretle icârede değer kazanmışlardır, burada akit yoktur. Kullanmasıyla eksileni tazmin eder; parçalarının bir kısmını tüketmiştir.
+k: **Şâfiî** her hâlde emsal ücret gerekir der; **Mâlik** kullanınca gerekir, boş bırakınca gerekmez der.[^1]
+kd: Fetva metni üç yerde **emsal ücret** gerekli görür, sonrakiler bunu seçmiştir: **Vakıf**, **yetim malı** ve **gelir için hazırlanmış** mal.[^2]
+ky: هن 4/304 | iki görüş
+ky: رد 6/206 | üç istisna
+bs: Zimmînin şarabı ve domuzu
+p: قَالَ: (وَمَنِ اسْتَهْلَكَ خَمْرَ الذِّمِّيِّ أَوْ خِنْزِيرَهُ فَعَلَيْهِ قِيمَتُهُ، وَلَوْ كَانَا لِمُسْلِمٍ فَلَا شَيْءَ عَلَيْهِ)؛ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اتْرُكُوهُمْ وَمَا يَدِينُونَ»، وَإِنَّهُمْ يَدِينُونَ بِمَالِيَّتِهِمَا؛ فَإِنَّ الْخَمْرَ وَالْخِنْزِيرَ عِنْدَهُمْ كَالْخَلِّ وَالشَّاةِ، بَلْ هُمَا مِنْ أَنْفَسِ الْأَمْوَالِ عِنْدَهُمْ.
+p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِذَا قَبِلُوهَا: يَعْنِي الْجِزْيَةَ فَأَعْلِمْهُمْ أَنَّ لَهُمْ مَا لِلْمُسْلِمِينَ، وَعَلَيْهِمْ مَا عَلَى الْمُسْلِمِينَ»، وَلِلْمُسْلِمِينَ التَّضْمِينُ بِإِتْلَافِ مَا يَعْتَقِدُونَهُ مَالًا، فَكَذَا يَكُونُ الذِّمِّيُّ، بِخِلَافِ الْمُسْلِمِ؛ لِأَنَّهُمَا لَيْسَا مَالًا فِي حَقِّهِ أَصْلًا، وَحُرْمَةُ بَدَلِهِمَا عَلَيْهِ كَحُرْمَتِهِمَا. وَالْخَمْرُ وَإِنْ كَانَ مِثْلِيًّا فَالْمُسْلِمُ مَمْنُوعٌ عَنْ تَمَلُّكِهِ، فَوَجَبَتِ الْقِيمَةُ، أَمَّا الرِّبَا فَحَرَامٌ عِنْدَهُمْ، وَهُوَ مُسْتَثْنًى عَنْ عَقْدِ الذِّمَّةِ.
+t: Müellif dedi ki: {Zimmînin şarabını veya domuzunu tüketene kıymeti gerekir; ikisi Müslümanınsa ona bir şey yoktur.} Hz. Peygamber, “Onları inandıklarıyla baş başa bırakın” buyurmuştur; onlar ikisinin mal olduğuna inanır. Şarap ve domuz onlarda sirke ve koyun gibidir; hatta onlara göre malların en değerlilerindendir.
+t: ¶Hz. Peygamber, “Onu”, yani cizyeyi, “kabul ederlerse, Müslümanların hakkının onların, Müslümanlara düşenin onlara da düştüğünü bildir” buyurmuştur. Müslümanlar mal saydıkları telef edilince tazmin ettirebilir, zimmî de böyledir. Müslüman başkadır; ikisi onun hakkında hiç mal değildir, bedelleri de kendileri gibi haramdır. Şarabın misli bulunsa da Müslüman ona mâlik olmaktan menedilmiştir, kıymeti vâcip olur. Ribâ ise onlarda haramdır, zimmet akdinden istisnadır.
+k: **Şâfiî** zimmînin şarabında da tazmin görmez; hükümlerde bize bağlıdır der.[^1]
+mh: Zimmî, Müslüman yönetiminde yaşayan gayrimüslimdir; malına verilen zarar da Müslümanın malındaki gibi ödenir.
+kd: Fetva metni, şarabı ceza olarak döken **yöneticiyi** veya onun görevlisini tazminden ayırır.[^2]
+ky: هن 4/305 | Şâfiî
+ky: رد 6/210 | yönetici
+oz: Başkasının arazisindeki bina ve ağaç sökülür.
+oz: Boyanan kumaşta seçme hakkı kumaş sahibinindir.
+oz: Artışlar emanettir; telef etmek veya vermemekle tazminli olur.
+oz: Yararlar metne göre ödenmez; fetva vakıf, yetim malı ve gelir için hazırlanan malda emsal ücrettir.
+oz: Zimmînin şarabını telef eden kıymetini öder.
+al: Komşumun arsasına yanlışlıkla duvar ördüm. | Söküp arsayı boş verirsin; sökmek zarar verirse o kıymetini ödeyebilir.
+al: Kiralık dükkânıma izinsiz bir yıl oturdu. | Gelir için hazırlandığından fetvaya göre emsal ücreti ister.
+al: Çalınan ineğim buzağıladı, buzağı hastalanıp öldü. | Kusuru yoksa ödemez, emanettir.
+al: Yetimin evinde bedava oturuldu. | Fetvaya göre emsal ücreti ödenir.
+s: Artışlar niçin emanettir? | Mâlikin eli onlardan giderilmemiştir | Azdır | Yenidir | Canlıdır || Gasp asla rastlamıştır.
+s: Yararlar niçin tazmin edilmez? | Mallara benzemez | Haramdır | Çoktur | Yazılmamıştır || İki vakit kalmazlar.
+s: Bitişik artış istense niçin sahih olmaz? | Asılsız geri verilemez | Küçüktür | Bilinmez | Kadı ister || Mümkün olmayan istek geçersizdir.
+s: Şarabın misli niçin verilmez? | Müslüman ona mâlik olamaz | Pahalıdır | Bulunmaz | Bozulur || Yerine kıymeti verilir.
+
+# 3-040
+## كَسْرُ الْمَعَازِفِ وَمَسَائِلُ الْإِتْلَافِ | Çalgı aletleri, borçtan kurtulma ve telef etmeye sebep olma
+g: Kafesi açıp kuşu uçuran öder mi? Yağ tulumunun ağzını açan? Parayı mâlikin önüne koymak borcu bitirir mi?
+bs: Çalgı aletleri ve suretler
+p: قَالَ: (وَيَجِبُ فِي كَسْرِ الْمَعَازِفِ قِيمَتُهَا ‹سم› لِغَيْرِ اللَّهْوِ)، وَسَوَاءٌ كَانَتْ لِمُسْلِمٍ أَوْ ذِمِّيٍّ كَالْبَرْبَطِ وَالطَّبْلِ وَالدُّفِّ وَالْمِزْمَارِ وَالْجُنْكِ وَالْعُودِ وَنَحْوِهَا. وَيَجُوزُ بَيْعُهَا. وَقَالَا: لَا يَضْمَنُ، وَلَا يَجُوزُ بَيْعُهَا؛ لِأَنَّهَا أَعُدِّتْ لِلْمَعَاصِي فَلَا تُضْمَنُ كَالْخَمْرِ. وَمُتْلِفُهَا يَتَأَوَّلُ فِيهَا النَّهْيَ عَنِ الْمُنْكَرِ، وَأَنَّهُ مَأْمُورٌ بِهِ شَرْعًا - فَلَا يَضْمَنُ كَإِذْنِ الْقَاضِي، وَبَلْ أَوْلَى.
+p: وَلِأَبِي حَنِيفَةَ أَنَّهَا أَمْوَالٌ صَالِحَةٌ؛ لِلِانْتِفَاعِ فِي جِهَةٍ مُبَاحَةٍ، وَتَصْلُحُ لِمَا يَحِلُّ - فَيَضْمَنُ، وَالْفَسَادُ بِفِعْلِ فَاعِلٍ مُخْتَارٍ، فَلَا يَسْقُطُ التَّقَوُّمُ وَجَوَازُ الْبَيْعِ؛ لِأَنَّهُمَا بِنَاءً عَلَى الْمَالِيَّةِ، وَصَارَ كَالْجَارِيَةِ الْمُغَنِّيَةِ. وَتَجِبُ قِيمَتُهَا لِغَيْرِ اللَّهْوِ كَالْجَارِيَةِ الْمُغَنِّيَةِ، وَالْكَبْشِ النَّطُوحِ، وَالْحَمَامَةِ الطَّيَّارَةِ، وَالدِّيكِ الْمُقَاتِلِ، وَالْعَبْدِ الْخَصِيِّ؛ فَإِنَّهُ تَجِبُ قِيمَتُهَا غَيْرَ صَالِحَةٍ لِهَذِهِ الْأُمُورِ، كَذَا هَذَا.
+p: وَلَوْ أَحْرَقَ بَابًا مَنْحُوتًا عَلَيْهِ تَمَاثِيلُ مَنْقُوشَةٌ ضَمِنَ قِيمَتَهُ غَيْرَ مَنْقُوشٍ؛ لِأَنَّ نَقْشَ التَّمَاثِيلِ حَرَامٌ غَيْرُ مُتَقَوِّمٍ. وَإِنْ كَانَ مَقْطُوعَ الرَّأْسِ يَضْمَنُ قِيمَتَهُ مَنْقُوشًا؛ لِأَنَّهُ غَيْرُ حَرَامٍ. وَالتَّمَاثِيلُ عَلَى الْبِسَاطِ غَيْرُ مُحَرَّمٍ، فَيَجِبُ قِيمَتُهُ مَنْقُوشًا.
+t: Müellif dedi ki: {Çalgı aletlerini kırmada, eğlenceden başka işe yarar hâliyle kıymetleri vâciptir ‹سم›}; Müslümanın olsun zimmînin olsun eşittir; barbat, davul, def, zurna, çeng, ud ve benzerleri gibi. Satılmaları da câizdir. İkisi der ki: Tazmin etmez, satılmaları câiz değildir. Bunlar günah için hazırlanmıştır, şarap gibi tazmin edilmez. Telef eden kötülükten alıkoymayı kasteder; bu şeriatça emredilmiştir, kadının izni gibi, belki daha öncelikli olarak tazmin etmez.
+t: ¶Ebû Hanîfe’nin delili şudur: Bunlar mübah bir yönde yararlanmaya elverişli mallardır, helâl olana yarar, tazmin edilir. Bozukluk, seçme sahibi birinin fiiliyledir; değerli sayılmayı ve satışın câizliğini düşürmez, ikisi mal oluşa dayanır. Şarkı söyleyen cariye gibidir. Eğlence dışındaki kıymeti vâciptir; şarkıcı cariye, süsen koç, uçurulan güvercin, dövüş horozu ve hadım köle gibi; bunların kıymeti de o işlere yaramaz hâliyle vâciptir.
+t: ¶Üzerinde oyma suretler bulunan yontulmuş bir kapıyı yakarsa, nakışsız kıymetini tazmin eder; suret nakşetmek haramdır, değerli sayılmaz. Suret başı kesikse nakışlı kıymetini tazmin eder, haram değildir. Yaygıdaki suretler haram değildir, nakışlı kıymeti vâcip olur.
+k: **Harfler.** ‹سم› çalgı aletini kırmak, ikisine göre tazmin gerekmez, satışı da câiz değildir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Ebû Hanîfe’ye göre kötülüğe **elle** engel olmak yöneticilerin, dille engel olmak öbürlerinin işidir.[^1]
+kd: **Fetva** ikisinin görüşüne göredir: Tazmin edilmez, satışı sahih değildir. Gazilerin ve avcıların davulu ile düğünde çalınması mübah olan def ise herkese göre tazmin edilir.[^2]
+ky: هن 4/307 | elle engel
+ky: رد 6/212 | fetva
+bs: Gasbeden ne zaman kurtulur?
+p: وَلَوْ غَصَبَ ثَوْبًا فَكَسَاهُ لِلْمَالِكِ، أَوْ طَعَامًا فَقَدَّمَهُ بَيْنَ يَدَيْهِ فَأَكَلَهُ وَهُوَ لَا يَعْلَمُ بِهِ - بَرِئَ مِنَ الضَّمَانِ؛ لِأَنَّهُ أَعَادَ الشَّيْءَ إِلَى يَدِهِ، وَقَدْ تَمَكَّنَ مِنَ التَّصَرُّفِ فِيهِ حَقِيقَةً، فَيَبْرَأُ بِالنَّصِّ، وَهُوَ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «عَلَى الْيَدِ مَا أَخَذَتْ حَتَّى تَرُدَّ».
+p: وَلَوْ جَاءَ الْغَاصِبُ بِقِيمَةِ الْمَغْصُوبِ إِلَى الْمَالِكِ فَلَمْ يَقْبَلْهَا أَجْبَرَهُ الْحَاكِمُ عَلَى قَبُولِهَا، فَإِنْ وَضَعَهَا فِي حِجْرِهِ بَرِئَ، وَإِنْ وَضَعَهَا بَيْنَ يَدَيْهِ لَا يَبْرَأُ. بِخِلَافِ مَا إِذَا وَضَعَ الْمَغْصُوبَ أَوِ الْوَدِيعَةَ بَيْنَ يَدَيْهِ حَيْثُ يَبْرَأُ؛ لِأَنَّ الْوَاجِبَ فِيهِ رَدُّ الْعَيْنِ، وَأَنَّهُ يَتَحَقَّقُ بِالتَّخْلِيَةِ. وَالْوَاجِبَ فِي الدَّيْنِ الْقَبْضُ؛ لِتَتَحَقَّقَ الْمُعَاوَضَةُ وَالْمُقَاصَّةُ، وَالْقَبْضُ لَا يَحْصُلُ بِالتَّخْلِيَةِ.
+p: وَرَوَى ابْنُ سَمَاعَةَ عَنْ مُحَمَّدٍ: لِلْقَاضِي أَنْ يَأْخُذَ الْمَالَ مِنَ الْغَاصِبِ وَالسَّارِقِ إِذَا كَانَ الْمَالِكُ غَائِبًا، وَيَحْفَظَهُ عَلَيْهِ. فَإِنْ ضَاعَ، فَجَاءَ الْمَالِكُ - فَلَهُ أَنْ يُضَمِّنَ الْغَاصِبَ وَالسَّارِقَ، وَلَا يَبْرَأَ بِأَخْذِ الْقَاضِي؛ لِأَنَّ لِلْقَاضِي التَّصَرُّفَ فِي مَالِ الْغَائِبِ فِيمَا يُؤَدِّي إِلَى حِفْظِهِ لَا فِيمَا يَرْجِعُ إِلَى إِبْرَاءِ حُقُوقِهِ.
+t: Elbise gasbedip mâlikine giydirirse veya yemek gasbedip önüne koyar, o da bilmeden yerse tazminden kurtulur. Malı onun eline geri vermiş, mâlik onda gerçekten tasarruf edebilmiştir. Hz. Peygamber’in, “Alan el, geri verinceye kadar aldığından sorumludur” sözüyle kurtulur.
+t: ¶Gasbeden, gasbedilenin kıymetini mâlike getirir, o kabul etmezse hâkim onu kabule zorlar. Kucağına koyarsa kurtulur, önüne koyarsa kurtulmaz. Gasbedileni veya vedîayı önüne koyması başkadır, kurtulur; onda vâcip olan malı geri vermektir, bu serbest bırakmakla olur. Borçta vâcip olan, değişim ve karşılıklı düşme gerçekleşsin diye teslim almaktır, bu serbest bırakmakla olmaz.
+t: ¶İbn Semâa Muhammed’den şöyle nakleder: Mâlik gâibse kadı malı gasbedenden ve hırsızdan alıp onun için koruyabilir. Kaybolur, mâlik de gelirse gasbedene ve hırsıza tazmin ettirebilir; kadının almasıyla kurtulmazlar. Kadının gâibin malında tasarrufu, onu korumaya götüren şeydedir, haklarından ibrâ etmede değildir.
+k: **Şâfiî’ye** göre malı kendisine bilmeden yediren gasbeden kurtulmaz.[^1]
+ky: رد 6/183 | bilmeden yeme
+bs: Telef etme mi, sebep olma mı?
+p: وَلَوْ حَلَّ دَابَّةَ رَجُلٍ، أَوْ قَيْدَ عَبْدِهِ، أَوْ فَتَحَ قَفَصَهُ وَفِيهِ طُيُورٌ - لَمْ يَضْمَنْ؛ لِأَنَّهُ تَخَلَّلَ بَيْنَ فِعْلِهِ، وَالتَّلَفُ فِعْلُ فَاعِلٍ مُخْتَارٍ، وَهُوَ ذَهَابُ الدَّابَّةِ وَالْعَبْدِ وَطَيَرَانُ الطَّيْرِ، وَاخْتِيَارُهُمْ صَحِيحٌ، وَتَرْكُهُ مِنْهُمْ مُتَصَوَّرٌ، وَالِاخْتِيَارُ لَا يَنْعَدِمُ بِانْعِدَامِ الْعَقْلِ؛ أَلَا تَرَى أَنَّ الْمَجْنُونَ يَضْمَنُ مَا يُتْلِفُهُ وَإِنْ كَانَ مَعْدُومَ الْعَقْلِ، فَيُضَافُ التَّلَفُ إِلَى الْمُبَاشَرَةِ دُونَ السَّبَبِ كَالْحَافِرِ وَالدَّافِعِ.
+p: وَلَوْ حَلَّ فَمَ زِقٍّ، وَفِيهِ دُهْنٌ، فَسَالَ - ضَمِنَ؛ لِأَنَّهُ تَسَبَّبَ لِتَلَفِهِ بِإِزَالَةِ الْمُمْسِكِ، فَلَمْ يَتَخَلَّلْ بَيْنَهُ وَبَيْنَ التَّلَفِ فِعْلُ فَاعِلٍ مُخْتَارٍ. وَلَوْ كَانَ جَامِدًا، فَشَقَّهُ، فَذَابَ بِالشَّمْسِ، ثُمَّ سَالَ - لَمْ يُضَمَّنْ؛ لِأَنَّ الْجَامِدَ يَسْتَمْسِكُ بِنَفْسِهِ لَا بِالزِّقِّ، فَلَمْ يَكُنِ الشَّقُّ إِتْلَافًا، وَإِنَّمَا صَارَ مَائِعًا بِالشَّمْسِ لَا بِفِعْلِهِ.
+t: Birinin hayvanını çözerse, kölesinin bağını çözerse veya içinde kuşlar bulunan kafesini açarsa tazmin etmez. Fiili ile telef arasına seçme sahibi birinin fiili girmiştir: Hayvanın ve kölenin gitmesi, kuşun uçması. Seçmeleri sahihtir, bırakmaları da mümkündür. Seçme akıl olmayınca yok olmaz; deli, aklı olmasa da telef ettiğini tazmin eder. Telef, kuyu kazan ile iten kişideki gibi sebebe değil doğrudan yapana bağlanır.
+t: ¶İçinde yağ bulunan tulumun ağzını çözer de yağ akarsa tazmin eder; tutanı gidererek telefine sebep olmuş, araya seçme sahibi birinin fiili girmemiştir. Yağ donmuşken tulumu yarar, güneşte eriyip sonra akarsa tazmin etmez; donmuş şey tulumla değil kendiliğinden durur, yarmak telef etmek olmaz. Onun fiiliyle değil güneşle akıcı olmuştur.
+k: Aynı ayrım başkasının dükkânına **ihbarda** da vardır: Haksız yere yöneticiye şikâyet edip zarar ettiren, Muhammed’e göre tazmin eder, fetva buna göredir.[^1]
+mh: 455’te basılı metin kölenin bağını “bağlarsa” diye okur; sebep olarak kölenin gitmesi anıldığından tercümede **çözme** esas alındı.
+ky: رد 6/213 | haksız şikâyet
+bs: Hayvanın verdiği ve gördüğü zarar
+p: ذَهَبَتْ دَابَّةُ رَجُلٍ لَيْلًا أَوْ نَهَارًا بِغَيْرِ إِرْسَالِ صَاحِبِهَا، فَأَفْسَدَتْ زَرْعَ رَجُلٍ - لَا ضَمَانَ عَلَيْهِ؛ لِأَنَّهَا ذَهَبَتْ بِاخْتِيَارِهَا، وَفِعْلُهَا هَدَرٌ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْعَجْمَاءُ جُبَارٌ»، وَإِنْ أَرْسَلَهَا ضَمِنَ. رَجُلٌ وَجَدَ فِي زَرْعِهِ أَوْ دَارِهِ دَابَّةً، فَأَخْرَجَهَا، فَهَلَكَتْ أَوْ أَكَلَهَا الذِّئْبُ - لَمْ يُضَمَّنْ، نَصَّ عَلَيْهِ مُحَمَّدٌ فِي الْمُنْتَقَى.
+p: قَالُوا: وَالصَّحِيحُ إِنْ أَخْرَجَهَا، وَلَمْ يَسْقِهَا - لَمْ يَضْمَنْ؛ لِأَنَّ لَهُ وِلَايَةَ الْإِخْرَاجِ، وَإِنْ سَاقَهَا بَعْدَ الْإِخْرَاجِ ضَمِنَ. رَجُلٌ أَدْخَلَ دَابَّةً فِي دَارِ رَجُلٍ، فَأَخْرَجَهَا صَاحِبُ الدَّارِ، فَهَلَكَتْ - لَا يَضْمَنُ. وَإِنْ وَضَعَ ثَوْبًا فِي دَارِهِ، فَرَمَى بِهِ، فَضَاعَ - ضَمِنَ؛ لِأَنَّ الثَّوْبَ لَا يَضُرُّ الدَّارَ، وَكَانَ الْإِخْرَاجُ إِتْلَافًا، وَالدَّابَّةُ تَضُرُّ بِالدَّارِ فَلَمْ يَكُنْ إِتْلَافًا.
+t: Bir adamın hayvanı, sahibi salmadan gece veya gündüz gidip birinin ekinini bozarsa ona tazmin yoktur; kendi seçmesiyle gitmiştir, fiili karşılıksızdır. Hz. Peygamber, “Hayvanın zararı karşılıksızdır” buyurmuştur. Onu salarsa tazmin eder. Ekininde veya evinde bir hayvan bulup çıkaran, hayvan yok olursa veya onu kurt yerse tazmin etmez; Muhammed el-Müntekā’da bunu açıkça söylemiştir.
+t: ¶Âlimler der ki: Sahih olan şudur: Çıkarır da sürmezse tazmin etmez, çıkarma yetkisi vardır; çıkardıktan sonra sürerse tazmin eder. Biri başkasının evine hayvan sokar, ev sahibi çıkarır ve yok olursa tazmin etmez. Evine elbise koyar, o da atar ve kaybolursa tazmin eder; elbise eve zarar vermez, çıkarmak telef etmektir. Hayvan eve zarar verir, çıkarmak telef etme olmaz.
+k: Yangını söndürmek için başkasının damına çıkan kişi, orada bir şey yıkılsa da tazmin etmez; yangının zararı **geneldir**.[^1]
+hd: bukhari | الْعَجْمَاءُ جُبَارٌ | Sahibinin kusuru olmadan hayvanın verdiği zararın ödenmeyeceğini bildirir.
+tb: Kim öder?
+| Olay | Tazmin |
+| Kafesi açtı, kuş uçtu | Yok |
+| Tulumu açtı, yağ aktı | Var |
+| Donmuş yağın tulumunu yardı | Yok |
+| Hayvanını saldı, ekin yendi | Var |
+| Tarladaki hayvanı çıkarıp sürdü | Var |
+| Evindeki elbiseyi attı | Var |
+ky: رد 6/199 | yangın
+oz: Çalgı aletini kırmada fetva ikisinin sözüne göredir, tazmin yoktur.
+oz: Mal önüne konulunca geri verilmiş olur; borç ancak teslim almakla biter.
+oz: Araya seçme sahibinin fiili girerse sebep olan tazmin etmez.
+oz: Hayvan kendi gitmişse sahibi ödemez, salmışsa öder.
+al: Borcumu masasına bırakıp çıktım, para kayboldu. | Eline veya kucağına vermedikçe borcun bitmez.
+al: Komşunun köpeğinin tasmasını çözdüm, kaçtı. | Metne göre tazmin gerekmez, hayvan kendi seçmesiyle gitmiştir.
+al: Komşunun boya tenekesini açık bıraktım, aktı. | Tutanı sen giderdinse ödersin.
+al: İneğim kapıyı kırıp komşunun bostanına girmiş. | Sen salmadığın için ödemezsin.
+s: Kıymet niçin eğlenceden başka işe göre ölçülür? | Haram yararın değeri yoktur | Daha ucuzdur | Bulunmaz | Kadı ister || Şarkıcı cariyede de böyledir.
+s: Kuşu uçuran niçin ödemez? | Araya kuşun fiili girmiştir | Kuş ucuzdur | Kafes eskidir | Mâlik gâibdir || Telef doğrudan yapana bağlanır.
+s: Kadıya verilen gasp malında gasbeden niçin kurtulmaz? | Kadı yalnız korumaya yetkilidir | Mal azdır | Hırsızdır | Süre geçmiştir || Haktan ibrâya yetkisi yoktur.
+s: Elbiseyi atan niçin öder de hayvanı çıkaran ödemez? | Elbise eve zarar vermez | Elbise pahalıdır | Hayvan ucuzdur | Ev büyüktür || Zararı uzaklaştırmak haktır.
 
