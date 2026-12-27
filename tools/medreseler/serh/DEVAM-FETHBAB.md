@@ -413,39 +413,39 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-139 | Selemde borç, tasarruf ve istisnâ‘ | 2/382–384 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-140 | Köpek satışı, zimmî ve saçılan dirhem | 2/384–386 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-141 | Sarf | 2/386–388 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 2-142 | Şüf‘anın mânâsı ve sahipleri | 2/389–391 | evet | yapılmadı | yapılmadı |
-| 2-143 | Şüf‘anın istenmesi | 2/391–394 | evet | yapılmadı | yapılmadı |
-| 2-144 | Şüf‘ada hüküm, semen ve ihtilaf | 2/394–396 | evet | yapılmadı | yapılmadı |
-| 2-145 | Şüf‘anın bulunduğu ve bulunmadığı yerler | 2/396–398 | evet | yapılmadı | yapılmadı |
-| 2-146 | Şüf‘ayı bâtıl kılan şeyler | 2/398–400 | evet | yapılmadı | yapılmadı |
-| 2-147 | Kısmetin mânâsı ve taksim eden | 2/400–402 | evet | yapılmadı | yapılmadı |
-| 2-148 | Kimin isteğiyle ve neyin taksim edildiği | 2/402–404 | evet | yapılmadı | yapılmadı |
-| 2-149 | Mirasın taksimi, keyfiyet ve fesih | 2/404–406 | evet | yapılmadı | yapılmadı |
-| 2-150 | Menfaatin nöbetle taksimi | 2/406–408 | evet | yapılmadı | yapılmadı |
-| 2-151 | Hibenin mânâsı, sözleri ve teslim almak | 2/409–410 | evet | yapılmadı | yapılmadı |
-| 2-152 | Yaygın payın ve bitişik olanın hibesi | 2/410–412 | evet | yapılmadı | yapılmadı |
-| 2-153 | Hibede kimin teslim alacağı ve iki kişiye hibe | 2/412–413 | evet | yapılmadı | yapılmadı |
-| 2-154 | Hibeden dönmek ve engelleri | 2/413–417 | evet | yapılmadı | yapılmadı |
-| 2-155 | Umrâ, rukbâ ve sadaka | 2/417–420 | evet | yapılmadı | yapılmadı |
-| 2-156 | İcârenin mânâsı ve menfaatin bilinmesi | 2/421–422 | evet | yapılmadı | yapılmadı |
-| 2-157 | Ücretin ne zaman lâzım olduğu | 2/422–426 | evet | yapılmadı | yapılmadı |
-| 2-158 | İcâresi câiz olanların kuralları | 2/426–429 | evet | yapılmadı | yapılmadı |
-| 2-159 | İcâreyi bozan şeyler ve müddet | 2/429–432 | evet | yapılmadı | yapılmadı |
-| 2-160 | Hamam, hacamat ve sütanne ücreti | 2/432–434 | evet | yapılmadı | yapılmadı |
-| 2-161 | İbadet karşılığı ücret | 2/434–436 | evet | yapılmadı | yapılmadı |
-| 2-162 | Günah karşılığı ücret, yaygın pay ve değirmenci ölçeği | 2/436–439 | evet | yapılmadı | yapılmadı |
-| 2-163 | Ortak işçi ve hususi işçi | 2/439–442 | evet | yapılmadı | yapılmadı |
-| 2-164 | İcârenin ayıp, muhayyerlik ve özürle feshi | 2/442–444 | evet | yapılmadı | yapılmadı |
-| 2-165 | İcârenin ölümle bozulması ve gelecek zamana izafe | 2/444–447 | evet | yapılmadı | yapılmadı |
-| 2-166 | Âriyetin mânâsı, lafızları ve emanet oluşu | 2/448–450 | evet | yapılmadı | yapılmadı |
-| 2-167 | Âriyeti başkasına vermek ve geri vermek | 2/451–454 | evet | yapılmadı | yapılmadı |
-| 2-168 | Araziyi bina, ağaç ve ekin için âriyet vermek | 2/454–455 | evet | yapılmadı | yapılmadı |
-| 2-169 | Vedîanın mânâsı ve korunması | 2/456–458 | evet | yapılmadı | yapılmadı |
-| 2-170 | Vedîada haddi aşmak, karışmak ve ortak emanet | 2/458–461 | evet | yapılmadı | yapılmadı |
-| 2-171 | Gasbın mânâsı ve taşınmazda gasp | 2/462–464 | evet | yapılmadı | yapılmadı |
-| 2-172 | Gaspın hükmü, ödeme ve elde edilen kazanç | 2/464–467 | evet | yapılmadı | yapılmadı |
-| 2-173 | Gasbedileni değiştirmek ve yırtmak | 2/467–469 | evet | yapılmadı | yapılmadı |
-| 2-174 | Gasbedilen araziye bina, boyama, ziyadeler ve menfaatler | 2/469–473 | evet | yapılmadı | yapılmadı |
+| 2-142 | Şüf‘anın mânâsı ve sahipleri | 2/389–391 | evet | yapıldı (27.12) | yapılmadı |
+| 2-143 | Şüf‘anın istenmesi | 2/391–394 | evet | yapıldı (27.12) | yapılmadı |
+| 2-144 | Şüf‘ada hüküm, semen ve ihtilaf | 2/394–396 | evet | yapıldı (27.12) | yapılmadı |
+| 2-145 | Şüf‘anın bulunduğu ve bulunmadığı yerler | 2/396–398 | evet | yapıldı (27.12) | yapılmadı |
+| 2-146 | Şüf‘ayı bâtıl kılan şeyler | 2/398–400 | evet | yapıldı (27.12) | yapılmadı |
+| 2-147 | Kısmetin mânâsı ve taksim eden | 2/400–402 | evet | yapıldı (27.12) | yapılmadı |
+| 2-148 | Kimin isteğiyle ve neyin taksim edildiği | 2/402–404 | evet | yapıldı (27.12) | yapılmadı |
+| 2-149 | Mirasın taksimi, keyfiyet ve fesih | 2/404–406 | evet | yapıldı (27.12) | yapılmadı |
+| 2-150 | Menfaatin nöbetle taksimi | 2/406–408 | evet | yapıldı (27.12) | yapılmadı |
+| 2-151 | Hibenin mânâsı, sözleri ve teslim almak | 2/409–410 | evet | yapıldı (27.12) | yapılmadı |
+| 2-152 | Yaygın payın ve bitişik olanın hibesi | 2/410–412 | evet | yapıldı (27.12) | yapılmadı |
+| 2-153 | Hibede kimin teslim alacağı ve iki kişiye hibe | 2/412–413 | evet | yapıldı (27.12) | yapılmadı |
+| 2-154 | Hibeden dönmek ve engelleri | 2/413–417 | evet | yapıldı (27.12) | yapılmadı |
+| 2-155 | Umrâ, rukbâ ve sadaka | 2/417–420 | evet | yapıldı (27.12) | yapılmadı |
+| 2-156 | İcârenin mânâsı ve menfaatin bilinmesi | 2/421–422 | evet | yapıldı (27.12) | yapılmadı |
+| 2-157 | Ücretin ne zaman lâzım olduğu | 2/422–426 | evet | yapıldı (27.12) | yapılmadı |
+| 2-158 | İcâresi câiz olanların kuralları | 2/426–429 | evet | yapıldı (27.12) | yapılmadı |
+| 2-159 | İcâreyi bozan şeyler ve müddet | 2/429–432 | evet | yapıldı (27.12) | yapılmadı |
+| 2-160 | Hamam, hacamat ve sütanne ücreti | 2/432–434 | evet | yapıldı (27.12) | yapılmadı |
+| 2-161 | İbadet karşılığı ücret | 2/434–436 | evet | yapıldı (27.12) | yapılmadı |
+| 2-162 | Günah karşılığı ücret, yaygın pay ve değirmenci ölçeği | 2/436–439 | evet | yapıldı (27.12) | yapılmadı |
+| 2-163 | Ortak işçi ve hususi işçi | 2/439–442 | evet | yapıldı (27.12) | yapılmadı |
+| 2-164 | İcârenin ayıp, muhayyerlik ve özürle feshi | 2/442–444 | evet | yapıldı (27.12) | yapılmadı |
+| 2-165 | İcârenin ölümle bozulması ve gelecek zamana izafe | 2/444–447 | evet | yapıldı (27.12) | yapılmadı |
+| 2-166 | Âriyetin mânâsı, lafızları ve emanet oluşu | 2/448–450 | evet | yapıldı (27.12) | yapılmadı |
+| 2-167 | Âriyeti başkasına vermek ve geri vermek | 2/451–454 | evet | yapıldı (27.12) | yapılmadı |
+| 2-168 | Araziyi bina, ağaç ve ekin için âriyet vermek | 2/454–455 | evet | yapıldı (27.12) | yapılmadı |
+| 2-169 | Vedîanın mânâsı ve korunması | 2/456–458 | evet | yapıldı (27.12) | yapılmadı |
+| 2-170 | Vedîada haddi aşmak, karışmak ve ortak emanet | 2/458–461 | evet | yapıldı (27.12) | yapılmadı |
+| 2-171 | Gasbın mânâsı ve taşınmazda gasp | 2/462–464 | evet | yapıldı (27.12) | yapılmadı |
+| 2-172 | Gaspın hükmü, ödeme ve elde edilen kazanç | 2/464–467 | evet | yapıldı (27.12) | yapılmadı |
+| 2-173 | Gasbedileni değiştirmek ve yırtmak | 2/467–469 | evet | yapıldı (27.12) | yapılmadı |
+| 2-174 | Gasbedilen araziye bina, boyama, ziyadeler ve menfaatler | 2/469–473 | evet | yapıldı (27.12) | yapılmadı |
 | 2-175 | Rehnin mânâsı, meşruluğu ve teslimi | 2/474–476 | evet | yapılmadı | yapılmadı |
 | 2-176 | Helâk olan rehnin ödenmesi | 2/476–478 | evet | yapılmadı | yapılmadı |
 | 2-177 | Rehni korumak, getirmek ve masrafı | 2/478–481 | evet | yapılmadı | yapılmadı |
