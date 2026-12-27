@@ -5,7 +5,7 @@ Dal: `claude/sira-ihtiyar`. Anahtar `ihtiyar`, raf `fikih`. Düzen: RUMUZLU, KEL
 ## Durum
 | Cüz | Öbek | Yazılan | 1. okuma | 2. okuma | PDF/telefon | Yayın |
 |---|---|---|---|---|---|---|
-| 1 | 1105 | 95 ünite; birinci okuma bitti (1105/1105), ikinci okuma sürüyor | – | – | – | – |
+| 1 | 1105 | 95 ünite; birinci ve ikinci okuma bitti; sırada mukaddime, PDF, telefon görüntüsü, yayın | – | – | – | – |
 | 2 | – | – | – | – | – | – |
 | 3 | – | – | – | – | – | – |
 | 4 | – | – | – | – | – | – |
