@@ -1,13 +1,14 @@
 # Muhtasarü'l-Kudûrî: devam notu
 
 Dal: `claude/sira-kuduri`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, `SERH-DILI.md`. Bitmeden `main`'e konmaz.
-Metin yaklaşık 42.300 kelimedir; <!--SAY-->42.614 kelimesi derlendi (500 ünite, 3822 dipnot, hata 0, fark 0)<!--/SAY-->. `basi` 50 yapıldı; yeterlidir, bir daha değişmez.
+Metin yaklaşık 42.300 kelimedir; <!--SAY-->42.614 kelimesi derlendi (500 ünite, 3865 dipnot, hata 0, fark 0)<!--/SAY-->. `basi` 50 yapıldı; yeterlidir, bir daha değişmez.
 
 ## Yeni oturumda ilk işler (sırayla)
 1. `git checkout claude/sira-kuduri`; betikler depo `/home/claude/el-mihrab` içinde, kaynaklar `/home/claude/kay` içinde diye yazılmıştır.
 2. `python3 tools/medreseler/kaynak/kuduri-indir.py /home/claude/kay` (kud, lub, cev, hid, rad; 1 dk, sınandı).
 3. `python3 tools/medreseler/kaynak/kuduri-tashih.py 105 471` (Tashîh; siteden doğrudan iner, 1–2 dk; basılı sayfa = Şâmile + 15; 471'den sonrası yoktur, geçilmez).
-4. `bash tools/medreseler/kaynak/kuduri-dr.sh` → hata 0, fark 0 görülmeden yeni ünite yazılmaz.
+4. `python3 tools/medreseler/kaynak/kuduri-ek.py /home/claude/kay` (ek kaynakların anılan sayfaları; birkaç saniye).
+5. `bash tools/medreseler/kaynak/kuduri-dr.sh` → hata 0, fark 0 görülmeden yeni ünite yazılmaz.
 
 ## Araçlar (`tools/medreseler/kaynak/`)
 - `kuduri-oku.py lub 2/54 2/70`: sayfaları okur (lub, cev, hid, rad). `kuduri-tas.py 239 245`: Tashîh.
@@ -65,7 +66,7 @@ En kolay yol: `kuduri-unite/136.txt`'yi örnek al. `p: > son kelimeler` metni im
 | Ferâiz | 491–500 | evet | evet | evet |
 
 **Kalınan yer: <!--YER-->kitap tamamlandı ve yayına hazırlandı (27 Aralık 2026)<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
-Mukaddime (`00.txt`) yazıldı; kaynakları `kaynak/mukaddime-kaynaklari.md`. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
+Mukaddime (`00.txt`) yazıldı; kaynakları `kaynak/mukaddime-kaynaklari.md`. Notlar: `kaynak/kuduri-notlar.txt`. Hocaya sorulacak 28 madde kaynaklardan araştırıldı ve ünitelere yazıldı (27 Aralık 2026): `SORULAR-COZUM.md`. Hoca kitabı görmedi.
 Kayıt, KELSIZ, RUMUZLU, PDF, README yapıldı.
 
 ## Mizanpaj notu

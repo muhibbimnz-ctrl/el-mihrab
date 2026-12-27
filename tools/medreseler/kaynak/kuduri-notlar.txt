@@ -4,7 +4,7 @@ NÜSHALAR
 A  Şâmile 124336: Kâmil Muhammed Uveyda neşri, Dârü'l-Kütübi'l-İlmiyye, 1418/1997 (OpenITI Sham19Y0124336). Dizgi hatası çoktur.
 B  el-Lübâb'ın üst metni, Şâmile 21496 (OpenITI Shamela0021496).
 T  et-Tashîh ve't-tercîh'in üst metni, Ziyâ Yûnus neşri, Şâmile 985 (sayfa numarası = Şâmile sayfası + 15).
-Üçü de harekesizdir; hareke bizdendir. Bu üç metin dijitaldir, basılı sayfa resmi ile karşılaştırılmadı.
+Üçü de harekesizdir; hareke bizdendir, el-Cevhere'nin harekeli Şâmile metniyle (21596) karşılaştırıldı (aşağıda). Bu üç metin dijitaldir, basılı sayfa resmi ile karşılaştırılmadı.
 
 TAHÂRET (1-5. ünite)
 - "وغسل اليدين" A | "غسل اليدين" B, T: B, T alındı.
@@ -267,3 +267,12 @@ NÜSHA FARKLARI, 406–420. ÜNİTELER (Da'vâ)
 - 500: A ve B "فاضرب المسألة الثانية في الأولى"; el-Cevhere'nin metninde ve Lübâb'ın açıklamasında "وفق المسألة الثانية" olduğundan öyle yazıldı (hesabı değiştirir).
 - 497: "ويحجب الجد أمه"; el-Cevhere bazı nüshalarda "ولا يحجب" olduğunu, bunun dedenin mirasçı olmadığı hâlde geçerli olduğunu söyler.
 - 498: Annenin babasının sırası: metin ölenin çocuğunu öne alır; el-Cevhere zâhir rivayette Ebû Hanîfe'nin annenin babasını öne aldığını bildirir. İkisi de yazıldı.
+
+## Hocaya sorulacak 28 maddenin araştırması (27 Aralık 2026)
+Yukarıdaki 1–28. sorular kaynaklardan araştırıldı ve dipnotuyla ünitelere yazıldı. Çizelge: `serh/SORULAR-COZUM.md`. Araştırma yapay zekânındır, hoca onayı değildir. Şâmile'nin tek tük sayfaları `kuduri-ek.py` ile iner.
+- Hareke (3. soru): metnin 42.614 kelimesinden 27.956'sı el-Cevhere'nin harekeli metninde aynı komşu kelimelerle bulundu. 257 kelimede kelime içi, 814 kelimede kelime sonu farkı çıktı; hepsine bakıldı. Sondaki farkların çoğu iki kelimeyi bağlayan harekedir (مِنْ / مِنَ). İçtekiler ya iki okuyuşu da doğru olan kelimelerdir (جنازة, رطل, إصبع, يسدل) ya da el-Cevhere'nin dijital metnindeki yanlışlardır (المولى / المولي, المحكمين, علو). Yalnız 218. ünitede "عَمَرَتْ" yerine "عُمِّرَتْ" alındı. Kalan 14.658 kelime eşleşmedi, karşılaştırılmadı.
+- 138. ünite: paranın değeri değişince "ittifakla aynı para ödenir" denmişti. Reddü'l-muhtâr 4/533–534 Ebû Yûsuf'un son sözünün "değeri ödenir" olduğunu ve fetvanın buna göre verildiğini nakleder. Ünite, özet ve sorular düzeltildi.
+- 101. ünite: "بها" Lübâb'ın üst metninde de vardır (1/193); yukarıdaki "yalnız A'dadır" sözü yanlıştır. el-Cevhere ve el-Hidâye'nin metninde yoktur. Şerh "بمنى" der.
+- 309. ünite: Lübâb 3/91'deki "والصحيح قوله" dizgi hatasıdır; et-Tashîh 362 ve Reddü'l-muhtâr 3/48 "قولهما" der.
+- 21. ünite: Zühaylî 3/1820'de Acem miskali dijital metinde "8,4" yazılıdır, rakamlar yer değiştirmiştir; aynı sayfada yirmi miskal 96 gram verildiğinden 4,8 alındı.
+- 138. ünite: Akademi kararının başlığında milâdî yıl 1998 basılmıştır; hicrî 1409 yılı 1988'dir.
