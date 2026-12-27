@@ -1,490 +1,554 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 4-057
-## مَا لَا قَطْعَ فِيهِ | El kesilmeyen mallar ve kişiler
-g: Hangi malı çalan elini kaybetmez? Eşinden, akrabasından veya borçlusundan çalan ne olur?
-bs: Değersiz ve çabuk bozulan mallar
-p: فَصْلٌ (وَلَا قَطْعَ فِيمَا يُوجَدُ تَافِهًا مُبَاحًا فِي دَارِ الْإِسْلَامِ: كَالْحَطَبِ وَالسَّمَكِ وَالصَّيْدِ وَالطَّيْرِ وَالنُّورَةِ وَالزَّرْنِيخِ وَنَحْوِهَا) لِحَدِيثِ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا: «إِنَّ الْيَدَ كَانَتْ لَا تُقْطَعُ عَلَى عَهْدِ رَسُولِ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي الشَّيْءِ التَّافِهِ» وَهُوَ الْحَقِيرُ، وَهُوَ مُبَاحٌ فِي الْأَصْلِ بِصُورَتِهِ، حَقِيرٌ لِقِلَّةِ الرَّغَبَاتِ فِيهِ،
-p: وَلِهَذَا لَا يَجْرِي فِيهِ الشُّحُّ وَالضِّنَةُ، وَمَا كَانَ كَذَلِكَ لَا يُؤْخَذُ عَلَى كُرْهٍ مِنَ الْمَالِكِ عَادَةً فَلَا حَاجَةَ إِلَى الزَّاجِرِ كَمَا قُلْنَا فِيمَا دُونَ النِّصَابِ، وَمَا فِيهِ مِنَ الشِّرِكَةِ الْعَامَّةِ فِي الْأَصْلِ يُوجِبُ الشُّبْهَةَ. وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا قَطْعَ فِي الطَّيْرِ» وَيَعُمُّ جَمِيعَ الطُّيُورِ حَتَّى الدَّجَاجَ وَالْبَطَّ، وَيَدْخُلُ فِي السَّمَكِ الْمَلِحِ وَالطَّرِيِّ.
-p: قَالَ: (وَلَا مَا يَتَسَارَعُ إِلَيْهِ الْفَسَادُ: كَالْفَوَاكِهِ الرَّطْبَةِ وَاللَّبَنِ وَاللَّحْمِ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا قَطْعَ فِي الطَّعَامِ» قَالُوا: مَعْنَاهُ مَا يَتَسَارَعُ إِلَيْهِ الْفَسَادُ لِأَنَّهُ يُقْطَعُ فِي الْحُبُوبِ وَالسُّكَّرِ إِجْمَاعًا. وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا قَطْعَ فِي ثَمَرٍ وَلَا كَثَرٍ» قَالَ مُحَمَّدٌ: الثَّمَرُ مَا كَانَ عَلَى رُءُوسِ النَّخْلِ وَالْكَثَرُ: الْجُمَّارُ.
-p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا قَطْعَ فِي الثِّمَارِ» وَمَا آوَاهُ الْجَرِينُ فَفِيهِ الْقَطْعُ وَهُوَ مَوْضِعٌ تُجْمَعُ فِيهِ الثِّمَارُ إِذَا صُرِمَتْ، وَالَّذِي يُجْمَعُ عَادَةً هُوَ الْيَابِسُ. قَالَ: (وَلَا مَا يَتَأَوَّلُ فِيهِ الْإِنْكَارُ: كَالْأَشْرِبَةِ الْمُطْرِبَةِ وَآلَاتِ اللَّهْوِ وَالنَّرْدِ وَالشَّطَرَنْجِ وَصَلِيبِ الذَّهَبِ) لِأَنَّهُ يُصْدَّقُ دَعْوَاهُ فِي تَأْوِيلِهِ الْإِنْكَارَ لِأَنَّهُ ظَاهِرُ حَالِ الْمُسْلِمِ، بَلْ يَجِبُ عَلَيْهِ ذَلِكَ لِأَنَّهُ نَهْيٌ عَنِ الْمُنْكَرِ.
-t: Fasıl. {Dârülislâmda önemsiz ve mubah olarak bulunan şeyde kesme yoktur: odun, balık, av, kuş, kireç, zırnık ve benzerleri gibi}; Âişe’nin, “El, Allah’ın Resûlü zamanında önemsiz şeyde kesilmezdi” hadisi sebebiyledir. O değersizdir; aslında bu hâliyle mubahtır, ona istek az olduğu için değersizdir.
-t: ¶Bunun için onda cimrilik ve kıskançlık olmaz. Böyle olan, âdette sahibi istemeden alınmaz; nisaptan azında söylediğimiz gibi caydırıcıya ihtiyaç yoktur. Aslında herkesin ortak olması şüphe doğurur. Hz. Peygamber, “Kuşta kesme yoktur” buyurur; tavuk ve ördeğe varıncaya kadar bütün kuşları kapsar. Balığa tuzlanmışı da tazesi de girer.
-t: ¶Müellif dedi ki: {Taze meyve, süt ve et gibi çabuk bozulanda da kesilmez}; Hz. Peygamber, “Yiyecekte kesme yoktur” buyurur. Dediler ki: Anlamı çabuk bozulandır; tahılda ve şekerde icmâ ile kesilir. “Semerde ve keserde kesme yoktur” da buyurur. Muhammed der ki: Semer, hurma ağacının başındaki meyvedir; keser, hurma göbeğidir.
-t: ¶Hz. Peygamber, “Meyvelerde kesme yoktur; harmanın barındırdığında kesme vardır” da buyurur. Harman, toplanan meyvelerin biriktirildiği yerdir, âdette biriktirilen de kuru olandır. Müellif dedi ki: {İnkârla yorumlanan şeyde de kesilmez: coşturucu içkiler, eğlence aletleri, tavla, satranç ve altın haç gibi}; kötülüğü engellemeyi istediği yolundaki iddiası doğrulanır. Müslümanın görünen hâli budur, hatta bu ona vâciptir; kötülükten sakındırmaktır.
-k: **Kıtlık günlerinde** hiçbir yiyecekte el kesilmez.[^1]
-dk: “Kuşta kesme yoktur” sözü Hz. Peygamber’den **bulunamamıştır**; Osman’ın sözü olarak nakledilmiştir.[^2] “Yiyecekte kesme yoktur” lafzı ise Hasan-ı Basrî’den sahâbî anılmadan gelmiştir.[^3]
-hd: abudawud | لاَ قَطْعَ فِي ثَمَرٍ وَلاَ كَثَرٍ | Ağaçtaki meyve ve hurma göbeği hakkındaki nastır.
-ky: رد 4/91 | kıtlık
-ky: عر 3/241 | kuş
-ky: عر 3/242 | yiyecek
-bs: Mushaf, çocuk ve köle
-p: قَالَ: (وَلَا فِي سَرِقَةِ الْمُصْحَفِ الْمُحَلَّى)؛ وَعَنْ أَبِي يُوسُفَ أَنَّهُ يُقْطَعُ إِذَا بَلَغَتِ الْحِلْيَةُ نِصَابًا لِأَنَّهَا لَيْسَتْ مِنَ الْمُصْحَفِ فَاعْتُبِرَتْ بِانْفِرَادِهَا. وَلَنَا أَنَّهُ يَتَأَوَّلُ فِيهِ الْقِرَاءَةَ، وَلِأَنَّ الْإِحْرَازَ لِأَجْلِ الْمَكْتُوبِ وَلَا مَالِيَّةَ لَهُ، وَمَا وَرَاءَهُ تَبَعٌ كَالْجِلْدِ وَالْوَرَقِ وَالْحِلْيَةِ وَلَا عِبْرَةَ بِالتَّبَعِ،
-p: وَالْأَصْلُ أَنَّهُ مَتَى اجْتَمَعَ مَا يَجِبُ فِيهِ الْقَطْعُ وَمَا لَا يَجِبُ لَا يُقْطَعُ كَالشَّرَابِ وَمَاءِ الْوَرْدِ فِي إِنَاءِ ذَهَبٍ أَوْ فِضَّةٍ، لِأَنَّهُ اجْتَمَعَ دَلِيلَا الْقَطْعِ وَعَدِمِهِ فَأَوْرَثَ شُبْهَةً، حَتَّى لَوْ شَرِبَ مَا فِي الْإِنَاءِ فِي الدَّارِ ثُمَّ أَخْرَجَ الْإِنَاءَ مِنَ الدَّارِ فَارِغًا قُطِعَ، لِأَنَّ الْمَقْصُودَ حِينَئِذٍ هُوَ الْإِنَاءُ، رَوَاهُ هِشَامٌ عَنْ مُحَمَّدٍ.
-p: (وَ) كَذَلِكَ (الصَّبِيِّ الْحُرِّ الْمُحَلَّى)، وَعَنْ أَبِي يُوسُفَ: أَنَّهُ يُقْطَعُ لِأَنَّ الْحُلِيَّ غَيْرُهُ فَكَانَ مَقْصُودًا. وَلَنَا أَنَّ الْحُلِيَّ تَبَعٌ لَهُ وَهُوَ لَيْسَ بِمَالٍ، وَلِأَنَّهُ يُتَأَوَّلُ فِي أَخْذِهِ خَوْفَ الْهَلَاكِ وَرَدَّهُ عَلَى أَهْلِهِ، وَلَوْ كَانَ قَصْدُهُ الْحُلِيَّ لَأَخَذَهُ دُونَ الصَّبِيِّ؛ وَكَذَا لَوْ سَرَقَ كَلْبًا عَلَيْهِ قَلَائِدُ فِضَّةٍ لِأَنَّهَا تَبَعٌ لَهُ وَلَا قَطْعَ فِي الْأَصْلِ فَكَذَا فِي التَّبَعِ.
-p: قَالَ: (وَلَا فِي سَرِقَةِ الْعَبْدِ) صَغِيرًا كَانَ أَوْ كَبِيرًا عِنْدَ أَبِي يُوسُفَ لِأَنَّهُ آدَمِيٌّ مِنْ وَجْهٍ مَالٌ مِنْ وَجْهٍ، وَقَالَا: يُقْطَعُ فِي الْعَبْدِ الصَّغِيرِ لِأَنَّهُ مَالٌ لِكَوْنِهِ مُنْتَفَعًا بِهِ، أَوْ بِعَرَضِيَّةِ الِانْتِفَاعِ لِأَنَّهُ خِدَاعٌ أَوْ غَصْبٌ وَلَيْسَ سَرِقَةً، وَإِذَا كَانَ يُعَبِّرُ عَنْ نَفْسِهِ وَيَعْقِلُ فَهُوَ كَالْكَبِيرِ.
-t: Müellif dedi ki: {Süslü mushafı çalmada da kesilmez}; Ebû Yûsuf’tan süsü nisaba ulaşırsa kesileceği nakledilir; süs mushaftan değildir, tek başına hesaplanır. Delilimiz şudur: Okumak için aldığı yorumlanır. Koruma yazılan içindir, onun da mal değeri yoktur. Ötesi, cilt, yaprak ve süs gibi, ona bağlıdır; bağlı olana bakılmaz.
-t: ¶Asıl kural şudur: Kesme gereken ile gerekmeyen birleşirse kesilmez. Altın veya gümüş kaptaki içki ve gülsuyu böyledir; kesmenin de kesmemenin de delili birleşmiş, şüphe doğurmuştur. Hatta kaptakini evde içip sonra kabı evden boş çıkarsa kesilir; o zaman maksat kaptır. Hişâm bunu Muhammed’den rivayet eder.
-t: ¶{Üzerinde ziynet bulunan hür çocuk da böyledir}; Ebû Yûsuf’tan kesileceği nakledilir, ziynet ondan başkadır, maksat odur. Delilimiz şudur: Ziynet ona bağlıdır, o mal değildir. Onu almasını, ölmesinden korkup ailesine geri götürmek olarak yorumlar; maksadı ziynet olsaydı çocuğu değil onu alırdı. Üzerinde gümüş tasmalar bulunan köpek çalarsa da böyledir; tasma ona bağlıdır, asılda kesme yoktur, bağlı olanda da yoktur.
-t: ¶Müellif dedi ki: {Köle çalmada da kesilmez}; Ebû Yûsuf’a göre küçük de büyük de olsa birdir, bir yönden insan, bir yönden maldır. İkisi der ki: Küçük kölede kesilir; kendisinden yararlanılan veya yararlanılmaya elverişli bir maldır. Büyükte ise aldatma veya gasptır, hırsızlık değildir. Kendini anlatabiliyor ve aklediyorsa büyük gibidir.
-k: Köle hakkında **ikisinin ayrımı** Fetva metnindedir: kendini anlatanı çalanda kesilmez, küçüğünü çalanda kesilir.[^1]
-ky: رد 4/93 | köle
-bs: Ekin, kitap, değerli ağaç ve eşya
-p: قَالَ: (وَلَا فِي سَرِقَةِ الزَّرْعِ قَبْلَ حَصَادِهِ وَالثَّمَرَةِ عَلَى الشَّجَرِ) لِعَدَمِ الْحِرْزِ وَلِلْحَدِيثِ الْمُتَقَدِّمِ. قَالَ: (وَلَا فِي كُتُبِ الْعِلْمِ) لِأَنَّهُ يَتَأَوَّلُ قِرَاءَتَهَا، وَلِأَنَّ الْمَقْصُودَ مَا فِيهَا وَلَيْسَ بِمَالٍ، وَيُقْطَعُ فِي دَفَاتِرِ الْحِسَابِ لِأَنَّ مَا فِيهَا غَيْرُ مَقْصُودٍ، وَإِنَّمَا الْمَقْصُودُ الْكَاغَدُ؛ وَلَوْ سَرَقَ الْجِلْدَ وَالْكَوَاغِدَ قَبْلَ الْكِتَابَةِ قُطِعَ، وَفِي كُتُبِ الْأَدَبِ رِوَايَتَانِ.
-p: قَالَ: (وَيُقْطَعُ فِي السَّاجِ وَالْقَنَا وَالْأَبَنُوسِ وَالصَّنْدَلِ وَالْعُودِ وَالْيَاقُوتِ وَالزَّبَرْجَدِ وَالْفُصُوصِ كُلِّهَا) لِأَنَّهَا مِنْ أَنْفَسِ الْأَمْوَالِ وَأَعَزِّهَا مَرْغُوبٌ فِيهَا، وَلَا تُوجَدُ مُبَاحَةً فِي دَارِ الْإِسْلَامِ لِصُورَتِهَا فَصَارَتْ كَالذَّهَبِ وَالْفِضَّةِ.
-p: (وَ) يُقْطَعُ فِي (الْأَوَانِي الْمُتَّخَذَةِ مِنَ الْخَشَبِ) لِأَنَّهَا الْتَحَقَتْ بِالْأَمْوَالِ النَّفِيسَةِ بِالصَّنْعَةِ، وَلَا قَطْعَ فِي الْعَاجِ مَا لَمْ يُعْمَلْ، فَإِذَا عُمِلَ مِنْهُ شَيْءٌ قُطِعَ فِيهِ، وَلَا قَطْعَ فِي الزُّجَاجِ لِأَنَّ الْمَكْسُورَ مِنْهُ تَافِهٌ، وَالْمَصْنُوعَ يَتَسَارَعُ إِلَيْهِ الْفَسَادُ.
-p: وَقِيلَ يُقْطَعُ فِي الْمَصْنُوعِ لِأَنَّهُ مَالٌ نَفِيسٌ لَا يَتَسَارَعُ إِلَيْهِ الْفَسَادُ. قَالَ مُحَمَّدٌ: لَوْ سَرَقَ جُلُودَ السِّبَاعِ الْمَدْبُوغَةَ وَقِيمَتُهَا مِائَةٌ لَا قَطْعَ، وَلَوْ جُعِلَتْ مِصَلَاةً أَوْ بِسَاطًا قُطِعَ، لِأَنَّهَا خَرَجَتْ مِنْ أَنْ تَكُونَ جُلُودَ السِّبَاعِ لِتَغَيُّرِ اسْمِهَا وَمَعْنَاهَا.
-t: Müellif dedi ki: {Biçilmeden ekini ve ağaçtaki meyveyi çalmada da kesilmez}; koruma yoktur, geçen hadis de vardır. Müellif dedi ki: {İlim kitaplarında da kesilmez}; okumak için aldığı yorumlanır, maksat içindekidir, o mal değildir. Hesap defterlerinde kesilir; içindeki maksat değildir, maksat kâğıttır. Cilt ve kâğıdı yazılmadan çalarsa kesilir. Edebiyat kitaplarında iki rivayet vardır.
-t: ¶Müellif dedi ki: {Tik, mızrak kamışı, abanoz, sandal, öd ağacı, yakut, zeberced ve bütün yüzük taşlarında kesilir}; malların en değerlilerinden ve en makbullerindendir, bu hâlleriyle dârülislâmda mubah bulunmaz, altın ve gümüş gibi olur.
-t: ¶{Ağaçtan yapılmış kaplarda} da kesilir; işçilikle değerli mallara katılmıştır. Fildişinde işlenmedikçe kesme yoktur; ondan bir şey yapılmışsa kesilir. Camda kesme yoktur; kırığı önemsizdir, işlenmişi çabuk bozulur.
-t: ¶İşlenmişinde kesileceği de söylendi; çabuk bozulmayan değerli maldır. Muhammed der ki: Kıymeti yüz olan tabaklanmış yırtıcı hayvan derileri çalsa kesme yoktur. Seccade veya yaygı yapılmış olsa kesilir; adı ve anlamı değiştiği için yırtıcı hayvan derisi olmaktan çıkmıştır.
-k: Evin ve caminin **takılı kapısını** çalanda kesilmez; kapı korur, kendisi korunmaz.[^1]
-kd: Hesap defterinden kasıt **hesabı geçmiş** olandır; kullanılan defterde istenen içindeki bilgidir, kesilmez.[^2]
-ky: رد 4/92 | kapı
-ky: رد 4/94 | kullanılan defter
-bs: Hırsız sayılmayanlar ve kefen soyan
-p: قَالَ: (وَلَا قَطْعَ عَلَى خَائِنٍ، وَلَا نَبَّاشٍ، وَلَا مُنْتَهِبٍ، وَلَا مُخْتَلَسٍ) قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا قَطْعَ عَلَى خَائِنٍ وَلَا مُنْتَهِبٍ وَلَا مُخْتَلِسٍ» وَلِأَنَّ الْحِرْزَ قَاصِرٌ فِي حَقِّ الْخَائِنِ لِأَنَّ الْمَالَ غَيْرُ مُحْرَزٍ عَنْهُ، وَالْمُنْتَهِبُ وَالْمُخْتَلِسُ مُجَاهِرٌ فَلَا يَكُونُ سَارِقًا.
-p: وَسُئِلَ عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ عَنِ الْمُخْتَلِسِ وَالْمُنْتَهِبِ فَقَالَ: تِلْكَ دُعَابَةٌ لَا شَيْءَ فِيهَا، وَلِأَنَّ اسْمَ السَّارِقِ لَا يَتَنَاوَلُهُ فَلَا يَدْخُلُ تَحْتَ النَّصِّ. وَأَمَّا النَّبَّاشُ فَيُقْطَعُ عِنْدَ أَبِي يُوسُفَ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ نَبَشَ قَطَعْنَاهُ» وَلِأَنَّهُ سَرَقَ مَالًا مُتَقَوَّمًا مِنْ حِرْزٍ مِثْلِهِ فَيُقْطَعُ.
-p: وَلَهُمَا مَا رَوَى الزُّهْرِيُّ أَنَّ نَبَّاشًا أُخِذَ فِي زَمَنِ مَرْوَانَ بِالْمَدِينَةِ وَالصَّحَابَةُ مُتَوَافِرُونَ يَوْمِئِذٍ فَأَجْمَعُوا أَنْ لَا قَطْعَ عَلَيْهِ، وَلِأَنَّ اسْمَ السَّارِقِ لَا يَتَنَاوَلُهُ، أَلَا تَرَى أَنَّ الْعَرَبَ أَفْرَدُوا لَهُ اسْمًا؟
-p: وَالْقَطْعُ وَجَبَ عَلَى السَّارِقِ نَصًّا؛ فَلَوْ أَوْجَبْنَاهُ عَلَيْهِ كَانَ إِلْحَاقًا لَهُ بِهِ فَيَكُونُ إِيجَابُ الْحُدُودِ بِالْقِيَاسِ فَلَا يَجُوزُ، وَلِأَنَّهُ لَيْسَ مِلْكًا لِلْمَيِّتِ لِانْقِطَاعِ مِلْكِهِ عَنْهُ بِالْمَوْتِ، وَلَا مِلْكًا لِلْوَرَثَةِ لِعَدَمِ جَوَازِ تَصَرُّفِهِمْ فِيهِ، فَلَمْ يَكُنْ لَهُ مَالِكٌ مُعَيَّنٌ فَلَا يُقْطَعُ كَمَالِ بَيْتِ الْمَالِ، وَمَا رَوَاهُ مَحْمُولٌ عَلَى السِّيَاسَةِ. وَقِيلَ هُوَ مَوْقُوفٌ وَلَيْسَ بِمَرْفُوعٍ.
-t: Müellif dedi ki: {Hain, kefen soyan, zorla alan ve kapıp kaçan için kesme yoktur}; Hz. Peygamber, “Hain, zorla alan ve kapıp kaçan için kesme yoktur” buyurur. Hain hakkında koruma eksiktir; mal ondan korunmuş değildir. Zorla alan ve kapıp kaçan açıktan yapar, hırsız olmaz.
-t: ¶Ali’ye kapıp kaçan ile zorla alan soruldu, “Bu bir densizliktir, onda bir şey yoktur” dedi. Hırsız adı onu kapsamaz, nassa girmez. Kefen soyan Ebû Yûsuf’a göre kesilir; Hz. Peygamber, “Kefen soyanı keseriz” buyurur. Dokunulmaz değeri olan malı benzerinin korumasından çalmıştır, kesilir.
-t: ¶İkisinin delili, Zührî’nin rivayetidir: Mervân zamanında Medine’de bir kefen soyan yakalandı, o gün sahâbe çoktu, ona kesme olmadığında birleştiler. Hırsız adı onu kapsamaz da; görülmez mi ki Araplar ona ayrı bir ad vermiştir?
-t: ¶Kesme hırsıza nasla vâcip olmuştur; ona da vâcip kılsak onu hırsıza katmış oluruz, hadleri kıyasla vâcip kılmak olur, câiz değildir. Kefen ölünün mülkü değildir, mülkü ölümle kesilmiştir. Tasarruf edemedikleri için mirasçıların da değildir. Belirli bir sahibi yoktur, hazine malı gibi kesilmez. Rivayet ettiği, siyasete yorulur. Bu sözün Hz. Peygamber’e ulaşmadığı, sahâbî sözü olduğu da söylendi.
-k: Şâfiî de keser. Bunu **âdet edinen** siyaseten kesilir.[^1][^2]
-dk: “Kefen soyanı keseriz” hadisinin senedinde **bilinmeyen kişiler** vardır.[^3]
-ky: هن 2/365 | Şâfiî
-ky: رد 4/94 | âdet edinen
-ky: عر 3/245 | senedi
-bs: Yakından, ortaktan ve borçludan çalma
-p: قَالَ: (وَلَا مَنْ سَرَقَ ذِي رَحِمٍ مُحَرَّمٍ، أَوْ مِنْ سَيِّدِهِ، أَوْ مِنِ امْرَأَةِ سَيِّدِهِ، أَوْ زَوْجِ سَيِّدَتِهِ، أَوْ زَوْجَتِهِ، أَوْ مُكَاتَبِهِ، أَوْ مِنْ بَيْتِ الْمَالِ، أَوْ مِنَ الْغَنِيمَةِ، أَوْ مَنْ مَالٍ لَهُ فِيهِ شَرِكَةٌ) لِوُقُوعِ الْخَلَلِ فِي الْحِرْزِ لِوُجُودِ الْإِذْنِ فِي الدُّخُولِ فِي الْبَعْضِ وَبُسُوطَةٍ فِي الْبَعْضِ فِي مَالِ الْآخَرِ،
-p: وَلِأَنَّ لَهُ حَقًّا فِي أَكْسَابِ الْمُكَاتَبِ وَلَهُ نَصِيبٌ فِي بَيْتِ الْمَالِ وَالْمَغْنَمِ، وَهُوَ مَرْوِيٌّ عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، وَكَذَا إِذَا سَرَقَ الْمُكَاتَبُ مِنْ مَوْلَاهُ لَا يُقْطَعُ، وَلَا يُقْطَعُ بِالسَّرِقَةِ مِنْ غَرِيمِهِ مِثْلَ مَالِهِ عَلَيْهِ لِأَنَّهُ اسْتَوْفَى حَقَّهُ، وَالْحَالُّ وَالْمُؤَجَّلُ سَوَاءٌ، لِأَنَّ الْحَقَّ ثَابِتٌ وَالتَّأْجِيلُ لِتَأْخِيرِ الْمُطَالَبَةِ، وَكَذَا لَوْ سَرَقَ أَكَثْرَ مِنْ حَقِّهِ لِأَنَّهُ يَصِيرُ شَرِيكًا بِمِقْدَارِ حَقِّهِ.
-p: وَكَذَا إِذَا أَخَذَ أَجْوَدَ مِنْ دَرَاهِمِهِ أَوْ أَرْدَأَ، لِأَنَّ الْجِنْسَ مُتَّحِدٌ؛ وَيُقْطَعُ بِسَرِقَةِ خِلَافِ جِنْسِ مَا عَلَيْهِ، لِأَنَّهُ لَيْسَ لَهُ وِلَايَةُ الِاسْتِيفَاءِ مِنْهُ إِلَّا بَيْعًا إِلَّا إِذَا قَالَ: أَخَذْتُهُ رَهْنًا بِحَقِّي أَوْ قَضَاءً بِهِ فَلَا يُقْطَعُ لِأَنَّهُ مُخْتَلَفٌ فِيهِ فَقَدْ ظُنَّ فِي مَوْضِعِهِ.
-t: Müellif dedi ki: {Mahrem yakınından, efendisinden, efendisinin karısından, hanım efendisinin kocasından, eşinden, mükâtebinden, hazineden, ganîmetten veya ortaklığı bulunan maldan çalan için de kesme yoktur}; bir kısmında girmeye izin bulunduğu için koruma bozulmuştur, bir kısmında öbürünün malında rahatlık vardır.
-t: ¶Mükâtebin kazançlarında hakkı, hazinede ve ganîmette payı vardır; bu, Ali’den nakledilmiştir. Mükâteb efendisinden çalarsa da kesilmez. Borçlusundan, üzerindeki malının benzerini çalmakla kesilmez; hakkını almıştır. Vadesi gelmiş ile gelmemiş birdir; hak sabittir, vade istemeyi geciktirmek içindir. Hakkından çoğunu çalarsa da böyledir; hakkı miktarında ortak olur.
-t: ¶Dirhemlerinden iyisini veya kötüsünü alırsa da böyledir; cins birdir. Alacağının cinsinden başkasını çalmakla kesilir; ondan ancak satışla alabilir. “Hakkıma rehin olarak aldım” veya “ödeme olarak aldım” derse kesilmez; bunda ihtilaf vardır, yerinde bir sanıdır.
-k: Süt akrabasından çalanda **kesilir**; süt akrabalığı yaygın bilinmez, rahatça girilmez.[^1]
-kd: Alacağı gümüşken altın çalan hakkında daha sahih olan **kesilmemesidir**; ikisi hükümde bir cins sayılır. Kişi zaruret hâlinde hakkını başka cinsten de alabilir.[^2]
-ky: هن 2/367 | süt akrabalığı
-ky: رد 4/95 | altın ve gümüş
-bs: Ortakları arasında çocuk veya kör bulunması
-p: قَوْمٌ سَرَقُوا وَفِيهِمْ صَبِيٌّ أَوْ مَجْنُونٌ لَا قَطْعَ عَلَيْهِمْ، وَإِنْ تَوَلَّى ذَلِكَ الْكَبِيرُ لِأَنَّهُ فِعْلُ وَاحِدٍ لَمْ يُوجِبِ الْقَطْعَ عَلَى الْبَعْضِ فَلَا يَجِبُ عَلَى الْبَاقِينَ لِلشُّبْهَةِ، وَكَذَا شَرِيكُ ذِي الرَّحِمِ الْمُحْرَمِ.
-p: وَقَالَ أَبُو يُوسُفَ: ادْرَإِ الْحَدَّ عَنِ الصَّبِيِّ وَالْمَحْرَمِ، وَاقْطَعِ الْآخَرَ اعْتِبَارًا لِحَالَةِ الِاجْتِمَاعِ بِحَالَةِ الِانْفِرَادِ، إِذْ فِعْلُ كُلِّ وَاحِدٍ مِنْهُمَا مُعْتَبَرٌ بِانْفِرَادِهِ، وَشَرِيكُ الْأَخْرَسِ كَشَرِيكِ الصَّبِيِّ فِي الْخِلَافِ لِأَنَّهُ لَا حَدَّ عَلَى الْأَخْرَسِ لِاحْتِمَالِ أَنَّهُ لَوْ نَطَقَ ادَّعَى شُبْهَةَ الشَّرِكَةِ وَنَحْوِهَا. قَالَ أَبُو حَنِيفَةَ: لَا يُقْطَعُ الْأَعْمَى إِذَا سَرَقَ لِجَهْلِهِ بِمَالِ غَيْرِهِ وَحِرْزِ غَيْرِهِ.
-t: Bir topluluk hırsızlık eder, içlerinde çocuk veya akıl hastası varsa hiçbirine kesme yoktur, bunu büyük üstlense de. Tek iştir, bir kısmına kesmeyi gerektirmemiştir, şüphe sebebiyle kalanlara da vâcip olmaz. Mahrem yakınla ortak olan da böyledir.
-t: ¶Ebû Yûsuf der ki: Çocuktan ve mahremden haddi düşür, öbürünü kes; birleşme hâli tek olma hâline kıyas edilir, her birinin işi tek başına geçerlidir. Dilsizin ortağı bu ihtilafta çocuğun ortağı gibidir. Dilsize had yoktur, konuşsa ortaklık şüphesi veya benzerini ileri sürme ihtimali vardır. Ebû Hanîfe der ki: Kör çalarsa kesilmez; başkasının malını ve başkasının korumasını bilmez.
-k: Fetva metni **hiçbirinin kesilmeyeceğini** alır; çocuk yanında bunak ve mahrem yakın da anılır.[^1]
-tb: Kimden çaldı?
-| Mal sahibi | Kesilir mi? |
-| Kardeşi | Hayır |
-| Süt kardeşi | Evet |
-| Eşi | Hayır |
-| Borçlusu, alacağı kadar | Hayır |
-| Hazine | Hayır |
-ky: رد 4/89 | ortak
-oz: Aslında mubah, önemsiz ve çabuk bozulan malda kesme yoktur.
-oz: Mushaf, ilim kitabı ve eğlence aletinde yorum şüphesi vardır.
-oz: Hain, zorla alan ve kapıp kaçan hırsız sayılmaz.
-oz: Mahrem yakından, eşten ve ortak maldan çalanın eli kesilmez.
-oz: Kesilmemek malı ödememek demek değildir.
-al: Bahçeden ağaçtaki elmaları çaldı. | Kesilmez, elmaları öder, ta‘zîr edilir.
-al: Kardeşimin evinden para çaldım. | Kesilmez, parayı geri verirsin.
-al: Çantamı elimden kapıp kaçtı. | Hırsız sayılmaz, ta‘zîr edilir, malı geri verir.
-al: Alacağımı vermeyen adamdan alacağım kadar para aldım. | Hakkını almışsındır, kesme yoktur.
-s: Mushaf çalan niçin kesilmez? | Okumak için aldı denebilir | Ucuzdur | Ağırdır | Vakıftır || Yorum ihtimali şüphe doğurur.
-s: Süt kardeşinden çalan niçin kesilir? | Rahatça girilmez | Uzaktır | Zengindir | Yabancıdır || Süt akrabalığı yaygın bilinmez.
-s: Kefen soyanda ikisinin delili nedir? | Sahâbe birleşmesi | Örf | İstihsan | Zaruret || Mervân zamanında kesilmemiştir.
-s: Hazineden çalan niçin kesilmez? | Onda payı vardır | Az maldır | Gizlidir | Sahipsizdir || Kendi hakkı şüphe doğurur.
+# 4-065
+## الْمُوَادَعَةُ وَنَبْذُ الْعَهْدِ | Barış antlaşması ve bozulduğunun bildirilmesi
+g: Düşmanla ne zaman barış yapılır, süresi ne kadardır? Barıştan vazgeçen devlet habersiz saldırabilir mi? Para karşılığı barış olur mu?
+bs: Barışın câiz olduğu hâl
+p: فَصْلٌ (وَإِذَا كَانَ لِلْمُسْلِمِينَ قُوَّةٌ لَا يَنْبَغِي لَهُمْ مُوَادَعَةُ أَهْلِ الْحَرْبِ) لِأَنَّهُ لَا مَصْلَحَةَ فِي ذَلِكَ لِمَا فِيهِ مِنْ تَرْكِ الْجِهَادِ صُورَةً وَمَعْنًى أَوْ تَأْخِيرِهِ، لِأَنَّ الْمُوَادَعَةَ طَلَبُ الْأَمَانَ وَتَرْكُ الْقِتَالِ، قَالَ تَعَالَى: ﴿فَلا تَهِنُوا وَتَدْعُوا إِلَى السَّلْمِ وَأَنْتُمُ الأَعْلَوْنَ﴾.
+p: (وَإِنْ لَمْ يَكُنْ لَهُمْ قُوَّةٌ فَلَا بَأْسَ بِهِ) لِأَنَّهُ خِيَرَةٌ لِلْمُسْلِمِينَ، قَالَ تَعَالَى: ﴿وَإِنْ جَنَحُوا لِلسَّلْمِ فَاجْنَحْ لَهَا﴾ أَيْ إِنْ مَالُوا إِلَى الْمُصَالَحَةِ فَمِلْ إِلَيْهِمْ وَصَالِحْهُمْ، وَالْمُعْتَبَرُ فِي ذَلِكَ مَصْلَحَةُ الْإِسْلَامِ وَالْمُسْلِمِينَ، فَيَجُوزُ عِنْدَ وُجُودِ الْمَصْلَحَةِ دُونَ عَدَمِهَا، وَلِأَنَّ عَلَيْهِمْ حِفْظَ أَنْفُسِهِمْ بِالْمُوَادَعَةِ،
+p: أَلَا يَرَى «أَنَّهُ ﷺ صَالَحَ أَهْلَ مَكَّةَ عَامَ الْحُدَيْبِيَةِ عَلَى وَضْعِ الْحَرْبِ عَشْرَ سِنِينَ»، وَلِأَنَّ الْمُوَادَعَةَ إِذَا كَانَتْ مَصْلَحَةَ الْمُسْلِمِينَ كَانَ جِهَادًا مَعْنًى، لِأَنَّ الْمَقْصُودَ دَفْعُ الشَّرِّ وَقَدْ حَصَلَ، وَتَجُوزُ الْمُوَادَعَةُ أَكْثَرَ مِنْ عَشْرِ سِنِينَ عَلَى مَا يَرَاهُ الْإِمَامُ مِنَ الْمَصْلَحَةِ، لِأَنَّ تَحْقِيقَ الْمَصْلَحَةِ وَالْخَيْرِ لَا يَتَوَقَّتُ بِمُدَّةٍ دُونَ مُدَّةٍ.
+t: Fasıl. Müellif dedi ki: {Müslümanların gücü varsa dârülharp halkıyla barış yapmaları uygun olmaz}; cihadı görünüşte ve anlamca bırakmak veya geciktirmek olduğundan bunda yarar yoktur. Barış, güven isteyip savaşı bırakmaktır. Allah Teâlâ, “Gevşemeyin ve üstün olduğunuz hâlde barışa çağırmayın” buyurur.
+t: ¶{Güçleri yoksa sakınca yoktur}; Müslümanlar için hayırlıdır. Allah Teâlâ, “Barışa yanaşırlarsa sen de ona yanaş” buyurur, yani anlaşmaya meylederlerse sen de onlara meylet ve onlarla anlaş. Bunda ölçü İslâm’ın ve Müslümanların yararıdır; yarar varsa câiz olur, yoksa olmaz. Barışla kendilerini korumak da onların görevidir.
+t: ¶Hz. Peygamber Hudeybiye yılında Mekke halkıyla on yıl savaşmamak üzere anlaşmadı mı! Barış Müslümanların yararınaysa anlamca cihat olur; maksat kötülüğü savmaktır, gerçekleşmiştir. Devlet başkanının gördüğü yarara göre on yıldan uzun barış da câizdir; yararı ve hayrı gerçekleştirmek belli bir süreyle sınırlanmaz.
+k: Barış, savaş gibi **kötülüğü savmak** içindir; ölçü bu olduğundan rivayet edilen süreyle sınırlı kalmaz.[^1]
+dk: Süre için **iki** ve **dört yıl** diyen rivayetler de vardır; on yıl İbn İshâk’ın naklidir.[^2][^3]
+or: 8:61 | وان جنحوا للسلم فاجنح لها | Barışın câiz olduğunun delilidir.
+hd: abudawud | اصْطَلَحُوا عَلَى وَضْعِ الْحَرْبِ عَشْرَ سِنِينَ | Hudeybiye antlaşmasının süresini verir.
+ky: هن 2/381 | süre
+ky: عر 3/269 | on yıl
+ky: عر 3/270 | dört yıl
+bs: Antlaşmanın bittiğini bildirme
+p: قَالَ: (فَإِنْ وَادَعَهُمْ، ثُمَّ رَأَى الْقِتَالَ أَصْلَحَ نَبَذَ إِلَى مَلِكِهِمْ) وَقَاتَلَهُمْ، قَالَ تَعَالَى: ﴿فَانْبِذْ إِلَيْهِمْ عَلَى سَوَاءٍ﴾، «وَالنَّبِيُّ ﷺ نَبَذَ الْمُوَادَعَةَ الَّتِي كَانَتْ بَيْنَهُ وَبَيْنَ أَهْلِ مَكَّةَ»، وَلِأَنَّ الْمُعْتَبَرَ الْمَصْلَحَةُ عَلَى مَا بَيَّنَّا، فَإِذَا تَبَدَّلَتْ يَصِيرُ النَّبْذُ جِهَادًا، وَتَرْكُهُ تَرْكَ الْجِهَادِ صُورَةً وَمَعْنًى، وَلَا بُدَّ مِنَ النَّبْذِ تَحَرُّزًا عَنِ الْغَدْرِ الْمَنْهِيِّ عَنْهُ، وَيَكْتَفِي بِعِلْمِ الْمَلِكِ لِأَنَّهُ صَاحِبُ أَمْرِهِمْ وَيُعْلِمُهُمْ بِذَلِكَ،
+p: وَيَشْتَرِطُ مُدَّةً يُبَلِّغُ خَبَرَ النَّبْذِ إِلَى جَمَاعَتِهِمْ، فَإِذَا مَضَتْ مُدَّةٌ يُمْكِنُ الْمَلِكُ إِعْلَامُهُمْ جَازَ مُقَاتَلَتُهُمْ وَإِنْ لَمْ يُعْلِمْهُمْ، لِأَنَّ التَّقْصِيرَ مِنْ مَلِكِهِمْ فَلَا يَكُونُ غَدْرًا، وَلَوْ آمَنَهُمْ وَلَمْ يَنْزِلُوا مِنْ حَصْنِهِمْ فَلَا بَأْسَ بِقِتَالِهِمْ بَعْدَ الْإِعْلَامِ، وَإِنْ نَزَلُوا إِلَى عَسْكَرِ الْمُسْلِمِينَ فَهُمْ عَلَى أَمَانِهِمْ حَتَّى يَعُودُوا إِلَى حِصْنِهِمْ لِأَنَّهُمْ نَزَلُوا بِسَبَبِ الْأَمَانِ، فَلَا يَزَالُونَ عَلَى حُكْمِهِ حَتَّى يَعُودُوا إِلَيْهِ.
+p: قَالَ: (وَإِنْ بَدَءُوا بِخِيَانَةٍ وَعَلِمَ مَلِكُهُمْ بِهَا قَاتَلَهُمْ مِنْ غَيْرِ نَبْذٍ) لِأَنَّهُمْ قَدْ نَقَضُوا الْعَهْدَ لِمَا كَانَ بِاخْتِيَارِ مَلِكِهِمْ؛ أَمَّا لَوْ دَخَلَ مِنْهُمْ جَمَاعَةٌ دَارَنَا وَقَطَعُوا الطَّرِيقَ بِغَيْرِ أَمْرِ الْمَلِكِ لَا يَكُونُ نَقْضًا فِي حَقِّ الْجَمِيعِ لِأَنَّهُ بِغَيْرِ إِذَنِ الْمَلِكِ، وَيَكُونُ نَقْضًا فِي حَقِّهِمْ خَاصَّةً فَيُقْتَلُونَ.
+t: Müellif dedi ki: {Onlarla barış yapıp sonra savaşı daha yararlı görürse bunu hükümdarlarına bildirir} ve onlarla savaşır. Allah Teâlâ, “Onlara açıkça ve eşitlikle bildir” buyurur. Hz. Peygamber Mekke halkıyla arasındaki antlaşmanın bittiğini bildirmiştir. Ölçü açıkladığımız gibi yarardır; o değişince bildirmek cihat, bunu bırakmak görünüşte ve anlamca cihadı bırakmak olur. Yasak olan sözü bozmaktan sakınmak için bildirmek şarttır. Hükümdarın bilmesi yeter; işlerinin sahibidir, onlara bunu o bildirir.
+t: ¶Haberin hepsine ulaşacağı bir süre şarttır. Hükümdarın bildirebileceği süre geçince, bildirmemiş olsa bile onlarla savaşmak câizdir; kusur hükümdarlarındadır, sözü bozma olmaz. Onlara güvence vermiş, kalelerinden inmemişlerse bildirdikten sonra savaşmakta sakınca yoktur. Müslümanların ordugâhına inmişlerse kalelerine dönünceye kadar güven altındadırlar; güvence sebebiyle inmişlerdir, oraya dönünceye kadar onun hükmünde kalırlar.
+t: ¶Müellif dedi ki: {Hıyanete onlar başlar ve hükümdarları bunu bilirse bildirmeden onlarla savaşır}; hükümdarlarının isteğiyle olduğu için antlaşmayı bozmuşlardır. İçlerinden bir topluluk ülkemize girip hükümdarın emri olmadan yol keserse, hükümdarın izniyle olmadığı için hepsi hakkında bozma sayılmaz; yalnız onlar hakkında bozma olur, öldürülürler.
+k: Yol kesenler **güçlü bir toplulukla** açıkça savaşıyorsa antlaşma yalnız onlar hakkında bozulur; hükümdarları izin vermişse hepsi hakkında bozulur.[^1]
+dk: “Mekkelilere bildirdi” sözü **rivayetlere uymaz**; antlaşmayı Kureyş kendisi bozmuştur.[^2]
+or: 8:58 | فانبذ اليهم على سواء | Antlaşmayı bitirenin bunu açıkça bildirmesinin delilidir.
+hd: abudawud | مَنْ كَانَ بَيْنَهُ وَبَيْنَ قَوْمٍ عَهْدٌ فَلاَ يَشُدُّ عُقْدَةً وَلاَ يَحُلُّهَا حَتَّى يَنْقَضِيَ أَمَدُهَا | Süre dolmadan veya bildirmeden saldırılamayacağını gösterir.
+ky: هن 2/382 | yol kesenler
+ky: عر 3/271 | Kureyş’in bozması
+bs: Para karşılığı barış
+p: قَالَ: (وَيَجُوزُ أَنْ يُوَادِعُهُمْ بِمَالٍ وَبِغَيْرِهِ) إِذَا كَانَ فِي ذَلِكَ مَصْلَحَةٌ لِلْمُسْلِمِينَ، وَلَهُمْ حَاجَةٌ إِلَى الْمَالِ لِمَا مَرَّ. (وَمَا أَخَذُوهُ قَبْلَ مُحَاصَرَتِهِمْ) بِأَنْ أَرْسَلَ إِلَيْهِمْ رَسُولًا (فَهُوَ كَالْجِزْيَةِ) لَا يُخَمَّسُ لِأَنَّهُ مَالُ أَهْلِ الْحَرْبِ حَصَلَ لَنَا بِغَيْرِ قِتَالٍ (وَ) مَا أَخَذُوهُ (بَعْدَهَا) أَيْ مُحَاصَرَتِهِمْ يُخَمَّسُ (كَالْغَنِيمَةِ) وَيُقَسَّمُ الْبَاقِي لِأَنَّهُ حَصَلَ بِقُوَّةِ الْجَيْشِ.
+p: قَالَ: (وَإِنْ دَفْعَ إِلَيْهِمْ مَالًا لِيُوَادِعُوهُ جَازَ عِنْدَ الضَّرُورَةِ) وَهُوَ خَوْفُ الْهَلَاكِ، لِأَنَّ دَفْعَ الْهَلَاكِ وَاجِبٌ بِأَيِّ طَرِيقٍ كَانَ، فَإِنَّهُ إِذَا لَمْ يَكُنْ بِالْمُسْلِمِينَ قُوَّةٌ ظَهَرَ عَلَيْهِمْ عَدُّوهُمْ فَأَخَذَ الْأَنْفُسَ وَالْأَمْوَالَ، وَقَدْ قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اجْعَلْ مَالَكَ دُونَ نَفْسِكَ» وَإِنْ لَمْ يَكُنْ ضَرُورَةٌ لَا يَجُوزُ لِمَا فِيهِ مِنْ إِلْحَاقِ الذِّلَّةِ بِالْمُسْلِمِينَ وَإِعْطَاءِ الدَّنِيئَةِ: أَيِ الْخِسَّةِ فِي الدِّينِ.
+t: Müellif dedi ki: {Onlarla mal karşılığında ve malsız barış yapabilir}; bunda Müslümanların yararı varsa ve mala ihtiyaçları bulunuyorsa, geçen sebeple. {Kuşatmadan önce aldıkları}, onlara elçi göndermesi gibi, {cizye gibidir}, beşte biri ayrılmaz; dârülharp halkının malıdır, bize savaşsız gelmiştir. {Ondan sonra} yani kuşatmadan sonra aldıklarının beşte biri {ganîmet gibi} ayrılır ve kalanı bölüştürülür; ordunun gücüyle elde edilmiştir.
+t: ¶Müellif dedi ki: {Barış yapsınlar diye onlara mal vermesi zaruret hâlinde câizdir}; zaruret yok olma korkusudur, yok olmayı hangi yolla olursa olsun savmak vâciptir. Müslümanların gücü yoksa düşmanları onlara üstün gelir, canları ve malları alır. Hz. Peygamber, “Malını canının önüne koy” buyurur. Zaruret yoksa Müslümanları aşağılatmak ve dinde zillet vermek olduğundan câiz olmaz.
+k: Alınan bu mal **cizyenin harcandığı yerlere** harcanır.[^1]
+dk: “Malını canının önüne koy” sözü bulunan rivayette **Cündeb’in öğüdüdür**: Belâ gelirse malını canının, canını dininin önüne sür.[^2]
+ky: هن 2/382 | harcama yeri
+ky: عر 3/272 | Cündeb’in öğüdü
+bs: Mürtedler, bâğîler ve komutana verilen hediye
+p: قَالَ: (وَالْمُرْتَدُّونَ إِذَا غَلَبُوا عَلَى مَدِينَةٍ، وَأَهْلُ الذِّمَّةِ إِذَا نَقَضُوا الْعَهْدَ كَالْمُشْرِكِينَ فِي الْمُوَادَعَةِ) أَمَّا الْمُرْتَدُّونَ فَلِأَنَّ الْإِسْلَامَ مَرْجُوٌّ مِنْهُمْ فَيُوَادِعُهُمْ لِيَنْظُرُوا فِي أُمُورِهِمْ فَرُبَّمَا عَادُوا إِلَى الْإِسْلَامِ، إِلَّا أَنَّهُ لَا يَأْخُذُ مِنْهُمْ مَالًا لِأَنَّهُ بِمَنْزِلَةِ الْجِزْيَةِ، وَلَا جِزْيَةَ عَلَيْهِمْ لِأَنَّهُ لَا يَجُوزُ تَأْخِيرُ قَتْلِهِمْ بِمَالٍ يُؤْخَذُ مِنْهُمْ لِمَا يَأْتِي إِنْ شَاءَ اللَّهُ تَعَالَى،
+p: وَلَوْ أَخَذَهُ لَا يَرُدُّهُ لِعَدَمِ الْعِصْمَةِ، وَلَوْ غُلِبُوا فَقَدْ صَارَتْ دَارُهُمْ دَارَ حَرْبٍ وَأَمْوَالُهُمْ غَنِيمَةً، فَكَذَا أَهْلُ الذِّمَّةِ لِأَنَّهُمْ لَمَّا نَقَضُوا الْعَهْدَ صَارُوا كَغَيْرِهِمْ مِنْ أَهْلِ الْحَرْبِ، وَيَجُوزُ أَخْذُ الْمَالِ مِنْهُمْ لِأَنَّهُ لَا يَجُوزُ تَرْكُهُمْ بِالْجِزْيَةِ، بِخِلَافِ الْمُرْتَدِّينَ وَعَبَدَةِ الْأَوْثَانِ مِنَ الْعَرَبِ كَالْمُرْتَدِّينَ فِي الْمُوَادَعَةِ، لِأَنَّهُ لَا يُقْبَلُ مِنْهُمْ إِلَّا الْإِسْلَامُ أَوِ السَّيْفُ،
+p: وَكَذَلِكَ أَهْلُ الْبَغْيِ فِي الْمُوَادَعَةِ، لَكِنْ إِنْ أَخَذَ مِنْهُمْ مَالًا يَرُدُّهُ عَلَيْهِمْ إِذَا وَضَعَتِ الْحَرْبُ أَوْزَارَهَا لِأَنَّهُمْ مُسْلِمُونَ لَوْ أُصِيبَ مَالُهُمْ بِالْقِتَالِ يُرَدُّ عَلَيْهِمْ، وَيُكْرَهُ لِأَمِيرِ الْجَيْشِ أَوْ قَائِدٍ مِنْ قُوَّادِ الْمُسْلِمِينَ أَنْ يَقْبَلَ هَدِيَّةَ أَهْلِ الْحَرْبِ فَيَخْتَصُّ بِهَا، بَلْ يَجْعَلُهَا فَيْئًا لِلْمُسْلِمِينَ لِأَنَّهُ إِنَّمَا أُهْدِيَ إِلَيْهِ بِمَنَعَةِ الْمُسْلِمِينَ لَا بِنَفْسِهِ.
+t: Müellif dedi ki: {Bir şehri ele geçiren mürtedler ve antlaşmayı bozan zimmîler barışta müşrikler gibidir.} Mürtedlerin Müslüman olması umulur; işlerini düşünsünler diye onlarla barış yapar, belki İslâm’a dönerler. Ancak onlardan mal almaz; cizye gibi olur, onlara cizye yoktur. Allah Teâlâ dilerse gelecek sebeple, alınan mal karşılığında öldürülmelerini geciktirmek câiz değildir.
+t: ¶Onu alırsa dokunulmazlığı olmadığından geri vermez. Üstün gelirlerse yurtları dârülharp, malları ganîmet olur. Zimmîler de böyledir; antlaşmayı bozunca öbür dârülharp halkı gibi olurlar. Onlardan mal almak câizdir; çünkü cizyeyle bırakılabilirler. Mürtedler böyle değildir. Arapların putperestleri barışta mürtedler gibidir; onlardan yalnız İslâm veya kılıç kabul edilir.
+t: ¶Bâğîler de barışta böyledir; ancak onlardan mal alırsa savaş bitince geri verir. Müslümandırlar; savaşta malları ele geçse de onlara geri verilir. Ordu komutanının veya Müslümanların komutanlarından birinin dârülharp halkının hediyesini kabul edip kendine ayırması mekruhtur; onu Müslümanların ortak malı yapar. Hediye ona kendisi için değil, Müslümanların gücü sebebiyle verilmiştir.
+k: Barışla mürtedlere savaş **geciktirilir**, çünkü Müslüman olmaları umulur; alınan mal cizyeye benzer.[^1]
+kd: Mürtedlerle barış, **bir şehri ele geçirip** orası dârülharp olmuşsa câizdir; geçirmemişlerse değildir.[^2]
+ky: هن 2/382 | mürtedler
+ky: رد 4/134 | mürtedler
+bs: Silah satışı ve mushaf götürme
+p: قَالَ: (وَيُكْرَهُ بَيْعُ السِّلَاحِ وَالْكُرَاعِ مِنْ أَهْلِ الْحَرْبِ وَتَجْهِيزُهُ إِلَيْهِمْ قَبْلَ الْمُوَادَعَةِ وَبَعْدَهَا) لِأَنَّ النَّبِيَّ ﷺ نَهَى عَنْ ذَلِكَ، وَلِمَا فِيهِ مِنْ تَقْوِيَتِهِمْ عَلَى الْمُسْلِمِينَ لِأَنَّهُ مَعْصِيَةٌ، وَكَذَلِكَ الْحَدِيدُ وَكُلُّ مَا هُوَ أَصْلٌ فِي آلَاتِ الْحَرْبِ، وَهُوَ الْقِيَاسُ فِي الطَّعَامِ وَالشَّرَابِ،
+p: إِلَّا أَنَا جَوَّزْنَاهُ لِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَمَرَ ثُمَامَةَ بِأَنْ يَمِيرَ أَهْلَ مَكَّةَ» وَكَانُوا حَرْبًا عَلَيْنَا وَلِأَنَّا نَحْتَاجُ إِلَى بَعْضِ مَا فِي بِلَادِهِمْ مِنَ الْأَدْوِيَةِ، فَلَوْ مَنَعْنَا عَنْهُمُ الْمِيرَةَ لَمَنَعُوهَا عَنَّا، وَلَا يُكْرَهُ إِدْخَالُ ذَلِكَ عَلَى أَهْلِ الذِّمَّةِ لِأَنَّهُمُ الْتَحَقُوا بِالْمُسْلِمِينَ فِي الْأَحْكَامِ،
+p: وَلَا يُمَكَّنُ الْحَرْبِيُّ أَنْ يَنْقُلَ إِلَى دَارِ الْحَرْبِ السِّلَاحَ وَالْكُرَاعَ وَالْحَدِيدَ وَالدَّقِيقَ إِذَا اشْتَرَاهُ فِي دَارِ الْإِسْلَامِ مُسْلِمًا كَانَ أَوْ كَافِرًا، وَلَا يُمْنَعُ أَنْ يَرْجِعَ بِمَا جَاءَ بِهِ مِنْ هَذِهِ الْأَشْيَاءِ لِأَنَّهُ تَنَاوَلَهُ عَقْدُ الْأَمَانِ، فَإِنْ أَسْلَمَ بَعْضَ عَبِيدِهِ مُنِعَ مِنْ إِدْخَالِهِ دَارَ الْحَرْبِ لِأَنَّ الْمُسْلِمَ يُمْنَعُ مِنْ ذَلِكَ.
+p: وَلَا بَأْسَ بِإِدْخَالِ الْمُصْحَفِ أَرْضَ الْحَرْبِ لِقِرَاءَةِ الْقُرْآنِ مَعَ جَيْشٍ عَظِيمٍ أَوْ تَاجِرٍ دَخَلَ بِأَمَانٍ لِأَنَّ الْغَالِبَ السَّلَامَةُ، وَيُكْرَهُ ذَلِكَ مَعَ سَرِيَّةٍ أَوْ جَرِيدَةِ خَيْلٍ يُخَافُ عَلَيْهِمُ الِانْهِزَامَ لِأَنَّهُ رُبَّمَا وَقَعَ فِي أَيْدِي أَهْلِ الْحَرْبِ فَيَسْتَخِفُّونَ بِهِ، وَكُتُبُ الْفِقْهِ بِمَنْزِلَةِ الْمُصْحَفِ.
+t: Müellif dedi ki: {Barıştan önce de sonra da dârülharp halkına silah ve at satmak ve onları onlara göndermek mekruhtur}; Hz. Peygamber bunu yasaklamıştır, bunda onları Müslümanlara karşı güçlendirme vardır, günahtır. Demir ve savaş araçlarının aslı olan her şey de böyledir. Yiyecek ve içecekte de kıyas budur.
+t: ¶Ancak Hz. Peygamber’in, bizimle savaş hâlindeyken Mekke halkına erzak götürmesini Sümâme’ye emrettiği rivayet edildiği için ona cevaz verdik. Ülkelerindeki bazı ilaçlara da muhtacız; erzakı onlardan kessek onlar da bizden keserdi. Bunları zimmîlere götürmek mekruh değildir; hükümlerde Müslümanlara katılmışlardır.
+t: ¶Harbî, Müslüman veya kâfir köleyi, silahı, atı, demiri ve unu dârülislâmda satın alınca dârülharbe götürmesine izin verilmez. Bunlardan getirdiğiyle dönmesi engellenmez; güvence anlaşması onu kapsamıştır. Kölelerinden biri Müslüman olursa onu dârülharbe götürmesi engellenir; Müslüman bundan alıkonur.
+t: ¶Kur’an okumak için mushafı büyük bir orduyla veya güvenceyle giren tüccarla dârülharbe götürmekte sakınca yoktur; çoğunlukla güvenliktir. Bozguna uğramalarından korkulan küçük birlikle veya atlı müfrezeyle mekruhtur; dârülharp halkının eline geçebilir, onu küçümserler. Fıkıh kitapları mushaf hükmündedir.
+k: Barışta da silah satılmaz; antlaşma her an **bozulabilir**, karşımızda yine düşman olurlar.[^1]
+kd: Fetva metni silah satışına **haram** der.[^2]
+dk: Silah satışını yasaklayan rivayet dârülharp hakkında **bulunamamıştır**; bulunan, fitne zamanındaki satıştır.[^3]
+hd: muslim | لاَ تُسَافِرُوا بِالْقُرْآنِ فَإِنِّي لاَ آمَنُ أَنْ يَنَالَهُ الْعَدُوُّ | Yasağın sebebini de bildirir.
+tb: Barış karşılığı mal
+| Mal | Hüküm |
+| Kuşatmadan önce alınan | Cizye gibi harcanır |
+| Kuşatmadan sonra alınan | Beşte biri ayrılır, kalanı bölüştürülür |
+| Mürtedden alınan | Alınmaz, alındıysa geri verilmez |
+| Bâğîden alınan | Savaş bitince geri verilir |
+| Düşmana verilen | Yalnız yok olma korkusunda |
+ky: هن 2/382 | barışta satış
+ky: رد 4/134 | haram oluşu
+ky: عر 3/272 | silah satışı
+oz: Barış, Müslümanların yararı varsa câizdir; süresi yarara göredir.
+oz: Barıştan vazgeçen, bunu bildirip haberin yayılmasını bekler.
+oz: Hıyaneti düşman başlatırsa bildirmek gerekmez.
+oz: Komutana verilen hediye kendisinin değildir.
+al: Barış sürüyor, ordu habersiz saldırdı. | Sözü bozmaktır, haramdır.
+al: Karşı tarafın hükümdarı saldırı emri verdi. | Antlaşma bozulmuştur, bildirmek gerekmez.
+al: Komutana düşmandan değerli bir at geldi. | Müslümanların ortak malı olur.
+al: Barışta düşmana demir satıyorum. | Yapamazsın, silahın aslıdır.
+s: Antlaşmanın bittiği kime bildirilir? | Hükümdarlarına | Her ferde | Tüccara | Kimseye || İşlerinin sahibi odur.
+s: Bildirdikten sonra niçin beklenir? | Haber hepsine ulaşsın | Mal toplansın | Kış geçsin | Gece olsun || Aldatma olmaması için.
+s: Düşmana mal vermek ne zaman câizdir? | Yok olma korkusunda | Her zaman | Hiçbir zaman | Bayramda || Yok olmayı savmak vâciptir.
+s: Yiyecek satışı niçin câizdir? | Sümâme hadisi | Kıyas | Örf | İcmâ || Kıyas yasak olmasıydı.
 
-# 4-058
-## كَيْفِيَّةُ الْقَطْعِ وَالضَّمَانُ | Kesmenin yapılışı ve malın ödenmesi
-g: El nereden kesilir? Yeniden çalan ne olur? Eli kesilen hırsız malı da öder mi?
-bs: Elin kesilmesi ve dağlanması
-p: فَصْلٌ (وَتُقْطَعُ يَمِينُ السَّارِقِ مِنَ الزَّنْدِ وَتُحْسَمُ) أَمَّا الْقَطْعُ فَلِلْقِرَاءَةِ الْمَشْهُورَةِ، وَأَمَّا الْيَمِينُ فَلِقِرَاءَةِ ابْنِ مَسْعُودٍ وَعَلَيْهِ الْإِجْمَاعُ. وَأَمَّا مِنَ الزَّنْدِ لِأَنَّ الْآيَةَ مُجْمَلَةٌ، فَإِنَّ الْيَدَ تَتَنَاوَلُ إِلَى الْإِبِطِ وَتَتَنَاوَلُ إِلَى الزَّنْدِ وَإِلَى الْمِرْفَقِ، وَقَدْ وَرَدَتِ السُّنَّةُ مُفَسِّرَةً لَهَا بِمَا ذَكَرْنَا، فَإِنَّ «النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَمَرَ بِقَطْعِ يَدِ السَّارِقِ مِنَ الزَّنْدِ».
-p: وَأَمَّا الْحَسْمُ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فَاقْطَعُوهُ وَاحْسِمُوهُ» وَلِأَنَّهُ إِذَا لَمْ تُحْسَمُ يُؤَدِّي إِلَى التَّلَفِ، لِأَنَّ الدَّمَ لَا يَنْقَطِعُ إِلَّا بِهِ، وَالْحَدُّ زَاجِرٌ غَيْرُ مُتْلِفٍ، وَلِهَذَا لَا يُقْطَعُ فِي الْحَرِّ الشَّدِيدِ وَالْبَرْدِ الشَّدِيدِ.
-t: Fasıl. {Hırsızın sağ eli bilekten kesilir ve dağlanır.} Kesme meşhur okuyuş, sağ el İbn Mes‘ûd’un okuyuşu sebebiyledir, icmâ da buna göredir. Bilekten kesilmesi şundandır: Âyet kapalıdır; “el” koltuğa kadarını, bileğe kadarını ve dirseğe kadarını kapsar. Sünnet onu söylediğimizle açıklayarak gelmiştir; Hz. Peygamber hırsızın elinin bilekten kesilmesini emretmiştir.
-t: ¶Dağlama, Hz. Peygamber’in “Kesin ve dağlayın” sözü sebebiyledir. Dağlanmazsa ölüme götürür; kan ancak onunla durur. Had caydırıcıdır, öldürücü değildir. Bunun için şiddetli sıcakta ve şiddetli soğukta kesilmez.
-k: Dağlama bizde **vâcip**, Şâfiî’ye göre mendubdur. Yağın bedeli ve kesenin ücreti hırsızdandır.[^1]
-dk: Bilekten kesme hadisinin lafzı “**eklemden**”dir; Dârekutnî, İbn Adî ve Beyhakī ayrı yollarla nakletmiştir.[^2]
-ky: رد 4/104 | dağlama
-ky: عر 3/248 | eklemden
-bs: Yeniden çalan
-p: (فَإِنْ عَادَ قُطِعَتْ رِجْلَهُ الْيُسْرَى، فَإِنْ عَادَ لَمْ يُقْطَعْ وَيُحْبَسْ حَتَّى يَتُوبَ) وَالْأَصْلُ أَنَّ حَدَّ السَّرِقَةِ شُرِعَ زَاجِرًا لَا مُتْلِفًا، لِأَنَّ الْحُدُودَ شُرِعَتْ لِلزَّجْرِ عَنِ ارْتِكَابِ الْكَبَائِرِ لَا مُتْلِفَةً لِلنُّفُوسِ الْمُحْتَرَمَةِ، فَكُلُّ حَدٍّ يَتَضَمَّنُ إِتْلَافَ النَّفْسِ مِنْ كُلِّ وَجْهٍ أَوْ مِنْ وَجْهٍ لَمْ يُشْرَعْ حَدًّا، وَكُلُّ قَطْعٍ يُؤَدِّي إِلَى إِتْلَافِ جِنْسِ الْمَنْفَعَةِ كَانَ إِتْلَافًا لِلنَّفْسِ مِنْ وَجْهٍ فَلَا يُشْرَعُ،
-p: وَقَطْعُ الْيَدِ الْيُسْرَى وَالرِّجْلِ الْيُمْنَى يُؤَدِّي إِلَى إِتْلَافِ جِنْسِ مَنْفَعَةِ الْبَطْشِ وَالْمَشْيِ فَلَا يُشْرَعُ حَدًّا، وَإِلَيْهِ الْإِشَارَةُ بِقَوْلِ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ: إِنِّي لَأَسْتَحِي مِنَ اللَّهِ أَنْ لَا أَدَعَ لَهُ يَدًا يَأْكُلُ بِهَا وَيَسْتَنْجِي بِهَا وَرِجْلًا يَمْشِي عَلَيْهَا، وَبِهَذَا حَاجَّ بَقِيَّةَ الصَّحَابَةِ فَحَجَّهُمْ فَانْعَقَدَ إِجْمَاعًا.
-p: وَعَنْ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ أُتِيَ بِرَجُلٍ أَقْطَعِ الْيَدِ وَالرِّجْلِ وَقَدْ سَرَقَ يُقَالُ لَهُ سَدُومٌ فَأَرَادَ أَنْ يَقْطَعَهُ، فَقَالَ لَهُ عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ: إِنَّمَا عَلَيْهِ قَطْعُ يَدٍ وَرِجْلٍ، فَحَبَسَهُ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَلَمْ يَقْطَعْهُ فَفَتْوَى عَلِيٍّ وَرُجُوعُ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا إِلَيْهِ مِنْ غَيْرِ نَكِيرٍ وَلَا مُخَالَفَةٍ مِنْ غَيْرِهِمَا دَلِيلٌ عَلَى إِجْمَاعِهِمْ عَلَيْهِ،
-p: أَوْ أَنَّهُ كَانَ شَرِيعَةً عَرَفُوهَا مِنْ رَسُولِ اللَّهِ ﷺ، وَهَذَا بِخِلَافِ الْقِصَاصِ لِأَنَّهُ حَقُّ الْعَبْدِ فَيَسْتَوْفِي جَبْرًا لَحِقَهُ. وَمَا رُوِيَ مِنَ الْحَدِيثِ فِي قَطْعِ أَرْبَعَةِ السَّارِقِ طَعَنَ فِيهِ الطَّحَاوِيُّ، أَوْ نَقُولُ: لَوْ صَحَّ لَاحْتَجَّ بِهِ الصَّحَابَةُ عَلَى عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ وَلَرَجَعَ إِلَيْهِمْ،
-p: وَحَيْثُ حَجَّهُمْ وَرَجَعُوا إِلَى قَوْلِهِ دَلَّ عَلَى عَدَمِ صِحَّتِهِ، فَإِنْ كَانَتْ يَدُهُ الْيُمْنَى ذَاهِبَةً أَوْ مَقْطُوعَةً تُقْطَعُ رِجْلُهُ الْيُسْرَى مِنَ الْمِفْصَلِ، وَإِنْ كَانَتْ رِجْلُهُ الْيُسْرَى مَقْطُوعَةً فَلَا قَطْعَ عَلَيْهِ لِمَا فِيهِ مِنَ الِاسْتِهْلَاكِ عَلَى مَا بَيَّنَّا، وَيَضْمَنُ السَّرِقَةَ وَيُحْبَسُ حَتَّى يَتُوبَ.
-t: {Yeniden çalarsa sol ayağı kesilir. Yine çalarsa kesilmez, tövbe edinceye kadar hapsedilir.} Asıl kural şudur: Hırsızlık haddi caydırıcı olarak konmuştur, yok edici olarak değil; hadler büyük günahlardan caydırmak içindir, saygın canları yok etmek için değildir. Her yönden veya bir yönden canı yok etmeyi içeren iş had yapılmaz. Bir yararın türünü yok etmeye götüren kesme de bir yönden canı yok etmektir, konmaz.
-t: ¶Sol eli ve sağ ayağı kesmek tutma ve yürüme yararının türünü yok etmeye götürür, had olarak konmaz. Ali’nin, “Ona yiyeceği ve temizleneceği bir el, üzerinde yürüyeceği bir ayak bırakmamaktan Allah’tan utanırım” sözü buna işaret eder. Kalan sahâbeyle bununla tartışmış, onları susturmuş, icmâ olmuştur.
-t: ¶Ömer’e, eli ve ayağı kesik, hırsızlık etmiş Sedûm adında bir adam getirildiği, onu kesmek istediği nakledilir. Ali ona, “Ona yalnız bir el ve bir ayak kesmek gerekir” dedi, Ömer onu hapsetti, kesmedi. Ali’nin fetvası ve Ömer’in, kendilerinden başkasının reddi ve karşı çıkması olmadan ona dönmesi, bunda birleştiklerinin delilidir.
-t: ¶Yahut bu, Allah’ın Resûlü’nden bildikleri bir hükümdü. Kısas böyle değildir; kul hakkıdır, hakkını gidermek için alınır. Hırsızın dört uzvunun kesilmesi hakkında rivayet edilen hadisi Tahâvî tenkit etmiştir. Yahut deriz ki: Sahih olsaydı sahâbe onu Ali’ye delil getirir, o da ona dönerdi.
-t: ¶Onları susturması ve sözüne dönmeleri sahih olmadığını gösterir. Sağ eli yoksa veya kesikse sol ayağı eklemden kesilir. Sol ayağı kesikse, açıkladığımız gibi tüketme olacağı için ona kesme yoktur. Çalınanı öder ve tövbe edinceye kadar hapsedilir.
-k: Şâfiî’ye göre **üçüncüde sol el**, dördüncüde sağ ayak kesilir.[^1]
-k: Üçüncüde hapisle birlikte **dövülür**; hapis, tövbe belirtisi görününceye kadardır.[^2]
-dk: Dört uzvun kesilmesi hadisi Ebû Dâvûd ve Nesâî’dedir; sonunda öldürme de geçer. Şâfiî bu hadisin **kaldırıldığını** söylemiştir.[^3][^4]
-ky: هن 2/369 | Şâfiî
-ky: رد 4/104 | dövme ve tövbe
-ky: عر 3/253 | dört uzuv
-ky: عر 3/254 | kaldırılması
-bs: Sakat ve kesik uzuv
-p: قَالَ: (فَإِنْ كَانَ أَقْطَعَ الْيَدَ الْيُسْرَى أَوْ أَشَلَّهَا أَوْ إِبْهَامِهَا أَوْ أَصْبُعَيْنِ سِوَاهَا، وَفِي رِوَايَةٍ ثَلَاثِ أَصَابِعَ أَوْ أَقْطَعَ الرِّجْلِ الْيُمْنَى أَوْ أَشَلَّهَا أَوْ بِهَا عَرَجٌ يَمْنَعُ الْمَشْيَ عَلَيْهَا لَمْ تُقْطَعْ يَدُهُ الْيُمْنَى وَلَا رِجْلُهُ الْيُسْرَى) وَجُمْلَتُهُ أَنَّهُ مَتَى كَانَ بِحَالٍ لَوْ قُطِعَتْ يَدُهُ الْيُمْنَى لَا يَنْتَفِعُ بِيَدِهِ الْيُسْرَى،
-p: أَوْ لَا يَنْتَفِعُ بِرِجْلِهِ الْيُمْنَى لِآفَةٍ كَانَتْ قَبْلَ الْقَطْعِ لَا يُقْطَعُ، لِأَنَّ فِيهِ تَفْوِيتَ جِنْسِ الْمَنْفَعَةِ بَطْشًا أَوْ مَشْيًا وَقِوَامُ الْيَدِ بِالْإِبْهَامِ، فَعَدَمُهَا أَوْ شَلَلُهَا كَشَلَلِ جَمِيعِ الْيَدِ، وَلَوْ كَانَتْ أُصْبُعٌ وَاحِدَةٌ سِوَى الْإِبْهَامِ مَقْطُوعَةً أَوْ شَلَّاءَ قُطِعَ، لِأَنَّ فَوَاتَ الْوَاحِدَةِ لَا يُوجِبُ نَقْصًا ظَاهِرًا فِي الْبَطْشِ، بِخِلَافِ الْأُصْبَعَيْنِ لِأَنَّهُمَا كَالْإِبْهَامِ فِي الْبَطْشِ.
-p: وَلَوْ كَانَتِ الْيَدُ الْيُمْنَى شَلَّاءَ أَوْ نَاقِصَةَ الْأَصَابِعِ يُقْطَعُ فِي ظَاهِرِ الرِّوَايَةِ، لِأَنَّ الْمُسْتَحَقَّ بِالنَّصِّ قَطْعُ يَدِهِ الْيُمْنَى دُونَ الْيُسْرَى وَاسْتِيفَاءُ النَّاقِصِ عِنْدَ تَعَذُّرِ اسْتِيفَاءِ الْكَامِلِ جَائِزٌ.
-p: وَعَنْ أَبِي يُوسُفَ: لَا يُقْطَعُ لِأَنَّ مُطْلَقَ الِاسْمِ يَتَنَاوَلُ الْكَامِلَ ذِكْرُهُ فِي اخْتِلَافِ زُفَرَ وَيَعْقُوبَ، وَلَوْ كَانَتْ رِجْلُهُ الْيُمْنَى مَقْطُوعَةَ الْأَصَابِعِ، فَإِنْ كَانَ يَسْتَطِيعُ الْمَشْيَ عَلَيْهَا قُطِعَتْ يَدُهُ الْيُمْنَى، وَإِلَّا فَلَا لِمَا بَيَّنَّا؛ فَإِنْ سَرَقَ فِي الثَّالِثَةِ بَعْدَ مَا قُطِعَتْ يَدُهُ وَرِجْلُهُ حُبِسَ وَضُرِبَ، لِأَنَّ الْقَطْعَ لَمَّا سَقَطَ لَمْ يَبْقَ إِلَّا الزَّجْرُ بِالْحَبْسِ وَالضَّرْبِ لِحَدِيثِ عُمَرَ رَضِيَ اللَّهُ عَنْهُ.
-t: Müellif dedi ki: {Sol eli veya sol elin başparmağı yahut ondan başka iki parmağı, bir rivayette üç parmağı kesikse veya bunlar çolaksa ya da sağ ayağı kesikse, felçliyse veya yürümeyi engelleyen topallığı varsa sağ eli ve sol ayağı kesilmez.} Bütünüyle şudur: Sağ eli kesilse sol elinden yararlanamayacak hâldeyse
-t: ¶veya kesmeden önceki bir âfet sebebiyle sağ ayağından yararlanamayacaksa kesilmez; bunda tutma veya yürüme yararının türünü yok etme vardır. Elin gücü başparmakladır; yokluğu veya felci bütün elin felci gibidir. Başparmaktan başka bir parmak kesik veya felçliyse kesilir; birinin yokluğu tutmada açık bir eksiklik gerektirmez. İki parmak böyle değildir, tutmada başparmak gibidir.
-t: ¶Sağ eli felçli veya parmakları eksikse zâhirü’r-rivâyede kesilir; nasla hak edilen sol elinin değil sağ elinin kesilmesidir. Tamı almak mümkün olmayınca eksiği almak câizdir.
-t: ¶Ebû Yûsuf’tan, adın kayıtsızı tamı kapsadığı için kesilmeyeceği nakledilir; onu İhtilâfü Züfer ve Ya‘kūb’da anar. Sağ ayağının parmakları kesikse, üzerinde yürüyebiliyorsa sağ eli kesilir, değilse açıkladığımız sebeple kesilmez. Eli ve ayağı kesildikten sonra üçüncüde çalarsa hapsedilir ve dövülür; kesme düşünce Ömer hadisi sebebiyle yalnız hapis ve dövmeyle caydırma kalır.
-k: Görevli **yanlışlıkla veya kasten sol eli** keserse Ebû Hanîfe’ye göre bir şey ödemez, yerine daha iyisi kalmıştır; ikisi kasıtta ödetir, Züfer yanılmada da ödetir.[^1]
-ky: هن 2/370 | sol elin kesilmesi
-bs: Çalınanı satın alması veya ona sahip çıkması
-p: قَالَ: (وَإِنِ اشْتَرَى السَّارِقُ الْمَسْرُوقَ أَوْ وُهِبَ لَهُ أَوِ ادَّعَاهُ لَمْ يُقْطَعْ)، وَقَالَ زُفَرُ: إِنْ كَانَ بَعْدَ الْقَضَاءِ بِالْقَطْعِ قُطِعَ، وَهُوَ رِوَايَةٌ عَنْ أَبِي يُوسُفَ لِأَنَّ السَّرِقَةَ قَدْ تَمَّتِ انْعِقَادًا وَظُهُورًا، وَبِالشِّرَاءِ وَالْهِبَةِ لَمْ يَتَبَيَّنْ قِيَامُ الْمِلْكِ وَقْتَ السَّرِقَةِ فَلَمْ تَثْبُتِ الشُّبْهَةُ.
-p: وَلَنَا أَنَّ الْإِمْضَاءَ فِي الْحُدُودِ مِنْ بَابِ الْقَضَاءِ لِلِاسْتِغْنَاءِ عَنِ الْقَضَاءِ بِالِاسْتِيفَاءِ، لِأَنَّ الْقَضَاءَ لِلظُّهُورِ وَهُوَ حَقُّ اللَّهِ تَعَالَى وَهُوَ ظَاهِرٌ عِنْدَهُ، وَإِذَا ثَبَتَ ذَلِكَ يُشْتَرَطُ قِيَامُ الْخُصُومَةِ عِنْدَ الِاسْتِيفَاءِ فَصَارَ كَمَا إِذَا مَلَكَهَا قَبْلَ الْقَضَاءِ، وَلِأَنَّ الشُّبْهَةَ دَارِئَةٌ وَأَنَّهَا تَتَحَقَّقُ بِمُجَرَّدِ الدَّعْوَى لِاحْتِمَالِ صِدْقِهِ.
-t: Müellif dedi ki: {Hırsız çalınanı satın alır, ona hibe edilir veya onun olduğunu iddia ederse kesilmez.} Züfer der ki: Kesme hükmünden sonraysa kesilir, Ebû Yûsuf’tan bir rivayet de budur; hırsızlık kurulma ve ortaya çıkma bakımından tamamlanmıştır. Satın alma ve hibeyle hırsızlık vaktinde mülkün bulunduğu anlaşılmaz, şüphe sabit olmaz.
-t: ¶Delilimiz şudur: Hadlerde uygulama hükümdendir; hüküm ancak hakkın alınmasıyla biter. Hüküm ortaya çıkarmak içindir, had ise Allah Teâlâ’nın hakkıdır, ona açıktır. Böyle olunca alınma sırasında davanın bulunması şart olur; hükümden önce mülk edinmesi gibi olur. Şüphe de haddi düşürür; doğru söylemesi ihtimaliyle yalnız iddiayla gerçekleşir.
-k: Hibede kesmenin düşmesi, malın hırsıza **teslim edilmesiyle** olur.[^1]
-k: Malın kıymeti piyasa sebebiyle nisabın altına düşerse de kesilmez; **Muhammed** kesileceğini söyler.[^2]
-ky: هن 2/371 | teslim
-ky: هن 2/372 | Muhammed
-bs: Malı geri verme ve ödeme
-p: قَالَ: (وَإِذَا قُطِعَ وَالْعَيْنُ قَائِمَةٌ فِي يَدِهِ رَدَّهَا) لِأَنَّهَا مِلْكُهُ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ وَجَدَ عَيْنَ مَالِهِ فَهُوَ أَحَقُّ بِهِ»؛ وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَطَعَ سَارِقَ رِدَاءِ صَفْوَانَ وَرَدََّ الرِّدَاءَ عَلَى صَفْوَانَ وَكَذَلِكَ إِنْ كَانَ مَلَكَهَا غَيْرُهُ بِأَيِّ طَرِيقٍ كَانَ وَهِيَ قَائِمَةٌ بِعَيْنِهَا لِمَا قُلْنَا.
-p: (وَإِنْ كَانَتْ هَالِكَةً لَمْ يَضْمَنْهَا) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا غُرْمَ عَلَى السَّارِقِ بَعْدَ مَا قُطِعَتْ يَمِينُهُ»، وَفِي رِوَايَةِ ابْنِ عَوْفٍ عَنْهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِذَا قُطِعَ السَّارِقُ فَلَا غُرْمَ عَلَيْهِ»، وَلِأَنَّهُ لَوْ ضَمِنَهَا لَمَلَكَهَا مِنْ وَقْتِ الْأَخْذِ عَلَى مَا عُرِفَ فِي الْغَصْبِ فَيَكُونُ الْقَطْعُ وَاقِعًا عَلَى أَخْذِ مِلْكِهِ وَلَا يَجُوزُ.
-p: وَرَوَى ابْنُ سَمَاعَةَ عَنْ مُحَمَّدٍ إِنِّي آمُرُهُ بِرَدِّ قِيمَةِ مَا اسْتَهْلَكَهُ، وَإِنْ كُنْتُ لَا أَقْضِي عَلَيْهِ بِذَلِكَ لِأَنَّ الْقَضَاءَ يُؤَدِّي إِلَى إِيجَابِ مَا يُنَافِي الْقَطْعَ لَكِنْ يُفْتَى بِالرَّدِّ لِأَنَّهُ أَتْلَفَ مَالًا مَحْظُورًا بِغَيْرِ حَقٍّ، وَكَذَلِكَ قُطَّاعُ الطَّرِيقِ، فَإِنْ سَقَطَ الْقَطْعُ لِشُبْهَةٍ ضَمِنَ، لِأَنَّ أَخْذَ مَالِ الْغَيْرِ مُوجِبٌ لِلضَّمَانِ وَإِنَّمَا سَقَطَ بِالْقَطْعِ عَلَى مَا بَيَّنَّا، فَإِذَا سَقَطَ الْقَطْعُ عَادَ الضَّمَانُ بِحَالِهِ.
-t: Müellif dedi ki: {Kesilir de mal elinde duruyorsa geri verir}; sahibinin mülküdür. Hz. Peygamber, “Malını bulan onu almaya daha haklıdır” buyurur. Safvân’ın ridasını çalanın elini kesmiş, ridayı Safvân’a geri vermiştir. Hangi yolla olursa olsun başkasına mülk etmiş ve mal aynen duruyorsa da böyledir.
-t: ¶{Yok olmuşsa ödemez}; Hz. Peygamber, “Sağ eli kesildikten sonra hırsıza ödeme yoktur” buyurur. İbn Avf’ın rivayetinde, “Hırsız kesilince ona ödeme yoktur” buyurur. Onu ödetse, gasıpta bilindiği gibi aldığı vakitten beri mülk edinirdi; kesme kendi mülkünü alması üzerine olur, câiz değildir.
-t: ¶İbn Semâa, Muhammed’den rivayet eder: Ona tükettiğinin kıymetini geri vermesini emrederim, hükümle zorlamasam da. Hüküm, kesmeye aykırı olanı vâcip kılmaya götürür; fakat haksız yere dokunulmaz malı telef ettiği için geri vermesiyle fetva verilir. Yol kesenler de böyledir. Kesme şüpheyle düşerse öder; başkasının malını almak ödemeyi gerektirir, kesmeyle düşmüştü, kesme düşünce geri döner.
-k: Şâfiî hem keser hem **ödetir**; biri Allah’ın, öbürü kulun hakkıdır.[^1]
-kd: Hükümle ödetilmese de, **Allah ile arasında** kıymetini ödemesiyle fetva verilir.[^2]
-dk: Nesâî bu hadisin sahâbî anılmadan geldiğini ve **sabit olmadığını** söyler; İbn Cerîr et-Taberî bitişik senedini sahih sayar.[^3][^4]
-hd: nasai | لاَ يُغَرَّمُ صَاحِبُ سَرِقَةٍ إِذَا أُقِيمَ عَلَيْهِ الْحَدُّ | Kesme ile ödetmenin birleşmediğinin delilidir.
-tb: Kaçıncı hırsızlık?
-| Hırsızlık | Ceza |
-| İlk | Sağ el |
-| İkinci | Sol ayak |
-| Üçüncü | Hapis ve dövme |
-| İkinci, sol ayağı yok | Hapis, malı ödeme |
-ky: هن 2/373 | Şâfiî
-ky: رد 4/110 | fetva
-ky: عر 3/255 | Nesâî
-ky: عر 3/256 | sahih sayan
-oz: İlkinde sağ el bilekten, ikincisinde sol ayak kesilir, sonra hapsedilir.
-oz: Bir yararın türünü yok edecek kesme yapılmaz.
-oz: Hırsız malı mülk edinir veya sahiplenirse kesme düşer.
-oz: Kesilen hırsız duran malı geri verir, yok olanı hükümle ödemez.
-al: Eli kesilen hırsızda param duruyordu. | Parayı geri alırsın.
-al: Hırsız paramı harcadı, eli kesildi. | Hükümle ödetilmez, ödemesi için fetva verilir.
-al: Çalınan malımı hüküm verildikten sonra hırsıza sattım. | Kesme düşer.
-al: Hırsız, “bu mal benimdi” dedi, delili yok. | Şüphe doğdu, kesilmez, malı öder.
-s: Çok soğukta niçin kesilmez? | Ölebilir | Zordur | Gizlidir | Gecikir || Had caydırıcıdır, öldürücü değildir.
-s: Üçüncüde niçin kesilmez? | Yararı yok eder | Alışmıştır | Affedilir | Azdır || Tutma veya yürüme bütünüyle gider.
-s: Kesme ile ödeme niçin birleşmez? | Mal onun olurdu | Mal azdır | Zengindir | Unutulur || Ödetilse kendi malını almış sayılır.
-s: Sağ eli felçli olan ne olur? | Kesilir | Kesilmez | Sol eli kesilir | Affedilir || Eksik de olsa hak edilen odur.
+# 4-066
+## الْأَمَانُ | Güvence vermek
+g: Bir tek Müslüman bütün bir şehre güvence verebilir mi? Kadının, kölenin, çocuğun, esirin güvencesi geçerli midir?
+bs: Bir kişinin güvencesi
+p: فَصْلٌ (وَإِذَا أَمَّنَ رَجُلٌ أَوِ امْرَأَةٌ كَافِرًا أَوْ جَمَاعَةً أَوْ أَهْلَ مَدِينَةٍ صَحَّ) أَمَانُهُمْ فَلَا يَحِلُّ لِأَحَدٍ مِنَ الْمُسْلِمِينَ قِتَالُهُمْ؛ وَشَرْطُ صِحَّةِ الْأَمَانِ أَنْ يَكُونَ الْمُؤَمَّنُ مُمْتَنِعًا مُجَاهِدًا يَخَافُ مِنْهُ الْكُفَّارُ، لِأَنَّ الْأَمْنَ إِنَّمَا يَكُونُ بَعْدَ الْخَوْفِ، وَالْخَوْفُ إِنَّمَا يَتَحَقَّقُ مِنَ الْمُمْتَنِعِ، وَالْوَاحِدُ يَقُومُ مَقَامَ الْكُلِّ فِي الْأَمَانِ لِتَعَذُّرِ اجْتِمَاعِ الْكُلِّ،
+p: قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْمُسْلِمُونَ تَتَكَافَأُ دِمَاؤُهُمْ يَسْعَى بِذِمَّتِهِمْ أَدْنَاهُمْ» أَيْ أَنَّ الْوَاحِدَ يَسْعَى بِذِمَّةِ جَمِيعِهِمْ. وَرُوِيَ: «أَنَّ زَيْنَبَ بِنْتَ رَسُولِ اللَّهِ ﷺ أَمَّنَتْ زَوْجَهَا، فَأَجَازَ ﷺ أَمَانَهَا وَأَجَارَتْ أُمُّ هَانِئٍ رَجُلَيْنِ مِنَ الْمُشْرِكِينَ، فَأَرَادَ عَلِيٌّ أَنْ يَقْتُلَهُمَا وَقَالَ لَهَا: أَتُجِيرِينَ الْمُشْرِكِينَ عَلَى رَسُولِ اللَّهِ ﷺ؟
+p: فَقَالَتْ: وَاللَّهِ لَا تَقْتُلُهُمَا حَتَّى تَقْتُلَنِي دُونَهُمَا، ثُمَّ أَغْلَقَتْ دُونَهُ الْبَابَ وَجَاءَتْ إِلَى النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَأَخْبَرَتْهُ بِذَلِكَ، فَقَالَ: مَا كَانَ لَهُ ذَلِكَ فَقَدْ أَجَرْنَا مَنْ أَجَرْتِ وَأَمَّنَّا مَنْ أَمَّنْتِ»؛ فَعُلِمَ أَنَّ أَمَانَ الْوَاحِدِ جَائِزٌ؛ وَإِذَا جَازَ أَمَانَهُ لَا يَجُوزُ لِأَحَدٍ التَّعَرُّضُ لَهُ بِقَتْلٍ وَلَا أَخْذِ مَالٍ كَمَا لَوْ آمَنَهُ الْإِمَامُ.
+t: Fasıl. Müellif dedi ki: {Bir erkek veya kadın bir kâfire, bir topluluğa veya bir şehir halkına güvence verirse} güvenceleri {sahih olur}; Müslümanlardan hiç kimseye onlarla savaşmak helâl olmaz. Güvencenin şartı, verenin kâfirlerin korktuğu, gücü olan bir savaşçı olmasıdır; güven ancak korkudan sonra olur, korku da gücü olandan gelir. Hepsinin toplanması güç olduğundan güvencede bir kişi hepsinin yerini tutar.
+t: ¶Hz. Peygamber, “Müslümanların kanları denktir, en aşağıları onların güvencesini verir” buyurur, yani bir kişi hepsinin güvencesini verir. Rivayete göre Allah’ın Resûlü’nün kızı Zeyneb kocasına güvence vermiş, Hz. Peygamber onun güvencesini geçerli saymıştır. Ümmü Hâni müşriklerden iki adamı korumasına aldı; Ali onları öldürmek istedi ve ona, “Allah’ın Resûlü’ne karşı müşrikleri mi koruyorsun?” dedi.
+t: ¶“Allah’a yemin olsun, onlardan önce beni öldürmeden onları öldüremezsin” dedi, sonra kapıyı ona karşı kilitledi ve Hz. Peygamber’e gelip bunu haber verdi. O, “Bunu yapamazdı; senin koruduğunu koruduk, güvence verdiğine güvence verdik” buyurdu. Bir kişinin güvencesinin câiz olduğu bilindi. Câiz olunca, devlet başkanı güvence vermiş gibi, ona öldürme veya mal almakla dokunmak kimseye câiz olmaz.
+k: Güvence her dilde, **açık sözle**, “gel” gibi kapalı sözle ve parmağı göğe kaldırma işaretiyle olur; bunu Müslümanlardan duymaları şarttır.[^1]
+hd: bukhari | قَدْ أَجَرْنَا مَنْ أَجَرْتِ يَا أُمَّ هَانِئٍ | Kadının tek başına verdiği güvencenin geçerli olduğunu gösterir.
+ky: رد 4/135 | lafız ve işaret
+bs: Zararlı güvence
+p: قَالَ: (فَإِنْ كَانَ فِيهِ مَفْسَدَةٌ أَدَّبَهُ الْإِمَامُ) لِافْتِيَاتِهِ عَلَى رَأْيِهِ، بِخِلَافِ مَا إِذَا كَانَ فِيهِ مَصْلَحَةٌ، لِأَنَّهُ رُبَّمَا يَفُوتُ بِالتَّأْخِيرِ فَيُعْذَرُ. قَالَ: (وَنَبَذَ إِلَيْهِمْ) لِأَنَّ الْإِمَامَ إِذَا أَمَّنَهُمْ أَوْ صَالَحَهُمْ ثُمَّ رَأَى النَّبْذَ أَصْلَحَ نَبَذَ إِلَيْهِمْ فَهَذَا أَوْلَى، وَيَنْبَغِي لِلْإِمَامِ إِذَا جَاءُوهُ بِالْأَمَانِ أَنْ يَدْعُوَهُمْ إِلَى الْإِسْلَامِ أَوْ إِلَى إِعْطَاءِ الْجِزْيَةِ، فَإِنْ أَجَابُوهُ إِلَى الْإِسْلَامَ فَبِهَا وَنِعْمَتْ،
+p: وَإِنْ أَبَوْا وَأَجَابُوا إِلَى الْجِزْيَةِ قُبِلَتْ مِنْهُمْ وَصَارُوا ذِمَّةً، وَإِنْ أَبَوْا رَدَّهُمْ إِلَى مَأْمَنِهِمْ وَقَاتَلَهُمْ، قَالَ تَعَالَى: ﴿ثُمَّ أَبْلِغْهُ مَأْمَنَهُ﴾ وَلِأَنَّهُ لَا يَجُوزُ التَّعَرُّضُ لَهُمْ مَعَ الْأَمَانِ، وَلَا يَجُوزُ تَرْكُهُمْ عَلَى الْكُفْرِ مِنْ غَيْرِ جِزْيَةٍ فَيَعْرِضُ عَلَيْهِمُ الْإِسْلَامَ أَوِ الْجِزْيَةَ الَّتِي يُسْتَحَقُّ مَعَهَا الْأَمَانُ، فَإِنْ أَبَوْا لَمْ يَجُزْ تَرْكُهُمْ فَيَرُدَّهُمْ ثُمَّ يُقَاتِلُوهُمْ كَمَا لَوْ خَرَجُوا إِلَيْنَا بِأَمَانٍ. قَالَ:
+t: Müellif dedi ki: {Bunda bir zarar varsa devlet başkanı onu terbiye eder}; onun görüşünü almadan davranmıştır. Yarar varsa böyle değildir; gecikince yarar kaçabilir, mazur görülür. Müellif dedi ki: {Onlara da güvencenin bittiğini bildirir}; devlet başkanı güvence verip veya barış yapıp sonra bitirmeyi daha yararlı görünce bildirir, burada öncelikle böyledir. Güvenceyle geldiklerinde onları İslâm’a veya cizye vermeye çağırması uygundur. İslâm’ı kabul ederlerse ne güzel;
+t: ¶onu kabul etmeyip cizyeyi kabul ederlerse kabul edilir, zimmî olurlar. Onu da kabul etmezlerse onları güvende olacakları yere geri gönderir ve savaşır; Allah Teâlâ, “Sonra onu güvende olacağı yere ulaştır” buyurur. Güvence varken onlara dokunmak câiz değildir, cizyesiz kâfirlikte bırakmak da câiz değildir. Onlara İslâm veya güvenceyi hak ettiren cizye sunulur; kabul etmezlerse bırakılmaları câiz olmaz, ülkemize güvenceyle çıkıp gelmiş gibi geri gönderir, sonra savaşırlar.
+k: Güvence bilinmeden saldırılmış, ganîmet bölüştürüldükten sonra öğrenilmişse öldüren **diyet öder**, kadınlar ve çocuklar ailelerine geri verilir.[^1] Yarar gecikince kaçacaksa verenin mazur olması bundandır.[^2]
+or: 9:6 | وان احد من المشركين استجارك فاجره | Koruma isteyeni korumanın ve yerine ulaştırmanın delilidir.
+ky: رد 4/136 | güvence sonradan öğrenilirse
+ky: هن 2/383 | mazur olma
+bs: Güvencesi geçerli olmayanlar
+p: (وَلَا يَصِحُّ أَمَانُ ذِمِّيٍّ وَلَا أَسِيرٍ، وَلَا تَاجِرٍ فِيهِمْ، وَلَا مَنْ أَسْلَمَ عِنْدَهُمْ وَهُوَ فِيهِمْ) لِأَنَّ الذِّمِّيَّ مُتَّهَمٌ وَلَا وِلَايَةَ لَهُ عَلَى الْمُسْلِمِينَ، وَالْبَاقُونَ مَقْهُورُونَ عِنْدَهُمْ فَلَا يَخَافُونَهُمْ فَلَا يَكُونُونَ مِنْ أَهْلِ الْبَيَانِ عَلَى مَا بَيَّنَّا، وَلِأَنَّهُ لَوِ انْفَتَحَ هَذَا الْبَابُ لَانْسَدَّ بَابُ الْفَتْحِ، لِأَنَّهُمْ كُلَّمَا اشْتَدَّ الْأَمْرُ عَلَيْهِمْ لَا يَخْلُونَ عَنْ أَسِيرٍ أَوْ تَاجِرٍ فَيَتَخَلَّصُونَ بِهِ وَفِيهِ ضَرَرٌ ظَاهِرٌ.
+p: قَالَ: (وَلَا أَمَانُ عَبْدٍ مَحْجُورٍ عَنِ الْقِتَالِ) وَقَالَ مُحَمَّدٌ: يَصِحُّ، وَقَوْلُ أَبِي يُوسُفَ مُضْطَرِبٌ. لِمُحَمَّدٍ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «يَسْعَى بِذِمَّتِهِمْ أَدْنَاهُمْ»، وَقِيَاسًا عَلَى الْمَأْذُونِ لَهُ فِي الْقِتَالِ، وَلِأَبِي حَنِيفَةَ أَنَّهُمْ آمِنُونَ مِنْهُ، فَلَا يَصِحُّ أَمَانُهُ كَالْأَسِيرِ وَالتَّاجِرِ، وَلِأَنَّهُ إِنَّمَا لَمْ يَمْلِكِ الْعُقُودَ لِمَا فِيهَا مِنْ إِسْقَاطِ حَقِّ الْمَوْلَى،
+p: فَلَا يَمْلِكُ مَا فِيهِ إِسْقَاطُ حَقِّ الْمَوْلَى وَسَائِرِ الْمُسْلِمِينَ، وَهُوَ الْأَمَانُ بِطَرِيقِ الْأَوْلَى، بِخِلَافِ الْمَأْذُونِ، لِأَنَّهُ لَمَّا أَذِنَ لَهُ فِي الْقِتَالِ فَقَدْ جُعِلَ إِلَيْهِ الرَّأْيُ فِي الْقِتَالِ، وَتَارَةً يَكُونُ الرَّأْيُ فِي الْقِتَالِ، وَتَارَةً فِي الْكَفِّ عَنْهُ، فَلِذَلِكَ جَازَ أَمَانُهُ، وَلِأَنَّ الْخَطَأَ مِنَ الْمَحْجُورِ ظَاهِرٌ لِعَدَمِ عِلْمِهِ بِعَدَمِ الْمُبَاشَرَةِ، وَخَطَأُ الْمَأْذُونِ نَادِرٌ لِمُبَاشَرَتِهِ الْقِتَالَ.
+p: قَالَ: (وَلَا أَمَانَ لِلْمُرَاهِقِ)؛ وَقَالَ مُحَمَّدٌ: إِنْ كَانَ يَعْقِلُ الْأَمَانَ وَيَصِفُهُ يَجُوزُ أَمَانُهُ لِأَنَّهُ يَصِيرُ مُسْلِمًا بِنَفْسِهِ، وَمَنْ لَا يَعْقِلُ الْإِسْلَامَ إِنَّمَا يُحْكَمُ بِإِسْلَامِهِ تَبَعًا فَلَا يُعْتَدُّ بِهِ، وَلِأَنَّ الْمُرَاهِقَ مِنْ أَهْلِ الْقِتَالِ كَالْبَالِغِ، وَلِأَبِي حَنِيفَةَ أَنَّهُ لَا يَمْلِكُ الْعُقُودَ وَالْأَمَانُ عَقْدٌ،
+p: وَمَنْ لَا يَمْلِكُ أَنْ يَعْقِدَ فِي حَقِّ نَفْسِهِ فَفِي حَقِّ غَيْرِهِ أَوْلَى، وَإِنْ كَانَ مَأْذُونًا لَهُ فِي الْقِتَالِ، قِيلَ يَصِحُّ أَمَانُهُ، وَعَامَّةُ الْمَشَايِخِ أَنَّهُ لَا يَصِحُّ لِأَنَّ الْمُصْلِحَةَ وَالْخَيْرِيَّةَ خَفِيَّةٌ لَا يَهْتَدِي إِلَيْهَا إِلَّا مِنْ لَهُ كَثْرَةُ تَجْرِبَةٍ وَمُمَارَسَةٍ وَذَلِكَ بَعْدَ الْبُلُوغِ.
+t: Müellif dedi ki: {Zimmînin, esirin, onların içindeki tüccarın ve onların yanında Müslüman olup içlerinde kalanın güvencesi sahih değildir}; zimmî zan altındadır, Müslümanlar üzerinde velâyeti yoktur. Kalanlar onların elinde ezilmiştir, onlardan korkmazlar; açıkladığımız üzere bildirmeye yetkili olmazlar. Bu kapı açılsa fetih kapısı kapanır; sıkıştıkça ellerinde bir esir veya tüccar bulunur, onunla kurtulurlar. Bunda açık zarar vardır.
+t: ¶Müellif dedi ki: {Savaştan kısıtlanmış kölenin güvencesi de sahih değildir.} Muhammed der ki: Sahihtir. Ebû Yûsuf’un sözü ise karışıktır. Muhammed’in delili Hz. Peygamber’in “En aşağıları onların güvencesini verir” sözü ve savaşa izinli köleye kıyastır. Ebû Hanîfe’nin delili şudur: Ondan güvendedirler; esir ve tüccar gibi güvencesi sahih olmaz. Efendinin hakkını düşürmek olduğu için akit yapamaz;
+t: ¶hem efendinin hem öbür Müslümanların hakkını düşüren güvenceyi hiç veremez. İzinli köle böyle değildir; savaşa izin verilince savaşta görüş ona bırakılmıştır. Görüş bazen savaşmakta, bazen ondan geri durmaktadır, bu yüzden güvencesi câizdir. Kısıtlının yanılması görünen hâldir, savaşa girmediği için bilmez; izinlinin yanılması, savaşa girdiği için azdır.
+t: ¶Müellif dedi ki: {Ergenliğe yaklaşmış çocuğun da güvencesi yoktur.} Muhammed der ki: Güvenceyi anlıyor ve anlatabiliyorsa câizdir; kendi başına Müslüman olabilir. İslâm’ı anlamayanın ise Müslümanlığına ancak tâbi olarak hükmedilir, ona itibar edilmez. Ergenliğe yaklaşan, bâliğ gibi savaşabilecek olandır. Ebû Hanîfe’nin delili şudur: Akit yapamaz, güvence de akittir.
+t: ¶Kendi hakkında akit yapamayan, başkası hakkında hiç yapamaz. Savaşa izinliyse güvencesinin sahih olduğu söylendi; meşâyihin çoğu sahih olmadığı görüşündedir. Yarar ve hayır gizlidir; onu ancak çok denemiş ve işle uğraşmış olan bulur, bu da ergenlikten sonradır.
+k: **Şâfiî**, kısıtlı kölede Muhammed gibi düşünür.[^1]
+kd: Fetva metni, **savaşa izinli** çocuğun ve kölenin güvencesini geçerli sayar.[^2] el-Hidâye de izinli çocukta ittifakla sahih olmayı “daha doğru” bulur.[^1]
+dk: el-Hidâye’nin Muhammed için andığı “Kölenin güvencesi güvencedir” hadisi **bulunamamıştır**; Ömer’in kölenin güvencesini geçerli sayan yazısı ise nakledilir.[^3][^4]
+hd: abudawud | مَنْ كَانَ بَيْنَهُ وَبَيْنَ قَوْمٍ عَهْدٌ فَلاَ يَشُدُّ عُقْدَةً | Verilen sözün bütün Müslümanları bağladığını gösterir.
+tb: Kimin güvencesi geçerlidir?
+| Kişi | Hüküm |
+| Hür erkek ve kadın | Geçerli |
+| Savaşa izinli köle | Geçerli |
+| Kısıtlı köle | Ebû Hanîfe’ye göre değil, Muhammed’e göre geçerli |
+| Zimmî, esir, oradaki tüccar | Geçersiz |
+ky: هن 2/383 | izinli çocuk
+ky: رد 4/135 | savaşa izinli olanlar
+ky: عر 3/275 | rivayet
+ky: عر 3/276 | Ömer’in yazısı
+oz: Hür Müslümanın güvencesi bütün Müslümanları bağlar.
+oz: Kadının güvencesi erkeğinki gibidir.
+oz: Zararlı güvence geçerlidir, ama bitirilir ve veren terbiye edilir.
+oz: Esirin ve düşman ülkesindeki tüccarın güvencesi geçersizdir.
+al: Bir asker kaledekilere “güvendesiniz” dedi. | Kimse onlara saldıramaz.
+al: Askerin güvencesi orduya zarar veriyor. | Bittiği bildirilir, onlar yerlerine gönderilir.
+al: Esirimiz onlara güvence verdi. | Geçersizdir.
+al: Güvenceyle gelen İslâm’ı da cizyeyi de kabul etmedi. | Güvende olacağı yere ulaştırılır.
+s: Kadının güvencesinin delili kimdir? | Ümmü Hâni | Üsâme | Safvân | Sümâme || Hz. Peygamber onu geçerli saydı.
+s: Esirin güvencesi niçin geçersizdir? | Ondan korkmazlar | Uzaktır | Yaşlıdır | Azdır || Güven ancak korkudan sonra olur.
+s: Zimmînin güvencesi niçin geçersizdir? | Velâyeti yoktur | Fakirdir | Kısıtlıdır | Yalnızdır || Ayrıca zan altındadır.
+s: Kısıtlı kölede kim ayrılır? | Muhammed | Züfer | Mâlik | Hiç kimse || Hadisin genel lafzını alır.
 
-# 4-059
-## إِعَادَةُ السَّرِقَةِ وَالْخُصُومَةُ | Aynı malı yeniden çalma ve dava hakkı
-g: Eli kesilen aynı malı yeniden çalarsa ne olur? Emanetçi hırsızı dava edebilir mi? Hırsız malı değiştirirse mal kimin olur?
-bs: Aynı malı yeniden çalma
-p: قَالَ: (وَمَنْ قُطِعَ فِي سَرِقَةٍ ثُمَّ سَرَقَهَا وَهِيَ بِحَالِهَا لَمْ يُقْطَعْ)؛ وَالْقِيَاسُ أَنْ يُقْطَعَ وَهُوَ رِوَايَةُ الْحَسَنِ عَنْ أَبِي يُوسُفَ لِأَنَّهُ إِذَا رَدَّهَا صَارَتْ كَعَيْنٍ أُخْرَى فِي حَقِّ الضَّمَانِ، فَكَذَا فِي حَقِّ الْقَطْعِ؛
-p: وَجْهُ الِاسْتِحْسَانِ أَنَّهَا صَارَتْ غَيْرَ مُتَقَوِّمَةٍ فِي حَقِّهِ، أَلَا تَرَى أَنَّهُ لَوِ اسْتَهْلَكَهَا لَا ضَمَانَ عَلَيْهِ، وَمَا لَيْسَ بِمُتَقَوِّمٍ فِي حَقِّهِ لَا قَطْعَ عَلَيْهِ فِي سَرِقَتِهِ وَبِالرَّدِّ إِلَى الْمَالِكِ إِنْ عَادَتْ حَقِيقَةُ الْعِصْمَةِ فَشُبْهَةُ السُّقُوطِ بَاقِيَةٌ نَظَرًا إِلَى اتِّحَادِ الْمِلْكِ وَالْمَحَلِّ.
-p: قَالَ: (وَإِنْ تَغَيَّرَ حَالُهَا كَمَا إِذَا كَانَ غَزْلًا فَنُسِجَ قُطِعَ) لِتَبَدُّلِ الْعَيْنِ اسْمًا وَصُورَةً وَمَعْنًى حَتَّى يَمْلِكَهُ الْغَاصِبُ بِهِ، وَإِذَا تَبَدَّلَتِ الْعَيْنُ انْتَفَتِ الشُّبْهَةُ النَّاشِئَةُ مِنَ اتِّحَادِ الْمَحَلِّ وَالْقَطْعِ فِيهِ فَيُقْطَعُ.
-p: وَلَوْ سَرَقَ عَيْنًا فَقُطِعَ فِيهَا، ثُمَّ إِنَّ الْمَسْرُوقَ مِنْهُ بَاعَهَا مِنْ آخَرَ ثُمَّ اشْتَرَاهَا ثُمَّ عَادَ وَسَرَقَهَا، قَالَ مَشَايِخُ الْعِرَاقِ لَا يُقْطَعُ لِأَنَّ الْعَيْنَ قَائِمَةٌ حَقِيقَةً لَكِنْ تَبَدَّلَ سَبَبُ الْمِلْكِ فِيهَا فَكَانَ شُبْهَةُ سُقُوطِ الْعِصْمَةِ قَائِمَةً.
-p: وَقَالَ مَشَايِخُ خُرَاسَانَ: يُقْطَعُ لِأَنَّ الْعِصْمَةَ سَقَطَتْ فِي حَقِّ الْأَوَّلِ ضَرُورَةَ وُجُوبِ الْقَطْعِ، وَهَذِهِ الضَّرُورَةُ انْعَدَمَتْ فِي حَقِّ الْمُشْتَرِي، فَقَدْ وَجَدَ دَلِيلَ الْعِصْمَةِ وَفَقَدَ دَلِيلَ سُقُوطِهَا فَبَقِيَتْ مَعْصُومَةً، فَإِذَا عَادَتْ إِلَى الْبَائِعِ عَادَتْ مَعْصُومَةً مُتَقَوِّمَةً كَمَا كَانَتْ.
-p: وَكَذَلِكَ لَوْ سَرَقَ قُطْنًا فَقُطِعَ فِيهِ ثُمَّ غُزِلَ فَسَرَقَهُ قُطِعَ لِمَا بَيَّنَا؛ وَلَوْ سَرَقَ ثَوْبَ خَزٍّ أَوْ صُوفٍ فَقُطِعَ فِيهِ ثُمَّ نَقَضَ الثَّوْبَ فَسَرَقَهُ ثَانِيًا لَمْ يُقْطَعْ، لِأَنَّ الْعَيْنَ وَالْمِلْكَ لَمْ يَتَبَدَّلْ.
-t: Müellif dedi ki: {Bir hırsızlıkta kesilip sonra onu, aynı hâldeyken yeniden çalan kesilmez.} Kıyasa göre kesilir, Hasan’ın Ebû Yûsuf’tan rivayeti de budur; geri verince ödeme hakkında başka bir mal gibi olmuştur, kesmede de böyledir.
-t: ¶İstihsanın yönü: Onun hakkında dokunulmaz değeri kalmamıştır; tüketse ödemesi yoktur, görülmez mi? Hakkında değeri olmayanı çalmasında kesme yoktur. Sahibine geri verilmekle dokunulmazlığın gerçeği dönse de mülkün ve yerin bir olmasına bakılarak düşme şüphesi kalır.
-t: ¶Müellif dedi ki: {Hâli değişirse, iplikken dokunması gibi, kesilir}; mal adıyla, görünüşüyle ve anlamıyla değişmiştir, hatta gasbeden onunla mülk edinir. Mal değişince yerin ve onda kesmenin bir olmasından doğan şüphe kalkar, kesilir.
-t: ¶Bir mal çalıp onun için kesilse, sonra malı çalınan onu başkasına satsa, sonra satın alsa, o da dönüp çalsa, Irak meşâyihi kesilmez der; mal gerçekte durmaktadır, yalnız ondaki mülkün sebebi değişmiştir, dokunulmazlığın düşmesi şüphesi durur.
-t: ¶Horasan meşâyihi kesilir der; dokunulmazlık birinci hakkında kesmenin vâcip olması zorunluluğuyla düşmüştür, bu zorunluluk satın alan hakkında yoktur. Dokunulmazlığın delili bulunmuş, düşmesinin delili bulunmamıştır, dokunulmaz kalır. Satana dönünce eskisi gibi dokunulmaz ve değerli olarak döner.
-t: ¶Pamuk çalıp kesilse, sonra pamuk eğrilse ve onu çalsa, açıkladığımız sebeple kesilir. İpekli veya yünlü elbise çalıp kesilse, sonra elbise sökülse ve onu ikinci kere çalsa kesilmez; mal ve mülk değişmemiştir.
-k: Birkaç kişiden çalıp **birinin davasıyla** kesilen, Ebû Hanîfe’ye göre öbürlerine de ödemez; ikisi kesilmediği malları ödetir. Hepsi dava etmişse söz birliğiyle ödemez.[^1]
-ky: هن 2/374 | birkaç mal
-bs: Hazır bulunma ve hükümden sonra değişen hâl
-p: وَحُضُورُ الْمَالِكِ أَوْ مَنْ يَقُومُ مَقَامَهُ شَرْطٌ لِصِحَّةِ الْقَضَاءِ بِالسَّرِقَةِ، لِأَنَّ الْقَضَاءَ بِالسَّرِقَةِ قَضَاءٌ بِالْمِلْكِ لَهُ؛ وَلَوْ غَابَ بَعْدَ الْقَضَاءِ قَبْلَ الِاسْتِيفَاءِ لَا يُقْطَعُ لِأَنَّ لِلِاسْتِيفَاءِ شَبَهًا بِالْقَضَاءِ وَلِهَذَا رُجُوعُ الشُّهُودِ وَجَرْحُهُمْ بَعْدَ الْقَضَاءِ يَمْنَعُ الِاسْتِيفَاءَ، وَغَيْبَةُ الشُّهُودِ وَمَوْتُهُمْ بَعْدَ الْقَضَاءِ لَا يَمْنَعُ الْإِمْضَاءَ فِي الْحُقُوقِ كُلِّهَا، لِأَنَّ الْحُدُودَ لَا تُدْرَأُ بِشُبْهَةٍ تُتَوَهَّمُ مِثْلَ رُجُوعِ الشُّهُودِ وَجَرْحِهِمْ،
-p: لِأَنَّ هَذَا التَّوَهُّمَ لَا يَنْقَطِعُ، فَلَوِ اعْتُبِرَ لَمْ يُقَمْ حَدٌّ أَبَدًا، وَلَوْ فَسَقُوا أَوْ عَمُوا أَوْ جُنُّوا أَوِ ارْتَدُّوا بَعْدَ الْقَضَاءِ يُمْنَعُ الْإِمْضَاءُ فِي الْحُدُودِ وَالْقِصَاصِ دُونَ الْأَمْوَالِ، لِأَنَّ الْقَضَاءَ إِنَّمَا يُظْهِرُ وِلَايَةَ الِاسْتِيفَاءَ لِلْقَاضِي، لِأَنَّ الْحَقَّ ظَاهِرٌ لِصَاحِبِهِ وَهُوَ اللَّهُ تَعَالَى، وَالْحَاجَةُ إِلَى الْقَضَاءِ لِظُهُورِ وِلَايَةِ الِاسْتِيفَاءِ، فَكَانَ الِاسْتِيفَاءُ قَضَاءً مَعْنًى،
-p: فَكَانَتْ هَذِهِ الْعَوَارِضُ حَادِثَةً قَبْلَ الْقَضَاءِ مَعْنًى بِخِلَافِ الْأَمْوَالِ، لِأَنَّ الْحَقَّ إِذَا ظَهَرَ بِالْقَضَاءِ فَوِلَايَةُ الِاسْتِيفَاءِ ثَبَتَتْ لِصَاحِبِ الْحَقِّ بِالْمِلْكِ السَّابِقِ لَا بِالْقَضَاءِ. وَلَوْ سَرَقَتْ مِنْ أَجْنَبِيٍّ أَوْ سَرَقَ مِنْ أَجْنَبِيَّةٍ ثُمَّ تَزَوَّجَا سَقَطَ الْقَطْعُ، لِأَنَّ اعْتِرَاضَ الزَّوْجِيَّةِ بَعْدَ الْقَضَاءِ يَمْنَعُ الِاسْتِيفَاءَ فَيَمْنَعُ الْقَضَاءَ أَوْلَى، وَيُقْطَعُ السَّارِقُ بِخُصُومَةِ الْمُودِعِ وَالْمُسْتَعِيرِ وَالْغَاصِبِ وَالْمُضَارِبِ وَالْمُسْتَأْجِرِ وَالْمُرْتَهِنِ وَالْأَبِ وَالْوَصِيِّ.
-t: Hırsızlıkla hükmün sahihliği için malikin veya onun yerini tutanın hazır bulunması şarttır; hırsızlıkla hükmetmek ona mülkle hükmetmektir. Hükümden sonra, alınmadan önce kaybolursa kesilmez; alınmanın hükme benzerliği vardır. Bunun için şahitlerin hükümden sonra dönmesi ve cerhi alınmayı engeller. Hükümden sonra kaybolmaları ve ölmeleri hiçbir hakta uygulamayı engellemez; hadler, şahitlerin dönmesi ve cerhi gibi vehmedilen şüpheyle düşmez,
-t: ¶bu vehim kesilmez, dikkate alınsa hiçbir had uygulanmazdı. Hükümden sonra fâsık, kör, akıl hastası veya mürted olsalar uygulamayı hadlerde ve kısasta engeller, mallarda engellemez. Hüküm yalnız kadı’nın alma yetkisini ortaya çıkarır; hak, sahibi olan Allah Teâlâ’ya açıktır. Hükme ihtiyaç, alma yetkisinin ortaya çıkması içindir; alma anlamca hüküm olur,
-t: ¶bu hâller de anlamca hükümden önce olmuş sayılır. Mallar böyle değildir; hak hükümle ortaya çıkınca alma yetkisi hak sahibine hükümle değil önceki mülkle sabittir. Bir yabancıdan veya yabancı kadından çalsa, sonra evlenseler kesme düşer; hükümden sonra evliliğin girmesi almayı engeller, hükmü engellemesi daha uygundur. Emanetçinin, âriyet alanın, gasbedenin, mudâribin, kiralayanın, rehin alanın, babanın ve vasînin davasıyla hırsız kesilir.
-k: Bizde dava **ikrarda da şahitlikte de** şarttır; Şâfiî ikrarda aramaz.[^1]
-kd: Kesme sırasında **şahitlerin** de hazır bulunması konusunda iki görüş vardır; sahih sayılan şart olmamasıdır.[^2]
-ky: هن 2/370 | ikrarda dava
-ky: رد 4/106 | şahitler
-bs: Dava edebilen eller
-p: اعْلَمْ أَنَّ الْيَدَ ضَرْبَانِ: صَحِيحَةٌ، وَغَيْرُ صَحِيحَةٍ. فَالسَّرِقَةُ مِنَ الْيَدِ الصَّحِيحَةِ يَتَعَلَّقُ بِهَا الْقَطْعُ، يَدُ مَالِكٍ كَانَتْ أَوْ غَيْرَ مَالِكٍ، وَمِنْ غَيْرِ الصَّحِيحَةِ لَا يَتَعَلَّقُ بِهَا الْقَطْعُ؛ وَالْيَدُ الصَّحِيحَةُ يَدُ مِلْكٍ وَيَدُ أَمَانَةٍ وَيَدُ ضَمَانٍ، وَالَّتِي لَيْسَتْ بِصَحِيحَةٍ يَدُ السَّارِقِ، أَمَّا السَّرِقَةُ مِنْ يَدِ الْمَالِكِ فَلِمَا مَرَّ، وَأَمَّا مِنْ يَدِ الْأَمَانَةِ فَإِنَّهَا كَيَدِ الْمَالِكِ،
-p: لِأَنَّ يَدَ الْمُودِعِ يَدٌ مُوَدَعَةٌ وَيَدُ الضَّمَانِ يَدٌ صَحِيحَةٌ كَالْمُرْتَهِنِ وَالْقَابِضِ عَلَى سَوْمِ الشِّرَاءِ وَالْغَاصِبِ لِأَنَّ لَهُمْ وِلَايَةَ الْأَخْذِ، وَالْأَخْذُ دَفْعًا لِلضَّمَانِ عَنْهُمْ فَأَشْبَهَتْ يَدَ الْمَالِكِ، وَيُقْطَعُ بِخُصُومَةِ الْمَالِكِ أَيْضًا إِذَا سَرَقَ مِنْ هَؤُلَاءِ إِلَّا الرَّاهِنَ، لِأَنَّهُ لَا حَقَّ لَهُ فِي قَبْضِ الْعَيْنِ مَعَ قِيَامِ الرَّهْنِ، فَإِذَا قُضِيَ الدَّيْنُ بَطَلَ الرَّهْنُ فَكَانَ لَهُ وِلَايَةُ الْخُصُومَةِ فَيُقْطَعُ بِخُصُومَتِهِ أَيْضًا.
-p: وَقَالَ زُفَرُ: لَا يُقْطَعُ إِلَّا بِخُصُومَةِ الْمَالِكِ وَالْأَبِ وَالْوَصِيِّ، لِأَنَّ وِلَايَةَ الْخُصُومَةِ لِلْبَاقِينَ إِنَّمَا تُثْبِتُ ضَرُورَةَ الْحِفْظِ فَلَا تَظْهَرُ فِي حَقِّ الْقَطْعِ. وَلَنَا أَنَّ السَّرِقَةَ تَثْبُتُ لِحُجَّةٍ شَرْعِيَّةٍ عَقِيبَ خُصُومَةٍ مُعْتَبَرَةٍ لِحَاجَتِهِمْ إِلَى الِاسْتِرْدَادِ فَيَسْتَوْفِي الْقَطْعُ كَالسَّرِقَةِ مِنَ الْمَالِكِ فَلَا تُعْتَبَرُ شُبْهَةً مَوْهُومَةَ الِاعْتِرَاضِ،
-p: وَالْيَدُ الَّتِي لَيْسَتْ يَدَ السَّارِقِ فَلَا قَطْعَ عَلَى مَنْ سَرَقَ مِنْهُ لِأَنَّهَا لَيْسَتْ يَدَ مِلْكٍ، وَلَا أَمَانَةَ وَلَا ضَمَانَ فَصَارَ كَأَنَّهُ أَخَذَهُ مِنَ الطَّرِيقِ أَوْ أَخَذَ الْمَالَ الضَّائِعَ، وَلَا يُقْطَعُ بِخُصُومَةِ الْمَالِكِ أَيْضًا، لِأَنَّ السَّارِقَ الثَّانِي لَمْ يَزَلْ عَنِ الْمَالِكِ يَدًا صَحِيحَةً فَصَارَ كَأَخْذِهِ مِنَ الطَّرِيقِ.
-t: Bil ki el iki türlüdür: sahih ve sahih olmayan. Sahih elden çalmaya kesme bağlanır, malikin eli olsun başkasının olsun. Sahih olmayan elden çalmaya bağlanmaz. Sahih el; mülk, emanet ve ödeme elidir. Sahih olmayan, hırsızın elidir. Malikin elinden çalmak geçen sebepledir. Emanet eli malikin eli gibidir,
-t: ¶emanetçinin eli emanet edenin elidir. Ödeme eli, rehin alan, satın almak üzere teslim alan ve gasbedenki gibi, sahih eldir; onların alma yetkisi vardır, almak kendilerinden ödemeyi savmak içindir, malikin eline benzer. Bunlardan çalınırsa malikin davasıyla da kesilir; ancak rehin verenin, rehin dururken malı teslim almada hakkı yoktur. Borç ödenince rehin bâtıl olur, dava yetkisi olur, onun davasıyla da kesilir.
-t: ¶Züfer der ki: Ancak malikin, babanın ve vasînin davasıyla kesilir; kalanlara dava yetkisi koruma zorunluluğuyla sabittir, kesmede ortaya çıkmaz. Delilimiz şudur: Hırsızlık, onlar geri almaya muhtaç olduğu için geçerli bir davanın ardından dinî delille sabit olur. Malikten çalmadaki gibi kesme alınır, araya girmesi vehmedilen şüpheye bakılmaz.
-t: ¶Sahih olmayan el hırsızın elidir; ondan çalana kesme yoktur. Mülk, emanet veya ödeme eli değildir; malı yoldan almış veya kaybolmuş malı almış gibi olur. Malikin davasıyla da kesilmez; ikinci hırsız malikten sahih bir eli gidermemiştir, yoldan alması gibi olur.
-k: Çalan “Bu dirhemlerin **sahibini bilmiyorum**” derse kesilmez; davacı ortaya çıkmaz.[^1]
-kd: Fetva metni, ikinci hırsızın birinci **kesilmeden önce** çalması hâlinde hem birincinin hem mal sahibinin davasıyla kesileceğini söyler; kesildikten sonra kesilmez.[^2]
-ky: رد 4/107 | bilinmeyen sahip
-ky: رد 4/108 | ikinci hırsız
-bs: Hırsızın malda yaptığı değişiklik
-p: وَكُلُّ مَا يُحْدِثُهُ السَّارِقُ فِي الْعَيْنِ الْمَسْرُوقَةِ عَلَى وَجْهَيْنِ، إِمَّا أَنْ يَكُونَ نَقْصًا أَوْ زِيَادَةً، فَإِنْ كَانَ نَقْصًا قُطِعَ وَلَا ضَمَانَ عَلَيْهِ وَرُدَّتِ الْعَيْنُ، لِأَنَّ نُقْصَانَ الْعَيْنِ لَيْسَ بِأَكْثَرِ مِنْ هَلَاكِهَا؛
-p: وَإِنْ كَانَتْ زِيَادَةً فَإِمَّا أَنْ يَسْقُطَ حَقُّ الْمَالِكِ عَنِ الْعَيْنِ كَقَطْعِ الثَّوْبِ وَخِيَاطَتِهِ قَبَاءً أَوْ جُبَّةً أَوْ نَحْوَ ذَلِكَ قُطِعَ السَّارِقُ وَلَا سَبِيلَ لِلْمَالِكِ عَلَى الْعَيْنِ وَلَا ضَمَانَ، لِأَنَّ الْعَيْنَ زَالَتْ عَنْ مِلْكِ الْمَسْرُوقِ مِنْهُ فَتَعَذَّرَ الضَّمَانُ بِالْقَطْعِ فَصَارَ كَالِاسْتِهْلَاكِ، وَإِنْ كَانَتِ الزِّيَادَةُ لَا تَقْطَعُ حَقَّ الْمَسْرُوقِ مِنْهُ كَالصَّبْغِ، قَالَ أَبُو حَنِيفَةَ:
-p: يُقْطَعُ السَّارِقُ وَلَا سَبِيلَ لِلْمَسْرُوقِ مِنْهُ عَلَى الْعَيْنِ، وَقَالَا: يَأْخُذُهُ وَيُعْطِي مَا زَادَ عَلَى الصَّبْغِ فِيهِ، لِأَنَّ الْمَالِكَ مُخَيَّرٌ بَيْنَ تَضْمِينِ الثَّوْبِ وَبَيْنَ أَخْذِهِ وَضَمَانِ الزِّيَادَةِ، وَقَدْ تَعَذَّرَ التَّضْمِينُ بِالْقَطْعِ فَتَعَيَّنَ أَخْذُهُ، وَضَمَانُ الزِّيَادَةِ لِأَنَّ الْمُخَيَّرَ بَيْنَ الشَّيْئَيْنِ إِذَا تَعَذَّرَ أَحَدُهُمَا تَعَيَّنَ الْآخَرُ. وَلِأَبِي حَنِيفَةَ أَنَّهُ لَا يَجُوزُ تَضْمِينُ الثَّوْبِ بَعْدَ الْقَطْعِ لِمَا مَرَّ.
-p: وَلَوْ رَدَّ الثَّوْبَ يَصِيرُ السَّارِقُ شَرِيكًا فِيهِ بِسَبَبٍ مُتَقَدِّمٍ عَلَى الْقَطْعِ، وَسَرِقَةُ الْعَيْنِ الْمُشْتَرِكَةِ تُسْقِطُ الْقَطْعَ ابْتِدَاءً، فَإِذَا وُجِدَ الْقَطْعُ لَمْ يَجُزْ إِثْبَاتُ مَا يُنَافِيهِ، وَلَيْسَ كَذَلِكَ إِذَا صَبَغَهُ بَعْدَ الْقَطْعِ لِأَنَّ الشَّرِكَةَ بَعْدَ الْقَطْعِ لَا تُسْقِطُ الْقَطْعَ كَمَا لَوْ بَاعَ الْمَالِكُ بَعْضَ الثَّوْبِ مِنَ السَّارِقِ.
-p: وَلَوْ سَرَقَ ذَهَبًا أَوْ فِضَّةً فَضَرَبَهُ دَرَاهِمَ أَوْ دَنَانِيرَ قُطِعَ وَرَدَّ الدَّرَاهِمَ وَالدَّنَانِيرَ عِنْدَ أَبِي حَنِيفَةَ.
-p: وَقَالَا: لَا سَبِيلَ لِلْمَسْرُوقِ مِنْهُ عَلَيْهَا، وَهَذِهِ صَنْعَةٌ مُتَقَوَّمَةٌ عِنْدَهُمَا خِلَافًا لَهُ، وَقَدْ عُرِفَ فِي الْغَصْبِ، وَفِي الْحَدِيدِ وَالرَّصَاصِ وَالصُّفْرِ إِنْ جَعَلَهُ أَوَانِيَ، فَإِنْ كَانَ يُبَاعُ عَدَدًا فَهُوَ لِلسَّارِقِ بِالْإِجْمَاعِ، وَإِنْ كَانَ يُبَاعُ وَزْنًا فَهُوَ عَلَى اخْتِلَافِهِمْ فِي الذَّهَبِ وَالْفِضَّةِ وَبِهَذَا الْأَصْلِ يُعْرَفُ جَمِيعُ مَسَائِلِ مَا يُحْدِثُهُ السَّارِقُ فِي الْمَسْرُوقِ لِمَنْ يَتَأَمَّلُهُ.
-t: Hırsızın çalınan malda yaptığı her şey iki yönlüdür: eksiltme veya artırma. Eksiltmeyse kesilir, ona ödeme yoktur, mal geri verilir; malın eksilmesi yok olmasından çok değildir.
-t: ¶Artırmaysa, elbiseyi kesip kaftan veya cübbe dikmesi ve benzeri gibi malikin hakkını düşürürse hırsız kesilir, malikin mala yolu yoktur, ödeme de yoktur. Mal, çalınanın mülkünden çıkmıştır, kesmeyle ödetmek imkânsızlaşmıştır, tüketmek gibi olur. Artırma boyamak gibi malı çalınanın hakkını kesmiyorsa Ebû Hanîfe der ki:
-t: ¶Hırsız kesilir, malı çalınanın mala yolu yoktur. İkisi der ki: Onu alır ve boyanın artırdığını verir. Malik elbiseyi ödetmekle, onu alıp artışı ödemek arasında muhayyerdir; kesmeyle ödetmek imkânsızlaşmıştır, almak ve artışı ödemek belirir. İki şey arasında muhayyer olan, biri imkânsızlaşınca öbürüyle kalır. Ebû Hanîfe’nin delili: Geçtiği gibi kesmeden sonra elbiseyi ödetmek câiz değildir.
-t: ¶Elbiseyi geri verse hırsız, kesmeden önceki bir sebeple ona ortak olur; ortak malı çalmak baştan kesmeyi düşürür. Kesme bulununca ona aykırı olanı sabit kılmak câiz olmaz. Kesmeden sonra boyaması böyle değildir; malikin elbisenin bir kısmını hırsıza satması gibi, kesmeden sonraki ortaklık kesmeyi düşürmez.
-t: ¶Altın veya gümüş çalıp dirhem veya dinar bassa, Ebû Hanîfe’ye göre kesilir, dirhem ve dinarları geri verir.
-t: ¶İkisi der ki: Malı çalınanın onlara yolu yoktur. Bu işçilik ikisine göre değerlidir, o buna karşıdır; gasıpta bilinmiştir. Demir, kurşun ve sarı pirinci kap yaparsa, sayıyla satılıyorsa icmâ ile hırsızındır; tartıyla satılıyorsa altın ve gümüşteki ihtilafları gibidir. Hırsızın çalınanda yaptığı bütün meseleler, düşünen için bu kuralla bilinir.
-k: **Siyaha** boyamak Ebû Hanîfe’ye göre eksiltmedir, elbise geri alınır.[^1]
-kd: Boyanan elbisede el-Hidâye **Ebû Yûsuf’u Ebû Hanîfe ile** birlikte sayar, yalnız Muhammed’i karşıda gösterir. Fetva metni de geri vermeyi ve ödemeyi gerektirmez.[^2][^3]
-kd: Kesmeden **sonra** boyarsa el-İhtiyâr geri almayı tanır; Fetva metni bunu da birincisi gibi sayar.[^3]
-tb: Hırsız malı değiştirirse
-| Yaptığı | Mal kimin? |
-| Yırttı, eksiltti | Sahibinin |
-| Kesip kaftan dikti | Hırsızın |
-| Kırmızıya boyadı | Hırsızın, Muhammed ayrı |
-| Dirhem bastı | Ebû Hanîfe’ye göre sahibinin |
-ky: هن 2/375 | siyah
-ky: هن 2/374 | boya
-ky: رد 4/112 | fetva metni
-oz: Kesildiği malı aynı hâlde yeniden çalan kesilmez, mal değişmişse kesilir.
-oz: Malı elinde haklı tutan herkes hırsızı dava edebilir.
-oz: Hükümden sonra da davacı hazır bulunmalıdır.
-oz: Hırsızın malı bütünüyle değiştirmesi sahibinin hakkını keser.
-al: Bende emanet duran malı çaldılar, sahibi uzakta. | Sen dava edersin, eli kesilir.
-al: Hırsız çaldığım malı benden çaldı. | Senin elin sahih değildir, senden çalan kesilmez.
-al: Kumaşımı çalıp elbise dikti, eli kesildi. | Elbiseyi alamazsın.
-al: Eli kesilen, aynı saati yeniden çaldı. | Kesilmez, saati geri verir, ta‘zîr edilir.
-s: Dokunan iplik yeniden çalınınca niçin kesilir? | Başka mal olmuştur | Pahalanmıştır | Gizlidir | Eskidir || Adı, görünüşü ve anlamı değişmiştir.
-s: Rehin veren ne zaman dava eder? | Borcu ödeyince | Hemen | Ölünce | Hiçbir zaman || Rehin dururken teslim alma hakkı yoktur.
-s: Evlenmek kesmeyi niçin düşürür? | Eşten çalana kesme yoktur | Sevgidir | Afdır | Kefarettir || Alınmadan önce engel doğmuştur.
-s: Şahitlerin ölmesi niçin engellemez? | Yalnız vehimdir | Azdır | Gizlidir | Gecikir || Vehme bakılsa hiçbir had uygulanmazdı.
+# 4-067
+## فَتْحُ الْبِلَادِ وَالْأَسْرَى | Fethedilen yer ve esirler
+g: Savaşla alınan şehir ne yapılır? Esir öldürülür mü, takas edilir mi, bırakılır mı? Bu hükümler, savaşan devletlerin esiri köle yaptığı çağın hukukudur.
+bs: Fethedilen toprak
+p: فَصْلٌ (وَإِذَا فَتَحَ الْإِمَامُ بَلْدَةً عَنْوَةً إِنْ شَاءَ قَسَمَهَا بَيْنَ الْغَانِمِينَ) كَمَا فَعَلَ النَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ بِخَيْبَرَ وَسَعْدٌ رَضِيَ اللَّهُ عَنْهُ بِبَنِي قُرَيْظَةَ (وَإِنْ شَاءَ أَقَرَّ أَهْلَهَا عَلَيْهَا وَوَضَعَ عَلَيْهِمُ الْجِزْيَةَ وَعَلَى أَرَاضِيهِمُ الْخَرَاجَ) كَمَا فَعَلَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ بِسَوَادِ الْعِرَاقِ بِإِجْمَاعِ الصَّحَابَةِ وَكُلُّ ذَلِكَ قُدْوَةٌ فَيَتَخَيَّرُ.
+p: قَالُوا: الْأَوَّلُ أَوْلَى عِنْدَ حَاجَةِ الْغَانِمِينَ، وَالثَّانِي عِنْدَ عَدَمِهَا لِيَكُونَ ذَخِيرَةً لَهُمْ فِي الثَّانِي مِنَ الزَّمَانِ، فَإِنَّهُمْ يَعْمَلُونَ لِلْمُسْلِمِينَ وَهُمْ يَعْلَمُونَ وُجُوهَ الزِّرَاعَاتِ، وَلِهَذَا قَالُوا: يُعْطِيهِمْ مِنَ الْمَنْقُولِ مَا لَا بُدَّ لَهُمْ مِنْهُ فِي الْعَمَلِ لِيَتَهَيَّأَ لَهُمْ ذَلِكَ، وَلِأَنَّ الْمَنَّ بِرِقَابِهِمْ لِمَنْفَعَةِ الزِّرَاعَةِ حَتَّى لَوْ لَمْ يَكُنْ لَهُمْ أَرْضٌ لَا يَجُوزُ الْمَنُّ عَلَيْهِمْ بِرِقَابِهِمْ،
+p: وَكَذَا لَوْ مَنَّ بِرِقَابِهِمْ لَا غَيْرَ وَلَهُمْ أَرَاضٍ أَوْ بِرِقَابِهِمْ وَأَمْوَالِهِمْ لَا يَجُوزُ لِأَنَّهُ إِبْطَالُ حَقِّ الْغَانِمِينَ لِأَنَّ الرِّقَابَ لَا تَدُومُ بَلْ تَنْقَطِعُ بِالْمَوْتِ وَالْإِسْلَامِ، وَإِنَّمَا يَجُوزُ تَبَعًا لِلْأَرَاضِي نَظَرًا لِلْغَانِمِينَ لِئَلَّا يَشْتَغِلُوا بِالزِّرَاعَةِ فَيَتَقَاعَدُوا عَنِ الْجِهَادِ، وَفِيهِ مَصْلَحَةٌ لِمَنْ يَجِيءُ بَعْدَهُمْ كَمَا قَالَهُ عُمَرُ رَضِيَ اللَّهُ عَنْهُ، فَإِنَّهُ لَمَّا وَضَعَ الْخَرَاجَ عَلَى أَرْضِ الْعِرَاقِ طَلَبُوا مِنْهُ قِسْمَتَهَا،
+p: وَاحْتَجُّوا عَلَيْهِ بِقَوْلِهِ تَعَالَى: ﴿مَا أَفَاءَ اللَّهُ عَلَى رَسُولِهِ مِنْ أَهْلِ الْقُرَى﴾ الْآيَةَ، وَبِقَوْلِهِ تَعَالَى: ﴿لِلْفُقَرَاءِ الْمُهَاجِرِينَ﴾ الْآيَةَ، فَاحْتَجَّ عَلَيْهِمْ بِقَوْلِ اللَّهِ تَعَالَى: ﴿وَالَّذِينَ جَاءُوا مِنْ بَعْدِهِمْ﴾، وَقَالَ: لَوْ قَسَّمْتُهَا عَلَيْكُمْ لَمْ يَبْقَ لِمَنْ بَعْدَكُمْ شَيْءٌ، فَأَطَاعُوهُ وَرَجَعُوا إِلَى قَوْلِهِ، وَإِنَّمَا يَمْلِكُ إِبْطَالَ حَقِّهِمْ بِالْقَتْلِ دَفْعًا لِشَرِّهِمْ فَلَا يَتَمَحَّضُ ضَرَرًا؛
+p: أَمَّا الْمَنُّ ضَرَرٌ مَحْضٌ يَجْعَلُهُمْ عَوْنًا لِلْكَفَرَةِ وَهَذَا فِي الْعَقَارِ؛ وَأَمَّا الْمَنْقُولُ لَا يَرُدُّهُ عَلَيْهِمْ لِأَنَّهُ لَمْ يَرِدْ بِهِ الشَّرْعُ. قَالَ: (وَإِنْ شَاءَ قَتَلَ الْأَسْرَى) لِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَتَلَ، وَفِيهِ تَقْلِيلُ مَادَّةِ الْكُفْرِ وَالْفَسَادِ، وَقَتَلَ ﷺ عُقْبَةَ بْنَ أَبِي مُعَيْطٍ، وَالنَّضْرَ بْنَ الْحَارِثِ بَعْدَ مَا حَصَلَ فِي يَدِهِ وَقَتَلَ بَنِي قُرَيْظَةَ بَعْدَ ثُبُوتِ الْيَدِ عَلَيْهِمْ.
+t: Fasıl. Müellif dedi ki: {Devlet başkanı bir beldeyi zorla fethedince isterse onu ganîmet sahipleri arasında bölüştürür}; Hz. Peygamber Hayber’de, Sa‘d da Benî Kurayza’da böyle yapmıştır. {İsterse halkını orada bırakır, onlara cizye, topraklarına harac koyar}; Ömer Irak’ın Sevâd bölgesinde sahâbenin icmâı ile böyle yapmıştır. Hepsi örnektir, seçer.
+t: ¶Dediler ki: Ganîmet sahiplerinin ihtiyacı varsa birincisi, yoksa sonraki zamanda birikim olsun diye ikincisi daha uygundur; onlar Müslümanlar için çalışır, ziraat yollarını bilirler. Bu yüzden, iş kolay olsun diye taşınır mallardan çalışmada zorunlu olanı onlara verir, dediler. Onları serbest bırakmak ziraat yararı içindir; toprakları olmasa serbest bırakmak câiz olmazdı.
+t: ¶Toprakları varken yalnız kendilerini veya kendileriyle mallarını bağışlarsa da câiz olmaz; ganîmet sahiplerinin hakkını iptal etmektir, kişiler kalıcı değildir, ölümle ve Müslümanlıkla biter. Ancak toprağa bağlı olarak câizdir; ganîmet sahiplerini gözetmektir, ziraatle uğraşıp cihattan geri kalmazlar. Bunda sonrakilerin de yararı vardır. Ömer böyle demiştir: Irak toprağına harac koyunca ondan bölüştürmesini istediler,
+t: ¶Allah Teâlâ’nın “Allah’ın, beldeler halkından Resûlü’ne verdiği” ve “Yoksul muhacirler için” âyetleriyle ona delil getirdiler. O da “Onlardan sonra gelenler” âyetiyle onlara delil getirdi ve dedi ki: Size bölüştürsem sizden sonrakilere bir şey kalmaz. Ona uydular ve sözüne döndüler. Öldürmekle haklarını iptal edebilmesi, kötülüklerini savmak içindir; salt zarar olmaz.
+t: ¶Bağışlamak ise salt zarardır, onları kâfirlere yardımcı yapar. Bu, taşınmazdadır. Taşınırı onlara geri vermez; şeriatte bu gelmemiştir. Müellif dedi ki: {İsterse esirleri öldürür}; Hz. Peygamber öldürmüştür, bunda inkârın ve bozgunculuğun kaynağını azaltma vardır. Hz. Peygamber, eline geçtikten sonra Ukbe b. Ebî Muayt’ı ve Nadr b. Hâris’i öldürtmüş, ele geçirildikten sonra Benî Kurayza’yı da öldürtmüştür.
+k: **Şâfiî**, taşınmazın halkına bırakılmasında ayrılır; ona göre haraç, düşürülen hakka denk bir karşılık değildir.[^1]
+dk: Harac için anılan Osman b. Huneyf rivayeti müellifin maksadına **uymaz**; Ömer’in sözleri başka yoldan nakledilir.[^2]
+or: 59:7 | ما افاء الله على رسوله من اهل القرى | Ömer’den toprağı bölüştürmesini isteyenlerin delilidir; o, aynı bölümdeki “sonra gelenler” âyetiyle karşılık vermiştir.
+hd: bukhari | قُومُوا إِلَى سَيِّدِكُمْ | Benî Kurayza hakkında hükmü Sa‘d b. Muâz vermiştir.
+ky: هن 2/384 | Şâfiî
+ky: عر 3/278 | rivayetin uygunluğu
+bs: Esirin köle, zimmî yapılması ve takası
+p: (أَوْ) إِنْ شَاءَ (اسْتَرَقَهُمْ) لِأَنَّ فِيهِ دَفْعَ شَرِّهِمْ مَعَ وُفُورِ الْمَنْفَعَةِ لِلْمُسْلِمِينَ (أَوْ) إِنْ شَاءَ (تَرَكَهُمْ ذِمَّةً لِلْمُسْلِمِينَ) لِمَا تَقَدَّمَ إِلَّا الْمُرْتَدِّينَ وَمُشْرِكِي الْعَرَبِ عَلَى مَا يَأْتِي فِي الْجِزْيَةِ، وَلَا يَجُوزُ رَدُّهُمْ إِلَى دَارِ الْحَرْبِ لِأَنَّ فِيهِ تَقْوِيَةً لِلْكَفَرَةِ عَلَى الْمُسْلِمِينَ، وَلَوْ أَسْلَمُوا بَعْدَ الْأَخْذِ لَا نَقْتُلُهُمْ لِانْدِفَاعِ الشَّرِّ، وَيَجُوزُ اسْتِرْقَاقُهُمْ لِانْعِقَادِ سَبَبِ الْمِلْكِ،
+p: بِخِلَافِ مَا لَوْ أَسْلَمُوا قَبْلَ الْأَخْذِ حَيْثُ لَا يَجُوزُ اسْتِرْقَاقُهُمْ لِأَنَّهُ لَمْ يَنْعَقِدْ سَبَبُ الْمِلْكِ. قَالَ: (وَلَا يُفَادَوْنَ ‹سم› بِأَسْرَى الْمُسْلِمِينَ) وَقَالَا: يُفَادَوْنَ بِهِمْ لِأَنَّ فِي عَوْدِ الْمُسْلِمِينَ إِلَيْنَا عَوْنًا لَنَا، وَلِأَنَّ تَخْلِيصَ الْمُسْلِمِ أَوْلَى مِنْ قَتْلِ الْكُفَّارِ، وَقَدْ قَالَ تَعَالَى: ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾ وَلِأَبِي حَنِيفَةَ قَوْله تَعَالَى: ﴿فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدْتُمُوهُمْ﴾، وقَوْله تَعَالَى: ﴿وَقَاتِلُوهُمْ حَتَّى لا تَكُونَ فِتْنَةٌ﴾؛
+p: فَيَجِبُ قَتْلُهُمْ وَذَلِكَ يَمْنَعُ رَدَّهُمْ، وَلِأَنَّ الْكَافِرَ يَصِيرُ حَرْبًا عَلَيْنَا، وَدَفْعُ شَرِّ حِرَابِهِمْ خَيْرٌ مِنْ تَخْلِيصِ الْمُسْلِمِ مِنْهُمْ، لِأَنَّ كَوْنَ الْمُسْلِمِ فِي أَيْدِيهِمُ ابْتِلَاءٌ مِنَ اللَّهِ تَعَالَى غَيْرُ مُضَافٍ إِلَيْنَا، وَإِعَانَتُهُمْ بِدَفْعِ الْأَسِيرِ إِلَيْهِمْ مُضَافٌ إِلَيْنَا. وَذَكَرَ الْكَرْخِيُّ، قَالَ أَبُو يُوسُفَ: تَجُوزُ الْمُفَادَاةُ بِالْأُسَارَى قَبْلَ الْقِسْمَةِ وَلَا تَجُوزُ بَعْدَهَا؛ وَقَالَ مُحَمَّدٌ: يَجُوزُ عَلَى كُلِّ حَالٍ.
+t: {Yahut} isterse {köle yapar}; bunda Müslümanların bol yararıyla kötülüklerini savma vardır. {Yahut} isterse {onları Müslümanların zimmîsi olarak bırakır}; geçen sebepledir. Cizyede geleceği üzere mürtedler ve Arap müşrikleri bundan ayrıdır. Dârülharbe geri göndermek câiz değildir; Müslümanlara karşı kâfirleri güçlendirir. Yakalandıktan sonra Müslüman olurlarsa kötülük savulduğundan onları öldürmeyiz; mülkün sebebi kurulduğu için köle yapılmaları câizdir.
+t: ¶Yakalanmadan Müslüman olurlarsa böyle değildir, köle yapılmaları câiz olmaz; mülkün sebebi kurulmamıştır. Müellif dedi ki: {Müslüman esirlerle takas edilmezler ‹سم›.} İkisi der ki: Takas edilirler; Müslümanların bize dönmesi bize yardımdır, Müslümanı kurtarmak kâfirleri öldürmekten önceliklidir. Allah Teâlâ, “Sonra ya karşılıksız ya fidyeyle bırakın” buyurmuştur. Ebû Hanîfe’nin delili Allah Teâlâ’nın “Müşrikleri bulduğunuz yerde öldürün” ve “Fitne kalmayıncaya kadar onlarla savaşın” sözleridir;
+t: ¶öldürülmeleri vâcip olur, bu da geri verilmelerini engeller. Kâfir bize karşı savaşan olur; savaşlarının kötülüğünü savmak Müslümanı onlardan kurtarmaktan hayırlıdır. Müslümanın ellerinde olması Allah Teâlâ’dan bir sınavdır, bize yüklenmez; esirlerini vererek onlara yardım etmek ise bize yüklenir. Kerhî’nin zikrettiğine göre Ebû Yûsuf, “Esir takası taksimden önce câizdir, sonra değildir” demiştir. Muhammed der ki: Her hâlde câizdir.
+k: **Harfler.** ‹سم› Müslüman esirlerle takası câiz görmeleri: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: **Şâfiî** de takası câiz görür.[^1] Müslüman olmuş esir, ancak **gönlü razı** ise ve dininden emin olunuyorsa verilir.[^2]
+kd: İki imamın sözü, Ebû Hanîfe’den gelen iki rivayetin de **daha açık** olanıdır; fetva metni bunu anar.[^3]
+or: 47:4 | فاما منا بعد واما فداء | Takası câiz görenlerin delilidir.
+hd: ahmed | فَدَى رَجُلَيْنِ مِنَ الْمُسْلِمِينَ بِرَجُلٍ مِنَ الْمُشْرِكِينَ مِنْ بَنِي عُقَيْلٍ | Hz. Peygamber’in esir takas ettiğini gösterir.
+ky: هن 2/384 | Şâfiî
+ky: هن 2/385 | Müslüman olmuş esir
+ky: رد 4/139 | takas
+bs: Para karşılığı ve karşılıksız bırakma
+p: قَالَ: (وَلَا بِالْمَالِ إِلَّا عِنْدَ الْحَاجَةِ إِلَيْهِ) لِمَا بَيَّنَّا، وَمُفَادَاةُ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ يَوْمَ بَدْرٍ عَاتَبَهُ اللَّهُ تَعَالَى عَلَيْهَا بِقَوْلِهِ: ﴿لَوْلا كِتَابٌ مِنَ اللَّهِ سَبَقَ﴾ الْآيَةَ، فَجَلَسَ ﷺ وَأَبُو بَكْرٍ يَبْكِيَانِ.
+p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَوْ نَزَلَ مِنَ السَّمَاءِ عَذَابٌ لَمَا نَجَا مِنْهُ إِلَّا عُمَرُ» لِأَنَّهُ أَشَارَ بِقَتْلِهِمْ دُونَ الْفِدَاءِ، وَالْقِصَّةُ مَعْرُوفَةٌ؛ وَيَجُوزُ عِنْدَ الْحَاجَةِ لِلِاسْتِعْدَادِ لِلْجِهَادِ، لِأَنَّ الْمُعْتَبَرَ الْمَصْلَحَةُ وَهِيَ فِيمَا ذَكَرْنَا.
+p: قَالَ مُحَمَّدٌ: لَا بَأْسَ بِأَنْ يُفَادَى بِالشَّيْخِ الْفَانِي وَالْعَجُوزِ الْفَانِيَةِ بِالْمَالِ إِذَا كَانَ لَا يُرْجَى مِنْهُ الْوَلَدُ لِأَنَّهُ لَا مَعُونَةَ لَهُمْ فِيهِ، بِخِلَافِ الصِّبْيَانِ وَالنِّسَاءِ لِأَنَّ فِي الرَّدِّ عَلَيْهِمْ مَعُونَةً لَهُمْ، وَلَا يَجُوزُ الْمَنُّ عَلَى الْأَسْرَى لِمَا فِيهِ مِنْ إِبْطَالِ حَقِّ الْغَانِمِينَ بِغَيْرِ عِوَضٍ فَإِنَّ حَقَّهُمْ ثَبَتَ فِيهِمْ بِالْأَسْرِ فَلَا يَبْطُلُ، وَلِأَنَّ النُّصُوصَ الْوَارِدَةَ فِي قِتَالِ الْمُشْرِكِينَ وَقَتْلِهِمْ تَنْفِي ذَلِكَ.
+t: Müellif dedi ki: {Mal karşılığında da} geçen sebeple {olmaz; ancak ona ihtiyaç varsa olur.} Hz. Peygamber’in Bedir günü aldığı fidye yüzünden Allah Teâlâ onu, “Allah’tan önceden geçmiş bir yazı olmasaydı” âyetiyle uyarmış, Hz. Peygamber ile Ebû Bekir oturup ağlamışlardır.
+t: ¶Hz. Peygamber, “Gökten bir azap inseydi ondan yalnız Ömer kurtulurdu” buyurdu; çünkü Ömer fidyeyi değil öldürülmelerini söylemişti. Kıssa bilinir. Cihada hazırlanmak için ihtiyaç varsa câizdir; ölçü yarardır, o da söylediğimizdedir.
+t: ¶Muhammed der ki: Çocuk beklenmeyen çok yaşlı erkeğin ve çok yaşlı kadının mal karşılığında bırakılmasında sakınca yoktur; bunda onlara yardım yoktur. Çocuklar ve kadınlar böyle değildir; geri verilmeleri onlara yardımdır. Esirleri karşılıksız bırakmak câiz değildir; ganîmet sahiplerinin hakkını karşılıksız iptal etmektir. Hakları yakalamayla sabit olmuştur, düşmez. Müşriklerle savaşma ve onları öldürme hakkındaki nasslar da bunu reddeder.
+k: **Şâfiî** karşılıksız bırakmayı da câiz görür; Hz. Peygamber Bedir günü bazı esirleri böyle bırakmıştır.[^1]
+dk: “Gökten azap inseydi …” sözü bu lafızla **kopuk**, başka yoldan **zayıf** senetlidir.[^2]
+or: 8:68 | لولا كتب من الله سبق لمسكم | Bedir’de alınan fidye üzerine inen uyarıdır.
+hd: muslim | أَبْكِي لِلَّذِي عَرَضَ عَلَىَّ أَصْحَابُكَ مِنْ أَخْذِهِمُ الْفِدَاءَ | Bedir fidyesinden sonraki ağlamanın sahih rivayetidir.
+ky: هن 2/385 | karşılıksız bırakma
+ky: عر 3/281 | azap sözü
+bs: Götürülemeyen hayvan ve silah
+p: قَالَ: (وَإِذَا أَرَادَ الْإِمَامُ الْعَوْدَ وَمَعَهُ مَوَاشٍ يَعْجِزُ عَنْ نَقْلِهَا ذَبَحَهَا وَحَرَقَهَا) لِكَيْلَا يَنْتَفِعُوا بِاللَّحْمِ وَلَا يَعْقِرُهَا لِأَنَّهُ مُثْلَةٌ، وَذَبْحُ الشَّاةِ جَائِزٌ لِغَرَضٍ صَحِيحٍ، وَكَسْرُ شَوْكَةِ الْأَعْدَاءِ غَرَضٌ صَحِيحٌ وَصَارَ كَقَطْعِ الشَّجَرِ وَتَخْرِيبِ الْبِنَاءِ، أَمَّا الْحَرْقُ قَبْلَ الذَّبْحِ مَنْهِيٌّ عَنْهُ لِمَا فِيهِ مِنْ تَعْذِيبِ الْحَيَوَانِ.
+p: (وَيَحْرِقُ الْأَسْلِحَةَ) وَالْأَمْتِعَةَ أَيْضًا، وَمَا لَا يَحْتَرِقُ مِنْهَا يُدْفَنُ فِي مَوْضِعٍ لَا يَقْدِرُ الْكُفَّارُ عَلَيْهِ إِبْطَالًا لِلْمَنْفَعَةِ عَلَيْهِمْ؛ أَمَّا الْأُسَارَى يَمْشُونَ إِلَى دَارِ الْإِسْلَامِ، فَإِنْ عَجَزُوا قَتَلَ الرِّجَالَ وَتَرَكَ النِّسَاءَ وَالصِّبْيَانَ فِي أَرْضٍ مَضِيعَةٍ حَتَّى يَمُوتُوا جُوعًا وَعَطَشًا، لِأَنَّا لَا نَقْتُلُهُمْ لِلنَّهْيِ،
+p: وَلَوْ تُرِكُوا فِي الْعُمْرَانِ عَادُوا حَرْبًا عَلَيْنَا، فَالنِّسَاءُ يَحْصُلُ مِنْهُنَّ النَّسْلُ، وَالصِّبْيَانُ يَكْبُرُونَ فَيَصِيرُونَ حَرْبًا عَلَيْنَا فَتَعَيَّنَ مَا قُلْنَاهُ، وَلِهَذَا قَالُوا: إِذَا وَجَدَ الْمُسْلِمُونَ فِي دَارِ الْحَرْبِ حَيَّاتٍ وَعَقَارِبَ يَنْزِعُونَ حُمَّةَ الْعَقْرَبَ وَأَنْيَابَ الْحَيَّةِ دَفْعًا لِضَرَرِهَا عَنْهُمْ وَلَا يَقْتُلُونَهَا لِئَلَّا يَنْقَطِعَ نَسْلُهُمْ وَفِيهِ مَنْفَعَةُ الْكُفَّارِ، وَقَدْ أُمِرْنَا بِضِدِّهِ.
+t: Müellif dedi ki: {Devlet başkanı dönmek ister, yanında götürmekten âciz olduğu hayvanlar bulunursa onları keser ve yakar}; etlerinden yararlanamazlar. Ayaklarını kesmez, bu müsledir. Koyunu doğru bir maksatla kesmek câizdir; düşmanın gücünü kırmak doğru bir maksattır, ağaç kesmek ve yapı yıkmak gibi olur. Kesmeden önce yakmak ise hayvana işkence olduğundan yasaktır.
+t: ¶{Silahları} ve eşyaları da {yakar}; yanmayanı, onlara yararını yok etmek için kâfirlerin ulaşamayacağı yere gömer. Esirler dârülislâma yürür. Âciz kalırlarsa erkekler öldürülür, kadınlar ve çocuklar açlık ve susuzluktan ölünceye kadar ıssız bir yerde bırakılır; yasak olduğu için onları öldürmeyiz.
+t: ¶Mamur yerde bırakılsalar bize karşı savaşan olurlar; kadınlardan nesil olur, çocuklar büyüyüp bize karşı savaşan olur. Geriye söylediğimiz kalır. Bu yüzden dediler ki: Müslümanlar dârülharpte yılan ve akrep bulurlarsa zararını kendilerinden savmak için akrebin iğnesini ve yılanın dişini çıkarırlar, nesilleri kesilmesin diye öldürmezler. Bunda kâfirlerin yararı olurdu; bize bunun zıddı emredilmiştir.
+k: **Şâfiî**, götürülemeyen hayvanı keser değil **bırakır**; koyun ancak yemek için kesilir.[^1]
+kd: Kadın ve çocukların ıssız yere bırakılmasına **itiraz edilmiştir**: Bu, haklarında yasak olan öldürmeden ağırdır. Götürülemiyorlarsa **bulundukları yerde** bırakılırlar, yok olmalarına sebep olunmaz.[^2]
+hd: bukhari | إِنْ وَجَدْتُمْ فُلاَنًا وَفُلاَنًا فَأَحْرِقُوهُمَا بِالنَّارِ | Hz. Peygamber sonra bu emirden dönmüş, ateşle ancak Allah’ın cezalandıracağını bildirmiştir.
+tb: Esir hakkında görüşler
+| İş | Hüküm |
+| Müslüman esirle takas | Ebû Hanîfe: olmaz; iki imam: olur |
+| Mal karşılığı | İhtiyaç varsa olur |
+| Karşılıksız bırakma | Olmaz; Şâfiî: olur |
+| Zimmî olarak bırakma | Olur |
+ky: هن 2/385 | Şâfiî
+ky: رد 4/140 | itiraz
+oz: Fethedilen toprak bölüştürülür veya halkına haracla bırakılır.
+oz: Esir öldürülebilir, köle veya zimmî yapılabilir; karar devlet başkanınındır.
+oz: İki imama göre Müslüman esirlerle takas câizdir.
+oz: Hayvan canlı yakılmaz, ayakları kesilmez.
+al: Toprağı askerlere değil halkına bıraktım. | Ömer’in uygulamasıdır, câizdir.
+al: Yakalandıktan sonra Müslüman oldu. | Öldürülmez.
+al: Karşı tarafta Müslüman esirler var. | İki imama göre takas edilir.
+al: Bir asker esiri kendi başına bırakmak istiyor. | Yetki devlet başkanınındır.
+s: Ömer toprağı niçin bölüştürmedi? | Sonrakilere de kalsın | Azdı | Çoraktı | Uzaktı || “Onlardan sonra gelenler” âyetiyle delil getirdi.
+s: Takası câiz görenlerin delili nedir? | Müslümanı kurtarmak önceliklidir | Ucuzdur | Örf | Kolaydır || Âyet de fidyeyi anar.
+s: Hayvan niçin kesilmeden yakılmaz? | İşkencedir | Pahalıdır | Kokar | Zordur || Ateşle azap yasaktır.
+s: Bedir’de öldürülmelerini kim söylemişti? | Ömer | Ebû Bekir | Ali | Sa‘d || Uyarı âyeti sonra inmiştir.
 
-# 4-060
-## قَطْعُ الطَّرِيقِ | Yol kesme
-g: Yol kesenler ne yaptıklarına göre nasıl cezalandırılır? Âyetteki “veya” ne demektir?
-bs: Dört hâl
-p: فَصْلٌ (إِذَا خَرَجَ جَمَاعَةٌ لِقَطْعِ الطَّرِيقِ أَوْ وَاحِدٌ فَأُخِذُوا قَبْلَ ذَلِكَ حَبَسَهُمُ الْإِمَامُ حَتَّى يَتُوبُوا، وَإِنْ أَخَذُوا مَالَ مُسْلِمٍ أَوْ ذِمِّيٍّ وَأَصَابَ كُلَّ وَاحِدٍ مِنْهُمْ نِصَابُ السَّرِقَةِ قَطَعَ أَيْدِيَهُمْ وَأَرْجُلَهُمْ مِنْ خِلَافٍ، وَإِنْ قَتَلُوا وَلَمْ يَأْخُذُوا مَالًا قَتَلَهُمْ وَلَا يَلْتَفِتْ إِلَى عَفْوِ الْأَوْلِيَاءِ) لِأَنَّهُ إِنَّمَا يَقْتُلُهُمْ حَدًّا حَقًّا لِلَّهِ تَعَالَى، وَلَا يَصِحُّ الْعَفْوُ عَنْ حُقُوقِ اللَّهِ تَعَالَى.
-p: (وَإِنْ قَتَلُوا وَأَخَذُوا الْمَالَ قَطَعَ أَيْدِيَهُمْ وَأَرْجُلَهُمْ مِنْ خِلَافٍ وَقَتَلَهُمْ وَصَلَبَهُمْ، أَوْ قَتَلَهُمْ) يَعْنِي مِنْ غَيْرِ قَطْعٍ (أَوْ صَلَبَهُمْ) مِنْ غَيْرِ قِطْعٍ.
-p: وَالْأَصْلُ فِي ذَلِكَ قَوْله تَعَالَى: ﴿إِنَّمَا جَزَاءُ الَّذِينَ يُحَارِبُونَ اللَّهَ وَرَسُولَهُ وَيَسْعَوْنَ فِي الأَرْضِ فَسَادًا أَنْ يُقَتَّلُوا أَوْ يُصَلَّبُوا أَوْ تُقَطَّعَ أَيْدِيهِمْ وَأَرْجُلُهُمْ مِنْ خِلافٍ أَوْ يُنْفَوْا مِنَ الأَرْضِ﴾ قِيلَ مَعْنَاهُ: الَّذِينَ يُحَارِبُونَ أَوْلِيَاءَ اللَّهِ وَأَوْلِيَاءَ رَسُولِهِ لِاسْتِحَالَةِ مُحَارَبَةِ اللَّهِ تَعَالَى بِطْرِيقِ حَذْفِ الْمُضَافِ.
-p: وَقِيلَ الْمُرَادُ أَنَّهُمْ فِي حُكْمِ الْمُحَارِبِينَ لِأَنَّهُمْ لَمَّا امْتَنَعُوا عَلَى نَائِبِ اللَّهِ الْإِمَامِ وَجَمَاعَةِ الْمُسْلِمِينَ وَتَظَاهَرُوا بِمُخَالَفَةِ أَوَامِرِ اللَّهِ تَعَالَى كَانُوا فِي حُكْمِ الْمُحَارِبِينَ، وَهَذَا تَوَسُّعٌ فِي الْكَلَامِ وَمَجَازٌ كَقَوْلِهِ تَعَالَى: ﴿وَمَنْ يُشَاقِّ اللَّهَ﴾،
-p: وَالْمُحَارِبُونَ الْمَذْكُورُونَ فِي الْآيَةِ هُمُ الْقَوْمُ يَجْتَمِعُونَ لَهُمْ مَنَعَةٌ بِأَنْفُسِهِمْ يَحْمِي بَعْضُهُمْ بَعْضًا، وَيَتَنَاصَرُونَ عَلَى مَا قَصَدُوا إِلَيْهِ وَيَتَعَاضَدُونَ عَلَيْهِ، وَسَوَاءٌ كَانَ امْتِنَاعُهُمْ بِحَدِيدٍ أَوْ خَشَبٍ أَوْ حِجَارَةٍ، وَيَكُونُ قَطْعُهُمْ عَلَى الْمُسَافِرِينَ فِي دَارِ الْإِسْلَامِ مِنَ الْمُسْلِمِينَ وَأَهْلِ الذِّمَّةِ دُونَ غَيْرِهِمْ، هَذَا عِنْدَ أَبِي حَنِيفَةَ وَأَصْحَابِهِ.
-t: Fasıl. {Bir topluluk veya bir kişi yol kesmek için çıkar da bundan önce yakalanırsa devlet başkanı onları tövbe edinceye kadar hapseder. Müslümanın veya zimmînin malını alırlar ve her birine hırsızlık nisabı düşerse ellerini ve ayaklarını çapraz keser. Öldürür ve mal almazlarsa onları öldürür, velilerin affına bakılmaz}; onları Allah Teâlâ’nın hakkı olarak had ile öldürür, Allah Teâlâ’nın haklarını affetmek sahih değildir.
-t: ¶{Öldürür ve mal alırlarsa ellerini ve ayaklarını çapraz keser, öldürür ve asar; veya öldürür}, yani kesmeden, {veya} kesmeden {asar.}
-t: ¶Bunda asıl, Allah Teâlâ’nın, “Allah ve Resûlü ile savaşan ve yeryüzünde bozgunculuk için koşanların cezası ancak öldürülmeleri veya asılmaları yahut ellerinin ve ayaklarının çapraz kesilmesi ya da yerden sürülmeleridir” sözüdür. Anlamının, “Allah’ın dostlarıyla ve Resûlü’nün dostlarıyla savaşanlar” olduğu söylendi; Allah Teâlâ ile savaşmak imkânsızdır, tamlayan düşürülmüştür.
-t: ¶Maksadın, onların savaşan hükmünde olması olduğu da söylendi. Allah’ın vekili olan devlet başkanına ve Müslümanların topluluğuna karşı durup Allah Teâlâ’nın emirlerine aykırılığı açığa vurunca savaşanlar hükmünde olurlar. Bu, Allah Teâlâ’nın “Kim Allah’a karşı gelirse” sözü gibi sözde genişlik ve mecazdır.
-t: ¶Âyette anılan savaşanlar, toplanıp kendi kendilerine gücü olan, birbirini koruyan, giriştikleri işte yardımlaşıp dayanışan topluluktur. Güçlerinin demirle, sopayla veya taşla olması birdir. Yol kesmeleri dârülislâmda Müslüman ve zimmî yolculara karşı olur, başkalarına karşı değil. Bu, Ebû Hanîfe ve talebelerine göredir.
-k: Müslüman veya zimmînin malı şartı, dokunulmazlığın **devamlı** olması içindir; müste’menin yolunu kesmekle el ve ayak kesilmez.[^1]
-or: 5:33 | انما جزؤا الذين يحاربون الله ورسوله | Yol kesmenin dört cezasını veren nastır.
-ky: هن 2/375 | dokunulmazlık
-bs: Âyetin hâllere dağıtılması
-p: قَالَ أَصْحَابُنَا: الْآيَةُ مُرَتَّبَةٌ عَلَى مَا ذَكَرْنَا مِنَ الْأَحْوَالِ الْأَرْبَعَةِ، وَرُوِيَ ذَلِكَ عَنْ عَلِيٍّ وَابْنِ عَبَّاسٍ وَالنَّخَعِيِّ وَابْنِ جُبَيْرٍ رَضِيَ اللَّهُ عَنْهُمْ، وَلِأَنَّ الْجِنَايَاتِ تَتَفَاوَتُ عَلَى الْأَحْوَالِ، فَاللَّائِقُ تَغَلُّظُ الْحُكْمِ بِتَغَلُّظِهَا، فَإِذَا أَخَافُوا السَّبِيلَ وَلَمْ يَقْتُلُوا وَلَمْ يَأْخُذُوا مَالًا حُبِسُوا، وَهُوَ الْمُرَادُ مِنَ النَّفْيِ مِنَ الْأَرْضِ. وَقِيلَ هُوَ أَنَّ الْإِمَامَ لَا يَزَالُ يَطْلُبُهُمْ حَتَّى يَخْرُجُوا مِنْ دَارِ الْإِسْلَامِ.
-p: وَإِنْ أَخَذُوا مَالًا عَلَى الْوَصْفِ الْمَذْكُورِ قَطَعَ أَيْدِيَهُمْ وَأَرْجُلَهُمْ مِنْ خِلَافٍ يَعْنِي الْيَدَ الْيُمْنَى وَالرِّجْلَ الْيُسْرَى، وَيُشْتَرَطُ أَنْ يَكُونَ الْمَالُ مَعْصُومًا عِصْمَةً مُؤَبَّدَةً، فَلِهَذَا قَالَ: مَالَ مُسْلِمٍ أَوْ ذِمِّيٍّ، حَتَّى لَوْ قَطَعَ عَلَى مُسْتَأْمَنٍ لَا يُقْطَعُ، لِأَنَّ خَطَرَهُ مُؤَقَّتٌ فَلَا يَجِبُ فِيهِ حَدٌّ كَالسَّرِقَةِ الصُّغْرَى،
-p: وَلَا بُدَّ أَنْ يُصِيبَ كُلَّ وَاحِدٍ نِصَابٌ لِمَا مَرَّ فِي السَّرِقَةِ، وَإِنْ قَتَلُوا وَلَمْ يَأْخُذُوا مَالًا قَتَلَهُمْ حَدًّا عَلَى مَا بَيَّنَّا. وَإِنْ قَتَلُوا وَأَخَذُوا الْمَالَ فَالْإِمَامُ فِيهِمْ بِالْخِيَارِ عَلَى الْوَجْهِ الَّذِي بَيَّنَّا، وَهَذَا لِأَنَّ أَخْذَ الْمَالِ مُوجِبٌ لِلْقَطْعِ فِي السَّرِقَةِ الصُّغْرَى، وَتَغَلَّظَتِ الْكُبْرَى بِقَطْعِ الطَّرِيقِ،
-p: وَالْقَتْلُ مُوجِبٌ لِلْقَتْلِ فِي غَيْرِ قَطْعِ الطَّرِيقِ، وَيُغَلَّظُ هُنَا بِأَنْ يُقْتَلَ وَلَا يُلْتَفَتُ إِلَى عَفْوِ الْوَلِيِّ وَصُلْحِهِ، وَهُوَ مَعْنَى قَوْلِنَا يَقْتُلُهُمْ حَدًّا، فَإِذَا جَمَعَ بَيْنَ الْقَتْلِ وَالسَّرِقَةِ يُجْمَعُ عَلَيْهِ بَيْنَ مُوجِبِهِمَا، وَهَكَذَا نَزَلَ جِبْرِيلُ عَلَيْهِ السَّلَامُ بِالْحَدِّ فِيهِمْ، وَتَكُونُ أَوْ فِي الْآيَةِ بِمَعْنَى الْوَاوِ.
-t: Âlimlerimiz dedi ki: Âyet söylediğimiz dört hâle göre sıralanmıştır; bu Ali, İbn Abbas, Nehaî ve İbn Cübeyr’den nakledilir. Suçlar hâllere göre farklıdır, uygun olan suç ağırlaşınca hükmün ağırlaşmasıdır. Yolu korkutur, öldürmez ve mal almazlarsa hapsedilirler; “yerden sürülme”den maksat budur. Bunun, dârülislâmdan çıkıncaya kadar devlet başkanının onları aramaya devam etmesi olduğu da söylendi.
-t: ¶Anılan nitelikte mal alırlarsa ellerini ve ayaklarını çapraz, yani sağ eli ve sol ayağı keser. Malın dokunulmazlığının devamlı olması şarttır; bunun için “Müslüman veya zimmînin malı” dedi. Müste’menin yolu kesilse kesilmez; onun önemi sürelidir, küçük hırsızlık gibi onda had vâcip olmaz.
-t: ¶Hırsızlıkta geçen sebeple her birine nisap düşmesi gerekir. Öldürür ve mal almazlarsa açıkladığımız gibi onları had olarak öldürür. Öldürür ve mal alırlarsa devlet başkanı açıkladığımız yönde muhayyerdir. Mal almak küçük hırsızlıkta kesmeyi gerektirir, büyüğü yol kesmeyle ağırlaşmıştır.
-t: ¶Öldürmek, yol kesme dışında öldürmeyi gerektirir; burada velinin affına ve sulhuna bakılmadan öldürülmekle ağırlaşır, “had olarak öldürür” sözümüzün anlamı budur. Öldürme ile hırsızlığı birleştirince gerektirdikleri de birleştirilir; Cebrâil onlar hakkında haddi böyle indirmiştir. Âyetteki “veya” “ve” anlamında olur.
-k: Hapsedilenler korkuttukları için ayrıca **ta‘zîr** edilir; tövbe sözle değil, iyi hâlin görünmesiyledir.[^1]
-dk: Cebrâil’in haddi böyle indirdiği rivayetini Kerhî **Kelbî yoluyla** İbn Abbas’tan nakleder.[^2]
-ky: رد 4/114 | tövbe
-ky: عر 3/259 | Kerhî’nin rivayeti
-bs: Hem öldürüp hem mal alanda ihtilaf
-p: وَقَالَ أَبُو يُوسُفَ: لَا يَتْرُكُ الصَّلْبَ لِأَنَّهُ مَنْصُوصٌ عَلَيْهِ كَالْقَتْلِ وَالْقَطْعِ، وَلِأَنَّهُ أَبْلَغُ فِي التَّشْهِيرِ وَهُوَ الْمَقْصُودُ لِيُعْتَبَرَ بِهِ، وَالْجَوَابُ أَنَّ التَّشْهِيرَ حَصَلَ بِالْقَتْلِ وَالصَّلْبِ مُبَالَغَةً فَيُخَيَّرُ فِيهِ. وَقَالَ مُحَمَّدٌ: يُقْتَلُ أَوْ يُصْلَبُ وَلَا يُقْطَعُ، لِأَنَّ النَّفْسَ وَمَا دُونَهَا إِذَا اجْتَمَعَا لِحَقِّ اللَّهِ تَعَالَى دَخَلَ مَا دُونَ النَّفْسِ فِي النَّفْسِ كَالْمُحْصَنِ إِذَا زَنَا وَسَرَقَ.
-p: قُلْنَا هَذَا حَدٌّ وَاحِدٌ وَجَبَ لِمَعْنًى وَاحِدٍ، وَهُوَ إِخَافَةُ الطَّرِيقِ عَلَى وَجْهِ الْكَمَالِ بِالْقَتْلِ وَأَخْذِ الْمَالِ، وَالْحَدُّ الْوَاحِدُ لَا يَدْخُلُ بَعْضُهُ بَعْضًا، أَلَا تَرَى أَنَّ قَطْعَ الْيَدِ وَالرَّجْلِ حَدٌّ وَاحِدٌ فِي أَخْذِ الْمَالِ فِي الْكُبْرَى حَدَّانِ فِي الصُّغْرَى، وَالتَّدَاخُلُ فِي الْحُدُودِ لَا فِي حَدٍّ وَاحِدٍ.
-t: Ebû Yûsuf der ki: Asma bırakılmaz; öldürme ve kesme gibi nasla belirlenmiştir, ibret alınsın diye maksat olan teşhirde daha etkilidir. Cevabı: Teşhir öldürmekle gerçekleşir, asma onu artırmaktır, muhayyer olur. Muhammed der ki: Öldürülür veya asılır, kesilmez; can ve candan aşağısı Allah Teâlâ’nın hakkı için birleşince, zina ve hırsızlık eden muhsandaki gibi candan aşağısı cana girer.
-t: ¶Deriz ki: Bu, bir anlam için, öldürme ve mal almakla yolu tam olarak korkutmak için vâcip olmuş tek haddir. Tek haddin bir kısmı öbürüne girmez. Görülmez mi ki eli ve ayağı kesmek büyük hırsızlıkta mal almakta bir had, küçük hırsızlıkta iki haddir? İç içe geçme hadlerde olur, bir haddin içinde olmaz.
-k: Yalnız birinin **yaralaması** ve mal alınmaması hâlinde had yoktur; kısas veya yaralama bedeli kul hakkı olarak alınır.[^1]
-kd: el-Hidâye’nin **zâhirü’r-rivâye** saydığı, asmakla asmamak arasında muhayyer olmaktır. Fetva metni devlet başkanını altı seçenek arasında bırakır.[^1][^2]
-ky: هن 2/376 | muhayyerlik ve yaralama
-ky: رد 4/115 | altı seçenek
-bs: Asmanın yapılışı
-p: وَاخْتَلَفُوا فِي صَلْبِهِ. قَالَ الطَّحَاوِيُّ: يُقْتَلُ ثُمَّ يُصْلَبُ. وَقَالَ الْكَرْخِيُّ: يُصْلَبُ حَيًّا. (وَيُطْعَنُ تَحْتَ ثَنْدَوَتِهِ الْيُسْرَى حَتَّى يَمُوتَ) لِأَنَّهُ أَبْلَغُ فِي زَجْرِ غَيْرِهِ. قَالَ: (وَلَا يُصْلَبُ أَكْثَرَ مِنْ ثَلَاثَةِ أَيَّامٍ) ثُمَّ يُخَلَّى بَيْنَهُ وَبَيْنَ أَهْلِهِ لِيَدْفِنُوهُ لِأَنَّهُ يَتَغَيَّرُ بَعْدَ ذَلِكَ فَيَسْتَضِرُّ النَّاسُ بِرَائِحَتِهِ، وَلِأَنَّ الْمَقْصُودَ يَحْصُلُ بِذَلِكَ وَهُوَ الزَّجْرُ وَالِاشْتِهَارُ.
-p: وَعَنْ أَبِي يُوسُفَ يُتْرَكُ عَلَى الْخَشَبَةِ حَتَّى يَتَقَطَّعَ فَيَسْقُطُ لِيَعْتَبِرَ بِهِ غَيْرُهُ، وَالْحُكْمُ فِي قَطْعِ الْيَدِ وَالرِّجْلِ مَا بَيَّنَّاهُ فِي الصُّغْرَى مِنْ شَلَلِ أَيْدِيهِمْ وَذَهَابِ بَعْضِ الْأَعْضَاءِ لِمَا ذَكَرْنَا.
-t: Asılmasında ayrıldılar. Tahâvî der ki: Öldürülür, sonra asılır. Kerhî der ki: Diri asılır {ve ölünceye kadar sol memesinin altından mızrakla vurulur}; başkasını caydırmada daha etkilidir. Müellif dedi ki: {Üç günden çok asılı bırakılmaz.} Sonra defnetmeleri için ailesine bırakılır; bundan sonra bozulur, insanlar kokusundan zarar görür. Maksat olan caydırma ve duyurma bununla gerçekleşir.
-t: ¶Ebû Yûsuf’tan, başkası ibret alsın diye parçalanıp düşünceye kadar ağaçta bırakılacağı nakledilir. Elin ve ayağın kesilmesindeki hüküm, küçük hırsızlıkta ellerinin felçli ve bazı uzuvlarının yok olmasında, söylediğimiz sebeple, açıkladığımız gibidir.
-k: el-Hidâye Kerhî’nin sözünü **daha sahih** sayar; Tahâvî, uzuv kesmeye benzemesinden sakınır.[^1]
-tb: Yol kesenin cezası
-| Yaptığı | Ceza |
-| Yalnız korkutma | Hapis, ta‘zîr |
-| Mal alma | Sağ el ve sol ayak |
-| Öldürme | Had olarak ölüm |
-| Öldürme ve mal alma | Devlet başkanı seçer |
-ky: هن 2/376 | asma
-oz: Yol kesmenin cezası yapılan işe göre dört hâldir.
-oz: Öldürme had olarak uygulanır, veli affedemez.
-oz: Hem öldürüp hem mal alanda devlet başkanı muhayyerdir.
-oz: Asılan üç günden çok bırakılmaz.
-al: Yolumuzu kestiler, bir şey almadan yakalandılar. | Tövbe edinceye kadar hapsedilirler.
-al: Yol kesen babamı öldürdü, onu affediyorum. | Affın haddi düşürmez.
-al: On kişi bir tüccarın elli dirhemini aldı. | Her birine on dirhem düşmez, el ve ayak kesilmez.
-al: Yolu kesilen, ülkeye izinle giren yabancıydı. | Had uygulanmaz, mal geri verilir.
-s: Veli niçin affedemez? | Allah hakkıdır | Yabancıdır | Azdır | Gizlidir || Öldürme kısas değil haddir.
-s: “Yerden sürme” ne demektir? | Hapis | Ölüm | Para | Kefaret || Kötülükleri yeryüzünden uzak tutulur.
-s: Muhammed niçin kesmez? | Küçük ceza cana girer | Af vardır | Şüphe vardır | Mal azdır || Can alınınca uzuv ayrıca alınmaz.
-s: Üç günden sonra niçin indirilir? | İnsanlar kokudan zarar görür | Süre dolar | Affedilir | Unutulur || Caydırma o vakte kadar gerçekleşir.
+# 4-068
+## الْغَنِيمَةُ وَقَبْلَ الْقِسْمَةِ | Ganîmet ve taksimden önceki hükümleri
+g: Ganîmet ne zaman bölüştürülür? Savaşta ölenin payı mirasçısına kalır mı? Sonradan gelen yardım ordusu pay alır mı?
+bs: Tarifi ve düşman ülkesinde bölüştürme
+p: (فَصْلٌ: الْغَنِيمَةُ): اسْمٌ لِمَا يُؤْخَذُ مِنْ أَمْوَالِ الْكُفَّارِ عَلَى وَجْهِ الْقَهْرِ وَالْغَلَبَةِ، وَمَا يُؤْخَذُ مِنْهُمْ هَدِيَّةً أَوْ سَرِقَةً أَوْ خِلْسَةً أَوْ هِبَةً فَلَيْسَ بِغَنِيمَةٍ، وَهُوَ لِلْآخِذِ خَاصَّةٌ.
+p: قَالَ: (وَلَا تُقَسَّمُ غَنِيمَةٌ فِي دَارِ الْحَرْبِ ‹س›) لَكِنْ يُخْرِجُهَا إِلَى دَارِ الْإِسْلَامِ فَيُقَسِّمُهَا. وَقَالَ أَبُو يُوسُفَ: إِنْ قُسِّمَتْ فِي دَارِ الْحَرْبِ جَازَ، وَأَحَبُّ إِلَيَّ أَنْ تُقَسَّمَ فِي دَارِ الْإِسْلَامِ. (وَلَا يَجُوزُ بَيْعُهَا قَبْلَ الْقِسْمَةِ) وَلَا فِي دَارِ الْحَرْبِ.
+t: {Fasıl: Ganîmet} kâfirlerin mallarından zor ve üstünlükle alınan şeyin adıdır. Onlardan hediye, hırsızlık, kapma veya bağış yoluyla alınan ganîmet değildir, yalnız alanındır.
+t: ¶Müellif dedi ki: {Ganîmet dârülharpte bölüştürülmez ‹س›}, onu dârülislâma çıkarıp bölüştürür. Ebû Yûsuf der ki: Dârülharpte bölüştürülürse câizdir; bana göre dârülislâmda bölüştürülmesi daha iyidir. {Bölüştürmeden önce satılması da câiz değildir}, dârülharpte de câiz değildir.
+k: **Harfler.** ‹س› dârülharpte bölüştürmeyi câiz, dârülislâma bırakmayı daha iyi görmesi: **Ebû Yûsuf** ayrılır.
+k: **Şâfiî** dârülharpte bölüştürmekte sakınca görmez; ona göre mülk ele geçirmekle sabit olur.[^1]
+kd: Devlet başkanı ictihadıyla veya askerlerin ihtiyacı için bölüştürürse **geçerlidir**.[^2]
+ky: هن 2/385 | Şâfiî
+ky: رد 4/141 | ictihad ve ihtiyaç
+bs: Ölenin payı ve hakkın pekişmesi
+p: (وَمَنْ مَاتَ مِنَ الْغَانِمِينَ فِي دَارِ الْحَرْبِ فَلَا سَهْمَ لَهُ، وَإِنْ مَاتَ بَعْدَ إِحْرَازِهَا بِدَارِنَا فَنَصِيبُهُ لِوَرَثَتِهِ) وَإِذَا لَحِقَهُمُ الْمَدَدُ فِي دَارِ الْحَرْبِ شَارَكُوهُمْ فِيهَا، وَلَا تُضْمَنُ بِالْإِتْلَافِ، وَأَصْلُهُ أَنَّ الْغَنَائِمَ لَا تُمْلَكُ بِالْإِصَابَةِ وَيَثْبُتُ فِيهَا الْحَقُّ، وَهُوَ الْيَدُ النَّاقِلَةُ الْمُتَصَرِّفَةُ وَيَتَأَكَّدُ الْحَقُّ بِالْإِحْرَازِ وَيَثْبُتُ بِالْقِسْمَةِ، فَلَوْ أَسْلَمَ الْأَسِيرُ بَعْدَ الْأَخْذِ قَبْلَ الْإِحْرَازِ لَا يَكُونُ حُرًّا،
+p: وَلَوْ أَسْلَمَ قَبْلَ الْأَخْذِ يَكُونُ حُرًّا؛ وَالدَّلِيلُ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «نَهَى عَنْ بَيْعِ الْغَنِيمَةِ فِي دَارِ الْحَرْبِ»، وَالْقِسْمَةُ بَيْعٌ مَعْنًى فَيَدْخُلُ تَحْتَ النَّهْيِ، «وَلِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَسَّمَ غَنَائِمَ بَدْرٍ بِالْمَدِينَةِ» وَلَوْ جَازَ قِسْمَتُهَا قَبْلَ ذَلِكَ لَمْ يُؤَخِّرْهَا، لِأَنَّ تَأْخِيرَ الْحَقِّ عَنْ مُسْتَحَقِّهِ لَا يَجُوزُ مَعَ حَاجَتِهِ إِلَيْهِ إِلَّا بِإِذْنِهِ، وَلِأَنَّ فِيهِ ضَرَرًا بِالْمُسْلِمِينَ،
+p: لِأَنَّ الْمَدَدَ يَقْطَعُ طَمَعَهُمْ عَنْهَا فَلَا يَلْحَقُونَهُمْ فَلَا تُؤْمَنُ كَرَّةُ الْكُفَّارِ عَلَيْهِمْ، وَرُبَّمَا كَانَ سَبَبًا لِرُجُوعِ الْكَرَّةِ عَلَيْهِمْ، لِاشْتِغَالِ كُلٍّ مِنْهُمْ بِحَمْلِ نَصِيبِهِ وَالدُّخُولِ إِلَى وَطَنِهِ، وَمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَسَّمَ غَنَائِمَ خَيْبَرَ فِيهَا وَغَنَائِمَ بَنِي الْمُصْطَلِقِ فِيهَا» فَإِنَّهُ فَتَحَهَا وَصَارَتْ دَارَ الْإِسْلَامِ، وَلَوْ قَسَّمَهَا فِي دَارِ الْحَرْبِ جَازَ بِالْإِجْمَاعِ لِأَنَّهُ قَضَى فِي مُجْتَهَدٍ فِيهِ.
+t: {Ganîmet sahiplerinden dârülharpte ölenin payı yoktur; ganîmet ülkemize getirilip koruma altına alındıktan sonra ölürse payı mirasçılarınındır.} Dârülharpte onlara yardım kuvveti yetişirse ona ortak olurlar. Telef edilince ödenmez. Aslı şudur: Ganîmet ele geçirmekle mülk olmaz, onda bir hak sabit olur; bu, taşıyan ve tasarruf eden eldir. Hak, dârülislâma getirmekle pekişir, bölüştürmekle sabit olur. Esir, yakalandıktan sonra ve dârülislâma getirilmeden Müslüman olursa hür olmaz;
+t: ¶yakalanmadan Müslüman olursa hür olur. Delil, Hz. Peygamber’in dârülharpte ganîmet satışını yasaklamasıdır; bölüştürmek anlamca satıştır, yasağa girer. Hz. Peygamber Bedir ganîmetlerini de Medine’de bölüştürmüştür. Daha önce bölüştürmek câiz olsa geciktirmezdi; ihtiyacı varken hakkı sahibinden, izni olmadan geciktirmek câiz değildir. Bunda Müslümanlara zarar da vardır;
+t: ¶yardım kuvveti ondan umudunu keser, onlara yetişmez, kâfirlerin dönüp saldırmasından emin olunmaz. Her biri payını taşımak ve yurduna girmekle uğraşacağı için saldırının dönmesine sebep de olabilir. Hz. Peygamber’in Hayber ganîmetlerini orada, Benî Mustalik ganîmetlerini orada bölüştürdüğü rivayetine gelince, oraları fethetmiş, dârülislâm olmuştur. Dârülharpte bölüştürürse icmâ ile câizdir; ictihada açık bir konuda hüküm vermiştir.
+k: Dârülharpte de olsa **bölüştürdükten veya satıldıktan** sonra ölenin payı mirasçısına kalır.[^1]
+k: Şâfiî’ye göre **bozgun kesinleştikten** sonra ölenin payı mirasçınındır.[^2]
+dk: “Dârülharpte ganîmet satışını yasakladı” rivayeti bu lafızla **bulunamamıştır**.[^3] Bedir ganîmetlerinin Medine’de bölüştürüldüğü ise nakledilir.[^4]
+hd: ahmed | نَهَى عَنْ بَيْعِ الْمَغَانِمِ حَتَّى تُقْسَمَ | Bölüştürülmeden satışın yasak olduğunu gösterir.
+ky: رد 4/142 | ölenin payı
+ky: هن 2/386 | Şâfiî
+ky: عر 3/283 | satış yasağı
+ky: عر 3/284 | Bedir
+bs: Yardımcılar, sonradan gelenler ve ordu çarşısı
+p: قَالَ: (وَالرِّدْءُ وَالْمُقَاتِلُ فِي الْغَنِيمَةِ سَوَاءٌ) لِاسْتِوَائِهِمْ فِي السَّبَبِ وَهُوَ الْمُجَاوَرَةُ أَوْ شُهُودُ الْوَقْعَةِ عَلَى مَا يَأْتِي إِنْ شَاءَ اللَّهُ تَعَالَى، وَلِأَنَّ إِرْهَابَ الْعَدُوِّ يَحْصُلُ بِالرَّدْءِ مِثْلَ الْمُقَاتِلِ أَوْ أَكْثَرُ فَقَدْ شَارَكُوا الْمُقَاتِلَةَ فِي السَّبَبِ فَيُشَارِكُونَهُمْ فِي الِاسْتِحْقَاقِ.
+p: قَالَ: (وَإِذَا لَحِقَهُمْ مَدَدٌ فِي دَارِ الْحَرْبِ شَارَكُوهُمْ فِيهَا) لِمَا مَرَّ. وَبِذَلِكَ كَتَبَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ إِلَى سَعْدِ بْنِ أَبِي وَقَّاصٍ، وَإِنَّمَا تَنْقَطِعُ شَرِكَتُهُمْ إِمَّا بِالْإِحْرَازِ بِدَارِ الْإِسْلَامِ، أَوْ بِالْقِسْمَةِ فِي دَارِ الْحَرْبِ، أَوْ بِبَيْعِ الْإِمَامِ الْغَنِيمَةَ فِي دَارِ الْحَرْبِ، فَإِذَا وُجِدَ أَحَدُ هَذِهِ الْمَعَانِي الثَّلَاثَةِ انْقَطَعَتِ الشَّرِكَةُ، لِأَنَّ الْمِلْكَ يَسْتَقِرُّ بِهِ، وَاسْتِقْلَالُ الْمِلْكِ يَقْطَعُ الشَّرِكَةَ.
+p: وَلَوْ فَتَحَ الْعَسْكَرُ بَلَدًا مِنْ دَارِ الْحَرْبِ وَاسْتَظْهَرُوا عَلَيْهِ ثُمَّ لَحِقَهُمْ مَدَدٌ لَمْ يُشَارِكُوهُمْ لِأَنَّهُ صَارَ مِنْ بَلَدِ الْإِسْلَامِ فَصَارَتِ الْغَنِيمَةُ مُحْرَزَةً بِدَارِ الْإِسْلَامِ فَلَا يُشَارِكُونَهُمْ. قَالَ: (وَلَيْسَ لِلسُّوقَةِ سَهْمٌ إِلَّا أَنْ يُقَاتِلُوا) لِعَدَمِ السَّبَبِ فِي حَقِّهِمْ، وَهُوَ الْمُجَاوَزَةُ بِقَصْدِ الْقِتَالِ فَيُعْتَبَرُ السَّبَبُ الْآخَرُ وَهُوَ حَقِيقَةُ الْقِتَالِ، وَيُعْتَبَرُ حَالُهُ عِنْدَ الْقِتَالِ فَارِسًا أَوْ رَاجِلًا، وَكَذَلِكَ التَّاجِرُ لِمَا بَيَّنَّا.
+t: Müellif dedi ki: {Ganîmette arkada duran ile savaşan eşittir}; sebepte eşittirler, o da Allah Teâlâ dilerse geleceği üzere sınırı geçmek veya savaşta hazır bulunmaktır. Düşmanı korkutmak, savaşanla olduğu gibi veya daha çok, arkada duranla da olur; savaşanlara sebepte ortak olmuşlardır, hak etmekte de ortak olurlar.
+t: ¶Müellif dedi ki: {Dârülharpte onlara yardım kuvveti yetişirse} geçen sebeple {ona ortak olurlar}; Ömer Sa‘d b. Ebî Vakkās’a böyle yazmıştır. Ortaklıkları ancak dârülislâma getirmekle, dârülharpte bölüştürmekle veya devlet başkanının ganîmeti dârülharpte satmasıyla kesilir. Bu üçünden biri olunca ortaklık kesilir; mülk onunla yerleşir, mülkün ayrılması ortaklığı keser.
+t: ¶Ordu dârülharpten bir belde fethedip orayı ele geçirse, sonra yardım kuvveti yetişse ona ortak olmaz; orası dârülislâmdan olmuş, ganîmet dârülislâmda koruma altına alınmıştır, ona ortak olmazlar. Müellif dedi ki: {Çarşı esnafının payı yoktur, savaşırlarsa vardır}; sebep, savaşma maksadıyla sınırı geçmektir, onlarda yoktur. Öbür sebebe, fiilen savaşmaya bakılır; atlı veya yaya oluşunda da savaş anındaki hâline bakılır. Açıkladığımız sebeple tüccar da böyledir.
+k: “Ganîmet savaşta hazır bulunanındır” sözü **Ömer’indir**; savaşma maksadıyla bulunan diye yorumlanır. Şâfiî’nin bir sözü çarşı esnafına da pay verir.[^1]
+hd: taberanikebir | إِنَّ الْغَنِيمَةَ لِمَنْ شَهِدَ الْوَقْعَةَ | Ömer’in yazısıdır; Şâfiî bununla ordu çarşısına pay verir.
+ky: هن 2/386 | çarşı esnafı
+bs: Ganîmeti taşımak
+p: قَالَ: (فَإِذَا لَمْ يَكُنْ لِلْإِمَامِ مَا يَحْمِلُ عَلَيْهِ الْغَنَائِمَ أَوْدَعَهَا الْغَانِمِينَ لِيُخْرِجُوهَا إِلَى دَارِ الْإِسْلَامِ ثُمَّ يُقَسِّمُهَا) لِمَا مَرَّ أَنَّ الْقِسْمَةَ لَا تَجُوزُ فِي دَارِ الْحَرْبِ، وَلَا بُدَّ مِنَ الْحَمْلِ إِلَى دَارِ الْإِسْلَامِ، فَإِنْ كَانَ فِي الْغَنِيمَةِ حَمُولَةٌ حَمَلَ عَلَيْهَا، لِأَنَّ الْمَحْمُولَ وَالْحَمُولَةَ لَهُمْ؛
+p: وَكَذَا إِنْ كَانَ مَعَ الْإِمَامِ فَضْلُ حَمُولَةٍ فِي بَيْتِ الْمَالِ حَمَلَ عَلَيْهَا لِأَنَّهُ مَالُ الْمُسْلِمِينَ، وَإِنْ لَمْ يَكُنْ مَعَهُ فَمَنْ كَانَ مِنَ الْغَانِمِينَ مَعَهُ فَضْلُ حَمُولَةٍ يَحْمِلُ عَلَيْهَا بِالْأَجْرِ بِطِيبَةِ نَفْسِهِ، وَإِنْ لَمْ يَطِبْ لَا يَحْمِلْ لِأَنَّهُ لَا يَحِلُّ الِانْتِفَاعُ بِمَالِ الْمُسْلِمِ إِلَّا بِطِيبَةٍ مِنْ نَفْسِهِ، هَذِهِ رِوَايَةُ السَّيْرِ الصَّغِيرِ،
+p: وَذَكَرَ فِي السِّيَرِ الْكَبِيرِ أَنَّهُ يَحْمِلُ عَلَى كُرْهٍ مِنْهُ بِأَجْرِ الْمِثْلِ لِأَنَّهُ ضَرُورَةٌ وَحَالَةُ الضَّرُورَةِ مُسْتَثْنَاةٌ كَمَا إِذَا انْقَضَتْ مُدَّةُ الْإِجَارَةِ فِي الْمَفَازَةِ أَوْ فِي الْبَحْرِ أَوْ فِي الزَّرْعِ بَقْلٌ تَنْعَقِدُ مُدَّةٌ أُخْرَى بِأُجْرَةِ الْمِثْلِ فَكَذَا هَذَا، فَإِذَا لَمْ يَجِدْ حَمُولَةً أَصْلًا ذَبَحَ وَأَحْرَقَ وَقَتَلَ عَلَى مَا بَيَّنَّا.
+t: Müellif dedi ki: {Devlet başkanının ganîmetleri taşıyacak bir şeyi yoksa dârülislâma çıkarsınlar diye onları ganîmet sahiplerine emanet eder, sonra bölüştürür}; geçtiği üzere dârülharpte bölüştürmek câiz değildir, dârülislâma taşımak gerekir. Ganîmette yük hayvanı varsa ona yükler; yük de yük hayvanı da onlarındır.
+t: ¶Devlet başkanının yanında hazineden fazla yük hayvanı varsa da ona yükler; Müslümanların malıdır. Yanında yoksa ganîmet sahiplerinden fazla yük hayvanı olana, gönül hoşluğuyla ücret karşılığı yükletir. Gönlü olmazsa yükletmez; Müslümanın malından gönlü olmadan yararlanmak helâl değildir. Bu, es-Siyerü’s-sağîr rivayetidir.
+t: ¶es-Siyerü’l-kebîr’de, istemese de emsal ücretle yükletileceği zikredilmiştir; zarurettir, zaruret hâli ayrı tutulur. İcâre süresi çölde, denizde veya tarlada ekin henüz yeşilken bitince emsal ücretle ikinci bir süre kurulur; bu da böyledir. Hiç yük hayvanı bulamazsa açıkladığımız üzere keser, yakar ve öldürür.
+k: Zorla yükletmenin sebebi, genel zararı **bir kişinin zararıyla** savmaktır.[^1]
+kd: Fetva metni de emsal ücretle zorlamada **iki rivayet** olduğunu söyler; herkes kendi payını taşıyabiliyorsa bölüştürülür.[^2]
+tb: Ganîmette hak sahipleri
+| Kişi | Pay |
+| Savaşan | Var |
+| Arkada duran | Var |
+| Dârülharpte yetişen yardım | Var |
+| Savaşmayan esnaf | Yok |
+| Orada ölen | Yok |
+ky: هن 2/386 | zorlama
+ky: رد 4/141 | iki rivayet
+oz: Ganîmet dârülislâma getirilince hak pekişir, bölüştürülünce mülk olur.
+oz: Arkada duran ve yetişen yardım kuvveti de pay alır.
+oz: Dârülharpte ölenin payı yoktur, döndükten sonra öleninki mirasçısınındır.
+oz: Düşmandan hediye veya hırsızlıkla alınan mal ganîmet değildir.
+al: Asker payını almadan ülkemizde öldü. | Payı mirasçısınındır.
+al: Yardım kuvveti savaş bittikten sonra, dönmeden yetişti. | Ortak olur.
+al: Ordunun peşinde ekmek satıyordum. | Savaşmadıysan payın yoktur.
+al: Fethedilen şehre ertesi gün yardım geldi. | Ortak olmaz, orası dârülislâmdır.
+s: Ganîmetin mülkü neyle sabit olur? | Bölüştürmekle | Görmekle | Yakalamakla | Satmakla || Getirmekle yalnız hak pekişir.
+s: Dârülharpte niçin bölüştürülmez? | Yardım kuvveti gelmez olur | Ağırdır | Azdır | Uzundur || Saldırının dönmesi de korkulur.
+s: Bedir ganîmeti nerede bölüştürüldü? | Medine’de | Bedir’de | Mekke’de | Hayber’de || Müellifin delillerindendir.
+s: Devlet başkanı dârülharpte bölüştürürse? | Geçerlidir | Bâtıldır | Geri alınır | Ödenir || İctihada açık yerde hüküm vermiştir.
 
-# 4-061
-## شُرُوطُ قَطْعِ الطَّرِيقِ وَالتَّوْبَةُ | Yol kesmenin şartları ve tövbe
-g: Yol kesenlerden biri öldürürse öbürleri ne olur? Şehir içinde baskın yapan yol kesen midir? Yakalanmadan tövbe eden kurtulur mu?
-bs: Ortakların sorumluluğu
-p: قَالَ: (وَإِنْ بَاشَرَ الْقَتْلَ وَاحِدٌ مِنْهُمْ أُجْرِيَ الْحَدُّ عَلَى الْكُلِّ)؛ لِأَنَّ الْمُحَارِبَةَ تَتَحَقَّقُ بِالْكُلِّ، لِأَنَّهُمْ إِنَّمَا أَقْدَمُوا عَلَى ذَلِكَ اعْتِمَادًا عَلَيْهِمْ حَتَّى لَوْ غُلِبُوا أَوْ هُزِمُوا انْحَازُوا إِلَيْهِمْ فَكَانُوا عَوْنًا لَهُمْ، وَلِهَذَا الْمَعْنَى كَانَ الرِّدْءُ فِي الْغَنِيمَةِ كَالْمُقَاتِلِ، وَلِأَنَّ الرِّدْءَ سَاعٍ فِي الْأَرْضِ فَسَادًا، لِأَنَّهُ إِنَّمَا وَقَفَ لِيَقْتُلَ إِذَا قُتِلَ فَيُقْتَلُ كَأَهْلِ الْبَغْيِ.
-p: قَالَ: (وَإِنْ كَانَ فِيهِمْ صَبِيٌّ أَوْ مَجْنُونٌ أَوْ ذُو رَحِمٍ مُحَرَّمٍ مِنَ الْمَقْطُوعِ عَلَيْهِمْ صَارَ الْقَتْلُ لِلْأَوْلِيَاءِ) مَعْنَاهُ: أَنَّهُ سَقَطَ الْحَدُّ، فَلَوْ عَفَا الْوَلِيُّ أَوْ صَالَحَ سَقَطَ الْقِصَاصُ، وَهَذَا لِأَنَّ الْجِنَايَةَ وَاحِدَةٌ قَامَتْ بِالْكُلِّ، فَإِذَا لَمْ يَكُنْ فِعْلُ بَعْضِهِمْ مُوجِبًا صَارَ فِعْلُ الْبَاقِينَ بَعْضَ الْعِلَّةِ فَلَا يَتَرَتَّبُ عَلَيْهِ الْحُكْمُ. أَمَّا الصَّبِيُّ وَالْمَجْنُونُ فَلِمَا مَرَّ فِي السَّرِقَةِ.
-p: وَأَمَّا ذُو الرَّحِمِ الْمُحَرَّمِ فَلِأَنَّ الْقَافِلَةَ كَالْحِرْزِ، فَقَدْ حَصَلَ الْخَلَلُ فِي الْحِرْزِ فِي حَقِّهِمْ فَيَسْقُطُ الْحَدُّ فَيَصِيرُ الْقَتْلُ إِلَى الْأَوْلِيَاءِ، وَلِهَذَا لَوْ قَطَعَ بَعْضُ الْقَافِلَةِ عَلَى الْبَعْضِ لَا يَجِبُ الْحَدُّ لِأَنَّ الْحِرْزَ وَاحِدٌ فَصَارَتْ كَدَارٍ وَاحِدَةٍ، وَلَوْ كَانَ فِي الْمَقْطُوعِ عَلَيْهِمْ مُسْتَأْمَنٌ قُطِعُوا، لِأَنَّ الِامْتِنَاعَ فِي حَقِّهِ لَخَلَلٌ فِي الْعِصْمَةِ وَذَلِكَ يَخُصُّهُ، وَخَلَلُ الْحِرْزِ يَعُمُّ الْكُلَّ.
-t: Müellif dedi ki: {İçlerinden biri öldürmeyi yaparsa had hepsine uygulanır}; savaşma hepsiyle gerçekleşir. Ona ancak öbürlerine güvenerek girişmişlerdir; yenilseler veya bozulsalar onlara çekilirlerdi, yardımcıları olurlar. Bu anlam için ganîmette arkada duran, savaşan gibidir. Arkada duran da yeryüzünde bozgunculuk için koşar; öbürü öldürülürse öldürmek için durmuştur, bâğîler gibi öldürülür.
-t: ¶Müellif dedi ki: {İçlerinde çocuk, akıl hastası veya yolu kesilenlerin mahrem yakını varsa öldürme velilere kalır.} Anlamı: Had düşer; veli affetse veya sulh yapsa kısas düşer. Suç tektir, hepsiyle olmuştur; bir kısmının işi gerektirici olmayınca kalanların işi sebebin bir kısmı olur, ona hüküm bağlanmaz. Çocuk ve akıl hastası hırsızlıkta geçen sebepledir.
-t: ¶Mahrem yakın ise, kafilenin koruma gibi olmasındandır; onlar hakkında korumada bozukluk olmuştur, had düşer, öldürme velilere kalır. Bunun için kafilenin bir kısmı öbürünün yolunu kesse had vâcip olmaz; koruma birdir, tek ev gibi olur. Yolu kesilenler arasında müste’men olsa kesilirler; onda engel dokunulmazlıktaki bozukluktur, bu yalnız ona aittir, korumanın bozukluğu ise herkesi kapsar.
-k: Ebû Yûsuf’tan, işi **akıllılar** yapmışsa kalanlara had uygulanacağı nakledilir; işi yapan asıl, arkada duran ona bağlıdır.[^1]
-ky: هن 2/376 | Ebû Yûsuf
-bs: Yer ve güç şartı
-p: ثُمَّ شَرَائِطُ قَطْعِ الطَّرِيقَ فِي ظَاهِرِ الرِّوَايَةِ أَنْ يَكُونَ قَوْمٌ لَهُمْ مَنَعَةٌ عَلَى مَا تَقَدَّمَ يَنْقَطِعُ بِهِمُ الطَّرِيقُ، وَلَا يَكُونُ فِي مِصْرَ وَلَا بَيْنَ قَرْيَتَيْنِ وَلَا بَيْنَ مَدِينَتَيْنِ، وَيَكُونُ بَيْنَهُمْ وَبَيْنَ الْمِصْرِ مَسِيرَةُ السَّفَرِ، لِأَنَّ قَطْعَ الطَّرِيقِ بِانْقِطَاعِ الْمَارَّةِ وَالسَّابِلَةِ، وَلَا يَمْتَنِعُونَ عَنِ الْمَشْيِ فِي هَذِهِ الْمَوَاضِعِ فَيَلْحَقُهُمُ الْغَوْثُ سَاعَةً بَعْدَ سَاعَةٍ مِنَ الْمُسْلِمِينَ أَوْ مِنْ جِهَةِ الْإِمَامِ.
-p: وَرُوِيَ عَنْ أَبِي يُوسُفَ: لَوْ كَانَ فِي الْمِصْرِ لَيْلًا، أَوْ بَيْنَهُمْ وَبَيْنَ الْمِصْرِ أَقَلُّ مِنْ مَسِيرَةِ سَفَرٍ فَهُمْ قُطَّاعُ الطَّرِيقِ وَعَلَيْهِ الْفَتْوَى نَظَرًا لِمَصْلَحَةِ النَّاسِ بِدَفْعِ شَرِّ الْمُتَغَلِّبَةِ الْمُفْسِدِينَ، وَأَبُو حَنِيفَةَ أَجَابَ عَلَى مَا شَاهَدَ فِي زَمَانِهِ، فَإِنَّ أَهْلَ الْأَمْصَارِ كَانُوا يَحْمِلُونَ السِّلَاحَ فَلَا يَتَمَكَّنُ قَاطِعُ الطَّرِيقِ مِنْ مُغَالَبَتِهِمْ؛
-p: فَأَمَّا إِذَا تَرَكُوا هَذِهِ الْعَادَةَ وَأَمْكَنَ أَنْ يَتَغَلَّبَ عَلَيْهِمْ قُطَّاعُ الطَّرِيقِ أُجْرِيَ عَلَيْهِمُ الْحَدُّ، وَلِهَذَا قَالَ: لَا يَثْبُتُ قَطْعُ الطَّرِيقِ بَيْنَ الْحِيرَةِ وَالْكُوفَةِ، لِأَنَّ الْغَوْثَ فِي زَمَانِهِ كَانَ يَلْحَقُ ذَلِكَ الْمَوْضِعَ لِاتِّصَالِ الْمِصْرَيْنِ، أَمَّا الْآنَ فَهِيَ بَرِّيَّةٌ يَجْرِي فِيهَا قَطْعُ الطَّرِيقِ وَيَسْتَوِي فِيهِ الِامْتِنَاعُ بِالْخَشَبِ وَالسِّلَاحِ، لِأَنَّ الْمَعْنَى يُوجَدُ بِهِمَا.
-t: Sonra zâhirü’r-rivâyede yol kesmenin şartları şunlardır: Geçtiği gibi, yolun onlarla kesildiği, gücü olan bir topluluk olması; şehirde, iki köy arasında ve iki şehir arasında olmaması; onlarla şehir arasında yolculuk mesafesi bulunması. Yol kesme, gelip geçenin kesilmesiyledir; bu yerlerde yürümekten kalmazlar, onlara saat başı Müslümanlardan veya devlet başkanından yardım ulaşır.
-t: ¶Ebû Yûsuf’tan, gece şehirde veya şehirle aralarında yolculuk mesafesinden az varken de yol kesen oldukları nakledilir; fetva buna göredir. Bozguncu zorbaların şerrini savmakla insanların yararı gözetilir. Ebû Hanîfe zamanında gördüğüne göre cevap vermiştir; şehir halkı silah taşırdı, yol kesen onları yenemezdi.
-t: ¶Bu âdeti bırakıp yol kesenlerin onları yenmesi mümkün olunca had uygulanır. Bunun için, “Hîre ile Kûfe arasında yol kesme sabit olmaz” dedi; iki şehir bitişik olduğundan onun zamanında oraya yardım ulaşırdı. Şimdi ise ıssız yerdir, orada yol kesme olur. Güç sopayla da silahla da olsa birdir, anlam ikisiyle de bulunur.
-k: Had bulunmasa da böyle yapanlar malı geri verir, terbiye edilir ve **hapsedilir**; öldürdülerse iş velilere kalır.[^1]
-kd: Fetva metni de **şehirde gece** baskın yapanı yol kesen sayar.[^2]
-ky: هن 2/377 | had yoksa
-ky: رد 4/113 | şehirde gece
-bs: Dârülislâm şartı ve tövbe
-p: وَلَا بُدَّ أَنْ يَكُونَ فِي دَارِ الْإِسْلَامِ لِأَنَّ الْحَدَّ إِذَا وُجِدَ سَبُبُهُ فِي دَارِ الْحَرْبِ لَا يُسْتَوْفَى فِي دَارِ الْإِسْلَامِ لِمَا مَرَّ فِي الْحُدُودِ؛ وَإِذَا تَابَ قُطَّاعُ الطَّرِيقِ قَبْلَ أَنْ يُؤْخَذُوا سَقَطَ عَنْهُمُ الْحَدُّ وَبَقِيَ حَقُّ الْعِبَادِ فِي الْمَالِ وَالْقِصَاصِ، لِقَوْلِهِ تَعَالَى: ﴿إِلا الَّذِينَ تَابُوا مِنْ قَبْلِ أَنْ تَقْدِرُوا عَلَيْهِمْ﴾ فَيَقْتَضِي خُرُوجُهُ عَنِ الْجُمْلَةِ عَمَلًا بِالْاسْتِثْنَاءِ،
-p: وَفِي السَّرِقَةِ إِذَا تَابَ وَلَمْ يَرُدَّ الْمَالَ يُقْطَعُ لِأَنَّ قَوْله تَعَالَى: ﴿فَمَنْ تَابَ مِنْ بَعْدِ ظُلْمِهِ﴾ لَيْسَ اسْتِثْنَاءً، فَلَا يَقْتَضِي خُرُوجَ التَّائِبِ مِنَ الْجُمْلَةِ السَّابِقَةِ، وَهُوَ كَلَامٌ مُبْتَدَأٌ يَسْتَغْنِي عَنْ غَيْرِهِ فَيُحْمَلُ عَلَى الِابْتِدَاءِ لِأَنَّهُ أَوْلَى، أَمَّا الِاسْتِثْنَاءُ يَفْتَقِرُ فِي صِحَّتِهِ إِلَى مَا قَبْلَهُ فَافْتَرَقَا.
-t: Dârülislâmda olması gerekir; hadlerde geçtiği gibi, sebebi dârülharpte bulunan had dârülislâmda uygulanmaz. Yol kesenler yakalanmadan önce tövbe ederse onlardan had düşer, malda ve kısasta kul hakkı kalır. Allah Teâlâ, “Siz onları ele geçirmeden önce tövbe edenler başka” buyurur; istisnaya göre bunların bütünden çıkması gerekir.
-t: ¶Küçük hırsızlıkta tövbe eder ve malı geri vermezse kesilir. Allah Teâlâ’nın “Kim zulmünden sonra tövbe ederse” sözü istisna değildir, tövbe edenin önceki bütünden çıkmasını gerektirmez. Kendi başına yeni bir sözdür, başkasına ihtiyacı yoktur, başlangıç olmaya yorulur, daha uygundur. İstisna ise sahih olmak için öncesine muhtaçtır, ayrılırlar.
-k: Bu tövbe **malı geri vermeye** bağlıdır; had düşünce veli kısas ister veya affeder, yok olan mal ödenir.[^1]
-or: 5:34 | الا الذين تابوا من قبل ان تقدروا عليهم | Yakalanmadan önceki tövbenin haddi düşürdüğünü gösterir.
-or: 5:39 | فمن تاب من بعد ظلمه واصلح | Küçük hırsızlıkta tövbe âyetidir, istisna edatı yoktur.
-tb: Had düşer mi?
-| Hâl | Had | Kalan |
-| Yakalanmadan tövbe | Düşer | Kısas, mal |
-| Yakalandıktan sonra tövbe | Düşmez | |
-| Aralarında çocuk var | Düşer | Kısas, mal |
-| Veli affetti | Düşmez | |
-ky: هن 2/376 | malı geri verme
-oz: Birinin öldürmesiyle had bütün topluluğa uygulanır.
-oz: Birinin engeli haddi hepsinden düşürür, kul hakkı kalır.
-oz: Fetva, şehirde gece baskın yapanı da yol kesen sayar.
-oz: Yakalanmadan önceki tövbe haddi düşürür, kul hakkını düşürmez.
-al: Yol kesenlerin yalnız gözcüsüydüm. | Had sana da uygulanır.
-al: Yakalanmadan teslim olup malları geri verdiler. | Had düşer; öldürdükleri varsa velisi kısas ister.
-al: Gece şehirde silahla eve baskın yaptılar. | Fetvaya göre yol kesen sayılırlar.
-al: Kervandan biri aynı kervandakini soydu. | Yol kesme haddi yoktur; kısas ve malı ödeme vardır.
-s: Gözcü niçin öldürenle birdir? | Onun gücüyle yapılır | Yaşlıdır | Yakındır | Silahlıdır || Savaşma hepsiyle gerçekleşir.
-s: Aralarında çocuk olunca had niçin düşer? | Suç tektir | Çocuk affedilir | Azdır | Gizlidir || Bir kısmı gerektirmeyince sebep eksik kalır.
-s: Ebû Hanîfe şehri niçin ayırmıştır? | Yardım yetişirdi | Küçüktü | Uzaktı | Zengindi || Zamanında halk silah taşırdı.
-s: Yakalandıktan sonraki tövbe niçin yetmez? | Âyet önceyi ayırır | Sözdür | Geçtir | Gizlidir || İstisna yalnız öncesi içindir.
+# 4-069
+## الِانْتِفَاعُ بِالْغَنِيمَةِ | Ganîmetten yararlanma
+g: Asker, bölüştürülmemiş yiyecekten yiyebilir mi? Artanı ne yapar? Satarsa parası kimindir?
+bs: Düşman ülkesinde yararlanma
+p: قَالَ: (وَيَجُوزُ لِلْعَسْكَرِ أَنْ يَعْلِفُوا فِي دَارِ الْحَرْبِ، وَيَأْكُلُوا الطَّعَامَ، وَيَدَّهِنُوا بِالدُّهْنِ وَيُقَاتِلُوا بِالسِّلَاحِ، وَيَرْكَبُوا الدَّوَابَّ، وَيَلْبَسُوا الثِّيَابَ إِذَا احْتَاجُوا إِلَى ذَلِكَ) لِمَا «رَوَى ابْنُ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّ جَيْشًا غَنِمُوا فِي زَمَانِ رَسُولِ اللَّهِ ﷺ طَعَامًا وَعَسَلًا فَلَمْ يَأْخُذْ مِنْهُمُ الْخُمْسَ» وَعَنْ ابْنِ أَبِي أَوْفَى أَنَّ الطَّعَامَ يَوْمَ خَيْبَرَ لَمْ يُخَمَّسْ،
+p: وَكَانَ الرَّجُلُ إِذَا احْتَاجَ إِلَى شَيْءٍ ذَهَبَ فَأَخَذَهُ وَكَتَبَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ إِلَى أَمِيرِ الْجَيْشِ بِالشَّامِ: مُرِ الْعَسْكَرَ فَلْيَأْكُلُوا وَلِيَعْلِفُوا وَلَا يَبِيعُوا بِذَهَبٍ وَلَا فِضَّةٍ، فَمَنْ بَاعَ بِذَهَبٍ أَوْ فِضَّةٍ فَفِيهِ الْخُمْسُ وَلِأَنَّهُ يَتَعَذَّرُ عَلَيْهِمْ حَمْلُ الطَّعَامِ أَوِ الْعَلَفِ إِلَى دَارِ الْحَرْبِ وَالْمِيرَةُ مُنْقَطِعَةٌ عَنْهُمْ، فَإِنَّ أَهْلَ الْحَرْبِ لَا يَبِيعُونَهُمْ فَلَوْ لَمْ نُجِزْ لَهُمْ ذَلِكَ ضَاقَ عَلَيْهِمُ الْأَمْرُ،
+p: أَوْ نَقُولُ: الطَّعَامُ وَالْعَلَفُ لَا يُمْكِنُ حَمْلُهُ إِلَى دَارِ الْإِسْلَامِ غَالِبًا فَلَا تَجْرِي فِيهِ الْمُمَانَعَةُ فَلِذَلِكَ جَازَ. وَلَا يَجُوزُ أَنْ يَبِيعُوا شَيْئًا مِنْ ذَلِكَ بِذَهَبٍ وَلَا فِضَّةٍ وَلَا عُرُوضٍ، لِأَنَّهُ إِنَّمَا أُبِيحَ لَهُمْ ذَلِكَ لِلْحَاجَةِ فَلَا يَجُوزُ لَهُمُ الْبَيْعُ كَمَنْ أَبَاحَ طَعَامَهُ لِغَيْرِهِ وَيَرُدُّونَ الثَّمَنَ إِلَى الْغَنِيمَةِ لِأَنَّهُ صَارَ مَالًا يَجْرِي فِيهِ التَّمَانُعُ كَغَيْرِهِ مِنَ الْأَمْوَالِ.
+t: Müellif dedi ki: {Ordunun, ihtiyaç duydukları zaman dârülharpte hayvanlarına yem vermesi, yiyeceği yemesi, yağ sürünmesi, silahla savaşması, hayvanlara binmesi ve elbise giymesi câizdir}; İbn Ömer’in rivayetine göre bir ordu Allah’ın Resûlü zamanında yiyecek ve bal ganîmet almış, onlardan beşte bir alınmamıştır. İbn Ebî Evfâ’dan, Hayber günü yiyeceğin beşte birinin ayrılmadığı nakledilir;
+t: ¶bir kişi bir şeye ihtiyaç duyunca gidip alırdı. Ömer Şam’daki ordu komutanına şöyle yazdı: Orduya emret, yesinler ve hayvanlarına yedirsinler; altın ve gümüşle satmasınlar. Altın veya gümüşle satanda beşte bir vardır. Yiyeceği ve yemi dârülharbe taşımaları da güçtür, erzak yolları kesiktir; dârülharp halkı onlara satmaz. Buna cevaz vermesek iş onlara daralırdı.
+t: ¶Şöyle de deriz: Yiyecek ve yemi çoğunlukla dârülislâma taşımak mümkün değildir, onda birbirini engelleme olmaz, bu yüzden câizdir. Bundan bir şeyi altın, gümüş veya eşya karşılığında satmaları câiz değildir; onlara ihtiyaç için mubah kılınmıştır. Yemeğini başkasına mubah kılan gibidir, satışları câiz olmaz. Bedeli ganîmete geri verirler; öbür mallar gibi, içinde birbirini engellemenin olduğu bir mal olmuştur.
+k: Yiyecek ve yemde ihtiyaç şartı için **iki rivayet** vardır; şart koşmayana göre dârülharpte bulunmak ihtiyacın delilidir.[^1] Silahta gerçek ihtiyaç aranır.[^2]
+kd: Fetva metnine göre silahta ihtiyaç kaydı **doğru olandır**; komutan yemeyi yasaklarsa yiyecek de mubah olmaz.[^3]
+dk: Müellifin andığı İbn Ömer hadisinin İbn Ömer’de **durması**, Hz. Peygamber’e ulaştırılmasından üstün tutulmuştur.[^4]
+hd: bukhari | كُنَّا نُصِيبُ فِي مَغَازِينَا الْعَسَلَ وَالْعِنَبَ فَنَأْكُلُهُ وَلاَ نَرْفَعُهُ | Yiyeceğin bölüştürülmeden yenebileceğinin sahih rivayetidir.
+ky: هن 2/386 | iki rivayet
+ky: هن 2/387 | silah
+ky: رد 4/144 | yasaklama
+ky: عر 3/286 | İbn Ömer
+bs: Dönünce artan
+p: (فَإِذَا خَرَجُوا إِلَى دَارِ الْإِسْلَامِ لَمْ يَجُزْ لَهُمْ شَيْءٌ مِنْ ذَلِكَ) لِأَنَّ الْحَاجَةَ زَالَتْ، وَلِأَنَّهُ اسْتَقَرَّ حَقُّ الْغَانِمِينَ بِالْحِيَازَةِ فَلَا يَنْتَفِعُ بَعْضُهُمْ بِغَيْرِ إِذَنِ الْبَاقِينَ.
+p: قَالَ: (وَيَرُدُّونَ مَا فَضَلَ مَعَهُمْ قَبْلَ الْقِسْمَةِ وَيَتَصَدَّقُونَ بِهِ بَعْدَهَا) لِيُقْسَمَ عَلَى مُسْتَحِقِّيهِ، فَإِنْ وَقَعَتِ الْقِسْمَةُ يَتَصَدَّقُونَ بِهِ، يَعْنِي إِنْ كَانُوا أَغْنِيَاءَ، وَإِنْ كَانُوا مُحْتَاجِينَ انْتَفَعُوا بِهِ لِأَنَّهُ لَا يُمْكِنُ قِسْمَةُ ذَلِكَ بَيْنَ جَمَاعَةِ الْجَيْشِ فَصَارَ كَمَالٌ لَا يُمْكِنُ إِيصَالُهُ إِلَى مُسْتَحِقِّيهِ وَحُكْمُهُ مَا ذَكَرْنَا كَاللُّقَطَةِ،
+p: وَإِنِ انْتَفَعُوا بِهِ بَعْدَ خُرُوجِهِمْ إِلَى دَارِ الْإِسْلَامِ إِنْ كَانَ غَنِيًّا تَصَدَّقَ بِقِيمَتِهِ بَعْدَ الْقِسْمَةِ لِمَا بَيَّنَّا وَيَرُدُّهُ إِلَى الْغَنِيمَةِ قَبْلَ الْقِسْمَةِ إِيصَالًا لِلْحَقِّ إِلَى مُسْتَحِقِّهِ، وَإِنْ كَانَ فَقِيرًا رَدَّ قِيمَتَهُ قَبْلَ الْقِسْمَةِ وَلَا شَيْءَ عَلَيْهِ بَعْدَهَا عَلَى مَا بَيَّنَّا، فَإِذَا ذَبَحُوا الْبَقَرَ أَوِ الْغَنَمَ رَدُّوا الْجُلُودَ إِلَى الْغَنِيمَةِ إِذْ لَا حَاجَةَ لَهُمْ إِلَيْهَا،
+t: {Dârülislâma çıkınca bunlardan hiçbiri onlara câiz olmaz}; ihtiyaç bitmiştir. Ganîmet sahiplerinin hakkı da korumaya alınmakla yerleşmiştir; bir kısmı, kalanların izni olmadan yararlanamaz.
+t: ¶Müellif dedi ki: {Artanı bölüştürmeden önce geri verirler, sonra ise sadaka ederler}; hak sahiplerine bölüştürülsün diyedir. Bölüştürme olmuşsa sadaka ederler, yani zenginlerse. Muhtaçsalar yararlanırlar; onu ordu topluluğu arasında bölüştürmek mümkün değildir, hak sahibine ulaştırılamayan mal gibi olur, hükmü de lukatada olduğu gibi söylediğimizdir.
+t: ¶Dârülislâma çıktıktan sonra ondan yararlanmışlarsa: Zenginse bölüştürmeden sonra açıkladığımız sebeple değerini sadaka eder, önceyse hakkı sahibine ulaştırmak için ganîmete geri verir. Fakirse bölüştürmeden önce değerini geri verir, sonra açıkladığımız üzere bir şey gerekmez. Sığır veya koyun kesmişlerse derileri ganîmete geri verirler; onlara ihtiyaçları yoktur.
+k: **Şâfiî’nin** bir rivayetinde artan yiyecek geri verilmez; gizlice alan kimseye benzetir.[^1]
+ky: هن 2/388 | Şâfiî
+bs: Kimler yararlanır
+p: وَلَا يَنْتَفِعُ بِمَا ذَكَرْنَا مِنَ الْأَشْيَاءِ إِلَّا مَنْ لَهُ سَهْمٌ مِنَ الْغَنِيمَةِ أَوْ يَرْضَخُ لَهُ غَنِيًّا كَانَ أَوْ فَقِيرًا، وَيُطْعِمُ مَنْ مَعَهُ مِنَ النِّسَاءِ وَالْأَوْلَادِ وَالْمَمَالِيكِ وَلَا يُطْعِمُ الْأَجِيرَ، وَكَذَلِكَ الْمَدَدُ، وَلَوْ أَهْدَاهُ إِلَى تَاجِرٍ لَا يَنْبَغِي أَنْ يَأْكُلَ مِنْهُ إِلَّا أَنْ يَكُونَ خُبْزَ الْحِنْطَةِ أَوْ طَبِيخَ اللَّحْمِ فَلَا بَأْسَ بِالْأَكْلِ مِنْهُ لِأَنَّهُ مَلَكَهُ بِالِاسْتِهْلَاكِ.
+t: Söylediğimiz şeylerden, zengin veya fakir, yalnız ganîmette payı olan veya kendisine bahşiş verilen yararlanır. Yanındaki kadınlara, çocuklara ve kölelere yedirir, ücretliye yedirmez. Yardım kuvveti de böyledir. Onu bir tüccara hediye ederse ondan yemesi uygun olmaz; ancak buğday ekmeği veya pişmiş etse yemesinde sakınca yoktur, tüketmekle ona sahip olmuştur.
+k: Dârülharp halkının mülkü olmayan av ve bal da **ortaktır**; satışı komutanın onayına bağlıdır.[^1]
+ms: Bir asker düşman ülkesinde ele geçen undan ekmek pişirip yer, artanı arkadaşına satar. Yemesi câiz, satması câiz değildir; aldığı para ganîmete geri verilir.
+tb: Artan yiyecek
+| Zaman | Zengin | Fakir |
+| Bölüştürmeden önce | Geri verir | Geri verir |
+| Bölüştürmeden sonra | Sadaka eder | Yararlanır |
+ky: رد 4/144 | av ve bal
+oz: Düşman ülkesinde yiyecek ve yem bölüştürülmeden kullanılır.
+oz: Silah, hayvan ve elbise yalnız ihtiyaçta kullanılır.
+oz: Bunları satmak câiz değildir, bedeli ganîmete döner.
+oz: Dârülislâma dönünce yararlanma hakkı biter.
+al: Seferde ele geçen balı yedik. | Câizdir, beşte biri de ayrılmaz.
+al: Yiyeceği satıp parasını aldım. | Para ganîmete geri verilir.
+al: Döndüğümde çantamda un kaldı, ganîmet bölüştürülmemiş. | Geri verirsin.
+al: Kestiğimiz sığırın derisi bende. | Ganîmete aittir.
+s: Yiyecek niçin serbesttir? | Erzak yolları kesiktir | Ucuzdur | Çoktur | Bozulur || Yasak olsa iş onlara daralırdı.
+s: Satış niçin câiz değildir? | Yalnız ihtiyaç için mubahtır | Haramdır | Azdır | Kaçaktır || Mubah kılınan yemek satılmaz.
+s: Bölüştürmeden sonra fakir artanı ne yapar? | Yararlanır | Satar | Gömer | Geri verir || Lukata hükmündedir.
+s: Kim yararlanamaz? | Ücretli | Yardım kuvveti | Fakir asker | Zengin asker || Payı da bahşişi de yoktur.
 
-# 4-062
-## فَرْضِيَّةُ الْجِهَادِ | Cihadın farz oluşu
-g: Cihat kime farzdır, ne zaman herkese farz olur? Bu bahis, devletlerin savaş hukukunu müellifin çağındaki hâliyle anlatır; bütün yetkiler devlet başkanınındır.
-bs: Adı ve delili
-p: (كِتَابُ السِّيَرِ) وَهِيَ جَمْعُ سِيرَةٍ، وَهِيَ الطَّرِيقَةُ خَيْرًا كَانَتْ أَوْ شَرًّا، وَمِنْهُ سِيرَةُ الْعُمَرَيْنِ: أَيْ طَرِيقَتُهُمَا؛ وَيُقَالُ: فُلَانٌ مَحْمُودُ السِّيرَةِ، وَفُلَانٌ مَذْمُومُ السِّيرَةِ: يَعْنِي الطَّرِيقَةَ، وَسُمِّيَ هَذَا الْكِتَابُ بِذَلِكَ لِأَنَّهُ يَجْمَعُ سِيَرَ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ، وَطَرِيقَتَهُ فِي مَغَازِيهِ، وَسِيرَةَ أَصْحَابِهِ وَمَا نُقِلَ عَنْهُمْ فِي ذَلِكَ. وَالْجِهَادُ فَرِيضَةٌ مُحْكَمَةٌ يَكْفُرُ جَاحِدُهَا، ثَبَتَتْ فَرَضِيَّتُهُ بِالْكِتَابِ وَالسُّنَّةِ وَإِجْمَاعِ الْأُمَّةِ.
-p: أَمَّا الْكِتَابُ فَقَوْلُهُ تَعَالَى: ﴿قَاتِلُوا الَّذِينَ لا يُؤْمِنُونَ بِاللَّهِ وَلا بِالْيَوْمِ الآخِرِ﴾ إِلَى غَيْرِهَا مِنَ الْآيَاتِ فِي الْأَمْرِ بِقِتَالِ الْكُفَّارِ. وَالسُّنَّةُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا لَا إِلَهَ إِلَّا اللَّهُ»، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْجِهَادُ مَاضٍ - أَيْ فَرْضٌ - مُنْذُ بَعَثَنِي اللَّهُ تَعَالَى إِلَى يَوْمِ الْقِيَامَةَ، حَتَّى يُقَاتِلَ عِصَابَةٌ مِنْ أَمَّتِي الدَّجَّالَ» وَعَلَيْهِ إِجْمَاعُ الْأُمَّةِ.
-t: {Siyer kitabı.} “Siyer”, “sîret”in çoğuludur; o, iyi olsun kötü olsun yoldur. “İki Ömer’in sîreti”, yani yolları, bundandır. “Falanın sîreti övülür, falanınki yerilir” denir, yani yolu. Bu kitaba, Hz. Peygamber’in sîretini, savaşlarındaki yolunu, ashabının sîretini ve bunda onlardan nakledileni topladığı için bu ad verildi. Cihat, inkâr edeni kâfir olan kesin bir farzdır; farzlığı Kitap, sünnet ve ümmetin icmâı ile sabittir.
-t: ¶Kitap, Allah Teâlâ’nın “Allah’a ve âhiret gününe inanmayanlarla savaşın” sözü ve kâfirlerle savaşı emreden başka âyetlerdir. Sünnet, Hz. Peygamber’in “İnsanlarla, Allah’tan başka ilâh yoktur deyinceye kadar savaşmakla emrolundum” ve “Cihat, Allah Teâlâ’nın beni gönderdiği günden kıyamet gününe kadar geçerlidir”, yani farzdır, “ümmetimden bir topluluk Deccâl ile savaşıncaya kadar” sözleridir. Ümmetin icmâı da buna göredir.
-k: Savaş **kendisi için** farz kılınmamıştır, aslında bozmaktır; Allah’ın dinini yüceltmek ve kullardan kötülüğü savmak için farz kılınmıştır.[^1]
-dk: “Cihat … geçerlidir” hadisini Ebû Dâvûd, Enes’ten daha uzun bir metinle nakleder.[^2]
-or: 9:29 | قتلوا الذين لا يؤمنون بالله ولا باليوم الاخر | Farzlığın Kitap’tan delilidir; âyetin sonu cizyeyi kabul edenle savaşmayı durdurur.
-hd: bukhari | أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ | Müellifin lafzı da sahihtir.
-ky: هن 2/378 | sebebi
-ky: عر 3/260 | Enes rivayeti
-bs: Ordu komutanlarına vasiyet
-p: «وَكَانَ رَسُولُ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ إِذَا بَعَثَ جَيْشًا أَوْ سَرِيَّةً أَوْصَى صَاحِبَهُمْ -أَيْ أَمِيرَهُمْ- بِتَقْوَى اللَّهِ تَعَالَى، وَقَالَ: اغْزُوا بِاسْمِ اللَّهِ فِي سَبِيلِ اللَّهِ، قَاتِلُوا مَنْ كَفَرَ بِاللَّهِ، وَلَا تَغُلُّوا، وَلَا تَغْدِرُوا، وَلَا تُمَثِّلُوا، وَلَا تَقْتُلُوا وَلِيدًا،
-p: وَإِذَا لَقِيتُمْ عَدُوَّكُمْ مِنَ الْمُشْرِكِينَ فَادْعُوهُمْ إِلَى ثَلَاثِ خِصَالٍ إِلَى الْإِسْلَامِ، فَإِنْ أَسْلَمُوا فَاقْبَلُوا مِنْهُمْ وَكُفُّوا عَنْهُمْ، وَإِنْ أَبَوْا فَادْعُوهُمْ إِلَى إِعْطَاءِ الْجِزْيَةِ، فَإِنْ أَبَوْا فَانْبِذُوا إِلَيْهِمْ -أَيْ أَعْلِمُوهُمْ بِالْقِتَالِ-، وَإِذَا حَاصَرْتُمْ حِصْنًا أَوْ مَدِينَةً فَأَرَادُوكُمْ أَنْ تُنْزِلُوهُمْ عَلَى حُكْمِ اللَّهِ تَعَالَى فَلَا تُنْزِلُوهُمْ،
-p: فَإِنَّكُمْ لَا تَدْرُونَ مَا حُكْمُ اللَّهِ فِيهِمْ، وَلَكِنْ أَنْزِلُوهُمْ عَلَى حُكْمِكُمْ، ثُمَّ اقْضُوا فِيهِمْ مَا رَأَيْتُمْ، وَإِذَا أَرَادُوكُمْ أَنْ تُعْطُوهُمْ ذِمَّةَ اللَّهِ وَذِمَّةَ رَسُولِهِ فَلَا تُعْطُوهُمْ ذَلِكَ، وَلَكِنْ أَعْطُوهُمْ ذِمَّتَكُمْ وَذِمَّةَ آبَائِكُمْ، فَإِنَّكُمْ إِنْ تَخْفِرُوا ذِمَّتَكُمْ وَذَمَّةَ آبَائِكُمْ أَهْوَنُ مِنْ ذِمَّةِ اللَّهِ وَذِمَّةِ رَسُولِهِ»، وَإِخْفَارُ الذِّمَّةِ: نَقْضُهَا.
-t: “Allah’ın Resûlü bir ordu veya birlik gönderdiğinde sahibine, yani komutanına, Allah Teâlâ’dan sakınmayı vasiyet eder, şöyle buyururdu: Allah’ın adıyla, Allah yolunda savaşın; Allah’ı inkâr edenle savaşın. Ganîmetten çalmayın, sözünüzü bozmayın, uzuv kesmeyin, çocuk öldürmeyin.
-t: ¶Müşrik düşmanınızla karşılaşınca onları üç işe çağırın: İslâm’a; Müslüman olurlarsa kabul edin ve onlardan elinizi çekin. Kabul etmezlerse cizye vermeye çağırın. Onu da kabul etmezlerse onlara savaşı bildirin. Bir kaleyi veya şehri kuşattığınızda sizden, onları Allah Teâlâ’nın hükmü üzerine indirmenizi isterlerse indirmeyin;
-t: ¶Allah’ın onlar hakkındaki hükmünün ne olduğunu bilmezsiniz. Onları kendi hükmünüz üzerine indirin, sonra uygun gördüğünüzle hükmedin. Sizden Allah’ın ve Resûlü’nün güvencesini isterlerse vermeyin; kendi güvencenizi ve babalarınızın güvencesini verin. Kendi güvencenizi ve babalarınızınkini bozmanız, Allah’ın ve Resûlü’nün güvencesini bozmanızdan hafiftir.” “İhfâr” güvenceyi bozmaktır.
-k: Bu vasiyet bütün bahsin **kaynağıdır**; davet, cizye, sözü bozmama ve çocuğu öldürmeme hükümleri aşağıda buna dayanır.[^1]
-hd: muslim | اغْزُوا بِاسْمِ اللَّهِ فِي سَبِيلِ اللَّهِ قَاتِلُوا مَنْ كَفَرَ بِاللَّهِ | Büreyde’nin naklettiği vasiyet Müslim’dedir.
-ky: عر 3/261 | vasiyet
-bs: Farz-ı kifâye ve farz-ı ayn
-p: قَالَ: (الْجِهَادُ فَرْضُ عَيْنٍ عِنْدَ النَّفِيرِ الْعَامِّ وَكِفَايَةٌ عِنْدَ عَدَمِهِ)، أَمَّا الْأَوَّلُ فَلِقَوْلِهِ تَعَالَى: ﴿انْفِرُوا خِفَافًا وَثِقَالا﴾ الْآيَةَ؛ وَالنَّفِيرُ الْعَامُّ: أَنْ يُحْتَاجَ إِلَى جَمِيعِ الْمُسْلِمِينَ فَلَا يَحْصُلُ الْمَقْصُودُ وَهُوَ إِعْزَازُ الدِّينِ وَقَهْرُ الْمُشْرِكِينَ إِلَّا بِالْجَمِيعِ، فَيَصِيرُ عَلَيْهِمْ فَرْضُ عَيْنٍ كَالصَّلَاةِ.
-p: وَإِذَا لَمْ يَكُنْ كَذَلِكَ فَهُوَ فَرْضُ كِفَايَةٍ، إِذَا قَامَ بِهِ الْبَعْضُ سَقَطَ عَنِ الْبَاقِينَ كَرَدِّ السَّلَامِ وَنَحْوِهِ، لِأَنَّ الْمُرَادَ وَالْمَقْصُودَ مِنْهُ دَفْعُ شَرِّ الْكُفْرِ وَكَسْرِ شَوْكَتِهِمْ، وَإِطْفَاءُ ثَائِرَتِهِمْ، وَإِعْلَاءُ كَلِمَةِ الْإِسْلَامِ، فَإِذَا حَصَلَ الْمَقْصُودُ بِالْبَعْضِ فَلَا حَاجَةَ إِلَى غَيْرِهِمْ، وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ كَانَ يَخْرُجُ إِلَى الْجِهَادِ وَلَا يَخْرُجُ جَمِيعُ أَهْلِ الْمَدِينَةِ،
-p: وَلِأَنَّهُ أَمْرٌ بِالْمَعْرُوفِ وَنَهْيٌ عَنِ الْمُنْكَرِ فَيَكُونُ عَلَى الْكِفَايَةِ، وَلِأَنَّهُ لَوْ وَجَبَ عَلَى جَمِيعِ النَّاسِ تَعَطَّلَتْ مَصَالِحُ الْمُسْلِمِينَ مِنَ الزِّرَاعَاتِ وَالصَّنَائِعِ، وَانْقَطَعَتْ مَادَّةُ الْجِهَادِ مِنَ الْكُرَاعِ وَالسِّلَاحِ فَلَا يَقْدِرُ الْمُجَاهِدُونَ عَلَى الْإِقَامَةِ عَلَى الْجِهَادِ فَيُؤَدِّيَ إِلَى تَعْطِيلِهِ، فَإِنْ لَمْ يَقُمْ بِهِ أَحَدٌ أَثِمَ جَمِيعُ النَّاسِ بِتَرْكِهِ كَسَائِرِ فُرُوضِ الْكِفَايَةِ.
-t: Müellif dedi ki: {Cihat genel seferberlikte farz-ı ayn, o yokken farz-ı kifâyedir.} Birincisi, Allah Teâlâ’nın “Ağırlıklı ağırlıksız sefere çıkın” sözü sebebiyledir. Genel seferberlik, bütün Müslümanlara ihtiyaç duyulmasıdır; dini yüceltmek ve müşrikleri yenmek olan maksat ancak hepsiyle gerçekleşir. Üzerlerine namaz gibi farz-ı ayn olur.
-t: ¶Böyle değilse farz-ı kifâyedir; selâmı almak ve benzerleri gibi bir kısmı yapınca kalanlardan düşer. Ondan maksat inkârın kötülüğünü savmak, güçlerini kırmak, kışkırtmalarını söndürmek ve İslâm’ın sözünü yüceltmektir. Maksat bir kısımla gerçekleşince başkasına ihtiyaç yoktur. Hz. Peygamber cihada çıkar, bütün Medine halkını çıkarmazdı.
-t: ¶İyiliği emretmek ve kötülükten sakındırmaktır, kifâye üzere olur. Bütün insanlara vâcip olsa Müslümanların ziraat ve sanat yararları durur, at ve silah olan cihat kaynağı kesilirdi; savaşanlar cihadı sürdüremez, bu onu durdurmaya götürürdü. Kimse yapmazsa öbür kifâye farzları gibi bütün insanlar onu bırakmakla günaha girer.
-k: Uzaktakiler başkaları yapıyor diye sorumluluktan kurtulmaz; farzlık, yeterlilik oluncaya kadar düşmana **en yakından başlayarak** genişler.[^1]
-or: 9:41 | انفروا خفافا وثقالا | Genel seferberlikte herkesin çıkmasının delilidir.
-tb: Cihadın hükmü
-| Durum | Hüküm |
-| Olağan zaman | Farz-ı kifâye |
-| Genel seferberlik | Farz-ı ayn |
-| Kimse yapmazsa | Herkes günahkâr |
-ky: رد 4/124 | yakından uzağa
-oz: Cihat olağan zamanda farz-ı kifâyedir.
-oz: Düşman saldırınca herkese farz olur.
-oz: Savaştan önce İslâm’a, sonra cizyeye çağrılır.
-oz: Çocuk öldürmek, uzuv kesmek ve sözü bozmak yasaktır.
-al: Ordu görevini yapıyor, ben çiftçiyim. | Farz senden düşmüştür.
-al: Düşman şehrimize girdi. | Savunmak herkese farzdır.
-al: Komutan kuşattığı kaleyle anlaştı. | Verdiği söz bağlar, bozması haramdır.
-al: Kimse sınırı korumuyor. | Gücü yetenlerin hepsi sorumludur.
-s: Farz-ı kifâye ne demektir? | Bir kısmının yapması yeter | Herkes yapar | Sünnettir | İstenir || Selâmı almak gibidir.
-s: Niçin herkese farz değildir? | Ziraat ve sanat durur | Zordur | Pahalıdır | Uzaktır || Cihadın kendi kaynağı da kesilir.
-s: Kaleye niçin “Allah’ın hükmü” sözü verilmez? | O hüküm bilinmez | Uzundur | Yasaktır | Ağırdır || İçtihatla verilen hüküm yanılabilir.
-s: Savaştan önce ilk ne yapılır? | İslâm’a çağrılır | Kuşatılır | Vergi alınır | Hapsedilir || Vasiyetteki sıra böyledir.
+# 4-070
+## سَهْمُ الْفَارِسِ وَالرَّاجِلِ | Atlının ve yayanın payı
+g: Atlı kaç pay alır? Atı ölen veya sonradan at alan asker nasıl hesaplanır? Kadın, köle ve çocuk savaşa katılırsa ne alır?
+bs: Atlı olmanın ölçüsü
+p: فَصْلٌ (يَنْبَغِي لِلْإِمَامِ أَوْ نَائِبِهِ أَنْ يَعْرِضَ الْجَيْشَ عِنْدَ دُخُولِهِ دَارَ الْحَرْبِ لِيَعْلَمَ الْفَارِسَ مِنَ الرَّاجِلِ) لِيُقَسِّمَ بَيْنَهُمْ بِقَدْرِ اسْتِحْقَاقِهِمْ. (فَمَنْ) دَخَلَ فَارِسًا ثُمَّ (مَاتَ فَرَسُهُ بَعْدَ ذَلِكَ فَلَهُ سَهْمُ فَارِسٍ) وَكَذَا لَوْ أَخَذَهُ الْعَدُوُّ قَبْلَ حُصُولِ الْغَنِيمَةِ أَوْ بَعْدَهَا، لِأَنَّ الْفَارِسَ مَنْ أَوْجَفَ عَلَى بِلَادِ الْعَدُوِّ بِفَرَسٍ فَدَخَلَ فَارِسًا، لِأَنَّ الْمَقْصُودَ إِرْهَابُ الْعَدُوِّ دُونَ الْقِتَالِ عَلَيْهَا،
+p: حَتَّى إِنَّ مَنْ دَخَلَ فَارِسًا وَقَاتَلَ رَاجِلًا اسْتَحَقَّ سَهْمَ فَارِسٍ، وَإِرْهَابُ الْعَدُوِّ إِنَّمَا يَحْصُلُ بِالدُّخُولِ لِأَنَّ عِنْدَهُ يَنْتَشِرُ الْخَبَرُ وَيَصِلُ إِلَيْهِمْ أَنَّهُ دَخَلَ كَذَا كَذَا فَارِسًا، وَكَذَا كَذَا رَاجِلًا وَيَتَعَذَّرُ الْوُقُوفُ عَلَيْهِمْ عِنْدَ الْقِتَالِ لِأَنَّهُ وَقْتُ الْتِقَاءِ الصَّفَّيْنِ وَتَعْبِئَةِ الْجُيُوشِ وَتَرْتِيبِ الصُّفُوفِ، وَالْوَقْتُ حِينَئِذٍ يَضِيقُ عَنِ اعْتِبَارِ الْفَارِسِ مِنَ الرَّاجِلِ وَمَعْرِفَتِهِمْ وَكَتْبِهِمْ،
+p: وَقَدْ تَقَعُ الْحَاجَةُ إِلَى الْقِتَالِ رَاجِلًا فِي الْمَضَايِقِ وَأَبْوَابِ الْحُصُونِ وَبَيْنَ الشَّجَرِ وَنَحْوِ ذَلِكَ، فَوَجَبَ أَنْ يُعْتَبَرَ السَّبَبُ الظَّاهِرُ وَهُوَ الْمُجَاوَزَةُ لِحُصُولِ الْمَقْصُودِ بِهِ عَلَى مَا بَيَّنَّا، وَلِأَنَّ اللَّهَ تَعَالَى جَعَلَ الدُّخُولَ فِي أَرْضِ الْعَدُوِّ كَإِصَابَةِ الْعَدُوِّ بِقَوْلِهِ: ﴿وَلا يَطَئُونَ مَوْطِئًا يَغِيظُ الْكُفَّارَ وَلا يَنَالُونَ مِنْ عَدُوٍّ نَيْلا إِلا كُتِبَ لَهُمْ﴾.
+p: قَالَ: (وَإِنْ بَاعَهُ) أَيْ فَرَسَهُ (أَوْ وَهَبَهُ أَوْ رَهَنَهُ أَوْ كَانَ مُهْرًا أَوْ كَبِيرًا أَوْ مَرِيضًا لَا يَسْتَطِيعُ الْقِتَالَ عَلَيْهِ فَلَهُ سَهْمُ رَاجِلٍ)؛ لِأَنَّ إِقْدَامَهُ عَلَى هَذِهِ التَّصَرُّفَاتِ وَمُجَاوَزَتَهُ بِفَرَسٍ لَا يَقْدِرُ عَلَيْهِ الْقِتَالَ دَلِيلُ أَنَّهُ لَمْ يَكُنْ مِنْ قَصْدِهِ الْمُجَاوَزَةُ لِلْقِتَالِ فَارِسًا.
+p: وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ: لَهُ سَهْمُ فَارِسٍ اعْتِبَارًا لِلْمُجَاوَزَةِ وَصَارَ كَمَوْتِهِ، وَلَوْ بَاعَهُ بَعْدَ الْقِتَالِ فَلَهُ سَهْمُ فَارِسٍ لِحُصُولِ الْمَقْصُودِ. قَالَ: (وَمَنْ جَاوَزَ رَاجِلًا ثُمَّ اشْتَرَى فَرَسًا فَلَهُ سَهْمُ رَاجِلٍ) لِأَنَّ الْعِبْرَةَ لِلْمُجَاوَزَةِ لِمَا بَيَّنَّا.
+p: وَعَنِ الْحَسَنِ: إِذَا دَخَلَ وَهُوَ رَاجِلٌ فَاشْتَرَى فَرَسًا أَوْ وُهِبَ لَهُ أَوِ اسْتَأْجَرَهُ أَوِ اسْتَعَارَهُ وَقَاتَلَ عَلَيْهِ فَلَهُ سَهْمُ فَارِسٍ، فَصَارَ عَنْ أَبِي حَنِيفَةَ فِي شُهُودِ الْوَقْعَةِ رِوَايَتَانِ؛ وَجْهُ هَذِهِ الرِّوَايَةِ أَنَّ الِانْتِفَاعَ بِالْفَرَسِ حَالَةَ الْقِتَالِ أَكْثَرُ مِنْهَا حَالَةَ الْمُجَاوَزَةِ، فَإِذَا اسْتَحَقَّ سَهْمَ فَارِسٍ بِالدُّخُولِ، فَلِأَنْ يَسْتَحِقَّهُ بِالْقِتَالِ أَوْلَى.
+t: Fasıl. Müellif dedi ki: {Devlet başkanının veya vekilinin, atlıyı yayadan ayırmak için dârülharbe girerken orduyu denetlemesi uygundur}; aralarında haklarına göre bölüştürür. Atlı girip {sonra atı ölenin payı atlı payıdır.} Ganîmet elde edilmeden önce veya sonra düşman onu almışsa da böyledir. Atlı, düşman ülkesine at sürendir, atlı girmiştir; maksat üzerinde savaşmak değil düşmanı korkutmaktır.
+t: ¶Atlı girip yaya savaşan bile atlı payını hak eder. Düşmanın korkması ancak girmekle olur; haber o zaman yayılır, onlara şu kadar atlı, şu kadar yaya girdiği ulaşır. Savaşta bunu tespit etmek güçtür; iki safın karşılaştığı, orduların hazırlandığı ve safların düzenlendiği vakittir. O vakit atlıyı yayadan ayırmaya, onları tanımaya ve yazmaya yetmez.
+t: ¶Dar yerlerde, kale kapılarında, ağaçlar arasında ve benzerlerinde yaya savaşmaya da ihtiyaç olur. Açıkladığımız üzere, maksat onunla gerçekleştiği için görünen sebebe, sınırı geçmeye bakmak vâciptir. Allah Teâlâ, “Kâfirleri öfkelendiren bir yere ayak basmaları ve düşmana bir başarı kazanmaları, karşılığında onlara mutlaka yazılır” sözüyle düşman toprağına girmeyi düşmana isabet gibi saymıştır.
+t: ¶Müellif dedi ki: {Onu} yani atını {satar, bağışlar, rehin verir veya at tay, yaşlı ya da üzerinde savaşılamayacak kadar hasta olursa yaya payı alır}; bu tasarruflara girişmesi ve üzerinde savaşılamayan bir atla geçmesi, sınırı atlı savaşmak için geçmediğinin delilidir.
+t: ¶Hasan’ın Ebû Hanîfe’den rivayetine göre, geçişe bakılarak atlı payı alır; atın ölmesi gibi olur. Savaştan sonra satarsa maksat gerçekleştiği için atlı payı alır. Müellif dedi ki: {Yaya geçip sonra at satın alanın payı yaya payıdır}; açıkladığımız sebeple ölçü geçiştir.
+t: ¶Hasan’dan: Yaya girip at satın alır, kendisine bağışlanır, kiralar veya âriyet alır ve üzerinde savaşırsa atlı payı alır. Savaşta hazır bulunma hakkında Ebû Hanîfe’den iki rivayet olmuş olur. Bu rivayetin sebebi şudur: Attan savaşta yararlanmak geçişte yararlanmaktan çoktur; atlı payını girmekle hak edince savaşmakla hak etmesi önceliklidir.
+k: **Şâfiî** ölçüyü savaşın bitişindeki hâle bağlar; atı ölen yaya payı, sonradan at alan atlı payı alır.[^1]
+kd: At satıldığında hüküm **tartışmalıdır**: Fetva metni, savaş bittikten sonra bile payın düşmesini “daha doğru” bulur, sonra ittifakla düşmediği naklini de anar.[^2]
+or: 9:120 | ولا ينالون من عدو نيلا الا كتب لهم | Düşman toprağına girmenin düşmana isabet gibi sayıldığının delilidir.
+ky: هن 2/389 | Şâfiî
+ky: رد 4/147 | atın satılması
+bs: Deniz seferi ve payların sayısı
+p: وَإِذَا غَزَا الْمُسْلِمُونَ فِي السُّفُنِ فَأَصَابُوا غَنَائِمَ فَهُمْ وَمَنْ فِي الْبَرِّ سَوَاءٌ، وَيُعْتَبَرُ فِيهِمْ حَالَةُ الْمُجَاوَزَةِ لِلْفَارِسِ وَالرَّاجِلِ؛ وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَسْهَمَ لِلْخَيْلِ بِخَيْبَرَ وَكَانَتْ حُصُونًا، لَمْ يُقَاتِلُوا عَلَى الْخَيْلِ وَإِنَّمَا قَاتَلُوا رَجَّالَةً، وَلِأَنَّ مَنْ فِي السُّفُنِ يَحْتَاجُ إِلَى الْخَيْلِ إِذَا وَصَلُوا جَزِيرَةً أَوْ سَاحِلًا فَصَارَ كَمَا فِي الْبَرِّ. قَالَ: (وَتُقَسَّمُ الْغَنِيمَةُ أَخْمَاسًا: أَرْبَعَةٌ مِنْهَا لِلْغَانِمِينَ، لِلْفَارِسِ سَهْمَانِ ‹سم›،
+p: وَلِلرَّاجِلِ سَهْمٌ)، وَالْأَصْلُ فِيهِ قَوْله تَعَالَى: ﴿وَاعْلَمُوا أَنَّمَا غَنِمْتُمْ مِنْ شَيْءٍ فَأَنَّ لِلَّهِ خُمُسَهُ﴾ الْآيَةَ، ذَكَرَ الْخُمْسَ لِهَؤُلَاءِ، بَقِيَتِ الْأَرْبَعَةُ الْأَخْمَاسِ لِلْغَانِمِينَ بِدَلَالَةِ قَوْلِهِ: غَنِمْتُمْ، فَإِنَّهُ يُشْعِرُ بِاسْتِحْقَاقِهِمْ لَهَا بِالِاسْتِيلَاءِ، وَقَالَا: لِلْفَارِسِ ثَلَاثَةُ أَسْهُمٍ لِمَا رَوَى ابْنُ عُمَرَ رَضِيَ اللَّهُ عَنْهُ: «أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَسْهَمَ لِلْفَارِسِ ثَلَاثَةَ أَسْهُمٍ وَلِلرَّاجِلِ سَهْمًا»؛ وَلِأَنَّ الْفَرَسَ يَحْتَاجُ إِلَى مَنْ يَخْدِمُهُ فَصَارُوا ثَلَاثَةً.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ الْقِيَاسَ يَأْبَى اسْتِحْقَاقَ الْفَرَسِ لِأَنَّهُ آلَةٌ كَالسِّلَاحِ تَرَكْنَاهُ بِالنَّصِّ وَالنُّصُوصُ مُخْتَلِفَةٌ، فَرَوِيَ أَنَّهُ أَعْطَى لِلْفَارِسِ ثَلَاثَةً وَرُوِيَ سَهْمَيْنِ، وَهُوَ مَا رُوِيَ عَنِ الْمِقْدَادِ: «أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَسْهَمَ لَهُ سَهْمًا وَلِفَرَسِهِ سَهْمًا»؛ وَرَوَى مُحَمَّدُ بْنُ يَعْقُوبَ بْنِ مَجْمَعٍ عَنْ أَبِيهِ عَنْ جَدِّهِ قَالَ: «شَهِدْتُ خَيْبَرَ مَعَ رَسُولِ اللَّهِ ﷺ وَكَانَتْ غَنِيمَةُ خَيْبَرَ عَلَى ثَمَانِيَةَ عَشَرَ سَهْمًا،
+p: كَانَتِ الْخَيْلُ ثَلَاثَمِائَةِ فَرَسٍ وَالرَّجَّالَةُ أَلْفًا وَمِائَتَيْنِ، فَأَعْطَى النَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِلرَّاجِلِ سَهْمًا وَلِفَرَسِهِ سَهْمًا»، فَلَمَّا اخْتَلَفَتِ النُّصُوصُ، فَأَبُو حَنِيفَةَ أَثْبَتَ الْمُتَّفَقَ عَلَيْهِ وَحَمَلَ الْبَاقِي عَلَى الْأَصْلِ، وَلِأَنَّ الِانْتِفَاعَ بِالْفَارِسِ أَعْظَمُ مِنَ الْفَرَسِ أَلَا يَرَى أَنَّ الْفَارِسَ يُقَاتِلُ بِانْفِرَادِهِ وَلَا تَأْثِيرَ لِلْفَرَسِ بِانْفِرَادِهِ؛ فَلَا يَجُوزُ أَنْ يَسْتَحِقَّ الْفَرَسُ أَكْثَرَ مِنْ صَاحِبِهِ، وَلِأَنَّهُ لَا يَجُوزُ تَفْضِيلُ الْبَهِيمَةِ عَلَى الْآدَمِيِّ.
+p: وَقَدْ رَوَى نَافِعٌ عَنِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُ عَنِ النَّبِيِّ ﷺ مِثْلَ مَذْهَبِ أَبِي حَنِيفَةَ فْتَعَارَضَتِ رِوَايَتَاهُ فَكَانَ مَا وَافَقَ غَيْرَهُ أَوْلَى. قَالَ: (وَلَا يُسْهِمُ لِبَغْلٍ وَلَا رَاحِلَةٍ) لِأَنَّهُ لَا يَصْلُحُ لِلْكَرِّ وَالْفَرِّ فَصَارَ كَالرَّاجِلِ.
+t: Müslümanlar gemilerle savaşıp ganîmet elde ederse onlar da karadakilerle eşittir; atlı ve yaya için onlarda geçiş hâline bakılır. Hz. Peygamber Hayber’de atlara pay vermiştir; orası kalelerdi, at üzerinde değil yaya savaştılar. Gemidekiler bir adaya veya kıyıya varınca ata muhtaç olur, karadaki gibi olurlar. Müellif dedi ki: {Ganîmet beşe bölünür: Dördü ganîmet sahiplerinindir, atlıya iki pay ‹سم›,}
+t: ¶{yayaya bir pay verilir.} Bunda asıl, Allah Teâlâ’nın “Bilin ki ganîmet aldığınız şeyin beşte biri Allah’ındır” âyetidir. Beşte biri bunlar için anmış, beşte dört ganîmet sahiplerine kalmıştır; “aldığınız” sözü, ele geçirmekle onu hak ettiklerini bildirir. İkisi der ki: Atlıya üç pay vardır; İbn Ömer, Hz. Peygamber’in atlıya üç, yayaya bir pay verdiğini rivayet etmiştir. At hizmet edene de muhtaçtır, üç olurlar.
+t: ¶Ebû Hanîfe’nin delili şudur: Kıyas atın hak etmesini reddeder, silah gibi alettir. Onu nass ile bıraktık, nasslar ise farklıdır: Atlıya üç verdiği de, iki pay verdiği de rivayet edilmiştir. İkincisi, Mikdâd’dan, Hz. Peygamber’in ona bir, atına bir pay verdiği rivayetidir. Muhammed b. Ya‘kūb b. Mücemmi‘ babasından, o dedesinden rivayet eder: “Allah’ın Resûlü ile Hayber’de bulundum; Hayber ganîmeti on sekiz paydı,
+t: ¶atlar üç yüz, yayalar bin iki yüzdü. Hz. Peygamber yayaya bir pay, atına da bir pay verdi.” Nasslar farklı olunca Ebû Hanîfe üzerinde birleşileni kabul etti, kalanı asla bıraktı. Atlıdan yararlanmak attan yararlanmaktan büyüktür; atlı tek başına savaşır, atın tek başına etkisi yoktur. Atın sahibinden çok hak etmesi câiz olmaz; hayvanı insandan üstün tutmak câiz değildir.
+t: ¶Nâfi‘, İbn Ömer’den, o da Hz. Peygamber’den Ebû Hanîfe’nin mezhebi gibi de rivayet etmiştir. Onun iki rivayeti çatışmış, başkasına uyan öncelikli olmuştur. Müellif dedi ki: {Katıra ve yük devesine pay verilmez}; saldırıp çekilmeye elverişli değildir, sahibi yaya gibidir.
+k: **Harfler.** ‹سم› atlıya biri kendisinin, ikisi atının olmak üzere üç pay vermeleri: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Şâfiî de **üç pay** der. Fiiller çatışınca el-Hidâye sözlü hadise başvurur.[^1][^2]
+dk: Mikdâd’ın rivayetinde senet **eleştirilmiştir**.[^3] Mücemmi‘ rivayetindeki “üç yüz atlı” sayısına Ebû Dâvûd **yanılma** der; atlı iki yüzdü.[^4] İbn Ömer’den gelen iki paylı rivayet de yanılma sayılmış, müellifin öğrencisi ise onu destekleyen yollar getirmiştir.[^5]
+dk: O sözlü hadis, “Atlıya iki, yayaya bir pay”, **bulunamamıştır**.[^6]
+or: 8:41 | واعلموا انما غنمتم من شىء فان لله خمسه | Ganîmetin beşe bölünmesinin delilidir.
+hd: bukhari | جَعَلَ لِلْفَرَسِ سَهْمَيْنِ وَلِصَاحِبِهِ سَهْمًا | İki imamın delilidir.
+hd: abudawud | فَأَعْطَى الْفَارِسَ سَهْمَيْنِ وَأَعْطَى الرَّاجِلَ سَهْمًا | Ebû Hanîfe’nin delilidir; Ebû Dâvûd öbür rivayeti daha sahih bulur.
+ky: هن 2/388 | Şâfiî
+ky: هن 2/389 | sözlü hadis
+ky: عر 3/290 | Mikdâd
+ky: عر 3/292 | atlı sayısı
+ky: عر 3/293 | İbn Ömer
+ky: عر 3/295 | sözlü hadis
+bs: İkinci at ve atın cinsi
+p: (وَلَا يُسْهِمُ إِلَّا لِفَرَسٍ وَاحِدٍ ‹س›)، وَقَالَ أَبُو يُوسُفَ: يُسْهِمُ لِفَرَسَيْنِ لِمَا رُوِيَ: «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَسْهَمَ لِفَرَسَيْنِ» وَلِأَنَّ الْوَاحِدَ قَدْ يَعِيَا فَيَحْتَاجُ إِلَى الْآخَرِ، وَلَهُمَا مَا رُوِيَ: «أَنَّ الزُّبَيْرَ بْنَ الْعَوَّامِ حَضَرَ خَيْبَرَ بِأَفْرَاسٍ فَلَمْ يُسْهِمُ النَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ إِلَّا لِفَرَسٍ وَاحِدٍ» وَلِأَنَّ الْقِتَالَ عَلَى فَرَسَيْنِ غَيْرُ مُمْكِنٍ، وَالْحَاجَةُ تَنْدَفِعُ بِالْوَاحِدِ فَصَارَ الثَّانِي كَالثَّالِثِ.
+p: وَجَوَابُهُ أَنَّ الْقِيَاسَ يَمْنَعُ الْإِسْهَامَ لِلْخَيْلِ إِلَى آخِرِ مَا ذَكَرْنَا، وَالْعَتِيقُ مِنَ الْخَيْلِ وَالْمُقْرَفُ وَالْهَجِينُ وَالْبِرْذَوْنُ سَوَاءٌ، لِأَنَّ اسْمَ الْخَيْلِ يَنْطَلِقُ عَلَى الْكُلِّ، وَلِأَنَّ الْعَتِيقَ إِنِ اخْتُصَّ بِزِيَادَةِ الْقُوَّةِ فِي الطَّلَبِ وَالْهَرَبِ، فَالْبِرْذَوْنِ اخْتَصَّ بِزِيَادَةِ الثَّبَاتِ عَلَى حَمْلِ السِّلَاحِ وَكَثْرَةِ الِانْعِطَافِ فَتَسَاوَيَا فِي الْمَنْفَعَةِ فَيَسْتَوِيَانِ فِي سَبَبِ الِاسْتِحْقَاقِ.
+t: {Yalnız bir ata pay verilir ‹س›.} Ebû Yûsuf der ki: Hz. Peygamber’in iki ata pay verdiği rivayet edildiği için iki ata pay verilir; biri yorulabilir, öbürüne ihtiyaç olur. İkisinin delili Zübeyr b. Avvâm’ın Hayber’de atlarla bulunduğu, Hz. Peygamber’in yalnız bir ata pay verdiği rivayetidir. İki at üzerinde savaşmak da mümkün değildir; ihtiyaç bir atla giderilir, ikincisi üçüncüsü gibi olur.
+t: ¶Cevabı, kıyasın ata pay vermeyi engellediği ve söylediğimizin sonuna kadarıdır. Safkan, melez, babası Arap olan melez ve yabancı at eşittir; at adı hepsini kapsar. Safkan kovalama ve kaçmada kuvvet fazlasıyla ayrılırsa, yabancı at da silah taşımada dayanıklılık ve kolay dönme fazlasıyla ayrılır. Yararda eşittirler, hak etme sebebinde de eşit olurlar.
+k: **Harfler.** ‹س› iki ata pay vermesi: **Ebû Yûsuf** ayrılır.
+k: Ebû Yûsuf’un hadisi, devlet başkanının verdiği **teşvik payı** diye yorumlanır; Seleme b. Ekva‘ yayayken iki pay almıştı.[^1]
+dk: Zübeyr’in atlarına tek pay verildiği rivayeti **kopuktur**; ona iki at için beş pay verildiği de nakledilir.[^2][^3]
+ky: هن 2/389 | teşvik
+ky: عر 3/297 | Zübeyr
+ky: عر 3/296 | beş pay
+bs: Payı olmayana verilen bahşiş
+p: قَالَ: (وَالْمَمْلُوكُ وَالصَّبِيُّ وَالْمُكَاتَبُ يُرْضَخُ لَهُمْ دُونَ سَهْمٍ إِذَا قَاتَلُوا، وَلِلْمَرْأَةِ إِنْ دَاوَتِ الْجَرْحَى، وَلِلذِّمِّيِّ إِنْ أَعَانَ الْمُسْلِمِينَ أَوْ دَلَّهُمْ عَلَى عَوْرَاتِ الْكُفَّارِ وَالطَّرِيقِ)؛
+p: وَالْأَصْلُ أَنَّ كُلَّ مَنْ لَا يَلْزَمُهُ الْقِتَالُ فِي غَيْرِ حَالَةِ الضَّرُورَةِ لَا يُسْهَمُ لَهُ لِأَنَّهُ لَيْسَ مِنْ أَهْلِهِ، وَمَنْ يَلْزَمُهُ الْقِتَالُ يُسْهَمُ لَهُ لِأَنَّهُ مِنْ أَهْلِهِ، لِأَنَّا لَوْ أَسْهَمْنَا لِلْكُلِّ لَسَوَّيْنَا بَيْنَهُمْ وَلَا يَجُوزُ، وَالدَّلِيلُ عَلَيْهِ مَا رَوَى أَبُو هُرَيْرَةَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ كَانَ لَا يُسْهِمُ لِلْعَبِيدِ وَالنِّسَاءِ وَالصِّبْيَانِ». وَعَنِ ابْنِ عَبَّاسٍ أَنَّهُ يُرْضَخُ لَهُمْ.
+p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا تَجْعَلُوهُمْ كَأَهْلِ الْجِهَادِ»؛ «وَاسْتَعَانَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ بِالْيَهُودِ عَلَى الْيَهُودِ فَلَمْ يُسْهِمْ لَهُمْ». وَالْمَرْأَةُ عَاجِزَةٌ عَنِ الْقِتَالِ طَبْعًا فَتَقُومُ مُدَاوَاةُ الْجَرْحَى مِنْهَا مَقَامَ الْقِتَالِ لِمَا فِيهِ مِنْ مَنْفَعَةِ الْمُسْلِمِينَ. وَالْأَجِيرُ إِذَا قَاتَلَ. قَالَ مُحَمَّدٌ: إِنْ تَرَكَ خِدْمَةَ صَاحِبِهِ وَقَاتَلَ اسْتَحَقَّ السَّهْمَ وَإِلَّا لَا شَيْءَ لَهُ، وَلَا يَجْتَمِعُ لَهُ أَجْرٌ وَنَصِيبٌ فِي الْغَنِيمَةِ.
+p: وَجُمْلَتُهُ أَنَّ مَنْ دَخَلَ لِلْقِتَالِ اسْتَحَقَّ السَّهْمَ قَاتَلَ أَوْ لَمْ يُقَاتِلْ، وَمَنْ دَخَلَ لِغَيْرِ الْقِتَالِ لَا يَسْتَحِقُّهُ إِلَّا أَنْ يُقَاتِلَ إِذَا كَانَ مِنْ أَهْلِ الْقِتَالِ، فَالسُّوقِيُّ وَالتَّاجِرُ دَخَلَا لِلْمَعَاشِ وَالتِّجَارَةِ وَلَمْ يَدْخُلَا لِلْقِتَالِ، فَإِنْ قَاتَلَا صَارَا بِالْفِعْلِ كَمَنْ دَخَلَ لِلْقِتَالِ، وَالْأَجِيرُ إِنَّمَا دَخَلَ لِخِدْمَةِ الْمُسْتَأْجِرِ لَا لِلْقِتَالِ، فَإِذَا تَرَكَ الْخِدْمَةَ وَقَاتَلَ صَارَ كَأَهْلِ الْعَسْكَرِ.
+t: Müellif dedi ki: {Köleye, çocuğa ve mükâtebe savaşırlarsa bir paydan az bahşiş verilir. Yaralıları tedavi ederse kadına, Müslümanlara yardım eder veya onlara kâfirlerin zayıf yerlerini ve yolu gösterirse zimmîye de verilir.}
+t: ¶Asıl şudur: Zaruret dışında savaşmakla yükümlü olmayana pay verilmez, onun ehli değildir; yükümlü olana verilir, ehlidir. Hepsine pay versek onları eşit tutardık, bu câiz değildir. Delili Ebû Hüreyre’nin, Hz. Peygamber’in kölelere, kadınlara ve çocuklara pay vermediği rivayetidir. İbn Abbas’tan, onlara bahşiş verildiği nakledilir.
+t: ¶Hz. Peygamber, “Onları cihat ehli gibi yapmayın” buyurmuştur. Yahudilere karşı Yahudilerden yardım almış, onlara pay vermemiştir. Kadın yaratılışça savaşmaktan âcizdir; Müslümanların yararı olduğundan yaralıları tedavisi savaşmanın yerini tutar. Ücretli savaşırsa: Muhammed der ki, sahibinin hizmetini bırakıp savaşırsa payı hak eder, yoksa ona bir şey yoktur; ücret ile ganîmet payı onda birleşmez.
+t: ¶Özeti şudur: Savaşmak için giren, savaşsa da savaşmasa da payı hak eder. Başka şey için giren, savaşabilecek olup savaşmadıkça hak etmez. Çarşı esnafı ve tüccar geçim ve ticaret için girmiştir, savaş için değil; savaşırlarsa fiilen savaş için giren gibi olurlar. Ücretli de savaşmaya değil kiralayana hizmete girmiştir; hizmeti bırakıp savaşırsa asker gibi olur.
+k: Yol gösteren zimmînin bahşişi, yararı büyükse **bir payı geçebilir**; ücret gibidir.[^1]
+dk: Yahudilere **pay verildiği** de nakledilir.[^2]
+hd: abudawud | فَأَمَّا أَنْ يُضْرَبَ لَهُنَّ بِسَهْمٍ فَلاَ وَقَدْ كَانَ يُرْضَخُ لَهُنَّ | İbn Abbas’ın kadınlar hakkındaki cevabıdır.
+tb: Pay sayısı
+| Kişi | Ebû Hanîfe | İki imam |
+| Atlı | 2 | 3 |
+| Yaya | 1 | 1 |
+| İki atlı | 2 | Ebû Yûsuf 5, Muhammed 3 |
+| Kadın, köle, çocuk | Bahşiş | Bahşiş |
+ky: رد 4/148 | zimmî
+ky: عر 3/302 | karşı rivayet
+oz: Ganîmetin beşte dördü askerlerindir.
+oz: Atlı veya yaya sayılmada sınırı geçerkenki hâle bakılır.
+oz: Ebû Hanîfe atlıya iki, iki imam üç pay verir.
+oz: Kadın, köle, çocuk ve zimmîye paydan az bahşiş verilir.
+al: Sınırı atlı geçtim, atım savaşmadan öldü. | Atlı payı alırsın.
+al: Yaya girdim, savaşta at aldım. | Yaya payı alırsın.
+al: Yaralıları tedavi eden kadın. | Bahşiş alır.
+al: Asker hayvanlarına bakan ücretli çalıştı, savaşmadı. | Yalnız ücretini alır.
+s: Atlılık ne zamana göre belirlenir? | Sınırı geçişe | Savaş sonuna | Bölüştürmeye | Eve dönüşe || Şâfiî savaşın bitişine bakar.
+s: Ebû Hanîfe niçin ata bir pay verir? | Hayvan insandan üstün tutulmaz | At azdır | Pahalıdır | Yaşlıdır || Nasslardan birleşileni alır.
+s: Katıra niçin pay yoktur? | Saldırıp çekilmeye elverişli değildir | Yavaştır | Ucuzdur | Yasaktır || Sahibi yaya sayılır.
+s: İki ata kim pay verir? | Ebû Yûsuf | Muhammed | Ebû Hanîfe | Züfer || Biri yorulunca öbürüne ihtiyaç olur.
 
-# 4-063
-## عَلَى مَنْ يَجِبُ وَالدَّعْوَةُ | Kime farzdır ve önce davet
-g: Kadın, köle ve hasta savaşa çıkar mı? Savaş için halktan para toplanır mı? Davetsiz savaş başlatılır mı?
-bs: Yükümlü olanlar
-p: قَالَ: (وَقِتَالُ الْكُفَّارِ وَاجِبٌ عَلَى كُلِّ رَجُلٍ عَاقِلٍ صَحِيحٍ حُرٍّ قَادِرٍ) لِأَنَّ الْمَرْأَةَ وَالْعَبْدَ مَشْغُولَانِ بِخِدْمَةِ السَّيِّدِ وَالزَّوْجِ، وَحَقُّ الْعَبْدِ مُقَدَّمٌ، وَالصَّبِيُّ وَالْمَجْنُونُ غَيْرُ دَاخِلَيْنِ فِي الْخِطَابِ، وَأَمَّا غَيْرُ الْقَادِرِ فَلِأَنَّ تَكْلِيفَ الْعَاجِزِ قَبِيحٌ كَالْمَرِيضِ وَالْأَعْمَى وَالْمُقْعَدِ وَنَحْوِهِمْ، وَفِيهِ نَزَلَ قَوْله تَعَالَى: ﴿لَيْسَ عَلَى الأَعْمَى حَرَجٌ﴾ الْآيَةَ الَّتِي فِي سُورَةِ الْفَتْحِ.
-p: قَالَ: (وَإِذَا هَجَمَ الْعَدُوُّ وَجَبَ عَلَى جَمِيعِ النَّاسِ الدَّفْعُ، تَخْرُجُ الْمَرْأَةُ وَالْعَبْدُ بِغَيْرِ إِذْنِ الزَّوْجِ وَالسَّيِّدِ) لِأَنَّهُ يَصِيرُ فَرْضَ عَيْنٍ، وَحَقُّ الزَّوْجِ وَالسَّيِّدِ لَا يَظْهَرُ فِي مُقَابَلَةِ فَرْضِ الْأَعْيَانِ كَالصَّلَاةِ وَالصَّوْمِ.
-t: Müellif dedi ki: {Kâfirlerle savaşmak akıllı, sağlam, hür, gücü yeten her erkeğe vâciptir}; kadın ve köle kocanın ve efendinin hizmetiyle meşguldür, kul hakkı önce gelir. Çocuk ve akıl hastası hitaba girmez. Gücü yetmeyen ise şundandır: Hasta, kör, kötürüm ve benzerleri gibi âcizi yükümlü tutmak çirkindir. Allah Teâlâ’nın Fetih sûresindeki “Köre günah yoktur” âyeti onun hakkında inmiştir.
-t: ¶Müellif dedi ki: {Düşman saldırınca bütün insanlara savmak vâcip olur; kadın ve köle, kocanın ve efendinin izni olmadan çıkar}; farz-ı ayn olur. Namaz ve oruç gibi farz-ı aynların karşısında kocanın ve efendinin hakkı ortaya çıkmaz.
-k: **Annesi babası** veya biri yaşayan kişiye onların izni olmadan farz-ı kifâye olan sefer farz değildir; onlara itaat farz-ı ayndır.[^1]
-k: **Borçlu**, alacaklısının izni olmadan çıkmaz; şehrin en bilgili fakihi de halk ortada kalmasın diye çıkmaz.[^2]
-or: 48:17 | ليس على الاعمى حرج ولا على الاعرج حرج | Gücü yetmeyenden savaşı düşüren nastır.
-ky: رد 4/125 | anne baba
-ky: رد 4/126 | borçlu ve âlim
-bs: Halktan alınan savaş parası
-p: قَالَ: (وَلَا بَأْسَ بِالْجُعْلِ إِذَا كَانَ بِالْمُسْلِمِينَ حَاجَةٌ) لِأَنَّهُ دَفْعُ الضَّرَرِ الْأَعْلَى بِاحْتِمَالِ الْأَدْنَى، وَالْحَاجَةُ أَنْ لَا يَكُونَ فِي بَيْتِ مَالِ الْمُسْلِمِينَ شَيْءٌ وَيَحْتَاجُ الْمُسْلِمُونَ إِلَى الْمِيرَةِ وَمَوَادِّ الْجِهَادِ وَلَا شَيْءَ لَهُمْ؛ وَقَدْ صَحَّ «أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَخَذَ دُرُوعًا مِنْ صَفْوَانَ» وَكَانَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ يُغْزِي الْأَعْزَبَ عَنْ ذِي الْحَلِيلَةِ، وَيُعْطِي الشَّاخِصَ فَرَسَ الْقَاعِدِ.
-t: Müellif dedi ki: {Müslümanların ihtiyacı varsa savaş için para toplamakta sakınca yoktur}; küçüğüne katlanarak büyük zararı savmaktır. İhtiyaç, Müslümanların hazinesinde bir şey olmaması, onların da erzaka ve cihat gereçlerine muhtaç olup bir şeylerinin bulunmamasıdır. Hz. Peygamber’in Safvân’dan zırhlar aldığı sahihtir. Ömer, evli yerine bekârı savaşa gönderir, evde kalanın atını gidene verirdi.
-k: Hazinede para varken bu **mekruhtur**; hazine Müslümanların başına gelenler için hazırlanmıştır.[^1]
-ky: هن 2/378 | hazine
-bs: İslâm’a ve cizyeye çağırma
-p: قَالَ: (وَإِذَا حَاصَرَ الْمُسْلِمُونَ أَهْلَ الْحَرْبِ فِي مَدِينَةٍ أَوْ حِصْنٍ دَعَوْهُمْ إِلَى الْإِسْلَامِ) لِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ مَا قَاتَلَ قَوْمًا حَتَّى دَعَاهُمْ إِلَى الْإِسْلَامِ»، وَلِمَا تَقَدَّمَ مِنَ الْحَدِيثِ، وَلِأَنَّهُمْ رُبَّمَا أَسْلَمُوا فَيَحْصُلُ الْمَقْصُودُ بِأَهْوَنِ الشَّرَّيْنِ.
-p: (فَإِنْ أَسْلَمُوا كَفُّوا عَنْ قِتَالِهِمْ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ» الْحَدِيثَ، وَلِمَا سَبَقَ مِنَ الْحَدِيثِ، وَلِأَنَّ الْمَقْصُودَ إِسْلَامُهُمْ وَقَدْ حَصَلَ. قَالَ: (فَإِنْ لَمْ يُسْلِمُوا دَعَاهُمْ إِلَى أَدَاءِ الْجِزْيَةِ) لِمَا سَبَقَ مِنَ الْحَدِيثِ (إِنْ كَانُوا مِنْ أَهْلِهَا وَبَيَّنُوا لَهُمْ كَمِّيَّتَهَا،
-p: وَمَتَى تَجِبُ) عَلَى مَا يُعْرَفُ فِي بَابِهِ، أَمَّا إِذَا لَمْ يَكُونُوا مِنْ أَهْلِهَا لَا يَدْعُوهُمْ، لِأَنَّهُ لَا فَائِدَةَ فِيهِ، إِذْ لَا يُقْبَلُ مِنْهُمْ إِلَّا الْإِسْلَامُ أَوِ السَّيْفُ وَيُعَرِّفُهُمْ قَدْرَهَا لِتَنْقَطِعَ الْمُنَازَعَةُ بَعْدَ ذَلِكَ، وَلِأَنَّ الْقِتَالَ يَنْتَهِي بِالْجِزْيَةِ، قَالَ تَعَالَى: ﴿حَتَّى يُعْطُوا الْجِزْيَةَ عَنْ يَدٍ﴾ أَيْ حَتَّى يَقْبَلُوهَا.
-p: قَالَ: (فَإِنْ قَبِلُوهَا فَلَهُمْ مَا لَنَا وَعَلَيْهِمْ مَا عَلَيْنَا)؛ قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فَإِذَا قَبِلُوهَا فَأَعْلِمْهُمْ أَنَّ لَهُمْ مَا لِلْمُسْلِمِينَ وَعَلَيْهِمْ مَا عَلَى الْمُسْلِمِينَ» وَقَالَ عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ: إِنَّمَا بَذَلُوا الْجِزْيَةَ لِتَكُونَ أَمْوَالُهُمْ كَأَمْوَالِنَا وَدِمَاؤُهُمْ كَدِمَائِنَا وَالْمُرَادُ بِالْبَذْلِ الْقَبُولُ إِجْمَاعًا.
-t: Müellif dedi ki: {Müslümanlar dârülharp halkını bir şehirde veya kalede kuşatırsa onları İslâm’a çağırır}; Hz. Peygamber’in, İslâm’a çağırmadan hiçbir toplulukla savaşmadığı rivayet edilir, geçen hadis de vardır. Belki Müslüman olurlar, maksat iki kötülükten hafifiyle gerçekleşir.
-t: ¶{Müslüman olurlarsa onlarla savaştan el çekerler}; Hz. Peygamber’in “İnsanlarla savaşmakla emrolundum” hadisi ve geçen hadis bunun içindir. Maksat Müslüman olmalarıdır, gerçekleşmiştir. Müellif dedi ki: {Müslüman olmazlarsa} geçen hadis sebebiyle {onları cizye vermeye çağırır; cizyeye uygunlarsa. Onlara miktarını,}
-t: ¶{ne zaman vâcip olacağını} bâbında bilindiği gibi {açıklarlar.} Cizyeye uygun değillerse çağırmaz, bunda yarar yoktur; onlardan ancak İslâm veya kılıç kabul edilir. Sonradan çekişme olmasın diye miktarını bildirir. Savaş cizyeyle de sona erer; Allah Teâlâ, “Cizyeyi elden verinceye kadar” buyurur, yani kabul edinceye kadar.
-t: ¶Müellif dedi ki: {Kabul ederlerse, bizim hakkımız onların hakkı, bizim yükümüz onların yüküdür}; Hz. Peygamber, “Kabul ederlerse onlara, Müslümanların hakkının onların hakkı, Müslümanların yükünün onların yükü olduğunu bildir” buyurur. Ali der ki: Malları mallarımız gibi, kanları kanlarımız gibi olsun diye cizye verdiler. Vermekten maksat icmâ ile kabul etmektir.
-k: “Hakkımız ve yükümüz” **karşılıklı hak ve sorumlulukta** birliktir; ibadetlerle yükümlü tutulmazlar.[^1]
-dk: Ali’nin sözü bu lafızla **bulunamamıştır**; ondan “Güvencemizde olanın kanı kanımız, diyeti diyetimiz gibidir” sözü nakledilir.[^2]
-hd: taberanikebir | مَا قَاتَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَوْمًا قَطُّ إِلَّا دَعَاهُمْ | Savaştan önce davetin delilidir.
-ky: رد 4/128 | hak ve yük
-ky: عر 3/264 | Ali’nin sözü
-bs: Davet ulaşmamış ve ulaşmış olanlar
-p: قَالَ: (وَيَجِبُ أَنْ يَدْعُوا مَنْ لَمْ تَبْلُغْهُ الدَّعْوَةُ) لِمَا تَقَدَّمَ وَلِيَعْلَمُوا مَا يُقَاتِلُهُمْ عَلَيْهِ فَرُبَّمَا أَجَابُوا فَنُكْفَى مُؤْنَةُ الْقِتَالِ، فَإِنْ قَاتَلَهُمْ بِغَيْرِ دَعْوَةٍ قِيلَ يَجُوزُ، لِأَنَّ الدَّعْوَةَ إِلَى الْإِسْلَامِ قَدِ انْتَشَرَتْ فِي دَارِ الْحَرْبِ فَقَامَ الشُّيُوعُ مَقَامَ الْبُلُوغِ، وَقِيلَ لَا يَجُوزُ وَهُوَ آثِمٌ لِلنَّهْيِ أَوْ لِمُخَالَفَةِ الْأَمْرِ عَلَى مَا مَرَّ، وَلِأَنَّ الشُّيُوعَ فِي بَعْضِ الْبِلَادِ لَا يُعْتَبَرُ شُيُوعًا فِي الْكُلِّ.
-p: قَالَ: (وَيُسْتَحَبُّ ذَلِكَ لِمَنْ بَلَغَتْهُ) الدَّعْوَةُ أَيْضًا مُبَالَغَةً فِي الْإِنْذَارِ وَهُوَ غَيْرُ وَاجِبٍ، «لِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَازُونَ.» وَعَنْ أُسَامَةَ بْنِ زَيْدٍ: «أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ عَهِدَ إِلَيْهِ أَنْ يُغِيرَ عَلَى بَنِي الْأَصْفَرِ صَبَاحًا ثُمَّ يُحَرِّقَ نَخْلَهُمْ»، وَالْغَارَةُ لَا تَكُونُ عَنْ دَعْوَةٍ.
-p: قَالَ: (فَإِنْ أَبَوْا) يَعْنِي عَنِ الْإِسْلَامِ وَالْجِزْيَةِ (اسْتَعَانُوا بِاللَّهِ تَعَالَى عَلَيْهِمْ وَحَارَبُوهُمْ) لِمَا بَيَّنَّا، وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فَإِنْ أَبَوْا فَاسْتَعِنْ بِاللَّهِ تَعَالَى عَلَيْهِمْ وَقَاتِلْهُمْ»؛ وَلِأَنَّهُ أَعْذَرَ إِلَيْهِمْ فَأَقَامُوا عَلَى عَدَاوَتِهِمْ فَوَجَبَتْ مُنَاجَزَتُهُمْ، وَأَنْ يُسْتَعَانَ بِاللَّهِ تَعَالَى عَلَيْهِمْ، لِأَنَّهُ النَّاصِرُ لِأَوْلِيَائِهِ الْمُذِلُّ لِأَعْدَائِهِ فَيُسْتَعَانُ بِهِ.
-t: Müellif dedi ki: {Davet kendisine ulaşmamış olanı çağırmak vâciptir}; geçen hadis bunun içindir, onlarla ne için savaşıldığını da bilsinler. Belki kabul ederler, savaşın yükünden kurtuluruz. Davetsiz savaşırsa câiz olduğu söylendi; İslâm’a davet dârülharpte yayılmıştır, yaygınlık ulaşmanın yerini tutar. Câiz olmadığı, geçtiği üzere yasak veya emre aykırılık sebebiyle günahkâr olduğu da söylendi; bazı ülkelerde yaygınlık hepsinde yaygınlık sayılmaz.
-t: ¶Müellif dedi ki: {Ulaşmış olana da müstehaptır}; uyarmada daha ileri gitmektir, vâcip değildir. Hz. Peygamber, Benî Mustalik’e onlar habersizken baskın yapmıştır. Üsâme b. Zeyd’den, Hz. Peygamber’in ona Benî Asfar’a sabah baskın yapmasını, sonra hurmalıklarını yakmasını emrettiği nakledilir. Baskın davetle olmaz.
-t: ¶Müellif dedi ki: {İslâm’ı ve cizyeyi} kabul {etmezlerse onlara karşı Allah Teâlâ’dan yardım ister ve onlarla savaşırlar}; açıkladığımız sebepledir. Hz. Peygamber de, “Kabul etmezlerse onlara karşı Allah Teâlâ’dan yardım iste ve onlarla savaş” buyurur. Onlara özür bırakmamış, düşmanlıklarında kalmışlardır, savaşmak vâcip olur. Yardım istenir; dostlarına yardım eden, düşmanlarını alçaltan odur.
-k: Çağırmadan savaşan **günahkârdır**, ama verdiği zararı ödemez; koruyan din veya sınırların içinde olma şartı yoktur.[^1]
-kd: Fetva metni, davet ulaşmamışken savaşmayı **helâl saymaz**; o çağda da yeryüzünde bundan habersiz olanlar bulunduğunu söyler.[^2]
-hd: bukhari | أَغَارَ عَلَى بَنِي الْمُصْطَلِقِ وَهُمْ غَارُّونَ | Davetin ulaştığı topluluğa yeniden çağrının vâcip olmadığını gösterir.
-tb: Kuşatmada sıra
-| Adım | Sonuç |
-| İslâm’a çağrı | Kabul edilirse savaş biter |
-| Cizyeye çağrı | Kabul edilirse zimmî olurlar |
-| İkisi de reddedilirse | Savaş |
-ky: هن 2/379 | davetsiz savaş
-ky: رد 4/129 | davet ulaşmamış
-oz: Savaş akıllı, bâliğ, hür, sağlam ve gücü yeten erkeğe farzdır.
-oz: Düşman saldırınca kadın ve köle izinsiz çıkar.
-oz: Davet ulaşmamış topluluğa çağrı yapmak vâciptir.
-oz: Cizyeyi kabul edenin canı ve malı Müslümanınki gibi korunur.
-al: Yaşlı annem izin vermiyor, seferberlik de yok. | Çıkman farz değildir.
-al: Hazinede para var, komutan halktan savaş parası topluyor. | Mekruhtur.
-al: Kuşatılan şehir cizyeyi kabul etti. | Savaş biter, malları dokunulmaz olur.
-al: Borcum var, alacaklım razı değil. | Seferberlik yoksa çıkamazsın.
-s: Köre niçin farz değildir? | Âcizdir | Yaşlıdır | Fakirdir | Yalnızdır || Âcizi yükümlü tutmak çirkindir.
-s: Daveti yenilemek ne zaman müstehaptır? | Önceden ulaşmışsa | Hiç ulaşmamışsa | Savaştan sonra | Barışta || Uyarmada ileri gitmektir.
-s: Cizyenin miktarı niçin bildirilir? | Sonradan çekişilmesin | Azalsın | Gizlensin | Ertelensin || Belirsizlik çekişmeye götürür.
-s: Savaş parası ne zaman toplanır? | Hazine boşken | Her zaman | Bayramda | Barışta || Büyük zarar küçükle savulur.
+# 4-071
+## قِسْمَةُ الْخُمُسِ | Ganîmetin beşte biri kimlere verilir?
+g: Âyet beşte bir için altı ad anar; hepsine ayrı pay var mıdır? Hz. Peygamber’in yakınlarına bugün ne verilir? İzinsiz sefere çıkanın aldığından beşte bir alınır mı?
+bs: Üç sınıf
+p: قَالَ: (وَالْخُمُسُ الْآخَرُ يُقَسَّمُ ثَلَاثَةَ أَسْهُمٍ لِلْيَتَامَى وَالْمَسَاكِينِ وَأَبْنَاءِ السَّبِيلِ، وَمَنْ كَانَ مِنْ أَهْلِ الْقُرْبَى بِصِفَتِهِمْ يُقَدَّمُ عَلَيْهِمْ) لِمَا تَلَوْنَا مِنَ الْآيَةِ، إِلَّا أَنَّ ذِكْرَ اسْمِ اللَّهِ تَعَالَى لِلتَّبَرُّكِ فِي افْتِتَاحِ الْكَلَامِ، إِذِ الدُّنْيَا وَالْآخِرَةُ لِلَّهِ تَعَالَى، وَلِأَنَّ الْأَئِمَّةَ الْمَهْدِيِّينَ وَالْخُلَفَاءَ الرَّاشِدِينَ لَمْ يُفْرِدُوا هَذَا السَّهْمَ وَلَمْ يُنْقَلْ عَنْهُمْ، وَلَمَّا لَمْ يَفْعَلُوهُ دَلَّ عَلَى مَا ذَكَرْنَا؛
+t: Müellif dedi ki: {Öbür beşte bir üç paya bölünür: Yetimlere, yoksullara ve yolda kalmışlara. Hz. Peygamber’in yakınlarından onların niteliğinde olanlar onların önüne geçirilir}; okuduğumuz âyet bunun içindir. Ancak Allah Teâlâ’nın adının anılması söze başlarken bereket içindir; dünya da âhiret de Allah Teâlâ’nındır. Doğru yoldaki imamlar ve Hulefâ-yi Râşidîn bu payı ayırmamış, onlardan nakledilmemiştir. Yapmamaları söylediğimize delildir;
+k: Bu paylaşma **dört halifenin** uygulamasına dayanır; sınıflar âyette sayılan yetim, yoksul ve yolda kalmıştır.[^1]
+kd: Fetva metnine göre beşte biri bu sınıfların **yalnız birine** vermek de câizdir.[^2]
+dk: Allah’ın payının hiç ayrılmadığı sözü **tartışılmıştır**; Osman’ın bir payın üzerine “Allah’ın” yazılmasını istediği nakledilir.[^3]
+or: 8:41 | واعلموا انما غنمتم من شىء فان لله خمسه | Beşte birin kimlere ait olduğunu sayan âyettir.
+ky: هن 2/390 | dört halife
+ky: رد 4/149 | tek sınıf
+ky: عر 3/303 | Osman
+bs: Hz. Peygamber’in payı
+p: وَأَمَّا سَهْمُ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَكَانَ يَسْتَحِقُّهُ بِالرِّسَالَةِ، كَمَا كَانَ يَسْتَحِقُّ الصَّفِيَّ مِنَ الْمَغْنَمِ، وَهُوَ مَا كَانَ يَخْتَارُهُ مِنْ دِرْعٍ أَوْ سَيْفٍ أَوْ جَارِيَةٍ لِنَفْسِهِ فَسَقَطَا بِمَوْتِهِ جَمِيعًا إِذْ لَا رَسُولَ بَعْدَهُ؛ وَقَالَ ﷺ: «مَا لِيَ فِيمَا أَفَاءَ اللَّهُ عَلَيْكُمْ إِلَّا الْخُمُسَ، وَالْخُمُسُ مَرْدُودٌ فِيكُمْ».
+p: وَكَذَلِكَ الْأَئِمَّةُ الْمَهْدِيُّونَ لَمْ يُفْرِدُوهُ بَعْدَهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ، وَلَوْ بَقِيَ بَعْدَهُ أَوِ اسْتَحَقَّهُ غَيْرُهُ لَصَرَفُوهُ إِلَيْهِ. وَأَمَّا سَهْمُ ذَوِي الْقُرْبَى فَإِنَّهُمْ كَانُوا يَسْتَحِقُّونَهُ فِي زَمَنِ النَّبِيِّ ﷺ بِالنُّصْرَةِ وَبَعْدَهُ بِالْفَقْرِ؛
+t: Hz. Peygamber’in payını ise peygamberlik sebebiyle hak ederdi; ganîmetten “safiyy”i de böyle hak ederdi. O, zırh, kılıç veya câriyeden kendisi için seçtiğiydi. İkisi de vefatıyla düşmüştür; ondan sonra peygamber yoktur. Hz. Peygamber, “Allah’ın size verdiği ganîmette benim beşte birden başkası yoktur, beşte bir de size geri döner” buyurmuştur.
+t: ¶Doğru yoldaki imamlar da Hz. Peygamber’den sonra onu ayırmamıştır. Ondan sonra kalsa veya başkası hak etse onu ona verirlerdi. Hz. Peygamber’in yakınlarının payına gelince, onu Hz. Peygamber zamanında yardım etmekle, ondan sonra yoksullukla hak ederlerdi;
+k: **Şâfiî’ye** göre Hz. Peygamber’in payı halifeye verilir.[^1]
+hd: nasai | لاَ يَحِلُّ لِي مِمَّا أَفَاءَ اللَّهُ عَلَيْكُمْ قَدْرُ هَذِهِ إِلاَّ الْخُمُسُ وَالْخُمُسُ مَرْدُودٌ عَلَيْكُمْ | Hz. Peygamber’in payının beşte birle sınırlı olduğunu gösterir.
+ky: هن 2/391 | Şâfiî
+bs: Yakınların payı
+p: لِمَا رُوِيَ: «أَنَّ جُبَيْرَ بْنَ مُطْعِمٍ وَعُثْمَانَ بْنَ عَفَّانَ رَضِيَ اللَّهُ عَنْهُمَا جَاءَا إِلَى رَسُولِ اللَّهِ ﷺ وَقَالَا: يَا رَسُولَ اللَّهِ إِنَّا لَا نُنْكِرُ فَضْلَ بَنِي هَاشِمٍ لِمَكَانِكَ مِنْهُمُ الَّذِي وَضَعَكَ اللَّهُ فِيهِمْ أَرَأَيْتَ بَنِي الْمُطَّلِبِ أَعْطَيْتَهُمْ وَمَنَعْتَنَا وَإِنَّمَا هُمْ وَنَحْنُ مِنْكَ بِمَنْزِلَةٍ، فَقَالَ: إِنَّهُمْ لَمْ يُفَارِقُونِي فِي جَاهِلِيَّةٍ وَلَا إِسْلَامٍ».
+p: وَهَذَا يَدُلُّ عَلَى أَنَّ الِاسْتِحْقَاقَ بِغَيْرِ الْقَرَابَةِ وَإِنَّمَا بِكَوْنِهِمْ مَعَهُ يَنْصُرُونَهُ، وَلِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَعْطَى بَنِي الْمُطَّلِبِ وَحَرَمَ بَنِي أُمَيَّةَ وَهُمْ إِلَيْهِ أَقْرَبُ»، لِأَنَّ أُمَيَّةَ كَانَ أَخَا هَاشِمٍ لِأَبِيهِ وَأُمِّهِ وَالْمُطَّلِبَ أَخُوهُ لِأَبِيهِ، فَلَوْ كَانَ الِاسْتِحْقَاقُ بِالْقَرَابَةِ لَكَانَ بَنُو أُمَيَّةَ أَوْلَى، وَبِهَذَا تَبَيَّنَ أَنَّ الْمُرَادَ قُرْبُ النُّصْرَةِ لَا قُرْبُ النَّسَبِ،
+p: وَلِأَنَّ أَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ وَعَلِيًّا رَضِيَ اللَّهُ عَنْهُمْ قَسَّمُوهُ عَلَى ثَلَاثَةٍ كَمَا قُلْنَا وَكَفَى بِهِمْ قُدْوَةً، وَإِنَّمَا يُعْطَى مَنْ كَانَ مِنْهُمْ عَلَى صِفَةِ الْأَصْنَافِ الثَّلَاثَةِ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «يَا بَنِي هَاشِمٍ إِنَّ اللَّهَ تَعَالَى كَرِهَ لَكُمْ أَوْسَاخَ النَّاسِ وَعَوَّضَكُمْ عَنْهَا بِخُمُسِ الْخُمُسِ»؛
+p: وَالصَّدَقَةُ إِنَّمَا حُرِّمَتْ عَلَى فُقَرَائِهِمْ لِأَنَّهَا كَانَتْ مُحَرَّمَةً عَلَى أَغْنِيَائِهِمْ وَأَغْنِيَاءِ غَيْرِهِمْ، فَيَكُونُ خُمُسُ الْخُمُسِ لِمَنْ حُرِّمَتِ الصَّدَقَةُ عَلَيْهِ. وَمَا رُوِيَ أَنَّ عُمَرَ رَضِيَ اللَّهُ عَنْهُ كَانَ يُنْكِحُ مِنْهُ أَيِّمَهُمْ وَيَقْضِي مِنْهُ غَارِمَهُمْ، وَيُخْدِمُ مِنْهُ عَائِلَهُمْ، وَكَانَ ذَلِكَ بِمَحْضَرٍ مِنَ الصَّحَابَةِ مِنْ غَيْرِ نَكِيرٍ،
+p: وَإِذَا ثَبَتَ أَنَّهُ لَا سَهْمَ لِلَّهِ تَعَالَى وَسَهْمُ النَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ سَقَطَ، وَسَهْمُ ذَوِي الْقُرْبَى يَسْتَحِقُّونَهُ بِالْفَقْرِ، لَمْ يَبْقَ إِلَّا الْأَصْنَافُ الثَّلَاثَةُ الَّتِي ذَكَرْنَاهَا فَوَجَبَ أَنْ يُقَسَّمَ عَلَيْهِمْ، وَيَدْخُلَ ذَوُو الْقُرْبَى فِيهِمْ إِذَا كَانُوا بِصِفَتِهِمْ. قَالَ: (وَإِذَا دَخَلَ جَمَاعَةٌ لَهُمْ مَنَعَةٌ دَارَ الْحَرْبِ فَأَخَذُوا شَيْئًا خُمِّسَ وَإِلَّا فَلَا).
+t: rivayete göre Cübeyr b. Mut‘im ile Osman b. Affân Allah’ın Resûlü’ne geldiler ve dediler ki: “Ey Allah’ın Resûlü, Hâşimoğulları’nın üstünlüğünü inkâr etmeyiz; Allah seni onların arasına koymuştur. Fakat Muttaliboğulları’na verip bizi mahrum ettin; onlar da biz de sana aynı yakınlıktayız.” Buyurdu ki: “Onlar benden ne câhiliyede ne İslâm’da ayrıldılar.”
+t: ¶Bu, hak etmenin akrabalıktan başka bir şeyle, onunla birlikte olup ona yardım etmeleriyle olduğuna delildir. Hz. Peygamber’in Muttaliboğulları’na verip kendisine daha yakın olan Ümeyyeoğulları’nı mahrum ettiği de rivayet edilir. Ümeyye, Hâşim’in anne baba bir, Muttalib ise baba bir kardeşiydi. Hak etme akrabalıkla olsa Ümeyyeoğulları önce gelirdi. Bununla, istenenin nesep yakınlığı değil yardım yakınlığı olduğu ortaya çıkar.
+t: ¶Ebû Bekir, Ömer, Osman ve Ali de söylediğimiz gibi onu üçe bölmüşlerdir, örnek olarak onlar yeter. Onlardan yalnız üç sınıfın niteliğinde olana verilir; Hz. Peygamber, “Ey Hâşimoğulları! Allah Teâlâ insanların kirlerini size hoş görmedi, onların yerine size beşte birin beşte birini verdi” buyurur.
+t: ¶Zekât onların yoksullarına ancak, zenginlerine ve başkalarının zenginlerine haram olduğu için haram kılınmıştır; beşte birin beşte biri, kendisine zekât haram olanın olur. Rivayete göre Ömer ondan bekârlarını evlendirir, borçlularının borcunu öder, kalabalık ailelilerine hizmetçi tutardı. Bu, sahâbenin huzurunda oldu, karşı çıkan olmadı.
+t: ¶Allah Teâlâ’nın payının olmadığı, Hz. Peygamber’in payının düştüğü, yakınların payını yoksullukla hak ettikleri sabit olunca, geriye yalnız söylediğimiz üç sınıf kalır; onlara bölüştürmek vâciptir. Yakınlar da onların niteliğinde olunca aralarına girer. Müellif dedi ki: {Gücü olan bir topluluk dârülharbe girip bir şey alırsa beşte biri ayrılır, gücü yoksa ayrılmaz.}
+k: **Şâfiî’ye** göre yakınlara beşte birin beşte biri vardır; zengini ve yoksulu eşittir, erkeğe iki kadın payı verilir.[^1] Tahâvî yoksullarının payının da düştüğünü, **Kerhî** ise düşmediğini söyler; “daha doğru” olan Kerhî’nin sözüdür.[^2]
+dk: Ümeyye’nin Hâşim’in kardeşi olduğu sözü **doğru değildir**; Ümeyye, Hâşim’in kardeşi Abdüşems’in oğludur.[^3]
+hd: bukhari | إِنَّمَا بَنُو الْمُطَّلِبِ وَبَنُو هَاشِمٍ شَىْءٌ وَاحِدٌ | Cübeyr ile Osman’a verilen cevabın sahih rivayetidir.
+ky: هن 2/390 | Şâfiî
+ky: هن 2/391 | Kerhî ve Tahâvî
+ky: عر 3/306 | Ümeyye
+bs: Güçle ve güçsüz girenler
+p: اعْلَمْ أَنَّ الدَّاخِلَ دَارِ الْحَرْبِ لَا يَخْلُو إِمَّا إِنْ كَانَ لَهُمْ مَنَعَةٌ أَوْ لَا، وَلَا يَخْلُو إِمَّا إِنْ كَانَ بِإِذْنِ الْإِمَامِ أَوْ لَا، فَإِنْ كَانَ لَهُمْ مَنَعَةٌ فَمَا أَخَذُوهُ يُخَمَّسُ، سَوَاءٌ كَانَ بِإِذْنِ الْإِمَامِ أَوْ لَمْ يَكُنْ لِأَنَّهُمْ إِنَّمَا أَخَذُوا بِقُوَّةِ الْمُسْلِمِينَ، وَقَدْ أَخَذُوا قَهْرًا وَغَلَبَةً فَكَانَ غَنِيمَةً؛
+p: وَلِهَذَا يَجِبُ عَلَى الْإِمَامِ أَنْ يَنْصُرَهُمْ، لِأَنَّ فِي خَذْلِهِمْ وَهْنًا لِلْمُسْلِمِينَ فَكَانَ الْمَأْخُوذُ بِقُوَّةِ الْمُسْلِمِينَ فَيُخَمَّسُ. وَإِنْ لَمْ يَكُنْ لَهُمْ مَنَعَةٌ فَإِنْ كَانَ بِإِذْنِ الْإِمَامِ خُمِّسَ، لِأَنَّ الْإِمَامَ لَمَّا أَذِنَ لَهُمْ فَقَدِ الْتَزَمَ نُصْرَتَهُمْ بِإِمْدَادِهِمْ بِالْعَسْكَرِ فَكَانَ الْمَأْخُوذُ بِقُوَّةِ الْمُسْلِمِينَ فَيُخَمَّسُ؛ وَرُوِيَ أَنَّهُ لَا يُخَمَّسُ لِأَنَّهُمْ لَا يَقْدِرُونَ عَلَى مُغَالَبَةِ الْكُفَّارِ فَلَا يَكُونُ غَنِيمَةً وَإِنَّمَا هُوَ تَلَصُّصٌ،
+p: وَإِنْ كَانَ بِغَيْرِ إِذْنِ الْإِمَامِ لَا يُخَمَّسُ لِأَنَّهُ لَيْسَ بِغَنِيمَةٍ لِأَنَّهُ لَمْ يُؤْخَذْ بِقُوَّةِ الْمُسْلِمِينَ، وَلَا يَلْزَمُ الْإِمَامَ نُصْرَتُهُمْ لِأَنَّهُ لَمْ يَأْمُرْهُمْ وَلَا وَهْنَ عَلَى الْإِسْلَامِ فِي تَرْكِ نُصْرَتِهِمْ فَلَا يُخَمَّسُ كَالَّذِي يَأْخُذُهُ التَّاجِرُ وَاللِّصُّ، وَإِذَا لَمْ يَكُنْ غَنِيمَةً فَمَا أَخَذَهُ كُلُّ وَاحِدٍ فَهُوَ لَهُ خَاصَّةً لِأَنَّهُ مَأْخُوذٌ عَلَى أَصْلِ الْإِبَاحَةِ كَالْحَشِيشِ وَالصَّيْدِ لِمَا مَرَّ فِي الشَّرِكَةِ.
+t: Bil ki dârülharbe girenlerin ya gücü vardır ya yoktur; ya devlet başkanının izniyledir ya değildir. Güçleri varsa, izinli olsun olmasın aldıklarının beşte biri ayrılır; Müslümanların gücüyle, zor ve üstünlükle almışlardır, ganîmet olur.
+t: ¶Bu yüzden devlet başkanının onlara yardım etmesi vâciptir; onları yardımsız bırakmak Müslümanlara zayıflıktır. Alınan, Müslümanların gücüyledir, beşte biri ayrılır. Güçleri yoksa ve izin varsa beşte biri ayrılır; izin verince asker göndererek onlara yardım etmeyi üstlenmiştir, alınan Müslümanların gücüyle olur. Beşte birin ayrılmayacağı da rivayet edilmiştir; kâfirleri yenmeye güçleri yetmez, ganîmet olmaz, gizlice almadır.
+t: ¶Devlet başkanının izni yoksa beşte biri ayrılmaz; Müslümanların gücüyle alınmadığından ganîmet değildir. Onlara emretmediği için yardım etmesi gerekmez, yardımı bırakmakta İslâm’a zayıflık da yoktur. Tüccarın ve hırsızın aldığı gibi beşte biri ayrılmaz. Ganîmet olmayınca her birinin aldığı yalnız kendinindir; şirkette geçtiği üzere ot ve av gibi asıl mubahlık üzere alınmıştır.
+k: Güçsüz bir iki kişi **izinle** girmişse yaygın olan rivayet beşte birin ayrılmasıdır.[^1]
+kd: Fetva metni gücün sınırını da nakleder: **Dört kişi** girerse beşte bir ayrılır, üç kişi girerse ayrılmaz.[^2]
+tb: Beşte bir ayrılır mı?
+| Giren | İzinli | İzinsiz |
+| Gücü olan topluluk | Ayrılır | Ayrılır |
+| Gücü olmayan | Ayrılır | Ayrılmaz |
+ky: هن 2/391 | izinle girme
+ky: رد 4/151 | dört kişi
+oz: Beşte bir yetim, yoksul ve yolda kalmışa verilir.
+oz: Âyette Allah’ın anılması bereket içindir, Hz. Peygamber’in payı vefatıyla düşmüştür.
+oz: Hz. Peygamber’in yoksul yakınları bu üç sınıfın önüne geçirilir.
+oz: Gücü olmayanların izinsiz aldığından beşte bir ayrılmaz.
+al: Hâşimoğulları’ndan zengin biriyim. | Bu paydan alamazsın.
+al: Hâşimoğulları’ndan yoksul bir yetimim. | Öbür yetimlerden önce alırsın.
+al: İki kişi izinsiz gizlice girip mal aldı. | Aldıkları kendilerinindir, beşte bir yoktur.
+al: Güçlü bir birlik izinsiz sefere çıktı. | Aldığının beşte biri ayrılır.
+s: Yakınlar Hz. Peygamber zamanında payı neyle hak ederdi? | Yardımla | Nesepte yakınlıkla | Yaşla | Zenginlikle || Ümeyyeoğulları’na verilmemesi delildir.
+s: Safiyy nedir? | Hz. Peygamber’in ganîmetten seçtiği şey | Beşte bir | Atlı payı | Fidye || Vefatıyla düşmüştür.
+s: Yoksul yakınlar niçin öne geçirilir? | Onlara zekât haramdır | Yaşlıdırlar | Azdırlar | Askerdirler || Öbürleri zekât alabilir.
+s: Güçlü birliğin aldığı niçin ganîmettir? | Zor ve üstünlükle alınır | Gizlice alınır | Satın alınır | Hediyedir || İzin şart değildir.
+
+# 4-072
+## التَّنْفِيلُ وَالسَّلَبُ | Teşvik payı ve öldürülenin eşyası
+g: Komutan askere “kim öldürürse eşyası onundur” diyebilir mi? Demezse eşya kimindir? Hz. Peygamber’in bu sözü kalıcı bir hüküm müdür?
+bs: Teşvik payı vermek
+p: قَالَ: (وَيَجُوزُ التَّنْفِيلُ قَبْلَ إِحْرَازِ الْغَنِيمَةِ وَقَبْلَ أَنْ تَضَعَ الْحَرْبُ أَوْزَارَهَا، فَيَقُولُ الْإِمَامُ: مَنْ قَتَلَ قَتِيلًا فَلَهُ سَلَبُهُ، أَوْ مَنْ أَصَابَ شَيْئًا فَلَهُ رُبُعُهُ) وَنَحْوَ ذَلِكَ.
+p: (وَبَعْدَ الْإِحْرَازِ يُنَفِّلُ مِنَ الْخُمُسِ). اعْلَمْ أَنَّ النَّفْلَ فِي اللُّغَةِ اسْمٌ لِلْغَنِيمَةِ، وَفِي الشَّرِيعَةِ: اسْمٌ لِمَا خَصَّهُ الْإِمَامُ لِبَعْضِ الْغُزَاةِ تَحْرِيضًا لَهُمْ عَلَى الْقِتَالِ لِزِيَادَةِ قُوَّةٍ وَجُرْأَةٍ مِنْهُمْ، وَيَجُوزُ ذَلِكَ لِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ نَفَّلَ يَوْمَ بَدْرٍ فَقَالَ: مَنْ قَتَلَ قَتِيلًا فَلَهُ سَلَبُهُ»؛
+p: وَعَنْ مَالِكٍ أَنَّهُ قَالَ ذَلِكَ يَوْمَ خَيْبَرَ، وَلِمَا فِيهِ مِنَ التَّحْرِيضِ عَلَى الْقِتَالِ الْمَنْدُوبِ إِلَيْهِ بِقَوْلِهِ تَعَالَى: ﴿يَا أَيُّهَا النَّبِيُّ حَرِّضِ الْمُؤْمِنِينَ عَلَى الْقِتَالِ﴾ وَلِأَنَّ الشُّجْعَانَ يَرْغَبُونَ فِي النَّفْلِ فَيُخَاطِرُونَ بِأَنْفُسِهِمْ وَيُقْدِمُونَ عَلَى الْقِتَالِ، وَلِهَذَا قُلْنَا إِنَّهَا تَجُوزُ قَبْلَ الْإِحْرَازِ لِأَنَّهَا حِينَئِذٍ تُفِيدُ التَّحْرِيضَ وَالْحَثَّ عَلَى الْقِتَالِ؛
+p: أَمَّا إِذَا أُحْرِزَتْ فَقَدِ اسْتَقَرَّ حَقُّ الْغَانِمِينَ فِيهَا فَلَا يَجُوزُ التَّنْفِيلُ لِمَا فِيهِ مِنْ إِسْقَاطِ حَقِّ الْبَعْضِ، وَلِأَنَّهُ لَا يُفِيدُ فَائِدَةَ التَّحْرِيضِ بَلْ إِقْعَادٌ عَنِ الْقِتَالِ لِمَا فِيهِ مِنْ إِبْطَالِ حَقِّ الْغَانِمِينَ عَنْ بَعْضِ الْغَنِيمَةِ.
+p: قَالَ مُحَمَّدٌ: وَمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: نَفَّلَ بَعْدَ الْإِحْرَازِ» إِنَّمَا كَانَ مِنَ الْخُمُسِ أَوْ مِنَ الصَّفِيِّ فَغَلِطَ قَوْمٌ فَظَنُّوا أَنَّ النَّفْلَ يَجُوزُ بَعْدَ إِحْرَازِ الْغَنِيمَةِ، وَمَا قَالَهُ مُحَمَّدٌ صَحِيحٌ لِأَنَّهُ لَا يَجُوزُ تَصَرُّفُ الْإِمَامِ بَعْدَ الْإِحْرَازِ إِلَّا فِي الْخُمُسِ لِمَا بَيَّنَّا، وَيَجُوزُ مِنَ الْخُمُسِ لِأَنَّهُ لَا حَقَّ لِلْغَانِمِينَ فِيهِ.
+t: Müellif dedi ki: {Ganîmet korumaya alınmadan ve savaş ağırlıklarını bırakmadan önce teşvik payı vermek câizdir. Devlet başkanı, “Kim birini öldürürse eşyası onundur” veya “Kim bir şey ele geçirirse dörtte biri onundur” der} ve benzerlerini söyler.
+t: ¶{Korumaya alındıktan sonra beşte birden verir.} Bil ki nefl sözlükte ganîmetin adıdır. Şeriatte, güç ve cesaretleri artsın diye onları savaşa teşvik için devlet başkanının bazı gazilere ayırdığı şeyin adıdır. Bu câizdir; Hz. Peygamber’in Bedir günü teşvik payı verip “Kim birini öldürürse eşyası onundur” buyurduğu rivayet edilir.
+t: ¶Mâlik’ten, bunu Hayber günü söylediği nakledilir. Bunda, Allah Teâlâ’nın “Ey Peygamber, müminleri savaşa teşvik et” sözüyle mendup olan savaşa teşvik vardır. Yiğitler teşvik payını ister, canlarını tehlikeye atar ve savaşa atılırlar. Bu yüzden korumaya alınmadan önce câizdir dedik; o zaman savaşa teşvik ve özendirme sağlar.
+t: ¶Korumaya alınınca ise ganîmet sahiplerinin hakkı onda yerleşmiştir, teşvik payı vermek câiz olmaz; bir kısmının hakkını düşürmektir. Teşvik yararı da sağlamaz, tersine savaştan alıkoyar; ganîmetin bir kısmından ganîmet sahiplerinin hakkını iptal eder.
+t: ¶Muhammed der ki: Hz. Peygamber’in korumaya alındıktan sonra teşvik payı verdiği rivayeti, ancak beşte birden veya safiyydendir. Bir topluluk yanılıp ganîmet korumaya alındıktan sonra teşvik payının câiz olduğunu sandı. Muhammed’in dediği doğrudur; açıkladığımız sebeple, korumaya alındıktan sonra devlet başkanının tasarrufu yalnız beşte birde câizdir. Beşte birden verilmesi, onda ganîmet sahiplerinin hakkı olmadığı için câizdir.
+k: el-Hidâye de teşviki **mendup** sayar; “sakınca yoktur” sözü bununla birlikte kullanılır.[^1]
+kd: Fetva metni, savaş sırasında teşvik payı vermeyi yalnız câiz değil **mendup** sayar.[^2]
+dk: “Bedir günü söyledi” rivayetinin senedi **zayıf** yoldandır; Mâlik’ten bilinen de Hayber değil **Huneyn’dir**.[^3]
+or: 8:65 | حرض المؤمنين على القتال | Savaşa teşvikin delilidir.
+hd: bukhari | مَنْ قَتَلَ قَتِيلاً لَهُ عَلَيْهِ بَيِّنَةٌ فَلَهُ سَلَبُهُ | Teşvik payının sahih delilidir; Huneyn günü söylenmiştir.
+ky: هن 2/391 | teşvik
+ky: رد 4/152 | mendup oluşu
+ky: عر 3/310 | Bedir ve Huneyn
+bs: Öldürülenin eşyası nedir?
+p: قَالَ: (وَسَلَبُ الْمَقْتُولِ: سِلَاحُهُ وَثِيَابُهُ وَفَرَسُهُ وَآلَتُهُ وَمَا عَلَيْهِ وَمَعَهُ مِنْ قُمَاشٍ وَمَالٍ)، أَمَّا مَا كَانَ مَعَ غُلَامِهِ أَوْ عَلَى فَرَسٍ آخَرَ مِنْ أَمْوَالِهِ فَهُوَ غَنِيمَةٌ لِلْكُلِّ، وَإِذَا جَعَلَ الْإِمَامُ السَّلَبَ لِلْقَاتِلِ انْقَطَعَ حَقُّ الْبَاقِينَ عَنْهُ، إِلَّا أَنَّهُ يَثْبُتُ مِلْكُهُ بِالْإِحْرَازِ عَلَى مَا بَيَّنَّا،
+p: وَلَا يُخَمَّسُ السَّلَبُ إِلَّا أَنْ يَقُولَ فَلَهُ سَلَبُهُ بَعْدَ الْخُمُسِ فَإِنَّهُ يُخَمَّسُ، وَكَذَلِكَ إِنْ جَعَلَ لَهُمُ الرُّبُعَ أَوِ النِّصْفَ أَوِ الثُّلُثَ مُطْلَقًا لَمْ يُخَمَّسْ، فَإِنْ قَالَ: لَكُمُ الرُّبُعُ بَعْدَ الْخُمُسِ فَإِنَّهُ يُخَمَّسُ، وَلَا يَنْبَغِي لِلْإِمَامِ أَنْ يُنَفِّلَ بِجَمِيعِ الْمَأْخُوذِ، لِأَنَّ الْغَنِيمَةَ حَقُّ الْعَسْكَرِ،
+p: فَإِذَا نَفَّلَ الْجَمِيعَ قَطَعَ حَقَّ الضُّعَفَاءِ عَنْهَا وَأَبْطَلَ السِّهَامَ الَّتِي جَعَلَهَا اللَّهُ تَعَالَى فِي الْغَنِيمَةِ، قَالُوا هَذَا هُوَ الْأَوْلَى، فَإِنْ فَعَلَهُ مَعَ سَرِيَّةٍ جَازَ لِجَوَازِ أَنْ تَكُونَ الْمُصْلَحَةُ فِي ذَلِكَ، وَإِذَا لَمْ يُنَفِّلْ بِالسَّلَبِ فَهُوَ مِنْ جُمْلَةِ الْغَنِيمَةِ لَا يَسْتَحِقُّهُ الْقَاتِلُ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيْسَ لِلْمَرْءِ إِلَّا مَا طَابَتْ بِهِ نَفْسُ إِمَامِهِ».
+t: Müellif dedi ki: {Öldürülenin eşyası silahı, elbisesi, atı, aletleri, üzerindeki ve yanındaki kumaş ve maldır.} Hizmetçisinin yanında veya başka bir at üzerinde olan malı ise herkesin ganîmetidir. Devlet başkanı eşyayı öldürene verince kalanların ondaki hakkı kesilir; ancak açıkladığımız üzere mülkü korumaya almakla sabit olur.
+t: ¶Eşyanın beşte biri ayrılmaz; ancak “beşte birden sonra eşyası onundur” derse ayrılır. Onlara kayıtsız olarak dörtte biri, yarısı veya üçte biri verirse de beşte biri ayrılmaz. “Beşte birden sonra dörtte bir sizindir” derse beşte biri ayrılır. Devlet başkanının alınanın hepsini teşvik payı vermesi uygun değildir; ganîmet askerin hakkıdır.
+t: ¶Hepsini verirse zayıfların ondan hakkını keser, Allah Teâlâ’nın ganîmette koyduğu payları iptal eder. Dediler ki: Uygun olan budur; bunu bir birliğe yaparsa câizdir, yarar onda olabilir. Eşyayı teşvik payı olarak vermemişse ganîmetin içindedir, öldüren onu hak etmez. Hz. Peygamber, “Kişiye ancak komutanının gönül hoşluğuyla verdiği vardır” buyurur.
+k: **Şâfiî’ye** göre pay sahibi olan, düşmanı kendisine dönükken öldürürse eşya söz verilmese de onundur; hadis kalıcı bir hüküm koymuştur.[^1]
+k: Teşvik payı olarak verilen câriyeyle birleşmek ve onu satmak, dârülislâma dönmeden Ebû Hanîfe ve Ebû Yûsuf’a göre helâl olmaz; **Muhammed’e** göre olur.[^1]
+dk: “Komutanının gönül hoşluğuyla verdiği” hadisinin senedi **zayıftır**.[^2][^3]
+hd: muslim | قَضَى بِالسَّلَبِ لِلْقَاتِلِ | Eşyanın öldürene verilmesini genel hüküm sayanların delilidir.
+tb: Öldürülenin eşyası
+| Komutanın sözü | Hüküm |
+| “Eşyası öldürenindir” | Hepsi onundur |
+| “Beşte birden sonra onundur” | Beşte biri ayrılır |
+| Söz yok | Ganîmete katılır |
+ky: هن 2/392 | Şâfiî ve Muhammed
+ky: عر 3/311 | rivayet
+ky: عر 3/312 | senet
+oz: Teşvik payı savaş sürerken ve ganîmet korumaya alınmadan verilir.
+oz: Korumaya alındıktan sonra yalnız beşte birden verilir.
+oz: Komutan söz vermemişse öldürülenin eşyası ganîmettir.
+oz: Ganîmetin hepsini teşvik payı yapmak uygun değildir.
+al: Komutan bir şey demedi, düşmanın kılıcını aldım. | Ganîmete aittir.
+al: “Dörtte biri sizindir” dendi. | Beşte bir ayrılmadan dörtte birini alırsınız.
+al: Düşmanın hizmetçisindeki at. | Herkesin ganîmetidir.
+al: Döndükten sonra komutan bana ganîmetten fazla verdi. | Yalnız beşte birden verebilir.
+s: Nefl şeriatte nedir? | Teşvik için ayrılan pay | Beşte bir | Fidye | Cizye || Sözlükte ganîmetin adıdır.
+s: Dönünce teşvik payı niçin verilmez? | Hak yerleşmiştir | Mal azdır | Yasaktır | Unutulur || Teşvik yararı da kalmaz.
+s: Şâfiî hadisi nasıl anlar? | Kalıcı hüküm | Teşvik sözü | Yasak | Öğüt || Bizim için devlet başkanının o günkü sözüdür.
+s: “Beşte birden sonra” kaydı ne sağlar? | Beşte biri ayrılır | Hepsi verilir | Hiç verilmez | Yarısı verilir || Kayıt yoksa ayrılmaz.
 
