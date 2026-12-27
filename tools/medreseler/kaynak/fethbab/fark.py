@@ -5,6 +5,7 @@ s=importlib.util.spec_from_file_location('a','tools/medreseler/kaynak/serh-ara.p
 nz=lambda t:re.sub('[ئؤ]','ء',A.nz(t)).replace('يء','ء').split()
 t=open(os.environ['KAY']+'/ham.txt',encoding='utf8').read().split('#META#Header#End#')[-1];t=t[t.find('# بسم الله الرحمن الرحيم'):]
 z='# فصل في صلاة الكسوف والخسوف والاستسقاء';i=t.find(z);j=t.find(z,i+9);t=t[:i]+t[j:] if j>0 else t # ikinci kopyada 1/344-345 iki defa yazılmış
+z='# كتاب الكراهية\n';i=t.find(z);j=t.find(z,i+9);t=t[:i]+t[j:] if j>0 else t # Kerâhiyet–Kurban arası ikinci kopyada iki defa yazılmış; birincisinde 3/61-62 eksik
 t=re.sub(r'ms\d+|PageV\d+P\d+','',t).replace('\n~~',' ')
 H=['الله' if x=='اللها' else x for x in nz(t)];U=[] # metin-kur.py'deki «اللهاِ» düzeltmesinin aynısı
 for i in range(len(glob.glob('data/medreseler/serh/fethbab/*.json'))):
