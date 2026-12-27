@@ -1,269 +1,300 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 5-021
-## الْقِصَاصُ فِيمَا دُونَ النَّفْسِ | Uzuvlarda kısas
-g: Uzuvda kısas için ne aranır? Erkekle kadın arasında niçin uygulanmaz? Göz, diş ve kemikte hüküm nedir?
-bs: Diyette eşitlik ve eklemden kesme
-p: فَصْلٌ (وَلَا يَجْرِي الْقِصَاصُ فِي الْأَطْرَافِ إِلَّا بَيْنَ مُسْتَوِي الدِّيَةِ إِذَا قُطِعَتْ مِنَ الْمَفْصِلِ وَتَمَاثَلَتْ) وَالْأَصْلُ فِيهِ قَوْلُهُ - تَعَالَى -: ﴿وَالْجُرُوحَ قِصَاصٌ﴾ وَأَنَّهُ يَقْتَضِي الْمُمَاثَلَةَ، وَلِأَنَّ الْأَطْرَافَ يَسْلُكُ بِهَا مَسْلَكَ الْأَمْوَالِ، وَلِهَذَا لَا يُقْطَعُ الصَّحِيحُ بِالْأَشَلِّ وَالْكَامِلُ بِالنَّاقِصَةِ الْأَصَابِعِ لِاخْتِلَافِهِمَا فِي الْقِيمَةِ، بِخِلَافِ النَّفْسِ عَلَى مَا مَرَّ.
-p: وَإِذَا كَانَ كَذَلِكَ تَنْتَفِي الْمُمَاثَلَةُ بِانْتِفَاءِ الْمُسَاوَاةِ فِي الْمَالِيَّةِ، وَالْمَالِيَّةُ مَعْلُومَةٌ بِتَقْدِيرِ الشَّرْعِ فَأَمْكَنَ اعْتِبَارُ التَّسَاوِي فِيهَا، وَلَا يُمْكِنُ التَّسَاوِي فِي الْقَطْعِ إِلَّا إِذَا كَانَ مِنَ الْمَفْصِلِ.
-p: إِذَا ثَبَتَ هَذَا فَنَقُولُ: لَا يَجْرِي الْقِصَاصُ فِي الْأَطْرَافِ بَيْنَ الرَّجُلِ وَالْمَرْأَةِ، وَلَا بَيْنَ الْحُرِّ وَالْعَبْدِ لِاخْتِلَافِهِمَا فِي الْقِيمَةِ وَهِيَ الدِّيَةُ، وَلَا بَيْنَ الْعَبِيدِ لِأَنَّهُمْ إِنْ تَفَاوَتَتْ قِيمَتُهُمْ فَظَاهِرٌ، وَإِنْ تَسَاوَتْ فَذَلِكَ مَبْنِيٌّ عَلَى الْحَزْرِ وَالظَّنِّ فَلَا يَثْبُتُ بِهِ الْقِصَاصُ.
-t: Fasıl. {Uzuvlarda kısas ancak diyeti eşit olanlar arasında, eklemden kesildiği ve birbirine denk olduğu zaman uygulanır.} Aslı Allah Teâlâ’nın, “Yaralarda kısas vardır” sözüdür; bu, denkliği gerektirir. Uzuvlarda malların yolu tutulur. Bu yüzden, değerleri değiştiği için, sağlam olan çolağa, tam olan parmakları eksik olana karşı kesilmez. Can, geçtiği gibi, böyle değildir.
-t: ¶Böyle olunca, mal değerinde eşitlik kalkınca denklik de kalkar. Mal değeri şeriatın belirlemesiyle bilinir; onda eşitliğe bakmak mümkündür. Kesmede ise eşitlik ancak eklemden olursa mümkündür.
-t: ¶Bu sabit olunca deriz ki: Uzuvlarda kısas erkekle kadın arasında ve hürle köle arasında uygulanmaz; değerleri, yani diyetleri farklıdır. Köleler arasında da uygulanmaz; değerleri farklıysa durum açıktır, eşitse de bu tahmine ve zanna dayanır, onunla kısas sabit olmaz.
-k: Şâfiî bunların hepsinde uzvu cana tâbi sayar ve kısası **kabul eder**; yalnız hürün, kölenin uzvunu kesmesinde kabul etmez.[^1]
-kd: Fetva metninde bir nakil daha vardır: Kadın erkeğin elini keserse, hak sahibi **râzı olunca**, kısas uygulanır; eksik, tam yerine alınabilir.[^2]
-or: 5:45 | والجروح قصاص | Yarada kısası denkliğe bağlar.
-ky: هن 4/449 | Şâfiî
-ky: رد 6/554 | kadın, erkek
-bs: Eksiklik ve aynı yerin aranması
-p: وَنَصَّ مُحَمَّدٌ عَلَى جَرَيَانِ الْقِصَاصِ بَيْنَ الرَّجُلِ وَالْمَرْأَةِ فِي الشِّجَاجِ الَّتِي يَجْرِي فِيهَا الْقِصَاصُ؛ لِأَنَّهُ لَيْسَ فِي الشِّجَاجِ تَفْوِيتُ مَنْفَعَةٍ وَإِنَّمَا هُوَ إِلْحَاقُ شَيْنٍ وَقَدِ اسْتَوَيَا فِيهِ، وَفِي الطَّرَفِ تَفْوِيتُ الْمَنْفَعَةِ وَقَدِ اخْتَلَفَا فِيهَا، وَيَجْرِي بَيْنَ الْمُسْلِمِ وَالذِّمِّيِّ لِتَسَاوِيهِمَا فِي الدِّيَةِ. ثُمَّ النُّقْصَانُ نَوْعَانِ: نَقْصٌ مُشَاهَدٌ كَالشَّلَلِ فَيَمْنَعُ مِنِ اسْتِيفَاءِ الْكَامِلِ بِالنَّاقِصِ، وَلَا يَمْنَعُ مِنِ اسْتِيفَاءِ النَّاقِصِ بِالْكَامِلِ.
-p: وَنَقْصٌ مِنْ طَرِيقِ الْحُكْمِ كَالْيَمِينِ مَعَ الْيَسَارِ، فَيَمْنَعُ اسْتِيفَاءَ كُلِّ وَاحِدٍ مِنَ الطَّرَفَيْنِ بِالْآخَرِ. وَكَذَا الْأَصَابِعُ لَا يُقْطَعُ إِلَّا بِمِثْلِهَا الْيَمِينُ بِالْيَمِينِ وَالْيَسَارُ بِالْيَسَارِ، وَكَذَا الْعَيْنُ الْيَمِينُ بِالْيَمِينِ وَالْيَسَارُ بِالْيَسَارِ، وَالنَّابُ بِالنَّابِ، وَالثَّنِيَّةُ بِالثَّنِيَّةِ، وَالضِّرْسُ بِالضِّرْسِ، وَلَا يُؤْخَذُ الْأَعْلَى بِالْأَسْفَلِ؛ لِأَنَّ الْقِصَاصَ يُنْبِئُ عَنِ الْمُسَاوَاةِ وَلَا مُسَاوَاةَ إِلَّا بِالتَّسَاوِي فِي الْمَنْفَعَةِ وَالْقِيمَةِ وَالْعُضْوِ،
-p: وَقِسْ عَلَى هَذَا أَمْثَالَهُ، فَإِذَا قَطَعَ يَدَهُ غَيْرُهُ مِنَ الْمَفْصِلِ قُطِعَتْ يَدُهُ لِمَا مَرَّ، وَلَا مُعْتَبِرَ بِكِبَرِ الْيَدِ وَصِغَرِهَا لِأَنَّ مَنْفَعَةَ الْيَدِ لَا تَخْتَلِفُ بِذَلِكَ وَكَذَلِكَ كُلُّ عُضْوٍ يُقْطَعُ مِنَ الْمَفْصِلِ كَالرِّجْلِ وَمَارِنِ الْأَنْفِ وَهُوَ مَا لَانَ مِنْهُ، وَالْأُذُنُ بِالْأُذُنِ لِإِمْكَانِ الْمُمَاثَلَةِ بَيْنَهُمَا فِي الْقَطْعِ، قَالَ اللَّهُ - تَعَالَى -: ﴿وَالأَنْفَ بِالأَنْفِ وَالأُذُنَ بِالأُذُنِ﴾.
-t: Muhammed, kısasın uygulandığı baş yaralarında erkekle kadın arasında kısas uygulanacağını açıkça söyler. Baş yarasında yarar yok edilmez, yalnız kusur verilir; bunda ikisi eşittir. Uzuvda ise yarar yok edilir; bunda ikisi farklıdır. Diyetleri eşit olduğu için Müslümanla zimmî arasında uygulanır. Eksiklik iki çeşittir: Çolaklık gibi görülen eksiklik; tamın eksiğe karşı alınmasını engeller, eksiğin tama karşı alınmasını engellemez.
-t: ¶Hüküm yoluyla eksiklik; sağla sol gibidir, iki uzuvdan her birinin ötekine karşı alınmasını engeller. Parmaklar da ancak benzeriyle kesilir: sağ sağa, sol sola karşı. Göz de sağ sağa, sol sola karşı; köpek dişi köpek dişine, ön diş ön dişe, azı azıya karşıdır. Üstteki alttakine karşı alınmaz. Kısas eşitliği bildirir; eşitlik ancak yararda, değerde ve uzuvda eşit olmakla olur.
-t: ¶Benzerlerini buna kıyas et. Başkası elini eklemden keserse, geçtiği gibi, onun da eli kesilir. Elin büyüklüğüne, küçüklüğüne bakılmaz; elin yararı bununla değişmez. Ayak ve burnun yumuşağı gibi, eklemden kesilen her uzuv da böyledir. Kulak da kulağa karşıdır; kesmede ikisinin denkliği mümkündür. Allah Teâlâ, “Burna burun, kulağa kulak” buyurur.
-k: Kesme **kolun ortasından** ise kısas yoktur; kemik kırılmıştır, onun ölçüsü yoktur.[^1]
-or: 5:45 | والانف بالانف والاذن بالاذن | Bu iki uzuvda kısası açıkça anar.
-ky: هن 4/450 | kol ortası
-bs: Dil, zeker, dudak, kemik ve diş
-p: قَالَ: (وَلَا قِصَاصَ فِي اللِّسَانِ وَلَا فِي الذَّكَرِ إِلَّا أَنْ تُقْطَعَ الْحَشَفَةُ)؛ لِأَنَّ كُلَّ وَاحِدٍ مِنْهُمَا يَنْقَبِضُ وَيَنْبَسِطُ فَلَا يُمْكِنُ الْمُمَاثَلَةُ بَيْنَهُمَا فِي الْقَطْعِ فَلَا قِصَاصَ، بِخِلَافِ مَا إِذَا قَطَعَ الْحَشَفَةَ فَإِنَّهُ مَعْلُومٌ كَالْمَفْصِلِ، وَلَوْ قَطَعَ بَعْضَهَا وَبَعْضَ الذَّكَرِ فَلَا قِصَاصَ لِتَعَذُّرِ الْمُسَاوَاةِ. أَمَّا الْأُذُنُ لَا تَنْقَبِضُ فَيُمْكِنُ الْمُمَاثَلَةُ سَوَاءٌ قَطَعَهَا أَوْ بَعْضَهَا.
-p: وَأَمَّا الشَّفَةُ إِنْ قَطَعَهَا جَمِيعَهَا وَجَبَ الْقِصَاصُ لِإِمْكَانِ الْمُسَاوَاةِ، وَإِنْ قَطَعَ بَعْضَهَا لَا قِصَاصَ لِتَعَذُّرِهَا. قَالَ: (وَلَا قِصَاصَ فِي عَظْمٍ إِلَّا السِّنَّ) رُوِيَ ذَلِكَ عَنْ عُمَرَ وَابْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُمَا وَلِأَنَّ الْمُمَاثَلَةَ مُتَعَذِّرَةٌ فِيمَا سِوَاهُ مِنَ الْعِظَامِ؛ لِأَنَّهُ إِذَا كُسِرَ مَوْضِعٌ يَنْكَسِرُ مَوْضِعٌ آخَرُ لِأَنَّهُ أَجْوَفُ كَالْقَارُورَةِ مُمْكِنَةٌ فِي السِّنِّ، قَالَ - تَعَالَى -: ﴿وَالسِّنَّ بِالسِّنِّ﴾.
-t: Müellif dedi ki: {Dilde ve zekerde kısas yoktur; ancak sünnet yeri kesilirse vardır.} İkisi de büzülür ve uzar; aralarında kesmede denklik mümkün olmaz, kısas yoktur. Sünnet yerini kesmek böyle değildir; eklem gibi bellidir. Onun bir kısmını veya zekerin bir kısmını keserse, eşitlik mümkün olmadığı için, kısas yoktur. Kulak ise büzülmez; tamamını da bir kısmını da kesse denklik mümkündür.
-t: ¶Dudağın tamamını keserse, eşitlik mümkün olduğu için, kısas gerekir. Bir kısmını keserse, mümkün olmadığı için, kısas yoktur. Müellif dedi ki: {Diş dışında kemikte kısas yoktur.} Bu, Ömer ve İbn Mesud’dan rivayet edilir. Diş dışındaki kemiklerde denklik mümkün değildir; bir yeri kırılınca başka yeri de kırılır, cam şişe gibi içi boştur. Dişte ise mümkündür. Allah Teâlâ, “Dişe diş” buyurur.
-k: Fetva metni de kökünden kesilmede kısas olmamasıyla **fetva verildiğini** nakleder, Kādîhân’ın aksini kesin söylediğini ekler.[^1]
-kd: Dil ve zekerde kısas olmaması **zâhir rivayettir** ve et-Tashîh bunu sahih sayar; Ebû Yûsuf’tan, kökünden kesilirse kısas gerektiği nakledilir.[^2]
-dk: Kemikte kısas olmadığı sözü Ömer’den **bu lafızla** gelmez; “kemiklerde kısas uygulamayız” sözü gelir. Tahrîcciler İbn Mesud’dan bir rivayet bulamamıştır.[^3]
-or: 5:45 | والسن بالسن | Dişi öteki kemiklerden ayırır.
-ky: رد 6/554 | fetva
-ky: تص 385 | dil, zeker
-ky: عر 4/89 | kemik
-bs: Diş ve göz nasıl kısas edilir?
-p: (فَإِنْ قَلَعَ يُقْلَعُ) سِنُّهُ. (وَإِنْ كُسِرَ يُبْرَدُ بِقَدْرِهِ) تَحْقِيقًا لِلْمُسَاوَاةِ، حَتَّى لَوْ كَانَ السِّنُّ بِحَالٍ لَا يُمْكِنُ بَرْدُهُ لَا قِصَاصَ، وَتَجِبُ الدِّيَةُ فِي مَالِهِ، وَلَا اعْتِبَارَ بِالْكِبَرِ وَالصِّغَرِ لِاسْتِوَائِهِمَا فِي الْمَنْفَعَةِ. قَالَ: (وَلَا قِصَاصَ فِي الْعَيْنِ) لِتَعَذُّرِ الْمُسَاوَاةِ. (إِلَّا أَنْ يَذْهَبَ ضَوْءُهَا وَهِيَ قَائِمَةٌ) فَيُمْكِنُ الْقِصَاصُ.
-p: (بِأَنْ يُوضَعَ عَلَى وَجْهِهِ قُطْنٌ رَطْبٌ وَتُقَابَلُ عَيْنُهُ بِالْمِرْآةِ الْمُحْمَاةِ حَتَّى يَذْهَبَ ضَوْءُهَا)، رُوِيَ ذَلِكَ عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ وَغَيْرِهِ مِنَ الصَّحَابَةِ؛ لِأَنَّهُ طَرِيقٌ إِلَى اسْتِيفَاءِ الْقِصَاصِ فَيُسْلَكُ. وَعَنْ أَبِي يُوسُفَ: لَا قِصَاصَ فِي الْأَحْوَلِ لِأَنَّهُ نَقْصٌ فِي الْعَيْنِ كَالشَّلَلِ فِي الْيَدِ. قَالَ: (وَلَا تُقْطَعُ الْأَيْدِي بِالْيَدِ) وَقَدْ بَيَّنَّاهُ.
-t: {Dişi sökerse} onun dişi de {sökülür. Kırarsa o kadarı törpülenir}, eşitlik sağlansın diye. Diş törpülenemeyecek hâldeyse kısas yoktur, diyet onun malından vâcip olur. Büyüklüğe küçüklüğe bakılmaz; yararda eşittirler. Müellif dedi ki: {Gözde kısas yoktur}; eşitlik mümkün değildir. {Ancak göz yerinde dururken ışığı giderse vardır}, kısas mümkündür.
-t: ¶{Yüzüne ıslak pamuk konur ve gözüne kızdırılmış ayna tutulur, sonunda ışığı gider.} Bu, Ali’den ve başka sahâbîlerden rivayet edilir; kısası uygulamaya götüren bir yoldur, tutulur. Ebû Yûsuf’tan, şaşı gözde kısas olmadığı nakledilir; bu, eldeki çolaklık gibi gözde bir eksikliktir. Müellif dedi ki: {Bir ele karşı eller kesilmez}, bunu açıkladık.
-k: Göz **çıkarılırsa** kısas yoktur; çıkarmada denklik sağlanamaz.[^1]
-kd: Dişi söken için ikinci görüş, dişin **ete kadar törpülenmesidir**; sökülürken diş eti bozulabilir. Fetva metni bununla fetva verildiğini nakleder.[^2]
-tb: Hangi uzuvda kısas var?
-| Uzuv | Kısas |
-| El, ayak, eklemden | Var |
-| Kolun ortası | Yok |
-| Burun yumuşağı, kulak | Var |
-| Dudağın tamamı | Var |
-| Dil | Yok |
-| Diş | Var |
-| Başka kemik | Yok |
-| Göz çıkarılırsa | Yok |
-| Yalnız ışığı giderse | Var |
-ky: هن 4/449 | gözün çıkarılması
-ky: رد 6/552 | sökülen diş
-oz: Uzuvda kısas için diyet, yarar ve yer eşitliği aranır.
-oz: Eklemden olmayan kesmede kısas yoktur.
-oz: Müslümanla zimmînin uzuvları birbirine kısas edilir.
-oz: Kısas mümkün olmayınca diyet gerekir.
-al: Erkek, kadının elini kasten kesti. | Kısas yok, diyet gerekir.
-al: Sol eli kesen kişinin sağ eli kesilir mi? | Hayır.
-al: Büyük elli biri küçük elli birinin elini kesti. | Kısas uygulanır.
-al: Kaburgasını kırdı. | Kısas yok.
-s: Uzuv niçin candan ayrılır? | Mal gibi sayılır | Önemsizdir | Yenilenir | Gizlidir || Bu yüzden değerlerin eşitliği aranır.
-s: Kulakta kısmî kesmede niçin kısas vardır? | Büzülmez | Kemiktir | Küçüktür | Tektir || Denklik ölçülebilir.
-s: Dişte niçin kısas vardır? | Sökülür ve törpülenir | Kemik değildir | Yeniden çıkar | Beyazdır || Denklik mümkündür, âyet de onu anar.
-s: Köleler arasında niçin uygulanmaz? | Değerleri tahminîdir | Mal değildirler | Çocukturlar | Azdırlar || Tahminle kısas sabit olmaz.
+# 5-026
+## الْأَصَابِعُ وَالْأَسْنَانُ وَالشَّعْرُ | Kirpik, parmak, diş ve saç
+g: Bir parmağın, bir boğumun, bir dişin diyeti ne kadardır? Sökülen diş yeniden çıkarsa ne olur? Saç ve sakalda diyet var mıdır?
+bs: Dört ve on tane olan uzuvlar
+p: قَالَ: (وَمَا فِيهِ أَرْبَعَةٌ فَفِي أَحَدِهَا رُبْعُ الدِّيَةِ)، وَهِيَ أَشْفَارُ الْعَيْنَيْنِ وَأَهْدَابُهَا؛ لِأَنَّهُ يُفَوِّتُ بِهِ الْجَمَالَ عَلَى الْكَمَالِ وَجِنْسِ الْمَنْفَعَةِ، وَهُوَ دَفْعُ الْقَذَى عَنِ الْعَيْنِ، فَإِنْ قَطَعَ الْأَشْفَارَ وَحْدَهَا وَلَيْسَ فِيهَا أَهْدَابٌ فَفِيهَا الدِّيَةُ وَفِي أَحَدِهَا رُبْعُ الدِّيَةِ، وَكَذَلِكَ الْأَهْدَابُ، وَإِنْ قَطَعَهَا مَعًا فِدْيَةٌ وَاحِدَةٌ لِأَنَّهَا كَعُضْوٍ وَاحِدٍ كَالْمَارِنِ مَعَ الْأَنْفِ.
+p: قَالَ: (وَفِي كُلِّ أُصْبُعٍ عُشْرُ الدِّيَةِ) يَعْنِي مِنْ أَصَابِعِ الْيَدَيْنِ وَالرِّجْلَيْنِ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فِي كُلِّ أُصْبُعٍ عَشْرٌ مِنَ الْإِبِلِ» وَالْأَصَابِعُ كُلُّهَا سَوَاءٌ، وَفِي قَطْعِ الْكُلِّ تَفْوِيتُ جِنْسِ الْمَنْفَعَةِ فَتَجِبُ دِيَةٌ كَامِلَةٌ وَهِيَ عَشْرٌ فَيُقْسَمُ عَلَيْهَا.
+p: (وَتُقْسَمُ) دِيَةُ الْأُصْبُعِ. (عَلَى مَفَاصِلِهَا) فَمَا فِيهَا مَفْصِلَانِ فَفِي أَحَدِهِمَا نِصْفُ دِيَتِهَا، وَمَا فِيهَا ثَلَاثُ مَفَاصِلَ فَفِي أَحَدِهَا ثُلُثُهَا اعْتِبَارًا بِانْقِسَامِ دِيَةِ الْيَدِ عَلَى أَصَابِعِهَا. قَالَ: (وَالْكَفُّ تَبَعٌ لِلْأَصَابِعِ) لِأَنَّ مَنْفَعَةِ الْبَطْشِ بِالْأَصَابِعِ وَالدِّيَةِ وَجَبَتْ بِتَفْوِيتِ الْمَنْفَعَةِ.
+t: Müellif dedi ki: {Dört tane olanın birinde diyetin dörtte biri vardır.} Bunlar göz kapaklarının kenarları ve kirpikleridir. Onunla güzellik bütünüyle ve bir yarar cinsi, gözden çöpü uzaklaştırmak, yok olur. Yalnız kirpiksiz kenarları keserse onlarda diyet, birinde dörtte bir vardır; kirpikler de böyledir. İkisini birlikte keserse bir diyet vardır; burunla yumuşağı gibi tek uzuv sayılırlar.
+t: ¶Müellif dedi ki: {Her parmakta diyetin onda biri vardır}; el ve ayak parmaklarını kasteder. Hz. Peygamber, “Her parmakta on deve vardır” buyurur. Parmakların hepsi eşittir. Hepsinin kesilmesinde yarar cinsini yok etmek vardır, tam diyet vâciptir. Parmaklar ondur, diyet onlara bölünür.
+t: ¶Parmağın diyeti {boğumlarına bölünür.} İki boğumlu olanın birinde diyetinin yarısı, üç boğumlu olanın birinde üçte biri vardır; elin diyetinin parmaklarına bölünmesine bakılır. Müellif dedi ki: {El ayası parmaklara tâbidir}; kavrama yararı parmaklarladır, diyet de yararı yok etmekle vâcip olmuştur.
+k: Başparmak **iki boğumludur**; bir boğumu beş deve eder, öteki parmaklarda bir boğum onun üçte ikisidir.[^1]
+hd: ahmed | فِي كُلِّ إِصْبَعٍ عَشْرٌ مِنَ الْإِبِلِ وَفِي كُلِّ سِنٍّ خَمْسٌ مِنَ الْإِبِلِ | Parmak ve dişin payını birlikte bildirir.
+ky: رد 6/578 | başparmak
+bs: Diş
+p: قَالَ: (وَفِي كُلِّ سِنٍّ نِصْفُ عُشْرِ الدِّيَةِ)، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «وَفِي كُلِّ سِنٍّ خَمْسٌ مِنَ الْإِبِلِ»، وَالْأَسْنَانُ كُلُّهَا سَوَاءٌ الثَّنَايَا وَالْأَنْيَابُ وَالْأَضْرَاسُ لِإِطْلَاقِ الْحَدِيثِ، وَاسْمِ السِّنِّ، يَتَنَاوَلُ الْكُلَّ فَيَجِبُ فِي الْأَسْنَانِ دِيَةٌ وَثَلَاثَةُ أَخْمَاسِ دِيَةٍ؛ لِأَنَّ الْأَسْنَانَ اثْنَانِ وَثَلَاثُونَ سِنًّا، عِشْرُونَ ضِرْسًا وَأَرْبَعَةُ أَنْيَابٍ وَأَرْبَعُ ضَوَاحِكَ وَأَرْبَعُ ثَنَايَا.
+p: وَأَسْنَانُ الْكَوْسَجِ قَالُوا ثَمَانِيَةٌ وَعِشْرُونَ فَيَجِبُ دِيَةً وَخُمُسَا دِيَةٍ، وَهَذَا غَيْرُ جَارٍ عَلَى قِيَاسِ الْأَعْضَاءِ إِلَّا أَنَّ الْمَرْجِعَ فِيهَا إِلَى النَّصِّ. قَالَ: (فَإِنْ قَلَعَهَا فَنَبَتَتْ أُخْرَى مَكَانَهَا سَقَطَ الْأَرْشُ) لِزَوَالِ سَبَبِهِ، وَلَوْ أَعَادَ الْمَقْلُوعَةَ إِلَى مَكَانِهَا فَنَبَتَتْ فَعَلَيْهِ الْأَرْشُ وَكَذَلِكَ الْأُذُنُ؛ لِأَنَّهَا لَا تَعُودُ إِلَى الْحَالَةِ الْأُولَى فِي الْمَنْفَعَةِ وَالْجَمَالِ، وَالْمَقْلُوعُ لَا يَنْبُتُ ثَانِيًا؛
+p: لِأَنَّهُ لَا يَلْتَزِقُ بِالْعُرُوقِ وَالْعَصَبِ فَكَانَ وُجُودُ هَذَا النَّبَاتِ وَعَدَمُهُ سَوَاءٌ حَتَّى لَوْ قَلَعَهُ إِنْسَانٌ لَا شَيْءَ عَلَيْهِ، وَلَوِ اسْوَدَّتِ السِّنُّ مِنَ الضَّرْبَةِ أَوِ احْمَرَّتْ أَوِ اخْضَرَّتْ فَفِيهَا الْأَرْشُ كَامِلًا؛ لِأَنَّهَا تَبْطُلُ مَنْفَعَتُهَا إِذَا اسْوَدَّتْ فَإِنَّهَا تَتَنَاثَرُ وَيَفُوتُ بِذَلِكَ الْجَمَالُ كَامِلًا، وَلَوِ اصْفَرَّتْ فَعَنْ أَبِي حَنِيفَةَ حُكُومَةُ عَدْلٍ؛
+p: لِأَنَّ الصُّفْرَةَ لَا تَذْهَبُ مَنْفَعَتُهَا بَلْ تُوجِبُ نُقْصَانَهَا فَتَجِبُ الْحُكُومَةُ، وَلَوْ ضَرَبَ سِنًّا فَتَحَرَّكَ يَنْتَظِرُ بِهِ حَوْلًا لِاحْتِمَالٍ أَنَّهَا تَشْتَدُّ، وَإِنْ سَقَطَ أَوْ حَدَثَ فِيهِ صِفَةٌ مِمَّا ذَكَرْنَا وَجَبَ فِيهَا مَا قُلْنَا؛ لِأَنَّ الْجِنَايَاتِ تُعْتَبَرُ فِيهَا حَالُ الِاسْتِقْرَارِ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «يُسْتَأْنَ بِالْجِرَاحِ حَتَّى يَبْرَأَ»، وَلِأَنَّهَا إِذَا لَمْ تَسْتَقِرَّ لَا يُعْلَمُ الْوَاجِبُ فَلَا يَجُوزُ الْقَضَاءُ.
+t: Müellif dedi ki: {Her dişte diyetin yirmide biri vardır.} Hz. Peygamber, “Her dişte beş deve vardır” buyurur. Hadis mutlak olduğu için ön dişler, köpek dişleri ve azılar, dişlerin hepsi eşittir. “Diş” adı hepsini içine alır. Dişlerde bir diyet ve diyetin beşte üçü vâcip olur; dişler otuz ikidir: yirmi azı, dört köpek dişi, dört küçük azı ve dört ön diş.
+t: ¶Köse olanın dişleri için “yirmi sekizdir” dediler; bir diyet ve diyetin beşte ikisi vâcip olur. Bu, uzuvların kıyasına uymaz, fakat bunda başvurulacak yer nastır. Müellif dedi ki: {Onu söker, yerine başkası çıkarsa bedel düşer}; sebebi kalkmıştır. Sökülmüşü yerine koyar da tutarsa ona bedel düşer. Kulak da böyledir; yarar ve güzellikte ilk hâline dönmez, sökülen yeniden tutmaz;
+t: ¶damarlara ve sinirlere yapışmaz. Bu tutmanın varlığı yokluğu birdir; biri onu sökse ona bir şey düşmez. Diş darbeden kararsa, kızarsa veya yeşerse onda bedel tam olarak vardır; kararınca yararı bozulur, dökülür, güzellik de bütünüyle gider. Sararırsa Ebû Hanîfe’den bilirkişi takdiri nakledilir;
+t: ¶sarılık yararını gidermez, eksiltir, takdir vâcip olur. Dişe vurur, diş sallanırsa bir yıl beklenir; sağlamlaşma ihtimali vardır. Düşerse veya onda andığımız niteliklerden biri ortaya çıkarsa dediğimiz vâcip olur. Cinayetlerde yerleşme hâline bakılır; Hz. Peygamber, “Yaralarda iyileşinceye kadar beklenir” buyurur. Yerleşmeyince vâcip olan bilinmez, hüküm vermek câiz olmaz.
+k: Yerine çıkan dişte iki imam **tam bedeli** gerekli görür; yeni diş ayrı bir nimettir.[^1]
+k: Kararan dişte, çiğneme yararı gitmiş veya diş konuşurken görünüyorsa **tam diyet**, değilse bilirkişi takdiri gerekir.[^2]
+kd: et-Tashîh, bütün dişlere tek diyet diyenleri **yanılmış** sayar: otuz iki dişte bir tam ve beşte üç diyet, on altı bin dirhem gerekir.[^3]
+ky: هن 4/469 | yeniden çıkan
+ky: رد 6/585 | kararma
+ky: تص 388 | bütün dişler
+bs: Saç, sakal ve kaş
+p: قَالَ: (وَفِي شَعْرِ الرَّأْسِ إِذَا حُلِقَ فَلَمْ يَنْبُتِ الدِّيَةَ، وَكَذَلِكَ اللِّحْيَةُ وَالْحَاجِبَانِ وَالْأَهْدَابُ)، أَمَّا الْحَاجِبَانِ وَالْأَهْدَابُ فَلِمَا مَرَّ، وَأَمَّا اللِّحْيَةُ فَلِأَنَّ فِيهَا جَمَالًا كَامِلًا لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِنَّ مَلَائِكَةَ سَمَاءِ الدُّنْيَا تَقُولُ: سُبْحَانَ مَنْ زَيَّنَ الرِّجَالَ بِاللِّحَى وَالنِّسَاءَ بِالذَّوَائِبِ».
+p: وَعَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ: أَنَّهُ أَوْجَبَ فِي شَعْرِ الرَّأْسِ إِذَا حُلِقَ فَلَمْ يَنْبُتْ دِيَةً كَامِلَةً، وَكَذَلِكَ قَالَ فِي اللِّحْيَةِ. وَكَانَ أَبُو جَعْفَرٍ الْهِنْدُوَانِيُّ يَقُولُ فِي اللِّحْيَةِ: إِنَّمَا تَجِبُ الدِّيَةُ إِذَا كَانَتْ كَامِلَةً يَتَجَمَّلُ بِهَا، أَمَّا إِذَا كَانَتْ طَاقَاتٍ مُتَفَرِّقَةٍ لَا يُتَجَمَّلُ بِهَا فَلَا شَيْءَ فِيهَا، وَإِنْ كَانَتْ غَيْرَ مُتَفَرِّقَةٍ لَا يُتَجَمَّلُ بِهَا وَلَيْسَتْ مِمَّا تَشِينُ فَفِيهَا حُكُومَةُ عَدْلٍ.
+t: Müellif dedi ki: {Tıraş edilip bitmeyen saçta diyet vardır; sakal, iki kaş ve kirpikler de böyledir.} Kaşlar ve kirpikler geçtiği için böyledir. Sakalda ise tam bir güzellik vardır. Hz. Peygamber, “Dünya göğünün melekleri, ‘Erkekleri sakallarla, kadınları saç örgüleriyle süsleyeni tesbih ederiz’ der” buyurur.
+t: ¶Ali’nin, tıraş edilip bitmeyen saçta tam diyeti gerekli gördüğü, sakalda da böyle dediği nakledilir. Ebû Ca‘fer el-Hindüvânî sakal hakkında şöyle derdi: Diyet, sakal tam ve onunla süslenilen bir sakalsa vâcip olur. Süslenilmeyen dağınık teller ise bir şey yoktur. Dağınık değil, fakat onunla süslenilmiyor ve çirkin de göstermiyorsa bilirkişi takdiri vardır.
+k: Mâlik ve Şâfiî saç, sakal ve kaşta **bilirkişi takdiri** der; bunlar insanda fazlalıktır.[^1]
+k: Saçın bitmesi için **bir yıl** beklenir; yıl içinde yaralı ölürse bir şey gerekmez. Saçta kısas yoktur.[^2]
+tb: Paylar (tam diyet 100 deve)
+| Ne gitti? | Deve |
+| Bir parmak | 10 |
+| Başparmak boğumu | 5 |
+| Bir diş | 5 |
+| Bir göz kapağı kenarı | 25 |
+| Saçın tamamı | 100 |
+ky: هن 4/462 | Mâlik, Şâfiî
+ky: رد 6/577 | bir yıl
+oz: Diyet, uzvun sayısına bölünür.
+oz: Parmaklar ve dişler kendi aralarında eşittir.
+oz: Bütün dişlerin diyeti candan fazladır; ölçü nastır.
+oz: Saç ve sakalda diyet, yeniden bitmezse gerekir.
+al: Serçe parmağıyla başparmağın diyeti farklı mı? | Hayır, onar deve.
+al: Vurduğu diş sallanıyor. | Bir yıl beklenir.
+al: Dişim söküldü, yerine koydum, tuttu. | Söken yine bedel öder.
+al: Kazıdığı sakal altı ayda bitti. | Diyet gerekmez.
+s: El ayasına niçin ayrıca diyet yoktur? | Parmaklara tâbidir | Etsizdir | Küçüktür | Gizlidir || Kavrama parmaklarladır.
+s: Dişlerin toplamı niçin candan fazladır? | Nas her dişe beş deve der | Dişler çoktur | Pahalıdır | Kemiktir || Kıyasa uymaz, nassa uyulur.
+s: Niçin bir yıl beklenir? | Zararın yerleşmesi için | Günah için | Tanık için | Mal için || Yerleşmeden vâcip olan bilinmez.
+s: Yerine diş çıkınca bedel niçin düşer? | Sebep kalkar | Yıl geçer | Affeder | Çocuktur || Zarar mânen yok olmuştur.
 
-# 5-022
-## تَعَدُّدُ الْجِنَايَةِ وَالْخِيَارُ | Sakat el, birden çok cinayet
-g: Sağlam eli kesenin kendi eli sakatsa ne yapılır? Baş yarası birinin başında büyük, ötekinin başında küçük yer tutarsa? Önce elini kesip sonra öldüren iki ceza mı görür?
-bs: Kısas mümkün olmayınca diyet
-p: (وَتَجِبُ الدِّيَةُ) لِأَنَّهُ مَتَى تَعَذَّرَ الْقِصَاصُ تَجِبُ الدِّيَةُ لِئَلَّا تَخْلُوَ الْجِنَايَةُ عَنْ مُوجَبٍ. قَالَ: (وَمَنْ قَطَعَ يَمِينَيْ رَجُلَيْنِ قَطَعَا يَمِينَهُ وَأَخَذَا مِنْهُ دِيَةَ الْأُخْرَى بَيْنَهُمَا) لِأَنَّهُمَا اسْتَوَيَا فِي سَبَبِ الِاسْتِحْقَاقِ كَالْغُرَمَاءِ فِي التَّرِكَةِ. (فَإِنْ قَطَعَهَا أَحَدُهُمَا مَعَ غَيْبَةِ الْآخَرِ فَلِلْآخَرِ دِيَةُ يَدِهِ) لِأَنَّ الْحَاضِرَ اسْتَوْفَى حَقَّهُ وَبَقِيَ حَقُّ الْغَائِبِ وَتَعَذَّرَ اسْتِيفَاءُ الْقِصَاصِ فَيُصَارُ إِلَى الدِّيَةِ.
-t: {Diyet vâcip olur}; kısas mümkün olmayınca, cinayet karşılıksız kalmasın diye, diyet vâciptir. Müellif dedi ki: {İki adamın sağ ellerini kesenin sağ elini ikisi keser ve ondan öbür elin diyetini aralarında bölüşmek üzere alır.} Terekede alacaklılar gibi, hak etme sebebinde eşittirler. {Biri, öteki yokken onu keserse ötekine kendi elinin diyeti düşer}; hazır olan hakkını almış, gâibin hakkı kalmıştır. Kısası uygulamak mümkün değildir, diyete geçilir.
-k: Şâfiî’ye göre elleri **sırayla** kesmişse ilkinin hakkı olarak kesilir; birlikte kesmişse kura çekilir.[^1]
-ky: هن 4/452 | sırayla kesme
-bs: Kesenin eli sakatsa
-p: قَالَ: (وَإِذَا كَانَ الْقَاطِعُ أَشَلَّ أَوْ نَاقِصَ الْأَصَابِعِ، فَالْمَقْطُوعُ إِنْ شَاءَ قَطَعَ الْمَعِيبَةَ، وَإِنْ شَاءَ أَخَذَ دِيَةَ يَدِهِ) لِأَنَّهُ تَعَذَّرَ اسْتِيفَاءُ حَقِّهِ كَمَلاً، فَإِنْ رَضِيَ بِدُونِ حَقِّهِ أَخَذَهُ وَلَا شَيْءَ لَهُ غَيْرُهُ، وَإِنْ شَاءَ أَخَذَ الْعِوَضَ وَهُوَ الْأَرْشُ، كَمَنْ غَصَبَ مِثْلِيًّا فَأَتْلَفَهُ ثُمَّ انْقَطَعَ عَنْ أَيْدِي النَّاسِ،
-p: فَلِلْمَالِكِ أَنْ يَأْخُذَ الْقِيمَةَ كَذَا هَذَا، وَلَوْ سَقَطَتِ الْيَدُ الْمَعِيبَةُ أَوْ قُطِعَتْ ظُلْمًا فَلَا شَيْءَ عَلَيْهِ لِتَعَيُّنِ حَقِّهِ فِي الْقِصَاصِ، وَإِنَّمَا يَصِيرُ مَالًا بِاخْتِيَارِهِ فَيَسْقُطُ بِفَوَاتِ مَحَلِّهِ، وَلَوْ قُطِعَتْ فِي قِصَاصٍ أَوْ سَرِقَةٍ فَعَلَيْهِ الْأَرْشُ لِأَنَّهُ أَوْفَى بِهَا حَقًّا مُسْتَحَقًّا عَلَيْهِ فَهِيَ سَالِمَةٌ لَهُ مَعْنًى.
-t: Müellif dedi ki: {Kesen çolaksa veya parmakları eksikse, eli kesilen dilerse sakat eli keser, dilerse kendi elinin diyetini alır.} Hakkını tam olarak almak mümkün değildir. Hakkından azına râzı olursa onu alır, ona başka bir şey yoktur. Dilerse karşılığını, yani yaralama bedelini alır. Bu, misli olan bir malı gasp edip telef eden, sonra o malın halkın elinde kalmaması gibidir;
-t: ¶mâliki onun değerini alabilir, bu da böyledir. Sakat el kendiliğinden düşerse veya haksız olarak kesilirse ona bir şey düşmez; hakkı kısasta belirlenmişti, ancak seçmesiyle mala dönerdi, yeri kalmayınca düşer. Kısasla veya hırsızlıktan dolayı kesilirse ona yaralama bedeli düşer; onunla üzerindeki bir hakkı ödemiştir, el mânen kendisine kalmış gibidir.
-k: El kısas veya hırsızlık dışında **haksız** kesilirse hakkın düşmesi, onun kısasta belirlenmiş olmasındandır.[^1]
-kd: Çolak elden **yararlanılmıyorsa** seçim yoktur, tam diyet gerekir; fetva buna göredir.[^2]
-ky: هن 4/450 | hakkın düşmesi
-ky: رد 6/555 | yararsız el
-bs: Baş yarasının ölçüsü
-p: (وَكَذَلِكَ لَوْ كَانَ رَأْسُ الشَّاجِّ أَصْغَرَ) لِأَنَّهُ تَعَذَّرَ اسْتِيفَاءُ حَقِّهِ كَمَلاً لِأَنَّهُ إِنْ أَخَذَ بِقَدْرِ شَجَّتِهِ مِسَاحَةً يَتَعَدَّى إِلَى غَيْرِ حَقِّهِ؛ لِأَنَّهُ إِذَا شَجَّ مَا بَيْنَ قَرْنَيْهِ وَمَا بَيْنَ قَرْنَيِ الشَّاجِّ أَقَلَّ مِسَاحَةً، فَإِذَا اسْتَوْفَى مِقْدَارَ شَجَّتِهِ وَهُوَ إِنَّمَا يَسْتَحِقُّ مَا بَيْنَ قَرْنَيْهِ فَقَدْ تَعَدَّى إِلَى غَيْرِ حَقِّهِ فَيَتَخَيَّرُ كَمَا قُلْنَا.
-p: (وَلَوْ كَانَ رَأْسُ الشَّاجِّ أَكْبَرَ فَالْمَشْجُوجُ إِنْ شَاءَ أَخَذَ بِقَدْرِ شَجَّتِهِ، وَإِنْ شَاءٍ أَخَذَ أَرْشَهَا)؛ لِأَنَّهُ لَوْ أَخَذَ مَا بَيْنَ قَرْنَيِ الشَّاجِّ يَزْدَادُ شَيْنُ الشَّاجِّ بُطُولِ الشَّجَّةِ، وَلَيْسَ لَهُ ذَلِكَ فَيَتَخَيَّرُ لِمَا مَرَّ، وَكَذَلِكَ إِذَا اسْتَوْعَبَتِ الشَّجَّةُ مِنْ جَبْهَتِهِ إِلَى قَفَاهُ، وَلَا يَبْلُغُ قَفَا الشَّاجِّ يُخَيَّرُ كَمَا قُلْنَا.
-t: {Yaralayanın başı daha küçükse de böyledir.} Hakkını tam olarak almak mümkün değildir. Yarasının ölçüsü kadar alsa hakkından başkasına geçer: Onun iki alın köşesi arasını yarmıştır, yaralayanın iki köşesi arası daha azdır. Yarası kadarını alırsa, hakkı yalnız iki köşe arasıyken, hakkının dışına geçmiş olur; dediğimiz gibi seçim hakkı vardır.
-t: ¶{Yaralayanın başı daha büyükse, yaralanan dilerse yarası kadarını alır, dilerse bedelini alır.} Yaralayanın iki köşesi arasını alsa yaranın uzunluğuyla onun kusuru artar, buna hakkı yoktur; geçtiği gibi seçer. Yara alnından ensesine kadar uzayıp yaralayanın ensesine ulaşmıyorsa da, dediğimiz gibi, seçer.
-k: Yarasını yaparken **hangi yandan isterse** oradan başlar.[^1]
-ky: هن 4/450 | başlama yeri
-bs: Kesme ve öldürme bir araya gelirse
-p: قَالَ: (وَمَنْ قَطَعَ يَدَ رَجُلٍ خَطَأٍ ثُمَّ قَتَلَهُ عَمْدًا قَبْلَ الْبُرْءِ أَوْ خَطَأٍ بَعْدَهُ، أَوْ قَطَعَ يَدَهُ عَمْدًا ثُمَّ قَتَلَهُ خَطَأً أَوْ عَمْدًا بَعْدَ الْبُرْءِ أَخَذَ بِالْأَمْرَيْنِ) وَالْأَصْلُ فِيهِ أَنَّهُ مَتَى أَمْكَنَ الْجَمْعُ بَيْنَ الْجِرَاحَاتِ تُجْمَعُ؛
-p: لِأَنَّ الْقَتْلَ غَالِبًا إِنَّمَا يَقَعُ بِجِرَاحَاتٍ مُتَعَاقِبَةٍ، فَلَوِ اعْتَبَرْنَا كُلَّ جِرَاحَةٍ عَلَى حِدَةٍ أَدَّى إِلَى الْحَرَجِ، وَإِذَا لَمْ يُمْكِنُ يُعْطَى كُلُّ جِرَاحَةٍ حُكْمُهَا، وَفِي هَذِهِ الْمَسَائِلِ تَعَذَّرَ الْجَمْعُ. أَمَّا الْأَوَّلُ فَلِتَغَايُرِ الْفِعْلَيْنِ وَتَغَايُرِ حُكْمِهِمَا، وَكَذَلِكَ الثَّالِثَةُ.
-p: وَأَمَّا الثَّانِيَةُ وَالرَّابِعَةُ فَلِتَخَلُّلِ الْبُرْءِ بَيْنَهُمَا وَأَنَّهُ قَاطِعٌ لِلسَّرَايَةِ حَتَّى لَوْ لَمْ يَتَخَلَّلْ بَيْنَهُمَا بُرْءٌ يَجْمَعُ بَيْنَهُمَا وَيُكْتَفَى بِدِيَةٍ وَاحِدَةٍ فِي الْخَطَأَيْنِ، وَكَذَلِكَ عِنْدَهُمَا فِي الْعَمْدَيْنِ بِأَنْ قَطَعَ يَدَهُ عَمْدًا، ثُمَّ قَتَلَهُ عَمْدًا قَبْلَ الْبُرْءِ يُجْمَعُ بَيْنَهُمَا وَيُقْتَلُ وَلَا يُقْطَعُ؛ لِأَنَّ الْفِعْلَ مُتَّحِدٌ وَلَمْ يَتَخَلَّلِ الْبُرْءَ فَيُجْمَعُ بَيْنَهُمَا كَمَا فِي الْخَطَأِ.
-p: وَقَالَ أَبُو حَنِيفَةَ: إِنْ شَاءَ الْإِمَامُ قَالَ لَهُمْ: اقْطَعُوهُ ثُمَّ اقْتُلُوهُ، وَإِنْ شَاءَ قَالَ لَهُمْ: اقْتُلُوهُ؛ لِأَنَّ الْجَمْعَ مُتَعَذِّرٌ لِأَنَّ الْوَاجِبَ الْقَوَدُ وَهُوَ يَعْتَمِدُ الْمُسَاوَاةَ وَذَلِكَ بِأَنْ يَكُونَ الْقَطْعُ بِالْقَطْعِ وَالْقَتْلُ بِالْقَتْلِ فَتَعَذَّرَ الْجَمْعُ، أَوْ لِأَنَّ الْقَتْلَ يَمْنَعُ إِضَافَةَ السَّرَايَةِ إِلَى الْقَطْعِ، أَلَا تَرَى أَنَّهُمَا لَوْ وَجَدَا مِنْ شَخْصَيْنِ يَجِبُ الْقِصَاصُ عَلَى الْقَاتِلِ فَصَارَ كَمَا إِذَا تَخَلَّلَ الْبُرْءُ،
-t: Müellif dedi ki: {Bir adamın elini hatâ ile kesip iyileşmeden kasten öldüren veya iyileştikten sonra hatâ ile öldüren yahut elini kasten kesip sonra hatâ ile öldüren veya iyileştikten sonra kasten öldüren, iki işten de sorumlu tutulur.} Aslı şudur: Yaraları birleştirmek mümkün oldukça birleştirilir;
-t: ¶öldürme çoğunlukla arka arkaya yaralarla olur. Her yarayı ayrı hesaba katsaydık güçlüğe varırdı. Mümkün olmazsa her yaraya kendi hükmü verilir. Bu meselelerde birleştirmek mümkün değildir. İlkinde iki iş ve hükümleri farklı olduğu için böyledir; üçüncüsü de öyledir.
-t: ¶İkincide ve dördüncüde ise araya iyileşme girmiştir; iyileşme yaranın ilerlemesini keser. Aralarına iyileşme girmeseydi birleştirilir, iki hatâda bir diyetle yetinilirdi. İkisine göre iki kasıtta da böyledir: Elini kasten kesip iyileşmeden kasten öldürse birleştirilir; öldürülür, eli kesilmez. İş birdir ve araya iyileşme girmemiştir, hatâda olduğu gibi birleştirilir.
-t: ¶Ebû Hanîfe der ki: Devlet başkanı dilerse onlara, “Onu kesin, sonra öldürün” der, dilerse “Onu öldürün” der. Birleştirmek mümkün değildir; gereken kısastır, kısas eşitliğe dayanır. Bu da kesmeye karşı kesme, öldürmeye karşı öldürme ile olur, birleştirmek mümkün olmaz. Yahut öldürme, ölümün kesmeye bağlanmasını engeller. Görmez misin, ikisi iki kişiden olsaydı kısas öldürene düşerdi; araya iyileşme girmiş gibi olur.
-k: Yüz kırbaç vurulan, doksanından iyileşip kalan onundan ölürse **tek diyet** gerekir; iyileşen yara diyet hesabına girmez.[^1]
-tb: Önce el, sonra can
-| Kesme → öldürme | Arada iyileşme yok | İyileşme var |
-| Hatâ → hatâ | Tek diyet | İkisi de |
-| Hatâ → kasıt | İkisi de | İkisi de |
-| Kasıt → hatâ | İkisi de | İkisi de |
-| Kasıt → kasıt | Ebû Hanîfe: ikisi. İkisi der ki: yalnız öldürme | İkisi de |
-ky: هن 4/454 | yüz kırbaç
-oz: Kısas eksik uzuvda yapılacaksa hak sahibi seçer.
-oz: Kesenin eli başka sebeple giderse hak düşer.
-oz: Bir hakkı ödemek için kesilmişse bedel gerekir.
-oz: İyileşme iki cinayeti birbirinden ayırır.
-al: Elini kesenin eli çolak, ama tutuyor. | Dilersen çolak eli kestirir, dilersen diyet alırsın.
-al: Kesenin eli kazada koptu. | Bir şey alamazsın.
-al: Kesenin eli hırsızlıktan kesildi. | Diyet alırsın.
-al: Yanlışlıkla elini kesti, iyileşmeden yanlışlıkla öldürdü. | Tek diyet gerekir.
-s: Sakat eli kesen niçin ayrıca bedel alamaz? | Azına râzı olmuştur | El iyileşir | Zengindir | Diyet yoktur || Hakkının kalanını bırakmış sayılır.
-s: Hırsızlıktan kesilmede bedel niçin gerekir? | El onun borcunu ödemiştir | Suçu büyüktür | Fakirdir | El yerindedir || El kendisine kalmış gibi sayılır.
-s: İyileşme neyi keser? | Yaranın ilerlemesini | Diyeti | Günahı | Mirası || Sonraki ölüm artık ona bağlanmaz.
-s: Yaralar niçin birleştirilir? | Ayrı saymak güçlüktür | Azdır | Ucuzdur | Gizlidir || Öldürme çoğunlukla arka arkaya yarayla olur.
+# 5-027
+## حُكُومَةُ الْعَدْلِ وَسِرَايَةُ الْجِنَايَةِ | Bilirkişi takdiri, yaranın yayılması ve çocuğun suçu
+g: Çolak elin, fazla parmağın diyeti ne olur? Bir parmağı kesilince yanındaki de çolak kalırsa kısas uygulanır mı? Çocuğun kasten yaptığı nasıl sayılır?
+bs: Yararı veya güzelliği eksik uzuvlar
+p: قَالَ: (وَفِي الْيَدِ إِذَا شُلَّتْ وَالْعَيْنِ إِذَا ذَهَبَ ضَوْؤُهَا الدِّيَةُ) لِأَنَّهَا إِذَا عَدِمَتِ الْمَنْفَعَةُ فَقَدْ عَدِمَتْ مَعْنًى فَتَجِبُ الدِّيَةُ عَلَى مَا بَيَّنَّا.
+p: قَالَ: (وَفِي الشَّارِبِ وَلِحْيَةِ الْكَوْسَجِ وَثَدْيِ الرَّجُلِ وَذَكَرِ الْخَصِيِّ وَالْعِنِّينِ وَلِسَانِ الْأَخْرَسِ وَالْيَدِ الشَّلَّاءِ وَالْعَيْنِ الْعَوْرَاءِ وَالرِّجْلِ الْعَرْجَاءِ وَالسِّنِّ السَّوْدَاءِ وَالْأُصْبُعِ الزَّائِدَةِ وَعَيْنِ الصَّبِيِّ وَلِسَانِهِ وَذَكَرهِ إِذَا لَمْ تُعْلَمْ صِحَّتُهُ حُكُومَةُ عَدْلٍ)، أَمَّا الشَّارِبُ فَهُوَ تَبَعٌ لِلِّحْيَةِ، وَقَدْ قِيلَ: السُّنَّةُ فِيهَا الْحَلْقُ فَلَمْ يَكُنْ جَمَالًا كَامِلًا، وَلِحْيَةُ الْكَوْسَجِ لَيْسَتْ جَمَالًا كَامِلًا،
+p: وَكُلُّ مَا يَجِبُ فِي الشَّعْرِ إِنَّمَا يَجِبُ إِذَا فَسَدَ الْمَنْبَتُ، أَمَّا إِذَا عَادَ فَنَبَتَ كَمَا كَانَ لَا يَجِبُ شَيْءٌ لِعَدَمِ الْوَجْبِ، وَثَدْيُ الرَّجُلِ لَا مَنْفَعَةَ فِيهِ وَلَا جَمَالَ، وَذَكَرُ الْخَصِيِّ وَالْعِنِّينِ وَالْيَدُ الشَّلَّاءُ وَلِسَانُ الْأَخْرَسِ وَالْعَيْنُ الْعَوْرَاءُ وَالرِّجْلُ الْعَرْجَاءُ لِعَدَمِ فَوَاتِ الْمَنْفَعَةِ، وَلَا جَمَالِ فِي السِّنِّ السَّوْدَاءِ وَلَا مَنْفَعَةَ فِي الْأُصْبُعِ الزَّائِدَةِ، وَإِنَّمَا وَجَبَتْ حُكُومَةُ عَدْلٍ تَشْرِيفًا لِلْآدَمِيِّ؛
+p: لِأَنَّهُ جُزْءٌ مِنْهُ، وَأَعْضَاءُ الصَّبِيِّ إِذَا لَمْ تُعْلَمْ صِحَّتُهَا وَسَلَامَةُ مَنْفَعَتِهَا لَا تَجِبُ الدِّيَةُ بِالشَّكِّ وَالسَّلَامَةِ وَإِنْ كَانَتْ ظَاهِرَةً فَالظَّاهِرُ لَا يَصْلُحُ حُجَّةً لِلْإِلْزَامِ، وَاسْتِهْلَالُ الصَّبِيِّ لَيْسَ بِكَلَامٍ بَلْ مُجَرَّدُ صَوْتٍ وَصِحَّةُ اللِّسَانِ تُعْرَفُ بِالْكَلَامِ، وَالذَّكَرُ بِالْحَرَكَةِ، وَالْعَيْنُ بِمَا يُسْتَدَلُّ بِهِ عَلَى النَّظَرِ، فَإِذَا عُرِفَ صِحَّةُ ذَلِكَ فَهُوَ كَالْبَالِغِ فِي الْعَمْدِ وَالْخَطَأِ،
+p: وَفِي شَعْرِ بَدَنِ الْإِنْسَانِ حُكُومَةٌ لِأَنَّهُ لَا مَنْفَعَةَ فِيهِ وَلَا جَمَالَ فَإِنَّهُ لَا يَظْهَرُ. وَلَوْ ضَرَبَ الْأُذُنَ فَيَبِسَتْ فِيهَا حُكُومَةٌ، وَفِي قَلْعِ الْأَظْفَارِ فَلَمْ تَنْبُتْ حُكُومَةٌ؛ لِأَنَّهُ لَمْ يَرِدْ فِيهَا أَرْشٌ مُقَدَّرٌ. قَالَ: (وَإِذَا قَطَعَ الْيَدَ مِنْ نِصْفِ السَّاعِدِ فَفِي الْكَفِّ نِصْفُ الدِّيَةِ) لِمَا تَقَدَّمَ.
+p: (وَفِي الزَّائِدِ حُكُومَةُ عَدْلٍ)؛ لِأَنَّهُ لَا مَنْفَعَةَ فِيهِ وَلَا جَمَالَ، وَكَذَلِكَ إِنْ قَطَعَهَا مِنَ الْمِرْفَقِ لِمَا بَيَّنَّا. قَالَ: (وَمَنْ قَطَعَ أُصْبُعًا فَشَلَّتْ أُخْرَى، أَوْ قَطَعَ يَدَهُ الْيُمْنَى فَشَلَّتِ الْيُسْرَى فَلَا قِصَاصَ ‹سم›) وَقَالَا: عَلَيْهِ الْقِصَاصُ فِي الْأُولَى وَالْأَرْشُ فِي الثَّانِيَةِ، وَعَلَى هَذَا الْخِلَافُ إِذَا شَجَّهُ مُوَضَّحَةً فَذَهَبَ سَمْعُهُ أَوْ بَصَرُهُ، وَأَجْمَعُوا لَوْ شَجَّهُ مُوَضَّحَةً فَصَارَتْ مُنَقَّلَةً،
+t: Müellif dedi ki: {Çolak kalan elde ve ışığı giden gözde diyet vardır}; yarar yok olunca uzuv mânen yok olmuştur, açıkladığımız gibi diyet vâcip olur.
+t: ¶Müellif dedi ki: {Bıyıkta, kösenin sakalında, erkeğin memesinde, hadımın ve cinsel güçten yoksun olanın zekerinde, dilsizin dilinde, çolak elde, görmez gözde, topal ayakta, kara dişte, fazla parmakta ve sağlamlığı bilinmiyorsa çocuğun gözünde, dilinde ve zekerinde bilirkişi takdiri vardır.} Bıyık sakala tâbidir; “Onda sünnet kesmektir” de denildi, tam güzellik olmaz. Kösenin sakalı tam güzellik değildir;
+t: ¶kıldan dolayı vâcip olan şey ancak bittiği yer bozulursa vâcip olur; eskisi gibi biterse, gerektiren bulunmadığı için, bir şey vâcip olmaz. Erkeğin memesinde yarar da güzellik de yoktur. Hadımın ve cinsel güçten yoksun olanın zekeri, çolak el, dilsizin dili, görmez göz ve topal ayak, yok edilen bir yarar olmadığı için böyledir. Kara dişte güzellik, fazla parmakta yarar yoktur. Bilirkişi takdiri, insanı şereflendirmek için vâcip olmuştur;
+t: ¶onun bir parçasıdır. Çocuğun uzuvlarının sağlamlığı ve yararlarının yerinde olduğu bilinmezse şüpheyle diyet vâcip olmaz. Sağlamlık her ne kadar görünen hâl olsa da görünen hâl, yükümlü kılmaya delil olmaz. Çocuğun doğarken bağırması konuşma değildir, yalnız sestir. Dilin sağlamlığı konuşmayla, zekerinki hareketle, gözünki görmeyi gösteren şeyle bilinir. Bunların sağlamlığı bilinince kasıtta ve hatâda bâliğ gibidir.
+t: ¶İnsan bedeninin kılında takdir vardır; onda yarar da güzellik de yoktur, görünmez. Kulağa vurur, kulak kurursa onda takdir vardır. Tırnakları söker, bitmezse takdir vardır; onlarda belirlenmiş bir bedel gelmemiştir. Müellif dedi ki: {Eli bileğin yukarısından, kolun ortasından kesince elde yarım diyet vardır}; geçti.
+t: ¶{Fazlasında bilirkişi takdiri vardır}; onda yarar da güzellik de yoktur. Dirsekten keserse de, açıkladığımız gibi, böyledir. Müellif dedi ki: {Bir parmağı kesip başkası çolak kalsa veya sağ elini kesip solu çolak kalsa kısas yoktur ‹سم›.} İkisi der ki: Birincide ona kısas, ikincide bedel gerekir. Baş kemiğini açan bir yara açıp işitmesi veya görmesi gitse de bu ihtilâf üzeredir. Şunlarda birleştiler: Kemiği açan yara açsa da kemiği yerinden oynatan yaraya dönse,
+k: **Harfler.** ‹سم› yarası başka uzva yayılan kimseye kısas olmaması: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Şâfiî’ye göre çocuğun gözünde ve dilinde **tam diyet** gerekir; çoğunlukla sağlamdır.[^1]
+k: Kolun kalanında takdir gerektiği iki imamın değil, **Ebû Hanîfe ile Muhammed’in** sözüdür; Ebû Yûsuf bir rivayette kolu ele tâbi sayar. Sahih olan ilkidir.[^2]
+dk: et-Ta'rîf, görmez göz, çolak el ve kara dişte **üçte bir diyet** bildiren hadislerin bulunduğunu hatırlatır ve bunlara cevap verilmesi gerektiğini söyler.[^3]
+ky: هن 4/467 | çocuk
+ky: تص 390 | kol
+ky: عر 4/113 | cevap gereği
+bs: Yara yayılırsa
+p: أَوْ كَسَرَ سِنَّهُ فَاسْوَدَّ الْبَاقِي، أَوْ قَطَعَ الْكَفَّ فَشُلَّ السَّاعِدُ، أَوْ قَطَعَ إِصْبَعًا فَشُلَّ الْكَفُّ، أَوْ قَطَعَ مَفْصِلًا مِنَ الْأُصْبُعِ فَشُلَّ بَاقِيهَا لَا قِصَاصَ عَلَيْهِ وَعَلَيْهِ أَرْشُ الْكُلِّ. لَهُمَا فِي الْخِلَافِيَّاتِ أَنَّهُ تَعَدَّدَ مَحَلُّ الْجِنَايَةِ فَلَمْ يَلْزَمْ مِنْ سُقُوطِ الْقِصَاصِ فِي أَحَدِهِمَا سُقُوطُهُ فِي الْآخَرِ، كَمَا إِذَا جَنَى عَلَى عُضْوٍ عَمْدًا وَعَلَى آخَرَ خَطَأً.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ جِنَايَتَهُ وَقَعَتْ سَارِيَةً بِفِعْلٍ وَاحِدٍ، وَالْمَحَلُّ مُتَّحِدٌ مِنْ حَيْثُ الِاتِّصَالِ فَتَعَذَّرَ الْقِصَاصُ؛ لِأَنَّ الْقِصَاصَ يُنْبِئُ عَنِ الْمُمَاثَلَةِ وَلَيْسَ فِي وُسْعِهِ الْقَطْعُ بِصِفَةِ السَّرَايَةِ، وَإِذَا تَعَذَّرَ الْقِصَاصُ وَجَبَ الْمَالُ كَمَا فِي مَوَاضِعِ الْإِجْمَاعِ، بِخِلَافِ مَا قَاسَا عَلَيْهِ؛ لِأَنَّ أَحَدَهُمَا لَيْسَ بِسَرَايَةٍ لِلْآخَرِ، وَلَوْ قَطَعَ كَفًّا فِيهَا أُصْبُعٌ أَوْ أُصْبُعَانِ فَعَلَيْهِ أَرْشُ الْأَصَابِعِ وَلَا شَيْءَ فِي الْكَفِّ.
+t: yahut dişini kırıp kalanı kararsa yahut eli bileğinden kesip kol çolak kalsa yahut parmağı kesip el ayası çolak kalsa yahut parmağın bir boğumunu kesip kalanı çolak kalsa ona kısas yoktur, hepsinin bedeli gerekir. İhtilâflı olanlarda ikisinin delili, cinayetin yerinin birden çok olmasıdır. Birinde kısasın düşmesi ötekinde düşmesini gerektirmez; bir uzva kasten, başkasına hatâ ile cinayet işlemesi gibidir.
+t: ¶Ebû Hanîfe’nin delili, cinayetin bir işle yayılarak gerçekleşmesidir. Bitişik oluşu bakımından yer birdir, kısas mümkün olmaz. Kısas denkliği bildirir; yayılacak biçimde kesmek onun gücünde değildir. Kısas mümkün olmayınca, birleştikleri yerlerdeki gibi, mal gerekir. İkisinin kıyas ettiği böyle değildir; onda biri ötekine yayılmamıştır. İçinde bir veya iki parmak bulunan eli keserse parmakların bedeli gerekir, el ayasında bir şey yoktur.
+k: Hak sahibi, “**Yalnız boğumu kesin**, kalan çolak kalsın” diyemez; iş, baştan kısas gerektirmemiştir.[^1]
+kd: Yanındaki parmak çolak kalınca et-Tashîh Ebû Hanîfe’nin sözünü **sahih** sayar.[^2]
+ky: هن 4/468 | boğum
+ky: تص 390 | sahih
+bs: Parmakları eksik el ve çocuğun suçu
+p: وَقَالَا: يَنْظُرُ إِلَى أَرْشِ الْأُصْبُعِ وَالْأُصْبُعَيْنِ وَإِلَى حُكُومَةِ الْعَدْلِ فِي الْكَفِّ، فَيَدْخُلُ الْأَقَلُّ فِي الْأَكْثَرِ؛ لِأَنَّهُمَا جِنَايَتَانِ بِفِعْلٍ وَاحِدٍ فِي مَحَلٍّ وَاحِدٍ فَلَا يَجِبُ الْأَرْشَانِ، وَلَا سَبِيلَ إِلَى إِهْدَارِ أَحَدِهِمَا فَرَجَّحْنَا بِالْأَكْثَرِ كَالْمُوضِحَةِ إِذَا أَسْقَطَتْ بَعْضَ شَعْرِ الرَّأْسِ.
+p: وَلَهُ أَنَّ الْأَصَابِعَ أَصْلٌ وَالْكَفُّ تَبَعٌ؛ لِأَنَّ الْبَطْشَ يَقُومُ بِهَا، وَلِأَنَّ قَطْعَ الْأَصَابِعِ يُوجِبُ الدِّيَةَ كَامِلَةً، وَلَا كَذَلِكَ قَطْعُ الْكَفِّ، وَالْأَصْلُ وَإِنْ قَلَّ يَسْتَتْبِعُ التَّبَعَ، بِخِلَافِ مَا ذُكِرَ؛ لِأَنَّ أَحَدَهُمَا لَيْسَ تَبَعًا لِلْآخَرِ، وَلَوْ قُطِعَ الْكَفُّ وَفِيهِ ثَلَاثُ أَصَابِعَ وَجَبَ أَرْشُ الْأَصَابِعِ بِالْإِجْمَاعِ؛ لِأَنَّ الْأَصَابِعَ هِيَ الْأَصْلُ لِمَا بَيَّنَّا، وَلِلْأَكْثَرِ حُكْمُ الْكُلِّ.
+p: قَالَ: (وَعَمْدُ الصَّبِيِّ وَالْمَجْنُونِ خَطَأٌ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «عَمْدُ الصَّبِيِّ خَطَأٌ» وَرُوِيَ أَنَّ مَجْنُونًا قَتَلَ رَجُلًا بِسَيْفٍ فَقَضَى عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ بِالدِّيَةِ عَلَى عَاقِلَتِهِ مِنْ غَيْرِ نَكِيرٍ، وَلِأَنَّ الْقِصَاصَ عُقُوبَةٌ وَلَا يَسْتَحِقَّانِ الْعُقُوبَةَ بِفِعْلِهِمَا كَالْحُدُودِ، وَكَذَا مِنْ أَحْكَامِ الْعَمْدِ الْمَأْثَمُ وَلَا إِثْمَ عَلَيْهِمَا.
+t: İkisi der ki: Parmağın veya iki parmağın bedeliyle el ayasındaki takdire bakılır, azı çoğuna girer. İkisi, bir yerde bir işle olan iki cinayettir, iki bedel vâcip olmaz. Birini karşılıksız bırakmaya da yol yoktur; kemiği açan yaranın saçın bir kısmını düşürmesi gibi çoğunu tercih ettik.
+t: ¶Onun delili, parmakların asıl, ayanın tâbi olmasıdır; kavrama parmaklarla olur. Bir de parmakların kesilmesi tam diyeti gerektirir, ayanınki böyle değildir. Asıl, az da olsa tâbi olanı kendine katar. İkisinin andığı böyle değildir; ikisinden biri ötekine tâbi değildir. Üç parmaklı eli keserse, icmâ ile parmakların bedeli vâcip olur; açıkladığımız gibi asıl parmaklardır, çoğa da bütünün hükmü verilir.
+t: ¶Müellif dedi ki: {Çocuğun ve akıl hastasının kastı hatâdır.} Hz. Peygamber, “Çocuğun kastı hatâdır” buyurur. Bir akıl hastasının birini kılıçla öldürdüğü, Ali’nin diyeti onun âkılesine hükmettiği, karşı çıkan olmadığı rivayet edilir. Kısas cezadır, hadler gibi, ikisi işleriyle cezayı hak etmez. Kastın hükümlerinden biri de günahtır, ikisine günah yoktur.
+k: Şâfiî’ye göre çocuğun kastı **kasıttır**: diyet onun malından peşin alınır, kefaret gerekir, miras alamaz.[^1]
+k: Öldürdükten **sonra** aklını yitirenin kısas edilip edilmeyeceğinde iki görüş nakledilir.[^2]
+dk: “Çocuğun kastı hatâdır” sözü Zührî’den, “**sünnet böyle geçti**” ifadesiyle gelir.[^3]
+tb: Kısas mı, bedel mi?
+| Olay | Ebû Hanîfe | İkisi |
+| Parmak kesildi, yanı çolak | Bedel | İlkine kısas |
+| Baş yarıldı, göz görmez oldu | Bedel | Yaraya kısas |
+| Diş kırıldı, kalanı karardı | Bedel | Bedel |
+| El kesildi, kolu çolak | Bedel | Bedel |
+ky: هن 4/470 | Şâfiî
+ky: رد 6/587 | sonradan
+ky: عر 4/116 | Zührî
+oz: Yararı ve güzelliği eksik uzuvda bilirkişi takdiri vardır.
+oz: Parmaklar asıldır, el ayası onlara tâbidir.
+oz: Ebû Hanîfe’ye göre yayılan yara tek iştir, kısas uygulanmaz.
+oz: Çocuğun ve akıl hastasının kastı hatâ sayılır.
+al: Altıncı parmağı kesti. | Bilirkişi takdiri.
+al: Konuşmaya başlamamış bebeğin dilini kesti. | Takdir; sağlam olduğu bilinmez.
+al: Dört parmaklı eli kesti. | Dört parmağın bedeli; ayaya ayrıca yok.
+al: On yaşındaki çocuk taşla göz çıkardı. | Diyet âkılesinden.
+s: Görünen hâl niçin yetmez? | Yükümlü kılmaya delil olmaz | Yanlıştır | Az görülür | Gizlidir || Şüpheyle diyet gerekmez.
+s: Yayılan yarada denklik niçin yoktur? | Yayacak biçimde kesilemez | Yara küçüktür | Kan akmaz | Süre geçer || Bu insanın gücünde değildir.
+s: Üç parmaklı elde niçin icmâ vardır? | Çoğa bütünün hükmü verilir | El büyüktür | Aya yoktur | Nas vardır || Üç, beşin çoğudur.
+s: Fazla parmakta bedel niçin vardır? | İnsanı şereflendirmek için | Yararı vardır | Güzeldir | Satılır || Parmak insanın bir parçasıdır.
 
-# 5-023
-## الْعَفْوُ وَالشَّهَادَةُ وَحَالُ الرَّمْيِ | Af, tanıklık ve atış ânı
-g: Yaralı, kesmeyi affettikten sonra ölürse katil kurtulur mu? Kısası bir mirasçı ispat edince öteki tanık getirir mi? Hüküm atış ânına mı, isabet ânına mı bakar?
-bs: Yaralının affı
-p: بِخِلَافِ مَا إِذَا سَرَى الْقَطْعُ لِأَنَّ الْفِعْلَ وَاحِدٌ، وَبِخِلَافِ الْخَطَأَيْنِ لِأَنَّ الْوَاجِبَ الدِّيَةُ وَلَا يُعْتَبَرُ فِيهَا الْمُسَاوَاةُ. قَالَ: (وَمَنْ قَطَعَ يَدَ غَيْرِهِ فَعَفَا عَنِ الْقَطْعِ ثُمَّ مَاتَ فَعَلَى الْقَاطِعِ الدِّيَةُ فِي مَالِهِ، وَلَوْ عَفَا عَنِ الْقَطْعِ وَمَا يَحْدُثُ مِنْهُ فَهُوَ عَفْوٌ عَنِ النَّفْسِ، وَالشَّجَّةُ كَالْقَطْعِ ‹سم›).
-p: وَقَالَا: هُوَ عَفْوٌ عَنِ النَّفْسِ فِي الْمَسْأَلَتَيْنِ جَمِيعًا؛ لِأَنَّ الْعَفْوَ عَنِ الْقَطْعِ أَوْ عَنِ الشَّجَّةِ عَفْوٌ عَنْ مُوجِبِهِ، وَمُوجِبُهُ الْقَطْعُ لَوْ بَرَأَ، وَالْقَتْلُ لَوْ سَرَى، فَكَانَ عَفْوًا عَنْ أَيِّهِمَا تَحَقَّقَ وَصَارَ كَمَا إِذَا عَفَا عَنِ الْجِنَايَةِ، فَإِنَّهُ يَتَنَاوَلُ الْجِنَايَةَ الْمُقْتَصِرَةَ وَالسَّارِيَةَ كَذَا هَذَا.
-p: وَلِأَبِي حَنِيفَةَ أَنَّهُ قَتَلَ نَفْسًا مَعْصُومَةً عَمْدًا، فَيَجِبُ الْقِصَاصُ قِيَاسًا، وَالْعَفْوُ وَقَعَ عَنِ الْقَطْعِ لَا عَنِ الْقَتْلِ، إِلَّا أَنَّا اسْتَحْسَنَّا وَقُلْنَا تَجِبُ الدِّيَةُ فِي مَالِهِ لِوُجُودِ صُورَةِ الْعَفْوِ، وَذَلِكَ يُوجِبُ شُبْهَةً وَهِيَ دَارِئَةٌ لِلْقِصَاصِ، بِخِلَافِ الْعَفْوِ عَنِ الْجِنَايَةِ لِأَنَّهُ يَعُمُّ اسْمَ جِنْسٍ،
-p: وَبِخِلَافِ قَوْلِهِ وَمَا يَحْدُثُ مِنْهُ لِأَنَّهُ صَرِيحٌ فِي الْعَفْوِ عَنِ الْقَتْلِ، ثُمَّ إِنْ كَانَ خَطَأً يُعْتَبَرُ عَفْوُهُ مِنَ الثُّلُثِ لِأَنَّ مُوجِبَهُ الْمَالُ وَحَقُّ الْوَرَثَةِ مُتَعَلِّقٌ بِالْمَالِ، وَإِنْ كَانَ عَمْدًا فَمِنْ جَمِيعِ الْمَالِ؛ لِأَنَّ مُوجِبَهُ الْقِصَاصُ وَلَمْ يَتَعَلَّقْ بِهِ حَقُّ الْوَرَثَةِ لِأَنَّهُ لَيْسَ بِمَالٍ.
-t: İlerleyen kesme böyle değildir; iş birdir. İki hatâ da böyle değildir; vâcip olan diyettir, onda eşitliğe bakılmaz. Müellif dedi ki: {Başkasının elini kesen kişiyi, eli kesilen kesmekten dolayı affetse, sonra ölse, kesene kendi malından diyet düşer. Kesmeden ve ondan doğacak şeyden dolayı affetse bu, canı affetmektir. Baş yarası da kesme gibidir ‹سم›.}
-t: ¶İkisi der ki: İki meselede de bu, canı affetmektir. Kesmeyi veya baş yarasını affetmek, onun gereğini affetmektir. Onun gereği, iyileşirse kesme, ilerlerse öldürmedir; hangisi gerçekleşirse onu affetmiş olur. Cinayeti affetmesi gibidir; o, yerinde kalan cinayeti de ilerleyeni de içine alır, bu da böyledir.
-t: ¶Ebû Hanîfe’nin delili, dokunulmaz bir canı kasten öldürmüş olmasıdır; kıyasa göre kısas gerekir. Af kesmeden olmuştur, öldürmeden değil. Biz istihsan yaptık ve affın şekli bulunduğu için diyet malından gerekir dedik; bu şüphe doğurur, şüphe kısası kaldırır. Cinayeti affetmek böyle değildir; o bir cins ismidir, hepsini içine alır.
-t: ¶“Ondan doğacak şeyden” demesi de böyle değildir; bu, öldürmeyi affetmekte açıktır. Sonra bu hatâ ise affı üçte birden sayılır; gereği maldır, mirasçıların hakkı mala bağlanır. Kasıtsa bütün maldandır; gereği kısastır, ona mirasçıların hakkı bağlanmaz, mal değildir.
-k: **Harfler.** ‹سم› affedilen kesme veya baş yarası ölüme varınca diyet: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Hatâda üçte bir yetmezse diyetin üçte ikisi **âkıleden** gerekir.[^1]
-ky: رد 6/563 | üçte bir
-bs: Mirasçılardan biri ispat ederse
-p: قَالَ: (وَإِذَا حَضَرَ أَحَدُ الْوَلِيَّيْنِ وَأَقَامَ الْبَيِّنَةَ عَلَى الْقَتْلِ ثُمَّ حَضَرَ الْآخَرُ فَإِنَّهُ يُعِيدُ ‹سم› الْبَيِّنَةَ) وَقَالَا: لَا إِعَادَةَ عَلَيْهِ وَلَوْ كَانَ الْقَتْلُ خَطَأً لَا يُعِيدُهَا بِالْإِجْمَاعِ، وَأَجْمَعُوا أَنَّ الْحَاضِرَ لَا يَقْتَصُّ حَتَّى يَحْضُرَ الْغَائِبُ لِاحْتِمَالِ الْعَفْوِ.
-p: لَهُمَا أَنَّ الْقِصَاصَ حَقُّ الْمَيِّتِ بِدَلِيلِ صِحَّةِ عَفْوِهِ حَالَ حَيَاتِهِ بَعْدَ الْجُرْحِ، وَلَوِ انْقَلَبَ مَالًا يُقْضَى مِنْهُ دُيُونُهُ وَتُنَفَّذُ وَصَايَاهُ وَيُورَثُ عَنْهُ فَيَقُومُ الْوَاحِدُ مَقَامَ الْجَمِيعِ فِي إِقَامَةِ الْبَيِّنَةِ. وَلِأَبِي حَنِيفَةَ أَنَّ الْقِصَاصَ حَقُّ الْمَقْتُولِ مِنْ وَجْهٍ لِمَا قَالَا، وَحَقُّ الْوَرَثَةِ مِنْ وَجْهٍ، فَإِنَّ الْوَارِثَ لَوْ عَفَا عَنِ الْجَارِحِ حَالَ حَيَاةِ الْمَجْرُوحِ صَحَّ عَفْوُهُ،
-p: وَلَوْ لَمْ يَكُنْ حَقُّهُ لَمَا صَحَّ كَإِبْرَاءِ الْغَرِيمِ فَكَانَ الِاحْتِيَاطُ فِي الْإِعَادَةِ، بِخِلَافِ الْخَطَأِ لِأَنَّ الْوَاجِبَ الْمَالُ وَهُوَ حَقُّ الْمَقْتُولِ مِنْ كُلِّ وَجْهٍ لِأَنَّهُ يُصْرَفُ فِي حَوَائِجِهِ أَوَّلًا، وَلَيْسَ مَبْنَاهُ عَلَى التَّغْلِيظِ حَتَّى يَثْبُتَ بِشَهَادَةِ النِّسَاءِ مَعَ الرِّجَالِ وَبِالشَّهَادَةِ عَلَى الشَّهَادَةِ وَلَا كَذَلِكَ الْعَمْدُ.
-t: Müellif dedi ki: {İki veliden biri gelip öldürmeyi delille ispat etse, sonra öbürü gelse delili tekrar getirir ‹سم›.} İkisi der ki: Ona tekrar gerekmez. Öldürme hatâ olsaydı icmâ ile tekrar getirmezdi. Hazır olanın, gâib gelmeden kısas uygulamayacağında birleştiler; af ihtimali vardır.
-t: ¶İkisinin delili, kısasın ölünün hakkı olmasıdır; yaradan sonra, hayattayken affetmesi sahihtir. Mala dönse borçları ondan ödenir, vasiyetleri ondan yerine getirilir ve ona mirasçı olunur; delil getirmede biri hepsinin yerine geçer. Ebû Hanîfe’nin delili, kısasın bir yönden, dediklerinden dolayı, öldürülenin hakkı, bir yönden mirasçıların hakkı olmasıdır; mirasçı, yaralı hayattayken yaralayanı affetse affı sahih olur.
-t: ¶Hakkı olmasaydı, borçluyu ibra gibi, sahih olmazdı; ihtiyat tekrar getirmektir. Hatâ böyle değildir; vâcip olan maldır ve her yönden öldürülenin hakkıdır, önce onun ihtiyaçlarına harcanır. Temeli ağırlaştırma da değildir; kadınların erkeklerle birlikte tanıklığıyla ve tanıklık üzerine tanıklıkla sabit olur. Kasıt böyle değildir.
-k: **Harfler.** ‹سم› ikinci velinin tanıkları yeniden getirmesi: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Ebû Hanîfe’ye göre kısas doğrudan **mirasçılarda** doğar; öfkeyi dindirmek içindir, ölü buna ehil değildir. İki imama göre **miras yoluyla** geçer.[^1]
-ky: رد 6/568 | hakkın sahibi
-bs: İki kişinin ikrarı ve iki tanıklık
-p: قَالَ: (رَجُلَانِ أَقَرَّ كُلُّ وَاحِدٍ مِنْهُمَا بِالْقَتْلِ فَقَالَ الْوَلِيُّ قَتَلْتُمَاهُ فَلَهُ قَتْلُهُمَا، وَلَوْ كَانَ مَكَانَ الْإِقْرَارِ شَهَادَةٌ فَهُوَ بَاطِلٌ) وَهُوَ أَنْ يَشْهَدَ شَاهِدَانِ أَنَّ زَيْدًا قَتَلَهُ وَآخَرَانِ أَنَّ عَمْرًا قَتَلَهُ، فَقَالَ الْوَلِيُّ: قَتَلَاهُ، وَالْفَرْقُ أَنَّهُ كَذَّبَ الشُّهُودَ حَيْثُ قَالَ: قَتَلَاهُ، وَكَذَّبَ الْمُقِرِّينَ حَيْثُ قَالَ: قَتَلْتُمَاهُ، وَتَكْذِيبُ الشُّهُودِ تَفْسِيقٌ لَهُمْ،
-p: وَالْفِسْقُ يَمْنَعُ قَبُولَ الشَّهَادَةَ، وَتَكْذِيبُ الْمُقِرِّ فِي بَعْضِ مَا أَقَرَّ بِهِ لَا يُبْطِلُ إِقْرَارَهُ فِي الْبَاقِي فَافْتَرَقَا. قَالَ: (وَلَوْ رَمَى مُسْلِمًا فَارْتَدَّ وَالْعِيَاذُ بِاللَّهِ، ثُمَّ وَقَعَ السَّهْمُ بِهِ فَفِيهِ الدِّيَةُ ‹سم›، وَلَوْ كَانَ مُرْتَدًّا فَأَسْلَمَ لَا شَيْءَ فِيهِ، وَلَوْ رَمَى عَبْدًا فَأَعْتَقَهُ مَوْلَاهُ فَفِيهِ الْقِيمَةُ ‹م›) أَمَّا الْأُولَى فَمَذْهَبُهُ، وَقَالَا:
-t: Müellif dedi ki: {İki adamdan her biri öldürdüğünü ikrar etse ve veli, “Onu ikiniz öldürdünüz” dese ikisini de öldürebilir. İkrar yerinde tanıklık olsaydı bâtıl olurdu.} Bu, iki tanığın onu Zeyd’in, başka ikisinin Amr’ın öldürdüğüne tanıklık etmesi, velinin de, “Onu ikisi öldürdü” demesidir. Fark şudur: “Onu ikisi öldürdü” deyince tanıkları yalanlamıştır; “Onu ikiniz öldürdünüz” deyince de ikrar edenleri yalanlamıştır. Tanıkları yalanlamak onları fâsık saymaktır;
-t: ¶fâsıklık tanıklığın kabulünü engeller. İkrar edeni ikrar ettiğinin bir kısmında yalanlamak ise kalanda ikrarını bozmaz; ayrıldılar. Müellif dedi ki: {Bir Müslümana atsa, o da -Allah korusun- mürted olsa, sonra ok ona değse onda diyet vardır ‹سم›. Mürtedken Müslüman olsa onda bir şey yoktur. Köleye atsa ve efendisi onu âzat etse onda değeri vardır ‹م›.} İlki Ebû Hanîfe’nin görüşüdür. İkisi der ki:
-k: Veli, ikrar edenlere “**Doğru söylediniz**” derse hiçbirini öldüremez; her birinin tek başına öldürdüğünü doğrulamak ötekini temize çıkarır.[^1]
-k: **Harfler.** ‹سم› atıştan sonra mürted olana diyet: **Ebû Yûsuf ile Muhammed** ayrılır; ‹م› atıştan sonra âzat edilen kölenin değeri: **Muhammed** ayrılır.
-ky: رد 6/571 | doğrulama
-bs: Atış ânı mı, isabet ânı mı?
-p: لَا شَيْءَ فِيهِ لِأَنَّهُمَا يُعْتَبَرَانِ حَالَةَ الْإِصَابَةِ لِأَنَّهَا حَالَةُ التَّلَفِ الْمُوجِبَةُ لِلْعُقُوبَةِ، وَحَالَةُ التَّلَفِ أَسْقَطَ عِصْمَةَ نَفْسِهِ بِالرِّدَّةِ، فَكَأَنَّهُ أَبْرَأَ الرَّامِيَ فَصَارَ كَمَا إِذَا أَبْرَأَهُ بَعْدَ الْجُرْحِ قَبْلَ الْمَوْتِ، وَلَهُ أَنَّهُ صَارَ قَاتِلًا بِرَمْيِهِ وَأَنَّهُ مُتَقَوِّمٌ مَعْصُومٌ عِنْدَ الرَّمْيِ لِوُجُودِهِ قَبْلَ الرِّدَّةِ. وَقَضِيَّتُهُ وُجُوبُ الْقِصَاصِ إِلَّا أَنَّ بِاعْتِبَارِ حَالَةِ الْقَتْلِ أَوْرَثَ شُبْهَةً لِرِدَّتِهِ فَسَقَطَ الْقِصَاصُ فَتَجِبُ الدِّيَةُ.
-p: فَأَبُو حَنِيفَةَ يَعْتَبِرُ حَالَةَ الرَّمْيِ، أَلَا تَرَى أَنَّهُ لَوْ رَمَى إِلَى صَيْدٍ ثُمَّ ارْتَدَّ ثُمَّ وَقَعَ بِهِ السَّهْمُ حَلَّ، وَكَذَا إِذَا رَمَى إِلَى صَيْدٍ ثُمَّ مَاتَ ثُمَّ أَصَابَهُ حَلَّ وَيَكُونُ لَهُ، وَلَوْ كَفَرَ بَعْدَ الرَّمْيِ قَبْلَ الْإِصَابَةِ أَجْزَأَ عَنْهُ، وَذَلِكَ دَلِيلٌ أَنَّ الْمُعْتَبَرَ حَالَةُ الرَّمْيِ.
-p: وَأَمَّا الْمَسْأَلَةُ الثَّانِيَةُ فَبِالْإِجْمَاعِ لِأَنَّ الرَّمْيَ مَا وَقَعَ سَبَبًا لِلضَّمَانِ لِأَنَّ الْمَرْمِيَّ غَيْرُ مُتَقَوِّمٍ فَلَا يَنْقَلِبُ سَبَبًا بَعْدَ ذَلِكَ، وَعَلَى هَذَا إِذَا رَمَى حَرْبِيًّا فَأَسْلَمَ ثُمَّ وَقَعَ بِهِ السَّهْمُ لَا شَيْءَ عَلَيْهِ لِمَا قُلْنَاهُ. وَأَمَّا الْمَسْأَلَةُ الثَّالِثَةُ فَقَوْلُ أَبِي حَنِيفَةَ وَأَبِي يُوسُفَ وَقَالَ مُحَمَّدٌ: يَجِبُ فَضْلُ مَا بَيْنَ قِيمَتِهِ مَرْمِيًّا إِلَى غَيْرِ مَرْمِيٍّ؛
-p: لِأَنَّ الْعِتْقَ قَاطِعٌ لِلسَّرَايَةِ فَبَقِيَ الرَّمْيُ جِنَايَةً يَنْتَقِصُ بِهَا قِيمَةَ الْمَرْمِيِّ إِلَيْهِ فَيَجِبُ النُّقْصَانُ. وَلَهُمَا مَا بَيَّنَّا أَنَّ الْمُعْتَبَرَ حَالَةُ الرَّمْيِ فَيَصِيرُ قَاتِلًا مِنْ وَقْتِ الرَّمْيِ وَهُوَ مَمْلُوكٌ فَتَجِبُ قِيمَتُهُ، وَهَذَا بِخِلَافِ مَا إِذَا قَطَعَ طَرَفَ عَبْدٍ ثُمَّ أَعْتَقَهُ مَوْلَاهُ ثُمَّ مَاتَ الْعَبْدُ يَجِبُ عَلَيْهِ أَرْشُ الْيَدِ مَعَ النُّقْصَانِ الَّذِي نَقَصَهُ الْقَطْعُ إِلَى أَنْ عُتِقَ،
-p: وَلَا يَجِبُ عَلَيْهِ قِيمَةُ النَّفْسِ لِأَنَّهُ أَتْلَفَ بَعْضَ الْمَحَلِّ وَأَنَّهُ يُوجِبُ الضَّمَانَ لِلْمَوْلَى، وَلَوْ وَجَبَ بَعْدَ السَّرَايَةِ شَيْءٌ لَوَجَبَ لِلْعَبْدِ، فَتَصِيرُ نِهَايَةُ الْجِنَايَةِ مُخَالِفَةً لِابْتِدَائِهَا، وَهُنَا الرَّمْيُ قَبْلَ الْإِصَابَةِ لَا يَجِبُ بِهِ الضَّمَانُ لِأَنَّهُ لَيْسَ بِإِتْلَافٍ وَإِنَّمَا تَقِلُّ بِهِ الرَّغَبَاتُ فَلَا تَخْتَلِفُ نِهَايَتُهُ وَبِدَايَتُهُ.
-t: Onda bir şey yoktur; ikisi isabet hâline bakar, cezayı gerektiren telef hâli odur. Telef hâlinde ise irtidat ederek canının dokunulmazlığını düşürmüştür, atanı ibra etmiş gibidir; yaradan sonra, ölmeden ibra etmesi gibi olur. Onun delili, atmasıyla katil olmasıdır; atış ânında, irtidattan önce, kişi değerli ve dokunulmazdır. Bunun gereği kısastır; fakat öldürme hâline bakılınca irtidatı şüphe doğurur, kısas düşer, diyet gerekir.
-t: ¶Ebû Hanîfe atış hâline bakar. Görmez misin, ava atsa, sonra mürted olsa, sonra ok ona değse av helâl olur. Ava atıp ölse, sonra ok değse helâldir ve onundur. Atıştan sonra, isabetten önce kefaret verse yeterli olur. Bunlar, bakılanın atış hâli olduğunu gösterir.
-t: ¶İkinci mesele icmâ iledir; atış tazmine sebep olarak gerçekleşmemiştir, atılan değersizdi, sonradan sebebe dönmez. Bir harbîye atsa, o Müslüman olsa, sonra ok ona değse, dediğimiz sebeple, ona bir şey düşmez. Üçüncü mesele Ebû Hanîfe ile Ebû Yûsuf’un sözüdür. Muhammed der ki: Atılmış olanın değeri ile atılmamış olanın değeri arasındaki fark gerekir;
-t: ¶âzat, ilerlemeyi keser; atış, atılanın değerini azaltan bir cinayet olarak kalır, eksilme gerekir. O ikisinin delili, açıkladığımız gibi, atış hâline bakılmasıdır; atış ânından katil olur, o da o sırada köledir, değeri gerekir. Bir kölenin uzvunu kesse, sonra efendisi onu âzat etse, sonra köle ölse böyle değildir; elin bedeli, kesmenin âzada kadar eksilttiğiyle birlikte gerekir,
-t: ¶canın değeri gerekmez. O, yerin bir kısmını telef etmiştir, bu efendiye tazmini gerektirir. İlerledikten sonra bir şey vâcip olsaydı köleye olurdu; cinayetin sonu başına uymazdı. Burada ise isabetten önce atışla tazmin gerekmez; telef etmek değildir, yalnız ona rağbet azalır. Sonu ile başı farklı olmaz.
-k: Fetva metni de **atış hâlini** esas alır; irtidatta diyet atanın malındandır.[^1]
-tb: Ok yoldayken hâl değişirse
-| Atıştan sonra | Ebû Hanîfe | Ayrılan |
-| Mürted oldu | Diyet | İkisi: bir şey yok |
-| Mürted Müslüman oldu | Bir şey yok | — |
-| Köle âzat edildi | Değeri | Muhammed: eksilen kadar |
-ky: رد 6/572 | atış hâli
-oz: Kesmeyi affetmek Ebû Hanîfe’ye göre ölümü affetmek değildir.
-oz: “Ondan doğacak şey” diye eklenirse can da affedilmiştir.
-oz: Kasıtta ikinci veli tanıkları yeniden getirir.
-oz: Ebû Hanîfe atış ânına bakar.
-al: Yaralı, “Yaranı ve sonucunu affettim” dedi, öldü. | Katilden bir şey alınmaz.
-al: Yanlışlıkla yaralayanı affetti. | Af, malının üçte birinden sayılır.
-al: İki kişi, “Ben öldürdüm” dedi; veli, “Birlikte öldürdünüz” dedi. | İkisini de kısas ettirebilir.
-al: Aynı şey tanıklıkla olsaydı? | İki tanıklık da geçersizdir.
-s: Kesmeyi affedende kısas niçin düşer? | Affın şekli şüphedir | Ölüm yoktur | Diyet azdır | Tanık yoktur || Şüphe kısası kaldırır, diyet kalır.
-s: Tanıkları yalanlamak niçin tanıklığı bozar? | Onları fâsık sayar | Onlar akrabadır | Süre geçer | Tektirler || Fâsığın tanıklığı kabul edilmez.
-s: Mürtede atılan ok o Müslüman olunca değerse niçin tazmin yoktur? | Atış ânında dokunulmaz değildi | Yaşlıydı | Kaçıyordu | Affetti || Sebep sonradan tazmine dönmez.
-s: Hatâda delil niçin tekrar edilmez? | Mal öldürülenin hakkıdır | Kısas vardır | Tanık ölmüştür | Suç küçüktür || Bir mirasçı ötekilerin yerine geçer.
+# 5-028
+## الشِّجَاجُ | Baş ve yüz yaraları
+g: Baş yarasının kaç derecesi vardır? Hangisinde kısas, hangisinde belirli bedel vardır? Bilirkişi takdiri nasıl hesaplanır?
+bs: On derece
+p: فَصْلٌ (الشِّجَاجُ عَشْرَةٌ: الْخَارِصَةُ وَهِيَ الَّتِي تَخْرُصُ الْجِلْدَ) أَيْ تَشُقُّهُ أَوْ تَخْدِشُهُ وَلَا يَخْرُجُ الدَّمُ. (ثُمَّ الدَّامِعَةُ الَّتِي تُخْرِجُ مَا يُشْبِهُ الدَّمْعَ) وَقِيلَ: الَّتِي تُظْهِرُ الدَّمَ وَلَا تُسِيلُهُ كَالدَّمْعِ فِي الْعَيْنِ. (ثُمَّ الدَّامِيَةُ الَّتِي تُخْرِجُ الدَّمَ) وَتُسِيلُهُ. (ثُمَّ الْبَاضِعَةُ الَّتِي تُبَضِّعُ اللَّحْمَ) أَيْ تَقْطَعُهُ، وَقِيلَ: تَقْطَعُ الْجِلْدَ.
+p: (ثُمَّ الْمُتَلَاحِمَةُ الَّتِي تَأْخُذُ فِي اللَّحْمِ) وَعَلَى الْوَجْهِ الْأَوَّلِ تَأْخُذُ فِي اللَّحْمِ أَكْثَرَ مِنَ الْبَاضِعَةِ. (ثُمَّ السِّمْحَاقُ، وَهُوَ جِلْدَةٌ فَوْقَ الْعَظْمِ تَصِلُ إِلَيْهَا الشَّجَّةِ، ثُمَّ الْمُوضِحَةُ الَّتِي تُوَضِّحُ الْعَظْمَ) أَيْ تَكْشِفُهُ. (ثُمَّ الْهَاشِمَةُ الَّتِي تُهَشِّمُ الْعَظْمَ) أَيْ تُكَسِّرُهُ.
+p: (ثُمَّ الْمُنَقِّلَةُ الَّتِي تَنْقُلُ الْعَظْمَ بَعْدَ الْكَسْرِ، ثُمَّ الْآمَّةٌ الَّتِي تَصِلُ إِلَى أُمِّ الدِّمَاغِ) وَهِيَ جِلْدَةٌ تَحْتَ الْعَظْمِ فِيهَا الدِّمَاغُ، قَالُوا: ثُمَّ الدَّامِغَةُ، وَهِيَ الَّتِي تَخْرُقُ الْجِلْدَ وَتَصِلُ إِلَى أُمِّ الدِّمَاغِ وَلَمْ يَذْكُرُهَا مُحَمَّدٌ إِذْ لَا فَائِدَةَ فِي ذِكْرِهَا فَإِنَّهُ لَا يَعِيشُ مَعَهَا وَلَيْسَ لَهَا حُكْمٌ، وَلَمْ يَذْكُرِ الْخَارِصَةَ وَالدَّامِعَةَ؛
+t: Fasıl. {Baş yaraları ondur. Hârisa, deriyi çizendir}, yani yarar yahut tırmalar, kan çıkarmaz. {Sonra dâmia, gözyaşına benzer bir şey çıkarandır.} “Gözdeki yaş gibi kanı gösterip akıtmayandır” da denildi. {Sonra dâmiye, kan çıkarandır} ve akıtandır. {Sonra bâdıa, eti kesendir}; “deriyi kesendir” de denildi.
+t: ¶{Sonra mütelâhime, etin içine girendir}; ilk açıklamaya göre etin içine bâdıadan daha çok girer. {Sonra simhâk; o, kemiğin üstündeki bir zardır, yara ona ulaşır. Sonra mûdıha, kemiği gösterendir}, yani açandır. {Sonra hâşime, kemiği ezendir}, yani kırandır.
+t: ¶{Sonra münakkıle, kırdıktan sonra kemiği yerinden oynatandır. Sonra âmme, beyin zarına ulaşandır}; bu, kemiğin altında beyni içine alan zardır. “Sonra dâmiga gelir; zarı yırtıp beyne ulaşandır” dediler. Muhammed onu anmadı; anmakta fayda yoktur, onunla yaşanmaz, hükmü de yoktur. Hârisa ile dâmiayı da anmadı;
+k: Muhammed’in sıralamasında mütelâhime bâdıadan **öncedir**; bu yalnız adlandırma farkıdır, hüküm değişmez.[^1]
+ky: هن 4/465 | sıra
+bs: Kısas ve takdir
+p: لِأَنَّهَا لَا يَبْقَى لَهَا أَثَرٌ غَالِبًا، وَالشَّجَّةُ الَّتِي لَا أَثَرَ لَهَا لَا حُكْمَ لَهَا. قَالَ: (فَفِي الْمُوضِحَةِ الْقِصَاصُ إِنْ كَانَتْ عَمْدًا) لِقَوْلِهِ - تَعَالَى -: ﴿وَالْجُرُوحَ قِصَاصٌ﴾، وَأَنَّهُ مُمْكِنٌ فِيهَا؛ لِأَنَّهُ يُمْكِنُ أَنْ يُنْهِيَ السِّكِّينَ إِلَى الْعَظْمِ فَتَتَحَقَّقُ الْمُسَاوَاةُ، وَقَدْ قَضَى عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ بِالْقِصَاصِ فِي الْمُوضِحَةِ.
+p: قَالَ: (وَفِي الَّتِي قَبْلَهَا حُكُومَةُ عَدْلٍ)؛ لِأَنَّهُ لَيْسَ فِيهَا أَرْشٌ مُقَدَّرٌ وَلَا يُمْكِنُ إِهْدَارُهَا فَتَجِبُ الْحُكُومَةُ، قَالَ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ: مَا دُونَ الْمُوضِحَةِ خُدُوشٌ فِيهَا حُكُومَةُ عَدْلٍ.
+p: وَعَنْ مُحَمَّدٍ فِي الْأَصْلِ: فِيمَا قَبْلَ الْمُوضِحَةِ الْقِصَاصُ دُونَ مَا بَعْدَهَا؛ لِأَنَّهُ يُمْكِنُ اعْتِبَارُ الْمُسَاوَاةِ فِيمَا قَبْلَهَا بِمَعْرِفَةِ قَدْرِ الْجِرَاحَةِ بِمِسْمَارٍ ثُمَّ تُؤْخَذُ حَدِيدَةٌ عَلَى قَدْرِهَا وَيُنْفَذُ فِي اللَّحْمِ إِلَى آخِرِهَا فَيَسْتَوْفِي مِثْلَ مَا فَعَلَ لِقَوْلِهِ - تَعَالَى -: ﴿وَالْجُرُوحَ قِصَاصٌ﴾، وَلَا يُمْكِنُ ذَلِكَ فِيمَا بَعْدَهَا؛ لِأَنَّ كَسْرَ الْعَظْمِ وَتَنَقُّلَهُ لَا تُمْكِنُ الْمُسَاوَاةُ فِيهِ.
+t: çünkü çoğunlukla iz bırakmazlar; izi kalmayan yaranın hükmü yoktur. Müellif dedi ki: {Mûdıhada kasıtsa kısas vardır.} Allah Teâlâ, “Yaralarda kısas vardır” buyurur. Onda mümkündür; bıçağı kemiğe kadar indirmek mümkündür, eşitlik gerçekleşir. Hz. Peygamber de mûdıhada kısasa hükmetmiştir.
+t: ¶Müellif dedi ki: {Ondan öncekilerde bilirkişi takdiri vardır}; belirlenmiş bedel yoktur, karşılıksız bırakmak da mümkün değildir, takdir vâcip olur. Ömer b. Abdülazîz, “Mûdıhadan aşağısı tırmıktır, onlarda bilirkişi takdiri vardır” der.
+t: ¶Muhammed’den el-Asl’da nakledilir: Mûdıhadan öncekinde kısas vardır, sonrakinde yoktur. Öncekilerde eşitliğe bakmak mümkündür: Yaranın derinliği bir çubukla ölçülür, sonra o ölçüde bir demir alınır, ete sonuna kadar batırılır, yaptığının benzeri alınır. Allah Teâlâ, “Yaralarda kısas vardır” buyurur. Sonrakilerde mümkün değildir; kemiği kırmakta ve yerinden oynatmakta eşitlik olmaz.
+k: Bu altı yarada belirli bedel gelmediği için takdir **karşılıksız bırakmamak** içindir.[^1]
+kd: el-Asl’daki söz **zâhir rivayettir**; metinlerdeki “kısas yoktur” sözü Hasan’ın Ebû Hanîfe’den rivayetidir.[^2] Dürrü'l-muhtâr da mûdıhadan öncekilerde kısas gerekmesini **en sahih** diye nakleder.[^3]
+dk: Hz. Peygamber’in mûdıhada kısasa hükmettiği rivayeti **bulunamamıştır**. Ömer b. Abdülazîz’den gelen söz de, “Mûdıhadan aşağısında **hekim ücretinden başka** bedel yoktur” biçimindedir.[^4][^5]
+or: 5:45 | والجروح قصاص | Ölçülebilen yarada kısasın dayanağıdır.
+ky: هن 4/465 | takdir
+ky: تص 389 | zâhir rivayet
+ky: رد 6/582 | en sahih
+ky: عر 4/116 | mûdıhada hüküm
+ky: عر 4/117 | hekim ücreti
+bs: Belirli bedeller
+p: قَالَ: (وَفِي الْمُوضِحَةِ الْخَطَأُ نِصْفُ عُشْرِ الدِّيَةِ، وَفِي الْهَاشِمَةِ الْعُشْرُ، وَفِي الْمُنَقِّلَةِ عُشْرٌ وَنِصْفٌ، وَفِي الْآمَّةِ الثُّلُثُ، وَكَذَا الْجَائِفَةُ، فَإِذَا نَفَذَتْ فَثُلُثَانِ) لِمَا «رَوَى عَمْرُو بْنُ حَزْمٍ أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ كَتَبَ لَهُ: وَفِي الْمُوضِحَةِ خَمْسٌ مِنَ الْإِبِلِ، وَفِي الْهَاشِمَةِ عَشْرٌ،
+p: وَفِي الْمُنَقِّلَةِ خَمْسَةَ عَشَرَ، وَفِي الْآمَّةِ ثُلُثُ الدِّيَةِ»، وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فِي الْجَائِفَةِ ثُلُثُ الدِّيَةِ»، وَعَنْ أَبِي بَكْرٍ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ حَكَمَ فِي جَائِفَةٍ نَفَذَتْ بِثُلُثَيِ الدِّيَةِ؛ لِأَنَّهَا إِذَا نَفَذَتْ فَهِيَ جَائِفَتَانِ. قَالَ: (وَالشِّجَاجُ يَخْتَصُّ بِالْوَجْهِ وَالرَّأْسِ) لُغَةً كَالْخَدَّيْنِ وَالذَّقْنِ وَاللَّحْيَيْنِ وَالْجَبْهَةِ.
+p: (وَالْجَائِفَةُ بِالْجَوْفِ وَالْجَنْبِ وَالظَّهْرِ وَمَا سِوَى ذَلِكَ جِرَاحَاتٌ فِيهَا حُكُومَةُ عَدْلٍ)؛ لِأَنَّهَا غَيْرُ مُقَدَّرَةٍ وَلَا مُهْدَرَةٍ فَتَجِبُ حُكُومَةُ عَدْلٍ. قَالَ: (وَحُكُومَةُ الْعَدْلِ أَنْ يَقُومَ الْمَجْرُوحُ عَبْدًا سَالِمًا وَسَلِيمًا) أَيْ صَحِيحًا وَجَرِيحًا. (فَمَا نَقَصَتِ الْجِرَاحَةُ مِنَ الْقِيمَةِ يُعْتَبَرُ مِنَ الدِّيَةِ) فَإِنْ نَقَصَتْ عُشْرَ الْقِيمَةِ تَجِبُ عُشْرُ الدِّيَةِ وَعَلَى هَذَا، وَأَرَادَ بِالسَّلِيمِ الْجَرِيحَ، وَإِنْ كَانَ مَوْضُوعًا لِلَدِيغٍ اسْتِعَارَةً؛
+p: لِأَنَّهُ فِي مَعْنَاهُ، وَهَذَا عِنْدَ الطَّحَاوِيِّ؛ لِأَنَّ الْحُرَّ لَا يُمْكِنُ تَقْوِيمُهُ وَالْقَيِّمَةُ لِلْعَبْدِ كَالدِّيَةِ لِلْحُرِّ، فَمَا أَوْجَبَتْ نَقْصًا فِي أَحَدِهِمَا اعْتُبِرَ بِالْآخَرِ. وَقَالَ الْكَرْخِيُّ: يُؤْخَذُ مِقْدَارُهُ مِنَ الشَّجَّةِ الَّتِي لَهَا أَرْشٌ مُقَدَّرٌ بِالْحَزْرِ فَيُنْظَرُ كَمْ مِقْدَارُ هَذِهِ الشَّجَّةِ مِنَ الْمُوضِحَةِ فَيَجِبُ بِقَدْرِهِ مِنْ نِصْفِ عُشْرِ الدِّيَةِ.
+t: Müellif dedi ki: {Hatâ ile mûdıhada diyetin yirmide biri, hâşimede onda biri, münakkılede onda biri ve yirmide biri, âmmede üçte biri vardır. Câife de böyledir; öbür yandan çıkarsa üçte ikisi vardır.} Amr b. Hazm, Hz. Peygamber’in ona şöyle yazdığını rivayet eder: “Mûdıhada beş deve, hâşimede on,
+t: ¶münakkılede on beş deve, âmmede diyetin üçte biri vardır.” Hz. Peygamber, “Câifede diyetin üçte biri vardır” buyurur. Ebû Bekir’in, öbür yandan çıkan câifede diyetin üçte ikisine hükmettiği nakledilir; çıkınca iki câifedir. Müellif dedi ki: {Bu yaralar yüze ve başa özgüdür}, sözlükte böyledir; yanaklar, çene ucu, iki çene ve alın gibi.
+t: ¶{Câife karna, yana ve sırta özgüdür. Bunların dışındakiler yaralamadır, onlarda bilirkişi takdiri vardır}; ne belirlenmiştir ne karşılıksızdır, takdir vâcip olur. Müellif dedi ki: {Bilirkişi takdiri, yaralının sağlam ve yaralı köle olarak değerinin biçilmesidir. Yara değerden ne eksilttiyse diyetten o kadarına bakılır.} Değerin onda birini eksilttiyse diyetin onda biri vâcip olur, böyle devam eder. “Selîm” sözüyle, aslında zehirlenmiş kişi için konulmuş olsa da, mecazla yaralıyı kasteder;
+t: ¶onun anlamındadır. Bu, Tahâvî’ye göredir; hürün değerini biçmek mümkün değildir. Kölede değer, hürde diyet gibidir; birinde eksiklik gerektiren, ötekine bakılarak hesaplanır. Kerhî der ki: Miktarı, belirli bedeli olan yaradan tahminle alınır; bu yaranın mûdıhanın ne kadarı olduğuna bakılır, diyetin yirmide birinden o kadarı vâcip olur.
+k: Mûdıha gibi bir yara **bacakta veya koldaysa** belirli bedel yoktur, takdir gerekir.[^1]
+kd: Fetva **Tahâvî’nin hesabıyladır**.[^2] Yara yüzde veya baştaysa Kerhî’nin hesabıyla da fetva verilebilir, müftüye zorsa hep Tahâvî’ninkiyle.[^3]
+dk: Hâşime, Amr b. Hazm mektubunun bilinen rivayetinde **geçmez**; on deve Zeyd b. Sâbit’ten nakledilir.[^4]
+hd: tirmidhi | فِي الْمَوَاضِحِ خَمْسٌ خَمْسٌ | Her mûdıhada beş deve olduğunu bildirir.
+tb: Yaraların bedeli (hatâda)
+| Yara | Ne yapar? | Bedel |
+| İlk altısı | Deri ve ette kalır | Takdir |
+| Mûdıha | Kemiği açar | 5 deve |
+| Hâşime | Kemiği kırar | 10 deve |
+| Münakkıle | Kemiği oynatır | 15 deve |
+| Âmme | Beyin zarına ulaşır | 1/3 diyet |
+| Câife | Karın boşluğuna girer | 1/3 diyet |
+ky: هن 4/466 | bacak, kol
+ky: تص 389 | fetva
+ky: رد 6/582 | Kerhî’nin yeri
+ky: عر 4/117 | hâşime
+oz: Baş ve yüz yaralarının on derecesi vardır.
+oz: Mûdıhada kasıtta kısas, hatâda beş deve gerekir.
+oz: Kemiği kıran yaralarda kısas yoktur.
+oz: Takdir, yaranın bir kölenin değerinden eksilttiği orandır.
+al: Alnını yardı, kemik göründü, kasıttı. | Kısas uygulanır.
+al: Bıçak karnından girip sırtından çıktı, iyileşti. | Üçte iki diyet.
+al: Kolunda kemiği gösteren yara açtı. | Takdir; mûdıha sayılmaz.
+al: Yara kölenin değerini yirmide bir eksiltirdi. | Diyetin yirmide biri.
+s: Mûdıhada denklik niçin mümkündür? | Kemik sınırdır | Yara küçüktür | Kan azdır | Baştadır || Bıçak kemiğe kadar indirilir.
+s: Hâşimede kısas niçin yoktur? | Kırmada eşitlik olmaz | Az görülür | Günahı yoktur | Diyeti çoktur || Kemik ölçüyle kırılamaz.
+s: Dâmiga niçin sayılmadı? | Onunla yaşanmaz | İz bırakmaz | Yüzdedir | Azdır || Hükmü öldürmenin hükmüdür.
+s: Takdirde niçin köleye benzetilir? | Hürün değeri biçilmez | Köle zayıftır | Diyeti yoktur | Gelenektir || Kölede değer, hürde diyet yerindedir.
 
-# 5-024
-## كِتَابُ الدِّيَاتِ | Diyet: Miktarı ve cinsleri
-g: Diyet niçin vâciptir? Kaç deve, dinar veya dirhemdir? Kasta benzer öldürmede nasıl ağırlaşır? Kadının ve zimmînin diyeti nedir?
-bs: Diyetin adı ve dayanağı
-p: (كِتَابُ الدِّيَاتِ) الدِّيَةُ مَا يُؤَدَّى، وَلَمَّا كَانَ الْقَتْلُ يُوجِبُ مَالًا يُدْفَعُ إِلَى الْأَوْلِيَاءِ سُمِّيَ دِيَةً، وَإِنَّمَا خُصَّ بِمَا يُؤَدَّى بَدَلَ النَّفْسِ دُونَ غَيْرِهَا مِنَ الْمُتْلَفَاتِ؛
-p: لِأَنَّ الِاسْمَ يُشْتَقُّ لِلتَّعْرِيفِ بِالتَّخْصِيصِ وَلَا يَطْرُدُونَهُ، وَوُجُوبُ الدِّيَةِ فِي الْقَتْلِ لِحِكْمَةٍ بَالِغَةٍ، وَهِيَ صَوْنُ بُنْيَانِ الْآدَمِيِّ عَنِ الْهَدْمِ وَدَمِهِ عَنِ الْهَدَرِ، وَجَبَتْ بِالْكِتَابِ وَالسُّنَّةِ، وَهُوَ قَوْلُهُ - تَعَالَى -: ﴿وَدِيَةٌ مُسَلَّمَةٌ إِلَى أَهْلِهِ﴾، وَقَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فِي النَفْسِ الْمُؤْمِنَةِ مِائَةٌ مِنَ الْإِبِلِ» أَيْ تَجِبُ بِسَبَبِ قَتْلِ النَّفْسِ الْمُؤْمِنَةِ مِائَةٌ مِنَ الْإِبِلِ.
-t: {Diyetler kitabı.} Diyet, ödenen şeydir. Öldürme velilere verilen bir mal gerektirdiği için bu mala diyet denildi. Öteki telef edilenler dışında yalnız canın bedeli olarak ödenene özgü kılındı;
-t: ¶isim, özelleştirerek tanıtmak için türetilir, her yere yayılmaz. Öldürmede diyetin vâcip olması yüksek bir hikmet içindir: insanın yapısını yıkılmaktan, kanını karşılıksız kalmaktan korumaktır. Kitap ve sünnetle vâcip olmuştur. Kitap, Allah Teâlâ’nın, “Ailesine teslim edilecek bir diyet” sözüdür. Sünnet Hz. Peygamber’in, “Mümin canda yüz deve vardır” sözüdür; yani mümin bir canı öldürmek sebebiyle yüz deve vâcip olur.
-k: Can dışındaki yaralamada gerekene ayrıca “**erş**” denir; dersimizde “yaralama bedeli” diye geçer.[^1]
-or: 4:92 | ودية مسلمة الي اهله | Diyeti öldürülenin ailesine verilecek hak yapar.
-hd: nasai | وَأَنَّ فِي النَّفْسِ الدِّيَةَ مِائَةً مِنَ الْإِبِلِ | Amr b. Hazm’a yazılan mektupta geçer.
-ky: رد 6/573 | erş
-bs: Ağırlaştırılmış diyet
-p: قَالَ: (الدِّيَةُ الْمُغَلَّظَةُ خَمْسٌ وَعِشْرُونَ بِنْتُ مَخَاضٍ وَمِثْلُهَا بِنْتُ لَبُونٍ وَحِقَاقٌ وَجِذَاعٌ ‹م›)، وَقَالَ مُحَمَّدٌ: ثَلَاثُونَ جَذَعَةً وَثَلَاثُونَ حِقَّةً وَأَرْبَعُونَ مَا بَيْنَ ثَنِيَّةٍ إِلَى بَازِلِ عَامٍ كُلُّهَا خَلِفَاتٌ فِي بُطُونِهَا أَوْلَادُهَا لِمَا رُوِيَ عَنِ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَنَّهُ قَالَ فِي حَجَّةِ الْوَدَاعِ: «أَلَا إِنَّ قَتِيلَ خَطَأِ الْعَمْدِ قَتِيلُ السَّوْطِ وَالْعَصَا،
-p: وَفِيهِ مِائَةٌ مِنَ الْإِبِلِ مِنْهَا أَرْبَعُونَ فِي بُطُونِهَا أَوْلَادُهَا»، وَدِيَةُ شِبْهِ الْعَمْدِ أَغْلَظُ فَتَجِبُ كَمَا قُلْنَا. وَلَهُمَا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فِي النَّفْسِ مِائَةٌ مِنَ الْإِبِلِ»، وَرَوَى الزُّهْرِيُّ أَنَّ الدِّيَةَ كَانَتْ عَلَى عَهْدِ رَسُولِ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَرْبَاعًا، وَمَعْلُومٌ أَنَّهُ لَا يُرَادُ بِهِ الْخَطَأُ، فَبَقِيَ الْمُرَادُ شِبْهُ الْعَمْدِ، وَلَوْ أَوْجَبْنَا الْحَوَامِلَ وَجَبَ الزِّيَادَةُ عَلَى الْمِائَةِ.
-p: وَعَنِ ابْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ أَنَّ التَّغْلِيظَ أَرْبَاعٌ كَمَا قُلْنَا وَلَا يُعْرَفُ ذَلِكَ إِلَّا سَمَاعًا فَكَانَ مُعَارِضًا لِمَا رُوِيَ، وَلِأَنَّ الصَّحَابَةَ اخْتَلَفُوا فِي صِفَةِ التَّغْلِيظِ، وَلَوْ كَانَ مَا رُوِّينَاهُ ثَابِتًا لَارْتَفَعَ خُصُوصًا وَقَدْ وَرَدَ عَلَى زَعْمِكُمْ فِي حَجَّةِ الْوَدَاعِ مَعَ تَكَاثُرِ الْمُسْلِمِينَ فَكَانَ يَشْتَهِرُ،
-p: وَلَوِ اشْتُهِرَ لَاحْتَجَّ بِهِ الْبَعْضُ عَلَى الْبَعْضِ، وَلَوِ احْتَجَّ لَارْتَفَعَ الْخِلَافُ، وَلَمَّا لَمْ يَرْتَفِعْ دَلَّ عَلَى عَدَمِ ثُبُوتِهِ وَلِأَنَّهُ لَا يَجُوزُ إِيجَابُ الْحَامِلِ فَإِنَّهُ لَا يُعْلَمُ الْحَمْلُ حَقِيقَةً فَيَكُونُ تَكْلِيفُ مَا لَيْسَ فِي الْوُسْعِ.
-t: Müellif dedi ki: {Ağırlaştırılmış diyet yirmi beş bir yaşını bitirmiş dişi deve, bir o kadar iki yaşını bitirmiş dişi deve, üç yaşını bitirmiş ve dört yaşını bitirmiş devedir ‹م›.} Muhammed der ki: Otuz dört yaşını bitirmiş, otuz üç yaşını bitirmiş, kırk da beş yaşını bitirmişten dokuz yaşına kadar deve; bu kırkın hepsi gebedir, yavruları karnındadır. Çünkü Hz. Peygamber’in Vedâ haccında şöyle dediği rivayet edilir: “Dikkat edin, kasıt hatâsıyla öldürülen, kamçı ve sopayla öldürülendir;
-t: ¶onda yüz deve vardır, bunların kırkının yavruları karnındadır.” Kasta benzer öldürmenin diyeti daha ağırdır, dediğimiz gibi vâcip olur. Ebû Hanîfe ile Ebû Yûsuf’un delili Hz. Peygamber’in, “Canda yüz deve vardır” sözüdür. Zührî, diyetin Hz. Peygamber zamanında dört eşit bölüm olduğunu rivayet eder; bununla hatânın kastedilmediği bilinir, geriye kasta benzer kalır. Gebe develeri vâcip kılsaydık yüzü aşmak gerekirdi.
-t: ¶İbn Mesud’dan, ağırlaştırmanın dediğimiz gibi dört bölümle olduğu nakledilir. Bu ancak işitmekle bilinir, rivayet edilene karşı durur. Bir de sahâbe ağırlaştırmanın nasıl olacağında ihtilâf etmiştir; rivayet ettiğimiz sabit olsaydı ihtilâf kalkardı. Hele sizin görüşünüze göre, Müslümanların çokluğu içinde Vedâ haccında söylenmiştir; meşhur olurdu.
-t: ¶Meşhur olsaydı bir kısmı onunla ötekine delil getirirdi, delil getirse ihtilâf kalkardı. Kalkmayınca sabit olmadığını gösterir. Bir de gebe hayvanı vâcip kılmak câiz değildir; gebelik kesin bilinmez, güç yetmeyen şeyle yükümlü kılmak olur.
-k: **Harfler.** ‹م› ağırlaştırılmış diyetin üç bölüm ve kırkının gebe olması: **Muhammed** ayrılır.
-k: Şâfiî **Muhammed gibi** der; delilleri aynı hadistir.[^1]
-kd: et-Tashîh’e göre **sahih** olan, İbn Mesud’un görüşü, yani dört bölümdür.[^2]
-ky: هن 4/460 | Şâfiî
-ky: تص 387 | dört bölüm
-bs: Hatâ diyeti, altın ve gümüş
-p: قَالَ: (وَغَيْرُ الْمُغَلَّظَةِ عِشْرُونَ ابْنُ مَخَاضٍ وَمِثْلُهَا بَنَاتُ مَخَاضٍ وَبَنَاتُ لَبُونٍ وَحِقَاقٌ وَجِذَاعٌ) فَهِيَ أَخْمَاسٌ مِنْ كُلِّ صِنْفٍ عِشْرُونَ هَكَذَا قَالَهُ ابْنُ مَسْعُودٍ. وَرُوِيَ «أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَضَى فِي قَتِيلٍ قُتِلَ خَطَأً بِمِائَةٍ مِنَ الْإِبِلِ أَخْمَاسًا» كَمَا قُلْنَا، وَلِأَنَّ الْخَطَأَ أَخَفُّ فَنَاسَبَ التَّخْفِيفَ فِي مُوجَبِهِ وَذَلِكَ بِمَا ذَكَرْنَا.
-p: قَالَ: (أَوْ أَلْفُ دِينَارٍ، أَوْ عَشَرَةُ آلَافِ دِرْهَمٍ) كُلُّ عَشَرَةٍ وَزْنُ سَبْعَةِ مَثَاقِيلَ لِمَا رَوَى مَرَّارُ بْنُ حَارِثَةَ قَالَ: «قُطِعَتْ يَدٌ عَلَى عَهْدِ رَسُولِ اللَّهِ ﷺ فَقَضَى عَلَى الْقَاطِعِ بِخَمْسَةِ آلَافِ دِرْهَمٍ»، وَعَنْ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَضَى فِي الدِّيَةِ بِعَشَرَةِ آلَافِ دِرْهَمٍ وَمِنَ الدَّنَانِيرِ بِأَلْفِ دِينَارٍ، وَرُوِيَ:
-p: «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَضَى فِي قَتِيلٍ بِعَشَرَةِ آلَافِ دِرْهَمٍ»، وَمَا رُوِيَ أَنَّهُ قَضَى بِاثْنَيْ عَشَرَ أَلْفٍ. قَالَ مُحَمَّدُ بْنُ الْحَسَنِ: كَانَ وَزْنُ سِتَّةٍ فَيُحْمَلُ عَلَيْهِ تَوْفِيقًا. (وَلَا تَجِبُ الدِّيَةُ مِنْ شَيْءٍ آخَرَ ‹سم›) وَقَالَا: تَجِبُ مِنَ الْبَقَرِ مِائَتَا بَقَرَةٍ وَمِنَ الْغَنَمِ أَلْفَا شَاةٍ وَمِنَ الْحُلَلِ مِائَتَا حُلَّةٍ كُلُّ حُلَّةٍ ثَوْبَانِ إِزَارٌ وَرِدَاءٌ،
-p: لِمَا رَوَى عَبِيدَةُ السَّلْمَانِيُّ أَنَّ عُمَرَ رَضِيَ اللَّهُ عَنْهُ قَضَى فِي الدِّيَةِ بِعَشَرَةِ آلَافِ دِرْهَمٍ، وَمِنَ الدَّنَانِيرِ بِأَلْفِ دِينَارٍ، وَمِنَ الْإِبِلِ بِمِائَةٍ، وَمِنَ الْبَقَرِ بِمِائَتَيْ بَقَرَةٍ، وَمِنَ الْغَنَمِ بِأَلْفَيْ شَاةٍ، وَمِنَ الْحُلَلِ بِمِائَتَيْ حُلَّةٍ، وَمُرَادُهُ أَنَّهُ قَدَّرَ الدِّيَةَ بِهَذِهِ الْمَقَادِيرِ؛ لِأَنَّ الْقَضَاءَ لَمْ يَقَعْ فِي وَقْتٍ وَاحِدٍ بِجَمِيعِ هَذِهِ الْأَجْنَاسِ.
-p: وَلِأَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فِي النَّفْسِ مِائَةٌ مِنَ الْإِبِلِ»، وَقَضِيَّتُهُ أَنْ لَا يَجِبَ مَا سِوَاهَا إِلَّا مَا دَلَّ الدَّلِيلُ عَلَيْهِ، وَإِنَّمَا دَلَّ عَلَى الذَهَبِ وَالْفِضَّةِ هُوَ مَا تَقَدَّمَ مِنْ قَضَائِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ.
-p: وَمِنْ أَصْحَابِنَا مَنْ رَوَى عَنْ أَبِي حَنِيفَةَ مِثْلَ قَوْلِهِمَا، فَإِنَّهُ قَالَ: إِذَا صَالَحَ الْوَلِيُّ عَلَى أَكْثَرَ مِنْ مِائَتَيْ بَقَرَةٍ أَوْ مِائَتَيْ حُلَّةٍ لَمْ يَجُزْ، وَهَذَا آيَةُ التَّقْدِيرِ. قَالَ: (وَدِيَةُ الْمَرْأَةِ نِصْفُ ذَلِكَ) هَكَذَا رُوِيَ عَنِ النَّبِيِّ ﷺ وَعَنْ عُمَرَ وَعَلِيٍّ وَابْنِ مَسْعُودٍ وَزَيْدِ بْنِ ثَابِتٍ كَذَلِكَ أَيْضًا وَلِأَنَّهَا فِي الْمِيرَاثِ، وَالشَّهَادَةِ عَلَى النِّصْفِ مِنَ الرَّجُلِ فَكَذَلِكَ الدِّيَةُ.
-t: Müellif dedi ki: {Ağırlaştırılmamış diyet yirmi bir yaşını bitirmiş erkek deve, bir o kadar bir yaşını bitirmiş dişi, iki yaşını bitirmiş dişi, üç yaşını bitirmiş ve dört yaşını bitirmiş devedir.} Beş bölümdür, her sınıftan yirmi. İbn Mesud böyle söyler. Hz. Peygamber’in hatâ ile öldürülen birinde, dediğimiz gibi, beş bölüm hâlinde yüz deveye hükmettiği rivayet edilir. Hatâ daha hafiftir, gereğinde de hafifletmek uygundur, bu da andığımızla olur.
-t: ¶Müellif dedi ki: {Yahut bin dinar veya on bin dirhem}; her on dirhem yedi miskal ağırlığındadır. Mürâr b. Hârise, “Allah’ın Resûlü zamanında bir el kesildi, kesenin beş bin dirhem ödemesine hükmetti” diye rivayet eder. Ömer’in diyette on bin dirheme, dinardan bin dinara hükmettiği nakledilir. Hz. Peygamber’in de,
-t: ¶bir öldürülende on bin dirheme hükmettiği rivayet edilir. On iki bine hükmettiği rivayeti hakkında Muhammed b. el-Hasen der ki: O dirhem altı miskal ağırlığındaydı. İkisini uzlaştırmak için buna yorulur. {Diyet başka bir şeyden vâcip olmaz ‹سم›.} İkisi der ki: Sığırdan iki yüz sığır, davardan iki bin koyun, elbiseden iki yüz takım vâcip olur; her takım iki parçadır: bir izar, bir ridâ.
-t: ¶Abîde es-Selmânî, Ömer’in diyette on bin dirheme, dinardan bin dinara, deveden yüze, sığırdan iki yüz sığıra, davardan iki bin koyuna, elbiseden iki yüz takıma hükmettiğini rivayet eder. Kastı, diyeti bu miktarlarla ölçmüş olmasıdır; hüküm bütün bu cinslerle bir vakitte verilmemiştir.
-t: ¶Ebû Hanîfe’nin delili, Hz. Peygamber’in, “Canda yüz deve vardır” sözüdür. Bunun gereği, delilin gösterdiği dışında, ondan başkasının vâcip olmamasıdır; delil de altın ve gümüşü göstermiştir, bu da Hz. Peygamber’in geçen hükmüdür.
-t: ¶Âlimlerimizden biri Ebû Hanîfe’den ikisinin sözü gibi rivayet eder: “Veli iki yüz sığırdan veya iki yüz takımdan fazlasına sulh yaparsa câiz olmaz” demiştir. Bu, onlarla ölçmenin işaretidir. Müellif dedi ki: {Kadının diyeti bunun yarısıdır.} Hz. Peygamber’den, Ömer, Ali, İbn Mesud ve Zeyd b. Sâbit’ten böyle rivayet edilir. Mirasta ve tanıklıkta da erkeğin yarısı üzeredir, diyet de böyledir.
-k: **Harfler.** ‹سم› diyetin yalnız deve, altın ve gümüşten olması: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Şâfiî’ye göre gümüşten **on iki bin** dirhemdir; hatâ diyetinde de bir yaşındaki erkek deve yerine iki yaşındakini koyar.[^1]
-kd: et-Tashîh üç cinsle sınırlı olmada Ebû Hanîfe’nin sözünü **sahih** sayar.[^2]
-dk: Hz. Peygamber’in on bin dirheme hükmettiği rivayeti **bulunamamıştır**; on iki bin hadisi sünen kitaplarındadır. Kadının diyetinin yarım olduğu hadisi Muâz’dan, senedi tartışmalı yollarla gelir.[^3][^4]
-hd: abudawud | فِي دِيَةِ الْخَطَإِ عِشْرُونَ حِقَّةً وَعِشْرُونَ جَذَعَةً | Beş bölümün dayanağıdır.
-ky: هن 4/461 | gümüş
-ky: تص 387 | üç cins
-ky: عر 4/98 | on bin
-ky: عر 4/100 | kadının diyeti
-bs: Zimmînin ve müste’menin diyeti
-p: قَالَ: (وَلَا تَغْلِيظَ إِلَّا فِي الْإِبِلِ)؛ لِأَنَّهُ لَمْ يَرِدِ النَّصُّ بِالتَّغْلِيظِ إِلَّا فِيهَا وَلَا يُعْرَفُ ذَلِكَ إِلَّا نَصًّا. قَالَ: (وَدِيَةُ الْمُسْلِمِ وَالذِّمِّيِّ سَوَاءٌ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «دِيَةُ كُلِّ ذِي عَهْدٍ فِي عَهْدِهِ أَلْفُ دِينَارٍ». وَقَالَ الزُّهْرِيُّ: قَضَى أَبُو بَكْرٍ وَعُمَرُ وَعَلِيٌّ رَضِيَ اللَّهُ عَنْهُمْ فِي دِيَةِ الذِّمِّيِّ بِمِثْلِ دِيَةِ الْمُسْلِمِ.
-p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِذَا قَبِلُوهَا فَأَعْلِمْهُمْ أَنَّ لَهُمْ مَا لِلْمُسْلِمِينَ وَعَلَيْهِمْ مَا عَلَى الْمُسْلِمِينَ»، وَلِلْمُسْلِمِينَ إِذَا قُتِلَ قَتِيلُهُمْ أَلْفُ دِينَارٍ فَيَكُونُ لَهُمْ كَذَلِكَ، وَكَذَلِكَ دِيَةُ الْمُسْتَأْمَنِ لِمَا «رَوَى ابْنُ عَبَّاسٍ أَنَّ مُسْتَأْمَنَيْنِ جَاءَا إِلَى رَسُولِ اللَّهِ ﷺ فَكَسَاهُمَا وَحَمَلَهُمَا وَخَرَجَا مِنْ عِنْدِهِ، فَلَقِيَهُمَا عَمْرُو بْنُ أُمَيَّةَ الضَّمْرِيُّ فَقَتَلَهُمَا وَلَمْ يَعْلَمْ بِأَمَانِهِمَا، فَوَدَاهُمَا رَسُولُ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ بِدِيَتَيْ حُرَّيْنِ مُسْلِمَيْنِ».
-t: Müellif dedi ki: {Ağırlaştırma yalnız devededir.} Ağırlaştırma nassı yalnız onda gelmiştir, bu da ancak nasla bilinir. Müellif dedi ki: {Müslümanla zimmînin diyeti eşittir.} Hz. Peygamber, “Ahdi süren her ahit sahibinin diyeti bin dinardır” buyurur. Zührî der ki: Ebû Bekir, Ömer ve Ali zimmînin diyetinde Müslümanınkinin benzerine hükmettiler.
-t: ¶Hz. Peygamber, “Bunu kabul ederlerse onlara, Müslümanların hakkının onların da hakkı, Müslümanların yükümlülüğünün onların da yükümlülüğü olduğunu bildir” buyurur. Müslümanlardan biri öldürülünce onlara bin dinar vardır, onlara da böyle olur. Müste’menin diyeti de böyledir. İbn Abbas’ın rivayetine göre iki müste’men Allah’ın Resûlü’ne geldi; onları giydirdi, binek verdi. Yanından çıkınca Amr b. Ümeyye ed-Damrî onlarla karşılaşıp ikisini öldürdü, güvencelerini bilmiyordu. Allah’ın Resûlü ikisi için iki hür Müslümanın diyetini ödedi.
-k: Müste’mende bir metin diyet olmadığını sahih sayar; Dürrü'l-muhtâr eşitliğin el-İhtiyâr’da **kesin söylendiğini**, Zeylaî’nin de bunu sahih saydığını bildirir.[^1]
-kd: Şâfiî’ye göre Yahudi ve Hristiyanın diyeti **dört bin**, Mecûsînin sekiz yüz dirhemdir; Mâlik’e göre Yahudi ve Hristiyanınki altı bindir.[^2]
-dk: “Bin dinar” hadisi Ebû Dâvûd’un rivayetinde **mürseldir**; “Müslümanların hakkı onların da hakkıdır” sözünü tahrîcciler bulamamıştır.[^3][^4]
-tb: Tam diyet
-| Cins | Miktar |
-| Deve, ağır | 100: dört sınıftan 25’er |
-| Deve, hafif | 100: beş sınıftan 20’şer |
-| Altın | 1.000 dinar |
-| Gümüş | 10.000 dirhem |
-| Sığır, koyun, takım | İkisine göre 200, 2.000, 200 |
-ky: رد 6/575 | müste’men
-ky: هن 4/461 | gayrimüslim diyeti
-ky: عر 4/101 | bin dinar
-ky: عر 4/105 | haklar
-oz: Diyet canın bedelidir, Kitap ve sünnetle sabittir.
-oz: Kasta benzerde deveyle ağırlaşır, hatâda hafifler.
-oz: Kadının diyeti erkeğinkinin yarısıdır.
-oz: Zimmî, müste’men ve Müslüman diyette eşittir.
-al: Hatâyla öldürdüm, param altın. | Bin dinar gerekir; altında ağırlaştırma da yoktur.
-al: Sığırla ödeyebilir miyim? | Ebû Hanîfe’ye göre hayır, iki imama göre evet.
-al: Öldürülen bir Hristiyan zimmîdir. | Diyeti Müslümanınki kadardır.
-al: Kasta benzer öldürmede kaç deve? | Yine yüz; yalnız yaşları büyüktür.
-s: Ağırlaştırma niçin yalnız devededir? | Nas onda gelmiştir | Deve pahalıdır | Deve azdır | Altın yoktur || Bu ancak nasla bilinir.
-s: Gebe deve niçin şart olamaz? | Gebelik kesin bilinmez | Etleri yenmez | Yaşlıdır | Yasaktır || Bilinmeyenle yükümlü kılınmaz.
-s: On iki bin rivayeti nasıl uzlaştırılır? | O dirhem daha hafifti | Yanlıştır | Kadınlaradır | Kaldırılmıştır || Altı miskal ağırlığındaydı.
-s: Sahâbenin ihtilâfı neyi gösterir? | Rivayetin sabit olmadığını | İcmâı | Hükmün olmadığını | Diyetin sünnet olduğunu || Sabit olsa onunla delil getirirlerdi.
+# 5-029
+## تَدَاخُلُ الْأُرُوشِ وَالْبُرْءُ | Baş yarasıyla giden akıl, saç ve duyular
+g: Baş yarılınca akıl veya saç da giderse iki bedel mi gerekir? Duyunun gittiği nasıl anlaşılır? İyileşen yaraya bedel var mıdır?
+bs: Bedeller iç içe girer mi?
+p: قَالَ: (وَمَنْ شَجَّ رَجُلًا فَذَهَبَ عَقْلُهُ أَوْ شَعْرُ رَأْسِهِ دَخَلَ فِيهِ أَرْشُ الْمُوضِحَةِ)؛ لِأَنَّ الْعَقْلَ إِذَا فَاتَ فَاتَ مَنْفَعَةُ جَمِيعِ الْأَعْضَاءِ فَصَارَ كَمَا إِذَا شَجَّهُ فَمَاتَ، وَأَمَّا الشَّعْرُ فَلِأَنَّ أَرْشَ الْمُوضِحَةِ يَجِبُ لِفَوَاتِ بَعْضِ الشَّعْرِ حَتَّى لَوْ نَبَتَتْ سَقَطَ الْأَرْشُ، وَالدِّيَةُ تَجِبُ بِفَوَاتِ جَمِيعِ الشَّعْرِ، وَقَدْ تَعَلَّقَا بِفِعْلٍ وَاحِدٍ فَيَدْخُلُ الْجُزْءُ فِي الْكُلِّ كَمَا لَوْ قَطَعَ أُصْبُعَهُ فَشُلَّتْ يَدُهُ.
+p: قَالَ: (وَإِنْ ذَهَبَ سَمْعُهُ أَوْ بَصَرُهُ أَوْ كَلَامُهُ لَمْ تَدْخُلْ، وَيَجِبُ أَرْشُ الْمُوضِحَةِ مَعَ ذَلِكَ) لِمَا رُوِّينَا عَنْ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَضَى فِي ضَرْبَةٍ وَاحِدَةٍ بِأَرْبَعِ دِيَاتٍ وَلِأَنَّ مَنْفَعَةَ كُلِّ عُضْوٍ مِنْ هَذِهِ الْأَعْضَاءِ مُخْتَصَّةٌ بِهِ لَا تَتَعَدَّى إِلَى غَيْرِهِ فَأَشْبَهَ الْأَعْضَاءَ الْمُخْتَلِفَةَ بِخِلَافِ الْعَقْلِ فَإِنَّ مَنْفَعَتَهُ تَتَعَدَّى إِلَى جَمِيعِ الْأَعْضَاءِ.
+p: وَعَنْ أَبِي يُوسُفَ أَنَّ الشَّجَّةَ تَدْخُلُ فِي دِيَةِ السَّمْعِ وَالْكَلَامِ دُونَ الْبَصَرِ؛ لِأَنَّ السَّمْعَ وَالْكَلَامَ أَمْرٌ بَاطِنٌ فَاعْتَبَرَهُ بِالْعَقْلِ، أَمَّا الْبَصَرُ أَمْرٌ ظَاهِرٌ فَلَا يَلْتَحِقُ بِهِ.
+t: Müellif dedi ki: {Birinin başını yarar da aklı veya saçı giderse mûdıhanın bedeli bunun içine girer.} Akıl gidince bütün uzuvların yararı gider, onu yaralamış da ölmüş gibi olur. Saça gelince, mûdıhanın bedeli saçın bir kısmının gitmesiyle vâcip olur; yeniden biterse bedel düşer. Diyet de saçın tamamının gitmesiyle vâcip olur. İkisi bir işe bağlanmıştır, parça bütüne girer; parmağını kesip elinin çolak kalması gibidir.
+t: ¶Müellif dedi ki: {İşitmesi, görmesi veya konuşması giderse girmez, onunla birlikte mûdıhanın bedeli de vâcip olur.} Rivayet ettiğimiz gibi Ömer bir vuruşta dört diyete hükmetmiştir. Bir de bu uzuvların her birinin yararı kendine özgüdür, başkasına geçmez; ayrı uzuvlara benzer. Akıl böyle değildir; yararı bütün uzuvlara geçer.
+t: ¶Ebû Yûsuf’tan, yaranın görmenin değil, işitmenin ve konuşmanın diyetine girdiği nakledilir. İşitme ve konuşma içteki bir iştir, onu akla kıyas eder. Görme ise dıştaki bir iştir, ona katılmaz.
+k: Züfer’e göre akılda ve saçta da **girmez**; ikisi de cana ulaşmayan ayrı cinayetlerdir.[^1]
+ky: هن 4/467 | Züfer
+bs: Duyunun gittiği nasıl bilinir?
+p: وَطَرِيقُ مَعْرِفَةِ ذَهَابِ هَذِهِ الْأَشْيَاءِ وَبَقَائِهَا اعْتِرَافُ الْجَانِي أَوْ تَصْدِيقُهُ لِلْمَجْنِيِّ عَلَيْهِ أَوْ بِنُكُولِهِ عَنِ الْيَمِينِ كَمَا فِي سَائِرِ الْحُقُوقِ وَيُعْرَفُ الْبَصَرُ بِأَنْ يَنْظُرَهُ عَدْلَانِ مِنَ الْأَطِبَّاءِ؛ لِأَنَّهُ ظَاهِرٌ يُعْرَفُ. وَمِنْ أَصْحَابِنَا مَنْ قَالَ: يَسْتَعْلِمُ الْبَصَرَ؛ بِأَنْ يَجْعَلَ بَيْنَ يَدَيْهِ حَيَّةً يَخْتَبِرُ حَالَهُ بِهَا.
+p: وَأَمَّا السَّمْعُ فَيَسْتَغْفِلُ الْمُدَّعِي ذَهَابَ سَمْعِهِ كَمَا رُوِيَ أَنَّ رَجُلًا ضَرَبَ امْرَأَةً فَادَّعَتْ ذَهَابَ سَمْعِهَا، فَاحْتَكَمَا إِلَى الْقَاضِي إِسْمَاعِيلَ بْنِ حَمَّادِ بْنِ أَبِي حَنِيفَةَ فَتَشَاغَلَ عَنْهَا ثُمَّ الْتَفَتَ إِلَيْهَا فَقَالَ: غَطِّي عَوْرَتَكِ فَجَمَعَتْ ذَيْلَهَا فَعَلِمَ أَنَّهَا كَاذِبَةٌ، وَأَمَّا الْكَلَامُ فَيُعْرَفُ بِأَنْ يُسْتَغْفَلَ حَتَّى يُسْمَعَ كَلَامُهُ أَوَّلًا، وَأَمَّا الشَّمُّ فَيُخْتَبَرُ بِالرَّائِحَةِ الْكَرِيهَةِ فَإِنْ جَمَعَ مِنْهَا وَجْهُهُ عُلِمَ أَنَّهُ كَاذِبٌ.
+t: Bunların gidip gitmediğini bilmenin yolu, cinayet işleyenin itirafı veya yaralıyı doğrulaması yahut, öteki haklardaki gibi, yeminden kaçınmasıdır. Görme, âdil iki hekimin bakmasıyla da bilinir; dıştandır, anlaşılır. Âlimlerimizden biri, “Görme, önüne yılan konularak hâli denenip anlaşılır” demiştir.
+t: ¶İşitmede, işitmesinin gittiğini iddia eden gafil avlanır. Rivayet edilir ki bir adam bir kadına vurdu, kadın işitmesinin gittiğini iddia etti. Ebû Hanîfe’nin torunu kadı İsmail b. Hammâd’a başvurdular. Kadı bir süre başka işle oyalandı, sonra ona dönüp, “Açılan yerini ört” dedi. Kadın eteğini topladı; yalan söylediği anlaşıldı. Konuşma da, sözü işitilinceye kadar gafil avlanmasıyla bilinir. Koklama kötü kokuyla denenir; yüzünü buruşturursa yalan söylediği bilinir.
+k: Çocuğun duyularında sağlamlık **delille veya ikrarla** bilinmezse cinayet işleyenin inkârı dinlenir, takdir gerekir.[^1]
+ky: رد 6/584 | çocukta
+bs: Beklemek ve iyileşmek
+p: قَالَ: (وَلَا يُقْتَصُّ مِنَ الْمُوضِحَةِ وَالطَّرَفِ حَتَّى تَبْرَأَ) لِمَا رُوِيَ «أَنَّ رَجُلًا جَرَحَ حَسَّانَ بْنَ ثَابِتٍ فَجَاءَ الْأَنْصَارُ إِلَى رَسُولِ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَطَلَبُوا الْقِصَاصَ فَقَالَ: انْتَظِرُوا مَا يَكُونُ مِنْ صَاحِبِكُمْ»، فَأَمَّا الْجِرَاحَةُ الْخَطَأُ فَلَا شُبْهَةَ فِيهَا؛ لِأَنَّهَا إِنِ اقْتَصَرَتْ فَظَاهِرٌ وَإِنْ سَرَتْ فَقَدْ أَخَذَ بَعْضَ الدِّيَةِ فَيَأْخُذُ الْبَاقِي.
+p: قَالَ: (وَلَوْ شَجَّهُ فَالْتَحَمَتْ وَنَبَتَ الشَّعْرُ سَقَطَ ‹س› الْأَرْشُ) لِزَوَالِ الْمُوجِبِ وَهُوَ الشَّيْنُ. وَقَالَ أَبُو يُوسُفَ: عَلَيْهِ أَرْشُ الْأَلَمِ؛ لِأَنَّ الشَّيْنَ وَإِنْ زَالَ فَالْأَلَمُ الْحَاصِلُ مَا زَالَ فَيَقُومُ الْأَلَمُ. وَقَالَ مُحَمَّدٌ: عَلَيْهِ أُجْرَةُ الطَّبِيبِ؛ لِأَنَّهُ لَزِمَهُ بِسَبَبِ فِعْلِهِ فَكَأَنَّهُ أَخَذَهُ مِنْ مَالِهِ.
+t: Müellif dedi ki: {Mûdıhadan ve uzuvdan dolayı, iyileşinceye kadar kısas uygulanmaz.} Rivayet edilir ki bir adam Hassân b. Sâbit’i yaraladı. Ensar Allah’ın Resûlü’ne gelip kısas istedi. O da, “Arkadaşınızın sonu ne olacak, bekleyin” buyurdu. Hatâ ile yaralamada ise şüphe yoktur: Yara yerinde kalırsa durum açıktır; ilerlerse diyetin bir kısmını almıştır, kalanını alır.
+t: ¶Müellif dedi ki: {Birinin başını yarar, yara kapanır ve saç biterse bedel düşer ‹س›}; gerektiren şey, kusur, kalkmıştır. Ebû Yûsuf der ki: Acının bedelini öder; kusur kalksa da çekilen acı kalkmamıştır, acı değerlendirilir. Muhammed der ki: Hekimin ücretini öder; onun işi yüzünden gerekmiştir, bunu onun malından almış gibidir.
+k: **Harfler.** ‹س› iz bırakmadan kapanan yarada bedelin düşmesi: **Ebû Yûsuf** ayrılır.
+k: Ebû Yûsuf’un “**acının bedeli**” sözü bazı açıklamalarda hekim ücreti ve ilâç parası olarak yorumlanır; o zaman Muhammed’den farkı kalmaz.[^1]
+kd: Şâfiî’ye göre kısas, candaki gibi, **hemen** uygulanır. Delilimiz şudur: Yaranın sonuna bakılır; yara cana da ulaşabilir.[^2]
+dk: Hassân olayı rivayet edilmiştir; yaralayan **Safvân b. el-Muattal**’dır.[^3]
+tb: Kemiği açan yara ile birlikte giderse
+| Giden | Gereken |
+| Akıl | Yalnız tam diyet |
+| Saçın tamamı | Yalnız tam diyet |
+| İşitme | Tam diyet + 5 deve |
+| Görme | Tam diyet + 5 deve |
+| Konuşma | Tam diyet + 5 deve |
+ky: رد 6/586 | acı
+ky: هن 4/470 | Şâfiî
+ky: عر 4/119 | olay
+oz: Parça, bütünün diyetine girer.
+oz: Ayrı yararların bedelleri toplanır.
+oz: Duyu kaybı ikrar, hekim veya denemeyle anlaşılır.
+oz: Kısas için yaranın iyileşmesi beklenir.
+al: Başı yarıldı, delirdi. | Tek diyet.
+al: Başı yarıldı, sağır oldu. | Diyet ve ayrıca yaranın bedeli.
+al: “Koku alamıyorum” diyor. | Kötü kokuyla denenir.
+al: Yaram kapandı, izi yok. | Ebû Hanîfe’ye göre bedel yok.
+s: Akılda bedel niçin tekleşir? | Akıl bütün uzuvları kapsar | Akıl gizlidir | Yara küçüktür | Diyet azdır || Akıl gidince ölmüş gibi olur.
+s: Kısasta niçin beklenir? | Yara cana ulaşabilir | Bıçak yoktur | Saç uzar | Tanık gelir || Hüküm yaranın sonuna göredir.
+s: Hatâda niçin beklenmez? | Kalan sonra tamamlanır | Diyet yoktur | Günahsızdır | Yara azdır || Diyetin bir kısmı alınmıştır, artarsa üstü alınır.
+s: Muhammed hekim ücretini niçin yükler? | Onun işi yüzünden harcanmıştır | Hekim fakirdir | Acı ölçülür | Saç bitmiştir || Bunu onun malından almış gibidir.
+
+# 5-030
+## الْجَنِينُ | Anne karnındaki çocuğa karşı cinayet
+g: Vurulan kadın çocuğunu düşürürse ne ödenir? Çocuk canlı doğup ölürse hüküm değişir mi? Bu bedel kimin hakkıdır?
+bs: Ölü düşen çocuk
+p: فَصْلٌ (وَمَنْ ضَرَبَ بَطْنَ امْرَأَةٍ فَأَلْقَتْ جَنِينًا مَيِّتًا فَفِيهِ غُرَّةٌ خَمْسُونَ دِينَارًا عَلَى الْعَاقِلَةِ ذَكَرًا كَانَ أَوْ أُنْثَى) وَالْقِيَاسُ أَنْ لَا يَجِبَ فِيهِ شَيْءٌ؛ لِأَنَّهُ لَا يُعْلَمُ حَيَاتُهُ، وَالظَّاهِرُ لَا يَصْلُحُ لِلْإِلْزَامِ إِلَّا أَنَّا تَرَكْنَا الْقِيَاسَ، لِمَا رُوِيَ: «أَنَّ امْرَأَةً ضَرَبَتْ بَطْنَ ضَرَّتِهَا بِعَمُودِ فُسْطَاطٍ فَأَلْقَتْ جَنِينًا مَيِّتًا،
+p: فَاخْتَصَمَا إِلَى رَسُولِ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَحَكَمَ عَلَى عَاقِلَةِ الضَّارِبَةِ بِالْغُرَّةِ عَبْدًا أَوْ أَمَةً أَوْ قِيمَتِهَا خَمْسِمِائَةٍ، وَفِي رِوَايَةٍ: أَوْ خَمْسِمِائَةٍ»، وَلَمْ يَسْتَفْسِرْ ذَكَرًا كَانَ أَوْ أُنْثَى، وَلِأَنَّهُ يَتَعَذَّرُ التَّمْيِيزُ بَيْنَ الذَّكَرِ وَالْأُنْثَى فِي الْجَنِينِ فَيَسْقُطُ اعْتِبَارُهُ دَفْعًا لِلْحَرَجِ، وَفِي رِوَايَةٍ: «فَأَلْقَتْ جَنِينًا مَيِّتًا وَمَاتَتْ، فَقَضَى النَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ عَلَى عَاقِلَةِ الضَّارِبَةِ بِالدِّيَةِ وَبِغُرَّةِ الْجَنِينِ،
+p: رَوَاهُ الْمُغِيرَةُ وَقَالَ: فَقَامَ عَمُّ الْجَنِينِ فَقَالَ: إِنَّهُ قَدْ أُشْعِرَ، وَقَامَ وَالِدُ الضَّارِبَةِ - وَفِي رِوَايَةٍ أَخُوهَا عِمْرَانُ بْنُ عُوَيْمِرٍ الْأَسْلَمِيُّ - فَقَالَ: كَيْفَ نَدِي مَنْ لَا أَكَلَ وَلَا شَرِبَ وَلَا صَاحَ وَلَا اسْتَهَلَّ وَدَمُ مِثْلِ ذَلِكَ يُطَلُّ؟ فَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: أَسَجْعٌ كَسَجْعِ الْكُهَّانِ فِيهِ غُرَّةٌ عَبْدٌ أَوْ أَمَةٌ»، وَكَذَلِكَ رَوَاهُ مُحَمَّدُ بْنُ مَسْلَمَةَ.
+t: Fasıl. {Biri bir kadının karnına vurur, o da ölü bir cenin düşürürse onda gurre, âkıleye elli dinar vardır; erkek de olsa kız da olsa.} Kıyasa göre onda bir şey vâcip olmamalıdır; canlı olduğu bilinmez, görünen hâl yükümlü kılmaya yetmez. Biz kıyası bıraktık; rivayet edilir ki bir kadın çadır direğiyle kumasının karnına vurdu, o da ölü bir cenin düşürdü.
+t: ¶Allah’ın Resûlü’ne başvurdular; vuranın âkılesine gurreye, bir köleye veya câriyeye yahut beş yüz değerine hükmetti; bir rivayette, “yahut beş yüz” denir. Erkek mi kız mı diye sormadı. Ceninde erkeği kızdan ayırmak da mümkün olmaz, güçlüğü gidermek için buna bakılmaz. Bir rivayette, “Ölü bir cenin düşürdü ve öldü. Hz. Peygamber vuranın âkılesine diyete ve ceninin gurresine hükmetti” denir.
+t: ¶Bunu Mugîre rivayet eder ve der ki: Ceninin amcası kalkıp, “Saçı bitmişti” dedi. Vuranın babası -bir rivayette kardeşi İmrân b. Uveymir el-Eslemî- kalkıp, “Yemeyen, içmeyen, bağırmayan, ses çıkarmayanın diyetini nasıl öderiz? Böylesinin kanı karşılıksız kalır” dedi. Hz. Peygamber, “Kâhinlerin secii gibi seci mi? Onda gurre, bir köle veya câriye vardır” buyurdu. Muhammed b. Mesleme de böyle rivayet eder.
+k: “Gurre” ayın ilk günü gibi başlangıç demektir; bu, diyet miktarlarının **ilk basamağıdır**. Erkekte diyetin yirmide biri, kızda kadın diyetinin onda biridir; ikisi de beş yüz dirhem eder.[^1]
+k: Mâlik ve Şâfiî gurreyi **altı yüz** dirhem sayar; Mâlik’e göre vuranın kendi malındandır.[^2]
+dk: Gurrenin değerini beş yüz dirhem diye belirleyen rivayeti tahrîcciler **bulamamıştır**; “yahut beş yüz” sözü Taberânî ve Bezzâr’dadır, senedindeki bir râvide ihtilâf vardır. “el-Eslemî” sözü de yazım hatasıdır, doğrusu Hüzeylî’dir.[^3][^4]
+hd: bukhari | أَنَّ دِيَةَ مَا فِي بَطْنِهَا غُرَّةُ عَبْدٍ أَوْ أَمَةٍ | Gurrenin dayanağı olan olayı anlatır.
+ky: رد 6/588 | gurre
+ky: هن 4/471 | altı yüz
+ky: عر 4/119 | değer
+ky: عر 4/121 | nisbe
+bs: Canlı düşen çocuk ve annenin ölümü
+p: قَالَ: (وَإِنْ أَلْقَتْهُ حَيًّا ثُمَّ مَاتَ فَفِيهِ الدِّيَةُ عَلَى الْعَاقِلَةِ وَعَلَيْهِ الْكَفَّارَةُ)؛ لِأَنَّهُ صَارَ قَاتِلًا. (وَإِنْ أَلْقَتْهُ مَيِّتًا ثُمَّ مَاتَتْ فَفِيهِ دِيَتُهَا وَالْغُرَّةُ) لِمَا رُوِّينَا. (وَإِنْ مَاتَتْ ثُمَّ أَلْقَتْهُ مَيِّتًا فَفِيهَا الدِّيَةُ وَلَا شَيْءَ فِيهِ)؛ لِأَنَّ مَوْتَهَا سَبَبٌ لِمَوْتِهِ لِأَنَّهُ يَخْتَنِقُ بِمَوْتِهَا فَإِنَّهُ إِنَّمَا يَتَنَفَّسُ بِنَفَسِهَا وَاحْتَمَلَ مَوْتَهُ بِالضَّرْبَةِ فَلَا تَجِبُ الْغُرَّةُ بِالشَّكِّ.
+p: (وَإِنْ مَاتَتْ ثُمَّ خَرَجَ حَيًّا ثُمَّ مَاتَ فَدِيَتَانِ) لِأَنَّهُ قَتَلَ نَفْسَيْنِ. (فَإِنْ أَلْقَتْ جَنِينَيْنِ مَيِّتَيْنِ فَفِيهِمَا غُرَّتَانِ) لِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «قَضَى فِي الْجَنِينِ بِغُرَّةٍ» فَيَكُونُ فِي الْجَنِينَيْنِ غُرَّتَانِ، وَلِأَنَّ مَنْ أَتْلَفَ شَخْصَيْنِ بِضَرْبَةٍ وَاحِدَةٍ ضَمِنَ كُلَّ وَاحِدٍ مِنْهُمَا كَالْكَبِيرَيْنِ.
+p: (فَإِنْ أَلْقَتْ أَحَدَهُمَا مَيِّتًا وَالْآخَرَ حَيًّا ثُمَّ مَاتَ فَفِي الْمَيِّتِ الْغُرَّةُ وَفِي الْحَيِّ دِيَةٌ كَامِلَةٌ) اعْتِبَارًا لَهُمَا بِحَالَةِ الِانْفِرَادِ. (وَتَجِبُ الْغُرَّةُ فِي سَنَةٍ وَاحِدَةٍ) هَكَذَا رُوِيَ عَنِ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ. (وَإِنِ اسْتَبَانَ بَعْضُ خَلْقِهِ وَلَمْ يَتِمَّ فَفِيهِ الْغُرَّةُ) لِأَنَّا نَعْلَمُ أَنَّهُ وَلَدٌ فَكَانَ كَالْكَامِلِ، وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَضَى فِي الْجَنِينِ بِالْغُرَّةِ وَلَمْ يَفْصِلْ وَلَمْ يَسْأَلْ.
+t: Müellif dedi ki: {Onu canlı düşürür, sonra çocuk ölürse onda âkıleye diyet, vurana kefaret vardır}; katil olmuştur. {Ölü düşürür, sonra anne ölürse annenin diyeti ve gurre vardır}; rivayet ettiğimiz bunu gösterir. {Anne ölür, sonra onu ölü düşürürse annede diyet vardır, çocukta bir şey yoktur.} Annenin ölümü onun ölümüne sebeptir; annesinin ölmesiyle boğulur, ancak onun soluğuyla solur. Darbeyle ölmüş olma ihtimali de vardır; şüpheyle gurre vâcip olmaz.
+t: ¶{Anne ölür, sonra çocuk canlı çıkıp ölürse iki diyet vardır}; iki can öldürmüştür. {İki ölü cenin düşürürse ikisinde iki gurre vardır.} Hz. Peygamber cenine gurreyle hükmetmiştir, iki ceninde iki gurre olur. Bir vuruşla iki kişiyi telef eden, iki büyükteki gibi, her birini öder.
+t: ¶{Birini ölü, ötekini canlı düşürür, sonra bu ölürse ölüde gurre, canlıda tam diyet vardır}; ikisi ayrı ayrı olduğundaki hâle bakılır. {Gurre bir yılda ödenir}; Hz. Peygamber’den böyle rivayet edilir. {Yaratılışının bir kısmı belirmiş ama tamamlanmamışsa onda gurre vardır}; çocuk olduğunu biliriz, tamamlanmış gibidir. Hz. Peygamber cenine gurreyle hükmetmiş, ayırım yapmamış, sormamıştır.
+k: Tırnağın veya saçın belirmesi “**bir kısmının belirmesi**” sayılır.[^1]
+kd: Şâfiî’ye göre anne önce ölse de çocuk için **gurre** gerekir, gurre üç yılda ödenir.[^2][^3]
+dk: Gurrenin **bir yılda** ödeneceği Hz. Peygamber’den bulunamamıştır; Ömer’den iki yılda alınacağı nakledilir.[^4]
+ky: رد 6/590 | belirme
+ky: رد 6/588 | üç yıl
+ky: رد 6/589 | anne önce ölürse
+ky: عر 4/122 | bir yıl
+bs: Kefaret, miras ve câriyenin çocuğu
+p: قَالَ: (وَلَا كَفَّارَةَ فِي الْجَنِينِ) لِأَنَّ الْقَتْلَ غَيْرُ مُتَحَقِّقٍ لِجَوَازِ أَنْ لَا حَيَاةَ فِيهِ، وَقَدْ بَيَّنَّا أَنَّ مَا وَجَبَ فِيهِ عَلَى خِلَافِ الْقِيَاسِ بِالنَّصِّ، وَلِأَنَّهُ وَرَدَ فِي الْغُرَّةِ لَا غَيْرَ، وَالْكَفَّارَاتُ طَرِيقُهَا التَّوْقِيفُ أَوِ الِاتِّفَاقُ. قَالَ: (وَمَا يَجِبُ فِيهِ مَوْرُوثٌ عَنْهُ) لِأَنَّهُ بَدَلٌ عَنْ نَفْسِهِ فَيُورَثُ كَالدِّيَةِ وَلَا يَرِثُ الضَّارِبُ مِنْهَا؛ لِأَنَّهُ قَاتِلٌ.
+p: قَالَ: (وَفِي جَنِينِ الْأَمَةِ نِصْفُ عُشْرِ قِيمَتِهِ لَوْ كَانَ حَيًّا إِنْ كَانَ ذَكَرًا، وَعُشْرُ قِيمَتِهِ لَوْ كَانَ أُنْثَى) لِأَنَّ الْوَاجِبَ فِي جَنِينِ الْحُرَّةِ خَمْسُمِائَةٍ، وَهِيَ نِصْفُ عُشْرِ الدِّيَةِ، وَالدِّيَةُ مِنَ الْحُرَّةِ كَالْقِيمَةِ مِنَ الْعَبْدِ فَيُعْتَبَرُ بِهِ، وَغُرَّةُ الْجَنِينِ فِي مَالِ الضَّارِبِ؛ لِأَنَّ الْعَاقِلَةَ لَا تَعْقِلُ الْعَبِيدَ.
+p: وَفِي الْفَتَاوَى: مُعْتَدَّةٌ حَامِلٌ احْتَالَتْ لِانْقِضَاءِ عِدَّتِهَا بِإِسْقَاطِ الْحَمْلِ فَعَلَيْهَا الْغُرَّةُ لِلزَّوْجِ وَلَا تَرِثُ مِنْهُ، وَقَدْ مَرَّ الْوَجْهُ فِيهِ.
+t: Müellif dedi ki: {Ceninde kefaret yoktur}; öldürme kesin değildir, canlı olmamış olabilir. Onda vâcip olanın kıyasa aykırı olarak nasla olduğunu açıkladık; nas da yalnız gurrede gelmiştir. Kefaretlerin yolu bildirilmek veya ittifaktır. Müellif dedi ki: {Onda vâcip olan, ondan miras kalır}; kendi canının bedelidir, diyet gibi miras olur. Vuran ondan miras almaz; katildir.
+t: ¶Müellif dedi ki: {Câriyenin cenininde, erkekse canlı olsaydı değerinin yirmide biri, kızsa değerinin onda biri vardır.} Hür kadının cenininde vâcip olan beş yüzdür, bu diyetin yirmide biridir. Hür kadında diyet, kölede değer gibidir, ona göre hesaplanır. Bu ceninin gurresi vuranın malındandır; âkıle köleleri ödemez.
+t: ¶el-Fetâvâ’da şöyle geçer: İddet bekleyen gebe bir kadın, iddetinin bitmesi için çocuğu düşürmeye çare arasa, kocaya gurre öder ve ondan miras alamaz. Sebebi geçti.
+k: Kefaret vâcip değildir, ama **yapması iyidir**; çocuk canlı çıkıp ölürse vâcip olur.[^1]
+tb: Anne ve çocuk
+| Anne | Çocuk | Gereken |
+| Yaşıyor | Ölü çıktı | Gurre |
+| Yaşıyor | Canlı çıkıp öldü | Diyet, kefaret |
+| Sonra öldü | Önce ölü çıktı | Diyet + gurre |
+| Önce öldü | Sonra ölü çıktı | Yalnız annenin diyeti |
+| Önce öldü | Canlı çıkıp öldü | İki diyet |
+ky: رد 6/590 | kefaret
+oz: Ölü düşen ceninde gurre, elli dinar veya beş yüz dirhem gerekir.
+oz: Canlı doğup ölende tam diyet ve kefaret gerekir.
+oz: Gurre ceninin mirasçılarına kalır, vuran alamaz.
+oz: Hüküm kıyasa aykırıdır, hadisle sabittir.
+al: Kocası karısının karnına vurdu, çocuk düştü. | Âkılesi gurre öder; koca ondan miras almaz.
+al: İkizler ölü düştü. | İki gurre.
+al: Düşenin yalnız parmakları belirmişti. | Gurre gerekir.
+al: Hamile kadın bilerek düşürdü. | Gurre öder, mirasçı olamaz.
+s: Kıyas niçin bedel istemez? | Canlı olduğu bilinmez | Küçüktür | Anneye tâbidir | Adı yoktur || Görünen hâl yükümlü kılmaya yetmez.
+s: Anne önce ölünce çocukta niçin şüphe vardır? | Annenin ölümünden boğulmuş olabilir | Darbe hafiftir | Çocuk büyüktür | Tanık yoktur || Darbeyle öldüğü kesin değildir.
+s: Cinsiyete niçin bakılmaz? | Ayırmak mümkün olmaz | Yasaktır | Bilinmesi ayıptır | Diyetler eşittir || Hz. Peygamber de sormamıştır.
+s: Gurre niçin miras olur? | Kendi canının bedelidir | Annenin malıdır | Hediyedir | Azdır || Diyet gibidir.
 
