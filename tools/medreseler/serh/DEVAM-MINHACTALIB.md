@@ -20,7 +20,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 - Ünite biçimi: `kaynak/minhactalib-unite/1.txt`; öbekte `p: > son kelimeler`, `t:`, `k: …[[mug 1/115]]`, `N mug 1/115 | ne alındı | ibare`. Kaynak anahtarları `kaynak.json`’dadır.
 
 ## Durum
-**1. cilt (site v1202) ve 2. cilt (site v1208) yayınlandı.** Her cilt yayınında: `medreseler.html` içindeki `medreseler.js?v=` ve `medreseler-veri.js?v=` artırılınca `sw.js` SHELL listesindeki aynı iki satır da aynı sürüme çevrilir; `mihrab-vN` ve README girişi güncellenir.
+**1. cilt (site v1202, ünite 1–277) ve 2. cilt (site v1208, ünite 278–593) yayınlandı.** Sıradaki: 3. cilt, ünite 594 (nikâh, Muğnî 4/200). Her cilt yayınında: `medreseler.html` içindeki `medreseler.js?v=` ve `medreseler-veri.js?v=` artırılınca `sw.js` SHELL listesindeki aynı iki satır da aynı sürüme çevrilir; `mihrab-vN` ve README girişi güncellenir.
 Okuma: Muğnî tamamı `minhactalib-oku.py`; Tuhfe ve Nihâye'nin farkları `minhactalib-nihfark.py 'nih a b' 'thf a b' 'mug a b'` (ilk kaynağın ötekilerde bulunmayan yerleri).
 
 <!--DURUM-->
