@@ -1,302 +1,314 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 5-055
-## الْوَصِيَّةُ لِلْجِيرَانِ وَالْأَهْلِ | Komşulara, evlilik yakınlarına ve aileye vasiyet
-g: “Komşularıma”, “asharıma”, “ahtânıma”, “ehlime” gibi sözler kimi anlatır?
-bs: Komşular
-p: فَصْلٌ (وَمَنْ أَوْصَى لِجِيرَانِهِ فَهُمُ الْمُلَاصِقُونَ ‹سم›) عِنْدَ أَبِي حَنِيفَةَ وَزُفَرَ رَحِمَهُمَا اللَّهُ، وَهُوَ الْقِيَاسُ لِأَنَّهُ مِنَ الْمُجَاوَرَةِ، وَهِيَ الْمُلَاصَقَةُ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْجَارُ أَحَقُّ بِصَقَبِهِ» وَالْمُرَادُ الْمُلَازِقُ لِأَنَّ غَيْرَهُ لَا يَسْتَحِقُّ الشُّفْعَةَ. وَقَالَا: الْمُلَاصِقُونَ وَغَيْرُهُمْ مِمَّنْ يُصَلِّي فِي مَسْجِدِ تِلْكَ السِّكَّةِ، وَهُوَ رِوَايَةُ الْحَسَنِ عَنْ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ وَهُوَ الِاسْتِحْسَانُ لِأَنَّهُمْ يُسَمَّوْنَ جِيرَانًا عُرْفًا،
-p: يُقَالُ: جَارٌ مُلَاصِقٌ وَغَيْرُ مُلَاصِقٍ، وَقَدْ قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا صَلَاةَ لِجَارِ الْمَسْجِدِ إِلَّا فِي الْمَسْجِدِ»، وَفُسِّرَ بِكُلِّ مَنْ سَمِعَ النِّدَاءَ وَلِأَنَّ قَصْدَهُ الْبِرُّ، وَهُوَ فِيمَا ذَكَرْنَاهُ أَعَمُّ إِلَّا أَنَّهُ لَا بُدَّ مِنَ الِاخْتِلَاطِ بَيْنَهُمْ، وَذَلِكَ بِاتِّحَادِ الْمَسْجِدِ وَالْمَالِكِ وَالسَّاكِنِ فِيهِ سَوَاءٌ، وَكَذَلِكَ الذَّكَرُ وَالْأُنْثَى وَالصَّغِيرُ وَالْكَبِيرُ وَالْمُسْلِمُ وَالذِّمِّيُّ؛ لِأَنَّ اسْمَ الْجَارِ يَتَنَاوَلُهُمْ.
-t: Fasıl. {Komşularına vasiyet ederse onlar bitişik olanlardır ‹سم›.} Bu, Ebû Hanîfe ve Züfer’e göredir; kıyas da budur. Kelime, bitişik olmak anlamındaki komşuluktandır. Hz. Peygamber, “Komşu, yakınlığıyla daha çok hak sahibidir” buyurmuştur; maksat bitişik olandır, başkası şuf‘ayı hak etmez. İkisi der ki: Bitişik olanlar ve o sokağın mescidinde namaz kılan ötekilerdir. Bu, el-Hasen’in Ebû Hanîfe’den rivayetidir ve istihsandır; örfte onlara komşu denir,
-t: ¶“bitişik komşu” ve “bitişik olmayan komşu” denilir. Hz. Peygamber, “Mescidin komşusunun namazı ancak mesciddedir” buyurmuştur; bu, ezanı işiten herkesle açıklanmıştır. Maksadı iyiliktir, bu dediğimizde daha geneldir. Ancak aralarında kaynaşma olmalıdır, o da mescidin bir olmasıyla olur. Mâlik ve oturan bunda eşittir; erkek ve kadın, küçük ve büyük, Müslüman ve zimmî de böyledir, komşu adı onları içine alır.
-k: **Harfler.** ‹سم› komşunun mescid halkını da içine alması: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: et-Tashîh’te **sahih**, Ebû Hanîfe’nin görüşüdür.[^1]
-kd: Şâfiî’ye göre komşuluk **kırk eve** kadardır.[^2]
-dk: “Mescidin komşusu” sözünün Hz. Peygamber’den rivayeti **zayıftır**; Ali’nin sözü olarak sahihtir.[^3]
-hd: bukhari | الْجَارُ أَحَقُّ بِسَقَبِهِ | Bitişik komşunun şuf‘adaki hakkını bildirir.
-ky: تص 468 | komşu
-ky: رد 6/683 | kırk ev
-ky: عر 4/165 | mescid komşusu
-bs: Eşin yakınları ve damatlar
-p: قَالَ: (وَالْأَصْهَارُ: كُلُّ ذِي رَحِمٍ مَحْرَمٍ مِنْ زَوْجَتِهِ) لِأَنَّ «النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَعْتَقَ كُلَّ ذِي رَحِمٍ مَحْرَمٍ مِنْ زَوْجَتِهِ صَفِيَّةَ»، وَكَانُوا يُسَمَّوْنَ أَصْهَارَ رَسُولِ اللَّهِ ﷺ، وَيَدْخُلُ فِيهِ كُلُّ ذِي رَحِمٍ مَحْرَمٍ مِنْ زَوْجَةِ كُلِّ ذِي رَحِمٍ مَحْرَمٍ مِنْهُ، فَلَوْ مَاتَ بَعْدَ زَوَالِ النِّكَاحِ بَطَلَتِ الْوَصِيَّةُ؛ لِأَنَّهُ يُشْتَرَطُ وُجُودُ الصِّهْرِيَّةِ عِنْدَ الْمَوْتِ وَبَقَاؤُهَا بِبَقَاءِ النِّكَاحِ.
-p: قَالَ: (وَالْأَخْتَانُ: زَوْجُ كُلِّ ذَاتِ رَحِمٍ مَحْرَمٍ مِنْهُ) وَيَدْخُلُ فِيهِ الْأَقْرَبُ وَالْأَبْعَدُ وَالْعَبْدُ وَالْحُرُّ لِتَنَاوُلِ اللَّفْظِ الْجَمِيعَ. وَمِنْ كَلَامِهِمْ: نِعْمَ الْخَتَنُ الْقَبْرُ. وَعِنْدَ أَهْلِ اللُّغَةِ اخْتِلَافٌ فِي الْأَصْهَارِ وَالْأَخْتَانِ غَيْرَ مَا ذَكَرْنَا، وَالْعُرْفُ عَلَى مَا ذَكَرْنَا وَالْحُكْمُ بِهِ.
-t: Müellif dedi ki: {Ashar, karısının bütün mahrem akrabasıdır}; Hz. Peygamber, karısı Safiyye’nin bütün mahrem akrabasını âzat etmiş, onlara Allah’ın Resûlü’nün asharı denmiştir. Kendi mahrem akrabasından her birinin karısının mahrem akrabası da buna girer. Nikâhın kalkmasından sonra ölürse vasiyet bâtıl olur; bu bağın ölüm anında bulunması şarttır, o da nikâhın sürmesiyle sürer.
-t: ¶Müellif dedi ki: {Ahtân, kendi mahrem akrabası olan her kadının kocasıdır.} Söz hepsini içine aldığından yakın olan, uzak olan, köle ve hür buna girer. Arapların sözlerindendir: “Kabir ne güzel damattır.” Dil bilginleri arasında ashar ve ahtân hakkında bu dediğimizden başka bir ihtilâf vardır; örf dediğimiz gibidir, hüküm de onunladır.
-k: Ric‘î talâkın iddeti sürerken ölürse eşin akrabası yine alır; **bâin** talâkın iddetinde almaz.[^1]
-k: Örf değişmiştir: Sonraki âlimler, ashar için **eşin anne babasını**, ahtân için kızın ve öteki mahremlerin kocasını söyler.[^2]
-dk: Olay Safiyye’nin değil **Cüveyriye’nin** evliliğindedir; esirleri âzat edenler de sahâbedir.[^3]
-ky: رد 6/683 | iddet
-ky: رد 6/684 | örf
-ky: عر 4/166 | Cüveyriye
-bs: Ehl, âl, soy
-p: قَالَ: (وَالْأَهْلُ: الزَّوْجَةُ ‹سم›) وَعِنْدَهُمَا كُلُّ مَنْ يَعُولُهُ وَتَجْمَعُهُ نَفَقَتُهُ وَمَنْزِلُهُ مِنَ الْأَحْرَارِ دُونَ الرَّقِيقِ، وَإِنْ كَانَ يَعُولُهُ وَلَيْسَ فِي مَنْزِلِهِ لَا يَدْخُلُ عَمَلًا بِالْعُرْفِ. قَالَ - تَعَالَى -: ﴿وَأْتُونِي بِأَهْلِكُمْ أَجْمَعِينَ﴾ وَلِأَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ أَنَّ الْحَقِيقَةَ مَا ذَكَرْنَا، يُقَالُ: تَأَهَّلَ فُلَانٌ بِبَلَدِ كَذَا إِذَا تَزَوَّجَ بِهَا، وَانْصِرَافُ الْفَهْمِ إِلَيْهِ عِنْدَ الْإِطْلَاقِ دَلِيلُ الْحَقِيقَةِ.
-p: وَقَالَ - تَعَالَى -: ﴿قَالَ لأَهْلِهِ امْكُثُوا﴾ أَيْ لِزَوْجَتِهِ، وَقَالَ - تَعَالَى -: ﴿فَلَمَّا قَضَى مُوسَى الأَجَلَ وَسَارَ بِأَهْلِهِ﴾ أَيْ زَوْجَتِهِ بِنْتِ شُعَيْبٍ عَلَيْهِ السَّلَامُ. قَالَ: (وَالْآلُ: أَهْلُ بَيْتِهِ) لِأَنَّ آلَ فُلَانٍ قَبِيلَتُهُ الَّتِي يُنْسَبُ إِلَيْهَا. وَلَوْ أَوْصَى لِأَهْلِ بَيْتِ فُلَانٍ يَدْخُلُ فِيهِ أَبُوهُ وَجَدُّهُ؛ لِأَنَّ الْأَبَ أَصْلُ الْبَيْتِ. قَالَ: (وَأَهْلُ نَسَبِهِ: مَنْ يَنْتَسِبُ إِلَيْهِ مِنْ جِهَةِ الْأَبِ) لِأَنَّ النَّسَبَ إِلَى الْآبَاءِ.
-p: قَالَ: (وَجِنْسُهُ: أَهْلُ بَيْتِ أَبِيهِ) لِأَنَّ الشَّخْصَ يَتَجَنَّسُ بِأَبِيهِ، فَابْنُ التُّرْكِيِّ تُرْكِيٌّ، وَابْنُ الْهِنْدِيِّ هِنْدِيٌّ. فَالْحَاصِلُ أَنَّ أَهْلَ الْبَيْتِ وَالنَّسَبِ وَالْجِنْسِ وَالْآلِ أَقْرِبَاؤُهُ مِنْ قِبَلِ أَبِيهِ إِلَى أَقْصَى جَدٍّ يَجْمَعُهُمْ فِي الْإِسْلَامِ، وَيَدْخُلُ فِيهِ الْغَنِيُّ وَالْفَقِيرُ وَإِنْ كَانُوا لَا يُحْصَوْنَ؛ لِأَنَّ اسْمَ الْقَرَابَةِ يَتَنَاوَلُهُمَا، وَالْوَصِيَّةُ لِلْغَنِيِّ الْقَرِيبِ قُرْبَةٌ لِأَنَّهُ صِلَةُ الرَّحِمِ.
-t: Müellif dedi ki: {Ehl, eştir ‹سم›.} İkisine göre, hürlerden, geçimini üstlendiği ve nafakasıyla evinde topladığı herkestir, köleler değildir. Geçimini üstlense de evinde değilse, örfle amel edilerek girmez. Allah Teâlâ, “Bütün ailenizi bana getirin” buyurur. Ebû Hanîfe’nin delili, gerçek anlamının dediğimiz olmasıdır; “Falan filan şehirde ehil edindi” denilir, orada evlenmişse. Mutlak söylenince aklın ona gitmesi gerçek anlamı gösterir.
-t: ¶Allah Teâlâ, “Ehline, ‘Durun’ dedi” buyurur, yani karısına. “Mûsâ süreyi doldurup ehliyle yola çıkınca” da buyurur, yani karısı, Şuayb’ın kızıyla. Müellif dedi ki: {Âl, ev halkıdır}; falanın âli, nispet edildiği kabilesidir. Falanın ev halkına vasiyet etse babası ve dedesi buna girer; baba evin aslıdır. Müellif dedi ki: {Soyunun ehli, baba tarafından kendisine bağlanandır}; soy babalaradır.
-t: ¶Müellif dedi ki: {Cinsi, babasının ev halkıdır}; kişi babasının cinsinden olur: Türk’ün oğlu Türk, Hintli’nin oğlu Hintlidir. Sonuç: Ev halkı, soy, cins ve âl, babası tarafından, İslâm’da onları toplayan en uzak dedeye kadar akrabasıdır. Sayılamasalar da zengin ve fakir buna girer; akrabalık adı ikisini içine alır. Zengin akrabaya vasiyet de ibadettir, akrabalık bağını gözetmektir.
-k: **Harfler.** ‹سم› ehl sözünün bütün ev halkını içine alması: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Fetva metni ehli **eşle** açıklar; iki imamın sözünün istihsan olduğunu da bildirir.[^1]
-k: Kadın “cinsime” diye vasiyet ederse **kendi çocuğu** girmez, çocuk babasına bağlanır; babası kendi soyundansa girer.[^2]
-or: 12:93 | واتوني باهلكم اجمعين | İki imam, ailenin bütün ev halkını anlattığına delil getirir.
-or: 28:29 | وسار باهله | Ehl sözünün eş için kullanıldığını gösterir.
-tb: Sözün anlattığı
-| Söz | Anlamı |
-| Komşular | Bitişik; iki imama göre mescid halkı |
-| Ashar | Karısının mahrem akrabası |
-| Ahtân | Mahremi olan kadınların kocaları |
-| Ehl | Eş; iki imama göre ev halkı |
-| Âl, cins, soy | Baba tarafından akraba |
-ky: رد 6/684 | ehl
-ky: رد 6/685 | kadının çocuğu
-oz: Bu sözlerde örfe bakılır.
-oz: Eşin akrabasına vasiyette nikâhın ölüm anında sürmesi aranır.
-oz: Soyla ilgili sözler baba tarafını anlatır.
-oz: Bitişik komşuda din, yaş ve cinsiyet ayrımı yoktur.
-al: “Komşularıma” dedi, bitişikte bir zimmî oturuyor. | O da alır.
-al: Karısını bâin boşadı, sonra öldü; “asharıma” demişti. | Vasiyet bâtıldır.
-al: “Soyuma” dedi, dayısı istiyor. | Dayı girmez.
-al: “Ehlime” dedi, evinde annesi ve eşi var. | Ebû Hanîfe’ye göre eşinindir.
-s: İki imam niçin mescidi ölçü alır? | Kaynaşma onunla olur | Yakındır | Küçüktür | Ezan okunur || Komşuya iyilik kaynaşanlara yöneliktir.
-s: Bitişikliğin delili nedir? | Şuf‘a yalnız ona verilir | Kapısı yakındır | Görünür | Eskidir || Hadisteki komşu odur.
-s: Âl sözüne dede niçin girer? | Baba ve dede evin aslıdır | Yaşlıdır | Mirasçıdır | Zengindir || Ev halkı ona bağlanır.
-s: Zengin akrabaya vasiyet niçin ibadettir? | Akrabalık bağını gözetir | Sadakadır | Borçtur | Âdettir || İhtiyaç şart değildir.
+# 5-064
+## التَّشْبِيبُ | Ayrı derecelerde oğul kızları
+g: Kat kat aşağı inen oğul kızları birlikte kalırsa payı kim alır? Aralarında bir oğlan bulunursa kimleri asabe yapar?
+bs: Şema ve dereceler
+p: وَلَوْ تَرَكَ ثَلَاثَ بَنَاتِ ابْنٍ بَعْضُهُنَّ أَسْفَلَ مِنْ بَعْضٍ وَثَلَاثَ بَنَاتِ ابْنِ ابْنٍ بَعْضُهُنَّ أَسْفَلُ مِنْ بَعْضٍ، وَثَلَاثَ بَنَاتِ ابْنِ ابْنِ ابْنٍ بَعْضُهُنَّ أَسْفَلُ مِنْ بَعْضٍ، وَصُورَتُهُ إِذَا كَانَ لِابْنِ الْمَيِّتِ ابْنٌ وَبِنْتٌ، وَلِابْنِ ابْنِهِ ابْنٌ وَبِنْتٌ، وَلِابْنِ ابْنِ ابْنِهِ ابْنٌ وَبِنْتٌ، فَمَاتَ الْبَنُونَ وَبَقِيَ الْبَنَاتُ، وَكَذَلِكَ ثَلَاثُ بَنَاتِ ابْنِ ابْنِ ابْنٍ،
+p: وَهَذِهِ صُورَتُهَا: مَيِّتٌ ابْنٌ ابْنٌ ابْنٌ ابْنٌ بِنْتٌ ابْنٌ ابْنٌ ابْنٌ بِنْتٌ ابْنٌ بِنْتٌ ابْنٌ ابْنٌ بِنْتٌ ابْنٌ بِنْتٌ ابْنٌ بِنْتٌ ابْنٌ بِنْتٌ ابْنٌ بِنْتٌ ابْنٌ بِنْتٌ فَالْعُلْيَا مِنَ الْفَرِيقِ الْأَوَّلِ لَا يُوَازِيهَا أَحَدٌ، وَالْوُسْطَى مِنَ الْفَرِيقِ الْأَوَّلِ تُوَازِيهَا الْعُلْيَا مِنَ الْفَرِيقِ الثَّانِي، وَالسُّفْلَى مِنَ الْفَرِيقِ الْأَوَّلِ تُوَازِيهَا الْوُسْطَى مِنَ الْفَرِيقِ الثَّانِي،
+p: وَالْعُلْيَا مِنَ الْفَرِيقِ الثَّالِثِ وَالسُّفْلَى مِنَ الْفَرِيقِ الثَّانِي تُوَازِيهَا الْوُسْطَى مِنَ الْفَرِيقِ الثَّالِثِ، وَالسُّفْلَى مِنَ الْفَرِيقِ الثَّالِثِ لَا يُوَازِيهَا أَحَدٌ، فَلِلْعُلْيَا مِنَ الْفَرِيقِ الْأَوَّلِ النِّصْفُ وَالسُّدُسُ تَكْمِلَةُ الثُّلُثَيْنِ لِلْوُسْطَى مِنَ الْفَرِيقِ الْأَوَّلِ، وَالْعُلْيَا مِنَ الْفَرِيقِ الثَّانِي لِاسْتِوَائِهِمَا فِي الدَّرَجَةِ وَلَا شَيْءَ لِلْبَاقِيَاتِ، فَإِنْ كَانَ مَعَ الْعُلْيَا مِنَ الْفَرِيقِ الْأَوَّلِ غُلَامٌ فَالْمَالُ بَيْنَهُ وَبَيْنَهَا لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ وَسَقَطَ الْبَاقِيَاتُ.
+t: Biri ötekinden aşağıda olan üç oğul kızı, biri ötekinden aşağıda olan üç oğul oğlu kızı ve biri ötekinden aşağıda olan üç oğul oğlunun oğlu kızı bıraksa, sureti şudur: Ölenin oğlunun bir oğlu ve kızı, onun oğlunun bir oğlu ve kızı, onun oğlunun oğlunun bir oğlu ve kızı olur; oğullar ölür, kızlar kalır. Üç oğul oğlunun oğlu kızı da böyledir.
+t: ¶Sureti budur: Ölen; oğul, oğul, oğul, oğul, kız; oğul, oğul, oğul, kız, oğul, kız; oğul, oğul, kız, oğul, kız, oğul, kız; oğul, kız, oğul, kız; oğul, kız. Birinci grubun üst kızının hizasında kimse yoktur. Birinci grubun orta kızının hizasında ikinci grubun üst kızı vardır. Birinci grubun alt kızının hizasında ikinci grubun orta kızı
+t: ¶ve üçüncü grubun üst kızı vardır. İkinci grubun alt kızının hizasında üçüncü grubun orta kızı vardır. Üçüncü grubun alt kızının hizasında kimse yoktur. Yarı, birinci grubun üst kızınındır. Üçte ikiyi tamamlayan altıda bir, derecede eşit oldukları için birinci grubun orta kızıyla ikinci grubun üst kızınındır, kalanlara bir şey yoktur. Birinci grubun üst kızıyla birlikte bir oğlan varsa mal onunla o kız arasında, erkeğe iki kadın payı kadardır, kalanlar düşer.
+k: Öbek 619’daki dizi nüshada **şema** olarak çizilmiştir. Aşağıdaki tablo aynı şemayı derecelere göre gösterir.[^1]
+ky: رد 6/784 | şema
+bs: Araya bir oğlan girerse
+p: وَإِنْ كَانَ مَعَ الْوُسْطَى مِنَ الْفَرِيقِ الْأَوَّلِ غُلَامٌ فَالنِّصْفُ لِلْعُلْيَا مِنَ الْفَرِيقِ الْأَوَّلِ، وَالْبَاقِي بَيْنَ الْغُلَامِ وَمَنْ فِي دَرَجَتِهِ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ.
+p: وَإِنْ كَانَ مَعَ السُّفْلَى مِنَ الْفَرِيقِ الْأَوَّلِ فَالنِّصْفُ لِلْعُلْيَا مِنَ الْفَرِيقِ الْأَوَّلِ وَالسُّدُسُ لِلْوُسْطَى مِنْهُ مَعَ مَنْ يُوَازِيهَا تَكْمِلَةُ الثُّلُثَيْنِ وَالْبَاقِي بَيْنَ الْغُلَامِ وَمَنْ يُوَازِيهِ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ وَسَقَطَ الْبَاقِيَاتُ وَإِنْ كَانَ مَعَ السُّفْلَى مِنَ الْفَرِيقِ الثَّانِي فَالنِّصْفُ لِلْعُلْيَا مِنَ الْفَرِيقِ الْأَوَّلِ،
+p: وَالسُّدُسُ تَكْمِلَةُ الثُّلُثَيْنِ لِلْوُسْطَى مِنْهُ وَلِمَنْ يُوَازِيهَا، وَالْبَاقِي بَيْنَ الْغُلَامِ وَمَنْ يُوَازِيهِ وَمَنْ هُوَ أَعْلَى مِنْهُ مِمَّنْ لَا فَرْضَ لَهُ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ وَسَقَطَ الْبَاقِيَاتُ وَعَلَى هَذَا.
+t: Birinci grubun orta kızıyla birlikte bir oğlan varsa yarı birinci grubun üst kızınındır; kalan oğlanla onun derecesindekiler arasında, erkeğe iki kadın payı kadardır.
+t: ¶Birinci grubun alt kızıyla birlikteyse yarı birinci grubun üst kızınındır; üçte ikiyi tamamlayan altıda bir onun orta kızıyla hizasındakinindir; kalan oğlanla hizasındakiler arasında, erkeğe iki kadın payı kadardır, kalanlar düşer. İkinci grubun alt kızıyla birlikteyse yarı birinci grubun üst kızınındır,
+t: ¶üçte ikiyi tamamlayan altıda bir onun orta kızıyla hizasındakinindir; kalan, oğlanla hizasındakiler ve ondan yukarıda olup farz payı olmayanlar arasında, erkeğe iki kadın payı kadardır, kalanlar düşer. Gerisi de buna göredir.
+k: Bir oğlan **hizasındakini ve üstündekini** asabe yapar, altındakini düşürür.[^1]
+ky: رد 6/785 | alttakiler
+bs: Kuralı ve adı
+p: وَالْأَصْلُ فِي هَذَا أَنَّ بِنْتَ الِابْنِ تَصِيرُ عَصَبَةً بِابْنِ الِابْنِ سَوَاءٌ كَانَ فِي دَرَجَتِهَا أَوْ أَسْفَلَ مِنْهَا إِذَا لَمْ تَكُنْ صَاحِبَةَ فَرْضٍ؛ لِأَنَّ الْجَارِيَةَ الَّتِي تُوَازِي الْغُلَامَ إِنَّمَا وَرِثَتْ بِسَبَبِ الْغُلَامِ بَعْدَ اسْتِكْمَالِ الصُّلْبِيَّاتِ الثُّلُثَيْنِ لِأَنَّهَا لَوْلَاهُ لَمَا وَرِثَتْ، فَلِأَنْ تَرِثَ بِسَبَبِ جَارِيَةٍ أَقْرَبَ مِنْهُ إِلَى الْمَيِّتِ كَانَ أَوْلَى.
+p: وَأَمَّا صَاحِبَةُ الْفَرْضِ فَقَدِ اسْتَقَلَّتْ بِالْفَرْضِ فَلَا تَصِيرُ تَابِعَةً لِمَنْ هُوَ أَسْفَلَ مِنْهَا فِي الِاسْتِحْقَاقِ، وَهَذَا الْفَصْلُ يُسَمَّى التَّشْبِيبُ، إِمَّا لِأَنَّ التَّشْبِيبَ الْوَصْفُ وَالْبَيَانُ، وَمِنْهُ التَّشْبِيبُ فِي الشِّعْرِ لِأَنَّهُ ذَكَرَ وَصْفَ النِّسَاءِ وَبَيَانَ صِفَاتِهِنَّ، أَوْ لِتَرْتِيبِ دَرَجَاتِ بَنَاتِ الِابْنِ بِنْتًا تَحْتَ بِنْتٍ كَأَنْجَاشِ الشَّبَّابَةِ، وَهَذِهِ نُبْذَةٌ مِنْهُ، وَالْبَاقِي يُعْرَفُ بِالتَّأَمُّلِ، وَالْقِيَاسِ عَلَيْهِ.
+t: Bunda esas şudur: Oğlun kızı, farz pay sahibi değilse, kendi derecesinde veya altında olsun, oğlun oğluyla asabe olur. Öz kızlar üçte ikiyi tamamladıktan sonra oğlanın hizasındaki kız ancak oğlanın sebebiyle mirasçı olmuştur; o olmasaydı mirasçı olmazdı. Ondan ölene daha yakın olan bir kızın onun sebebiyle mirasçı olması daha uygundur.
+t: ¶Farz pay sahibi ise payıyla kendi başınadır, hak edişte kendisinden aşağıda olana uymaz. Bu fasla “teşbîb” denilir. Ya teşbîbin anlatmak ve açıklamak olmasındandır; şiirdeki teşbîb de bundandır, kadınları anlatmak ve niteliklerini açıklamaktır. Ya da oğlun kızlarının derecelerinin, kavalın delikleri gibi, kız altında kız sıralanmasındandır. Bu, ondan bir parçadır; kalanı düşünmekle ve buna kıyasla bilinir.
+k: En yukarıdaki kız **öz kız gibi** sayılır, onun altındakiler oğlun kızları gibi; hesap hep bu iki basamakla yapılır.[^1]
+tb: Dokuz kızın dereceleri
+| Derece | 1. grup | 2. grup | 3. grup |
+| Torun | Üst | – | – |
+| 1 alt | Orta | Üst | – |
+| 2 alt | Alt | Orta | Üst |
+| 3 alt | – | Alt | Orta |
+| 4 alt | – | – | Alt |
+tb: Oğlanın yanındaki kıza göre bölüşme
+| Oğlan kiminle? | Yarı | Altıda bir | Kalan |
+| Yok | 1. üst | 1 alt derece | Onlara döner |
+| 1. üst | – | – | İkisi, hepsini alır |
+| 1. orta | 1. üst | – | Oğlan ve 1 alt derece |
+| 1. alt | 1. üst | 1 alt derece | Oğlan ve 2 alt derece |
+| 2. alt | 1. üst | 1 alt derece | Oğlan, 2 ve 3 alt derece |
+ky: تب 6/236 | iki basamak
+oz: Ölene en yakın oğul kızı öz kız gibi yarıyı alır.
+oz: Bir alt derece altıda biri paylaşır.
+oz: Oğlan hizasını ve payı olmayan üstünü asabe yapar.
+oz: Farz payı olan kız oğlana bağlanmaz.
+al: Oğlun kızı ve oğlun oğlunun kızı kaldı. | Yarı ve altıda bir; artan onlara döner.
+al: Bunlarla bir de daha aşağıda bir oğlan var. | Kalan üçte bir oğlanındır; ikisinin farz payı vardır.
+al: Oğlun iki kızı ve oğlun oğlunun kızı kaldı. | Sonuncu almaz.
+al: Ona bir de kardeşi eklendi. | Kalan üçte biri ikisi bölüşür.
+s: En üstteki kız niçin yarı alır? | Öz kız yerindedir | Yaşlıdır | Tek kalmıştır | Erkeği vardır || Hizasında kimse yoktur.
+s: Oğlan altındaki kıza niçin yarar sağlamaz? | Ondan daha yakındır, onu düşürür | Tanımaz | Küçüktür | Payı azdır || Yakın olan uzağı engeller.
+s: Üstteki payı olmayan kız niçin yararlanır? | Oğlandan daha yakındır | Zengindir | Evlidir | Kardeştir || Uzağı yararlanırken yakının düşmesi uygun değildir.
+s: “Kaval” benzetmesi neyi anlatır? | Derecelerin sıralanmasını | Sesi | Payı | Malı || Delikler gibi kız altında kız vardır.
 
-# 5-056
-## الْوَصِيَّةُ لِلْأَقَارِبِ | Akrabaya vasiyet
-g: “Akrabama” sözü kimi içine alır, kimi almaz? Yakın ile uzak birlikteyse bölüşme nasıl olur?
-bs: Akraba kimdir?
-p: قَالَ: (وَإِنْ أَوْصَى لِأَقْرِبَائِهِ أَوْ لِذَوِي قَرَابَتِهِ، أَوْ لِأَرْحَامِهِ، أَوْ لِذَوِي أَرْحَامِهِ، أَوْ لِأَنْسَابِهِ فَهُمُ اثْنَانِ ‹سم› فَصَاعِدًا مِنْ كُلِّ ذِي رَحِمٍ مَحْرَمٍ مِنْهُ، غَيْرِ الْوَالِدِينَ وَالْمَوْلُودِينَ، وَفِي الْجَدِّ رِوَايَتَانِ) وَقَالَ: يَسْتَحِقُّهُ الْوَاحِدُ وَيَسْتَوِي فِيهِ الْمَحْرَمُ وَغَيْرُ الْمَحْرَمِ وَالْقَرِيبُ وَالْبَعِيدُ إِلَى كُلِّ مَنْ يَنْتَسِبُ إِلَى أَقْصَى أَبٍ لَهُ فِي الْإِسْلَامِ؛
-p: لِأَنَّ الْقَرَابَةَ تَنْتَظِمُ الْكُلَّ لِمَا رُوِيَ: «أَنَّهُ لَمَّا نَزَلَ قَوْلُهُ - تَعَالَى -: ﴿وَأَنْذِرْ عَشِيرَتَكَ الأَقْرَبِينَ﴾ صَعِدَ النَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ الصَّفَا وَقَالَ: يَا بَنِي فُلَانٍ، يَا بَنِي فُلَانٍ حَتَّى دَعَا قَبَائِلَ قُرَيْشٍ، وَقَالَ لَهُمْ: إِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ»، فَدَلَّ أَنَّ الْقَرَابَةَ تَتَنَاوَلُ الْقَرِيبَ وَالْبَعِيدَ.
-p: وَقَوْلُهُمَا إِلَى أَقْصَى أَبٍ لَهُ فِي الْإِسْلَامِ كَالْعَبَّاسِيِّ وَالْعَلَوِيِّ يَدْخُلُ فِي وَصِيَّتِهِ كُلُّ مَنْ يُنْسَبُ إِلَى الْعَبَّاسِ وَإِلَى عَلِيٍّ رَضِيَ اللَّهُ عَنْهُمَا؛ لِأَنَّ الْجَدَّ الْمُسْلِمَ صَارَ هُوَ الْبَيْتُ وَشَرُفُوا بِهِ فَلَا اعْتِبَارَ بِمَنْ تَقَدَّمَهُ مِمَّنْ لَمْ يُسْلِمْ.
-t: Müellif dedi ki: {Akrabasına, akrabalık sahiplerine, erhâmına, erhâm sahiplerine veya ensâbına vasiyet ederse onlar, ana baba ve çocuklar dışında, her mahrem akrabasından iki ‹سم› ve fazlasıdır. Dedede iki rivayet vardır.} İkisi der ki: Bir kişi de hak eder; mahrem olan ile olmayan, yakın ile uzak, İslâm’daki en uzak atasına bağlanan herkese kadar eşittir;
-t: ¶akrabalık hepsini kapsar. Rivayet edilmiştir: “Allah Teâlâ’nın, ‘En yakın akrabanı uyar’ sözü inince Hz. Peygamber Safâ’ya çıktı ve, ‘Ey falan oğulları, ey falan oğulları’ dedi, Kureyş’in kabilelerini çağırdı. Onlara, ‘Ben sizi, önünüzdeki şiddetli bir azaptan uyarıyorum’ dedi.” Bu, akrabalığın yakını ve uzağı içine aldığını gösterir.
-t: ¶İkisinin “İslâm’daki en uzak atasına” sözü şudur: Abbâsî ve Alevî gibi, vasiyetine Abbas’a ve Ali’ye bağlanan herkes girer. Müslüman dede ev olmuş, onunla şeref kazanmışlardır; ondan önce Müslüman olmayanlara bakılmaz.
-k: **Harfler.** ‹سم› bir kişinin de, uzağın da alması: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Fetva metni Ebû Hanîfe’nin görüşünü esas alır. **Dede ve torun** zâhir rivayette akrabaya girer; el-İhtiyâr girmediğini seçmiştir.[^1]
-kd: Şâfiî’ye göre en yakın **babanın** soyundan gelenler alır.[^2]
-or: 26:214 | وانذر عشيرتك الاقربين | Akraba sözünün uzağı da içine aldığına iki imamın delilidir.
-hd: bukhari | نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ | Bu âyet inince Kureyş’in bütün kollarının çağrıldığını bildirir.
-ky: رد 6/686 | dede ve torun
-ky: هن 4/530 | Şâfiî
-bs: Ebû Hanîfe’nin delili
-p: وَلِأَبِي حَنِيفَةَ أَنَّ قَوْلَهُ لِذَوِي قَرَابَتِي اسْمُ جَمْعٍ، وَالْمُثَنَّى جَمْعٌ مِنْ وَجْهٍ لِوُجُودِ الِاجْتِمَاعِ، وَلِأَنَّ الْوَصِيَّةَ أُخْتُ الْمِيرَاثِ، وَأَقَلُّ الْجَمْعِ فِي الْمِيرَاثِ اثْنَانِ، وَلِأَنَّ الْمَقْصُودَ بِهَا الصِّلَةُ فَتَخْتَصُّ بِالرَّحِمِ الْمَحْرَمِ كَالنَّفَقَةِ، وَيَسْتَوِي فِيهِ الرِّجَالُ وَالنِّسَاءُ لِلْإِطْلَاقِ، وَلَا يَدْخُلُ فِيهِ الْوَالِدُ وَالْوَلَدُ.
-p: قَالَ - تَعَالَى -: ﴿لِلْوَالِدَيْنِ وَالأَقْرَبِينَ﴾ وَالْمَعْطُوفُ غَيْرُ الْمَعْطُوفِ عَلَيْهِ، وَإِذَا لَمْ يَكُنِ الْوَالِدُ قَرِيبًا لِلْوَلَدِ لَا يَكُونُ الْوَلَدُ قَرِيبًا لَهُ، وَلَا يَدْخُلُ الْجَدُّ وَالْجَدَّةُ وَوَلَدُ الْوَلَدِ مِنْ ذَكَرٍ وَأُنْثَى لِأَنَّهُمْ لَيْسُوا أَقْرِبَاءَ؛
-p: لِأَنَّ الْقَرِيبَ لُغَةً: مَنْ يَتَقَرَّبُ إِلَى غَيْرِهِ بِوَاسِطَةِ غَيْرِهِ، وَتَكُونُ الْجُزْئِيَّةُ بَيْنَهُمَا مُنْعَدِمَةً، وَتُقَرِّبُ الْوَالِدَ وَالْوَلَدَ بِنَفْسِهِ لَا بِغَيْرِهِ، وَالْجَدُّ وَالْحَفَدَةُ الْجُزْئِيَّةُ بَيْنَهُمَا ثَابِتَةٌ، وَيُشْتَرَطُ أَنْ لَا يَكُونَ وَارِثًا لِأَنَّ الْوَصِيَّةَ لَا تَصِحُّ لِلْوَارِثِ. قَالَ: (وَيُعْتَبَرُ الْأَقْرَبُ فَالْأَقْرَبُ) عِنْدَ أَبِي حَنِيفَةَ أَيْضًا. (فَإِنْ كَانَ لَهُ عَمٌّ وَخَالَانِ فَلِلْعَمِّ النِّصْفُ وَلِلْخَالَيْنِ النِّصْفُ ‹سم›) وَقَالَا: بَيْنَهُمْ أَثْلَاثًا.
-t: Ebû Hanîfe’nin delili şudur: “Akrabalık sahiplerime” sözü çoğul adıdır; bir araya gelme bulunduğu için iki kişi bir bakımdan çoğuldur. Vasiyet de mirasın kardeşidir, mirasta çoğulun en azı ikidir. Maksat akrabalık bağını gözetmektir, nafaka gibi mahrem akrabaya özel olur. Söz mutlak olduğundan erkekler ve kadınlar bunda eşittir. Baba ve çocuk buna girmez.
-t: ¶Allah Teâlâ, “Ana babaya ve akrabaya” buyurur; bağlanan, bağlandığından başkadır. Baba çocuğa akraba sayılmayınca çocuk da babaya akraba sayılmaz. Dede, büyükanne, erkek ve kadın torun da girmez; onlar akraba değildir.
-t: ¶Dilde akraba, başkasına başkası aracılığıyla yakın olan ve aralarında parça olma bağı bulunmayandır. Baba ve çocuk kendiliğinden yakındır, başkasıyla değil; dede ve torunlarda ise aralarında parça olma bağı sabittir. Mirasçı olmaması da şarttır, mirasçıya vasiyet sahih değildir. Müellif dedi ki: {En yakın, sonra en yakın sayılır}; bu da Ebû Hanîfe’ye göredir. {Bir amcası ve iki dayısı varsa yarısı amcanın, yarısı iki dayınındır ‹سم›.} İkisi der ki: Aralarında üçe bölünür.
-k: **Harfler.** ‹سم› uzağın yakınla eşit pay alması: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Babasına “akraba” diyen kimse, onu **aracıyla yakın** saymış olacağından saygısızlık etmiş sayılır.[^1]
-or: 2:180 | للوالدين والاقربين | Ana babanın akrabadan ayrı anıldığını gösterir.
-ky: هن 4/530 | baba
-bs: Amca ve dayı
-p: (وَفِي عَمَّيْنِ وَخَالَيْنِ الْكُلُّ لِلْعَمَّيْنِ ‹سم›) وَعِنْدَهُمَا بَيْنَهُمْ أَرْبَاعًا. لِأَبِي حَنِيفَةَ أَنَّ الْوَصِيَّةَ أُخْتُ الْمِيرَاثِ فَيُعْتَبَرُ الْأَقْرَبُ فَالْأَقْرَبُ كَمَا فِي الْمِيرَاثِ، فَلَا يَرِثُ الْخَالُ مَعَ الْعَمَّيْنِ، وَفِي الْمَسْأَلَةِ الْأُولَى لِلْعَمِّ النِّصْفُ؛ لِأَنَّهُ لَا بُدَّ مِنَ التَّثْنِيَةِ لِمَا مَرَّ عِنْدَهُ فَبَقِيَ الْبَاقِي لِلْخَالَيْنِ. وَلَهُمَا مَا تَقَدَّمَ أَنَّ اسْمَ الْقَرِيبِ يَتَنَاوَلُ الْقَرِيبَ وَالْبَعِيدَ عَلَى مَا مَرَّ.
-p: قَالَ: (وَلَوْ كَانَ لَهُ عَمٌّ وَاحِدٌ فَلَهُ نِصْفُ الثُّلُثِ ‹سم›) عِنْدَهُ، وَعِنْدَهُمَا جَمِيعُهُ. (وَإِنْ كَانَ لَهُ عَمٌّ وَعَمَّةٌ وَخَالٌ فَالْوَصِيَّةُ لِلْعَمِّ وَالْعَمَّةِ سَوَاءٌ) لِاسْتِوَائِهِمَا فِي الْقَرَابَةِ وَهِيَ أَقْوَى مِنَ الْخُئُولَةِ وَالْعَمَّةُ وَإِنْ لَمْ تَكُنْ وَارِثَةً تَسْتَحِقُّ الْوَصِيَّةَ بِلَفْظِ الْقَرَابَةِ، كَمَا إِذَا كَانَ الْقَرِيبُ عَبْدًا أَوْ كَافِرًا.
-p: قَالَ: (وَإِنْ قَالَ لِذِي قَرَابَتِهِ أَوْ ذِي نَسَبِهِ فَكَذَلِكَ) الْخِلَافُ. (إِلَّا أَنَّ الْوَاحِدَ يَسْتَحِقُّ الْكُلَّ) بِالْإِجْمَاعِ؛ لِأَنَّ لَفْظَ ذِي فَرْدٍ فَيَسْتَحِقُّهُ الْوَاحِدُ، فَفِي مَسْأَلَةِ الْعَمِّ وَالْخَالَيْنِ يَسْتَحِقُّ الْعَمُّ الْجَمِيعَ لِمَا قُلْنَا، وَلَوْ قَالَ لِذَوِي قَرَابَتِهِ أَوْ لِأَنْسَابِهِ الْأَقْرَبَ فَالْأَقْرَبَ يَسْتَحِقُّ الْوَاحِدُ الْجَمِيعَ إِذَا انْفَرَدَ؛
-p: لِأَنَّ قَوْلَهُ الْأَقْرَبُ فَالْأَقْرَبُ خَرَجَ تَفْسِيرًا لِمَا تَقَدَّمَ، وَالْأَقْرَبُ اسْمُ فَرْدٍ، وَيَدْخُلُ فِيهِ ذُو الرَّحِمِ الْمَحْرَمِ وَغَيْرُهُ؛ لِأَنَّ قَوْلَهُ الْأَقْرَبَ فَالْأَقْرَبَ يَتَنَاوَلُ الْكُلَّ، وَيَثْبُتُ الِاسْتِحْقَاقُ لِلْأَبْعَدِ عِنْدَ عَدَمِ الْأَقْرَبِ، وَلَا يَأْخُذُ مَعَهُ عَمَلًا بِقَوْلِهِ الْأَقْرَبَ فَالْأَقْرَبَ. قَالَ: (فَإِنْ لَمْ يَكُنْ لَهُ ذُو رَحِمٍ مَحْرَمٍ بَطَلَتِ ‹سم› الْوَصِيَّةُ) عِنْدَ أَبِي حَنِيفَةَ خِلَافًا لَهُمَا، وَالْأَصْلُ مَا مَرَّ.
-t: {İki amca ve iki dayıda hepsi iki amcanındır ‹سم›.} İkisine göre aralarında dörde bölünür. Ebû Hanîfe’nin delili şudur: Vasiyet mirasın kardeşidir, mirasta olduğu gibi en yakın, sonra en yakın sayılır; dayı iki amcayla birlikte mirasçı olmaz. Birinci meselede yarısı amcanındır; ona göre, geçen sebeple iki kişi gerekir, kalan iki dayıya kalır. İkisinin delili geçendir: Akraba adı, geçtiği gibi yakını ve uzağı içine alır.
-t: ¶Müellif dedi ki: {Tek amcası varsa üçte birin yarısı onundur ‹سم›}; bu ona göredir, ikisine göre hepsi onundur. {Bir amcası, bir halası ve bir dayısı varsa vasiyet amca ve halanındır, eşit olarak}; akrabalıkta eşittirler, o dayılıktan güçlüdür. Hala mirasçı olmasa da akraba sözüyle vasiyeti hak eder; akrabanın köle veya kâfir olması gibi.
-t: ¶Müellif dedi ki: {“Akrabalık sahibime” veya “nesep sahibime” derse de ihtilâf} böyledir. {Ancak bir kişi hepsini hak eder}, icmâ iledir; “sahip” sözü tekildir, onu bir kişi hak eder. Amca ve iki dayı meselesinde dediğimiz sebeple hepsini amca hak eder. “Akrabalık sahiplerime” veya “ensâbıma, en yakına, sonra en yakına” dese, tek başına olunca bir kişi hepsini hak eder;
-t: ¶“en yakına, sonra en yakına” sözü öncekini açıklamaya çıkmıştır, “en yakın” tekil addır. Mahrem akraba da başkası da buna girer; bu söz hepsini içine alır. En yakın olmayınca uzağın hak edişi sabit olur, onunla birlikte ise, bu sözle amel edilerek almaz. Müellif dedi ki: {Mahrem akrabası yoksa vasiyet bâtıl olur ‹سم›.} Bu Ebû Hanîfe’ye göredir, ikisi ayrılır; esası geçendir.
-k: **Harfler.** ‹سم› iki amca varken dayıların da alması: **Ebû Yûsuf ile Muhammed** ayrılır; ‹سم› tek amcanın hepsini alması: **Ebû Yûsuf ile Muhammed** ayrılır; ‹سم› mahrem akraba yokken vasiyetin geçmesi: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Tek amcanın alamadığı yarı **mirasçılara** döner.[^1]
-tb: Üçte bir 120 dirhem, “akrabama”
-| Kalanlar | Ebû Hanîfe | İki imam |
-| 2 amca, 2 dayı | Amcalara 60’ar | Her birine 30 |
-| 1 amca, 2 dayı | Amcaya 60, dayılara 30’ar | Her birine 40 |
-| 1 amca | 60 | 120 |
-| Amca, hala, dayı | Amcaya, halaya 60’ar | Her birine 40 |
-ky: رد 6/687 | dönen yarı
-oz: Ana baba ve çocuk “akraba” sözüne girmez.
-oz: Ebû Hanîfe mahremlik, en yakınlık ve en az iki kişi arar.
-oz: İki imam İslâm’daki en uzak ataya kadar herkesi eşit sayar.
-oz: Söz tekilse bir kişi hepsini alır.
-al: “Akrabama” dedi, tek kız kardeşi var, mirasçı değil. | Ebû Hanîfe’ye göre yarısını alır.
-al: “Akrabalık sahibime” dedi, bir amcası var. | Hepsini alır.
-al: Yalnız amca oğulları var. | Ebû Hanîfe’ye göre vasiyet bâtıldır.
-al: Hala mirasçı değil, amcayla birlikte istiyor. | Eşit alır.
-s: Ebû Hanîfe niçin iki kişi arar? | Söz çoğuldur | Mal çoktur | Tanık gerekir | Adalet için || Mirasta çoğulun en azı ikidir.
-s: Dayılar iki amca varken niçin almaz? | Amca daha yakındır | Dayı uzaktadır | Dayı zengindir | Yaşı azdır || Mirasta da böyledir.
-s: Baba niçin akraba sayılmaz? | Kendiliğinden yakındır | Yaşlıdır | Mirasçıdır | Uzaktır || Akraba bir aracıyla yakın olandır.
-s: İki imamın hadis delili neyi gösterir? | Uzak kolların da akraba olduğunu | Amcanın önceliğini | Vasiyetin sınırını | Mirası || Kureyş’in bütün kolları çağrılmıştır.
+# 5-065
+## الْأُمُّ | Annenin payı
+g: Anne ne zaman üçte bir, ne zaman altıda bir alır? Koca veya eş ile baba varken niçin kalanın üçte birini alır?
+bs: Altıda bir ve üçte bir
+p: وَالثَّالِثَةُ الْأُمُّ، وَلَهَا ثَلَاثَةُ أَحْوَالٍ: السُّدُسُ مَعَ الْوَلَدِ وَوَلَدِ الِابْنِ وَاثْنَيْنِ مِنَ الْإِخْوَةِ وَالْأَخَوَاتِ مِنْ أَيِّ جِهَةٍ كَانُوا، وَالثُّلُثُ عِنْدَ عَدَمِ هَؤُلَاءِ، قَالَ - تَعَالَى -: ﴿وَلأَبَوَيْهِ لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ مِمَّا تَرَكَ إِنْ كَانَ لَهُ وَلَدٌ فَإِنْ لَمْ يَكُنْ لَهُ وَلَدٌ وَوَرِثَهُ أَبَوَاهُ فَلأُمِّهِ الثُّلُثُ فَإِنْ كَانَ لَهُ إِخْوَةٌ فَلأُمِّهِ السُّدُسُ﴾ وَقَالَ ابْنُ عَبَّاسٍ:
+p: إِنَّمَا يَحْجُبُهَا مِنَ الثُّلُثِ إِلَى السُّدُسِ ثَلَاثَةٌ مِنَ الْإِخْوَةِ فَصَاعِدًا نَظَرًا إِلَى لَفْظِ الْجَمْعِ، وَجَوَابُهُ أَنَّ الْجَمْعَ يُذْكَرُ بِمَعْنَى التَّثْنِيَةِ، قَالَ - تَعَالَى -: ﴿فَقَدْ صَغَتْ قُلُوبُكُمَا﴾، وَلِأَنَّ الْجَمْعَ مِنَ الِاجْتِمَاعِ وَأَنَّهُ يَتَحَقَّقُ بِاجْتِمَاعِ الِاثْنَيْنِ.
+p: وَرُوِيَ أَنَّ ابْنَ عَبَّاسٍ قَالَ لِعُثْمَانَ رَضِيَ اللَّهُ عَنْهُمَا: إِنَّ اللَّهَ - تَعَالَى - حَجَبَ بِالْإِخْوَةِ، وَالِاثْنَانِ فِي اللِّسَانِ لَيْسَا بِإِخْوَةٍ فَقَالَ: قَدْ كَانَ ذَلِكَ قَبْلِي فَلَا أَسْتَطِيعُ أَنْ أَدْرَأَهُ، فَدَلَّ أَنَّهُ كَانَ إِجْمَاعًا.
+t: Üçüncüsü annedir, üç hâli vardır: Çocukla, oğlun çocuğuyla ve hangi yönden olursa olsun erkek ve kız kardeşlerden ikisiyle altıda bir; bunlar yokken üçte bir. Allah Teâlâ, “Çocuğu varsa ana babasından her birine bıraktığının altıda biri vardır. Çocuğu yoksa ve ana babası mirasçı olmuşsa anasına üçte bir vardır. Kardeşleri varsa anasına altıda bir vardır” buyurur. İbn Abbas der ki:
+t: ¶Onu üçte birden altıda bire ancak üç ve fazla kardeş indirir; çoğul lafzına bakmıştır. Cevabı şudur: Çoğul ikilik anlamında da söylenir; Allah Teâlâ, “Kalpleriniz eğrilmişti” buyurur. Çoğul bir araya gelmektendir, iki kişinin bir araya gelmesiyle de gerçekleşir.
+t: ¶İbn Abbas’ın Osman’a şöyle dediği rivayet edilir: “Allah Teâlâ kardeşlerle engellemiştir, iki kişi ise dilde kardeşler değildir.” O, “Bu benden önceydi, onu kaldıramam” demiştir. Bu, icmâ olduğunu gösterir.
+k: Kardeşler babayla kendileri düşse bile anneyi **yine indirir**.[^1]
+dk: İbn Abbas ile Osman arasındaki konuşmayı el-Hâkim sahih sayar; ravisi Şu‘be hakkında **ihtilâf edilmiştir**.[^2]
+or: 4:11 | فان كان له اخوة فلامه السدس | Kardeşlerin annenin payını indirdiğini bildirir.
+or: 66:4 | فقد صغت قلوبكما | İki kişi hakkında çoğul söylendiğine örnektir.
+ky: رد 6/781 | düşen kardeş
+ky: عر 4/174 | konuşma
+bs: Kalanın üçte biri
+p: وَثُلُثُ مَا يَبْقَى بَعْدَ فَرْضِ الزَّوْجِ وَالزَّوْجَةِ فِي مَسْأَلَتَيْنِ: زَوْجٌ وَأَبَوَانِ، أَوْ زَوْجَةٌ وَأَبَوَانِ لَهَا فِي الْمَسْأَلَةِ الْأُولَى السُّدُسُ وَفِي الثَّانِيَةِ الرُّبُعُ، وَتُسَمَّيَانِ الْعُمَرِيَّتَيْنِ؛ لِأَنَّ عُمَرَ رَضِيَ اللَّهُ عَنْهُ أَوَّلُ مَنْ قَضَى فِيهِمَا، وَخَالَفَ ابْنُ عَبَّاسٍ فِيهِمَا جَمِيعَ الصَّحَابَةِ فَقَالَ: لَهَا الثُّلُثُ نَظَرًا إِلَى قَوْلِهِ - تَعَالَى -: ﴿فَلأُمِّهِ الثُّلُثُ﴾،
+p: وَلَنَا قَوْلُهُ - تَعَالَى -: ﴿وَوَرِثَهُ أَبَوَاهُ فَلأُمِّهِ الثُّلُثُ﴾ جُعِلَ لَهَا ثُلُثُ مَا يَرِثُهُ الْأَبَوَانِ، وَإِنَّمَا يَرِثَانِ فِي هَاتَيْنِ الْمَسْأَلَتَيْنِ الْبَاقِيَ بَعْدَ فَرْضِ الزَّوْجَيْنِ فَيَكُونُ لَهَا ثُلُثُهُ وَهُوَ مَا ذَكَرْنَا، وَلِأَنَّا لَوْ أَعْطَيْنَاهَا ثُلُثَ الْكُلِّ أَدَّى إِلَى تَفْضِيلِ الْأُنْثَى عَلَى الذَّكَرِ مَعَ اسْتِوَائِهِمَا فِي سَبَبِ الِاسْتِحْقَاقِ وَالْقُرْبِ وَأَنَّهُ خِلَافُ الْأُصُولِ،
+t: İki meselede kocanın ve eşin farzından sonra kalanın üçte biri vardır: Koca ve ana baba yahut eş ve ana baba. Birinci meselede altıda bir, ikincide dörtte bir onundur. Bunlara “Ömeriyye meseleleri” denilir; bunlarda ilk hükmeden Ömer’dir. İbn Abbas ikisinde bütün sahâbeye ayrı düşmüştür: “Üçte bir onundur” demiş, Allah Teâlâ’nın, “Anasına üçte bir vardır” sözüne bakmıştır.
+t: ¶Delilimiz Allah Teâlâ’nın, “Ana babası mirasçı olmuşsa anasına üçte bir vardır” sözüdür; ona ana babanın mirasçı olduğunun üçte birini vermiştir. Onlar bu iki meselede ancak eşlerin farzından sonra kalana mirasçı olur; onun üçte biri annenindir, dediğimiz budur. Ona hepsinin üçte birini versek, hak ediş sebebinde ve yakınlıkta eşit oldukları hâlde kadını erkekten üstün tutmaya götürürdü; bu esaslara aykırıdır.
+k: Fetva metnine göre “kalanın üçte biri” denilmesi, **âyetin sözüne uymak** içindir; verilen gerçekte altıda bir ve dörtte birdir.[^1]
+dk: et-Ta'rîf, Ömer’in “koca, anne ve baba” meselesindeki hükmünü **bulamamıştır**; “eş, anne ve baba”daki hükmü İbn Mesud’un nakliyle gelir.[^2]
+ky: رد 6/773 | adı
+ky: عر 4/174 | Ömer
+bs: Dede olursa
+p: وَلَوْ كَانَ مَكَانُ الْأَبِ جَدًّا فِي الْمَسْأَلَتَيْنِ فَلَهَا الثُّلُثُ كَامِلًا، وَفِيهِ رِوَايَةٌ أُخْرَى تَأْتِي فِي بَابِ الْجَدِّ إِنْ شَاءَ اللَّهُ تَعَالَى، وَوَجْهُهُ أَنَّهَا أَقْرَبُ مِنَ الْجَدِّ لِأَنَّهَا تُدْلِي إِلَى الْمَيِّتِ بِغَيْرِ وَاسِطَةٍ وَالْجَدُّ يُدْلِي بِوَاسِطَةِ الْأَبِ، وَالتَّفَاضُلِ يَجُوزُ عِنْدَ اخْتِلَافِ الْقُرْبِ كَزَوْجَةٍ وَأُخْتٍ لِأَبَوَيْنِ وَأَخٍ لِأَبٍ، لِلزَّوْجَةِ الرُّبُعُ، وَلِلْأُخْتِ النِّصْفُ، وَلِلْأَخِ مَا بَقِيَ وَهُوَ الرُّبُعُ.
+t: İki meselede babanın yerinde dede olsaydı üçte birin tamamı annenindir. Allah dilerse dede bâbında gelecek başka bir rivayet de vardır. Gerekçesi, annenin dededen yakın olmasıdır; ölene aracısız bağlanır, dede ise baba aracılığıyla. Yakınlık ayrı olunca fark câizdir. Karı, öz kız kardeş ve baba bir erkek kardeş gibi: Karıya dörtte bir, kız kardeşe yarı, erkek kardeşe kalan, yani dörtte bir vardır.
+k: Üçte birin **malın tamamından** hesaplanması yalnız babanın yerine dede bulunduğundadır.[^1]
+kd: Ebû Yûsuf’tan, **dedeyle** de kalanın üçte birini alacağı nakledilir.[^1]
+tb: Annenin payı, tereke 12 sehim
+| Kalanlar | Anne | Öteki |
+| Anne, oğul | 2 | Oğul 10 |
+| Anne, baba | 4 | Baba 8 |
+| Koca, anne, baba | 2 | Koca 6, baba 4 |
+| Eş, anne, baba | 3 | Eş 3, baba 6 |
+| Eş, anne, dede | 4 | Eş 3, dede 5 |
+ky: تب 6/231 | dede
+oz: Çocuk veya iki kardeş varsa anne altıda bir alır.
+oz: Bunlar yoksa üçte bir alır.
+oz: Eş ve babayla kalanın üçte birini alır.
+oz: Baba yerine dede varsa üçte biri tam alır.
+al: Anne, baba ve iki kardeş kaldı. | Anneye altıda bir, kalan babaya.
+al: Anne ve bir kardeş kaldı. | Anneye üçte bir.
+al: Koca, anne ve baba kaldı, 60 dinar var. | Koca 30, anne 10, baba 20.
+al: Eş, anne ve dede kaldı, 60 dinar var. | Eş 15, anne 20, dede 25.
+s: İki kardeş niçin “kardeşler” sayılır? | Çoğul iki kişiyle de gerçekleşir | Üç olmuşlardır | Âyet iki der | Örf böyledir || Kalpler âyetinde de böyledir.
+s: Anneye niçin hepsinin üçte biri verilmez? | Babayı geçerdi | Koca kızardı | Mal azalırdı | Süre geçti || Yakınlıkta eşittirler.
+s: Dedeyle niçin böyle değildir? | Anne dededen yakındır | Dede yaşlıdır | Dede zengindir | Anne tektir || Yakınlık ayrılınca fark câizdir.
+s: Osman’ın cevabı neyi gösterir? | Hükmün önceden yerleştiğini | Yeni bir hükmü | Şüpheyi | Vazgeçmeyi || Kendisinden önce böyle hükmedilmiştir.
 
-# 5-057
-## الْوَصِيَّةُ لِبَنِي فُلَانٍ وَأَيْتَامِهِمْ | Bir topluluğa, yetimlere ve dullara vasiyet
-g: Sayılamayacak kadar kalabalık bir topluluğa vasiyet geçer mi? Yetim, genç, yaşlı gibi sözlerin sınırı nedir?
-bs: Sayılan ve sayılamayan topluluk
-p: قَالَ: (أَوْصَى لِبَنِي فُلَانٍ وَهُوَ أَبُو قَبِيلَةٍ كَبَنِي تَمِيمٍ فَهِيَ لِلذَّكَرِ وَالْأُنْثَى وَالْفَقِيرِ وَالْغَنِيِّ وَإِنْ كَانُوا لَا يُحْصُونَ فَهِيَ بَاطِلَةٌ) وَالْأَصْلُ فِيهِ أَنَّ كُلَّ وَصِيَّةٍ يُحْصَى عَدَدُ أَهْلِهَا فَهِيَ جَائِزَةٌ، وَهِيَ بَيْنَهُمْ بِالسَّوِيَّةِ عَلَى عَدَدِ رُءُوسِهِمُ الذَّكَرُ وَالْأُنْثَى فَهِيَ سَوَاءٌ، وَيَدْخُلُ فِيهَا الْغَنِيُّ وَالْفَقِيرُ؛
-p: لِأَنَّ الْحَقَّ يَجُوزُ إِثْبَاتُهُ لِمُعَيَّنٍ مِنْ بَنِي آدَمَ فَإِنَّ التَّسْلِيمَ إِلَيْهِ مُمْكِنٌ، وَلَا دَلَالَةَ عَلَى التَّخْصِيصِ فَصَحَّتِ الْوَصِيَّةُ، وَإِنْ كَانَ لَا يُحْصَى عَدَدُهُمْ فَعَلَى ثَلَاثَةِ أَوْجُهٍ: أَحَدُهَا أَنْ تَكُونَ الْوَصِيَّةُ لَا يَدْخُلُ فِيهَا غَنِيٌّ كَقَوْلِهِ: فُقَرَاءُ بَنِي تَمِيمٍ أَوْ مَسَاكِينُهُمْ فَالْوَصِيَّةُ صَحِيحَةٌ، وَتَكُونُ الْوَصِيَّةُ لِمَنْ قَدَرَ عَلَيْهِ مِنْهُمْ؛ لِأَنَّ الْوَصِيَّةَ وَقَعَتْ لِلَّهِ - تَعَالَى - وَالْفُقَرَاءُ مَصَارِفُهَا.
-p: وَالثَّانِي أَنْ يَكُونَ لَفْظُ الْوَصِيَّةِ يَقَعُ لِلْفَقِيرِ وَالْغَنِيِّ وَلَا يَخْتَصُّ بِهِ أَحَدُهُمَا فَهِيَ بَاطِلَةٌ، كَقَوْلِهِ لِبَنِي تَمِيمٍ لِأَنَّهَا تَثْبُتُ لِلْعِبَادِ، وَلَا يُمْكِنُ تَنْفِيذُهَا لِجَمِيعِ بَنِي تَمِيمٍ؛ لِأَنَّهُمْ لَا يُحْصَوْنَ، وَلَا يُمْكِنُ تَنْفِيذُهَا لِلْبَعْضِ لِأَنَّهُ لَيْسَ بِأَوْلَى مِنَ الْبَعْضِ الْآخَرِ فَبَطَلَتْ، بِخِلَافِ الْوَجْهِ الْأَوَّلِ؛ لِأَنَّ الْمُوصَى لَهُ وَاحِدٌ، وَهُوَ اللَّهُ تَعَالَى.
-p: الْوَجْهُ الثَّالِثُ أَنْ يَكُونَ اللَّفْظُ يَتَنَاوَلُ الْفَقِيرَ وَالْغَنِيَّ، لَكِنْ قَدْ يُسْتَعْمَلُ اللَّفْظُ فِي ذَوِي الْحَاجَةِ كَقَوْلِهِ، يَتَامَى بَنِي تَمِيمٍ، أَوْ عُمْيَانِ بَنِي تَمِيمٍ، أَوْ زَمْنَى بَنِي تَمِيمٍ، أَوْ أَرَامِلِ بَنِي تَمِيمٍ، فَإِنْ كَانُوا يُحْصَوْنَ فَالِاسْمُ يَقَعُ عَلَى الْفَقِيرِ وَالْغَنِيِّ وَتَكُونُ الْوَصِيَّةُ لَهُمَا؛
-p: لِأَنَّهُمْ مُعَيَّنُونَ يُمْكِنُ التَّسْلِيمُ إِلَيْهِمْ فَيَجْرِي اللَّفْظُ عَلَى إِطْلَاقِهِ، وَإِنْ كَانُوا لَا يُحْصَوْنَ كَانَ لِلْفُقَرَاءِ مِنْهُمْ؛ لِأَنَّ هَذَا اللَّفْظَ يُذَكَّرُ وَيُرَادُ بِهِ غَالِبًا أَهْلُ الْحَاجَةِ، فَإِنَّ اللَّهَ - تَعَالَى - ذَكَرَ الْيَتَامَى فِي آيَةِ الْخُمُسِ وَأَرَادَ الْفُقَرَاءَ مِنْهُمْ فَوَجَبَ تَخْصِيصُ الْوَصِيَّةِ وَحَمْلُهَا عَلَى أَهْلِ الْحَاجَةِ مِنْهُمْ، وَلِأَنَّ الْقَرَابَةَ وَالثَّوَابَ فِيهِمْ أَكْثَرُ وَهُوَ الْمَقْصُودُ غَالِبًا، وَيَسْتَوِي فِيهِ الذَّكَرُ وَالْأُنْثَى؛
-t: Müellif dedi ki: {Falan oğullarına vasiyet eder ve o, Temîm oğulları gibi bir kabilenin atası olursa vasiyet erkeğin, kadının, fakirin ve zenginindir. Sayılamazlarsa bâtıldır.} Esası şudur: Hak sahiplerinin sayısı sayılabilen her vasiyet câizdir; aralarında baş sayısınca eşittir, erkek ve kadın birdir, zengin ve fakir girer;
-t: ¶insanlardan belli olana hak sabit etmek câizdir, ona teslim mümkündür; bir kısma ayırmayı gösteren bir şey yoktur, vasiyet sahih olur. Sayıları sayılamıyorsa üç türdür. Biri, içine zengin girmeyen vasiyettir; “Temîm oğullarının fakirlerine” veya “yoksullarına” sözü gibi. Vasiyet sahihtir, onlardan ulaşılabilenindir; vasiyet Allah Teâlâ içindir, fakirler onun harcama yerleridir.
-t: ¶İkincisi, sözün fakir ve zengini içine alıp birine özel olmamasıdır; bu bâtıldır, “Temîm oğullarına” sözü gibi. Kullar için sabit olur; Temîm oğullarının hepsine yürütmek mümkün değildir, sayılamazlar. Bir kısmına yürütmek de mümkün değildir, biri ötekinden öncelikli değildir; bâtıl olur. Birinci tür böyle değildir; kendisine vasiyet edilen birdir, o da Allah Teâlâ’dır.
-t: ¶Üçüncü tür, sözün fakir ve zengini içine alıp ihtiyaç sahipleri için de kullanılmasıdır; “Temîm oğullarının yetimlerine”, “körlerine”, “yatalaklarına” veya “dullarına” sözü gibi. Sayılabiliyorlarsa ad fakire ve zengine düşer, vasiyet ikisinin olur;
-t: ¶onlar bellidir, teslim mümkündür, söz mutlak hâliyle yürür. Sayılamıyorlarsa onların fakirlerinindir; bu söz çoğunlukla ihtiyaç sahipleri kastedilerek söylenir. Allah Teâlâ yetimleri beşte bir âyetinde anmış, onların fakirlerini istemiştir; vasiyeti ayırmak ve onların ihtiyaç sahiplerine yormak gerekir. İbadet ve sevap da onlarda daha çoktur, çoğunlukla istenen budur. Erkek ve kadın bunda eşittir;
-k: Sözde **ihtiyaç anlamı** varsa vasiyet yürür, yoksa ve kişiler sayılamıyorsa bâtıl olur; “falan oğullarının gençlerine” sözü böyledir.[^1]
-ky: هن 4/531 | gençler
-bs: Kabile ve öz çocuk
-p: لِأَنَّ الِاسْتِحْقَاقَ بِالْعَقْدِ لَا يَتَفَضَّلُ فِيهِ الذَّكَرُ وَالْأُنْثَى كَالِاسْتِحْقَاقِ بِالْبَيْعِ، وَلَوْ قَالَ: لِفُقَرَاءِ بَنِي فُلَانٍ وَهُوَ أَبُو قَبِيلَةٍ لَا يُحْصَوْنَ دَخَلَ مَوَالِيهِمْ فِي الْوَصِيَّةِ مَوْلَى الْمُوَالَاةِ وَمَوْلَى الْعَتَاقَةِ وَحُلَفَاؤُهُمْ، وَإِنْ كَانُوا بَنِي أَبٍ لَيْسَ بِقَبِيلَةٍ يُخْتَصُّ بِبَنِي فُلَانٍ مِنَ الْعَرَبِ دُونَ الْمَوَالِي وَالْحُلَفَاءِ؛
-p: لِأَنَّهُمْ إِذَا لَمْ يُحْصَوْا فَالْمُرَادُ بِهَا النِّسْبَةُ وَذَلِكَ مَوْجُودٌ فِي الْمَوَالِي وَالْحُلَفَاءِ وَإِذَا ذَكَرَ الْبُنُوَّةَ مِمَّنْ يُحْصَوْنَ فَالْمُرَادُ الْأَوْلَادُ دُونَ النِّسْبَةِ. قَالَ: (وَإِنْ كَانَ أَبَا صُلْبٍ فَالْوَصِيَّةُ لِلذُّكُورِ ‹سم› خَاصَّةً) عِنْدَ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ، وَكَانَ يَقُولُ أَوَّلًا: هُوَ لِلذُّكُورِ وَالْإِنَاثِ، وَهُوَ قَوْلُهُمَا؛ لِأَنَّهُ مَتَى اخْتَلَطَ الذُّكُورُ وَالْإِنَاثُ فَخِطَابُ الرِّجَالِ يَعُمُّ الْجَمِيعَ كَقَوْلِهِمْ: بَنُو آدَمَ وَبَنُو هَاشِمٍ.
-p: وَلِأَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ أَنَّ حَقِيقَةَ اللَّفْظِ لِلذَّكَرِ خَاصَّةً وَمَا ذَكَرَهُ مَجَازٌ، وَالْعَمَلُ بِالْحَقِيقَةِ أَوْلَى. وَقَالَ أَبُو حَنِيفَةَ رَحِمَهُ اللَّهُ: لَوْ لَمْ يَكُنْ لِفُلَانٍ وَلَدٌ لِصُلْبِهِ يُعْطَى وَلَدُ وَلَدِهِ مِنْ قِبَلِ الرِّجَالِ دُونَ الْإِنَاثِ، وَلَا يَشْتَرِكُ فِي هَذَا النِّسَاءُ مَعَ الرِّجَالِ، إِنَّمَا هِيَ لِلرِّجَالِ خَاصَّةً، بِخِلَافِ اسْمِ الْوَلَدِ عَلَى مَا يَأْتِي إِنْ شَاءَ اللَّهُ تَعَالَى.
-t: sözleşmeyle hak edişte erkek kadından üstün olmaz, satışla hak ediş gibidir. “Falan oğullarının fakirlerine” dese ve o, sayılamayan bir kabilenin atası olsa, mevâlîleri, yani muvâlât mevlâsı ve âzat mevlâsı ile müttefikleri de vasiyete girer. Kabile olmayan bir babanın oğullarıysa vasiyet Araplardan falan oğullarına özeldir, mevâlî ve müttefiklere değil;
-t: ¶sayılamayınca maksat nispettir, o da mevâlî ve müttefiklerde vardır. Sayılabilenlerde oğulluğu anınca ise maksat nispet değil çocuklardır. Müellif dedi ki: {Öz babaysa vasiyet yalnız erkeklerindir ‹سم›.} Bu Ebû Hanîfe’ye göredir. Önce, “Erkeklerin ve kadınlarındır” derdi, ikisinin sözü de budur. Erkekler ve kadınlar karışınca erkeklere hitap hepsini kapsar; “Âdem oğulları” ve “Hâşim oğulları” sözleri gibi.
-t: ¶Ebû Hanîfe’nin delili şudur: Sözün gerçek anlamı yalnız erkeklerdir, onun andığı mecazdır; gerçekle amel etmek daha uygundur. Ebû Hanîfe der ki: Falanın kendi çocuğu yoksa erkekler tarafından torununa verilir, kadınlar tarafından değil. Bunda kadınlar erkeklere ortak olmaz, yalnız erkeklerindir. “Çocuk” adı böyle değildir; Allah dilerse geleceği gibidir.
-k: **Harfler.** ‹سم› kadınların da “oğullar” sözüne girmesi: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Fetva metninde “falan oğulları” **yalnız erkekler** içindir; ad bir kabilenin adıysa kadınlar da girer.[^1][^2]
-ky: رد 6/688 | erkekler
-ky: رد 6/689 | kabile adı
-bs: Yetim, dul
-p: قَالَ: (وَلَوْ أَوْصَى لِأَيْتَامِ بَنِي فُلَانٍ أَوْ عُمْيَانِهِمْ أَوْ زَمْنَاهُمُ أَوْ أَرَامِلِهِمْ وَهُمْ يُحْصَوْنَ فَهِيَ لِلْفُقَرَاءِ وَالْأَغْنِيَاءِ، وَإِنْ كَانُوا لَا يُحْصَوْنَ فَلِلْفُقَرَاءِ خَاصَّةً) وَقَدْ مَرَّ، وَكَذَلِكَ إِذَا أَوْصَى لِمُجَاوِرِي مَكَّةَ فَهِيَ كَالْوَصِيَّةِ لِلْأَيْتَامِ، وَالْيَتِيمُ: كُلُّ مَنْ مَاتَ أَبُوهُ وَلَمْ يَبْلُغِ الْحُلُمَ، غَنِيًّا كَانَ أَوْ فَقِيرًا، وَالْأَرْمَلَةُ: كُلُّ امْرَأَةٍ بَالِغَةٍ فَقِيرَةٍ فَارَقَهَا زَوْجُهَا أَوْ مَاتَ عَنْهَا،
-p: دَخَلَ بِهَا أَوْ لَمْ يَدْخُلْ مِنْ قَوْلِهِمْ: أَرْمَلَ الْقَوْمُ: إِذَا فَنِيَ زَادُهُمْ، وَيُسَمَّى الذَّكَرُ أَرْمَلًا مَجَازًا، قَالَ: كُلُّ الْأَرَامِلِ قَدْ قُضِيَتْ حَاجَتُهَا... فَمَنْ لِحَاجَةِ هَذَا الْأَرْمَلِ الذَّكَرِ الْأَيِّمُ: كُلُّ امْرَأَةٍ لَا زَوْجَ لَهَا وَقَدْ جُومِعَتْ حَرَامًا أَوْ حَلَالًا بَلَغَتْ أَوْ لَمْ تَبْلُغْ فَقِيرَةً أَوْ غَنِيَّةً، هَكَذَا ذَكَرَهُ مُحَمَّدٌ رَحِمَهُ اللَّهُ، وَقَوْلُهُ حُجَّةٌ فِي اللُّغَةِ.
-t: Müellif dedi ki: {Falan oğullarının yetimlerine, körlerine, yatalaklarına veya dullarına vasiyet eder ve sayılabilirlerse fakirlerin ve zenginlerindir; sayılamazlarsa yalnız fakirlerindir.} Bu geçti. Mekke’de mücavir olanlara vasiyet de yetimlere vasiyet gibidir. Yetim, babası ölmüş ve bâliğ olmamış herkestir; zengin olsun fakir olsun. Dul, bâliğ ve fakir olup kocası kendisinden ayrılmış veya kendisini bırakıp ölmüş her kadındır;
-t: ¶onunla birleşmiş olsun olmasın. Bu, azığı bitenler için kullanılan sözdendir. Erkeğe mecazen “dul” denir; şair, “Bütün dulların ihtiyacını giderdin; bu erkek dulun ihtiyacını kim giderir?” demiştir. Eyyim, kocası olmayan ve haram veya helâl birleşmesi olmuş her kadındır; bâliğ olsun olmasın, fakir olsun zengin olsun. Muhammed böyle söylemiştir, onun sözü dilde delildir.
-k: Fetva metni “dul” için **eli hiçbir şeye ermeyen** kişiyi, erkek olsun kadın olsun, anlatır.[^1]
-ky: رد 6/688 | dul
-bs: Yaş sözleri, sayılamamanın sınırı
-p: الشَّابُّ وَالْفَتَى مِنْ خَمْسَةَ عَشَرَ سَنَةً إِلَى أَنْ يَصِيرَ كَهْلًا؛ لِأَنَّهُ مِنْ شَبَّ إِذَا نَمَا وَازْدَادَ وَهُوَ فِي النُّمُوِّ إِلَى أَنْ يَكْتَهِلَ. وَالْغُلَامُ: مَا لَمْ يَبْلُغْ مِنَ الْغُلْمَةِ وَهِيَ السَّكْرَةُ وَالْغَفْلَةُ لِأَنَّهُ مَا لَمْ يَبْلُغْ كَالسَّكْرَانِ فِي لَهْوِهِ وَصِبَاهُ. وَالْكَهْلُ: مِنْ ثَلَاثِينَ سَنَةً، فَإِذَا خَطَّهُ الشَّيْبُ فَهُوَ شَيْخٌ قَالَهُ الْجَوْهَرِيُّ.
-p: وَعَنْ أَبِي يُوسُفَ وَمُحَمَّدٍ الْكَهْلُ مِنْ أَرْبَعِينَ إِلَى خَمْسِينَ إِلَّا إِذَا غَلَبَ الشَّيْبُ فَهُوَ شَيْخٌ، وَعَنْ أَبِي يُوسُفَ إِذَا بَلَغَ ثَلَاثِينَ وَخَالَطَهُ شَيْبُ فَهُوَ كَهْلٌ، وَإِنْ لَمْ يُخَالِطْهُ فَهُوَ شَابُّ، وَالْعِبْرَةُ لِلشَّيْبِ وَالشَّمَطِ فَإِنَّ النَّاسَ تَعَارَفُوا ذَلِكَ وَأَطْلَقُوا الِاسْمَ عِنْدَ وُجُودِ الْعَلَامَةِ. وَالْكُهُولَةُ مِنَ الِاكْتِهَالِ وَهُوَ الِاكْتِمَالُ، وَمِنْهُ اكْتَهَلَ الزَّرْعُ إِذَا أَدْرَكَ وَابْيَضَّ. وَالشَّيْخُ: مِنْ خَمْسِينَ إِلَى آخِرِ الْعُمْرِ.
-p: قَالَ أَبُو يُوسُفَ: إِنْ كَانُوا لَا يُحْصَوْنَ إِلَّا بِكِتَابٍ وَحِسَابٍ فَهُمْ لَا يُحْصَوْنَ. وَقَالَ مُحَمَّدٌ: إِنْ كَانُوا أَكْثَرَ مِنْ مِائَةٍ لَا يُحْصَوْنَ، وَالْمُخْتَارُ أَنْ يُفَوَّضَ الْأَمْرُ إِلَى الْقَاضِي وَهُوَ الْأَحْوَطُ. قَالَ: (أَوْصَى لِوَرَثَةِ فُلَانٍ فَلِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ) اعْتِبَارًا بِالْمِيرَاثِ؛ لِأَنَّ اسْمَ الْوَرَثَةِ دَلَّ عَلَيْهِ.
-t: Genç ve delikanlı, on beş yaşından orta yaşlı oluncaya kadardır; büyümek ve artmak anlamındadır, orta yaşa kadar büyümektedir. Oğlan, bâliğ olmayandır; sarhoşluk ve gaflet anlamındadır, bâliğ olmadıkça oyununda ve çocukluğunda sarhoş gibidir. Orta yaşlı otuz yaşındandır; saçına ak düşünce yaşlıdır. Bunu el-Cevherî söylemiştir.
-t: ¶Ebû Yûsuf ve Muhammed’den: Orta yaşlı kırktan elliye kadardır, ak üstün gelmişse yaşlıdır. Ebû Yûsuf’tan: Otuza varıp saçına ak karışmışsa orta yaşlı, karışmamışsa gençtir. Aka ve kır saça bakılır; insanlar bunu örf edinmiş, alamet bulununca adı vermiştir. Orta yaş kemale ermek anlamındadır; ekin yetişip ağarınca da bu söz kullanılır. Yaşlı elliden ömrün sonuna kadardır.
-t: ¶Ebû Yûsuf der ki: Yazıya ve hesaba başvurmadan sayılamıyorlarsa sayılamaz kabul edilirler. Muhammed der ki: Yüzden çoksalar sayılamazlar. Seçilen, işin kadıya bırakılmasıdır, en ihtiyatlısı budur. Müellif dedi ki: {Falanın mirasçılarına vasiyet ederse erkeğe iki kadın payı kadardır}; mirasa göre sayılır, “mirasçılar” adı bunu gösterir.
-k: “Falanın mirasçılarına” vasiyetin geçmesi için falanın **vasiyet edenden önce** ölmesi gerekir; mirasçılık ancak ölümle doğar.[^1]
-k: Fetva metni Ebû Yûsuf’un ölçüsünü alır: **Yazısız ve hesapsız** sayılabilen topluluk sayılıdır.[^2]
-tb: Topluluğa vasiyet
-| Söz | Sayılabilir | Sayılamaz |
-| Falan kabilenin fakirleri | Fakirlerinin | Ulaşılan fakirlerin |
-| Falan kabile | Hepsinin | Bâtıl |
-| Yetimleri, körleri | Zengin fakir hepsinin | Fakirlerinin |
-ky: رد 6/687 | mirasçılar
-ky: رد 6/688 | sayılma
-oz: Sayılabilen topluluğa vasiyet eşit bölünür.
-oz: Sayılamayan toplulukta söz ihtiyacı bildirmelidir.
-oz: “Oğullar” Ebû Hanîfe’ye göre yalnız erkeklerdir.
-oz: “Mirasçılar” sözünde pay mirastaki gibidir.
-al: Köyün yetimlerine vasiyet etti, beş kişiler. | Zengini de alır.
-al: Büyük bir şehrin halkına vasiyet etti. | Bâtıldır.
-al: Şehrin körlerine vasiyet etti, sayılamıyorlar. | Fakirlerine verilir.
-al: “Zeyd’in oğullarına” dedi, iki oğlu bir kızı var. | Ebû Hanîfe’ye göre iki oğlanındır.
-s: Fakirlere vasiyet niçin sayılamasa da geçer? | Allah içindir, onlar harcama yeridir | Azdırlar | Yakındırlar | Kadı seçer || Hak sahibi tek sayılır.
-s: Yetim sözü niçin fakire yorulur? | Çoğunlukla ihtiyaç sahibi kastedilir | Küçüktürler | Malları vardır | Âdettir || Beşte bir âyetinde de böyledir.
-s: “Mirasçılar” niçin eşit almaz? | Söz mirası gösterir | Azdırlar | Kadı böler | Erkek öndedir || Bölüşme mirasa göre olur.
-s: Sayılamamayı kim belirler? | Seçilen görüşe göre kadı | Mirasçı | Vasi | Alacaklı || En ihtiyatlı yol budur.
+# 5-066
+## الْجَدَّةُ وَالْأَخَوَاتُ وَالزَّوْجَانِ | Büyükanne, kız kardeşler, koca ve eş
+g: Hangi büyükanne mirasçıdır? Öz, baba bir ve anne bir kız kardeşlerin payı nasıl ayrılır?
+bs: Büyükanne
+p: وَالرَّابِعَةُ الْجَدَّةُ الصَّحِيحَةُ كَأُمِّ الْأُمِّ وَإِنْ عَلَتْ، وَأُمِّ الْأَبِ وَإِنْ عَلَا وَكُلُّ مَنْ يَدْخُلُ فِي نِسْبَتِهَا أَبٌ بَيْنَ أُمَّيْنِ فَهِيَ فَاسِدَةٌ، وَلِلْوَاحِدَةِ الصَّحِيحَةِ السُّدُسُ لِمَا «رُوِيَ: أَنَّ جَدَّةً أُمَّ أُمٍّ جَاءَتْ إِلَى أَبِي بَكْرٍ رَضِيَ اللَّهُ عَنْهُ وَطَلَبَتْ مِيرَاثَهَا فَقَالَ:
+p: لَا أَجِدُ لَكَ فِي كِتَابِ اللَّهِ شَيْئًا وَلَمْ أَسْمَعْ فِيكِ مِنْ رَسُولِ اللَّهِ ﷺ شَيْئًا فَارْجِعِي حَتَّى أَسْأَلَ لَكِ أَصْحَابِي أَوْ أَرَى فِيكِ رَأْيِي، فَصَلَّى الظُّهْرَ ثُمَّ خَطَبَ فَقَالَ: هَلْ سَمِعَ أَحَدٌ مِنْكُمْ شَيْئًا فِي الْجَدَّةِ مِنْ رَسُولِ اللَّهِ ﷺ؟
+p: فَقَامَ الْمُغِيرَةُ بْنُ شُعْبَةَ رَضِيَ اللَّهُ عَنْهُ فَقَالَ: أَشْهَدُ أَنِّي أَشْهَدُ عَلَى رَسُولِ اللَّهِ ﷺ أَنَّهُ قَضَى لِلْجَدَّةِ السُّدُسَ. وَفِي رِوَايَةٍ: أَطْعَمَ الْجَدَّةَ السُّدُسَ، فَقَالَ: هَلْ مَعَكَ شَاهِدٌ آخَرُ؟ فَقَالَ مُحَمَّدُ بْنُ مَسْلَمَةَ: أَنَا أَشْهَدُ عَلَى رَسُولِ اللَّهِ ﷺ بِمِثْلِ مَا شَهِدَ بِهِ الْمُغِيرَةُ، فَقَضَى لَهَا بِالسُّدُسِ».
+p: وَجَاءَتْ أُمُّ أَبٍ فِي زَمَنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُ فَقَضَى لَهَا بِالسُّدُسِ، وَلَوِ اجْتَمَعْنَ وَتَحَاذَيْنَ فَلَهُنَّ السُّدُسُ أَيْضًا، لِمَا رُوِيَ: «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَطْعَمَ ثَلَاثَ جَدَّاتٍ السُّدُسَ» رَوَاهُ الطَّحَاوِيُّ، وَتَمَامُهُ يُذْكَرُ فِي فَصْلِ الْجَدَّاتِ إِنْ شَاءَ اللَّهُ تَعَالَى.
+t: Dördüncüsü sahih büyükannedir; annenin annesi, ne kadar yukarı çıksa da, ve babanın annesi, baba ne kadar yukarı çıksa da. Ölene bağlanmasında iki anne arasına bir baba girenlerin hepsi fâsittir. Tek sahih büyükanneye altıda bir vardır. Rivayet edilir ki annenin annesi olan bir büyükanne Ebû Bekir’e gelip mirasını istedi. Ebû Bekir dedi ki:
+t: ¶“Allah’ın kitabında sana bir şey bulmuyorum; Allah’ın Resûlü’nden de senin hakkında bir şey işitmedim. Dön, arkadaşlarıma senin için sorayım veya senin hakkında görüşümü söyleyeyim.” Öğleyi kıldırdı, sonra hutbe okuyup, “Sizden biri Allah’ın Resûlü’nden büyükanne hakkında bir şey işitti mi?” dedi.
+t: ¶el-Mugīre b. Şu‘be kalkıp, “Allah’ın Resûlü’nün büyükanneye altıda birle hükmettiğine şahitlik ederim” dedi. Bir rivayette, “büyükanneye altıda biri yedirdi” denilir. “Yanında başka şahit var mı?” dedi. Muhammed b. Mesleme, “Allah’ın Resûlü’nden, el-Mugīre’nin şahitlik ettiğinin dengine ben şahitlik ederim” dedi. Ona altıda birle hükmetti.
+t: ¶Ömer zamanında babanın annesi geldi, ona da altıda birle hükmetti. Bir araya gelip aynı hizada olurlarsa yine altıda bir onlarındır. Rivayet edilmiştir: “Hz. Peygamber üç büyükanneye altıda bir yedirdi.” Bunu et-Tahâvî rivayet etmiştir. Tamamı Allah dilerse büyükanneler faslında anılır.
+k: Büyükannelerin **derecesi eşit** olmalıdır; yakın olan uzağı engeller.[^1]
+dk: et-Ta'rîf üç büyükanne hadisini **et-Tahâvî’nin kitaplarında bulamamış**, başka yerlerde mürsel olarak bulmuştur.[^2]
+hd: abudawud | أَعْطَاهَا السُّدُسَ | el-Mugīre’nin büyükanne hakkındaki şahitliğidir.
+hd: saidmansur | أَطْعَمَ ثَلَاثَ جَدَّاتٍ السُّدُسَ | Birden çok büyükannenin altıda biri bölüştüğünü bildirir; İbrâhim en-Nehaî’nin mürselidir.
+ky: رد 6/772 | eşit derece
+ky: عر 4/177 | Tahâvî
+bs: Öz ve baba bir kız kardeşler
+p: الْخَامِسَةُ الْأَخَوَاتُ لِأَبٍ وَأُمٍّ، لِلْوَاحِدَةِ النِّصْفُ، وَلِلثِّنْتَيْنِ فَصَاعِدًا الثُّلُثَانِ، لِقَوْلِهِ تَعَالَى: ﴿إِنِ امْرُؤٌ هَلَكَ لَيْسَ لَهُ وَلَدٌ وَلَهُ أُخْتٌ فَلَهَا نِصْفُ مَا تَرَكَ﴾، ثُمَّ قَالَ ﴿فَإِنْ كَانَتَا اثْنَتَيْنِ فَلَهُمَا الثُّلُثَانِ مِمَّا تَرَكَ﴾. السَّادِسَةُ: الْأَخَوَاتُ لِأَبٍ، وَهُنَّ كَالْأَخَوَاتِ لِأَبَوَيْنِ عِنْدَ عَدَمِهِنَّ؛ لِأَنَّ اسْمَ الْأُخْتِ فِي الْآيَةِ يَتَنَاوَلُ الْكُلَّ، إِلَّا أَنَّ الْإِخْوَةَ وَالْأَخَوَاتِ لِأَبَوَيْنِ يُقَدَّمُونَ لِقُوَّةِ الْقَرَابَةِ لِأَنَّهُمْ يُدْلُونَ بِجِهَتَيْنِ،
+p: وَعِنْدَ عَدَمِهِمْ جَرَيْنَا عَلَى قَضِيَّةِ النَّصِّ وَلِلْوَاحِدَةِ فَصَاعِدًا مِنَ الْأَخَوَاتِ لِأَبٍ السُّدُسُ مَعَ الْأُخْتِ لِأَبَوَيْنِ تَكْمِلَةَ الثُّلُثَيْنِ، وَهُنَّ مَعَ الْأَخَوَاتِ لِأَبَوَيْنِ كَبَنَاتِ الِابْنِ مَعَ الصُّلْبِيَّاتِ فَيُحْجَبُونَ بِالْأَخِ مِنَ الْأَبَوَيْنِ وَبِالْأَخِ وَالْأُخْتِ، وَلَا يُحْجَبُونَ بِالْأُخْتِ الْوَاحِدَةِ كَمَا تَقَدَّمَ، وَإِذَا اسْتَكْمَلَ الْأَخَوَاتُ مِنَ الْأَبَوَيْنِ الثُّلُثَيْنِ سَقَطَ الْأَخَوَاتُ مِنَ الْأَبِ، إِلَّا أَنْ يَكُونَ مَعَهُنَّ أَخٌ فَيَعْصِبَهُنَّ، وَالْوَجْهُ فِيهِ مَا مَرَّ فِي بَنَاتِ الِابْنِ.
+t: Beşincisi öz kız kardeşlerdir. Birine yarı, iki ve fazlasına üçte iki vardır. Allah Teâlâ, “Çocuğu olmayan bir kimse ölür ve kız kardeşi bulunursa bıraktığının yarısı onundur” buyurur, sonra, “İki iseler bıraktığının üçte ikisi onlarındır” buyurur. Altıncısı baba bir kız kardeşlerdir. Öz kız kardeşler yokken onlar gibidirler; âyetteki kız kardeş adı hepsini içine alır. Ancak öz erkek ve kız kardeşler, yakınlıkları güçlü olduğu için öne geçer, iki yönden bağlanırlar;
+t: ¶onlar yokken nassın gereğiyle yürüdük. Baba bir kız kardeşlerden bir ve fazlasına öz kız kardeşle birlikte üçte ikiyi tamamlayan altıda bir vardır. Öz kız kardeşlerle, öz kızlarla birlikte oğlun kızları gibidirler; öz erkek kardeşle ve erkek ve kız kardeşle engellenirler, geçtiği gibi tek kız kardeşle engellenmezler. Öz kız kardeşler üçte ikiyi tamamlayınca baba bir kız kardeşler düşer; ancak yanlarında bir erkek kardeş varsa onları asabe yapar. Gerekçesi oğlun kızlarında geçendir.
+k: Kardeşin **oğlu** kendi kız kardeşini asabe yapmaz; bu yalnız oğlun oğluna aittir.[^1]
+or: 4:176 | وله اخت فلها نصف ما ترك | Öz veya baba bir tek kız kardeşin payıdır.
+or: 4:176 | فلهما الثلثان مما ترك | İki kız kardeşin payıdır.
+ky: رد 6/783 | kardeşin oğlu
+bs: Anne bir kız kardeş, koca ve eş
+p: السَّابِعَةُ: الْأَخَوَاتُ لِأُمٍّ، فَلِلْوَاحِدَةِ السُّدُسُ، وَلِلثِّنْتَيْنِ فَصَاعِدًا الثُّلُثُ، وَتَمَامُهُ مَرَّ فِي الْأَخِ لِأُمٍّ. وَأَمَّا الِاثْنَانِ مِنَ السَّبَبِ فَالزَّوْجُ وَالزَّوْجَةُ، فَلِلزَّوْجِ النِّصْفُ عِنْدَ عَدَمِ الْوَلَدِ وَوَلَدِ الِابْنِ، وَالرُّبُعُ مَعَ الْوَلَدِ أَوْ وَلَدِ الِابْنِ، وَلِلزَّوْجَةِ الرُّبُعُ عِنْدَ عَدَمِهِمَا، وَالثُّمُنُ مَعَ أَحَدِهِمَا بِذَلِكَ نَطَقَ صَرِيحُ الْكِتَابِ، وَالزَّوْجَاتُ وَالْوَاحِدَةُ يَشْتَرِكْنَ فِي الرُّبُعِ وَالثُّمُنِ لِقَوْلِهِ تَعَالَى: ﴿فَلَهُنَّ﴾ وَهُوَ اسْمُ جَمْعٍ وَعَلَيْهِ الْإِجْمَاعُ.
+t: Yedincisi anne bir kız kardeşlerdir. Birine altıda bir, iki ve fazlasına üçte bir vardır; tamamı anne bir erkek kardeşte geçti. Sebepten olan iki kişi koca ve karıdır. Çocuk ve oğlun çocuğu yokken kocaya yarı, çocukla veya oğlun çocuğuyla dörtte bir vardır. Karıya bunlar yokken dörtte bir, biriyle sekizde bir vardır; kitabın açık sözü bunu söyler. Karılar ve tek karı dörtte birde ve sekizde birde ortaktır; Allah Teâlâ, “onlara” buyurmuştur, çoğul adıdır, icmâ da bununladır.
+k: Payı düşüren çocuk oğlun soyundandır; **kızın çocuğu** eşin payını indirmez.[^1]
+or: 4:12 | ولكم نصف ما ترك ازواجكم | Kocanın payını bildirir.
+or: 4:12 | ولهن الربع مما تركتم | Eşlerin payını bildirir.
+tb: Kız kardeşin payı
+| Türü | Tek | İki ve fazla | Düşüren |
+| Öz | Yarı | Üçte iki | Oğul, baba |
+| Baba bir | Yarı | Üçte iki | Bunlar ve öz erkek |
+| Baba bir, tek öz kızla | Altıda bir | Altıda bir | – |
+| Anne bir | Altıda bir | Üçte bir | Çocuk, baba, dede |
+ky: رد 6/770 | kızın çocuğu
+oz: Büyükannelere, tek veya çok, altıda bir verilir.
+oz: Öz kız kardeş kız gibi, baba bir olan oğlun kızı gibidir.
+oz: Çocuk varken koca dörtte bir, eş sekizde bir alır.
+oz: Birden çok eş bir payı bölüşür.
+al: Annenin annesi ve babanın annesi kaldı. | Altıda biri yarı yarıya alırlar.
+al: Annenin babasının annesi kaldı. | Mirasçı sayılan büyükanne değildir.
+al: Öz kız kardeş ve baba bir kız kardeş kaldı. | Yarı ve altıda bir.
+al: Üç eş ve bir oğul kaldı. | Üçü sekizde biri bölüşür.
+s: Ebû Bekir niçin şahit istedi? | Rivayeti sağlamlaştırmak için | Borç için | Süre için | Vasiyet için || Kitapta büyükannenin payını bulmamıştı.
+s: Öz kardeş niçin öndedir? | İki yönden bağlıdır | Büyüktür | Erkektir | Yakında oturur || Yakınlığı daha güçlüdür.
+s: Eşlerin tek payı bölüştüğü nereden bilinir? | Âyetteki çoğul sözden ve icmâdan | Kıyastan | Örften | Vasiyetten || Pay sayıları artsa da artmaz.
+s: Fâsit büyükanne kimdir? | Arada annenin babası olan | Yaşlı olan | Boşanmış olan | Yabancı olan || İki anne arasına baba girer.
 
-# 5-058
-## الْوَصِيَّةُ لِلْوَلَدِ وَالْمَوَالِي | Çocuğa ve âzatlılara vasiyet
-g: “Falanın çocuğuna” sözü torunları, kızın çocuklarını kapsar mı? “Mevâlîme” sözü kimi anlatır?
-bs: Çocuk sözü
-p: (وَإِنْ قَالَ لِوَلَدِ فُلَانٍ الذَّكَرُ وَالْأُنْثَى فِيهِ سَوَاءٌ)؛ لِأَنَّهُ لَا دَلَالَةَ عَلَى التَّفْضِيلِ وَاللَّفْظُ يَتَنَاوَلُ الْكُلَّ لِأَنَّ الْوَلَدَ اسْمٌ لِجِنْسِ الْمَوْلُودِ ذَكَرًا كَانَ أَوْ أُنْثَى وَاحِدًا أَوْ أَكَثَرَ، وَيَدْخُلُ فِيهِ الْحَمْلُ لِأَنَّهُ وُلِدَ حَتَّى وَرِثَ. (وَلَا يَدْخُلُ أَوْلَادُ الِابْنِ مَعَ أَوْلَادِ الصُّلْبِ) لِأَنَّ الْوَلَدَ حَقِيقَةً يَتَنَاوَلُ وَلَدَ الصُّلْبِ، وَلَوْ كَانَ لَهُ بَنَاتٌ لِصُلْبِهِ وَبَنُو ابْنٍ فَالْوَصِيَّةُ لِلْبَنَاتِ عَمَلًا بِالْحَقِيقَةِ.
-p: (وَيَدْخُلُ أَوْلَادُ الِابْنِ فِي الْوَصِيَّةِ عِنْدَ عَدَمِ وَلَدِ الصُّلْبِ)؛ لِأَنَّ اسْمَ الْوَلَدِ يَنْتَظِمُ وَلَدُ الصُّلْبِ حَقِيقَةً وَوَلَدُ الْوَلَدِ مَجَازًا، فَإِذَا تَعَذَّرَتِ الْحَقِيقَةُ صُرِفَ إِلَى الْمَجَازِ تَحَرُّزًا عَنِ التَّعْطِيلِ. (وَلَا يَدْخُلُ أَوْلَادُ الْبَنَاتِ) وَرَوَى الْخِصَافُ عَنْ مُحَمَّدٍ أَنَّهُمْ يَدْخُلُونَ، وَذَكَرَ فِي السِّيَرِ الْكَبِيرِ: إِذَا أَخَذَ أَمَانًا لِنَفْسِهِ وَلِوَلَدِهِ لَمْ يُدْخُلْ فِيهِ وَلَدُ الْبَنَاتِ،
-p: وَجْهُ رِوَايَةِ الْخَصَّافِ أَنَّ الْوَلَدَ يُنْسَبُ إِلَى أَبَوَيْهِ حَقِيقَةً وَيُنْسَبُ إِلَى جَدِّهِ مَجَازًا، فَإِذَا نُسِبَ إِلَى جَدِّهِ أَبِ أَبِيهِ بِأَنَّهُ ابْنُهُ مَجَازًا، فَكَذَلِكَ يُنْسَبُ إِلَى أَبِ أُمِّهِ، وَلِأَنَّ عِيسَى عَلَيْهِ السَّلَامُ يُقَالُ لَهُ ابْنُ آدَمَ وَلَا يُنْسَبُ إِلَيْهِ إِلَّا مِنْ أُمِّهِ. وَجْهُ الظَّاهِرِ أَنَّ أَوْلَادَ الْبَنَاتِ يُنْسَبُونَ إِلَى أَبِيهِمْ.
-p: قَالَ: بَنُونَا بَنُو أَبْنَائِنَا وَبَنَاتُنَا... بَنُوهُنَّ أَبْنَاءُ الرِّجَالِ الْأَبَاعِدِ وَإِذَا نُسِبُوا إِلَى آبَائِهِمْ لَمْ يُنْسَبُوا إِلَى أَبِ الْأُمِّ فَلَا يَدْخُلُونَ فِي الْوَصِيَّةِ لَهُ، وَمِمَّا يَدُلُّ عَلَيْهِ قَوْلُهُ - تَعَالَى -: ﴿مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِنْ رِجَالِكُمْ﴾، وَلَوْ كَانَ وَلَدُ الْبِنْتِ يُنْسَبُ إِلَيْهِ لَكَانَ أَبًا لِلْحَسَنِ وَالْحُسَيْنِ رَضِيَ اللَّهُ عَنْهُمَا.
-t: {“Falanın çocuğuna” derse erkek ve kadın onda eşittir}; üstün tutmayı gösteren bir şey yoktur. Söz hepsini içine alır; “çocuk”, erkek olsun kadın olsun, bir olsun çok olsun, doğan cinsin adıdır. Karındaki de girer; o da çocuktur, mirasçı bile olur. {Oğlun çocukları öz çocuklarla birlikte girmez}; çocuk gerçekte öz çocuğu anlatır. Kendi kızları ve oğlunun oğulları varsa, gerçekle amel edilerek vasiyet kızlarındır.
-t: ¶{Öz çocuk yokken oğlun çocukları vasiyete girer}; çocuk adı öz çocuğu gerçekten, torunu mecazen kapsar. Gerçek imkânsız olunca, boşa çıkarmaktan kaçınmak için mecaza çevrilir. {Kızların çocukları girmez.} el-Hassâf, Muhammed’den onların girdiğini rivayet eder. es-Siyerü’l-kebîr’de söylemiştir: Kendisi ve çocuğu için eman alsa buna kızların çocukları girmez.
-t: ¶el-Hassâf rivayetinin gerekçesi şudur: Çocuk ana babasına gerçekten, dedesine mecazen bağlanır. Babasının babası olan dedesine onun oğlu diye mecazen bağlanınca anasının babasına da öyle bağlanır. Îsâ aleyhisselâma da Âdem oğlu denir, ona ancak anasından bağlanır. Zâhir rivayetin gerekçesi, kızların çocuklarının babalarına bağlanmasıdır.
-t: ¶Şair der ki: “Oğullarımız, oğullarımızın oğullarıdır; kızlarımızın oğulları ise uzak adamların oğullarıdır.” Babalarına bağlanınca ananın babasına bağlanmazlar, ona yapılan vasiyete girmezler. Allah Teâlâ’nın, “Muhammed, erkeklerinizden hiçbirinin babası değildir” sözü de bunu gösterir; kızın çocuğu ona bağlansaydı Hasan ve Hüseyin’in babası olurdu.
-k: Fetva metni de kızın çocuklarını **girmez** sayar; Muhammed’den gelen öteki rivayeti ayrıca anar.[^1]
-or: 33:40 | ما كان محمد ابا احد من رجالكم | Kızın çocuğunun anne tarafından dedeye bağlanmadığına delil getirilir.
-ky: رد 6/687 | kızın çocukları
-bs: Âzatlılar
-p: قَالَ: (أَوْصَى لِمَوَالِيهِ فَهِيَ لِمَنْ أَعْتَقَهُ فِي الصِّحَّةِ وَالْمَرَضِ وَلِأَوْلَادِهِمْ) مِنَ الرِّجَالِ وَالنِّسَاءِ، وَسَوَاءٌ أَعْتَقَهُ قَبْلَ الْوَصِيَّةِ أَوْ بَعْدَهَا؛ لِأَنَّ الْوَصِيَّةَ تَتَعَلَّقُ بِالْمَوْتِ، وَكُلُّ وَاحِدٍ مِنْ هَؤُلَاءِ ثَبَتَ لَهُ الْوَلَاءُ عِنْدَ الْمَوْتِ فَاسْتَحَقَّ الْوَصِيَّةَ لِوُجُودِ الصِّفَةِ فِيهِ، وَأَوْلَادُهُمْ أَيْضًا يُنْسَبُونَ إِلَيْهِ بِالْوَلَاءِ الْمُعَلَّقِ بِالْعِتْقِ فَيَدْخُلُونَ مَعَهُمْ، وَالْمُدَبَّرُونَ وَأُمَّهَاتُ الْأَوْلَادِ لَا يَدْخُلُونَ.
-p: وَعَنْ أَبِي يُوسُفَ أَنَّهُمْ يَدْخُلُونَ لِأَنَّهُمُ اسْتَحَقُّوا الْحُرِّيَّةَ بِسَبَبٍ لَا يَلْحَقُهُ الْفَسْخُ فَنُسِبُوا إِلَى الْوَلَاءِ كَالْمُعْتَقِ. وَجْهُ الظَّاهِرِ أَنَّ الْوَصِيَّةَ تُسْتَحَقُّ بِالْمَوْتِ وَهَؤُلَاءِ يُعْتَقُونَ عَقِيبَ الْمَوْتِ، وَيَثْبُتُ لَهُمُ الْوَلَاءُ بَعْدَهُ، فَحَالَ نُفُوذِ الْوَصِيَّةِ لَمْ يَكُونُوا مَوَالِيَ فَلَا يَدْخُلُونَ فِيهَا.
-p: وَلَوْ قَالَ لِعَبْدِهِ: إِنْ لَمْ أَضْرِبْكَ فَأَنْتَ حُرٌّ فَمَاتَ قَبْلَ ضَرْبِهِ دَخَلَ فِي الْوَصِيَّةِ لِأَنَّهُ يُعْتَقُ عِنْدَ عَجْزِهِ عَنِ الضَّرْبِ، وَذَلِكَ فِي آخِرِ جُزْءٍ مِنْ أَجْزَاءِ حَيَاتِهِ فَيَسْتَحِقُّ اسْمَ الْوَلَاءِ عَقِيبَ الْمَوْتِ فَيَدْخُلُ فِي الْوَصِيَّةِ. وَأَمَّا مَوَالِي الْمُوَالَاةِ قَالَ أَبُو يُوسُفَ: إِذَا كَانَ الْمُوصِي مِنَ الْعَرَبِ وَلَهُ مَوَالِي عَتَاقَةٍ وَمَوَالِي مُوَالَاةٍ، فَهُمْ شُرَكَاءُ فِي الْوَصِيَّةِ؛ لِأَنَّ الِاسْمَ يَشْمَلُ الْكُلَّ.
-p: وَقَالَ مُحَمَّدٌ فِي الْجَامِعِ الْكَبِيرِ: الْوَصِيَّةُ لِوَلَاءِ الْعَتَاقَةِ وَأَوْلَادِهِمْ دُونَ مَوَالِي الْمُوَالَاةِ؛ لِأَنَّ وَلَاءَ الْعَتَاقَةِ بِالْعِتْقِ، وَوَلَاءَ الْمُوَالَاةِ بِالْعَقْدِ فَهُمَا مَعْنَيَانِ مُتَغَايِرَانِ فَلَا يَنْتَظِمُهُمَا لَفْظٌ وَاحِدٌ، وَمَوْلَى الْعَتَاقَةِ أَلْزَمُ فَيُحْمَلُ عَلَيْهِ، بِخِلَافِ الْأَوْلَادِ؛ لِأَنَّهُمْ يُنْسَبُونَ هُمْ وَالْآبَاءُ إِلَيْهِ بِوَلَاءٍ وَاحِدٍ.
-t: Müellif dedi ki: {Mevâlîsine vasiyet ederse sağlıkta ve hastalıkta âzat ettiği kimselerin ve onların çocuklarınındır}; erkek olsun kadın olsun, vasiyetten önce veya sonra âzat etmiş olsun birdir. Vasiyet ölüme bağlıdır, bunlardan her birinin velâsı ölümde sabittir; onda bu nitelik bulunduğu için vasiyeti hak eder. Çocukları da âzada bağlı velâ ile ona bağlanır, onlarla girer. Müdebberler ve ümmüveledler girmez.
-t: ¶Ebû Yûsuf’tan onların girdiği rivayet edilir; bozulamayan bir sebeple hürriyeti hak etmişlerdir, âzatlı gibi velâya bağlanırlar. Zâhir rivayetin gerekçesi şudur: Vasiyet ölümle hak edilir, bunlar ölümün ardından âzat olur ve velâ onlara sonra sabit olur. Vasiyetin yürüdüğü anda mevâlî değillerdir, girmezler.
-t: ¶Kölesine, “Seni dövmezsem hürsün” dese ve onu dövmeden ölse köle vasiyete girer; dövmekten âciz kaldığında âzat olur, bu da hayatının son parçasındadır. Ölümün ardından velâ adını hak eder, vasiyete girer. Muvâlât mevlâlarında Ebû Yûsuf der ki: Vasiyet eden Araplardan olup âzat ettikleri ve muvâlât mevlâları varsa vasiyette ortaktırlar; ad hepsini kapsar.
-t: ¶Muhammed, el-Câmiu’l-kebîr’de der ki: Vasiyet âzat velâsı olanların ve çocuklarınındır, muvâlât mevlâlarının değildir. Âzat velâsı âzatla, muvâlât velâsı sözleşmeyledir; ikisi farklı anlamlardır, tek söz ikisini kapsamaz. Âzat mevlâsı daha bağlayıcıdır, ona yorulur. Çocuklar böyle değildir; onlar ve babaları ona tek velâ ile bağlanır.
-k: Fetva metni müdebberi ve ümmüveledi vasiyete **katmaz**.[^1]
-ky: رد 6/690 | müdebber
-bs: Âzatlının âzatlısı
-p: قَالَ: (وَلَا يَدْخُلُ مَوَالِي الْمَوَالِي إِلَّا عِنْدَ عَدَمِهِمْ)؛ لِأَنَّهُمْ مَوَالِي غَيْرِهِ حَقِيقَةً، وَهُمْ بِمَنْزِلَةِ وَلَدِ الْوَلَدِ مَعَ وَلَدِ الصُّلْبِ، فَإِنَّ الْمَوَالِيَ حَقِيقَةً الَّذِينَ أُوقِعَ عَلَيْهِمُ الْعِتْقُ، وَمَوَالِي الْمَوَالِي يُنْسَبُونَ إِلَيْهِ مَجَازًا، فَلَا يَتَنَاوَلُهُمُ الِاسْمُ إِلَّا عِنْدَ عَدَمِ الْمَوَالِي حَقِيقَةً لِمَا مَرَّ، فَإِنْ كَانَ لَهُ مَوْلَيَانِ فَالثُّلُثُ لَهُمَا؛ لِأَنَّ اسْمَ الْجَمْعِ فِي الْوَصَايَا يُحْمَلُ عَلَى الِاثْنَيْنِ فَصَاعِدًا لِمَا مَرَّ.
-p: قَالَ: (فَإِنْ كَانَ لَهُ مَوْلًى وَاحِدٌ وَمَوْلَى مُوَالَاةٍ فَالنِّصْفُ لِمَوْلَاهُ وَالْبَاقِي لِوَرَثَتِهِ) لِمَا بَيَّنَّا أَنَّ اسْمَ الْجَمْعِ يَتَنَاوَلُ الِاثْنَيْنِ فَصَاعِدًا، فَيَسْتَحِقُّ الْوَاحِدُ النِّصْفَ وَيَسْقُطُ مَوْلَى الْمُوَالَاةِ لِتَعَذُّرِ الْعَمَلِ بِالْحَقِيقَةِ وَالْمَجَازِ فَيُصْرَفُ إِلَى الْوَرَثَةِ، وَنَظِيرُهُ الْوَصِيَّةُ لِلْوَلَدِ وَلَهُ وَلَدٌ وَاحِدٌ وَوَلَدُ وَلَدٍ، فَلِلصُّلْبيِّ نِصْفُ الثُّلُثِ وَالْبَاقِي لِلْوَرَثَةِ، وَلَا شَيْءَ لِوَلَدِ الْوَلَدِ وَالْعِلَّةُ مَا بَيَّنَّا.
-t: Müellif dedi ki: {Mevâlînin mevâlîsi ancak onlar yokken girer}; gerçekte başkasının mevâlîsidir. Onlar, öz çocukla birlikte torun yerindedir. Mevâlî gerçekte üzerlerinde âzadı gerçekleştirdikleridir; onların mevâlîsi ona mecazen bağlanır. Geçen sebeple ad onları ancak gerçek mevâlî yokken içine alır. İki mevlâsı varsa üçte bir ikisinindir; geçtiği gibi vasiyetlerde çoğul adı iki ve fazlasına yorulur.
-t: ¶Müellif dedi ki: {Bir mevlâsı ve muvâlât mevlâsı varsa yarısı mevlâsının, kalanı mirasçılarınındır}; çoğul adının iki ve fazlasını içine aldığını açıkladık. Biri yarıyı hak eder; gerçekle ve mecazla birlikte amel imkânsız olduğundan muvâlât mevlâsı düşer, mirasçılara çevrilir. Benzeri çocuğa vasiyettir: Bir çocuğu ve torunları varsa üçte birin yarısı öz çocuğun, kalanı mirasçılarındır; toruna bir şey yoktur, sebep açıkladığımızdır.
-k: Aynı söz **hem gerçek hem mecaz** anlamında birlikte kullanılamadığından, kalan yarı âzatlının âzatlısına da verilmez.[^1]
-ky: هن 4/532 | kalan yarı
-bs: Âzat eden ve âzat edilen birlikteyse
-p: قَالَ: (وَإِنْ كَانَ لَهُ مَوَالٍ أَعْتَقُوهُ وَمَوَالٍ أَعْتَقَهُمْ فَهِيَ بَاطِلَةٌ) لِأَنَّ اسْمَ الْمَوَالِي يَتَنَاوَلُهُمَا وَمَعْنَاهُمَا مُخْتَلِفٌ؛ لِأَنَّ أَحَدَهُمَا أَنْعَمَ وَالْآخَرَ أُنْعِمَ عَلَيْهِ وَلَيْسَ أَحَدُهُمَا أَوْلَى مِنَ الْآخَرِ فَتَعَذَّرَ الْعَمَلُ بِعُمُومِ اللَّفْظِ؛ لِأَنَّ الِاسْمَ الْمُشْتَرِطَ لَا يَنْتَظِمُ الْمَعْنَيَيْنِ الْمُخْتَلِفِينَ فِي حَالَةٍ وَاحِدَةٍ فَبَقِيَ الْمُوصَى لَهُ مَجْهُولًا.
-p: وَعَنْ أَبِي حَنِيفَةَ وَأَبِي يُوسُفَ أَنَّهَا جَائِزَةٌ وَتَكُونُ لِلْفَرِيقَيْنِ لِأَنَّ الِاسْمَ يَنْتَظِمُهُمَا وَلَا يَدْخُلُ مَوَالِي أَبِيهِ. وَقَالَ أَبُو يُوسُفَ: يَدْخُلُونَ لِأَنَّهُمْ مَوَالِيهِ حُكْمًا حَتَّى يَرِثَهُمْ بِالْوَلَاءِ فَدَخَلُوا تَحْتَ الِاسْمِ، وَجْهُ الظَّاهِرِ أَنَّهُ لَمْ يُعْتِقْهُمْ فَلَا يَكُونُونَ مَوَالِيَهُ حَقِيقَةً وَلَمْ يُنْسَبُوا إِلَيْهِ بِالْوَلَاءِ،
-t: Müellif dedi ki: {Kendisini âzat eden mevâlîsi ve kendisinin âzat ettiği mevâlîsi varsa bâtıldır}; mevâlî adı ikisini de içine alır, anlamları ise ayrıdır. Biri nimet vermiş, ötekine nimet verilmiştir, biri ötekinden öncelikli değildir. Sözün geneliyle amel etmek imkânsızdır; ortak ad, bir hâlde iki ayrı anlamı kapsamaz. Kendisine vasiyet edilen bilinmez kalır.
-t: ¶Ebû Hanîfe ve Ebû Yûsuf’tan bunun câiz olduğu ve iki tarafın olacağı rivayet edilir; ad ikisini kapsar. Babasının mevâlîsi girmez. Ebû Yûsuf der ki: Girerler; hükmen onun mevâlîsidir, velâ ile onlara mirasçı bile olur, adın altına girerler. Zâhir rivayetin gerekçesi şudur: Onları kendisi âzat etmemiştir, gerçekte mevâlîsi olmazlar, velâ ile ona bağlanmazlar.
-k: Ölmeden hangi tarafı istediğini **açıklarsa** vasiyet sahih olur.[^1]
-kd: Şâfiî’nin bir sözüne göre vasiyet **iki tarafındır**, başka bir sözüne göre anlaşıncaya kadar bekletilir.[^2]
-tb: Kim girer?
-| Söz | Girer | Girmez |
-| Falanın çocuğu | Oğlu, kızı, karındaki | Kızının çocuğu |
-| Çocuğu yoksa | Oğlunun çocukları | Kızının çocuğu |
-| Mevâlîm | Âzatlıları, çocukları | Müdebber, ümmüveled |
-ky: رد 6/689 | açıklama
-ky: هن 4/532 | Şâfiî
-oz: “Çocuk” sözünde erkek ve kadın eşit alır.
-oz: Torun ancak öz çocuk yokken girer.
-oz: Âzatlılara vasiyette ölüm anındaki velâ aranır.
-oz: Söz iki ayrı anlama eşit çekiliyorsa vasiyet bâtıl olur.
-al: “Zeyd’in çocuğuna” dedi, bir kızı ve oğlunun oğlu var. | Kızınındır; tek çocuk üçte birin yarısını alır.
-al: Zeyd’in çocuğu yok, oğlunun üç çocuğu var. | Onlarındır.
-al: Vasiyetten sonra bir köle daha âzat etti. | O da mevâlîye girer.
-al: Hem âzat edeni hem âzat ettikleri var, “mevâlîme” dedi. | Bâtıldır.
-s: Karındaki çocuk niçin girer? | O da çocuktur, mirasçı olur | Küçüktür | Fakirdir | Yetimdir || Miras hükmü bunu gösterir.
-s: Müdebber niçin girmez? | Ölüm anında henüz âzatlı değildir | Yaşlıdır | Malı vardır | Uzaktır || Velâ ölümden sonra doğar.
-s: “Dövmezsem hürsün” denilen niçin girer? | Hayatın son anında âzat olur | Dövülmemiştir | Hizmet etmiştir | Yemindir || Ölümde velâsı sabittir.
-s: “Mevâlî” niçin bâtıl olabilir? | İki zıt tarafın ortak adıdır | Eskidir | Çoktur | Yabancıdır || Hangisi istendiği bilinmez.
+# 5-067
+## اجْتِمَاعُ الْقَرَابَتَيْنِ وَالسِّهَامُ الْمَفْرُوضَةُ | İki akrabalığın birleşmesi ve belirli sehimler
+g: Bir kişi iki yönden mirasçı olabilir mi? Kur’an’daki altı pay kimlerindir?
+bs: İki yönden mirasçı
+p: فَصْلٌ وَمَنِ اجْتَمَعَ فِيهِ قَرَابَتَانِ: لَوْ تَفَرَّقَتَا فِي شَخْصَيْنِ وَرِثَا وَرِثَ بِهِمَا وَيُجْعَلُ كَشَخْصَيْنِ إِذْ كُلُّ وَاحِدَةٍ مُسْتَقِلَّةٌ فِي سَبَبِ الِاسْتِحْقَاقِ. مِثَالُهُ: مَاتَتْ عَنْ زَوْجٍ وَهُوَ ابْنُ عَمِّهَا النِّصْفُ لَهُ بِالزَّوْجِيَّةِ وَالْبَاقِي بِالْعُمُومَةِ. مَاتَتْ عَنِ ابْنَيْ عَمٍّ أَحَدُهُمَا أَخٌ لِأُمٍّ فَلِلْأَخِ السُّدُسُ بِالْأُخُوَّةِ وَالْبَاقِي بَيْنَهُمَا بِالْعُمُومَةِ، وَلَوْ مَاتَتْ عَنِ ابْنَيْ عَمٍّ أَحَدُهُمَا زَوْجٌ فَلِلزَّوْجِ النِّصْفُ وَالْبَاقِي بَيْنَهُمَا بِالْعُمُومَةِ.
+p: مَاتَ عَنْ أُخْتَيْنِ إِحْدَاهُمَا مُعْتَقَةٌ، فَالثُّلُثَانِ بَيْنَهُمَا بِالْأُخُوَّةِ وَالْبَاقِي لِلْمُعْتَقَةِ وَهَذَا بِالْإِجْمَاعِ. أَمَّا الْجَدَّاتُ، قَالَ أَبُو يُوسُفَ: يُقْسَمُ بَيْنَهُمَا بِاعْتِبَارِ الْأَبْدَانِ، وَعِنْدَ مُحَمَّدٍ بِاعْتِبَارِ الْجِهَاتِ. مِثَالُهُ: جَدَّتَانِ إِحْدَاهُمَا لَهَا قَرَابَتَانِ كَأُمِّ أُمِّ الْأُمِّ وَهِيَ أُمُّ أَبِ أَبٍ، وَالْأُخْرَى لَهَا قَرَابَةٌ وَاحِدَةٌ كَأُمِّ أُمِّ الْأَبِ فَالسُّدُسُ بَيْنَهُمَا نِصْفَانِ عِنْدَ أَبِي يُوسُفَ وَعِنْدَ مُحَمَّدٍ أَثْلَاثًا.
+t: Fasıl. İki kişide ayrı bulunsa mirasçı olacakları iki akrabalık kendisinde birleşen kimse ikisiyle de mirasçı olur, iki kişi gibi sayılır; her biri hak ediş sebebi olmakta bağımsızdır. Örneği: Kadın, amcasının oğlu olan kocasını bıraksa karı kocalıkla yarı, amcalıkla kalan onundur. İki amca oğlu bıraksa ve biri anne bir kardeşi olsa kardeşe kardeşlikle altıda bir vardır, kalan aralarında amcalıkladır. İki amca oğlu bıraksa ve biri kocası olsa kocaya yarı vardır, kalan aralarında amcalıkladır.
+t: ¶İki kız kardeş bıraksa ve biri onu âzat etmiş olsa üçte iki aralarında kardeşliklidir, kalan âzat edenindir; bu icmâ iledir. Büyükannelere gelince Ebû Yûsuf der ki: Aralarında kişilere göre bölünür. Muhammed’e göre yönlere göredir. Örneği: İki büyükanneden birinin iki akrabalığı vardır, annenin annesinin annesi olup babanın babasının annesi de olan gibi. Ötekinin bir akrabalığı vardır, babanın annesinin annesi gibi. Altıda bir Ebû Yûsuf’a göre aralarında yarı yarıyadır, Muhammed’e göre üçe bölünür.
+k: Fetva metni yarı yarıya bölmeyi **Ebû Hanîfe ile Ebû Yûsuf’un** görüşü olarak verir ve Kenz’in bunu esas aldığını bildirir.[^1]
+k: Ebû Yûsuf’a göre büyükannelik **tek bir sebeptir**; yönün çoğalması sebebi çoğaltmaz, öz kız kardeşin de iki yönden iki pay almaması gibi.[^2]
+ky: رد 6/783 | iki imam
+ky: تب 6/232 | tek sebep
+bs: İki, üç, dört yönlü büyükanne
+p: وَصُورَتُهُ: امْرَأَةٌ تَزَوَّجَ ابْنُ ابْنِهَا بِنْتَ بِنْتِهَا فَأَوْلَدَهَا ابْنًا فَهَذِهِ أُمُّ أُمِّ أُمِّ هَذَا الِابْنِ وَهِيَ أُمُّ أَبِ أَبِيهِ، وَكَذَا لَوْ تَزَوَّجَ ابْنُ بِنْتِهَا بِنْتَ بِنْتٍ لَهَا أُخْرَى فَأَوْلَدَهَا ابْنًا كَانَتْ أُمَّ أُمِّ أُمِّهِ وَأُمَّ أُمِّ أَبِيهِ،
+p: فَإِنْ تَزَوُّجَ هَذَا الِابْنُ بِنْتَ بِنْتِ بِنْتٍ لَهَا أُخْرَى فَأَوْلَدَهَا ابْنًا صَارَتْ أُمَّ أُمِّ أُمِّ أُمِّهِ وَأُمَّ أُمِّ أُمِّ أَبِيهِ، فَيَكُونُ لَهَا ثَلَاثُ جِهَاتٍ، وَلَوْ تَزَوَّجَ هَذَا الِابْنُ بِنْتَ بِنْتِ بِنْتِ بِنْتٍ لَهَا أُخْرَى فَأَوْلَدَهَا ابْنًا كَانَتْ جَدَّةً لَهُ مِنْ أَرْبَعِ جِهَاتٍ، وَعَلَى هَذَا يُمْكِنُ تَكْثِيرُ الْجِهَاتِ.
+t: Sureti şudur: Bir kadının oğlunun oğlu, onun kızının kızıyla evlenir ve ondan bir oğlu olur. Bu kadın bu oğlun annesinin annesinin annesidir, babasının babasının da annesidir. Kızının oğlu, başka bir kızının kızının kızıyla evlenip ondan bir oğlu olsa da böyledir; annesinin annesinin annesi ve babasının annesinin annesi olur.
+t: ¶Bu oğul, onun başka bir kızının kızının kızıyla evlenir ve ondan bir oğlu olursa annesinin annesinin annesinin annesi ve babasının annesinin annesinin annesi olur; üç yönü olur. Bu oğul, onun başka bir kızının kızının kızının kızıyla evlenir ve ondan bir oğlu olursa dört yönden büyükannesi olur. Buna göre yönleri çoğaltmak mümkündür.
+k: Bütün bu evlilikler aynı kadının **torunları arasında** olduğundan yönler çoğalır; büyükannenin kendisi bir kişidir, Ebû Yûsuf bunun için bir pay verir.[^1]
+ky: رد 6/783 | sureti
+bs: Altı pay
+p: فَصْلٌ (وَالسِّهَامُ الْمَفْرُوضَةُ فِي كِتَابِ اللَّهِ - تَعَالَى -: الثُّمُنُ وَالسُّدُسُ وَتَضْعِيفُهُمَا مَرَّتَيْنِ) فَتَصِيرُ سِتَّةً لِأَنَّ تَضْعِيفَ الثُّمُنِ الرُّبُعُ، وَتَضْعِيفُ الرُّبُعِ النِّصْفُ، وَتَضْعِيفُ السُّدُسِ الثُّلُثُ، وَتَضْعِيفُ الثُّلُثِ الثُّلُثَانِ.
+p: (فَالثُّمُنُ ذَكَرَهُ اللَّهُ - تَعَالَى - فِي فَرْضِ الزَّوْجَةِ، وَالرُّبُعُ فِي فَرْضِهَا وَفَرْضِ الزَّوْجِ، وَالنِّصْفُ فِي فَرْضِ الزَّوْجِ وَالْبِنْتِ وَالْأُخْتِ، وَالسُّدُسُ فِي فَرْضِ الْأُمِّ وَالْأَبِ وَالْوَاحِدِ مِنْ وَلَدِ الْأُمِّ، وَالثُّلُثُ فِي فَرْضِ الْأُمِّ وَالْإِخْوَةِ لِأُمٍّ، وَالثُّلُثَانِ لِلْبَنَاتِ وَالْأَخَوَاتِ) وَأَمَّا الْكُلُّ فَإِنَّهُ ذَكَرَهُ فِي مَوْضِعَيْنِ: أَحَدُهُمَا نَصًّا، وَهُوَ قَوْلُهُ - تَعَالَى -:
+p: ﴿وَلَهُ أُخْتٌ فَلَهَا نِصْفُ مَا تَرَكَ وَهُوَ يَرِثُهَا إِنْ لَمْ يَكُنْ لَهَا وَلَدٌ﴾ وَالثَّانِي ذَكَرَهُ اقْتِضَاءً وَهُوَ قَوْلُهُ - تَعَالَى -: ﴿وَإِنْ كَانَتْ وَاحِدَةً فَلَهَا النِّصْفُ﴾ فَيَكُونُ لِلِابْنِ الْكُلُّ ضَرُورَةً وَاقْتِضَاءً، وَالثَّابِتُ اقْتِضَاءً كَالنَّصِّ، فَهَذِهِ سِهَامُ الْفَرَائِضِ لَا تَخْرُجُ عَنْهَا فَرِيضَةٌ إِلَّا عِنْدَ الْعَوْلِ وَالرَّدِّ عَلَى مَا يَأْتِيكَ فِي مَوْضِعِهِ، وَقَدْ ذَكَرْنَا الْمُسْتَحِقِّينَ لِهَذِهِ السِّهَامِ وَحَالَاتِهِمْ.
+t: Fasıl. {Allah Teâlâ’nın kitabında farz kılınan sehimler sekizde bir, altıda bir ve ikisinin ikişer kez iki katıdır.} Altı olur; sekizde birin iki katı dörtte bir, dörtte birin iki katı yarı, altıda birin iki katı üçte bir, üçte birin iki katı üçte ikidir.
+t: ¶{Sekizde biri Allah Teâlâ karının farzında; dörtte biri onun ve kocanın farzında; yarıyı kocanın, kızın ve kız kardeşin farzında; altıda biri annenin, babanın ve anne çocuklarından tek olanın farzında; üçte biri annenin ve anne bir kardeşlerin farzında; üçte ikiyi kızlar ve kız kardeşler için anmıştır.} Hepsini ise iki yerde anmıştır; biri nasla, Allah Teâlâ’nın şu sözüdür:
+t: ¶“Kız kardeşi varsa bıraktığının yarısı onundur; onun çocuğu yoksa kardeşi ona mirasçı olur.” İkincisini gereği olarak anmıştır: “Bir ise yarısı onundur” sözüdür; oğlun hepsini alması zorunlu olarak ve sözün gereğiyle olur. Sözün gereğiyle sabit olan nasla sabit olan gibidir. Ferâizin sehimleri bunlardır, hiçbir farîza bunların dışına çıkmaz; ancak, yerinde geleceği gibi, avl ve red durumunda çıkar. Bu sehimlerin sahiplerini ve hâllerini andık.
+k: “Kalanın üçte biri” bu altı paydan ayrı değildir; anneye **altıda bir veya dörtte bir** olarak düşer.[^1]
+or: 4:176 | وهو يرثها ان لم يكن لها ولد | Erkek kardeşin mirasın hepsini aldığı yerdir.
+tb: Altı pay ve sahipleri
+| Pay | Kimin |
+| Yarı | Koca, kız, kız kardeş |
+| Dörtte bir | Koca, eş |
+| Sekizde bir | Eş |
+| Üçte iki | Kızlar, kız kardeşler |
+| Üçte bir | Anne, anne bir kardeşler |
+| Altıda bir | Anne, baba, anne bir tek kardeş |
+ky: رد 6/773 | kalanın üçte biri
+oz: Ayrı iki sebebi olan kişi ikisiyle de alır.
+oz: Büyükannelik tek sebep sayılırsa altıda bir kişilere bölünür.
+oz: Kur’an’da altı pay vardır, ikişer kat artar.
+oz: Hepsini almak oğlun ve erkek kardeşin hükmüdür.
+al: Koca aynı zamanda tek amca oğlu. | Yarıyı ve kalanı alır.
+al: İki amca oğlundan biri anne bir kardeş. | Altıda bir ona, kalan yarı yarıya.
+al: Kocası ve bir amca oğlu daha var, ikisi de amca oğlu. | Kocaya dörtte üç, ötekine dörtte bir.
+al: İki kız kardeşten biri onu âzat etmişti. | O, üçte bir ve kalan üçte biri alır.
+s: İki sebep niçin birleşir? | Her biri tek başına yeterlidir | Akraba azdır | Mal çoktur | Vasiyet vardır || İki kişide olsaydı ikisi de alırdı.
+s: Muhammed büyükannede neyi sayar? | Yönleri | Kişileri | Yaşı | Evi || İki yönü olan iki pay alır.
+s: Üçte birin iki katı kimlerindir? | Kızların ve kız kardeşlerin | Kocanın | Annenin | Dedenin || Üçte iki payıdır.
+s: Oğlun hepsini aldığı nasıl bilinir? | Tek kıza yarı verilmesinden | Açık sayıdan | Örften | Vasiyetten || Erkeğin payı kızın iki katıdır.
 
-# 5-059
-## مَسَائِلُ مَنْثُورَةٌ وَوَصَايَا الذِّمِّيِّ | Dağınık meseleler ve zimmînin vasiyeti
-g: “Malımın üçte birini dilediğin yere koy” diyenin vasisi onu kendine alabilir mi? Mezar, taziye yemeği ve kilise için vasiyet geçer mi?
-bs: Vasinin yetkisi
-p: بِخِلَافِ ابْنِ الْمَوْلَى فَإِنَّهُ يُنْسَبُ إِلَيْهِ بِالْوَلَاءِ بِوَاسِطَةِ أَبِيهِ وَإِنَّمَا يَرِثُهُمْ بِالْعُصُوبَةِ لَا بِالْوَلَاءِ، بِخِلَافِ مُعْتَقِ الْبَعْضِ لِأَنَّهُ يُنْسَبُ إِلَيْهِ بِالْوَلَاءِ. مَسَائِلُ مَنْثُورَةٌ وَصِيٌّ بَاعَ ضَيْعَةً لِلْيَتِيمِ مِنْ مُفْلِسٍ يُؤَجِّلُ الْقَاضِي الْمُشْتَرِي ثَلَاثَةَ أَيَّامٍ، فَإِنْ نَقَدَ الثَّمَنَ وَإِلَّا فَسَخَ الْبَيْعَ نَظَرًا لِلْيَتِيمِ.
-p: أَوْصَى إِلَى رَجُلٍ بِأَنْ يَضَعَ ثُلُثَ مَالِهِ حَيْثُ أَحَبَّ، فَلَهُ أَنْ يَجْعَلَهُ فِي نَفْسِهِ؛ لِأَنَّهُ امْتَثَلَ أَمْرَ الْمُوصِي فَيَجْرِي عَلَى إِطْلَاقِهِ، وَلَوْ قَالَ: أَعْطِهِ مَنْ شِئْتَ لَا يُعْطِي نَفْسَهُ؛ لِأَنَّ الْإِعْطَاءَ لَا يَتَحَقَّقُ إِلَّا بِأَخْذِ غَيْرِهِ، وَالدَّفْعُ وَالْأَخْذُ لَا يَتَحَقَّقُ مِنَ الْوَاحِدِ، بِخِلَافِ الْوَضْعِ فَإِنَّهُ يَتَحَقَّقُ عِنْدَ نَفْسِهِ.
-p: وَلَوْ قَالَ: تَصَدَّقْ عَنِّي بِهَذِهِ الْعَشَرَةِ عَلَى عَشَرَةِ مَسَاكِينَ فَتَصَدَّقَ عَلَى مِسْكِينٍ وَاحِدٍ، أَوْ قَالَ تَصَدَّقْ عَلَى مِسْكِينٍ وَاحِدٍ فَتَصَدَّقَ عَلَى عَشَرَةٍ جَازَ؛ لِأَنَّ الصَّدَقَةَ قُرْبَةٌ لِلَّهِ - تَعَالَى - وَالْمَسَاكِينُ مَصَارِفُ الزَّكَاةِ. وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ وَابْنِ سَمَاعَةَ عَنْ أَبِي يُوسُفَ أَنَّهُ لَا يَجُوزُ.
-p: وَعَنْ مُحَمَّدٍ لَوْ أَوْصَى أَنْ يُتَصَدَّقَ عَنْهُ بِهَذِهِ الْأَلْفِ أَوْ هَذَا الثَّوْبِ أَوْ بِهَذَا الْعَبْدِ أَوْ يَهْدِي عَنْهُ هَذِهِ الْبَدَنَةِ لَيْسَ لِلْوَصِيِّ أَنْ يَتَصَدَّقَ بِالْقِيمَةِ، وَالْمُخْتَارُ أَنَّهُ يَجُوزُ فِيهَا دَفْعُ الْقِيَمِ كَمَا فِي الزَّكَاةِ وَالصَّدَقَةِ وَلَوْ أَوْصَى بِأَنْ يَتَّخِذَ طَعَامًا لِلنَّاسِ بَعْدَ وَفَاتِهِ وَيُطْعِمَ الَّذِينَ يَحْضُرُونَ التَّعْزِيَةَ ثَلَاثَةَ أَيَّامٍ.
-t: Mevlânın oğlu böyle değildir; babası aracılığıyla ona velâ ile bağlanır. Babasının mevâlîsine ise velâ ile değil asabelikle mirasçı olur. Bir kısmı âzat edilen de böyle değildir; ona velâ ile bağlanır. Dağınık meseleler: Bir vasi yetimin çiftliğini iflas etmiş birine satsa, yetimi gözetmek için kadı müşteriye üç gün süre verir; bedeli öderse ne âlâ, ödemezse satışı bozar.
-t: ¶Bir adamı, malının üçte birini sevdiği yere koymak üzere vasi yapsa onu kendisine bırakabilir; vasiyet edenin emrine uymuştur, söz mutlak hâliyle yürür. “Dilediğine ver” dese kendine veremez; vermek ancak başkasının almasıyla olur, vermek ve almak bir kişiden gerçekleşmez. Koymak böyle değildir, kendi yanında da gerçekleşir.
-t: ¶“Benim için bu on dirhemi on yoksula sadaka ver” dese ve o bir yoksula sadaka verse, yahut “bir yoksula sadaka ver” dese ve o on yoksula verse câizdir; sadaka Allah Teâlâ için ibadettir, yoksullar harcama yerleridir. el-Hasen Ebû Hanîfe’den, İbn Semâa Ebû Yûsuf’tan câiz olmadığını rivayet eder.
-t: ¶Muhammed’den: Kendisi için bu bin dirhemin, bu elbisenin veya bu kölenin sadaka verilmesini yahut kendisi için bu devenin hedy olarak gönderilmesini vasiyet etse vasi değerini sadaka veremez. Seçilen, zekât ve sadakada olduğu gibi bunda değer vermenin câiz olmasıdır. Ölümünden sonra insanlara yemek yapılmasını ve taziyeye gelenlerin üç gün yedirilmesini vasiyet etse,
-k: Belli bir şehrin fakirlerine vasiyet edilip **başka fakirlere** verilmesi de câizdir; fetva Ebû Yûsuf’un bu görüşüyledir.[^1]
-ky: رد 6/675 | başka fakir
-bs: Taziye yemeği, mezar, okuma
-p: قَالَ الْفَقِيهُ أَبُو جَعْفَرٍ: يَجُوزُ مِنَ الثُّلُثِ لِلَّذِينَ يَحْضُرُونَ التَّعْزِيَةَ مِنْ مَكَانٍ بَعِيدٍ وَيَطُولُ مَقَامُهُمْ عِنْدَهُ، وَالْأَغْنِيَاءُ وَالْفُقَرَاءُ سَوَاءٌ، وَلَا يَجُوزُ لِمَنْ لَا يَطُولُ مَقَامُهُ، وَإِنْ فَعَلَ الْوَصِيُّ مِنَ الطَّعَامِ شَيْئًا كَثِيرًا يَضْمَنُ، وَإِنْ كَانَ قَلِيلًا لَا يَضْمَنُ، وَقِيلَ: الْوَصِيَّةُ بَاطِلَةٌ.
-p: وَالْوَصِيَّةُ بِالْكَفَنِ وَالدَّفْنِ وَبِالنَّقْلِ مِنْ مَوْضِعٍ إِلَى مَوْضِعٍ بَاطِلَةٌ؛ لِأَنَّ وِلَايَتَهُ فِي مَالِهِ قَدِ انْقَطَعَتْ بِالْمَوْتِ. وَلَوْ أَوْصَى بِأَنْ يُطَيَّنَ قَبْرُهُ أَوْ تُجْعَلَ عَلَيْهِ قُبَّةٌ أَوْ يَدْفَعَ شَيْئًا إِلَى مَنْ يَقْرَأُ عِنْدَ قَبْرِهِ الْقُرْآنَ فَالْوَصِيَّةُ بَاطِلَةٌ لِأَنَّ عِمَارَةَ الْقُبُورِ لِلْأَحْكَامِ مَكْرُوهٌ، وَأَخْذُ الشَّيْءِ لِلْقِرَاءَةِ لَا يَجُوزُ لِأَنَّهُ كَالْأُجْرَةِ، وَوَصِيَّةُ الذِّمِّيِّ لِلْبَيْعَةِ وَالْكَنِيسَةِ تَجُوزُ.
-t: fakih Ebû Ca‘fer der ki: Üçte birden, uzak yerden taziyeye gelen ve onun yanında uzun kalanlar için câizdir, zenginler ve fakirler birdir; uzun kalmayan için câiz değildir. Vasi çok yemek yaptırırsa öder, az yaptırırsa ödemez. “Vasiyet bâtıldır” da denildi.
-t: ¶Kefene, defne ve bir yerden başka yere taşınmaya ilişkin vasiyet bâtıldır; malındaki velâyeti ölümle kesilmiştir. Mezarının çamurla sıvanmasını, üzerine kubbe yapılmasını veya mezarının başında Kur’an okuyana bir şey verilmesini vasiyet etse vasiyet bâtıldır. Mezarları sağlamlaştırmak için yapı yapmak mekruhtur; okumak karşılığı bir şey almak câiz değildir, ücret gibidir. Zimmînin havraya ve kiliseye vasiyeti câizdir.
-k: Vasiyet edene **kubbe** yapılması ise bâtıl vasiyetlerden sayılmıştır.[^1]
-kd: Fetva metni bu iki vasiyetin bâtıl oluşunu, mezarı sıvamanın ve mezar başında okumanın **mekruh**, okumak için ücretin câiz olmadığı görüşüne bağlar; seçilen görüşte çamurla sıvamak mekruh değildir, okuma ücretini câiz sayanlara göre de vasiyetin geçmesi gerekir.[^1][^2]
-ky: رد 6/690 | sıvama, kubbe
-ky: رد 6/691 | okuma ücreti
-bs: Zimmînin vasiyeti: dört tür
-p: اعْلَمْ أَنَّ وَصِيَّةَ الذِّمِّيِّ إِمَّا إِنْ كَانَتْ بِقُرْبَةٍ عِنْدَنَا وَعِنْدَهُمْ أَوْ عِنْدَهُمْ أَوْ عِنْدَنَا، أَوْ لَا تَكُونُ قُرْبَةً أَصْلًا. فَالْأَوَّلُ مِثْلُ الْوَصِيَّةِ لِبَيْتِ الْمَقْدِسِ فِي عِمَارَتِهِ وَدَهْنِ مَصَابِيحِهِ، وَالْوَصِيَّةُ لِلْغُزَاةِ الَّذِينَ يُقَاتِلُونَ مَنْ خَالَفَهُمْ مِنْ أَهْلِ الْحَرْبِ، فَهَذِهِ صَحِيحَةٌ؛ لِأَنَّهَا قُرْبَةٌ فِي الْحَقِيقَةِ وَفِي مُعْتَقَدِهِمْ.
-p: وَمِثَالُ الثَّانِي أَنْ يُوصِيَ بِدَارِهِ لِبَيْعَةٍ أَوْ كَنِيسَةٍ، أَوْ لِبِنَاءِ بَيْعَةٍ أَوْ كَنِيسَةٍ، أَوْ أَوْصَى أَنْ تُذْبَحَ خَنَازِيرُهُ وَيُطْعَمَ الْمُشْرِكُونَ فَإِنَّهُ يَجُوزُ. وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: لَا يَجُوزُ لِأَنَّ ذَلِكَ مَعْصِيَةٌ، وَفِي الْجَوَازِ تَقْرِيرُهَا فَلَا تَجُوزُ.
-p: وَلِأَبِي حَنِيفَةَ أَنَّ ذَلِكَ قُرْبَةً فِي مُعْتَقَدِهِمْ وَقَدْ أُمِرْنَا أَنْ نَتْرُكَهُمْ وَمَا يَدِينُونَ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اتْرُكُوهُمْ وَمَا يَدِينُونَ» أَيْ يَعْتَقِدُونَ فَيَجُوزُ ذَلِكَ بِنَاءً عَلَى اعْتِقَادِهِمْ. وَأَمَّا قَوْلُهُ بِأَنَّهُ تَقْرِيرُ الْمَعْصِيَةِ فَلَيْسَ بِشَيْءٍ لِأَنَّ ذَلِكَ لَوْ مُنِعَ لَمَا جَازَ قَبُولُ الْجِزْيَةِ لِأَنَّهُ تَقْرِيرٌ لِكُفْرِهِمْ وَبَقَائِهِمْ عَلَيْهِ.
-p: وَمِثَالُ الثَّالِثَةِ الْوَصِيَّةُ لِمَسَاجِدِنَا بِالْعِمَارَةِ وَالْحَجِّ وَغَيْرِ ذَلِكَ فَهِيَ بَاطِلَةٌ نَظَرًا إِلَى اعْتِقَادِهِمْ. وَمِثَالُ الرَّابِعَةِ الْوَصِيَّةُ لِلنَّوَائِحِ وَالْمُغَنِّيَاتِ فَإِنَّهُ لَا يَجُوزُ؛ لِأَنَّهُ مَعْصِيَةٌ عِنْدِنَا وَعِنْدَهُمْ وَفِي جَمِيعِ الْأَدْيَانِ فَلَا وَجْهَ إِلَى الْجَوَازِ، وَلَوْ كَانَ لِقَوْمٍ مَعْلُومِينَ مُعَيَّنِينَ جَازَ بِطَرِيقِ التَّمْلِيكِ لَا بِطَرِيقِ الْوَصِيَّةِ وَالِاسْتِخْلَافِ، وَكَذَلِكَ الْفَصْلُ الثَّالِثُ.
-t: Bil ki zimmînin vasiyeti ya bize ve onlara göre ibadet, ya onlara göre veya bize göre ibadettir yahut hiç ibadet değildir. Birincisi, Beytülmakdis’in onarımı ve kandillerinin yağı için vasiyet, harbîlerden kendilerine karşı olanlarla savaşan gazilere vasiyet gibidir. Bunlar sahihtir; gerçekte ve onların inancında ibadettir.
-t: ¶İkincinin örneği, evini havraya veya kiliseye yahut havra veya kilise yapılmasına vasiyet etmesi yahut domuzlarının kesilip müşriklere yedirilmesini vasiyet etmesidir; câizdir. Ebû Yûsuf ve Muhammed der ki: Câiz değildir; bu günahtır, câiz saymakta onu yerleştirmek vardır, câiz olmaz.
-t: ¶Ebû Hanîfe’nin delili şudur: Bu onların inancında ibadettir, onları inançlarıyla baş başa bırakmakla emrolunduk. Hz. Peygamber, “Onları inandıklarıyla baş başa bırakın” buyurmuştur; bu, inançlarına dayanarak câiz olur. “Günahı yerleştirmektir” sözü ise bir şey değildir; bu engellenseydi cizyeyi kabul etmek câiz olmazdı, o da inkârlarını ve onda kalmalarını yerleştirmektir.
-t: ¶Üçüncünün örneği, mescidlerimizin onarımına, hacca ve başkasına vasiyettir; inançlarına bakılarak bâtıldır. Dördüncünün örneği, ağıtçı ve şarkıcı kadınlara vasiyettir; câiz değildir. Bize göre, onlara göre ve bütün dinlerde günahtır, câiz olmasına yol yoktur. Bilinen ve belirlenmiş kişilere olsaydı vasiyet ve yerine geçirme yoluyla değil, mülk etme yoluyla câiz olurdu; üçüncü tür de böyledir.
-k: Kilise vasiyetindeki ihtilâf **belli olmayan** bir topluluk için, köylerdedir. Kişiler belliyse üçüne göre câizdir; şehirde ise üçüne göre câiz değildir.[^1]
-ky: رد 6/697 | köy, şehir
-bs: Müste’menin vasiyeti
-p: حَرْبِيٌّ دَخَلَ دَارَنَا بِأَمَانٍ فَأَوْصَى بِجَمِيعِ مَالِهِ لِمُسْلِمٍ أَوْ ذِمِّيٍّ جَازَ؛ لِأَنَّ عَدَمَ الْجَوَازِ بِمَا زَادَ عَلَى الثُّلُثِ إِنَّمَا كَانَ لِحَقِّ الْوَرَثَةِ، أَلَا تَرَى أَنَّهُمْ لَوْ أَجَازُوا جَازَ، وَلَيْسَ لِلْوَرَثَةِ حَقٌّ مُحْتَرَمٌ لِكَوْنِهِمْ فِي دَارِ الْحَرْبِ إِذْ هُمْ كَالْأَمْوَاتِ فِي أَحْكَامِنَا فَصَارَ كَأَنْ لَا وَارِثَ لَهُ فَيَصِحُّ.
-t: Bir harbî ülkemize emanla girip malının hepsini bir Müslümana veya zimmîye vasiyet etse câizdir. Üçte birden fazlasının câiz olmaması mirasçıların hakkı içindir; görmez misin, onaylasalar câiz olur. Mirasçıların ise dârülharpte oldukları için korunan bir hakkı yoktur; hükümlerimizde ölü gibidirler. Mirasçısı yokmuş gibi olur, sahihtir.
-k: Malının **yarısını** vasiyet etse o yürür, kalanı mirasçılarına geri verilir.[^1]
-tb: Zimmînin vasiyeti
-| Kime göre ibadet? | Örnek | Hüküm |
-| Bize ve onlara | Beytülmakdis | Sahih |
-| Yalnız onlara | Kilise | Ebû Hanîfe: câiz; iki imam: değil |
-| Yalnız bize | Mescid, hac | Bâtıl; belli kişiyse câiz |
-| Kimseye | Ağıtçı | Bâtıl; belli kişiyse câiz |
-ky: رد 6/697 | yarısı
-oz: Vasinin yetkisi vasiyet edenin sözüyle çizilir.
-oz: “Koy” ile “ver” sözlerinin hükmü ayrıdır.
-oz: Mezar süsüne ve okuma ücretine vasiyet metinde bâtıldır.
-oz: Zimmînin vasiyetinde kendi inancına bakılır.
-al: Vasi, “dilediğine ver” sözüyle üçte biri kendine aldı. | Alamaz.
-al: On yoksula denilen parayı bir yoksula verdi. | Câizdir.
-al: Mezarına kubbe yapılmasını vasiyet etti. | Bâtıldır.
-al: Hristiyan zimmî mescid onarımına para bıraktı. | Bâtıldır.
-s: “Dilediğine ver” niçin vasiyi dışarıda bırakır? | Vermek başkasının almasını ister | Vasi zengindir | Söz kısadır | Tanık yoktur || Bir kişi hem veren hem alan olamaz.
-s: Mescide vasiyet zimmîden niçin geçmez? | İnancında ibadet değildir | Mescid zengindir | Para azdır | Yazılı değildir || Vasiyetinde kendi inancı esas alınır.
-s: Ebû Hanîfe cizyeyi niçin örnek verir? | O da inançlarında bırakmaktır | Vergidir | Azdır | Geliri vardır || Günahı yerleştirmek itirazını karşılar.
-s: Harbînin hepsini vasiyeti niçin geçer? | Mirasçılarının korunan hakkı yoktur | Malı azdır | Yolcudur | Tanıkları vardır || Üçte bir sınırı mirasçı içindir.
+# 5-068
+## الْعَصَبَاتُ | Asabeler ve sıraları
+g: Asabe kimdir? Oğul, baba, kardeş ve amca arasında kim öndedir, eşit derecede öz olan niçin öne geçer?
+bs: Kendisiyle asabe
+p: (فَصْلٌ فِي الْعَصَبَاتِ) وَهُمْ كُلُّ مَنْ لَيْسَ لَهُ سَهْمٌ مُقَدَّرٌ وَيَأْخُذُ مَا بَقِيَ مِنْ سَهْمِ ذَوِي الْفُرُوضِ، وَإِذَا انْفَرَدَ أَخَذَ جَمِيعَ الْمَالِ. (وَهُمْ نَوْعَانِ: عَصَبَةٌ بِالنَّسَبِ وَعَصَبَةٌ بِالسَّبَبِ. أَمَّا النَّسَبِيَّةُ فَثَلَاثَةُ أَنْوَاعٍ: عَصَبَةٌ بِنَفْسِهِ، وَهُوَ كُلُّ ذَكَرٍ لَا يَدْخُلُ فِي نِسْبَتِهِ إِلَى الْمَيِّتِ أُنْثَى وَأَقْرَبُهُمْ جُزْءُ الْمَيِّتِ وَهُمْ بَنُوهُ)
+p: قَالَ - تَعَالَى -: ﴿وَلأَبَوَيْهِ لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ مِمَّا تَرَكَ إِنْ كَانَ لَهُ وَلَدٌ﴾ قَدَّمَ الِابْنَ فِي التَّعْصِيبِ عَلَى الْأَبِ فَيَكُونُ مُقَدَّمًا عَلَى مَنْ بَعْدَهُ بِطَرِيقِ الْأَوْلَى. (ثُمَّ بَنُوهُمْ وَإِنْ سَفَلُوا) لِدُخُولِهِمْ فِي اسْمِ الْوَلَدِ.
+p: رُوِيَ عَنْ أَبِي بَكْرٍ وَعَلِيٍّ وَابْنِ مَسْعُودٍ وَابْنِ عَبَّاسٍ وَزَيْدِ بْنِ ثَابِتٍ رَضِيَ اللَّهُ عَنْهُمْ أَنَّهُمْ قَالُوا: أَقْرَبُ الْعَصَبَاتِ الِابْنُ ثُمَّ ابْنُ الِابْنِ، وَالْأَبُ وَإِنْ كَانَ أَقْرَبَ مِنِ ابْنِ الِابْنِ فَهُوَ صَاحِبُ فَرْضٍ مَعَ الِابْنِ وَبَنِيهِ، وَالْمُعْتَبَرُ فِي التَّرْجِيحِ الِاسْتِحْقَاقُ بِجِهَةِ التَّعْصِيبِ لَا بِالْفَرْضِ كَابْنِ الْأَخِ لِأَبٍ يَرِثُ مَعَ الْأُخْتِ لِأَبَوَيْنِ وَإِنْ كَانَتْ أَقْرَبَ وَأَقْوَى جِهَةً.
+t: {Asabeler faslı.} Ölçülü sehmi olmayıp farz sahiplerinin sehminden kalanı alan, tek başına kalınca malın hepsini alan herkestir. {İki türdür: Nesep asabesi ve sebep asabesi. Nesep asabesi üç türdür. Kendisiyle asabe; ölene bağlanmasında araya kadın girmeyen her erkektir. Onların en yakını ölenin parçasıdır, bunlar oğullarıdır.}
+t: ¶Allah Teâlâ, “Çocuğu varsa ana babasından her birine bıraktığının altıda biri vardır” buyurur. Asabelikte oğlu babadan öne almıştır, ondan sonrakilerden öncelikle öndedir. {Sonra, ne kadar aşağı inseler de, onların oğullarıdır}; çocuk adına girerler.
+t: ¶Ebû Bekir, Ali, İbn Mesud, İbn Abbas ve Zeyd b. Sâbit’ten rivayet edilir: “Asabelerin en yakını oğul, sonra oğlun oğludur.” Baba oğlun oğlundan yakın olsa da oğul ve oğullarıyla birlikte farz pay sahibidir. Üstün tutmada sayılan farz payla değil asabelik yönünden hak ediştir; baba bir kardeşin oğlu, daha yakın ve yönü daha güçlü olduğu hâlde öz kız kardeşle birlikte mirasçı olur.
+k: Hüküm dört basamaktır: **oğulluk, babalık, kardeşlik, amcalık**; önce yön, sonra derece, sonra yakınlığın gücü sayılır.[^1]
+ky: رد 6/775 | dört basamak
+bs: Baba, dede, kardeş, amca
+p: (ثُمَّ أَصْلُهُ وَهُوَ الْأَبُ) لِقَوْلِهِ - تَعَالَى -: ﴿وَوَرِثَهُ أَبَوَاهُ فَلأُمِّهِ الثُّلُثُ﴾ يَعْنِي الْبَاقِي لِلْأَبِ فَثَبَتَ أَنَّهُ أَحَقُّ بِالتَّعْصِيبِ مِنَ الْجَدِّ وَالْإِخْوَةِ؛ وَلِأَنَّ مَنْ بَعْدَهُ يُدْلِي بِهِ. (ثُمَّ الْجَدُّ) وَفِيهِ خِلَافٌ يَأْتِي فِي بَابِهِ إِنْ شَاءَ اللَّهُ تَعَالَى.
+p: (ثُمَّ جُزْءُ أَبِيهِ) وَهُمُ الْإِخْوَةُ لِقَوْلِهِ - تَعَالَى -: ﴿وَهُوَ يَرِثُهَا إِنْ لَمْ يَكُنْ لَهَا وَلَدٌ﴾ جَعَلَهُ أَوْلَى بِجَمِيعِ الْمَالِ فِي الْكَلَالَةِ وَهُوَ الَّذِي لَا وَلَدَ لَهُ وَلَا وَالِدَ. (ثُمَّ بَنُوهُمْ ثُمَّ جُزْءُ جَدِّهِ) وَهُمُ الْأَعْمَامُ.
+p: (ثُمَّ بَنُوهُمْ ثُمَّ أَعْمَامُ الْأَبِ ثُمَّ بَنُوهُمْ ثُمَّ أَعْمَامُ الْجَدِّ ثُمَّ بَنُوهُمْ وَهَكَذَا) لِأَنَّهُمْ فِي الْقُرْبِ وَالدَّرَجَةِ عَلَى هَذَا التَّرْتِيبِ، فَيَكُونُونَ فِي الْمِيرَاثِ كَذَلِكَ كَمَا فِي وِلَايَةِ الْإِنْكَاحِ، وَإِذَا اجْتَمَعَتِ الْعَصَبَاتُ فَإِنَّهُ يُوَرَّثُ الْأَقْرَبُ فَالْأَقْرَبُ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «فَلِأَوْلَى عَصَبَةٍ ذَكَرٍ»، وَلِأَنَّ عِلَّةَ الِاسْتِحْقَاقِ الْقُرْبُ وَالْعِلِّيَّةُ فِي الْأَقْرَبِ أَكْثَرُ فَتَقَدَّمَ كَمَا فِي النِّكَاحِ.
+t: {Sonra aslıdır, o babadır.} Allah Teâlâ, “Ana babası mirasçı olmuşsa anasına üçte bir vardır” buyurur, yani kalan babanındır. Asabelikte dededen ve kardeşlerden daha hak sahibi olduğu sabit oldu; ondan sonrakiler onunla bağlanır. {Sonra dededir.} Bunda ihtilâf vardır, Allah dilerse bâbında gelecektir.
+t: ¶{Sonra babasının parçasıdır}, bunlar kardeşlerdir. Allah Teâlâ, “Çocuğu yoksa o, ona mirasçı olur” buyurur; kelâlede malın hepsinde onu öncelikli kılmıştır. Kelâle, çocuğu ve babası olmayandır. {Sonra onların oğulları, sonra dedesinin parçasıdır}, bunlar amcalardır.
+t: ¶{Sonra onların oğulları, sonra babanın amcaları, sonra onların oğulları, sonra dedenin amcaları, sonra onların oğulları; hep böyle.} Yakınlıkta ve derecede bu sıradadırlar, mirasta da nikâh velâyetinde olduğu gibi böyle olurlar. Asabeler bir araya gelince en yakın, sonra en yakın mirasçı kılınır; Hz. Peygamber, “en yakın erkek asabenindir” buyurmuştur. Hak edişin sebebi yakınlıktır, en yakında daha çoktur, nikâhta olduğu gibi öne geçer.
+k: Yakınlığı aşağıda olan yüzünden yukarıdaki beklemez: Kardeşin oğlu, ne kadar uzak olsa da **amcadan** önce gelir.[^1]
+kd: Dededen sonra kardeşlerin düşmesi **Ebû Hanîfe’ye** göredir; fetva için seçilen de budur.[^2] İhtilâf öbek 705’ten başlayan fasıldadır.
+ky: تب 6/238 | amcalar
+ky: رد 6/774 | dede
+bs: Özün önceliği, kişilere göre bölme
+p: وَقَدْ رَوَى عَمْرُو بْنُ شُعَيْبٍ عَنْ أَبِيهِ عَنْ جَدِّهِ عَنِ النَّبِيِّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَنَّهُ جَعَلَ الْمَالَ لِلْأَخِ لِأَبٍ وَأُمٍّ، ثُمَّ لِلْأَخِ لِأَبٍ، ثُمَّ لِابْنِ الْأَخِ لِأَبٍ وَأُمٍّ، ثُمَّ لِابْنِ الْأَخِ لِأَبٍ وَسَاقَ ذَلِكَ فِي الْعُمُومَةِ»، وَمَنْ كَانَ مِنْهُمْ لِأَبَوَيْنِ أَوْلَى مِمَّنْ كَانَ لِأَبٍ؛
+p: لِأَنَّهُ أَقْوَى قَرَابَةً حَيْثُ يُدْلِي بِجِهَتَيْنِ: الْأَبُ وَالْأُمُّ، وَلِمَا تَقَدَّمَ مِنَ الْحَدِيثِ وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِنَّ أَعْيَانَ بَنِي الْأَبِ وَالْأُمِّ يَتَوَارَثُونَ دُونَ بَنِي الْعَلَّاتِ»، وَإِذَا اجْتَمَعَ جَمَاعَةٌ مِنَ الْعَصَبَةِ فِي دَرَجَةٍ وَاحِدَةٍ يُقْسَمُ الْمَالُ عَلَيْهِمْ بِاعْتِبَارِ أَبْدَانِهِمْ لَا بِاعْتِبَارِ أُصُولِهِمْ.
+p: مِثَالُهُ: ابْنُ أَخٍ وَعَشَرَةُ بَنِي أَخٍ آخَرَ، أَوِ ابْنُ عَمٍّ وَعَشَرَةُ بَنِي عَمٍّ آخَرَ، الْمَالُ بَيْنَهُمْ عَلَى أَحَدَ عَشَرَ سَهْمًا لِكُلِّ وَاحِدٍ سَهْمٌ. (وَعَصَبَةٌ بِغَيْرِهِ وَهُمْ أَرْبَعٌ مِنَ النِّسَاءِ يَصِرْنَ عَصَبَةً بِإِخْوَتِهِنَّ، فَالْبَنَاتُ بِالِابْنِ وَبَنَاتُ الِابْنِ بِابْنِ الِابْنِ) لِقَوْلِهِ - تَعَالَى -: ﴿يُوصِيكُمُ اللَّهُ فِي أَوْلادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ﴾.
+t: Amr b. Şuayb babasından, o dedesinden, o Hz. Peygamber’den rivayet etmiştir: “Malı öz kardeşe, sonra baba bir kardeşe, sonra öz kardeşin oğluna, sonra baba bir kardeşin oğluna verdi” ve amcalıkta da böyle saydı. Onlardan öz olan baba bir olandan önde gelir;
+t: ¶iki yönden, baba ve anneden bağlandığı için yakınlığı daha güçlüdür. Geçen hadis ve Hz. Peygamber’in, “Aynı ana babadan olan kardeşler, baba bir kardeşleri bırakarak birbirine mirasçı olur” sözü de bunu gösterir. Bir derecede birden çok asabe bir araya gelince mal onlara asıllarına göre değil kişilere göre bölünür.
+t: ¶Örneği: Bir kardeşin oğlu ve başka bir kardeşin on oğlu yahut bir amcanın oğlu ve başka bir amcanın on oğlu; mal aralarında on bir sehimdir, her birine bir sehim. {Başkasıyla asabe; erkek kardeşleriyle asabe olan dört kadındır: Kızlar oğulla, oğlun kızları oğlun oğluyla.} Allah Teâlâ, “Allah size çocuklarınız hakkında, erkeğe iki kadın payı kadar emreder” buyurur.
+k: Kadın mirasçıların başkasıyla asabe olanı yalnız **bu dörttür**: Kız, oğlun kızı, öz ve baba bir kız kardeş; amcanın kızı bunlara girmez.[^1]
+dk: “Malı öz kardeşe verdi” hadisini Abdürrezzâk, Amr b. Şuayb’dan **doğrudan** Hz. Peygamber’in hükmü diye nakleder.[^2]
+hd: ibnmajah | وَأَنَّ أَعْيَانَ بَنِي الأُمِّ لَيَتَوَارَثُونَ دُونَ بَنِي الْعَلاَّتِ | Öz kardeşlerin baba bir kardeşlerden önce geldiğini bildirir.
+or: 4:11 | للذكر مثل حظ الانثيين | Kızların oğulla birlikte belirli pay değil, onun yarısını aldığını bildirir.
+tb: Asabelikte öncelik
+| Sıra | Yakın |
+| 1 | Oğul, onun oğlu |
+| 2 | Baba, sonra dede |
+| 3 | Öz, sonra baba bir kardeş |
+| 4 | Onların oğulları, aynı sırayla |
+| 5 | Amca, onun oğlu |
+| 6 | Babanın amcası, onun oğlu |
+ky: تب 6/238 | dört kadın
+ky: عر 4/178 | nakil
+oz: Asabe payı belirli olmayıp kalanı alan erkek yakındır.
+oz: Önce yön, sonra derece, sonra özlük aranır.
+oz: Öz kardeş baba bir kardeşi düşürür.
+oz: Eşit asabeler kişi başına bölüşür.
+al: Baba bir kardeş ve öz kardeşin oğlu kaldı. | Baba bir kardeşindir, derecesi yakındır.
+al: Kardeşin oğlunun oğlu ve amca kaldı. | Kardeşin soyundan olanındır.
+al: Bir amcanın bir, ötekinin dört oğlu var. | Mal beşe bölünür.
+al: Annenin babası ve amca kaldı. | Amcanındır.
+s: Oğul varken baba niçin asabe değildir? | Payı altıda birle sınırlanmıştır | Yaşlıdır | Uzaktır | Vasidir || Âyet asabelikte oğlu öne almıştır.
+s: Özlük ne zaman sayılır? | Derece eşitse | Her zaman | Hiç | Kadınlarda || Önce derece yakınlığına bakılır.
+s: Kelâle nedir? | Çocuğu ve babası olmayan | Fakir olan | Evli olan | Borçlu olan || Kardeşler onda mirasçı olur.
+s: Kişilere göre bölmek neyi önler? | Babalarının payına göre ayrılmayı | Borcu | Vasiyeti | Avli || Her yeğen kendi adına mirasçıdır.
+
+# 5-069
+## الْعَصَبَةُ مَعَ غَيْرِهِ وَوَلَدُ الْمُلَاعَنَةِ | Kızla asabe olan kız kardeş, babası olmayan çocuk, âzat eden
+g: Kız kardeş kızla birlikte ne alır? Babasına bağlanmayan çocuğun mirasçıları kimlerdir?
+bs: Başkasıyla birlikte asabe
+p: (وَالْأَخَوَاتُ لِأَبٍ وَأُمٍّ بِأَخِيهِنَّ، وَالْأَخَوَاتُ لِأَبٍ بِأَخِيهِنَّ) لِقَوْلِهِ - تَعَالَى -: ﴿وَإِنْ كَانُوا إِخْوَةً رِجَالا وَنِسَاءً فَلِلذَّكَرِ مِثْلُ حَظِّ الأُنْثَيَيْنِ﴾. (وَعَصَبَةٌ مَعَ غَيْرِهِ وَهُمُ الْأَخَوَاتُ لِأَبَوَيْنِ أَوْ لِأَبٍ يَصِرْنَ عَصَبَةً مَعَ الْبَنَاتِ وَبَنَاتِ الِابْنِ) لِمَا تَقَدَّمَ مِنْ حَدِيثِ ابْنِ مَسْعُودٍ، وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اجْعَلُوا الْأَخَوَاتِ مَعَ الْبَنَاتِ عَصَبَةً».
+p: مِثَالُهُ: بِنْتٌ وَأُخْتٌ لِأَبَوَيْنِ وَأَخٌ أَوْ إِخْوَةٌ لِأَبٍ فَالنِّصْفُ لِلْبِنْتِ وَالنِّصْفُ لِلْأُخْتِ وَلَا شَيْءَ لِلْإِخْوَةِ؛ لِأَنَّهَا لَمَّا صَارَتْ عَصَبَةً صَارَتْ كَالْأَخِ مِنَ الْأَبَوَيْنِ. (وَعَصَبَةُ وَلَدِ الزِّنَا وَوَلَدِ الْمُلَاعَنَةِ مَوَالِي أُمِّهِمَا) لِأَنَّهُ لَا أَبَ لَهُ، وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَلْحَقَ وَلَدَ الْمُلَاعَنَةِ بِأُمِّهِ فَصَارَ كَشَخْصٍ لَا قَرَابَةَ لَهُ مِنْ جِهَةِ الْأَبِ فَيَرِثُهُ قَرَابَةُ أُمِّهِ وَيَرِثُهُمْ،
+t: {Öz kız kardeşler kardeşleriyle, baba bir kız kardeşler kardeşleriyle} asabedir; Allah Teâlâ, “Erkekli kadınlı kardeşler iseler erkeğe iki kadın payı kadardır” buyurur. {Başkasıyla birlikte asabe, kızlarla ve oğlun kızlarıyla birlikte asabe olan öz veya baba bir kız kardeşlerdir.} İbn Mesud’un geçen hadisi ve Hz. Peygamber’in, “Kız kardeşleri kızlarla birlikte asabe yapın” sözü sebebiyledir.
+t: ¶Örneği: Bir kız, bir öz kız kardeş ve baba bir erkek kardeş veya kardeşlerde yarı kızın, yarı kız kardeşindir, erkek kardeşlere bir şey yoktur; kız kardeş asabe olunca öz erkek kardeş gibi olmuştur. {Zinadan doğan çocuğun ve mülâane edilen kadının çocuğunun asabesi annelerinin mevlâlarıdır}; babası yoktur. Hz. Peygamber mülâane çocuğunu annesine bağlamıştır; baba tarafından akrabası olmayan bir kişi gibi olur. Annesinin akrabası ona, o da onlara mirasçı olur.
+k: Kız kendisi asabe olmaz; kız kardeş **onun yanında** asabe olur, onun sebebiyle payı belirli olmaktan çıkar.[^1]
+kd: “Kız kardeşleri kızlarla asabe yapın” sözünü fetva metni **ferâiz âlimlerinin** sözü sayar.[^2] Hükmün delili İbn Mesud hadisidir.[^3]
+or: 4:176 | وان كانوا اخوة رجالا ونساء | Kız kardeşin erkek kardeşle asabe olduğunu bildirir.
+ky: تب 6/236 | kız
+ky: رد 6/776 | söz
+ky: عر 4/179 | hadis
+bs: Mülâane çocuğu
+p: فَلَوْ تَرَكَ بِنْتًا وَأُمًّا وَالْمَلَاعِنَ، فَلِلْبِنْتِ النِّصْفُ وَلِلْأُمِّ السُّدُسُ وَالْبَاقِي يُرَدُّ عَلَيْهِمَا كَأَنْ لَمْ يَكُنْ لَهُ أَبٌ، وَكَذَلِكَ لَوْ كَانَ مَعَهُمَا زَوْجٌ أَوْ زَوْجَةٌ أَخَذَ فَرْضَهُ وَالْبَاقِي بَيْنَهُمَا فَرْضًا وَرَدًّا، وَلَوْ تَرَكَ أُمَّهُ وَأَخَاهُ لِأُمِّهِ وَابْنَ الْمُلَاعِنِ فَلِأُمِّهِ الثُّلُثُ وَلِأَخِيهِ لِأُمِّهِ السُّدُسُ وَالْبَاقِي يُرَدُّ عَلَيْهِمَا وَلَا شَيْءَ لِابْنِ الْمُلَاعِنِ؛
+p: لِأَنَّهُ لَا أَخَ لَهُ مِنْ جِهَةِ الْأَبِ، وَلَوْ مَاتَ وَلَدُ ابْنِ الْمُلَاعَنَةِ وَرِثَهُ قَوْمُ أَبِيهِ وَهُمُ الْإِخْوَةُ وَلَا يَرِثُونَهُ قَوْمُ جَدِّهِ وَهُمُ الْأَعْمَامُ وَأَوْلَادُهُمْ، وَبِهَذَا يُعْرَفُ بَقِيَّةُ مَسَائِلِهِ، وَهَكَذَا وَلَدُ الزِّنَا إِلَّا أَنَّهُمَا لَا يَفْتَرِقَانِ فِي مَسْأَلَةٍ وَاحِدَةٍ وَهُوَ أَنَّ وَلَدَ الزِّنَا يَرِثُ مِنْ تَوْأَمِهِ مِيرَاثَ أَخٍ لِأُمٍّ، وَوَلَدُ الْمُلَاعَنَةِ يَرِثُ التَّوْأَمَ مِيرَاثَ أَخٍ لِأَبٍ وَأُمٍّ.
+t: Bir kız, anne ve mülâane yapan babayı bıraksa kıza yarı, anneye altıda bir vardır, kalan, babası yokmuş gibi, ikisine döner. Onlarla koca veya karı olsa farzını alır, kalan aralarında farz pay ve redledir. Annesini, anne bir kardeşini ve mülâane yapanın oğlunu bıraksa annesine üçte bir, anne bir kardeşine altıda bir vardır, kalan onlara döner; mülâane yapanın oğluna bir şey yoktur;
+t: ¶onun baba tarafından kardeşi yoktur. Mülâane edilen kadının oğlunun çocuğu ölse babasının kavmi, yani kardeşler ona mirasçı olur, dedesinin kavmi, yani amcalar ve çocukları mirasçı olmaz. Kalan meseleler bununla bilinir. Zinadan doğan çocuk da böyledir; ancak ikisi bir meselede ayrılır: Zinadan doğan çocuk ikizine anne bir kardeş mirasıyla, mülâane çocuğu ikizine öz kardeş mirasıyla mirasçı olur.
+k: Asabesi olarak anılan “annelerinin mevlâları” sözü, annesini **âzat edeni ve annesinin asabesini** birlikte anlatır.[^1]
+hd: abudawud | مِيرَاثَ ابْنِ الْمُلاَعَنَةِ لأُمِّهِ | Mülâane çocuğunun mirasının annesine ait olduğunu bildirir.
+ky: رد 6/776 | anne tarafı
+bs: Âzat eden
+p: (وَ) أَمَّا الْعَصَبَةُ بِسَبَبٍ. (الْمُعْتِقُ) وَهُوَ (عَصَبَةٌ بِنَفْسِهِ ثُمَّ عَصَبَتُهُ عَلَى) مَا ذَكَرْنَا مِنَ (التَّرْتِيبِ وَهُوَ آخِرُ الْعَصَبَاتِ) لِأَنَّ عُصُوبَتَهُمْ حَقِيقِيَّةٌ وَعُصُوبَتَهُ حُكْمِيَّةٌ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْوَلَاءُ لُحْمَةٌ كَلُحْمَةِ النَّسَبِ»، وَلِأَنَّهُ أَحْيَاهُ مَعْنًى بِالْإِعْتَاقِ فَأَشْبَهَ الْوِلَادَةَ وَتَمَامُهُ يَأْتِي فِي فَصْلِهِ إِنْ شَاءَ اللَّهُ تَعَالَى.
+t: Sebeple asabe {âzat edendir; kendisiyle asabedir. Sonra} andığımız {sıraya göre onun asabesidir. O asabelerin sonuncusudur}; onların asabeliği gerçek, onunki hükmîdir. Hz. Peygamber, “Velâ, nesep bağı gibi bir bağdır” buyurmuştur. Bir de onu âzat etmekle anlamca diriltmiştir, doğurmaya benzer. Tamamı Allah dilerse faslında gelir.
+k: Âzat edenin asabesinden yalnız **erkekler** alır; kadınlar kendi âzat ettiklerinden başka velâ almaz.[^1]
+hd: beyhaki | الْوَلَاءُ لُحْمَةٌ كَلُحْمَةِ النَّسَبِ | Âzat edenin nesep akrabası gibi mirasçı olduğunu gösterir.
+tb: Kız ve öz kız kardeş, tereke 12 sehim
+| Kalanlar | Kız | Kız kardeş | Öteki |
+| Kız, kız kardeş | 6 | 6 | – |
+| Bunlar ve anne | 6 | 4 | Anne 2 |
+| Bunlar ve baba bir kardeş | 6 | 6 | 0 |
+| Bunlar ve oğlun kızı | 6 | 4 | Oğlun kızı 2 |
+ky: رد 6/764 | erkekler
+oz: Kız kardeş kızla birlikte kalanı alır.
+oz: O zaman öz erkek kardeş gibidir, baba bir kardeşi düşürür.
+oz: Babasına bağlanmayan çocuğa yalnız anne tarafı mirasçıdır.
+oz: Âzat eden asabelerin sonuncusudur.
+al: İki kız ve bir öz kız kardeş kaldı. | Kızlara üçte iki, kız kardeşe üçte bir.
+al: Kız, baba bir kız kardeş ve amca kaldı. | Yarı kızın, yarı kız kardeşin.
+al: Mülâane çocuğu öldü, babası miras istedi. | Alamaz.
+al: Âzatlı öldü, bir kızı ve onu âzat eden var. | Yarı kıza, yarı âzat edene.
+s: Kız kardeş kızla niçin belirli pay almaz? | Asabe olmuştur | Küçüktür | Kız ona verir | Payı düşmüştür || Kalan ne ise onu alır.
+s: Mülâane çocuğunun amcası niçin yoktur? | Nesebi babadan kesilmiştir | Küçüktür | Uzaktır | Ölmüştür || Yalnız annesine bağlanır.
+s: Mülâane ikizi niçin öz kardeş payı alır? | İkisi aynı ana babadandır | Yaşları bir | Evleri bir | Vasiyetle || Zinadan doğan ikizde bu kabul edilmez.
+s: Âzat etmek niçin doğuma benzetilir? | Kişiye hukuken hayat verir | Ağrılıdır | Bir kezdir | Annededir || Bu yüzden mirasçı kılar.
 
