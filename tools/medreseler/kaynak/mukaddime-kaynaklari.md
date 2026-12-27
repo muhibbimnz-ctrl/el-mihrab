@@ -9,3 +9,11 @@ Buraya yalnız açılıp okunan sayfa yazılır.
 
 ## el-Mürşidü'l-muîn
 - Okutulduğu yer: el-Vasît s. 518 (yukarıdaki); İbn Âşûr'un hayatı, Makāsıdü'ş-şerîa neşri 1/154 (17094/149): Tunus'ta küçük talebeye İbn Âşir, Risâle, Katr ezberletilirdi.
+
+## Muhtasarü'l-Kudûrî
+- Ziriklî, el-A‘lâm 1/212 (shamela 12286/569): 362–428 / 973–1037; Bağdat'ta doğdu ve öldü; Irak'ta Hanefî reisliği; et-Tecrîd yedi cüz.
+- Hatîb, Târîhu Bağdâd 5/141 (23764/1955, önizleme) ve es-Sikāt mimmen lem yaka‘ 1/469 (96165/470, Hatîb'in sözünün tamamı): sadûk, zekâsıyla fıkıhta yetişti, Kur'an okumaya devamlı.
+- İbn Hallikân, Vefeyât 1/78–79 (1000/72–73): 5 Receb 428 Pazar; önce evi, sonra Şâriu'l-Mansûr; nisbe "ve lâ a‘lemü sebebe nisbetihî".
+- Leknevî, el-Fevâidü'l-behiyye s. 30–31 (132617/30–31): hocası Muhammed b. Yahyâ el-Cürcânî ve silsile; Kudûre köyü veya tencere satıcılığı; eserleri.
+- Kâtib Çelebi, Keşfü'z-zunûn 2/1631 (İstanbul baskısı 2118/1703; metin 259/3800'den okundu): "el-Kitâb"; on iki bin mesele nakli.
+- Okutulduğu yer: medreseler-veri.js M listesi (deobend 2–3. yıl, nedve Sâneviye 4–5, pakistan Sâniye–Sâlise, zeytune Ehliyye, osmanli fıkıh sırası).

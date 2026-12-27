@@ -6,6 +6,40 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)
+- Kitabın tamamı: 500 ünite, 3865 dipnot, 2017 soru, PDF (2678 sayfa). Metin üç dijital nüshadan kurulup harekelendi (42.614 kelime). Esas şerh el-Lübâb; yanında el-Cevhere, el-Hidâye, et-Tashîh, Reddü'l-muhtâr. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
+- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=52`.
+- v1186: hocaya sorulacak 28 madde kaynaklardan araştırıldı, dipnotuyla ünitelere yazıldı (`serh/SORULAR-COZUM.md`; hoca onayı değildir). Ek kaynak sayfaları `kuduri-ek.py` ile iner.
+- `ders/` sayfaları `node tools/arama/uret.js` ile yenilendi.
+
+## Muhtasaru'l-meânî (27 Aralık 2026, sw v1182)
+- 229 ünite, 2567 dipnot, 965 soru, PDF (2466 sayfa); Telhîs bir renk, Teftâzânî'nin şerhi öbür renk; ikisi de tam tercüme edildi. Esas hâşiye Desûkî. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
+- Kaynak: `tools/medreseler/kaynak/meani-unite/`, kurma `meani-kur.sh`, nüsha farkları `meani-notlar.txt`; durum ve kapanmayan sorular `tools/medreseler/serh/DEVAM-MEANI.md`. `medreseler-veri.js?v=53`, `medreseler.js?v=50`.
+
+## Dünya Medreseleri doğrulaması ve dört yeni medrese (27 Aralık 2026, sw v1179)
+- 11 medresenin sınıf listeleri kaynaklarıyla karşılaştırıldı. Ezher, Pakistan ve Malezya aynen doğru çıktı. Düzeltilenler: Deobend (resmî 2020 nisâbı), Nedve (2026 programı), Lirboyo (liste kaymıştı), Fas (Vakıflar Bakanlığı kitapları, sınıf sınıf), Karadeniz (makale; artık taslak değil), Doğu, Mahzara, Havza (bir müellif).
+- Yeni: Medine Üniversitesi, Zeytûne, Terîm Ribâtı, Osmanlı Medresesi. Kaynak adresleri `M` içinde `src` alanındadır.
+- Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
+- 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
+- Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
+## Fethu bâbi'l-inâye: Hac (27 Aralık 2026, sw v1184)
+- Basılı 1. cilt s. 600–743: 70 ünite daha (toplam 254 ünite, 2316 dipnot), PDF `fethbab-5.pdf`; iki okuması yapıldı. Basılı 1. cilt tamamlandı. Bir hoca görmedi. İlk dört PDF imlâ birliği için yenilendi.
+
+## Fethu bâbi'l-inâye: Zekât ve oruç (27 Aralık 2026, sw v1183)
+- Basılı 1. cilt s. 475–599: 54 ünite daha (toplam 184 ünite, 1954 dipnot), PDF `fethbab-4.pdf`; iki okuması yapıldı. Bir hoca görmedi. İlk üç PDF de yenilendi: imlâ birliği (`yardimci/imla.py`) ve üç ünitede kalmış ayraç çizgisi giderildi.
+
+## Fethu bâbi'l-inâye: Namaz: vitirden Kâbe'de namaza (27 Aralık 2026, sw v1181)
+- Basılı 1. cilt s. 319–474: 51 ünite daha (toplam 130 ünite, 1610 dipnot), PDF `fethbab-3.pdf`; iki okuması yapıldı. Tahâret ve namaz tamamlandı. Bir hoca görmedi.
+
+## Fethu bâbi'l-inâye: Namaz: vakitler, kılınış ve cemaat (27 Aralık 2026, sw v1180)
+- Basılı 1. cilt s. 175–318: 46 ünite daha (toplam 79 ünite, 1164 dipnot), PDF `fethbab-2.pdf`; iki okuması yapıldı. Bir hoca görmedi. Yayın adımları `yardimci/yayin.py` ile.
+
+## Fethu bâbi'l-inâye, 1. cilt: Tahâret (26 Aralık 2026, sw v1175)
+- Ali el-Kārî'nin en-Nukāye şerhi, basılı 1. cilt s. 31–174: 33 ünite, 519 dipnot, PDF `fethbab-1.pdf`; iki okuması yapıldı. en-Nukāye kırmızı, şerh mavi; ikisi de tam tercüme, gereken yerde izah, ünite sonunda özet ve meseleler. Bir hoca görmedi.
+- Kaynak ve derleme: `tools/medreseler/kaynak/fethbab/` (`metin-kur.py`, `kur.py`, `fark.py`), PDF `tools/medreseler/fethbab_pdf.py <cilt>`, çizim `medreseler.js` > `memCiz`. Plan ve kalınan yer: `tools/medreseler/serh/DEVAM-FETHBAB.md`; nüsha farkları ve sorular `notlar.txt`.
+- `medreseler-veri.js?v=47`, `medreseler.js?v=47`.
+
 ## Tefsîrü'n-Nesefî, 1. cilt (26 Aralık 2026, sw v1171)
 - Mukaddime, Fâtiha – Bakara 39: 17 ünite, 46 âyet, 140 dipnot, PDF `nesefi-1.pdf` (219 sayfa); iki okuması yapıldı. Âyet, Elmalılı meali, iki renkli metin, tam tercüme, gereken yerde izah. Esas şerh el-İklîl (İlâhâbâdî). Bir hoca görmedi.
 - Tefsir düzenindedir (`TEF`), fakat metin parça parça verilir: ünitede `o.f` varsa `medreseler.js` > `tefParca` çizer, Celâleyn'in çizimi değişmedi. PDF: `tools/medreseler/nesefi_pdf.py`. Kaynak ve derleme: `tools/medreseler/kaynak/nesefi/` (`kur.py`), plan ve kalınan yer: `tools/medreseler/serh/DEVAM-NESEFI.md`.
@@ -30,7 +64,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 ## Sefînetü's-salât (26 Aralık 2026, sw v1163)
 - 24 ünite, 301 dipnot, PDF (165 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Eski eksik ve harekesiz metin yenilendi. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-SAFSALAT.md`. `medreseler-veri.js?v=37`, `medreseler.js?v=40`.
-- **Açık iş:** `medreseler-veri.js` pesantren satırında kitap 2. sınıftadır; Lirboyo'nun kendi listesinde ibtidâiyye 4. sınıftadır (mukaddimede böyle yazılı). Listenin tamamı kaymış görünüyor; kullanıcıya soruldu, düzeltilmedi.
+- **Açık iş:** `medreseler-veri.js` pesantren satırında kitap 2. sınıftadır; Lirboyo'nun kendi listesinde ibtidâiyye 4. sınıftadır (mukaddimede böyle yazılı). Listenin tamamı kaymış görünüyor; 27 Aralık 2026'da düzeltildi (v1178).
 
 ## Lâmiyyetü'l-ef'âl (26 Aralık 2026, sw v1162)
 - 114 beyit, 35 ünite, 232 dipnot, PDF (199 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/kaynak/lamiye-notlar.txt` ve `tools/medreseler/serh/DEVAM-LAMIYE.md`. `medreseler-veri.js?v=36`, `medreseler.js?v=39`.
@@ -175,7 +209,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **17 Aralık 2026 (2):** Telefonda takılma düzeltmeleri: (1) Medrese, İhtisas, Arapça, Farsça, İngilizce ve Çocuk sayfaları yeni sürüm gelince kullanırken aniden yenilenmez; açılışın ilk 10 sn'sinde ya da uygulamadan çıkılınca yenilenir (ana sayfadaki gibi). (2) `sw.js` güncelleme indirmesi 4 sn sonra başlar ve aynı anda 2 dosya iner (önce 5), açık sayfanın verisi beklemez. (3) `hesap.js` Firebase'i ekran çizilip telefon boşa çıkınca yükler. Kitap rafı: son açılan 3 kitap rafın başında "↺ Son açtığın" olarak durur (`localStorage mihrab.rafSon`); "Tümü" listesinde bölümlere atlayan düğmeler.
 
 ## Dünya Medreseleri (23 Aralık 2026)
-- **`medreseler.html`** (Medrese ana sayfasında "Sıra kitapları" kartı; `medreseler.js` + `medreseler-veri.js`): 11 medrese geleneğinin **gerçek süresine göre** bütün yılları (Deobend, Pakistan, Pondok 8; Nedve 9; Ezher 6; Pesantren/Lirboyo 12; Kum–Necef 10 pâye; Doğu, Mahzara, Fas, Karadeniz'de yıl olmadığı için basamak), 298 kitap. Sekmeler: Medreseler · Oku · Çalışmam · Karşılaştır.
+- **`medreseler.html`** (Medrese ana sayfasında "Sıra kitapları" kartı; `medreseler.js` + `medreseler-veri.js`): 15 medrese geleneğinin **gerçek süresine göre** bütün yılları (Deobend, Pakistan, Pondok 8; Nedve 9; Ezher 6; Pesantren/Lirboyo 12; Kum–Necef 10 pâye; Doğu, Mahzara, Fas, Karadeniz'de yıl olmadığı için basamak), 298 kitap. Sekmeler: Medreseler · Oku · Çalışmam · Karşılaştır.
 - **Veri (`medreseler-veri.js`):** `K` kitap künyeleri (bağ: `c` Medrese kitabı, `p` İhtisas PDF kaydı, `f` Fıkıh kütüphanesi, `u` başka sayfa, `t:1` künyesi teyit bekliyor), `M` medreseler ve sınıfları, `TELIF` metni konmayacaklar, `DIS` dışarıda bulunan baskılar, `OKU` sayfa içi metinlerin bölüm sayısı. Ortak kitap bir kez yazılır, bütün medreselerde aynı kayıt açılır.
 - **Metinler:** `data/medreseler/metin/<kitap>.json` = `[[başlık, [paragraf…]], …]`, `~a~b` = beyit; büyük kitaplarda `[başlık, parça no]` ve `<kitap>-<parça>.json`. Kaynak OpenITI; `tools/medreseler/indir.py` (kimlikler) → `cevir.py`. Yeni metin eklenince `OKU` sayısı ve `?v=` artırılır.
 - **Çalışma alanı:** Oku (kelimeye dokununca `data/roman/sozluk_ar.json` + `arkok.js`; işaret, kelime listesi), Ezberle (%25–100 gizleme), Sına (metnin kendisinden boşluk/beyit soruları). Telefonda tek kayıt: `localStorage medreseler`.
@@ -199,7 +233,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **Bulûğu'l-merâm (25 Aralık 2026):** Hadis rafı açıldı; İbn Hacer'in ahkâm hadisleri (1582 hadis, 165 ünite, 2620 dipnot; PDF 2216 sayfa; sw v1147, `medreseler-veri.js?v=24`, `medreseler.js?v=27`) tercüme ve geniş şerhle eklendi. Bu kitapta Kelime adımı yoktur (`KELSIZ`). PDF `pdf_serh.py`'den sonra `qpdf --object-streams=generate --recompress-flate --compression-level=9` ile küçültülür (barındırmada dosya sınırı 25 MB). Usul, denetim ve hocaya sorulacaklar `tools/medreseler/serh/DEVAM-BULUG.md`.
 - **Kırk Hadis (el-Erbaûn, 25 Aralık 2026):** **Yayında** (kullanıcı onayı, 25 Aralık 2026; sw v1150; bk. `tools/medreseler/serh/DEVAM-ERBAIN.md`). 44 ünite: `00` mukaddime, `01`–`42` her hadis tek ünite, `43` hâtime; PDF 310 sayfa. Kelime adımı yoktur (`KELSIZ`); ünite numarası hadis numarasıdır (`uno`/`uad`, medreseler.js). Üniteler `tools/medreseler/kaynak/erbain-unite/`’de yazılır, metin `erbain.txt`’den, tercüme `erbain-tercume.txt`’den gelir, `erbain-kur.py` derler. Dipnot sayısı ünite boyunca sırayla sürer. Hocaya sorulacaklar: `tools/medreseler/kaynak/erbain-notlar.txt`.
 - **Tefsîrü'l-Celâleyn (25 Aralık 2026):** **Yayında** (kullanıcı onayı, 25 Aralık 2026; baştan sona ikinci okuma yapıldı; sw v1151, `medreseler-veri.js?v=27`, `medreseler.js?v=30`). Bütün sûreler: âyet, Elmalılı meali, iki renkli Celâleyn metni, tam tercüme, gereken yerde dipnotlu şerh (161 ünite, 870 dipnot; PDF yedi cilt). Tefsir düzeni `medreseler-veri.js` > `TEF`, çizimi `medreseler.js` > `tefCiz`; üniteler `data/medreseler/serh/celaleyn/<n>.json`. Kurma ve denetim `tools/medreseler/serh/DEVAM-CELALEYN.md`.
-- **el-Mihrâb Tefsiri (26 Aralık 2026), Safvet Dirâsesi'nin Türkçe tefsiri:** Fâtiha ve Amme cüzü yayında (38 sûre, 571 âyet, 1220 dipnot; sw v1172). Safvetü't-Tefâsîr'in tercümesi değildir (eser teliflidir); klasik tefsirlerden yazılmıştır, hoca görmemiştir. Kaynak yazı `tools/medreseler/kaynak/safvet/unite/SSS.txt`. Sıra: `kur.py` (dipnot ibarelerini kaynak sayfada arar → `data/safvet-tr/`), `mds.py` (Dünya Medreseleri kitabı `mihrab` → `data/medreseler/serh/mihrab/`, sayılar), `pdf.py` (`data/medreseler/pdf/mihrab-<cilt>.pdf`), `ekran.py`. Yeni cüz `YAYIN.txt`'in sonuna satır olarak eklenir; ünite numaraları okuyucunun kaydı olduğu için sıra değiştirilmez. safvet.html'de âyetin altında "Türkçe Tefsir", medreseler.html'de `mihCiz`. Kalınan yer: `tools/medreseler/serh/DEVAM-SAFVET.md`.
+- **el-Mihrâb Tefsiri KALDIRILDI (27 Aralık 2026, kullanıcı kararı; sw v1177):** Dünya Medreseleri'nden ve Safvet Dirâsesi'nden çıkarıldı, PDF'leri siteden silindi. Kaynak yazı depoda durur, yeniden yayınlanmaz. `data/safvet-tr/liste.json` boş liste olarak kalmalıdır: telefonlardaki eski kaydı o kapatır. Aşağıdaki not eski durumu anlatır.
+- **el-Mihrâb Tefsiri (26 Aralık 2026), Safvet Dirâsesi'nin Türkçe tefsiri:** Fâtiha, Bakara, Âl-i İmrân ve Amme cüzü yayında (40 sûre, 1057 âyet, 2631 dipnot; sw v1176). Safvetü't-Tefâsîr'in tercümesi değildir (eser teliflidir); klasik tefsirlerden yazılmıştır, hoca görmemiştir. Kaynak yazı `tools/medreseler/kaynak/safvet/unite/SSS.txt`. Sıra: `kur.py` (dipnot ibarelerini kaynak sayfada arar → `data/safvet-tr/`), `mds.py` (Dünya Medreseleri kitabı `mihrab` → `data/medreseler/serh/mihrab/`, sayılar), `pdf.py` (`data/medreseler/pdf/mihrab-<cilt>.pdf`), `ekran.py`. Yeni cüz `YAYIN.txt`'in sonuna satır olarak eklenir; ünite numaraları okuyucunun kaydı olduğu için sıra değiştirilmez. safvet.html'de âyetin altında "Türkçe Tefsir", medreseler.html'de `mihCiz`. Kalınan yer: `tools/medreseler/serh/DEVAM-SAFVET.md`.
 - **Sarf-ı Mîr (24 Aralık 2026):** Seyyid Şerîf el-Cürcânî'nin Farsça sarf kitabı geniş şerhle eklendi (49 ünite, 218 dipnot; sw v1130, `medreseler-veri.js?v=22`, `medreseler.js?v=22`). Metin iki nüshanın sayfa resminden okundu (`tools/medreseler/kaynak/sarfmir-notlar.txt`); Farsça kelimeler `sarfmir-soz.txt` sözlüğünden, çekimler `cekim.py`'den gelir. Sıradaki kitap Fusûl-i Ekberî (`serh/SIRADAKI.md`).
 - **Penc Genc, Teysîrü'l-mantık, İlmü's-sîga (24 Aralık 2026):** Penc Genc (Farsça, 43 ünite), Teysîrü'l-mantık (Urduca, 28 ünite) ve İlmü's-sîga (Farsça, 47 ünite) geniş şerhle eklendi; Hidâyetü'n-nahv aynı gün yayınlandı (87 ünite, 263 dipnot; sw v1123, `medreseler-veri.js?v=17`); el-Mirkāt da yayınlandı (47 ünite, eski şerhlere dayalı dipnotlu şerh; sw v1124, `medreseler-veri.js?v=18`); Nüzhetü'n-nazar da yayınlandı (60 ünite, Nuhbe metni renkli, dipnotlu şerh; ham dosyadan derleme `nuhbe_kur.py`; sw v1127, `medreseler-veri.js?v=20`, `medreseler.js?v=21`); sıra `serh/SIRADAKI.md`'de. Biten kitap `python3 tools/medreseler/kayit.py <kitap> <raf> <dil> "<ad>" "<Arapça ad>"` ile sayfalara kaydedilir. Çalışmalar rafına Mantık eklendi; Urduca kitaplar `URD` kümesindedir.
 - **Usûlü'ş-Şâşî (25 Aralık 2026):** fıkıh usulü rafı açıldı (`CALISMALAR` > `usul`); 70 ünite, 514 dipnot, PDF. Ünite kaynakları `tools/medreseler/kaynak/sasi-unite/`, derleme `sasi-kur.py`; kelime listesi olmadığından `KELSIZ` kümesindedir. Durum: `serh/DEVAM-SASI.md`. sw v1149, `medreseler-veri.js?v=25`, `medreseler.js?v=28`.

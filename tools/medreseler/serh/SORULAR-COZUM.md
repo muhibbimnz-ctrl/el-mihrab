@@ -39,3 +39,43 @@ Sorular Şâmile'deki kaynaklardan araştırıldı; bulunanlar dipnotuyla ünite
 - safsalat: Hanefî farklarının hepsinin fetvaya esas görüş olduğu tek tek incelenmedi.
 - samediyye 55: “ma‘sûm imamlar” ve tevessül ifadesinin nasıl açıklanacağı bir tercih işidir; bugünkü not kaldı.
 - fusulekb: Hûglî baskısının fazla cümleleri metne alınmadı; iki baskıdan hangisinin müellife daha yakın olduğu yazma görülmeden söylenemez.
+
+# Muhtasarü'l-Kudûrî'nin 28 sorusu: araştırma sonucu (27 Aralık 2026, sw v1186)
+Kaynak kısaltmaları `kaynak/kuduri-unite/kaynak.json` içindedir. Araştırma yapay zekânındır, hoca onayı değildir.
+
+| Kitap, ünite | Soru | Bulunan | Kaynak |
+|---|---|---|---|
+| kuduri 3 | dayanarak uyumak | Zâhir mezhep ve esah: oturak yerdeyse bozulmaz. Bozulması Kudûrî'nin tercihidir. | rad 1/141; bhr 1/39 |
+| kuduri 9 | hayvanın / kovanın | Metnin iki şerhi de "hayvan" okuyuşunu açıklar. Metin kaldı. | cev 1/18; lub 1/25 |
+| kuduri hepsi | hareke | Harekeli el-Cevhere ile karşılaştırıldı; bir kelime değişti (218). | Şâmile 21596 |
+| kuduri 17 | iki kan arasındaki temizlik | Muhammed'in sözüyle de Ebû Yûsuf'un sözüyle de fetva var; İbnü'l-Hümâm ikincisini evlâ görür. | rad 1/290 |
+| kuduri 21 | dörtte birin ölçüsü | İbn Âbidîn'e göre bulaştığı parçanın dörtte biri tercih edilir. | rad 1/322 |
+| kuduri 21 | miskalin gramı | Hesaplar 4,25–5 gram arasında. | zhy 3/1820, 1/322; rad 1/318 |
+| kuduri 23–24 | öğlenin sonu, şafak | İbn Âbidîn iki misli savunur; şafakta kırmızılıkla amel edilir. | rad 1/359, 1/361 |
+| kuduri 41 | kadınların cemaate gelmesi | Çok yaşlılar istisna edilir; Kuveyt heyeti şartla cevaz verir. | rad 1/566; kuv 2/271 |
+| kuduri 54 | îmâ edemeyen hasta | Bir gün bir geceyi aşarsa kazâ düşer, fetva böyledir. | rad 2/99 |
+| kuduri 50, 56 | araçta nâfile; kayıttan secde | Otomobil binek gibidir. Kayıtta çağdaş fetvalar ayrılır. | msr 9/185, 10/135; kuv 2/160 |
+| kuduri 101 | ويقيم بها | Mina kastedilir. Tercüme açıklandı. | lub 1/193; rad 2/522 |
+| kuduri 88 | iğne, serum | Akademi'nin 1997 ve 2018 kararları yazıldı. | mec 10/913; sym 275–277 |
+| kuduri 132 | dârülharpte ribâ | Emanla giren Müslüman, rıza, aldatmamak; fazlayı Müslümanın alması. | rad 5/186 |
+| kuduri 138 | kâğıt paranın değer kaybı | Akademi: misliyle ödenir. Bakır parada fetva Ebû Yûsuf'un "değeri" sözüyledir; ünitedeki "ittifakla" düzeltildi. | mec 5/1845; rad 4/533–534 |
+| kuduri 142 | rehinden faydalanma | Ünitedeki ifade doğru çıktı. | rad 6/482 |
+| kuduri 144–148 | sefih ve borçlu | Fetva iki imamın sözüyledir. | rad 6/148, 6/151 |
+| kuduri 150 | çoğu istisna etmek | Yalnız Ebû Yûsuf'tan rivayettir; Lübâb'ın "iki imam" sözü yanılmadır. | bed 3/155 |
+| kuduri 163 | ibadet için ücret | Öğretim, imamlık ve ezanda cevaz; ücretle Kur'an okutmak câiz değil. | rad 6/55, 6/56 |
+| kuduri 166 | yıkılan ev | Sahih olan: kiracı bozmadıkça bozulmaz, ücret düşer. | rad 6/44 |
+| kuduri 168 | şüf'ada gecikme | Muhammed'in sözüyle fetvaya zâhirü'r-rivâye tercih edilmez. | rad 6/226 |
+| kuduri 192 | aşırı ucuza satış | İki fetva birlikte kaldı; para bozmada icmâ ile câiz değil. | rad 5/522 |
+| kuduri 197 | uygun olmayan şart | İki ayrı görüştür; evlâ olan kefâletin bâtıl olmasıdır. | rad 5/307 |
+| kuduri 202 | كل قرض جر نفعا | Merfû rivayeti vardır, senedi çok zayıftır; sahâbe sözü olarak gelir. Ünite düzeltildi. | nsb 4/60; tlh 4/1824 |
+| kuduri 226 | âriyette tazmin şartı | Şart bâtıldır. | rad 5/679, 5/664 |
+| kuduri 229 | Muhammed'in yeri | Mebsût da onu Ebû Hanîfe ile anar; iki nakil kaldı. | mbs 24/79; rad 4/279 |
+| kuduri 233 | kayıp kişinin süresi | Süreler zâhir mezhebin açıklamasıdır; zarurette Mâlik'in sözü. | rad 4/295–297 |
+| kuduri 309 | قوله / قولهما | Lübâb'da dizgi hatası; fetva ikisinin sözüyledir. | rad 3/48; tas 362 |
+| kuduri 380 | nebîz | Fetva Muhammed'in sözüyledir, maksat kapıyı kapatmaktır. | rad 6/455 |
+
+## Kudûrî'de kaynakla kapanmayanlar
+- 229: Muhammed'in kimin yanında olduğu iki türlü nakledilir. 192: iki fetva da nakledilir. Tercih yapılmadı.
+- 56: kayıttan işitilen secde âyetinde çağdaş fetvalar ayrıdır; Hanefî mezhebine bağlı bir kurulun kararı bulunamadı. 41: bugünkü tatbik için de böyledir.
+- 21: miskalin gramında tek bir hesap yoktur.
+- Hareke: 14.658 kelime el-Cevhere'de aynı komşularla bulunamadığı için karşılaştırılmadı.
