@@ -1,6 +1,6 @@
 # MİNHÂCÜ'T-TÂLİBÎN — 4. kısım. kaynak/minhactalib-unite'den serh-kur.py ile derlenir, elle değiştirilmez
 ## بَابُ الْخِيَارِ: خِيَارُ الْمَجْلِسِ | Seçme hakkı babı: meclis hakkı nerede vardır?
-g: Alışveriş bitti, ama satıcı ve alıcı henüz aynı yerdeler. Biri vazgeçebilir mi?
+g: Bu ünite, seçme hakkının ne olduğunu ve akit meclisinde tanınan seçme hakkının hangi akitlerde bulunup hangilerinde bulunmadığını anlatır.
 bs: Meclis hakkı bulunan akitler
 p: بَابُ الْخِيَارِ يَثْبُتُ خِيَارُ الْمَجْلِسِ فِي أَنْوَاعِ الْبَيْعِ: كَالصَّرْفِ وَالطَّعَامِ بِطَعَامٍ وَالسَّلَمِ وَالتَّوْلِيَةِ وَالتَّشْرِيكِ وَصُلْحِ الْمُعَاوَضَةِ.
 t: Seçme hakkı babı. Meclis hakkı satışın bütün çeşitlerinde sabittir: sarf, yiyeceği yiyecekle satmak, selem, tevliye, ortak etme ve bedelli sulh gibi.
@@ -10,6 +10,7 @@ k: Meclis hakkında âlimler ayrılmıştır, şart hakkı üzerinde ise görü�
 k: Tevliye, malı alış bedeline devretmektir. Bedelli sulh, hak sahibinin hakkına karşılık başka bir mal almasıdır; satış sayılır. Alacağın bir kısmından vazgeçilen sulh ise borçta ibrâ, malda bağıştır, onda hak yoktur.[^4][^5]
 k: Baba kendi malını küçük çocuğuna satarsa yine hak vardır; iki taraf yerine geçer.[^4] Havalede ve köleye kendisini satmada yoktur; ikincisinde maksat âzattır.[^4][^3]
 k: Hakkın bulunmaması şart koşulursa satış sahih olmaz.[^6]
+k: Bir malın bölüşülmesinde, taraflardan birinin para ekleyerek denkleştirdiği bölüşme dışında hak yoktur; öteki bölüşmeler zorla da yaptırılabilir, zorlama ise seçme hakkıyla bağdaşmaz.[^6]
 hd: bukhari | البيعان بالخيار ما لم يتفرقا أو يقول أحدهما لصاحبه اختر | “Satıcı ve alıcı, ayrılmadıkça veya biri arkadaşına ‘seç’ demedikçe seçme hakkına sahiptir.”
 ky: مغ 2/402 | tarif, iki tür
 ky: تح 4/332 | tarif, görüş birliği
@@ -22,6 +23,7 @@ p: وَلَوِ اشْتَرَى مَنْ يَعْتِقُ عَلَيْهِ، ف
 t: Satın alınca hür olacak birini satın alsa: Seçme süresinde mülk satıcınındır veya askıdadır dersek hak ikisinindir. Alıcınındır dersek hak satıcınındır, alıcının değildir.
 k: Bir kimse babasını veya çocuğunu satın alırsa o kişi hür olur. Hakkın kimde olacağı, seçme süresinde mülkün kimde sayıldığına bağlıdır. Azhar kavle göre iki tarafın hakkı varken mülk askıdadır; bu yüzden ikisi de seçer.[^1][^2]
 k: Mülk alıcınındır denirse alıcı seçemez; çünkü o kişi artık kendi mülkünden çıkmış olmalıdır, onu geri veremez.[^1] Hürriyet ancak akit kesinleşince ortaya çıkar, ama satın alma anından başlamış sayılır.[^1]
+mh: Mülkün askıda olması şudur: Akit sonunda kesinleşirse mülkün baştan beri alıcının, bozulursa baştan beri satıcının olduğu anlaşılır.
 ky: مغ 2/405 | hak, hürriyet
 ky: تح 4/335 | hak
 bs: Meclis hakkı bulunmayan akitler
@@ -59,13 +61,14 @@ s: Kirada iki belirsizlik niçin toplanmaz? | Yarar zaten ortada yoktur | Ev kü
 s: Mecliste “seç” demenin dayanağı? | “Seç demedikçe” hadisi | Selem âyeti | Taş hadisi | Berîre hadisi || Hadis hakkın iki sonunu bildirir.
 
 ## انْقِطَاعُ خِيَارِ الْمَجْلِسِ | Meclis hakkı ne zaman biter?
-g: Kapıdan çıkmak mı gerekir, arkasını dönmek yeter mi? Taraflardan biri mecliste ölürse hak ne olur?
+g: Bu ünite, meclis seçme hakkının tarafların sözüyle veya ayrılmasıyla nasıl bittiğini ve ölüm hâlinde kime geçtiğini anlatır.
 bs: Akdi kesinleştirmek
 p: وَيَنْقَطِعُ بِالتَّخَايُرِ بِأَنْ يَخْتَارَا لُزُومَهُ فَلَوِ اخْتَارَ أَحَدُهُمَا سَقَطَ حَقُّهُ وَبَقِيَ لِلْآخَرِ.
 t: Hak, tarafların akdin kesinleşmesini seçmesiyle biter. Yalnız biri seçerse onun hakkı düşer, ötekininki kalır.
 k: “Seçtik, onayladık, hakkı düşürdük” gibi her söz bunu gösterir; hak onlarındır, düşürebilirler.[^1][^2] Karşıdaki zayıf görüş, bu hakkın bölünmeyeceğini söyler: Birinden düşünce ötekinden de düşer.[^1]
 k: Biri ötekine “seç” derse kendi hakkı düşer; bu söz razı olduğunu gösterir. Öteki susarsa onun hakkı sürer.[^1][^2]
 k: Biri onaylar, öteki bozarsa akit bozulur. Hak zaten bozabilmek için tanınmıştır.[^3][^2]
+k: Taraflar teslimden sonra aynı iki mal üzerinde yeni bir satış yaparlarsa ilk akdi onaylamış olurlar; yeni satışta seçme hakkı yeniden doğar.[^3]
 ky: مغ 2/406 | söz, “seç”
 ky: تح 4/337 | söz, “seç”, bozmak
 ky: مغ 2/407 | bozmak
@@ -77,6 +80,8 @@ k: Birinin ayrılması yeter; unutarak veya bilmeden de olsa ikisinin hakkı da 
 k: Biri kaçarsa ve öteki peşinden gitmezse ikisinin hakkı da biter; kalan kişi sözle bozabilirdi.[^3][^5] İbn Hacer, kalanın o sırada uyuyor olması gibi bir engeli varsa hakkının sürmesini mümkün görür.[^5][^2]
 k: Karşı taraf bozmasın diye ayrılmak câizdir; İbn Ömer böyle yapardı. “Ona helâl olmaz” hadisi, bu davranışın kusursuz sayılmadığını bildirir; haramlık bildirmez.[^3][^5]
 k: Uzaktan seslenerek akit yapanların hakkı, biri yerinden ayrılıncaya kadar sürer. İbn Hacer’e göre bu, ötekine doğru yürümekle bozulmaz; Şirbînî ve Remlî’ye göre yön fark etmez.[^1][^2][^6]
+k: Çocuğuna mal satan baba iki taraf yerine geçtiğinden, onun meclisten ayrılmasıyla hak biter.[^3] Zorla çıkarılanın üzerindeki zorlama kalkınca hakkı, zorlamanın kalktığı yerden ayrılıncaya kadar sürer. Karşı taraf çıkmasına engel yokken onun ardından gitmezse kendi hakkını kaybeder.[^3]
+k: Aralarına duvar örülmesi Şirbînî’nin itimat ettiği görüşe göre ayrılma değildir. Gazzâlî ayrılma sayar, Ezraî de bunu uygun bulur.[^1]
 hd: tirmidhi | ولا يحل له أن يفارق صاحبه خشية أن يستقيله | “Arkadaşının vazgeçmesinden korkarak ondan ayrılması ona helâl olmaz.”
 tb: Nerede, nasıl ayrılınır?
 | Yer | Ayrılma |
@@ -97,6 +102,7 @@ k: Vâris ölenin yerine geçer. Karşı vecih hakkın düştüğünü söyler: 
 k: Vâris orada değilse hakkı, haberi aldığı yerden ayrılıncaya kadar sürer.[^1][^2] Vârisler birden çoksa birinin bozması akdin tamamını bozar.[^3][^4]
 k: Veli yalnız çocuğun veya aklını kaybedenin yararına olanı seçer.[^1][^2]
 k: Birlikte gelip biri “ayrılmıştık” der, öteki kabul etmezse, etmeyenin sözüne yeminiyle uyulur; asıl olan birlikte kalmış olmalarıdır. Ayrıldıklarında birleşip biri “önceden bozmuştum” derse yine kabul etmeyene uyulur; asıl olan bozulmamış olmasıdır.[^3][^4]
+k: Vekil ölürse hak vekâlet verene geçer.[^1] Vârislerden birinin bozması bütün akdi bozar; kusurlu malda ise böyle değildir. Kusurda zarar erş ile karşılanabilir, burada onu karşılayacak bir şey yoktur.[^3] Ayrılmadıklarında birleşip biri bozduğunu söylerse bu söz zaten bozma sayılır.[^3]
 ky: مغ 2/408 | vâris, bayılma, veli
 ky: تح 4/340 | bayılma, vâris, veli
 ky: مغ 2/409 | vârisler, anlaşmazlık
@@ -116,7 +122,7 @@ s: “Önceden bozmuştum” iddiasında kime uyulur? | Kabul etmeyene | İddia 
 s: Üç gün birlikte yolculuk edenlerin hakkı? | Sürer | İlk gün biter | İkinci gün biter | Hiç doğmaz || Süre sınırı yoktur.
 
 ## فَصْلٌ: خِيَارُ الشَّرْطِ | Şartla konan seçme hakkı
-g: “Üç gün düşüneyim, beğenmezsem geri veririm” şartı geçerli midir? Bu hakkı kim koyabilir, süresi ne kadardır?
+g: Bu ünite, tarafların anlaşarak koyduğu seçme hakkının kimler için, hangi satışlarda ve en çok ne kadar süreyle konabileceğini anlatır.
 bs: Kimler, hangi satışta?
 p: فَصْلٌ لَهُمَا وَلِأَحَدِهِمَا شَرْطُ الْخِيَارِ فِي أَنْوَاعِ الْبَيْعِ إِلَّا أَنْ يَشْتَرِطَا الْقَبْضَ فِي الْمَجْلِسِ كَرِبَوِيٍّ وَسَلَمٍ.
 t: Fasıl. Seçme hakkını iki taraf için de yalnız biri için de şart koşabilirler. Bu, satışın bütün çeşitlerinde olur. Ancak ribâya giren mallar ve selem gibi mecliste teslim almanın şart olduğu akitler bundan ayrılır.
@@ -125,6 +131,8 @@ k: Taraflara ayrı süreler verilebilir: birine bir gün, ötekine üç gün.[^4
 k: Vekil bu hakkı kendisi veya temsil ettiği kişi için koyabilir; karşı taraf için koyarsa akit bâtıl olur.[^7][^8]
 k: Ribâya giren mallarda ve selemde vade bile konamaz. Seçme hakkı ise vadeden daha büyük bir belirsizliktir; mülkün geçmesini veya kesinleşmesini durdurur.[^1][^9]
 k: Meclis hakkı ile şart hakkı çoğu yerde birlikte bulunur. Meclis hakkı olup şart hakkı olmayan akit vardır; tersi yoktur.[^9] Seçme süresi içinde bozulacak malda da bu şart konmaz.[^9]
+k: Yabancıya hak tanınırsa o yalnız kendi görüşüne göre seçer, şartı koyanın yararını gözetmesi gerekmez; vekil ise gözetmek zorundadır.[^1] Yabancı ölürse hak şartı koyana döner.[^7] Alınınca hür olacak bir yakında hak yalnız alıcıya tanınamaz; hakkı doğuran mülk, hakkı ortadan kaldırırdı.[^10]
+k: Sütü memesinde biriktirilmiş hayvanda bu hak satıcı için konamaz; hayvan sağılmayınca zarar görür. Nikâhta, kirada, ibrâda ve âzatta da şartla seçme hakkı yoktur, bu hak satışa mahsustur.[^1]
 ky: مغ 2/416 | kabul, belirsizlik
 ky: تح 4/341 | kabul
 ky: تح 4/342 | sonradan ekleyen, yabancı
@@ -134,6 +142,7 @@ ky: تح 4/343 | yabancı
 ky: مغ 2/414 | vekil
 ky: مغ 2/415 | vekil
 ky: تح 4/344 | belirsizlik, iki hak, bozulan mal
+ky: مغ 2/411 | yakını alan için tek başına hak yok
 bs: Süresi
 p: وَإِنَّمَا يَجُوزُ فِي مُدَّةٍ مَعْلُومَةٍ لَا تَزِيدُ عَلَى ثَلَاثَةِ أَيَّامٍ، وَتُحْسَبُ مِنَ الْعَقْدِ، وَقِيلَ مِنَ التَّفَرُّقِ.
 t: Bu ancak üç günü aşmayan belirli bir sürede câiz olur. Süre akitten başlayarak sayılır; ayrılmadan başlayarak da denilmiştir.
@@ -143,6 +152,7 @@ k: Dört gün şart koşulursa yalnız fazlası düşmez, akdin tamamı bozulur.
 k: “Hasada kadar” gibi belirsiz süre ve “yarından başlayan üç gün” gibi akde bitişmeyen süre de akdi bozar. Kesinleşmiş akit sonradan bozulabilir hâle dönmez.[^4][^6]
 k: Süre niçin ayrılmadan başlatılmaz? Ne zaman ayrılacakları bilinmez, sürenin başı belirsiz kalır.[^4][^7] Zayıf olan ikinci vecih, şartla meclisten sonrasının istendiğini söyler.[^4]
 k: Süre mecliste biterse yalnız meclis hakkı kalır; önce ayrılırlarsa yalnız şart hakkı kalır.[^4] Hakkı olan, ötekinin yokluğunda ve hâkime gitmeden bozabilir. Buna şahit tutmak sünnettir.[^4]
+k: Günlerin arasında kalan geceler de süreye girer. Öğle vakti bir gün şart koşulursa hak ertesi günün aynı vaktine kadar sürer.[^4] Şart akitten sonra, mecliste konmuşsa süre akitten değil şartın konduğu andan başlar.[^4] İki haktan yalnız biri düşürülebilir; hangisi olduğu söylenmeden “hakkımızı düşürdük” denirse ikisi de düşer.[^4]
 hd: bukhari | إذا بايعت فقل لا خلابة | Alışverişte aldatılan birine: “Alışveriş yaparken ‘aldatma yok’ de.”
 tb: Süre örnekleri
 | Şart | Sonuç |
@@ -5537,13 +5547,14 @@ s: Yıkılan çıkmanın yeri? | Önce davrananındır | Eski sahibinindir | Dev
 s: Zararlı olanı kim kaldırır? | Hâkim | Komşu | İlk geçen | Kimse || Kargaşa çıkmasın diye.
 
 ## الدَّرْبُ غَيْرُ النَّافِذِ | Çıkmaz sokak
-g: Çıkmaz sokakta on ev vardır. Sokağın kendisi kimindir? Kapısını sokağın dibine doğru taşımak veya arka duvarından bu sokağa kapı açmak isteyen kimden izin alır?
+g: Bu ünite, çıkmaz sokağın kimlere ait olduğunu, oraya çıkma yapmanın ve kapı veya pencere açmanın hükmünü anlatır.
 bs: Sokağın sahipleri
 p: وَغَيْرُ النَّافِذِ يَحْرُمُ الْإِشْرَاعُ إِلَيْهِ لِغَيْرِ أَهْلِهِ. وَكَذَا لِبَعْضِ أَهْلِهِ فِي الْأَصَحِّ إِلَّا بِرِضَا الْبَاقِينَ، وَأَهْلُهُ مَنْ نَفَذَ بَابُ دَارِهِ إِلَيْهِ، لَا مَنْ لَاصَقَهُ جِدَارُهُ، وَهَلِ الِاسْتِحْقَاقُ فِي كُلِّهَا لِكُلِّهِمْ أَمْ تَخْتَصُّ شِرْكَةُ كُلِّ وَاحِدٍ بِمَا بَيْنَ رَأْسِ الدَّرْبِ وَبَابِ دَارِهِ؟ وَجْهَانِ أَصَحُّهُمَا الثَّانِي.
 t: Çıkmaz sokağa, oranın halkından olmayanın çıkma yapması haramdır. Esah veche göre halkından birinin yapması da böyledir; ancak ötekiler razı olursa yapabilir. Halkı, evinin kapısı oraya açılanlardır, duvarı bitişik olanlar değildir. Hak bütün sokakta hepsinin midir, yoksa her birinin ortaklığı sokağın başıyla evinin kapısı arasına mı mahsustur? İki vecih vardır, esah olan ikincisidir.
 k: Sokak onların mülküdür; başkasının evine uzanmak gibidir.[^1] Karşı vecih, zarar vermiyorsa rızayı aramaz, yerinden yararlananın havasından da yararlanacağını söyler. Her iki veche göre para karşılığı sulh haramdır.[^1][^2] Razı olunca dönemezler: Çıkma haklı yapılmıştır.[^1][^2]
 k: Fırını, dükkânı veya kuyusu olan da halktandır.[^3][^4] Herkes evine kadar olan yerden geçer; ondan ötesinde yabancı gibidir.[^3][^4]
 k: Dışarıdan birinin sokağa girmesi, âdeten hoş görüldüğü için câizdir.[^3][^5][^6] Sokakta mescit varsa geçiş hakkı bütün Müslümanlara geçer.[^3][^2]
+k: Karşı vecih, sokak sakinlerinin yük indirmek ve boşaltmak için sokağın her yerine ihtiyaç duyabileceğini söyler.[^3] Sokağın ağzını kapatmak hepsinin anlaşmasıyla câizdir; içlerinden biri razı olmazsa kapatılamaz. Sokağın dibindekiler, yalnız kendilerine ait kısmı bölüşebilir; başa yakın oturanlar bunu yapamaz.[^3]
 ky: مغ 3/173 | mülk, hava, dönme
 ky: تح 5/204 | sulh, dönme, mescit
 ky: مغ 3/174 | dükkân, sınır, girme, mescit
@@ -5555,6 +5566,7 @@ p: وَلَيْسَ لِغَيْرِهِمْ فَتْحُ بَابٍ إِلَي�
 t: Halkından olmayan, geçmek için oraya kapı açamaz; esah veche göre açıp çivilerse açabilir. Orada kapısı olan, sokağın başından daha uzak bir kapı açarsa ortakları engelleyebilir. Başa daha yakın olur da eski kapıyı kapatmazsa yine böyledir; kapatırsa engel yoktur.
 k: Halkın izniyle geçiş için açabilir; onlar sonra dönebilir, bir şey ödemezler.[^1][^2] Çivilenen kapı ışık içindir: Duvarını tamamen kaldırabilen bir kısmını da kaldırır. Karşı vecih, kapının ileride geçiş hakkına delil sayılmasından çekinir.[^1] Nevevî Ravza’da engellenmeyi fıkha daha uygun görmüş, fetva ise câiz olmasına verilmiştir.[^1][^2]
 k: Uzaktaki kapı, hakkı olmayan yere uzanır. Yakındaki ikinci kapı ise kalabalığı ve hayvanların durmasını artırır.[^1][^3][^4] Eskisini kapatınca hakkının bir kısmından vazgeçmiştir.[^3][^5]
+k: Kaffâl, yol hâline getirilmesinden korkulmadıkça ve sahibine zarar vermedikçe başkasının arazisinden geçmenin câiz olduğunu söylemiştir; başkasının duvarının gölgesinde oturmak gibidir.[^1] Evi sokağın dibinde olan, kapısını kendi önünde sokağın içine doğru ilerletebilir.[^3]
 ky: مغ 3/175 | izin, ışık, fetva, uzak
 ky: تح 5/206 | izin, fetva
 ky: مغ 3/176 | kalabalık, vazgeçme
@@ -5593,22 +5605,25 @@ s: Komşuyu gören pencere? | Câiz | Haram | Kadıya bağlı | Bâtıl || Komş
 s: Kapıda bedel niçin alınır? | Yerden yararlanılır | Hava satılır | Işık satılır | Duvar kiralanır || Çıkmada yalnız hava vardır.
 
 ## وَضْعُ الْجُذُوعِ عَلَى جِدَارِ الْجَارِ | Komşunun duvarına kiriş koymak
-g: Çatısının kirişini komşunun duvarına koymak isteyen kişi, komşu razı olmazsa bunu yapabilir mi? Bu bir hak mıdır, yoksa izne mi bağlıdır?
+g: Bu ünite, komşunun duvarına kiriş koymanın hükmünü ve bedelsiz, bedelli veya satış yoluyla verilen iznin sonuçlarını anlatır.
 bs: İzin şartı
 p: وَالْجِدَارُ بَيْنَ مَالِكَيْنِ قَدْ يَخْتَصُّ بِهِ أَحَدُهُمَا، وَقَدْ يَشْتَرِكَانِ فِيهِ فَالْمُخْتَصُّ لَيْسَ لِلْآخَرِ وَضْعُ الْجُذُوعِ عَلَيْهِ بِغَيْرِ إِذْنٍ فِي الْجَدِيدِ، وَلَا يُجْبَرُ الْمَالِكُ.
 t: İki mülk arasındaki duvar bazen birinin olur, bazen ikisi ona ortaktır. Birinin olan duvara öteki, cedîd kavle göre izinsiz kiriş koyamaz; sahibi de zorlanmaz.
 k: “Müslümanın malı, gönül rızası olmadan helâl olmaz” hadisi ve zarar vermeyi yasaklayan hadis bunun dayanağıdır; öteki mallara da kıyas edilir.[^1][^2]
 k: Kadîm kavle göre komşu bunu yapabilir ve duvar sahibi zorlanır; dayanağı aşağıdaki hadistir. Bu kavil, Büveytî’nin nakliyle cedîdde de vardır.[^1] Şartları da vardır: Duvarın sahibi oraya kiriş koymaya muhtaç olmayacak, kiriş duvara zarar vermeyecek, komşunun da başka duvarı bulunmayacaktır.[^1]
 k: Cedîd kavli tercih edenler hadisi menduba yorar; ya da “kendi duvarına” demek olduğunu, kişinin kendi duvarına kiriş koymasını komşunun engelleyemeyeceğini söyler.[^1][^3] Beyhakī ise sünnette bu hadise aykırı bir şey bulamadıklarını, genel ifadelerle ona karşı çıkılamayacağını söyler.[^1]
+k: İki mülk arasında bulunmayan duvarda, mesela sokağın karşısındaki komşunun duvarında bu ihtilaf yoktur; oraya kiriş koymak kesin olarak rızaya bağlıdır.[^1][^4]
 hd: bukhari | لا يمنع جار جاره أن يغرز خشبه في جداره | “Komşu, komşusunun duvarına ağacını koymasını engellemesin.”
 ky: مغ 3/178 | rıza, kadîm, şart, yorum
 ky: تح 5/209 | rıza
 ky: تح 5/210 | yorum
+ky: مغ 3/179 | karşıdaki duvarda ihtilaf yoktur
 bs: Bedelsiz izin
 p: فَلَوْ رَضِيَ بِلَا عِوَضٍ فَهُوَ إِعَارَةٌ وَلَهُ الرُّجُوعُ قَبْلَ الْبِنَاءِ عَلَيْهِ، وَكَذَا بَعْدَهُ فِي الْأَصَحِّ، وَفَائِدَةُ الرُّجُوعِ تَخْيِيرُهُ بَيْنَ أَنْ يُبْقِيَهُ بِأُجْرَةٍ أَوْ يَقْلَعَ وَيَغْرَمَ أَرْشَ نَقْصِهِ وَقِيلَ فَائِدَتُهُ طَلَبُ الْأُجْرَةِ فَقَطْ.
 t: Bedelsiz razı olursa bu âriyettir; üzerine yapı yapılmadan önce vazgeçebilir, esah veche göre sonra da vazgeçebilir. Vazgeçmesi ona, ücretle bırakmak ile söküp değer eksilmesini ödemek arasında seçme hakkı verir. “Yalnız ücret isteme hakkı verir” de denilmiştir.
 k: İzin bir keredir: Kiriş düşse yeniden koymak yeni izin ister.[^1][^2] Yapıdan sonra dönülemeyeceğini söyleyen vecih, bunun süresiz istendiğini, kabir için yer vermeye benzediğini belirtir.[^1]
 k: Duvarın sahibi, konanı kıymetiyle kendi mülküne alamaz. Arsada bu vardır, çünkü arsa asıldır; duvar ise yere bağlıdır.[^1][^3] Yalnız ücret diyen vecih, sökmenin komşunun çatısını yıkacağını söyler.[^1]
+k: Değer eksilmesi, kirişin yerinde duran hâliyle sökülmüş hâli arasındaki farktır.[^1]
 mh: Âriyet, malın yararını karşılıksız ödünç vermektir.
 ky: مغ 3/179 | bir kere, kabir, asıl, sökme
 ky: تح 5/210 | bir kere
@@ -5619,6 +5634,7 @@ t: Kiriş konmasına ve üzerine yapılmasına bedelle razı olmuş ve duvarın 
 k: Süresiz olduğu için satışa, yalnız yarar kazandırdığı için kiraya benzer. Öteki iki vecih onu tam satış veya süresiz kira sayar.[^1][^2][^3]
 k: Kirada esah veche göre süre belirtmek şart değildir, buna sürekli ihtiyaç vardır.[^1][^3]
 k: Eksilmeyi ödeyerek de yıkamaz: Bağlayıcı bir akitle sürekli hak kazanılmıştır. Ancak o hakkı yapı sahibinden satın alabilir.[^2][^4]
+k: “Üzerine yapmamak şartıyla sattım” veya yapıdan söz etmeden “sattım” demişse bu kesin olarak satıştır; alan, duvarın başında oturur ve yapı dışındaki işlerde ondan yararlanır.[^2] Duvarda eski kirişler bulunur ve nasıl konduğu bilinmezse, haklı olarak konduğuna hükmedilir ve sökülmez.[^2]
 ky: مغ 3/179 | süresiz, süre
 ky: مغ 3/180 | yarar, yıkma
 ky: تح 5/211 | süresiz, süre
@@ -5651,11 +5667,12 @@ s: Yapı hakkını satmak niçin tam satış değil? | Duvardan bir parça geçm
 s: Âriyette niçin mülke alma yok? | Duvar asıl değildir | Kiriş ucuzdur | Komşu razı değildir | Yasaktır || Arsadan bu yönden ayrılır.
 
 ## بَيَانُ الْبِنَاءِ وَالْجِدَارُ الْمُشْتَرَكُ | Yapının tarifi ve ortak duvar
-g: Duvarının üstüne yapı yapılmasına izin veren kişinin yapının ölçüsünü de söylemesi gerekir. Duvar ortaksa ortaklardan biri ona izinsiz çivi çakabilir mi?
+g: Bu ünite, duvar veya arsa üzerine yapı izninde nelerin belirtileceğini ve ortak duvarda hangi tasarrufların izne bağlı olduğunu anlatır.
 bs: Duvara yapıda ne söylenir?
 p: وَسَوَاءٌ كَانَ الْإِذْنُ بِعِوَضٍ أَوْ بِغَيْرِهِ يُشْتَرَطُ بَيَانُ قَدْرِ الْمَوْضِعِ الْمَبْنِيِّ عَلَيْهِ طُولًا وَعَرْضًا، وَسَمْكِ الْجُدْرَانِ وَكَيْفِيَّتِهَا وَكَيْفِيَّةِ السَّقْفِ الْمَحْمُولِ عَلَيْهَا.
 t: İzin bedelli olsun, bedelsiz olsun; üzerine yapılacak yerin boy ve en olarak miktarını, duvarların yüksekliğini ve nasıl olduğunu, onlara binecek tavanın nasıl olduğunu söylemek şarttır.
 k: Yükün ağırlığı bunlara göre değişir: Duvar içi boş mu dolu mu, tavan kemer mi ahşap mı, bilinmelidir. Malzemenin ağırlığını söylemek esah olana göre şart değildir; malzemeyi görmek tarif yerine geçer.[^1][^2]
+k: Yapılacak yerin duvarın hangi kısmı olduğu da gösterilir.[^1] Belirtme şartı âriyette, kirada ve satışta aynıdır; çünkü taşıyan duvardır, yükün niteliği duvarın sahibi için her üç akitte de önem taşır.[^1]
 mh: Duvarın yüksekliğine semk denir; boyu bir köşeden ötekine uzanan, eni iki yüzü arasındaki ölçüdür.
 ky: مغ 3/181 | ağırlık, görme
 ky: تح 5/213 | ağırlık, görme
@@ -5663,6 +5680,7 @@ bs: Arsaya yapıda
 p: وَلَوْ أَذِنَ فِي الْبِنَاءِ عَلَى أَرْضِهِ كَفَى بَيَانُ قَدْرِ مَحَلِّ الْبِنَاءِ.
 t: Arsasına yapı yapılmasına izin vermişse yapılacak yerin miktarını söylemek yeter.
 k: Toprak her şeyi taşır; burada yalnız yerin büyüklüğü önem taşır.[^1][^2][^3] Ezraî, temelin derinliğinin de söylenmesini uygun görür: Arsa sahibi altına mahzen kazmak isteyebilir, derin temel ona engel olur.[^1][^3]
+mh: Duvar ile arsa arasındaki bu ayrım, izin veren kişinin neye razı olduğunu açıkça bilmesi içindir. Duvarda bilinmezlik yükten, arsada ise yalnız yerin genişliğinden doğar.
 ky: مغ 3/182 | toprak, temel
 ky: تح 5/213 | toprak
 ky: تح 5/214 | toprak, temel
@@ -5672,6 +5690,8 @@ t: Ortak duvara cedîd kavle göre ortaklardan biri izinsiz kiriş koyamaz. İzn
 k: Kadîm kavle göre kiriş koyabilir; komşu duvarında olabiliyorsa ortak duvarda haydi haydi olur.[^1] Çakmak ve açmak, ortakların genelde esirgediği işlerdendir. Razı olacağını biliyorsa izin aranmaz.[^1][^2] Pencere izni para karşılığı olamaz; ışık ve hava satılmaz.[^1][^2] İzinle açılan pencereyi izinsiz kapatamaz.[^1]
 k: Yaslanmak sahibine zarar vermez; engellemesi yalnız inat olur. İmam (Fahreddin er-Râzî), el-Mahsûl’de bunda icmâ olduğunu söyler; İbn Hacer karşı görüşlerin yok sayıldığını belirtir.[^1][^3] “Zarar vermeyen” kaydını Nevevî eklemiştir.[^1][^4]
 k: Ortaklar duvarı bölüşebilir, ama yalnız rızayla; zorla bölmek kura gerektirir, kurada ise her birine karşı tarafın yanı çıkabilir.[^1]
+k: Duvarın toprağıyla yazıyı kurutmak gibi küçük tasarruflar da izin ister.[^1] Cedîd ile kadîm kavlin gerekçeleri, komşunun duvarındaki meselede geçen gerekçelerdir.[^1] Yaslanmanın izinle olacağını düşündüren sözler, zarar veren yaslanmaya yorulur.[^1]
+k: Bölüşme iki biçimde olabilir: Boyunca ikiye ayrılıp her biri kendi yanındaki yüzü alır veya enine kesilip her biri bir ucunu alır. Duvarın testereyle kesilmesi de çizgiyle işaretlenmesi de câizdir. Duvarı kaldırılmış boş yer ise düz olduğu ve kolay ayrıldığı için zorla da bölünebilir; boyunca bölünürse kura çekilmez, herkes kendi yanını alır.[^1][^5]
 tb: Ortak duvarda ne yapılabilir?
 | İş | Hüküm |
 | Kiriş koymak | Cedîd kavle göre izin gerekir |
@@ -5684,6 +5704,7 @@ ky: مغ 3/182 | kadîm, çakma, pencere, inat, kayıt, bölüşme
 ky: تح 5/214 | çakma, pencere
 ky: تح 5/215 | inat
 ky: نه 4/411 | kayıt
+ky: مغ 3/183 | boş yer kurasız bölünür
 oz: Duvara yapı izninde yapının ölçüsü ve biçimi söylenir.
 oz: Arsada yerin miktarı yeter.
 oz: Ortak duvara izinsiz çivi çakılmaz.
