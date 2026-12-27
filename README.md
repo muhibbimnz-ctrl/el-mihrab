@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Minhâcü’t-tâlibîn, 1. cilt (27 Aralık 2026, sw v1202)
+- İmam Nevevî'nin Şâfiî fıkhındaki ana metni; mukaddime, tahâret, namaz, cenaze, zekât, oruç, i‘tikâf ve hac: 277 ünite, 2423 dipnot, 1379 soru, 1105 temrin, PDF (1468 sayfa). Metin Muğni'l-muhtâc'taki harekeli nüshadan, üç nüsha ile karşılaştırılarak kuruldu; tam tercümesi var. Şerh Muğnî, Tuhfe ve Nihâye'den, sayfa numaralarıyla yazıldı; üç şârih ayrıldığında üçü de söylenir. İki okuması yapıldı. Bir hoca görmedi.
+- Kalan üç cilt (alışveriş, nikâh, cinâyetler ve yargı) hazırlanıyor. Nüsha farkları: `tools/medreseler/kaynak/minhactalib-notlar.txt`. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`. `medreseler-veri.js?v=70`, `medreseler.js?v=57`.
+
 ## el-Muhtâr ve el-İhtiyâr, 2. cüz (27 Aralık 2026, sw v1199)
 - Satış, şüf‘a, icâre, rehin, taksim, kadılık, kısıtlama, izinli köle, zorlama, dava, ikrar, şahitlik, vekâlet ve kefâlet: 112 ünite, 1054 dipnot, 448 soru, 448 temrin, PDF (1068 sayfa). Kitap şimdi 207 ünite. İki okuması yapıldı; bir hoca görmedi. 1. cüzde birkaç yazım birleştirildi, PDF'i yenilendi. `medreseler-veri.js?v=68`.
 - Kalan üç cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
@@ -37,6 +41,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
 - 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
 - Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
+## Fethu bâbi'l-inâye: Cinâyât, diyetler, ikrah, hacir ve vasiyet; kitap tamam (27 Aralık 2026, sw v1203)
+- Basılı 3. cilt s. 314–448: 109 ünite daha (toplam 783 ünite, 4576 dipnot), PDF `fethbab-15.pdf`; iki okuması yapıldı. Bir hoca görmedi.
+- `fethbab-14.pdf` yenilendi: s. 314'ün başındaki, silah satışına dair son paragraf eklendi. Basılı üç cilt böylece tamamlandı; nüsha farkları `tools/medreseler/kaynak/fethbab/notlar.txt`.
 
 ## Fethu bâbi'l-inâye: Hudûd, hırsızlık ve cihad (27 Aralık 2026, sw v1200)
 - Basılı 3. cilt s. 194–313: 100 ünite daha (toplam 674 ünite, 4215 dipnot), PDF `fethbab-14.pdf`; iki okuması yapıldı. Bir hoca görmedi.
