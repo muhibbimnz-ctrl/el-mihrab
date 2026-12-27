@@ -377,42 +377,42 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-103 | Konuşmamaya yemin; vekilin işi | 2/286–289 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-104 | Konuşmanın sınırı, gün ve gece, izafet ve vakitler | 2/289–291 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-105 | İlk ve son köle, müjde, kefâret niyeti ve “için” harfi | 2/291–296 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 2-106 | Satış: mânâsı, meşruiyeti ve lafızları | 2/296–298 | evet | yapılmadı | yapılmadı |
-| 2-107 | Îcaptan dönme, akdin bağlayıcılığı ve meclis muhayyerliği | 2/298–301 | evet | yapılmadı | yapılmadı |
-| 2-108 | Satılanı ve semeni bilmek; yığın ve arşınla satış | 2/301–304 | evet | yapılmadı | yapılmadı |
-| 2-109 | Başağındaki buğdayı ve ağacındaki meyveyi satmak | 2/304–308 | evet | yapılmadı | yapılmadı |
-| 2-110 | Şart muhayyerliği: müddeti ve mülke tesiri | 2/308–312 | evet | yapılmadı | yapılmadı |
-| 2-111 | Muhayyerliğin kullanılması, düşmesi ve tayin muhayyerliği | 2/312–314 | evet | yapılmadı | yapılmadı |
-| 2-112 | Görme muhayyerliği | 2/314–319 | evet | yapılmadı | yapılmadı |
-| 2-113 | Ayıp muhayyerliği: ayıbın mânâsı ve ayıp sayılanlar | 2/319–323 | evet | yapılmadı | yapılmadı |
-| 2-114 | Geri vermenin mümkün olmaması: eksikliği istemek | 2/323–326 | evet | yapılmadı | yapılmadı |
-| 2-115 | Ayıp davası, ayıba rızâ ve iki malın birinde ayıp | 2/326–329 | evet | yapılmadı | yapılmadı |
-| 2-116 | Ayıptan berî olma şartı ve sütü biriktirilen hayvan | 2/329–331 | evet | yapılmadı | yapılmadı |
-| 2-117 | Bâtıl ve fâsit satış; mülk edinilmeyen ve aldanma bulunan şeyler | 2/331–334 | evet | yapılmadı | yapılmadı |
-| 2-118 | Müzâbene, muhâkale, arâyâ ve dokunmakla satış | 2/334–336 | evet | yapılmadı | yapılmadı |
-| 2-119 | Otlak, arı, insan ve domuz parçaları, meyte derisi, üst kat | 2/336–339 | evet | yapılmadı | yapılmadı |
-| 2-120 | Sattığını daha ucuza geri almak ve kapla tartma | 2/339–342 | evet | yapılmadı | yapılmadı |
-| 2-121 | Akdin gerektirmediği şart ve belirsiz vade | 2/342–344 | evet | yapılmadı | yapılmadı |
-| 2-122 | Fâsit satışın hükümleri; ölçülenin yeniden ölçülmesi | 2/344–347 | evet | yapılmadı | yapılmadı |
-| 2-123 | Mekruh satışlar ve yakınları birbirinden ayırmak | 2/347–350 | evet | yapılmadı | yapılmadı |
-| 2-124 | Artırmayla satış ve vefâ satışı | 2/350–351 | evet | yapılmadı | yapılmadı |
-| 2-125 | İkāle | 2/351–353 | evet | yapılmadı | yapılmadı |
-| 2-126 | Tevliye ve murâbaha | 2/353–355 | evet | yapılmadı | yapılmadı |
-| 2-127 | Ribânın mânâsı ve haramlığının delilleri | 2/355–358 | evet | yapılmadı | yapılmadı |
-| 2-128 | Ribânın illeti: miktar ve cins | 2/358–359 | evet | yapılmadı | yapılmadı |
-| 2-129 | Fazlalık ile vadenin haram olduğu yerler; hayvanla et | 2/359–362 | evet | yapılmadı | yapılmadı |
-| 2-130 | Un, yaş hurma, üzüm ve ıslatılmış buğday | 2/362–364 | evet | yapılmadı | yapılmadı |
-| 2-131 | Etler, sütler, sirkeler, ekmek ve susam | 2/364–367 | evet | yapılmadı | yapılmadı |
-| 2-132 | Efendi ile kölesi ve dârülharpte harbî ile ribâ | 2/367–367 | evet | yapılmadı | yapılmadı |
-| 2-133 | Menkulü teslim almadan satmak; semende tasarruf ve vade | 2/368–370 | evet | yapılmadı | yapılmadı |
-| 2-134 | Satışa kendiliğinden giren şeyler | 2/370–372 | evet | yapılmadı | yapılmadı |
-| 2-135 | Fudûlînin satışı | 2/373–375 | evet | yapılmadı | yapılmadı |
-| 2-136 | Selem: meşruluğu ve hangi mallarda olduğu | 2/375–377 | evet | yapılmadı | yapılmadı |
-| 2-137 | Selemin sahih olmadığı mallar | 2/377–379 | evet | yapılmadı | yapılmadı |
-| 2-138 | Selemin şartları | 2/379–382 | evet | yapılmadı | yapılmadı |
-| 2-139 | Selemde borç, tasarruf ve istisnâ‘ | 2/382–384 | evet | yapılmadı | yapılmadı |
-| 2-140 | Köpek satışı, zimmî ve saçılan dirhem | 2/384–386 | evet | yapılmadı | yapılmadı |
-| 2-141 | Sarf | 2/386–388 | evet | yapılmadı | yapılmadı |
+| 2-106 | Satış: mânâsı, meşruiyeti ve lafızları | 2/296–298 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-107 | Îcaptan dönme, akdin bağlayıcılığı ve meclis muhayyerliği | 2/298–301 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-108 | Satılanı ve semeni bilmek; yığın ve arşınla satış | 2/301–304 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-109 | Başağındaki buğdayı ve ağacındaki meyveyi satmak | 2/304–308 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-110 | Şart muhayyerliği: müddeti ve mülke tesiri | 2/308–312 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-111 | Muhayyerliğin kullanılması, düşmesi ve tayin muhayyerliği | 2/312–314 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-112 | Görme muhayyerliği | 2/314–319 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-113 | Ayıp muhayyerliği: ayıbın mânâsı ve ayıp sayılanlar | 2/319–323 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-114 | Geri vermenin mümkün olmaması: eksikliği istemek | 2/323–326 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-115 | Ayıp davası, ayıba rızâ ve iki malın birinde ayıp | 2/326–329 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-116 | Ayıptan berî olma şartı ve sütü biriktirilen hayvan | 2/329–331 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-117 | Bâtıl ve fâsit satış; mülk edinilmeyen ve aldanma bulunan şeyler | 2/331–334 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-118 | Müzâbene, muhâkale, arâyâ ve dokunmakla satış | 2/334–336 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-119 | Otlak, arı, insan ve domuz parçaları, meyte derisi, üst kat | 2/336–339 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-120 | Sattığını daha ucuza geri almak ve kapla tartma | 2/339–342 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-121 | Akdin gerektirmediği şart ve belirsiz vade | 2/342–344 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-122 | Fâsit satışın hükümleri; ölçülenin yeniden ölçülmesi | 2/344–347 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-123 | Mekruh satışlar ve yakınları birbirinden ayırmak | 2/347–350 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-124 | Artırmayla satış ve vefâ satışı | 2/350–351 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-125 | İkāle | 2/351–353 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-126 | Tevliye ve murâbaha | 2/353–355 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-127 | Ribânın mânâsı ve haramlığının delilleri | 2/355–358 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-128 | Ribânın illeti: miktar ve cins | 2/358–359 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-129 | Fazlalık ile vadenin haram olduğu yerler; hayvanla et | 2/359–362 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-130 | Un, yaş hurma, üzüm ve ıslatılmış buğday | 2/362–364 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-131 | Etler, sütler, sirkeler, ekmek ve susam | 2/364–367 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-132 | Efendi ile kölesi ve dârülharpte harbî ile ribâ | 2/367–367 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-133 | Menkulü teslim almadan satmak; semende tasarruf ve vade | 2/368–370 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-134 | Satışa kendiliğinden giren şeyler | 2/370–372 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-135 | Fudûlînin satışı | 2/373–375 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-136 | Selem: meşruluğu ve hangi mallarda olduğu | 2/375–377 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-137 | Selemin sahih olmadığı mallar | 2/377–379 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-138 | Selemin şartları | 2/379–382 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-139 | Selemde borç, tasarruf ve istisnâ‘ | 2/382–384 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-140 | Köpek satışı, zimmî ve saçılan dirhem | 2/384–386 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-141 | Sarf | 2/386–388 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-142 | Şüf‘anın mânâsı ve sahipleri | 2/389–391 | evet | yapılmadı | yapılmadı |
 | 2-143 | Şüf‘anın istenmesi | 2/391–394 | evet | yapılmadı | yapılmadı |
 | 2-144 | Şüf‘ada hüküm, semen ve ihtilaf | 2/394–396 | evet | yapılmadı | yapılmadı |
