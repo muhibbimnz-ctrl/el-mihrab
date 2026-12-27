@@ -1,353 +1,380 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 1-022
-## بَابُ الْأَذَانِ | Ezan bâbı
-g: Ezan, namaz vaktinin girdiğini belirli sözlerle bildirmektir. Bu ünitede ezanın ve kametin hükmü, sözleri, nasıl okunacağı, hangi namazlar için okunacağı ve ezan okuyanda aranan vasıflar anlatılır.
-bs: Ezanın hükmü ve sözleri
-p: بَابُ الْأَذَانِ وَهُوَ فِي اللُّغَةِ: مُطْلَقُ الْإِعْلَامِ، قَالَ تَعَالَى: ﴿وَأَذَانٌ مِنَ اللَّهِ وَرَسُولِهِ﴾. وَفِي الشَّرْعِ: الْإِعْلَامُ بِوَقْتِ الصَّلَاةِ بِأَلْفَاظٍ مَعْلُومَةٍ مَأْثُورَةٍ عَلَى صِفَةٍ مَخْصُوصَةٍ، وَهُوَ سُنَّةٌ مُحْكَمَةٌ.
-p: قَالَ أَبُو حَنِيفَةَ فِي قَوْمٍ صَلُّوا فِي الْمِصْرِ بِجَمَاعَةٍ بِغَيْرِ أَذَانٍ وَإِقَامَةٍ: خَالَفُوا السُّنَّةَ وَأَثِمُوا، وَقِيلَ: هُوَ وَاجِبٌ لِقَوْلِ مُحَمَّدٍ: لَوِ اجْتَمَعَ أَهْلُ بَلَدٍ عَلَى تَرْكِ الْأَذَانِ لَقَاتَلْتُهُمْ، وَذَلِكَ إِنَّمَا يَكُونُ عَلَى الْوَاجِبِ، وَالْجَمْعُ بَيْنَ الْقَوْلَيْنِ أَنَّ السُّنَّةَ الْمُؤَكَّدَةَ كَالْوَاجِبِ فِي الْإِثْمِ بِتَرْكِهَا، وَإِنَّمَا يُقَاتِلُ عَلَى تَرْكِهِ لِأَنَّهُ مِنْ خَصَائِصِ الْإِسْلَامِ وَشَعَائِرِهِ.
-p: (وَصِفَتُهُ مَعْرُوفَةٌ) وَهِيَ: اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، حَيَّ عَلَى الصَّلَاةِ حَيَّ عَلَى الصَّلَاةِ، حَيَّ عَلَى الْفَلَاحِ حَيَّ عَلَى الْفَلَاحِ، اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ.
-p: هَكَذَا حَكَى عَبْدُ اللَّهِ بْنُ زَيْدِ بْنِ عَبْدِ رَبِّهِ أَذَانَ النَّازِلِ مِنَ السَّمَاءِ، وَوَافَقَهُ عُمَرُ وَجَمَاعَةٌ مِنَ الصَّحَابَةِ، فَقَالَ لَهُ رَسُولُ اللَّهِ ﷺ: «عَلِّمْهُ بِلَالًا فَإِنَّهُ أَنْدَى مِنْكَ صَوْتًا» وَعَلَّمَهُ فَكَانَ يُؤَذِّنُ بِهِ. قَالَ: (وَلَا تَرْجِيعَ فِيهِ) لِأَنَّ الْجَمَاعَةَ الَّذِينَ رَوَوْا أَذَانَ النَّازِلِ مِنَ السَّمَاءِ الَّذِي هُوَ أَصْلُ الْأَذَانِ لَمْ يَرْوُوا التَّرْجِيعَ، وَأَيْضًا فَإِنَّهُمْ قَالْوا:
-p: ثُمَّ صَبَرَ هُنَيْهَةً ثُمَّ قَالَ مِثْلَ ذَلِكَ، وَزَادَ فِيهِ: قَدْ قَامَتِ الصَّلَاةُ مَرَّتَيْنِ، وَلَا تَرْجِيعَ فِي الْإِقَامَةِ إِجْمَاعًا، وَمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لَقَّنَ أَبَا مَحْذُورَةَ الْأَذَانَ وَأَمَرَهُ بِالتَّرْجِيعِ» فَإِنَّهُ كَانَ تَعْلِيمًا، وَالتَّعْلِيمُ غَالِبًا يَرْجِعُ فِيهِ لِلْحِفْظِ فَظَنَّهُ مِنَ الْأَذَانِ، وَالتَّرْجِيعُ أَنْ يَخْفِضَ صَوْتَهُ بِالشَّهَادَتَيْنِ أَوَّلًا، ثُمَّ يَرْفَعُ بِهِمَا صَوْتَهُ.
-t: Ezan bâbı. Ezan lügatte mutlak olarak bildirmektir. Allah Teâlâ “Allah ve Resûlü’nden bir bildiri” buyurmuştur. Şeriatta ise namaz vaktini, nakledilmiş belli lafızlarla ve özel bir şekilde bildirmektir. Ezan muhkem bir sünnettir.
-t: ¶Ebû Hanîfe, şehirde cemaatle ezansız ve kametsiz namaz kılan bir topluluk hakkında “Sünnete aykırı davrandılar ve günahkâr oldular” demiştir. Vâcip olduğu da söylenmiştir; çünkü Muhammed “Bir belde halkı ezanı terk etmekte birleşse onlarla savaşırdım” demiştir, bu ancak vâcip için olur. İki sözün birleştirilmesi şudur: Müekked sünnet, terkinden dolayı günahkâr olmakta vâcip gibidir. Terki yüzünden savaşılması ise İslâm’ın özelliklerinden ve alâmetlerinden olmasındandır.
-t: ¶{Şekli bilinmektedir.} O da şudur: Allah en büyüktür, Allah en büyüktür, Allah en büyüktür, Allah en büyüktür. Şahitlik ederim ki Allah’tan başka ilâh yoktur, şahitlik ederim ki Allah’tan başka ilâh yoktur. Şahitlik ederim ki Muhammed Allah’ın elçisidir, şahitlik ederim ki Muhammed Allah’ın elçisidir. Haydi namaza, haydi namaza. Haydi kurtuluşa, haydi kurtuluşa. Allah en büyüktür, Allah en büyüktür. Allah’tan başka ilâh yoktur.
-t: ¶Abdullah b. Zeyd b. Abdirabbih, gökten inenin ezanını böyle anlatmış, Ömer ve sahâbeden bir topluluk ona uymuştur. Allah’ın Resûlü ona “Onu Bilâl’e öğret, çünkü onun sesi seninkinden gürdür” buyurmuştur. O da öğretmiş, Bilâl onunla ezan okumuştur. Müellif dedi ki: {Ezanda tercî‘ yoktur.} Çünkü ezanın aslı olan, gökten inenin ezanını rivayet eden topluluk tercî‘i rivayet etmemiştir. Ayrıca şöyle demişlerdir:
-t: ¶“Sonra az bekledi, sonra onun gibisini söyledi, içine iki kere ‘Namaz başladı’ ekledi.” Kamette ise icmâ ile tercî‘ yoktur. Hz. Peygamber’in Ebû Mahzûre’ye ezanı telkin edip tercî‘i emrettiği rivayetine gelince, o öğretmek içindi. Öğretmekte ezberlensin diye söz çoğunlukla tekrarlanır; o da bunu ezandan sanmıştır. Tercî‘, iki şehâdeti önce alçak sesle söyleyip sonra ikisinde sesini yükseltmektir.
-k: Tercî‘i Şâfiî kabul eder, delili Ebû Mahzûre hadisidir. Meşhur rivayetlerde tercî‘ bulunmaz.[^1]
-kd: Fetva metni ezanı, terkinde vâcip gibi günah bulunan müekked sünnet sayar; beş farz için, kazada da böyledir.[^2] Tercî‘ mekruhtur.[^3][^4]
-dk: “Öğretmek içindi, o ezandan sandı” yorumunu İbn Kutluboğa kabul etmez. Ebû Dâvûd’un rivayetinde Ebû Mahzûre “Bana ezanın sünnetini öğret” der ve tercî‘ ona açıkça öğretilir. Ona göre en uygun olan, Ebû Mahzûre’den gelen tercî‘li ve tercî‘siz iki rivayetin çatıştığını söylemektir.[^5][^6] Sahâbeden rüyada ezanı görenler arasında Ebû Bekir’in de bulunduğunu bildiren rivayetin senedinde hakkında söz edilen bir râvi vardır.[^7][^8]
-or: 9:3 | واذان من الله ورسوله | “Ezan” burada bildirmek mânâsındadır.
-hd: abudawud | فَقُمْ مَعَ بِلَالٍ فَأَلْقِ عَلَيْهِ مَا رَأَيْتَ فَلْيُؤَذِّنْ بِهِ فَإِنَّهُ أَنْدَى صَوْتًا مِنْكَ | Abdullah b. Zeyd’in rüyasını anlattığı rivayettir. Ezanın sözleri buna dayanır.
-ky: هن 1/43 | Şâfiî’nin tercî‘ görüşü
-ky: رد 1/384 | ezanın hükmü
-ky: رد 1/386 | tercî‘in olmaması
-ky: رد 1/387 | tercî‘in kerâheti
-ky: عر 1/124 | yorumun itiraza uğraması
-ky: عر 1/125 | iki rivayetin çatışması
-ky: عر 1/122 | Ebû Bekir’in rüyası
-ky: عر 1/123 | senedi
-bs: Kamet; hangi namaz için okunur
-p: قَالَ: (وَالْإِقَامَةُ مِثْلُهُ ‹ف›، وَيَزِيدُ فِيهَا بَعْدَ الْفَلَاحِ قَدْ قَامَتِ الصَّلَاةُ مَرَّتَيْنِ) لِمَا رَوَيْنَا، وَلِمَا رُوِيَ عَنْ أَبِي مَحْذُورَةَ أَنَّهُ قَالَ: «عَلَّمَنِي رَسُولُ اللَّهِ ﷺ الْأَذَانَ خَمْسَ عَشْرَةَ كَلِمَةً، وَالْإِقَامَةَ سَبْعَ عَشْرَةَ كَلِمَةً» قَالَ أَئِمَّةُ الْحَدِيثِ: أَصَحُّ مَا رُوِيَ فِي ذَلِكَ حَدِيثُ أَبِي مَحْذُورَةَ.
-p: قَالَ: (وَهُمَا سُنَّتَانِ لِلصَّلَوَاتِ الْخَمْسِ وَالْجُمُعَةِ)؛ لِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ وَاظَبَ عَلَيْهِمَا فِيهَا، وَلِأَنَّ لَهَا أَوْقَاتًا مَعْلُومَةً، وَتُؤَدَّى فِي الْجَمَاعَاتِ فَتَحْتَاجُ إِلَى الْإِعْلَامِ وَلَا كَذَلِكَ غَيْرُهَا. قَالَ مُحَمَّدٌ: وَمَنْ صَلَّى فِي بَيْتِهِ بِغَيْرِ أَذَانٍ وَلَا إِقَامَةٍ جَازَ، وَإِنْ فَعَلَ فَحَسَنٌ. أَمَّا الْجَوَازُ فَرُوِيَ عَنِ ابْنِ عُمَرَ ذَلِكَ.
-p: وَعَنِ ابْنِ مَسْعُودٍ أَنَّهُ كَانَ يُصَلِّي فِي دَارِهِ بِغَيْرِ أَذَانٍ وَلَا إِقَامَةٍ وَيَقُولُ: يَجْزِينَا أَذَانُ الْمُقِيمِينَ حَوْلَنَا وَفِعْلُهُ أَفْضَلٌ لِأَنَّهُمَا أَذْكَارٌ تَتَعَلَّقُ بِالصَّلَاةِ كَغَيْرِهِ مِنَ الْأَذْكَارِ. قَالَ: (وَيَزِيدُ فِي أَذَانِ الْفَجْرِ بَعْدَ الْفَلَاحِ: الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ مَرَّتَيْنِ) لِمَا رُوِيَ: «أَنَّ بِلَالًا أَتَى بَابَ حُجْرَةِ رَسُولِ اللَّهِ ﷺ لِيُعْلِمَهُ بِصَلَاةِ الْفَجْرِ وَهُوَ رَاقِدٌ، فَقَالَ:
-p: الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ الصَّلَاةُ خَيْرٌ مِنَ النَّوْمِ، فَقَالَ ﷺ: مَا أَحْسَنَ هَذَا، اجْعَلْهُ فِي أَذَانِكَ»، وَتَوَارَثَتْهُ الْأُمَّةُ مِنْ لَدُنْ رَسُولِ اللَّهِ ﷺ إِلَى يَوْمِنَا هَذَا، وَلَا تَثْوِيبَ فِي غَيْرِ أَذَانِ الْفَجْرِ لِقَوْلِ بِلَالٍ: «قَالَ لِي رَسُولُ اللَّهِ ﷺ: يَا بِلَالُ ثَوِّبْ بِالْفَجْرِ وَلَا تُثَوِّبْ فِي غَيْرِهَا»، وَلِأَنَّ الْفَجْرَ وَقْتُ نَوْمٍ وَغَفْلَةٍ وَلَا كَذَلِكَ غَيْرُهَا.
-t: Müellif dedi ki: {Kamet de ezan ‹ف› gibidir; içine “Haydi kurtuluşa” sözünden sonra iki kere “Namaz başladı” ekler.} Bu, rivayet ettiğimiz sebepledir. Ebû Mahzûre’den de şöyle rivayet edilmiştir: “Allah’ın Resûlü bana ezanı on beş kelime, kameti on yedi kelime olarak öğretti.” Hadis imamları, bu konuda rivayet edilenlerin en sahihinin Ebû Mahzûre hadisi olduğunu söylemiştir.
-t: ¶Müellif dedi ki: {İkisi, beş vakit namaz ve cuma için sünnettir.} Çünkü Hz. Peygamber bunlarda ikisine devam etmiştir. Bir de bunların bilinen vakitleri vardır, cemaatle edâ edilirler, bildirmeye ihtiyaç duyulur; başkaları böyle değildir. Muhammed der ki: Evinde ezansız ve kametsiz kılanın namazı câizdir, okursa güzeldir. Câiz olması İbn Ömer’den rivayet edilmiştir.
-t: ¶İbn Mes‘ûd’un da evinde ezansız ve kametsiz kıldığı, “Çevremizde oturanların ezanı bize yeter” dediği rivayet edilmiştir. Okuması daha faziletlidir; çünkü ikisi, öbür zikirler gibi namaza bağlı zikirlerdir. Müellif dedi ki: {Sabah ezanında “Haydi kurtuluşa” sözünden sonra iki kere “Namaz uykudan hayırlıdır” ekler.} Çünkü rivayete göre Bilâl, sabah namazını bildirmek için Allah’ın Resûlü’nün odasının kapısına geldi, o uyuyordu. Bilâl
-t: ¶“Namaz uykudan hayırlıdır, namaz uykudan hayırlıdır” dedi. Hz. Peygamber “Bu ne güzel! Onu ezanına kat” buyurdu. Ümmet onu Allah’ın Resûlü’nden bugüne kadar devralmıştır. Sabah ezanından başkasında tesvîb yoktur. Çünkü Bilâl “Allah’ın Resûlü bana ‘Ey Bilâl! Sabahta tesvîb yap, başkasında yapma’ buyurdu” demiştir. Bir de sabah uyku ve gaflet vaktidir, başkası böyle değildir.
-k: **Harfler.** ‹ف› kametin sözlerinin ezandaki gibi ikişer olması: **Şâfiî** ayrılır.
-k: Şâfiî’ye göre kametin sözleri birer kere söylenir, yalnız “Namaz başladı” iki kere söylenir.[^1]
-kd: Fetva metni şehirde evinde kılan için, mescidi bulunan köyde de böyle, ezan ve kameti terk etmeyi mekruh saymaz. Yolcunun ikisini birden veya kameti terk etmesi mekruhtur; yalnız ezanı terk etmesi mekruh değildir.[^2][^3] Kadınların kıldığı namaz için ezan ve kamet sünnet değildir.[^4]
-dk: Ebû Mahzûre’nin “ezanı on beş kelime öğretti” rivayeti bulunamamıştır. İbn Mâce ve Tirmizî’de ezan on dokuz, kamet on yedi kelimedir; Tirmizî “hasen sahih” der. Hadis imamlarının “en sahihidir” dediği nakledilen söz de bulunamamıştır.[^5][^6] Buhârî ve Müslim’de Bilâl’e ezanı ikişer, kameti birer söylemesi emredildiği rivayeti vardır.[^6]
-dk: Bilâl’in “başkasında yapma” hadisini Tirmizî rivayet etmiş, râvisinin kuvvetli olmadığını söylemiştir.[^7]
-hd: tirmidhi | عَلَّمَهُ الْأَذَانَ تِسْعَ عَشْرَةَ كَلِمَةً وَالْإِقَامَةَ سَبْعَ عَشْرَةَ كَلِمَةً | Ebû Mahzûre’nin rivayetidir. Kametin on yedi kelime oluşu Hanefîlerin görüşüne uyar.
-ky: هن 1/43 | Şâfiî’ye göre kamet
-ky: رد 1/394 | yolcunun terk etmesi
-ky: رد 1/395 | evinde kılan
-ky: رد 1/391 | kadınların namazı
-ky: عر 1/127 | kelime sayısı
-ky: عر 1/128 | “en sahih” sözü; Enes hadisi
-ky: عر 1/131 | senedi
-bs: Ezanın okunuşu
-p: وَعَنْ أَبِي يُوسُفَ: لَا بَأْسَ بِذَلِكَ لِلْأُمَرَاءِ؛ لِأَنَّ عُمَرَ لَمَّا وَلِيَ الْخِلَافَةَ نَصَبَ مَنْ يُعْلِمُهُ بِأَوْقَاتِ الصَّلَوَاتِ؛ قِيلَ: وَكَذَلِكَ الْقَاضِي وَالْمُفْتِي وَكُلُّ مَنْ يَشْتَغِلُ بِأُمُورِ الْمُسْلِمِينَ؛ وَقِيلَ: فِي زَمَانِنَا يُثَوِّبُ فِي الصَّلَوَاتِ كُلِّهَا لِظُهُورِ التَّوَانِي فِي الْأُمُورِ الدِّينِيَّةِ، وَالتَّثْوِيبُ: زِيَادَةُ الْإِعْلَامِ بَيْنَ الْأَذَانِ وَالْإِقَامَةِ بِمَا يَتَعَارَفُهُ أَهْلُ كُلِّ بَلْدَةٍ. قَالَ: (وَيُرَتِّلُ الْأَذَانَ وَيَحْدُرُ الْإِقَامَةَ) بِذَلِكَ أَمَرَ رَسُولُ اللَّهِ ﷺ بِلَالًا.
-p: (وَيَسْتَقْبِلُ بِهِمَا الْقِبْلَةَ) لِحَدِيثِ النَّازِلِ مِنَ السَّمَاءِ فَإِنَّهُ اسْتَقْبَلَ بِهِمَا الْقِبْلَةَ. (وَيَجْعَلُ أُصْبُعَيْهِ فِي أُذُنَيْهِ) بِذَلِكَ أَمَرَ رَسُولُ اللَّهِ بِلَالًا وَقَالَ: «إِنَّهُ أَنْدَى لِصَوْتِكَ». (وَيُحَوِّلُ وَجْهَهُ يَمِينًا وَشِمَالًا بِالصَّلَاةِ وَالْفَلَاحِ) وَقَدَمَاهُ مَكَانَهُمَا هَكَذَا نُقِلَ مِنْ فِعْلِ بِلَالٍ، وَلِأَنَّهُ خِطَابٌ لِلنَّاسِ فَيُوَاجِهُهُمْ بِهِ، وَمَا عَدَا ذَلِكَ تَكْبِيرٌ وَتَهْلِيلٌ. قَالَ: (وَيَجْلِسُ بَيْنَ الْأَذَانِ وَالْإِقَامَةِ إِلَّا فِي الْمَغْرِبِ)
-p: وَقَالَا: يَجْلِسُ فِي الْمَغْرِبِ جِلْسَةً خَفِيفَةً؛ لِأَنَّ الْفَصْلَ بَيْنَهُمَا سُنَّةٌ فِي سَائِرِ الصَّلَوَاتِ، إِلَّا أَنَّهُ يَكْتَفِي فِي الْمَغْرِبِ بِالْجِلْسَةِ الْخَفِيفَةِ تَحَرُّزًا عَنِ التَّأْخِيرِ. وَلِأَبِي حَنِيفَةَ أَنَّ الْمُسْتَحَبَّ الْمُبَادَرَةُ وَفِي الْجِلْسَةِ التَّأْخِيرُ، وَالْفَصْلُ يَحْصُلُ بِالسُّكُوتِ بَيْنَهُمَا مِقْدَارَ ثَلَاثِ آيَاتٍ، وَهُوَ رِوَايَةُ الْحَسَنِ عَنْهُ، وَكَذَلِكَ يَحْصُلُ بِاخْتِلَافِ الْمَوْقِفِ وَالنَّغَمَةِ. (وَيُكْرَهُ التَّلْحِينُ فِي الْأَذَانِ) لِأَنَّهُ بِدْعَةٌ.
-t: Ebû Yûsuf’tan, emîrler için bunda sakınca olmadığı nakledilmiştir; çünkü Ömer halife olunca kendisine namaz vakitlerini bildirecek birini görevlendirmiştir. “Kadı, müftü ve müslümanların işleriyle uğraşan herkes de böyledir” denmiştir. “Zamanımızda din işlerinde gevşeklik görüldüğünden bütün namazlarda tesvîb yapılır” da denmiştir. Tesvîb, ezan ile kamet arasında, her belde halkının âdet edindiği bir şeyle bildirmeyi artırmaktır. Müellif dedi ki: {Ezanı ağır ağır, kameti hızlı okur.} Allah’ın Resûlü Bilâl’e bunu emretmiştir.
-t: ¶{İkisinde kıbleye yönelir}; çünkü gökten inen, hadisinde ikisinde kıbleye yönelmiştir. {İki parmağını kulaklarına koyar}; Allah’ın Resûlü Bilâl’e bunu emretmiş ve “Bu, sesini daha gür yapar” buyurmuştur. {“Haydi namaza” ve “Haydi kurtuluşa”ta yüzünü sağa ve sola çevirir}; ayakları yerinde kalır. Bilâl’in işi böyle nakledilmiştir. Bir de bu, insanlara hitaptır, onlara yüzünü döner; bunun dışındakiler tekbir ve tehlildir. Müellif dedi ki: {Akşam dışında ezan ile kamet arasında oturur.}
-t: ¶İkisi der ki: Akşamda hafifçe oturur. Çünkü öbür namazlarda ikisinin arasını ayırmak sünnettir; ancak akşamda geciktirmekten sakınmak için hafif oturuşla yetinilir. Ebû Hanîfe’nin delili şudur: Akşamda müstehap olan acele etmektir, oturmakta ise gecikme vardır. Ayırma, üç âyet kadar susmakla olur; bu, Hasan’ın ondan rivayetidir. Durulan yerin ve sesin değişmesiyle de olur. {Ezanda telhîn mekruhtur}; çünkü bid‘attır.
-k: Muhammed, emîr için ayrıca haber vermeyi uygun görmemiştir; çünkü cemaat işinde insanlar birdir.[^1] Sabahtaki tesvîb, sahâbeden sonra Kûfe âlimlerinin, insanların hâli değiştiği için koyduğu bir uygulamadır.[^2]
-k: Parmakları kulağa koymak asıl sünnetlerden değildir; yapmayan da güzel yapmıştır.[^2]
-kd: Fetva metninde tesvîb bütün namazlarda herkes içindir.[^3] Oturma süresi, cemaate devam edenlerin gelmesine yetecek kadardır, müstehap vakit de gözetilir. Akşamda ayakta kısa üç âyet kadar susar; ezanla kameti bitiştirmek icmâ ile mekruhtur.[^3][^4]
-kd: Telhîn, ezanın sözlerini değiştirecek şekilde nağme yapmaktır, helâl değildir. Söz değişmeden sesi güzelleştirmek güzeldir.[^5]
-dk: Ezanı ağır, kameti hızlı okuma hadisini Tirmizî rivayet etmiş ve zayıf saymıştır.[^6] Parmakları kulağa koymayı emreden hadisin râvileri bilinmez; fakat Tirmizî, Bilâl’in ezan okurken parmaklarının kulaklarında olduğunu “hasen sahih” diyerek rivayet eder.[^7]
-ky: هن 1/44 | Muhammed’in görüşü
-ky: هن 1/43 | tesvîbin çıkışı; parmaklar
-ky: رد 1/389 | tesvîb ve oturmak
-ky: رد 1/390 | akşamda susmak
-ky: رد 1/387 | telhîn
-ky: عر 1/131 | ağır ve hızlı okumak
-ky: عر 1/132 | parmaklar
-bs: Ne zaman kalkılır; kaza için ve vaktinden önce ezan
-p: (وَإِذَا قَالَ: حَيَّ عَلَى الصَّلَاةِ قَامَ الْإِمَامُ وَالْجَمَاعَةُ) إِجَابَةً لِلدُّعَاءِ. (وَإِذَا قَالَ: قَدْ قَامَتِ الصَّلَاةُ كَبَّرُوا) تَصْدِيقًا لَهُ، إِذْ هُوَ أَمِينُ الشَّرْعِ. وَعَنْ أَبِي يُوسُفَ: لَا يُكَبِّرُوا حَتَّى يَفْرُغَ لِيُدْرِكَ الْمُؤَذِّنُ تَكْبِيرَةَ الْإِحْرَامِ. (وَإِذَا كَانَ الْإِمَامُ غَائِبًا أَوْ هُوَ الْمُؤَذِّنُ لَا يَقُومُونَ حَتَّى يَحْضُرَ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا تَقُومُوا حَتَّى تَرَوْنِي قُمْتُ مَقَامِي» وَلِأَنَّهُ لَا فَائِدَةَ فِي الْقِيَامِ.
-p: (وَيُؤَذِّنُ لِلْفَائِتَةِ وَيُقِيمُ) هَكَذَا فَعَلَ رَسُولُ اللَّهِ ﷺ حِينَ فَاتَتْهُ صَلَاةُ الصُّبْحِ لَيْلَةَ التَّعْرِيسِ. قَالَ: (وَلَا يُؤَذِّنُ لِصَلَاةٍ قَبْلَ دُخُولِ وَقْتِهَا) لِأَنَّهُ شُرِعَ لِلْإِعْلَامِ بِالْوَقْتِ وَفِي ذَلِكَ تَضْلِيلٌ، وَإِنْ أَذَّنَ أَعَادَ. وَقَالَ أَبُو يُوسُفَ: لَا يُعِيدُ فِي الْفَجْرِ خَاصَّةً؛ لِأَنَّ بِلَالًا كَانَ يُؤَذِّنُ بِلَيْلٍ.
-p: وَلَنَا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِبِلَالٍ: «لَا تُؤَذِّنْ حَتَّى يَسْتَبِينَ لَكَ الْفَجْرُ هَكَذَا وَمَدَّ يَدَهُ عَرْضًا»، وَأَذَانُ بِلَالٍ لَمْ يَكُنْ لِلصَّلَاةِ، لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِنَّ بِلَالًا يُؤَذِّنُ بِلَيْلٍ لِيَرْكَعَ قَائِمُكُمْ، وَيُوقِظَ نَائِمَكُمْ، وَيَتَسَحَّرَ صِائِمُكُمْ»، وَالْكَلَامُ فِي الْأَذَانِ لِلصَّلَاةِ. قَالَ: (وَلَا يَتَكَلَّمُ فِي الْأَذَانِ وَالْإِقَامَةِ) وَلَا يَرُدُّ السَّلَامَ؛ لِأَنَّهُ يُخِلُّ بِالتَّعْظِيمِ وَيُغَيِّرُ النَّظْمَ.
-t: {Müezzin “Haydi namaza” deyince imam ve cemaat kalkar}; çağrıya cevap olsun diye. {“Namaz başladı” deyince tekbir alırlar}; onu doğrulamak için, çünkü o şeriatın emînidir. Ebû Yûsuf’tan: Müezzin iftitah tekbirine yetişsin diye bitirinceye kadar tekbir almazlar. {İmam orada yoksa veya müezzin kendisi ise gelinceye kadar kalkmazlar.} Çünkü Hz. Peygamber “Beni yerimde durmuş görmedikçe kalkmayın” buyurmuştur; bir de kalkmanın faydası yoktur.
-t: ¶{Geçmiş namaz için ezan ve kamet okur.} Allah’ın Resûlü, gece konaklayıp sabah namazını kaçırdığında böyle yapmıştır. Müellif dedi ki: {Hiçbir namaz için vakti girmeden ezan okunmaz.} Çünkü o, vakti bildirmek için konmuştur; bunda ise yanıltmak vardır. Okursa yeniden okur. Ebû Yûsuf der ki: Yalnız sabahta yeniden okumaz; çünkü Bilâl geceleyin ezan okurdu.
-t: ¶Bizim delilimiz, Hz. Peygamber’in Bilâl’e “Fecir sana şöyle belli oluncaya kadar ezan okuma” buyurup elini enine uzatmasıdır. Bilâl’in ezanı namaz için değildi. Çünkü Hz. Peygamber “Bilâl geceleyin ezan okur; namazda olanınız rükûa varsın, uyuyanınız uyansın, oruç tutacak olanınız sahur yesin diye” buyurmuştur. Söz ise namaz için okunan ezandadır. Müellif dedi ki: {Ezanda ve kamette konuşmaz}, selâm da almaz; çünkü bu, saygıyı bozar ve sözün düzenini değiştirir.
-k: Birkaç namazı kazaya kalan kimse ilki için ezan ve kamet okur. Kalanlarda serbesttir: isterse ikisini de okur, isterse yalnız kametle yetinir; çünkü ezan hazır olmayanı çağırmak içindir.[^1]
-kd: Kaza ezanı cemaatle veya kırda yüksek sesle okunur; evinde tek başına kılan sesini yükseltmez. Mescitte kaza namazı için okumak ise sünnet değildir; insanları şaşırtır.[^2][^3] Ezan arasında konuşan kimse ezanı yeniden okur.[^4]
-kd: Ezanı işiten kimsenin, ezan sözlerini müezzinle birlikte söyleyerek cevap vermesi fetva metninde vâciptir. “Haydi namaza” ve “Haydi kurtuluşa” sözlerinde ise güç ve kuvvetin ancak Allah ile olduğunu söyler. Hulvânî’ye göre dille cevap menduptur, vâcip olan cemaate yürümektir.[^5][^6]
-dk: “Fecir sana şöyle belli oluncaya kadar ezan okuma” hadisini Ebû Dâvûd rivayet etmiştir; senedi kopuktur, râvisi Şeddâd bilinmez. Beyhakī’nin aynı mânâdaki rivayetinin râvileri güvenilirdir.[^7]
-hd: bukhari | لَا تَقُومُوا حَتَّى تَرَوْنِي وَعَلَيْكُمُ السَّكِينَةُ | Ebû Katâde’nin rivayetidir. İmam gelmeden kalkılmayacağını bildirir.
-hd: abudawud | لَا تُؤَذِّنْ حَتَّى يَسْتَبِينَ لَكَ الْفَجْرُ هَكَذَا وَمَدَّ يَدَيْهِ عَرْضًا | Bilâl’e söylenmiştir. Ebû Dâvûd, Şeddâd’ın Bilâl’e yetişmediğini ekler.
-ky: هن 1/44 | birkaç kaza namazı
-ky: رد 1/390 | kaza ezanı
-ky: رد 1/391 | mescitte kaza
-ky: رد 1/389 | ezanda konuşmak
-ky: رد 1/396 | ezana cevap
-ky: رد 1/397 | cevap sözleri
-ky: عر 1/136 | fecirden önce ezan hadisi
-bs: Abdestsiz ezan ve müezzinin vasıfları
-p: (وَيُؤَذِّنُ وَيُقِيمُ عَلَى طَهَارَةٍ) لِأَنَّهُ ذِكْرٌ، فَتُسْتَحَبُّ فِيهِ الطَّهَارَةُ كَالْقُرْآنِ، فَإِذَا أَذَّنَ عَلَى غَيْرِ وُضُوءٍ جَازَ لِحُصُولِ الْمَقْصُودِ وَيُكْرَهُ، وَقِيلَ: لَا يُكْرَهُ، وَقِيلَ: لَا تُكْرَهُ الْإِقَامَةُ أَيْضًا؛ وَالصَّحِيحُ أَنَّهَا تُكْرَهُ؛ لِئَلَّا يُفْصَلَ بَيْنَ الْإِقَامَةِ وَالصَّلَاةِ، وَإِنْ أَذَّنَ وَأَقَامَ عَلَى غَيْرِ وُضُوءٍ لَا يُعِيدُ،
-p: وَيُسْتَحَبُّ إِعَادَةُ أَذَانِ الْجُنُبِ وَالصَّبِيِّ الَّذِي لَا يَعْقِلُ وَالْمَجْنُونِ وَالسَّكْرَانِ وَالْمَرْأَةِ لِيَقَعَ عَلَى الْوَجْهِ الْمَسْنُونِ، وَلَا تُعَادُ الْإِقَامَةُ لِأَنَّ تَكْرَارَهَا غَيْرُ مَشْرُوعٍ، وَيُكْرَهُ الْأَذَانُ قَاعِدًا لِأَنَّهُ خِلَافُ الْمُتَوَارَثِ، وَكَرِهَ أَبُو حَنِيفَةَ أَنْ يَكُونَ الْمُؤَذِّنُ فَاجِرًا، أَوْ يَأْخُذَ عَلَى الْأَذَانِ أَجْرًا، وَيُسْتَحَبُّ أَنْ يَكُونَ الْمُؤَذِّنُ صَالِحًا تَقَيًّا عَالِمًا بِالسُنَّةِ وَأَوْقَاتِ الصَّلَوَاتِ، مُوَاظِبًا عَلَى ذَلِكَ، وَاللَّهُ أَعْلَمُ.
-t: {Ezanı ve kameti temiz olarak okur.} Çünkü bu bir zikirdir; Kur’an gibi, onda temizlik müstehaptır. Abdestsiz ezan okursa maksat hâsıl olduğundan câizdir, mekruhtur; mekruh olmadığı da söylenmiştir. “Kamet de mekruh değildir” denmiştir. Sahih olan kametin mekruh olmasıdır; kamet ile namazın arası ayrılmasın diye. Abdestsiz ezan ve kamet okursa yeniden okumaz.
-t: ¶Cünübün, aklı ermeyen çocuğun, mecnunun, sarhoşun ve kadının ezanını yeniden okumak müstehaptır; sünnete uygun olsun diye. Kamet yeniden okunmaz, çünkü tekrarı meşrû değildir. Oturarak ezan okumak mekruhtur; çünkü devralınana aykırıdır. Ebû Hanîfe, müezzinin fâcir olmasını veya ezandan ücret almasını mekruh görmüştür. Müezzinin sâlih, takvâ sahibi, sünneti ve namaz vakitlerini bilen, buna devam eden biri olması müstehaptır. Allah en iyisini bilir.
-k: Ezanın namaza bir yönden benzerliği vardır. Bu yüzden iki hadesin ağır olanından, yani cünüplükten temizlenmek aranır; hafif olanından aranmaz.[^1]
-kd: Fetva metnine göre abdestsizin ezanı mekruh değildir, kameti mekruhtur; cünübün ezanı da kameti de mekruhtur.[^2] Bulûğa yaklaşmış çocuğun, kölenin, âmânın ve bedevînin ezanı kerâhetsiz câizdir.[^3][^2] Mecnunun, bunağın ve aklı ermeyen çocuğun ezanı hiç sahih olmaz diyen de vardır.[^4]
-ky: هن 1/44 | cünüplüğün ayrılması
-ky: رد 1/392 | cünübün ve abdestsizin ezanı
-ky: رد 1/391 | çocuğun ve kölenin ezanı
-ky: رد 1/393 | sahih olmayan ezan
-oz: Ezan ve kamet beş vakit namaz ve cuma için müekked sünnettir.
-oz: Ezanda tercî‘ yoktur; kamet ezan gibidir, içine iki kere “Namaz başladı” eklenir.
-oz: Ezan ağır, kamet hızlı okunur; ikisinde kıbleye dönülür.
-oz: Vakti girmeden okunan ezan yeniden okunur; Ebû Yûsuf sabahı bunun dışında tutar.
-oz: Ezan ve kamet temiz olarak okunur; abdestsiz kamet mekruhtur.
-al: Ezan vaktinden beş dakika önce okunsa ne yapılır? | Vakit girince yeniden okunur.
-al: Evde tek başına kılan kamet getirmese namazı olur mu? | Olur; mahallenin ezanı yeter, okuması daha faziletlidir.
-al: Üç kaza namazını art arda kılan kaç kere ezan okur? | Birincisi için ezan ve kamet okur; öbürlerinde yalnız kamet yeter.
-al: Müezzin ezan arasında selâm alsa ne olur? | Mekruhtur; fetva metnine göre ezanı baştan okur.
-s: Tercî‘ nedir? | İki şehâdeti önce alçak, sonra yüksek sesle söylemek | Ezanı iki kere okumak | Yüzü sağa sola çevirmek | Kameti ağır okumak || Hanefîlere göre ezanda yoktur.
-s: “Namaz uykudan hayırlıdır” hangi ezana eklenir? | Sabah | Yatsı | Akşam | Cuma || Sabah uyku ve gaflet vaktidir.
-s: Ebû Hanîfe akşamda ezanla kametin arasını neyle ayırır? | Üç âyet kadar susmakla | Oturmakla | İki rekât namazla | Duayla || Oturmak akşamı geciktirir.
-s: Cemaat ne zaman kalkar? | “Haydi namaza” denince | Ezan başlayınca | Kamet bitince | Tekbirden sonra || İmam mescitte ise böyledir.
-s: Abdestsiz kamet niçin mekruhtur? | Kamet ile namazın arası ayrıldığı için | Ses kısıldığı için | Kıble kaçırıldığı için | Vakit çıktığı için || Abdest almaya gitmesi gerekir.
+# 1-036
+## بَابُ النَّوَافِلِ: السُّنَنُ الرَّوَاتِبُ | Nâfileler bâbı: vakit namazlarının sünnetleri
+g: Nafile, farz ve vâcip dışında kılınan namazdır. Bunların bir kısmı farzlara bağlı müekked sünnetlerdir, bir kısmı müstehaptır. Bu ünitede farzların önünde ve ardında kılınanlar anlatılır.
+bs: On iki rekât müekked sünnet
+p: (بَابُ النَّوَافِلِ) عَنْ أُمِّ حَبِيبَةَ وَعَائِشَةَ وَأَبِي هُرَيْرَةَ وَأَبِي مُوسَى الْأَشْعَرِيِّ وَابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمْ قَالُوا: قَالَ رَسُولُ اللَّهِ ﷺ: («مَنْ ثَابَرَ عَلَى ثِنْتَيْ عَشْرَةَ رَكْعَةً فِي الْيَوْمِ وَاللَّيْلَةِ بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ: رَكْعَتَيْنِ قَبْلَ الْفَجْرِ، وَأَرْبَعًا قَبْلَ الظُّهْرِ، وَرَكْعَتَيْنِ بَعْدَهَا، وَرَكْعَتَيْنِ بَعْدَ الْمَغْرِبِ، وَرَكْعَتَيْنِ بَعْدَ الْعِشَاءِ».)
+p: فَهَذِهِ مُؤَكَّدَاتٌ لَا يَنْبَغِي تَرْكُهَا، فَقَدْ «قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي رَكْعَتَيِ الْفَجْرِ: صَلُّوهمَا وَلَوْ أَدْرَكَتْكُمُ الْخَيْلُ»، وَقَالَ: «هُمَا خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا»، رَوَتْهُ عَائِشَةُ حَتَّى كَرِهَ أَنْ يُصَلِّيَهُمَا قَاعِدًا لِغَيْرِ عُذْرٍ. وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ تَرَكَ أَرْبَعًا قَبْلَ الظُّهْرِ لَمْ تَنَلْهُ شَفَاعَتِي».
+t: {Nâfileler bâbı.} Ümmü Habîbe, Âişe, Ebû Hüreyre, Ebû Mûsâ el-Eş‘arî ve İbn Ömer, Allah’ın Resûlü’nün şöyle buyurduğunu söylemiştir: {“Bir gün ve gecede on iki rekâta devam edene Allah cennette bir ev yapar: sabahtan önce iki, öğleden önce dört, ondan sonra iki, akşamdan sonra iki ve yatsıdan sonra iki rekât.”}
+t: ¶Bunlar pekiştirilmiş sünnetlerdir, terk edilmeleri uygun değildir. Hz. Peygamber sabahın iki rekâtı hakkında “Atlılar size yetişse de onları kılın” buyurmuştur. “Onlar dünyadan ve içindekilerden hayırlıdır” da buyurmuştur; bunu Âişe rivayet etmiştir. Öyle ki özürsüz oturarak kılması mekruhtur. Hz. Peygamber “Öğleden önceki dördü terk edene şefaatim ulaşmaz” buyurmuştur.
+k: Öğleden önceki dört rekât Hanefîlere göre tek selâmla kılınır; Şâfiî bunda ayrılır.[^1]
+kd: Fetva metnine göre sünnetlerin en kuvvetlisi sabahınkidir, sonra esah olan görüşte öğleden önceki dört rekât gelir. Cumadan önce ve sonra dörder rekât da müekkeddir.[^2][^3] Sünnetleri hak bilerek terk eden günahkâr, hak bilmeyen ise kâfir olur.[^4] Farzdan sonraki sünnetler eksiği tamamlamak içindir.[^5]
+dk: Sabah sünneti hakkında Ebû Dâvûd’daki lafız “Atlılar sizi kovalasa da onu bırakmayın” şeklindedir; senedinde güvenilirliği tartışılan bir râvi vardır.[^6] “Şefaatim ulaşmaz” hadisi bulunamamıştır. İbn Kutluboğa onun söylenmiş olmasını uzak görür: şefaatten mahrumiyet ağır bir tehdittir, nafilenin terki için olmaz.[^7]
+hd: abudawud | مَنْ صَلَّى فِي يَوْمٍ ثِنْتَيْ عَشْرَةَ رَكْعَةً تَطَوُّعًا بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ | Ümmü Habîbe’nin rivayetidir. On iki rekâtın faziletini bildirir.
+hd: muslim | رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا | Hz. Âişe’nin rivayetidir. Sabah sünnetinin yerini gösterir.
+ky: هن 1/67 | tek selâm
+ky: رد 2/12 | müekked sünnetler
+ky: رد 2/14 | en kuvvetlisi
+ky: رد 2/21 | terkin hükmü
+ky: رد 2/13 | hikmeti
+ky: عر 1/256 | sabah sünneti hadisi
+ky: عر 1/257 | şefaat hadisi
+bs: Müstehap olanlar
+p: (وَيُسْتَحَبُّ أَنْ يُصَلِّيَ بَعْدَ الظُّهْرِ أَرْبَعًا) قَالَتْ أُمُّ حَبِيبَةَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: «مَنْ حَافَظَ عَلَى أَرْبَعِ رَكَعَاتٍ قَبْلَ الظُّهْرِ، وَأَرْبَعٍ بَعْدَهَا حَرَّمَهُ اللَّهُ عَلَى النَّارِ». (وَقَبْلَ الْعَصْرِ أَرْبَعًا) وَعَنْ أَبِي حَنِيفَةَ رَكْعَتَيْنِ، وَكُلُّ ذَلِكَ جَاءَ عَنْهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ.
+p: (وَبَعْدَ الْمَغْرِبِ سِتًّا) عَنْ أَبِي هُرَيْرَةَ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «مَنْ صَلَّى بَعْدَ الْمَغْرِبِ سِتَّ رَكَعَاتٍ لَمْ يَتَكَلَّمْ فِيمَا بَيْنَهُنَّ بشيءٍ عَدَلْنَ لَهُ عِبَادَةَ ثِنْتَيْ عَشْرَةَ سَنَةٍ»، وَقَدْ وَرَدَ فِي الْقِيَامِ بَعْدَ الْمَغْرِبِ فَضْلٌ كَثِيرٌ، وَقِيلَ هِيَ نَاشِئَةُ اللَّيْلِ وَتُسَمَّى صَلَاةُ الْأَوَّابِينَ، وَرَوَتْ عَائِشَةُ أَنَّهُ ﷺ قَالَ: «مَنْ صَلَّى بَعْدَ الْمَغْرِبِ عِشْرِينَ رَكْعَةً بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ».
+p: (وَقَبْلَ الْعِشَاءِ أَرْبَعًا) وَقِيلَ: رَكْعَتَيْنِ. (وَبَعْدَهَا أَرْبَعًا) وَقِيلَ: رَكْعَتَيْنِ، وَعَنْ عَائِشَةَ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «كَانَ يُصَلِّي قَبْلَ الْعِشَاءِ أَرْبَعًا، ثُمَّ يُصَلِّي بَعْدَهَا أَرْبَعًا ثُمَّ يَضْطَجِعُ».
+t: {Öğleden sonra dört rekât kılması müstehaptır.} Ümmü Habîbe der ki: Allah’ın Resûlü’nün “Öğleden önce dört, ondan sonra dört rekâta devam edeni Allah ateşe haram kılar” buyurduğunu işittim. {İkindiden önce dört rekât kılar.} Ebû Hanîfe’den iki rekât da rivayet edilmiştir. Hepsi Hz. Peygamber’den gelmiştir.
+t: ¶{Akşamdan sonra altı rekât kılar.} Ebû Hüreyre’den: Allah’ın Resûlü “Akşamdan sonra altı rekât kılıp aralarında bir şey konuşmayana, on iki yıllık ibadete denk tutulur” buyurmuştur. Akşamdan sonra namaz kılmak hakkında çok fazilet gelmiştir. “Gece kalkışı budur” denmiştir; ona evvâbîn (Allah’a dönenler) namazı denir. Âişe, Hz. Peygamber’in “Akşamdan sonra yirmi rekât kılana Allah cennette bir ev yapar” buyurduğunu rivayet etmiştir.
+t: ¶{Yatsıdan önce dört rekât kılar}, “iki rekât” da denmiştir. {Ondan sonra dört rekât kılar}, “iki rekât” da denmiştir. Âişe’den: Hz. Peygamber yatsıdan önce dört rekât kılar, sonra ardından dört rekât kılar, sonra uzanırdı.
+k: Yatsıdan önceki dört rekâta devam edildiği nakledilmediğinden müekked değil müstehaptır.[^1]
+kd: Fetva metninde akşamdan sonraki altı rekât bir, iki veya üç selâmla kılınabilir; bir selâm daha sürekli ve daha zordur. Müekked iki rekât bu müstehabın içinde sayılır mı sorusuna İbnü’l-Hümâm “sayılır” der.[^2][^3]
+dk: Akşamdan sonraki altı rekât hadisinin râvisini Buhârî zayıf saymıştır.[^4] Yirmi rekât hadisinin râvisi için Ebû Hâtim “yalancı” demiştir.[^5] Yatsıdan sonra dört rekât Ebû Dâvûd’da Hz. Âişe’den gelir; yatsıdan önceki dört için İbn Kutluboğa bir rivayet kaydetmez.[^5]
+hd: tirmidhi | مَنْ حَافَظَ عَلَى أَرْبَعِ رَكَعَاتٍ قَبْلَ الظُّهْرِ وَأَرْبَعٍ بَعْدَهَا حَرَّمَهُ اللَّهُ عَلَى النَّارِ | Ümmü Habîbe’nin rivayetidir. Tirmizî bu yolunu “sahih garîb” saymıştır.
+hd: abudawud | رَحِمَ اللَّهُ امْرَأً صَلَّى قَبْلَ الْعَصْرِ أَرْبَعًا | İbn Ömer’in rivayetidir. İkindi sünnetinin delilidir.
+hd: tirmidhi | مَنْ صَلَّى بَعْدَ الْمَغْرِبِ سِتَّ رَكَعَاتٍ لَمْ يَتَكَلَّمْ فِيمَا بَيْنَهُنَّ بِسُوءٍ | Ebû Hüreyre’nin rivayetidir. Lafzında “kötü bir şey konuşmayana” geçer; senedi zayıftır.
+ky: هن 1/67 | yatsıdan önceki dört
+ky: رد 2/13 | altı rekâtın selâmı
+ky: رد 2/14 | müekkedin içinde sayılması
+ky: عر 1/260 | altı rekât hadisi
+ky: عر 1/261 | yirmi rekât hadisi; yatsı sünneti
+bs: Cumanın sünneti ve farzdan sonra beklemek
+p: (وَيُصَلِّي قَبْلَ الْجُمُعَةِ أَرْبَعًا وَبَعْدَهَا أَرْبَعًا ‹س›) هَكَذَا رُوِيَ عَنِ ابْنِ مَسْعُودٍ، وَرَوَى أَبُو هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَالَ: «مَنْ كَانَ مُصَلِّيًا الْجُمُعَةَ فَلْيُصَلِّ قَبْلَهَا أَرْبَعًا وَبَعْدَهَا» أَرْبَعًا، وَقِيلَ: بَعْدَهَا سِتًّا بِتَسْلِيمَتَيْنِ مَرُوِيٌّ عَنْ عَلِيٍّ وَهُوَ مَذُهَبُ أَبِي يُوسُفَ، وَكُلُّ صَلَاةٍ بَعْدَهَا سُنَّةٌ يُكْرَهُ الْقُعُودُ بَعْدَهَا، بَلْ يَشْتَغِلُ بِالسُّنَّةِ لِئَلَّا يَفْصِلَ بَيْنَ السُّنَّةِ وَالْمَكْتُوبَةِ،
+p: وَعَنْ عَائِشَةَ: «أَنَّ النَّبِيَّ ﷺ كَانَ يَقْعُدُ مِقْدَارَ مَا يَقُولُ: اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ وَإِلَيْكَ يَعُودُ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، ثُمَّ يَقُومُ إِلَى السُّنَّةِ»، وَلَا يَتَطَوَّعُ مَكَانَ الْفَرْضِ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَيَعْجَزُ أَحَدُكُمْ إِذَا فَرَغَ مِنْ صَلَاتِهِ أَنْ يَتَقَدَّمَ أَوْ يَتَأَخَّرَ بِسُبْحَتِهِ»، وَكَذَا يُسُتَحَبُّ لِلْجَمَاعَةِ كَسْرُ الصُّفُوفِ لِئَلَّا يَظُنُّ الدَّاخِلُ أَنَّهُمُ فِي الْفَرْضِ.
+t: {Cumadan önce dört, sonra dört rekât ‹س› kılar.} İbn Mes‘ûd’dan böyle rivayet edilmiştir. Ebû Hüreyre, Hz. Peygamber’in “Cuma kılacak olan, önce dört, sonra dört rekât kılsın” buyurduğunu rivayet etmiştir. “Ondan sonra iki selâmla altı rekât” da denmiştir; bu Ali’den rivayet edilir ve Ebû Yûsuf’un görüşüdür. Ardından sünnet bulunan her namazdan sonra oturmak mekruhtur; sünnetle farzın arasını ayırmamak için sünnetle meşgul olur.
+t: ¶Âişe’den: Hz. Peygamber ancak “Allah’ım! Sen selâmsın, selâm sendendir, selâm sana döner. Mübareksin ey celâl ve ikram sahibi!” diyecek kadar oturur, sonra sünnete kalkardı. Farzın yerinde nafile kılmaz; çünkü Hz. Peygamber “Biriniz namazını bitirince nafilesi için öne veya arkaya geçmekten âciz mi?” buyurmuştur. Cemaatin safları bozması da müstehaptır; içeri giren onları farzda sanmasın.
+k: **Harfler.** ‹س› cumadan sonra dört rekât kılmak: **Ebû Yûsuf** ayrılır.
+k: Farzla sünnet arasında konuşmak sünneti düşürmez, sevabını azaltır.[^1]
+dk: Hz. Âişe hadisi Müslim’dedir; “selâm sana döner” sözü onda yoktur.[^2] Cumadan önce dört rekâtı Hz. Peygamber’den nakleden rivayetlerin senedi zayıftır; İbn Mes‘ûd’un fiili olarak sabittir.[^3] Hz. Ali’nin sözü Tahâvî’dedir.[^4]
+tb: Farzlara bağlı nafileler
+| Vakit | Farzdan önce | Farzdan sonra |
+| Sabah | İki, müekked | — |
+| Öğle | Dört, müekked | İki müekked, dört müstehap |
+| İkindi | Dört müstehap; bir rivayette iki | — |
+| Akşam | — | İki müekked, altı müstehap |
+| Yatsı | Dört müstehap; “iki” de denmiştir | İki müekked, dört müstehap |
+| Cuma | Dört | Dört; Ebû Yûsuf’a göre altı |
+ky: رد 2/19 | arada konuşmak
+ky: عر 1/264 | Hz. Âişe hadisi
+ky: عر 1/262 | cumadan önce dört
+ky: عر 1/263 | Hz. Ali’nin sözü
+oz: Günde on iki rekât müekked sünnet vardır; en kuvvetlisi sabahın iki rekâtıdır.
+oz: Öğleden sonra dört, ikindiden önce dört, akşamdan sonra altı, yatsının önünde ve ardında dört rekât müstehaptır.
+oz: Cumadan önce ve sonra dörder rekât kılınır; Ebû Yûsuf’a göre sonrası altıdır.
+oz: Ardından sünnet bulunan farzdan sonra kısa bir dua kadar oturulur, sonra sünnete kalkılır.
+al: Sabahın sünneti özürsüz oturarak kılınır mı? | Mekruhtur; en kuvvetli sünnettir.
+al: Farzı kıldığı yerde sünnete durmak uygun mudur? | Öne, arkaya veya yana geçmesi istenir.
+al: Akşamdan sonra kılınan altı rekâta ne ad verilir? | Evvâbîn namazı.
+al: Öğleden sonra sünnetten önce uzun dua etmek nasıldır? | Mekruhtur; kısa dua kadar oturulur.
+s: Müekked sünnetlerin toplamı kaç rekâttır? | On iki | On | On dört | Yirmi || Hadiste sayılmıştır.
+s: “Öğleden önceki dördü terk edene şefaatim ulaşmaz” sözü hakkında ne denmiştir? | Bulunamamıştır | Buhârî rivayet etmiştir | Mütevâtirdir | Müslim rivayet etmiştir || İbn Kutluboğa söylenmiş olmasını uzak görür.
+s: Cumadan sonra altı rekât kimin görüşüdür? | Ebû Yûsuf | Muhammed | Züfer | Hasan || Hz. Ali’den de rivayet edilir.
+s: Cemaatin farzdan sonra safları bozması niçin istenir? | İçeri giren onları farzda sanmasın diye | Yer açılsın diye | Uyumasınlar diye | Sünnet cemaatle kılınsın diye || Müstehaptır.
 
-# 1-023
-## بَابُ مَا يُفْعَلُ قَبْلَ الصَّلَاةِ | Namazdan önce yapılanlar bâbı
-g: Namazın dışında olup namazdan önce yerine getirilen farzlara şart denir. Altıdır: bedenin, elbisenin ve yerin temizliği, avret yerini örtmek, kıbleye yönelmek ve niyet. Ünite bunları sırayla anlatır.
-bs: Altı farz; temizlik ve örtünmenin delili
-p: (بَابُ مَا يُفْعَلُ قَبْلَ الصَّلَاةِ) (وَهِيَ سِتُّ فَرَائِضَ: طَهَارَةُ الْبَدَنِ مِنَ النَّجَاسَتَيْنِ، وَطَهَارَةُ الثَّوْبِ، وَطَهَارَةُ الْمَكَانِ وَسَتْرُ الْعَوْرَةِ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَالنِّيَّةُ) أَمَّا طَهَارَةُ الْبَدَنِ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا يَقْبَلُ اللَّهُ صَلَاةَ امْرِئٍ حَتَّى يَضَعَ الطَّهُورَ مَوَاضِعَهُ» الْحَدِيثَ، وَأَنَّهُ يُوجِبُ الطَّهَارَةَ مِنَ النَّجَاسَةِ الْحُكْمِيَّةِ، وَقَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اغْسِلِي عَنْكِ الدَّمَ وَصَلِّي»، يُوجِبُ الطَّهَارَةَ عَنِ النَّجَاسَةِ الْحَقِيقِيَّةِ.
-p: وَأَمَّا طَهَارَةُ الثَّوْبِ فَلِقَوْلِهِ تَعَالَى: ﴿وَثِيَابَكَ فَطَهِّرْ﴾. وَأَمَّا الْمَكَانُ فَلِقَوْلِهِ تَعَالَى: ﴿وَطَهِّرْ بَيْتِيَ لِلطَّائِفِينَ وَالْقَائِمِينَ وَالرُّكَّعِ السُّجُودِ﴾. وَأَمَّا سَتْرُ الْعَوْرَةِ فَلِقَوْلِهِ تَعَالَى: ﴿يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ عِنْدَ كُلِّ مَسْجِدٍ﴾ قَالَ أَئِمَّةُ التَّفْسِيرِ: هُوَ مَا يُوَارِي الْعَوْرَةَ، وَالْمُسْتَحَبُّ أَنْ يُصَلِّيَ فِي ثَلَاثَةِ أَثْوَابٍ: قَمِيصٍ وَإِزَارٍ وَعِمَامَةٍ، وَلَوْ صَلَّى فِي ثَوْبٍ وَاحِدٍ يَتَوَشَّحُ بِهِ جَازَ.
-p: قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَوَ كُلُّكُمْ يَجِدُ ثَوْبَيْنِ؟» حِينَ سُئِلَ عَنِ الصَّلَاةِ فِي ثَوْبٍ وَاحِدٍ. وَقَالَ أَبُو الدَّرْدَاءِ: «صَلَّى بِنَا رَسُولُ اللَّهِ ﷺ فِي ثَوْبٍ وَاحِدٍ مُتَوَشِّحًا بِهِ قَدْ خَالَفَ بَيْنَ طَرَفَيْهِ»، وَلَا يَجُوزُ لِلْمَرْأَةِ إِلَّا أَنْ تَسْتُرَ بِالثَّوْبِ الْوَاحِدِ رَأْسَهَا وَجَمِيعَ بَدَنِهَا.
-p: وَيُكْرَهُ أَنْ يُصَلِّيَ فِي السَّرَاوِيلِ وَحْدَهُ لِمَا رُوِيَ: «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ نَهَى أَنْ يُصَلِّيَ الرَّجُلُ فِي ثَوْبٍ لَيْسَ عَلَى عَاتِقِهِ مِنْهُ شَيْءٌ». قَالَ أَبُو حَنِيفَةَ: الصَّلَاةُ فِي السَّرَاوِيلِ يُشْبِهُ فِعْلَ أَهَّلِ الْجَفَاءِ، وَفِي الثَّوْبِ يُتَوَشَّحُ بِهِ أَبْعَدُ مِنَ الْجَفَاءِ، وَفِي قَمِيصٍ وَرِدَاءٍ عَادَةُ النَّاسِ.
-t: {Namazdan önce yapılanlar bâbı. Bunlar altı farzdır: bedenin iki necâsetten temizliği, elbisenin temizliği, yerin temizliği, avret yerini örtmek, kıbleye yönelmek ve niyet.} Bedenin temizliği Hz. Peygamber’in şu sözü sebebiyledir: “Allah, kişi temizliği yerli yerine koymadıkça namazını kabul etmez…” Bu, hükmî necâsetten temizlenmeyi gerektirir. “Üzerinden kanı yıka ve namaz kıl” sözü de hakikî necâsetten temizlenmeyi gerektirir.
-t: ¶Elbisenin temizliği Allah Teâlâ’nın “Elbiseni temizle” sözü, yerin temizliği “Evimi tavaf edenler, ayakta duranlar, rükû ve secde edenler için temizle” sözü sebebiyledir. Avret yerini örtmek “Ey Âdemoğulları! Her mescitte ziynetinizi alın” sözü sebebiyledir. Tefsir imamları “O, avret yerini örten şeydir” demiştir. Üç elbise ile kılmak müstehaptır: gömlek, izâr ve sarık. Tek elbiseye bürünerek kılarsa câizdir.
-t: ¶Hz. Peygamber’e tek elbiseyle namaz sorulunca “Hepiniz iki elbise bulabilir mi?” buyurmuştur. Ebü’d-Derdâ der ki: “Allah’ın Resûlü bize tek elbiseyle namaz kıldırdı; ona bürünmüş, iki ucunu çaprazlamıştı.” Kadın için ancak tek elbiseyle başını ve bütün bedenini örterse câizdir.
-t: ¶Yalnız şalvarla kılmak mekruhtur. Çünkü Hz. Peygamber’in, kişinin omzunda bir parçası bulunmayan elbiseyle namaz kılmasını yasakladığı rivayet edilmiştir. Ebû Hanîfe der ki: Şalvarla namaz kaba kimselerin işine benzer. Bürünülen tek elbise kabalıktan daha uzaktır. Gömlek ve ridâ ile kılmak insanların âdetidir.
-k: Yer temizliğinde aranan, ayakların bastığı yer ile secde yeridir. Ellerin ve dizlerin konduğu yer, mezhebin zâhirinde buna girmez.[^1]
-kd: Fetva metnine göre üzerinde taşınan veya hareketiyle hareket eden şey de elbise hükmündedir.[^2] Avret yerini örtmek namaz dışında da, sahih olan görüşte yalnızken de vâciptir; meşrû bir sebep bunun dışındadır.[^3]
-dk: “Temizliği yerli yerine koymadıkça” hadisi bu lafızla bulunamamıştır. Ebû Dâvûd’da “Hiçbirinizin namazı, Allah’ın emrettiği gibi abdesti tamamlamadıkça tamam olmaz” lafzı vardır.[^4][^5]
-or: 74:4 | وثيابك فطهر | Elbisenin temizliğini emreder.
-or: 2:125 | ان طهرا بيتي للطايفين والعاكفين والركع السجود | Yer temizliğinin delilidir.
-or: 7:31 | خذوا زينتكم عند كل مسجد | Örtünmeyi emreder; ziynet, örten elbisedir.
-hd: bukhari | أَوَلِكُلِّكُمْ ثَوْبَانِ | Ebû Hüreyre’nin rivayetidir. Tek elbiseyle namazın câiz olduğunu bildirir.
-ky: رد 1/403 | yer temizliğinin sınırı
-ky: رد 1/402 | taşınan şey
-ky: رد 1/404 | örtünmenin genel oluşu
-ky: عر 1/137 | temizlik hadisi
-ky: عر 1/138 | Ebû Dâvûd’un lafzı
-bs: Avret yeri
-p: قَالَ: (وَعَوْرَةُ الرَّجُلِ مَا تَحْتَ سُرَّتِهِ إِلَى تَحْتِ رُكْبَتِهِ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «عَوْرَةُ الرَّجُلِ مَا دُونَ سُرَّتِهِ حَتَّى يُجَاوِزَ رُكْبَتَيْهِ»، وَقَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الرُّكْبَةُ مِنَ الْعَوْرَةِ» وَلِأَنَّ الرُّكْبَةَ مُلْتَقَى عَظْمِ السَّاقِ وَالْفَخِذِ، فَقُلْنَا بِكَوْنِهَا عَوْرَةً احْتِيَاطًا. قَالَ: (وَكَذَلِكَ الْأَمَةُ) بَلْ أَوْلَى.
-p: (وَبَطْنُهَا وَظَهْرُهَا عَوْرَةٌ) لِأَنَّهُ مَوْضِعٌ مُشْتَهًى، فَأَشْبَهَ مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ، وَالْمُكَاتَبَةُ وَالْمُدَبَّرَةُ وَأُمُّ الْوَلَدِ كَالْأَمَةِ. قَالَ: (وَجَمِيعُ بَدَنِ الْحُرَّةِ عَوْرَةٌ) قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْحُرَّةُ عَوْرَةٌ مَسْتُورَةٌ». قَالَ: (إِلَّا وَجْهَهَا وَكَفَّيْهَا) لِقَوْلِهِ تَعَالَى: ﴿وَلا يُبْدِينَ زِينَتَهُنَّ إِلا مَا ظَهَرَ مِنْهَا﴾ قَالَ ابْنُ عَبَّاسٍ: الْكُحْلُ وَالْخَاتَمُ.
-p: وَمِنْ ضَرُورَةِ إِبْدَاءِ الزِّينَةِ إِبْدَاءُ مَوْضِعِهَا، فَالْكُحْلُ زِينَةُ الْوَجْهِ، وَالْخَاتَمُ زِينَةُ الْكَفِّ، وَلِأَنَّهَا تَحْتَاجُ إِلَى كَشْفِ ذَلِكَ فِي الْمُعَامَلَاتِ فَكَانَ فِيهِ ضَرُورَةٌ. (وَفِي الْقَدَمِ رِوَايَتَانِ) الصَّحِيحُ أَنَّهَا لَيْسَتْ بِعَوْرَةٍ فِي الصَّلَاةِ، وَعَوْرَةٌ خَارِجَ الصَّلَاةِ، وَلَوِ انْكَشَفَ ذِرَاعُهَا جَازَتْ صَلَاتُهَا، لِأَنَّهَا مِنَ الزِّينَةِ الظَّاهِرَةِ وَهُوَ السُّوَارُ، وَتَحْتَاجُ إِلَى كَشْفِهِ فِي الْخِدْمَةِ كَالطَّبْخِ وَالْخَبْزِ، وَسَتْرُهُ أَفْضَلُ.
-p: وَالْعَوْرَةُ عَوْرَتَانِ: غَلِيظَةٌ وَهِيَ السَّوْءَتَانِ، وَخَفِيفَةٌ وَهِيَ مَا سِوَاهُمَا، فَالْمَانِعُ مِنَ الْغَلِيظَةِ مَا تَبْدُو زِيَادَةً عَلَى قَدْرِ الدِّرْهَمِ، وَفِي الْخَفِيفَةِ رُبُعُ الْعُضْوِ كَمَا فِي النَّجَاسَاتِ، وَالذَّكَرُ عُضْوٌ بِانْفِرَادِهِ، وَكَذَلِكَ الْأُنْثَيَانِ.
-t: Müellif dedi ki: {Erkeğin avret yeri göbeğinin altından dizinin altına kadardır.} Çünkü Hz. Peygamber “Erkeğin avreti göbeğinin altından dizlerini geçinceye kadardır” ve “Diz avrettendir” buyurmuştur. Bir de diz, baldır kemiği ile uyluğun birleştiği yerdir; ihtiyaten avret olduğunu söyledik. Müellif dedi ki: {Câriye de böyledir}, hatta daha uygundur.
-t: ¶{Karnı ve sırtı da avrettir}; çünkü istek duyulan yerdir, göbek ile diz arasına benzer. Mükâtebe (hürriyeti bir bedele bağlanmış câriye), müdebbere (efendisinin ölümüyle hür olacak câriye) ve ümmüveled câriye gibidir. Müellif dedi ki: {Hür kadının bütün bedeni avrettir.} Hz. Peygamber “Hür kadın örtülü avrettir” buyurmuştur. Müellif dedi ki: {Yüzü ve elleri bunun dışındadır.} Çünkü Allah Teâlâ “Ziynetlerini göstermesinler, kendiliğinden görünen bunun dışındadır” buyurmuştur. İbn Abbas “Sürme ve yüzüktür” demiştir.
-t: ¶Ziyneti göstermek, ister istemez yerini göstermektir; sürme yüzün, yüzük elin ziynetidir. Bir de kadın muamelelerde bunları açmaya muhtaçtır, bunda zaruret vardır. {Ayak hakkında iki rivayet vardır.} Sahih olan, namazda avret olmadığı, namaz dışında avret olduğudur. Kolu açılsa namazı câizdir; çünkü o, görünen ziynet yerindendir, o da bileziktir. Yemek ve ekmek pişirmek gibi işlerde onu açmaya muhtaçtır. Örtmesi daha faziletlidir.
-t: ¶Avret ikidir: Ağır olanı ön ve arkadır, hafif olanı bu ikisinden başkasıdır. Ağır olandan namaza engel olan, dirhem miktarından fazlasının görünmesidir. Hafif olanda necâsette olduğu gibi uzvun dörtte biridir. Erkeklik uzvu tek başına bir uzuvdur, husyeler de böyledir.
-k: Şâfiî’ye göre diz avret değildir, göbek ise avrettir; Hanefîlere göre göbek avret değildir.[^1]
-k: Ebû Yûsuf açılmada ölçüyü dörtte bir değil, uzvun çoğu sayar; yarısından azı açılırsa namaz iade edilmez. Tam yarısında ondan iki rivayet vardır.[^1]
-kd: Fetva metni ağır ve hafif avrette tek ölçü alır: Dörtte biri açılıp bir rükün edâ edecek kadar açık kalırsa namaz bozulur; kişi kendi eliyle açarsa bu süre beklenmez. Şerhin ağır avrette verdiği dirhem ölçüsü buna uymaz.[^2][^3]
-kd: Fetva metninde ayak, itimat edilen görüşte avret değildir. Kolun avret olmaması ise zayıf görülen sözdür; hür kadının kolunu örtmesi gerekir. Sarkan saç da avrettir.[^4][^5]
-dk: “Göbeğinin altından dizlerini geçinceye kadar” hadisi bulunamamıştır, “Diz avrettendir” hadisi zayıftır.[^6] “Hür kadın örtülü avrettir” hadisinde “örtülü” lafzı bulunamamıştır; Tirmizî “Kadın avrettir” diye rivayet eder ve sahih sayar.[^7] Câriyenin avreti hakkındaki delili İbn Kutluboğa yeterli görmez; hadisteki “kadın” kelimesinin hür kadını da câriyeyi de kapsadığını söyler.[^7][^8]
-or: 24:31 | ولا يبدين زينتهن الا ما ظهر منها | Yüz ve ellerin avretten ayrılması buna dayandırılır.
-hd: tirmidhi | الْمَرْأَةُ عَوْرَةٌ فَإِذَا خَرَجَتِ اسْتَشْرَفَهَا الشَّيْطَانُ | İbn Mes‘ûd’un rivayetidir. Şerhteki hadisin bilinen lafzı budur.
-ky: هن 1/45 | Şâfiî ve Ebû Yûsuf’un görüşü
-ky: رد 1/408 | açılmanın ölçüsü
-ky: رد 1/409 | ağır ve hafif avrette tek ölçü
-ky: رد 1/405 | saç ve avuç
-ky: رد 1/406 | ayak ve kol
-ky: عر 1/140 | erkeğin avreti hadisi
-ky: عر 1/141 | kadının avreti hadisi
-ky: عر 1/143 | câriye hakkındaki delil
-bs: Temiz veya örtecek elbise bulamayan
-p: قَالَ: (وَمَنْ لَمْ يَجِدْ مَا يُزِيلُ بِهِ النَّجَاسَةَ صَلَّى مَعَهَا وَلَمْ يُعِدْ) لِأَنَّ التَّكْلِيفَ بِقَدْرِ الْوُسْعِ، فَإِنْ كَانَ الطَّاهِرُ رُبُعَ الثَّوْبِ أَوْ أَكْثَرَ صَلَّى فِيهِ وَلَا يُصَلِّي عُرْيَانًا؛ لِأَنَّ الرُّبُعَ قَائِمٌ مَقَامِ الْكُلِّ شَرْعًا عَلَى مَا عُرِفَ، وَإِنْ كَانَ دُونَ الرُّبُعِ فَكَذَلِكَ عِنْدَ مُحَمَّدٍ، لِأَنَّهُ تَرَكَ فَرْضًا وَاحِدًا، وَالْعُرْيَانُ يَتْرُكُ فُرُوضًا.
-p: وَقَالَا: يَتَخَيَّرُ، وَالصَّلَاةُ فِيهِ أَفْضَلُ لِأَنَّ كُلَّ وَاحِدٍ مِنَ الصَّلَاةِ عُرْيَانًا وَمَعَ النَّجَاسَةِ مَانِعٌ عِنْدَ الِاخْتِيَارِ، إِلَّا أَنَّهُ إِذَا صَلَّى فِي الثَّوْبِ النَّجِسِ يَسْتُرُ عَوْرَتَهُ، وَأَنَّهُ وَاجِبٌ فِي الصَّلَاةِ وَخَارِجَهَا فَكَانَ أَوْلَى.
-p: قَالَ: (وَمَنْ لَمْ يَجِدْ ثَوْبًا صَلَّى عُرْيَانًا قَاعِدًا مُومِيًا، وَهُوَ أَفْضَلُ مِنَ الْقِيَامِ) لِأَنَّهُ ابْتُلِيَ بِبَلِيَّتَيْنِ فَيَخْتَارُ أَيَّهُمَا شَاءَ، إِلَّا أَنَّ الْقُعُودَ أَوْلَى؛ لِأَنَّ الْإِيمَاءَ خَلَفٌ عَنِ الْأَرْكَانِ وَلَا خَلَفَ عَنْ سَتْرِ الْعَوْرَةِ، وَقَدْ رُوِيَ أَنَّ الصَّحَابَةَ صَلَّوْا كَذَلِكَ. (وَ) أَمَّا اسْتِقْبَالُ الْقِبْلَةِ فَلِقَوْلِهِ تَعَالَى: ﴿فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ﴾ فَكُلُّ.
-t: Müellif dedi ki: {Necâseti giderecek bir şey bulamayan, onunla namaz kılar ve iade etmez.} Çünkü mükellefiyet güç kadardır. Elbisenin dörtte biri veya daha fazlası temizse onunla kılar, çıplak kılmaz; çünkü bilindiği üzere dörtte bir, şer‘an bütünün yerindedir. Dörtte birden azı temizse Muhammed’e göre yine böyledir; çünkü bir farzı terk etmiş olur, çıplak kılan ise birçok farzı terk eder.
-t: ¶İkisi der ki: Serbesttir, onunla kılması daha faziletlidir. Çünkü serbest hâlde çıplak kılmak da necâsetle kılmak da namaza engeldir. Ancak necis elbiseyle kılarsa avret yerini örter; örtmek namazda da dışında da vâciptir, bu yüzden daha uygundur.
-t: ¶Müellif dedi ki: {Elbise bulamayan çıplak olarak oturup îmâ ile kılar; bu, ayakta kılmaktan daha faziletlidir.} Çünkü iki belâya uğramıştır, dilediğini seçer; ancak oturmak daha uygundur. Çünkü îmâ rükünlerin yerini tutar, avret yerini örtmenin yerini tutan ise yoktur. Sahâbenin böyle kıldığı rivayet edilmiştir. Kıbleye yönelmek de Allah Teâlâ’nın “Yüzlerinizi onun tarafına çevirin” sözü sebebiyledir. Her kim
-k: “İki belâya uğramak” şu kuralın adıdır: İki sakıncalı işten birini yapmak zorunda kalan kimse, bunlar eşitse serbesttir, farklıysa hafif olanını seçer.[^1]
-kd: Fetva metni Ebû Hanîfe ile Ebû Yûsuf’un sözünü alır: Dörtte biri temizse onunla kılmak zorunludur; azı temizse onunla kılmak menduptur. Hepsi necis olan elbise ile namaz dışında örtünür.[^1]
-kd: Birinden ödünç de olsa elbise verilirse örtünmeye gücü yetmiş sayılır. Çamur ve bulanık su da örtü yerine geçer.[^2][^3]
-dk: Sahâbenin çıplak hâlde oturarak kıldığı rivayetini Zeylaî bulamamıştır. Hallâl’in, gemisi kırılan sahâbîlerin denizden çıplak çıkıp oturarak îmâ ile kıldığını Enes’ten rivayet ettiği nakledilir.[^4]
-or: 2:144 | فولوا وجوهكم شطره | Kıbleye yönelmenin farz olduğunu bildirir.
-ky: رد 1/412 | iki belâ kuralı; elbisenin temiz kısmı
-ky: رد 1/410 | örtü yerine geçenler
-ky: رد 1/411 | ödünç elbise; oturmak
-ky: عر 1/143 | sahâbenin kılışı
-bs: Kıblenin aslı ve yönelmeye gücü yetmeyen
-p: (مَنْ كَانَ بِحَضْرَةِ الْكَعْبَةِ يَتَوَجَّهُ إِلَى عَيْنِهَا، وَإِنْ كَانَ نَائِيًا عَنْهَا يَتَوَجَّهُ إِلَى جِهَتِهَا) لِقِيَامِ الْجِهَةِ عِنْدَ الْعَجْزِ مَقَامَ عَيْنِهَا؛ لِأَنَّ التَّكْلِيفَ بِقَدْرِ الطَّاقَةِ. قَالَ: (وَإِنْ كَانَ خَائِفًا يُصَلِّي إِلَى أَيِّ جِهَةٍ قَدَرَ) لِقَوْلِهِ تَعَالَى: ﴿فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ﴾ وَيَسْتَوِي فِيهِ الْخَوْفُ مِنَ الْعَدُوِّ وَالسَّبُعِ،
-p: أَوْ أَنْ يَكُونَ عَلَى خَشَبَةٍ فِي الْبَحْرِ يَخَافُ إِنْ تَوَجَّهَ إِلَى الْقِبْلَةِ غَرِقَ لِتَحَقُّقِ الْعَجْزِ بِالْعُذْرِ، وَالْقِبْلَةُ مَوْضِعُ الْكَعْبَةِ وَالْهَوَاءُ مِنْ هُنَاكَ إِلَى عَنَانِ السَّمَاءِ، وَلَا اعْتِبَارَ بِالْبِنَاءِ لِأَنَّهُ يُنْقَلُ، وَلَا تَجُوزُ الصَّلَاةُ إِلَى حِجَارَتِهِ، وَلَوْ صَلَّى عَلَى جَبَلٍ أَعْلَى مِنَ الْكَعْبَةِ جَازَ، فَدَلَّ أَنَّهُ لَا اعْتِبَارَ بِالْبِنَاءِ.
-t: {Kâbe’nin karşısında bulunan onun kendisine yönelir, ondan uzak olan onun cihetine yönelir.} Çünkü kendisine yönelmekten âciz olunca cihet onun yerini tutar; mükellefiyet güç kadardır. Müellif dedi ki: {Korku içindeyse gücünün yettiği cihete kılar.} Çünkü Allah Teâlâ “Nereye dönerseniz Allah’ın yönü oradadır” buyurmuştur. Düşmandan ve yırtıcı hayvandan korkmak birdir.
-t: ¶Denizde bir tahtanın üstünde olup kıbleye dönerse boğulmaktan korkan da böyledir; çünkü özür sebebiyle güçsüzlük gerçekleşmiştir. Kıble, Kâbe’nin yeri ve oradan göğün yüzüne kadar olan boşluktur. Binaya itibar edilmez; çünkü bina taşınabilir, onun taşlarına doğru namaz câiz olmaz. Kâbe’den yüksek bir dağda kılsa câizdir; bu da binaya itibar edilmediğini gösterir.
-k: Uzaktakinden aranan, yüzün düzleminden bir parçanın Kâbe’ye veya onun üstündeki boşluğa karşı kalmasıdır; tam doğrultusunu tutturmak aranmaz.[^1]
-kd: Mekke’de olup Kâbe’yi görmeyen, arada duvar veya dağ bulunan kimse, esah olan görüşte uzaktaki gibidir; cihete yönelmesi yeter.[^1] Kıble, şehirlerde ve köylerde sahâbe ve tâbiînin mihraplarıyla, kırda ve denizde yıldızlarla bilinir.[^2]
-kd: Hasta olup kendisini kıbleye çevirecek birini bulan kimse için de Ebû Hanîfe’ye göre gücünün yettiği cihet yeter. Malı için korkan da özürlüdür.[^3]
-or: 2:115 | فاينما تولوا فثم وجه الله | Kıbleye dönmeye gücü yetmeyen hakkında delil getirilir.
-hd: bukhari | فَاسْتَقْبِلُوهَا وَكَانَتْ وُجُوهُهُمْ إِلَى الشَّأْمِ فَاسْتَدَارُوا إِلَى الْكَعْبَةِ | İbn Ömer’in rivayet ettiği Kubâ hadisidir. Hatayı namazda öğrenenin dönmesine delil getirilir.
-ky: رد 1/428 | cihete yönelmenin mânâsı
-ky: رد 1/430 | kıblenin nasıl bilineceği
-ky: رد 1/432 | hastanın kıblesi
-bs: Kıbleyi araştırmak
-p: قَالَ: (وَإِنِ اشْتَبَهَتْ عَلَيْهِ الْقِبْلَةُ وَلَيْسَ لَهُ مَنْ يَسْأَلُ اجْتَهَدَ وَصَلَّى، وَلَا يُعِيدُ ‹ف› وَإِنْ أَخْطَأَ) لِمَا رُوِيَ «أَنَّ جَمَاعَةً مِنَ الصَّحَابَةِ اشْتَبَهَتْ عَلَيْهِمُ الْقِبْلَةُ فِي لَيْلَةٍ مُظْلِمَةٍ، فَصَلَّى كُلُّ وَاحِدٍ مِنْهُمْ إِلَى جِهَةٍ وَخَطَّ بَيْنَ يَدَيْهِ خَطًّا، فَلَمَّا أَصْبَحُوا وَجَدُوا الْخُطُوطَ إِلَى غَيْرِ الْقِبْلَةِ، فَأَخْبَرُوا بِذَلِكَ رَسُولَ اللَّهِ ﷺ فَقَالَ: تَمَّتْ صَلَاتُكُمْ»، وَفِي رِوَايَةٍ: «لَا إِعَادَةَ عَلَيْكُمْ»،
-p: وَلِأَنَّ الْوَاجِبَ عَلَيْهِ التَّوَجُّهُ إِلَى جِهَةِ التَّحَرِّي إِذِ التَّكْلِيفُ بِقَدْرِ الْوُسْعِ. قَالَ: (فَإِنْ عَلِمَ بِالْخَطَأِ وَهُوَ فِي الصَّلَاةِ اسْتَدَارَ وَبَنَى) لِمَا رُوِيَ: «أَنَّ أَهْلَ قُبَاءَ لَمَّا بَلَغَهُمْ نَسَخُ الْقِبْلَةِ وَهُمْ فِي صَلَاةِ الْفَجْرَ اسْتَدَارُوا إِلَيْهَا»، وَهَذَا لِأَنَّهُ لَمَّا عَلِمَ بِالْقِبْلَةِ صَارَ فَرْضُهُ التَّوَجُّهُ إِلَيْهَا فَيَسْتَدِيرُ؛ لِأَنَّ النَّبِيَّ ﷺ اسْتَحْسَنَ فِعْلَ أَهْلِ قُبَاءَ وَلَمْ يَأْمُرْهُمْ بِالْإِعَادَةِ.
-p: قَالَ: (وَإِنْ صَلَّى بِغَيْرِ اجْتِهَادٍ فَأَخْطَأَ أَعَادَ) وَكَذَلِكَ إِنْ كَانَ عِنْدَهُ مَنْ يَسْأَلُهُ فَلَمْ يَسْأَلْهُ؛ لِأَنَّهُ تَرَكَ وَاجِبَ الِاسْتِدْلَالِ بِالتَّحَرِّي وَالسُّؤَالِ، فَإِنْ عَلِمَ أَنَّهُ أَصَابَ فَلَا إِعَادَةَ عَلَيْهِ لِوُجُودِ التَّوَجُّهِ إِلَى الْقِبْلَةِ، وَلَوْ شَرَعَ لَا بِالتَّحَرِّي ثُمَّ عَلِمَ فِي الصَّلَاةِ أَنَّهُ أَصَابَ يَسْتَأْنِفُ التَّحْرِيمَةَ. وَقَالَ أَبُو يُوسُفَ: يَمْضِي فِيهَا، لِأَنَّهُ لَوْ قَطَعَهَا يَسْتَأْنِفُ إِلَى هَذِهِ الْجِهَةِ فَلَا فَائِدَةَ فِيهِ.
-p: وَلَهُمَا أَنَّ حَالَهُ بَعْدَ الْعِلْمِ أَقْوَى لِتَيَقُّنِهِ بِجِهَةِ الْقِبْلَةِ، وَبِنَاءُ الْقَوِيِّ عَلَى الضَّعِيفِ لَا يَجُوزُ، وَلِهَذَا قُلْنَا: الْمُومِي إِذَا قَدَرَ عَلَى الرُّكُوعِ وَالسُّجُودِ لَا يَبْنِي، لِأَنَّهُ بِنَاءُ الْقَوِيِّ عَلَى الضَّعِيفِ كَذَا هُنَا، وَمَنْ أَدَّاهُ اجْتِهَادُهُ إِلَى جِهَةٍ فَصَلَّى إِلَى غَيْرِهَا فَسَدَتْ وَإِنْ عَلِمَ أَنَّهُ أَصَابَ الْقِبْلَةَ.
-p: وَقَالَ أَبُو يُوسُفَ: هِيَ جَائِزَةٌ لِحُصُولِ الْمَقْصُودِ وَهُوَ إِصَابَةُ الْقِبْلَةِ. وَلَهُمَا أَنَّهُ تَرَكَ فَرْضًا لَزِمَهُ عِنْدَ الِافْتِتَاحِ وَهُوَ الصَّلَاةُ إِلَى جِهَةِ التَّحَرِّي، فَصَارَ كَمَا إِذَا تَرَكَ النِّيَّةَ وَنَحْوَهَا. وَأَمَّا النِّيَّةُ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ»، وَلِأَنَّهُ لَا إِخْلَاصَ إِلَّا بِالنِّيَّةِ، وَقَدْ أُمِرْنَا بِالْإِخْلَاصِ. قَالَ تَعَالَى: ﴿وَمَا أُمِرُوا إِلا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ﴾.
-t: Müellif dedi ki: {Kıble kendisine karışık gelir ve soracağı biri yoksa araştırıp kılar; yanılsa bile iade etmez ‹ف›.} Çünkü şöyle rivayet edilmiştir: Sahâbeden bir topluluğa karanlık bir gecede kıble karışık geldi. Her biri bir cihete kıldı ve önüne bir çizgi çizdi. Sabah olunca çizgileri kıbleden başka yöne buldular. Bunu Allah’ın Resûlü’ne haber verdiler; “Namazınız tamamdır” buyurdu. Bir rivayette “Size iade gerekmez” geçer.
-t: ¶Bir de ona vâcip olan, araştırdığı cihete yönelmektir; çünkü mükellefiyet güç kadardır. Müellif dedi ki: {Namazda iken yanıldığını öğrenirse döner ve kaldığı yerden devam eder.} Çünkü Kubâ halkı sabah namazında iken kıblenin neshedildiği haberi ulaşınca ona dönmüşlerdir. Bu şundandır: Kıbleyi öğrenince farzı ona yönelmek olmuştur, döner. Hz. Peygamber Kubâ halkının yaptığını güzel bulmuş, iade emretmemiştir.
-t: ¶Müellif dedi ki: {Araştırmadan kılar ve yanılırsa iade eder.} Yanında soracağı biri varken sormamışsa da böyledir. Çünkü araştırarak ve sorarak delil aramak vâcibini terk etmiştir. İsabet ettiğini öğrenirse iade gerekmez; kıbleye yönelmek bulunmuştur. Araştırmadan başlayıp namazda iken isabet ettiğini öğrenirse iftitahı yeniler. Ebû Yûsuf der ki: Devam eder; çünkü keserse yine aynı cihete başlayacaktır, bunda fayda yoktur.
-t: ¶İkisinin delili şudur: Öğrendikten sonraki hâli daha kuvvetlidir, kıble cihetini kesin bilir; kuvvetliyi zayıf üzerine kurmak câiz değildir. Bu yüzden “Îmâ ile kılan rükû ve secdeye gücü yetince devam etmez” dedik; bu da kuvvetliyi zayıf üzerine kurmaktır, burada da öyledir. Araştırması bir cihete varıp başkasına kılanın namazı bozulur; kıbleye isabet ettiğini öğrense de böyledir.
-t: ¶Ebû Yûsuf der ki: Câizdir; çünkü maksat olan kıbleye isabet etmek hâsıl olmuştur. İkisinin delili şudur: Başlarken kendisine gereken bir farzı, araştırdığı cihete kılmayı terk etmiştir. Niyeti ve benzerini terk etmiş gibi olur. Niyete gelince, Hz. Peygamber “Ameller ancak niyetledir” buyurmuştur. İhlâs da ancak niyetle olur; ihlâsla emrolunduk. Allah Teâlâ “Onlara ancak, dini Allah’a has kılarak O’na kulluk etmeleri emredildi” buyurmuştur.
-k: **Harfler.** ‹ف› yanılsa bile iade etmemek: **Şâfiî** ayrılır.
-k: Şâfiî, araştırdığı hâlde kıbleyi arkasına almış olanın iade edeceğini söyler; çünkü yanıldığı kesin bilinmiştir.[^1] Sormak araştırmadan kuvvetlidir; bu yüzden soracak biri varken araştırmakla yetinilmez.[^1]
-k: Karanlıkta cemaatle kılıp her biri başka cihete dönenlerin namazı, imamın ne yaptığını bilmedikçe câizdir. İmamının başka yöne döndüğünü bilenin ve imamın önüne geçenin namazı bozulur.[^1]
-kd: Fetva metni Ebû Hanîfe ile Muhammed’in sözünü alır: Araştırmadan başlayanın namazı isabet etse de câiz değildir; ancak bitirdikten sonra isabet ettiğini öğrenirse iade etmez.[^2] Araştırma sonunda hiçbir cihete kanaati gelmeyen, ihtiyaten her cihete bir kere kılar.[^3][^2] Kapı çalıp sormak zorunda değildir.[^4]
-dk: “Namazınız tamamdır” ve “Size iade gerekmez” lafızlarını İbn Kutluboğa bulamamıştır. Olayı anlatan rivayetlerde “Namazınız geçti” ve “Namazınız yeterli oldu” lafızları vardır, senedleri zayıftır; Beyhakī hiçbirinin sahih olmadığını söyler.[^5][^6] Hz. Peygamber’in Kubâ halkının işini duyup beğendiğini bildiren bir hadis de bilinmemektedir.[^6]
-or: 98:5 | وما امروا الا ليعبدوا الله مخلصين له الدين | İhlâs emredilmiştir, ihlâs da niyetle olur.
-hd: bukhari | إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى | Hz. Ömer’in rivayetidir. Niyetin farz oluşunun delilidir.
-ky: هن 1/47 | Şâfiî’nin görüşü; sormak; cemaatle kılanlar
-ky: رد 1/435 | araştırmadan başlamak
-ky: رد 1/434 | kanaati gelmeyen
-ky: رد 1/433 | kapı çalmamak
-ky: عر 1/144 | çizgi olayı
-ky: عر 1/145 | senedler; Kubâ halkı
-bs: Niyetin şekli
-p: قَالَ: (وَيَنْوِي الصَّلَاةَ الَّتِي يَدْخُلُ فِيهَا نِيَّةً مُتَّصِلَةً بِالتَّحْرِيمَةِ، وَهِيَ أَنْ يَعْلَمَ بِقَلْبِهِ أَيُّ صَلَاةٍ هِيَ، وَلَا مُعْتَبَرَ بِاللِّسَانِ) لِأَنَّ النِّيَّةَ عَمَلُ الْقَلْبِ. قَالَ مُحَمَّدُ بْنُ الْحَسَنِ: النِّيَّةُ بِالْقَلْبِ فَرْضٌ، وَذِكْرُهَا بِاللِّسَانِ سُنَّةٌ، وَالْجَمْعُ بَيْنَهُمَا أَفْضَلُ؛ وَالْأَحْوَطُ أَنْ يَنْوِيَ مُقَارِنًا لِلشُّرُوعِ: أَيْ مُخَالِطًا لِلتَّكْبِيرِ كَمَا قَالَهُ الطَّحَاوِيُّ.
-p: وَعَنْ مُحَمَّدٍ فِيمَنْ خَرَجَ مِنْ مَنْزِلِهِ يُرِيدُ الْفَرْضَ فِي جَمَاعَةٍ، فَلَمَّا انْتَهَى إِلَى الْإِمَامِ كَبَّرَ وَلَمْ تَحْضُرْهُ النِّيَّةُ يَجُوزُ لِأَنَّهُ بَاقٍ عَلَى نِيَّتِهِ بِالْإِقْبَالِ عَلَى تَحْقِيقِ مَا نَوَى، ثُمَّ إِنْ كَانَ يُرِيدُ التَّطَوُّعَ يَكْفِيهِ نِيَّةُ أَصْلِ الصَّلَاةِ، وَفِي الْقَضَاءِ يُعَيِّنُ الْفَرْضَ، وَفِي الْوَقْتِيَّةِ يَنْوِي فَرْضَ الْوَقْتِ أَوْ ظَهْرَ الْوَقْتِ.
-p: (وَإِنْ كَانَ مَأْمُومًا يَنْوِي فَرْضَ الْوَقْتِ وَالْمُتَابَعَةَ) أَوْ يَنْوِي الشُّرُوعَ فِي صَلَاةِ الْإِمَامِ أَوْ يَنْوِي الِاقْتِدَاءَ بِالْإِمَامِ فِي صَلَاتِهِ.
-t: Müellif dedi ki: {Başladığı namaza, iftitaha bitişik bir niyetle niyet eder. Niyet, onun hangi namaz olduğunu kalbiyle bilmesidir; dile itibar edilmez.} Çünkü niyet kalbin işidir. Muhammed b. Hasan der ki: Kalp ile niyet farzdır, dil ile söylemek sünnettir, ikisini birleştirmek daha faziletlidir. En ihtiyatlısı başlamakla birlikte, yani Tahâvî’nin dediği gibi tekbire karışmış olarak niyet etmektir.
-t: ¶Muhammed’den, evinden cemaatle farz kılmak için çıkan, imama varınca tekbir alıp o anda niyeti hatırına gelmeyen kimse hakkında câizdir dediği nakledilmiştir. Çünkü niyet ettiğini gerçekleştirmeye yönelmekle niyeti üzerinde kalmıştır. Sonra nafile kılacaksa namazın aslına niyet yeter. Kazada farzı belirler. Vakit namazında vaktin farzına veya vaktin öğlesine niyet eder.
-t: ¶{İmama uyuyorsa vaktin farzına ve imama uymaya niyet eder.} Yahut imamın namazına başlamaya veya imama namazında uymaya niyet eder.
-k: Niyet ile tekbir arasına namaza yakışmayan bir iş girmemelidir. Tekbirden sonra gelen niyete itibar edilmez; çünkü geçen kısım niyetsiz kalır.[^1] İmama uyana ayrıca uyma niyeti gerekir; namazı imam yüzünden bozulabilir, bunu üstlenmelidir.[^1]
-kd: Fetva metninde dil ile söylemek, tercih edilen görüşte müstehaptır; Hz. Peygamber’den, sahâbeden ve tâbiînden nakledilmemiştir.[^2][^3] Nafilede, vakte bağlı sünnetlerde ve teravihte itimat edilen görüşe göre mutlak niyet yeter. Farzda hangi namaz olduğunu belirlemek gerekir.[^4][^5]
-kd: Rekât sayısını söylemek gerekmez.[^6] İmamın, kendisine uyan erkeklere imam olmaya niyet etmesi şart değildir; bu yalnız sevap içindir.[^7]
-tb: Namazdan önceki altı farz
-| Farz | Güç yetmezse |
-| Bedenin temizliği | Teyemmüm eder; necâseti gideremezse onunla kılar |
-| Elbisenin temizliği | Dörtte biri temizse onunla kılar; azsa serbesttir |
-| Yerin temizliği | Ayak ve secde yerinin temiz olması aranır |
-| Avret yerini örtmek | Oturarak îmâ ile kılar |
-| Kıbleye yönelmek | Gücünün yettiği cihete kılar; bilmeyen araştırır |
-| Niyet | — |
-ky: هن 1/46 | niyetle tekbirin arası; uyma niyeti
-ky: رد 1/415 | dil ile niyet
-ky: رد 1/416 | nakledilmemiş olması
-ky: رد 1/417 | mutlak niyet
-ky: رد 1/418 | farzda belirlemek
-ky: رد 1/420 | rekât sayısı
-ky: رد 1/424 | imamlığa niyet
-oz: Namazdan önce altı farz vardır: beden, elbise ve yer temizliği, örtünmek, kıble ve niyet.
-oz: Erkeğin avreti göbeğin altından dizin altına kadardır; diz avrettendir.
-oz: Hür kadının yüzü ve elleri dışında bütün bedeni avrettir; ayağı sahih olan görüşte namazda avret değildir.
-oz: Kıbleyi araştırıp kılan yanılsa da iade etmez; araştırmadan kılıp yanılan iade eder.
-oz: Niyet kalbin işidir; dil ile söylemek şart değildir.
-al: Kıbleyi bilmediği bir yerde yanındakine sormadan kılıp yanılan ne yapar? | İade eder; sormak gerekirken terk etmiştir.
-al: Namazda biri kıblenin başka yönde olduğunu haber verirse araştırarak kılan ne yapar? | Döner, namazına kaldığı yerden devam eder.
-al: Kadının namazda saçının dörtte biri açılsa ne olur? | Bir rükün edâ edecek kadar açık kalırsa namaz bozulur.
-al: Evden cemaat için çıkıp tekbir alırken niyeti hatırına getirmeyenin namazı olur mu? | Araya namaza yakışmayan bir iş girmemişse olur.
-s: Elbise bulamayan için hangisi daha faziletlidir? | Oturarak îmâ ile kılmak | Ayakta rükû ve secdeyle kılmak | Namazı kazaya bırakmak | Ayakta îmâ ile kılmak || Örtünmenin yerini tutan bir şey yoktur.
-s: Hafif avrette namaza engel olan miktar nedir? | Uzvun dörtte biri | Dirhem | Uzvun yarısı | Uzvun hepsi || Yarısını Ebû Yûsuf ölçü alır.
-s: Kıble aslında nedir? | Kâbe’nin yeri ve üstündeki boşluk | Kâbe’nin taşları | Hacerülesved | Mescid-i Harâm’ın kapısı || Bina taşınabilir.
-s: Araştırdığı cihetten başkasına kılıp kıbleye isabet edenin namazı Ebû Yûsuf’a göre nasıldır? | Câizdir | Bozulur | Mekruhtur | Nafile olur || Ebû Hanîfe ile Muhammed’e göre bozulur.
+# 1-037
+## أَحْكَامُ التَّطَوُّعِ: الشُّرُوعُ وَعَدَدُ الرَّكَعَاتِ وَالرُّكُوبُ | Nafilenin hükümleri: başlamak, rekât sayısı, binek üzerinde kılmak
+g: Nafile namaz başlamadan önce kişiye borç değildir; başlayınca hükmü değişir. Bu ünitede başlanan nafileyi tamamlamak, oturarak ve binek üzerinde kılmak, gece ve gündüz kaçar rekât kılınacağı anlatılır.
+bs: Başlanan nafile
+p: قَالَ: (وَيَلْزَمُ التَّطَوُّعُ بِالشُّرُوعِ مُضِيًّا ‹ف› وَقَضَاءً ‹ف›) لِقَوْلِهِ تَعَالَى: ﴿وَلا تُبْطِلُوا أَعْمَالَكُمْ﴾ وَقِيَاسًا عَلَى الصَّوْمِ فَيَجِبُ الْمُضِيُّ وَيَجِبُ الْقَضَاءُ لِعَدَمِ الْفَصْلِ، وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِلصَّائِمِ: «أَجِبْ أَخَاكَ وَاقْضِ يَوْمًا مَكَانَهُ»، «وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَائِشَةَ وَحَفْصَةَ وَقَدْ أَفْطَرَتَا فِي صَوْمِ التَّطَوُّعِ: اقْضِيَا يَوْمًا مَكَانَهُ وَلَا تَعُودَا»،
+p: وَيَجُوزُ قَاعِدًا مَعَ الْقُدْرَةِ عَلَى الْقِيَامِ لِقَوْلِ عَائِشَةَ: «كَانَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ يُصَلِّي قَاعِدًا، فَإِذَا أَرَادَ أَنْ يَرْكَعَ قَامَ فَقَرَأَ آيَاتٍ ثُمَّ رَكَعَ وَسَجَدَ ثُمَّ عَادَ إِلَى الْقُعُودِ»، وَلِأَنَّ الصَّلَاةَ خَيْرُ مَوْضُوعٍ فَرُبَّمَا شَقَّ عَلَيْهِ الْقِيَامُ فَجَاز لَهُ ذَلِكَ إِحُرَازًا لِلْخَيْرِ، وَهَذَا مِمَّا لَم يُنْقَلُ فِيهِ خِلَافٌ.
+p: قَالَ: (فَإِنِ افْتَتَحَهُ قَائِمًا ثُمَّ قَعَدَ لِغَيْرِ عُذْرٍ جَازَ ‹سم›، وَيُكْرَهُ) وَقَالَا: لَا يَجُوزُ اعْتِبَارًا بِالنَّذْرِ. وَلَهُ أَنَّ فَوَاتَ الْقِيَامِ لَا يُبْطِلُ التَّطَوُّعَ ابْتِدَاءً فَكَذَا بَقَاءً، وَهَذَا لِأَنَّ الْقِيَامَ صِفَةٌ زَائِدَةٌ فَلَا يَلْزَمُ إِلَّا بِالْتِزَامِهِ صَرِيحًا كَالتَّتَابُعِ فِي الصَّوْمِ، وَلِهَذَا خَالَفَ النَّذْرَ.
+t: Müellif dedi ki: {Nafile, başlamakla hem devam ‹ف› hem kaza ‹ف› bakımından bağlayıcı olur.} Çünkü Allah Teâlâ “Amellerinizi boşa çıkarmayın” buyurmuştur. Oruca da kıyas edilir: devam etmek vâcip olur, kaza da vâcip olur, çünkü ikisini ayıran yoktur. Hz. Peygamber oruçluya “Kardeşinin davetine git, yerine bir gün kaza et” buyurmuştur. Nafile oruçta iftar eden Âişe ile Hafsa’ya da “Yerine bir gün kaza edin, bir daha yapmayın” buyurmuştur.
+t: ¶Ayakta durmaya gücü yeterken oturarak kılmak câizdir. Çünkü Âişe “Hz. Peygamber oturarak kılardı; rükû etmek isteyince kalkıp âyetler okur, sonra rükû ve secde eder, sonra oturmaya dönerdi” demiştir. Bir de namaz konmuş bir hayırdır; bazen ayakta durmak ona zor gelir, hayrı elde etmesi için bu câiz olmuştur. Bu, hakkında ihtilaf nakledilmeyen hükümlerdendir.
+t: ¶Müellif dedi ki: {Ayakta başlar, sonra özürsüz oturursa câizdir ‹سم›, fakat mekruhtur.} İkisi der ki: Adağa kıyasla câiz olmaz. Onun delili şudur: Kıyamın bulunmaması nafileyi başlangıçta bozmaz, devamında da bozmaz. Çünkü kıyam fazladan bir vasıftır, ancak açıkça üstlenmekle gerekir; oruçta peş peşe tutmak gibi. Bu yüzden adaktan ayrılır.
+k: **Harfler.** ‹ف› başlanan nafilenin tamamlanmasının vâcip olması: **Şâfiî** ayrılır; ‹ف› bozulan nafilenin kaza edilmesi: **Şâfiî** ayrılır; ‹سم› ayakta başlanan nafileyi özürsüz oturarak tamamlamak: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Şâfiî’ye göre bozulan nafile kaza edilmez; nafile kılan bağışta bulunan gibidir, bağışta bulunana bir şey gerekmez. Hanefîler kılınan kısmın ibadet olduğunu, boşa çıkmaktan korunması gerektiğini söyler.[^1]
+kd: Dört rekâta niyet edip ilk iki rekâtta veya sonraki ikisinde bozan, yalnız iki rekât kaza eder; çünkü her iki rekât ayrı bir namazdır.[^2][^3] Bozmak haramdır, özür müstesnadır.[^4]
+kd: Fetva metni, ayakta başlayıp oturmayı esah olan görüşte mekruh saymaz; şerh ise mekruh der. Özürsüz oturarak kılanın sevabı yarımdır.[^5][^6]
+dk: Âişe ile Hafsa hadisinin Taberânî’deki yolunda desteklenmeyen bir râvi vardır; İbn Kutluboğa, Saîd b. Mansûr’un rivayetini kesintisiz ve râvilerini güvenilir bulur.[^7][^8]
+or: 47:33 | ولا تبطلوا اعملكم | Başlanan ibadetin boşa çıkarılmamasını emreder.
+hd: ibnmajah | صَلَاةُ الْقَاعِدِ عَلَى النِّصْفِ مِنْ صَلَاةِ الْقَائِمِ | Enes’in rivayetidir. Oturarak kılınan nafilenin sevabını bildirir.
+ky: هن 1/68 | Şâfiî ve cevap
+ky: رد 2/31 | iki rekât kaza
+ky: رد 2/32 | asıl
+ky: رد 2/30 | bozmanın hükmü
+ky: رد 2/36 | oturarak kılmak
+ky: رد 2/37 | sevabı
+ky: عر 1/265 | hadisin ilk yolu
+ky: عر 1/266 | sahih yol
+bs: Gece ve gündüz namazının rekâtları
+p: قَالَ: (وَصَلَاةُ اللَّيْلِ رَكْعَتَانِ بِتَسْلِيمَةٍ أَوْ أَرْبَعٌ أَوْ سِتٌّ ‹سم› ‹ف› أَوْ ثَمَانٍ) وَكُلُّ ذَلِكَ نُقِلَ فِي تَهَجُّدِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ. (وَيُكْرَهُ الزِّيَادَةُ عَلَى ذَلِكَ) لِأَنَّهُ لَمْ يُنْقَلْ، وَقِيلَ لَا يُكْرَهُ كَالثَّمَانِ.
+p: قَالَ: (وَفِي النَّهَارِ رَكْعَتَانِ أَوْ أَرْبَعٌ ‹ف›، وَالْأَفْضَلُ فِيهِمَا الْأَرْبَعُ) وَقَالَا: الْأَفْضَلُ فِي اللَّيْلِ الْمَثْنَى اعْتِبَارًا بِالتَّرَاوِيحِ، وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «صَلَاةُ اللَّيْلِ مَثْنَى مَثْنَى» وَبَيْنَ كُلِّ رَكْعَتَيْنِ فَسَلِّمْ، وَلَهُ قَوْلُ عَائِشَةَ: «كَانَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ يُصَلِّي بَعْدَ الْعِشَاءِ أَرْبَعًا لَا تَسْأَلُ عَنْ حُسْنِهِنَّ وَطُولِهِنَّ، ثُمَّ أَرْبَعًا لَا تَسْأَلُ عَنْ حُسْنِهِنَّ وَطُولِهِنَّ».
+p: وَكَانَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ يُوَاظِبُ عَلَى صَلَاةِ الضُّحَى أَرْبَعًا بِتَسْلِيمَةٍ وَلِأَنَّهَا أَدْوَمُ تَحْرِيمَةٍ، فَكَانَ أَشَقَّ فَتَكُونُ أَفْضَلَ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَفْضَلُ الْأَعْمَالِ أَحْمَزُهَا» أَيْ أَشَقُّهَا. أَمَّا التَّرَاوِيحُ فَتُؤَدَّى بِجَمَاعَةٍ فَكَانَ مَبْنَاهَا عَلَى التَّخْفِيفِ دَفْعًا لِلْحَرَجِ عَنْهُمُ.
+p: وَأَمَّا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَثْنَى مَثْنَى» مَعْنَاهُ وَاللَّهُ أَعْلَمُ: أَنَّهُ يَتَشَهَّدُ عَلَى كُلِّ رَكْعَتَيْنِ، فَسَمَّاهُ مَثْنَى لِوُقُوعِ الْفَصْلِ بَيْنَ كُلِّ رَكْعَتَيْنِ بِتَشَهُّدٍ، وَيُؤَيِّدُهُ مَا رُوِيَ: أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «كَانَ يُصَلِّي أَرْبَعًا قَبْلَ الْعَصْرِ يَفْصِلُ بَيْنَهُنَّ بِالسَّلَامِ عَلَى الْمَلَائِكَةِ الْمُقَرَّبِينَ وَمَنْ تَابَعَهُمْ مِنَ الْمُسْلِمِينَ وَالْمُؤْمِنِينَ»، قَالَ التِّرْمِذِيُّ: مَعْنَاهُ الْفَصْلُ بَيْنَهُمَا بِالتَّشَهُّدِ.
+p: (وَلَا يَزِيدُ فِي النَّهَارِ عَلَى أَرْبَعٍ بِتَسْلِيمَةٍ) لِأَنَّهُ لَمْ يُنْقَلْ. قَالَ: (وَطُولُ الْقِيَامِ أَفْضَلُ مِنْ كَثْرَةِ السُّجُودِ) لِمَا رَوَى جَابِرٌ قَالَ: «قِيلَ لِرَسُولِ اللَّهِ ﷺ: أَيُّ الصَّلَاةِ أَفْضَلُ؟ قَالَ: طُولُ الْقُنُوتِ»؛ لِأَنَّهُ أَشَقُّ وَلِأَنَّ فِيهِ قِرَاءَةَ الْقُرْآنِ، وَهُوَ أَفْضَلُ مِنَ التَّسْبِيحِ.
+t: Müellif dedi ki: {Gece namazı bir selâmla iki, dört, altı ‹سم› ‹ف› veya sekiz rekâttır.} Bunların hepsi Hz. Peygamber’in teheccüdünde nakledilmiştir. {Bundan fazlası mekruhtur}, çünkü nakledilmemiştir. “Sekiz gibi mekruh değildir” de denmiştir.
+t: ¶Müellif dedi ki: {Gündüz iki veya dört ‹ف› rekâttır; ikisinde de daha faziletlisi dörttür.} İkisi der ki: Gecede daha faziletlisi, terâvihe kıyasla ikişerdir. Hz. Peygamber de “Gece namazı ikişer ikişerdir, her iki rekât arasında selâm ver” buyurmuştur. Onun delili Âişe’nin sözüdür: “Hz. Peygamber yatsıdan sonra dört rekât kılardı, güzelliğini ve uzunluğunu sorma; sonra dört rekât daha kılardı, güzelliğini ve uzunluğunu sorma.”
+t: ¶Hz. Peygamber kuşluk namazını tek selâmla dört rekât kılmaya devam ederdi. Bir de tahrîmesi daha uzun sürer, daha zordur, öyleyse daha faziletlidir. Hz. Peygamber “Amellerin en faziletlisi en zorudur” buyurmuştur. Terâvihe gelince, o cemaatle eda edilir; onlardan darlığı gidermek için hafiflik üzerine kurulmuştur.
+t: ¶“İkişer ikişer” sözünün mânâsı, Allah bilir, her iki rekâtta teşehhüd okumasıdır. Her iki rekâtın arası teşehhüdle ayrıldığı için ona “ikişer” demiştir. Rivayet edilen şu söz bunu destekler: Hz. Peygamber ikindiden önce dört rekât kılar, aralarını mukarreb meleklere ve onlara uyan müslümanlarla müminlere selâm vermekle ayırırdı. Tirmizî “Mânâsı, aralarını teşehhüdle ayırmaktır” demiştir.
+t: ¶{Gündüz bir selâmla dörtten fazla kılmaz}, çünkü nakledilmemiştir. Müellif dedi ki: {Kıyamı uzatmak, secdeyi çoğaltmaktan daha faziletlidir.} Çünkü Câbir “Allah’ın Resûlü’ne ‘Hangi namaz daha faziletlidir?’ denildi, ‘Kunutu uzun olan’ buyurdu” diye rivayet etmiştir. O daha zordur; onda Kur’an okumak da vardır, bu tesbihten daha faziletlidir.
+k: **Harfler.** ‹سم› gece bir selâmla altı rekât kılmak: **Ebû Yûsuf ile Muhammed** ayrılır; ‹ف› gece bir selâmla altı rekât kılmak: **Şâfiî** ayrılır; ‹ف› gündüz bir selâmla dört rekât kılmak: **Şâfiî** ayrılır.
+k: “Kunut” burada ayakta durmaktır.[^1] Şâfiî’ye göre gece de gündüz de ikişer kılmak daha faziletlidir. Ebû Yûsuf ile Muhammed gündüzde Ebû Hanîfe ile birleşir.[^2]
+kd: Fetva metni Ebû Hanîfe’nin sözünü alır, “gecede ikişer daha faziletlidir, fetva buna göredir” diyenler bulunduğunu da nakleder.[^3][^4] Kıyamı uzatmak ile secdeyi çoğaltmak arasındaki tercihte iki rivayet vardır: secdeyi çoğaltmak Muhammed’in sözü, kıyamı uzatmak Ebû Hanîfe’nin görüşüdür; el-Bedâi‘ ikincisini sahih saymıştır.[^5]
+dk: “Her iki rekât arasında selâm ver” sözünü Mâlik, İbn Ömer’in sözü olarak rivayet eder.[^6] Altı ve sekiz rekâtın tek selâmla kılındığını açıkça bildiren bir rivayeti İbn Kutluboğa bulamamıştır; Hz. Âişe’nin rivayetleri aralarda oturup selâm verildiğine daha uygundur.[^7] “Amellerin en faziletlisi en zorudur” sözü için bir kaynak yazmamıştır.[^1]
+hd: bukhari | صَلَاةُ اللَّيْلِ مَثْنَى مَثْنَى | İbn Ömer’in rivayetidir. Ebû Yûsuf ile Muhammed’in delilidir.
+hd: muslim | يُصَلِّي أَرْبَعًا فَلَا تَسْأَلْ عَنْ حُسْنِهِنَّ وَطُولِهِنَّ | Hz. Âişe’nin rivayetidir. Ebû Hanîfe’nin delilidir.
+hd: muslim | أَفْضَلُ الصَّلَاةِ طُولُ الْقُنُوتِ | Câbir’in rivayetidir. Kıyamı uzatmanın faziletini bildirir.
+ky: عر 1/272 | kunutun mânâsı; en zor amel sözü
+ky: هن 1/67 | Şâfiî’nin görüşü
+ky: رد 2/15 | rekât sayısı
+ky: رد 2/16 | faziletlisi
+ky: رد 2/17 | kıyam ve secde
+ky: عر 1/269 | selâm ver sözü
+ky: عر 1/268 | tek selâm rivayeti
+bs: Nafilede kıraat ve binek üzerinde kılmak
+p: قَالَ: (والْقِرَاءَةُ وَاجِبَةٌ فِي جَمِيعِ رَكَعَاتِ النَّفْلِ) لِأَنَّ كُلَّ شَفْعٍ صَلَاةٌ، فَإِنَّهُ لَا يَجِبُ بِالتَّحْرِيمَةِ سِوَى شَفْعٍ وَاحِدٍ، وَالْقِيَامُ إِلَى الثَّالِثَةِ كَتَحْرِيمَةٍ مُبْتَدَأَةٍ حَتَّى قَالْوا يُسْتَحَبُّ الِاسْتِفْتَاحُ فِي الثَّالِثَةِ. وَيَجُوزُ لِلرَّاكِبِ أَنْ يَتَنَفَّلَ عَلَى دَابَّتِهِ إِلَى أَيِّ جِهَةٍ تَوَجَّهَتْ يُومِئُ إِيمَاءً إِذَا كَانَ خَارِجَ الْمِصْرِ.
+p: قَالَ ابْنُ عُمَرَ: «رَأَيْتُ رَسُولَ اللَّهِ ﷺ يُصَلِّي عَلَى حِمَارٍ وَهُوَ مُتَوَجِّهٌ إِلَى خَيْبَرَ يُومِئُ إِيمَاءً». وَعَنْ أَبِي حَنِيفَةَ أَنَّهُ يَنْزِلُ لِرَكْعَتَيِ الْفَجْرِ لِأَنَّهُمَا آكَدُ مِنْ غَيْرِهِمَا. وَعَنْ أَبِي يُوسُفَ أَنَّهُ يَجُوزُ فِي الْمِصْرِ أَيْضًا. وَعَنْ مُحَمَّدٍ أَنَّهُ يُكْرَهُ. وَقَالَ أَبُو حَنِيفَةَ: لَا يَجُوزُ لِأَنَّ النَّصَّ وَرَدَ خَارِجَ الْمِصْرِ؛ لِأَنَّ الْحَاجَةَ إِلَى الرُّكُوبِ فِيهِ أَغْلَبُ، فَلَا يُقَاسُ عَلَيْهِ الْمِصْرُ.
+t: Müellif dedi ki: {Nafilenin bütün rekâtlarında kıraat vâciptir.} Çünkü her iki rekât bir namazdır; tahrîmeyle yalnız iki rekât vâcip olur. Üçüncüye kalkmak yeni bir tahrîme gibidir. Öyle ki dediler: Üçüncüde Sübhâneke okumak müstehaptır. Binekte olanın şehir dışındaysa hayvanı üzerinde, o hangi yöne dönerse dönsün, îmâ ederek nafile kılması câizdir.
+t: ¶İbn Ömer “Allah’ın Resûlü’nü, Hayber’e yönelmişken bir merkep üzerinde îmâ ederek namaz kılarken gördüm” demiştir. Ebû Hanîfe’den: Sabahın iki rekâtı için iner; çünkü onlar öbürlerinden kuvvetlidir. Ebû Yûsuf’tan: Şehirde de câizdir. Muhammed’den: Mekruhtur. Ebû Hanîfe der ki: Câiz olmaz; çünkü nas şehir dışında gelmiştir, binmeye ihtiyaç orada daha çoktur, şehir ona kıyas edilmez.
+k: “Vâcip” burada farz mânâsındadır; dört rekâtlık nafilede bir rekâtta kıraati terk eden o iki rekâtı kaza eder.[^1][^2] Hayvanı üzerinde başlayan inip devam edebilir; yerde başlayan binerse yeniden kılar. Çünkü yerde başlayan rükû ve secdeyi üstlenmiştir.[^3]
+kd: Fetva metnine göre farz, vâcip ve sabah sünneti ancak özürle binek üzerinde kılınır; yağmur, çok çamur, yol arkadaşlarının uzaklaşması ve yardımsız binememek özürdür.[^4][^5]
+dk: İbn Ömer hadisi “îmâ ederek” kaydı olmadan Müslim’dedir; şerhteki bütün lafız Enes’ten gelir.[^6][^7]
+hd: bukhari | يُصَلِّي فِي السَّفَرِ عَلَى رَاحِلَتِهِ حَيْثُ تَوَجَّهَتْ بِهِ يُومِئُ إِيمَاءً | İbn Ömer’in rivayetidir. Binek üzerinde nafilenin delilidir.
+tb: Bir selâmla kaç rekât
+| Vakit | Ebû Hanîfe | Ebû Yûsuf ve Muhammed | Şâfiî |
+| Gece, en çok | Sekiz | İki | — |
+| Gece, faziletlisi | Dörder | İkişer | İkişer |
+| Gündüz, en çok | Dört | Dört | — |
+| Gündüz, faziletlisi | Dörder | Dörder | İkişer |
+ky: رد 2/28 | kıraatin farz oluşu
+ky: رد 2/33 | terkinde kaza
+ky: هن 1/70 | inmek ve binmek
+ky: رد 2/40 | özürler
+ky: رد 2/42 | farz ve vâcip
+ky: عر 1/273 | İbn Ömer hadisi
+ky: عر 1/274 | Enes hadisi
+oz: Başlanan nafileyi tamamlamak, bozulursa kaza etmek vâciptir.
+oz: Nafile oturarak kılınabilir; ayakta başlayıp özürsüz oturmak Ebû Hanîfe’ye göre câizdir.
+oz: Gece bir selâmla en çok sekiz, gündüz en çok dört rekât kılınır.
+oz: Kıyamı uzatmak secdeyi çoğaltmaktan faziletlidir.
+oz: Nafilenin her rekâtında kıraat gerekir; şehir dışında binek üzerinde îmâ ile kılınabilir.
+al: Dört rekâta niyet edip birinci rekâtta bozan kaç rekât kaza eder? | İki rekât.
+al: Yolda giden kişi binek üzerinde farz kılabilir mi? | Özürsüz kılamaz; yağmur ve çamur gibi özür varsa kılar.
+al: Şehir içinde binek üzerinde nafile kılınır mı? | Ebû Hanîfe’ye göre kılınmaz, Ebû Yûsuf’a göre kılınır, Muhammed’e göre mekruhtur.
+al: Nafilenin üçüncü rekâtına kalkınca ne okunur? | Yeni bir başlangıç gibi Sübhâneke okumak müstehaptır.
+s: Nafileye başlayanın onu bozunca kaza etmesine delil hangi âyettir? | “Amellerinizi boşa çıkarmayın” | “Namazı kılın” | “Kolayınıza geleni okuyun” | “Rükû edin” || Oruç hakkındaki hadisler de delildir.
+s: Gündüz bir selâmla en çok kaç rekât kılınır? | Dört | İki | Altı | Sekiz || Fazlası nakledilmemiştir.
+s: Terâvih niçin ikişer rekât kılınır? | Cemaatle kılındığından hafiflik için | Gece kılındığı için | Farz olduğu için | Kıraati kısa olduğu için || Darlığı gidermek içindir.
+s: Nafilenin her rekâtında kıraat niçin gerekir? | Her iki rekât ayrı bir namaz olduğu için | Kısa olduğu için | Cemaatsiz kılındığı için | Gizli okunduğu için || Üçüncüye kalkmak yeni tahrîme gibidir.
 
-# 1-024
-## بَابُ الْأَفْعَالِ فِي الصَّلَاةِ: الِافْتِتَاحُ | Namazdaki fiiller bâbı: namaza başlamak
-g: Bu bâb namazı baştan sona, yapıldığı sırayla anlatır. İlk ünitede huşû, iftitah tekbiri, ellerin kaldırılması ve bağlanması ile Sübhâneke okunması yer alır.
-bs: Huşû ve bakılacak yer
-p: (بَابُ الْأَفْعَالِ فِي الصَّلَاةِ) قَالَ: (وَيَنْبَغِي لِلْمُصَلِّي أَنْ يَخْشَعَ فِي صَلَاتِهِ) لِقَوْلِهِ تَعَالَى: ﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ﴾ ﴿الَّذِينَ هُمْ فِي صَلاتِهِمْ خَاشِعُونَ﴾ «وَكَانَ ﷺ إِذَا صَلَّى كَانَ لِجَوْفِهِ أَزِيزٌ كَأَزِيزِ الْمِرْجَلِ». (وَيَكُونُ نَظَرُهُ إِلَى مَوْضِعِ سُجُودِهِ) لِمَا رُوِيَ: «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ كَانَ لَا يُجَاوِزُ بَصَرُهُ فِي صَلَاتِهِ مَوْضِعَ سُجُودِهِ تَخَشُّعًا لِلَّهِ تَعَالَى»، وَهُوَ أَقْرَبُ إِلَى التَّعْظِيمِ مِنْ إِرْسَالِ الطَّرْفِ يَمِينًا وَشِمَالًا.
-t: {Namazdaki fiiller bâbı.} Müellif dedi ki: {Namaz kılanın namazında huşû içinde olması gerekir.} Çünkü Allah Teâlâ “Müminler kurtuluşa ermiştir” “Onlar namazlarında huşû içindedir” buyurmuştur. Hz. Peygamber namaz kılarken içinden kaynayan tencere sesi gibi bir ses gelirdi. {Bakışı secde yerinde olur.} Çünkü Hz. Peygamber’in, Allah Teâlâ’ya huşû ile, namazda bakışını secde yerinden ileri geçirmediği rivayet edilmiştir. Bu, bakışı sağa sola salmaktan tâzime daha yakındır.
-k: Bakılacak yer her rükünde ayrıdır: ayakta secde yeri, rükûda ayakların üstü, secdede burnun ucu, otururken kucak, selâmda omuzlar. Hepsinden maksat huşûdur.[^1][^2]
-kd: Bakışı böyle tutmak fetva metninde sünnet değil edeptir; terk etmek kötülük sayılmaz, yapmak daha faziletlidir.[^1]
-dk: “Bakışını secde yerinden ileri geçirmezdi” hadisinin senedinde bilinmeyen bir râvi vardır. Aynı mânâda mürsel bir rivayet ile Hâkim’in sahih saydığı bir rivayet bulunur.[^3][^4]
-or: 23:2 | الذين هم في صلاتهم خشعون | Huşûnun namazda istendiğini bildirir.
-hd: nasai | وَهُوَ يُصَلِّي وَلِجَوْفِهِ أَزِيزٌ كَأَزِيزِ الْمِرْجَلِ يَعْنِي يَبْكِي | Mutarrif’in babasından rivayetidir. Hz. Peygamber’in namazdaki huşûunu anlatır.
-ky: رد 1/477 | bakışın edep oluşu
-ky: رد 1/478 | öbür rükünlerde bakış
-ky: عر 1/147 | bakış hadisi
-ky: عر 1/148 | öbür rivayetler
-bs: İftitah tekbiri
-p: قَالَ: (وَمَنْ أَرَادَ الدُّخُولَ فِي الصَّلَاةِ كَبَّرَ) لِقَوْلِهِ تَعَالَى: ﴿وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّى﴾ وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا يَقْبَلُ اللَّهُ صَلَاةَ امْرِئٍ حَتَّى يَضَعَ الطَّهُورَ مَوَاضِعَهُ»، وَيَسْتَقْبِلَ الْقِبْلَةَ وَيَقُولَ: اللَّهُ أَكْبَرُ، وَإِنِ افْتَتَحَ بِلَفْظٍ آخَرَ يَشْتَمِلُ عَلَى الثَّنَاءِ وَالتَّعْظِيمِ كَالتَّهْلِيلِ وَالتَّسْبِيحِ أَوْ بِاسْمٍ آخَرَ كَقَوْلِهِ الرَّحْمَنُ أَكْبَرُ أَجْزَأَهُ.
-p: وَقَالَ أَبُو يُوسُفَ: لَا يَجُوزُ إِلَّا بِلَفْظِ التَّكْبِيرِ وَهُوَ قَوْلُهُ: اللَّهُ أَكْبَرُ، اللَّهُ الْأَكْبَرُ، اللَّهُ الْكَبِيرُ، اللَّهُ كَبِيرٌ، إِلَّا أَنْ لَا يُحْسِنُهُ؛ لِأَنَّ الْمُتَوَارَثَ اللَّهُ أَكْبَرُ، وَأَفْعَلُ وَفَعِيلٌ سَوَاءٌ فِي صِفَاتِهِ تَعَالَى. وَلَهُمَا قَوْله تَعَالَى: ﴿وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّى﴾ نَزَلَتْ فِي تَكْبِيرَةِ الِافْتِتَاحِ فَقَدِ اعْتَبَرَ مُطْلَقَ الذِّكْرِ، وَتَقْيِيدُ الْكِتَابِ بِخَبَرِ الْوَاحِدِ لَا يَجُوزُ.
-p: وَلَوِ افْتَتَحَ بِقَوْلِهِ اللَّهُ أَوِ الرَّحْمَنُ جَازَ عِنْدَ أَبِي حَنِيفَةَ لِوُجُودِ الذِّكْرِ. وَقَالَ مُحَمَّدٌ: لَا يَجُوزُ إِلَّا أَنْ يَضُمَّ إِلَيْهِ الصِّفَةَ كَقَوْلِهِ أَجَلُّ أَوْ أَعْظَمُ، وَلَوْ قَالَ: اللَّهُمَّ، الْأَصَحُّ أَنَّهُ يَجُوزُ وَمَعْنَاهُ: يَا اللَّهُ، وَالْمِيمُ الْمُشَدَّدَةُ خَلَفٌ عَنِ النِّدَاءِ، وَلَوْ قَالَ: اللَّهُمَّ اغْفِرْ لِي لَا يَجُوزُ لِأَنَّهُ لَيْسَ بِتَعْظِيمٍ خَالِصٍ،
-p: وَلَوِ افْتَتَحَ الْأَخْرَسُ وَالْأُمِّيُّ بِالنِّيَّةِ جَازَ، وَالْأَفْضَلُ أَنْ يُكَبِّرَ الْمَأْمُومُ مُقَارِنًا لِتَكْبِيرِ الْإِمَامِ وَعِنْدَهُمَا بَعْدَهُ، وَفِي السَّلَامِ بَعْدَهُ بِالِاتِّفَاقِ، وَالْفَرْقُ لِأَبِي حَنِيفَةَ أَنَّ التَّكْبِيرَ شُرُوعٌ فِي الْعِبَادَةِ، فَالْمُسَارَعَةُ إِلَيْهِ أَفْضَلُ، وَالسَّلَامُ خُرُوجٌ مِنْهَا، فَالْإِبْطَاءُ أَفْضَلُ، وَيَحْذِفُ التَّكْبِيرَ وَهُوَ السُّنَّةُ، وَلِأَنَّ الْمَدَّ فِي أَوَّلِهِ كُفْرٌ لِكَوْنِهِ اسْتِفْهَامًا، وَفِي آخِرِهِ لَحْنٌ مِنْ حَيْثُ الْعَرَبِيَّةِ.
-t: Müellif dedi ki: {Namaza girmek isteyen tekbir alır.} Çünkü Allah Teâlâ “Rabbinin adını anıp namaz kılan” buyurmuştur. Hz. Peygamber de “Allah, kişi temizliği yerli yerine koyup kıbleye yönelmedikçe ve ‘Allah en büyüktür’ demedikçe namazını kabul etmez” buyurmuştur. Tehlil ve tesbih gibi övgü ve tâzim içeren başka bir sözle yahut “Rahmân en büyüktür” gibi başka bir isimle başlarsa yeter.
-t: ¶Ebû Yûsuf der ki: Ancak tekbir lafzıyla câizdir. Bu da “Allahu ekber, Allahu’l-ekber, Allahu’l-kebîr, Allahu kebîr” sözleridir; bunu beceremeyen müstesnadır. Çünkü devralınan “Allahu ekber”dir; “ekber” ve “kebîr” kalıpları Allah Teâlâ’nın sıfatlarında birdir. İkisinin delili Allah Teâlâ’nın “Rabbinin adını anıp namaz kılan” sözüdür. İftitah tekbiri hakkında inmiştir, mutlak anmaya itibar etmiştir. Kitabı haber-i vâhidle kayıtlamak câiz değildir.
-t: ¶Yalnız “Allah” veya “Rahmân” diyerek başlarsa Ebû Hanîfe’ye göre câizdir; çünkü anma bulunmuştur. Muhammed der ki: “Çok yücedir” veya “çok uludur” gibi bir sıfat katmadıkça câiz olmaz. “Allahümme” derse esah olan câiz olmasıdır; mânâsı “Ey Allah”tır, şeddeli mîm nidâ harfinin yerini tutar. “Allah’ım, beni bağışla” derse câiz olmaz; çünkü bu hâlis tâzim değildir.
-t: ¶Dilsiz ve okuma bilmeyen, niyetle başlarsa câizdir. İmama uyanın imamın tekbiriyle birlikte tekbir alması daha faziletlidir. İkisine göre ondan sonra alır. Selâmda ise ittifakla ondan sonradır. Ebû Hanîfe’ye göre fark şudur: Tekbir ibadete başlamaktır, onda acele etmek daha faziletlidir; selâm ondan çıkmaktır, ağır davranmak daha faziletlidir. Tekbiri uzatmadan söyler, sünnet budur. Çünkü başını uzatmak soru olduğundan küfürdür, sonunu uzatmak Arapça bakımından hatadır.
-k: İftitah tekbiri Hanefîlere göre rükün değil şarttır; Şâfiî’ye göre rükündür. Bu yüzden Hanefîlere göre farz için alınan tekbirle nafile de kılınabilir.[^1]
-kd: Fetva metni Ebû Hanîfe ile Muhammed’in görüşünü alır, fakat tekbirden başka bir sözle başlamayı tahrîmen mekruh sayar; “Allahu ekber” demek vâciptir.[^2][^3] Yalnız “Allah” deyip sıfat eklemeyenin başlamış olmayacağını tercih edilen görüş olarak verir.[^4]
-kd: Baştaki hemzelerden birini uzatmak namazı bozar; mânâsını bilerek kasten yapmak küfürdür.[^4] Rükûdaki imama yetişen kimse tekbiri ayakta almalıdır. Rükûya eğilirken alırsa, ayakta durmaya daha yakın olduğu sırada almışsa sahih olur.[^4] Dilsiz dilini kımıldatmak zorunda değildir.[^5]
-or: 87:15 | وذكر اسم ربه فصلي | Anma kayıtsız söylenmiştir; Ebû Hanîfe ile Muhammed bununla delil getirir.
-hd: bukhari | إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ | Ebû Hüreyre’nin rivayetidir. Namazını eksik kılan bedevîye öğretilen sıradır.
-ky: هن 1/48 | tekbirin şart oluşu
-ky: رد 1/479 | tekbirin vâcip lafzı
-ky: رد 1/483 | başka sözle başlamanın kerâheti
-ky: رد 1/480 | yalnız “Allah” demek; uzatmak; ayakta olmak
-ky: رد 1/481 | dilsiz
-bs: Elleri kaldırmak
-p: قَالَ: (وَيَرْفَعُ يَدَيْهِ لِيُحَاذِي إِبْهَامَاهُ شَحْمَتَيْ ‹ف› أُذُنَيْهِ) لِقَوْلِهِ ﷺ لِوَائِلِ بْنِ حُجْرٍ: «إِذَا افْتَتَحْتَ الصَّلَاةَ فَارْفَعْ يَدَيْكَ حِذَاءَ أُذُنَيْكَ»، وَهُوَ أَنْ يَرْفَعَهُمَا مَنْصُوبَتَيْنِ حَتَّى تَكُونَ الْأَصَابِعُ مَعَ الْكَفِّ نَحْوَ الْقِبْلَةِ وَلَا يُفَرِّجُ بَيْنَ الْأَصَابِعِ، وَهَكَذَا تَكْبِيرَةُ الْقُنُوتِ وَصَلَاةُ الْعِيدَيْنِ.
-p: (وَلَا يَرْفَعُهُمَا ‹ف› فِي تَكْبِيرَةٍ سِوَاهَا) لِقَوْلِهِ ﷺ: «لَا تُرْفَعُ الْأَيْدِي إِلَّا فِي سَبْعِ مَوَاطِنَ»، وَذَكَرَ هَذِهِ الثَّلَاثَةَ، وَأَرْبَعًا فِي الْحَجِّ نَذْكُرُهَا إِنْ شَاءَ اللَّهُ تَعَالَى.
-t: Müellif dedi ki: {Ellerini, başparmakları kulak ‹ف› memelerinin hizasına gelecek kadar kaldırır.} Çünkü Hz. Peygamber, Vâil b. Hucr’a “Namaza başlayınca ellerini kulaklarının hizasına kaldır” buyurmuştur. Ellerini dik olarak kaldırır; parmaklar avuçla birlikte kıbleye bakar. Parmaklarının arasını açmaz. Kunut tekbiri ve bayram namazı da böyledir.
-t: ¶{Bundan başka tekbirde ellerini kaldırmaz ‹ف›.} Çünkü Hz. Peygamber “Eller ancak yedi yerde kaldırılır” buyurmuş, bu üçünü ve hacda dört yeri zikretmiştir. Onları inşallah anlatacağız.
-k: **Harfler.** ‹ف› elleri kulak hizasına kaldırmak: **Şâfiî** ayrılır; ‹ف› başka tekbirlerde elleri kaldırmamak: **Şâfiî** ayrılır.
-k: Şâfiî’ye göre eller omuz hizasına kaldırılır, ayrıca rükûya giderken ve rükûdan kalkarken de kaldırılır.[^1][^2] Hanefîler omuz hizasını bildiren hadisi özür hâline yorar. Elleri kaldırmak, tekbiri işitmeyene haber vermek içindir; kulak hizası buna daha uygundur.[^1]
-kd: Fetva metninde eller önce kaldırılır, sonra tekbir alınır; başparmaklar kulak memelerine değdirilir. Kadın ellerini omuz hizasına kaldırır.[^3][^4] Namazda bu üç tekbirde, hacda Hacerülesved’i selâmlarken, Safâ’da, Merve’de, Arafat’ta ve cemrelerde kaldırılır.[^5][^6]
-dk: “Eller ancak yedi yerde kaldırılır” hadisini Taberânî rivayet eder; içinde kunut ve bayram yoktur, senedinde zayıf bir râvi vardır. İbn Kutluboğa, bunun yerine İbn Mes‘ûd’un elini yalnız ilk tekbirde kaldırdığını bildiren rivayetin delil getirilmesini doğru bulur; Tirmizî ona “hasen” demiştir.[^7][^8][^9] İki kaldırma hadisini, avuçlar omuz, başparmaklar kulak hizasında olur diye birleştirir.[^7]
-hd: muslim | رَفَعَ يَدَيْهِ حِينَ دَخَلَ فِي الصَّلَاةِ كَبَّرَ | Vâil b. Hucr’un rivayetidir; devamında ellerin kulak hizasında olduğu söylenir.
-hd: tirmidhi | أَلَا أُصَلِّي بِكُمْ صَلَاةَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَصَلَّى فَلَمْ يَرْفَعْ يَدَيْهِ إِلَّا فِي أَوَّلِ مَرَّةٍ | İbn Mes‘ûd’un rivayetidir. Ellerin yalnız başta kaldırıldığına delildir.
-ky: هن 1/48 | Şâfiî’nin görüşü; hadisin yorumu
-ky: هن 1/52 | rükûda elleri kaldırmak
-ky: رد 1/482 | tekbirden önce kaldırmak
-ky: رد 1/483 | kadının ellerini kaldırması
-ky: رد 1/506 | kaldırılacak yerler
-ky: رد 1/507 | yerlerin sayımı
-ky: عر 1/150 | iki hadisin birleştirilmesi; yedi yer hadisi
-ky: عر 1/151 | senedi; doğru delil
-ky: عر 1/152 | Tirmizî’nin hükmü
-bs: Elleri bağlamak ve Sübhâneke
-p: قَالَ: (ثُمَّ يَعْتَمِدُ بِيَمِينِهِ عَلَى رُسْغِ يَسَارِهِ تَحْتَ سُرَّتِهِ ‹ف›) لِقَوْلِهِ ﷺ: «ثَلَاثٌ مِنْ أَخْلَاقِ الْأَنْبِيَاءِ: تَعْجِيلُ الْإِفْطَارِ، وَتَأْخِيرُ السُّحُورِ، وَوَضْعُ الْيَمِينِ عَلَى الشِّمَالِ تَحْتَ السُّرَّةِ» وَالْمَرْأَةُ تَضَعُ يَدَهَا عَلَى صَدْرِهَا لِأَنَّهُ أَسْتَرُ لَهَا وَيَقْبِضُ بِكَفِّهِ الْيُمْنَى رُسْغَ الْيُسْرَى كُلَّمَا فَرَغَ مِنَ التَّكْبِيرِ فَهُوَ أَبْلَغُ فِي التَّعْظِيمِ، وَهَكَذَا فِي تَكْبِيرَةِ الْقُنُوتِ وَالْجِنَازَةِ لِأَنَّهُ قِيَامٌ مُمْتَدٌّ كَالْقِرَاءَةِ.
-p: وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ الْإِرْسَالَ فِيهِمَا، وَهُوَ قَوْلُ مُحَمَّدٍ وَهُوَ اخْتِيَارُ مَشَايِخِنَا رَحِمَهُمُ اللَّهُ، لِأَنَّهَا قَوْمَةٌ لَا قِرَاءَةَ فِيهَا كَمَا بَيْنَ الرُّكُوعِ وَالسُّجُودِ، وَبَيْنَ تَكْبِيرَاتِ الْعِيدَيْنِ يُرْسِلُهُمَا لِأَنَّ الْوَضْعَ لَا يُفِيدُ لِتَتَابُعِ التَّكْبِيرَاتِ. قَالَ: (وَيَقُولُ: سُبْحَانَكَ ‹س› ‹ف› اللَّهُمَّ إِلَى آخِرِهِ) وَزَادَ مُحَمَّدٌ وَجَلَّ ثَنَاؤُكَ وَلَا يَزِيدُ عَلَيْهِ.
-p: وَقَالَ أَبُو يُوسُفَ: يَجْمَعُ بَيْنَهُ وَبَيْنَ قَوْلِهِ - وَجَّهْتُ وَجْهِيَ - إِلَى آخِرِهِ؛ لِأَنَّ الْأَخْبَارَ وَرَدَتْ بِهِمَا فَيَجْمَعُ بَيْنَهُمَا. وَلَهُمَا مَا رَوَى ابْنُ مَسْعُودٍ وَأَنَسٌ رَضِيَ اللَّهُ عَنْهُمَا عَنْ رَسُولِ اللَّهِ ﷺ: «أَنَّهُ كَانَ إِذَا كَبَّرَ لِافْتِتَاحِ الصَّلَاةِ قَرَأَ سُبْحَانَكَ اللَّهُمَّ» إِلَى آخِرِهِ، وَهَكَذَا رُوِيَ عَنْ أَبِي بَكْرٍ وَعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا.
-p: وَمَا رُوِيَ مِنْ حَدِيثِ التَّوَجُّهِ كَانَ فِي ابْتِدَاءِ الْإِسْلَامِ، فَلَمَّا شُرِعَ التَّسْبِيحُ نُسِخَ كَمَا رُوِيَ أَنَّهُ كَانَ يَقُولُ فِي الرُّكُوعِ: «رَكَعَ لَكَ ظَهْرِي»، وَفِي السُّجُودِ: «سَجَدَ لَكَ وَجْهِي»، فَلَمَّا نَزَلَ: ﴿فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ﴾ جَعَلُوهُ فِي الرُّكُوعِ وَنَزَلَ: ﴿سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى﴾ فَجَعَلُوهُ فِي السُّجُودِ وَنُسِخَ مَا كَانُوا يَقُولُونَهُ قَبْلَهُ، فَكَذَلِكَ فِيمَا نَحْنُ فِيهِ تَوْفِيقًا بَيْنَ الْحَدِيثَيْنِ.
-t: Müellif dedi ki: {Sonra sağ eliyle sol bileğini göbeğinin altında ‹ف› tutar.} Çünkü Hz. Peygamber “Üç şey peygamberlerin ahlâkındandır: iftarda acele etmek, sahuru geciktirmek ve göbeğin altında sağ eli sol elin üzerine koymak” buyurmuştur. Kadın elini göğsünün üzerine koyar; bu onu daha çok örter. Tekbiri bitirince sağ avucuyla sol bileğini kavrar, bu tâzimde daha ileridir. Kunut ve cenaze tekbirinde de böyledir; çünkü o, kıraatte olduğu gibi uzun bir duruştur.
-t: ¶Hasan, Ebû Hanîfe’den bu ikisinde ellerin salınacağını rivayet etmiştir; Muhammed’in sözü budur, meşâyihimiz de onu seçmiştir. Çünkü o, rükû ile secde arasındaki gibi, kıraat bulunmayan bir duruştur. Bayram tekbirleri arasında ellerini salar; tekbirler art arda geldiğinden bağlamanın faydası yoktur. Müellif dedi ki: {“Sübhâneke Allahümme…” duasını sonuna kadar okur ‹س› ‹ف›.} Muhammed “senân yücedir” sözünü eklemiştir. Buna başka bir şey eklemez.
-t: ¶Ebû Yûsuf der ki: Onunla “Yüzümü çevirdim…” duasını sonuna kadar birleştirir; çünkü haberler ikisiyle de gelmiştir, ikisi birleştirilir. İkisinin delili, İbn Mes‘ûd ve Enes’in “Allah’ın Resûlü namaza başlamak için tekbir alınca ‘Sübhâneke Allahümme…’ okurdu” rivayetidir. Ebû Bekir ve Ömer’den de böyle rivayet edilmiştir.
-t: ¶“Yüzümü çevirdim” hadisi ise İslâm’ın başlangıcında idi; tesbih konunca neshedildi. Rükûda “Sırtım sana eğildi”, secdede “Yüzüm sana secde etti” derdi. “Ulu Rabbinin adını tesbih et” inince onu rükûa, “Yüce Rabbinin adını tesbih et” inince onu secdeye koydular; önceden söyledikleri neshedildi. Konumuzda da böyledir; iki hadis böylece birleştirilmiş olur.
-k: **Harfler.** ‹ف› elleri göbeğin altında bağlamak: **Şâfiî** ayrılır; ‹س› yalnız Sübhâneke okumak: **Ebû Yûsuf** ayrılır; ‹ف› yalnız Sübhâneke okumak: **Şâfiî** ayrılır.
-k: Şâfiî elleri göğsün üzerine koyar, Mâlik’e göre eller salınır.[^1] Hanefîlerin ölçüsü şudur: İçinde sünnet olan bir zikir bulunan her uzun duruşta eller bağlanır; böyle olmayanda salınır.[^1]
-kd: Fetvaya esas metin, kunutta ve cenaze tekbirlerinde ellerin bağlanmasını alır; şerhte meşâyihin seçtiği söylenen “salmak” bunun aksidir.[^2][^3] “Senân yücedir” sözü cenaze dışında terk edilir. “Yüzümü çevirdim” duası yalnız nafilede okunur.[^3]
-kd: İmam kıraate başladıktan sonra uyan kimse Sübhâneke okumaz.[^3]
-dk: “Göbeğin altında” sözü peygamberlerin ahlâkı hadisinde bulunmaz; Taberânî’nin rivayetinde yalnız sağ eli solun üzerine koymak vardır. Yer hakkında Hz. Ali’nin “Sünnet, avucu avucun üzerine göbeğin altına koymaktır” sözünün senedi zayıf sayılmıştır. İbn Kutluboğa, İbn Ebî Şeybe’deki Vâil hadisinin senedini iyi bulur ve ona dayanır.[^4][^5][^6] “Sırtım sana eğildi” rivayetini bulamamıştır.[^7]
-hd: abudawud | السُّنَّةُ وَضْعُ الْكَفِّ عَلَى الْكَفِّ فِي الصَّلَاةِ تَحْتَ السُّرَّةِ | Hz. Ali’nin sözüdür. Senedi hakkında söz edilmiştir.
-hd: abudawud | اجْعَلُوهَا فِي رُكُوعِكُمْ | Ukbe b. Âmir’in rivayetidir. Rükû ve secde tesbihlerinin iki âyetle konduğunu bildirir.
-tb: Namaza başlarken ihtilaf edilen yerler
-| Konu | Ebû Hanîfe | Ebû Yûsuf | Muhammed | Şâfiî |
-| Başka tâzim sözüyle başlamak | Câiz | Câiz değil | Câiz | — |
-| Yalnız “Allah” demek | Câiz | Câiz değil | Câiz değil | — |
-| İmama uyanın tekbiri | İmamla birlikte | İmamdan sonra | İmamdan sonra | — |
-| Ellerin hizası | Kulak | Kulak | Kulak | Omuz |
-| “Yüzümü çevirdim” duası | Okunmaz | Sübhâneke ile birlikte | Okunmaz | Sübhâneke yerine başka dua |
-ky: هن 1/49 | Şâfiî ve Mâlik; bağlamanın ölçüsü
-ky: رد 1/487 | ellerin bağlanması
-ky: رد 1/488 | kunut ve cenaze; Sübhâneke’nin lafzı
-ky: عر 1/155 | peygamberlerin ahlâkı hadisi
-ky: عر 1/156 | yerin zikredilmemesi
-ky: عر 1/157 | Vâil hadisi
-ky: عر 1/161 | rükû ve secde tesbihleri
-oz: Namaz kılan huşû içinde olur, ayakta secde yerine bakar.
-oz: Namaza tekbirle başlanır; Ebû Hanîfe ile Muhammed’e göre tâzim bildiren başka söz de yeter, Ebû Yûsuf’a göre yetmez.
-oz: Eller kulak memesi hizasına kaldırılır; öbür tekbirlerde kaldırılmaz.
-oz: Sağ el sol bileği göbeğin altında tutar; kadın elini göğsüne koyar.
-oz: Tekbirden sonra Sübhâneke okunur.
-al: “Allah’ım, beni bağışla” diyerek namaza başlanır mı? | Başlanmaz; bu söz hâlis tâzim değil, bir ihtiyacı istemektir.
-al: Rükûda imama yetişen, tekbiri eğilerek alsa ne olur? | Ayakta durmaya yakınken alırsa sahihtir; rükûya yakınken alırsa başlamış olmaz.
-al: İmam Fâtiha’ya başlamışken namaza giren Sübhâneke okur mu? | Okumaz, imamı dinler.
-al: Rükûdan kalkınca eller bağlanır mı? | Bağlanmaz; o duruş uzun değildir.
-s: Ebû Hanîfe’ye göre imama uyan ne zaman tekbir alır? | İmamla birlikte | İmamdan önce | İmamdan sonra | Rükûdan önce || İbadete başlamakta acele etmek faziletlidir.
-s: Tekbirin başını uzatmak niçin sakıncalıdır? | Soru mânâsı verdiği için | Sesi kıstığı için | Vakti geçirdiği için | Kıraati bozduğu için || Sonunu uzatmak ise dil hatasıdır.
-s: Eller namazda hangi tekbirlerde kaldırılır? | İftitah, kunut ve bayram | Rükû ve secde | Hepsi | Yalnız cenaze || Hacda ayrıca kaldırılan yerler vardır.
-s: “Yüzümü çevirdim” duasını Sübhâneke ile birleştiren kimdir? | Ebû Yûsuf | Muhammed | Züfer | Kerhî || Haberlerin ikisiyle de geldiğini söyler.
+# 1-038
+## صَلَاةُ التَّرَاوِيحِ | Terâvih namazı
+g: Terâvih, ramazan gecelerinde yatsıdan sonra kılınan yirmi rekâtlık namazdır. Her dört rekâtına, ardından dinlenildiği için tervîha denir. Bu fasılda hükmü, kılınışı, vakti ve hatim okunması anlatılır.
+bs: Hükmü ve cemaati
+p: فَصْلٌ (التَّرَاوِيحُ سُنَّةٌ مُؤَكَّدَةٌ) لِأَنَّ النَّبِيَّ ﷺ أَقَامَهَا فِي بَعْضِ اللَّيَالِي، وَبَيَّنَ الْعُذْرَ فِي تَرْكِ الْمُوَاظَبَةِ وَهُوَ خَشْيَةُ أَنْ تُكْتَبَ عَلَيْنَا، وَوَاظَبَ عَلَيْهَا الْخُلَفَاءُ الرَّاشِدُونَ وَجَمِيعُ الْمُسْلِمِينَ مِنْ زَمَنِ عُمَرَ بْنِ الْخَطَّابِ إِلَى يَوْمِنَا هَذَا. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَا رَآهُ الْمُسْلِمُونَ حَسَنًا فَهُوَ عِنْدَ اللَّهِ حَسَنٌ».
+p: وَرَوَى أَسَدُ بْنُ عَمْرٍو عَنْ أَبِي يُوسُفَ قَالَ: سَأَلْتُ أَبَا حَنِيفَةَ عَنِ التَّرَاوِيحِ وَمَا فَعَلَهُ عُمَرُ؟ فَقَالَ: التَّرَاوِيحُ سُنَّةٌ مُؤَكَّدَةٌ وَلَمْ يَتَخَرَّصْهُ عُمَرُ مِنْ تِلْقَاءِ نَفْسِهِ وَلَمْ يَكُنْ فِيهِ مُبْتَدِعًا، وَلَمْ يَأْمُرْ بِهِ إِلَّا عَنْ أَصْلٍ لَدَيْهِ وَعَهْدٍ مِنْ رَسُولِ اللَّهِ ﷺ،
+p: وَلَقَدْ سَنَّ عُمَرُ هَذَا وَجَمَعَ النَّاسَ عَلَى أُبَيِّ بْنِ كَعْبٍ فَصَلَّاهَا جَمَاعَةً وَالصَّحَابَةُ مُتَوَافِرُونَ: مِنْهُمْ عُثْمَانُ وَعَلِيٌّ وَابْنُ مَسْعُودٍ وَالْعَبَّاسُ وَابْنُهُ وَطَلْحَةُ وَالزُّبَيْرُ وَمُعَاذٌ وَأُبَيٌّ وَغَيْرُهُمْ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ، وَمَا رَدَّ عَلَيْهِ وَاحِدٌ مِنْهُمُ، بَلْ سَاعَدُوهُ وَوَافَقُوهُ وَأَمَرُوا بِذَلِكَ.
+p: وَالسُنَّةُ إِقَامَتُهَا بِجَمَاعَةٍ لَكِنْ عَلَى الْكِفَايَةِ، فَلَوْ تَرَكَهَا أَهْلُ مَسْجِدٍ أَسَاءُوا، وَإِنْ تَخَلَّفَ عَنِ الْجَمَاعَةِ أَفْرَادٌ وَصَلَّوْا فِي مَنَازِلِهِمُ لَمْ يَكُونُوا مُسِيئِينَ.
+t: Fasıl. {Terâvih müekked sünnettir.} Çünkü Hz. Peygamber onu bazı geceler kılmış, devam etmemesindeki özrü açıklamıştır; o da bize yazılmasından korkmasıdır. Râşid halifeler ve Ömer b. Hattâb zamanından bugüne kadar bütün müslümanlar ona devam etmiştir. Hz. Peygamber “Müslümanların güzel gördüğü şey Allah katında güzeldir” buyurmuştur.
+t: ¶Esed b. Amr, Ebû Yûsuf’tan rivayet eder; der ki: Ebû Hanîfe’ye terâvihi ve Ömer’in yaptığını sordum. Dedi ki: Terâvih müekked sünnettir. Ömer onu kendiliğinden uydurmamış, onda bid‘atçı olmamıştır. Onu ancak yanındaki bir asıldan ve Allah’ın Resûlü’nden gelen bir bilgiden dolayı emretmiştir.
+t: ¶Ömer bunu âdet edinip insanları Übey b. Ka‘b’ın arkasında topladı, o da cemaatle kıldırdı. Sahâbe o sırada çoktu: Osman, Ali, İbn Mes‘ûd, Abbas ve oğlu, Talha, Zübeyr, Muâz, Übey ve muhacirlerle ensardan başkaları onlardandı. Hiçbiri ona karşı çıkmadı; aksine yardım ettiler, uygun buldular ve bunu emrettiler.
+t: ¶Sünnet, onu cemaatle kılmaktır; fakat kifâye yoluyladır. Bir mescidin halkı onu terk etse kötü yapmış olur. Bazı kişiler cemaatten geri kalıp evlerinde kılsa kötü yapmış olmazlar.
+k: Kifâye sünneti, bir kısmının yapmasıyla öbürlerinden istek düşen sünnettir.[^1]
+kd: Fetva metninde terâvih erkeklere de kadınlara da müekked sünnettir.[^2]
+dk: “Râşid halifeler ona devam etti” sözüne İbn Kutluboğa itiraz eder: Mâlik’in rivayetine göre Ebû Bekir’in hilâfetinde ve Ömer’in hilâfetinin başında cemaat yoktu; Ömer insanları topladığı gecede kendisi onlarla kılmamıştır.[^3][^4] “Müslümanların güzel gördüğü” sözünün İbn Mes‘ûd’a ait olduğu sahih görülmüştür.[^5]
+hd: muslim | قَدْ رَأَيْتُ الَّذِي صَنَعْتُمْ فَلَمْ يَمْنَعْنِي مِنَ الْخُرُوجِ إِلَيْكُمْ إِلَّا أَنِّي خَشِيتُ أَنْ تُفْرَضَ عَلَيْكُمْ | Hz. Âişe’nin rivayetidir. Devam etmemenin sebebini bildirir.
+hd: bukhari | مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ | Ebû Hüreyre’nin rivayetidir. Ramazan gecelerini ihya etmenin faziletini bildirir.
+ky: رد 2/45 | kifâye sünneti
+ky: رد 2/43 | kadın ve erkek
+ky: عر 1/275 | halifelerin devamı
+ky: عر 1/276 | Hz. Ömer’in toplaması
+ky: عر 1/277 | sözün sahibi
+bs: Kılınışı, vitir ve kunut
+p: قَالَ: (وَيَنْبَغِي أَنْ يَجْتَمِعَ النَّاسُ فِي كُلِّ لَيْلَةٍ مِنْ شَهْرِ رَمَضَانَ بَعْدَ الْعِشَاءِ، فَيُصَلِّي بِهِمْ إِمَامُهُمْ خَمْسَ تَرْوِيحَاتٍ كُلُّ تَرْوِيحَةٍ أَرْبَعُ رَكَعَاتٍ بِتَسْلِيمَتَيْنِ، يَجْلِسُ بَيْنَ كُلِّ تَرْوِيحَتَيْنِ مِقْدَارَ تَرْوِيحَةٍ، وَكَذَا بَعْدَ الْخَامِسَةِ ثُمَّ يُوتِرُ بِهِمْ) هَكَذَا صَلَّى أُبَيٌّ بِالصَّحَابَةِ، وَهُوَ عَادَةُ أَهْلِ الْحَرَمَيْنِ.
+p: (وَلَا يُصَلَّى الْوِتْرُ بِجَمَاعَةٍ إِلَّا فِي شَهْرِ رَمَضَانَ) وَعَلَيْهِ الْإِجْمَاعُ. قَالَ أَبُو يُوسُفَ: إِذَا قَنَتَ فِي الْوَتْرِ لَا يَجْهَرُ، وَيَقْنُتُ الْمُقْتَدِي أَيْضًا لِأَنَّهُ دُعَاءٌ، وَالْأَفْضَلُ فِيهِ الْإِخْفَاءُ. وَقَالَ مُحَمَّدٌ: يَجْهَرُ الْإِمَامُ وَيُؤَمِّنُ الْمَأْمُومُ، وَلَا يَقْرَأُ لِشَبَهِهِ بِالْقُرْآنِ، وَاخْتِلَافُ الصَّحَابَةِ هَلْ هُوَ مِنْهُ أَمْ لَا؟
+p: وَالْمُنْفَرِدُ إِنْ شَاءَ جَهَرَ، وَإِنْ شَاءَ خَفَتَ، وَالْمَسْبُوقُ فِي الْوَتْرِ إِذَا قَنَتَ مَعَ الْإِمَامِ لَا يَقْنُتُ ثَانِيًا فِيمَا يَقْضِي لِأَنَّهُ مَأْمُورٌ بِهِ مَعَ الْإِمَامِ مُتَابَعَةً لَهُ فَصَارَ مَوْضِعًا لَهُ، فَلَوْ قَنَتَ ثَانِيًا يَكُونُ تَكْرَارًا لَهُ فِي غَيْرِ مَوْضِعِهِ وَهُوَ غَيْرُ مَشْرُوعٍ، وَلَا يَزِيدُ الْإِمَامُ فِي التَّرَاوِيحِ عَلَى التَّشَهُّدِ، وَإِنْ عَلِمَ أَنَّهُ لَا يُثْقِلُ عَلَى الْجَمَاعَةِ يَزِيدُ،
+p: وَيَأْتِي بِالدُّعَاءِ وَيَأْتِي بِالثَّنَاءِ عَقِيبَ تَكْبِيرَةِ الِافْتِتَاحِ، (وَوَقْتُهَا مَا بَيْنَ الْعِشَاءِ إِلَى طُلُوعِ الْفَجْرِ) هُوَ الصَّحِيحُ حَتَّى لَوْ صَلَّاهَا قَبْلَ الْعِشَاءِ لَا يَجُوزُ، وَبَعْدَ الْوَتْرِ يَجُوزُ لِأَنَّهَا تَبَعٌ لِلْعِشَاءِ دُونَ الْوَتَرِ، وَالْأَفْضَلُ اسْتِيعَابُ أَكْثَرَ اللَّيْلِ بِهَا لِأَنَّهَا قِيَامُ اللَّيْلِ، وَيَنْوِي التَّرَاوِيحَ أَوْ سُنَّةَ اللَّيْلِ أَوْ قِيَامَ رَمَضَانَ. (وَيُكْرَهُ قَاعِدًا مَعَ الْقُدْرَةِ عَلَى الْقِيَامِ) لِزِيَادَةِ تَأَكُّدِهَا.
+t: Müellif dedi ki: {İnsanların ramazan ayının her gecesinde yatsıdan sonra toplanması gerekir. İmamları onlara beş tervîha kıldırır; her tervîha iki selâmla dört rekâttır. Her iki tervîha arasında bir tervîha kadar oturur, beşinciden sonra da böyle yapar. Sonra onlara vitri kıldırır.} Übey sahâbeye böyle kıldırmıştır; Harameyn halkının âdeti de budur.
+t: ¶{Vitir ramazan ayından başkasında cemaatle kılınmaz.} Bunda icmâ vardır. Ebû Yûsuf der ki: Vitirde kunut okuyunca açıktan okumaz, imama uyan da kunut okur; çünkü o duadır, onda gizlilik daha faziletlidir. Muhammed der ki: İmam açıktan okur, uyan “âmin” der, okumaz. Çünkü Kur’an’a benzer; sahâbe onun Kur’an’dan olup olmadığında ihtilaf etmiştir.
+t: ¶Tek başına kılan dilerse açıktan, dilerse gizli okur. Vitirde mesbûk olan imamla birlikte kunut okuyunca, kaza ettiğinde ikinci kere okumaz. Çünkü imamla birlikte ona uyarak okumakla emredilmiştir, orası kunutun yeri olmuştur. İkinci kere okusa onu yerinin dışında tekrarlamış olur, bu meşru değildir. İmam terâvihte teşehhüde bir şey eklemez. Cemaate ağır gelmeyeceğini bilirse ekler,
+t: ¶duayı da okur. İftitah tekbirinden sonra Sübhâneke’yi okur. {Vakti yatsı ile fecrin doğuşu arasıdır.} Sahih olan budur. Öyle ki yatsıdan önce kılsa câiz olmaz, vitirden sonra câiz olur; çünkü o vitre değil yatsıya tâbidir. Daha faziletlisi gecenin çoğunu onunla doldurmaktır, çünkü o gece kalkışıdır. Terâvihe, gecenin sünnetine veya ramazan kıyamına niyet eder. {Ayakta durmaya gücü yeterken oturarak kılmak mekruhtur}, çünkü daha çok pekiştirilmiştir.
+k: Tervîhalar arasında oturulurken tesbih etmek, okumak, susmak veya tek başına namaz kılmak serbesttir.[^1]
+kd: Fetva metninde kunut esah olan görüşte gizli okunur, uyan da okur.[^2][^3] Yatsıyı hiç cemaatle kılmayanlar terâvihi de cemaatle kılmaz. Terâvihi imamla kılmayan vitri onunla kılabilir.[^4] Kaçırılan terâvih kaza edilmez.[^5] Ramazanda vitrin cemaatle mi evde mi daha faziletli olduğunda iki ayrı tashih vardır.[^6]
+dk: Vitrin ramazan dışında cemaatle kılınmayacağındaki icmâ iddiasına İbn Kutluboğa itiraz eder: Hz. Ebû Bekir’in defnedildiği gece Hz. Ömer’in vitri cemaatle kıldırdığı rivayet edilir.[^7][^8] Yirmi rekât, Übey’in Medine’de kıldırdığı ve Hz. Ömer ile Hz. Ali’nin emrettiği sayı olarak rivayet edilmiştir. Hz. Peygamber’in yirmi rekât kıldığını bildiren hadisin râvisinin zayıflığında ise ittifak vardır.[^9][^7]
+ky: رد 2/46 | aralarda serbestlik
+ky: رد 2/7 | kunutun gizli okunması
+ky: رد 2/8 | uyanın kunutu
+ky: رد 2/47 | yatsı ve vitir cemaati
+ky: رد 2/44 | kaza edilmemesi
+ky: رد 2/49 | vitrin yeri
+ky: عر 1/278 | icmâ sözü; yirmi rekât hadisi
+ky: عر 1/279 | Hz. Ömer’in vitri
+ky: عر 1/277 | Übey’in kıldırması
+bs: Hatim ve sünnetlerin yeri
+p: (وَالسُنَّةُ خَتْمُ الْقُرْآنِ فِي التَّرَاوِيحِ مَرَّةً وَاحِدَةً) وَعَنْ أَبِي حَنِيفَةَ يَقْرَأُ فِي كُلِّ رَكْعَةٍ عَشْرَ آيَاتٍ لِيَقَعَ لَهُ الْخَتْمُ، وَالْأَفْضَلُ فِي زَمَانِنَا مِقْدَارُ مَا لَا يُؤَدِّي إِلَى تَنْفِيرِ الْقَوْمِ عَنِ الْجَمَاعَةِ، وَالْأَفْضَلُ تَعْدِيلُ الْقِرَاءَةِ بَيْنَ التَّسْلِيمَاتِ، وَكَذَا بَيْنَ الرَّكْعَتَيْنِ فِي التَّسْلِيمَةِ.
+p: (وَالْأَفْضَلُ فِي السُّنَنِ الْمَنْزِلُ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَفْضَلُ صَلَاةِ الرَّجُلِ فِي بَيْتِهِ إِلَّا الْمَكْتُوبَةَ». قَالَ: (إِلَّا التَّرَاوِيحَ) لِأَنَّهَا شُرِعَتْ فِي جَمَاعَةٍ، وَقَدْ بَيَّنَّاهُ.
+t: {Sünnet, terâvihte Kur’an’ı bir kere hatmetmektir.} Ebû Hanîfe’den: Hatim gerçekleşsin diye her rekâtta on âyet okur. Zamanımızda daha faziletlisi, topluluğu cemaatten soğutmayacak miktardır. Daha faziletlisi, kıraati selâmlar arasında ve bir selâmdaki iki rekât arasında eşit tutmaktır.
+t: ¶{Sünnetlerde daha faziletlisi evdir}; çünkü Hz. Peygamber “Kişinin en faziletli namazı, farz dışında evinde kıldığıdır” buyurmuştur. Müellif dedi ki: {Terâvih müstesnadır}; çünkü o cemaatle konmuştur, bunu açıkladık.
+k: Rekât başına on âyet Ömer b. Abdülazîz’in de emridir. Hz. Ömer hızlı okuyana otuz, orta okuyana yirmi beş, yavaş okuyana yirmi âyet okumasını emretmiştir.[^1]
+kd: Fetva metni hatmin bir kere sünnet, iki kere fazilet olduğunu, cemaatin tembelliği yüzünden terk edilmeyeceğini söyler. Hemen ardından bu kitabın “soğutmayacak miktar” sözünü adıyla nakleder ve müellifinin bunu onayladığını belirtir.[^2][^3] Kıraati anlaşılmayacak kadar hızlı okumak, eûzü ve besmeleyi, rükünlerde beklemeyi ve tesbihleri terk etmek sakınılması gereken kusurlardandır.[^3]
+dk: Tahâvî, İbn Ömer’in ramazanda imamın arkasında terâvih kılmadığını, Urve’nin evine döndüğünü rivayet eder.[^4]
+hd: bukhari | فَإِنَّ أَفْضَلَ صَلَاةِ الْمَرْءِ فِي بَيْتِهِ إِلَّا الصَّلَاةَ الْمَكْتُوبَةَ | Zeyd b. Sâbit’in rivayetidir. Nafilelerin evde kılınmasını teşvik eder.
+tb: Terâvihin düzeni
+| Konu | Hüküm |
+| Rekât | Yirmi: beş tervîha, on selâm |
+| Ara | Her dört rekâttan sonra bir tervîha kadar oturmak |
+| Vakit | Yatsıdan sonra fecrin doğuşuna kadar; vitirden sonra da olur |
+| Cemaat | Kifâye sünneti |
+| Hatim | Bir kere sünnet |
+| Oturarak | Güç yeterken mekruh |
+ky: عر 1/280 | âyet sayıları
+ky: رد 2/46 | hatmin hükmü
+ky: رد 2/47 | bu kitaptan nakil; kusurlar
+ky: عر 1/281 | evde kılanlar
+oz: Terâvih müekked sünnettir, cemaatle kılınması kifâye sünnetidir.
+oz: On selâmla yirmi rekâttır; her dört rekâttan sonra oturulur, ardından vitir kılınır.
+oz: Vakti yatsıdan sonra başlar; yatsıdan önce kılınmaz.
+oz: Terâvihte bir hatim sünnettir; cemaat soğutulmaz.
+oz: Öbür sünnetleri evde kılmak daha faziletlidir.
+al: Terâvihi vitirden sonra kılmak câiz midir? | Câizdir; terâvih yatsıya bağlıdır.
+al: Evinde tek başına terâvih kılan sünneti terk etmiş olur mu? | Olmaz, mescidde cemaat kuruluyorsa kötü yapmış sayılmaz.
+al: Vitrin son rekâtında imama yetişip kunut okuyan, kalan rekâtlarda yeniden okur mu? | Okumaz; tekrar etmek meşru değildir.
+al: Yatsıyı kılmadan terâvihe duran ne yapar? | Terâvihi câiz olmaz; yatsıdan sonra kılar.
+s: Hz. Peygamber terâvihe niçin devam etmemiştir? | Farz kılınmasından korktuğu için | Hasta olduğu için | Vakit dar olduğu için | Yolculukta olduğu için || Özrü kendisi açıklamıştır.
+s: Hz. Ömer insanları kimin arkasında toplamıştır? | Übey b. Ka‘b | Muâz b. Cebel | İbn Mes‘ûd | Zeyd b. Sâbit || Sahâbe buna karşı çıkmamıştır.
+s: Tervîha nedir? | Dört rekâtlık bölüm | İki rekâtlık bölüm | Vitir | Bir cüz kıraat || Beş tervîha vardır.
+s: Vitirde kunutu imamın açıktan okumasını kim söyler? | Muhammed | Ebû Yûsuf | Ebû Hanîfe | Züfer || Uyan âmin der.
+
+# 1-039
+## صَلَاةُ الْكُسُوفِ وَالِاسْتِسْقَاءِ | Güneş tutulması namazı ve yağmur duası
+g: Küsûf güneşin, hüsûf ayın tutulmasıdır; istiskâ ise kuraklıkta Allah’tan yağmur istemektir. Bu ünitede tutulma namazının kılınışı, ardından yağmur duasında namazın ve hutbenin yeri anlatılır.
+bs: Güneş ve ay tutulması
+p: فَصْلٌ (صَلَاةُ كُسُوفِ الشَّمْسِ رَكْعَتَانِ كَهَيْئَةِ ‹ف› النَّافِلَةِ) لِمَا رَوَى جَمَاعَةٌ مِنَ الصَّحَابَةِ: مِنْهُمُ ابْنُ مَسْعُودٍ وَابْنُ عُمَرَ وَسَمُرَةُ وَالْأَشْعَرِيُّ «أَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ صَلَّى فِي كُسُوفِ الشَّمْسِ رَكْعَتَيْنِ كَهَيْئَةِ صَلَاتِنَا وَلَمْ يَجْهَرْ فِيهِمَا»، وَاعْتِبَارًا لَهَا بِغَيْرِهَا مِنَ الصَّلَوَاتِ.
+p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «لَمَّا كَسَفَتِ الشَّمْسُ: إِذَا رَأَيْتُمْ شَيْئًا مِنْ هَذِهِ الْأَشْيَاءِ فَافْزَعُوا إِلَى الصَّلَاةِ»، فَيَنْصَرِفُ إِلَى الصَّلَاةِ الْمَعْهُودَةِ وَهِيَ مَا ذَكَرْنَا. قَالَ: (وَيُصَلِّي بِهِمْ إِمَامُ الْجُمُعَةِ) لِأَنَّهُ اجْتِمَاعٌ فَيُشْتَرَطُ نَائِبُ الْإِمَامِ تَحَرُّزًا عَنِ الْفِتْنَةِ كَالْجُمُعَةِ. (وَلَا يَجْهَرُ ‹ف›) لِمَا تَقَدَّمَ.
+p: (وَلَا يَخْطُبُ ‹ف›) لِأَنَّهَا لَمْ تُنْقَلْ، وَيُطَوِّلُ بِهِمُ الْقِرَاءَةَ، لِمَا رُوِيَ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَامَ فِي الْأُولَى بِقَدْرِ الْبَقَرَةِ، وَفِي الثَّانِيَةِ بِقَدْرِ آلِ عِمْرَانَ. (فَإِنْ لَمْ يَكُنْ صَلَّى النَّاسُ فُرَادَى رَكْعَتَيْنِ أَوْ أَرْبَعًا) لِأَنَّهَا نَافِلَةٌ، وَالْأَصْلُ فِيهَا الْفُرَادَى، وَتَحَرُّزًا عَنِ الْفِتْنَةِ.
+p: (وَيَدْعُونَ بَعْدَهَا حَتَّى تَنْجَلِيَ الشَّمْسُ) هَكَذَا فِعْلُهُ ﷺ. وَقَالَ: «إِذَا رَأَيْتُمْ شَيْئًا مِنْ هَذِهِ الْأَفْزَاعِ فَارْغَبُوا إِلَى اللَّهِ بِالدُّعَاءِ وَالذِّكْرِ وَالِاسْتِغْفَارِ». (وَفِي خُسُوفِ الْقَمَرِ يُصَلِّي كُلٌّ وَحْدَهُ ‹ف›) لِأَنَّهُ يَكُونُ لَيْلًا فَيُتَعَذَّرُ الِاجْتِمَاعُ. (وَكَذَا فِي الظُّلْمَةِ وَالرِّيحِ وَخَوْفِ الْعَدُوِّ) لِمَا رَوَيْنَا.
+t: Fasıl. {Güneş tutulması namazı, nafile şeklinde ‹ف› iki rekâttır.} Çünkü İbn Mes‘ûd, İbn Ömer, Semüre ve Eş‘arî’nin içinde bulunduğu bir grup sahâbî, Hz. Peygamber’in güneş tutulmasında bizim namazımız gibi iki rekât kıldığını ve onlarda açıktan okumadığını rivayet etmiştir. Öbür namazlara kıyas edilmesi de bunu gerektirir.
+t: ¶Güneş tutulunca Hz. Peygamber “Bu şeylerden birini gördüğünüzde namaza koşun” buyurmuştur. Bu, bilinen namaza yorulur, o da zikrettiğimizdir. Müellif dedi ki: {Onlara cuma imamı kıldırır}; çünkü o bir toplanmadır, cumada olduğu gibi fitneden sakınmak için imamın nâibi şart koşulur. {Açıktan okumaz ‹ف›}, geçen sebeple.
+t: ¶{Hutbe okumaz ‹ف›}, çünkü nakledilmemiştir. Onlara kıraati uzatır; çünkü Hz. Peygamber’in birincide Bakara, ikincide Âl-i İmrân kadar ayakta durduğu rivayet edilmiştir. {İmam yoksa insanlar tek başına iki veya dört rekât kılar.} Çünkü o nafiledir, nafilede asıl olan tek başına kılmaktır; bir de fitneden sakınmak içindir.
+t: ¶{Ondan sonra güneş açılıncaya kadar dua ederler.} Hz. Peygamber böyle yapmış ve “Bu korkutucu şeylerden birini gördüğünüzde dua, zikir ve istiğfarla Allah’a yönelin” buyurmuştur. {Ay tutulmasında herkes tek başına ‹ف› kılar.} Çünkü o gece olur, toplanmak güçleşir. {Karanlıkta, rüzgârda ve düşman korkusunda da böyledir}; rivayet ettiğimiz sebeple.
+k: **Harfler.** ‹ف› her rekâtta bir rükû yapmak: **Şâfiî** ayrılır; ‹ف› kıraati gizli okumak: **Şâfiî** ayrılır; ‹ف› hutbe okumamak: **Şâfiî** ayrılır; ‹ف› ay tutulmasında cemaat olmaması: **Şâfiî** ayrılır.
+k: Şâfiî her rekâtta iki rükû der; delili Hz. Âişe’nin rivayetidir. Hanefîler, saflara yakın olan erkeklere hâlin daha açık olduğunu söyleyip İbn Ömer’in rivayetini tercih eder.[^1]
+kd: Kıraat meselesinde Ebû Yûsuf ile Muhammed de Ebû Hanîfe’den ayrılır ve “açıktan okur” der; Muhammed’den Ebû Hanîfe gibi bir söz de vardır.[^2] Fetva metni gizli okumayı, ezansız, kametsiz ve hutbesiz kılmayı yazar.[^3] Korkutucu rüzgâr ve karanlığa depremi, yıldırımı, dinmeyen kar ve yağmuru, yaygın hastalığı da katar.[^4]
+dk: Açıktan okumadığı sayılan sahâbîlerden yalnız Semüre’nin hadisinde vardır.[^5] Buhârî ve Müslim’de Hz. Âişe’den açıktan okuduğu da rivayet edilir.[^6] Her rekâtta iki rükû yaptığı da Buhârî ve Müslim’dedir.[^7]
+hd: bukhari | فَافْزَعُوا إِلَى الصَّلَاةِ | Hz. Âişe’nin rivayetidir. Tutulmada namaza koşmayı emreder.
+hd: tirmidhi | صَلَّى بِنَا النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي كُسُوفٍ لَا نَسْمَعُ لَهُ صَوْتًا | Semüre’nin rivayetidir. Kıraatin gizli olduğuna delil getirilir.
+ky: هن 1/86 | rükû ayrılığı
+ky: هن 1/87 | kıraat ayrılığı
+ky: رد 2/182 | ezansız ve hutbesiz
+ky: رد 2/183 | öbür korkular
+ky: عر 1/291 | gizli okuma rivayeti
+ky: عر 1/292 | açıktan okuma rivayeti
+ky: عر 1/289 | iki rükû rivayeti
+bs: Yağmur duası
+p: (فَصْلٌ لَا صَلَاةَ فِي الِاسْتِسْقَاءِ ‹ف› ‹سم›، لَكِنِ الدُّعَاءُ وَالِاسْتِغْفَارُ، وَإِنْ صَلَّوْا فُرَادَى فَحَسَنٌ) قَالَ تَعَالَى: ﴿اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا﴾ ﴿يُرْسِلِ السَّمَاءَ عَلَيْكُمْ مِدْرَارًا﴾.
+p: وَقَالَ تَعَالَى: ﴿وَيَا قَوْمِ اسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُوا إِلَيْهِ يُرْسِلِ السَّمَاءَ عَلَيْكُمْ مِدْرَارًا وَيَزِدْكُمْ قُوَّةً إِلَى قُوَّتِكُمْ﴾ عَلَّقَ إِرْسَالَ الْمَطَرِ بِالِاسْتِغْفَارِ، وَالْحَدِيثُ الْمَشْهُورُ: «أَنَّ أَعْرَابَيًّا دَخَلَ عَلَيْهِ ﷺ يَوْمَ الْجُمُعَةِ وَقَالَ: يَا رَسُولَ اللَّهِ هَلَكَتِ الْكُرَاعُ وَالْمَوَاشِي، وَأَجْدَبَتِ الْأَرْضُ فَادْعُ اللَّهَ أَنْ يَسْقِيَنَا، فَرَفَعَ يَدَيْهِ وَدَعَا، قَالَ أَنَسٌ:
+p: وَالسَّمَاءُ كَأَنَّهَا زُجَاجَةٌ لَيْسَ بِهَا قَزَعَةٌ، فَنَشَأَتْ سَحَابَةٌ وَمَطَرَتْ، حَتَّى إِنَّ الرَّجُلَ الْقَوِيَّ لَتَهُمُّهُ نَفْسُهُ حَتَّى عَادَ إِلَى بَيْتِهِ، وَمُطِرْنَا إِلَى الْجُمُعَةِ الْقَابِلَةِ»، وَلِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ صَلَّاهَا مَرَةً وَتَرَكَهَا أُخْرَى فَلَا تَكُونُ سُنَّةً. وَعَنْ عُمَرَ أَنَّهُ اسْتَسْقَى بِدُعَاءِ الْعَبَّاسِ، وَقَالَ: لَقَدِ اسْتَسْقَيْتُ لَكُمْ بِمَجَادِيحِ السَّمَاءِ الَّتِي يُسْتَنْزَلُ بِهَا الْغَيْثُ.
+t: {Fasıl. Yağmur duasında namaz yoktur ‹ف› ‹سم›; fakat dua ve istiğfar vardır. Tek başına kılarlarsa güzeldir.} Allah Teâlâ “Rabbinizden bağışlanma dileyin; O çok bağışlayandır” ve “Üzerinize gökten bol yağmur gönderir” buyurmuştur.
+t: ¶Yine “Ey kavmim! Rabbinizden bağışlanma dileyin, sonra O’na tevbe edin ki üzerinize gökten bol yağmur göndersin ve gücünüze güç katsın” buyurmuştur. Yağmur göndermeyi istiğfara bağlamıştır. Meşhur hadis de şudur: Bir bedevî cuma günü Hz. Peygamber’in yanına girdi ve “Ey Allah’ın Resûlü! Atlar ve hayvanlar helâk oldu, yer kurudu. Allah’a dua et, bize yağmur versin” dedi. O da ellerini kaldırıp dua etti. Enes dedi ki:
+t: ¶“Gök cam gibiydi, onda bir parça bulut yoktu. Bir bulut doğdu ve yağmur yağdı. Öyle ki güçlü adam bile evine dönünceye kadar kendinden endişe etti. Gelecek cumaya kadar bize yağmur yağdı.” Bir de Hz. Peygamber onu bir kere kılmış, başka seferde terk etmiştir; öyleyse sünnet olmaz. Ömer’den, Abbas’ın duasıyla yağmur istediği rivayet edilir. O, “Sizin için, kendisiyle yağmur indirilen gök kapılarıyla yağmur istedim” demiştir.
+k: **Harfler.** ‹ف› yağmur duasında cemaatle namazın bulunmaması: **Şâfiî** ayrılır; ‹سم› yağmur duasında cemaatle namazın bulunmaması: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: “Namaz yoktur” sözünün mânâsı, cemaatle namazın sünnet olmamasıdır.[^1] Hz. Ömer’in “gök kapıları” diye andığı şey istiğfardır: minberde istiğfar âyetlerini okuyup inmiş, “Yağmur istesen” denince bu sözü söylemiştir.[^2]
+kd: Fetva metnine göre cemaatle kılmak sünnet değil, câizdir.[^3]
+dk: Hadis Enes’ten Buhârî ve Müslim’de aynı mânâyla gelir.[^4] Hz. Peygamber’in yağmur duasında iki rekât kıldığı Buhârî’de rivayet edilir.[^5]
+or: 71:11 | يرسل السماء عليكم مدرارا | Yağmuru istiğfara bağlar.
+hd: bukhari | هَلَكَتِ الْمَوَاشِي وَانْقَطَعَتِ السُّبُلُ فَادْعُ اللَّهَ يُغِيثُنَا | Enes’in rivayetidir. Yalnız dua ile yağmur istendiğini gösterir.
+ky: هن 1/87 | sünnet olmaması
+ky: عر 1/298 | Hz. Ömer’in sözü
+ky: رد 2/184 | cemaat câizdir
+ky: عر 1/294 | Enes hadisi
+ky: عر 1/295 | iki rekât rivayeti
+bs: Ebû Yûsuf ile Muhammed’in görüşü, duanın şekli
+p: وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: يُصَلِّي الْإِمَامُ رَكْعَتَيْنِ بِلَا أَذَانٍ وَلَا إِقَامَةٍ يَجْهَرُ فِيهِمَا بِالْقِرَاءَةِ، ثُمَّ يَخْطُبُ مُتَنَكِّبًا قَوْسًا أَوْ مُعْتَمِدًا عَلَى سَيْفِهِ. وَرَوَى ابْنُ كَاسٍ عَنْ مُحَمَّدٍ أَنَّهُ يُكَبِّرُ كَتَكْبِيرِ الْعِيدِ، لِمَا رَوَى ابْنُ عَبَّاسٍ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «صَلَّى فِي الِاسْتِسْقَاءِ رَكْعَتَيْنِ كَصَلَاةِ الْعِيدِ».
+p: وَقَالَ أَبُو يُوسُفَ: لَا يُكَبِّرُ، وَهُوَ الْمَشْهُورُ لِرِوَايَةِ عَبْدِ اللَّهِ بْنِ عَامِرِ بْنِ رَبِيعَةَ أَنَّ النَّبِيَّ ﷺ «اسْتَسْقَى فَصَلَّى رَكْعَتَيْنِ قَبْلَ الْخُطْبَةِ لَمْ يُكَبِّرْ إِلَّا تَكْبِيرَةَ الِافْتِتَاحِ»، وَقِيَاسًا عَلَى الصَّلَاةِ فِي سَائِرِ الْأَفْزَاعِ، وَيَسْتَقْبِلُ الْقِبْلَةَ بِالدُّعَاءِ لِأَنَّهُ سُنَّةٌ فِي الدُّعَاءِ وَيَقْلِبُ رِدَاءَهُ، لِمَا رُوِيَ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَلَبَ رِدَاءَهُ.
+p: وَقَالَ أَبُو حَنِيفَةَ: لَا يُسَنُّ ذَلِكَ كَغَيْرِهِ مِنَ الْأَدْعِيَةِ، وَتَقْلِيبُ الرِّدَاءِ أَنْ يَجْعَلَ جَانِبَ الْأَيْمَنِ عَلَى الْأَيْسَرِ وَالْأَيْسَرِ عَلَى الْأَيْمَنِ، ثُمَّ يَدْعُو قَائِمًا وَالنَّاسُ قُعُودٌ مُسْتَقْبِلُونَ الْقِبْلَةَ. قَالَ مُحَمَّدٌ: أَحَبُّ إِلَيَّ أَنْ يَخْرُجَ النَّاسُ إِلَى الِاسْتِسْقَاءِ ثَلَاثَةَ أَيَّامٍ مُتَتَابِعَةٍ. وَرُوِيَ أَكْثَرُ مِنْ ذَلِكَ.
+p: قَالَ: (وَلَا يَخْرُجُ مَعَهُمْ أَهْلُ الذِّمَّةِ) لِأَنَّ ابْنَ عُمَرَ نَهَى عَنْهُ، وَلِأَنَّ اجْتِمَاعَ الْكُفَّارِ مَظِنَّةُ نُزُولِ اللَّعْنَةِ فَلَا يَخْرُجُونَ عِنْدَ طَلَبِ الرَّحْمَةِ. قَالَ تَعَالَى: ﴿وَمَا دُعَاءُ الْكَافِرِينَ إِلا فِي ضَلالٍ﴾.
+t: Ebû Yûsuf ve Muhammed der ki: İmam ezansız ve kametsiz iki rekât kıldırır, onlarda kıraati açıktan okur. Sonra bir yayı omzuna alarak veya kılıcına dayanarak hutbe okur. İbn Kâs, Muhammed’den bayram tekbiri gibi tekbir getireceğini rivayet eder. Çünkü İbn Abbas, Hz. Peygamber’in yağmur duasında bayram namazı gibi iki rekât kıldığını rivayet etmiştir.
+t: ¶Ebû Yûsuf der ki: Tekbir getirmez; meşhur olan budur. Çünkü Abdullah b. Âmir b. Rebîa’nın rivayetine göre Hz. Peygamber yağmur istemiş, hutbeden önce iki rekât kılmış, iftitah tekbirinden başka tekbir getirmemiştir. Öbür korkulardaki namaza kıyas da bunu gerektirir. Duada kıbleye döner, çünkü duada sünnet budur. Ridâsını çevirir; çünkü Hz. Peygamber’in ridâsını çevirdiği rivayet edilmiştir.
+t: ¶Ebû Hanîfe der ki: Öbür dualarda olduğu gibi bu sünnet değildir. Ridâyı çevirmek, sağ yanını sola, sol yanını sağa almaktır. Sonra insanlar kıbleye dönük otururken ayakta dua eder. Muhammed der ki: İnsanların yağmur duasına peş peşe üç gün çıkmasını severim. Bundan fazlası da rivayet edilmiştir.
+t: ¶Müellif dedi ki: {Zimmet ehli onlarla birlikte çıkmaz.} Çünkü İbn Ömer onu yasaklamıştır. Bir de kâfirlerin toplanması lânet inecek yerdir; rahmet istenirken çıkmazlar. Allah Teâlâ “Kâfirlerin duası ancak boşa gider” buyurmuştur.
+k: Hutbe Muhammed’e göre bayram hutbesi gibi ikidir, Ebû Yûsuf’a göre birdir. Ridâyı yalnız imam çevirir, cemaat çevirmez; Hz. Peygamber’in çevirmesi hayra yormak içindi.[^1]
+kd: Fetva metni bu âyetin âhiret hakkında olduğunu, tercih edilen görüşte inanmayanın duasının dünyada kabul edilebileceğini söyler.[^2] Üç günden fazla çıkmanın nakledilmediğini de yazar; şerh ise fazlasının rivayet edildiğini söyler. Çıkmadan önce tevbe, oruç ve sadaka müstehaptır; yağmur zarar verirse kesilmesi için dua edilir.[^2][^3]
+dk: Tekbirleri sayan İbn Abbas rivayetinin râvisi terk edilmiştir.[^4] İbn Ömer’in zimmet ehlini yasakladığı sözü için kaynak verilmemiştir.[^5]
+hd: ibnmajah | فَصَلَّى رَكْعَتَيْنِ كَمَا يُصَلِّي فِي الْعِيدِ | İbn Abbas’ın rivayetidir. Ebû Yûsuf ile Muhammed’in delilidir.
+hd: bukhari | خَرَجَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَسْتَسْقِي وَحَوَّلَ رِدَاءَهُ | Abdullah b. Zeyd’in rivayetidir. Ridâyı çevirmenin delilidir.
+tb: Üç namazın karşılaştırılması
+| Konu | Güneş tutulması | Ay tutulması | Yağmur duası |
+| Kılınış | Cemaatle iki rekât | Tek başına | Ebû Hanîfe’ye göre cemaatle namaz sünnet değil; Ebû Yûsuf ile Muhammed’e göre iki rekât |
+| Kıraat | Gizli | — | Ebû Yûsuf ile Muhammed’e göre açıktan |
+| Hutbe | Yok | Yok | Ebû Yûsuf ile Muhammed’e göre var |
+| Ezan, kamet | Yok | Yok | Yok |
+ky: هن 1/87 | hutbe; ridâ
+ky: رد 2/185 | âyetin yorumu; üç gün; hazırlık
+ky: رد 2/186 | yağmurun zararı
+ky: عر 1/299 | tekbir rivayeti
+ky: عر 1/300 | İbn Ömer’in sözü
+oz: Güneş tutulmasında cuma imamı, hutbesiz iki rekât kıldırır; ardından güneş açılıncaya kadar dua edilir.
+oz: Ay tutulmasında, şiddetli rüzgârda ve karanlıkta herkes tek başına kılar.
+oz: Yağmur duası Ebû Hanîfe’ye göre dua ve istiğfardır; Ebû Yûsuf ile Muhammed’e göre iki rekât namaz ve hutbe vardır.
+al: Cuma imamı bulunmayan yerde güneş tutulursa ne yapılır? | Herkes tek başına iki veya dört rekât kılar.
+al: Tutulma namazında kaç rükû yapılır? | Her rekâtta bir; Şâfiî’ye göre iki.
+al: Yağmur duasında ridâyı kim çevirir? | Muhammed’e göre imam çevirir; Ebû Hanîfe’ye göre bu sünnet değildir.
+al: Yağmur duası için tek başına namaz kılmak nasıldır? | Güzeldir.
+s: Güneş tutulması namazını kim kıldırır? | Cuma imamı | Müezzin | En yaşlı kişi | Herkes tek başına || Fitneden sakınmak içindir.
+s: Ay tutulmasında niçin cemaat yoktur? | Gece olduğu için toplanmak güçtür | Namaz kısa olduğu için | Kıraat gizli olduğu için | Hutbe bulunduğu için || Şâfiî bunda ayrılır.
+s: Ebû Hanîfe yağmur duasındaki namazı niçin sünnet saymaz? | Hz. Peygamber bir kere kılıp bir kere terk ettiği için | Rivayet bulunmadığı için | Gece yapıldığı için | Kıbleye dönülmediği için || Âyet de istiğfarı anar.
+s: Güneş açılmadan namaz biterse ne yapılır? | Dua edilir | Hutbe okunur | Dağılınır | Namaz iade edilir || Dua güneş açılıncaya kadar sürer.
+
+# 1-040
+## بَابُ سُجُودِ السَّهْوِ: مَتَى يَجِبُ وَعَلَى مَنْ | Sehiv secdesi bâbı: ne zaman ve kime gerekir
+g: Sehiv yanılmaktır. Namazda bir vâcip yanılarak terk edilir veya geciktirilirse eksik iki secdeyle tamamlanır. Bu ünitede secdenin hükmü, yapılışı, sebepleri ve imama uyanın durumu anlatılır.
+bs: Hükmü ve yapılışı
+p: (بَابُ سُجُودِ السَّهْوِ) سُجُودُ السَّهْوِ وَاجِبٌ، وَقَالَ بَعْضُهُمْ سُنَّةٌ، وَالْأَوَّلُ أَصَحُّ، لِأَنَّهُ شُرِعَ لِنَقْصِ تَمَكُّنٍ فِي الصَّلَاةِ وَرَفْعُهُ وَاجِبٌ فَيَكُونُ وَاجِبًا، وَلَا يَجِبُ إِلَّا بِتَرْكِ الْوَاجِبِ دُونَ السُّنَّةِ، وَوَجَبَ نَظَرًا لِلْمَعْذُورِ بِالسَّهْوِ لَا لِلْمُتَعَمِّدِ. قَالَ: (وَيَسْجُدُ لَهُ بَعْدَ السَّلَامِ ‹ف› سَجْدَتَيْنِ ثُمَّ يَتَشَهَّدُ وَيُسَلِّمُ) قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لِكُلِّ سَهْوٍ سَجْدَتَانِ بَعْدَ السَّلَامِ».
+p: وَرَوَى عِمْرَانُ بْنُ حُصَيْنٍ وَجَمَاعَةٌ مِنَ الصَّحَابَةِ: «أَنَّهُ ﷺ سَجَدَ سَجْدَتَيِ السَّهْوِ بَعْدَ السَّلَامِ»، ثُمَّ قِيلَ يُسَلِّمُ تَسْلِيمَتَيْنِ، وَقِيلَ تَسْلِيمَةً وَاحِدَةً وَهُوَ الْأَحْسَنُ، ثُمَّ يُكَبِّرُ وَيَخِرُّ سَاجِدًا وَيُسَبِّحُ، ثُمَّ يَرْفَعُ رَأْسَهُ، وَيَفْعَلُ ذَلِكَ ثَانِيًا، ثُمَّ يَتَشَهَّدُ وَيَأْتِي بِالدُّعَاءِ؛ لِأَنَّ مَوْضِعَ الدُّعَاءِ آخِرُ الصَّلَاةِ، وَهَذَا آخِرُهَا.
+t: {Sehiv secdesi bâbı.} Sehiv secdesi vâciptir; bazıları “sünnettir” demiştir, birincisi daha sahihtir. Çünkü o, namazda oluşan bir eksiklik için konmuştur, eksikliği kaldırmak vâciptir, öyleyse secde de vâcip olur. Yalnız vâcibin terkiyle gerekir, sünnetin terkiyle gerekmez. Bilerek yapan için değil, yanılmakla mazur olanı gözetmek için vâcip olmuştur. Müellif dedi ki: {Onun için selâmdan sonra ‹ف› iki secde yapar, sonra teşehhüd okur ve selâm verir.} Hz. Peygamber “Her yanılma için selâmdan sonra iki secde vardır” buyurmuştur.
+t: ¶İmrân b. Husayn ve sahâbeden bir grup, Hz. Peygamber’in iki sehiv secdesini selâmdan sonra yaptığını rivayet etmiştir. Sonra “iki selâm verir” de “bir selâm verir” de denmiştir; ikincisi daha güzeldir. Sonra tekbir alır, secdeye varır, tesbih eder, başını kaldırır, bunu ikinci kere yapar. Sonra teşehhüd okur ve dua eder; çünkü duanın yeri namazın sonudur, bu da onun sonudur.
+k: **Harfler.** ‹ف› secdenin selâmdan sonra olması: **Şâfiî** ayrılır.
+k: Şâfiî’ye göre selâmdan önce secde edilir. Ayrılık yalnız hangisinin daha uygun olduğundadır. Secdenin sona bırakılması, selâmda da yanılırsa onu gidermek içindir.[^1]
+kd: Fetva metni bir selâmı sahih sayar ve yalnız sağ tarafa verileceğini söyler; el-Hidâye ise iki selâmı sahih bulur.[^2][^1] Selâmdan önce secde etmek câizdir, tenzîhen mekruhtur.[^2] Bilerek terk edilen vâcip için secde yoktur.[^3]
+hd: abudawud | لِكُلِّ سَهْوٍ سَجْدَتَانِ بَعْدَ مَا يُسَلِّمُ | Sevbân’ın rivayetidir. Secdenin selâmdan sonra olduğuna delildir.
+hd: muslim | سَجَدَ سَجْدَتَيِ السَّهْوِ بَعْدَ السَّلَامِ وَالْكَلَامِ | İbn Mes‘ûd’un rivayetidir. Hz. Peygamber’in fiilini bildirir.
+ky: هن 1/74 | Şâfiî; iki selâm
+ky: رد 2/78 | bir selâm; selâmdan önce secde
+ky: رد 2/80 | bilerek terk
+bs: Secdeyi gerektirenler
+p: قَالَ: (وَيَجِبُ إِذَا زَادَ فِي صَلَاتِهِ فِعْلًا مِنْ جِنْسِهَا) كَزِيَادَةِ رُكُوعٍ أَوْ سُجُودٍ أَوْ قِيَامٍ أَوْ قُعُودٍ، لِأَنَّهُ لَا يَخْلُو عَنْ تَرْكِ وَاجِبٍ أَوْ تَأْخِيرِهِ عَنْ مَحَلِّهِ، وَذَلِكَ مُوجِبٌ لِلسَّهْوِ، لِأَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَامَ إِلَى الْخَامِسَةِ فَسُبِّحَ بِهِ فَعَادَ وَسَجَدَ لِلسَّهْوِ.
+p: قَالَ: (أَوْ جَهَرَ الْإِمَامُ فِيمَا يُخَافَتُ بِهِ أَوْ عَكَسَ ‹ف›) لِأَنَّ الْجَهْرَ وَالْمُخَافَتَةَ وَاجِبٌ فِي مَوْضِعِهمَا فِي حَقِّ الْإِمَامِ، وَالْمُعْتَبَرُ فِي ذَلِكَ مِقْدَارُ مَا تَجُوزُ بِهِ الصَّلَاةُ عَلَى الِاخْتِلَافِ لِأَنَّ مَا دُونَ ذَلِكَ قَلِيلٌ لَا يُمْكِنُ الِاحْتِرَازُ عَنْهُ. قَالَ: (وَلَا يَلْزَمُ لِتَرْكِ ذِكْرٍ إِلَّا الْقِرَاءَةَ وَالتَّشَهُّدَيْنِ وَالْقُنُوتَ وَتَكْبِيرَاتِ ‹ف› الْعِيدَيْنِ) لِأَنَّ ذَلِكَ وَاجِبٌ، وَمَا عَدَا ذَلِكَ مِنَ الْأَذْكَارِ كَالتَّكْبِيرَاتِ وَالتَّسْبِيحِ سُنَّةٌ.
+p: (وَإِنْ قَرَأَ فِي الرُّكُوعِ أَوِ الْقُعُودِ سَجَدَ لِلسَّهْوِ، وَإِنْ تَشَهَّدَ فِي الْقِيَامِ أَوِ الرُّكُوعِ لَا يَسْجُدُ)، وَهَذَا لِأَنَّ الْقُعُودَ وَالرُّكُوعَ لَيْسَا مَحَلَّ الْقِرَاءَةِ فَكَانَ تَغْيِيرًا فَيَجِبُ، وَالْقِيَامُ مَحَلُّ الثَّنَاءِ فَلَا تَغْيِيرَ فَلَا يَجِبُ. وَقِيلَ إِنْ بَدَأَ فِي الْقُعُودِ بِالتَّشَهُّدِ ثُمَّ بِالْقِرَاءَةِ فَلَا سَهْوَ عَلَيْهِ، وَلَوْ سَلَّمَ سَاهِيًا قَبْلَ التَّمَامِ سَجَدَ لِلسَّهْوِ لِأَنَّهُ لَيْسَ فِي مَوْضِعِهِ.
+t: Müellif dedi ki: {Namazına onun cinsinden bir fiil eklerse vâcip olur}; fazla rükû, secde, kıyam veya oturuş gibi. Çünkü bu, bir vâcibi terk etmekten veya yerinden geciktirmekten boş kalmaz; bu da sehiv secdesini gerektirir. Hz. Peygamber beşinci rekâta kalkmış, tesbihle hatırlatılınca dönmüş ve sehiv secdesi yapmıştır.
+t: ¶Müellif dedi ki: {Yahut imam gizli okunacak yerde açıktan okursa veya tersini yaparsa ‹ف›} vâcip olur. Çünkü açıktan ve gizli okumak, imam hakkında kendi yerlerinde vâciptir. Bunda, ihtilafına göre namazın câiz olacağı miktar esas alınır; çünkü bundan aşağısı azdır, ondan sakınmak mümkün değildir. Müellif dedi ki: {Bir zikri terk etmekle gerekmez; kıraat, iki teşehhüd, kunut ve bayram tekbirleri ‹ف› müstesnadır.} Çünkü bunlar vâciptir; bunların dışında kalan tekbirler ve tesbihler gibi zikirler sünnettir.
+t: ¶{Rükûda veya oturuşta Kur’an okursa sehiv secdesi yapar. Kıyamda veya rükûda teşehhüd okursa yapmaz.} Çünkü oturuş ve rükû kıraat yeri değildir; bu bir değiştirme olur, secde gerekir. Kıyam ise övgü yeridir, değiştirme olmaz, gerekmez. “Oturuşta önce teşehhüdü, sonra Kur’an’ı okursa sehiv secdesi gerekmez” de denmiştir. Tamamlamadan önce yanılarak selâm verirse sehiv secdesi yapar; çünkü selâm yerinde değildir.
+k: **Harfler.** ‹ف› açıktan ve gizli okumanın yerini değiştirmekte secde: **Şâfiî** ayrılır; ‹ف› bayram tekbirlerinin terkinde secde: **Şâfiî** ayrılır.
+k: Tek başına kılan açıktan okumakta serbesttir; açıktan ve gizli okumanın vâcipliği cemaate mahsustur.[^1]
+kd: Fetva metnine göre gizli yerde açıktan okumak imama, açıktan yerde gizli okumak her namaz kılana secde gerektirir; ölçü, namazın câiz olacağı kadardır. Zâhirü’r-rivâyede azı da çoğu da secde gerektirir.[^2][^3] İlk teşehhüdden sonra bir rükün kadar ekleyip kıyamı geciktirmek de secde gerektirir.[^2] Cuma ve bayramda sonraki âlimler, karışıklık çıkmasın diye secde yapılmamasını seçmiştir.[^4]
+dk: Beşinciye kalkıp tesbihle dönme hadisine İbn Kutluboğa kaynak göstermez.[^5] Buhârî’de geçen, öğleyi beş kılıp selâmdan sonra secde ettiğidir.
+hd: bukhari | صَلَّى الظُّهْرَ خَمْسًا فَقِيلَ لَهُ أَزِيدَ فِي الصَّلَاةِ | İbn Mes‘ûd’un rivayetidir. Fazlalıkta secde edildiğini bildirir.
+ky: هن 1/74 | tek başına kılan
+ky: رد 2/81 | açıktan ve gizli; ilk oturuşa eklemek
+ky: رد 2/82 | zâhirü’r-rivâye
+ky: رد 2/92 | cuma ve bayram
+ky: عر 1/304 | beşinciye kalkma hadisi
+bs: Tekrarlanan yanılma, imam ve ona uyan
+p: (وَمَنْ سَهَا مَرَّتَيْنِ أَوْ أَكْثَرَ تَكْفِيهِ سَجْدَتَانِ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «سَجْدَتَانِ بَعْدَ السَّلَامِ يُجْزِيَانِ عَنْ كُلِّ زِيَادَةٍ وَنُقْصَانٍ» قَالَ: (وَإِذَا سَهَا الْإِمَامُ فَسَجَدَ سَجَدَ الْمَأْمُومُ وَإِلَّا فَلَا ‹ف›) تَحْقِيقًا لِلْمُوَافَقَةِ وَنَفْيًا لِلْمُخَالَفَةِ. (وَإِنْ سَهَا الْمُؤْتَمُّ لَا يَسْجُدَانِ) وَلَا أَحَدُهُمَا، لِأَنَّهُ لَوْ سَجَدَ الْمُؤْتَمُّ فَقَدْ خَالَفَ إِمَامَهُ، وَإِنْ سَجَدَ الْإِمَامُ يُؤَدِّي إِلَى قَلْبِ الْمَوْضُوعِ وَهُوَ تَبَعِيَّةُ الْإِمَامِ لِلْمَأْمُومِ.
+p: قَالَ: (وَالْمَسْبُوقُ يَسْجُدُ مَعَ الْإِمَامِ) لِلْمُوَافَقَةِ. (ثُمَّ يَقْضِي) مَا عَلَيْهِ؛ وَلَوْ سَهَا فِي الْقَضَاءِ يَسْجُدُ لِأَنَّهُ مُنْفَرِدٌ، وَلَوْ سَهَا اللَّاحِقُ فِي الْقَضَاءِ لَا يَسْجُدُ لِأَنَّهُ مُؤْتَمٌّ كَأَنَّهُ خَلْفَ الْإِمَامِ، وَلَوْ سَجَدَ مَعَ الْإِمَامِ لَا يُعْتَدُّ بِهِ لِأَنَّهُ يَقْضِي أَوَّلَ صَلَاتِهِ، وَيَسْجُدُ إِذَا فَرَغَ لِأَنَّ مَحَلَّهُ آخِرُ الصَّلَاةِ كَمَا مَرَّ، وَالْمُقِيمُ خَلْفَ الْمُسَافِرِ حُكْمُهُ حُكْمُ الْمَسْبُوقِ فِي سَجْدَتَيِ السَّهْوِ.
+t: {İki veya daha çok kere yanılana iki secde yeter.} Çünkü Hz. Peygamber “Selâmdan sonra iki secde her fazlalık ve eksiklik için yeter” buyurmuştur. Müellif dedi ki: {İmam yanılıp secde ederse uyan da secde eder, etmezse etmez ‹ف›}; uygunluğu gerçekleştirmek, aykırılığı gidermek içindir. {İmama uyan yanılırsa ikisi de secde etmez}, biri de etmez. Çünkü uyan secde etse imamına aykırı davranmış olur; imam secde etse iş tersine döner, imam uyana tâbi olur.
+t: ¶Müellif dedi ki: {Mesbûk imamla birlikte secde eder}, uygunluk için. {Sonra} üzerinde kalanı {kaza eder}. Kazada yanılırsa secde eder; çünkü tek başınadır. Lâhik kazada yanılırsa secde etmez; çünkü uyandır, imamın arkasında gibidir. İmamla birlikte secde etse sayılmaz, çünkü namazının başını kaza etmektedir; bitirince secde eder, çünkü yeri, geçtiği gibi namazın sonudur. Yolcunun arkasındaki mukimin hükmü, sehiv secdelerinde mesbûkun hükmüdür.
+k: **Harfler.** ‹ف› imam secde etmeyince uyanın da etmemesi: **Şâfiî** ayrılır.
+k: Lâhik, namaza baştan yetişip araya giren bir sebeple bir kısmını imamla kılamayandır. Mesbûk, imam kendisi uymadan önce yanılmış olsa da onunla secde eder.[^1][^2]
+dk: “İki secde her fazlalık ve eksiklik için yeter” hadisinin râvisini İbn Maîn güvenilir, Ebû Zür‘a ile Ebû Hâtim zayıf saymıştır.[^3]
+tb: Kim secde eder
+| Yanılan | Secde |
+| Tek başına kılan | Kendisi eder |
+| İmam | İmam ve ona uyan eder |
+| İmama uyan | Kimse etmez |
+| Mesbûk, kalanı kılarken | Kendisi eder |
+| Lâhik, kalanı kılarken | Etmez |
+ky: رد 2/82 | mesbûk
+ky: رد 2/83 | uymadan önceki yanılma; lâhik
+ky: عر 1/304 | hadisin râvisi
+oz: Bir vâcibi yanılarak terk eden veya geciktiren, selâmdan sonra iki secde yapar, teşehhüd okuyup selâm verir.
+oz: Sünnetin terkiyle secde gerekmez; kaç kere yanılırsa yanılsın iki secde yeter.
+oz: Namazın cinsinden fazla fiil, kıraat, teşehhüd, kunut ve bayram tekbirlerinin terki secde gerektirir.
+oz: İmamın yanılması uyanı da bağlar, uyanın yanılması kimseyi bağlamaz.
+al: Rükû tesbihini unutan sehiv secdesi yapar mı? | Yapmaz; o sünnettir.
+al: Kunutu unutan ne yapar? | Sehiv secdesi yapar; kunut vâciptir.
+al: İmama uyan ilk oturuşta teşehhüdü unutursa ne olur? | Uyanın yanılması için secde yoktur.
+al: Namazda üç ayrı vâcibi unutan kaç secde yapar? | İki.
+s: Sehiv secdesi Hanefîlere göre ne zaman yapılır? | Selâmdan sonra | Selâmdan önce | Rükûdan önce | Kıraatten sonra || Şâfiî bunda ayrılır.
+s: Kıyamda yanılarak teşehhüd okuyan niçin secde etmez? | Kıyam övgü yeri olduğu için | Teşehhüd sünnet olduğu için | Kıyam uzun olduğu için | Kasten yaptığı için || Yer değiştirme olmaz.
+s: Mesbûk imamın sehiv secdesinde ne yapar? | İmamla birlikte secde eder | Ayağa kalkar | Bekler | Selâm verir || Sonra kalanını kılar.
+s: Hangisinin terki secde gerektirir? | Bayram tekbirleri | Rükû tesbihi | Sübhâneke | İntikal tekbiri || Bayram tekbirleri vâciptir.
 
