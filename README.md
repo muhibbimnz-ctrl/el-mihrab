@@ -42,6 +42,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
 - Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
 
+## Fethu bâbi'l-inâye: Cinâyât, diyetler, ikrah, hacir ve vasiyet; kitap tamam (27 Aralık 2026, sw v1203)
+- Basılı 3. cilt s. 314–448: 109 ünite daha (toplam 783 ünite, 4576 dipnot), PDF `fethbab-15.pdf`; iki okuması yapıldı. Bir hoca görmedi.
+- `fethbab-14.pdf` yenilendi: s. 314'ün başındaki, silah satışına dair son paragraf eklendi. Basılı üç cilt böylece tamamlandı; nüsha farkları `tools/medreseler/kaynak/fethbab/notlar.txt`.
+
 ## Fethu bâbi'l-inâye: Hudûd, hırsızlık ve cihad (27 Aralık 2026, sw v1200)
 - Basılı 3. cilt s. 194–313: 100 ünite daha (toplam 674 ünite, 4215 dipnot), PDF `fethbab-14.pdf`; iki okuması yapıldı. Bir hoca görmedi.
 
