@@ -1,0 +1,708 @@
+# CEM‘U’L-CEVÂMİ‘ — 1. kısım. kaynak/cem-unite'den cem-kur.py ile derlenir, elle değiştirilmez
+mk: Mukaddime kitap bitince yazılacaktır.
+mk: # Rumuzlar
+mt: Bölümlerin rumuzları
+| Rumuz | Mânâsı |
+| ص | Metin: parantez içinde ve kendi rengiyle Sübkî, öbür renkte Mahallî’nin şerhi |
+| ت | Tercüme |
+| ش | Şerh |
+| مح | el-Mihrâb’ın kısa izahı |
+| مث | Misal |
+| ق | Kaide ve ihtilaf |
+| ن | Tenbih: nüsha farkı veya dikkat isteyen yer |
+| آ | Âyet |
+| ح | Hadis |
+| حا | Hâşiye: dipnotlar ve kaynaklar |
+mt: Kaynakların rumuzları
+| Rumuz | Eser | Yeri |
+| نص | Zekeriyyâ el-Ensârî, Hâşiye alâ Şerhi’l-Mahallî | Cilt ve sayfa |
+| عط | Attâr, Hâşiye alâ Şerhi’l-Mahallî | Cilt ve sayfa |
+| تش | Zerkeşî, Teşnîfü’l-mesâmi‘ | Cilt ve sayfa |
+| غي | Veliyyüddîn el-Irâkī, el-Gaysü’l-hâmi‘ | Sayfa |
+| در | Kûrânî, ed-Dürerü’l-levâmi‘ | Cilt ve sayfa |
+| اص | Sînâvenî, el-Aslü’l-câmi‘ | Cilt ve sayfa |
+| رف | Sübkî, Ref‘u’l-hâcib | Cilt ve sayfa |
+| بح | Zerkeşî, el-Bahrü’l-muhît | Cilt ve sayfa |
+| تل | Teftâzânî, et-Telvîh | Cilt ve sayfa |
+| تق | İbn Emîri Hâc, et-Takrîr ve’t-tahbîr | Cilt ve sayfa |
+| كش | Abdülazîz el-Buhârî, Keşfü’l-esrâr | Cilt ve sayfa |
+| تي | Emîr Pâdişah, Teysîrü’t-Tahrîr | Cilt ve sayfa |
+| جص | Cessâs, el-Fusûl fi’l-usûl | Cilt ve sayfa |
+## خُطْبَةُ الشَّارِحِ، وَحَمْدُ الْمُصَنِّفِ | Şerhin girişi ve hamd
+g: Kitapta iki söz iç içedir. Parantez içindeki söz Tâceddîn es-Sübkî’nin metni, dışındaki söz Celâleddîn el-Mahallî’nin şerhidir. Her ünitede önce Sübkî’nin ibaresi bütün olarak, sonra şerhle birlikte verilir.
+g: Bu ünitede Mahallî şerhi niçin yazdığını söyler; ardından Sübkî’nin besmele ve hamd cümlesini açar.
+bs: Sübkî’nin metni
+p: (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ: نَحْمَدُكَ اللَّهُمَّ عَلَى نِعَمٍ يُؤْذِنُ الْحَمْدُ بِازْدِيَادِهَا)
+t: {Rahmân ve Rahîm olan Allah’ın adıyla. Allah’ım! Hamdin, artacaklarını bildirdiği nimetler üzerine sana hamdederiz.}
+bs: Şerhin yazılış sebebi
+p: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ الْحَمْدُ لِلَّهِ عَلَى إِفْضَالِهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَآلِهِ. هَذَا مَا اشْتَدَّتْ إِلَيْهِ حَاجَةُ الْمُتَفَهِّمِينَ لِجَمْعِ الْجَوَامِعِ، مِنْ شَرْحٍ يَحُلُّ أَلْفَاظَهُ، وَيُبَيِّنُ مُرَادَهُ، وَيُحَقِّقُ مَسَائِلَهُ، وَيُحَرِّرُ دَلَائِلَهُ، عَلَى وَجْهٍ سَهْلٍ لِلْمُبْتَدِئِينَ، حَسَنٍ لِلنَّاظِرِينَ، نَفَعَ اللَّهُ بِهِ آمِينَ.
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Hamd, ihsanı üzerine Allah’a mahsustur; salât ve selâm efendimiz Muhammed’e ve âline olsun. Bu, Cem‘u’l-cevâmi‘i anlamak isteyenlerin çok ihtiyaç duyduğu şeydir: lafızlarını çözen, maksadını açıklayan, meselelerini tahkik eden, delillerini ayıklayıp düzelten bir şerh. Yeni başlayanlara kolay, bakanlara güzel bir yol üzere yazılmıştır. Allah onunla faydalandırsın, âmin.
+k: “İhsanı üzerine” sözü, Allah lafzına ikinci bir haberdir. Hamd önce zâtın adı olan “Allah” lafzına, sonra ihsana bağlanmıştır. Böylece Allah’ın hamde hem zâtıyla hem sıfatıyla lâyık olduğuna dikkat çekilir.[^1]
+ky: عط 1/6 | hamdin iki sebebi
+bs: Hamdin mânâsı
+p: قَالَ الْمُصَنِّفُ رَحِمَهُ اللَّهُ تَعَالَى: (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ: نَحْمَدُكَ اللَّهُمَّ): أَيْ نَصِفُكَ بِجَمِيعِ صِفَاتِكَ إِذِ الْحَمْدُ كَمَا قَالَ الزَّمَخْشَرِيُّ فِي الْفَائِقِ: الْوَصْفُ بِالْجَمِيلِ، وَكُلٌّ مِنْ صِفَاتِهِ تَعَالَى جَمِيلٌ، وَرِعَايَةُ جَمِيعِهَا أَبْلَغُ فِي التَّعْظِيمِ الْمُرَادُ بِمَا ذَكَرَ.
+t: Musannif — Allah Teâlâ ona rahmet etsin — şöyle dedi: {Rahmân ve Rahîm olan Allah’ın adıyla. Allah’ım! Sana hamdederiz}; yani seni bütün sıfatlarınla vasfederiz. Çünkü hamd, Zemahşerî’nin el-Fâik’te dediği gibi, güzel olanla vasfetmektir. Allah Teâlâ’nın sıfatlarının her biri de güzeldir. Bunların hepsini gözetmek, bu sözle kastedilen ta‘zimde daha beliğdir.
+k: “Bütün sıfatlarınla” sözü, topluca vasfetmek demektir. Sıfatları tek tek sayarak övmeye insanın gücü yetmez.[^1]
+k: “Bütün” kaydı yalnız Zemahşerî’nin tarifinden çıkmaz. Mahallî ona iki söz daha eklemiştir: her sıfat güzeldir; hepsini gözetmek daha beliğdir. Kayıt, lafzın mânâsı ile makamın yardımından alınmıştır.[^1]
+ky: نص 1/3 | topluca övme
+bs: Cümle haber değil inşâdır
+p: إِذِ الْمُرَادُ بِهِ إِيجَادُ الْحَمْدِ لَا الْإِخْبَارُ بِأَنَّهُ سَيُوجَدُ. وَكَذَا قَوْلُهُ نُصَلِّي وَنَضْرَعُ الْمُرَادُ بِهِ إِيجَادُ الصَّلَاةِ وَالضَّرَاعَةِ لَا الْإِخْبَارُ بِأَنَّهُمَا سَيُوجَدَانِ.
+t: Zira bununla kastedilen, hamdin ileride bulunacağını haber vermek değil, hamdi var etmektir. “Salât ederiz” ve “yalvarırız” sözleri de böyledir: maksat salâtı ve yalvarmayı var etmektir, ikisinin ileride bulunacağını haber vermek değildir.
+k: **İnşâ**, söylendiği anda mânâsını var eden sözdür; **haber**, dışarıdaki bir şeyi bildiren sözdür. Mahallî “ileride bulunacağını” derken haberi geleceğe bağlamıştır. Çünkü fiil içinde bulunulan zaman için alınırsa haber ihtimali burada ayrıca düşünülmez.[^1]
+ky: نص 1/3 | haberin geleceğe bağlanması
+bs: “Biz” sîgasının sebebi
+p: وَأَتَى بِنُونِ الْعَظَمَةِ لِإِظْهَارِ مَلْزُومِهَا الَّذِي هُوَ نِعْمَةٌ مِنْ تَعْظِيمِ اللَّهِ لَهُ بِتَأْهِيلِهِ لِلْعِلْمِ امْتِثَالًا لِقَوْلِهِ تَعَالَى: ﴿وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ﴾. وَقَالَ مَا تَقَدَّمَ دُونَ نَحْمَدُ اللَّهَ الْأَخْصَرُ مِنْهُ، لِلتَّلَذُّذِ بِخِطَابِ اللَّهِ وَنِدَائِهِ. وَعَدَلَ عَنِ الْحَمْدِ لِلَّهِ
+t: Musannif, büyüklük bildiren «نُونُ الْعَظَمَةِ»yi getirdi; maksadı onun gerektirdiği şeyi göstermektir. O da Allah’ın onu ilme ehil kılarak yüceltmesidir ve bu bir nimettir. Böylece Allah Teâlâ’nın ﴿وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ﴾ “Rabbinin nimetine gelince, onu anlat” buyruğuna uymuştur. Daha kısa olan “Allah’a hamdederiz” sözünü değil de bunu söylemesi, Allah’a hitap etmenin ve O’na seslenmenin lezzetini duymak içindir. “Hamd Allah’a mahsustur” sözünü de bıraktı;
+k: Hitap «كَ» harfiyle, sesleniş «اللَّهُمَّ» lafzıyladır. Bunun aslı «يَا أَللَّهُ»dır; nidâ harfi düşmüş, yerine sonuna şeddeli mim getirilmiştir.[^1]
+kd: Ensârî ikinci bir vecih daha söyler: “biz” sözü, söyleyenle beraberindekiler için de olabilir. O zaman musannif kendini küçük görmüş, hamdin hakkını tek başına ödeyemeyeceğini itiraf etmiş olur.[^2] Irâkī de bu görüştedir: nûn kendini büyütmek için değil, ortaklık içindir; çünkü bu nimetten faydalanan herkes hamde katılır.[^3]
+or: 93:11 | واما بنعمة ربك فحدث | Nimeti anlatmak emredilmiştir. Mahallî “biz” sîgasını bu emre uymak diye açıklar.
+ky: نص 1/4 | «اللَّهُمَّ» lafzının aslı
+ky: نص 1/3 | «نَحْمَدُ»daki nûnun ikinci vechi
+ky: غي 17 | nûnun ortaklık için olması
+bs: «الْحَمْدُ لِلَّهِ» sîgasının bırakılması
+p: الصِّيغَةِ الشَّائِعَةِ لِلْحَمْدِ إِذِ الْقَصْدُ بِهَا الثَّنَاءُ عَلَى اللَّهِ تَعَالَى، بِأَنَّهُ مَالِكٌ لِجَمِيعِ الْحَمْدِ مِنَ الْخَلْقِ لَا الْإِعْلَامُ بِذَلِكَ الَّذِي هُوَ مِنْ جُمْلَةِ الْأَصْلِ فِي الْقَصْدِ بِالْخَبَرِ مِنَ الْإِعْلَامِ بِمَضْمُونِهِ، إِلَى مَا قَالَهُ؛ لِأَنَّهُ ثَنَاءٌ بِجَمِيعِ الصِّفَاتِ بِرِعَايَةِ الْأَبْلَغِيَّةِ كَمَا تَقَدَّمَ، وَهَذَا بِوَاحِدَةٍ مِنْهَا.
+t: oysa hamd için yaygın olan sîga budur. Çünkü o sîgayla kastedilen, yaratılmışlardan gelen bütün hamdin mâliki olduğunu söyleyerek Allah Teâlâ’yı övmektir. Yoksa bunu bildirmek değildir; hâlbuki haberin söylenmesinde asıl maksat, içindeki mânâyı bildirmektir. Musannif bunu bırakıp kendi sözüne geçti, çünkü onun sözü, geçtiği gibi daha beliğ olan gözetilince, bütün sıfatlarla övmektir. Bu sîga ise onlardan yalnız biriyle övmektir.
+k: Bir haber iki maksatla söylenir. Birincisi, içindeki hükmü dinleyene bildirmektir; asıl olan budur ve **fâide-i haber** adını alır. İkincisi, söyleyenin de o hükmü bildiğini anlatmaktır; buna **lâzım-ı fâide** denir.[^1] «الْحَمْدُ لِلَّهِ» diyen bunlardan birini değil, övmeyi kasteder.
+kd: Irâkī fiil cümlesinin seçilmesine başka bir sebep gösterir: fiil yenilenmeyi bildirir. Kur’ân kadîm olduğu için isim cümlesiyle başlamıştır; bu kitap ise yeni bir nimettir.[^2]
+ky: نص 1/4 | haberin iki faydası
+ky: غي 17 | fiil cümlesinin sebebi
+bs: Daha beliğ olan gözetilmese de
+p: وَإِنْ لَمْ تُرَاعَ الْأَبْلَغِيَّةُ هُنَاكَ بِأَنْ يُرَادَ الثَّنَاءُ بِبَعْضِ الصِّفَاتِ، فَذَلِكَ الْبَعْضُ أَعَمُّ مِنْ هَذِهِ الْوَاحِدَةِ لِصِدْقِهِ بِهَا وَبِغَيْرِهَا الْكَثِيرِ، فَالثَّنَاءُ بِهِ أَبْلَغُ مِنَ الثَّنَاءِ بِهَا فِي الْجُمْلَةِ أَيْضًا. نَعَمْ، الثَّنَاءُ بِهَا مِنْ حَيْثُ تَفْصِيلُهَا أَوْقَعُ فِي النَّفْسِ مِنَ الثَّنَاءِ بِهِ.
+t: Orada daha beliğ olan gözetilmese, yani sıfatların bir kısmıyla övmek kastedilse bile, o “bir kısım” bu tek sıfattan daha geneldir. Çünkü bu sıfat için de, ondan başka pek çok sıfat için de doğru olur. O hâlde onunla övmek de bununla övmekten genel olarak daha beliğdir. Evet, bu sıfatla övmek, açıkça söylenmiş olması bakımından gönle ötekinden daha çok tesir eder.
+k: Mukayese şudur: «نَحْمَدُكَ» sözünde hangi sıfat olduğu söylenmemiştir, fakat kapsamı geniştir. «الْحَمْدُ لِلَّهِ» sözünde sıfat birdir: hamde mâlik olmak; fakat bu sıfat açıkça söylenmiştir. Birincisi kapsamıyla, ikincisi açıklığıyla üstündür.[^1]
+dk: Şâmile nüshasında bu cümlede fazladan bir «إِلَّا» vardır ve “yalnız daha beliğ olan gözetilse bile” gibi ters bir mânâ çıkar. Metin, Ensârî hâşiyesiyle basılan şerhe göre düzeltilmiştir.[^1]
+ky: نص 1/4 | “onunla” zamiri belirsiz kısma, “bununla” tek sıfata döner
+bs: Nimetler üzerine hamd
+p: (عَلَى نِعَمٍ): جَمْعُ نِعْمَةٍ بِمَعْنَى إِنْعَامٍ، وَالتَّنْكِيرُ لِلتَّكْثِيرِ وَالتَّعْظِيمِ، أَيْ إِنْعَامَاتٍ كَثِيرَةٍ عَظِيمَةٍ مِنْهَا الْإِلْهَامُ لِتَأْلِيفِ هَذَا الْكِتَابِ وَالْإِقْدَارُ عَلَيْهِ، وَعَلَى صِلَةِ نَحْمَدُ، وَإِنَّمَا حَمِدَ عَلَى النِّعَمِ أَيْ فِي مُقَابَلَتِهَا لَا مُطْلَقًا، لِأَنَّ الْأَوَّلَ وَاجِبٌ، وَالثَّانِيَ مَنْدُوبٌ.
+t: {Nimetler üzerine}: «نِعَمٌ», in‘âm (nimet verme) mânâsındaki «نِعْمَةٌ»nin çoğuludur. Nekre olması çokluk ve büyüklük bildirmek içindir; yani çok ve büyük in‘âmlar üzerine. Bu kitabı yazmanın ilham edilmesi ve buna güç verilmesi onlardandır. «عَلَى», “hamdederiz” fiiline bağlıdır. Mutlak olarak değil de nimetler üzerine, yani onların karşılığında hamdetti; çünkü birincisi vâcip, ikincisi menduptur.
+k: Buradaki “birincisi”, nimete karşılık yapılan hamd; “ikincisi”, bir nimete bağlanmadan yapılan hamddir. Irâkī de aynı ayrımı yapar ve musannifin hamdinin yalnız birinci kısma girdiğini söyler; hamd Kur’ân’daki gibi mutlak bırakılsaydı ikinci kısmı da içine alırdı.[^1]
+ky: غي 18 | hamdin iki kısmı
+bs: Hamd nimeti artırır
+p: وَوَصَفَ النِّعَمَ بِمَا هُوَ شَأْنُهَا بِقَوْلِهِ: (يُؤْذِنُ الْحَمْدُ) عَلَيْهَا (بِازْدِيَادِهَا) أَيْ يُعْلِمُ بِزِيَادَتِهَا، لِأَنَّهُ مُتَوَقِّفٌ عَلَى الْإِلْهَامِ لَهُ، وَالْإِقْدَارِ عَلَيْهِ، وَهُمَا مِنْ جُمْلَةِ النِّعَمِ، فَيَقْتَضِيَانِ الْحَمْدَ، وَهُوَ مُؤْذِنٌ بِالزِّيَادَةِ الْمُقْتَضِيَةِ لِلْحَمْدِ أَيْضًا وَهَلُمَّ جَرَّا. فَلَا غَايَةَ لِلنِّعَمِ حَتَّى يُوقَفَ بِالْحَمْدِ عَلَيْهَا ﴿وَإِنْ تَعُدُّوا نِعْمَةَ اللَّهِ لا تُحْصُوهَا﴾
+t: Nimetleri, onlara yaraşan vasıfla vasfetti: {hamdin} — onlar üzerine yapılan hamdin — {artacaklarını bildirdiği}; yani çoğalacaklarını haber verdiği. Çünkü hamd, onun ilham edilmesine ve ona güç verilmesine bağlıdır. Bu ikisi de nimetlerdendir; öyleyse onlar da hamd ister. O hamd de yine hamd isteyen bir artışı bildirir; bu böylece sürüp gider. Nimetlerin, hamdle üzerinde durulacak bir sonu yoktur: ﴿وَإِنْ تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا﴾ “Allah’ın nimetini sayarsanız bitiremezsiniz.”
+k: Irâkī ve Zerkeşî metindeki bu sözün, şükredenlere nimetin artırılacağını bildiren âyetten alındığını söyler. Metindeki «اِزْدِيَاد», «زِيَادَة»den daha beliğdir; «اِكْتِسَاب»ın «كَسْب»den daha beliğ olması gibi.[^1] [^2]
+or: 14:7 | لين شكرتم لازيدنكم | Metindeki “hamd, nimetin artacağını bildirir” sözünün dayanağıdır.
+ky: غي 17 | ibarenin kaynağı
+ky: تش 1/105 | artmanın âyetten alınması
+bs: «اِزْدَادَ» fiili
+p: وَازْدَادَ وَزَادَ اللَّازِمُ مُطَاوِعَا زَادَ الْمُتَعَدِّي تَقُولُ: زَادَ اللَّهُ النِّعَمَ عَلَيَّ، فَازْدَادَتْ وَزَادَتْ.
+t: Lâzım olan «اِزْدَادَ» ve «زَادَ», müteaddî olan «زَادَ»nin mutâvaatıdır. “Allah bana nimetleri artırdı, onlar da arttı” denir; bu ikinci fiil hem «فَازْدَادَتْ» hem «وَزَادَتْ» diye söylenir.
+k: **Mutâvaat**, bir fiilin tesirini başka bir fiilin kabul ettiğini bildirmesidir. «زَادَ» hem “artırdı” hem “arttı” mânâsına gelir. Attâr’ın belirttiği gibi Mahallî, «زَادَ»yi “lâzım” diye kayıtlamış, «اِزْدَادَ»yi kayıtsız bırakmıştır.[^1]
+ky: عط 1/19 | «زَادَ»nin kaydı
+oz: Mahallî’nin şerhi Cem‘u’l-cevâmi‘in lafzını çözmek, maksadını açıklamak ve delillerini düzeltmek için yazılmıştır.
+oz: Musannifin “sana hamdederiz” sözü haber değil, hamdi var eden inşâdır.
+oz: Bu söz bütün sıfatlarla övmektir; «الْحَمْدُ لِلَّهِ» ise bir sıfatla övmektir.
+oz: Nimete karşılık hamd vâcip, mutlak hamd menduptur.
+al: Bir kimse belli bir nimeti düşünmeden “Allah’a hamdolsun” derse bu hamd Mahallî’nin ayrımında hangi kısma girer? | Mutlak hamde. Hükmü menduptur.
+al: “Sana hamdederiz” diyen kimse, hamdi ileride yapacağını mı bildirmiş olur? | Hayır. Söz inşâdır; hamd bu sözle var edilmiştir.
+al: Hamdedebilmek neden yeni bir hamdi gerektirir? | Hamd, ilham ve güç verilmesine bağlıdır. Bunlar da nimettir; onlar üzerine de hamd gerekir.
+s: Zemahşerî hamdi nasıl tarif etmiştir? | Güzel olanla vasfetmek | Nimeti itiraf etmek | Kalple ta‘zim etmek | Nimeti yerinde kullanmak || Mahallî tarifi el-Fâik’ten nakleder.
+s: Mahallî’ye göre «نَحْمَدُكَ» sözündeki “biz” ne içindir? | Allah’ın verdiği ilim nimetini göstermek | Kendini övmek | Okuyanı uyarmak | Âyeti nakletmek || Nimeti anlatma emrine uymaktır. Ensârî ve Irâkī’nin başka vecihleri de vardır.
+s: «الْحَمْدُ لِلَّهِ» sözü hangi bakımdan daha tesirlidir? | Sıfat açıkça söylendiği için | Bütün sıfatları içine aldığı için | Fiil cümlesi olduğu için | Hitap bulunduğu için || Kapsamda ise «نَحْمَدُكَ» üstündür.
+s: Metinde «نِعَمٍ» kelimesinin nekre olması ne bildirir? | Çokluk ve büyüklük | Azlık | Bilinmezlik | Tek bir nimet || Mahallî “çok ve büyük in‘âmlar” diye açıklar.
+
+## الصَّلَاةُ عَلَى النَّبِيِّ وَآلِهِ وَصَحْبِهِ، وَاسْمُ الْكِتَابِ | Salât ve kitabın adı
+g: Musannif Hz. Peygamber’e, âline ve ashâbına salât getirir; sonra kitabını tamamlamasına engel olacak şeylerin kaldırılmasını ister. Mahallî bu sözlerde geçen nebî, resûl, âl ve sahâbî kelimelerini tarif eder.
+bs: Sübkî’nin metni
+p: (وَنُصَلِّي عَلَى نَبِيِّكَ مُحَمَّدٍ هَادِي الْأُمَّةِ لِرَشَادِهَا وَعَلَى آلِهِ وَصَحْبِهِ مَا قَامَتِ الطُّرُوسُ وَالسُّطُورُ لِعُيُونِ الْأَلْفَاظِ مَقَامَ بَيَاضِهَا وَسَوَادِهَا)
+t: {Ümmetin doğru yola götüreni olan peygamberin Muhammed’e, âline ve ashâbına salât ederiz: sayfalar ve satırlar, lafızların gözleri için o gözlerin akı ve karası yerinde durdukça.}
+p: (وَنَضْرَعُ إِلَيْكَ فِي مَنْعِ الْمَوَانِعِ عَنْ إِكْمَالِ جَمْعِ الْجَوَامِعِ الْآتِي مِنْ فَنِّ الْأُصُولِ)
+t: {Usûl fenninden gelen Cem‘u’l-cevâmi‘i tamamlamaya engel olanları kaldırman için sana yalvarırız.}
+bs: Salâtın mânâsı
+p: (وَنُصَلِّي عَلَى نَبِيِّكَ مُحَمَّدٍ). مِنَ الصَّلَاةِ عَلَيْهِ الْمَأْمُورِ بِهَا، وَهِيَ الدُّعَاءُ بِالصَّلَاةِ أَيِ الرَّحْمَةِ عَلَيْهِ، أَخْذًا مِنْ حَدِيثِ: «أَمَرَنَا اللَّهُ أَنْ نُصَلِّيَ عَلَيْكَ فَكَيْفَ نُصَلِّي عَلَيْكَ؟ قَالَ: قُولُوا اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ» إِلَخْ رَوَاهُ الشَّيْخَانِ إِلَّا صَدْرَهُ فَمُسْلِمٌ.
+t: {Peygamberin Muhammed’e salât ederiz.} Bu, emredildiğimiz salâttandır. O da ona salât, yani rahmet dilemektir. Bu mânâ şu hadisten alınmıştır: “Allah bize sana salât etmemizi emretti; sana nasıl salât edelim? Buyurdu: Allah’ım, Muhammed’e salât et, deyin…” Hadisi Buhârî ve Müslim rivayet etmiştir; yalnız baş tarafı Müslim’dedir.
+k: Hadis iki şeye delildir: salât bize emredilmiştir ve bizim salâtımız onun için duadır.[^1] Kûrânî’ye göre ise salât duanın kendisidir; mânâsı “ilâhımız, onu yücelt” demektir.[^2]
+kd: Ensârî, salâttan sonra selâmın da söylenmesi gerektiğini belirtir; ikisinden yalnız birini söylemek mekruhtur.[^1] Irâkī de salâtın selâmla birlikte getirilmesinin uygun olacağını söyler.[^3] Attâr’a göre musannif bu kerâhet görüşüne katılmıyor olabilir.[^4]
+hd: muslim | أمرنا الله تعالى أن نصلي عليك | Mahallî’nin “baş tarafı Müslim’dedir” dediği cümledir.
+ky: نص 1/5 | hadisten çıkan iki hüküm
+ky: در 1/180 | salâtın mânâsı
+ky: غي 18 | selâmın eklenmesi
+ky: عط 1/19 | salâtın selâmsız söylenmesi
+bs: Nebî ile resûlün farkı
+p: وَالنَّبِيُّ: إِنْسَانٌ أُوحِيَ إِلَيْهِ وَإِنْ لَمْ يُؤْمَرْ بِتَبْلِيغِهِ، فَإِنْ أُمِرَ بِذَلِكَ فَرَسُولٌ أَيْضًا، أَوْ أُمِرَ بِتَبْلِيغِهِ وَإِنْ لَمْ يَكُنْ لَهُ كِتَابٌ، أَوْ نَسْخٌ لِبَعْضِ شَرْعِ مَنْ قَبْلَهُ كَيُوشَعَ، فَإِنْ كَانَ لَهُ ذَلِكَ فَرَسُولٌ أَيْضًا قَوْلَانِ، فَالنَّبِيُّ أَعَمُّ مِنَ الرَّسُولِ عَلَيْهِمَا، وَفِي ثَالِثٍ أَنَّهُمَا بِمَعْنًى، وَهُوَ مَعْنَى الرَّسُولِ عَلَى الْأَوَّلِ الْمَشْهُورِ.
+t: Nebî, kendisine vahyedilen insandır; bunu tebliğ etmekle emrolunmasa da böyledir. Emrolunursa aynı zamanda resûldür. Yahut nebî, vahyedilen ve tebliğ etmekle emrolunan insandır; kitabı veya kendinden öncekinin şeriatından bir kısmı nesheden hükmü bulunmasa da böyledir, Yûşa‘ gibi. Bunlar varsa aynı zamanda resûldür. İki görüş vardır; ikisine göre de nebî resûlden daha geneldir. Üçüncü bir görüşe göre ikisi aynı mânâdadır; o da meşhur olan birinci görüşteki resûlün mânâsıdır.
+k: Birinci görüşte ikisini ayıran, tebliğ emridir; ikincide kitap veya nesihtir. Üçüncü görüşe göre kendisine vahyedilip tebliğle emrolunmayan kimse ne nebî ne resûldür.[^1]
+kd: İbn Abdisselâm nebîliği resûllükten üstün tutmuştur; Irâkī bunun aksini tercih edilen görüş sayar.[^2]
+tb: Nebî ve resûl
+| Görüş | Nebî | Resûl |
+| Birinci (meşhur) | Vahyedilen insan | Ayrıca tebliğle emrolunan |
+| İkinci | Vahyedilen ve tebliğle emrolunan | Ayrıca kitabı veya neshi olan |
+| Üçüncü | Vahyedilen ve tebliğle emrolunan | Aynı |
+ky: نص 1/5 | üçüncü görüşün neticesi
+ky: غي 18 | nebîlik ile resûllüğün üstünlüğü
+bs: “Nebî” lafzı
+p: وَقَالَ: نَبِيِّكَ دُونَ رَسُولِكَ؛ لِأَنَّ النَّبِيَّ أَكْثَرُ اسْتِعْمَالًا وَلَفْظُهُ بِالْهَمْزِ مِنَ النَّبَأِ أَيِ الْخَبَرِ، لِأَنَّ النَّبِيَّ مُخْبِرٌ عَنِ اللَّهِ، وَبِلَا هَمْزٍ وَهُوَ الْأَكْثَرُ قِيلَ: إِنَّهُ مُخَفَّفُ الْمَهْمُوزِ بِقَلْبِ هَمْزَتِهِ يَاءً، وَقِيلَ: إِنَّهُ الْأَصْلُ مِنَ النَّبْوَةِ، بِفَتْحِ النُّونِ وَسُكُونِ الْبَاءِ، أَيِ الرِّفْعَةِ، لِأَنَّ النَّبِيَّ مَرْفُوعُ الرُّتْبَةِ عَلَى غَيْرِهِ مِنَ الْخَلْقِ.
+t: “Resûlün” demeyip “peygamberin” (nebî) dedi; çünkü nebî kelimesi daha çok kullanılır. Hemzeli okunursa haber mânâsındaki «النَّبَأ»dendir; çünkü nebî Allah’tan haber verir. Hemzesiz okunuşu daha çoktur. Bunun, hemzesi yâ’ya çevrilerek hafifletilmiş hemzeli kelime olduğu söylenmiştir. Asıl olduğu ve yükseklik mânâsındaki, nûnun fethası ve bâ’nın sükûnuyla «النَّبْوَة»den geldiği de söylenmiştir; çünkü nebînin rütbesi öbür yaratılmışlardan yüksektir.
+k: Ensârî “haber veren” yerine “kendisine haber verilen” mânâsını da mümkün görür. Bu, meşhur görüşe daha uygundur; çünkü tebliğle emrolunmayan nebî başkasına haber vermek zorunda değildir, fakat ona haber verilmiştir.[^1]
+kd: Hemzesiz söyleyişe, çoğulunun «الْأَنْبِيَاء» gelmesi delil getirilmiştir. Hemzeli olsaydı çoğulunun başka kalıpta gelmesi beklenirdi.[^2]
+ky: نص 1/5 | kelimenin iki vechi
+ky: تش 1/106 | hemzesiz görüşün delili
+bs: “Muhammed” ismi
+p: وَمُحَمَّدٌ عَلَمٌ مَنْقُولٌ مِنِ اسْمِ مَفْعُولِ الْمُضَعَّفِ، سُمِّيَ بِهِ نَبِيُّنَا بِإِلْهَامٍ مِنَ اللَّهِ تَعَالَى تَفَاؤُلًا بِأَنَّهُ يَكْثُرُ حَمْدُ الْخَلْقِ لَهُ، لِكَثْرَةِ خِصَالِهِ الْجَمِيلَةِ.
+p: كَمَا رُوِيَ فِي السِّيَرِ أَنَّهُ قِيلَ لِجَدِّهِ عَبْدِ الْمُطَّلِبِ، وَقَدْ سَمَّاهُ فِي سَابِعِ وِلَادَتِهِ لِمَوْتِ أَبِيهِ قَبْلَهَا: لِمَ سَمَّيْتَ ابْنَكَ مُحَمَّدًا وَلَيْسَ مِنْ أَسْمَاءِ آبَائِكَ وَلَا قَوْمِكَ؟ قَالَ: رَجَوْتُ أَنْ يُحْمَدَ فِي السَّمَاءِ وَالْأَرْضِ. وَقَدْ حَقَّقَ اللَّهُ رَجَاءَهُ كَمَا سَبَقَ فِي عِلْمِهِ تَعَالَى.
+t: “Muhammed”, ortası şeddeli fiilin ism-i mef‘ûlünden nakledilmiş özel isimdir. Peygamberimize bu isim, güzel hasletleri çok olduğu için yaratılmışların onu çok öveceği umuduyla, Allah Teâlâ’nın ilhamıyla verilmiştir.
+t: ¶Siyer kitaplarında şöyle nakledilir: Babası doğumundan önce öldüğü için adını dedesi Abdülmuttalib doğumunun yedinci günü koydu. Ona “Oğluna niçin Muhammed adını verdin? Bu, atalarının ve kavminin isimlerinden değildir” denildi. “Gökte ve yerde övülmesini umdum” dedi. Allah, ezelî ilminde bulunduğu gibi, umduğunu gerçekleştirdi.
+k: “Şeddeli” sözü, fiilin orta harfinin iki defa söylenmesi demektir; “övdü” fiili “çok övdü” kalıbına geçirilmiştir. Sarf ilminde muzâaf denen, aslında iki harfi aynı olan fiil kastedilmez.[^1]
+ky: نص 1/6 | «الْمُضَعَّف»ın mânâsı
+bs: Ümmeti doğru yola götüren
+p: (هَادِي الْأُمَّةِ) أَيْ دَالُّهَا بِلُطْفٍ (لِرَشَادِهَا) يَعْنِي لِدِينِ الْإِسْلَامِ، الَّذِي هُوَ لِتَمَكُّنِهِ فِي الْوُصُولِ بِهِ إِلَى الرَّشَادِ، وَهُوَ ضِدُّ الْغَيِّ، كَأَنَّهُ نَفْسُهُ، وَهَذَا مَأْخُوذٌ مِنْ قَوْله تَعَالَى: ﴿وَإِنَّكَ لَتَهْدِي إِلَى صِرَاطٍ مُسْتَقِيمٍ﴾ أَيْ دِينِ الْإِسْلَامِ.
+t: {Ümmetin} rüşdüne, yani doğruluğuna {götüreni}; yani lütufla ona yol göstereni. Rüşd ile İslâm dinini kasteder; o, azgınlığın zıddı olan rüşde ulaştırmada çok kuvvetli olduğu için sanki rüşdün kendisidir. Bu söz Allah Teâlâ’nın ﴿وَإِنَّكَ لَتَهْدِي إِلَى صِرَاطٍ مُسْتَقِيمٍ﴾ “Şüphesiz sen doğru bir yola götürürsün”, yani İslâm dinine, buyruğundan alınmıştır.
+k: “Lütufla” kaydı hidâyetin mânâsındandır; Râgıb onu böyle açıklar. ﴿فَاهْدُوهُمْ إِلَى صِرَاطِ الْجَحِيمِ﴾ âyetindeki kullanış ise alay içindir.[^1]
+kd: Irâkī iki hidâyeti ayırır. Yolu göstermek mânâsındaki hidâyet peygambere nisbet edilir; hidâyeti yaratmak ise yalnız Allah Teâlâ’ya mahsustur.[^2]
+or: 42:52 | وانك لتهدي الي صراط مستقيم | Metindeki “götüren” sözünün alındığı âyettir.
+or: 37:23 | فاهدوهم الي صراط الجحيم | Hidâyet kelimesi burada alay için kullanılmıştır.
+ky: نص 1/6 | hidâyetin tarifi
+ky: غي 18 | iki hidâyet
+bs: Âlin mânâsı ve birinci delil
+p: (وَعَلَى آلِهِ) هُمْ كَمَا قَالَ الشَّافِعِيُّ: رَضِيَ اللَّهُ عَنْهُ أَقَارِبُهُ الْمُؤْمِنُونَ مِنْ بَنِي هَاشِمٍ وَالْمُطَّلِبِ ابْنَيْ عَبْدِ مَنَافٍ؛ «لِأَنَّهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَسَمَ سَهْمَ ذَوِي الْقُرْبَى وَهُوَ خُمُسُ الْخُمُسِ بَيْنَهُمْ، تَارِكًا غَيْرَهُمْ مِنْ بَنِي عَمَّيْهِمْ نَوْفَلَ وَعَبْدِ شَمْسٍ مَعَ سُؤَالِهِمْ لَهُ» رَوَاهُ الْبُخَارِيُّ.
+t: {Âline}: Şâfiî’nin — Allah ondan razı olsun — dediği gibi âl, Hz. Peygamber’in Hâşim ve Muttalib oğullarından olan mümin akrabasıdır; Hâşim ve Muttalib, Abdümenâf’ın iki oğludur. Çünkü Hz. Peygamber (s.a.v.) yakın akrabanın payını, yani beşte birin beşte birini onların arasında bölüştürmüştür. Öbür iki amcalarının, Nevfel ile Abdüşems’in oğullarına ise istedikleri hâlde vermemiştir. Bunu Buhârî rivayet etmiştir.
+k: Hâşim, Muttalib, Nevfel ve Abdüşems, Abdümenâf b. Kusay’ın dört oğludur.[^1] Payın ikisinin soyuna verilip ötekilere verilmemesi, âl hükmünün bu iki soya mahsus olduğunu gösterir.
+ky: نص 1/6 | dört kardeş
+bs: Âl hakkında öbür iki delil
+p: وَقَالَ: «إِنَّ هَذِهِ الصَّدَقَاتِ إِنَّمَا هِيَ أَوْسَاخُ النَّاسِ، وَإِنَّهَا لَا تَحِلُّ لِمُحَمَّدٍ وَلَا لِآلِ مُحَمَّدٍ» رَوَاهُ مُسْلِمٌ. وَقَالَ: «لَا أُحِلُّ لَكُمْ أَهْلَ الْبَيْتِ مِنَ الصَّدَقَاتِ شَيْئًا، وَلَا غُسَالَةَ الْأَيْدِي، إِنَّ لَكُمْ فِي خُمُسِ الْخُمُسِ مَا يَكْفِيكُمْ أَوْ يُغْنِيكُمْ أَيْ بَلْ يُغْنِيكُمْ». رَوَاهُ الطَّبَرَانِيُّ فِي مُعْجَمِهِ الْكَبِيرِ، وَالصَّحِيحُ جَوَازُ إِضَافَتِهِ إِلَى الضَّمِيرِ كَمَا اسْتَعْمَلَهُ الْمُصَنِّفُ.
+t: Şöyle de buyurmuştur: “Bu sadakalar ancak insanların kirleridir; Muhammed’e de Muhammed’in âline de helâl olmaz.” Bunu Müslim rivayet etmiştir. Yine buyurmuştur: “Ey Ehl-i beyt! Size sadakalardan bir şeyi de ellerin yıkantısını da helâl kılmam. Beşte birin beşte birinde size yetecek yahut sizi zengin edecek kadar vardır.” Buradaki “yahut”, “hatta” mânâsındadır. Bunu Taberânî el-Mu‘cemü’l-kebîr’inde rivayet etmiştir. Sahih olan, musannifin kullandığı gibi, “âl” kelimesinin zamire izafe edilebilmesidir.
+k: Üç hadis birlikte bir netice verir. Birincisi payın Hâşim ve Muttalib oğullarına verildiğini, ikincisi sadakanın âle helâl olmadığını, üçüncüsü sadaka helâl olmayanların bu payı alanlar olduğunu gösterir. O hâlde âl, bu iki soydur.[^1]
+kd: Kisâî, Nehhâs ve Zebîdî “âl” kelimesinin zamire izafesini kabul etmemiştir. Zerkeşî bu ihtilaftan çıkmak ve sünnetteki lafza uymak için “Muhammed’in âline” denmesini daha uygun görür.[^2]
+hd: muslim | إن هذه الصدقات إنما هي أوساخ الناس | Sadakanın Hz. Peygamber’e ve âline helâl olmadığını bildirir.
+ky: نص 1/6 | üç hadisin birleştirilmesi
+ky: تش 1/111 | zamire izafeyi kabul etmeyenler
+bs: Ashâb
+p: (وَصَحْبِهِ) هُوَ اسْمُ جَمْعٍ لِصَاحِبِهِ، بِمَعْنَى الصَّحَابِيِّ، وَهُوَ كَمَا سَيَأْتِي: مَنِ اجْتَمَعَ مُؤْمِنًا بِسَيِّدِنَا مُحَمَّدٍ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَعَطَفَ الصَّحْبَ عَلَى الْآلِ الشَّامِلِ لِبَعْضِهِمْ لِتَشْمَلَ الصَّلَاةُ بَاقِيَهُمْ.
+t: {Ve ashâbına}: «صَحْبٌ», sahâbî mânâsındaki «صَاحِبٌ»in ism-i cem‘idir. Sahâbî, ileride geleceği gibi, efendimiz Muhammed (s.a.v.) ile mümin olarak bir araya gelen kimsedir. Âl ashâbın bir kısmını içine aldığı hâlde ashâbı ona atfetti; böylece salât geri kalanlarını da kapsar.
+k: Âlin önce anılması, salâtta onlara da salât edilmesi emredildiği içindir. Bu, âlin her birinin her sahâbîden üstün olmasını gerektirmez; Ebû Bekir ve Ömer (r.a.) âlden olmadıkları hâlde üstündür.[^1]
+ky: غي 19 | âlin öne alınması
+bs: Sayfalar ve satırlar
+p: (مَا) مَصْدَرِيَّةٌ ظَرْفِيَّةٌ. (قَامَتِ الطُّرُوسُ) أَيِ الصُّحُفُ جَمْعُ طِرْسٍ بِكَسْرِ الطَّاءِ. (وَالسُّطُورُ) مِنْ عَطْفِ الْجُزْءِ عَلَى الْكُلِّ، صَرَّحَ بِهِ لِدَلَالَتِهِ عَلَى اللَّفْظِ الدَّالِّ عَلَى الْمَعْنَى. (لِعُيُونِ الْأَلْفَاظِ) أَيْ لِلْمَعَانِي الَّتِي يَدُلُّ عَلَيْهَا بِاللَّفْظِ. وَيَهْتَدِي بِهَا كَمَا يَهْتَدِي بِالْعُيُونِ الْبَاصِرَةِ. وَهِيَ الْعِلْمُ الْمَبْعُوثُ بِهِ النَّبِيُّ الْكَرِيمُ. (مَقَامَ بَيَاضِهَا) أَيِ الطُّرُوسِ. (وَسَوَادِهَا) أَيْ سُطُورِ الطُّرُوسِ.
+t: «مَا» masdar ve zaman bildirir. {Sayfalar} — «طُرُوسٌ», tâ’nın kesresiyle «طِرْسٌ»in çoğuludur — {ve satırlar}: bu, parçanın bütüne atfıdır; mânâya delâlet eden lafzı gösterdiği için ayrıca söylemiştir. {Lafızların gözleri için}: yani lafızla gösterilen ve gören gözlerle yol bulunduğu gibi kendileriyle yol bulunan mânâlar için. O da kerîm Peygamber’in kendisiyle gönderildiği ilimdir. {Durdukça}: sayfaların {akı yerinde ve karası}, yani sayfaların satırları {yerinde}.
+k: Mânâlar göze benzetilmiştir. Sonra benzetilenin, yani gözün iki vasfı olan ak ve kara anılarak benzetme kuvvetlendirilmiştir.[^1] Sıra da gözetilmiştir: ak sayfaların, kara satırların karşılığıdır.[^2]
+ky: نص 1/7 | istiarenin açıklaması
+ky: غي 19 | ak ve karanın karşılıkları
+bs: Salâtın süresi
+p: الْمَعْنَى: نُصَلِّي مُدَّةَ قِيَامِ كُتُبِ الْعِلْمِ الْمَذْكُورِ، قِيَامَ بَيَاضِهَا وَسَوَادِهَا اللَّازِمَيْنِ لَهَا، وَقِيَامُهَا بِقِيَامِ أَهْلِ الْعِلْمِ لِأَخْذِهِمْ إِيَّاهُ مِنْهَا كَمَا عُهِدَ، وَقِيَامُهُمْ إِلَى السَّاعَةِ لِحَدِيثِ الصَّحِيحَيْنِ: بِطُرُقٍ «لَا تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ أَيِ السَّاعَةُ»، كَمَا صَرَّحَ بِهَا فِي بَعْضِ الطُّرُقِ.
+t: Mânâ şudur: Anılan ilmin kitapları, onlardan ayrılmayan akları ve karalarıyla durduğu müddetçe salât ederiz. Kitapların durması ilim ehlinin durmasıyladır; çünkü bilindiği gibi ilmi onlardan alırlar. İlim ehlinin durması da kıyâmete kadardır. Çünkü Buhârî ve Müslim’in Sahîh’lerinde birkaç yoldan gelen hadiste şöyle buyurulmuştur: “Ümmetimden bir topluluk, Allah’ın emri gelinceye kadar hak üzere galip olmaya devam edecektir.” Allah’ın emri kıyâmettir; bazı yollarda bu açıkça söylenmiştir.
+k: Maksat, salâtın ilmin devamına bağlanarak ebedî kılınmasıdır.[^1] Zerkeşî’ye göre öteki kalıcı şeyler değil de bunun seçilmesi, Peygamber’in kendisiyle gönderildiği ilmin şerefindendir.[^2]
+hd: muslim | لا تزال طائفة من أمتي ظاهرين على الحق | İlim ehlinin, dolayısıyla ilim kitaplarının kıyâmete kadar kalacağına delil getirilmiştir.
+ky: غي 20 | salâtın ebedîliği
+ky: تش 1/115 | ilmin seçilme sebebi
+bs: Topluluk kimdir?
+p: قَالَ الْبُخَارِيُّ: وَهُمْ أَهْلُ الْعِلْمِ. أَيْ لِابْتِدَاءِ الْحَدِيثِ فِي بَعْضِ الطُّرُقِ بِقَوْلِهِ: «مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ». وَأَبَّدَ الصَّلَاةَ بِقِيَامِ كُتُبِ الْعِلْمِ الْمَذْكُورِ، لِأَنَّ كِتَابَهُ هَذَا الْمَبْدُوءَ بِمَا هِيَ مِنْهُ مِنْ كُتُبِ مَا يُفْهَمُ بِهِ ذَلِكَ الْعِلْمُ.
+t: Buhârî “Onlar ilim ehlidir” demiştir; çünkü hadis bazı yollarda onun “Allah kimin hakkında hayır dilerse onu dinde fakih kılar” sözüyle başlar. Musannif salâtı anılan ilmin kitaplarının durmasıyla ebedî kıldı; çünkü içinde salâtın bulunduğu bu sözle başlayan kitabı, o ilmin anlaşılmasını sağlayan kitaplardandır.
+k: “Anılan ilim”, Hz. Peygamber’in getirdiği ilimdir. Usûl kitabı o ilmin kendisi değil, onu anlama yoludur.[^1]
+hd: bukhari | من يرد الله به خيرا يفقهه في الدين | Buhârî’nin “ilim ehlidir” açıklamasına dayanak olan başlangıçtır.
+ky: تش 1/115 | “ilim” sözünün mânâsı
+bs: Yalvarma ve engeller
+p: (وَنَضْرَعُ) بِسُكُونِ الضَّادِ بِضَبْطِ الْمُصَنِّفِ، أَيْ نَخْضَعُ وَنَذِلُّ (إِلَيْكَ) يَا أَللَّهُ. (فِي مَنْعِ الْمَوَانِعِ) أَيْ نَسْأَلُكَ غَايَةَ السُّؤَالِ مِنَ الْخُضُوعِ وَالذِّلَّةِ أَنْ تَمْنَعَ الْمَوَانِعَ، أَيِ الْأَشْيَاءَ الَّتِي تَمْنَعُ، أَيْ تَعُوقُ (عَنْ إِكْمَالِ) هَذَا الْكِتَابِ. (جَمْعِ الْجَوَامِعِ) تَحْرِيرًا، بِقَرِينَةِ السِّيَاقِ الَّذِي إِكْمَالُهُ لِكَثْرَةِ الِانْتِفَاعِ بِهِ فِيمَا آمُلُهُ خُيُورٌ كَثِيرَةٌ، وَعَلَى كُلِّ خَيْرٍ مَانِعٌ.
+t: {Sana yalvarırız}: musannifin harekelemesine göre dâd sâkindir; yani, ey Allah, boyun eğer ve alçalırız. {Engelleri kaldırman için}: yani boyun eğiş ve alçalışla, son derece isteyerek, engelleri kaldırmanı dileriz. Engeller, bu kitabı, {Cem‘u’l-cevâmi‘i} yazıya geçirip {tamamlamaktan} alıkoyan şeylerdir. Yazıya geçirmek, sözün gelişinden anlaşılır. Onu tamamlamak, umduğuma göre çok faydalanılacağı için, çok hayırlardır; her hayrın da bir engeli vardır.
+k: Musannif niçin tamamlamayı değil de engelin kaldırılmasını istemiştir? Zerkeşî’ye göre, tamamlamaya bir engel eşlik edebilir; engel kökünden kaldırılınca tamamlanma da gelir.[^1] Irâkī “gerekenler vardı, geriye engellerin kalkması kalmıştı” der.[^2]
+ky: تش 1/116 | engelin kaldırılmasını istemek
+ky: غي 20 | gerekenler ve engeller
+bs: Kitabın adı
+p: وَأَشَارَ بِتَسْمِيَتِهِ بِذَلِكَ إِلَى جَمْعِهِ كُلَّ مُصَنَّفٍ جَامِعٍ فِيمَا هُوَ فِيهِ، فَضْلًا عَنْ كُلِّ مُخْتَصَرٍ، يَعْنِي مَقَاصِدَ ذَلِكَ مِنَ الْمَسَائِلِ وَالْخِلَافِ فِيهَا، دُونَ الدَّلَائِلِ وَأَسْمَاءِ أَصْحَابِ الْأَقْوَالِ إِلَّا يَسِيرًا مِنْهُمَا فَذَكَرَهُ لِنُكَتٍ ذَكَرَهَا فِي آخِرِ الْكِتَابِ.
+t: Ona bu adı vermekle şuna işaret etti: kitap, bulunduğu ilimde yazılmış her toplayıcı kitabı, muhtasarlar şöyle dursun, bir araya getirir. Bununla o kitapların maksatlarını, yani meseleleri ve onlardaki ihtilafı kasteder; delilleri ve görüş sahiplerinin adlarını değil. Bu ikisinden yalnız azını anmıştır; onları da kitabın sonunda söylediği nükteler için zikretmiştir.
+k: “Cem‘u’l-cevâmi‘”, bu kitaba özel isim olmuştur.[^1]
+mh: Bu söz kitabın nasıl okunacağını belirler. Metinde çoğu görüş sahibinin adı ve delili yoktur; bunları Mahallî ve öteki şârihler tamamlar.
+ky: غي 20 | kitabın adı
+bs: Usûl fenni
+p: (الْآتِي مِنْ فَنِّ الْأُصُولِ) بِإِفْرَادِ فَنٍّ، وَفِي نُسْخَةٍ بِتَثْنِيَتِهِ وَهِيَ أَوْضَحُ أَيْ فَنِّ أُصُولِ الْفِقْهِ، وَفَنِّ أُصُولِ الدِّينِ الْمُخْتَتَمِ بِمَا يُنَاسِبُهُ مِنَ التَّصَوُّفِ. وَالْفَنُّ: النَّوْعُ، وَفَنُّ كَذَا مِنْ إِضَافَةِ الْمُسَمَّى إِلَى الِاسْمِ، كَشَهْرِ رَمَضَانَ وَيَوْمِ الْخَمِيسِ. وَمِنْ وَمَا بَعْدَهَا بَيَانٌ لِقَوْلِهِ
+t: {Usûl fenninden gelen}: “fen” tekildir; bir nüshada tesniyedir (iki usûl fenninden) ve o daha açıktır. Yani usûl-i fıkıh fenni ve sonunda ona uygun olan tasavvufun bulunduğu usûl-i dîn fenni. Fen, nevi demektir. “Şu fen” terkibi, ad verilen şeyin ada izafesidir; “Ramazan ayı” ve “perşembe günü” gibi. «مِنْ» ve sonrası, şu sözünü açıklar:
+k: Zerkeşî ve Kûrânî’nin gördüğü nüsha hangisi olursa olsun mânâ birdir: kitapta iki usûl vardır. Zerkeşî metni “iki usûl fenninden” diye nakleder ve “usûl” kelimesinin ikisini de içine aldığını söyler.[^1]
+k: Kitabın sonundaki tasavvuf bahsi asıl maksat değildir; usûl-i dîne ek olarak getirilmiştir.[^2]
+ky: تش 1/116 | “usûl” iki ilmi de kapsar
+ky: نص 1/8 | tasavvufun yeri
+oz: Salât Hz. Peygamber için rahmet dilemektir ve emredilmiştir.
+oz: Meşhur görüşe göre nebî kendisine vahyedilen insan, resûl ayrıca tebliğle emrolunandır.
+oz: Şâfiî’ye göre âl, Hâşim ve Muttalib oğullarından mümin olanlardır.
+oz: Kitap meseleleri ve ihtilafı toplar; delilleri ve görüş sahiplerini az anar.
+oz: Kitapta usûl-i fıkıh ile usûl-i dîn, sonunda tasavvuf vardır.
+al: Kendisine vahyedilen, fakat tebliğle emrolunmayan kimse meşhur görüşe göre nedir? | Nebîdir, resûl değildir. Üçüncü görüşe göre ikisi de değildir.
+al: Abdüşems soyundan bir müslüman, Şâfiî’nin tarifine göre âlden sayılır mı? | Sayılmaz. Hz. Peygamber yakın akrabanın payını onlara vermemiştir.
+al: Âl anıldıktan sonra ashâbın ayrıca anılmasının faydası nedir? | Âlden olmayan sahâbîler de salâtın içine girer.
+al: Metinde bir görüşün sahibi anılmamışsa bu bir eksiklik midir? | Hayır. Musannif meseleyi ve ihtilafı toplamayı amaçlamış, adları bilerek az anmıştır.
+s: “Sayfalar ve satırlar durdukça” sözüyle ne kastedilir? | Salâtın ilimle birlikte sürmesi | Kitabın çok yazılması | Yazının güzelliği | Kâğıdın değeri || İlim ehli kıyâmete kadar kalacağı için salât da devamlı kılınmıştır.
+s: Zikredilen ikinci görüşte resûlü nebîden ayıran nedir? | Kitap veya nesih | Vahiy | Mûcize | Hicret || Birinci görüşte ayıran, tebliğ emridir.
+s: “Âl” kelimesinin zamire izafesini kimler kabul etmemiştir? | Kisâî, Nehhâs ve Zebîdî | Şâfiî ve Buhârî | Sîbeveyh ve Râgıb | Mahallî ve Irâkī || Mahallî sahih olanın cevaz olduğunu söyler.
+s: Kitabın adındaki “toplama” ile kastedilen nedir? | Meselelerin ve ihtilafın toplanması | Bütün delillerin toplanması | Âlimlerin adlarının sayılması | Hadislerin derlenmesi || Deliller ve isimler yalnız bir nükte için anılmıştır.
+s: “Topluluk” kelimesini “ilim ehli” diye açıklayan kimdir? | Buhârî | Müslim | Taberânî | Zemahşerî || Hadisin “dinde fakih kılar” başlangıcına dayanır.
+
+## الْقَوَاعِدُ الْقَوَاطِعُ، وَمَصَادِرُ الْكِتَابِ وَتَرْتِيبُهُ | Kitabın kaynakları ve tertibi
+g: Musannif kitabını dört vasıfla anlatır: kesin kaidelerle gelmesi, iki usûlü kuşatması, yüze yakın eserden toplanması, iki şerhinin özünü içermesi. Sonra kitabın mukaddimeler ile yedi kitaptan ibaret olduğunu söyler.
+bs: Sübkî’nin metni
+p: (بِالْقَوَاعِدِ الْقَوَاطِعِ الْبَالِغِ مِنَ الْإِحَاطَةِ بِالْأَصْلَيْنِ مَبْلَغَ ذَوِي الْجِدِّ وَالتَّشْمِيرِ الْوَارِدِ مِنْ زُهَاءِ مِائَةِ مُصَنَّفٍ مَنْهَلًا يُرْوِي وَيَمِيرُ)
+t: {Kesin kaidelerle gelen; iki usûlü kuşatmada ciddiyetle çalışan ve paçalarını sıvayanların vardığı yere varan; yüz kadar eserden, suya kandıran ve doyuran bir pınar olarak gelen;}
+p: (الْمُحِيطِ بِزُبْدَةِ مَا فِي شَرْحَيَّ عَلَى الْمُخْتَصَرِ وَالْمِنْهَاجِ مَعَ مَزِيدٍ كَثِيرٍ وَيَنْحَصِرُ فِي مُقَدِّمَاتٍ وَسَبْعَةِ كُتُبٍ)
+t: {el-Muhtasar ve el-Minhâc üzerine yazdığım iki şerhteki sözün özünü, birçok fazlalıkla birlikte kuşatan. O, mukaddimelere ve yedi kitaba hasredilir.}
+bs: Kaide
+p: (بِالْقَوَاعِدِ الْقَوَاطِعِ) قُدِّمَ عَلَيْهِ رِعَايَةً لِلسَّجْعِ. وَالْقَاعِدَةُ: قَضِيَّةٌ كُلِّيَّةٌ، يُتَعَرَّفُ مِنْهَا أَحْكَامُ جُزْئِيَّاتِهَا نَحْوُ: الْأَمْرُ لِلْوُجُوبِ حَقِيقَةً، وَالْعِلْمُ ثَابِتٌ لِلَّهِ تَعَالَى.
+t: {Kesin kaidelerle}: bu söz, seci gözetildiği için öne alınmıştır. Kaide, konusuna giren cüz’îlerin hükümleri kendisinden öğrenilen küllî önermedir. “Emir hakikatte vücûb içindir” ve “İlim Allah Teâlâ için sabittir” gibi.
+k: Hüküm şöyle öğrenilir: “Namaz kılın” sözü emirdir; emir hakikatte vücûb içindir; öyleyse bu söz vücûb içindir. Birinci cümle cüz’îyi kaidenin konusuna sokar, ikinci cümle kaidenin kendisidir.[^1]
+k: Kaideye **kānun**, **asıl** ve **zâbıt** da denir.[^1]
+kd: Attâr’ın naklettiğine göre Kemâl, ikinci misalin küllî bir önerme olmadığını söyleyerek ona itiraz etmiştir.[^2] Ensârî ise misali, Allah’ın her bir şeyi bilmesi ayrı bir cüz’îdir diye açıklar.[^1]
+ky: نص 1/9 | kaidenin uygulanması
+ky: عط 1/32 | ikinci misale itiraz
+bs: “Kesin” sözünün mânâsı
+p: وَالْقَاطِعَةُ بِمَعْنَى الْمَقْطُوعِ بِهَا كَعِيشَةٍ رَاضِيَةٍ مِنْ إِسْنَادِ مَا لِلْفَاعِلِ إِلَى الْمَفْعُولِ بِهِ، لِمُلَابَسَةِ الْفِعْلِ لَهُمَا. وَالْقَطْعُ بِالْقَوَاعِدِ بِقَطْعِيَّةِ أَدِلَّتِهَا الْمُبَيَّنَةِ فِي مَحَالِّهَا كَالْعَقْلِ الْمُثْبِتِ لِلْعِلْمِ وَالْقُدْرَةِ لِلَّهِ تَعَالَى، وَالنُّصُوصِ وَالْإِجْمَاعِ الْمُثْبِتَةِ لِلْبَعْثِ وَالْحِسَابِ.
+t: “Kesen” (kesin olan), kendisine kesin olarak hükmedilen mânâsındadır; «عِيشَةٌ رَاضِيَةٌ» (razı olan, yani razı olunan yaşayış) gibi. Bu, fâile ait olanı mef‘ûle isnad etmektir; çünkü fiilin ikisiyle de ilgisi vardır. Kaidelere kesin olarak hükmetmek, yerlerinde açıklanan delillerinin kesin olmasıyladır: Allah Teâlâ’nın ilmini ve kudretini isbat eden akıl; öldükten sonra dirilmeyi ve hesabı isbat eden nasslar ve icmâ;
+k: “Kesin” vasfı önce delilin, sonra kaidenindir: delil kesin olduğu için kaideye kesin olarak hükmedilir. Akıl, nass ve icmâ misalleri usûl-i dîn içindir; bundan sonraki sahâbe icmâı usûl-i fıkıh içindir.[^1]
+ky: نص 1/9 | misallerin iki ilme dağılışı
+bs: Sahâbe icmâı
+p: وَكَإِجْمَاعِ الصَّحَابَةِ الْمُثْبِتِ لِحُجِّيَّةِ الْقِيَاسِ وَخَبَرِ الْوَاحِدِ، حَيْثُ عَمِلَ كَثِيرٌ مِنْهُمْ بِهِمَا مُتَكَرِّرًا شَائِعًا، مَعَ سُكُوتِ الْبَاقِينَ، الَّذِي هُوَ فِي مِثْلِ ذَلِكَ مِنَ الْأُصُولِ الْعَامَّةِ وِفَاقٌ عَادَةً.
+t: kıyasın ve haber-i vâhidin hüccet olduğunu isbat eden sahâbe icmâı gibi. Çünkü onların birçoğu, tekrar tekrar ve yaygın olarak bu ikisiyle amel etmiş, geri kalanlar da susmuştur. Umumî asıllardan olan böyle bir şeyde susmak ise âdeten katılmaktır.
+k: “Böyle bir şey” sözüyle asıllar kastedilir; susmanın katılma sayılması bu cümlenin haberidir.[^1]
+mh: Delil her susmayı değil, şu kayıtlarla susmayı içine alır: amel tekrar etmiş, yayılmış ve konu herkesi ilgilendiren bir asıl olmuştur. Böyle bir yerde karşı çıkan bulunsaydı söylerdi.
+ky: نص 1/9 | cümlenin kuruluşu
+bs: “Usûl kesindir” sözündeki tağlîb
+p: وَفِيمَا ذَكَرَهُ مِنْ أَنَّ الْأُصُولَ قَوَاعِدُ قَوَاطِعُ تَغْلِيبٌ، فَإِنَّ مِنْ أُصُولِ الْفِقْهِ مَا لَيْسَ بِقَطْعِيٍّ، كَحُجِّيَّةِ الِاسْتِصْحَابِ وَمَفْهُومِ الْمُخَالَفَةِ، وَمِنْ أُصُولِ الدِّينِ مَا لَيْسَ بِقَاعِدَةٍ، كَعَقِيدَةِ أَنَّ اللَّهَ مَوْجُودٌ، وَأَنَّهُ لَيْسَ بِكَذَا مِمَّا سَيَأْتِي.
+t: Usûlün kesin kaideler olduğunu söylemesinde tağlîb (çoğunluğa göre adlandırma) vardır. Çünkü usûl-i fıkıhtan kesin olmayan şeyler vardır: istishâbın ve mefhûm-i muhâlefetin hüccet olması gibi. Usûl-i dînden de kaide olmayan şeyler vardır: Allah’ın var olduğu ve ileride geleceği gibi O’nun şöyle olmadığı inancı gibi.
+k: Tağlîb iki ilimde iki ayrı kelimededir. Usûl-i fıkhın meseleleri kaidedir, fakat hepsi kesin değildir. Usûl-i dînin meseleleri kesindir, fakat hepsi kaide değildir.[^1]
+kd: Usûl-i fıkıh meselelerinin hepsinin kesin olup olmadığı ihtilaflıdır. Kādî Ebû Bekir ile önceki âlimlerin çoğu hepsini kesin sayar. Sübkî, Şerhu’l-Muhtasar’da bir kısmının zannî olduğunu daha açık (ezhar) bulmuştur. Mahallî de bunu esas almıştır.[^2]
+ky: عط 1/34 | tağlîbin yeri
+ky: نص 1/9 | ihtilaf ve Sübkî’nin sözü
+bs: İki usûlü kuşatma
+p: (الْبَالِغِ مِنَ الْإِحَاطَةِ بِالْأَصْلَيْنِ) لَمْ يَقُلِ الْأُصُولَيْنِ الَّذِي هُوَ الْأَصْلُ، إِيثَارًا لِلتَّخْفِيفِ مِنْ غَيْرِ إِلْبَاسٍ. (مَبْلَغَ ذَوِي الْجِدِّ) بِكَسْرِ الْجِيمِ أَيْ بُلُوغَ أَصْحَابِ الِاجْتِهَادِ (وَالتَّشْمِيرِ) مِنْ تِلْكَ الْإِحَاطَةِ.
+t: {İki aslı kuşatmada varan}: asıl söyleyiş olan “iki usûlü” demedi; karışıklığa yol açmadan hafiflik sağlamak için böyle dedi. {Ciddiyet sahiplerinin} — cîm’in kesresiyle, yani çalışıp çabalayanların — {ve paçalarını sıvayanların} o kuşatmada {vardığı yere}.
+k: “İki asıl”, usûl-i fıkıh ile usûl-i dîndir.[^1] “Ciddiyet” diye çevrilen «الْجِدّ», kesreyle okunduğunda çalışmaktır.[^2]
+ky: تش 1/116 | iki asıl
+ky: غي 20 | kelimenin harekesi
+bs: Yüz kadar eser
+p: (الْوَارِدِ) أَيِ الْجَائِي. (مِنْ زُهَاءِ مِائَةِ مُصَنَّفٍ) بِضَمِّ الزَّايِ وَالْمَدِّ، أَيْ قَدْرِهَا تَقْرِيبًا مِنْ زَهَوْتُهُ بِكَذَا أَيْ حَزَرْتُهُ حَكَاهُ الصَّاغَانِيُّ قُلِبَتِ الْوَاوُ هَمْزَةً لِتَطَرُّفِهَا إِثْرَ أَلِفٍ زَائِدَةٍ كَمَا فِي كِسَاءٍ.
+t: {Yüz kadar eserden gelen}: «زُهَاءُ», zâ’nın zammesi ve medle, “yaklaşık olarak o miktar” demektir; “onu şu kadar tahmin ettim” mânâsındaki «زَهَوْتُهُ بِكَذَا»dan gelir. Bunu Sâgānî nakletmiştir. «كِسَاءٌ»da olduğu gibi, vâv zâid bir eliften sonra kelimenin sonunda bulunduğu için hemzeye çevrilmiştir.
+k: Kelime medsiz de söylenir. Irâkī, Cevherî’nin onu sonu illetli kelimeler arasında zikretmesinden bunu çıkarır; el-Meşârik sahibi ise yalnız medle söylenişi almıştır.[^1]
+ky: غي 21 | medli ve medsiz söyleniş
+bs: Kandıran ve doyuran pınar
+p: (مَنْهَلًا) حَالٌ مِنْ ضَمِيرِ الْوَارِدِ. (يُرْوِي) بِضَمِّ أَوَّلِهِ أَيْ كُلَّ عَطْشَانَ إِلَى مَا هُوَ فِيهِ (وَيَمِيرُ) بِفَتْحِ أَوَّلِهِ يَعْنِي يُشْبِعُ كُلَّ جَائِعٍ إِلَى مَا هُوَ فِيهِ مِنْ مَارَ أَهْلَهُ أَتَاهُمْ بِالْمِيرَةِ أَيِ الطَّعَامِ الَّذِي مِنْ صِفَتِهِ أَنَّهُ يُشْبِعُ فَحَذَفَ مَعْمُولَيِ الْفِعْلَيْنِ لِلتَّعْمِيمِ مَعَ الِاخْتِصَارِ بِقَرِينَةِ السِّيَاقِ
+t: {Bir pınar olarak}: “gelen” kelimesindeki zamirin hâlidir. {Kandıran}: ilk harfi zammelidir; yani içindekine susamış olan herkesi. {Ve doyuran}: ilk harfi fethalıdır; yani içindekine acıkmış olan herkesi. “Ailesine azık getirdi” mânâsındaki «مَارَ أَهْلَهُ»dan gelir; azık, vasfı doyurmak olan yiyecektir. İki fiilin mef‘ûlünü hem umumî hem kısa olsun diye, sözün gelişine dayanarak hazfetti.
+k: «يُرْوِي» “suya kandırmak”tan gelir. «يَمِيرُ» fiilinin ilk harfi zammeli de okunabilir; «مَارَ» ve «أَمَارَ» aynı mânâdadır.[^1]
+ky: غي 21 | iki fiilin okunuşu
+bs: Pınar benzetmesi
+p: وَالْمَنْهَلُ عَيْنُ مَاءٍ يُورَدُ وَوَصَفَهُ بِالْإِرْوَاءِ وَالْإِشْبَاعِ كَمَاءِ زَمْزَمَ فَإِنَّهُ يُرْوِي الْعَطْشَانَ وَيُشْبِعُ الْجَوْعَانَ وَمِنِ اسْتِعْمَالِ الْجُوعِ وَالْعَطَشِ فِي غَيْرِ مَعْنَاهُمَا الْمَعْرُوفِ كَمَا هُنَا قَوْلُ الْعَرَبِ جُعْتُ إِلَى لِقَائِكَ أَيِ اشْتَقْتُ، وَعَطِشْتُ إِلَى لِقَائِكَ أَيِ اشْتَقْتُ حَكَاهُ الصَّاغَانِيُّ
+t: «مَنْهَلٌ», suyuna gidilen pınardır. Onu hem kandırmak hem doyurmakla vasfetmesi, zemzem suyu gibi olmasındandır; zemzem susuzu kandırır ve açı doyurur. Açlık ve susuzluğun, burada olduğu gibi, bilinen mânâları dışında kullanılmasına Arapların “seninle buluşmaya acıktım”, yani özledim, ve “seninle buluşmaya susadım”, yani özledim, sözleri misaldir. Bunu da Sâgānî nakletmiştir.
+k: Su yalnız kandırır; ona doyurma vasfının verilmesi okuyana yadırgatıcı gelebilir. Mahallî zemzemi bu yüzden misal getirir. Maksat, kitabın ilim isteyenin her ihtiyacını karşılamasıdır.[^1]
+ky: تش 1/116 | iki fiilin lugat mânâsı
+bs: İki şerhin özü
+p: (الْمُحِيطِ) أَيْضًا (بِزُبْدَةِ) أَيْ خُلَاصَةِ (مَا فِي شَرْحَيَّ عَلَى الْمُخْتَصَرِ) لِابْنِ الْحَاجِبِ (وَالْمِنْهَاجِ) لِلْبَيْضَاوِيِّ، وَنَاهِيكَ بِكَثْرَةِ فَوَائِدِهِمَا. (مَعَ مَزِيدٍ) بِالتَّنْوِينِ بِضَبْطِ الْمُصَنِّفِ (كَثِيرٍ) عَلَى تِلْكَ الزُّبْدَةِ أَيْضًا.
+t: {Kuşatan} da: {özünü}, yani hulâsasını, İbnü’l-Hâcib’in {el-Muhtasar’ı} ve Beyzâvî’nin {el-Minhâc’ı üzerine yazdığım iki şerhteki sözün}. Bu ikisinin faydalarının çokluğunu söylemek yeter. {Birçok} — musannifin harekelemesine göre tenvinli — {fazlalıkla birlikte}; bu fazlalık da o özün üzerinedir.
+k: el-Muhtasar’ın şerhi **Ref‘u’l-hâcib**’dir. el-Minhâc’ı baştan “bir şeyin mutlak vücûbu” bahsine kadar babası Takıyyüddîn es-Sübkî, ondan sonrasını musannif şerh etmiştir.[^1]
+dk: Şâmile nüshasında «مَزِيد» kelimesi «مُزْبِد» diye yazılmıştır. Ensârî, Zerkeşî ve Irâkī’nin metinleriyle düzeltilmiştir.[^2]
+ky: غي 21 | el-Minhâc şerhindeki pay
+ky: غي 20 | doğru lafız
+bs: Mukaddimeler
+p: (وَيَنْحَصِرُ) جَمْعُ الْجَوَامِعِ، يَعْنِي الْمَعْنَى الْمَقْصُودَ مِنْهُ (فِي مُقَدِّمَاتٍ) بِكَسْرِ الدَّالِ. كَمُقَدِّمَةِ الْجَيْشِ لِلْجَمَاعَةِ الْمُتَقَدِّمَةِ مِنْهُ، مِنْ قَدَّمَ اللَّازِمِ بِمَعْنَى تَقَدَّمَ وَمِنْهُ ﴿لا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ﴾
+p: وَبِفَتْحِهَا عَلَى قِلَّةٍ: كَمُقَدَّمَةِ الرَّحْلِ فِي لُغَةٍ، مِنْ قَدَّمَ الْمُتَعَدِّي أَيْ فِي أُمُورٍ مُتَقَدِّمَةٍ أَوْ مُقَدَّمَةٍ عَلَى الْمَقْصُودِ بِالذَّاتِ، لِلِانْتِفَاعِ بِهَا فِيهِ، مَعَ تَوَقُّفِهِ عَلَى بَعْضِهَا كَتَعْرِيفِ الْحُكْمِ وَأَقْسَامِهِ، إِذْ يُثْبِتُهَا الْأُصُولِيُّ تَارَةً، وَيَنْفِيهَا أُخْرَى، كَمَا سَيَأْتِي.
+t: Cem‘u’l-cevâmi‘, yani ondan kastedilen mânâ, {hasredilir: mukaddimelere}. Kelime dâl’in kesresiyledir; ordunun önde giden topluluğu olan “mukaddimetü’l-ceyş” gibi, “öne geçti” mânâsındaki lâzım «قَدَّمَ»dendir. ﴿لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ﴾ “Allah’ın önüne geçmeyin” âyeti de bundandır.
+t: ¶Az olarak fethayla da söylenir; bir lugatte semerin ön kısmına «مُقَدَّمَةُ الرَّحْلِ» denmesi gibi. O zaman müteaddî «قَدَّمَ»dendir. Yani bizzat maksat olan şeyden önce gelen yahut önce getirilen işlere. Maksatta onlardan faydalanılır; ayrıca maksadın bazılarına dayanması da vardır: hükmün ve kısımlarının tarifi gibi. Çünkü usûlcü, ileride geleceği üzere, hükümleri bazen isbat, bazen nefyeder.
+k: **Mukaddime**, mantıkçılara göre delilin parçası yapılan önermedir. Usûlcülere göre ise başka bir şeyin elde edilmesi kendisine bağlı olan şeydir; burada bu mânâ kastedilir. Mukaddimeler önce bilinmesi gerekenleri, kitaplar asıl maksatları açıklar.[^1]
+or: 49:1 | لا تقدموا بين يدي الله | Fiil burada “öne geçmek” mânâsındadır.
+ky: غي 22 | mukaddimenin iki ıstılahı
+bs: Yedi kitap
+p: (وَسَبْعَةِ كُتُبٍ) فِي الْمَقْصُودِ بِالذَّاتِ خَمْسَةٌ فِي مَبَاحِثِ أَدِلَّةِ الْفِقْهِ الْخَمْسَةِ: الْكِتَابُ وَالسُّنَّةُ وَالْإِجْمَاعُ وَالْقِيَاسُ وَالِاسْتِدْلَالُ. وَالسَّادِسُ فِي التَّعَادُلِ وَالتَّرَاجِيحِ بَيْنَ هَذِهِ الْأَدِلَّةِ عِنْدَ تَعَارُضِهَا.
+t: {Ve yedi kitaba}; bunlar bizzat maksat olan şey hakkındadır. Beşi, fıkhın beş delilinin bahislerindedir: Kitap, sünnet, icmâ, kıyas ve istidlâl. Altıncısı, bu deliller çatıştığında aralarındaki denklik ve tercih hakkındadır.
+k: Bir usûl meselesi ya delilin kendisini ya deliller arasındaki tercihi ya da hükmün delilden çıkarılmasını inceler. Zerkeşî yedi kitabın tertibini bu taksimle açıklar.[^1]
+ky: تش 1/117 | hasrın sebebi
+bs: Yedinci kitap ve hâtime
+p: وَالسَّابِعُ فِي الِاجْتِهَادِ الرَّابِطِ لَهَا بِمَدْلُولِهَا، وَمَا يَتْبَعُهُ مِنَ التَّقْلِيدِ، وَأَحْكَامِ الْمُقَلِّدِينَ، وَآدَابِ الْفُتْيَا، وَمَا ضُمَّ إِلَيْهِ مِنْ عِلْمِ الْكَلَامِ، الْمُفْتَتَحِ بِمَسْأَلَةِ التَّقْلِيدِ فِي أُصُولِ الدِّينِ، الْمُخْتَتَمِ بِمَا يُنَاسِبُهُ مِنْ خَاتِمَةِ التَّصَوُّفِ.
+t: Yedincisi, delilleri delâlet ettikleri hükme bağlayan ictihad hakkındadır. Ona tâbi olan taklid, mukallidlerin hükümleri ve fetva âdâbı ile ona eklenen kelâm ilmi de bu kitaptadır. Kelâm, usûl-i dînde taklid meselesiyle başlar, ona uygun olan tasavvuf hâtimesiyle sona erer.
+k: Irâkī ve Zerkeşî metne itiraz eder: “hasredilir” sözü bu kitabı anlatıyorsa kelâm ve tasavvuf dışarıda kalır; usûl-i fıkhı anlatıyorsa mukaddimelerdeki tarifler usûl-i fıkıhtan değildir.[^1] Mahallî itirazı, kelâm ve tasavvufu yedinci kitaba eklenmiş sayarak karşılar.
+tb: Kitabın tertibi
+| Bölüm | Konusu |
+| Mukaddimeler | Usûlün ve fıkhın tarifi, hüküm ve kısımları |
+| Birinci kitap | Kitap |
+| İkinci kitap | Sünnet |
+| Üçüncü kitap | İcmâ |
+| Dördüncü kitap | Kıyas |
+| Beşinci kitap | İstidlâl |
+| Altıncı kitap | Denklik ve tercihler |
+| Yedinci kitap | İctihad, taklid, fetva; sonra kelâm ve tasavvuf |
+ky: غي 22 | metne itiraz
+oz: Kaide, cüz’îlerinin hükmü kendisinden öğrenilen küllî önermedir.
+oz: Kaidenin kesinliği delilinin kesinliğinden gelir.
+oz: Usûl-i fıkhın her meselesi kesin, usûl-i dînin her meselesi kaide değildir; metindeki söz tağlîb iledir.
+oz: Kitap yüz kadar eserden toplanmıştır; Sübkî’nin iki şerhinin özünü içerir.
+oz: Kitap mukaddimeler ile yedi kitaptır.
+al: “Nehiy haram kılmak içindir” sözü kaide midir? | Evet. “Zinaya yaklaşmayın” gibi her nehyin hükmü ondan öğrenilir.
+al: “Allah vardır” inancı niçin kaide sayılmaz? | Altına giren cüz’îleri bulunan küllî bir önerme değildir. Yine de kesindir.
+al: Sahâbeden bazılarının haber-i vâhidle amel etmesi niçin icmâ sayılmıştır? | Amel tekrar etmiş ve yayılmış, ötekiler susmuştur. Umumî asıllarda böyle susmak âdeten katılmaktır.
+al: Taklidin hükmünü arayan kimse hangi kitaba bakar? | Yedinci kitaba.
+s: Mahallî’ye göre usûl-i fıkıhta kesin olmayana misal hangisidir? | İstishâbın hüccet olması | Haber-i vâhidin hüccet olması | Kıyasın hüccet olması | Emrin vücûb için olması || İkisinin hüccetliğini sahâbe icmâı isbat eder.
+s: “Kandıran ve doyuran” sözünün mef‘ûlü niçin hazfedilmiştir? | Umumîlik ve kısalık için | Bilinmediği için | Vezin için | Nahiv gerektirdiği için || Her susamış ve acıkmış olan anlaşılır.
+s: Kitaptaki beş delilin beşincisi hangisidir? | İstidlâl | İctihad | Kıyas | Tercih || İlk dördü Kitap, sünnet, icmâ ve kıyastır.
+s: Usûlcülere göre mukaddime nedir? | Başka şeyin elde edilmesi kendisine bağlı olan şey | Delilin parçası olan önerme | Kitabın son bölümü | Delilin neticesi || İkinci tarif mantıkçılarındır.
+s: el-Minhâc kimindir? | Beyzâvî | İbnü’l-Hâcib | Zemahşerî | Mahallî || İbnü’l-Hâcib’in eseri el-Muhtasar’dır.
+
+## تَعْرِيفُ أُصُولِ الْفِقْهِ | Usûl-i fıkhın tarifi
+g: Mukaddimelerin ilk bahsi, ilmin tarifidir. Musannif iki tarif verir. Birincisine göre usûl-i fıkıh delillerin kendisi, ikincisine göre onları bilmektir.
+bs: Sübkî’nin metni
+p: (الْكَلَامُ فِي الْمُقَدِّمَاتِ أُصُولُ الْفِقْهِ دَلَائِلُ الْفِقْهِ الْإِجْمَالِيَّةُ وَقِيلَ مَعْرِفَتُهَا)
+t: {Mukaddimeler hakkında söz. Usûl-i fıkıh, fıkhın icmâlî delilleridir. “Onları bilmektir” de denilmiştir.}
+bs: İlme tarifle başlamak
+p: (الْكَلَامُ فِي الْمُقَدِّمَاتِ) افْتَتَحَهَا بِتَعْرِيفِ أُصُولِ الْفِقْهِ، لِيَتَصَوَّرَهُ طَالِبُهُ بِمَا يَضْبِطُ مَسَائِلَهُ الْكَثِيرَةَ، لِيَكُونَ عَلَى بَصِيرَةٍ فِي تَطَلُّبِهَا، إِذْ لَوْ تَطَلَّبَهَا قَبْلَ ضَبْطِهَا لَمْ يَأْمَنْ فَوَاتَ مَا يُرَجِّيهِ، وَضَيَاعَ الْوَقْتِ فِيمَا لَا يَعْنِيهِ، فَقَالَ:
+t: {Mukaddimeler hakkında söz}: ona usûl-i fıkhın tarifiyle başladı. Maksadı, bu ilmi isteyenin onu, pek çok meselesini bir araya toplayan bir şeyle tasavvur etmesi, böylece meselelerini ararken basiret üzere olmasıdır. Çünkü onları böyle toplamadan önce ararsa, umduğunu kaçırmaktan ve vaktini kendini ilgilendirmeyen şeyde harcamaktan emin olamaz. Şöyle dedi:
+k: Bir ilme başlayan kimse onu bir yönüyle tasavvur etmek zorundadır; hiç tasavvur edilmeyen şeye başlanamaz. Tarif bundan fazlasını, basireti sağlar. İlmin konusunu da bilmek basireti artırır.[^1]
+kd: Kûrânî de iki şeyi zorunlu sayar: ilmi bir yönüyle tasavvur etmek ve onda bir fayda bulunduğunu tasdik etmek. Geri kalanı basireti artırır.[^2]
+ky: نص 1/11 | tarifin ve konunun faydası
+ky: در 1/189 | başlamadan önce gerekli iki şey
+bs: “Usûl-i fıkıh” bir lakaptır
+p: (أُصُولُ الْفِقْهِ) أَيِ الْفَنُّ الْمُسَمَّى بِهَذَا اللَّقَبِ، الْمُشْعِرُ بِمَدْحِهِ، بِابْتِنَاءِ الْفِقْهِ عَلَيْهِ، إِذِ الْأَصْلُ مَا يَبْتَنِي عَلَيْهِ غَيْرُهُ.
+t: {Usûl-i fıkıh}: yani bu lakapla adlandırılan fen. Bu lakap, fıkhın onun üzerine kurulmasını bildirerek onu övdüğünü sezdirir. Çünkü **asıl**, başkası üzerine kurulan şeydir.
+k: **Lakap**, övme veya yerme sezdiren özel isimdir. “Usûl-i fıkıh”, ilmin adı olarak bir övgü taşır: fıkıh ona dayanır.[^1]
+ky: نص 1/11 | lakabın tarifi
+bs: İcmâlî deliller
+p: (دَلَائِلُ الْفِقْهِ الْإِجْمَالِيَّةُ) أَيْ غَيْرُ الْمُعَيَّنَةِ كَمُطْلَقِ الْأَمْرِ وَالنَّهْيِ، وَفِعْلِ النَّبِيِّ وَالْإِجْمَاعِ وَالْقِيَاسِ وَالِاسْتِصْحَابِ الْمَبْحُوثِ عَنْ أَوَّلِهَا، بِأَنَّهُ لِلْوُجُوبِ حَقِيقَةً، وَالثَّانِي بِأَنَّهُ لِلْحُرْمَةِ كَذَلِكَ، وَالْبَاقِي بِأَنَّهَا حُجَجٌ، وَغَيْرُ ذَلِكَ مِمَّا يَأْتِي مَعَ مَا يَتَعَلَّقُ بِهِ فِي الْكُتُبِ الْخَمْسَةِ.
+t: {Fıkhın icmâlî}, yani belirlenmemiş {delilleridir}. Mutlak emir ve nehiy, Hz. Peygamber’in fiili, icmâ, kıyas ve istishâb gibi. Birincisinin hakikatte vücûb için olduğu, ikincisinin aynı şekilde haram kılmak için olduğu, geri kalanların hüccet olduğu ve bunlardan başka, ilgili şeylerle birlikte beş kitapta gelecek hususlar incelenir.
+k: **İcmâlî** sözünün mânâsı, delilin belli bir meseleye ait olmamasıdır. Zerkeşî bunu Ebü’l-Hüseyin’den nakleder: “Emir vücûb içindir” derken belli bir emir gösterilmez; fıkhın delilleri ise “Ameller niyetlere göredir” sözü gibi belirlidir.[^1] “Mutlak emir” de belli bir işe bağlanmamış emirdir.[^2]
+k: Deliller iki ayrı şey değildir. Bir delilin iki yönü vardır: “Namaz kılın” sözü emir olması bakımından icmâlî, konusu namaz olması bakımından tafsîlîdir. Usûlcü birinci, fakih ikinci yönüne bakar.[^2] Irâkī de Sübkî’den bu mânâyı nakleder.[^3]
+kd: Ensârî tarifi eleştirir: icmâlî deliller bu ilmin kendisi değil, konusudur; çünkü ilimde onların umum, husus, emir ve nehiy gibi hâlleri incelenir. Bir ilim konusuyla tarif edilmez.[^4] Attâr iki cevap nakleder: maksat ya “delillerin meseleleri”dir ya da “deliller” sözüyle o meselelerin kendisi kastedilmiştir; sonra ikisini de zayıf bulur.[^5]
+ky: تش 1/120 | icmâlînin mânâsı
+ky: عط 1/46 | “mutlak emir”
+ky: غي 25 | bir delilin iki yönü
+ky: نص 1/11 | tarife itiraz
+ky: عط 1/45 | itiraza cevaplar
+bs: Tafsîlî deliller tarifin dışındadır
+p: فَخَرَجَ الدَّلَائِلُ التَّفْصِيلِيَّةِ، نَحْوُ ﴿أَقِيمُوا الصَّلاةَ﴾ ﴿وَلا تَقْرَبُوا الزِّنَا﴾ وَصَلَاتُهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي الْكَعْبَةِ كَمَا أَخْرَجَهُ الشَّيْخَانِ.
+t: Böylece tafsîlî deliller çıktı: ﴿أَقِيمُوا الصَّلَاةَ﴾ “Namazı kılın”, ﴿وَلَا تَقْرَبُوا الزِّنَا﴾ “Zinaya yaklaşmayın”, Buhârî ve Müslim’in rivayet ettiği üzere Hz. Peygamber’in (s.a.v.) Kâbe’de namaz kılması,
+k: Fakih “Namazı kılın” sözündeki emrin vücûb, “Zinaya yaklaşmayın” sözündeki nehyin haram kılma bildirdiğini söyler. Usûlcü ise emrin ve nehyin gereğini, belli bir misale bakmadan inceler.[^1]
+mh: Misaller icmâlî delillerin sırasını izler. Birinci âyet emrin, ikincisi nehyin, Kâbe’de namaz Hz. Peygamber’in fiilinin belirli bir örneğidir.
+or: 2:43 | واقيموا الصلواة | Emrin belirli bir örneğidir; fakih onunla namazın vücûbuna delil getirir.
+or: 17:32 | ولا تقربوا الزني | Nehyin belirli bir örneğidir.
+ky: غي 24 | fakih ile usûlcünün işi
+bs: İcmâ, kıyas ve istishâb misalleri
+p: وَالْإِجْمَاعُ عَلَى أَنَّ لِبِنْتِ الِابْنِ السُّدُسَ مَعَ بِنْتِ الصُّلْبِ، حَيْثُ لَا عَاصِبَ لَهُمَا، وَقِيَاسُ الْأُرْزِ عَلَى الْبُرِّ فِي امْتِنَاعِ بَيْعِ بَعْضِهِ بِبَعْضٍ إِلَّا مِثْلًا بِمِثْلٍ يَدًا بِيَدٍ كَمَا رَوَاهُ مُسْلِمٌ، وَاسْتِصْحَابُ الطَّهَارَةِ لِمَنْ شَكَّ فِي بَقَائِهَا، فَلَيْسَتْ أُصُولَ الْفِقْهِ، وَإِنَّمَا يُذْكَرُ بَعْضُهَا فِي كُتُبِهِ لِلتَّمْثِيلِ.
+t: öz kızla birlikte bulunan oğul kızına, ikisini asabe yapan yoksa altıda bir verileceği üzerindeki icmâ, pirincin buğdaya kıyas edilmesi: birbiriyle ancak misli misline ve peşin satılabilir; bunu Müslim rivayet ettiği gibi, ve temizliğinin sürüp sürmediğinde şüphe eden kimse için temizliğin istishâbı. Bunlar usûl-i fıkıh değildir. Bir kısmı usûl kitaplarında yalnız misal olsun diye anılır.
+k: Attâr’a göre “usûl-i fıkıhtan değildir” denmesi daha uygun olurdu; çünkü giderilmesi gereken, bunların usûlün bir parçası sanılmasıdır.[^1]
+mh: “Müslim’in rivayet ettiği” sözü, kıyasın kendisi için değil, aslı olan buğdayın hükmü içindir. Buğdayın buğdayla ancak eşit ve peşin satılacağı hadisle sabittir; pirinç ona kıyas edilmiştir.
+hd: muslim | والبر بالبر | Pirincin kıyas edildiği asıldır.
+ky: عط 1/46 | ifadeye dair not
+bs: İkinci tarif ve tercihin sebebi
+p: (وَقِيلَ) أُصُولُ الْفِقْهِ (مَعْرِفَتُهَا) أَيْ مَعْرِفَةُ دَلَائِلِ الْفِقْهِ الْإِجْمَالِيَّةِ، وَرَجَّحَ الْمُصَنِّفُ الْأَوَّلَ بِأَنَّهُ أَقْرَبُ إِلَى الْمَدْلُولِ اللُّغَوِيِّ إِذِ الْأُصُولُ لُغَةً: الْأَدِلَّةُ كَمَا فِي تَعْرِيفِ جَمِيعِهِمُ الْفِقْهَ بِالْعِلْمِ بِالْأَحْكَامِ لَا نَفْسِهَا، إِذِ الْفِقْهُ لُغَةً: الْفَهْمُ.
+t: Usûl-i fıkhın {onları bilmek olduğu da söylenmiştir}; yani fıkhın icmâlî delillerini bilmek. Musannif birincisini, lugat mânâsına daha yakın olduğu için tercih etti. Çünkü usûl lugatte delillerdir. Nitekim hepsi fıkhı, hükümlerin kendisiyle değil, hükümleri bilmek diye tarif etmiştir; zira fıkıh lugatte anlamaktır.
+k: İki tarif, ilim adlarının iki kullanışından doğar. “Falan usûl biliyor” denince ad, bilinen meselelere; “usûl bir ilimdir” denince o meseleleri bilmeye verilir.[^1]
+k: Birinciyi Kādî Ebû Bekir, İmâmü’l-Harameyn, Râzî ve Âmidî seçmiştir; İbn Dakīkul‘îd’in tercihi de budur. İkinciyi Beyzâvî ile İbnü’l-Hâcib almıştır; İbnü’l-Hâcib “bilmek” için «الْعِلْم» kelimesini kullanır.[^2]
+mh: “Onları bilmektir” sözünün başındaki «وَقِيلَ», musannifin bu görüşü tercih etmediğini gösterir. Kitap boyunca «وَقِيلَ» ile verilen görüş, önce söylenen tercihin karşısındadır.
+kd: Irâkī iki tarifi de anlaşılır bulur: fıkıh, delillerinden çıktığı gibi delillerini bilmekten de çıkar.[^2]
+tb: Usûl-i fıkhın iki tarifi
+| Tarif | Sahipleri | Dayanağı |
+| Fıkhın icmâlî delilleri (musannifin tercihi) | Kādî Ebû Bekir, İmâmü’l-Harameyn, Râzî, Âmidî | “Usûl” lugatte delillerdir |
+| Bu delilleri bilmek | Beyzâvî, İbnü’l-Hâcib | Fıkıh, delillerin bilinmesinden de çıkar |
+ky: نص 1/11 | ilim adlarının iki mânâsı
+ky: غي 24 | iki tarifin sahipleri
+oz: Usûl-i fıkıh musannife göre fıkhın icmâlî delilleridir.
+oz: İcmâlî delil, belli bir meseleye bağlanmayan delildir; mutlak emir gibi.
+oz: “Namazı kılın” gibi belirli deliller fakihin işidir; usûlde yalnız misal olarak anılır.
+oz: Usûl-i fıkhı “bu delilleri bilmek” diye tarif edenler de vardır.
+al: “Âmm, tahsis edildikten sonra kalan kısımda hüccettir” meselesi usûlün mü, fıkhın mı işidir? | Usûlün. Belli bir âmm lafız gösterilmemiştir.
+al: “Orucu tutun” emrinden orucun farz olduğunu çıkaran kimse hangi delili kullanmıştır? | Tafsîlî delili. “Emir vücûb içindir” kaidesi ise icmâlîdir.
+al: Usûl kitabında namaz âyetinin geçmesi, âyetin usûl-i fıkıhtan olduğunu gösterir mi? | Göstermez. Yalnız misal için getirilmiştir.
+s: Mahallî’ye göre icmâlî delil ne demektir? | Belirlenmemiş delil | Kısa delil | Kapalı delil | Zannî delil || Belli bir meselenin delili değildir.
+s: Musannif birinci tarifi niçin tercih etmiştir? | Lugat mânâsına daha yakın olduğu için | Daha kısa olduğu için | Üzerinde icmâ olduğu için | Beyzâvî’nin tarifi olduğu için || Usûl lugatte delillerdir.
+s: “Usûl-i fıkıh delilleri bilmektir” tarifini kim almıştır? | Beyzâvî | Âmidî | İmâmü’l-Harameyn | Kādî Ebû Bekir || İbnü’l-Hâcib de bu yoldadır.
+s: Ensârî’nin birinci tarife itirazı nedir? | Deliller ilmin konusudur, kendisi değildir | Tarif çok uzundur | Kıyası içine almaz | Lugate aykırıdır || Bir ilim konusuyla tarif edilmez.
+
+## الْأُصُولِيُّ | Usûlcü kimdir?
+g: Musannif usûlün tarifinde yalnız delilleri anmış, tercih sebeplerini ve müctehidin vasıflarını usûlcünün tarifine koymuştur. Bu yol ondan önce tutulmamıştır. Mahallî onu açıklar, sonra eleştirir.
+bs: Sübkî’nin metni
+p: (وَالْأُصُولِيُّ الْعَارِفُ بِهَا وَبِطُرُقِ اسْتِفَادَتِهَا وَمُسْتَفِيدِهَا)
+t: {Usûlcü, onları, onlardan faydalanmanın yollarını ve faydalananını bilen kimsedir.}
+bs: Tarifin lafzı
+p: (وَالْأُصُولِيُّ) أَيِ الْمَرْءُ الْمَنْسُوبُ إِلَى الْأُصُولِ، أَيِ الْمُتَلَبِّسُ بِهِ. (الْعَارِفُ بِهَا) أَيْ بِدَلَائِل الْفِقْهِ الْإِجْمَالِيَّةِ (وَبِطُرُقِ اسْتِفَادَتِهَا): يَعْنِي الْمُرَجِّحَاتِ الْمَذْكُورِ مُعْظَمُهَا فِي الْكِتَابِ السَّادِسِ، (وَ) بِطُرُقِ (مُسْتَفِيدِهَا) يَعْنِي صِفَاتِ الْمُجْتَهِدِ الْمَذْكُورَةِ فِي الْكِتَابِ السَّابِعِ، وَيُعَبَّرُ عَنْهَا بِشُرُوطِ الِاجْتِهَادِ.
+t: {Usûlcü}, yani usûle mensup olan, usûlle meşgul olan kişi, {onları}, yani fıkhın icmâlî delillerini {bilen} ve {onlardan faydalanmanın yollarını}, yani çoğu altıncı kitapta anılan tercih sebeplerini, {ve} onlardan {faydalananın} yollarını {bilen} kimsedir. Bununla da yedinci kitapta anılan müctehidin vasıflarını kasteder; bunlara “ictihadın şartları” da denir.
+k: Mahallî iki yerde de “yani” («أَيْ») yerine “kasteder” («يَعْنِي») dedi; çünkü “yollar” kelimesinden bu mânâlar ilk bakışta anlaşılmaz.[^1]
+k: Delillerden faydalanan müctehiddir. Mukallid buraya girmez: o, “müftünün bana verdiği fetva benim hakkımda Allah’ın hükmüdür” icmâlî delilinden, müctehid vasıtasıyla faydalanır.[^1] Kûrânî ise mukallidi de faydalananlardan sayar.[^2]
+ky: نص 1/13 | «يَعْنِي» denmesinin sebebi
+ky: در 1/206 | mukallidin faydalananlara girmesi
+bs: İki yolun fıkıhla ilgisi
+p: وَبِالْمُرَجِّحَاتِ أَيْ بِمَعْرِفَتِهَا تُسْتَفَادُ دَلَائِلُ الْفِقْهِ، أَيْ مَا يَدُلُّ عَلَيْهِ مِنْ جُمْلَةِ دَلَائِلِهِ التَّفْصِيلِيَّةِ عِنْدَ تَعَارُضِهَا. وَبِصِفَاتِ الْمُجْتَهِدِ، أَيْ بِقِيَامِهَا بِالْمَرْءِ، يَكُونُ مُسْتَفِيدًا لِتِلْكَ الدَّلَائِلِ، أَيْ أَهْلًا لِاسْتِفَادَتِهَا بِالْمُرَجِّحَاتِ، فَيَسْتَفِيدُ الْأَحْكَامَ مِنْهَا.
+t: Fıkhın delilleri, yani çatıştıklarında tafsîlî deliller topluluğundan fıkha delâlet edenler, tercih sebepleriyle, yani onların bilinmesiyle elde edilir. Kişi de müctehidin vasıflarıyla, yani o vasıfların kendisinde bulunmasıyla bu delillerden faydalanan olur; yani onları tercih sebepleriyle elde etmeye ehil olur ve hükümleri onlardan çıkarır.
+k: İki şey farklı yollarla gereklidir: tercih sebeplerinin **bilinmesi**, müctehidin vasıflarının ise kişide **bulunması** gerekir. Mahallî’nin aşağıdaki itirazı bu farka dayanır.[^1]
+ky: نص 1/13 | iki şeyin farklı itibar edilmesi
+bs: Öbür usûlcülerin tarifi
+p: وَلِتَوَقُّفِ اسْتِفَادَةِ الْأَحْكَامِ مِنْهَا الَّتِي هِيَ الْفِقْهُ عَلَى الْمُرَجِّحَاتِ وَصِفَاتِ الْمُجْتَهِدِ
+t: Fıkıh, hükümleri bu delillerden elde etmektir. Bu da geçen şekilde tercih sebeplerine ve müctehidin vasıflarına bağlıdır. Bu yüzden onları usûlün iki tarifinde de zikrettiler. Usûl, fıkhın dayandığı şeyleri açıklamak için konulmuştur: fıkhın delilleri — fakat geçtiği üzere icmâlî olanlar, çok fazla oldukları için tafsîlî olanlar değil —, tercih sebepleri ve müctehidin vasıfları.
+k: Tafsîlî delillerin sayısı çoktur ve bir kaideye bağlanmaz; icmâlî olanlar küllîdir ve toplanabilir. Usûlde yalnız ikincilerin alınması bundandır.[^1]
+dk: Şâmile nüshasında “tercih sebepleri” ile “vasıflar” arasındaki «و» düşmüş, ikincisi birincisinin bir türü gibi görünmüştür. Ensârî’nin nüshasına göre düzeltilmiştir.[^1]
+ky: نص 1/13 | icmâlînin seçilmesi
+bs: Musannifin gerekçesi
+p: عَلَى الْوَجْهِ السَّابِقِ ذَكَرُوهَا فِي تَعْرِيفَيِ الْأُصُولِ، الْمَوْضُوعِ لِبَيَانِ مَا يَتَوَقَّفُ عَلَيْهِ الْفِقْهُ مِنْ أَدِلَّتِهِ، لَكِنَّ الْإِجْمَالِيَّةَ كَمَا تَقَدَّمَ دُونَ التَّفْصِيلِيَّةِ لِكَثْرَتِهَا جِدًّا. وَمِنَ الْمُرَجِّحَاتِ وَصِفَاتِ الْمُجْتَهِدِ، وَأَسْقَطَهَا الْمُصَنِّفُ كَمَا عَلِمْتَ لِمَا قَالَهُ مِنْ أَنَّهَا لَيْسَتْ مِنَ الْأُصُولِ. وَإِنَّمَا تُذْكَرُ فِي كُتُبِهِ لِتَوَقُّفِ مَعْرِفَتِهِ عَلَى مَعْرِفَتِهَا؛ لِأَنَّهَا طَرِيقٌ إِلَيْهِ.
+t: Musannif, bildiğin gibi, bunları tariften düşürdü. Çünkü ona göre bunlar usûlden değildir; usûl kitaplarında yalnız, usûlü bilmek onları bilmeye dayandığı için anılır; çünkü onlar usûle götüren yoldur.
+k: Sübkî bu sözü **Men‘u’l-mevâni‘** adlı eserinde söylemiştir.[^1] Gerekçesi şudur: usûl delillerin kendisidir; usûlcü ise kendisinde usûl bulunan, yani onu bilen kimsedir. Bir şeyin yolunu bilmeyen o şeyi bilemez.[^2]
+ky: نص 1/14 | sözün yeri
+ky: غي 26 | Sübkî’nin gerekçesi
+bs: Fakihin tarifiyle benzetme
+p: قَالَ: وَذِكْرُهَا حِينَئِذٍ فِي تَعْرِيفِ الْأُصُولِيِّ، كَذِكْرِهِمْ فِي تَعْرِيفِ الْفَقِيهِ، مَا يَتَوَقَّفُ عَلَيْهِ الْفِقْهُ مِنْ شُرُوطِ الِاجْتِهَادِ، حَيْثُ قَالُوا: الْفَقِيهُ الْمُجْتَهِدُ، وَهُوَ ذُو الدَّرَجَةِ الْوُسْطَى، عَرَبِيَّةً وَأُصُولًا، إِلَى آخِرِ صِفَاتِ الْمُجْتَهِدِ، وَمَا قَالُوا: الْفَقِيهُ الْعَالِمُ بِالْأَحْكَامِ.
+t: Dedi ki: Bunların bu durumda usûlcünün tarifinde anılması, onların fakihin tarifinde, fıkhın dayandığı ictihad şartlarını anmaları gibidir. Çünkü “Fakih müctehiddir; o da Arapçada ve usûlde orta derecede olan kimsedir” deyip müctehidin vasıflarının sonuna kadar saymışlar, “Fakih, hükümleri bilen kimsedir” dememişlerdir.
+k: Musannifin kıyası şudur: fakihin tarifine, fıkhın kendisinden olmayan şartlar konulmuştur; usûlcünün tarifine de usûlün kendisinden olmayan yollar konulabilir.[^1]
+kd: Zerkeşî bu son sözü kabul etmez: Ebû İshâk eş-Şîrâzî fakihi “mükelleflerin, ictihad edilebilen fiillerinin hükümlerini bilen kimse” diye de tarif etmiştir.[^2]
+ky: عط 1/51 | benzetme
+ky: تش 1/129 | fakihin başka tarifi
+bs: Mahallî’nin itirazı
+p: هَذَا كَلَامُهُ الْمُوَافِقُ لِظَاهِرِ الْمَتْنِ، فِي أَنَّ الْمُرَجِّحَاتِ، وَصِفَاتِ الْمُجْتَهِدِ، طَرِيقٌ لِلدَّلَائِلِ الْإِجْمَالِيَّةِ، الَّذِي بَنَى عَلَيْهِ مَا لَمْ يُسْبَقْ إِلَيْهِ، كَمَا قَالَ مِنْ إِسْقَاطِهَا مِنْ تَعْرِيفَيِ الْأُصُولِ، وَأَنْتَ خَبِيرٌ مِمَّا تَقَدَّمَ بِأَنَّهَا طَرِيقٌ لِلدَّلَائِلِ التَّفْصِيلِيَّةِ، وَكَأَنَّ ذَلِكَ سَرَى إِلَيْهِ مِنْ كَوْنِ التَّفْصِيلِيَّةِ جُزْئِيَّاتِ الْإِجْمَالِيَّةِ، وَهُوَ مُنْدَفِعٌ بِأَنَّ تَوَقُّفَ التَّفْصِيلِيَّةِ عَلَى مَا ذُكِرَ مِنْ حَيْثُ تَفْصِيلُهَا الْمُفِيدُ لِلْأَحْكَامِ.
+t: Bu onun sözüdür. Metnin zâhirine de uyar: tercih sebepleri ve müctehidin vasıfları icmâlî delillere götüren yoldur. Kendi dediği gibi, ondan önce kimsenin yapmadığı şeyi, bunları usûlün iki tarifinden düşürmeyi, bunun üzerine kurmuştur. Hâlbuki geçenden bilinir ki bunlar tafsîlî delillere götüren yoldur. Ona bu, sanki tafsîlî delillerin icmâlî delillerin cüz’îleri olmasından geçmiştir. Bu ise şöyle giderilir: tafsîlî delillerin anılan şeye dayanması, hükümleri veren tafsîlleri bakımındandır.
+k: Tercihe, iki belirli delil çatışınca ihtiyaç duyulur. “Emir vücûb içindir” kaidesini bilmek için ise hiçbir tercihe veya ictihada ihtiyaç yoktur. Mahallî’nin sözünün özü budur.[^1]
+ky: نص 1/14 | bunların tafsîlîye yol olması
+bs: Vasıfların bilinmesi değil bulunması
+p: عَلَى أَنَّ تَوَقُّفَهَا عَلَى صِفَاتِ الْمُجْتَهِدِ مِنْ ذَلِكَ مِنْ حَيْثُ حُصُولُهَا لِلْمَرْءِ لَا مَعْرِفَتُهَا. وَالْمُعْتَبَرُ فِي مُسَمَّى الْأُصُولِيِّ مَعْرِفَتُهَا لَا حُصُولُهَا، كَمَا تَقَدَّمَ كُلُّ ذَلِكَ.
+t: Üstelik tafsîlî delillerin, bunlardan müctehidin vasıflarına dayanması, vasıfların kişide bulunması bakımındandır, bilinmesi bakımından değil. “Usûlcü” adının verilmesinde ise muteber olan, vasıfların bilinmesidir, bulunması değil. Bunların hepsi geçti.
+k: Ensârî bu cümlenin, musannifin “bilinmeleri usûlü bilmenin şartıdır” sözüne cevap olduğunu belirtir.[^1]
+mh: Buna göre usûlcü olmak için müctehid olmak gerekmez. İctihadın şartlarını bilen, fakat onları kendinde taşımayan kimse de usûlcüdür.
+ky: نص 1/14 | cümlenin maksadı
+bs: Doğru olan tarif
+p: وَبِالْجُمْلَةِ فَظَاهِرٌ أَنَّ مَعْرِفَةَ الدَّلَائِلِ الْإِجْمَالِيَّةِ الْمَذْكُورَةِ فِي الْكُتُبِ الْخَمْسَةِ، لَا تَتَوَقَّفُ عَلَى مَعْرِفَةِ شَيْءٍ مِنَ الْمُرَجِّحَاتِ، وَصِفَاتِ الْمُجْتَهِدِ، الْمَعْقُودِ لَهَا الْكِتَابَانِ الْبَاقِيَانِ، لِكَوْنِهَا مِنَ الْأُصُولِ، فَالصَّوَابُ مَا صَنَعُوا مِنْ ذِكْرِهَا فِي تَعْرِيفَيْهِ، كَأَنْ يُقَالَ: أُصُولُ الْفِقْهِ دَلَائِلُ الْفِقْهِ الْإِجْمَالِيَّةُ وَطُرُقُ اسْتِفَادَةِ وَمُسْتَفِيدِ جُزْئِيَّاتِهَا. وَقِيلَ: مَعْرِفَةُ ذَلِكَ، وَلَا حَاجَةَ إِلَى تَعْرِيفِ الْأُصُولِيِّ لِلْعِلْمِ بِهِ مِنْ ذَلِكَ.
+t: Kısacası şu açıktır: beş kitapta anılan icmâlî delilleri bilmek, geri kalan iki kitabın konusu olan tercih sebeplerinden ve müctehidin vasıflarından bir şey bilmeye dayanmaz. Bunlar da usûldendir; o hâlde doğru olan, onların bunları iki tarifte de anmalarıdır. Şöyle denir: “Usûl-i fıkıh, fıkhın icmâlî delilleri ile bunların cüz’îlerinden faydalanmanın ve faydalananın yollarıdır.” “Bunları bilmektir” de denilmiştir. Usûlcüyü tarif etmeye ihtiyaç yoktur; çünkü bundan bilinir.
+k: İbn Dakīkul‘îd’e göre delilleri ve onlardan faydalanmanın keyfiyetini anmak yeterdi; faydalananın hâli tâbi ve tamamlayıcı gibidir, fakat usûl-i fıkha dâhil edilmesi âdet olmuştur.[^1]
+tb: Tercih sebepleri ve müctehidin vasıfları nereye konur?
+| Kim | Usûlün tarifi | Usûlcünün tarifi |
+| Sübkî | Yalnız icmâlî deliller | Delilleri ve iki yolu bilen |
+| Öbür usûlcüler ve Mahallî | Deliller ve iki yol | Ayrıca tarif gerekmez |
+| İbn Dakīkul‘îd | Deliller ve faydalanma keyfiyeti yeter | — |
+ky: غي 26 | İbn Dakīkul‘îd’in görüşü
+bs: “Fakih müctehiddir” sözü
+p: وَأَمَّا قَوْلُهُمُ الْمُتَقَدِّمُ الْفَقِيهُ الْمُجْتَهِدُ وَكَذَا عَكْسُهُ الْآتِي فِي كِتَابِ الِاجْتِهَادِ، فَالْمُرَادُ بِهِ بَيَانُ الْمَاصَدَقَ، أَيْ مَا يَصْدُقُ عَلَيْهِ الْفَقِيهُ، هُوَ مَا يَصْدُقُ عَلَيْهِ الْمُجْتَهِدُ، وَالْعَكْسُ لَا بَيَانُ الْمَفْهُومِ، وَإِنْ كَانَ هُوَ الْأَصْلَ فِي التَّعْرِيفِ، لِأَنَّ مَفْهُومَهُمَا مُخْتَلِفٌ.
+p: وَلَا حَاجَةَ إِلَى ذِكْرِهِ لِلْعِلْمِ بِهِ مِنْ تَعْرِيفَيِ الْفِقْهِ وَالِاجْتِهَادِ، فَمَا تَقَدَّمَ مِنْ أَنَّهُمْ مَا قَالُوا الْفَقِيهُ الْعَالِمُ بِالْأَحْكَامِ أَيْ إِلَخْ لِذَلِكَ عَلَى أَنَّ بَعْضَهُمْ قَالَهُ تَصْرِيحًا بِمَا عُلِمَ الْتِزَامًا.
+t: Geçen “fakih müctehiddir” sözlerine ve ictihad kitabında gelecek tersine gelince, bununla maksat, kelimelerin kimler için doğru olduğunu açıklamaktır: “fakih” denen kimse “müctehid” denen kimsedir, bunun tersi de böyledir. Maksat, tarifte asıl olan mefhumu açıklamak değildir; çünkü ikisinin mefhumu farklıdır.
+t: ¶Onu zikretmeye ihtiyaç da yoktur; çünkü fıkhın ve ictihadın tariflerinden bilinir. Öyleyse “fakih hükümleri bilen kimsedir” dememiş olmaları bundandır. Kaldı ki bazıları, zımnen bilinen bu şeyi açıkça söylemek için onu da söylemiştir.
+k: “Bazıları”, Ebû İshâk eş-Şîrâzî ve Ebû Hafs ez-Zencânî gibi âlimlerdir. Mahallî bununla musannifin “kimse böyle dememiştir” sözünü bozar.[^1]
+k: **Mefhum**, kelimenin zihindeki mânâsı; **mâsadak**, o mânânın doğru olduğu kişilerdir. “Fakih” hükümleri bilmeyi, “müctehid” bütün gücünü harcamayı anlatır; mânâlar ayrı, kişiler birdir.[^1]
+ky: عط 1/57 | “bazıları” kimdir
+oz: Sübkî’ye göre usûlcü, icmâlî delilleri, tercih sebeplerini ve müctehidin vasıflarını bilendir.
+oz: Sübkî son ikisini usûlün tarifinden çıkarmış, bunda kendinden önce kimse bulunmadığını söylemiştir.
+oz: Mahallî onların da usûlden olduğunu ve usûlün tarifine konulması gerektiğini savunur.
+oz: Usûlcünün müctehid olması gerekmez; ictihadın şartlarını bilmesi yeter.
+al: İki hadis çatıştığında hangisinin öne alınacağını gösteren sebep, Mahallî’ye göre icmâlî delilin mi, tafsîlî delilin mi yoludur? | Tafsîlî delilin. Çatışan iki belirli delildir.
+al: İctihadın şartlarını ezbere bilen, fakat ictihad edemeyen kimse usûlcü sayılır mı? | Sayılır. Usûlcüde aranan, şartların bilinmesidir.
+al: “Fakih müctehiddir” sözü iki kelimenin aynı mânâda olduğunu mu gösterir? | Hayır. Yalnız ikisinin aynı kişiler için doğru olduğunu gösterir.
+s: “Onlardan faydalanmanın yolları” ile kastedilen nedir? | Tercih sebepleri | Kıyasın rükünleri | Haberin kısımları | İcmânın şartları || Çoğu altıncı kitapta anlatılır.
+s: Sübkî’nin kendinden önce kimsenin yapmadığını söylediği şey nedir? | İki yolu usûlün tarifinden düşürmesi | Usûlü bilmek diye tarif etmesi | İcmâlî kaydını koyması | Fakihi müctehid sayması || Onları yalnız usûlcünün tarifine koymuştur.
+s: Mahallî’ye göre doğru olan hangisidir? | İki yolu usûlün tarifinde anmak | Usûlü hiç tarif etmemek | Usûlcüyü müctehid saymak | Tercihleri fıkıhtan saymak || Böylece usûlcüyü ayrıca tarif etmeye gerek kalmaz.
+s: Müctehidin vasıfları, hükümlerin elde edilmesi için nasıl gereklidir? | Kişide bulunmasıyla | Yalnız bilinmesiyle | Ezberlenmesiyle | Yazılmasıyla || Tercih sebeplerinde ise bilinmek yeter.
+
+## تَعْرِيفُ الْفِقْهِ | Fıkhın tarifi
+g: Usûl-i fıkhın tarifinde “fıkıh” kelimesi geçtiği için musannif onu da tarif eder. Mahallî tarifin beş kaydını açar ve her kayıtla neyin dışarıda kaldığını söyler.
+bs: Sübkî’nin metni
+p: (وَالْفِقْهُ الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ الْمُكْتَسَبُ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ)
+t: {Fıkıh, tafsîlî delillerinden kazanılan, amelî, şer‘î hükümleri bilmektir.}
+bs: Tarifin lafzı
+p: (وَالْفِقْهُ الْعِلْمُ بِالْأَحْكَامِ) أَيْ بِجَمِيعِ النِّسَبِ التَّامَّةِ (الشَّرْعِيَّةِ) أَيِ الْمَأْخُوذَةِ مِنَ الشَّرْعِ الْمَبْعُوثِ بِهِ النَّبِيُّ الْكَرِيمُ (الْعَمَلِيَّةِ) أَيِ الْمُتَعَلِّقَةِ بِكَيْفِيَّةِ عَمَلٍ قَلْبِيٍّ أَوْ غَيْرِهِ، كَالْعِلْمِ بِأَنَّ النِّيَّةَ فِي الْوُضُوءِ وَاجِبَةٌ، وَأَنَّ الْوِتْرَ مَنْدُوبٌ. (الْمُكْتَسَبُ) ذَلِكَ الْعِلْمُ (مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ) أَيْ مِنَ الْأَدِلَّةِ التَّفْصِيلِيَّةِ لِلْأَحْكَامِ.
+t: {Fıkıh}, {hükümleri}, yani bütün tam nisbetleri {bilmektir}. {Şer‘î}, yani kerîm Peygamber’in kendisiyle gönderildiği şeriattan alınan; {amelî}, yani kalbin veya başka bir uzvun amelinin keyfiyetine bağlı olan: abdestte niyetin vâcip, vitrin mendup olduğunu bilmek gibi. {Kazanılan}: bu bilgi {tafsîlî delillerinden}, yani hükümlerin tafsîlî delillerinden kazanılmıştır.
+k: Buradaki **hüküm**, bir şeyi başka bir şeye olumlu veya olumsuz olarak nisbet etmektir. Usûlcülerin “Allah’ın hitabı” dedikleri hüküm değildir; öyle olsaydı “şer‘î” kaydı tekrar olurdu.[^1]
+mh: “Kalbin ameli” kaydı niyeti içine alır. İki misalden birincisi kalbin, ikincisi bedenin amelidir. Vitrin mendup olması Şâfiî mezhebine göredir.
+ky: نص 1/15 | hükmün buradaki mânâsı
+bs: “Hükümler” ve “şer‘î” kayıtları
+p: فَخَرَجَ بِقَيْدِ الْأَحْكَامِ: الْعِلْمُ بِغَيْرِهَا، مِنَ الذَّوَاتِ وَالصِّفَاتِ كَتَصَوُّرِ الْإِنْسَانِ وَالْبَيَاضِ. وَبِقَيْدِ الشَّرْعِيَّةِ الْعِلْمُ بِالْأَحْكَامِ الْعَقْلِيَّةِ وَالْحِسِّيَّةِ، كَالْعِلْمِ بِأَنَّ الْوَاحِدَ نِصْفُ الِاثْنَيْنِ، وَأَنَّ النَّارَ مُحْرِقَةٌ.
+t: “Hükümler” kaydıyla, hüküm olmayan zât ve sıfatları bilmek çıktı; insanı ve beyazlığı tasavvur etmek gibi. “Şer‘î” kaydıyla, aklî ve hissî hükümleri bilmek çıktı; birin ikinin yarısı, ateşin yakıcı olduğunu bilmek gibi.
+k: Ensârî bunlara ıstılahla konulmuş hükümleri de katar; “fâil merfûdur” bilgisi gibi.[^1] Irâkī’nin “aklî ve lugavî hükümler” sözü de aynı yere çıkar.[^2]
+ky: نص 1/15 | vaz‘î, yani ıstılâhî hükümler
+ky: غي 27 | şer‘î kaydının dışında kalan
+bs: “Amelî” kaydı
+p: وَبِقَيْدِ الْعَمَلِيَّةِ الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ الْعِلْمِيَّةِ أَيِ الِاعْتِقَادِيَّةِ كَالْعِلْمِ بِأَنَّ اللَّهَ وَاحِدٌ وَأَنَّهُ يُرَى فِي الْآخِرَةِ.
+t: “Amelî” kaydıyla, ilmî, yani itikadî şer‘î hükümleri bilmek çıktı; Allah’ın bir olduğunu ve âhirette görüleceğini bilmek gibi.
+k: Kalbin işi iki kısımdır. Kendisiyle bir bilginin meydana gelmesi istenen itikaddır ve fıkhın dışındadır; niyet gibi bir amelin nasıl yapılacağına ait olan ise fıkıhtandır.[^1]
+kd: Fahreddîn er-Râzî el-Mahsûl’de bu kaydın, icmânın ve kıyasın hüccet olduğunu bilmeyi çıkardığını söyler. İbn Dakīkul‘îd buna itiraz eder: bu kaidelerden aranan son gaye de ameldir.[^2]
+ky: نص 1/15 | kalbî hükmün iki kısmı
+ky: غي 28 | kaydın çıkardığı şey
+bs: “Kazanılan” kaydı
+p: وَبِقَيْدِ الْمُكْتَسَبِ عِلْمُ اللَّهِ وَجِبْرِيلَ وَالنَّبِيِّ بِمَا ذُكِرَ.
+t: “Kazanılan” kaydıyla, Allah’ın, Cebrâil’in ve Peygamber’in bunları bilmesi çıktı.
+k: Allah’ın ilmi kadîmdir, bir delilden alınmamıştır. Cebrâil’in ve Peygamber’in vahiy hakkındaki ilmi ise zarurîdir: Allah onu kendilerinde yaratır.[^1]
+kd: Hz. Peygamber’in ictihadıyla ulaştığı bilgi bundan ayrıdır; Ensârî onun fıkıh sayılmasını açık görür.[^1]
+ky: نص 1/15 | üç ilmin kazanılmış olmayışı
+bs: “Tafsîlî” kaydı
+p: وَبِقَيْدِ التَّفْصِيلِيَّةِ الْعِلْمُ بِذَلِكَ الْمُكْتَسَبُ لِلْخِلَافِيِّ مِنَ الْمُقْتَضِي وَالنَّافِي، الْمُثْبِتِ بِهِمَا مَا يَأْخُذُهُ مِنَ الْفَقِيهِ، لِيَحْفَظَهُ عَنْ إِبْطَالِ خَصْمِهِ. فَعِلْمُهُ مَثَلًا بِوُجُوبِ النِّيَّةِ فِي الْوُضُوءِ، لِوُجُودِ الْمُقْتَضِي، أَوْ بِعَدَمِ وُجُوبِ الْوِتْرِ، لِوُجُودِ النَّافِي لَيْسَ مِنَ الْفِقْهِ.
+t: “Tafsîlî” kaydıyla, hilâfiyatçının (mezhepler arası ihtilafta bir görüşü savunan) “muktezî” ve “nâfî”den kazandığı bilgi çıktı. O, fakihten aldığı hükmü, hasmı bozmasın diye bu ikisiyle isbat eder. Meselâ abdestte niyetin vâcip olduğunu “muktezî bulunduğu için” yahut vitrin vâcip olmadığını “nâfî bulunduğu için” bilmesi fıkıhtan değildir.
+mh: **Muktezî** hükmü gerektiren, **nâfî** hükmü kaldıran şeydir. Hilâfiyatçı bunların ne olduğunu belirtmez; “bir gerektiren vardır” demekle yetinir.
+kd: Ensârî bunu kabul etmez: belirtilmeyen muktezî bilgi vermez, belirtilince tafsîlî delil olur. Ona göre kayıt, mukallidin bilgisini çıkarır; o “müftü bana böyle fetva verdi” icmâlî deliline dayanır.[^1]
+kd: Zerkeşî bu kaydın bir şey çıkarmadığını, çünkü hükümlerin ancak tafsîlî delillerden kazanıldığını söyler.[^2] Irâkī kaydın tarifte bulunmasını savunur: vâkıayı açıklamak içindir.[^3]
+ky: نص 1/15 | kaydın mukallidi çıkarması
+ky: تش 1/135 | kaydın ihtiraz için olmadığı
+ky: غي 29 | kaydın savunulması
+bs: Fıkıh zan iken “bilmek” denmesi
+p: وَعَبَّرُوا عَنِ الْفِقْهِ هُنَا بِالْعِلْمِ، وَإِنْ كَانَ لِظَنِّيَّةِ أَدِلَّتِهِ ظَنًّا، كَمَا سَيَأْتِي التَّعْبِيرُ بِهِ عَنْهُ فِي كِتَابِ الِاجْتِهَادِ، لِأَنَّهُ ظَنُّ الْمُجْتَهِدِ الَّذِي هُوَ لِقُوَّتِهِ قَرِيبٌ مِنَ الْعِلْمِ.
+t: Fıkıh, delilleri zannî olduğu için zandır; nitekim ictihad kitabında ondan zan diye söz edilecektir. Böyle olduğu hâlde burada ona “bilmek” dediler. Çünkü o, müctehidin zannıdır ve kuvvetinden dolayı ilme yakındır.
+k: Bu itiraz Irâkī’nin de naklettiği meşhur sorudur: “Fıkıh zanlar bahsindendir, nasıl ilim sayılır?” Sübkî “ilim” sözünün burada sanat mânâsında olduğunu söyler; “nahiv ilmi” denmesi gibi. O zaman zan da onun içine girer.[^1]
+k: İmâmü’l-Harameyn’e göre fıkıh, zanların kendisi değil, zan meydana geldiğinde onunla amel etmenin vâcip olduğunu bilmektir.[^2]
+ky: غي 27 | Sübkî’nin cevabı
+ky: عط 1/63 | İmâmü’l-Harameyn’in cevabı
+bs: “Bilmiyorum” diyen müctehid
+p: وَكَوْنُ الْمُرَادِ بِالْأَحْكَامِ جَمِيعَهَا لَا يُنَافِيهِ قَوْلُ مَالِكٍ مِنْ أَكَابِرِ الْفُقَهَاءِ فِي سِتٍّ وَثَلَاثِينَ مَسْأَلَةً، مِنْ أَرْبَعِينَ سُئِلَ عَنْهَا: لَا أَدْرِي، لِأَنَّهُ مُتَهَيِّئٌ لِلْعِلْمِ بِأَحْكَامِهَا، بِمُعَاوَدَةِ النَّظَرِ.
+p: وَإِطْلَاقُ الْعِلْمِ عَلَى مِثْلِ هَذَا التَّهَيُّؤِ شَائِعٌ عُرْفًا. يُقَالُ: فُلَانٌ يَعْلَمُ النَّحْوَ، وَلَا يُرَادُ أَنَّ جَمِيعَ مَسَائِلِهِ حَاضِرَةٌ عِنْدَهُ عَلَى التَّفْصِيلِ، بَلْ إِنَّهُ مُتَهَيِّئٌ لِذَلِكَ.
+t: Hükümlerle hepsinin kastedilmesine, büyük fakihlerden Mâlik’in kendisine sorulan kırk meselenin otuz altısında “bilmiyorum” demesi aykırı değildir. Çünkü o, tekrar düşünerek onların hükümlerini bilmeye hazırdır.
+t: ¶İlim kelimesinin böyle bir hazırlık için kullanılması örfte yaygındır. “Falan nahiv bilir” denir; bununla bütün meselelerinin tafsîlâtıyla zihninde hazır olduğu değil, buna hazır olduğu kastedilir.
+k: “Hazırlık”, hükmü delilinden çıkarma melekesidir. Bu melekesi olan kimse, bildiği mesele az olsa da fakihtir.[^1]
+kd: Kûrânî bu cevabı yeterli bulmaz: Ebû Hanîfe, müctehid olduğunda icmâ bulunduğu hâlde, “dehr” kelimesinin mânâsını bilmeden vefat etmiştir.[^2]
+ky: در 1/213 | melekenin yetmesi
+ky: در 1/210 | cevaba itiraz
+bs: “Şer‘î hükümler” tek kayıt mıdır?
+p: وَمَا قِيلَ: مِنْ أَنَّ الْأَحْكَامَ الشَّرْعِيَّةَ قَيْدٌ وَاحِدٌ، جَمْعُ الْحُكْمِ الشَّرْعِيِّ الْمُعَرَّفِ بِخِطَابِ اللَّهِ الْآتِي، فَخِلَافُ الظَّاهِرِ، وَإِنْ آلَ إِلَى مَا تَقَدَّمَ فِي شَرْحِ كَوْنِهِمَا قَيْدَيْنِ كَمَا لَا يَخْفَى.
+t: “Şer‘î hükümler” sözünün tek bir kayıt, yani ileride “Allah’ın hitabı” diye tarif edilecek şer‘î hükmün çoğulu olduğu söylenmiştir. Bu, zâhire aykırıdır; her ne kadar netice, onların iki kayıt olarak açıklanmasında geçen şeye çıksa da. Bu gizli değildir.
+k: “Zâhire aykırı” denmesi, tariflerde peş peşe gelen kelimelerin her birinin ayrı bir kayıt olmasının asıl olmasındandır.[^1] Zerkeşî ise tahkikin tek kayıt sayılması olduğunu söyler.[^2]
+tb: Fıkhın tarifindeki kayıtlar
+| Kayıt | Dışarıda kalan |
+| Hükümler | Zât ve sıfatların tasavvuru |
+| Şer‘î | Aklî, hissî ve ıstılâhî hükümler |
+| Amelî | İtikadî hükümler |
+| Kazanılan | Allah’ın, Cebrâil’in ve Peygamber’in ilmi |
+| Tafsîlî delillerinden | Mahallî’ye göre hilâfiyatçının bilgisi; Ensârî’ye göre mukallidin bilgisi |
+ky: عط 1/65 | zâhirin sebebi
+ky: تش 1/132 | tek kayıt görüşü
+oz: Fıkıh, amelî şer‘î hükümleri tafsîlî delillerinden kazanarak bilmektir.
+oz: Niyet gibi kalbî ameller fıkha girer; itikad girmez.
+oz: Fıkıh zan olduğu hâlde, müctehidin zannı kuvvetli olduğu için “bilmek” denmiştir.
+oz: Bütün hükümleri bilmek, onları çıkarmaya hazır olmaktır.
+al: “Namaz farzdır” bilgisini babasından duyarak öğrenen çocuğun bilgisi bu tarife göre fıkıh mıdır? | Değildir. Tafsîlî delilden kazanılmamıştır.
+al: “Allah görür ve işitir” bilgisi hangi kayıtla fıkhın dışında kalır? | “Amelî” kaydıyla. Bir amelin keyfiyetine ait değildir.
+al: Bir müctehidin bir meselede “bilmiyorum” demesi onu fakih olmaktan çıkarır mı? | Çıkarmaz. O meselenin hükmünü çıkarmaya hazırdır.
+al: “Ateş yakar” hükmü niçin fıkıh değildir? | Hissîdir, şeriattan alınmamıştır.
+s: Tarifteki “hüküm” ne mânâdadır? | Bir şeyi başka bir şeye nisbet etmek | Allah’ın hitabı | Hâkimin kararı | Vücûb || Allah’ın hitabı mânâsı alınsaydı “şer‘î” kaydı tekrar olurdu.
+s: “Kazanılan” kaydı hangisini dışarıda bırakır? | Cebrâil’in ilmini | Mukallidin ilmini | Nahivcinin ilmini | Müctehidin zannını || Onun ilmi delilden kazanılmış değildir.
+s: Ensârî’ye göre “tafsîlî” kaydı kimin bilgisini çıkarır? | Mukallidin | Müctehidin | Peygamberin | Dilcinin || Mahallî ise hilâfiyatçıyı söyler.
+s: Mâlik’in “bilmiyorum” dediği mesele sayısı burada kaçtır? | Otuz altı | Kırk | Dört | Otuz || Sorulan mesele kırktır.
+
+## تَعْرِيفُ الْحُكْمِ | Hükmün tarifi
+g: Usûlcü hükmü bazen isbat, bazen nefyeder; bu yüzden onu önce tarif etmek gerekir. Musannif yalnız teklîfî hükmü tarif eder; vaz‘î hitabı bu tarifin dışında bırakır.
+bs: Sübkî’nin metni
+p: (وَالْحُكْمُ خِطَابُ اللَّهِ الْمُتَعَلِّقُ بِفِعْلِ الْمُكَلَّفِ مِنْ حَيْثُ إِنَّهُ مُكَلَّفٌ)
+t: {Hüküm, Allah’ın, mükellefin fiiline mükellef olması bakımından taalluk eden hitabıdır.}
+bs: Allah’ın hitabı
+p: (وَالْحُكْمُ) الْمُتَعَارَفُ بَيْنَ الْأُصُولِيِّينَ بِالْإِثْبَاتِ تَارَةً وَالنَّفْيِ أُخْرَى. (خِطَابُ اللَّهِ) أَيْ كَلَامُهُ النَّفْسِيُّ الْأَزَلِيُّ، الْمُسَمَّى فِي الْأَزَلِ خِطَابًا حَقِيقَةً عَلَى الْأَصَحِّ، كَمَا سَيَأْتِي.
+t: {Hüküm}, yani usûlcüler arasında bilinen, bazen isbat bazen nefyedilen hüküm, {Allah’ın hitabıdır}; yani O’nun, ileride geleceği gibi esah görüşe göre ezelde hakikaten hitap diye adlandırılan ezelî, nefsî kelâmıdır.
+k: **Hitap** lugatte, anlaması için sözü başkasına yöneltmektir. Sonra kendisiyle hitap edilen söze ad olmuştur; burada bu mânâdadır.[^1] “Allah’ın” kaydıyla meleklerin, insanların ve cinlerin hitabı dışarıda kalır.[^2]
+k: Fıkhın tarifindeki “hüküm” ile buradaki aynı değildir. Orada hitapla sabit olan vücûb ve haramlık gibi şeyler, burada hitabın kendisi kastedilir.[^1]
+ky: نص 1/16 | hitabın iki mânâsı
+ky: غي 29 | izafetin faydası
+bs: Mükellefin fiiline taalluk
+p: (الْمُتَعَلِّقُ بِفِعْلِ الْمُكَلَّفِ) أَيِ الْبَالِغِ الْعَاقِلِ تَعَلُّقًا مَعْنَوِيًّا قَبْلَ وُجُودِهِ كَمَا سَيَأْتِي، وَتَنْجِيزِيًّا بَعْدَ وُجُودِهِ بَعْدَ الْبَعْثَةِ، إِذْ لَا حُكْمَ قَبْلَهَا كَمَا سَيَأْتِي. (مِنْ حَيْثُ إِنَّهُ مُكَلَّفٌ) أَيْ مُلْزَمٌ مَا فِيهِ كُلْفَةٌ، كَمَا يُعْلَمُ مِمَّا سَيَأْتِي.
+t: {Mükellefin}, yani bâliğ ve âkil olanın {fiiline taalluk eden}: ileride geleceği gibi, var olmadan önce mânevî bir taallukla, var olduktan ve peygamber gönderildikten sonra tencîzî bir taallukla; çünkü ileride geleceği üzere bundan önce hüküm yoktur. {Mükellef olması bakımından}, yani ileride gelenden bilineceği üzere, kendisinde külfet bulunan şeyle ilzam edilmiş olması bakımından.
+k: **Mânevî taalluk**, kişi teklifin şartlarını taşıyarak var olduğunda hitabın onun fiiliyle ilgili olmaya elverişli olmasıdır. Bu kadîmdir.[^1] **Tencîzî taalluk**, kişi var olup şartlar tamamlandıktan sonra gerçekleşen ilgidir ve hâdistir.[^2]
+k: Mahallî “mükellef”i, “kendisine şer‘î hüküm taalluk eden kimse” diye değil, “bâliğ ve âkil” diye açıkladı. Öbür açıklamada hüküm mükellefle, mükellef hükümle tarif edilmiş olur; bu da **devr**dir.[^3]
+ky: عط 1/67 | mânevî taalluk
+ky: عط 1/68 | tencîzî taallukun şartı
+ky: نص 1/16 | “bâliğ ve âkil” diye açıklamanın sebebi
+bs: Tarifin içine aldığı fiiller ve kişiler
+p: فَتَنَاوَلَ الْفِعْلَ الْقَلْبِيَّ الِاعْتِقَادِيَّ وَغَيْرَهُ، وَالْقَوْلِيَّ وَغَيْرَهُ وَالْكَفَّ، وَالْمُكَلَّفَ الْوَاحِدَ كَالنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي خَصَائِصِهِ، وَالْأَكْثَرَ مِنَ الْوَاحِدِ، وَالْمُتَعَلِّقَ بِأَوْجُهِ التَّعَلُّقِ الثَّلَاثَةِ مِنَ الِاقْتِضَاءِ الْجَازِمِ وَغَيْرِ الْجَازِمِ، وَالتَّخْيِيرِ الْآتِيَةِ.
+t: Böylece tarif şunları içine aldı: kalbin itikad olan ve olmayan fiilini, söz olan ve olmayanı, el çekmeyi; Hz. Peygamber (s.a.v.) gibi, kendisine mahsus hükümlerde tek mükellefi ve birden çoğunu; taallukun ileride gelecek üç çeşidine, yani kesin iktizâya, kesin olmayan iktizâya ve tahyîre taalluk edeni.
+k: İtikad olmayan kalp fiiline abdestte niyet, söze iftitah tekbiri, söz olmayana zekât vermek ve hac misaldir.[^1]
+k: “Mükellef” kelimesinin tekil olması bir kişiye mahsus hükümleri de kapsamak içindir. Hz. Peygamber’e mahsus hükümlerden başka, Ebû Bürde b. Niyâr’a oğlağın kurban olarak yetmesi de böyledir.[^2]
+ky: نص 1/17 | fiil çeşitlerinin misalleri
+ky: غي 30 | bir kişiye mahsus hükümler
+bs: Mendup ve mubah tarife nasıl girer?
+p: لِتَنَاوُلِ حَيْثِيَّةِ التَّكْلِيفِ لِلْأَخِيرَيْنِ مِنْهَا، كَالْأَوَّلِ الظَّاهِرِ، فَإِنَّهُ لَوْلَا وُجُودُ التَّكْلِيفِ لَمْ يُوجَدَا. أَلَا تَرَى إِلَى انْتِفَائِهِمَا قَبْلَ الْبَعْثَةِ، كَانْتِفَاءِ التَّكْلِيفِ ثُمَّ الْخِطَابُ الْمَذْكُورُ، يَدُلُّ عَلَيْهِ الْكِتَابُ وَالسُّنَّةُ وَغَيْرُهُمَا.
+t: Çünkü “mükellef olması bakımından” kaydı, bunların açık olan birincisi gibi son ikisini de içine alır; zira teklif bulunmasaydı bu ikisi de bulunmazdı. Nitekim peygamber gönderilmeden önce teklif bulunmadığı gibi bu ikisi de yoktur. Sonra anılan hitaba Kitap, sünnet ve başka deliller delâlet eder.
+k: Kesin iktizâ bir külfet yükler; onun tarife girmesi açıktır. Mendup, mekruh ve mubahta ise yükleme yoktur; girmeleri gizlidir. Mahallî bu yüzden sebebini açıkladı: bu üçü teklife bağlı olarak var olur.[^1]
+kd: Irâkī buna rağmen tarifi eleştirir: “mükellef olması bakımından” kaydı, teklif bulunmayan mubahı dışarıda bırakır. Takıyyüddîn es-Sübkî’nin “inşâ yoluyla” sözünü daha iyi bulur.[^2]
+ky: نص 1/17 | açık ve gizli girenler
+ky: غي 31 | Irâkī’nin tercihi
+bs: “Mükellefin fiili” kaydıyla çıkanlar
+p: وَخَرَجَ بِفِعْلِ الْمُكَلَّفِ خِطَابُ اللَّهِ الْمُتَعَلِّقُ بِذَاتِهِ، وَصِفَاتِهِ، وَذَوَاتِ الْمُكَلَّفِينَ، وَالْجَمَادَاتِ، كَمَدْلُولَيِ ﴿اللَّهُ لا إِلَهَ إِلا هُوَ﴾ ﴿خَالِقُ كُلِّ شَيْءٍ﴾ ﴿وَلَقَدْ خَلَقْنَاكُمْ﴾ ﴿وَيَوْمَ نُسَيِّرُ الْجِبَالَ﴾
+t: “Mükellefin fiili” kaydıyla, Allah’ın kendi zâtına, sıfatlarına, mükelleflerin zâtlarına ve cansızlara taalluk eden hitabı çıktı. ﴿اللَّهُ لَا إِلَهَ إِلَّا هُوَ﴾ “Allah, O’ndan başka ilâh yoktur”, ﴿خَالِقُ كُلِّ شَيْءٍ﴾ “her şeyin yaratıcısıdır”, ﴿وَلَقَدْ خَلَقْنَاكُمْ﴾ “Sizi yarattık” ve ﴿وَيَوْمَ نُسَيِّرُ الْجِبَالَ﴾ “Dağları yürüteceğimiz gün” sözlerinin delâlet ettiği mânâlar gibi.
+k: Dört âyet sırasıyla dört şeyin misalidir: Allah’ın zâtı, fiili, mükelleflerin zâtları ve cansızlar.[^1]
+or: 2:255 | الله لا الاه الا هو | Hitap Allah’ın zâtı hakkındadır.
+or: 18:47 | ويوم نسير الجبال | Hitap cansızlar hakkındadır.
+ky: غي 30 | dört çıkan
+bs: “Mükellef olması bakımından” kaydıyla çıkan
+p: وَبِمَا بَعْدَهُ مَدْلُولُ ﴿وَمَا تَعْمَلُونَ﴾ مِنْ قَوْله تَعَالَى: ﴿وَاللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ﴾ فَإِنَّهُ مُتَعَلِّقٌ بِفِعْلِ الْمُكَلَّفِ، مِنْ حَيْثُ إِنَّهُ مَخْلُوقٌ لِلَّهِ تَعَالَى.
+t: Ondan sonraki kayıtla da Allah Teâlâ’nın ﴿وَاللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ﴾ “Sizi de yaptıklarınızı da Allah yarattı” buyruğundaki “yaptıklarınız” sözünün delâlet ettiği mânâ çıktı. O, mükellefin fiiline, Allah Teâlâ’nın yaratığı olması bakımından taalluk eder.
+k: Irâkī, sıla-i rahimin ömrü artıracağını bildiren hadisi de buna katar: söz bir fiil hakkındadır, fakat onu istemez; ondan haber verir.[^1]
+or: 37:96 | والله خلقكم وما تعملون | Hitap fiilin yaratılışı hakkındadır; fiili istemez.
+ky: غي 30 | haber olan hitap
+bs: Çocuk ve deli
+p: وَلَا خِطَابَ يَتَعَلَّقُ بِفِعْلِ غَيْرِ الْبَالِغِ الْعَاقِلِ. وَوَلِيُّ الصَّبِيِّ وَالْمَجْنُونِ مُخَاطَبٌ بِأَدَاءِ مَا وَجَبَ فِي مَالِهِمَا مِنْهُ، كَالزَّكَاةِ وَضَمَانِ الْمُتْلَفِ. كَمَا يُخَاطَبُ صَاحِبُ الْبَهِيمَةِ بِضَمَانِ مَا أَتْلَفَتْهُ حَيْثُ فَرَّطَ فِي حِفْظِهَا، لِتَنَزُّلِ فِعْلِهَا فِي هَذِهِ الْحَالَةِ مَنْزِلَةَ فِعْلِهِ.
+t: Bâliğ ve âkil olmayanın fiiline hiçbir hitap taalluk etmez. Çocuğun ve delinin velisi, onların malında vâcip olanı o maldan ödemekle muhataptır; zekât ve telef edilen şeyin tazmini gibi. Hayvanını korumakta kusur eden sahibinin, onun telef ettiğini tazminle muhatap olması da böyledir; çünkü bu durumda hayvanın fiili onun fiili yerine konur.
+k: Burada nefyedilen teklîfî hitaptır. Vaz‘î hitap çocuğun fiiline de taalluk eder: telef etmesi tazminin sebebidir.[^1]
+kd: Çocuğun malında zekâtın vâcip olması Şâfiî mezhebine göredir. Hanefîlere göre zekât çocuğa vâcip olmaz; çünkü zekât sırf ibadettir, çocuk da ibadete ehil değildir.[^2]
+ky: نص 1/17 | nefyedilen hitap
+ky: تل 1/194 | Hanefîlere göre çocuk ve zekât
+bs: Çocuğun ibadeti
+p: وَصِحَّةُ عِبَادَةِ الصَّبِيِّ كَصَلَاتِهِ وَصَوْمِهِ الْمُثَابِ عَلَيْهَا، لَيْسَ هُوَ؛ لِأَنَّهُ مَأْمُورٌ بِهَا كَالْبَالِغِ، بَلْ لِيَعْتَادَهَا فَلَا يَتْرُكُهَا بَعْدَ بُلُوغِهِ إِنْ شَاءَ اللَّهُ ذَلِكَ. وَلَا يَتَعَلَّقُ الْخِطَابُ بِفِعْلِ كُلِّ بَالِغٍ عَاقِلٍ، كَمَا يُعْلَمُ مِمَّا سَيَأْتِي، مِنِ امْتِنَاعِ تَكْلِيفِ الْغَافِلِ وَالْمُلْجَأِ وَالْمُكْرَهِ.
+t: Çocuğun, sevap verilen namazı ve orucu gibi ibadetinin sahih olması, bâliğ gibi onunla emredilmiş olmasından değildir. İbadete alışması ve Allah dilerse bâliğ olduktan sonra onu bırakmaması içindir. Hitap her bâliğ ve âkilin fiiline de taalluk etmez; gafilin, mülce’in (mecbur kalan) ve mükrehin (zorlanan) teklifinin imkânsız olduğu ileride gelecektir.
+k: Fakihlerin çocuk hakkında “ona menduptur” demeleri, usûlcülere göre mecazdır.[^1]
+ky: غي 29 | çocuk hakkında “mendup” sözü
+bs: Vaz‘î hitap hükümden midir?
+p: وَيَرْجِعُ ذَلِكَ فِي التَّحْقِيقِ إِلَى انْتِفَاءِ تَكْلِيفِ الْبَالِغِ الْعَاقِلِ فِي بَعْضِ أَحْوَالِهِ. وَأَمَّا خِطَابُ الْوَضْعِ الْآتِي فَلَيْسَ مِنَ الْحُكْمِ الْمُتَعَارَفِ. كَمَا مَشَى عَلَيْهِ الْمُصَنِّفُ، وَمَنْ جَعَلَهُ مِنْهُ كَمَا اخْتَارَهُ ابْنُ الْحَاجِبِ زَادَ فِي التَّعْرِيفِ السَّابِقِ مَا يُدْخِلُهُ، فَقَالَ: خِطَابُ اللَّهِ الْمُتَعَلِّقُ بِفِعْلِ الْمُكَلَّفِ بِالِاقْتِضَاءِ أَوِ التَّخْيِيرِ أَوِ الْوَضْعِ.
+t: Bu, tahkikte, bâliğ ve âkilin bazı hâllerinde teklifinin bulunmamasına döner. İleride gelecek vaz‘î hitaba gelince, musannifin tuttuğu yola göre o, bilinen hükümden değildir. Onu hükümden sayan, İbnü’l-Hâcib’in seçtiği gibi, geçen tarife onu da içine alacak bir söz ekler ve şöyle der: Allah’ın, mükellefin fiiline iktizâ, tahyîr yahut vaz‘ ile taalluk eden hitabıdır.
+mh: **Vaz‘î hitap**, bir şeyin sebep, şart, mâni, sahih veya fâsid kılınmasını bildiren hitaptır. Musannif onu ayrı bir hitap sayıp ileride tarif eder. İki taraf aynı şeyleri tanır; ayrılık, “hüküm” adının ona da verilip verilmemesindedir.
+kd: “Yahut vaz‘” sözünü ekleyen, hitabın iki nevi olduğunu, birine teklîfî, öbürüne vaz‘î dendiğini söyler.[^1]
+ky: نص 1/17 | iki nevi hitap
+bs: Eklenen kaydın eksiği
+p: لَكِنَّهُ لَا يَشْمَلُ مِنَ الْوَضْعِ مَا مُتَعَلِّقُهُ غَيْرُ فِعْلِ الْمُكَلَّفِ كَالزَّوَالِ سَبَبًا لِوُجُوبِ الظُّهْرِ. وَاسْتَعْمَلَ الْمُصَنِّفُ كَغَيْرِهِ ثَمَّ لِلْمَكَانِ الْمَجَازِيِّ كَثِيرًا، وَيُبَيِّنُ فِي كُلِّ مَحَلٍّ بِمَا يُنَاسِبُهُ، كَمَا سَيَأْتِي. فَقَوْلُهُ هُنَا
+t: Fakat bu tarif, vaz‘î hitaptan, mükellefin fiilinden başka bir şeye taalluk edeni kapsamaz; zevâlin öğle namazının vâcip olmasına sebep kılınması gibi. Musannif, başkaları gibi, «ثَمَّ»yi çok defa mecazî mekân için kullanır ve ileride geleceği gibi her yerde ona uygun olanı açıklar. Buradaki şu sözü de böyledir:
+k: Zevâl güneşin hareketidir, mükellefin fiili değildir.[^1] Tarif “mükellefin fiiline” kaydını taşıdığı sürece onu almaz.
+dk: Şâmile nüshasında “öğlenin zevâline sebep” yazılıdır. Ensârî’nin nüshasındaki “öğlenin vücûbuna sebep” sözü doğrudur.[^1]
+ky: نص 1/17 | ek kaydın dışında kalan
+oz: Hüküm, Allah’ın mükellefin fiiline, mükellef olması bakımından taalluk eden hitabıdır.
+oz: Mükellef, bâliğ ve âkil olandır.
+oz: Vâcip gibi mendup, mekruh ve mubah da tarife girer.
+oz: Çocuğun fiiline teklîfî hitap taalluk etmez; malındaki hakkı ödemekle velisi muhataptır.
+oz: Sübkî vaz‘î hitabı hükümden saymaz; İbnü’l-Hâcib sayar.
+al: “Allah her şeyi bilir” sözü şer‘î hüküm müdür? | Değildir. Mükellefin fiiline değil, Allah’ın sıfatına taalluk eder.
+al: On yaşındaki çocuk namaz kılsa, namazı ona vâcip olmuş mudur? | Olmamıştır. Namazı sahihtir ve sevabı vardır; maksat alışmasıdır.
+al: Çocuk birinin malını kırsa kim muhatap olur? | Velisi. Tazmini çocuğun malından öder.
+al: Zevâlin öğle namazına sebep olması İbnü’l-Hâcib’in tarifine girer mi? | Mahallî’ye göre girmez; zevâl mükellefin fiili değildir.
+s: Mahallî “mükellef” kelimesini nasıl açıklar? | Bâliğ ve âkil | Kendisine hüküm taalluk eden | Müslüman | Müctehid || Hükümle açıklasaydı devr gerekirdi.
+s: Kişi var olmadan önceki taalluka ne denir? | Mânevî | Tencîzî | Vaz‘î | Kesin || Var olduktan ve peygamber gönderildikten sonraki tencîzîdir.
+s: “Mükellef olması bakımından” kaydı hangi âyetin mânâsını çıkarır? | “Sizi de yaptıklarınızı da Allah yarattı” | “Namazı kılın” | “Allah, O’ndan başka ilâh yoktur” | “Dağları yürüteceğimiz gün” || Fiil hakkındadır, fakat teklif bildirmez.
+s: Tarife “yahut vaz‘” sözünü kim eklemiştir? | İbnü’l-Hâcib | Sübkî | Zemahşerî | Beyzâvî || Sübkî vaz‘î hitabı hükümden saymaz.
+
+## لَا حُكْمَ إِلَّا لِلَّهِ، وَالْحُسْنُ وَالْقُبْحُ | Hüküm Allah’ındır; güzellik ve çirkinlik
+g: Hüküm Allah’ın hitabı olunca, hitap bulunmayan yerde hüküm de yoktur. Mu‘tezile ile ihtilaf, bir fiilin sevap veya ceza gerektirdiğini aklın tek başına bilip bilemeyeceğindedir.
+bs: Sübkî’nin metni
+p: (وَمِنْ ثَمَّ لَا حُكْمَ إِلَّا لِلَّهِ وَالْحُسْنُ وَالْقُبْحُ بِمَعْنَى مُلَاءَمَةِ الطَّبْعِ وَمُنَافَرَتِهِ وَصِفَةِ الْكَمَالِ وَالنَّقْصِ عَقْلِيٌّ وَبِمَعْنَى تَرَتُّبِ الذَّمِّ عَاجِلًا وَالْعِقَابِ آجِلًا شَرْعِيٌّ خِلَافًا لِلْمُعْتَزِلَةِ)
+t: {Bundan dolayı hüküm yalnız Allah’ındır. Güzellik ve çirkinlik; tabiata uygun olmak ve ona aykırı olmak, yetkinlik ve eksiklik sıfatı mânâsında aklîdir. Dünyada yermenin, âhirette cezanın terettüp etmesi mânâsında ise şer‘îdir; Mu‘tezile buna muhaliftir.}
+bs: Hüküm yalnız Allah’ındır
+p: (وَمِنْ ثَمَّ) أَيْ مِنْ هُنَا، وَهُوَ أَنَّ الْحُكْمَ خِطَابُ اللَّهِ، أَيْ مِنْ أَجْلِ ذَلِكَ نَقُولُ: (لَا حُكْمَ إِلَّا لِلَّهِ) فَلَا حُكْمَ لِلْعَقْلِ بِشَيْءٍ، مِمَّا سَيَأْتِي عَنِ الْمُعْتَزِلَةِ الْمُعَبَّرِ عَنْ بَعْضِهِ بِالْحُسْنِ وَالْقُبْحِ.
+t: {Bundan dolayı}, yani hükmün Allah’ın hitabı olmasından; bu sebeple deriz ki {hüküm yalnız Allah’ındır}. Mu‘tezile’den nakledilecek ve bir kısmı güzellik ve çirkinlikle anlatılacak olan şeylerden hiçbirinde aklın hükmü yoktur.
+k: Mu‘tezile’den nakledilecek şeyler üç başlıktır: övme ve yermenin, sevap ve cezanın terettübü; nimet verene şükrün aklen vâcip olması; şeriat gelmeden önce haramlık ve mubahlık.[^1]
+kd: Şârihler bir yanlış anlamayı önler: Mu‘tezile Allah’tan başkasını hüküm koyucu saymaz. Onlara göre akıl, Allah’ın hükmünü, vahiy gelmeden de bilmenin bir yoludur. Irâkī ve Ensârî, metnin bunun aksini zannettirdiğini söyler.[^2] [^1]
+ky: نص 1/18 | üç mesele
+ky: غي 32 | Mu‘tezile’nin sözünün mânâsı
+bs: İhtilaf edilmeyen iki mânâ
+p: وَلِمَا شَارَكَهُ فِي التَّعْبِيرِ بِهِمَا عَنْهُ، مَا يَحْكُمُ بِهِ الْعَقْلُ وِفَاقًا بَدَأَ بِهِ تَحْرِيرًا لِمَحَلِّ النِّزَاعِ فَقَالَ (وَالْحُسْنُ وَالْقُبْحُ) لِلشَّيْءِ (بِمَعْنَى مُلَاءَمَةِ الطَّبْعِ وَمُنَافَرَتِهِ) كَحُسْنِ الْحُلْوِ وَقُبْحِ الْمُرِّ (وَ) بِمَعْنَى (صِفَةِ الْكَمَالِ وَالنَّقْصِ) كَحُسْنِ الْعِلْمِ وَقُبْحِ الْجَهْلِ (عَقْلِيٌّ) أَيْ يَحْكُمُ بِهِ الْعَقْلُ اتِّفَاقًا
+t: Aklın hükmettiği şey de bu iki kelimeyle anlatıldığı için, ihtilafın yerini belirlemek üzere üzerinde ittifak edilenle başladı ve şöyle dedi: Bir şeyin {güzelliği ve çirkinliği, tabiata uygun olmak ve ona aykırı olmak mânâsında}, tatlının güzelliği ve acının çirkinliği gibi; {ve yetkinlik ve eksiklik sıfatı} mânâsında, ilmin güzelliği ve cehaletin çirkinliği gibi, {aklîdir}; yani ona ittifakla akıl hükmeder.
+k: Bu iki mânâda akıl, şeriatın gelmesine ihtiyaç duymadan hükmeder. Irâkī birinciye boğulmakta olanı kurtarmayı ve suçsuzu itham etmeyi misal verir.[^1]
+k: Bir fiil iki bakımdan aynı anda hem güzel hem çirkin olabilir; ileride gelecek faydalı yalan ve zararlı doğru böyledir.[^2]
+ky: غي 32 | iki mânânın misalleri
+ky: عط 1/81 | iki yönlü fiil
+bs: İhtilaf edilen mânâ
+p: (وَبِمَعْنَى تَرَتُّبِ) الْمَدْحِ وَ(الذَّمِّ عَاجِلًا) وَالثَّوَابِ (وَالْعِقَابِ آجِلًا) كَحُسْنِ الطَّاعَةِ وَقُبْحِ الْمَعْصِيَةِ (شَرْعِيٌّ) أَيْ لَا يَحْكُمُ بِهِ إِلَّا الشَّرْعُ الْمَبْعُوثُ بِهِ الرُّسُلُ، أَيْ لَا يُؤْخَذُ إِلَّا مِنْ ذَلِكَ وَلَا يُدْرَكُ إِلَّا بِهِ.
+t: {Dünyada} övmenin {ve yermenin}, {âhirette} sevabın {ve cezanın terettüp etmesi mânâsında} ise, tâatin güzelliği ve günahın çirkinliği gibi, {şer‘îdir}. Yani ona ancak peygamberlerin gönderildiği şeriat hükmeder; o ancak bundan alınır ve ancak bununla bilinir.
+k: “Cezanın terettüp etmesi”, şeriatın onu bildirmesidir; mutlaka gerçekleşmesi değildir. Ehl-i sünnet’e göre affetmek câizdir.[^1] Bu yüzden Irâkī “cezanın ilgili olduğu şey olması” denmesini daha iyi bulur.[^2]
+ky: نص 1/18 | terettübün mânâsı
+ky: غي 33 | ibarenin düzeltilmesi
+bs: Mu‘tezile’nin görüşü
+p: (خِلَافًا لِلْمُعْتَزِلَةِ) فِي قَوْلِهِمْ إِنَّهُ عَقْلِيٌّ أَيْ يَحْكُمُ بِهِ الْعَقْلُ، لِمَا فِي الْفِعْلِ مِنْ مَصْلَحَةٍ أَوْ مَفْسَدَةٍ يَتْبَعُهَا حُسْنُهُ أَوْ قُبْحُهُ عِنْدَ اللَّهِ، أَيْ يُدْرِكُ الْعَقْلُ ذَلِكَ بِالضَّرُورَةِ، كَحُسْنِ الصِّدْقِ النَّافِعِ، وَقُبْحِ الْكَذِبِ الضَّارِّ، أَوْ بِالنَّظَرِ كَحُسْنِ الْكَذِبِ النَّافِعِ، وَقُبْحِ الصِّدْقِ الضَّارِّ، وَقِيلَ الْعَكْسُ.
+t: {Mu‘tezile buna muhaliftir}. Onlar bunun aklî olduğunu söyler: fiilde bir maslahat veya mefsedet bulunduğu, Allah katında güzelliği veya çirkinliği buna tâbi olduğu için ona akıl hükmeder. Yani akıl bunu ya zarurî olarak bilir, faydalı doğrunun güzelliği ve zararlı yalanın çirkinliği gibi; ya da düşünerek bilir, faydalı yalanın güzelliği ve zararlı doğrunun çirkinliği gibi. Son ikisinin tersi de söylenmiştir.
+k: “Tersi” şudur: faydalı yalan çirkin, zararlı doğru güzeldir. Birinci görüş faydaya ve zarara, bu görüş sözün yalan veya doğru oluşuna bakar.[^1]
+kd: Mu‘tezile, güzelliğin nereden geldiğinde ayrılmıştır: öncekiler fiilin zâtından, bir topluluk zâta bağlı bir sıfattan, Cübbâî ve ona uyanlar değişen yön ve itibarlardan geldiğini söyler. Yetimi dövmek terbiye için olunca güzel, yalnız eziyet için olunca çirkindir.[^2]
+ky: عط 1/84 | iki bakış
+ky: تي 2/150 | Mu‘tezile’nin iç ihtilafı
+bs: Şeriatın aklı te’kid etmesi
+p: وَيَجِيءُ الشَّرْعُ مُؤَكِّدًا لِذَلِكَ أَوْ بِاسْتِعَانَةِ الشَّرْعِ فِيمَا خَفِيَ عَلَى الْعَقْلِ، كَحُسْنِ الصَّوْمِ آخِرَ يَوْمٍ مِنْ رَمَضَانَ، وَقُبْحِ صَوْمِ أَوَّلِ يَوْمٍ مِنْ شَوَّالَ.
+t: Şeriat bunu te’kid etmek için gelir. Yahut akıl, kendisine gizli kalan şeyi şeriatın yardımıyla bilir; ramazanın son gününde oruç tutmanın güzelliği ve şevvalin ilk gününde oruç tutmanın çirkinliği gibi.
+k: Ramazanın son günü ile şevvalin ilk günü arasında aklın görebileceği bir fark yoktur. Mu‘tezile’ye göre şeriat burada hükmü koymaz, aklın göremediği yönü gösterir.[^1]
+k: Onlara göre hüküm maslahat ve mefsedete bağlıdır: aklen güzel olanı şeriat câiz kılar, çirkin olanı yasaklar. Ehl-i sünnet’e göre güzel, şeriatın güzel saydığı; çirkin, çirkin saydığıdır.[^2]
+kd: Hanefîler iki görüşün arasındadır. Keşfü’l-esrâr’a göre Eş‘arîler ve hadis ehlinde aklın bunda payı yoktur, güzellik emirle sabit olur. Hanefîlere göre akıl; iman, ibadetlerin aslı, adalet ve ihsan gibi bazı şeylerin güzelliğini bilir; emir bunlarda delil ve bildiricidir, akılla bilinmeyende ise hükmü gerektirir.[^3]
+kd: Teklif konusunda Hanefîler ikiye ayrılır. Ebû Mansûr el-Mâtürîdî ve Irak âlimlerinin çoğu, imanın akılla vâcip olduğu görüşündedir. Buhârâlılar, Eş‘arîler gibi, peygamber gönderilip hüküm tebliğ edilmeden önce mükellefin fiiline hüküm taalluk etmeyeceğini söyler; İbnü’l-Hümâm’ın muhtarı budur.[^4]
+tb: Güzellik ve çirkinliğin üç mânâsı
+| Mânâ | Misal | Kim hükmeder? |
+| Tabiata uygun veya aykırı olmak | Tatlı ve acı | Akıl, ittifakla |
+| Yetkinlik veya eksiklik | İlim ve cehalet | Akıl, ittifakla |
+| Övme ve sevap, yerme ve ceza | Tâat ve günah | Eş‘arîler: şeriat. Mu‘tezile: akıl. Hanefîler: bazı fiillerin güzelliğini akıl da bilir |
+ky: عط 1/84 | şeriatın yardımı
+ky: نص 1/18 | iki mezhebin ölçüsü
+ky: كش 1/183 | Hanefîlerin görüşü
+ky: تق 2/90 | Buhârâlıların ve Mâtürîdî’nin görüşleri
+bs: Metnin lafzına dair
+p: وَقَوْلُهُ كَغَيْرِهِ عَقْلِيٌّ وَشَرْعِيٌّ، خَبَرُ مُبْتَدَأٍ مَحْذُوفٍ، أَيْ كُلٌّ مِنْهُمَا أَوْ كِلَاهُمَا، وَتَرْكُهُ كَغَيْرِهِ الْمَدْحَ وَالثَّوَابَ لِلْعِلْمِ بِهِمَا مِنْ ذِكْرِ مُقَابِلِهِمَا الْأَنْسَبِ، كَمَا قَالَ: بِأُصُولِ الْمُعْتَزِلَةِ، فَإِنَّ الْعِقَابَ عِنْدَهُمْ لَا يَتَخَلَّفُ، وَلَا يَقْبَلُ الزِّيَادَةَ، وَالثَّوَابُ يَقْبَلُهَا، وَإِنْ لَمْ يَتَخَلَّفْ أَيْضًا.
+t: Başkaları gibi “aklîdir”, “şer‘îdir” demesi, hazfedilmiş bir mübtedânın haberidir; yani “ikisinden her biri” veya “ikisi”. Başkaları gibi övmeyi ve sevabı söylememesi, karşılıklarının anılmasından bilindikleri içindir. Bu karşılıklar, kendi dediği gibi, Mu‘tezile’nin asıllarına daha uygundur. Çünkü onlara göre ceza geri kalmaz ve artırılmaz. Sevap da geri kalmaz, fakat artırılabilir.
+k: “Ceza geri kalmaz” sözü, Mu‘tezile’nin, tövbe etmeyen günahkârın affedilmeyeceği görüşüne işarettir. Musannif, hasmın aslına uygun olanı seçmiştir.[^1]
+dk: Şâmile nüshasında “övme” kelimesi parantez içinde, yani metinden gösterilmiştir. Irâkī ve Zerkeşî’nin nakline ve Mahallî’nin buradaki sözüne göre metinde yalnız “yerme ve ceza” vardır.[^2]
+ky: تش 1/144 | Mu‘tezile’nin aslına uygunluk
+ky: غي 33 | metinde yalnız yerme ve cezanın bulunması
+oz: Hüküm Allah’ın hitabı olduğundan, yalnız Allah hüküm koyar.
+oz: Güzellik ve çirkinlik iki mânâda ittifakla aklîdir.
+oz: Yerme ve cezanın terettübü mânâsında Eş‘arîlere göre şer‘î, Mu‘tezile’ye göre aklîdir.
+oz: Hanefîler, aklın bazı fiillerin güzelliğini bildiğini kabul eder.
+al: “Bal güzeldir” sözündeki güzellik hangi mânâdadır? | Tabiata uygun olmak mânâsında. Bunda ihtilaf yoktur.
+al: Mu‘tezile’ye göre şevvalin ilk günü oruç tutmanın çirkin olduğu nasıl bilinir? | Akıl bunu tek başına göremez; şeriatın yardımıyla bilir.
+al: Bir insanı ölümden kurtaran yalan, Mu‘tezile’nin iki görüşüne göre nasıldır? | Birine göre faydası sebebiyle güzel, öbürüne göre yalan olduğu için çirkindir.
+al: Peygamber gönderilmemiş bir yerde zulmün cezası var mıdır? | Eş‘arîlere göre ceza şeriatla bilinir; hitap yoksa hüküm yoktur. Mu‘tezile’ye göre akıl bunu bilir.
+s: İhtilaf güzellik ve çirkinliğin hangi mânâsındadır? | Yerme ve cezanın terettübü | Tabiata uygunluk | Yetkinlik ve eksiklik | Lafzın güzelliği || İlk iki mânâ ittifakla aklîdir.
+s: Şârihlere göre Mu‘tezile akla ne nisbet eder? | Allah’ın hükmünü bilme yolu olmasını | Allah’tan ayrı hüküm koymasını | Şeriatı neshetmesini | Hiçbir şeyi || Hüküm koyucu onlara göre de Allah’tır.
+s: Keşfü’l-esrâr’a göre Hanefîler aklın hangisinin güzelliğini bildiğini söyler? | Adalet ve ihsanın | Rekât sayılarının | Ramazanın son gününün | Hiçbirinin || Akılla bilinmeyende hükmü emir gerektirir.
+s: Musannif metinde neden sevabı anmamıştır? | Karşılığından bilindiği için | Sevap bulunmadığı için | Mu‘tezile onu inkâr ettiği için | İhtilaflı olmadığı için || Ceza, Mu‘tezile’nin asıllarına daha uygundur.
