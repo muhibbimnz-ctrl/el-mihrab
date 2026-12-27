@@ -488,6 +488,110 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-214 | Vakıfta pay, gelir, velâyet, değiştirme ve ebedîlik şartları | 2/567–569 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-215 | Menkul malın vakfı | 2/569–571 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-216 | Vakfın korunması, imarı, eskiyeni ve kiraya verilmesi | 2/571–572 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-001 | Kerâhiyetin mânâsı ve yemenin hükümleri | 3/3–5 | evet | yapıldı (27.12) | yapılmadı |
+| 3-002 | Altın ve gümüşün kullanılması | 3/5–7 | evet | yapıldı (27.12) | yapılmadı |
+| 3-003 | Altın çivi ve diş, demir ve taş yüzük, giyinmenin hükmü | 3/7–9 | evet | yapıldı (27.12) | yapılmadı |
+| 3-004 | İpek giymenin hükmü | 3/9–12 | evet | yapıldı (27.12) | yapılmadı |
+| 3-005 | Bakmanın hükümleri: avretin sınırı | 3/12–16 | evet | yapıldı (27.12) | yapılmadı |
+| 3-006 | Eşlerin birbirine bakması, dokunma, azil | 3/16–18 | evet | yapıldı (27.12) | yapılmadı |
+| 3-007 | İstibrâ ve iki kız kardeş cariye | 3/18–20 | evet | yapıldı (27.12) | yapılmadı |
+| 3-008 | Öpme, kucaklaşma, musafaha ve eğilme | 3/20–22 | evet | yapıldı (27.12) | yapılmadı |
+| 3-009 | Bazı satışlar, hayvanları iğdiş etmek, cariyenin yolculuğu | 3/22–23 | evet | yapıldı (27.12) | yapılmadı |
+| 3-010 | Oyun ve şarkı: tavla, satranç, eğlence | 3/23–25 | evet | yapıldı (27.12) | yapılmadı |
+| 3-011 | Karaborsacılık ve fiyat koymak | 3/25–27 | evet | yapıldı (27.12) | yapılmadı |
+| 3-012 | Muâmelelerde ve dinî işlerde haberin kabulü | 3/27–28 | evet | yapıldı (27.12) | yapılmadı |
+| 3-013 | Mushafın süslenmesi, mescide giriş, gayrimüslimi ziyaret | 3/28–30 | evet | yapıldı (27.12) | yapılmadı |
+| 3-014 | Dua lafızları, tedavi, münkerden sakındırma, hamam | 3/30–31 | evet | yapıldı (27.12) | yapılmadı |
+| 3-015 | Kabir, hilâl, gebelik ve ilim öğrenmek | 3/31–33 | evet | yapıldı (27.12) | yapılmadı |
+| 3-016 | Kazanç, harcama ve dilenme | 3/33–35 | evet | yapıldı (27.12) | yapılmadı |
+| 3-017 | Zikrin yeri, sahte vecd ve zalimlerin hediyesi | 3/35–37 | evet | yapıldı (27.12) | yapılmadı |
+| 3-018 | Fıtrat sünnetleri, yarış ve atıcılık | 3/37–39 | evet | yapıldı (27.12) | yapılmadı |
+| 3-019 | Elbise renkleri ve sarık | 3/39–41 | evet | yapıldı (27.12) | yapılmadı |
+| 3-020 | Kur’an okuma âdabı, gıybet ve yalan | 3/41–43 | evet | yapıldı (27.12) | yapılmadı |
+| 3-021 | Selâm ve aksırana dua | 3/43–43 | evet | yapıldı (27.12) | yapılmadı |
+| 3-022 | Şarap ve tılâ | 3/44–46 | evet | yapıldı (27.12) | yapılmadı |
+| 3-023 | Helâl içecekler ve fetva | 3/46–50 | evet | yapıldı (27.12) | yapılmadı |
+| 3-024 | Şarabın sirkeye dönüşmesi, kaplar ve şarap tortusu | 3/50–53 | evet | yapıldı (27.12) | yapılmadı |
+| 3-025 | Boğazlamanın yeri ve kesilen damarlar | 3/54–56 | evet | yapıldı (27.12) | yapılmadı |
+| 3-026 | Kesim aletleri ve kesimin mekruhları | 3/56–58 | evet | yapıldı (27.12) | yapılmadı |
+| 3-027 | Kesen kimsede aranan şartlar | 3/59–60 | evet | yapıldı (27.12) | yapılmadı |
+| 3-028 | Besmeleyi terk etmek | 3/60–62 | evet | yapıldı (27.12) | yapılmadı |
+| 3-029 | Besmeleye başka söz eklemek, nahr ve zebh | 3/62–64 | evet | yapıldı (27.12) | yapılmadı |
+| 3-030 | Yabanileşen hayvan ve ana karnındaki yavru | 3/64–65 | evet | yapıldı (27.12) | yapılmadı |
+| 3-031 | Yırtıcılar, haşerat, eşek ve at eti | 3/66–67 | evet | yapıldı (27.12) | yapılmadı |
+| 3-032 | Sırtlan, Arap tavşanı ve deniz hayvanları | 3/67–70 | evet | yapıldı (27.12) | yapılmadı |
+| 3-033 | Karga, keler, tavşan ve pislik yiyen hayvan | 3/70–72 | evet | yapıldı (27.12) | yapılmadı |
+| 3-034 | Kurbanın mahiyeti, ortaklık ve vâcip olması | 3/73–74 | evet | yapıldı (27.12) | yapılmadı |
+| 3-035 | Kurban kesmenin vakti | 3/74–76 | evet | yapıldı (27.12) | yapılmadı |
+| 3-036 | Kurbanlık hayvan ve ortaklardan birinin ölmesi | 3/76–78 | evet | yapıldı (27.12) | yapılmadı |
+| 3-037 | Kurban eti, derisi ve kesenin değişmesi | 3/78–80 | evet | yapıldı (27.12) | yapılmadı |
+| 3-038 | Av hayvanıyla avlanmanın şartları | 3/81–83 | evet | yapıldı (27.12) | yapılmadı |
+| 3-039 | Av hayvanının eğitilmesi ve ok atmak | 3/83–85 | evet | yapıldı (27.12) | yapılmadı |
+| 3-040 | Ava diri yetişmek ve ağırlıkla ölen av | 3/85–87 | evet | yapıldı (27.12) | yapılmadı |
+| 3-041 | Kışkırtma, kesilen uzuv ve iki avcı | 3/87–88 | evet | yapıldı (27.12) | yapılmadı |
+| 3-042 | Buluntu çocuk: alınması, hürriyeti ve nesebi | 3/89–92 | evet | yapıldı (27.12) | yapılmadı |
+| 3-043 | Buluntu çocuğun malı ve bulanın yetkisi | 3/92–92 | evet | yapıldı (27.12) | yapılmadı |
+| 3-044 | Buluntu mal: emanet olması ve şahit tutmak | 3/93–94 | evet | yapıldı (27.12) | yapılmadı |
+| 3-045 | Buluntu malın ilan edilmesi | 3/94–96 | evet | yapıldı (27.12) | yapılmadı |
+| 3-046 | Sahibinin gelmesi ve buluntuya harcanan nafaka | 3/96–97 | evet | yapıldı (27.12) | yapılmadı |
+| 3-047 | Alâmetle teslim, faydalanma ve hayvan bulmak | 3/97–99 | evet | yapıldı (27.12) | yapılmadı |
+| 3-048 | Kaçak kölenin geri getirilmesi | 3/99–102 | evet | yapıldı (27.12) | yapılmadı |
+| 3-049 | Mefkūd | 3/103–105 | evet | yapıldı (27.12) | yapılmadı |
+| 3-050 | Kadılığın şartları, fısk ve rüşvet | 3/106–108 | evet | yapılmadı | yapılmadı |
+| 3-051 | Kadılığı istemek ve üstlenmek | 3/108–111 | evet | yapılmadı | yapılmadı |
+| 3-052 | Görevi devralmak, yetim malı ve kadının bilgisi | 3/111–112 | evet | yapılmadı | yapılmadı |
+| 3-053 | Mahkeme yeri, hediye ve davet | 3/112–114 | evet | yapılmadı | yapılmadı |
+| 3-054 | İki hasma eşit davranmak | 3/114–115 | evet | yapılmadı | yapılmadı |
+| 3-055 | Borçlunun hapsedilmesi | 3/115–117 | evet | yapılmadı | yapılmadı |
+| 3-056 | Kadının kadıya yazısı | 3/117–119 | evet | yapılmadı | yapılmadı |
+| 3-057 | Kadının kadılığı ve yerine vekil bırakmak | 3/119–120 | evet | yapılmadı | yapılmadı |
+| 3-058 | İçtihada açık meselede hüküm | 3/120–122 | evet | yapılmadı | yapılmadı |
+| 3-059 | Yalancı şahitlikle verilen hüküm | 3/122–123 | evet | yapılmadı | yapılmadı |
+| 3-060 | Gāib aleyhine hüküm | 3/123–124 | evet | yapılmadı | yapılmadı |
+| 3-061 | Hakem tayini | 3/124–125 | evet | yapılmadı | yapılmadı |
+| 3-062 | Yakını lehine hüküm, haber ve kadının sözü | 3/125–127 | evet | yapılmadı | yapılmadı |
+| 3-063 | Şahitliğin mahiyeti ve gerekliliği | 3/128–129 | evet | yapılmadı | yapılmadı |
+| 3-064 | Şahitlerin sayısı | 3/129–131 | evet | yapılmadı | yapılmadı |
+| 3-065 | Adalet ve şahitlerin tezkiyesi | 3/131–133 | evet | yapılmadı | yapılmadı |
+| 3-066 | Görmeden şahitlik: işitme, yazı ve elde bulundurma | 3/133–135 | evet | yapılmadı | yapılmadı |
+| 3-067 | Şahitliği kabul edilenler | 3/135–137 | evet | yapılmadı | yapılmadı |
+| 3-068 | Sünnetsiz, hadım, veled-i zina ve memurlar; âmâ, köle ve iftiracı | 3/138–139 | evet | yapılmadı | yapılmadı |
+| 3-069 | Töhmet ve fısk sebebiyle reddedilenler | 3/139–142 | evet | yapılmadı | yapılmadı |
+| 3-070 | Şahitleri cerhetmek | 3/142–143 | evet | yapılmadı | yapılmadı |
+| 3-071 | Şahitliğin davaya uyması ve şahitlerin birbirine uyması | 3/143–145 | evet | yapılmadı | yapılmadı |
+| 3-072 | Miras davasında şahitlik | 3/145–145 | evet | yapılmadı | yapılmadı |
+| 3-073 | Şahitlik üzerine şahitlik | 3/146–147 | evet | yapılmadı | yapılmadı |
+| 3-074 | Yalancı şahit | 3/147–148 | evet | yapılmadı | yapılmadı |
+| 3-075 | Şahitlikten dönmek | 3/148–150 | evet | yapılmadı | yapılmadı |
+| 3-076 | Fer‘, tezkiye eden, yemin ve kısas şahitlerinin dönmesi | 3/150–151 | evet | yapılmadı | yapılmadı |
+| 3-077 | İkrarın mahiyeti ve şartları | 3/152–153 | evet | yapılmadı | yapılmadı |
+| 3-078 | Miktarı kapalı ikrarlar | 3/153–154 | evet | yapılmadı | yapılmadı |
+| 3-079 | Borç, emanet ve sayı bildiren sözler | 3/154–156 | evet | yapılmadı | yapılmadı |
+| 3-080 | Kap ve ekler, ana karnındaki çocuk, muhayyerlik | 3/156–157 | evet | yapılmadı | yapılmadı |
+| 3-081 | İkrarda istisna | 3/157–158 | evet | yapılmadı | yapılmadı |
+| 3-082 | Hastanın ikrarı | 3/158–160 | evet | yapılmadı | yapılmadı |
+| 3-083 | Nesep ikrarı ve ortak borçta ikrar | 3/160–161 | evet | yapılmadı | yapılmadı |
+| 3-084 | Davanın tarifi ve sıhhat şartları | 3/162–164 | evet | yapılmadı | yapılmadı |
+| 3-085 | Soru, beyyine ve yeminden kaçınma | 3/164–166 | evet | yapılmadı | yapılmadı |
+| 3-086 | Yemin verdirilmeyen davalar | 3/166–167 | evet | yapılmadı | yapılmadı |
+| 3-087 | Hazır beyyine, kefil ve hasmın yanında bulunma | 3/167–168 | evet | yapılmadı | yapılmadı |
+| 3-088 | Yeminin şekli ve ağırlaştırılması | 3/168–169 | evet | yapılmadı | yapılmadı |
+| 3-089 | Yeminin konusu, fidyesi ve hakkını ele geçirme | 3/169–171 | evet | yapılmadı | yapılmadı |
+| 3-090 | Alıcı ile satıcının karşılıklı yemini | 3/171–173 | evet | yapılmadı | yapılmadı |
+| 3-091 | Malın helâkinden sonra ve icârede ihtilaf | 3/173–175 | evet | yapılmadı | yapılmadı |
+| 3-092 | Ev eşyasında ihtilaf ve davanın elden savılması | 3/175–176 | evet | yapılmadı | yapılmadı |
+| 3-093 | Elinde bulunduranla dışarıdakinin beyyinesi | 3/176–177 | evet | yapılmadı | yapılmadı |
+| 3-094 | Nikâh ve satın alma davalarında iki beyyine | 3/177–179 | evet | yapılmadı | yapılmadı |
+| 3-095 | Evin hepsi ile yarısı ve yavrulama davası | 3/179–180 | evet | yapılmadı | yapılmadı |
+| 3-096 | Elin kime ait olduğu | 3/180–181 | evet | yapılmadı | yapılmadı |
+| 3-097 | Satılan cariyenin çocuğunda nesep davası | 3/182–183 | evet | yapılmadı | yapılmadı |
+| 3-098 | Kocasının ölüm haberiyle evlenen kadının çocuğu | 3/183–184 | evet | yapılmadı | yapılmadı |
+| 3-099 | Sulhun mahiyeti ve cevazı | 3/185–185 | evet | yapılmadı | yapılmadı |
+| 3-100 | İkrarla sulh: satış ve icâre gibi olması | 3/185–187 | evet | yapılmadı | yapılmadı |
+| 3-101 | Susma ve inkârla sulh | 3/187–188 | evet | yapılmadı | yapılmadı |
+| 3-102 | Sulh yapılabilen ve yapılamayan davalar | 3/188–190 | evet | yapılmadı | yapılmadı |
+| 3-103 | Vekilin ve fuzûlînin sulhu | 3/190–191 | evet | yapılmadı | yapılmadı |
+| 3-104 | Borçtan sulh | 3/191–193 | evet | yapılmadı | yapılmadı |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
