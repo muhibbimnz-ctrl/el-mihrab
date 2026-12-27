@@ -2,7 +2,7 @@
 import re,html,glob,os
 KAY=os.environ.get('KAY','/home/claude/kay')
 for b,k in (('30086','tar'),('985','tas'),('1066','iht')):
-    F=sorted(glob.glob(f'{KAY}/sm/{b}/*.html'),key=lambda f:int(os.path.basename(f)[:-5]));O={};bas=b!='30086'
+    F=sorted(glob.glob(f'{KAY}/sm/{b}/*.html'),key=lambda f:int(os.path.basename(f)[:-5]));O={};son=0;bas=b!='30086'
     for f in F:
         t=open(f,encoding='utf8',errors='ignore').read();i=t.find('class="nass')
         if i<0:continue
@@ -11,7 +11,8 @@ for b,k in (('30086','tar'),('985','tas'),('1066','iht')):
         cl=re.search(r'title="الجزء|aria-label="الجزء (\d+)',t);c=int(cl[1]) if cl and cl[1] else 1
         x=x[x.find('>')+1:];x=re.sub(r'<a [^>]*class="btn_tag.*?</a>','',x,flags=re.S);x=re.sub(r'</p>|<br ?/?>','\n',x);x=html.unescape(re.sub('<[^>]+>','',x));x=re.sub(r'\n?\s*<div.*','',x,flags=re.S)
         if not bas:   # et-Ta'rîf: nâşirin önsözü metinle aynı sayfa numaralarını taşır, atlanır
-            if 'كتاب الطهار' not in re.sub('[\u064b-\u0652]','',x) or int(os.path.basename(f)[:-5])<5:continue
+            n_=int(m[1]);eski,son=son,n_
+            if n_>=eski or eski<20:continue   # numara 1'e dönünce metin başlar
             bas=True
         O[(c,int(m[1]))]=O.get((c,int(m[1])),'')+'\n'+x.strip()
     with open(f'{KAY}/{k}.txt','w',encoding='utf8') as w:
