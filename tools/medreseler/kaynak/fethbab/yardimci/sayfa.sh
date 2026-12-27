@@ -1,5 +1,5 @@
 # kullanım: sayfa.sh cilt  → /tmp/gN/sXX.jpg
-d=/tmp/g$1; mkdir -p $d; cd $d; pdftoppm -r 50 -gray -jpeg /home/claude/el-mihrab/data/medreseler/pdf/fethbab-$1.pdf p
+d=/tmp/g$1; mkdir -p $d; cd $d; pdftoppm -r 50 -gray -jpeg ${KOK:-/home/claude/el-mihrab}/data/medreseler/pdf/fethbab-$1.pdf p
 python3 - $d <<'P'
 import sys,glob;from PIL import Image
 d=sys.argv[1];F=sorted(glob.glob(d+'/p-*.jpg'));w,h=Image.open(F[0]).size;C,R=8,4
