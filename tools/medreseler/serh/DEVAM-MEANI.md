@@ -1,6 +1,6 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
-**Durum:** 1–188. ünite yazıldı (hata 0, 2091 dipnot). Meânî (125) ve beyân (188) fenleri terim cetvelleriyle bitti. Harekeli Telhîs (`meani-telhis.txt`) kitabın sonuna kadar hazır. Kalan metin (bedî‘ ve hâtime) 15.183 kelime.
+**Durum:** 1–229. ünite yazıldı; metin BİTTİ (hata 0, 2559 dipnot, kalan 0 kelime). Desûkî baştan sona okundu. Sırada: birinci okuma, ikinci okuma, uzun öbekler, notlar 58+, mukaddime, mizanpaj, denetim, yayın.
 **Sıradaki:** 199. ünite, tecrid: `(التجريد وهو أن ينتزع` (Desûkî 4/78). Meâhid (mea) 2/315’te biter; bundan sonraki beyitlerin şairi Desûkî ve Îzâh’tan alınır. Denetim: `python3 meani-arac/kk.py 199`, `ayetdog.py 199`.
 **Uzun öbekler:** `python3 tools/medreseler/kaynak/meani-arac/olc.py 1` listeler; bölme mizanpaj aşamasında, PDF’te gerçekten taşanlara yapılır.
 **92 sonrası yenilikler:** `meani-ayet.txt` (`s:a | metindeki ibare`, metin sırasıyla; meani-metin.py harekeli âyetle değiştirir). Harekeli Telhîs (`meani-telhis.txt`) hâl bahsinde “دون الحصول لكونه منفيا”ya kadar hazır; Kur’an kelimeleri ve beyitler oraya yazılmaz. Her öbekte en az bir `k:` bulunur. `p:` satırında harekesiz yazılır, ة→ه, ى→ي; ؤ ve ئ kalır. `or:` satırında ة kalır. Sayfa okumak: `python3 /tmp/yaz.py 2 513-526` → /tmp/d1.txt, Read aracıyla açılır.
