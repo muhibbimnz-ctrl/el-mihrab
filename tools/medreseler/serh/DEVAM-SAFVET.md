@@ -1,14 +1,17 @@
+> **DURDURULDU (kullanıcı kararı, 27 Aralık 2026):** Bu tefsir siteden kaldırıldı. Sürdürülmez, yeniden yayınlanmaz. Kullanıcı Safvetü't-Tefâsîr'in kendisini `KOMUT-TEFSIR.md` düzeninde istiyor.
+
 # Safvet Dirâsesi: Türkçe tefsir (el-Mihrâb Tefsiri)
 
-Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAYINDA** (sw v1172). Sıradaki iş: **Bakara 1'den** başlamak. Yarım sûre yayınlanmaz.
+Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha, Bakara, Âl-i İmrân ve Amme cüzü YAYINDA** (sw v1176). Sıradaki iş: **Nisâ 1** (`unite/004-001.txt`). Yarım sûre yayınlanmaz.
 
 | Sûreler | Durum |
 |---|---|
 | 1, 78–114 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı, yayında |
 | 2 (Bakara) | yazıldı (59 öbek, 941 dipnot), iki defa okundu, yayında; PDF `mihrab-2.pdf` 190 sayfa |
-| **3'ten (Âl-i İmrân) itibaren** | **sıradaki iş** |
+| 3 (Âl-i İmrân) | yazıldı (40 öbek), iki defa okundu, yayında; PDF `mihrab-3.pdf` 102 sayfa |
+| 4'ten itibaren | bekliyor |
 
-Toplam 39 sûre, 857 âyet, 133 öbek, 2161 dipnot; ilk PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (49 ünite).
+Toplam 40 sûre, 1057 âyet, 173 öbek, 2631 dipnot; ilk PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (53 ünite).
 
 ## Nasıl çalışılır (depo kökünden; klasör `tools/medreseler/kaynak/safvet/`)
 1. `python3 …/ara.py indir` kaynakları `/home/claude/kay`'a indirir. `ara.py s byz 5/286 3` sayfa okur, `ara.py kes "ibare"` arar, `ara.py h bhr 4474` hadis okur, `ara.py hb bhr "ibare"` hadis arar.
