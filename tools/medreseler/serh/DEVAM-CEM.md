@@ -3,8 +3,8 @@
 Sübkî metni + Mahallî şerhi, iki renk, tam tercüme. Kitap 311 ünitedir; plan en alttadır.
 
 ## Durum
-DURUM: ünite 1–311 yazıldı ve derlendi (hata 0, fark 0). Birinci okuma bitti (1–311). İkinci okuma: 1–311 okundu, sıradaki 312.
-PDF ve telefon görüntüsü denetimi, mukaddime, kayıt ve yayın: yapılmadı. Yarım kitap yayınlanmaz, main'e dokunulmaz.
+DURUM: ünite 1–311 yazıldı ve derlendi (hata 0, fark 0). Birinci okuma bitti (1–311). İkinci okuma bitti (1–311). Mukaddime yazıldı.
+PDF ve telefon görüntüsü denetimi, kayıt ve yayın: yapılmadı. Yarım kitap yayınlanmaz, main'e dokunulmaz.
 
 ## Yeni oturumda
 1. `bash tools/medreseler/kaynak/cem-kur.sh` (kaynakları /home/claude/kay'a indirir, yardımcıları /home/claude'a koyar).
