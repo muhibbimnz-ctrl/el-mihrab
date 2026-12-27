@@ -88,6 +88,7 @@ if k=='cem':
     for b in B:
         for x in b['o']:
             if x.get('p'):x['p']=[dengele(q) for q in x['p']]
+for q in (q for b in B for q in b['o'] if q.get('k')==[]):del q['k']   # şerhsiz öbekte boş rumuz halkası çıkmasın
 y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 TEK='SERH_N' in os.environ   # tek dosya denetimi: çıktı yazılmaz
 if TEK:y=lambda f,v:None
