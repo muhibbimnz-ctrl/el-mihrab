@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Dünya Medreseleri doğrulaması ve dört yeni medrese (27 Aralık 2026, sw v1178)
+- 11 medresenin sınıf listeleri kaynaklarıyla karşılaştırıldı. Ezher, Pakistan ve Malezya aynen doğru çıktı. Düzeltilenler: Deobend (resmî 2020 nisâbı), Nedve (2026 programı), Lirboyo (liste kaymıştı), Fas (Vakıflar Bakanlığı kitapları, sınıf sınıf), Karadeniz (makale; artık taslak değil), Doğu, Mahzara, Havza (bir müellif).
+- Yeni: Medine Üniversitesi, Zeytûne, Terîm Ribâtı, Osmanlı Medresesi. Kaynak adresleri `M` içinde `src` alanındadır.
+- Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
+- 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
+- Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
 ## Fethu bâbi'l-inâye, 1. cilt: Tahâret (26 Aralık 2026, sw v1175)
 - Ali el-Kārî'nin en-Nukāye şerhi, basılı 1. cilt s. 31–174: 33 ünite, 519 dipnot, PDF `fethbab-1.pdf`; iki okuması yapıldı. en-Nukāye kırmızı, şerh mavi; ikisi de tam tercüme, gereken yerde izah, ünite sonunda özet ve meseleler. Bir hoca görmedi.
 - Kaynak ve derleme: `tools/medreseler/kaynak/fethbab/` (`metin-kur.py`, `kur.py`, `fark.py`), PDF `tools/medreseler/fethbab_pdf.py <cilt>`, çizim `medreseler.js` > `memCiz`. Plan ve kalınan yer: `tools/medreseler/serh/DEVAM-FETHBAB.md`; nüsha farkları ve sorular `notlar.txt`.
@@ -35,7 +42,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 ## Sefînetü's-salât (26 Aralık 2026, sw v1163)
 - 24 ünite, 301 dipnot, PDF (165 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Eski eksik ve harekesiz metin yenilendi. Hocaya sorulacaklar: `tools/medreseler/serh/DEVAM-SAFSALAT.md`. `medreseler-veri.js?v=37`, `medreseler.js?v=40`.
-- **Açık iş:** `medreseler-veri.js` pesantren satırında kitap 2. sınıftadır; Lirboyo'nun kendi listesinde ibtidâiyye 4. sınıftadır (mukaddimede böyle yazılı). Listenin tamamı kaymış görünüyor; kullanıcıya soruldu, düzeltilmedi.
+- **Açık iş:** `medreseler-veri.js` pesantren satırında kitap 2. sınıftadır; Lirboyo'nun kendi listesinde ibtidâiyye 4. sınıftadır (mukaddimede böyle yazılı). Listenin tamamı kaymış görünüyor; 27 Aralık 2026'da düzeltildi (v1178).
 
 ## Lâmiyyetü'l-ef'âl (26 Aralık 2026, sw v1162)
 - 114 beyit, 35 ünite, 232 dipnot, PDF (199 sayfa); rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Hocaya sorulacaklar: `tools/medreseler/kaynak/lamiye-notlar.txt` ve `tools/medreseler/serh/DEVAM-LAMIYE.md`. `medreseler-veri.js?v=36`, `medreseler.js?v=39`.
@@ -180,7 +187,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **17 Aralık 2026 (2):** Telefonda takılma düzeltmeleri: (1) Medrese, İhtisas, Arapça, Farsça, İngilizce ve Çocuk sayfaları yeni sürüm gelince kullanırken aniden yenilenmez; açılışın ilk 10 sn'sinde ya da uygulamadan çıkılınca yenilenir (ana sayfadaki gibi). (2) `sw.js` güncelleme indirmesi 4 sn sonra başlar ve aynı anda 2 dosya iner (önce 5), açık sayfanın verisi beklemez. (3) `hesap.js` Firebase'i ekran çizilip telefon boşa çıkınca yükler. Kitap rafı: son açılan 3 kitap rafın başında "↺ Son açtığın" olarak durur (`localStorage mihrab.rafSon`); "Tümü" listesinde bölümlere atlayan düğmeler.
 
 ## Dünya Medreseleri (23 Aralık 2026)
-- **`medreseler.html`** (Medrese ana sayfasında "Sıra kitapları" kartı; `medreseler.js` + `medreseler-veri.js`): 11 medrese geleneğinin **gerçek süresine göre** bütün yılları (Deobend, Pakistan, Pondok 8; Nedve 9; Ezher 6; Pesantren/Lirboyo 12; Kum–Necef 10 pâye; Doğu, Mahzara, Fas, Karadeniz'de yıl olmadığı için basamak), 298 kitap. Sekmeler: Medreseler · Oku · Çalışmam · Karşılaştır.
+- **`medreseler.html`** (Medrese ana sayfasında "Sıra kitapları" kartı; `medreseler.js` + `medreseler-veri.js`): 15 medrese geleneğinin **gerçek süresine göre** bütün yılları (Deobend, Pakistan, Pondok 8; Nedve 9; Ezher 6; Pesantren/Lirboyo 12; Kum–Necef 10 pâye; Doğu, Mahzara, Fas, Karadeniz'de yıl olmadığı için basamak), 298 kitap. Sekmeler: Medreseler · Oku · Çalışmam · Karşılaştır.
 - **Veri (`medreseler-veri.js`):** `K` kitap künyeleri (bağ: `c` Medrese kitabı, `p` İhtisas PDF kaydı, `f` Fıkıh kütüphanesi, `u` başka sayfa, `t:1` künyesi teyit bekliyor), `M` medreseler ve sınıfları, `TELIF` metni konmayacaklar, `DIS` dışarıda bulunan baskılar, `OKU` sayfa içi metinlerin bölüm sayısı. Ortak kitap bir kez yazılır, bütün medreselerde aynı kayıt açılır.
 - **Metinler:** `data/medreseler/metin/<kitap>.json` = `[[başlık, [paragraf…]], …]`, `~a~b` = beyit; büyük kitaplarda `[başlık, parça no]` ve `<kitap>-<parça>.json`. Kaynak OpenITI; `tools/medreseler/indir.py` (kimlikler) → `cevir.py`. Yeni metin eklenince `OKU` sayısı ve `?v=` artırılır.
 - **Çalışma alanı:** Oku (kelimeye dokununca `data/roman/sozluk_ar.json` + `arkok.js`; işaret, kelime listesi), Ezberle (%25–100 gizleme), Sına (metnin kendisinden boşluk/beyit soruları). Telefonda tek kayıt: `localStorage medreseler`.
