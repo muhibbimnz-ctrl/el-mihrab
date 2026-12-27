@@ -488,55 +488,55 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-214 | Vakıfta pay, gelir, velâyet, değiştirme ve ebedîlik şartları | 2/567–569 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-215 | Menkul malın vakfı | 2/569–571 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-216 | Vakfın korunması, imarı, eskiyeni ve kiraya verilmesi | 2/571–572 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 3-001 | Kerâhiyetin mânâsı ve yemenin hükümleri | 3/3–5 | evet | yapıldı (27.12) | yapılmadı |
-| 3-002 | Altın ve gümüşün kullanılması | 3/5–7 | evet | yapıldı (27.12) | yapılmadı |
-| 3-003 | Altın çivi ve diş, demir ve taş yüzük, giyinmenin hükmü | 3/7–9 | evet | yapıldı (27.12) | yapılmadı |
-| 3-004 | İpek giymenin hükmü | 3/9–12 | evet | yapıldı (27.12) | yapılmadı |
-| 3-005 | Bakmanın hükümleri: avretin sınırı | 3/12–16 | evet | yapıldı (27.12) | yapılmadı |
-| 3-006 | Eşlerin birbirine bakması, dokunma, azil | 3/16–18 | evet | yapıldı (27.12) | yapılmadı |
-| 3-007 | İstibrâ ve iki kız kardeş cariye | 3/18–20 | evet | yapıldı (27.12) | yapılmadı |
-| 3-008 | Öpme, kucaklaşma, musafaha ve eğilme | 3/20–22 | evet | yapıldı (27.12) | yapılmadı |
-| 3-009 | Bazı satışlar, hayvanları iğdiş etmek, cariyenin yolculuğu | 3/22–23 | evet | yapıldı (27.12) | yapılmadı |
-| 3-010 | Oyun ve şarkı: tavla, satranç, eğlence | 3/23–25 | evet | yapıldı (27.12) | yapılmadı |
-| 3-011 | Karaborsacılık ve fiyat koymak | 3/25–27 | evet | yapıldı (27.12) | yapılmadı |
-| 3-012 | Muâmelelerde ve dinî işlerde haberin kabulü | 3/27–28 | evet | yapıldı (27.12) | yapılmadı |
-| 3-013 | Mushafın süslenmesi, mescide giriş, gayrimüslimi ziyaret | 3/28–30 | evet | yapıldı (27.12) | yapılmadı |
-| 3-014 | Dua lafızları, tedavi, münkerden sakındırma, hamam | 3/30–31 | evet | yapıldı (27.12) | yapılmadı |
-| 3-015 | Kabir, hilâl, gebelik ve ilim öğrenmek | 3/31–33 | evet | yapıldı (27.12) | yapılmadı |
-| 3-016 | Kazanç, harcama ve dilenme | 3/33–35 | evet | yapıldı (27.12) | yapılmadı |
-| 3-017 | Zikrin yeri, sahte vecd ve zalimlerin hediyesi | 3/35–37 | evet | yapıldı (27.12) | yapılmadı |
-| 3-018 | Fıtrat sünnetleri, yarış ve atıcılık | 3/37–39 | evet | yapıldı (27.12) | yapılmadı |
-| 3-019 | Elbise renkleri ve sarık | 3/39–41 | evet | yapıldı (27.12) | yapılmadı |
-| 3-020 | Kur’an okuma âdabı, gıybet ve yalan | 3/41–43 | evet | yapıldı (27.12) | yapılmadı |
-| 3-021 | Selâm ve aksırana dua | 3/43–43 | evet | yapıldı (27.12) | yapılmadı |
-| 3-022 | Şarap ve tılâ | 3/44–46 | evet | yapıldı (27.12) | yapılmadı |
-| 3-023 | Helâl içecekler ve fetva | 3/46–50 | evet | yapıldı (27.12) | yapılmadı |
-| 3-024 | Şarabın sirkeye dönüşmesi, kaplar ve şarap tortusu | 3/50–53 | evet | yapıldı (27.12) | yapılmadı |
-| 3-025 | Boğazlamanın yeri ve kesilen damarlar | 3/54–56 | evet | yapıldı (27.12) | yapılmadı |
-| 3-026 | Kesim aletleri ve kesimin mekruhları | 3/56–58 | evet | yapıldı (27.12) | yapılmadı |
-| 3-027 | Kesen kimsede aranan şartlar | 3/59–60 | evet | yapıldı (27.12) | yapılmadı |
-| 3-028 | Besmeleyi terk etmek | 3/60–62 | evet | yapıldı (27.12) | yapılmadı |
-| 3-029 | Besmeleye başka söz eklemek, nahr ve zebh | 3/62–64 | evet | yapıldı (27.12) | yapılmadı |
-| 3-030 | Yabanileşen hayvan ve ana karnındaki yavru | 3/64–65 | evet | yapıldı (27.12) | yapılmadı |
-| 3-031 | Yırtıcılar, haşerat, eşek ve at eti | 3/66–67 | evet | yapıldı (27.12) | yapılmadı |
-| 3-032 | Sırtlan, Arap tavşanı ve deniz hayvanları | 3/67–70 | evet | yapıldı (27.12) | yapılmadı |
-| 3-033 | Karga, keler, tavşan ve pislik yiyen hayvan | 3/70–72 | evet | yapıldı (27.12) | yapılmadı |
-| 3-034 | Kurbanın mahiyeti, ortaklık ve vâcip olması | 3/73–74 | evet | yapıldı (27.12) | yapılmadı |
-| 3-035 | Kurban kesmenin vakti | 3/74–76 | evet | yapıldı (27.12) | yapılmadı |
-| 3-036 | Kurbanlık hayvan ve ortaklardan birinin ölmesi | 3/76–78 | evet | yapıldı (27.12) | yapılmadı |
-| 3-037 | Kurban eti, derisi ve kesenin değişmesi | 3/78–80 | evet | yapıldı (27.12) | yapılmadı |
-| 3-038 | Av hayvanıyla avlanmanın şartları | 3/81–83 | evet | yapıldı (27.12) | yapılmadı |
-| 3-039 | Av hayvanının eğitilmesi ve ok atmak | 3/83–85 | evet | yapıldı (27.12) | yapılmadı |
-| 3-040 | Ava diri yetişmek ve ağırlıkla ölen av | 3/85–87 | evet | yapıldı (27.12) | yapılmadı |
-| 3-041 | Kışkırtma, kesilen uzuv ve iki avcı | 3/87–88 | evet | yapıldı (27.12) | yapılmadı |
-| 3-042 | Buluntu çocuk: alınması, hürriyeti ve nesebi | 3/89–92 | evet | yapıldı (27.12) | yapılmadı |
-| 3-043 | Buluntu çocuğun malı ve bulanın yetkisi | 3/92–92 | evet | yapıldı (27.12) | yapılmadı |
-| 3-044 | Buluntu mal: emanet olması ve şahit tutmak | 3/93–94 | evet | yapıldı (27.12) | yapılmadı |
-| 3-045 | Buluntu malın ilan edilmesi | 3/94–96 | evet | yapıldı (27.12) | yapılmadı |
-| 3-046 | Sahibinin gelmesi ve buluntuya harcanan nafaka | 3/96–97 | evet | yapıldı (27.12) | yapılmadı |
-| 3-047 | Alâmetle teslim, faydalanma ve hayvan bulmak | 3/97–99 | evet | yapıldı (27.12) | yapılmadı |
-| 3-048 | Kaçak kölenin geri getirilmesi | 3/99–102 | evet | yapıldı (27.12) | yapılmadı |
-| 3-049 | Mefkūd | 3/103–105 | evet | yapıldı (27.12) | yapılmadı |
+| 3-001 | Kerâhiyetin mânâsı ve yemenin hükümleri | 3/3–5 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-002 | Altın ve gümüşün kullanılması | 3/5–7 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-003 | Altın çivi ve diş, demir ve taş yüzük, giyinmenin hükmü | 3/7–9 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-004 | İpek giymenin hükmü | 3/9–12 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-005 | Bakmanın hükümleri: avretin sınırı | 3/12–16 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-006 | Eşlerin birbirine bakması, dokunma, azil | 3/16–18 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-007 | İstibrâ ve iki kız kardeş cariye | 3/18–20 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-008 | Öpme, kucaklaşma, musafaha ve eğilme | 3/20–22 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-009 | Bazı satışlar, hayvanları iğdiş etmek, cariyenin yolculuğu | 3/22–23 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-010 | Oyun ve şarkı: tavla, satranç, eğlence | 3/23–25 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-011 | Karaborsacılık ve fiyat koymak | 3/25–27 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-012 | Muâmelelerde ve dinî işlerde haberin kabulü | 3/27–28 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-013 | Mushafın süslenmesi, mescide giriş, gayrimüslimi ziyaret | 3/28–30 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-014 | Dua lafızları, tedavi, münkerden sakındırma, hamam | 3/30–31 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-015 | Kabir, hilâl, gebelik ve ilim öğrenmek | 3/31–33 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-016 | Kazanç, harcama ve dilenme | 3/33–35 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-017 | Zikrin yeri, sahte vecd ve zalimlerin hediyesi | 3/35–37 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-018 | Fıtrat sünnetleri, yarış ve atıcılık | 3/37–39 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-019 | Elbise renkleri ve sarık | 3/39–41 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-020 | Kur’an okuma âdabı, gıybet ve yalan | 3/41–43 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-021 | Selâm ve aksırana dua | 3/43–43 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-022 | Şarap ve tılâ | 3/44–46 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-023 | Helâl içecekler ve fetva | 3/46–50 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-024 | Şarabın sirkeye dönüşmesi, kaplar ve şarap tortusu | 3/50–53 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-025 | Boğazlamanın yeri ve kesilen damarlar | 3/54–56 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-026 | Kesim aletleri ve kesimin mekruhları | 3/56–58 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-027 | Kesen kimsede aranan şartlar | 3/59–60 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-028 | Besmeleyi terk etmek | 3/60–62 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-029 | Besmeleye başka söz eklemek, nahr ve zebh | 3/62–64 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-030 | Yabanileşen hayvan ve ana karnındaki yavru | 3/64–65 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-031 | Yırtıcılar, haşerat, eşek ve at eti | 3/66–67 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-032 | Sırtlan, Arap tavşanı ve deniz hayvanları | 3/67–70 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-033 | Karga, keler, tavşan ve pislik yiyen hayvan | 3/70–72 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-034 | Kurbanın mahiyeti, ortaklık ve vâcip olması | 3/73–74 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-035 | Kurban kesmenin vakti | 3/74–76 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-036 | Kurbanlık hayvan ve ortaklardan birinin ölmesi | 3/76–78 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-037 | Kurban eti, derisi ve kesenin değişmesi | 3/78–80 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-038 | Av hayvanıyla avlanmanın şartları | 3/81–83 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-039 | Av hayvanının eğitilmesi ve ok atmak | 3/83–85 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-040 | Ava diri yetişmek ve ağırlıkla ölen av | 3/85–87 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-041 | Kışkırtma, kesilen uzuv ve iki avcı | 3/87–88 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-042 | Buluntu çocuk: alınması, hürriyeti ve nesebi | 3/89–92 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-043 | Buluntu çocuğun malı ve bulanın yetkisi | 3/92–92 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-044 | Buluntu mal: emanet olması ve şahit tutmak | 3/93–94 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-045 | Buluntu malın ilan edilmesi | 3/94–96 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-046 | Sahibinin gelmesi ve buluntuya harcanan nafaka | 3/96–97 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-047 | Alâmetle teslim, faydalanma ve hayvan bulmak | 3/97–99 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-048 | Kaçak kölenin geri getirilmesi | 3/99–102 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 3-049 | Mefkūd | 3/103–105 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 3-050 | Kadılığın şartları, fısk ve rüşvet | 3/106–108 | evet | yapılmadı | yapılmadı |
 | 3-051 | Kadılığı istemek ve üstlenmek | 3/108–111 | evet | yapılmadı | yapılmadı |
 | 3-052 | Görevi devralmak, yetim malı ve kadının bilgisi | 3/111–112 | evet | yapılmadı | yapılmadı |
