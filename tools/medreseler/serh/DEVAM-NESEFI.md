@@ -5,12 +5,12 @@
 Kullanıcı kitabın bütünüyle bitip ikinci okumadan sonra yayınlanmasını istedi; öyle yapıldı.
 
 ## Kalınan yer
-Bütün sûreler tercüme edildi: 502 ünite, 6236 âyet, 481.980 Arapça ve 544.968 tercüme kelimesi, 2495 dipnot, hata 0. Her ünitede kaynaklı izah vardır.
+Bütün sûreler tercüme edildi: 502 ünite, 6236 âyet, 481.980 Arapça ve 544.968 tercüme kelimesi, 2527 dipnot, hata 0. Her ünitede kaynaklı izah vardır.
 - Birinci okuma (Arapça–tercüme karşılaştırması) bütün sûrelerde yapıldı; Bakara 1–22 dahil.
 - İkinci okuma (baştan sona yalnız Türkçe) bütün kitapta yapıldı; bulunan imlâ, terim ve cümle hataları düzeltildi. Kitabı bir hoca görmedi.
 - 1–19. cüzlerin bir kısmının ilk tercümesi yardımcı ajanlarca yazıldı, sonra Arapçasıyla okunup düzeltildi. **Kullanıcının kararı: iş tek başına yapılır; yardımcı ajan açılmaz.**
 - Site kaydı ve 17 PDF `main`'dedir (sw v1187). Eski Arapça metin (`nesefiar`) kaldırıldı, okuma kaydı `medreseler.js` > `D.nsg` ile yeni ünitelere taşınır.
-Hocaya sorular: `kaynak/nesefi/HOCAYA-SORULAR.md` (sûre notlarındaki `SORU:` satırlarından). Bağlayıcı kılavuz `YAZIM.md`. Bir hoca görmedi.
+Hocaya bırakılan 39 soru kaynaklardan arandı (v1189): 29 cevaplandı, 10'unun bir kısmı açık. Çizelge: `kaynak/nesefi/HOCAYA-SORULAR.md`; sûre notlarındaki `SORU:` satırları eski hâlidir. Bağlayıcı kılavuz `YAZIM.md`. Bir hoca görmedi.
 Bir ünite değişince: `KAY=… python3 tools/medreseler/kaynak/nesefi/kur.py` (veriyi yazar), sonra o cildin PDF'i.
 
 ## Ciltler (`nesefi_pdf.py` > `CILT`; `medreseler-veri.js` > `TEF.nesefi` ile aynı sıra)

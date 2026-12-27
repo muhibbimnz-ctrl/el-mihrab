@@ -10,8 +10,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Tahâret, namaz, zekât, oruç ve hac: 95 ünite, 1625 dipnot, 394 soru, 380 temrin, PDF (1104 sayfa). Metin (el-Muhtâr) ve şerh (el-İhtiyâr) iki renk, ikisinin de tam tercümesi var; Arapçası dijital nüshalardan karşılaştırılıp harekelendi. Hadislerin tahrîci İbn Kutluboğa'nın et-Ta'rîf'inden, fetvaya esas görüş et-Tashîh ve Reddü'l-muhtâr'dan. İki okuması yapıldı. Bir hoca görmedi.
 - Kitap basılı beş cüzüne göre yayımlanır; kalan dört cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`. `medreseler-veri.js?v=59`, `medreseler.js?v=54`.
 
+## Tefsîrü'n-Nesefî, 39 soru (27 Aralık 2026, sw v1189)
+- İkinci okumadan hocaya kalan 39 soru kaynaklardan arandı: 29'u cevaplandı, 10'unun bir kısmı açık kaldı. 4:22 ve 4:102'de Arapça metin nüshalara göre düzeltildi, ilgili tercüme ve izahlar yenilendi (3-8. ciltlerin PDF'i de). Hoca onayı değildir. Çizelge: `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`. `medreseler.js?v=55`.
+
 ## Tefsîrü'n-Nesefî, bütün kitap (27 Aralık 2026, sw v1187)
-- 502 ünite, 6236 âyet, 2495 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. İki okuması (Arapçasıyla karşılaştırma + baştan sona Türkçe) yapıldı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
+- 502 ünite, 6236 âyet, 2527 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. İki okuması (Arapçasıyla karşılaştırma + baştan sona Türkçe) yapıldı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
 - Eski 475 bölümlük Arapça metin (`nesefiar`) kaldırıldı; okuma kaydı yeni ünitelere bir defada taşınır (`D.nsg`). Durum: `tools/medreseler/serh/DEVAM-NESEFI.md`. `medreseler-veri.js?v=58`, `medreseler.js?v=53`.
 
 ## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)

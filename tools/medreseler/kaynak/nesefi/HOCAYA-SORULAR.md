@@ -10,7 +10,7 @@ Nüshalar için: "beşi" elimizdeki dijital metinlerdir (Şâmile, OpenITI ve be
 |---|---|---|---|
 | 2 | 3:19 | İkinci kısım Ebü'ş-Şeyh'in İbn Mes‘ûd rivayetidir, râvisi Ömer b. Muhtâr çok zayıftır. İzaha eklendi. | Irâkī 1/399 |
 | 3 | 3:27 | "كما تكونون" hadisi Kudâî'dedir, zayıftır. Kanaat sözü Sa‘lebî'de yakın lafızla, senetsizdir. | Zeylaî 1/183, Sa‘lebî 3/43 |
-| 4 | 3:28 | التقدير ve وقيل üç nüshada vardır; metin doğru, dokunulmadı. | nüshalar |
+| 4 | 3:37, 3:75 | التقدير ve وقيل üç nüshada vardır; metin doğru, dokunulmadı. | nüshalar |
 | 5 | 3:37 | İki görüş de vardır: Kurtubî kız kardeşi, Tîbî teyzeyi destekler. İzaha eklendi. | Kurtubî 11/79, Tîbî 4/86 |
 | 7 | 3:159 | Zeylaî'nin düzeltmesi izahta zaten vardı; değişiklik gerekmedi. | Zeylaî |
 | 8 | 3:161 | Okuyuş İbn Kesîr, Ebû Amr ve Âsım'ındır; Hafs, Âsım'ın râvisidir. İzah yazıldı. | Teysîr 7/338 |
@@ -49,6 +49,6 @@ Nüshalar için: "beşi" elimizdeki dijital metinlerdir (Şâmile, OpenITI ve be
 | 25 | 6:112 | Yakın söz Mâlik b. Dînâr'dandır (Teysîr 11/184). | Metindeki lafızla hadis bulunamadı. |
 | 26 | 6:146 | Beş nüshada da نشكر yazılıdır. Mânâsı izahta açıklandı. | Açıklama sözün gelişindendir, kaynaktan değildir. |
 | 27 | 6:153 | Dihlevî (Lemaât 1/488) altışar çizgiyi yalnız Medârik'te gördüğünü söyler; izaha yazıldı. | Müellifin kaynağı bilinmiyor. |
-| 28 | 6:165 | Yetmiş bin rivayeti Vâhidî'dedir (Vasît 2/250), sahâbîsi anılmaz. | Sıhhati hakkında hüküm bulunamadı. |
+| 28 | 6:165 | Yetmiş bin rivayeti Vâhidî'dedir (Vasît 2/251), sahâbîsi anılmaz. | Sıhhati hakkında hüküm bulunamadı. |
 | 30 | 9:7 | Keşşâf'ta da aynıdır; Tîbî açıklama yapmaz. | Mânâ sözün gelişinden verildi. |
 | 34 | 9:40 | Sa‘lebî 5/48 duayı senetsiz nakleder; izaha yazıldı. | Senetli rivayeti bulunamadı. |
