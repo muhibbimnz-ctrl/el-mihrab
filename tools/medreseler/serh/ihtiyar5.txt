@@ -1,178 +1,267 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 1-011
-## بَابُ التَّيَمُّمِ: مَنْ يَجُوزُ لَهُ وَبِمَ يَجُوزُ | Teyemmüm: kime câizdir, ne ile yapılır
-g: Teyemmüm, su kullanılamadığında abdest ve guslün yerine geçer. Bu ünitede teyemmümü câiz kılan özürler, toprak cinsi ve niyet anlatılır.
-bs: Mânâsı ve delili
-p: (بَابُ التَّيَمُّمِ) وَهُوَ فِي اللُّغَةِ مُطْلَقُ الْقَصْدِ، قَالَ الشَّاعِرُ: وَلَا أَدْرِي إِذَا يَمَّمْتُ أَرْضًا...
-p: أُرِيدُ الْخَيْرَ أَيُّهُمَا يَلِينِي وَفِي الشَّرْعِ قَصْدُ الصَّعِيدِ الطَّاهِرِ وَاسْتِعْمَالُهُ بِصِفَةٍ مَخْصُوصَةٍ لِإِقَامَةِ الْقُرْبَةِ، وَسَبَبُ وُجُوبِهِ مَا هُوَ سَبَبُ وُجُوبِ الْوُضُوءِ، وَشَرْطُ جَوَازِهِ الْعَجْزُ عَنِ اسْتِعْمَالِ الْمَاءِ لِأَنَّهُ خَلَفُ الْوُضُوءِ، فَلَا يُشْرَعُ مَعَهُ، وَالْأَصْلُ فِي جَوَازِ التَّيَمُّمِ قَوْله تَعَالَى: ﴿فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا﴾ وَقَوْلُهُ ﷺ: «التَّيَمُّمُ كَافِيكَ وَلَوْ إِلَى عَشْرِ حِجَجٍ مَا لَمْ تَجِدِ الْمَاءَ».
-t: {Teyemmüm bâbı.} Teyemmüm lügatte mutlak olarak kastetmektir. Şair demiştir ki: “Bilmem ki bir yere yöneldiğimde…
-t: ¶hayrı isterken, ikisinden hangisi beni bulacak?” Şeriatta ise temiz toprağı kastetmek ve onu Allah’a yakınlık işini yerine getirmek için belli bir şekilde kullanmaktır. Vâcip olma sebebi, abdestin vâcip olma sebebidir. Câiz olmasının şartı su kullanmaktan âciz olmaktır. Çünkü teyemmüm abdestin yerine geçer, onunla birlikte meşrû olmaz. Teyemmümün câiz oluşunda asıl, Allah Teâlâ’nın “Su bulamazsanız temiz bir toprağa teyemmüm edin” sözü ile Hz. Peygamber’in “Su bulamadıkça on yıl bile olsa teyemmüm sana yeter” sözüdür.
-k: Teyemmüm bu ümmete mahsus bir kolaylıktır.[^1] Beyitteki “yöneldiğimde” (يممت) kelimesi teyemmümle aynı köktendir; şerh onu lügat mânâsına delil getirir.[^1]
-kd: Teyemmümün rüknü ikidir: iki vuruş ve yüz ile kolların tamamını meshetmek. Vuruşların rükün sayılması esah ve daha ihtiyatlı olan görüştür.[^2]
-dk: “Teyemmüm sana yeter” lafzıyla hadis bulunamamıştır. Ebû Dâvûd ve Tirmizî’de Ebû Zer hadisi “Temiz toprak, su bulamadıkça on yıl bile olsa müslümanın abdestidir” şeklindedir. İbn Kutluboğa’ya göre şârih iki rivayeti mânâsıyla birleştirmiş olabilir.[^3]
-or: 4:43 | فلم تجدوا ماء فتيمموا صعيدا طيبا | Teyemmüm, suyu bulamama şartına bağlanmıştır.
-hd: tirmidhi | إِنَّ الصَّعِيدَ الطَّيِّبَ طَهُورُ الْمُسْلِمِ وَإِنْ لَمْ يَجِدِ الْمَاءَ عَشْرَ سِنِينَ | Ebû Zer’in rivayetidir. Tirmizî “hasen sahih” demiştir. Devamında su bulununca tene değdirilmesi emredilir.
-ky: رد 1/229 | teyemmümün bu ümmete mahsus oluşu; lügat mânâsı
-ky: رد 1/230 | teyemmümün rükünleri
-ky: عر 1/66 | hadisin lafzı
-bs: Teyemmümü câiz kılan özürler
-p: قَالَ: (مَنْ لَمْ يَقْدِرْ عَلَى اسْتِعْمَالِ الْمَاءِ لِبُعْدِهِ مِيلًا أَوْ لِمَرَضٍ ‹ف› أَوْ بَرْدٍ ‹ف› أَوْ خَوْفِ عَدُوٍّ أَوْ عَطَشٍ أَوْ عَدَمِ آلَةٍ) يَسْتَقِي بِهَا، (يَتَيَمَّمُ بِمَا كَانَ مِنْ أَجْزَاءِ الْأَرْضِ كَالتُّرَابِ وَالرَّمْلِ وَالْجِصِّ ‹ف› ‹س› وَالْكُحْلِ ‹ف› ‹س›) أَمَّا بَعْدَ الْمَاءِ فَلِقَوْلِهِ تَعَالَى: ﴿فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا﴾، وَأَمَّا التَّقْدِيرُ بِالْمِيلُ فَلِمَا يَلْحَقُهُ مِنَ الْحَرَجِ بِذَهَابِهِ إِلَيْهِ وَإِيَابِهِ،
-p: وَالْمِيلُ: ثُلُثُ فَرْسَخٍ، وَأَمَّا الْمَرَضُ فَلِلْآيَةِ، وَسَوَاءٌ خَافَ ازْدِيَادَ الْمَرَضِ أَوْ طُولَهُ، أَوْ خَافَ مِنْ بَرْدِ الْمَاءِ أَوْ مِنَ التَّحْرِيكِ لِلِاسْتِعْمَالِ؛ لِأَنَّ الْآيَةَ لَا تُفَصِّلُ، وَكَذَلِكَ الصَّحِيحُ إِذَا خَافَ الْمَرَضَ مِنِ اسْتِعْمَالِ الْمَاءِ الْبَارِدِ لِمَا فِيهِ مِنَ الْحَرَجِ، وَيَسْتَوِي فِيهِ الْمِصْرُ وَخَارِجُهُ.
-p: وَقَالَا: لَا يَجُوزُ التَّيَمُّمُ فِي الْمِصْرِ؛ لِأَنَّ الْغَالِبَ قُدْرَتُهُ عَلَى الْمَاءِ الْمُسَخَّنِ. قُلْنَا: لَا نُسَلِّمُ ذَلِكَ فِي حَقِّ الْغَرِيبِ الْفَقِيرِ، عَلَى أَنَّ الْكَلَامَ عِنْدَ عَدَمِ الْقُدْرَةِ فَيَكُونُ عَاجِزًا فَيَتَيَمَّمُ بِالنَّصِّ، وَكَذَلِكَ لَوْ حَالَ بَيْنَهُ وَبَيْنَ الْمَاءِ عَدُوٌّ أَوْ سَبْعٌ لِأَنَّهُ عَادِمٌ حَقِيقَةً، وَكَذَلِكَ إِنْ كَانَ مَعَهُ مَاءٌ وَيَخَافُ الْعَطَشَ لَوِ اسْتَعْمَلَهُ فَإِنَّهُ يَتَيَمَّمُ،
-p: لِأَنَّهُ عَادِمٌ حُكْمًا، إِمَّا لِخَوْفِ الْهَلَاكِ، أَوْ لِأَنَّهُ مَشْغُولٌ بِالْأَهَمِّ فَصَارَ عَادِمًا، وَكَذَلِكَ إِذَا كَانَ عَلَى بِئْرٍ وَلَيْسَ مَعَهُ مَا يَسْتَقِي بِهِ لِأَنَّهُ عَادِمٌ أَيْضًا حُكْمًا، وَيَتَيَمَّمُ بِمَا كَانَ مِنْ أَجْزَاءِ الْأَرْضِ لِقَوْلِهِ تَعَالَى: ﴿صَعِيدًا طَيِّبًا﴾ وَالصَّعِيدُ: مَا يَصْعَدُ عَلَى وَجْهِ الْأَرْضِ لُغَةً، وَالطَّيِّبُ: الطَّاهِرُ، وَحَمْلُهُ عَلَى ذَلِكَ أَوْلَى مِنْ حَمْلِهِ عَلَى الْمَنْبَتِ؛
-t: Müellif dedi ki: {Bir mil uzak olduğu için, hastalık ‹ف›, soğuk ‹ف›, düşman korkusu, susuzluk veya} su çekecek {âlet bulunmaması sebebiyle suyu kullanamayan kimse, yerin parçalarından olan toprak, kum, alçı ‹ف› ‹س› ve sürme taşı ‹ف› ‹س› gibi bir şeyle teyemmüm eder.} Suyun uzak olması özürdür; çünkü Allah Teâlâ “Su bulamazsanız teyemmüm edin” buyurmuştur. Uzaklığın bir mille takdir edilmesi, suya gidip dönmekte karşılaşacağı sıkıntı sebebiyledir.
-t: ¶Mil, fersahın üçte biridir. Hastalık, âyet sebebiyle özürdür. Hastalığın artmasından veya uzamasından korkması, suyun soğukluğundan veya onu kullanmak için kımıldamaktan korkması birdir; çünkü âyet ayırmaz. Sağlam kimse de soğuk su kullanınca hastalanmaktan korkarsa böyledir; çünkü bunda sıkıntı vardır. Bunda şehir ile şehrin dışı birdir.
-t: ¶İkisi der ki: Şehirde soğuk sebebiyle teyemmüm câiz değildir; çünkü orada çoğunlukla ısıtılmış su bulabilir. Biz deriz ki: Fakir yabancı hakkında bunu kabul etmeyiz. Zaten söz, gücün bulunmadığı hâl üzerinedir; o hâlde kişi âcizdir, nasla teyemmüm eder. Kendisiyle su arasına düşman veya yırtıcı hayvan girerse de böyledir; çünkü su gerçekten yok demektir. Yanında su olup kullanınca susuz kalmaktan korkarsa da teyemmüm eder;
-t: ¶çünkü su hükmen yoktur. Ya helâk olmaktan korkar yahut su daha mühim bir işe ayrılmıştır, bu yüzden yok gibidir. Bir kuyunun başında olup yanında su çekecek bir şey bulunmazsa da böyledir; onun için de su hükmen yoktur. Yerin parçalarından olan şeyle teyemmüm eder; çünkü Allah Teâlâ “temiz bir saîd” buyurmuştur. Saîd lügatte yeryüzüne çıkmış olandır, tayyib de temiz olandır. Kelimeyi buna yormak, “bitki bitiren” mânâsına yormaktan evlâdır;
-k: **Harfler.** ‹ف› hastalık: **Şâfiî** ayrılır; ‹ف› soğuk: **Şâfiî** ayrılır; ‹ف› alçı: **Şâfiî** ayrılır; ‹س› alçı: **Ebû Yûsuf** ayrılır; ‹ف› sürme taşı: **Şâfiî** ayrılır; ‹س› sürme taşı: **Ebû Yûsuf** ayrılır.
-k: Şâfiî’ye göre hastalıkta ölüm veya uzuv kaybı korkusu aranır. Hanefîler âyetin zâhirini alır. Ayrıca suyun fiyatının artması bile teyemmümü mubah kılarken hastalığın artması bundan daha ağır bir zarardır.[^1]
-k: “İkisi” burada Ebû Yûsuf ile Muhammed’dir. Ayrılık, cünübün şehirde soğuktan korkması hakkındadır. Hastalığın artması korkusunda, şehirde olmakla dışarıda olmak arasında fark yoktur.[^2]
-kd: Fetvaya esas metin Ebû Hanîfe’nin sözüdür, fakat şartı açıklanır: Kişinin hamam ücreti ve onu ısıtacak bir şey bulunmamalıdır.[^3] Hastalığın artacağı, ağır basan kanaatle veya mahir bir müslüman hekimin sözüyle bilinir. Kendisine abdest aldıracak birini, emsal ücretle de olsa bulursa mezhebin zâhirine göre teyemmüm etmez.[^4]
-kd: Mil dört bin arşındır; kişi şehirde mukim olsa da su bir mil uzaksa teyemmüm eder.[^4] Vaktin çıkmasından korkmak ise özür değildir; bakılan mesafedir.[^5]
-kd: Susuzluk korkusunda yol arkadaşının ve köpeğinin susuzluğu da sayılır. Korku bir insanın tehdidinden doğmuşsa namaz teyemmümle kılınır, sonra iade edilir.[^6]
-or: 5:6 | وان كنتم مرضي او علي سفر | Hastalık ayrıca söylenmiştir; “artan”, “uzayan” diye bir ayrım yapılmamıştır.
-ky: هن 1/27 | hastalıkta Şâfiî’nin şartı
-ky: بد 1/48 | şehirde soğuk meselesi
-ky: رد 1/234 | soğuk özrünün şartı
-ky: رد 1/233 | milin ölçüsü; hekimin sözü; yardımcı bulmak
-ky: بد 1/55 | vakit değil mesafe
-ky: رد 1/235 | susuzluk ve tehdit
-bs: Toprak cinsi ve niyet
-p: لِأَنَّ الْمُرَادَ مِنَ الْآيَةِ التَّطْهِيرُ لِقَوْلِهِ تَعَالَى: ﴿وَلَكِنْ يُرِيدُ لِيُطَهِّرَكُمْ﴾ فَكَانَ إِرَادَةُ الطَّاهِرِ أَلْيَقُ، وَهُوَ حُجَّةٌ عَلَى أَبِي يُوسُفَ فِي التَّخْصِيصِ بِالتُّرَابِ وَالرَّمْلِ، وَعَلَى الشَّافِعِيِّ فِي التَّخْصِيصِ بِالتُّرَابِ لَا غَيْرَ بِنَاءً عَلَى أَنَّ الْمُرَادِ بِالطَّيِّبِ الْمَنْبَتُ؛ وَلِأَنَّ الطَّيِّبَ اسْمٌ مُشْتَرَكٌ بَيْنَ الطَّاهِرِ وَالْمَنْبَتِ وَالْحَلَالِ.
-p: وَإِرَادَةُ مَا ذَكَرْنَا أَوْلَى لِمَا بَيَّنَّا، ثُمَّ كَلُّ مَا لَا يَلِينُ وَلَا يَنْطَبِعُ بِالنَّارِ فَهُوَ مِنْ جِنْسِ الْأَرْضِ، وَكُلُّ مَا يَلِينُ وَيَنْطَبِعُ أَوْ يَحْتَرِقُ فَيَصِيرُ رَمَادًا لَيْسَ مِنْ جِنْسِ الْأَرْضِ؛ لِأَنَّ مِنْ طَبْعِ الْأَرْضِ أَنْ لَا تَلِينَ بِالنَّارِ. (وَلَا بُدَّ فِيهِ مِنَ الطَّهَارَةِ) لِمَا قَدَّمْنَا. (وَ) لَا بُدَّ مِنَ (النِّيَّةِ ‹ز›) وَهِيَ أَنْ يَنْوِيَ رَفْعَ الْحَدَثِ أَوِ اسْتِبَاحَةَ الصَّلَاةِ.
-p: وَقَالَ زُفَرُ: لَا تُشْتَرَطُ النِّيَّةُ كَالْوُضُوءِ. وَلَنَا أَنَّهُ مَأْمُورٌ بِالتَّيَمُّمِ وَهُوَ الْقَصْدُ، وَالْقَصْدُ: النِّيَّةُ فَلَا بُدَّ مِنْهَا، بِخِلَافِ الْوُضُوءِ فَإِنَّهُ مَأْمُورٌ بِغَسْلِ الْأَعْضَاءِ وَقَدْ وُجِدَ، ثُمَّ التُّرَابُ مُلَوَّثٌ وَمُغَبَّرٌ، وَإِنَّمَا يَصِيرُ مُطَهِّرًا ضَرُورَةَ إِرَادَةِ الصَّلَاةِ وَذَلِكَ بِالنِّيَّةِ بِخِلَافِ الْوُضُوءِ؛ لِأَنَّ الْمَاءَ مُطَهِّرٌ فِي نَفْسِهِ فَاسْتَغْنَى فِي وُقُوعِهِ طَهَارَةً عَنِ النِّيَّةِ، لَكِنْ يَحْتَاجُ إِلَيْهَا فِي وُقُوعِهِ عِبَادَةً وَقُرْبَةً.
-t: çünkü âyette istenen temizlemektir. Allah Teâlâ “Fakat sizi temizlemek istiyor” buyurmuştur; öyleyse “temiz” mânâsını kastetmek daha uygundur. Bu, teyemmümü toprak ve kuma has kılan Ebû Yûsuf’a ve “tayyib”den maksadın bitki bitiren olduğuna dayanarak yalnız toprağa has kılan Şâfiî’ye karşı delildir. Bir sebep de tayyib kelimesinin temiz, bitki bitiren ve helâl arasında müşterek (ortak) bir isim olmasıdır.
-t: ¶Açıkladığımız sebeple bizim söylediğimizi kastetmek evlâdır. Sonra, ateşle yumuşamayan ve şekil almayan her şey yer cinsindendir. Yumuşayıp şekil alan veya yanıp kül olan her şey yer cinsinden değildir. Çünkü ateşle yumuşamamak yerin tabiatındandır. {Onda temizlik de mutlaka bulunmalıdır}; önce söylediğimiz sebeple. {Niyet ‹ز› de} mutlaka gerekir; bu, hadesi kaldırmaya veya namazı mubah kılmaya niyet etmektir.
-t: ¶Züfer der ki: Abdest gibi teyemmümde de niyet şart değildir. Bizim delilimiz şudur: Kişi teyemmümle emredilmiştir, o da kastetmektir; kasıt niyettir, öyleyse niyet mutlaka gerekir. Abdest böyle değildir; orada uzuvları yıkamakla emredilmiştir, bu da bulunmuştur. Hem toprak kirletir ve tozlandırır; ancak namazı isteme zaruretiyle temizleyici olur, bu da niyetledir. Abdest böyle değildir; su kendiliğinden temizleyicidir. Bu yüzden abdest tahâret olmak için niyete muhtaç değildir; fakat ibadet ve Allah’a yakınlık olmak için ona muhtaçtır.
-k: **Harfler.** ‹ز› niyetin şart olması: **Züfer** ayrılır.
-k: Teyemmüm edilen şeyin üzerinde toz bulunması Ebû Hanîfe’ye göre şart değildir; düz bir taş yeter. Yalnız tozla teyemmüm, toprak varken de Ebû Hanîfe ile Muhammed’e göre câizdir; çünkü toz ince topraktır.[^1]
-kd: Fetva metni bu ölçüyü örneklerle açar: Dövülmüş veya yıkanmış taş, sıvalı duvar, sırsız çömlek ve taş külü ile teyemmüm câizdir. Gümüş ve cam gibi eriyip şekil alanla, inci, mercan ve ağaç külüyle câiz değildir. Toprağa başka şey karışmışsa çoğuna bakılır.[^2][^3][^4]
-kd: Teyemmümle namaz kılınabilmesi için niyet edilen şey, kendisi maksat olan ve temizliksiz helâl olmayan bir ibadet olmalıdır. Mescide girmek veya selâm almak için yapılan teyemmümle namaz kılınmaz. Kâfirin teyemmümü geçersizdir, abdesti geçerlidir; çünkü niyete ehil değildir.[^5][^6]
-dk: Hadesten mi cünüplükten mi temizlendiğini niyette ayırmak şart değildir; mezhebin sahih görüşü budur.[^1]
-or: 5:6 | ولكن يريد ليطهركم | Âyetin sonu maksadın temizlemek olduğunu söyler; “tayyib”in “temiz” diye anlaşılması buna dayandırılır.
-tb: Teyemmüm edilecek şey hakkında üç görüş
-| İmam | Neyle câizdir | “Tayyib”in mânâsı |
-| Ebû Hanîfe ve Muhammed | Yer cinsinden her temiz şey | Temiz |
-| Ebû Yûsuf | Toprak ve kum | Bitki bitiren; kum hadisle eklenir |
-| Şâfiî | Yalnız toprak | Bitki bitiren |
-ky: هن 1/28 | toz ve niyetin ayrılması
-ky: رد 1/239 | tozun şart olmaması; inci ve mercan
-ky: رد 1/240 | teyemmüm edilen ve edilmeyen şeyler
-ky: رد 1/241 | karışık toprak
-ky: رد 1/247 | niyet edilen ibadet
-ky: رد 1/248 | kâfirin teyemmümü
-oz: Teyemmümün şartı su kullanmaktan âciz olmaktır.
-oz: Suyun bir mil uzak olması, hastalık, soğuk, düşman, susuzluk ve âlet yokluğu birer özürdür.
-oz: Ateşte yumuşamayan ve kül olmayan şey yer cinsindendir; Ebû Hanîfe ile Muhammed’e göre onunla teyemmüm câizdir.
-oz: Teyemmümde niyet şarttır; Züfer bunu şart görmez.
-al: Hastanın yanında su var, fakat kullanınca hastalığı uzayacaksa teyemmüm eder mi? | Eder. Hastalığın artmasıyla uzaması birdir.
-al: Tozu bulunmayan temiz bir taşla teyemmüm olur mu? | Ebû Hanîfe’ye göre olur; toz şart değildir.
-al: Tahta masaya vurarak teyemmüm edilir mi? | Tahta yanıp kül olur, yer cinsinden değildir. Üzerinde belirgin toz varsa o tozla câiz olur.
-al: Biri başkasına öğretmek için teyemmüm etse onunla namaz kılabilir mi? | Kılamaz; hadesi kaldırmaya veya namazı mubah kılmaya niyet etmemiştir.
-s: Teyemmümü câiz kılan uzaklık ne kadardır? | Bir mil | Bir fersah | Üç günlük yol | Ezan sesinin duyulmadığı yer || Mil, fersahın üçte biridir.
-s: Hangisiyle teyemmüm câiz değildir? | Külle | Kumla | Taşla | Toprakla || Yanıp kül olan şey yer cinsinden değildir.
-s: Şehirde soğuk sebebiyle cünübün teyemmümünü kim câiz görür? | Ebû Hanîfe | Ebû Yûsuf | Muhammed | Hiçbiri || Fetva metni de bunu alır, fakat hamam ücreti bulunmamasını şart koşar.
-s: Abdestte niyet şart olmadığı hâlde teyemmümde niçin şarttır? | Toprak ancak niyetle temizleyici olduğu için | Teyemmüm daha uzun olduğu için | Su bulunmadığı için | Vakit dar olduğu için || Su kendiliğinden temizleyicidir.
+# 1-016
+## الْمُسْتَحَاضَةُ وَالْمَعْذُورُ وَالنِّفَاسُ | Müstehâza, özür sahibi ve nifas
+g: Hadesi durmadan süren kimseye özür sahibi (ma‘zûr) denir. Bu ünitede onun nasıl abdest alacağı, abdestinin ne zaman bozulacağı ve kimin özür sahibi sayılacağı anlatılır. Ardından âdeti aşan kan ve nifas gelir.
+bs: Özür sahibinin abdesti
+p: فَصْلٌ (وَالْمُسْتَحَاضَةُ وَمَنْ بِهِ سَلَسُ الْبَوْلِ وَانْطِلَاقُ الْبَطْنِ وَانْفِلَاتُ الرِّيحِ وَالرُّعَافُ الدَّائِمُ وَالْجُرْحُ الَّذِي لَا يَرْقَأُ، يَتَوَضَّئُونَ لِوَقْتِ كُلِّ صَلَاةٍ وَيُصَلُّونَ بِهِ مَا شَاءُوا ‹ف›) لِرِوَايَةِ ابْنِ عُمَرَ أَنَّ النَّبِيَّ ﷺ قَالَ: «تَتَوَضَّأُ الْمُسْتَحَاضَةُ لِوَقْتِ كُلِّ صَلَاةٍ».
+p: «وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِفَاطِمَةَ بِنْتِ أَبِي حُبَيْشٍ حِينَ قَالَتْ لَهُ: إِنِّي أُسْتَحَاضُ فَلَا أَطْهُرُ تَوَضَّئِي لِوَقْتِ كُلِّ صَلَاةٍ» وَعَلَيْهِ يُحْمَلُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «الْمُسْتَحَاضَةُ تَتَوَضَّأُ لِكُلِّ صَلَاةٍ»، لِأَنَّهُ يُرَادُ بِالصَّلَاةِ الْوَقْتُ. قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَيْنَمَا أَدْرَكَتْنِي الصَّلَاةُ تَيَمَّمْتُ وَصَلَّيْتُ»، وَيُقَالْ: آتِيكَ لِصَلَاةِ الظُّهْرِ: أَيْ لِوَقْتِهَا.
+p: قَالَ: (فَإِذَا خَرَجَ الْوَقْتُ بَطَلَ وُضُوؤُهُمْ، فَيَتَوَضَّئُونَ لِصَلَاةٍ أُخْرَى) لِمَا رَوَيْنَا. وَطَهَارَةُ الْمَعْذُورِ تَنْتَقِضُ بِخُرُوجِ الْوَقْتِ عِنْدَ أَبِي حَنِيفَةَ وَمُحَمَّدٍ، وَعِنْدَ زُفَرَ بِالدُّخُولِ، وَعِنْدَ أَبِي يُوسُفَ بِأَيِّهِمَا كَانَ. وَثَمَرَةُ الْخِلَافِ تَظْهَرُ فِي مَسْأَلَتَيْنِ: إِذَا تَوَضَّأَ لِلصُّبْحِ ثُمَّ طَلَعَتِ الشَّمْسُ، وَإِذَا تَوَضَّأَ بَعْدَ طُلُوعِ الشَّمْسِ لِلْعِيدِ أَوْ لِلضُّحَى ثُمَّ دَخَلَ وَقْتُ الظُّهْرِ،
+p: فَعِنْدَهُمَا يَنْتَقِضُ فِي الْأُولَى لِلْخُرُوجِ، وَلَا يَنْتَقِضُ فِي الثَّانِيَةِ لِعَدَمِهِ، وَعِنْدَ زُفَرَ بِالْعَكْسِ، وَعِنْدَ أَبِي يُوسُفَ يَنْتَقِضُ فِيهِمَا لِأَنَّهَا طَهَارَةٌ مَعَ الْمُنَافِي فَتَتَقَدَّرُ بِالْوَقْتِ، فَلَا تُعْتَبَرُ قَبْلَهُ وَلَا بَعْدَهُ، وَلِزُفَرَ أَنَّهَا لَوْ لَمْ تَبْطُلْ بِالدُّخُولِ لَزَادَتْ عَلَى وَقْتِ صَلَاةٍ وَأَنَّهُ خِلَافُ النَّصِّ.
+p: وَلَهُمَا أَنَّهَا تَثْبُتُ لِلْحَاجَةِ وَخُرُوجُ الْوَقْتِ دَلِيلُ زَوَالِ الْحَاجَةِ، وَالدُّخُولُ دَلِيلُ الْوُجُوبِ، فَتَعَلُّقُ الِانْتِقَاضِ بِالْخُرُوجِ أَوْلَى. وَقَوْلُ زُفَرَ: يَلْزَمُهُ مِثْلُهُ فِيمَا إِذَا تَوَضَّأَ قَبْلَ طُلُوعِ الشَّمْسِ. وَقَوْلُنَا: انْتَقَضَ وُضُوءُهُمْ بِخُرُوجِ الْوَقْتِ: أَيْ عِنْدَهِ، لَكِنْ بِالْحَدَثِ السَّابِقِ فَإِنَّ الصَّلَاةَ مَعَ الدَّمِ رُخْصَةٌ؛ لِأَنَّ الْوُضُوءَ لَا يَرْفَعُ حَدَثًا وُجِدَ بَعْدَهُ.
+t: Fasıl. {Müstehâza, idrarını tutamayan, ishali süren, yellenmesini tutamayan, burun kanaması devam eden ve yarası dinmeyen kimse her namazın vakti için abdest alır, onunla dilediği kadar ‹ف› namaz kılar.} Çünkü İbn Ömer, Hz. Peygamber’in “Müstehâza her namazın vakti için abdest alır” buyurduğunu rivayet etmiştir.
+t: ¶Hz. Peygamber, “Ben istihâze görüyorum, temizlenmiyorum” diyen Fâtıma bint Ebî Hubeyş’e de “Her namazın vakti için abdest al” buyurmuştur. “Müstehâza her namaz için abdest alır” sözü buna yorulur; çünkü namaz denip vakit kastedilir. Hz. Peygamber “Namaz bana nerede yetişirse teyemmüm eder ve kılarım” buyurmuştur. “Sana öğle namazında gelirim” denir, yani vaktinde.
+t: ¶Müellif dedi ki: {Vakit çıkınca abdestleri bozulur, başka bir namaz için abdest alırlar}; rivayet ettiğimiz sebeple. Özür sahibinin temizliği Ebû Hanîfe ile Muhammed’e göre vaktin çıkmasıyla, Züfer’e göre girmesiyle, Ebû Yûsuf’a göre hangisi olursa onunla bozulur. Ayrılığın sonucu iki meselede görülür: Sabah için abdest alır, sonra güneş doğar; güneş doğduktan sonra bayram veya kuşluk için abdest alır, sonra öğle vakti girer.
+t: ¶İkisine göre birincisinde bozulur, çünkü vakit çıkmıştır; ikincisinde bozulmaz, çünkü çıkan vakit yoktur. Züfer’e göre tersidir. Ebû Yûsuf’a göre ikisinde de bozulur; çünkü bu, kendisini bozan şeyle birlikte bulunan bir temizliktir, vakitle takdir edilir. Vakitten önce de sonra da ona itibar edilmez. Züfer’in delili şudur: Girmekle bozulmasaydı bir namaz vaktinden fazla sürerdi, bu ise nassa aykırıdır.
+t: ¶Ebû Hanîfe ile Muhammed’in delili şudur: Bu temizlik ihtiyaç için sabittir; vaktin çıkması ihtiyacın kalktığına, girmesi ise vâcip olduğuna delildir. Bozulmayı çıkmaya bağlamak daha uygundur. Güneş doğmadan önce abdest alan meselesinde Züfer’in sözü kendisine de aynı şeyi lâzım getirir. “Vaktin çıkmasıyla abdestleri bozulur” sözümüz, o anda, fakat önceki hadesle bozulur demektir. Kanla namaz bir ruhsattır; çünkü abdest, kendisinden sonra bulunan hadesi kaldırmaz.
+k: **Harfler.** ‹ف› bir abdestle vakit içinde birçok farz kılmak: **Şâfiî** ayrılır.
+k: Şâfiî’ye göre müstehâza her farz için ayrı abdest alır; temizliği o farzı edâ etmek zaruretiyle geçerlidir, farzdan sonra kalmaz.[^1] Hanefîler vakti edânın yerine koyar. “Namaz için” sözündeki lâm harfi Arapçada vakit mânâsına da gelir.[^1]
+k: Üç imamın ayrıldığı yer şudur: Öğleden önce, içinde farz bulunmayan zamanda alınan abdest. Ebû Hanîfe ile Muhammed’e göre onunla öğle kılınır; çünkü çıkan bir farz vakti yoktur.[^2]
+kd: Fetvaya esas metin Ebû Hanîfe ile Muhammed’in görüşüdür: Güneş doğduktan sonra bayram veya kuşluk için alınan abdest öğle vakti çıkıncaya kadar sürer.[^3] Vakit içinde kendi özründen başka bir hades gelirse abdest yine bozulur; bir burun deliği akarken abdest alıp sonra öbürü akan kimse gibi.[^4]
+kd: Kan elbiseye dirhemden fazla bulaşırsa, yıkadığı takdirde namazı bitirmeden yine kirlenecekse yıkamayabilir; fetva için seçilen budur. Kirlenmeyecekse yıkamayı terk etmesi câiz değildir.[^3]
+dk: “Her namazın vakti için” lafzının senedi, İbn Ömer’den gelen de Fâtıma’ya söylenen de bulunamamıştır; onu İbn Kudâme ve başkaları nakleder. “Her namaz için abdest al” lafzını Tirmizî rivayet etmiş ve “hasen sahih” demiştir.[^5]
+hd: tirmidhi | تَدَعُ الصَّلَاةَ أَيَّامَ أَقْرَائِهَا الَّتِي كَانَتْ تَحِيضُ فِيهَا | Müstehâza hakkındadır. Âdet günlerinde namazı bırakır, sonra gusleder, her namaz vaktinde abdest alıp kılar.
+ky: هن 1/34 | Şâfiî’nin sebebi; lâmın mânâsı
+ky: هن 1/35 | öğleden önce alınan abdest
+ky: رد 1/306 | fetvaya esas metin; elbisenin yıkanması
+ky: رد 1/307 | başka bir hadesin gelmesi
+ky: عر 1/86 | “vakit” lafzının senedi
+bs: Özür sahibi kimdir; âdeti aşan kan
+p: قَالَ: (وَالْمَعْذُورُ هُوَ الَّذِي لَا يَمْضِي عَلَيْهِ وَقْتُ صَلَاةٍ إِلَّا وَالْحَدَثُ الَّذِي ابْتُلِيَ بِهِ مَوْجُودٌ) حَتَّى لَوِ انْقَطَعَ الدَّمُ وَقْتًا كَامِلًا خَرَجَ مِنْ أَنْ يَكُونَ صَاحِبَ عُذْرٍ مِنْ وَقْتِ الِانْقِطَاعِ. قَالَ: (وَإِذَا زَادَ الدَّمُ عَلَى الْعَشَرَةِ وَلَهَا عَادَةٌ) مَعْرُوفَةٌ.
+p: (فَالزَّائِدُ عَلَى عَادَتِهَا اسْتِحَاضَةٌ) لِأَنَّ بِالزِّيَادَةِ عَلَى الْعَشَرَةِ عُلِمَ كَوْنُهَا مُسْتَحَاضَةً فَتُرَدُّ إِلَى أَيَّامِ أَقْرَائِهَا. «قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِلْمُسْتَحَاضَةِ دَعِي الصَّلَاةَ أَيَّامَ أَقْرَائِكِ ثُمَّ تَوَضَّئِي وَصَلِّي». قَالَ: (وَإِذَا بَلَغَتْ مُسْتَحَاضَةٌ فَحَيْضُهَا عَشَرَةٌ ‹ف› مِنْ كُلِّ شَهْرٍ) لِأَنَّهَا مُدَّةٌ صَالِحَةٌ لِلْحَيْضِ فَلَا تَخْرُجُ بِالشَّكِّ (وَالْبَاقِي اسْتِحَاضَةٌ) لِمَا تَقَدَّمَ.
+t: Müellif dedi ki: {Özür sahibi, uğradığı hades kendisinde bulunmadan üzerinden bir namaz vakti geçmeyen kimsedir.} Hatta kan tam bir vakit kesilse, kesildiği vakitten itibaren özür sahibi olmaktan çıkar. Müellif dedi ki: {Kan on günü aşar ve kadının} bilinen {bir âdeti bulunursa},
+t: ¶{âdetinden fazlası istihâzedir.} Çünkü on günü aşmakla müstehâza olduğu anlaşılmıştır, âdet günlerine döndürülür. Hz. Peygamber müstehâzaya “Âdet günlerinde namazı bırak, sonra abdest al ve kıl” buyurmuştur. Müellif dedi ki: {Müstehâza olarak bâliğ olursa hayzı her aydan on ‹ف› gündür.} Çünkü bu, hayza elverişli bir süredir, şüpheyle ondan çıkmaz. {Kalanı istihâzedir}; geçen sebeple.
+k: **Harfler.** ‹ف› müstehâza olarak bâliğ olanın hayzının on gün sayılması: **Şâfiî** ayrılır.
+k: Âdetten fazlası neden on günü aşanla bir tutulur? İkisi de aynı cinstendir; âdetini aşan kan, on günü aşan kana katılır.[^1] Kan on günü aşmazsa hepsi hayızdır; âdet de o sayıya geçer.[^2][^3]
+kd: Özür sahibi olmak için ilk defada bir farz vaktinin tamamında, abdest alıp namaz kılacak kadar hadessiz zaman bulamamak gerekir. Sonraki vakitlerde özrün bir defa görünmesi yeter. Özürden çıkmak için bir vaktin tamamında hades hiç görünmemelidir.[^4]
+kd: Özür sahibi, özrünü bağlamak veya oturarak kılmak gibi bir yolla durdurabiliyorsa durdurması gerekir; durdurunca özür sahibi olmaktan çıkar.[^5][^6]
+kd: Âdet bir defa ile yerleşir ve değişir; fetva buna göredir.[^3]
+ky: هن 1/34 | âdetten fazlanın hükmü
+ky: رد 1/300 | on günü aşmayan kan
+ky: رد 1/301 | âdetin değişmesi
+ky: رد 1/305 | özrün başlaması, sürmesi ve kalkması
+ky: رد 1/307 | özrü durdurmak
+ky: رد 1/308 | durdurunca özrün kalkması
+bs: Nifas
+p: فَصْلٌ (النِّفَاسُ: الدَّمُ الْخَارِجُ عَقِيبَ الْوِلَادَةِ) لِأَنَّهُ مُشْتَقٌّ مِنْ تَنَفُّسِ الرَّحِمِ بِالدَّمِ أَوْ مِنْ خُرُوجِ النَّفْسِ، وَهُوَ الْوَلَدُ أَوِ الدَّمُ وَالْكُلُّ مَوْجُودٌ.
+p: قَالَ: (وَلَا حَدَّ لِأَقَلِّهِ، وَأَكْثَرُهُ أَرْبَعُونَ يَوْمًا) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «تَقْعُدُ النُّفَسَاءُ أَرْبَعِينَ يَوْمًا إِلَّا أَنْ تَرَى طُهْرًا قَبْلَ ذَلِكَ» قَدَّرَ الْأَكْثَرَ وَلَمْ يُقَدِّرِ الْأَقَلَّ، وَلَوْ كَانَ لَهُ حَدٌّ لِقَدْرِهِ، وَلِأَنَّ خُرُوجَ الْوَلَدِ دَلِيلُ خُرُوجِ الدَّمِ مِنَ الرَّحِمِ فَاسْتَغْنَى عَنِ التَّقْدِيرِ وَلَا دَلِيلَ فِي الْحَيْضِ، فَاحْتَجْنَا إِلَى التَّقْدِيرِ لِيُسْتَدَلَّ بِدَوَامِهِ عَلَى أَنَّهُ مِنَ الرَّحِمِ.
+p: قَالَ: (وَإِذَا جَاوَزَ الدَّمَ الْأَرْبَعِينَ وَلَهَا عَادَةٌ فَالزَّائِدُ عَلَيْهَا اسْتِحَاضَةٌ، فَإِنْ لَمْ يَكُنْ لَهَا عَادَةٌ فَنِفَاسُهَا أَرْبَعُونَ) وَقَدْ بَيَّنَّاهُ فِي الْحَيْضِ. قَالَ: (وَالنِّفَاسُ فِي التَّوْءَمَيْنِ عَقِيبَ الْأَوَّلِ ‹م› ‹ز›). وَقَالَ مُحَمَّدٌ وَزُفَرُ: عَقِيبَ الْأَخِيرِ، فَلَوْ كَانَ بَيْنَ الْوِلَادَتَيْنِ أَقَلُّ مِنْ سِتَّةِ أَشْهُرٍ فَلَا نِفَاسَ لَهَا مِنَ الثَّانِي، وَعِنْدَ مُحَمَّدٍ: مَا بَيْنَهُمَا اسْتِحَاضَةٌ وَالنِّفَاسُ مِنَ الثَّانِي.
+p: لَهُ أَنَّ النِّفَاسَ وَالْحَيْضَ سَوَاءٌ مِنْ حَيْثُ الْمَخْرَجِ، وَالْمَانِعِيَّةُ مِنَ الصَّوْمِ وَالصَّلَاةِ وَالْوَطْءِ وَالْحَيْضِ لَا يُوجَدُ مِنَ الْحَامِلِ، فَكَذَا النِّفَاسُ. وَلَهُمَا مَا ذَكَرْنَا مِنْ حَدِّ النِّفَاسِ وَقَدْ وُجِدَ، بِخِلَافِ الْحَيْضِ لِمَا ذَكَرْنَا أَنَّهُ يَنْسَدُّ فَمُ الرَّحِمِ بِالْحَمْلِ فَلَا تَحِيضُ، وَالْعِدَّةُ تَنْقَضِي بِالْأَخِيرِ إِجْمَاعًا، لِأَنَّهُ مُعَلَّقٌ بِوَضْعِ الْحَمْلِ، فَيَتَنَاوَلُ الْجَمِيعَ وَهِيَ حَامِلٌ بَعْدَ الْأَوَّلِ.
+p: قَالَ: (وَالسَّقْطُ الَّذِي اسْتَبَانَ بَعْضُ ‹ف› خَلْقِهِ وَلَدٌ) فَتَصِيرُ بِهِ نُفَسَاءَ، وَتَنْقَضِي بِهِ الْعِدَّةُ، وَتَصِيرُ الْأَمَةُ بِهِ أُمَّ وَلَدٍ، وَيَنْزِلُ الشَّرْطُ الْمُعَلَّقُ بِمَجِيءِ الْوَلَدِ أَخْذًا بِالِاحْتِيَاطِ.
+t: Fasıl. {Nifas, doğumun ardından çıkan kandır.} Çünkü kelime ya rahmin kanla nefes almasından (açılmasından) yahut nefsin çıkmasından alınmıştır; nefis çocuk veya kandır. Bunların hepsi burada vardır.
+t: ¶Müellif dedi ki: {En azının sınırı yoktur, en çoğu kırk gündür.} Çünkü Hz. Peygamber “Nifaslı, bundan önce temizlik görmezse kırk gün oturur” buyurmuştur. En çoğunu takdir etmiş, en azını etmemiştir; sınırı olsaydı takdir ederdi. Bir sebep de şudur: Çocuğun çıkması kanın rahimden çıktığına delildir, takdire ihtiyaç kalmamıştır. Hayızda ise delil yoktur; devam etmesiyle rahimden olduğu anlaşılsın diye takdire muhtaç olduk.
+t: ¶Müellif dedi ki: {Kan kırkı aşar ve kadının âdeti bulunursa fazlası istihâzedir. Âdeti yoksa nifası kırk gündür.} Bunu hayızda açıkladık. Müellif dedi ki: {İkizlerde nifas birincinin ‹م› ‹ز› ardındandır.} Muhammed ve Züfer der ki: Sonuncunun ardındandır. İki doğum arasında altı aydan az varsa ikincisinden dolayı nifas olmaz. Muhammed’e göre ikisinin arası istihâzedir, nifas ikincisindendir.
+t: ¶Onun delili şudur: Nifas ile hayız çıktıkları yer bakımından ve oruca, namaza, yakınlığa engel olmakta birdir. Hayız hâmilede bulunmaz, nifas da bulunmaz. İkisinin delili, söylediğimiz nifas tarifidir; o burada bulunmuştur. Hayız böyle değildir; gebelikle rahmin ağzı kapanır, hayız görmez. İddet ise icmâ ile sonuncuyla biter. Çünkü iddet yükün bırakılmasına bağlıdır, bu söz hepsini kaplar; birinciden sonra kadın hâlâ hâmiledir.
+t: ¶Müellif dedi ki: {Yaratılışının bir kısmı ‹ف› belli olan düşük çocuktur.} Kadın onunla nifaslı olur, iddet onunla biter, câriye onunla ümmüveled (efendisinden çocuk doğurmuş câriye) olur ve çocuğun gelmesine bağlanan şart gerçekleşir; bunda ihtiyat alınmıştır.
+k: **Harfler.** ‹م› nifasın ilk çocuktan başlaması: **Muhammed** ayrılır; ‹ز› nifasın ilk çocuktan başlaması: **Züfer** ayrılır; ‹ف› yaratılışının bir kısmı belli olan düşüğün çocuk sayılması: **Şâfiî** ayrılır.
+k: Şâfiî’ye göre nifasın en çoğu altmış gündür. Ümmü Seleme hadisi kırk günü bildirir.[^1]
+k: Doğumdan önce veya doğum sırasında, çocuk çıkmadan gelen kan nifas değil istihâzedir; nifas, çocuğun çıkmasıyla rahmin açılmasından sonradır.[^1]
+kd: İkizler, aralarında altı aydan az bulunan iki çocuktur. Nifas fetvaya esas metinde de ilkinden başlar; iddet sonuncuyla biter.[^2][^3]
+kd: Düşükte el, ayak, parmak, tırnak veya saç gibi bir uzvun belirmesi aranır; bu yüz yirmi günden önce belli olmaz. Hiçbir şey belli değilse kan, şartları varsa hayız, yoksa istihâzedir.[^3][^4]
+dk: “Nifaslı… kırk gün oturur” hadisi bu lafızla görülmemiştir. Enes’ten gelen benzeri zayıftır. Asıl dayanak Ümmü Seleme hadisidir; Buhârî onu övmüş, Nevevî hasen saymıştır.[^5]
+hd: tirmidhi | كَانَتِ النُّفَسَاءُ تَجْلِسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَرْبَعِينَ يَوْمًا | Ümmü Seleme’nin rivayetidir. Nifasın en çoğunun kırk gün oluşu buna dayanır.
+tb: Özür sahibinin abdesti ne zaman bozulur
+| Abdestin alındığı zaman | Ebû Hanîfe ve Muhammed | Ebû Yûsuf | Züfer |
+| Sabah vaktinde alınır, güneş doğar | Bozulur | Bozulur | Bozulmaz |
+| Güneş doğduktan sonra alınır, öğle girer | Bozulmaz | Bozulur | Bozulur |
+ky: هن 1/35 | Şâfiî’nin süresi; doğumdan önceki kan
+ky: رد 1/301 | ikizlerde nifas
+ky: رد 1/302 | ikizin tarifi; düşük
+ky: رد 1/303 | hiçbir şeyi belli olmayan düşük
+ky: عر 1/88 | nifas hadisleri
+oz: Özür sahibi her farz vakti için bir kere abdest alır, o vakitte dilediği kadar namaz kılar.
+oz: Abdesti Ebû Hanîfe ile Muhammed’e göre vaktin çıkmasıyla bozulur.
+oz: On günü aşan kanda âdeti olan kadın âdetine döner; âdeti olmayanın hayzı on gündür.
+oz: Nifasın en azının sınırı yoktur, en çoğu kırk gündür.
+oz: Uzuvlarından biri belli olan düşük, çocuk hükmündedir.
+al: Yarası dinmeyen kimse öğle için aldığı abdestle öğle vaktinde kaza namazı kılabilir mi? | Kılabilir. Vakit çıkıncaya kadar farz ve nafile dilediği kadar kılar.
+al: Âdeti yedi gün olan kadının kanı on iki gün sürse hayzı kaç gündür? | Yedi gündür, kalan beş gün istihâzedir. Bu beş günün namazlarını kaza eder.
+al: Doğumdan yirmi gün sonra kanı kesilen kadın ne yapar? | Gusledip namaza başlar; nifasın en azı için sınır yoktur.
+al: Özür sahibinin yarası bir öğle vakti boyunca hiç akmasa ne olur? | Özür sahibi olmaktan çıkar.
+s: Özür sahibi ne için abdest alır? | Her namazın vakti için | Her farz için | Günde bir kere | Her rekât için || Vakit, edânın yerine konmuştur.
+s: Müstehâza olarak bâliğ olan kızın hayzı her ay kaç gündür? | On | Üç | Yedi | On beş || Süre hayza elverişlidir, şüpheyle ondan çıkmaz.
+s: Nifasın en çoğu kaç gündür? | Kırk | On | On beş | Altmış || Altmış gün Şâfiî’nin görüşüdür.
+s: İkizlerde nifasın ikincisinden başlayacağını söyleyen kimdir? | Muhammed ve Züfer | Ebû Yûsuf | Ebû Hanîfe | Şâfiî || Onlara göre birinciden sonra kadın hâlâ hâmiledir.
+s: Züfer’e göre özür sahibinin abdesti neyle bozulur? | Vaktin girmesiyle | Vaktin çıkmasıyla | İkisiyle de | Namazın bitmesiyle || Ebû Yûsuf ikisini de bozucu sayar.
 
-# 1-012
-## صِفَةُ التَّيَمُّمِ وَمَا يَنْقُضُهُ | Teyemmümün yapılışı, hükümleri ve bozulması
-g: Bu ünitede teyemmümün nasıl yapıldığı, ne zaman yapılacağı, suyu aramak gerekip gerekmediği ve teyemmümü bozan şeyler anlatılır. Sonunda, eşyasındaki suyu unutan yolcunun meselesi tartışılır.
-bs: Teyemmümün yapılışı
-p: قَالَ: (وَيَسْتَوِي فِيهِ الْمُحْدِثُ وَالْجُنُبُ) لِلْآيَةِ «وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَمَّارِ بْنِ يَاسِرٍ حِينَ أَجْنَبَ فَتَمَعَّكَ بِالتُّرَابِ: يَكْفِيكَ ضَرْبَتَانِ: ضَرْبَةٌ لِلْوَجْهِ، وَضَرْبَةٌ لِلْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ». (وَالْحَائِضُ) وَالنُّفَسَاءُ كَالْجُنُبِ.
-p: (وَصِفَةُ التَّيَمُّمِ أَنْ يَضْرِبَ بِيَدَيْهِ عَلَى الصَّعِيدِ فَيَنْفُضَهُمَا ثُمَّ يَمْسَحَ بِهِمَا وَجْهَهُ، ثُمَّ يَضْرِبَهُمَا كَذَلِكَ، وَيَمْسَحَ بِكُلِّ كَفٍّ ظَهْرَ ذِرَاعِ الْأُخْرَى وَبَاطِنَهَا مَعَ الْمِرْفَقِ ‹ف›) لِحَدِيثِ عَمَّارٍ، وَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «التَّيَمُّمُ ضَرْبَتَانِ: ضَرْبَةٌ لِلْوَجْهِ، وَضَرْبَةٌ لِلذِّرَاعَيْنِ إِلَى الْمِرْفَقَيْنِ».
-p: (وَالِاسْتِيعَابُ شَرْطٌ) حَتَّى يُخَلِّلَ أَصَابِعَهُ ذَكَرَهُ مُحَمَّدٌ فِي الْأَصْلِ، وَهُوَ ظَاهِرُ الرِّوَايَةِ اعْتِبَارًا بِالْوُضُوءِ. وَرَوَى الْحَسَنُ فِي الْمُجَرَّدِ عَنْ أَبِي حَنِيفَةَ إِذَا يَمَّمَ الْأَكْثَرَ جَازَ لِمَا فِيهِ مِنَ الْحَرَجِ وَالْأَوَّلُ أَصَحُّ. (وَيَجُوزُ قَبْلَ الْوَقْتِ ‹ف›) تَمْكِينًا لَهُ مِنَ الْأَدَاءِ فِي أَوَّلِ الْوَقْتِ، وَكَمَا فِي الْوُضُوءِ؛ لِأَنَّهُ خَلَفُهُ.
-t: Müellif dedi ki: {Teyemmümde abdestsiz ile cünüp birdir.} Bu, âyet sebebiyle ve Hz. Peygamber’in Ammâr b. Yâsir’e, cünüp olup toprakta yuvarlandığında söylediği söz sebebiyledir: “Sana iki vuruş yeter: Bir vuruş yüz için, bir vuruş dirseklere kadar eller için.” {Hayızlı} ve nifaslı da cünüp gibidir.
-t: ¶{Teyemmümün şekli şudur: İki elini toprağa vurur, silker, sonra onlarla yüzünü mesheder. Sonra iki elini yine öyle vurur, her avucuyla öbür kolunun dışını ve içini dirsekle birlikte mesheder ‹ف›.} Delili Ammâr hadisi ve Hz. Peygamber’in şu sözüdür: “Teyemmüm iki vuruştur: Bir vuruş yüz için, bir vuruş dirseklere kadar kollar için.”
-t: ¶{Bütün uzvu kaplamak şarttır}; hatta parmaklarının arasını hilâller. Muhammed bunu el-Asl’da zikretmiştir. Zâhirü’r-rivâye de budur; abdeste kıyas edilir. Hasan el-Mücerred’de Ebû Hanîfe’den, uzvun çoğunu meshederse câiz olacağını rivayet etmiştir; çünkü hepsini kaplamakta sıkıntı vardır. Birincisi daha sahihtir. {Teyemmüm vakitten önce câizdir ‹ف›}; vaktin evvelinde edâ edebilsin diye. Abdestte de böyledir; teyemmüm onun yerine geçer.
-k: **Harfler.** ‹ف› dirseklerin meshe girmesi: **Şâfiî** ayrılır; ‹ف› vakitten önce câiz olması: **Şâfiî** ayrılır.
-k: Hadisteki “iki el” kelimesi yalnız elleri değil dirseklere kadar kolları anlatır; el-Hidâye bunu abdestin yerine geçmesiyle açıklar. Bu yüzden parmakların arası hilâllenir, yüzük çıkarılır.[^1][^2] Elleri silkmek, toprağın yüzü çirkin göstermemesi içindir.[^1]
-kd: Fetvaya esas görüşte de yüzün ve kolların tamamı meshedilir. Yüzük ve bilezik çıkarılır veya oynatılır. Kaşın ve bıyığın kılları, burun deliklerinin arası bırakılırsa teyemmüm câiz olmaz.[^3]
-kd: Teyemmümün sünnetleri sekizdir: avuç içiyle vurmak, elleri ileri ve geri götürmek, silkmek, parmakları açmak, besmele, sıra ve ara vermemek.[^4]
-dk: Ammâr hadisi bu lafızla bulunamamıştır. Buhârî ve Müslim’deki lafızda bir vuruş ile yüz ve eller anılır. Ammâr’dan dirseklere kadar iki vuruşu Bezzâr rivayet etmiştir.[^5] “İki vuruş” hadisinin İbn Ömer’in kendi sözü olduğunu Dârekutnî doğru bulmuştur; Câbir’den gelen hadis için Hâkim “senedi sahihtir” demiştir.[^6]
-hd: bukhari | إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا | Ammâr hadisidir. Hz. Peygamber iki avucunu yere vurmuş, üflemiş, sonra yüzünü ve ellerini meshetmiştir.
-ky: هن 1/27 | elleri silkmek; hepsini kaplamak
-ky: هن 1/28 | parmak arası ve yüzük
-ky: رد 1/237 | fetvaya esas metin
-ky: رد 1/231 | sünnetler
-ky: عر 1/67 | Ammâr hadisi
-ky: عر 1/68 | iki vuruş hadisleri
-bs: Suyu aramak ve namaz
-p: (وَيَجُوزُ قَبْلَ طَلَبِ الْمَاءِ ‹ف›)؛ لِأَنَّهُ عَادِمٌ حَقِيقَةً، وَالظَّاهِرُ الْعَدَمُ فِي الْمَفَاوِزِ إِلَّا إِذَا غَلَبَ عَلَى ظَنِّهِ أَنَّ بِقُرْبِهِ مَاءً فَلَا يَجُوزُ مَا لَمْ يُطْلَبْ لِأَنَّهُ وَاجِدٌ نَظَرًا إِلَى الدَّلِيلِ، وَالدَّلِيلُ إِخْبَارٌ أَوْ عَلَامَةٌ يُسْتَدَلُّ بِهَا عَلَى الْمَاءِ وَيَطْلُبُهُ مِقْدَارَ غَلْوَةٍ، وَهِيَ مِقْدَارُ رَمْيَةِ سَهْمٍ وَلَا يَبْلُغُ مِيلًا، وَقِيلَ: مِقْدَارُ مَا لَا يَنْقَطِعُ عَنْ رُفَقَائِهِ.
-p: (وَلَوْ صَلَّى بِالتَّيَمُّمِ ثُمَّ وَجَدَ الْمَاءَ لَمْ يُعِدْ) لِأَنَّهُ أَتَى بِمَا أُمِرَ بِهِ وَهُوَ الصَّلَاةُ بِالتَّيَمُّمِ فَخَرَجَ عَنِ الْعُهْدَةِ. (وَإِنْ وَجَدَهُ فِي خِلَالِ الصَّلَاةِ تَوَضَّأَ ‹ف› وَاسْتَقْبَلَ) لِأَنَّهُ قَدَرَ عَلَى الْأَصْلِ قَبْلَ حُصُولِ الْمَقْصُودِ بِالْخُلْفِ، وَلِأَنَّ التَّيَمُّمَ يَنْتَقِضُ بِرُؤْيَةِ الْمَاءِ فَانْتَقَضَتْ طَهَارَتُهُ فَيَتَوَضَّأُ وَيَسْتَقْبِلُ.
-p: (وَيُصَلِّي بِالتَّيَمُّمِ الْوَاحِدِ مَا شَاءَ ‹ف› مِنَ الصَّلَوَاتِ كَالْوُضُوءِ) فَرْضًا وَنَفْلَا لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «التُّرَابُ طَهُورُ الْمُسْلِمُ مَا لَمْ يَجِدِ الْمَاءَ أَوْ يُحْدِثْ»، وَلِأَنَّ طَهَارَتَهُ ضَرُورَةُ عَدَمِ الْمَاءِ وَهِيَ قَائِمَةٌ. (وَيُسْتَحَبُّ تَأْخِيرُ الصَّلَاةِ لِمَنْ طَمِعَ فِي) وُجُودِ (الْمَاءِ) لِيُؤَدِّيَهَا بِأَكْمَلِ الطَّهَارَتَيْنِ.
-t: {Suyu aramadan önce teyemmüm câizdir ‹ف›}; çünkü su gerçekten yoktur ve çölde açık olan suyun bulunmamasıdır. Ancak yakınında su bulunduğuna kanaati ağır basarsa aramadan câiz olmaz; çünkü delile bakılırsa suyu bulmuş sayılır. Delil, haber verilmesi veya suya işaret eden bir alâmettir. Suyu bir galve kadar arar; bu bir ok atımı mesafesidir, bir mile ulaşmaz. “Yol arkadaşlarından kopmayacağı kadar” da denmiştir.
-t: ¶{Teyemmümle namaz kılar, sonra su bulursa iade etmez.} Çünkü emredileni, yani teyemmümle namazı yerine getirmiş ve borçtan çıkmıştır. {Suyu namaz içinde bulursa abdest alır ‹ف› ve namaza baştan başlar.} Çünkü maksat bedelle hâsıl olmadan asla güç yetirmiştir. Bir sebep de teyemmümün suyu görmekle bozulmasıdır; temizliği bozulmuştur, abdest alıp baştan başlar.
-t: ¶{Bir teyemmümle, abdestte olduğu gibi, dilediği kadar namaz ‹ف› kılar}; farz ve nafile. Çünkü Hz. Peygamber “Su bulmadıkça veya abdesti bozulmadıkça toprak müslümanın temizleyicisidir” buyurmuştur. Bir sebep de temizliğinin suyun bulunmaması zaruretine dayanmasıdır; bu zaruret ise sürmektedir. {Suyu} bulmayı {uman kimsenin namazı geciktirmesi müstehaptır}; namazı iki temizlikten daha tam olanıyla kılsın diye.
-k: **Harfler.** ‹ف› aramadan câiz olması: **Şâfiî** ayrılır; ‹ف› suyu namazda bulanın namazının bozulması: **Şâfiî** ayrılır; ‹ف› bir teyemmümle birden çok farz kılmak: **Şâfiî** ayrılır.
-k: Şâfiî’ye göre teyemmüm zaruret temizliğidir, her farz için yenilenir. Hanefîlere göre toprak, su bulunmadıkça tam bir temizleyicidir; şart sürdükçe suyun işini görür.[^1]
-k: Suyu görmek, onu kullanabilecekse teyemmümü bozar. Yırtıcıdan, düşmandan veya susuzluktan korkan kimse suyu görse de hükmen âcizdir.[^2][^1]
-kd: Yakında su bulunduğuna kuvvetle zannediyorsa aramak farzdır; aranan mesafe her yandan üç yüz arşındır. Kanaati ağır basmıyorsa aramak farz değildir, umuyorsa menduptur.[^3][^4]
-kd: Yol arkadaşında su varsa zâhirü’r-rivâyeye göre önce ondan ister; fetva buna göredir. Suyu emsal fiyatına veya az fazlasına satıyorsa ve parası varsa satın alır. İki katı fiyatla almak gerekmez.[^5]
-kd: Geciktirme müstehap vaktin sonuna kadardır. Geciktirmeden kılsa, suyla arasında bir mil varsa namazı câizdir.[^6]
-dk: “Veya abdesti bozulmadıkça” ilavesi tahrîc âliminin gördüğü rivayetlerde yoktur.[^7]
-ky: هن 1/29 | korkanın hükmen âciz oluşu; her farz için teyemmüm
-ky: هن 1/28 | suyu görmek
-ky: رد 1/246 | suyu aramak
-ky: رد 1/247 | kuvvetli zan
-ky: رد 1/251 | arkadaştan istemek ve satın almak
-ky: رد 1/249 | geciktirmenin sınırı
-ky: عر 1/69 | “veya abdesti bozulmadıkça” ilavesi
-bs: Kaçırma korkusu
-p: (وَتَجُوزُ الصَّلَاةُ عَلَى الْجِنَازَةِ ‹ف› بِالتَّيَمُّمِ إِذَا خَافَ فَوْتَهَا لَوْ تَوَضَّأَ) لِأَنَّهَا لَا تُعَادُ عَلَى مَا يَأْتِيكَ إِنْ شَاءَ اللَّهُ تَعَالَى فَتَفُوتُ. (وَكَذَلِكَ صَلَاةُ الْعِيدِ ‹ف›) لِأَنَّهَا لَا تُعَادُ وَلَا تُقْضَى وَهُوَ مُخَاطَبٌ بِهَا، وَلَا يُمْكِنُهُ أَدَاؤُهَا بِالْوُضُوءِ فَيَتَيَمَّمُ كَالْمَرِيضِ.
-p: قَالَ: (وَلَا يَجُوزُ لِلْجُمُعَةِ وَإِنْ خَافَ الْفَوْتَ) لِأَنَّهَا تَفُوتُ إِلَى خَلَفٍ وَهُوَ الظُّهْرُ؛ لِأَنَّ الظُّهْرَ فَرْضُ الْوَقْتِ عَلَى مَا نُبَيِّنُهُ إِنْ شَاءَ اللَّهُ تَعَالَى. (وَلَا) يَجُوزُ (لِلْفَرْضِ إِذَا خَافَ فَوْتَ الْوَقْتِ) لِأَنَّهَا تَفُوتُ إِلَى خُلْفٍ وَهُوَ الْقَضَاءُ.
-t: {Abdest alırsa kaçıracağından korktuğu cenaze namazını ‹ف› teyemmümle kılmak câizdir.} Çünkü inşallah ileride geleceği gibi bu namaz iade edilmez, kaçar. {Bayram namazı ‹ف› da böyledir.} Çünkü o da iade ve kaza edilmez. Kişi onunla yükümlüdür ve abdestle edâ etmesi mümkün değildir; hasta gibi teyemmüm eder.
-t: ¶Müellif dedi ki: {Kaçıracağından korksa da cuma için câiz değildir.} Çünkü cuma kaçınca yerine geçen vardır, o da öğledir. İnşallah açıklayacağımız gibi öğle vaktin farzıdır. {Vaktin kaçmasından korkarsa farz için de} câiz {değildir.} Çünkü farz kaçınca yerine geçen vardır, o da kazadır.
-k: **Harfler.** ‹ف› cenaze namazında: **Şâfiî** ayrılır; ‹ف› bayram namazında: **Şâfiî** ayrılır.
-k: Ölçü şudur: Yerine bir şey geçmeden kaçan namaz için teyemmüm câizdir. Yerine bir şey geçen namaz, mânâca kaçmamış sayılır.[^1] Züfer vakte bakar; vaktin çıkmasından korkan kimsenin teyemmüm etmesini câiz görür.[^1]
-kd: Fetvaya esas görüşte cenaze ve bayram namazı için bu hüküm, imam ile cemaat arasında fark olmadan geçerlidir. Güneş ve ay tutulması namazı ile vakte bağlı sünnetler de böyledir; çünkü bunların bedeli yoktur.[^2] el-Hidâye ise cenazenin velisini ayırır: Velinin namazı iade etme hakkı vardır, onun için kaçma söz konusu değildir.[^3]
-kd: Farzın vakti çıkacaksa Züfer’in görüşünü gözeterek teyemmümle kılıp sonra abdestle iade etmek daha ihtiyatlı görülmüştür.[^4]
-ky: بد 1/55 | yerine geçen bulunup bulunmaması
-ky: رد 1/242 | imam ve cemaat; tutulma namazı
-ky: هن 1/29 | cenazenin velisi
-ky: رد 1/246 | vakit için ihtiyat
-bs: Teyemmümü bozanlar ve suyu unutan yolcu
-p: قَالَ: (وَيَنْقُضُهُ نَوَاقِضُ الْوُضُوءِ) لِأَنَّهُ خَلَفٌ عَنْهُ، وَمَا يَنْقُضُ الْأَصْلَ أَوْلَى أَنْ يَنْقُضَ الْخَلَفَ لِأَنَّ الْأَصْلَ أَقْوَى. قَالَ: (وَ) يَنْقُضُهُ (الْقُدْرَةُ عَلَى الْمَاءِ وَاسْتِعْمَالُهُ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَا لَمْ تَجِدِ الْمَاءَ»، وَالْمَاءُ مَوْضُوعٌ فِي الْجُبِّ وَغَيْرِهِ بِالْفَلَاةِ لَا يَنْقُضُهُ لِأَنَّهُ مَوْضُوعٌ لِلشُّرْبِ.
-p: قَالَ: (وَلَوْ صَلَّى الْمُسَافِرُ بِالتَّيَمُّمِ وَنَسِيَ الْمَاءَ فِي رَحْلِهِ لَمْ يُعِدْ ‹ف› ‹س›) وَقَالَ أَبُو يُوسُفَ: يُعِيدُ لِأَنَّهُ تَيَمَّمَ قَبْلَ الطَّلَبِ مَعَ الدَّلِيلِ، فَإِنَّ الرَّحْلَ لَا يَخْلُو عَنِ الْمَاءِ عَادَةً، وَصَارَ كَمَا إِذَا صَلَّى عُرْيَانًا وَنَسِيَ الثَّوْبَ، أَوْ كَفَّرَ بِالصَّوْمِ وَنَسِيَ الْمَالَ.
-p: وَلَهُمَا أَنَّهُ عَاجِزٌ عَنِ اسْتِعْمَالِ الْمَاءِ لِأَنَّهُ لَا قُدْرَةَ عَلَيْهِ مَعَ النِّسْيَانِ، وَعَجْزُهُ بِأَمْرٍ سَمَاوِيٍّ وَهُوَ النِّسْيَانُ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِلَّذِي أَفْطَرَ نَاسِيًا: «إِنَّمَا أَطْعَمَكَ رَبُّكَ وَسَقَاكَ» بِخِلَافِ الْمَحْبُوسِ؛ لِأَنَّ الْعَجْزَ مِنْ جِهَةِ الْعِبَادِ فَلَا يُؤَثِّرُ فِي إِسْقَاطِ حَقِّ الشَّرْعِ فَلَا يَجُوزُ لَهُ التَّيَمُّمُ.
-p: وَأَمَّا مَسْأَلَةُ الثَّوْبِ فَمَمْنُوعَةٌ عَلَى الصَّحِيحِ، وَلَئِنْ سَلِمَتْ فَالْفَرْقُ أَنَّ الْوُضُوءَ فَاتَ إِلَى خَلَفٍ وَسَتْرُ الْعَوْرَةِ فَاتَ لَا إِلَى خَلَفٍ.
-p: وَأَمَّا مَسْأَلَةُ الْكَفَّارَةِ فَالْفَرْقُ أَنَّ شَرْطَ جَوَازِ الصَّوْمِ عَدَمُ كَوْنِ الْمَاءِ فِي مِلْكِهِ وَلَمْ يُوجَدْ وَشَرْطُ جَوَازِ التَّيَمُّمِ الْعَجْزُ عَنِ اسْتِعْمَالِ الْمَاءِ وَقَدْ وُجِدَ، وَالرَّحْلُ عَادَةً لَا يَخْلُو عَنْ مَاءِ الشُّرْبِ، أَمَّا مَاءُ الْوُضُوءِ فَالْغَالِبُ الْعَدَمُ فِيهِ، وَلَوْ ظَنَّ أَنَّ مَاءَهُ قَدْ فَنِيَ وَلَمْ يَتَيَقَّنْ لَمْ يَجُزْ تَيَمُّمُهُ؛ لِأَنَّ الْيَقِينَ لَا يَزُولُ بِالظَّنِّ.
-t: Müellif dedi ki: {Teyemmümü, abdesti bozan şeyler bozar}; çünkü onun yerine geçer. Aslı bozan, bedeli öncelikle bozar; çünkü asıl daha kuvvetlidir. Müellif dedi ki: {Suya ve onu kullanmaya güç yetirmek de} bozar. Delili Hz. Peygamber’in “su bulamadıkça” sözüdür. Çölde küp ve benzerine konmuş su teyemmümü bozmaz; çünkü o içmek için konmuştur.
-t: ¶Müellif dedi ki: {Yolcu, eşyasındaki suyu unutup teyemmümle namaz kılarsa iade etmez ‹ف› ‹س›.} Ebû Yûsuf der ki: İade eder. Çünkü delil varken aramadan teyemmüm etmiştir; yolcunun eşyası âdette susuz olmaz. Elbisesini unutup çıplak namaz kılan veya malını unutup oruçla kefâret ödeyen kimse gibi olur.
-t: ¶Ebû Hanîfe ile Muhammed’in delili şudur: O, suyu kullanmaktan âcizdir; çünkü unutunca suya gücü yoktur. Âcizliği de semavî bir sebepten, unutmadandır. Hz. Peygamber unutup orucunu bozana “Sana ancak Rabbin yedirdi ve içirdi” demiştir. Hapsedilen böyle değildir; onun âcizliği kullar yüzündendir, şeriatın hakkını düşürmekte etkili olmaz, ona teyemmüm câiz değildir.
-t: ¶Elbise meselesine gelince, sahih olan görüşe göre bu kabul edilmez. Kabul edilse bile fark şudur: Abdest, yerine geçeni olarak kaçmıştır; avret yerini örtmek ise yerine geçeni olmadan kaçmıştır.
-t: ¶Kefâret meselesine gelince fark şudur: Orucun câiz olmasının şartı suyun (malın) mülkünde bulunmamasıdır, bu şart bulunmamıştır. Teyemmümün câiz olmasının şartı ise suyu kullanmaktan âciz olmaktır, bu bulunmuştur. Yolcunun eşyası âdette içme suyundan boş olmaz; abdest suyunun ise çoğunlukla bulunmaması beklenir. Suyunun tükendiğini zannedip kesin bilmezse teyemmümü câiz olmaz; çünkü kesin bilgi zanla kalkmaz.
-k: **Harfler.** ‹ف› suyu unutanın iade etmemesi: **Şâfiî** ayrılır; ‹س› suyu unutanın iade etmemesi: **Ebû Yûsuf** ayrılır.
-k: “Kabul edilmez” sözü, elbisesini unutanın namazını iade edeceğinde görüş birliği bulunduğunu reddetmektir. el-Hidâye’ye göre o meselede de aynı ihtilaf vardır.[^1] Ayrılık, suyu yolcunun kendisi koyduğunda veya başkası onun emriyle koyduğundadır.[^1]
-k: 112. parçada “orucun câiz olmasının şartı suyun (الماء) mülkünde bulunmamasıdır” yazılıdır. Mesele mal hakkında olduğundan söz ancak “mal” (المال) mânâsıyla doğru olur; 109. parçada da “malını unutup” denmiştir. Unutan yolcu suya güç yetiremez, çünkü suyu bulmaktan maksat ona güç yetirmektir.[^1]
-kd: Fetvaya esas metin yolcunun iade etmemesidir. Fakat su sırtında, boynunda veya binerken önünde ise iade eder. Suyun bittiğini zannederse de ittifakla iade eder.[^2]
-kd: Hapsedilen teyemmümle kılar; şehirde ise iade eder, yolculukta ise iade etmez.[^3] Şerhin “ona teyemmüm câiz değildir” sözü daha dardır.
-kd: Teyemmüm hangi özürle yapılmışsa o özrün kalkmasıyla bozulur; hastalıkta iyileşmek, soğukta soğuğun gitmesi gibi.[^4] Uyuyan kimsenin suyun yanından geçmesiyle teyemmümün bozulmadığı rivayeti sahih görülmüş ve fetva için seçilmiştir.[^5]
-dk: Orucu unutup bozana söylenen söz Ebû Dâvûd’da “Allah seni yedirdi ve içirdi” şeklindedir.[^6]
-hd: abudawud | أَطْعَمَكَ اللَّهُ وَسَقَاكَ | Ebû Hüreyre’nin rivayetidir. Unutmanın semavî bir özür olduğuna delil getirilir.
-tb: Kaçırma korkusuyla teyemmüm
-| Namaz | Teyemmüm | Sebep |
-| Cenaze | Câiz | İade edilmez |
-| Bayram | Câiz | İade ve kaza edilmez |
-| Cuma | Câiz değil | Yerine öğle kılınır |
-| Vakit namazı | Câiz değil | Kaza edilir |
-ky: هن 1/29 | elbise meselesi; suyu kimin koyduğu; güç yetirmek
-ky: رد 1/250 | suyun yeri ve zan
-ky: رد 1/253 | hapsedilen
-ky: رد 1/256 | özrün kalkması
-ky: رد 1/257 | uyuyanın suya uğraması
-ky: عر 1/71 | unutarak yiyen
-oz: Teyemmüm iki vuruştur: biri yüz, biri dirseklerle birlikte kollar için. Uzvun tamamını kaplamak şarttır.
-oz: Bir teyemmümle vakit girmeden önce de, birden çok farz için de namaz kılınır.
-oz: Suyun yakında olduğuna kanaat ağır basmadıkça onu aramak gerekmez.
-oz: Teyemmümü, abdesti bozan şeyler ile suyu kullanmaya güç yetirmek bozar.
-oz: Bedeli olmadan kaçan namaz için teyemmüm câizdir; cuma ve vakit namazı için câiz değildir.
-al: Teyemmümle öğleyi kılan kimse aynı teyemmümle ikindiyi kılabilir mi? | Kılabilir; suya güç yetirmedikçe ve abdesti bozan bir şey olmadıkça teyemmümü sürer.
-al: Teyemmümle namaz kılıp bitirdikten sonra su gelse namaz iade edilir mi? | Edilmez. Namaz sırasında gelseydi abdest alıp baştan kılardı.
-al: Cuma namazına yetişmek için teyemmüm edilir mi? | Edilmez. Cuma kaçarsa öğle kılınır.
-al: Sırt çantasında su olduğunu unutup teyemmümle namaz kılan ne yapar? | Fetvaya esas görüşte su sırtındaysa iade eder; yükünde olup unutmuşsa Ebû Hanîfe ile Muhammed’e göre etmez.
-s: Teyemmümde kaç vuruş vardır? | İki | Bir | Üç | Dört || Biri yüz, biri kollar içindir.
-s: Çölde küpte duran içme suyu teyemmümü bozar mı? | Bozmaz, içmek için konmuştur | Bozar | Yalnız cünübünkini bozar | Sabaha kadar bozmaz || Abdest için konduğu bilinmedikçe hüküm budur.
-s: Suyu namaz içinde bulan ne yapar? | Abdest alıp baştan başlar | Namazı tamamlar | Kaldığı yerden devam eder | Sehiv secdesi yapar || Maksat hâsıl olmadan asla güç yetirmiştir.
-s: Eşyasındaki suyu unutanın namazı iade edeceğini söyleyen kimdir? | Ebû Yûsuf | Muhammed | Ebû Hanîfe | Hasan || Yolcunun eşyasında âdette su bulunur, onu aramalıydı.
-s: Aranacak mesafe ne kadardır? | Bir ok atımı | Bir mil | Bir fersah | İki mil || Bu mesafe bir mile ulaşmaz.
+# 1-017
+## بَابُ الْأَنْجَاسِ: الْغَلِيظَةُ وَالْخَفِيفَةُ | Necâsetler: ağır ve hafif olanı, namaza engel olan miktar
+g: Bu bâb, bedende, elbisede ve yerde görülen hakikî necâsetleri anlatır. Önce necâsetin ağır ve hafif diye ayrılması, sonra hangi miktarın namaza engel olduğu, ardından ağır sayılan necâsetler gelir.
+bs: Ağır ve hafif necâsetin tarifi; ağır olanda affedilen miktar
+p: (بَابُ الْأَنْجَاسِ وَتَطْهِيرِهَا) (النَّجَاسَةُ غَلِيظَةٌ وَخَفِيفَةٌ) فَالْغَلِيظَةُ عِنْدَ أَبِي حَنِيفَةَ مَا وَرَدَ فِي نَجَاسَتِهِ نَصٌّ وَلَمْ يُعَارِضْهُ آخَرُ، وَلَا حَرَجَ فِي اجْتِنَابِهِ وَإِنِ اخْتَلَفُوا فِيهِ؛ لِأَنَّ الِاجْتِهَادَ لَا يُعَارِضُ النَّصَّ. وَالْمُخَفَّفَةُ مَا تَعَارَضَ نَصَّانِ فِي طَهَارَتِهِ وَنَجَاسَتِهِ، وَعِنْدَهُمَا الْمُغَلَّظَةُ: مَا اتُّفِقَ عَلَى نَجَاسَتِهِ وَلَا بَلْوَى فِي إِصَابَتِهِ، وَالْمُخَفَّفَةُ: مَا اخْتُلِفَ فِي نَجَاسَتِهِ؛ لِأَنَّ الِاجْتِهَادَ حُجَّةٌ شَرْعِيَّةٌ كَالنَّصِّ.
+p: قَالَ: (فَالْمَانِعُ مِنَ الْغَلِيظَةِ أَنْ يَزِيدَ عَلَى قَدْرِ الدِّرْهَمِ مِسَاحَةً إِنْ كَانَ مَائِعًا، وَوَزْنًا إِنْ كَانَ كَثِيفًا) وَهُوَ أَنْ تَكُونَ مِثْلَ عَرْضِ الْكَفِّ، لِقَوْلِ عُمَرَ رَضِيَ اللَّهُ عَنْهُ: إِذَا كَانَتِ النَّجَاسَةُ قَدْرَ ظُفْرِي هَذَا لَا تَمْنَعُ جَوَازَ الصَّلَاةِ حَتَّى تَكُونَ أَكْثَرَ مِنْهُ، وَظُفْرُهُ كَانَ قَرِيبًا مِنْ كَفِّنَا.
+p: وَعَنْ مُحَمَّدٍ: الدِّرْهَمُ الْكَبِيرُ الْمِثْقَالُ: أَيْ مَا يَكُونُ وَزْنُهُ مِثْقَالًا، فَيُحْمَلُ الْأَوَّلُ عَلَى الْمِسَاحَةِ إِنْ كَانَ مَائِعًا، وَقَوْلُ مُحَمَّدٍ عَلَى الْوَزْنِ إِنْ كَانَ مُسْتَجْسِدًا. قَالَ النَّخَعِيُّ: أَرَادُوا أَنْ يَقُولُوا قَدْرَ الْمَقْعَدَةِ فَكَنَّوْا بِقَدْرِ الدِّرْهَمِ عَنْهُ، وَإِنَّمَا قَدَّرَهُ أَصْحَابُنَا بِالدِّرْهَمِ؛
+p: لِأَنَّ قَلِيلَ النَّجَاسَةِ عَفْوٌ بِالْإِجْمَاعِ كَالَّتِي لَا يُدْرِكُهَا الْبَصَرُ وَدَمُ الْبَعُوضِ وَالْبَرَاغِيثِ، وَالْكَثِيرُ مُعْتَبَرٌ بِالْإِجْمَاعِ، فَجَعَلْنَا الْحَدَّ الْفَاصِلَ قَدْرَ الدِّرْهَمِ أَخْذًا مِنْ مَوْضِعِ الِاسْتِنْجَاءِ، فَإِنَّ بَعْدَ الِاسْتِنْجَاءِ بِالْحَجَرِ إِنْ كَانَ الْخَارِجُ قَدْ أَصَابَ جَمِيعَ الْمَخْرَجِ يَبْقَى الْأَثَرُ فِي جَمِيعِهِ، وَذَلِكَ يَبْلُغُ قَدْرَ الدِّرْهَمِ، وَالصَّلَاةُ جَائِزَةٌ مَعَهُ إِجْمَاعًا، فَعَلِمْنَا أَنَّ قَدْرَ الدِّرْهَمِ عَفْوٌ شَرْعًا.
+t: {Necâsetler ve temizlenmeleri bâbı. Necâset ağır ve hafiftir.} Ebû Hanîfe’ye göre ağır necâset, necis olduğunda nas gelen, başka bir nassın ona aykırı düşmediği ve kendisinden sakınmakta güçlük bulunmayan necâsettir; âlimler onda ayrılmış olsa da böyledir, çünkü ictihad nassa karşı duramaz. Hafifi, temizliğinde ve necisliğinde iki nassın çatıştığıdır. İkisine göre ağır, necisliğinde birleşilen ve bulaşmasında belvâ bulunmayandır. Hafifi, necisliğinde ihtilaf edilendir; çünkü ictihad da nas gibi şer‘î delildir.
+t: ¶Müellif dedi ki: {Ağır olandan namaza engel olan, sıvı ise genişlikçe, katı ise ağırlıkça dirhem miktarını geçendir.} Bu, avuç içi genişliği kadar olmasıdır. Çünkü Ömer “Necâset benim şu tırnağım kadar ise, ondan çok olmadıkça namazın câiz olmasına engel olmaz” demiştir; onun tırnağı bizim avucumuza yakındı.
+t: ¶Muhammed’den nakledilir: Dirhem, büyük miskaldir; yani ağırlığı bir miskal olandır. Birinci söz necâset sıvı ise genişliğe, Muhammed’in sözü kütlesi varsa ağırlığa yorulur. Nehaî der ki: “Oturak yeri kadar” demek istediler, onu “dirhem kadar” diye üstü kapalı söylediler. Ashabımızın onu dirhemle takdir etmesi şundandır:
+t: ¶Necâsetin azı icmâ ile affedilmiştir; gözün görmediği, sivrisinek ve pire kanı gibi. Çoğuna da icmâ ile itibar edilir. Biz de iki tarafı ayıran sınırı, istincâ yerinden alarak dirhem miktarı yaptık. Çünkü çıkan necâset çıkış yerinin hepsine değmişse, taşla istincâdan sonra hepsinde eser kalır; bu da dirhem miktarına varır. Onunla namaz ise icmâ ile câizdir. Böylece dirhem miktarının şer‘an affedildiğini anladık.
+k: Şâfiî ve Züfer’e göre necâsetin azı da çoğu da birdir; çünkü temizliği emreden nas ayırmaz. Hanefîler azından sakınmak mümkün olmadığı için affa gider.[^1]
+kd: Fetva metni bu affın derecesini de açıklar: Dirhem kadar necâsetle namaz sahihtir, fakat tahrîmen mekruhtur, yıkanması vâciptir. Dirhemden azı tenzîhen mekruhtur, yıkanması sünnettir. Dirhemden fazlası namazı bozar, yıkanması farzdır.[^2][^3]
+kd: Katıda ölçü yirmi kırat ağırlığında bir miskaldir. Sıvıda ölçü avucun içi, yani parmak eklemlerinin iç tarafıdır.[^4] Miktara, necâsetin bulaştığı andaki değil namaz vaktindeki hâliyle bakılır.[^3]
+ky: هن 1/37 | Züfer ve Şâfiî’nin görüşü
+ky: رد 1/316 | affın derecesi
+ky: رد 1/317 | dirhemden fazlası; bakılan vakit
+ky: رد 1/318 | dirhemin ölçüsü
+bs: Hafif necâsette affedilen miktar
+p: (وَالْمَانِعُ مِنَ الْخَفِيفَةِ أَنْ يَبْلُغَ رُبُعَ الثَّوْبِ ‹ف›) لِأَنَّ لِلرُّبْعِ حُكْمَ الْكُلِّ فِي أَحْكَامِ الشَّرْعِ كَمَسْحِ الرَّأْسِ وَحَلْقِهِ، ثُمَّ قِيلَ: رُبُعَ جَمِيعِ الثَّوْبِ، وَقِيلَ: رُبُعَ مَا أَصَابَهُ كَالْكُمِّ وَالذَّيْلِ وَالدِّخْرِيصِ، وَعِنْدَ أَبِي يُوسُفَ شِبْرٌ فِي شِبْرٍ، وَعِنْدَ مُحَمَّدٍ ذِرَاعٌ فِي ذِرَاعٍ، وَعَنْهُ مَوْضِعُ الْقَدَمَيْنِ، وَالْمُخْتَارُ الرُّبُعُ، وَعَنْ أَبِي حَنِيفَةَ أَنَّهُ غَيْرُ مُقَدَّرٍ، وَهُوَ مَوْكُولٌ إِلَى رَأْيِ الْمُبْتَلَى لِتَفَاوُتِ النَّاسِ فِي الِاسْتِفْحَاشِ.
+t: {Hafif olandan namaza engel olan, elbisenin dörtte ‹ف› birine varmasıdır.} Çünkü şeriatın hükümlerinde dörtte bir, bütünün hükmündedir; başı meshetmek ve tıraş etmek gibi. Sonra “bütün elbisenin dörtte biri” de, “yen, etek ve peş gibi necâsetin değdiği kısmın dörtte biri” de denmiştir. Ebû Yûsuf’a göre bir karışa bir karış, Muhammed’e göre bir arşına bir arşındır; ondan “iki ayak yeri kadar” da nakledilmiştir. Tercih edilen dörtte birdir. Ebû Hanîfe’den, bir takdir bulunmadığı, bunun başına gelenin kanaatine bırakıldığı nakledilmiştir; çünkü insanlar çok görmekte farklıdır.
+k: **Harfler.** ‹ف› hafif necâsette dörtte bire kadar affedilmesi: **Şâfiî** ayrılır.
+k: “Tıraş” misali ihramlının başını tıraş etmesidir; dörtte birini tıraş etmek hepsini tıraş etmek gibi sayılır. Dörtte birin bütün yerine konması bu iki meselede görülen bir ölçüdür.[^1]
+kd: Fetva metni, elbisenin tamamının dörtte birini tercih eder; dörtte birden azı affedilir. Necâsetin değdiği kısmın dörtte biriyle de fetva verildiği söylenmiştir.[^2][^3] Aynı elbisede ağır ve hafif necâset birlikte bulunursa hafif olan ağıra tâbi tutulur.[^2]
+kd: Hafiflik elbise ve bedende görülür, suda görülmez: Az suya düşen hafif necâset de suyu necis kılar.[^3]
+ky: هن 1/37 | dörtte birin bütün hükmünde oluşu
+ky: رد 1/321 | dörtte birin neden hesaplandığı; iki necâsetin birleşmesi
+ky: رد 1/322 | değen kısmın dörtte biri; suda hafifliğin bulunmaması
+bs: İnsandan çıkanlar
+p: (وَكُلُّ مَا يَخْرُجُ مِنْ بَدَنِ الْإِنْسَانِ وَهُوَ مُوجِبٌ لِلتَّطْهِيرِ فَنَجَاسَتُهُ غَلِيظَةٌ) كَالْغَائِطِ وَالْبَوْلِ وَالدَّمِ وَالصَّدِيدِ وَالْقَيْءِ، وَلَا خِلَافَ فِيهِ، وَكَذَلِكَ الْمَنِيُّ لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَائِشَةَ: «إِنْ كَانَ رَطْبًا فَاغْسِلِيهِ، وَإِنْ كَانَ يَابِسًا فَافْرُكِيهِ»، وَقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَمَّارِ بْنِ يَاسِرٍ: «إِنَّمَا يُغْسَلُ الثَّوْبُ مِنَ الْمَنِيِّ وَالْبَوْلِ وَالدَّمِ»، وَلَوْ أَصَابَ الْبَدَنَ وَجَفَّ.
+p: رَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ أَنَّهُ لَا يَطْهُرُ بِالْفَرْكِ. وَذَكَرَ الْكَرْخِيُّ عَنْ أَصْحَابِنَا أَنَّهُ يَطْهُرُ؛ لِأَنَّ الْبَلْوَى فِيهِ أَعَمُّ، وَالِاكْتِفَاءُ بِالْفَرْكِ لَا يَدَلُّ عَلَى طَهَارَتِهِ، فَإِنَّ الصَّحِيحَ عَنْ أَبِي حَنِيفَةَ أَنَّهُ يَقِلُّ بِالْفَرْكِ فَتَجُوزُ الصَّلَاةُ فِيهِ، حَتَّى إِذَا أَصَابَهُ الْمَاءُ يَعُودُ نَجِسًا عِنْدَهُ، خِلَافًا لَهُمَا، ثُمَّ رَأَيْنَا كُلَّ مَا يُوجِبُ الطَّهَارَةَ كَالْغَائِطِ وَالْبَوْلِ وَدَمِ الْحَيْضِ وَالنِّفَاسِ نَجِسًا، فَقُلْنَا بِنَجَاسَةِ الْمَنِيِّ؛
+p: لِأَنَّهُ يُوجِبُ أَكْبَرَ الطَّهَارَاتِ، وَكَوْنُهُ أَصْلَ الْآدَمِيِّ لَا يُوجِبُ طَهَارَتَهُ كَالْعَلَقَةِ. قَالَ: (وَكَذَلِكَ الرَّوْثُ ‹سم› وَالْأَخْثَاءُ) وَبَوْلُ مَا لَا يُؤْكَلُ لَحْمُهُ مِنَ الدَّوَابِّ عِنْدَ أَبِي حَنِيفَةَ؛ لِأَنَّ نَجَاسَتَهَا ثَبَتَتْ بِنَصٍّ لَمْ يُعَارِضْهُ غَيْرُهُ وَهُوَ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي الرَّوْثِ: إِنَّهُ رِجْسٌ.
+t: {İnsanın bedeninden çıkan ve temizlenmeyi gerektiren her şeyin necâseti ağırdır}; dışkı, idrar, kan, irin ve kusmuk gibi. Bunda ihtilaf yoktur. Meni de böyledir. Çünkü Hz. Peygamber Âişe’ye “Yaş ise yıka, kuru ise ovala” buyurmuş, Ammâr b. Yâsir’e de “Elbise ancak meni, idrar ve kandan dolayı yıkanır” buyurmuştur. Bedene değip kurursa,
+t: ¶Hasan, Ebû Hanîfe’den ovalamakla temizlenmeyeceğini rivayet etmiştir. Kerhî ise ashabımızdan temizleneceğini zikretmiştir; çünkü onda belvâ daha geneldir. Ovalamakla yetinilmesi meninin temiz olduğunu göstermez. Çünkü Ebû Hanîfe’den gelen sahih söz, ovalamakla azaldığı ve onunla namazın câiz olduğudur; hatta ona su değerse Ebû Hanîfe’ye göre yine necis olur, ikisi buna katılmaz. Sonra dışkı, idrar, hayız ve nifas kanı gibi temizlik gerektiren her şeyi necis gördük; meninin de necis olduğunu söyledik.
+t: ¶Çünkü o, temizliklerin en büyüğünü gerektirir. İnsanın aslı olması temiz olmasını gerektirmez; kan pıhtısı da öyledir. Müellif dedi ki: {At ve eşek tersi ‹سم› ile sığır tersi de böyledir.} Eti yenmeyen hayvanların idrarı da Ebû Hanîfe’ye göre böyledir. Çünkü bunların necis olduğu, başka bir nassın aykırı düşmediği bir nasla sabittir; o da Hz. Peygamber’in ters hakkında “O pistir” sözüdür.
+k: **Harfler.** ‹سم› at ve eşek tersinin ağır necâset sayılması: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Meninin temiz olduğunu Şâfiî söyler. Hanefîlerin delili yıkama emrini bildiren hadislerdir.[^1]
+kd: Kuru meninin ovalamakla temizlenmesi, mezhebin zâhirinde bedende de geçerlidir; erkeğin ve kadının menisi, eski ve yeni elbise arasında fark yoktur. Ovalanan yer ıslanırsa itimat edilen görüşte yeniden necis olmaz.[^2][^3] Şart, uzvun başının önceden temiz olmasıdır.[^4]
+dk: “Yaş ise yıka, kuru ise ovala” emri bu lafızla bulunamamıştır. Hz. Âişe’nin kendi yaptığı iş olarak ise rivayet edilir: Kuru olunca ovalar, yaş olunca yıkardı.[^5] Ammâr hadisinin senedindeki Sâbit b. Hammâd’ı Dârekutnî zayıf saymıştır.[^6]
+dk: Şerhin delil getirdiği “O pistir” hadisi, Hz. Peygamber’e istincâ için getirilen ters hakkındadır; Buhârî’deki lafız “Bu rikstir (pistir)” şeklindedir.[^6]
+hd: abudawud | كُنْتُ أَفْرُكُ الْمَنِيَّ مِنْ ثَوْبِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ | Hz. Âişe’nin rivayetidir. Kuru meninin ovalamakla giderildiğine delildir.
+hd: bukhari | فَأَخَذَ الْحَجَرَيْنِ وَأَلْقَى الرَّوْثَةَ وَقَالَ هَذَا رِكْسٌ | İbn Mes‘ûd’un rivayetidir. Hayvan tersinin necis olduğunu gösterir.
+ky: هن 1/37 | Şâfiî’ye göre meni
+ky: رد 1/313 | meninin yıkanması ve ovalanması
+ky: رد 1/314 | bedende ovalamak; ıslanınca necis olmaması
+ky: رد 1/312 | ovalamanın şartı
+ky: عر 1/89 | Hz. Âişe hadisi
+ky: عر 1/90 | Ammâr hadisi; ters hadisi
+bs: Hayvan tersi, fare ve çocuk idrarı
+p: وَالْأَخْثَاءُ مِثْلُهُ، وَعِنْدَهُمَا مُخَفَّفَةٌ لِعُمُومِ الْبَلْوَى بِهِ فِي الطُّرُقَاتِ وَوُقُوعِ الِاخْتِلَافِ فِيهِ، فَعِنْدَ مَالِكٍ الْأَرْوَاثُ كُلُّهَا طَاهِرَةٌ، وَعِنْدَ زُفَرَ رَوْثُ مَا يُؤْكَلُ لَحْمُهُ طَاهِرٌ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّهُ اسْتَحَالَ إِلَى نَتَنٍ وَفَسَادٍ، وَهُوَ مُنْفَصِلٌ عَنْ حَيَوَانٍ يُمْكِنُ التَّحَرُّزُ عَنْهُ فَصَارَ كَالْآدَمِيِّ وَالضَّرُورَةُ فِي النِّعَالِ، وَقَدْ قُلْنَا بِالتَّخْفِيفِ فِيهَا حَتَّى تَطْهُرَ بِالْمَسْحِ، وَبِمَا ذَكَرْنَا مِنَ الْحَدِيثِ وَالْمَعْقُولِ خَرَجَ الْجَوَابُ عَنْ قَوْلِ مَالِكٍ وَزُفَرَ.
+p: قَالَ: (وَ) كَذَلِكَ (بَوْلُ الْفَأْرَةِ) وَخَرْؤُهَا لِمَا تَقَدَّمَ، وَلِإِطْلَاقِ قَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «اسْتَنْزِهُوا مِنَ الْبَوْلِ»، وَالِاحْتِرَازُ عَنْهُ مُمْكِنٌ فِي الْمَاءِ، غَيْرُ مُمْكِنٍ فِي الطَّعَامِ وَالثِّيَابِ فَيُعْفَى عَنْهُ فِيهِمَا.
+p: قَالَ: (وَ) كَذَلِكَ بَوْلُ (الصَّغِيرِ وَالصَّغِيرَةِ أَكَلَا أَوْ لَا) لِمَا رَوَيْنَا مِنْ غَيْرِ فَصْلٍ، وَمَا رُوِيَ مِنْ نَضْحِ بَوْلِ الصَّبِيِّ إِذَا لَمْ يَأْكُلْ، فَالنَّضْحُ يُذْكَرُ بِمَعْنَى الْغَسْلِ. «قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لَمَّا سُئِلَ عَنِ الْمَذْيِ: انْضَحْ فَرْجَكَ بِالْمَاءِ»، أَيِ اغْسِلْهُ، فَيُحْمَلُ عَلَيْهِ تَوْفِيقًا. قَالَ: (وَالْمَنِيُّ نَجِسٌ ‹ف› يَجِبُ غَسْلُ رَطْبِهِ، وَيُجْزِئُ الْفَرْكُ فِي يَابِسِهِ) وَقَدْ بَيَّنَّا الْوَجْهَ فِيهِ.
+t: Sığır tersi de onun gibidir. İkisine göre bunlar hafiftir; çünkü yollarda onunla belvâ geneldir ve onda ihtilaf vardır. Mâlik’e göre terslerin hepsi temizdir. Züfer’e göre eti yenenin tersi temizdir.
+t: ¶Ebû Hanîfe’nin delili şudur: O, kokmuş ve bozulmuş bir şeye dönüşmüş, kendisinden sakınılabilen bir hayvandan ayrılmıştır; insandan çıkan gibi olur. Zaruret ayakkabılardadır; onlarda hafifletmeye hükmettik, hatta silmekle temizlenirler. Söylediğimiz hadis ve aklî sebeple Mâlik ve Züfer’in sözüne cevap da çıkmış olur.
+t: ¶Müellif dedi ki: {Farenin idrarı} ve pisliği {de} geçen sebeple ve Hz. Peygamber’in “İdrardan sakının” sözü kayıtsız olduğu için böyledir. Ondan suda sakınmak mümkündür, yemekte ve elbisede mümkün değildir; bu ikisinde affedilir.
+t: ¶Müellif dedi ki: {Erkek ve kız çocuğun idrarı da} böyledir, {yemek yesinler veya yemesinler}; rivayet ettiğimiz hadis ayırmadığı için. Yemek yemeyen erkek çocuğun idrarına su serpildiğine (nadh) dair rivayete gelince, bu kelime yıkama mânâsında da söylenir. Hz. Peygamber mezi sorulunca “Fercine su serp” buyurmuştur, yani onu yıka; iki hadisi birleştirmek için buna yorulur. Müellif dedi ki: {Meni necistir ‹ف›, yaşını yıkamak vâciptir, kurusunda ovalamak yeter.} Sebebini açıkladık.
+k: **Harfler.** ‹ف› meninin necis olması: **Şâfiî** ayrılır.
+k: Muhammed, Rey şehrine girip yolların tersle dolu olduğunu görünce, çok bulaşanın da namaza engel olmayacağına fetva vermiştir.[^1]
+kd: Ters meselesinde Ebû Yûsuf ile Muhammed’in “hafiftir” sözü daha kuvvetli görülmüştür.[^2] Fare idrarı hakkında ise fetva, ondan sakınmak mümkün olmadığı için temiz sayılmasınadır; pisliği de eseri görülmedikçe bozmaz.[^3][^4]
+kd: Emzikli çocuğun idrarı fetvaya esas metinde de ağır necâsettir.[^3]
+dk: İbn Kutluboğa, “serpmek” kelimesini yıkama diye anlamanın güç olduğunu belirtir: Rivayetlerde “su serpti, fakat yıkamadı” denir ve erkek çocukla kız çocuk ayrılır.[^5][^6] “İdrardan sakının” hadisinin benzerini Hâkim sahih senedle rivayet etmiştir.[^5]
+hd: darekutni | اسْتَنْزِهُوا مِنَ الْبَوْلِ فَإِنَّ عَامَّةَ عَذَابِ الْقَبْرِ مِنْهُ | Ebû Hüreyre’den gelir; Dârekutnî doğrusunun mürsel olduğunu söyler. Hüküm “idrar” kelimesinin kayıtsız söylenmesinden çıkarılır.
+tb: Ağır ve hafif necâset
+| Konu | Ağır | Hafif |
+| Ebû Hanîfe’ye göre | Necisliğinde nas var, karşısında nas yok | İki nas çatışır |
+| Ebû Yûsuf ve Muhammed’e göre | Necisliğinde birleşilmiştir, belvâ yoktur | Necisliğinde ihtilaf vardır |
+| Namaza engel olan miktar | Dirhemden fazlası | Elbisenin dörtte biri |
+| Örnek | Dışkı, idrar, kan, meni | Eti yenen hayvanın idrarı |
+ky: هن 1/38 | Muhammed’in fetvası
+ky: رد 1/320 | terste hafifliğin tercihi
+ky: رد 1/318 | çocuk ve yarasa idrarı
+ky: رد 1/319 | fare idrarı ve pisliği
+ky: عر 1/91 | idrar hadisi; serpmek
+ky: عر 1/93 | yıkama yorumuna itiraz
+oz: Ağır necâsette dirhem miktarı, hafif necâsette dörtte birden azı namaza engel olmaz.
+oz: Dirhem, katıda bir miskal ağırlık, sıvıda avuç içi genişliğidir.
+oz: İnsandan çıkıp abdest veya gusül gerektiren her şey ağır necâsettir.
+oz: Meni necistir; yaşı yıkanır, kurusu ovalanır.
+al: Elbisesinde tırnak kadar kan bulunan kimsenin namazı câiz midir? | Câizdir; dirhemden azdır. Fetva metnine göre yine de yıkamak sünnettir.
+al: Emzikli bebeğin idrarı elbiseye değse ne yapılır? | Yıkanır; yemek yemesiyle yememesi birdir.
+al: Paçasına hayvan tersi bulaşan kimse ne yapar? | Ebû Hanîfe’ye göre dirhemden fazlası namaza engeldir; Ebû Yûsuf ile Muhammed’e göre çok olmadıkça engel değildir.
+al: Aynı elbisede yarım dirhem kan ile biraz koyun idrarı varsa ne yapılır? | Hafif olan ağıra katılır; toplamı dirhemi geçerse yıkanmadan namaz kılınmaz.
+s: Ebû Hanîfe’ye göre necâseti hafif yapan nedir? | İki nassın çatışması | Miktarının azlığı | Kokusunun olmaması | Kuruması || Ebû Yûsuf ile Muhammed ihtilafı esas alır.
+s: Dirhem miktarı nereden alınmıştır? | İstincâ yerinden | Zekât nisabından | Mehrin en azından | Avuç hesabından || Taşla istincâdan sonra kalan eserle namaz câizdir.
+s: Hafif necâsette Muhammed’e göre engel olan miktar nedir? | Bir arşına bir arşın | Bir karışa bir karış | Dirhem | Elbisenin yarısı || Bir karış Ebû Yûsuf’un görüşüdür.
+s: Hayvan terslerinin hepsini temiz sayan kimdir? | Mâlik | Züfer | Ebû Hanîfe | Ebû Yûsuf || Züfer yalnız eti yenenin tersini temiz sayar.
+
+# 1-018
+## تَطْهِيرُ الْخُفِّ وَالْأَرْضِ، وَالنَّجَاسَةُ الْخَفِيفَةُ، وَمَا تُزَالُ بِهِ | Mestin ve yerin temizlenmesi, hafif necâsetler, necâseti gideren şeyler
+g: Her necâset yıkamakla giderilmez. Ovmak, silmek ve kurumak da bazı şeyleri temizler. Ünitede önce bunlar, sonra hafif ve affedilen necâsetler, sonunda suyun dışındaki sıvılarla temizlik anlatılır.
+bs: Meste değen necâset
+p: وَفِي الْفَتَاوَى: مَرَارَةُ كُلِّ شَيْءٍ كَبَوْلِهِ فِي الْحُكْمِ، وَإِذَا اجْتَرَّ الْبَعِيرُ فَأَصَابَ ثَوْبَ إِنْسَانٍ فَحُكْمُهُ حُكْمُ سِرْقِينِهِ لِوُصُولِهِ إِلَى جَوْفِهِ كَالْمَاءِ إِذَا وَصَلَ إِلَى جَوْفِهِ حُكْمُهُ حُكْمُ بَوْلِهِ. قَالَ: (وَإِذَا أَصَابَ الْخُفَّ نَجَاسَةٌ لَهَا جِرْمٌ كَالرَّوْثِ) وَالْعَذِرَةِ (فَجَفَّ فَدَلَكَهُ بِالْأَرْضِ جَازَ ‹م› ‹ز›، وَالرَّطْبُ وَمَا لَا جِرْمَ لَهُ كَالْخَمْرِ) وَالْبَوْلِ.
+p: (لَا يَجُوزُ فِيهِ إِلَّا الْغَسْلُ) وَهَذَا عِنْدَ أَبِي حَنِيفَةَ. وَقَالَ أَبُو يُوسُفَ: يُجْزِئُ الْمَسْحُ فِيهِمَا إِلَّا الْبَوْلَ وَالْخَمْرَ. وَقَالَ مُحَمَّدٌ: لَا يَجُوزُ فِيهِمَا إِلَّا الْغَسْلُ كَالثَّوْبِ، وَلِأَبِي يُوسُفَ إِطْلَاقُ قَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِذَا أَصَابَ خُفَّ أَحَدِكُمْ أَوْ نَعْلَهُ أَذًى فَلْيَدْلُكْهُمَا فِي الْأَرْضِ وَلْيُصَلِّ فِيهِمَا، فَإِنَّ ذَلِكَ طَهُورٌ لَهُمَا»،
+p: مِنْ غَيْرِ فَصْلٍ بَيْنَ الْيَابِسِ وَالرَّطْبِ وَالْمُسْتَجِدِّ وَغَيْرِهِ وَلِلضَّرُورَةِ الْعَامَّةِ، وَعَلَيْهِ أَكْثَرُ الْمَشَايِخِ، لِأَبِي حَنِيفَةَ هَذَا الْحَدِيثُ إِلَّا أَنَّ الرَّطْبَ إِذَا مُسِحَ بِالْأَرْضِ يَتَلَطَّخُ بِهِ الْخُفُّ أَكْثَرَ مِمَّا كَانَ فَلَا يُطَهِّرُهُ بِخِلَافِ الْيَابِسِ؛ لِأَنَّ الْخُفَّ لَا يَتَدَاخَلُهُ إِلَّا شَيْءٌ يَسِيرٌ وَهُوَ مَعْفُوٌّ عَنْهُ، وَلَا كَذَلِكَ الْبَوْلُ وَالْخَمْرُ؛
+p: لِأَنَّهُ لَيْسَ فِيهِ مَا يَجْتَذِبُ مِمَّا عَلَى الْخُفِّ فَيَبْقَى عَلَى حَالِهِ، حَتَّى لَوْ لَصَقَ عَلَيْهِ طِينٌ رَطْبٌ فَجَفَّ ثُمَّ دَلَّكَهُ جَازَ كَالَّذِي لَهُ جِرْمٌ، يُرْوَى ذَلِكَ عَنْ أَبِي يُوسُفَ، وَبِخِلَافِ الثَّوْبِ لِأَنَّهُ مُتَخَلِّلٌ فَتَتَدَاخَلُهُ أَجْزَاءُ النَّجَاسَةِ فَلَا تَزُولُ بِالْمَسْحِ فَيَجِبُ الْغَسْلُ. قَالَ: (وَالسَّيْفُ وَالْمِرْآةُ يُكْتَفَى بِمَسْحِهِمَا ‹ز›) فِيهِمَا؛ لِأَنَّهُمَا لِصَلَابَتِهِمَا لَا يَتَدَاخَلُهُمَا شَيْءٌ مِنَ النَّجَاسَةِ فَيَزُولُ بِالْمَسْحِ.
+t: el-Fetâvâ’da denmiştir ki: Her şeyin ödü, hükümde idrarı gibidir. Deve geviş getirip de bir insanın elbisesine değerse hükmü tersinin hükmüdür; çünkü karnına ulaşmıştır. Su da böyledir, karnına ulaşınca hükmü idrarının hükmü olur. Müellif dedi ki: {Meste ters} ve insan dışkısı {gibi kütlesi olan bir necâset değer, kurur, sonra onu yere sürterse câizdir ‹م› ‹ز›. Yaşında ve şarap} ile idrar {gibi kütlesi olmayanda ise}
+t: ¶{ancak yıkamak câizdir.} Bu, Ebû Hanîfe’ye göredir. Ebû Yûsuf der ki: Şarap ve idrar dışında ikisinde de silmek yeter. Muhammed der ki: Elbisede olduğu gibi ikisinde de ancak yıkamak câizdir. Ebû Yûsuf’un delili Hz. Peygamber’in sözünün kayıtsız olmasıdır: “Birinizin mestine veya ayakkabısına bir pislik değerse onları yere sürtsün ve onlarla namaz kılsın; bu onlar için temizliktir.”
+t: ¶Bu söz kuru ile yaşı, kütlesi olan ile olmayanı ayırmaz. Bir sebep de genel zarurettir. Meşâyihin çoğu bunun üzerindedir. Ebû Hanîfe’nin delili de bu hadistir; fakat yaş necâset yere silinince mest öncekinden daha çok bulaşır, onu temizlemez. Kuru böyle değildir; çünkü mestin içine ancak az bir şey işler, o da affedilmiştir. İdrar ve şarap böyle değildir;
+t: ¶çünkü onlarda mestin üzerindekini çekecek bir kütle yoktur, olduğu gibi kalır. Hatta üzerine yaş çamur yapışıp kurusa, sonra onu sürtse, kütlesi olan gibi câiz olur; bu Ebû Yûsuf’tan rivayet edilir. Elbise de böyle değildir; gevşek dokuludur, necâsetin parçaları içine işler, silmekle gitmez, yıkamak vâcip olur. Müellif dedi ki: {Kılıç ve aynada} her iki necâset için {silmekle yetinilir ‹ز›.} Çünkü sert olduklarından içlerine necâset işlemez, silmekle gider.
+k: **Harfler.** ‹م› kütlesi olan kuru necâsetin sürtmekle temizlenmesi: **Muhammed** ayrılır; ‹ز› kütlesi olan kuru necâsetin sürtmekle temizlenmesi: **Züfer** ayrılır; ‹ز› kılıç ve aynanın silmekle temizlenmesi: **Züfer** ayrılır.
+k: Muhammed’in sözü kıyastır, öbürü istihsandır. Muhammed yalnız meniyi ayırır; onda sürtmeyi yeterli görür.[^1] Rey şehrindeki belvâyı görünce bu sözünden döndüğü rivayet edilir.[^2]
+kd: Fetva metninde kütle, kuruduktan sonra görünen her şeydir; başkasından bulaşmış da olsa olur. Üzerine toprak yapışmış idrar ve şarap da böyledir, eseri gidinceye kadar sürtmekle temizlenir.[^3][^4]
+kd: Silmekle temizlenme gözeneği olmayan her düz şeyi kapsar: ayna, tırnak, kemik, cam, sırlı kap ve nakışsız gümüş levha.[^4]
+dk: Hadis Ebû Dâvûd’da mânâca vardır: Mescide gelen ayakkabısına bakar, pislik görürse siler ve onlarla namaz kılar. Öbür rivayetin senedine Nevevî sahih demiştir; Münzirî ise râvilerden biri hakkında söz edildiğini söyler.[^5][^6]
+hd: abudawud | فَإِنْ رَأَى فِي نَعْلَيْهِ قَذَرًا أَوْ أَذًى فَلْيَمْسَحْهُ وَلْيُصَلِّ فِيهِمَا | Ebû Saîd el-Hudrî’nin rivayetidir. Ayakkabının silmekle temizlendiğine delildir.
+ky: هن 1/36 | Muhammed’in kıyası ve meniyi ayırması
+ky: هن 1/38 | Muhammed’in dönüşü
+ky: رد 1/309 | sürtmekle temizlenen mest
+ky: رد 1/310 | kütlenin tarifi; düz şeyler
+ky: عر 1/93 | ayakkabı hadisi
+ky: عر 1/94 | senedi
+bs: Yerin temizlenmesi
+p: قَالَ: (وَإِذَا أَصَابَتِ الْأَرْضَ نَجَاسَةٌ فَذَهَبَ أَثَرُهَا جَازَتِ ‹ز› ‹ف› الصَّلَاةُ عَلَيْهَا دُونَ التَّيَمُّمِ)؛ لِأَنَّ طَهَارَةَ الصَّعِيدِ ثَبَتَتْ شَرْطًا بِنَصِّ الْكِتَابِ فَلَا يَتَأَدَّى بِمَا ثَبَتَ بِالْحَدِيثِ. وَقَالَ زُفَرُ: لَا تَجُوزُ الصَّلَاةُ كَالتَّيَمُّمِ. وَلَنَا أَنَّ الْأَرْضَ تَنْشَفُ وَالْهَوَاءُ يَجْذِبُ مَا ظَهَرَ مِنْهَا، فَقُلْتُ: وَالْقَلِيلُ لَا يَمْنَعُ جَوَازَ الصَّلَاةِ وَيَمْنَعُ التَّيَمُّمَ.
+p: وَرَوَى ابْنُ كَاسٍ عَنْ أَصْحَابِنَا جَوَازَ التَّيَمُّمِ أَيْضًا لِلْحَدِيثِ؛ لِأَنَّ النَّجَاسَةَ اسْتَحَالَتْ إِلَى أَجْزَاءِ الْأَرْضِ؛ لِأَنَّ مِنْ شَأْنِ الْأَرْضِ جَذْبَ الْأَشْيَاءِ إِلَى طَبْعِهَا، وَبِالِاسْتِحَالَةِ تَطْهُرُ كَالْخَمْرِ إِذَا تَخَلَّلَتْ فَيَجُوزُ التَّيَمُّمُ، وَإِذَا أَصَابَتِ الْأَرْضَ نَجَاسَةٌ، إِنْ كَانَتْ رَخْوَةً يَصُبُّ عَلَيْهَا الْمَاءَ فَتَطْهُرُ لِأَنَّهَا تُنَشِّفُ الْمَاءَ فَيَطْهُرُ وَجْهُ الْأَرْضِ، وَإِنْ كَانَتْ صُلْبَةً يُصَبُّ الْمَاءُ عَلَيْهَا ثُمَّ تُكْبَسُ الْحَفِيرَةُ الَّتِي اجْتَمَعَ فِيهَا الْغُسَالَةُ.
+t: Müellif dedi ki: {Yere necâset değer ve eseri giderse üzerinde namaz ‹ز› ‹ف› câizdir, teyemmüm değildir.} Çünkü teyemmümde toprağın temizliği Kitabın nassıyla şart olarak sabittir; hadisle sabit olanla yerine gelmez. Züfer der ki: Teyemmüm gibi namaz da câiz değildir. Bizim delilimiz şudur: Yer kurutur, hava da yüzünde kalanı çeker, necâset azalır. Az olan ise namazın câiz olmasına engel değildir, teyemmüme engeldir.
+t: ¶İbn Kâs, ashabımızdan hadis sebebiyle teyemmümün de câiz olduğunu rivayet etmiştir. Çünkü necâset yerin parçalarına dönüşmüştür; yerin hâli, eşyayı kendi tabiatına çekmektir. Dönüşmekle temizlenir, sirkeleşen şarap gibi; öyleyse teyemmüm câizdir. Yere necâset değer ve yer yumuşaksa üzerine su dökülür, temizlenir; çünkü yer suyu emer ve yüzü temizlenir. Sertse üzerine su dökülür, sonra yıkama suyunun toplandığı çukur doldurulup bastırılır.
+k: **Harfler.** ‹ز› kuruyan yerde namazın câiz olması: **Züfer** ayrılır; ‹ف› kuruyan yerde namazın câiz olması: **Şâfiî** ayrılır.
+k: Şerhin “hadisle sabit olan” dediği, “Yerin temizliği kurumasıdır” rivayetidir.[^1]
+kd: Fetvaya esas metin de şöyledir: Yer, kuruyup renk ve koku gibi eseri gidince namaz için temiz olur, teyemmüm için olmaz. Çünkü namazda temizlik, teyemmümde ise temizleyicilik aranır.[^2]
+kd: Döşenmiş tuğla, yerde dikili duran ağaç ve ot da yer gibi kuruyunca temizlenir. Yere bağlı olmayan şey ise ancak yıkanır; değirmen taşı gibi pürüzlü taş bunun dışındadır.[^2][^3]
+dk: “Yerin temizliği kurumasıdır” sözü Hz. Peygamber’den değil, yalnız Muhammed b. Hanefiyye’nin sözü olarak bilinir. İbn Kutluboğa bunun yanında İbn Ömer hadisini zikreder: Mescitte köpekler gelip geçer, idrar ederdi; oraya su serpmezlerdi.[^4]
+ky: هن 1/37 | kurumanın delili
+ky: رد 1/311 | namaz ile teyemmümün ayrılması
+ky: رد 1/312 | yere bağlı olan ve olmayan şeyler
+ky: عر 1/97 | “kurumasıdır” sözü
+bs: Hafif ve affedilen necâsetler
+p: قَالَ: (وَبَوْلُ مَا يُؤْكَلُ لَحْمُهُ ‹م›، وَبَوْلُ الْفَرَسِ، وَدَمُ السَّمَكِ ‹ف›، وَلُعَابُ الْبَغْلِ وَالْحِمَارِ وَخُرْءُ مَا لَا ‹سم› يُؤْكَلُ لَحْمُهُ مِنَ الطُّيُورِ نَجَاسَتُهُ مُخَفَّفَةٌ) أَمَّا بَوْلُ مَا يُؤْكَلُ لَحْمُهُ فَطَاهِرٌ عِنْدَ مُحَمَّدٍ لِحَدِيثِ الْعُرَنِيِّينَ، وَيَدْخُلُ فِيهِ بَوْلُ الْفَرَسِ عِنْدَهُ أَيْضًا، وَلَهُمَا أَنَّهُ اسْتَحَالَ إِلَى نَتَنٍ وَخَبَثٍ فَيَكُونُ نَجِسًا كَبَوْلِ مَا لَا يُؤْكَلُ لَحْمُهُ،
+p: إِلَّا أَنَّا قُلْنَا بِتَخْفِيفِهِ لِلتَّعَارُضِ، وَحَدِيثُ الْعَرَنِيِينِ نُسِخَ كَالْمُثْلَةِ، وَدَمُ السَّمَكِ لَيْسَ بِدَمٍ حَقِيقَةً لِأَنَّهُ يَبِيضُ بِالشَّمْسِ. وَعَنْ أَبِي يُوسُفَ أَنَّهُ نَجِسٌ، فَقُلْنَا بِخِفَّتِهِ لِذَلِكَ، وَلُعَابُ الْبَغْلِ وَالْحِمَارِ لِتَعَارُضِ النُّصُوصِ، وَخُرْءُ مَا لَا يُؤْكَلُ لَحْمُهُ مِنَ الطُّيُورِ لِعُمُومِ الْبَلْوَى، فَإِنَّهُ لَا يُمْكِنُ الِاحْتِرَازُ عَنْهُ، لِأَنَّهَا تَزْرَقُ مِنَ الْهَوَاءِ.
+p: وَعِنْدَ مُحَمَّدٍ نَجَاسَتُهُ غَلِيظَةٌ؛ لِأَنَّهَا لَا تُخَالِطُ النَّاسَ فَلَا بَلْوَى، وَجَوَابُهُ مَا قُلْنَا. قَالَ: (وَخُرْءُ مَا يُؤْكَلُ لَحْمُهُ مِنَ الطُّيُورِ طَاهِرٌ ‹ف›) لِإِجْمَاعِ الْمُسْلِمِينَ عَلَى تَرْكِ الْحَمَامَاتِ فِي الْمَسَاجِدِ، وَلَوْ كَانَ نَجِسًا لَأَخْرَجُوهَا خُصُوصًا فِي الْمَسْجِدِ الْحَرَامِ. قَالَ: (إِلَّا الدَّجَاجَ وَالْبَطَّ الْأَهْلِيَّ فَنَجَاسَتُهُمَا غَلِيظَةٌ) بِالْإِجْمَاعِ.
+p: قَالَ: (وَإِذَا انْتَضَحَ عَلَيْهِ الْبَوْلُ مِثْلَ رُءُوسِ الْإِبَرِ فَلَيْسَ بِشَيْءٍ ‹ف›) لِأَنَّهُ لَا يُمْكِنُ الِاحْتِرَازُ عَنْهُ وَفِيهِ حَرَجٌ فَيَنْتَفِي، وَلَيْسَ بَوْلُ الْخَفَافِيشِ وَخُرْؤُهَا وَلَا دَمُ الْبَقِّ وَالْبَرَاغِيثِ بِشَيْءٍ لِمَا ذَكَرْنَا. قَالَ الْكَرْخِيُّ: وَمَا يَبْقَى مِنَ الدَّمِ فِي اللَّحْمِ وَالْعُرُوقِ طَاهِرٌ. وَعَنْ أَبِي يُوسُفَ أَنَّهُ مَعْفُوٌّ فِي الْأَكْلِ دُونَ الثِّيَابِ. فَصْلٌ: (وَيَجُوزُ إِزَالَةُ النَّجَاسَةِ بِالْمَاءِ) وَلَا خِلَافَ فِيهِ.
+t: Müellif dedi ki: {Eti yenen hayvanın idrarı ‹م›, atın idrarı, balığın kanı ‹ف›, katır ile eşeğin salyası ve eti yenmeyen ‹سم› kuşların pisliğinin necâseti hafiftir.} Eti yenen hayvanın idrarı, Ureyneliler hadisi sebebiyle Muhammed’e göre temizdir; ona göre atın idrarı da buna girer. İkisinin delili, onun kokmuş ve pis bir şeye dönüşmesidir; eti yenmeyenin idrarı gibi necis olur.
+t: ¶Fakat naslar çatıştığı için hafif olduğuna hükmettik. Ureyneliler hadisi, uzuv kesme cezası (müsle) gibi neshedilmiştir. Balığın kanı gerçekte kan değildir; çünkü güneşte beyazlaşır. Ebû Yûsuf’tan necis olduğu nakledilmiştir, bu yüzden hafif dedik. Katır ile eşeğin salyası nasların çatışması sebebiyle, eti yenmeyen kuşların pisliği ise belvâ genel olduğu için hafiftir; ondan sakınmak mümkün değildir, çünkü havadan bırakırlar.
+t: ¶Muhammed’e göre necâseti ağırdır; çünkü bu kuşlar insanlara karışmaz, belvâ yoktur. Cevabı söylediğimizdir. Müellif dedi ki: {Eti yenen kuşların pisliği temizdir ‹ف›.} Çünkü müslümanlar güvercinleri mescitlerde bırakmakta birleşmiştir; necis olsaydı onları, hele Mescid-i Harâm’dan çıkarırlardı. Müellif dedi ki: {Tavuk ve evcil ördek bunun dışındadır, bunların necâseti} icmâ ile {ağırdır.}
+t: ¶Müellif dedi ki: {Üzerine iğne uçları kadar idrar sıçrarsa bir şey gerekmez ‹ف›.} Çünkü ondan sakınmak mümkün değildir; bunda güçlük vardır, güçlük kaldırılmıştır. Yarasaların idrarı ve pisliği ile tahtakurusu ve pirenin kanı da söylediğimiz sebeple bir şey gerektirmez. Kerhî der ki: Etin içinde ve damarlarda kalan kan temizdir. Ebû Yûsuf’tan yemekte affedildiği, elbisede affedilmediği nakledilmiştir. Fasıl. {Necâseti su ile gidermek câizdir}; bunda ihtilaf yoktur.
+k: **Harfler.** ‹م› eti yenen hayvanın idrarının necis olması: **Muhammed** ayrılır; ‹ف› balık kanının hafif sayılması: **Şâfiî** ayrılır; ‹سم› eti yenmeyen kuşların pisliğinin hafif sayılması: **Ebû Yûsuf ile Muhammed** ayrılır; ‹ف› eti yenen kuşların pisliğinin temiz olması: **Şâfiî** ayrılır; ‹ف› sıçrayan idrarın affedilmesi: **Şâfiî** ayrılır.
+k: Metindeki سم harfi kuş pisliğinde “iki imam ayrılır” der. Şerh ve el-Hidâye ise ayrılanın yalnız Muhammed olduğunu, Ebû Yûsuf’un Ebû Hanîfe ile birlikte bulunduğunu söyler.[^1]
+kd: Balık kanı ile katır ve eşeğin salyası, fetva metninin notuna göre mezhepte temizdir.[^2] İğne ucu kadar sıçrayan idrar elbisede affedilir; az suya düşerse esah olan görüşte suyu necis kılar.[^2][^3]
+kd: Ureyneliler hadisindeki içme izni hakkında Ebû Hanîfe’ye göre eti yenen hayvanın idrarı tedavi için de içilmez.[^4] Başka ilaç bilinmediğinde haram şeyle tedaviye izin veren görüşle fetva verildiği de nakledilmiştir.[^4]
+hd: bukhari | يَشْرَبُوا مِنْ أَبْوَالِهَا وَأَلْبَانِهَا | Enes’in rivayet ettiği Ureyneliler hadisidir. Muhammed eti yenen hayvanın idrarının temiz olduğuna bunu delil getirir.
+ky: هن 1/38 | kuş pisliğinde ayrılan imam
+ky: رد 1/322 | balık kanı ve salya; sıçrayan idrar
+ky: رد 1/323 | az suya düşmesi
+ky: رد 1/210 | tedavi
+bs: Sudan başka sıvıyla temizlemek
+p: قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «ثُمَّ اغْسِلِيهِ بِالْمَاءِ». قَالَ: (وَبِكُلِّ مَائِعٍ طَاهِرٍ) يَنْعَصِرُ بِالْعَصْرِ. (كَالْخَلِّ ‹م› ‹ز› ‹ف› وَمَاءِ الْوَرْدِ) وَمَا يُعْتَصَرُ مِنَ الشَّجَرِ وَالْوَرَقِ. وَقَالَ مُحَمَّدٌ وَزُفَرُ: لَا يَجُوزُ إِلَّا بِالْمَاءِ. وَعَنْ أَبِي يُوسُفَ فِي الْبَدَنِ رِوَايَتَانِ لِمُحَمَّدٍ: قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «ثُمَّ اغْسِلِيهِ بِالْمَاءِ». وَلَوْ جَازَ بِغَيْرِ الْمَاءِ لَمَا كَانَ فِي التَّعْيِينِ فَائِدَةٌ، وَبِالْقِيَاسِ عَلَى الْحُكْمِيَّةِ.
+p: وَلَهُمَا قَوْله تَعَالَى: ﴿وَثِيَابَكَ فَطَهِّرْ﴾ وَتَطْهِيرُ الثَّوْبِ إِزَالَةُ النَّجَاسَةِ عَنْهُ وَقَدْ وُجِدَ فِي الْخَلِّ حَقِيقَةً، وَالْمُرَادُ مِنَ الْحَدِيثِ الْإِزَالَةُ مُطْلَقًا حَتَّى لَوْ أَزَالَهَا بِالْقَطْعِ جَازَ، وَالْإِزَالَةُ تَتَحَقَّقُ بِمَا ذَكَرْنَا كَمَا فِي الْمَاءِ لِاسْتِوَائِهِمَا فِي الْمُوجِبِ لِلزَّوَالِ مِنْ تَرْقِيقِ النَّجَاسَةِ وَاخْتِلَاطِهَا بِالْمَائِعِ بِالدَّلْكِ وَتَقَاطُرِهَا بِالْعَصْرِ شَيْئًا فَشَيْئًا إِلَى أَنْ تَفْنَى بِالْكُلِّيَّةِ،
+p: وَذِكْرُ الْمَاءِ فِي الْحَدِيثِ وَرَدَ عَلَى مَا هُوَ الْمُعْتَادُ غَالِبًا لَا لِلتَّقْيِيدِ بِهِ لِمَا ذَكَرْنَا، وَالْقِيَاسُ عَلَى الْحُكْمِيَّةِ لَا يَسْتَقِيمُ لِأَنَّهَا عِبَادَةٌ لَا يُعْقَلُ مَعْنَاهَا، أَلَا تَرَى أَنَّهُ يَجِبُ غَسْلُ غَيْرِ مَوْضِعِ النَّجَاسَةِ، فَيُقْتَصَرُ عَلَى مَوْرِدِ الشَّرْعِ وَهُوَ الْمَاءُ، أَمَّا الْحَقِيقَةُ فَالْمَقْصُودُ إِزَالَةُ النَّجَاسَةِ وَقَدْ زَالَتْ لِمَا بَيَّنَّا.
+t: Hz. Peygamber “Sonra onu suyla yıka” buyurmuştur. Müellif dedi ki: {Sirke ‹م› ‹ز› ‹ف› ve gül suyu gibi} sıkınca çıkan {her temiz sıvıyla da câizdir}; ağaçtan ve yapraktan sıkılan da böyledir. Muhammed ve Züfer der ki: Ancak suyla câizdir. Beden hakkında Ebû Yûsuf’tan iki rivayet vardır. Muhammed’in delili Hz. Peygamber’in “Sonra onu suyla yıka” sözüdür; sudan başkasıyla câiz olsaydı suyu belirtmenin faydası kalmazdı. Bir de hükmî necâsete kıyas eder.
+t: ¶İkisinin delili Allah Teâlâ’nın “Elbiseni temizle” sözüdür. Elbiseyi temizlemek ondaki necâseti gidermektir; bu, sirkede gerçekten bulunmuştur. Hadisten maksat da mutlak olarak gidermektir; hatta onu kesip atarak giderse câizdir. Gidermek, suda olduğu gibi söylediğimiz sıvıyla da gerçekleşir. Çünkü ikisi, gitmeyi gerektiren şeyde birdir: Necâset incelir, ovmakla sıvıya karışır, sıkmakla azar azar damlar ve büsbütün biter.
+t: ¶Hadiste suyun anılması, çoğunlukla âdet olana göredir; söylediğimiz sebeple onunla sınırlamak için değildir. Hükmî necâsete kıyas etmek de doğru olmaz; çünkü o, mânâsı akılla kavranmayan bir ibadettir. Görmez misin, necâsetin bulunmadığı yeri yıkamak vâcip oluyor. Öyleyse o, şeriatın bildirdiği yerde, yani suda kalır. Hakikî necâsette ise maksat necâseti gidermektir; açıkladığımız gibi o da gitmiştir.
+k: **Harfler.** ‹م› sudan başka sıvıyla temizlemek: **Muhammed** ayrılır; ‹ز› sudan başka sıvıyla temizlemek: **Züfer** ayrılır; ‹ف› sudan başka sıvıyla temizlemek: **Şâfiî** ayrılır.
+k: Suyu şart koşanlar şöyle der: Sıvı, necâsete ilk değdiğinde necis olur, necis olan da temizlemez. Suda bu kıyas zaruret sebebiyle bırakılmıştır.[^1]
+kd: Fetvaya esas metinde necâset, kullanılmış su ile ve necâseti söken, sıkılınca çıkan her temiz sıvıyla giderilir. Yağ ve süt gibi sökmeyen sıvıyla giderilmez.[^2]
+dk: “Sonra onu suyla yıka” hadisi bu lafızla bulunamamıştır. Buhârî ve Müslim’de Esmâ hadisi “Onu kazır, suyla ovar, üzerine su serper, sonra onunla namaz kılar” mânâsındadır.[^3]
+or: 74:4 | وثيابك فطهر | Temizlemek emredilmiş, onu yapacak şey belirtilmemiştir; Ebû Hanîfe ile Ebû Yûsuf’un delili bu kayıtsızlıktır.
+hd: tirmidhi | حُتِّيهِ ثُمَّ اقْرُصِيهِ بِالْمَاءِ ثُمَّ رُشِّيهِ وَصَلِّي فِيهِ | Esmâ bint Ebî Bekir’in rivayetidir. Elbiseye değen hayız kanı hakkındadır.
+tb: Ne, nasıl temizlenir
+| Şey | Temizlenme yolu |
+| Mest, ayakkabı (kütlesi olan kuru necâset) | Yere sürtmek |
+| Mest (yaş necâset, idrar, şarap) | Yıkamak; Ebû Yûsuf’a göre yaşında da silmek yeter |
+| Kılıç, ayna, cam | Silmek |
+| Yer | Kuruyup eserinin gitmesi (namaz için) |
+| Elbise ve beden | Yıkamak; kuru menide ovalamak |
+ky: هن 1/36 | suyu şart koşanların delili
+ky: رد 1/309 | necâseti gideren sıvılar
+ky: عر 1/95 | Esmâ hadisi
+oz: Mestteki kütlesi olan kuru necâset sürtmekle, düz ve sert şeylerdeki necâset silmekle temizlenir.
+oz: Kuruyup eseri giden yerde namaz kılınır, ondan teyemmüm edilmez.
+oz: Eti yenen hayvanın idrarı Ebû Hanîfe ile Ebû Yûsuf’a göre hafif necâset, Muhammed’e göre temizdir.
+oz: Eti yenen kuşların pisliği temizdir; tavuk ve evcil ördeğinki ağır necâsettir.
+oz: Hakikî necâset, onu söken her temiz sıvıyla giderilir; abdest ve gusül ise ancak suyla olur.
+al: Ayakkabısının altına ters bulaşan kimse kuruduktan sonra onu toprağa sürtse yeter mi? | Yeter; kütlesi olan kuru necâset sürtmekle gider.
+al: Balık temizlerken elbiseye sıçrayan kanla namaz kılınır mı? | Kılınır; balığın kanı gerçekte kan değildir.
+al: Kuruyan avluda namaz kılan, aynı yerden teyemmüm edebilir mi? | Namaz kılar, fakat oradan teyemmüm etmez.
+al: Elbisedeki kan sirkeyle çıkarılsa temiz olur mu? | Ebû Hanîfe ile Ebû Yûsuf’a göre olur; Muhammed’e göre su gerekir.
+s: Bıçağın üzerindeki kan nasıl temizlenir? | Silmekle | Yalnız yıkamakla | Kurutmakla | Toprağa gömmekle || Sert ve düz olduğundan içine necâset işlemez.
+s: Kuruyan yerden teyemmüm niçin câiz değildir? | Toprağın temizliği Kur’an’la şart kılındığı için | Toz bulunmadığı için | Yer sert olduğu için | Güneş gördüğü için || Hadisle sabit olan, bu şartı yerine getirmez.
+s: Hangi kuşun pisliği ağır necâsettir? | Tavuğun | Güvercinin | Serçenin | Kartalın || Kartal gibi eti yenmeyenlerinki hafiftir.
+s: Sudan başka sıvıyla necâseti gidermeyi câiz görmeyen kimdir? | Muhammed | Ebû Hanîfe | Ebû Yûsuf (elbisede) | Kerhî || Züfer ve Şâfiî de onunla birliktedir.
 
