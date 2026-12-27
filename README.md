@@ -6,7 +6,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Dünya Medreseleri doğrulaması ve dört yeni medrese (27 Aralık 2026, sw v1178)
+## Dünya Medreseleri doğrulaması ve dört yeni medrese (27 Aralık 2026, sw v1179)
 - 11 medresenin sınıf listeleri kaynaklarıyla karşılaştırıldı. Ezher, Pakistan ve Malezya aynen doğru çıktı. Düzeltilenler: Deobend (resmî 2020 nisâbı), Nedve (2026 programı), Lirboyo (liste kaymıştı), Fas (Vakıflar Bakanlığı kitapları, sınıf sınıf), Karadeniz (makale; artık taslak değil), Doğu, Mahzara, Havza (bir müellif).
 - Yeni: Medine Üniversitesi, Zeytûne, Terîm Ribâtı, Osmanlı Medresesi. Kaynak adresleri `M` içinde `src` alanındadır.
 - Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
