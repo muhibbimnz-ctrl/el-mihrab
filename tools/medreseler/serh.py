@@ -84,7 +84,7 @@ def dengele(x):   # Telhîs parantezi iki öbeğe bölünmüşse her parçada ta
         if d<0:e+=1;d=0
     assert e<2 and d<2,x[:60]
     return '('*e+x+')'*d
-if k=='meani':
+if k in('meani','ihtiyar'):
     for b in B:
         for x in b['o']:
             if x.get('p'):x['p']=[dengele(q) for q in x['p']]

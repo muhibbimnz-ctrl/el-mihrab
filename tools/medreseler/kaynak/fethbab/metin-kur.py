@@ -32,7 +32,7 @@ for f in sorted(glob.glob(K+'/sm/*.json')):
     t=HM(t)
     if t.startswith('===\n'):t=t[4:]  # metin bölümü boş sayfa: ayraç başta kalır
     mt,_,sr=t.partition('\n===\n') if '\n===' in t else ('','',t)
-    C.setdefault(y.split('/')[0],[]).append('\n'.join(['@@'+y]+['%% '+l.strip() for l in mt.split('\n') if l.strip()]+[l.strip() for l in sr.split('\n') if l.strip()]))
+    C.setdefault(y.split('/')[0],[]).append('\n'.join(['@@'+y]+['%% '+l.strip() for l in mt.split('\n') if l.strip()]+[l.strip() for l in sr.replace('\n*\n','\n').split('\n') if l.strip()]))
 for c,L in C.items():open(f'{D}metin-{c}.txt','w',encoding='utf8').write('\n'.join(L)+'\n');print('cilt',c,len(L),'sayfa')
 if DZ:print('KULLANILMAYAN DÜZELTME',DZ)
 # kitabın kendi sayfaları dipnotta [[feb c/s|ibare]] ile gösterilir: $KAY/feb.txt her kuruluşta yenilenir

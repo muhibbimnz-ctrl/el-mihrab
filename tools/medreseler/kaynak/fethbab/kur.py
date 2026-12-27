@@ -84,13 +84,15 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
             if k=='m':
                 w=nz(v).split();MM+=w;say['m']+=len(w)
                 if M[my:my+len(w)]!=w:HATA.append(f'{y} METİN DEPODAN AYRI: {[ (a,b) for a,b in zip(M[my:my+len(w)],w) if a!=b][:3]}')
-                my+=len(w);bek=[v,''];continue
-            if k=='mt':bek[1]=v;continue
+                my+=len(w);bek=[bek[0]+(' ' if bek[0][-1] in '.،؛:' else '. ')+v,bek[1]] if bek else [v,''];continue # art arda iki m: birleşir
+            if k=='mt':bek[1]=(bek[1]+' '+v).strip();continue
             if k in('a','h'):
                 son,_,bas=v[2:].partition(' | ');r=al(son,y)
-                if not r:continue
+                if not r:
+                    o=o or {'c':[],'t':[],'k':[],'d':[],'s':''};continue
                 say['a']+=len(r);o={'c':[],'t':[],'k':[],'d':[],'s':r[0][1] if r[0][1]==r[-1][1] else r[0][1]+'–'+r[-1][1].split('/')[1]}
                 if bek:o['m'],o['mt']=bek;bek=None
+                if k=='h' and len(r)>30:HATA.append(f'{y} BAŞLIK ŞERH YUTMUŞ {len(r)} kelime')
                 if k=='h':o['h']=[' '.join(x[0] for x in r).strip('()'),bas];U['o'].append(o);continue
                 par=[[]]
                 for j,x in enumerate(r):
@@ -126,7 +128,7 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
         if mk:U['mk']=mk
         ad=os.path.basename(f)[:-4];U['p']=next((i for i,x in enumerate(PC,1) if x[1]<=ad<=x[2]),0)
         if not U['p']:HATA.append(ad+' hiçbir PDF cildinde değil')
-        U['c']=int(C);sy=[o['s'] for o in U['o']];U['sf']=sy[0].split('–')[0]+'–'+re.split('[/–]',sy[-1])[-1];Z.append(U)
+        U['c']=int(C);sy=[o['s'] for o in U['o']] or ['0/0'];U['sf']=sy[0].split('–')[0]+'–'+re.split('[/–]',sy[-1])[-1];Z.append(U)
     if py!=len(''.join(MM)):HATA.append(f'{C}. cilt: şerh parantezlerinde geçmeyen metin: {"".join(MM)[py:py+40]}')
     print(f'{C}. cilt: kalan şerh {len(T)-yer} kelime, kalan metin {len(M)-my} kelime · sıradaki:',' '.join(x[0] for x in T[yer:yer+8]))
 os.makedirs('data/medreseler/serh/fethbab',exist_ok=True);W=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
