@@ -352,31 +352,31 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-078 | Çocukların nafakası ve emzirme | 2/203–205 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-079 | Usulün ve mahrem akrabanın nafakası | 2/205–208 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-080 | Din farkı, gaip oğulun malı, geçen nafaka | 2/208–212 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 2-081 | Azat etmek: mânâsı, fazileti ve sarih lafızları | 2/213–215 | evet | yapılmadı | yapılmadı |
-| 2-082 | Azat etmek: kinâye lafızlar ve mahrem akrabaya mâlik olmak | 2/215–219 | evet | yapılmadı | yapılmadı |
-| 2-083 | Hamlin tâbi oluşu; kölenin bir kısmını azat etmek | 2/219–222 | evet | yapılmadı | yapılmadı |
-| 2-084 | Kapalı azat etme ve kura | 2/222–225 | evet | yapılmadı | yapılmadı |
-| 2-085 | Azatlığa yemin ve mal karşılığı azat etmek | 2/225–227 | evet | yapılmadı | yapılmadı |
-| 2-086 | Tedbîr: ölümden sonra azat etmek | 2/227–230 | evet | yapılmadı | yapılmadı |
-| 2-087 | İstîlâd: ümmüveled ve hükümleri | 2/230–234 | evet | yapılmadı | yapılmadı |
-| 2-088 | Velâ | 2/234–238 | evet | yapılmadı | yapılmadı |
-| 2-089 | Kitabet: mânâsı, akdi ve bedeli | 2/239–242 | evet | yapılmadı | yapılmadı |
-| 2-090 | Mükâtebin tasarrufları, âcizliği ve ölümü | 2/242–245 | evet | yapılmadı | yapılmadı |
-| 2-091 | Yeminin mânâsı ve üç çeşidi | 2/246–250 | evet | yapılmadı | yapılmadı |
-| 2-092 | Yemin lafızları: isimler, sıfatlar ve bağlama | 2/250–253 | evet | yapılmadı | yapılmadı |
-| 2-093 | Yemin sayılmayan sözler, yemin harfleri ve istisna | 2/253–255 | evet | yapılmadı | yapılmadı |
-| 2-094 | Yemin kefâreti ve helâli haram kılmak | 2/255–260 | evet | yapılmadı | yapılmadı |
-| 2-095 | Girmemeye ve oturmamaya yemin | 2/260–264 | evet | yapılmadı | yapılmadı |
-| 2-096 | Çıkmamaya, gelmeye ve izne yemin | 2/264–268 | evet | yapılmadı | yapılmadı |
-| 2-097 | Yemekte ve içmekte yemin | 2/268–272 | evet | yapılmadı | yapılmadı |
-| 2-098 | Hayatla kayıtlanan yeminler, yakın vakit ve katık | 2/272–275 | evet | yapılmadı | yapılmadı |
-| 2-099 | Yemekte vasıf ve cins; öğün vakitleri | 2/275–277 | evet | yapılmadı | yapılmadı |
-| 2-100 | Niyet, bağlı kalmanın mümkün olması ve süs eşyası | 2/277–280 | evet | yapılmadı | yapılmadı |
-| 2-101 | Uyumak, oturmak ve Kâbe’ye yürümek üzerine yemin | 2/280–282 | evet | yapılmadı | yapılmadı |
-| 2-102 | Oruç, namaz, doğum, borç ödeme ve koklama üzerine yemin | 2/282–286 | evet | yapılmadı | yapılmadı |
-| 2-103 | Konuşmamaya yemin; vekilin işi | 2/286–289 | evet | yapılmadı | yapılmadı |
-| 2-104 | Konuşmanın sınırı, gün ve gece, izafet ve vakitler | 2/289–291 | evet | yapılmadı | yapılmadı |
-| 2-105 | İlk ve son köle, müjde, kefâret niyeti ve “için” harfi | 2/291–296 | evet | yapılmadı | yapılmadı |
+| 2-081 | Azat etmek: mânâsı, fazileti ve sarih lafızları | 2/213–215 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-082 | Azat etmek: kinâye lafızlar ve mahrem akrabaya mâlik olmak | 2/215–219 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-083 | Hamlin tâbi oluşu; kölenin bir kısmını azat etmek | 2/219–222 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-084 | Kapalı azat etme ve kura | 2/222–225 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-085 | Azatlığa yemin ve mal karşılığı azat etmek | 2/225–227 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-086 | Tedbîr: ölümden sonra azat etmek | 2/227–230 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-087 | İstîlâd: ümmüveled ve hükümleri | 2/230–234 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-088 | Velâ | 2/234–238 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-089 | Kitabet: mânâsı, akdi ve bedeli | 2/239–242 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-090 | Mükâtebin tasarrufları, âcizliği ve ölümü | 2/242–245 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-091 | Yeminin mânâsı ve üç çeşidi | 2/246–250 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-092 | Yemin lafızları: isimler, sıfatlar ve bağlama | 2/250–253 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-093 | Yemin sayılmayan sözler, yemin harfleri ve istisna | 2/253–255 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-094 | Yemin kefâreti ve helâli haram kılmak | 2/255–260 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-095 | Girmemeye ve oturmamaya yemin | 2/260–264 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-096 | Çıkmamaya, gelmeye ve izne yemin | 2/264–268 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-097 | Yemekte ve içmekte yemin | 2/268–272 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-098 | Hayatla kayıtlanan yeminler, yakın vakit ve katık | 2/272–275 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-099 | Yemekte vasıf ve cins; öğün vakitleri | 2/275–277 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-100 | Niyet, bağlı kalmanın mümkün olması ve süs eşyası | 2/277–280 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-101 | Uyumak, oturmak ve Kâbe’ye yürümek üzerine yemin | 2/280–282 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-102 | Oruç, namaz, doğum, borç ödeme ve koklama üzerine yemin | 2/282–286 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-103 | Konuşmamaya yemin; vekilin işi | 2/286–289 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-104 | Konuşmanın sınırı, gün ve gece, izafet ve vakitler | 2/289–291 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-105 | İlk ve son köle, müjde, kefâret niyeti ve “için” harfi | 2/291–296 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-106 | Satış: mânâsı, meşruiyeti ve lafızları | 2/296–298 | evet | yapılmadı | yapılmadı |
 | 2-107 | Îcaptan dönme, akdin bağlayıcılığı ve meclis muhayyerliği | 2/298–301 | evet | yapılmadı | yapılmadı |
 | 2-108 | Satılanı ve semeni bilmek; yığın ve arşınla satış | 2/301–304 | evet | yapılmadı | yapılmadı |
