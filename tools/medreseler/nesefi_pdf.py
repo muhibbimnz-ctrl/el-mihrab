@@ -5,7 +5,7 @@ import json,re,sys,os,io
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader
 sys.path.insert(0,'tools/medreseler');import celaleyn_pdf as C
-CILT=[('Mukaddime, Fâtiha – Bakara 39',(0,0),(2,39)),('Bakara 40 – 141',(2,40),(2,141)),('Bakara 142 – 286',(2,142),(2,286)),('Âl-i İmrân',(3,1),(3,200)),('Nisâ – Mâide',(4,1),(5,120))]
+CILT=[('Mukaddime, Fâtiha – Bakara 39',(0,0),(2,39)),('Bakara 40 – 141',(2,40),(2,141)),('Bakara 142 – 286',(2,142),(2,286)),('Âl-i İmrân',(3,1),(3,200)),('Nisâ – Mâide',(4,1),(5,120)),('En‘âm – A‘râf',(6,1),(7,999)),('Enfâl – Yûnus',(8,1),(10,999)),('Hûd – İbrâhim',(11,1),(14,999)),('Hicr – Kehf',(15,1),(18,999)),('Meryem – Hac',(19,1),(22,999)),('Mü’minûn – Şuarâ',(23,1),(26,999)),('Neml – Secde',(27,1),(32,999)),('Ahzâb – Sâffât',(33,1),(37,999)),('Sâd – Şûrâ',(38,1),(42,999)),('Zuhruf – Zâriyât',(43,1),(51,999)),('Tûr – Tahrîm',(52,1),(66,999)),('Mülk – Nâs',(67,1),(114,999))]
 e,rk,dk,SURE=C.e,C.rk,C.dk,C.SURE
 D=[json.load(open(f'data/medreseler/serh/nesefi/{i}.json',encoding='utf8')) for i in range(len(json.load(open('data/medreseler/serh/nesefi.json',encoding='utf8'))))]
 R_,Y_,G_='#9c2f1f','#0f4a35','#5c6259'

@@ -6,6 +6,23 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Muhtâr ve el-İhtiyâr, 1. cüz (27 Aralık 2026, sw v1188)
+- Tahâret, namaz, zekât, oruç ve hac: 95 ünite, 1625 dipnot, 394 soru, 380 temrin, PDF (1104 sayfa). Metin (el-Muhtâr) ve şerh (el-İhtiyâr) iki renk, ikisinin de tam tercümesi var; Arapçası dijital nüshalardan karşılaştırılıp harekelendi. Hadislerin tahrîci İbn Kutluboğa'nın et-Ta'rîf'inden, fetvaya esas görüş et-Tashîh ve Reddü'l-muhtâr'dan. İki okuması yapıldı. Bir hoca görmedi.
+- Kitap basılı beş cüzüne göre yayımlanır; kalan dört cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`. `medreseler-veri.js?v=59`, `medreseler.js?v=54`.
+
+## Tefsîrü'n-Nesefî, 39 soru (27 Aralık 2026, sw v1189)
+- İkinci okumadan hocaya kalan 39 soru kaynaklardan arandı: 29'u cevaplandı, 10'unun bir kısmı açık kaldı. 4:22 ve 4:102'de Arapça metin nüshalara göre düzeltildi, ilgili tercüme ve izahlar yenilendi (3-8. ciltlerin PDF'i de). Hoca onayı değildir. Çizelge: `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`. `medreseler.js?v=55`.
+
+## Tefsîrü'n-Nesefî, bütün kitap (27 Aralık 2026, sw v1187)
+- 502 ünite, 6236 âyet, 2527 dipnot, 17 PDF cildi. Âyet, Elmalılı meali, iki renkli Arapça metin, tam tercüme, gereken yerde kaynaklı izah. İki okuması (Arapçasıyla karşılaştırma + baştan sona Türkçe) yapıldı. Bir hoca görmedi; sorular `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`.
+- Eski 475 bölümlük Arapça metin (`nesefiar`) kaldırıldı; okuma kaydı yeni ünitelere bir defada taşınır (`D.nsg`). Durum: `tools/medreseler/serh/DEVAM-NESEFI.md`. `medreseler-veri.js?v=58`, `medreseler.js?v=53`.
+
+## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1186)
+- Kitabın tamamı: 500 ünite, 3865 dipnot, 2017 soru, PDF (2678 sayfa). Metin üç dijital nüshadan kurulup harekelendi (42.614 kelime). Esas şerh el-Lübâb; yanında el-Cevhere, el-Hidâye, et-Tashîh, Reddü'l-muhtâr. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
+- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=57`, `medreseler.js?v=52`.
+- v1186: hocaya sorulacak 28 madde kaynaklardan araştırıldı, dipnotuyla ünitelere yazıldı (`serh/SORULAR-COZUM.md`; hoca onayı değildir). Ek kaynak sayfaları `kuduri-ek.py` ile iner.
+- `ders/` sayfaları `node tools/arama/uret.js` ile yenilendi.
+
 ## Muhtasaru'l-meânî (27 Aralık 2026, sw v1182)
 - 229 ünite, 2567 dipnot, 965 soru, PDF (2466 sayfa); Telhîs bir renk, Teftâzânî'nin şerhi öbür renk; ikisi de tam tercüme edildi. Esas hâşiye Desûkî. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
 - Kaynak: `tools/medreseler/kaynak/meani-unite/`, kurma `meani-kur.sh`, nüsha farkları `meani-notlar.txt`; durum ve kapanmayan sorular `tools/medreseler/serh/DEVAM-MEANI.md`. `medreseler-veri.js?v=53`, `medreseler.js?v=50`.
@@ -16,6 +33,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
 - 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
 - Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
+## Fethu bâbi'l-inâye: Nikâh ve radâ‘ (27 Aralık 2026, sw v1190)
+- Basılı 2. cilt s. 3–87: 35 ünite daha (toplam 289 ünite, 2484 dipnot), PDF `fethbab-6.pdf`; iki okuması yapıldı. Bir hoca görmedi. İlk beş PDF yeniden üretildi.
 
 ## Fethu bâbi'l-inâye: Hac (27 Aralık 2026, sw v1184)
 - Basılı 1. cilt s. 600–743: 70 ünite daha (toplam 254 ünite, 2316 dipnot), PDF `fethbab-5.pdf`; iki okuması yapıldı. Basılı 1. cilt tamamlandı. Bir hoca görmedi. İlk dört PDF imlâ birliği için yenilendi.

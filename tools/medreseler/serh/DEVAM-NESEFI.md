@@ -1,17 +1,23 @@
 # Tefsîrü'n-Nesefî (Medârik): tam tercüme ve izah
 
-Dal `claude/sira-nesefi`. Anahtar `nesefi`, raf `tefsir`. **1. cilt yayında (26 Aralık 2026, sw v1171).** Dil: `SERH-DILI.md`; düzen Celâleyn'inki, metin parça parça, iki renk.
+**Yayında: bütün kitap** (27 Aralık 2026, sw v1187). Anahtar `nesefi`, raf `tefsir`. Dil: `SERH-DILI.md`; düzen Celâleyn'inki, metin parça parça, iki renk.
+
+Kullanıcı kitabın bütünüyle bitip ikinci okumadan sonra yayınlanmasını istedi; öyle yapıldı.
 
 ## Kalınan yer
-- [x] Müellifin mukaddimesi, Fâtiha (yazıldı, kullanıcıya gösterildi) · [x] Bakara 1–39 (1. cildin metni tamam)
-- [ ] **Sıradaki: Bakara 40** (`metin/002.txt` 2:40'tan itibaren tashih edilmedi, `002.fark.txt`'ye bakılır)
-- İki okuma: 1. cilt (Fâtiha – Bakara 39) tamam.
+Bütün sûreler tercüme edildi: 502 ünite, 6236 âyet, 481.980 Arapça ve 544.968 tercüme kelimesi, 2527 dipnot, hata 0. Her ünitede kaynaklı izah vardır.
+- Birinci okuma (Arapça–tercüme karşılaştırması) bütün sûrelerde yapıldı; Bakara 1–22 dahil.
+- İkinci okuma (baştan sona yalnız Türkçe) bütün kitapta yapıldı; bulunan imlâ, terim ve cümle hataları düzeltildi. Kitabı bir hoca görmedi.
+- 1–19. cüzlerin bir kısmının ilk tercümesi yardımcı ajanlarca yazıldı, sonra Arapçasıyla okunup düzeltildi. **Kullanıcının kararı: iş tek başına yapılır; yardımcı ajan açılmaz.**
+- Site kaydı ve 17 PDF `main`'dedir (sw v1187). Eski Arapça metin (`nesefiar`) kaldırıldı, okuma kaydı `medreseler.js` > `D.nsg` ile yeni ünitelere taşınır.
+Hocaya bırakılan 39 soru kaynaklardan arandı (v1189): 29 cevaplandı, 10'unun bir kısmı açık. Çizelge: `kaynak/nesefi/HOCAYA-SORULAR.md`; sûre notlarındaki `SORU:` satırları eski hâlidir. Bağlayıcı kılavuz `YAZIM.md`. Bir hoca görmedi.
+Bir ünite değişince: `KAY=… python3 tools/medreseler/kaynak/nesefi/kur.py` (veriyi yazar), sonra o cildin PDF'i.
 
-## Ciltler (`nesefi_pdf.py` > `CILT`; biten cilt oradaki sıraya göre eklenir)
-1. Mukaddime, Fâtiha – Bakara 39 (Arapça ~15.700 kelime) · 2. Bakara 40–141 · 3. Bakara 142–286 · 4. Âl-i İmrân · 5. Nisâ – Mâide · sonrası En‘âm'dan itibaren ~25–30 bin kelimelik ciltlere bölünecek.
+## Ciltler (`nesefi_pdf.py` > `CILT`; `medreseler-veri.js` > `TEF.nesefi` ile aynı sıra)
+17 cilt: Fâtiha–Bakara 39 · Bakara 40–141 · Bakara 142–286 · Âl-i İmrân · Nisâ–Mâide · En‘âm–A‘râf · Enfâl–Yûnus · Hûd–İbrâhim · Hicr–Kehf · Meryem–Hac · Mü’minûn–Şuarâ · Neml–Secde · Ahzâb–Sâffât · Sâd–Şûrâ · Zuhruf–Zâriyât · Tûr–Tahrîm · Mülk–Nâs.
 
 ## Bir bölüm nasıl yazılır
-1. `python3 tools/medreseler/kaynak/nesefi-ara.py indir` (kaynaklar `/home/claude/kay`), yeni sûrede `metin-kur.py <sûre> --yaz`.
+1. `python3 tools/medreseler/kaynak/nesefi-ara.py indir` (kaynaklar `$KAY`), yeni sûrede `metin-kur.py <sûre> --yaz`.
 2. `metin/SSS.txt` okunur, `SSS.fark.txt` ve el-İklîl ile düzeltilir, tashih `notlar.txt`'ye yazılır. Beyit `¦a … b¦`.
 3. `unite/SSS-NNN.txt`: her satır bir parçanın tercümesi, `k:` izah. Kaynak araması: `nesefi-ara.py "ksf|ibare|adet|önce|sonra"`, sayfa: `"ksf|s 1/39"`. el-İklîl: `iklil.js`.
 4. `python3 tools/medreseler/kaynak/nesefi/kur.py` (0 hata olmalı; el-İklîl ibareleri `/tmp/iklil-bekleyen.json`'dan tarayıcıda denetlenir, sonra `dogrulanan.json`'a eklenir).
@@ -19,5 +25,4 @@ Dal `claude/sira-nesefi`. Anahtar `nesefi`, raf `tefsir`. **1. cilt yayında (26
 
 ## Yayında yapılacaklar (cilt bitince)
 İkinci okuma → son `main` → `medreseler-veri.js`: `OKU`, `SERH`, `TEF`, `KEL`, kitap açıklaması · `medrese.js` tefsir rafı · `indirK` ve `ders/` (`uret.js`) · sürümler · `dene.py nesefi celaleyn sasi`, `kontrol.py` · README.
-Eski Arapça metin `nesefiar` anahtarındadır; son cilt çıkınca kaldırılır.
 Ekran denemesinde kabuk Google Fonts'a erişemez, âyetlerde harf eksik görünür; Amiri yerelden verilerek bakılır (npm `@fontsource/amiri`).
