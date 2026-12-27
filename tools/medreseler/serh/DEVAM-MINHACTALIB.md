@@ -21,7 +21,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 
 ## Durum
 <!--DURUM-->
-- Yazılan son ünite: 034 (Yıkamanın şartı, akan su ve necis sıvı). Sıradaki: teyemmüm babı (Muğnî 1/244)
+- Yazılan son ünite: 038 (Yaralı ve sargılı uzuvda teyemmüm). Sıradaki: teyemmümün yapılışı (Muğnî 1/258)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 - `minhactalib-unite/00.txt` geçicidir; gerçek mukaddime birinci cilt bitince yazılır.
