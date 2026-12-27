@@ -59,8 +59,8 @@ var N = {
   ['🔤', 'Kelimeler', 'Bilmediğin kelimede “Anlamını göster”; kelimeleri cümle içinde öğren.'],
   ['✍️', 'Alıştırmalar', 'Doğru-yanlış ve diğer soruları çöz, “Kontrol et”, sonra “Sonraki gün”.']] },
  medrese: { ad: 'Medrese', renk: '#0f4735', sessiz: 1, s: [
-  ['', 'Kitabını seç', '“Başla” düğmesi üç soru sorar ve okuyacağın kitapları sıraya koyar. Dilersen bir ilme dokunup kitabını kendin seç.'],
-  ['', 'Her gün kaldığın yerden', 'Bugünkü dersin sayfanın en üstünde durur. “Derse devam et” seni kaldığın üniteye götürür.'],
+  ['', 'Kitabını seç', '“Nereden başlayayım?” üç soru sorar ve okuyacağın kitapları sıraya koyar. Dilersen bir ilme dokunup kitabını kendin seç.'],
+  ['', 'Kaldığın yerden devam et', 'Okuduğun kitap Dünya Medreseleri’nin hemen altında görünür; dokun, kaldığın ünite açılsın.'],
   ['', 'Tekrar et', 'Yanlış yaptığın sorular günü gelince yeniden çıkar. İlerlemeni “Durumum” sayfasında görürsün.'],
   ['', 'Hocana sor', 'Burası bir hocanın yerini tutmaz. Takıldığın yerleri biriktir, hocana sor.']] },
  elifba: { ad: 'Kur’an Öğren', renk: '#0e5a43', s: [
