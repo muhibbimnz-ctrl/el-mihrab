@@ -8,7 +8,7 @@ J=json.load(open(D+'mugh.json'));DZ={}
 if os.path.exists(H+'minhactalib-duzelt.txt'):
     for l in open(H+'minhactalib-duzelt.txt',encoding='utf8'):
         if l.strip() and l[0]!='#':
-            a,b,c=[x.strip('\n') for x in l.split(' | ')];DZ.setdefault(a.strip(),[]).append((b,c.rstrip()))
+            a,b,c=[x.strip('\n').replace('\\n','\n') for x in l.split(' | ')];DZ.setdefault(a.strip(),[]).append((b,c.rstrip()))
 S=[]
 for p in sorted(J,key=int):
     c,n,t=J[p];y=re.split(r'^ـ+\s*$|^ــ+\s*$',t,flags=re.M)
