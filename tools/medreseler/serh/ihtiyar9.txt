@@ -1,337 +1,182 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 2-073
-## كِتَابُ الدَّعْوَى | Dava: davacı, davalı ve davanın şartı
-g: Mahkemede kimden delil, kimden yemin istenir? Bunu bilmek için önce davacı ile davalıyı ayırmak, sonra neyin dava edildiğini belirlemek gerekir.
-bs: Mânâsı ve aslı
-p: (كِتَابُ الدَّعْوَى) الدَّعْوَى مُشْتَقَّةٌ مِنَ الدُّعَاءِ وَهُوَ الطَّلَبُ. وَفِي الشَّرْعِ: قَوْلٌ يَطْلُبُ بِهِ الْإِنْسَانُ إِثْبَاتَ حَقٍّ عَلَى الْغَيْرِ لِنَفْيِهِ، وَالْبَيِّنَةُ مِنَ الْبَيَانِ، وَهُوَ الْكَشْفُ وَالْإِظْهَارُ؛ وَالْبَيِّنَةُ فِي الشَّرْعِ تُظْهِرُ صِدْقَ الْمُدَّعِي وَتَكْشِفُ الْحَقَّ.
-p: وَالْأَصْلُ فِي الْبَابِ قَوْلُهُ ﷺ «لَوْ تُرِكَ النَّاسُ وَدَعْوَاهُمْ لَادَّعَى قَوْمٌ دِمَاءَ قَوْمٍ وَأَمْوَالَهُمْ، لَكِنَّ الْبَيِّنَةَ عَلَى الْمُدَّعِي، وَالْيَمِينَ عَلَى الْمُدَّعَى عَلَيْهِ؛ وَفِي رِوَايَةٍ: وَالْيَمِينُ عَلَى مَنْ أَنْكَرَ»، وَيُرْوَى «أَنَّ حَضْرَمِيًّا وَكِنْدِيًّا اخْتَصَمَا بَيْنَ يَدَيْ رَسُولِ اللَّهِ ﷺ فِي شَيْءٍ، فَقَالَ لِلْمُدَّعِي: أَلَكَ بَيِّنَةٌ؟ قَالَ: لَا، فَقَالَ: لَكَ يَمِينُهُ لَيْسَ غَيْرُ ذَلِكَ».
-t: {Dava kitabı.} Dava kelimesi duadan türemiştir, o istemektir. Şeriatta, insanın başkası üzerinde veya başkasını uzaklaştırarak kendisi için bir hak sabit kılmak istediği sözdür. Beyyine, açmak ve ortaya çıkarmak demek olan beyandandır. Şeriatta beyyine, davacının doğruluğunu ortaya çıkarır ve hakkı açar.
-t: ¶Bu bahiste asıl Hz. Peygamber’in şu sözüdür: “İnsanlar davalarıyla baş başa bırakılsaydı, bir topluluk başkalarının kanlarını ve mallarını dava ederdi. Fakat delil davacıya, yemin davalıya düşer.” Bir rivayette, “yemin inkâr edene düşer” şeklindedir. Rivayet edilir ki Hadramevtli biri ile Kindeli biri bir şey hakkında Hz. Peygamber’in önünde davalaştı. Davacıya, “Delilin var mı?” buyurdu. “Hayır” dedi. “Sana onun yemini vardır, başka bir şey yoktur” buyurdu.
-k: “Delil davacıya, yemin inkâr edene” sözünü Beyhakî İbn Abbas’tan nakleder; Nevevî ve başkaları **hasen** saymıştır.[^1] Hadramevtli ile Kindeli olayını Müslim ve Tirmizî nakleder; dava bir toprak hakkındadır.[^1]
-hd: muslim | وَلَكِنَّ الْيَمِينَ عَلَى الْمُدَّعَى عَلَيْهِ | Yeminin yerini belirleyen asıldır.
-ky: عر 2/371 | hadisin yolları
-bs: Davacı ve davalı kimdir
-p: فَنَبْدَأُ بِمَعْرِفَةِ الْمُدَّعِي وَالْمُدَّعَى عَلَيْهِ؛ إِذْ هُوَ الْأَصْلُ فِي الْبَابِ وَنَبْنِي عَلَيْهِ عَامَّةَ مَسَائِلِهِ. قَالَ: (الْمُدَّعِي مَنْ لَا يُجْبَرُ عَلَى الْخُصُومَةِ، وَالْمُدَّعَى عَلَيْهِ مَنْ يُجْبَرُ)، وَقِيلَ الْمُدَّعِي مَنْ يُضِيفُ إِلَى نَفْسِهِ مَا لَيْسَ بِثَابِتٍ، وَالْمُدَّعَى عَلَيْهِ مَنْ يَتَمَسَّكُ بِمَا هُوَ ثَابِتٌ بِظَاهِرِ الْيَدِ،
-p: فَلَوِ ادَّعَى عَلَى رَجُلٍ دَيْنًا فَادَّعَى الْوَفَاءَ أَوِ الْبَرَاءَةَ صَارَ مُدَّعِيًا لِدَعْوَاهُ مَا لَيْسَ بِثَابِتٍ، وَهُوَ فَرَاغُ ذِمَّتِهِ بَعْدَ اتِّفَاقِهِمَا عَلَى الشَّغْلِ، وَقِيلَ الْمُدَّعِي مَنْ لَا يَسْتَحِقُّ إِلَّا بِحُجَّةٍ كَالْخَارِجِ، وَالْمُدَّعَى عَلَيْهِ مَنْ يَسْتَحِقُّ بِقَوْلِهِ مِنْ غَيْرِ حُجَّةٍ كَذِي الْيَدِ؛ وَقِيلَ الْمُدَّعِي مَنْ يُضِيفُ مَا عِنْدَ غَيْرِهِ إِلَى نَفْسِهِ، وَالْمُدَّعَى عَلَيْهِ:
-p: مَا يُضِيفُ مَا عِنْدَهُ إِلَى نَفْسِهِ، وَجَمِيعُ الْعِبَارَاتِ مُتَقَارِبَةٌ، وَيَنْبَغِي أَنْ يُحَقَّقَ ذَلِكَ وَيُعْرَفَ بِالْمَعْنَى لَا بِالصُّورَةِ، فَإِنَّ الْمُودِعَ إِذَا ادَّعَى إِيصَالَ الْوَدِيعَةِ فَإِنَّهُ مُدَّعٍ صُورَةً مُنْكِرٌ مَعْنًى حَتَّى لَوْ تَرَكَ لَا يُتْرَكُ، وَالْفَقِيهُ إِذَا أَمْعَنَ النَّظَرَ وَأَنْعَمَ الْفِكْرَ ظَهَرَ لَهُ ذَلِكَ بِتَوْفِيقِ اللَّهِ، وَلَا يَصِحُّ الدَّعْوَى إِلَّا فِي مَجْلِسِ الْقَضَاءِ عَلَى خَصْمٍ حَاضِرٍ.
-t: Davacıyı ve davalıyı tanımakla başlıyoruz; bahsin aslı odur, meselelerinin çoğunu onun üzerine kurarız. Müellif dedi ki: {Davacı, davaya zorlanmayandır. Davalı, zorlanandır.} Denmiştir ki: Davacı, sabit olmayanı kendisine bağlayandır; davalı, elinde bulundurmanın görünüşüyle sabit olana tutunandır.
-t: ¶Birinden borç istese, o da ödediğini veya ibra edildiğini söylese davacı olur; çünkü sabit olmayanı, borcun varlığında birleştikten sonra zimmetinin boşaldığını ileri sürmüştür. Denmiştir ki: Davacı, dışarıdaki gibi ancak delille hak edendir; davalı, elinde bulunduran gibi delilsiz sözüyle hak edendir. Denmiştir ki: Davacı, başkasının yanındakini kendisine bağlayandır; davalı,
-t: ¶kendi yanındakini kendisine bağlayandır. Bütün ifadeler birbirine yakındır. Bunu şekliyle değil mânâsıyla araştırıp bilmek gerekir. Emanetçi emaneti ulaştırdığını söyleyince şekilce davacı, mânâca inkâr edendir; öyle ki davayı bıraksa bırakılmaz. Fakih dikkatle bakar ve iyi düşünürse Allah’ın yardımıyla bu ona görünür. Dava ancak mahkemede, hazır bir hasma karşı sahihtir.
-k: Emanetçi “Geri verdim” derse söz **yeminiyle** onundur; mânâca ödemeyi inkâr eder.[^1]
-k: Bir beldede iki kadı varsa seçim, fetvaya esas olan Muhammed’in görüşüne göre **davalınındır**.[^2]
-ky: هن 3/154 | emanetçi
-ky: رد 5/542 | iki kadı
-bs: Mahkemeye gelmek ve belirli dava
-p: اعْلَمْ أَنَّ الدَّعْوَى إِذَا صَحَّتْ عِنْدَ الْقَاضِي أَوْجَبَتْ عَلَى الْخَصْمِ الْحُضُورَ إِلَى مَجْلِسِ الْقَاضِي، قَالَ تَعَالَى: ﴿وَإِذَا دُعُوا إِلَى اللَّهِ وَرَسُولِهِ لِيَحْكُمَ بَيْنَهُمْ إِذَا فَرِيقٌ مِنْهُمْ مُعْرِضُونَ﴾، ذَمَّهُمْ عَلَى تَرْكِ الْحُضُورِ وَهُوَ الْإِعْرَاضُ عَنِ الْإِجَابَةِ.
-p: وَعَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ: «أَنَّ امْرَأَةَ الْوَلِيدِ بْنِ عُقْبَةَ جَاءَتْ إِلَى رَسُولِ اللَّهِ ﷺ تَسْتَعْدِي عَلَى زَوْجِهَا، فَأَعْدَاهَا، فَقَالَتْ: أَبَى أَنْ يَجِيءَ، فَأَعْطَاهَا هُدْبَةً مِنْ ثَوْبِهِ فَجَاءَتْ بِهِ» وَلِأَنَّ الْحُكَّامَ يُحْضِرُونَ النَّاسَ بِمُجَرَّدِ الدَّعْوَى مِنْ لَدُنْ رَسُولِ اللَّهِ ﷺ إِلَى يَوْمِنَا هَذَا مِنْ غَيْرِ نَكِيرٍ،
-p: فَإِذَا حَضَرَ وَادَّعَى عَلَيْهِ وَجَبَ عَلَيْهِ الْجَوَابُ بِلَا أَوْ بِنِعَمٍ حَتَّى لَوْ سَكَتَ كَانَ إِنْكَارًا فَيَسْمَعُ الْبَيِّنَةَ عَلَيْهِ دَفْعًا لِلضَّرَرِ عَنِ الْمُدَّعِي إِلَّا أَنْ يَكُونَ أَخْرَسَ قَالَ: (وَلَا بُدَّ أَنْ تَكُونَ الدَّعْوَى بِشَيْءٍ مَعْلُومِ الْجِنْسِ وَالْقَدْرِ) لِأَنَّ الدَّعْوَى لِلْإِلْزَامِ، وَالْقَضَاءُ بِالْمَجْهُولِ غَيْرُ مُمْكِنٍ، وَكَذَلِكَ الشَّهَادَةُ بِالْمَجْهُولِ لَا تُقْبَلُ.
-t: Bil ki dava kadı katında sahih olunca, hasmın kadının meclisine gelmesini gerektirir. Allah Teâlâ, “Aralarında hükmetsin diye Allah’a ve Resûlü’ne çağrıldıklarında, bir de bakarsın içlerinden bir kısmı yüz çevirir” buyurmuş, gelmemelerini, yani çağrıya uymaktan yüz çevirmelerini kınamıştır.
-t: ¶Ali’den: Velîd b. Ukbe’nin karısı Hz. Peygamber’e gelip kocasına karşı yardım istedi, o da kocasını çağırttı. “Gelmek istemedi” dedi. Ona elbisesinin saçağından bir parça verdi, kadın onu getirdi. Ayrıca hâkimler, Hz. Peygamber zamanından bugüne kadar karşı çıkılmadan, insanları yalnız dava ile getirtir.
-t: ¶Gelir de aleyhine dava edilirse “hayır” veya “evet” diye cevap vermesi gerekir. Öyle ki susarsa inkâr sayılır; davacıdan zararı gidermek için aleyhine delil dinlenir, dilsiz olması başka. Müellif dedi ki: {Davanın cinsi ve miktarı bilinen bir şey hakkında olması gerekir.} Çünkü dava bağlamak içindir, belirsizle hükmetmek mümkün değildir. Belirsize şahitlik de kabul edilmez.
-k: Davalı “Ne ikrar ne inkâr ederim” derse yemin ettirilmez; fetva metnine göre ikrar veya inkâr edinceye kadar **hapsedilir**.[^1] İmkânsız bir şeyin davası, yaşça oğlu olamayacak birine “Oğlumdur” demek gibi, bâtıldır.[^2]
-dk: Velîd b. Ukbe’nin karısının olayını et-Ta‘rîf anar, **kaynağını yazmaz**.[^3]
-or: 24:48 | واذا دعوا الى الله ورسوله ليحكم بينهم | Mahkemeye çağrılınca gelmenin gerektiğini gösterir.
-ky: رد 5/548 | cevap vermeyen
-ky: رد 5/544 | imkânsız dava
-ky: عر 2/372 | Velîd olayı
-bs: Borç, eşya ve akar davası
-p: (فَإِنْ كَانَ دَيْنًا ذَكَرَ أَنَّهُ يُطَالِبُهُ بِهِ) لِأَنَّ فَائِدَةَ الدَّعْوَى إِجْبَارُ الْقَاضِي الْمُدَّعَى عَلَيْهِ عَلَى إِيفَاءِ حَقِّ الْمُدَّعِي، وَلَيْسَ لِلْقَاضِي ذَلِكَ إِلَّا إِذَا طَالَبَهُ بِهِ فَامْتَنَعَ، وَلَا بُدَّ مِنْ ذِكْرِ الْوَصْفِ لِأَنَّهُ لَا يُعْرَفُ إِلَّا بِهِ. (وَإِنْ كَانَ عَيْنًا كَلَّفَ الْمُدَّعَى عَلَيْهِ إِحْضَارَهَا) لِيُشِيرَ إِلَيْهَا بِالدَّعْوَى وَالشُّهُودِ عِنْدَ أَدَاءِ الشَّهَادَةِ، وَالْمُنْكِرُ عِنْدَ الْيَمِينِ، وَلِأَنَّ ذَلِكَ أَبْلَغُ فِي التَّعْرِيفِ.
-p: (فَإِنْ لَمْ تَكُنْ حَاضِرَةً ذَكَرَ قِيمَتَهَا) لِأَنَّهُ إِذَا تَعَذَّرَ مُشَاهَدَةُ الْعَيْنِ فَالْقِيمَةُ تَقُومُ مَقَامَهَا كَمَا فِي الِاسْتِهْلَاكِ، إِذْ هِيَ الْمَقْصُودُ غَالِبًا، وَيَذْكُرُ فِي الْقِيمَةِ شَيْئًا مُعَيَّنًا فِي قَدْرِهِ وَوَصْفِهِ وَجِنْسِهِ نَفْيًا لِلْجَهَالَةِ لِمَا بَيَّنَّا، وَإِنْ كَانَ حَيَوَانًا يَذْكُرُ الذُّكُورَةَ أَوِ الْأُنُوثَةَ.
-p: (وَإِنْ كَانَ عَقَارًا ذَكَرَ حُدُودَهُ الْأَرْبَعَةَ وَأَسْمَاءَ أَصْحَابِهَا وَنَسَبَهُمْ إِلَى الْجَدِّ وَذَكَرَ الْمَحَلَّةَ وَالْبَلَدَ) لِأَنَّ الْعَقَارَ لَا يُمْكِنُ إِحْضَارُهُ فَتَعَذَّرَ تَعْرِيفُهُ بِالْإِشَارَةِ فَيُعَرَّفُ بِالْحُدُودِ وَيَبْدَأُ بِذِكْرِ الْبَلْدَةِ لِأَنَّهُ أَعَمُّ ثُمَّ بِالْمَحَلَّةِ الَّتِي فِيهَا الْعَقَارُ ثُمَّ يُبَيِّنُ الْحُدُودَ؛ لِأَنَّ التَّعْرِيفَ يَقَعُ بِذَلِكَ، وَلَا بُدَّ مِنْ ذِكْرِ أَصْحَابِهَا وَأَسْمَاءِ آبَائِهِمْ وَأَجْدَادِهِمْ؛
-p: لِأَنَّهُ أَبْلَغُ فِي التَّعْرِيفِ، وَفِي ذِكْرِ الْجَدِّ خِلَافُ أَبِي يُوسُفَ، وَقَدْ تَقَدَّمَ، وَإِنْ كَانَ الرَّجُلُ مَشْهُورًا لَا يُحْتَاجُ إِلَى ذِكْرِ النَّسَبِ لِوُجُودِ التَّعْرِيفِ بِدُونِهِ، وَكَذَلِكَ يَجِبُ عَلَى الشُّهُودِ ذِكْرُ الْحُدُودِ كَمَا مَرَّ. قَالَ: (ثُمَّ يَذْكُرُ أَنَّهُ فِي يَدِ الْمُدَّعَى عَلَيْهِ وَأَنَّهُ يُطَالِبُهُ بِهِ) لِأَنَّهُ إِذَا لَمْ يَكُنْ فِي يَدِهِ لَا يَكُونُ خَصْمًا وَالْحَقُّ لَهُ فَلَا يُسْتَوْفَى إِلَّا بِطَلَبِهِ؛
-p: وَلِأَنَّهُ يَحْتَمِلُ أَنَّهُ فِي يَدِهِ رَهْنًا أَوْ مَحْبُوسًا بِالثَّمَنِ، فَإِذَا طَالَبَهُ زَالَ الِاحْتِمَالُ، وَلَا يَثْبُتُ كَوْنُهُ فِي يَدِهِ إِلَّا بِبَيِّنَةٍ أَوْ عِلْمِ الْقَاضِي، وَلَا يَثْبُتُ بِتَصَادُقِهِمَا نَفْيًا لِتُهْمَةِ الْمُوَاضَعَةِ لِجَوَازِ أَنَّهُ فِي يَدِ غَيْرِهِ بِخِلَافِ الْمَنْقُولِ، لِأَنَّ الْيَدَ فِيهِ مُشَاهَدَةٌ.
-t: {Borçsa, onu istediğini söyler.} Çünkü davanın faydası kadının davalıyı davacının hakkını ödemeye zorlamasıdır; kadı bunu, ancak davacı ister de o kaçınırsa yapabilir. Niteliğini söylemesi de gerekir; ancak onunla bilinir. {Eşyaysa davalı onu getirmekle yükümlüdür}; davacı dava ederken, şahitler şahitlik ederken, inkâr eden yemin ederken ona işaret etsin. Ayrıca bu daha iyi tanıtır.
-t: ¶{Hazır değilse kıymetini söyler.} Çünkü eşyayı görmek mümkün olmayınca, telef etmede olduğu gibi kıymet yerine geçer; çoğunlukla maksat odur. Belirsizliği gidermek için kıymette miktarı, niteliği ve cinsi belirli bir şey söyler, sebebini açıkladık. Hayvansa erkek mi dişi mi olduğunu söyler.
-t: ¶{Akarsa dört sınırını, sınır sahiplerinin adlarını, dedeye kadar neseplerini söyler; mahalleyi ve beldeyi de söyler.} Çünkü akarı getirmek mümkün değildir, işaretle tanıtmak imkânsızdır, sınırlarla tanınır. Daha genel olduğu için beldeyi söylemekle başlar, sonra akarın bulunduğu mahalleyi, sonra sınırları açıklar; tanıtma bununla olur. Sınır sahiplerini, babalarının ve dedelerinin adlarını söylemesi gerekir;
-t: ¶daha iyi tanıtır. Dedeyi söylemede Ebû Yûsuf’un ayrı görüşü vardır, geçti. Kişi meşhursa nesebini söylemeye ihtiyaç yoktur; onsuz da tanınır. Şahitlerin de geçtiği gibi sınırları söylemesi vâciptir. Müellif dedi ki: {Sonra onun davalının elinde olduğunu ve onu istediğini söyler.} Çünkü elinde değilse hasım olmaz. Hak davacınındır, ancak isteğiyle alınır;
-t: ¶ayrıca elinde rehin olarak veya bedel için tutulmuş olabilir, isteyince bu ihtimal kalkar. Elinde olduğu ancak delille veya kadının bilmesiyle sabit olur. Gizli anlaşma töhmetini gidermek için, birbirini doğrulamalarıyla sabit olmaz; başkasının elinde olabilir. Taşınır mal böyle değildir, onda elde bulunmak gözle görülür.
-k: Sınırların **üçünü** söylemek yeter; Züfer karşıdır. Dördüncüyü yanlış söylerse dava sahih olmaz.[^1][^2]
-kd: Akarı **gasbettiğini** veya ondan satın aldığını dava ediyorsa, akarın onun elinde olduğuna delil gerekmez.[^3] Hayvanda erkekliği ve dişiliği söyleme şartını Ebü’l-Leys koymuş, müellif seçmiştir; bu ihtilâflıdır.[^4]
-tb: Davada neyi söylemek gerekir
-| Dava konusu | Söylenecek |
-| Borç | Cinsi, miktarı, niteliği; istediği |
-| Hazır eşya | Getirilir, gösterilir |
-| Hazır olmayan eşya | Kıymeti |
-| Akar | Belde, mahalle, sınırlar; elinde olduğu; istediği |
-ky: هن 3/155 | üç sınır
-ky: رد 5/546 | yanlış sınır
-ky: رد 5/547 | gasp davası
-ky: رد 5/545 | hayvan
-oz: Davacı, bırakınca zorlanmayan; davalı, davaya zorlanandır.
-oz: Kimin davacı olduğu söze değil mânâya bakılarak bilinir.
-oz: Dava, cinsi ve miktarı bilinen bir şey hakkında olmalıdır.
-oz: Akar davasında sınırlar, davalının elinde olduğu ve istendiği söylenir.
-al: Borcunu istediğin kişi “Ödedim” dedi. | Ödediğini ileri süren davacıdır; delil getirir.
-al: “Bana biraz borcu var” diye dava açıldı. | Kabul edilmez; miktar bilinmelidir.
-al: Davalı mahkemede susup durdu. | İnkâr sayılır, davacının delili dinlenir.
-al: Emanetçi “Teslim ettim” dedi. | Sözü yeminiyle kabul edilir; mânâca inkâr edendir.
-s: Dava edilen eşya niçin mahkemeye getirilir? | İşaretle tam tanınsın diye | Kadı satsın diye | Değeri düşsün diye | Davalı korksun diye || Şahit de ona işaret eder.
-s: Akarda elde bulunma niçin ikisinin sözüyle sabit olmaz? | Gizli anlaşma olabilir | Akar değerli olduğu için | Şahit pahalı olduğu için | Kadı bildiği için || Gerçekte üçüncü birinin elinde olabilir.
-s: Niçin “onu istiyorum” demesi gerekir? | Hak onundur, isteğiyle alınır | Nezaket için | Davalı unuttuğu için | Yazıya geçsin diye || Rehin ihtimali de kalkar.
-s: Yemin kime düşer? | İnkâr edene | Davacıya | Şahide | Kadıya || Delil davacıya düşer.
+# 2-082
+## الِاخْتِلَافُ فِي الْمَهْرِ وَمَتَاعِ الْبَيْتِ | Mehirde, ev eşyasında ve kitâbette ayrılık
+g: Karı koca mehrin miktarında veya evdeki eşyada ayrılırsa ölçü nedir? Biri ölünce eşya kimin sayılır?
+bs: Mehir
+p: قَالَ: (وَإِنِ اخْتَلَفَا فِي الْمَهْرِ فَأَيُّهُمَا أَقَامَ الْبَيِّنَةَ قُبِلَتْ، وَإِنْ أَقَامَا فَبَيِّنَةُ الْمَرْأَةِ) لِأَنَّهَا أَكْثَرُ إِثْبَاتًا. (فَإِنْ لَمْ يَكُنْ لَهُمَا بَيِّنَةٌ تَحَالَفَا، فَأَيُّهُمَا نَكَلَ قَضَى عَلَيْهِ وَإِذَا تَحَالَفَا) لَا يُفْسَخُ النِّكَاحُ؛ لِأَنَّ أَثَرَ التَّحَالُفِ فِي انْعِدَامِ التَّسْمِيَةِ، وَذَلِكَ لَا يَمْنَعُ صِحَّةَ النِّكَاحِ بِدَلِيلِ صِحَّتِهِ بِدُونِ التَّسْمِيَةِ، بِخِلَافِ الْبَيْعِ عَلَى مَا عُرِفَ.
+p: لَكِنْ (يُحَكَّمُ مَهْرُ الْمِثْلِ، فَإِنْ كَانَ مِثْلَ مَا قَالَتْ أَوْ أَكْثَرَ قَضَى بِقَوْلِهَا) لِأَنَّ الظَّاهِرَ شَاهِدٌ لَهَا. (وَإِنْ كَانَ مِثْلَ مَا قَالَ أَوْ أَقَلَّ قَضَى بِقَوْلِهِ، وَإِنْ كَانَ أَقَلَّ مِمَّا قَالَتْ وَأَكْثَرَ مِمَّا قَالَ قَضَى بِمَهْرِ الْمِثْلِ)؛
+p: لِأَنَّهُ لَمْ تَثْبُتِ الزِّيَادَةُ عَلَى مَهْرِ الْمِثْلِ نَظَرًا إِلَى يَمِينِهِ، وَلَا الْحَطِيطَةَ مِنْهُ نَظَرًا إِلَى يَمِينِهَا، فَإِذَا سَقَطَتِ التَّسْمِيَةُ بِالتَّحَالُفِ اعْتُبِرَ مَهْرُ الْمِثْلِ كَمَا إِذَا لَمْ تُوجَدِ التَّسْمِيَةُ حَقِيقَةً، وَيُبْدَأُ بِيَمِينِ الزَّوْجِ كَمَا فِي الْمُشْتَرِي؛ لِأَنَّهُ مُنْكِرٌ، وَإِنْ طَلَّقَهَا قَبْلَ الدُّخُولِ بِهَا ثُمَّ اخْتَلَفَا فَالْقَوْلُ قَوْلُهُ فِي نِصْفِ الْمَهْرِ؛ وَذَكَرَ فِي الْجَامِعِ الْكَبِيرِ بِحُكْمِ مُتْعَةِ مِثْلِهَا وَهُوَ قِيَاسُ قَوْلِهِمَا.
+p: وَقَالَ أَبُو يُوسُفَ: الْقَوْلُ قَوْلُ الزَّوْجِ قَبْلَ الطَّلَاقِ وَبَعْدَهُ، إِلَّا أَنْ يَأْتِيَ بِشَيْءٍ يَسِيرٍ يُكَذِّبُهُ الظَّاهِرُ، وَهُوَ مَا لَا يَصِحُّ مَهْرًا لَهَا، وَقِيلَ مَا دُونُ الْعَشَرَةِ، وَالْأَوَّلُ أَحْسَنُ. وَلَهُمَا أَنَّ الظَّاهِرَ يَشْهَدُ لِمَنْ يَشْهَدُ لَهُ مَهْرُ الْمِثْلِ نَظَرًا إِلَى الْمُعْتَادِ وَإِلَى إِنْكَارِ الْأَوْلِيَاءِ وَتَعْبِيرِهِمْ بِدُونِ ذَلِكَ، وَالْقَوْلُ فِي الدَّعْوَى قَوْلُ مَنْ يَشْهَدُ لَهُ الظَّاهِرُ فَيُصَارُ إِلَيْهِ.
+t: Müellif dedi ki: {Mehirde ayrılırlarsa hangisi delil getirirse kabul edilir, ikisi getirirse kadının delili alınır}; daha çok sabit kılar. {Delilleri yoksa karşılıklı yemin ederler, hangisi kaçınırsa aleyhine hükmedilir. İkisi yemin ederse} nikâh bozulmaz. Çünkü karşılıklı yeminin etkisi belirlemenin yok olmasındadır, bu nikâhın sahih olmasına engel değildir; mehir belirlenmeden de sahih olması bunu gösterir. Satış böyle değildir, bilinmektedir.
+t: ¶Fakat {emsal mehir hakem yapılır. Kadının dediği kadar veya çoksa onun sözüyle hükmedilir}; görünen ona şahittir. {Kocanın dediği kadar veya azsa onun sözüyle hükmedilir. Kadının dediğinden az, kocanın dediğinden çoksa emsal mehirle hükmedilir.}
+t: ¶Çünkü kocanın yeminine bakınca emsal mehirden fazlası, kadının yeminine bakınca eksiği sabit olmamıştır. Karşılıklı yeminle belirleme düşünce, gerçekten belirlenmemiş gibi emsal mehre bakılır. Alıcıda olduğu gibi kocanın yeminiyle başlanır, o inkâr edendir. Zifaftan önce onu boşar, sonra ayrılırlarsa mehrin yarısında söz onundur. el-Câmiu’l-kebîr’de, kadının emsalinin müt‘asına bakılacağı söylenmiştir; ikisinin sözüne uygun kıyas budur.
+t: ¶Ebû Yûsuf der ki: Boşamadan önce de sonra da söz kocanındır; ancak görünenin yalanladığı az bir şey söylerse başka. Bu, kadına mehir olmaya elverişli olmayandır; “on dirhemden azı” da denmiştir, ilki daha güzeldir. İkisinin delili şudur: Alışılmışa, velilerin bundan azını istememesine ve bununla ayıplanmalarına bakınca, görünen emsal mehrin şahit olduğu kimse için şahittir. Davada görünenin şahit olduğu kimsenin sözü kabul edilir, ona gidilir.
+k: İki delil birden gelirse fetva metni emsal mehre bakar: Emsal mehir kocanın sözüne uyuyorsa kadının, kadının sözüne uyuyorsa **kocanın** delili alınır; görünenin aksini sabit kılan önceliklidir. Arada ise iki delil düşer, emsal mehir gerekir.[^1]
+kd: el-Hidâye’de aktarılan **Kerhî’nin** açıklamasıdır: Önce karşılıklı yemin, sonra emsal mehrin hakem yapılması. Ebû Bekir er-Râzî bunu başka türlü açıklar.[^2]
+ky: رد 5/562 | iki delil
+ky: هن 3/164 | Kerhî’nin açıklaması
+bs: Ev eşyası
+p: قَالَ: (وَإِنِ اخْتَلَفَا فِي مَتَاعِ الْبَيْتِ فَمَا يَصْلُحُ لِلنِّسَاءِ) كَالْمِقْنَعَةِ وَالدُّولَابِ وَأَشْبَاهِهِ. (فَلِلْمَرْأَةِ) بِشَهَادَةِ الظَّاهِرِ. (وَمَا يَصْلُحُ لِلرِّجَالِ) كَالْعِمَامَةِ وَالْقَلَنْسُوَةِ وَنَحْوِهِ. (فَلِلرَّجُلِ) وَمَا يَصْلُحُ لَهُمَا كَالْأَوَانِي وَالْبُسُطِ وَنَحْوِهَا فَلِلرَّجُلِ أَيْضًا؛ لِأَنَّ الْمَرْأَةَ وَالْبَيْتَ فِي يَدِ الرَّجُلِ، فَكَانَتِ الْيَدُ شَاهِدَةً بِالْمِلْكِ، لِأَنَّ الْمِلْكَ بِالْيَدِ لَا أَنَّهُ عَارَضَهُ مَا هُوَ أَقْوَى مِنْهُ وَهُوَ مَا يَخْتَصُّ بِهَا.
+p: (وَإِنْ مَاتَ أَحَدُهُمَا وَاخْتَلَفَتْ وَرَثَتُهُ مَعَ الْآخَرِ فَمَا يَصْلُحُ لَهُمَا فَلِلْبَاقِي)؛ لِأَنَّ الْيَدَ لِلْحَيِّ لَا لِلْمَيِّتِ. وَقَالَ مُحَمَّدٌ: مَا يَصْلُحُ لَهُمَا لِوَرَثَةِ الزَّوْجِ بَعْدَ مَوْتِهِ لِقِيَامِهِمْ مَقَامَهُ، وَسَوَاءٌ اخْتَلَفَا حَالَةَ قِيَامِ النِّكَاحِ أَوْ بَعْدَ الْفُرْقَةِ.
+p: وَقَالَ أَبُو يُوسُفَ: يَدْفَعُ إِلَى الْمَرْأَةِ مَا يُجَهِّزُ بِهِ مِثْلَهَا وَالْبَاقِي لِلزَّوْجِ مَعَ يَمِينِهِ؛ لِأَنَّ الظَّاهِرَ أَنَّهَا تَأْتِي بِالْجِهَازِ وَهَذَا أَقْوَى مِنْ ظَاهِرِ الزَّوْجِ فَيُبْطِلُهُ، وَمَا وَرَاءَهُ لَا يُعَارِضُ يَدَ الزَّوْجِ فَيَكُونُ لَهُ، وَالطَّلَاقُ وَالْمَوْتُ سَوَاءٌ؛ لِأَنَّ الْوَرَثَةَ تَقُومُ مَقَامَهُ، وَإِنْ كَانَ أَحَدُ الزَّوْجَيْنِ مَمْلُوكًا فَالْكُلُّ لِلْحُرِّ حَالَةَ الْحَيَاةِ؛ لِأَنَّ يَدَهُ أَقْوَى، وَلِلْحَيِّ بَعْدَ الْمَوْتِ؛
+p: لِأَنَّهُ لَا مُعَارِضَ لِيَدِهِ. وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: الْمَأْذُونُ وَالْمُكَاتَبُ بِمَنْزِلَةِ الْحُرِّ؛ لِأَنَّ لَهُمَا يَدًا فِي الْخُصُومَاتِ وَغَيْرِهَا. قَالَ: (وَإِنِ اخْتَلَفَا فِي قَدْرِ الْكِتَابَةِ لَمْ يَتَحَالَفَا)، وَقَالَا: يَتَحَالَفَانِ وَتُفْسَخُ الْكِتَابَةُ لِأَنَّهُ عَقْدُ مُعَاوَضَةٍ، وَالْمَوْلَى يَدَّعِي بَدَلًا زَائِدًا وَالْمُكَاتِبُ يُنْكِرُ، وَالْمُكَاتِبُ يَدَّعِي اسْتِحْقَاقَ الْعَبْدِ عِنْدَ أَدَاءِ مَا يَدَّعِيهِ مِنَ الْقَدْرِ وَالْمَوْلَى يُنْكِرُهُ فَيَتَحَالَفَانِ كَالْبَيْعِ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّ الْبَدَلَ مُقَابَلٌ فِي الْحَالِ بِفَكِّ الْحَجْرِ وَهُوَ سَالِمٌ لِلْعَبْدِ، وَإِنَّمَا يَصِيرُ مُقَابِلًا لِلْعِتْقِ عِنْدَ الْأَدَاءِ، فَكَانَ اخْتِلَافًا فِي قَدْرِ الْبَدَلِ لَا غَيْرُ، فَلَا يَتَحَالَفَانِ، وَيَكُونُ الْقَوْلُ لِلْمُكَاتَبِ لِأَنَّهُ مُنْكِرٌ لِلزِّيَادَةِ.
+t: Müellif dedi ki: {Ev eşyasında ayrılırlarsa kadınlara uygun olan} başörtüsü, çıkrık ve benzerleri {kadınındır}, görünenin şahitliğiyle. {Erkeklere uygun olan} sarık, külah ve benzerleri {erkeğindir}. Kaplar, sergiler ve benzerleri gibi ikisine uygun olan da erkeğindir. Çünkü kadın ve ev erkeğin elindedir; el mülke şahittir. Ancak ondan daha kuvvetlisi, yani kadına özel olan, ona karşı gelirse başka.
+t: ¶{Biri ölür ve vârisleri öbürüyle ayrılırsa, ikisine uygun olan sağ kalanındır}; el ölünün değil dirinindir. Muhammed der ki: İkisine uygun olan, kocanın ölümünden sonra onun vârislerinindir; onlar yerine geçer. Nikâh sürerken veya ayrılıktan sonra ayrılmaları birdir.
+t: ¶Ebû Yûsuf der ki: Kadına, onun gibisinin çeyizi olacak kadar verilir, kalanı yeminiyle kocanındır. Çünkü görünen kadının çeyiz getirdiğidir, bu kocanın görünen hâlinden kuvvetlidir, onu bâtıl kılar. Bundan sonrası kocanın eline karşı gelmez, onun olur. Boşama ve ölüm birdir; vârisler yerine geçer. Eşlerden biri köleyse, hayattayken hepsi hürün olur, eli daha kuvvetlidir; ölümden sonra sağ kalanındır,
+t: ¶ona karşı gelen yoktur. Ebû Yûsuf ve Muhammed der ki: İzinli köle ve mükâteb hür gibidir; davalarda ve başka şeylerde elleri vardır. Müellif dedi ki: {Kitâbetin miktarında ayrılırlarsa karşılıklı yemin etmezler.} İkisi der ki: Karşılıklı yemin ederler, kitâbet bozulur. Çünkü bedelli bir akittir; efendi fazla bir bedel dava eder, mükâteb inkâr eder. Mükâteb, dediği miktarı ödeyince âzadı hak ettiğini dava eder, efendi inkâr eder; satış gibi karşılıklı yemin ederler.
+t: ¶Ebû Hanîfe’nin delili şudur: Bedel o anda kısıtlamanın kalkmasına karşılıktır, bu köleye teslim edilmiştir. Âzada ancak ödeyince karşılık olur. Bu yalnız bedelin miktarında bir ayrılıktır, karşılıklı yemin etmezler. Söz, fazlalığı inkâr ettiği için mükâtebin olur.
+k: Eşlerden biri öbürüne yarayan malı **satıyor veya yapıyorsa** söz onundur; iki görünen hâl çatışır.[^1] Bu mesele “yedili” diye anılır: Şâfiî ile Mâlik’e göre hepsi ikisinindir, İbn Ebî Leylâ’ya göre hepsi kocanın, Hasan-ı Basrî’ye göre hepsi kadınındır.[^2]
+kd: Fetva metni eşyada **Ebû Hanîfe’nin** sözüne göredir: Ortak olan kocanın, biri ölürse sağ kalanındır.[^1][^2] Kitâbet bedelinde de karşılıklı yemin yoktur.[^3]
+tb: Ev eşyası kimin sayılır (delil yoksa)
+| Eşya | Hayattayken | Biri ölünce |
+| Kadına uygun | Kadının | Kadının |
+| Erkeğe uygun | Kocanın | Kocanın |
+| İkisine uygun, Ebû Hanîfe | Kocanın | Sağ kalanın |
+| İkisine uygun, Muhammed | Kocanın | Kocanın |
+| İkisine uygun, Ebû Yûsuf | Çeyiz kadarı kadının | Aynı |
+ky: رد 5/563 | ortak eşya
+ky: رد 5/564 | öbür görüşler
+ky: رد 5/561 | kitâbet
+oz: Mehirde ayrılık nikâhı bozmaz; emsal mehir hakem olur.
+oz: Eşyada ölçü, kime uygun olduğu ve kimin elinde bulunduğudur.
+oz: Ortak eşya kocanın, biri ölürse Ebû Hanîfe’ye göre sağ kalanındır.
+oz: Kitâbet bedelinde Ebû Hanîfe’ye göre söz mükâtebindir.
+al: Koca “on altın”, kadın “otuz altın” diyor, emsal mehir yirmi. | İkisi yemin ederse yirmi altına hükmedilir.
+al: Emsal mehir kırk altın, kadın otuz diyor. | Yeminden sonra otuza hükmedilir.
+al: Boşanınca buzdolabı kimin? | Delil yoksa ortak eşyadır, kocanın sayılır; kadının delili varsa onundur.
+al: Kadının çeyiz faturası var. | Delille sabit olur, kadınındır.
+s: Nikâh niçin bozulmaz? | Mehirsiz de sahih olduğu için | Çocuk olduğu için | Velî izin verdiği için | Mehir az olduğu için || Satış bedelsiz olmaz.
+s: Emsal mehir niçin hakem olur? | Görünene şahit olduğu için | En az mehir olduğu için | Kadı belirlediği için | Hep ödendiği için || Veliler azına razı olmaz.
+s: Ebû Yûsuf çeyizi niçin kadına verir? | Görünen onu getirdiği olduğu için | Az olduğu için | Koca istediği için | Vâris yok diye || Kocanın elinden kuvvetlidir.
+s: Kitâbette Ebû Hanîfe niçin yemin ettirmez? | Karşılığı köleye teslim edilmiştir | Köle yemin edemez | Bedel küçüktür | Efendi ölmüştür || Yalnız miktarda ayrılıktır.
 
-# 2-074
-## الْبَيِّنَةُ وَالْيَمِينُ وَالنُّكُولُ | Delil, yemin ve yeminden kaçınma
-g: Davalı inkâr eder, davacının delili yoksa ne olur? Yeminden kaçınmak, bir şahitle yemin ve kefil istemek bu bölümde açıklanır.
-bs: İkrar, delil, yemin
-p: قَالَ: (وَإِذَا صَحَّتِ الدَّعْوَى سَأَلَ الْقَاضِي الْمُدَّعَى عَلَيْهِ) لِيَنْكَشِفَ وَجْهُ الْحُكْمِ وَلِوُجُوبِ الْجَوَابِ عَلَيْهِ، (فَإِنِ اعْتَرَفَ أَوْ أَقَامَ الْمُدَّعِي بَيِّنَةً قَضَى عَلَيْهِ)؛ أَمَّا الِاعْتِرَافُ فَلِأَنَّهُ لَا تُهْمَةَ فِيهِ، قَالَ تَعَالَى: ﴿بَلِ الإِنْسَانُ عَلَى نَفْسِهِ بَصِيرَةٌ﴾ أَيْ شَاهِدٌ، وَأَمَّا الْبَيِّنَةُ فَلِأَنَّهَا مُشْتَقَّةٌ مِنَ الْبَيَانِ وَهُوَ الْإِظْهَارُ، فَهِيَ تُظْهِرُ الْحَقَّ وَتَكْشِفُ صِدْقَ الدَّعْوَى فَيَقْضِي بِهَا، وَعَلَى هَذَا إِجْمَاعُ الْمُسْلِمِينَ.
-p: قَالَ: (وَإِلَّا يُسْتَحْلَفُ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَلَكَ بَيِّنَةٌ؟ قَالَ: لَا، قَالَ: فَلَكَ يَمِينُهُ»، وَلَا بُدَّ مِنْ طَلَبِ الْمُدَّعِي وَاسْتِحْلَافِهِ؛ لِأَنَّهَا حَقُّهُ بِالْإِضَافَةِ إِلَيْهِ. (فَإِنْ حَلَفَ انْقَطَعَتِ الْخُصُومَةُ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَيْسَ لَكَ غَيْرُ ذَلِكَ» فِيمَا رَوَيْنَا مِنَ الْحَدِيثِ.
-p: قَالَ: (إِلَّا أَنْ تَقُومَ الْبَيِّنَةُ) فَتُقْبَلُ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْيَمِينُ الْفَاجِرَةُ أَحَقُّ أَنْ تُرَدَّ مِنَ الْبَيِّنَةِ الْعَادِلَةِ»، وَلِأَنَّ طَلَبَ الْيَمِينِ لَا يَدُلُّ عَلَى عَدَمِ الْبَيِّنَةِ لِاحْتِمَالِ أَنَّهَا غَائِبَةٌ أَوْ حَاضِرَةٌ فِي الْبَلَدِ وَلَمْ يَحْضُرْهَا؛ وَلِأَنَّ الْيَمِينَ بَدَلٌ عَنِ الْبَيِّنَةِ، وَإِذَا قُدِرَ عَلَى الْأَصْلِ بَطَلَ حُكْمُ الْخُلْفِ.
-t: Müellif dedi ki: {Dava sahih olunca kadı davalıya sorar}; hükmün yönü açılsın diye ve cevap vermesi vâcip olduğu için. {İkrar ederse veya davacı delil getirirse aleyhine hükmeder.} İkrarda töhmet yoktur; Allah Teâlâ, “Doğrusu insan kendisine karşı bir basirettir” buyurmuştur, yani şahittir. Beyyine ise ortaya çıkarmak demek olan beyandan türemiştir; hakkı ortaya çıkarır, davanın doğruluğunu açar, onunla hükmeder. Müslümanların icmâı da bunun üzerinedir.
-t: ¶Müellif dedi ki: {Yoksa yemin ettirilir.} Çünkü Hz. Peygamber, “Delilin var mı?” buyurdu. “Hayır” dedi. “Sana onun yemini vardır” buyurdu. Davacının istemesi ve yemin ettirmesi gerekir; yemin ona bağlandığı için onun hakkıdır. {Yemin ederse dava kesilir.} Rivayet ettiğimiz hadiste Hz. Peygamber, “Sana bundan başkası yoktur” buyurmuştur.
-t: ¶Müellif dedi ki: {Ancak delil getirilirse} kabul edilir. Hz. Peygamber, “Yalan yemin, âdil delil karşısında reddedilmeye daha lâyıktır” buyurmuştur. Ayrıca yemin istemek delil bulunmadığını göstermez; uzakta olabilir, beldede olup getirmemiş olabilir. Ayrıca yemin delilin yerine geçendir; asla güç yetince yerine geçenin hükmü bâtıl olur.
-k: Davacı “Delilim yok” deyip yemin ettirdikten sonra delil getirirse, Ebû Hanîfe’ye göre **kabul edilir**; unutup hatırlamış olabilir, daha sahih olan budur.[^1]
-dk: “Yalan yemin, âdil delil karşısında reddedilmeye daha lâyıktır” sözü Hz. Peygamber’e varan bir senetle gösterilmez; Buhârî onu Tâvûs, İbrâhim ve **Şüreyh’in sözü** olarak nakleder.[^2]
-or: 75:14 | بل الانسان على نفسه بصيرة | İkrarın kişiyi bağladığının delilidir.
-hd: bukhari | أَلَكَ بَيِّنَةٌ | Kadının önce delil sorduğunu gösterir.
-ky: رد 5/555 | sonradan gelen delil
-ky: عر 2/372 | sözün sahibi
-bs: Yeminden kaçınmak
-p: قَالَ: (وَإِنْ نَكَلَ يَقْضِي عَلَيْهِ بِالنُّكُولِ) لِأَنَّ النُّكُولَ اعْتِرَافٌ وَإِلَّا يَحْلِفُ دَفْعًا لِلضَّرَرِ عَنْهُ وَقَطْعًا لِلْخُصُومَةِ، فَكَانَ نُكُولُهُ إِقْرَارًا أَوْ بَدَلًا فَيُقْضَى بِهِ. (فَإِنْ قَضَى عَلَيْهِ أَوَّلُ مَا نَكَلَ جَازَ) لِأَنَّهُ حُجَّةٌ كَالْإِقْرَارِ. (وَالْأَوْلَى أَنْ يَعْرِضَ عَلَيْهِ الْيَمِينَ ثَلَاثًا) وَيُخْبِرُهُ أَنَّ مِنْ مَذْهَبِهِ الْقَضَاءَ بِالنُّكُولِ؛
-p: لِأَنَّهُ فَصْلٌ مُجْتَهَدٌ فِيهِ، فَرُبَّمَا يَخْفَى عَلَيْهِ حُكْمُهُ، فَإِذَا عَرَضَ عَلَيْهِ ثَلَاثًا وَأَبَى قَضَى عَلَيْهِ، هَكَذَا فَعَلَهُ أَبُو يُوسُفَ مَعَ وَكِيلِ الْخَلِيفَةِ وَأَلْزَمَهُ بِالْمَالِ، وَإِنْ قَالَ بَعْدَ النُّكُولِ: أَنَا أَحْلِفُ إِنْ كَانَ قَبْلَ الْقَضَاءِ حَلَّفَهُ لِكَوْنِهِ مُخْتَلَفًا فِيهِ، وَإِنْ كَانَ بَعْدَ الْقَضَاءِ لَمْ يُحَلِّفْهُ؛ لِأَنَّ النُّكُولَ بِمَنْزِلَةِ الْإِقْرَارِ، وَلَوْ أَقَرَّ ثُمَّ قَالَ أَحْلِفُ لَا يُسْمَعُ مِنْهُ كَذَا هَذَا.
-t: Müellif dedi ki: {Kaçınırsa, kaçınmasıyla aleyhine hükmeder.} Çünkü kaçınmak ikrardır; öyle olmasa kendisinden zararı gidermek ve davayı kesmek için yemin ederdi. Kaçınması ikrar veya bezl, yani vermeye razı olmak sayılır, onunla hükmedilir. {İlk kaçındığında aleyhine hükmederse câizdir}; ikrar gibi delildir. {Uygun olan yemini ona üç kere teklif etmesidir} ve mezhebinin kaçınmayla hükmetmek olduğunu ona bildirmesidir;
-t: ¶çünkü bu ictihada açık bir meseledir, hükmü ona gizli kalabilir. Üç kere teklif eder ve kaçınırsa aleyhine hükmeder. Ebû Yûsuf halifenin vekiline böyle yapmış, malı ona yüklemiştir. Kaçındıktan sonra “Yemin ederim” derse, hükümden önceyse, ihtilâflı olduğu için yemin ettirir. Hükümden sonraysa ettirmez; çünkü kaçınmak ikrar gibidir. İkrar edip sonra “Yemin ederim” dese dinlenmez, bu da böyledir.
-k: Üç kere teklif ihtiyat içindir. Bir kere tekliften sonra hükmetmek de câizdir, **sahih olan** budur.[^1][^2]
-k: İbn Abbas yemin etmeyen bir kadını, kaçınması sebebiyle davaya **bağlamıştır**; Osman ve Şüreyh’ten de benzeri nakledilir.[^3]
-ky: هن 3/156 | teklif sayısı
-ky: تص 427 | bir kere teklif
-ky: عر 2/373 | kaçınmayla hüküm
-bs: Yemin davacıya çevrilmez; bir şahit ve yemin
-p: (وَيَثْبُتُ النُّكُولُ بِقَوْلِهِ لَا أَحْلِفُ) لِأَنَّهُ صَرِيحٌ فِيهِ. (وَبِالسُّكُوتِ) لِأَنَّهُ لَا دَلَالَةَ عَلَيْهِ وَإِلَّا يَحْلِفُ. (إِلَّا أَنْ يَكُونَ بِهِ خَرَسٌ أَوْ طَرَشٌ) فَيُعْذَرُ. قَالَ: (وَلَا تُرَدُّ الْيَمِينُ عَلَى الْمُدَّعِي ‹ف›) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْبَيِّنَةُ عَلَى الْمُدَّعِي، وَالْيَمِينُ عَلَى الْمُدَّعَى عَلَيْهِ» جَعَلَ جِنْسَ الْيَمِينِ عَلَى الْمُدَّعَى عَلَيْهِ؛
-p: لِأَنَّهُ ذَكَرَهُ بِالْأَلِفِ وَاللَّامِ وَذَلِكَ يَنْفِي رَدَّهَا عَلَى الْمُدَّعِي، وَلِأَنَّهُ قَسْمٌ وَالْقِسْمَةُ تُنَافِي الشَّرِكَةَ، فَلَا يَكُونُ لِلْمُدَّعِي يَمِينٌ، وَيَلْزَمُ مِنْ هَذَا عَدَمُ جَوَازِ الْقَضَاءِ بِالشَّاهِدِ وَالْيَمِينِ؛ لِأَنَّ مَا رَوَيْنَا يَنْفِي أَنْ يَكُونَ لِلْمُدَّعِي يَمِينٌ مُعْتَبَرَةٌ، فَيَبْقَى الْقَضَاءُ بِشَاهِدٍ فَرْدٍ، وَأَنَّهُ خِلَافُ الْإِجْمَاعِ، وَكَذَا قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي حَدِيثِ الْحَضْرَمِيِّ: «أَلَكَ بَيِّنَةٌ؟
-p: قَالَ: لَا، قَالَ: لَكَ يَمِينُهُ لَيْسَ لَكَ غَيْرُ ذَلِكَ» يَنْفِي الْجَوَازَ أَيْضًا لِأَنَّهُ غَيْرُ الْمُشَارِ إِلَيْهِ فِي الْحَدِيثِ. وَمَا رُوِيَ: «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ قَضَى بِشَاهِدٍ وَيَمِينٍ» فَمَرْدُودٌ لِوُجُوهٍ: أَحَدُهَا: أَنَّهُ مُخَالِفٌ لِلْكِتَابِ؛ لِأَنَّهُ تَعَالَى أَوْجَبَ الْحَقَّ لِلْمُدَّعِي بِشَهَادَةِ رَجُلَيْنِ، وَنَقَلَهُ عِنْدَ عَدَمِهِمَا إِلَى شَهَادَةِ رَجُلٍ وَامْرَأَتَيْنِ، فَالنَّقْلُ إِلَى غَيْرِهِ خِلَافُ الْكِتَابِ، أَوْ نَقُولُ الزِّيَادَةُ عَلَيْهِ خِلَافُ الْكِتَابِ.
-p: الثَّانِي: أَنَّهُ وَرَدَ فِي حَادِثَةٍ عَامَّةٍ مُخْتَلِفَةٍ بَيْنَ السَّلَفِ، فَلَوْ كَانَ ثَابِتًا لَارْتَفَعَ الْخِلَافُ، فَلَمَّا لَمْ يَرْتَفِعْ دَلَّ عَلَى عَدَمِ ثُبُوتِهِ. الثَّالِثُ: أَنَّهُ خَبَرُ آحَادٍ، وَقَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْبَيِّنَةُ عَلَى الْمُدَّعِي» مَشْهُورٌ قَرِيبٌ مِنَ التَّوَاتُرِ فَلَا يُعَارِضُهُ؛ لِأَنَّ خَبَرَ الْآحَادِ إِذَا وَرَدَ مُعَارِضًا لِلْخَبَرِ الْمَشْهُورِ يُرَدُّ.
-p: الرَّابِعُ: رَدَّهُ أَئِمَّةُ الْحَدِيثِ كَيَحْيَى بْنِ مَعِينٍ وَغَيْرِهِ. الْخَامِسُ: مَا رُوِيَ عَنْ مَعْمَرٍ قَالَ: سَمِعْتُ الزُّهْرِيَّ يَقُولُ: الْقَضَاءُ بِالشَّاهِدِ وَالْيَمِينِ بِدْعَةٌ، وَأَوَّلُ مَنْ قَضَى بِهِ مُعَاوِيَةُ.
-t: {Kaçınma, “Yemin etmem” sözüyle sabit olur}; bunda açıktır. {Susmakla da}; çünkü kaçındığını gösterir, öyle olmasa yemin ederdi. {Ancak dilsizlik veya sağırlık varsa} özürlüdür. Müellif dedi ki: {Yemin davacıya çevrilmez ‹ف›.} Çünkü Hz. Peygamber, “Delil davacıya, yemin davalıya düşer” buyurmuş, bütün yemini davalıya vermiştir;
-t: ¶çünkü onu belirlilik takısıyla anmıştır, bu yeminin davacıya çevrilmesini reddeder. Ayrıca bu bir bölüştürmedir, bölüştürme ortaklığa aykırıdır; davacıya yemin olmaz. Bundan, bir şahit ve yeminle hükmetmenin câiz olmadığı çıkar. Çünkü rivayetimiz davacının geçerli bir yemini olmasını reddeder; tek şahitle hüküm kalır, o icmâa aykırıdır. Hadramevtli hadisinde Hz. Peygamber’in, “Delilin var mı?” sorusu üzerine
-t: ¶“Hayır” deyince “Sana onun yemini vardır, bundan başkası yoktur” sözü de câiz olmayı reddeder; bu, hadiste gösterilenden başkasıdır. Hz. Peygamber’in bir şahit ve yeminle hükmettiği rivayeti birkaç yönden reddedilir. Birincisi, Kitab’a aykırıdır: Allah Teâlâ davacının hakkını iki erkeğin şahitliğiyle vâcip kılmış, ikisi yoksa bir erkek ve iki kadına geçirmiştir; başkasına geçmek Kitab’a aykırıdır. Yahut ona ekleme Kitab’a aykırıdır deriz.
-t: ¶İkincisi, selef arasında ihtilâflı, umumî bir olay hakkında gelmiştir; sabit olsaydı ihtilâf kalkardı. Kalkmayınca sabit olmadığını gösterir. Üçüncüsü, âhâd haberdir; Hz. Peygamber’in “Delil davacıya düşer” sözü ise tevatüre yakın meşhurdur, ona karşı duramaz. Çünkü âhâd haber meşhur habere karşı gelince reddedilir.
-t: ¶Dördüncüsü, Yahyâ b. Maîn ve başkaları gibi hadis imamları onu reddetmiştir. Beşincisi, Ma‘mer’den rivayet edilen şu sözdür: “Zührî’yi, ‘Bir şahit ve yeminle hükmetmek bid‘attir, bununla ilk hükmeden Muâviye’dir’ derken işittim.”
-k: **Harfler.** ‹ف› yeminin davacıya çevrilmesi: **Şâfiî** ayrılır.
-k: Zührî’nin sözünü İbn Ebî Şeybe ve Tahâvî başka yollardan nakleder.[^1] Fetva metni de yemini davacıya **çevirmez**.[^2]
-kd: Şâfiî’ye göre kaçınmayla hükmedilmez; yemin davacıya çevrilir, o yemin ederse hükmedilir. Çünkü davalı yalan yeminden **sakınmış** olabilir.[^3]
-dk: Müellifin reddettiği hadisi **Müslim**, Ebû Dâvûd ve Nesâî İbn Abbas’tan nakleder. Şâfiî onu sabit, Nesâî senedini iyi sayar. Yahyâ b. Maîn “mahfuz değildir” der; Tirmizî, Buhârî’den, râvinin bunu İbn Abbas’tan işitmediğini aktarır.[^4][^5][^6]
-hd: tirmidhi | الْبَيِّنَةُ عَلَى الْمُدَّعِي وَالْيَمِينُ عَلَى الْمُدَّعَى عَلَيْهِ | Bölüştürmenin dayandığı lafızdır; Tirmizî bu senede söz edildiğini söyler.
-ky: عر 2/377 | Zührî’nin sözü
-ky: رد 5/549 | fetva metni
-ky: هن 3/156 | Şâfiî’nin delili
-ky: عر 2/374 | hadisin yolları
-ky: عر 2/375 | Buhârî’nin sözü
-ky: عر 2/376 | Yahyâ b. Maîn
-bs: Şehirde delili olan, kefil istemek
-p: قَالَ: (وَإِنْ قَالَ: لِي بَيِّنَةٌ حَاضِرَةٌ فِي الْمِصْرِ وَطَلَبَ يَمِينَ خَصْمِهِ لَمْ يُسْتَحْلَفْ ‹سم› ‹ف›) عِنْدَ أَبِي حَنِيفَةَ، وَقَالَا: يُسْتَحْلَفُ، لِأَنَّ الْيَمِينَ حَقُّهُ فَلَا يَبْطُلُ إِلَّا بِإِقَامَةِ الْبَيِّنَةِ لَا بِالْقُدْرَةِ عَلَيْهَا، وَاعْتِرَافُهُ بِالْبَيِّنَةِ لَا يَكُونُ اعْتِرَافًا بِسُقُوطِ الْيَمِينِ، وَلَهُ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَلَكَ بَيِّنَةٌ؟
-p: قَالَ: لَا، قَالَ: فَلَكَ يَمِينُهُ»؛ رَتَّبَ الْيَمِينَ عَلَى عَدَمِ الْبَيِّنَةِ فَلَا يَجِبُ مَعَ وُجُودِهَا؛ وَلِأَنَّا أَجْمَعْنَا عَلَى أَنَّهُ لَوْ قَامَتِ الْبَيِّنَةُ سَقَطَتِ الْيَمِينُ، حَتَّى لَوْ قَالَ الْمُدَّعَى عَلَيْهِ: أَنَا أَحْلِفُ لَا يُلْتَفَتُ إِلَيْهِ، وَإِذَا كَانَتِ الْيَمِينُ لَا يَثْبُتُ حُكْمُهَا مَعَ الْبَيِّنَةِ، فَإِذَا اعْتَرَفَ بِالْبَيِّنَةِ وَأَنَّهُ قَادِرٌ عَلَى إِقَامَتِهَا فَقَدِ اعْتَرَفَ أَنَّهُ لَا يَمِينَ عَلَى الْمُدَّعَى عَلَيْهِ.
-p: قَالَ: (وَيَأْخُذُ مِنْهُ كَفِيلًا بِنَفْسِهِ ثَلَاثَةَ أَيَّامٍ) وَيُجِيبُهُ الْقَاضِي إِلَى ذَلِكَ اسْتِحْسَانًا لِاحْتِمَالِ أَنَّهُ يَغِيبُ قَبْلَ إِقَامَةِ الْبَيِّنَةِ، وَكَذَا لَوْ أَقَامَ الْبَيِّنَةَ قَبْلَ الْقَضَاءِ لِاحْتِمَالِ أَنَّهُ يَغِيبُ قَبْلَ الْقَضَاءِ فَيَتَعَذَّرُ الْقَضَاءُ فَيَكْفُلُهُ مُدَّةَ إِحْضَارِ الشُّهُودِ عَلَى مَا يُرْوَى عَنْ أَبِي يُوسُفَ وَعَنْ أَبِي حَنِيفَةَ ثَلَاثَةَ أَيَّامٍ،
-p: أَلَا تَرَى أَنَّهُ بِمُجَرَّدِ الدَّعْوَى عِنْدَ الْقَاضِي يُعَدِّيهِ إِحْيَاءً لِلْحُقُوقِ كَذَا هَذَا، وَيَكْتَفِي بِالْكَفِيلِ أَنْ يَكُونَ مَعْرُوفًا لِيَحْصُلَ التَّوَثُّقُ، وَلَا يُشْتَرَطُ كَوْنُهُ مَلِيًّا أَوْ تَاجِرًا، فَإِنِ امْتَنَعَ أَنْ يُعْطِيَهُ كَفِيلًا أَمَرَهُ الْقَاضِي بِالْمُلَازَمَةِ عَلَى الْوَجْهِ الَّذِي ذَكَرْنَا فِي أَدَبِ الْقَاضِي.
-p: (وَإِنْ كَانَ غَرِيبًا يُلَازِمُهُ مِقْدَارَ مَجْلِسِ الْقَاضِي) لِأَنَّ مُلَازَمَتَهُ أَكْثَرُ مِنْ ذَلِكَ تَضُرُّهُ وَتَمْنَعُهُ مِنْ سَفَرِهِ مِنْ غَيْرِ حُجَّةٍ، بِخِلَافِ الْمُقِيمِ إِذْ لَا ضَرَرَ عَلَيْهِ فِي ذَلِكَ، وَهَذَا إِذَا كَانَ حَقًّا لَا يَسْقُطُ بِالشُّبْهَةِ؛ أَمَّا الْحُدُودُ وَالْقِصَاصُ فِي النَّفْسِ فَلَا يَأْخُذُ مِنْهُ كَفِيلًا، وَقَالَا: يَأْخُذُ مِنْهُ كَفِيلًا فِي حَدِّ الْقَذْفِ وَفِي السَّرِقَةِ إِنِ ادَّعَى الْمَالَ.
-t: Müellif dedi ki: {“Şehirde hazır delilim var” der ve hasmının yeminini isterse yemin ettirilmez ‹سم› ‹ف›}, Ebû Hanîfe’ye göre. İkisi der ki: Ettirilir. Çünkü yemin onun hakkıdır, ancak delil getirmekle bâtıl olur, buna güç yetmekle değil. Delili olduğunu söylemesi yeminin düştüğünü söylemek değildir. Onun delili Hz. Peygamber’in, “Delilin var mı?” sorusu üzerine
-t: ¶“Hayır” deyince, “Sana onun yemini vardır” sözüdür; yemini delil bulunmamasına bağlamıştır, delil varken vâcip olmaz. Ayrıca delil getirilse yeminin düşeceğinde birleştik; davalı “Yemin ederim” dese ona bakılmaz. Delil varken yeminin hükmü sabit olmayınca, delili ve onu getirebileceğini söylemekle davalıya yemin olmadığını söylemiş olur.
-t: ¶Müellif dedi ki: {Ondan üç gün için kendisine kefil alır.} Kadı istihsanla bunu kabul eder; delil getirilmeden önce ortadan kaybolabilir. Hükümden önce delil getirse de böyledir; hükümden önce kaybolup hükmü imkânsız kılabilir. Ebû Yûsuf’tan nakledildiğine göre şahitleri getirme süresince, Ebû Hanîfe’den nakledildiğine göre üç gün kefil verdirir.
-t: ¶Görmez misin, hakları yaşatmak için kadı yalnız dava ile onu çağırtır; bu da böyledir. Güven sağlansın diye kefilin tanınan biri olmasıyla yetinir; zengin veya tüccar olması şart değildir. Kefil vermekten kaçınırsa kadı davacıya, kadılık edebinde andığımız biçimde onu izlemesini söyler.
-t: ¶{Yabancıysa onu kadının meclisi süresince izler.} Bundan fazlası ona zarar verir, delilsiz yolculuğundan alıkoyar. Orada oturan böyle değildir, bunda ona zarar yoktur. Bu, şüpheyle düşmeyen bir hak içindir. Hadlerde ve can kısasında ondan kefil almaz. İkisi der ki: Kazif haddinde kefil alır; malı dava ederse hırsızlıkta da alır.
-k: **Harfler.** ‹سم› hazır delil varken yemin ettirilmesi: **Ebû Yûsuf ile Muhammed** ayrılır; ‹ف› aynı mesele: **Şâfiî** ayrılır.
-k: Deliller mahkemede hazırsa ittifakla yemin ettirilmez, şehir dışındaysa ittifakla **ettirilir**.[^1] Kefil almak için “Hazır delilim var” demesi şarttır.[^2]
-kd: Muhammed’in yeri ihtilâflıdır: Hassâf onu Ebû Yûsuf’la, Tahâvî **Ebû Hanîfe ile** anar. et-Tashîh Ebû Hanîfe’nin sözünü sahih sayanları nakleder; fetva metni de böyledir.[^3][^1]
-tb: Davanın yürüyüşü
-| Durum | Kadı ne yapar |
-| Davalı ikrar etti | Hükmeder |
-| Davacı delil getirdi | Hükmeder |
-| Delil yok, davalı yemin etti | Dava kesilir |
-| Delil yok, davalı kaçındı | Aleyhine hükmeder |
-| Delil şehirde, getirilmedi | Üç gün kefil alır |
-ky: رد 5/554 | delilin yeri
-ky: هن 3/158 | kefil şartı
-ky: تص 427 | Muhammed’in sözü
-oz: Sıra ikrar, delil, yemin, yeminden kaçınmadır.
-oz: Yemin davacının isteğiyle ettirilir; sonradan gelen delil yine dinlenir.
-oz: Yemin davacıya çevrilmez; bir şahit ve yeminle hükmedilmez.
-oz: Şehirde delili olan yemin isteyemez, üç gün kefil isteyebilir.
-al: Davalı yemin etti, ertesi ay davacı senet ve şahit buldu. | Delil dinlenir; yemin onun yerine geçendir.
-al: Davalı “Yemin etmem” dedi, hüküm verildi, sonra pişman oldu. | Hükümden sonra yemini kabul edilmez.
-al: Davacının tek şahidi var, kendisi yemin etmek istiyor. | Bizde bununla hükmedilmez.
-al: Davalı yolcu, otobüsü akşama. | Yalnız mahkeme oturumu süresince bekletilir.
-s: Yeminden kaçınmak ne sayılır? | İkrar veya bezl | İnkâr | Ceza | Şahitlik || Doğru olsa yemin ederdi.
-s: Yemin niçin davacıya çevrilmez? | Bölüştürme ortaklığa aykırıdır | Davacı yalancıdır | Yemin kısadır | Kadı istemez || Delil onun payıdır.
-s: Niçin kefil alınır? | Hasım kaybolabilir | Hasım suçludur | Kadı para alır | Şahit gelmez || Hak korunur.
-s: Dilsizin susması niçin kaçınma sayılmaz? | Özürlü olduğu için | Haklı olduğu için | Yemini uzun olduğu için | Şahidi olduğu için || Susması kaçındığını göstermez.
+# 2-083
+## دَعْوَى النَّسَبِ | Nesep davası
+g: Satılan câriye doğurur, satıcı “Çocuk benim” der. Nesep ne zaman sabit olur, satış ne zaman bozulur? Ölçü, hamileliğin kimin mülkünde başladığıdır.
+bs: Nesep davasının üç çeşidi
+p: فَصْلٌ فِي دَعْوَى النَّسَبِ اعْلَمْ أَنَّ الدَّعْوَى ثَلَاثَةٌ: دَعْوَةُ اسْتِيلَادٍ، وَدَعْوَةُ تَحْرِيرٍ وَهِيَ دَعْوَةُ الْمِلْكِ وَدَعْوَةُ شُبْهَةِ الْمِلْكِ؛
+p: فَالْأُولَى أَنْ يَدَّعِيَ نَسَبَ وَلَدٍ عَلِقَ فِي مِلْكِهِ يَقِينًا كَمَا إِذَا جَاءَتْ بِهِ لِأَقَلِّ مِنْ سِتَّةِ أَشْهُرٍ، وَيَصِحُّ فِي الْمِلْكِ وَغَيْرِ الْمِلْكِ كَمَا إِذَا بَاعَهُ، وَيَسْتَنِدُ إِلَى وَقْتِ الْعُلُوقِ احْتِيَالًا لِثُبُوتِ النَّسَبِ تَصْحِيحًا لِدَعْوَاهُ، وَيُوجِبُ فَسْخَ مَا جَرَى مِنَ الْعُقُودِ كَبَيْعِهِ أُمَّ الْوَلَدِ إِنْ كَانَ الْوَلَدُ مَحَلًّا لِلنَّسَبِ، وَيُجْعَلُ مُعْتَرِفًا بِالْوَطْءِ مِنْ وَقْتِ الْعُلُوقِ، وَأُمُومِيَّةُ الْوَلَدِ لَا تَتْبَعُ النَّسَبَ؛
+p: لِأَنَّ الْمَقْصُودَ ثُبُوتُ النَّسَبِ لَا أَمُوَمِيَّةُ الْوَلَدِ وَهُوَ تَبَعٌ لَهُ، أَلَا تَرَى أَنَّهَا تُضَافُ إِلَيْهِ فَيُقَالُ أُمُّ وَلَدِهِ، وَتَسْتَفِيدُ الْعِتْقَ مِنْ جِهَتِهِ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَعْتَقَهَا وَلَدُهَا» وَلِهَذَا ثَبَتَتْ لَهُ حَقِيقَةُ الْحُرِّيَّةِ وَلَهَا حَقُّ الْحُرِّيَّةِ. وَالثَّانِيَةُ أَنْ يَدَّعِيَ نَسَبَ وَلَدٍ عَلِقَ فِي غَيْرِ مِلْكِهِ فَيَصِحُّ فِي الْمِلْكِ خَاصَّةً، وَلَا يَجِبُ فَسْخُ الْعَقْدِ وَيُعْتَقُ إِنْ أَمْكَنَ وَإِلَّا فَلَا.
+p: وَالثَّالِثَةُ أَنْ يَدَّعِيَ وَلَدَ جَارِيَةِ وَلَدِهِ، فَيَصِحُّ بِنَاءً عَلَى وِلَايَتِهِ عَلَى وَلَدِهِ مِنْ وَقْتِ الْعُلُوقِ إِلَى وَقْتِ الدَّعْوَى، شَرْطُ صِحَّةِ هَذِهِ الدَّعْوَى قِيَامُ وِلَايَةِ تَمَلُّكِ الْجَارِيَةِ مِنْ وَقْتِ الْعُلُوقِ إِلَى وَقْتِ الدَّعْوَةِ؛ لِأَنَّهُ يَمْلِكُهَا بِالِاسْتِيلَادِ مُقْتَضًى لِلْوَطْءِ السَّابِقِ، ثُمَّ الْأُولَى أَوْلَى لِأَنَّهَا تَسْتَنِدُ إِلَى وَقْتِ الْعُلُوقِ، وَالثَّانِيَةُ تَقْتَصِرُ عَلَى الْحَالِ، وَالثَّانِيَةُ أَوْلَى مِنَ الثَّالِثَةِ؛
+t: Fasıl. Nesep davası hakkındadır. Bil ki dava üçtür: Ümmüveled kılma davası; hür kılma davası, bu mülk davasıdır; mülk şüphesi davası.
+t: ¶Birincisi, altı aydan az sürede doğurması gibi, kendi mülkünde hamile kalındığı kesin olan çocuğun nesebini dava etmesidir. Mülkündeyken de, satmış olması gibi mülkünde değilken de sahihtir. Davasını sahih kılıp nesebi sabit kılmak için hamilelik vaktine dayanır. Çocuk nesebe elverişliyse, ümmüveledi satması gibi geçen akitlerin bozulmasını gerektirir; hamilelik vaktinden beri ilişkiyi ikrar etmiş sayılır. Ümmüveled olmak nesebe tâbi değildir;
+t: ¶çünkü maksat ümmüveled olması değil nesebin sabit olmasıdır, o buna tâbidir. Görmez misin, ona bağlanır, “çocuğunun anası” denir, âzadı onun yönünden kazanır. Hz. Peygamber, “Onu çocuğu âzat etti” buyurmuştur. Bu yüzden çocuğa hürriyetin kendisi, anaya hürriyet hakkı sabit olur. İkincisi, kendi mülkünde olmayan bir hamilelikten doğan çocuğun nesebini dava etmesidir. Yalnız mülkündeyken sahihtir, akdin bozulması gerekmez; mümkünse âzat olur, yoksa olmaz.
+t: ¶Üçüncüsü, çocuğunun câriyesinin çocuğunu dava etmesidir. Hamilelik vaktinden dava vaktine kadar çocuğu üzerindeki velâyetine dayanarak sahih olur. Bu davanın şartı, hamilelikten davaya kadar câriyeye mâlik olabilme velâyetinin sürmesidir; çünkü önceki ilişkinin gereği olarak ümmüveled kılmakla ona mâlik olur. Birincisi en önceliklidir, hamilelik vaktine dayanır; ikincisi o anla sınırlıdır. İkincisi üçüncüsünden önceliklidir;
+k: “Ümmüveled olmak nesebe tâbi değildir” sözünü hemen ardından gelen açıklama şöyle bağlar: Çocuğun nesebi, annenin ümmüveled olmasına **bağlı değildir**; ümmüveled olmak nesebe bağlıdır. el-Hidâye de çocuğu asıl, anneyi ona tâbi sayar.[^1]
+hd: ibnmajah | أَعْتَقَهَا وَلَدُهَا | Annenin hürriyet hakkını çocuğundan aldığını bildirir.
+ky: هن 3/174 | asıl olan çocuktur
+bs: Altı aydan az sürede doğum
+p: لِأَنَّ التَّحْرِيرَ مَتَى صَحَّ مِنَ الِابْنِ بَطَلَتْ وِلَايَةُ الْأَبِ لِلتَّمْلِيكِ لِفَوَاتِ الشَّرْطِ. جِئْنَا إِلَى مَسَائِلِ الْكِتَابِ. قَالَ: (وَلَوْ بَاعَ جَارِيَةً فَوَلَدَتْ لِأَقَلَّ مِنْ سِتَّةِ أَشْهُرٍ فَادَّعَاهُ فَهُوَ ابْنُهُ وَهِيَ أُمُّ وَلَدِهِ، وَيُفْسَخُ الْبَيْعُ وَيُرَدُّ الثَّمَنُ ‹سم›) وَهَذَا اسْتِحْسَانٌ، وَالْقِيَاسُ أَنَّ دَعْوَاهُ بَاطِلَةٌ لِوُجُودِ التَّنَاقُضِ؛ لِأَنَّ بَيْعَهُ دَلِيلُ عُبُودِيَّةِ الْوَلَدِ.
+p: وَوَجْهُ الِاسْتِحْسَانِ أَنَّ الْعُلُوقَ حَصَلَ فِي مِلْكِهِ يَقِينًا، وَالظَّاهِرُ عَدَمُ الزِّنَا فَيَكُونُ مِنْهُ، وَمَبْنَى الْعُلُوقِ عَلَى الْخَفَاءِ فَلَا تَنَاقُضَ فَصَحَّتْ دَعَوَاهُ، فَيَسْتَنِدُ إِلَى وَقْتِ الْعُلُوقِ وَيَفْسَخُ الْبَيْعَ لِمَا بَيَّنَّا وَيَرُدُّ الثَّمَنَ؛ لِأَنَّهُ مُقْتَضَى فَسْخِ الْبَيْعِ.
+p: (وَلَا تُقْبَلُ دَعْوَى الْمُشْتَرِي مَعَهُ) لِسَبْقِهَا؛ لِأَنَّهَا تَسْتَنِدُ إِلَى وَقْتِ الْعُلُوقِ وَلَا كَذَلِكَ دَعْوَى الْمُشْتَرِي. قَالَ: (فَإِنْ مَاتَ الْوَلَدُ ثُمَّ ادَّعَاهُ) يَعْنِي الْبَائِعَ (لَا يَثْبُتُ الِاسْتِيلَادُ فِيهَا، فَإِنْ مَاتَتِ الْأُمُّ ثُمَّ ادَّعَاهُ يَثْبُتُ نَسَبُهُ) لِمَا تَقَدَّمَ أَنَّ أُمُومِيَّةَ الْوَلَدِ تَبَعٌ لِلنَّسَبِ.
+p: قَالَ: (وَيَرُدُّ كُلَّ الثَّمَنِ) وَقَالَا: يَرُدُّ حِصَّةَ الْوَلَدِ خَاصَّةً بِنَاءً عَلَى أَنَّ أُمَّ الْوَلَدِ غَيْرُ مُتَقَوَّمَةٍ فِي الْعَقْدِ وَالْغَصْبِ عِنْدَهُ وَعِنْدَهُمَا مُتَقَوَّمَةٌ فَيَضْمَنُهَا، وَكَذَا لَوِ ادَّعَاهُ بَعْدَ مَا أَعْتَقَهُ الْمُشْتَرِي لَا يَصِحُّ وَبَعْدَ إِعْتَاقِهَا يَصِحُّ؛
+t: çünkü oğulun hür kılması sahih olunca, şart kalmadığından babanın mâlik olma velâyeti bâtıl olur. Kitabın meselelerine geldik. Müellif dedi ki: {Bir câriyeyi satar, câriye altı aydan azda doğurur ve satıcı çocuğu dava ederse çocuk onun oğlu, câriye ümmüveledi olur, satış bozulur, bedel geri verilir ‹سم›.} Bu istihsandır. Kıyas, çelişki bulunduğu için davasının bâtıl olmasıdır; satması çocuğun köle olduğuna delildir.
+t: ¶İstihsanın yönü şudur: Hamilelik kesin olarak onun mülkünde olmuştur, görünen zina olmamasıdır, ondan sayılır. Hamilelik gizliliğe dayanır, çelişki yoktur, davası sahih olur. Hamilelik vaktine dayanır, açıkladığımız sebeple satış bozulur, bedel geri verilir; satışın bozulmasının gereğidir.
+t: ¶{Alıcının onunla birlikte davası kabul edilmez}; satıcınınki öncedir, hamilelik vaktine dayanır, alıcınınki böyle değildir. Müellif dedi ki: {Çocuk ölür, sonra dava ederse}, yani satıcı, {anne ümmüveled olmaz. Anne ölür, sonra dava ederse çocuğun nesebi sabit olur}; ümmüveled olmanın nesebe tâbi olduğu geçti.
+t: ¶Müellif dedi ki: {Bedelin hepsini geri verir.} İkisi der ki: Yalnız çocuğun payını verir. Bu şuna dayanır: Ümmüveledin akitte ve gaspta ona göre kıymeti yoktur, ikisine göre vardır, alıcı onu öder. Alıcı çocuğu âzat ettikten sonra dava ederse de sahih olmaz, anneyi âzat ettikten sonra ederse sahih olur;
+k: **Harfler.** ‹سم› bedelin hepsinin geri verilmesi: Anne ölmüşse veya âzat edilmişse ikisine göre yalnız çocuğun payı verilir: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Alıcı çocuğu satıcıdan **önce** dava ederse nesep alıcıdan sabit olur; satıcıyla birlikte veya ondan sonra dava ederse satıcınınki önceliklidir.[^1][^2]
+kd: Züfer ile Şâfiî, satıcının davasını **bâtıl** sayar; satması çocuğun köle olduğunu ikrardır.[^3]
+ky: رد 5/581 | alıcının önce davası
+ky: رد 5/582 | birlikte veya sonra
+ky: هن 3/174 | kıyas
+bs: Âzattan sonra dava; altı ay ile iki yıl arası
+p: لَأَنَّ الِامْتِنَاعَ فِي الْأُمِّ لَا يُوجِبُ الِامْتِنَاعَ فِي الْوَلَدِ كَوَلَدِ الْمَغْرُورِ الْمُسْتَوْلَدِ بِالنِّكَاحِ، وَلَا كَذَلِكَ بِالْعَكْسِ؛ وَإِذَا صَحَّتِ الدَّعْوَةُ بَعْدَ إِعْتَاقِهَا ثَبَتَ النَّسَبُ وَفُسِخَ الْعَقْدُ وَرُدَّ الثَّمَنُ عَلَى مَا مَرَّ، وَإِنَّمَا كَانَ إِعْتَاقُ الْوَلَدِ مَانِعًا؛ لِأَنَّ الْعِتْقَ لَا يَحْتَمِلُ النَّقْضَ كَحَقِّ اسْتِلْحَاقِ النَّسَبِ فَاسْتَوَيَا؛
+p: وَلِأَنَّ الثَّابِتَ مِنَ الْمُشْتَرِي حَقِيقَةُ الْإِعْتَاقِ، وَالثَّابِتَ لِلْبَائِعِ حَقُّ الدَّعْوَةِ فِي الْوَلَدِ وَفِي الْأُمِّ حَقُّ الْحُرِّيَّةِ فَلَا يُعَارِضُ الْحَقِيقَةَ، فَعَلَى هَذَا لَوِ ادَّعَاهُ الْمُشْتَرِي أَوَّلًا لَا يَصِحُّ دَعْوَى الْبَائِعِ بَعْدَهُ؛ لَأَنَّ دَعْوَى الْمُشْتَرِي دَعْوَى تَحْرِيرٍ فَصَارَ كَمَا إِذَا أَعْتَقَهُ، وَالتَّدْبِيرُ كَالْعِتْقِ لِأَنَّهُ لَا يَحْتَمِلُ النَّقْضَ.
+p: قَالَ: (وَإِنْ جَاءَتْ بِهِ مَا بَيْنَ سِتَّةِ أَشْهُرٍ إِلَى سَنَتَيْنِ فَإِنْ صَدَّقَهُ الْمُشْتَرِيَ ثَبَتَ النَّسَبُ وَفُسِخَ الْبَيْعُ وَإِلَّا فَلَا) لِاحْتِمَالِ الْعُلُوقِ فِي مِلْكِهِ فَلَمْ يُوجَدِ الْيَقِينُ فَيَتَوَقَّفُ عَلَى تَصْدِيقِ الْمُشْتَرِي، فَإِذَا صَدَّقَهُ ثَبَتَ النَّسَبُ؛ لِأَنَّ الْحَقَّ لَهُمَا فَيَثْبُتُ بِتَصَادُقِهِمَا إِذَا أَمْكَنَ، وَالْوَلَدُ حُرٌّ وَالْجَارِيَةُ أُمُّ وَلَدٍ كَمَا مَرَّ، وَإِذَا ادَّعَيَاهُ فَدَعْوَةُ الْمُشْتَرِي أَوْلَى لِقِيَامِ مِلْكِهِ وَاحْتِمَالِ الْعُلُوقِ فِيهِ.
+t: çünkü annede engel bulunması çocukta engel olmasını gerektirmez; nikâhla doğuran aldatılmış kişinin çocuğu gibi. Tersi böyle değildir. Anne âzat edildikten sonra dava sahih olunca nesep sabit olur, geçtiği gibi akit bozulur, bedel geri verilir. Çocuğun âzat edilmesi engeldir; çünkü âzat, nesebi kendine katma hakkı gibi bozulmayı kabul etmez, eşit olurlar.
+t: ¶Ayrıca alıcıdan sabit olan âzadın kendisidir; satıcıya sabit olan çocukta dava hakkı, annede hürriyet hakkıdır. Hak, hakikate karşı duramaz. Buna göre alıcı önce dava ederse satıcının sonraki davası sahih olmaz; alıcının davası hür kılma davasıdır, âzat etmiş gibi olur. Müdebber kılmak âzat gibidir; bozulmayı kabul etmez.
+t: ¶Müellif dedi ki: {Altı ay ile iki yıl arasında doğurursa, alıcı onu doğrularsa nesep sabit olur ve satış bozulur, yoksa olmaz.} Hamilelik onun mülkünde olmuş olabilir; kesinlik yoktur, alıcının doğrulamasına bağlıdır. Doğrulayınca nesep sabit olur; hak ikisinindir, mümkün olunca birbirini doğrulamalarıyla sabit olur. Geçtiği gibi çocuk hür, câriye ümmüveleddir. İkisi dava ederse alıcının davası önceliklidir; mülkü sürmektedir ve hamilelik onda olmuş olabilir.
+k: Müdebber kılmak da engeldir; onunla hürriyetin **bazı sonuçları** sabit olmuştur.[^1]
+kd: Anne âzat edildiğinde bedelin ne kadarının verileceği Ebû Hanîfe’den iki türlü nakledilir: el-Hidâye **hepsini** sahih sayar; fetva metni yalnız çocuğun payını yeterli gören nakli de verir.[^1][^2]
+ky: هن 3/175 | müdebber; bedelin hepsi
+ky: رد 5/582 | öbür nakil
+bs: İki yıldan sonra; hamile satmak; ikizler
+p: قَالَ: (وَإِنْ جَاءَتْ بِهِ لِأَكْثَرَ مِنْ سَنَتَيْنِ لَا تَصِحُّ دَعْوَةُ الْبَائِعِ) لِلتَّيَقُّنِ بِعَدَمِ الْعُلُوقِ فِي مِلْكِهِ، لَكِنْ إِذَا صَدَّقَهُ الْمُشْتَرِي ثَبَتَ النَّسَبُ، وَيُحْمَلُ عَلَى الِاسْتِيلَادِ بِالنِّكَاحِ لِتَصَادُقِهِمَا حَمْلًا لِأَمْرِهِ عَلَى الصَّلَاحِ.
+p: (وَلَا يُفْسَخُ الْبَيْعُ وَلَا يُعْتَقُ الْوَلَدُ وَلَا تَصِيرُ أُمَّ وَلَدٍ لَهُ) وَوَجْهُهُ ظَاهِرٌ، وَإِنْ لَمْ تُعْلَمْ مُدَّةُ الْوِلَادَةِ بَعْدَ الْبَيْعِ لَا تَصِحُّ دَعْوَةُ الْبَائِعِ إِلَّا بِتَصْدِيقِ الْمُشْتَرِي لِوُقُوعِ الشَّكِّ فِي وَقْتِ الْعُلُوقِ وَتَصِحُّ دَعْوَةُ الْمُشْتَرِي؛
+p: لِأَنَّهُ يُنْكِرُ فَسْخَ الْبَيْعِ، وَلَا حُجَّةَ لِلْبَائِعِ، وَإِنِ ادَّعَيَاهُ لَا تَصِحُّ وَاحِدَةٌ مِنْهُمَا لِلشَّكِّ، وَالْمُسْلِمُ وَالذِّمِّيُّ وَالْحَرْبِيُّ وَالْمُكَاتَبُ فِي ذَلِكَ سَوَاءٌ وَإِنِ ادَّعَى الْبَائِعُ قَبْلَ الْوِلَادَةِ فَهُوَ مَوْقُوفٌ، فَإِنْ وُلِدَ حَيًّا صَحَّتْ وَإِلَّا فَلَا، وَلَوِ اشْتَرَاهَا حُبْلَى ثُمَّ بَاعَهَا لَا تَصِحُّ دَعْوَاهُ، وَإِنِ اخْتَلَفَا فَالْقَوْلُ لِلْبَائِعِ؛
+p: لِأَنَّهُ الْمُتَمَكِّنُ مِنْ وَطْئِهَا؛ وَإِنْ حَبِلَتْ أَمَةٌ فِي مِلْكِ رَجُلٍ فَبَاعَهَا وَتَدَاوَلَتْهَا الْأَيْدِي ثُمَّ رَجَعَتْ إِلَى الْأَوَّلِ فَوَلَدَتْ فِي يَدِهِ وَادَّعَاهُ ثَبَتَ نَسَبُهُ مِنْهُ وَبَطَلَتِ الْبُيُوعُ كُلُّهَا وَتَرَاجَعُوا الْأَثْمَانَ لِمَا بَيَّنَّا، وَلَوْ لَمْ يَكُنْ أَصْلُ الْحَمْلِ عِنْدَهُ لَمْ تَبْطُلِ الْعُقُودُ.
+p: قَالَ: (وَمَنِ ادَّعَى نَسَبَ أَحَدِ التَّوْأَمَيْنِ ثَبَتَ نَسَبُهُمَا مِنْهُ) لِأَنَّهُمَا خُلِقَا مِنْ مَاءٍ وَاحِدٍ؛ لِأَنَّهُ اسْمٌ لِوَلَدَيْنِ وُلِدَا لَيْسَ بَيْنَهُمَا سِتَّةُ أَشْهُرٍ فَاسْتَحَالَ انِعِلَاقُ الثَّانِي مِنْ مَاءٍ آخَرَ، فَإِذَا ثَبَتَ نَسَبُ أَحَدِهِمَا ثَبَتَ نَسَبُ الْآخَرِ، وَيَبْطُلُ مَا جَرَى فِيهِ مِنَ الْعُقُودِ مِنْ بَيْعٍ وَعِتْقٍ وَغَيْرِ ذَلِكَ.
+t: Müellif dedi ki: {İki yıldan çok sürede doğurursa satıcının davası sahih olmaz}; hamileliğin onun mülkünde olmadığı kesindir. Ancak alıcı onu doğrularsa nesep sabit olur; işini doğruluğa yormak için, birbirini doğrulamalarıyla nikâhla doğurtmuş sayılır.
+t: ¶{Satış bozulmaz, çocuk âzat olmaz, câriye ümmüveledi olmaz}, yönü açıktır. Satıştan sonra doğum süresi bilinmezse, hamilelik vaktinde şüphe olduğundan satıcının davası ancak alıcının doğrulamasıyla sahih olur. Alıcının davası sahihtir;
+t: ¶o satışın bozulmasını inkâr eder, satıcının delili yoktur. İkisi dava ederse şüpheden dolayı hiçbiri sahih olmaz. Müslüman, zimmî, harbî ve mükâteb bunda eşittir. Satıcı doğumdan önce dava ederse askıdadır: Çocuk canlı doğarsa sahih olur, yoksa olmaz. Onu hamile satın alıp sonra satarsa davası sahih olmaz. Ayrılırlarsa söz satıcınındır;
+t: ¶onunla ilişkiye imkânı olan odur. Bir adamın mülkünde hamile kalan câriyeyi satsa, elden ele geçse, sonra ilkine dönse, onun elinde doğursa ve o çocuğu dava etse nesebi ondan sabit olur, bütün satışlar bâtıl olur, bedelleri birbirinden geri alırlar; açıkladık. Hamileliğin aslı onun yanında değilse akitler bâtıl olmaz.
+t: ¶Müellif dedi ki: {İkizlerden birinin nesebini dava edenden ikisinin de nesebi sabit olur}; ikisi bir sudan yaratılmıştır. Çünkü ikiz, aralarında altı ay bulunmadan doğan iki çocuğun adıdır; ikincisinin başka bir sudan olması imkânsızdır. Birinin nesebi sabit olunca öbürünün de sabit olur; onda geçen satış, âzat ve başka akitler bâtıl olur.
+k: Çocuk doğduktan sonra **satılmış** veya kirayla, rehinle bağlanmışsa bunlar bozulabilir; satıcının davası onları bozar. Âzat ve müdebber kılmak ise bozulmaz.[^1][^2]
+k: İkizlerin hamileliği davacının mülkünde **başlamamışsa** nesep sabit olur, fakat satılan ikizin satışı bozulmaz.[^1]
+tb: Satıcının davası, doğum süresine göre
+| Satıştan sonra doğum | Nesep | Satış |
+| Altı aydan az | Sabit olur | Bozulur |
+| Altı ay – iki yıl | Alıcı doğrularsa | Doğrularsa bozulur |
+| İki yıldan çok | Alıcı doğrularsa | Bozulmaz |
+ky: هن 3/175 | bozulabilen akitler
+ky: رد 5/583 | fetva metni
+oz: Ölçü, hamileliğin satıcının mülkünde başladığının bilinmesidir.
+oz: Altı aydan az sürede doğan çocuğu satıcı dava ederse nesep sabit olur, satış bozulur.
+oz: Alıcının çocuğu âzat etmesi satıcının davasına engeldir; anneyi âzat etmesi değildir.
+oz: İkizlerden birinin nesebi, öbürünü de sabit kılar.
+al: Satıştan dört ay sonra doğdu, satıcı “Benim” dedi. | Nesep sabit olur, bedel geri verilir.
+al: Satıştan bir yıl sonra doğdu, alıcı satıcıyı yalanladı. | Satıcının davası kabul edilmez.
+al: Üç yıl sonra doğdu, ikisi de “Satıcının” dedi. | Nesep sabit olur, satış bozulmaz.
+al: Çocuk öldükten sonra satıcı dava etti. | Anne ümmüveled olmaz.
+s: Çelişki nesepte niçin hoş görülür? | Hamilelik gizli bir iş olduğu için | Satıcı yaşlı olduğu için | Bedel az olduğu için | Şahit olduğu için || Satarken bilmeyebilir.
+s: Annenin âzat edilmesi niçin engel değildir? | Nesepte asıl olan çocuktur | Anne razıdır | Bedel ödenmiştir | Alıcı ister || Engel çocuktaysa dava sahih olmaz.
+s: Altı ay niçin ölçüdür? | Daha azında hamilelik kesin satıcının mülkündedir | Bedel altı ayda ödenir | İddet altı aydır | Âdet böyledir || En az hamilelik süresidir.
+s: İkizler niçin birlikte sabit olur? | Bir sudan yaratıldıkları için | Benzedikleri için | Anneleri istediği için | Kadı istediği için || Aralarında altı ay yoktur.
 
-# 2-075
-## مَا يُسْتَحْلَفُ فِيهِ وَصِفَةُ الْيَمِينِ | Yemin ettirilen davalar ve yeminin sözü
-g: Nikâh, nesep, had ve kısas davasında inkâr edene yemin ettirilir mi? Yemin nasıl söyletilir, nasıl ağırlaştırılır?
-bs: Yemin ettirilmeyen davalar
-p: قَالَ: (وَلَا يُسْتَحْلَفُ فِي النِّكَاحِ ‹سم› وَالرَّجْعَةِ وَالْفَيْءِ فِي الْإِيلَاءِ وَالرِّقِّ وَالِاسْتِيلَادِ وَالنَّسَبِ وَالْوَلَاءِ وَالْحُدُودِ)، وَقَالَا: يُسْتَحْلَفُ فِيهَا إِلَّا الْحُدُودَ وَاللَّعَانَ، وَهَذَا بِنَاءً عَلَى أَنَّ النُّكُولَ بَذْلٌ عِنْدَهُ، وَالْبَذْلُ لَا يَجْرِي فِي هَذِهِ الْأَشْيَاءِ إِقْرَارٌ عِنْدَهُمَا، وَالْإِقْرَارُ يَجْرِي فِيهَا.
-p: لَهُمَا أَنَّ النَّاكِلَ مُمْتَنِعٌ عَنِ الْيَمِينِ الْكَاذِبَةِ ظَاهِرًا، فَيَصِيرُ مُعْتَرِفًا بِالْمُدَّعَى دَلَالَةً، إِلَّا أَنَّهُ إِقْرَارٌ فِيهِ شُبْهَةٌ، وَالْحُدُودُ تَنْدَرِئُ بِالشُّبُهَاتِ، وَاللِّعَانُ فِي مَعْنَى الْحُدُودِ.
-p: وَلَهُ أَنَّا لَوِ اعْتَبَرْنَاهُ إِقْرَارًا يَكُونُ كَاذِبًا فِي إِنْكَارِهِ وَالْكَذِبُ حَرَامٌ، وَلَوْ جَعَلْنَاهُ بَذْلًا وَإِبَاحَةً لَا يَكُونُ كَاذِبًا فَيُجْعَلُ بَاذِلًا صِيَانَةً لَهُ عَنِ الْحَرَامِ، وَالْمَقْصُودُ مِنَ الِاسْتِحْلَافِ الْقَضَاءُ بِالنُّكُولِ، فَكُلُّ مَوْضِعٍ لَا يُقْضَى فِيهِ بِالنُّكُولِ لَا يُسْتَحْلَفُ، وَيُسْتَحْلَفُ فِي السَّرِقَةِ إِنِ ادَّعَى الْمَالَ فَيُحَلِّفُهُ بِاللَّهِ مَا لَهُ عَلَيْهِ هَذَا الْمَالُ وَلَا شَيْءٌ مِنْهُ،
-p: فَإِنْ نَكَلَ ضَمَّنَهُ الْمَالَ لِثُبُوتِهِ مَعَ الشُّبْهَةِ، وَلَا يُقْطَعُ؛ لِأَنَّ الْحَدَّ لَا يَثْبُتُ مَعَ الشُّبْهَةِ، وَدَعْوَى الِاسْتِيلَادِ أَنْ تَدَّعِيَ الْأَمَةُ أَنَّهَا أُمُّ وَلَدِ سَيِّدِهَا، وَهَذَا ابْنُهَا مِنْهُ وَالْمَوْلَى يُنْكِرُ، أَمَّا لَوِ ادَّعَى الْمَوْلَى لَا يَلْتَفِتُ إِلَى إِنْكَارِهَا؛ لَأَنَّ الِاسْتِيلَادَ وَالنَّسَبَ يَثْبُتُ بِمُجَرَّدِ قَوْلِهِ.
-p: وَاخْتَارَ الْفَقِيهُ أَبُو اللَّيْثِ الْفَتْوَى عَلَى قَوْلِهِمَا لِعُمُومِ الْبَلْوَى، ثُمَّ عِنْدَهُمَا كُلُّ نَسَبٍ يَثْبُتُ مِنْ غَيْرِ دَعْوَى الْمَالِ كَالْبُنُوَّةِ وَالزَّوْجِيَّةِ وَالْمَمْلُوكِيَّةِ يُسْتَحْلَفُ عَلَيْهِ، وَكُلُّ نَسَبٍ لَوْ أَقَرَّ بِهِ لَا يَثْبُتُ إِلَّا بِدَعْوَى الْمَالِ كَالْأَخِ وَالْعَمِّ لَا يُسْتَحْلَفُ إِلَّا إِذَا ادَّعَى بِسَبَبِهِ مَالًا أَوْ حَقًّا كَدَعْوَى الْإِرْثِ وَعَدَمِ الرُّجُوعِ فِي الْهِبَةِ وَنَحْوِهِ.
-t: Müellif dedi ki: {Nikâhta ‹سم›, ric‘atte, îlâdan dönmede, kölelikte, ümmüveled kılmada, nesepte, velâda ve hadlerde yemin ettirilmez.} İkisi der ki: Hadler ve liân dışında ettirilir. Bu, kaçınmanın ona göre bezl olmasına dayanır; bezl bu şeylerde yürümez. İkisine göre ikrardır, ikrar bunlarda yürür.
-t: ¶İkisinin delili şudur: Kaçınan, görünüşte yalan yeminden kaçınmaktadır, delâletle davayı ikrar etmiş olur. Ancak bu, içinde şüphe olan bir ikrardır; hadler şüphelerle düşer, liân da had mânâsındadır.
-t: ¶Onun delili şudur: Bunu ikrar saysaydık inkârında yalancı olurdu, yalan ise haramdır. Bezl ve mubah kılma saysak yalancı olmaz; haramdan korumak için bezleden sayılır. Yemin ettirmekten maksat kaçınmayla hükmetmektir; bununla hükmedilmeyen her yerde yemin ettirilmez. Malı dava ederse hırsızlıkta yemin ettirilir: “Vallahi onun bende bu malı yoktur, bundan bir şey de yoktur” diye yemin ettirir;
-t: ¶kaçınırsa ona malı ödetir, çünkü mal şüpheyle birlikte sabit olur. Eli kesilmez, çünkü had şüpheyle sabit olmaz. Ümmüveled kılma davası şudur: Câriye efendisinin ümmüveledi olduğunu, bunun ondan oğlu olduğunu ileri sürer, efendi inkâr eder. Efendi bunu ileri sürerse câriyenin inkârına bakılmaz; ümmüveled kılma ve nesep onun yalnız sözüyle sabit olur.
-t: ¶Fakih Ebü’l-Leys, herkesin başına geldiği için fetvada ikisinin sözünü seçmiştir. Sonra ikisine göre mal davası olmadan sabit olan her nesepte, oğulluk, eşlik ve kölelik gibi, yemin ettirilir. İkrar edilse ancak mal davasıyla sabit olan neseplerde, kardeş ve amca gibi, miras davası ve hibeden dönememe gibi onunla bir mal veya hak dava ederse ettirilir.
-k: **Harfler.** ‹سم› nikâhta ve sayılan ötekilerde yemin ettirilmesi (hadler dışında): **Ebû Yûsuf ile Muhammed** ayrılır.
-k: el-Hidâye’ye göre burada bezl, **engellemeyi bırakmaktır**; davalı davayı kesmek için verir. Mal işi hafiftir, nikâh ve nesep böyle verilemez.[^1]
-kd: Fetva **ikisinin** görüşüne göredir: Hadler ve liân dışında hepsinde yemin ettirilir.[^2][^3] et-Tashîh, sonrakilerin şunu seçtiğini de aktarır: Davalı inatçı görünürse ettirilir, mazlum görünürse ettirilmez.[^4]
-ky: هن 3/157 | bezlin mânâsı
-ky: تص 428 | fetva
-ky: رد 5/551 | fetva metni
-ky: تص 429 | sonrakilerin seçtiği
-bs: Kısas ve mehir davası
-p: قَالَ: (وَيُسْتَحْلَفُ فِي الْقِصَاصِ) بِالْإِجْمَاعِ. (فَإِنْ نَكَلَ اقْتُصَّ مِنْهُ ‹سم› فِي الْأَطْرَافِ، وَفِي النُّفُوسِ يُحْبَسُ حَتَّى يَحْلِفَ ‹سم› أَوْ يُقِرَّ)، وَقَالَا: يَلْزَمُهُ الْأَرْشُ فِيهِمَا، لِأَنَّ النُّكُولَ إِقْرَارٌ فِيهِ شُبْهَةُ الْعَدَمِ فَلَا يَثْبُتُ بِهِ الْقِصَاصُ، فَيَجِبُ الْمَالُ سِيَّمَا إِذَا ادَّعَى الْوَلِيُّ الْعَمْدَ وَالْآخَرُ الْخَطَأَ.
-p: وَلِأَبِي حَنِيفَةَ أَنَّ الْأَطْرَافَ تَجْرِي مَجْرَى الْأَمْوَالِ فَيَجْرِي فِيهَا الْبَذْلُ حَتَّى لَوْ قَالَ لِغَيْرِهِ اقْطَعْ يَدِي فَقَطَعَهَا لَا شَيْءَ عَلَيْهِ، وَهَذَا دَلِيلُ الْبَذْلِ، إِلَّا أَنَّهُ لَا يُبَاحُ لَهُ الْقَطْعُ، لِأَنَّهُ لَا فَائِدَةَ لَهُ فِيهِ، وَالْبَذْلُ هُنَا مُفِيدٌ لِانْقِطَاعِ الْخُصُومَةِ، وَلَا كَذَلِكَ النَّفْسُ فَلَا يَجْرِي فِيهَا الْبَذْلُ، وَإِذَا امْتَنَعَ الْقِصَاصُ فِي النَّفْسِ وَالْيَمِينُ مُسْتَحَقَّةٌ عَلَيْهِ يُحْبَسُ بِهَا كَمَا فِي الْقَسَامَةِ.
-p: قَالَ: (وَإِنِ ادَّعَتْ عَلَيْهِ طَلَاقًا قَبْلَ الدُّخُولِ اسْتُحْلِفَ) لِأَنَّهُ دَعْوَى مَالٍ. (فَإِنْ نَكَلَ قُضِيَ عَلَيْهِ بِنِصْفِ الْمَهْرِ) لِمَا مَرَّ، وَكَذَا إِذَا ادَّعَتِ الصَّدَاقَ فِي النِّكَاحِ يُسْتَحْلَفُ؛ لِأَنَّهَا دَعْوَى مَالٍ، وَيَثْبُتُ الْمَالُ بِالنُّكُولِ دُونَ النِّكَاحِ وَقَدْ مَرَّ. (وَالْيَمِينُ بِاللَّهِ تَعَالَى لَا غَيْرُ) قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَذَرَ».
-t: Müellif dedi ki: {Kısasta yemin ettirilir}, icmâ ile. {Kaçınırsa uzuvlarda ona kısas uygulanır ‹سم›, canlarda yemin edinceye ‹سم› veya ikrar edinceye kadar hapsedilir.} İkisi der ki: İkisinde de erş gerekir. Çünkü kaçınma, içinde yokluk şüphesi olan bir ikrardır, onunla kısas sabit olmaz, mal vâcip olur; özellikle veli kasıt, öbürü hata olduğunu söylerse.
-t: ¶Ebû Hanîfe’nin delili şudur: Uzuvlar mal gibidir, onlarda bezl yürür. Öyle ki başkasına “Elimi kes” dese, o da kesse ona bir şey gerekmez; bu bezlin delilidir. Ancak faydası olmadığı için kesmesi mubah değildir; burada ise davayı kestiği için bezl faydalıdır. Can böyle değildir, onda bezl yürümez. Canda kısas imkânsız olup yemin üzerine vâcip olunca, kasâmede olduğu gibi bunun için hapsedilir.
-t: ¶Müellif dedi ki: {Kadın zifaftan önce boşandığını dava ederse yemin ettirilir}; çünkü mal davasıdır. {Kaçınırsa aleyhine mehrin yarısıyla hükmedilir}, geçen sebeple. Nikâhta mehri dava ederse de yemin ettirilir; mal davasıdır. Kaçınmayla mal sabit olur, nikâh olmaz, bu geçti. {Yemin yalnız Allah Teâlâ iledir.} Hz. Peygamber, “Kim yemin edecekse Allah’a yemin etsin veya bıraksın” buyurmuştur.
-k: **Harfler.** ‹سم› uzuvda kısas yerine erş: **Ebû Yûsuf ile Muhammed** ayrılır; ‹سم› canda hapis yerine erş: **Ebû Yûsuf ile Muhammed** ayrılır.
-kd: Kısasta kaçınma hakkında et-Tashîh, sahih sayanların **Ebû Hanîfe’nin** sözüne uyduğunu nakleder.[^1]
-dk: Metindeki “veya bıraksın” lafzını tahrîc edenler **göstermemiştir**; Buhârî ve Müslim’deki lafız “veya sussun” şeklindedir.[^2]
-hd: bukhari | مَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ | Yeminin yalnız Allah’la olduğunun delilidir.
-ky: تص 431 | sahih sayılan
-ky: عر 2/378 | hadisin lafzı
-bs: Yemini ağırlaştırmak
-p: (وَتُغَلَّظُ بِأَوْصَافِهِ إِنْ شَاءَ الْقَاضِي)، وَقِيلَ يَخْتَلِفُ ذَلِكَ بِاخْتِلَافِ حَالِ الْحَالِفِ وَصَلَاحِهِ وَخَوْفِهِ وَقِلَّةِ مُبَالَاتِهِ وَغَيْرِ ذَلِكَ، وَقِيلَ يَخْتَلِفُ بِكَثْرَةِ الْمَالِ وَقِلَّتِهِ، وَيَنْبَغِي لِلْقَاضِي أَنْ يَعِظَ الْحَالِفَ قَبْلَ الْحَلِفِ، وَيُعَظِّمَ عِنْدَهُ حُرْمَةَ الْيَمِينِ، وَيَتْلُوَ عَلَيْهِ قَوْله تَعَالَى: ﴿إِنَّ الَّذِينَ يَشْتَرُونَ بِعَهْدِ اللَّهِ وَأَيْمَانِهِمْ ثَمَنًا قَلِيلا﴾ الْآيَةَ، وَيَذْكُرُ لَهُ قَوْلُهُ ﷺ «مَنْ حَلَفَ عَلَى يَمِينِ صَبْرٍ لِيَقْتَطِعَ بِهَا مَالَ امْرِئٍ مُسْلِمٍ،
-p: لَقِيَ اللَّهَ تَعَالَى وَهُوَ عَلَيْهِ غَضْبَانُ» وَتَغْلِيظُ الْيَمِينِ أَنْ يَقُولَ: وَاللَّهِ الَّذِي لَا إِلَهَ إِلَّا هُوَ عَالِمِ الْغَيْبِ وَالشَّهَادَةِ الرَّحْمَنِ الرَّحِيمِ، الطَّالِبِ الْغَالِبِ، الْمُدْرِكِ الْمُهْلِكِ، الَّذِي يَعْلَمُ مِنَ السِّرَّ مَا يَعْلَمُ مِنَ الْعَلَانِيَةِ، الْكَبِيرِ الْمُتَعَالِ، وَيَزِيدُ عَلَيْهِ مَا يَشَاءُ وَيُنْقِصُ. (وَيَحْتَاطُ مِنَ التَّكْرَارِ) بِإِدْخَالِ الْحُرُوفِ الْعَاطِفَةِ بَيْنَ هَذِهِ الْأَسْمَاءِ، فَإِنَّ الْمُسْتَحَقَّ عَلَيْهِ يَمِينٌ وَاحِدَةٌ.
-p: (وَلَا تُغَلَّظُ بِزَمَانٍ وَلَا مَكَانٍ) لِأَنَّ تَعْظِيمَ الْمُقْسَمِ بِهِ حَاصِلٌ فِي كُلِّ زَمَانٍ وَمَكَانٍ وَهُوَ الْمَقْصُودُ، وَلَا يُسْتَحْلَفُ بِالطَّلَاقِ وَلَا بِالْعَتَاقِ لِلْحَدِيثِ. وَقِيلَ يَحْلِفُ فِي زَمَانِنَا لِقِلَّةِ مُبَالَاةِ النَّاسِ بِالْيَمِينِ الْكَاذِبَةِ وَكَثْرَةِ إِقْدَامِهِمْ عَلَى ذَلِكَ، وَكَرَاهَتِهِمُ الْيَمِينَ بِالطَّلَاقِ وَالْعَتَاقِ، لِأَنَّ الْمَقْصُودَ امْتِنَاعُهُمْ عَنِ الْيَمِينِ الْكَاذِبَةِ وَجُحُودِ الْحَقِّ، وَذَلِكَ فِيمَا يُعَظِّمُونَهُ أَكْثَرُ.
-t: {Kadı dilerse onun sıfatlarıyla ağırlaştırılır.} Denmiştir ki: Bu, yemin edenin hâli, iyiliği, korkusu, aldırışsızlığı ve başka şeylerle değişir. Denmiştir ki: Malın çokluğu ve azlığıyla değişir. Kadının yeminden önce ona öğüt vermesi, yeminin saygınlığını büyütmesi, Allah Teâlâ’nın “Allah’a verdikleri sözü ve yeminlerini az bir bedele satanlar…” âyetini okuması ve Hz. Peygamber’in şu sözünü anması gerekir: “Kim bir Müslümanın malını koparmak için zorlandığı bir yemini ederse,
-t: ¶Allah Teâlâ’ya, O kendisine gazap etmişken kavuşur.” Yemini ağırlaştırmak şöyle demesidir: “Kendisinden başka ilâh olmayan, gizliyi ve açığı bilen, Rahmân, Rahîm, isteyen, üstün gelen, yetişen, helâk eden, açıktan bildiğini gizliden de bilen, büyük, yüce Allah’a yemin ederim.” Dilediği kadar artırır ve eksiltir. {Tekrardan sakınır}; tekrar, bu adların arasına atıf harflerini sokmakla olur. Çünkü hak edilen bir yemindir.
-t: ¶{Zamanla da mekânla da ağırlaştırılmaz}; çünkü yemin edilenin yüceltilmesi her zaman ve mekânda gerçekleşir, maksat da odur. Hadis sebebiyle boşama ve âzatla yemin ettirilmez. Denmiştir ki: İnsanlar yalan yemine aldırmadığı, ona çok giriştiği, boşama ve âzatla yeminden ise hoşlanmadığı için zamanımızda ettirilir. Çünkü maksat yalan yeminden ve hakkı inkârdan kaçınmalarıdır, bu daha çok saygı duydukları şeyde olur.
-k: Allah’ın adları “ve” ile sıralanırsa yemin **birden çok** olur. Fetva metni, tekrarlanmasın diye atıftan kaçınılır der.[^1]
-k: “Allah’a” diye yemin eden, ağırlaştırılmış sözü söylemekten kaçınırsa bu **kaçınma sayılmaz**; maksat gerçekleşmiştir.[^1]
-kd: Yemini ağırlaştırmayı bazıları yalnız iyi bilinmeyen kişiye veya yalnız büyük mala **özel** kılar.[^2]
-or: 3:77 | ان الذين يشترون بعهد الله وايمانهم ثمنا قليلا | Yalan yemine karşı uyarıdır; kadının okuması güzel görülmüştür.
-hd: bukhari | مَنْ حَلَفَ يَمِينَ صَبْرٍ لِيَقْتَطِعَ بِهَا مَالَ امْرِئٍ مُسْلِمٍ لَقِيَ اللَّهَ وَهْوَ عَلَيْهِ غَضْبَانُ | Yalan yeminle mal almanın ağır günah olduğunu bildirir.
-tb: Yeminden kaçınılınca
-| Dava | Ebû Hanîfe | İkisi |
-| Mal | Mal gerekir | Mal gerekir |
-| Nikâh, nesep, kölelik | Yemin ettirilmez | Dava sabit olur |
-| Hadler | Yemin ettirilmez | Yemin ettirilmez |
-| Uzuvda kısas | Kısas | Erş |
-| Canda kısas | Hapis | Erş |
-ky: رد 5/556 | atıf; ağırlaştırmadan kaçınma
-ky: هن 3/158 | kime ağırlaştırılır
-oz: Ebû Hanîfe kaçınmayı bezl, ikisi şüpheli bir ikrar sayar; ayrılık buradan doğar.
-oz: Nikâh ve nesepte yemin ettirmede fetva ikisinin görüşüne göredir.
-oz: Yemin yalnız Allah’ladır; kadı sıfatlarını ekleyerek ağırlaştırabilir.
-oz: Yemin zaman ve mekânla ağırlaştırılmaz.
-al: Kadın “Evliyiz” dedi, adam inkâr etti, delil yok. | Fetvaya göre adama yemin ettirilir.
-al: Hırsızlıkla suçlanan yemin etmedi. | Malı öder, eli kesilmez.
-al: Kadı “Şu türbede yemin et” diyebilir mi? | Yemin mekânla ağırlaştırılmaz.
-al: Mahkemede yalan yere yemin edip mal kazanan? | Hüküm görünüşe göredir; hadis onu ağır biçimde uyarır.
-s: Ebû Hanîfe kaçınmayı niçin ikrar saymaz? | İnkârında yalancı olurdu | Ses çıkarmadığı için | Şahit olmadığı için | Kadı istemediği için || Onu haramdan korur.
-s: Uzuvda niçin bezl yürür? | Uzuvlar mal gibi olduğu için | Küçük olduğu için | İyileştiği için | Görünmediği için || Canda yürümez.
-s: Hırsızlıkta niçin yalnız mal sabit olur? | Had şüpheyle düştüğü için | Mal az olduğu için | Şahit olduğu için | Hırsız tövbe ettiği için || Mal şüpheyle de sabit olur.
-s: Boşamayla yemini câiz görenler ne der? | İnsanlar ondan daha çok çekinir | Daha kısadır | Allah’la yemin bâtıldır | Kadı bunu sever || Maksat yalandan alıkoymaktır.
-
-# 2-076
-## يَمِينُ غَيْرِ الْمُسْلِمِ وَالْحَاصِلُ وَالسَّبَبُ | Müslüman olmayanın yemini; sonuca ve sebebe yemin
-g: Yahudiye, Hıristiyana nasıl yemin ettirilir? “Bana satmadın” diye mi, “Aramızda satış yok” diye mi yemin edilir?
-bs: Müslüman olmayana yemin ettirmek
-p: قَالَ: (وَيُسْتَحْلَفُ الْيَهُودِيُّ بِاللَّهِ الَّذِي أَنْزَلَ التَّوْرَاةَ عَلَى مُوسَى، وَالنَّصْرَانِيُّ بِاللَّهِ الَّذِي أَنْزَلَ الْإِنْجِيلَ عَلَى عِيسَى، وَالْمَجُوسِيُّ بِاللَّهِ الَّذِي خَلَقَ النَّارَ)، وَالْأَصْلُ فِي ذَلِكَ مَا رُوِيَ: «أَنَّهُ ﷺ حَلَّفَ ابْنَ صُورِيَّا الْيَهُودِيَّ عَلَى حُكْمِ الزِّنَا فِي التَّوْرَاةِ فَقَالَ لَهُ:
-p: أُنْشِدُكَ بِاللَّهِ الَّذِي أَنْزَلَ التَّوْرَاةَ عَلَى مُوسَى»، وَإِذَا ثَبَتَ هَذَا فِي الْيَهُودِيِّ فَالنَّصْرَانِيُّ مِثْلُهُ فِي الْإِنْجِيلِ، وَالْمَجُوسِيُّ فِي النَّارِ، لِأَنَّ النَّصْرَانِيَّ يُعَظِّمُ الْإِنْجِيلَ، وَالْمَجُوسِيَّ يُعَظِّمُ النَّارَ كَتَعْظِيمِ الْيَهُودِيِّ التَّوْرَاةَ، فَيُحَلِّفُهُمْ بِمَا يَكُونُ أَعْظَمُ فِي صُدُورِهِمْ، وَالْمَذْكُورُ فِي الْمَجُوسِيِّ قَوْلُ مُحَمَّدٍ.
-p: أَمَّا عِنْدَهُمَا يَحْلِفُ بِاللَّهِ لَا غَيْرُ؛ لِأَنَّ التَّغْلِيظَ بِغَيْرِ اللَّهِ تَعَالَى لَا يَجُوزُ، وَلِأَنَّ ذِكْرَ النَّارِ مَعَ ذِكْرِ اللَّهِ تَعَالَى تَعْظِيمٌ لَهَا، وَلَا يَجُوزُ، إِلَّا أَنَّ الْيَهُودِيَّ وَالنَّصْرَانِيَّ وَرَدَ فِيهِمَا نَصٌّ خَاصٌّ، وَلِأَنَّ كُتُبَ اللَّهِ تَعَالَى مُعَظَّمَةٌ. وَعَنْ أَبِي حَنِيفَةَ رَحِمَهُ اللَّهُ: أَنَّهُ لَا يَحْلِفُ أَحَدٌ إِلَّا بِاللَّهِ خَالِصًا.
-p: (وَ) يَحْلِفُ. (الْوَثَنِيُّ بِاللَّهِ) لِأَنَّهُمْ يَعْتَقِدُونَ اللَّهَ، قَالَ اللَّهُ تَعَالَى: ﴿وَلَئِنْ سَأَلْتَهُمْ مَنْ خَلَقَ السَّمَاوَاتِ وَالأَرْضَ لَيَقُولُنَّ اللَّهُ﴾ وَلَا يُسْتَحْلَفُ بِاللَّهِ الَّذِي خَلَقَ الْوَثَنَ وَالصَّنَمَ لِمَا مَرَّ، وَلَوِ اقْتَصَرَ فِي الْكُلِّ عَلَى قَوْلِهِ بِاللَّهِ فَهُوَ كَافٍ؛ لِأَنَّ الزِّيَادَةَ لِلتَّأْكِيدِ كَمَا قُلْنَا فِي الْمُسْلِمِ، وَإِنَّمَا يُغَلَّظُ لِيَكُونَ أَعْظَمَ فِي قُلُوبِهِمْ، فَلَا يَتَجَاسَرُونَ عَلَى الْيَمِينِ الْكَاذِبَةِ.
-p: قَالَ: (وَلَا يُحَلَّفُونَ فِي بُيُوتِ عِبَادَاتِهِمْ) لِأَنَّ الْغَرَضَ الْيَمِينُ بِاللَّهِ، وَلِأَنَّ ذَلِكَ يُشْعِرُ بِتَعْظِيمِهَا وَلَا يَجُوزُ؛ وَلِأَنَّ الْمُسْلِمَ مَمْنُوعٌ مِنْ دُخُولِهَا. وَيُسْتَحْلَفُ الْأَخْرَسُ فَيَقُولُ لَهُ الْقَاضِي: عَلَيْكَ عَهْدُ اللَّهِ إِنْ كَانَ لِهَذَا عَلَيْكَ هَذَا الْحَقُّ، وَيُشِيرُ الْأَخْرَسُ بِرَأْسِهِ: أَيْ نَعَمْ.
-t: Müellif dedi ki: {Yahudiye “Tevrat’ı Mûsâ’ya indiren Allah’a”, Hıristiyana “İncil’i Îsâ’ya indiren Allah’a”, Mecûsîye “Ateşi yaratan Allah’a” diye yemin ettirilir.} Bunda asıl, Hz. Peygamber’in Tevrat’taki zina hükmü hakkında Yahudi İbn Sûriyâ’ya yemin ettirdiği rivayetidir. Ona,
-t: ¶“Tevrat’ı Mûsâ’ya indiren Allah aşkına sana soruyorum” demiştir. Bu Yahudide sabit olunca Hıristiyan İncil’de, Mecûsî ateşte onun gibidir. Çünkü Yahudi Tevrat’ı yücelttiği gibi Hıristiyan İncil’i, Mecûsî ateşi yüceltir; onlara gönüllerinde en büyük olanla yemin ettirir. Mecûsî hakkında anılan Muhammed’in sözüdür.
-t: ¶İkisine göre ise yalnız Allah’la yemin ettirilir. Çünkü Allah Teâlâ’dan başkasıyla ağırlaştırmak câiz değildir; ateşi Allah Teâlâ ile birlikte anmak onu yüceltmektir, bu câiz olmaz. Ancak Yahudi ve Hıristiyan hakkında özel nas gelmiştir; ayrıca Allah Teâlâ’nın kitapları yücedir. Ebû Hanîfe’den, herkese yalnız Allah’la yemin ettirildiği nakledilir.
-t: ¶{Puta tapana Allah’la} yemin ettirilir; çünkü onlar Allah’a inanır. Allah Teâlâ, “Onlara, ‘Gökleri ve yeri kim yarattı?’ diye sorsan elbette ‘Allah’ derler” buyurmuştur. Geçen sebeple “Putu yaratan Allah’a” diye yemin ettirilmez. Hepsinde “Allah’a” sözüyle yetinse yeterlidir; çünkü Müslümanda söylediğimiz gibi fazlası pekiştirmek içindir. Ağırlaştırılması kalplerinde daha büyük olsun, yalan yemine cesaret etmesinler diyedir.
-t: ¶Müellif dedi ki: {İbadet evlerinde yemin ettirilmez.} Çünkü maksat Allah’la yemindir; ayrıca bu oraları yüceltmeyi andırır, câiz olmaz; ayrıca Müslüman oralara girmekten alıkonulmuştur. Dilsize de yemin ettirilir: Kadı ona, “Bunun sende bu hakkı varsa Allah’ın ahdi üzerine olsun” der, dilsiz başıyla “evet” diye işaret eder.
-k: Müslim’de bu kişinin adı **anılmaz**; Ebû Dâvûd’daki lafız iki kişiden, “Sûriyâ’nın iki oğlundan” söz eder.[^1]
-k: Mecûsî hakkındaki söz Muhammed’in el-Asl kitabındadır; Hassâf Yahudi ve Hıristiyan dışındakine yalnız **Allah’la** yemin ettirileceğini söyler.[^2] Fetva metni Mecûsîde Muhammed’in sözünü alır, “Allah’a” demekle yetinmek de yeter der.[^3]
-or: 31:25 | ولئن سالتهم من خلق السماوات والارض ليقولن الله | Puta tapanların da Allah’a yemin edebileceğini gösterir.
-hd: muslim | أَنْشُدُكَ بِاللَّهِ الَّذِي أَنْزَلَ التَّوْرَاةَ عَلَى مُوسَى | Yahudi âlime ettirilen yeminin sözüdür.
-ky: عر 2/379 | İbn Sûriyâ
-ky: هن 3/159 | Mecûsînin yemini
-ky: رد 5/556 | fetva metni
-bs: Akitlerde sonuca yemin
-p: ثُمَّ الِاسْتِحْلَافُ عَلَى نَوْعَيْنِ: عَلَى الْعُقُودِ الشَّرْعِيَّةِ وَالْأَفْعَالِ الْحِسِّيَّةِ؛ فَالْعُقُودُ الشَّرْعِيَّةُ: يُحَلِّفُهُ الْقَاضِي عَلَى الْحَاصِلِ بِاللَّهِ مَا لَهُ قِبَلَكَ مَا ادَّعَى مِنَ الْحَقِّ، وَلَا يُحَلِّفُهُ عَلَى السَّبَبِ وَهُوَ الْعَقْدُ، لِأَنَّ الْعَقْدَ رُبَّمَا انْفَسَخَ بِالتَّفَاسُخِ أَوْ بِالْبَرَاءَةِ مِنْ مُوجِبِهِ بِالْإِبْرَاءِ وَالْإِيفَاءِ فَيَتَضَرَّرُ بِذَلِكَ؛ لِأَنَّهُ إِنْ حَلَفَ كَذَبَ، وَإِنْ لَمْ يَحْلِفْ قُضِيَ عَلَيْهِ بِالنُّكُولِ، وَلَا كَذَلِكَ إِذَا حَلَّفَهُ عَلَى الْحَاصِلِ؛
-p: لِأَنَّهُ إِنْ كَانَ مُحِقًّا أَمْكَنَهُ الْحَلِفُ فَلَا يَتَضَرَّرُ، وَقِيلَ إِنْ أَنْكَرَ الْمُدَّعَى عَلَيْهِ السَّبَبَ حَلَفَ عَلَيْهِ، وَإِنْ أَنْكَرَ الْحُكْمَ حَلَفَ عَلَى الْحَاصِلِ، إِلَّا أَنْ يَكُونَ فِي ذَلِكَ تَرْكُ النَّظَرِ لِلْمُدَّعِي بِأَنْ يَدَّعِيَ الشُّفْعَةَ بِالْجِوَارِ أَوْ نَفَقَةِ الْمَبْتُوتَةِ وَالْمُدَّعَى عَلَيْهِ لَا يَرَاهَا، فَحِينَئِذٍ يُحَلِّفُهُ عَلَى السَّبَبِ، لِأَنَّهُ إِذَا حَلَفَ عَلَى الْحَاصِلِ فَهُوَ يَعْتَقِدُ صِدْقَ يَمِينِهِ بِنَاءً عَلَى اعْتِقَادِهِ فَيَبْطُلُ حَقُّ الْمُدَّعِي،
-p: فَيُحَلِّفُهُ بِاللَّهِ مَا اشْتَرَيْتُ هَذِهِ الدَّارَ الَّتِي سَمَّاهَا بِكَذَا، وَفِي الْمَبْتُوتَةِ بِاللَّهِ مَا هِيَ مُعْتَدَّةٌ مِنْكَ، وَمِثْلُهُ إِذَا ادَّعَتِ الْفُرْقَةَ بِمُضِيِّ مُدَّةِ الْإِيلَاءِ يُحَلِّفُهُ بِاللَّهِ مَا آلَى مِنْهَا فِي وَقْتِ كَذَا وَلَا يُحَلِّفُهُ بِاللَّهِ مَا هِيَ بَائِنٌ مِنْكَ؛ لِأَنَّهُ لَا يَرَى ذَلِكَ. وَعَنْ أَبِي يُوسُفَ أَنَّهُ يُحَلِّفُهُ عَلَى الْعَقْدِ إِلَّا إِذَا ذَكَرَ شَيْئًا مِمَّا ذَكَرْنَا فَيُحَلِّفُهُ عَلَى الْحَاصِلِ.
-t: Sonra yemin ettirmek iki çeşittir: Şer‘î akitler ve gözle görülen fiiller üzerine. Şer‘î akitlerde kadı sonuç üzerine yemin ettirir: “Vallahi dava ettiği hak onun sende yoktur.” Sebep, yani akit üzerine ettirmez. Çünkü akit karşılıklı bozmayla bozulmuş veya ibra ve ödemeyle gereğinden kurtulunmuş olabilir, davalı zarar görür: Yemin etse yalan söyler, etmese kaçınmayla aleyhine hükmedilir. Sonuç üzerine ettirince böyle değildir;
-t: ¶haklıysa yemin edebilir, zarar görmez. Denmiştir ki: Davalı sebebi inkâr ederse sebep, hükmü inkâr ederse sonuç üzerine yemin ettirilir. Ancak bunda davacıyı gözetmeyi terk etmek varsa başka: Davacı komşuluk şüf‘ası veya bâin boşanmış kadının nafakasını dava eder, davalı bunları kabul etmezse, o zaman sebep üzerine ettirir. Çünkü sonuç üzerine etse, kendi inancına göre yeminini doğru sayar, davacının hakkı bâtıl olur.
-t: ¶Ona, “Vallahi adını andığı bu evi şu kadara satın almadım”, bâin boşanmada, “Vallahi benden iddet bekliyor değildir” diye yemin ettirir. Kadın îlâ süresinin geçmesiyle ayrılığı dava ederse de böyledir: “Vallahi ona şu vakitte îlâ yapmadım” diye ettirir, “Vallahi benden bâin değildir” diye ettirmez; çünkü o bunu kabul etmez. Ebû Yûsuf’tan, akit üzerine ettirdiği, ancak andıklarımızdan birini söylerse sonuç üzerine ettirdiği nakledilir.
-k: Mirasla gelen malda vâris, **bildiğine** yemin eder; murisin ne yaptığını bilmez. Satın aldığı veya kendisine hibe edilen malda kesin olarak yemin eder.[^1]
-kd: Fetva metni **Ebû Hanîfe ile Muhammed’in** sözüne göredir: Sebep kalkabilecek türdense sonuca yemin edilir; Ebû Yûsuf karşıdır.[^2]
-ky: هن 3/160 | vârisin yemini
-ky: رد 5/557 | fetva metni
-bs: Fiillerde yemin, yeminden fidye
-p: وَالْأَفْعَالُ الْحِسِّيَّةُ نَوْعَانِ: أَحَدُهَا يُسْتَحْلَفُ عَلَى الْحَاصِلِ أَيْضًا كَالْغَصْبِ وَالسَّرِقَةِ. وَالثَّانِي يُحَلِّفُهُ عَلَى السَّبَبِ عَلَى مَا نُبَيِّنُهُ فِي أَثْنَاءِ الْمَسَائِلِ إِنْ شَاءَ اللَّهُ تَعَالَى. (فَيُحَلِّفُهُ فِي الْبَيْعِ بِاللَّهِ مَا بَيْنَكُمَا بَيْعٌ قَائِمٌ فِيمَا ذَكَرَ، وَفِي النِّكَاحِ مَا بَيْنَكُمَا نِكَاحٌ قَائِمٌ فِي الْحَالِ) لِأَنَّهُ قَدْ يُطَلِّقُهَا أَوْ يُخَالِعُهَا بَعْدَ الْعَقْدِ.
-p: (وَفِي الطَّلَاقِ مَا هِيَ بَائِنٌ مِنْكَ السَّاعَةَ، وَفِي الْوَدِيعَةِ مَا لَهُ هَذَا الَّذِي ادَّعَاهُ فِي يَدِكَ وَدِيعَةً وَلَا شَيْءَ مِنْهُ، وَلَا لَهُ قِبَلَكَ حَقٌّ) لِجَوَازِ أَنْ يَكُونَ قَدْ بَرِئَ مِنْ بَعْضِهَا أَوِ اسْتَهْلَكَهَا، وَفِي الْغَصْبِ وَالسَّرِقَةِ إِنْ كَانَتِ الْعَيْنُ قَائِمَةً بِاللَّهِ مَا يَسْتَحِقُّ عَلَيْكَ رَدُّهُ؛
-p: لِأَنَّهُ قَدْ يَغْصِبُهُ ثُمَّ يُمَلِّكُهُ بِبَيْعٍ أَوْ هِبَةٍ، وَإِنْ كَانَتْ هَالِكَةً يُسْتَحْلَفُ عَلَى قِيمَتِهَا، وَقِيلَ يَحْلِفُ عَلَى الثَّوْبِ وَالْقِيمَةِ جَمِيعًا.
-p: وَالنَّوْعُ الثَّانِي مِنَ الْأَفْعَالِ الْحِسِّيَّةِ أَنْ يَدَّعِيَ عَلَى غَيْرِهِ أَنَّهُ وَضَعَ عَلَى حَائِطِهِ خَشَبَةً، أَوْ بَنَى عَلَيْهِ، أَوْ أَجْرَى مِيزَابًا عَلَى سَطْحِهِ أَوْ فِي دَارِهِ، أَوْ رَمَى تُرَابًا فِي أَرْضِهِ، أَوْ شَقَّ فِي أَرْضِهِ نَهْرًا، فَإِنَّهُ يَحْلِفُ عَلَى السَّبَبِ بِاللَّهِ مَا فَعَلْتُ كَذَا؛
-p: لِأَنَّ هَذِهِ الْأَشْيَاءَ لَا تَرْتَفِعُ، وَمِثْلُهُ إِذَا ادَّعَى الْعَبْدُ الْمُسْلِمُ عَلَى مَوْلَاهُ الْعِتْقَ يَحْلِفُ عَلَى السَّبَبِ لِأَنَّهُ لَا يَرْتَفِعُ، وَفِي الْأَمَةِ وَالْعَبْدِ الْكَافِرِ يُحَلِّفُهُ عَلَى الْحَاصِلُ، لِأَنَّ الرِّقَّ يَتَكَرَّرُ عَلَى الْأَمَةِ بِالرِّدَّةِ وَاللَّحَاقِ، وَعَلَى الْعَبْدِ الْكَافِرِ بِنَقْضِ الْعَهْدِ وَاللَّحَاقِ وَلَا كَذَلِكَ الْمُسْلِمُ، وَيُحَلِّفُهُ فِي الدَّيْنِ بِاللَّهِ مَا لَهُ عَلَيْكَ مِنَ الدَّيْنِ وَالْقَرْضِ قَلِيلٌ وَلَا كَثِيرٌ،
-p: لِاحْتِمَالِ أَنَّهُ أَدَّى الْبَعْضَ أَوْ أَبْرَأَهُ مِنْهُ فَلَا يَحْنَثُ فِي يَمِينِهِ عَلَى الْجَمِيعِ، وَمَنِ افْتَدَى يَمِينَهُ مِنْ خَصْمِهِ بِمَالٍ صَالَحَهُ عَلَيْهِ جَازَ وَسَقَطَ حَقُّهُ فِي الِاسْتِحْلَافِ أَصْلًا. وَقَدْ رُوِيَ أَنَّ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ افْتَدَى يَمِينَهُ وَقَالَ: أَخَافُ أَنْ يُصِيبَ النَّاسَ بَلَاءٌ فَيَقُولُونَ هَذَا بِيَمِينِ عُثْمَانَ.
-t: Gözle görülen fiiller iki çeşittir: Biri, gasp ve hırsızlık gibi, yine sonuç üzerine ettirilendir. İkincisi, inşallah meseleler içinde açıklayacağımız gibi, sebep üzerine ettirdiğidir. {Satışta “Vallahi andığı şeyde aramızda süren bir satış yoktur”, nikâhta “Şu anda aramızda süren bir nikâh yoktur” diye yemin ettirir}; akitten sonra boşamış veya hul‘ yapmış olabilir.
-t: ¶{Boşamada “O şu saatte benden bâin değildir”, emanette “Dava ettiği bu şey elimde onun emaneti değildir, ondan bir şey de yoktur, bende hakkı da yoktur”} diye; çünkü bir kısmından kurtulmuş veya onu tüketmiş olabilir. Gasp ve hırsızlıkta mal duruyorsa, “Vallahi onu geri vermem gerekmez” diye;
-t: ¶çünkü gasbedip sonra satışla veya hibeyle mâlik olmuş olabilir. Yok olmuşsa kıymeti üzerine yemin ettirilir. Kumaş ve kıymet ikisi üzerine birden ettirilir de denmiştir.
-t: ¶Gözle görülen fiillerin ikinci çeşidi şudur: Birine, duvarına ağaç koyduğunu, üzerine bina yaptığını, damına veya evine oluk akıttığını, toprağına toprak attığını veya orada kanal açtığını dava ederse, “Vallahi böyle yapmadım” diye sebep üzerine yemin ettirilir;
-t: ¶çünkü bunlar kalkmaz. Müslüman köle efendisine karşı âzadı dava ederse de sebep üzerine ettirilir, çünkü âzat kalkmaz. Câriyede ve kâfir kölede sonuç üzerine ettirir; kölelik câriyede dinden dönüp dârülharbe gitmekle, kâfir kölede ahdi bozup gitmekle tekrarlanabilir, Müslüman kölede böyle değildir. Borçta, “Vallahi sende onun az veya çok ne borcu ne ödüncü vardır” diye ettirir;
-t: ¶bir kısmını ödemiş veya o, onu ibra etmiş olabilir; hepsi üzerine yemininde yalan söylemiş olmaz. Yemininden, hasmına anlaştıkları bir mal vererek fidyeyle kurtulan için câizdir, hasmın yemin ettirme hakkı bütünüyle düşer. Rivayet edilir ki Osman yemininden fidye vermiş, “İnsanlara bir bela gelir de, ‘Bu Osman’ın yemini yüzünden’ derler diye korkarım” demiştir.
-k: Osman olayında Beyhakî sahih bir senetle şunu da nakleder: Osman yedi bin dirhem istedi, borçlu dört bin dedi. Osman yemin etmedi, Ömer ona “**Verdiğini al**” dedi.[^1]
-k: Fidye veya sulhtan sonra bir daha yemin ettirilmez. Davacı karşılıksız “Yeminden seni ibra ettim” derse hakkı **düşmez**, yine ettirebilir.[^2]
-tb: Yemin neyin üzerine ettirilir
-| Dava | Yemin |
-| Satış, nikâh, boşama | Sonuç: “Şu an yoktur” |
-| Gasp, hırsızlık, borç | Sonuç: “Geri vermem gerekmez” |
-| Komşuluk şüf‘ası (davalı kabul etmiyorsa) | Sebep: “Satın almadım” |
-| Duvara ağaç koymak | Sebep: “Yapmadım” |
-ky: عر 2/380 | Osman’ın olayı
-ky: رد 5/558 | fidye ve ibra
-oz: Yahudi ve Hıristiyana kitaplarını indiren Allah’la yemin ettirilir; yalnız “Allah’a” demek de yeter.
-oz: İbadet evlerinde yemin ettirilmez.
-oz: Sonradan kalkabilen sebeplerde yemin sonuç üzerinedir.
-oz: Kalkmayan fiillerde ve davacı zarar görecekse yemin sebep üzerinedir.
-al: “Sana arabamı sattın, sonra bozduk.” Davalı neye yemin eder? | “Aramızda süren satış yoktur” diye; “Satmadım” diye değil.
-al: Komşu, duvarına kiriş koyduğunu inkâr ediyor. | “Vallahi koymadım” diye yemin eder.
-al: Borcun yarısını ödeyen neye yemin eder? | Dava edilen miktarın kendisinde olmadığına; kalanı ikrar eder.
-al: Yeminden çekinip bir miktar para vererek anlaştı. | Câizdir; bir daha yemin ettirilmez.
-s: Sebebe yemin niçin davalıya zarar verebilir? | Akit sonradan bozulmuş olabilir | Yemin uzundur | Kadı kızar | Sebep yazılıdır || Doğru söylese aleyhine olur.
-s: Mecûsîye “ateşi yaratan” dedirtmeye niçin karşı çıkılır? | Ateşi yüceltmek olur | Uzun olur | Anlamaz | Şahit gerekir || Ebû Hanîfe ile Ebû Yûsuf’un delilidir.
-s: Müslüman kölenin âzat davasında niçin sebebe yemin edilir? | Âzat kalkmadığı için | Köle istediği için | Âzat az olduğu için | Efendi bilmediği için || Tekrar köle olmaz.
-s: Şüf‘a davasında niçin sebebe yemin edilir? | Davalı kendi inancına göre doğru söylerdi | Ev büyüktür | Komşu yakındır | Bedel çoktur || Davacının hakkı kaybolurdu.
-
-# 2-077
-## دَفْعُ الْخُصُومَةِ | Elinde bulunduranın davayı üzerinden atması
-g: Elindeki mal istenen kişi, “Bu bana falanın emanetidir” derse dava ondan düşer mi?
-bs: Şartı ve hile yapan kişi
-p: قَالَ: (وَإِذَا قَالَ الْمُدَّعَى عَلَيْهِ هَذَا الشَّيْءُ أَوْدَعَنِيهِ فُلَانٌ الْغَائِبُ أَوْ رَهَنَهُ عِنْدِي أَوْ غَصَبْتُهُ مِنْهُ أَوْ أَعَارَنِي أَوْ آجَرَنِي وَأَقَامَ عَلَى ذَلِكَ بَيِّنَةً فَلَا خُصُومَةَ إِلَّا أَنْ يَكُونَ مُحْتَالًا) وَلَا بُدَّ مِنْ إِقَامَةِ الْبَيِّنَةِ عَلَى دَعْوَاهُ لِدَفْعِ الْخُصُومَةِ؛ لِأَنَّ بِالنَّظَرِ إِلَى كَوْنِهِ فِي يَدِهِ هُوَ خَصْمٌ ثُمَّ هُوَ بِإِقْرَارِهِ يُرِيدُ دَفْعَ الْخُصُومَةِ عَنْهُ فَلَا تُقْبَلُ إِلَّا بِبَيِّنَةٍ.
-p: وَقَوْلُهُ: إِلَّا أَنْ يَكُونَ مُحْتَالًا قَوْلُ أَبِي يُوسُفَ فَإِنَّهُ قَالَ: إِنْ كَانَ الْمُدَّعَى عَلَيْهِ مَعْرُوفًا بِالصَّلَاحِ فَالْجَوَابُ كَمَا ذَكَرْنَا، وَإِنْ كَانَ مَعْرُوفًا بِالْحِيَلِ لَا يَنْدَفِعُ؛ لِأَنَّ الْمُحْتَالَ قَدْ يَدْفَعُ مَالَهُ إِلَى غَيْرِهِ، ثُمَّ ذَلِكَ الْغَيْرُ يُودِعُهُ إِيَّاهُ، وَيُسَافِرُ احْتِيَالًا لِدَفْعِ الْحَقِّ، فَإِذَا عَرَفَهُ الْقَاضِي بِذَلِكَ لَا يَقْبَلُهُ.
-t: Müellif dedi ki: {Davalı, “Bu şeyi falan gaip bana emanet etti”, “yanımda rehin bıraktı”, “ondan gasbettim”, “bana âriyet verdi” veya “kiraya verdi” der ve buna delil getirirse, hile yapan biri olmadıkça dava yoktur.} Davayı atmak için sözüne delil getirmesi gerekir. Çünkü elinde bulunduğuna bakılınca hasımdır; sonra ikrarıyla davayı üzerinden atmak ister, ancak delille kabul edilir.
-t: ¶“Hile yapan biri olmadıkça” sözü Ebû Yûsuf’undur; o şöyle demiştir: Davalı iyi hâliyle biliniyorsa cevap söylediğimiz gibidir. Hileleriyle biliniyorsa dava ondan düşmez. Çünkü hile yapan, malını başkasına verir, sonra o başkası malı ona emanet edip hakkı atmak için yolculuğa çıkabilir. Kadı onu bununla tanırsa sözünü kabul etmez.
-k: Bu mesele “davanın beşlisi” diye anılır, çünkü içinde beş âlimin sözü vardır. İbn Şübrüme’ye göre dava delille de düşmez; İbn Ebî Leylâ’ya göre **delilsiz** de düşer.[^1]
-kd: Müellif burada **Ebû Yûsuf’un** sözünü metne almıştır; fetva metni de buna göre hüküm verildiğini nakleder.[^2]
-ky: هن 3/166 | öbür sözler
-ky: رد 5/567 | hile yapan
-bs: Şahitlerin emanet edeni tanıması
-p: (وَإِذَا قَالَ الشُّهُودُ أَوْدَعَهُ رَجُلٌ لَا نَعْرِفُهُ لَمْ تَنْدَفِعِ الْخُصُومَةُ) لِاحْتِمَالِ أَنَّهُ الْمُدَّعِي وَلَوْ قَالُوا نَعْرِفُهُ بِوَجْهِهِ وَلَا نَعْرِفُ اسْمَهُ وَنَسَبَهُ انْدَفَعَتْ عِنْدَ أَبِي حَنِيفَةَ. وَقَالَ مُحَمَّدٌ: لَا تَنْدَفِعُ؛ لِأَنَّ الْقَضَاءَ بِالْمَجْهُولِ بَاطِلٌ؛ لِأَنَّ الْمُدَّعِيَ لَا يُمْكِنُهُ اتِّبَاعُهُ فَيَتَضَرَّرُ، وَصَارَ كَالْفَصْلِ الْأَوَّلِ.
-p: وَلِأَبِي حَنِيفَةَ أَنَّ الْيَدَ تَدُلُّ عَلَى الْمِلْكِ وَتُوجِبُ الْخُصُومَةَ، فَإِنْ أَثْبَتَ بِالْبَيِّنَةِ كَوْنَهُ مُودَعًا انْدَفَعَتِ الْخُصُومَةُ عَنْهُ، إِلَّا أَنَّهُمْ إِذَا لَمْ يَعْرِفُوهُ بِوَجْهِهِ احْتَمَلَ أَنَّهُ الْمُدَّعِي فَلَا تَنْدَفِعُ، وَإِذَا عَرَفُوهُ بِوَجْهِهِ ثَبَتَ أَنَّهُ مُودَعٌ مِنْ غَيْرِ الْمُدَّعِي فَانْدَفَعَتِ الْخُصُومَةُ، كَمَا إِذَا عَايَنَ الْقَاضِي أَنَّهُ أَوْدَعَهُ غَيْرُ الْمُدَّعِي، إِذِ الْبَيِّنَةُ الْعَادِلَةُ كَمُعَايَنَةِ الْقَاضِي،
-p: فَإِنْ قَالَ الْمُدَّعِي أُودِعُهَا ثُمَّ أُوهَبُهَا مِنْكَ وَنَكَرَ يَسْتَحْلِفُهُ الْقَاضِي أَنَّهُ مَا وَهَبَهَا مِنْهُ وَلَا بَاعَهَا لَهُ، فَإِنْ نَكَلَ صَارَ خَصْمًا، وَلَوِ ادَّعَى الْمُدَّعَى عَلَيْهِ أَنَّهُ اشْتَرَاهَا مِنْ آخَرَ فَهُوَ خَصْمُهُ لِأَنَّهُ أَقَرَّ أَنَّ يَدَهُ يَدُ مِلْكٍ فَكَانَ خَصْمًا، وَلَوْ قَالَ الْمُدَّعَى عَلَيْهِ نِصْفُ الدَّارِ لِي وَنِصْفُهَا وَدِيعَةُ فُلَانٍ وَأَقَامَ الْبَيِّنَةَ عَلَى ذَلِكَ انْدَفَعَتِ الْخُصُومَةُ فِي الْكُلِّ لِتَعَذُّرِ التَّمْيِيزِ.
-t: {Şahitler, “Tanımadığımız bir adam ona emanet etti” derse dava düşmez}; o adam davacının kendisi olabilir. “Yüzünden tanırız, adını ve nesebini bilmeyiz” derlerse Ebû Hanîfe’ye göre düşer. Muhammed der ki: Düşmez; çünkü belirsizle hükmetmek bâtıldır. Davacı onun ardına düşemez, zarar görür; ilk mesele gibi olur.
-t: ¶Ebû Hanîfe’nin delili şudur: Elde bulunmak mülkü gösterir ve davayı gerektirir. Delille emanetçi olduğunu sabit kılarsa dava ondan düşer. Ancak şahitler onu yüzünden tanımazsa davacı olabilir, düşmez. Yüzünden tanırlarsa davacıdan başkasının emanetçisi olduğu sabit olur, dava düşer. Kadının, davacıdan başkasının ona emanet ettiğini gözüyle görmesi gibidir; âdil delil kadının görmesi gibidir.
-t: ¶Davacı, “Onu emanet etti, sonra sana hibe etti” der, o inkâr ederse kadı ona, malı kendisine hibe etmediğine ve satmadığına yemin ettirir; kaçınırsa hasım olur. Davalı onu başkasından satın aldığını ileri sürerse hasımdır; elinin mülk eli olduğunu ikrar etmiştir. “Evin yarısı benim, yarısı falanın emaneti” der ve buna delil getirirse, ayırmak mümkün olmadığından davanın hepsi düşer.
-k: Dava “Elindeki mal benimdir” türündeyse düşer. “Benden **gasbettin**” veya “çaldın” derse, emanet delili getirse de düşmez; çünkü elinden dolayı değil, işinden dolayı hasımdır.[^1]
-k: “Benden çalındı” der, çalanı söylemezse Ebû Hanîfe ile Ebû Yûsuf’a göre yine düşmez; sahih olan **istihsan** budur. Muhammed’e göre düşer.[^2]
-kd: Yalnız yüzünden tanımada fetva metni, imamların dayanağının **Muhammed’in** sözü olduğunu nakleder: Adı ve nesebiyle tanınmalıdır.[^3]
-tb: Elinde bulunduran ne derse dava düşer
-| Sözü (delille) | Dava |
-| “Falanın emaneti, rehni, kirası” | Düşer |
-| “Tanımadığım birinin” | Düşmez |
-| “Falandan satın aldım” | Düşmez |
-| Hile yaptığı bilinen biri | Düşmez |
-ky: هن 3/166 | gasp davası
-ky: تص 431 | çalınma davası
-ky: رد 5/567 | yüzünden tanımak
-oz: Elinde bulunduran, malın başkasının emaneti olduğunu delille gösterirse dava ondan düşer.
-oz: Hile yaptığı bilinen kişiden dava düşmez.
-oz: Şahitler emanet edeni tanımazsa dava düşmez.
-oz: “Satın aldım” diyen hasım olur; mülk iddia etmiştir.
-al: Elindeki araba istenen kişi, “Ağabeyimin, yurt dışında” dedi. | Delil getirirse dava düşer, ağabeyi beklenir.
-al: Delili yok, yalnız söylüyor. | Dava düşmez.
-al: Davacı “Bu arabayı benden sen çaldın” diyor. | Emanet delili davayı düşürmez.
-al: Evin yarısı kendisinin, yarısı emanet. | Delil getirirse davanın hepsi düşer.
-s: Emanet sözü niçin delil ister? | Üzerindeki davayı atmak istediği için | Emanet haram olduğu için | Davacı güçlü olduğu için | Mal küçük olduğu için || Elinde bulundurmakla hasımdır.
-s: Tanınmayan emanet eden niçin yetmez? | Davacının kendisi olabilir | Fakir olabilir | Ölmüş olabilir | Şahit azdır || Davacı da onun ardına düşemez.
-s: Satın alan niçin hasımdır? | Elini mülk eli saydığı için | Bedel ödediği için | Satıcı kaçtığı için | Yeni aldığı için || Malın kendisinin olduğunu söyler.
-s: Ebû Yûsuf hile yapanı niçin ayırır? | Emaneti önceden düzenlemiş olabilir | Yaşlı olduğu için | Borçlu olduğu için | Yolcu olduğu için || Hakkı atmak için yapar.
+# 2-084
+## التَّنَاقُضُ فِي الدَّعْوَى | Davada çelişki
+g: Kişi önce “Delilim yok” der, sonra delil getirir; “Bu ev benim değil” der, sonra dava eder. Hangi çelişki davayı düşürür, hangisi açıklanabilir?
+bs: Ölçü ve delil hakkındaki sözler
+p: فَصْلٌ كُلُّ قَوْلَيْنِ مُتَنَاقِضَيْنِ صَدَرَا مِنَ الْمُدَّعِي عِنْدَ الْحَاكِمِ إِنْ أَمْكَنَ التَّوْفِيقُ بَيْنَهُمَا قُبِلَتِ الدَّعْوَى صِيَانَةً لِكَلَامِهِ عَنِ اللَّغْوِ نَظَرًا إِلَى عَقْلِهِ وَدِينِهِ، وَإِنْ تَعَذَّرَ التَّوْفِيقُ بَيْنَهُمَا لَمْ تُقْبَلْ، كَمَا إِذَا صَدَرَ مِنَ الشُّهُودِ، وَكُلُّ مَا أَثَّرَ فِي قَدْحِ الشَّهَادَةِ أَثَّرَ فِي مَنْعِ اسْتِمَاعِ الدَّعْوَى.
+p: قَالَ أَبُو حَنِيفَةَ: إِذَا قَالَ الْمُدَّعِي لَيْسَ لِي بَيِّنَةٌ عَلَى دَعْوَى هَذَا الْحَقِّ ثُمَّ أَقَامَ الْبَيِّنَةَ عَلَيْهِ لَمْ تُقْبَلْ؛ لِأَنَّهُ أَكْذَبَ بَيِّنَتَهُ، وَعَنْ مُحَمَّدٍ أَنَّهَا تُقْبَلُ؛ لِأَنَّهُ يَجُوزُ أَنَّهُ نَسِيَهَا وَلَوْ قَالَ: لَيْسَ لِي عَلَى فُلَانٍ شَهَادَةٌ ثُمَّ شَهِدَ لَهُ لَمْ تُقْبَلْ، وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ أَنَّهُ تُقْبَلُ شَهَادَتُهُ لِاحْتِمَالِ النِّسْيَانِ أَيْضًا.
+p: وَرَوَى ابْنُ رُسْتُمَ عَنْ مُحَمَّدٍ: إِذَا قَالَ لَا شَهَادَةَ لِفُلَانٍ عِنْدِي فِي حَقٍّ بِعَيْنِهِ ثُمَّ جَاءَ وَشَهِدَ لَهُ قُبِلَتْ؛ لِأَنَّهُ يَقُولُ نَسِيتُ، وَلَوْ قَالَ: لَا أَعْلَمُ لِي حَقًّا، أَوْ لَا أَعْلَمُ لِي حُجَّةً ثُمَّ ادَّعَى حَقًّا أَوْ جَاءَ بِحُجَّةٍ قُبِلَتْ، وَلَوْ قَالَ: لَيْسَ لِي حَقٌّ لَا تُقْبَلُ، وَلَوْ قَالَ: لَيْسَ لِي حُجَّةٌ قُبِلَتْ لِاحْتِمَالِ الْخَفَاءِ فِي الْبَيِّنَةِ دُونَ الْحَقِّ.
+t: Fasıl. Hâkimin yanında davacıdan çıkan çelişkili iki sözün arasını bulmak mümkünse, aklına ve dinine bakarak sözünü boşa gitmekten korumak için dava kabul edilir. Arasını bulmak mümkün değilse, şahitlerden çıkınca olduğu gibi kabul edilmez. Şahitliği zedeleyen her şey davanın dinlenmesini engeller.
+t: ¶Ebû Hanîfe der ki: Davacı “Bu hak davasına delilim yok” der, sonra delil getirirse kabul edilmez; delilini yalanlamıştır. Muhammed’den kabul edildiği nakledilir; unutmuş olabilir. “Benim falan hakkında şahitliğim yok” der, sonra onun lehine şahitlik ederse kabul edilmez. Hasan, Ebû Hanîfe’den, unutma ihtimali yine bulunduğu için şahitliğinin kabul edildiğini rivayet eder.
+t: ¶İbn Rüstem, Muhammed’den rivayet eder: Belli bir hak hakkında “Falan için bende şahitlik yok” der, sonra gelip şahitlik ederse kabul edilir; “Unuttum” der. “Bir hakkım olduğunu bilmiyorum” veya “bir delilim olduğunu bilmiyorum” der, sonra hak dava eder veya delil getirirse kabul edilir. “Hakkım yok” derse kabul edilmez. “Delilim yok” derse kabul edilir; delil gizli kalabilir, hak kalmaz.
+k: Davalı “**Savunmam yok**” deyip sonra savunma getirirse, ihtilâf da daha sahih olan görüş de aynıdır.[^1]
+kd: Fetva metni bu meselede sözleri **tersine** nakleder: “Delilim yok” dedikten sonra delil Ebû Hanîfe’ye göre kabul edilir, kabul etmeyen Muhammed’dir. Daha sahih olan, unutup hatırlaması mümkün olduğu için kabul edilmesidir.[^1]
+ky: رد 5/555 | delilim yok demek
+bs: “Hakkım yok” dedikten sonra
+p: وَرَوَى ابْنُ سَمَاعَةٍ عَنْ مُحَمَّدٍ: لَوْ قَالَ هَذِهِ الدَّارُ لَيْسَتْ لِي ثُمَّ أَقَامَ الْبَيِّنَةَ أَنَّهَا لَهُ قَضَى لَهُ بِهَا؛ لِأَنَّهُ لَمْ يَثْبُتْ بِذَلِكَ حَقًّا لِأَحَدٍ فَكَانَ سَاقِطًا، أَلَا تَرَى أَنَّ الْمُلَاعِنَ إِذَا ادَّعَى نَسَبَ الْوَلَدِ صَحَّ لِمَا أَنَّهُ لَمْ يَثْبُتِ النَّسَبُ مِنْ غَيْرِهِ بِاللَّعَانِ؟
+p: وَرَوَى هِشَامٌ عَنْ مُحَمَّدٍ: لَوْ قَالَ لَا حَقَّ لِي بِالرَّيِّ فِي دَارٍ وَلَا أَرْضٍ ثُمَّ أَقَامَ الْبَيِّنَةَ عَلَى ذَلِكَ فِي يَدِ إِنْسَانٍ بِالرَّيِّ قُبِلَتْ، وَلَوْ عَيَّنَ فَقَالَ: لَا حَقَّ لِي بِالرَّيِّ فِي رُسْتَاقَ كَذَا فِي يَدِ فُلَانٍ،
+p: ثُمَّ أَقَامَ الْبَيِّنَةَ لَمْ تُقْبَلْ إِلَّا أَنْ تَقُومَ الْبَيِّنَةُ أَنَّهُ أَخَذَهُ مِنْهُ بَعْدَ الْإِقْرَارِ، وَلَوْ قَالَ لِرَجُلٍ: ادْفَعْ إِلَيَّ هَذِهِ الدَّارَ أَسْكُنُهَا، أَوْ هَذَا الثَّوْبَ أَلْبَسُهُ وَنَحْوَ ذَلِكَ فَأَبَى ثُمَّ ادَّعَى السَّائِلُ ذَلِكَ صَحَّ؛ لِأَنَّهُ يَقُولُ: إِنَّمَا طَلَبَتُهَا بِطَرِيقِ الْمِلْكِ لَا بِالْعَارِيَةِ.
+t: İbn Semâa, Muhammed’den rivayet eder: “Bu ev benim değil” der, sonra kendisinin olduğuna delil getirirse onunla hükmedilir. Çünkü bu sözle kimseye hak sabit kılmamıştır, söz düşer. Görmez misin, liân yapan çocuğun nesebini dava edince sahih olur; liânla nesebi başkasından sabit kılmamıştır.
+t: ¶Hişâm, Muhammed’den rivayet eder: “Rey’de ne ev ne arazi hakkım var” der, sonra Rey’de birinin elindekine delil getirirse kabul edilir. Belirler de, “Rey’de, filan nahiyede, falanın elindekinde hakkım yok” der,
+t: ¶sonra delil getirirse kabul edilmez; ancak delil, ikrardan sonra ondan aldığını gösterirse başka. Birine “Bu evi bana ver, oturayım” veya “Bu kumaşı ver, giyeyim” der, o vermez, sonra isteyen bunları dava ederse sahihtir; “Onu âriyet olarak değil, mülküm olduğu için istedim” der.
+k: Uzlaştırmanın örneği şudur: Davalı “Sana hiç borcum olmadı” der, davacı delil getirince “Ödedim” diye delil getirirse **kabul edilir**; insan çekişmeyi kesmek için borcu olmayanı da öder. Züfer karşıdır. “Seni tanımam” diye eklerse uzlaştırmak güçtür, kabul edilmez.[^1]
+ky: هن 3/110 | ödeme savunması
+bs: Susmak, vakıf ve inkâr
+p: وَفِي الْفَتَاوَى: بَاعَ عَقَارًا وَابْنُهُ أَوْ زَوْجَتُهُ حَاضِرَانِ وَتَصَرَّفَ الْمُشْتَرِي فِيهِ ثُمَّ ادَّعَى الِابْنُ أَنَّهُ مِلْكُهُ وَلَمْ يَكُنْ لِأَبِيهِ اتَّفَقَ مَشَايِخُنَا أَنَّهُ لَا تُسْمَعُ مِثْلُ هَذِهِ الدَّعْوَى وَهُوَ تَلْبِيسٌ مَحْضٌ، وَحُضُورُهُ عِنْدَ الْبَيْعِ وَتَرْكُ الْمُنَازَعَةِ إِقْرَارٌ مِنْهُ أَنَّهُ مِلْكُ الْبَائِعِ، وَجُعِلَ سُكُوتُهُ فِي هَذِهِ الْحَالَةِ كَالْإِيضَاحِ بِالْإِقْرَارِ قَطْعًا لِلْأَطْمَاعِ الْفَاسِدَةِ لِأَهْلِ الْعَصْرِ فِي الْإِضْرَارِ بِالنَّاسِ،
+p: وَلَوْ بَاعَ ضَيْعَةً ثُمَّ ادَّعَى أَنَّهَا كَانَتْ وَقْفًا عَلَيْهِ لَا تُسْمَعَ لِلتَّنَاقُضِ؛ لِأَنَّ الْإِقْدَامَ عَلَى الْبَيْعِ إِقْرَارٌ بِالْمِلْكِ، وَلَيْسَ لَهُ تَحْلِيفُ الْمُدَّعَى عَلَيْهِ، وَلَوْ أَقَامَ الْبَيِّنَةَ، قِيلَ: تُقْبَلُ لِأَنَّ الشَّهَادَةَ عَلَى الْوَقْفِ تُقْبَلُ مِنْ غَيْرِ دَعْوَى وَيُنْقَضُ الْبَيْعُ، وَقِيلَ: لَا تُقْبَلُ هَاهُنَا؛
+p: لِأَنَّهَا تُثْبِتُ فَسَادَ الْبَيْعِ وَحَقًّا لِنَفْسِهِ فَلَا تُسْمَعْ لِلتَّنَاقُضِ، وَلَوْ رَدَّ الْجَارِيَةَ بِعَيْبٍ فَأَنْكَرَ الْبَائِعُ الْبَيْعَ فَأَقَامَ الْمُشْتَرِي الْبَيِّنَةَ عَلَى الشِّرَاءِ وَأَقَامَ الْبَائِعُ أَنَّهُ قَدْ بَرَأَ إِلَيْهِ مِنَ الْعَيْبِ لَمْ تُقْبَلْ؛ لِأَنَّ جُحُودَهُ الْبَيْعَ إِنْكَارٌ لِلْبَرَاءَةِ فَيَكُونُ مُكَذِّبًا شُهُودَهُ، وَلَوْ أَنْكَرَ النِّكَاحَ ثُمَّ ادَّعَاهُ قُبِلَتْ بَيِّنَتُهُ عَلَى ذَلِكَ، وَفِي الْبَيْعِ لَا تُقْبَلُ؛
+p: لِأَنَّ الْبَيْعَ انْفَسَخَ بِالْإِنْكَارِ، وَالنِّكَاحُ لَا، أَلَا تَرَى أَنَّهُ لَوِ ادَّعَى تَزْوِيجًا عَلَى أَلْفٍ فَأَنْكَرَتْ فَأَقَامَتِ الْبَيِّنَةَ عَلَى أَلْفَيْنِ قُبِلَتْ، وَلَا يَكُونُ إِنْكَارُهَا تَكْذِيبًا لِلشُّهُودِ؟ وَفِي الْبَيْعِ لَا تُقْبَلُ وَيَكُونُ تَكْذِيبًا لِلشُّهُودِ.
+t: Fetva kitaplarında şöyledir: Biri, oğlu veya karısı hazırken bir akar satar, alıcı onda tasarruf eder, sonra oğul onun kendi mülkü olduğunu, babasının olmadığını dava ederse, âlimlerimiz böyle bir davanın dinlenmeyeceğinde birleşmiştir. Bu düpedüz aldatmadır; satışta hazır olup çekişmemesi, satanın mülkü olduğunu ikrardır. Zamanın insanlarının halka zarar verme yolundaki bozuk umutlarını kesmek için susması burada açık ikrar gibi sayılmıştır.
+t: ¶Bir araziyi satar, sonra kendisine vakfedilmiş olduğunu dava ederse çelişki yüzünden dinlenmez; satmaya girişmek mülkü ikrardır. Davalıya yemin ettiremez. Delil getirirse, denmiştir ki kabul edilir; vakıf hakkında şahitlik dava olmadan da kabul edilir, satış bozulur. Denmiştir ki burada kabul edilmez;
+t: ¶çünkü satışın fâsit olduğunu ve kendisi için bir hakkı sabit kılar, çelişki yüzünden dinlenmez. Câriyeyi ayıpla geri verir, satıcı satışı inkâr eder, alıcı satın aldığına, satıcı da ayıptan sorumsuz olmayı şart ettiğine delil getirirse kabul edilmez; satışı inkârı bu şartı inkârdır, şahitlerini yalanlamış olur. Nikâhı inkâr edip sonra dava ederse delili kabul edilir, satışta edilmez;
+t: ¶çünkü satış inkârla bozulur, nikâh bozulmaz. Görmez misin, erkek bin ile evlendiğini dava eder, kadın inkâr edip iki bin üzerine delil getirirse kabul edilir, inkârı şahitlerini yalanlamak olmaz. Satışta kabul edilmez, şahitlerini yalanlamak olur.
+k: Yakınının susması hükmünü fetva metni de verir. **Yabancı** ve komşu böyle değildir; komşu, alıcı ekip bina yaparken susarsa onun da davası dinlenmez, fetva buna göredir.[^1]
+kd: Ayıptan sorumsuz olma meselesinde Ebû Yûsuf’tan, satıcının delilinin **kabul edildiği** nakledilir.[^2]
+tb: Önceki söz sonraki davayı düşürür mü
+| Söz | Sonra |
+| “Bilmiyorum” | Dava kabul edilir |
+| “Bu ev benim değil” | Muhammed’den: kabul edilir |
+| “Falanın elindeki şu yerde hakkım yok” | Kabul edilmez |
+| Satışta hazır olup susan oğul | Kabul edilmez |
+| Sattığı yerin vakıf olduğunu söylemek | Dava dinlenmez |
+ky: رد 6/743 | susan komşu
+ky: هن 3/111 | Ebû Yûsuf
+oz: Çelişkili iki sözün arası bulunabiliyorsa dava dinlenir.
+oz: Bilmemek ve unutmak açıklama olur; belirli kişiye karşı “Hakkım yok” demek olmaz.
+oz: Satışta hazır olup susan yakın, sonra dava edemez.
+oz: Satışı inkâr eden, satışa bağlı şartı ileri süremez.
+al: “Şahidim yok” dedi, bir hafta sonra şahit buldu. | Fetva metnine göre kabul edilir; unutmuş olabilir.
+al: Baba tarlayı satarken oğul oradaydı, alıcı ağaç dikti; oğul şimdi “Benimdi” diyor. | Davası dinlenmez.
+al: “Bu evi ver de oturayım” diyen, sonra evin kendisinin olduğunu söyledi. | Dinlenir; mülkü olduğu için istemiş olabilir.
+al: “Sana hiç borcum olmadı” dedi, sonra ödeme belgesi gösterdi. | Kabul edilir.
+s: Susmak niçin ikrar sayılır? | Aldatma yolunu kapatmak için | Oğul küçük olduğu için | Alıcı istediği için | Satış yazılı olduğu için || Halka zarar önlenir.
+s: “Hakkım yok” ile “delilim yok” arasındaki fark nedir (Muhammed’den)? | Delil gizli kalabilir, hak kalmaz | İlki kısadır | İkincisi yemindir | Fark yoktur || İkincisinden sonra delil dinlenir.
+s: Nikâhı inkâr sonra davayı niçin düşürmez? | Nikâh inkârla bozulmadığı için | Nikâh gizli olduğu için | Mehir az olduğu için | Kadın razı olduğu için || Satış inkârla bozulur.
+s: “Bu ev benim değil” sözü niçin düşer? | Kimseye hak sabit kılmadığı için | Yalan olduğu için | Şaka olduğu için | Yazılmadığı için || Belirli birinin olduğunu söylememiştir.
 
