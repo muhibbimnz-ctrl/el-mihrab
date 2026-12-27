@@ -39,7 +39,7 @@ resail 1281MurtadaAnsari.FaraidUsul.Shia002766Vols-ara1
 mekasib 1281MurtadaAnsari.Makasib.Shia000376Vols-ara1
 siir 0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1
 mursid 1072IbnAhmadMayyaraFasi.DurrThamin.Sham19Y0014249-ara1
-nesefi 0710IbnAhmadHafizDinNasafi.Tafsir.JK000876-ara1'''
+nesefiar 0710IbnAhmadHafizDinNasafi.Tafsir.JK000876-ara1'''
 R={r['versionUri']:r['url'] for r in csv.DictReader(open('m.csv',encoding='utf8'),delimiter='\t')}
 os.makedirs('ham',exist_ok=True)
 P=[]

@@ -63,6 +63,7 @@ for f in F:
         def gg(x):
             if x[1] not in N:print('NOTU YOK',u,b[0][:40],x[1]);N[x[1]]=('?','')
             m.setdefault(x[1],len(m)+1);return '[^%d]'%m[x[1]]
+        if any(l[:4]=='t: ¶' for l in b):b=[l for l in b if l[:4]=='bs: ']+[l for l in b if l[:3]=='p: ']+[l for l in b if l[:4]!='bs: ' and l[:3]!='p: ']   # ¶: uzun öbek; her p: kendi t: parçasıyla yan yana basılır
         par=[re.sub(r'\[\[(.+?)\]\]',gg,l) for l in b]
         if set(N)-set(m):print(u,'kullanılmayan not:',set(N)-set(m));ER+=1
         dip+=len(m);cik+=par+[f'ky: {ky(k,N[k][1],u)} | {N[k][0]}' for k in m]
