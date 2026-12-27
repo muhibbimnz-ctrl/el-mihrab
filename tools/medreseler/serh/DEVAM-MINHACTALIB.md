@@ -21,7 +21,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 
 ## Durum
 <!--DURUM-->
-- Yazılan son ünite: 165 (Kabir, ziyaret, nakil ve kabri açmak). Sıradaki: 166 zekât (Muğnî 2/62)
+- Yazılan son ünite: 180 (İki zekâtın birleşmesi ve kırâd malının zekâtı). Sıradaki: 181 fıtır zekâtı (Muğnî 2/110)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 - `minhactalib-unite/00.txt` geçicidir; gerçek mukaddime birinci cilt bitince yazılır.
