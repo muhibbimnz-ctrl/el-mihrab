@@ -8,10 +8,10 @@ Dal: `claude/sira-ihtiyar`. Anahtar `ihtiyar`, raf `fikih`. Düzen: RUMUZLU, KEL
 | 1 | 1105 | 95 ünite | bitti | bitti | bitti (1104 sayfa) | v1188 |
 | 2 | 1224 | 112 ünite, öbek 1224 (tamam) | bitti | bitti | bitti (1068 sayfa) | v1199 |
 | 3 | 1289 | 109 ünite, öbek 1289 (tamam) | bitti | bitti | bitti (1061 sayfa) | v1204 |
-| 4 | 1315 | 25 ünite, öbek 302 | – | – | – | – |
+| 4 | 1315 | 40 ünite, öbek 558 | – | – | – | – |
 | 5 | – | – | – | – | – | – |
 
-Kaldığı yer: 3. cüz yayında (v1204); 4. cüz 026, öbek 303, Eymân kitabından.
+Kaldığı yer: 3. cüz yayında (v1204); 4. cüz 041, öbek 559, Eymân kitabından.
 
 ## Kurallar (değişmez)
 - Hiçbir yer kısaltılmaz; ünite başına ≈450–650 Arapça kelime (9–12 öbek). Onay sorulmaz, ara rapor verilmez, bildirim/zamanlanmış görev/alt çalışan yok.

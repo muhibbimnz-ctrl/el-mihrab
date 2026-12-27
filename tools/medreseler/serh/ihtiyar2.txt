@@ -1,133 +1,4 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 4-007
-## بَيْعُ الْأَبِ مَتَاعَ ابْنِهِ وَنَفَقَةُ الرَّقِيقِ | Babanın oğlunun malını satması; kölenin ve hayvanın nafakası
-g: Baba, ortada olmayan oğlunun malını nafakası için satabilir mi? Kölesini ve hayvanını beslemeyene ne yapılır?
-bs: Gâibin malı ve geçmiş nafaka
-p: لَهُ عَمٌّ وَخَالٌ النَّفَقَةُ عَلَى الْعَمِّ. لَهُ خَالٌ وَابْنُ عَمٍّ النَّفَقَةُ عَلَى الْخَالِ وَالْمِيرَاثُ لِابْنِ الْعَمِّ، وَفِي الْعَمَّةِ وَالْخَالَةِ ثُلُثَانِ وَثُلُثٌ. قَالَ: (وَإِذَا بَاعَ الْأَبُ مَتَاعَ ابْنِهِ فِي نَفَقَتِهِ جَازَ ‹سم›)، وَقَالَا: لَا يَجُوزُ، وَفِي الْعَقَارِ لَا يَجُوزُ بِالْإِجْمَاعِ.
-p: (وَلَوْ أَنْفَقَ مِنْ مَالٍ لَهُ فِي يَدِهِ جَازَ) بِالْإِجْمَاعِ لِأَنَّهُ ظَفِرَ بِجِنْسِ حَقِّهِ فَلَهُ أَنْ يَأْخُذَهُ لِأَنَّ نَفَقَتَهُ وَاجِبَةٌ قَبْلَ الْقَضَاءِ لِمَا بَيَّنَّا وَالْأُمُّ فِي هَذَا كَالْأَبِ. لَهُمَا أَنَّ بِالْبُلُوغِ انْقَطَعَتْ وَلَايَتُهُ عَنْهُ وَعَنْ مَالِهِ حَتَّى لَا يَمْلِكَ ذَلِكَ فِي حَضْرَتِهِ وَلَا فِي دَيْنٍ غَيْرِ النَّفَقَةِ وَصَارَ كَالْأُمِّ.
-p: وَلَهُ - وَهُوَ الِاسْتِحْسَانُ - أَنَّ لِلْأَبِ أَنْ يَحْفَظَ مَالَ ابْنِهِ الْغَائِبِ كَالْوَصِيِّ، بَلْ أَوْلَى لِأَنَّهُ أَوْفَرُ شَفَقَةً. وَبَيْعُ النَّقْلِيِّ مِنْ بَابِ الْحِفْظِ، فَإِذَا بَاعَهُ فَالثَّمَنُ مِنْ جِنْسِ حَقِّهِ وَهُوَ نَفَقَتُهُ فَيَأْخُذُ مِنْهُ حَقَّهُ، وَلَا كَذَلِكَ الْعَقَارُ فَإِنَّهُ مَحْفُوظٌ بِنَفْسِهِ وَبِخِلَافِ الْأُمِّ وَغَيْرِهَا مِنَ الْأَقَارِبِ لِأَنَّهُ لَا وَلَايَةَ لَهُمْ حَالَ صِغَرِهِ، وَلَا وَلَايَةَ الْحِفْظِ حَالَةَ الْغَيْبَةِ مَعَ الْكِبَرِ فَافْتَرَقَا.
-p: قَالَ: (وَإِذَا قَضَى الْقَاضِي بِالنَّفَقَةِ ثُمَّ مَضَتْ مُدَّةٌ سَقَطَتْ) لِأَنَّهَا إِنَّمَا وَجَبَتْ دَفْعًا لِلْحَاجَةِ وَقَدِ انْدَفَعَتْ، بِخِلَافِ الزَّوْجَةِ إِذَا قُضِيَ لَهَا لِأَنَّهَا وَجَبَتْ مَعَ الْيَسَارِ لَا لِدَفْعِ الْحَاجَةِ فَلَا تَسْقُطُ بِحُصُولِ الِاسْتِغْنَاءِ. قَالَ: (إِلَّا أَنْ يَكُونَ الْقَاضِي أَمَرَ بِالِاسْتِدَانَةِ عَلَيْهِ) لِأَنَّ وَلَايَةَ الْقَاضِي عَامَّةٌ، فَكَأَنَّ الْغَائِبَ أَمَرَهُ بِذَلِكَ فَتَصِيرُ دَيْنًا فِي ذِمَّتِهِ فَلَا تَسْقُطُ.
-t: Amcası ve dayısı olanın nafakası amcaya düşer. Dayısı ve amca oğlu varsa nafaka dayıya, miras amca oğluna düşer. Hala ile teyzede üçte iki, üçte birdir. Müellif dedi ki: {Baba, nafakası için oğlunun eşyasını satarsa câizdir ‹سم›.} İkisi der ki: Câiz değildir. Akarda icmâ ile câiz değildir.
-t: ¶{Elindeki ona ait maldan harcarsa câizdir}, icmâ ile; hakkının cinsini ele geçirmiştir, onu alabilir. Nafakası açıkladığımız gibi hükümden önce vâciptir. Anne bunda baba gibidir. İkisinin delili şudur: Ergenlikle babanın oğul ve malı üzerindeki velâyeti kesilmiştir; oğul hazırken buna sahip olmadığı gibi nafaka dışındaki alacağı için de olmaz. Anne gibi olur.
-t: ¶Ebû Hanîfe’nin delili ki istihsandır, babanın, vasî gibi, gâip oğlunun malını koruyabilmesidir; şefkati daha çok olduğundan önce gelir. Taşınır malı satmak korumadandır; satınca bedel hakkının cinsinden olur, bu da nafakasıdır, hakkını ondan alır. Akar böyle değildir, kendiliğinden korunur. Anne ve öbür yakınlar da böyle değildir; küçükken velâyetleri yoktur, büyükken gâip hâlinde koruma velâyetleri de yoktur, ayrılırlar.
-t: ¶Müellif dedi ki: {Kadı nafakaya hükmeder, sonra bir süre geçerse düşer}; ihtiyacı savmak için vâcip olmuştu, o da savulmuştur. Karı böyle değildir; ona hükmedilen, ihtiyaç için değil, zenginken de vâcip olmuştur, muhtaç olmamakla düşmez. Müellif dedi ki: {Ancak kadı onun üzerine borçlanmayı emretmişse} düşmez; kadı’nın velâyeti geneldir. Gâip bunu emretmiş gibi olur, zimmetinde borç olur, düşmez.
-k: **Harfler.** ‹سم› babanın gâip oğlunun eşyasını nafakası için satması, ikisine göre câiz değildir: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: Ana baba oğlunun kendi ellerindeki malından harcayınca **ödemez**; başkasındaki emaneti, emanetçi kadı emri olmadan onlara harcarsa **öder** ve onlardan geri alamaz.[^1]
-k: Fetva metni, geçmesiyle nafakanın düştüğü süreyi **bir ay ve fazlası** olarak belirler; küçük çocuğun nafakasını da karınınki gibi hükümle borç sayan görüşü nakleder.[^2][^3]
-k: Borçlanma yalnız emredilmekle kalmayıp **gerçekten yapılmış** olmalıdır; çocuklar dilenerek yemişse anne geri alamaz.[^3]
-ky: هن 2/294 | ana babanın ve emanetçinin harcaması
-ky: رد 3/633 | sürenin ölçüsü
-ky: رد 3/634 | borçlanmanın yapılması
-bs: Kölenin nafakası
-p: قَالَ: (وَعَلَى الْمَوْلَى أَنْ يُنْفِقَ عَلَى رَقِيقِهِ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فِي حَقِّهِمْ: «أَطْعِمُوهُمْ مِمَّا تَأْكُلُونَ، وَأَلْبِسُوهُمْ مِمَّا تَلْبَسُونَ، وَلَا تُعَذِّبُوا عِبَادَ اللَّهِ» وَلِأَنَّهُمْ مَشْغُولُونَ بِخِدْمَتِهِمْ مَحْبُوسُونَ فِي مِلْكِهِمْ فَيَجِبُ عَلَيْهِمُ الْإِنْفَاقُ عَلَيْهِمْ لِئَلَّا يَهْلِكُوا جُوعًا.
-p: (فَإِنِ امْتَنَعَ اكْتَسَبُوا وَأَنْفَقُوا) لِأَنَّ فِيهِ رِعَايَةً لِلْجَانِبَيْنِ: جَانِبُهُ بِبَقَاءِ مِلْكِهِ، وَجَانِبُهُمْ بِدَفْعِ حَاجَتِهِمْ (وَإِنْ لَمْ يَكُنْ لَهُمْ كَسْبٌ) كَالزَّمِنِ وَالْأَعْمَى وَالْجَارِيَةِ الْمُسْتَحْسَنَةِ الَّتِي لَا تُؤَجَّرُ (أُجْبِرَ عَلَى بَيْعِهِمْ) لِأَنَّ الرَّقِيقَ مِنْ أَهْلِ الِاسْتِحْقَاقِ، وَفِي بَيْعِهِمْ إِيفَاءُ حَقِّهِمْ وَإِيفَاءُ حَقِّ الْمَوْلَى بِنَقْلِهِ إِلَى الْخُلْفِ، وَلَا يَلْزَمُ عَلَى هَذَا الْإِعْسَارُ بِنَفَقَةِ الزَّوْجَةِ، لِأَنَّ نَفَقَتَهَا تَصِيرُ دَيْنًا عَلَيْهِ فَتَتَمَكَّنُ مِنْ مُطَالَبَتِهِ وَحَبْسِهِ،
-p: وَلَا دَيْنَ لِلْعَبْدِ عَلَى مَوْلَاهُ، وَلِأَنَّهُ يُفَوِّتُ مِلْكَهُ فِي النِّكَاحِ لَا إِلَى خُلْفٍ، وَهَاهُنَا يُفَوَّتُ إِلَى الثَّمَنِ، عَلَى أَنَّ الْبَيْعَ هُنَا يَقَعُ بِاخْتِيَارِهِ وَعَقْدِهِ وَالْفَسْخُ لَا بِفِعْلِهِ. قَالَ: (وَسَائِرُ الْحَيَوَانَاتِ يُجْبَرُ فِيمَا بَيْنَهُ وَبَيْنَ اللَّهِ تَعَالَى) لِمَا فِيهِ مِنْ إِضَاعَةِ الْمَالِ وَتَعْذِيبِ الْحَيَوَانِ، وَقَدْ وَرَدَ النَّهْيُ عَنْهُمَا، وَلَيْسَتْ مِنْ أَهْلِ الِاسْتِحْقَاقِ لِيُقْضَى لَهَا بِجَبْرِ الْمَوْلَى عَلَى نَفَقَتِهَا أَوْ بَيْعِهَا.
-t: Müellif dedi ki: {Efendinin, kölelerine harcaması gerekir.} Hz. Peygamber onlar hakkında, “Yediğinizden onlara yedirin, giydiğinizden onlara giydirin, Allah’ın kullarına eziyet etmeyin” buyurur. Onun hizmetiyle meşguldürler, mülkünde tutulmaktadırlar; açlıktan ölmesinler diye onlara harcaması gerekir.
-t: ¶{Kaçınırsa kazanıp harcarlar}; bunda iki taraf gözetilir: Efendinin mülkü kalır, onların ihtiyacı giderilir. {Kazançları yoksa} kötürüm, kör ve ücretle verilmeyen güzel câriye gibi, {onları satmaya zorlanır}. Köleler hak sahibi olabilenlerdendir; satılmalarında onların hakkı ödenir, efendininki de bedele geçerek ödenir. Karının nafakasından âcizlik buna karşı ileri sürülemez; onunki borç olur, kocadan isteyebilir, onu hapsettirebilir.
-t: ¶Kölenin efendisinden alacağı olmaz. Nikâhta kocanın mülkü bir karşılığa geçmeden yiter, burada bedele geçer. Üstelik burada satış kendi seçimi ve akdiyledir, nikâhın bozulması ise onun fiiliyle değildir. Müellif dedi ki: {Öbür hayvanlarda, Allah ile arasında zorlanır}; malı zayi etmek ve hayvana eziyet vardır, ikisi de yasaklanmıştır. Hayvanlar hak sahibi olamaz ki sahibinin beslemeye veya satmaya zorlanmasıyla lehlerine hükmedilsin.
-k: Satılamayan **müdebber ve ümmüveledde** efendi yalnız harcamaya zorlanır.[^1]
-kd: Kazancı olmayan kölede fetva metni, Ebû Hanîfe’ye göre kadı’nın **satmayı emredeceğini**, iki imama göre kadı’nın **kendisinin satacağını** söyler; fetva iki imama göredir.[^1]
-kd: Hayvanda metin yalnız Allah’a karşı borç olduğunu söyler; el-Hidâye bunu en sahih sayar. **Ebû Yûsuf** hükümde de zorlar; Tahâvî ve İbnü’l-Hümâm bunu üstün tutar.[^2][^3]
-hd: muslim | فَأَطْعِمُوهُمْ مِمَّا تَأْكُلُونَ | Kölenin yiyecek ve giyeceğinin efendiye düştüğünün delilidir.
-hd: bukhari | نَهَى النَّبِيُّ صلى الله عليه وسلم أَنْ تُصْبَرَ الْبَهَائِمُ | Hayvana eziyetin yasaklandığını gösterir.
-tb: Beslemeyen zorlanır mı?
-| Kimin nafakası | Hüküm |
-| Karı | Borç olur, istenir, hapis vardır |
-| Kazanabilen köle | Kazancından harcar |
-| Kazanamayan köle | Satışa zorlanır |
-| Müdebber, ümmüveled | Harcamaya zorlanır |
-| Hayvan | Allah’a karşı borçtur, hükümde zorlanmaz |
-ky: رد 3/637 | satış, müdebber ve ümmüveled
-ky: هن 2/295 | hayvanda en sahih görüş
-ky: رد 3/638 | Ebû Yûsuf'un görüşü
-oz: Baba, gâip oğlunun taşınır malını nafakası için satabilir; iki imam kabul etmez.
-oz: Karı dışındakilerin hükmedilen nafakası sürenin geçmesiyle düşer.
-oz: Borçlanma emredilip yapılmışsa nafaka borç olur, düşmez.
-oz: Kazancı olmayan köleyi beslemeyen efendi satmaya zorlanır.
-al: Anne, gâip oğlunun kumaşını nafakası için sattı. | Câiz değildir; koruma velâyeti yoktur.
-al: Baba, oğlunun evini nafakası için sattı. | İcmâ ile câiz değildir.
-al: Kardeşe nafaka hükmedildi, altı ay geçti, almadı. | O ayların nafakası düşer.
-al: Efendi kölesini beslemiyor, köle de çalışabiliyor. | Çalışır, kazancından harcar.
-s: Baba niçin taşınır malı satabilir? | Satmak korumadandır | Malın ortağıdır | Oğul küçüktür | Kadı istemiştir || Akar kendiliğinden korunur.
-s: Yakının geçmiş nafakası niçin düşer? | İhtiyaç geçmiştir | Unutulmuştur | Az maldır | Miras olur || Karınınki ihtiyaç için değildir.
-s: Hayvanda niçin hükümle zorlama yoktur? | Hayvan hak sahibi olamaz | Ucuzdur | Otlar | Satılmaz || Yine de Allah’a karşı borçtur.
-s: Dayı ile amca oğlu varsa kim öder? | Dayı | Amca oğlu | İkisi eşit | Hiçbiri || Nafaka mahrem olana, miras öbürüne düşer.
-
-# 4-008
-## الْحَضَانَةُ: مَنْ أَحَقُّ بِالْوَلَدِ | Çocuğun bakımı: Kim önce gelir?
-g: Anne ile baba çocuk için çekişirse kime verilir? Anne yoksa sıra kimdedir? Bakım kaç yaşına kadar sürer?
-bs: Annenin önceliği
-p: (فَصْلٌ فِي الْحَضَانَةِ) وَهِيَ مِنَ الْحِضْنِ، وَهُوَ مَا دُونُ الْإِبِطِ إِلَى الْكَشْحِ، وَحِضْنَا الشَّيْءِ: جَانِبَاهُ، وَحَضَنَ الطَّائِرُ بَيْضَهُ يَحْضُنُهُ: إِذَا ضَمَّهُ إِلَى نَفْسِهِ تَحْتَ جَنَاحِهِ، فَكَأَنَّ الْمُرَبِّيَ لِلْوَلَدِ يَتَّخِذُهُ فِي حِضْنِهِ وَإِلَى جَنْبِهِ،
-p: وَلَمَّا كَانَ الصَّغِيرُ عَاجِزًا عَنِ النَّظَرِ فِي مَصَالِحِ نَفْسِهِ جَعَلَ اللَّهُ تَعَالَى ذَلِكَ إِلَى مَنْ يَلِي عَلَيْهِمْ، فَفَوَّضَ الْوَلَايَةَ فِي الْمَالِ وَالْعُقُودِ إِلَى الرِّجَالِ، لِأَنَّهُمْ بِذَلِكَ أَقْوَمُ وَعَلَيْهِ أَقْدَرُ، وَفَوَّضَ التَّرْبِيَةَ إِلَى النِّسَاءِ لِأَنَّهُنَّ أَشْفَقُ وَأَحْنَى وَأَقْدَرُ عَلَى التَّرْبِيَةِ مِنَ الرِّجَالِ وَأَقْوَى.
-p: قَالَ: (وَإِذَا اخْتَصَمَ الزَّوْجَانِ فِي الْوَلَدِ قَبْلَ الْفُرْقَةِ أَوْ بَعْدَهَا فَالْأُمُّ أَحَقُّ) لِمَا رُوِيَ: «أَنَّ امْرَأَةً أَتَتْ رَسُولَ اللَّهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فَقَالَتْ: يَا رَسُولَ اللَّهِ إِنَّ ابْنِي هَذَا كَانَ بَطْنِي لَهُ وِعَاءً، وَحِجْرِي لَهُ حِوَاءً، وَثَدْيِي لَهُ سِقَاءً، وَزَعَمَ أَبُوهُ أَنَّهُ يَنْتَزِعُهُ مِنِّي، فَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: أَنْتِ أَحَقُّ بِهِ مَا لَمْ تَنْكِحِي».
-p: وَرَوَى سَعِيدُ بْنُ الْمُسَيِّبِ أَنَّ عُمَرَ بْنَ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ طَلَّقَ زَوْجَتَهُ أُمَّ ابْنِهِ عَاصِمٍ، فَتَنَازَعَا وَارْتَفَعَا إِلَى أَبِي بَكْرٍ الصِّدِّيقِ رَضِيَ اللَّهُ عَنْهُ، فَقَالَ لَهُ أَبُو بَكْرٍ: رِيقُهَا خَيْرٌ لَهُ مِنْ شَهْدٍ وَعَسَلٍ عِنْدَكَ يَا عُمَرُ، وَدَفَعَهُ إِلَيْهَا وَالصَّحَابَةُ حَاضِرُونَ مُتَكَاثِرُونَ،
-p: وَلِأَنَّهَا أَقْوَمُ بِالتَّرْبِيَةِ وَأَقْدَرُ عَلَيْهَا مِنَ الْأَبِ فَكَانَ الدَّفْعُ إِلَيْهَا أَنْظَرَ لِلصَّبِيِّ، وَكُلُّ مَنْ لَهُ حَضَانَةٌ لَا يُدْفَعُ إِلَيْهِ الْوَلَدُ مَا لَمْ يَطْلُبْهُ فَعَسَاهُ يَعْجِزُ عَنْهُ، بِخِلَافِ الْأَبِ إِذَا امْتَنَعَ عَنْ أَخْذِهِ بَعْدَ الِاسْتِغْنَاءِ عَنِ الْحَضَانَةِ حَيْثُ يُجْبَرُ عَلَى أَخْذِهِ إِذَا امْتَنَعَ، لِأَنَّ الصِّيَانَةَ عَلَيْهِ.
-t: {Çocuğun bakımı hakkında fasıl.} Hadâne kelimesi “hıdn”dan gelir; bu, koltuk altından böğre kadar olan yerdir. Bir şeyin iki hıdnı iki yanıdır. Kuşun yumurtasını hıdnına alması, onu kanadının altında kendine çekmesidir. Çocuğu büyüten de onu koynuna ve yanına alır gibidir.
-t: ¶Küçük, kendi işlerini gözetmekten âcizdir; Allah Teâlâ bunu onları üstlenenlere vermiştir. Mal ve akitlerdeki velâyeti erkeklere bırakmıştır, buna daha elverişli ve güçlüdürler. Terbiyeyi kadınlara bırakmıştır; onlar terbiyede erkeklerden daha şefkatli, daha düşkün, daha güçlü ve daha kudretlidir.
-t: ¶Müellif dedi ki: {Karı koca, ayrılıktan önce veya sonra çocuk hakkında çekişirse anne önce gelir.} Rivayete göre bir kadın Allah’ın Resûlü’ne gelip, “Ey Allah’ın Resûlü, bu oğluma karnım kap, kucağım barınak, göğsüm su kabı oldu; babası onu benden çekip alacağını söylüyor” dedi. Hz. Peygamber, “Evlenmedikçe ona sen daha çok hak sahibisin” buyurdu.
-t: ¶Saîd b. Müseyyeb’in rivayetine göre Ömer b. Hattâb, oğlu Âsım’ın annesi olan karısını boşadı. Çekişip Ebû Bekir es-Sıddîk’a gittiler. Ebû Bekir ona, “Onun tükürüğü, ey Ömer, oğlun için senin yanındaki petekten ve baldan hayırlıdır” dedi ve çocuğu annesine verdi. Sahâbe orada kalabalık hâlde hazırdı.
-t: ¶Anne terbiyeyi babadan daha iyi yürütür, buna daha güçlüdür; çocuğu ona vermek çocuk için daha iyidir. Bakım hakkı olan herkese çocuk, istemedikçe verilmez; belki âciz kalır. Baba böyle değildir: Çocuk bakıma muhtaç olmaktan çıkınca onu almaktan kaçınırsa zorlanır; korumak ona düşer.
-k: Anne bakıma **zorlanmaz**; âciz kalabilir. Ancak çocuk başkasını emmez veya babanın da çocuğun da malı yoksa zorlanır, fetva buna göredir.[^1][^2]
-k: Bakım süresince çocuğun **nafakası babaya** düşer; anne nikâhlı veya babadan iddet bekliyor değilse bakım ücreti de alabilir.[^1][^3]
-dk: Hz. Ebû Bekir’in “tükürüğü petekten ve baldan hayırlıdır” sözü **bu lafızla bulunamamıştır**. İbn Ebî Şeybe’nin rivayetinde annenin dokunuşu ve kokusunun çocuk için daha hayırlı olduğunu söyler.[^4]
-hd: abudawud | أَنْتِ أَحَقُّ بِهِ مَا لَمْ تَنْكِحِي | Annenin öncelik hakkını ve evlenince düştüğünü gösterir.
-ky: هن 2/283 | zorlanmama ve nafaka
-ky: رد 3/559 | zorlandığı hâl
-ky: رد 3/561 | bakım ücreti
-ky: عر 3/102 | Hz. Ebû Bekir'in sözü
-bs: Anneden sonra gelenler ve evlenme
-p: قَالَ: (ثُمَّ أُمُّهَا ثُمَّ أُمُّ الْأَبِ ثُمَّ الْأُخْتُ لِأَبَوَيْنِ ثُمَّ لِأُمٍّ ثُمَّ لِأَبٍ، ثُمَّ الْخَالَاتُ كَذَلِكَ، ثُمَّ الْْعَمَّاتُ كَذَلِكَ أَيْضًا، وَبَنَاتُ الْأُخْتِ أَوْلَى مِنْ بَنَاتِ الْأَخِ، وَهُنَّ أَوْلَى مِنَ الْعَمَّاتِ) وَالْأَصْلُ فِي ذَلِكَ أَنَّ هَذِهِ الْوَلَايَةَ تُسْتَفَادُ مِنْ قِبَلِ الْأُمَّهَاتِ لِمَا قَدَّمْنَاهُ، فَكَانَتْ جِهَةُ الْأُمِّ مُقَدَّمَةً عَلَى جِهَةِ الْأَبِ، وَلِأَنَّ الْجَدَّاتِ أَقْرَبُ مِنَ الْأَخَوَاتِ، وَالْأَخَوَاتِ أَقْرَبُ مِنَ الْخَالَاتِ وَالْعَمَّاتِ.
-p: وَرَوَى مُحَمَّدٌ عَنْ أَبِي حَنِيفَةَ أَنَّ الْخَالَةَ مُقَدَّمَةٌ عَلَى الْأُخْتِ لِأَبٍ، لِأَنَّ الْخَالَةَ بِمَنْزِلَةِ الْأُمِّ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «الْخَالَةُ وَالِدَةٌ»، وَالْخَالَاتُ مُسَاوِيَاتٌ لِلْعَمَّاتِ فِي الْقُرْبِ، وَإِنَّمَا تُقَدَّمُ الْخَالَاتُ لِأَنَّ قَرَابَتَهُنَّ مِنْ جِهَةِ الْأُمِّ،
-p: وَتُقَدَّمُ مَنْ كَانَتْ لِأَبٍ وَأُمٍّ لِأَنَّهَا تُدْلِي بِجِهَتَيْنِ فَتَكُونُ أَوْلَى ثُمَّ مِنَ الْأُمِّ ثُمَّ مِنَ الْأَبِ تَرْجِيحًا لِقَرَابَةِ الْأُمِّ، وَلَا حَقَّ لِمَنْ لَهُنَّ رَحِمٌ غَيْرُ مَحْرَمٍ كَبَنَاتِ الْأَعْمَامِ وَالْعَمَّاتِ وَبَنَاتِ الْأَخْوَالِ وَالْخَالَاتِ.
-p: قَالَ: (وَمَنْ لَهَا الْحَضَانَةُ إِذَا تَزَوَّجَتْ بِأَجْنَبِيٍّ سَقَطَ حَقُّهَا) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَنْتِ أَحَقُّ بِهِ مَا لَمْ تَنْكِحِي»، وَفِي رِوَايَةٍ: مَا لَمْ تَتَزَوَّجِي، وَفِي حَدِيثِ أَبِي بَكْرٍ: «أُمُّهُ أَوْلَى بِهِ مَا لَمْ يَشُبَّ أَوْ تَتَزَوَّجْ»، وَلِأَنَّ الصَّبِيَّ يَلْحَقُهُ مِنْ زَوْجِ أُمِّهِ جَفَاءٌ فَيَسْقُطُ حَقُّهَا لِلْمَضَرَّةِ، لِأَنَّ حَقَّهَا إِنَّمَا يَثْبُتُ فِي الْحَضَانَةِ لِشَفَقَتِهَا نَظَرًا لَهُ،
-p: فَإِذَا زَالَتْ زَالَ، بِخِلَافِ مَا إِذَا تَزَوَّجَتْ بِذِي رَحِمِ مَحْرَمٍ مِنَ الصَّبِيِّ حَيْثُ لَا تَسْقُطُ لِشَفَقَتِهِ عَلَيْهِ، كَمَا إِذَا تَزَوَّجَتِ الْأُمُّ بِعَمِّهِ وَالْجَدَّةُ بِالْجَدِّ لِأَنَّهُ لَا يَلْحَقُهُ جَفَاءٌ مِنْ جَدِّهِ وَعَمِّهِ. قَالَ: (فَإِنْ فَارَقَتْهُ عَادَ حَقُّهَا) لِأَنَّ الْمَانِعَ قَدْ زَالَ، (وَالْقَوْلُ قَوْلُ الْمَرْأَةِ فِي نَفْيِ الزَّوْجِ) لِأَنَّهَا تُنْكِرُ بُطْلَانَ حَقِّهَا فِي الْحَضَانَةِ.
-t: Müellif dedi ki: {Sonra annenin annesi, sonra babanın annesi, sonra ana baba bir kız kardeş, sonra anne bir, sonra baba bir; sonra teyzeler böyle, sonra halalar da böyledir. Kız kardeşin kızları erkek kardeşin kızlarından, onlar da halalardan önce gelir.} Bunda asıl, bu velâyetin anneler tarafından kazanılmasıdır; sebebi geçti. Anne tarafı baba tarafından öne alınır. Nineler kız kardeşlerden, kız kardeşler teyzelerden ve halalardan daha yakındır.
-t: ¶Muhammed, Ebû Hanîfe’den, teyzenin baba bir kız kardeşten önce geldiğini rivayet eder; teyze anne yerindedir. Hz. Peygamber, “Teyze annedir” buyurur. Teyzeler yakınlıkta halalara eşittir; akrabalıkları anne tarafından olduğu için öne alınırlar.
-t: ¶Ana baba bir olan öne alınır; iki yönden bağlıdır, önce gelir. Sonra anne bir, sonra baba bir gelir; anne akrabalığı üstün tutulur. Akraba olup mahrem olmayanların, amca, hala, dayı ve teyze kızları gibi, hakkı yoktur.
-t: ¶Müellif dedi ki: {Bakım hakkı olan kadın yabancı biriyle evlenirse hakkı düşer.} Hz. Peygamber, “Nikâhlanmadıkça ona sen daha çok hak sahibisin” buyurur; bir rivayette “Evlenmedikçe” geçer. Ebû Bekir’in hadisinde, “Annesi, çocuk delikanlı oluncaya veya kadın evleninceye kadar önce gelir” denir. Çocuk annesinin kocasından sertlik görür; zarar sebebiyle hakkı düşer. Onun hakkı, çocuğun iyiliği için, şefkati sebebiyle sabit olur;
-t: ¶şefkat gidince hak da gider. Çocuğun mahrem akrabasıyla evlenmesi böyle değildir; onun çocuğa şefkati sebebiyle düşmez, annenin çocuğun amcasıyla, ninenin dedeyle evlenmesi gibi. Çocuk dedesinden ve amcasından sertlik görmez. Müellif dedi ki: {Ondan ayrılırsa hakkı döner}; engel kalkmıştır. {Kocası olmadığına dair söz kadınındır}; bakım hakkının düştüğünü inkâr eder.
-k: Kâdîhân, **baba bir kız kardeşin kızı** ile teyze arasında teyzeyi sahih görür.[^1]
-k: Dönüş, **bâin** ayrılıkla olur; fetva metni engeli böyle kaldırır.[^2]
-kd: Teyze ile **baba bir kız kardeş** arasında iki rivayet vardır; metin ve fetva metni kız kardeşi öne alır.[^3]
-hd: bukhari | الْخَالَةُ بِمَنْزِلَةِ الأُمِّ | Teyzenin bakımda anne yerinde tutulduğunun delilidir.
-ky: تص 369 | teyze ve kız kardeşin kızı
-ky: رد 3/566 | hakkın dönmesi
-ky: رد 3/563 | sıra
-bs: Bakımın süresi
-p: قَالَ: (وَيَكُونُ الْغُلَامُ عِنْدَهُنَّ حَتَّى يَسْتَغْنِيَ عَنِ الْخِدْمَةِ) فَيَأْكُلُ وَحْدَهُ وَيَشْرَبُ وَحْدَهُ وَيَلْبَسُ وَحْدَهُ وَيَسْتَنْجِي وَحْدَهُ، وَقَدَّرَهُ أَبُو بَكْرٍ الرَّازِيُّ بِتِسْعِ سِنِينَ، وَالْخَصَّافُ بِسَبْعٍ اعْتِبَارًا لِلْغَالِبِ، وَإِلَيْهِ الْإِشَارَةُ بِقَوْلِ الصِّدِّيقِ رَضِيَ اللَّهُ عَنْهُ: هِيَ أَحَقُّ بِهِ حَتَّى يَشُبَّ، وَلِأَنَّهُ إِذَا اسْتَغْنَى يَحْتَاجُ إِلَى التَّأَدُّبِ بِآدَابِ الرِّجَالِ وَالتَّخَلُّقِ بِأَخْلَاقِهِمْ وَتَعْلِيمِ الْقُرْآَنِ وَالْعِلْمِ وَالْحِرَفِ، وَالْأَبُ عَلَى ذَلِكَ أَقْدَرُ فَكَانَ أَوْلَى وَأَجْدَرَ.
-p: قَالَ: (وَتَكُونُ الْجَارِيَةُ عِنْدَ الْأُمِّ وَالْجَدَّةِ حَتَّى تَحِيضَ وَعِنْدَ غَيْرِهِمَا حَتَّى تَسْتَغْنِيَ) وَقِيلَ حَتَّى تُشْتَهَى، لِأَنَّ الْجَارِيَةَ بَعْدَ الِاسْتِغْنَاءِ تَحْتَاجُ إِلَى التَّأَدُّبِ بِآدَابِ النِّسَاءِ وَتَعَلُّمِ أَشْغَالِهِنَّ، وَالْأُمُّ أَقْدَرُ عَلَى ذَلِكَ، فَإِذَا بَلَغَتِ احْتَاجَتْ إِلَى الْحِفْظِ وَالصِّيَانَةِ، وَالْأَبُ عَلَى ذَلِكَ أَقْدَرُ، وَأَمَّا غَيْرُ الْأُمِّ وَالْجَدَّةِ فَلِأَنَّهَا لَا تَقْدِرُ عَلَى اسْتِخْدَامِهَا فَلَا يَحْصُلُ التَّأَدُّبُ، وَلَا كَذَلِكَ الْأُمُّ وَالْجَدَّةُ.
-p: وَعَنْ مُحَمَّدٍ إِذَا بَلَغَتْ حَدًّا تُشْتَهَى يَأْخُذُهَا الْأَبُ مِنَ الْأُمِّ لِلْحَاجَةِ إِلَى الْحِفْظِ. وَسُئِلَ مُحَمَّدٌ: إِذَا اجْتَمَعَ النِّسَاءُ وَلَهُنَّ أَزْوَاجٌ، قَالَ: يَضَعُهُ الْقَاضِي حَيْثُ شَاءَ لِأَنَّهُ لَا حَقَّ لَهُنَّ كَمَنْ لَا قَرَابَةَ لَهُ. قَالَ: (وَإِذَا لَمْ يَكُنْ لِلصَّغِيرِ امْرَأَةٌ أَخَذَهُ الرِّجَالُ) صَوْنًا لَهُ، (وَأَوْلَاهُمْ أَقْرَبُهُمْ تَعْصِيبًا) لِأَنَّ الْوَلَايَةَ عَلَيْهِ بِالْقُرْبِ، وَكَذَلِكَ إِذَا اسْتَغْنَى عَنِ الْحَضَانَةِ، فَالْأَوْلَى بِالْحِفْظِ أَقْرَبُهُمْ تَعْصِيبًا.
-t: Müellif dedi ki: {Erkek çocuk, hizmete muhtaç olmaktan çıkıncaya kadar onların yanında kalır}; kendi başına yer, içer, giyer ve temizlenir. Ebû Bekir er-Râzî bunu dokuz yaşla, Hassâf çoğunluğa bakarak yediyle ölçmüştür. Sıddîk’ın, “Delikanlı oluncaya kadar kadın daha çok hak sahibidir” sözü buna işaret eder. Muhtaç olmaktan çıkınca erkeklerin edebiyle edeplenmeye, ahlâklarını edinmeye, Kur’an, ilim ve meslek öğrenmeye ihtiyaç duyar; baba buna daha güçlüdür, daha uygundur.
-t: ¶Müellif dedi ki: {Kız çocuk anne ve ninenin yanında hayız görünceye, başkasının yanında muhtaç olmaktan çıkıncaya kadar kalır}; istek duyulacak yaşa gelinceye kadar da denir. Kız bundan sonra kadınların edebine ve işlerini öğrenmeye muhtaçtır, anne buna daha güçlüdür. Erginleşince korunmaya ihtiyaç duyar, baba buna daha güçlüdür. Anne ve nine dışındakiler onu hizmetinde kullanamaz, edeplenme gerçekleşmez; anne ve nine böyle değildir.
-t: ¶Muhammed’den, istek duyulacak yaşa gelince korunma ihtiyacı sebebiyle babanın onu anneden alacağı nakledilir. Muhammed’e, kadınlar bir araya gelip hepsinin kocası varsa ne olacağı soruldu. “Kadı onu dilediğine verir; onların hakkı yoktur, akrabası olmayan gibidir” dedi. Müellif dedi ki: {Küçüğün kadın yakını yoksa}, korunması için {onu erkekler alır, en önce gelenleri asabelikte en yakın olanlarıdır}; ona velâyet yakınlıkladır. Bakıma muhtaç olmaktan çıkınca da korumada asabelikte en yakın olanı önce gelir.
-k: Erkek çocukta fetva **yedi yaş** üzerinedir.[^1]
-k: **Şâfiî** çocuğu seçmekte serbest bırakır. Bize göre çocuk, onu oyuna bırakanı seçer; sahâbe de muhayyer bırakmamıştır.[^2]
-kd: Kızın sınırında metin zâhirü’r-rivâyeyi verir: Anne ve ninede hayız. Fetva metni ise çoğalan bozulma sebebiyle **Muhammed’in rivayetine**, yani istek duyulacak yaşa göre fetva verir ve bunu **dokuz yaşla** ölçer.[^1][^3]
-tb: Bakım sırası
-| Sıra | Kim |
-| 1 | Anne |
-| 2 | Annenin annesi, sonra babanın annesi |
-| 3 | Kız kardeşler: ana baba bir, anne bir, baba bir |
-| 4 | Teyzeler, aynı sırayla |
-| 5 | Kız kardeşin, sonra erkek kardeşin kızları |
-| 6 | Halalar, aynı sırayla |
-| 7 | Erkekler, asabelik sırasıyla |
-ky: رد 3/566 | yedi ve dokuz yaş
-ky: هن 2/284 | seçme hakkı
-ky: رد 3/567 | Muhammed'in rivayeti
-oz: Çocuğa bakmakta önce anne, sonra anne tarafı gelir.
-oz: Yabancı erkekle evlenen kadının hakkı düşer, ayrılınca döner.
-oz: Erkek çocuk kendi işini görünceye kadar bakımda kalır; fetva yedi yaştır.
-oz: Kızda metin hayzı, fetva istek duyulacak yaşı sınır alır.
-al: Anne, çocuğun amcasıyla evlendi. | Hakkı düşmez; amca mahrem akrabadır.
-al: Anne yabancıyla evlendi, sonra boşandı. | Hakkı döner.
-al: Anne öldü; teyze ve babaanne var. | Babaanne önce gelir.
-al: Baba, on yaşındaki oğlunu almak istemiyor. | Almaya zorlanır.
-s: Bakımda anne tarafı niçin önce gelir? | Bu hak annelerden kazanılır | Daha zengindir | Evi yakındır | Daha gençtir || Şefkat esas alınır.
-s: Amca kızının niçin hakkı yoktur? | Mahrem değildir | Küçüktür | Evlidir | Uzaktadır || Akraba olması yetmez.
-s: Yabancıyla evlenmek hakkı niçin düşürür? | Çocuk sertlik görür | Kadın taşınır | Nafaka biter | Baba ister || Hak çocuğun iyiliği içindir.
-s: Erkek çocuk niçin babaya geçer? | Edep, ilim ve meslek öğrenir | Anne yorulur | Nafakası biter | Kadı ister || Baba buna daha güçlüdür.
-
 # 4-009
 ## مَنْ لَا حَضَانَةَ لَهُ وَالسَّفَرُ بِالْوَلَدِ | Bakım verilmeyenler ve çocuğu başka yere götürmek
 g: Kız çocuk kime verilmez? Anne veya baba çocuğu başka şehre götürebilir mi?
@@ -184,4 +55,210 @@ s: Ümmüveledin niçin bakım hakkı yoktur? | Velâyete ehil değildir | Yaşl
 s: Baba çocuğu niçin götüremez? | Annenin hakkı yiter | Yol uzundur | Nafaka artar | Kadı ister || Bakım bitinceye kadardır.
 s: Anne niçin şehirden köye götüremez? | Çocuğun ahlâkına zarar olur | Köy uzaktır | Baba istemez | Yol yoktur || Tersinde çocuğun iyiliği vardır.
 s: Memlekete götürmek için ikinci şart nedir? | Akdin orada yapılması | Babanın ölümü | Çocuğun istemesi | Yolun kısa olması || Koca orada oturmayı üstlenmiştir.
+
+# 4-010
+## الْعِتْقُ: مَعْنَاهُ وَصَرِيحُ لَفْظِهِ | Âzat: Anlamı, hükmü ve açık sözleri
+g: Âzat nedir, niçin teşvik edilmiştir? Hangi sözler niyet aranmadan köleyi hür kılar?
+bs: Sözlükte ve şeriatta âzat
+p: (كِتَابُ الْعِتْقِ) وَهُوَ فِي اللُّغَةِ: الْقُوَّةُ، يُقَالُ: عَتَقَ الطَّائِرُ: إِذَا قَوِيَ عَلَى الطَّيَرَانِ، وَعِتَاقُ الطَّيْرِ: كَوَاسِبُهَا لِقُوَّتِهَا عَلَى الْكَسْبِ، وَعَتَقَتِ الْخَمْرُ: قَوِيَتْ وَاشْتَدَّتْ، وَيُسْتَعْمَلُ لِلْجَمَالِ، يُقَالُ: فَرَسٌ عَتِيقٌ: أَيْ رَائِعٌ جَمِيلٌ، وَسُمِّيَ الصَّدِيقُ عَتِيقًا لِجَمَالِهِ، وَيُسْتَعْمَلُ لِلْكَرَمِ، وَمِنْهُ الْبَيْتُ الْعَتِيقُ: أَيِ الْكَرِيمُ، وَيُسْتَعْمَلُ لِلسَّعَةِ وَالْجَوْدَةِ، وَمِنْهُ رِزْقٌ عَاتِقٌ: أَيْ جَيِّدٌ وَاسِعٌ.
+p: وَفِي الشَّرْعِ: زَوَالُ الرِّقِّ عَنِ الْمَمْلُوكِ وَفِيهِ هَذِهِ الْمَعَانِي اللُّغَوِيَّةُ فَإِنَّهُ بِالْعِتْقِ يَقْوَى عَلَى مَا لَمْ يَكُنْ قَادِرًا عَلَيْهِ قَبْلَهُ مِنَ الْأَقْوَالِ وَالْأَفْعَالِ، وَيُورِثُهُ جَمَالًا وَكَرَامَةً بَيْنَ النَّاسِ وَيَزُولُ عَنْهُ مَا كَانَ فِيهِ مِنْ ضِيقِ الْحَجْرِ وَالْعُبُودِيَّةِ فَيَتَّسِعُ رِزْقُهُ بِسَبَبِ الْقُدْرَةِ عَلَى الْكَسْبِ. وَالْحُرِّيَّةُ: الْخَلَاصُ، وَالْحُرُّ: الْخَالِصُ، وَمِنْهُ طِينٌ حُرٌّ: خَالِصٌ لَا رَمْلَ فِيهِ، وَأَرْضٌ حُرَّةٌ: خَالِصَةٌ مِنَ الْخَرَاجِ وَالنَّوَائِبِ.
+p: وَالتَّحْرِيرُ: إِثْبَاتُ الْحُرِّيَّةِ وَهُوَ الْخُلُوصُ فِي الذَّاتِ عَنْ شَائِبَةِ الرِّقِّ. وَالرِّقُّ فِي اللُّغَةِ: الضَّعْفُ، وَمِنْهُ ثَوْبٌ رَقِيقٌ، وَصَوْتٌ رَقِيقٌ: أَيْ ضَعِيفٌ. وَفِي الشَّرْعِ: ضَعْفٌ مَعْنَوِيٌّ، وَهُوَ الْعَجْزُ عَمَّا يَقْدِرُ عَلَيْهِ الْحُرُّ مِنَ الْوَلَايَاتِ وَالشَّهَادَاتِ وَالْخُرُوجِ إِلَى الْحَجِّ وَالْجِهَادِ وَصَلَاةِ الْجُمُعَةِ وَالْجَنَائِزِ وَغَيْرِهَا مِنَ الْعِبَادَاتِ، وَبِالْإِعْتَاقِ وَالتَّحْرِيرِ تَثْبُتُ لَهُ الْقُوَّةُ عَلَى هَذِهِ الْأَفْعَالِ وَتُخَلِّصُهُ عَنْ شَوَائِبِ الرِّقِّ وَالْإِذْلَالِ.
+p: وَقَالَ الْقُدُورِيُّ رَحِمَهُ اللَّهُ: الْعِتْقُ إِسْقَاطُ الْحَقِّ عَنِ الرِّقِّ، وَالْحُقُوقُ تَسْقُطُ بِالْإِسْقَاطِ، فَإِسْقَاطُ الْحَقِّ عَنِ الرِّقِّ عِتْقٌ، وَعَنِ اسْتِبَاحَةِ الْبُضْعِ طَلَاقٌ، وَعَنِ الدُّيُونِ بَرَاءَةٌ، فَإِنَّهُ إِذَا أَسْقَطَ حَقَّهُ عَنْ هَذِهِ الْأَشْيَاءِ لَمْ يَبْقَ شَيْءٌ يَحْتَاجُ إِلَى النَّقْلِ فَيَسْقُطُ، وَلَا كَذَلِكَ الْأَعْيَانُ فَإِنَّهُ لَا يَصِحُّ إِسْقَاطُ الْحَقِّ عَنْهَا، لِأَنَّ الْعَيْنَ بَعْدَ الْإِسْقَاطِ تَبْقَى غَيْرَ مُنْتَقِلَةٍ فَلَا يَسْقُطُ حَقُّهُ.
+t: {Âzat kitabı.} Itk sözlükte kuvvettir. Kuş uçmaya güç yetirince “kuş ıtk etti” denir; yırtıcı kuşlara avlanma güçleri sebebiyle bu ad verilir. Şarap kuvvetlenip sertleşince de böyle söylenir. Güzellik için kullanılır, parlak ve güzel ata “atîk” denir; Sıddîk’a güzelliği için atîk denmiştir. Kerem için kullanılır; Beyt-i atîk, kerim ev demektir. Genişlik ve iyilik için de kullanılır; “âtik rızık” iyi ve geniş rızıktır.
+t: ¶Şeriatta köleliğin memlûktan kalkmasıdır. Sözlükteki bu anlamlar onda vardır: Âzatla, önceden gücü yetmeyen sözlere ve işlere güç yetirir, insanlar arasında güzellik ve şeref kazanır. Kısıtlılığın ve köleliğin darlığı gider, kazanmaya gücü yettiği için rızkı genişler. Hürriyet kurtulmaktır, hür hâlis olandır. İçinde kum olmayan hâlis çamura “hür çamur”, haraçtan ve yüklerden uzak yere “hür arazi” denir.
+t: ¶Tahrîr, hürriyeti ispat etmektir; bu, kişinin kölelik izinden arınmasıdır. Rık sözlükte zayıflıktır; ince kumaşa ve zayıf sese “rakîk” denir. Şeriatta mânevî bir zayıflıktır: Hürün gücünün yettiği velâyetlere, şahitliklere, hacca ve cihada çıkmaya, cuma ve cenaze namazı gibi ibadetlere güç yetirememektir. Âzat edip hür kılmakla kişi bunlara güç kazanır, kölelik ve aşağılanma izlerinden kurtulur.
+t: ¶Kudûrî, “Itk, kölelikteki hakkı düşürmektir” dedi. Haklar düşürmekle düşer: Kölelikteki hakkı düşürmek âzattır, cinsî yararlanmadaki hakkı düşürmek talâktır, borçtaki hakkı düşürmek ibradır. Kişi bunlardaki hakkını düşürünce geçirilecek bir şey kalmaz, düşer. Belirli mallar böyle değildir, onlardaki hakkı düşürmek sahih olmaz; düşürdükten sonra mal, başkasına geçmeden durur, hakkı düşmez.
+k: Fetva metni âzadı, sahibin memlûku üzerindeki **hakkını** belli bir yolla düşürmesi ve memlûkun bununla hürlerden olması diye tarif eder. Yakın akrabaya mâlik olmak da söz yerine geçer.[^1]
+ky: رد 3/640 | tarif ve hükümler
+bs: Hükmü ve fazileti
+p: وَهُوَ قَضِيَّةٌ مَشْرُوعَةٌ وَقُرْبَةٌ مَنْدُوبَةٌ. أَمَّا شَرْعِيَّتُهَا فَلِقَوْلِهِ تَعَالَى: ﴿فَتَحْرِيرُ رَقَبَةٍ﴾، وَقَالَ: ﴿فَتَحْرِيرُ رَقَبَةٍ مُؤْمِنَةٍ﴾ كُلِّفْنَا بِتَحْرِيرِ الرَّقَبَةِ، وَلَوْلَا شَرْعِيَّتُهُ لَمَا كُلِّفْنَاهُ، إِذْ تَكْلِيفُ مَا لَيْسَ بِمَشْرُوعٍ قَبِيحٌ، وَالنَّبِيُّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ وَأَصْحَابُهُ أَعْتَقُوا، وَالْإِجْمَاعُ عَلَى شَرْعِيَّتِهِ، وَأَمَّا النَّدْبِيَّةُ فَلِقَوْلِهِ تَعَالَى: ﴿فَكُّ رَقَبَةٍ﴾ ﴿أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ﴾ وَالنَّدْبِيَّةُ تَدُلُّ عَلَى الْمَشْرُوعِيَّةِ أَيْضًا.
+p: وَرَوَى ابْنُ عَبَّاسٍ أَنَّ النَّبِيَّ ﷺ قَالَ: «أَيُّمَا مُؤْمِنٍ أَعْتَقَ مُؤْمِنًا فِي الدُّنْيَا أَعْتَقَ اللَّهُ بِكُلِّ عُضْوٍ مِنْهُ عُضْوًا مِنْهُ مِنَ النَّارِ» «وَسَأَلَ أَعْرَابِيٌّ رَسُولَ اللَّهِ ﷺ فَقَالَ: عَلِّمْنِي عَمَلًا يُدْخِلُنِي الْجَنَّةَ، فَقَالَ: لَئِنْ أَقْصَرْتَ الْخُطْبَةَ لَقَدْ عَرَّضْتَ الْمَسْأَلَةَ، أَعْتِقِ النَّسَمَةَ وَفُكَّ الرَّقَبَةَ، قَالَ: أَلَيْسَا وَاحِدًا، قَالَ: لَا، عِتْقُ الرَّقَبَةِ أَنْ تَنْفَرِدَ بِعِتْقِهَا، وَفَكُّ الرَّقَبَةِ أَنْ تُعِينَ فِي ثَمَنِهَا».
+p: ثُمَّ الْعِتْقُ قَدْ يَقَعُ قُرْبَةً وَمُبَاحًا وَمَعْصِيَةً، فَإِنْ أَعْتَقَهُ لِوَجْهِ اللَّهِ تَعَالَى أَوْ عَنْ كَفَّارَةٍ فَهُوَ قُرْبَةٌ، وَإِنْ أَعْتَقَهُ مِنْ غَيْرِ نِيَّةٍ أَوْ أَعْتَقَهُ لِفُلَانٍ فَهُوَ مُبَاحٌ وَلَيْسَ بِقُرْبَةٍ، وَإِنْ أَعْتَقَهُ لِلصَّنَمِ أَوْ لِلشَّيْطَانِ فَهُوَ مَعْصِيَةٌ. وَيُسْتَحَبُّ أَنْ يَكْتُبَ لَهُ كِتَابًا بِالْعِتْقِ وَيُشْهِدَ عَلَيْهِ بِهِ تَوَثُّقًا وَخَوْفًا مِنَ التَّجَاحُدِ.
+t: Âzat meşru kılınmış bir iş, teşvik edilen bir ibadettir. Meşru oluşu, Allah Teâlâ’nın “Bir köle âzat etmek” ve “Mümin bir köle âzat etmek” sözüyledir; bize köle âzat etmeyi yüklemiştir. Meşru olmasaydı yüklemezdi, meşru olmayanı yüklemek çirkindir. Hz. Peygamber ve sahâbesi âzat etmiştir, meşru olduğunda icmâ vardır. Teşvik edilmesi, “Köle âzat etmek” “veya açlık gününde yemek yedirmek” sözüyledir; teşvik de meşru oluşu gösterir.
+t: ¶İbn Abbas’ın rivayetine göre Hz. Peygamber, “Hangi mümin dünyada bir mümini âzat ederse Allah onun her organına karşılık bunun bir organını ateşten âzat eder” buyurdu. Bir bedevî Allah’ın Resûlü’ne, “Bana beni cennete koyacak bir iş öğret” dedi. “Sözü kısa tuttun ama büyük şey istedin; canı âzat et, boynu çöz” buyurdu. “İkisi bir değil mi?” dedi. “Hayır; can âzat etmek onu tek başına âzat etmen, boyun çözmek bedeline yardım etmendir” buyurdu.
+t: ¶Âzat ibadet, mubah ve günah olabilir. Allah rızası için veya kefaretten âzat ederse ibadettir. Niyetsiz veya falan için âzat ederse mubahtır, ibadet değildir. Put veya şeytan için âzat ederse günahtır. Âzat ettiğine dair ona bir yazı yazması ve buna şahit tutması müstehaptır; hakkı sağlama bağlar, inkâr korkusunu giderir.
+k: Hz. Peygamber Safiyye’yi âzat edip onunla evlenmiştir. Ebû Bekir de Allah yolunda işkence gören **yedi kişiyi** âzat etmiştir; Bilâl ve Âmir b. Füheyre onlardandır.[^1]
+kd: Fetva metni falan için âzat etmeyi **mekruh**, şeytan için âzat etmeyi haram sayar.[^2]
+dk: İbn Abbas rivayetinin senedinde **zayıf** bir râvi vardır; aynı müjde Ebû Hüreyre’den Buhârî ve Müslim’de sabittir. Bedevî rivayetinin senedindekiler güvenilirdir.[^3]
+or: 90:13 | فك رقبة | Köle âzat etmenin teşvik edildiğini gösterir.
+or: 4:92 | فتحرير رقبة مؤمنة | Kefarette köle âzadının yüklendiği âyetlerdendir.
+hd: bukhari | اسْتَنْقَذَ اللَّهُ بِكُلِّ عُضْوٍ مِنْهُ عُضْوًا مِنْهُ مِنَ النَّارِ | Müslüman bir köleyi âzat etmenin karşılığını bildirir.
+ky: عر 3/107 | Hz. Ebû Bekir
+ky: رد 3/640 | mekruh ve haram
+ky: عر 3/109 | İbn Abbas rivayeti
+bs: Âzat eden ve açık sözler
+p: (وَلَا يَقَعُ إِلَّا مِنْ مَالِكٍ قَادِرٍ عَلَى التَّبَرُّعَاتِ)، أَمَّا الْمِلْكُ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَا عِتْقَ فِيمَا لَا يَمْلِكُهُ ابْنُ آدَمَ»، وَكَذَلِكَ إِذَا أَضَافَهُ إِلَى مِلْكِهِ كَمَا مَرَّ فِي الطَّلَاقِ، وَأَمَّا كَوْنُهُ قَادِرًا عَلَى التَّبَرُّعَاتِ فَلِأَنَّهُ تَبَرُّعٌ. قَالَ: (وَأَلْفَاظُهُ: صَرِيحٌ وَكِنَايَةٌ، فَالصَّرِيحُ يَقَعُ بِغَيْرِ نِيَّةٍ) كَمَا قُلْنَا فِي الطَّلَاقِ،
+p: (وَهُوَ قَوْلُهُ: أَنْتَ حُرٌّ، أَوْ مُحَرَّرٌ، أَوْ عَتِيقٌ، أَوْ مُعْتَقٌ) وَإِنْ نَوَى بِهِ الْخُلُوصَ وَالْقِدَمَ صُدِّقَ دِيَانَةً لَا قَضَاءً، لِأَنَّهُ خِلَافُ الظَّاهِرِ وَهُوَ يَحْتَمِلُهُ، (وَ) قَوْلُهُ (أَعْتَقْتُكَ، أَوْ حَرَّرْتُكَ) صَرِيحٌ أَيْضًا، (وَ) كَذَلِكَ (هَذَا مَوْلَايَ، أَوْ يَا مَوْلَايَ، أَوْ هَذِهِ مَوْلَاتِي) لِأَنَّهُ يُسْتَعْمَلُ فِي الْمُعْتَقِ وَالْمُعْتِقِ فَإِذَا انْتَفَى أَحَدُهُمَا ثَبَتَ الْآخَرُ ضَرُورَةً،
+p: وَلَوْ نَوَى النُّصْرَةَ وَالْمَحَبَّةَ صُدِّقَ دِيَانَةً لَا قَضَاءً لِمَا بَيَّنَّا، وَلَوْ قَالَ: أَنْتَ حُرٌّ مِنْ هَذَا الْعَمَلِ، أَوْ أَنْتَ حُرٌّ الْيَوْمَ مِنْ هَذَا الْعَمَلِ عُتِقَ قَضَاءً لِأَنَّهُ مَتَى صَارَ حُرًّا فِي شَيْءٍ صَارَ حُرًّا فِي كُلِّ الْأَشْيَاءِ، لِأَنَّ الْحُرِّيَّةَ لَا تَتَجَزَّأُ (وَيَا حُرُّ، وَيَا عَتِيقُ) صَرِيحٌ أَيْضًا (إِلَّا أَنْ يُجْعَلَ ذَلِكَ اسْمًا لَهُ فَلَا يَعْتِقُ) إِلَّا أَنْ يُرِيدَ بِهِ الْإِنْشَاءَ.
+t: {Âzat ancak bağışa gücü yeten mâlikten geçerli olur.} Mülk şartı Hz. Peygamber’in, “Âdemoğlunun mâlik olmadığı şeyde âzat yoktur” sözüyledir. Âzadı mülküne bağlaması da böyledir; talâkta geçti. Bağışa gücü yetmesi şartı, âzadın bağış olmasındandır. Müellif dedi ki: {Sözleri açık ve kinayedir; açık söz niyetsiz geçerli olur}; talâkta söylediğimiz gibidir.
+t: ¶{Bu, “Sen hürsün”, “tahrîr edildin”, “atîksin” veya “âzat edildin” demesidir.} Bununla temizliği ve eskiliği kastettiyse Allah ile arasında doğrulanır, hükümde doğrulanmaz; zâhire aykırıdır, söz de buna ihtimallidir. {“Seni âzat ettim” veya “seni hür kıldım”} demesi de açıktır. {“Bu mevlâmdır”, “ey mevlâm” veya “bu mevlâmdır”} diye câriyesine demesi {de} böyledir; mevlâ, âzat eden ve âzat edilen için kullanılır, biri ortadan kalkınca zorunlu olarak öbürü kalır.
+t: ¶Yardımı ve sevgiyi kastettiyse Allah ile arasında doğrulanır, hükümde doğrulanmaz; sebebini açıkladık. “Bu işten hürsün” veya “bugün bu işten hürsün” derse hükümde âzat olur; bir şeyde hür olan her şeyde hürdür, hürriyet bölünmez. {“Ey hür”, “ey atîk”} de açıktır, {ancak bunu ona ad yaparsa âzat olmaz}; yeniden âzat etmeyi kastetmesi hariçtir.
+k: Fetva metni akıllı ve ergin olmayı şart koşar; **çocuk, deli, baygın ve uyuyanın** âzadı geçerli değildir. Sarhoşun, zorlananın ve hastanınki geçerlidir.[^1]
+k: Züfer’e göre “ey mevlâm” sözü ikram içindir, **âzat etmez**. Cevabı: Sözün gerçek anlamıyla amel edilebiliyor.[^2]
+ky: رد 3/641 | ehliyet
+ky: هن 2/298 | Züfer
+bs: Bedenin bir yerini anmak
+p: قَالَ: (وَكَذَلِكَ إِضَافَةُ الْحُرِّيَّةِ إِلَى مَا يُعَبَّرُ بِهِ عَنِ الْبَدَنِ) وَهُوَ كَالطَّلَاقِ فِي التَّفْصِيلِ وَالْحُكْمِ وَالْخِلَافِ وَالْعِلَّةِ، وَلَوْ أَعْتَقَ جُزْءًا شَائِعًا كَالثُّلُثِ وَالرُّبُعِ عُتِقَ ذَلِكَ الْجُزْءُ عِنْدَ أَبِي حَنِيفَةَ وَيَسْعَى الْعَبْدُ فِي الْبَاقِي، وَعِنْدَهُمَا يُعْتَقُ كُلُّهُ عَلَى مَا نُبَيِّنُهُ، وَلَوْ قَالَ: بَعْضُكَ حُرٌّ أَوْ جُزْؤُكَ عُتِقَ كُلُّهُ عِنْدَهُمَا. وَعِنْدَ أَبِي حَنِيفَةَ يُؤْمَرُ بِالْبَيَانِ. وَلَوْ قَالَ: دَمُكَ حُرٌّ؛ فِيهِ رِوَايَتَانِ.
+p: وَعَنْ أَبِي يُوسُفَ لَوْ قَالَ لِأَمَتِهِ: فَرْجُكِ حُرٌّ مِنَ الْجِمَاعِ عُتِقَتْ، وَلَوْ قَالَ لِعَبْدِهِ: فَرْجُكَ حُرٌّ يُعْتَقُ، وَقِيلَ لَا يُعْتَقُ لِأَنَّ فَرْجَ الْمَرْأَةِ يُعَبَّرُ بِهِ عَنْ جَمِيعِ الْبَدَنِ لَا فَرْجَ الرَّجُلِ، قَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «لَعَنَ اللَّهُ الْفُرُوجَ عَلَى السُّرُوجِ» وَالْمُرَادُ النِّسَاءُ، وَفِي الِاسْتِ وَالدُّبُرِ، الْأَصَحُّ أَنَّهُ لَا يُعْتَقُ لِأَنَّهُ لَا يُعَبَّرُ بِهِ عَنِ الْبَدَنِ، وَفِي الْعِتْقِ رِوَايَتَانِ.
+t: Müellif dedi ki: {Hürriyeti bedeni anlatan şeye bağlaması da böyledir.} Ayrıntısı, hükmü, görüş ayrılığı ve sebebi talâk gibidir. Üçte bir ve dörtte bir gibi yayılmış bir parçasını âzat ederse Ebû Hanîfe’ye göre o parça âzat olur, köle kalanı için çalışır. İkisine göre bütünü âzat olur; açıklayacağız. “Bir kısmın hürdür” veya “parçan” derse ikisine göre bütünü âzat olur, Ebû Hanîfe’ye göre açıklaması emredilir. “Kanın hürdür” derse iki rivayet vardır.
+t: ¶Ebû Yûsuf’tan: Câriyesine, “Fercin birleşmeden hürdür” derse âzat olur. Kölesine, “Fercin hürdür” derse âzat olur; olmaz da denir, bütün beden kadının ferciyle anlatılır, erkeğinkiyle anlatılmaz. Hz. Peygamber, “Allah eyerlerin üstündeki ferclere lânet etsin” buyurdu, kadınlar kastedilmiştir. Makat anılırsa daha sahih görüşte âzat olmaz, bedeni anlatmaz. “Itk” sözünde de iki rivayet vardır.
+k: “Başın hürdür” ve “yüzün hürdür” sözleriyle köle âzat olur. **Bedeni anlatmayan** belirli bir organda, el ve ayak gibi, âzat olmaz; Şâfiî karşıdır.[^1]
+dk: Eyer hadisini, el-Hidâye’nin hadislerini araştıranlar **bulamamıştır**.[^2]
+ky: هن 2/297 | el ve ayak
+ky: عر 3/54 | eyer hadisi
+oz: Âzat, köleliği kaldıran ve teşvik edilen bir ibadettir.
+oz: Âzat edenin mâlik ve bağışa ehil olması gerekir.
+oz: “Hürsün”, “seni âzat ettim” gibi açık sözlerde niyet aranmaz.
+oz: “Bugün bu işten hürsün” diyenin kölesi hükümde bütünüyle hür olur.
+al: Köleme “sen hürsün” dedim, âzadı düşünmemiştim. | Âzat olmuştur; söz açıktır.
+al: Kölemin adı Hür’dür, “ey hür” diye çağırdım. | Âzat olmaz; yeniden âzadı kastetmedikçe.
+al: Falanın hatırı için köle âzat ettim. | Geçerlidir, ibadet sayılmaz.
+al: Komşumun kölesine “hürsün” dedim. | Âzat olmaz; mâlik değilsin.
+s: Âzat eden niçin bağışa ehil olmalıdır? | Âzat bağıştır | Satıştır | Borçtur | Cezadır || Çocuğun âzadı geçmez.
+s: “Bugün bu işten hürsün” niçin her işte hür kılar? | Hürriyet bölünmez | Gün uzundur | İş çoktur | Söz kapalıdır || Hüküm hâkim önünde böyledir.
+s: Can âzat etmek ile boyun çözmek nasıl ayrılır? | İkincisi bedele yardımdır | İkisi birdir | Birincisi borçtur | İkincisi satıştır || Hadis böyle ayırır.
+s: Âzadı yazıya geçirmek niçin iyidir? | İnkâr korkusunu giderir | Söz yetmez | Bedeli artırır | Farzdır || Şahit tutmak da böyledir.
+
+# 4-011
+## كِنَايَاتُ الْعِتْقِ وَمَا أُلْحِقَ بِالصَّرِيحِ | Kinaye sözler ve açık söze katılanlar
+g: “Seni sana sattım”, “üzerinde mülküm yok”, “bu benim oğlumdur” sözleriyle köle âzat olur mu?
+bs: Açık söze katılanlar ve kinayeler
+p: وَمِمَّا يُلْحَقُ بِالصَّرِيحِ قَوْلُهُ لِعَبْدِهِ: وَهَبْتُ لَكَ نَفْسَكَ، أَوْ بِعْتُكَ نَفْسَكَ فَإِنَّهُ يُعْتَقُ بِغَيْرِ نِيَّةٍ قَبِلَ الْعَبْدُ أَوْ لَمْ يَقْبَلْ، لِأَنَّ ذَلِكَ يَقْتَضِي زَوَالَ الْمِلْكِ إِلَى الْعَبْدِ فَيَزُولُ مِلْكُهُ بِإِزَالَتِهِ صَرِيحًا، فَلَمْ يَكُنْ صَرِيحًا فِي الْعِتْقِ لِأَنَّهُ لَيْسَ بِمَوْضُوعٍ لُغَةً، لَكِنَّهُ مُلْحَقٌ بِالصَّرِيحِ مِنْ حَيْثُ إِنَّهُ يَقَعُ بِغَيْرِ نِيَّةٍ،
+p: وَإِنَّمَا يَمْلِكُ الْعَبْدُ النَّفْسِيَّةَ دُونَ الْمَالِيَّةِ لِأَنَّهُ بِغَيْرِ عِوَضٍ فَيَكُونُ إِعْتَاقًا فَلَا يَحْتَاجُ إِلَى الْقَبُولِ، حَتَّى لَوْ قَالَ لَهُ: بِعْتُ مِنْكَ نَفْسَكَ بِكَذَا افْتَقَرَ إِلَى الْقَبُولِ لِمَكَانِ الْعِوَضِ. (وَالْكِنَايَاتُ تَحْتَاجُ إِلَى النِّيَّةِ) لِاحْتِمَالِ اللَّفْظِ الْعِتْقَ وَغَيْرَهُ فَلَا يَتَعَيَّنُ أَحَدُهُمَا إِلَّا بِالنِّيَّةِ كَمَا قُلْنَا فِي الطَّلَاقِ، (وَذَلِكَ مِثْلُ قَوْلِهِ: لَا مِلْكَ لِي عَلَيْكَ، وَلَا سَبِيلَ لِي عَلَيْكَ،
+p: وَلَا رِقَّ، وَخَرَجْتَ مِنْ مِلْكِي) لِأَنَّهُ يَحْتَمِلُ لَا مِلْكَ لِي عَلَيْكَ لِأَنِّي بِعْتُكَ أَوْ وَهَبْتُكَ، وَيَحْتَمِلُ لِأَنِّي أَعْتَقْتُكَ، وَكَذَا سَائِرُهَا فَاحْتَاجَ إِلَى النِّيَّةِ، وَكَذَا خَلَّيْتُ سَبِيلَكَ، وَلَا سَبِيلَ لِي عَلَيْكَ، لِأَنَّ نَفْيَ السَّبِيلِ يَكُونُ بِالْبَيْعِ وَيَكُونُ بِالْكِتَابَةِ وَيَكُونُ بِالْعِتْقِ فَلَا يَتَعَيَّنُ إِلَّا بِالنِّيَّةِ، (وَكَذَا لَوْ قَالَ لِأَمَتِهِ: أَطْلَقْتُكِ) لِأَنَّهُ بِمَعْنَى خَلَّيْتُ سَبِيلَكَ.
+t: Kölesine “Kendini sana hibe ettim” veya “kendini sana sattım” demesi açık söze katılır. Köle kabul etse de etmese de niyetsiz âzat olur; bu, mülkün köleye geçmesini gerektirir, efendinin açık gidermesiyle mülkü gider. Âzatta açık değildir, sözlükte bunun için konmamıştır; niyetsiz geçerli olması yönünden açığa katılmıştır.
+t: ¶Köle malî değere değil, kendi canına mâlik olur; karşılıksızdır, âzat etmek olur, kabule muhtaç değildir. “Kendini sana şu kadara sattım” derse karşılık bulunduğu için kabule muhtaçtır. {Kinayeler niyete muhtaçtır}; söz âzada da başkasına da ihtimallidir, biri ancak niyetle belirlenir, talâkta söylediğimiz gibi. {Bu, “Üzerinde mülküm yok”, “sana yolum yok”,}
+t: ¶{“köleliğin yok” ve “mülkümden çıktın” sözü gibidir.} “Seni sattığım veya hibe ettiğim için üzerinde mülküm yok” anlamına da, “âzat ettiğim için” anlamına da gelir; öbürleri de böyledir, niyete muhtaçtır. “Yolunu açtım” ve “sana yolum yok” da böyledir; yolun kalkması satışla, kitâbetle ve âzatla olur, niyetsiz belirlenmez. {Câriyesine “seni bıraktım” derse de böyledir}; “yolunu açtım” anlamındadır.
+k: Fetva metni “kendini sana sattım” sözüne **“şu kadara”** eklenirse kabulü şart koşar.[^1]
+ky: رد 3/644 | karşılıkla
+bs: Talâk sözüyle âzat olmaz
+p: (وَلَوْ قَالَ: طَلَّقْتُكِ لَا تُعْتَقُ وَإِنْ نَوَى) وَكَذَلِكَ سَائِرُ أَلْفَاظِ صَرِيحِ الطَّلَاقِ وَكِنَايَاتِهِ، لِأَنَّ مِلْكَ الْيَمِينِ أَقْوَى مِنْ مِلْكِ النِّكَاحِ، وَمَا يُزِيلُ الْأَقْوَى يُزِيلُ الْأَضْعَفَ بِطَرِيقِ الْأَوْلَى، أَمَّا مَا يَكُونُ مُزِيلًا لِلْأَضْعَفِ لَا يَلْزَمُ أَنْ يَكُونَ مُزِيلًا لِلْأَقْوَى، وَلِأَنَّ الْعِتْقَ إِثْبَاتٌ لِلْقُوَّةِ عَلَى مَا قَدَّمْنَاهُ، وَالطَّلَاقُ رَفْعُ الْقَيْدِ،
+p: وَبَيْنَ الْإِثْبَاتِ وَالرَّفْعِ تَضَادٌّ، وَلِأَنَّ صَرِيحَ الطَّلَاقِ وَكِنَايَاتِهِ مُسْتَعْمَلَةٌ لِحُرْمَةِ الْوَطْءِ، وَحُرْمَةُ الْوَطْءِ تُنَافِي النِّكَاحَ وَلَا تُنَافِي الْمَمْلُوكِيَّةَ فَلَا يَقَعُ كِنَايَةً عَنْهُ، وَلَوْ قَالَ لِأَمَتِهِ: أَنْتَ حُرٌّ أَوْ لِعَبْدِهِ: أَنْتِ حُرَّةٌ لَا تُعْتَقُ إِلَّا بِالنِّيَّةِ، لِأَنَّهُ لَيْسَ صَرِيحًا فِيهِ، وَلَوْ قَالَ: لَا حَقَّ لِي عَلَيْكَ يُعْتَقُ إِذَا نَوَى،
+p: رُوِيَ ذَلِكَ عَنْ أَبِي حَنِيفَةَ وَمُحَمَّدٍ، لِأَنَّ الْحَقَّ عِبَارَةٌ عَنِ الْمِلْكِ فَكَأَنَّهُ قَالَ: لَا مِلْكَ لِي عَلَيْكَ، وَلَوْ قَالَ: أَنْتَ لِلَّهِ، أَوْ جَعَلْتُكَ خَالِصًا لِلَّهِ، رُوِيَ عَنْ أَبِي حَنِيفَةَ أَنَّهُ لَا يُعْتَقُ لِأَنَّ الْأَشْيَاءَ كُلَّهَا لِلَّهِ تَعَالَى بِحُكْمِ التَّخْلِيقِ، وَعَنْهُمَا أَنَّهُ يُعْتَقُ لِأَنَّ الْخُلُوصَ لِلَّهِ تَعَالَى لَا يَتَحَقَّقُ إِلَّا بِالْعِتْقِ.
+t: {“Seni boşadım” derse niyet etse de âzat olmaz.} Talâkın bütün açık ve kinaye sözleri böyledir. Kölelik mülkü nikâh mülkünden kuvvetlidir. Kuvvetliyi gideren zayıfı öncelikle giderir; zayıfı giderenin kuvvetliyi gidermesi gerekmez. Âzat, önce söylediğimiz gibi kuvvet vermek, talâk bağı kaldırmaktır;
+t: ¶vermekle kaldırmak arasında zıtlık vardır. Talâkın açık ve kinaye sözleri birleşmenin haram olması için kullanılır; bu nikâha aykırıdır, memlûk olmaya aykırı değildir, ondan kinaye olmaz. Câriyesine “sen hürsün” sözünü erkek kipiyle, kölesine kadın kipiyle söylerse ancak niyetle âzat olur; bunda açık değildir. “Üzerinde hakkım yok” derse niyet edince âzat olur.
+t: ¶Bu, Ebû Hanîfe ve Muhammed’den rivayet edilir; hak mülkü anlatır, “üzerinde mülküm yok” demiş gibidir. “Sen Allah’ınsın” veya “seni Allah için hâlis kıldım” derse Ebû Hanîfe’den âzat olmayacağı rivayet edilir; yaratılış hükmüyle her şey Allah’ındır. İkisinden âzat olacağı nakledilir; Allah için hâlis olmak ancak âzatla gerçekleşir.
+k: **Şâfiî** niyet edince talâk sözüyle de âzat olacağını söyler; ona göre iki mülk birbirine uygundur, her ikisi de şarta bağlanabilir.[^1]
+kd: Kölesine kadın, câriyesine erkek kipiyle “hürsün” demeyi fetva metni **açık söz** sayar; niyet aramaz.[^2]
+ky: هن 2/299 | Şâfiî
+ky: رد 3/644 | erkek ve kadın kipi
+bs: “Bu oğlumdur” demek
+p: قَالَ: (وَإِنْ قَالَ هَذَا ابْنِي أَوْ أَبِي أَوْ أُمِّي عُتِقَ ‹سم›)، وَكَذَلِكَ قَوْلُهُ: هَذَا عَمِّيَ أَوْ خَالِي، ثُمَّ إِنْ كَانَ الْعَبْدُ يَصْلُحُ وَالِدًا أَوْ وَلَدًا وَهُوَ مَجْهُولُ النَّسَبِ يَثْبُتُ نَسَبُهُ أَيْضًا، لِأَنَّ لَهُ وَلَايَةَ الدَّعْوَةِ وَالْعَبْدُ مُحْتَاجٌ إِلَى النَّسَبِ فَيَثْبُتُ وَيُعْتَقُ بِالْإِجْمَاعِ،
+p: وَإِنْ كَانَ لَا يَصْلُحُ وَالِدًا فِي قَوْلِهِ هَذَا أَبِي بِأَنْ كَانَ أَصْغَرَ مِنْهُ، وَلَا وَلَدًا فِي قَوْلِهِ: هَذَا ابْنِي بِأَنْ كَانَ أَكْبَرَ مِنْهُ، أَوْ مُقَارَنَةَ - عَتَقَ أَيْضًا عَمَلًا بِمَجَازِ اللَّفْظِ وَهُوَ الْحُرِّيَّةُ عَلَيْهِ مِنْ حِينِ مَلَكَهُ وَلَا يَثْبُتُ النَّسَبُ لِتَعَذُّرِهِ.
+p: وَقَالَ أَبُو يُوسُفَ وَمُحَمَّدٌ: لَا يُعْتَقُ لِأَنَّهُ كَذِبٌ، فَصَارَ كَقَوْلِهِ أَعْتَقْتُكَ قَبْلَ أَنْ أُخْلَقَ. وَلِأَبِي حَنِيفَةَ أَنَّهُ إِنْ تَعَذَّرَ الْعَمَلُ بِحَقِيقَتِهِ أَمْكَنَ الْعَمَلُ بِمَجَازِهِ، لِأَنَّ الْحُرِّيَّةَ مُلَازِمَةٌ لِلْبُنُوَّةِ فِي الْمَمْلُوكِ، وَالْمُلَازَمَةُ مِنْ طَرِيقِ الْمَجَازِ تَحَرُّزًا عَنْ إِلْغَاءِ كَلَامِ الْعَاقِلِ، بِخِلَافِ مَا ذُكِرَ لِأَنَّهُ لَا وَجْهَ لِلْمَجَازِ فِيهِ فَتَعَيَّنَ الْإِلْغَاءُ،
+p: ثُمَّ قِيلَ لَا يُشْتَرَطُ تَصْدِيقُ الْعَبْدِ لِأَنَّ إِقْرَارَ الْمَالِكِ عَلَى مَمْلُوكِهِ يَصِحُّ مِنْ غَيْرِ تَصْدِيقِهِ، وَقِيلَ يُشْتَرَطُ التَّصْدِيقُ فِيمَا سِوَى دَعْوَةِ الْبُنُوَّةِ، لِأَنَّ غَيْرَ الْبُنُوَّةِ حَمْلُ النَّسَبِ عَلَى غَيْرِهِ فَيَكُونُ دَعْوَى عَلَى الْعَبْدِ يَلْزَمُهُ بَعْدَ الْحُرِّيَّةِ فَيُشْتَرَطُ تَصْدِيقُهُ، وَإِنْ كَانَ الْعَبْدُ مَعْرُوفَ النَّسَبِ لَا يَثْبُتُ نَسَبُهُ مِنْهُ لِلتَّعَذُّرِ، وَيُعْتَقُ عَمَلًا بِمَا ذَكَرْنَا مِنَ الْمَجَازِ.
+t: Müellif dedi ki: {“Bu oğlumdur”, “babamdır” veya “anamdır” derse âzat olur ‹سم›.} “Bu amcamdır” ve “dayımdır” da böyledir. Köle ona baba veya çocuk olabilecek yaştaysa ve nesebi bilinmiyorsa nesebi de sabit olur; onun iddia yetkisi vardır, köle de nesebe muhtaçtır. Nesep sabit olur ve icmâ ile âzat olur.
+t: ¶Olamayacak yaştaysa, “Bu babamdır” dediğinde ondan küçük, “Bu oğlumdur” dediğinde ondan büyük veya yaşıtsa yine âzat olur. Sözün mecazıyla amel edilir; bu, ona mâlik olduğu andan beri hür olmasıdır. Nesep mümkün olmadığı için sabit olmaz.
+t: ¶Ebû Yûsuf ve Muhammed der ki: Âzat olmaz; yalandır, “Seni ben yaratılmadan önce âzat ettim” sözü gibi olur. Ebû Hanîfe’nin delili şudur: Gerçek anlamıyla amel mümkün değilse mecazıyla mümkündür. Memlûkta oğulluk hürriyetten ayrılmaz; ayrılmazlık bir mecaz yoludur, akıllının sözü boşa çıkmasın diye buna gidilir. Anılan söz böyle değildir; onda mecaza yol yoktur, boş sayılması belirlenir.
+t: ¶Sonra, kölenin doğrulaması şart değildir denmiştir; mâlikin memlûku üzerine ikrarı onun doğrulaması olmadan sahihtir. Oğulluk iddiası dışında doğrulama şarttır da denmiştir; oğulluk dışındaki, nesebi başkasına yüklemektir, hürriyetten sonra köleye gereken bir iddia olur, doğrulaması şart olur. Kölenin nesebi biliniyorsa mümkün olmadığı için ondan sabit olmaz; söylediğimiz mecazla amel edilip âzat olur.
+k: **Harfler.** ‹سم› çocuğu veya babası olamayacak yaştakinin “bu oğlumdur” sözüyle âzat olması, ikisi âzat olmaz der: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: Fetva metni bu sözleri kinaye değil **açık** sayar; olamayacak yaşta da niyetsiz âzat eder.[^1]
+k: “Bu dedemdir” sözünde de ayrılık vardır; icmâ ile âzat olmaz da denir, çünkü bağ **baba aracılığıyla** kurulur ve baba sözde geçmez.[^2]
+ky: رد 3/646 | açık söz sayılması
+ky: هن 2/298 | dede
+bs: “Bu kardeşimdir” ve seslenme sözleri
+p: (وَلَوْ قَالَ: هَذَا أَخِي لَمْ يَعْتِقْ) فِي ظَاهِرِ الرِّوَايَةِ لِأَنَّهُ يُرَادُ بِهِ الْأَخُ فِي الدِّينِ عُرْفًا وَشَرْعًا، قَالَ تَعَالَى: ﴿إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ﴾، وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ أَنَّهُ يُعْتَقُ لِأَنَّ مِلْكَ الْأَخِ مُوجِبٌ لِلْعِتْقِ، وَالْأُخُوَّةُ عِنْدَ الْإِطْلَاقِ تَنْصَرِفُ إِلَى النَّسَبِ. (وَلَوْ قَالَ: يَا بُنَيَّ أَوْ يَا أَخِي لَمْ يَعْتِقْ) فِي ظَاهِرِ الرِّوَايَةِ.
+p: وَرَوَى الْحَسَنُ عَنْ أَبِي حَنِيفَةَ أَنَّهُ لَا يُعْتَقُ بِالنِّدَاءِ إِلَّا بِخَمْسَةِ أَلْفَاظٍ: يَا ابْنِي، يَا بِنْتِي، يَا عَتِيقُ، يَا حُرُّ، يَا مَوْلَايَ. وَقَالَ مُحَمَّدٌ فِي النَّوَادِرِ: لَا يُعْتَقُ إِلَّا بِالثَّلَاثَةِ الْأَخِيرَةِ، لِأَنَّ النِّدَاءَ وُضِعَ لِإِعْلَامِ الْمُنَادَى لَا لِتَحْقِيقِ مَعْنَى النِّدَاءِ فِي الْمُنَادَى حَتَّى يُقَالَ لِلْبَصِيرِ يَا أَعْمَى، وَلِلْأَبْيَضِ يَا أَسْوَدُ، إِلَّا فِيمَا تَعَارَفَ النَّاسُ إِثْبَاتُ الْعِتْقِ بِهِ وَهِيَ الْأَلْفَاظُ الثَّلَاثَةُ.
+p: وَلِأَبِي حَنِيفَةَ أَنَّهُ تَعَذَّرَ جَعْلُهُ إِعْلَامًا لِأَنَّ الْمَذْكُورَ لَيْسَ بِاسْمٍ لَهُ وَضْعًا فَجَعَلْنَاهُ لِإِثْبَاتِ مَعْنَى النِّدَاءِ فِي الْمُنَادَى وَهُوَ الْحُرِّيَّةُ صَوْنًا لِكَلَامِهِ عَنِ الْإِلْغَاءِ، وَلَوْ قَالَ لِعَبْدِهِ: هَذِهِ بِنْتِي، أَوْ لِأَمَتِهِ: هَذَا ابْنِي. عُتِقَ عِنْدَ أَبِي حَنِيفَةَ عَمَلًا بِالْإِشَارَةِ، وَقِيلَ لَا يُعْتَقُ لِأَنَّ الْإِشَارَةَ وَالتَّسْمِيَةَ اجْتَمَعَا فِي جِنْسَيْنِ فَكَانَتِ الْعِبْرَةُ لِلتَّسْمِيَةِ وَالْمُسَمَّى مَعْدُومٌ.
+t: {“Bu kardeşimdir” derse âzat olmaz}; zâhirü’r-rivâyedir. Bununla örfte ve şeriatta din kardeşi kastedilir; Allah Teâlâ, “Müminler ancak kardeştir” buyurur. Hasan, Ebû Hanîfe’den âzat olacağını rivayet eder; kardeşe mâlik olmak âzadı gerektirir, kardeşlik kayıtsız söylenince nesebe yorulur. {“Ey oğulcuğum” veya “ey kardeşim” derse âzat olmaz}; zâhirü’r-rivâyedir.
+t: ¶Hasan, Ebû Hanîfe’den seslenmeyle yalnız beş sözle âzat olacağını rivayet eder: “Ey oğlum”, “ey kızım”, “ey atîk”, “ey hür”, “ey mevlâm”. Muhammed en-Nevâdir’de yalnız son üçüyle âzat olacağını söyler. Seslenme, çağrılana duyurmak için konmuştur, anlamını onda gerçekleştirmek için değil; görene “ey kör”, beyaza “ey siyah” denebilir. İnsanların onunla âzadı yerleştirmeyi âdet edindiği sözler hariçtir, bunlar o üç sözdür.
+t: ¶Ebû Hanîfe’nin delili şudur: Söylenen onun konulmuş adı olmadığı için duyurma saymak mümkün değildir; seslenmenin anlamını çağrılanda yerleştirmek için saydık, bu hürriyettir, sözü boşa çıkmaktan korunur. Kölesine “bu kızımdır”, câriyesine “bu oğlumdur” derse Ebû Hanîfe’ye göre işaretle amel edilip âzat olur. Âzat olmaz da denir; işaret ile ad iki ayrı cinste birleşmiştir, itibar adadır, adlanan da yoktur.
+k: el-Hidâye “ey oğlum” ve “ey kardeşim” sözünde âzat olacağı rivayetini **şâz** sayar, güvenin zâhir rivayete olduğunu söyler.[^1]
+kd: “Bu amcamdır, dayımdır” âzat eder; **“bu kardeşimdir” etmez**, fetva metni nesep kardeşliğine niyet ederse âzat olacağını ekler. Kölesine “bu kızımdır” demekte de niyet arar.[^2]
+or: 49:10 | انما المؤمنون اخوة | “Kardeşim” sözünün din kardeşliğine yorulmasının dayanağıdır.
+ky: هن 2/298 | şâz rivayet
+ky: رد 3/647 | kardeş ve kız sözü
+bs: Benzetme, istisna ve “sultan” sözü
+p: (وَلَوْ قَالَ: أَنْتَ مِثْلُ الْحُرِّ لَمْ يَعْتِقْ) لِأَنَّ هَذَا اللَّفْظَ يُرَادُ بِهِ الْمُشَارَكَةُ فِي بَعْضِ الْمَعَانِي عُرْفًا وَقَدْ وُجِدَ فَلَا يُعْتَقُ بِالشَّكِّ. وَقَالَ بَعْضُ الْمَشَايِخِ: يُعْتَقُ إِذَا نَوَى كَقَوْلِهِ لِامْرَأَتِهِ: أَنْتِ مِثْلُ امْرَأَةِ فُلَانٍ - وَفُلَانٌ قَدْ آلَى مِنِ امْرَأَتِهِ - إِنْ نَوَى الْإِيلَاءَ يَصِيرُ مُولِيًا.
+p: (وَلَوْ قَالَ: مَا أَنْتَ إِلَّا حُرٌّ عَتَقَ) لِأَنَّ هَذَا إِثْبَاتٌ مِنَ النَّفْيِ فَهُوَ أَبْلَغُ فِي التَّأْكِيدِ كَلَفْظَةِ الشَّهَادَةِ، (وَلَوْ قَالَ: لَا سُلْطَانَ لِي عَلَيْكَ لَمْ يَعْتِقْ وَإِنْ نَوَى) لِأَنَّ السُّلْطَانَ عِبَارَةٌ عَنِ الْيَدِ، فَصَارَ كَأَنَّهُ قَالَ: لَا يَدَ لِي عَلَيْكَ وَنَوَى لَا يَعْتِقُ، لِأَنَّ نَفْيَ الْيَدِ الْمُفْرَدَةِ بِالْكِتَابَةِ لَا بِالْعِتْقِ، (وَعِتْقُ الْمُكْرَهِ وَالسَّكْرَانِ وَاقِعٌ) لِمَا مَرَّ فِي الطَّلَاقِ.
+t: {“Sen hür gibisin” derse âzat olmaz}; bununla örfte bazı anlamlarda ortaklık kastedilir, bu da vardır, şüpheyle âzat olmaz. Bazı hocalar, niyet ederse âzat olur dedi; karısına “Falanın karısı gibisin” demesi gibidir, falan karısına îlâ yapmışsa ve bunu kastederse îlâ yapmış olur.
+t: ¶{“Sen ancak hürsün” derse âzat olur}; bu, olumsuzdan sonra ispattır, şahadet sözünde olduğu gibi pekiştirmede daha ileridir. {“Üzerinde sultanım yok” derse niyet etse de âzat olmaz}; sultan el altında bulundurmadır, “üzerinde elim yok” demiş gibidir, niyet etse de âzat olmaz, yalnız elin kalkması kitâbetle olur, âzatla değil. {Zorlananın ve sarhoşun âzadı geçerlidir}; sebebi talâkta geçti.
+k: “Sultanım yok” ile “yolum yok” ayrılır: Efendinin mükâtebinde **yolu** vardır, eli yoktur; yolun bütünüyle kalkması mülkün kalkmasıdır.[^1]
+kd: “Sultanım yok” sözünde fetva metni **niyetle âzat olacağının** tercih edildiğini aktarır; “hür gibisin” sözünde de niyetle âzat olacağını söyler.[^2]
+tb: Hangi söz nasıl âzat eder?
+| Söz | Hüküm |
+| Hürsün, seni âzat ettim | Niyetsiz |
+| Kendini sana hibe ettim | Niyetsiz, kabulsüz |
+| Kendini sana şu kadara sattım | Kabulle |
+| Üzerinde mülküm yok | Niyetle |
+| Bu oğlumdur | Niyetsiz |
+| Seni boşadım | Niyetle de olmaz |
+| Bu kardeşimdir | Olmaz |
+ky: هن 2/297 | yol ve sultan
+ky: رد 3/648 | sultan sözü
+oz: Kinaye sözler ancak niyetle âzat eder.
+oz: Talâk sözüyle âzat olmaz, âzat sözü ise talâk için kinaye olabilir.
+oz: “Bu oğlumdur” sözü Ebû Hanîfe’ye göre yaşı uygun olmayanda da âzat eder.
+oz: “Kardeşimdir” ve “hür gibisin” sözleri metne göre âzat etmez.
+al: Kölem benden yaşlı, “bu oğlumdur” dedim. | Ebû Hanîfe’ye göre âzat olur, ikisine göre olmaz.
+al: Câriyeme “seni boşadım” dedim, âzadı kastettim. | Âzat olmaz.
+al: Köleme “üzerinde mülküm yok” dedim. | Âzadı kastettiysen âzat olur.
+al: Köleme “ey kardeşim” dedim. | Âzat olmaz.
+s: Talâk sözü niçin âzat etmez? | Zayıfı gideren kuvvetliyi gidermez | Söz kısadır | Kadın yoktur | Şahit gerekir || Kölelik mülkü daha kuvvetlidir.
+s: Ebû Hanîfe olamayacak yaştakini niçin âzat eder? | Sözü mecaza yorar | Nesebi sabit görür | Yaşa bakmaz | Şahit bulur || Oğulluk memlûkta hürriyetten ayrılmaz.
+s: “Üzerinde mülküm yok” niçin niyet ister? | Satmış da olabilir | Söz yanlıştır | Köle duymaz | Mülk bölünür || Söz iki anlama gelir.
+s: “Kendini sana sattım, şu kadara” niçin kabul ister? | Karşılık vardır | Köle yaşlıdır | Söz kapalıdır | Bedel azdır || Karşılıksızda kabul aranmaz.
+
+# 4-012
+## مِلْكُ ذِي الرَّحِمِ الْمَحْرَمِ وَعِتْقُ الْحَمْلِ | Mahrem yakına mâlik olmak ve karındaki çocuk
+g: Babasını veya kardeşini satın alan ona mâlik kalabilir mi? Câriyenin çocuğu ne zaman hür olur?
+bs: Mahrem akrabaya mâlik olan
+p: فَصْلٌ (وَمَنْ مَلَكَ ذَا رَحِمِ مَحْرَمٍ مِنْهُ عَتَقَ عَلَيْهِ وَلَوْ كَانَ الْمَالِكُ صَبِيًّا أَوْ مَجْنُونًا) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ مَلَكَ ذَا رَحِمٍ مَحْرَمٍ مِنْهُ فَهُوَ حُرٌّ»، وَفِي رِوَايَةٍ: عَتَقَ عَلَيْهِ، فَيَنْتَظِمُ الصَّغِيرَ وَالْكَبِيرَ وَالْعَاقِلَ وَالْمَجْنُونَ وَالْمُسْلِمَ وَالْكَافِرَ عَمَلًا بِعُمُومِ كَلِمَةِ مَنْ وَلِأَنَّهُ تَعَلَّقَ بِهِ حَقُّ الْعِبَادِ وَهُمُ الْأَقْرِبَاءُ،
+p: فَيَدْخُلُ فِيهِ الصَّغِيرُ وَالْمَجْنُونُ كَالنَّفَقَاتِ وَضَمَانِ الْمُتْلَفَاتِ، وَيَدْخُلُ فِيهِ كُلُّ ذِي رَحِمِ مَحْرَمٍ وِلَادٌ وَغَيْرُهُ كَالْإِخْوَةِ وَبَنِيهِمْ وَالْأَعْمَامِ وَالْعَمَّاتِ وَالْأَخْوَالِ وَالْخَالَاتِ عَمَلًا بِالْإِطْلَاقِ، وَذُو الرَّحِمِ الْمَحْرَمِ كُلُّ شَخْصَيْنِ يُدْلِيَانِ إِلَى أَصْلٍ وَاحِدٍ بِلَا وَاسِطَةٍ كَالْأَخَوَيْنِ.
+p: أَوْ أَحَدُهُمَا بِوَاسِطَةٍ وَالْآخَرُ بِغَيْرِ وَاسِطَةٍ كَالْعَمِّ وَابْنِ الْأَخِ إِلَى الْجَدِّ، وَلَا يَعْتِقُ بِالْمِلْكِ ذُو رَحِمٍ غَيْرُ مَحْرَمٍ، كَبَنِي الْأَعْمَامِ وَالْأَخْوَالِ وَبَنِي الْعَمَّاتِ وَالْخَالَاتِ، وَلَا مَحْرَمٌ غَيْرُ ذِي رَحِمٍ كَالْمُحَرَّمَاتِ بَالصِّهْرِيَّةِ وَالرَّضَاعِ، لِأَنَّ الْعِتْقَ بِدُونِ الْإِعْتَاقِ ضَرَرٌ إِلَّا أَنَّا خَالَفْنَاهُ فِي الرَّحِمِ الْمَحْرَمِ بِالنَّصِّ فَبَقِيَ الْبَاقِي عَلَى الْأَصْلِ.
+p: قَالَ: (وَالْمُكَاتَبُ يَتَكَاتَبُ عَلَيْهِ قَرَابَةُ الْوِلَادِ لَا غَيْرُ ‹سم›)، وَقَالَا: يَتَكَاتَبُ عَلَيْهِ الْأَخُ وَمَنْ فِي مَعْنَاهُ وَهُوَ رِوَايَةٌ عَنْ أَبِي حَنِيفَةَ، لِأَنَّهُ لَوْ كَانَ حُرًّا عَتَقَ عَلَيْهِ، فَإِذَا كَانَ مُكَاتَبًا يَتَكَاتَبُ عَلَيْهِ كَقَرَابَةِ الْوِلَادِ. وَلَهُ أَنَّ مِلْكَ الْمُكَاتَبِ نَاقِصٌ حَتَّى لَا يَقْدِرَ عَلَى الْإِعْتَاقِ. وَالْوُجُوبُ عِنْدَ الْقُدْرَةِ، وَقَرَابَةُ الْوِلَادِ الْعِتْقُ فِيهِمْ مِنْ مَقَاصِدِ الْكِتَابَةِ، فَامْتَنَعَ الْبَيْعُ تَحْصِيلًا لِمَقْصُودِ الْكِتَابَةِ.
+p: أَمَّا حُرِّيَّةُ الْأَخِ وَالْعَمِّ لَيْسَتْ مِنْ مَقْصُودِ الْكِتَابَةِ فَلَا يَظْهَرُ فِيهِمَا. قَالَ: (وَمَنْ أَعْتَقَ عَبْدَهُ لِلصَّنَمِ أَوْ لِلشَّيْطَانِ عَتَقَ وَكَانَ عَاصِيًا) لِصُدُورِ الْإِعْتَاقِ مِنْ أَهْلِهِ مُضَافًا إِلَى مَحَلِّهِ عَنْ وَلَايَةٍ، وَلِأَنَّ قَوْلَهُ: أَنْتَ حُرٌّ صَرِيحٌ فِي الْعِتْقِ فَيَقَعُ، وَيَلْغُو قَوْلُهُ لِلصَّنَمِ أَوْ لِلشَّيْطَانِ وَيَكُونُ عَاصِيًا، لِأَنَّ ذَلِكَ مِنْ فِعْلِ الْكَفَرَةِ وَعَبَدَةِ الْأَصْنَامِ.
+t: Fasıl. {Kendisine mahrem olan yakınına mâlik olanın yanında o âzat olur, mâlik çocuk veya deli olsa da.} Hz. Peygamber, “Mahrem yakınına mâlik olanın yanında o hürdür” buyurdu, bir rivayette “onun üzerine âzat olur” denir. Küçüğü, büyüğü, akıllıyı, deliyi, Müslümanı ve kâfiri kapsar; “kim” sözünün geneliyle amel edilir. Bununla kul hakkı da ilgilidir, bunlar akrabadır;
+t: ¶nafakalarda ve telef edilenlerin tazmininde olduğu gibi küçük ve deli buna girer. Söz kayıtsız olduğu için doğum yoluyla olsun olmasın her mahrem yakın girer: kardeşler ve çocukları, amcalar, halalar, dayılar, teyzeler gibi. Mahrem yakın, aracısız bir asla bağlanan iki kişidir, iki kardeş gibi;
+t: ¶yahut biri aracıyla, öbürü aracısız dedeye bağlanandır, amca ile kardeş oğlu gibi. Mahrem olmayan akraba mâlik olmakla âzat olmaz, amca, dayı, hala ve teyze çocukları gibi. Akraba olmayan mahrem de âzat olmaz, evlilik ve süt emmeyle haram olanlar gibi. Âzat etmeden âzat olmak zarardır; biz mahrem yakında nas sebebiyle bundan ayrıldık, kalanı asıl üzere kaldı.
+t: ¶Müellif dedi ki: {Mükâtebin yanında yalnız doğum yoluyla akrabası mükâteb olur ‹سم›.} İkisi der ki: Kardeşi ve onun hükmündekiler de olur; Ebû Hanîfe’den de bir rivayettir. Hür olsaydı yanında âzat olurdu, mükâteb olunca doğum akrabalığı gibi mükâteb olur. Ebû Hanîfe’nin delili şudur: Mükâtebin mülkü eksiktir, âzat etmeye gücü yetmez, gerekme güç yetirince olur. Doğum akrabalarının âzadı kitâbetin maksatlarındandır; maksat elde edilsin diye satışları engellenir.
+t: ¶Kardeşin ve amcanın hürriyeti kitâbetin maksadı değildir, onlarda ortaya çıkmaz. Müellif dedi ki: {Kölesini put veya şeytan için âzat ederse köle âzat olur, kendisi âsi olur.} Âzat, ehlinden, yerine bağlı olarak, yetkiyle çıkmıştır; “sen hürsün” sözü âzatta açıktır, geçerli olur. “Put için”, “şeytan için” sözü boştur; âsi olur, bu kâfirlerin ve puta tapanların işidir.
+k: **Harfler.** ‹سم› kardeşin mükâtebe bağlı olarak mükâteb olmaması, ikisi olacağını söyler: **Ebû Yûsuf ile Muhammed** ayrılır.
+k: **Şâfiî** yalnız usûl ve fürûda âzat olacağını söyler; mâlikin rızası olmadan âzat olmak kıyasa aykırıdır, kardeşlik doğum yakınlığından aşağıdadır.[^1]
+k: Hisseye mâlik olmak da böyledir: Mahrem yakının **bir payına** mâlik olanın yanında Ebû Hanîfe’ye göre o pay kadarı âzat olur.[^2]
+dk: Bu hadis Semüre’den ve İbn Ömer’den rivayet edilir. **Buhârî sahih görmemiş**, bazıları münker demiştir; İbn Hazm ve başkaları İbn Ömer rivayetini sahih sayar. Kitaptaki lafızla İmam Muhammed el-Asl’da Âişe’den nakleder.[^3][^4]
+hd: ibnmajah | مَنْ مَلَكَ ذَا رَحِمٍ مَحْرَمٍ فَهُوَ حُرٌّ | Mahrem yakının mâlik olmakla âzat olduğunun delilidir.
+ky: هن 2/299 | Şâfiî
+ky: رد 3/649 | pay
+ky: عر 3/110 | hadise itiraz
+ky: عر 3/111 | sahih sayanlar
+bs: Gebe câriyenin ve karnındakinin âzadı
+p: قَالَ: (وَمَنْ أَعْتَقَ حَامِلًا عَتَقَ حَمْلُهَا مَعَهَا) لِأَنَّهُ مُتَّصِلٌ بِهَا فَصَارَ كَبَعْضِ أَجْزَائِهَا، وَلَيْسَ الْقَبْضُ وَالتَّسْلِيمُ فِيهِ شَرْطًا فَيَصِحُّ، بِخِلَافِ الْبَيْعِ وَالْهِبَةِ حَيْثُ لَا يَصِحُّ لِاشْتِرَاطِ الْقَبْضِ أَوِ الْقُدْرَةِ عَلَيْهِ،
+p: (وَإِنْ أَعْتَقَ حَمْلَهَا عَتَقَ خَاصَّةً) لِأَنَّ الْعِتْقَ لَمْ يَرِدْ عَلَيْهَا لِتُعْتَقَ أَصَالَةً وَلَا تُعْتَقُ تَبَعًا لِأَنَّهَا أَصْلٌ، وَلَوْ أَعْتَقَهُ عَلَى مَالٍ عَتَقَ وَبَطَلَ الْمَالُ، لِأَنَّ الْمَالَ لَا يَلْزَمُ الْحَمْلَ لِأَنَّهُ لَا وَلَايَةَ لَهُ وَلَا عَلَيْهِ، وَلَا يَلْزَمُ الْأُمَّ لِعَدَمِ الْتِزَامِهَا، ثُمَّ إِنَّمَا يُعْرَفُ قِيَامُ الْحَمْلِ وَقْتَ الْعِتْقِ إِذَا جَاءَتْ بِهِ لِأَقَلَّ مِنْ سِتَّةِ أَشْهُرٍ مِنْ يَوْمِ الْعِتْقِ لِمَا عُرِفَ.
+t: Müellif dedi ki: {Gebe câriyeyi âzat ederse karnındaki de onunla âzat olur}; ona bitişiktir, bir parçası gibi olur. Bunda teslim almak ve teslim şart değildir, sahih olur. Satış ve hibe böyle değildir; teslim almak veya buna güç yetirmek şart olduğu için sahih olmaz.
+t: ¶{Karnındakini âzat ederse yalnız o âzat olur}; âzat câriyeye asıl olarak yöneltilmemiştir, asıl olduğu için bağlı olarak da âzat olmaz. Karnındakini mal karşılığı âzat ederse âzat olur, mal düşer; mal çocuğa gerekmez, kimsenin onun üzerine velâyeti yoktur, anneye de gerekmez, üstlenmemiştir. Âzat vaktinde gebeliğin varlığı, o günden altı aydan azda doğurmasıyla bilinir; sebebi bilinir.
+k: Karnındakini mal karşılığı âzatta mal düşerse de fetva metni **annenin kabulünü** âzat için şart koşar.[^1]
+k: Yalnız karnındaki âzat edildikten sonra câriyenin **satışı câiz değil**, hibesi câizdir.[^1]
+ky: رد 3/653 | annenin kabulü
+bs: Çocuk anneye bağlıdır
+p: قَالَ: (وَالْوَلَدُ يَتْبَعُ الْأُمَّ فِي الْحُرِّيَّةِ وَالرِّقِّ وَالتَّدْبِيرِ) لِأَنَّ جَانِبَ الْأُمِّ رَاجِحٌ اعْتِبَارًا لِلْحَضَانَةِ، (وَوَلَدُ الْأَمَةِ مِنْ مَوْلَاهَا حُرٌّ) لِأَنَّهُ انْخَلَقَ مِنْ مَائِهِ وَقَدِ انْعَلَقَ عَلَى مِلْكِهِ فَيَعْتِقُ عَلَيْهِ.
+p: (وَوَلَدُ الْمَغْرُورِ حُرٌّ بِالْقِيمَةِ) وَهُوَ مَا إِذَا تَزَوَّجَ حُرٌّ امْرَأَةً عَلَى أَنَّهَا حُرَّةٌ فَإِذَا هِيَ أَمَةٌ، فَأَوْلَادُهُ مِنْهَا أَحْرَارٌ وَعَلَيْهِ قِيمَتُهُمْ لِمَوْلَاهَا، عَلَى ذَلِكَ إِجْمَاعُ الصَّحَابَةِ، وَلَوْ كَانَ الْمَغْرُورُ مُكَاتَبًا أَوْ مُدَبَّرًا أَوْ عَبْدًا فَكَذَلِكَ عِنْدَ مُحَمَّدٍ، لِأَنَّ مَا نُقِلَ مِنْ إِجْمَاعِ الصَّحَابَةِ لَا يُفَصِّلُ، وَقَالَ:
+p: أَوْلَادُهُمْ أَرِقَّاءُ لِحُصُولِهِمْ بَيْنَ رَقِيقَيْنِ فَلَا وَجْهَ إِلَى حُرِّيَّتِهِمْ، بِخِلَافِ الْأَبِ الْحُرِّ فَإِنَّهُ أَمْكَنَ جَعْلُ الْوَلَدِ حُرًّا تَبَعًا لِأَبِيهِ، وَإِجْمَاعُ الصَّحَابَةِ لَمْ يَرِدْ قَوْلًا بَلْ حَكَمُوا بِذَلِكَ فِي صُورَةٍ كَانَ الْأَبُ حُرًّا فَلَا يُقَاسُ عَلَيْهِ، وَلِأَنَّ الْعَبْدَ لَا يُعَيَّرُ بِكَوْنِ وَلَدِهِ عَبْدًا وَالْحُرُّ يُعَيَّرُ فَافْتَرَقَا. قَالَ:
+t: Müellif dedi ki: {Çocuk hürlükte, kölelikte ve tedbîrde anneye bağlıdır}; annenin tarafı, bakım hakkına bakılarak üstündür. {Câriyenin efendisinden olan çocuğu hürdür}; onun suyundan yaratılmış, onun mülkünde gebe kalınmıştır, yanında âzat olur.
+t: ¶{Aldatılanın çocuğu kıymetiyle hürdür.} Bir hür, bir kadınla hür diye evlenir, sonra câriye çıkar; ondan olan çocukları hürdür, değerlerini kadının efendisine öder, sahâbenin icmâı bunadır. Aldatılan mükâteb, müdebber veya köle ise Muhammed’e göre yine böyledir; sahâbeden nakledilen icmâ ayırmaz. İkisi der ki:
+t: ¶Çocukları köledir; iki kölenin arasında olmuştur, hürriyetlerine yol yoktur. Hür baba böyle değildir; çocuğu babasına bağlayıp hür saymak mümkün oldu. Sahâbenin icmâı söz olarak gelmemiştir, babanın hür olduğu bir durumda böyle hükmetmişlerdir, ona kıyas edilmez. Köle, çocuğunun köle olmasıyla ayıplanmaz, hür ayıplanır, ikisi ayrıldı.
+k: Câriyenin **kocasından** olan çocuğu câriyenin efendisinindir; koca buna razı olmuştur. Aldatılan razı olmadığı için ayrılır.[^1]
+k: Çocuk nesepte **babaya** bağlıdır: Hâşimî biri câriyeyle evlenirse çocuk babası gibi Hâşimî, annesi gibi köle olur.[^2]
+k: Aldatılan hakkında Ömer, Osman ve Ali’den nakil vardır; **karşı çıkan bilinmediği** için icmâ denmiştir.[^3]
+tb: Câriyenin çocuğu
+| Baba | Çocuk |
+| Efendisi | Hür |
+| Kocası | Annesinin efendisinin kölesi |
+| Aldatılan hür | Hür, baba değerini öder |
+| Aldatılan köle | Ebû Hanîfe ve Ebû Yûsuf’a göre köle, Muhammed’e göre hür |
+ky: هن 2/301 | kocadan olan çocuk
+ky: رد 3/656 | nesep
+ky: عر 3/112 | icmâ
+oz: Mahrem yakınına mâlik olanın yanında o hemen âzat olur.
+oz: Amca çocuğu, süt kardeş ve kayınvalide mâlik olmakla âzat olmaz.
+oz: Câriyeyi âzat etmek karnındakini de âzat eder, tersi olmaz.
+oz: Çocuk hürlük ve kölelikte annesine bağlıdır.
+al: Köle olan teyzemi satın aldım. | Hemen âzat olur; mahrem yakındır.
+al: Köle olan amcamın oğlunu satın aldım. | Âzat olmaz; mahrem değildir.
+al: Süt kardeşime mâlik oldum. | Âzat olmaz; akraba değildir.
+al: Câriyemin yalnız karnındakini âzat ettim. | Yalnız o âzat olur.
+s: Çocuğa miras kalan mahrem yakın niçin âzat olur? | Akraba hakkıdır, nafaka gibidir | Çocuk istemiştir | Velisi âzat eder | Kadı hükmeder || Mâlikin ergin olması aranmaz.
+s: Karnındakini âzat niçin annesine geçmez? | Anne asıldır | Söz kapalıdır | Çocuk ölüdür | Mal düşer || Asıl, bağlı olana uymaz.
+s: Aldatılanın çocuğu niçin hürdür? | Baba kölelik için razı olmamıştır | Anne hürdür | Efendi ister | Bedel azdır || Değerini öder.
+s: Süt kardeş niçin âzat olmaz? | Akrabalık yoktur | Uzaktadır | Yaşlıdır | Mirasçıdır || Nas mahrem yakın hakkındadır.
 
