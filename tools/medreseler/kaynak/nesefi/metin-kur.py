@@ -12,7 +12,7 @@ def indir():
 HR='[\u0610-\u061a\u064b-\u065f\u0670\u0640\u06d6-\u06ed\u08d3-\u08ff]'
 def isk(t):
     """iskelet: hareke, elif, hemze ve yazım farkı atılır; mushaf hattı ile imlâ hattı buluşur"""
-    t=re.sub(HR,'',t);t=re.sub('[أإآٱاءىيئؤوﻻ]','',t).replace('ة','ت');return re.sub('[^\u0621-\u064a]','',t)
+    t=re.sub(HR,'',t).replace('الليل','اليل');t=re.sub('[أإآٱاءىيئؤوﻻ]','',t).replace('ة','ت');return re.sub('[^\u0621-\u064a]','',t)
 def nz(t):
     t=re.sub(HR,'',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه').replace('ؤ','و').replace('ئ','ي').replace('ء','');return re.findall('[\u0621-\u064a]+',t)
 def ham(k):
@@ -77,13 +77,16 @@ def parcala(P,en=62):
     if len(S)>1 and len(S[-1].split())<9:z=S.pop();S[-1]+=' '+z
     return S
 def kur(s):
-    G=[];son=1
-    for a,b,t in bloklar(s):
-        W=kelimeler(s,a,b);i=0;akt=a;cur=[];P=[];lo=a;hi=a
-        T=re.split(r'\{ ?(.*?) ?\}',re.sub(r'\} ?\{','} {',t))
-        def ekle():
-            if P:G.append((lo,hi,P[:]))
-            P.clear()
+    """sûre tek akış olarak okunur; blok başlıkları yalnız kaymayı düzeltir (altafsir'in bazı bloklarında âyet numarası kayık, lafız ﴿…﴾ içindedir)"""
+    G=[];B=bloklar(s);son=max(mushaf(s));W=kelimeler(s,1,son);BAS={}
+    for k,w in enumerate(W):BAS.setdefault(w[0],k)
+    i=0;P=[];lo=hi=B[0][0]
+    def ekle():
+        if P:G.append((lo,hi,P[:]))
+        P.clear()
+    for a,b,t in B:
+        if i>BAS.get(b+1,len(W)):i=BAS[a]
+        T=re.split(r'\{ ?(.*?) ?\}',re.sub(r'\} ?\{','} {',re.sub('﴿([^﴿﴾{}]*)﴾',r'{\1}',t)))
         for j,x in enumerate(T):
             x=x.strip()
             if not x:continue
@@ -92,25 +95,26 @@ def kur(s):
                 if P and P[-1][0]=='m':P[-1]=('m',P[-1][1]+' '+x)
                 else:P.append(('m',x))
                 continue
-            L=[isk(w) for w in x.replace('*',' ').split()];L=[w for w in L if w];p=-1
+            L=[isk(w) for w in x.replace('*',' ').split() if isk(w) or re.search('[\u0621-\u064a]{2}',w)];p=-1
             sonra=T[j+1].strip() if j+1<len(T) else '';once=T[j-1].strip() if j else ''
-            kay=re.match(r'[\[(]',sonra) or re.search(r'(قوله|كقوله|لقوله|بقوله|وقوله|تعالى|تعالى:|قوله:|قال:|يقال)\s*:?$',once)
-            if L and not(kay and len(L)<3 and i==0 and False):
-                p=bul(W,i,L,60 if len(L)>1 else 14)
+            kay=re.match(r'[\[(]',sonra) or re.search(r'(قوله|كقوله|لقوله|بقوله|وقوله|تعالى|تعالى:|قوله:|قال:|يقال|قرأ|أو|على)\s*:?$',once)
+            if L:
+                p=bul(W,i,L,70 if len(L)>2 else 45 if len(L)>1 else 14)
                 if kay and p>i+3:p=-1
+                if p<0 and i<BAS[a] and not kay:p=bul(W,BAS[a],L,30)
             if p<0:
                 y='﴿'+x+'﴾'
                 if P and P[-1][0]=='m':P[-1]=('m',P[-1][1]+' '+y)
                 else:P.append(('m',y))
                 continue
             f,l=W[p][0],W[p+len(L)-1][0]
-            if f>hi:
+            if f>hi or not G and not any(q[0]=='k' for q in P) and f>hi:
                 if P:ekle();lo=hi+1
                 hi=f
             if l>hi:hi=l
             i=p+len(L);P.append(('k',x))
-        if hi<b:hi=b
-        ekle()
+    if hi<son:hi=son
+    ekle()
     return G
 def karsilastir(s,G):
     """esas metin ile öbür nüshalar arasındaki kelime farkları"""

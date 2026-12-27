@@ -1,8 +1,9 @@
 """Bir kitabın kaynaklarında arama: KAY=<klasör> python3 tools/medreseler/kaynak/serh-ara.py "anahtar|ibare1.*ibare2|adet|önce|sonra" …   (harekesiz, hemzesiz; ه = ة, ي = ى)
 Sayfa okuma: "anahtar|s 1/42". Kaynaklar $KAY/<anahtar>.txt: OpenITI metni veya aynı biçimde kaydedilmiş Şâmile sayfaları (her sayfanın SONUNDA PageV01P042)."""
-import sys,re,os,pickle
+import sys,re,os,pickle,functools
 D=os.environ.get('KAY','/home/claude/kay')+'/'
 def nz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه').replace('ﷺ','');return ' '.join(re.findall('[\u0621-\u064a]+',t))
+@functools.lru_cache(None)
 def yukle(k):
     p=D+k+'.ara.pkl'
     if os.path.exists(p):return pickle.load(open(p,'rb'))

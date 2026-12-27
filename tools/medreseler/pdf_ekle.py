@@ -51,6 +51,20 @@ P={
 'teyshallak':('20190720_201907',[['','تيسير الخلاق فتوك.pdf',22524217]]),
 'sulemulum':('sullam_al-uloom',[['Lahor taşbaskısı','سلم العلوم_text.pdf',30880704]]),
 'emsiletas':('amthilahtasrifiah',[['','amthilahtasrifiah.pdf',1363359]]),
+# — 4. tur (27 Aralık 2026: yeni medreseler ve eksik kitaplar; dosya adı ve boyutu archive.org kaydından) —
+'ravza':('nozhatalkhter',[['1. cilt, Nüzhetü’l-hâtır şerhiyle','nka1.pdf',6510206],['2. cilt','nka2.pdf',7603881]]),
+'muharrerh':('20200409_2',[['Suudi Vakıflar baskısı','المحرر في الحديث ط الأوقاف السعودية.pdf',9524870]]),
+'tedmuriyye':('resta',[['','01.pdf',4930537]]),
+'tehzib':('tahdeeb-almanti9',[['Kelâm kısmıyla','tahdeeb-almanti9.pdf',2757374]]),
+'tahliye':('Mohali3131984_yahoo_201703',[['','كتاب التحلية والترغيب فى التربية والتهذيب.pdf',4515412]]),
+'fusulfik':('AAlexandrina-152015',[['','152015_الفصول_الفكرية_للمكاتب_المصرية.pdf',4652726]]),
+'bacurimetin':('01-3.-.',[['','01-3. رسالة التوحيد - الباجوري.pdf',4957012]]),
+'asimiyye':('tuhfat.al-huquam',[['Metin','tuhfat.pdf',3324995]]),
+'idae':('idhaat.a-dojuna',[['Metin','idhaat.pdf',8996212]]),
+'izziyye':('3zeya',[['Metin','3zeya.pdf',3017464]]),
+'ramazanef':('mecmuaseniyye',[['Ramazan Efendi, Kestelî ve Hayâlî bir arada','المجموعة_السنية_على_شرح_العقائد_النسفية.pdf',46654998]]),
+'husamkati':('20230926_20230926_0914',[['','شرح حسام كاتي على الإيساغوجي.pdf',7924992]]),
+'semsiyye':('zulhusnimatresat93_yahoo_O',[['Metin','متن الرسالة الشمسية في القواعد المنطقية.o.pdf',849258]]),
 }
 f='data/ihtisas/kitap-pdf.json';ham=open(f,encoding='utf8').read();j=json.loads(ham)
 for k,(ia,c) in P.items(): j['k']['mds:'+k]={'k':'ia','ia':ia,'c':[[a,b,max(1,s//1024)] for a,b,s in c]}

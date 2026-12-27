@@ -32,9 +32,9 @@ def metin(son,u):
             r=' '.join(W[yer:j]);yer=j;return re.sub('،$','.',r)
         i+=1
     print('METİN YERİ YOK',u,son);ER+=1;return son
-F=[f for f in sorted(glob.glob(KL+'[0-9][0-9].txt')) if f[-6:]!='00.txt'];T={};dip=0
+F=sorted([f for f in glob.glob(KL+'[0-9]*.txt') if re.fullmatch(r'\d{2,3}\.txt',os.path.basename(f)) and os.path.basename(f)!='00.txt'],key=lambda f:int(os.path.basename(f)[:-4]));T={};dip=0
 for f in F:
-    u=os.path.basename(f)[:2];L=[l.rstrip() for l in open(f,encoding='utf8') if l.strip()];bas=[];B=[];son=[]
+    u=os.path.basename(f)[:-4];L=[l.rstrip() for l in open(f,encoding='utf8') if l.strip()];bas=[];B=[];son=[]
     for l in L:
         if l[:5]=='b: > ':
             n=int(l[5:]);q=BY[by:by+n];by+=n
@@ -63,6 +63,7 @@ for f in F:
         def gg(x):
             if x[1] not in N:print('NOTU YOK',u,b[0][:40],x[1]);N[x[1]]=('?','')
             m.setdefault(x[1],len(m)+1);return '[^%d]'%m[x[1]]
+        if any(l[:4]=='t: ¶' for l in b):b=[l for l in b if l[:4]=='bs: ']+[l for l in b if l[:3]=='p: ']+[l for l in b if l[:4]!='bs: ' and l[:3]!='p: ']   # ¶: uzun öbek; her p: kendi t: parçasıyla yan yana basılır
         par=[re.sub(r'\[\[(.+?)\]\]',gg,l) for l in b]
         if set(N)-set(m):print(u,'kullanılmayan not:',set(N)-set(m));ER+=1
         dip+=len(m);cik+=par+[f'ky: {ky(k,N[k][1],u)} | {N[k][0]}' for k in m]

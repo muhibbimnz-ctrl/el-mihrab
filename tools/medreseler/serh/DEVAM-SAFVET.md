@@ -1,13 +1,17 @@
+> **DURDURULDU (kullanıcı kararı, 27 Aralık 2026):** Bu tefsir siteden kaldırıldı. Sürdürülmez, yeniden yayınlanmaz. Kullanıcı Safvetü't-Tefâsîr'in kendisini `KOMUT-TEFSIR.md` düzeninde istiyor.
+
 # Safvet Dirâsesi: Türkçe tefsir (el-Mihrâb Tefsiri)
 
-Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha ve Amme cüzü YAYINDA** (sw v1172). Sıradaki iş: **Bakara 1'den** başlamak. Yarım sûre yayınlanmaz.
+Dal: `claude/sira-safvet`. **Durum (26 Aralık 2026): Fâtiha, Bakara, Âl-i İmrân ve Amme cüzü YAYINDA** (sw v1176). Sıradaki iş: **Nisâ 1** (`unite/004-001.txt`). Yarım sûre yayınlanmaz.
 
 | Sûreler | Durum |
 |---|---|
 | 1, 78–114 | yazıldı, dipnotlar sayfada doğrulandı, ikinci okuma yapıldı, yayında |
-| **2'den itibaren** | **sıradaki iş** |
+| 2 (Bakara) | yazıldı (59 öbek, 941 dipnot), iki defa okundu, yayında; PDF `mihrab-2.pdf` 190 sayfa |
+| 3 (Âl-i İmrân) | yazıldı (40 öbek), iki defa okundu, yayında; PDF `mihrab-3.pdf` 102 sayfa |
+| 4'ten itibaren | bekliyor |
 
-38 sûre, 571 âyet, 74 öbek, 1220 dipnot; PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (39 ünite).
+Toplam 40 sûre, 1057 âyet, 173 öbek, 2631 dipnot; ilk PDF 185 sayfa (`data/medreseler/pdf/mihrab-1.pdf`). Aynı metin Dünya Medreseleri'nde kitaptır: `medreseler.html#k-mihrab` (53 ünite).
 
 ## Nasıl çalışılır (depo kökünden; klasör `tools/medreseler/kaynak/safvet/`)
 1. `python3 …/ara.py indir` kaynakları `/home/claude/kay`'a indirir. `ara.py s byz 5/286 3` sayfa okur, `ara.py kes "ibare"` arar, `ara.py h bhr 4474` hadis okur, `ara.py hb bhr "ibare"` hadis arar.
@@ -36,3 +40,4 @@ Taberî (Türkî, Hicr) · el-Keşşâf (Dâru'l-kitâbi'l-Arabî) · Râzî (İ
 - Felak–Nâs: sûrelerin büyü olayı üzerine indiği rivayeti Buhârî'de yok; İbn Kesîr ayrıntılı anlatımı garip buluyor. Nüzûl'e konmadı.
 - Tefsir kitaplarının sûre sonlarındaki “kim bu sûreyi okursa…” rivayetleri alınmadı.
 - Metni bir hoca görmedi.
+- Bakara 2/282 tek başına A5 sayfadan uzundur; PDF'te meali sonraki sayfaya geçer. Bakara'da belâgat Beyzâvî ve Nesefî'den alındı; Ebüssuûd ve Râzî'ye bakılmadı.
