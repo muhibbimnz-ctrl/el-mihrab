@@ -79,3 +79,7 @@ Kaynak kısaltmaları `kaynak/kuduri-unite/kaynak.json` içindedir. Araştırma 
 - 56: kayıttan işitilen secde âyetinde çağdaş fetvalar ayrıdır; Hanefî mezhebine bağlı bir kurulun kararı bulunamadı. 41: bugünkü tatbik için de böyledir.
 - 21: miskalin gramında tek bir hesap yoktur.
 - Hareke: 14.658 kelime el-Cevhere'de aynı komşularla bulunamadığı için karşılaştırılmadı.
+
+## Tefsîrü'n-Nesefî
+
+39 sorunun tamamı arandı: 29'unun cevabı bulundu, 10'unun bir kısmı açık kaldı. Metinde iki yer (4:22, 4:102) nüshalara göre düzeltildi. Çizelge: `tools/medreseler/kaynak/nesefi/HOCAYA-SORULAR.md`. Araştırmayı yapay zekâ yaptı, hoca tasdiki değildir.
