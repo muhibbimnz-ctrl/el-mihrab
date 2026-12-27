@@ -6,9 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Muhtasaru'l-meânî (27 Aralık 2026, sw v1180)
+## Muhtasaru'l-meânî (27 Aralık 2026, sw v1182)
 - 229 ünite, 2567 dipnot, 965 soru, PDF (2466 sayfa); Telhîs bir renk, Teftâzânî'nin şerhi öbür renk; ikisi de tam tercüme edildi. Esas hâşiye Desûkî. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
-- Kaynak: `tools/medreseler/kaynak/meani-unite/`, kurma `meani-kur.sh`, nüsha farkları `meani-notlar.txt`; durum ve kapanmayan sorular `tools/medreseler/serh/DEVAM-MEANI.md`. `medreseler-veri.js?v=51`, `medreseler.js?v=50`.
+- Kaynak: `tools/medreseler/kaynak/meani-unite/`, kurma `meani-kur.sh`, nüsha farkları `meani-notlar.txt`; durum ve kapanmayan sorular `tools/medreseler/serh/DEVAM-MEANI.md`. `medreseler-veri.js?v=53`, `medreseler.js?v=50`.
 
 ## Dünya Medreseleri doğrulaması ve dört yeni medrese (27 Aralık 2026, sw v1179)
 - 11 medresenin sınıf listeleri kaynaklarıyla karşılaştırıldı. Ezher, Pakistan ve Malezya aynen doğru çıktı. Düzeltilenler: Deobend (resmî 2020 nisâbı), Nedve (2026 programı), Lirboyo (liste kaymıştı), Fas (Vakıflar Bakanlığı kitapları, sınıf sınıf), Karadeniz (makale; artık taslak değil), Doğu, Mahzara, Havza (bir müellif).
@@ -16,6 +16,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
 - 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
 - Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
+## Fethu bâbi'l-inâye: Namaz: vitirden Kâbe'de namaza (27 Aralık 2026, sw v1181)
+- Basılı 1. cilt s. 319–474: 51 ünite daha (toplam 130 ünite, 1610 dipnot), PDF `fethbab-3.pdf`; iki okuması yapıldı. Tahâret ve namaz tamamlandı. Bir hoca görmedi.
+
+## Fethu bâbi'l-inâye: Namaz: vakitler, kılınış ve cemaat (27 Aralık 2026, sw v1180)
+- Basılı 1. cilt s. 175–318: 46 ünite daha (toplam 79 ünite, 1164 dipnot), PDF `fethbab-2.pdf`; iki okuması yapıldı. Bir hoca görmedi. Yayın adımları `yardimci/yayin.py` ile.
 
 ## Fethu bâbi'l-inâye, 1. cilt: Tahâret (26 Aralık 2026, sw v1175)
 - Ali el-Kārî'nin en-Nukāye şerhi, basılı 1. cilt s. 31–174: 33 ünite, 519 dipnot, PDF `fethbab-1.pdf`; iki okuması yapıldı. en-Nukāye kırmızı, şerh mavi; ikisi de tam tercüme, gereken yerde izah, ünite sonunda özet ve meseleler. Bir hoca görmedi.

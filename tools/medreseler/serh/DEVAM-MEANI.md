@@ -1,7 +1,7 @@
 # DEVAM: Muhtasaru'l-meânî (k = meani, dal claude/sira-meani)
 
 **Durum:** KİTAP BİTTİ: 229 ünite, 2567 dipnot, 965 soru, hata 0, `--fark` 0. İki okuma 1–229 yapıldı; mukaddime (`00.txt`), nüsha farkları (`meani-notlar.txt`, 1–229) ve terim cetvelleri (125 meânî, 188 beyân, 216 bedî‘) yazıldı. Bütün PDF sayfalarına ve 229 ünitenin telefon görünümüne bakıldı. Kitabı bir hoca görmedi.
-**Yayın:** 27 Aralık 2026, sw v1180 (`medreseler-veri.js?v=51`, `medreseler.js?v=50`). PDF yeniden üretilince `medreseler.js` > `PDFS` içine `meani:2` yazılır.
+**Yayın:** 27 Aralık 2026, sw v1182 (`medreseler-veri.js?v=53`, `medreseler.js?v=50`). PDF yeniden üretilince `medreseler.js` > `PDFS` içine `meani:2` yazılır.
 **92 sonrası yenilikler:** `meani-ayet.txt` (`s:a | metindeki ibare`, metin sırasıyla; meani-metin.py harekeli âyetle değiştirir). Harekeli Telhîs (`meani-telhis.txt`) hâl bahsinde “دون الحصول لكونه منفيا”ya kadar hazır; Kur’an kelimeleri ve beyitler oraya yazılmaz. Her öbekte en az bir `k:` bulunur. `p:` satırında harekesiz yazılır, ة→ه, ى→ي; ؤ ve ئ kalır. `or:` satırında ة kalır. Sayfa okumak: `python3 /tmp/yaz.py 2 513-526` → /tmp/d1.txt, Read aracıyla açılır.
 
 ## Son biçim kuralları
