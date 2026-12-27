@@ -2,7 +2,7 @@
 ihtiyar-unite/<cilt>/NNN.txt + ihtiyar-metin/<cilt>.obek → serh/ihtiyar<0-9>.txt (serh.py okur) ve kaynak/ihtiyar.txt (--fark için).
 Ünite biçimi:  ## Arapça | Türkçe · g: giriş · bs: öbek başlığı · `12 tercüme…` (12: metin öbeğinin numarası; sıra atlanamaz; Arapça oradan gelir)
  tercümede {…} el-Muhtâr'ın karşılığı · hr: ز konu; ف konu (öbekteki her harf için bir madde) · k: kd: dk: ms: mh: or: hd: tb: | · N anahtar c/s | ne alındı | ibare · oz: al: s:"""
-import sys,re,glob,os,json,importlib.util
+import sys,re,glob,os,json,functools,importlib.util
 C=sys.argv[1];K='tools/medreseler/kaynak/';AY=json.load(open(K+'ihtiyar-unite/kaynak.json',encoding='utf8'));KAYN=AY['kaynak']
 sp=importlib.util.spec_from_file_location('a',K+'serh-ara.py');A=importlib.util.module_from_spec(sp);sp.loader.exec_module(A)
 HR={'س':'Ebû Yûsuf','م':'Muhammed','سم':'Ebû Yûsuf ile Muhammed','ز':'Züfer','ف':'Şâfiî'}
@@ -14,13 +14,18 @@ def hazir(c):return {int(l.split('\t')[0]):l.rstrip('\n').split('\t')[1:] for l 
 def yakin(k,c,q):
     import difflib
     w=A.yukle(k)[c].split();n=len(q.split());b=max((difflib.SequenceMatcher(None,q,' '.join(w[i:i+n])).ratio(),i) for i in range(len(w)));return ' '.join(w[max(0,b[1]-3):b[1]+n+4])
+@functools.lru_cache(None)
+def yy(x):   # ibare karşılaştırması: dua cümleleri ve hemze taşıyıcıları sayılmaz
+    x=x.replace('ؤ','و').replace('ئ','ي').replace('ء','')
+    for q in ('رحمه الله تعالي','رحمهما الله تعالي','رحمهم الله تعالي','رحمه الله','رحمهما الله','رحمهم الله','عليه الصلاه والسلام','عليه السلام','صلي الله تعالي عليه وسلم','صلي الله عليه وسلم','رضي الله تعالي عنهما','رضي الله تعالي عنه','رضي الله عنهما','رضي الله عنهم','رضي الله عنها','رضي الله عنه'):x=x.replace(q,'')
+    return ' '.join(x.split())
 def ky(key,ne,an,yer):
     k,p=key.split(' ',1)
     if k not in KAYN:ha('ANAHTAR BİLİNMİYOR',yer,key);return '?'
     B=A.yukle(k);c=tuple(map(int,p.split('/'))) if '/' in p else (1,int(p));q=A.nz(an);KUL.add(k)
     if c not in B:ha('SAYFA YOK',yer,key)
     elif len(q.split())<3 and len(q)<12:ha('İBARE KISA',yer,key,q)
-    elif ' '+q+' ' not in ' '+B[c]+' ' and q not in B[c]:ha('İBARE YOK',yer,key,'|',q,'→',[A.ad(x) for x in B if q in B[x]][:5],'≈',yakin(k,c,q))
+    elif yy(q) not in yy(B[c]):ha('İBARE YOK',yer,key,'|',q,'→',[A.ad(x) for x in B if q in B[x]][:5],'≈',yakin(k,c,q))
     return KAYN[k][0]+' '+(str(c[1]) if KAYN[k][2] else p)
 ciltler=[C] if C!='hepsi' else [str(i) for i in range(1,6) if os.path.isdir(f'{K}ihtiyar-unite/{i}')]
 T=[];MET=[]
