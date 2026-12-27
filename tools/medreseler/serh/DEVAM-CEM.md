@@ -4,7 +4,7 @@ Sübkî metni + Mahallî şerhi, iki renk, tam tercüme. Kitap 311 ünitedir; pl
 
 ## Durum
 DURUM: ünite 1–311 yazıldı ve derlendi (hata 0, fark 0). Birinci okuma bitti (1–311). İkinci okuma bitti (1–311). Mukaddime yazıldı.
-PDF'in 2985 sayfasına (1613 + 1372) ve 311 ünitenin telefon görüntüsüne bakıldı. `cem-kur.sh` boş klasörde denendi, aynı metni üretti. Kayıt yapıldı (sw v1205, medreseler-veri v73, medreseler v59).
+PDF'in 2985 sayfasına (1613 + 1372) ve 311 ünitenin telefon görüntüsüne bakıldı. `cem-kur.sh` boş klasörde denendi, aynı metni üretti. Kayıt yapıldı ve kitap 27 Aralık 2026'da yayınlandı (sw v1205, medreseler-veri v73, medreseler v59). Kitap tamamdır; sonraki değişiklik yalnız düzeltmedir.
 PDF yenilemek için: `for i in 1 2; do python3 -W ignore tools/medreseler/cem-pdf.py cem "Cem‘u’l-cevâmi‘" "جمع الجوامع" "Tâceddîn es-Sübkî · Celâleddîn el-Mahallî" $i; done` (CHROME gerekir; ciltlerin üniteleri `kaynak/ciltler.txt` içindedir).
 
 ## Yeni oturumda
