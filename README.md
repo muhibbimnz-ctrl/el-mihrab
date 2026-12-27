@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Muhtasarü'l-Kudûrî (27 Aralık 2026, sw v1185)
+- Kitabın tamamı: 500 ünite, 3822 dipnot, 2017 soru, PDF (2668 sayfa). Metin üç dijital nüshadan kurulup harekelendi (42.614 kelime). Esas şerh el-Lübâb; yanında el-Cevhere, el-Hidâye, et-Tashîh, Reddü'l-muhtâr. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
+- Kaynak: `tools/medreseler/kaynak/kuduri-unite/`, derleme `kuduri-dr.sh`; nüsha farkları ve hocaya sorulacaklar `kuduri-notlar.txt`; durum ve ulaşılamayan kaynaklar `tools/medreseler/serh/DEVAM-KUDURI.md`. `medreseler-veri.js?v=56`, `medreseler.js?v=51`.
+- `ders/` sayfaları `node tools/arama/uret.js` ile yenilendi.
+
 ## Muhtasaru'l-meânî (27 Aralık 2026, sw v1182)
 - 229 ünite, 2567 dipnot, 965 soru, PDF (2466 sayfa); Telhîs bir renk, Teftâzânî'nin şerhi öbür renk; ikisi de tam tercüme edildi. Esas hâşiye Desûkî. Rumuzlu düzen, kelime listesi yok, iki okuması yapıldı. Bir hoca görmedi.
 - Kaynak: `tools/medreseler/kaynak/meani-unite/`, kurma `meani-kur.sh`, nüsha farkları `meani-notlar.txt`; durum ve kapanmayan sorular `tools/medreseler/serh/DEVAM-MEANI.md`. `medreseler-veri.js?v=53`, `medreseler.js?v=50`.

@@ -76,7 +76,7 @@ if RZ:EK+='''.ns{break-inside:auto;orphans:3;widows:3}h2:has(bdi.ar){padding-top
 .rk{padding-top:2pt}.rk .kw,.rk>.kw{margin:0;padding-top:2pt}.rk>p{orphans:3;widows:2}.rk p:last-child{margin-bottom:0}.q.rk{background:none;padding:2pt 0 0 31pt;margin:0 0 7pt;border-radius:0}.q.rk.dk{background:#fbf3e2;padding:6pt 9pt 6pt 31pt;border-radius:4pt}.q.rk.dk>b.h{left:4pt;top:4pt;color:#9c2f1f;border-color:#9c2f1f}.q.rk.mh p{font-style:normal;color:#3b4a3e}.q.rk .m:first-of-type{border-top:0;padding-top:3pt}.q.rk .m .ar{line-height:1.7}
 .q.rk.ky{border-top:.5pt solid #cfd6c6;padding-top:5pt;margin-top:9pt}.q.rk.ky>b.h{top:3pt;width:19pt;height:19pt;border-color:#b9c3b0;color:#6b6350}.q.rk.ky>b.h .rz{font-size:11pt}.q.rk.ky p.not{margin:0 0 1pt;font-size:8pt;line-height:1.38}.q.rk.ky bdi.ar{font-size:10pt;line-height:1}
 .tk{break-inside:avoid}.tk bdi.ar,.tk .ha{font-size:14pt;line-height:1.15}.tk .on{margin:7pt 0 3pt}.tk td,.tk th{padding:2.4pt 5pt;vertical-align:middle}.tk td:last-child{white-space:nowrap}.tk:not(:has(td:nth-child(3))) td:last-child{white-space:normal}.ic a{padding:2.6pt 0}.ic .ar{line-height:1.5}'''
-if k=='kuduri':EK+='.q:has(table){break-inside:avoid}.q table{break-inside:avoid}.bm{break-after:avoid}.bm,.bt2,.tc{break-inside:avoid!important}.ns{font-size:14.8pt;line-height:1.88;break-inside:avoid!important}.o.dv{border-top:0;margin-top:0;padding-top:0}'   # tablo bölünmez, metin tercümesinden ayrılmaz
+if k=='kuduri':EK+='.q:has(table){break-inside:avoid}.q table{break-inside:avoid}.bm{break-after:avoid}.bm,.bt2,.tc{break-inside:avoid!important}.ns{font-size:14.8pt;line-height:1.88;break-inside:avoid!important}.o.dv{border-top:0;margin-top:0;padding-top:0}.rk,.bt2{min-height:27pt;box-sizing:border-box}.q.rk.ky:not(:has(p.not+p.not)),.q.rk.kd:not(:has(p+p)),.q.rk.ms:not(:has(p+p)),.q.rk.mh:not(:has(p+p)),.q.rk.dk:not(:has(p+p)){display:inline-block;width:100%;box-sizing:border-box;vertical-align:top}'   # tablo bölünmez, metin tercümesinden ayrılmaz
 if IKR:EK+='''.cift{break-inside:avoid}.byt{display:block;text-align:center;margin:3pt 0}.byt>span{display:block}.bm .ns,.bt2 .tc{color:#1d4a57}.nb{color:#8f3b1c}.bm .ns{font-size:14.5pt;line-height:1.9;text-align:start}.bt2 .tc{font-weight:500}.tc .nb{font-weight:700}.q:has(>table),.q.rk.dk,.q.rk.kd,.q.rk.ms{break-inside:avoid}.q.rk.ky{break-before:avoid;break-inside:avoid;min-height:26pt}.q.rk:has(>.m){break-inside:avoid}'''
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
@@ -147,5 +147,10 @@ if k in('meani','kuduri'):   # nesneler sıkıştırılır (pip: pikepdf); yoksa
     for s in q.pages:
         W,H=float(s.mediabox[2]),17*72/25.4
         s.contents_coalesce();s.Contents=q.make_stream(b'q '+s.Contents.read_bytes()+f' Q q 1 g 0 {H-1:.2f} {W:.2f} 1.6 re f Q'.encode())
-    q.save(y,object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
+    if k=='kuduri':   # önceki sayfanın dipnot rozetinden sayfa başına düşen kıl kadar iz (yazısı üst sınırın dışında başlar) örtülür
+        import fitz;fz=fitz.open(y)
+        for i,s in enumerate(fz):
+            if min([w[1] for w in s.get_text('words')] or [99])<38:q.pages[i].Contents=q.make_stream(q.pages[i].Contents.read_bytes()+f' q 1 g 72 {float(q.pages[i].mediabox[3])-47:.2f} 18 4.5 re f Q'.encode());print('iz',i+1)
+        fz.close()
+    pikepdf.settings.set_flate_compression_level(9);q.save(y,recompress_flate=k=='kuduri',object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
 print(y,os.path.getsize(y)//1024,'KB')

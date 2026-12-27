@@ -13,9 +13,9 @@ Metin yaklaşık 42.300 kelimedir; <!--SAY-->42.614 kelimesi derlendi (500 ünit
 - `kuduri-oku.py lub 2/54 2/70`: sayfaları okur (lub, cev, hid, rad). `kuduri-tas.py 239 245`: Tashîh.
 - `kuduri-hadis.sh "harekesiz ibare" …` (ه, ي ile; depo kökünden), âyet için `or:` satırında mushaf imlası.
 - `kuduri-bahis.sh` (bir bahsin bütün kaynağı + A metni + nüsha farkı tek dosyada; içinde `kuduri-paket.py`), `kuduri-dizin.py lub|cev|hid|tas` (başlık sayfaları), `kuduri-ibare.py` (bulunamayan ibareye en yakını gösterir; dr içinde çalışır).
-- `kuduri-dr.sh`: derle ve denetle. `kuduri-pdf.sh`: PDF ve küçük sayfa görüntüleri (/tmp/pg), geçici kayıtları kendisi geri alır. `kuduri-bosluk.py`: yarısı boş sayfalar. `kuduri-tel.py <üniteindex 0'dan> 0 4 cikti.png`: telefon.
+- `kuduri-dr.sh`: derle ve denetle. `kuduri-pdf.sh` (artık KULLANILMAZ: kök js dosyalarını geri alır; doğrudan `pdf_serh.py` çalıştırılır): PDF ve küçük sayfa görüntüleri (/tmp/pg), geçici kayıtları kendisi geri alır. `kuduri-bosluk.py`: yarısı boş sayfalar. `kuduri-tel.py <üniteindex 0'dan> 0 4 cikti.png`: telefon.
 - A metni: `kud.txt` içinde `كتاب الرهن` … ; `~~` birleştirilir, `ms123` işaretleri silinir. B metni Lübâb'ın üst metnidir.
-- `kuduri-unite/00.txt` mukaddime taslağıdır.
+- `kuduri-unite/00.txt` mukaddimedir.
 
 ## Ünite dosyasının biçimi
 En kolay yol: `kuduri-unite/136.txt`'yi örnek al. `p: > son kelimeler` metni imleçten oraya kadar yerleştirir; bir öbekte `p:` ile `t:` sayısı eşit olmalıdır. Öbekte anılan her `[[x c/s]]` için aynı öbekte bir `N x c/s | ne alındı | sayfadaki ibare` bulunur; ibare harekesizdir (أ→ا, ى→ي, ة→ه) ve sayfadaki kelimelerle başlar (baştaki و, ل ayrı sayılmaz). `k:`, `kd:`, `dk:`, `ms:` satırında en az bir kaynak bulunur.
@@ -64,9 +64,9 @@ En kolay yol: `kuduri-unite/136.txt`'yi örnek al. `p: > son kelimeler` metni im
 | Hazr ve İbâha, Vesâyâ | 478–490 | evet | evet | evet |
 | Ferâiz | 491–500 | evet | evet | evet |
 
-**Kalınan yer: <!--YER-->bütün üniteler yazıldı, birinci okuma bitti; sırada ikinci okuma, PDF ve telefon bakışı, mukaddime, yayın<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
-Mukaddime (`00.txt`) taslaktır; kitap bitince yazılacak. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
-Kayıt, KELSIZ, RUMUZLU, PDF, README, yayın: yapılmadı.
+**Kalınan yer: <!--YER-->kitap tamamlandı ve yayına hazırlandı (27 Aralık 2026)<!--/YER-->.** Kalan bahislerin sırası A ile Lübâb'da aynıdır; sayfaları `kuduri-dizin.py` verir. 139'dan sonra okuma biçimi: Lübâb tam; Hidâye ve Cevhere'nin her meselesinin baş kısmı (gerekince sayfası tam); Tashîh'in açıklamaları tam. Metin `kaynak/kuduri.txt`'ye bâb bâb eklenir.
+Mukaddime (`00.txt`) yazıldı; kaynakları `kaynak/mukaddime-kaynaklari.md`. Notlar ve hocaya sorulacaklar: `kaynak/kuduri-notlar.txt`.
+Kayıt, KELSIZ, RUMUZLU, PDF, README yapıldı.
 
 ## Mizanpaj notu
 Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler ve boşluk bırakır. Her `bs:` öbeğinin kendi `p:` ve `t:` satırı olmalıdır; aynı öbekte bir sayfa için tek `N` satırı yazılır. `hd:` için adı `medreseler.js` > `HDA`'da bulunan kitap seçilir.
@@ -74,4 +74,4 @@ Metin öbeği en çok 60–65 kelime olsun; uzunu PDF'te kutuyu sayfaya böler v
 ## Boy (kullanıcı kararı, 26 Aralık 2026)
 Kitabın TAMAMI ilk 14 ünitenin genişliğinde yazılır; muamelât ve ukûbât bahisleri dahil hiçbir yer kısaltılmaz. Boy tekrar sorulmaz. Ünite sayısı artınca `kaynak.json` > `basi` büyütülür (en çok 10 dosya; 450 ünite için 50).
 
-PDF'te Arapça parçanın tercümesinden ayrılması 26 Aralık'ta düzeltildi (yalnız kuduri için; `pdf_serh.py`). 1–115 bu düzenle basıldı, küçük görüntülerin yalnız bir kısmına bakıldı. 116 ve sonrası için PDF ve telefon görüntüsüne HENÜZ BAKILMADI. Cevhere hac ve büyû'da (birkaç sayfa dışında) okunmadı. Birinci okuma (Arapça–tercüme) 1–500 ünitede yapıldı, bulunanlar düzeltildi. İkinci okuma (yalnız Türkçe): <!--O2-->1–500 yapıldı (27 Aralık 2026)<!--/O2-->.
+PDF'te Arapça parçanın tercümesinden ayrılması 26 Aralık'ta düzeltildi (yalnız kuduri için; `pdf_serh.py`). Son basım 2668 sayfadır; bütün sayfaların küçük görüntüsüne, şüpheli olanlara yakından bakıldı (27 Aralık 2026). Tek satırlık kutularda sayfa dibinde bölünen işaret `pdf_serh.py` içinde düzeltildi. Telefon görünümü `dene.py` ile 500 ünitede ölçüldü, birkaçına gözle bakıldı. Cevhere hac ve büyû'da (birkaç sayfa dışında) okunmadı. Birinci okuma (Arapça–tercüme) 1–500 ünitede yapıldı, bulunanlar düzeltildi. İkinci okuma (yalnız Türkçe): <!--O2-->1–500 yapıldı (27 Aralık 2026)<!--/O2-->.
