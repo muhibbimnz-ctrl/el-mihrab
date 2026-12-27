@@ -1,103 +1,187 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 1-005
-## فَرْضُ الْغُسْلِ وَسُنَنُهُ وَمُوجِبَاتُهُ | Guslün farzları, sünnetleri ve guslü gerektirenler
-g: Bütün bedeni yıkamaya gusül denir. Bu fasılda önce guslün üç farzı ve sünnetleri, sonra guslü gerektiren hâller anlatılır.
-bs: Guslün farzları
-p: فَصْلٌ (فَرْضُ الْغُسْلِ: الْمَضْمَضَةُ ‹ف›، وَالِاسْتِنْشَاقُ ‹ف›، وَغَسْلُ جَمِيعِ الْبَدَنِ). وَالْفَرْقُ بَيْنَهُ وَبَيْنَ الْوُضُوءِ أَنَّهُ مَأْمُورٌ بِغَسْلِ الْوَجْهِ فِي الْوُضُوءِ، وَالْمُوَاجَهَةُ لَا تَقَعُ بِبَاطِنَيِ الْأَنْفِ وَالْفَمِ، وَفِي الْغَسْلِ مَأْمُورٌ بِتَطْهِيرِ جَمِيعِ الْبَدَنِ.
-p: قَالَ اللَّهُ تَعَالَى: ﴿وَإِنْ كُنْتُمْ جُنُبًا فَاطَّهَّرُوا﴾ فَيَجِبُ غَسْلُ جَمِيعِ مَا يُمْكِنُ غَسْلُهُ مِنَ الْبَدَنِ إِلَّا بَاطِنَ الْعَيْنِ عَلَى مَا مَرَّ بِخِلَافِ بَاطِنِ الْأَنْفِ وَالْفَمِ حَيْثُ يُمْكِنُ غَسْلُهُمَا، وَلَا ضَرَرَ فِيهِ؛
-p: فَيَجِبُ وَقَدْ تَأَكَّدَ ذَلِكَ بِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِنَّ تَحْتَ كُلِّ شَعْرَةٍ جَنَابَةً أَلَا فَبُلُّوا الشَّعْرَ وَأَنْقُوا الْبَشَرَةَ»، وَيَجِبُ إِيصَالُ الْمَاءِ إِلَى أُصُولِ الشَّعْرِ وَأَثْنَائِهِ فِي اللِّحْيَةِ وَالرَّأْسِ لِمَا تَقَدَّمَ إِلَّا إِذَا كَانَ ضَفِيرَةً فِي رِوَايَةٍ لِلْحَرَجِ.
-t: Fasıl. {Guslün farzı mazmaza ‹ف›, istinşak ‹ف› ve bütün bedeni yıkamaktır.} Gusül ile abdest arasındaki fark şudur: Abdestte yüzü yıkamak emredilmiştir; burnun ve ağzın içiyle ise karşıdakine dönülmez. Gusülde bütün bedeni temizlemek emredilmiştir.
-t: ¶Allah Teâlâ “Cünüp iseniz iyice temizlenin” buyurmuştur. Bu sebeple bedenin yıkanması mümkün olan her yerini yıkamak gerekir. Yalnız gözün içi, yukarıda geçtiği üzere bunun dışındadır. Burnun ve ağzın içi böyle değildir; ikisinin yıkanması mümkündür ve bunda zarar yoktur.
-t: ¶Bu yüzden yıkanmaları gerekir. Bu hüküm Hz. Peygamber’in şu sözüyle de kuvvet kazanmıştır: “Her kılın altında cünüplük vardır. Dikkat edin; kılı ıslatın, deriyi temizleyin.” Sakalda ve başta suyu kılların diplerine ve aralarına ulaştırmak da geçen sebeple gerekir. Ancak saç örgü hâlinde ise bir rivayete göre güçlük sebebiyle gerekmez.
-k: **Harfler.** ‹ف› mazmazanın farz olması: **Şâfiî** ayrılır; ‹ف› istinşakın farz olması: **Şâfiî** ayrılır.
-k: Şâfiî’ye göre ağza ve burna su vermek gusülde de sünnettir. O, ikisinin “on şey fıtrattandır” hadisinde sayılmasını ve abdestteki hükmünü delil getirir. Hanefîler, hadisin abdest hâlini anlattığını söyler; gusülde ise âyet bütün bedenin temizlenmesini emretmiştir.[^1]
-k: Ağzın içi bir bakıma içeriden, bir bakıma dışarıdan sayılır. Abdest âyetindeki “yüz” sözü bu yerleri içine almaz, gusül âyetindeki “iyice temizlenin” sözü alır. Farz oluşu da bu mübalağalı emirden çıkarılır.[^2]
-kd: Suyu ağız dolusu içmek mazmazanın yerini tutar; suyu dışarı atmak şart değildir.[^3] Burunda, kuruyan kirin altına da su ulaşmalıdır.[^2] Bedeni ovmak şart değil, müstehaptır.[^2]
-kd: Kadının örgülü saçında su saç diplerine ulaşırsa örgüyü çözmek gerekmez. Dipler ıslanmamışsa örgü her hâlde çözülür; sahih olan budur. Çözük saçın tamamını yıkamak ise ittifakla farzdır. Erkek, örgüsünü çözmek zorundadır.[^4][^5]
-dk: Tırnaktaki kir, kına, boya ve bedendeki yağ gusle engel olmaz; tırnak arasındaki hamur engel olur. Dar yüzük ve küpe, su altına geçsin diye oynatılır veya çıkarılır.[^5]
-dk: “Her kılın altında cünüplük vardır” hadisi, meşhur senedinde Hâris b. Vecîh bulunduğu için zayıf görülmüştür. İbn Mâce aynı cümleyi Ebû Eyyûb’den daha iyi bir senedle rivayet etmiştir.[^6] Kadının örgüsünü çözmemesinin sahih delili, Müslim’deki Ümmü Seleme hadisidir.[^7][^8]
-or: 5:6 | وان كنتم جنبا فاطهروا | Abdestte uzuvlar sayılmış, gusülde ise hepsini kaplayan “iyice temizlenin” sözü kullanılmıştır.
-ky: هن 1/19 | Şâfiî’nin görüşü ve cevap
-ky: رد 1/152 | âyetteki mübalağa; burun kiri; ovmak
-ky: رد 1/151 | su içmek
-ky: رد 1/153 | kadının örgüsü
-ky: رد 1/154 | erkeğin örgüsü; gusle engel olan ve olmayan
-ky: عر 1/37 | “her kılın altında” hadisi
-ky: عر 1/38 | örgü hadisi
-ky: عر 1/39 | örgü hadisinin lafzı
-bs: Guslün sünnetleri
-p: قَالَ: (وَسُنَنُهُ أَنْ يَغْسِلَ يَدَيْهِ وَفَرْجَهُ، وَيُزِيلَ النَّجَاسَةَ عَنْ بَدَنِهِ، ثُمَّ يَتَوَضَّأَ لِلصَّلَاةِ ثُمَّ يُفِيضَ الْمَاءَ عَلَى جَمِيعِ بَدَنِهِ ثَلَاثًا) هَكَذَا حُكِيَ غُسْلُ رَسُولِ اللَّهِ ﷺ قَالَتْ مَيْمُونَةُ: «وَضَعْتُ لِلنَّبِيِّ ﷺ غُسْلًا فَاغْتَسَلَ مِنَ الْجَنَابَةِ فَأَكْفَأَ الْإِنَاءَ بِشِمَالِهِ عَلَى يَمِينِهِ فَغَسَلَ كَفَّيْهِ، ثُمَّ أَفَاضَ الْمَاءَ عَلَى فَرْجِهِ فَغَسَلَهُ.
-p: ثُمَّ مَالَ بِيَدِهِ عَلَى الْحَائِطِ أَوْ عَلَى الْأَرْضِ فَدَلَكَهَا، ثُمَّ تَمَضْمَضَ وَاسْتَنْشَقَ وَغَسَلَ وَجْهَهُ وَذِرَاعَيْهِ، وَأَفَاضَ الْمَاءَ عَلَى رَأْسِهِ، ثُمَّ أَفَاضَ عَلَى سَائِرِ جَسَدِهِ، ثُمَّ تَنَحَّى فَغَسَلَ رِجْلَيْهِ». وَيُسْتَحَبُّ تَأْخِيرُ غَسْلِ رِجْلَيْهِ إِنْ كَانَتَا فِي مُسْتَنْقَعِ الْمَاءِ لِمَا رَوَيْنَا وَتَحَرُّزًا عَنِ الْمَاءِ الْمُسْتَعْمَلِ.
-t: Müellif dedi ki: {Guslün sünneti, ellerini ve avret yerini yıkamak, bedenindeki necâseti gidermek, sonra namaz için olduğu gibi abdest almak, sonra bütün bedenine üç defa su dökmektir.} Hz. Peygamber’in guslü böyle anlatılmıştır. Meymûne şöyle demiştir: “Hz. Peygamber için gusül suyu koydum. Cünüplükten yıkandı: Kabı sol eliyle sağ elinin üzerine eğdi, ellerini yıkadı. Sonra avret yerine su döküp yıkadı.
-t: ¶Sonra elini duvara veya yere sürüp ovdu. Sonra ağzına ve burnuna su verdi, yüzünü ve kollarını yıkadı, başına su döktü. Sonra bedeninin geri kalanına su döktü. Sonra kenara çekilip ayaklarını yıkadı.” Ayaklar suyun toplandığı yerde duruyorsa yıkanmalarını sona bırakmak müstehaptır; delili bu rivayet ve kullanılmış sudan sakınmaktır.
-k: Necâsetin önce giderilmesi, suyun değmesiyle bedene yayılmaması içindir. Kişi yüksek bir tahtanın üzerinde yıkanıyorsa ayaklarını sona bırakmaz; çünkü bırakmanın sebebi, ayakların biriken suyun içinde kalmasıdır.[^1]
-kd: Ayakları sona bırakma hükmünde ayrılık vardır. ed-Dürrü’l-muhtâr’a göre abdest tam alınır ve ayaklar, su biriken yerde bile sona bırakılmaz; çünkü itimat edilen görüşte kullanılmış su temizdir. Bedende necâset varsa ayaklar ikinci defa yıkanır.[^2][^3]
-kd: Suyun önce başa dökülmesi esahtır; zâhirü’r-rivâye ve hadisler bunu gösterir.[^4] Akarsuda veya büyük havuzda, abdest ve gusül miktarı bekleyen kimse sünneti tamamlamış olur.[^5][^2]
-dk: Gusülden önce abdest alan kimse gusülden sonra yeniden abdest almaz; bir gusül için iki abdest müstehap değildir.[^3]
-ky: هن 1/19 | sıranın sebebi
-ky: رد 1/157 | ayakların sona bırakılmaması
-ky: رد 1/158 | necâset hâli; ikinci abdest
-ky: رد 1/159 | suyun başa dökülmesi
-ky: رد 1/156 | suda beklemek
-bs: Guslü gerektirenler: haşefenin girmesi ve meninin gelmesi
-p: قَالَ: (وَيُوجِبُهُ غَيْبُوبَةُ الْحَشَفَةِ فِي قُبُلٍ أَوْ دُبُرٍ عَلَى الْفَاعِلِ وَالْمَفْعُولِ بِهِ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «إِذَا الْتَقَى الْخِتَانَانِ وَتَوَارَتِ الْحَشَفَةُ وَجَبَ الْغُسْلُ أَنْزَلَ أَوْ لَمْ يُنْزِلْ»، قَالَتْ عَائِشَةُ رَضِيَ اللَّهُ عَنْهَا: فَعَلْتُهُ أَنَا وَرَسُولُ اللَّهِ فَاغْتَسَلْنَا، وَكَذَا فِي الدُّبُرِ؛ لِأَنَّهُ مَحَلٌّ مُشْتَهًى مَقْصُودٌ بِالْوَطْءِ كَالْقُبُلِ، وَلِقَوْلِ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ: تُوجِبُونَ فِيهِ الْحَدَّ وَلَا تُوجِبُونَ فِيهِ صَاعًا مِنْ مَاءٍ؟.
-p: وَفِي الزِّيَادَاتِ يَجِبُ عَلَى الْمَفْعُولِ بِهِ احْتِيَاطًا. قَالَ: (وَإِنْزَالُ الْمَنِيِّ عَلَى وَجْهِ الدَّفْقِ ‹ف› وَالشَّهْوَةِ) لِأَنَّهُ يُوجِبُ الْجَنَابَةَ إِجْمَاعًا، فَيَجِبُ الْغُسْلُ بِالنَّصِّ: «وَسَأَلَتْ أُمُّ سُلَيْمٍ رَسُولَ اللَّهِ ﷺ عَنِ الْمَرْأَةِ تَرَى فِي مَنَامِهَا أَنَّ زَوْجَهَا يُجَامِعُهَا، قَالَ: عَلَيْهَا الْغُسْلُ إِذَا وَجَدَتِ الْمَاءَ»، وَلَوْ خَرَجَ لَا عَلَى وَجْهِ الدَّفْقِ وَالشَّهْوَةِ،
-p: كَمَا إِذَا ضُرِبَ عَلَى ظَهْرِهِ أَوْ سَقَطَ مِنْ عُلُوٍّ أَوْ أَصَابَهُ مَرَضٌ يَجِبُ الْوُضُوءُ دُونَ الْغُسْلِ كَمَا فِي الْمَذْيِ فَإِنَّهُ مِنْ أَجْزَاءِ الْمَنِيِّ، لَكِنْ لَمَّا لَمْ يَخْرُجْ عَلَى وَجْهِ الدَّفْقِ لَمْ يَجِبِ الْغُسْلُ، ثُمَّ الشَّرْطُ انْفِصَالُهُ عَنْ مَوْضِعِهِ عَنْ شَهْوَةٍ لِأَنَّ بِذَلِكَ يُعْرَفُ كَوْنُهُ مَنِيًّا وَهُوَ الشَّرْطُ، وَعِنْدَ أَبِي يُوسُفَ خُرُوجُهُ عَنِ الْعُضْوِ؛
-t: Müellif dedi ki: {Haşefenin (sünnet yerine kadar olan kısmın) ön veya arka yola girip kaybolması, yapana da kendisine yapılana da guslü gerektirir.} Çünkü Hz. Peygamber “İki sünnet yeri kavuşup haşefe kaybolunca, meni gelsin gelmesin gusül gerekir” buyurmuştur. Hz. Âişe de “Ben ve Allah’ın Resûlü bunu yaptık ve yıkandık” demiştir. Arka yolda da böyledir; çünkü orası da ön yol gibi istek duyulan ve yaklaşmanın kastedildiği yerdir. Hz. Ali’nin “Bunda haddi gerekli görüyorsunuz da bir sâ‘ suyu gerekli görmüyor musunuz?” sözü de delildir.
-t: ¶ez-Ziyâdât’ta, kendisine yapılana guslün ihtiyaten gerektiği yazılıdır. Müellif dedi ki: {Meninin atılarak ‹ف› ve şehvetle gelmesi.} Çünkü bu ittifakla cünüplüğü gerektirir, gusül de nas ile gerekir. “Ümmü Süleym, Hz. Peygamber’e, rüyasında kocasının kendisiyle birleştiğini gören kadını sordu. O da ‘Suyu bulursa gusletmesi gerekir’ buyurdu.” Meni atılarak ve şehvetle çıkmamışsa,
-t: ¶meselâ kişinin sırtına vurulmuş, yüksekten düşmüş veya hastalanmışsa gusül değil abdest gerekir; mezi (oynaşırken gelen ince sıvı) gibidir. Mezi meninin parçalarındandır, fakat atılarak çıkmadığı için gusül gerektirmez. Sonra şart olan, meninin yerinden şehvetle ayrılmasıdır; çünkü onun meni olduğu bununla bilinir, şart da budur. Ebû Yûsuf’a göre ise şart, uzuvdan şehvetle çıkmasıdır;
-k: **Harfler.** ‹ف› meninin atılarak ve şehvetle gelmesinin şart olması: **Şâfiî** ayrılır.
-k: Şâfiî’ye göre meni nasıl çıkarsa çıksın gusül gerekir. Delili “Su (gusül) sudan (meniden) dolayıdır” hadisidir. Hanefîler bu hadisi şehvetle çıkan meni hakkında anlar; çünkü âyetteki “cünüp” sözü lugatte şehvetle meni gelmesinden alınmıştır.[^1]
-k: Haşefenin girmesinde meni aranmaz. Çünkü bu, meninin gelmesine sebeptir; azlığından dolayı kişiye gizli kalabilir. Böyle yerde sebep, sonucun yerine konur.[^2]
-kd: Meni yerinden şehvetle ayrılıp uzuvdan şehvetsiz çıkarsa Ebû Hanîfe ile Muhammed’e göre gusül gerekir, Ebû Yûsuf’a göre gerekmez. Asıl olan birinci görüştür. Misafir olup töhmetten korkan veya utanan kimse hakkında Ebû Yûsuf’un sözüyle fetva verilir. en-Nevâzil’den, kolaylığı sebebiyle onun sözünün genel olarak alındığı da nakledilmiştir.[^3]
-kd: Gusül, ikisi de mükellef ise ikisine de gerekir. Biri mükellef değilse yalnız mükellef olana gerekir.[^4]
-dk: Hz. Ali’nin sözünü tahrîc âlimi arka yol hakkında bilmediğini söyler; onun bu mânâdaki sözü, meni gelmeyen birleşme hakkındadır.[^5] “İki sünnet yeri kavuşunca” hadisi buradaki lafzıyla Beyhakî’de ve İbn Ebî Şeybe’de geçer, mânâsı Buhârî ve Müslim’dedir.[^6]
-dk: Arka yola yaklaşmak haramdır. Bu bahiste yalnız gusül hükmü anlatılır; guslün gerekmesi fiilin câiz olduğunu göstermez.[^2]
-hd: ibnmajah | إِذَا الْتَقَى الْخِتَانَانِ فَقَدْ وَجَبَ الْغُسْلُ | Hz. Âişe’nin rivayetidir; devamında “Ben ve Resûlullah bunu yaptık ve yıkandık” der.
-hd: bukhari | إِذَا رَأَتِ الْمَاءَ | Ümmü Süleym, rüya gören kadına gusül gerekip gerekmediğini sorunca Hz. Peygamber “Suyu görürse” buyurmuştur. Kadın da bu hükümde erkek gibidir.
-ky: هن 1/19 | Şâfiî’nin delili
-ky: هن 1/20 | sebebin sonucun yerine konması; arka yol
-ky: رد 1/160 | meninin çıkışında fetva
-ky: رد 1/162 | mükellef olan ve olmayan
-ky: عر 1/44 | Hz. Ali’nin sözü
-ky: عر 1/42 | iki sünnet yeri hadisi
-bs: Hayız ve nifasın kesilmesi, uyanınca görülen ıslaklık
-p: لِأَنَّ حُكْمَهُ إِنَّمَا يَثْبُتُ بَعْدَ الْخُرُوجِ فَيُعْتَبَرُ وَقْتَئِذٍ. قَالَ: (وَانْقِطَاعُ الْحَيْضِ وَالنِّفَاسِ) أَمَّا الْحَيْضُ فَلِقَوْلِهِ تَعَالَى: ﴿حَتَّى يَطْهُرْنَ﴾ بِالتَّشْدِيدِ، مَنَعَ مِنْ قُرْبَانِهِنَّ حَتَّى يَغْتَسِلْنَ، وَلَوْلَا وُجُوبُهُ لَمَا مَنَعَ. وَأَمَّا النِّفَاسُ فَبِالْإِجْمَاعِ، وَكَذَا يَجِبُ عَلَى الْمُسْتَحَاضَةِ إِذَا كَمَّلَتْ أَيَّامَ حَيْضِهَا؛ لِأَنَّهَا فِي أَحْكَامِ الْحَيْضِ كَالطَّاهِرَاتِ.
-p: قَالَ: (وَمَنِ اسْتَيْقَظَ فَوَجَدَ فِي ثِيَابِهِ مَنِيًّا أَوْ مَذْيًا ‹س› فَعَلَيْهِ الْغُسْلُ) أَمَّا الْمَنِيُّ فَلِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنْ ذَكَرَ حُلْمًا وَلَمْ يَرَ بَلَلًا فَلَا غُسْلَ عَلَيْهِ، وَمَنْ رَأَى بَلَلًا وَلَمْ يَذْكُرْ حُلْمًا فَعَلَيْهِ الْغُسْلُ». وَأَمَّا الْمَذْيُ فَفِيهِ خِلَافُ أَبِي يُوسُفَ؛ لِأَنَّ الْمَذْيَ لَا يُوجِبُ الْغُسْلَ كَمَا فِي حَالَةِ الْيَقَظَةِ.
-p: وَلَنَا أَنَّ الظَّاهِرَ أَنَّهُ مَنِيٌّ قَدْ رَقَّ فَيَجِبُ الْغُسْلُ احْتِيَاطًا، وَالْمَرْأَةُ إِذَا احْتَلَمَتْ وَلَمْ تَرَ بَلَلًا إِنِ اسْتَيْقَظَتْ وَهِيَ عَلَى قَفَاهَا يَجِبُ الْغُسْلُ لِاحْتِمَالِ خُرُوجِهِ ثُمَّ عَوْدِهِ؛ لِأَنَّ الظَّاهِرَ فِي الِاحْتِلَامِ الْخُرُوجُ، بِخِلَافِ الرَّجُلِ فَإِنَّهُ لَا يَعُودُ لِضِيقِ الْمَحَلِّ، وَإِنِ اسْتَيْقَظَتْ وَهِيَ عَلَى جِهَةٍ أُخْرَى لَا يَجِبُ.
-t: çünkü meninin hükmü ancak çıktıktan sonra sabit olur, şehvet de o vakitte aranır. Müellif dedi ki: {Hayız ve nifasın kesilmesi.} Hayızda delil, Allah Teâlâ’nın “iyice temizleninceye kadar” sözüdür; şeddeli okunuşla. Yıkanıncaya kadar kadınlara yaklaşmayı yasaklamıştır. Gusül gerekli olmasaydı bunu yasaklamazdı. Nifasta delil icmâdır. Hayız günleri tamamlanan istihâzalı kadına da gusül gerekir; çünkü o, hayız hükümlerinde temiz kadınlar gibidir.
-t: ¶Müellif dedi ki: {Uyanınca elbisesinde meni veya mezi ‹س› bulan kimseye gusül gerekir.} Menide delil, Hz. Peygamber’in “Rüya hatırlayıp ıslaklık görmeyene gusül yoktur. Islaklık görüp rüya hatırlamayana gusül gerekir” sözüdür. Mezide ise Ebû Yûsuf ayrılır; çünkü uyanıklık hâlinde olduğu gibi mezi guslü gerektirmez.
-t: ¶Bizim delilimiz şudur: Zâhire göre o, incelmiş menidir; bu sebeple ihtiyaten gusül gerekir. Rüya görüp ıslaklık görmeyen kadın, sırtüstü yatar hâlde uyanmışsa gusletmelidir; çünkü meninin çıkıp geri dönmüş olması mümkündür. Rüyada zâhir olan çıkmadır. Erkek böyle değildir; yer dar olduğundan onda geri dönmez. Kadın başka bir yanı üzerinde uyanmışsa gusül gerekmez.
-k: **Harfler.** ‹س› uyanınca görülen mezinin guslü gerektirmesi: **Ebû Yûsuf** ayrılır.
-k: Uyuyan kimse meninin hangi hâlde çıktığını bilmez. Meni, üzerinden zaman geçmekle veya kişinin hararetiyle incelip mezi gibi görünebilir. Ebû Hanîfe ile Muhammed bu ihtimale dayanarak ihtiyatı tutar.[^1]
-kd: Gördüğü şeyin mezi olduğunu kesin bilen kimseye, rüya hatırlamıyorsa gusül gerekmez. Uyumadan az önce uyarılmış olan kimse de böyledir; o ıslaklık mezi sayılır.[^2][^3]
-kd: Rüya ve lezzet hatırlayıp ıslaklık görmeyene ittifakla gusül gerekmez. ed-Dürrü’l-muhtâr, mezhebin zâhirine göre kadının da bu hükümde erkek gibi olduğunu bildirir. Bu, şerhteki “sırtüstü uyanan kadın” ayrımından farklıdır.[^3]
-kd: Mezi ve vedi (idrardan sonra gelen koyu sıvı) guslü değil abdesti gerektirir.[^4]
-dk: “Rüya hatırlayıp ıslaklık görmeyen” hadisini Ebû Dâvûd, Tirmizî ve İbn Mâce rivayet eder. Râvilerinden Abdullah b. Ömer el-Ömerî hakkında hadis âlimleri ayrılmıştır.[^5]
-or: 2:222 | حتى يطهرن فاذا تطهرن | Âyetteki يَطْهُرْنَ kelimesinin şeddeli okunuşu (يَطَّهَّرْنَ) “yıkanıncaya kadar” demektir; şerhin delili bu okunuştur.
-tb: Uyanınca görülen ıslaklık
-| Görülen | Rüya hatırlıyor | Rüya hatırlamıyor |
-| Meni | Gusül gerekir | Gusül gerekir |
-| Mezi (ne olduğu kesin değil) | Gusül gerekir | Ebû Hanîfe ve Muhammed’e göre gerekir, Ebû Yûsuf’a göre gerekmez |
-| Islaklık yok | Gusül gerekmez | Gusül gerekmez |
-ky: بد 1/37 | meninin incelmesi
-ky: رد 1/163 | mezi olduğunu bilmek
-ky: رد 1/164 | ıslaklık görmeyen; kadının hükmü
-ky: هن 1/20 | mezi ve vedi
-ky: عر 1/45 | rüya hadisinin râvisi
-oz: Guslün farzı üçtür: ağza su vermek, burna su vermek, bütün bedeni yıkamak.
-oz: Su saç diplerine ulaşırsa kadının örgüsünü çözmesi gerekmez.
-oz: Haşefenin girmesi, meni gelmese de iki tarafa guslü gerektirir.
-oz: Meni, yerinden şehvetle ayrılmışsa guslü gerektirir. Darbe veya hastalıkla gelen meni abdesti gerektirir.
-oz: Hayız ve nifasın kesilmesiyle gusül gerekir.
-oz: Uyanınca meni gören, rüya hatırlamasa da gusleder.
-al: Guslettikten sonra ağzına su vermediğini hatırlayan kimse ne yapar? | Ağzına su verir. Bütün guslü yenilemesi gerekmez; yalnız eksik kalan farzı tamamlar, kıldığı farz namazı da iade eder.
-al: Ağır bir yük kaldırırken şehvetsiz meni gelen kimseye ne gerekir? | Abdest gerekir. Şâfiî’ye göre gusül gerekir.
-al: Rüya gördüğünü hatırlayan, fakat hiçbir ıslaklık bulamayan erkeğe gusül gerekir mi? | Gerekmez.
-al: Tırnağının arasında hamur kalan kimsenin guslü tamam mıdır? | Tamam değildir; hamur suyu geçirmez. Kir ve kına ise engel sayılmaz.
-s: Ağza ve burna su vermek hangisinde farzdır? | Gusülde | Abdestte | İkisinde de | Hiçbirinde || Gusül âyeti bütün bedenin temizlenmesini emreder.
-s: Meninin çıkışında Ebû Yûsuf neyi şart koşar? | Uzuvdan şehvetle çıkmasını | Yalnız yerinden şehvetle ayrılmasını | Uykuda gelmesini | Çok olmasını || Ebû Hanîfe ile Muhammed yerinden şehvetle ayrılmasını yeterli görür.
-s: Nifasın kesilmesiyle guslün gerekmesinin delili nedir? | İcmâ | Kıyas | Âyet | İbn Abbâs’ın sözü || Hayızda delil âyettir, nifasta icmâdır.
-s: Ayakları yıkamayı sona bırakmanın şerhteki sebebi nedir? | Suyun toplandığı yerde durmaları | Ayakların kirli olması | Suyun az olması | Mest giyilecek olması || Hz. Meymûne’nin anlattığı gusülde de böyledir.
-s: Uyanınca elbisesinde mezi bulanın guslü hakkında kim ayrılır? | Ebû Yûsuf | Muhammed | Züfer | Şâfiî || Metindeki ‹س› harfi onu gösterir.
+# 1-009
+## الْإِهَابُ وَالشَّعَرُ وَالْعَظْمُ وَأَحْكَامُ الْآبَارِ | Deri, kıl ve kemik; kuyuların hükmü
+g: Ünitenin başında derinin tabaklanınca temizlendiği, kıl ve kemiğin ölmekle necis olmadığı anlatılır. Sonra kuyuya düşen necâsetin veya ölen hayvanın hükmü gelir. Kuyuda ölçü kıyas değil, selefin sözleridir.
+bs: Deri, kıl ve kemik
+p: وَقَالَ زُفَرُ: إِنْ كَانَ الْمُسْتَعْمِلُ مُحْدِثًا فَهُوَ كَمَا قَالَ مُحَمَّدٌ، وَإِنْ كَانَ طَاهِرًا فَهُوَ طَهُورٌ؛ لِأَنَّهُ لَمْ يُزِلِ النَّجَاسَةَ فَلَمْ يَتَغَيَّرْ وَصْفُهُ. قَالَ: (وَكُلُّ إِهَابٍ ‹ف› دُبِغَ فَقَدْ طَهُرَ) لِقَوْلِهِ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «أَيُّمَا إِهَابٍ دُبِغَ فَقَدْ طَهُرَ». قَالَ: (إِلَّا جِلْدَ الْآدَمِيِّ لِكَرَامَتِهِ) فَيَحْرُمُ الِانْتِفَاعُ بِشَيْءٍ مِنْ أَجْزَائِهِ لِمَا فِيهِ مِنَ الْإِهَانَةِ. (وَ) إِلَّا جِلْدَ.
+p: (الْخِنْزِيرِ لِنَجَاسَةِ عَيْنِهِ) قَالَ اللَّهُ تَعَالَى: ﴿فَإِنَّهُ رِجْسٌ﴾ وَهُوَ أَقْرَبُ الْمَذْكُورَاتِ فَيُصْرَفُ إِلَيْهِمْ، وَالْفِيلُ كَالْخِنْزِيرِ عِنْدَ مُحَمَّدٍ، وَعِنْدَهُمَا يَنْتَفِعُ بِهِ وَيَطْهُرُ بِالذَّكَاةِ، وَعَنْ مُحَمَّدٍ: إِذَا أَصْلَحَ مَصَارِينَ مَيْتَةً أَوْ دَبَغَ الْمَثَانَةَ طَهُرَتْ حَتَّى يَتَّخِذَ مِنْهَا الْأَوْتَارَ، وَمَا طَهُرَ بِالدِّبَاغِ يَطْهُرُ بِالذَّكَاةِ؛ لِأَنَّهَا تُزِيلُ الرُّطُوبَاتِ كَالدِّبَاغِ، وَالدِّبَاغُ أَنْ يُخْرِجَهُ مِنْ حَدِّ الْفَسَادِ سَوَاءً كَانَ بِالتُّرَابِ أَوْ بِالشَّمْسِ أَوْ غَيْرِهِمَا.
+p: قَالَ: (وَشَعْرُ الْمَيْتَةِ وَعَظْمُهَا طَاهِرٌ) لِأَنَّ الْحَيَاةَ لَا تُحِلُّهُمَا حَتَّى لَا تَتَأَلَّمَ بِقَطْعِهِمَا فَلَا يَحِلُّهُمَا الْمَوْتُ وَهُوَ الْمُنَجِّسُ، وَكَذَلِكَ الْعَصَبُ وَالْحَافِرُ وَالْخُفُّ وَالظِّلْفُ وَالْقَرْنُ وَالصُّوفُ وَالْوَبَرُ وَالرِّيشُ وَالسِّنُّ وَالْمِنْقَارُ وَالْمِخْلَبُ لِمَا ذَكَرْنَا، وَلِقَوْلِهِ تَعَالَى: ﴿وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا﴾ امْتَنَّ بِهَا عَلَيْنَا مِنْ غَيْرِ فَصْلٍ.
+p: (وَشَعْرُ الْإِنْسَانِ وَعَظْمُهُ طَاهِرٌ) وَهُوَ الصَّحِيحُ، إِلَّا أَنَّهُ لَا يَجُوزُ الِانْتِفَاعُ بِهِ لِمَا بَيَّنَّا، أَمَّا الْخِنْزِيرُ فَجَمِيعُ أَجْزَائِهِ نَجِسَةٌ لِمَا مَرَّ عَنْ مُحَمَّدٍ أَنَّ شَعْرَهُ طَاهِرٌ حَتَّى يَحِلَّ الِانْتِفَاعُ بِهِ، وَجَوَابُهُ أَنَّهُ رَخَّصَ لِلْخَرَّازِينَ لِلْحَاجَةِ ضَرُورَةً.
+t: Züfer der ki: Suyu kullanan abdestsiz ise hüküm Muhammed’in dediği gibidir. Abdestli ise su temizleyicidir; çünkü necâset gidermemiştir, vasfı değişmez. Müellif dedi ki: {Tabaklanan her ‹ف› deri temiz olur.} Çünkü Hz. Peygamber “Hangi deri tabaklanırsa temiz olur” buyurmuştur. Müellif dedi ki: {İnsanın derisi bunun dışındadır, saygınlığından dolayı.} İnsanın hiçbir parçasından faydalanmak helâl değildir; bunda onu hor görme vardır. {Domuzun}
+t: ¶derisi de dışındadır, {kendisi necis olduğundan.} Allah Teâlâ “çünkü o pistir” buyurmuştur; zamir en yakın kelime olan domuza döner. Fil, Muhammed’e göre domuz gibidir. İkisine göre ondan faydalanılır ve boğazlanınca temiz olur. Muhammed’den nakledilir: Ölü hayvanın bağırsağını işler veya mesanesini tabaklarsa bunlar temiz olur, hatta onlardan kiriş yapılır. Tabaklanınca temizlenen, boğazlanınca da temizlenir; çünkü boğazlama rutubeti tabaklama gibi giderir. Tabaklama, deriyi bozulmaktan çıkarmaktır; toprakla, güneşle veya başka bir şeyle olması birdir.
+t: ¶Müellif dedi ki: {Ölü hayvanın kılı ve kemiği temizdir.} Çünkü bunlarda hayat bulunmaz; kesilince hayvan acı duymaz. Hayat bulunmayınca ölüm de bulunmaz; necis kılan ise ölümdür. Sinir, tek tırnak, deve tabanı, çift tırnak, boynuz, yün, deve tüyü, kuş tüyü, diş, gaga ve pençe de söylediğimiz sebeple böyledir. Bir sebep de Allah Teâlâ’nın “yünlerinden, tüylerinden ve kıllarından” sözüdür; bunları bize ayırım yapmadan nimet saymıştır.
+t: ¶{İnsanın kılı ve kemiği temizdir}; sahih olan budur. Fakat açıkladığımız sebeple ondan faydalanmak câiz değildir. Domuzun ise geçen sebeple bütün parçaları necistir. Muhammed’den kılının temiz olduğu, hatta ondan faydalanmanın helâl olduğu nakledilmiştir. Cevabı şudur: Buna deri dikenler için ihtiyaç ve zaruret sebebiyle ruhsat verilmiştir.
+k: **Harfler.** ‹ف› tabaklanmış köpek derisinin temiz olması: **Şâfiî** ayrılır.
+k: Hadisin genel oluşu, ölü hayvan derisinde Mâlik’e, köpek derisinde Şâfiî’ye karşı delildir. “Ölü hayvanın derisinden faydalanmayın” hadisi buna aykırı değildir; oradaki kelime (إهاب) tabaklanmamış derinin adıdır. Köpek domuz gibi kendisi necis hayvan değildir; bekçilikte ve avda ondan faydalanılır.[^1]
+k: Şâfiî ölü hayvanın kılını ve kemiğini necis sayar; çünkü bunlar ölünün parçasıdır. İnsanınkini de necis sayar; çünkü ondan faydalanılmaz ve satılmaz. Hanefîlere göre bu yasak saygıdandır, necâseti göstermez.[^1]
+kd: Köpek ve fil derisi de tabaklanınca temizlenir; itimat edilen budur.[^2] Yılan ve fare derisi tabaklanmaya elverişli olmadığından temizlenmez.[^3]
+kd: Eti yenmeyen hayvanın boğazlanınca derisi temizlenir, eti temizlenmez; fetva için en sahih görülen budur.[^4] el-Hidâye ise etinin de temizlendiğini sahih görmüştür.[^1] Derinin temizlenmesi için boğazlamanın şer‘î olması, yani boğazlamaya ehil kimsenin besmeleyle yapması, daha kuvvetli görüşe göre şarttır.[^4]
+kd: Domuzun kılı Ebû Yûsuf’un görüşünde necistir; zâhirü’r-rivâye budur. Bugün deri dikiminde ona ihtiyaç kalmadığından ruhsatın sebebi de kalkmıştır.[^5]
+or: 6:145 | او لحم خنزير فانه رجس | Zamir en yakın kelimeye döndürülünce âyet, domuzun yalnız etinin değil kendisinin necis olduğunu gösterir.
+or: 16:80 | ومن اصوافها واوبارها واشعارها | Yün, tüy ve kıl nimet olarak sayılmıştır; canlıdan mı ölüden mi alındığı ayrılmamıştır.
+hd: tirmidhi | أَيُّمَا إِهَابٍ دُبِغَ فَقَدْ طَهُرَ | İbn Abbâs’ın rivayetidir. Tirmizî “hasen sahih” demiştir. “Hangi deri” sözü geneldir.
+ky: هن 1/23 | köpek derisi, kıl ve kemik, boğazlama
+ky: رد 1/204 | köpek ve fil derisi
+ky: رد 1/203 | yılan ve fare derisi
+ky: رد 1/205 | eti yenmeyenin boğazlanması
+ky: رد 1/206 | domuz kılı
+bs: Kuyuya düşen necâset ve dışkı
+p: فَصْلٌ (إِذَا وَقَعَتْ فِي الْبِئْرِ نَجَاسَةٌ فَأُخْرِجَتْ ثُمَّ نُزِحَتْ طَهُرَتْ) وَالْقِيَاسُ أَنَّهُ لَا تَطْهُرُ، لِأَنَّهُ إِذَا تَنَجَّسَ الْمَاءُ تَنَجَّسَ الطِّينُ، فَإِذَا نَزَحَ الْمَاءَ بَقِيَ الطِّينُ نَجِسًا، فَكُلَّمَا نَبَعَ الْمَاءُ نَجَّسَهُ لَكُنَّا خَالَفْنَا الْقِيَاسَ بِإِجْمَاعِ السَّلَفِ، وَمَا رُوِيَ عَنْهُمْ مِنَ الْآثَارِ غَيْرُ مَعْقُولِ الْمَعْنَى، فَالظَّاهِرُ أَنَّهُمْ قَالُوهُ سَمَاعًا.
+p: (وَإِذَا وَقَعَ فِي آبَارِ الْفَلَوَاتِ مِنَ الْبَعْرِ وَالرَّوْثِ وَالْأَخْثَاءِ لَا يُنَجِّسُهَا مَا لَمْ يَسْتَكْثِرْهُ النَّاظِرُ) لِأَنَّ آبَارَ الْفَلَوَاتِ بِغَيْرِ حَوَاجِزَ، وَالدَّوَابُّ تَبْعَرُ حَوْلَهَا وَالرِّيَاحُ تُلْقِيهَا فِيهَا، فَكَانَ فِي الْقَلِيلِ ضَرُورَةٌ دُونَ الْكَثِيرِ.
+p: وَحَدُّهُ أَنْ يَأْخُذَ رُبُعَ وَجْهِ الْمَاءِ عَنْ مُحَمَّدٍ، وَقِيلَ: ثُلُثُهُ، وَقِيلَ: أَنْ لَا يَخْلُوَ دَلْوٌ مِنْ شَيْءٍ مِنْهُ، وَالْمُخْتَارُ مَا ذَكَرَهُ فِي الْكِتَابِ وَهُوَ أَنْ يَسْتَكْثِرَهُ النَّاظِرُ، وَهُوَ الْمَرْوِيُّ عَنْ صَاحِبِ الْمَذْهَبِ رَضِيَ اللَّهُ عَنْهُ، وَالرَّطْبُ وَالْيَابِسُ وَالصَّحِيحُ وَالْمُنْكَسِرُ سَوَاءٌ لِعُمُومِ الْبَلْوَى وَآبَارُ الْأَمْصَارِ كَذَلِكَ، وَقِيلَ يُعْتَبَرُ مَا ذَكَرْنَا مِنَ الضَّرُورَةِ.
+p: قَالَ: (وَخُرْءُ الْحَمَامِ وَالْعُصْفُورِ لَا يُفْسِدُهَا ‹ف›) لِأَنَّهُ لَيْسَ بِنَجِسٍ عَلَى مَا سَيَأْتِي إِنْ شَاءَ اللَّهُ تَعَالَى. قَالَ: (وَإِذَا مَاتَ فِي الْبِئْرِ فَأْرَةٌ أَوْ عُصْفُورَةٌ أَوْ نَحْوُهُمَا نُزِحَ مِنْهَا عِشْرُونَ دَلْوًا إِلَى الثَّلَاثِينَ) لِمَا رُوِيَ عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ أَنَّهُ يُنْزَحُ مِنْهَا دِلَاءٌ، وَعَنْ أَنَسٍ عِشْرُونَ دَلْوًا، وَعَنِ النَّخَعِيِّ عِشْرُونَ أَوْ ثَلَاثُونَ،
+t: Fasıl. {Kuyuya necâset düşer, çıkarılır, sonra kuyu boşaltılırsa temiz olur.} Kıyasa göre temiz olmaması gerekirdi; çünkü su necis olunca çamuru da necis olur. Su çekilince necis çamur kalır ve çıkan her suyu necis kılar. Fakat biz selefin icmâı sebebiyle kıyası bıraktık. Onlardan gelen sözler akılla kavranan bir sebebe dayanmaz; öyleyse açık olan, bunu işiterek söyledikleridir.
+t: ¶{Kırdaki kuyulara koyun ve deve tersi, at ve eşek tersi, sığır tersi düşerse bakan onu çok görmedikçe kuyuyu necis kılmaz.} Çünkü kır kuyularının çevresinde engel yoktur. Hayvanlar çevresine tersler, rüzgâr da onu kuyuya atar. Azında zaruret vardır, çoğunda yoktur.
+t: ¶Çoğun sınırı Muhammed’den “suyun yüzünün dörtte birini kaplamasıdır” diye nakledilir. Üçte biri de denmiştir; “hiçbir kovanın ondan boş çıkmamasıdır” da denmiştir. Tercih edilen, kitapta söylenendir: bakanın onu çok görmesi. Mezhebin sahibinden (Ebû Hanîfe’den) rivayet edilen de budur. Belvâ genel olduğundan yaş, kuru, bütün ve kırık birdir. Şehir kuyuları da böyledir. “Söylediğimiz zaruretin bulunmasına bakılır” da denmiştir.
+t: ¶Müellif dedi ki: {Güvercin ve serçe pisliği kuyuyu bozmaz ‹ف›.} Çünkü necis değildir; bu, inşallah ileride gelecektir. Müellif dedi ki: {Kuyuda fare, serçe veya benzeri bir hayvan ölürse yirmi kovadan otuza kadar su çekilir.} Çünkü Hz. Ali’den birkaç kova çekileceği, Enes’ten yirmi kova, Nehaî’den yirmi veya otuz kova rivayet edilmiştir.
+k: **Harfler.** ‹ف› güvercin ve serçe pisliğinin kuyuyu bozmaması: **Şâfiî** ayrılır.
+k: “İşiterek söylemişlerdir” sözünün mânâsı şudur: Kova sayısı akıl yürütmeyle bulunamaz. Sahâbe ve tâbiîn böyle bir sayı söyleyince bunu Hz. Peygamber’den duydukları kabul edilir. el-Hidâye de kuyu meselelerinin kıyasa değil âsâra (rivayetlere) uymaya dayandığını yazar.[^1]
+k: Şâfiî güvercin pisliğini, kokmuş ve bozulmuş bir şeye dönüştüğü için tavuk pisliğine benzetir. Hanefîlerin delili, mescitlerin temiz tutulması emredildiği hâlde orada güvercin bulundurmakta müslümanların birleşmiş olmasıdır.[^1]
+kd: Yırtıcı kuşların pisliği, farenin idrarı ve iğne ucu kadar sıçrayan idrar da esah olan görüşte kuyunun boşaltılmasını gerektirmez.[^2] Ters meselesinde itimat edilen ölçü, bakanın az görmesidir.[^3]
+dk: Farede yirmi kova hakkında Hz. Ali, Enes ve Nehaî’den nakledilen bu rivayetleri hadis tahrîc edenler bulamamıştır. Tahâvî’nin Hz. Ali’den naklettiği başka bir sözde kuyunun suyunun çekileceği söylenir.[^4][^5] İbn Hazm, bu sayıları seleften kimsenin söylemediğini ileri sürmüştür.[^6]
+ky: هن 1/24 | kuyularda rivayete uyma; güvercin pisliği
+ky: رد 1/220 | yırtıcı kuş, fare idrarı, sıçrayan idrar
+ky: رد 1/221 | azın ölçüsü
+ky: عر 1/56 | kova rivayetlerinin bulunamaması
+ky: عر 1/57 | Hz. Ali’den gelen söz
+ky: عر 1/58 | İbn Hazm’ın itirazı
+bs: Kuyuda ölen hayvan
+p: فَالْعِشْرُونَ لِلْإِيجَابِ وَالثَّلَاثُونَ لِلِاسْتِحْبَابِ، وَعَنْ مُحَمَّدٍ فِي الْفَأْرَتَيْنِ عِشْرُونَ، وَفِي الثَّلَاثِ أَرْبَعُونَ، وَعَنْ أَبِي يُوسُفَ فِي الْفَأْرَةِ عِشْرُونَ إِلَى أَرْبَعٍ، وَفِي الْخَمْسِ أَرْبَعُونَ إِلَى تِسْعٍ، وَفِي الْعَشْرِ جَمِيعُ الْمَاءِ. قَالَ: (وَفِي الْحَمَامَةِ وَالدَّجَاجَةِ وَنَحْوِهِمَا مِنْ أَرْبَعِينَ إِلَى سِتِّينَ) هَكَذَا رُوِيَ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، وَلِأَنَّهَا ضِعْفُ الْفَأْرَةِ فَضَعَّفْنَا الْوَاجِبَ.
+p: (وَفِي الْآدَمِيِّ وَالشَّاةِ وَالْكَلْبِ جَمِيعُ الْمَاءِ) هَكَذَا حَكَمَ ابْنُ عَبَّاسٍ وَابْنُ الزُّبَيْرِ فِي بِئْرِ زَمْزَمَ حِينَ مَاتَ فِيهَا الزِّنْجِيُّ، وَلِأَنَّهُ لِثِقَلِهِ يَنْزِلُ إِلَى قَعْرِ الْبِئْرِ فَيُلَاقِي جَمِيعَ الْمَاءِ. قَالَ: (وَإِنِ انْتَفَخَ الْحَيَوَانُ أَوْ تَفَسَّخَ نُزِحَ جَمِيعُ الْمَاءِ) لِأَنَّهُ لَا يَخْلُو عَنْ بِلَّةٍ نَجِسَةٍ فَتَشِيعُ فَصَارَ كَمَا إِذَا وَقَعَتِ ابْتِدَاءً،
+p: وَلَوْ وَقَعَ الْحَيَوَانُ فِي الْبِئْرِ ثُمَّ أُخْرِجَ حَيًّا فَإِنْ كَانَ طَاهِرًا كَالْآدَمِيِّ وَمَا يُؤْكَلُ لَحْمُهُ، فَإِنْ لَمْ يَكُنْ عَلَى بَدَنِهِ نَجَاسَةٌ لَمْ يُنْزَحْ شَيْءٌ، وَإِنْ كَانَ عَلَى مَخْرَجِهِ نَجَاسَةٌ نُزِحَ الْجَمِيعُ، وَكَذَلِكَ سِبَاعُ الطَّيْرِ وَالْوَحْشِ وَهُوَ الصَّحِيحُ، وَكَذَلِكَ الْبَغْلُ وَالْحِمَارُ لَا يَصِيرُ الْمَاءُ مَشْكُوكًا فِيهِ؛ لِأَنَّ بَدَنَ هَذِهِ الْحَيَوَانَاتِ طَاهِرٌ، وَإِنْ وَصَلَ الْمَاءُ إِلَى لُعَابِهِ أَخَذَ حُكْمَهُ.
+p: وَذَكَرَ الْقُدُورِيُّ: إِنْ كَانَ الرَّجُلُ مُحْدِثًا نُزِحَ أَرْبَعُونَ دَلْوًا، وَإِنْ كَانَ جُنُبًا فَالْجَمِيعُ. وَقَالَ مُحَمَّدٌ: إِنْ نَوَى الْغُسْلَ أَوِ الْوُضُوءَ يَصِيرُ مُسْتَعْمَلًا فَيَفْسَدُ وَإِلَّا فَلَا. وَعَنْ أَبِي حَنِيفَةَ رَضِيَ اللَّهُ عَنْهُ فِي الْكَافِرِ يُنْزَحُ جَمِيعُ الْمَاءِ فَإِنَّهُ لَا يَخْلُو بَدَنُهُ مِنَ النَّجَاسَةِ غَالِبًا.
+t: Yirmi vâcip, otuz müstehaptır. Muhammed’den iki farede yirmi, üç farede kırk kova nakledilmiştir. Ebû Yûsuf’tan farede dörde kadar yirmi, beş farede dokuza kadar kırk, on farede bütün su nakledilmiştir. Müellif dedi ki: {Güvercin, tavuk ve benzerlerinde kırktan altmışa kadar.} Ebû Saîd el-Hudrî’den böyle rivayet edilmiştir. Bir sebep de bunların farenin iki katı olmasıdır; biz de vâcip olanı iki katına çıkardık.
+t: ¶{İnsanda, koyunda ve köpekte bütün su çekilir.} İbn Abbâs ve İbnü’z-Zübeyr, içinde zencinin öldüğü zemzem kuyusunda böyle hükmetmiştir. Bir sebep de ağır olduğundan kuyunun dibine inip bütün suya değmesidir. Müellif dedi ki: {Hayvan şişer veya dağılırsa bütün su çekilir.} Çünkü necis bir yaşlık taşır, bu yaşlık suya yayılır; baştan necâset düşmüş gibi olur.
+t: ¶Hayvan kuyuya düşer, sonra canlı çıkarılırsa bakılır. İnsan ve eti yenen hayvan gibi temizse ve bedeninde necâset yoksa hiçbir şey çekilmez. Çıkış yerinde necâset varsa bütün su çekilir. Yırtıcı kuşlar ve yabani hayvanlar da böyledir; sahih olan budur. Katır ve eşekte de su şüpheli olmaz; çünkü bu hayvanların bedeni temizdir. Su hayvanın salyasına değerse salyanın hükmünü alır.
+t: ¶Kudûrî şöyle demiştir: Düşen adam abdestsizse kırk kova, cünüpse bütün su çekilir. Muhammed der ki: Gusle veya abdeste niyet ederse su kullanılmış olur ve bozulur; yoksa bozulmaz. Ebû Hanîfe’den, kâfir düşerse bütün suyun çekileceği nakledilmiştir; çünkü bedeni çoğunlukla necâsetten uzak kalmaz.
+k: Kuyuda ölen hayvanın hükmü iki sebebe dayanır: ölürken kan bedenine dağılıp onu necis kılar, o da değdiği suyu necis kılar. Hayvan ne kadar iri ise değdiği su o kadar çoktur. Fare kendi cüssesine göre az suya, tavuk ve kedi daha çoğuna, insan ve koyun bütün suya değer.[^1]
+kd: Fetva kitabındaki sıra şöyledir: beş fareye kadar tavuk gibi, altı fare koyun gibidir; iki fare tek fare gibidir. İki kedi koyun gibidir.[^2] Bedende hades bulunması meselesinde bugün tutulan görüş, kullanılmış suyun temiz oluşudur. Bu yüzden abdestsiz veya cünübün dalmasıyla kuyunun bütün suyu kullanılmış olmaz.[^3]
+kd: Hayvan şişmemiş olsa bile kuyuya düşen kopmuş kuyruk gibi kanlı bir parça bütün suyun çekilmesini gerektirir. Kan ve idrarın bir damlası da böyledir.[^4] Suyu çekmeden önce ölü çıkarılır; çıkarılmadan çekilen su sayılmaz.[^5][^6]
+kd: Hayvan ölü bulunur, ne zaman düştüğü bilinmezse Ebû Hanîfe’ye göre şişmemişse bir gün bir gecelik, şişmiş veya dağılmışsa üç gün üç gecelik namaz iade edilir. Ebû Yûsuf ile Muhammed’e göre ne zaman düştüğü anlaşılmadıkça iade gerekmez; çünkü kesin olan şüpheyle kalkmaz.[^7] el-Attâbî ikisinin sözünü tercih etmiş, Kāsım b. Kutluboğa buna katılmamıştır: Mevsılî’nin de bulunduğu âlimler Ebû Hanîfe’nin sözünü esas almıştır.[^8]
+dk: Zemzem kuyusu haberinin İbn Abbâs’a varan yolunda kopukluk vardır. İbnü’z-Zübeyr’e varan yolu Tahâvî kopuksuz senedle rivayet etmiştir. Orada su kesilmeyince “Yeter” denmiştir.[^9][^10] Tavukta Ebû Saîd el-Hudrî sözünü ise tahrîc edenler görmemiştir.[^9]
+dk: İbn Kutluboğa, bu ölçülere “akılla kavranmaz” denip ardından “farenin iki katıdır” diye sebep gösterilmesinin çeliştiğini belirtir.[^9]
+ky: بد 1/75 | hayvanın suya değmesi
+ky: رد 1/217 | birden çok fare ve kedi
+ky: رد 1/202 | kuyuya dalan kimse
+ky: رد 1/211 | kan, idrar ve kanlı parça
+ky: رد 1/212 | önce ölüyü çıkarmak
+ky: تب 1/28 | çıkarmadan çekilen suyun sayılmaması
+ky: هن 1/25 | düşme vakti bilinmeyen hayvan
+ky: رد 1/219 | iki görüşten hangisinin esas alındığı
+ky: عر 1/58 | zemzem haberi; tavuk; iki kat sözü
+ky: عر 1/59 | İbnü’z-Zübeyr’in sözü
+bs: Kova ve kuyunun boşaltılamaması
+p: قَالَ: (وَيُعْتَبَرُ فِي كُلِّ بِئْرٍ دَلْوُهَا) لِأَنَّ السَّلَفَ أَطْلَقُوا فَيُنْصَرَفُ إِلَى الْمُعْتَادِ كَمَا فِي النُّقُودِ؛ وَعَنْ أَبِي حَنِيفَةَ أَنَّهُ قَدَّرَهُ بِالصَّاعِ. (وَإِذَا لَمْ يُمْكِنْ إِخْرَاجُ جَمِيعِ الْمَاءِ نُزِحَ مِنْهَا مِائَتَا دَلْوٍ إِلَى ثَلَثِمِائَةٍ) لِأَنَّ غَالِبَ مَاءِ الْآبَارِ لَا يَزِيدُ عَلَى ذَلِكَ، وَهَذَا أَيْسَرُ عَلَى النَّاسِ، وَهُوَ الْمَرْوِيُّ عَنْ مُحَمَّدٍ.
+p: وَقَالَ أَبُو حَنِيفَةَ: يُنْزَحُ حَتَّى يَغْلِبَهُمُ الْمَاءُ وَلَمْ يُقَدِّرْ فِيهِ شَيْئًا، فَيَعْمَلُ بِغَلَبَةِ الظَّنِّ، فَيُرْجَعُ إِلَى قَوْلِ رَجُلَيْنِ لَهُمَا مَعْرِفَةٌ بِذَلِكَ. وَإِذَا نُزِحَ مَا وَجَبَ نَزْحُهُ وَحُكِمَ بِطَهَارَةِ الْبِئْرِ طُهِّرَ الدَّلْوُ وَالرِّشَا وَالْبَكَرَةُ وَنَوَاحِيهَا وَيَدُ الْمُسْتَقَى، مَرْوِيٌّ ذَلِكَ عَنْ أَبِي يُوسُفَ رَحِمَهُ اللَّهُ.
+t: Müellif dedi ki: {Her kuyuda kendi kovasına itibar edilir.} Çünkü selef kovayı kayıtsız söylemiştir; paralarda olduğu gibi bu, âdet olana döner. Ebû Hanîfe’den kovayı bir sâ‘ ile takdir ettiği de nakledilmiştir. {Bütün suyu çıkarmak mümkün olmazsa iki yüz kovadan üç yüze kadar çekilir.} Çünkü kuyuların suyu çoğunlukla bundan fazla olmaz. Bu insanlara daha kolaydır ve Muhammed’den rivayet edilmiştir.
+t: ¶Ebû Hanîfe der ki: Su onlara üstün gelinceye kadar çekilir. Bunda bir sayı vermemiştir. Öyleyse ağır basan kanaatle amel edilir ve bunu bilen iki adamın sözüne başvurulur. Çekilmesi gereken su çekilip kuyunun temizliğine hükmedilince kova, ip, makara, kuyunun kenarları ve su çekenin eli de temiz olur; bu, Ebû Yûsuf’tan rivayet edilmiştir. Allah ona rahmet etsin.
+k: Kova büyükse sayı küçülür: Yirmi kova alan büyük bir kovayla bir kere çekilse yeter; çünkü maksat hâsıl olmuştur.[^1] Muhammed’in sayısı, kendi beldesinde gördüğü kuyulara dayanır görünür.[^1]
+kd: Suyu tükenmeyen kuyuda, suyu tanıyan âdil iki kimsenin sözüyle içindeki kadar su çekilir; fetva buna göredir. Muhammed’in iki yüz-üç yüz ölçüsüyle fetva verildiği de söylenmiştir. Bu daha kolaydır, öbürü daha ihtiyatlıdır.[^2][^3]
+kd: Kovanın çoğunun dolması yeter. Kuyunun suyu gereken sayıdan az çıkarsa bulunanı çekmek yeter; sonra su artsa yeniden çekmek gerekmez.[^4]
+tb: Kuyuda ölen hayvan ve çekilecek su
+| Durum | Vâcip | Müstehap |
+| Fare, serçe | 20 kova | 30 kovaya kadar |
+| Güvercin, tavuk, kedi | 40 kova | 60 kovaya kadar |
+| İnsan, koyun, köpek | Bütün su | – |
+| Şişen veya dağılan her hayvan | Bütün su | – |
+| Bedeni temiz, canlı çıkan hayvan | Yok | – |
+| Suyu tükenmeyen kuyu | İçindeki kadar; Muhammed’e göre 200 kova | Muhammed’e göre 300 kovaya kadar |
+ky: هن 1/25 | büyük kova; Muhammed’in sayısı
+ky: رد 1/214 | iki kişinin sözü
+ky: رد 1/215 | yüzlerle takdir
+ky: رد 1/217 | kovanın çoğu; suyun yetmemesi
+oz: Tabaklanan deri temiz olur; insan ve domuz derisi bunun dışındadır.
+oz: Ölü hayvanın kıl, kemik, boynuz ve tüy gibi canlılık taşımayan parçaları temizdir; domuzun hiçbir parçası temiz değildir.
+oz: Kuyuda ölçü seleften gelen sözlerdir; necâset çıkarılmadan çekilen su sayılmaz.
+oz: Hayvan küçükse belli sayıda kova, büyükse veya şişip dağılmışsa bütün su çekilir.
+al: Tilki derisinden yapılmış, tabaklanmış bir kürkle namaz kılınır mı? | Kılınır; tabaklanan deri temizdir.
+al: Kuyuya düşen kedi canlı çıkarılsa ne yapılır? | Bedeninde necâset yoksa bir şey çekilmez. Ağzı suya değmişse su, kedi artığının hükmünü alır.
+al: Kuyuda şişmiş bir fare bulunsa kaç kova çekilir? | Bütün su çekilir; yirmi kova, şişmemiş fare içindir.
+al: Kuyuya bir damla kan düşse hüküm nedir? | Az sudaki necâset gibidir; bütün su çekilir.
+s: Hangi deri tabaklanınca da temizlenmez? | Domuz derisi | Köpek derisi | Tilki derisi | Ölü koyun derisi || Domuzun kendisi necistir.
+s: Ölü hayvanın kemiği niçin temizdir? | Kemikte hayat bulunmadığı için | Yıkandığı için | Kuru olduğu için | Az olduğu için || Hayat bulunmayan yerde ölüm de bulunmaz.
+s: Kuyuya düşen deve tersinin çokluğu neyle bilinir? | Bakanın çok görmesiyle | Yirmi taneyle | Kokusuyla | Kovanın dolmasıyla || Ebû Hanîfe’den rivayet edilen budur.
+s: Kuyuda tavuk ölürse vâcip olan kaç kovadır? | Kırk | Yirmi | Otuz | Altmış || Altmışa kadarı müstehaptır.
+s: Kuyu temizlenince kovanın hükmü nedir? | O da temiz olur | Ayrıca yıkanır | Kırılır | Üç gün bekletilir || Ebû Yûsuf’tan böyle rivayet edilmiştir.
+
+# 1-010
+## الْأَسْآرُ | Artık sular: insanın ve hayvanların artığı
+g: İçilen kapta kalan suya artık (سؤر) denir. Artığın hükmü, suya karışan salyaya; salyanın hükmü de çıktığı ete bağlıdır. Bu bahiste artıklar dörde ayrılır: temiz, mekruh, necis ve şüpheli.
+bs: Temiz artık
+p: فَصْلٌ (سُؤْرُ الْآدَمِيِّ وَالْفَرَسِ وَمَا يُؤْكَلُ لَحْمُهُ طَاهِرٌ) الْأَسْآرُ أَرْبَعَةٌ: طَاهِرٌ غَيْرُ مَكْرُوهٍ، وَهُوَ سُؤْرُ الْآدَمِيِّ جُنُبًا كَانَ أَوْ حَائِضًا أَوْ مُشْرِكًا؛ لِأَنَّ النَّبِيَّ ﷺ شَرِبَ وَأَعْطَى فَضْلَ سُؤْرِهِ أَعْرَابِيًّا عَنْ يَمِينِهِ فَشَرِبَ، ثُمَّ شَرِبَ أَبُو بَكْرٍ سُؤْرَ الْأَعْرَابِيِّ، وَأَرَادَ ﷺ أَنْ يُصَافِحَ أَبَا هُرَيْرَةَ فَقَالَ: إِنِّي جُنُبٌ، فَقَالَ ﷺ: «الْمُؤْمِنُ لَا يَنْجُسُ»،
+p: وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَائِشَةَ رَضِيَ اللَّهُ عَنْهَا: «نَاوِلِينِي الْخُمْرَةَ، قَالَتْ: إِنِّي حَائِضٌ، قَالَ: لَيْسَتْ حَيْضَتُكِ فِي يَدِكِ» إِشَارَةٌ إِلَى أَنَّ النَّجِسَ مَوْضِعُ الْحَيْضِ، وَلِأَنَّ بَدَنَ الْإِنْسَانِ طَاهِرٌ مُسْلِمًا كَانَ أَوْ كَافِرًا، فَإِنَّ النَّبِيَّ ﷺ أَنْزَلَ وَفْدَ ثَقِيفٍ فِي الْمَسْجِدِ، وَلَوْ كَانَتْ أَبْدَانُهُمْ نَجِسَةً لَمْ يُنْزِلْهُمْ فِيهِ تَنْزِيهًا لَهُ وَكَذَا سُؤْرُ مَا يُؤْكَلُ لَحْمُهُ؛
+p: لِأَنَّهُ مُتَوَلِّدٌ مِنْ لَحْمِهِ فَيَكُونُ طَاهِرًا كَاللَّبَنِ إِلَّا الدَّجَاجَةَ الْمُخَلَّاةَ وَالْإِبِلَ وَالْبَقَرَ الْجَلَّالَةَ فَإِنَّهُ مَكْرُوهٌ لِاحْتِمَالِ بَقَاءِ النَّجَاسَةِ عَلَى مِنْقَارِهَا وَفَمِهَا، وَكَذَا سُؤْرُ الْفَرَسِ؛ لِأَنَّ كَرَاهَةَ لَحْمِهِ عِنْدَ أَبِي حَنِيفَةَ لِاحْتِرَامِهِ لَا لِنَجَاسَتِهِ، وَعَنْهُ أَنَّهُ مَكْرُوهٌ كَلَحْمِهِ.
+t: Fasıl. {İnsanın, atın ve eti yenen hayvanın artığı temizdir.} Artıklar dört türlüdür. Birincisi temiz olup mekruh olmayandır. Bu, cünüp, hayızlı veya müşrik de olsa insanın artığıdır. Çünkü Hz. Peygamber içmiş, artığının kalanını sağındaki bedeviye vermiş, o da içmiştir; sonra Ebû Bekir bedevinin artığını içmiştir. Hz. Peygamber Ebû Hüreyre ile musâfaha etmek istemiş, o “Ben cünübüm” deyince “Mümin necis olmaz” buyurmuştur.
+t: ¶Hz. Peygamber Âişe’ye “Bana seccadeyi uzat” buyurmuş, Âişe “Ben hayızlıyım” deyince “Hayzın elinde değildir” demiştir. Bu, necis olanın hayız yeri olduğuna işarettir. Bir sebep de müslüman olsun kâfir olsun insanın bedeninin temiz olmasıdır. Çünkü Hz. Peygamber Sakîf heyetini mescitte konuk etmiştir; bedenleri necis olsaydı mescidi korumak için onları orada konuk etmezdi. Eti yenenin artığı da böyledir;
+t: ¶çünkü salyası etinden meydana gelir, süt gibi temiz olur. Ancak serbest dolaşan tavuk ile necâset yiyen deve ve sığır böyle değildir. Onların artığı mekruhtur; gagalarında ve ağızlarında necâset kalmış olabilir. Atın artığı da temizdir. Çünkü Ebû Hanîfe’ye göre atın etinin mekruh olması saygınlığındandır, necis olmasından değil. Ondan, atın artığının da eti gibi mekruh olduğu nakledilmiştir.
+k: Atın artığı hakkında esah olan, kerâhetsiz temiz olmasıdır. Akıcı kanı olmayan hayvanın artığı da böyledir.[^1] Ebû Yûsuf ile Muhammed’e göre de atın artığı temizdir; çünkü onlara göre eti yenir.[^2]
+kd: Fetvaya esas görüşte insanın artığı, cünüp, kâfir veya kadın olsun temizdir. Yabancı erkekle kadının birbirinin artığını, ondan haz duyulacağı için içmesi ise mekruhtur.[^3] Hüküm ağzın temiz olmasına bağlıdır; içki içenin hemen ardından bıraktığı artık necistir.[^1][^4]
+dk: Bedevi hadisi Buhârî’dedir; orada Ebû Bekir’in bedevinin artığını içtiği bulunmaz. Musâfaha haberi ise Buhârî ve Müslim’de başka türlü anlatılır: Ebû Hüreyre cünüp iken Hz. Peygamber’e rastlamış, çekilip gusletmiş, sonra gelip sebebini söylemiştir. Musâfaha için el uzatılması Huzeyfe hadisindedir.[^5]
+dk: Sakîf heyetinin mescitte konuk edildiğini Ebû Dâvûd rivayet etmiştir; Nevevî senedine hasen demiştir. Tahâvî’nin rivayetinde sahâbe “Bunlar necis bir topluluktur” deyince Hz. Peygamber, onların necisliğinin yere değil kendi nefislerine ait olduğunu söylemiştir.[^6]
+hd: bukhari | إِنَّ الْمُؤْمِنَ لَا يَنْجُسُ | Ebû Hüreyre’nin rivayetidir. Cünüplüğün bedeni necis kılmadığını gösterir.
+hd: muslim | إِنَّ حَيْضَتَكِ لَيْسَتْ فِي يَدِكِ | Hz. Âişe’nin rivayetidir. Hayızlının eli ve ağzı temizdir.
+ky: رد 1/222 | at; ağzın temizliği
+ky: هن 1/26 | atın artığında iki imamın görüşü
+ky: رد 1/221 | insanın artığı
+ky: رد 1/223 | içki içenin artığı
+ky: عر 1/60 | bedevi, musâfaha ve seccade hadisleri
+ky: عر 1/61 | Sakîf heyeti
+bs: Temiz fakat mekruh artık
+p: (وَالثَّانِي) طَاهِرٌ (مَكْرُوهٌ وَهُوَ سُؤْرُ الْهِرَّةِ وَالدَّجَاجَةِ الْمُخَلَّاةِ، وَسَوَاكِنِ الْبُيُوتِ) كَالْحَيَّةِ وَالْعَقْرَبِ وَالْفَأْرَةِ؛ لِأَنَّ نَجَاسَةَ لَحْمِهَا تُوجِبُ نَجَاسَتَهُ، إِلَّا أَنَّهُ لَمَّا لَمْ يُمْكِنِ الِاحْتِرَازُ عَنْهُ لِكَوْنِهَا مِنَ الطَّوَّافَاتِ عَلَيْنَا كَمَا أَشَارَ إِلَيْهِ النَّصُّ فَقُلْنَا بِالطَّهَارَةِ مَعَ الْكَرَاهَةِ.
+p: (وَ) كَذَا سُؤْرُ. (سِبَاعِ الطَّيْرِ) لِأَنَّ الْأَصْلَ طَهَارَةُ الْمِنْقَارِ إِلَّا أَنَّهَا تَأْكُلُ الْمَيْتَاتِ فَقُلْنَا بِالْكَرَاهَةِ، وَالْمَاءُ الْمَكْرُوهُ إِذَا تَوَضَّأَ بِهِ مَعَ وُجُودِ الْمَاءِ الْمُطْلَقِ كَانَ مَكْرُوهًا، وَعِنْدَ عَدَمِهِ لَا يَكُونُ مَكْرُوهًا. (وَالثَّالِثُ نَجِسٌ، وَهُوَ سُؤْرُ الْخِنْزِيرِ وَالْكَلْبِ وَسِبَاعِ الْبَهَائِمِ ‹ف›) أَمَّا الْخِنْزِيرُ فَلِأَنَّهُ نَجِسُ الْعَيْنِ وَلُعَابُهُ يَتَوَلَّدُ مِنْ لَحْمِهِ.
+t: {İkincisi} temiz olup {mekruh olandır; o da kedinin, serbest dolaşan tavuğun} ve yılan, akrep ve fare gibi {evlerde yaşayanların artığıdır.} Çünkü etlerinin necâseti artığın da necis olmasını gerektirir. Fakat nassın işaret ettiği gibi bunlar çevremizde dolaşanlardandır; onlardan sakınmak mümkün olmayınca temiz olduğuna, bununla birlikte mekruh olduğuna hükmettik.
+t: ¶{Yırtıcı kuşların} artığı {da} böyledir. Çünkü asıl olan gaganın temizliğidir; fakat bunlar leş yer, biz de mekruh olduğuna hükmettik. Mutlak su varken mekruh suyla abdest almak mekruhtur; mutlak su yokken mekruh değildir. {Üçüncüsü necistir; o da domuzun, köpeğin ve yırtıcı hayvanların artığıdır ‹ف›.} Domuzun artığı necistir; çünkü domuz kendisi necistir ve salyası etinden meydana gelir.
+k: **Harfler.** ‹ف› köpek ve domuz dışındaki yırtıcı hayvanın artığının necis olması: **Şâfiî** ayrılır.
+k: Ebû Yûsuf’a göre kedinin artığı mekruh değildir. Onun delili, Hz. Peygamber’in kediye kabı eğip içirmesi, sonra o suyla abdest almasıdır. Ebû Hanîfe ve Muhammed “Kedi yırtıcıdır” hadisini alır. Dolaşma illeti necâseti düşürür, kerâhet kalır.[^1]
+kd: Buradaki mekruh, esah olan görüşte tenzîhen mekruhtur. Başka su bulunmazsa hiç mekruh olmaz.[^2][^3] Kapalı tutulan ve gagası ayaklarının altına ulaşmayan tavuğun artığı mekruh değildir. Sahibinin gagasında pislik olmadığını bildiği yırtıcı kuş da böyledir; meşâyih bu rivayeti beğenmiştir.[^1]
+kd: Kedi fare yer ve hemen ardından su içerse o su necis olur. Yabani kedinin artığı da necistir.[^4]
+dk: “Kedi yırtıcıdır” hadisi zayıftır. Kediye kabı eğme hadisinin Dârekutnî’deki senedi de zayıftır. “O necis değildir, çevrenizde dolaşanlardandır” hadisini ise Tirmizî sahih saymıştır.[^5]
+hd: tirmidhi | إِنَّهَا لَيْسَتْ بِنَجَسٍ إِنَّمَا هِيَ مِنَ الطَّوَّافِينَ عَلَيْكُمْ أَوِ الطَّوَّافَاتِ | Ebû Katâde’nin rivayetidir. Şerhte “nas” denilen budur; dolaşma illeti bu hadisten alınır.
+ky: هن 1/26 | kedi, kapalı tavuk, yırtıcı kuş
+ky: رد 1/224 | kerâhetin derecesi
+ky: رد 1/225 | başka su bulunmaması
+ky: رد 1/223 | fare yiyen kedi; yabani kedi
+ky: عر 1/62 | kedi hadisleri
+bs: Necis ve şüpheli artık
+p: وَأَمَّا الْكَلْبُ فَلِأَنَّ النَّبِيَّ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ أَمَرَ بِغَسْلِ الْإِنَاءِ مِنْ وُلُوغِهِ ثَلَاثًا، وَفِي رِوَايَةٍ سَبْعًا، وَلِسَانُهُ يُلَاقِي الْمَاءَ دُونَ الْإِنَاءِ فَكَانَ أَوْلَى بِالنَّجَاسَةِ. وَأَمَّا سِبَاعُ فَلِأَنَّ فِيهِ لُعَابَهَا، وَأَنَّهُ نَجِسٌ لِتَوَلُّدِهِ مِنْ لَحْمٍ نَجِسٍ كَاللَّبَنِ بِخِلَافِ الْعَرَقِ فَإِنَّ فِيهِ ضَرُورَةً لِعُمُومِ الْبَلْوَى.
+p: (وَالرَّابِعُ مَشْكُوكٌ فِيهِ وَهُوَ سُؤْرُ الْبَغْلِ وَالْحِمَارِ ‹ف›) لِتَعَارُضِ الْأَدِلَّةِ، فَإِنَّ حُرْمَةَ اللَّحْمِ وَاللَّبَنِ دَلِيلُ النَّجَاسَةِ، وَطَهَارَةُ الْعَرَقِ دَلِيلُ الطَّهَارَةِ، فَإِنَّ النَّبِيَّ ﷺ كَانَ يَرْكَبُ الْحِمَارَ مُعْرَوْرِيًا فِي حَرِّ الْحِجَازِ وَيُصِيبُ الْعَرَقُ ثَوْبَهُ، وَكَانَ يُصَلِّي فِي ذَلِكَ الثَّوْبِ. وَمَعْنَى الشَّكِّ التَّوَقُّفُ فِيهِ فَلَا يَنْجَسُ الطَّاهِرُ وَلَا يَطْهُرُ النَّجِسُ.
+p: (وَعِنْدَ عَدَمِ الْمَاءِ يَتَوَضَّأُ بِهِ وَيَتَيَمَّمُ) احْتِيَاطًا لِلْخُرُوجِ عَنِ الْعُهْدَةِ، وَأَيْهُمَا قَدَّمَ جَازَ؛ لِأَنَّ الْمُطَهِّرَ مِنْهُمَا غَيْرُ مُتَيَقَّنٍ فَلَا فَائِدَةَ فِي التَّرْتِيبِ. وَقَالَ زُفَرُ: يَبْدَأُ بِالْوُضُوءِ لِيَصِيرَ عَادِمًا لِلْمَاءِ حَقِيقَةً، وَجَوَابُهُ إِنْ كَانَ طَهُورًا فَالتَّيَمُّمُ ضَائِعٌ قَبْلَهُ أَوْ بَعْدَهُ،
+p: وَإِنْ كَانَ غَيْرَ طَهُورٍ فَالتَّيَمُّمُ مُعْتَبَرٌ سَوَاءٌ كَانَ قَبْلَهُ أَوْ بَعْدَهُ، وَلَا مَعْنَى لِاشْتِرَاطِ التَّرْتِيبِ، ثُمَّ قِيلَ: الشَّكُّ فِي طَهَارَتِهِ لِتَعَارُضِ الْأَدِلَّةِ، وَعَنْ مُحَمَّدٍ الشَّكُّ فِي طَهُورِيَّتِهِ لِأَنَّا لَا نَأْمُرُهُ بِغَسْلِ الْأَعْضَاءِ إِذَا تَوَضَّأَ بِهِ بَعْدَ مَا وَجَدَ الْمَاءَ، وَعَرَقُ كُلِّ دَابَّةٍ مِثْلُ سُؤْرِهَا.
+t: Köpeğin artığına gelince, Hz. Peygamber köpeğin yaladığı kabın üç kere, bir rivayette yedi kere yıkanmasını emretmiştir. Köpeğin dili kaba değil suya değer; öyleyse necis olmaya su daha lâyıktır. Yırtıcı hayvanlara gelince, artıklarında salyaları vardır. Salya, süt gibi necis etten meydana geldiği için necistir. Ter böyle değildir; belvâ genel olduğundan onda zaruret vardır.
+t: ¶{Dördüncüsü şüphelidir; o da katır ile eşeğin artığıdır ‹ف›.} Çünkü deliller çatışır: Etinin ve sütünün haram olması necâsete, terinin temizliği temizliğe delildir. Hz. Peygamber Hicaz sıcağında çıplak eşeğe biner, ter elbisesine değer ve o elbiseyle namaz kılardı. Şüphenin mânâsı hüküm vermekten geri durmaktır: Temizi necis kılmaz, necisi de temizlemez.
+t: ¶{Başka su bulunmadığında onunla abdest alınır ve teyemmüm edilir}; borçtan çıkmak için ihtiyat budur. Hangisini öne alsa câizdir. Çünkü ikisinden temizleyici olan kesin bilinmez, sıra gözetmenin faydası yoktur. Züfer der ki: Suyu gerçekten yok hâle getirmek için önce abdest alır. Cevabı şudur: Bu su temizleyici ise teyemmüm, önce de sonra da boşunadır.
+t: ¶Temizleyici değilse teyemmüm, önce de olsa sonra da olsa geçerlidir. Öyleyse sıra şart koşmanın mânâsı yoktur. Sonra “Deliller çatıştığı için şüphe temizliğindedir” denmiştir. Muhammed’den ise şüphenin temizleyiciliğinde olduğu nakledilmiştir. Çünkü biz onunla abdest alana, sonra su bulduğunda uzuvlarını yıkamasını emretmeyiz. Her hayvanın teri, artığı gibidir.
+k: **Harfler.** ‹ف› katır ile eşeğin artığının şüpheli olması: **Şâfiî** ayrılır.
+k: Köpeğin yaladığı kap Hanefîlere göre üç kere yıkanır. Şâfiî yedi kereyi şart koşar. Hanefîler yedi kere emrini İslâm’ın ilk devrine yorar. Ayrıca köpeğin idrarının değdiği şey üç yıkamayla temizlenir; artığı bundan daha hafiftir.[^1] Yırtıcı hayvanların artığında ise Şâfiî köpek ve domuz dışındakilere necis demez.[^1]
+kd: Fetvaya esas görüşte şüphe suyun temizliğinde değil, temizleyiciliğindedir. Bu yüzden bu su elbiseye değse namaza engel olmaz.[^2][^1] Annesi eşek olan katır böyledir; annesi kısrak veya inek olan katırın artığı temizdir.[^3]
+kd: Abdest ile teyemmüm aynı namaz için birleştirilir; ikisinin aynı anda bulunması şart değildir. Hangisini öne alırsa alsın, esah olan görüşte sahihtir.[^4]
+dk: Hurma nebîzi (hurma bekletilmiş su) hakkında metinde söz yoktur. Ebû Hanîfe’nin ilk görüşü, başka su yoksa onunla abdest alınmasıdır.[^5] Mezhepte sahih görülen ve fetva verilen, teyemmümün öne alınmasıdır.[^4]
+dk: Üç kere yıkama hadisini İbn Adî rivayet etmiştir; onu Hz. Peygamber’e yalnız Kerâbîsî ulaştırmıştır. Ebû Hüreyre’nin kendi uygulaması olarak ise senedi sahih görülmüştür. Yedi kere rivayeti Buhârî ve Müslim’dedir.[^6][^7] Çıplak eşeğe binme, Benî Kurayza’ya gidiş haberinde vardır; terin elbiseye değmesi orada anılmaz.[^7]
+hd: muslim | طُهُورُ إِنَاءِ أَحَدِكُمْ إِذَا وَلَغَ فِيهِ الْكَلْبُ أَنْ يَغْسِلَهُ سَبْعَ مَرَّاتٍ | Ebû Hüreyre’nin rivayetidir. Kabın yıkanmasının emredilmesi suyun necis olduğunu gösterir.
+tb: Artıkların hükmü
+| Kimin artığı | Hükmü | Onunla abdest |
+| İnsan, at, eti yenen hayvan | Temiz | Câiz |
+| Kedi, serbest tavuk, yırtıcı kuş, ev haşeresi | Temiz, mekruh | Başka su varken mekruh, yokken mekruh değil |
+| Domuz, köpek, yırtıcı hayvan | Necis | Câiz değil |
+| Eşek, katır | Şüpheli | Başka su yoksa abdest alınır, teyemmüm de edilir |
+ky: هن 1/26 | kabın yıkanması; yırtıcı hayvanlar; şüphenin yeri
+ky: رد 1/226 | şüphenin temizleyicilikte oluşu
+ky: رد 1/225 | katırın annesi
+ky: رد 1/227 | abdest ile teyemmüm; nebîz
+ky: هن 1/27 | hurma nebîzi
+ky: عر 1/62 | üç kere yıkama
+ky: عر 1/63 | yedi kere yıkama; eşeğe binme
+oz: Artığın hükmü salyaya, salyanın hükmü ete bağlıdır.
+oz: İnsanın artığı temizdir; cünüplük, hayız ve küfür bunu değiştirmez.
+oz: Kedi gibi evde dolaşanların artığı sakınma zorluğundan dolayı temizdir, fakat mekruhtur.
+oz: Köpek, domuz ve yırtıcı hayvanların artığı necistir.
+oz: Eşek ve katır artığından başka su yoksa hem abdest alınır hem teyemmüm edilir.
+al: Kedinin içtiği kaptaki suyla abdest alınabilir mi? | Başka su varsa mekruhtur, yoksa mekruh değildir. Kedi az önce fare yemişse su necistir.
+al: Hayızlı kadının içtiği bardaktan içmek câiz midir? | Câizdir. Hayız eli ve ağzı necis kılmaz.
+al: Köpeğin yaladığı kap nasıl temizlenir? | İçindeki dökülür, kap üç kere yıkanır.
+al: Yalnız eşeğin içtiği su varsa ne yapılır? | Onunla abdest alınır ve teyemmüm edilir; hangisi önce olursa olsun yeter.
+s: Kedinin artığı niçin necis sayılmamıştır? | Çevremizde dolaştığı ve sakınmak mümkün olmadığı için | Eti yendiği için | Küçük olduğu için | Suyu az içtiği için || Hadisteki “dolaşanlar” sözü buna işaret eder.
+s: Atın etinin mekruh oluşu Ebû Hanîfe’ye göre nedendir? | Saygınlığından | Necis olduğundan | Leş yediğinden | Yırtıcı olduğundan || Bu yüzden artığı temizdir.
+s: Şüpheli artıkta önce abdest almayı şart koşan kimdir? | Züfer | Ebû Yûsuf | Muhammed | Hasan || Böylece teyemmüm sırasında su kalmamış olur.
+s: Fetvaya esas görüşe göre eşeğin artığında şüphe nerededir? | Temizleyiciliğinde | Temizliğinde | Renginde | İçilmesinde || Bu su elbiseye değse namaza engel olmaz.
 
