@@ -84,8 +84,8 @@ for C in (sys.argv[1:] or sorted({os.path.basename(f)[0] for f in glob.glob(D+'u
             if k=='m':
                 w=nz(v).split();MM+=w;say['m']+=len(w)
                 if M[my:my+len(w)]!=w:HATA.append(f'{y} METİN DEPODAN AYRI: {[ (a,b) for a,b in zip(M[my:my+len(w)],w) if a!=b][:3]}')
-                my+=len(w);bek=[v,''];continue
-            if k=='mt':bek[1]=v;continue
+                my+=len(w);bek=[bek[0]+(' ' if bek[0][-1] in '.،؛:' else '. ')+v,bek[1]] if bek else [v,''];continue # art arda iki m: birleşir
+            if k=='mt':bek[1]=(bek[1]+' '+v).strip();continue
             if k in('a','h'):
                 son,_,bas=v[2:].partition(' | ');r=al(son,y)
                 if not r:continue
