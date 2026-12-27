@@ -21,7 +21,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 
 ## Durum
 <!--DURUM-->
-- Yazılan son ünite: 122 (Yağmur sebebiyle iki namazı birleştirmek). Sıradaki: 123 cuma (Muğnî 1/535)
+- Yazılan son ünite: 139 (Karışık ve işlemeli kumaş, necis elbise ve yağ). Sıradaki: 140 bayram namazı (Muğnî 1/587)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 - `minhactalib-unite/00.txt` geçicidir; gerçek mukaddime birinci cilt bitince yazılır.
