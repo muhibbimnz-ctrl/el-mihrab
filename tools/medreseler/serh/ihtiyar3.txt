@@ -1,181 +1,261 @@
 # el-İhtiyâr; ihtiyar-unite/ klasöründen ihtiyar-kur.py ile derlenir, elle değiştirilmez
-# 2-010
-## خِيَارُ الشَّرْطِ: مُدَّتُهُ وَالْفَسْخُ بِهِ | Şart muhayyerliği: süresi ve bozma
-g: Alıcı veya satıcı düşünmek için süre isteyebilir. Buna **şart muhayyerliği** denir. Süre ne kadar olabilir, süre aşılırsa ne olur, bozmak için karşı tarafa haber vermek gerekir mi?
-bs: Muhayyerliğin süresi
-p: (بَابُ الْخِيَارَاتِ) (خِيَارُ الشَّرْطِ جَائِزٌ لِلْمُتَبَايِعَيْنِ، وَلِأَحَدِهِمَا ثَلَاثَةَ أَيَّامٍ فَمَا دُونَهَا) وَالْأَصْلُ فِيهِ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِحَبَّانَ بْنِ مُنْقِذٍ وَكَانَ يُخْدَعُ فِي الْبِيَاعَاتِ: «إِذَا ابْتَعْتَ فَقُلْ لَا خِلَابَةَ، وَلِي الْخِيَارُ ثَلَاثَةَ أَيَّامٍ» (وَلَا يَجُوزُ أَكْثَرُ مِنْ ذَلِكَ ‹سم›) وَهُوَ قَوْلُ زُفَرَ، وَقَالَا: يَجُوزُ إِذَا ذَكَرَ مُدَّةً مَعْلُومَةً، لِأَنَّ الْخِيَارَ شُرِعَ نَظَرًا لِلْمُتَعَاقِدَيْنِ لِلِاحْتِرَازِ عَنِ الْغَبْنِ وَالظَّلَامَةِ،
-p: وَقَدْ لَا يَحْصُلُ ذَلِكَ فِي الثَّلَاثِ فَيَكُونُ مُفَوَّضًا إِلَى رَأْيِهِ، وَمَذْهَبُهُمَا مَنْقُولٌ عَنِ ابْنِ عُمَرَ. وَلِأَبِي حَنِيفَةَ أَنَّ الْأَصْلَ يَنْفِي جَوَازَ الشَّرْطِ لِمَا فِيهِ مِنْ نَفْيِ ثُبُوتِ الْمِلْكِ الَّذِي هُوَ مُوجِبُ الْعَقْدِ فَلَا يَصِحُّ كَسَائِرِ مُوجِبَاتِ الْعَقْدِ، وَكَذَلِكَ النَّصُّ يَنْفِيهِ، وَهُوَ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ لِعَتَّابِ بْنِ أُسَيْدٍ حِينَ بَعَثَهُ إِلَى مَكَّةَ: «انْهَهُمْ عَنْ بَيْعٍ وَشَرْطٍ، وَبَيْعٍ وَسَلَفٍ».
-p: وَرُوِيَ أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ «نَهَى عَنْ بَيْعٍ وَشَرْطٍ»، إِلَّا أَنَّا عَدَلْنَا عَنْ هَذِهِ الْأُصُولِ وَقُلْنَا بِجَوَازِهِ ثَلَاثَةَ أَيَّامٍ لِمَا رَوَيْنَا مِنْ حَدِيثِ حَبَّانَ، وَالْحَاجَةُ إِلَى دَفْعِ الْغَبْنِ تَنْدَفِعُ بِالثَّلَاثِ فَبَقِيَ مَا وَرَاءَهُ عَلَى الْأَصْلِ وَالْحَاجَةِ لِلْبَائِعِ وَالْمُشْتَرِي فَثَبَتَ فِي حَقِّهِمَا؛
-t: Muhayyerlikler bâbı. {Şart muhayyerliği satıcı ile alıcının ikisi için de biri için de câizdir; üç gün ve daha azdır.} Bunun aslı, Hz. Peygamber’in, alışverişte aldatılan Habbân b. Münkız’a söylediği şu sözdür: “Satın aldığında ‘aldatma yok, benim üç gün muhayyerliğim var’ de.” {Bundan fazlası câiz değildir ‹سم›.} Züfer’in görüşü de budur. İkisi der ki: Belli bir süre söylerse câizdir. Çünkü muhayyerlik, aldanmaktan ve haksızlıktan korunsunlar diye iki tarafı gözeterek meşru kılınmıştır.
-t: ¶Bu, üç günde gerçekleşmeyebilir; öyleyse süre onun görüşüne bırakılır. İkisinin görüşü İbn Ömer’den de nakledilmiştir. Ebû Hanîfe’nin delili şudur: Asıl olan bu şartın câiz olmamasıdır; çünkü akdin gereği olan mülkün sabit olmasını engeller, akdin diğer gerekleri gibi bu da sahih olmaz. Nas da bunu reddeder. O, Hz. Peygamber’in Attâb b. Esîd’i Mekke’ye gönderirken söylediği “Onları alışveriş ve şarttan, alışveriş ve selefden menet” sözüdür.
-t: ¶Hz. Peygamber’in “alışveriş ve şartı yasakladığı” da rivayet edilmiştir. Ancak biz bu asıllardan ayrıldık ve rivayet ettiğimiz Habbân hadisinden dolayı üç gün için câiz dedik. Aldanmayı önleme ihtiyacı üç günle giderilir; ondan fazlası asıl hüküm üzere kalır. İhtiyaç satıcı için de alıcı için de vardır; bu yüzden ikisi hakkında sabit olur.
-k: **Harfler.** ‹سم› üç günden fazla muhayyerliğin câiz olmaması: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: et-Tashîh, Ebû Hanîfe’nin görüşünü sahih sayanı ve ona uyanları sayar; müellif de bunlar arasındadır.[^1] Fetva metni de üç günü esas alır.[^2][^3]
-dk: Üç gün hadisinin bu lafzı rivayetlerde bulunamamıştır; rivayetlerde Hz. Peygamber’in ona üç gün muhayyerlik **tanıdığı** geçer.[^4][^5] İkisinin görüşünün İbn Ömer’den nakli de bulunamamıştır.[^5] Muhayyerliği üç günle sınırlayan iki rivayetin senedi zayıftır.[^5]
-dk: “Alışveriş ve şart” yasağını Taberânî rivayet etmiştir; Tirmizî’nin hasen-sahih dediği rivayet “bir alışverişte iki şart”tır.[^6]
-ky: تص 222 | Ebû Hanîfe’nin görüşünü sahih sayanlar
-ky: رد 4/568 | fetva metninde süre
-ky: رد 4/569 | üç gün içinde onaylamak
-ky: عر 2/278 | tanınan üç gün
-ky: عر 2/279 | bulunamayan ve zayıf olanlar
-ky: عر 2/280 | alışveriş ve şart yasağı
-bs: Süre aşılır veya söylenmezse
-p: وَلَوْ شَرَطَ الْخِيَارَ أَكْثَرَ مِنْ ثَلَاثَةِ أَيَّامٍ أَوْ لَمْ يُبَيِّنْ وَقْتًا، أَوْ ذَكَرَ وَقْتًا مَجْهُولًا فَأَجَازَ فِي الثَّلَاثِ أَوْ أَسْقَطَهُ، أَوْ سَقَطَ بِمَوْتِهِ أَوْ بِمَوْتِ الْعَبْدِ، أَوْ أَعْتَقَهُ الْمُشْتَرِي، أَوْ أَحْدَثَ فِيهِ مَا يُوجِبُ لُزُومَ الْعَقْدِ يَنْقَلِبُ جَائِزًا خِلَافًا لِزُفَرَ لِأَنَّهُ انْعَقَدَ فَاسِدًا فَلَا يَنْقَلِبُ جَائِزًا.
-p: وَلِأَبِي حَنِيفَةَ أَنَّ الْمُفْسِدَ لَمْ يَتَّصِلْ بِالْعَقْدِ، لِأَنَّ الْفَسَادَ بِالْيَوْمِ الرَّابِعِ، حَتَّى إِنَّ الْعَقْدَ إِنَّمَا يَفْسَدُ بِمُضِيِّ جُزْءٍ مِنَ الْيَوْمِ الرَّابِعِ فَيَكُونُ الْعَقْدُ صَحِيحًا قَبْلَهُ، وَلِأَنَّهَا مُدَّةٌ مُلْحَقَةٌ بِالْعَقْدِ مَانِعَةٌ مِنَ انْبِرَامِهِ فَجَازَ أَنْ يَنْبَرِمَ بِإِسْقَاطِهِ كَالْخِيَارِ الصَّحِيحِ، وَشَرْطُ خِيَارِ الْأَبَدِ بَاطِلٌ بِالْإِجْمَاعِ.
-t: Üç günden fazlasını şart koşsa, süre belirtmese veya bilinmeyen bir süre söylese, sonra üç gün içinde onaylasa veya muhayyerliği düşürse; yahut kendisinin veya kölenin ölümüyle düşse ya da alıcı onu âzat etse yahut akdi bağlayıcı yapan bir iş yapsa akit câiz hâle döner. Züfer buna karşıdır; çünkü fâsid kurulmuştur, câize dönmez.
-t: ¶Ebû Hanîfe’nin delili şudur: Bozucu şey akde bitişmemiştir; çünkü bozulma dördüncü gün sebebiyledir. Akit ancak dördüncü günden bir parça geçince bozulur, ondan önce sahihtir. Ayrıca bu, akde eklenen ve onun kesinleşmesini engelleyen bir süredir; sahih muhayyerlikte olduğu gibi onu düşürmekle kesinleşebilir. Ebedî muhayyerlik şartı ise icmâ ile bâtıldır.
-k: “Üç güne kadar parayı ödemezsem aramızda alışveriş yoktur” şartı da câizdir; ihtiyaç bakımından muhayyerlik gibidir. Dört güne kadar derse Ebû Hanîfe ve Ebû Yûsuf’a göre câiz değildir, Muhammed’e göre câizdir.[^1]
-ky: هن 3/29 | ödeme şartı
-bs: Bozmayı karşı tarafa bildirmek
-p: قَالَ: (وَمَنْ لَهُ الْخِيَارُ لَا يَفْسَخُ إِلَّا بِحَضْرَةِ صَاحِبِهِ ‹س›) أَيْ بِعِلْمِهِ. (وَلَهُ أَنْ يُجِيزَ بِحَضْرَتِهِ وَغَيْبَتِهِ) وَقَالَ أَبُو يُوسُفَ: يَفْسَخُ بِغَيْبَتِهِ أَيْضًا، لِأَنَّ الْخِيَارَ أَثْبَتَ لَهُ حَقَّ الْإِجَازَةِ وَالْفَسْخِ، فَكَمَا تَجُوزُ الْإِجَازَةُ مَعَ غَيْبَتِهِ فَكَذَا الْفَسْخُ.
-p: وَلَهُمَا أَنَّهُ فَسْخُ عَقْدٍ فَلَا يَصِحُّ مِنْ أَحَدِهِمَا كَالْإِقَالَةِ، بِخِلَافِ الْإِجَازَةِ لِأَنَّهَا إِبْقَاءُ حَقِّ الْآخَرِ فَلَا يُحْتَاجُ إِلَى عِلْمِهِ، وَالْفَسْخُ إِسْقَاطُ حَقِّهِ فَاحْتَاجَ إِلَيْهِ، فَإِذَا فَسَخَ بِغَيْبَتِهِ فَعُلِمَ بِهِ فِي الْمُدَّةِ تَمَّ الْفَسْخُ، وَإِنْ لَمْ يُعْلَمْ حَتَّى مَضَتِ الْمُدَّةُ تَمَّ الْعَقْدُ.
-t: Müellif dedi ki: {Muhayyerlik sahibi ancak karşı tarafın hazır olmasıyla akdi bozar ‹س›;} yani onun bilmesiyle. {Onaylamayı ise o hazır iken de değilken de yapabilir.} Ebû Yûsuf der ki: O yokken de bozar. Çünkü muhayyerlik ona onaylama ve bozma hakkını vermiştir; onun yokluğunda onaylamak câiz olduğu gibi bozmak da câizdir.
-t: ¶İkisinin delili şudur: Bu, akdi bozmaktır; ikāle gibi birinin tek başına yapması sahih olmaz. Onaylamak öyle değildir; öbürünün hakkını olduğu gibi bırakmaktır, bilmesine ihtiyaç yoktur. Bozmak ise onun hakkını düşürmektir, bilmesine ihtiyaç vardır. Onun yokluğunda bozar da o süre içinde öğrenirse bozma tamamlanır; süre geçinceye kadar öğrenmezse akit tamamlanır.
-k: **Harfler.** ‹س› bozmak için karşı tarafın bilmesinin şart olması: **Ebû Yûsuf** ayrılır.
-k: Bilmediği takdirde zarar görebilir: Satıcı, satışın kesinleştiğini sanıp başka müşteri aramaz; alıcı da malı kullanıp yok olursa değerini ödemek zorunda kalır.[^1]
-k: Bu şart **sözle** bozmadadır; bozduğunu gösteren bir işle, öbürü bilmese de ittifakla sahihtir. Karşı tarafın ortadan kaybolmasından korkan ondan kefil alır veya hâkime başvurur.[^2]
-ky: هن 3/31 | bilmemenin zararı
-ky: رد 4/580 | işle bozmak; çare
-bs: Mirasçıya geçmesi ve şart koşulan nitelik
-p: قَالَ: (وَخِيَارُ الشَّرْطِ لَا يُورَثُ) لِأَنَّهُ مَشِيئَةٌ وَتَرَوٍّ، وَذَلِكَ لَا يُتَصَوَّرُ فِيهِ الْإِرْثُ لِأَنَّهُ لَا يَقْبَلُ الِانْتِقَالَ. أَمَّا خِيَارُ الْعَيْبِ فَلِأَنَّ الْمُشْتَرِيَ اسْتَحَقَّ الْمَبِيعَ سَلِيمًا فَيَنْتَقِلُ إِلَى وَارِثِهِ كَذَلِكَ. وَأَمَّا خِيَارُ التَّعْيِينِ فَإِنَّهُ ثَبَتَ لَهُ ابْتِدَاءً لِاخْتِلَاطِ مِلْكِ الْمُوَرَّثِ بِمِلْكِ الْغَيْرِ.
-p: قَالَ: (وَمَنِ اشْتَرَى عَبْدًا عَلَى أَنَّهُ خَبَّازٌ فَكَانَ بِخِلَافِهِ، فَإِنْ شَاءَ أَخَذَهُ بِجَمِيعِ الثَّمَنِ وَإِنْ شَاءَ رَدَّهُ) لِأَنَّ هَذَا وَصْفٌ وَالْأَوْصَافُ لَا يُقَابِلُهَا شَيْءٌ مِنَ الثَّمَنِ فَيَأْخُذُهُ بِجَمِيعِ الثَّمَنِ، إِلَّا أَنَّهُ فَاتَهُ وَصْفٌ مَرْغُوبٌ فِيهِ مُسْتَحِقٌّ بِالْعَقْدِ، فَبِفَوَاتِهِ يَثْبُتُ لَهُ الْخِيَارُ لِأَنَّهُ مَا رَضِيَ بِدُونِهِ كَوَصْفِ السَّلَامَةِ، وَعَلَى هَذَا اشْتِرَاطُ سَائِرِ الْحِرَفِ.
-t: Müellif dedi ki: {Şart muhayyerliği mirasla geçmez.} Çünkü dilemek ve düşünmektir; bunda miras düşünülemez, çünkü geçişi kabul etmez. Ayıp muhayyerliğine gelince, alıcı satılanı sağlam olarak hak etmiştir; mirasçısına da öyle geçer. Tayin muhayyerliği ise, miras bırakanın mülkü başkasının mülküyle karıştığı için mirasçıya baştan sabit olur.
-t: ¶Müellif dedi ki: {Kim bir köleyi fırıncı olmak üzere satın alır da öyle çıkmazsa, isterse bütün bedelle alır, isterse geri verir.} Çünkü bu bir vasıftır; vasıflara bedelden pay düşmez, bu yüzden bütün bedelle alır. Ancak akitle hak ettiği, istenen bir vasfı kaçırmıştır; sağlamlık vasfı gibi onsuz razı olmadığı için muhayyerlik sabit olur. Diğer meslekleri şart koşmak da böyledir.
-k: **Tayin muhayyerliği**, iki veya üç maldan dilediğini almak üzere satın almaktır; dört maldan câiz olmaz. Çünkü iyi, orta ve kötü üç malda toplanır, ihtiyaç bununla giderilir.[^1][^2]
-kd: Şâfiî’ye göre şart muhayyerliği de miras kalır; ayıp muhayyerliği gibi alışverişte sabit, bağlayıcı bir haktır.[^3]
-tb: Muhayyerlik mirasçıya geçer mi
-| Muhayyerlik | Mirasçının durumu |
-| Şart | Geçmez, akit kesinleşir |
-| Görme | Geçmez |
-| Ayıp | Malı sağlam olarak hak eder, geri verebilir |
-| Tayin | Onun için baştan sabit olur |
-ky: هن 3/32 | tayin muhayyerliği
-ky: هن 3/33 | üçle sınırlanması
-ky: هن 3/31 | Şâfiî’nin görüşü
-oz: Şart muhayyerliği Ebû Hanîfe’ye göre en çok üç gündür; Ebû Yûsuf ve Muhammed belli olan her süreyi câiz görür.
-oz: Fazla süre koşulup üç gün içinde onaylanırsa akit câiz hâle döner; Züfer buna karşıdır.
-oz: Bozmak için karşı tarafın süre içinde bilmesi gerekir, onaylamak için gerekmez.
-oz: Şart muhayyerliği mirasçıya geçmez.
-al: “On gün muhayyerim” dedi, ikinci gün onayladı; hüküm nedir? | Akit câiz hâle döner; Züfer’e göre dönmez.
-al: Alıcı bozduğunu söyledi, satıcı ancak beşinci gün öğrendi; ne olur? | Süre geçtiği için akit tamamlanmıştır; Ebû Yûsuf’a göre bozulmuştur.
-al: Muhayyer olan alıcı ikinci gün öldü; mirasçıları geri verebilir mi? | Şart muhayyerliğiyle veremez.
-al: “Yazı bilir” diye satın alınan kölede bu nitelik çıkmadı; bedel indirilir mi? | İndirilmez; bütün bedelle alır veya geri verir.
-s: Üç gün hükmünün dayanağı nedir? | Habbân hadisi | Âyet | Örf | İcmâ || Nas kıyasa aykırı geldiği için süresiyle sınırlı kalır.
-s: Akit dördüncü günden ne kadar geçince bozulur? | Bir parça | Yarım gün | Bir gün | Bir gece || Ondan önce sahihtir.
-s: Onaylamak için karşı tarafın bilmesi niçin gerekmez? | Onun hakkını bıraktığı için | Süre kısa olduğu için | Şahit bulunduğu için | Bedel ödendiği için || Bozmak ise hakkını düşürür.
-s: Ebedî muhayyerlik şartının hükmü nedir? | İcmâ ile bâtıl | Câiz | Mekruh | Üç güne iner || Şerh bunu açıkça söyler.
+# 2-013
+## خِيَارُ الرُّؤْيَةِ | Görme muhayyerliği
+g: Görülmeden alınan malda alıcının ne hakkı vardır? Satıcı da kendi görmediği malı satınca muhayyer olur mu? Malın neresini görmek yeter?
+bs: Görülmeyen malı satın almak
+p: فَصْلٌ (وَمَنِ اشْتَرَى مَا لَمْ يَرَهُ جَازَ، وَلَهُ خِيَارُ الرُّؤْيَةِ) مَعْنَاهُ: إِنْ شَاءَ أَخَذَهُ وَإِنْ شَاءَ رَدَّهُ، وَكَذَا إِنْ كَانَ الثَّمَنُ عَيْنًا وَلَمْ يَرَهُ الْبَائِعُ. وَالْأَصْلُ فِيهِ قَوْلُهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: «مَنِ اشْتَرَى مَا لَمْ يَرَهُ فَلَهُ الْخِيَارُ إِذَا رَآهُ» وَلِأَنَّهُ أَحَدُ الْعِوَضَيْنِ فَلَا تُشْتَرَطُ رُؤْيَتُهُ لِلِانْعِقَادِ كَالثَّمَنِ، وَلِأَنَّهُ لَا يُفْضِي إِلَى الْمُنَازَعَةِ؛
+p: لِأَنَّهُ إِذَا لَمْ يَرْضَ بِهِ عِنْدَ الرُّؤْيَةِ يَرُدُّهُ لِعَدَمِ اللُّزُومِ، وَإِذَا جَازَ الْعَقْدُ ثَبَتَ لَهُ الْخِيَارُ بِالْحَدِيثِ، وَإِنَّمَا يَثْبُتُ الْخِيَارُ عِنْدَ الرُّؤْيَةِ حَتَّى لَوْ أَجَازَ الْبَيْعَ قَبْلَهَا لَا يَلْزَمُ وَلَا يَسْقُطُ خِيَارُهُ بِصَرِيحِ الْإِسْقَاطِ قَبْلَهَا لِأَنَّهُ خِيَارٌ ثَبَتَ شَرْعًا فَلَا يَسْقُطُ بِإِسْقَاطِهِمَا، بِخِلَافِ خِيَارَيِ الشَّرْطِ وَالْعَيْبِ لِأَنَّهُمَا ثَبَتَا بِقَصْدِهِمَا وَشَرْطِهِمَا، وَيَمْلِكُ فَسْخَهُ قَبْلَ الرُّؤْيَةِ لِأَنَّ الْخِيَارَ لَهُ،
+p: وَلَا يَمْنَعُ ثُبُوتَ الْمِلْكِ فِي الْبَدَلَيْنِ، لَكِنْ يَمْنَعُ اللُّزُومَ حَتَّى لَوْ بَاعَهُ مُطْلَقًا أَوْ بِشَرْطِ الْخِيَارِ لِلْمُشْتَرِي أَوْ أَعْتَقَهُ أَوْ دَبَّرَهُ أَوْ كَاتَبَهُ أَوْ رَهَنَهُ أَوْ وَهَبَهُ وَسَلَّمَ قَبْلَ الرُّؤْيَةِ لَزِمَ الْبَيْعُ، وَلَوْ شَرَطَ الْخِيَارَ لِلْبَائِعِ أَوْ عَرَضَهَ عَلَى الْبَيْعِ لَا يَلْزَمُ قَبْلَ الرُّؤْيَةِ وَيَلْزَمُ بَعْدَهَا؛ لِأَنَّهُ لَمْ يَتَعَلَّقْ بِهِ حَقُّ الْغَيْرِ لَكِنْ رَضِيَ، وَالرِّضَى قَبْلَ الرُّؤْيَةِ لَا يُسْقِطُ الْخِيَارَ.
+t: Fasıl. {Kim görmediği bir şeyi satın alırsa câizdir, görme muhayyerliği vardır.} Yani isterse alır, isterse geri verir. Bedel belirli bir mal olup satıcı onu görmemişse de böyledir. Bunun aslı Hz. Peygamber’in “Kim görmediği bir şeyi satın alırsa gördüğünde muhayyerdir” sözüdür. Ayrıca mal iki bedelden biridir; akdin kurulması için, öbür bedelde olduğu gibi, görülmesi şart değildir. Çekişmeye de götürmez.
+t: ¶Çünkü görünce razı olmazsa, akit bağlayıcı olmadığı için geri verir. Akit câiz olunca muhayyerlik ona hadisle sabit olur. Muhayyerlik ancak görünce sabit olur; bu yüzden görmeden önce onaylasa akit bağlayıcı olmaz, görmeden önce açıkça düşürmekle de düşmez. Çünkü dince sabit olmuş bir muhayyerliktir, ikisinin düşürmesiyle düşmez. Şart ve ayıp muhayyerliği böyle değildir; onlar ikisinin isteği ve şartıyla sabittir. Muhayyerlik onun olduğu için, görmeden önce akdi bozabilir.
+t: ¶Görme muhayyerliği iki bedelde mülkün sabit olmasını engellemez, ama bağlayıcı olmasını engeller. Bu yüzden görmeden önce onu kayıtsız olarak veya alıcısına muhayyerlik şartıyla satsa, âzat, tedbîr veya kitâbet yapsa, rehin verse yahut hibe edip teslim etse alışveriş bağlayıcı olur. Muhayyerliği kendisi satıcı olarak kendine şart koşsa veya malı satılığa çıkarsa, görmeden önce bağlayıcı olmaz, gördükten sonra olur. Çünkü bunlara başkasının hakkı bağlanmamış, ama kendisi razı olmuştur; görmeden önceki rıza ise muhayyerliği düşürmez.
+k: Görme muhayyerliğinin **süresi yoktur**; onu bozan bir şey bulununcaya kadar sürer.[^1][^2] Bozduğunu satıcının bilmesi şarttır.[^3]
+k: Malın kendisine veya yerine işaret edilmesi satışın câiz olması için şarttır.[^4] Daha sahih olarak şart değil diyen de vardır.[^5]
+kd: Şâfiî’ye göre görülmeyen malın satışı hiç sahih değildir; çünkü satılan bilinmemektedir.[^1]
+dk: “Kim görmediği bir şeyi satın alırsa…” hadisini Dârekutnî, içinde yalancılıkla suçlanan bir râvi bulunan bir senedle rivayet etmiş, doğrusunun İbn Sîrîn’in sözü olduğunu söylemiştir. Mekhûl’ün rivayetinin senedi de zayıftır.[^6]
+ky: هن 3/34 | Şâfiî; süresinin olmaması
+ky: رد 4/595 | süresiz olması
+ky: رد 4/596 | satıcının bilmesi
+ky: رد 4/593 | işaret etmek
+ky: رد 4/594 | işareti şart görmeyen
+ky: عر 2/281 | hadisin durumu
+bs: Satıcının muhayyerliği yoktur
+p: قَالَ: (وَمَنْ بَاعَ مَا لَمْ يَرَهُ فَلَا خِيَارَ لَهُ) وَذَكَرَ الطَّحَاوِيُّ أَنَّ أَبَا حَنِيفَةَ كَانَ يَقُولُ أَوَّلًا لَهُ الْخِيَارُ، لِأَنَّ اللُّزُومَ بِالرِّضَى، وَالرِّضَى بِالْعِلْمِ بِأَوْصَافِ الْمَبِيعِ، وَالْعَلَمُ بِالرُّؤْيَةِ؛
+p: ثُمَّ رَجَعَ وَقَالَ: لَا خِيَارَ لَهُ، لِأَنَّ النَّصَّ أَثْبَتَهُ لِلْمُشْتَرِي خَوْفًا مِنْ تَغَيُّرِ الْمَبِيعِ عَمَّا يَظُنُّهُ وَدَفْعًا لِلْغَبْنِ عَنْهُ، فَلَوْ ثَبَتَ لِلْبَائِعِ لَثَبَتَ خَوْفًا مِنَ الزِّيَادَةِ عَلَى مَا يَظُنُّهُ مِنَ الْأَوْصَافِ وَذَلِكَ لَا يُوجِبُ الْخِيَارَ، أَلَا تَرَى أَنَّهُ لَوْ بَاعَ عَبْدًا عَلَى أَنَّهُ مَرِيضٌ فَإِذَا هُوَ صَحِيحٌ لَزِمَهُ وَلَا خِيَارَ لَهُ؟.
+p: وَقَدْ رُوِيَ أَنَّ عُثْمَانَ بْنَ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ بَاعَ أَرْضًا بِالْكُوفَةِ مِنْ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رَضِيَ اللَّهُ عَنْهُ، فَقِيلَ لِعُثْمَانَ: غَبَنْتَ؟ قَالَ: لِي الْخِيَارُ فَإِنِّي بِعْتُ مَا لَمْ أَرَهُ، وَقِيلَ لِطَلْحَةَ: غُبِنْتَ؟
+p: فَقَالَ: لِي الْخِيَارُ لِأَنِّي اشْتَرَيْتُ مَا لَمْ أَرَهُ، فَاحْتَكَمَا إِلَى جُبَيْرِ بْنِ مُطْعِمٍ، فَحَكَمَ بِالْخِيَارِ لِطَلْحَةَ وَذَلِكَ بِمَحْضَرٍ مِنَ الصَّحَابَةِ فَحَكَمَ جُبَيْرٌ، وَرُجُوعُهُمَا إِلَى حُكْمِهِ وَعَدَمُ وُجُودِ النَّكِيرِ مِنْ أَحَدٍ مِنَ الصَّحَابَةِ دَلَّ عَلَى أَنَّهُ إِجْمَاعٌ مِنْهُمْ.
+t: Müellif dedi ki: {Kim görmediği bir şeyi satarsa onun muhayyerliği yoktur.} Tahâvî, Ebû Hanîfe’nin önce “onun muhayyerliği vardır” dediğini zikretti. Çünkü akit rızayla bağlayıcı olur, rıza da satılanın niteliklerini bilmekle, bilmek ise görmekle olur.
+t: ¶Sonra bundan döndü ve “onun muhayyerliği yoktur” dedi. Çünkü nas onu alıcı için sabit kılmıştır; satılan onun sandığından farklı çıkar diye ve onu aldanmaktan korumak için. Satıcı için sabit olsaydı, malın sandığından daha iyi çıkması korkusuyla sabit olurdu; bu ise muhayyerlik gerektirmez. Görmez misin, hasta diye bir köle satsa da sağlam çıksa satış onu bağlar, muhayyerliği olmaz.
+t: ¶Rivayet edildiğine göre Osman b. Affân, Kûfe’de bir arazisini Talha b. Ubeydullah’a sattı. Osman’a “Aldandın” denildi. “Benim muhayyerliğim var, çünkü görmediğimi sattım” dedi. Talha’ya da “Aldandın” denildi.
+t: ¶O da “Benim muhayyerliğim var, çünkü görmediğimi satın aldım” dedi. Cübeyr b. Mut‘im’in hükmüne başvurdular, o da muhayyerliğin Talha’nın olduğuna hükmetti. Bu, sahâbîlerin önünde oldu. Cübeyr’in hükmü, ikisinin onun hükmüne uyması ve sahâbîlerden hiç kimsenin karşı çıkmaması, bunun onların icmâı olduğunu gösterir.
+k: el-Hidâye’nin rivayetinde arazi Basra’dadır.[^1]
+dk: Olayı Tahâvî ve Beyhakī rivayet eder. Tahâvî, sahâbîlerin görme muhayyerliğini sabit gördüğünü ve bunda ihtilâf etmediğini, ihtilâfın onlardan sonra geldiğini söyler.[^2][^3]
+ky: هن 3/34 | arazinin yeri
+ky: عر 2/281 | olayın rivayeti
+ky: عر 2/282 | ihtilâfın sonradan gelmesi
+bs: Neyi görmek yeter
+p: قَالَ: (وَيَسْقُطُ بِرُؤْيَةِ مَا يُوجِبُ الْعِلْمَ بِالْمَقْصُودِ كَوَجْهِ الْآدَمِيِّ وَوَجْهِ الدَّابَّةِ وَكَفَلِهَا، وَرُؤْيَةِ الثَّوْبِ مَطْوِيًّا وَنَحْوِهِ) لِأَنَّ رُؤْيَةَ الْجَمِيعِ غَيْرُ شَرْطٍ؛ لِأَنَّهُ قَدْ يَتَعَذَّرُ فَاكْتُفِيَ بِرُؤْيَةِ مَا هُوَ الْمَقْصُودُ. وَالْوَجْهُ فِي الْآدَمِيِّ هُوَ الْمَقْصُودُ، أَلَا تَرَى أَنَّ الثَّمَنَ يَزْدَادُ وَيَنْقُصُ بِالْوَجْهِ، وَكَذَلِكَ الْوَجْهُ وَالْكَفَلُ فِي الدَّابَّةِ؛
+p: وَأَمَّا الثَّوْبُ فَالْمُرَادُ الثِّيَابُ الَّتِي لَا يُخَالِفُ بَاطِنُهَا الظَّاهِرَ، أَمَّا إِذَا اخْتَلَفَا فَلَا بُدَّ مِنْ رُؤْيَةِ الْبَاطِنِ، وَكَذَلِكَ لَا بُدَّ مِنْ رُؤْيَةِ الْعِلْمِ لِأَنَّهُ مَقْصُودٌ؛ وَفِي الدَّارِ لَا بُدَّ مِنْ رُؤْيَةِ الْأَبْنِيَةِ، فَإِنْ لَمْ يُمْكِنْ يَكْتَفِي بِرُؤْيَةِ الظَّاهِرِ؛ وَلَا بُدَّ فِي شَاةِ اللَّحْمِ مِنَ الْجَسِّ وَشَاةِ الدَّرِّ وَالنَّسْلِ مِنَ النَّظَرِ إِلَى الضَّرْعِ مَعَ جَمِيعِ جَسَدِهَا، وَاعْتُبِرَ بِهَذَا جَمِيعُ الْمَبِيعَاتِ.
+t: Müellif dedi ki: {Maksadın bilinmesini sağlayan şeyi görmekle düşer. İnsanın yüzü, binek hayvanının yüzü ve sağrısı, katlı elbiseyi görmek ve benzeri böyledir.} Çünkü hepsini görmek şart değildir; bazen mümkün olmaz, bu yüzden maksat olanı görmekle yetinilir. İnsanda maksat yüzdür; görmez misin, bedel yüze göre artıp eksilir. Hayvanda yüz ve sağrı da böyledir.
+t: ¶Elbiseden maksat, içi dışından farklı olmayanlardır; farklı ise içini görmek gerekir. Desenini görmek de gerekir, çünkü maksattır. Evde bölmeleri görmek gerekir; mümkün değilse dışını görmekle yetinilir. Etlik koyunu yoklamak, sütlük ve damızlık koyunun ise bütün bedeniyle birlikte memesine bakmak gerekir. Bütün satılanları buna göre düşün.
+k: Yenen şeyde tatmak gerekir; maksat onunla bilinir.[^1]
+kd: el-Hidâye, evin yalnız avlusunu görmeyi yeterli sayan hükmün, evleri birbirine benzeyen o dönemin âdetine göre olduğunu, bugün içine girmek gerektiğini söyler.[^1] Fetva da böyledir; bu, delil değil dönem farkıdır.[^2]
+kd: Katlı kumaşta Züfer’e göre hepsini açmak gerekir; fetva metni bunu tercih edilen görüş sayar.[^2]
+ky: هن 3/35 | evin içine girmek
+ky: رد 4/598 | evde fetva; katlı kumaş
+oz: Görülmeyen mal satın alınabilir; alıcı görünce isterse geri verir.
+oz: Görmeden önce “razı oldum” demek muhayyerliği düşürmez; görmeden önce akdi bozmak ise mümkündür.
+oz: Görme muhayyerliği yalnız alıcınındır, satıcının değildir.
+oz: Malın hepsini değil, maksat olan yerini görmek yeter; evin içi görülmelidir.
+al: Resmine bakıp aldığı halıyı görünce beğenmedi; geri verebilir mi? | Halının kendisini ilk defa görüyorsa görme muhayyerliği vardır.
+al: Görmeden “muhayyerliğimi düşürdüm” dedi; hakkı düştü mü? | Düşmedi; muhayyerlik görünce sabit olur.
+al: Satıcı miras kalan tarlayı görmeden sattı, sonra kıymetini anladı; vazgeçebilir mi? | Vazgeçemez.
+al: Evin yalnız dışını gören alıcının hakkı sürer mi? | Fetvaya göre sürer; içini görmesi gerekir.
+s: Görme muhayyerliği neyle sabit olur? | Hadisle ve görmekle | İki tarafın şartıyla | Şahitle | Örfle || Bu yüzden iki tarafın düşürmesiyle düşmez.
+s: Talha ile Osman arasında kim hüküm verdi? | Cübeyr b. Mut‘im | Ali | Ömer | İbn Mes‘ûd || Muhayyerliği Talha’ya verdi.
+s: Görmeden önce malı başkasına satıp teslim eden alıcının durumu nedir? | Alışveriş onun için bağlayıcı olur | Muhayyerliği sürer | Satış bâtıldır | Bedel düşer || Mala başkasının hakkı bağlanmıştır.
+s: Sütlük koyunda neyi görmek gerekir? | Bedeniyle birlikte memesini | Yalnız yüzünü | Ayaklarını | Yününü || Maksat süttür.
 
-# 2-011
-## أَثَرُ خِيَارِ الشَّرْطِ فِي الْمِلْكِ | Muhayyerlik süresinde mal kimindir?
-g: Muhayyerlik sürerken mal kimin mülkündedir, yok olursa kim öder? Bu ünite Ebû Hanîfe ile iki öğrencisinin ayrıldığı yeri ve bunun sonuçlarını anlatır.
-bs: Muhayyerlik satıcının ise
-p: قَالَ: (وَخِيَارُ الْبَائِعِ لَا يُخْرِجُ الْمَبِيعَ عَنْ مِلْكِهِ، وَخِيَارُ الْمُشْتَرِي يُخْرِجُهُ وَلَا يُدْخِلُهُ فِي مِلْكِهِ ‹سم›) اعْلَمْ أَنَّ الْبَيْعَ بِشَرْطِ الْخِيَارِ لَا يَنْعَقِدُ فِي حَقِّ حُكْمِهِ وَهُوَ ثُبُوتُ الْمِلْكِ، بَلْ يَتَوَقَّفُ ثُبُوتُ حُكْمِهِ عَلَى سُقُوطِ الْخِيَارِ؛
-p: لِأَنَّهُ بِالْخِيَارِ اسْتُثْنِيَ مُبَاشَرَةُ الْعَقْدِ فِي حَقِّ الْحُكْمِ فَامْتَنَعَ حُكْمُهُ إِلَى أَنْ يَسْقُطَ الْخِيَارُ، ثُمَّ الْخِيَارُ إِمَّا أَنْ يَكُونَ لِلْبَائِعِ أَوْ لِلْمُشْتَرِي أَوْ لَهُمَا، فَإِنْ كَانَ لِلْبَائِعِ فَلَا يَخْرُجُ الْمَبِيعُ عَنْ مِلْكِهِ لِأَنَّهُ إِنَّمَا يَخْرُجُ بِالْمُرَاضَاةِ، وَلَا رِضًا مَعَ الْخِيَارِ حَتَّى نَفَذَ إِعْتَاقُ الْبَائِعِ،
-p: وَلَيْسَ لِلْمُشْتَرِي التَّصَرُّفُ فِيهِ، وَلَوْ قَبَضَهُ الْمُشْتَرِي وَهَلَكَ فِي يَدِهِ فِي مُدَّةِ الْخِيَارِ فَعَلَيْهِ قِيمَتُهُ لِأَنَّهُ لَمْ يُنْفِذِ الْبَيْعَ، وَلَا نَفَاذَ لِلتَّصَرُّفِ بِدُونِ الْمِلْكِ، فَصَارَ كَالْمَقْبُوضِ عَلَى سَوْمِ الشِّرَاءِ وَفِيهِ الْقِيمَةُ، وَلَوْ هَلَكَ فِي يَدِ الْبَائِعِ لَا شَيْءَ عَلَى الْمُشْتَرِي كَالصَّحِيحِ، وَيَخْرُجُ الثَّمَنُ مِنْ مِلْكِ الْمُشْتَرِي بِالْإِجْمَاعِ،
-t: Müellif dedi ki: {Satıcının muhayyerliği satılanı onun mülkünden çıkarmaz. Alıcının muhayyerliği çıkarır, ama onun mülküne sokmaz ‹سم›.} Bil ki muhayyerlik şartıyla alışveriş, hükmü olan mülkün sabit olması bakımından kurulmuş olmaz; hükmünün sabit olması muhayyerliğin düşmesine bağlı kalır.
-t: ¶Çünkü muhayyerlikle, akdi hüküm bakımından yapmayı ayırmıştır; muhayyerlik düşünceye kadar hükmü engellenir. Sonra muhayyerlik ya satıcının ya alıcının ya da ikisinindir. Satıcının ise satılan onun mülkünden çıkmaz; çünkü ancak karşılıklı rızayla çıkar, muhayyerlikle rıza olmaz. Bu yüzden satıcının âzat etmesi geçerli olur.
-t: ¶Alıcının onda tasarruf hakkı yoktur. Alıcı teslim alır da muhayyerlik süresinde elinde yok olursa değerini öder; çünkü alışveriş yürürlüğe girmemiştir, mülk olmadan tasarruf da yürürlüğe girmez. Bu, pazarlık üzere alınan mal gibidir, onda değer ödenir. Satıcının elinde yok olursa sahih alışverişte olduğu gibi alıcıya bir şey gerekmez. Bedel, icmâ ile alıcının mülkünden çıkar.
-k: **Harfler.** ‹سم› alıcının muhayyerliğinde malın onun mülküne girmemesi: **Ebû Yûsuf ile Muhammed** ayrılır.
-k: **Pazarlık üzere alınan mal**, bedeli söylendikten sonra beğenirse almak üzere alınandır; yok olursa değeri tutarında ödenir. Yalnız bakmak için alınan ise tazmin edilmez.[^1][^2]
-ky: رد 4/573 | pazarlık üzere alınan mal
-ky: رد 4/574 | bakmak için alınan mal
-bs: Muhayyerlik alıcının ise
-p: وَلَا يَدْخُلُ فِي مِلْكِ الْبَائِعِ عِنْدَ أَبِي حَنِيفَةَ خِلَافًا لَهُمَا، وَإِنْ كَانَ الْخِيَارُ لِلْمُشْتَرِي يُخْرِجُ الْمَبِيعَ عَنْ مِلْكِ الْبَائِعِ، لِأَنَّ الْبَيْعَ لَزِمَ مِنْ جَانِبِهِ، وَلَا يَدْخُلُ فِي مِلْكِ الْمُشْتَرِي عِنْدَ أَبِي حَنِيفَةَ، وَعِنْدَهُمَا يَدْخُلُ، وَالثَّمَنُ لَا يَخْرُجُ مِنْ مِلْكِ الْمُشْتَرِي بِالْإِجْمَاعِ، وَلَا يَمْلِكُ الْبَائِعُ مُطَالَبَتَهُ قَبْلَ الثَّلَاثِ.
-p: وَجْهُ قَوْلِهِمَا فِي الْخِلَافِيَّاتِ أَنَّهُ لَمَّا خَرَجَ الْمَبِيعُ عَنْ مِلْكِ الْبَائِعِ وَجَبَ أَنْ يَدْخُلَ فِي مِلْكِ الْمُشْتَرِي لِئَلَّا يَصِيرَ سَائِبَةً بِغَيْرِ مَالِكٍ وَلَا نَظِيرَ لَهُ فِي الشَّرْعِ.
-p: وَلِأَبِي حَنِيفَةَ أَنَّ الْخِيَارَ شُرِعَ لِلتَّرَوِّي، فَلَوْ دَخَلَ فِي مِلْكِهِ رُبَّمَا فَاتَ ذَلِكَ بِأَنْ كَانَ قَرِيبًا لَهُ فَيُعْتِقُ عَلَيْهِ، وَلِأَنَّ الثَّمَنَ لَمْ يَخْرُجْ عَنْ مِلْكِهِ، فَلَوْ دَخَلَ الْمَبِيعُ فِي مِلْكِهِ اجْتَمَعَ الْبَدَلَانِ فِي مِلْكٍ وَاحِدٍ وَلَا نَظِيرَ لَهُ فِي الشَّرْعِ، وَقَضِيَّةُ الْمُعَاوَضَةِ الْمُسَاوَاةُ، وَدُخُولُهُ فِي مِلْكِهِ يَنْفِيهَا،
-p: وَإِنْ هَلَكَ فِي يَدِ الْمُشْتَرِي هَلَكَ بِالثَّمَنِ، وَكَذَلِكَ إِنْ دَخَلَهَا عَيْبٌ لِأَنَّ بِالْعَيْبِ يَمْتَنِعُ الرَّدُّ، وَالْهَلَاكُ لَا يَخْلُو عَنْ مُقَدِّمَةِ عَيْبٍ، فَيَهْلَكُ بَعْدَ انْبِرَامِ الْعَقْدِ فَيَلْزَمُهُ الثَّمَنُ، وَيُعْرَفُ مِنْ هَذَيْنِ الْفَصْلَيْنِ الْحُكْمُ فِيمَا إِذَا كَانَ الْخِيَارُ لَهُمَا لِمَنْ يَتَأَمَّلُهُ إِنْ شَاءَ اللَّهُ تَعَالَى.
-t: Ebû Hanîfe’ye göre bedel satıcının mülküne girmez, ikisi buna karşıdır. Muhayyerlik alıcının ise satılan satıcının mülkünden çıkar; çünkü alışveriş onun tarafından bağlayıcı olmuştur. Ebû Hanîfe’ye göre alıcının mülküne girmez, ikisine göre girer. Bedel icmâ ile alıcının mülkünden çıkmaz; satıcı üç günden önce onu isteyemez.
-t: ¶Bu ihtilâflı meselelerde ikisinin sözünün izahı şudur: Satılan satıcının mülkünden çıkınca alıcının mülküne girmesi gerekir; yoksa sahipsiz, başıboş kalır, bunun dinde benzeri yoktur.
-t: ¶Ebû Hanîfe’nin delili şudur: Muhayyerlik düşünmek için meşru kılınmıştır. Mülküne girseydi bu bazen kaçardı; meselâ satılan yakını olsa ona karşı âzat olurdu. Ayrıca bedel onun mülkünden çıkmamıştır; satılan da mülküne girse iki bedel tek kişinin mülkünde toplanırdı, bunun dinde benzeri yoktur. Karşılıklı değişmenin gereği eşitliktir, satılanın onun mülküne girmesi bunu yok eder.
-t: ¶Mal alıcının elinde yok olursa bedeliyle yok olur; ona ayıp girerse de böyledir. Çünkü ayıpla geri vermek imkânsızlaşır; yok olmak da öncesinde bir ayıptan uzak değildir. Böylece akit kesinleştikten sonra yok olmuş olur, bedeli gerekir. Bu iki bölümden, muhayyerlik ikisinin olduğunda hükmün ne olduğu, düşünen kimse için inşallah anlaşılır.
-k: Muhayyerlik **ikisinin** ise mal ile bedelin hiçbiri sahibinin mülkünden çıkmaz.[^1][^2]
-kd: et-Tashîh, malın alıcının mülküne girmediğini söyleyen Ebû Hanîfe’nin görüşünü sahih sayanı ve müellif dahil ona uyanları nakleder.[^3] İkisinin deliline şöyle cevap verilir: Başıboş mal, kimsenin mülkünde olmayan ve kimsenin hakkı bağlı olmayan maldır; burada alıcının hakkı bağlıdır.[^1]
-tb: Muhayyerlik süresinde mülk ve yok olma
-| Muhayyer olan | Mal kimin mülkünde | Alıcının elinde yok olursa |
-| Satıcı | Satıcının | Alıcı değerini öder |
-| Alıcı | Satıcıdan çıkar; Ebû Hanîfe’ye göre alıcıya girmez, ikisine göre girer | Alıcı bedelini öder |
-ky: رد 4/576 | başıboş mal; iki tarafın muhayyerliği
-ky: رد 4/577 | hiçbirinin çıkmaması
-ky: تص 223 | tercih edilen görüş
-bs: İhtilâfın sonuçları
-p: وَثَمَرَةُ الْخِلَافِ تَظْهَرُ فِي مَسَائِلَ: مِنْهَا لَوْ كَانَ الْمُشْتَرَى قَرِيبًا لَهُ لَمْ يُعْتَقْ عِنْدَهُ، وَلَوْ كَانَتْ زَوْجَتَهُ لَمْ يَنْفَسِخِ النِّكَاحُ خِلَافًا لَهُمَا فِيهِمَا، وَإِنْ وَطِئَهَا لَا يَبْطُلُ خِيَارُهُ؛ لِأَنَّهُ وَطِئَهَا بِحُكْمِ النِّكَاحِ، إِلَّا أَنْ تَكُونَ بِكْرًا أَوْ نَقَصَهَا الْوَطْءُ، وَعِنْدَهُمَا يَبْطُلُ النِّكَاحُ؛
-p: لِأَنَّهُ وَطِئَهَا بِمِلْكِ الْيَمِينِ، وَلَوْ كَانَتْ جَارِيَةً قَدْ وَلَدَتْ مِنْهُ لَا تَصِيرُ أُمَّ وَلَدٍ لَهُ عِنْدَهُ خِلَافًا لَهُمَا، وَلَوْ حَاضَتْ عِنْدَهُ فِي مُدَّةِ الْخِيَارِ ثُمَّ أَجَازَ الْبَيْعَ لَا يَجْتَزِئُ بِتِلْكَ الْحَيْضَةِ عَنْ الِاسْتِبْرَاءِ عِنْدَهُ، وَلَوْ رَدَّهَا لَا يَجِبُ عَلَى الْبَائِعِ الِاسْتِبْرَاءُ عِنْدَهُ خِلَافًا لَهُمَا فِيهِمَا، وَيُبْتَنَى عَلَى هَذَا الْأَصْلِ مَسَائِلُ كَثِيرَةٌ يَعْرِفُهَا مَنْ أَتْقَنَ هَذِهِ الْأُصُولَ.
-t: İhtilâfın sonucu bazı meselelerde ortaya çıkar. Satın alınan onun yakını ise Ebû Hanîfe’ye göre âzat olmaz. Karısı ise nikâh bozulmaz; ikisi bu iki meselede ona karşıdır. Onunla ilişki kurarsa muhayyerliği bozulmaz; çünkü nikâh hükmüyle ilişki kurmuştur. Ancak bekâr olur veya ilişki değerini eksiltirse böyle değildir. İkisine göre muhayyerliği bozulur.
-t: ¶Çünkü mülk edinme yoluyla ilişki kurmuştur. Satın alınan, ondan çocuk doğurmuş bir câriye ise Ebû Hanîfe’ye göre onun ümmüveledi olmaz; ikisi buna karşıdır. Muhayyerlik süresinde onun yanında hayız görse, sonra alışverişi onaylasa Ebû Hanîfe’ye göre bu hayız istibrâ yerine geçmez. Geri verirse satıcıya istibrâ gerekmez; ikisi bu iki meselede ona karşıdır. Bu esas üzerine kurulan pek çok mesele vardır; bu esasları iyi bilen onları bilir.
-k: Hepsinin dayanağı tektir: Ebû Hanîfe’ye göre muhayyer alıcı henüz **mâlik değildir**; ikisine göre mâliktir. Mâlik olursa nikâh bozulur, çünkü kişi kendi câriyesiyle evli kalmaz.[^1] Alıcının izinle teslim alıp satıcıya emanet bıraktığı mal orada yok olursa Ebû Hanîfe’ye göre satıcının, ikisine göre alıcının malından gider.[^2]
-tb: Alıcı muhayyerken satın alınan
-| Satın alınan | Ebû Hanîfe | Ebû Yûsuf ve Muhammed |
-| Yakını olan köle | Hemen âzat olmaz | Âzat olur |
-| Kendi karısı | Nikâh sürer | Nikâh bozulur |
-| Ondan çocuğu olan câriye | Ümmüveled olmaz | Ümmüveled olur |
-| Süre içinde hayız gören câriye | İstibrâ yerine geçmez | Yerine geçer |
-ky: هن 3/30 | nikâh meselesi
-ky: هن 3/31 | emanet bırakmak
-oz: Satıcı muhayyerse mal onun mülkünde kalır; alıcının elinde yok olursa değeri ödenir.
-oz: Alıcı muhayyerse mal satıcının mülkünden çıkar; elinde yok olursa veya ayıplanırsa bedeli ödenir.
-oz: Ebû Hanîfe’ye göre alıcının muhayyerliğinde mal alıcının mülküne girmez, ikisine göre girer.
-oz: Bu ihtilâf yakının âzat olması, nikâh, ümmüveledlik ve istibrâda ortaya çıkar.
-al: Satıcı muhayyerken alıcının yanında mal telef oldu; ne öder? | Konuşulan bedeli değil, malın değerini.
-al: Alıcı muhayyerken elindeki mal telef oldu; ne öder? | Konuşulan bedeli.
-al: Satıcı kendi muhayyerliği sürerken sattığı köleyi âzat etse geçerli midir? | Geçerlidir; köle hâlâ onun mülkündedir.
-al: Alıcı muhayyerken satıcı üçüncü günden önce para isteyebilir mi? | İsteyemez.
-s: Muhayyerlik şartı alışverişte neyi geciktirir? | Mülkün sabit olmasını | Sözün kurulmasını | Bedelin söylenmesini | Malın bulunmasını || Hüküm muhayyerliğin düşmesine bağlı kalır.
-s: Ebû Hanîfe’nin “iki bedel toplanır” delili neyi anlatır? | Eşitliğin bozulacağını | Ribâyı | Bedelin artacağını | Malın yok olacağını || Bedel alıcıda dururken mal da ona geçmiş olurdu.
-s: Ayıp girmesi niçin yok olmak gibidir? | Geri vermeyi imkânsızlaştırdığı için | Bedeli artırdığı için | Süreyi uzattığı için | Satıcı istemediği için || Akit böylece kesinleşir.
-s: İkisi malın alıcıya girdiğini niçin söyler? | Mal sahipsiz kalmasın diye | Bedel ödendiği için | Teslim edildiği için | Örf böyle olduğu için || Sahipsiz malın dinde benzeri yoktur.
+# 2-014
+## سُقُوطُ خِيَارِ الرُّؤْيَةِ وَبَيْعُ الْفُضُولِيِّ | Görme muhayyerliğinin düşmesi ve yetkisizin satışı
+g: Malın bir kısmını görmek ne zaman hepsini görmek sayılır? Toprak altındaki soğan nasıl satılır? Başkasının malını izinsiz satanın satışı ne olur?
+bs: Muhayyerliği düşüren hâller
+p: قَالَ: (فَإِنْ تَصَرَّفَ فِيهِ تَصَرُّفًا لَازِمًا أَوْ تَعَيَّبَ فِي يَدِهِ، أَوْ تَعَذَّرَ رَدُّ بَعْضِهِ، أَوْ مَاتَ بَطَلَ الْخِيَارُ) وَقَدْ بَيَّنَّاهُ، وَلِأَنَّهُ إِذَا تَعَذَّرَ رَدُّ الْبَعْضِ فَرَدُّ الْبَاقِي إِضْرَارٌ بِالْبَائِعِ، وَكَذَلِكَ رَدُّ الْمَعِيبِ؛ وَأَمَّا الْمَوْتُ فَلِمَا ذَكَرْنَا أَنَّهُ دَخَلَ فِي مِلْكِهِ وَبَقِيَ لَهُ خِيَارُ الرُّؤْيَةِ، وَخِيَارُ الرُّؤْيَةِ لَا يُورَثُ.
+t: Müellif dedi ki: {Onda bağlayıcı bir tasarruf yaparsa, mal elinde ayıplanırsa, bir kısmını geri vermek mümkün olmazsa veya kendisi ölürse muhayyerlik bozulur.} Bunu açıkladık. Ayrıca bir kısmını geri vermek mümkün olmayınca kalanı geri vermek satıcıya zarardır; ayıplanmışı geri vermek de böyledir. Ölümde ise söylediğimiz gibi mal onun mülküne girmiş, geriye görme muhayyerliği kalmıştır; görme muhayyerliği mirasla geçmez.
+k: Şart muhayyerliğini bozan her şey görme muhayyerliğini de bozar. Ancak razı olduğunu gösteren sözler görmeden önce bozmaz, gördükten sonra bozar.[^1]
+ky: رد 4/595 | muhayyerliği bozanlar
+bs: Bir kısmını görmek ve örnek
+p: قَالَ: (وَلَوْ رَأَى بَعْضَهُ فَلَهُ الْخِيَارُ إِذَا رَأَى بِاقِيَهُ) لِأَنَّهُ لَوْ لَزِمَهُ يَكُونُ إِلْزَامًا لِلْبَيْعِ فِيمَا لَمْ يَرَهُ وَأَنَّهُ خِلَافُ النَّصِّ، وَكَذَلِكَ الْإِجَازَةُ فِي الْبَعْضِ لَا تَكُونُ إِجَازَةً فِي الْكُلِّ لِمَا مَرَّ، وَلَا تَصِحُّ الْإِجَازَةُ فِي الْبَعْضِ وَرَدُّ الْبَاقِي لِمَا بَيَّنَّا. قَالَ:
+p: (وَمَا يُعْرَضُ بِالْأُنْمُوذَجِ رُؤْيَةُ بَعْضِهِ كَرُؤْيَةِ كُلِّهِ) وَالْأَصْلُ أَنَّ الْمَبِيعَ إِذَا كَانَ أَشْيَاءَ إِنْ كَانَ مِنَ الْعَدَدِيَّاتِ الْمُتَفَاوِتَةِ كَالثِّيَابِ وَالدَّوَابِّ وَالْبِطِّيخِ وَالسَّفَرْجَلِ وَالرُّمَّانِ وَنَحْوِهِ لَا يَسْقُطُ الْخِيَارُ إِلَّا بِرُؤْيَةِ الْكُلِّ لِأَنَّهَا تَتَفَاوَتُ، وَإِنْ كَانَ مَكِيلًا أَوْ مَوْزُونًا وَهُوَ الَّذِي يُعْرَضُ بِالْأُنْمُوذَجِ أَوْ مَعْدُودًا مُتَقَارِبًا كَالْجَوْزِ وَالْبَيْضِ فَرُؤْيَةُ بَعْضِهِ تُبْطِلُ الْخِيَارَ فِي كُلِّهِ، لِأَنَّ الْمَقْصُودَ مَعْرِفَةُ الصِّفَةِ وَقَدْ حَصَلَتْ وَعَلَيْهِ التَّعَارُفُ،
+p: إِلَّا أَنْ يَجِدَهُ أَرْدَأَ مِنَ الْأُنْمُوذَجِ فَيَكُونَ لَهُ الْخِيَارُ، وَإِنْ كَانَ الْمَبِيعُ مُغَيَّبًا تَحْتَ الْأَرْضِ كَالْجَزَرِ وَالشَّلْجَمِ وَالْبَصَلِ وَالثُّومِ وَالْفُجْلِ بَعْدَ النَّبَاتِ إِنْ عُلِمَ وُجُودُهُ تَحْتَ الْأَرْضِ جَازَ وَإِلَّا فَلَا، فَإِذَا بَاعَهُ ثُمَّ قَلَعَ مِنْهُ أُنْمُوذَجًا وَرَضِيَ بِهِ، فَإِنْ كَانَ مِمَّا يُبَاعُ كَيْلًا كَالْبَصَلِ، أَوْ وَزْنًا كَالثُّومِ وَالْجَزَرِ بَطَلَ خِيَارُهُ عِنْدَهُمَا، وَعَلَيْهِ الْفَتْوَى لِلْحَاجَةِ وَجَرَيَانِ التَّعَامُلِ بِهِ.
+p: وَعِنْدَ أَبِي حَنِيفَةَ لَا يَبْطُلُ، وَإِنْ كَانَ مِمَّا يُبَاعُ عَدَدًا كَالْفُجْلِ وَنَحْوِهِ، فَرُؤْيَةُ بَعْضِهِ لَا يُسْقِطُ خِيَارَهُ لِمَا تَقَدَّمَ، وَلَوِ اخْتَلَفَا فِي الرُّؤْيَةِ فَالْقَوْلُ لِلْمُشْتَرِي لِأَنَّهُ مُنْكِرٌ؛ وَكَذَلِكَ لَوِ اخْتَلَفَا فِي الْمَرْدُودِ فَقَالَ الْبَائِعُ: لَيْسَ هَذَا الْمَبِيعَ، وَكَذَلِكَ فِي خِيَارِ الشَّرْطِ وَفِي الرَّدِّ بِالْعَيْبِ الْقَوْلُ قَوْلُ الْبَائِعِ.
+t: Müellif dedi ki: {Bir kısmını görse, geri kalanını gördüğünde muhayyerliği vardır.} Çünkü bağlayıcı olsa, alışveriş onu görmediği şeyde bağlamış olurdu, bu da nassa aykırıdır. Bir kısmını onaylamak da geçen sebeple hepsini onaylamak olmaz. Bir kısmını onaylayıp kalanı geri vermek ise açıkladığımız sebeple sahih olmaz.
+t: ¶Müellif dedi ki: {Örnekle sunulan malın bir kısmını görmek hepsini görmek gibidir.} Kaide şudur: Satılan birden çok şeyse bakılır. Elbise, hayvan, karpuz, ayva, nar gibi taneleri farklı sayılı mallardansa muhayyerlik ancak hepsini görmekle düşer; çünkü taneler farklıdır. Örnekle sunulan ölçekli veya tartılı maldan yahut ceviz ve yumurta gibi taneleri yakın mallardansa bir kısmını görmek hepsinde muhayyerliği düşürür. Çünkü maksat niteliği bilmektir, o da gerçekleşmiştir; örf de böyledir.
+t: ¶Ancak onu örnekten kötü bulursa muhayyerliği olur. Satılan; havuç, şalgam, soğan, sarımsak ve turp gibi bittikten sonra toprak altında gizli ise, orada bulunduğu biliniyorsa câizdir, bilinmiyorsa değildir. Sattıktan sonra ondan bir örnek söker, alıcı da ona razı olursa bakılır: Soğan gibi ölçekle veya sarımsak ve havuç gibi tartıyla satılanlardansa, Ebû Yûsuf ve Muhammed’e göre muhayyerliği bozulur. İnsanların ihtiyacı ve teâmülün bunda sürmesi sebebiyle fetva buna göredir.
+t: ¶Ebû Hanîfe’ye göre bozulmaz. Turp ve benzeri gibi sayıyla satılanlardansa, geçen sebeple bir kısmını görmek muhayyerliği düşürmez. Görüp görmediğinde anlaşamazlarsa söz alıcınındır; çünkü inkâr edendir. Geri verilen malda anlaşamaz da satıcı “bu, sattığım mal değildir” derse de böyledir. Şart muhayyerliğinde de böyledir. Ayıpla geri vermede ise söz satıcınındır.
+k: İki elbiseden birini görüp ikisini satın alan, öbürünü görünce ikisini birden geri verebilir; yalnız birini geri veremez.[^1]
+kd: Müellif toprak altındaki malda fetvaya esas görüşü Ebû Yûsuf ve Muhammed’e birlikte nisbet eder. et-Tashîh’in naklinde bu yalnız **Ebû Yûsuf’un** görüşüdür, fetva da ona göredir; Muhammed, hepsini görmedikçe muhayyerliğin bozulmayacağını söyler.[^2]
+tb: Bir kısmını görmek yeter mi
+| Mal | Yeter mi |
+| Ölçekli ve tartılı: buğday, pirinç | Yeter |
+| Taneleri yakın: ceviz, yumurta | Yeter |
+| Taneleri farklı: elbise, hayvan, karpuz | Yetmez, hepsi görülür |
+| Toprak altında, tartıyla: havuç, sarımsak | Fetvaya göre yeter; Ebû Hanîfe’ye göre yetmez |
+| Toprak altında, sayıyla: turp | Yetmez |
+ky: رد 4/601 | iki elbise
+ky: تص 224 | toprak altındaki mal
+bs: Başkasının malını satmak
+p: قَالَ: (وَمَنْ بَاعَ مِلْكَ غَيْرِهِ فَالْمَالِكُ إِنْ شَاءَ رَدَّهُ وَإِنْ شَاءَ أَجَازَ إِذَا كَانَ الْمَبِيعُ وَالْمُتَبَايِعَانِ بِحَالِهِمْ). اعْلَمْ أَنَّ تَصَرُّفَاتِ الْفُضُولِيِّ مُنْعَقِدَةٌ مَوْقُوفَةٌ عَلَى إِجَازَةِ الْمَالِكِ لِصُدُورِهَا مِنَ الْأَهْلِ وَهُوَ الْحُرُّ الْعَاقِلُ الْبَالِغُ، مُضَافَةً إِلَى الْمَحَلِّ لِأَنَّ الْكَلَامَ فِيهِ، وَلَا ضَرَرَ فِيهِ عَلَى الْمَالِكِ لِأَنَّهُ غَيْرُ مُلْزِمٍ لَهُ،
+p: وَتُحْتَمَلُ الْمَنْفَعَةُ فَيَنْعَقِدُ تَصْحِيحًا لِتَصَرُّفِ الْعَاقِدِ الْعَاقِلِ وَتَحْصِيلًا لِلْمَنْفَعَةِ الْمُحْتَمَلَةِ، وَلِمَا رُوِيَ «أَنَّهُ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ دَفَعَ دِينَارًا إِلَى حَكِيمِ بْنِ حِزَامٍ لِيَشْتَرِيَ بِهِ أُضْحِيَّةً، فَاشْتَرَى شَاةً ثُمَّ بَاعَهَا بِدِينَارَيْنِ، وَاشْتَرَى بِأَحَدِ الدِّينَارَيْنِ شَاةً، وَجَاءَ إِلَى النَّبِيِّ ﷺ بِالشَّاةِ وَالدِّينَارِ، فَأَجَازَ صَنِيعَهُ وَلَمْ يُنْكِرْ عَلَيْهِ وَدَعَا لَهُ بِالْبَرَكَةِ»، وَكَانَ فُضُولِيًّا لِأَنَّهُ بَاعَ الشَّاةَ وَاشْتَرَى الْأُخْرَى بِغَيْرِ أَمْرِهِ،
+t: Müellif dedi ki: {Kim başkasının mülkünü satarsa; satılan, satıcı ve alıcı oldukları gibi duruyorsa mâlik isterse reddeder, isterse izin verir.} Bil ki yetkisizin (fudûlî) tasarrufları kurulur ve mâlikin iznine bağlı kalır. Çünkü ehlinden, yani hür, akıllı ve bâliğ kimseden çıkmış, mahalline yönelmiştir; söz bu durumdadır. Mâlike zararı da yoktur; çünkü onu bağlamaz.
+t: ¶Yarar ihtimali de vardır. Akıllı kimsenin yaptığı akdi sahih kılmak ve muhtemel yararı elde etmek için kurulmuş sayılır. Ayrıca rivayet edilmiştir ki Hz. Peygamber, kurbanlık alması için Hakîm b. Hizâm’a bir dinar verdi. O bir koyun aldı, sonra onu iki dinara sattı, bir dinarla başka koyun aldı ve Hz. Peygamber’e koyunla dinarı getirdi. O da yaptığına izin verdi, karşı çıkmadı ve ona bereketle dua etti. Hakîm burada yetkisizdi; çünkü koyunu satması ve öbürünü alması onun emri olmadan olmuştu.
+k: **Fudûlî**, vekil veya vasî olmadığı hâlde başkasının hakkında tasarruf edendir.[^1]
+kd: Şâfiî’ye göre bu akit kurulmaz; çünkü mülke veya mâlikin iznine dayanmayan tasarrufta dince yetki yoktur.[^2]
+dk: Hakîm hadisini Tirmizî rivayet etmiş ve râvinin Hakîm’den işitmediğini söylemiştir; orada “Koyunu kurban et, dinarı sadaka ver” denir. İbn Kutluboğa, kitaptaki anlatıma ve bereket duasına Urve el-Bârikî hadisinin daha uygun olduğunu söyler.[^3][^4]
+hd: tirmidhi | ضَحِّ بِالشَّاةِ وَتَصَدَّقْ بِالدِّينَارِ | “Koyunu kurban et, dinarı sadaka ver.” Hakîm b. Hizâm’a söylenmiştir.
+ky: رد 5/106 | fudûlînin tarifi
+ky: هن 3/68 | Şâfiî’nin görüşü
+ky: عر 2/282 | Hakîm hadisi
+ky: عر 2/283 | Urve hadisi
+bs: İznin şartları
+p: وَكُلُّ عَقْدٍ لَهُ مُجِيزٌ حَالَ وُقُوعِهِ يَتَوَقَّفُ عَلَى إِجَازَتِهِ، وَمَا لَا فَلَا، حَتَّى إِنَّ طَلَاقَ الْفُضُولِيِّ وَعِتَاقَهُ وَنِكَاحَهُ وَهِبَتَهُ لَا يَنْعَقِدُ فِي حَقِّ الصَّبِيِّ وَالْمَجْنُونِ، وَيَنْعَقِدُ فِي حَقِّ الْعَاقِلِ الْبَالِغِ، لِأَنَّ عِنْدَ الْإِجَازَةِ يَصِيرُ الْفُضُولِيُّ كَالْوَكِيلِ حَتَّى تَرْجِعَ الْحُقُوقُ إِلَيْهِ، فَإِنَّ الْإِجَازَةَ اللَّاحِقَةَ كَالْوِكَالَةِ السَّابِقَةِ، وَالصَّبِيُّ وَالْمَجْنُونُ لَيْسَا مِنْ أَهْلِ الْوِكَالَةِ وَلَا الْمُبَاشَرَةِ؛
+p: وَلِلْفُضُولِيِّ الْفَسْخُ قَبْلَ الْإِجَازَةِ لِئَلَّا تَرْجِعَ الْحُقُوقُ إِلَيْهِ، وَلَيْسَ لَهُ ذَلِكَ فِي النِّكَاحِ، لِأَنَّ الْحُقُوقَ لَا تَرْجِعُ فِيهِ إِلَيْهِ لِمَا عُرِفَ أَنَّهُ سَفِيرٌ فِيهِ، وَلَا بُدَّ مِنْ وُجُودِ الْمَبِيعِ وَالْمُتَبَايِعَيْنِ عِنْدَ الْإِجَازَةِ، إِذْ لَا بَقَاءَ لِلْعَقْدِ بِدُونِهِمْ. وَالْإِجَازَةُ: إِنْفَاذُ الْعَقْدِ الْمَوْقُوفِ، وَلَوْ كَانَ الْعَقْدُ مُقَايَضَةً يُشْتَرَطُ بَقَاءُ الْعِوَضَيْنِ وَالْمُتَعَاقِدَيْنِ لِمَا بَيَّنَّا.
+t: Yapıldığı sırada izin verebilecek birinin bulunduğu her akit onun iznine bağlı kalır, bulunmayan kalmaz. Bu yüzden yetkisizin boşaması, âzat etmesi, evlendirmesi ve hibesi, çocuk ve deli hakkında kurulmaz; akıllı ve bâliğ hakkında kurulur. Çünkü izin verilince yetkisiz, vekil gibi olur, haklar ona döner; sonradan verilen izin önceki vekâlet gibidir. Çocuk ve deli ise ne vekâlete ne de bu işi kendisi yapmaya ehildir.
+t: ¶Yetkisiz kimse, haklar kendisine dönmesin diye izinden önce akdi bozabilir. Nikâhta buna hakkı yoktur; bilindiği üzere nikâhta elçidir, haklar ona dönmez. İzin sırasında satılanın, satıcının ve alıcının bulunması gerekir; çünkü akit onlarsız kalmaz. İzin, askıda olan akdi yürürlüğe koymaktır. Akit malı malla değişmekse açıkladığımız sebeple iki malın ve iki tarafın da kalması şarttır.
+k: Mâlikin susması izin değildir.[^1] Bedeli alması veya istemesi ise izindir.[^2] Mâlik ölürse mirasçısının izniyle akit yürürlüğe girmez.[^3][^2]
+k: Yetkisiz, malı mâliki adına değil **kendi adına** satarsa satış bâtıldır.[^4][^5] Başkası için satın alırsa, akitte onun adını anmadıkça mal kendisinin olur.[^5]
+ky: رد 5/119 | susmak
+ky: رد 5/114 | bedeli almak; mirasçı
+ky: هن 3/68 | mirasçının izni
+ky: رد 5/107 | kendi adına satmak
+ky: رد 5/109 | bâtıl olması; başkası için almak
+oz: Bağlayıcı tasarruf, ayıplanma, bir kısmını geri verememe ve ölüm görme muhayyerliğini bozar.
+oz: Örnekle sunulan malda bir kısmını görmek yeter; taneleri farklı malda hepsi görülür.
+oz: Muhayyerlik parçalanmaz: ya hepsi alınır ya hepsi geri verilir.
+oz: Yetkisizin satışı mâlikin iznine bağlıdır; izin sırasında mal, satıcı ve alıcı durmalıdır.
+al: Üç elbiseden ikisini görüp hepsini aldı; üçüncüyü beğenmedi. Yalnız onu geri verebilir mi? | Veremez; hepsini geri verir veya hepsini alır.
+al: Oğul babasının tarlasını izinsiz sattı, baba duyunca razı oldu; hüküm nedir? | Satış yürürlüğe girer.
+al: Yetkisizin sattığı at, sahibi izin vermeden öldü; sonradan izin verebilir mi? | Veremez; satılanın durması şarttır.
+al: “Malı gördün” diyen satıcıya alıcı “görmedim” dedi; söz kimindir? | Alıcının; o inkâr etmektedir.
+s: Yumurtanın bir kısmını görmek niçin yeter? | Taneleri birbirine yakın olduğu için | Ucuz olduğu için | Kırılacağı için | Tartıldığı için || Maksat niteliği bilmektir.
+s: Yetkisiz niçin izinden önce akdi bozabilir? | Haklar ona dönmesin diye | Malı sevdiği için | Alıcı istediği için | Süre geçtiği için || İzin verilince vekil gibi olur.
+s: Çocuk adına yetkisizin yaptığı hibe niçin kurulmaz? | O sırada izin verecek kimse olmadığı için | Mal az olduğu için | Hibe söz istediği için | Teslim olmadığı için || Çocuk ne vekil tutabilir ne kendisi yapabilir.
+s: Ayıpla geri verilen malda “bu benim malım değil” diyen satıcının sözü nasıldır? | Kabul edilir | Reddedilir | Şahit gerekir | Alıcı seçer || Görme ve şart muhayyerliğinde söz alıcınındır.
 
-# 2-012
-## شَرْطُ الْخِيَارِ لِلْغَيْرِ وَسُقُوطُ الْخِيَارِ | Başkasına muhayyerlik ve muhayyerliğin düşmesi
-g: Alıcı “babam beğenirse” diyebilir mi? Arabayı denemek, evi onarmak, sürenin dolması muhayyerliği bitirir mi?
-bs: Muhayyerliği başkasına şart koşmak
-p: قَالَ: (وَمَنْ شَرَطَ الْخِيَارَ لِغَيْرِهِ جَازَ ‹ز› وَيَثْبُتُ لَهُمَا) وَالْقِيَاسُ أَنْ لَا يَجُوزَ وَهُوَ قَوْلُ زُفَرَ لِأَنَّهُ مُوجِبُ الْعَقْدِ، فَلَا يَجُوزُ اشْتِرَاطُهُ لِغَيْرِ الْعَاقِدِ كَالثَّمَنِ. وَجْهُ الِاسْتِحْسَانِ أَنَّهُ يَثْبُتُ لَهُ ابْتِدَاءً ثُمَّ لِلْغَيْرِ نِيَابَةً تَصْحِيحًا لِتَصَرُّفِهِ.
-p: (وَأَيُّهُمَا أَجَازَ جَازَ، وَأَيُّهُمَا فَسَخَ انْفَسَخَ) فَإِنْ أَجَازَ أَحَدَهُمَا وَفَسَخَ الْآخَرَ فَالْحُكْمُ لِلْأَسْبَقِ، وَإِنْ تَكَلَّمَا مَعًا فَالْحُكْمُ لِلْفَسْخِ، لِأَنَّ الْخِيَارَ شُرِعَ لِلْفَسْخِ فَهُوَ تَصَرُّفٌ فِيمَا شُرِعَ لِأَجْلِهِ فَكَانَ أَوْلَى، وَقِيلَ تَصَرُّفُ الْمَالِكِ أَوْلَى كَالْمُوَكِّلِ.
-t: Müellif dedi ki: {Kim muhayyerliği başkasına şart koşarsa câizdir ‹ز› ve ikisi için de sabit olur.} Kıyas câiz olmamasıdır, Züfer’in görüşü de budur. Çünkü muhayyerlik akdin gereğidir; bedel gibi, akdi yapmayana şart koşulması câiz olmaz. İstihsanın izahı şudur: Tasarrufunu sahih kılmak için muhayyerlik önce kendisine sabit olur, sonra vekâlet yoluyla başkasına geçer.
-t: ¶{Hangisi onaylarsa onay geçerlidir, hangisi bozarsa bozulur.} Biri onaylar, öbürü bozarsa hüküm önce yapanındır. İkisi aynı anda konuşurlarsa hüküm bozmanındır. Çünkü muhayyerlik bozmak için meşru kılınmıştır; bozmak, meşru kılındığı şeyde tasarruftur, öne alınması daha uygundur. Müvekkilde olduğu gibi mâlikin tasarrufunun öne alınacağı da söylenmiştir.
-k: **Harfler.** ‹ز› muhayyerliği başkasına şart koşmanın câiz olması: **Züfer** ayrılır.
-k: Aynı anda konuşmada **bozmanın** öne geçmesi fetva metninde de daha sahih görüştür: Onaylanan akit bozulabilir, bozulan akit onaylanmaz.[^1]
-ky: رد 4/584 | aynı anda konuşmak
-bs: Açık sözle ve razı olduğunu gösteren işle düşmesi
-p: قَالَ: (وَيَسْقُطُ الْخِيَارُ بِمُضِيِّ الْمُدَّةِ وَبِكُلِّ مَا يَدُلُّ عَلَى الرِّضَا كَالرُّكُوبِ وَالْوَطْءِ وَالْعِتْقِ وَنَحْوِهِ). اعْلَمْ أَنَّ الْخِيَارَ يَسْقُطُ بِثَلَاثَةِ أَشْيَاءَ: أَحَدُهَا الْإِسْقَاطُ صَرِيحًا كَقَوْلِهِ: أَسْقَطَتُ الْخِيَارَ أَوْ أَبْطَلْتُهُ، أَوْ أَجَزْتُ الْبَيْعَ، أَوْ رَضِيتُ بِهِ وَمَا شَابَهَهُ لِأَنَّهُ تَصْرِيحٌ بِالرِّضَى فَيَبْطُلُ الْخِيَارُ.
-p: وَالثَّانِي الْإِسْقَاطُ دَلَالَةً، وَهُوَ كُلُّ فِعْلٍ يُوجَدُ مِمَّنْ لَهُ الْخِيَارُ لَا يَحِلُّ لِغَيْرِ الْمَالِكِ لِأَنَّهُ رَضِيَ بِالْمِلْكِ، وَذَلِكَ مِثْلُ الْوَطْءِ وَاللَّمْسِ وَالْقُبْلَةِ وَالنَّظَرِ إِلَى الْفَرْجِ بِشَهْوَةٍ، وَإِنْ فَعَلَهُ بِغَيْرِ شَهْوَةٍ لَا يَكُونُ رِضًى، وَكَذَلِكَ النَّظَرُ إِلَى سَائِرِ أَعْضَائِهَا؛
-p: لِأَنَّهُ يَحْتَاجُ إِلَيْهِ لِلْمُعَالَجَةِ وَلِيَعْرِفَ لِينَهَا وَخُشُونَتَهَا، وَلَوْ فَعَلَ الْبَائِعُ ذَلِكَ فَهُوَ فَسْخٌ لِأَنَّهُ لَا يَحْتَاجُ إِلَى ذَلِكَ، وَكَذَلِكَ الرُّكُوبُ لَا يَجُوزُ لِغَيْرِ الْمَالِكِ، فَإِنْ رَكِبَهَا لِيَرُدَّهَا أَوْ لِيَسْقِيَهَا أَوْ لِيَشْتَرِيَ لَهَا عَلَفًا فَهُوَ عَلَى خِيَارِهِ، وَكَذَلِكَ إِذَا سَكَنَ الدَّارَ أَوْ أَسْكَنَهَا لِدَلِيلِ الرِّضَى، وَلَوْ رَكِبَ أَوْ لَبِسَ أَوِ اسْتَخْدَمَ فَهُوَ عَلَى خِيَارِهِ لِحَاجَتِهِ إِلَى ذَلِكَ لِلِاخْتِبَارِ،
-p: وَلَوْ أَعَادَ ذَلِكَ بَطَلَ خِيَارُهُ لِعَدَمِ حَاجَتِهِ إِلَيْهِ إِلَّا فِي الْعَبْدِ إِذَا اسْتَخْدَمَهُ فِي حَاجَةٍ أُخْرَى لِمَا بَيَّنَّا، وَكَذَلِكَ كُلُّ فِعْلٍ لَا يَثْبُتُ حُكْمُهُ فِي غَيْرِ الْمِلْكِ كَالْعِتْقِ وَالتَّدْبِيرِ وَالْكِتَابَةِ وَالْبَيْعِ وَالْإِجَارَةِ وَالْهِبَةِ مَعَ الْقَبْضِ وَالرَّهْنِ؛ وَالْعَرْضُ عَلَى الْبَيْعِ مِنْ هَذَا الْقَبِيلِ، لِأَنَّ كُلَّ ذَلِكَ يَدُلُّ عَلَى الرِّضَا بِالْمِلْكِ.
-t: Müellif dedi ki: {Muhayyerlik sürenin geçmesiyle ve binmek, ilişki kurmak, âzat etmek ve benzeri rızayı gösteren her şeyle düşer.} Bil ki muhayyerlik üç şeyle düşer. Birincisi açıkça düşürmektir: “Muhayyerliği düşürdüm”, “geçersiz kıldım”, “alışverişi onayladım”, “ona razı oldum” ve benzeri sözler gibi. Çünkü bu, rızayı açıkça söylemektir; muhayyerlik bozulur.
-t: ¶İkincisi işaretle düşürmektir. Bu, muhayyerlik sahibinden görülen ve mâlikten başkasına helâl olmayan her iştir; çünkü mülke razı olmuştur. İlişki kurmak, dokunmak, öpmek ve avret yerine şehvetle bakmak gibi. Bunları şehvetsiz yaparsa rıza olmaz. Diğer organlarına bakmak da böyledir.
-t: ¶Çünkü tedavi etmek ve yumuşaklığını, sertliğini anlamak için buna ihtiyaç duyar. Bunu satıcı yaparsa bozmaktır; çünkü ona ihtiyacı yoktur. Binmek de böyledir, mâlikten başkasına câiz olmaz. Geri vermek, sulamak veya ona yem almak için binerse muhayyerliği sürer. Evde oturur veya başkasını oturtursa da rızayı gösterdiği için düşer. Denemek için biner, giyer veya hizmet ettirirse, buna ihtiyacı olduğundan muhayyerliği sürer.
-t: ¶Bunu tekrar ederse ihtiyacı olmadığı için muhayyerliği bozulur; ancak köleyi başka bir işte çalıştırırsa, açıkladığımız sebeple bozulmaz. Mülk olmadan hükmü sabit olmayan her iş de böyledir: âzat etmek, tedbîr, kitâbet, satmak, icâre, teslim edilen hibe ve rehin gibi. Satılığa çıkarmak da bu türdendir; çünkü bunların hepsi mülke rıza gösterir.
-k: İcâre, teslim edilmese de daha sahih görüşe göre muhayyerliği düşürür.[^1] Muhayyer alıcı, yanındaki ev satılınca **şüf‘a isterse** aldığı eve razı olmuş sayılır; çünkü bu hak ona ancak evde kalacaksa gerekir.[^2]
-k: Dokunmanın şehvetle olup olmadığında söz, şehveti inkâr edenindir.[^3]
-ky: رد 4/582 | icâre
-ky: هن 3/33 | şüf‘a istemek
-ky: رد 4/583 | şehvette söz kimindir
-bs: Kendiliğinden düşmesi
-p: وَالثَّالِثُ سُقُوطُ الْخِيَارِ بِطَرِيقِ الضَّرُورَةِ كَمُضِيِّ مُدَّةِ الْخِيَارِ وَمَوْتِ مَنْ لَهُ الْخِيَارُ، فَإِنَّ الْخِيَارَ كَانَ لَهُمَا فَمَاتَا تَمَّ الْعَقْدُ، وَإِنْ مَاتَ أَحَدُهُمَا فَالْآخَرُ عَلَى خِيَارِهِ، وَلَوْ أُغْمِيَ عَلَيْهِ أَوْ جُنَّ أَوْ نَامَ أَوْ سَكِرَ بِحَيْثُ لَا يَعْلَمُ حَتَّى مَضَتِ الْمُدَّةُ الصَّحِيحُ أَنَّهُ يَسْقُطُ الْخِيَارُ،
-p: وَلَوْ دَاوَى الْعَبْدَ، أَوْ عَالَجَ الدَّابَّةَ، أَوْ عَمَّرَ فِي السَّاحَةِ، أَوْ رَمَّ شَعَثَ الدَّارِ، أَوْ لَقَّحَ النَّخِيلَ، أَوْ حَلَبَ الْبَقَرَةَ بَطَلَ، لِأَنَّ هَذِهِ التَّصَرُّفَاتِ مِنْ خَصَائِصِ الْمِلْكِ.
-t: Üçüncüsü muhayyerliğin zorunlu olarak düşmesidir. Muhayyerlik süresinin geçmesi ve muhayyerlik sahibinin ölmesi gibi. Muhayyerlik ikisinin olup ikisi de ölürse akit tamamlanır; biri ölürse öbürü muhayyerliğini sürdürür. Süre geçinceye kadar bayılsa, delirse, uyusa veya bilmeyecek kadar sarhoş olsa sahih olan muhayyerliğin düşmesidir.
-t: ¶Köleyi tedavi etse, hayvanı iyileştirse, arsaya bina yapsa, evin döküleni onarsa, hurmayı aşılasa veya ineği sağsa muhayyerlik bozulur. Çünkü bu tasarruflar mülke has şeylerdendir.
-k: Mirasçı da ölenin yerine geçmez; akit onun ölümüyle kesinleşir.[^1]
-k: Alıcı, niteliğini öğrenmek için yapılan denemeyi aşmamalıdır: Bekâr diye aldığı câriyenin bekâr olup olmadığını anlamak için ilişki kursa bu onay sayılır.[^2]
-tb: Muhayyerlik düşer mi
-| İş | Düşer mi |
-| Denemek için bir kez binmek, giymek | Düşmez |
-| Aynı denemeyi tekrarlamak | Düşer |
-| Geri götürmek, sulamak için binmek | Düşmez |
-| Evde oturmak, evi onarmak | Düşer |
-| Satılığa çıkarmak, kiraya vermek | Düşer |
-| Bayılıp süreyi geçirmek | Düşer |
-ky: رد 4/581 | ölüm
-ky: رد 4/583 | denemeyi aşmak
-oz: Muhayyerlik başkasına şart koşulabilir; hem ona hem şart koşana sabit olur.
-oz: Biri onaylar öbürü bozarsa önce yapan, aynı anda olursa bozan esas alınır.
-oz: Muhayyerlik açık sözle, rızayı gösteren işle ve kendiliğinden düşer.
-oz: Denemek için bir kez kullanmak düşürmez, tekrarlamak düşürür.
-al: “Kardeşim beğenirse alırım” şartı câiz midir? | Câizdir; kardeşi de kendisi de onaylayıp bozabilir. Züfer’e göre câiz değildir.
-al: Muhayyer alıcı arabayı bir kez sürüp denedi; hakkı düştü mü? | Düşmedi; denemeye ihtiyacı vardır.
-al: Muhayyer alıcı evin damını onardı; geri verebilir mi? | Veremez; onarmak mülke has bir iştir.
-al: Alıcı komada iken üç gün geçti; ne olur? | Muhayyerlik düşer, akit kesinleşir.
-s: Satıcı, muhayyerken câriyesine şehvetle dokunursa ne olur? | Akdi bozmuş olur | Onaylamış olur | Hiçbir şey olmaz | Bedel artar || Bu iş mülkünde bıraktığını gösterir.
-s: Muhayyerlik ikisininken biri ölürse ne olur? | Öbürünün muhayyerliği sürer | Akit bozulur | Akit hemen kesinleşir | Mirasçı seçer || Ölenin muhayyerliği düşer.
-s: İneği sağmak niçin muhayyerliği düşürür? | Mülke has iş olduğu için | Sütü bittiği için | Ayıp olduğu için | Satıcı istemediği için || Bu iş mâlikindir.
-s: Satılığa çıkarmak neyi gösterir? | Mülke razı olduğunu | Pişmanlığını | Denediğini | Bozduğunu || Mülk olmadan hükmü olmayan işlerdendir.
+# 2-015
+## خِيَارُ الْعَيْبِ وَمَا يُعَدُّ عَيْبًا | Ayıp muhayyerliği ve ayıp sayılan şeyler
+g: Alınan mal kusurlu çıkarsa alıcı ne yapabilir? Neyin ayıp olduğunu kim belirler, iki maldan biri kusurluysa yalnız o geri verilir mi?
+bs: Ayıbın ölçüsü ve alıcının hakkı
+p: فَصْلٌ (مُطْلَقُ الْبَيْعِ يَقْتَضِي سَلَامَةَ الْمَبِيعِ) لِأَنَّ الْأَصْلَ هُوَ السَّلَامَةُ، وَهُوَ وَصْفٌ مَطْلُوبٌ مَرْغُوبٌ عَادَةً، وَالْمَطْلُوبُ عُرْفًا كَالْمَشْرُوطِ نَصًّا. قَالَ: (وَكُلُّ مَا أَوْجَبَ نُقْصَانَ الثَّمَنِ فِي عَادَةِ التُّجَّارِ فَهُوَ عَيْبٌ) لِأَنَّ الضَّرَرَ بِنُقْصَانِ الْمَالِيَّةِ وَهُمْ يَعْرِفُونَ ذَلِكَ، وَهَذَا يُغْنِي عَنْ ذِكْرِ الْعُيُوبِ وَتَعْدَادِهَا، وَإِذَا عَلِمَ الْمُشْتَرِي بِالْعَيْبِ عِنْدَ الشِّرَاءِ أَوْ عِنْدَ الْقَبْضِ وَسَكَتَ فَقَدْ رَضِيَ بِهِ.
+p: قَالَ: (وَإِذَا اطَّلَعَ الْمُشْتَرِي عَلَى عَيْبٍ فَإِنْ شَاءَ أَخَذَ الْمَبِيعَ بِجَمِيعِ الثَّمَنِ وَإِنْ شَاءَ رَدَّهُ) لِأَنَّهُ لَمْ يَرْضَ بِهِ، وَلَيْسَ لَهُ أَخْذُهُ وَأَخْذُ النُّقْصَانِ إِلَّا بِرِضَى الْبَائِعِ، لِأَنَّ الْأَوْصَافَ لَا يُقَابِلُهَا شَيْءٌ مِنَ الثَّمَنِ بِالْعَقْدِ، وَكَذَلِكَ لَوْ كَانَ الْمَبِيعُ مَكِيلًا أَوْ مَوْزُونًا، فَوَجَدَ بِبَعْضِهِ عَيْبًا لَيْسَ لَهُ أَنْ يُمْسِكَ الْجَيِّدَ وَيَرُدَّ الْمَعِيبَ،
+t: Fasıl. {Kayıtsız alışveriş, satılanın sağlam olmasını gerektirir.} Çünkü asıl olan sağlamlıktır; bu, âdette istenen ve rağbet edilen bir vasıftır, örfte istenen de sözle şart koşulmuş gibidir. Müellif dedi ki: {Tüccarın âdetinde bedelin eksilmesine yol açan her şey ayıptır.} Çünkü zarar mal değerinin eksilmesiyledir, bunu da onlar bilir. Bu kaide ayıpları tek tek saymaya gerek bırakmaz. Alıcı ayıbı satın alırken veya teslim alırken bilip susarsa ona razı olmuştur.
+t: ¶Müellif dedi ki: {Alıcı bir ayıp öğrenince isterse satılanı bütün bedelle alır, isterse geri verir.} Çünkü ona razı olmamıştır. Satıcının rızası olmadan malı alıp eksikliğin karşılığını isteyemez; çünkü akitte vasıflara bedelden pay düşmez. Satılan ölçekli veya tartılı olup bir kısmında ayıp bulursa da böyledir; iyisini tutup ayıplısını geri veremez.
+k: Ayıp az olsa da hüküm budur. Tüccar sözünden maksat, her ticaret ve sanatın **bilenidir**.[^1]
+k: Malın ayıbını gizlemek helâl değildir; aldatmak haramdır.[^2]
+k: Ayıbı öğrenen alıcının hakkı hemen düşmez; razı olduğunu gösteren bir şey yapmadıkça sonra da geri verebilir.[^3]
+hd: ibnmajah | وَلَا يَحِلُّ لِمُسْلِمٍ بَاعَ مِنْ أَخِيهِ بَيْعًا فِيهِ عَيْبٌ إِلَّا بَيَّنَهُ لَهُ | “Kardeşine kusurlu bir mal satan müslümana, kusurunu ona açıklamadıkça bu helâl olmaz.”
+ky: رد 5/5 | ayıbın ölçüsü
+ky: رد 5/47 | ayıbı gizlemek
+ky: رد 5/32 | hakkın sürmesi
+bs: Bir kısmı ayıplı çıkan mal
+p: وَالْأَصْلُ فِي هَذَا أَنَّ الْمُشْتَرِيَ لَا يَمْلِكُ تَفْرِيقَ الصَّفْقَةِ عَلَى الْبَائِعِ قَبْلَ التَّمَامِ لِمَا بَيَّنَّا وَيَمْلِكُ بَعْدَهُ، وَخِيَارُ الشَّرْطِ وَالرُّؤْيَةِ وَعَدَمُ الْقَبْضِ يَمْنَعُ تَمَامَ الصَّفْقَةِ، وَبِالْقَبْضِ تَتِمُّ الصَّفْقَةُ، وَالْمُرَادُ قَبْضُ الْجَمِيعِ حَتَّى لَوْ قَبَضَ أَحَدَهُمَا ثُمَّ وَجَدَ بِأَحَدِهِمَا عَيْبًا إِمَّا أَنْ يَرُدَّهُمَا أَوْ يُمْسِكَهُمَا؛ وَالْمَكِيلُ وَالْمَوْزُونُ كَالشَّيْءِ الْوَاحِدِ، وَلَا يَمْلِكُ رَدَّ الْبَعْضِ دُونَ الْبَعْضِ لَا قَبْلَ الْقَبْضِ وَلَا بَعْدَهُ،
+p: لِأَنَّ تَمْيِيزَ الْمَعِيبِ زِيَادَةٌ فِي الْعَيْبِ، فَكَأَنَّهُ عَيْبٌ حَادِثٌ حَتَّى قِيلَ لَوْ كَانَ فِي وِعَاءَيْنِ لَهُ رَدُّ الْمَعِيبِ مِنْهُمَا بَعْدَ الْقَبْضِ لِأَنَّهُ لَا ضَرَرَ، وَكَذَا لَوِ اشْتَرَى زَوْجَيْ خُفٍّ أَوْ مِصْرَاعَيْ بَابٍ فَوَجَدَ بِأَحَدِهِمَا عَيْبًا قَبْلَ الْقَبْضِ أَوْ بَعْدَهُ يَرُدُّهُمَا أَوْ يُمْسِكُهُمَا، وَكَذَا كُلُّ مَا فِي تَفْرِيقِهِ ضَرَرٌ،
+p: وَمَا لَا ضَرَرَ فِي تَفْرِيقِهِ كَالْعَبْدَيْنِ وَالثَّوْبَيْنِ إِذَا وَجَدَ بِأَحَدِهِمَا عَيْبًا إِنْ كَانَ قَبْلَ الْقَبْضِ لَيْسَ لَهُ رَدُّ أَحَدِهِمَا لِأَنَّهُ تَفْرِيقُ الصَّفْقَةِ قَبْلَ تَمَامِهَا، وَإِنْ كَانَ بَعْدَ الْقَبْضِ يَجُوزُ لِأَنَّهُ لَا ضَرَرَ فِي تَفْرِيقِهَا، لِأَنَّ الصَّفْقَةَ قَدْ تَمَّتْ بِالْقَبْضِ، فَجَازِ رَدُّ الْبَعْضِ كَمَا لَوِ اشْتَرَى مِنَ اثْنَيْنِ، وَاسْتِحْقَاقُ الْبَعْضِ عَلَى هَذَا التَّفْصِيلِ مَا يَضُرُّهُ التَّبْعِيضُ فَهُوَ عَيْبٌ، وَمَا لَا فَلَا.
+t: Bunda asıl şudur: Açıkladığımız sebeple alıcı, alışveriş tamamlanmadan önce onu satıcı aleyhine bölemez, tamamlandıktan sonra bölebilir. Şart ve görme muhayyerliği ile teslim alınmamış olmak tamamlanmaya engeldir; teslim almakla tamamlanır. Maksat hepsini teslim almaktır. Bu yüzden birini teslim alıp birinde ayıp bulursa ya ikisini geri verir ya ikisini tutar. Ölçekli ve tartılı mal tek şey gibidir; teslimden önce de sonra da bir kısmını geri veremez.
+t: ¶Çünkü ayıplısını ayırmak ayıbı artırır, sanki yeni bir ayıp olur. Hatta iki ayrı kapta olsa, zarar bulunmadığı için, teslimden sonra ayıplı olanı geri verebileceği söylenmiştir. Bir çift mest veya iki kanatlı kapı satın alıp birinde ayıp bulursa da teslimden önce veya sonra ikisini geri verir yahut ikisini tutar. Ayrılmasında zarar olan her şey böyledir.
+t: ¶İki köle ve iki elbise gibi ayrılmasında zarar olmayan şeylerde, birinde ayıp bulursa bakılır: Teslimden önceyse birini geri veremez; çünkü bu, alışverişi tamamlanmadan bölmektir. Teslimden sonraysa câizdir; ayrılmasında zarar yoktur, alışveriş de teslimle tamamlanmıştır. İki ayrı kişiden almış gibi, bir kısmını geri verebilir. Bir kısmının başkasının çıkması da bu ayrıntıya göredir: Bölünmesi zarar veren şeyde ayıptır, vermeyende değildir.
+k: Müellifin “söylenmiştir” dediği görüş el-Hidâye’de de zayıflık belirten bir sözle nakledilir.[^1]
+kd: Teslimden sonra yalnız ayıplıyı geri vermeye Züfer karşıdır; ona göre bu yine alışverişi bölmektir ve zarardan uzak değildir.[^1]
+kd: Ölçekli veya tartılı malın iki ayrı kapta olması, fetva metnindeki daha açık ve daha sahih görüşe göre hükmü değiştirmez.[^2]
+ky: هن 3/41 | Züfer’in görüşü; iki kap
+ky: رد 5/39 | iki ayrı kap
+bs: Çocukta ve büyükte ayıp
+p: قَالَ: (وَالْإِبَاقُ وَالسَّرِقَةُ وَالْبَوْلُ فِي الْفِرَاشِ لَيْسَ بِعَيْبٍ فِي الصَّغِيرِ الَّذِي لَا يَعْقِلُ) لِأَنَّهُ لَا يَقْدِرُ عَلَى الِامْتِنَاعِ مِنْ هَذِهِ الْأَشْيَاءِ وَهُوَ ضَالٌّ لَا آبِقٌ. (وَعَيْبٌ فِي الَّذِي يَعْقِلُ) لِأَنَّهُ تَعُدُّهُ التُّجَّارُ عَيْبًا. (وَيُرَدُّ بِهِ إِلَّا أَنْ يُوجَدَ عِنْدَ الْمُشْتَرِي بَعْدَ الْبُلُوغِ).
+p: اعْلَمْ أَنَّ جَوَازَ الرَّدِّ إِنَّمَا يَثْبُتُ عِنْدَ اتِّحَادِ الْحَالِ بِأَنْ فَعَلَ هَذِهِ الْأَشْيَاءَ عِنْدَ الْبَائِعِ وَالْمُشْتَرِي حَالَةَ الصِّغَرِ أَوْ حَالَةَ الْكِبَرِ، أَمَّا إِذَا فَعَلَهُ عِنْدَ الْبَائِعِ حَالَةَ الصِّغَرِ، وَعِنْدَ الْمُشْتَرِي حَالَةَ الْكِبَرِ فَلَيْسَ لَهُ الرَّدُّ، لِأَنَّ شَرْطَ ثُبُوتِ الرَّدِّ اتِّحَادُ سَبَبِ الْعَيْبِ، وَأَنَّهُ يَخْتَلِفُ بِالصِّغَرِ وَالْكِبَرِ، لِأَنَّ الْإِبَاقَ وَالسَّرِقَةَ مِنَ الصَّغِيرِ لِقِلَّةِ مُبَالَاتِهِ،
+p: وَقُصُورِ عَقْلِهِ، وَمِنَ الْكَبِيرِ لِخُبْثِ طَبِيعَتِهِ، وَالْبَوْلُ فِي الْفِرَاشِ مِنَ الصَّغِيرِ لِضَعْفِ الْمَثَانَةِ، وَمِنَ الْكَبِيرِ لِدَاءٍ فِي بَطْنِهِ، فَقَدِ اخْتَلَفَ السَّبَبَانِ، فَكَانَ الْعَيْبُ الثَّانِي غَيْرَ الْأَوَّلِ فَلَا يَجِبُ الرَّدُّ، بِخِلَافِ الْجُنُونِ حَيْثُ لَهُ الرَّدُّ لَوْ جُنَّ عِنْدَ الْبَائِعِ فِي الصِّغَرِ، وَعِنْدَ الْمُشْتَرِي بَعْدَ الْبُلُوغِ لَأَنَّ السَّبَبَ مُتَّحِدٌ، وَهُوَ آفَةٌ تَحُلُّ الدِّمَاغَ فِي الْحَالَتَيْنِ.
+t: Müellif dedi ki: {Kaçmak, hırsızlık ve yatağa işemek, aklı ermeyen küçükte ayıp değildir.} Çünkü bunlardan kaçınamaz; o kaçak değil, yolunu yitirmiştir. {Aklı erende ayıptır.} Çünkü tüccar onu ayıp sayar. {Bununla geri verilir; ancak alıcının yanında bulûğdan sonra olmuşsa geri verilmez.}
+t: ¶Bil ki geri vermek ancak hâl aynı olunca câizdir: Bunları satıcının ve alıcının yanında küçükken veya büyükken yapmış olmalıdır. Satıcının yanında küçükken, alıcının yanında büyükken yaparsa geri veremez. Çünkü geri vermenin şartı ayıbın sebebinin aynı olmasıdır; bu ise küçüklükte ve büyüklükte değişir. Küçüğün kaçması ve çalması aldırışsızlığındandır.
+t: ¶Aklının eksikliğindendir. Büyüğünki tabiatının bozukluğundandır. Yatağa işemek küçükte mesanenin zayıflığından, büyükte içindeki bir hastalıktandır. İki sebep değişmiş, ikinci ayıp birinciden başka olmuştur; geri vermek gerekmez. Delilik böyle değildir: Satıcının yanında küçükken, alıcının yanında bulûğdan sonra delirirse geri verir; çünkü sebep birdir, iki hâlde de beyne gelen bir âfettir.
+k: Aklı ermek beş yaşla veya kendi başına yiyip giyinmekle ölçülmüştür.[^1]
+k: Delilikte de alıcının yanında **tekrarlanması** aranır; çünkü iyileşmiş olması mümkündür.[^2]
+ky: رد 5/8 | aklın ermesi
+ky: هن 3/37 | deliliğin tekrarlanması
+bs: Diğer ayıplar
+p: قَالَ: (وَانْقِطَاعُ الْحَيْضِ عَيْبٌ) لِأَنَّهُ مِنْ دَاءٍ، وَمَعْنَاهُ إِذَا كَانَتْ مِمَّنْ يَحِيضُ مِثْلُهَا، وَإِنَّمَا يَعْرِفُ ذَلِكَ بِمُضِيِّ الْمُدَّةِ وَأَدْنَاهُ شَهْرَانِ، وَقِيلَ: لَا يَرُدُّهَا إِلَّا إِذَا ادَّعَتِ ارْتِفَاعَهُ بِالْحَبَلِ، وَلَوِ اشْتَرَى جَارِيَةً عَلَى أَنَّهَا تَحِيضُ وَهِيَ لَا تَحِيضُ لِلْإِيَاسِ فَهُوَ عَيْبٌ؛ لِأَنَّهُ اشْتَرَاهَا لِلْحَبَلِ وَالْآيِسَةُ لَا تَحْبَلُ.
+p: قَالَ: (وَالِاسْتِحَاضَةُ عَيْبٌ) لِأَنَّ اسْتِمْرَارَ الدَّمِ مَرَضٌ، وَعَدَمُ الْخِتَانِ عَيْبٌ فِي الْجَارِيَةِ وَالْغُلَامِ إِذَا كَانَا كَبِيرَيْنِ مُولَدَيْنِ، أَمَّا إِذَا كَانَا صَغِيرَيْنِ أَوْ جَلْبَيْنِ فَلَيْسَ بِعَيْبٍ.
+p: قَالَ: (وَالْبَخَرُ وَالدَّفَرُ وَالزِّنَا عَيْبٌ فِي الْجَارِيَةِ دُونَ الْغُلَامِ) لِأَنَّ ذَلِكَ يُخِلُّ بِالْمَقْصُودِ مِنْهَا وَهُوَ الِاسْتِفْرَاشُ وَالْوُثُوقُ بِكَوْنِ الْوَلَدِ مِنْهُ، وَالْمُرَادُ مِنَ الْغُلَامِ الِاسْتِخْدَامُ، وَلَا يُخِلُّ ذَلِكَ بِهِ إِلَّا أَنْ يَكُونَ مِنْ دَاءٍ فَهُوَ عَيْبٌ فِيهِ أَيْضًا، وَكَذَا إِذَا كَانَ كَثِيرَ الزِّنَا يَتْبَعُ الزَّوَانِيَ لِأَنَّهُ يَشْتَغِلُ بِهِ عَنِ الْخِدْمَةِ.
+p: قَالَ: (وَالشَّيْبُ وَالْكُفْرُ وَالْجُنُونُ عَيْبٌ فِيهِمَا) أَمَّا الشَّيْبُ وَالْجُنُونُ فَلِأَنَّهُمَا يُنْقِصَانِ الْمَالِيَّةَ، وَالْكَافِرُ تَنْفُرُ الطِّبَاعُ مِنَ اسْتِخْدَامِهِ وَيَقِلُّ الْوُثُوقُ بِهِ لِعَدَاوَةِ الدِّينِ، وَلِذَا لَا يَجُوزُ عِتْقُهُ فِي بَعْضِ الْكَفَّارَاتِ وَكُلُّ ذَلِكَ عَيْبٌ، وَالنِّكَاحُ وَالدَّيْنُ عَيْبٌ فِيهِمَا لِأَنَّهُ نَقْصٌ فِيهِمَا، وَالْحَبَلُ عَيْبٌ فِي الْجَارِيَةِ دُونَ بَهَائِمَ بِالْعُرْفِ.
+t: Müellif dedi ki: {Hayzın kesilmesi ayıptır.} Çünkü hastalıktandır; maksat, onun gibisinin hayız gördüğü yaşta olmasıdır. Bu, sürenin geçmesiyle bilinir, en azı iki aydır. Bunun gebelikten kesildiğini iddia etmedikçe geri vermeyeceği de söylenmiştir. Hayız görmek üzere bir câriye satın alsa, o da yaşlılıktan hayız görmese ayıptır; çünkü onu gebelik için satın almıştır, hayızdan kesilen gebe kalmaz.
+t: ¶Müellif dedi ki: {İstihâze ayıptır.} Çünkü kanın sürmesi hastalıktır. Sünnetsizlik; büyük olup İslâm diyarında doğmuşlarsa câriyede ve kölede ayıptır, küçük veya dışarıdan getirilmiş iseler ayıp değildir.
+t: ¶Müellif dedi ki: {Ağız kokusu, koltuk altı kokusu ve zina, câriyede ayıptır, kölede değildir.} Çünkü bunlar câriyeden beklenen maksadı, onunla birlikte olmayı ve çocuğun ondan olduğuna güvenmeyi bozar. Köleden maksat ise hizmettir, bunlar onu bozmaz. Ancak hastalıktan ise onda da ayıptır. Zinaya çok düşkün olup zina edenlerin peşinden giderse de böyledir; çünkü hizmetten alıkoyar.
+t: ¶Müellif dedi ki: {Saçın ağarması, küfür ve delilik ikisinde de ayıptır.} Saçın ağarması ve delilik, mal değerini eksiltir. Kâfirin hizmetinden tabiat kaçınır, din düşmanlığından dolayı ona güven azalır; bu yüzden bazı kefaretlerde âzat edilmesi câiz olmaz. Bunların hepsi ayıptır. Nikâhlı ve borçlu olmak ikisinde de ayıptır; çünkü bir eksikliktir. Gebelik, örfe göre câriyede ayıptır, hayvanlarda değildir.
+k: Bu bahisteki örnekler o dönemin köle alışverişine aittir; bugün yaşayan kısmı baştaki **kaidedir**: Değeri düşüren her şey ayıptır. Evin uğursuz sayılması bile, insanlar ona rağbet etmediği için geri verme sebebi olarak düşünülmüştür.[^1]
+k: Yalnız borcun alacaklı tarafından hemen istenebileni ayıptır; âzat olunca ödenecek borç ayıp değildir.[^2]
+tb: Birden çok malın birinde ayıp çıkarsa
+| Mal | Teslimden önce | Teslimden sonra |
+| Ölçekli, tartılı | Hepsi tutulur veya verilir | Hepsi tutulur veya verilir |
+| Çift: mest, kapı kanadı | Hepsi tutulur veya verilir | Hepsi tutulur veya verilir |
+| Ayrı ayrı yararlanılan: iki elbise | Hepsi tutulur veya verilir | Yalnız ayıplı geri verilebilir |
+ky: رد 5/15 | rağbeti azaltan şey
+ky: رد 5/14 | borcun hangisi
+oz: Tüccarın âdetinde bedeli düşüren her şey ayıptır.
+oz: Alıcı ayıplı malı bütün bedelle tutar veya geri verir; satıcı razı olmadıkça indirim isteyemez.
+oz: Alışveriş, hepsi teslim alınmadan tamamlanmaz; tamamlanmadan bölünemez.
+oz: Geri vermek için ayıbın satıcıdaki sebebi ile alıcıdaki sebebi aynı olmalıdır.
+al: Kusurlu çıkan dolabı tutup “fiyatını indir” diyebilir mi? | Satıcı razı olmadıkça diyemez; ya bütün bedelle tutar ya geri verir.
+al: Bir çift ayakkabının teki kusurlu; yalnız onu geri verebilir mi? | Veremez; ikisi birlikte tutulur veya geri verilir.
+al: Alıcı çiziği görüp sesini çıkarmadan aldı; sonra geri verebilir mi? | Veremez; razı olmuştur.
+al: Bir çuval pirincin yarısı bozuk çıktı; iyisini tutabilir mi? | Tutamaz; hepsini alır veya hepsini geri verir.
+s: Ayıbı kim belirler? | Tüccarın âdeti | Yalnız alıcı | Yalnız satıcı | Hâkimin görüşü || Zarar malın değerindedir, bunu onlar bilir.
+s: Alışveriş ayıp bahsinde neyle tamamlanır? | Hepsini teslim almakla | Îcapla | Parayı vermekle | Üç gün geçmekle || Bir kısmını teslim almak yetmez.
+s: Delilikte niçin yaş farkına bakılmaz? | Sebep aynı olduğu için | Ayıp olmadığı için | Süre uzun olduğu için | Alıcı bildiği için || İki hâlde de beyne gelen âfettir.
+s: Gebelik nerede ayıp sayılmaz? | Hayvanlarda | Câriyede | Her ikisinde | Hiçbirinde || Örf böyledir.
+
+# 2-016
+## الرُّجُوعُ بِنُقْصَانِ الْعَيْبِ | Ayıptan dolayı eksikliği istemek
+g: Alıcı ayıbı öğrendiğinde mal artık eski hâliyle geri verilemiyorsa ne olur? Kumaş kesilmiş, un ekmek olmuş, yumurta kırılmışsa hakkı nasıl korunur?
+bs: Alıcının yanında yeni ayıp
+p: قَالَ: (وَإِنْ وَجَدَ الْمُشْتَرِي عَيْبًا وَحَدَثَ عِنْدِهِ عَيْبٌ آخَرُ رَجَعَ بِنُقْصَانِ الْعَيْبِ، وَلَا يَرُدُّهُ إِلَّا بِرِضَا الْبَائِعِ)
+p: لِأَنَّ مِنْ شَرْطِ الرَّدِّ أَنْ يَرُدَّهُ كَمَا قَبَضَهُ دَفْعًا لِلضَّرَرِ عَنِ الْبَائِعِ، فَإِذَا تَعَذَّرَ ذَلِكَ بِأَنْ عَجَزَ عَنِ اسْتِيفَاءِ حَقِّهِ فِي الْجُزْءِ الْفَائِتِ وَعَنِ الْوُصُولِ إِلَى رَأْسِ مَالِهِ يَثْبُتُ لَهُ حَقُّ الرُّجُوعِ بِبَدَلِ الْفَائِتِ دَفْعًا لِلضَّرَرِ عَنْهُ، وَنُقْصَانُ الْعَيْبِ أَنْ يُقَوَّمَ صَحِيحًا وَيُقَوَّمَ مَعِيبًا، فَمَا نَقَصَ فَهُوَ حِصَّةُ الْعَيْبِ فَيَرْجِعُ بِهَا مِنَ الثَّمَنِ.
+t: Müellif dedi ki: {Alıcı bir ayıp bulur ve onun yanında başka bir ayıp meydana gelirse ayıbın eksikliğini geri ister; satıcının rızası olmadıkça geri vermez.}
+t: ¶Çünkü geri vermenin şartı, satıcıya zarar vermemek için teslim aldığı gibi geri vermektir. Eksik parçada hakkını almaktan ve verdiği paraya ulaşmaktan âciz kalarak bu mümkün olmayınca, kendisinden zararı gidermek için eksik kalanın karşılığını isteme hakkı doğar. Ayıbın eksikliği şöyle bulunur: Mal sağlam olarak ve ayıplı olarak değerlendirilir; aradaki fark ayıbın payıdır, onu bedelden geri ister.
+k: Pay **orandır**: Sağlamı yüz, ayıplısı seksen değerinde ise beşte bir eksiktir; alıcı ödediği bedelin beşte birini geri alır. Satıcı malı yeni ayıbıyla kabul ederse, zarara kendisi razı olduğu için alıcı eksikliği isteyemez.[^1]
+k: Sonradan olan ayıp geçerse eski ayıpla geri verme hakkı döner.[^2]
+ky: هن 3/38 | satıcının kabul etmesi
+ky: رد 5/40 | yeni ayıbın geçmesi
+bs: Mala eklenen şeyler
+p: قَالَ: (وَإِنْ صَبَغَ الثَّوْبَ أَوْ خَاطَهُ أَوْ لَتَّ السَّوِيقَ بِسَمْنٍ ثُمَّ اطَّلَعَ عَلَى عَيْبٍ رَجَعَ بِنُقْصَانِهِ) لِأَنَّ الرَّدَّ قَدْ تَعَذَّرَ لِأَنَّهُ لَا يُمْكِنُ الْفَسْخُ بِدُونِ الزِّيَادَةِ وَهِيَ لَمْ تَكُنْ فِي الْعَقْدِ فَيَرْجِعُ بِالنُّقْصَانِ، وَلَيْسَ لِلْبَائِعِ أَخْذُهُ لِمَا فِيهِ مِنَ الضَّرَرِ بِالْمُشْتَرِي، وَالزِّيَادَةُ الْمُنْفَصِلَةُ الْحَادِثَةُ قَبْلَ الْقَبْضِ لَا تَمْنَعُ الرَّدَّ بِالْعَيْبِ وَبَعْدَهُ تَمْنَعُ،
+p: وَذَلِكَ مِثْلُ الْوَلَدِ وَالْعُقْرِ وَالْأَرْشِ وَالثَّمَرَةِ لِأَنَّهَا مَبِيعَةٌ مُلِكَتْ بِالْبَيْعِ، وَهِيَ غَيْرُ مَقْصُودَةٍ لِيُقَابِلَهَا الثَّمَنُ، لِأَنَّ الْأَصْلَ بِجَمِيعِ الثَّمَنِ، فَلَا يُمْكِنُ رَدُّهَا فَتَبْقَى سَالِمَةً لِلْمُشْتَرِي بِغَيْرِ عِوَضٍ وَأَنَّهُ رِبًا، وَلِهَذَا لَا يَمْلِكُ رَدَّهَا بِرِضَا الْبَائِعِ، وَلَوْ مَاتَ الْوَلَدُ يَرُدُّ الْأُمَّ، وَلَوِ اسْتَهْلَكَهُ هُوَ أَوْ غَيْرُهُ لَا تُرَدُّ، وَالْكُسْبُ وَالْغَلَّةُ لَا يَمْنَعُ الرَّدَّ بِجَمِيعِ الثَّمَنِ فَكَذَا سَلَامَةُ بَدَلِهَا.
+t: Müellif dedi ki: {Elbiseyi boyar veya diker yahut kavutu yağla karıştırır, sonra ayıp öğrenirse eksikliğini geri ister.} Çünkü geri vermek mümkün değildir; eklenen olmadan bozulamaz, o da akitte yoktu. Bu yüzden eksikliği ister. Satıcı da onu alamaz; çünkü bunda alıcıya zarar vardır. Teslimden önce oluşan ayrı fazlalık ayıpla geri vermeye engel olmaz, teslimden sonra oluşan engel olur.
+t: ¶Bu; çocuk, ukr, erş ve meyve gibi şeylerdir. Çünkü satılmış maldır, alışverişle mülk olmuştur. Bedel karşılığı olmak üzere kastedilmemiştir; çünkü bütün bedel asıl malın karşılığıdır. Bu yüzden onu geri vermek mümkün olmaz, alıcıda karşılıksız kalır, bu da ribâdır. Bu sebeple satıcının rızasıyla da geri veremez. Yavru ölürse anayı geri verir; onu kendisi veya başkası telef ederse geri vermez. Kazanç ve gelir, bütün bedelle geri vermeye engel olmaz; karşılığının ona kalması da böyledir.
+k: **Ukr**, câriyeyle yanlışlıkla kurulan ilişkinin bedeli; **erş**, organa verilen zararın bedelidir. Kesilmiş fakat dikilmemiş kumaşı satıcı geri alabilir; bu yüzden onu satan alıcı eksikliği isteyemez. Dikilmişi satıcı alamaz; onu satsa da eksikliği ister.[^1][^2]
+hd: abudawud | الْخَرَاجُ بِالضَّمَانِ | “Gelir, sorumluluğu taşımanın karşılığıdır.” Alıcının geri verdiği maldan elde ettiği kazancın onda kalmasına delildir.
+ky: هن 3/38 | kesmek ve dikmek
+ky: رد 5/20 | dikilmiş kumaş
+bs: Ölüm, âzat, öldürme ve yemek
+p: قَالَ: (وَإِنْ مَاتَ الْعَبْدُ أَوْ أَعْتَقَهُ رَجَعَ بِنُقْصَانِ الْعَيْبِ) وَكَذَلِكَ التَّدْبِيرُ وَالِاسْتِيلَادُ؛ أَمَّا الْمَوْتُ فَلِأَنَّهُ إِنْهَاءٌ لِلْمِلْكِ وَالِامْتِنَاعِ مِنْ جِهَةِ الشَّرْعِ؛ وَأَمَّا الْعِتْقُ فَهُوَ إِنْهَاءٌ أَيْضًا، لِأَنَّ الْمِلْكَ إِنَّمَا يَثْبُتُ فِي الْآدَمِيِّ مُوَقَّتًا إِلَى وَقْتِ الْعِتْقِ، وَالْمُنْتَهِي مُتَقَرِّرٌ فَصَارَ كَالْمَوْتِ فَقَدْ تَعَذَّرَ الرَّدُّ وَهَذَا اسْتِحْسَانٌ؛
+p: وَالْقِيَاسُ أَنْ لَا يَرْجِعَ فِي الْعِتْقِ، لِأَنَّ الِامْتِنَاعَ مِنْ جِهَتِهِ كَالْقَتْلِ، وَلَوْ أَعْتَقَهُ عَلَى مَالٍ أَوْ كَاتَبَهُ لَا يَرْجِعُ لِأَنَّ حَبْسَ الْبَدَلِ كَحَبْسِ الْمُبْدَلِ. قَالَ: (فَإِنْ قَتَلَهُ أَوْ أَكَلَ الطَّعَامَ ‹سم› لَمْ يَرْجِعْ) أَمَّا الْقَتْلُ فَلِأَنَّهُ وَصَلَ إِلَيْهِ عِوَضِهِ مَعْنًى وَهُوَ سُقُوطُ الضَّمَانِ عَنْهُ.
+p: وَعَنْ أَبِي يُوسُفَ أَنَّهُ يَرْجِعُ، لِأَنَّ قَتْلَ الْمَوْلَى عَبْدَهُ لَا يَتَعَلَّقُ بِهِ ضَمَانٌ؛ وَأَمَّا الْأَكْلُ فَلِأَنَّهُ تَعَذَّرَ الرَّدُّ بِفِعْلٍ مَضْمُونٍ مِنْهُ فَصَارَ كَالْقَتْلِ، وَقَالَا: يَرْجِعُ اسْتِحْسَانًا لِأَنَّهُ عَمَلٌ بِالْمَبِيعِ مَا هُوَ الْمَقْصُودُ مِنْهُ بِالشِّرَاءِ وَالْمُعْتَادُ فِيهِ فَصَارَ كَالْإِعْتَاقِ.
+p: قُلْنَا: لَا اعْتِبَارَ بِكَوْنِ الْفِعْلِ مَقْصُودًا، فَإِنَّ الْمَبِيعَ مَقْصُودٌ بِالشِّرَاءِ وَمَعَ ذَلِكَ يَمْنَعُ الرُّجُوعَ، وَعَلَى هَذَا الْخِلَافُ إِذَا لَبِسَ الثَّوْبَ حَتَّى تَخَرَّقَ، وَلَوْ أَكَلَ بَعْضَ الطَّعَامِ فَكَذَا الْجَوَابُ عِنْدَهُ. وَعِنْدَهُمَا أَنَّهُ يَرْجِعُ بِنُقْصَانِ الْعَيْبِ فِي الْجَمِيعِ.
+p: وَعَنْهُمَا يَرُدُّ مَا بَقِيَ وَيَرْجِعُ بِنُقْصَانِ مَا أَكَلَ لِأَنَّهُ لَا يَضُرُّهُ التَّبْعِيضُ وَعَلَيْهِ الْفَتْوَى، وَفِي كُلِّ مَوْضِعٍ كَانَ لِلْبَائِعِ أَخْذُهُ كَالْعَيْبِ الْحَادِثِ وَنَحْوِهِ، فَبَاعَهُ الْمُشْتَرِي أَوْ أَعْتَقَهُ لَمْ يَرْجِعْ بِالنُّقْصَانِ، وَفِي كُلِّ مَوْضِعٍ لَيْسَ لَهُ أَخْذُهُ بِسَبَبِ الزِّيَادَةِ فَبَاعَهُ أَوْ أَعْتَقَهُ الْمُشْتَرِي رَجَعَ بِالنُّقْصَانِ؛
+t: Müellif dedi ki: {Köle ölür veya onu âzat ederse ayıbın eksikliğini geri ister.} Tedbîr ve ümmüveled yapmak da böyledir. Ölüm, mülkü sona erdirir, engel din tarafından gelmiştir. Âzat da sona erdirmektir; çünkü insanda mülk âzat vaktine kadar süreli olarak sabit olur, sona eren şey ise yerleşmiş sayılır. Böylece ölüm gibi olur ve geri vermek mümkün olmaz. Bu istihsandır.
+t: ¶Kıyas, âzatta istememesidir; çünkü engel, öldürmede olduğu gibi kendisinden gelmiştir. Mal karşılığında âzat etse veya kitâbet yapsa istemez; çünkü karşılığını tutmak, karşılığı alınanı tutmak gibidir. Müellif dedi ki: {Onu öldürür veya yiyeceği yerse ‹سم› istemez.} Öldürmede, mânâ bakımından onun karşılığı kendisine ulaşmıştır; bu, tazminatın ondan düşmesidir.
+t: ¶Ebû Yûsuf’tan, isteyeceği rivayet edilmiştir; çünkü efendinin kendi kölesini öldürmesine tazminat bağlanmaz. Yemekte ise geri vermek, tazmini gereken bir işiyle imkânsızlaşmıştır, öldürme gibi olur. İkisi der ki: İstihsanen ister. Çünkü satın almaktan maksat ne ise ve âdet nasılsa satılanda onu yapmıştır; âzat etmek gibi olur.
+t: ¶Biz deriz ki: Yapılan işin maksat olmasına bakılmaz. Satmak da satın almanın maksadıdır, bununla birlikte eksikliği istemeye engeldir. Elbiseyi yırtılıncaya kadar giyse bu ihtilâf yine vardır. Yiyeceğin bir kısmını yerse Ebû Hanîfe’ye göre cevap yine böyledir; ikisine göre hepsinde ayıbın eksikliğini ister.
+t: ¶İkisinden, kalanı geri verip yediğinin eksikliğini isteyeceği de rivayet edilmiştir; çünkü bölünmesi zarar vermez. Fetva buna göredir. Sonradan olan ayıpta olduğu gibi, satıcının geri alabildiği her yerde alıcı onu satar veya âzat ederse eksikliği istemez. Fazlalık sebebiyle satıcının alamadığı her yerde alıcı onu satar veya âzat ederse eksikliği ister.
+k: **Harfler.** ‹سم› yiyeceği yiyenin eksikliği isteyememesi: **Ebû Yûsuf ile Muhammed** ayrılır.
+kd: Yiyecekte ve giyilip eskiyen elbisede fetva **Ebû Yûsuf ve Muhammed’in** görüşüyledir: Alıcı eksikliği ister.[^1][^2] et-Tashîh ise Ebû Hanîfe’nin görüşünü sahih sayanı da nakleder; insanlara kolaylığı gözetenlerin öbür görüşü seçtiğini söyler.[^3]
+dk: el-Hidâye, istihsanı Ebû Hanîfe’nin “istemez” görüşü için söyler; müellif ise “ister” görüşü için. et-Tashîh bu farka işaret eder.[^4]
+ky: رد 5/22 | giyilen elbise ve yiyecek
+ky: رد 5/23 | kalanı geri vermek
+ky: تص 227 | iki tercih
+ky: تص 226 | istihsanın nisbeti
+bs: Kırınca bozuk çıkan
+p: وَمَنِ اشْتَرَى بِطِّيخًا أَوْ خِيَارًا أَوْ بَيْضًا أَوْ نَحْوَهُ فَكَسَرَهُ فَوَجَدَهُ فَاسِدًا، فَإِنْ كَانَ بِحَالٍ لَا يُنْتَفَعُ بِهِ رَجَعَ بِكُلِّ الثَّمَنِ لِأَنَّهُ لَيْسَ بِمَالٍ، وَإِنْ كَانَ يُنْتَفَعُ بِهِ مَعَ الْفَسَادِ رَجَعَ بِالنُّقْصَانِ لِأَنَّهُ تَعَذَّرَ الرَّدُّ، لِأَنَّ الْكَسْرَ عَيْبٌ حَادِثٌ فَيَرْجِعُ بِالنُّقْصَانِ لِمَا بَيَّنَّا.
+t: Kim karpuz, hıyar, yumurta veya benzerini satın alır da kırınca bozuk bulursa bakılır: Yararlanılmaz hâlde ise bütün bedeli geri ister; çünkü mal değildir. Bozukluğuyla birlikte yararlanılıyorsa eksikliği geri ister; çünkü geri vermek mümkün değildir. Kırmak sonradan olan bir ayıptır, açıkladığımız sebeple eksikliği ister.
+k: Çok malın azı bozuksa satış câizdir; ceviz bundan âdette uzak olmaz, yüzde bir iki gibi. Bozuğu çoksa bütün bedeli geri ister.[^1] Hayvana yem olacak kadar işe yarıyorsa “yararlanılır” sayılır.[^2]
+kd: Şâfiî’ye göre geri verir; çünkü kırmaya satıcı izin vermiştir. Buna, satıcının izninin alıcının mülkündeki işe ait olduğu cevabı verilir.[^1]
+tb: Ayıbı öğrenen alıcı ne yapar
+| Malın durumu | Alıcının hakkı |
+| Olduğu gibi duruyor | Bütün bedelle tutar veya geri verir |
+| Yanında yeni ayıp oldu, kumaşı kesti | Eksikliği ister; satıcı razı olursa geri verir |
+| Dikti, boyadı, yağ kattı | Eksikliği ister, geri veremez |
+| Öldü veya karşılıksız âzat etti | Eksikliği ister |
+| Yedi, giyip eskitti | Ebû Hanîfe’ye göre istemez; ikisine göre ister, fetva da budur |
+| Kırdı, hiç yaramaz çıktı | Bütün bedeli ister |
+ky: هن 3/39 | Şâfiî; az bozuk
+ky: رد 5/25 | yem olması
+oz: Geri vermek malın teslim alındığı gibi olmasına bağlıdır; olmuyorsa eksiklik istenir.
+oz: Eksiklik, sağlam ve ayıplı değer arasındaki farkın bedele oranıdır.
+oz: Dikmek ve boyamak geri vermeye engeldir; satıcı da malı alamaz.
+oz: Yenen malda Ebû Hanîfe’ye göre eksiklik istenmez, fetvaya esas görüşte istenir.
+oz: Kırınca hiç yaramaz çıkan malda bütün bedel geri alınır.
+al: Kumaşı kestirdikten sonra lekeli olduğunu gördü; ne yapar? | Eksikliği ister; satıcı kesilmiş hâliyle almaya razı olursa geri verir.
+al: Kırdığı on yumurtanın hepsi kokmuş; ne ister? | Bütün parayı; bunlar mal değildir.
+al: Ekmeğin yarısını yedi, sonra kusurunu öğrendi; fetvaya göre ne yapar? | Kalanı geri verir, yediğinin eksikliğini ister.
+al: Aldığı evi üç ay kiraya verdi, sonra eski bir kusurunu öğrendi; geri verirken kirayı da verir mi? | Vermez; kazanç onda kalır, evi bütün bedelle geri verir.
+s: Ayıbın eksikliği nasıl bulunur? | Sağlam ve ayıplı değerlerin farkıyla | Alıcının sözüyle | Yarı bedelle | Satıcının sözüyle || Fark bedele oranlanır.
+s: Teslimden sonra doğan yavru niçin geri vermeye engeldir? | Karşılıksız kalıp ribâ olacağı için | Küçük olduğu için | Satıcı istemediği için | Ayıp olduğu için || Bedelin hepsi ananın karşılığıdır.
+s: Mal karşılığında âzat eden niçin eksikliği isteyemez? | Karşılığını aldığı için | Köle öldüğü için | Süre geçtiği için | Rıza gösterdiği için || Karşılığını tutmak, malı tutmak gibidir.
+s: Satıcının geri alabileceği malı alıcı başkasına satarsa ne olur? | Eksikliği isteyemez | Bütün bedeli ister | Eksikliği ister | Satış bâtıl olur || Malı kendi isteğiyle elden çıkarmıştır.
 
