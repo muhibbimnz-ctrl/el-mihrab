@@ -76,6 +76,7 @@ if RZ:EK+='''.ns{break-inside:auto;orphans:3;widows:3}h2:has(bdi.ar){padding-top
 .rk{padding-top:2pt}.rk .kw,.rk>.kw{margin:0;padding-top:2pt}.rk>p{orphans:3;widows:2}.rk p:last-child{margin-bottom:0}.q.rk{background:none;padding:2pt 0 0 31pt;margin:0 0 7pt;border-radius:0}.q.rk.dk{background:#fbf3e2;padding:6pt 9pt 6pt 31pt;border-radius:4pt}.q.rk.dk>b.h{left:4pt;top:4pt;color:#9c2f1f;border-color:#9c2f1f}.q.rk.mh p{font-style:normal;color:#3b4a3e}.q.rk .m:first-of-type{border-top:0;padding-top:3pt}.q.rk .m .ar{line-height:1.7}
 .q.rk.ky{border-top:.5pt solid #cfd6c6;padding-top:5pt;margin-top:9pt}.q.rk.ky>b.h{top:3pt;width:19pt;height:19pt;border-color:#b9c3b0;color:#6b6350}.q.rk.ky>b.h .rz{font-size:11pt}.q.rk.ky p.not{margin:0 0 1pt;font-size:8pt;line-height:1.38}.q.rk.ky bdi.ar{font-size:10pt;line-height:1}
 .tk{break-inside:avoid}.tk bdi.ar,.tk .ha{font-size:14pt;line-height:1.15}.tk .on{margin:7pt 0 3pt}.tk td,.tk th{padding:2.4pt 5pt;vertical-align:middle}.tk td:last-child{white-space:nowrap}.tk:not(:has(td:nth-child(3))) td:last-child{white-space:normal}.ic a{padding:2.6pt 0}.ic .ar{line-height:1.5}'''
+if k=='kuduri':EK+='.q:has(table){break-inside:avoid}.q table{break-inside:avoid}.bm{break-after:avoid}.bm,.bt2,.tc{break-inside:avoid!important}.ns{font-size:14.8pt;line-height:1.88;break-inside:avoid!important}.o.dv{border-top:0;margin-top:0;padding-top:0}.rk,.bt2{min-height:27pt;box-sizing:border-box}.q.rk.ky:not(:has(p.not+p.not)),.q.rk.kd:not(:has(p+p)),.q.rk.ms:not(:has(p+p)),.q.rk.mh:not(:has(p+p)),.q.rk.dk:not(:has(p+p)){display:inline-block;width:100%;box-sizing:border-box;vertical-align:top}'   # tablo bölünmez, metin tercümesinden ayrılmaz
 if IKR:EK+='''.cift{break-inside:avoid}.byt{display:block;text-align:center;margin:3pt 0}.byt>span{display:block}.bm .ns,.bt2 .tc{color:#1d4a57}.nb{color:#8f3b1c}.bm .ns{font-size:14.5pt;line-height:1.9;text-align:start}.bt2 .tc{font-weight:500}.tc .nb{font-weight:700}.q:has(>table),.q.rk.dk,.q.rk.kd,.q.rk.ms{break-inside:avoid}.q.rk.ky{break-before:avoid;break-inside:avoid;min-height:26pt}.q.rk:has(>.m){break-inside:avoid}'''
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
@@ -92,11 +93,21 @@ h=[f'<div class="kp"><div class="ar">{ar}</div><h1>{e(ad)}</h1><p>{e(mu)}</p><p>
 def cif(o,ilki):return ('<div class="o">' if ilki else '')+'<div class="cift">'*IKR+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+('<span>'+yz(o["h"][1])+'</span>' if IKR else yz(o["h"][1]))+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{tnb(yz(o["t"]))}</p></div>')+'</div>'*IKR
 for i,z in enumerate(Z):
     h.append(f'<section class="b" id="b{i}"><h2>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g'])+(f'<div class="q"><b class="h">Bu ünitede</b><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['he'])+'</ul></div>' if z.get('he') else '')+''.join(bilgi(x) for x in z.get('bl',[])))
+    if k=='kuduri':   # iki parçalı öbek: her metin kendi tercümesinin üstünde durur
+        yo=[]
+        for o in z['o']:
+            T_=o.get('t','').split('\n');P_=o.get('p',[])
+            if not 1<len(T_)==len(P_):yo.append(o);continue
+            for n,(x,y) in enumerate(zip(P_,T_)):yo.append({**({'h':o['h']} if n==0 and o.get('h') else {}),**({} if n==0 else {'dv':1}),**({a:b for a,b in o.items() if a!='h'} if n==len(P_)-1 else {}),'p':[x],'t':y})
+        z['o']=yo
     for o in z['o']:
-        C=[{**o,'t':t,'p':[q]} for t,q in zip(o['t'].split('\n¶'),o['p'])] if '\n¶' in o.get('t','') else [o]   # uzun öbek: her Arapça parça kendi tercümesiyle
-        for ci,o_ in enumerate(C):
-            if ci:o_={**o_,'h':None,'n':[]}
-            h.append(cif(o_,not ci))
+        if k=='kuduri':
+            h.append('<div class="o'+' dv'*('dv' in o)+'">'+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+yz(o["h"][1])+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{yz(o["t"])}</p></div>'))
+        else:
+            C=[{**o,'t':t,'p':[q]} for t,q in zip(o['t'].split('\n¶'),o['p'])] if '\n¶' in o.get('t','') else [o]   # uzun öbek: her Arapça parça kendi tercümesiyle
+            for ci,o_ in enumerate(C):
+                if ci:o_={**o_,'h':None,'n':[]}
+                h.append(cif(o_,not ci))
         if o.get('w'):h.append('<div class="rk">'*RZ+ETI('k','Kelimeler')+'<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>'+'</div>'*RZ)
         if 'k' in o:h+=['<div class="rk">'*RZ]+([] if k=='erbain' and o.get('sh') else [ETI('s','Şerh')])+[f'<p>{yz(x)}</p>' for x in o['k'] if not(o.get('kd') and x.startswith('**İzah:**') and k in('bulug','erbain'))]+['</div>'*RZ]
         if ET:h.append(tekek(o))
@@ -130,11 +141,16 @@ with sync_playwright() as p:
     # rumuzlu düzende uzun mısra alta kaymasın: o kutunun yazısı sığıncaya kadar küçülür
     if RZ:g.evaluate('''()=>{document.body.style.width='120mm';document.querySelectorAll('.bm').forEach(m=>{const B=[...m.querySelectorAll('.by')];for(let s=15.5;s>11.5&&B.some(b=>b.scrollWidth>b.clientWidth+1);){s-=.4;B.forEach(b=>b.style.fontSize=s+'pt')}});document.body.style.width=''}''')
     g.pdf(path=y,prefer_css_page_size=True,print_background=True,display_header_footer=True,header_template='<span></span>',footer_template='<div style="width:100%;text-align:center;font-size:8px;color:#777"><span class="pageNumber"></span></div>',outline=True,tagged=not ET);b.close()
-if k=='meani':   # nesneler sıkıştırılır (pip: pikepdf); yoksa dosya barındırma sınırını aşar
+if k in('meani','kuduri'):   # nesneler sıkıştırılır (pip: pikepdf); yoksa dosya barındırma sınırını aşar
     import pikepdf;q=pikepdf.open(y,allow_overwriting_input=True);
     # bölünmeyen kutu sonraki sayfaya geçerken bu sayfanın dibinde kıl kadar iz bırakabiliyor; iz, yazı alanının sınırında örtülür
     for s in q.pages:
         W,H=float(s.mediabox[2]),17*72/25.4
         s.contents_coalesce();s.Contents=q.make_stream(b'q '+s.Contents.read_bytes()+f' Q q 1 g 0 {H-1:.2f} {W:.2f} 1.6 re f Q'.encode())
-    q.save(y,object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
+    if k=='kuduri':   # önceki sayfanın dipnot rozetinden sayfa başına düşen kıl kadar iz (yazısı üst sınırın dışında başlar) örtülür
+        import fitz;fz=fitz.open(y)
+        for i,s in enumerate(fz):
+            if min([w[1] for w in s.get_text('words')] or [99])<38:q.pages[i].Contents=q.make_stream(q.pages[i].Contents.read_bytes()+f' q 1 g 72 {float(q.pages[i].mediabox[3])-47:.2f} 18 4.5 re f Q'.encode());print('iz',i+1)
+        fz.close()
+    pikepdf.settings.set_flate_compression_level(9);q.save(y,recompress_flate=k=='kuduri',object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
 print(y,os.path.getsize(y)//1024,'KB')
