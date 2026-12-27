@@ -6,8 +6,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## el-Muhtâr ve el-İhtiyâr, 2. cüz (27 Aralık 2026, sw v1197)
-- Satış, şüf‘a, icâre, rehin, taksim, kadılık, kısıtlama, izinli köle, zorlama, dava, ikrar, şahitlik, vekâlet ve kefâlet: 112 ünite, 1054 dipnot, 448 soru, 448 temrin, PDF (1068 sayfa). Kitap şimdi 207 ünite. İki okuması yapıldı; bir hoca görmedi. 1. cüzde birkaç yazım birleştirildi, PDF'i yenilendi. `medreseler-veri.js?v=66`.
+## el-Muhtâr ve el-İhtiyâr, 2. cüz (27 Aralık 2026, sw v1199)
+- Satış, şüf‘a, icâre, rehin, taksim, kadılık, kısıtlama, izinli köle, zorlama, dava, ikrar, şahitlik, vekâlet ve kefâlet: 112 ünite, 1054 dipnot, 448 soru, 448 temrin, PDF (1068 sayfa). Kitap şimdi 207 ünite. İki okuması yapıldı; bir hoca görmedi. 1. cüzde birkaç yazım birleştirildi, PDF'i yenilendi. `medreseler-veri.js?v=68`.
 - Kalan üç cüz hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
 
 ## el-Muhtâr ve el-İhtiyâr, 1. cüz (27 Aralık 2026, sw v1188)
@@ -37,6 +37,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Medine'nin yeni programında kitap adı yayımlanmıyor; seviyeler üniversitenin basılı ders kitaplarına göredir (`md*` kayıtları, `dawa.center` bağlantıları; telifli, metni konmaz). O PDF'lerin içi açılıp okunmadı.
 - 13 kitaba uygulama içi PDF (`pdf_ekle.py` 4. tur), diğerlerine Internet Archive bağlantısı eklendi. Dosya adı ve boyutu arşiv kaydından alındı; PDF'ler tek tek açılıp bakılmadı.
 - Açık: Fas i‘dâdî 3 fıkıh kitabı ve Zeytûne Âlimiyye kitapları kaynakta bulunamadı. `medreseler-veri.js?v=50`, `medreseler.js?v=49`, `kitap-pdf.json?v=7`.
+
+## Fethu bâbi'l-inâye: Kazâ, şehâdet, ikrar, dava ve sulh (27 Aralık 2026, sw v1198)
+- Basılı 3. cilt s. 106–193: 55 ünite daha (toplam 574 ünite, 3846 dipnot), PDF `fethbab-13.pdf`; iki okuması yapıldı. Bir hoca görmedi. 12. PDF eksik kalmış bir cümle ve yazım birliği için yenilendi.
+
+## Fethu bâbi'l-inâye: Kerâhiyet, kesim, av ve buluntu (27 Aralık 2026, sw v1197)
+- Basılı 3. cilt s. 3–105: 49 ünite daha (toplam 519 ünite, 3621 dipnot), PDF `fethbab-12.pdf`; iki okuması yapıldı. Bir hoca görmedi.
 
 ## Fethu bâbi'l-inâye: Rehin, vekâlet, şirket ve vakıf (27 Aralık 2026, sw v1195)
 
