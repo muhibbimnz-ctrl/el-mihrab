@@ -77,6 +77,17 @@ for b in B:
         assert '¶' not in x.get('t','') or len(x['p'])==x['t'].count('¶')+1,('p: sayısı ¶ ile uyuşmuyor',x['t'][:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
         for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
+def dengele(x):   # Telhîs parantezi iki öbeğe bölünmüşse her parçada tamamlanır; yoksa kenardaki söz renksiz kalır
+    x=re.sub(r'(\([^()]*:) \{\(',r'\1) {(',x);d=e=0
+    for c in x:
+        d+=(c=='(')-(c==')')
+        if d<0:e+=1;d=0
+    assert e<2 and d<2,x[:60]
+    return '('*e+x+')'*d
+if k=='meani':
+    for b in B:
+        for x in b['o']:
+            if x.get('p'):x['p']=[dengele(q) for q in x['p']]
 y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 TEK='SERH_N' in os.environ   # tek dosya denetimi: çıktı yazılmaz
 if TEK:y=lambda f,v:None
