@@ -3,7 +3,7 @@
 Sübkî metni + Mahallî şerhi, iki renk, tam tercüme. Kitap 311 ünitedir; plan en alttadır.
 
 ## Durum
-DURUM: ünite 1–129 yazıldı ve derlendi (hata 0). Sıradaki: 130.
+DURUM: ünite 1–134 yazıldı ve derlendi (hata 0). Sıradaki: 135.
 Birinci okuma, ikinci okuma, PDF, mukaddime, kayıt ve yayın: yapılmadı. Yarım kitap yayınlanmaz, main'e dokunulmaz.
 
 ## Yeni oturumda
