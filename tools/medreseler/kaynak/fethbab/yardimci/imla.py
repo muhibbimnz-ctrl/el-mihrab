@@ -5,7 +5,7 @@ import glob,re,sys
 C=[('mâna','mânâ'),('Mâna','Mânâ'),('müslüman','Müslüman'),('Sahih’','Sahîh’'),('kefaret','kefâret'),('Kefaret','Kefâret'),
 ('yahudi','Yahudi'),('hıristiyan','Hıristiyan'),('ümmü veled','ümmüveled'),('mükâtep','mükâteb'),('bazan','bazen'),('Bazan','Bazen'),
 ('itibariyle','itibarıyla'),('helal','helâl'),('Helal','Helâl'),('ihtilâm','ihtilam'),('zevâl','zeval'),('ahlak','ahlâk'),
-('Câfer','Ca‘fer'),('Hristiyan','Hıristiyan'),('bedevi','bedevî'),('İshak','İshâk'),('takva','takvâ'),('İbrâhim','İbrahim'),('İsmâil','İsmail'),('sünen sahip','Sünen sahip')]
+('Câfer','Ca‘fer'),('Hristiyan','Hıristiyan'),('bedevi','bedevî'),('İshak','İshâk'),('takva','takvâ'),('İbrâhim','İbrahim'),('İsmâil','İsmail'),('sünen sahip','Sünen sahip'),('Sagīr','sağīr'),('Kâdîhân','Kādîhân'),('temettu‘','temettû'),('ifrâd','ifrad'),('telâfi','telafi'),('(rahimehullah)','(r.h.)')]
 n=0
 for f in sorted(glob.glob('unite/%s-*.txt'%(sys.argv[1] if len(sys.argv)>1 else '*'))):
     s=open(f,encoding='utf8').read();o=[]
