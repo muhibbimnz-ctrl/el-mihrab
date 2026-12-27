@@ -148,60 +148,60 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 1-128 | Yıkanan şehitler, bâğî ve kendini öldüren | 1/463–465 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-129 | Korku namazı | 1/465–470 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-130 | Kâbe’nin içinde, üstünde ve çevresinde namaz | 1/470–474 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 1-131 | Zekâtın mânâsı ve farzlığı | 1/474–475 | evet | yapıldı (27.12) | yapılmadı |
-| 1-132 | Zekât kime ve hangi malda farzdır | 1/475–479 | evet | yapıldı (27.12) | yapılmadı |
-| 1-133 | Ele geçmesi umulmayan mal ve zekâtta niyet | 1/479–481 | evet | yapıldı (27.12) | yapılmadı |
-| 1-134 | Develerin zekâtı ve zekât mektupları | 1/482–486 | evet | yapıldı (27.12) | yapılmadı |
-| 1-135 | Yüz yirmiden sonra deve zekâtı | 1/486–488 | evet | yapıldı (27.12) | yapılmadı |
-| 1-136 | Sığırların zekâtı | 1/488–491 | evet | yapıldı (27.12) | yapılmadı |
-| 1-137 | Koyun ve keçilerin zekâtı | 1/491–492 | evet | yapıldı (27.12) | yapılmadı |
-| 1-138 | Atların zekâtı | 1/492–495 | evet | yapıldı (27.12) | yapılmadı |
-| 1-139 | Otlama, küçük hayvanlar ve alınacak orta mal | 1/495–497 | evet | yapıldı (27.12) | yapılmadı |
-| 1-140 | Altın ve gümüşün nisabı | 1/497–501 | evet | yapıldı (27.12) | yapılmadı |
-| 1-141 | Altın ve gümüşte verilecek miktar, karışık maden ve ticaret malı | 1/501–504 | evet | yapıldı (27.12) | yapılmadı |
-| 1-142 | Zekâtta kıymet vermek; malın helâk olması | 1/504–506 | evet | yapıldı (27.12) | yapılmadı |
-| 1-143 | Yıl içinde kazanılan mal, altın ile gümüşün birleştirilmesi | 1/506–508 | evet | yapıldı (27.12) | yapılmadı |
-| 1-144 | Zekâtın önceden verilmesi, ortak sürü, zekâtın zorla alınması | 1/508–510 | evet | yapıldı (27.12) | yapılmadı |
-| 1-145 | Âşir: yol üzerindeki vergi görevlisi | 1/510–512 | evet | yapıldı (27.12) | yapılmadı |
-| 1-146 | Harbîden alınan; içki, emanet ve ikinci geçiş | 1/512–513 | evet | yapıldı (27.12) | yapılmadı |
-| 1-147 | Madenler | 1/513–516 | evet | yapıldı (27.12) | yapılmadı |
-| 1-148 | İnci, anber, taşlar ve defineler | 1/516–519 | evet | yapıldı (27.12) | yapılmadı |
-| 1-149 | Balın öşrü | 1/519–521 | evet | yapıldı (27.12) | yapılmadı |
-| 1-150 | Toprak ürünlerinin öşrü | 1/521–524 | evet | yapıldı (27.12) | yapılmadı |
-| 1-151 | Öşür ve haraç suları, öşür ve haraç arazileri | 1/524–526 | evet | yapıldı (27.12) | yapılmadı |
-| 1-152 | Haracın çeşitleri, düşmesi ve kalması | 1/526–529 | evet | yapıldı (27.12) | yapılmadı |
-| 1-153 | Zekâtın verileceği yerler: kalpleri ısındırılanlar | 1/529–531 | evet | yapıldı (27.12) | yapılmadı |
-| 1-154 | Fakir, miskin, görevli, mükâteb, borçlu, Allah yolunda olan ve yolcu | 1/531–535 | evet | yapıldı (27.12) | yapılmadı |
-| 1-155 | Zekâtı mülk ettirmek; yakınlara, eşe ve köleye vermek | 1/535–537 | evet | yapıldı (27.12) | yapılmadı |
-| 1-156 | Zengine ve Hâşimoğullarına zekât verilmemesi; dilenmenin hükmü | 1/538–540 | evet | yapıldı (27.12) | yapılmadı |
-| 1-157 | Zimmîye sadaka; zekâtı yanlış kimseye vermek | 1/540–542 | evet | yapıldı (27.12) | yapılmadı |
-| 1-158 | Fakire ne kadar verileceği ve zekâtın başka beldeye götürülmesi | 1/542–543 | evet | yapıldı (27.12) | yapılmadı |
-| 1-159 | Fıtır sadakasının miktarı: buğdayda yarım sâ | 1/544–548 | evet | yapıldı (27.12) | yapılmadı |
-| 1-160 | Sâın ölçüsü | 1/548–549 | evet | yapıldı (27.12) | yapılmadı |
-| 1-161 | Fıtır sadakası kime vâciptir | 1/550–550 | evet | yapıldı (27.12) | yapılmadı |
-| 1-162 | Fitrenin kimler için verileceği | 1/550–554 | evet | yapıldı (27.12) | yapılmadı |
-| 1-163 | Fitrenin vakti | 1/554–555 | evet | yapıldı (27.12) | yapılmadı |
-| 1-164 | Orucun farz oluşu, tanımı ve çeşitleri | 1/556–557 | evet | yapıldı (27.12) | yapılmadı |
-| 1-165 | Oruçta niyetin vakti | 1/557–560 | evet | yapıldı (27.12) | yapılmadı |
-| 1-166 | Niyetin nasıl olacağı | 1/560–561 | evet | yapıldı (27.12) | yapılmadı |
-| 1-167 | Şek gününde oruç | 1/561–564 | evet | yapıldı (27.12) | yapılmadı |
-| 1-168 | Hilalin görülmesi ve şahitlik | 1/564–567 | evet | yapıldı (27.12) | yapılmadı |
-| 1-169 | Bir yerde görülen hilalin başka yerleri bağlaması | 1/567–567 | evet | yapıldı (27.12) | yapılmadı |
-| 1-170 | Kaza ile kefâreti gerektirenler | 1/568–570 | evet | yapıldı (27.12) | yapılmadı |
-| 1-171 | Yalnız kazayı gerektirenler | 1/570–572 | evet | yapıldı (27.12) | yapılmadı |
-| 1-172 | Unutarak yemek, ihtilam ve hacamat | 1/572–575 | evet | yapıldı (27.12) | yapılmadı |
-| 1-173 | Cünüplük, bakmak, toz ve diş arasındaki kırıntı | 1/575–577 | evet | yapıldı (27.12) | yapılmadı |
-| 1-174 | Oruçluya mekruh olan ve olmayan şeyler | 1/577–579 | evet | yapıldı (27.12) | yapılmadı |
-| 1-175 | Sahur, iftar ve orucu müstehap olan günler | 1/579–581 | evet | yapıldı (27.12) | yapılmadı |
-| 1-176 | Orucu haram ve mekruh olan günler | 1/581–582 | evet | yapıldı (27.12) | yapılmadı |
-| 1-177 | Oruç tutmamayı mubah kılan mâzeretler | 1/582–585 | evet | yapıldı (27.12) | yapılmadı |
-| 1-178 | Oruç borcuyla ölen; fidye vasiyeti; başkasının yerine oruç | 1/585–587 | evet | yapıldı (27.12) | yapılmadı |
-| 1-179 | Başlanan nafile oruç ve yasak günlerde oruç adamak | 1/587–590 | evet | yapıldı (27.12) | yapılmadı |
-| 1-180 | Ziyafet mâzereti; günün kalanını oruçlu gibi geçirmek; delilik ve bayılma | 1/590–592 | evet | yapıldı (27.12) | yapılmadı |
-| 1-181 | İtikâf: hükmü, yeri ve orucun şart olması | 1/592–594 | evet | yapıldı (27.12) | yapılmadı |
-| 1-182 | İtikâfın en azı ve Kadir gecesi | 1/594–595 | evet | yapıldı (27.12) | yapılmadı |
-| 1-183 | İtikâfta mescitten çıkmak | 1/595–597 | evet | yapıldı (27.12) | yapılmadı |
-| 1-184 | İtikâfı bozan; kadının itikâfı; itikâf adamak | 1/597–599 | evet | yapıldı (27.12) | yapılmadı |
+| 1-131 | Zekâtın mânâsı ve farzlığı | 1/474–475 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-132 | Zekât kime ve hangi malda farzdır | 1/475–479 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-133 | Ele geçmesi umulmayan mal ve zekâtta niyet | 1/479–481 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-134 | Develerin zekâtı ve zekât mektupları | 1/482–486 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-135 | Yüz yirmiden sonra deve zekâtı | 1/486–488 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-136 | Sığırların zekâtı | 1/488–491 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-137 | Koyun ve keçilerin zekâtı | 1/491–492 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-138 | Atların zekâtı | 1/492–495 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-139 | Otlama, küçük hayvanlar ve alınacak orta mal | 1/495–497 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-140 | Altın ve gümüşün nisabı | 1/497–501 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-141 | Altın ve gümüşte verilecek miktar, karışık maden ve ticaret malı | 1/501–504 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-142 | Zekâtta kıymet vermek; malın helâk olması | 1/504–506 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-143 | Yıl içinde kazanılan mal, altın ile gümüşün birleştirilmesi | 1/506–508 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-144 | Zekâtın önceden verilmesi, ortak sürü, zekâtın zorla alınması | 1/508–510 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-145 | Âşir: yol üzerindeki vergi görevlisi | 1/510–512 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-146 | Harbîden alınan; içki, emanet ve ikinci geçiş | 1/512–513 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-147 | Madenler | 1/513–516 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-148 | İnci, anber, taşlar ve defineler | 1/516–519 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-149 | Balın öşrü | 1/519–521 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-150 | Toprak ürünlerinin öşrü | 1/521–524 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-151 | Öşür ve haraç suları, öşür ve haraç arazileri | 1/524–526 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-152 | Haracın çeşitleri, düşmesi ve kalması | 1/526–529 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-153 | Zekâtın verileceği yerler: kalpleri ısındırılanlar | 1/529–531 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-154 | Fakir, miskin, görevli, mükâteb, borçlu, Allah yolunda olan ve yolcu | 1/531–535 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-155 | Zekâtı mülk ettirmek; yakınlara, eşe ve köleye vermek | 1/535–537 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-156 | Zengine ve Hâşimoğullarına zekât verilmemesi; dilenmenin hükmü | 1/538–540 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-157 | Zimmîye sadaka; zekâtı yanlış kimseye vermek | 1/540–542 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-158 | Fakire ne kadar verileceği ve zekâtın başka beldeye götürülmesi | 1/542–543 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-159 | Fıtır sadakasının miktarı: buğdayda yarım sâ | 1/544–548 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-160 | Sâın ölçüsü | 1/548–549 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-161 | Fıtır sadakası kime vâciptir | 1/550–550 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-162 | Fitrenin kimler için verileceği | 1/550–554 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-163 | Fitrenin vakti | 1/554–555 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-164 | Orucun farz oluşu, tanımı ve çeşitleri | 1/556–557 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-165 | Oruçta niyetin vakti | 1/557–560 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-166 | Niyetin nasıl olacağı | 1/560–561 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-167 | Şek gününde oruç | 1/561–564 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-168 | Hilalin görülmesi ve şahitlik | 1/564–567 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-169 | Bir yerde görülen hilalin başka yerleri bağlaması | 1/567–567 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-170 | Kaza ile kefâreti gerektirenler | 1/568–570 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-171 | Yalnız kazayı gerektirenler | 1/570–572 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-172 | Unutarak yemek, ihtilam ve hacamat | 1/572–575 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-173 | Cünüplük, bakmak, toz ve diş arasındaki kırıntı | 1/575–577 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-174 | Oruçluya mekruh olan ve olmayan şeyler | 1/577–579 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-175 | Sahur, iftar ve orucu müstehap olan günler | 1/579–581 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-176 | Orucu haram ve mekruh olan günler | 1/581–582 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-177 | Oruç tutmamayı mubah kılan mâzeretler | 1/582–585 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-178 | Oruç borcuyla ölen; fidye vasiyeti; başkasının yerine oruç | 1/585–587 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-179 | Başlanan nafile oruç ve yasak günlerde oruç adamak | 1/587–590 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-180 | Ziyafet mâzereti; günün kalanını oruçlu gibi geçirmek; delilik ve bayılma | 1/590–592 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-181 | İtikâf: hükmü, yeri ve orucun şart olması | 1/592–594 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-182 | İtikâfın en azı ve Kadir gecesi | 1/594–595 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-183 | İtikâfta mescitten çıkmak | 1/595–597 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 1-184 | İtikâfı bozan; kadının itikâfı; itikâf adamak | 1/597–599 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 1-185 | Hac: mânası, farz oluşu; hür, Müslüman ve mükellef olmak | 1/600–601 | evet | yapılmadı | yapılmadı |
 | 1-186 | Haccın farz olması için sıhhat, azık ve binek | 1/601–604 | evet | yapılmadı | yapılmadı |
 | 1-187 | Yol emniyeti; kadının mahremi | 1/604–606 | evet | yapılmadı | yapılmadı |
