@@ -1,5 +1,7 @@
 # Şerh dili (bütün yeni kitaplar için; kullanıcı kararı, 25 Aralık 2026)
 
+> **Bağlayıcı:** Mukaddimeye "hoca görmedi, hocaya danışın, yapay zekâ ile yapıldı" gibi sözler ve açık sorular yazılmaz; açık yer kendi dipnotunda belirtilir. Kural: `KOMUT-MUKADDIME.md`.
+
 Kullanıcı, Kırk Hadis'in ilk yazımını beğenmedi: “Vaaz veya fıkra anlatır gibi olmasın. Bu bir kitabın tercümesi ve şerhidir; açıklayıcı bir dil olsun.” Bu dosya, `KOMUT.md`’deki “sen hitabı, sıcak üslup, her öbekte gündelik misal” kurallarının **yerine geçer**.
 
 ## Yazmadan önce

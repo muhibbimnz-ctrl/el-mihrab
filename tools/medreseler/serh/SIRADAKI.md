@@ -1,5 +1,7 @@
 # Sıradaki iş: kitaplar tek tek (Dünya Medreseleri)
 
+> **Bağlayıcı:** Mukaddimeye "hoca görmedi, hocaya danışın, yapay zekâ ile yapıldı" gibi sözler ve açık sorular yazılmaz; açık yer kendi dipnotunda belirtilir. Kural: `KOMUT-MUKADDIME.md`.
+
 el-Mihrâb (GitHub: muhibbimnz-ctrl/el-mihrab). **Her sohbette yalnız bir kitap.** Alt çalışan açılmaz; limit çabuk bitmesin.
 Örnek düzey: Penc Genc, İlmü's-sîga, Teysîrü'l-mantık, Mîzân.
 

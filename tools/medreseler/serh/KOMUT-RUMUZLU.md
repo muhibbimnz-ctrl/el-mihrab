@@ -1,5 +1,7 @@
 # Rumuzlu kitap komutu: birinci sınıf kitaplarının ortak kalıbı
 
+> **Bağlayıcı:** Mukaddimeye "hoca görmedi, hocaya danışın, yapay zekâ ile yapıldı" gibi sözler ve açık sorular yazılmaz; açık yer kendi dipnotunda belirtilir. Kural: `KOMUT-MUKADDIME.md`.
+
 Kullanıcının isteği (26 Aralık 2026): her medresenin birinci sınıf kitapları bitirilsin; dil ve kaynak her şeyden önemlidir, hikâye ve şaka dili olmaz, “kafana göre yazma”; bölümlerin adı yerine rumuz konsun ve mukaddimede açıklansın; mukaddimede kitap, müellif, hangi medresede kaçıncı sınıfta okunduğu yazılsın; mukaddime el-Mihrâb’ın ağzından ve güzel bir üslupla olsun; mizanpaj güzel olsun; kitaba göre misal verilsin; el-Mihrâb da kendi kısa izahını ekleyebilsin.
 
 **Örnek kitap: Muhtasarü’l-Ahdarî.** Başlamadan `kaynak/ahdari-unite/00.txt`, `06.txt`, `08.txt` okunur; düzen, dil ve ölçü odur.

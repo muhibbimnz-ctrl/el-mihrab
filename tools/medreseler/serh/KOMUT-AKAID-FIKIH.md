@@ -1,5 +1,7 @@
 # Akaid ve fıkıh kitabı şerh komutu
 
+> **Bağlayıcı:** Mukaddimeye "hoca görmedi, hocaya danışın, yapay zekâ ile yapıldı" gibi sözler ve açık sorular yazılmaz; açık yer kendi dipnotunda belirtilir. Kural: `KOMUT-MUKADDIME.md`.
+
 Önce `KOMUT.md` okunur: satır biçimi, ölçü ve doğruluk kuralları oradaki gibidir. Bu dosya akaid, fıkıh ve bundan sonraki bütün yeni kitapların ek kurallarıdır (24 Aralık 2026, kullanıcı kararı). Örnek kitap: `berahin1.txt`–`berahin3.txt`.
 
 ## Sıra (her seferinde tek kitap)

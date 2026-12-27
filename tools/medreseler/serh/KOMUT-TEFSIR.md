@@ -1,5 +1,7 @@
 # Nesefî Tefsiri (Medârikü’t-tenzîl): tercüme ve açıklama talimatı
 
+> **Bağlayıcı:** Mukaddimeye "hoca görmedi, hocaya danışın, yapay zekâ ile yapıldı" gibi sözler ve açık sorular yazılmaz; açık yer kendi dipnotunda belirtilir. Kural: `KOMUT-MUKADDIME.md`.
+
 Kullanıcının kararıdır (25 Aralık 2026). Bu kitapta `KOMUT.md`’nin öğretim kalıbı (her öbekte uzun şerh, tablo, özet, temrin, soru) **uygulanmaz**. `SERH-DILI.md` geçerlidir. Bu dosya ikisinden de önce gelir.
 
 ## 1. Kitap ve dayanak

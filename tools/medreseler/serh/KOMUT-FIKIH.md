@@ -1,5 +1,7 @@
 # Fıkıh kitabı komutu: tercüme, şerh, dil
 
+> **Bağlayıcı:** Mukaddimeye "hoca görmedi, hocaya danışın, yapay zekâ ile yapıldı" gibi sözler ve açık sorular yazılmaz; açık yer kendi dipnotunda belirtilir. Kural: `KOMUT-MUKADDIME.md`.
+
 Kullanıcının isteği (26 Aralık 2026): “Bir fıkıh kitabı nasıl tercüme edilir, şerh nasıl yazılır, dili nasıl olur; hepsi mükemmel olsun, ona göre yapalım.” Ölçü, Tefsîrü’l-Celâleyn çalışmasıdır. İlk uygulandığı kitap Muhtasarü’l-Ahdarî’dir; örnek için `kaynak/ahdari-unite/` klasörüne bakılır.
 
 Satır biçimi `KOMUT.md`’dedir, dil `SERH-DILI.md`’ye göredir. Bu üç dosya birbirini tamamlar; çelişirse bu dosya geçerlidir.
