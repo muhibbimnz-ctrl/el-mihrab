@@ -6,11 +6,22 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Dünya Medreseleri: Çalışma Alanım ve ilim kutucukları (28 Aralık 2026, sw v1206)
+## Dünya Medreseleri: Çalışma Alanım ve ilim kutucukları (28 Aralık 2026, sw v1209)
 - "Derslerim" sekmesi **Çalışma Alanım** oldu (`#calismam`): kaldığın yer, Çalışma masam (kişinin seçtiği kitaplar `D.cm` + okudukları `D.d=1`; `#ekle` ile eklenir, kitap sayfasında "Masama ekle"), günün dersi, bitirdiklerim ve altında ilim kutucukları. Takip edilen medrese, notlar ve işaretler kapalı başlıklarda.
 - **İlim sayfası** `#i-<ilim>[-<bölüm>]`: kitaplar baştan sona sıralı; numaraya dokununca bitti sayılır. Fıkıh mezheplere, usûl Hanefî/cumhur, hadis ve tefsir metin/usûl diye ayrılır. Sıra `medreseler-veri.js` > `SILSILE`; yazılmayan kitap "Diğer kitaplar"a düşer. **Sırayı bir hoca görmedi.**
-- Her medresenin sayfasında "İlim ilim kitaplar" (`#i-<ilim>-<medrese>`); oradaki sıra medresenin kendi sınıf sırasıdır. `medreseler-veri.js?v=74`, `medreseler.js?v=60`.
+- Her medresenin sayfasında "İlim ilim kitaplar" (`#i-<ilim>-<medrese>`); oradaki sıra medresenin kendi sınıf sırasıdır. `medreseler-veri.js?v=77`, `medreseler.js?v=60`.
 - Test: `KOK=dist node tools/guvenlik/medrese-alan.cjs`.
+
+## Minhâcü’t-tâlibîn, 2. cilt (27 Aralık 2026, sw v1208)
+- Alışveriş ve muâmelât, ferâiz, vasiyetler, vedîa, fey ve ganimet, zekâtın dağıtılması: 316 ünite, 4248 dipnot, 1580 soru, 1264 temrin, PDF (1766 sayfa). Kitap şimdi 593 ünite. Ferâiz meseleleri hesap tablolarıyla verildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=76`.
+- Kalan iki cilt (nikâh ve aile bahisleri; cinâyetler ve yargı) hazırlanıyor. Nüsha farkları: `tools/medreseler/kaynak/minhactalib-notlar.txt`. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`.
+
+## el-Muhtâr ve el-İhtiyâr, 5. cüz; kitap tamamlandı (27 Aralık 2026, sw v1207)
+- Av, kesilen hayvanlar, kurban, cinayetler, diyet, kasâme, âkıle, vasiyet ve ferâiz: 107 ünite, 570 dipnot, 428 soru, 428 temrin, PDF (868 sayfa). Kitabın tamamı 527 ünite, 4963 dipnot, 2122 soru, 2107 temrin, beş ciltlik PDF. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=75`.
+- Kaynak ve durum: `tools/medreseler/serh/DEVAM-IHTIYAR.md`.
+
+## el-Muhtâr ve el-İhtiyâr, 4. cüz (27 Aralık 2026, sw v1206)
+- Nafaka, çocuğun bakımı, âzat, kitâbet, velâ, yemin, adak, hadler, içkiler, hırsızlık, yol kesme, siyer, cizye ve harac, mürted, bâğîler ve kerâhiyye: 104 ünite, 874 dipnot, 416 soru, 415 temrin, PDF (1070 sayfa). Kitap şimdi 420 ünite. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=74`.
 
 ## Cem‘u'l-cevâmi‘, Mahallî şerhiyle (27 Aralık 2026, sw v1205)
 - Tâceddîn es-Sübkî'nin metni ve Celâleddîn el-Mahallî'nin şerhi baştan sona: mukaddimeler, yedi kitap, akaid ve tasavvuf. 311 ünite; metin ve şerh iki renkle, tam tercüme, izah; 3848 dipnot, 1252 soru, 1241 temrin, iki ciltlik PDF (1613 + 1372 sayfa). İki okuması yapıldı; bir hoca görmedi. Eski harekesiz metnin yerini aldı. `medreseler-veri.js?v=73`, `medreseler.js?v=59`.

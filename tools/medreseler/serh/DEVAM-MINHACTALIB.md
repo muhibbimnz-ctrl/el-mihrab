@@ -20,8 +20,11 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 - Ünite biçimi: `kaynak/minhactalib-unite/1.txt`; öbekte `p: > son kelimeler`, `t:`, `k: …[[mug 1/115]]`, `N mug 1/115 | ne alındı | ibare`. Kaynak anahtarları `kaynak.json`’dadır.
 
 ## Durum
+**1. cilt (site v1202, ünite 1–277) ve 2. cilt (site v1208, ünite 278–593) yayınlandı.** Sıradaki: 3. cilt, ünite 594 (nikâh, Muğnî 4/200). Her cilt yayınında: `medreseler.html` içindeki `medreseler.js?v=` ve `medreseler-veri.js?v=` artırılınca `sw.js` SHELL listesindeki aynı iki satır da aynı sürüme çevrilir; `mihrab-vN` ve README girişi güncellenir.
+Okuma: Muğnî tamamı `minhactalib-oku.py`; Tuhfe ve Nihâye'nin farkları `minhactalib-nihfark.py 'nih a b' 'thf a b' 'mug a b'` (ilk kaynağın ötekilerde bulunmayan yerleri).
+
 <!--DURUM-->
-- Yazılan son ünite: 277 (Kazâ borcu ve hacca yetişemeyen). Sıradaki: 1. cildin yayını, sonra 2. cilt: 278. ünite, Kitâbü'l-Bey‘ (Muğnî 2/321)
+- Yazılan son ünite: 593 (Borcu ve ailesi olanın sadakası). Sıradaki: 3. cilt, ünite 594 (Kitâbü'n-Nikâh, Muğnî 4/200)
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 <!--/DURUM-->
@@ -388,3 +391,7 @@ Sıra kitabın sırasıdır. Sayfa: Muğni’l-muhtâc (Şâmile 11444). Kelime:
 | 6/500 | فصل الكتابة لازمة من جهة السيد ليس له فسخه | 261 |
 | 6/506 | فصل الكتابة الفاسدة لشرط أو عوض، أو أجل فا | 282 |
 | 6/514 | كتاب أمهات الأولاد | 92 |
+
+## GENİŞLİK BORCU (atlanmaz)
+Ölçüm: ünite başına izah (k/kd/mh/or/hd) ortalaması 1–24’te 412 kelime; 25–300’de 205–330; 325–405’te 190–200. “Tamamı ilk ünitelerin genişliğinde” kuralı için: yeni üniteler ≥350 kelime izahla yazılır (406’dan itibaren böyle). 278–405 cilt 2 kapanmadan, 25–277 (yayınlanmış 1. cilt) sonra genişletilir; karşı vecih/kavil gerekçesi, üç şârih, sebep ve sınır eklenir. Ölçü betiği: her ünitede izah satırlarının kelime sayısı.
+- 471, 475, 478–486 (Şüf‘a sonu, Kırâz, Müsâkāt) izahları 350 kelimenin altındadır (237–347); 278–405 ile birlikte genişletilecek.
