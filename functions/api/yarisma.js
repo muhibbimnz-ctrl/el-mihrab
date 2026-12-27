@@ -14,8 +14,8 @@ export const YASAK=['amk','orospu','yarrak','yarak','siktir','sikerim','sikik','
 const haftaNo = t => Math.floor((t + 108e5 - 3456e5) / 6048e5);
 const ayNo = t => { const d = new Date(t + 108e5); return d.getUTCFullYear() * 100 + d.getUTCMonth() + 1; };
 const adAnahtar = ad => ad.toLocaleLowerCase('tr').replace(/[._\-\s]/g, '');
-function adUygun(ad) {
-  return typeof ad === 'string' && ad.length >= 2 && ad.length <= 20 && ad === ad.trim().replace(/\s+/g, ' ') && /^[\p{L}\p{N} ._\-]+$/u.test(ad)
+export function adUygun(ad, enCok = 20) {
+  return typeof ad === 'string' && ad.length >= 2 && ad.length <= enCok && ad === ad.trim().replace(/\s+/g, ' ') && /^[\p{L}\p{N} ._\-]+$/u.test(ad)
     && adAnahtar(ad).length >= 2 && !YASAK.some(y => adAnahtar(ad).includes(y));
 }
 

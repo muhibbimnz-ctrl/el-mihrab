@@ -6,6 +6,14 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Dünya Medreseleri: ders halkası, hocaya sor, belge, tarihçe ve harita (28 Aralık 2026, sw v1210)
+- **Ders halkası** (`#halka`, `functions/api/halka.js`, D1 `VAKIT_DB`: `halka`, `halka_uye`, `halka_engel`; tablolar ilk istekte kurulur): Google girişi gerekir. 8 harfli kodla girilir, en çok 30 kişi, kişi başı 10 halka. Üyeler yalnız takma adı ve okunan ünite sayısını görür; sayıyı telefon bildirir, puana girmez. Hesap silinince halkalardan da çıkılır (`hesap.js?v=13`), `gizlilik.html` güncellendi. `hesap.js` bu sayfada yalnız halka açılınca yüklenir.
+- **Hocaya sor** (`#sor`, `D.hs`): ünitede ve kitap sayfasında "Hocaya soracağım"; hepsi tek mesajla paylaşılır, cevap altına yazılır. Sunucuya gitmez.
+- **Tamamlama belgesi** (`#belge`, `#belge-<ilim>-<bölüm>`): `SILSILE` ana sırasında metni/baskısı olan bütün kitaplar bitince resim olarak iner; en az 3 kitaplık bölümde çıkar. Üstünde icâzet olmadığı yazar.
+- **Tarihçe ve harita** (`#hk-<medrese>`, `#harita`): `data/medreseler/tarih.json` (kaynaklarıyla). Değişince `medreseler.js` içindeki `tarih.json?v=` artırılır.
+- Hanbelî fıkhına yeni kitap: `K`'ye yaz, `SILSILE.fikih` içindeki `n` satırına sırasıyla ekle.
+- Test: `node tools/guvenlik/api-test.mjs`, `KOK=dist node tools/guvenlik/medrese-halka.mjs`. `medreseler.js?v=61`.
+
 ## Dünya Medreseleri: Çalışma Alanım ve ilim kutucukları (28 Aralık 2026, sw v1209)
 - "Derslerim" sekmesi **Çalışma Alanım** oldu (`#calismam`): kaldığın yer, Çalışma masam (kişinin seçtiği kitaplar `D.cm` + okudukları `D.d=1`; `#ekle` ile eklenir, kitap sayfasında "Masama ekle"), günün dersi, bitirdiklerim ve altında ilim kutucukları. Takip edilen medrese, notlar ve işaretler kapalı başlıklarda.
 - **İlim sayfası** `#i-<ilim>[-<bölüm>]`: kitaplar baştan sona sıralı; numaraya dokununca bitti sayılır. Fıkıh mezheplere, usûl Hanefî/cumhur, hadis ve tefsir metin/usûl diye ayrılır. Sıra `medreseler-veri.js` > `SILSILE`; yazılmayan kitap "Diğer kitaplar"a düşer. **Sırayı bir hoca görmedi.**

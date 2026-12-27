@@ -7,6 +7,7 @@ import * as bildirim from '../../functions/api/bildirim.js';
 import * as fetva from '../../functions/api/fetva.js';
 import * as vahiy from '../../functions/api/vahiy.js';
 import * as yarisma from '../../functions/api/yarisma.js';
+import * as halka from '../../functions/api/halka.js';
 const al = f => readFileSync(new URL(f, import.meta.url), 'utf8').match(/function gecerli[\s\S]*?\n}\n/)[0];
 const wGecerli = new Function(al('../bildirim/worker.js') + 'return gecerli')();
 const db_ = new DatabaseSync(':memory:');
@@ -14,7 +15,7 @@ const D1 = { prepare(q) { const y = (v) => ({ bind: (...x) => y(x), run: async (
 let sonMesaj = null, aiSayisi = 0;
 const env = { VAKIT_DB: D1, AI: { run: async (m, o) => { aiSayisi++; sonMesaj = o.messages; return { response: 'cevap' }; } }, ASSETS: { fetch: async u => new Response(readFileSync(new URL('../..' + new URL(u).pathname, import.meta.url))) } };
 let hata = 0; const bak = (ad, olan, beklenen) => { const t = JSON.stringify(olan) === JSON.stringify(beklenen); if (!t) hata++; console.log((t ? 'tamam ' : 'BOZUK ') + ad + (t ? '' : ` → ${JSON.stringify(olan)}, beklenen ${JSON.stringify(beklenen)}`)); };
-const MOD = { bildirim, fetva, vahiy, yarisma }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
+const MOD = { bildirim, fetva, vahiy, yarisma, halka }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
 function cagir(yol, { method = 'GET', govde, ip = yeniIp(), h = {} } = {}) {
   const request = new Request('https://el-mihrab.com/api/' + yol, { method, body: govde === undefined ? undefined : typeof govde === 'string' ? govde : JSON.stringify(govde), headers: { ...(govde !== undefined ? { 'Content-Type': 'application/json' } : {}), 'CF-Connecting-IP': ip, ...h } });
   const f = MOD[yol.split(/[?/]/)[0]], ad = 'onRequest' + method[0] + method.slice(1).toLowerCase();
@@ -109,6 +110,27 @@ bak('vahiy geçersiz sayı', (await cagir('vahiy?s=1.5&from=1&to=2')).status, 40
   bak('yönetici çıkarır, dönemez', [await is('yonetici', { islem: 'engelle', kid: K1 }), (await at('u1', {}))[0]], [200, 403]);
   bak('ayrılınca silinir', [await is('u2', { islem: 'ayril' }), (await liste()).liste.length], [200, 0]);
   bak('geçersiz sütun', (await cagir('yarisma?tur=uid')).status, 400);
+  /* ders halkası */
+  kay = 0;
+  const hl = async (uid, o, ip) => { const r = await cagir('halka', { method: 'POST', ip, govde: { jeton: o.jeton === undefined ? jeton(uid) : o.jeton, ...o, ...(o.jeton === undefined ? { jeton: jeton(uid) } : {}) } }); return [r.status, await r.json()]; };
+  const bas = new Date().toISOString().slice(0, 10), YENI = { islem: 'kur', ad: 'Fıkıh halkası', rumuz: 'Ali', kitap: 'kuduri', bolum: 500, gun: 100, bas };
+  bak('halka jetonsuz', (await hl('h1', { ...YENI, jeton: 'x' }))[0], 401);
+  bak('halka yalnız POST', (await cagir('halka')).status, 405);
+  const h0 = await hl('h1', YENI), kod = h0[1].kod; bak('halka kuruldu', [h0[0], /^[A-Z2-9]{8}$/.test(kod), h0[1].halka[0].kuran], [200, true, true]);
+  for (const [ad, x] of [['kitap', { kitap: '../x' }], ['gün', { gun: 0 }], ['bölüm', { bolum: '5' }], ['tarih', { bas: '2020-01-01' }], ['ad', { ad: '<img>' }], ['takma ad', { rumuz: 'Admin' }]]) bak('halka ret: ' + ad, (await hl('h1', { ...YENI, ...x }))[0], 400);
+  bak('kodu bilen önce bakar', (await hl('h2', { islem: 'bak', kod }))[1].n, 1);
+  bak('yanlış kod', [(await hl('h2', { islem: 'katil', kod: 'AAAAAAAA', rumuz: 'Veli' }))[0], (await hl('h2', { islem: 'katil', kod: "' OR 1=1", rumuz: 'Veli' }))[0]], [404, 404]);
+  const h2 = await hl('h2', { islem: 'katil', kod, rumuz: 'Veli' }); bak('katıldı; üyeler görünür, kimlik sızmaz', [h2[1].halka[0].uye.map(u => u.ad), /h1|h2|@x/.test(JSON.stringify(h2[1]))], [['Ali', 'Veli'], false]);
+  await hl('h2', { islem: 'katil', kod, rumuz: 'Veli' }); bak('iki kez katılmaz', (await hl('h1', { islem: 'listem' }))[1].halka[0].uye.length, 2);
+  await hl('h2', { islem: 'listem', okunan: { [kod]: 9e3, x: 5 } }); await hl('h2', { islem: 'listem', okunan: { [kod]: 700 } }); bak('ilerleme kitabı aşmaz', (await hl('h1', { islem: 'listem' }))[1].halka[0].uye.map(u => u.okunan), [0, 500]);
+  bak('üye olmayan halkayı göremez ve yazamaz', (await hl('h3', { islem: 'listem', okunan: { [kod]: 3 } }))[1].halka, []);
+  const m2 = h2[1].halka[0].uye[1].mid; bak('kuran olmayan çıkaramaz, silemez', [(await hl('h2', { islem: 'cikar', kod, mid: m2 }))[0], (await hl('h2', { islem: 'sil', kod }))[0]], [403, 403]);
+  await hl('h1', { islem: 'cikar', kod, mid: m2 }); bak('çıkarılan geri giremez', (await hl('h2', { islem: 'katil', kod, rumuz: 'Veli' }))[0], 403);
+  for (let i = 0; i < halka.UYE_SINIR; i++) var sn = await hl('d' + i, { islem: 'katil', kod, rumuz: 'Üye ' + i }); bak('halka dolar', sn, [409, { hata: 'dolu' }]);
+  await hl('h1', { islem: 'hepsi' }); const y = (await hl('d0', { islem: 'listem' }))[1].halka[0]; bak('kuran hesabını silince halka en eski üyeye geçer', [y.kuran, y.uye.length], [true, halka.UYE_SINIR - 1]);
+  await hl('d0', { islem: 'sil', kod }); bak('silinince iz kalmaz', db_.prepare('SELECT (SELECT COUNT(*) FROM halka)+(SELECT COUNT(*) FROM halka_uye)+(SELECT COUNT(*) FROM halka_engel) n').get().n, 0);
+  for (let i = 0; i <= halka.HALKA_SINIR; i++) var cok = await hl('h5', YENI); bak('kişi başı halka sınırı', cok[1].hata, 'cok-halka');
+  const son1 = (await hl('h5', { islem: 'listem' }))[1].halka[0].kod; await hl('h5', { islem: 'ayril', kod: son1 }); bak('son üye ayrılınca halka silinir', (await hl('h6', { islem: 'bak', kod: son1 }))[0], 404);
   Date.now = saat; globalThis.fetch = asil;
 }
 console.log(hata ? hata + ' test BOZUK' : 'bütün API testleri geçti'); process.exit(hata ? 1 : 0);
