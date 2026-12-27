@@ -446,48 +446,48 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 | 2-172 | Gaspın hükmü, ödeme ve elde edilen kazanç | 2/464–467 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-173 | Gasbedileni değiştirmek ve yırtmak | 2/467–469 | evet | yapıldı (27.12) | yapıldı (27.12) |
 | 2-174 | Gasbedilen araziye bina, boyama, ziyadeler ve menfaatler | 2/469–473 | evet | yapıldı (27.12) | yapıldı (27.12) |
-| 2-175 | Rehnin mânâsı, meşruluğu ve teslimi | 2/474–476 | evet | yapılmadı | yapılmadı |
-| 2-176 | Helâk olan rehnin ödenmesi | 2/476–478 | evet | yapılmadı | yapılmadı |
-| 2-177 | Rehni korumak, getirmek ve masrafı | 2/478–481 | evet | yapılmadı | yapılmadı |
-| 2-178 | Yaygın payın rehni ve neyin karşılığında rehin sahih olur | 2/481–483 | evet | yapılmadı | yapılmadı |
-| 2-179 | Rehnin âdil kimseye bırakılması ve satışına vekil | 2/483–485 | evet | yapılmadı | yapılmadı |
-| 2-180 | Rehinde tasarruf: Satmak, azat etmek, âriyet vermek | 2/485–488 | evet | yapılmadı | yapılmadı |
-| 2-181 | Rehin vermek için âriyet almak ve rehinde cinâyet | 2/488–490 | evet | yapılmadı | yapılmadı |
-| 2-182 | Rehnin artışı, değiştirilmesi ve borç bittikten sonra helâki | 2/490–492 | evet | yapılmadı | yapılmadı |
-| 2-183 | Kefâletin mânâsı ve nefis kefâletinin kurulması | 2/493–496 | evet | yapılmadı | yapılmadı |
-| 2-184 | Nefis kefâletinin hükmü ve sona ermesi | 2/496–498 | evet | yapılmadı | yapılmadı |
-| 2-185 | Mala kefâlet: Sahih olması, şarta bağlanması ve hükmü | 2/499–501 | evet | yapılmadı | yapılmadı |
-| 2-186 | Kefilin sulhu ve kefâletin sahih olmadığı yerler | 2/501–503 | evet | yapılmadı | yapılmadı |
-| 2-187 | Kitabet bedeli, uhde, halâs, haraç ve nevâib | 2/503–505 | evet | yapılmadı | yapılmadı |
-| 2-188 | Köleye kefâlet, derek kefilinin davası ve îne satışı | 2/505–507 | evet | yapılmadı | yapılmadı |
-| 2-189 | Havâlenin mânâsı, şartları ve borcun geçmesi | 2/508–510 | evet | yapılmadı | yapılmadı |
-| 2-190 | Mutlak ve kayıtlı havâle, süftece | 2/510–511 | evet | yapılmadı | yapılmadı |
-| 2-191 | Vekâletin mânâsı, meşruluğu, şartı ve davaya vekil kılmak | 2/512–514 | evet | yapılmadı | yapılmadı |
-| 2-192 | Akdin hakları kime döner | 2/514–516 | evet | yapılmadı | yapılmadı |
-| 2-193 | Satış ve satın almada vekilin tasarrufu | 2/516–518 | evet | yapılmadı | yapılmadı |
-| 2-194 | İki vekil, satın almaya emirde bilinmezlik ve ihtilaf | 2/518–522 | evet | yapılmadı | yapılmadı |
-| 2-195 | Davaya ve teslim almaya vekil, vekili azletmek | 2/522–524 | evet | yapılmadı | yapılmadı |
-| 2-196 | Vekâletin bâtıl olması | 2/524–525 | evet | yapılmadı | yapılmadı |
-| 2-197 | Şirketin çeşitleri ve müfâvada şirketi | 2/526–528 | evet | yapılmadı | yapılmadı |
-| 2-198 | İnân şirketi, sermaye ve ortağın yetkileri | 2/529–531 | evet | yapılmadı | yapılmadı |
-| 2-199 | Sanat ve vücûh şirketleri | 2/532–533 | evet | yapılmadı | yapılmadı |
-| 2-200 | Şirketin sahih olmadığı yerler, bâtıl olması ve zekât | 2/534–535 | evet | yapılmadı | yapılmadı |
-| 2-201 | Mudârebenin mânâsı, meşruluğu ve hükmü | 2/536–539 | evet | yapılmadı | yapılmadı |
-| 2-202 | Mudârebenin şartları ve mudâribin yetkileri | 2/539–541 | evet | yapılmadı | yapılmadı |
-| 2-203 | Mudâribin yapamayacakları, nafakası ve başkasına mudârebe vermesi | 2/541–543 | evet | yapılmadı | yapılmadı |
-| 2-204 | Mudârebenin bâtıl olması, tasfiyesi ve ihtilaf | 2/543–545 | evet | yapılmadı | yapılmadı |
-| 2-205 | Müzâraanın mânâsı ve sıhhatindeki ihtilaf | 2/546–549 | evet | yapılmadı | yapılmadı |
-| 2-206 | Müzâraanın şartları ve çeşitleri | 2/549–551 | evet | yapılmadı | yapılmadı |
-| 2-207 | Müzâraanın fâsit olması, bâtıl olması ve masrafı | 2/551–553 | evet | yapılmadı | yapılmadı |
-| 2-208 | Müsâkāt: ağacı bakıma vermek | 2/554–556 | evet | yapılmadı | yapılmadı |
-| 2-209 | Ölü toprağın tarifi ve ihyâ ile mülk edinilmesi | 2/557–559 | evet | yapılmadı | yapılmadı |
-| 2-210 | Kuyunun, pınarın, kanalın ve ağacın harîmi | 2/559–560 | evet | yapılmadı | yapılmadı |
-| 2-211 | Şirb ve şefe hakkı, nehirleri temizlemek | 2/560–563 | evet | yapılmadı | yapılmadı |
-| 2-212 | Şirbde dava, taksim ve tasarruf | 2/563–564 | evet | yapılmadı | yapılmadı |
-| 2-213 | Vakfın mânâsı, bağlayıcılığı ve asılları | 2/565–567 | evet | yapılmadı | yapılmadı |
-| 2-214 | Vakıfta pay, gelir, velâyet, değiştirme ve ebedîlik şartları | 2/567–569 | evet | yapılmadı | yapılmadı |
-| 2-215 | Menkul malın vakfı | 2/569–571 | evet | yapılmadı | yapılmadı |
-| 2-216 | Vakfın korunması, imarı, eskiyeni ve kiraya verilmesi | 2/571–572 | evet | yapılmadı | yapılmadı |
+| 2-175 | Rehnin mânâsı, meşruluğu ve teslimi | 2/474–476 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-176 | Helâk olan rehnin ödenmesi | 2/476–478 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-177 | Rehni korumak, getirmek ve masrafı | 2/478–481 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-178 | Yaygın payın rehni ve neyin karşılığında rehin sahih olur | 2/481–483 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-179 | Rehnin âdil kimseye bırakılması ve satışına vekil | 2/483–485 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-180 | Rehinde tasarruf: Satmak, azat etmek, âriyet vermek | 2/485–488 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-181 | Rehin vermek için âriyet almak ve rehinde cinâyet | 2/488–490 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-182 | Rehnin artışı, değiştirilmesi ve borç bittikten sonra helâki | 2/490–492 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-183 | Kefâletin mânâsı ve nefis kefâletinin kurulması | 2/493–496 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-184 | Nefis kefâletinin hükmü ve sona ermesi | 2/496–498 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-185 | Mala kefâlet: Sahih olması, şarta bağlanması ve hükmü | 2/499–501 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-186 | Kefilin sulhu ve kefâletin sahih olmadığı yerler | 2/501–503 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-187 | Kitabet bedeli, uhde, halâs, haraç ve nevâib | 2/503–505 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-188 | Köleye kefâlet, derek kefilinin davası ve îne satışı | 2/505–507 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-189 | Havâlenin mânâsı, şartları ve borcun geçmesi | 2/508–510 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-190 | Mutlak ve kayıtlı havâle, süftece | 2/510–511 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-191 | Vekâletin mânâsı, meşruluğu, şartı ve davaya vekil kılmak | 2/512–514 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-192 | Akdin hakları kime döner | 2/514–516 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-193 | Satış ve satın almada vekilin tasarrufu | 2/516–518 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-194 | İki vekil, satın almaya emirde bilinmezlik ve ihtilaf | 2/518–522 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-195 | Davaya ve teslim almaya vekil, vekili azletmek | 2/522–524 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-196 | Vekâletin bâtıl olması | 2/524–525 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-197 | Şirketin çeşitleri ve müfâvada şirketi | 2/526–528 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-198 | İnân şirketi, sermaye ve ortağın yetkileri | 2/529–531 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-199 | Sanat ve vücûh şirketleri | 2/532–533 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-200 | Şirketin sahih olmadığı yerler, bâtıl olması ve zekât | 2/534–535 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-201 | Mudârebenin mânâsı, meşruluğu ve hükmü | 2/536–539 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-202 | Mudârebenin şartları ve mudâribin yetkileri | 2/539–541 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-203 | Mudâribin yapamayacakları, nafakası ve başkasına mudârebe vermesi | 2/541–543 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-204 | Mudârebenin bâtıl olması, tasfiyesi ve ihtilaf | 2/543–545 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-205 | Müzâraanın mânâsı ve sıhhatindeki ihtilaf | 2/546–549 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-206 | Müzâraanın şartları ve çeşitleri | 2/549–551 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-207 | Müzâraanın fâsit olması, bâtıl olması ve masrafı | 2/551–553 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-208 | Müsâkāt: ağacı bakıma vermek | 2/554–556 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-209 | Ölü toprağın tarifi ve ihyâ ile mülk edinilmesi | 2/557–559 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-210 | Kuyunun, pınarın, kanalın ve ağacın harîmi | 2/559–560 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-211 | Şirb ve şefe hakkı, nehirleri temizlemek | 2/560–563 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-212 | Şirbde dava, taksim ve tasarruf | 2/563–564 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-213 | Vakfın mânâsı, bağlayıcılığı ve asılları | 2/565–567 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-214 | Vakıfta pay, gelir, velâyet, değiştirme ve ebedîlik şartları | 2/567–569 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-215 | Menkul malın vakfı | 2/569–571 | evet | yapıldı (27.12) | yapıldı (27.12) |
+| 2-216 | Vakfın korunması, imarı, eskiyeni ve kiraya verilmesi | 2/571–572 | evet | yapıldı (27.12) | yapıldı (27.12) |
 
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
