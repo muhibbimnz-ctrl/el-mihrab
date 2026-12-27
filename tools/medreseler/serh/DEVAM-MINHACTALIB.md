@@ -24,7 +24,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 Okuma: Muğnî tamamı `minhactalib-oku.py`; Tuhfe ve Nihâye'nin farkları `minhactalib-nihfark.py 'nih a b' 'thf a b' 'mug a b'` (ilk kaynağın ötekilerde bulunmayan yerleri).
 
 <!--DURUM-->
-- Yazılan son ünite: 469 (Toprak, kaynatılan yağ, semirme ve sirkeleşme). Sıradaki: 470 Gasb'ın sonu, sonra Şuf'a
+- Yazılan son ünite: 486 (Müsâkātın bağlayıcılığı; çalışan kaçarsa). Sıradaki: 487 İcâre
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 <!--/DURUM-->
@@ -394,3 +394,4 @@ Sıra kitabın sırasıdır. Sayfa: Muğni’l-muhtâc (Şâmile 11444). Kelime:
 
 ## GENİŞLİK BORCU (atlanmaz)
 Ölçüm: ünite başına izah (k/kd/mh/or/hd) ortalaması 1–24’te 412 kelime; 25–300’de 205–330; 325–405’te 190–200. “Tamamı ilk ünitelerin genişliğinde” kuralı için: yeni üniteler ≥350 kelime izahla yazılır (406’dan itibaren böyle). 278–405 cilt 2 kapanmadan, 25–277 (yayınlanmış 1. cilt) sonra genişletilir; karşı vecih/kavil gerekçesi, üç şârih, sebep ve sınır eklenir. Ölçü betiği: her ünitede izah satırlarının kelime sayısı.
+- 471, 475, 478–486 (Şüf‘a sonu, Kırâz, Müsâkāt) izahları 350 kelimenin altındadır (237–347); 278–405 ile birlikte genişletilecek.
