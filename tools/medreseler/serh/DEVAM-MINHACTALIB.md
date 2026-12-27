@@ -24,7 +24,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 Okuma: Muğnî tamamı `minhactalib-oku.py`; Tuhfe ve Nihâye'nin farkları `minhactalib-nihfark.py 'nih a b' 'thf a b' 'mug a b'` (ilk kaynağın ötekilerde bulunmayan yerleri).
 
 <!--DURUM-->
-- Yazılan son ünite: 495 (Fasıl: Kiranın süresi, kiracının ve işçinin sorumluluğu). Sıradaki: 496 İcâre'nin sonu
+- Yazılan son ünite: 505 (Ortak sular, kuyular ve kanalın bölünmesi). Sıradaki: 506 Vakıf kitabı
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 <!--/DURUM-->
