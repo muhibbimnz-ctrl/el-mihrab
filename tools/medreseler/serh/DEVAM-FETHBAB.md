@@ -805,7 +805,7 @@ Dal: `claude/sira-fethbab`. Üç cilt; cilt bitip iki defa okununca `main`'e yay
 
 **Yayın:** 1. PDF cildi (Tahâret, 33 ünite, 1/31–174) iki defa okundu, bütün PDF sayfalarına ve telefon ekranına bakıldı, 26 Aralık 2026'da `main`'e yayınlandı.
 
-**Sıradaki (27.12.2026):** 3-204’e (3/313) kadar yazıldı, iki okuması yapıldı, 14 PDF cildi yayımlandı. Kalan: 3-205’ten (3/314, Kitâbü'l-Cinâyât) itibaren; PDF 15 = cinâyâttan kitabın sonuna (s. 314–448). Her cilt iki okumadan sonra yayımlanır; `pdf-cilt.txt`in son satırındaki 3-999 o ciltin son ünitesiyle değiştirilir. Yazılmamış paragraflar: `sira.py 3 <son sayfa>`.
+**Durum (27.12.2026): kitap tamam.** Üç basılı cildin hepsi (1-001…3-313, 783 ünite) yazıldı, iki okuması yapıldı, 15 PDF cildi yayımlandı. Kalan iş yok; bir hoca görmedi, nüsha farkları ve hocaya sorulacak yerler `kaynak/fethbab/notlar.txt`te. Düzeltme gelirse ünite `unite/`de değiştirilir, `kurf` ile derlenir, ait olduğu PDF cildi yenilenir.
 Yeni betikler: `sira.py cilt sayfa` (yazılmamış şerh paragrafları, numaralı), `hs.py cilt ilk son` (el-Hidâye sayfaları), `imla.py cilt` (yazım birliği; ünite yazdıktan sonra), `kars.py` (çeviri uzunluk oranı), `onbak.py`/`onbak2.py`/`gor.py`/`duz.py`/`ham.py` (ayraç ve dizgi düzeltmeleri, `metin-duzelt.txt`ye yazar), `kaydet.sh "ileti"` (derle, kaydet, gönder), `yayin.py <main ağacı> <kaç PDF cildi> "açıklama"` (yayın dosyalarını günceller; PDF için `KOK` ve `CHROME=/opt/pw-browsers/chromium` verilir), `kucuk.py` (PDF sayfalarını küçültüp dizer). Sayfa sınırı paragrafı birleştirir: başlık yeni sayfanın başındaysa önceki `a:` `> son kelimeler` ile biter.
 
 ## Yeni oturumda kurulum
