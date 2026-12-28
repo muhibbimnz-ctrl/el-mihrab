@@ -6,7 +6,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## v1225 — Ezan ekranı, televizyon, kârî seçimi, yeni zikirmatik, hac ve nasihat
+## v1226 — Ezan ekranı, televizyon, kârî seçimi, yeni zikirmatik, hac ve nasihat
 - Ezan vakti ekranı kendiliğinden kapanmaz (yeni sürüm yenilemesi ekran açıkken beklemeye alınır); buradan açılan her bölüm geri tuşuyla ezan vaktine döner (`mihrab.slvDon`, salavat.js).
 - Kâbe ve Medine yayınları kalktı; yerine "Televizyon" (`data/canli.json` → `kanallar`; `hls` adresi verilirse doğrudan, yoksa kanalın resmî YouTube yayını).
 - Bildirim sesi (`mihrab.zil2`): telefonun sesi, kısa ezan, ezan, yumuşak ses; çan kalktı. Ezan kaydı `ses/` klasöründe (Nisad Efendi, archive.org EzanUzivo-NisadEfendija, kamu malı), uygulama açıkken çalar.
@@ -14,6 +14,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Kadem tek görünüm (tema.css "a" = el-Mihrâb renkleri). Dünya Medreseleri'nin üstündeki geçişler kalktı.
 - Çalışma masam yalnız `D.cm`; yeni kişide bir kitap (Emsile), "Düzenle" ile çıkarılır; eski kişilerin masası bir kez `cm`'ye taşınır (`mv:2`).
 - Zikirmatik: mihrap biçiminde 33'lük tesbih, namaz tesbihi, kendi zikrini ekleme; eski sayılar korunur. Hac ve Umre: menü, adım işaretleme, şavt sayacı, hazırlık listesi, cezalar, sorular. Nasihat: arama, konular, beğenme, paylaşma, 22 yeni âyet.
+
+## Minhâcü’t-tâlibîn, 3. cilt (28 Aralık 2026, sw v1225)
+- Nikâh, mehir, muhâlea, talâk, ric‘at, îlâ, zıhâr, kefaret, liân, iddet, istibrâ, süt akrabalığı, nafaka ve hadâne: 214 ünite, 2726 dipnot, 1070 soru, 856 temrin, PDF (1253 sayfa). Kitap şimdi 807 ünite. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=78`.
+- 1. ve 2. cildin PDF’i imlâ birliği ve tek satırlık tercüme yuvarlağı için yenilendi. Son cilt (cinâyetler, hadler, cihad, yargı) hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`.
 
 ## v1224 — İhtisas: sade alan sayfası ve okuma sırası
 - Alan sayfasındaki büyük renkli kart (Arapça ad, amblem, açıklama) kalktı; "?" üst çubuğa taşındı. Kutucuklar ve simgeler aynı.

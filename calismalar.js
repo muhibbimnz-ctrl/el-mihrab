@@ -56,7 +56,7 @@ window.MDC=[
   ["fethbab","Fethu bâbi’l-inâye","فتح باب العناية",783],
   ["kuduri","Muhtasarü’l-Kudûrî","مختصر القدوري",500],
   ["ihtiyar","el-Muhtâr ve el-İhtiyâr","الاختيار لتعليل المختار",527],
-  ["minhactalib","Minhâcü’t-tâlibîn","منهاج الطالبين",593]],"bordo"],
+  ["minhactalib","Minhâcü’t-tâlibîn","منهاج الطالبين",807]],"bordo"],
  ["usul","Fıkıh usulü","أصول الفقه","#1f5b6e",[
   ["sasi","Usûlü’ş-Şâşî","أصول الشاشي",70],
   ["cem","Cem‘u’l-cevâmi‘","جمع الجوامع",311]],"petrol"],
