@@ -585,3 +585,25 @@ html.mx[data-mxs=kadem] .km-s .mt .bc{display:none!important}
 .mx-dev-b{display:block;width:100%;min-height:46px;margin-top:4px;border:0;background:none;color:var(--mx-ink2,#4d4a3f);font:500 16px var(--mx-sans,system-ui);cursor:pointer}
 @media (min-width:700px){.mx-dev{align-items:center}}
 @media (prefers-reduced-motion:no-preference){.mx-dev-k{animation:mxDev .22s ease-out}@keyframes mxDev{from{transform:translateY(24px);opacity:0}}}
+
+/* ═════ Bölüm kartları biraz küçük (v1215) ═════ */
+html.mx[data-mxs=medrese] .md-k .rk{width:54px!important;height:68px!important;padding:17px 3px 5px!important;font-size:13px!important;margin:6px 0 6px 8px!important}
+html.mx[data-mxs=medrese] .md-k .ic{padding:7px 36px 7px 11px!important}
+html.mx[data-mxs=medrese] .md-k .md-mt{margin-top:4px!important;padding:1px 9px!important}
+html.mx[data-mxs=ihtisas] .alan{padding:8px 30px 8px 8px!important;gap:11px!important}
+html.mx[data-mxs=ihtisas] .alan .rk{width:54px!important;height:70px!important;padding:18px 3px 5px!important}
+html.mx[data-mxs=ihtisas] .alan .rk .ar{font-size:13px!important}
+html.mx[data-mxs=ihtisas] .alan .ic .dr{margin-top:3px!important;padding:1px 9px!important}
+html.mx[data-mxs=diraset] .ds-k{padding:8px 32px 8px 10px!important;gap:11px!important}
+html.mx[data-mxs=diraset] .ds-k .rk{width:54px!important;height:70px!important;padding:18px 4px 6px!important}
+html.mx[data-mxs=diraset] .ds-k .rk>span{font-size:13.5px!important}
+html.mx[data-mxs=diraset] .ds-k small{font-size:13px!important;margin-top:2px!important}
+html.mx[data-mxs=diraset] .ds-k em{font-size:12px!important;margin-top:4px!important;padding:1px 9px!important}
+html.mx[data-mxs=kadem] .km-s{padding:9px 12px!important}
+html.mx[data-mxs=kadem] .km-s .rz.mx-kemerli{width:40px!important;height:49px!important;font-size:11px!important}
+html.mx[data-mxs=diller] .ysec>a.mx-dil{padding:8px 11px!important}
+html.mx[data-mxs=diller] .mx-dil>.mx-rozet{width:40px!important;height:49px!important}
+html.mx[data-mxs=medrese] .md-k .ic b,html.mx[data-mxs=ihtisas] .alan .ic b,html.mx[data-mxs=diraset] .ds-k b,html.mx[data-mxs=kadem] .km-s .ic b{font-size:17px!important;line-height:1.22!important}
+html.mx[data-mxs=medrese] .md-k .ic small,html.mx[data-mxs=ihtisas] .alan .ic small{margin-top:1px!important;line-height:1.35!important}
+html.mx[data-mxs=medrese] .md-k .rk{font-size:11.5px!important;line-height:1.45!important}
+html.mx[data-mxs=ihtisas] .alan .rk .ar{font-size:11.5px!important;line-height:1.4!important}

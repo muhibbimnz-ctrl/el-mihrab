@@ -6,6 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Bölüm kartları küçüldü (28 Aralık 2026, sw v1215)
+- Medrese, İhtisas, Dirâset, Kadem ve Diller kartları biraz alçak: `mihrab-ui.css` sonundaki "Bölüm kartları biraz küçük" bloğu (`?v=16`).
+
 ## Sade bölüm sayfaları (28 Aralık 2026, sw v1214)
 - **Medrese, Dirâset, İhtisas, Kadem** ana sayfaları Diller gibi: başlık, tek satır, kartlar; Yarışma en altta. Medrese → Dirâset → İhtisas basamak yazısı, Kadem'in arama kutusu, denemeler listesi ve devam kartı kaldırıldı (denemeler ve sıradaki adım sınavın kendi sayfasında).
 - **Kaldığın yer penceresi**: `MX.devam(bölüm, ad, alt, adres)` (`mihrab-ui.js`); Medrese ve İhtisas'ta günde bir kez (`localStorage mihrab.devam.<bölüm>`).
