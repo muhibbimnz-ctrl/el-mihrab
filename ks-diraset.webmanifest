@@ -1,0 +1,36 @@
+{
+  "id": "./kisayol/diraset",
+  "name": "Dirâset — el-Mihrâb",
+  "short_name": "Dirâset",
+  "description": "Kur’an, hadis, fıkıh, siyer, ahlak ve akaid dersleri",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./diraset.html?k=ana",
+  "scope": "./diraset",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3ead4",
+  "theme_color": "#0e5a43",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "img/ks/diraset-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/diraset-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ks/diraset-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
