@@ -14,6 +14,14 @@ await p.evaluate(()=>{st.s=st.s||1;st.ay=[{numberInSurah:1,number:1,n:1},{number
 await p.tap('#aPlay');await p.waitForTimeout(200);o=await g();bak('duraklatınca oynatıcı kalır',o.gor,o);
 await p.tap('#aKpt');await p.waitForTimeout(300);o=await g();bak('× ile kapanır',!o.gor,o);
 await p.evaluate(()=>{playAyah(2)});await p.waitForTimeout(400);o=await g();bak('yeniden çalınca geri gelir',o.gor,o);await p.tap('#aKpt');await p.waitForTimeout(200);
-await p.tap('#hDinle');await p.waitForTimeout(1200);if(R)await p.screenshot({path:R+'/dinle.png'});
-o=await p.evaluate(()=>({ev:document.documentElement.classList.contains('mx-evde'),fat:/Fâtiha/.test(document.body.innerText)}));bak('Kur’an Dinle sûre listesini açar',o.fat,o);
+/* Vakit satırı bir yere götürmez; ezan vakti tek ekrandır (eski #vakit ekranı yok), Namaz menüsünden açılınca geri tuşu Namaz'a döner */
+await p.evaluate(()=>{const g=Array(31).fill({Fajr:'06:55',Sunrise:'08:27',Dhuhr:'13:16',Asr:'15:35',Maghrib:'17:56',Isha:'19:22',hicri:'19 Recep 1448'}),y={},d=new Date();for(let i=0;i<2;i++){const x=new Date(d.getFullYear(),d.getMonth()+i,1);y['d9879|'+x.getFullYear()+'-'+(x.getMonth()+1)]=g}localStorage.setItem('mihrab.loc',JSON.stringify({k:'d9879',ilce:'9879',sehir:'572',ulke:'2',name:'Tekirdağ',il:'Tekirdağ',ilceAd:'Tekirdağ'}));localStorage.setItem('mihrab.pt2',JSON.stringify(y));dispatchEvent(new Event('mihrab-konum'))});
+await p.waitForTimeout(300);await p.tap('.mx-vb');await p.waitForTimeout(400);
+o=await p.evaluate(()=>({ev:!document.getElementById('home').classList.contains('hide'),slv:!!document.getElementById('slv'),pen:!!document.querySelector('.vks,.mvs'),eski:!!document.getElementById('vakit'),yol:location.pathname+location.hash}));bak('vakit satırı bir yere götürmez, eski ekran yok',o.ev&&!o.slv&&!o.pen&&!o.eski&&!/namaz/.test(o.yol),o);
+await p.tap('#hNamaz');await p.waitForSelector('#nmVk');await p.waitForTimeout(400);await p.tap('#nmVk');await p.waitForSelector('#slv.ac');await p.waitForTimeout(400);if(R)await p.screenshot({path:R+'/ezan-namazdan.png'});
+await p.tap('#slv .e-mn');await p.waitForTimeout(300);await p.tap('#slv [data-k=dingun]');await p.waitForSelector('#slv .e-nf');if(R){await p.waitForTimeout(400);await p.screenshot({path:R+'/dingun.png'})}await p.goBack();await p.waitForTimeout(200);await p.goBack();await p.waitForTimeout(400);
+bak('geri: menü kapanır, ezan ekranı durur',await p.evaluate(()=>!!document.querySelector('#slv:not(.kapan)')));await p.goBack();await p.waitForTimeout(600);
+o=await p.evaluate(()=>({slv:!!document.getElementById('slv'),nm:!document.getElementById('namaz').classList.contains('hide')}));bak('geri: Namaz ekranına döner',!o.slv&&o.nm,o);
+await p.tap('#nmVk');await p.waitForSelector('#slv.ac');await p.tap('#slv .e-git');await p.waitForTimeout(600);o=await p.evaluate(()=>({slv:!!document.getElementById('slv'),nm:!document.getElementById('namaz').classList.contains('hide')}));bak('Geri dön düğmesi de Namaz’a döner',!o.slv&&o.nm,o);
+await p.evaluate(()=>showHome());await p.waitForTimeout(300);await p.tap('#hDinle');await p.waitForURL(/dinle/);await p.waitForSelector('.k-r');bak('Kur’an Dinle kendi sayfasını açar',true);
 bak('sayfa hatası yok',!hata.length,hata);console.log(bozuk+' bozuk');await b.close();s.close();process.exit(bozuk?1:0)})().catch(e=>{console.error(e);process.exit(1)});

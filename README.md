@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Kur’an Dinle ayrı sayfa, 72 okuyuş; eski Ezan Vakti ekranı kaldırıldı (28 Aralık 2026, sw v1218)
+- `dinle.html` + `dinle.js` + `kariler.js`: sûreler, kârîler (Türk hafızlar, Mekke ve Medine, Mısır, meşhur, öğretici, diğer kıraatler), hazır listeler, hatim, favoriler, uyku zamanlayıcısı, hız, tekrar, metin ve Elmalılı meali. Kayıt: `mihrab.dinle`. Kendi kısayolu: `ks-dinle.webmanifest`.
+- Sesler archive.org’daki kayıtlardan çalınır (sitede ses dosyası yok). Her kaydın dosya sayısı, süreleri ve herkese açık olduğu archive.org bilgisinden denetlendi. Bir kayıt kalkarsa `kariler.js`’teki `k` alanı değiştirilir (süreler `s`).
+- Mushaftaki âyet âyet dinleme (`RECITERS`, 17 okuyuş) olduğu gibi durur.
+- Eski `#vakit` ekranı ve stilleri silindi. Ezan vakti tek ekran: `salavat.js?v=18`; Namaz menüsü ve bildirimler `ezanEkrani()` ile onu açar, geri tuşu kapatır. Dinî günler Menü’ye taşındı. Ana ekrandaki vakit satırı yalnız gösterge, dokununca bir yere gitmez.
+- Sınama: `KOK=dist node tools/guvenlik/dinle-test.cjs` ve `oynatici-test.cjs`.
+
 ## Ana ekran ortalı, Kur’an Dinle kutusu, ezan ekranı el-Mihrâb renklerinde (28 Aralık 2026, sw v1217)
 - `mihrab-ui.css` sonu: başlık üç sütun (solda Ayarlar, ortada selam + amblem + ad, sağda İndir). Vakit satırı (`.mx-vb`) temanın koyu renginde: solda sıradaki vakit, sağda "3 sa 16 dk kaldı". Yer değişince hemen yenilenir.
 - Ana ekranda sekiz eşit kutu: `#hDinle` (Kur’an Dinle, `NA.dinle`) eklendi, Sesli Kitaplık öteki kutularla aynı oldu.

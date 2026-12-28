@@ -16,14 +16,14 @@
  if(!document.getElementById('home'))return;
  /* Ezan vakti ekranından bir bölüm açıldıysa (DON işareti) geri dönülünce bu ekran yeniden açılır:
     uygulama içi bölümlerde ana sayfa görününce, ayrı sayfalarda (kıble, kaza…) index.html yeniden yüklenince */
- /* Bilgisayarda (fare ile kullanılan, dokunmatik olmayan cihaz) bu ekran hiç açılmaz; doğrudan ana sayfa (eski hâli) gelir.
+ /* Bilgisayarda (fare ile kullanılan, dokunmatik olmayan cihaz) bu ekran kendiliğinden açılmaz (yalnız Namaz menüsünden); doğrudan ana sayfa (eski hâli) gelir.
     Telefon ve tablette (iPad dâhil) her açılışta görünmeye devam eder. */
  var MAS=(function(){try{var u=navigator.userAgent||'';if(/Android|iPhone|iPad|iPod|Mobi|Tablet|Silk|Kindle|PlayBook|BlackBerry|Opera Mini|IEMobile/i.test(u))return false;
   if(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)return false;return matchMedia('(pointer:fine)').matches&&matchMedia('(hover:hover)').matches}catch(e){return false}})();
  window.mihrabMasaustu=MAS;
- if(MAS){try{sessionStorage.removeItem('mihrab.slvDon')}catch(e){}return}
  var DON='mihrab.slvDon',ilk=false;
- try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash){sessionStorage.removeItem(DON);ilk=true}}
+ if(MAS)try{sessionStorage.removeItem(DON)}catch(e){}
+ else try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash){sessionStorage.removeItem(DON);ilk=true}}
   else if(!(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))){var r=document.referrer;if(!(r&&r.indexOf(location.origin)===0))ilk=true}
   if(ilk)sessionStorage.setItem('mihrab.salavat','1')}catch(e){}
  function donIsaret(){try{sessionStorage.setItem(DON,'1')}catch(e){}}
@@ -64,11 +64,11 @@
   return[{ad:'İşrak',z:g+M,c:n>=g+M&&n<o-M?'on':''},{ad:'İstivâ ker.',z:o-M,c:n>=o-M&&n<o?'ker':''},{ad:'İkindi ker.',z:a-M,c:n>=a-M&&n<a?'ker':''},{ad:'Teheccüd',z:th,c:n>=th&&n<im?'on':''}]}
 
  /* Hızlı erişim: anahtarlar index.html'deki Namaz menüsünün (NA) anahtarları; imsakiye bu ekranda açılır */
- var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['hatim','Hatim Takibi']]],
+ var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hatim','Hatim Takibi']]],
   ['İzle · Dinle',[['hutbe','Hutbe'],['vaaz','Vaazlar'],['canli','Canlı Yayın'],['sesli','Sesli Kitaplık']]],
   ['Gönül',[['ucaylar','Üç Aylar'],['delail','Delâil-i Hayrât'],['nasihat','Nasihatler'],['cami','Cami Bul']]]];
  var IKM='<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/>';
- function ikon(k){if(k==='imsakiye')return IKM;if(k==='vaaz')k='hutbe';try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
+ function ikon(k){if(k==='imsakiye')return IKM;if(k==='dingun')return IK.hilal;if(k==='vaaz')k='hutbe';try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
 
  var CSS='#slv{--z:var(--mx-bg,#F6F0E3);--k:var(--mx-kart,#FCF8EF);--i:var(--mx-ink,#25261F);--s:var(--mx-ink2,#4D4A3F);--c:var(--mx-cizgi,#E6D5AE);--y:var(--mx-koyu,#1E5A44);--a:var(--mx-koyuS,#E3EDE5);--g:#fff;--u:#a2391f;--v:var(--mx-altin,#B8924A);--d:var(--mx-desen,none);position:fixed;inset:0;z-index:2147483000;height:100vh;height:100dvh;overflow:hidden;color:var(--i);background:var(--z) var(--d);opacity:0;transition:opacity .28s;-webkit-tap-highlight-color:transparent}'+
   'html.slv-gece #slv{--v:#d9b86c;--d:none;--z:#121614;--k:#1b211e;--i:#f1f0ea;--s:#adb3ad;--c:#2b332f;--y:#d9b86c;--a:#262a22;--g:#17130a;--u:#f0a48c}'+
@@ -143,7 +143,8 @@
  function geceMi(){var g=J('mihrab.slvGece');try{return g==='oto'?matchMedia('(prefers-color-scheme:dark)').matches:!!g}catch(e){return false}}
  function geceUygula(){var g=geceMi();document.documentElement.classList.toggle('slv-gece',g);return g}
 
- function kur(){if(document.getElementById('slv'))return;window.__salavatAcik=1;loc=J('mihrab.loc');st=J('mihrab.pt2');
+ /* ic: uygulamanın içinden (Namaz menüsü, vakit bildirimi) açıldı → kapanınca altındaki ekrana dönülür, geri tuşu da kapatır */
+ function kur(ic){if(document.getElementById('slv'))return;window.__salavatAcik=1;loc=J('mihrab.loc');st=J('mihrab.pt2');
   var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);geceUygula();
   var d=document.createElement('div');d.id='slv';d.setAttribute('role','dialog');d.setAttribute('aria-label','Ezan vakti');
   d.innerHTML='<div class="e-ic">'+
@@ -152,7 +153,7 @@
     '<button type="button" class="e-mn" aria-label="Menü: Kur’an, kıble, zikir, imsakiye">'+sv(IK.mn)+'Menü</button></div>'+
    '<div class="e-yr"><button type="button" class="e-zl"></button><button type="button" class="e-sc"><b></b>'+sv(IK.ok,17)+'</button><button type="button" class="e-gc"></button></div>'+
    '<div class="e-hi"></div><div class="e-pl"></div><div class="e-ara"></div>'+
-   '<button class="e-git" type="button">El-Mihrâb’a Gir</button></div>'+
+   '<button class="e-git" type="button">'+(ic?'Geri dön':'El-Mihrâb’a Gir')+'</button></div>'+
    '<div class="e-mw" aria-hidden="true"><div class="e-mp" role="dialog" aria-label="Hızlı erişim"></div></div>';
   document.documentElement.classList.add('slv-acik');document.body.appendChild(d);requestAnimationFrame(function(){d.classList.add('ac')});
   var hi=d.querySelector('.e-hi'),pl=d.querySelector('.e-pl'),yb=d.querySelector('.e-sc b'),zl=d.querySelector('.e-zl'),gc=d.querySelector('.e-gc'),tm=0,imza='',bosN=0;
@@ -191,8 +192,12 @@
   addEventListener('mihrab-vakit',yenile);addEventListener('mihrab-konum',yenile);addEventListener('mihrab-slv',yenile);document.addEventListener('visibilitychange',gorunur);
   function kapa(){if(d.classList.contains('kapan'))return;clearTimeout(tm);d.classList.add('kapan');document.documentElement.classList.remove('slv-acik','slv-gece');window.__salavatAcik=0;
    removeEventListener('mihrab-vakit',yenile);removeEventListener('mihrab-konum',yenile);removeEventListener('mihrab-slv',yenile);document.removeEventListener('visibilitychange',gorunur);
-   try{if(window.showHome)showHome()}catch(e){}setTimeout(function(){d.remove();s.remove()},320)}
-  d.querySelector('.e-git').onclick=kapa;d.querySelector('.e-ay').onclick=ayar;d.querySelector('.e-sc').onclick=konum;
+   if(!ic)try{if(window.showHome)showHome()}catch(e){}setTimeout(function(){d.remove();s.remove()},320)}
+  var icG=0;if(ic)try{history.pushState({slve:1},'');icG=1}catch(e){}
+  function geriTus(e){if(!icG||mGec)return;if(!d.isConnected||d.classList.contains('kapan')){removeEventListener('popstate',geriTus,true);return}
+   e.stopImmediatePropagation();icG=0;removeEventListener('popstate',geriTus,true);var p=document.querySelector('.vks,.mvs');if(p)p.remove();kapa()}
+  if(ic)addEventListener('popstate',geriTus,true);
+  d.querySelector('.e-git').onclick=function(){if(icG)try{history.back();return}catch(e){}kapa()};d.querySelector('.e-ay').onclick=ayar;d.querySelector('.e-sc').onclick=konum;
   zl.onclick=function(){pencere(function(){vkAyarlar('bil')})};
   gc.onclick=function(){try{localStorage.setItem('mihrab.slvGece',geceMi()?'0':'1')}catch(e){}dugmeler()};
 
@@ -209,7 +214,7 @@
     '<button type="button" class="e-ns" hidden></button>'+
     MENU.map(function(G){return'<div class="e-mh">'+G[0]+'</div><div class="e-mg">'+G[1].map(function(x){return'<button type="button" data-k="'+x[0]+'"><i><svg viewBox="0 0 24 24">'+ikon(x[0])+'</svg></i>'+x[1]+'</button>'}).join('')+'</div>'}).join('');
    mp.querySelector('[data-x]').onclick=function(){menuKapa()};
-   [].forEach.call(mp.querySelectorAll('.e-mg button'),function(b){b.onclick=function(){var k=b.dataset.k;if(k==='imsakiye')return imsakiye();menudenAc(function(){ac2(k)})}});
+   [].forEach.call(mp.querySelectorAll('.e-mg button'),function(b){b.onclick=function(){var k=b.dataset.k;if(k==='imsakiye')return imsakiye();if(k==='dingun')return dinGun();menudenAc(function(){ac2(k)})}});
    function ac2(k){if(0);else if(k==='zikirmatik'&&window.Zikirmatik)Zikirmatik.ac();else if(k==='vaaz'){kapa();setTimeout(function(){donIsaret();location.href='vaaz.html'},60)}else bolumAc(k)}
    var N=mp.querySelector('.e-ns');N.onclick=function(){menudenAc(function(){bolumAc('nasihat')})};
    var yaz=function(x){N.innerHTML='<span class="e-et">Günün nasihati</span><q>'+esc(x.n)+'</q><small>'+(x.kim?'<em>'+esc(x.kim)+'</em> · ':'')+esc(x.k)+'</small>';N.hidden=false};
@@ -222,6 +227,13 @@
     (R.length?'<button type="button" class="e-nb" data-n>Nafile ve kerahat vakitleri <span aria-hidden="true">›</span></button>':'')+
     (R.length?'<table class="e-im"><thead><tr><th>Tarih</th>'+VK.map(function(v){return'<th>'+v[1]+'</th>'}).join('')+'</tr></thead><tbody>'+R.join('')+'</tbody></table>'+(R.length<30?'<p class="e-bos">Sonraki günler internet varken kendiliğinden iner.</p>':''):'<p class="e-bos">Önce konumunu seç; vakitler indirilince imsakiye burada görünür.</p>');
    mp.querySelector('[data-g]').onclick=izgara;var nb=mp.querySelector('[data-n]');if(nb)nb.onclick=nafileAc;mp.scrollTop=0}
+  function dinGun(){var bas='<div class="e-tu"></div><div class="e-mb"><b>Dinî Günler</b><button type="button" data-g>‹ Geri</button></div>',b=simdi(),bg=b.getFullYear()+'-'+p2(b.getMonth()+1)+'-'+p2(b.getDate());
+   function yaz(h){mp.innerHTML=bas+h;mp.querySelector('[data-g]').onclick=izgara;mp.scrollTop=0}
+   yaz('<p class="e-bos">Yükleniyor…</p>');
+   fetch('data/dinigunler.json').then(function(r){return r.json()}).then(function(j){if(!mp.querySelector('[data-g]')||mp.querySelector('.e-mb b').textContent!=='Dinî Günler')return;
+    var L=(j.gunler||[]).filter(function(g){return g[0]>=bg}).slice(0,12);
+    yaz(L.length?'<div class="e-nf">'+L.map(function(g){var t=new Date(g[0]+'T12:00'),n=Math.round((t-new Date(bg+'T12:00'))/864e5);return'<div class="'+(n?'':'on')+'"><span>'+esc(g[1])+'<small>'+t.getDate()+' '+AY[t.getMonth()]+' '+t.getFullYear()+' '+GN[t.getDay()]+'</small></span><b>'+(n===0?'Bugün':n===1?'Yarın':n+' gün')+'</b></div>'}).join('')+'</div><p class="e-bos">Kaynak: Diyanet İşleri Başkanlığı. Kandiller, belirtilen günün akşamı idrak edilir.</p>':'<p class="e-bos">Yeni yılın listesi henüz yayımlanmadı.</p>')
+   }).catch(function(){yaz('<p class="e-bos">İnternet gelince burada görünür.</p>')})}
   function nafileAc(){var D=durum(),A=['Güneşten 45 dakika sonra başlar','Öğleden önceki 45 dakika, namaz kılınmaz','Akşamdan önceki 45 dakika, yalnız o günün ikindisi kılınır','Gecenin son üçte biri, imsaka kadar'],N=['İşrak','İstivâ kerahati','İkindi kerahati','Teheccüd'];
    mp.innerHTML='<div class="e-tu"></div><div class="e-mb"><b>Nafile Vakitleri</b><button type="button" data-g>‹ Geri</button></div>'+
     (D?'<div class="e-nf">'+nafile(D).map(function(x,i){return'<div class="'+x.c+'"><span>'+N[i]+'<small>'+A[i]+'</small></span><b>'+hm(new Date(x.z))+'</b></div>'}).join('')+'</div><p class="e-bos">Rûmî tarih: '+rumi(D.n)+'</p>':'<p class="e-bos">Vakitler inince burada görünür.</p>');
@@ -231,8 +243,9 @@
   addEventListener('keydown',function k(e){if(e.key==='Escape'){if(!d.isConnected)return removeEventListener('keydown',k);if(document.querySelector('.vks,.mvs'))return;if(mw.classList.contains('ac'))return menuKapa();kapa();removeEventListener('keydown',k)}});
  }
  function izle(){var h=document.getElementById('home');if(!h)return;var acik=function(i){var e=document.getElementById(i);return e&&!e.classList.contains('hide')};
-  var mo=new MutationObserver(function(){try{if(sessionStorage.getItem(DON)==='1'&&acik('home')&&!acik('izle')&&!acik('vakit')&&!document.getElementById('slv')){sessionStorage.removeItem(DON);kur()}}catch(e){}});
-  ['home','izle','vakit'].forEach(function(i){var e=document.getElementById(i);if(e)mo.observe(e,{attributes:true,attributeFilter:['class']})})}
+  var mo=new MutationObserver(function(){try{if(sessionStorage.getItem(DON)==='1'&&acik('home')&&!acik('izle')&&!document.getElementById('slv')){sessionStorage.removeItem(DON);kur()}}catch(e){}});
+  ['home','izle'].forEach(function(i){var e=document.getElementById(i);if(e)mo.observe(e,{attributes:true,attributeFilter:['class']})})}
+ window.ezanEkrani=function(){kur(true)};
  function basla(){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',izle);else izle();if(ilk)kur();
   addEventListener('pageshow',function(e){try{if(e.persisted&&sessionStorage.getItem(DON)==='1'&&!document.getElementById('slv')){sessionStorage.removeItem(DON);kur()}}catch(x){}})}
  if(document.body)basla();else document.addEventListener('DOMContentLoaded',basla);

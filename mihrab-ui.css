@@ -302,42 +302,6 @@ html.mx #home .mh-dua{font-size:18px!important;white-space:nowrap}
 html.mx #home .mh-dua .mx-dal{width:40px}
 html.mx[data-mxs=diller] .mx-dil>.mx-rozet{width:62px!important;height:76px!important}
 
-/* ═════════════ EZAN VAKTİ (index #vakit) ═════════════ */
-html.mx #vakit{background:var(--mx-bg) var(--mx-desen)!important}
-html.mx #vakit .rd-h{background:var(--mx-bg)!important;border-bottom:1.5px solid var(--mx-altin2)!important}
-html.mx #vakit .rd-h b{font:700 26px/1.1 var(--mx-serif)!important;color:var(--mx-koyu)!important;flex:1;text-align:center}
-html.mx #vakit .rd-h .ib{color:var(--mx-koyu)!important}
-html.mx #vakit .vk-yer{background:var(--mx-kart)!important;border:1.5px solid var(--mx-cizgi)!important;border-radius:16px 16px 0 0!important;padding:12px 14px 6px!important;margin-top:6px}
-html.mx #vakit .vk-yer svg{stroke:var(--mx-koyu)!important}
-html.mx #vakit .vk-yer b{font:700 22px/1.15 var(--mx-sans)!important;color:var(--mx-koyu)!important}
-html.mx #vakit .vk-yer i{color:var(--mx-koyu)!important;border:1.5px solid var(--mx-altin2)!important;border-radius:20px!important;padding:5px 14px!important;background:var(--mx-kart)}
-html.mx #vakit .vk-tar{background:var(--mx-kart);border:1.5px solid var(--mx-cizgi);border-top:0;border-radius:0 0 16px 16px;padding:2px 14px 12px 46px;color:var(--mx-altinK)!important;font-size:14.5px;margin-bottom:14px}
-html.mx #vakit .vk-tar span{color:inherit!important}
-html.mx #vakit .vk-kart{position:relative;overflow:hidden;border-radius:18px!important;border:1.5px solid var(--mx-altin)!important;color:#F6EBD0!important;padding-bottom:16px!important;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120' preserveAspectRatio='xMidYMax slice'%3E%3Cg fill='%23161A33'%3E%3Cpath d='M0 120V96h20v-8h14v8h18V80h8v16h30V74h6v-6h4v6h6v22h20v-8c0-14 10-24 22-28V50h2l1-14 1 14h2v10c12 4 22 14 22 28v8h12V70l3-22 3 22v26h14v-8c0-8 6-14 12-16 6 2 12 8 12 16v8h12V66l3-24 3 24v30h22v-8h12v8h16V84h10v12h20V90h12v30z'/%3E%3C/g%3E%3Cg fill='%23F3C76A' fill-opacity='.55'%3E%3Crect x='150' y='92' width='3' height='5'/%3E%3Crect x='160' y='92' width='3' height='5'/%3E%3Crect x='170' y='92' width='3' height='5'/%3E%3Crect x='238' y='92' width='3' height='5'/%3E%3Crect x='248' y='92' width='3' height='5'/%3E%3C/g%3E%3C/svg%3E") center bottom/100% auto no-repeat,
- radial-gradient(60% 40% at 50% 100%,rgba(232,150,90,.55),transparent 70%),linear-gradient(180deg,#2A2E5C 0%,#4A3F70 55%,#7A5470 85%,#2A2848 100%)!important;box-shadow:0 12px 24px -14px rgba(30,20,60,.7)!important}
-html.mx #vakit .vk-kart *{position:relative}
-html.mx #vakit .vk-kk{color:#F2DDA8!important;font-size:16px!important}
-html.mx #vakit .vk-say{color:#F6E3B0!important;font:700 56px/1.05 var(--mx-serif)!important;text-shadow:0 2px 12px rgba(0,0,0,.4)}
-html.mx #vakit .vk-il{background:rgba(255,255,255,.18)!important;height:7px!important;border-radius:6px!important;margin:10px 18px!important}
-html.mx #vakit .vk-il i{background:linear-gradient(90deg,#E9C878,#F8E2A6)!important;border-radius:6px}
-html.mx #vakit .vk-ka{display:inline-block;margin-top:6px;padding:6px 16px;border-radius:22px;border:1px solid rgba(232,200,120,.55);background:rgba(20,18,40,.45);color:#F2DDA8!important;font-size:14.5px}
-html.mx #vakit .vk-ka b{color:#fff!important}
-html.mx #vakit .vk-l{border-top:0!important;display:flex;flex-direction:column;gap:9px;margin-top:16px!important}
-html.mx #vakit .vk-r{background:var(--mx-kart)!important;border:1.5px solid var(--mx-cizgi)!important;border-radius:14px!important;padding:12px 14px!important;box-shadow:0 4px 10px -8px rgba(90,64,20,.4)}
-html.mx #vakit .vk-r svg.vi{stroke:var(--mx-altin)!important;width:28px!important;height:28px!important}
-html.mx #vakit .vk-r .n{font:500 18px var(--mx-sans)!important;color:var(--mx-ink)!important}
-html.mx #vakit .vk-r b{font:700 24px var(--mx-sans)!important;color:var(--mx-koyu)!important}
-html.mx #vakit .vk-r.gec{opacity:1!important}
-html.mx #vakit .vk-r.gec .n,html.mx #vakit .vk-r.gec b{opacity:.6}
-html.mx #vakit .vk-r.sim{background:linear-gradient(90deg,var(--mx-koyu),var(--mx-koyu2))!important;border-color:var(--mx-altin)!important}
-html.mx #vakit .vk-r.sim .n,html.mx #vakit .vk-r.sim b{color:#FBF2DC!important}
-html.mx #vakit .vk-r.sim svg.vi{stroke:#F1D99B!important}
-html.mx #vakit .vk-r.sim .n small{background:#E8C878;color:var(--mx-koyu)!important;border-radius:12px;padding:2px 9px;margin-left:8px;font-weight:700;text-transform:uppercase;font-size:11.5px}
-html.mx #vakit .vk-zil{color:var(--mx-koyu)!important}
-html.mx #vakit .vk-r.sim .vk-zil{color:#F1D99B!important}
-html.mx #vakit .vk-ac{background:var(--mx-kart)!important;border:1.5px solid var(--mx-cizgi)!important;border-radius:14px!important}
-
 /* ═════════════ 3. tur: ANA SAYFA TEK EKRAN (kaymaz) ═════════════ */
 html.mx{--mx-altH:calc(62px + env(safe-area-inset-bottom,0px));--mx-oyH:0px}
 html.mx.mx-oyn{--mx-oyH:64px}
@@ -624,11 +588,10 @@ html.mx #home .mh-ust .mh-sat .mh-lg{grid-column:1;grid-row:2;align-self:center;
 html.mx #home .mh-ust .mh-sat .mx-ad-t b{grid-column:2;grid-row:2;align-self:center;font-size:clamp(25px,4vh,31px)!important;line-height:1.15!important}
 @media (min-width:700px){html.mx #home .mh-ust .mh-sat .mh-lg{width:48px!important;height:48px!important}html.mx #home .mh-ust .mh-sat .mx-ad-t b{font-size:38px!important}}
 /* Vakit satırı: temanın koyu renginde, beyaz yazı (güneşte de okunur) */
-html.mx #home .mx-vb{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;box-sizing:border-box;padding:6px 40px 6px 18px;border:0;border-radius:16px;background:var(--mx-koyu);box-shadow:none;color:#fff;font-size:17px;-webkit-font-smoothing:antialiased}
+html.mx #home .mx-vb{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;box-sizing:border-box;padding:6px 18px;border:0;border-radius:16px;background:var(--mx-koyu);box-shadow:none;color:#fff;font-size:17px;-webkit-font-smoothing:antialiased}
 html.mx #home .mx-vb::before,html.mx #home .mx-vb::after{display:none}
 html.mx #home .mx-vb b{color:#fff;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}html.mx #home .mx-vb b em{font-style:normal;color:#F1D99B;margin-left:7px}
 html.mx #home .mx-vb span{font-size:17px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
-html.mx #home .mx-vb .mx-ok{position:absolute;right:17px;top:50%;margin-top:-5px;border-color:#F1D99B}
 /* Sekiz eşit kutu */
 html.mx #home .hmgrid.hmgrid{grid-template-rows:repeat(4,minmax(0,1fr))!important}
 html.mx{--mx-oyH:0px}html.mx.mx-oyn{--mx-oyH:60px}

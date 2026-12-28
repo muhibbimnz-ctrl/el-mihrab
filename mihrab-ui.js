@@ -137,7 +137,7 @@ var B={};
 
 /* Ana ekran (index #home). index.html bunu ana betiğinden ÖNCE çağırır (MX.evHazirla): kutucuklar ve alt menü hemen görünür. */
 function kurulu(){try{return matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true||document.referrer.indexOf('android-app://')===0||sessionStorage.getItem('mihrab.uyg')==='1'}catch(e){return false}}
-function vbYaz(vb){var v=vakit(),h=(v?'<b>'+v.ad+'<em>'+v.s+'</em></b><span>'+sure(v.kal)+' kaldı</span>':'<b>Ezan vakti</b><span>'+((J('mihrab.loc')||{}).ilce?'Yükleniyor…':'Konumunu seç')+'</span>')+'<i class="mx-ok" aria-hidden="true"></i>';
+function vbYaz(vb){var v=vakit(),h=(v?'<b>'+v.ad+'<em>'+v.s+'</em></b><span>'+sure(v.kal)+' kaldı</span>':'<b>Ezan vakti</b><span>'+((J('mihrab.loc')||{}).ilce?'Yükleniyor…':'Konumunu seç')+'</span>');
  if(vb.__h!==h){vb.innerHTML=h;vb.__h=h}}
 /* Üst alan yerinde güncellenir (yeniden kurulmaz): selam yazısı ve sıradaki vakit */
 function ustTazele(){var u=$('#home .mh-ust');if(!u)return;var vb=u.querySelector('.mx-vb');if(vb)vbYaz(vb);
@@ -156,15 +156,16 @@ function evHazirla(){
    ip.onclick=function(e){if(window.mihrabIndir)window.mihrabIndir(e)};sat.insertBefore(ip,sat.querySelector('.mh-ay')||null);d.classList.add('mx-web')}
   if(dua&&!u.querySelector('.mx-ayrac'))dua.before(el('<div class="mx-ayrac" aria-hidden="true"></div>'));
   var oz=u.querySelector('.mh-oz');
-  var vb=el('<a class="mx-vb" href="index.html#namaz"></a>');vbYaz(vb);
-  vb.onclick=function(e){if(window.openNamaz){e.preventDefault();try{openNamaz()}catch(x){}}};
+  /* Yalnız gösterge: dokununca bir yere gitmez (yer hiç seçilmemişse yer seçme penceresi açılır) */
+  var vb=el('<div class="mx-vb"></div>');vbYaz(vb);
+  vb.onclick=function(){if(!J('mihrab.loc')&&typeof vkKonumSec==='function')vkKonumSec()};
   if(oz)oz.before(vb);else u.querySelector('.mh-in').appendChild(vb)}
  ustDuzen();var u0=$('#home .hm');if(u0)new MutationObserver(function(){ustDuzen()}).observe(u0,{childList:true,subtree:true});
  /* Kutucuklar: kemer rozet + alt yazı rozetleri */
  var TL={hNamaz:['#1E5A44','rahle','Namaz ve Kur’an','Vakitler, ezber, kıble, tilavet'],hStudy:['#55602E','kemer','Dirâset','Tefsir · Fıkıh · Hadis · Ahlak · Akaid','İlmî Çalışmalar'],
   hMedrese:['#1D5560','medrese','Medrese','Sarf · Nahiv · Kelime Kur’an','Klasik Müfredat'],hIhtisas:['#4B2E6B','kubbe','İhtisas','Belâgat · Tefsir · Hadis · Fıkıh','İlmî İhtisas'],
   hKadem:['#8A6A2A','kademe','Kadem','Diyanet sınavları · MBSTS · DHBT','Sınav Hazırlık'],hDiller:['#1D6A66','kure','Diller','Arapça · Farsça · İngilizce · Çocuk','Dil Akademisi'],
-  hDinle:['#7A3B2E','rahle','Kur’an Dinle','Sûre sûre, istediğin kârîden','Tilâvet'],hSesli:['#3E5A2E','kulaklik','Sesli Kitaplık','Kitaplar · Mütûn · Metinle dinle','Dinlemeye Başla']};
+  hDinle:['#7A3B2E','rahle','Kur’an Dinle','72 okuyuş, sûre sûre','Tilâvet'],hSesli:['#3E5A2E','kulaklik','Sesli Kitaplık','Kitaplar · Mütûn · Metinle dinle','Dinlemeye Başla']};
  Object.keys(TL).forEach(function(id){var b=document.getElementById(id);if(!b||b.querySelector('.mx-rozet'))return;var x=TL[id];
   var sv=b.querySelector('svg');if(sv)sv.remove();
   b.insertBefore(el(rozet(x[0],x[1])),b.firstChild);
@@ -250,6 +251,9 @@ B.ihtisas=function(){
 B.diraset=function(){var m=$('#m');if(m&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';
   h.querySelector('.mx-sag').innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';h.querySelector('.mx-sag').firstChild.onclick=function(){if(window.Nasil)Nasil.ac('diraset')};m.before(h)}
  altMenu('','diraset')};
+
+/* Kur'an Dinle */
+B.dinle=function(){var m=$('#m');if(!m||$('#mxUst'))return;var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';m.before(h)};
 
 /* Kadem */
 B.kadem=function(){
