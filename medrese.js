@@ -1243,3 +1243,5 @@ try{ const S = LS.get('medrese.srs', {}), k = Object.keys(S).filter(x => x.start
 /* tema: el-Mihrâb ayarlarından */
 try{ const st = JSON.parse(localStorage.getItem('beyan2.set') || '{}'); if(st.theme && st.theme !== 'parsomen') document.documentElement.dataset.theme = st.theme }catch(e){}
 guvenliRoute();
+/* üst çubuk ilk çizimle birlikte gelsin, sayfa aşağı kaymasın (mihrab-ui.js) */
+if(window.MX && MX.basla) MX.basla();
