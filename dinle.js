@@ -1,9 +1,10 @@
 /* Kur'an Dinle (dinle.html). Kârî listesi: kariler.js (KARILER). Sesler archive.org'daki sûre (ya da cüz) dosyalarından çalınır.
    Kayıt: localStorage "mihrab.dinle" → {k:kârî, son:{k,n,t,l}, fk:[kârî], fs:[sûre], hat:{s:{n,t},c:{n,t}}, hiz}
    cl: çalışılan yerler {s, y:{sûre: âyet}}, tk: kullanıcının düzelttiği takip noktaları, ez: son ezber ayarı.
+   hat2, boy, yz: Ayarlar sekmesi (mushaf hattı, yazı boyutu, yazım).
    Metin takibi: data/dinle/<kârî>.json (kesin; [giriş, âyet süreleri] saniyenin onda biri, 36'lık; 0 = o sûrede kesin veri yok),
    data/dinle/ortak.json (yaklaşık; giriş + her âyetin sûredeki payı, yüz binde). Ezber sesleri everyayah.com'un âyet âyet dosyalarıdır (kariler.js "a").
-   Metin ve meal sitenin kendi verisi: data/q/quran-uthmani, data/q/tr.yazir. */
+   Metin ve meal sitenin kendi verisi: data/q/quran-uthmani, data/q/quran-simple, data/q/tr.yazir. */
 (function(){
 'use strict';
 var AD="Fâtiha|Bakara|Âl-i İmrân|Nisâ|Mâide|En‘âm|A‘râf|Enfâl|Tevbe|Yûnus|Hûd|Yûsuf|Ra‘d|İbrâhîm|Hicr|Nahl|İsrâ|Kehf|Meryem|Tâhâ|Enbiyâ|Hac|Mü’minûn|Nûr|Furkân|Şuarâ|Neml|Kasas|Ankebût|Rûm|Lokmân|Secde|Ahzâb|Sebe’|Fâtır|Yâsîn|Sâffât|Sâd|Zümer|Mü’min|Fussilet|Şûrâ|Zuhruf|Duhân|Câsiye|Ahkâf|Muhammed|Fetih|Hucurât|Kâf|Zâriyât|Tûr|Necm|Kamer|Rahmân|Vâkıa|Hadîd|Mücâdele|Haşr|Mümtehine|Saf|Cum‘a|Münâfikûn|Tegâbün|Talâk|Tahrîm|Mülk|Kalem|Hâkka|Meâric|Nûh|Cin|Müzzemmil|Müddessir|Kıyâme|İnsân|Mürselât|Nebe’|Nâziât|Abese|Tekvîr|İnfitâr|Mutaffifîn|İnşikâk|Bürûc|Târık|A‘lâ|Gâşiye|Fecr|Beled|Şems|Leyl|Duhâ|İnşirâh|Tîn|Alak|Kadir|Beyyine|Zilzâl|Âdiyât|Kâria|Tekâsür|Asr|Hümeze|Fîl|Kureyş|Mâûn|Kevser|Kâfirûn|Nasr|Tebbet|İhlâs|Felak|Nâs".split('|');
@@ -101,6 +102,32 @@ function kariListe(){var q=duz(aK.trim()),L=KARILER.filter(function(k){return(gr
  if(grp!=='hep'||q)return'<div class="k-l">'+L.map(kariSatir).join('')+'</div>';
  return GR.slice(2).map(function(g){return'<h2 class="k-bas">'+g[1]+'</h2><div class="k-l">'+L.filter(function(k){return k.g===g[0]}).map(kariSatir).join('')+'</div>'}).join('')}
 function resimler(){return'<details class="k-kay"><summary>Resimlerin kaynağı</summary><p>Resimler Wikimedia Commons’tan alındı, kırpılıp küçültüldü.</p><ul>'+Object.keys(RESIM).map(function(i){var x=RESIM[i];return'<li><a href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(x[0])+'" target="_blank" rel="noopener">'+esc(K[i].ad.replace(/ \(.*/,''))+'</a>: '+esc(x[1])+', '+(x[3]?'<a href="'+x[3]+'" target="_blank" rel="noopener">'+esc(x[2])+'</a>':esc(x[2]))+'</li>'}).join('')+'</ul></details>'}
+/* ——— Ayarlar: Kur'an hattı, yazı boyutu, yazım (Metin, Ezber ve Çalış'taki âyetlerde geçerli) ———
+   HAT: [kimlik, ad, açıklama, CSS yazı tipi, Google Fonts adı, boy çarpanı]. Kayıt: hat2, boy, yz. İlk açılışta Kur'ân-ı Kerîm bölümünün ayarı (beyan2.set) alınır. */
+var HAT=[['amiriq','Klasik mushaf nesihi','Amiri Quran','"Amiri Quran"','',1],['medine','Medine Mushafı','Kral Fehd Mushaf Kurumu','"KFGQPC Hafs 18"','',1.04],['sch','İri harekeli','Scheherazade','"Scheherazade New"','Scheherazade+New',1.08],['noto','Sade nesih','Noto Naskh','"Noto Naskh Arabic"','Noto+Naskh+Arabic',.94],['amiri','Bulak nesihi','Amiri','Amiri','',1],['harm','Kalın çizgili','Harmattan','Harmattan','Harmattan',1.12],['lateef','İnce ve sık','Lateef','Lateef','Lateef',1.3]];
+var BOY=[22,46],medOk=0,medP=null,hatK={};
+function hat(id){return HAT.filter(function(h){return h[0]===id})[0]||HAT[0]}
+(function(){var m={};try{m=JSON.parse(localStorage.getItem('beyan2.set')||'{}')||{}}catch(e){}
+ if(!S.hat2)S.hat2=({"'KFGQPC Hafs'":'medine',"'Scheherazade New'":'sch',"'Noto Naskh Arabic'":'noto',"'Amiri'":'amiri'})[m.font]||'amiriq';
+ if(S.yz!=='simple'&&S.yz!=='uthmani')S.yz=m.script==='simple'?'simple':'uthmani';S.boy=Math.min(BOY[1],Math.max(BOY[0],+S.boy||27))})();
+function hatIndir(h){if(h[0]==='medine'){if(!medP)medP=new FontFace('KFGQPC Hafs 18','url(https://verses.quran.com/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.woff2)').load().then(function(f){document.fonts.add(f);medOk=1;return 1},function(){medP=null;return 0});return medP}
+ if(h[4]&&!hatK[h[0]]){hatK[h[0]]=1;var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+h[4]+'&display=swap';l.onerror=function(){hatK[h[0]]=0};document.head.appendChild(l)}
+ return Promise.resolve(1)}
+/* Metnimizde tenvin + küçük mim, birleşik (idgam/ihfâ) tenvini ya da iklâbı bildirir. Yazı tipleri bunu Unicode'daki açık tenvinle bekler; harf ve hareke değişmez.
+   Medine hattı sükûn, küçük yuvarlak ve açık tenvin için kendi işaretlerini kullanır; yazı tipi inmeden o yazıma geçilmez. */
+var TN={'\u064b\u06ed':'\u08f0','\u064c\u06ed':'\u08f1','\u064d\u06e2':'\u08f2','\u064b\u06e2':'\u064e\u06e2','\u064c\u06e2':'\u064f\u06e2','\u064d\u06ed':'\u0650\u06ed'},MD={'\u0652':'\u06e1','\u06df':'\u0652','\u08f0':'\u0657','\u08f1':'\u065e','\u08f2':'\u0656'};
+function yaz2(t,md){t=t.replace(/[\u064b-\u064d][\u06e2\u06ed]/g,function(x){return TN[x]||x});return md?t.replace(/[\u0652\u06df\u08f0-\u08f2]/g,function(x){return MD[x]}):t}
+function ay(t){return esc(yaz2(t,S.hat2==='medine'&&medOk))}
+function hatUygula(){var h=hat(S.hat2),r=document.documentElement.style,md=h[0]==='medine'&&!medOk;r.setProperty('--kf',md?HAT[0][3]:h[3]);r.setProperty('--ko',S.boy/27*(md?1:h[5]))}
+function hatSec(id){S.hat2=id;kaydet();hatUygula();return hatIndir(hat(id)).then(function(o){if(S.hat2!==id)return 1;hatUygula();
+ if(Mt&&cal)metinYukle();if(cs)csCiz();if(ez){$('.e-me',ez.w).dataset.h='';ezCiz()}if(sek==='ayar'){ayarHat();ayarOrn()}return o})}
+var ORN='أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ';
+function ayarOrn(){var e=$('#ic .h-o');if(e)e.innerHTML=ay(ORN)}
+function ayarHat(){var e=$('#ic .h-l');if(!e)return;e.innerHTML=HAT.map(function(h){var on=h[0]===S.hat2,y=h[0]==='medine'&&!medOk;return'<button type="button" role="radio" aria-checked="'+on+'" data-hat="'+h[0]+'"'+(on?' class="on"':'')+'><span><b>'+h[1]+'</b><small>'+h[2]+'</small></span>'+(y?'':'<span class="o" lang="ar" dir="rtl" style="font-family:'+esc(h[3])+',\'Amiri Quran\',serif;font-size:'+Math.round(23*h[5])+'px">'+esc(yaz2(ORN.split(' ').slice(1,3).join(' '),h[0]==='medine'))+'</span>')+'</button>'}).join('')}
+function ayarlar(){$('#ic').innerHTML='<h2 class="k-bas">Mushaf hattı</h2><div class="h-l" role="radiogroup" aria-label="Mushaf hattı"></div><h2 class="k-bas">Yazı boyutu</h2><div class="h-b"><p class="h-o" lang="ar" dir="rtl"></p><input type="range" min="'+BOY[0]+'" max="'+BOY[1]+'" value="'+S.boy+'" aria-label="Âyet yazısının boyutu"></div><h2 class="k-bas">Yazım</h2>'+
+ '<div class="e-s h-y">'+[['uthmani','Mushaf yazımı'],['simple','Kolay okunur']].map(function(x){return'<button type="button" data-yz="'+x[0]+'" aria-pressed="'+(S.yz===x[0])+'"'+(S.yz===x[0]?' class="on"':'')+'>'+x[1]+'</button>'}).join('')+'</div><p class="k-not">Hat ve boyut Metin, Ezber ve Çalış’taki âyetlerde, yazım Metin ve Ezber’de geçerlidir.</p>';
+ ayarHat();ayarOrn();HAT.forEach(function(h){hatIndir(h).then(function(){if(h[0]==='medine'&&sek==='ayar'){hatUygula();ayarHat();ayarOrn()}})});
+ $('.h-b input').oninput=function(){S.boy=+this.value;hatUygula();kaydet()}}
 function topla(k,L){return L.reduce(function(a,n){return a+k.sn[n-1]},0)}
 function listeler(){var k=sec(),c=k.c?'c':'s',h=S.hat[c],N=k.sn.length,T=topla(k,ara(1,N)),y=h?Math.round(100*(topla(k,ara(1,h.n-1))+Math.min(h.t||0,k.sn[h.n-1]))/T):0;
  var sat=function(i,ad,alt,ek){return'<div class="k-r"><button type="button" class="a" data-l="'+i+'"><span class="ad"><b>'+ad+'</b><small>'+alt+'</small>'+(ek||'')+'</span><span class="no">'+IK.oy+'</span></button></div>'};
@@ -111,6 +138,7 @@ function listeler(){var k=sec(),c=k.c?'c':'s',h=S.hat[c],N=k.sn.length,T=topla(k
  return h1+'<h2 class="k-bas">Hazır listeler</h2><div class="k-l">'+(fv.length?sat('f','Favori sûrelerim',fv.length+' sûre · '+sure(topla(k,fv))):'')+LISTE.map(function(l,i){return sat(i,l[0],(l[1].length>5?l[1].length+' sûre: '+AD[l[1][0]-1]+' – '+AD[l[1][l[1].length-1]-1]:l[1].map(function(n){return AD[n-1]}).join(', '))+' · '+sure(topla(k,l[1])))}).join('')+'</div>'+(fv.length?'':'<p class="k-not">Sûrelerin yanındaki kalbe dokunursan kendi listen de burada olur.</p>')}
 function icerik(tam){var I=$('#ic');ust();
  if(sek==='liste'){I.innerHTML=listeler();return}
+ if(sek==='ayar'){if(I.dataset.s!=='ayar'){I.dataset.s='ayar';ayarlar()}return}
  if(sek==='calis'&&I.dataset.s!=='calis'){I.dataset.s='calis';I.innerHTML='<div class="us"></div><input class="k-ara" type="search" placeholder="Çalışacağın sûreyi ara" aria-label="Çalışacağın sûreyi ara"><div class="lst"></div>';var ca=$('.k-ara',I);ca.value=aS;ca.oninput=function(){aS=ca.value;lst()}}
  if(sek==='calis'){calUst();lst();return}
  if(tam||I.dataset.s!==sek+(sec().c||'')){I.dataset.s=sek+(sec().c||'');
@@ -127,6 +155,8 @@ function cevir(L,x){var i=L.indexOf(x);if(i<0)L.push(x);else L.splice(i,1);kayde
 /* Kârî değişince çalan sûre yeni kârî ile baştan başlar (sûre/cüz türü aynıysa) */
 function kariSec(id){var k=K[id];S.k=id;kaydet();if(cal&&cal.k!==k&&!!cal.k.c===!!k.c)basla(k,cal.n,{L:cal.L,l:cal.l,hat:cal.hat,dur:A.paused});else sekme('sure')}
 $('#ic').onclick=function(e){var b=e.target.closest('button');if(!b)return;var x=b.dataset,k=sec();
+ if(x.hat){hatSec(x.hat).then(function(o){if(!o)bilgi('Bu hat inmedi. İnternet bağlantını kontrol et.')});ayarHat();ayarOrn();return}
+ if(x.yz){S.yz=x.yz;kaydet();$$('.h-y button').forEach(function(z){z.classList.toggle('on',z===b);z.setAttribute('aria-pressed',z===b)});return}
  if(x.n){var n=+x.n;if(cal&&cal.k===k&&cal.n===n){tamAc();return}basla(k,n);return}
  if(x.f){b.classList.toggle('on',cevir(S.fs,+x.f));return}
  if(x.fk){b.classList.toggle('on',cevir(S.fk,x.fk));if(grp==='fav')lst();return}
@@ -192,11 +222,11 @@ function metinAc(){if(!cal||cal.k.c||Mt)return;Mt=document.createElement('div');
   if(Zv.k){A.currentTime=Zv.b[a]+.05;if(A.paused)oyDur()}else{if(cal.t0||!(A.currentTime>0))return;duzelt(Zv,a,Math.max(0,A.currentTime-.6));bilgi('Tamam, takip buradan devam ediyor.')}mSon=-9;takip()};
  katAc(function(){Mt.remove();Mt=null;Zv=null;metinAcik=false;uyanik(0);if(C){C.classList.remove('ust');C.hidden=!!Tm}});metinYukle()}
 /* sûre metni: başa eklenmiş besmele ayrılır */
-function metin(n){return Promise.all([veri('data/q/quran-uthmani/'+n+'.json'),veri('data/q/tr.yazir/'+n+'.json')]).then(function(J){var bs='',L=J[0].a.map(function(a,i){var t=a.t;if(!i&&n!==1&&n!==9){var w=t.split(' ');bs=w.slice(0,4).join(' ');t=w.slice(4).join(' ')}return{n:a.n,t:t,m:J[1].a[i].t}});return{bs:bs,L:L}})}
+function metin(n){return Promise.all([veri('data/q/quran-'+S.yz+'/'+n+'.json'),veri('data/q/tr.yazir/'+n+'.json')]).then(function(J){var bs='',L=J[0].a.map(function(a,i){var t=a.t;if(!i&&n!==1&&n!==9){var w=t.split(' ');bs=w.slice(0,4).join(' ');t=w.slice(4).join(' ')}return{n:a.n,t:t,m:J[1].a[i].t}});return{bs:bs,L:L}})}
 function no(n){return'<span class="n">﴿'+String(n).replace(/\d/g,function(d){return'٠١٢٣٤٥٦٧٨٩'[d]})+'﴾</span>'}
 function metinYukle(){if(!Mt)return;var k=cal.k,n=cal.n,s=++mNo;Zv=null;mSon=-9;mEl=0;var B='<div class="o-m"><div class="o-u"><button type="button" data-in aria-label="Geri">'+IK.asagi+'</button><span>'+AD[n-1]+' Sûresi</span><i style="width:28px"></i></div>';
  Mt.innerHTML=B+'<p class="k-bos">Yükleniyor…</p></div>';Mt.scrollTop=0;
- metin(n).then(function(J){if(!Mt||s!==mNo)return;Mt.innerHTML=B+'<p class="k-not" id="tn"></p>'+(J.bs?'<p class="q bs" lang="ar">'+esc(J.bs)+'</p>':'')+J.L.map(function(a,i){return'<div data-a="'+i+'"><p class="q" lang="ar">'+esc(a.t)+' '+no(a.n)+'</p><p><span class="n">'+a.n+'.</span> '+esc(a.m)+'</p><button type="button" class="m-c" data-cl="'+(i+1)+'">Bu âyeti çalış</button></div>'}).join('')+'<p class="k-not">Meal: Elmalılı M. Hamdi Yazır</p></div>';
+ metin(n).then(function(J){if(!Mt||s!==mNo)return;Mt.innerHTML=B+'<p class="k-not" id="tn"></p>'+(J.bs?'<p class="q bs" lang="ar">'+ay(J.bs)+'</p>':'')+J.L.map(function(a,i){return'<div data-a="'+i+'"><p class="q" lang="ar">'+ay(a.t)+' '+no(a.n)+'</p><p><span class="n">'+a.n+'.</span> '+esc(a.m)+'</p><button type="button" class="m-c" data-cl="'+(i+1)+'">Bu âyeti çalış</button></div>'}).join('')+'<p class="k-not">Meal: Elmalılı M. Hamdi Yazır</p></div>';
   return zamanlar(k,n).then(function(z){if(!Mt||s!==mNo)return;Zv=z;$('#tn').textContent=z.k?'Bir âyete dokunursan okuyuş oradan devam eder.':'Bu kayıtta takip yaklaşıktır. Kayarsa o an okunan âyete dokun, düzelir.';takip(1)},function(){})})
  .catch(function(){if(Mt&&s===mNo)Mt.innerHTML=B+'<p class="k-bos">Metin açılamadı. İnternet bağlantını kontrol et.</p></div>'})}
 
@@ -232,7 +262,7 @@ function ezCal(){clearTimeout(ez.bek);ez.bek=0;ez.sira=0;ez.dur=0;var u=ezAdres(
 function ezIleri(){if(!ez)return;var q=ez.q;if(ez.t<q.t)ez.t++;else{ez.t=1;if(ez.n<q.b)ez.n++;else if(q.d===99||ez.d<q.d){ez.d++;ez.n=q.a}else{ez.n=q.a;ez.d=1;ez.dur=1;ezCiz();bilgi('Bitti. Allah hıfzını kolaylaştırsın.');return}}ezCal()}
 function ezGit(y){if(!ez)return;var q=ez.q;ez.t=1;ez.n=Math.min(q.b,Math.max(q.a,ez.n+y));ezCal()}
 function ezDur(v){if(!ez)return;if(v){clearTimeout(ez.bek);ez.bek=0;ez.dur=1;ez.au.pause();ezCiz()}else if(ez.sira||ez.au.ended||ez.au.error||!ez.au.src){if(ez.sira){ez.sira=0;ez.dur=0;ezIleri()}else ezCal()}else{ez.dur=0;var p=ez.au.play();if(p&&p.catch)p.catch(function(){});ezCiz()}}
-function ezCiz(){var w=ez.w,q=ez.q,x=ez.L&&ez.L[ez.n-1],m=$('.e-me',w),h=ez.gz?'<p class="e-gz">Metin gizli. Ezberinden takip et.</p>':x?'<p class="q" lang="ar">'+esc(x.t)+' '+no(x.n)+'</p><p>'+esc(x.m)+'</p>':'';if(m.dataset.h!==ez.n+'/'+ez.gz+'/'+!!x){m.dataset.h=ez.n+'/'+ez.gz+'/'+!!x;m.innerHTML=h;m.scrollTop=0}
+function ezCiz(){var w=ez.w,q=ez.q,x=ez.L&&ez.L[ez.n-1],m=$('.e-me',w),h=ez.gz?'<p class="e-gz">Metin gizli. Ezberinden takip et.</p>':x?'<p class="q" lang="ar">'+ay(x.t)+' '+no(x.n)+'</p><p>'+esc(x.m)+'</p>':'';if(m.dataset.h!==ez.n+'/'+ez.gz+'/'+!!x){m.dataset.h=ez.n+'/'+ez.gz+'/'+!!x;m.innerHTML=h;m.scrollTop=0}
  $('.e-du',w).innerHTML=(ez.sira?'<b>Sıra sende, oku</b>':'<b>'+ez.n+'. âyet</b>')+'<span>'+(q.t>1?'Tekrar '+ez.t+' / '+q.t:'')+(q.t>1&&q.d>1?' · ':'')+(q.d>1?'Tur '+ez.d+(q.d===99?'':' / '+q.d):'')+'</span>';
  var b=$('.p',w),e=ez.dur?'Çal':'Durdur';b.innerHTML=ez.dur?IK.oy:IK.dur;b.setAttribute('aria-label',e);$('[data-gz] em',w).textContent=ez.gz?'Metni göster':'Metni gizle';$('[data-gz]',w).classList.toggle('on',!!ez.gz);$('[data-hz] em',w).textContent='Hız '+String(ez.hz||1).replace('.',',')+'×'}
 /* ——— Çalış: âyeti dinle; meal, kelime, sarf, nahiv ——— */
@@ -266,15 +296,15 @@ function csSekme(x){var d=function(s){return s==='sarf'||s==='irab'};if(d(x)&&!d
 function csCiz(yeni){var c=cs,w=c.w,a=c.a,k=$('.c-k',w);if(!c.kk)return;var W=c.kk[a-1].w,der=cSek==='sarf'||cSek==='irab';
  if(yeni){$('.c-s',w).value=a;$('[data-onc]',w).disabled=a<2;$('[data-son]',w).disabled=a>=c.kk.length;$('.c-al span',w).textContent=a+' / '+c.kk.length;var y=S.cl?S.cl.y:{};y[c.s]=a;S.cl={s:c.s,y:y};kaydet()}
  if(yeni)setTimeout(function(){if(cs!==c||c.a!==a||navigator.connection&&navigator.connection.saveData)return;vahiy().then(function(V){return V.ayet(c.s,a,W)}).catch(function(){});if(a<c.kk.length){c.on=c.on||new Audio();c.on.preload='auto';c.on.src=csAdres(a+1)}},900);
- $('.c-a',w).innerHTML=W.map(function(x,i){return'<button type="button" data-kw="'+i+'"'+(der&&i===c.kw?' class="on"':'')+'>'+esc(x[0])+'</button>'}).join(' ')+' '+no(a);
+ $('.c-a',w).innerHTML=W.map(function(x,i){return'<button type="button" data-kw="'+i+'"'+(der&&i===c.kw?' class="on"':'')+'>'+ay(x[0])+'</button>'}).join(' ')+' '+no(a);
  $$('[data-cb]',w).forEach(function(b){var o=b.dataset.cb===cSek;b.classList.toggle('on',o);b.setAttribute('aria-selected',o)});csDug();var s=++c.no;
  if(cSek==='meal'){k.innerHTML='<p class="c-m">'+esc(c.me[a-1].t)+'</p><p class="k-not">Meal: Elmalılı M. Hamdi Yazır</p>';return}
- if(cSek==='kelime'){k.innerHTML='<div class="k-l">'+W.map(function(x,i){return'<div class="k-r"><button type="button" class="a" data-kw="'+i+'"><span class="ad"><b>'+esc(x[3])+'</b><small>'+esc(x[1])+'</small></span><span class="ar" lang="ar" dir="rtl">'+esc(x[0])+'</span></button></div>'}).join('')+'</div><p class="k-not">Kelimeye dokun, sarfı ve nahvi açılsın.</p>';return}
- c.kw=Math.min(c.kw,W.length-1);var x=W[c.kw],bas='<div class="c-kb"><button type="button" data-kw="'+(c.kw+1)+'"'+(c.kw>=W.length-1?' disabled':'')+' aria-label="Sonraki kelime">'+IK.asagi+'</button><div><b lang="ar" dir="rtl">'+esc(x[0])+'</b><small>'+esc(x[3])+' · '+(c.kw+1)+' / '+W.length+'</small></div><button type="button" data-kw="'+(c.kw-1)+'"'+(c.kw<1?' disabled':'')+' aria-label="Önceki kelime">'+IK.asagi+'</button></div>';
+ if(cSek==='kelime'){k.innerHTML='<div class="k-l">'+W.map(function(x,i){return'<div class="k-r"><button type="button" class="a" data-kw="'+i+'"><span class="ad"><b>'+esc(x[3])+'</b><small>'+esc(x[1])+'</small></span><span class="ar" lang="ar" dir="rtl">'+ay(x[0])+'</span></button></div>'}).join('')+'</div><p class="k-not">Kelimeye dokun, sarfı ve nahvi açılsın.</p>';return}
+ c.kw=Math.min(c.kw,W.length-1);var x=W[c.kw],bas='<div class="c-kb"><button type="button" data-kw="'+(c.kw+1)+'"'+(c.kw>=W.length-1?' disabled':'')+' aria-label="Sonraki kelime">'+IK.asagi+'</button><div><b lang="ar" dir="rtl">'+ay(x[0])+'</b><small>'+esc(x[3])+' · '+(c.kw+1)+' / '+W.length+'</small></div><button type="button" data-kw="'+(c.kw-1)+'"'+(c.kw<1?' disabled':'')+' aria-label="Önceki kelime">'+IK.asagi+'</button></div>';
  k.innerHTML=bas+'<p class="k-bos">Yükleniyor…</p>';
  vahiy().then(function(V){return V.ayet(c.s,a,W).then(function(R){if(cs!==c||s!==c.no)return;var r=R[c.kw],t=r&&r[cSek==='sarf'?3:1];k.innerHTML=bas+(t?'<div class="c-v" lang="ar" dir="rtl">'+V.bicim(t)+'</div><p class="k-not">Kaynak: Vahiy (Merkezü Tefsîr), Arapça metin aynen.</p>':'<p class="k-bos">Bu kelime için bilgi yok.</p>')})}).catch(function(){if(cs===c&&s===c.no)k.innerHTML=bas+'<p class="k-bos">Bilgi alınamadı. İnternet bağlantını kontrol et.<br><button type="button" class="c-yn" data-kw="'+c.kw+'">Yeniden dene</button></p>'})}
 if(window.mihrabSes)mihrabSes.al('dinle',function(r,oyna){var k=K[r.k];if(!k||!Array.isArray(r.L)||!r.L[r.i]||ez||cs)return;tekrar=!!r.tek;uyku=r.uyku>Date.now()?r.uyku:0;uykuSon=!!r.uykuSon;
  if(oyna)basla(k,r.L[r.i],{L:r.L,l:r.l,hat:r.hat,t:r.t});else if(cal)basla(k,r.L[r.i],{L:r.L,l:r.l,hat:r.hat,t:r.t,dur:true});
  else{S.son={k:k.id,n:r.L[r.i],t:Math.floor(r.t),l:r.l,L:r.l&&!r.hat?r.L:undefined,hat:r.hat?1:undefined};if(r.hat)S.hat[k.c?'c':'s']={n:r.L[r.i],t:Math.floor(r.t)};kaydet();icerik()}});
-icerik();if(S.son)setTimeout(function(){if(!cal&&S.son)isit(K[S.son.k],S.son.n)},2500);
+hatUygula();if(S.hat2!=='amiriq')hatSec(S.hat2);icerik();if(S.son)setTimeout(function(){if(!cal&&S.son)isit(K[S.son.k],S.son.n)},2500);
 })();

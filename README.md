@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Kur’an Dinle › Ayarlar: mushaf hattı, yazı boyutu, yazım (28 Aralık 2026, sw v1232)
+- Beşinci sekme **Ayarlar**: 7 hat (Amiri Quran, Medine Mushafı, Scheherazade, Noto Naskh, Amiri, Harmattan, Lateef), boyut, mushaf yazımı ya da kolay okunur yazım. Kayıt `mihrab.dinle` içinde `hat2`, `boy`, `yz`; ilk açılışta Kur’ân-ı Kerîm bölümünün ayarı alınır.
+- `yaz2()`: metindeki “tenvin + küçük mim” kodlaması açık tenvine ya da iklâba çevrilir; Medine hattı için sükûn ve küçük yuvarlak da o hattın işaretine geçer. Harfler değişmez. Metindeki bütün kelimeler 7 hatla dizilip eksik işaret arandı: 0.
+- Medine hattı `verses.quran.com`’dan iner (`_headers` ve `sw.js`’e eklendi); inmezse yazı Amiri Quran ile kalır. Denenip alınmayanlar (işaretleri bozuyor): IndoPak, Alkalami, Ruwudu, Gulzar. `dinle.js?v=7`.
+
 ## Minhâcü’t-tâlibîn, 1. cilt genişletildi (28 Aralık 2026, sw v1231)
 - 1–277. ünitelerin izahı kaynaklı notlarla genişletildi; her ünite en az 350 kelime izah taşır. Kitapta 11.395 dipnot var. 1. cildin PDF'i yeniden üretildi (1583 sayfa). `medreseler-veri.js?v=80`, `medreseler.js?v=68` (yalnız PDF sürümü).
 
