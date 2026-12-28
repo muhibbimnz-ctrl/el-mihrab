@@ -6,6 +6,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Kur’an Dinle: metin takibi ve ezber; Medrese’de mezhep kutuları (28 Aralık 2026, sw v1219)
+- **Takip:** “Metin” açıkken okunan âyet boyanır ve sayfa kendisi kayar. `data/dinle/<kârî>.json` kesin zamanlar (22 kârî, 2128 sûre): everyayah.com âyet dosyalarının boyundan süre çıkarıldı, yalnız toplamı bizim sûre kaydıyla uyuşan sûreler alındı. Dokunulan âyetten okur.
+- Öteki kayıtlarda `data/dinle/ortak.json` ile yaklaşık takip: her âyetin sûredeki ortalama payı. Ölçülen en büyük kayma (ortanca): 2 dakikadan kısa sûrede 1 sn, 2–10 dakikada 5 sn, 10–40 dakikada 16 sn, daha uzunda 49 sn. Kullanıcı okunan âyete dokununca düzelir, düzeltme `mihrab.dinle` içindeki `tk`’de kalır.
+- **Ezber:** sûre, âyet aralığı, her âyetin ve bütünün tekrar sayısı, tekrar için süre bırakma, metni gizleme, hız. Sesler everyayah.com’dan (`kariler.js` alanı `a`; 35 okuyuş).
+- **Medrese:** mezhep, bölüm ve ilim kutuları ana sayfadaki mihraplı satır görünümüne geçti (`.ku`).
+
 ## Kur’an Dinle ayrı sayfa, 72 okuyuş; eski Ezan Vakti ekranı kaldırıldı (28 Aralık 2026, sw v1218)
 - `dinle.html` + `dinle.js` + `kariler.js`: sûreler, kârîler (Türk hafızlar, Mekke ve Medine, Mısır, meşhur, öğretici, diğer kıraatler), hazır listeler, hatim, favoriler, uyku zamanlayıcısı, hız, tekrar, metin ve Elmalılı meali. Kayıt: `mihrab.dinle`. Kendi kısayolu: `ks-dinle.webmanifest`.
 - Sesler archive.org’daki kayıtlardan çalınır (sitede ses dosyası yok). Her kaydın dosya sayısı, süreleri ve herkese açık olduğu archive.org bilgisinden denetlendi. Bir kayıt kalkarsa `kariler.js`’teki `k` alanı değiştirilir (süreler `s`).

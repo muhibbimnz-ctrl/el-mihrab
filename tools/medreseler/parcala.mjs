@@ -10,7 +10,7 @@ const kok = join(process.argv[2] || 'dist', 'data/medreseler'), EN_AZ = 60000; /
 export const ozet = (z, i) => ({ t: z.t, gr: z.gr, a: z.a, b: z.b, w: (z.o || []).reduce((n, o) => n + (o.w || []).length, 0), s: (z.s || []).length, ...(i ? {} : { pr: z.pr, tn: z.tn, kg: z.kg }) });
 /* Pages en çok 20000 dosya yayımlar: önce en büyük kitaplar bölünür, yer kalmayınca durulur (bölünmeyen kitap da çalışır, yalnız daha yavaş iner) */
 const say = d => readdirSync(d, { withFileTypes: true }).reduce((n, x) => n + (x.isDirectory() ? say(join(d, x.name)) : 1), 0);
-let bos = 18000 - say(process.argv[2] || 'dist'), dosya = 0; const BOLUK = { serh: [], metin: [] }, isler = [];
+let bos = 18150 - say(process.argv[2] || 'dist'), dosya = 0; const BOLUK = { serh: [], metin: [] }, isler = [];
 const boy = y => statSync(y).size, yaz = (d, ad, v) => { writeFileSync(join(d, ad + '.json'), JSON.stringify(v)); dosya++; bos--; };
 for (const t of ['serh', 'metin']) for (const f of readdirSync(join(kok, t))) {
   const k = f.slice(0, -5), y = join(kok, t, f), d = join(kok, t, k); if (!f.endsWith('.json') || f.includes('-et-') || existsSync(d)) continue; /* klasörü olan (Celâleyn) zaten ünite ünitedir */
