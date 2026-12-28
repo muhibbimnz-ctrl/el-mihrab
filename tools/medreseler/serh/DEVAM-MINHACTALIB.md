@@ -26,7 +26,7 @@ Dal: `claude/sira-minhactalib`. Kurallar: `KOMUT-RUMUZLU.md`, `KOMUT-FIKIH.md`, 
 Okuma: Muğnî tamamı `minhactalib-oku.py`; Tuhfe ve Nihâye'nin farkları `minhactalib-nihfark.py 'nih a b' 'thf a b' 'mug a b'` (ilk kaynağın ötekilerde bulunmayan yerleri).
 
 <!--DURUM-->
-- Yazılan son ünite: 807 (Hayvanların bakımı ve cansız malın onarımı). Sıradaki: 3. cildin kapanış işlemleri (ünite 594–807), sonra 808, cinayetler (Muğnî 5/210)
+- Yazılan son ünite: 807 (Hayvanların bakımı ve cansız malın onarımı). Sıradaki: 3. cilt kapanışı (PDF, yayın), sonra 808
 - Denetim: `bash tools/medreseler/kaynak/minhactalib-dr.sh` → hata 0; metin farkı yalnız henüz yazılmayan kısımdır.
 - Kaynak metinler yeni kapta yoktur; önce `minhactalib-indir.py`, sonra `minhactalib-hazir.sh` çalıştırılır.
 <!--/DURUM-->
