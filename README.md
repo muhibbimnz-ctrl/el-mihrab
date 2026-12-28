@@ -6,12 +6,6 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Kutucukları ana ekrana ekle: Dirâset, Kur’an Dinle, Sesli Kitaplık (28 Aralık 2026, sw v1237)
-- Sahibinin sözü: ayrı uygulama yok; kutucuklar aynı uygulamanın içinden ana ekrana eklenir. Ana sayfadaki sekiz kutucuğun hepsinde “Ana ekrana ekle” var.
-- `diraset.html` ve `dinle.html` artık `kisayol.js` yükler; `ks-diraset.webmanifest` yeni. Android: `KisayolActivity` dinle ve sesli’yi de tanır.
-- Yeni iki bölüm `kisayol2` adresini kullanır: eski uygulama bunu açamaz, site “Play Store’dan güncelleyin” der. Yeni sürüm Play’e yüklenince çalışır.
-- Eski uygulamanın Dirâset kısayolu (`?b=diraset#dirase`) `diraset.html`e yönlenir.
-
 ## Hava Durumu (28 Aralık 2026, sw v1236)
 - `hava.html`, `hava.js`; ezan vakti ekranının Menü’sünden açılır (`salavat.js` › `MENU`). Şu an, saat saat, 10 günlük tahmin; yer ararken 81 il, 973 ilçe, 75 bin köy ve mahalle. Buradaki yer ezan vaktinin yerini değiştirmez.
 - Tahmin: `functions/api/hava.js` → MET Norway Locationforecast 2.0 (CC BY 4.0, kaynak gösterilir; yarım saat önbellek). İlk 2,5 gün saat saat, sonrası 6 saatlik. Open-Meteo alınmadı: ücretsiz sürümü ticari kullanıma kapalı.

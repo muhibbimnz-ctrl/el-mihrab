@@ -1,6 +1,6 @@
 /* el-Mihrâb — bölüm sayfalarındaki "Ana ekrana ekle" düğmesi.
    Sayfa şöyle yükler: <script src="kisayol.js?v=1" data-b="medrese" data-ana="^#?/?$" defer></script>
-     data-b   : bölüm (medrese | diraset | kadem | diller | namaz | ihtisas | dinle | sesli …)
+     data-b   : bölüm (medrese | diraset | kadem | diller | namaz | ihtisas)
      data-ana : düğmenin görüneceği görünüm (location.hash için düzenli ifade); yoksa her yerde görünür.
      data-kosul : (isteğe bağlı) window'daki bir işlevin adı; true dönerse görünür (ör. index.html'de Dirâset ekranı). Saniyede bir bakılır.
      data-tarayici="0" : tarayıcı yükleme yolu kapalı (sayfanın manifesti bütün uygulamanınsa; ör. index.html).
@@ -17,10 +17,9 @@
 var S = document.currentScript, B = S && S.getAttribute('data-b');
 if (!B) return;
 var ANA = S.getAttribute('data-ana'), anaRe = ANA ? new RegExp(ANA) : null, KOSUL = S.getAttribute('data-kosul'), TARAYICI = S.getAttribute('data-tarayici') !== '0';
-var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', namaz: 'Namaz', ihtisas: 'İhtisas', sesli: 'Sesli Kitaplık', dinle: 'Kur’an Dinle', sozluk: 'Sözlük', zikir: 'Zikir ve Dua', cocuk: 'Çocuk Köşesi' };
-/* Yüklü Android uygulaması yalnız bu bölümlere kısayol açabilir (KisayolActivity).
-   UYGYENI: sonradan eklenenler; eski uygulama tanımadığı için ayrı adres (kisayol2) kullanılır, eski sürümde "güncelleyin" uyarısı çıkar. */
-var UYGYENI = /^(dinle|sesli)$/, UYGDE = /^(medrese|diraset|kadem|diller|namaz|ihtisas|dinle|sesli)$/;
+var AD = { medrese: 'Medrese', diraset: 'Dirâset', kadem: 'Kadem', diller: 'Diller', namaz: 'Namaz', ihtisas: 'İhtisas', sesli: 'Sesli Kitaplık', sozluk: 'Sözlük', zikir: 'Zikir ve Dua', cocuk: 'Çocuk Köşesi' };
+/* Yüklü Android uygulaması yalnız bu bölümlere kısayol açabilir (KisayolActivity) */
+var UYGDE = /^(medrese|diraset|kadem|diller|namaz|ihtisas)$/;
 var ad = AD[B] || 'Bu bölüm';
 var PAKET = 'app.elmihrab.quran';
 function lg(k) { try { return localStorage.getItem(k) } catch (e) { return null } }
@@ -139,7 +138,7 @@ d.querySelector('.ks-b').onclick = function () {
     /* Kullanıcı vazgeçebilir; bu oturumda düğme gizlenir. Kısayol ana ekrandan açılınca (?k=ana) kalıcı olarak gizlenir. */
     sy('mihrab.ks.' + B + '.basti', '1'); guncelle();
     var geri = encodeURIComponent(location.origin + location.pathname + '?kisayol=eski');
-    location.href = 'intent://' + (UYGYENI.test(B) ? 'kisayol2' : 'kisayol') + '?b=' + encodeURIComponent(B) + '#Intent;scheme=elmihrab;package=' + PAKET + ';S.browser_fallback_url=' + geri + ';end';
+    location.href = 'intent://kisayol?b=' + encodeURIComponent(B) + '#Intent;scheme=elmihrab;package=' + PAKET + ';S.browser_fallback_url=' + geri + ';end';
   } else if (yol === 'tarayici' && istem) {
     var e = istem; istem = null;
     e.prompt();

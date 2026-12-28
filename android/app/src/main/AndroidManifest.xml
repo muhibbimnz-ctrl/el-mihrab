@@ -57,7 +57,6 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="elmihrab" android:host="kisayol" />
-                <data android:scheme="elmihrab" android:host="kisayol2" />
             </intent-filter>
         </activity>
         <receiver android:name=".VakitAlici" android:exported="false">

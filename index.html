@@ -5,7 +5,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="kalkan.js"></script><script src="olay.js"></script>
 <script>/* el-mihrab.com'a ilk kez tarayıcıdan gelene tanıtım sayfası; yüklü uygulama, Android uygulaması ve ?uygulama ile gelenler etkilenmez */
-(function(){try{/* eski uygulamanın Dirâset kısayolu */if(/[?&]b=diraset(&|$)/.test(location.search)){location.replace('diraset.html'+(/[?&]k=ana(&|$)/.test(location.search)?'?k=ana':''));return}if(!/(^|\.)el-mihrab\.com$/.test(location.hostname))return;if(location.search||location.hash)return;
+(function(){try{if(!/(^|\.)el-mihrab\.com$/.test(location.hostname))return;if(location.search||location.hash)return;
 if(sessionStorage.getItem('mihrab.uyg')==='1'||matchMedia('(display-mode: standalone)').matches||navigator.standalone||document.referrer.indexOf('android-app://')===0)return;
 if(localStorage.getItem('mihrab.tanitim'))return;location.replace('tanitim')}catch(e){}})();</script>
 <meta charset="utf-8">
@@ -817,7 +817,7 @@ addEventListener('popstate',function(e){if(window.__geri)window.__geri(e)});</sc
    '<h5>Diğer</h5>'+
    '<button class="aa-l" type="button" data-g="oku"><span>Okuma ayarları<small>Kur’an hattı, yazı boyutu, meâller, kâri, dil</small></span>›</button>'+
    '<a class="aa-l" href="yarisma.html" style="text-decoration:none"><span>Yarışma<small>Kur’an, kitap, dil, Medrese, İhtisas ve Kadem sıralamaları</small></span>›</a>'+
-   '<a class="aa-l" href="indir.html#bolumler" style="text-decoration:none"><span>Bölümleri ana ekrana ekle<small>Medrese, Dirâset, Kadem, Kur’an Dinle… kendi simgesiyle açılsın</small></span>›</a>'+
+   '<a class="aa-l" href="indir.html#bolumler" style="text-decoration:none"><span>Bölümleri ana ekrana ekle<small>Medrese, Kadem, Diller, Sesli Kitaplık… kendi simgesiyle açılsın</small></span>›</a>'+
    '<button class="aa-l" type="button" data-g="hak"><span>Hakkında<small>Dirâsetlerin kaynakları, bağış, iletişim</small></span>›</button>'+
    (window.Hesap&&Hesap.hazir&&Hesap.hazir()?'<button class="aa-l" type="button" data-g="hes"><span>Hesabım<small>'+(Hesap.kullanici()?esc(Hesap.kullanici().email||''):'Google ile giriş yap, ilerlemen kaybolmasın')+'</small></span>›</button>':'')+
    '<h5>Gizlilik</h5>'+
@@ -2215,5 +2215,5 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
  EK.forEach(function(i){if($i(i))g.observe($i(i),{attributes:true,attributeFilter:['class']})});
  [].forEach.call(document.querySelectorAll('.ov,#okPan'),function(e){g.observe(e,{attributes:true,attributeFilter:['class']})});
  g.observe(document.body,{childList:true});
-}catch(e){if(window.console)console.warn('geri',e)}})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=13" defer></script><script src="yarisma.js?v=7" defer></script><script src="nasil.js?v=6"></script><script>try{if(window.Nasil&&!Nasil.gorulduMu('app')){if(localStorage.getItem('mihrab.tanitim'))Nasil.gorulduYap('app');else Nasil.bosta(function(){if(!Nasil.gorulduMu('app'))Nasil.ac('app')})}}catch(e){}</script><script src="kisayol.js?v=6" data-b="namaz" data-tarayici="0" data-kosul="mihrabNamazAcik" defer></script><script src="kisayol.js?v=6" data-b="diraset" data-tarayici="0" data-kosul="mihrabDiraseAcik" defer></script><script>window.mihrabNamazAcik=function(){var e=document.getElementById('namaz');return !!e&&!e.classList.contains('hide')};window.mihrabDiraseAcik=function(){try{return sessionStorage.getItem('mihrab.scr')==='study'&&['home','namaz','okuma','ezber','vakit'].every(function(i){var e=document.getElementById(i);return !e||e.classList.contains('hide')})}catch(e){return false}}</script></body>
+}catch(e){if(window.console)console.warn('geri',e)}})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=13" defer></script><script src="yarisma.js?v=7" defer></script><script src="nasil.js?v=6"></script><script>try{if(window.Nasil&&!Nasil.gorulduMu('app')){if(localStorage.getItem('mihrab.tanitim'))Nasil.gorulduYap('app');else Nasil.bosta(function(){if(!Nasil.gorulduMu('app'))Nasil.ac('app')})}}catch(e){}</script><script src="kisayol.js?v=5" data-b="namaz" data-tarayici="0" data-kosul="mihrabNamazAcik" defer></script><script src="kisayol.js?v=5" data-b="diraset" data-tarayici="0" data-kosul="mihrabDiraseAcik" defer></script><script>window.mihrabNamazAcik=function(){var e=document.getElementById('namaz');return !!e&&!e.classList.contains('hide')};window.mihrabDiraseAcik=function(){try{return sessionStorage.getItem('mihrab.scr')==='study'&&['home','namaz','okuma','ezber','vakit'].every(function(i){var e=document.getElementById(i);return !e||e.classList.contains('hide')})}catch(e){return false}}</script></body>
 </html>

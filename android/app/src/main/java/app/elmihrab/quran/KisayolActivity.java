@@ -24,7 +24,7 @@ public class KisayolActivity extends Activity {
         if ("medrese".equals(b))
             return new Object[]{"medrese.html?k=ana", R.string.ksMedrese, R.string.ksMedreseUzun, R.drawable.ks_medrese_zemin};
         if ("diraset".equals(b))
-            return new Object[]{"diraset.html?k=ana", R.string.ksDiraset, R.string.ksDirasetUzun, R.drawable.ks_diraset_zemin};
+            return new Object[]{"?k=ana&b=diraset#dirase", R.string.ksDiraset, R.string.ksDirasetUzun, R.drawable.ks_diraset_zemin};
         if ("kadem".equals(b))
             return new Object[]{"kadem.html?k=ana", R.string.ksKadem, R.string.ksKademUzun, R.drawable.ks_kadem_zemin};
         if ("diller".equals(b))
@@ -33,10 +33,6 @@ public class KisayolActivity extends Activity {
             return new Object[]{"?k=ana&b=namaz#namaz", R.string.ksNamaz, R.string.ksNamazUzun, R.drawable.ks_namaz_zemin};
         if ("ihtisas".equals(b))
             return new Object[]{"ihtisas.html?k=ana", R.string.ksIhtisas, R.string.ksIhtisasUzun, R.drawable.ks_ihtisas_zemin};
-        if ("dinle".equals(b))
-            return new Object[]{"dinle.html?k=ana", R.string.ksDinle, R.string.ksDinleUzun, R.drawable.ks_dinle_zemin};
-        if ("sesli".equals(b))
-            return new Object[]{"sesli.html?k=ana", R.string.ksSesli, R.string.ksSesliUzun, R.drawable.ks_sesli_zemin};
         return null;
     }
 
@@ -51,8 +47,7 @@ public class KisayolActivity extends Activity {
 
     private void calis() {
         Uri u = getIntent() != null ? getIntent().getData() : null;
-        // kisayol2: 1.0.31 sonrasında eklenen bölümler (dinle, sesli); eski sürümde açılmaz, site "güncelleyin" der
-        if (u == null || !("kisayol".equals(u.getHost()) || "kisayol2".equals(u.getHost()))) return;
+        if (u == null || !"kisayol".equals(u.getHost())) return;
         String b = u.getQueryParameter("b");
         Object[] d = bolum(b);
         if (d == null) return;
