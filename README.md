@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Minhâcü’t-tâlibîn, 3. cilt (28 Aralık 2026, sw v1222)
+- Nikâh, mehir, muhâlea, talâk, ric‘at, îlâ, zıhâr, kefaret, liân, iddet, istibrâ, süt akrabalığı, nafaka ve hadâne: 214 ünite, 2726 dipnot, 1070 soru, 856 temrin, PDF (1253 sayfa). Kitap şimdi 807 ünite. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=78`.
+- 1. ve 2. cildin PDF’i imlâ birliği ve tek satırlık tercüme yuvarlağı için yenilendi. Son cilt (cinâyetler, hadler, cihad, yargı) hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`.
+
 ## Hız turu (28 Aralık 2026, sw v1221)
 - Kur’an Dinle: metindeki ekran dışı âyetler çizilmez (`content-visibility`; `getir()` yeri düzeltir). Metin ve takip verisi çalarken, sıradaki sûrenin sesi son 40 saniyede, sarf/nahiv verisi ve sonraki âyet Çalış’ta önceden istenir (veri tasarrufu açıksa istenmez).
 - Sesli Kitaplık ve Sözlük: sayı biçimleme `toLocaleString` yerine basit kod; kitap satırları ekran dışındayken çizilmez.
