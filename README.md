@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Ezan vakti açılış ekranı sade, iki yer (28 Aralık 2026, sw v1216)
+- `salavat.js?v=16`: solda Ayarlar, ortada amblem + el-Mihrâb, sağda Menü; altında zil · yer · ay (koyu görünüm `mihrab.slvGece` 0/1/'oto'); geri sayım, tarih, altı vakit (sıradaki vurgulu). Nafile/kerahat saatleri ve Rûmî tarih Menü > İmsakiye içinde; kerahat vaktinde tarihin altında uyarı çıkar.
+- **İki yer** (`vakit.js?v=9`): `mihrab.yerler` {L:[yer,yer], s}. Etkin yer her zaman `mihrab.loc`. `MV.yerSec/yerEkle/yerDegis/yerSil`. Diğer yerin vakitleri `mihrab.vk.yedek` içinde hazır durur; geçiş internetsiz de anında olur, bildirim planı da yeni yere göre kurulur.
+- **Vakit kayması önlemleri**: indirilen vakit yalnız kendi ilçesine yazılır (`indirYer`); elle seçilen başka il eski koordinatı taşımaz; gün değişince tarih ve vakitler yenilenir; yer başka ülkedeyse `MV.simdi()` o ülkenin saatini verir (`DILIM`, tek saat dilimli ülkeler).
+- Ayarlar (`vkAyarlar`, `vkYerler`, `yerCiz`, index.html) gruplu kartlar: Yerlerim, Bildirimler (vakte dokununca süreler), Bildirim sesi, ekran görünümü.
+- Test: `KOK=dist node tools/guvenlik/ezan-test.cjs`.
+
 ## Bölüm kartları küçüldü (28 Aralık 2026, sw v1215)
 - Medrese, İhtisas, Dirâset, Kadem ve Diller kartları biraz alçak: `mihrab-ui.css` sonundaki "Bölüm kartları biraz küçük" bloğu (`?v=16`).
 
