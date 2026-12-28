@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Ana ekran ortalı, Kur’an Dinle kutusu, ezan ekranı el-Mihrâb renklerinde (28 Aralık 2026, sw v1217)
+- `mihrab-ui.css` sonu: başlık üç sütun (solda Ayarlar, ortada selam + amblem + ad, sağda İndir). Vakit satırı (`.mx-vb`) temanın koyu renginde: solda sıradaki vakit, sağda "3 sa 16 dk kaldı". Yer değişince hemen yenilenir.
+- Ana ekranda sekiz eşit kutu: `#hDinle` (Kur’an Dinle, `NA.dinle`) eklendi, Sesli Kitaplık öteki kutularla aynı oldu.
+- Alt oynatıcı ana ekranda ve Namaz menüsünde yalnız ses çalarken ya da duraklatılmışken görünür (`html.mx-cal`, `calGoster()`), × (`#aKpt`) ile kapanır.
+- Ezan vakti ekranı (`salavat.js?v=17`) ve üstüne açılan yer/ayar pencereleri temanın renklerini kullanır (`--mx-*`); gece görünümü aynı.
+- Sınama: `KOK=dist node tools/guvenlik/oynatici-test.cjs`. Sürümler: `mihrab-ui.js?v=12`, `mihrab-ui.css?v=17`, `genis.css?v=2` (yalnız ana sayfa).
+
 ## Ezan vakti açılış ekranı sade, iki yer (28 Aralık 2026, sw v1216)
 - `salavat.js?v=16`: solda Ayarlar, ortada amblem + el-Mihrâb, sağda Menü; altında zil · yer · ay (koyu görünüm `mihrab.slvGece` 0/1/'oto'); geri sayım, tarih, altı vakit (sıradaki vurgulu). Nafile/kerahat saatleri ve Rûmî tarih Menü > İmsakiye içinde; kerahat vaktinde tarihin altında uyarı çıkar.
 - **İki yer** (`vakit.js?v=9`): `mihrab.yerler` {L:[yer,yer], s}. Etkin yer her zaman `mihrab.loc`. `MV.yerSec/yerEkle/yerDegis/yerSil`. Diğer yerin vakitleri `mihrab.vk.yedek` içinde hazır durur; geçiş internetsiz de anında olur, bildirim planı da yeni yere göre kurulur.

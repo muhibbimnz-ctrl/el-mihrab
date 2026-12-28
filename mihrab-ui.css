@@ -128,27 +128,29 @@ html.mx #home .hmgrid .tile b{display:flex;align-items:center;gap:8px;width:100%
 html.mx #home .hmgrid .tile b+.mx-ok{position:absolute;right:16px;top:calc(12px + 66px + 6px)}
 html.mx #home .hmgrid .tile .hm-sub{font:400 14px/1.3 var(--mx-sans)!important;color:var(--mx-ink2)!important;text-align:left!important;padding:0!important;margin:0 0 auto!important;flex:none!important;-webkit-line-clamp:2;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 html.mx #home .hmgrid .tile .mx-cip{margin-top:6px}
-html.mx #home .hmgrid #hSesli.mx-tile{grid-column:1/-1;display:grid!important;grid-template-columns:auto 1fr auto;grid-template-rows:auto auto auto;column-gap:14px!important;row-gap:2px!important;align-items:center!important;padding:10px 16px!important}
-html.mx #home .hmgrid #hSesli .mx-rozet{grid-row:1/4;width:56px;height:68px;margin:0}
-html.mx #home .hmgrid #hSesli b{grid-column:2;font-size:20px!important}
-html.mx #home .hmgrid #hSesli .hm-sub{grid-column:2;margin:0!important;font-size:14px!important}
-html.mx #home .hmgrid #hSesli .mx-cip{grid-column:2;margin-top:4px}
-html.mx #home .hmgrid #hSesli b+.mx-ok{position:static;grid-column:3;grid-row:1/4}
-html.mx #home .hmgrid #hKadem,html.mx #home .hmgrid #hDiller{grid-column:span 1!important;padding:12px 14px!important}
-html.mx #home .hmgrid #hKadem b,html.mx #home .hmgrid #hDiller b{font-size:19px!important}
-html.mx #home .hmgrid #hKadem .hm-sub,html.mx #home .hmgrid #hDiller .hm-sub{font-size:14px!important;text-align:left!important;line-height:1.3}
+
+
+
+
+
+
+html.mx #home .hmgrid #hKadem,html.mx #home .hmgrid #hDiller,html.mx #home .hmgrid #hDinle,html.mx #home .hmgrid #hSesli{grid-column:span 1!important;padding:12px 14px!important}
+html.mx #home .hmgrid #hKadem b,html.mx #home .hmgrid #hDiller b,html.mx #home .hmgrid #hDinle b,html.mx #home .hmgrid #hSesli b{font-size:19px!important}
+html.mx #home .hmgrid #hKadem .hm-sub,html.mx #home .hmgrid #hDiller .hm-sub,html.mx #home .hmgrid #hDinle .hm-sub,html.mx #home .hmgrid #hSesli .hm-sub{font-size:14px!important;text-align:left!important;line-height:1.3}
 @media(max-height:760px){html.mx #home .hmgrid .tile .mx-rozet{width:42px;height:50px}html.mx #home .hmgrid .tile b+.mx-ok{top:calc(12px + 54px + 4px)}html.mx #home .hmgrid .tile .hm-sub{font-size:13px!important}.mx-ad-t b{font-size:34px}html.mx #home .mh-ust .mh-lg{width:56px!important;height:56px!important}}
 @media(max-height:680px){html.mx #home .hmgrid .tile .mx-cip{display:none}html.mx #home{overflow-y:auto!important}}
 @media(min-width:700px){html.mx #home .hmgrid .tile .mx-rozet{width:64px;height:76px}html.mx #home .hmgrid .tile b+.mx-ok{top:calc(12px + 80px + 6px)}}
 
-/* Ana sayfadaki oynatıcı: alt menünün üstünde hap */
-html.mx.mx-evde footer.player,html.mx.mx-nmde footer.player{left:12px!important;right:12px!important;bottom:calc(72px + env(safe-area-inset-bottom,0px))!important;border-radius:40px!important;background:var(--mx-kart)!important;border:1px solid var(--mx-cizgi)!important;box-shadow:0 8px 20px -10px rgba(90,64,20,.45)!important;padding:6px 14px!important;min-height:0!important;height:auto!important;gap:6px!important}
-html.mx.mx-evde footer.player #recSel,html.mx.mx-nmde footer.player #recSel{max-width:30px;opacity:0;position:absolute;right:8px}
-html.mx.mx-evde footer.player .pi b,html.mx.mx-nmde footer.player .pi b{color:var(--mx-ink)!important;font:700 15px/1.2 var(--mx-sans)!important}
-html.mx.mx-evde footer.player .pi span,html.mx.mx-nmde footer.player .pi span{color:var(--mx-muted)!important;font-size:13px!important}
-html.mx.mx-evde footer.player .pb,html.mx.mx-nmde footer.player .pb{background:none!important;border:0!important;color:var(--mx-ink)!important;box-shadow:none!important;width:36px!important;height:36px!important}
-html.mx.mx-evde footer.player .pb.main,html.mx.mx-nmde footer.player .pb.main{background:none!important;color:var(--mx-ink)!important}
-html.mx.mx-evde footer.player .pi,html.mx.mx-nmde footer.player .pi{order:-1;flex:1;min-width:0;padding-left:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 24'%3E%3Cg stroke='%23C9A45C' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 10v4M6 7v10M10 4v16M14 8v8M18 6v12M22 9v6M26 5v14M30 8v8M34 10v4M38 11v2'/%3E%3C/g%3E%3C/svg%3E") left center/36px auto no-repeat}
+/* Kur'an oynatıcısı (ana ekran, Namaz ve Kur'an): yalnız ses çalarken (html.mx-cal) görünür, alt menüye bitişik durur */
+html.mx.mx-evde:not(.mx-cal) footer.player,html.mx.mx-nmde:not(.mx-cal) footer.player{display:none!important}
+html.mx.mx-evde footer.player,html.mx.mx-nmde footer.player{left:0!important;right:0!important;bottom:var(--mx-altH)!important;height:60px!important;min-height:0!important;padding:0 max(8px,calc(50vw - 280px)) 0 max(16px,calc(50vw - 280px))!important;gap:0!important;border:0!important;border-top:1px solid var(--mx-cizgi)!important;border-radius:0!important;background:var(--mx-koyu)!important;box-shadow:none!important}
+html.mx.mx-evde footer.player #recSel,html.mx.mx-nmde footer.player #recSel{display:none!important}
+html.mx.mx-evde footer.player .pi,html.mx.mx-nmde footer.player .pi{order:-1;flex:1;min-width:0}
+html.mx.mx-evde footer.player .pi b,html.mx.mx-nmde footer.player .pi b{color:#fff!important;font:700 16px/1.25 var(--mx-sans)!important}
+html.mx.mx-evde footer.player .pi span,html.mx.mx-nmde footer.player .pi span{color:#E9DDBF!important;font-size:13px!important;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.mx.mx-evde footer.player .pb,html.mx.mx-nmde footer.player .pb{flex:none;width:44px!important;height:44px!important;background:none!important;border:0!important;color:#fff!important;box-shadow:none!important}
+html.mx.mx-evde footer.player .pb.main,html.mx.mx-nmde footer.player .pb.main{color:#F1D99B!important}
+.player .pb.kpt{display:none}html.mx.mx-evde footer.player .pb.kpt,html.mx.mx-nmde footer.player .pb.kpt{display:inline-flex}
 html.mx.mx-evde #home .hm{padding-bottom:calc(66px + 12px)!important}
 html.mx.mx-evde body{padding-bottom:0!important}
 html.mx.mx-evde #home{bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
@@ -364,16 +366,15 @@ html.mx body #home .hmgrid .tile.mx-tile b{font-size:clamp(14.5px,2.15vh,18.5px)
 html.mx body #home .hmgrid .tile.mx-tile b+.mx-ok{position:absolute!important;top:50%!important;right:12px!important;margin-top:-5px}
 html.mx body #home .hmgrid .tile.mx-tile .hm-sub{font-size:clamp(11.5px,1.65vh,14px)!important;line-height:1.3!important;margin:0!important;-webkit-line-clamp:2;padding-right:12px!important}
 html.mx body #home .hmgrid .tile.mx-tile .mx-cip{margin-top:clamp(2px,.6vh,6px);font-size:clamp(11px,1.5vh,13px);padding:2px 10px}
-html.mx body #home .hmgrid #hSesli.mx-tile{grid-column:1/-1!important;display:grid!important;grid-template-columns:auto 1fr auto!important;grid-template-rows:auto auto!important;column-gap:12px!important;row-gap:1px!important;align-content:center}
-html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{grid-row:1/3;grid-column:1;margin:0!important}
-html.mx body #home .hmgrid #hSesli.mx-tile b{grid-column:2;grid-row:1}
-html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{grid-column:2;grid-row:2;-webkit-line-clamp:1}
-html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none}
-html.mx body #home .hmgrid #hSesli.mx-tile b+.mx-ok{position:static!important;grid-column:3;grid-row:1/3;margin:0}
+
+
+
+
+
+
 @media (max-height:800px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:none}}
 @media (max-height:640px){html.mx body #home .hmgrid .tile.mx-tile .hm-sub{-webkit-line-clamp:1}html.mx #home .mh-dua,html.mx #home .mx-ayrac{display:none!important}}
 /* oynatıcı ve alt menü */
-html.mx.mx-evde.mx-oyn footer.player{bottom:calc(var(--mx-altH) + 6px)!important}
 html.mx .mx-alt a{padding:8px 2px 7px}
 
 /* ═════ Bilgisayar / geniş ekran ═════ */
@@ -383,13 +384,13 @@ html.mx .mx-alt a{padding:8px 2px 7px}
  html.mx #home .mh-ust .mh-in{max-width:1180px!important;margin:0 auto}
  html.mx #home .mx-vb{max-width:640px;margin-left:auto;margin-right:auto}
  html.mx #home .hmgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important;gap:clamp(10px,1.8vh,18px)!important}
- html.mx body #home .hmgrid #hSesli.mx-tile{grid-column:span 2!important}
+
  html.mx body #home .hmgrid .tile.mx-tile{padding:clamp(10px,2vh,22px) clamp(14px,1.4vw,22px)!important}
  html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(40px,10vh,92px)*.83)!important;height:clamp(40px,10vh,92px)!important}
  html.mx body #home .hmgrid .tile.mx-tile b{font-size:clamp(16px,2.6vh,22px)!important}
  html.mx body #home .hmgrid .tile.mx-tile .hm-sub{font-size:clamp(12.5px,1.9vh,15px)!important}
  html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important}
- html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}
+
  html.mx .mx-alt{justify-content:center}
  html.mx .mx-alt a{flex:0 1 150px}
  html.mx #home .ind-pill{margin-right:4px}
@@ -398,18 +399,17 @@ html.mx .mx-alt a{padding:8px 2px 7px}
 
 /* ═════ 4. tur: küçük, göz yormayan kutucuklar (ekranı doldurmak için büyümez) ═════ */
 html.mx #home .hmgrid{flex:0 1 auto!important;grid-template-rows:none!important;grid-auto-rows:auto!important;align-content:start!important;gap:8px!important}
-html.mx body #home .hmgrid .tile.mx-tile,html.mx body #home .hmgrid #hKadem.mx-tile,html.mx body #home .hmgrid #hDiller.mx-tile,html.mx body #home .hmgrid #hNamaz.mx-tile,html.mx body #home .hmgrid #hStudy.mx-tile,html.mx body #home .hmgrid #hMedrese.mx-tile,html.mx body #home .hmgrid #hIhtisas.mx-tile{
+html.mx body #home .hmgrid .tile.mx-tile,html.mx body #home .hmgrid #hKadem.mx-tile,html.mx body #home .hmgrid #hDiller.mx-tile,html.mx body #home .hmgrid #hDinle.mx-tile,html.mx body #home .hmgrid #hSesli.mx-tile,html.mx body #home .hmgrid #hNamaz.mx-tile,html.mx body #home .hmgrid #hStudy.mx-tile,html.mx body #home .hmgrid #hMedrese.mx-tile,html.mx body #home .hmgrid #hIhtisas.mx-tile{
  flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;text-align:left!important;padding:9px 11px 10px!important;gap:2px!important;grid-column:auto!important}
 html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:33px!important;height:40px!important;margin:0 0 3px!important}
 html.mx body #home .hmgrid .tile.mx-tile b{font-size:15.5px!important;padding-right:14px}
 html.mx body #home .hmgrid .tile.mx-tile .hm-sub{font-size:12.5px!important;-webkit-line-clamp:2;text-align:left!important}
 html.mx body #home .hmgrid .tile.mx-tile .mx-cip{font-size:11.5px;padding:2px 9px;margin-top:4px}
 html.mx body #home .hmgrid .tile.mx-tile b+.mx-ok{width:8px;height:8px;top:22px!important;right:12px!important;margin:0}
-html.mx body #home .hmgrid #hSesli.mx-tile{grid-column:1/-1!important;padding:8px 12px!important}
-html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:33px!important;height:40px!important}
-html.mx body #home .hmgrid #hSesli.mx-tile b+.mx-ok{top:auto!important}
+
+
+
 @media (max-height:800px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:none!important}}
-@media (min-height:801px){html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}}
 @media (min-width:900px){
  html.mx #home .hm{max-width:1000px!important}
  html.mx #home .hmgrid{gap:12px!important;margin-top:6px!important}
@@ -418,17 +418,17 @@ html.mx body #home .hmgrid #hSesli.mx-tile b+.mx-ok{top:auto!important}
  html.mx body #home .hmgrid .tile.mx-tile b{font-size:16.5px!important}
  html.mx body #home .hmgrid .tile.mx-tile .hm-sub{font-size:13px!important}
  html.mx body #home .hmgrid .tile.mx-tile b+.mx-ok{top:26px!important}
- html.mx body #home .hmgrid #hSesli.mx-tile{grid-column:span 2!important}
- html.mx body #home .hmgrid #hSesli.mx-tile b+.mx-ok{top:auto!important}
+
+
 }
 html.mx #home .hmgrid{flex:none!important}
-html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b{font-size:15.5px!important}
-html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub{font-size:12.5px!important;text-align:left!important}
-@media (min-width:900px){html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b{font-size:16.5px!important}html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub{font-size:13px!important}}
+html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hDinle.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:15.5px!important}
+html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hDinle.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:12.5px!important;text-align:left!important}
+@media (min-width:900px){html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hDinle.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:16.5px!important}html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hDinle.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:13px!important}}
 @media (max-height:760px){html.mx #home .mh-dua,html.mx #home .mx-ayrac{display:none!important}html.mx #home .mx-vb{margin-top:6px}}
 @media (max-height:720px){html.mx body #home .hmgrid .tile.mx-tile .hm-sub{-webkit-line-clamp:1}html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:28px!important;height:34px!important}html.mx body #home .hmgrid .tile.mx-tile{padding:7px 10px 8px!important}}
 @media (min-width:900px){html.mx #home .hmgrid{margin-top:auto!important;margin-bottom:auto!important}}
-html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:15.5px!important}html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:12.5px!important}
+
 html.mx[data-mxs=medrese] .md-k{align-items:center!important}
 html.mx[data-mxs=medrese] .md-k .rk{height:104px!important;min-height:0!important;align-self:center!important;margin:6px 0 6px 8px!important}
 @media (min-width:900px){html.mx[data-mxs=medrese] .md-l{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}}
@@ -437,18 +437,18 @@ html.mx[data-mxs=medrese] .md-k .rk{height:104px!important;min-height:0!importan
 html.mx.mx-evde,html.mx.mx-evde body{overflow:hidden!important;overscroll-behavior:none!important;height:100%!important}
 html.mx #home.scr{overscroll-behavior:none!important;touch-action:manipulation}
 html.mx #home .hmgrid{flex:1 1 auto!important;min-height:0!important;margin:0!important;grid-template-rows:repeat(3,minmax(0,1fr)) minmax(0,.62fr)!important;grid-auto-rows:auto!important;align-content:stretch!important;gap:10px!important}
-html.mx body #home .hmgrid .tile.mx-tile,html.mx body #home .hmgrid #hKadem.mx-tile,html.mx body #home .hmgrid #hDiller.mx-tile,html.mx body #home .hmgrid #hNamaz.mx-tile,html.mx body #home .hmgrid #hStudy.mx-tile,html.mx body #home .hmgrid #hMedrese.mx-tile,html.mx body #home .hmgrid #hIhtisas.mx-tile{justify-content:center!important;padding:10px 12px!important;gap:3px!important}
+html.mx body #home .hmgrid .tile.mx-tile,html.mx body #home .hmgrid #hKadem.mx-tile,html.mx body #home .hmgrid #hDiller.mx-tile,html.mx body #home .hmgrid #hDinle.mx-tile,html.mx body #home .hmgrid #hSesli.mx-tile,html.mx body #home .hmgrid #hNamaz.mx-tile,html.mx body #home .hmgrid #hStudy.mx-tile,html.mx body #home .hmgrid #hMedrese.mx-tile,html.mx body #home .hmgrid #hIhtisas.mx-tile{justify-content:center!important;padding:10px 12px!important;gap:3px!important}
 html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(34px,6.4vh,56px)*.83)!important;height:clamp(34px,6.4vh,56px)!important;margin:0 0 4px!important}
-html.mx body #home .hmgrid .tile.mx-tile b,html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:clamp(15px,2.15vh,18.5px)!important}
-html.mx body #home .hmgrid .tile.mx-tile .hm-sub,html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:clamp(12px,1.65vh,14px)!important}
+html.mx body #home .hmgrid .tile.mx-tile b,html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hDinle.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:clamp(15px,2.15vh,18.5px)!important}
+html.mx body #home .hmgrid .tile.mx-tile .hm-sub,html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hDinle.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:clamp(12px,1.65vh,14px)!important}
 html.mx body #home .hmgrid .tile.mx-tile b+.mx-ok{top:50%!important;margin-top:-4px!important}
-html.mx body #home .hmgrid #hSesli.mx-tile{padding:8px 14px!important}
-html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(32px,5.4vh,48px)*.83)!important;height:clamp(32px,5.4vh,48px)!important;margin:0!important}
-html.mx body #home .hmgrid #hSesli.mx-tile b+.mx-ok{top:auto!important;margin:0!important}
-@media (min-height:801px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important}html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}}
+
+
+
+@media (min-height:801px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important}}
 @media (min-width:900px){html.mx #home .hmgrid{grid-template-rows:repeat(2,minmax(0,1fr))!important;margin:4px 0 0!important}
  html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(40px,8vh,76px)*.83)!important;height:clamp(40px,8vh,76px)!important}
- html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(40px,8vh,76px)*.83)!important;height:clamp(40px,8vh,76px)!important}
+
  html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important}}
 
 /* ═════ İç sayfalar: kartlar biraz daha küçük ═════ */
@@ -506,13 +506,13 @@ html.mx[data-mxs=kadem] .ust-etiket{text-align:center;padding:0 12px}
 @media (min-width:700px) and (orientation:portrait){
  html.mx #home .hm{max-width:860px!important;padding:0 28px 14px!important}
  html.mx #home .hmgrid{grid-template-columns:1fr 1fr!important;grid-template-rows:repeat(3,minmax(0,1fr)) minmax(0,.55fr)!important;gap:16px!important;margin:8px 0 0!important}
- html.mx body #home .hmgrid #hSesli.mx-tile{grid-column:1/-1!important}
+
  html.mx body #home .hmgrid .tile.mx-tile{padding:18px 22px!important}
- html.mx body #home .hmgrid .tile.mx-tile .mx-rozet,html.mx body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(48px,6vh,84px)*.83)!important;height:clamp(48px,6vh,84px)!important}
- html.mx body #home .hmgrid .tile.mx-tile b,html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:clamp(18px,1.9vh,24px)!important}
- html.mx body #home .hmgrid .tile.mx-tile .hm-sub,html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:clamp(14px,1.4vh,17px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(48px,6vh,84px)*.83)!important;height:clamp(48px,6vh,84px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile b,html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hDinle.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:clamp(18px,1.9vh,24px)!important}
+ html.mx body #home .hmgrid .tile.mx-tile .hm-sub,html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hDinle.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:clamp(14px,1.4vh,17px)!important}
  html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:inline-block!important;font-size:14px}
- html.mx body #home .hmgrid #hSesli.mx-tile .mx-cip{display:none!important}
+
 }
 
 /* ═════ 6. tur: ana ekran tek seferde oturur ═════
@@ -536,8 +536,8 @@ html.mx #home .mx-vb span{overflow:hidden;text-overflow:ellipsis;min-width:0}
 /* Kutucuk yüksekliği ızgaradan gelir; içindekiler sığmazsa (kısa ekran) önce çip, sonra rozet küçülür — taşan yarım çip görünmez */
 html.mx body #home .hmgrid .tile.mx-tile{container-type:size}
 @container (max-height:156px){html.mx body #home .hmgrid .tile.mx-tile .mx-cip{display:none!important}}
-@container (max-height:120px){html.mx body #home .hmgrid .tile.mx-tile:not(#hSesli) .mx-rozet{width:31px!important;height:37px!important}}
-@container (max-height:100px){html.mx body #home .hmgrid .tile.mx-tile:not(#hSesli) .hm-sub{-webkit-line-clamp:1!important}}
+@container (max-height:120px){html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:31px!important;height:37px!important}}
+@container (max-height:100px){html.mx body #home .hmgrid .tile.mx-tile .hm-sub{-webkit-line-clamp:1!important}}
 /* Tarayıcıda (uygulama kurulu değilken) başlık satırı: İndir düğmesi yalnız simge, başlık sığacak boyda */
 @media (max-width:480px){
  html.mx.mx-web #home .mh-sat .ind-pill{width:34px;height:34px;padding:0;justify-content:center;margin:0 2px 0 auto}
@@ -607,3 +607,38 @@ html.mx[data-mxs=medrese] .md-k .ic b,html.mx[data-mxs=ihtisas] .alan .ic b,html
 html.mx[data-mxs=medrese] .md-k .ic small,html.mx[data-mxs=ihtisas] .alan .ic small{margin-top:1px!important;line-height:1.35!important}
 html.mx[data-mxs=medrese] .md-k .rk{font-size:11.5px!important;line-height:1.45!important}
 html.mx[data-mxs=ihtisas] .alan .rk .ar{font-size:11.5px!important;line-height:1.4!important}
+
+/* ═════ Ana ekran başlığı ortada, vakit satırı net (v1217): solda Ayarlar, ortada amblem + ad, sağda İndir ═════ */
+html.mx #home .mh-ust .mh-sat{display:grid!important;grid-template-columns:minmax(44px,1fr) auto minmax(44px,1fr);align-items:center;gap:4px}
+html.mx #home .mh-ust .mh-sat .mh-ad{grid-column:2;grid-row:1;justify-content:center;gap:10px!important}
+html.mx #home .mh-ust .mh-sat .mx-ad-t{flex:0 1 auto}
+html.mx #home .mh-ust .mh-sat .mh-ay{grid-column:1;grid-row:1;justify-self:start;width:44px!important;height:44px!important;margin:0!important}
+html.mx #home .mh-ust .mh-sat .mh-ay svg{width:21px!important;height:21px!important}
+html.mx #home .mh-ust .mh-sat .ind-pill{grid-column:3;grid-row:1;justify-self:end;margin:0!important}
+@media (max-width:480px){html.mx #home .mh-ust .mh-sat .ind-pill{width:44px!important;height:44px!important;padding:0!important;justify-content:center}html.mx #home .mh-ust .mh-sat .ind-pill span{display:none!important}}
+/* Selam yazısı bütün başlığın üstünde ortada; altında küçük amblem ve ad, ezan vakti ekranındaki gibi */
+html.mx #home .mh-ust .mh-sat .mh-ad{display:grid!important;grid-template-columns:auto auto;gap:3px 9px!important}
+html.mx #home .mh-ust .mh-sat .mx-ad-t{display:contents}
+html.mx #home .mh-ust .mh-sat .mx-ad-t small{grid-column:1/-1;grid-row:1;justify-self:center;letter-spacing:.08em}
+html.mx #home .mh-ust .mh-sat .mh-lg{grid-column:1;grid-row:2;align-self:center;width:38px!important;height:38px!important;padding:0!important;border-radius:9px!important;box-shadow:none!important}
+html.mx #home .mh-ust .mh-sat .mx-ad-t b{grid-column:2;grid-row:2;align-self:center;font-size:clamp(25px,4vh,31px)!important;line-height:1.15!important}
+@media (min-width:700px){html.mx #home .mh-ust .mh-sat .mh-lg{width:48px!important;height:48px!important}html.mx #home .mh-ust .mh-sat .mx-ad-t b{font-size:38px!important}}
+/* Vakit satırı: temanın koyu renginde, beyaz yazı (güneşte de okunur) */
+html.mx #home .mx-vb{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;box-sizing:border-box;padding:6px 40px 6px 18px;border:0;border-radius:16px;background:var(--mx-koyu);box-shadow:none;color:#fff;font-size:17px;-webkit-font-smoothing:antialiased}
+html.mx #home .mx-vb::before,html.mx #home .mx-vb::after{display:none}
+html.mx #home .mx-vb b{color:#fff;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}html.mx #home .mx-vb b em{font-style:normal;color:#F1D99B;margin-left:7px}
+html.mx #home .mx-vb span{font-size:17px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+html.mx #home .mx-vb .mx-ok{position:absolute;right:17px;top:50%;margin-top:-5px;border-color:#F1D99B}
+/* Sekiz eşit kutu */
+html.mx #home .hmgrid.hmgrid{grid-template-rows:repeat(4,minmax(0,1fr))!important}
+html.mx{--mx-oyH:0px}html.mx.mx-oyn{--mx-oyH:60px}
+@media (min-width:900px) and (orientation:landscape){html.mx #home .hmgrid.hmgrid{grid-template-rows:repeat(2,minmax(0,1fr))!important}}
+/* Dar telefon ve yan çevrilmiş telefon */
+@media (max-width:350px){html.mx.mx body #home .hmgrid .tile.mx-tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli){padding:6px 10px!important}html.mx.mx body #home .hmgrid .tile.mx-tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli) b{font-size:14px!important}}
+@media (orientation:landscape) and (max-height:520px) and (max-width:1099px){
+ html.mx #home .mh-ust .mh-sat .ind-pill{width:44px!important;height:44px!important;padding:0!important;justify-content:center}html.mx #home .mh-ust .mh-sat .ind-pill span{display:none!important}
+ html.mx.mx #home .hmgrid.hmgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important}
+ html.mx.mx body #home .hmgrid .tile.mx-tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli){padding:4px 10px!important}
+ html.mx.mx body #home .hmgrid .tile.mx-tile.mx-tile .hm-sub,html.mx.mx body #home .hmgrid .tile.mx-tile.mx-tile .mx-cip{display:none!important}
+ html.mx.mx body #home .hmgrid .tile.mx-tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli) b{font-size:12.5px!important}
+}
