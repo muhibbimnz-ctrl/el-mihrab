@@ -112,13 +112,6 @@ html.mx #home .mh-dua{display:flex!important;align-items:center;justify-content:
 html.mx #home .mh-dua::before,html.mx #home .mh-dua::after{display:none!important}
 html.mx #home .mh-dua .mx-dal{width:52px}
 html.mx #home .mh-oz{display:none!important}
-.mx-vb{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 2px;padding:11px 40px;min-height:46px;text-decoration:none;color:var(--mx-altinK);font:500 17px/1.2 var(--mx-sans);
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Cg fill='none' stroke='%23C9A45C' stroke-width='1.1'%3E%3Cpath d='M40 2H22C14 2 10 10 4 23c6 13 10 21 18 21h18'/%3E%3Cpath d='M40 6H24c-6 0-9 7-14 17 5 10 8 17 14 17h16' stroke-opacity='.6'/%3E%3Cpath d='M26 23c0-5 4-8 8-6s2 7-1 6-3-3-1-4'/%3E%3Cpath d='M26 23c0 5 4 8 8 6s2-7-1-6-3 3-1 4'/%3E%3C/g%3E%3C/svg%3E") left center/auto 100% no-repeat,
- url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 46'%3E%3Cg fill='none' stroke='%23C9A45C' stroke-width='1.1' transform='matrix(-1 0 0 1 40 0)'%3E%3Cpath d='M40 2H22C14 2 10 10 4 23c6 13 10 21 18 21h18'/%3E%3Cpath d='M40 6H24c-6 0-9 7-14 17 5 10 8 17 14 17h16' stroke-opacity='.6'/%3E%3Cpath d='M26 23c0-5 4-8 8-6s2 7-1 6-3-3-1-4'/%3E%3Cpath d='M26 23c0 5 4 8 8 6s2-7-1-6-3 3-1 4'/%3E%3C/g%3E%3C/svg%3E") right center/auto 100% no-repeat,
- linear-gradient(var(--mx-altin2),var(--mx-altin2)) center top/calc(100% - 64px) 1.1px no-repeat,linear-gradient(var(--mx-altin2),var(--mx-altin2)) center bottom/calc(100% - 64px) 1.1px no-repeat,
- linear-gradient(var(--mx-kart),var(--mx-kart)) center/calc(100% - 40px) calc(100% - 4px) no-repeat}
-.mx-vb b{color:var(--mx-koyu);font-weight:700}
-.mx-vb .mx-vb-i{width:24px;height:24px;color:var(--mx-koyu)}
 html.mx #home .hm{padding:0 14px 8px!important;gap:12px!important}
 html.mx #home .hmgrid{gap:12px!important;grid-template-rows:1fr 1fr 1fr auto!important}
 html.mx #home .hmgrid .tile.mx-tile{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;text-align:left!important;padding:12px 14px 12px!important;gap:3px!important;color:var(--mx-ink)!important;overflow:hidden}
@@ -322,7 +315,7 @@ html.mx .mx-ad-t b{font-size:clamp(28px,4.6vh,40px)!important}
 html.mx .mx-ad-t small{font-size:clamp(10.5px,1.4vh,12.5px)!important}
 html.mx #home .mx-ayrac{height:clamp(12px,2vh,20px);margin:clamp(2px,.6vh,6px) auto 0}
 html.mx #home .mh-dua{font-size:clamp(15px,2.2vh,19px)!important}
-html.mx #home .mx-vb{min-height:0;padding:clamp(6px,1.1vh,11px) 40px;margin:clamp(6px,1.2vh,12px) 0 0;font-size:clamp(14px,2vh,17px)}
+
 html.mx #home .hmgrid{flex:1 1 auto!important;min-height:0!important;height:auto!important;width:100%!important;margin:0!important;display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:repeat(3,minmax(0,1fr)) minmax(0,.66fr)!important;gap:clamp(6px,1.1vh,12px)!important}
 html.mx body #home .hmgrid .tile.mx-tile{position:relative;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;min-height:0!important;height:auto!important;aspect-ratio:auto!important;padding:clamp(6px,1.2vh,12px) 12px!important;gap:clamp(1px,.4vh,4px)!important;overflow:hidden!important;grid-column:auto!important}
 html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:calc(clamp(28px,6.6vh,58px)*.83)!important;height:clamp(28px,6.6vh,58px)!important;margin:0 0 clamp(2px,.5vh,6px)!important;flex:none}
@@ -346,7 +339,7 @@ html.mx .mx-alt a{padding:8px 2px 7px}
  html.mx #home .hm{max-width:1180px!important;padding:0 28px 14px!important}
  html.mx #home .hm>header.mh-ust{margin:0 -28px!important;padding:clamp(10px,2vh,22px) 28px 0!important}
  html.mx #home .mh-ust .mh-in{max-width:1180px!important;margin:0 auto}
- html.mx #home .mx-vb{max-width:640px;margin-left:auto;margin-right:auto}
+ 
  html.mx #home .hmgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important;gap:clamp(10px,1.8vh,18px)!important}
 
  html.mx body #home .hmgrid .tile.mx-tile{padding:clamp(10px,2vh,22px) clamp(14px,1.4vw,22px)!important}
@@ -389,7 +382,7 @@ html.mx #home .hmgrid{flex:none!important}
 html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hDinle.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:15.5px!important}
 html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hDinle.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:12.5px!important;text-align:left!important}
 @media (min-width:900px){html.mx body #home .hmgrid #hKadem.mx-tile b,html.mx body #home .hmgrid #hDiller.mx-tile b,html.mx body #home .hmgrid #hDinle.mx-tile b,html.mx body #home .hmgrid #hSesli.mx-tile b{font-size:16.5px!important}html.mx body #home .hmgrid #hKadem.mx-tile .hm-sub,html.mx body #home .hmgrid #hDiller.mx-tile .hm-sub,html.mx body #home .hmgrid #hDinle.mx-tile .hm-sub,html.mx body #home .hmgrid #hSesli.mx-tile .hm-sub{font-size:13px!important}}
-@media (max-height:760px){html.mx #home .mh-dua,html.mx #home .mx-ayrac{display:none!important}html.mx #home .mx-vb{margin-top:6px}}
+@media (max-height:760px){html.mx #home .mh-dua,html.mx #home .mx-ayrac{display:none!important}}
 @media (max-height:720px){html.mx body #home .hmgrid .tile.mx-tile .hm-sub{-webkit-line-clamp:1}html.mx body #home .hmgrid .tile.mx-tile .mx-rozet{width:28px!important;height:34px!important}html.mx body #home .hmgrid .tile.mx-tile{padding:7px 10px 8px!important}}
 @media (min-width:900px){html.mx #home .hmgrid{margin-top:auto!important;margin-bottom:auto!important}}
 
@@ -493,8 +486,8 @@ html.mx #home .mx-ad-t small{white-space:nowrap;overflow:hidden;text-overflow:el
 html.mx #home .mx-ad-t b{overflow:hidden;text-overflow:ellipsis}
 /* Kutucuk başlığı tek satır: yazı tipi değişse de kutunun içi oynamaz */
 html.mx body #home .hmgrid .tile.mx-tile b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block!important;flex:none!important;max-width:100%}
-html.mx #home .mx-vb,html.mx #home .mx-vb *{white-space:nowrap}
-html.mx #home .mx-vb span{overflow:hidden;text-overflow:ellipsis;min-width:0}
+
+
 /* Telefonda (≤899px) kutucuk başlığı kutuya sığacak boyda: "Namaz ve Kur'an" kesilmez */
 @media (max-width:899px){html.mx body #home .hmgrid .tile.mx-tile b{font-size:max(14.5px,min(clamp(15px,2.15vh,18.5px),calc((50vw - 56px)/8.4)))!important}}
 /* Kutucuk yüksekliği ızgaradan gelir; içindekiler sığmazsa (kısa ekran) önce çip, sonra rozet küçülür — taşan yarım çip görünmez */
@@ -576,7 +569,12 @@ html.mx[data-mxs=ihtisas] .alan .rk .ar{font-size:11.5px!important;line-height:1
 html.mx #home .mh-ust .mh-sat{display:grid!important;grid-template-columns:minmax(44px,1fr) auto minmax(44px,1fr);align-items:center;gap:4px}
 html.mx #home .mh-ust .mh-sat .mh-ad{grid-column:2;grid-row:1;justify-content:center;gap:10px!important}
 html.mx #home .mh-ust .mh-sat .mx-ad-t{flex:0 1 auto}
-html.mx #home .mh-ust .mh-sat .mh-ay{grid-column:1;grid-row:1;justify-self:start;width:44px!important;height:44px!important;margin:0!important}
+html.mx #home .mh-ust .mh-sat .mh-ay{grid-column:3;grid-row:1;justify-self:end;width:44px!important;height:44px!important;margin:0!important}
+/* Ayarlar sağda; İndir düğmesi varsa üstte o, altında Ayarlar durur (geniş ekranda yan yana) */
+html.mx #home .mh-ust .mh-sat .ind-pill{align-self:start}html.mx #home .mh-ust .mh-sat .ind-pill~.mh-ay{align-self:start;transform:translateY(47px)}
+@media (max-width:699px) and (min-height:761px){html.mx.mx-web #home .mh-dua .mx-dal{display:none}}
+@media (max-width:699px) and (max-height:760px){html.mx #home .mh-ust .mh-sat:has(.ind-pill){min-height:92px}}
+@media (min-width:700px){html.mx #home .mh-ust .mh-sat{grid-template-columns:minmax(230px,1fr) auto minmax(230px,1fr)}html.mx.mx #home .mh-ust .mh-sat .ind-pill{align-self:center;margin-right:54px!important}html.mx #home .mh-ust .mh-sat .ind-pill~.mh-ay{align-self:center;transform:none}}
 html.mx #home .mh-ust .mh-sat .mh-ay svg{width:21px!important;height:21px!important}
 html.mx #home .mh-ust .mh-sat .ind-pill{grid-column:3;grid-row:1;justify-self:end;margin:0!important}
 @media (max-width:480px){html.mx #home .mh-ust .mh-sat .ind-pill{width:44px!important;height:44px!important;padding:0!important;justify-content:center}html.mx #home .mh-ust .mh-sat .ind-pill span{display:none!important}}
@@ -587,11 +585,10 @@ html.mx #home .mh-ust .mh-sat .mx-ad-t small{grid-column:1/-1;grid-row:1;justify
 html.mx #home .mh-ust .mh-sat .mh-lg{grid-column:1;grid-row:2;align-self:center;width:38px!important;height:38px!important;padding:0!important;border-radius:9px!important;box-shadow:none!important}
 html.mx #home .mh-ust .mh-sat .mx-ad-t b{grid-column:2;grid-row:2;align-self:center;font-size:clamp(25px,4vh,31px)!important;line-height:1.15!important}
 @media (min-width:700px){html.mx #home .mh-ust .mh-sat .mh-lg{width:48px!important;height:48px!important}html.mx #home .mh-ust .mh-sat .mx-ad-t b{font-size:38px!important}}
-/* Vakit satırı: temanın koyu renginde, beyaz yazı (güneşte de okunur) */
-html.mx #home .mx-vb{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;box-sizing:border-box;padding:6px 18px;border:0;border-radius:16px;background:var(--mx-koyu);box-shadow:none;color:#fff;font-size:17px;-webkit-font-smoothing:antialiased}
-html.mx #home .mx-vb::before,html.mx #home .mx-vb::after{display:none}
-html.mx #home .mx-vb b{color:#fff;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}html.mx #home .mx-vb b em{font-style:normal;color:#F1D99B;margin-left:7px}
-html.mx #home .mx-vb span{font-size:17px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+
+
+
+
 /* Sekiz eşit kutu */
 html.mx #home .hmgrid.hmgrid{grid-template-rows:repeat(4,minmax(0,1fr))!important}
 html.mx{--mx-oyH:0px}html.mx.mx-oyn{--mx-oyH:60px}

@@ -73,7 +73,10 @@ A.addEventListener('error',function(){if(!cal||!A.getAttribute('src'))return;if(
 function ortam(){if(!('mediaSession' in navigator))return;var M=navigator.mediaSession;try{M.metadata=ez?new MediaMetadata({title:AD[ez.q.s-1]+' '+ez.n+'. âyet',artist:K[ez.q.k].ad,album:'el-Mihrâb · Ezber',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]}):cs?new MediaMetadata({title:AD[cs.s-1]+' '+cs.a+'. âyet',artist:cs.k.ad,album:'el-Mihrâb · Çalış',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]}):cal?new MediaMetadata({title:parca(cal.k,cal.n),artist:cal.k.ad,album:'el-Mihrâb · Kur’an Dinle',artwork:[{src:'icon-192.png',sizes:'192x192',type:'image/png'},{src:'icon-512.png',sizes:'512x512',type:'image/png'}]}):null}catch(e){}}
 if('mediaSession' in navigator)[['play',function(){ez?ezDur(0):cs?csOyna():A.play()}],['pause',function(){ez?ezDur(1):cs?cs.au.pause():A.pause()}],['previoustrack',function(){ez?ezGit(-1):cs?csGit(cs.a-1):onceki()}],['nexttrack',function(){ez?ezGit(1):cs?csGit(cs.a+1):gec(1)}],['seekbackward',function(){if(!ez&&!cs)atla(-15)}],['seekforward',function(){if(!ez&&!cs)atla(15)}],['seekto',function(e){if(!ez&&!cs&&e.seekTime!=null)A.currentTime=e.seekTime}]].forEach(function(x){try{navigator.mediaSession.setActionHandler(x[0],x[1])}catch(e){}});
 function onceki(){if(!cal)return;if(A.currentTime>5||cal.i===0){A.currentTime=0;zaman()}else gec(-1)}
-addEventListener('pagehide',yaz);document.addEventListener('visibilitychange',function(){if(document.hidden)yaz()});
+/* Sayfadan çıkılırken çalıyorsa ses öbür bölümde sürer (kalkan.js 13, ses-devam.js); dönünce buradan devam eder */
+var caliyor=window.mihrabSes?mihrabSes.izle(A):function(){return false};
+addEventListener('pagehide',function(){yaz();if(cal&&caliyor()){var c=cal;mihrabSes.birak({tur:'dinle',k:c.k.id,L:c.L,l:c.l,hat:c.hat?1:0,i:c.i,t:c.t0||A.currentTime||0,u:c.L.map(function(n){return adres(c.k,n)}),b:c.L.map(function(n){return parca(c.k,n)}),alt:c.k.ad,hiz:S.hiz,tek:tekrar?1:0,uyku:uyku||0,uykuSon:uykuSon?1:0,don:'/dinle.html'})}if(!A.paused)A.pause()});
+document.addEventListener('visibilitychange',function(){if(document.hidden)yaz()});
 
 /* Kârîyi kısaca dinleme: Fâtiha'dan (cüz okuyanda ilk cüzden) 20 saniye */
 var D=new Audio(),orn='',ornT=0;D.preload='none';
@@ -242,9 +245,9 @@ function calListe(){var q=duz(aS.trim()),y=S.cl?S.cl.y:{},L=ara(1,114).filter(fu
 function vahiy(){return window.Vahiy?Promise.resolve(window.Vahiy):vhP||(vhP=new Promise(function(o,h){var s=document.createElement('script');s.src='vahiy.js?v=1';s.onload=function(){o(window.Vahiy)};s.onerror=function(){vhP=null;s.remove();h()};document.head.appendChild(s)}))}
 function calAc(s,a){if(cs)return;cSek='kelime';if(!A.paused)A.pause();ornekDur();var w=document.createElement('div'),au=new Audio(),k=K[S.k].a?K[S.k]:S.ez&&K[S.ez.k]&&K[S.ez.k].a?K[S.ez.k]:K.husary;cs={s:s,a:a,w:w,au:au,k:k,kw:0,kk:null,me:null,no:0,den:0};
  w.className='o-t c-t';w.style.zIndex=67;w.setAttribute('role','dialog');w.setAttribute('aria-label','Çalış');
- w.innerHTML='<div class="c-ic"><div class="o-u"><button type="button" data-in aria-label="Geri">'+IK.asagi+'</button><span>'+AD[s-1]+' Sûresi</span><select class="c-s" aria-label="Âyet seç"></select></div><p class="c-a" lang="ar" dir="rtl"></p><p class="c-kr">'+esc(k.ad)+'</p>'+
- '<div class="o-d c-d"><button type="button" data-onc aria-label="Önceki âyet">'+IK.geri+'</button><button type="button" class="p"></button><button type="button" data-tk aria-label="Âyeti sürekli tekrarla">'+IK.tek+'</button><button type="button" data-son aria-label="Sonraki âyet">'+IK.ileri+'</button></div>'+
- '<div class="k-sek c-sk" role="tablist">'+CSK.map(function(x){return'<button type="button" role="tab" data-cb="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div class="c-k"></div><a class="c-sf">Tefsirini Safvet’te oku ›</a></div>';
+ w.innerHTML='<div class="c-ic"><div class="o-u"><button type="button" data-in aria-label="Geri">'+IK.asagi+'</button><span>'+AD[s-1]+' Sûresi</span><i class="c-bs"></i></div><p class="c-a" lang="ar" dir="rtl"></p><p class="c-kr">'+esc(k.ad)+'</p>'+
+ '<div class="o-d c-d"><i class="c-bs"></i><button type="button" class="p"></button><button type="button" data-tk aria-label="Âyeti sürekli tekrarla">'+IK.tek+'</button></div>'+
+ '<div class="k-sek c-sk" role="tablist">'+CSK.map(function(x){return'<button type="button" role="tab" data-cb="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div class="c-k"></div><div class="c-al"><button type="button" data-onc>Önceki</button><label><span></span><select class="c-s" aria-label="Âyet seç"></select></label><button type="button" class="c-sn" data-son>Sonraki âyet</button></div></div>';
  document.body.appendChild(w);var es=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden';if(C)C.style.visibility='hidden';uyanik(1);
  katAc(function(){au.pause();au.removeAttribute('src');w.remove();cs=null;document.documentElement.style.overflow=es;if(C)C.style.visibility='';uyanik(0);ortam();if(sek==='calis')icerik()});
  ['play','pause','ended'].forEach(function(o){au.addEventListener(o,csDug)});au.onplaying=function(){if(cs)cs.den=0};au.onended=function(){if(cs&&cTek){au.currentTime=0;au.play()}};
@@ -261,7 +264,7 @@ function csGit(a){if(!cs||!cs.kk||a<1||a>cs.kk.length)return;cs.a=a;cs.kw=0;csCi
 /* sarf ve nahiv okunurken ses durur, kelime ya da meale dönünce sürer */
 function csSekme(x){var d=function(s){return s==='sarf'||s==='irab'};if(d(x)&&!d(cSek)&&!cs.au.paused){cs.au.pause();cs.dv=1}else if(!d(x)&&d(cSek)&&cs.dv)csOyna(1);cSek=x;csCiz()}
 function csCiz(yeni){var c=cs,w=c.w,a=c.a,k=$('.c-k',w);if(!c.kk)return;var W=c.kk[a-1].w,der=cSek==='sarf'||cSek==='irab';
- if(yeni){$('.c-s',w).value=a;$('[data-onc]',w).disabled=a<2;$('[data-son]',w).disabled=a>=c.kk.length;$('.c-sf',w).href='safvet.html#'+c.s+':'+a;var y=S.cl?S.cl.y:{};y[c.s]=a;S.cl={s:c.s,y:y};kaydet()}
+ if(yeni){$('.c-s',w).value=a;$('[data-onc]',w).disabled=a<2;$('[data-son]',w).disabled=a>=c.kk.length;$('.c-al span',w).textContent=a+' / '+c.kk.length;var y=S.cl?S.cl.y:{};y[c.s]=a;S.cl={s:c.s,y:y};kaydet()}
  if(yeni)setTimeout(function(){if(cs!==c||c.a!==a||navigator.connection&&navigator.connection.saveData)return;vahiy().then(function(V){return V.ayet(c.s,a,W)}).catch(function(){});if(a<c.kk.length){c.on=c.on||new Audio();c.on.preload='auto';c.on.src=csAdres(a+1)}},900);
  $('.c-a',w).innerHTML=W.map(function(x,i){return'<button type="button" data-kw="'+i+'"'+(der&&i===c.kw?' class="on"':'')+'>'+esc(x[0])+'</button>'}).join(' ')+' '+no(a);
  $$('[data-cb]',w).forEach(function(b){var o=b.dataset.cb===cSek;b.classList.toggle('on',o);b.setAttribute('aria-selected',o)});csDug();var s=++c.no;
@@ -270,5 +273,8 @@ function csCiz(yeni){var c=cs,w=c.w,a=c.a,k=$('.c-k',w);if(!c.kk)return;var W=c.
  c.kw=Math.min(c.kw,W.length-1);var x=W[c.kw],bas='<div class="c-kb"><button type="button" data-kw="'+(c.kw+1)+'"'+(c.kw>=W.length-1?' disabled':'')+' aria-label="Sonraki kelime">'+IK.asagi+'</button><div><b lang="ar" dir="rtl">'+esc(x[0])+'</b><small>'+esc(x[3])+' · '+(c.kw+1)+' / '+W.length+'</small></div><button type="button" data-kw="'+(c.kw-1)+'"'+(c.kw<1?' disabled':'')+' aria-label="Önceki kelime">'+IK.asagi+'</button></div>';
  k.innerHTML=bas+'<p class="k-bos">Yükleniyor…</p>';
  vahiy().then(function(V){return V.ayet(c.s,a,W).then(function(R){if(cs!==c||s!==c.no)return;var r=R[c.kw],t=r&&r[cSek==='sarf'?3:1];k.innerHTML=bas+(t?'<div class="c-v" lang="ar" dir="rtl">'+V.bicim(t)+'</div><p class="k-not">Kaynak: Vahiy (Merkezü Tefsîr), Arapça metin aynen.</p>':'<p class="k-bos">Bu kelime için bilgi yok.</p>')})}).catch(function(){if(cs===c&&s===c.no)k.innerHTML=bas+'<p class="k-bos">Bilgi alınamadı. İnternet bağlantını kontrol et.<br><button type="button" class="c-yn" data-kw="'+c.kw+'">Yeniden dene</button></p>'})}
+if(window.mihrabSes)mihrabSes.al('dinle',function(r,oyna){var k=K[r.k];if(!k||!Array.isArray(r.L)||!r.L[r.i]||ez||cs)return;tekrar=!!r.tek;uyku=r.uyku>Date.now()?r.uyku:0;uykuSon=!!r.uykuSon;
+ if(oyna)basla(k,r.L[r.i],{L:r.L,l:r.l,hat:r.hat,t:r.t});else if(cal)basla(k,r.L[r.i],{L:r.L,l:r.l,hat:r.hat,t:r.t,dur:true});
+ else{S.son={k:k.id,n:r.L[r.i],t:Math.floor(r.t),l:r.l,L:r.l&&!r.hat?r.L:undefined,hat:r.hat?1:undefined};if(r.hat)S.hat[k.c?'c':'s']={n:r.L[r.i],t:Math.floor(r.t)};kaydet();icerik()}});
 icerik();if(S.son)setTimeout(function(){if(!cal&&S.son)isit(K[S.son.k],S.son.n)},2500);
 })();

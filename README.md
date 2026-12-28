@@ -6,9 +6,19 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Minhâcü’t-tâlibîn, 3. cilt (28 Aralık 2026, sw v1222)
+## Minhâcü’t-tâlibîn, 3. cilt (28 Aralık 2026, sw v1225)
 - Nikâh, mehir, muhâlea, talâk, ric‘at, îlâ, zıhâr, kefaret, liân, iddet, istibrâ, süt akrabalığı, nafaka ve hadâne: 214 ünite, 2726 dipnot, 1070 soru, 856 temrin, PDF (1253 sayfa). Kitap şimdi 807 ünite. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=78`.
 - 1. ve 2. cildin PDF’i imlâ birliği ve tek satırlık tercüme yuvarlağı için yenilendi. Son cilt (cinâyetler, hadler, cihad, yargı) hazırlanıyor. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`.
+## v1224 — İhtisas: sade alan sayfası ve okuma sırası
+- Alan sayfasındaki büyük renkli kart (Arapça ad, amblem, açıklama) kalktı; "?" üst çubuğa taşındı. Kutucuklar ve simgeler aynı.
+- Program sekmesi: üstte "Buradan başla / Sıradaki kitap", altında beş seviyede numaralı kitaplar; her kitap PDF'ine veya uygulamadaki metnine bağlı. Eski program işaretleri korunur.
+- "Başvuru kitapları" (lazım oldukça bakılır) ve "Dikkat edilecekler" ayrı bölümlerde. Veri: `data/ihtisas/yol.json`, üretici ve denetim: `tools/ihtisas/yol_yap.py`.
+- Karanlık temalı cihazlarda ihtisas kartlarında yazı okunmuyordu; düzeltildi.
+
+## Ses bölümden bölüme sürer (28 Aralık 2026, sw v1222)
+- Kur’an Dinle ya da Sesli Kitaplık çalarken başka sayfaya geçilince ses kaldığı yerden sürer. Ayrılan sayfa `mihrabSes.birak()` ile kaydı yazar (`mihrab.ses`), açılan sayfa sahibiyse kendisi, değilse `ses-devam.js` (küçük oynatıcı) devralır. Kod: `kalkan.js` 13. madde. Dosya yalnız gerektiğinde iner. Tarayıcı dokunulmadan ses başlatmaya izin vermezse ilk dokunuşta sürer. Tarayıcı sayfayı hafızaya (bfcache) alırken sesi pagehide’dan önce kendisi durdurur ve dönen sayfa kayıt yazılmadan açılabilir; ikisi de gözetilir (v1223). Test: `tools/guvenlik/ses-devam-test.cjs`, `ses-hafiza-test.cjs`.
+- Ana ekran: vakit kutusu kalktı; Ayarlar sağda, İndir düğmesi varsa onun altında.
+- Çalış: âyet seçme kutusu yerine altta “Önceki · 3 / 200 · Sonraki âyet”; Safvet linki kalktı.
 
 ## Hız turu (28 Aralık 2026, sw v1221)
 - Kur’an Dinle: metindeki ekran dışı âyetler çizilmez (`content-visibility`; `getir()` yeri düzeltir). Metin ve takip verisi çalarken, sıradaki sûrenin sesi son 40 saniyede, sarf/nahiv verisi ve sonraki âyet Çalış’ta önceden istenir (veri tasarrufu açıksa istenmez).

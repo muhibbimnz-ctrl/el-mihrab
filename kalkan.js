@@ -282,6 +282,29 @@
     W.addEventListener('load',function(){setTimeout(bak,3000)});document.addEventListener('visibilitychange',function(){if(!document.hidden)bak()});
   }}catch(e){}
 
+  /* 13) Kur'an Dinle / Sesli Kitaplık çalarken bölüm değişince ses sürer. Çalan sayfa ayrılırken mihrabSes.birak(kayıt) yazar;
+         açılan sayfa sesin sahibiyse mihrabSes.al(tur, iş) ile kendisi, değilse küçük oynatıcı (ses-devam.js) devralır. */
+  try{(function(){var SK='mihrab.ses',sahip='',is=null;
+    var oku=function(){try{var s=JSON.parse(W.localStorage.getItem(SK)||'null');return s&&Array.isArray(s.u)&&s.u.length?s:null}catch(e){return null}};
+    var koy=function(s){try{W.localStorage.setItem(SK,JSON.stringify(s))}catch(e){}};
+    var bak=function(){if(document.prerendering)return;var s=oku();if(!s)return;var taze=s.devam&&Date.now()-s.devam<15000;
+      if(s.tur===sahip){if(W.MihrabSes)W.MihrabSes.kapat();if(!taze&&!s.mini)return;var k=JSON.parse(JSON.stringify(s));s.devam=0;s.mini=0;koy(s);is(k,!!taze);return}
+      if(!taze)return;s.devam=0;koy(s);if(W.MihrabSes){W.MihrabSes.bak(s);return}
+      var e=document.createElement('script');e.src='/ses-devam.js?v=2';e.onload=function(){W.MihrabSes.bak(s)};document.head.appendChild(e)};
+    /* Tarayıcı sayfayı hafızaya alırken sesi pagehide'dan ÖNCE kendisi durdurur; o durumda da "çalıyordu" sayılır */
+    var izle=function(a){var dur=0,elle=0,es=a.pause;a.pause=function(){elle=1;return es.apply(a,arguments)};a.addEventListener('play',function(){dur=0;elle=0});a.addEventListener('pause',function(){dur=Date.now()});a.addEventListener('emptied',function(){dur=1});
+      var basladi=0;a.addEventListener('playing',function(){basladi=1});a.addEventListener('emptied',function(){basladi=0});
+      return function(){return!a.ended&&(!a.paused||!!basladi&&!elle&&(!dur||Date.now()-dur<400))}};
+    W.mihrabSes={izle:izle,birak:function(s){s.devam=Date.now();s.mini=0;koy(s)},al:function(tur,f){sahip=tur;is=f;if(document.readyState==='complete')bak()}};
+    var ilk=function(){setTimeout(bak,0)};
+    if(document.prerendering)document.addEventListener('prerenderingchange',ilk,{once:true});
+    if(document.readyState==='complete')ilk();else W.addEventListener('load',ilk);
+    /* Hafızadan geri gelen sayfa, ayrılan sayfa kaydını yazmadan önce açılabilir: kayıt gelene kadar kısa süre yeniden bakılır */
+    var bekle=0,birkac=function(){bekle=Date.now()+4000;[0,120,350,800,1600,3000].forEach(function(z){setTimeout(function(){if(!document.hidden)bak()},z)})};
+    W.addEventListener('storage',function(e){if(e.key===SK&&Date.now()<bekle&&!document.hidden)bak()});
+    W.addEventListener('pageshow',function(e){if(e.persisted)birkac()});
+  })()}catch(e){}
+
   /* 6) Sayfadan çıkınca sesli okuma durur (Android'de başka sayfaya geçince ses devam edebiliyordu) */
   try{W.addEventListener('pagehide',function(){try{if(W.speechSynthesis)W.speechSynthesis.cancel()}catch(e){}})}catch(e){}
 })();

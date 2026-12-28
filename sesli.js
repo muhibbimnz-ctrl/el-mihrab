@@ -471,7 +471,8 @@ $('[data-metin]',P).onclick=function(){metinAc()};
 function menu(h,f){var w=document.createElement('div');w.className='sk-mn';w.innerHTML='<div>'+h+'</div>';document.body.appendChild(w);var gy=katAc(function(){w.remove()});w.kapa=function(){w.remove();katKapa(gy)};w.onclick=function(e){if(e.target===w)w.kapa()};f(w)}
 if('mediaSession' in navigator){try{var ms=navigator.mediaSession;ms.setActionHandler('play',function(){A.play()});ms.setActionHandler('pause',function(){A.pause()});ms.setActionHandler('seekbackward',function(){atla(-15)});ms.setActionHandler('seekforward',function(){atla(30)});
  ms.setActionHandler('previoustrack',function(){$('[data-onc]',P).click()});ms.setActionHandler('nexttrack',function(){$('[data-son]',P).click()})}catch(e){}}
-addEventListener('pagehide',ilerle);document.addEventListener('visibilitychange',function(){if(document.hidden)ilerle()});
+var caliyor=window.mihrabSes?mihrabSes.izle(A):function(){return false};
+addEventListener('pagehide',function(){ilerle();if(cal&&!cal.k.lz&&caliyor()){var k=cal.k,ad=k.tr||k.t;mihrabSes.birak({tur:'sesli',k:k.id,i:cal.i,t:A.currentTime||0,u:k.p.map(function(p){return p.u}),b:k.p.map(function(p,i){return k.p.length>1?(/^\s*[\d٠-٩]/.test(p.d||'')?'':(i+1)+'. ')+(p.d||ad):ad}),alt:k.p.length>1?ad:k.y.join('، '),hiz:S.hiz,tek:tekrar?1:0,uyku:uyku?uyku.son:0,uykuSon:uykuSon?1:0,don:location.pathname+location.search})}if(!A.paused)A.pause()});document.addEventListener('visibilitychange',function(){if(document.hidden)ilerle()});
 
 /* ---------- metinle dinleme ---------- */
 function metinAc(c){if(bekle){setTimeout(function(){metinAc(c)},40);return}if(!cal||!cal.k.pdf)return;if(P.classList.contains('buyuk')){kucult();setTimeout(function(){metinAc(c)},40);return}var k=cal.k,C=k.cilt;
@@ -497,6 +498,7 @@ yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.i
  /* son dinlenen kitabı oynatıcıda hazır beklet (çalmadan) */
  var son=Object.keys(S.k).map(function(i){return[BYID[i],S.k[i]]}).filter(function(x){return x[0]&&x[1].son}).sort(function(a,b){return b[1].son-a[1].son})[0];
  try{if(son)cal_(son[0],son[1].p,son[1].t,false)}catch(e){}
+ if(window.mihrabSes)mihrabSes.al('sesli',function(r,oyna){var k=BYID[r.k];if(!k)return;tekrar=!!r.tek;$('[data-tekrar]',P).classList.toggle('on',tekrar);uyku=r.uyku>Date.now()?{son:r.uyku}:null;uykuSon=!!r.uykuSon;uykuGoster();cal_(k,r.i,r.t,oyna)});
  ciz();slvBit()});
 })();
 
