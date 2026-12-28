@@ -838,3 +838,10 @@ Hedef: Emsile, Binâ, Maksûd, İzzî’yi bitiren biri **sarf ilmini bitirmiş*
   - 17.1 «لن» ibaresindeki «ونصب» yalnız Şeyhzâde'de; 17.4 «كأن، لكن، لعل، ليت» ibareleri yalnız Ezherî'de (metne alınmadı).
   - 18.4 (tek harfli kelime) ve 18.7'nin sonu (hâtime) yalnız Ezherî'de; 3.18 (Ferezdak beyti) bazı nüshalarda yok.
   - 13.3 «لو لم يخف الله لم يعصه» sözünün kaynağı; `kt:` işaretli öteki maddeler; bütün hareke, tercüme ve i‘râb.
+
+## Ramazan vaazları — 28 Aralık 2026 (30 günde 30 vaaz)
+- **30 yeni vaaz** `ramazan-01`…`ramazan-30`: `tools/vaaz/v12.py`, `v13.py`, `v14.py` (onar gün, `grup: ramazan`, `gun`). Cuma vaazlarının düzeniyle: 2 âyet + 4 hadis, her birinde tefsir/şerh, nasihat ve çıkarım; menkıbe, varsa selef sözü, “Bugünün Ameli”, özet, kapanış duası. Hiçbir âyet/hadis kaynağı eski 50 vaazda ya da birbirinde tekrar etmez (yalnız seyyidü’l-istiğfar, Buhârî 6306, bilerek alındı).
+- **Kaynak denetimi:** âyetler `data/q/quran-simple`dan, hadis metinleri harekeli hadis veri tabanından alındı. İbn Kesîr, İbn Hacer, Nevevî, Mübârekfûrî, Azîmâbâdî ve İbn Receb’e nispet edilen her sözün Arapça ibaresi Şâmile sayfasında arandı ve bulundu. Kaynak gösterilmeyen şerhler bizim açıklamamızdır. “Evveli rahmet, ortası mağfiret…” rivayetinin zayıf olduğu 10. günde yazıldı.
+- `yap.py`: liste.json `g` alanına “ramazan”. `vaaz.html`: “Ramazan’ın 30 günü” süzgeci. Bu vaazlar “Haftanın vaazı” seçimine girmez (`vaaz.html` ve `index.html`).
+- PDF yazı tipi: npm `@fontsource/source-serif-4` (latin + latin-ext, fontTools ile birleştirildi) ve Amiri. Yalnız 30 yeni PDF üretildi.
+- **Hoca kontrolü bekler:** mealler, hadis numaraları, harekeler.

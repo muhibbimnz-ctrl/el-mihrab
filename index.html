@@ -1479,11 +1479,11 @@ async function hutbeVaaz(){const H=$('#gHutbe'),Vz=$('#gVaaz');if(!H||H.dataset.
     const o=$('[data-o]',H);if(o)o.onclick=()=>ac(h.baslik,'Cuma hutbesi · '+tr,h.metin.map(p=>`<p>${esc(p)}</p>`).join('')+`<p class="gs">Kaynak: Diyanet İşleri Başkanlığı, Din Hizmetleri Genel Müdürlüğü</p>`);
     const sb=$('[data-s]',H);if(sb){let au=null;sb.onclick=()=>{if(au&&!au.paused){au.pause();sb.textContent='▶ Dinle';return}au=au||new Audio(h.ses);au.play().then(()=>sb.textContent='⏸ Durdur').catch(()=>toast('Ses açılamadı'));au.onended=()=>sb.textContent='▶ Dinle'}}
     $('[data-g]',H).onclick=()=>ac('Önceki hutbeler','Diyanet İşleri Başkanlığı',(d.hutbeler||[]).map(x=>`<p style="font-size:15px;margin:0 0 8px"><b>${esc(new Date(x.tarih+'T12:00').toLocaleDateString('tr-TR'))}</b> · ${esc(x.baslik)} ${x.pdf?`· <a href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF</a>`:''} ${x.ses?`· <a href="${esc(x.ses)}" target="_blank" rel="noopener">ses</a>`:''}</p>`).join(''))}}catch(e){H.remove()}
-  if(Vz)try{const d=await (await fetch('data/vaaz/liste.json',{cache:'no-cache'})).json();const L=d.vaazlar||[];if(L.length){
+  if(Vz)try{const d=await (await fetch('data/vaaz/liste.json',{cache:'no-cache'})).json();const H0=d.vaazlar||[],L=H0.filter(x=>x.g!=='ramazan');if(L.length){
     let hb='';try{hb=((await (await fetch('data/hutbe.json')).json()).hutbeler||[])[0].baslik||''}catch(e){}
     const kk=x=>String(x||'').toLocaleLowerCase('tr-TR');let v=L.find(x=>(x.etiket||[]).some(t=>kk(hb).includes(kk(t))));
     if(!v){const t=new Date(),j=new Date(t.getFullYear(),0,1);v=L[Math.floor((t-j)/6048e5)%L.length]}
-    Vz.innerHTML=`<div class="gk">Haftanın vaazı${hb?' · hutbeye uygun':''}</div><b class="t">${esc(v.b)}</b><div class="gs">${esc(v.ozet)}</div><div class="row"><a href="vaaz.html?v=${encodeURIComponent(v.id)}">Oku</a><a href="data/vaaz/pdf/${encodeURIComponent(v.id)}.pdf" download>⬇ PDF</a><a href="vaaz.html">Tüm vaazlar (${L.length})</a></div>`}else Vz.remove()}catch(e){Vz.remove()}}
+    Vz.innerHTML=`<div class="gk">Haftanın vaazı${hb?' · hutbeye uygun':''}</div><b class="t">${esc(v.b)}</b><div class="gs">${esc(v.ozet)}</div><div class="row"><a href="vaaz.html?v=${encodeURIComponent(v.id)}">Oku</a><a href="data/vaaz/pdf/${encodeURIComponent(v.id)}.pdf" download>⬇ PDF</a><a href="vaaz.html">Tüm vaazlar (${H0.length})</a></div>`}else Vz.remove()}catch(e){Vz.remove()}}
 function gunluk(){hutbeVaaz();
   try{const f=new Intl.DateTimeFormat((LANG==='ar'?'ar':LANG==='en'?'en':'tr')+'-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'});
     const fa=new Intl.DateTimeFormat('ar-u-ca-islamic-umalqura-nu-arab',{day:'numeric',month:'long',year:'numeric'});

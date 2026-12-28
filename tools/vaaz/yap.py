@@ -64,7 +64,8 @@ def kisalt(v, k):
         else: d[int(son) if son.isdigit() else son] = yeni
 
 def vaaz(v, sira):
-    o = [f'<header class="vz-bas"><div class="vz-et">Vaaz · {sira}</div><h1>{e(v["b"])}</h1></header>']
+    ust = f'Ramazan Vaazları · {v["gun"]}. gün' if v.get('grup') == 'ramazan' else f'Vaaz · {sira}'
+    o = [f'<header class="vz-bas"><div class="vz-et">{e(ust)}</div><h1>{e(v["b"])}</h1></header>']
     hm = v.get('hamd', (HAMD_AR, HAMD_TR))
     o.append('<section class="vz-giris">' + ar(hm[0]) + mt(hm[1]) + ''.join(p(x, 'Muhterem Müminler!' if i == 0 else None) for i, x in enumerate(v['giris'].split('\n')))
              + f'<p class="vz-ozet"><b>Bu vaazda:</b> {e(v["konu"])}</p></section>')
@@ -132,7 +133,7 @@ if __name__ == '__main__':
     for i, v in enumerate(yukle(), start=1):
         h = vaaz(v, i)
         with open(os.path.join(OUT, v['id'] + '.html'), 'w', encoding='utf-8') as f: f.write(h)
-        liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket'], g=('gece' if v.get('grup') == 'gece' or v['id'] in MUBAREK else ''), s=hashlib.md5(h.encode()).hexdigest()[:8]))
+        liste.append(dict(id=v['id'], b=v['b'], ozet=v['ozet_kisa'], etiket=v['etiket'], g=('ramazan' if v.get('grup') == 'ramazan' else 'gece' if v.get('grup') == 'gece' or v['id'] in MUBAREK else ''), s=hashlib.md5(h.encode()).hexdigest()[:8]))
     with open(os.path.join(OUT, 'liste.json'), 'w', encoding='utf-8') as f:
         json.dump(dict(vaazlar=liste), f, ensure_ascii=False, indent=1)
     print(len(liste), 'vaaz')

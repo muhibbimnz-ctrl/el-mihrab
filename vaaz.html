@@ -43,7 +43,7 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
  var M=document.getElementById('m'),IND=document.getElementById('indir');
  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function kucuk(s){return String(s||'').toLocaleLowerCase('tr-TR')}
- function eslesen(L,baslik){var b=kucuk(baslik);for(var i=0;i<L.length;i++){var e=L[i].etiket||[];for(var j=0;j<e.length;j++)if(b.indexOf(kucuk(e[j]))>=0)return L[i]}
+ function eslesen(L,baslik){L=L.filter(function(x){return x.g!=='ramazan'});var b=kucuk(baslik);for(var i=0;i<L.length;i++){var e=L[i].etiket||[];for(var j=0;j<e.length;j++)if(b.indexOf(kucuk(e[j]))>=0)return L[i]}
   var t=new Date(),j0=new Date(t.getFullYear(),0,1);return L[Math.floor((t-j0)/6048e5)%L.length]}
  var id=new URLSearchParams(location.search).get('v');
  fetch('data/vaaz/liste.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
@@ -58,14 +58,14 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
   fetch('data/hutbe.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return{}}).then(function(hd){
    var h=(hd.hutbeler||[])[0],v=eslesen(L,h?h.baslik:''),o='';
    o+='<div class="hf"><div class="et">Bu haftanın vaazı</div>'+(h?'<div class="s">Cuma hutbesi: <b>'+esc(h.baslik)+'</b></div>':'')+'<b class="t">'+esc(v.b)+'</b><p class="s">'+esc(v.ozet)+'</p><a class="btn" href="vaaz.html?v='+esc(v.id)+'">Oku</a><a class="btn ik" href="data/vaaz/pdf/'+esc(v.id)+'.pdf" download>⬇ PDF</a></div>';
-   var G=L.filter(function(x){return x.g==='gece'}).length;
-   o+='<div class="ara"><input id="q" type="search" placeholder="Vaazlarda ara: kandil, sabır, komşu, Berat…" autocomplete="off" aria-label="Vaazlarda ara"><div class="fl"><button data-f="" class="on">Bütün vaazlar ('+L.length+')</button><button data-f="gece">Kandiller ve mübarek günler ('+G+')</button></div></div><div id="lis"></div>';
+   var G=L.filter(function(x){return x.g==='gece'}).length,R=L.filter(function(x){return x.g==='ramazan'}).length;
+   o+='<div class="ara"><input id="q" type="search" placeholder="Vaazlarda ara: kandil, sabır, komşu, Berat…" autocomplete="off" aria-label="Vaazlarda ara"><div class="fl"><button data-f="" class="on">Bütün vaazlar ('+L.length+')</button><button data-f="gece">Kandiller ve mübarek günler ('+G+')</button><button data-f="ramazan">Ramazan’ın 30 günü ('+R+')</button></div></div><div id="lis"></div>';
    M.innerHTML=o;
    var Q=document.getElementById('q'),LS=document.getElementById('lis'),F='';
    function nrm(s){return kucuk(s).replace(/[âà]/g,'a').replace(/[îì]/g,'i').replace(/[ûù]/g,'u').replace(/[’‘'`]/g,'')}
    function ciz(){var q=nrm(Q.value.trim()),k=q?q.split(/\s+/):[],h='',n=0;
     L.forEach(function(x,i){if(F&&x.g!==F)return;var m=nrm([x.b,x.ozet,(x.etiket||[]).join(' ')].join(' '));if(k.some(function(w){return m.indexOf(w)<0}))return;n++;
-     h+='<a class="li" href="vaaz.html?v='+esc(x.id)+'"><b><i>'+(i+1)+'.</i>'+esc(x.b)+'</b><span>'+esc(x.ozet)+'</span></a>'});
+     h+='<a class="li" href="vaaz.html?v='+esc(x.id)+'"><b>'+(x.g==='ramazan'?'':'<i>'+(i+1)+'.</i>')+esc(x.b)+'</b><span>'+esc(x.ozet)+'</span></a>'});
     LS.innerHTML=n?h:'<p class="bos">Aradığınız kelimeyle eşleşen vaaz bulunamadı. Başka bir kelime deneyin.</p>'}
    Q.oninput=ciz;Array.prototype.forEach.call(M.querySelectorAll('[data-f]'),function(b){b.onclick=function(){F=b.dataset.f;Array.prototype.forEach.call(M.querySelectorAll('[data-f]'),function(x){x.classList.toggle('on',x===b)});ciz()}});
    ciz()})
