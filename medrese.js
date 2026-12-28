@@ -296,7 +296,7 @@ function go(h){ location.hash = h }
 /* Geri düğmesi: bir önceki ekran zaten orasıysa geçmişte ona dönülür (kaldığın yer durur); değilse o ekran açılır. */
 const IZ = [], YERI = {}; let ESKI = null, GERI = false, SONY = 0;
 const yalinH = h => String(h || '').replace(/^#?\/?/, '');
-function geriGit(h){ const o = IZ.length > 1 ? yalinH(IZ[IZ.length - 2]) : null; if(o !== null && (o === yalinH(h) || o.startsWith('calismalar'))) history.back(); else go(h) }
+function geriGit(h){ if(IZ.length < 2 && /\/dinle(\.html)?([?#]|$)/.test(document.referrer) && history.length > 1) return history.back(); const o = IZ.length > 1 ? yalinH(IZ[IZ.length - 2]) : null; if(o !== null && (o === yalinH(h) || o.startsWith('calismalar'))) history.back(); else go(h) }
 function izle(){ const h = yalinH(location.hash); if(ESKI !== null && ESKI !== h) YERI[ESKI] = SONY; GERI = IZ.length > 1 && IZ[IZ.length - 2] === h; if(GERI) IZ.pop(); else if(IZ[IZ.length - 1] !== h) IZ.push(h); ESKI = h }
 addEventListener('scroll', () => { SONY = scrollY }, { passive: true });
 function yerineDon(){ const y = GERI ? YERI[ESKI] || 0 : 0; GERI = false; if(y) scrollTo(0, y); SONY = y }

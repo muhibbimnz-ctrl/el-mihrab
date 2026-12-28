@@ -9,7 +9,7 @@
 <title>Kur’an Dinle: Türk hafızlar ve meşhur kârîler | el-Mihrâb</title><meta name="description" content="Kur’ân-ı Kerîm’i sûre sûre dinle: Türk hafızlar, Mekke ve Medine imamları, Mısır kârîleri. Kaldığın yerden devam, uyku zamanlayıcısı, metin ve meal."><link rel="canonical" href="https://el-mihrab.com/dinle"><meta property="og:title" content="Kur’an Dinle | el-Mihrâb"><meta property="og:description" content="Türk hafızlar, Mekke ve Medine imamları, Mısır kârîleri: Kur’ân-ı Kerîm’i sûre sûre dinle."><meta property="og:url" content="https://el-mihrab.com/dinle"><meta property="og:image" content="https://el-mihrab.com/play/one-cikan-gorsel-1024x500.png">
 <meta name="theme-color" content="#F6F0E3">
 <link rel="manifest" href="ks-dinle.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="img/ks/dinle-180.png">
-<link rel="preconnect" href="https://archive.org"><link rel="dns-prefetch" href="https://everyayah.com"><link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&display=swap" rel="stylesheet" media="print" data-yazi>
+<link rel="preconnect" href="https://archive.org"><link rel="dns-prefetch" href="https://everyayah.com"><link rel="preconnect" href="https://verses.quran.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&display=swap" rel="stylesheet" media="print" data-yazi>
 <style>
 *{box-sizing:border-box}html,body{margin:0}
 body{background:#F6F0E3;color:#25261F;font:16px/1.5 "MX Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -81,18 +81,26 @@ svg.d{fill:currentColor;stroke:none}
 .h-l b{display:block;font-size:16.5px;line-height:1.3}.h-l small{display:block;font-size:14px;color:var(--mx-ink2)}.h-l .o{flex:none;line-height:1.9;color:var(--mx-koyu)}
 .h-b{border:1.5px solid var(--mx-cizgi);border-radius:14px;background:var(--mx-kart);padding:8px 14px 14px}.h-o{margin:0;min-height:96px;display:flex;align-items:center;justify-content:center;text-align:center;font:400 calc(27px*var(--ko,1))/2 var(--kf,"Amiri Quran"),"Amiri Quran",Amiri,"Noto Naskh Arabic","Geeza Pro",serif}.h-b input{width:100%;min-height:44px;accent-color:var(--mx-koyu)}
 /* mushaf sayfası */
-.o-t.m-s{z-index:65;background:#FCF8EC;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);cursor:pointer;user-select:none;-webkit-user-select:none}
+.o-t.m-s{z-index:65;background:var(--mx-kart);padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);cursor:pointer;user-select:none;-webkit-user-select:none}
 .m-sy{height:100%;display:flex;flex-direction:column;max-width:760px;margin:0 auto;padding:0 max(9px,2.2vw);box-sizing:border-box}.m-sy.kay{height:auto;padding-bottom:20px}
 .m-bs{flex:none;display:flex;justify-content:space-between;font-size:13px;color:var(--mx-altinK);padding:7px 4px 3px}
 .m-yz{color:#17170f;flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;line-height:1}.m-yz>div{height:var(--r);display:flex;align-items:center;justify-content:center;white-space:nowrap}
-.m-yz .l>span{display:inline-block;transform-origin:50% 50%}.m-yz i{font-style:normal;display:inline-block;line-height:1.75;border-radius:8px}.m-yz i.oku{background:rgba(31,96,70,.15)}
-.m-yz .b b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;padding-bottom:.28em;height:calc(var(--r)*.8);max-height:52px;border:1.5px solid var(--mx-altin2);border-radius:12px;background:var(--mx-koyuS);font:400 .92em/1 "Amiri Quran",Amiri,serif;color:var(--mx-koyu)}.m-yz .bs{font:400 .92em/1 "Amiri Quran",Amiri,serif}.m-yz .bs.oku{background:rgba(31,96,70,.15);border-radius:10px}
+.m-yz .l>span{display:inline-block;transform-origin:50% 50%}.m-yz i{font-style:normal;display:inline-block;line-height:1.75;border-radius:8px}.m-yz i.oku{background:var(--mx-koyuS);background:color-mix(in srgb,var(--mx-koyu) 16%,transparent)}
+.m-yz .b b{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;padding-bottom:.28em;height:calc(var(--r)*.8);max-height:52px;border:1.5px solid var(--mx-altin2);border-radius:12px;background:var(--mx-koyuS);font:400 .92em/1 "Amiri Quran",Amiri,serif;color:var(--mx-koyu)}.m-yz .bs{font:400 .92em/1 "Amiri Quran",Amiri,serif}.m-yz .bs.oku{background:var(--mx-koyuS);background:color-mix(in srgb,var(--mx-koyu) 16%,transparent);border-radius:10px}
 .m-ub{position:fixed;left:0;right:0;top:0;z-index:2;background:var(--mx-bg);border-bottom:1px solid var(--mx-cizgi);padding:env(safe-area-inset-top,0px) 14px 8px;box-shadow:0 6px 18px rgba(60,44,14,.14);visibility:hidden;transform:translateY(-100%);transition:transform .2s,visibility .2s}.m-s.ac .m-ub{visibility:visible;transform:none}
 .o-u button.m-tv,.o-u button.m-ml{width:auto;height:40px;margin:0;padding:0 14px;border:1.5px solid var(--mx-koyu);border-radius:12px;font-weight:600;font-size:15px}.o-u button.m-tv.on{background:var(--mx-koyu);color:#fff}
 .m-sg{display:flex;justify-content:space-between;gap:8px;max-width:640px;margin:2px auto 0}.m-sg button{min-height:44px;border:0;background:none;color:var(--mx-koyu);font-weight:600;font-size:15px;padding:0 4px}.m-sg button:disabled{opacity:.3}
 .m-dn{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:2;min-height:46px;border:0;border-radius:23px;background:var(--mx-koyu);color:#fff;font-weight:600;padding:0 20px;white-space:nowrap}.m-dn[hidden]{display:none}
 .o-p.tek .s{grid-template-columns:1fr;max-height:66vh;overflow-y:auto}.o-p.tek .s button{text-align:left;padding:0 16px}
 @media(prefers-reduced-motion:reduce){.m-ub{transition:none}}
+/* oynatıcının içindeki sayfa */
+.o-g{display:none}.gm .o-k{display:none}.gm .o-g{display:block;position:relative;flex:1 1 0;min-height:210px;margin:0 -12px 8px;border:1.5px solid var(--mx-altin2);border-radius:16px;background:var(--mx-kart);overflow:hidden;cursor:pointer}
+.o-gs{height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.o-gs::-webkit-scrollbar{display:none}.o-gs .m-sy{padding:0 7px 4px}.o-gs .m-bs{align-items:center;padding:0 4px;position:sticky;top:0;z-index:1;background:var(--mx-kart)}
+.m-te{min-height:36px;border:0;background:none;color:var(--mx-koyu);font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:5px;padding:0 10px}.m-te svg{width:17px;height:17px}
+.o-g .m-dn{position:absolute;bottom:8px;min-height:44px}
+.o-t.gm{padding-bottom:env(safe-area-inset-bottom,0px)}.gm .o-ic{height:100dvh;min-height:0;padding-bottom:12px;padding-top:0;box-sizing:border-box}.gm .o-ad{font-size:21px}.gm .o-ki{min-height:40px;padding:0 12px;font-size:15.5px}.gm .o-r{margin:0;height:28px}.gm .o-d{margin:0 0 8px}.gm .o-d .p{width:64px;height:64px}.gm .o-a{margin-bottom:0}.gm .o-a button{min-height:56px}
+@media(max-height:460px){.gm .o-ic{height:auto}.gm .o-g{flex:none;height:78vh}}
+a.k-kim{text-decoration:none;color:inherit}
 /* resimler */
 .rz.rs{padding:0;overflow:hidden}.rz img{width:100%;height:100%;object-fit:cover;display:block}.rz.kc{width:34px;height:40px;margin-right:6px}
 .k-kay{margin:10px 6px 0;font-size:14px;color:var(--mx-ink2)}.k-kay summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}.k-kay p{margin:0 0 6px}.k-kay ul{margin:0;padding-left:18px;overflow-wrap:anywhere}.k-kay li{margin:4px 0}.k-kay a{color:var(--mx-koyu)}
@@ -129,6 +137,7 @@ svg.d{fill:currentColor;stroke:none}
  <h1 class="mx-h1"><i class="mx-dal"></i><span>Kur’an Dinle</span><i class="mx-dal mx-dal-r"></i></h1>
  <button type="button" class="k-dev" id="dev" hidden></button>
  <button type="button" class="k-kim" id="kim"></button>
+ <a class="k-kim" href="medrese.html#/kk"><span class="rz" lang="ar">كلمة</span><span><b>Kelime Kelime Kur’an</b><small>Kur’ân-ı Kerîm’i oku ve çalış</small></span><em>Aç</em></a>
  <div class="k-sek" id="sek" role="tablist"><button type="button" role="tab" data-s="sure">Sûreler</button><button type="button" role="tab" data-s="kari">Kârîler</button><button type="button" role="tab" data-s="liste">Listeler</button><button type="button" role="tab" data-s="calis">Çalış</button><button type="button" role="tab" data-s="ayar">Ayarlar</button></div>
  <div id="ic"></div>
 </main>

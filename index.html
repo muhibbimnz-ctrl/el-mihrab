@@ -1703,8 +1703,8 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&okHizI){ok
 function okHiz(){okHizI=(okHizI+1)%OKHIZ.length;$('#okHizT').textContent=okHizI?`Hız ${okHizI}`:'Hız';cancelAnimationFrame(okHizRaf);okHizBir=0;
   if(!okHizI)return;const K=$('.ok-body');let son=performance.now();
   const ad=t=>{if($('#okuma').classList.contains('hide')||!okHizI)return;okHizBir+=OKHIZ[okHizI]*(t-son)/16.7;son=t;if(okHizBir>=1){const d=Math.floor(okHizBir);K.scrollTop+=d;okHizBir-=d}okHizRaf=requestAnimationFrame(ad)};okHizRaf=requestAnimationFrame(ad)}
-function okZemin(){const ZZ={krem:['#fbf4dc','#1d1d1d','#a8966a','#78735f','#6f5d3a','#a7915f'],beyaz:['#fffdf8','#1d1d1d','#a39268','#77725f','#6f5d3a','#b39f70'],sepya:['#f1e6c8','#3b2f1e','#9c875a','#716a55','#634f2e','#9c8455'],gece:['#121614','#e8e2d0','#3d4239','#2b2f29','#8f7d55','#5e5238']},Z=ZZ[set.okZemin||'krem']||ZZ.krem,O=$('#okuma');
-  ['--okBt','--okBt2','--okCr','--okCr2'].forEach((k,i)=>O.style.setProperty(k,Z[i+2]));O.style.setProperty('--mzZ',Z[0]);O.style.setProperty('--mzY',Z[1]);O.style.setProperty('--mzLh',set.okLh||2.3);O.style.setProperty('--mzSz',(set.okSz||Math.min(30,Math.max(26,set.qsize-6)))+'px')}
+function okZemin(){if(!set.okTm){set.okTm=1;if(!set.okZemin||set.okZemin==='krem')set.okZemin='tema';save()}const ZZ={tema:['var(--mx-kart)','#1d1d1d','var(--mx-koyu)','var(--mx-koyu2)','var(--mx-koyu)','var(--mx-altin2)'],krem:['#fbf4dc','#1d1d1d','#a8966a','#78735f','#6f5d3a','#a7915f'],beyaz:['#fffdf8','#1d1d1d','#a39268','#77725f','#6f5d3a','#b39f70'],sepya:['#f1e6c8','#3b2f1e','#9c875a','#716a55','#634f2e','#9c8455'],gece:['#121614','#e8e2d0','#3d4239','#2b2f29','#8f7d55','#5e5238']},Z=ZZ[set.okZemin]||ZZ.tema,O=$('#okuma');
+  ['--okBt','--okBt2','--okCr','--okCr2'].forEach((k,i)=>O.style.setProperty(k,Z[i+2]));O.style.setProperty('--mzZ',Z[0]);O.style.setProperty('--accent',Z===ZZ.tema?'var(--mx-koyu)':'');O.style.setProperty('--mzY',Z[1]);O.style.setProperty('--mzLh',set.okLh||2.3);O.style.setProperty('--mzSz',(set.okSz||Math.min(30,Math.max(26,set.qsize-6)))+'px')}
 function okPanel(h){$('#okPanI').innerHTML=h;$('#okPan').classList.remove('hide')}
 function okPanelKapat(){$('#okPan').classList.add('hide')}
 function okAyet(){const e=okSecili;if(e)return[+e.dataset.s,+e.dataset.n];okAyetBaslik();return[okBaslik.s||1,okBaslik.n||1]}
@@ -1735,10 +1735,10 @@ function okFihrist(t,dl){t=t||'s';if(dl!==undefined)okFihrist.dl=dl;dl=okFihrist
     if(dl){const q=PG[okP-1];const s0=sv||q[0],n0=sv?1:q[1];try{stopAudio()}catch(x){}try{await loadSurah(s0,null,true);playAyah(n0);$('#okDin').classList.add('on');okDinIkon()}catch(x){toast(MSG.loadErr[LANG])}}});
   $$('.okfx',I).forEach(b=>b.onclick=()=>{LS.set('mihrab.okYr',okAyraclar().filter(y=>y.p!==+b.dataset.x));okBaslik(okP);okFihrist('y')});
   const on=$('.okfi.on',I);if(on)setTimeout(()=>on.scrollIntoView({block:'center'}),0)}
-function okAyarPanel(){const sz=set.okSz||Math.min(30,Math.max(26,set.qsize-6)),lh=set.okLh||2.3,z=set.okZemin||'krem';
+function okAyarPanel(){const sz=set.okSz||Math.min(30,Math.max(26,set.qsize-6)),lh=set.okLh||2.3,z=set.okZemin||'tema';
   okPanel(`<h3>Mushaf ayarları</h3><label>En büyük yazı boyutu: <b id="aSzT">${sz}px</b> <small>(yazı sayfaya sığacak kadar küçülür)</small></label><input type="range" id="aSz" min="22" max="60" value="${sz}">
   <label>Satır aralığı: <b id="aLhT">${lh}</b></label><input type="range" id="aLh" min="1.9" max="3.6" step="0.1" value="${lh}">
-  <label>Zemin</label><div class="seg">${[['krem','Krem'],['beyaz','Beyaz'],['sepya','Sepya'],['gece','Gece']].map(([k,a])=>`<button data-z="${k}" class="${z===k?'on':''}">${a}</button>`).join('')}</div>
+  <label>Zemin</label><div class="seg">${[['tema','Ana sayfa'],['krem','Krem'],['beyaz','Beyaz'],['sepya','Sepya'],['gece','Gece']].map(([k,a])=>`<button data-z="${k}" class="${z===k?'on':''}">${a}</button>`).join('')}</div>
   <label>Hat</label><select id="aF">${FONTS.map(([f,a])=>`<option value="${esc(f)}"${set.font===f?' selected':''}>${esc(a)}</option>`).join('')}</select>
   <label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" id="aQ"${set.okMedine?' checked':''}> Medine baskısının birebir sayfa hattı</label>
   <button class="git" id="aOk">Tamam</button>`);
