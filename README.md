@@ -6,9 +6,14 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Minhâcü’t-tâlibîn, 4. cilt: kitap tamam (28 Aralık 2026, sw v1228)
+## Minhâcü’t-tâlibîn, 4. cilt: kitap tamam (28 Aralık 2026, sw v1229)
 - Cinâyetler, diyetler, bâğîler ve hadler, cihad, cizye, av, kurban, yiyecekler, yarış, yeminler, adak, yargı, şahitlik, dava ve âzat: 190 ünite, 1947 dipnot, 945 soru, 756 temrin, PDF (1210 sayfa). Kitap 997 ünite; metnin tamamı (76.502 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=79`.
 - Son ünite (997) kitabın adaktan sonraki kalan bölümünü sahibinin isteğiyle tek ünitede, tercüme ve kaynaklı kısa şerhle verir (110 öbek); özeti, temrini ve sorusu yoktur, "Sına" sekmesi boştur. PDF'i `tools/medreseler/kaynak/minhactalib-pdf.py` üretir.
+
+## v1228 — Zekât ve miras hesabı, renkli nasihatler, şavt duaları
+- `hesaplar.html`, `miras.js`: Menüde Zekât Hesabı ve Miras Hesabı (Hanefî). Miras hesabı 27 meşhur mesele ve 120 bin rastgele durumla sınanır: `tools/guvenlik/miras-test.cjs`.
+- `nasihat.html`: 111 yeni nasihat (toplam 297), her konunun kendi rengi.
+- `hac.html`: sayaçta her şavtın duası, umre ve hac adımlarının yanında okunacak dualar, Dualar bölümü yolculuk sırasıyla ve kaynaklarıyla.
 
 ## v1227 — Televizyon: Mekke ve Medine
 - Diyanet TV kaldırıldı. Televizyonda yalnız Mekke (Suudi Kur'an TV) ve Medine (Sünnet TV) var; önce kanalın televizyon yayını, açılmazsa kanalın resmî YouTube yayını.

@@ -221,7 +221,7 @@
    function ac2(k){if(0);else if(k==='zikirmatik'&&window.Zikirmatik)Zikirmatik.ac();else if(k==='vaaz'){kapa();setTimeout(function(){donIsaret();location.href='vaaz.html'},60)}else bolumAc(k)}
    var N=mp.querySelector('.e-ns');N.onclick=function(){menudenAc(function(){bolumAc('nasihat')})};
    var yaz=function(x){N.innerHTML='<span class="e-et">Günün nasihati</span><q>'+esc(x.n)+'</q><small>'+(x.kim?'<em>'+esc(x.kim)+'</em> · ':'')+esc(x.k)+'</small>';N.hidden=false};
-   if(nas)yaz(nas);else fetch('data/nasihat.json').then(function(r){return r.json()}).then(function(j){var L=j.n||[];if(L.length){nas=L[gunSira(L.length)];yaz(nas)}}).catch(function(){})}
+   if(nas)yaz(nas);else fetch('data/nasihat.json?v=2').then(function(r){return r.json()}).then(function(j){var L=j.n||[];if(L.length){nas=L[gunSira(L.length)];yaz(nas)}}).catch(function(){})}
   /* 30 günlük imsakiye (Diyanet tablosundan; telefonda kayıtlı aylar kadar) */
   function imsakiye(){var b=simdi(),R=[];
    for(var i=0;i<30;i++){var g=new Date(b.getFullYear(),b.getMonth(),b.getDate()+i,12),t=gun(g);if(!t)break;
