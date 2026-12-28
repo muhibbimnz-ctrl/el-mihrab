@@ -12,6 +12,7 @@ export const KURAL = {
   ses:      { yontem: ['GET'], dk: 60 },
   vahiy:    { yontem: ['GET'], dk: 60 },
   namaz:    { yontem: ['GET'], dk: 60 },
+  hava:     { yontem: ['GET'], dk: 60 },
   sapma:    { yontem: ['GET'], dk: 60 },
   pdf:      { yontem: ['GET'], dk: 300 },
   yarisma:  { yontem: ['GET', 'POST'], dk: 40 },

@@ -34,6 +34,16 @@ bak('bilinmeyen işlev', (await cagir('constructor')).status, 404);
 bak('yanlış yöntem', (await cagir('pdf', { method: 'POST', govde: {} })).status, 405);
 r = await koru({ request: new Request('https://el-mihrab.com/api/pdf'), next: async () => { throw new Error('gizli ayrıntı') } });
 bak('hata ayrıntısı sızmaz', [r.status, await r.text()], [500, '{"hata":"sunucu"}']);
+/* hava: koordinat denetimi, kaynağa giden adres, sıkıştırılmış cevap */
+{ const hava = await import('../../functions/api/hava.js'), asil = globalThis.fetch, sor = q => hava.onRequestGet({ request: new Request('https://x/api/hava?' + q) }); let giden = null;
+  const satir = (i, k) => ({ time: new Date(18e11 + i * 36e5).toISOString(), data: { instant: { details: { air_temperature: 5.04 } }, [k]: { summary: { symbol_code: 'rain' }, details: { precipitation_amount: 1.2 } } } });
+  globalThis.fetch = async (u, o) => { giden = [u, !!o.headers['User-Agent']]; return new Response(JSON.stringify({ geometry: { coordinates: [40, 41, 78] }, properties: { meta: { updated_at: '2026-12-28T13:00:00Z' }, timeseries: [...Array(9)].map((x, i) => satir(i, i < 8 ? 'next_1_hours' : 'next_6_hours')) } })); };
+  for (const q of ['', 'lat=41', 'lat=abc&lon=1', 'lat=91&lon=1', 'lat=1&lon=181', 'lat=1%26x=2&lon=1']) bak('hava ret: ' + q, [(await sor(q)).status, giden], [400, null]);
+  const c = await sor('lat=40.94061234&lon=40.2592'), j = await c.json();
+  bak('hava adresi', giden, ['https://api.met.no/weatherapi/locationforecast/2.0/complete?lat=40.941&lon=40.259', true]);
+  bak('hava cevabı', [c.status, j.h, j.r.length, j.r[0][1], j.r[0][2], j.r[0][12], j.r[0][13], j.r[8][1]], [200, 78, 9, 1, 5, 'rain', 1.2, 6]);
+  globalThis.fetch = async () => new Response('x', { status: 503 }); const eskiHata = console.error; console.error = () => {}; const h = await sor('lat=1&lon=1'); console.error = eskiHata;
+  bak('hava kaynağı bozuksa', [h.status, h.headers.get('Cache-Control'), await h.text()], [502, 'no-store', '{"hata":"kaynak"}']); globalThis.fetch = asil; }
 /* hız */
 for (const [ad, k] of Object.entries(KURAL)) { const ip = yeniIp(); let son; for (let i = 0; i < k.dk; i++) son = hizSay(ad + '|' + ip, k.dk); bak(`${ad}: ${k.dk}. istek geçer, sonraki durur`, [son, hizSay(ad + '|' + ip, k.dk) > 0], [0, true]); }
 const ip1 = yeniIp(); for (let i = 0; i < 60; i++) await cagir('ses?t=a', { ip: ip1 }); r = await cagir('ses?t=a', { ip: ip1 });

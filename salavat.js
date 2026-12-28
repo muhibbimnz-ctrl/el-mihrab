@@ -67,11 +67,12 @@
   return[{ad:'İşrak',z:g+M,c:n>=g+M&&n<o-M?'on':''},{ad:'İstivâ ker.',z:o-M,c:n>=o-M&&n<o?'ker':''},{ad:'İkindi ker.',z:a-M,c:n>=a-M&&n<a?'ker':''},{ad:'Teheccüd',z:th,c:n>=th&&n<im?'on':''}]}
 
  /* Hızlı erişim: anahtarlar index.html'deki Namaz menüsünün (NA) anahtarları; imsakiye bu ekranda açılır */
- var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hatim','Hatim Takibi']]],
+ var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hava','Hava Durumu'],['hatim','Hatim Takibi']]],
   ['İzle · Dinle',[['hutbe','Hutbe'],['vaaz','Vaazlar'],['canli','Televizyon'],['sesli','Sesli Kitaplık']]],
   ['Gönül',[['ucaylar','Üç Aylar'],['delail','Delâil-i Hayrât'],['nasihat','Nasihatler'],['cami','Cami Bul']]]];
  var IKM='<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/>';
- function ikon(k){if(k==='imsakiye')return IKM;if(k==='dingun')return IK.hilal;if(k==='vaaz')k='hutbe';try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
+ var IKH='<path d="M8 4.2V3M3.6 6.1l-.9-.8M12.4 6.1l.9-.8M2.9 10.6H1.7"/><path d="M4.9 12.6A3.7 3.7 0 1 1 11 8.4"/><path d="M8.4 19.5h8.8a3.9 3.9 0 0 0 .5-7.8 5.3 5.3 0 0 0-10.2.9 3.5 3.5 0 0 0 .9 6.9z"/>';
+ function ikon(k){if(k==='hava')return IKH;if(k==='imsakiye')return IKM;if(k==='dingun')return IK.hilal;if(k==='vaaz')k='hutbe';try{if(typeof NI!=='undefined'&&NI[k])return NI[k]}catch(e){}return'<circle cx="12" cy="12" r="8"/>'}
 
  var CSS='#slv{--z:var(--mx-bg,#F6F0E3);--k:var(--mx-kart,#FCF8EF);--i:var(--mx-ink,#25261F);--s:var(--mx-ink2,#4D4A3F);--c:var(--mx-cizgi,#E6D5AE);--y:var(--mx-koyu,#1E5A44);--a:var(--mx-koyuS,#E3EDE5);--g:#fff;--u:#a2391f;--v:var(--mx-altin,#B8924A);--d:var(--mx-desen,none);position:fixed;inset:0;z-index:2147483000;height:100vh;height:100dvh;overflow:hidden;color:var(--i);background:var(--z) var(--d);opacity:0;transition:opacity .28s;-webkit-tap-highlight-color:transparent}'+
   'html.slv-gece #slv{--v:#d9b86c;--d:none;--z:#121614;--k:#1b211e;--i:#f1f0ea;--s:#adb3ad;--c:#2b332f;--y:#d9b86c;--a:#262a22;--g:#17130a;--u:#f0a48c}'+
