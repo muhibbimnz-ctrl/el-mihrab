@@ -1,4 +1,5 @@
-{"not":"Televizyon kanalları (Namaz > Televizyon). hls: kanalın kendi yayın adresi (m3u8); video: kanalın kendi sayfasındaki YouTube canlı yayınının kimliği (hls yoksa ya da açılmazsa); kanal: YouTube kanal kimliği (video yoksa); site: kanalın kendi sayfası. Yayın değişirse yalnız bu dosyayı güncellemek yeter.",
+{"not":"Televizyon kanalları (Namaz > Televizyon): yalnız Mekke ve Medine. hls: kanalın yayın adresi (m3u8); video: kanalın resmî YouTube canlı yayınının kimliği (hls açılmazsa); kanal: YouTube kanal kimliği (video yoksa); site: kanalın kendi sayfası. Yayın değişirse yalnız bu dosyayı güncellemek yeter.",
  "kanallar":[
-  {"id":"diyanet","ad":"Diyanet TV","alt":"Diyanet İşleri Başkanlığı kanalı","video":"4MqrygRy04I","kanal":"UC3d1AdmvAP6Jq16-WpD086g","site":"https://www.diyanet.tv/canli-izle"}
+  {"id":"mekke","ad":"Mekke","alt":"Kur'an TV · Mescid-i Harâm","hls":"https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8","video":"IsJTAdC3-Jw","kanal":"UCos52azQNBgW63_9uDJoPDA","site":"https://www.youtube.com/@SaudiQuranTv/live"},
+  {"id":"medine","ad":"Medine","alt":"Sünnet TV · Mescid-i Nebevî","hls":"https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8","video":"lsOqkXH9reI","kanal":"UCROKYPep-UuODNwyipe6JMw","site":"https://www.youtube.com/@SaudiSunnahTv/live"}
  ]}

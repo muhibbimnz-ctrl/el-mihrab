@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## v1227 — Televizyon: Mekke ve Medine
+- Diyanet TV kaldırıldı. Televizyonda yalnız Mekke (Suudi Kur'an TV) ve Medine (Sünnet TV) var; önce kanalın televizyon yayını, açılmazsa kanalın resmî YouTube yayını.
+- `CLAUDE.md`: çalışma kuralları.
+
 ## v1226 — Ezan ekranı, televizyon, kârî seçimi, yeni zikirmatik, hac ve nasihat
 - Ezan vakti ekranı kendiliğinden kapanmaz (yeni sürüm yenilemesi ekran açıkken beklemeye alınır); buradan açılan her bölüm geri tuşuyla ezan vaktine döner (`mihrab.slvDon`, salavat.js).
 - Kâbe ve Medine yayınları kalktı; yerine "Televizyon" (`data/canli.json` → `kanallar`; `hls` adresi verilirse doğrudan, yoksa kanalın resmî YouTube yayını).
