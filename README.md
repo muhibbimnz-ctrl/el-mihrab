@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Kur’an Dinle › Çalış: kelime, meal, sarf, nahiv (28 Aralık 2026, sw v1220)
+- Dördüncü sekme **Çalış**: sûre ve âyet seçilir, âyet okunur; altında Kelime (`data/kk`), Meal (Elmalılı), Sarf ve Nahiv (Vahiy, Arapça aynen). Sarf/nahiv açılınca ses durur, kelime ya da meale dönünce sürer. Yer `mihrab.dinle` içindeki `cl`’de.
+- Metin takibinde okunan âyetin altında “Bu âyeti çalış” düğmesi. Ezber satırı Listeler’den Çalış’a taşındı.
+- `vahiy.js`: sarf/i‘râb verisini getiren kod `safvet.html`’den çıkarıldı, iki sayfa ortak kullanır.
+
 ## Kur’an Dinle: metin takibi ve ezber; Medrese’de mezhep kutuları (28 Aralık 2026, sw v1219)
 - **Takip:** “Metin” açıkken okunan âyet boyanır ve sayfa kendisi kayar. `data/dinle/<kârî>.json` kesin zamanlar (22 kârî, 2128 sûre): everyayah.com âyet dosyalarının boyundan süre çıkarıldı, yalnız toplamı bizim sûre kaydıyla uyuşan sûreler alındı. Dokunulan âyetten okur.
 - Öteki kayıtlarda `data/dinle/ortak.json` ile yaklaşık takip: her âyetin sûredeki ortalama payı. Ölçülen en büyük kayma (ortanca): 2 dakikadan kısa sûrede 1 sn, 2–10 dakikada 5 sn, 10–40 dakikada 16 sn, daha uzunda 49 sn. Kullanıcı okunan âyete dokununca düzelir, düzeltme `mihrab.dinle` içindeki `tk`’de kalır.
