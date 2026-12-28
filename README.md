@@ -6,6 +6,9 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Minhâcü’t-tâlibîn, 1. cilt genişletildi (28 Aralık 2026, sw v1231)
+- 1–277. ünitelerin izahı kaynaklı notlarla genişletildi; her ünite en az 350 kelime izah taşır. Kitapta 11.395 dipnot var. 1. cildin PDF'i yeniden üretildi (1583 sayfa). `medreseler-veri.js?v=80`, `medreseler.js?v=68` (yalnız PDF sürümü).
+
 ## Minhâcü’t-tâlibîn, 4. cilt: kitap tamam (28 Aralık 2026, sw v1230)
 - Cinâyetler, diyetler, bâğîler ve hadler, cihad, cizye, av, kurban, yiyecekler, yarış, yeminler, adak, yargı, şahitlik, dava ve âzat: 190 ünite, 1947 dipnot, 945 soru, 756 temrin, PDF (1210 sayfa). Kitap 997 ünite; metnin tamamı (76.502 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=79`.
 - Son ünite (997) kitabın adaktan sonraki kalan bölümünü sahibinin isteğiyle tek ünitede, tercüme ve kaynaklı kısa şerhle verir (110 öbek); özeti, temrini ve sorusu yoktur, "Sına" sekmesi boştur. PDF'i `tools/medreseler/kaynak/minhactalib-pdf.py` üretir.
