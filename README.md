@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Kur’an Dinle: tam ekran mushaf, tecvid renkli mushaf, İngilizce meal (28 Aralık 2026, sw v1233)
+- Oynatıcıda **Mushaf** (basılı sayfa, tam ekran, mealsiz) ve **Mealli** ayrı düğme. Mushaf türü `ms`: `v2` Medine, `v4` tecvid renkli; meal `ml`: Elmalılı + 8 İngilizce. Okunan âyet işaretlenir, sayfa kendiliğinden çevrilir.
+- Sayfa yazı tipleri Kral Fehd Kurumu'nun, `verses.quran.com/fonts/quran/hafs`'tan iner. Dizgi `data/dinle/sayfa.json`: işaret kodları U+FC41'den sıralı; 6236 âyet sonu ve satır enleri yazı tipleriyle denetlendi.
+
 ## Kur’an Dinle › Ayarlar: mushaf hattı, yazı boyutu, yazım (28 Aralık 2026, sw v1232)
 - Beşinci sekme **Ayarlar**: 7 hat (Amiri Quran, Medine Mushafı, Scheherazade, Noto Naskh, Amiri, Harmattan, Lateef), boyut, mushaf yazımı ya da kolay okunur yazım. Kayıt `mihrab.dinle` içinde `hat2`, `boy`, `yz`; ilk açılışta Kur’ân-ı Kerîm bölümünün ayarı alınır.
 - `yaz2()`: metindeki “tenvin + küçük mim” kodlaması açık tenvine ya da iklâba çevrilir; Medine hattı için sükûn ve küçük yuvarlak da o hattın işaretine geçer. Harfler değişmez. Metindeki bütün kelimeler 7 hatla dizilip eksik işaret arandı: 0.
