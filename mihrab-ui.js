@@ -116,7 +116,7 @@ function eveGit(){try{var N=window.navigation;if(!N||!N.entries||!N.currentEntry
  var L=N.entries(),i=N.currentEntry.index,p=location.pathname;
  for(var j=i-1;j>=0;j--){var u=new URL(L[j].url);if(u.origin!==location.origin)return false;if(u.pathname===p)continue;
   if(/(^|\/)(index(\.html)?)?$/.test(u.pathname)&&!u.hash){sessionStorage.setItem('mihrab.eveDon','1');N.traverseTo(L[j].key);return true}return false}}catch(x){}return false}
-function eveDon(e){if(eveGit())e.preventDefault()}
+function eveDon(e){try{sessionStorage.removeItem('mihrab.slvDon')}catch(x){}if(eveGit())e.preventDefault()}
 function altMenu(dort,aktif){var n=$('.mx-alt');if(n)return n;
  n=el('<nav class="mx-alt" aria-label="Ana menü"></nav>');altCiz(n,dort,aktif);
  document.body.appendChild(n);d.classList.add('mx-altli');return n}
