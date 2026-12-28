@@ -1,4 +1,4 @@
-"""Biten geniş şerhli kitabı sayfalara kaydeder: medreseler-veri.js (SERH, OKU, KEL) ve medreseler.js (FAR/URD dil kümesi), medrese.js (CALISMALAR rafı).
+"""Biten geniş şerhli kitabı sayfalara kaydeder: medreseler-veri.js (SERH, OKU, KEL) ve medreseler.js (FAR/URD dil kümesi), calismalar.js (Yaptığımız çalışmalar rafı).
 Kullanım: python3 tools/medreseler/kayit.py <kitap> <raf: sarf|nahiv|mantik…> <dil: ar|fa|ur> "<ad>" "<Arapça ad>"   · tekrar çalıştırılabilir"""
 import json,re,sys
 k,raf,dil,ad,ar=sys.argv[1:6];oku=lambda f:open(f,encoding='utf8').read()
@@ -16,9 +16,9 @@ if S:
     m=re.search(S+r"=new Set\(\[(.*?)\]\)",t);L=re.findall(r"'(\w+)'",m[1])
     if k not in L:t=t[:m.start(1)]+','.join(f"'{x}'" for x in L+[k])+t[m.end(1):]
 yaz(f,t)
-f='medrese.js';t=oku(f)
-if raf=='mantik' and "['mantik', 'Mantık'" not in t:t=t.replace("  ['tecvid', 'Tecvid'","  ['mantik', 'Mantık', 'المنطق', '#4e2b66', [], 'siyah'],\n  ['tecvid', 'Tecvid'",1)
-s=f"cSerh('{k}', '{ad}', '{ar}', {n})";t2=re.sub(r"cSerh\('"+k+r"', .*?, \d+\)",lambda m:s,t)
-if t2==t and s not in t:
-    m=re.search(r"\n  \['"+raf+r"', .*?'#\w+', \[(.*)\], '\w+'\],?\n",t);assert m,raf;t2=t[:m.end(1)]+(', ' if m[1] else '')+s+t[m.end(1):]
+f='calismalar.js';t=oku(f)
+satir='  '+json.dumps([k,ad,ar,n],ensure_ascii=False,separators=(',',':'))
+t2=re.sub(r'^  \["'+k+r'",.*?,\d+\](?=,?$|\],"\w+"\])',lambda m:satir,t,flags=re.M)
+if t2==t and satir not in t:
+    m=re.search(r'^ \["'+raf+r'",.*?\n(?=\],"\w+"\])|^ \["'+raf+r'",.*?(?=\],"\w+"\])',t,flags=re.M|re.S);assert m,raf;t2=t[:m.end()].rstrip('\n')+',\n'+satir+t[m.end():]
 yaz(f,t2);print(k,D)

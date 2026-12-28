@@ -34,12 +34,11 @@ html body .gyv.gyv.gyv.gyv:active{background:rgba(184,146,74,.22)!important}
  /* Ana sayfa: kutucuklar ekranı doldurur */
  html.mx[data-gs~=ana] #home .hm,html.mx[data-gs~=ana] #home .mh-ust .mh-in{max-width:min(1720px,94vw)!important}
  html.mx[data-gs~=ana] #home .hmgrid{flex:1 1 auto!important;max-width:none!important;padding:0!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important;gap:clamp(12px,2vh,22px)!important}
- html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hSesli):not(#hSesli){padding:clamp(14px,2.4vh,30px) clamp(18px,1.8vw,34px)!important;justify-content:center!important}
- html.mx[data-gs~=ana] body #home .hmgrid #hSesli.mx-tile{grid-column:span 2!important;padding:clamp(14px,2.4vh,30px) clamp(18px,1.8vw,34px)!important}
- html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hSesli) .mx-rozet,html.mx[data-gs~=ana] body #home .hmgrid #hSesli.mx-tile .mx-rozet{width:calc(clamp(48px,10.5vh,118px)*.83)!important;height:clamp(48px,10.5vh,118px)!important;margin-bottom:clamp(4px,1vh,12px)!important}
- html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hSesli) b{font-size:clamp(18px,2.7vh,30px)!important}
- html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hSesli) .hm-sub{font-size:clamp(14px,1.95vh,20px)!important}
- html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hSesli) .mx-cip{font-size:clamp(13px,1.6vh,17px)!important}
+ html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli){padding:clamp(14px,2.4vh,30px) clamp(18px,1.8vw,34px)!important;justify-content:center!important}
+ html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli) .mx-rozet{width:calc(clamp(48px,10.5vh,118px)*.83)!important;height:clamp(48px,10.5vh,118px)!important;margin-bottom:clamp(4px,1vh,12px)!important}
+ html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli) b{font-size:clamp(18px,2.7vh,30px)!important}
+ html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli) .hm-sub{font-size:clamp(14px,1.95vh,20px)!important}
+ html.mx[data-gs~=ana] body #home .hmgrid .tile.mx-tile:is(#hNamaz,#hStudy,#hMedrese,#hIhtisas,#hKadem,#hDiller,#hDinle,#hSesli) .mx-cip{font-size:clamp(13px,1.6vh,17px)!important}
  html[data-gs~=ana] body .nm-in{max-width:1040px;zoom:var(--gz)}
  html[data-gs~=ana] body .wrap{max-width:1300px}
  html[data-gs~=ana] body :is(.rd-body .box,.rd.wide .rd-body .box,.rd-ay .rd-an,.sf-nav){max-width:min(1500px,92vw)}

@@ -36,7 +36,7 @@ Metin tamam: `../kaynak/bulug.txt` (1582 numara, 1573 kayıt, 107 bölüm; Zühe
 ## Yayın (yalnız kitap bitince)
 Dalda hazır (25 Aralık 2026): raf satırı ve `kayit.py` işlendi, Kelime adımı bu kitapta kapatıldı (`KELSIZ`), örnek üniteler telefonda denendi. Kalan: `pdf_serh.py`, `dene.py`, `?v=`/`sw.js`, `data/medreseler/{serh,metin}/bulug.json`, `main` ve `kadem`.
 
-- `medrese.js` > `CALISMALAR`’a yeni satır: `['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [], 'kahve'],` («Hadis usûlü» satırının altına; o satıra dokunulmaz). Sonra `kayit.py bulug hadiskitap ar "Bulûğu’l-merâm" "بلوغ المرام"`, `pdf_serh.py`, `dene.py bulug`, `?v=` ve `sw.js` sürümü, `main` ve `kadem`.
+- `calismalar.js`: ilgili rafa satır (kayit.py ekler).
 
 ## Dikkat
 - el-Hidâye’nin dijital metninde “Mest” babının başı (1/31) eksiktir; o yerler el-Binâye 1/570–588’den verildi.

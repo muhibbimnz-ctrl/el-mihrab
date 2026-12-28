@@ -389,6 +389,31 @@ mdayat:['Ahkâm âyetleri (Medine)','تفسير آيات الأحكام','Medine
 mdnahiv:['Nahiv ve sarf (Medine)','النحو والصرف','Medine İslâm Üniversitesi','çağdaş','nahiv','Fakültenin kendi gramer ders kitabı.'],
 mdgenel:['Yardımcı dersler (Medine)','الثقافة والمهارات','Medine İslâm Üniversitesi','çağdaş','adab','Değerler, yazma, araştırma, tarih, davet ve meslek ahlâkı.']
 };
+/* İlim silsilesi (#i-<ilim>): her ilimde kitapların baştan sona okunma sırası. [kısaltma, ad, Arapça ad, 'ana sıra|yardımcı kitaplar'].
+   Yazılmayan kitap ilmin son bölümünde "diğer kitaplar"a kendiliğinden düşer. Medrese içindeki sıra buradan değil, M'deki sınıflardan gelir */
+const SILSILE={
+fikih:[['h','Hanefî','الحنفي','kifayetgulam nurizah fmuyesser halebi kuduri lubabm ihtiyar kenz vikaye fethbab multeka hidaye dururhukkam durrmuhtar siraci'],
+['m','Mâlikî','المالكي','ahdari asmavi izziyye mursid kefaf risale sagir halil asimiyye zekkak cevmeknune'],
+['s','Şâfiî','الشافعي','safsalat sefine risalecamia tevfik muhlatif mukhadramiyye gaye karib yakutnefis salik zubed muin ikna tenbih minhactalib mahalli menhec rahbiyye|fasalatan hidmubtedi zadmubtedi nmatlab tenvirhica bedia durer uyunmesail taktkarib uddefarid'],
+['n','Hanbelî','الحنبلي','umdefikih'],
+['c','Ca‘ferî','الجعفري','amfikh luma sluma mekasib'],
+['o','Mukayeseli ve ortak','المقارن','bidaye|mdfikih mdferaiz mdkaza veciz']],
+usul:[['h','Hanefî usûlü','الحنفية','mebusul teshilusul sasi husami menar envar tavzih mirat fusulbedayi'],
+['k','Cumhur usûlü','الجمهور','varakat teshturuk lubbusul cem murteka merakis tenkih ravza muzekkire adudus'],
+['c','Ca‘ferî usûlü','الجعفرية','usulmut mucez mealim umuz resail kifaye'],
+['o','Giriş ve kaideler','القواعد','mebekrem hallaf kavaidf|']],
+hadis:[['m','Hadis metinleri','المتون','erbain riyaz bulug mesarik miskat semail muvatta buhari muslim ebudavud tirmizi nesai ibnmace smeani|'],
+['u','Hadis usûlü','المصطلح','beykuni nuhbe mukdihlevi tahhan takribnevevi elfiyyeirak tedrib|hayrusul kavhadis usulhadis takyid eserhadis ricalkull mdmustalah']],
+tefsir:[['m','Tefsirler','التفاسير','meal celaleyn nesefi teshilt beyzavi ibnkesir ibnatiyye kessaf|'],
+['u','Tefsir usûlü','أصول التفسير','mebtefsir fevzkebir tibyans kattan menahil|marifet mdkulum']],
+kuran:[['','','','kuran amme tuhfe cemal fevaid cezeriyye durerlevami satibiyye|']],
+sarf:[['','','','emsile bina maksud izzi merah serhizzi nmaksud lamiye seza safiye|']],
+nahiv:[['','','','avamil birgivi zuruf acur ezheriyye mutem kavirab izhar katr skatr suzur sssuzur kafiye cami elfiyye akil esmuni tasrih mugni|']],
+dil:[['','','','kasas durus kiraat insa nefha kelile mensurat muhtarat makamat siir hamase mutenebbi|']],
+belagat:[['','','','semer dbelaga vaziha cevahir cevhermeknun ukudcuman telhis meani mutavvel|']],
+mantik:[['','','','tmantik isagoji fenari mirkat sullem tehzib stehzib semsiyye kutbi sulemulum metali|']],
+akaid:[['','','','avam harida tahavi cevhere tuhfemurid berahin vusta sakaid ramazanef kesteli musayere celal makasid mevakif|']],
+adab:[['','','','talim tehzahlak bhidaye yakin hikem minhacabid tarikat|']]};
 /* tur: resmi | kurum | sira | taslak. s: her yıl (veya brm:'basamak') → [kitaplar, ayrıca notu]; sad: sekme adları; yil: süre;
    ek: resmî programda geçmeyen, gelenekte okunan yardımcı kitaplar (ayrı sekme) */
 const M=[

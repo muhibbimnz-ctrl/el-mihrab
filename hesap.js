@@ -171,8 +171,9 @@ function hesapSil() {
       });
     }
     return u.getIdToken().then(function (j) {
-      return fetch((/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://el-mihrab.com') + '/api/yarisma',
-        { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ islem: 'ayril', jeton: j }) }) }).catch(function () {})
+      return Promise.all([['yarisma', 'ayril'], ['halka', 'hepsi']].map(function (x) {
+        return fetch((/(^|\.)el-mihrab\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://el-mihrab.com') + '/api/' + x[0],
+          { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ islem: x[1], jeton: j }) }) })) }).catch(function () {})
       .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'siralama', uid)).catch(function () {}) })
       .then(function () { return f.fs.deleteDoc(f.fs.doc(f.db, 'kullanicilar', uid)) }).then(kullaniciSil);
   }).then(function () {

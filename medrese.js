@@ -349,6 +349,7 @@ function route(){
   if(p0 === 'oyun') return babOyunu(p1 === 'hizli');
   if(p0 === 'yol') return yolSayfa(p1);
   if(p0 === 'oyunlar') return oyunlar();
+  if(p0 === 'ilimler') return ilimler();
   if(p0 === 'calismalar') return calismalar(p1);
   if(p0 === 'calisma') return calisma(p1, p2);
   if(p0 === 'oku') return p2 === 'alistirma' ? kitapAlistirma(p1) : kitapOku(p1, p2);
@@ -363,61 +364,71 @@ function route(){
 }
 
 /* ---- ana ekran ---- */
+/* ---- Ana sayfa ----
+   Dünya Medreseleri'nin kaydı (localStorage "medreseler") burada yalnız OKUNUR, hiç yazılmaz. Kitap adları medrese-ana-veri.js'ten gelir. */
+const MDVS = () => window.MDV || { M: 15, I: [], K: {} };
+const guvenli = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+function dersKaydi(){
+  let D = {}; try{ D = JSON.parse(localStorage.getItem('medreseler')) || {} }catch(e){}
+  const n = (x, dizi) => dizi ? Array.isArray(x) ? x : [] : x && typeof x === 'object' ? x : {}, K = MDVS().K;
+  D = { d: n(D.d), t: n(D.t), pl: n(D.pl, 1), hl: n(D.hl, 1), son: n(D.son, 1), sk: D.sk, ms: D.ms, mz: D.mz };
+  const okunan = k => Object.keys(n(D.t[k])).length, yuzde = k => D.d[k] === 2 ? 100 : K[k] && K[k][3] ? Math.min(100, Math.round(okunan(k) / K[k][3] * 100)) : 0;
+  const bas = k => K[k] && (D.d[k] || okunan(k)), acik = Object.keys(K).filter(k => bas(k) && D.d[k] !== 2), biten = Object.keys(K).filter(k => D.d[k] === 2);
+  let su = D.sk || D.son[0]; if(!K[su] || D.d[su] === 2) su = null;
+  return { D, K, okunan, yuzde, acik, biten, su, var: !!(acik.length || biten.length || su || D.ms) };
+}
+const MD_AR = { kuran: 'القرآن', sarf: 'الصرف', nahiv: 'النحو', dil: 'اللغة', belagat: 'البلاغة', mantik: 'المنطق', fikih: 'الفقه', usul: 'الأصول', akaid: 'العقيدة', hadis: 'الحديث', tefsir: 'التفسير', adab: 'الآداب' };
+/* İlim dalları: [kemer rengi, kemerdeki yazı, tek cümlelik tanım] */
+const MD_ILIM = {
+  kuran: ['#0e5a43', 'عِلْمُ التَّجْوِيد', 'Kur’an’ı harflerinin hakkını vererek okuma ilmi'],
+  sarf: ['#1d5b48', 'عِلْمُ الصَّرْف', 'Kelimenin yapısını ve çekimini öğreten ilim'],
+  nahiv: ['#6b4a2a', 'عِلْمُ النَّحْو', 'Kelimenin cümledeki yerini ve sonunun hâlini öğreten ilim'],
+  dil: ['#1f5b6e', 'اللُّغَةُ وَالْأَدَب', 'Okuma, kelime bilgisi ve Arap edebiyatı metinleri'],
+  belagat: ['#6a2c56', 'عِلْمُ الْبَلَاغَة', 'Sözü yerinde ve güzel söyleme ilmi'],
+  mantik: ['#4e2b66', 'عِلْمُ الْمَنْطِق', 'Doğru düşünmenin ve delil getirmenin kaideleri'],
+  fikih: ['#7a2e26', 'عِلْمُ الْفِقْه', 'İbadet ve muamelât hükümleri, mezhep mezhep'],
+  usul: ['#5b4a7a', 'أُصُولُ الْفِقْه', 'Hükümlerin delillerden nasıl çıkarıldığını öğreten ilim'],
+  akaid: ['#24406a', 'عِلْمُ الْعَقِيدَة', 'İman esasları ve delilleri'],
+  hadis: ['#8a6a2c', 'عِلْمُ الْحَدِيث', 'Hadis metinleri ve hadis usûlü'],
+  tefsir: ['#1f5b6e', 'عِلْمُ التَّفْسِير', 'Kur’an’ın mânâsını açıklama ilmi ve usûlü'],
+  adab: ['#8a3b12', 'الْأَخْلَاقُ وَالْآدَاب', 'Güzel ahlâk, ilim âdâbı ve nefis terbiyesi']
+};
+/* kemerli kart */
+const mdKart = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk mx-kemerli" lang="ar">${ar}<i class="mx-rim"></i></span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
 function home(){
-  const due = SRS.due().length, wr = SRS.wrong().length;
-  const k = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk" lang="ar">${ar}</span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
-  V.innerHTML = bar('Medrese') + `<div class="wrap md-ana">
-   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Dünya medreselerinin kitapları, kelime kelime Kur’an ve Arapça. Oku, anla, tekrar et.</p></div>
-   <a href="yarisma.html?pano=med" style="display:flex;align-items:center;gap:12px;margin:12px 0;padding:11px 14px;background:#fff;border:1px solid #E6DFCF;border-left:3px solid #B8913F;border-radius:12px;text-decoration:none;color:#22262c"><span style="flex:1;min-width:0"><b style="display:block;font-size:15px;color:#1F4A3A">İlim Yarışması</b><small style="color:#7b7466;font-size:12.5px">Puanın, ünvanın ve Medrese sıralaması</small></span><span style="color:#B8913F;font-size:20px">›</span></a>
-   <div class="md-gun">
-    <a href="#/tekrar" class="${due ? 'var' : ''}"><b>${due}</b><span>Bugünün tekrarı</span></a>
-    <a href="#/yanlislar"><b>${wr}</b><span>Yanlışlarım</span></a>
-    <a href="#/rapor"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 20V12M12 20V5M19 20v-5"/></svg></b><span>Zayıf konularım</span></a>
-    <a href="#/harita"><b class="ik"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></b><span>Öğrenme haritam</span></a>
-   </div>
-   <h2 class="md-h">Dünya Medreseleri</h2><div class="md-l">
-    ${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Deobend’den Ezher’e, Karaviyyîn’den Doğu medreselerine: sınıf sınıf kitaplar. Oku, ezberle, kendini sına', '11 medrese · 298 kitap')}
-   </div>
-   <a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true"><img src="img/kapak/a-yesil.webp" alt=""><img src="img/kapak/b-bordo.webp" alt=""><img src="img/kapak/c-lacivert.webp" alt=""></span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Medrese’de hazırladığımız ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
-   <h2 class="md-h">Kur’an</h2><div class="md-l">
-    ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime kelime okuma, Kur’an sözlüğü, i‘râb çizelgeleri, kavramlar ve tarih, biçim araması — hepsi bir arada', (window.KK && KK.due() ? `Bugün ${KK.due()} kelime tekrarı · ` : '') + '114 sûre · 77.429 kelime')}
-    ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri geniş çalışma alanında; kelime kelime meal, Elmalılı meali, sarf, i‘râb ve kıraat', '114 sûre')}
-   </div>
-   <h2 class="md-h">Arapça ve mütûn</h2><div class="md-l">
-    ${k('sesli.html?bolum=medrese', '#6b4a2a', 'مُتُونٌ مَسْمُوعَة', 'Sesli Mütûn', 'Âcurrûmiyye ve ilmî metinler okunuşuyla: dinle, takip et, ezberle', '🎧 Sesli Kitaplık')}
-    ${k('diller.html#arapca', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Ders kitabı, YDS denemeleri, sesli kitaplar ve Arapça sözlük', 'YDS Arapça · el-Lügat sözlük içinde')}
-   </div>
-   <h2 class="md-h">Pekiştir</h2><div class="md-l">
-    ${k('#/oyunlar', '#5a6b2e', 'أَلْعَاب', 'Oyunlar', 'Günün sorusu, i‘râb bulmaca, bâb bul', '')}
+  const k = mdKart, X = dersKaydi(), V0 = MDVS(), due = SRS.due().length, wr = SRS.wrong().length, kk = window.KK && KK.due() || 0, su = X.su, b = su && X.K[su];
+  V.innerHTML = `<div class="mh"><button class="gyv ib" ${olay('barGeri', '')} aria-label="Geri">‹</button><b>Medrese</b></div><div class="wrap md-ana">
+   <div class="md-bas"><p>Çalışmak istediğin bölümü seç.</p></div>
+   <div class="md-l">
+    ${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Medreselerin sınıf sınıf okuttuğu kitaplar', `${V0.M} medrese · ${Object.keys(V0.K).length} kitap`)}
+    ${k('#/ilimler', '#24406a', 'العُلُوم', 'İlim Dalları', 'Fıkıh, hadis, tefsir, nahiv: baştan sona sırayla', V0.I.length + ' ilim' + (X.biten.length ? ` · ${X.biten.length} kitap bitti` : ''))}
+    ${k('#/calismalar', '#6b1f2d', 'مُؤَلَّفَاتُنَا', 'Yaptığımız Çalışmalar', 'Şerhi, temrini ve cevaplarıyla hazırladığımız kitaplar', MDC.say + ' kitap')}
+    ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime anlamları, i‘râb ve Kur’an sözlüğü', kk ? `Bugün ${kk} kelime tekrarı` : '114 sûre')}
+    ${k('safvet.html', '#7a2e26', 'صَفْوَةُ التَّفَاسِير', 'Safvetü’t-Tefâsîr Dirâsesi', 'Sâbûnî’nin tefsiri; meal, sarf ve i‘râb ile', '114 sûre')}
+    ${k('sesli.html?bolum=medrese', '#6b4a2a', 'مُتُونٌ مَسْمُوعَة', 'Sesli Mütûn', 'İlmî metinleri dinle, takip et, ezberle', 'Sesli Kitaplık')}
+    ${k('diller.html#arapca', '#8a4b2a', 'المُعَاصِرَة', 'Modern Arapça', 'Ders kitabı, YDS denemeleri ve sözlük', 'Diller')}
+    ${k('#/oyunlar', '#5a6b2e', 'تَمَارِين', 'Alıştırmalar', 'Günün sorusu, i‘râb, bâb ve vezin', '')}
+    ${X.var || Object.keys(SRS.all()).length ? k('#/harita', '#13553d', 'التَّقَدُّم', 'Durumum', 'İlerlemen, yanlışların ve zayıf konuların', due ? `Bugün ${due} soru tekrarı` : wr ? wr + ' yanlış' : '') : ''}
+    ${k('yarisma.html?pano=med', '#8a6a2c', 'المُسَابَقَة', 'Yarışma', 'Puanın, ünvanın ve Medrese sıralaması', '')}
    </div>
    <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" data-olay="kaynakAc">Kaynaklar ve lisans</a></p></div>`;
+  /* kaldığın yer: sayfada durmaz, bölüme girince günde bir kez sorulur */
+  if(b && window.MX && MX.devam) MX.devam('medrese', b[0], b[3] && X.okunan(su) ? `${X.okunan(su)} / ${b[3]} ünite okundu` : 'Okumaya başladığın kitap', 'medreseler.html#devam');
 }
+/* İlim Dalları (#/ilimler): on iki ilim, İhtisas'taki gibi yatay kartlar */
+function ilimler(){
+  const X = dersKaydi(), V0 = MDVS();
+  V.innerHTML = bar('İlim Dalları', '/') + `<div class="wrap"><p class="cl-g">Bir ilim seç; kitapları kolaydan zora sırayla çıksın.</p><div class="md-l">${V0.I.map(([i, ad], n) => { const L = Object.keys(V0.K).filter(k => V0.K[k][2] === n), bt = L.filter(k => X.D.d[k] === 2).length, m = MD_ILIM[i] || ['#13553d', MD_AR[i] || '', '']; return mdKart('medreseler.html#i-' + i, m[0], m[1], ad, m[2], L.length + ' kitap' + (bt ? ` · ${bt} bitti` : '')) }).join('')}</div></div>`;
+}
+/* geri tuşuyla dönülünce kaldığın yer tazelensin */
+addEventListener('pageshow', e => { if(!e.persisted) return; if(document.querySelector('.md-ana')) home(); else if(location.hash === '#/ilimler') ilimler() });
 /* Çalışma kitapları tek kitap hâline getirildi (medreseler.html): eski adresler yeni kitabın aynı ünitesine gider */
 function TEKK(id){ return { ajurrumiyye: 'acur', kavaid: 'kavirab' }[id] || id }
-/* ---- Yaptığımız çalışmalar: yalnız Medrese bölümünde hazırladığımız kitaplar (çalışma kitapları ve geniş şerhliler), raf raf ----
-   Yeni kitap hazırlanınca ilgili rafa bir satır eklenir: [adres, ad, Arapça ad, ünite sayısı] */
-const cKitap = (id, n) => { const b = BOOKS.find(x => x.id === id); return ['medreseler.html#k-' + TEKK(id), b.ad, b.ar, n] };
-const cSerh = (id, ad, ar, n) => ['medreseler.html#k-' + id, ad, ar, n];
-const CALISMALAR = [
-  ['sarf', 'Sarf', 'الصرف', '#1d5b48', [cKitap('emsile', 30), cKitap('bina', 44), cKitap('maksud', 29), cKitap('izzi', 26), cSerh('mizan', 'Mîzânü’s-Sarf', 'ميزان الصرف', 20), cSerh('munsaib', 'Münşaib', 'المنشعب', 14), cSerh('safve', 'Safvetü’l-Mesâdir', 'صفوة المصادر', 16), cSerh('penc', 'Penc Genc', 'پنج گنج', 43), cSerh('siga', 'İlmü’s-Sîga', 'علم الصيغة', 47), cSerh('sarfmir', 'Sarf-ı Mîr', 'صرف مير', 49), cSerh('lamiye', 'Lâmiyyetü’l-ef‘âl', 'لامية الأفعال', 35), cSerh('fusulekb', 'Fusûl-i Ekberî', 'فصول اکبری', 51)], 'yesil'],
-  ['nahiv', 'Nahiv', 'النحو', '#6b4a2b', [cKitap('avamil', 22), cKitap('birgivi', 21), cKitap('izhar', 25), cKitap('zuruf', 13), cKitap('kavaid', 40), cKitap('ajurrumiyye', 20), cKitap('katr', 31), cKitap('kafiye', 74), cSerh('nmir', 'Nahv-i Mîr', 'نحو مير', 28), cSerh('serhmie', 'Şerhu Mieti Âmil', 'شرح مائة عامل', 28), cSerh('hnahv', 'Hidâyetü’n-nahv', 'هداية النحو', 87), cSerh('nacur', 'Nazmü’l-Âcurrûmiyye', 'نظم الآجرومية', 33), cSerh('ezheriyye', 'Şerhu’l-Ezheriyye', 'شرح الأزهرية', 72), cSerh('samediyye', 'es-Samediyye', 'الفوائد الصمدية', 55), cSerh('mutem', 'Mütemmimetü’l-Âcurrûmiyye', 'متممة الآجرومية', 72)], 'kahve'],
-  ['belagat', 'Belâgat', 'البلاغة', '#6a2c56', [cSerh('dbelaga', 'Dürûsü’l-belâga', 'دروس البلاغة', 60), cSerh('meani', 'Muhtasaru’l-Meânî', 'مختصر المعاني', 229)], 'mor'],
-  ['mantik', 'Mantık', 'المنطق', '#4e2b66', [cSerh('tmantik', 'Teysîrü’l-Mantık', 'تيسير المنطق', 28), cSerh('mirkat', 'el-Mirkāt', 'المرقاة', 47)], 'siyah'],
-  ['tecvid', 'Tecvid', 'التجويد', '#1f5b6e', [cSerh('tuhfe', 'Tuhfetü’l-Etfâl', 'تحفة الأطفال', 10), cSerh('cezeriyye', 'el-Cezeriyye', 'الجزرية', 24), cSerh('cemal', 'Cemâlü’l-Kur’ân', 'جمال القرآن', 21)], 'petrol'],
-  ['akaid', 'Akaid', 'العقيدة', '#24406a', [cSerh('tahavi', 'el-Akîdetü’t-Tahâviyye', 'العقيدة الطحاوية', 18), cSerh('nehc', 'Nehcü’l-Enâm', 'نهج الأنام', 28), cSerh('berahin', 'Ümmü’l-Berâhîn', 'أم البراهين', 19)], 'lacivert'],
-  ['fikih', 'Fıkıh', 'الفقه', '#6b1f2d', [cSerh('sefine', 'Sefînetü’n-Necât', 'سفينة النجاة', 22), cSerh('gaye', 'Metnü’l-Gāye', 'متن الغاية والتقريب', 65), cSerh('nurizah', 'Nûru’l-îzâh', 'نور الإيضاح', 68), cSerh('ahdari', 'Muhtasarü’l-Ahdarî', 'مختصر الأخضري', 36), cSerh('asmavi', 'el-Aşmâviyye', 'العشماوية', 28), cSerh('mursid', 'el-Mürşidü’l-muîn', 'المرشد المعين', 46), cSerh('safsalat', 'Sefînetü’s-salât', 'سفينة الصلاة', 24), cSerh('fethbab', 'Fethu bâbi’l-inâye', 'فتح باب العناية', 783), cSerh('kuduri', 'Muhtasarü’l-Kudûrî', 'مختصر القدوري', 500), cSerh('ihtiyar', 'el-Muhtâr ve el-İhtiyâr', 'الاختيار لتعليل المختار', 527), cSerh('minhactalib', 'Minhâcü’t-tâlibîn', 'منهاج الطالبين', 593)], 'bordo'],
-  ['usul', 'Fıkıh usulü', 'أصول الفقه', '#1f5b6e', [cSerh('sasi', 'Usûlü’ş-Şâşî', 'أصول الشاشي', 70), cSerh('cem', 'Cem‘u’l-cevâmi‘', 'جمع الجوامع', 311)], 'petrol'],
-  ['lugat', 'Lügat', 'اللغة', '#1f5b6e', [cSerh('nubihar', 'Nûbihar', 'نوبهار', 18)], 'petrol'],
-  ['tefsir', 'Tefsir', 'التفسير', '#1d5b48', [cSerh('celaleyn', 'Tefsîrü’l-Celâleyn', 'تفسير الجلالين', 161), cSerh('nesefi', 'Tefsîrü’n-Nesefî', 'تفسير النسفي', 502)], 'yesil'],
-  ['hadis', 'Hadis usûlü', 'مصطلح الحديث', '#7d5e1e', [cSerh('beykuni', 'el-Beykūniyye', 'البيقونية', 12), cSerh('nuhbe', 'Nüzhetü’n-nazar (Şerhu’n-Nuhbe)', 'نزهة النظر شرح نخبة الفكر', 60)], 'siyah'],
-  ['hadiskitap', 'Hadis', 'الحديث', '#5a3a1a', [cSerh('bulug', 'Bulûğu’l-merâm', 'بلوغ المرام', 165), cSerh('erbain', 'Kırk Hadis (el-Erbaûn)', 'الأربعون النووية', 44)], 'kahve'],
-  ['adab', 'Ahlâk ve âdâb', 'الآداب', '#6b1f2d', [cSerh('bhidaye', 'Bidâyetü’l-hidâye', 'بداية الهداية', 62)], 'bordo'],
-];
+/* ---- Yaptığımız çalışmalar (liste: calismalar.js) ---- */
 function calismalar(k){
-  const say = CALISMALAR.reduce((n, c) => n + c[4].length, 0);
-  V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><p class="cl-g">Medrese’de hazırladığımız ${say} kitap. Kitabı seç, ünite ünite şerhi, temrini ve cevaplarıyla çalış.</p>
-   ${CALISMALAR.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2><div class="cl-raf">${c[4].map((x, i) => `<a class="cl-kt" href="${x[0]}"><span class="cl-kp" lang="ar">${Cilt(x[2], '', c[2], x[0], c[5], { sus: 'acbd'[i % 4] })}</span><b>${x[1]}</b><small>${x[3]} ünite</small></a>`).join('')}</div></section>`).join('')}</div>`;
-  const s = !GERI && CALISMALAR.some(c => c[0] === k) && $('#c-' + k); if(s) s.scrollIntoView();
+  V.innerHTML = bar('Yaptığımız Çalışmalar', '/') + `<div class="wrap cls"><p class="cl-g">Medrese’de hazırladığımız ${MDC.say} kitap. Kitabı seç, ünite ünite şerhi, temrini ve cevaplarıyla çalış.</p>
+   ${MDC.map(c => `<section id="c-${c[0]}" style="--r:${c[3]}"><h2><span>${c[1]}</span><span lang="ar">${c[2]}</span></h2>${MDC.raf(c)}</section>`).join('')}</div>`;
+  const s = !GERI && MDC.some(c => c[0] === k) && $('#c-' + k); if(s) s.scrollIntoView();
 }
 function yolSayfa(y){
   if(!Object.prototype.hasOwnProperty.call(YOL, y)) return home();
@@ -426,9 +437,9 @@ function yolSayfa(y){
    <div class="ylist">${B.map((b, i) => `<div class="ykw"><a class="yk" href="${CALISMA.includes(b.id) ? 'medreseler.html#k-' + TEKK(b.id) : '#/kitap/' + b.id}"><i>${i + 1}</i><span lang="ar">${b.ar}</span><b>${b.ad}</b><small>${rozet[b.id] ? '✦ bitirildi' : b.durum === 'hazir' ? 'açık' : 'yakında'}</small></a></div>`).join('')}</div></div>`;
 }
 function oyunlar(){
-  V.innerHTML = bar('Oyunlar', '/') + `<div class="wrap"><div class="games">
-   <button data-olay="go" data-oa='["/gunluk"]'><b>Günün sorusu</b><span>☀</span><small>Herkes aynı soruyu çözer</small></button>
-   <button data-olay="go" data-oa='["/irab"]'><b>İ‘râb oyunu</b><span lang="ar">رفع؟ نصب؟</span><small>Kur’an âyetleriyle</small></button>
+  V.innerHTML = bar('Alıştırmalar', '/') + `<div class="wrap"><div class="games">
+   <button data-olay="go" data-oa='["/gunluk"]'><b>Günün sorusu</b><span lang="ar">سُؤَالُ الْيَوْم</span><small>Herkes aynı soruyu çözer</small></button>
+   <button data-olay="go" data-oa='["/irab"]'><b>İ‘râb</b><span lang="ar">رفع؟ نصب؟</span><small>Kur’an âyetleriyle</small></button>
    <button data-olay="go" data-oa='["/oyun"]'><b>Bâb bul</b><span lang="ar">نَصَرَ؟ ضَرَبَ؟</span><small>Kur’an fiillerinden</small></button>
    <button data-olay="go" data-oa='["/oyun/vezin"]'><b>Vezin bul</b><span lang="ar">فَاعِل؟ مَفْعُول؟</span><small>En iyi: ${LS.get('medrese.vezinBest', 0)}/10</small></button>
    <button data-olay="go" data-oa='["/oyun/hizli"]'><b>Hızlı tur</b><span>60 saniye</span><small>En iyi: ${LS.get('medrese.babBest', 0)}</small></button></div></div>`;
@@ -1199,7 +1210,7 @@ async function gunluk(){
   $$('.opts button').forEach(b => b.onclick = () => { const ok = q.secenek[+b.dataset.k].v === q.dogru; g[d] = { ok }; LS.set('medrese.gunluk', g); SRS.grade(id, ok, q.tag); gunluk() });
 }
 async function irabOyunu(){
-  V.innerHTML = bar('İ‘râb oyunu', '/') + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
+  V.innerHTML = bar('İ‘râb', '/') + '<div class="wrap"><p class="lead">Yükleniyor…</p></div>';
   const s = 78 + Math.floor(Math.random() * 37); let d; try{ d = await Kelime.data(s) }catch(e){ V.querySelector('.lead').textContent = 'Yüklenemedi.'; return }
   const ETI = { NOM: 'merfû', ACC: 'mansûb', GEN: 'mecrûr', IND: 'merfû', SUBJ: 'mansûb', JUS: 'meczûm' };
   const etiket = W => { const S = W.map(x => { const f = {}; x[2].split('|').forEach(p => { const k = p.split(':'); f[k[0]] = k[1] || true }); return { t: x[0], pos: x[1], f } }); const m = S.find(x => x.pos === 'V') || S.find(x => x.pos === 'N' && !x.f.SUFF) || S[S.length - 1];
@@ -1208,7 +1219,7 @@ async function irabOyunu(){
   const q = await fetch(`data/q/quran-uthmani/${s}.json`).then(r => r.json()); let tx = q.a[an - 1].t; if(an === 1 && s !== 9) tx = tx.split(' ').slice(4).join(' ');
   const tok = tx.split(' ').filter(w => /[ء-يٱ]/.test(w)), dog = A.map(etiket), sec = {};
   const SEC = ['merfû', 'mansûb', 'mecrûr', 'meczûm', 'mebnî'];
-  V.innerHTML = bar('İ‘râb oyunu', '/') + `<div class="wrap"><p class="lead">Her kelimenin i‘râb hâlini seçin. Harfler ve mâzî fiiller <b>mebnî</b>dir. <small>(${S_TR[s - 1]} ${s}:${an})</small></p>
+  V.innerHTML = bar('İ‘râb', '/') + `<div class="wrap"><p class="lead">Her kelimenin i‘râb hâlini seçin. Harfler ve mâzî fiiller <b>mebnî</b>dir. <small>(${S_TR[s - 1]} ${s}:${an})</small></p>
    <div class="iro">${A.map((W, i) => `<div class="irw"><b lang="ar">${esc(tok[i] || W.map(x => x[0]).join(''))}</b><div class="irs">${SEC.map(x => `<button data-w="${i}" data-v="${x}">${x}</button>`).join('')}</div></div>`).join('')}</div>
    <div class="qf"><button class="btn pri" id="irk">Kontrol et</button><button class="btn" data-olay="irabYine">Yeni âyet</button></div><div class="qa"></div></div>`;
   $$('.irs button').forEach(b => b.onclick = () => { sec[b.dataset.w] = b.dataset.v; $$(`.irs button[data-w="${b.dataset.w}"]`).forEach(x => x.classList.toggle('on', x === b)) });
@@ -1216,14 +1227,15 @@ async function irabOyunu(){
     const best = LS.get('medrese.irabSkor', { d: 0, t: 0 }); best.d += n; best.t += A.length; LS.set('medrese.irabSkor', best);
     $('.qa').innerHTML = `<p class="${n === A.length ? 'okt' : 'badt'}">${n} / ${A.length} doğru. Toplam: ${best.d}/${best.t}. Bir kelimenin gerekçesini görmek için <a href="#/kuran/${s}/${an}">âyeti Kur’an i‘râbı modülünde açın</a>.</p>` };
 }
+/* Durumum: ilerleme Dünya Medreseleri kaydından; eski çalışma kitaplarının okunanları da sayılır (hangisi ilerideyse) */
 async function harita(){
-  await YUK; const o = LS.get('medrese.okundu', {}), rz = LS.get('medrese.rozet', {});
-  const yuzde = id => { if(id === 'emsile'){ const ks = emsile('نصر', 1).map(s => s.key); return Math.round(ks.filter(k => o['نصر' + k]).length / ks.length * 100) } const K = KC[id]; if(!K) return 0; return Math.round(K.bolumler.filter((s, i) => o[id + '#' + i]).length / K.bolumler.length * 100) };
-  const node = id => { const b = BOOKS.find(x => x.id === id), p = yuzde(id); return `<a class="hn ${rz[id] ? 'rz' : p ? 'go' : ''}" href="${CALISMA.includes(id) ? 'medreseler.html#k-' + TEKK(id) : '#/kitap/' + id}"><span class="hc" style="--p:${p}"><i lang="ar">${b.ar.replace(/^(شرح|متن|التصريف) /, '').replace(/ .*/, '')}</i></span><b>${b.ad}</b><small>${rz[id] ? '✦ bitirildi' : '%' + p}</small></a>` };
-  V.innerHTML = bar('Öğrenme haritam', '/') + `<div class="wrap"><p class="lead">Medrese yolunda neredesiniz? Her kitap, okunan bâbların oranıyla dolar; kitap bitince rozet alır.</p>
-   <h2>Sarf</h2><div class="hyol">${['emsile', 'bina', 'maksud', 'izzi'].map(node).join('<span class="hl"></span>')}</div>
-   <h2>Nahiv</h2><div class="hyol">${['avamil', 'birgivi', 'izhar', 'zuruf', 'kavaid', 'ajurrumiyye', 'katr', 'serhkatr', 'kafiye'].map(node).join('<span class="hl"></span>')}</div>
-   <h2>Rozetler</h2><p>${Object.keys(rz).length ? Object.keys(rz).map(k => `<span class="rzb">✦ ${(BOOKS.find(b => b.id === k) || { ad: k }).ad}</span>`).join(' ') : 'Henüz rozet yok. Bir kitabın bütün bâblarını okuyup alıştırmalarında başarılı olunca rozet kazanırsınız.'}</p></div>`;
+  await YUK; const o = LS.get('medrese.okundu', {}), rz = LS.get('medrese.rozet', {}), X = dersKaydi(), I = MDVS().I, due = SRS.due().length, wr = SRS.wrong().length;
+  const eski = id => { if(id === 'emsile'){ const ks = emsile('نصر', 1).map(s => s.key); return Math.round(ks.filter(k => o['نصر' + k]).length / ks.length * 100) } const K = KC[id]; return K ? Math.round(K.bolumler.filter((s, i) => o[id + '#' + i]).length / K.bolumler.length * 100) : 0 };
+  const E = {}; for(const b of BOOKS){ const k = b.id === 'serhkatr' ? 'skatr' : TEKK(b.id), p = rz[b.id] ? 100 : eski(b.id); if(p && X.K[k]) E[k] = p }
+  const pay = k => Math.max(X.yuzde(k), E[k] || 0), L = Object.keys(X.K).filter(k => pay(k) || X.D.d[k]).sort((a, b) => X.K[a][2] - X.K[b][2]), bt = L.filter(k => pay(k) === 100).length, un = Object.keys(X.K).reduce((n, k) => n + X.okunan(k), 0);
+  V.innerHTML = bar('Durumum', '/') + `<div class="wrap ma"><div class="ma-s"><div><b>${bt}</b>kitap bitti</div><div><b>${L.length - bt}</b>kitap okunuyor</div><div><b>${un}</b>ünite okundu</div></div>
+   <div class="ma-l">${[['#/tekrar', 'Bugünün tekrarı', due], ['#/yanlislar', 'Yanlışlarım', wr], ['#/rapor', 'Zayıf konularım', '']].map(x => `<a class="ma-r" href="${x[0]}"><span><b>${x[1]}</b></span>${x[2] === '' ? '' : `<em>${x[2]} soru</em>`}<i aria-hidden="true">›</i></a>`).join('')}</div>
+   ${L.length ? I.map(([i, ad], n) => { const A = L.filter(k => X.K[k][2] === n); return A.length ? `<div class="ma-h"><h2>${ad}</h2><span lang="ar">${MD_AR[i] || ''}</span></div><div class="ma-l">${A.map(k => `<a class="ma-r" href="medreseler.html#k-${k}"><span><b>${X.K[k][0]}</b><span class="ma-cz"><i style="width:${pay(k)}%"></i></span></span><em>${pay(k) === 100 ? '✓ Bitti' : pay(k) ? '%' + pay(k) : 'Başladın'}</em><i aria-hidden="true">›</i></a>`).join('')}</div>` : '' }).join('') : '<div class="empty"><b>Henüz okuduğun kitap yok.</b><p>Bir kitaba başlayınca ilerlemen burada görünür.</p><a class="btn pri" href="medreseler.html#rehber">Nereden başlayayım?</a></div>'}</div>`;
 }
 
 /* kaldırılan kitabın (et-Tatbîku’n-nahvî) tekrar kayıtları sayacı şişirmesin */

@@ -126,7 +126,7 @@ var PN=[['Fajr','İmsak'],['Sunrise','Güneş'],['Dhuhr','Öğle'],['Asr','İkin
 function J(k){try{var v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}}
 function dk(v){var a=String(v||'').slice(0,5).split(':');return a.length<2?NaN:+a[0]*60+(+a[1])}
 function vakit(){var loc=J('mihrab.loc'),st=J('mihrab.pt2');if(!loc||!st)return null;
- var t0=new Date(),gun=function(x){var A=st[loc.k+'|'+x.getFullYear()+'-'+(x.getMonth()+1)];return A&&A[x.getDate()-1]},t=gun(t0);if(!t)return null;
+ var t0=window.MV&&MV.simdi?MV.simdi():new Date(),gun=function(x){var A=st[loc.k+'|'+x.getFullYear()+'-'+(x.getMonth()+1)];return A&&A[x.getDate()-1]},t=gun(t0);if(!t)return null;
  var s=t0.getHours()*60+t0.getMinutes();
  for(var i=0;i<PN.length;i++){var m=dk(t[PN[i][0]]);if(m>s)return{ad:PN[i][1],s:String(t[PN[i][0]]).slice(0,5),kal:m-s}}
  var y=new Date(t0.getTime()+864e5),ty=gun(y)||t;return{ad:'İmsak',s:String(ty.Fajr).slice(0,5),kal:1440-s+dk(ty.Fajr)}}
@@ -137,7 +137,7 @@ var B={};
 
 /* Ana ekran (index #home). index.html bunu ana betiğinden ÖNCE çağırır (MX.evHazirla): kutucuklar ve alt menü hemen görünür. */
 function kurulu(){try{return matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true||document.referrer.indexOf('android-app://')===0||sessionStorage.getItem('mihrab.uyg')==='1'}catch(e){return false}}
-function vbYaz(vb){var v=vakit(),h=ik('ay','mx-vb-i')+(v?'<b>'+v.ad+' '+v.s+'</b><span>· Kalan Süre: '+sure(v.kal)+'</span>':'<b>Ezan vakti</b><span>· '+((J('mihrab.loc')||{}).ilce?'Yükleniyor…':'Konumunu seç')+'</span>');
+function vbYaz(vb){var v=vakit(),h=(v?'<b>'+v.ad+'<em>'+v.s+'</em></b><span>'+sure(v.kal)+' kaldı</span>':'<b>Ezan vakti</b><span>'+((J('mihrab.loc')||{}).ilce?'Yükleniyor…':'Konumunu seç')+'</span>');
  if(vb.__h!==h){vb.innerHTML=h;vb.__h=h}}
 /* Üst alan yerinde güncellenir (yeniden kurulmaz): selam yazısı ve sıradaki vakit */
 function ustTazele(){var u=$('#home .mh-ust');if(!u)return;var vb=u.querySelector('.mx-vb');if(vb)vbYaz(vb);
@@ -156,15 +156,16 @@ function evHazirla(){
    ip.onclick=function(e){if(window.mihrabIndir)window.mihrabIndir(e)};sat.insertBefore(ip,sat.querySelector('.mh-ay')||null);d.classList.add('mx-web')}
   if(dua&&!u.querySelector('.mx-ayrac'))dua.before(el('<div class="mx-ayrac" aria-hidden="true"></div>'));
   var oz=u.querySelector('.mh-oz');
-  var vb=el('<a class="mx-vb" href="index.html#namaz"></a>');vbYaz(vb);
-  vb.onclick=function(e){if(window.openNamaz){e.preventDefault();try{openNamaz()}catch(x){}}};
+  /* Yalnız gösterge: dokununca bir yere gitmez (yer hiç seçilmemişse yer seçme penceresi açılır) */
+  var vb=el('<div class="mx-vb"></div>');vbYaz(vb);
+  vb.onclick=function(){if(!J('mihrab.loc')&&typeof vkKonumSec==='function')vkKonumSec()};
   if(oz)oz.before(vb);else u.querySelector('.mh-in').appendChild(vb)}
  ustDuzen();var u0=$('#home .hm');if(u0)new MutationObserver(function(){ustDuzen()}).observe(u0,{childList:true,subtree:true});
  /* Kutucuklar: kemer rozet + alt yazı rozetleri */
  var TL={hNamaz:['#1E5A44','rahle','Namaz ve Kur’an','Vakitler, ezber, kıble, tilavet'],hStudy:['#55602E','kemer','Dirâset','Tefsir · Fıkıh · Hadis · Ahlak · Akaid','İlmî Çalışmalar'],
   hMedrese:['#1D5560','medrese','Medrese','Sarf · Nahiv · Kelime Kur’an','Klasik Müfredat'],hIhtisas:['#4B2E6B','kubbe','İhtisas','Belâgat · Tefsir · Hadis · Fıkıh','İlmî İhtisas'],
   hKadem:['#8A6A2A','kademe','Kadem','Diyanet sınavları · MBSTS · DHBT','Sınav Hazırlık'],hDiller:['#1D6A66','kure','Diller','Arapça · Farsça · İngilizce · Çocuk','Dil Akademisi'],
-  hSesli:['#3E5A2E','kulaklik','Sesli Kitaplık','Sesli kitaplar · Mütûn · Metinle dinle','Dinlemeye Başla']};
+  hDinle:['#7A3B2E','rahle','Kur’an Dinle','72 okuyuş · Ezber · Âyet âyet çalış','Tilâvet'],hSesli:['#3E5A2E','kulaklik','Sesli Kitaplık','Kitaplar · Mütûn · Metinle dinle','Dinlemeye Başla']};
  Object.keys(TL).forEach(function(id){var b=document.getElementById(id);if(!b||b.querySelector('.mx-rozet'))return;var x=TL[id];
   var sv=b.querySelector('svg');if(sv)sv.remove();
   b.insertBefore(el(rozet(x[0],x[1])),b.firstChild);
@@ -174,13 +175,12 @@ function evHazirla(){
   b.classList.add('mx-tile')});
  /* Namaz kutucuğundaki çip: sıradaki vakit */
  function cip(){var c=$('#hNamaz .mx-cip');if(!c)return;var v=vakit();c.textContent=v?v.ad+' '+v.s+' · '+sure(v.kal):'Ezan vakti';c.style.display=''}
- cip();setInterval(function(){cip();ustTazele()},30000);addEventListener('mhust',ustTazele);addEventListener('pageshow',function(){cip();ustTazele()});
+ cip();setInterval(function(){cip();ustTazele()},30000);addEventListener('mhust',ustTazele);['mihrab-vakit','mihrab-konum'].forEach(function(o){addEventListener(o,function(){cip();ustTazele()})});document.addEventListener('visibilitychange',function(){if(!document.hidden){cip();ustTazele()}});addEventListener('pageshow',function(){cip();ustTazele()});
  /* Dirâset kutucuğu: altta "İlmî Çalışmalar" çipi, alt yazı sabit */
  var st=$('#hStudyT');if(st){var ss=st.cloneNode(false);ss.removeAttribute('id');ss.textContent='Tefsir · Fıkıh · Hadis · Ahlak · Akaid';var sb=document.querySelector('#hStudy>b');if(sb&&sb.firstChild&&sb.firstChild.nodeType===3)sb.firstChild.textContent='Dirâset';st.style.display='none';st.after(ss)}
  /* Alt menü (yalnız ana sayfa ve Namaz ekranı görünürken) */
  altMenu('','ana');var ev0=!home.classList.contains('hide');d.classList.toggle('mx-evde',ev0);
- /* alt oynatıcı ana ekranda hep görünür: payı sonradan değil, ilk çizimde ayrılır (kutucuklar küçülüp kaymasın) */
- d.classList.toggle('mx-oyn',ev0);
+ /* alt oynatıcı yalnız ses çalarken görünür (html.mx-cal, index.html > upd); payı o zaman ayrılır */
  /* mx-hazir burada değil: index.html ana betiği bitince (oynatıcı ve yazılar yerindeyken) ekler → ana ekran tek seferde görünür */}
 
 /* Ana sayfa + Namaz ve Kur'an ekranı */
@@ -191,8 +191,8 @@ B.index=function(){
   d.classList.toggle('mx-evde',ev);d.classList.toggle('mx-nmde',nmA);
   n.style.display=(ev||nmA)?'':'none';d.classList.toggle('mx-altli',ev||nmA);
   var dr=nmA?'namaz':'ev';if(dr!==altDurum){altDurum=dr;altCiz(n,nmA?'namaz':'',nmA?'namaz':'ana')}}
- /* oynatıcı ana ekranda hep görünür: ölçüm yapmadan (zorla yeniden yerleşim olmadan) ana ekran durumuna bağlanır */
- function oyn(){var p=$('footer.player');d.classList.toggle('mx-oyn',!!p&&d.classList.contains('mx-evde'))}
+ function oyn(){var p=$('footer.player');d.classList.toggle('mx-oyn',!!p&&d.classList.contains('mx-evde')&&d.classList.contains('mx-cal'))}
+ addEventListener('mihrab-cal',oyn);
  addEventListener('pagehide',function(){try{sessionStorage.setItem('mihrab.ayrilis',home.classList.contains('hide')?'x':'home')}catch(e){}});
  addEventListener('pageshow',function(e){try{if(sessionStorage.getItem('mihrab.eveDon')){sessionStorage.removeItem('mihrab.eveDon');if(home.classList.contains('hide')&&window.showHome)showHome()}}catch(x){}});
  alt();oyn();new MutationObserver(function(){alt();oyn()}).observe(home,{attributes:true,attributeFilter:['class']});
@@ -234,7 +234,9 @@ B.ihtisas=function(){
   d.classList.toggle('mx-ana',ana);
   if(ana&&!$('#mxUst')){var h=ust({geri:function(){if(eveGit())return;var g=$('#geri');if(g)g.click();else location.href='index.html'}});h.id='mxUst';
    var sag=h.querySelector('.mx-sag');sag.innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';
-   sag.lastChild.onclick=function(){if(window.Nasil)Nasil.ac('ihtisas')};top.before(h)}
+   sag.lastChild.onclick=function(){if(window.Nasil)Nasil.ac('ihtisas')};
+   sag.insertAdjacentHTML('afterbegin','<button type="button" class="mx-ib" aria-label="Bütün ilimlerde ara">'+ik('ara')+'</button>');
+   sag.firstChild.onclick=function(){var a=$('.ih-ara');if(!a)return;a.hidden=!a.hidden;if(!a.hidden)a.querySelector('input').focus()};top.before(h)}
   var hh=$('#mxUst');if(hh)hh.style.display=ana?'':'none';
   if(ana){var h1=m.querySelector(':scope>h1');if(h1&&!h1.classList.contains('mx-h1')){h1.classList.add('mx-h1');h1.innerHTML='<i class="mx-dal"></i><span>'+h1.textContent+'</span><i class="mx-dal mx-dal-r"></i>'}
    $$('.alan .rk',m).forEach(function(r){if(!r.classList.contains('mx-kemerli')){r.classList.add('mx-kemerli');r.insertAdjacentHTML('beforeend','<i class="mx-rim"></i>')}});
@@ -246,13 +248,17 @@ B.ihtisas=function(){
 };
 
 /* Dirâset (diraset.html): İhtisas gibi kemerli üst başlık + alt menü */
-B.diraset=function(){var m=$('#m');if(m&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';m.before(h)}
+B.diraset=function(){var m=$('#m');if(m&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';
+  h.querySelector('.mx-sag').innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';h.querySelector('.mx-sag').firstChild.onclick=function(){if(window.Nasil)Nasil.ac('diraset')};m.before(h)}
  altMenu('','diraset')};
+
+/* Kur'an Dinle */
+B.dinle=function(){var m=$('#m');if(!m||$('#mxUst'))return;var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';m.before(h)};
 
 /* Kadem */
 B.kadem=function(){
  var RZR=['#1E5A44','#8A6A2A','#24406A','#5B3F86','#1D6A6A','#A8462E','#A8852E','#55602E','#A3283C','#2C5CA0','#7A4E2A','#2E7A52'];
- function bagla(){var m=$('#m'),top=$('#top');if(!m||!top)return;var ana=!!m.querySelector('.km-dn');d.classList.toggle('mx-ana',ana);
+ function bagla(){var m=$('#m'),top=$('#top');if(!m||!top)return;var ana=!!m.querySelector('.km-grup');d.classList.toggle('mx-ana',ana);
   if(ana&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';
    var sag=h.querySelector('.mx-sag'),eski=top.querySelector('.sag');
    sag.innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';
@@ -285,9 +291,24 @@ B.diller=function(){
  bagla();new MutationObserver(function(){clearTimeout(bagla.t);bagla.t=setTimeout(bagla,30)}).observe(document.body,{childList:true,subtree:true});
 };
 
+/* "Kaldığın yerden devam et" penceresi: bölüme girince günde bir kez çıkar, sayfada yer tutmaz */
+function devam(bolum,ad,alt,href){
+ var g=new Date().toDateString(),K='mihrab.devam.'+bolum;
+ function ac(){try{if(localStorage.getItem(K)===g)return}catch(e){return}
+  if($('.mx-dev,.nsl-k,[role=dialog]'))return;
+  var yer=location.href,p=el('<div class="mx-dev"><div class="mx-dev-k" tabindex="-1" role="dialog" aria-modal="true" aria-label="Kaldığın yerden devam et"><small>Kaldığın yer</small><b></b><p></p><a class="mx-dev-a" href="#">Devam et</a><button type="button" class="mx-dev-b">Şimdi değil</button></div></div>');
+  p.querySelector('b').textContent=ad;p.querySelector('p').textContent=alt||'';p.querySelector('a').href=href;
+  try{localStorage.setItem(K,g)}catch(e){}
+  function kapat(){p.remove();document.removeEventListener('keydown',tus);removeEventListener('hashchange',kapat);removeEventListener('pagehide',kapat)}
+  function tus(e){if(e.key==='Escape')kapat()}
+  p.onclick=function(e){if(e.target===p||e.target.closest('.mx-dev-b'))kapat();else if(e.target.closest('a'))setTimeout(kapat,0)};
+  document.addEventListener('keydown',tus);addEventListener('hashchange',kapat);addEventListener('pagehide',kapat);
+  setTimeout(function(){if(location.href!==yer)return kapat();document.body.appendChild(p);p.firstChild.focus({preventScroll:true})},350)}
+ if(document.prerendering)document.addEventListener('prerenderingchange',ac,{once:true});else ac()}
+
 function basla(){defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)console.warn('mx',e)}d.classList.add('mx-hazir')}
 setTimeout(function(){d.classList.add('mx-hazir')},2500);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',basla);else basla();
 
-window.MX={evHazirla:evHazirla,eveGit:eveGit,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
+window.MX={devam:devam,evHazirla:evHazirla,eveGit:eveGit,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
 })();

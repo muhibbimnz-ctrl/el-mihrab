@@ -3,6 +3,8 @@
      bağlı oldukları ilçenin vaktini kullanır; Diyanet listesinde ilçe yoksa il merkezinin vakti kullanılır (Diyanet de böyle yapar).
    - Kayıtlar (localStorage):
        mihrab.loc        {k:'d9541', ilce, sehir, ulke, name, lat?, lng?}
+       mihrab.yerler     {L:[yer, yer], s:0}   kullanıcının iki yeri (yerSec ile geçilir); etkin olan her zaman mihrab.loc'tur
+       mihrab.vk.yedek   {ilçe: ham}   etkin olmayan yerin vakitleri (geçişte internet beklenmesin)
        mihrab.vk.ham     {id, t, g:{'2026-12-01':[imsak,gunes,ogle,ikindi,aksam,yatsi,hicri]}}   (Diyanet'in ham vakitleri)
        mihrab.vk.bil     {acik, Fajr:{v:1,o:[30,20,10]}, ...}  bildirim: v = vakit girince, o = kaç dakika önce (dizi)
        mihrab.pt2        {'<loc.k>|2026-12': [ {Fajr,Sunrise,Dhuhr,Asr,Maghrib,Isha,hicri,kible}, ... ]}  Diyanet vakitleri
@@ -116,27 +118,78 @@
     if (c === 9) return 'Bu cihaz konum bilgisi vermiyor; il ve ilçenizi seçin.';
     return 'Konumunuz bulundu ama yer adı alınamadı (internet?). Tekrar deneyin ya da il ve ilçenizi seçin.';
   }
-  async function gpsIle() { var c = await gpsAl(); var l = await koordinattan(c.latitude, c.longitude); konumKaydet(l); return l }
+  async function gpsBul() { var c = await gpsAl(); return koordinattan(c.latitude, c.longitude) }
+  async function gpsIle() { var l = await gpsBul(); konumKaydet(l); return l }
+  /* Yerin vakitleri değişmeden önce etkin yerin vakitleri yedeğe alınır, yeni yerin yedeği varsa hemen kullanılır */
   function konumKaydet(l) {
-    var eski = konum(); LS.set('mihrab.loc', l);
-    if (!eski || eski.k !== l.k) { LS.set('mihrab.vk.ham', null); LS.set('mihrab.pt2', {}) }
+    var eski = konum();
+    if (!eski || eski.k !== l.k) {
+      var H = LS.get('mihrab.vk.ham', null), Y = LS.get('mihrab.vk.yedek', {}); if (H && H.id) Y[H.id] = H;
+      LS.set('mihrab.loc', l); LS.set('mihrab.vk.ham', Y[l.ilce] || null); LS.set('mihrab.pt2', {});
+      yerYaz(yerler()); yedekYaz(Y); yaz();
+    } else { LS.set('mihrab.loc', l); yerYaz(yerler()) }
     try { dispatchEvent(new CustomEvent('mihrab-konum', { detail: l })) } catch (e) { }
   }
 
+  /* ---------- İki yer (ör. Tekirdağ ve İstanbul) ---------- */
+  function yerler() {
+    var Y = LS.get('mihrab.yerler', {}), L = (Array.isArray(Y.L) ? Y.L : []).filter(function (x) { return x && x.k }).slice(0, 2), l = konum(), s = Y.s === 1 && L.length > 1 ? 1 : 0;
+    if (l) { var i = L.findIndex(function (x) { return x.k === l.k }); if (i >= 0) s = i; L[s] = l }
+    return { L: L, s: s };
+  }
+  function yerYaz(Y) { if (Y.L.length > 1) LS.set('mihrab.yerler', Y); else LS.set('mihrab.yerler', null) }
+  function yedekYaz(Y) { var l = konum(), o = {}; yerler().L.forEach(function (x) { if (x.ilce && x.k !== l.k && Y[x.ilce]) o[x.ilce] = Y[x.ilce] }); LS.set('mihrab.vk.yedek', o) }
+  function tazele() { return hazirla().catch(function () { }).then(function () { return planla() }).then(digerYer).catch(function () { }) }
+  function yerSec(i) { var Y = yerler(), l = Y.L[i]; if (!l || i === Y.s) return false; l = Object.assign({}, l); delete l.vars; konumKaydet(l); tazele(); return true }
+  function yerVar(l, i) { return yerler().L.some(function (x, j) { return j !== i && x.k === l.k }) }
+  function yerEkle(l) { var Y = yerler(); if (Y.L.length > 1 || yerVar(l, -1)) return false; Y.L.push(l); yerYaz(Y); digerYer(); return true }
+  function yerDegis(i, l) { var Y = yerler(); if (yerVar(l, i)) return false; if (i === Y.s) { konumKaydet(l); tazele() } else { Y.L[i] = l; yerYaz(Y); digerYer() } return true }
+  function yerSil(i) { var Y = yerler(); if (Y.L.length < 2) return; if (i === Y.s) { yerSec(1 - i); Y = yerler() } Y.L.splice(i, 1); Y.s = 0; yerYaz(Y); yedekYaz(LS.get('mihrab.vk.yedek', {})) }
+  /* Etkin olmayan yerin vakitlerini de telefonda hazır tutar */
+  async function digerYer() {
+    var Y = yerler(), l = Y.L[1 - Y.s]; if (Y.L.length < 2 || !diyanetMi(l)) return;
+    var h = hamOf(l.ilce); if (h && hamGun(h) >= 10 && Date.now() - h.t < 2 * 864e5) return;
+    try { await indirYer(l); dispatchEvent(new CustomEvent('mihrab-vakit')) } catch (e) { }
+  }
+  /* Bir yerin sıradaki vakti: ['Öğle','12:30'] (vakitleri inmemişse null) */
+  function siradaki(l) {
+    var h = l && hamOf(l.ilce), n = simdi(l), m = n.getHours() * 60 + n.getMinutes(), r = h && h.g[gunKey(n)]; if (!r) return null;
+    for (var i = 0; i < 6; i++) if (dk(r[i]) > m) return [AD[VK[i]], r[i]];
+    var y = h.g[gunKey(new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1))]; return y ? [AD.Fajr, y[0]] : null;
+  }
+  /* Seçili yer başka ülkedeyse geri sayım o ülkenin saatine göre yapılır. fark: telefonun saatine eklenecek dakika.
+     Yalnız tek saat dilimli ülkeler; telefon zaten aynı dilimdeyse ya da saati aynıysa 0 (elle ayarlanmış saatlere dokunulmaz). */
+  var DILIM = { 1: 'Asia/Nicosia', 2: 'Europe/Istanbul', 4: 'Europe/Amsterdam', 5: 'Asia/Baku', 8: 'Europe/Rome', 9: 'Europe/Sarajevo', 11: 'Europe/Brussels', 12: 'Europe/Stockholm', 13: 'Europe/Berlin', 15: 'Europe/London', 18: 'Europe/Belgrade', 21: 'Europe/Paris', 22: 'Europe/Athens', 25: 'Europe/Tirane', 26: 'Europe/Copenhagen', 28: 'Europe/Skopje', 35: 'Europe/Vienna', 36: 'Europe/Oslo', 37: 'Europe/Bucharest', 44: 'Europe/Sofia', 49: 'Europe/Zurich', 64: 'Asia/Riyadh', 93: 'Asia/Dubai', 94: 'Asia/Qatar' };
+  function fark(l) {
+    l = l || konum(); var z = l && DILIM[l.ulke]; if (!z) return 0;
+    try {
+      var T = /^(Europe\/Istanbul|Asia\/Istanbul|Turkey)$/, b = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; if (b === z || (T.test(b) && T.test(z))) return 0;
+      var n = new Date(), o = {}; n.setSeconds(0, 0);
+      new Intl.DateTimeFormat('en-US', { timeZone: z, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }).formatToParts(n).forEach(function (p) { o[p.type] = +p.value });
+      return Math.round((Date.UTC(o.year, o.month - 1, o.day, o.hour, o.minute) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate(), n.getHours(), n.getMinutes())) / 6e4);
+    } catch (e) { return 0 }
+  }
+  function simdi(l) { return new Date(Date.now() + fark(l) * 6e4) }
+
   /* ---------- Vakitler ---------- */
+  function hamOf(id) { var h = LS.get('mihrab.vk.ham', null); if (h && String(h.id) === String(id)) return h; return LS.get('mihrab.vk.yedek', {})[id] || null }
   function hamOku() { var h = LS.get('mihrab.vk.ham', null), l = konum(); return h && l && String(h.id) === String(l.ilce) ? h : null }
   /* Vakitler Diyanet'in yayımladığıyla birebir aynı kalır; kullanıcı düzeltmesi yoktur (eski kayıtlar yok sayılır). */
   function ayar() { var a = {}; VK.forEach(function (k) { a[k] = 0 }); return a }
   function tarihCoz(s) { var m = String(s || '').match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/); return m ? m[3] + '-' + p2(m[2]) + '-' + p2(m[1]) : null }
-  async function indir() {
-    var l = konum(); if (!diyanetMi(l)) throw new Error('konum');
-    var J = await getir('vakitler', l.ilce), g = {}, eski = hamOku(), bugun = gunKey(new Date());
+  /* İndirme sürerken yer değiştirilirse gelen vakitler yalnız kendi ilçesine yazılır; iki yerin vakti karışmaz */
+  async function indir() { var l = konum(); if (!diyanetMi(l)) throw new Error('konum'); await indirYer(l); return hamOku() }
+  async function indirYer(l) {
+    var J = await getir('vakitler', l.ilce), g = {}, eski = hamOf(l.ilce), bugun = gunKey(new Date());
     if (eski) for (var k in eski.g) if (k >= bugun) g[k] = eski.g[k];
     J.forEach(function (o) {
       var t = tarihCoz(o.MiladiTarihKisa || o.MiladiTarihKisaIso8601); if (!t) return;
       g[t] = [o.Imsak, o.Gunes, o.Ogle, o.Ikindi, o.Aksam, o.Yatsi, o.HicriTarihUzun || '', o.KibleSaati || ''].map(function (x) { return String(x || '').trim() });
     });
-    var h = { id: String(l.ilce), t: Date.now(), g: g }; LS.set('mihrab.vk.ham', h); yaz(); return h;
+    if (!Object.keys(g).length) throw new Error('bos');
+    var h = { id: String(l.ilce), t: Date.now(), g: g }, s = konum();
+    if (s && String(s.ilce) === h.id) { LS.set('mihrab.vk.ham', h); yaz() } else { var Y = LS.get('mihrab.vk.yedek', {}); Y[h.id] = h; yedekYaz(Y) }
+    return h;
   }
   /* Ham vakit + düzeltme → mihrab.pt2 (diğer sayfaların okuduğu biçim) */
   function yaz() {
@@ -149,13 +202,15 @@
       (st[key] = st[key] || [])[d - 1] = o;
     });
     LS.set('mihrab.pt2', st);
+    try { dispatchEvent(new CustomEvent('mihrab-vakit')) } catch (e) { }
   }
   function gun(d) {
-    d = d || new Date(); var l = konum(), st = LS.get('mihrab.pt2', {}); if (!l) return null;
+    d = d || simdi(); var l = konum(), st = LS.get('mihrab.pt2', {}); if (!l) return null;
     var A = st[l.k + '|' + d.getFullYear() + '-' + (d.getMonth() + 1)], t = A && A[d.getDate() - 1];
     return t && t.Fajr ? t : null;
   }
-  function kalanGun() { var h = hamOku(); if (!h) return 0; var b = gunKey(new Date()); return Object.keys(h.g).filter(function (k) { return k >= b }).length }
+  function kalanGun() { var h = hamOku(); return h ? hamGun(h) : 0 }
+  function hamGun(h) { var b = gunKey(new Date()); return Object.keys(h.g).filter(function (k) { return k >= b }).length }
   /* Gerekirse yeniler: bugün yoksa, 10 günden az kaldıysa veya 2 günden eski indirildiyse */
   async function hazirla(zorla) {
     var l = konum(); if (!l) return null;
@@ -177,18 +232,18 @@
   function bilKaydet(b) { LS.set('mihrab.vk.bil', b); planla() }
   function ramazanMi(d) { try { return +new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { month: 'numeric' }).format(d) === 9 } catch (e) { return false } }
   function plan(gunSay) {
-    var b = bil(), l = konum(), P = [], now = Date.now(); if (!b.acik || !l) return P;
+    var b = bil(), l = konum(), P = [], fk = fark(l) * 6e4, now = Date.now() + fk; if (!b.acik || !l) return P;
     for (var i = 0; i < (gunSay || 14); i++) {
-      var d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + i);
+      var d = new Date(now); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + i);
       var t = gun(d); if (!t) continue; var ram = ramazanMi(d);
       VK.forEach(function (v) {
         var ay = b[v] || {}, m = dk(t[v]); if (isNaN(m)) return;
         var z = new Date(d); z.setHours(Math.floor(m / 60), m % 60, 0, 0); var ad = AD[v];
         onceler(ay.o).forEach(function (o) {
           var zo = z.getTime() - o * 6e4;
-          if (zo > now) P.push({ z: zo, tag: gunKey(d) + '-' + v + '-o' + o, b: (ram && v === 'Fajr' ? 'Sahur bitimine ' : ram && v === 'Maghrib' ? 'İftara ' : ad + ' vaktine ') + o + ' dakika kaldı', g: t[v] + ' · ' + (l.name || '') });
+          if (zo > now) P.push({ z: zo - fk, tag: gunKey(d) + '-' + v + '-o' + o, b: (ram && v === 'Fajr' ? 'Sahur bitimine ' : ram && v === 'Maghrib' ? 'İftara ' : ad + ' vaktine ') + o + ' dakika kaldı', g: t[v] + ' · ' + (l.name || '') });
         });
-        if (ay.v && z.getTime() > now) P.push({ z: z.getTime(), tag: gunKey(d) + '-' + v, b: ram && v === 'Maghrib' ? 'İftar vakti' : ram && v === 'Fajr' ? 'İmsak vakti · sahur sona erdi' : v === 'Sunrise' ? 'Güneş doğdu' : ad + ' vakti girdi', g: (v === 'Sunrise' ? 'Kerahat vakti başladı (yaklaşık 45 dk) · ' : '') + t[v] + ' · ' + (l.name || '') });
+        if (ay.v && z.getTime() > now) P.push({ z: z.getTime() - fk, tag: gunKey(d) + '-' + v, b: ram && v === 'Maghrib' ? 'İftar vakti' : ram && v === 'Fajr' ? 'İmsak vakti · sahur sona erdi' : v === 'Sunrise' ? 'Güneş doğdu' : ad + ' vakti girdi', g: (v === 'Sunrise' ? 'Kerahat vakti başladı (yaklaşık 45 dk) · ' : '') + t[v] + ' · ' + (l.name || '') });
       });
     }
     return P.sort(function (a, b) { return a.z - b.z });
@@ -260,7 +315,8 @@
     '.mvs-gps{margin:0 16px 8px;display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px;background:var(--accent,#1f5f4f);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}' +
     '.mvs-l{flex:1;overflow-y:auto;padding:0 8px calc(14px + env(safe-area-inset-bottom))}.mvs-l button{display:flex;width:100%;align-items:center;border:0;border-bottom:1px solid var(--line,#e6dcc5);background:none;font:inherit;font-size:16px;color:inherit;padding:13px 10px;text-align:left;cursor:pointer}.mvs-l button i{margin-left:auto;font-style:normal;color:var(--muted,#999)}' +
     '.mvs-l .mvs-n{padding:24px;text-align:center;color:var(--muted,#6d6250);font-size:14.5px}';
-  function secici(bitti) {
+  /* sec: yalnız seçilen yeri verir, etkin konumu değiştirmez */
+  function secici(bitti, sec) {
     if (!document.getElementById('mvs-css')) { var s = document.createElement('style'); s.id = 'mvs-css'; s.textContent = CSS; document.head.appendChild(s) }
     var o = document.createElement('div'); o.className = 'mvs';
     o.innerHTML = '<div class="mvs-k" role="dialog" aria-label="Konum seç"><div class="mvs-h"><b>Konum seç</b><button type="button" data-x>Kapat</button></div><div class="mvs-y"></div>' +
@@ -272,7 +328,7 @@
     o.addEventListener('click', function (e) { if (e.target === o || e.target.closest('[data-x]')) kapat() });
     gps.onclick = async function () {
       gps.textContent = 'Konum alınıyor…';
-      try { var l = await gpsIle(); kapat(l) } catch (e) { gps.textContent = '📍 Bulunduğum yeri bul'; Lst.innerHTML = '<div class="mvs-n">' + konumHata(e) + '</div>'; setTimeout(ciz, 6000) }
+      try { var l = await (sec ? gpsBul() : gpsIle()); kapat(l) } catch (e) { gps.textContent = '📍 Bulunduğum yeri bul'; Lst.innerHTML = '<div class="mvs-n">' + konumHata(e) + '</div>'; setTimeout(ciz, 6000) }
     };
     function basliklar() {
       Y.innerHTML = yol.map(function (y, i) { return i < yol.length - 1 ? '<a href="#" data-i="' + i + '">' + (i === 0 ? 'Ülkeler' : tc(y.ad)) + '</a> ›' : '<span>' + (y.t === 'ulkeler' ? 'Ülke seçin' : y.t === 'sehirler' ? 'İl / şehir seçin' : 'İlçe seçin') + '</span>' }).join(' ');
@@ -302,8 +358,8 @@
     function son(ilce) {
       var il = secim.il || {}, eski = konum() || {};
       var l = { k: 'd' + ilce.id, ilce: ilce.id, sehir: il.id, ulke: secim.ulke.id, name: tc(ilce.ad) === tc(il.ad) ? tc(il.ad) : tc(ilce.ad) + ', ' + tc(il.ad), il: tc(il.ad), ilceAd: tc(ilce.ad), ulkeAd: tc(secim.ulke.ad), elle: 1 };
-      if (eski.lat != null) { l.lat = eski.lat; l.lng = eski.lng }
-      konumKaydet(l); kapat(l);
+      if (!sec && eski.lat != null && eski.sehir === il.id) { l.lat = eski.lat; l.lng = eski.lng }
+      if (!sec) konumKaydet(l); kapat(l);
     }
     ciz();
     return o;
@@ -313,12 +369,12 @@
     VK: VK, AD: AD, nz: nz, tc: tc, dk: dk, saat: saat, gunKey: gunKey,
     konum: konum, konumKaydet: konumKaydet, koordinattan: koordinattan, gpsIle: gpsIle, diyanetMi: diyanetMi, liste: liste,
     hazirla: hazirla, konumHata: konumHata, indir: indir, yaz: yaz, gun: gun, ham: hamOku, kalanGun: kalanGun,
-    ayar: ayar,
+    ayar: ayar, yerler: yerler, yerSec: yerSec, yerEkle: yerEkle, yerDegis: yerDegis, yerSil: yerSil, siradaki: siradaki, simdi: simdi, fark: fark, hamOf: hamOf,
     bil: bil, bilKaydet: bilKaydet, onceler: onceler, plan: plan, planla: planla, izinIste: izinIste, sunucu: sunucu, goster: goster,
     sunucuDurum: function () { return sunucuDurum && sunucuDurum.s }, secici: secici, ramazanMi: ramazanMi
   };
   /* Açılışta: vakitleri tazele, bildirimleri kur */
-  function basla() { hazirla().then(function () { planla() }).catch(function () { planla() }) }
+  function basla() { tazele() }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', basla); else setTimeout(basla, 0);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) { var s = LS.get('mihrab.vk.son', 0); if (Date.now() - s > 3600e3) { LS.set('mihrab.vk.son', Date.now()); basla() } } });
 })();

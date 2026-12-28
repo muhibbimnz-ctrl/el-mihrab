@@ -6,6 +6,72 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Hız turu (28 Aralık 2026, sw v1221)
+- Kur’an Dinle: metindeki ekran dışı âyetler çizilmez (`content-visibility`; `getir()` yeri düzeltir). Metin ve takip verisi çalarken, sıradaki sûrenin sesi son 40 saniyede, sarf/nahiv verisi ve sonraki âyet Çalış’ta önceden istenir (veri tasarrufu açıksa istenmez).
+- Sesli Kitaplık ve Sözlük: sayı biçimleme `toLocaleString` yerine basit kod; kitap satırları ekran dışındayken çizilmez.
+
+## Kur’an Dinle › Çalış: kelime, meal, sarf, nahiv (28 Aralık 2026, sw v1220)
+- Dördüncü sekme **Çalış**: sûre ve âyet seçilir, âyet okunur; altında Kelime (`data/kk`), Meal (Elmalılı), Sarf ve Nahiv (Vahiy, Arapça aynen). Sarf/nahiv açılınca ses durur, kelime ya da meale dönünce sürer. Yer `mihrab.dinle` içindeki `cl`’de.
+- Metin takibinde okunan âyetin altında “Bu âyeti çalış” düğmesi. Ezber satırı Listeler’den Çalış’a taşındı.
+- `vahiy.js`: sarf/i‘râb verisini getiren kod `safvet.html`’den çıkarıldı, iki sayfa ortak kullanır.
+
+## Kur’an Dinle: metin takibi ve ezber; Medrese’de mezhep kutuları (28 Aralık 2026, sw v1219)
+- **Takip:** “Metin” açıkken okunan âyet boyanır ve sayfa kendisi kayar. `data/dinle/<kârî>.json` kesin zamanlar (22 kârî, 2128 sûre): everyayah.com âyet dosyalarının boyundan süre çıkarıldı, yalnız toplamı bizim sûre kaydıyla uyuşan sûreler alındı. Dokunulan âyetten okur.
+- Öteki kayıtlarda `data/dinle/ortak.json` ile yaklaşık takip: her âyetin sûredeki ortalama payı. Ölçülen en büyük kayma (ortanca): 2 dakikadan kısa sûrede 1 sn, 2–10 dakikada 5 sn, 10–40 dakikada 16 sn, daha uzunda 49 sn. Kullanıcı okunan âyete dokununca düzelir, düzeltme `mihrab.dinle` içindeki `tk`’de kalır.
+- **Ezber:** sûre, âyet aralığı, her âyetin ve bütünün tekrar sayısı, tekrar için süre bırakma, metni gizleme, hız. Sesler everyayah.com’dan (`kariler.js` alanı `a`; 35 okuyuş).
+- **Medrese:** mezhep, bölüm ve ilim kutuları ana sayfadaki mihraplı satır görünümüne geçti (`.ku`).
+
+## Kur’an Dinle ayrı sayfa, 72 okuyuş; eski Ezan Vakti ekranı kaldırıldı (28 Aralık 2026, sw v1218)
+- `dinle.html` + `dinle.js` + `kariler.js`: sûreler, kârîler (Türk hafızlar, Mekke ve Medine, Mısır, meşhur, öğretici, diğer kıraatler), hazır listeler, hatim, favoriler, uyku zamanlayıcısı, hız, tekrar, metin ve Elmalılı meali. Kayıt: `mihrab.dinle`. Kendi kısayolu: `ks-dinle.webmanifest`.
+- Sesler archive.org’daki kayıtlardan çalınır (sitede ses dosyası yok). Her kaydın dosya sayısı, süreleri ve herkese açık olduğu archive.org bilgisinden denetlendi. Bir kayıt kalkarsa `kariler.js`’teki `k` alanı değiştirilir (süreler `s`).
+- Mushaftaki âyet âyet dinleme (`RECITERS`, 17 okuyuş) olduğu gibi durur.
+- Eski `#vakit` ekranı ve stilleri silindi. Ezan vakti tek ekran: `salavat.js?v=18`; Namaz menüsü ve bildirimler `ezanEkrani()` ile onu açar, geri tuşu kapatır. Dinî günler Menü’ye taşındı. Ana ekrandaki vakit satırı yalnız gösterge, dokununca bir yere gitmez.
+- Sınama: `KOK=dist node tools/guvenlik/dinle-test.cjs` ve `oynatici-test.cjs`.
+
+## Ana ekran ortalı, Kur’an Dinle kutusu, ezan ekranı el-Mihrâb renklerinde (28 Aralık 2026, sw v1217)
+- `mihrab-ui.css` sonu: başlık üç sütun (solda Ayarlar, ortada selam + amblem + ad, sağda İndir). Vakit satırı (`.mx-vb`) temanın koyu renginde: solda sıradaki vakit, sağda "3 sa 16 dk kaldı". Yer değişince hemen yenilenir.
+- Ana ekranda sekiz eşit kutu: `#hDinle` (Kur’an Dinle, `NA.dinle`) eklendi, Sesli Kitaplık öteki kutularla aynı oldu.
+- Alt oynatıcı ana ekranda ve Namaz menüsünde yalnız ses çalarken ya da duraklatılmışken görünür (`html.mx-cal`, `calGoster()`), × (`#aKpt`) ile kapanır.
+- Ezan vakti ekranı (`salavat.js?v=17`) ve üstüne açılan yer/ayar pencereleri temanın renklerini kullanır (`--mx-*`); gece görünümü aynı.
+- Sınama: `KOK=dist node tools/guvenlik/oynatici-test.cjs`. Sürümler: `mihrab-ui.js?v=12`, `mihrab-ui.css?v=17`, `genis.css?v=2` (yalnız ana sayfa).
+
+## Ezan vakti açılış ekranı sade, iki yer (28 Aralık 2026, sw v1216)
+- `salavat.js?v=16`: solda Ayarlar, ortada amblem + el-Mihrâb, sağda Menü; altında zil · yer · ay (koyu görünüm `mihrab.slvGece` 0/1/'oto'); geri sayım, tarih, altı vakit (sıradaki vurgulu). Nafile/kerahat saatleri ve Rûmî tarih Menü > İmsakiye içinde; kerahat vaktinde tarihin altında uyarı çıkar.
+- **İki yer** (`vakit.js?v=9`): `mihrab.yerler` {L:[yer,yer], s}. Etkin yer her zaman `mihrab.loc`. `MV.yerSec/yerEkle/yerDegis/yerSil`. Diğer yerin vakitleri `mihrab.vk.yedek` içinde hazır durur; geçiş internetsiz de anında olur, bildirim planı da yeni yere göre kurulur.
+- **Vakit kayması önlemleri**: indirilen vakit yalnız kendi ilçesine yazılır (`indirYer`); elle seçilen başka il eski koordinatı taşımaz; gün değişince tarih ve vakitler yenilenir; yer başka ülkedeyse `MV.simdi()` o ülkenin saatini verir (`DILIM`, tek saat dilimli ülkeler).
+- Ayarlar (`vkAyarlar`, `vkYerler`, `yerCiz`, index.html) gruplu kartlar: Yerlerim, Bildirimler (vakte dokununca süreler), Bildirim sesi, ekran görünümü.
+- Test: `KOK=dist node tools/guvenlik/ezan-test.cjs`.
+
+## Bölüm kartları küçüldü (28 Aralık 2026, sw v1215)
+- Medrese, İhtisas, Dirâset, Kadem ve Diller kartları biraz alçak: `mihrab-ui.css` sonundaki "Bölüm kartları biraz küçük" bloğu (`?v=16`).
+
+## Sade bölüm sayfaları (28 Aralık 2026, sw v1214)
+- **Medrese, Dirâset, İhtisas, Kadem** ana sayfaları Diller gibi: başlık, tek satır, kartlar; Yarışma en altta. Medrese → Dirâset → İhtisas basamak yazısı, Kadem'in arama kutusu, denemeler listesi ve devam kartı kaldırıldı (denemeler ve sıradaki adım sınavın kendi sayfasında).
+- **Kaldığın yer penceresi**: `MX.devam(bölüm, ad, alt, adres)` (`mihrab-ui.js`); Medrese ve İhtisas'ta günde bir kez (`localStorage mihrab.devam.<bölüm>`).
+- **Yaptığımız Çalışmalar** listesi `calismalar.js` (`window.MDC`): Medrese `#/calismalar`, İhtisas `#derslerimiz` ve ilimlerin içindeki "Derslerimiz" sekmesi (`DRS`, `DD`) aynı listeyi kullanır. `kayit.py` yeni kitabı buraya yazar.
+- İhtisas araması üstteki büyüteçte. `nasil.js?v=6`: rehber yazıları yenilendi, dördü de kendiliğinden açılmaz; Dirâset ve Diller'e de eklendi. `mihrab-ui.js?v=11`, `mihrab-ui.css?v=15`.
+
+## Medrese ana sayfası (28 Aralık 2026, sw v1213)
+- `medrese.js` `home()`: Dünya Medreseleri → kaldığın yer satırı (yeni gelene "Nereden başlayayım?") → İlim Dalları (`#/ilimler`, `ilimler()`, `MD_ILIM`) → Yaptığımız Çalışmalar → Kur’an ve Arapça → Pekiştir. "Günün dersi" kullanıcının isteğiyle kaldırıldı.
+- Ana sayfa Dünya Medreseleri kaydını (`localStorage.medreseler`) **yalnız okur**. `medreseler.html#devam` kalınan üniteyi, `#rehber` ilk kitabı ve günlük planı hazırlar.
+- "Öğrenme haritam" → **Durumum** (`#/harita`): ilerleme artık Dünya Medreseleri kaydından gelir, eski kayıtlar da sayılır. "Oyunlar" → **Alıştırmalar** (adres aynı).
+- `tools/medrese/ana-veri.mjs`: `medrese-ana-veri.js` (kitap adları, sayılar). `yayin.sh` her yayında yeniden üretir; kitap eklenince sayılar kendiliğinden düzelir.
+- `nasil.js?v=5`: Medrese tanıtımı kendiliğinden açılmaz (`sessiz`), “?” ile açılır. `medreseler.js?v=64`. Test: `KOK=dist node tools/guvenlik/medrese-ana.cjs`.
+
+## Dünya Medreseleri: ders halkası, hocaya sor, belge, tarihçe ve harita (28 Aralık 2026, sw v1210)
+- **Ders halkası** (`#halka`, `functions/api/halka.js`, D1 `VAKIT_DB`: `halka`, `halka_uye`, `halka_engel`; tablolar ilk istekte kurulur): Google girişi gerekir. 8 harfli kodla girilir, en çok 30 kişi, kişi başı 10 halka. Üyeler yalnız takma adı ve okunan ünite sayısını görür; sayıyı telefon bildirir, puana girmez. Hesap silinince halkalardan da çıkılır (`hesap.js?v=13`), `gizlilik.html` güncellendi. `hesap.js` bu sayfada yalnız halka açılınca yüklenir.
+- **Hocaya sor** (`#sor`, `D.hs`): ünitede ve kitap sayfasında "Hocaya soracağım"; hepsi tek mesajla paylaşılır, cevap altına yazılır. Sunucuya gitmez.
+- **Tamamlama belgesi** (`#belge`, `#belge-<ilim>-<bölüm>`): `SILSILE` ana sırasında metni/baskısı olan bütün kitaplar bitince resim olarak iner; en az 3 kitaplık bölümde çıkar. Üstünde icâzet olmadığı yazar.
+- **Tarihçe ve harita** (`#hk-<medrese>`, `#harita`): `data/medreseler/tarih.json` (kaynaklarıyla). **Kaynak sayfaları tam okunamadı, bilgiler arama sonucu özetlerinden alındı; kontrol edilmeli** (zayıf olanlar: mahzara, malezya, terim, pesantren). Değişince `medreseler.js` içindeki `tarih.json?v=` artırılır.
+- Hanbelî fıkhına yeni kitap: `K`'ye yaz, `SILSILE.fikih` içindeki `n` satırına sırasıyla ekle.
+- Test: `node tools/guvenlik/api-test.mjs`, `KOK=dist node tools/guvenlik/medrese-halka.mjs`. `medreseler.js?v=61`.
+
+## Dünya Medreseleri: Çalışma Alanım ve ilim kutucukları (28 Aralık 2026, sw v1209)
+- "Derslerim" sekmesi **Çalışma Alanım** oldu (`#calismam`): kaldığın yer, Çalışma masam (kişinin seçtiği kitaplar `D.cm` + okudukları `D.d=1`; `#ekle` ile eklenir, kitap sayfasında "Masama ekle"), günün dersi, bitirdiklerim ve altında ilim kutucukları. Takip edilen medrese, notlar ve işaretler kapalı başlıklarda.
+- **İlim sayfası** `#i-<ilim>[-<bölüm>]`: kitaplar baştan sona sıralı; numaraya dokununca bitti sayılır. Fıkıh mezheplere, usûl Hanefî/cumhur, hadis ve tefsir metin/usûl diye ayrılır. Sıra `medreseler-veri.js` > `SILSILE`; yazılmayan kitap "Diğer kitaplar"a düşer. **Sırayı bir hoca görmedi.**
+- Her medresenin sayfasında "İlim ilim kitaplar" (`#i-<ilim>-<medrese>`); oradaki sıra medresenin kendi sınıf sırasıdır. `medreseler-veri.js?v=77`, `medreseler.js?v=60`.
+- Test: `KOK=dist node tools/guvenlik/medrese-alan.cjs`.
+
 ## Minhâcü’t-tâlibîn, 2. cilt (27 Aralık 2026, sw v1208)
 - Alışveriş ve muâmelât, ferâiz, vasiyetler, vedîa, fey ve ganimet, zekâtın dağıtılması: 316 ünite, 4248 dipnot, 1580 soru, 1264 temrin, PDF (1766 sayfa). Kitap şimdi 593 ünite. Ferâiz meseleleri hesap tablolarıyla verildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=76`.
 - Kalan iki cilt (nikâh ve aile bahisleri; cinâyetler ve yargı) hazırlanıyor. Nüsha farkları: `tools/medreseler/kaynak/minhactalib-notlar.txt`. Durum: `tools/medreseler/serh/DEVAM-MINHACTALIB.md`.

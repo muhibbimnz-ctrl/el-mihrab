@@ -345,10 +345,6 @@ ol.irb{list-style:none;margin:0;padding:0}ol.irb>li{display:grid;grid-template-c
 
 /* Medrese ana sayfası ve YDS (28 Kasım 2026): sade kartlar */
 .md-bas{text-align:center;padding:6px 0 4px}.md-bas p{color:var(--muted);font-size:15px;line-height:1.55;max-width:520px;margin:4px auto 0}
-.md-gun{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 6px}
-.md-gun a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:12px 4px;text-align:center;min-height:76px}
-.md-gun b{font-size:22px;line-height:1;font-weight:700}.md-gun b.ik{color:var(--gold);display:flex;height:22px;align-items:center}.md-gun span{font-size:12px;line-height:1.25;color:var(--muted)}.md-gun a.var{border-color:var(--gold)}.md-gun a.var b{color:var(--gold)}
-@media(max-width:360px){.md-gun{grid-template-columns:1fr 1fr}}
 .md-h{font-size:12px!important;font-weight:700!important;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 2px 8px!important;font-family:inherit!important}
 .md-l{display:grid;gap:8px}@media(min-width:700px){.md-l{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.md-l{grid-template-columns:repeat(3,1fr)}}
 .md-k{display:flex;align-items:stretch;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line2);border-radius:16px;overflow:hidden;min-height:84px}
@@ -496,14 +492,24 @@ a.kk-li{text-decoration:none;color:var(--ink)}
 .ok-kr{border-top:1px solid var(--line);padding:8px 0}.ok-kr b{font-size:12.5px;color:var(--gold)}.ok-kr p{margin:4px 0;line-height:1.6}.ok-kr p.ar{font-family:'Amiri',serif;font-size:19px;line-height:1.9}
 .kl-qac{background:#fff;border-radius:14px;border:1px solid var(--line2);padding:6px;overflow-x:auto;margin:0 0 8px}.kl-qac img{display:block;max-width:none;height:auto;margin:0 auto}
 .kl-lej{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 14px;font-size:13.5px}.kl-lej span{font-family:'Amiri',serif;font-size:16px}
-</style><link rel="stylesheet" href="kapak.css?v=1"><link rel="stylesheet" href="mihrab-ui.css?v=14"><script src="mihrab-ui.js?v=10"></script>
+</style><link rel="stylesheet" href="kapak.css?v=1"><link rel="stylesheet" href="mihrab-ui.css?v=18"><script src="mihrab-ui.js?v=14"></script>
 <style>
 /* Gece teması: iç ekranlarda ortak katmanın krem zemini kalıyor, koyu başlıkta yazı okunmuyordu */
 html.mx[data-theme="gece"] body:not(:has(.md-ana)){background:var(--bg)!important;color:var(--ink)!important}html.mx.mx[data-theme="gece"] body main#v:not(:has(.md-ana)){background:var(--bg)!important}
-/* Yaptığımız Çalışmalar: ana sayfada tek satır kart, içeride kitap rafı */
-.cl-a{display:flex;align-items:center;gap:14px;margin:16px 0 6px;padding:12px 14px;border-radius:18px;border:1.5px solid #d3b67c;background:radial-gradient(70% 130% at 12% 0,#1d7a5a,transparent),linear-gradient(150deg,#0f5a40,#0a4531);color:#fff;text-decoration:none}
-.cl-yg{position:relative;flex:none;width:92px;height:66px}.cl-yg img{position:absolute;top:5px;width:43px;height:57px;border-radius:2px;box-shadow:0 4px 8px -2px rgba(0,0,0,.6)}.cl-yg img:nth-child(1){left:0;transform:rotate(-8deg)}.cl-yg img:nth-child(2){left:49px;transform:rotate(8deg)}.cl-yg img:nth-child(3){left:24px;top:1px}
-.cl-b{flex:1;min-width:0}.cl-b b{display:block;font:700 19px/1.25 var(--mx-serif,Georgia),serif;color:#fbeecb}.cl-b small{display:block;font-size:14px;line-height:1.35;color:#d5e4d8;margin-top:3px}.cl-a em{font:400 28px/1 Georgia,serif;color:#e6c483}
+/* Ana sayfa: Dünya Medreseleri tam genişlikte, altında kaldığın yer satırı */
+html.mx[data-mxs=medrese] .md-k .md-mt{align-self:flex-start}.md-l.bir{margin-top:12px}
+html.mx[data-mxs=medrese] .md-l.bir{grid-template-columns:1fr!important}
+/* Durumum sayfası */
+.ma{--mk:var(--mx-kart,var(--card));--mc:var(--mx-cizgi,var(--line2));--mi:var(--mx-ink,var(--ink));--m2:var(--mx-ink2,var(--muted));--mg:var(--mx-koyu,#1E5A44);--ma:var(--mx-altinK,#8a6528)}
+html[data-theme=gece] .ma{--mk:var(--card);--mc:var(--line2);--mi:var(--ink);--m2:var(--ink2,var(--muted));--mg:#9fd0b6;--ma:#d9b974}
+.ma-cz{display:block;height:6px;border-radius:3px;background:rgba(150,140,110,.28);overflow:hidden;margin-top:8px}.ma-cz i{display:block;height:100%;background:#c39a4e;border-radius:3px}
+.ma-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:30px 0 10px;padding-bottom:7px;border-bottom:1px solid var(--mc)}html[lang] body .ma.ma div.ma-h h2{font:700 20px/1.3 var(--mx-serif,Georgia),serif!important;color:var(--mg)!important;letter-spacing:0!important;text-transform:none!important;margin:0!important;padding:0!important;border:0!important}.ma-h>span{font-size:14.5px;color:var(--m2)}.ma-h>[lang]{font:400 19px/1.3 Amiri,serif;color:var(--ma)}
+.ma-l{background:var(--mk);border:1px solid var(--mc);border-radius:12px;overflow:hidden}.ma-is,.ma-s+.ma-l{margin-top:12px}
+.ma-r{display:flex;align-items:center;gap:12px;min-height:54px;padding:11px 14px;color:var(--mi);text-decoration:none;border-top:1px solid var(--mc)}.ma-r:first-child{border-top:0}.ma-r>span{flex:1;min-width:0}.ma-r b{display:block;font-size:16.5px;line-height:1.3;font-weight:600}.ma-r small{display:block;font-size:14px;line-height:1.4;color:var(--m2);margin-top:2px}.ma-r em{flex:none;max-width:46%;font-style:normal;font-size:14.5px;color:var(--ma);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ma-r>i{flex:none;font-style:normal;font-size:20px;color:var(--ma)}
+.ma-s{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;background:var(--mk);border:1px solid var(--mc);border-radius:12px;text-align:center;font-size:14px;color:var(--m2)}.ma-s div{padding:13px 4px}.ma-s div+div{border-left:1px solid var(--mc)}.ma-s b{display:block;font:700 25px/1.2 var(--mx-serif,Georgia),serif;color:var(--mg)}
+.ma a:focus-visible{outline:3px solid #c39a4e;outline-offset:2px}
+@media(hover:hover){.ma-r:hover{background:color-mix(in srgb,var(--mk) 88%,#c39a4e)}}
+/* Yaptığımız Çalışmalar: kitap rafı */
 .cl-g{text-align:center;color:var(--muted);font-size:15px;line-height:1.5;margin:6px 8px 4px}
 .cls section{margin-top:18px;scroll-margin-top:66px}.cls h2{display:flex;align-items:center;gap:10px;margin:0 2px 11px!important;font-size:21px}.cls h2 [lang]{font:700 20px/1.4 Amiri,serif;color:var(--gold,#B8924A)}.cls h2::after{content:"";flex:1;height:1px;background:var(--mx-altin2,#D8BE86)}
 .cl-raf{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:16px 12px}.cl-kt{color:var(--ink);text-decoration:none;text-align:center;min-width:0}.cl-kt:active .cl-kp{transform:scale(.97)}
@@ -525,13 +531,13 @@ const S_TR="Fâtiha|Bakara|Âl-i İmrân|Nisâ|Mâide|En'âm|A'râf|Enfâl|Tevbe
 const S_AR="الفاتحة|البقرة|آل عمران|النساء|المائدة|الأنعام|الأعراف|الأنفال|التوبة|يونس|هود|يوسف|الرعد|إبراهيم|الحجر|النحل|الإسراء|الكهف|مريم|طه|الأنبياء|الحج|المؤمنون|النور|الفرقان|الشعراء|النمل|القصص|العنكبوت|الروم|لقمان|السجدة|الأحزاب|سبأ|فاطر|يس|الصافات|ص|الزمر|غافر|فصلت|الشورى|الزخرف|الدخان|الجاثية|الأحقاف|محمد|الفتح|الحجرات|ق|الذاريات|الطور|النجم|القمر|الرحمن|الواقعة|الحديد|المجادلة|الحشر|الممتحنة|الصف|الجمعة|المنافقون|التغابن|الطلاق|التحريم|الملك|القلم|الحاقة|المعارج|نوح|الجن|المزمل|المدثر|القيامة|الإنسان|المرسلات|النبأ|النازعات|عبس|التكوير|الانفطار|المطففين|الانشقاق|البروج|الطارق|الأعلى|الغاشية|الفجر|البلد|الشمس|الليل|الضحى|الشرح|التين|العلق|القدر|البينة|الزلزلة|العاديات|القارعة|التكاثر|العصر|الهمزة|الفيل|قريش|الماعون|الكوثر|الكافرون|النصر|المسد|الإخلاص|الفلق|الناس".split("|");
 const S_CNT=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
 </script>
-<script type="speculationrules">{"prerender":[{"where":{"selector_matches":"a.md-k[href*='.html'],a.cl-kt[href*='.html']"},"eagerness":"moderate"}]}</script>
+<script type="speculationrules">{"prerender":[{"where":{"selector_matches":"a.md-k[href*='.html'],a.ma-r[href*='.html'],a.cl-kt[href*='.html']"},"eagerness":"moderate"}]}</script>
 <script src="kapak.js?v=1"></script><script src="kelime.js"></script>
 <script src="arkok.js"></script>
 <script src="kilit.js?v=1"></script>
-<script src="okuma-ayar.js"></script><script src="medrese.js"></script>
+<script src="okuma-ayar.js"></script><script src="medrese-ana-veri.js"></script><script src="calismalar.js"></script><script src="medrese.js"></script>
 <script src="kk.js"></script>
 <script src="okuyucu.js"></script>
 <script src="kulliyat.js"></script>
 <script src="kisayol.js?v=5" data-b="medrese" data-ana="^(#/?)?$" defer></script>
-</body><script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!had||done)return;done=true;if(performance.now()<10000||document.hidden)location.reload();else document.addEventListener('visibilitychange',function(){if(document.hidden)location.reload()})});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update()})}).catch(function(){})})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=12" defer></script><script src="yarisma.js?v=7" defer></script><script src="nasil.js?v=3" data-b="medrese"></script></body></html>
+</body><script>(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:')return;var had=!!navigator.serviceWorker.controller,done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!had||done)return;done=true;if(performance.now()<10000||document.hidden)location.reload();else document.addEventListener('visibilitychange',function(){if(document.hidden)location.reload()})});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){r.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')r.update()})}).catch(function(){})})();</script><script src="hesap-ayar.js?v=8"></script><script src="hesap.js?v=13" defer></script><script src="yarisma.js?v=7" defer></script><script src="nasil.js?v=6" data-b="medrese"></script></body></html>
