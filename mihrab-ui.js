@@ -234,7 +234,9 @@ B.ihtisas=function(){
   d.classList.toggle('mx-ana',ana);
   if(ana&&!$('#mxUst')){var h=ust({geri:function(){if(eveGit())return;var g=$('#geri');if(g)g.click();else location.href='index.html'}});h.id='mxUst';
    var sag=h.querySelector('.mx-sag');sag.innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';
-   sag.lastChild.onclick=function(){if(window.Nasil)Nasil.ac('ihtisas')};top.before(h)}
+   sag.lastChild.onclick=function(){if(window.Nasil)Nasil.ac('ihtisas')};
+   sag.insertAdjacentHTML('afterbegin','<button type="button" class="mx-ib" aria-label="Bütün ilimlerde ara">'+ik('ara')+'</button>');
+   sag.firstChild.onclick=function(){var a=$('.ih-ara');if(!a)return;a.hidden=!a.hidden;if(!a.hidden)a.querySelector('input').focus()};top.before(h)}
   var hh=$('#mxUst');if(hh)hh.style.display=ana?'':'none';
   if(ana){var h1=m.querySelector(':scope>h1');if(h1&&!h1.classList.contains('mx-h1')){h1.classList.add('mx-h1');h1.innerHTML='<i class="mx-dal"></i><span>'+h1.textContent+'</span><i class="mx-dal mx-dal-r"></i>'}
    $$('.alan .rk',m).forEach(function(r){if(!r.classList.contains('mx-kemerli')){r.classList.add('mx-kemerli');r.insertAdjacentHTML('beforeend','<i class="mx-rim"></i>')}});
@@ -246,13 +248,14 @@ B.ihtisas=function(){
 };
 
 /* Dirâset (diraset.html): İhtisas gibi kemerli üst başlık + alt menü */
-B.diraset=function(){var m=$('#m');if(m&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';m.before(h)}
+B.diraset=function(){var m=$('#m');if(m&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';
+  h.querySelector('.mx-sag').innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';h.querySelector('.mx-sag').firstChild.onclick=function(){if(window.Nasil)Nasil.ac('diraset')};m.before(h)}
  altMenu('','diraset')};
 
 /* Kadem */
 B.kadem=function(){
  var RZR=['#1E5A44','#8A6A2A','#24406A','#5B3F86','#1D6A6A','#A8462E','#A8852E','#55602E','#A3283C','#2C5CA0','#7A4E2A','#2E7A52'];
- function bagla(){var m=$('#m'),top=$('#top');if(!m||!top)return;var ana=!!m.querySelector('.km-dn');d.classList.toggle('mx-ana',ana);
+ function bagla(){var m=$('#m'),top=$('#top');if(!m||!top)return;var ana=!!m.querySelector('.km-grup');d.classList.toggle('mx-ana',ana);
   if(ana&&!$('#mxUst')){var h=ust({geri:function(){if(!eveGit())location.href='index.html'}});h.id='mxUst';
    var sag=h.querySelector('.mx-sag'),eski=top.querySelector('.sag');
    sag.innerHTML='<button type="button" class="mx-ib" aria-label="Nasıl çalışılır">'+ik('soru')+'</button>';
@@ -285,9 +288,24 @@ B.diller=function(){
  bagla();new MutationObserver(function(){clearTimeout(bagla.t);bagla.t=setTimeout(bagla,30)}).observe(document.body,{childList:true,subtree:true});
 };
 
+/* "Kaldığın yerden devam et" penceresi: bölüme girince günde bir kez çıkar, sayfada yer tutmaz */
+function devam(bolum,ad,alt,href){
+ var g=new Date().toDateString(),K='mihrab.devam.'+bolum;
+ function ac(){try{if(localStorage.getItem(K)===g)return}catch(e){return}
+  if($('.mx-dev,.nsl-k,[role=dialog]'))return;
+  var yer=location.href,p=el('<div class="mx-dev"><div class="mx-dev-k" tabindex="-1" role="dialog" aria-modal="true" aria-label="Kaldığın yerden devam et"><small>Kaldığın yer</small><b></b><p></p><a class="mx-dev-a" href="#">Devam et</a><button type="button" class="mx-dev-b">Şimdi değil</button></div></div>');
+  p.querySelector('b').textContent=ad;p.querySelector('p').textContent=alt||'';p.querySelector('a').href=href;
+  try{localStorage.setItem(K,g)}catch(e){}
+  function kapat(){p.remove();document.removeEventListener('keydown',tus);removeEventListener('hashchange',kapat);removeEventListener('pagehide',kapat)}
+  function tus(e){if(e.key==='Escape')kapat()}
+  p.onclick=function(e){if(e.target===p||e.target.closest('.mx-dev-b'))kapat();else if(e.target.closest('a'))setTimeout(kapat,0)};
+  document.addEventListener('keydown',tus);addEventListener('hashchange',kapat);addEventListener('pagehide',kapat);
+  setTimeout(function(){if(location.href!==yer)return kapat();document.body.appendChild(p);p.firstChild.focus({preventScroll:true})},350)}
+ if(document.prerendering)document.addEventListener('prerenderingchange',ac,{once:true});else ac()}
+
 function basla(){defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)console.warn('mx',e)}d.classList.add('mx-hazir')}
 setTimeout(function(){d.classList.add('mx-hazir')},2500);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',basla);else basla();
 
-window.MX={evHazirla:evHazirla,eveGit:eveGit,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
+window.MX={devam:devam,evHazirla:evHazirla,eveGit:eveGit,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
 })();

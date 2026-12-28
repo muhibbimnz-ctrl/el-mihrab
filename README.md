@@ -6,6 +6,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Sade bölüm sayfaları (28 Aralık 2026, sw v1214)
+- **Medrese, Dirâset, İhtisas, Kadem** ana sayfaları Diller gibi: başlık, tek satır, kartlar; Yarışma en altta. Medrese → Dirâset → İhtisas basamak yazısı, Kadem'in arama kutusu, denemeler listesi ve devam kartı kaldırıldı (denemeler ve sıradaki adım sınavın kendi sayfasında).
+- **Kaldığın yer penceresi**: `MX.devam(bölüm, ad, alt, adres)` (`mihrab-ui.js`); Medrese ve İhtisas'ta günde bir kez (`localStorage mihrab.devam.<bölüm>`).
+- **Yaptığımız Çalışmalar** listesi `calismalar.js` (`window.MDC`): Medrese `#/calismalar`, İhtisas `#derslerimiz` ve ilimlerin içindeki "Derslerimiz" sekmesi (`DRS`, `DD`) aynı listeyi kullanır. `kayit.py` yeni kitabı buraya yazar.
+- İhtisas araması üstteki büyüteçte. `nasil.js?v=6`: rehber yazıları yenilendi, dördü de kendiliğinden açılmaz; Dirâset ve Diller'e de eklendi. `mihrab-ui.js?v=11`, `mihrab-ui.css?v=15`.
+
 ## Medrese ana sayfası (28 Aralık 2026, sw v1213)
 - `medrese.js` `home()`: Dünya Medreseleri → kaldığın yer satırı (yeni gelene "Nereden başlayayım?") → İlim Dalları (`#/ilimler`, `ilimler()`, `MD_ILIM`) → Yaptığımız Çalışmalar → Kur’an ve Arapça → Pekiştir. "Günün dersi" kullanıcının isteğiyle kaldırıldı.
 - Ana sayfa Dünya Medreseleri kaydını (`localStorage.medreseler`) **yalnız okur**. `medreseler.html#devam` kalınan üniteyi, `#rehber` ilk kitabı ve günlük planı hazırlar.

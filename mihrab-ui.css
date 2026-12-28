@@ -343,8 +343,8 @@ html.mx.mx-oyn{--mx-oyH:64px}
 html.mx:not(.mx-hazir) #home .hm{visibility:hidden}
 html.mx #home .tile>svg{display:none!important}
 html.mx[data-mx] #home header.mh-ust.mh-ust{background:none!important;box-shadow:none!important}
-html.mx body:has(#m .alanlar) #top,html.mx body:has(#m .km-dn) #top,html.mx #v:has(.md-ana)>.mh{display:none!important}
-html.mx body:has(#m .alanlar),html.mx body:has(#m .km-dn){padding-top:0!important}
+html.mx body:has(#m .alanlar) #top,html.mx body:has(#m .km-grup) #top,html.mx #v:has(.md-ana)>.mh{display:none!important}
+html.mx body:has(#m .alanlar),html.mx body:has(#m .km-grup){padding-top:0!important}
 
 html.mx.mx-evde body{overflow:hidden!important;height:100%}
 html.mx #home.scr{position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:calc(var(--mx-altH) + var(--mx-oyH))!important;height:auto!important;overflow:hidden!important;display:flex!important;flex-direction:column!important}
@@ -564,3 +564,24 @@ html.mx-gecis::before{content:"";position:fixed;left:0;top:0;height:3px;width:10
 /* Ana sayfa: ayar düğmesi en sağda, ölçülü ve çerçeveli (arama simgesi kalktı) */
 html.mx #home .mh-sat .mh-ay{flex:none;width:36px!important;height:36px!important;margin:0 0 0 6px!important;border-radius:50%!important;border:1px solid var(--mx-cizgi)!important;background:var(--mx-kart)!important;color:var(--mx-koyu)!important}
 html.mx #home .mh-sat .mh-ay svg{width:19px!important;height:19px!important}
+
+/* Sade bölüm sayfaları (Medrese, Dirâset, İhtisas, Kadem): başlıklar Diller sayfasındaki gibi */
+html.mx[data-mxs=medrese] .md-k .ic b,html.mx[data-mxs=ihtisas] .alan .ic b,html.mx[data-mxs=diraset] .ds-k b,html.mx[data-mxs=kadem] .km-s .ic b{font:700 18.5px/1.25 var(--mx-serif)!important;color:var(--mx-ink)!important}
+html.mx[data-mxs=kadem].mx-ana #m>h1{padding-top:18px}
+html.mx[data-mxs=kadem].mx-ana #m>p.lead{text-align:center;color:var(--mx-ink2)!important}
+html.mx[data-mxs=medrese] .md-k .ic{padding-right:38px!important}
+html.mx[data-mxs=medrese] .md-k .rk{font-size:15px!important}
+html.mx[data-mxs=kadem] .km-liste{display:grid!important;grid-template-columns:minmax(0,1fr);gap:10px!important;background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important}
+html.mx[data-mxs=kadem] .km-s{margin:0!important}
+html.mx[data-mxs=kadem] .km-s .mt .bc{display:none!important}
+/* Kaldığın yer penceresi */
+.mx-dev{position:fixed;inset:0;z-index:9500;display:flex;align-items:flex-end;justify-content:center;padding:16px 14px calc(env(safe-area-inset-bottom,0px) + 16px);background:rgba(20,24,20,.45)}
+.mx-dev-k{width:100%;max-width:440px;box-sizing:border-box;padding:20px 20px 12px;border-radius:20px;text-align:center;background:var(--mx-kart,#fcf8ef);border:1.5px solid var(--mx-altin2,#d8be86);color:var(--mx-ink,#25261f);box-shadow:0 18px 40px -12px rgba(0,0,0,.45)}
+.mx-dev-k:focus{outline:0}.mx-dev-a:focus-visible,.mx-dev-b:focus-visible{outline:3px solid #c39a4e;outline-offset:2px}
+.mx-dev-k small{display:block;font:600 14px var(--mx-sans,system-ui);color:var(--mx-ink2,#4d4a3f)}
+.mx-dev-k b{display:block;margin-top:4px;font:700 22px/1.25 var(--mx-serif,Georgia),serif}
+.mx-dev-k p{margin:4px 0 14px;font:400 15px/1.4 var(--mx-sans,system-ui);color:var(--mx-ink2,#4d4a3f)}
+.mx-dev-a{display:block;padding:13px;border-radius:14px;background:var(--mx-koyu,#1e5a44);color:#fff!important;font:600 17px var(--mx-sans,system-ui);text-decoration:none}
+.mx-dev-b{display:block;width:100%;min-height:46px;margin-top:4px;border:0;background:none;color:var(--mx-ink2,#4d4a3f);font:500 16px var(--mx-sans,system-ui);cursor:pointer}
+@media (min-width:700px){.mx-dev{align-items:center}}
+@media (prefers-reduced-motion:no-preference){.mx-dev-k{animation:mxDev .22s ease-out}@keyframes mxDev{from{transform:translateY(24px);opacity:0}}}

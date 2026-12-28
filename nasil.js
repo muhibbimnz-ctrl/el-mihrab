@@ -12,7 +12,7 @@ var N = {
   ['📚', 'Dirâseler', 'Hadis, Fıkıh, Akaid, Ahlak ve Siyer dirâseleri: her biri kendi planıyla, adım adım.'],
   ['🗣️', 'Diller', 'Arapça, Farsça ve İngilizce: 6 aylık sesli programlar, romanlar ve sözlükler.'],
   ['🎯', 'Kadem', 'Diyanet sınavlarına hazırlık: konu anlatımı, açıklamalı sorular ve ÖSYM biçiminde denemeler.'],
-  ['', 'Her bölümde kısa bir rehber', 'Bir bölüme ilk girdiğinde nasıl çalışılacağı bir kez gösterilir. Yeniden bakmak için sayfanın üstündeki “Nasıl çalışılır” düğmesini kullan.']] },
+  ['', 'Her bölümde kısa bir rehber', 'Bölümün nasıl çalışıldığını merak edersen sayfanın üstündeki soru işaretine dokun.']] },
  kuran: { ad: 'Kur’an Dirâsesi', renk: '#0e5a43', s: [
   ['📖', 'Sûreni seç', 'Sûre listesinden ya da kaldığın yerden başla. Âyetler Arapçası ve seçtiğin meâllerle alt alta gelir.'],
   ['👆', 'Âyete dokun', 'Tefsir, i‘râb, belâgat, kıraat, nüzul ve meâller sekmelerinde o âyetin bütün ilmine ulaş.'],
@@ -59,10 +59,19 @@ var N = {
   ['🔤', 'Kelimeler', 'Bilmediğin kelimede “Anlamını göster”; kelimeleri cümle içinde öğren.'],
   ['✍️', 'Alıştırmalar', 'Doğru-yanlış ve diğer soruları çöz, “Kontrol et”, sonra “Sonraki gün”.']] },
  medrese: { ad: 'Medrese', renk: '#0f4735', sessiz: 1, s: [
-  ['', 'Kitabını seç', '“Nereden başlayayım?” üç soru sorar ve okuyacağın kitapları sıraya koyar. Dilersen bir ilme dokunup kitabını kendin seç.'],
-  ['', 'Kaldığın yerden devam et', 'Okuduğun kitap Dünya Medreseleri’nin hemen altında görünür; dokun, kaldığın ünite açılsın.'],
+  ['', 'Bölümünü seç', '“Dünya Medreseleri” kitapları medrese medrese, “İlim Dalları” ilim ilim sıralar. Hangisi kolayına gelirse oradan başla.'],
+  ['', 'Hazırladığımız kitaplar', '“Yaptığımız Çalışmalar”da kitaplar ünite ünite şerhi, temrini ve cevaplarıyla durur.'],
+  ['', 'Kaldığın yerden devam et', 'Bir kitaba başladıysan, Medrese’ye girdiğinde günde bir kez kaldığın yer sorulur; dokun, o ünite açılsın.'],
   ['', 'Tekrar et', 'Yanlış yaptığın sorular günü gelince yeniden çıkar. İlerlemeni “Durumum” sayfasında görürsün.'],
   ['', 'Hocana sor', 'Burası bir hocanın yerini tutmaz. Takıldığın yerleri biriktir, hocana sor.']] },
+ diraset: { ad: 'Dirâset', renk: '#1e5a44', sessiz: 1, s: [
+  ['', 'Dersini seç', 'Kur’an, hadis, fıkıh, siyer, ahlak ve akaid: her dersin kendi sayfası vardır.'],
+  ['', 'Azar azar ilerle', 'Her gün kısa bir bölüm oku; bitirdiğini işaretle.'],
+  ['', 'Dersin kendi rehberi', 'Dersin içindeki soru işareti, o dersin nasıl çalışıldığını anlatır.']] },
+ diller: { ad: 'Diller', renk: '#1d6a66', sessiz: 1, s: [
+  ['', 'Dilini seç', 'Arapça, Farsça, İngilizce ve Osmanlıca; ayrıca ALES ve çocuk bölümü.'],
+  ['', 'Ders ders ilerle', 'Ders kitabını sırayla takip et: önce dinle, sonra oku, en son alıştırmaları çöz.'],
+  ['', 'YDS ve sözlük', 'Alttaki menüden YDS denemelerine ve sözlüğe geç.']] },
  elifba: { ad: 'Kur’an Öğren', renk: '#0e5a43', s: [
   ['🔤', 'Dersler sırayla', 'Harflerden başla, dersleri sırayla bitir.'],
   ['🔊', 'Dinle', 'Harfin adını ve okunuşunu dinle; “Hepsini dinle” ile dersin tamamını çal.'],
@@ -73,16 +82,16 @@ var N = {
   ['📖', 'Paragraf paragraf', 'Önce kendin oku, sonra “Türkçesi”ni açıp karşılaştır.'],
   ['📒', 'Kelime defteri', 'Bilmediğin kelimeyi defterine ekle; öğrenince “Öğrendim” de.'],
   ['⏱️', 'Her gün bir bölüm', 'Kısa ama düzenli okumak, dili en kalıcı geliştiren yoldur.']] },
- ihtisas: { ad: 'İhtisas', renk: '#6b5a2c', s: [
-  ['🎓', 'Alanını seç', 'Tefsir, hadis, fıkıh ve diğer alanlarda okunacak kitaplar sıralı.'],
-  ['📚', 'Kitap kitap', 'Listedeki kitapları sırayla oku; bitirdiğini işaretle.'],
-  ['📈', 'İlerlemeni gör', 'Her alanın ilerleme çubuğu kaç kitap okuduğunu gösterir.']] },
- kadem: { ad: 'Kadem', renk: '#1d2b4f', video: 'img/kadem-tanitim.mp4', s: [
-  ['🎯', 'Sınavını seç', 'MBSTS, DHBT ve diğer Diyanet sınavları. Ana sayfadaki büyük karttan sınavına gir.'],
-  ['📅', 'Bugünün işi', 'Her gün sıradaki konu karşına gelir: Oku → Özet → Kartlar → Test.'],
-  ['✅', 'Açıklamalı test', 'Her sorudan sonra doğru cevabı ve her şıkkın neden doğru ya da yanlış olduğunu gör.'],
-  ['⏱️', 'Denemeler', 'ÖSYM biçiminde süreli denemeler; sonuçta ders ders başarını gör.'],
-  ['📒', 'Yanlış defteri ve tekrar', 'Yanlışların deftere düşer; “Tekrar” ile unutmadan pekiştir.']] }
+ ihtisas: { ad: 'İhtisas', renk: '#3d2a5c', sessiz: 1, s: [
+  ['', 'İlmini seç', 'Tefsir, hadis, fıkıh ve diğer ilimlerde okunacak kitaplar basamak basamak sıralıdır.'],
+  ['', 'Kitap kitap oku', '“Kitap rehberi”nde sırayla ilerle; bitirdiğini işaretle.'],
+  ['', 'Derslerimiz', 'İlmin içindeki “Derslerimiz” bölümünde o ilimde hazırladığımız kitaplar ve dersler vardır.'],
+  ['', 'Ara', 'Kitap, âlim ya da terim aramak için üstteki büyütece dokun.']] },
+ kadem: { ad: 'Kadem', renk: '#1d2b4f', sessiz: 1, s: [
+  ['', 'Sınavını seç', 'MBSTS, DHBT ve diğer Diyanet sınavları listede; hazırlandığın sınava dokun.'],
+  ['', 'Sıradaki adım', 'Sınavın sayfasında kaldığın konu karşına gelir: Oku → Özet → Kartlar → Test.'],
+  ['', 'Denemeler', 'Tam denemeler sınavın kendi sayfasındadır; süreli çözersin, sonunda ders ders başarını görürsün.'],
+  ['', 'Yanlışlar ve tekrar', 'Yanlışların deftere düşer; “Tekrar” ile pekiştir.']] }
 };
 var ME = document.currentScript, B = ME && ME.getAttribute('data-b');
 var css = document.createElement('style');
