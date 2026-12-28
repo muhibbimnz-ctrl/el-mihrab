@@ -492,7 +492,7 @@ a.kk-li{text-decoration:none;color:var(--ink)}
 .ok-kr{border-top:1px solid var(--line);padding:8px 0}.ok-kr b{font-size:12.5px;color:var(--gold)}.ok-kr p{margin:4px 0;line-height:1.6}.ok-kr p.ar{font-family:'Amiri',serif;font-size:19px;line-height:1.9}
 .kl-qac{background:#fff;border-radius:14px;border:1px solid var(--line2);padding:6px;overflow-x:auto;margin:0 0 8px}.kl-qac img{display:block;max-width:none;height:auto;margin:0 auto}
 .kl-lej{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 14px;font-size:13.5px}.kl-lej span{font-family:'Amiri',serif;font-size:16px}
-</style><link rel="stylesheet" href="kapak.css?v=1"><link rel="stylesheet" href="mihrab-ui.css?v=14"><script src="mihrab-ui.js?v=10"></script>
+</style><link rel="stylesheet" href="kapak.css?v=1"><link rel="preload" as="font" type="font/woff2" href="fonts/aref-ruqaa-700.woff2" crossorigin><link rel="stylesheet" href="mihrab-ui.css?v=14"><script src="mihrab-ui.js?v=10"></script>
 <style>
 /* Gece teması: iç ekranlarda ortak katmanın krem zemini kalıyor, koyu başlıkta yazı okunmuyordu */
 html.mx[data-theme="gece"] body:not(:has(.md-ana)){background:var(--bg)!important;color:var(--ink)!important}html.mx.mx[data-theme="gece"] body main#v:not(:has(.md-ana)){background:var(--bg)!important}
@@ -500,6 +500,12 @@ html.mx[data-theme="gece"] body:not(:has(.md-ana)){background:var(--bg)!importan
 html.mx[data-mxs=medrese] .md-k .md-mt{align-self:flex-start}.md-l.bir{margin-top:12px}
 html.mx[data-mxs=medrese] .md-l.bir{grid-template-columns:1fr!important}
 .md-dv{display:flex;align-items:center;gap:12px;margin:10px 0 0;padding:11px 14px;background:var(--mx-kart,#fff);border:1px solid var(--mx-altin2,#d8be86);border-left:4px solid #B8913F;border-radius:12px;text-decoration:none;color:var(--mx-ink,#22262c)}.md-dv>span{flex:1;min-width:0}.md-dv b{display:block;font-size:16px;color:var(--mx-koyu,#1F4A3A)}.md-dv small{display:block;font-size:14px;line-height:1.4;color:var(--mx-ink2,#5a5548)}.md-dv i{font-style:normal;font-size:21px;color:#B8913F}
+/* Medrese levhası */
+html.mx[data-mxs=medrese] body .md-ana .md-bas{display:flex;flex-direction:column;align-items:center;margin:28px 0 0;padding:20px 16px 18px!important;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.07),transparent 60%),color-mix(in srgb,var(--mx-koyu) 84%,#000)!important;border:1px solid #c39a4e;box-shadow:inset 0 0 0 5px color-mix(in srgb,var(--mx-koyu) 84%,#000),inset 0 0 0 6px rgba(226,192,120,.75)!important}
+html.mx[data-mxs=medrese] body .md-ana .md-bas .hero-ar{order:-1;margin:0!important;padding:0 10px!important;border:0!important;background:none!important;box-shadow:none!important;font:700 50px/1.45 "Aref Ruqaa Cilt",Amiri,serif!important;color:#ecd091!important}
+html.mx[data-mxs=medrese] body .md-ana .md-bas .mx-bas{padding:0!important}
+html.mx[data-mxs=medrese] body .md-ana .md-bas .mx-bas h1{font-size:30px!important;letter-spacing:.14em!important;text-transform:uppercase;color:#fff!important;gap:10px}
+html.mx[data-mxs=medrese] body .md-ana .md-bas p{margin:7px 0 0;font-size:15px!important;color:#e6e0cc!important}
 /* Durumum sayfası */
 .ma{--mk:var(--mx-kart,var(--card));--mc:var(--mx-cizgi,var(--line2));--mi:var(--mx-ink,var(--ink));--m2:var(--mx-ink2,var(--muted));--mg:var(--mx-koyu,#1E5A44);--ma:var(--mx-altinK,#8a6528)}
 html[data-theme=gece] .ma{--mk:var(--card);--mc:var(--line2);--mi:var(--ink);--m2:var(--ink2,var(--muted));--mg:#9fd0b6;--ma:#d9b974}

@@ -349,6 +349,7 @@ function route(){
   if(p0 === 'oyun') return babOyunu(p1 === 'hizli');
   if(p0 === 'yol') return yolSayfa(p1);
   if(p0 === 'oyunlar') return oyunlar();
+  if(p0 === 'ilimler') return ilimler();
   if(p0 === 'calismalar') return calismalar(p1);
   if(p0 === 'calisma') return calisma(p1, p2);
   if(p0 === 'oku') return p2 === 'alistirma' ? kitapAlistirma(p1) : kitapOku(p1, p2);
@@ -392,15 +393,16 @@ const MD_ILIM = {
   tefsir: ['#1f5b6e', 'عِلْمُ التَّفْسِير', 'Kur’an’ın mânâsını açıklama ilmi ve usûlü'],
   adab: ['#8a3b12', 'الْأَخْلَاقُ وَالْآدَاب', 'Güzel ahlâk, ilim âdâbı ve nefis terbiyesi']
 };
+/* kemerli kart */
+const mdKart = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk mx-kemerli" lang="ar">${ar}<i class="mx-rim"></i></span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
 function home(){
-  const X = dersKaydi(), V0 = MDVS(), due = SRS.due().length, wr = SRS.wrong().length, kk = window.KK && KK.due() || 0, su = X.su, b = su && X.K[su];
-  const k = (h, renk, ar, ad, alt, mt) => `<a class="md-k" style="--r:${renk}" href="${h}"><span class="rk" lang="ar">${ar}</span><span class="ic"><b>${ad}</b><small>${alt}</small>${mt ? `<span class="md-mt">${mt}</span>` : ''}</span><span class="ok">›</span></a>`;
+  const k = mdKart, X = dersKaydi(), V0 = MDVS(), due = SRS.due().length, wr = SRS.wrong().length, kk = window.KK && KK.due() || 0, su = X.su, b = su && X.K[su];
   const s = (h, ad, alt) => `<a class="md-dv" href="${h}"><span><b>${ad}</b><small>${alt}</small></span><i aria-hidden="true">›</i></a>`;
   V.innerHTML = `<div class="mh"><button class="gyv ib" ${olay('barGeri', '')} aria-label="Geri">‹</button><b>Medrese</b></div><div class="wrap md-ana">
-   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Dünya medreselerinin kitapları, ilim ilim okuma sırası, Kur’an ve Arapça.</p></div>
+   <div class="md-bas"><div class="hero-ar" lang="ar">المَدْرَسَة</div><p>Asırlardır okunan kitaplar, usûlüyle ve sırasıyla</p></div>
    <div class="md-l bir">${k('medreseler.html', '#13553d', 'المَدَارِس', 'Dünya Medreseleri', 'Deobend’den Ezher’e, Karaviyyîn’den Doğu medreselerine: sınıf sınıf kitaplar', `${V0.M} medrese · ${Object.keys(V0.K).length} kitap`)}</div>
    ${b ? s('medreseler.html#devam', 'Kaldığın yerden devam et', b[0] + (b[3] && X.okunan(su) ? ` · ${X.okunan(su)} / ${b[3]} ünite okundu` : '')) : X.var ? '' : s('medreseler.html#rehber', 'Nereden başlayayım?', 'Üç soruya cevap ver, ilk kitabını gösterelim')}
-   <h2 class="md-h">İlim dalları</h2><div class="md-l">${V0.I.map(([i, ad], n) => { const L = Object.keys(V0.K).filter(k => V0.K[k][2] === n), bt = L.filter(k => X.D.d[k] === 2).length, m = MD_ILIM[i] || ['#13553d', MD_AR[i] || '', '']; return k('medreseler.html#i-' + i, m[0], m[1], ad, m[2], L.length + ' kitap' + (bt ? ` · ${bt} bitti` : '')) }).join('')}</div>
+   <div class="md-l bir">${k('#/ilimler', '#24406a', 'العُلُوم', 'İlim Dalları', 'Fıkıh, hadis, tefsir, akaid, nahiv… her ilmin kitapları baştan sona sırayla', V0.I.length + ' ilim' + (X.biten.length ? ` · ${X.biten.length} kitap bitti` : ''))}</div>
    <h2 class="md-h">Hazırladığımız kitaplar</h2><a class="cl-a" href="#/calismalar"><span class="cl-yg" aria-hidden="true"><img src="img/kapak/a-yesil.webp" alt=""><img src="img/kapak/b-bordo.webp" alt=""><img src="img/kapak/c-lacivert.webp" alt=""></span><span class="cl-b"><b>Yaptığımız Çalışmalar</b><small>Şerhli ve temrinli ${CALISMALAR.reduce((n, c) => n + c[4].length, 0)} kitap</small></span><em aria-hidden="true">›</em></a>
    <h2 class="md-h">Kur’an ve Arapça</h2><div class="md-l">
     ${k('#/kk', '#0e5a43', 'كَلِمَةً كَلِمَةً', 'Kelime Kelime Kur’an', 'Kelime anlamları, i‘râb çizelgeleri ve Kur’an sözlüğü', kk ? `Bugün ${kk} kelime tekrarı` : '114 sûre · 77.429 kelime')}
@@ -415,8 +417,13 @@ function home(){
    </div>
    <p class="foot">Hata görürseniz her ekrandaki <i>Hata bildir</i> bağlantısını kullanın.<br><a href="#" data-olay="kaynakAc">Kaynaklar ve lisans</a></p></div>`;
 }
+/* İlim Dalları (#/ilimler): on iki ilim, İhtisas'taki gibi yatay kartlar */
+function ilimler(){
+  const X = dersKaydi(), V0 = MDVS();
+  V.innerHTML = bar('İlim Dalları', '/') + `<div class="wrap"><p class="cl-g">Bir ilim seç; kitapları kolaydan zora sırayla çıksın.</p><div class="md-l">${V0.I.map(([i, ad], n) => { const L = Object.keys(V0.K).filter(k => V0.K[k][2] === n), bt = L.filter(k => X.D.d[k] === 2).length, m = MD_ILIM[i] || ['#13553d', MD_AR[i] || '', '']; return mdKart('medreseler.html#i-' + i, m[0], m[1], ad, m[2], L.length + ' kitap' + (bt ? ` · ${bt} bitti` : '')) }).join('')}</div></div>`;
+}
 /* geri tuşuyla dönülünce kaldığın yer tazelensin */
-addEventListener('pageshow', e => { if(e.persisted && document.querySelector('.md-ana')) home() });
+addEventListener('pageshow', e => { if(!e.persisted) return; if(document.querySelector('.md-ana')) home(); else if(location.hash === '#/ilimler') ilimler() });
 /* Çalışma kitapları tek kitap hâline getirildi (medreseler.html): eski adresler yeni kitabın aynı ünitesine gider */
 function TEKK(id){ return { ajurrumiyye: 'acur', kavaid: 'kavirab' }[id] || id }
 /* ---- Yaptığımız çalışmalar: yalnız Medrese bölümünde hazırladığımız kitaplar (çalışma kitapları ve geniş şerhliler), raf raf ----
