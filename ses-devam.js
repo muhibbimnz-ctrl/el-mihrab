@@ -4,7 +4,8 @@
 (function(){'use strict';
 if(window.MihrabSes)return;
 var K='mihrab.ses',A=new Audio(),W=new Audio(),r=null,B=null,t0=0,den=0,yz=0,d=document.documentElement;W.muted=true;
-function yaz(gidis){if(!r)return;r.t=t0||A.currentTime||0;r.mini=1;r.devam=gidis&&!A.paused&&!A.ended?Date.now():0;try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
+var caliyor=mihrabSes.izle(A);
+function yaz(gidis){if(!r)return;r.t=t0||A.currentTime||0;r.mini=1;r.devam=gidis&&caliyor()?Date.now():0;try{localStorage.setItem(K,JSON.stringify(r))}catch(e){}}
 var OY='<path d="M8 5v14l11-7z"/>',DU='<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
 function sv(p){return'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'+p+'</svg>'}
 function kur(){if(B)return;var s=document.createElement('style');
@@ -39,6 +40,8 @@ A.addEventListener('ended',function(){if(!r)return;if(r.tek){A.currentTime=0;oyn
 A.addEventListener('error',function(){if(!r||!A.getAttribute('src'))return;if(!den){den=1;var t=t0||A.currentTime||0,k=r;setTimeout(function(){if(r===k)yukle(t,true)},1500)}else goster()});
 /* Sayfada başka bir ses başlarsa bu susar */
 var P=HTMLMediaElement.prototype,eski=P.play;P.play=function(){if(this!==A&&!this.muted&&!A.paused)A.pause();return eski.apply(this,arguments)};
-addEventListener('pagehide',function(){if(!r)return;yaz(1);var k=r;r=null;A.pause();r=k});
-window.MihrabSes={bak:function(k){A.pause();r=k;r.devam=0;den=0;yukle(r.t,true);yaz()},kapat:function(){if(r){r=null;A.pause();A.removeAttribute('src');d.classList.remove('ses-mini');if(B)B.style.display='none'}},A:A};
+/* Ayrılırken bu sayfadaki oynatıcı tamamen bırakır: hafızadan dönülürse eski kayıt yenisinin üstüne yazmasın */
+function birak(){r=null;t0=0;izinKapa();A.pause();A.removeAttribute('src');W.removeAttribute('src');d.classList.remove('ses-mini');if(B)B.style.display='none'}
+addEventListener('pagehide',function(){if(!r)return;yaz(1);birak()});
+window.MihrabSes={bak:function(k){A.pause();r=k;r.devam=0;den=0;yukle(r.t,true);yaz()},kapat:birak,A:A};
 })();

@@ -74,7 +74,8 @@ function ortam(){if(!('mediaSession' in navigator))return;var M=navigator.mediaS
 if('mediaSession' in navigator)[['play',function(){ez?ezDur(0):cs?csOyna():A.play()}],['pause',function(){ez?ezDur(1):cs?cs.au.pause():A.pause()}],['previoustrack',function(){ez?ezGit(-1):cs?csGit(cs.a-1):onceki()}],['nexttrack',function(){ez?ezGit(1):cs?csGit(cs.a+1):gec(1)}],['seekbackward',function(){if(!ez&&!cs)atla(-15)}],['seekforward',function(){if(!ez&&!cs)atla(15)}],['seekto',function(e){if(!ez&&!cs&&e.seekTime!=null)A.currentTime=e.seekTime}]].forEach(function(x){try{navigator.mediaSession.setActionHandler(x[0],x[1])}catch(e){}});
 function onceki(){if(!cal)return;if(A.currentTime>5||cal.i===0){A.currentTime=0;zaman()}else gec(-1)}
 /* Sayfadan çıkılırken çalıyorsa ses öbür bölümde sürer (kalkan.js 13, ses-devam.js); dönünce buradan devam eder */
-addEventListener('pagehide',function(){yaz();if(cal&&!A.paused&&!A.ended&&window.mihrabSes){var c=cal;mihrabSes.birak({tur:'dinle',k:c.k.id,L:c.L,l:c.l,hat:c.hat?1:0,i:c.i,t:c.t0||A.currentTime||0,u:c.L.map(function(n){return adres(c.k,n)}),b:c.L.map(function(n){return parca(c.k,n)}),alt:c.k.ad,hiz:S.hiz,tek:tekrar?1:0,uyku:uyku||0,uykuSon:uykuSon?1:0,don:'/dinle.html'})}if(!A.paused)A.pause()});
+var caliyor=window.mihrabSes?mihrabSes.izle(A):function(){return false};
+addEventListener('pagehide',function(){yaz();if(cal&&caliyor()){var c=cal;mihrabSes.birak({tur:'dinle',k:c.k.id,L:c.L,l:c.l,hat:c.hat?1:0,i:c.i,t:c.t0||A.currentTime||0,u:c.L.map(function(n){return adres(c.k,n)}),b:c.L.map(function(n){return parca(c.k,n)}),alt:c.k.ad,hiz:S.hiz,tek:tekrar?1:0,uyku:uyku||0,uykuSon:uykuSon?1:0,don:'/dinle.html'})}if(!A.paused)A.pause()});
 document.addEventListener('visibilitychange',function(){if(document.hidden)yaz()});
 
 /* Kârîyi kısaca dinleme: Fâtiha'dan (cüz okuyanda ilk cüzden) 20 saniye */
