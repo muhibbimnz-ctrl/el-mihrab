@@ -165,7 +165,7 @@ function evHazirla(){
  var TL={hNamaz:['#1E5A44','rahle','Namaz ve Kur’an','Vakitler, ezber, kıble, tilavet'],hStudy:['#55602E','kemer','Dirâset','Tefsir · Fıkıh · Hadis · Ahlak · Akaid','İlmî Çalışmalar'],
   hMedrese:['#1D5560','medrese','Medrese','Sarf · Nahiv · Kelime Kur’an','Klasik Müfredat'],hIhtisas:['#4B2E6B','kubbe','İhtisas','Belâgat · Tefsir · Hadis · Fıkıh','İlmî İhtisas'],
   hKadem:['#8A6A2A','kademe','Kadem','Diyanet sınavları · MBSTS · DHBT','Sınav Hazırlık'],hDiller:['#1D6A66','kure','Diller','Arapça · Farsça · İngilizce · Çocuk','Dil Akademisi'],
-  hDinle:['#7A3B2E','rahle','Kur’an Dinle','72 okuyuş, sûre sûre','Tilâvet'],hSesli:['#3E5A2E','kulaklik','Sesli Kitaplık','Kitaplar · Mütûn · Metinle dinle','Dinlemeye Başla']};
+  hDinle:['#7A3B2E','rahle','Kur’an Dinle','72 okuyuş · Ezber · Âyet âyet çalış','Tilâvet'],hSesli:['#3E5A2E','kulaklik','Sesli Kitaplık','Kitaplar · Mütûn · Metinle dinle','Dinlemeye Başla']};
  Object.keys(TL).forEach(function(id){var b=document.getElementById(id);if(!b||b.querySelector('.mx-rozet'))return;var x=TL[id];
   var sv=b.querySelector('svg');if(sv)sv.remove();
   b.insertBefore(el(rozet(x[0],x[1])),b.firstChild);

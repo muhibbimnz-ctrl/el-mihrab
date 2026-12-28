@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Hız turu (28 Aralık 2026, sw v1221)
+- Kur’an Dinle: metindeki ekran dışı âyetler çizilmez (`content-visibility`; `getir()` yeri düzeltir). Metin ve takip verisi çalarken, sıradaki sûrenin sesi son 40 saniyede, sarf/nahiv verisi ve sonraki âyet Çalış’ta önceden istenir (veri tasarrufu açıksa istenmez).
+- Sesli Kitaplık ve Sözlük: sayı biçimleme `toLocaleString` yerine basit kod; kitap satırları ekran dışındayken çizilmez.
+
 ## Kur’an Dinle › Çalış: kelime, meal, sarf, nahiv (28 Aralık 2026, sw v1220)
 - Dördüncü sekme **Çalış**: sûre ve âyet seçilir, âyet okunur; altında Kelime (`data/kk`), Meal (Elmalılı), Sarf ve Nahiv (Vahiy, Arapça aynen). Sarf/nahiv açılınca ses durur, kelime ya da meale dönünce sürer. Yer `mihrab.dinle` içindeki `cl`’de.
 - Metin takibinde okunan âyetin altında “Bu âyeti çalış” düğmesi. Ezber satırı Listeler’den Çalış’a taşındı.

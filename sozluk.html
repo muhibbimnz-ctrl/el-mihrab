@@ -246,7 +246,7 @@ function sayilar(){var d=D,isler=[ornAl()];if(d!=='en')isler.push(BY.yukle(d));i
    L.push([Object.keys(X.w).length,'kelimede şâhid beyit'],[X.b.length,'şâhid beyit'],[tb,'Türkçesi yazılmış beyit'],[tk,'kelimede Türkçeli beyit'])}
   L.push([Object.keys(O.w).length,'kelimede metinden örnek cümle']);
   if(d==='ar'&&KOK)L.push([Object.keys(KOK).length,'kök (“Aynı kökten”)']);return L})}
-function fmt(x){return x.toLocaleString('tr')}
+function fmt(x){return String(x).replace(/\B(?=(\d{3})+$)/g,'.')}
 function bilgiAc(){sayilar().then(function(L){var p=document.createElement('div');p.id='bp';
   p.innerHTML='<div class="ic"><h3>'+esc(C.ad)+'</h3><div class="alt">'+esc(C.alt)+' · bu sözlükte neler var?</div><div class="sy">'+L.map(function(x){return '<div><b>'+fmt(x[0])+'</b><span>'+esc(x[1])+'</span></div>'}).join('')+'</div>'+
   '<p>'+(D==='ar'?'Kelimeyi ekleriyle yazsan da (وكتبوها، فابتسمت، لحيته…) önek ve sonekler ayıklanıp sözlükteki aslı bulunur. Romanlarda bir kelimeye dokununca da aynı arama çalışır.':D==='fa'?'Çekimli ve ekli biçimler (می، ها، ان…) kendiliğinden ayıklanır.':'Inflected forms (-s, -ed, -ing…) are matched automatically.')+'</p>'+
