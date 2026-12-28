@@ -9,6 +9,9 @@
 const $=id=>document.getElementById(id),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const AN='medreseler';let D={};try{D=(function(v){return v&&typeof v==='object'?v:{}})(JSON.parse(localStorage.getItem(AN)))}catch(x){}
 for(const k of['d','n','b','t','s','g','kw','a','ez'])D[k]=D[k]||{};for(const k of['i','w','cm','hs','hl'])D[k]=Array.isArray(D[k])?D[k]:[];D.pt=D.pt||25;D.m=D.m||'dogu';
+/* Çalışma masası (v1225): yalnız kişinin eklediği kitaplar (D.cm). Yeni kişide tek hazır kitap Emsile'dir, o da çıkarılabilir.
+   Eski kayıtta okunmaya başlanmış kitaplar kendiliğinden masada görünüyordu; onlar bir kez D.cm'ye yazılır, kimsenin masası boşalmaz. */
+if(D.mv!==2){D.cm=[...new Set([...D.cm,...Object.keys(D.d).filter(k=>D.d[k]===1)])];if(!D.cm.length&&!Object.keys(D.d).length)D.cm=['emsile'];D.mv=2;try{localStorage.setItem(AN,JSON.stringify(D))}catch(x){}}
 const yaz=()=>{try{localStorage.setItem(AN,JSON.stringify(D))}catch(x){}};
 const gun=t=>{const d=new Date(t||Date.now());return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const bugun=()=>{if(!D.g[gun()]){D.g[gun()]=1;yaz()}};
@@ -65,7 +68,7 @@ const altIk={ev:'<path d="M4 11.500 12 5l8 6.500"/><path d="M6.500 10v9h11v-9"/>
 const altM=()=>`<nav class="alm" aria-label="Ana menü">${[['index.html','Ana Sayfa','ev'],['diraset.html','Dirâset','ki'],['medrese.html','Medrese','me',1],['kadem.html','Kadem','is'],['diller.html','Diller','ku']].map(x=>`<a href="${x[0]}"${x[3]?' class="on" aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${altIk[x[2]]}</svg>${x[1]}</a>`).join('')}</nav>`;
 function medreseler(){ust('');
  ana(`<div class="lb0"><a class="gyv lgeri" href="medrese.html" aria-label="Medrese’ye dön"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.500 5 7.500 12l7 7"/></svg></a><h1>Dünya Medreseleri</h1></div><p class="lb1">Medreseni seç, kaldığın yerden oku.</p>
- <div class="yol3"><span aria-current="page">Medrese</span><i>→</i><a href="diraset.html">Dirâset</a><i>→</i><a href="ihtisas.html">İhtisas</a></div>${devamKart()}
+ ${devamKart()}
  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="mrI" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".13"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".22"/></linearGradient></svg>
  <div class="mlst">${M.map(m=>{const t=tum(m),n=t.filter(k=>D.d[k]===2).length,r=KRT[m.id]||['#1f4664',m.ilk];return `<a class="mk" href="#m-${m.id}-1"><span class="mr" style="color:${r[0]}">${kemerR}<span class="ar${m.ar.includes(' ')?' cft':m.ar.length>7?' uz':''}" lang="ar">${m.ar.replace(' ','<br>')}</span></span><span class="mi"><b>${m.ad}</b><small>${r[1]}</small><em>${m.yer} · ${n?n+' / '+t.length+' kitap bitti':m.yil}</em></span><i class="mo" aria-hidden="true"></i></a>`}).join('')}</div>
  <h2 class="mh2">Çalışma araçları</h2><div class="arc"><a href="#rehber">${use('i3')}<b>Nereden başlayayım?</b><small>Üç soruda kitap sıran</small></a><a href="#oku">${use('i1')}<b>Kitaplar</b><small>Ara, süz, indir</small></a><a href="#calismam">${use('i2')}<b>Çalışma Alanım</b><small>Kendi kitapların ve ilerlemen</small></a><a href="#karsilastir">${use('i3')}<b>Karşılaştır</b><small>İki medrese yan yana</small></a><a href="#harita">${use('i1')}<b>Harita</b><small>Medreseler nerede?</small></a><a href="#halka">${use('i2')}<b>Ders halkası</b><small>Arkadaşlarınla birlikte oku</small></a></div>
@@ -106,10 +109,10 @@ function ilimSayfa(i,x){if(!ILIM[i])return calismam();const m=x&&Mb(x),G=SLS[i];
  ana('<p class="nt">Bitirdiğin kitabın numarasına dokun, ✓ olur.</p>'+ic);if($('ekd'))$('ekd').ontoggle=z=>{ekAc=z.target.open};
  q('[data-bt]',b=>b.onclick=()=>{const k=b.dataset.bt;if(D.d[k]===2)delete D.d[k];else{D.d[k]=2;bugun();ts(K[k][0]+' bitti')}yaz();const y=scrollY;ilimSayfa(i,x);scrollTo(0,y);const n=$('ana').querySelector(`[data-bt="${k}"]`);if(n)n.focus({preventScroll:true})})}
 let ekAc=false;
-/* ——— çalışma masası: kişinin kendi seçtiği kitaplar (D.cm) ve okumakta oldukları ——— */
+/* ——— çalışma masası: kişinin kendi seçtiği kitaplar (D.cm) ——— */
 const grupu=k=>{const g=SLS[K[k][4]].find(g=>g.a.includes(k)||g.d.includes(k));return g&&g.c?'-'+g.c:''};
-const masada=k=>D.cm.includes(k)||D.d[k]===1,masa=()=>[...new Set([...D.cm,...Object.keys(D.d).filter(k=>D.d[k]===1)])].filter(k=>K[k]);
-function masaDegis(k){if(masada(k)){D.cm=D.cm.filter(x=>x!==k);if(D.d[k]===1)delete D.d[k];if(D.sk===k)delete D.sk;ts('Masandan kaldırıldı; okuduğun yer duruyor')}else{D.cm.push(k);ts('Çalışma masana eklendi')}yaz()}
+const masada=k=>D.cm.includes(k),masa=()=>[...new Set(D.cm)].filter(k=>K[k]);let msDuz=false;
+function masaDegis(k){if(masada(k)){D.cm=D.cm.filter(x=>x!==k);ts('Masandan çıkarıldı; okuduğun yer duruyor')}else{D.cm.push(k);ts('Çalışma masana eklendi')}yaz()}
 let eAra='',eIlim='';
 function ekle(){ust('');ana(`<h2>Masana kitap ekle</h2><label class="giz" for="ea">Kitap ara</label><input class="gr" id="ea" type="search" enterkeyhint="search" placeholder="Kitap veya müellif ara" value="${e(eAra)}" style="margin:0 0 10px"><div class="cp ky" id="ei">${[['','Bütün ilimler'],...Object.entries(ILIM)].map(x=>`<button data-i="${x[0]}">${x[1]}</button>`).join('')}</div><div id="el"></div><div class="bb"><a class="bbt" href="#calismam"><b>Tamam</b></a></div>`);
  const T=SIRA.flatMap(i=>SLS[i].flatMap(g=>[...g.a,...g.d]));
@@ -484,13 +487,16 @@ function rehber(){ust('');if(D.sv==null)D.sv=1;D.dk=D.dk||20;D.hd=D.hd||'kuran';
 let mdAc=false;
 function calismam(){const m=Mb(D.m)||M[0],t=tum(m),su=hedef(),MS=masa(),BT=Object.keys(D.d).filter(k=>D.d[k]===2&&K[k]),NT=Object.keys(D.n).filter(k=>K[k]&&D.n[k].n);ust('');
  ana(`<div class="snb"><h2>Çalışma Alanım</h2><span>${seri()>1?seri()+' gün üst üste':''}</span></div>${devamKart(su)}
- <div class="snb"><h2>Çalışma masam</h2><span>${MS.length?MS.length+' kitap':''}</span></div>${MS.length?'':'<p class="nt" style="margin:0 0 10px">Hangi medreseden olursa olsun, okumak istediğin kitapları buraya koy.</p>'}<div class="rf">${raf(MS)}<a class="ck art" href="#ekle"><span aria-hidden="true">+</span><b>Kitap ekle</b></a></div>
+ <div class="snb"><h2>Çalışma masam</h2>${MS.length?`<button type="button" class="msd" id="msd" aria-pressed="${msDuz}">${msDuz?'Bitti':'Düzenle'}</button>`:''}</div>${msDuz&&MS.length?'<p class="nt" style="margin:0 0 10px">Çıkarmak istediğin kitabın üstündeki × işaretine dokun. Okuduğun yer silinmez.</p>':''}${MS.length?'':'<p class="nt" style="margin:0 0 10px">Hangi medreseden olursa olsun, okumak istediğin kitapları buraya koy.</p>'}<div class="rf${msDuz?' duz':''}" id="msr">${raf(MS)}<a class="ck art" href="#ekle"><span aria-hidden="true">+</span><b>Kitap ekle</b></a></div>
  ${D.pl.length?`<h2>Bugünün dersi</h2>${D.pl.map(dersKart).join('')}`:''}
  <div class="arc" style="margin-top:16px"><a href="#halka">${use('i3')}<b>Ders halkası</b><small>${D.hl.length?D.hl.length+' halkan var':'Arkadaşlarınla oku'}</small></a><a href="#sor">${use('i1')}<b>Hocaya sor</b><small>${D.hs.filter(x=>!x.c).length?D.hs.filter(x=>!x.c).length+' soru bekliyor':'Müşkillerini biriktir'}</small></a><a href="#belge">${use('i2')}<b>Belgelerim</b><small>Bitirdiğin ilimler</small></a><a href="#kelime">${use('i1')}<b>Kelimelerim</b><small>${tekrar().length?tekrar().length+' kelime bekliyor':D.w.length?D.w.length+' kelime':'Kelime biriktir'}</small></a></div>
  <div class="snb"><h2>Bitirdiğim kitaplar</h2><span>${BT.length?BT.length+' kitap':''}</span></div>${BT.length?`<div class="rfy">${raf(BT)}</div>`:'<p class="nt" style="margin:0 0 10px">Henüz bitirdiğin kitap yok. Bir ilme dokun, kitaplarını baştan sona sırayla gör.</p>'}${ilimKutu()}
  <details class="etk" id="mdt"${mdAc?' open':''}><summary>${m.ad} <span class="nt">${biten(t)} / ${t.length} kitap bitti</span></summary><label class="lb" for="sm">Takip ettiğim medrese</label><select id="sm" class="gr">${M.map(x=>`<option value="${x.id}"${x===m?' selected':''}>${x.ad} (${x.yer})</option>`).join('')}</select><div class="kt" style="margin-top:10px">${yl(m).map(j=>j+1).filter(i=>kl(m,i-1).length).map(i=>{const l=kl(m,i-1),n=biten(l);return `<a class="il" href="#m-${m.id}-${i}"><b>${sad(m,i)}</b><span>${n}/${l.length}</span><div class="cz"><i style="width:${n/l.length*100}%"></i></div></a>`}).join('')}</div></details>
  ${NT.length?`<details class="etk"><summary>Notlarım <span class="nt">${NT.length} kitap</span></summary>${NT.map(k=>`<a class="ds" style="display:block" href="#k-${k}"><b>${K[k][0]}</b><p style="white-space:pre-line">${e(kisa(D.n[k].n,40))}</p></a>`).join('')}</details>`:''}
  ${D.i.length?`<details class="etk"><summary>İşaretlediklerim <span class="nt">${D.i.length} yer</span></summary><div class="kt tek" style="margin-top:10px">${D.i.slice(-30).reverse().map(isKart).join('')}</div></details>`:''}`);
+ const msy=()=>{const y=scrollY;calismam();gorBtn();scrollTo(0,y)};
+ if($('msd'))$('msd').onclick=()=>{msDuz=!msDuz;msy()};
+ if(msDuz){if(!MS.length)msDuz=false;$('msr').querySelectorAll('a.ck:not(.art)').forEach((a,i)=>{const k=MS[i];a.insertAdjacentHTML('beforeend',`<span class="msx" role="button" tabindex="0" aria-label="${e(K[k][0])}: masadan çıkar">×</span>`);a.onclick=x=>{x.preventDefault();masaDegis(k);if(!masa().length)msDuz=false;msy()}})}
  halkaSessiz();
  $('mdt').ontoggle=x=>{mdAc=x.target.open};$('sm').onchange=x=>{D.m=x.target.value;D.ms=1;yaz();const y=scrollY;calismam();gorBtn();scrollTo(0,y)}}
 const gorBtn=()=>{$('ana').insertAdjacentHTML('beforeend','<div class="dg"><button id="ayr">Renk ve yazı ayarları</button></div>');$('ayr').onclick=x=>{x.stopPropagation();ayarlar()}};

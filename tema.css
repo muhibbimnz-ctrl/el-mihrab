@@ -1,17 +1,17 @@
-/* el-Mihrâb ortak görünüm (tema.js ile birlikte). İki tema: a = Gece Mavisi, b = Sabah Ferahlığı.
+/* el-Mihrâb ortak görünüm (tema.js ile birlikte). Tek görünüm: a = el-Mihrâb (yeşil, altın, krem). b artık seçilemez.
    Seçim localStorage "mihrab.tema" ('a' | 'b' | '0' = klasik); <html data-tema="a|b"> olarak uygulanır.
    Sayfaların kendi değişken adları (index/medrese: --accent,--paper…; arac.css: --acc,--accS…; Kadem: --kagit,--rule,--vurgu…)
    burada aynı renklere bağlanır; html[data-tema] seçicisi :root ve [data-theme] kurallarından güçlüdür. */
 html[data-tema]{
-  --ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--sans:var(--ui);--serif:var(--ui);--disp:var(--ui);
+  --ui:"MX Sans","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--sans:var(--ui);--serif:"MX Serif",Georgia,serif;--disp:var(--serif);
   --pat:none;--r-kart:18px;--r-dugme:16px;--t-golge:0 2px 12px rgba(30,42,74,.07);--t-golge2:0 10px 28px -12px rgba(30,42,74,.28)}
 html[data-tema=a]{
-  --bg:#F4F6FB;--paper:#fff;--card:#fff;--kagit:#fff;--ink:#1E2A4A;--ink2:#3A4668;--muted:#7A84A0;
-  --line:#E3E7F2;--line2:#C9D0E2;--rule:#C9D0E2;--accent:#2E3F73;--acc:#2E3F73;--accentSoft:#E8ECF8;--accS:#E8ECF8;
-  --gold:#F2994A;--goldSoft:#FFF1E3;--vurgu:#F2994A;--ok:#27AE60;--okS:#E8F7EF;--no:#D9534F;--bad:#D9534F;--red:#D9534F;
-  --hl:#FFF1D6;--mark:#FFE3C2;--play:#E8ECF8;--yaldiz:#E67E22;--uyaribg:#FFF4E6;--uyari:#B9650F;--koyu:#1E2A4A;
-  --t-hero:linear-gradient(160deg,#1E2A4A,#2E3F73);--t-hero-ink:#fff;--t-btn:linear-gradient(90deg,#F2994A,#F5B041);--t-btn-ink:#fff;
-  --t-btn-golge:0 8px 18px -6px rgba(242,153,74,.55);--t-ilerleme:linear-gradient(90deg,#27AE60,#6FCF97);--t-alt-bg:#fff;--t-alt-ink:#7A84A0;--t-alt-on:#2E3F73;
+  --bg:#F6F0E3;--paper:#FCF8EF;--card:#FCF8EF;--kagit:#FCF8EF;--ink:#25261F;--ink2:#4D4A3F;--muted:#6E6757;
+  --line:#E6D5AE;--line2:#D8BE86;--rule:#D8BE86;--accent:#1E5A44;--acc:#1E5A44;--accentSoft:#E3EDE5;--accS:#E3EDE5;
+  --gold:#B8924A;--goldSoft:#F3E8CF;--vurgu:#9A7433;--ok:#2D7A52;--okS:#E3EDE5;--no:#A83A32;--bad:#A83A32;--red:#A83A32;
+  --hl:#F3E8CF;--mark:#F1DCA8;--play:#E3EDE5;--yaldiz:#8A6A2A;--uyaribg:#F3E8CF;--uyari:#7E5A16;--koyu:#123F30;
+  --t-hero:linear-gradient(160deg,#123F30,#1E5A44);--t-hero-ink:#fff;--t-btn:linear-gradient(180deg,#2D6E55,#1E5A44);--t-btn-ink:#fff;
+  --t-btn-golge:0 8px 16px -8px rgba(30,90,68,.55);--t-ilerleme:linear-gradient(90deg,#2D7A52,#8CCBA6);--t-alt-bg:#FCF8EF;--t-alt-ink:#7A7363;--t-alt-on:#1E5A44;
   color-scheme:light}
 html[data-tema=b]{
   --bg:#F6FAF9;--paper:#fff;--card:#fff;--kagit:#fff;--ink:#0F172A;--ink2:#334155;--muted:#64748B;

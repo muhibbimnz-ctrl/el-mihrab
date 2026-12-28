@@ -1,11 +1,5 @@
-{"not":"Canlı yayın kaynakları. video: şu anki canlı yayının YouTube video kimliği (uygulama bunu gömer). kanal: YouTube'da açmak için kanal kimliği. Bir yayın kapanırsa 'Yedek' düğmesi sıradakine geçer. Yayın değişirse yalnız bu dosyayı güncellemek yeter.",
- "yayinlar":[
-  {"id":"mekke","ad":"Mekke","ar":"مكة المكرمة","alt":"Mescid-i Harâm · canlı","kaynaklar":[
-    {"ad":"Suudi Kur'an TV (resmî)","video":"IsJTAdC3-Jw","kanal":"UCos52azQNBgW63_9uDJoPDA"},
-    {"ad":"Kaaba TV","video":"eiaf8Jf-Jm4","kanal":"UCRvK_gXx5rC3lu8de1QuGDw"}]},
-  {"id":"medine","ad":"Medine","ar":"المدينة المنورة","alt":"Mescid-i Nebevî · canlı","kaynaklar":[
-    {"ad":"Noor Al-Haram","video":"pHQLWBQPBCE","kanal":"UC621I7zuw1-oYj_KmFkWX8w"},
-    {"ad":"Ar Rahman","video":"OY3B8kQmpX4","kanal":"UCWainKMJPyXikjekccFf3NA"},
-    {"ad":"Saut Al-Haqq","video":"3OAz4y78eaU","kanal":"UCI5CykrVQznqWHaLvjSCZgw"},
-    {"ad":"Suudi Sünnet TV (resmî)","kanal":"UCROKYPep-UuODNwyipe6JMw"}]}
+{"not":"Televizyon kanalları (Namaz > Televizyon): yalnız Mekke ve Medine. hls: kanalın yayın adresi (m3u8); video: kanalın resmî YouTube canlı yayınının kimliği (hls açılmazsa); kanal: YouTube kanal kimliği (video yoksa); site: kanalın kendi sayfası. Yayın değişirse yalnız bu dosyayı güncellemek yeter.",
+ "kanallar":[
+  {"id":"mekke","ad":"Mekke","alt":"Kur'an TV · Mescid-i Harâm","hls":"https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8","video":"IsJTAdC3-Jw","kanal":"UCos52azQNBgW63_9uDJoPDA","site":"https://www.youtube.com/@SaudiQuranTv/live"},
+  {"id":"medine","ad":"Medine","alt":"Sünnet TV · Mescid-i Nebevî","hls":"https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8","video":"lsOqkXH9reI","kanal":"UCROKYPep-UuODNwyipe6JMw","site":"https://www.youtube.com/@SaudiSunnahTv/live"}
  ]}
