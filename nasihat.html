@@ -20,13 +20,21 @@ blockquote{margin:0;font-size:18px;line-height:1.6;color:inherit}.ar{font-family
 .ara{width:100%;min-height:50px;border:1.5px solid var(--line2);border-radius:16px;background:var(--paper);padding:0 16px;font-size:17px;color:var(--ink)}
 .ko{display:flex;gap:8px;overflow-x:auto;padding:12px 18px;margin:0 -18px;scrollbar-width:none}.ko::-webkit-scrollbar{display:none}.ko button{flex:none;min-height:44px;padding:0 16px;border:1.5px solid var(--line2);border-radius:22px;background:var(--paper);font-weight:600;font-size:15.5px;cursor:pointer;color:var(--ink)}.ko .on{background:var(--acc);border-color:var(--acc);color:#fff}[data-theme="gece"] .ko .on{color:#0f1513}
 .bl{border:1.5px solid var(--line);border-radius:18px;background:var(--paper);padding:16px 16px 12px;margin:0 0 12px}.bl h3{font-family:var(--disp);font-size:23px;margin:0 0 6px;line-height:1.2}
+/* Konu renkleri: --k yazı ve çizgi, --kz açık zemin, --kg günün nasihati */
+.k-ilim{--k:#1E5A8A;--kz:#E4EDF4;--kg:#2A6695,#143A5A}[data-theme="gece"] .k-ilim{--k:#8DBCE4;--kz:#16242F}.k-ahlak{--k:#1E5A44;--kz:#E3EDE5;--kg:#2D6E55,#123F30}[data-theme="gece"] .k-ahlak{--k:#6FC7A3;--kz:#152A22}.k-niyet{--k:#6B4A8C;--kz:#EEE7F3;--kg:#74539A,#3F2A5A}[data-theme="gece"] .k-niyet{--k:#C3A6E0;--kz:#251D2F}.k-namaz{--k:#0F6470;--kz:#DFEEEF;--kg:#1C7480,#0C434C}[data-theme="gece"] .k-namaz{--k:#74C6D0;--kz:#12282B}.k-dua{--k:#A03F6A;--kz:#F6E5EC;--kg:#A04A71,#5E2340}[data-theme="gece"] .k-dua{--k:#E9A0BE;--kz:#301A24}.k-sabir{--k:#8A5A12;--kz:#F6EACF;--kg:#8F6120,#553708}[data-theme="gece"] .k-sabir{--k:#E3B868;--kz:#2C2312}.k-nefis{--k:#A4431F;--kz:#F8E5DB;--kg:#A24B29,#5F260F}[data-theme="gece"] .k-nefis{--k:#EDA283;--kz:#311D15}.k-aile{--k:#8C3440;--kz:#F5E3E4;--kg:#93404B,#551C25}[data-theme="gece"] .k-aile{--k:#E79AA3;--kz:#2F1A1D}.k-mal{--k:#566321;--kz:#EBEFD9;--kg:#647230,#353F11}[data-theme="gece"] .k-mal{--k:#BCCB7C;--kz:#21260F}.k-dunya{--k:#3F4E8C;--kz:#E6E8F3;--kg:#4C5C9E,#262F5C}[data-theme="gece"] .k-dunya{--k:#A6B3EA;--kz:#1B1F33}.k-tovbe{--k:#3C6660;--kz:#E1ECE9;--kg:#47766F,#213F3A}[data-theme="gece"] .k-tovbe{--k:#93C9BF;--kz:#172725}
+.gun{background:linear-gradient(165deg,var(--kg,#2D6E55,#123F30))}
+.bl{position:relative;border-color:var(--line);background:linear-gradient(90deg,var(--kz),var(--paper) 62%);padding-left:22px;overflow:hidden}.bl:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--k)}
+.bl .kn,.gun .kn{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;margin:0 0 9px;border-radius:999px;font-size:14px;font-weight:700}.bl .kn{background:var(--paper);border:1.5px solid var(--k);color:var(--k)}.gun .kn{background:rgba(255,255,255,.14);color:#FFF3D2}
+.bl h3,.bl .kay,.bl .arx summary{color:var(--k)}.bl .s{border-color:var(--k)}.bl .dgl button{border-color:var(--k);color:var(--k);background:var(--paper)}.bl .dgl .on{background:var(--k);color:#fff}
+.gun .et,.gun .kay,.gun .kay b,.gun .arx summary{color:#FFF3D2}.gun .et{display:flex;align-items:center;justify-content:space-between;gap:10px}.gun .kn{margin:0}
+.ko button[class*=k-]{border-color:var(--k);color:var(--k);background:var(--kz)}.ko button[class*=k-].on{background:var(--k);color:#fff}[data-theme="gece"] .ko button[class*=k-].on{color:#0f1513}
 .say{font-size:15px;color:var(--ink2);margin:0 0 10px}
 </style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <div class="ust"><a class="geri"></a></div>
 <main><h1>Nasihatler</h1><p class="alt">Âyetler, hadisler ve büyüklerin sözleri; her gün biri.</p>
 <div id="gn"><p class="bos">Yükleniyor…</p></div>
 <div id="dg" class="hide"><input class="ara" id="ara" type="search" placeholder="Nasihatlerde ara" aria-label="Nasihatlerde ara" autocomplete="off"><div class="ko" id="ko" role="group" aria-label="Konular"></div><p class="say" id="say"></p><div id="ls"></div></div></main>
-<script src="salavat.js?v=19"></script>
+<script src="salavat.js?v=20"></script>
 <script>
 /* Kayıt: mihrab.nsf = beğenilen nasihatlerin kaynak+başlık anahtarları. Konu, nasihat.json'daki "ko" alanıdır. */
 (function(){var KO=[['','Hepsi'],['fav','Beğendiklerim'],['ilim','İlim'],['ahlak','Güzel ahlak'],['niyet','Niyet ve ihlas'],['namaz','Namaz'],['dua','Dua ve zikir'],['sabir','Sabır ve şükür'],['nefis','Nefis terbiyesi'],['aile','Aile ve komşu'],['mal','Sadaka ve kul hakkı'],['dunya','Dünya ve ahiret'],['tovbe','Tövbe'],['ayet','Âyetler'],['hadis','Hadisler'],['soz','Büyüklerin sözleri']];
@@ -34,13 +42,15 @@ blockquote{margin:0;font-size:18px;line-height:1.6;color:inherit}.ar{font-family
  function nah(y){return y.b+'|'+y.k}
  function duz(s){return String(s||'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[’‘'ʿʾ]/g,'')}
  function ic(y,b){var f=F.indexOf(nah(y))>=0,i=L.indexOf(y);return(!y.ar?'':y.ar.length>170?'<details class="arx"><summary>Âyetin Arapçası</summary><div class="ar" lang="ar">'+esc(y.ar)+'</div></details>':'<div class="ar" lang="ar">'+esc(y.ar)+'</div>')+'<blockquote>“'+esc(y.n)+'”</blockquote><div class="kay">'+(y.kim?'<b>'+esc(y.kim)+'</b> · ':'')+esc(y.k)+'</div><p class="s">'+esc(y.s)+'</p><div class="dgl"><button data-f="'+i+'" class="'+(f?'on':'')+'" aria-pressed="'+f+'">'+(f?'♥ Beğenildi':'♡ Beğen')+'</button><button data-p="'+i+'">Paylaş</button>'+(b?'<button data-b="1">Başka nasihat</button>':'')+'</div>'}
- function gun(){var y=L[bk<0?gs:bk];$('#gn').innerHTML='<section class="gun"><div class="et">'+(bk<0?'Günün nasihati':'Bir nasihat')+'</div><h2>'+esc(y.b)+'</h2>'+ic(y,1)+'</section>'}
+ var KA={};KO.forEach(function(x){KA[x[0]]=x[1]});
+ function kn(y){return KA[y.ko]?'<span class="kn">'+KA[y.ko]+'</span>':''}
+ function gun(){var y=L[bk<0?gs:bk];$('#gn').innerHTML='<section class="gun k-'+esc(y.ko||'ahlak')+'"><div class="et"><span>'+(bk<0?'Günün nasihati':'Bir nasihat')+'</span>'+kn(y)+'</div><h2>'+esc(y.b)+'</h2>'+ic(y,1)+'</section>'}
  function suz(){var Q=duz(q).trim();return L.filter(function(y){
    if(k==='fav'&&F.indexOf(nah(y))<0)return false;if(k==='ayet'&&!y.ar)return false;if(k==='hadis'&&(y.ar||y.t==='s'))return false;if(k==='soz'&&y.t!=='s')return false;
    if(k&&!/^(fav|ayet|hadis|soz)$/.test(k)&&y.ko!==k)return false;return !Q||duz([y.b,y.n,y.s,y.k,y.kim].join(' ')).indexOf(Q)>=0})}
  function liste(){var R=suz();$('#say').textContent=R.length?R.length+' nasihat':'';
-  $('#ls').innerHTML=R.length?R.slice(0,adet).map(function(y){return '<article class="bl"><h3>'+esc(y.b)+'</h3>'+ic(y)+'</article>'}).join('')+(R.length>adet?'<button class="dg ince" id="dha" style="width:100%;min-height:50px">Daha fazla göster</button>':''):'<p class="bos">'+(k==='fav'?'Henüz beğendiğin nasihat yok.<br>Bir nasihatin altındaki ♡ işaretine dokun, burada toplansın.':'Bu aramaya uyan nasihat yok.')+'</p>'}
- function konu(){$('#ko').innerHTML=KO.map(function(x){return '<button data-k="'+x[0]+'" class="'+(x[0]===k?'on':'')+'" aria-pressed="'+(x[0]===k)+'">'+x[1]+'</button>'}).join('')}
+  $('#ls').innerHTML=R.length?R.slice(0,adet).map(function(y){return '<article class="bl k-'+esc(y.ko||'ahlak')+'">'+kn(y)+'<h3>'+esc(y.b)+'</h3>'+ic(y)+'</article>'}).join('')+(R.length>adet?'<button class="dg ince" id="dha" style="width:100%;min-height:50px">Daha fazla göster</button>':''):'<p class="bos">'+(k==='fav'?'Henüz beğendiğin nasihat yok.<br>Bir nasihatin altındaki ♡ işaretine dokun, burada toplansın.':'Bu aramaya uyan nasihat yok.')+'</p>'}
+ function konu(){$('#ko').innerHTML=KO.map(function(x){return '<button data-k="'+x[0]+'" class="'+(/^(|fav|ayet|hadis|soz)$/.test(x[0])?'':'k-'+x[0]+' ')+(x[0]===k?'on':'')+'" aria-pressed="'+(x[0]===k)+'">'+x[1]+'</button>'}).join('')}
  function paylas(y){var m='“'+y.n+'”\n'+(y.kim?y.kim+' · ':'')+y.k+'\n\nel-mihrab.com/nasihat';if(navigator.share)navigator.share({text:m}).catch(function(){});else navigator.clipboard.writeText(m).then(function(){toast('Kopyalandı')},function(){toast('Kopyalanamadı')})}
  $('main').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var x=b.dataset;
   if(x.k!=null){k=x.k;adet=20;$$('#ko button').forEach(function(z){var o=z===b;z.classList.toggle('on',o);z.setAttribute('aria-pressed',o)});liste()}
@@ -49,7 +59,7 @@ blockquote{margin:0;font-size:18px;line-height:1.6;color:inherit}.ar{font-family
   else if(x.b){var y;do y=Math.floor(Math.random()*L.length);while(y===bk||y===gs);bk=y;gun()}
   else if(b.id==='dha'){adet+=30;liste()}});
  var z;$('#ara').addEventListener('input',function(){clearTimeout(z);z=setTimeout(function(){q=$('#ara').value;adet=20;liste()},120)});
- fetch('data/nasihat.json').then(function(r){return r.json()}).then(function(j){L=j.n||[];gs=window.gunNasihati(L);gun();konu();liste();$('#dg').classList.remove('hide')}).catch(function(){$('#gn').innerHTML='<p class="bos">Nasihatler yüklenemedi. İnternet bağlantını kontrol et.</p>'})})();
+ fetch('data/nasihat.json?v=2').then(function(r){return r.json()}).then(function(j){L=j.n||[];gs=window.gunNasihati(L);gun();konu();liste();$('#dg').classList.remove('hide')}).catch(function(){$('#gn').innerHTML='<p class="bos">Nasihatler yüklenemedi. İnternet bağlantını kontrol et.</p>'})})();
 </script>
 <script>(function(){if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){})})();</script>
 </body></html>

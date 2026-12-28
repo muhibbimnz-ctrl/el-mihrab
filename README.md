@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## v1228 — Zekât ve miras hesabı, renkli nasihatler, şavt duaları
+- `hesaplar.html`, `miras.js`: Menüde Zekât Hesabı ve Miras Hesabı (Hanefî). Miras hesabı 27 meşhur mesele ve 120 bin rastgele durumla sınanır: `tools/guvenlik/miras-test.cjs`.
+- `nasihat.html`: 111 yeni nasihat (toplam 297), her konunun kendi rengi.
+- `hac.html`: sayaçta her şavtın duası, umre ve hac adımlarının yanında okunacak dualar, Dualar bölümü yolculuk sırasıyla ve kaynaklarıyla.
+
 ## v1227 — Televizyon: Mekke ve Medine
 - Diyanet TV kaldırıldı. Televizyonda yalnız Mekke (Suudi Kur'an TV) ve Medine (Sünnet TV) var; önce kanalın televizyon yayını, açılmazsa kanalın resmî YouTube yayını.
 - `CLAUDE.md`: çalışma kuralları.
