@@ -7,7 +7,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
 ## Kur’an Dinle: tam ekran mushaf, tecvid renkli mushaf, İngilizce meal (28 Aralık 2026, sw v1233)
-- Oynatıcıda kemerin yerinde okunanı izleyen mushaf sayfası (`Go`); **Metin** açar kapatır (`mt`), dokununca tam ekran (`msAc`), **Meal** mealli metne gider. Mushaf türü `ms`: `nk` Namaz ve Kur’an’daki mushaf (varsayılan; hattı ve yazımı `beyan2.set`’ten; sw v1234), `v2` Medine, `v4` tecvid renkli; meal `ml`: 4 Türkçe, 3 İngilizce.
+- Oynatıcıda kemerin yerinde okunanı izleyen mushaf sayfası (`Go`); **Metin** açar kapatır (`mt`), dokununca tam ekran (`msAc`), **Meal** mealli metne gider. Mushaf türü `ms`: `nk` Namaz ve Kur’an’daki mushaf (varsayılan; hattı ve yazımı `beyan2.set`’ten; sayfa hep bütün ve çerçeveli sığar: `nkSigdir`; sw v1235), `v2` Medine, `v4` tecvid renkli; meal `ml`: 4 Türkçe, 3 İngilizce.
 - **Kelime Kelime Kur’an** kartı `medrese.html#/kk` açar; oradan geri düğmesi Kur’an Dinle’ye döner.
 - İki mushaf da ana sayfa rengini izler; Namaz ve Kur’an mushafında zemin `tema` (Ana sayfa), krem/beyaz/sepya/gece yine seçilebilir.
 - Sayfa yazı tipleri Kral Fehd Kurumu'nun, `verses.quran.com/fonts/quran/hafs`'tan iner. Dizgi `data/dinle/sayfa.json`: işaret kodları U+FC41'den sıralı; 6236 âyet sonu ve satır enleri yazı tipleriyle denetlendi.

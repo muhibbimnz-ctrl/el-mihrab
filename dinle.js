@@ -165,6 +165,8 @@ function gomDon(){if(Go){Ms=Go;msYukle()}}
 function msKay(w){var x0=0,y0=0,cok=0;w.addEventListener('touchstart',function(e){cok=e.touches.length>1;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
  w.addEventListener('touchend',function(e){if(cok||!Ms||!e.changedTouches[0])return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dy)>12)Ms.dk=Date.now();if(Math.abs(dx)>55&&Math.abs(dx)>2*Math.abs(dy))msCevir(dx>0?1:-1)},{passive:true})}
 addEventListener('resize',function(){msSigdir()});
+/* yazı tipi sonradan inerse sayfa yeniden sığdırılır */
+if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',function(){msSigdir()});
 function msTus(e){if(!Ms||$('.o-p'))return;if(e.key==='ArrowLeft'||e.key==='PageDown')msCevir(1);else if(e.key==='ArrowRight'||e.key==='PageUp')msCevir(-1)}
 function msCubuk(v){if(Ms.g)return;Ms.ac=v?1:0;Ms.w.classList.toggle('ac',!!v);if(C)C.hidden=!v}
 function msCevir(y){var p=Ms.p+y;if(!Ms.p||p<1||p>604)return;Ms.el=1;msGit(p)}
@@ -185,20 +187,21 @@ function nkYaz(P,v){var h='',md=v.a.h[0]==='medine'&&medOk,yz=function(t){return
   for(var x=2;x<g.length;x++){var n=g[1]+x-2,t=A[n-1].t;if(n===1){h+='<div class="nb">سُورَةُ '+AR[s-1]+'</div>';if(s!==1&&s!==9){t=t.split(' ').slice(4).join(' ');h+='<div class="bs" data-bs="'+s+'">'+BSM+'</div>'}}
    h+='<i data-y="'+s+':'+n+'">'+yz(t)+' <span class="no">'+String(n).replace(/\d/g,function(c){return'٠١٢٣٤٥٦٧٨٩'[c]})+'</span></i> '}});
  return'<div class="n-c"><div class="n-c2"><div class="m-yz nk" lang="ar" dir="rtl" data-v="nk" style="font-family:'+esc(md||v.a.h[0]!=='medine'?v.a.h[3]:HAT[0][3])+',\'Amiri Quran\',Amiri,serif;line-height:'+v.a.lh+'">'+h+'</div></div></div>'}
-/* yazı, çerçeveye sığan en büyük boyda durur; küçük ekranda okunaklı boyda kalır ve sayfa kayar */
-function nkSigdir(y){var c=y.parentNode,sy=$('.m-sy',Ms.w),g=Ms.g,az=g?17:16,lo=az,hi=Math.min(46,Math.max(26,Ms.w.clientWidth/15)),m;sy.classList.remove('kay');Ms.sn=-1;
- var sig=function(f){y.style.fontSize=f+'px';return y.offsetHeight<=c.clientHeight-10};Ms.kay=!sig(az);if(Ms.kay){sy.classList.add('kay');y.style.fontSize=Math.max(20,Math.min(30,Ms.w.clientWidth/17))+'px';return}
- if(!sig(hi)){for(var i=0;i<7;i++){m=(lo+hi)/2;if(sig(m))lo=m;else hi=m}sig(lo)}}
+/* sayfa her zaman bütün görünür: yazı çerçeveye sığan en büyük boyda durur, satır aralığı sayfayı dibine kadar doldurur. Yalnız yan tutulan telefonda (yazı okunmayacak kadar küçülürse) kayar */
+function nkSigdir(y){var c=y.parentNode,sy=$('.m-sy',Ms.w),az=11.5,lo=az,hi=Math.min(64,Math.max(26,Ms.w.clientWidth/11)),m,i,l=Math.min(nkAyar().lh,Ms.g?2.05:2.3);sy.classList.remove('kay');Ms.sn=-1;
+ var sig=function(f,a){y.style.fontSize=f+'px';y.style.lineHeight=a;return y.offsetHeight<=c.clientHeight-10};Ms.kay=!sig(az,l);if(Ms.kay){sy.classList.add('kay');sig(Math.max(20,Math.min(30,Ms.w.clientWidth/17)),l);return}
+ if(sig(hi,l))lo=hi;else for(i=0;i<9;i++){m=(lo+hi)/2;if(sig(m,l))lo=m;else hi=m}
+ var a=l,b=l*1.6;for(i=0;i<8;i++){m=(a+b)/2;if(sig(lo,m))a=m;else b=m}sig(lo,a)}
 function msGit(p){if(!Ms||!p)return;Ms.p=p;var s=++Ms.no,v=S.ms,M=Ms,tv=$('.m-tv',Ms.w);if(tv){tv.classList.toggle('on',v==='v4');tv.setAttribute('aria-pressed',v==='v4');
  $('[data-sg="1"]',Ms.w).disabled=p>603;$('[data-sg="-1"]',Ms.w).disabled=p<2}
  sayfalar().then(function(J){return(v==='nk'?nkVeri(J[p-1]):msFont(v,p)).then(function(id){if(Ms!==M||s!==M.no)return;var P=J[p-1],bas={},Y=[],h='',c=0xfc41,q=0,n=0,l=0,ad=AD[P[0][P[0].length-1][0]-1];(P[2]||[]).forEach(function(b){bas[b[0]]=b[1]});
   P[0].forEach(function(g){for(var x=2;x<g.length;x++)Y.push([g[0]+':'+(g[1]+x-2),g[x]])});
   if(v!=='nk')for(var r=1;l<P[1].length||bas[r];r++){if(bas[r]){h+=bas[r]>0?'<div class="b"><b>سورة '+AR[bas[r]-1]+'</b></div>':'<div class="bs" data-bs="'+(-bas[r])+'">'+BSM+'</div>';continue}
    var k=P[1][l++];h+='<div class="l"><span>';while(k){var a=Math.min(k,Y[q][1]-n),t='';for(var x=0;x<a;x++)t+=String.fromCharCode(c++);h+='<i data-y="'+Y[q][0]+'">'+t+'</i>';n+=a;k-=a;if(n===Y[q][1]){q++;n=0}}h+='</span></div>'}
-  if(tv)$('.o-u span',Ms.w).textContent=ad+' Sûresi · '+p+'. sayfa';$('.m-sy',Ms.w).innerHTML='<div class="m-bs"><span>'+ad+'</span>'+(M.g?'<button type="button" class="m-te">'+IK.tam+'Tam ekran</button>':'')+'<span>'+p+'</span></div>'+(v==='nk'?nkYaz(P,id):'<div class="m-yz" lang="ar" dir="rtl" style="font-family:\''+id+'\'" data-v="'+v+'">'+h+'</div>');
+  if(M.g)M.w.classList.toggle('cer',v==='nk');if(tv)$('.o-u span',Ms.w).textContent=ad+' Sûresi · '+p+'. sayfa';$('.m-sy',Ms.w).innerHTML='<div class="m-bs"><span>'+ad+'</span>'+(M.g?'<button type="button" class="m-te" aria-label="Tam ekran">'+IK.tam+'Tam ekran</button>':'')+'<span>'+p+'</span></div>'+(v==='nk'?nkYaz(P,id):'<div class="m-yz" lang="ar" dir="rtl" style="font-family:\''+id+'\'" data-v="'+v+'">'+h+'</div>');
   msSigdir();msBoya();msSil(p);if(!(navigator.connection&&navigator.connection.saveData))[p+1,p-1].forEach(function(x){if(x>0&&x<605)(v==='nk'?nkVeri(J[x-1]):msFont(v,x)).catch(function(){})})})}).catch(function(){if(Ms===M&&s===M.no)msHata()})}
 /* yazı boyu: 15 satır ekrana sığar; yan tutulan telefonda enine sığar ve sayfa kayar. Satır enleri baskıdaki gibi eşitlenir */
-function msSigdir(){var y=Ms&&$('.m-yz',Ms.w);if(!y||!y.clientWidth)return;if(y.dataset.v==='nk'){nkSigdir(y);return}var W=y.clientWidth,H=Ms.w.clientHeight-$('.m-bs',Ms.w).offsetHeight-parseFloat(getComputedStyle(Ms.w).paddingTop)-parseFloat(getComputedStyle(Ms.w).paddingBottom)-8,em=y.dataset.v==='v4'?16.45:15.75,f=Math.min(W/em,46),r=H/15,kay=r<f*1.45;if(kay&&(H>520||Ms.g&&r/1.45>=f*.8)){f=r/1.45;kay=false}
+function msSigdir(){var y=Ms&&$('.m-yz',Ms.w);if(!y||!y.clientWidth)return;if(y.dataset.v==='nk'){nkSigdir(y);return}var W=y.clientWidth,H=Ms.w.clientHeight-$('.m-bs',Ms.w).offsetHeight-parseFloat(getComputedStyle(Ms.w).paddingTop)-parseFloat(getComputedStyle(Ms.w).paddingBottom)-8,em=y.dataset.v==='v4'?16.45:15.75,f=Math.min(W/em,46),r=H/15,or=Ms.g?1.35:1.45,kay=r<f*or;if(kay&&(H>520||Ms.g&&r/or>=f*.72)){f=r/or;kay=false}
  y.style.fontSize=f+'px';y.style.setProperty('--r',(kay?f*1.9:Math.min(r,f*2.7))+'px');$('.m-sy',Ms.w).classList.toggle('kay',kay);Ms.kay=kay;Ms.sn=-1;
  var S0=$$('.l>span',y),T=Math.min(W,f*em),olc=function(){return S0.map(function(e){e.style.transform='';return e.offsetWidth})},E=olc(),m=Math.max.apply(0,E)/T;if(m>1.09){y.style.fontSize=f*1.09/m+'px';E=olc()}
  S0.forEach(function(e,i){var o=T/E[i];if(o<1.25)e.style.transform='scaleX('+o.toFixed(4)+')'})}
@@ -250,7 +253,7 @@ function goster(){if(!cal){if(C){C.remove();C=null}if(Tm)katKapa();ust();return}
  $('.y b',C).textContent=parca(cal.k,cal.n);$('.y small',C).textContent=cal.k.ad;
  var i=A.paused?IK.oy:IK.dur,e=A.paused?'Çal':'Durdur';[C,Tm].forEach(function(R){if(!R)return;var b=$('.p',R);if(b.dataset.d!==e){b.dataset.d=e;b.innerHTML=i;b.setAttribute('aria-label',e)}});
  $('.n',C).style.visibility=cal.i<cal.L.length-1?'':'hidden';
- if(Tm){$('.o-u span',Tm).textContent=cal.l||(cal.k.c?'Cüz '+cal.n+' / 30':'Sûre '+cal.n+' / 114');$('.o-k',Tm).textContent=cal.k.c?'الجزء '+cal.n.toLocaleString('ar-EG'):AR[cal.n-1];$('.o-ad',Tm).textContent=parca(cal.k,cal.n);$('.o-ki',Tm).innerHTML=(cal.k.r?rz(cal.k,' kc'):'')+esc(cal.k.ad)+IK.asagi;
+ if(Tm){$('.o-u span',Tm).textContent=cal.l||(cal.k.c?'Cüz '+cal.n+' / 30':'Sûre '+cal.n+' / 114');$('.o-k',Tm).textContent=cal.k.c?'الجزء '+cal.n.toLocaleString('ar-EG'):AR[cal.n-1];$('.o-ad',Tm).textContent=parca(cal.k,cal.n);$('.o-ki',Tm).innerHTML=(cal.k.r?rz(cal.k,' kc'):'')+'<span class="kad">'+esc(cal.k.ad)+'</span>'+IK.asagi;
   $('[data-son]',Tm).style.opacity=cal.i<cal.L.length-1?'':'.3';$('[data-takip]',Tm).hidden=$('[data-metin]',Tm).hidden=$('[data-ezber]',Tm).hidden=!!cal.k.c;$('[data-hiz] em',Tm).textContent=String(S.hiz).replace('.',',')+'×';$('[data-hiz]',Tm).classList.toggle('on',S.hiz!==1);$('[data-tekrar]',Tm).classList.toggle('on',tekrar);uykuYaz();$('.o-a',Tm).style.gridTemplateColumns=cal.k.c?'repeat(3,1fr)':'';gomKur()}
  ust();zaman()}
 function zaman(){if(!cal)return;var d=A.duration&&isFinite(A.duration)?A.duration:cal.k.sn[cal.n-1],t=cal.t0||A.currentTime||0;if(C)$('.z',C).style.width=100*t/d+'%';
