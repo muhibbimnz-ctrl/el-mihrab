@@ -137,29 +137,22 @@ var B={};
 
 /* Ana ekran (index #home). index.html bunu ana betiğinden ÖNCE çağırır (MX.evHazirla): kutucuklar ve alt menü hemen görünür. */
 function kurulu(){try{return matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true||document.referrer.indexOf('android-app://')===0||sessionStorage.getItem('mihrab.uyg')==='1'}catch(e){return false}}
-function vbYaz(vb){var v=vakit(),h=(v?'<b>'+v.ad+'<em>'+v.s+'</em></b><span>'+sure(v.kal)+' kaldı</span>':'<b>Ezan vakti</b><span>'+((J('mihrab.loc')||{}).ilce?'Yükleniyor…':'Konumunu seç')+'</span>');
- if(vb.__h!==h){vb.innerHTML=h;vb.__h=h}}
-/* Üst alan yerinde güncellenir (yeniden kurulmaz): selam yazısı ve sıradaki vakit */
-function ustTazele(){var u=$('#home .mh-ust');if(!u)return;var vb=u.querySelector('.mx-vb');if(vb)vbYaz(vb);
+/* Üst alan yerinde güncellenir (yeniden kurulmaz): selam yazısı */
+function ustTazele(){var u=$('#home .mh-ust');if(!u)return;
  var sel=u.querySelector('.mh-sel'),sm=u.querySelector('.mx-ad-t small');if(sel&&sm&&sm.textContent!==sel.textContent)sm.textContent=sel.textContent}
 function evHazirla(){
  var home=$('#home');if(!home||home.dataset.mx)return;home.dataset.mx=1;defs();
  /* Betikler yüklenmeden dokunulan kutucuk kaybolmasın: hazır olunca index.html açar */
  home.addEventListener('click',function(e){if(window.MHhazir)return;var b=e.target.closest('.tile');if(b){window.__dok=b.id;e.stopPropagation()}},true);
  /* Üst alan: index.html her 30 sn'de yeniden çizer → gözle, sonra kendi parçalarımızı ekle */
- function ustDuzen(){var u=$('#home .mh-ust');if(!u||u.querySelector('.mx-vb'))return;
-  var dua=u.querySelector('.mh-dua');if(dua&&!dua.querySelector('.mx-dal')){dua.innerHTML='<i class="mx-dal"></i><span>'+dua.textContent+'</span><i class="mx-dal mx-dal-r"></i>'}
+ function ustDuzen(){var u=$('#home .mh-ust');if(!u||u.dataset.mxd)return;
+  u.dataset.mxd=1;var dua=u.querySelector('.mh-dua');if(dua&&!dua.querySelector('.mx-dal')){dua.innerHTML='<i class="mx-dal"></i><span>'+dua.textContent+'</span><i class="mx-dal mx-dal-r"></i>'}
   var sat=u.querySelector('.mh-sat');
   var ad=u.querySelector('.mh-ad');if(ad&&!ad.querySelector('.mx-ad-t')){var img=ad.querySelector('img');var sel=u.querySelector('.mh-sel');
    ad.innerHTML='';if(img)ad.appendChild(img);ad.appendChild(el('<span class="mx-ad-t"><small>'+(sel?sel.textContent:'')+'</small><b>El-Mihrâb</b></span>'))}
   if(sat&&!sat.querySelector('.ind-pill')&&!kurulu()){var ip=el('<button type="button" class="ind-pill" title="el-Mihrâb’ı telefonuna uygulama olarak indir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ind-uz">Uygulamayı indir</span><span class="ind-ks">İndir</span></button>');
    ip.onclick=function(e){if(window.mihrabIndir)window.mihrabIndir(e)};sat.insertBefore(ip,sat.querySelector('.mh-ay')||null);d.classList.add('mx-web')}
-  if(dua&&!u.querySelector('.mx-ayrac'))dua.before(el('<div class="mx-ayrac" aria-hidden="true"></div>'));
-  var oz=u.querySelector('.mh-oz');
-  /* Yalnız gösterge: dokununca bir yere gitmez (yer hiç seçilmemişse yer seçme penceresi açılır) */
-  var vb=el('<div class="mx-vb"></div>');vbYaz(vb);
-  vb.onclick=function(){if(!J('mihrab.loc')&&typeof vkKonumSec==='function')vkKonumSec()};
-  if(oz)oz.before(vb);else u.querySelector('.mh-in').appendChild(vb)}
+  if(dua&&!u.querySelector('.mx-ayrac'))dua.before(el('<div class="mx-ayrac" aria-hidden="true"></div>'));}
  ustDuzen();var u0=$('#home .hm');if(u0)new MutationObserver(function(){ustDuzen()}).observe(u0,{childList:true,subtree:true});
  /* Kutucuklar: kemer rozet + alt yazı rozetleri */
  var TL={hNamaz:['#1E5A44','rahle','Namaz ve Kur’an','Vakitler, ezber, kıble, tilavet'],hStudy:['#55602E','kemer','Dirâset','Tefsir · Fıkıh · Hadis · Ahlak · Akaid','İlmî Çalışmalar'],

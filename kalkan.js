@@ -282,6 +282,22 @@
     W.addEventListener('load',function(){setTimeout(bak,3000)});document.addEventListener('visibilitychange',function(){if(!document.hidden)bak()});
   }}catch(e){}
 
+  /* 13) Kur'an Dinle / Sesli Kitaplık çalarken bölüm değişince ses sürer. Çalan sayfa ayrılırken mihrabSes.birak(kayıt) yazar;
+         açılan sayfa sesin sahibiyse mihrabSes.al(tur, iş) ile kendisi, değilse küçük oynatıcı (ses-devam.js) devralır. */
+  try{(function(){var SK='mihrab.ses',sahip='',is=null;
+    var oku=function(){try{var s=JSON.parse(W.localStorage.getItem(SK)||'null');return s&&Array.isArray(s.u)&&s.u.length?s:null}catch(e){return null}};
+    var koy=function(s){try{W.localStorage.setItem(SK,JSON.stringify(s))}catch(e){}};
+    var bak=function(){if(document.prerendering)return;var s=oku();if(!s)return;var taze=s.devam&&Date.now()-s.devam<15000;
+      if(s.tur===sahip){if(W.MihrabSes)W.MihrabSes.kapat();if(!taze&&!s.mini)return;var k=JSON.parse(JSON.stringify(s));s.devam=0;s.mini=0;koy(s);is(k,!!taze);return}
+      if(!taze)return;s.devam=0;koy(s);if(W.MihrabSes){W.MihrabSes.bak(s);return}
+      var e=document.createElement('script');e.src='/ses-devam.js?v=1';e.onload=function(){W.MihrabSes.bak(s)};document.head.appendChild(e)};
+    W.mihrabSes={birak:function(s){s.devam=Date.now();s.mini=0;koy(s)},al:function(tur,f){sahip=tur;is=f;if(document.readyState==='complete')bak()}};
+    var ilk=function(){setTimeout(bak,0)};
+    if(document.prerendering)document.addEventListener('prerenderingchange',ilk,{once:true});
+    if(document.readyState==='complete')ilk();else W.addEventListener('load',ilk);
+    W.addEventListener('pageshow',function(e){if(e.persisted)bak()});
+  })()}catch(e){}
+
   /* 6) Sayfadan çıkınca sesli okuma durur (Android'de başka sayfaya geçince ses devam edebiliyordu) */
   try{W.addEventListener('pagehide',function(){try{if(W.speechSynthesis)W.speechSynthesis.cancel()}catch(e){}})}catch(e){}
 })();

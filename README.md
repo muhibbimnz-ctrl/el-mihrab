@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Ses bölümden bölüme sürer (28 Aralık 2026, sw v1222)
+- Kur’an Dinle ya da Sesli Kitaplık çalarken başka sayfaya geçilince ses kaldığı yerden sürer. Ayrılan sayfa `mihrabSes.birak()` ile kaydı yazar (`mihrab.ses`), açılan sayfa sahibiyse kendisi, değilse `ses-devam.js` (küçük oynatıcı) devralır. Kod: `kalkan.js` 13. madde. Dosya yalnız gerektiğinde iner. Tarayıcı dokunulmadan ses başlatmaya izin vermezse ilk dokunuşta sürer. Test: `tools/guvenlik/ses-devam-test.cjs`.
+- Ana ekran: vakit kutusu kalktı; Ayarlar sağda, İndir düğmesi varsa onun altında.
+- Çalış: âyet seçme kutusu yerine altta “Önceki · 3 / 200 · Sonraki âyet”; Safvet linki kalktı.
+
 ## Hız turu (28 Aralık 2026, sw v1221)
 - Kur’an Dinle: metindeki ekran dışı âyetler çizilmez (`content-visibility`; `getir()` yeri düzeltir). Metin ve takip verisi çalarken, sıradaki sûrenin sesi son 40 saniyede, sarf/nahiv verisi ve sonraki âyet Çalış’ta önceden istenir (veri tasarrufu açıksa istenmez).
 - Sesli Kitaplık ve Sözlük: sayı biçimleme `toLocaleString` yerine basit kod; kitap satırları ekran dışındayken çizilmez.
