@@ -299,9 +299,9 @@ function devam(bolum,ad,alt,href){
   setTimeout(function(){if(location.href!==yer)return kapat();document.body.appendChild(p);p.firstChild.focus({preventScroll:true})},350)}
  if(document.prerendering)document.addEventListener('prerenderingchange',ac,{once:true});else ac()}
 
-function basla(){defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)console.warn('mx',e)}d.classList.add('mx-hazir')}
+var basladi=0;function basla(){if(basladi)return;basladi=1;defs();var f=B[yol];if(f)try{f()}catch(e){if(window.console)console.warn('mx',e)}d.classList.add('mx-hazir')}
 setTimeout(function(){d.classList.add('mx-hazir')},2500);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',basla);else basla();
 
-window.MX={devam:devam,evHazirla:evHazirla,eveGit:eveGit,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
+window.MX={basla:basla,devam:devam,evHazirla:evHazirla,eveGit:eveGit,tema:T,uygula:uygula,rozet:rozet,ik:ik,ust:ust,baslik:baslik,altMenu:altMenu,vakit:vakit};
 })();

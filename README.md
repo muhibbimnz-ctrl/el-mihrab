@@ -6,6 +6,14 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)
+- **Sayfaya `<meta http-equiv="Content-Security-Policy">` yazılmaz.** Chrome bu satırı görünce dosyaları önceden indirmeyi bırakıyor, betikler teker teker iniyordu (Medrese yavaş telefonda 4,2 sn). Kural `_headers`’ta; Medrese ve Safvet’in daha sıkı kuralı da orada, kendi adresinde. github.io’da `kalkan.js` > 15 koyar.
+- `404.html`: olmayan dosya artık 404 döner. Önceden ana sayfa (103 KB) 200 ile geliyordu; Kadem bunu her açılışta üç kez indiriyordu.
+- `sw.js` > `iyi()`: betik, veri ya da resim yerine gelen HTML telefona yazılmaz; eskiden yazılmış olanlar yeni sürümde ayıklanır (`ayikla`).
+- `kalkan.js` > 16: sitenin bir betiği inmez ya da bozuk gelirse o kopya silinir, sayfa bir kez yenilenir (10 dakikada en çok bir, internet yoksa hiç).
+- `mihrab-ui.js` > `MX.basla()`: Medrese’de üst çubuk içerikle birlikte gelir, sayfa kaymaz. Test: `tools/guvenlik/kopya-test.cjs`.
+- “Ana ekrana ekle” düğmeleri (6f593902) uygulama çıkana kadar beklemede.
+
 ## Hava Durumu (28 Aralık 2026, sw v1236)
 - `hava.html`, `hava.js`; ezan vakti ekranının Menü’sünden açılır (`salavat.js` › `MENU`). Şu an, saat saat, 10 günlük tahmin; yer ararken 81 il, 973 ilçe, 75 bin köy ve mahalle. Buradaki yer ezan vaktinin yerini değiştirmez.
 - Tahmin: `functions/api/hava.js` → MET Norway Locationforecast 2.0 (CC BY 4.0, kaynak gösterilir; yarım saat önbellek). İlk 2,5 gün saat saat, sonrası 6 saatlik. Open-Meteo alınmadı: ücretsiz sürümü ticari kullanıma kapalı.

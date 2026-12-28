@@ -60,6 +60,11 @@
     }
   }catch(e){}
 
+  /* 15) Güvenlik kuralları sunucudan başlıkla gelir (_headers). Sayfaya <meta CSP> YAZMAYIN: Chrome o satırı görünce dosyaları önceden indirmeyi bırakır,
+         sayfa 2 kat yavaş açılır. Başlığın olmadığı eski adreste (github.io) kural buradan konur. */
+  try{if(/\.github\.io$/.test(location.hostname)){var gm=document.createElement('meta');gm.httpEquiv='Content-Security-Policy';
+    gm.content="object-src 'none'; base-uri 'self'; form-action 'self'";document.head.appendChild(gm)}}catch(e){}
+
   /* 13) Adresten (# ve ?) gelen değeri çözer. Bozuk değerde (ör. #/%) sayfayı çökertmez, boş metin döner; sayfa ana ekranını açar. */
   W.mihrabCoz=function(x){try{return decodeURIComponent(x)}catch(e){return ''}};
 
@@ -88,7 +93,20 @@
 
   var hatalar=0,ilk=Date.now();
   function kaydet(m){try{hatalar++;W.localStorage.setItem('mihrab.sonhata',JSON.stringify({t:new Date().toISOString(),s:location.pathname,m:String(m).slice(0,300)}))}catch(e){}}
+  /* 16) Kendini onarma: sitenin bir betiği hiç inmezse ya da yerine sayfa gelmişse (yarım kalan güncelleme, bozuk kopya) o kopya silinir ve
+         sayfa bir kez kendiliğinden yenilenir. Aynı sayfada 10 dakikada bir kereden fazla denenmez; internet yoksa hiç denenmez. */
+  var duzeltildi=false;
+  function duzelt(u){try{
+    if(duzeltildi||navigator.onLine===false||!u||new URL(u,location.href).origin!==location.origin)return;
+    var A='mihrab.duzelt:'+location.pathname,t=+W.sessionStorage.getItem(A)||0;if(Date.now()-t<6e5)return;
+    W.sessionStorage.setItem(A,String(Date.now()));if(!W.sessionStorage.getItem(A))return;duzeltildi=true;
+    var git=function(){location.reload()};
+    if(!W.caches)return git();
+    caches.keys().then(function(ks){return Promise.all(ks.filter(function(x){return x.indexOf('mihrab-')===0}).map(function(x){return caches.open(x).then(function(c){return c.delete(u)})}))}).then(git,git);setTimeout(git,3000);
+  }catch(e){}}
   W.addEventListener('error',function(e){
+    try{var ht=e&&e.target;if(ht&&ht.tagName==='SCRIPT'&&ht.src&&document.readyState!=='complete')duzelt(ht.src);
+      else if(e&&e.filename&&/\.js(\?|$)/.test(e.filename)&&/SyntaxError: (Unexpected token '?<'?|expected expression, got '<')$/.test(e.message||''))duzelt(e.filename)}catch(x){}
     try{if(e&&e.target&&e.target!==W&&e.target.tagName)return; /* resim/ses yüklenemedi: önemsiz */
       kaydet((e&&e.message)||'hata')}catch(x){}
   },true);
