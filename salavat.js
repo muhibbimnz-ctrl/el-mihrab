@@ -29,7 +29,7 @@
  else try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash||location.hash==='#namaz'){if(location.hash)history.replaceState(null,'',location.pathname);sessionStorage.setItem('mihrab.scr','home');ilk=donus=true}}
   else if(!(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))){var r=document.referrer;if(!(r&&r.indexOf(location.origin)===0))ilk=true}
   if(ilk)sessionStorage.setItem('mihrab.salavat','1')}catch(e){}
- function donIsaret(){try{sessionStorage.setItem(DON,'1')}catch(e){}}
+ function donIsaret(){if(MAS)return;try{sessionStorage.setItem(DON,'1')}catch(e){}}
 
  var VK=[['Fajr','İmsak','الفجر','Sahur sonu · sabah vakti'],['Sunrise','Güneş','الشروق','Sabah namazının son vakti'],['Dhuhr','Öğle','الظهر','Zevâlden sonra'],
   ['Asr','İkindi','العصر','Asr-ı evvel'],['Maghrib','Akşam','المغرب','İftar · akşam vakti'],['Isha','Yatsı','العشاء','Yatsı ve vitir']];
