@@ -67,7 +67,7 @@
   return[{ad:'İşrak',z:g+M,c:n>=g+M&&n<o-M?'on':''},{ad:'İstivâ ker.',z:o-M,c:n>=o-M&&n<o?'ker':''},{ad:'İkindi ker.',z:a-M,c:n>=a-M&&n<a?'ker':''},{ad:'Teheccüd',z:th,c:n>=th&&n<im?'on':''}]}
 
  /* Hızlı erişim: anahtarlar index.html'deki Namaz menüsünün (NA) anahtarları; imsakiye bu ekranda açılır */
- var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hava','Hava Durumu'],['hatim','Hatim Takibi'],['tercuman','Tercüman']]],
+ var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hava','Hava Durumu'],['hatim','Hatim Takibi'],['hac','Hac ve Umre'],['tercuman','Tercüman']]],
   ['İzle · Dinle',[['hutbe','Hutbe'],['vaaz','Vaazlar'],['canli','Televizyon'],['sesli','Sesli Kitaplık']]],
   ['Gönül',[['ucaylar','Üç Aylar'],['delail','Delâil-i Hayrât'],['nasihat','Nasihatler'],['cami','Cami Bul']]]];
  var IKM='<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/>';
@@ -198,7 +198,7 @@
    removeEventListener('mihrab-vakit',yenile);removeEventListener('mihrab-konum',yenile);removeEventListener('mihrab-slv',yenile);document.removeEventListener('visibilitychange',gorunur);
    if(!ic)try{if(window.showHome)showHome()}catch(e){}setTimeout(function(){d.remove();s.remove()},320)}
   var icG=0;if(ic)try{history.pushState({slve:1},'');icG=1}catch(e){}
-  function geriTus(e){if(!icG||mGec)return;if(!d.isConnected||d.classList.contains('kapan')){removeEventListener('popstate',geriTus,true);return}
+  function geriTus(e){if(!icG||mGec||gecis)return;if(!d.isConnected||d.classList.contains('kapan')){removeEventListener('popstate',geriTus,true);return}
    e.stopImmediatePropagation();icG=0;removeEventListener('popstate',geriTus,true);var p=document.querySelector('.vks,.mvs');if(p)p.remove();kapa()}
   if(ic)addEventListener('popstate',geriTus,true);
   d.querySelector('.e-git').onclick=function(){if(icG)try{history.back();return}catch(e){}kapa()};d.querySelector('.e-ay').onclick=ayar;d.querySelector('.e-sc').onclick=konum;
@@ -208,12 +208,13 @@
   /* Hızlı erişim penceresi */
   var mw=d.querySelector('.e-mw'),mp=d.querySelector('.e-mp'),nas=null;
   function bolumAc(k){kapa();setTimeout(function(){donIsaret();try{var a=(typeof NA!=='undefined')&&NA[k];if(typeof a==='function')a();else location.href=(a||k)+'.html'}catch(e){location.href=k+'.html'}},60)}
-  var mGec=0;
+  var mGec=0,gecis=0;
   function menuKapa(geriden){if(!mw.classList.contains('ac'))return;mw.classList.remove('ac');mw.setAttribute('aria-hidden','true');if(mGec&&!geriden){mGec=0;try{history.back()}catch(e){}}else mGec=0}
   /* Menü açıkken telefonun geri tuşu: İmsakiye açıksa Hızlı Erişim'e, değilse ezan vakti ekranına döner */
   addEventListener('popstate',function(e){if(!mGec||!document.getElementById('slv'))return;e.stopImmediatePropagation();
    if(mp.querySelector('[data-g]')){izgara();try{history.pushState({slvm:1},'')}catch(x){}return}menuKapa(true)},true);
-  function menudenAc(f){if(mGec){mGec=0;mw.classList.remove('ac');var b=function(e){removeEventListener('popstate',b,true);e.stopImmediatePropagation();setTimeout(f,0)};addEventListener('popstate',b,true);try{history.back()}catch(x){f()}setTimeout(function(){removeEventListener('popstate',b,true)},1500)}else f()}
+  /* gecis: menü kapanırken gelen popstate'i geriTus yutmasın, yoksa seçilen bölüm açılmaz */
+  function menudenAc(f){if(mGec){mGec=0;gecis=1;mw.classList.remove('ac');var b=function(e){gecis=0;removeEventListener('popstate',b,true);e.stopImmediatePropagation();setTimeout(f,0)};addEventListener('popstate',b,true);try{history.back()}catch(x){gecis=0;f()}setTimeout(function(){gecis=0;removeEventListener('popstate',b,true)},1500)}else f()}
   function izgara(){mp.innerHTML='<div class="e-tu"></div><div class="e-mb"><b>Menü</b><button type="button" data-x>Kapat</button></div>'+
     '<button type="button" class="e-ns" hidden></button>'+
     MENU.map(function(G){return'<div class="e-mh">'+G[0]+'</div><div class="e-mg">'+G[1].map(function(x){return'<button type="button" data-k="'+x[0]+'"><i><svg viewBox="0 0 24 24">'+ikon(x[0])+'</svg></i>'+x[1]+'</button>'}).join('')+'</div>'}).join('');
