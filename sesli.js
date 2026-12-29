@@ -270,18 +270,6 @@ function yukle(){return onbellek().then(function(c){
  if(c){if(c.kv!==KATALOG_V)katalogAl().catch(function(){});return c}
  function dene(){return katalogAl().catch(function(){return new Promise(function(r){setTimeout(r,4000)}).then(dene)})}
  return dene()})}
-/* Giriş ekranı: kitaplar gelene kadar salavat (Buhârî, 6357). Uygulama her açıldığında bir kez, en az 4,5 sn; dokununca (kitaplar hazırsa) geçilir. */
-function salavat(){var g=false;try{g=!!sessionStorage.getItem('sesli.slv')}catch(e){}
- var d=null,hazir=false,t0=Date.now(),T=0,SR=4500;
- function kur(){d=document.createElement('div');d.className='slv';d.setAttribute('role','status');
-  d.innerHTML='<img class="lg" src="img/sesli/amblem.svg" alt=""><svg class="sus" viewBox="0 0 220 26" fill="none" stroke="#b98f4b" stroke-width="1.6" aria-hidden="true"><path d="M0 13h88M132 13h88"/><path d="M110 3c5 5 5 8 0 10-5-2-5-5 0-10zM110 23c5-5 5-8 0-10-5 2-5 5 0 10z" fill="#b98f4b"/><path d="M110 13c-6-7-14-7-15-3 0 4 5 5 7 2M110 13c6-7 14-7 15-3 0 4-5 5-7 2"/></svg><div class="ar" lang="ar" dir="rtl">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ</div><p class="m">Allah’ım! Muhammed’e ve Muhammed’in âline, İbrâhim’in âline rahmet ettiğin gibi rahmet eyle. Şüphesiz sen övülmeye lâyıksın, şanı yücesin.</p><small class="k">Buhârî, 6357</small>'+
-   '<div class="alt"><b>Beklerken bir salavat da sen getir</b><div class="tsb" data-ts><div class="tn"></div></div><small data-yz>Kitaplar hazırlanıyor…</small></div><div class="cm4" aria-hidden="true"></div>';
-  document.body.appendChild(d);d.onclick=function(){if(hazir)bit()};T=setInterval(ciz_,250)}
- function ciz_(){var g=Date.now()-t0,y=hazir?Math.min(100,100*g/SR):92*(1-Math.exp(-g/5000));if(d){$('[data-ts]',d).style.setProperty('--y',y+'%');$('[data-yz]',d).textContent=hazir?'Kitaplar hazır · geçmek için dokun':navigator.onLine===false?'İnternet gelince kitaplar açılacak':'Kitaplar hazırlanıyor…'}if(hazir&&g>=SR+250)bit()}
- function bit(){if(!d)return;clearInterval(T);var x=d;d=null;try{sessionStorage.setItem('sesli.slv','1')}catch(e){}x.classList.add('git');setTimeout(function(){x.remove()},480)}
- if(!g&&!new URLSearchParams(location.search).get('k'))kur();else T=setTimeout(kur,900); /* oturumda ikinci girişte yalnız gecikirse görünür */
- return function(){hazir=true;if(!d){clearTimeout(T);return}if(g)bit();else ciz_()}}
-
 /* ---------- yardımcılar ---------- */
 function sure(t){t=Math.max(0,Math.floor(t||0));var s=Math.floor(t/3600),d=Math.floor(t%3600/60),n=t%60;return(s?s+':'+String(d).padStart(2,'0'):d)+':'+String(n).padStart(2,'0')}
 function mb(b){return b?b>=1073741824?(b/1073741824).toFixed(1).replace('.',',')+' GB':(b/1048576).toFixed(b>10485760?0:1)+' MB':''}
@@ -489,17 +477,18 @@ $('#skSira').onclick=function(){menu('<h4>Sırala</h4><div class="sec">'+Object.
 var qT;$('#skQ').oninput=function(){var v=this.value;clearTimeout(qT);qT=setTimeout(function(){q=v.trim();goster=60;if(sek==='kitaplik'||sek==='isaret')sek='kitap';ciz()},250)};
 $('#skBilgi').onclick=function(){menu('<h4>Sesli Kitaplık hakkında</h4><p style="line-height:1.6;margin:0 0 8px">Klasik ilmî metinlerin (mütûn) okumaları ve kamu malı klasikler. Yalnız Ehl-i Sünnet’in ortak kabul ettiği klasik eserler alınır. Kaynaklar: <b>IslamHouse.com</b>’un herkese açık arşivi ve <b>LibriVox</b>’un gönüllü okumaları (Internet Archive’da, telifsiz). el-Mihrâb dosyaları kopyalamaz, doğrudan kaynağından çalar: Arapça kitaplar IslamHouse’tan, İngilizce kitaplar LibriVox / Internet Archive’dan gelir. Öteki Arapça okumaların, roman ve hikâyelerin çoğu <b>Internet Archive</b>’daki yüklemelerden çalınır; “Metinle dinle” kitapları da Internet Archive ve IslamHouse’tan açılır.</p>'+'<p style="line-height:1.6;margin:0 0 8px">Kitaplar kendi bölümlerinde de var: İhtisas’ta Tefsir, Fıkıh, Hadis ve Akaid; Medrese’de sesli mütûn; Diller’de Arapça ve İngilizce sesli kitaplar.</p><p style="line-height:1.6;margin:0 0 8px">📖 işaretli kitapların metni de vardır: “Metinle dinle” ile kitap açılır, ses altta çalmaya devam eder.</p><p style="line-height:1.6;margin:0;color:var(--muted);font-size:14px">Kaldığın yer, kaydettiğin kitaplar ve işaretlerin yalnız bu cihazda saklanır.'+(KAT?' Katalog: '+esc(KAT.guncelleme)+'.':'')+'</p><div class="sec" style="margin-top:12px"><button class="on" data-v>Tamam</button></div>',function(m){$('[data-v]',m).onclick=m.kapa})};
 if(B){document.addEventListener('DOMContentLoaded',function(){var g=$('.sk-hd .geri');if(g)g.setAttribute('href',B.geri)});$('#skBas').textContent=B.ad;$('#skAlt').textContent=B.ust+' · Sesli Kitaplık';document.title=B.ad+' — el-Mihrâb'}
-var slvBit=salavat();
-yukle().then(function(j){KAT=j;j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.id]=k});
- /* bölüm düğmeleri için kitap sayıları (şerhsiz) */
- try{var say={toplam:j.kitaplar.length};Object.keys(BOLUM).forEach(function(b){say[b]=j.kitaplar.filter(function(k){return k.r.some(function(r){return BOLUM[b].r.indexOf(r)>=0})}).length});localStorage.setItem('sesli.say',JSON.stringify(say))}catch(e){}
- $('#skNot').innerHTML='';
+/* Liste parça parça hazırlanır; aradaki boşluklarda ekran dokunmaya cevap verir */
+yukle().then(function(j){KAT=j;var ara_=function(){return new Promise(function(r){setTimeout(r,16)})};
+ return ara_().then(function(){j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.id]=k});return ara_()}).then(function(){$('#skNot').innerHTML='';ciz();return ara_()}).then(function(){
  var hs=new URLSearchParams(location.search).get('k');if(hs&&Object.prototype.hasOwnProperty.call(BYID,hs))detay(BYID[hs]);
  /* son dinlenen kitabı oynatıcıda hazır beklet (çalmadan) */
  var son=Object.keys(S.k).map(function(i){return[BYID[i],S.k[i]]}).filter(function(x){return x[0]&&x[1].son}).sort(function(a,b){return b[1].son-a[1].son})[0];
  try{if(son)cal_(son[0],son[1].p,son[1].t,false)}catch(e){}
  if(window.mihrabSes)mihrabSes.al('sesli',function(r,oyna){var k=BYID[r.k];if(!k)return;tekrar=!!r.tek;$('[data-tekrar]',P).classList.toggle('on',tekrar);uyku=r.uyku>Date.now()?{son:r.uyku}:null;uykuSon=!!r.uykuSon;uykuGoster();cal_(k,r.i,r.t,oyna)});
- ciz();slvBit()});
+ setTimeout(function(){
+ /* bölüm düğmeleri için kitap sayıları (şerhsiz) */
+ try{var say={toplam:j.kitaplar.length};Object.keys(BOLUM).forEach(function(b){say[b]=j.kitaplar.filter(function(k){return k.r.some(function(r){return BOLUM[b].r.indexOf(r)>=0})}).length});localStorage.setItem('sesli.say',JSON.stringify(say))}catch(e){}
+ },1200)})});
 })();
 
 /* Sabit logo şeridi: büyük başlık yukarı kayınca görünür (kalp ve geri düğmeleri başlıktakilerle aynı işi yapar) */

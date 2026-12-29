@@ -88,7 +88,7 @@ function altCiz(n,dort,aktif){n.innerHTML=altListe(dort).map(function(k){var x=A
  /* Aynı sayfadaki ekranlar (index): sayfayı yenilemeden aç */
  if(yol==='index')$$('a',n).forEach(function(a){a.addEventListener('click',function(e){var k=a.getAttribute('data-k');
   if(k==='ana'){e.preventDefault();try{showHome()}catch(x){location.href='index.html'}}
-  else if(k==='namaz'&&window.openNamaz){e.preventDefault();try{openNamaz()}catch(x){location.href='index.html#namaz'}}
+  else if(k==='namaz'&&window.openNamaz){e.preventDefault();var nA=$('#namaz');if(window.girisSalavat&&nA&&nA.classList.contains('hide'))return girisSalavat(openNamaz);try{openNamaz()}catch(x){location.href='index.html#namaz'}}
 })})
  else{var a0=n.querySelector('a[data-k=ana]');if(a0)a0.addEventListener('click',eveDon)}
  /* Dokununca hemen tepki: seçilen düğme parlar, üstte ince yükleme çizgisi; yeni sayfa gelene kadar ekran "donmuş" görünmez */
@@ -115,7 +115,8 @@ function eveGit(){try{var N=window.navigation;if(!N||!N.entries||!N.currentEntry
  if(sessionStorage.getItem('mihrab.ayrilis')!=='home')return false;
  var L=N.entries(),i=N.currentEntry.index,p=location.pathname;
  for(var j=i-1;j>=0;j--){var u=new URL(L[j].url);if(u.origin!==location.origin)return false;if(u.pathname===p)continue;
-  if(/(^|\/)(index(\.html)?)?$/.test(u.pathname)&&!u.hash){sessionStorage.setItem('mihrab.eveDon','1');N.traverseTo(L[j].key);return true}return false}}catch(x){}return false}
+  if(/(^|\/)(index(\.html)?)?$/.test(u.pathname)&&!u.hash){if(sessionStorage.getItem('mihrab.slvDon')!=='1')sessionStorage.setItem('mihrab.eveDon','1'); /* ezan vakti ekranından gelindiyse oraya dönülür; "Ana Sayfa" düğmesi işareti önceden siler (eveDon) */
+   N.traverseTo(L[j].key);return true}return false}}catch(x){}return false}
 function eveDon(e){try{sessionStorage.removeItem('mihrab.slvDon')}catch(x){}if(eveGit())e.preventDefault()}
 function altMenu(dort,aktif){var n=$('.mx-alt');if(n)return n;
  n=el('<nav class="mx-alt" aria-label="Ana menü"></nav>');altCiz(n,dort,aktif);
