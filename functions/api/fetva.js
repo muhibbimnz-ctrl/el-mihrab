@@ -7,6 +7,9 @@
 import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
 /* Günlük sınırlar VAKIT_DB (D1) içinde sayılır; sayılamazsa model çağrılmaz, uygulama cevabı telefonda kurar. */
 const GUN_KISI = 30, GUN_TOPLAM = 500;
+/* Sahibinin kararı (29 Aralık 2026): fetvada yapay zekâ kapalı; çelişkili cevap verdi. AI bağlantısı Tercüman için durur.
+   Yalnız FETVA_AI='1' değişkeniyle açılır; kapalıyken cevabı telefon hazır meselelerden kurar. */
+const acik = env => !!env.AI && env.FETVA_AI === '1';
 const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 const MZ = [['maliki', 'Mâlikî'], ['safii', 'Şâfiî'], ['hanbeli', 'Hanbelî']];
 let MS = null, AD = null;
@@ -29,7 +32,7 @@ function mesele(m) {
 function adim(a) { return `### ${a.baslik} (adım adım, Hanefî)\n${a.giris}\n${a.adim.map((s, i) => `${i + 1}. ${s[0]}${s[1] ? ' (' + s[1] + ')' : ''}`).join('\n')}`; }
 
 export async function onRequestPost({ request, env }) {
-  if (!env.AI) return cevap({ hata: 'ai-yok' }, 503);
+  if (!acik(env)) return cevap({ hata: 'ai-yok' }, 503);
   const { veri: g, cevap: olmaz } = await govde(request, 65536); if (olmaz) return olmaz;
   const soru = String(g.soru || '').trim().slice(0, 600);
   if (soru.length < 3) return cevap({ hata: 'bos' }, 400);
@@ -60,4 +63,4 @@ export async function onRequestPost({ request, env }) {
     return cevap({ cevap: t, model: MODEL });
   } catch (e) { console.error('fetva model', e); return cevap({ hata: 'model' }, 502); }
 }
-export async function onRequestGet({ env }) { return cevap({ hazir: !!env.AI }); }
+export async function onRequestGet({ env }) { return cevap({ hazir: acik(env) }); }

@@ -14,7 +14,7 @@ const wGecerli = new Function(al('../bildirim/worker.js') + 'return gecerli')();
 const db_ = new DatabaseSync(':memory:');
 const D1 = { prepare(q) { const y = (v) => ({ bind: (...x) => y(x), run: async () => db_.prepare(q).run(...v), first: async () => db_.prepare(q).get(...v) || null, all: async () => ({ results: db_.prepare(q).all(...v) }) }); return y([]); }, async batch(l) { for (const x of l) await x.run(); } };
 let sonMesaj = null, aiSayisi = 0;
-const env = { VAKIT_DB: D1, AI: { run: async (m, o) => { aiSayisi++; sonMesaj = o.messages; return { response: 'cevap' }; } }, ASSETS: { fetch: async u => new Response(readFileSync(new URL('../..' + new URL(u).pathname, import.meta.url))) } };
+const env = { FETVA_AI: '1', VAKIT_DB: D1, AI: { run: async (m, o) => { aiSayisi++; sonMesaj = o.messages; return { response: 'cevap' }; } }, ASSETS: { fetch: async u => new Response(readFileSync(new URL('../..' + new URL(u).pathname, import.meta.url))) } };
 let hata = 0; const bak = (ad, olan, beklenen) => { const t = JSON.stringify(olan) === JSON.stringify(beklenen); if (!t) hata++; console.log((t ? 'tamam ' : 'BOZUK ') + ad + (t ? '' : ` → ${JSON.stringify(olan)}, beklenen ${JSON.stringify(beklenen)}`)); };
 const MOD = { ceviri, bildirim, fetva, vahiy, yarisma, halka }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
 function cagir(yol, { method = 'GET', govde, ip = yeniIp(), h = {} } = {}) {
@@ -53,6 +53,7 @@ bak('başka IP takılmaz', (await cagir('ses?t=a')).status, 200);
 bak('bir dakika sonra açılır', [hizSay('x', 1, 0), hizSay('x', 1, 59000), hizSay('x', 1, 60000)], [0, 1, 0]);
 const ip6 = a => ipAnahtar(new Request('https://x', { headers: { 'CF-Connecting-IP': a } }));
 bak('IPv6 aynı /64 tek sayılır', [ip6('2a02:ff0:1:2:aaaa::1') === ip6('2a02:0ff0:1:2:bbbb:c:d:e'), ip6('2a02:ff0:1:2::1') === ip6('2a02:ff0:1:3::1')], [true, false]);
+{ delete env.FETVA_AI; const k = [(await (await cagir('fetva', { method: 'GET' })).json()).hazir, (await cagir('fetva', { method: 'POST', govde: { soru: 'abdest nasıl alınır', ids: [], gecmis: [] } })).status]; bak('fetva yapay zekâsı kapalı', k, [false, 503]); env.FETVA_AI = '1'; }
 /* ceviri: sahte model */
 { const asilAI = env.AI, sor = (o, x) => cagir('ceviri', { method: 'POST', govde: o, ...x }), G = { t: 'otel nerede', k: 'tr', h: 'ar' }, eskiHata = console.error; console.error = () => {}; let cagrilan = [];
   const model = f => { cagrilan = []; env.AI = { run: async (m, o) => { cagrilan.push(m); return f(m, o); } }; };
