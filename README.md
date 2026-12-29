@@ -14,6 +14,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Genişletme (sw v1241): ders ve kelime ünitelerindeki diyalogların tamamı (`data/tercuman/diyalog-*.json`, Cümleler > Diyaloglar), alıştırma cümleleri ve tek kelimeler de aranır. Dizin parça parça kurulur.
 - OPUS-MT (Helsinki) modeline bakıldı, alınmadı: içinde hazır cümle yok, çeviriyi kendisi üretir; Türkçe→Arapça puanı düşük (BLEU 14,9).
 - sw v1242: `turet.txt` (fiil, aile, meslek, ülke, gün, renk, sıfat, vücut) ve genişletilen `kelime.txt`; kalıptan 3448 cümle, Cümleler’in altında kapalı başlıklarda durur. Hepsi kontrol edilecek.
+- sw v1243: kalıplar şahıs, zaman, aile, renk ve nitelikle çaprazlandı (kalıptan 8604 cümle). `ek.py` hikâye, okuma metni, roman, YDS metni, sözlük ve Tatoeba cümlelerini `ek-*.json`’a koyar (Tatoeba CC BY 2.0 FR: kaynağı Cümleler’in altında yazılı, kaldırılmaz). Sayfa önce ana listede, sonra ekte arar.
+- `sozluge_ver.py`: ünitelerin ve Tercüman’ın kelimelerini üç sözlüğe, cümlelerini “Metinden örnek”e ekler; var olana dokunmaz. Maddeler: `tools/roman/sozluk/ar_22, fa_90, en_90.txt`.
 - Test: `node tools/tercuman/tercuman-test.cjs`.
 
 ## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)

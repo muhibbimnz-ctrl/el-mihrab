@@ -14,7 +14,7 @@ for i, s in enumerate(open('tools/tercuman/kalip.txt', encoding='utf-8'), 1):
     konu[-1][1].append(p)
 # kelime.txt: her kelime kalıplara oturtulur → s (yolculuk cümlesi sayılır, Cümleler listesinde gösterilmez)
 sinif = ''
-GRUP = {'yer': 'Yer sorma ve gitme', 'şey': 'İsteme ve satın alma', 'fiil': 'Yapmak istediğim işler', 'aile': 'Ailem ve arkadaşım', 'vücut': 'Neresi ağrıyor?', 'meslek': 'Meslekler', 'ülke': 'Nereliyim?', 'gün': 'Günler', 'renk': 'Renkler', 'sıfat': 'Nasıl bir şey?'}
+GRUP = {'yer': 'Yer sorma ve gitme', 'şey': 'İsteme ve satın alma', 'fiil': 'Yapmak istediğim işler', 'aile': 'Ailem ve arkadaşım', 'vücut': 'Neresi ağrıyor?', 'meslek': 'Meslekler', 'ülke': 'Nereliyim?', 'gün': 'Günler', 'renk': 'Renkler', 'sıfat': 'Nasıl bir şey?', 'gidis': 'Birlikte gitme', 'istek': 'Siz ve biz: isteme', 'kilo': 'Kiloyla alma', 'nitelik': 'Büyük, küçük, renkli', 'siz': 'Siz ve biz: ne yapalım', 'zaman': 'Ne zaman yapacağım', 'aileis': 'Ailem ne yapmak istiyor?', 'aileyer': 'Ailem nereye gitmek istiyor?'}
 turet = {g: [] for g in GRUP}
 def buyuk(t): return ('İ' if t[0] == 'i' else t[0].upper()) + t[1:]
 def soru(t): # mı/mi/mu/mü
@@ -114,6 +114,78 @@ for s in [*open('tools/tercuman/kelime.txt', encoding='utf-8'), *open('tools/ter
         turet['vücut'] += [[f'{t} ağrıyor.', f'عِنْدِي أَلَمٌ فِي {a}.', f'{f} درد می‌کند.', f'My {i} hurts.'], [f'Oğlumun {o} ağrıyor.', f'عِنْدَ ابْنِي أَلَمٌ فِي {a}.', f'{z} پسرم درد می‌کند.', f"My son's {i} hurts."],
                            [f'Kızımın {o} ağrıyor.', f'عِنْدَ ابْنَتِي أَلَمٌ فِي {a}.', f'{z} دخترم درد می‌کند.', f"My daughter's {i} hurts."]]
 var = {p[0].lower() for _, C in konu for p in C}; 
+# ---- Kalıpların çaprazlanması: öteki şahıslar, zaman, aile, nitelik ----
+YENIR = set('Et Tavuk Balık Pilav Hurma Peynir Portakal Elma Muz Üzüm Domates Salatalık Zeytin Kavun Karpuz Limon Nar İncir Çilek Patates Soğan Sarımsak Biber Havuç Patlıcan Fasulye Nohut Mercimek Makarna Un Tereyağı Fındık Ceviz Badem Bal Baharat Bisküvi'.split()) | {'Kuzu eti', 'Dana eti', 'Kuru üzüm'}
+GIYIM = {'Ayakkabı', 'Gömlek', 'Elbise', 'Başörtüsü', 'Çanta', 'Terlik', 'Seccade', 'Pantolon', 'Ceket', 'Mont', 'Çorap', 'Kemer', 'Takke', 'Şapka', 'Ferace', 'Cüzdan', 'Şemsiye', 'Kalem', 'Defter', 'Battaniye', 'Havlu', 'Tesbih'}
+NITELIK = [('Büyük', 'كَبِير', 'بزرگ', 'big'), ('Küçük', 'صَغِير', 'کوچک', 'small'), ('Yeni', 'جَدِيد', 'نو', 'new'), ('Ucuz', 'رَخِيص', 'ارزان', 'cheap'), ('Güzel', 'جَمِيل', 'قشنگ', 'nice'), ('Temiz', 'نَظِيف', 'تمیز', 'clean')]
+RENK2 = [('Beyaz', 'أَبْيَضُ', 'بَيْضَاءُ', 'سفید', 'white'), ('Siyah', 'أَسْوَدُ', 'سَوْدَاءُ', 'سیاه', 'black'), ('Kırmızı', 'أَحْمَرُ', 'حَمْرَاءُ', 'قرمز', 'red'), ('Yeşil', 'أَخْضَرُ', 'خَضْرَاءُ', 'سبز', 'green'), ('Mavi', 'أَزْرَقُ', 'زَرْقَاءُ', 'آبی', 'blue'), ('Sarı', 'أَصْفَرُ', 'صَفْرَاءُ', 'زرد', 'yellow'), ('Kahverengi', 'بُنِّيٌّ', 'بُنِّيَّةٌ', 'قهوه‌ای', 'brown'), ('Gri', 'رَمَادِيٌّ', 'رَمَادِيَّةٌ', 'خاکستری', 'grey')]
+SATIR, sinif = {}, ''
+for q in [*open('tools/tercuman/kelime.txt', encoding='utf-8'), *open('tools/tercuman/turet.txt', encoding='utf-8')]:
+    q = q.strip()
+    if q.startswith('#'): sinif = q[2:].split(':')[0]; continue
+    if q: SATIR.setdefault(sinif, []).append([x.strip() for x in q.split('|')])
+def izafe(f): # Farsça sıfat tamlaması
+    if f[-1] == 'ه' and f != 'کلاه': return f + '\u0654'
+    return f + 'ی' if f[-1] in 'او' else f
+def kucuk(e): # özel ad değilse cümle içinde küçük
+    return e if re.match("(Harem|Kâbe|Arafat|Mina|Müzdelife|Kuba|Uhud|Hira|Cennet|Türk)", e) else {'I': 'ı', 'İ': 'i'}.get(e[0], e[0].lower()) + e[1:]
+ICERI = {'Merdiven', 'Kapı', 'Çıkış', 'Giriş', 'Asansör', 'Resepsiyon', 'Tuvalet'}
+def sahis(a, h): # muzâri mansûb: ben → o/sen (ي ت) / biz (ن); ilk kelimenin ilk harfi değişir
+    if a[0] == 'آ': return h + '\u064eأْ' + a[1:]
+    assert a[0] == 'أ' and a[1] in '\u064e\u064f', a
+    return h + a[1:]
+def fsahis(f, e): assert f.endswith('م'), f; return f[:-1] + e # بروم → برود / برویم / بروید
+AD = {t: (t, c, a, f, i[3:]) for t, c, a, f, i in SATIR['aile']}
+BENIM = ('ailemi', 'üstümü', 'bavulumu', 'biletimi') # "benim" anlamı taşıyanlar başka şahsa çevrilmez
+ZAMAN = [('Bugün', 'اليَوْمَ', 'امروز', 'today'), ('Yarın', 'غَدًا', 'فردا', 'tomorrow'), ('Şimdi', 'الآنَ', 'الان', 'now'), ('Namazdan sonra', 'بَعْدَ الصَّلَاةِ', 'بعد از نماز', 'after the prayer'), ('Bu akşam', 'هٰذَا المَسَاءَ', 'امشب', 'this evening')]
+for m, eb, me, a, f, i in SATIR['fiil']:
+    m = m.rstrip('*'); T = turet['zaman']
+    for zt, za, zf, ze in ZAMAN: T.append([f'{zt} {m} istiyorum.', f'أُرِيدُ أَنْ {a} {za}.', f'{zf} می‌خواهم {f}.', f'I want to {i} {ze}.'])
+    T.append([f'Ne zaman {eb}im?', f'مَتَى يُمْكِنُنِي أَنْ {a}؟', f'کی می‌توانم {f}؟', f'When can I {i}?'])
+    if m.startswith(BENIM): continue
+    turet['siz'] += [[buyuk(f'{m} istiyoruz.'), f'نُرِيدُ أَنْ {sahis(a, "ن")}.', f'می‌خواهیم {fsahis(f, "یم")}.', f'We want to {i}.'],
+                     [buyuk(f'{m} istemiyoruz.'), f'لَا نُرِيدُ أَنْ {sahis(a, "ن")}.', f'نمی‌خواهیم {fsahis(f, "یم")}.', f"We don't want to {i}."],
+                     [buyuk(f'{m} istiyor musunuz?'), f'هَلْ تُرِيدُ أَنْ {sahis(a, "ت")}؟', f'می‌خواهید {fsahis(f, "ید")}؟', f'Do you want to {i}?'],
+                     [buyuk(f'{eb} miyiz?'), f'هَلْ يُمْكِنُنَا أَنْ {sahis(a, "ن")}؟', f'می‌توانیم {fsahis(f, "یم")}؟', f'Can we {i}?'],
+                     [buyuk(f'{eb} misiniz?'), f'هَلْ يُمْكِنُكَ أَنْ {sahis(a, "ت")}؟', f'می‌توانید {fsahis(f, "ید")}؟', f'Can you {i}?'],
+                     [f'Ne zaman {eb}iz?', f'مَتَى يُمْكِنُنَا أَنْ {sahis(a, "ن")}؟', f'کی می‌توانیم {fsahis(f, "یم")}؟', f'When can we {i}?']]
+    for t, c, aa, af, ai in AD.values():
+        h = 'ي' if c == 'e' else 'ت'; v = h + '\u064f' + 'رِيدُ'; k = aa
+        turet['aileis'] += [[f'{t} {m} istiyor.', f'{k} {v} أَنْ {sahis(a, h)}.', f'{af} می‌خواهد {fsahis(f, "د")}.', f'My {ai} wants to {i}.'],
+                            [f'{t} {m} istemiyor.', f'{k} لَا {v} أَنْ {sahis(a, h)}.', f'{af} نمی‌خواهد {fsahis(f, "د")}.', f"My {ai} doesn't want to {i}."],
+                            [f'{t} {eb} mi?', f'هَلْ {"يَ" if c == "e" else "تَ"}سْتَطِيعُ {k} أَنْ {sahis(a, h)}؟', f'{af} می‌تواند {fsahis(f, "د")}؟', f'Can my {ai} {i}?']]
+for t, e, a, f, i in SATIR['yer']:
+    g = har(a, 2)
+    turet['gidis'] += [[f'{e} gidiyorum.', f'أَنَا ذَاهِبٌ إِلَى {g}.', f'دارم به {f} می‌روم.', f'I am going to {i}.'],
+                       [f'{e} gidiyoruz.', f'نَحْنُ ذَاهِبُونَ إِلَى {g}.', f'داریم به {f} می‌رویم.', f'We are going to {i}.'],
+                       [f'{e} gidiyor musunuz?', f'هَلْ أَنْتَ ذَاهِبٌ إِلَى {g}؟', f'به {f} می‌روید؟', f'Are you going to {i}?'],
+                       [f'{e} beraber gidelim.', f'لِنَذْهَبْ مَعًا إِلَى {g}.', f'با هم به {f} برویم.', f"Let's go to {i} together."],
+                       [f'{e} yürüyerek gidilir mi?', f'هَلْ يُمْكِنُ الذَّهَابُ إِلَى {g} مَشْيًا؟', f'می‌شود پیاده به {f} رفت؟', f'Can you walk to {i}?'],
+                       [f'{e} otobüs var mı?', f'هَلْ تُوجَدُ حَافِلَةٌ إِلَى {g}؟', f'به {f} اتوبوس هست؟', f'Is there a bus to {i}?'],
+                       [f'{t} nerede, biliyor musunuz?', f'هَلْ تَعْرِفُ أَيْنَ {har(a, 0)}؟', f'می‌دانید {f} کجاست؟', f'Do you know where {i} {"are" if i == "the stairs" else "is"}?']]
+    if t in ICERI:
+        turet['gidis'] = [q for q in turet['gidis'] if not (q[0].startswith(e) and re.search('beraber|yürüyerek|otobüs', q[0]))]; continue
+    for t2, c, aa, af, ai in AD.values():
+        turet['aileyer'].append([f'{t2} {kucuk(e)} gitmek istiyor.', f'{aa} {"يُ" if c == "e" else "تُ"}رِيدُ الذَّهَابَ إِلَى {g}.', f'{af} می‌خواهد به {f} برود.', f'My {ai} wants to go to {i}.'])
+for t, a, f, i in SATIR['şey']:
+    turet['istek'] += [[f'{t} ister misiniz?', f'هَلْ تُرِيدُ {ten(a, 1)}؟', f'{f} می‌خواهید؟', f'Would you like {i}?'],
+                       [f'{t} istiyoruz.', f'نُرِيدُ {ten(a, 1)}.', f'{f} می‌خواهیم.', f'We want {i}.'],
+                       [f'Bana {t[0].lower() if t[0] not in "Iİ" else {"I": "ı", "İ": "i"}[t[0]]}{t[1:]} getirir misiniz?', f'هَلْ تُحْضِرُ لِي {ten(a, 1)}؟', f'می‌شود برایم {f} بیاورید؟', f'Could you bring me {i}?'],
+                       [f'{t} bulamadım.', f'لَمْ أَجِدْ {ten(a, 1)}.', f'{f} پیدا نکردم.', f"I couldn't find {i}."]]
+    k = t[0].replace('İ', 'i').replace('I', 'ı').lower() + t[1:]
+    if t in YENIR:
+        turet['kilo'] += [[f'Bir kilo {k} istiyorum.', f'أُرِيدُ كِيلُو {ten(a, 2)}.', f'یک کیلو {f} می‌خواهم.', f'I want a kilo of {i}.'], [f'Yarım kilo {k} istiyorum.', f'أُرِيدُ نِصْفَ كِيلُو {ten(a, 2)}.', f'نیم کیلو {f} می‌خواهم.', f'I want half a kilo of {i}.'],
+                          [f'{{n}} kilo {k} istiyorum.', f'أُرِيدُ {{n}} كِيلُو {ten(a, 2)}.', f'{{n}} کیلو {f} می‌خواهم.', f'I want {{n}} kilos of {i}.'], [f'Bir kilo {k} ne kadar?', f'بِكَمْ كِيلُو {ten(a, 2)}؟', f'یک کیلو {f} چند است؟', f'How much is a kilo of {i}?'],
+                          [f'Taze {k} var mı?', f'هَلْ عِنْدَكُمْ {ten(a, 0)} {"طَازَجَةٌ" if "ة" in a else "طَازَجٌ"}؟' if '~' not in a else f'هَلْ عِنْدَكُمْ {ten(a, 0)} {"طَازَجٌ" if a.startswith("لَحْم") else "طَازَجَةٌ"}؟', f'{izafe(f)} تازه دارید؟', f'Do you have fresh {i}?']]
+    if i.startswith(('a ', 'an ')) and '~' not in a and '*' in a:
+        di = a.endswith('ة*'); y = re.sub(r'^an? ', '', i)
+        for nt, na, nf, ne in NITELIK:
+            turet['nitelik'].append([f'{nt} bir {k} istiyorum.', f'أُرِيدُ {ten(a, 1)} {na + "َةً" if di else ten(na + "*", 1)}.', f'یک {izafe(f)} {nf} می‌خواهم.', f'I want a {ne} {y}.'])
+    if t in GIYIM:
+        di = a.endswith('ة*'); y = re.sub(r'^an? ', '', i)
+        for rt, rm, rk, rf, re_ in RENK2:
+            turet['nitelik'].append([f'{rt} {k} var mı?', f'هَلْ عِنْدَكُمْ {ten(a, 0)} {rk if di else rm}؟', f'{izafe(f)} {rf} دارید؟', f'Do you have {"" if cogul(i) else "an " if re_[0] in "aeiou" else "a "}{re_} {y}?'])
+
 for g in turet:
     y = []
     for q in turet[g]:
