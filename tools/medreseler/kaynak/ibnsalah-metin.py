@@ -14,6 +14,20 @@ def kur():
 HR='[\u0610-\u061a\u064b-\u065f\u0670\u0640]*'
 def kal(e):
     e=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',e);return re.compile('(?<![\u0621-\u0652])'+''.join(re.escape(c)+HR for c in e)+'(?![\u0621-\u064a])')
+def tirnak(s):   # tırnaklar neşrindir: düz tırnak kıvrığa çevrilir, eşi olmayan kaldırılır
+    H='[\u064b-\u0652\u0670]*';K='(?:ف%s)?ق%sا%sل%s'%(H,H,H,H)
+    s=re.sub(r'["«]\s*([^"«»]*?)\s*«('+K+r'):»\s*([^"«»]*?)\s*"',r'«\1» \2: «\3»',s)
+    s=re.sub(r'«([^"«»]*?)\s*('+K+r'):»\s*([^"«»]*?)\s*"',r'«\1» \2: «\3»',s)
+    s=re.sub(r'(:|فِيهِ)»\s+([^«»"]*?)\s*"',r'\1 «\2»',s)
+    L=list(s);S=[]
+    for i,c in enumerate(L):
+        if c in '«»"':
+            ac=c=='«' or (c=='"' and not re.match(r'\s*[،.؛:)]',s[i+1:]) and not(S and L[i-1]!=' ' and i and s[i-1]!=' '))
+            if ac:L[i]='«';S.append(i)
+            elif S:S.pop();L[i]='»'
+            else:L[i]=''
+    for i in S:L[i]=''
+    s=''.join(L);s=re.sub(r'«\s+','«',s);s=re.sub(r'\s+»','»',s);return re.sub(r' {2,}',' ',s)
 def plan():return [[x.strip() for x in l.split('|')] for l in open(C+'-plan.txt',encoding='utf8') if l.strip() and l[0]!='#']
 def uniteler():
     T=kur();N=[nz(w) for w,_ in T];I=[i for i in range(len(N)) if N[i]];P=plan();Y=[];j=0;pn='0'
@@ -45,6 +59,7 @@ def uniteler():
             s=r.sub(lambda _:y,s,count=1)
         s=re.sub('\\s+(?=[\u064b-\u0652])','',s)   # harfinden kopmuş hareke
         s=re.sub(r'\s+([،.؛:؟»)])',r'\1',re.sub(r'\s+',' ',s)).strip()
+        s=tirnak(s).replace('.،','.')
         U.append((s,T[a][1],T[b-1][1],P[i][4]))
     return U
 if __name__=='__main__':
