@@ -44,7 +44,7 @@ for d in no:
     open(y, 'w', encoding='utf-8').write('# Ders ve kelime üniteleri ile Tercüman kelimeleri (tools/tercuman/sozluge_ver.py üretir)\n' + ''.join(f'{a.replace(chr(0x200c), "_") if d != "en" else a}={b}\n' for a, b in yeni.values()))
     print(subprocess.run([sys.executable, 'tools/roman/sozluk_ekle.py', y], capture_output=True, text=True, check=True).stdout.strip())
     # örnek cümleler
-    O = J(f'data/roman/ornek_{d}.json'); S = J(f'data/roman/sozluk_{d}.json'); A = J(f'data/tercuman/{d}.json'); E = J(f'data/tercuman/ek-{d}.json')
+    O = J(f'data/roman/ornek_{d}.json'); S = J(f'data/roman/sozluk_{d}.json'); A = J(f'tools/tercuman/.ara/{d}.json'); E = J(f'tools/tercuman/.ara/ek-{d}.json')
     BAS = ['Tercüman cümleleri', 'Ders ve kelime ünitelerimiz', 'Hikâye ve okuma metinlerimiz']
     for b in BAS:
         if b not in O['k']: O['k'].append(b)

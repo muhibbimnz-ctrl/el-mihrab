@@ -1,5 +1,5 @@
 """Tercüman'ın ek cümleleri ve sözlüklerle alışverişi.
-1) data/tercuman/ek-{ar,fa,en}.json {h:[[tr,x]..] kendi hikâye, okuma metni ve romanlarımız, s:[[tr,x]..] uygulamanın sözlükleri, t:[[tr,x]..] Tatoeba}
+1) tools/tercuman/.ara/ek-{ar,fa,en}.json {h:[[tr,x]..] kendi hikâye, okuma metni ve romanlarımız, s:[[tr,x]..] uygulamanın sözlükleri, t:[[tr,x]..] Tatoeba}
    Tatoeba: Helsinki-NLP/Tatoeba-Challenge deposundaki data/devtest (CC BY 2.0 FR, kaynak sayfada yazılır). Arapça-Farsça, İngilizcesi aynı olan cümle üzerinden de eşlenir.
 2) Sözlüklere verilenler: tools/roman/sozluk/{ar_22,fa_90,en_90}.txt (yeni maddeler; sozluk_ekle.py ile eklenir) ve data/roman/ornek_*.json (örneği olmayan kelimeye bizim cümlemiz).
 Çalıştırma: python3 tools/tercuman/ek.py /yol/tatoeba-challenge   (önce derle.py)"""
@@ -25,9 +25,13 @@ def dis(p):
         for l in open(f, encoding='utf-8'):
             c = l.rstrip('\n').split('\t')
             if len(c) >= 4: yield c[0], c[1], c[2].strip(), c[3].strip()
-def temiz_en(e, enc=9):
+def cift(a, b): # hep (a dilindeki, b dilindeki) sırasıyla
+    if os.path.isdir(f'{TAT}/data/devtest/{a}-{b}'): yield from dis(f'{a}-{b}')
+    elif os.path.isdir(f'{TAT}/data/devtest/{b}-{a}'):
+        for l1, l2, p, q in dis(f'{b}-{a}'): yield l2, l1, q, p
+def temiz_en(e, enc=12):
     return 2 <= len(e.split()) <= enc and e[-1:] in '.!?' and not KARA.search(e) and not re.search(r'[0-9;:"“”()]', e) and not any(w[0].isupper() and not re.match(r"I('|\b)|(?:Arabic|Turkish|Turkey|English|Persian|Istanbul|Ankara|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December)\b", w) for w in e.split()[1:]) and not re.match(r'(Tom|Mary|Sami|Layla|Ziri|Yanni|Mennad|Skura|Fadil|John|Ken|Dan|Linda|Bill|Jack|Jane|Mike)\b', e)
-def temiz_tr(t, enc=10): return 1 <= len(t.split()) <= enc and t[-1:] in '.!?' and not KARATR.search(t) and not re.search(r'[0-9;:"“”()]', t) and not ARAP.search(t)
+def temiz_tr(t, enc=13): return 1 <= len(t.split()) <= enc and t[-1:] in '.!?' and not KARATR.search(t) and not re.search(r'[0-9;:"“”()]', t) and not ARAP.search(t)
 ENTR = {}
 FREK = collections.Counter()
 if TAT:
@@ -35,11 +39,16 @@ if TAT:
     for a, b, e, t in dis('eng-tur'):
         if temiz_en(e) and temiz_tr(t) and ('?' in e) == ('?' in t): ENTR.setdefault(e, []).append(t); say.update(re.findall("[a-z']+", e.lower()))
     FREK = say
+YAB = {'ar': collections.defaultdict(list), 'fa': collections.defaultdict(list)}
+if TAT:
+    for l1, l2, p, q in cift('ara', 'eng'):
+        if l1 == 'ara': YAB['ar'][q].append(p)
+    for l1, l2, p, q in cift('fas', 'eng'): YAB['fa'][q].append(p)
 def sade(e): # en az bilinen kelimesinin sıklığı: yüksekse gündelik cümle
     return min(FREK[w] for w in re.findall("[a-z']+", e.lower()) or ['-'])
 AR_OK = re.compile('^[\u0600-\u06ff\\s،؟.!\u200c]+$')
 for d in KAY:
-    ana = J(f'data/tercuman/{d}.json'); gor = {c[0].lower() for g in ana['k'] + ana['s'] for c in g[1]} | {c[0].lower() for c in ana['c']}; h = []
+    ana = J(f'tools/tercuman/.ara/{d}.json'); gor = {c[0].lower() for g in ana['k'] + ana['s'] for c in g[1]} | {c[0].lower() for c in ana['c']}; h = []
     def ekle(L, tr, x, enc=16):
         tr, x = tr.strip(), x.strip()
         if not tr or not x or len(tr.split()) > enc or tr[-1] not in '.!?' or TIRNAK.search(tr + x) or tr.lower() in gor: return
@@ -80,18 +89,28 @@ for d in KAY:
         if d == 'en':
             aday = sorted(((sade(e) , e, T[0]) for e, T in ENTR.items()), reverse=True)
             for n, e, tr in aday:
-                if len(t) >= 20000: break
-                ekle(t, tr, e)
+                if len(t) >= 150000: break
+                for z in ENTR[e][:2]: ekle(t, z, e)
         else:
-            if d == 'ar':
-                for a, b, x, tr in dis('ara-tur'):
-                    if a == 'ara' and temiz_tr(tr) and AR_OK.match(x) and not re.search('توم|ماري|يهود|هتلر', x): ekle(t, tr, x)
-                P = ((e, x) for a, b, x, e in dis('ara-eng') if a == 'ara')
-            else:
-                for a, b, x, tr in dis('fas-tur'):
-                    if temiz_tr(tr) and AR_OK.match(x): ekle(t, tr, x)
-                P = ((e, x) for a, b, e, x in dis('eng-fas'))
-            for e, x in P:
-                if e in ENTR and AR_OK.match(x) and x[-1] in '.!؟' and not re.search('توم|تام |ماري|مری', x) and ('?' in e) == ('؟' in x): ekle(t, ENTR[e][0], x)
-    y = f'data/tercuman/ek-{d}.json'; open(y, 'w', encoding='utf-8').write(json.dumps({'h': h, 's': s, 't': t}, ensure_ascii=False, separators=(',', ':')))
+            kod = {'ar': 'ara', 'fa': 'fas'}[d]; lehce = {'ar': ('ara',), 'fa': ('pes', 'fas')}[d]
+            uygun = lambda x: AR_OK.match(x) and x[-1] in '.!؟' and 1 < len(x.split()) < 15 and not re.search('توم|تام |ماري|مری|سامي|ليلى|زيري|يهود|هتلر|مسيح|إسرائيل|اسرائیل|خمر|نبيذ|بيرة|شراب|آبجو|خنزير|خوک|جنس|قتل|كلب |الله|إله|خدا', x)
+            for l1, l2, p, q in dis(f'{kod}-tur'): # doğrudan Türkçesi olanlar
+                if l1 in lehce and temiz_tr(q) and uygun(p): ekle(t, q, p)
+            dogru = len(t)
+            for e, L in YAB[d].items(): # İngilizcesi aynı olanlar
+                for x in L[:2]:
+                    if e in ENTR and uygun(x) and ('?' in e) == ('؟' in x): ekle(t, ENTR[e][0], x)
+            ing = len(t)
+            for o in ('deu', 'fra', 'rus', 'spa', 'ita', 'epo', 'por', 'nld'): # öteki diller üzerinden: iki yanda da tek karşılığı varsa
+                A, B = collections.defaultdict(set), collections.defaultdict(set)
+                for l1, l2, p, q in cift(kod, o):
+                    if l1 in lehce: A[q].add(p)
+                for l1, l2, p, q in cift('tur', o): B[q].add(p)
+                for z in A.keys() & B.keys():
+                    if len(B[z]) == 1 and len(z.split()) > 2:
+                        tr = next(iter(B[z]))
+                        for x in list(A[z])[:1]:
+                            if temiz_tr(tr) and uygun(x) and ('?' in tr) == ('؟' in x): ekle(t, tr, x)
+            print(d, 'doğrudan', dogru, 'İngilizceden', ing - dogru, 'öteki dillerden', len(t) - ing)
+    y = f'tools/tercuman/.ara/ek-{d}.json'; open(y, 'w', encoding='utf-8').write(json.dumps({'h': h, 's': s, 't': t}, ensure_ascii=False, separators=(',', ':')))
     print(d, 'hikâye/okuma', n1, 'roman', n2 - n1, 'YDS-modern metin', n3 - n2, 'sözlük', len(s), 'dış', len(t), os.path.getsize(y) // 1024, 'KB')

@@ -1,6 +1,6 @@
 """Tercüman'ın cümle verisi: kalip.txt (elle yazılan yolculuk cümleleri) + uygulamadaki kelime ve derslerin Türkçesi hazır kısa cümleleri.
-Çıktı: data/tercuman/{ar,fa,en}.json  k: konu konu yolculuk cümleleri, s: kalıptan türetilenler, c: ders ve diyalog cümleleri, w: tek kelimeler; diyalog-*.json: diyalogların tamamı
-Âyet, hadis ve kaynaklı metin alınmaz (parantezli cümleler atlanır). Çalıştırma: python3 tools/tercuman/derle.py"""
+Çıktı: tools/tercuman/.ara/{ar,fa,en}.json (ara dosya, depoya girmez; yayın dosyalarını arsiv.mjs kurar)  k: konu konu yolculuk cümleleri, s: kalıptan türetilenler, c: ders ve diyalog cümleleri, w: tek kelimeler; diyalog-*.json: diyalogların tamamı
+Âyet, hadis ve kaynaklı metin alınmaz (parantezli cümleler atlanır). Hepsi birden: bash tools/tercuman/hepsi.sh /yol/tatoeba-challenge"""
 import glob, json, os, re
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'); os.chdir(KOK)
 konu = []
@@ -13,8 +13,9 @@ for i, s in enumerate(open('tools/tercuman/kalip.txt', encoding='utf-8'), 1):
     assert len({x.count('{n}') for x in p}) == 1, f'{i}: sayı yeri tutmuyor'
     konu[-1][1].append(p)
 # kelime.txt: her kelime kalıplara oturtulur → s (yolculuk cümlesi sayılır, Cümleler listesinde gösterilmez)
+os.makedirs('tools/tercuman/.ara', exist_ok=True)
 sinif = ''
-GRUP = {'yer': 'Yer sorma ve gitme', 'şey': 'İsteme ve satın alma', 'fiil': 'Yapmak istediğim işler', 'aile': 'Ailem ve arkadaşım', 'vücut': 'Neresi ağrıyor?', 'meslek': 'Meslekler', 'ülke': 'Nereliyim?', 'gün': 'Günler', 'renk': 'Renkler', 'sıfat': 'Nasıl bir şey?', 'gidis': 'Birlikte gitme', 'istek': 'Siz ve biz: isteme', 'kilo': 'Kiloyla alma', 'nitelik': 'Büyük, küçük, renkli', 'siz': 'Siz ve biz: ne yapalım', 'zaman': 'Ne zaman yapacağım', 'aileis': 'Ailem ne yapmak istiyor?', 'aileyer': 'Ailem nereye gitmek istiyor?'}
+GRUP = {'yer': 'Yer sorma ve gitme', 'şey': 'İsteme ve satın alma', 'fiil': 'Yapmak istediğim işler', 'aile': 'Ailem ve arkadaşım', 'vücut': 'Neresi ağrıyor?', 'meslek': 'Meslekler', 'ülke': 'Nereliyim?', 'gün': 'Günler', 'renk': 'Renkler', 'sıfat': 'Nasıl bir şey?', 'gidis': 'Birlikte gitme', 'istek': 'Siz ve biz: isteme', 'kilo': 'Kiloyla alma', 'nitelik': 'Büyük, küçük, renkli', 'siz': 'Siz ve biz: ne yapalım', 'zaman': 'Ne zaman yapacağım', 'aileis': 'Ailem ne yapmak istiyor?', 'aileyer': 'Ailem nereye gitmek istiyor?', 'cekim': 'Yaptım, yapıyorum, yapacağım', 'ailecekim': 'Ailem ne yaptı, ne yapıyor?', 'aileistek': 'Ailem ne istiyor?', 'bu': 'Bu eşya nasıl?', 'almak': 'Ne alacağım'}
 turet = {g: [] for g in GRUP}
 def buyuk(t): return ('İ' if t[0] == 'i' else t[0].upper()) + t[1:]
 def soru(t): # mı/mi/mu/mü
@@ -166,6 +167,7 @@ for t, e, a, f, i in SATIR['yer']:
     if t in ICERI:
         turet['gidis'] = [q for q in turet['gidis'] if not (q[0].startswith(e) and re.search('beraber|yürüyerek|otobüs', q[0]))]; continue
     for t2, c, aa, af, ai in AD.values():
+        turet['aileyer'] += [[f'{t2} {kucuk(e)} gidiyor.', f'{aa} {"ذَاهِبٌ" if c == "e" else "ذَاهِبَةٌ"} إِلَى {g}.', f'{af} دارد به {f} می‌رود.', f'My {ai} is going to {i}.'], [f'{t2} {kucuk(e)} gitti.', f'{aa} {"ذَهَبَ" if c == "e" else "ذَهَبَتْ"} إِلَى {g}.', f'{af} به {f} رفت.', f'My {ai} went to {i}.']]
         turet['aileyer'].append([f'{t2} {kucuk(e)} gitmek istiyor.', f'{aa} {"يُ" if c == "e" else "تُ"}رِيدُ الذَّهَابَ إِلَى {g}.', f'{af} می‌خواهد به {f} برود.', f'My {ai} wants to go to {i}.'])
 for t, a, f, i in SATIR['şey']:
     turet['istek'] += [[f'{t} ister misiniz?', f'هَلْ تُرِيدُ {ten(a, 1)}؟', f'{f} می‌خواهید؟', f'Would you like {i}?'],
@@ -186,9 +188,98 @@ for t, a, f, i in SATIR['şey']:
         for rt, rm, rk, rf, re_ in RENK2:
             turet['nitelik'].append([f'{rt} {k} var mı?', f'هَلْ عِنْدَكُمْ {ten(a, 0)} {rk if di else rm}؟', f'{izafe(f)} {rf} دارید؟', f'Do you have {"" if cogul(i) else "an " if re_[0] in "aeiou" else "a "}{re_} {y}?'])
 
+# ---- Zaman çekimleri ----
+UNLU = 'aeıioöuü'
+def dar(k): # son ünlüye göre ı i u ü
+    v = [c for c in k.lower().replace('â', 'a') if c in UNLU]; return {'a': 'ı', 'ı': 'ı', 'e': 'i', 'i': 'i', 'o': 'u', 'u': 'u', 'ö': 'ü', 'ü': 'ü'}[v[-1]] if v else 'i'
+def gen(k): return 'a' if dar(k) in 'ıu' else 'e'
+def kokler_(me): # "yemek yemem" → fiil kökü
+    assert me.endswith(('mem', 'mam')), me; k = me[:-3]; b, _, f = k.rpartition(' '); return (b + ' ' if b else ''), f
+YUM = {'git': 'gid', 'et': 'ed'} # ünlü önünde yumuşayan kökler
+def simdi(me):
+    b, f = kokler_(me); f = YUM.get(f, f)
+    if f[-1] in UNLU: f = f[:-1]
+    return b + f + dar(f) + 'yor'
+def gelecek(me):
+    b, f = kokler_(me); f0 = f; f = YUM.get(f, f)
+    if f == 'ye': return b + 'yiyecek'
+    return b + f + ('y' if f[-1] in UNLU else '') + gen(f) + 'c' + gen(f) + 'k'
+def gecmis(me):
+    b, f = kokler_(me); return b + f + ('t' if f[-1] in 'fstkçşhp' else 'd') + dar(f)
+def olumsuz(me): b, f = kokler_(me); return b + f, gen(f)
+def ref(a): # muzâri mansûb → merfû (ilk kelime)
+    f, _, k = a.partition(' ')
+    if re.search('\u0650\u0651?ي\u064e$', f): f = f[:-1]
+    else: f = re.sub('\u064e(\u0651?)$', '\u064f\\1', f)
+    return f + (' ' + k if k else '')
+FMAZI = {'بروم': 'رفتم', 'بخورم': 'خوردم', 'بنشینم': 'نشستم', 'کنم': 'کردم', 'بخوابم': 'خوابیدم', 'بمانم': 'ماندم', 'برگردم': 'برگشتم', 'شوم': 'شدم', 'بخوانم': 'خواندم', 'بگیرم': 'گرفتم', 'بزنم': 'زدم', 'بخرم': 'خریدم', 'ببندم': 'بستم', 'بپرسم': 'پرسیدم'}
+def fbol(f): a, _, z = f.rpartition(' '); return (a + ' ' if a else ''), z
+def fsimdi(f, e, olm=False): # e: م / د / یم / ید
+    a, z = fbol(f); on = 'نمی\u200c' if olm else 'می\u200c'
+    z = 'بر' + on + 'گردم' if z == 'برگردم' else on + (z[1:] if z[0] == 'ب' else z)
+    return a + z[:-1] + e
+def fmazi(f, e, olm=False): # e: م / '' / یم / ید
+    a, z = fbol(f); z = FMAZI[z]; z = ('برن' + z[2:] if z == 'برگشتم' else 'ن' + z) if olm else z
+    return a + z[:-1] + e
+IPAST = {'eat': 'ate', 'drink': 'drank', 'sit': 'sat', 'sleep': 'slept', 'go': 'went', 'read': 'read', 'make': 'made', 'withdraw': 'withdrew', 'buy': 'bought', 'take': 'took', 'get': 'got', 'speak': 'spoke', 'see': 'saw', 'pay': 'paid', 'enter': 'entered', 'study': 'studied', 'stay': 'stayed', 'pray': 'prayed'}
+IING = {'sit': 'sitting', 'get': 'getting', 'stop': 'stopping'}
+def ipast(i): f, _, k = i.partition(' '); return (IPAST.get(f) or (f + 'd' if f.endswith('e') else f + 'led' if f == 'cancel' else f + 'ed')) + (' ' + k if k else '')
+def iing(i): f, _, k = i.partition(' '); return (IING.get(f) or (f if f == 'see' else f[:-1] if f.endswith('e') else f + 'l' if f == 'cancel' else f) + 'ing') + (' ' + k if k else '')
+MAZI = {}
+for q in open('tools/tercuman/mazi.txt', encoding='utf-8'):
+    if q.strip() and q[0] != '#': q = [x.strip() for x in q.split('|')]; MAZI[q[0]] = q[1:]
+for m, eb, me, a, f, i in SATIR['fiil']:
+    m = m.rstrip('*'); b1, b3, bk = MAZI[m]; T = turet['cekim']; S_, G_, P_ = simdi(me), gelecek(me), gecmis(me); O_, og = olumsuz(me); od = dar(O_ + 'm' + og)
+    r_ = ref(a); gm = G_[:-1] + 'ğ' + dar(G_) + 'm'; olmz = O_ + 'm' + dar(O_) + 'yor'
+    w1, _, rest = b1.partition(' '); assert w1.endswith('\u062a\u064f'), b1
+    T += [[buyuk(f'{S_}um.'), f'{r_}.', f'{fsimdi(f, "م")}.', f'I am {iing(i)}.'],
+          [buyuk(f'{gm}.'), f'سَ{r_}.' if r_[0] == 'أ' else f'سَآ{r_[1:]}.', f'{fsimdi(f, "م")}.', f'I will {i}.'],
+          [buyuk(f'{P_}m.'), f'{b1}.', f'{fmazi(f, "م")}.', f'I {ipast(i)}.'],
+          [buyuk(f'{O_}m{og}d{od}m.'), f'مَا {b1}.', f'{fmazi(f, "م", True)}.', f"I didn't {i}."],
+          [buyuk(f'{olmz}um.'), f'لَا {r_}.', f'{fsimdi(f, "م", True)}.', f'I am not {iing(i)}.'],
+          [buyuk(f'{O_}m{og}y{og}c{og}ğ{od}m.'), f'لَنْ {a}.', f'{fsimdi(f, "م", True)}.', f"I won't {i}."]]
+    if m.startswith(BENIM): continue
+    siz_ = ref(sahis(a, 'ت')); biz_ = ref(sahis(a, 'ن')); k2 = (' ' + rest if rest else '')
+    T += [[buyuk(f'{S_} musunuz?'), f'هَلْ {siz_}؟', f'{fsimdi(f, "ید")}؟', f'Are you {iing(i)}?'],
+          [buyuk(f'{P_}n{dar(P_)}z m{dar(P_)}?'), f'هَلْ {w1[:-1]}\u064e{k2}؟', f'{fmazi(f, "ید")}؟', f'Did you {i}?'],
+          [buyuk(f'{G_} misiniz?' if gen(G_) == 'e' else f'{G_} mısınız?'), f'هَلْ سَ{siz_}؟', f'{fsimdi(f, "ید")}؟', f'Will you {i}?'],
+          [buyuk(f'{S_}uz.'), f'{biz_}.', f'{fsimdi(f, "یم")}.', f'We are {iing(i)}.'],
+          [buyuk(f'{P_}k.'), f'{w1[:-2]}نَا{k2}.', f'{fmazi(f, "یم")}.', f'We {ipast(i)}.'],
+          [buyuk(f'{G_[:-1]}ğ{dar(G_)}z.'), f'سَ{biz_}.', f'{fsimdi(f, "یم")}.', f'We will {i}.'],
+          [buyuk(f'{O_}m{og}d{od}k.'), f'مَا {w1[:-2]}نَا{k2}.', f'{fmazi(f, "یم", True)}.', f"We didn't {i}."]]
+    for t, c, aa, af, ai in AD.values():
+        h = 'ي' if c == 'e' else 'ت'; o3 = b3 if c == 'e' else bk; m3 = ref(sahis(a, h))
+        turet['ailecekim'] += [[f'{t} {S_}.', f'{aa} {m3}.', f'{af} {fsimdi(f, "د")}.', f'My {ai} is {iing(i)}.'],
+                               [f'{t} {G_}.', f'{aa} سَ{m3}.', f'{af} {fsimdi(f, "د")}.', f'My {ai} will {i}.'],
+                               [f'{t} {P_}.', f'{aa} {o3}.', f'{af} {fmazi(f, "")}.', f'My {ai} {ipast(i)}.'],
+                               [f'{t} {O_}m{og}d{od}.', f'{aa} مَا {o3}.', f'{af} {fmazi(f, "", True)}.', f"My {ai} didn't {i}."],
+                               [f'{t} {P_} m{dar(P_)}?', f'هَلْ {o3.split(" ")[0]} {aa}{" " + o3.split(" ", 1)[1] if " " in o3 else ""}؟', f'{af} {fmazi(f, "")}؟', f'Did my {ai} {i}?']]
+# ---- Eşya: aile, almak, "bu ..." ----
+NASIL = [('pahalı', 'غَالٍ', 'غَالِيَةٌ', 'گران', 'expensive'), ('ucuz', 'رَخِيصٌ', 'رَخِيصَةٌ', 'ارزان', 'cheap'), ('güzel', 'جَمِيلٌ', 'جَمِيلَةٌ', 'قشنگ', 'nice'), ('küçük', 'صَغِيرٌ', 'صَغِيرَةٌ', 'کوچک', 'small'), ('büyük', 'كَبِيرٌ', 'كَبِيرَةٌ', 'بزرگ', 'big'), ('eski', 'قَدِيمٌ', 'قَدِيمَةٌ', 'کهنه', 'old'), ('kirli', 'مُتَّسِخٌ', 'مُتَّسِخَةٌ', 'کثیف', 'dirty'), ('kaliteli', 'مُمْتَازٌ', 'مُمْتَازَةٌ', 'باکیفیت', 'good quality')]
+TAT = [NASIL[0], NASIL[1], ('taze', 'طَازَجٌ', 'طَازَجَةٌ', 'تازه', 'fresh'), ('lezzetli', 'لَذِيذٌ', 'لَذِيذَةٌ', 'خوشمزه', 'delicious')]
+for t, a, f, i in SATIR['şey']:
+    k = {'I': 'ı', 'İ': 'i'}.get(t[0], t[0].lower()) + t[1:]
+    if t == "Kur'ân-ı Kerîm": k = t
+    turet['almak'] += [[buyuk(f'{k} almak istiyorum.'), f'أُرِيدُ أَنْ أَشْتَرِيَ {ten(a, 1)}.', f'می‌خواهم {f} بخرم.', f'I want to buy {i}.'], [buyuk(f'{k} almam lazım.'), f'يَجِبُ أَنْ أَشْتَرِيَ {ten(a, 1)}.', f'باید {f} بخرم.', f'I have to buy {i}.'],
+                       [buyuk(f'{k} alacağım.'), f'سَأَشْتَرِي {ten(a, 1)}.', f'{f} می‌خرم.', f'I will buy {i}.'], [buyuk(f'{k} aldınız mı?'), f'هَلِ اشْتَرَيْتَ {ten(a, 1)}؟', f'{f} خریدید؟', f'Did you buy {i}?'], [buyuk(f'{k} almadım.'), f'مَا اشْتَرَيْتُ {ten(a, 1)}.', f'{f} نخریدم.', f"I didn't buy {i}."]]
+    for t2, c, aa, af, ai in AD.values():
+        y = 'يُ' if c == 'e' else 'تُ'
+        turet['aileistek'] += [[f'{t2} {k} istiyor.', f'{aa} {y}رِيدُ {ten(a, 1)}.', f'{af} {f} می‌خواهد.', f'My {ai} wants {i}.'], [f'{t2} için {k} istiyorum.', f'أُرِيدُ {ten(a, 1)} لِ{aa}.', f'برای {af} {f} می‌خواهم.', f'I want {i} for my {ai}.']]
+    for t2, c, aa, af, ai in AD.values():
+        y, sh = ('يُ', 'اشْتَرَى') if c == 'e' else ('تُ', 'اشْتَرَتْ')
+        turet['aileistek'] += [[f'{t2} {k} istemiyor.', f'{aa} لَا {y}رِيدُ {ten(a, 1)}.', f'{af} {f} نمی‌خواهد.', f"My {ai} doesn't want {i}."], [f'{t2} {k} arıyor.', f'{aa} {"يَ" if c == "e" else "تَ"}بْحَثُ عَنْ {ten(a, 2)}.', f'{af} دنبال {f} می‌گردد.', f'My {ai} is looking for {i}.'],
+                               [f'{t2} {k} aldı.', f'{aa} {sh} {ten(a, 1)}.', f'{af} {f} خرید.', f'My {ai} bought {i}.'], [f'{t2} için {k} aldım.', f'اِشْتَرَيْتُ {ten(a, 1)} لِ{aa}.', f'برای {af} {f} خریدم.', f'I bought {i} for my {ai}.']]
+    if '~' in a or '*' not in a: continue
+    di = a.endswith('ة*') or t in ('Çiçek', 'Terlik'); cok = cogul(i); y = re.sub(r'^an? ', '', i); bu = ('هٰذِهِ ' if di else 'هٰذَا ') + belirli(a)
+    turet['bu'].append([f'Bu {k} ne kadar?', f'بِكَمْ {bu[:-1] + chr(0x64f)}؟', f'این {f} چند است؟', f'How much {"are these" if cok else "is this"} {y}?'])
+    for n1, nm, nk, nf, ne in (NASIL if t in GIYIM or i.startswith(('a ', 'an ')) else TAT if t in YENIR else NASIL[:3]):
+        turet['bu'].append([f'Bu {k} çok {n1}.', f'{bu} {nk if di else nm} جِدًّا.', f'این {f} خیلی {nf} است.', f'{"These" if cok else "This"} {y} {"are" if cok else "is"} very {ne}.'])
+
 for g in turet:
     y = []
     for q in turet[g]:
+        q[1] = re.sub('(?<=\\S )اِ', 'ا', q[1]) # vasıl hemzesi cümle içinde okunmaz
+        q[1] = re.sub('هَلْ ا(?![\u064e\u064f])', 'هَلِ ا', q[1])
         assert len(q) == 4 and not re.search('[*~@|]', ''.join(q)), q
         if q[0].lower() not in var: var.add(q[0].lower()); y.append(q)
     turet[g] = y
@@ -243,7 +334,7 @@ for no, (d, L) in enumerate(KAYNAK.items(), 1):
         if tr[-1] not in '.!?…' or ARAP.search(tr) or (d != 'en') != bool(ARAP.search(x)): continue
         gor.add(tr.lower()); c.append([tr, x])
     v = {'k': [[a, [[p[0], p[no]] for p in C]] for a, C in konu], 's': [[GRUP[g], [[p[0], p[no]] for p in L_]] for g, L_ in turet.items()], 'c': c, 'w': [w for a, w in K.items() if a not in gor]}
-    y = f'data/tercuman/{d}.json'; open(y, 'w', encoding='utf-8').write(json.dumps(v, ensure_ascii=False, separators=(',', ':')))
+    y = f'tools/tercuman/.ara/{d}.json'; open(y, 'w', encoding='utf-8').write(json.dumps(v, ensure_ascii=False, separators=(',', ':')))
     D.sort(key=lambda g: ['elifba', 'a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'].index(g[0]) if g[0] in ('a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2') else 0)
-    z = f'data/tercuman/diyalog-{d}.json'; open(z, 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, separators=(',', ':')))
+    z = f'tools/tercuman/.ara/diyalog-{d}.json'; open(z, 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, separators=(',', ':')))
     print(d, 'diyalog', len(D), 'satır', sum(len(g[3]) for g in D), os.path.getsize(z) // 1024, 'KB · kelime', len(v['w']), '·', 'yolculuk', sum(len(C) for _, C in konu), 'kalıptan', len(hepsi), 'uygulamadan', len(c), os.path.getsize(y) // 1024, 'KB')
