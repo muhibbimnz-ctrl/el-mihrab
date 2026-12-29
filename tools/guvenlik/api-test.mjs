@@ -58,7 +58,7 @@ bak('IPv6 aynı /64 tek sayılır', [ip6('2a02:ff0:1:2:aaaa::1') === ip6('2a02:0
   const model = f => { cagrilan = []; env.AI = { run: async (m, o) => { cagrilan.push(m); return f(m, o); } }; };
   model((m, o) => ({ response: '"أَيْنَ الفُنْدُقُ؟"\n' })); r = await sor(G); bak('çeviri', [r.status, (await r.json()).c, cagrilan.length], [200, 'أَيْنَ الفُنْدُقُ؟', 1]);
   model(m => ({ response: m === ceviri.MODELLER[0] ? 'Sure! The translation is: where is the hotel' : 'أين الفندق؟' })); r = await sor(G); bak('yanlış yazıdaki çıktı alınmaz, sıradaki model', [(await r.json()).c, cagrilan.length], ['أين الفندق؟', 2]);
-  model(m => { if (m !== '@cf/meta/m2m100-1.2b') throw new Error('kalktı'); return { translated_text: 'أين الفندق؟' }; }); r = await sor(G); bak('modeller kalkarsa son yedek', (await r.json()).c, 'أين الفندق؟');
+  model(m => { if (m === ceviri.MODELLER[0]) throw new Error('kalktı'); return { response: 'أين الفندق؟' }; }); r = await sor(G); bak('ilk model kalkarsa yedek', (await r.json()).c, 'أين الفندق؟');
   model(() => ({ response: '' })); bak('hiçbiri olmazsa 502', (await sor(G)).status, 502);
   for (const [ad, o, d] of [['aynı dil', { ...G, h: 'tr' }, 400], ['bilinmeyen dil', { ...G, h: 'constructor' }, 400], ['boş', { ...G, t: ' ' }, 400], ['uzun', { ...G, t: 'a'.repeat(301) }, 413]]) bak('çeviri ret: ' + ad, (await sor(o)).status, d);
   env.AI = undefined; bak('çeviri bağlantı yok', (await sor(G)).status, 503);

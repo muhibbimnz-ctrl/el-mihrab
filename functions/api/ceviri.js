@@ -6,8 +6,9 @@
 import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
 const GUN_KISI = 300, GUN_TOPLAM = 2500, EN_COK = 300, BEKLE = 3500; /* ms: model bu sürede cevap vermezse sıradakine geçilir */
 /* Ücretsiz günlük kota 10.000 nöron. Gemma 4 ile bir cümle yaklaşık 3 nöron tutar; düşünme kapalıdır, yoksa yavaşlar. */
+/* 29 Aralık 2026 denemesi: mistral, llama, scout ve m2m100 yanlış ya da anlamsız çevirdi; yedeğe konmadı. */
 /* Sırayla denenir: biri kalkar ya da hata verirse sıradaki kullanılır. */
-export const MODELLER = ['@cf/google/gemma-4-26b-a4b-it', '@cf/aisingapore/gemma-sea-lion-v4-27b-it', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/m2m100-1.2b'];
+export const MODELLER = ['@cf/google/gemma-4-26b-a4b-it', '@cf/aisingapore/gemma-sea-lion-v4-27b-it'];
 const DIL = { tr: 'Turkish', ar: 'Arabic (simple Modern Standard Arabic that is understood in Saudi Arabia)', fa: 'Persian (Farsi, polite everyday speech)', en: 'English' };
 const ARAP = /[\u0600-\u06ff]/, LATIN = /[a-zçğıöşü]/i;
 
@@ -27,7 +28,6 @@ export function uygun(s, h, t) {
   return !!s && s.length <= t.length * 5 + 60 && (h === 'ar' || h === 'fa' ? ARAP.test(s) || !LATIN.test(s) : !ARAP.test(s));
 }
 async function cevir(env, model, t, k, h) {
-  if (model.includes('m2m100')) return (await env.AI.run(model, { text: t, source_lang: k, target_lang: h })).translated_text;
   const r = await env.AI.run(model, { messages: [{ role: 'system', content: sistem(k, h) }, { role: 'user', content: t }], max_tokens: 400, temperature: 0.1, ...(model.includes('gemma-4') ? { chat_template_kwargs: { enable_thinking: false } } : {}) });
   return r && (r.response || r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content);
 }
