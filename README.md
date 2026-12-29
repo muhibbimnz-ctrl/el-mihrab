@@ -19,6 +19,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - sw v1244: telefonda yalnız yolculuk cümleleri durur (`{d}.json`, 26.860 cümle). Geri kalanı `data/tercuman/a/{d}/` altında parçalıdır; sorulan cümlenin en seyrek üç kökünün parçası iner. Kök kodu `tercuman.js` ile `arsiv.mjs`’te ortaktır (`kokleri`, `parcaNo`, `yalin`): değişirse veri yeniden kurulur, `SURUM` artırılır.
 - Hepsini kurma: `bash tools/tercuman/hepsi.sh /yol/tatoeba-challenge [sozluk]`. Fiil çekimleri `mazi.txt` + `derle.py`.
 - sw v1245: 63 eşya, 25 yer, 30 fiil, yeni hâl, sıfat, meslek, ülke ve vücut kelimeleri, üç yeni konu (kafile ve uçak, çocuklar, günlük sözler). Telefonda 38.676 cümle. Sahibinin isteğiyle sözlüklerde otomatik bağlanan 741 beyit bağı (550 Arapça, 191 Farsça) kaldırıldı; geri konmaz.
+- sw v1246: konuşmada sık geçen kalıplar (haydi, dün, yarın, unuttum, bende var, biraz, alerjim var, -den geliyorum, en yakın) ve “Sık söylenenler” konusu.
+- Hızlı algılama: ara sonuç telefondaki listede aynen varsa 0,6 sn (tek kelimede 1 sn) duruşta çevrilir, tanımanın kapanması beklenmez. `cesit()` aynı anlamlı söyleyişleri eşler (sen/siz, baştaki “ben”, “bir”, isterim/istiyorum); olumlu/olumsuz değişmez. Tanımanın öteki tahminleri yalnız öneri olur, kendiliğinden okunmaz.
 - Test: `node tools/tercuman/tercuman-test.cjs`.
 
 ## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)

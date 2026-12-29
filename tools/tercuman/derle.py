@@ -15,7 +15,7 @@ for i, s in enumerate(open('tools/tercuman/kalip.txt', encoding='utf-8'), 1):
 # kelime.txt: her kelime kalıplara oturtulur → s (yolculuk cümlesi sayılır, Cümleler listesinde gösterilmez)
 os.makedirs('tools/tercuman/.ara', exist_ok=True)
 sinif = ''
-GRUP = {'yer': 'Yer sorma ve gitme', 'şey': 'İsteme ve satın alma', 'fiil': 'Yapmak istediğim işler', 'aile': 'Ailem ve arkadaşım', 'vücut': 'Neresi ağrıyor?', 'meslek': 'Meslekler', 'ülke': 'Nereliyim?', 'gün': 'Günler', 'renk': 'Renkler', 'sıfat': 'Nasıl bir şey?', 'gidis': 'Birlikte gitme', 'istek': 'Siz ve biz: isteme', 'kilo': 'Kiloyla alma', 'nitelik': 'Büyük, küçük, renkli', 'siz': 'Siz ve biz: ne yapalım', 'zaman': 'Ne zaman yapacağım', 'aileis': 'Ailem ne yapmak istiyor?', 'aileyer': 'Ailem nereye gitmek istiyor?', 'cekim': 'Yaptım, yapıyorum, yapacağım', 'ailecekim': 'Ailem ne yaptı, ne yapıyor?', 'aileistek': 'Ailem ne istiyor?', 'bu': 'Bu eşya nasıl?', 'almak': 'Ne alacağım'}
+GRUP = {'yer': 'Yer sorma ve gitme', 'şey': 'İsteme ve satın alma', 'fiil': 'Yapmak istediğim işler', 'aile': 'Ailem ve arkadaşım', 'vücut': 'Neresi ağrıyor?', 'meslek': 'Meslekler', 'ülke': 'Nereliyim?', 'gün': 'Günler', 'renk': 'Renkler', 'sıfat': 'Nasıl bir şey?', 'gidis': 'Birlikte gitme', 'istek': 'Siz ve biz: isteme', 'kilo': 'Kiloyla alma', 'nitelik': 'Büyük, küçük, renkli', 'siz': 'Siz ve biz: ne yapalım', 'zaman': 'Ne zaman yapacağım', 'aileis': 'Ailem ne yapmak istiyor?', 'aileyer': 'Ailem nereye gitmek istiyor?', 'cekim': 'Yaptım, yapıyorum, yapacağım', 'ailecekim': 'Ailem ne yaptı, ne yapıyor?', 'aileistek': 'Ailem ne istiyor?', 'bu': 'Bu eşya nasıl?', 'almak': 'Ne alacağım', 'gunluk': 'Haydi, unuttum, seviyorum', 'esya2': 'Bende var, başka, nerede satılır', 'yemek2': 'Biraz, sade, alerjim var', 'yer2': 'Nereden, nerede, hangi tarafta', 'ailezaman': 'Ailem dün ve yarın'}
 turet = {g: [] for g in GRUP}
 def buyuk(t): return ('İ' if t[0] == 'i' else t[0].upper()) + t[1:]
 def soru(t): # mı/mi/mu/mü
@@ -276,6 +276,63 @@ for t, a, f, i in SATIR['şey']:
     turet['bu'].append([f'Bu {k} ne kadar?', f'بِكَمْ {bu[:-1] + chr(0x64f)}؟', f'این {f} چند است؟', f'How much {"are these" if cok else "is this"} {y}?'])
     for n1, nm, nk, nf, ne in (NASIL if t in GIYIM or i.startswith(('a ', 'an ')) else TAT if t in YENIR else NASIL[:3]):
         turet['bu'].append([f'Bu {k} çok {n1}.', f'{bu} {nk if di else nm} جِدًّا.', f'این {f} خیلی {nf} است.', f'{"These" if cok else "This"} {y} {"are" if cok else "is"} very {ne}.'])
+
+# ---- Konuşmada sık geçen kalıplar ----
+def eki(t, e): return "'" if "'" in e else '' # özel ad kesmesi
+def hal(t, e, ek): # yönelme hâlinden bulunma/ayrılma: Otele → Otelden, Uhud Dağı'na → Uhud Dağı'ndan
+    s = 'a' if e[-1] == 'a' else 'e'; ke = eki(t, e)
+    if e in (t + 'n' + s, t + "'n" + s): return t + ke + 'nd' + s + ek
+    return t + ke + ('t' if t[-1] in 'fstkçşhp' else 'd') + s + ek
+SEVILEN = {'yürümek', 'yüzmek', 'koşmak', 'kitap okumak', "Kur'an okumak", "Kur'an dinlemek", 'çay içmek', 'kahve içmek', 'seyahat etmek', 'yemek pişirmek', 'alışveriş yapmak', 'fotoğraf çekmek', 'cemaatle namaz kılmak', 'televizyon izlemek', 'çalışmak', 'Arapça öğrenmek', 'Farsça öğrenmek', 'İngilizce öğrenmek'}
+for m, eb, me, a, f, i in SATIR['fiil']:
+    yildiz = m.endswith('*'); m = m.rstrip('*'); T = turet['gunluk']; b1, b3, bk = MAZI[m]; r_ = ref(a); G_, P_ = gelecek(me), gecmis(me); O_, og = olumsuz(me); yi = f'{O_}m{og}y{dar(og)}'
+    gm = G_[:-1] + 'ğ' + dar(G_) + 'm'; sr = f'سَ{r_}' if r_[0] == 'أ' else f'سَآ{r_[1:]}'
+    T += [[buyuk(f'{m} zorundayım.'), f'عَلَيَّ أَنْ {a}.', f'مجبورم {f}.', f'I must {i}.'], [buyuk(f'{yi} unuttum.'), f'نَسِيتُ أَنْ {a}.', f'یادم رفت {f}.', f'I forgot to {i}.'],
+          [f'Dün {P_}m.', f'{b1} أَمْسِ.', f'دیروز {fmazi(f, "م")}.', f'I {ipast(i)} yesterday.'], [f'Yarın {gm}.', f'{sr} غَدًا.', f'فردا {fsimdi(f, "م")}.', f'I will {i} tomorrow.']]
+    if m in SEVILEN: T.append([buyuk(f'{yi} seviyorum.'), f'أُحِبُّ أَنْ {a}.', f'دوست دارم {f}.', f'I like to {i}.'])
+    if m.startswith(BENIM): continue
+    bz = ref(sahis(a, 'ن')); sz = ref(sahis(a, 'ت')); w1, _, rest = b1.partition(' '); k2 = ' ' + rest if rest else ''; kb, kf = kokler_(me); kf = YUM.get(kf, kf); g1 = gen(kf)
+    ist = kb + ('yiy' if kf == 'ye' else kf + ('y' if kf[-1] in UNLU else '')) + g1 + 'l' + dar(g1) + 'm'; G2 = G_[:-1] + 'ğ' + dar(G_) + 'z'
+    T += [[f'Hadi {ist}.', f'هَيَّا {bz}.', f'بیایید {fsahis(f, "یم")}.', f"Let's {i}."], [buyuk(f'{O_}m{dar(O_)}yoruz.'), f'لَا {bz}.', f'{fsimdi(f, "یم", True)}.', f'We are not {iing(i)}.'],
+          [buyuk(f'{O_}m{og}y{og}c{og}ğ{dar(og)}z.'), f'لَنْ {sahis(a, "ن")}.', f'{fsimdi(f, "یم", True)}.', f"We won't {i}."],
+          [f'Ne zaman {G_}s{dar(G_)}n{dar(G_)}z?', f'مَتَى سَ{sz}؟', f'کی {fsimdi(f, "ید")}؟', f'When will you {i}?'], [f'Ne zaman {G2}?', f'مَتَى سَ{bz}؟', f'کی {fsimdi(f, "یم")}؟', f'When will we {i}?']]
+    if yildiz: T.append([f'Nerede {P_}n{dar(P_)}z?', f'أَيْنَ {w1[:-1]}\u064e{k2}؟', f'کجا {fmazi(f, "ید")}؟', f'Where did you {i}?'])
+    for t, c, aa, af, ai in AD.values():
+        if m == 'tıraş olmak' and c == 'k': continue
+        turet['ailezaman'] += [[f'{t} dün {P_}.', f'{aa} {b3 if c == "e" else bk} أَمْسِ.', f'{af} دیروز {fmazi(f, "")}.', f'My {ai} {ipast(i)} yesterday.'],
+                               [f'{t} yarın {G_}.', f'{aa} سَ{ref(sahis(a, "ي" if c == "e" else "ت"))} غَدًا.', f'{af} فردا {fsimdi(f, "د")}.', f'My {ai} will {i} tomorrow.']]
+YIYECEK = YENIR | set('Su Çay Kahve Süt Ekmek Çorba Salata Meyve Yumurta Tuz Şeker Yoğurt Kebap Çikolata Safran Zeytinyağı Sirke Reçel Karabiber Maydanoz Buz Pizza Kek Limonata'.split()) | {'Yer fıstığı', 'Kuru incir', 'Maden suyu', 'Meyve suyu'}
+KATKI = set('Tuz Şeker Süt Buz Soğan Sarımsak Biber Karabiber Limon Nane Tarçın Zencefil Peynir Et Domates Salatalık Havuç Maydanoz Yumurta Baharat Tereyağı Bal Zeytin'.split())
+YON = {'Nohut': 'nohuda', 'Armut': 'armuda', 'Yoğurt': 'yoğurda', 'Kebap': 'kebaba', 'Havuç': 'havuca', 'Et': 'ete', 'Süt': 'süte', 'Kek': 'keke', 'Zeytinyağı': 'zeytinyağına', 'Tereyağı': 'tereyağına'}
+def yonelme(t):
+    k = ic(t); g1 = gen(k)
+    if t in YON: return YON[t]
+    if ' ' in k and k[-1] in 'ıiuü': return k + 'n' + g1
+    return k[:-1] + 'ğ' + g1 if k[-1] == 'k' else k + ('y' if k[-1] in UNLU else '') + g1
+for t, a, f, i in SATIR['şey']:
+    k = ic(t); T = turet['esya2']; tek = i.startswith(('a ', 'an ')); y = re.sub(r'^an? ', '', i); yalniz = '~' not in a and '*' in a; di = a.endswith('ة*')
+    T += [[f'Bende {k} var.', f'عِنْدِي {ten(a, 0)}.', f'من {f} دارم.', f'I have {i}.'], [f'Bende {k} yok.', f'لَيْسَ عِنْدِي {ten(a, 0)}.', f'من {f} ندارم.', f"I don't have {i}."],
+          [buyuk(f'{k} almayı unuttum.'), f'نَسِيتُ أَنْ أَشْتَرِيَ {ten(a, 1)}.', f'یادم رفت {f} بخرم.', f'I forgot to buy {i}.']]
+    if yalniz: T.append([f'{t} nerede satılıyor?', f'أَيْنَ {"تُبَاعُ" if di or t == "Çiçek" else "يُبَاعُ"} {belirli(a)}؟', f'{f} کجا فروخته می‌شود؟', f'Where {"are" if cogul(i) else "is"} {y if cogul(i) or not tek else i} sold?'])
+    if yalniz and tek: T.append([f'Başka bir {k} istiyorum.', f'أُرِيدُ {ten(a, 1)} {"أُخْرَى" if di else "آخَرَ"}.', f'یک {f} دیگر می‌خواهم.', f'I want another {y}.'])
+    if t in YIYECEK and yalniz:
+        bn = belirli(a)[:-1]; T = turet['yemek2']
+        T.append([f'Biraz {k} istiyorum.', f'أُرِيدُ قَلِيلًا مِنَ {bn}\u0650.', f'کمی {f} می‌خواهم.', f'I want some {i}.'])
+        if t not in ('Buz', 'Un', 'Tuz'): T += [[f'{t} seviyorum.', f'أُحِبُّ {bn}\u064e.', f'{f} دوست دارم.', f'I like {i}.'], [f'{t} sevmiyorum.', f'لَا أُحِبُّ {bn}\u064e.', f'{f} دوست ندارم.', f"I don't like {i}."]]
+        if t not in ('Su', 'Buz', 'Tuz', 'Kek', 'Çorba', 'Salata'): T.append([buyuk(f'{yonelme(t)} alerjim var.'), f'عِنْدِي حَسَاسِيَّةٌ مِنَ {bn}\u0650.', f'به {f} حساسیت دارم.', f'I am allergic to {i}.'])
+    if t in KATKI:
+        s1 = dar(k); T = turet['yemek2']; T += [[f'{"Tereyağ" if t == "Tereyağı" else t}s{s1}z olsun.', f'بِدُونِ {ten(a, 2)} مِنْ فَضْلِكَ.', f'بدون {f} باشد.', f'Without {i}, please.'], [f'İçinde {k} var mı?', f'هَلْ فِيهِ {ten(a, 0)}؟', f'توی آن {f} هست؟', f'{"Are" if cogul(i) else "Is"} there {i} in it?']]
+YANINDA = {'Merdiven', 'Kapı', 'Çıkış', 'Giriş', 'Köprü', 'Göl', 'Deniz', 'Sahil', 'Kâbe', 'Asansör', 'Resepsiyon', 'Durak', 'Otobüs durağı', 'Taksi durağı', 'Pasaport kontrolü', 'Bilet gişesi', 'Uhud Dağı', 'Dağ', 'Nur Dağı', 'Sevr Dağı', 'Safa Tepesi', 'Merve Tepesi', 'Cemerat'}
+ENYAKIN = set('Otel Hastane Eczane Cami Market Lokanta Banka Fırın Müze Park Asansör Tuvalet Metro Köprü Çıkış Kütüphane Okul Çamaşırhane Kasap Kafeterya Durak Havuz Klinik Havaalanı Laboratuvar Köy'.split())
+for t, e, a, f, i in SATIR['yer']:
+    g = har(a, 2); T = turet['yer2']; min_ = 'مِنَ ' if g.startswith('ال') else 'مِنْ '; fi = 'عِنْدَ ' if t in YANINDA else 'فِي '; cog = i == 'the stairs'
+    T += [[f'{hal(t, e, "n")} geliyorum.', f'أَنَا قَادِمٌ {min_}{g}.', f'از {f} می‌آیم.', f'I am coming from {i}.'], [f'{hal(t, e, "")}yım.' if e[-1] == 'a' else f'{hal(t, e, "")}yim.', f'أَنَا {fi}{g}.', f'من {"کنار" if t in YANINDA else "در"} {f} هستم.', f'I am at {i}.'],
+          [f'{hal(t, e, "")} buluşalım.', f'لِنَلْتَقِ {fi}{g}.', f'{"کنار" if t in YANINDA else "در"} {f} همدیگر را ببینیم.', f"Let's meet at {i}."],
+          [f'{t} hangi tarafta?', f'فِي أَيِّ اتِّجَاهٍ {har(a, 0)}؟', f'{f} کدام طرف است؟', f'Which way {"are" if cog else "is"} {i}?']]
+    if t not in ICERI: T.append([f'{e} taksi ne kadar?', f'كَمْ أُجْرَةُ السَّيَّارَةِ إِلَى {g}؟', f'تاکسی تا {f} چند است؟', f'How much is a taxi to {i}?'])
+    if t in ENYAKIN and (a.startswith('ال') and ' ' not in a or a == 'المُسْتَشْفَى'):
+        x = re.sub('^(.)\u0651', r'\1', a[2:]); x = 'مُسْتَشْفًى' if t == 'Hastane' else 'مَقْهًى' if t == 'Kafeterya' else x if '*' not in x else ten(x, 2)
+        T.append([f'En yakın {kucuk(t)} nerede?', f'أَيْنَ أَقْرَبُ {x}؟', f'نزدیک‌ترین {f} کجاست؟', f'Where is the nearest {i[4:]}?'])
 
 for g in turet:
     y = []
