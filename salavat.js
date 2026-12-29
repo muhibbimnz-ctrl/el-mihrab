@@ -254,7 +254,7 @@
  function izle(){if(!document.getElementById('home'))return;var mo=new MutationObserver(donBak);
   ['home','namaz','izle'].forEach(function(i){var e=document.getElementById(i);if(e)mo.observe(e,{attributes:true,attributeFilter:['class']})})}
  window.ezanEkrani=function(){kur(true)};
- function basla(){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',izle);else izle();if(ilk){if(!donus&&window.girisSalavat)girisSalavat();kur()}
+ function basla(){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',izle);else izle();if(ilk)kur();
   addEventListener('pageshow',function(e){try{if(!e.persisted)return;if(sessionStorage.getItem('mihrab.eveDon'))sessionStorage.removeItem(DON);else if(!document.getElementById('slv')&&sessionStorage.getItem(DON)==='1'){if(window.showHome)showHome();donBak()}}catch(x){}})}
  if(document.body)basla();else document.addEventListener('DOMContentLoaded',basla);
 })();
