@@ -23,10 +23,10 @@
  window.mihrabMasaustu=MAS;
  /* DON işareti ekran AÇIKKEN de durur: sayfa kendiliğinden yenilenirse (yeni sürüm, telefonun belleği boşaltması) yine bu ekran gelir;
     el-Mihrâb'a yalnız "Gir" düğmesiyle geçilir. Alt menüdeki "Ana Sayfa" (mihrab.eveDon) açık bir istek olduğundan işareti siler. */
- var DON='mihrab.slvDon',ilk=false;
+ var DON='mihrab.slvDon',ilk=false,donus=false; /* donus: bir bölümden geri gelindi; ekran belirmeden, doğrudan gelir */
  try{if(sessionStorage.getItem('mihrab.eveDon'))sessionStorage.removeItem(DON)}catch(e){}
  if(MAS)try{sessionStorage.removeItem(DON)}catch(e){}
- else try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash||location.hash==='#namaz'){if(location.hash)history.replaceState(null,'',location.pathname);sessionStorage.setItem('mihrab.scr','home');ilk=true}}
+ else try{if(sessionStorage.getItem(DON)==='1'){if(!location.hash||location.hash==='#namaz'){if(location.hash)history.replaceState(null,'',location.pathname);sessionStorage.setItem('mihrab.scr','home');ilk=donus=true}}
   else if(!(location.hash||location.search.indexOf('dirase=')>=0||sessionStorage.getItem('mihrab.salavat'))){var r=document.referrer;if(!(r&&r.indexOf(location.origin)===0))ilk=true}
   if(ilk)sessionStorage.setItem('mihrab.salavat','1')}catch(e){}
  function donIsaret(){try{sessionStorage.setItem(DON,'1')}catch(e){}}
@@ -159,7 +159,7 @@
    '<div class="e-hi"></div><div class="e-pl"></div><div class="e-ara"></div>'+
    '<button class="e-git" type="button">'+(ic?'Geri dön':'El-Mihrâb’a Gir')+'</button></div>'+
    '<div class="e-mw" aria-hidden="true"><div class="e-mp" role="dialog" aria-label="Hızlı erişim"></div></div>';
-  document.documentElement.classList.add('slv-acik');document.body.appendChild(d);requestAnimationFrame(function(){d.classList.add('ac')});
+  document.documentElement.classList.add('slv-acik');if(donus){d.style.transition='none';d.classList.add('ac')}document.body.appendChild(d);if(donus)setTimeout(function(){d.style.transition=''},60);else requestAnimationFrame(function(){d.classList.add('ac')});donus=false;
   var hi=d.querySelector('.e-hi'),pl=d.querySelector('.e-pl'),yb=d.querySelector('.e-sc b'),zl=d.querySelector('.e-zl'),gc=d.querySelector('.e-gc'),tm=0,imza='',bosN=0;
   /* Pencereler (yerler, ayarlar, bildirimler) bu ekranın üstünde açılır; kapanınca ekran tazelenir */
   function yenile(){if(!d.isConnected)return;loc=J('mihrab.loc');st=J('mihrab.pt2');imza='';dugmeler();ciz()}
@@ -250,7 +250,7 @@
  function donBak(){try{if(sessionStorage.getItem(DON)!=='1'||document.getElementById('slv'))return;
    var acik=function(i){var e=document.getElementById(i);return e&&!e.classList.contains('hide')};
    if(acik('izle')||document.getElementById('zm'))return;
-   if(acik('home'))kur();else if(acik('namaz'))kur(true)}catch(e){}}
+   donus=true;if(acik('home'))kur();else if(acik('namaz'))kur(true);donus=false}catch(e){}}
  function izle(){if(!document.getElementById('home'))return;var mo=new MutationObserver(donBak);
   ['home','namaz','izle'].forEach(function(i){var e=document.getElementById(i);if(e)mo.observe(e,{attributes:true,attributeFilter:['class']})})}
  window.ezanEkrani=function(){kur(true)};
