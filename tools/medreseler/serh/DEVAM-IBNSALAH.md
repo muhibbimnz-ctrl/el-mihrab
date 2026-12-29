@@ -3,7 +3,7 @@
 Asıl adı Ma‘rifetü envâ‘i ilmi'l-hadîs; Ebû Amr İbnü's-Salâh eş-Şehrezûrî, ö. 643/1245. Kitap yarımken yayınlanmaz; bitince onay sormadan `main`e yayınlanır.
 
 ## Durum
-- Yazılan ünite: 1–27 / 184. Metin kurulu (harekeli Itr), araçlar hazır. Sıradaki: 28.
+- Yazılan ünite: 1–32 / 184. Metin kurulu (harekeli Itr), araçlar hazır. Sıradaki: 33.
 - Kitap bitince: iki okuma, gerçek mukaddime, PDF, kayıt, yayın (komuttaki sırayla).
 
 ## Yeni oturumda
