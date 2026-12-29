@@ -1,0 +1,13 @@
+# el-Mihrâb Cloudflare Pages ayarı. Bu dosya varken panelde Bindings düzenlenmez; bağlantılar buradan okunur.
+# functions/ şu bağlantıları kullanır: VAKIT_DB (D1), AI (Workers AI: Tercüman çevirisi ve fetva asistanı).
+name = "el-mihrab"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "VAKIT_DB"
+database_name = "el-mihrab-vakit"
+database_id = "ec41340a-96b8-4d54-8cc8-f4a1f3ca015b"
