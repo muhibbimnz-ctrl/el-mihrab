@@ -3,8 +3,9 @@
 Asıl adı Ma‘rifetü envâ‘i ilmi'l-hadîs; Ebû Amr İbnü's-Salâh eş-Şehrezûrî, ö. 643/1245. Kitap yarımken yayınlanmaz; bitince onay sormadan `main`e yayınlanır.
 
 ## Durum
-- Yazılan ünite: 1–184 / 184. Metin kurulu (harekeli Itr), araçlar hazır. Sıradaki: 185.
-- Kitap bitince: iki okuma, gerçek mukaddime, PDF, kayıt, yayın (komuttaki sırayla).
+- Yazılan ünite: 1–184 / 184. Kitap tamam.
+- İki okuma, mukaddime, PDF (iki cilt, 1684 sayfa) ve kayıt tamam; sw v1257 ile yayınlandı.
+- Hocaya sorulacaklar: `kaynak/ibnsalah-notlar.txt` sonunda.
 
 ## Yeni oturumda
 1. `export KAY=…/kay; mkdir -p $KAY; python3 tools/medreseler/kaynak/ibnsalah-ara.py indir` (OpenITI, harekesiz, sayfalı). shamela.ws erişimi varsa `ibnsalah-samila.py` harekeli Itr'ı ve Irâkī ile Bintü'ş-Şâtı' baskılarını indirir; kurulmuş harekeli metin `kaynak/ibnsalah.txt`tedir, yeniden indirmek şart değildir.
@@ -12,7 +13,7 @@ Asıl adı Ma‘rifetü envâ‘i ilmi'l-hadîs; Ebû Amr İbnü's-Salâh eş-Ş
 3. Ünite `kaynak/ibnsalah-unite/NNN.txt`; biçim `ibnsalah-kur.py` başında, örnek 013. Dipnot aynı `bs:` içinde `[[ira 48]]` diye tekrar edilir, yeni `bs:`te tam yazılır. `p:` parçası olmayan `bs:` açılmaz.
 4. Denetim: `ibnsalah-coz.py 16` (dipnotun sayfasını bulur ve doğrular), `ibnsalah-kur.py`, `ibnsalah-serh.py --fark`. Bulunmayan 0, hata 0 olmalı; tek `fark: 1` yazılmamış kalan metindir.
 5. Metin düzeltmesi `ibnsalah-duzelt.txt`ye yazılır, `ibnsalah-metin.py` ile kurulur; nüsha farkı `ibnsalah-fark.py`, notlar `ibnsalah-notlar.txt`.
-6. `ibnsalah-unite/00.txt` geçici mukaddimedir; asıl mukaddime kitap bitince yazılır.
+6. `ibnsalah-unite/00.txt` kitabın mukaddimesidir.
 
 ## Kaynak anahtarları
 itr (Itr), fah (Fahl–Hemîm), bin (Bintü'ş-Şâtı' ve altında Bulkīnî'nin Mehâsin'i), jk (OpenITI JK000537), ira (Irâkī), nuk (İbn Hacer), zer (Zerkeşî), ebn (Ebnâsî), mah (Bulkīnî'nin eklediği nev‘ler), tak (Takrîb), ted (Tedrîb), feth (Fethu'l-mugīs), nuz (Nüzhe).
