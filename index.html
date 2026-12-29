@@ -677,7 +677,7 @@ html.web #home #hKadem b,
 html.web #home #hDiller b,html.web #home #hDinle b,html.web #home #hSesli b{font-size:22px!important}
 @media (min-aspect-ratio:1/1){html.web #home .hmgrid{grid-template-columns:repeat(4,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important}html.web #home .hmgrid .tile svg{width:64px!important;height:52px!important}html.web #home .hmgrid .tile b{font-size:20px!important}html.web #home .hm-sub{font-size:13.5px!important}}
 }
-</style><link rel="stylesheet" href="mihrab-ui.css?v=19"><script src="mihrab-ui.js?v=19"></script><script src="giris.js?v=2"></script>
+</style><link rel="stylesheet" href="mihrab-ui.css?v=19"><script src="mihrab-ui.js?v=20"></script><script src="giris.js?v=3"></script>
 <link rel="stylesheet" href="genis.css?v=2"></head>
 <body>
 <header class="top">
@@ -1457,7 +1457,7 @@ let ovSus=false;addEventListener('popstate',e=>{if(ovSus){ovSus=false;e.stopImme
 /* Ezan vakti tek ekrandır: salavat.js'teki açılış ekranı (eski #vakit ekranı kaldırıldı) */
 function openVakit(){if(window.ezanEkrani)ezanEkrani()}
 function kuranAc(){if(set.okBicim==='mushaf')return openOkuma();const l=LS.get('beyan2.last',{s:1,a:1});hideScr();loadSurah(l.s||1,l.a>1?l.a:null)}
-const NA={kuran:()=>{girisSalavat();kuranAc()},tefsir:()=>{if(window.kuranDirase)window.kuranDirase();else kuranAc()},dinle:'dinle',ogren:'elifba',ezber:()=>openEzber(),hatim:'hatim',
+const NA={kuran:()=>girisSalavat(kuranAc),tefsir:()=>{if(window.kuranDirase)window.kuranDirase();else kuranAc()},dinle:'dinle',ogren:'elifba',ezber:()=>openEzber(),hatim:'hatim',
  vakit:openVakit,kible:'kible',ucaylar:'ucaylar',kaza:'kaza',cami:'cami',zikir:'zikir',zikirmatik:()=>{if(window.Zikirmatik)Zikirmatik.ac()},delail:'delail',nasihat:'nasihat',ozel:'ozel',hac:'hac',tercuman:'tercuman',zekat:()=>{location.href='hesaplar.html#zekat'},miras:()=>{location.href='hesaplar.html#miras'},canli:()=>izAc('canli'),hutbe:()=>izAc('hutbe'),hikaye:()=>izAc('hikaye'),sesli:'sesli',
  soru:'soru',fikih:()=>{location.href='fikih.html?ilmihal'},haber:'haber',cocuk:'cocuk',diller:'diller',farsca:'farsca',ingilizce:'ingilizce',encocuk:()=>{location.href='cocuk.html#en'},arcocuk:()=>{location.href='cocuk.html#ar'}};
 function nmMenu(){const G=$('#nmG');if(G.dataset.ok)return;G.dataset.ok=1;
@@ -2135,7 +2135,7 @@ function applyVars(){const R=document.documentElement;R.dataset.theme=set.theme;
   if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
   $('#ezX').innerHTML=icon('l');$('#ezPl').innerHTML=icon('p',22);
   $('.brand').style.cursor='pointer';$('.brand').onclick=showHome;$('.brand').title=trS('Ana sayfa');
-  $('#hNamaz').onclick=()=>{girisSalavat();openNamaz()};{const ih=$('#hIhtisas');if(ih)ih.onclick=()=>{location.href='ihtisas.html'}}{const kd=$('#hKadem');if(kd)kd.onclick=()=>{location.href='kadem.html'}}{const dl=$('#hDiller');if(dl)dl.onclick=()=>{location.href='diller.html'}}$('#hDinle').onclick=()=>{location.href='dinle.html'};{const sk=$('#hSesli');if(sk)sk.onclick=()=>{location.href='sesli.html'}}$('#hMedrese').onclick=()=>{location.href='medrese.html'};$('#nmX').innerHTML=icon('l');$('#nmX').onclick=showHome;
+  $('#hNamaz').onclick=()=>girisSalavat(openNamaz);{const ih=$('#hIhtisas');if(ih)ih.onclick=()=>{location.href='ihtisas.html'}}{const kd=$('#hKadem');if(kd)kd.onclick=()=>{location.href='kadem.html'}}{const dl=$('#hDiller');if(dl)dl.onclick=()=>{location.href='diller.html'}}$('#hDinle').onclick=()=>{location.href='dinle.html'};{const sk=$('#hSesli');if(sk)sk.onclick=()=>{location.href='sesli.html'}}$('#hMedrese').onclick=()=>{location.href='medrese.html'};$('#nmX').innerHTML=icon('l');$('#nmX').onclick=showHome;
   const kuranDirase=window.kuranDirase=()=>{const l=LS.get('beyan2.last',{s:1,a:1});hideScr();const r=LS.get('mihrab.rdSon',null),hd=r&&r.acik?r.n:l.a,hs=r&&r.acik?r.s:l.s;if(hs===st.s&&st.ay.length){render();const e=$('#a'+hd);e&&e.scrollIntoView({block:'center'})}else loadSurah(hs||1,hd>1?hd:null)};$('#hStudy').onclick=()=>{location.href='diraset.html'};if(new URLSearchParams(location.search).get('dirase')==='kuran'){history.replaceState(null,'',location.pathname);window.__drK=1};
   if($('#hList'))$('#hList').onclick=e=>{e.preventDefault();hideScr();openOv('ovS');surahList('s')};
   $('#hOff').onclick=e=>{e.preventDefault();offDownload(e.target,$('#hOffI'))};
