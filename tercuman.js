@@ -1,0 +1,119 @@
+/* el-Mihrâb Tercüman: iki pencereli karşılıklı konuşma (Türkçe ↔ Arapça / Farsça / İngilizce).
+   Çeviri yalnız kendi cümlelerimizden gelir (data/tercuman, üreten tools/tercuman/derle.py); dış çeviri servisi yoktur.
+   Söylenen cümle listede aynen varsa hemen okunur; yoksa en yakınları konuşanın kendi dilinde gösterilir, seçilen okunur. Seçilmeden hiçbir şey okunmaz.
+   ?d=ar|fa|en dil · ?p Diller'den açılan pratik (dil sabit, pencereler aynı yöne bakar) */
+(function(){'use strict';
+var P=new URLSearchParams(location.search),PR=P.has('p'),SURUM=1;
+var DIL={tr:{ad:'Türkçe',kod:'tr-TR',yer:'Mikrofona dokun, konuş',dinle:'Dinliyorum…',bunu:'Bunu mu demek istediniz?',yok:'Bu cümle listemizde yok. Daha kısa söyleyin ya da Cümleler’den seçin.',yaz:'Yaz',gir:'Cümleyi yazın',cum:'Cümleler',tek:'Tekrar oku',kon:'Konuş',dur:'Durdur',duy:'Ses anlaşılmadı, bir daha deneyin.',izin:'Mikrofon izni verilmedi. Yazarak da kullanabilirsiniz.',cihaz:'Bu tarayıcı konuşmayı yazıya çeviremiyor. Yazarak kullanın.',ag:'Konuşmayı anlamak için internet gerekli.'},
+ ar:{ad:'العربية',tr:'Arapça',kod:'ar-SA',yer:'اِلْمَسِ المِيكرُوفُونَ وَتَكَلَّمْ',dinle:'أستمع…',bunu:'هل تقصد هذا؟',yok:'هذه الجملة غير موجودة. قل جملة أقصر أو اختر من الجمل.',yaz:'اكتب',gir:'اكتب الجملة',cum:'الجمل',tek:'أعد القراءة',kon:'تكلم',dur:'توقف',duy:'لم أسمع جيدًا، حاول مرة أخرى.',izin:'لا يوجد إذن للميكروفون. يمكنك الكتابة.',cihaz:'هذا المتصفح لا يدعم التعرف على الكلام. استخدم الكتابة.',ag:'يلزم الاتصال بالإنترنت.'},
+ fa:{ad:'فارسی',tr:'Farsça',kod:'fa-IR',yer:'میکروفون را لمس کنید و صحبت کنید',dinle:'گوش می‌دهم…',bunu:'منظورتان این است؟',yok:'این جمله در فهرست نیست. کوتاه‌تر بگویید یا از جمله‌ها انتخاب کنید.',yaz:'بنویسید',gir:'جمله را بنویسید',cum:'جمله‌ها',tek:'دوباره بخوان',kon:'صحبت',dur:'توقف',duy:'صدا واضح نبود، دوباره امتحان کنید.',izin:'اجازهٔ میکروفون داده نشد. می‌توانید بنویسید.',cihaz:'این مرورگر گفتار را تشخیص نمی‌دهد. بنویسید.',ag:'اینترنت لازم است.'},
+ en:{ad:'English',tr:'İngilizce',kod:'en-US',yer:'Tap the microphone and speak',dinle:'Listening…',bunu:'Did you mean this?',yok:'This sentence is not in our list. Say it shorter or pick one from Sentences.',yaz:'Type',gir:'Type the sentence',cum:'Sentences',tek:'Read again',kon:'Speak',dur:'Stop',duy:'I couldn’t hear that, please try again.',izin:'Microphone permission was not given. You can type instead.',cihaz:'This browser cannot recognise speech. Please type.',ag:'An internet connection is needed.'}};
+var d=P.get('d');if(!/^(ar|fa|en)$/.test(d||''))d=LS.get('mihrab.terc',{}).d;if(!/^(ar|fa|en)$/.test(d||''))d='ar';
+var IK={mik:'<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6"/></svg>',dur:'<svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>',ses:'<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.6 7.6 0 0 1 0 11"/></svg>'};
+
+/* ---- Cümle arama ---- */
+var V={},rakam=function(s){return s.replace(/[٠-٩]/g,function(c){return c.charCodeAt(0)-1632}).replace(/[۰-۹]/g,function(c){return c.charCodeAt(0)-1776})};
+var DOLGU={tr:'lütfen acaba efendim pardon affedersiniz şey',ar:'من فضلك لو سمحت يا اخي',fa:'لطفا ببخشيد اقا خانم',en:'please excuse me sir madam'};
+function yalin(s,l){s=rakam(String(s));
+ if(l==='tr')s=s.toLocaleLowerCase('tr').replace(/â/g,'a').replace(/î/g,'i').replace(/û/g,'u').replace(/(\d)['’]\S+/g,'$1').replace(/['’‘]/g,'');
+ else if(l==='en')s=s.toLowerCase().replace(/[’‘]/g,"'").replace(/\bcan't\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ll\b/g,' will').replace(/'ve\b/g,' have').replace(/\b(what|where|it|that|how|who|there|here)'s\b/g,'$1 is').replace(/cannot/g,'can not').replace(/colour/g,'color').replace(/'/g,'');
+ else s=s.replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىی]/g,'ي').replace(/ک/g,'ك').replace(/[ةۀ]/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ء/g,'').replace(/\u200c/g,'');
+ s=s.replace(/[^\p{L}\p{N}{} ]/gu,' ').replace(/\s+/g,' ').trim();
+ if(l==='ar')s=s.replace(/(\S{3})ا(?= |$)/g,'$1'); /* tenvin elifi: ريالا = ريال */
+ if(l==='fa')s=s.replace(/(^| )(ن?مي) (?=\S)/g,'$1$2');
+ return s}
+/* Halk ağzı: söylenen yaygın sözler listedeki karşılığına çevrilir (yalnız aramada) */
+var AGIZ={ar:{'وين':'اين','فين':'اين','رايح':'تذهب','ابغي':'اريد','ابي':'اريد','عاوز':'اريد','ايش':'ما','وش':'ما','تبغي':'تريد','فلوس':'نقود','مويه':'ماء','كويس':'بخير'},fa:{'چنده':'چند است','ميخوام':'ميخواهم','ميخواي':'ميخواهي','ميرين':'ميرويد','ميريد':'ميرويد','ميري':'ميروي','خوبين':'خوبيد','اينجاس':'اينجاست','نميدونم':'نميدانم','ميدونم':'ميدانم','ممنون':'متشكرم'}};
+function agiz(s,l){var A=AGIZ[l];return A?s.split(' ').map(function(w){return Object.prototype.hasOwnProperty.call(A,w)?yalin(A[w],l):w}).join(' '):s}
+function kok(w,l){if(/^\d|\{/.test(w))return w;if(l==='tr')return w.slice(0,5);if(l==='ar'){w=w.replace(/^(?:[وفبل](?=ال))?ال(?=..)/,'');return w.slice(0,5)}if(l==='en')return w.replace(/(ing|ed|es|s)$/,'').slice(0,6)||w;return w.slice(0,5)}
+function dolgusuz(s,l){(l==='ar'?['من فضلك','لو سمحت']:l==='en'?['excuse me']:[]).forEach(function(k){s=s.replace(k,' ')});
+ var D=DOLGU[l].split(' ');if(l==='ar'||l==='en')D=l==='ar'?['يا','اخي']:['please','sir','madam'];
+ var r=s.split(' ').filter(function(w){return w&&D.indexOf(w)<0}).join(' ');return r||s.trim()}
+function uclu(s){var o={},n=0;s=' '+s+' ';for(var i=0;i<s.length-2;i++){var k=s.substr(i,3);if(!o[k]){o[k]=1;n++}}return{o:o,n:n}}
+function dizin(L,l,y){ /* L: [[tr,x]], y: 0 Türkçe, 1 öteki dil */
+ var I={},T=L.map(function(c,i){var s=dolgusuz(yalin(c[y],l),l),k={};s.split(' ').forEach(function(w){k[kok(w,l)]=1});k=Object.keys(k);k.forEach(function(w){(I[w]=I[w]||[]).push(i)});return{s:s,k:k}});
+ return{T:T,I:I,N:L.length}}
+function yukle(l){if(V[l])return V[l];
+ return V[l]=fetch('data/tercuman/'+l+'.json?v='+SURUM).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+  var L=[];j.k.forEach(function(g){g[1].forEach(function(c){L.push(c)})});L=L.concat(j.s);var o={k:j.k,oz:L.length,L:L.concat(j.c),y:{}};return o}).catch(function(e){delete V[l];throw e})}
+function ara(o,metin,l){ /* l: söylenen dil */
+ var y=l==='tr'?0:1,D=o.y[l]||(o.y[l]=dizin(o.L,l,y)),q=dolgusuz(agiz(yalin(metin,l),l),l),say=(q.match(/\d+/g)||[]);if(!q)return{a:null,b:[]};
+ var qs=say.length?q.replace(/\d+/,'{n}'):q,ks={},agir=function(w){return Math.log(1+D.N/((D.I[w]||[]).length||.5))};
+ qs.split(' ').forEach(function(w){ks[kok(w,l)]=1});ks=Object.keys(ks);
+ var top=0,P={};ks.forEach(function(w){var a=agir(w);top+=a;(D.I[w]||[]).forEach(function(i){P[i]=(P[i]||0)+a})});
+ var u=uclu(qs),S=[],doldur=function(i){var c=D.sonuc=[o.L[i][0],o.L[i][1]];return say.length?[c[0].replace('{n}',say[0]),c[1].replace('{n}',say[0])]:c};
+ for(var i in P){i=+i;var t=D.T[i],kn=t.s.indexOf('{n}')>=0;if(kn!==(say.length>0)&&(kn||P[i]<top*.5))continue;
+  if(!kn&&say.length&&say.some(function(n){return(' '+t.s+' ').indexOf(' '+n+' ')<0}))continue;
+  if(t.s===qs||t.s===q){if(!kn||say.length===1)return{a:doldur(i),b:[]}}
+  var tt=0;t.k.forEach(function(w){tt+=agir(w)});var f=2*P[i]/(top+tt);if(f<.3)continue;
+  var v=uclu(t.s),e=0;for(var k in u.o)if(v.o[k])e++;var dc=2*e/(u.n+v.n);S.push([.55*f+.45*dc+(i<o.oz?.07:0),i])}
+ S.sort(function(a,b){return b[0]-a[0]});var b=[],g={};
+ S.some(function(s){if(s[0]<.42||b.length>3)return true;if(s[0]<S[0][0]-.28)return true;var c=doldur(s[1]);if(!g[c[y]]){g[c[y]]=1;b.push(c)}return false});
+ return{a:null,b:b}}
+
+/* ---- Ses: önce telefonun kendi sesi, yoksa uygulamanın ses hattı (/api/ses, Arapça ve Farsça) ---- */
+var sy=window.speechSynthesis||null,AU=new Audio(),tok=0,SESSIZ='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+if(sy)try{sy.getVoices();sy.addEventListener('voiceschanged',function(){})}catch(e){}
+function sus(){tok++;AU.onerror=AU.onended=null;try{AU.pause()}catch(e){}if(sy)try{sy.cancel()}catch(e){}}
+function ac(){if(ac.ok)return;ac.ok=1;try{AU.src=SESSIZ;var p=AU.play();if(p)p.catch(function(){})}catch(e){}}
+function oku(metin,l){sus();var t=tok,ses=sy?(sy.getVoices()||[]).filter(function(v){return v.lang.toLowerCase().replace('_','-').indexOf(l)===0})[0]:null;
+ function cihaz(){if(t!==tok)return;if(!sy||(!ses&&(l==='ar'||l==='fa'))){toast('Ses şu an alınamadı');return}var u=new SpeechSynthesisUtterance(metin);u.lang=ses?ses.lang:DIL[l].kod;if(ses)u.voice=ses;u.rate=.92;sy.speak(u)}
+ if(ses||l==='tr'||l==='en'){cihaz();return}
+ AU.onerror=function(){if(t===tok)toast(navigator.onLine===false?'Ses için internet gerekli':'Ses şu an alınamadı')};
+ AU.src=(window.mihrabApi?window.mihrabApi+'/':'')+'api/ses?d='+l+'&v=m&t='+encodeURIComponent(metin);var p=AU.play();
+ if(p)p.catch(function(e){if(t===tok&&e&&e.name==='NotAllowedError')toast('Dinlemek için hoparlöre dokunun')})}
+
+/* ---- Ekran ---- */
+var K=$('#terc'),son=null,rec=null,yon=PR?false:LS.get('mihrab.terc',{}).yon!==0;
+function dilY(y){return y?d:'tr'}
+function pen(y){var l=dilY(y),D=DIL[l];return'<section class="pn '+(y?'kar':'ben')+'" data-y="'+y+'" lang="'+l+'" dir="'+(l==='ar'||l==='fa'?'rtl':'ltr')+'"><div class="et"><b>'+D.ad+'</b></div><div class="mt" aria-live="polite"></div>'+
+ '<form class="yz" hidden><input class="gir" enterkeyhint="go" autocomplete="off" maxlength="160" placeholder="'+esc(D.gir)+'" aria-label="'+esc(D.gir)+'"></form>'+
+ '<div class="al"><button type="button" class="kc" data-i="yaz">'+D.yaz+'</button><button type="button" class="mik" data-i="mik" aria-label="'+D.kon+'">'+IK.mik+'</button><button type="button" class="kc" data-i="cum">'+D.cum+'</button></div></section>'}
+function kutu(y){return $('.pn[data-y="'+y+'"]',K)}
+function ipucu(y,m,c){$('.mt',kutu(y)).innerHTML='<p class="ip'+(c?' '+c:'')+'">'+esc(m)+'</p>'}
+function ciz(){sus();recDur();son=null;K.innerHTML=pen(1)+pen(0);K.classList.toggle('ters',yon);
+ [0,1].forEach(function(y){ipucu(y,DIL[dilY(y)].yer)});
+ $$('.dl button').forEach(function(b){var o=b.dataset.d===d;b.classList.toggle('on',o);b.setAttribute('aria-pressed',o)});
+ $('#yon').setAttribute('aria-pressed',yon);yukle(d).catch(function(){ipucu(0,'Cümleler inemedi. İnternetinizi kontrol edip sayfayı yenileyin.')})}
+/* c: [tr,x]; y: söyleyen pencere */
+function goster(c,y){son={c:c,y:y};[0,1].forEach(function(p){var D=DIL[dilY(p)],m=$('.mt',kutu(p));
+  m.innerHTML='<p class="cm'+(c[p].length>60?' uz':'')+'">'+esc(c[p])+'</p><button type="button" class="tk" data-i="tek" aria-label="'+esc(D.tek)+'">'+IK.ses+'</button>'});
+ oku(c[1-y],dilY(1-y))}
+function coz(metin,y){metin=metin.trim();if(!metin)return;var l=dilY(y),D=DIL[l];
+ yukle(d).then(function(o){if(l!==dilY(y))return;var r=ara(o,metin,l);if(r.a)return goster(r.a,y);
+  if(son){son=null;ipucu(1-y,DIL[dilY(1-y)].yer)}var m=$('.mt',kutu(y));m._b=r.b;m.innerHTML='<p class="dy">“'+esc(metin)+'”</p>'+(r.b.length?'<p class="sr">'+D.bunu+'</p><div class="ad">'+r.b.map(function(c,i){return'<button type="button" data-i="sec" data-n="'+i+'">'+esc(c[y])+'</button>'}).join('')+'</div>':'<p class="ip">'+esc(D.yok)+'</p>')})
+ .catch(function(){ipucu(y,D.ag,'ht')})}
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function recDur(){if(rec){var r=rec;rec=null;r.onresult=r.onerror=r.onend=null;try{r.abort()}catch(e){}}$$('.mik',K).forEach(function(b){b.classList.remove('ac');b.innerHTML=IK.mik;b.setAttribute('aria-label',DIL[dilY(+b.closest('.pn').dataset.y)].kon)})}
+function konus(y){var D=DIL[dilY(y)],k=kutu(y),b=$('.mik',k);if(b.classList.contains('ac')){if(rec)try{rec.stop()}catch(e){}return}
+ recDur();sus();ac();if(!SR){ipucu(y,D.cihaz);yazAc(y);return}
+ var r=rec=new SR(),bul='',hata='';r.lang=D.kod;r.interimResults=true;r.maxAlternatives=1;r.continuous=false;
+ if(son){son=null;ipucu(1-y,DIL[dilY(1-y)].yer)} ipucu(y,D.dinle,'dn');b.classList.add('ac');b.innerHTML=IK.dur;b.setAttribute('aria-label',D.dur);
+ r.onresult=function(e){bul='';for(var i=0;i<e.results.length;i++)bul+=e.results[i][0].transcript;ipucu(y,bul,'dn')};
+ r.onerror=function(e){hata=e.error};
+ r.onend=function(){if(rec!==r)return;recDur();if(bul.trim())return coz(bul,y);
+  ipucu(y,hata==='not-allowed'||hata==='service-not-allowed'?D.izin:hata==='network'?D.ag:hata==='language-not-supported'?D.cihaz:D.duy)};
+ try{r.start()}catch(e){recDur();ipucu(y,D.cihaz)}}
+function yazAc(y){var f=$('.yz',kutu(y));f.hidden=!f.hidden;if(!f.hidden)$('input',f).focus()}
+K.addEventListener('submit',function(e){e.preventDefault();var k=e.target.closest('.pn'),i=$('input',e.target),v=i.value;if(!v.trim())return;ac();recDur();i.value='';i.blur();e.target.hidden=true;coz(v,+k.dataset.y)});
+K.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.closest('.pn'),y=+k.dataset.y,i=b.dataset.i;
+ if(i==='mik')konus(y);else if(i==='yaz'){recDur();yazAc(y)}else if(i==='cum'){recDur();sus();liste(y)}
+ else if(i==='tek'&&son){ac();recDur();oku(son.c[y],dilY(y))}else if(i==='sec'){ac();goster($('.mt',k)._b[+b.dataset.n],y)}});
+
+/* ---- Cümleler: konu konu, seçenin kendi dilinde ---- */
+var W=$('#clist'),acik=false;
+function liste(y){var l=dilY(y);yukle(d).then(function(o){W.className='cl'+(y&&yon?' ters':'');W.setAttribute('dir',l==='ar'||l==='fa'?'rtl':'ltr');W.lang=l;
+  W.innerHTML='<div class="cb"><b>'+DIL[l].cum+'</b><button type="button" data-x aria-label="Kapat">✕</button></div><div class="cg">'+o.k.map(function(g,gi){var L=g[1].map(function(c,i){return c[0].indexOf('{n}')<0?'<button type="button" data-g="'+gi+'" data-n="'+i+'">'+esc(c[y])+'</button>':''}).join('');return(y?'':'<h2>'+esc(g[0])+'</h2>')+'<div>'+L+'</div>'}).join('')+'</div>';
+  W.hidden=false;W._=[o,y];if(!acik){acik=true;history.pushState({cl:1},'')}$('[data-x]',W).focus()}).catch(function(){ipucu(y,DIL[l].ag,'ht')})}
+function kapat(geri){if(!acik)return;acik=false;W.hidden=true;if(!geri)history.back()}
+W.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.g){ac();goster(W._[0].k[+b.dataset.g][1][+b.dataset.n],W._[1])}kapat()});
+addEventListener('popstate',function(){kapat(true)});
+addEventListener('keydown',function(e){if(e.key==='Escape')kapat()});
+addEventListener('pagehide',function(){recDur();sus()});
+
+function sakla(){if(!PR)LS.set('mihrab.terc',{d:d,yon:yon?1:0})}
+$$('.dl button').forEach(function(b){b.onclick=function(){d=b.dataset.d;sakla();ciz()}});
+$('#yon').onclick=function(){yon=!yon;sakla();K.classList.toggle('ters',yon);this.setAttribute('aria-pressed',yon)};
+if(PR){$('.dl').hidden=true;$('#tb').textContent=DIL[d].tr+' – Türkçe';document.title=DIL[d].tr+' – Türkçe Konuşma | el-Mihrâb'}
+ciz();window.__terc={ara:ara,yukle:yukle};
+})();

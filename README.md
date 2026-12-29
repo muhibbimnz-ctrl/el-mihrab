@@ -6,6 +6,13 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Tercüman ve dil konuşması (29 Aralık 2026, sw v1240)
+- `tercuman.html`, `tercuman.js`: iki pencereli karşılıklı konuşma, Türkçe ile Arapça, Farsça, İngilizce. Giriş: Namaz ve Kur’an menüsü, ezan vakti ekranının menüsü, Diller’de her dilin sayfası (`?p&d=ar|fa|en`: dil sabit).
+- Dış çeviri servisi yoktur (sahibinin kararı): cümleler bizimdir. `tools/tercuman/kalip.txt` (elle yazılan yolculuk cümleleri), `kelime.txt` (kalıplara oturtulan kelimeler) ve ders/kelime ünitelerinin Türkçesi hazır cümleleri. Derleme: `python3 tools/tercuman/derle.py`; veri değişince `tercuman.js` > `SURUM` artırılır.
+- Aynen bulunan cümle hemen okunur; bulunmazsa en yakınları konuşanın dilinde sorulur, seçilmeden okunmaz.
+- Konuşma tanıma tarayıcınındır (Web Speech). `_headers` > `microphone=(self)` bunun için açıldı; gizlilik sayfasına bölüm eklendi. `kalip.txt` ve `kelime.txt` sahibinin gözden geçirmesini bekliyor: kontrol edilecek.
+- Test: `node tools/tercuman/tercuman-test.cjs`.
+
 ## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)
 - **Sayfaya `<meta http-equiv="Content-Security-Policy">` yazılmaz.** Chrome bu satırı görünce dosyaları önceden indirmeyi bırakıyor, betikler teker teker iniyordu (Medrese yavaş telefonda 4,2 sn). Kural `_headers`’ta; Medrese ve Safvet’in daha sıkı kuralı da orada, kendi adresinde. github.io’da `kalkan.js` > 15 koyar.
 - `404.html`: olmayan dosya artık 404 döner. Önceden ana sayfa (103 KB) 200 ile geliyordu; Kadem bunu her açılışta üç kez indiriyordu.

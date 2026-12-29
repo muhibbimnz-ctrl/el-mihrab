@@ -67,7 +67,7 @@
   return[{ad:'İşrak',z:g+M,c:n>=g+M&&n<o-M?'on':''},{ad:'İstivâ ker.',z:o-M,c:n>=o-M&&n<o?'ker':''},{ad:'İkindi ker.',z:a-M,c:n>=a-M&&n<a?'ker':''},{ad:'Teheccüd',z:th,c:n>=th&&n<im?'on':''}]}
 
  /* Hızlı erişim: anahtarlar index.html'deki Namaz menüsünün (NA) anahtarları; imsakiye bu ekranda açılır */
- var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hava','Hava Durumu'],['hatim','Hatim Takibi']]],
+ var MENU=[['Kur’an ve namaz',[['kuran','Kur’ân-ı Kerîm'],['dinle','Kur’an Dinle'],['kible','Kıble Pusulası'],['zikirmatik','Zikirmatik'],['zikir','Tesbihat · Zikir'],['kaza','Kaza Namazı'],['imsakiye','İmsakiye'],['dingun','Dinî Günler'],['hava','Hava Durumu'],['hatim','Hatim Takibi'],['tercuman','Tercüman']]],
   ['İzle · Dinle',[['hutbe','Hutbe'],['vaaz','Vaazlar'],['canli','Televizyon'],['sesli','Sesli Kitaplık']]],
   ['Gönül',[['ucaylar','Üç Aylar'],['delail','Delâil-i Hayrât'],['nasihat','Nasihatler'],['cami','Cami Bul']]]];
  var IKM='<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/>';

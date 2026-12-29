@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="kalkan.js"></script><script src="olay.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Tercüman | el-Mihrâb</title><meta name="description" content="İki pencereli karşılıklı konuşma: Türkçe ile Arapça, Farsça ve İngilizce arasında sesli cümleler."><link rel="canonical" href="https://el-mihrab.com/tercuman">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-yazi>
+<link rel="stylesheet" href="arac.css?v=1"><script src="arac.js?v=3"></script>
+<style>
+:root:not([data-theme=gece]){--bg:#F6F0E3;--paper:#FCF8EF;--ink:#25261F;--ink2:#4D4A3F;--muted:#6E6757;--acc:#1E5A44;--accS:#E3EDE5;--gold:#9A7433;--line:#E6D5AE;--line2:#D8BE86}
+[hidden]{display:none!important}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+.ust{flex:none}.ust h1{font-size:25px;min-width:0;overflow:hidden;text-overflow:ellipsis;margin:0;color:var(--ink);white-space:nowrap}
+#yon{flex:none;margin-left:auto;width:44px;height:44px;border:0;background:none;color:var(--ink2);border-radius:12px;cursor:pointer;display:grid;place-items:center}#yon[aria-pressed=true]{color:var(--acc);background:var(--accS)}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dl{flex:none;display:flex;gap:6px;margin:0 auto;padding:0 14px 8px;width:100%;max-width:720px}
+.dl button{flex:1;min-height:44px;border:1px solid var(--line2);border-radius:12px;background:none;color:var(--ink2);font-weight:600;cursor:pointer}.dl .on{background:var(--acc);border-color:var(--acc);color:#fff}[data-theme=gece] .dl .on{color:#0f1513}
+#terc{flex:1;min-height:0;width:100%;max-width:720px;padding:0 14px calc(14px + env(safe-area-inset-bottom,0px));display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.pn{min-height:0;display:flex;flex-direction:column;border-radius:20px;padding:12px 16px}
+.ben{background:var(--paper);border:1.5px solid var(--line2)}
+.kar{background:#1B5140;color:#FFF8E6;--ink:#FFF8E6;--ink2:#E4E6D3;--muted:#C9D3C2;--acc:#F0DDA8;--accS:rgba(255,255,255,.12);--line2:rgba(240,221,168,.5)}
+[data-theme=gece] .kar{background:#17372b}
+.ters .kar{transform:rotate(180deg)}
+.et{flex:none;font-size:15px;color:var(--muted)}
+.mt{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:4px 0}.mt>:first-child{margin-top:auto}.mt>:last-child{margin-bottom:auto}
+.mt p{margin:0}.ip{color:var(--muted);font-size:17px;line-height:1.5}.ip.dn{color:var(--ink);font-size:21px}
+.cm{font-size:27px;line-height:1.3;font-weight:600;color:var(--ink);overflow-wrap:anywhere}.cm.uz{font-size:22px}
+[lang=ar] .mt,[lang=ar] .gir,.cl[lang=ar] .cg,[lang=fa] .mt,[lang=fa] .gir,.cl[lang=fa] .cg{font-family:Amiri,serif}[lang=ar] .cm,[lang=fa] .cm{font-size:32px;line-height:1.6;font-weight:400}[lang=ar] .cm.uz,[lang=fa] .cm.uz{font-size:26px}
+.tk{width:48px;height:48px;flex:none;border:1px solid var(--line2);border-radius:50%;background:none;color:var(--acc);display:grid;place-items:center;cursor:pointer}
+.dy{font-size:16px;color:var(--muted)}.sr{font-size:15px;font-weight:600;color:var(--ink2)}
+.ad{width:100%;display:grid;gap:6px}.ad button,.cg button{min-height:46px;padding:8px 14px;border:1px solid var(--line2);border-radius:12px;background:none;color:var(--ink);font-size:17px;line-height:1.35;cursor:pointer;text-align:start;font-family:inherit}.ad button:active,.cg button:active{background:var(--accS)}
+.yz{flex:none;margin:0 0 6px}.yz .gir{min-height:44px}
+.al{flex:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.kc{min-height:46px;border:0;background:none;color:var(--acc);font-weight:600;font-size:16px;cursor:pointer}
+.mik{width:66px;height:66px;border:0;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;cursor:pointer}.mik svg{width:30px;height:30px}.kar .mik,[data-theme=gece] .mik{color:#12382b}
+.mik.ac{background:#A2391F;color:#fff!important}
+.toast{top:50%;bottom:auto}
+button:focus-visible,.gir:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.cl{position:fixed;inset:0;z-index:30;background:var(--bg);display:flex;flex-direction:column}.cl.ters{transform:rotate(180deg)}
+.cb{flex:none;display:flex;align-items:center;justify-content:space-between;width:100%;max-width:720px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top,0px)) 18px 6px;font-size:21px}.cb button{width:46px;height:46px;border:0;background:none;font-size:20px;color:var(--ink2);cursor:pointer}
+.cg{flex:1;overflow-y:auto;width:100%;max-width:720px;margin:0 auto;padding:0 18px 40px}.cg h2{font-size:18px;color:var(--gold);margin:20px 0 8px}.cg>div{display:grid;gap:6px;margin-bottom:14px}
+@media(max-height:680px){.pn{padding:8px 14px}.mik{width:56px;height:56px}.cm{font-size:22px}[lang=ar] .cm,[lang=fa] .cm{font-size:26px}}
+@media(orientation:landscape) and (max-height:520px){#terc{max-width:none;grid-template-rows:1fr;grid-template-columns:1fr 1fr}.ters .kar{transform:none}}
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
+<div class="ust"><a class="geri"></a><h1 id="tb">Tercüman</h1><button type="button" id="yon" aria-label="Üstteki pencereyi karşımdakine çevir" title="Üstteki pencereyi çevir"><svg viewBox="0 0 24 24"><path d="M7 20V5M3.5 8.5 7 5l3.5 3.5M17 4v15M13.5 15.5 17 19l3.5-3.5"/></svg></button></div>
+<div class="dl" role="group" aria-label="Karşıdakinin dili"><button type="button" data-d="ar">Arapça</button><button type="button" data-d="fa">Farsça</button><button type="button" data-d="en">İngilizce</button></div>
+<main id="terc"></main>
+<div class="cl" id="clist" role="dialog" aria-modal="true" aria-label="Cümleler" hidden></div>
+<script src="tercuman.js?v=1"></script>
+</body></html>
