@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 15 / 68.
+- Yazılan ünite: 18 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -42,9 +42,9 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 | 13. Aklın yeri: Allah’ı bilmenin vücûbu (Halebî 74–79) | 1341 | yazıldı |
 | 14. Aklı hüccet saymayanların delilleri ve cevapları (Halebî 79–82) | 882 | yazıldı |
 | 15. Sâni‘in varlığının birinci ve ikinci delili (Halebî 82–87) | 1267 | yazıldı |
-| 16. Âlemin hudûsu ve filozofların şüpheleri (Halebî 87–91) | 1173 |  |
-| 17. Sâni‘in varlığının üçüncü ve dördüncü delili (Halebî 91–94) | 931 |  |
-| 18. Vücûd zâtın aynıdır; cevher-i ferd ve heyûlâ (Halebî 94–98) | 1185 |  |
+| 16. Âlemin hudûsu ve filozofların şüpheleri (Halebî 87–91) | 1173 | yazıldı |
+| 17. Sâni‘in varlığının üçüncü ve dördüncü delili (Halebî 91–94) | 931 | yazıldı |
+| 18. Vücûd zâtın aynıdır; cevher-i ferd ve heyûlâ (Halebî 94–98) | 1185 | yazıldı |
 | 19. Allah’a iman ve Resûl’ü tasdik akılla vâciptir: birinci delil (Halebî 98–102) | 1137 |  |
 | 20. İkinci delil, hidayetin çeşitleri ve müşkil meselede yapılacak iş (Halebî 102–106) | 1241 |  |
 | 21. Allah’ın birliği; cisim, araz ve had olmaktan tenzih (Halebî 107–110) | 1056 |  |
