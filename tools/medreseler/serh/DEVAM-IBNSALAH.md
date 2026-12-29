@@ -6,6 +6,7 @@ Asıl adı Ma‘rifetü envâ‘i ilmi'l-hadîs; Ebû Amr İbnü's-Salâh eş-Ş
 - Yazılan ünite: 1–184 / 184. Kitap tamam.
 - İki okuma, mukaddime, PDF (iki cilt, 1684 sayfa) ve kayıt tamam; sw v1257 ile yayınlandı.
 - Hocaya sorulacaklar: `kaynak/ibnsalah-notlar.txt` sonunda.
+- Yayında aynı kayıt dala ve main’e birlikte gönderilmez: Cloudflare yalnız dalın önizlemesini yapabilir, main ayrı kayıtla gönderilir.
 
 ## Yeni oturumda
 1. `export KAY=…/kay; mkdir -p $KAY; python3 tools/medreseler/kaynak/ibnsalah-ara.py indir` (OpenITI, harekesiz, sayfalı). shamela.ws erişimi varsa `ibnsalah-samila.py` harekeli Itr'ı ve Irâkī ile Bintü'ş-Şâtı' baskılarını indirir; kurulmuş harekeli metin `kaynak/ibnsalah.txt`tedir, yeniden indirmek şart değildir.
