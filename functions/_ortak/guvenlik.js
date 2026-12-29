@@ -8,6 +8,7 @@ const SITELER = ['https://el-mihrab.com', 'https://www.el-mihrab.com', 'https://
 /* yontem: izinli yöntemler · dk: IP başına dakikada istek */
 export const KURAL = {
   fetva:    { yontem: ['GET', 'POST'], dk: 5 },
+  ceviri:   { yontem: ['GET', 'POST'], dk: 30 },
   bildirim: { yontem: ['GET', 'POST', 'DELETE'], dk: 10 },
   ses:      { yontem: ['GET'], dk: 60 },
   vahiy:    { yontem: ['GET'], dk: 60 },

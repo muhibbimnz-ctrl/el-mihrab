@@ -1,8 +1,8 @@
 /* Tercüman sınaması: node tools/tercuman/tercuman-test.cjs [resim klasörü] */
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), p = require('path'), R = p.resolve(__dirname, '../..'), G = process.argv[2];
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
-let kotu = 0; const bak = (a, k, e) => { if (!k) kotu++; console.log((k ? 'tamam ' : 'HATA  ') + a + (k ? '' : ' → ' + JSON.stringify(e))) };
-const s = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html'; const f = p.join(R, u); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': T[p.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r) });
+let kotu = 0, cevirVar = 0; const istek = []; const bak = (a, k, e) => { if (!k) kotu++; console.log((k ? 'tamam ' : 'HATA  ') + a + (k ? '' : ' → ' + JSON.stringify(e))) };
+const s = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html'; if (u === '/api/ceviri') { let g = ''; q.on('data', x => g += x).on('end', () => { const o = JSON.parse(g); istek.push(o); if (!cevirVar) { r.writeHead(503); return r.end('{}') } setTimeout(() => { r.writeHead(200, { 'content-type': 'application/json' }); r.end(JSON.stringify({ c: o.h === 'ar' ? 'ترجمة من الخادم' : 'sunucudan çeviri' })) }, 150) }); return } const f = p.join(R, u); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': T[p.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r) });
 s.listen(0, '127.0.0.1', async () => {
   const K = 'http://127.0.0.1:' + s.address().port + '/', b = await chromium.launch({ executablePath: process.env.CHROME || undefined }), c = await b.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, hasTouch: true, deviceScaleFactor: 2 });
   await c.route(u => u.hostname !== '127.0.0.1', r => r.abort());
@@ -12,6 +12,16 @@ s.listen(0, '127.0.0.1', async () => {
   const soyle = async (y, t) => { await w.evaluate(t => { window.__soz = t }, t); await w.click(`.pn[data-y="${y}"] .mik`); await w.waitForTimeout(700); await w.waitForFunction(y => !document.querySelector(`.pn[data-y="${y}"] .ip.dn`), y, { timeout: 15000 }) };
   const ac = async (k, i) => { if (await w.locator(`.${k} .dg`).isHidden()) await w.click(`.${k} [data-i=dig]`); await w.click(`.${k} [data-i=${i}]`) };
   const yazi = y => w.locator(`.pn[data-y="${y}"] .mt`).innerText();
+  /* sohbet görünümü (asıl ekran) ve sunucu çevirisi */
+  cevirVar = 1; await w.goto(K + 'tercuman.html'); await w.waitForTimeout(900); if (G) await w.screenshot({ path: G + '/s1.png' });
+  const bal = () => w.locator('.bl').allInnerTexts(), sb = async (y, t) => { await w.evaluate(t => { window.__soz = t }, t); await w.click(`.pn[data-y="${y}"] .mik`); await w.waitForTimeout(700); await w.waitForFunction(() => !document.querySelector('.can'), 0, { timeout: 15000 }) };
+  await sb(0, 'otel nerede'); bak('listedeki söz sunucuya gitmez', istek.length === 0 && (await bal())[0].includes('أَيْنَ الفُنْدُقُ'), await bal());
+  await sb(0, 'kuzenimin düğünü için halı bakıyorum'); bak('listede olmayan her söz çevrilir', (await bal())[1].includes('ترجمة من الخادم') && ses.some(x => x.includes('ترجمة')) && istek[0].k === 'tr' && istek[0].h === 'ar', [await bal(), istek]);
+  await sb(1, 'ما رأيك في هذا القماش الجميل'); bak('karşıdaki de çevrilir', (await bal())[2].includes('sunucudan çeviri') && (await w.locator('.bl').count()) === 3, await bal());
+  bak('ekranda cümle listesi yok', await w.locator('#clist').isHidden() && (await w.locator('.dg:visible').count()) === 0); if (G) await w.screenshot({ path: G + '/s2.png' });
+  const s1 = ses.length; await w.locator('.bl .tk').first().click(); await w.waitForTimeout(200); bak('balondan yeniden okunur', ses.length > s1 || await w.evaluate(() => !!(speechSynthesis.getVoices() || []).length), ses.length);
+  await w.setViewportSize({ width: 360, height: 600 }); await w.waitForTimeout(200); bak('sohbet küçük ekrana sığar', await w.evaluate(() => document.documentElement.scrollWidth <= innerWidth && document.querySelector('.ben .mik').getBoundingClientRect().bottom <= innerHeight)); if (G) await w.screenshot({ path: G + '/s3.png' }); await w.setViewportSize({ width: 390, height: 844 });
+  await w.click('#yon'); await w.waitForTimeout(300); bak('karşılıklı ekrana geçer', await w.locator('#terc.ters').count() === 1); cevirVar = 0;
   await w.goto(K + 'tercuman.html'); await w.waitForTimeout(900); if (G) await w.screenshot({ path: G + '/1.png' });
   await soyle(0, 'eczane nerede'); bak('tr→ar birebir', (await yazi(1)).includes('الصَّيْدَلِيَّةُ'), await yazi(1)); bak('Türkçe dinledi', await w.evaluate(() => __dil) === 'tr-TR'); bak('Arapça ses istendi', ses.some(x => x.includes('d=ar') && x.includes('الصَّيْدَلِيَّةُ')), ses); if (G) await w.screenshot({ path: G + '/2.png' });
   await soyle(1, '150 ريال'); bak('ar→tr sayı', (await yazi(0)).includes('150 riyal'), await yazi(0)); bak('Arapça dinledi', await w.evaluate(() => __dil) === 'ar-SA');
@@ -28,7 +38,7 @@ s.listen(0, '127.0.0.1', async () => {
   ms = await anlik([[50, 'otel nerede'], [400, 'otel nerede biliyor'], [700, 'otel nerede biliyor musunuz']]); bak('sözü yarıda kesmez', (await yazi(1)).includes('هَلْ تَعْرِفُ'), await yazi(1));
   ms = await anlik([[50, 'eczane nerede', 1, .9]]); bak('kesin sonuç beklemeden (' + ms + ' ms)', ms >= 0 && ms < 500, ms);
   ms = await anlik([[50, 'şu eczaneler nere', 1, .9, ['eczane nerede']]]); bak('öteki tahmin doğrudan alınır', (await yazi(0)).includes('Eczane nerede?'), await yazi(0));
-  ms = await anlik([[50, 'mavi kuşlar', 0]]); bak('listede olmayan yarım söz kesilmez', ms === -1 && (await yazi(0)).includes('mavi'), ms); await w.reload(); await w.waitForTimeout(900);
+  const soz0 = Date.now(); ms = await anlik([[50, 'mavi kuşlar', 0]]); bak('listede olmayan söz 1,2 saniyeden önce kesilmez', (await yazi(0)).includes('mavi') && Date.now() - soz0 > 1200, Date.now() - soz0); await w.reload(); await w.waitForTimeout(900);
   await ac('ben', 'cum'); await w.waitForTimeout(300); if (G) await w.screenshot({ path: G + '/4.png' }); await w.goBack(); await w.waitForTimeout(300); bak('geri tuşu listeyi kapatır', await w.locator('#clist').isHidden() && w.url().includes('tercuman'));
   await ac('kar', 'cum'); await w.waitForTimeout(200); await w.locator('#clist .cg button').nth(3).click(); await w.waitForTimeout(400); bak('listeden seçim', (await w.locator('.cm').count()) === 2);
   await ac('ben', 'yaz'); await w.fill('.ben .gir', 'Bu ne kadar?'); await w.press('.ben .gir', 'Enter'); await w.waitForTimeout(400); bak('yazarak', (await yazi(1)).includes('بِكَمْ'), await yazi(1));

@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { koru, hizSay, ipAnahtar, KURAL } from '../../functions/_ortak/guvenlik.js';
 import * as bildirim from '../../functions/api/bildirim.js';
 import * as fetva from '../../functions/api/fetva.js';
+import * as ceviri from '../../functions/api/ceviri.js';
 import * as vahiy from '../../functions/api/vahiy.js';
 import * as yarisma from '../../functions/api/yarisma.js';
 import * as halka from '../../functions/api/halka.js';
@@ -15,7 +16,7 @@ const D1 = { prepare(q) { const y = (v) => ({ bind: (...x) => y(x), run: async (
 let sonMesaj = null, aiSayisi = 0;
 const env = { VAKIT_DB: D1, AI: { run: async (m, o) => { aiSayisi++; sonMesaj = o.messages; return { response: 'cevap' }; } }, ASSETS: { fetch: async u => new Response(readFileSync(new URL('../..' + new URL(u).pathname, import.meta.url))) } };
 let hata = 0; const bak = (ad, olan, beklenen) => { const t = JSON.stringify(olan) === JSON.stringify(beklenen); if (!t) hata++; console.log((t ? 'tamam ' : 'BOZUK ') + ad + (t ? '' : ` → ${JSON.stringify(olan)}, beklenen ${JSON.stringify(beklenen)}`)); };
-const MOD = { bildirim, fetva, vahiy, yarisma, halka }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
+const MOD = { ceviri, bildirim, fetva, vahiy, yarisma, halka }; let ipNo = 0; const yeniIp = () => '10.0.' + (ipNo >> 8) + '.' + (ipNo++ & 255);
 function cagir(yol, { method = 'GET', govde, ip = yeniIp(), h = {} } = {}) {
   const request = new Request('https://el-mihrab.com/api/' + yol, { method, body: govde === undefined ? undefined : typeof govde === 'string' ? govde : JSON.stringify(govde), headers: { ...(govde !== undefined ? { 'Content-Type': 'application/json' } : {}), 'CF-Connecting-IP': ip, ...h } });
   const f = MOD[yol.split(/[?/]/)[0]], ad = 'onRequest' + method[0] + method.slice(1).toLowerCase();
@@ -52,6 +53,17 @@ bak('başka IP takılmaz', (await cagir('ses?t=a')).status, 200);
 bak('bir dakika sonra açılır', [hizSay('x', 1, 0), hizSay('x', 1, 59000), hizSay('x', 1, 60000)], [0, 1, 0]);
 const ip6 = a => ipAnahtar(new Request('https://x', { headers: { 'CF-Connecting-IP': a } }));
 bak('IPv6 aynı /64 tek sayılır', [ip6('2a02:ff0:1:2:aaaa::1') === ip6('2a02:0ff0:1:2:bbbb:c:d:e'), ip6('2a02:ff0:1:2::1') === ip6('2a02:ff0:1:3::1')], [true, false]);
+/* ceviri: sahte model */
+{ const asilAI = env.AI, sor = (o, x) => cagir('ceviri', { method: 'POST', govde: o, ...x }), G = { t: 'otel nerede', k: 'tr', h: 'ar' }, eskiHata = console.error; console.error = () => {}; let cagrilan = [];
+  const model = f => { cagrilan = []; env.AI = { run: async (m, o) => { cagrilan.push(m); return f(m, o); } }; };
+  model((m, o) => ({ response: '"أَيْنَ الفُنْدُقُ؟"\n' })); r = await sor(G); bak('çeviri', [r.status, (await r.json()).c, cagrilan.length], [200, 'أَيْنَ الفُنْدُقُ؟', 1]);
+  model(m => ({ response: m === ceviri.MODELLER[0] ? 'Sure! The translation is: where is the hotel' : 'أين الفندق؟' })); r = await sor(G); bak('yanlış yazıdaki çıktı alınmaz, sıradaki model', [(await r.json()).c, cagrilan.length], ['أين الفندق؟', 2]);
+  model(m => { if (m !== '@cf/meta/m2m100-1.2b') throw new Error('kalktı'); return { translated_text: 'أين الفندق؟' }; }); r = await sor(G); bak('modeller kalkarsa son yedek', (await r.json()).c, 'أين الفندق؟');
+  model(() => ({ response: '' })); bak('hiçbiri olmazsa 502', (await sor(G)).status, 502);
+  for (const [ad, o, d] of [['aynı dil', { ...G, h: 'tr' }, 400], ['bilinmeyen dil', { ...G, h: 'constructor' }, 400], ['boş', { ...G, t: ' ' }, 400], ['uzun', { ...G, t: 'a'.repeat(301) }, 413]]) bak('çeviri ret: ' + ad, (await sor(o)).status, d);
+  env.AI = undefined; bak('çeviri bağlantı yok', (await sor(G)).status, 503);
+  model(() => ({ response: 'أين' })); const ip = yeniIp(), hs = Date.now; let i = 0, sn; for (; i < 11; i++) { const t0 = hs() + i * 61000; Date.now = () => t0; for (let j = 0; j < 30; j++) sn = (await sor(G, { ip })).status; } Date.now = hs; bak('günlük kişi sınırı', sn, 429);
+  env.AI = asilAI; console.error = eskiHata; }
 /* bildirim */
 const FCM = 'https://fcm.googleapis.com/fcm/send/abc', Z = [Math.floor(Date.now() / 1000) + 3600];
 const b64u = b => Buffer.from(b).toString('base64url'), ANAH = { p256dh: b64u([4, ...Array(64).fill(7)]), auth: b64u(Array(16).fill(9)) }, BASKA = { ...ANAH, auth: b64u(Array(16).fill(1)) };
