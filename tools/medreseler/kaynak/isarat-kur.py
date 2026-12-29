@@ -18,6 +18,7 @@ def ky(key,an,yer):
     global ER
     k,p=key.split(' ',1);p0=p;B=yuk(k);p=p if p[0].isdigit() else '0';c=tuple(map(int,p.split('/'))) if '/' in p else (1,int(p));an=A.nz(an)
     if k=='tebo':c=(1,c[1]+(3 if c[1]<650 else 6))   # OCR metni PDF sayfasıyla dizilidir; dipnotta baskının sayfası yazılır
+    if c not in B and k in TEK and (0,c[1]) in B:c=(0,c[1])   # cildi yazılmamış tek ciltli dizgi
     if c not in B:print('SAYFA YOK',yer,key);ER+=1
     elif not an:print('anahtarsız',yer,key);ER+=1
     elif an not in B[c]:print('ANAHTAR YOK',yer,key,'|',an,'→',[f'{x[0]}/{x[1]}' for x in B if an in B[x]][:6]);ER+=1
@@ -41,7 +42,7 @@ def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, v
             if h or c in 'اآٱى':continue
             on=L[n-1] if n else ('','')
             if c=='و' and '\u064f' in on[1] or c=='ي' and '\u0650' in on[1]:continue
-            if c=='و' and '\u064d' in on[1] and n==len(L)-1:continue   # عَمْرٍو
+            if c=='و' and n==len(L)-1 and ('\u064d' in on[1] or '\u0650' in on[1] and on[0]=='ر'):continue   # عَمْرٍو، عَمْرِو
             if c=='ل' and n and n+1<len(L) and '\u0651' in L[n+1][1] and re.fullmatch('[وف]?لل',''.join(q[0] for q in L[:n+1])):continue   # لِلرَّ
             if c=='ل' and on[0] in('ا','ٱ') and n+1<len(L) and '\u0651' in L[n+1][1]:continue
             if c=='ل' and n+1<len(L) and L[n+1][0]=='ل' and '\u0651' in L[n+1][1]:continue

@@ -50,7 +50,11 @@ def duzelt(T):
             I=[i for i in I if ' '.join(x[0] for x in T[i:i+len(q)])==e.strip()] or I
         if len(I)!=1:print('DÜZELTME',no,'yer',len(I),l.strip());continue
         i=I[0];T[i:i+len(q)]=[[w,p,T[i][2] if n==0 else 0] for n,w in enumerate(y)]
-    return T
+    U=[]   # bitişik ve hemzesiz yazım: لابد، لاشك، يجئ
+    for t in T:
+        w=re.sub('^([«(]*)([وف]?)لا(بد|شك)(?![\u0621-\u064a])',r'\1\2لا \3',t[0]).replace('يجئ','يجيء').split(' ')
+        U+=[[x,t[1],t[2] if n==0 else 0] for n,x in enumerate(w)]
+    return U
 def plan(T):
     N=[nz(t[0]) for t in T];P=[]
     for l in open(C+'-plan.txt',encoding='utf8'):

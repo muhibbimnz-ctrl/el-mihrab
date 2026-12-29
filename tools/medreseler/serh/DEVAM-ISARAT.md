@@ -4,8 +4,10 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
-- Yazılan ünite: 1 / 68. **İlk ünite sahibine gösterildi, onayı bekleniyor.** Onay gelmeden 2. üniteye geçilmez; onaydan sonra kalan üniteler durmadan yazılır, ara rapor verilmez.
+- **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
+- Yazılan ünite: 5 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
+- **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
 
 ## Yeni oturumda
@@ -25,11 +27,11 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Plan (68 ünite)
 | Ünite | Kelime | Durum |
 |---|---|---|
-| 1. Şârihin hutbesi; İmâm-ı A‘zam’ın eserleri ve onlardan gelen rivayet (Halebî 18–25) | 1388 | yazıldı, onay bekliyor |
-| 2. Kitabın tertibi, hamd ve salât (Halebî 25–28) | 645 |  |
-| 3. Fıkh-ı ekber: ilmin tarifi, adı, şerefi ve mevzuu (Halebî 28–32) | 1182 |  |
-| 4. Kelâm ilmiyle meşgul olmanın hükmü ve yasaklama rivayetleri (Halebî 32–37) | 1438 |  |
-| 5. İlim ve cehil; hakkı bâtıldan ayırmamanın üç zararı (Halebî 37–42) | 1435 |  |
+| 1. Şârihin hutbesi; İmâm-ı A‘zam’ın eserleri ve onlardan gelen rivayet (Halebî 18–25) | 1388 | yazıldı |
+| 2. Kitabın tertibi, hamd ve salât (Halebî 25–28) | 645 | yazıldı |
+| 3. Fıkh-ı ekber: ilmin tarifi, adı, şerefi ve mevzuu (Halebî 28–32) | 1182 | yazıldı |
+| 4. Kelâm ilmiyle meşgul olmanın hükmü ve yasaklama rivayetleri (Halebî 32–37) | 1438 | yazıldı |
+| 5. İlim ve cehil; hakkı bâtıldan ayırmamanın üç zararı (Halebî 37–42) | 1435 | yazıldı |
 | 6. Ehl-i sünnet adı ve sünnete bağlılık (Halebî 42–47) | 1226 |  |
 | 7. Selefin kelâmı zemmetmesi ve yetmiş üç fırka hadisi (Halebî 47–53) | 1571 |  |
 | 8. Mâtürîdîlerle Eş‘arîler arasındaki elli mesele (Halebî 53–56) | 1036 |  |
