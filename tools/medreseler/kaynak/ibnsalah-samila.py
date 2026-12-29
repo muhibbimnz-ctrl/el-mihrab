@@ -1,6 +1,6 @@
 """shamela.ws sayfalarını harekeli indirir: ibnsalah-samila.py <kitap no> <ilk> <son> <çıktı.json>  (kalınan yerden sürer)
 çıktı: {şamile sayfası:[cilt,basılı sayfa,metin]}; paragraflar \\n, renkli sözler ⟦ ⟧ arasındadır. ‖ işaretinden sonrası sayfanın altıdır (Irâkī ve Bulkīnî şerhi orada). Metin depoya konmaz.
-ibnsalah: 22870 1 405 itr-h.json · 7581 1 470 ira-h.json · 29878 1 910 bin-h.json; sonra ibnsalah-samila.py cevir (ira.txt, bin.txt yazar)."""
+ibnsalah: 22870 1 405 itr-h.json · 7581 1 508 ira-h.json · 29878 1 910 bin-h.json; sonra ibnsalah-samila.py cevir (ira.txt, bin.txt yazar)."""
 import json,re,subprocess,sys,time,html,os
 from concurrent.futures import ThreadPoolExecutor
 if sys.argv[1]=='cevir':
