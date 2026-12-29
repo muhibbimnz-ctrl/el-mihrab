@@ -4,7 +4,7 @@
    Bağlantı yoksa 503 döner; uygulama kendi listesindeki en yakın cümleye düşer.
    Söz ve çevirisi kişiyle ilişkilendirilmez; yalnız aynı söz bir daha çevrilmesin diye Cloudflare önbelleğinde tutulur. */
 import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
-const GUN_KISI = 300, GUN_TOPLAM = 2500, EN_COK = 300;
+const GUN_KISI = 300, GUN_TOPLAM = 2500, EN_COK = 300, BEKLE = 3500; /* ms: model bu sürede cevap vermezse sıradakine geçilir */
 /* Ücretsiz günlük kota 10.000 nöron. Gemma 4 ile bir cümle yaklaşık 3 nöron tutar; düşünme kapalıdır, yoksa yavaşlar. */
 /* Sırayla denenir: biri kalkar ya da hata verirse sıradaki kullanılır. */
 export const MODELLER = ['@cf/google/gemma-4-26b-a4b-it', '@cf/mistralai/mistral-small-3.1-24b-instruct', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/m2m100-1.2b'];
@@ -39,16 +39,17 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (!Object.hasOwn(DIL, k) || !Object.hasOwn(DIL, h) || k === h) return cevap({ hata: 'dil' }, 400);
   if (!t) return cevap({ hata: 'bos' }, 400);
   if (t.length > EN_COK) return cevap({ hata: 'uzun' }, 413);
-  const anahtar = new Request(`${new URL(request.url).origin}/api/ceviri?s=1&k=${k}&h=${h}&t=${encodeURIComponent(t.toLowerCase())}`);
+  const anahtar = new Request(`${new URL(request.url).origin}/api/ceviri?s=1${g.m ?? ''}&k=${k}&h=${h}&t=${encodeURIComponent(t.toLowerCase())}`);
   const onb = typeof caches === 'undefined' ? null : caches.default;
   try { const e = onb && await onb.match(anahtar); if (e) return cevap(await e.json()); } catch (e) {}
   try {
     const bekle = await gunlukSay(env.VAKIT_DB, 'ceviri', ipAnahtar(request), GUN_KISI) || await gunlukSay(env.VAKIT_DB, 'ceviri', '', GUN_TOPLAM);
     if (bekle) return cokIstek(bekle);
   } catch (e) { console.error('ceviri sayaç', e); return cevap({ hata: 'ai-yok' }, 503); }
-  for (const model of MODELLER) {
+  /*GECICI*/const sec = Number.isInteger(g.m) && request.url.includes('.pages.dev') ? [['@cf/google/gemma-4-26b-a4b-it','@cf/mistralai/mistral-small-3.1-24b-instruct','@cf/meta/llama-3.3-70b-instruct-fp8-fast','@cf/meta/m2m100-1.2b','@cf/aisingapore/gemma-sea-lion-v4-27b-it','@cf/meta/llama-4-scout-17b-16e-instruct','@cf/qwen/qwen3-30b-a3b-fp8'][g.m]] : MODELLER, sure = Number.isInteger(g.m) ? 20000 : BEKLE;
+  for (const model of sec) {
     try {
-      const c = temizle(await cevir(env, model, t, k, h));
+      let z; const c = temizle(await Promise.race([cevir(env, model, t, k, h), new Promise((o, red) => { z = setTimeout(() => red(new Error('süre')), sure); })]).finally(() => clearTimeout(z)));
       if (!uygun(c, h, t)) { console.error('ceviri uygun değil', model); continue; }
       const o = { c, model };
       if (onb) waitUntil(onb.put(anahtar, new Response(JSON.stringify(o), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=2592000' } })));
