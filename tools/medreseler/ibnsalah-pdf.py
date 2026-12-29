@@ -127,7 +127,7 @@ for i,z in enumerate(Z):
         if o.get('or'):h.append(f'<div class="q{" rk"*RZ}"><b class="h">{ad_("or","Kur’an’dan")}</b>'+''.join(f'<div class="m"><span class="ar">{x[1]}</span><small>{SURE[int(x[0].split(":")[0])]} {x[0].replace(":","/")}{" · "+yz(x[2]) if x[2] not in("","-") else ""}</small></div>' for x in o['or'])+'</div>')
         if o.get('hd'):h.append(f'<div class="q{" rk"*RZ}"><b class="h">{ad_("hd","Hadisten")}</b>'+''.join(f'<div class="m"><span class="ar">{x[2]}</span><small>{HD.get(x[0],x[0])} {x[1]} · {yz(x[3])}</small></div>' for x in o['hd'])+'</div>')
         for t in o.get('tb',[]):h.append(f'<div class="q"><b class="h">{yz(t["b"])}</b>'+tab(t['t'])+'</div>')
-        if o.get('ky'):dn=min([int(q) for u in('k','kd','dk') for x in o.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',x)] or [0]);h.append(f'<div class="q{" kisa" if len(o["ky"])<9 else ""}{" rk ky"*RZ}"><b class="h">{ad_("ky","Dipnotlar" if dn else "Kaynak")}</b>'+''.join(f'<p class="not">{str(j+dn)+". " if dn else ""}<b>{yz(x[0])}</b>{": "+yz(x[1]) if x[1] else ""}</p>' for j,x in enumerate(o['ky']))+'</div>')
+        if o.get('ky'):dn=min([int(q) for u in('k','mh','ms','kd','dk') for x in o.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',x)] or [0]);h.append(f'<div class="q{" kisa" if len(o["ky"])<9 else ""}{" rk ky"*RZ}"><b class="h">{ad_("ky","Dipnotlar" if dn else "Kaynak")}</b>'+''.join(f'<p class="not">{str(j+dn)+". " if dn else ""}<b>{yz(x[0])}</b>{": "+yz(x[1]) if x[1] else ""}</p>' for j,x in enumerate(o['ky']))+'</div>')
         h.append(kut('Hocaya sor',o.get('kt',[]))+'</div>')
     h+=[orn(x) for x in z.get('om',[])]
     if z['oz']:h.append('<h3>Bölümün özeti</h3><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['oz'])+'</ul>')
