@@ -50,7 +50,7 @@ if __name__=='__main__':
         H=D[k];Z=H['Z'];i=bisect.bisect_left(Z,(a,0));j=bisect.bisect_left(Z,(b,0))
         if i>=len(Z):print('##',k,'YOK (kaynak burada bitmiş)');continue
         x=Z[i-1][1] if i and Z[i][0]-a>25 else Z[i][1];y=Z[j][1] if j<len(Z) else len(H['W'])
-        if SF and x<SD.get(k,0)<=y+1:x=SD[k]   # SON=<dosya>: önceki ünitede okunan yerden sonrası
+        if SF and k in SD and SD[k]<=y+1 and x-SD[k]<9000:x=SD[k]   # SON=<dosya>: önceki ünitede okunan yerden sonrası
         o=[];at=0;pg=None;top=0;son=y
         for q in range(x,y):
             if o:top+=len(o[-1])+1

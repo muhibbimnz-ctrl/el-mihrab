@@ -8,7 +8,7 @@ import sys,re,glob,importlib.util,os,json
 K='ibnsalah';KL=f'tools/medreseler/kaynak/{K}-unite/';AY=json.load(open(KL+'kaynak.json',encoding='utf8'))
 s=importlib.util.spec_from_file_location('a','tools/medreseler/kaynak/ibnsalah-ara.py');A=importlib.util.module_from_spec(s);s.loader.exec_module(A)
 KAY=AY['kaynak']
-nz0=A.nz;kat=lambda x:x.replace('ؤ','و').replace('ئ','ي');A.nz=lambda x:kat(nz0(x));SY={}   # ؤ=و, ئ=ي sayılır
+nz0=A.nz;kat=lambda x:' '.join(w for w in x.replace('ؤ','و').replace('ئ','ي').split() if len(w)>1);A.nz=lambda x:kat(nz0(x));SY={}   # ؤ=و, ئ=ي sayılır
 def yuk(k):
     if k not in SY:SY[k]={a:kat(b) for a,b in A.yukle(k).items()}
     return SY[k]
