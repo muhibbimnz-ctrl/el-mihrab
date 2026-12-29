@@ -13,6 +13,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Konuşma tanıma tarayıcınındır (Web Speech). `_headers` > `microphone=(self)` bunun için açıldı; gizlilik sayfasına bölüm eklendi. `kalip.txt` ve `kelime.txt` sahibinin gözden geçirmesini bekliyor: kontrol edilecek.
 - Genişletme (sw v1241): ders ve kelime ünitelerindeki diyalogların tamamı (`data/tercuman/diyalog-*.json`, Cümleler > Diyaloglar), alıştırma cümleleri ve tek kelimeler de aranır. Dizin parça parça kurulur.
 - OPUS-MT (Helsinki) modeline bakıldı, alınmadı: içinde hazır cümle yok, çeviriyi kendisi üretir; Türkçe→Arapça puanı düşük (BLEU 14,9).
+- sw v1242: `turet.txt` (fiil, aile, meslek, ülke, gün, renk, sıfat, vücut) ve genişletilen `kelime.txt`; kalıptan 3448 cümle, Cümleler’in altında kapalı başlıklarda durur. Hepsi kontrol edilecek.
 - Test: `node tools/tercuman/tercuman-test.cjs`.
 
 ## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)

@@ -3,7 +3,7 @@
    Söylenen cümle listede aynen varsa hemen okunur; yoksa en yakınları konuşanın kendi dilinde gösterilir, seçilen okunur. Seçilmeden hiçbir şey okunmaz.
    ?d=ar|fa|en dil · ?p Diller'den açılan pratik (dil sabit, pencereler aynı yöne bakar) */
 (function(){'use strict';
-var P=new URLSearchParams(location.search),PR=P.has('p'),SURUM=2;
+var P=new URLSearchParams(location.search),PR=P.has('p'),SURUM=3;
 var DIL={tr:{ad:'Türkçe',kod:'tr-TR',yer:'Mikrofona dokun, konuş',dinle:'Dinliyorum…',bunu:'Bunu mu demek istediniz?',yok:'Bu cümle listemizde yok. Daha kısa söyleyin ya da Cümleler’den seçin.',yaz:'Yaz',gir:'Cümleyi yazın',cum:'Cümleler',tek:'Tekrar oku',kon:'Konuş',dur:'Durdur',duy:'Ses anlaşılmadı, bir daha deneyin.',izin:'Mikrofon izni verilmedi. Yazarak da kullanabilirsiniz.',cihaz:'Bu tarayıcı konuşmayı yazıya çeviremiyor. Yazarak kullanın.',ag:'Konuşmayı anlamak için internet gerekli.'},
  ar:{ad:'العربية',tr:'Arapça',kod:'ar-SA',yer:'اِلْمَسِ المِيكرُوفُونَ وَتَكَلَّمْ',dinle:'أستمع…',bunu:'هل تقصد هذا؟',yok:'هذه الجملة غير موجودة. قل جملة أقصر أو اختر من الجمل.',yaz:'اكتب',gir:'اكتب الجملة',cum:'الجمل',tek:'أعد القراءة',kon:'تكلم',dur:'توقف',duy:'لم أسمع جيدًا، حاول مرة أخرى.',izin:'لا يوجد إذن للميكروفون. يمكنك الكتابة.',cihaz:'هذا المتصفح لا يدعم التعرف على الكلام. استخدم الكتابة.',ag:'يلزم الاتصال بالإنترنت.'},
  fa:{ad:'فارسی',tr:'Farsça',kod:'fa-IR',yer:'میکروفون را لمس کنید و صحبت کنید',dinle:'گوش می‌دهم…',bunu:'منظورتان این است؟',yok:'این جمله در فهرست نیست. کوتاه‌تر بگویید یا از جمله‌ها انتخاب کنید.',yaz:'بنویسید',gir:'جمله را بنویسید',cum:'جمله‌ها',tek:'دوباره بخوان',kon:'صحبت',dur:'توقف',duy:'صدا واضح نبود، دوباره امتحان کنید.',izin:'اجازهٔ میکروفون داده نشد. می‌توانید بنویسید.',cihaz:'این مرورگر گفتار را تشخیص نمی‌دهد. بنویسید.',ag:'اینترنت لازم است.'},
@@ -38,7 +38,7 @@ function dizin(L,l,y){var I={},T=[],i=0;
 function hazir(o,l){return o.y[l]||(o.y[l]=dizin(o.L,l,l==='tr'?0:1).then(function(D){o.D[l]=D;return D}))}
 function yukle(l){if(V[l])return V[l];
  return V[l]=fetch('data/tercuman/'+l+'.json?v='+SURUM).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
-  var L=[];j.k.forEach(function(g){g[1].forEach(function(c){L.push(c)})});L=L.concat(j.s);var o={k:j.k,oz:L.length,L:L.concat(j.c,j.w),y:{},D:{}};o.kl=o.L.length-j.w.length;setTimeout(function(){hazir(o,'tr').then(function(){hazir(o,l)})},300);return o}).catch(function(e){delete V[l];throw e})}
+  var L=[];j.k.forEach(function(g){g[1].forEach(function(c){L.push(c)})});j.s.forEach(function(g){g[1].forEach(function(c){L.push(c)})});var o={k:j.k.concat(j.s),acik:j.k.length,oz:L.length,L:L.concat(j.c,j.w),y:{},D:{}};o.kl=o.L.length-j.w.length;setTimeout(function(){hazir(o,'tr').then(function(){hazir(o,l)})},300);return o}).catch(function(e){delete V[l];throw e})}
 function ara(o,metin,l){ /* l: söylenen dil */
  var y=l==='tr'?0:1,D=o.D[l],q=dolgusuz(agiz(yalin(metin,l),l),l),say=(q.match(/\d+/g)||[]);if(!q)return{a:null,b:[]};
  var I=function(w){return Object.prototype.hasOwnProperty.call(D.I,w)?D.I[w]:[]},qs=say.length?q.replace(/\d+/,'{n}'):q,ks={},agir=function(w){return Math.log(1+D.N/((I(w)).length||.5))};
@@ -108,7 +108,7 @@ var W=$('#clist'),acik=0,DV={},SEV={e:'Başlangıç',a1:'A1',a2:'A2',b1:'B1',b2:
 function baslik(ad,geri){return'<div class="cb">'+(geri?'<button type="button" data-g2 aria-label="Diyaloglara dön">‹</button>':'')+'<b>'+esc(ad)+'</b><button type="button" data-x aria-label="Kapat">✕</button></div>'}
 function sekme(i){return'<div class="ct" role="group"><button type="button" data-s="0" aria-pressed="'+(i===0)+'">Cümleler</button><button type="button" data-s="1" aria-pressed="'+(i===1)+'">Diyaloglar</button></div>'}
 function liste(y){var l=dilY(y);yukle(d).then(function(o){W.className='cl'+(y&&yon?' ters':'');W.setAttribute('dir',l==='ar'||l==='fa'?'rtl':'ltr');W.lang=l;
-  W.innerHTML=baslik(DIL[l].cum)+(y?'':sekme(0))+'<div class="cg">'+o.k.map(function(g,gi){var L=g[1].map(function(c,i){return c[0].indexOf('{n}')<0?'<button type="button" data-g="'+gi+'" data-n="'+i+'">'+esc(c[y])+'</button>':''}).join('');return(y?'':'<h2>'+esc(g[0])+'</h2>')+'<div>'+L+'</div>'}).join('')+'</div>';
+  W.innerHTML=baslik(DIL[l].cum)+(y?'':sekme(0))+'<div class="cg">'+o.k.map(function(g,gi){if(gi>=o.acik)return y?'':'<button type="button" class="gb" data-ac="'+gi+'" aria-expanded="false"><b>'+esc(g[0])+'</b><span>'+g[1].length+' cümle</span></button><div class="gl" hidden></div>';var L=g[1].map(function(c,i){return c[0].indexOf('{n}')<0?'<button type="button" data-g="'+gi+'" data-n="'+i+'">'+esc(c[y])+'</button>':''}).join('');return(y?'':'<h2>'+esc(g[0])+'</h2>')+'<div>'+L+'</div>'}).join('')+'</div>';
   W.hidden=false;W._=[o,y];if(!acik){acik=1;history.pushState({cl:1},'')}$('[data-x]',W).focus()}).catch(function(){ipucu(y,DIL[l].ag,'ht')})}
 function diyalogAl(){var l=d;return DV[l]||(DV[l]=fetch('data/tercuman/diyalog-'+l+'.json?v='+SURUM).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){delete DV[l];throw e}))}
 function diyaloglar(){W.innerHTML=baslik(DIL[d].tr+' diyaloglar')+sekme(1)+'<div class="cg"><p class="ip">Yükleniyor…</p></div>';
@@ -118,6 +118,7 @@ function diyaloglar(){W.innerHTML=baslik(DIL[d].tr+' diyaloglar')+sekme(1)+'<div
 function diyalogAc(i){diyalogAl().then(function(D){var g=D[i],fa=d!=='en';W.innerHTML=baslik(g[1],1)+'<div class="cg dg2"><p class="ip">'+esc(g[2])+'</p>'+g[3].map(function(r,n){return'<button type="button" class="ds" data-ds="'+n+'"><small>'+esc(r[0])+'</small><span class="yb2" lang="'+d+'"'+(fa?' dir="rtl"':'')+'>'+esc(r[1])+'</span><span>'+esc(r[2])+'</span></button>'}).join('')+'</div>';W._d=g;acik=2;history.pushState({cl:2},'');$('[data-g2]',W).focus()})}
 function kapat(geri){if(!acik)return;var n=acik;acik=0;W.hidden=true;sus();if(!geri)history.go(-n)}
 W.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var t=b.dataset;
+ if(t.ac){var o=W._[0],gl=b.nextElementSibling;gl.hidden=!gl.hidden;b.setAttribute('aria-expanded',!gl.hidden);if(!gl.innerHTML)gl.innerHTML=o.k[+t.ac][1].map(function(c,i){return'<button type="button" data-g="'+t.ac+'" data-n="'+i+'">'+esc(c[0])+'</button>'}).join('');return}
  if(t.s==='0')return liste(0);if(t.s==='1')return diyaloglar();if(t.v){sv=t.v;return diyaloglar()}if(t.dy)return diyalogAc(+t.dy);if('g2'in t)return history.back();
  if(t.ds){ac();$$('.ds',W).forEach(function(x){x.classList.toggle('on',x===b)});return oku(W._d[3][+t.ds][1],d)}
  kapat();if(t.g){ac();goster(W._[0].k[+t.g][1][+t.n],W._[1])}});
