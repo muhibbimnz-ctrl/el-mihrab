@@ -88,7 +88,7 @@ function altCiz(n,dort,aktif){n.innerHTML=altListe(dort).map(function(k){var x=A
  /* Aynı sayfadaki ekranlar (index): sayfayı yenilemeden aç */
  if(yol==='index')$$('a',n).forEach(function(a){a.addEventListener('click',function(e){var k=a.getAttribute('data-k');
   if(k==='ana'){e.preventDefault();try{showHome()}catch(x){location.href='index.html'}}
-  else if(k==='namaz'&&window.openNamaz){e.preventDefault();try{openNamaz()}catch(x){location.href='index.html#namaz'}}
+  else if(k==='namaz'&&window.openNamaz){e.preventDefault();var nA=$('#namaz');if(window.girisSalavat&&nA&&nA.classList.contains('hide'))girisSalavat();try{openNamaz()}catch(x){location.href='index.html#namaz'}}
 })})
  else{var a0=n.querySelector('a[data-k=ana]');if(a0)a0.addEventListener('click',eveDon)}
  /* Dokununca hemen tepki: seçilen düğme parlar, üstte ince yükleme çizgisi; yeni sayfa gelene kadar ekran "donmuş" görünmez */
