@@ -2,13 +2,13 @@
    Söylenen cümle kendi listemizde (data/tercuman, üreten tools/tercuman/derle.py) aynen varsa hemen okunur; yoksa /api/ceviri (Workers AI) çevirir.
    İnternet ya da hizmet yoksa söz bilinen parçalara bölünür ya da anlamı değişmeyen en yakın cümle alınır (yakin). Seçim sorulmaz.
    İki görünüm: sohbet (balonlar, altta iki mikrofon) ve karşılıklı (yon; üst yarı karşıdakine döner).
-   ?d=ar|fa|en dil · ?p Diller'den açılan konuşma (dil sabit): kartlı ekran; düğme basılı tutulur, bırakınca çevrilir (bas) */
+   ?d=ar|fa|en dil · ?p Diller'den açılan konuşma (dil sabit): kartlı ekran; düğmeye basınca dinler, yeniden basınca çevirir (bas) */
 (function(){'use strict';
 var P=new URLSearchParams(location.search),PR=P.has('p'),SURUM=9;
 var DIL={tr:{ad:'Türkçe',kod:'tr-TR',yer:'Mikrofona dokun, konuş',dinle:'Dinliyorum…',yok:'Bunu çeviremedim. Daha kısa söyleyin.',dig:'Diğer',yaz:'Yaz',gir:'Cümleyi yazın',cum:'Cümleler',tek:'Tekrar oku',kon:'Konuş',dur:'Durdur',duy:'Ses anlaşılmadı, bir daha deneyin.',izin:'Mikrofon izni verilmedi. Yazarak da kullanabilirsiniz.',cihaz:'Bu tarayıcı konuşmayı yazıya çeviremiyor. Yazarak kullanın.',ag:'Konuşmayı anlamak için internet gerekli.'},
- ar:{ad:'العربية',tr:'Arapça',kod:'ar-SA',yer:'اِلْمَسِ المِيكرُوفُونَ وَتَكَلَّمْ',dinle:'أستمع…',yok:'لم أستطع ترجمتها. قل جملة أقصر.',dig:'المزيد',yaz:'اكتب',gir:'اكتب الجملة',cum:'الجمل',tek:'أعد القراءة',yer2:'اضغط مطولًا وتكلم ثم ارفع إصبعك.',kon:'تكلم',dur:'توقف',duy:'لم أسمع جيدًا، حاول مرة أخرى.',izin:'لا يوجد إذن للميكروفون. يمكنك الكتابة.',cihaz:'هذا المتصفح لا يدعم التعرف على الكلام. استخدم الكتابة.',ag:'يلزم الاتصال بالإنترنت.'},
- fa:{ad:'فارسی',tr:'Farsça',kod:'fa-IR',yer:'میکروفون را لمس کنید و صحبت کنید',dinle:'گوش می‌دهم…',yok:'نتوانستم ترجمه کنم. کوتاه‌تر بگویید.',dig:'بیشتر',yaz:'بنویسید',gir:'جمله را بنویسید',cum:'جمله‌ها',tek:'دوباره بخوان',yer2:'دکمه را نگه دارید، صحبت کنید و رها کنید.',kon:'صحبت',dur:'توقف',duy:'صدا واضح نبود، دوباره امتحان کنید.',izin:'اجازهٔ میکروفون داده نشد. می‌توانید بنویسید.',cihaz:'این مرورگر گفتار را تشخیص نمی‌دهد. بنویسید.',ag:'اینترنت لازم است.'},
- en:{ad:'English',tr:'İngilizce',kod:'en-US',yer:'Tap the microphone and speak',dinle:'Listening…',yok:'I could not translate that. Please say it shorter.',dig:'More',yaz:'Type',gir:'Type the sentence',cum:'Sentences',tek:'Read again',yer2:'Hold the button, speak, then release.',kon:'Speak',dur:'Stop',duy:'I couldn’t hear that, please try again.',izin:'Microphone permission was not given. You can type instead.',cihaz:'This browser cannot recognise speech. Please type.',ag:'An internet connection is needed.'}};
+ ar:{ad:'العربية',tr:'Arapça',kod:'ar-SA',yer:'اِلْمَسِ المِيكرُوفُونَ وَتَكَلَّمْ',dinle:'أستمع…',yok:'لم أستطع ترجمتها. قل جملة أقصر.',dig:'المزيد',yaz:'اكتب',gir:'اكتب الجملة',cum:'الجمل',tek:'أعد القراءة',bit:'اضغط عند الانتهاء',kon:'تكلم',dur:'توقف',duy:'لم أسمع جيدًا، حاول مرة أخرى.',izin:'لا يوجد إذن للميكروفون. يمكنك الكتابة.',cihaz:'هذا المتصفح لا يدعم التعرف على الكلام. استخدم الكتابة.',ag:'يلزم الاتصال بالإنترنت.'},
+ fa:{ad:'فارسی',tr:'Farsça',kod:'fa-IR',yer:'میکروفون را لمس کنید و صحبت کنید',dinle:'گوش می‌دهم…',yok:'نتوانستم ترجمه کنم. کوتاه‌تر بگویید.',dig:'بیشتر',yaz:'بنویسید',gir:'جمله را بنویسید',cum:'جمله‌ها',tek:'دوباره بخوان',bit:'پایان: دوباره بزنید',kon:'صحبت',dur:'توقف',duy:'صدا واضح نبود، دوباره امتحان کنید.',izin:'اجازهٔ میکروفون داده نشد. می‌توانید بنویسید.',cihaz:'این مرورگر گفتار را تشخیص نمی‌دهد. بنویسید.',ag:'اینترنت لازم است.'},
+ en:{ad:'English',tr:'İngilizce',kod:'en-US',yer:'Tap the microphone and speak',dinle:'Listening…',yok:'I could not translate that. Please say it shorter.',dig:'More',yaz:'Type',gir:'Type the sentence',cum:'Sentences',tek:'Read again',bit:'Tap when done',kon:'Speak',dur:'Stop',duy:'I couldn’t hear that, please try again.',izin:'Microphone permission was not given. You can type instead.',cihaz:'This browser cannot recognise speech. Please type.',ag:'An internet connection is needed.'}};
 var d=P.get('d');if(!/^(ar|fa|en)$/.test(d||''))d=LS.get('mihrab.terc',{}).d;if(!/^(ar|fa|en)$/.test(d||''))d='ar';
 var IK={mik:'<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6"/></svg>',dur:'<svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>',ses:'<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.6 7.6 0 0 1 0 11"/></svg>'};
 
@@ -110,15 +110,17 @@ function oku(metin,l,yv){sus();var t=tok,ses=sy?(sy.getVoices()||[]).filter(func
  function cihaz(){if(t!==tok)return;if(!sy||(!ses&&(l==='ar'||l==='fa'))){toast('Ses şu an alınamadı');return}var u=new SpeechSynthesisUtterance(metin);u.lang=ses?ses.lang:DIL[l].kod;if(ses)u.voice=ses;u.rate=yv?.6:.92;sy.speak(u)}
  if(ses||l==='tr'||l==='en'){cihaz();return}
  AU.onerror=function(){if(t===tok)toast(navigator.onLine===false?'Ses için internet gerekli':'Ses şu an alınamadı')};
- AU.src=(window.mihrabApi?window.mihrabApi+'/':'')+'api/ses?d='+l+'&v=m&t='+encodeURIComponent(metin);AU.playbackRate=yv?.75:1;var p=AU.play();
- if(p)p.catch(function(e){if(t===tok&&e&&e.name==='NotAllowedError')toast('Dinlemek için hoparlöre dokunun')})}
+ /* ses hattı en çok 600 harf alır: uzun söz parça parça, art arda okunur */
+ var L=metin.length<=500?[metin]:metin.match(/[\s\S]{1,500}(?=\s|$)/g)||[metin.slice(0,500)];
+ (function cal(i){AU.onended=i+1<L.length?function(){if(t===tok)cal(i+1)}:null;AU.src=(window.mihrabApi?window.mihrabApi+'/':'')+'api/ses?d='+l+'&v=m&t='+encodeURIComponent(L[i].trim());AU.playbackRate=yv?.75:1;var p=AU.play();
+  if(p)p.catch(function(e){if(t===tok&&e&&e.name==='NotAllowedError')toast('Dinlemek için hoparlöre dokunun')})})(0)}
 
 /* ---- Ekran ---- */
 var soru=0,K=$('#terc'),son=null,rec=null,yon=!PR&&LS.get('mihrab.terc',{}).kars===1,G=[];
 function dilY(y){return y?d:'tr'}
 function pen(y){var l=dilY(y),D=DIL[l];return'<section class="pn '+(y?'kar':'ben')+'" data-y="'+y+'" lang="'+l+'" dir="'+(l==='ar'||l==='fa'?'rtl':'ltr')+'"><div class="et"><b>'+D.ad+'</b></div><div class="mt" aria-live="polite"></div>'+
  '<form class="yz" hidden><input class="gir" enterkeyhint="go" autocomplete="off" maxlength="160" placeholder="'+esc(D.gir)+'" aria-label="'+esc(D.gir)+'"></form>'+
- '<div class="dg" hidden><button type="button" class="kc" data-i="yaz">'+D.yaz+'</button><button type="button" class="kc" data-i="cum">'+D.cum+'</button></div><div class="al"><button type="button" class="mik" data-i="mik" aria-label="'+D.kon+(PR?' (basılı tutun)':'')+'">'+IK.mik+(PR?'<span>'+D.ad+'</span>':'')+'</button><button type="button" class="dgr" data-i="dig" aria-expanded="false" aria-label="'+D.dig+'">⋯</button></div></section>'}
+ '<div class="dg" hidden><button type="button" class="kc" data-i="yaz">'+D.yaz+'</button><button type="button" class="kc" data-i="cum">'+D.cum+'</button></div><div class="al"><button type="button" class="mik" data-i="mik" aria-label="'+D.kon+'">'+IK.mik+(PR?'<span>'+D.ad+'</span>':'')+'</button><button type="button" class="dgr" data-i="dig" aria-expanded="false" aria-label="'+D.dig+'">⋯</button></div></section>'}
 function kutu(y){return $('.pn[data-y="'+y+'"]',K)}
 /* Sohbet görünümünde canlı söz, akışın sonundaki geçici balona yazılır */
 function can(y){var A=$('#akis'),c=$('.can',A);if(c&&+c.dataset.y!==y){c.remove();c=null}if(!c){var b=$('.bos',A),l=dilY(y);if(b)b.remove();c=document.createElement('div');c.className='bl can';c.dataset.y=y;c.lang=l;c.dir=l==='ar'||l==='fa'?'rtl':'ltr';A.appendChild(c)}return c}
@@ -128,7 +130,7 @@ function yon_(l){return' lang="'+l+'" dir="'+(l==='ar'||l==='fa'?'rtl':'ltr')+'"
 function kart(g,i){return'<article class="kt" data-y="'+g.y+'"><p class="cm'+(g.c[1].length>60?' uz':'')+'"'+yon_(d)+'>'+esc(g.c[1])+'</p><p class="tr">'+esc(g.c[0])+'</p>'+(g.duy?'<small>“'+esc(g.duy)+'”</small>':'')+'<div class="kd"><button type="button" class="kc" data-k="'+i+'">'+IK.ses+'Dinle</button><button type="button" class="kc" data-k="'+i+'" data-yv>Yavaş dinle</button></div></article>'}
 function balon(g,i){if(PR)return kart(g,i);var y=g.y,a=dilY(y),b=dilY(1-y);return'<div class="bl" data-y="'+y+'"><div class="ks"'+yon_(a)+'>'+(g.duy?'<small>“'+esc(g.duy)+'”</small>':'')+esc(g.c[y])+'</div><div class="kv"'+yon_(b)+'><p class="cm">'+esc(g.c[1-y])+'</p><button type="button" class="tk" data-b="'+i+'" aria-label="'+esc(DIL[b].tek)+'">'+IK.ses+'</button></div></div>'}
 var BOS='<div class="bos"><b>Mikrofona dokun, konuş</b><p>Sözün hemen çevrilir ve sesli okunur.</p><small>Listemizde olmayan sözleri yapay zekâ çevirir; önemli işlerde teyit edin.</small></div>';
-var BOSP='<div class="bos"><b>Düğmeye bas, konuş, bırak</b><p>Konuşurken düğmeyi basılı tut. Bırakınca sözün çevrilir ve sesli okunur.</p><small>Listemizde olmayan sözleri yapay zekâ çevirir; önemli işlerde teyit edin.</small></div>';
+var BOSP='<div class="bos"><b>Düğmeye bas, konuş</b><p>Bitince yeniden bas. Bütün sözün çevrilir ve sesli okunur.</p><small>Listemizde olmayan sözleri yapay zekâ çevirir; önemli işlerde teyit edin.</small></div>';
 function ipucu(y,m,c){if(!yon){if(m===DIL[dilY(y)].yer){var x=$('#akis .can');if(x)x.remove();return}can(y).innerHTML='<p class="ip'+(c?' '+c:'')+'">'+esc(m)+'</p>';return sona()}
  $('.mt',kutu(y)).innerHTML='<p class="ip'+(c?' '+c:'')+'">'+esc(m)+'</p>'}
 function ciz(){sus();recDur();son=null;K.innerHTML=(yon?'':'<div id="akis" aria-live="polite">'+(G.map(balon).join('')||(PR?BOSP:BOS))+'</div>')+pen(1)+pen(0);K.className=yon?'ters':PR?'soh dil':'soh';sona();
@@ -136,14 +138,14 @@ function ciz(){sus();recDur();son=null;K.innerHTML=(yon?'':'<div id="akis" aria-
  $$('.dl button').forEach(function(b){var o=b.dataset.d===d;b.classList.toggle('on',o);b.setAttribute('aria-pressed',o)});
  $('#yon').setAttribute('aria-pressed',yon);yukle(d).catch(function(){ipucu(0,'Cümleler inemedi. İnternetinizi kontrol edip sayfayı yenileyin.')})}
 /* c: [tr,x]; y: söyleyen pencere */
-function goster(c,y,duy){soru++;G.push({c:c,y:y,duy:duy});if(!yon){son=null;var x=$('#akis .can'),b=$('#akis .bos');if(x)x.remove();if(b)b.remove();$('#akis').insertAdjacentHTML('beforeend',balon(G[G.length-1],G.length-1));sona();return oku(c[1-y],dilY(1-y))}
+function goster(c,y,duy){soru++;G.push({c:c,y:y,duy:duy});if(!yon){son=null;var x=$('#akis .can'),b=$('#akis .bos');if(x)x.remove();if(b)b.remove();$('#akis').insertAdjacentHTML('beforeend',balon(G[G.length-1],G.length-1));sona();if(PR){var A=$('#akis'),kt=A.lastElementChild;if(kt.offsetHeight>A.clientHeight)A.scrollTop=kt.offsetTop-A.offsetTop}return oku(c[1-y],dilY(1-y))}
  son={c:c,y:y};[0,1].forEach(function(p){var D=DIL[dilY(p)],m=$('.mt',kutu(p));
   m.innerHTML=(duy&&p===y?'<p class="dy">“'+esc(duy)+'”</p>':'')+'<p class="cm'+(c[p].length>60?' uz':'')+'">'+esc(c[p])+'</p><button type="button" class="tk" data-i="tek" aria-label="'+esc(D.tek)+'">'+IK.ses+'</button>'});
  oku(c[1-y],dilY(1-y))}
 var KAPALI=0;
 /* Sunucudaki çeviri: sonucu verir, olmazsa reddeder (uygulama kendi listesine düşer) */
-function cevir(t,k,h){if(Date.now()<KAPALI||navigator.onLine===false)return Promise.reject(0);var A=window.AbortController?new AbortController():null,z=setTimeout(function(){if(A)A.abort()},9000);
- return fetch((window.mihrabApi?window.mihrabApi+'/':'')+'api/ceviri',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({t:t.slice(0,300),k:k,h:h}),signal:A?A.signal:undefined}).then(function(r){clearTimeout(z);
+function cevir(t,k,h){if(Date.now()<KAPALI||navigator.onLine===false)return Promise.reject(0);var A=window.AbortController?new AbortController():null,z=setTimeout(function(){if(A)A.abort()},t.length>300?2e4:9000);
+ return fetch((window.mihrabApi?window.mihrabApi+'/':'')+'api/ceviri',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({t:t.slice(0,1000),k:k,h:h}),signal:A?A.signal:undefined}).then(function(r){clearTimeout(z);
   if(!r.ok){if(r.status===503||r.status===404||r.status===429)KAPALI=Date.now()+6e4;throw 0}return r.json()}).then(function(j){if(!j.c)throw 0;return j.c})}
 function buyuk(s,l){return l==='tr'?s.charAt(0).toLocaleUpperCase('tr')+s.slice(1):l==='en'?s.charAt(0).toUpperCase()+s.slice(1):s}
 function coz(metin,y,oteki){metin=metin.trim();if(!metin)return;var l=dilY(y),h=dilY(1-y),D=DIL[l],sira_=++soru,bitti=0;ipucu(y,'“'+metin+'”','dn');
@@ -157,7 +159,7 @@ function coz(metin,y,oteki){metin=metin.trim();if(!metin)return;var l=dilY(y),h=
   return cevir(metin,l,h).then(function(c){var p=[];p[y]=buyuk(metin,l);p[1-y]=c;bit(p)},function(){return yerel.then(function(r){if(bitti||sira_!==soru)return;if(r.a)return bit(r.a,metin);
    if(son){son=null;ipucu(1-y,DIL[h].yer)}(yon?$('.mt',kutu(y)):can(y)).innerHTML='<p class="dy">“'+esc(metin)+'”</p><p class="ip">'+esc(navigator.onLine===false?D.ag:D.yok)+'</p>';sona()},function(){if(!bitti&&sira_===soru)ipucu(y,D.ag,'ht')})})})}
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-function recDur(){if(rec){var r=rec;rec=null;r.onresult=r.onerror=r.onend=null;try{r.abort()}catch(e){}}$$('.mik',K).forEach(function(b){b.classList.remove('ac');if(PR){$('span',b).textContent=DIL[dilY(+b.closest('.pn').dataset.y)].ad;return}b.innerHTML=IK.mik;b.setAttribute('aria-label',DIL[dilY(+b.closest('.pn').dataset.y)].kon)})}
+function recDur(){if(rec){var r=rec;rec=null;r.onresult=r.onerror=r.onend=null;try{r.abort()}catch(e){}}$$('.mik',K).forEach(function(b){b.classList.remove('ac');if(PR){$('svg',b).outerHTML=IK.mik;$('span',b).textContent=DIL[dilY(+b.closest('.pn').dataset.y)].ad;return}b.innerHTML=IK.mik;b.setAttribute('aria-label',DIL[dilY(+b.closest('.pn').dataset.y)].kon)})}
 function konus(y){var D=DIL[dilY(y)],k=kutu(y),b=$('.mik',k);if(b.classList.contains('ac')){if(rec)try{rec.stop()}catch(e){}return}
  recDur();sus();ac();if(!SR){ipucu(y,D.cihaz);yazAc(y);return}
  var r=rec=new SR(),bul='',hata='',oteki=[],bekle=0;r.lang=D.kod;r.interimResults=true;r.maxAlternatives=4;r.continuous=false;
@@ -172,35 +174,37 @@ function konus(y){var D=DIL[dilY(y)],k=kutu(y),b=$('.mik',k);if(b.classList.cont
  r.onend=function(){if(rec!==r)return;if(bul.trim())return bitir();recDur();
   ipucu(y,hata==='not-allowed'||hata==='service-not-allowed'?D.izin:hata==='network'?D.ag:hata==='language-not-supported'?D.cihaz:D.duy)};
  try{r.start()}catch(e){recDur();ipucu(y,D.cihaz)}}
-/* ---- Diller: bas-konuş-bırak. Düğme basılıyken dinler, bırakınca çevirir; sessizlik sözü kesmez. ---- */
-/* Android sürekli dinlemede her ara sonucu ayrı ve baştan yazar ("otel", "otel nerede"); öncekini içeren parça onun yerine geçer */
-function birlestir(L){var o=[];L.forEach(function(t){t=t.trim();if(!t)return;var a=o[o.length-1];if(a&&t.toLowerCase().indexOf(a.toLowerCase())===0)o[o.length-1]=t;else if(!a||a.toLowerCase().indexOf(t.toLowerCase())!==0)o.push(t)});return o.join(' ')}
+/* ---- Diller: basınca dinler, yeniden basınca çevirir; sessizlik sözü kesmez. Basılı tutulup bırakılırsa da biter. ---- */
+/* Android sürekli dinlemede her ara sonucu ayrı ve baştan yazar ("otel", "otel nerede"); aynı sözle başlayan parça öncekinin yerine geçer */
+function birlestir(L){var o=[];L.forEach(function(t){t=t.trim();if(!t)return;var a=o[o.length-1];if(!a){o.push(t);return}
+ var p=a.toLowerCase().split(/\s+/),q=t.toLowerCase().split(/\s+/),n=Math.min(p.length,q.length),e=0;for(var i=0;i<n;i++)if(p[i]===q[i]||i===n-1&&(p[i].indexOf(q[i])===0||q[i].indexOf(p[i])===0))e++;
+ if(e*2>n||e&&n<3&&p[0]===q[0]){if(q.length>=p.length)o[o.length-1]=t}else o.push(t)});return o.join(' ')}
 var BS=null;
 function bas(y){var D=DIL[dilY(y)],b=$('.mik',kutu(y));if(BS)return;recDur();sus();ac();soru++;if(!SR){ipucu(y,D.cihaz);yazAc(y);return}
- var B=BS={y:y,z:Date.now(),on:'',bul:'',oteki:[],basili:1,acildi:0,hata:''};
- b.classList.add('ac');$('span',b).textContent=y?D.dinle:'Bırakınca çevrilir';ipucu(y,D.dinle,'dn');try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}
+ var B=BS={y:y,z:Date.now(),on:'',bul:'',oteki:[],acik:1,tut:1,acildi:0,hata:'',son:Date.now()};
+ b.classList.add('ac');$('svg',b).outerHTML=IK.dur;$('span',b).textContent=y?D.bit:'Bitince bas';ipucu(y,D.dinle,'dn');try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}
  (function dinle(){var r=rec=new SR();r.lang=D.kod;r.interimResults=true;r.maxAlternatives=4;r.continuous=true;
   r.onstart=function(){B.acildi=1};
-  r.onresult=function(e){if(BS!==B)return;B.acildi=1;var L=[];for(var i=0;i<e.results.length;i++)L.push(e.results[i][0].transcript);B.bul=birlestir([B.on].concat(L));B.oteki=[];
+  r.onresult=function(e){if(BS!==B)return;B.acildi=1;B.son=Date.now();var L=[];for(var i=0;i<e.results.length;i++)L.push(e.results[i][0].transcript);L=birlestir(L);B.bul=(B.on+' '+L).trim();B.oteki=[];
    if(e.results.length===1&&!B.on)for(i=1;i<e.results[0].length;i++)B.oteki.push(e.results[0][i].transcript);if(B.bul)ipucu(y,B.bul,'dn')};
   r.onerror=function(e){B.hata=e.error};
   r.onend=function(){if(BS!==B||rec!==r)return;var h=B.hata;
-   if(B.basili&&(!h||h==='no-speech')){B.hata='';B.on=B.bul;return setTimeout(function(){if(BS===B&&B.basili)dinle();else if(BS===B)basBit(B)},120)} /* telefon kendiliğinden kapattı: basılıyken yeniden açılır */
+   /* telefon kendiliğinden kapattı: düğme açıkken hemen yeniden dinler; bir dakika hiç söz gelmezse kapanır */
+   if(B.acik&&(!h||h==='no-speech')&&Date.now()-B.son<6e4){B.hata='';B.on=B.bul;return setTimeout(function(){if(BS!==B)return;if(B.acik)dinle();else basBit(B)},40)}
    basBit(B)};
   try{r.start()}catch(e){B.hata='language-not-supported';basBit(B)}})()}
-function birak(){var B=BS;if(!B||!B.basili)return;B.basili=0;
- if(!B.acildi||(Date.now()-B.z<350&&!B.bul)){BS=null;recDur();ipucu(B.y,B.y?DIL[d].yer2:'Düğmeyi basılı tutup konuş, sonra bırak.');return}
- $('span',$('.mik',kutu(B.y))).textContent='…';try{rec.stop()}catch(e){}
- /* Son sözcük bırakıldıktan biraz sonra gelir; telefon "bitti" demezse beklenmez */
+function bitir(){var B=BS;if(!B||!B.acik)return;B.acik=0;$('span',$('.mik',kutu(B.y))).textContent='…';try{rec.stop()}catch(e){}
+ /* Son sözcük kapatıldıktan biraz sonra gelir; telefon "bitti" demezse beklenmez */
  setTimeout(function(){if(BS===B)B.bul?basBit(B):setTimeout(function(){if(BS===B)basBit(B)},1500)},900)}
+/* Parmak kalktı: kısa dokunuşsa açık kalır, basılı tutulup konuşulduysa biter */
+function kalk(){var B=BS;if(!B||!B.tut)return;B.tut=0;if(B.acildi&&Date.now()-B.z>700)bitir()}
 function basBit(B){if(BS!==B)return;BS=null;recDur();var D=DIL[dilY(B.y)],h=B.hata;if(B.bul.trim())return coz(B.bul,B.y,B.oteki);
  ipucu(B.y,h==='not-allowed'||h==='service-not-allowed'?D.izin:h==='network'?D.ag:h==='language-not-supported'?D.cihaz:D.duy)}
-if(PR){K.addEventListener('pointerdown',function(e){var b=e.target.closest('.mik');if(!b||e.button)return;e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(x){}bas(+b.closest('.pn').dataset.y)});
- ['pointerup','pointercancel','lostpointercapture'].forEach(function(o){K.addEventListener(o,birak)});
+if(PR){K.addEventListener('pointerdown',function(e){var b=e.target.closest('.mik');if(!b||e.button)return;e.preventDefault();if(BS)return bitir();try{b.setPointerCapture(e.pointerId)}catch(x){}bas(+b.closest('.pn').dataset.y)});
+ ['pointerup','pointercancel'].forEach(function(o){K.addEventListener(o,kalk)});
  K.addEventListener('contextmenu',function(e){if(e.target.closest('.mik'))e.preventDefault()});
- K.addEventListener('keydown',function(e){var b=e.target.closest('.mik');if(b&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat)bas(+b.closest('.pn').dataset.y)}});
- K.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter')birak()});
- addEventListener('blur',birak)}
+ K.addEventListener('keydown',function(e){var b=e.target.closest('.mik');if(b&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(e.repeat)return;if(BS)return bitir();bas(+b.closest('.pn').dataset.y);if(BS)BS.tut=0}});
+ document.addEventListener('visibilitychange',function(){if(document.hidden)bitir()})}
 function yazAc(y){var f=$('.yz',kutu(y));f.hidden=!f.hidden;if(!f.hidden)$('input',f).focus()}
 K.addEventListener('submit',function(e){e.preventDefault();var k=e.target.closest('.pn'),i=$('input',e.target),v=i.value;if(!v.trim())return;ac();recDur();i.value='';i.blur();e.target.hidden=true;coz(v,+k.dataset.y)});
 K.addEventListener('click',function(e){var b=e.target.closest('button');if(b&&b.dataset.k){ac();if(BS)return;return oku(G[+b.dataset.k].c[1],d,'yv'in b.dataset)}if(!b){var p=!PR&&!yon&&!e.target.closest('.yz')&&e.target.closest('.pn');if(p)konus(+p.dataset.y);return}

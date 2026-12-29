@@ -4,7 +4,7 @@
    Bağlantı yoksa 503 döner; uygulama kendi listesindeki en yakın cümleye düşer.
    Söz ve çevirisi kişiyle ilişkilendirilmez; yalnız aynı söz bir daha çevrilmesin diye Cloudflare önbelleğinde tutulur. */
 import { json as cevap, govde, gunlukSay, cokIstek, ipAnahtar } from '../_ortak/guvenlik.js';
-const GUN_KISI = 300, GUN_TOPLAM = 2500, EN_COK = 300, BEKLE = 3500; /* ms: model bu sürede cevap vermezse sıradakine geçilir */
+const GUN_KISI = 300, GUN_TOPLAM = 2500, EN_COK = 1000, BEKLE = 3500; /* ms: model bu sürede cevap vermezse sıradakine geçilir */
 /* Ücretsiz günlük kota 10.000 nöron. Gemma 4 ile bir cümle yaklaşık 3 nöron tutar; düşünme kapalıdır, yoksa yavaşlar. */
 /* 29 Aralık 2026 denemesi: mistral, llama, scout ve m2m100 yanlış ya da anlamsız çevirdi; yedeğe konmadı. */
 /* Sırayla denenir: biri kalkar ya da hata verirse sıradaki kullanılır. */
@@ -28,7 +28,7 @@ export function uygun(s, h, t) {
   return !!s && s.length <= t.length * 5 + 60 && (h === 'ar' || h === 'fa' ? ARAP.test(s) || !LATIN.test(s) : !ARAP.test(s));
 }
 async function cevir(env, model, t, k, h) {
-  const r = await env.AI.run(model, { messages: [{ role: 'system', content: sistem(k, h) }, { role: 'user', content: t }], max_tokens: 400, temperature: 0.1, ...(model.includes('gemma-4') ? { chat_template_kwargs: { enable_thinking: false } } : {}) });
+  const r = await env.AI.run(model, { messages: [{ role: 'system', content: sistem(k, h) }, { role: 'user', content: t }], max_tokens: t.length > 300 ? 1200 : 400, temperature: 0.1, ...(model.includes('gemma-4') ? { chat_template_kwargs: { enable_thinking: false } } : {}) });
   return r && (r.response || r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content);
 }
 
@@ -48,7 +48,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   } catch (e) { console.error('ceviri sayaç', e); return cevap({ hata: 'ai-yok' }, 503); }
   for (const model of MODELLER) {
     try {
-      let z; const c = temizle(await Promise.race([cevir(env, model, t, k, h), new Promise((o, red) => { z = setTimeout(() => red(new Error('süre')), BEKLE); })]).finally(() => clearTimeout(z)));
+      let z; const c = temizle(await Promise.race([cevir(env, model, t, k, h), new Promise((o, red) => { z = setTimeout(() => red(new Error('süre')), t.length > 300 ? 9000 : BEKLE); })]).finally(() => clearTimeout(z)));
       if (!uygun(c, h, t)) { console.error('ceviri uygun değil', model); continue; }
       const o = { c, model };
       if (onb) waitUntil(onb.put(anahtar, new Response(JSON.stringify(o), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=2592000' } })));

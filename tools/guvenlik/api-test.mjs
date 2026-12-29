@@ -61,7 +61,7 @@ bak('IPv6 aynı /64 tek sayılır', [ip6('2a02:ff0:1:2:aaaa::1') === ip6('2a02:0
   model(m => ({ response: m === ceviri.MODELLER[0] ? 'Sure! The translation is: where is the hotel' : 'أين الفندق؟' })); r = await sor(G); bak('yanlış yazıdaki çıktı alınmaz, sıradaki model', [(await r.json()).c, cagrilan.length], ['أين الفندق؟', 2]);
   model(m => { if (m === ceviri.MODELLER[0]) throw new Error('kalktı'); return { response: 'أين الفندق؟' }; }); r = await sor(G); bak('ilk model kalkarsa yedek', (await r.json()).c, 'أين الفندق؟');
   model(() => ({ response: '' })); bak('hiçbiri olmazsa 502', (await sor(G)).status, 502);
-  for (const [ad, o, d] of [['aynı dil', { ...G, h: 'tr' }, 400], ['bilinmeyen dil', { ...G, h: 'constructor' }, 400], ['boş', { ...G, t: ' ' }, 400], ['uzun', { ...G, t: 'a'.repeat(301) }, 413]]) bak('çeviri ret: ' + ad, (await sor(o)).status, d);
+  for (const [ad, o, d] of [['aynı dil', { ...G, h: 'tr' }, 400], ['bilinmeyen dil', { ...G, h: 'constructor' }, 400], ['boş', { ...G, t: ' ' }, 400], ['uzun', { ...G, t: 'a'.repeat(1001) }, 413]]) bak('çeviri ret: ' + ad, (await sor(o)).status, d);
   env.AI = undefined; bak('çeviri bağlantı yok', (await sor(G)).status, 503);
   model(() => ({ response: 'أين' })); const ip = yeniIp(), hs = Date.now; let i = 0, sn; for (; i < 11; i++) { const t0 = hs() + i * 61000; Date.now = () => t0; for (let j = 0; j < 30; j++) sn = (await sor(G, { ip })).status; } Date.now = hs; bak('günlük kişi sınırı', sn, 429);
   env.AI = asilAI; console.error = eskiHata; }
