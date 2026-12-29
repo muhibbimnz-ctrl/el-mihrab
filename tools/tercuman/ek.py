@@ -106,10 +106,10 @@ for d in KAY:
                 for l1, l2, p, q in cift(kod, o):
                     if l1 in lehce: A[q].add(p)
                 for l1, l2, p, q in cift('tur', o): B[q].add(p)
-                for z in A.keys() & B.keys():
+                for z in sorted(A.keys() & B.keys()):
                     if len(B[z]) == 1 and len(z.split()) > 2:
                         tr = next(iter(B[z]))
-                        for x in list(A[z])[:1]:
+                        for x in sorted(A[z])[:1]:
                             if temiz_tr(tr) and uygun(x) and ('?' in tr) == ('؟' in x): ekle(t, tr, x)
             print(d, 'doğrudan', dogru, 'İngilizceden', ing - dogru, 'öteki dillerden', len(t) - ing)
     y = f'tools/tercuman/.ara/ek-{d}.json'; open(y, 'w', encoding='utf-8').write(json.dumps({'h': h, 's': s, 't': t}, ensure_ascii=False, separators=(',', ':')))

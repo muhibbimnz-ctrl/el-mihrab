@@ -18,6 +18,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - `sozluge_ver.py`: ünitelerin ve Tercüman’ın kelimelerini üç sözlüğe, cümlelerini “Metinden örnek”e ekler; var olana dokunmaz. Maddeler: `tools/roman/sozluk/ar_22, fa_90, en_90.txt`.
 - sw v1244: telefonda yalnız yolculuk cümleleri durur (`{d}.json`, 26.860 cümle). Geri kalanı `data/tercuman/a/{d}/` altında parçalıdır; sorulan cümlenin en seyrek üç kökünün parçası iner. Kök kodu `tercuman.js` ile `arsiv.mjs`’te ortaktır (`kokleri`, `parcaNo`, `yalin`): değişirse veri yeniden kurulur, `SURUM` artırılır.
 - Hepsini kurma: `bash tools/tercuman/hepsi.sh /yol/tatoeba-challenge [sozluk]`. Fiil çekimleri `mazi.txt` + `derle.py`.
+- sw v1245: 63 eşya, 25 yer, 30 fiil, yeni hâl, sıfat, meslek, ülke ve vücut kelimeleri, üç yeni konu (kafile ve uçak, çocuklar, günlük sözler). Telefonda 38.676 cümle. Sahibinin isteğiyle sözlüklerde otomatik bağlanan 741 beyit bağı (550 Arapça, 191 Farsça) kaldırıldı; geri konmaz.
 - Test: `node tools/tercuman/tercuman-test.cjs`.
 
 ## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)
