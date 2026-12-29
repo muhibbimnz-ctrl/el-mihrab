@@ -1,11 +1,12 @@
 """Ünitenin çalışma dosyası (depo kökünden): KAY=… python3 tools/medreseler/kaynak/ibnsalah-oku.py 12 [kaynaklar: ira,nuk,zer,bin,ebn,ted,feth] [sınır: harf]
 Harekeli metin, nüsha farkları ve şerhlerin o üniteye düşen sayfaları; müellifin metniyle aynı olan yerler 〔…〕 ile atlanır. {c/s} o parçanın bittiği sayfadır."""
-import re,os,sys,pickle,bisect,importlib.util,subprocess
+import json,re,os,sys,pickle,bisect,importlib.util,subprocess
 from collections import Counter
 K=os.environ.get('KAY','/home/claude/kay')+'/'
 s=importlib.util.spec_from_file_location('m','tools/medreseler/kaynak/ibnsalah-metin.py');M=importlib.util.module_from_spec(s);s.loader.exec_module(M);nz=M.nz
+s=importlib.util.spec_from_file_location('a','tools/medreseler/kaynak/ibnsalah-ara.py');AR=importlib.util.module_from_spec(s);s.loader.exec_module(AR)
 def hizala(k,e):
-    t=open(K+k+'.txt',encoding='utf8').read().split('#META#Header#End#')[-1];t=re.sub(r'ms\d+','',t).replace('\n~~',' ');W=[]
+    t=open(K+k+'.txt',encoding='utf8').read().split('#META#Header#End#')[-1];t=AR.numara(t);t=re.sub(r'ms\d+','',t).replace('\n~~',' ');W=[]
     P=re.split(r'PageV(\d+)P(\d+)',t)
     for i in range(0,len(P)-1,3):
         pg=(int(P[i+1]),int(P[i+2]));g=P[i].replace('\n#',' ¶ ').replace('###','').replace('|',' ')
@@ -43,14 +44,17 @@ if __name__=='__main__':
         for l in open(f,encoding='utf8'):
             m=re.match(r'\[(\d+)\]',l)
             if m and t[1]<=int(m[1])<=t[2] and not re.search(r'«(عبد الله|ابن|عبد القاهر|اسحاق|رضي الله عنه|تعالي)» → (bin|jk): \S+$',l) and not re.search(r'«[^»]*» → (bin|jk): [^;]*$',l):print('F',l.strip()[:230])
-    a,b=D['S'][u-1],D['S'][u]
+    a,b=D['S'][u-1],D['S'][u];SF=os.environ.get('SON');SD=json.load(open(SF)) if SF and os.path.exists(SF) else {}
     for k in KS:
         if k=='-':continue
         H=D[k];Z=H['Z'];i=bisect.bisect_left(Z,(a,0));j=bisect.bisect_left(Z,(b,0))
         if i>=len(Z):print('##',k,'YOK (kaynak burada bitmiş)');continue
         x=Z[i-1][1] if i and Z[i][0]-a>25 else Z[i][1];y=Z[j][1] if j<len(Z) else len(H['W'])
-        o=[];at=0;pg=None
+        if SF and x<SD.get(k,0)<=y+1:x=SD[k]   # SON=<dosya>: önceki ünitede okunan yerden sonrası
+        o=[];at=0;pg=None;top=0;son=y
         for q in range(x,y):
+            if o:top+=len(o[-1])+1
+            if top>SN+200:son=q;break
             w,_,p=H['W'][q]
             if pg and p!=pg:o.append('{%d/%d}'%pg)
             pg=p
@@ -61,4 +65,5 @@ if __name__=='__main__':
                 continue
             if at:o.append('…〕' if at>4 else '〕');at=0
             if w!='¶':o.append(w)
-        s=' '.join(o)+(' {%d/%d}'%pg if pg else '');s=re.sub(r' ¶ ',' ',s);print(f'## {k} [{len(s)} harf]',s[:SN]+(' ……KESİLDİ' if len(s)>SN else ''))
+        s=' '.join(o)+(' {%d/%d}'%pg if pg else '');s=re.sub(r' ¶ ',' ',s);print(f'## {k}',s[:SN]+(' ……KESİLDİ' if len(s)>SN else ''));SD[k]=max(son,0)
+    if SF:json.dump(SD,open(SF,'w'))

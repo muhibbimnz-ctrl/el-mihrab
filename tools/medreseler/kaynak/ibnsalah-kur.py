@@ -3,7 +3,7 @@ kaynak/ibnsalah-unite/00.txt (mukaddime mk:/mt:), NNN.txt (üniteler), kaynak.js
 Metin elle yazılmaz, kaynak/ibnsalah.txt'den gelir: `p: > son kelimeler` (kalınan yerden bu kelimelerin sonuna kadar). Öbek 60 kelimeyi geçerse haber verir.
 Bir şerhin altında birkaç metin parçası: p:/t: çiftleri art arda yazılır, ikinciden itibaren tercüme `t: ¶ …` ile başlar.
 Dipnot satır içinde: [[ira 25|ne alındı|sayfadaki Arapça ibare]]; aynı öbekte ikinci defa [[ira 25]]. İbare sayfada yoksa hata verir. Çok ciltli: [[nuk 1/234|…|…]].
-Istılahlar ünitenin en sonunda: `w: terim = mânâ` (her satırda bir terim); kelime bölümü olarak derlenir."""
+Istılahlar ünitenin en sonunda: `w: harekeli terim = Türkçe terim: mânâsı` (her satırda bir terim); kelime bölümü olarak derlenir."""
 import sys,re,glob,importlib.util,os,json
 K='ibnsalah';KL=f'tools/medreseler/kaynak/{K}-unite/';AY=json.load(open(KL+'kaynak.json',encoding='utf8'))
 s=importlib.util.spec_from_file_location('a','tools/medreseler/kaynak/ibnsalah-ara.py');A=importlib.util.module_from_spec(s);s.loader.exec_module(A)
@@ -16,7 +16,7 @@ TEK={x for x in KAY if KAY[x][2]}
 ER=0;KUL=set()
 def ky(key,an,yer):
     global ER
-    k,p=key.split(' ',1);B=yuk(k);c=tuple(map(int,p.split('/'))) if '/' in p else (1,int(p));an=A.nz(an)
+    k,p=key.split(' ',1);B=yuk(k);p=p if p[0].isdigit() else '0';c=tuple(map(int,p.split('/'))) if '/' in p else (1,int(p));an=A.nz(an)
     if c not in B:print('SAYFA YOK',yer,key);ER+=1
     elif not an:print('anahtarsız',yer,key);ER+=1
     elif an not in B[c]:print('ANAHTAR YOK',yer,key,'|',an,'→',[f'{x[0]}/{x[1]}' for x in B if an in B[x]][:6]);ER+=1
