@@ -21,7 +21,7 @@ def isk(s):
 def ayet(r,q):
     s,a=map(int,r.split(':'));KK.setdefault(s,json.load(open(f'data/kk/{s}.json',encoding='utf8'))['a']);W=[w[0] for w in KK[s][a-1]['w']];h=isk(q)
     for i in range(len(W)):
-        for j in range(i+1,min(len(W),i+9)+1):
+        for j in range(i+1,min(len(W),i+16)+1):
             if isk(''.join(W[i:j]))==h:return ' '.join(W[i:j])
     print('BULUNAMADI',r,q,'|',' '.join(W)[:300]);global X;X+=1;return q
 HA={};HD=0

@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 5 / 68.
+- Yazılan ünite: 8 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -32,9 +32,9 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 | 3. Fıkh-ı ekber: ilmin tarifi, adı, şerefi ve mevzuu (Halebî 28–32) | 1182 | yazıldı |
 | 4. Kelâm ilmiyle meşgul olmanın hükmü ve yasaklama rivayetleri (Halebî 32–37) | 1438 | yazıldı |
 | 5. İlim ve cehil; hakkı bâtıldan ayırmamanın üç zararı (Halebî 37–42) | 1435 | yazıldı |
-| 6. Ehl-i sünnet adı ve sünnete bağlılık (Halebî 42–47) | 1226 |  |
-| 7. Selefin kelâmı zemmetmesi ve yetmiş üç fırka hadisi (Halebî 47–53) | 1571 |  |
-| 8. Mâtürîdîlerle Eş‘arîler arasındaki elli mesele (Halebî 53–56) | 1036 |  |
+| 6. Ehl-i sünnet adı ve sünnete bağlılık (Halebî 42–47) | 1226 | yazıldı |
+| 7. Selefin kelâmı zemmetmesi ve yetmiş üç fırka hadisi (Halebî 47–53) | 1571 | yazıldı |
+| 8. Mâtürîdîlerle Eş‘arîler arasındaki elli mesele (Halebî 53–56) | 1036 | yazıldı |
 | 9. Cibrîl hadisi: şehadet, meleklere, kitaplara ve peygamberlere iman (Halebî 57–61) | 1377 |  |
 | 10. Âhirete ve kadere iman; İslâm’ın esasları ve ihsan (Halebî 61–66) | 1561 |  |
 | 11. Kıyametin vakti ve Cibrîl’in dini öğretmesi (Halebî 66–69) | 949 |  |
