@@ -24,3 +24,11 @@ Buraya yalnız açılıp okunan sayfa yazılır.
 - Kâtib Çelebi, Keşfü'z-zunûn 2/1622 (2118/1694): metin ve şerhin tanıtımı.
 - Baskı: Şâmile 1066 künyesi: Matbaatü'l-Halebî, Kahire 1356/1937, ta‘lik Mahmûd Ebû Dakîka, beş cüz.
 - Okutulduğu yer: medreseler-veri.js M ve EZ listesi (Ezher lise 1–3, "el-Muhtâr mine'l-İhtiyâr", 2026–2027 öğrenci kitaplığı).
+
+## Mukaddimetü İbni's-Salâh
+- Asıl adı: Fahl–Hemîm neşri s. 52–57 (shamela 23799/48–53): "Ma‘rifetü envâ‘i ilmi'l-hadîs"; "Mukaddime" adı 1304 Hind baskısından.
+- Yazdırılışı: Nüzhetü'n-nazar s. 81–82 (316/35–36); Bintü'ş-Şâtı' neşri girişi s. 145 (29878/145): 7 Ramazan 630 Cuma; s. 46 (29878/46): 5 Şevval 634.
+- Hayatı: İbn Hallikân, Vefeyât 3/243–245 (1000/1254–1256); Ziriklî, el-A‘lâm 4/207–208 (12286/3588–3589); Zehebî, Tezkire 4/149–150 (1583/943–944); Safedî, el-Vâfî 20/26–27 (6677/5542–5543; doğum yılını 597 yazar, öbürleri 577); Sübkî, Tabakāt 8/326 (6739/3001).
+- Üzerine yazılanlar: Keşfü'z-zunûn 2/1161–1162 (2118/1233–1234); ed-Delîl ile'l-mütûni'l-ilmiyye s. 235–241 (9816/219–225); Bintü'ş-Şâtı' neşri girişi s. 54–62 (29878/54–62); Irâkî, et-Takyîd s. 11.
+- Okutulduğu yer: Nüzhe s. 81 (Eşrefiyye); Ebû Âsî, Ulûmü'l-Kur'ân inde'ş-Şâtıbî s. 25 (37998/21); Bintü'ş-Şâtı' neşri s. 116 (29878/116, Halep Hüsreviyye 1347–1349); Tahhân, Teysîr s. 6 (8681/4, Medine). Sınıfı yazılı program bulunamadı; medreseler-veri.js M listesinde de yok.
+- Okuma sırası: ed-Delîl s. 221 (9816/205).

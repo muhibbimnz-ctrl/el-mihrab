@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Mukaddimetü İbni’s-Salâh: kitap tamam (29 Aralık 2026, sw v1257)
+- Ma‘rifetü envâ‘i ilmi’l-hadîs, 65 nev‘in tamamı: 184 ünite, 2204 dipnot, 755 soru, 601 temrin, iki ciltte PDF (1684 sayfa). Metnin tamamı (57.320 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=81`.
+- Metin Itr neşrinden kuruldu, Fahl–Hemîm, Bintü’ş-Şâtı’ neşirleri ve OpenITI nüshasıyla karşılaştırıldı. Nüsha farkları, şerhlerin bittiği yerler ve hocaya sorulacaklar: `tools/medreseler/kaynak/ibnsalah-notlar.txt`. PDF’i `tools/medreseler/ibnsalah-pdf.py` üretir; ıstılahlar ünitenin en sonundadır.
+
 ## Tercüman ve dil konuşması (29 Aralık 2026, sw v1240)
 - `tercuman.html`, `tercuman.js`: iki pencereli karşılıklı konuşma, Türkçe ile Arapça, Farsça, İngilizce. Giriş: Namaz ve Kur’an menüsü, ezan vakti ekranının menüsü, Diller’de her dilin sayfası (`?p&d=ar|fa|en`: dil sabit).
 - Dış çeviri servisi yoktur (sahibinin kararı): cümleler bizimdir. `tools/tercuman/kalip.txt` (elle yazılan yolculuk cümleleri), `kelime.txt` (kalıplara oturtulan kelimeler) ve ders/kelime ünitelerinin Türkçesi hazır cümleleri. Derleme: `python3 tools/tercuman/derle.py`; veri değişince `tercuman.js` > `SURUM` artırılır.
