@@ -11,6 +11,8 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - Dış çeviri servisi yoktur (sahibinin kararı): cümleler bizimdir. `tools/tercuman/kalip.txt` (elle yazılan yolculuk cümleleri), `kelime.txt` (kalıplara oturtulan kelimeler) ve ders/kelime ünitelerinin Türkçesi hazır cümleleri. Derleme: `python3 tools/tercuman/derle.py`; veri değişince `tercuman.js` > `SURUM` artırılır.
 - Aynen bulunan cümle hemen okunur; bulunmazsa en yakınları konuşanın dilinde sorulur, seçilmeden okunmaz.
 - Konuşma tanıma tarayıcınındır (Web Speech). `_headers` > `microphone=(self)` bunun için açıldı; gizlilik sayfasına bölüm eklendi. `kalip.txt` ve `kelime.txt` sahibinin gözden geçirmesini bekliyor: kontrol edilecek.
+- Genişletme (sw v1241): ders ve kelime ünitelerindeki diyalogların tamamı (`data/tercuman/diyalog-*.json`, Cümleler > Diyaloglar), alıştırma cümleleri ve tek kelimeler de aranır. Dizin parça parça kurulur.
+- OPUS-MT (Helsinki) modeline bakıldı, alınmadı: içinde hazır cümle yok, çeviriyi kendisi üretir; Türkçe→Arapça puanı düşük (BLEU 14,9).
 - Test: `node tools/tercuman/tercuman-test.cjs`.
 
 ## Hız, güvenlik ve kendini onarma (28 Aralık 2026, sw v1238)
