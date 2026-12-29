@@ -43,6 +43,7 @@ def uniteler():
             r=kal(e);c=len(r.findall(s))
             if c!=1:print('DÜZELTME',i+1,no,'yer sayısı',c,e[:70])
             s=r.sub(lambda _:y,s,count=1)
+        s=re.sub('\\s+(?=[\u064b-\u0652])','',s)   # harfinden kopmuş hareke
         s=re.sub(r'\s+([،.؛:؟»)])',r'\1',re.sub(r'\s+',' ',s)).strip()
         U.append((s,T[a][1],T[b-1][1],P[i][4]))
     return U
