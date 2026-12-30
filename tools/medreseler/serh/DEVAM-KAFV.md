@@ -5,7 +5,7 @@ Radıyyüddîn İbnü'l-Hanbelî el-Halebî el-Hanefî, ö. 971/1563. Sahibinin 
 ## Durum
 - Metin kuruldu, plan çıktı: 27 ünite, 8485 kelime.
 - **Sahibi ilk ünite yazılırken izin verdi (30 Aralık 2026): "Birinci üniteyi yazdıktan sonra bana gönder ve devam et."** Kalan üniteler durmadan yazılır; ara rapor verilmez, onay sorulmaz. Yanlış bildirirse düzeltilir.
-- Yazılan ünite: 17 / 27.
+- Yazılan ünite: 20 / 27.
 - `kafv-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime en son yazılır. Kitap kaydı (medreseler.js, medreseler-veri.js) kitap bitince açılır.
 
 ## Plan
