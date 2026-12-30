@@ -4,7 +4,7 @@ kaynak/mesarik.txt (metin ve tercüme, mesarik-metin.py çıkarır) + mesarik-un
 Dipnot: [[kes|ne alındı|sayfadaki Türkçe ibare]] Keşfü'l-Meşârik'te o hadisin sayfalarında aranır, cildi ve sayfası kendiliğinden yazılır; bulunamazsa hata. [[mub 1/120|ne alındı|Arapça ibare]] okunan Mebâriku'l-ezhâr sayfası (mesarik-el-kaynak.txt)."""
 import sys,re,glob,os,unicodedata
 K='mesarik';B=f'tools/medreseler/kaynak/{K}';KL=B+'-unite/';KAY=os.environ.get('KAY','/home/user/mesarik-kaynak');ER=0
-ONS={1:12,2:7,3:7,4:7,5:7};BASI=10   # Keşf'in ön sayfaları; bir serh dosyasındaki ünite sayısı
+ONS={1:12,2:7,3:7,4:7,5:7};BASI=15   # Keşf'in ön sayfaları; bir serh dosyasındaki ünite sayısı
 def hata(*x):
     global ER;ER+=1;print(*x)
 tz=lambda s:re.sub('[^a-z0-9]','',s.lower().translate(str.maketrans('âîûçğıöşüāīūḳṣ','aiucgiosuaiuks')))
