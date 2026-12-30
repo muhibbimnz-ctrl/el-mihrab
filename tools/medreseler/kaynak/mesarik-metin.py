@@ -14,7 +14,16 @@ for l in oku(B+'-notlar.txt'):
     p=[N(x).strip() for x in l.split(' | ')]
     if len(p)<5:sys.exit('not satırı eksik: '+l[:90])
     D.setdefault(int(p[0]),[]).append(p[1:])
+def duz(x):   # dipnottaki kitap adını tek yazıma getirir
+    q=x.split('; ',1)
+    if len(q)<2 or not q[0].isdigit():return x
+    r=q[1]
+    for e,y in (('cihâd ve siyer','Cihâd'),('mesâcid ve mevâzıu’s-salât','Mesâcid'),('el-Cennetü ve sıfatü naîmihâ ve ehlihâ','el-Cenne ve sıfatü na‘îmihâ ve ehlihâ'),('Şurût','Şürût'),('Şerike','Şirket'),('îmân','Îmân'),('ikrâh','İkrâh')):
+        if r.startswith(e):r=y+r[len(e):]
+    if r[:3] not in ('el-','es-'):r=r[0].upper()+r[1:]
+    return q[0]+'; '+r
 NO={int(l.split('|')[0]):[x.strip() for x in l.split('|')[1:]] for l in oku(B+'-numara.txt')}
+NO={k:[duz(x) for x in v] for k,v in NO.items()}
 BS={int(l.split('|')[0]):[x.strip() for x in l.split('|')[1:]] for l in oku(B+'-baski.txt')}
 KY={int(l.split('|')[0]):[N(x.strip()) for x in l.split('|')[1:]] for l in oku(B+'-kuyruk.txt')}
 for l in oku(B+'-bol.txt'):
