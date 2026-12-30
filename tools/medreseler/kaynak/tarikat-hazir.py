@@ -177,7 +177,7 @@ def voc(b,num):   # hadisin harekeli metni
                 for x in json.load(open(f,encoding='utf8')):VH[b][str(x[0])]=x[1]
     return VH[b].get(str(num),'')
 def parcala(t):
-    c=re.split(r'(?<=[.؟!:»}])\s+(?=\S)|\s+(?=\((?:خ|م|د|ت|س|ط|حك|حب|هق|طك|طب|طص|طط|حد|ز|صف|دنيا|شيخ|يعلى|مج|بر)\b)',t);P_=[];kes=lambda q:len(KEL.findall(q))
+    c=re.split(r'(?<=[.؟!:»}])\s+(?=\S)|\s+(?=\((?:خ|م|د|ت|س|ط|حك|حب|هق|طك|طب|طص|طط|حد|ز|صف|دنيا|شيخ|يعلى|مج|بر|ديلم)\b)',t);P_=[];kes=lambda q:len(KEL.findall(q))
     D_=[]
     for q in c:
         while kes(q)>55:
@@ -185,11 +185,11 @@ def parcala(t):
             D_.append(q[:z].strip());q=q[z:].strip()
         if q:D_.append(q)
     for q in D_:
-        had=re.match(r'\((?:خ|م|د|ت|س|ط|حك|حب|هق|طك|طب|طص|طط|حد|ز|صف|دنيا|شيخ|يعلى|مج|بر)\b',q)
+        had=re.match(r'\((?:خ|م|د|ت|س|ط|حك|حب|هق|طك|طب|طص|طط|حد|ز|صف|دنيا|شيخ|يعلى|مج|بر|ديلم)\b',q)
         if P_ and kes(P_[-1])+kes(q)<=55 and not(had and kes(P_[-1])>=12):P_[-1]+=' '+q
         else:P_.append(q)
     return P_
-RUM=r'\((?:(?:خ|م|د|ت|س|ه|ط|قط|خز|حك|حب|هق|طك|طب|طص|طط|حد|ز|صف|دنيا|شيخ|يعلى|مج|بر|صب|قش|هب|ك|نع|عد|غ|ر|ع|خط|دى|در|ص|ش|حا|عس|ن|زر)[. ،]*)+\)'
+RUM=r'\((?:(?:خ|م|د|ت|س|ه|ط|قط|خز|حك|حب|هق|طك|طب|طص|طط|حد|ز|صف|دنيا|شيخ|يعلى|مج|بر|صب|قش|هب|ك|نع|عد|غ|ر|ع|خط|دى|در|ص|ش|حا|عس|ن|زر|ديلم|وحك)[. ،]*)+\)'
 a,b=(int(sys.argv[2]),int(sys.argv[3])) if len(sys.argv)>3 else (1,len(UN))
 GER=set()
 for no,_,t in UN:
