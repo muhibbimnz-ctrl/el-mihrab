@@ -11,9 +11,12 @@ tz=lambda s:re.sub('[^a-z0-9]','',s.lower().translate(str.maketrans('âîûçğ�
 SY={}
 def sayfa(c,p):
     if c not in SY:
-        SY[c]=[]
-        for q in open(f'{KAY}/kpdf/c{c}.t',encoding='utf8').read().split('\f'):
-            L=[l for l in q.split('\n') if l.strip()];SY[c].append(tz(' '.join(L[1:-1])))
+        SY[c]=[];X=open(f'{KAY}/kpdf/c{c}.t',encoding='utf8').read();LT=re.compile('[a-zçğışöüâîûA-ZÇĞİŞÖÜÂÎÛ]{2,}');SZ={}
+        for w in LT.findall(X):SZ[w]=SZ.get(w,0)+1
+        puan=lambda l:sum(SZ[w]>8 for w in LT.findall(l) if w in SZ)
+        duz=lambda l:l[::-1] if puan(l[::-1])>puan(l)+1 else l   # Arapçayla başlayan satır PDF metninde ters çıkar
+        for q in X.split('\f'):
+            L=[duz(l) for l in q.split('\n') if l.strip()];SY[c].append(tz(' '.join(L[1:-1])))
     i=p+ONS[c]-1;return SY[c][i] if 0<=i<len(SY[c]) else ''
 def kes(c,a,z,ib):   # ibarenin sayfası
     n=tz(ib)
