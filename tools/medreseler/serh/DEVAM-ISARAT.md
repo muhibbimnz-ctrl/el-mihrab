@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 20 / 68.
+- Yazılan ünite: 22 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -18,7 +18,8 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 
 Komutlar:
 - `$B/m 21`: ünite metni, İlmiyye farkları, muhakkik notları. `$B/syf 106 107`: baskı sayfaları `/tmp/i/x.png`.
-- `$B/a "anahtar|ibare|adet|önce|sonra" …`: kaynakta arar; `$B/a "kes|s 4/234"`: sayfayı basar. İbarede `|` olmaz; bilinmeyen anahtar bütün çağrıyı düşürür (`alm` değil `almo`). `$B/h "ibare|adet|önce|sonra"`: hadis kitapları.
+- `$B/a "anahtar|ibare|adet|önce|sonra" …`: kaynakta arar; `$B/a "kes|s 4/234"`: sayfayı basar. İbarede `|` olmaz; bilinmeyen anahtara “ANAHTAR YOK” yazar (`alm` değil `almo`). `$B/h "ibare|adet|önce|sonra"`: hadis kitapları.
+- `$B/ay 112:1 …`: âyetin mushaf yazısı; `$B/aay "harekesiz ibare"`: âyet arar. `or:` lafzı buradan alınır.
 - `$B/kur 40`: الله imlâsını düzeltir, yeni kaynağı rumuz tablosuna ekler, denetler: hata 0, fark 0 olmalı.
 - `$B/deg 21 <<'E'` … `eski ⇒ yeni` satırları … `E`: ünitede düzeltme. `$B/kayit 21`: işaretler, kaydeder, dala gönderir.
 - `$B/anahtar key rumuz "Ad" 0|1`: yeni kaynak (1 = tek cilt). Şâmile'den sayfa: `isarat-samila.py key kitapno sayfa`; yeni anahtar için önce `/home/claude/kay/key.txt` içine `#META#Header#End#`. Sayfayı bulmak: shamela_find_scoped, book_ids.
@@ -68,8 +69,8 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 18. Vücûd zâtın aynıdır; cevher-i ferd ve heyûlâ (Halebî 94–98) | 1185 | yazıldı |
 | 19. Allah’a iman ve Resûl’ü tasdik akılla vâciptir: birinci delil (Halebî 98–102) | 1137 | yazıldı |
 | 20. İkinci delil, hidayetin çeşitleri ve müşkil meselede yapılacak iş (Halebî 102–106) | 1241 | yazıldı |
-| 21. Allah’ın birliği; cisim, araz ve had olmaktan tenzih (Halebî 107–110) | 1056 |  |
-| 22. Yaratılmışa benzememek, bekā, hulûl ve ittihadın reddi, “şey” sözü (Halebî 110–114) | 1275 |  |
+| 21. Allah’ın birliği; cisim, araz ve had olmaktan tenzih (Halebî 107–110) | 1056 | yazıldı |
+| 22. Yaratılmışa benzememek, bekā, hulûl ve ittihadın reddi, “şey” sözü (Halebî 110–114) | 1275 | yazıldı |
 | 23. Allah’ın isimleri ezelîdir; zâtında hâdis bulunmaz (Halebî 114–117) | 1010 |  |
 | 24. Sübûtî sıfatlar zâta zâittir: isbat delilleri (Halebî 117–121) | 1161 |  |
 | 25. Sıfatları nefyedenlerin delilleri; sıfatların sayısı (Halebî 121–125) | 1120 |  |

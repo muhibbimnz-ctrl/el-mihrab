@@ -42,7 +42,9 @@ if __name__=='__main__':
         list(E(10).map(lambda x:os.path.exists(D+x[0]+'.txt') or C(R[x[1]],D+x[0]+'.txt'),URI.items()))
         sys.exit()
     for q in sys.argv[1:]:
-        k,r,n,a,b=(q.split('|')+['2','60','420'][len(q.split('|'))-2:])[:5];S=yukle(k);print('##',k,r)
+        k,r,n,a,b=(q.split('|')+['2','60','420'][len(q.split('|'))-2:])[:5];print('##',k,r)
+        if not os.path.exists(D+k+'.txt'):print('  ANAHTAR YOK');continue
+        S=yukle(k)
         if r[:2]=='h ':
             for q in r[2:].split(','):print('[',q,']',ham(k,*map(int,q.split('/'))))
             continue

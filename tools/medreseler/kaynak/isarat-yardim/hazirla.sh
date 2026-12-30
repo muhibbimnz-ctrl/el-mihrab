@@ -3,7 +3,7 @@
 S=${1:?scratchpad klasörü}; R=/home/user/el-mihrab; Y=$R/tools/medreseler/kaynak/isarat-yardim; export KAY=/home/claude/kay
 mkdir -p /home/claude/b $KAY $S/sahte $S/tel $S/i /tmp/i; cp $Y/* /home/claude/b/; chmod +x /home/claude/b/*; cp $Y/ocr.py $KAY/; cp $Y/tel.py $S/; cp $Y/ek.js $S/sahte/
 cp $R/medreseler.js $S/sahte/ && patch -s $S/sahte/medreseler.js $Y/sahte.patch
-apt-get install -y -q unar mdbtools poppler-utils tesseract-ocr tesseract-ocr-ara >/dev/null 2>&1
+(apt-get update -q >/dev/null 2>&1); apt-get install -y -q unar mdbtools poppler-utils tesseract-ocr tesseract-ocr-ara >/dev/null 2>&1
 pip install -q --target $S/py playwright==1.66.1 >/dev/null 2>&1; pip install -q --break-system-packages pikepdf pymupdf pillow >/dev/null 2>&1
 mkdir -p /tmp/amiri && (cd /tmp/amiri && npm pack -s @fontsource/amiri >/dev/null && tar xzf *.tgz)
 cd $R; T=tools/medreseler/kaynak
