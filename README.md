@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Kavâidü’l-fıkhiyye: kitap tamam (30 Aralık 2026, sw v1260)
+- Ebû Bekir b. Ebi’l-Kāsım el-Ehdel’in el-Ferâidü’l-behiyye’si (altmış beş küllî kaidenin nazmı): 31 ünite, 881 dipnot, 216 soru, 182 temrin, tek ciltte PDF (406 sayfa). 525 beytin tamamı harekeli ve tercümelidir, vezni kontrol edildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=84`, `medreseler.js?v=72`.
+- Metin, sitedeki bozuk düz nazım ile el-Mevâhibü’s-seniyye, el-Fevâidü’l-ceniyye ve Muhammed Sâlih Mûsâ Hüseyin şerhi karşılaştırılarak kuruldu; nüsha farkları `tools/medreseler/kaynak/kavaidf-notlar.txt`’de, mânâyı değiştirenler mukaddimededir. Üniteler `kaynak/kavaidf-unite/`, PDF’i `tools/medreseler/kavaidf-pdf.py` üretir. Eski `kavaidf` kaydı kullanıldı; müellif, vefat ve ders sayfası (`ders/el-kavaidul-fikhiyye.html`) düzeltildi.
+
 ## Kafvü’l-eser: kitap tamam (30 Aralık 2026, sw v1259)
 - Radıyyüddîn İbnü’l-Hanbelî’nin Kafvü’l-eser fî safvi ulûmi’l-eser’i (Hanefî hadis usûlü): 27 ünite, 584 dipnot, 178 soru, 175 temrin, tek ciltte PDF (326 sayfa). Metnin tamamı (8.486 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=83`.
 - Metin Ebû Gudde neşrinden kuruldu, baskının görüntüsüyle ve Nüzhetü’n-nazar’la karşılaştırıldı. Farklar, ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/kafv-notlar.txt`. PDF’i `tools/medreseler/kafv-pdf.py` üretir.
@@ -33,7 +37,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - sw v1244: telefonda yalnız yolculuk cümleleri durur (`{d}.json`, 26.860 cümle). Geri kalanı `data/tercuman/a/{d}/` altında parçalıdır; sorulan cümlenin en seyrek üç kökünün parçası iner. Kök kodu `tercuman.js` ile `arsiv.mjs`’te ortaktır (`kokleri`, `parcaNo`, `yalin`): değişirse veri yeniden kurulur, `SURUM` artırılır.
 - Hepsini kurma: `bash tools/tercuman/hepsi.sh /yol/tatoeba-challenge [sozluk]`. Fiil çekimleri `mazi.txt` + `derle.py`.
 - sw v1245: 63 eşya, 25 yer, 30 fiil, yeni hâl, sıfat, meslek, ülke ve vücut kelimeleri, üç yeni konu (kafile ve uçak, çocuklar, günlük sözler). Telefonda 38.676 cümle. Sahibinin isteğiyle sözlüklerde otomatik bağlanan 741 beyit bağı (550 Arapça, 191 Farsça) kaldırıldı; geri konmaz.
-- sw v1260: **Salavat ekranı günde bir defa** (sahibinin isteği): o gün ilk girilen bölümde çıkar, ertesi güne kadar hiçbir bölümde çıkmaz (`localStorage mihrab.gslGun`, telefonun kendi günü).
+- sw v1261: **Salavat ekranı günde bir defa** (sahibinin isteği): o gün ilk girilen bölümde çıkar, ertesi güne kadar hiçbir bölümde çıkmaz (`localStorage mihrab.gslGun`, telefonun kendi günü).
 - sw v1256: Salavat ekranında donma giderildi: ekran çizilmeden sayfa geçişi başlatılmaz (`sonra`); eskiden ilk çizim 0,6-0,8 sn gecikiyordu. Salavat yazısı `giris.js` içindedir (Amiri’nin yalnız bu metne ait harfleri, OFL); metin değişirse yazı yeniden üretilir (pyftsubset).
 - sw v1255: **Bölüm girişinde salavat** (`giris.js`): Namaz ve Kur’an, Kur’ân-ı Kerîm, Kur’an Dinle, Dirâset, İhtisas, Medrese, Kadem, Diller, Sesli Kitaplık (eski krem salavat ekranı kaldırıldı). **Ezan vakti ekranında çıkmaz** (sahibinin sözü). Düğmeye dokunulduğu anda eski sayfada açılır, yenisinde sürer (`mihrab.gsl`). Koyu yeşil ekran, altta kısa nasihat (en çok 130 harf). Dokununca hemen, dokunulmazsa 7 sn’de (`SR`) kapanır; geri dönüşte, yenilemede, bölümün iç sayfasından gelince çıkmaz. Sınama: `tools/guvenlik/giris-test.cjs`.
 - sw v1253: Konuşma ve Tercüman tablette ve bilgisayarda ortada tek sütun (en çok 860px), yazılar büyür; telefon aynı. Bilgisayarda ezan ekranı kendiliğinden gelmez, bölümden dönünce de açılmaz (`donIsaret`, `MAS`).
