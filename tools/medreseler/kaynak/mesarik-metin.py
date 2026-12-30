@@ -33,7 +33,7 @@ def temiz(h):
     a=re.sub(r'\s+',' ',a).strip();a=re.sub('»([؟!])$',r'\1»',a)
     t=re.sub(r'^\([قخم]\)\s*','',t.strip());bt=t;t=re.sub(r'\s*\((?:ö|v)\. [^)]*\)','',t);t=re.sub(r'\s*\((?:H|h)adisin devamı vardır\.?\)\.?','',t);t=re.sub(r'\s+',' ',t).strip()
     # başlık: râvi, ilk geçtiği yerde ölüm yılıyla
-    b=re.split(r': “|:\s*«|“',bt)[0];b=re.sub(r' (şöyle demiştir|dedi ki)$','',b);b=re.sub(r'\s*radıyallahu (?:Teâlâ )?anh(ümâ|ümâdan|â|üm|um)?(’[dt][ae]n)?\.?.*$','',b);b=re.sub(r'(’[dt][ae]n)( \((?:ö)\. [^)]*\))?$',lambda m:m[2] or '',b).strip()
+    b=re.split(r': “|:\s*«|“',bt)[0];b=re.sub(r' (şöyle demiştir|dedi ki)$','',b);b=re.sub(r'\s*radıyallahu (?:Teâlâ )?an\w+(?:’dan)? ve (?:\([قخم]\) )?(?=.*radıyallahu)',' ve ',b);b=re.sub(r'\s*radıyallahu (?:Teâlâ )?anh(ümâ|ümâdan|â|üm|um)?(’[dt][ae]n)?\.?.*$','',b);b=re.sub(r'(’[dt][ae]n)( \((?:ö)\. [^)]*\))?$',lambda m:m[2] or '',b).strip()
     b=re.sub(r'’[dt][ae]n( \(ö\. )',r'\1',b)
     # tercümenin içinde kalan Arapça asıllar (karşısında Arapçası vardır) ve iç içe çift tırnak
     t=re.sub(r'(?:«[^»]*»|﴿[^﴾]*﴾)[,;]?\s*(?=“)','',t);d=0;q=''
