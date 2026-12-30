@@ -4,7 +4,7 @@ Radıyyüddîn es-Sâgānî, ö. 650/1252. Komut ve sahibinin sonraki sözleri: 
 
 ## Durum
 - Plan: 150 ünite, 2269 hadis (`kaynak/mesarik-plan.txt`). Sahibi 99 üniteyi az buldu: 150 ünite, ünitede 10-15 hadis.
-- Yazılan ünite: 56 / 150 (hata 0, fark 0). İlk ünite onaylandı ("Devam böyle güzel olmuş."); kitap bitene kadar durmadan yazılır.
+- Yazılan ünite: 58 / 150 (hata 0, fark 0). İlk ünite onaylandı ("Devam böyle güzel olmuş."); kitap bitene kadar durmadan yazılır.
 
 ## Dosyalar
 - Sahibinin dosyaları (depoya KONMAZ, yalnız okunur): `14_Yayinevi_Baskisi.docx` (tahkikli Arapça), `Kesfu-l-Mesarik-Okuyucu-Cilt-1..5.docx`. Kopyaları `/home/user/mesarik-kaynak` (KAY).
