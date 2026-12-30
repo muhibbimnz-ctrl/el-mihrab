@@ -1,0 +1,194 @@
+# KAFVÜ’L-ESER FÎ SAFVİ ULÛMİ’L-ESER — 1. kısım. kaynak/kafv-unite'den kafv-kur.py ile derlenir, elle değiştirilmez
+mk: # Rumuzlar
+mk: Eski şerhlerde metin ص, şerh ش harfiyle gösterilirdi. Bu kitapta da bölümlerin adı yerine rumuzları konuldu.
+mt: Bölümlerin rumuzları
+| Rumuz | Mânâsı |
+| ص | Metin: müellifin sözü |
+| ت | Tercüme |
+| ش | Şerh |
+| مح | el-Mihrâb’ın izahı |
+| مث | Misal |
+| ق | Kaide, istisna ve ihtilaf |
+| ن | Tenbih ve nüsha notu |
+| آ | Âyet |
+| ح | Hadis |
+| حا | Hâşiye: dipnotlar ve kaynaklar |
+mt: Kaynakların rumuzları
+| Rumuz | Eser | Yeri |
+| قر | Aliyyü’l-Kārî, Şerhu Şerhi Nuhbeti’l-fiker | Sayfa |
+| يو | Münâvî, el-Yevâkīt ve’d-dürer | Cilt ve sayfa |
+| تد | Süyûtî, Tedrîbü’r-râvî | Cilt ve sayfa |
+| نز | İbn Hacer, Nüzhetü’n-nazar (Nûreddîn Itr neşri, dipnotlarıyla) | Sayfa |
+| نق | İbn Hacer, Nüzhetü’n-nazar (Abdülmuhsin el-Kāsım neşri, nüsha farklarıyla) | Sayfa |
+| غد | Abdülfettâh Ebû Gudde’nin bu kitaptaki önsözü ve dipnotları | Sayfa |
+| ذخ | İbn Bessâm, ez-Zahîra | Cilt ve sayfa |
+## الْمُصَنَّفَاتُ فِي عُلُومِ الْحَدِيثِ إِلَى «نُخْبَةِ الْفِكَرِ» | Dîbâce (1): er-Râmehürmüzî’den İbn Hacer’e hadis usûlü kitapları
+g: Müellif kitabına hadis usûlünün yazılı tarihiyle başlar. İlk tasnifleri, onların eksiklerini, İbnü’s-Salâh’ın kitabını ve bu kitabın İbn Hacer’in elinde Nuhbetü’l-fiker’e dönüşmesini sırasıyla anlatır.
+g: Buradaki bilgilerin aslı İbn Hacer’in Nüzhetü’n-nazar’daki girişidir. Müellif o girişi kısaltır, birkaç kitabın tam adını ekler, bazı cümleleri değiştirir. Bu ünitede ikisinin birleştiği ve ayrıldığı yerler gösterildi; aynı girişin geniş şerhi el-Mihrâb’daki Nüzhetü’n-nazar’ın 1. ve 2. dersindedir.
+bs: Hamdele ve salât
+p: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ. الْحَمْدُ لِلّٰهِ الَّذِي لَمْ يَزَلْ عَالِمًا قَدِيرًا، وَصَلَّى اللّٰهُ عَلَى سَيِّدِنَا مُحَمَّدٍ الَّذِي أَرْسَلَهُ إِلَى النَّاسِ بَشِيرًا وَنَذِيرًا، وَعَلَى آلِ مُحَمَّدٍ وَصَحْبِهِ وَسَلَّمَ تَسْلِيمًا كَثِيرًا.
+t: Rahmân ve Rahîm olan Allah’ın adıyla. Hamd, ezelden beri bilen ve gücü yeten Allah’a mahsustur. Allah, insanlara müjdeci ve uyarıcı olarak gönderdiği Efendimiz Muhammed’e, Muhammed’in âline ve ashâbına salât ve çokça selâm eylesin.
+k: Hamdele Nüzhetü’n-nazar’dan alınmış, fakat kısaltılmıştır. Orada “bilen ve gücü yeten” sıfatlarından sonra “diri, her şeyi ayakta tutan, işiten, gören” sıfatları, kelime-i şehâdet ve tekbir de vardır. Resûlullah’ın gönderilişi de “insanlara, hepsine birden” diye kayıtlanmıştır.[^1] Müellif bunları almamıştır.
+k: Hamdden sonra Resûlullah’a salât getirmek âlimlerin âdetidir. Aliyyü’l-Kārî bunu Nevevî’den nakleder ve Mücâhid’in “Senin şanını yükseltmedik mi?” âyetine verdiği mânâyı ekler: Allah anıldığında Resûl’ü de O’nunla birlikte anılır.[^2]
+k: “Âl”in mânâsında iki rivayet vardır. İbn Abbas’a nisbet edilen söze göre âl, Ali, Ca‘fer, Akīl ve Abbas’ın çocuklarıdır. Diğer rivayette ise “Muhammed’in âli, takvâ sahibi herkestir” denir. Aliyyü’l-Kārî birincisini nesep yönünden, ikincisini din yönünden verilmiş mânâ sayar.[^3]
+or: 94:4 | وَرَفَعْنَا لَكَ ذِكْرَكَ | “Senin şanını yükseltmedik mi?” Aliyyü’l-Kārî, hamdin ardından salât getirilmesini açıklarken bu âyeti anar.
+ky: نق 78 | Nüzhe’deki hamdelenin tamamı
+ky: قر 136 | hamd ile salâtın birlikte söylenmesi
+ky: قر 135 | âl kelimesinin iki mânâsı
+bs: Hadis ıstılahında ilk kitap: el-Muhaddisü’l-fâsıl
+p: أَمَّا بَعْدُ: فَإِنَّ التَّصَانِيفَ فِي اصْطِلَاحِ أَهْلِ الْحَدِيثِ، قَدْ كَثُرَتْ فِي الْقَدِيمِ وَالْحَدِيثِ، فَمِنْ أَوَّلِ مَنْ صَنَّفَ فِي ذٰلِكَ الْقَاضِي أَبُو مُحَمَّدٍ الرَّامَهُرْمُزِيُّ فِي كِتَابِهِ «الْمُحَدِّثِ الْفَاصِلِ بَيْنَ الرَّاوِي وَالْوَاعِي»، لٰكِنَّهُ لَمْ يَسْتَوْعِبْ،
+t: Bundan sonra: Hadis ehlinin ıstılahına dair tasnifler eski devirde de yeni devirde de çoğalmıştır. Bu konuda ilk tasnif yapanlardan biri, el-Muhaddisü’l-fâsıl beyne’r-râvî ve’l-vâî (Rivayet edenle kavrayanı ayıran muhaddis) adlı kitabıyla Kādî Ebû Muhammed er-Râmehürmüzî’dir; fakat o, bütün bahisleri kitabına almamıştır.
+k: **Tasnif**, lugatte bir şeyin kısımlarını birbirinden ayırmaktır; kitap yazmaya bu ad buradan verilmiştir.[^1] Müellif, sözün türlerini bir araya getirip sınıf sınıf dizer.[^2]
+k: **Istılah**, bir topluluğun bir şeye, ilk mânâsından alınıp yeni mânâya aktarılan bir isim vermekte birleşmesidir.[^3] “Hadis ehlinin” kaydı, sözü muhaddislerin kendi aralarında kullandığı lafızlara ayırır.[^2] Meselâ “hasen” lugatte güzel demektir; muhaddisler ise bu kelimeyi, sahihin öbür şartlarını taşıdığı hâlde râvisinin zabtı daha hafif olan hadise ad yapmıştır.[^4]
+k: Metinde “ilk tasnif yapan” değil, “ilk tasnif yapanlardan” denilmiştir. Aliyyü’l-Kārî bu ifadenin sebebini açıklar: Aynı çağda birkaç kişinin eser vermiş olması mümkündür ve hangisinin önce yazdığı kesin bilinmemektedir. Bu sebeple öncelik bir kişiye verilmemiş, Râmehürmüzî ilklerden biri sayılmıştır.[^5]
+k: Râmehürmüzî, Hûzistan’daki Râmehürmüz beldesine nisbet edilir. Hûzistan beldelerinde kadılık yapmış, 360 yılı dolaylarına kadar yaşamıştır.[^6] Kitabının eksik kalması, Münâvî’ye göre bu ilmi ilk ortaya koyanlardan olmasındandır.[^7]
+k: Kitabın adındaki “fâsıl”, ayıran demektir. Aliyyü’l-Kārî’ye göre ayrılan iki taraf, hadisi yalnız nakleden râvi ile naklettiğini kavrayan kimsedir; hadis yolları ile isnadların birbirinden ayrılması da kastedilmiş olabilir.[^5]
+kd: İlk müstakil kitabın hangisi olduğunda iki neşreden de farklı konuşur. Bu kitabı neşreden Ebû Gudde, müstakil olarak yazılan ilk eserin el-Muhaddisü’l-fâsıl olduğunu söyler.[^8] Nüzhe’yi neşreden Nûreddîn Itr ise bunu kesin bir dille söyleyenlere karşı çıkar; Müslim ve Tirmizî gibi daha önceki imamların emeğinin böylece görmezden gelindiğini belirtir.[^9]
+dk: Nüzhe metninde kitabın adı yalnız “el-Muhaddisü’l-fâsıl”dır. Tam ad, Nüzhe’nin bazı nüshalarında ziyade veya kenar notu olarak bulunur.[^10] Müellif tam adı metnin içinde vermiştir. Nüzhe’de “çoğalmıştır” fiilinden sonra gelen “imamlar tarafından” kaydını ise almamıştır.[^10]
+ky: يو 1/205 | tasnifin lugat mânâsı
+ky: قر 136 | kitap yazmaya niçin tasnif denildiği
+ky: يو 1/206 | ıstılahın tarifi
+ky: نز 65 | hasenin ıstılah mânâsı
+ky: قر 137 | “ilk yazanlardan” ifadesinin sebebi
+ky: يو 1/207 | Râmehürmüzî’nin memleketi, kadılığı ve yaşadığı devir
+ky: يو 1/208 | kitabın eksik kalmasının sebebi
+ky: غد 17 | ilk müstakil kitap hakkındaki söz
+ky: نز 38 | öncekilerin emeğinin hatırlatılması
+ky: نق 78 | Nüzhe nüshalarında kitabın adı
+bs: Hâkim ve Ebû Nuaym
+p: وَالْحَاكِمُ أَبُو عَبْدِ اللّٰهِ النَّيْسَابُورِيُّ، لٰكِنَّهُ لَمْ يُهَذِّبْ وَلَمْ يُرَتِّبْ، وَتَلَاهُ أَبُو نُعَيْمٍ الْأَصْبَهَانِيُّ، فَعَمِلَ عَلَى كِتَابِهِ مُسْتَخْرَجًا وَأَبْقَى أَشْيَاءَ لِلْمُتَعَقِّبِ.
+t: Biri de el-Hâkim Ebû Abdullah en-Nîsâbûrî’dir; fakat o, eserini ne ayıklamış ne de düzene koymuştur. Onun ardından Ebû Nuaym el-İsbahânî geldi. Hâkim’in kitabı üzerine bir müstahrec yaptı ve arkadan gelip eksikleri araştıracak olana birtakım şeyler bıraktı.
+k: Hâkim’in burada kastedilen kitabı Ma‘rifetü ulûmi’l-hadîs’tir.[^1] Ona iki ayrı eksik nisbet edilir. **Tehzîb**, bir şeyi arıtmak ve fazlasından ayırmaktır. **Tertîb** ise her şeyi yerine koymaktır; ıstılahta, çok sayıdaki şeyi aralarında öncelik ve sonralık bağı bulunan tek bir bütün hâline getirmeye denir.[^2] Buna göre birinci eksik muhtevada, ikincisi bahislerin sırasındadır.
+k: **Müstahrec**, bir hadis kitabının hadislerini, o kitabın müellifine uğramadan, kendi isnadıyla rivayet eden kimsenin meydana getirdiği eserdir. Yazanın isnadı, asıl müellifin şeyhinde veya onun daha üstündeki bir râvide birleşir.[^3]
+k: “Müteakkıb”, arkadan gelen kimsedir; itiraz eden mânâsına da gelir. İki mânâda da sözün gösterdiği aynıdır: Ebû Nuaym’dan sonra bu ilimde yapılacak iş kalmıştır.[^4]
+kd: Buradaki müstahrecin, hadis kitapları için kullanılan bu mânâda olup olmadığı açık değildir. Aliyyü’l-Kārî’nin zikrettiği bir görüşe göre Ebû Nuaym, Hâkim’in kitabına bazı şeyler ilave etmiş ve onun kaçırdıklarını tamamlamıştır.[^4] Aliyyü’l-Kārî kelimeyi önce râ harfinin kesresiyle, yani «مُسْتَخْرِجًا» diye okur; o zaman mânâ, “kitaba ilavede bulunarak çalıştı” olur.[^5] Elimizdeki baskıda râ harfi fethalıdır; tercüme buna göre yapıldı.
+ky: نق 79 | Hâkim’in kitabının adı
+ky: يو 1/209 | tehzîb ve tertîbin mânâları
+ky: تد 1/117 | müstahrecin ıstılah mânâsı
+ky: قر 139 | müstahrec kelimesinin buradaki mânâsı
+ky: قر 138 | râ harfinin kesresiyle okunuşu
+bs: Hatîb el-Bağdâdî
+p: ثُمَّ جَاءَ الْخَطِيبُ أَبُو بَكْرٍ الْبَغْدَادِيُّ، فَصَنَّفَ فِي قَوَانِينِ الرِّوَايَةِ كِتَابًا سَمَّاهُ «الْكِفَايَةَ»، وَفِي آدَابِهَا كِتَابَهُ «الْجَامِعَ لِآدَابِ الشَّيْخِ وَالسَّامِعِ»، وَقَلَّ فَنٌّ مِنْ فُنُونِ الْحَدِيثِ إِلَّا وَقَدْ صَنَّفَ فِيهِ كِتَابًا مُفْرَدًا،
+p: فَكَانَ كَمَا قَالَ الْحَافِظُ أَبُو بَكْرِ بْنُ نُقْطَةَ: كُلُّ مَنْ أَنْصَفَ عَلِمَ أَنَّ الْمُحَدِّثِينَ بَعْدَ الْخَطِيبِ عِيَالٌ عَلَى كُتُبِهِ.
+t: Sonra Hatîb Ebû Bekir el-Bağdâdî geldi. Rivayetin kanunları hakkında el-Kifâye adını verdiği bir kitap, rivayetin âdâbı hakkında da el-Câmi‘ li-âdâbi’ş-şeyh ve’s-sâmi‘ (Şeyhin ve dinleyenin âdâbını toplayan) adlı kitabını tasnif etti. Hadis fenlerinden, hakkında ayrı bir kitap yazmadığı fen pek azdır.
+t: ¶ Böylece o, hâfız Ebû Bekir İbn Nukta’nın dediği gibi oldu: “İnsaf eden herkes bilir ki Hatîb’den sonraki muhaddisler onun kitaplarına muhtaçtır.”
+k: **Kanun**, altına giren bütün cüz’î meselelere uyan ve onların hükmü kendisinden bilinen küllî kaidedir.[^1] el-Kifâye bu küllî kaidelere, el-Câmi‘ ise hadisi nakleden şeyh ile dinleyen talebenin uyacağı âdâba ayrılmıştır. Aliyyü’l-Kārî “şeyh” kelimesini hadisi eda etme, “sâmi‘” kelimesini hadisi alma hâline bağlar.[^2]
+k: Bir kimsenin ıyâli, geçimini onun sağladığı kimselerdir. Muhaddislerin Hatîb’in kitaplarının ıyâli olması, bu ilimde ihtiyaç duyduklarını o kitaplardan almaları demektir.[^3] Münâvî’ye göre o kitaplar bulunurken başkasına ihtiyaç kalmamıştır.[^4] Aynı yerde Hatîb’in eserlerinin elliyi geçtiği de yazılıdır.
+kd: Aliyyü’l-Kārî bu sözün bir benzerini hatırlatır. İmam Şâfiî, “İnsanların hepsi fıkıhta Ebû Hanîfe’nin ıyâlidir” demiştir. Kendisine nisbet edilen açıklamaya göre fıkıh soru ve cevaptan ibarettir. Soruları koyan Ebû Hanîfe olduğundan ilmin yarısı onundur. Cevapların hepsinde yanıldığını karşı çıkanlar da söylemediğine göre, kalan yarının da bir kısmı onundur; böylece dörtte üç ona teslim edilir.[^5]
+dk: İbn Nukta’nın sözü burada mânâ ile nakledilmiştir. Kendi kitabı et-Takyîd’de cümle şöyledir: “Aklı başında hiç kimse, hadis ashabının sonrakilerinin Ebû Bekir el-Hatîb’e muhtaç olduğunda şüphe etmez.”[^6] el-Câmi‘in meşhur adı da el-Câmi‘ li-ahlâki’r-râvî ve âdâbi’s-sâmi‘dir. Müellif kitabı, Nüzhe’de geçtiği adla anmıştır.[^7]
+ky: يو 1/210 | kanunun tarifi
+ky: قر 139 | şeyh ve sâmi‘ kelimelerinin karşılığı
+ky: قر 140 | ıyâl kelimesinin mânâsı
+ky: يو 1/211 | sözün mânâsı ve Hatîb’in eserlerinin sayısı
+ky: قر 141 | İmam Şâfiî’nin sözü ve açıklaması
+ky: نق 80 | İbn Nukta’nın kendi lafzı
+ky: نق 79 | el-Câmi‘in meşhur adı
+bs: Kādî İyâz ve Ebû Hafs el-Meyyânicî
+p: ثُمَّ جَاءَ بَعْضُ مَنْ تَأَخَّرَ عَنِ الْخَطِيبِ، فَأَخَذَ مِنْ هٰذَا الْعِلْمِ بِنَصِيبٍ، فَجَمَعَ الْقَاضِي عِيَاضٌ كِتَابًا لَطِيفًا سَمَّاهُ «الْإِلْمَاعَ إِلَى أُصُولِ الرِّوَايَةِ وَالسَّمَاعِ»، وَأَبُو حَفْصٍ الْمَيَّانِجِيُّ جُزْءًا سَمَّاهُ «مَا لَا يَسَعُ الْمُحَدِّثَ جَهْلُهُ»، إِلَى غَيْرِ ذٰلِكَ مِنَ التَّصَانِيفِ الَّتِي اشْتَهَرَتْ، وَبُسِطَتْ وَاخْتُصِرَتْ.
+t: Sonra Hatîb’den sonrakilerin bazısı geldi ve bu ilimden bir pay aldı. Kādî İyâz, el-İlmâ‘ ilâ usûli’r-rivâye ve’s-semâ‘ (Rivayet ve semâın usûlüne işaret) adını verdiği küçük ve güzel bir kitap derledi. Ebû Hafs el-Meyyânicî de Mâ lâ yese‘u’l-muhaddise cehlüh (Muhaddisin bilmemesi câiz olmayan şeyler) adını verdiği bir cüz derledi. Meşhur olmuş, kimi geniş tutulmuş, kimi kısaltılmış daha başka tasnifler de vardır.
+k: **Cüz**, burada kısa risale demektir.[^1] Addaki «لَا يَسَعُ» sözü, bir şeyin yerinde olmadığını bildirir. Risalenin adı buna göre “muhaddisin bilmemesi yakışık almayan şeyler” mânâsındadır.[^2]
+kd: Risalenin değerinde neşredenler ağır konuşmuştur. Ebû Gudde, bu cüzün adının güzel, muhtevasının zayıf olduğunu söyler. Ona göre İbn Hacer onu Nuhbe şerhinin girişinde anmasaydı risale tanınmazdı.[^3] Nûreddîn Itr de aynı kanaattedir ve burada İbnü’l-Esîr’in Câmiu’l-usûl’ünün başındaki hadis ilimleri bölümünün anılmasını daha uygun bulur.[^4]
+kd: Ebû Hafs’ın nisbesi ihtilaflıdır. Aliyyü’l-Kārî onu Azerbaycan’daki Meyâne beldesine bağlar.[^1] Ebû Gudde ise onun, Mağrib’de Mehdiye’nin köylerinden Meyyâniş’e mensup Ebû Hafs Ömer b. Abdülmecîd olduğunu yazar. Bu zat Mekke’ye yerleşmiş ve 581’de orada vefat etmiştir; adındaki cîm harfi de şînden dönmüştür.[^5]
+dk: Münâvî bu Ebû Hafs’ı, Ebû İshak eş-Şîrâzî’nin arkadaşı olan Şâfiî fakihi zannetmiş ve hayatını ona göre anlatmıştır.[^6] Ebû Gudde’nin verdiği vefat tarihi bununla bağdaşmaz.[^5] İzahta Ebû Gudde’nin verdiği bilgi esas alındı.
+dk: Kādî İyâz’ın kitabı Nüzhe’de yalnız “el-İlmâ‘” diye anılır; müellif adın devamını da yazar. Kitabın tam adı ise el-İlmâ‘ ilâ ma‘rifeti usûli’r-rivâye ve takyîdi’s-semâ‘dır.[^7] Nüzhe’de geniş kitaplar için “bilgisi çok olsun diye”, kısa kitaplar için “anlaşılması kolay olsun diye” denilerek sebep de gösterilmiştir; müellif bu iki sebebi almamıştır.[^8]
+ky: قر 142 | cüz kelimesinin buradaki mânâsı
+ky: قر 143 | risale adının mânâsı
+ky: غد 37 | Meyyânicî’nin risalesi hakkındaki söz
+ky: نز 39 | Itr’ın teklifi
+ky: غد 36 | Meyyânicî nisbesi ve hayatı
+ky: يو 1/213 | Münâvî’nin verdiği hayat hikâyesi
+ky: نق 80 | el-İlmâ‘ın tam adı
+ky: نق 81 | geniş ve kısa yazmanın sebepleri
+bs: İbnü’s-Salâh ve Mukaddime
+p: إِلَى أَنْ جَاءَ الْحَافِظُ الْفَقِيهُ تَقِيُّ الدِّينِ أَبُو عَمْرٍو عُثْمَانُ بْنُ الصَّلَاحِ عَبْدِ الرَّحْمٰنِ الشَّهْرَزُورِيُّ نَزِيلُ دِمَشْقَ، فَجَمَعَ - لَمَّا وُلِّيَ تَدْرِيسَ الْحَدِيثِ بِالْمَدْرَسَةِ الْأَشْرَفِيَّةِ - كِتَابَهُ الْمَشْهُورَ، فَهَذَّبَ فُنُونَهُ، وَأَمْلَاهُ شَيْئًا بَعْدَ شَيْءٍ، فَلِهٰذَا لَمْ يَتَنَاسَبْ وَضْعُهُ،
+p: وَاعْتَنَى بِتَصَانِيفِ الْخَطِيبِ الْمُتَفَرِّقَةِ فَجَمَعَ شَتَاتَ مَقَاصِدِهَا، وَضَمَّ إِلَيْهِ مِنْ تَصَانِيفِ غَيْرِهِ نُخَبَ فَوَائِدِهَا، فَاجْتَمَعَ فِي كِتَابِهِ مَا تَفَرَّقَ فِي غَيْرِهِ،
+t: Nihayet Dımaşk’a yerleşen hâfız ve fakih Takıyyüddîn Ebû Amr Osman b. es-Salâh Abdurrahman eş-Şehrezûrî geldi. Eşrefiyye Medresesi’nde hadis okutma vazifesi kendisine verilince meşhur kitabını topladı. Kitabın fenlerini ayıkladı ve onu parça parça imlâ etti (yazdırdı). Bu yüzden kitabın düzeni birbirine uygun olmadı.
+t: ¶ Hatîb’in dağınık hâldeki tasniflerine özen gösterdi, onların ayrı ayrı yerlerde duran maksatlarını topladı ve bunlara başkalarının tasniflerindeki faydaların seçkinlerini ekledi. Böylece başka kitaplarda dağılmış olan, onun kitabında bir araya geldi.
+k: “Salâh”, müellifin babası Salâhuddîn Abdurrahman’ın lakabının kısaltılmışıdır; İbnü’s-Salâh künyesi buradan gelir. Şehrezûr, Musul ile Hemedan arasında bir beldedir.[^1] İbnü’s-Salâh 577’de doğmuş, 643’te vefat etmiştir.[^2] [^3]
+k: **İmlâ**, zihindekini dile getirip yazdırmaktır.[^3] Dersler ilerledikçe yazdırıldığı için bahisler baştan bir plana göre dizilmemiştir.[^4] Süyûtî, uygun düzenin nasıl olacağını da nakleder: Yalnız metinle ilgili, yalnız isnadla ilgili ve ikisinde ortak olan bahislerin ayrı ayrı toplanması gerekirdi.[^5]
+k: Düzenin sonradan niçin düzeltilmediğini Bikāî şöyle nakleder: İmlâ sırasında kitabı kalabalık bir topluluk yazıyordu. Müellif daha iyi bir tertip düşündüğünde, yazanların nüshalarını ve gönüllerini gözeterek değiştirmedi; çünkü bir kısmı orada bulunmazsa nüshalar birbirine aykırı düşerdi. İmlâ 630 yılında başlamış, 634 yılının başında bitmiştir.[^6]
+mh: Bu parça, İbnü’s-Salâh’ın kitabının iki yönünü birlikte gösterir. Kitap kapsayıcıdır; önceki eserlerde dağınık duran bilgi onda toplanmıştır. Tertibi ise ders ders yazıldığı için dağınıktır. İbn Hacer’in Nuhbe’de yeni bir tertip kurması bu ikinci yönle ilgilidir.
+dk: Nüzhe’nin ibaresi «مِنْ غَيْرِهَا نُخَبَ فَوَائِدِهَا» şeklindedir. «فَوَائِدِهَا» kelimesindeki zamirin, Hatîb’in eserlerine mi başka eserlere mi gittiği tartışılmıştır.[^7] Müellif ibareyi “başkalarının tasniflerinden” diye açık yazmış, böylece zamir o tasniflere bağlanmıştır. Buradaki “başkaları”, Hatîb’den başka müelliflerdir.
+ky: قر 144 | İbnü’s-Salâh’ın adı ve beldesi
+ky: يو 1/217 | doğum yılı
+ky: يو 1/218 | vefat yılı
+ky: قر 145 | düzenin uygun olmama sebebi
+ky: تد 1/44 | uygun düzenin açıklaması
+ky: غد 41 | imlânın süresi ve tertibin değiştirilmemesi
+ky: قر 146 | zamirin nereye gittiği
+bs: Mukaddime üzerine yapılan çalışmalar
+p: فَلِهٰذَا عَكَفَ النَّاسُ عَلَيْهِ وَسَارُوا بِسَيْرِهِ، مَا بَيْنَ نَاظِمٍ لَهُ وَمُخْتَصِرٍ، وَمُسْتَدْرِكٍ عَلَيْهِ وَمُنْتَصِرٍ، وَمُعَارِضٍ لَهُ وَمُقْتَصِرٍ.
+t: Bu sebeple insanlar o kitaba yöneldi ve onun yolundan yürüdü. Kimi onu nazma çekti, kimi kısalttı; kimi eksiklerini tamamladı, kimi onu savundu; kimi ona karşılık verdi, kimi de bir kısmıyla yetindi.
+k: Metinde altı çalışma türü ikişer ikişer sıralanır. **İhtisar** ile **iktisar** birbirine karıştırılmamalıdır. İhtisarda maksadın tamamı daha az lafızla verilir; iktisarda ise maksatların yalnız bir kısmı alınır.[^1]
+k: Cetveldeki isimlerin çoğu Aliyyü’l-Kārî’nin verdiği misallerdir.[^1] Irâkī’nin en-Nüket’ini müntasıra misal veren ise Münâvî’dir. Münâvî, muârızın misali olarak da Bulkīnî’yi anar.[^2]
+dk: Nüzhe’deki eşleştirme farklıdır. Orada “tamamlayan” ile “bir kısmıyla yetinen”, “karşılık veren” ile “savunan” yan yanadır.[^3] Müellif “savunan” ile “bir kısmıyla yetinen”in yerini değiştirmiştir. Türler aynı kaldığı için mânâ değişmez.
+tb: Mukaddime üzerine yapılan çalışmaların türleri
+| Tür | Yapılan iş | Misali |
+| Nâzım | Kitabı manzum hâle getirir | Irâkī |
+| Muhtasır | Maksadın tamamını kısa lafızla verir | Nevevî, İbn Kesîr |
+| Müstedrik | Kaçırılanı tamamlar | Bulkīnî, Moğultay |
+| Müntasır | Kitabı savunur | Irâkī (en-Nüket’inde), İbn Hacer |
+| Muârız | Lafız, mânâ ve tertibine itiraz eder veya benzerini yazar | İbn Ebi’d-Dem |
+| Muktasır | Bir kısmıyla yetinir | Âlimlerin birçoğu |
+ky: قر 147 | ihtisar ile iktisarın farkı, çalışma türlerinin misalleri
+ky: يو 1/221 | Münâvî’nin verdiği misaller
+ky: نق 82 | Nüzhe’deki sıra
+bs: İbn Hacer el-Askalânî
+p: إِلَى أَنْ جَاءَ الْحَافِظُ الْإِمَامُ، شَيْخُ الْإِسْلَامِ، نَاصِرُ سُنَّةِ سَيِّدِ الْأَنَامِ، الْمُتَرْجَمُ بِفَيْلَسُوفِ عِلَلِ الْأَخْبَارِ وَطَبِيبِهَا، الْمَنْعُوتُ - لِمَا أَنَّهُ الْمُقَدَّمُ - بِإِمَامِ طَائِفَةِ أَهْلِ الْحَدِيثِ وَخَطِيبِهَا، السَّابِقُ فِي مَعْرِفَةِ صَحِيحِ وَسَقِيمِ الْخَبَرِ، قَاضِي الْقُضَاةِ شِهَابُ الدِّينِ أَحْمَدُ بْنُ حَجَرٍ، الْعَسْقَلَانِيُّ الْأَصْلِ، الْمِصْرِيُّ الشَّافِعِيُّ.
+t: Nihayet hâfız, imam, şeyhülislâm, mahlûkatın efendisinin sünnetine yardım eden Şihâbüddîn Ahmed b. Hacer geldi. O, “haberlerin illetlerinin filozofu ve tabibi” diye anılmış, önde tutulduğu için “hadis ehli topluluğunun imamı ve hatibi” diye vasıflanmıştır. Haberin sahihini ve sakîmini bilmekte öne geçmiş bir kādılkudâttır. Aslen Askalânlı, Mısırlı ve Şâfiî’dir.
+k: Bu övgü müellifin kendi ilavesidir. Nüzhe’de konuşan İbn Hacer olduğundan söz burada “Kardeşlerden biri benden istedi” diye devam eder.[^1] Müellif üçüncü şahısla anlatır ve Hanefî olduğu hâlde Şâfiî olan İbn Hacer’i bu ilmin önderi sayar.
+k: “İlletlerin tabibi” sözünde illet kelimesinin iki mânâsı kullanılmıştır. İllet lugatte hastalıktır, muhaddislere göre ise, görünüşte kusursuz olan bir hadisin sıhhatine zarar veren kapalı ve gizli sebeptir.[^2] “Sakîm” de lugatte hasta demektir ve burada sahihin karşılığı olarak kullanılmıştır.
+k: **Şeyhülislâm**, hükümlerde kendisine başvurulan âlimdir.[^3] **Hâfız** için ise birkaç ölçü verilmiştir; Aliyyü’l-Kārî bunları İbn Hacer’in “el-Hâfız” vasfını açıklarken sıralar.[^4]
+kd: Bu sayılarda birlik yoktur. Cezerî’nin tarifinde sayı bulunmaz; ölçü rivayet ve kavrayıştır.[^5] Hâkim en-Nîsâbûrî’nin “el-Hâkim” diye anılması da bu cetveldeki mertebeyle karıştırılmamalıdır; metinde o kelime bir kişinin tanındığı addır.
+dk: Müellif kitap boyunca İbn Hacer’i çoğunlukla “kādılkudât” (kadıların kadısı, başkadı) diye anar. Ebû Gudde bu adlandırmanın câiz olup olmadığında ihtilaf bulunduğunu hatırlatır ve “İbn Hacer” demekte bir kusur görmez.[^6] Sonraki ünitelerde “kādılkudât” geçtiğinde kastedilen İbn Hacer’dir.
+tb: Hadis âlimlerinin mertebeleri
+| Mertebe | Muhakkiklerden bir topluluğa göre | Cezerî’ye göre |
+| Râvi | – | Hadisi isnadıyla nakleden |
+| Muhaddis | – | Hadisi rivayet yönünden alan, dirayet yönünden ona özen gösteren |
+| Hâfız | İlmi yüz bin hadisi kuşatan | Kendisine ulaşanı rivayet eden ve ihtiyaç duyulanı kavrayan |
+| Hüccet | İlmi üç yüz bin hadisi kuşatan | – |
+| Hâkim | Rivayet edilen hadislerin tamamını metin, isnad, cerh, ta‘dîl ve tarih yönünden kuşatan | – |
+ky: نق 83 | Nüzhe’de sözün devamı
+ky: تد 1/295 | illetin ıstılah mânâsı
+ky: قر 120 | şeyhülislâmın mânâsı
+ky: قر 121 | hâfız, hüccet ve hâkim
+ky: قر 122 | Cezerî’nin râvi, muhaddis ve hâfız tarifleri
+ky: غد 16 | müellifin İbn Hacer’i anma şekli
+bs: Nuhbetü’l-fiker
+p: فَلَخَّصَ الْمُهِمَّ مِنْ هٰذَا الِاصْطِلَاحِ، مِمَّا جَمَعَهُ فِي كِتَابِهِ الْحَافِظُ ابْنُ الصَّلَاحِ، مَعَ فَرَائِدَ ضُمَّتْ إِلَيْهِ، وَفَوَائِدَ زِيدَتْ عَلَيْهِ، فِي أَوْرَاقٍ قَلِيلَةٍ، هِيَ فِي نَفْسِهَا جَلِيلَةٌ، سَمَّاهَا «نُخْبَةَ الْفِكَرِ، فِي مُصْطَلَحِ أَهْلِ الْأَثَرِ»، فَصَارَتْ جَدِيرَةً - إِذْ صَغُرَتْ حَجْمًا، وَتَرَاءَتْ نَجْمًا - لِكُلِّ أَثَرِيٍّ: بِقَوْلِ مَنْ قَالَ:
+t: O, hâfız İbnü’s-Salâh’ın kitabında topladıklarından bu ıstılahın önemli olanını, kendisine eklenen eşsiz inciler ve üzerine ilave edilen faydalarla birlikte, az sayıda yaprakta özetledi. O yapraklar kendi başına kıymetlidir. Onlara Nuhbetü’l-fiker fî mustalahi ehli’l-eser (Hadis ehlinin ıstılahı hakkında düşüncelerin seçkini) adını verdi. Hacmi küçük olduğu, fakat bir yıldız gibi göründüğü için bu yapraklar, hadisle meşgul olan herkesin gözünde şu sözü söyleyenin sözüne lâyık oldu:
+k: **Telhîs**, maksatların tamamını kısa sözle vermektir.[^1] Kelimenin aslı, gözdeki çapağı gidermektir; fazlalığı atıp maksatla yetinme mânâsı buradan gelir.[^2]
+k: **Nuhbe**, seçilen şeydir; “fiker”, fikir kelimesinin çoğuludur. Kitabın adı, bu ilimde düşünülüp ortaya konulanların seçkini demektir.[^2] **Eser** lugatte geriye kalan izdir. Istılahta ise, Sehâvî’nin mutemet saydığı görüşe göre merfû olsun mevkuf olsun bütün hadislere denir.[^2]
+k: Metin, eklenenleri iki kelimeyle anlatır. Ferâid, ferîdenin çoğuludur ve büyük inciler demektir. Aliyyü’l-Kārî’ye göre Nüzhe’deki iki ifadeden birincisi, âlimlerin sözleriyle ilgili ince nükteleri gösterir. İkincisi ise öncekilerin kaçırdığı veya sonrakiler zamanında ortaya çıkan ilave meselelerdir.[^3]
+kd: Fakihlerden bir kısmı “eser” kelimesini yalnız mevkufa, yani sahâbînin sözüne ayırmıştır.[^3] Hem Nuhbe’nin hem de bu kitabın adındaki “eser” birinci, geniş mânâdadır.
+dk: Nüzhe’de İbn Hacer, Nuhbe’yi kendi bulduğu bir tertip üzere yazdığını da söyler.[^4] Müellif bu cümleyi almamıştır.
+ky: يو 1/222 | telhîsin mânâsı
+ky: قر 148 | telhîsin aslı, nuhbe ve eserin mânâsı
+ky: قر 149 | eserin mevkufa ayrılması; ferâid ile fevâidin farkı
+ky: نق 83 | tertip hakkındaki söz
+bs: Yıldız beyti
+b: وَالنَّجْمُ تَسْتَصْغِرُ الْأَبْصَارُ صُورَتَهُ | وَالذَّنْبُ لِلطَّرْفِ لَا لِلنَّجْمِ فِي الصِّغَرِ
+t: Gözler yıldızın suretini küçük görür; bu küçüklükte kusur yıldızın değil, bakışındır.
+k: Beyit Ebü’l-Alâ el-Maarrî’nindir; müellif şairin adını vermez.[^1] Yıldız uzaktan bakıldığı için küçük görünür, kendisi küçük değildir. Nuhbe de yaprak sayısına bakılarak küçük görülür, fakat içindeki ilim bununla ölçülmez. Kusur kitapta değil, ona yalnız hacmiyle bakandadır.
+ky: ذخ 3/457 | beytin sahibi
+oz: Müellif, girişini Nüzhetü’n-nazar’dan kısaltarak almış; kitap adlarını tamamlamış, İbn Hacer hakkındaki övgüyü kendisi eklemiştir.
+oz: Hadis ıstılahında ilk eser verenlerden biri Râmehürmüzî’dir; onu Hâkim, Ebû Nuaym ve Hatîb takip etmiştir.
+oz: Râmehürmüzî bütün bahisleri almamış, Hâkim kitabını ayıklayıp tertip etmemiş, Ebû Nuaym sonrakilere iş bırakmıştır. Hatîb ise hemen her fen için ayrı kitap yazmıştır.
+oz: İbnü’s-Salâh’ın kitabı dağınık bilgiyi bir araya getirmiştir; parça parça imlâ edildiği için tertibi uygun düşmemiştir.
+oz: Kitap üzerine altı türlü çalışma yapılmıştır: nazım, ihtisar, tamamlama, savunma, karşılık verme ve bir kısmıyla yetinme.
+oz: İbn Hacer bu ilmin önemli bahislerini, ilavelerle birlikte Nuhbetü’l-fiker’de özetlemiştir.
+al: Metinde niçin “ilk tasnif yapan” değil de “ilk tasnif yapanlardan” denilmiştir? | Aliyyü’l-Kārî’ye göre aynı çağda birkaç kişinin yazmış olması mümkündür ve hangisinin önce yazdığı kesin bilinmemektedir. Bu sebeple öncelik bir kişiye verilmemiştir.
+al: Hâkim’in kitabına nisbet edilen iki eksiği birbirinden ayırınız. | Tehzîb edilmemesi, muhtevasının ayıklanıp arıtılmamasıdır. Tertip edilmemesi, bahislerin yerli yerine konulmamasıdır.
+al: İhtisar ile iktisar arasındaki fark nedir? | İhtisarda maksadın tamamı daha az lafızla verilir. İktisarda maksatların yalnız bir kısmı alınır, kalanı bırakılır.
+al: İbnü’s-Salâh’ın kitabının tertibi niçin uygun düşmemiş ve sonradan niçin düzeltilmemiştir? | Kitap dersler ilerledikçe parça parça imlâ edilmiştir. Yazanların nüshaları birbirine aykırı düşmesin diye müellif ilk hâlini değiştirmemiştir.
+al: “İnsanların hepsi fıkıhta Ebû Hanîfe’nin ıyâlidir” sözü kimindir ve bu ünitede niçin zikredilmiştir? | İmam Şâfiî’nindir. İbn Nukta’nın Hatîb hakkındaki sözüyle aynı benzetmeyi taşıdığı için Aliyyü’l-Kārî ikisini yan yana getirmiştir.
+al: Bu girişte müellifin Nüzhe’den ayrıldığı üç yeri söyleyiniz. | el-Muhaddisü’l-fâsıl’ın ve el-İlmâ‘ın adını uzun hâliyle verir; “başkalarının tasniflerinden” diyerek zamiri açıklar; İbn Hacer’i üçüncü şahısla anlatıp onun için bir övgü ekler.
+al: Beyitteki yıldız ile Nuhbe arasındaki benzerlik nedir? | İkisi de küçük görünür. Yıldızın küçük görünmesi bakıştandır; Nuhbe’nin yaprağının az olması da kıymetinin az olduğunu göstermez.
+s: Râmehürmüzî’nin kitabı hakkında metinde söylenen eksik hangisidir? | Bütün bahisleri içine almaması | Uydurma hadislere yer vermesi | İsnadları zikretmemesi | İmlâ yoluyla yazılması || Metinde bütün bahisleri kitabına almadığı söylenir. Parça parça imlâ edilen, İbnü’s-Salâh’ın kitabıdır.
+s: Hâkim’in kitabı üzerine müstahrec yapan kimdir? | Ebû Nuaym el-İsbahânî | Hatîb el-Bağdâdî | Kādî İyâz | İbn Nukta || Metinde Hâkim’den sonra gelen ve onun kitabı üzerine çalışan âlim Ebû Nuaym’dır.
+s: Hatîb’in rivayetin kanunları hakkındaki kitabı hangisidir? | el-Kifâye | el-Câmi‘ | el-İlmâ‘ | el-Muhaddisü’l-fâsıl || el-Kifâye rivayetin kanunlarına, el-Câmi‘ rivayetin âdâbına dairdir.
+s: Bir kitabın maksatlarının yalnız bir kısmını alan kimseye ne denir? | Muktasır | Muhtasır | Müstedrik | Müntasır || İktisar bir kısımla yetinmektir. İhtisarda maksadın tamamı kısa lafızla verilir.
+s: İbnü’s-Salâh meşhur kitabını nerede hadis okuturken toplamıştır? | Dımaşk’taki Eşrefiyye’de | Bağdat’taki Nizâmiyye’de | Kahire’deki Kâmiliyye’de | Mekke’deki Mescid-i Harâm’da || Metinde kitabın, Eşrefiyye Medresesi’nde hadis okutma vazifesi verilince toplandığı bildirilir.
+s: “Kādılkudât” sözüyle bu kitapta kim kastedilir? | İbn Hacer | Râmehürmüzî | Kādî İyâz | Hatîb el-Bağdâdî || Müellif İbn Hacer’i bu vasıfla anar. Râmehürmüzî ve İyâz ise “kādî” diye anılmıştır.
+s: Sehâvî’nin mutemet saydığı görüşe göre “eser” neye denir? | Merfû ve mevkuf bütün hadislere | Yalnız sahâbînin sözüne | Yalnız Resûlullah’ın sözüne | Yalnız tâbiînin sözüne || “Yalnız mevkuf” diyenler fakihlerin bir kısmıdır. Nuhbe’nin adındaki eser geniş mânâdadır.
+s: “Yıldız” beytinde kusur neye nisbet edilir? | Bakışa | Yıldıza | Yıldızın uzaklığına | Geceye || Beyit açıkça, küçük görmede kusurun yıldızda değil gözde olduğunu söyler.
