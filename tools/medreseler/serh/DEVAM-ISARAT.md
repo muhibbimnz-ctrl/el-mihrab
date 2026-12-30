@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 60 / 68.
+- Yazılan ünite: 62 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -109,8 +109,8 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 58. Levh-i mahfûz ve kalemin yazması (Halebî 279–283) | 1377 | yazıldı |
 | 59. “Çalışın” hadisi ve amelin faydası (Halebî 284–288) | 1126 | yazıldı |
 | 60. Kaderiyye’nin aklî delilleri; dileme âyetleri (Halebî 288–292) | 1057 | yazıldı |
-| 61. Kaderiyye’nin şüphelerine cevap: isyan, had ve hikmet (Halebî 293–299) | 1313 |  |
-| 62. Kulun fiilini zorunlu bildiği iddiası; ilim ve irade (Halebî 299–304) | 1194 |  |
+| 61. Kaderiyye’nin şüphelerine cevap: isyan, had ve hikmet (Halebî 293–299) | 1313 | yazıldı |
+| 62. Kulun fiilini zorunlu bildiği iddiası; ilim ve irade (Halebî 299–304) | 1194 | yazıldı |
 | 63. Ebû Yûsuf rivayeti; te’vil edenin hükmü (Halebî 304–311) | 1376 |  |
 | 64. Peygamberlik, mucize ve ayın yarılması (Halebî 311–316) | 1204 |  |
 | 65. Mi‘rac ve Hz. Peygamber’in nübüvvetinin isbatı (Halebî 316–322) | 1306 |  |
