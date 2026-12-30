@@ -117,3 +117,8 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 66. Peygamberlerin ismeti (Halebî 322–331) | 1816 | yazıldı |
 | 67. Nesih; dinin birliği ve şeriatların farklılığı (Halebî 331–337) | 1681 | yazıldı |
 | 68. Keramet ve istidrac (Halebî 338–339) | 886 | yazıldı |
+
+## Kitap bitince: durum
+- Birinci okuma (Arapça ile tercüme cümle cümle, iki rengin sınırı): 1–68 bitti.
+- İkinci okuma (yalnız Türkçe): 1–68 bitti. Takılan cümleler düzeltildi; yazım birliği: rubûbiyyet, ulûhiyyet, Rüstüğfenî, İbnü’l-Hümâm.
+- Sırada: bütün PDF sayfaları ile ünitelerin telefon görüntüsü, sonra mukaddime (nüsha farkları ve rumuzların sahipleriyle), kitap kaydı, yayın.
