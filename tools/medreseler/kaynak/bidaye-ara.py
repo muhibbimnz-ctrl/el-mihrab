@@ -8,7 +8,7 @@ def nz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[�
 def ham(k):
     S={}
     for l in json.load(open(f'{D}b{NO[k]}.json',encoding='utf8')):
-        a=(int(l['c'] or 1),int(l['s'] or l['p']));S[a]=(S.get(a,'')+'\n'+'\n'.join(l['par'])+('\n‖ '+l['dn'] if l.get('dn') else '')).strip()
+        a=(int(l['c'] or 1) if str(l['c'] or 1).isdigit() else 0,int(l['s'] or l['p']));S[a]=(S.get(a,'')+'\n'+'\n'.join(l['par'])+('\n‖ '+l['dn'] if l.get('dn') else '')).strip()
     return S
 def yukle(k):return {a:nz(t) for a,t in ham(k).items()}
 if __name__=='__main__':
