@@ -5,18 +5,39 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 18 / 68.
+- Yazılan ünite: 20 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
 
 ## Yeni oturumda
-1. `export KAY=…/kay CHROME=/opt/pw-browsers/chromium`; `apt-get install unar mdbtools`; `pip install playwright pikepdf pymupdf`; Amiri: npm `@fontsource/amiri` → `/tmp/amiri/package`.
-2. Baskılar: `isarat-metin.py indir`, sonra `isarat-metin.py kaynak` (hlb, ilb, usm). Şerh kaynakları: `isarat-indir.py`; Şâmile'den tek sayfa: `isarat-samila.py`.
-3. Ünite metnini görmek: `python3 -I isarat-metin.py 2`. Arama: `isarat-ara.py "ker|ibare|3|100|500"`, sayfa: `"ker|h 1/44"`. İbarede `|` kullanılmaz.
-4. Ünite `kaynak/isarat-unite/NN.txt`; örnek 01. Asıl metin tercümede `{ }` içine alınır, `(` ile `{` sayısı eşit olur. Öbek en çok 60 kelime.
-5. Denetim: `isarat-kur.py` (hata 0), `isarat-serh.py --fark` (fark 0), `isarat-pdf.py isarat "<ad>" "<Arapça>" "<müellif>"`.
-6. Metin düzeltmesi `isarat-duzelt.txt`ye, farklar `isarat-notlar.txt`ye yazılır.
+**Sıradaki iş: 21. ünite.** Örnek alınacak üniteler: 01, 19, 20. Onay alınmıştır; durmadan 68'e kadar yazılır.
+1. Dal: `git fetch origin claude/sira-isarat && git checkout claude/sira-isarat`.
+2. Hazırlık (bir kez): `bash tools/medreseler/kaynak/isarat-yardim/hazirla.sh <scratchpad>`; baskıları, kaynakları, araçları `/home/claude/kay` ve `/home/claude/b`ye kurar. Betik parça parça denenmiş komutlardan toplandı, bütünü yeni makinede denenmedi; takılan satır elle yürütülür. Sonra OCR arka planda: `python3 -W ignore /home/claude/kay/ocr.py alm` ve `… teb` (çıktı `almo`, `tebo`).
+3. Ortam: `S=<scratchpad>; export PYTHONPATH=$S/py CHROME=/opt/pw-browsers/chromium KAY=/home/claude/kay; B=/home/claude/b`.
+
+Komutlar:
+- `$B/m 21`: ünite metni, İlmiyye farkları, muhakkik notları. `$B/syf 106 107`: baskı sayfaları `/tmp/i/x.png`.
+- `$B/a "anahtar|ibare|adet|önce|sonra" …`: kaynakta arar; `$B/a "kes|s 4/234"`: sayfayı basar. İbarede `|` olmaz; bilinmeyen anahtar bütün çağrıyı düşürür (`alm` değil `almo`). `$B/h "ibare|adet|önce|sonra"`: hadis kitapları.
+- `$B/kur 40`: الله imlâsını düzeltir, yeni kaynağı rumuz tablosuna ekler, denetler: hata 0, fark 0 olmalı.
+- `$B/deg 21 <<'E'` … `eski ⇒ yeni` satırları … `E`: ünitede düzeltme. `$B/kayit 21`: işaretler, kaydeder, dala gönderir.
+- `$B/anahtar key rumuz "Ad" 0|1`: yeni kaynak (1 = tek cilt). Şâmile'den sayfa: `isarat-samila.py key kitapno sayfa`; yeni anahtar için önce `/home/claude/kay/key.txt` içine `#META#Header#End#`. Sayfayı bulmak: shamela_find_scoped, book_ids.
+- PDF (12 sn): `python3 -W ignore tools/medreseler/isarat-pdf.py isarat "İşârâtü’l-merâm min ibârâti’l-İmâm" "إشارات المرام من عبارات الإمام" "Kemâleddîn Ahmed b. Hasan el-Beyâzî"`; levha: `$B/tabla ilk son çıktı.png`. Kitap 1850 sayfa, 27 MB kadar olacak; 25 MB'ı geçerse bölünür.
+- Telefon: `$S/tel.py` (`$S/sahte/ek.js` içindeki ünite sayısı, `#o-isarat-N` adresi değiştirilir).
+
+Yazım kuralları:
+- Satırlar: `## Arapça | Türkçe`, `g:` giriş, `bs:` başlık, `p:` Arapça (en çok 60 kelime), `t:` tercüme (öbeğin ikinci ve sonraki çiftleri `t: ¶ …`), `k:` izah, `kd:` ihtilaf, `dk:` nüsha notu (üçü de dipnotsuz olmaz), `mh:` el-Mihrâb izahı (ünitede en çok 1–2), `or: sûre:âyet | harfi harfine | izah`, `hd: kitap | ibare | izah`, `tb:` tablo, `oz:` 3–6, `al: soru | cevap` en az 5, `s: soru | doğru | 3 yanlış || izah` en az 6, `w:` ıstılah.
+- Dipnot: `[[anahtar 1/13|ne alındı|sayfadaki harekesiz ibare]]`; aynı başlık içinde kısası `[[anahtar 1/13]]`. Tek ciltlilerde `[[hlb 102|…|…]]`. mkl `2/353` biçimindedir. `bhr`ın sayfası yoktur, sayfayla gösterilemez.
+- Bir p/t çiftinde Arapça `(` sayısı ile Türkçe `{` sayısı eşittir; parantez iki `p:` satırına yayılmaz. "RENK NN a b": a Arapça, b Türkçe.
+- Tebsıra (`tebo`): `a` aracının gösterdiği sayfadan 3 çıkarılır (650'den sonra 6).
+- "METİN FARKI x → y" kaynağın dizgi hatasıysa `isarat-duzelt.txt`ye `sayfa| eski => yeni # sebep` eklenir ve `python3 -I tools/medreseler/kaynak/isarat-metin.py kur` çalıştırılır.
+- et-Teysîr, Ebû Hafs en-Nesefî'nindir (anahtar `tys`, Şâmile 2063); müellif 40, 66, 112, 116, 136. satırların (isarat.txt) ünitelerinde yine anar. Beyzâvî tefsiri `beyz` (23588).
+
+Görüntü denetimi: 1. ünitenin bütün PDF ve telefon görüntüsüne bakıldı; 15–18'in PDF levhalarına bakıldı. Kalanına (2–14, 19, 20; telefonda 2 ve sonrası) kitap bitince bakılacak. Baskı görüntüsüne s. 105'e kadar şüpheli yerlerde bakıldı; s. 106 kaldı.
+
+Mukaddime için kaynak yerleri: hul 1/181–182, zir 1/112, almo 3, ned 251, cev 2/265, kes 1/7–8, bez 3, ker 122, msr 314, mek 86. 1097 yılı yalnız İlmiyye neşrinin 5. sayfasında. Elli meseleyi Zebîdî de nakleder; Sübkî 13, Şeyhzâde 40, Beyâzî 50 sayar. "ا" rumuzu Mısır kütüphanesindeki 224 numaralı yazmadır (baskı s. 72, 96, 101 dipnotları).
+
+Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulunamadı.
 
 ## Nüshalar
 - hal: Halebî (esas). ilm: İlmiyye, ayrı dizgi. Zemzem ve Ezheriyye .bok dosyaları Halebî ile harfi harfine aynıdır (85.918 kelimede 0 fark); ayrı nüsha sayılmaz. usm: el-Usûlü'l-münîfe.
@@ -45,8 +66,8 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 | 16. Âlemin hudûsu ve filozofların şüpheleri (Halebî 87–91) | 1173 | yazıldı |
 | 17. Sâni‘in varlığının üçüncü ve dördüncü delili (Halebî 91–94) | 931 | yazıldı |
 | 18. Vücûd zâtın aynıdır; cevher-i ferd ve heyûlâ (Halebî 94–98) | 1185 | yazıldı |
-| 19. Allah’a iman ve Resûl’ü tasdik akılla vâciptir: birinci delil (Halebî 98–102) | 1137 |  |
-| 20. İkinci delil, hidayetin çeşitleri ve müşkil meselede yapılacak iş (Halebî 102–106) | 1241 |  |
+| 19. Allah’a iman ve Resûl’ü tasdik akılla vâciptir: birinci delil (Halebî 98–102) | 1137 | yazıldı |
+| 20. İkinci delil, hidayetin çeşitleri ve müşkil meselede yapılacak iş (Halebî 102–106) | 1241 | yazıldı |
 | 21. Allah’ın birliği; cisim, araz ve had olmaktan tenzih (Halebî 107–110) | 1056 |  |
 | 22. Yaratılmışa benzememek, bekā, hulûl ve ittihadın reddi, “şey” sözü (Halebî 110–114) | 1275 |  |
 | 23. Allah’ın isimleri ezelîdir; zâtında hâdis bulunmaz (Halebî 114–117) | 1010 |  |

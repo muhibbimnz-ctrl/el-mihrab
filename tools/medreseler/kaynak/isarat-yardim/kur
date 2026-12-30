@@ -1,0 +1,2 @@
+#!/bin/bash
+cd /home/user/el-mihrab; export KAY=/home/claude/kay; /home/claude/b/lafza; /home/claude/b/oto; python3 tools/medreseler/kaynak/isarat-kur.py 2>&1 | cut -c1-500 | tail -${1:-40}; python3 tools/medreseler/kaynak/isarat-serh.py --fark 2>&1 | cut -c1-400| tail -6

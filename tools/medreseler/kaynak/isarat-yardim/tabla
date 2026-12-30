@@ -1,0 +1,11 @@
+#!/bin/bash
+# tabla ilk son cikti : PDF sayfaları 6x3 levha
+D=$(mktemp -d); a=$1;b=$2; for i in 0 1 2; do n=$(( (b-a+3)/3 )); s=$((a+i*n)); e=$((s+n-1)); [ $e -gt $b ] && e=$b; [ $s -le $e ] && pdftoppm -r ${R:-62} -f $s -l $e -png /home/user/el-mihrab/data/medreseler/pdf/isarat.pdf $D/p$i & done; wait
+python3 - $D $3 <<'P'
+import sys,glob;from PIL import Image
+f=sorted(glob.glob(sys.argv[1]+'/*.png'));I=[Image.open(x) for x in f];w,h=I[0].size;c=6;r=-(-len(I)//c)
+o=Image.new('RGB',(w*c,h*r),'white')
+for i,x in enumerate(I):o.paste(x,((i%c)*w,(i//c)*h))
+o.save(sys.argv[2]);print(o.size)
+P
+rm -rf $D

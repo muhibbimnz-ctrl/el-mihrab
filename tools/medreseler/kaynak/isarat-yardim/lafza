@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import re,glob
+for p in glob.glob('/home/user/el-mihrab/tools/medreseler/kaynak/isarat-unite/[0-9][0-9].txt'):
+    s=open(p,encoding='utf8').read()
+    n='\n'.join(re.sub(r'(ا|ٱ)لله(?=[ًٌٍَُِْ])',r'\1للّٰه',re.sub(r'لِله(?=[َُِ])','لِلّٰه',l)) if re.match(r'(p|hd|##|w):?',l) else l for l in s.split('\n'))
+    if n!=s:open(p,'w',encoding='utf8').write(n)

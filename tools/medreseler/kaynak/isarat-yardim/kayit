@@ -1,0 +1,15 @@
+#!/bin/bash
+# kayit N : 1..N yazıldı, işaretle, commit, push
+cd /home/user/el-mihrab
+python3 - "$1" <<'P'
+import re,sys
+n=int(sys.argv[1]);p='tools/medreseler/serh/DEVAM-ISARAT.md';s=open(p,encoding='utf8').read()
+s=re.sub(r'Yazılan ünite: \d+ / 68',f'Yazılan ünite: {n} / 68',s)
+s=re.sub(r'(?m)^(\| (\d+)\. .*\| *\d+ *\|)[^|]*\|$',lambda m:m[1]+(' yazıldı |' if int(m[2])<=n else '  |'),s)
+open(p,'w',encoding='utf8').write(s)
+P
+[ "$(git branch --show-current)" = claude/sira-isarat ] || { echo DAL YANLIŞ; exit 1; }
+git add -A tools/medreseler data/medreseler && git commit -qm "[CF-Pages-Skip] İşârâtü'l-merâm: $1. üniteye kadar yazıldı
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01TVnD61h3q8cj4tHpg6H4yC" && timeout 60 git push -q -u origin claude/sira-isarat; git status --short | head -3; git log --oneline -1

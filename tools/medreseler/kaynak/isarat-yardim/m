@@ -1,0 +1,2 @@
+#!/bin/bash
+cd /home/user/el-mihrab; export KAY=/home/claude/kay; python3 -I tools/medreseler/kaynak/isarat-metin.py "$@" | grep -vE '^[0-9]+: .*(الصلاة والسلام|→ «صلى|→ «»)'
