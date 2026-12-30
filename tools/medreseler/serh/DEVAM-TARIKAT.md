@@ -4,7 +4,7 @@ Birgivî Mehmed Efendi, ö. 981/1573. Sahibinin tam komutu: `KOMUT-TARIKAT.md`. 
 
 ## Durum
 - Plan: 212 ünite, 70.969 kelime. İlk ünite gösterildi, sahibi ONAYLADI. Bitene kadar durmadan yazılır; "devam" beklenmez, ara rapor verilmez.
-- Yazılan ünite: 60 / 212 (hata 0, fark 0).
+- Yazılan ünite: 98 / 212 (hata 0, fark 0).
 - 00.txt'de şimdilik yalnız rumuzlar vardır; mukaddime en son yazılır.
 - İtikad faslının (15–21) sitedeki Akaid-i Nesefî dersine bağlanması istendi; sitede numaralı böyle bir ders bulunamadı (`cakaid` başka kitaptır). Sonunda yeniden bakılır, yoksa sahibine bildirilir.
 
