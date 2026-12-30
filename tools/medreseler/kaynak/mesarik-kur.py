@@ -29,12 +29,12 @@ for l in (open(B+'-el-kaynak.txt',encoding='utf8') if os.path.exists(B+'-el-kayn
     if m:EL[m[1]+' '+m[2]]=EL.get(m[1]+' '+m[2],'')+' '+m[3]
 nzA=lambda t:' '.join(re.findall('[\u0621-\u064a]+',re.sub('[أإآٱ]','ا',re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t))))
 AD={'kes':'Keşfü’l-Meşârik','mub':'İbn Melek, Mebâriku’l-ezhâr'}
-HR='\u064b-\u0652\u0670'
+HR='\u064b-\u0652\u065e\u0670\u06d6-\u06ed\u0657\u0656'
 def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, vasıl lâmı ve lafzatullah dışında)
     k=[]
-    for w in re.findall('[\u0621-\u0652\u0670\u0671]+',t.replace('الٓمٓ','')):
+    for w in re.findall('[\u0621-\u065f\u0670\u0671\u06d6-\u06ed]+',t.replace('الٓمٓ','')):
         if w in 'أ ب ج د ه و ز ح ط ي يا يب يج يد'.split():continue   # ebced sıra harfleri
-        if re.search('لله[\u064b-\u0652]?$|لله[\u064b-\u0652]?م',w):continue   # lafzatullah şeddesiz yazılır, harfin kendisi gösterir
+        if re.search('لله[\u064b-\u0652]?$|لله[\u064b-\u0652]?م|^[وف]?[\u064b-\u0652]?لِلهِ$',w):continue   # lafzatullah şeddesiz yazılır, harfin kendisi gösterir
         L=re.findall(f'([\u0621-\u064a\u0671])([{HR}]*)',w)
         for n,(c,h) in enumerate(L):
             if h or c in 'اآٱى':continue

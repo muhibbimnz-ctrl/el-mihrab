@@ -1,5 +1,5 @@
 """Meşâriku'l-envâr metnini kurar: KAY=<kaynak klasörü> python3 tools/medreseler/kaynak/mesarik-metin.py
-Girdi: KAY/js/H.json (Keşfü'l-Meşârik okuyucu dosyalarındaki hadis kutuları: cilt, bâb, altbaşlık, Arapça, Türkçe, …), KAY/js/kes.json (sayfaları), mesarik-notlar.txt (düzeltmeler), mesarik-plan.txt (üniteler), mesarik-numara.txt, mesarik-baski.txt.
+Girdi: KAY/js/H.json (Keşfü'l-Meşârik okuyucu dosyalarındaki hadis kutuları: cilt, bâb, altbaşlık, Arapça, Türkçe, …), KAY/js/kes.json (sayfaları), mesarik-notlar.txt (düzeltmeler), mesarik-kuyruk.txt (hadislerin kutuda eksik kalan devamı), mesarik-plan.txt (üniteler), mesarik-numara.txt, mesarik-baski.txt.
 Çıktı: kaynak/mesarik.txt. Her hadis:  @no | kutu | rumuz | başlık (râvi) | keşf cilt/sayfa | baskı no | baskı sayfası | Buhârî | Müslim   sonra A satırı (Arapça), T satırı (Türkçe); uzun hadiste A/T çifti birden çoktur.
 mesarik-notlar.txt satırı:  kutu | A, T, B (başlık) | eski | yeni | sebep   ·  kutu | SİL | | | sebep  ·  kutu | EKLE | rumuz ## başlık ## Arapça ## Türkçe ## keşf yeri ## baskı no ## baskı s. | | sebep (kutudan sonra)  ·  kutu | BÖL | Arapçada bölünen yerden önceki söz | Türkçede önceki söz | sebep  ·  kutu | NOT | … (metin değişmez)"""
 import json,re,os,sys,unicodedata
@@ -16,18 +16,27 @@ for l in oku(B+'-notlar.txt'):
     D.setdefault(int(p[0]),[]).append(p[1:])
 NO={int(l.split('|')[0]):[x.strip() for x in l.split('|')[1:]] for l in oku(B+'-numara.txt')}
 BS={int(l.split('|')[0]):[x.strip() for x in l.split('|')[1:]] for l in oku(B+'-baski.txt')}
+KY={int(l.split('|')[0]):[N(x.strip()) for x in l.split('|')[1:]] for l in oku(B+'-kuyruk.txt')}
 PL=[[x.strip() for x in l.split('|')] for l in oku(B+'-plan.txt')]
 def temiz(h):
     a,t=N(h[3]),h[4].replace('anhümâdan','anhümâ’dan');rm=h[6]
     a=re.sub(r'\[\[\d+\]\]','',a);t=re.sub(r'\[\[\d+\]\]','',t)
     a=re.sub(r'^\(?\s*[قخم]\s+','',a.strip());a=re.sub(r'\s*\(ت\. [^)]*\)','',a)
     a=re.sub(r'[،,]?\s*الحديث\.?\s*$','',a);a=re.sub(r'\)\s*([،؟!]?)\s*$',lambda m:m[1] if m[1] in '؟!' else '',a) if a.count(')')>a.count('(') else a
+    a=re.sub(r'[،,.]?\s*الحديث(?=[،,.]?\s|$)[،,.]?','،',a) if re.search(r'\sالحديث(\s|$|[،,.])',a) else a
+    a=re.sub('[،,]+$','',a);a=a.replace('»)','»') if a.count(')')>a.count('(') else a;a=re.sub(r'\)$','',a) if a.count(')')>a.count('(') else a
     a=re.sub(r'\s+',' ',a).strip();a=re.sub('»([؟!])$',r'\1»',a)
     t=re.sub(r'^\([قخم]\)\s*','',t.strip());bt=t;t=re.sub(r'\s*\((?:ö|v)\. [^)]*\)','',t);t=re.sub(r'\s*\((?:H|h)adisin devamı vardır\.?\)\.?','',t);t=re.sub(r'\s+',' ',t).strip()
     # başlık: râvi, ilk geçtiği yerde ölüm yılıyla
     b=re.split(r': “|:\s*«|“',bt)[0];b=re.sub(r' (şöyle demiştir|dedi ki)$','',b);b=re.sub(r'\s*radıyallahu anh(ümâ|ümâdan|â|üm|um)?(’[dt][ae]n)?\.?.*$','',b);b=re.sub(r'(’[dt][ae]n)( \((?:ö)\. [^)]*\))?$',lambda m:m[2] or '',b).strip()
     b=re.sub(r'’[dt][ae]n( \(ö\. )',r'\1',b)
-    return a,t,b
+    # tercümenin içinde kalan Arapça asıllar (karşısında Arapçası vardır) ve iç içe çift tırnak
+    t=re.sub(r'(?:«[^»]*»|﴿[^﴾]*﴾)[,;]?\s*(?=“)','',t);d=0;q=''
+    for c in t:
+        if c=='“':d+=1;q+='“' if d==1 else '‘'
+        elif c=='”' and d:q+='”' if d==1 else '’';d-=1
+        else:q+=c
+    return a,q if not d else t,b
 say=0;o=['# Meşâriku’l-envâri’n-nebeviyye: hadislerin harekeli metni ve tercümesi. mesarik-metin.py çıkarır, elle değiştirilmez.'];KON=[]
 for n,(bb,ar,tt,ta) in enumerate(PL,1):
     o.append(f'# {n}. {tt} | {ta}');i,j=map(int,ar.split('-'))
@@ -46,6 +55,7 @@ for n,(bb,ar,tt,ta) in enumerate(PL,1):
             elif y=='R':rm=ye
             elif y=='SİL':sil=True
             elif y=='BÖL':bol.append((e,ye))
+        if k in KY:a=a.rstrip(' .،')+('. ' if a.rstrip()[-1] not in '؟!' else ' ')+KY[k][0]+('' if KY[k][0][-1] in '؟!' else '.');t=(t.rstrip()+' '+KY[k][1]).strip()
         EK=[('',rm,b,a,t,f'{h[0]}/{KS[k-1]}',BS.get(k,['','']))] if not sil else []
         for y,e,*_ in d:
             if y=='EKLE':q=[x.strip() for x in e.split('##')];EK.append(('+',q[0],q[1],q[2],q[3],q[4],q[5:7]))
