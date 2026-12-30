@@ -1,0 +1,274 @@
+# İLMÜ USÛLİ’L-FIKH — 1. kısım. kaynak/hallaf-unite'den hallaf-kur.py ile derlenir, elle değiştirilmez
+mt: Bölümlerin rumuzları
+| Rumuz | Mânâsı |
+| ص | Metin: müellifin sözü |
+| ت | Tercüme |
+| ش | Şerh |
+| مح | el-Mihrâb’ın izahı |
+| ق | Kaide, istisna ve ihtilaf |
+| ن | Tenbih ve neşir farkı |
+| حا | Hâşiye: dipnotlar ve kaynaklar |
+mt: Kaynakların rumuzları
+| Rumuz | Eser | Yeri |
+| مد | İlmü usûli’l-fıkh’ın Matbaatü’l-Medenî neşri, Şâmile 12380 (metnin esası) | Sayfa |
+| قل | İlmü usûli’l-fıkh’ın Dârü’l-Kalem neşri, 20. baskı, 1406/1986 (metin bununla düzeltildi) | Sayfa |
+| دع | İlmü usûli’l-fıkh’ın Mektebetü’d-Da‘va neşri, 8. baskı, Şâmile 10767 | Sayfa |
+| مص | Abdülvehhâb Hallâf, Mesâdirü’t-teşrîi’l-İslâmî fîmâ lâ nassa fîh | Sayfa |
+| سر | Serahsî, el-Usûl | Cilt ve sayfa |
+| كش | Abdülazîz el-Buhârî, Keşfü’l-esrâr | Cilt ve sayfa |
+| تق | Debûsî, Takvîmü’l-edille | Sayfa |
+| تل | Sadrüşşerîa, et-Tavzîh ve Teftâzânî, et-Telvîh | Cilt ve sayfa |
+| شا | Usûlü’ş-Şâşî | Sayfa |
+| رس | İmam Şâfiî, er-Risâle | Sayfa |
+| مس | Gazzâlî, el-Müstasfâ | Sayfa |
+| اح | Âmidî, el-İhkâm | Cilt ve sayfa |
+| تن | Karâfî, Şerhu Tenkīhi’l-fusûl | Sayfa |
+| نه | İsnevî, Nihâyetü’s-sûl | Sayfa |
+| بح | Zerkeşî, el-Bahrü’l-muhît | Cilt ve sayfa |
+| مو | Şâtıbî, el-Muvâfakāt | Cilt ve sayfa |
+| ار | Şevkânî, İrşâdü’l-fuhûl | Cilt ve sayfa |
+| قر | Kur’ân-ı Kerîm | Sûre ve âyet |
+| حم | Ahmed b. Hanbel, el-Müsned | Hadis numarası |
+## فَاتِحَتَا الْمُؤَلِّفِ، وَتَعْرِيفُ الْفِقْهِ وَأُصُولِ الْفِقْهِ | Müellifin iki önsözü; fıkhın ve usûl-i fıkhın tarifi
+g: Kitabın başında müellifin iki önsözü vardır. İlki 1947, ikincisi 1942 tarihlidir; yeni baskının önsözü öne konulmuştur. 1942 önsözü kitabın niçin yazıldığını ve kısımlarını, 1947 önsözü ikinci baskıya ne eklendiğini bildirir.
+g: Önsözlerden sonra müellifin mukaddimesi başlar. Mukaddimenin bu ilk parçasında fıkıh ile usûl-i fıkıh tarif edilir ve iki ilmin nasıl meydana geldiği gösterilir. Mevzu, gaye ve tarih sonraki ünitelerdedir.
+bs: Usûl-i fıkha kimler muhtaçtır?
+p: فَاتِحَةُ طَبْعَةِ سَنَةِ ١٩٤٧: الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى خَاتَمِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعَلَى رُسُلِ اللّٰهِ أَجْمَعِينَ وَمَنِ اعْتَصَمُوا بِحَبْلِهِمُ الْمَتِينِ.
+p: أَمَّا بَعْدُ، فَإِنَّ عِلْمَ أُصُولِ الْفِقْهِ لَا يَسْتَغْنِي عَنْهُ مُجْتَهِدٌ فِي تَبْيِينِهِ النُّصُوصَ وَتَقْنِينِهِ فِيمَا لَا نَصَّ فِيهِ، وَلَا قَاضٍ فِي فَهْمِهِ مَوَادَّ الْقَانُونِ حَقَّ فَهْمِهَا، وَتَطْبِيقِهَا التَّطْبِيقَ الَّذِي يُحَقِّقُ الْعَدْلَ وَمَا قَصَدَهُ الشَّارِعُ بِهَا، وَلَا فَقِيهٌ فِي بَحْثِهِ وَدَرْسِهِ وَتَحْلِيلِهِ وَمُقَارَنَتِهِ وَمُقَابَلَتِهِ بَيْنَ الْمَذَاهِبِ وَالْآرَاءِ.
+t: 1947 baskısının önsözü: Hamd, âlemlerin Rabbi Allah’a mahsustur. Salât ve selâm, nebîlerin ve resullerin sonuncusuna, Allah’ın bütün resullerine ve onların sağlam ipine sarılanlara olsun.
+t: ¶ Bundan sonra: Usûl-i fıkıh ilminden ne nasları açıklarken ve hakkında nas bulunmayan yerde hüküm koyarken müctehid müstağni kalabilir; ne kanunun maddelerini hakkıyla anlarken ve onları, adaleti ve şâriin onlarla kastettiği şeyi gerçekleştirecek şekilde uygularken kadı; ne de araştırırken, okurken, tahlil ederken, mezhepleri ve görüşleri birbiriyle mukayese edip karşılaştırırken fakih.
+k: Müellif üç kişiyi üç ayrı işle anar. **Müctehid** hükmü delilden çıkarır. **Kadı** hazır hükmü önündeki davaya uygular; ona lâzım olan, maddenin neye delâlet ettiğini bilmektir. **Fakih** ise verilmiş hükümlerin delillerini tartar. Usûlün kaideleri üç işte de aynıdır, kullanıldığı yer değişir. İctihadın usûldeki tarifi, şer‘î hükümlerden biri hakkında zanna ulaşmak için, daha fazlasını yapamayacağını hissedecek derecede bütün gücünü harcamaktır.[^1] Müellif de onu “amelî, şer‘î hükme tafsîlî delilinden ulaşmak için gayret harcamak” diye tarif eder.[^2]
+k: **Taknîn**, kanun yapmak demektir. Müellif bu kelimeyi “istinbat” ile yan yana, nas bulunmayan hâdiseye hüküm bulmak mânâsında kullanır.[^3] Kanun yapan insan burada kendiliğinden hüküm koymaz; ona yol gösteren, şeriatın hazırladığı usullerdir.
+k: “Hakkında nas bulunmayan yer”, hükmü âyette veya hadiste açıkça söylenmemiş hâdisedir. İmam Şâfiî’ye göre belirli bir hüküm bulunduğunda ona uyulur, bulunmadığında hakka götüren delil ictihadla aranır.[^4]
+mh: “Şâri‘” kelimesi asıl olarak hükmü koyan Allah hakkında kullanılır. Bu cümlede ise kadının uyguladığı maddeden söz edildiği için, kelime kanunu koyanı da içine alacak şekilde geçmiştir. “Onların sağlam ipi” sözünde ip, peygamberlerin getirdiği dindir; ona tutunan düşmekten kurtulur.
+dk: “Taknîn” («وَتَقْنِينِهِ») kelimesi Dârü’l-Kalem ve Da‘va neşirlerinde “tefnîn” («وَتَفْنِينِهِ») diye geçer.[^5] “Tefnîn” çeşitlendirmek demektir ve “hakkında nas bulunmayan yerde” sözüyle uyuşmaz; bu sebeple esas alınan neşirdeki şekil bırakılmıştır. “Karşılaştırırken” («وَمُقَابَلَتِهِ») kelimesi esas alınan neşirde yoktur,[^6] öteki iki neşirden alınmıştır.
+ky: اح 4/162 | ictihadın lugat ve ıstılah mânâsı
+ky: مص 7 | müellifin ictihad tarifi
+ky: مص 6 | taknîn kelimesinin müellifteki kullanılışı
+ky: رس 477 | her hâdisenin hükmü ve ictihad
+ky: قل 7 | 1947 önsözünün lafız farkları
+ky: مد 9 | esas alınan neşirde “mukābele” kelimesinin bulunmaması
+bs: Kitabın yazılışı ve 1947 baskısı
+p: وَأَحْمَدُ اللّٰهَ الَّذِي أَمَدَّنِي بِمَعُونَتِهِ وَهِدَايَتِهِ، فَأَخْرَجْتُ كِتَابًا فِي هٰذَا الْعِلْمِ ذَلَّلَ صَعْبَهُ وَقَرَّبَ تَنَاوُلَهُ. وَوَفَّقَنِي إِلَى أَنْ أَصُوغَ مَسَائِلَهُ فِي قَوَاعِدَ كُلِّيَّةٍ، وَأَنْ أُورِدَ أَمْثِلَتَهَا التَّطْبِيقِيَّةَ مِنَ النُّصُوصِ الشَّرْعِيَّةِ وَمِنْ مَوَادِّ الْقَوَانِينِ الْوَضْعِيَّةِ، وَأَنْ أُقَارِنَ بَيْنَ كَثِيرٍ مِنْ بُحُوثِهِ وَمَا يُقَابِلُهَا مِنْ بُحُوثِ عِلْمِ أُصُولِ الْقَوَانِينِ.
+p: وَلَقَدْ لَقِيَ كِتَابِي وَالْحَمْدُ لِلّٰهِ مِنْ حُسْنِ الْقَبُولِ وَالتَّقْدِيرِ مَا شَجَّعَنِي عَلَى أَنْ أُعِيدَ طَبْعَهُ بَعْدَ أَنْ أَضَفْتُ إِلَيْهِ بُحُوثًا جَدِيدَةً، وَزِدْتُهُ تَهْذِيبًا وَتَنْقِيحًا وَإِيضَاحًا. وَأَسْأَلُ اللّٰهَ أَنْ يَنْفَعَ بِهِ وَأَنْ يَجْعَلَهُ خَالِصًا لِوَجْهِهِ. الْقَاهِرَةُ فِي رَجَبٍ سَنَةَ ١٣٦٦، يُولِيُو سَنَةَ ١٩٤٧.
+t: Beni yardımı ve hidayetiyle destekleyen Allah’a hamdederim. Böylece bu ilimde, zorunu kolaylaştıran ve ona ulaşmayı yakınlaştıran bir kitap çıkardım. Allah beni, bu ilmin meselelerini küllî kaideler hâlinde ifade etmeye, bu kaidelerin tatbikî misallerini şer‘î naslardan ve beşerî kanunların maddelerinden getirmeye, bu ilmin birçok bahsiyle kanunların usûlü ilminden onlara karşılık gelen bahisleri mukayese etmeye muvaffak kıldı.
+t: ¶ Allah’a hamdolsun, kitabım güzel bir kabul ve takdir gördü. Bu, ona yeni bahisler ekledikten, onu daha düzgün, daha ayıklanmış ve daha açık hâle getirdikten sonra yeniden basmam için bana cesaret verdi. Allah’tan onunla faydalandırmasını ve onu yalnız kendi rızası için kılmasını dilerim. Kahire, Receb 1366, Temmuz 1947.
+k: **Kaide**, cüz’îlerine uyan küllî hükümdür; cüz’îlerin hükmü ondan öğrenilir. Teftâzânî buna “Kıyasın delâlet ettiği her hüküm sabittir” sözünü misal verir.[^1] Bu söz tek bir meseleyi değil, kıyasla çözülen bütün meseleleri içine alır. Müellifin “meseleleri küllî kaideler hâlinde ifade etmek” dediği de budur: Bahsi önce bir kaide cümlesiyle söyler, sonra onu açar.
+mh: Kanun maddesinin bir usûl kitabında misal olması ilk bakışta garip görülebilir. Müellif bunun sebebini 48. ünitede kendisi açıklar: Lugavî kaideler Arapçanın anlatım yollarından çıkarılmıştır. Arapça yazılmış bir kanun maddesi de Arapça bir ibare olduğundan aynı kaidelerle anlaşılır. Bu, maddenin şer‘î delil sayılması demek değildir.
+mh: Metindeki “vaz‘î kanunlar” («الْقَوَانِينِ الْوَضْعِيَّةِ») insanların koyduğu kanunlardır ve tercümede “beşerî kanunlar” diye karşılanmıştır. Usûlde sebep, şart ve mâni gibi hükümlere verilen “vaz‘î hüküm” adı bundan ayrıdır; o, 39–42. ünitelerde işlenecektir.
+ky: تل 1/34 | kaidenin tarifi ve misali; usûl-i fıkhın tarifi
+bs: Şeriatın esası ve gayesi
+p: فَاتِحَةُ طَبْعَةِ سَنَةِ ١٩٤٢: الْحَمْدُ لِلّٰهِ الَّذِي هَدَانَا لِهٰذَا، وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَا أَنْ هَدَانَا اللّٰهُ.
+p: وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللّٰهِ مُحَمَّدِ بْنِ عَبْدِ اللّٰهِ الَّذِي بَعَثَهُ اللّٰهُ بِشَرِيعَةٍ مُحْكَمَةٍ حَنِيفِيَّةٍ سَمْحَةٍ، أَسَاسُهَا الْيُسْرُ بِالنَّاسِ وَرَفْعُ الْحَرَجِ عَنْهُمْ، وَغَايَتُهَا تَحْقِيقُ مَصَالِحِهِمْ وَالْعَدْلُ بَيْنَهُمْ، وَعَلَى آلِهِ وَصَحْبِهِ الَّذِينَ خَلَفُوهُ فِي حِرَاسَةِ شَرِيعَتِهِ، وَهِدَايَةِ أُمَّتِهِ، وَكَانُوا تَمَامًا لِنُورِهِ، وَدُعَاةً إِلَى هُدَاهُ.
+t: 1942 baskısının önsözü: Bizi buna ulaştıran Allah’a hamdolsun. Allah bizi hidayete erdirmeseydi, biz kendiliğimizden doğru yolu bulamazdık.
+t: ¶ Salât ve selâm, Allah’ın sağlam, hanîf ve müsamahalı bir şeriatla gönderdiği Resûlü Abdullah oğlu Muhammed’e olsun. O şeriatın esası insanlara kolaylık göstermek ve onlardan güçlüğü kaldırmak, gayesi onların maslahatlarını gerçekleştirmek ve aralarında adaleti sağlamaktır. Salât ve selâm, şeriatını korumakta ve ümmetine doğru yolu göstermekte onun yerini tutan, nurunun tamamlayıcısı ve hidayetinin davetçileri olan âline ve ashabına da olsun.
+k: Hamd cümlesi, A‘râf sûresinin 43. âyetinde cennet ehlinin dilinden nakledilen sözdür.[^1] Müellif onu âyet olduğunu söylemeden kendi sözüne katar; belâgatte buna **iktibas** denir.
+k: “Hanîf ve müsamahalı” vasıfları da bir hadisin lafzıdır: Resûlullah, hanîf ve müsamahalı din ile gönderildiğini bildirmiştir.[^2] **Hanîf**, bâtıldan hakka yönelen; **semha**, kolay olan ve daraltmayan demektir.
+k: Müellifin şeriat için söylediği “esas” ve “gaye”, usûlde iki ayrı bahsin konusudur. **Güçlüğün kaldırılması** hakkındaki deliller Şâtıbî’ye göre kat‘îlik derecesine ulaşır.[^3] **Maslahat** için de o, şeriatların ancak kulların dünyadaki ve âhiretteki maslahatları için konulduğunu söyler.[^4] Kitabın dördüncü kısmı, yani 67–70. üniteler bu cümlenin açılmış şeklidir.
+kd: Hükümlerin maslahata bağlanması kelâm ilminde tartışılmıştır. Şâtıbî bu ihtilafı haber verir; Râzî’nin, Allah’ın hükümlerinin hiçbir illete bağlı olmadığını söylediğini,[^5] Mu‘tezile’nin ise hükümleri kulların maslahatlarına bağladığını nakleder. Kendisi istikrâya dayanır: Şeriat araştırılınca kulların maslahatları için konulduğu görülür.[^6]
+ky: قر 7/43 | hamd cümlesinin âyetten alınması
+ky: حم 21260 | “hanîfiyye semha” lafzının geçtiği hadis
+ky: مو 1/520 | güçlüğün kaldırılması delillerinin kat‘îliği
+ky: مو 2/9 | şeriatın kulların maslahatı için konulması ve bundaki ihtilaf
+ky: مو 2/11 | Râzî’ye nisbet edilen söz ve Mu‘tezile’nin görüşü
+ky: مو 2/12 | Şâtıbî’nin istikrâya dayanması
+bs: Müctehidlerin bıraktığı fıkıh ve usûlün kuruluşu
+p: أَمَّا بَعْدُ: فَإِنَّ الْمُجْتَهِدِينَ مِنْ أَئِمَّةِ الْمُسْلِمِينَ بَذَلُوا أَقْصَى جُهُودِهِمُ الْعَقْلِيَّةِ فِي اسْتِمْدَادِ الْأَحْكَامِ الشَّرْعِيَّةِ مِنْ مَصَادِرِهَا، وَاسْتَخْرَجُوا مِنْ نُصُوصِ الشَّرِيعَةِ وَرُوحِهَا وَمَعْقُولِهَا كُنُوزًا تَشْرِيعِيَّةً ثَمِينَةً، كَفَلَتْ مَصَالِحَ الْمُسْلِمِينَ عَلَى اخْتِلَافِ أَجْنَاسِهِمْ وَأَقْطَارِهِمْ وَنُظُمِهِمْ وَمُعَامَلَاتِهِمْ،
+p: وَلَمْ تَضِقْ بِحَاجَةٍ مِنْ حَاجَاتِهِمْ، بَلْ كَانَ فِيهَا تَشْرِيعٌ لِأَقْضِيَةٍ لَمْ تَحْدُثْ، وَوَقَائِعَ فَرْضِيَّةٍ، وَهٰذِهِ مَوْسُوعَاتُ الْفِقْهِ آيَاتٌ تَنْطِقُ بِمَا بَذَلُوهُ مِنْ جُهْدٍ، وَمَا كَانَ حَلِيفَهُمْ مِنْ تَوْفِيقٍ.
+p: وَلَمْ يَكْتَفُوا بِمَا اسْتَمَدُّوهُ مِنْ أَحْكَامٍ وَمَا سَنُّوهُ مِنْ قَوَانِينَ، بَلْ عُنُوا بِوَضْعِ قَوَاعِدَ لِلِاسْتِمْدَادِ، وَقَوَانِينَ لِلِاسْتِنْبَاطِ، وَكَوَّنُوا مِنْ مَجْمُوعَةِ هٰذِهِ الْقَوَاعِدِ عِلْمَ أُصُولِ الْفِقْهِ،
+p: وَكَأَنَّهُمْ رَحِمَهُمُ اللّٰهُ بِصَنِيعِهِمْ هٰذَا أَشَارُوا إِلَى خَلَفِهِمْ أَنْ لَا يَرْكَنُوا إِلَى اجْتِهَادِهِمْ، وَأَنْ يَجْتَهِدُوا كَمَا اجْتَهَدُوا، وَيَبْنُوا كَمَا بَنَوْا، فَإِنَّ الْأَقْضِيَةَ تَحْدُثُ وَالْمَصَالِحَ تَتَغَيَّرُ وَمَصَادِرَ الشَّرِيعَةِ مَعِينٌ لَا يَنْضُبُ وَمَنْهَلٌ عَذْبٌ لِكُلِّ وَارِدٍ، وَفَضْلُ اللّٰهِ يُؤْتِيهِ مَنْ يَشَاءُ.
+t: Bundan sonra: Müslümanların imamlarından olan müctehidler, şer‘î hükümleri kaynaklarından almak için aklî gayretlerinin en ilerisini harcadılar. Şeriatın naslarından, ruhundan ve ma‘kūlünden değerli teşrî‘ hazineleri çıkardılar. Bu hazineler, ırkları, ülkeleri, nizamları ve muameleleri farklı olduğu hâlde Müslümanların maslahatlarını karşıladı.
+t: ¶ Onların ihtiyaçlarından hiçbirine dar gelmedi. Aksine bu hazinelerde henüz meydana gelmemiş davalar ve farazî vak‘alar için de hüküm konulmuştu. İşte fıkıh külliyatı; harcadıkları gayreti ve yanlarından ayrılmayan muvaffakiyeti söyleyen alâmetlerdir.
+t: ¶ Aldıkları hükümlerle ve koydukları kanunlarla yetinmediler; hüküm almak için kaideler, istinbat için kanunlar koymaya da önem verdiler ve bu kaidelerin toplamından usûl-i fıkıh ilmini meydana getirdiler.
+t: ¶ Allah onlara rahmet eylesin, bu işleriyle sanki kendilerinden sonra gelenlere, onların ictihadına yaslanıp kalmamalarını, onların ictihad ettiği gibi ictihad etmelerini ve onların bina ettiği gibi bina etmelerini işaret ettiler. Çünkü davalar yeniden meydana gelir, maslahatlar değişir. Şeriatın kaynakları ise tükenmeyen bir pınar ve her gelen için tatlı bir su başıdır. Allah’ın lutfudur, onu dilediğine verir.
+k: Müellif müctehidin hüküm aldığı üç yer sayar. **Nas**, âyetin ve hadisin lafzıdır. **Ma‘kūl**, nassın lafzında söylenmeyen fakat akılla ondan çıkarılan mânâdır; Gazzâlî lafzın ma‘kūlünü kıyas diye açıklar.[^1] Şeriatın **ruhu** ise usûl kitaplarının yerleşmiş terimlerinden değildir; hükümlerin hepsinin birden yöneldiği maksadı anlatır.
+k: **İstinbat**, lugatte pınardan su çıkarmaktır. Abdülazîz el-Buhârî’ye göre “çıkarmak” (istihrâc) yerine bu kelimenin seçilmesi iki şeye işaret eder: Nastan mânâ çıkarmak zahmetlidir; beden ve toprak nasıl suyla yaşarsa ruh ve din de ilimle yaşar.[^2] Müellifin “tükenmeyen pınar” ve “su başı” sözleri de aynı benzetmeyi sürdürür.
+mh: Müellifin verdiği sıra şudur: Önce hükümler çıkarılmış, sonra çıkarma yolu kaide hâline getirilip ilim olmuştur. Bu, usûl kaidelerinin ilk müctehidler tarafından bilinmediği mânâsına gelmez; 3. ünitede bu kaidelerin önce fıkıh hükümlerinin arasında dağınık hâlde bulunduğu anlatılacaktır.
+kd: “Onların ictihad ettiği gibi ictihad etsinler” sözü bir meseleye dokunur: Bir asırda fetvanın kendisine bırakılabileceği hiçbir müctehidin bulunmaması mümkün müdür? Hanbelîler ve başkaları bunu mümkün görmez. Diğerleri mümkün görür; Âmidî de bunu tercih eder.[^3] Mesele Cem‘u’l-cevâmi‘in 281. dersinde de işlenir.
+dk: “Ve onların bina ettiği gibi bina etmelerini” («وَيَبْنُوا») sözü, esas alınan neşirde “ve açıkladılar” («وَبَيَّنُوا») şeklindedir.[^4] Öyle okunursa cümle sonrakilere verilen öğüt olmaktan çıkar ve bağı kopar. Doğrusu öteki iki neşirden alınmıştır.[^5] “Ülkeleri” («وَأَقْطَارِهِمْ») kelimesi de esas alınan neşirde düşmüştür.[^5] Son cümle “Bu, Allah’ın lutfudur, onu dilediğine verir” âyetinden iktibastır.[^6]
+ky: مس 5 | lafzın ma‘kūlünün kıyas oluşu; usûlün tarifi; fıkhın tarifi
+ky: كش 1/20 | istinbatın lugat mânâsı; dört delilin istikrâya dayanması
+ky: اح 4/233 | müctehidsiz asır meselesi
+ky: مد 10 | esas alınan neşirdeki dizgi hataları
+ky: قل 8 | 1942 önsözünün doğru lafızları
+ky: قر 57/21 | son cümlenin âyetten alınması
+bs: Kitabın yazılma maksadı ve yolu
+p: وَهٰذَا كِتَابِي فِي عِلْمِ أُصُولِ الْفِقْهِ قَصَدْتُ بِهِ إِحْيَاءَ هٰذَا الْعِلْمِ، وَإِلْقَاءَ الضَّوْءِ عَلَى بُحُوثِهِ، وَرَاعَيْتُ فِي عِبَارَاتِهِ الْإِيجَازَ وَالْإِيضَاحَ، وَفِي بُحُوثِهِ وَمَوْضُوعَاتِهِ الِاقْتِصَارَ عَلَى مَا تَمَسُّ إِلَيْهِ الْحَاجَةُ فِي اسْتِمْدَادِ الْأَحْكَامِ الشَّرْعِيَّةِ مِنْ مَصَادِرِهَا وَفَهْمِ الْأَحْكَامِ الْقَانُونِيَّةِ مِنْ مَوَادِّهَا،
+p: وَعُنِيتُ بِأَنْ تَكُونَ الْأَمْثِلَةُ التَّطْبِيقِيَّةُ لِلْقَوَاعِدِ الْأُصُولِيَّةِ مِنْ نُصُوصِ الشَّرِيعَةِ وَمِنْ مَوَادِّ الْقَوَانِينِ الْوَضْعِيَّةِ، وَأَشَرْتُ فِي كَثِيرٍ مِنَ الْمَوَاضِيعِ إِلَى الْمُقَارَنَةِ بَيْنَ أُصُولِ التَّقْنِينِ الشَّرْعِيِّ وَأُصُولِ التَّقْنِينِ الْوَضْعِيِّ، وَقَسَّمْتُهُ إِلَى مُقَدِّمَةٍ وَأَرْبَعَةِ أَقْسَامٍ.
+t: Usûl-i fıkıh ilminde benim kitabım budur. Onunla bu ilmi canlandırmayı ve bahislerine ışık tutmayı kastettim. İbarelerinde kısalığı ve açıklığı gözettim. Bahislerinde ve konularında ise, şer‘î hükümleri kaynaklarından almakta ve kanunî hükümleri maddelerinden anlamakta ihtiyaç duyulan şeyle yetinmeyi gözettim.
+t: ¶ Usûl kaidelerinin tatbikî misallerinin, şeriatın naslarından ve beşerî kanunların maddelerinden olmasına önem verdim. Birçok konuda şer‘î kanunlaştırmanın usulleriyle beşerî kanunlaştırmanın usulleri arasındaki mukayeseye işaret ettim. Kitabı bir mukaddimeye ve dört kısma ayırdım.
+k: Usûl müellifleri kitaplarının hacmi için sık sık bir ölçü söyler. Gazzâlî de el-Müstasfâ’yı, eksik bırakmakla usandırmak arasında ortada durmak üzere yazdığını bildirir.[^1] Hallâf’ın ölçüsü ihtiyaçtır: Hüküm çıkarmaya veya anlamaya yardım etmeyen bahis kitaba girmez. Meselâ Gazzâlî’nin kitabının başına koyduğu, tarif ve burhan şartlarını anlatan mukaddime burada yoktur; Gazzâlî de o mukaddimenin usûl ilminden olmadığını söyler.[^2]
+k: Kısa tutulan bahislerin bir kısmını müellif sonradan ayrı bir kitapta genişletmiştir. Mesâdirü’t-teşrîi’l-İslâmî fîmâ lâ nassa fîh, 1953 ve 1954 yıllarında verdiği derslerin özetidir ve konusu, hakkında nas bulunmayan yerde teşrîin kaynaklarıdır.[^3] Şerhte kıyas, istihsan, maslahat ve örf bahislerinde önce bu kitaba bakılmıştır.
+dk: “Maddelerinden” («مَوَادِّهَا») kelimesi esas alınan neşirde “kaynaklarından” («مَوَارِدِهَا») diye geçer.[^4] Cümlede şer‘î hükümlerin karşısına kaynak, kanunî hükümlerin karşısına madde konulduğundan, Dârü’l-Kalem ve Da‘va neşirlerindeki şekil alınmıştır.[^5]
+ky: مس 4 | kitabın hacminde gözetilen ölçü
+ky: مس 10 | Gazzâlî’nin kitabının başındaki mukaddime
+ky: مص 6 | Mesâdir’in aslı ve konusu
+ky: مد 11 | esas alınan neşirde “mevârid” kelimesi; önsözün tarihi
+ky: قل 9 | “mevâd” kelimesinin doğru şekli
+bs: Mukaddime ve dört kısım
+p: فَالْمُقَدِّمَةُ: فِي مُقَارَنَةٍ عَامَّةٍ بَيْنَ عِلْمِ الْفِقْهِ وَعِلْمِ أُصُولِ الْفِقْهِ يَتَبَيَّنُ مِنْهَا التَّعْرِيفُ بِهِمَا، وَمَوْضُوعُهُمَا وَالْغَايَةُ مِنْ دِرَاسَتِهِمَا، وَنَشْأَةُ كُلٍّ مِنْهُمَا وَتَطَوُّرُهُ لِيَكُونَ الشُّرُوعُ فِي عِلْمِ أُصُولِ الْفِقْهِ عَلَى بَصِيرَةٍ بِهِ.
+p: وَالْقِسْمُ الْأَوَّلُ: فِي الْأَدِلَّةِ الَّتِي تُسْتَمَدُّ مِنْهَا الْأَحْكَامُ الشَّرْعِيَّةُ، وَفِي هٰذَا الْقِسْمِ تَتَجَلَّى سَعَةُ الْمَصَادِرِ التَّشْرِيعِيَّةِ فِي الشَّرِيعَةِ الْإِسْلَامِيَّةِ وَمُرُونَتُهَا وَخُصُوبَتُهَا وَصَلَاحِيَّتُهَا لِلتَّقْنِينِ فِي كُلِّ عَصْرٍ وَلِكُلِّ أُمَّةٍ.
+p: وَالْقِسْمُ الثَّانِي: فِي مَبَاحِثِ الْأَحْكَامِ الشَّرْعِيَّةِ الْأَرْبَعَةِ، وَفِي هٰذَا الْقِسْمِ تَظْهَرُ أَنْوَاعُ مَا شُرِعَ فِي الْإِسْلَامِ مِنَ الْأَحْكَامِ، وَيَتَجَلَّى عَدْلُ اللّٰهِ وَرَحْمَتُهُ فِي رَفْعِ الْحَرَجِ عَنِ الْمُكَلَّفِينَ وَإِرَادَةِ الْيُسْرِ بِهِمْ.
+p: وَالْقِسْمُ الثَّالِثُ: فِي الْقَوَاعِدِ الْأُصُولِيَّةِ اللُّغَوِيَّةِ الَّتِي تُطَبَّقُ فِي فَهْمِ الْأَحْكَامِ مِنْ نُصُوصِهَا، وَفِي هٰذَا الْقِسْمِ تَظْهَرُ دِقَّةُ اللُّغَةِ الْعَرَبِيَّةِ فِي دَلَالَتِهَا عَلَى الْمَعَانِي وَمَهَارَةُ عُلَمَاءِ التَّشْرِيعِ الْإِسْلَامِيِّ فِي اسْتِثْمَارِهِمُ الْأَحْكَامَ مِنَ النُّصُوصِ، وَسُبُلُهُمُ الْقَوِيمَةُ فِي إِزَالَةِ خَفَائِهَا وَفِي تَفْسِيرِهَا وَتَأْوِيلِهَا.
+p: وَالْقِسْمُ الرَّابِعُ: فِي الْقَوَاعِدِ الْأُصُولِيَّةِ التَّشْرِيعِيَّةِ الَّتِي تُطَبَّقُ فِي فَهْمِ الْأَحْكَامِ مِنْ نُصُوصِهَا. وَفِي الِاسْتِنْبَاطِ فِيمَا لَا نَصَّ فِيهِ. وَهٰذَا هُوَ لُبُّ الْعِلْمِ وَرُوحُهُ. وَفِيهِ يَتَجَلَّى مَقْصِدُ الشَّارِعِ الْعَامُّ مِنْ تَشْرِيعِ الْأَحْكَامِ، وَمَا أَنْعَمَ اللّٰهُ بِهِ عَلَى عِبَادِهِ مِنْ رِعَايَةِ مَصَالِحِهِمْ.
+p: وَأَسْأَلُ اللّٰهَ أَنْ يَتَقَبَّلَ كِتَابِي هٰذَا بِقَبُولٍ حَسَنٍ، وَأَنْ يَجْعَلَهُ خَالِصًا لِوَجْهِهِ. الْقَاهِرَةُ فِي ١٠ رَمَضَانَ سَنَةَ ١٣٦١ هـ، ٢١ سِبْتَمْبِرَ سَنَةَ ١٩٤٢ م. عَبْدُ الْوَهَّابِ خَلَّافٌ
+t: Mukaddime, fıkıh ilmi ile usûl-i fıkıh ilmi arasında umumi bir mukayese hakkındadır. Bu mukayeseden ikisinin tarifi, mevzuu ve okunmalarının gayesi, her birinin doğuşu ve gelişmesi anlaşılır. Maksat, usûl-i fıkıh ilmine basiret üzere başlanmasıdır.
+t: ¶ Birinci kısım, şer‘î hükümlerin alındığı deliller hakkındadır. Bu kısımda, İslâm şeriatındaki teşrî‘ kaynaklarının genişliği, esnekliği, verimliliği ve her asırda, her ümmet için kanun yapmaya elverişli oluşu ortaya çıkar.
+t: ¶ İkinci kısım, şer‘î hükümlere dair dört bahis hakkındadır. Bu kısımda İslâm’da konulan hükümlerin nevileri görünür; Allah’ın, mükelleflerden güçlüğü kaldırmasındaki ve onlar için kolaylık dilemesindeki adaleti ve rahmeti ortaya çıkar.
+t: ¶ Üçüncü kısım, hükümleri naslarından anlamakta uygulanan lugavî usûl kaideleri hakkındadır. Bu kısımda Arap dilinin mânâlara delâletindeki inceliği, İslâm teşrî‘i âlimlerinin naslardan hüküm elde etmekteki ustalığı ve nasların kapalılığını giderirken, onları tefsir ve te’vil ederken tuttukları doğru yollar görünür.
+t: ¶ Dördüncü kısım, hükümleri naslarından anlamakta ve hakkında nas bulunmayan yerde istinbatta uygulanan teşrî‘î usûl kaideleri hakkındadır. İlmin özü ve ruhu budur. Şâriin hükümleri koymaktaki umumi maksadı ve Allah’ın, kullarının maslahatlarını gözeterek onlara verdiği nimet bu kısımda ortaya çıkar.
+t: ¶ Allah’tan bu kitabımı güzel bir kabulle kabul etmesini ve onu yalnız kendi rızası için kılmasını dilerim. Kahire, 10 Ramazan 1361, 21 Eylül 1942. Abdülvehhâb Hallâf.
+k: İkinci kısımdaki **dört bahis**; hâkim, hüküm, mahkûmun fîh ve mahkûmun aleyhtir. Gazzâlî hükmün bu üç şeye bağını şöyle açar: Hüküm, onu koyan şâri‘e, hakkında hüküm verilen mükellefe ve mükellefin fiiline bağlanır.[^1] “Dört”, bahislerin sayısıdır, hükümlerin nevilerinin sayısı değildir; teklîfî ve vaz‘î hükümler 33–42. ünitelerde sayılacaktır.
+k: Müellifin taksimi, Gazzâlî’nin kurduğu taksime yakındır. Gazzâlî usûlü bir ağaca benzetir: **Hükümler** meyvedir, **deliller** meyveyi verendir, **delâlet yolları** meyveyi alma usulüdür, **müctehid** ise onu alandır; usûl bu dört kutup etrafında döner.[^2] Hallâf ilk ikisinin yerini değiştirir ve delilleri öne alır. Müctehidi ayrı bir kısım yapmaz, dördüncü kısmın üçüncü kaidesine koyar. Teşrîin umumi maksadını ise başlı başına bir kaide hâline getirir.
+mh: Mukaddimenin “basiret üzere başlamak” için konulması eski bir usuldür. Celâleddîn el-Mahallî de Cem‘u’l-cevâmi‘in 4. dersinde tarifle başlamanın sebebini böyle açıklar: İlmi önceden toplu olarak tanımayan kimse, aradığını kaçırmaktan ve vaktini boşa harcamaktan emin olamaz.
+mh: Birinci kısım hükmün **nereden** alındığını, ikinci kısım alınan şeyin **ne** olduğunu, üçüncü ve dördüncü kısımlar **nasıl** alındığını gösterir. Üçüncü kısım nassın lafzına, dördüncü kısım hükmün maksadına bakar.
+dk: Önsözün tarihi esas alınan neşirde 10 Ramazan 1366, 21 Eylül 1947 diye yazılıdır.[^3] Dârü’l-Kalem neşrinde 1361 ve 1942’dir.[^4] Önsöz 1942 baskısına ait olduğundan doğrusu budur; yanlışlık, öteki önsözün yılının buraya da yazılmasından doğmuştur.
+tb: Kitabın kısımları ve Gazzâlî’nin kutupları
+| Kısım | Konusu | el-Müstasfâ’daki yeri |
+| Mukaddime | İki ilmin mukayesesi | Sadrü’l-kitâb |
+| Birinci | Deliller | İkinci kutup |
+| İkinci | Hükümler | Birinci kutup |
+| Üçüncü | Lugavî kaideler | Üçüncü kutup |
+| Dördüncü | Teşrî‘î kaideler | İctihad bahsi dördüncü kutupta |
+ky: مس 8 | hükmün hâkime, mükellefe ve fiile bağı
+ky: مس 7 | usûlün dört kutbu; delillerin sayısı
+ky: مد 11 | esas alınan neşirdeki yanlış tarih
+ky: قل 10 | önsözün doğru tarihi ve imzası
+bs: Her fiilin bir hükmü vardır
+p: مُقَدِّمَةٌ فِي مُوَازَنَةٍ عَامَّةٍ بَيْنَ عِلْمِ الْفِقْهِ وَعِلْمِ أُصُولِ الْفِقْهِ مِنْ حَيْثُ التَّعْرِيفُ بِكُلٍّ مِنْهُمَا. وَبَيَانُ مَوْضُوعِهِ، وَغَايَتِهِ، وَنَشْأَتِهِ، وَتَطَوُّرِهِ.
+p: التَّعْرِيفُ: مِنَ الْمُتَّفَقِ عَلَيْهِ بَيْنَ عُلَمَاءِ الْمُسْلِمِينَ عَلَى اخْتِلَافِ مَذَاهِبِهِمْ أَنَّ كُلَّ مَا يَصْدُرُ عَنِ الْإِنْسَانِ مِنْ أَقْوَالٍ وَأَفْعَالٍ سَوَاءٌ أَكَانَ مِنَ الْعِبَادَاتِ، أَمِ الْمُعَامَلَاتِ أَمِ الْجَرَائِمِ أَمِ الْأَحْوَالِ الشَّخْصِيَّةِ، أَمْ مِنْ أَيِّ نَوْعٍ مِنْ أَنْوَاعِ الْعُقُودِ أَوِ التَّصَرُّفَاتِ لَهُ فِي الشَّرِيعَةِ الْإِسْلَامِيَّةِ حُكْمٌ،
+p: وَهٰذِهِ الْأَحْكَامُ بَعْضُهَا بَيَّنَتْهَا نُصُوصٌ وَرَدَتْ فِي الْقُرْآنِ وَالسُّنَّةِ، وَبَعْضُهَا لَمْ تُبَيِّنْهَا نُصُوصٌ فِي الْقُرْآنِ أَوِ السُّنَّةِ، وَلٰكِنْ أَقَامَتِ الشَّرِيعَةُ دَلَائِلَ عَلَيْهَا وَنَصَبَتْ أَمَارَاتٍ لَهَا بِحَيْثُ يَسْتَطِيعُ الْمُجْتَهِدُ بِوَاسِطَةِ تِلْكَ الدَّلَائِلِ وَالْأَمَارَاتِ أَنْ يَصِلَ إِلَيْهَا وَيَتَبَيَّنَهَا.
+t: Mukaddime: Fıkıh ilmi ile usûl-i fıkıh ilminin, her birinin tarifi bakımından umumi bir mukayesesi ile her birinin mevzuunun, gayesinin, doğuşunun ve gelişmesinin beyanı hakkındadır.
+t: ¶ Tarif: Mezhepleri farklı olsa da Müslüman âlimler arasında üzerinde ittifak edilen şey şudur: İnsandan çıkan her sözün ve fiilin, ister ibadetlerden, ister muamelelerden, ister suçlardan, ister ahvâl-i şahsiyyeden, ister akitlerin veya tasarrufların herhangi bir nevinden olsun, İslâm şeriatında bir hükmü vardır.
+t: ¶ Bu hükümlerin bir kısmını, Kur’ân’da ve sünnette gelen naslar açıklamıştır. Bir kısmını Kur’ân’daki veya sünnetteki naslar açıklamamıştır; fakat şeriat onlara deliller koymuş, onlar için emâreler dikmiştir. Müctehid bu deliller ve emâreler vasıtasıyla o hükümlere ulaşabilir ve onları anlayabilir.
+k: Hiçbir fiilin hükümsüz kalmaması, hükümlerin sayılı naslarda tek tek yazılmış olmasıyla değil, delilin umumi oluşuyla sağlanır. Şâtıbî bunu şöyle anlatır: Fiillerin tek tek sayısı sonsuzdur; fakat ne bir amel ne bir hareket ne de bir duruş vardır ki şeriat onun üzerinde hâkim olmasın. Şeriatın umumi olmasının mânâsı budur.[^1] İmam Şâfiî de aynı kaideyi “Bir Müslümanın başına gelen her şeyde ya bağlayıcı bir hüküm ya da hakka götüren bir delâlet vardır” diye koyar.[^2]
+k: **Delil** ile **emâre** metinde yan yana geçer. İsnevî’nin naklettiğine göre usûlcülerin ıstılahında delil, yalnız kesin bilgi veren şeye denir; zan veren haber-i vâhid, kıyas ve istishâb gibi şeylerin adı emâredir.[^3] Müellif ileride ikisini ayırmaz, hepsine “delil” der.
+mh: **Ahvâl-i şahsiyye**, nikâh, talâk, nafaka, vasiyet ve miras gibi kişinin aile bağına ait hükümlerin yeni hukuk dilindeki adıdır. Metinde önce ibadet, muamele, suç ve aile hükümleri sayılmış, sonra bunların dışında bir şey kalmaması için “akitlerin veya tasarrufların herhangi bir nevi” denilmiştir. Akit iki tarafın sözüyle kurulur; tasarruf, vasiyet ve talâk gibi tek tarafın iradesiyle olanı da içine alır.
+kd: Hükmün hangi mânâda “var” olduğunda ihtilaf edilmiştir. Bir gruba göre hakkında nas bulunmayan hâdisede Allah’ın belirli bir hükmü vardır, müctehid onu arar; bulan isabet, bulamayan hata eder. Gazzâlî’nin de tercih ettiği diğer görüşe göre böyle bir hâdisede önceden belirli bir hüküm yoktur; Allah’ın hükmü, müctehidin zannına galip gelen şeydir.[^4] Şevkânî ikinci görüşü kelâmcıların çoğunluğuna nisbet eder.[^5] İki görüşte de fiil sonunda hükümsüz kalmaz. Müellifin “ulaşır” demesi birinci görüşe uygundur. Bahis Cem‘u’l-cevâmi‘in 275. dersindedir.
+dk: “Açıklamamıştır” («لَمْ تُبَيِّنْهَا») kelimesi esas alınan neşirde mânâsız bir dizgi hatasıyla yazılmıştır;[^6] doğrusu Dârü’l-Kalem neşrindedir.
+ky: مو 1/108 | şeriatın bütün fiillere hâkim oluşu
+ky: رس 477 | her hâdisede hüküm veya delâlet bulunması
+ky: نه 9 | delil ile emârenin farkı; icmâlî bilgi
+ky: مس 352 | nas bulunmayan hâdisede belirli hükmün bulunup bulunmadığı
+ky: ار 2/235 | ihtilafın sahipleri
+ky: مد 13 | esas alınan neşirdeki dizgi hataları
+bs: Fıkhın tarifi
+p: وَمِنْ مَجْمُوعَةِ الْأَحْكَامِ الشَّرْعِيَّةِ الْمُتَعَلِّقَةِ بِمَا يَصْدُرُ عَنِ الْإِنْسَانِ مِنْ أَقْوَالٍ وَأَفْعَالٍ، الْمُسْتَفَادَةِ مِنَ النُّصُوصِ فِيمَا وَرَدَتْ فِيهِ نُصُوصٌ وَالْمُسْتَنْبَطَةِ مِنَ الدَّلَائِلِ الشَّرْعِيَّةِ الْأُخْرَى فِيمَا لَمْ تَرِدْ فِيهِ نُصُوصٌ تَكَوَّنَ الْفِقْهُ.
+p: فَعِلْمُ الْفِقْهِ فِي الِاصْطِلَاحِ الشَّرْعِيِّ: هُوَ الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ الْمُكْتَسَبُ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ، أَوْ هُوَ مَجْمُوعَةُ الْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ الْمُسْتَفَادَةِ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ.
+t: İnsandan çıkan sözlere ve fiillere bağlanan şer‘î hükümlerin toplamından fıkıh meydana gelmiştir. Bu hükümler, hakkında nas gelen yerde naslardan elde edilir; hakkında nas gelmeyen yerde ise diğer şer‘î delillerden istinbat edilir.
+t: ¶ Şer‘î ıstılahta fıkıh ilmi, amelî, şer‘î hükümleri, tafsîlî delillerinden kazanılmış olarak bilmektir. Yahut tafsîlî delillerinden elde edilen amelî, şer‘î hükümlerin toplamıdır.
+k: **Fıkıh**, lugatte anlamaktır. Âmidî’ye göre anlayış, zihnin kendisine gelen şeyi yakalamaya hazır ve keskin olmasıdır; ilimden ayrıdır, çünkü zeki bir avam da anlayışlıdır, fakat âlim değildir.[^1] Ebû İshak eş-Şîrâzî ise fıkhı gizli olan şeyleri idrak etmek diye açıklar.[^2] Kelime sonradan âlimlerin örfünde hükümleri bilmeye tahsis edilmiş, kelâmcıya, nahivciye ve müfessire “fakih” denmez olmuştur.[^3]
+k: Tarifin her kaydı bir şeyi dışarıda bırakır. **Hükümler** kaydı zâtları, sıfatları ve fiilleri bilmeyi; **şer‘î** kaydı birin ikinin yarısı olduğu gibi aklî hükümleri; **amelî** kaydı Allah’ın bir olduğu gibi itikadî hükümleri çıkarır.[^4][^5] **Kazanılmış** kaydı Allah’ın ilmini, **delillerinden** kaydı melekle peygamberin vahiyle gelen ilmini dışarıda bırakır; İsnevî bu ayırmayı daha uygun bulur.[^5]
+k: **Tafsîlî delil**, tek bir meseleye mahsus delildir. Bu kayıtla mukallidin bilgisi çıkar: O da namazın hükmünü bilir, fakat her meseleyi kendi deliliyle değil, “Müftînin verdiği fetva benim için Allah’ın hükmüdür” diyen tek ve toplu bir delille bilir.[^6]
+mh: Müellif iki tarif verir. Birincide fıkıh, hükümleri **bilmektir**; ikincide **hükümlerin kendisidir**. Birinciye göre fıkıh fakihin sıfatı olur; ikinciye göre bilen bulunmasa da kitaplarda duran hükümlere fıkıh denir. Müellif paragrafın başında “hükümlerin toplamından fıkıh meydana gelmiştir” dediği için asıl anlatışı ikincisidir.
+kd: Ebû Hanîfe’den nakledilen tarif daha geniştir: “Fıkıh, nefsin lehine ve aleyhine olanı bilmesidir.” Sadrüşşerîa’ya göre bu tarif itikadı, ahlâkı ve ameli birlikte içine alır; ona “amel bakımından” kaydı eklenirse yalnız ıstılahtaki fıkıh kalır.[^7]
+kd: “Bilmek” kaydına Kādî Ebû Bekir el-Bâkıllânî itiraz eder: Fıkıh naklî delillerden elde edilir, bunlar da zan verir; öyleyse fıkıh bilmek değil, zannetmektir.[^6] Beyzâvî şöyle cevap verir: Müctehidin zannı hükme varan yoldadır; o zanna uymanın vâcip olduğu ise kat‘î delille bilinir, bu sebeple hüküm kesindir.[^8] Şevkânî ise tarifteki “ilim” kelimesinin zannı da içine alacak şekilde anlaşılmasını ister.[^9]
+dk: “Kazanılmış” kelimesi esas alınan neşirde «الْمُكْتَسَبَةِ» şeklindedir ve hükümlerin sıfatı olur.[^10] Dârü’l-Kalem neşrinde «الْمُكْتَسَبُ» yazılıdır ve bilmenin sıfatıdır.[^11] Aradaki fark mânâyı değiştirir. İsnevî bu kelimenin hükümlere sıfat yapılamayacağını söyler: Öyle yapılırsa Allah’ın ve mukallidin ilmi de tarife girer, çünkü onların bildiği hüküm de başkası tarafından delilden kazanılmış bir hükümdür.[^5] İkinci tarifte de esas alınan neşir “amelî” yerine “ilmî” yazmıştır;[^10] bu, dizgi hatasıdır.
+dk: Kayıtların Cem‘u’l-cevâmi‘ metni üzerinden daha geniş şerhi o kitabın 6. dersindedir.[^4] Orada “amelî” sözünün kalbin amelini, meselâ niyeti de içine alıp almadığı ayrıca işlenir; İsnevî de bu kelime yerine “fer‘î” denmesinin itirazdan kurtaracağını söyler.[^6]
+tb: Fıkıh tarifinin kayıtları
+| Kayıt | Dışarıda bıraktığı | Misali |
+| Hükümler | Zât, sıfat, fiil | Cismi bilmek |
+| Şer‘î | Aklî hüküm | Bir, ikinin yarısıdır |
+| Amelî | İtikadî hüküm | Allah’ın bir oluşu |
+| Kazanılmış | Kazanılmayan ilim | Allah’ın ilmi |
+| Delillerinden | Vahiyle gelen ilim | Meleğin ilmi |
+| Tafsîlî | Toplu delille bilinen | Mukallidin bilgisi |
+ky: اح 1/6 | fıkhın lugat mânâsı ve anlayış ile ilmin farkı; fıkhın tarifi
+ky: تن 16 | fıkhın lugat mânâsında Şîrâzî’nin sözü
+ky: مس 5 | kelimenin örfte tahsisi
+ky: نه 11 | “hükümler” kaydı
+ky: نه 12 | “şer‘î”, “amelî” ve “kazanılmış” kayıtları; kelimenin irabı
+ky: نه 13 | mukallidin bilgisinin fıkıh sayılmaması; “amelî” kaydına itiraz; delillerin zan vermesi
+ky: تل 1/16 | Ebû Hanîfe’nin fıkıh tarifi
+ky: نه 14 | Bâkıllânî’nin itirazına cevap
+ky: ار 1/18 | “ilim” kelimesinin zannı içine alması; usûlün tarifleri
+ky: مد 13 | esas alınan neşirdeki tarif lafzı
+ky: قل 11 | “mükteseb” kelimesinin doğru şekli; ikinci tarif
+bs: Dört delil ve Kur’ân’ın asıl oluşu
+p: وَقَدْ ثَبَتَ لِلْعُلَمَاءِ بِالِاسْتِقْرَاءِ أَنَّ الْأَدِلَّةَ الَّتِي تُسْتَفَادُ مِنْهَا الْأَحْكَامُ الشَّرْعِيَّةُ الْعَمَلِيَّةُ تَرْجِعُ إِلَى أَرْبَعَةٍ، الْقُرْآنِ وَالسُّنَّةِ وَالْإِجْمَاعِ وَالْقِيَاسِ. وَأَنَّ أَسَاسَ هٰذِهِ الْأَدِلَّةِ وَالْمَصْدَرَ التَّشْرِيعِيَّ الْأَوَّلَ مِنْهَا هُوَ الْقُرْآنُ ثُمَّ السُّنَّةُ الَّتِي فَسَّرَتْ مُجْمَلَهُ وَخَصَّصَتْ عَامَّهُ، وَقَيَّدَتْ مُطْلَقَهُ وَكَانَتْ تِبْيَانًا لَهُ وَتَمَامًا.
+t: Amelî, şer‘î hükümlerin elde edildiği delillerin dört delile, yani Kur’ân’a, sünnete, icmâa ve kıyasa döndüğü, âlimler katında istikrâ ile sabit olmuştur. Bu delillerin esasının ve ilk teşrî‘ kaynağının Kur’ân, sonra sünnet olduğu da böyle sabit olmuştur. Sünnet Kur’ân’ın mücmelini tefsir etmiş, âmmını tahsis etmiş, mutlakını kayıtlamış, onun açıklaması ve tamamlayıcısı olmuştur.
+k: **İstikrâ**, bir hükmü cüz’îlerinde tek tek araştırmak ve hepsinde aynı hâli gördükten sonra küllî bir neticeye varmaktır. Karâfî, bunun galip bir zan verdiğini ve kendileri ile fakihler katında hüccet olduğunu söyler.[^1] Burada araştırılan cüz’îler, müctehidlerin hüküm verirken dayandıkları delillerdir.
+k: Bazı usûlcüler dört sayısını aklî bir taksimle kurar: Delil ya vahiydir ya değildir; vahiy okunuyorsa Kitap, okunmuyorsa sünnettir; vahiy değilse ya herkesin görüşüdür, bu icmâdır, ya da kıyastır. Abdülazîz el-Buhârî bu taksimi zikreder, fakat sayıyı istikrâya dayandırmayı daha uygun bulur; çünkü delil olduğu ispat edilenler bu dördüdür, bunu akıl kendi başına gerektirmez.[^2] Müellif de istikrâ yolunu tutmuştur.
+k: Kur’ân’ın **esas** olmasının mânâsı, öteki delillerin hüccet oluşunun ona dayanmasıdır. Sünnetin hüccet olduğu Kitap ile sabittir; icmâ ikisine dayanır; kıyas ise hükmü ancak kendisine kıyas edilen asıl bulununca gösterir.[^3] Bu sıra Usûlü’ş-Şâşî’nin 1. dersinde de vardır.
+k: Sünnetin üç işi üç terimle anlatılmıştır. **Mücmel**, muradı kendisinden anlaşılmayan, açıklanmaya muhtaç lafızdır; **âmm**, bir mânânın bütün fertlerini içine alan; **mutlak**, kayıtsız olarak bir ferdi gösteren lafızdır. Sünnet birincisini açıklar, ikincisinin bazı fertlerini hükmün dışında bırakır, üçüncüsüne kayıt koyar.[^4] Terimlerin tarifleri ve misalleri 60, 62 ve 65. ünitelerdedir; sünnetin Kur’ân’a nisbeti 12. ünitede işlenir.
+kd: Dört delilin sayılış şekli kitaplara göre değişir. Hanefîlerden Serahsî asılları üç sayar; kıyası, bu üçünden çıkarılan mânâ olduğu için dördüncü asıl diye ayrıca anar.[^5] Gazzâlî delil olarak Kitabı, sünneti ve icmâı sayar, kıyası nassın delâlet yollarından biri yapar.[^6] Karâfî ise delilleri, yine istikrâ ile, on dokuza çıkarır; istihsan, istishâb, örf ve sahâbî sözü bunların içindedir.[^7]
+kd: Müellifin kendisi de birinci kısımda on delil inceler. Dördü üzerinde Müslümanların çoğunluğunun ittifak ettiği delillerdir; altısı istihsan, maslahat-ı mürsele, istishâb, örf, önceki şeriatlar ve sahâbî mezhebidir, bunlarda ihtilaf edilmiştir.[^8] İsnevî de üzerinde ittifak edilen delilleri bu dördüyle sayar.[^9] Bu sebeple buradaki “döner” sözü, öteki altısının delil olmadığını değil, ittifak edilenlerin dört olduğunu bildirir.
+kd: Sünnetin Kur’ân’ın âmmını tahsis etmesinde bir kayıt vardır. Serahsî’nin bildirdiğine göre Hanefî meşâyihinin çoğu, daha önce bir delille tahsis edilmemiş âmmın haber-i vâhidle ve kıyasla tahsis edilmesini câiz görmez.[^10] Sebebi, âmmın delâletinin onlara göre kat‘î olmasıdır. Bahis Usûlü’ş-Şâşî’nin 3. dersinde ve bu kitabın 62. ünitesindedir.
+ky: تن 448 | istikrânın tarifi ve hükmü
+ky: كش 1/20 | dört sayısının aklî taksimle değil istikrâ ile bilinmesi
+ky: كش 1/19 | delillerin sırası ve sebebi
+ky: اح 1/158 | sünnetin Kitap’tan haber vermesi; delillerin sayısı
+ky: سر 1/279 | asılların üç, kıyasın dördüncü sayılması
+ky: مس 7 | delillerin üç sayılması
+ky: تن 445 | delillerin on dokuz sayılması
+ky: مد 25 | müellifin on delili sayması
+ky: نه 13 | ittifak edilen dört delil
+ky: سر 1/133 | âmmın haber-i vâhidle tahsisi
+bs: Usûlcülerin araştırdığı bahisler
+p: وَلِهٰذَا بَحَثُوا فِي كُلِّ دَلِيلٍ مِنْ هٰذِهِ الْأَدِلَّةِ وَفِي الْبُرْهَانِ عَلَى أَنَّهُ حُجَّةٌ عَلَى النَّاسِ، وَمَصْدَرٌ تَشْرِيعِيٌّ يَلْزَمُهُمُ اتِّبَاعُ أَحْكَامِهِ، وَفِي شُرُوطِ الِاسْتِدْلَالِ بِهِ، وَفِي أَنْوَاعِهِ الْكُلِّيَّةِ وَفِيمَا يَدُلُّ عَلَيْهِ كُلُّ نَوْعٍ مِنْهَا مِنَ الْأَحْكَامِ الشَّرْعِيَّةِ الْكُلِّيَّةِ.
+p: وَبَحَثُوا أَيْضًا فِي الْأَحْكَامِ الشَّرْعِيَّةِ الْكُلِّيَّةِ الَّتِي تُسْتَفَادُ مِنْ تِلْكَ الْأَدِلَّةِ وَفِيمَا يُتَوَصَّلُ بِهِ إِلَى فَهْمِهَا مِنَ النُّصُوصِ، وَإِلَى اسْتِنْبَاطِهَا مِنْ غَيْرِ النُّصُوصِ مِنْ قَوَاعِدَ لُغَوِيَّةٍ وَتَشْرِيعِيَّةٍ. وَبَحَثُوا أَيْضًا فِيمَنْ يَتَوَصَّلُ إِلَى اسْتِمْدَادِ الْأَحْكَامِ مِنْ أَدِلَّتِهَا وَهُوَ الْمُجْتَهِدُ فَبَيَّنُوا الِاجْتِهَادَ وَشُرُوطَهُ وَالتَّقْلِيدَ وَحُكْمَهُ.
+t: Bunun için âlimler bu delillerden her birini; onun insanlar üzerinde hüccet ve hükümlerine uymaları gereken bir teşrî‘ kaynağı olduğunun ispatını; onunla istidlâl etmenin şartlarını; onun küllî nevilerini ve bu nevilerden her birinin hangi küllî, şer‘î hükümlere delâlet ettiğini araştırdılar.
+t: ¶ Bu delillerden elde edilen küllî, şer‘î hükümleri de araştırdılar; bu hükümleri naslardan anlamaya ve nas dışındakilerden istinbat etmeye vasıta olan lugavî ve teşrî‘î kaideleri de araştırdılar. Hükümleri delillerinden almaya ulaşan kimseyi, yani müctehidi de araştırdılar; ictihadı ve şartlarını, taklidi ve hükmünü açıkladılar.
+k: “Küllî nevi” ve “küllî hüküm” sözleri bir misalle açılır. Kur’ân bir delildir; emir sigası onun küllî bir nevidir; vücûb, bu nevin gösterdiği küllî hükümdür. Usûlcü “Emir vücûb içindir” der ve durur. Beyzâvî’nin tarifindeki “icmâlî” kaydını İsnevî böyle açıklar: Usûlcünün işi icmâın hüccet olduğunu ve emrin vücûb bildirdiğini toplu olarak bilmektir, delillerin ezberlenmesi değildir.[^1]
+k: Usûlde müctehidin niçin araştırıldığı akla gelebilir; çünkü o ne delildir ne hükümdür. İsnevî sebebini şöyle verir: Delil zannî olduğunda, zan ile gösterdiği şey arasında aklî bir bağ yoktur; ikisini birbirine bağlayan ictihaddır. Bu sebeple ictihadın şartlarını bilmek de usûlün bir parçasıdır.[^2] Aynı yerde **mukallid** de “istifade edenin hâli” kaydına dâhil edilir: Müctehid hükmü delilden, mukallid müctehidden alır.[^2]
+kd: Taklidin usûlde yeri de tartışılmıştır. Sadrüşşerîa’ya göre fıkha usûl kaideleriyle ulaşan yalnız müctehiddir; Hanefîlerin kitaplarında taklid ve fetva sorma bahislerinin zikredilmemesi bundandır. O, bu bahisleri zikreden âlimlerin de bir dayanağı bulunduğunu söyler: Mukallidin delili müctehidin sözüdür.[^3] Müellif ikinci yolu tutmuştur.
+kd: Hükümlerin usûlün asıl mevzuuna girip girmediğinde ihtilaf vardır. Âmidî’ye göre usûlün mevzuu yalnız delillerin hâlleridir.[^4] Teftâzânî ise mevzuun hem deliller hem hükümler olduğunu doğru bulur; bahislerin bir kısmının delillere, bir kısmının hükümlere ait olduğunu, delil bahislerinin daha çok olmasının hükümleri bir ek saymayı gerektirmediğini söyler.[^5] Müellif mevzuu 2. ünitede ayrıca ele alacaktır.
+tb: Araştırılan bahisler ve kitaptaki yerleri
+| Bahis | Aranan şey | Yeri |
+| Delil | Hüccet oluşu, şartları | 5–31 |
+| Küllî hüküm | Nevileri | 32–47 |
+| Lugavî kaide | Nastan anlama yolu | 48–66 |
+| Teşrî‘î kaide | Maksat ve istinbat | 67–77 |
+| Müctehid | İctihad ve şartları | 73–74 |
+ky: نه 9 | usûlcünün bilgisinin icmâlî oluşu
+ky: نه 10 | müctehidin ve mukallidin usûlde araştırılmasının sebebi
+ky: تل 1/36 | taklid bahislerinin usûldeki yeri
+ky: اح 1/7 | usûlün mevzuu ve tarifi
+ky: تل 1/40 | hükümlerin usûlün mevzuuna girmesi
+bs: Usûl-i fıkhın tarifi
+p: وَمِنْ مَجْمُوعَةِ هٰذِهِ الْقَوَاعِدِ وَالْبُحُوثِ الْمُتَعَلِّقَةِ بِالْأَدِلَّةِ الشَّرْعِيَّةِ مِنْ حَيْثُ دَلَالَتُهَا عَلَى الْأَحْكَامِ. وَبِالْأَحْكَامِ مِنْ حَيْثُ اسْتِفَادَتُهَا مِنْ أَدِلَّتِهَا وَمِمَّا يَتَعَلَّقُ بِهٰذَيْنِ مِنَ اللَّوَاحِقِ وَالْمُتَمِّمَاتِ تَكَوَّنَتْ أُصُولُ الْفِقْهِ.
+p: فَعِلْمُ أُصُولِ الْفِقْهِ فِي الِاصْطِلَاحِ الشَّرْعِيِّ، هُوَ الْعِلْمُ بِالْقَوَاعِدِ وَالْبُحُوثِ الَّتِي يُتَوَصَّلُ بِهَا إِلَى اسْتِفَادَةِ الْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ. أَوْ هِيَ مَجْمُوعَةُ الْقَوَاعِدِ وَالْبُحُوثِ الَّتِي يُتَوَصَّلُ بِهَا إِلَى اسْتِفَادَةِ الْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ.
+t: Hükümlere delâletleri bakımından şer‘î delillerle, delillerinden elde edilmeleri bakımından da hükümlerle ilgili bu kaidelerin ve bahislerin toplamından; bir de bu ikisine bağlı ek ve tamamlayıcı bahislerden usûl-i fıkıh meydana gelmiştir.
+t: ¶ Şer‘î ıstılahta usûl-i fıkıh ilmi, amelî, şer‘î hükümleri tafsîlî delillerinden elde etmeye kendileriyle ulaşılan kaideleri ve bahisleri bilmektir. Yahut amelî, şer‘î hükümleri tafsîlî delillerinden elde etmeye kendileriyle ulaşılan kaidelerin ve bahislerin toplamıdır.
+k: **Usûl**, “asl”ın çoğuludur. Asıl, lugatte başkasının üzerine kurulduğu şeydir. Istılahta tercih edilen, istishâb edilen, küllî kaide ve delil mânâlarına gelir; Şevkânî buraya en uygun olanın delil olduğunu söyler.[^1] Buna göre “usûl-i fıkıh” kelime kelime “fıkhın delilleri” demektir. Müellifin tarifi ise bu iki kelimeyi tek tek değil, bir ilmin adı olarak açıklar.
+k: “Kendileriyle ulaşılan” kaydı yakın bir ulaşmayı anlatır. Sadrüşşerîa’ya göre bu kayıtla Arapça ve kelâm dışarıda kalır; onlar da hükme götürür, fakat arada usûl bulunduğu için uzaktan götürür.[^2] Usûl kaidesi ise istidlâlin doğrudan bir parçası olur. Teftâzânî’nin misalinde üç adım görülür: “Hac şâriin emrettiği bir şeydir” küçük önerme, “Şâriin emrettiği her şey vâciptir” büyük önerme, “Hac vâciptir” neticedir. Büyük önerme usûl kaidesidir, netice fıkıh hükmüdür.[^3]
+k: Fıkıh tarifinde olduğu gibi burada da iki tarif vardır: Birincisi kaideleri bilmek, ikincisi kaidelerin kendisidir. İsnevî ikinci anlatış için şöyle bir sebep zikreder: Usûl-i fıkıh, bilen bulunsa da bulunmasa da sabit bir şeydir; yalnız bilmek olsaydı bilen kalmayınca ilmin de kalmaması gerekirdi.[^4] Aynı ihtilaf Cem‘u’l-cevâmi‘in 4. dersindedir.
+kd: Hanefî usûlcüsü Sadrüşşerîa tarife “tahkik üzere” kaydını ekler. Bununla **hilâf** ve **cedel** ilimlerini çıkarır; onlar da fıkıh meselelerine götüren kaideleri içine alır, fakat maksatları gerçeği bulmak değil, karşı tarafı susturmaktır.[^2] Gazzâlî hilâf ilmini başka bir yönden ayırır: O da delilleri inceler, fakat velisiz nikâh hadisi gibi belli bir meselenin delilini inceler, usûl ise hiçbir özel meseleye girmez.[^5] Müellifin tarifinde bu kayıt yoktur.
+kd: Beyzâvî usûlü üç şeyi bilmek diye tarif eder: fıkhın icmâlî delilleri, onlardan nasıl istifade edildiği ve istifade edenin hâli.[^6] Müellifin “ek ve tamamlayıcı bahisler” dediği, bu üçüncü şeyi, yani ictihad ile taklidi de içine alır.
+dk: Birinci tarifteki “hükümleri elde etmeye” («اسْتِفَادَةِ») sözü esas alınan neşirde “hükümlerden istifade etmeye” («الِاسْتِفَادَةِ مِنَ») şeklindedir.[^7] Bu, hükmü zaten hazır sayar ve usûlün işini değiştirir. İkinci tarifte bütün neşirler doğru şekli verir; metin ona ve Dârü’l-Kalem neşrine göre düzeltilmiştir.[^8]
+tb: Fıkıh ile usûl-i fıkıh
+| | Fıkıh | Usûl-i fıkıh |
+| Bilinen şey | Amelî hükümler | Kaideler ve bahisler |
+| Delili | Tafsîlî | İcmâlî |
+| Hükmü | Cüz’î | Küllî |
+| Sahibi | Fakih | Usûlcü |
+| Misali | Hac vâciptir | Emir vücûb içindir |
+ky: ار 1/17 | aslın lugat ve ıstılah mânâları
+ky: تل 1/34 | yakın ulaşma kaydı; hilâf ilminin dışarıda kalması
+ky: تل 1/36 | usûl kaidesinin istidlâldeki yeri
+ky: نه 10 | usûlün bilgi değil bilinen şey sayılması
+ky: مس 5 | hilâf ilminin usûlden ayrılması
+ky: نه 7 | Beyzâvî’nin usûl-i fıkıh tarifi
+ky: مد 14 | esas alınan neşirdeki tarif lafzı
+ky: قل 12 | tarifin doğru lafzı
+oz: Müellife göre usûl-i fıkha müctehid nas açıklarken ve nassı bulunmayan yerde hüküm koyarken, kadı kanun maddesini anlarken ve uygularken, fakih görüşleri mukayese ederken muhtaçtır.
+oz: Kitap kısa ve açık yazılmış, ihtiyaç duyulan bahislerle yetinilmiştir. Misalleri şer‘î naslardan ve beşerî kanunların maddelerindendir.
+oz: Kitap bir mukaddime ile dört kısımdır: deliller, hükümlere dair dört bahis, lugavî kaideler ve teşrî‘î kaideler.
+oz: İnsanın her sözünün ve fiilinin şeriatta bir hükmü vardır. Hükümlerin bir kısmını naslar açıklar, bir kısmına müctehid şeriatın koyduğu deliller ve emârelerle ulaşır.
+oz: Fıkıh, amelî, şer‘î hükümleri tafsîlî delillerinden kazanılmış olarak bilmek veya bu hükümlerin toplamıdır. Her kayıt bir bilgiyi dışarıda bırakır; “tafsîlî” kaydı mukallidin bilgisini çıkarır.
+oz: Üzerinde ittifak edilen deliller istikrâ ile dörttür: Kur’ân, sünnet, icmâ ve kıyas. Hepsinin esası Kur’ân’dır; sünnet onun mücmelini tefsir, âmmını tahsis, mutlakını takyid eder.
+oz: Usûl-i fıkıh, hükümleri tafsîlî delillerinden elde etmeye kendileriyle ulaşılan kaideleri ve bahisleri bilmek veya bu kaidelerin ve bahislerin toplamıdır. Fıkıh cüz’î hükmü, usûl küllî kaideyi verir.
+s: Müellife göre kadı usûl-i fıkha hangi iş için muhtaçtır? | Kanunun maddelerini hakkıyla anlamak ve uygulamak için | Yeni bir mezhep kurmak için | Hadislerin senedini incelemek için | Farazî vak‘alar düzenlemek için || Müctehid nas açıklamak ve hüküm koymak, fakih görüşleri mukayese etmek için muhtaçtır.
+s: Müellif 1947 baskısında kitaba ne yapmıştır? | Yeni bahisler eklemiş, onu düzeltip daha açık hâle getirmiştir | Kanun misallerini çıkarmıştır | Dört kısmı üçe indirmiştir | Yalnız önsözünü değiştirmiştir || Önsözde yeni bahis ekleme, tehzip, tenkih ve izah birlikte sayılır.
+s: 1942 önsözüne göre şeriatın gayesi nedir? | İnsanların maslahatlarını gerçekleştirmek ve aralarında adaleti sağlamak | Farazî vak‘alara hüküm bulmak | Mezhepleri tek görüşte toplamak | Beşerî kanunları şerh etmek || Kolaylık ve güçlüğün kaldırılması ise gaye değil, esas olarak anılır.
+s: Müellife göre müctehidler usûl-i fıkıh ilmini neyden meydana getirmişlerdir? | Hüküm almak için koydukları kaidelerin toplamından | Fıkıh külliyatının özetinden | Kanun maddelerinden | Farazî vak‘alardan || Hükümlerle yetinmemiş, istinbat için kaideler de koymuşlardır.
+s: Müctehidlerin bu işi sonrakilere neyi işaret eder? | Onlar gibi ictihad etmelerini | Verilen hükümleri değiştirmemelerini | Yalnız nasları ezberlemelerini | İctihadı bırakmalarını || Sebebi, davaların yeniden meydana gelmesi ve maslahatların değişmesidir.
+s: Müellif bahis seçerken neyi ölçü almıştır? | Hüküm almakta ve anlamakta duyulan ihtiyacı | Bahsin eski kitaplardaki uzunluğunu | Mezheplerin sayısını | Kelâmcıların tertibini || İbarede ise kısalığı ve açıklığı gözetmiştir.
+s: Şâriin umumi maksadı kitabın hangi kısmında ortaya çıkar? | Dördüncü kısımda | Birinci kısımda | İkinci kısımda | Üçüncü kısımda || Müellif teşrî‘î kaideleri ilmin özü ve ruhu sayar.
+s: İkinci kısımdaki “dört bahis” hangileridir? | Hâkim, hüküm, mahkûmun fîh, mahkûmun aleyh | Kur’ân, sünnet, icmâ, kıyas | Vâcip, mendub, haram, mekruh | İbâre, işaret, delâlet, iktizâ || Dört, hükmün nevilerinin değil, bahislerin sayısıdır.
+s: Kur’ân’daki veya sünnetteki nasların açıklamadığı hükme nasıl ulaşılır? | Müctehid, şeriatın koyduğu deliller ve emâreler vasıtasıyla ulaşır | O fiilin hükmü olmadığı söylenir | Kanun maddesine bakılır | Hüküm mukallidin tercihine bırakılır || Müellif her söz ve fiilin bir hükmü bulunduğunda ittifak olduğunu söyler.
+s: Mukallidin bilgisi hangi kayıtla fıkhın tarifinden çıkar? | Tafsîlî | Amelî | Şer‘î | Hükümler || Mukallid bütün meseleleri tek ve toplu bir delile dayanarak bilir.
+s: Allah’ın bir olduğunu bilmek niçin fıkıh ilmine girmez? | Amelî değil, itikadî bir hüküm olduğu için | Şer‘î olmadığı için | Hüküm olmadığı için | Delili bulunmadığı için || “Amelî” kaydı itikadî hükümleri dışarıda bırakır.
+s: Metne göre delillerin dört olduğu ne ile sabit olmuştur? | İstikrâ ile | Sahâbî sözü ile | Kıyas ile | Örf ile || Âlimler delilleri tek tek araştırmış ve hepsinin bu dördüne döndüğünü görmüştür.
+s: Usûlcüler müctehid hakkında neyi açıklamışlardır? | İctihadı ve şartlarını, taklidi ve hükmünü | Yalnız hayat hikâyelerini | Hangi beldede yaşadıklarını | Verdikleri fetvaların sayısını || Bu bahis, delil ve hüküm bahislerinin tamamlayıcısıdır.
+s: Hangisi usûl-i fıkıh kaidesidir? | Emir vücûb içindir | Hac vâciptir | Vitir namazı kılınır | Bu satış fâsiddir || Usûl küllî kaideyi verir; ötekiler tek bir fiilin hükmüdür.
