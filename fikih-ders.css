@@ -1,0 +1,39 @@
+/* Fıkıh çalışma sayfaları: bölüm sayfası ve mesele sayfası (fikih-ders.js) */
+.fd-ac #hd .sek{display:none}
+.fd-ac main{padding-top:0;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.fd{--c:#cfd6cb;--y:#1d5531;--s:#5f6b64;--z:#eef1ec;font:15px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+.fd p{margin:0 0 8px}
+.fd .ar{font:21px/2 Amiri,serif;direction:rtl;text-align:right}
+.fd .ar p{margin:0 0 6px}
+.fd small,.fd .sl{font-size:13px;color:var(--s)}
+.fd-d{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:32px;padding:4px 12px;border:1px solid #b9c4b8;border-radius:8px;background:#fff;color:#2b3a32;font:500 13.5px/1.3 system-ui,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.fd-d::after{content:"";position:absolute;inset:-6px 0}
+.fd-d[aria-pressed=true],.fd-d[aria-selected=true]{background:#1d5531;border-color:#1d5531;color:#fff}
+.fd-d:disabled{opacity:.4;cursor:default}
+.fd-d:focus-visible,.fd [role=button]:focus-visible,.fd h2 a:focus-visible{outline:2px solid #1d5531;outline-offset:2px}
+#hd .fd-u{display:flex;align-items:center;justify-content:space-between;gap:8px}#hd .fd-u b{flex:1;min-width:0;text-align:center;font:600 14px system-ui;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fd-m{position:sticky;top:var(--ust,53px);z-index:4;background:var(--z);border-bottom:1px solid var(--c);margin:0 -12px;padding:8px 12px 0}
+.fd-m .bk{max-height:38vh;overflow:auto;overscroll-behavior:contain;padding-bottom:4px}
+.fd-s{display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}.fd-s::-webkit-scrollbar{display:none}
+.fd-s .fd-d{flex:1 0 auto;padding:4px 9px}
+.fd-p{padding:12px 0 4px}
+.fd h3{margin:14px 0 4px;font:600 14px system-ui;color:var(--y)}
+.fd .ak{border-top:1px solid var(--c);padding-top:10px;margin-top:12px}
+.fd .ky{font-size:12.5px;color:var(--s);white-space:nowrap}
+.fd table{width:100%;border-collapse:collapse}.fd th,.fd td{border-bottom:1px solid var(--c);padding:8px 0;text-align:left;vertical-align:top}.fd th{width:82px;padding-right:10px;font-weight:600}
+.fd .ik{display:grid;grid-template-columns:1fr 1fr}.fd .ik>div{padding-right:12px}.fd .ik>div+div{border-left:1px solid var(--c);padding:0 0 0 12px}.fd .ik b{display:block;margin-bottom:4px}
+.fd .dl{border-bottom:1px solid var(--c);padding:0 0 10px;margin-bottom:10px}.fd .dl:last-child{border:0}.fd a:not(.fd-d){color:var(--y)}
+.fd .hanefi{color:#1d5531}.fd .maliki{color:#1f4e8c}.fd .safii{color:#8a1f3a}.fd .hanbeli{color:#8a5a12}
+.fd .sbp{border-bottom:1px solid currentColor;cursor:pointer}.fd .trm{color:inherit;border-bottom:1.5px dotted currentColor;cursor:pointer}
+.fd .ar .sbp,.fd .ar .trm{border:0;text-decoration:underline 1px;text-underline-offset:9px}.fd .ar .trm{text-decoration:underline dotted 1.5px;text-underline-offset:9px}
+.fd-i{display:flex;flex-wrap:wrap;gap:12px 8px;border-top:1px solid var(--c);padding:12px 0;margin-top:8px}
+.fd textarea{width:100%;min-height:84px;border:1px solid #b9c4b8;border-radius:8px;padding:8px 10px;background:#fff;color:inherit;font:16px/1.5 system-ui}
+.fd-a{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#f7f6ef;border-top:1px solid #d9dccf;padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.fd-a div{max-width:736px;margin:0 auto;display:flex;justify-content:space-between;gap:8px}
+.fd-b{padding-top:12px}.fd-b h1{margin:0;font:600 17px system-ui}.fd-b section{border-top:1px solid var(--c);padding:12px 0 4px}
+.fd-b h2{margin:0 0 4px;font:600 14px/1.5 system-ui}.fd-b h2 a{display:flex;justify-content:space-between;gap:10px;min-height:32px;align-items:center;text-decoration:none;color:var(--y)}.fd-b h2 .cl{font-weight:500;font-size:13px;white-space:nowrap}
+.fd-b section[data-m] .mt{cursor:pointer}.fd-b .tc{margin:0 0 14px;color:#3a4841}
+.fd-l{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:6px 4px;border-bottom:1px solid #cfd6cb;text-decoration:none;color:inherit;font-size:15px}.fd-l small{color:#6d7a72;font-size:13px}.fd-l .ar{font-size:21px}
+.fd-ac #pop{box-shadow:none;border:1px solid #b9c4b8;border-radius:12px;font-size:15px}.fd-ac #pop h3{font-size:14px}
+@media(prefers-color-scheme:dark){.fd{--c:#2f3b34;--y:#9fd1bd;--s:#9aa79f;--z:#121815}.fd-d,.fd textarea{background:#1b231f;color:#e2e8e2;border-color:#3d4b43}.fd-d[aria-pressed=true],.fd-d[aria-selected=true]{background:#2f7a55;border-color:#2f7a55}
+.fd-a{background:#18201c;border-color:#2a352f}.fd-b .tc{color:#c3cdc6}.fd-l{border-color:#2f3b34}.fd .hanefi{color:#8fd0a8}.fd .maliki{color:#9cc0f0}.fd .safii{color:#f0a3b6}.fd .hanbeli{color:#e2bd7e}}
