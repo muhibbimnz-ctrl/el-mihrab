@@ -49,7 +49,7 @@ def denetle(u,P):
     for p in P:
         if (nk:=len(dizi(p)))>60:print('UZUN ÖBEK',u,nk,p[:50]);ER+=1
         if p.count('(')!=p.count(')'):print('PARANTEZ',u,p[:50]);ER+=1
-        if h:=harekesiz(re.sub(r'\((?:[خمدتسهطزغرعصشن]|قط|خز|حك|حب|هق|طك|طب|طص|طط|حد|صف|دنيا|سني|نعم|قطن|شيخ|يعلى|مج|بر|صب|قش|هب|ك|نع|عد|خط|دى|در|حا|عس|زر|ديلم|وحك|[. ،])+\)','',p)):print('HAREKESİZ',u,h[:12]);ER+=1
+        if h:=harekesiz(re.sub(r'\((?:[خمدتسهطزغرعصشن]|قط|خز|حك|حب|هق|طك|طب|طص|طط|حد|صف|دنيا|سني|نعم|قطن|شيخ|يعلى|مج|بر|صب|قش|هب|ك|نع|عد|خط|دى|در|حا|عس|زر|طح|رزاق|ديلم|وحك|[. ،])+\)','',p)):print('HAREKESİZ',u,h[:12]);ER+=1
 F=sorted([f for f in glob.glob(KL+'[0-9]*.txt') if os.path.basename(f)!='00.txt'],key=lambda f:int(os.path.basename(f)[:-4]));T={};dip=0
 for f in F:
     u=os.path.basename(f)[:-4];L=[l.rstrip() for l in open(f,encoding='utf8') if l.strip()];bas=[];B=[];son=[]
