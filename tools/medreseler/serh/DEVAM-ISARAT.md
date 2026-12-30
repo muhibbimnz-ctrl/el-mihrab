@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 22 / 68.
+- Yazılan ünite: 25 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -71,9 +71,9 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 20. İkinci delil, hidayetin çeşitleri ve müşkil meselede yapılacak iş (Halebî 102–106) | 1241 | yazıldı |
 | 21. Allah’ın birliği; cisim, araz ve had olmaktan tenzih (Halebî 107–110) | 1056 | yazıldı |
 | 22. Yaratılmışa benzememek, bekā, hulûl ve ittihadın reddi, “şey” sözü (Halebî 110–114) | 1275 | yazıldı |
-| 23. Allah’ın isimleri ezelîdir; zâtında hâdis bulunmaz (Halebî 114–117) | 1010 |  |
-| 24. Sübûtî sıfatlar zâta zâittir: isbat delilleri (Halebî 117–121) | 1161 |  |
-| 25. Sıfatları nefyedenlerin delilleri; sıfatların sayısı (Halebî 121–125) | 1120 |  |
+| 23. Allah’ın isimleri ezelîdir; zâtında hâdis bulunmaz (Halebî 114–117) | 1010 | yazıldı |
+| 24. Sübûtî sıfatlar zâta zâittir: isbat delilleri (Halebî 117–121) | 1161 | yazıldı |
+| 25. Sıfatları nefyedenlerin delilleri; sıfatların sayısı (Halebî 121–125) | 1120 | yazıldı |
 | 26. İlim sıfatı (Halebî 125–130) | 1608 |  |
 | 27. Kudret sıfatı (Halebî 130–135) | 1522 |  |
 | 28. Sıfatların bekāsı; basar, sem‘ ve kelâm (Halebî 135–141) | 1148 |  |
