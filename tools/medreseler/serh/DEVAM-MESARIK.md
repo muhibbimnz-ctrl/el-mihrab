@@ -4,7 +4,7 @@ Radıyyüddîn es-Sâgānî, ö. 650/1252. Komut ve sahibinin sonraki sözleri: 
 
 ## Durum
 - Plan: 150 ünite, 2269 hadis (`kaynak/mesarik-plan.txt`). Sahibi 99 üniteyi az buldu: 150 ünite, ünitede 10-15 hadis.
-- Yazılan ünite: 1 / 150 (hata 0, fark 0). İlk ünite gösterildi; sahibi "o sırada sen devam et" dedi, onay beklenmez.
+- Yazılan ünite: 10 / 150 (hata 0, fark 0). İlk ünite onaylandı ("Devam böyle güzel olmuş."); kitap bitene kadar durmadan yazılır.
 
 ## Dosyalar
 - Sahibinin dosyaları (depoya KONMAZ, yalnız okunur): `14_Yayinevi_Baskisi.docx` (tahkikli Arapça), `Kesfu-l-Mesarik-Okuyucu-Cilt-1..5.docx`. Kopyaları `/home/user/mesarik-kaynak` (KAY).
@@ -17,6 +17,14 @@ Radıyyüddîn es-Sâgānî, ö. 650/1252. Komut ve sahibinin sonraki sözleri: 
 - Şerh yalnız gereken yerde ve kısa; mânası açık hadise konmaz.
 
 ## Bulgular
-- Kutularda bulunmayıp baskıda olan hadisler eklenecek (baskı no): 596, ~874, ~936, 1561, 1573, ~1904, ~1947, ~1976, 2039, 2218; 2101–2215 arasında bir fark daha aranacak. Mükerrer: 1280 = 1282.
+- Bütün kitabın metni hazır: 2269 hadis (kutu 435 ve 1280 mükerrer olduğu için çıkarıldı; dosyada kutu dışında kalan iki hadis, 1902 ve 1972'den sonra, eklendi). Hadislerin eksik devamı `mesarik-kuyruk.txt`de. `@no` sıra numarasıdır, ikinci değer kutu numarasıdır (435'ten sonra bir, 1280'den sonra iki eksik; notlar kutu numarasıyla yazılır).
+- 60 kelimeyi geçen hadislerin bölme yerleri `mesarik-bol.txt`de makinece önerilmiştir; ünite okunurken Arapça ile Türkçesi karşılaştırılıp düzeltilir.
+- Buhârî-Müslim numaraları: şüpheli olanlar `gor.py` çıktısında "?" ile görünür, metni okunup `mesarik-numara-elle.txt`ye yazılır (`yap` sırası: elle.py, metin.py, kur.py, serh.py --fark).
+- Atûfî'nin metninde hiç bulunmayıp baskıda olan hadisler (baskı no): 596, 874 (zübâb), 931 (neseme), 1573 (Ammâr), 1947 (gattû'l-inâ, ikinci rivayet). Metin ve tercüme yalnız sahibinin dosyalarından alındığı için eklenmedi; raporda ve notlarda bildirilir. 1561, 2039, 2218 bizde önceki hadisin devamındadır.
 - Baskıda son numara 2272, Keşfü'z-zunûn 2246 yazar.
-- Hadis metnine karışan şârih sözleri ("Buhârî ve Müslim ondan rivayet etmiştir", "الحديث" / "Hadisin devamı vardır") çıkarılır, notlara yazılır.
+- Hadis metnine karışan şârih sözleri çıkarılır, notlara yazılır.
+
+## Ünite yazma
+1. `python3 …/mesarik-yardim/gor.py N N+1 -c 95 | python3 …/bolk.py` → /tmp/g.1, g.2 … okunur (gramer cümleleri elenmiş şerh özeti; tamamı `oku.py`).
+2. `mesarik-unite/NN.txt`: şerh yalnız gereken yerde, kısa; sonda 3-6 `oz:`.
+3. Hata 0, fark 0 olunca kaydedilir, dala gönderilir.

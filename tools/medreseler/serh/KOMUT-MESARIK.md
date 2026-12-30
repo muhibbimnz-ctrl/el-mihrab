@@ -76,3 +76,5 @@ RAPOR: ünite, hadis, şerh yazılan hadis, dipnot, PDF sayfası; bulunamayanlar
 ## Sonraki sözler (aynen, bağlayıcı)
 - "Şöyle hadislerin gerçek nüshasında devamı varsa koy yarıda kalmasın bu şerh olduğu için öyle olabilir"
 - "99 ünite az olur ya  150 yap her ünitede 10-15 hadis olabilir. Ayrıca bana bir ünite ver bakayım o sırada sen devam et." (İlk ünite gösterilir, onay beklenmez, yazmaya devam edilir.)
+
+- "Devam böyle güzel olmuş."

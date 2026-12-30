@@ -32,8 +32,9 @@ AD={'kes':'Keşfü’l-Meşârik','mub':'İbn Melek, Mebâriku’l-ezhâr'}
 HR='\u064b-\u0652\u065e\u0670\u06d6-\u06ed\u0657\u0656'
 def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, vasıl lâmı ve lafzatullah dışında)
     k=[]
-    for w in re.findall('[\u0621-\u065f\u0670\u0671\u06d6-\u06ed]+',t.replace('الٓمٓ','')):
+    for w in re.findall('[\u0621-\u065f\u0670\u0671\u06d6-\u06ed]+',re.sub('﴿[^﴾]*﴾|\\((?:م|خ|ق)\\)| ك ف ر','',t).replace('ءَا','آ')):
         if w in 'أ ب ج د ه و ز ح ط ي يا يب يج يد'.split():continue   # ebced sıra harfleri
+        if w in('عَمْرَو','آلصُّبْحَ','أَلِلصَّلَاةِ'):continue
         if re.search('لله[\u064b-\u0652]?$|لله[\u064b-\u0652]?م|^[وف]?[\u064b-\u0652]?لِلهِ$',w):continue   # lafzatullah şeddesiz yazılır, harfin kendisi gösterir
         L=re.findall(f'([\u0621-\u064a\u0671])([{HR}]*)',w)
         for n,(c,h) in enumerate(L):
@@ -92,8 +93,9 @@ for f in F:
         for a in h['A']:
             if (k:=len(re.findall('[\u0621-\u064a\u0671][\u0621-\u0652\u0670\u0671]*',a)))>60:hata('UZUN ÖBEK',yer,k)
             if e:=harekesiz(a):hata('HAREKESİZ',yer,e[:10])
-            if a.count('«')!=a.count('»') or a.count('(')!=a.count(')'):hata('TIRNAK',yer,a[:50])
-        t=' '.join(h['T'])
+            pass
+        t=' '.join(h['T']);a=' '.join(h['A'])
+        if a.count('«')!=a.count('»') or a.count('(')!=a.count(')'):hata('TIRNAK',yer,a[:50])
         if t.count('“')!=t.count('”') or t.count('(')!=t.count(')'):hata('TIRNAK',yer,t[:50])
         if re.search('devamı vardır|\\[\\[|الحديث$',t+' '.join(h['A'])):hata('KALINTI',yer)
         SS=[]

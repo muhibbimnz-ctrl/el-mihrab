@@ -87,10 +87,10 @@ if __name__=='__main__':
         for n in range(int(sys.argv[1]),int(sys.argv[2])+1):
             if not SU or n in SU:yap(n,1)
     else:
-        B='tools/medreseler/kaynak/mesarik-numara';E={int(l.split('|')[0]):l.strip() for l in open(B+'-elle.txt',encoding='utf8') if l[:1].isdigit()}
+        B='tools/medreseler/kaynak/mesarik-numara';E={int(l.split('|')[0]):l.strip() for l in open(B+'-elle.txt',encoding='utf8') if re.match('-?[0-9]',l)}
         with Pool() as P:R=P.map(yap,range(1,len(H)+1),chunksize=40)
         ONCE(R)
         with Pool() as P:R=P.map(yap,range(1,len(H)+1),chunksize=40)
         R=[x[:3] for x in R]
-        open(B+'.txt','w',encoding='utf8').write('# mesarik-numara.py yazar; elle değiştirilmez (mesarik-numara-elle.txt)\n'+''.join((E.get(n) or f'{n} | {s}')+'\n' for n,s,_ in R))
+        open(B+'.txt','w',encoding='utf8').write('# mesarik-numara.py yazar; elle değiştirilmez (mesarik-numara-elle.txt)\n'+''.join((E.get(n) or f'{n} | {s}')+'\n' for n,s,_ in R)+''.join(E[n]+'\n' for n in sorted(E) if n<0))
         b=[f'{n} | {s}' for n,s,x in R if x and n not in E];open(B+'-bak.txt','w',encoding='utf8').write('\n'.join(b)+'\n');print(len(R),'hadis ·',len(b),'gözle bakılacak ·',sum(' 0; ' in f' {s}' for _,s,_ in R),'bulunamayan')

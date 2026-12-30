@@ -17,18 +17,23 @@ for l in oku(B+'-notlar.txt'):
 NO={int(l.split('|')[0]):[x.strip() for x in l.split('|')[1:]] for l in oku(B+'-numara.txt')}
 BS={int(l.split('|')[0]):[x.strip() for x in l.split('|')[1:]] for l in oku(B+'-baski.txt')}
 KY={int(l.split('|')[0]):[N(x.strip()) for x in l.split('|')[1:]] for l in oku(B+'-kuyruk.txt')}
+for l in oku(B+'-bol.txt'):
+    p=[N(x).strip() for x in l.split(' | ')];D.setdefault(int(p[0]),[]).append(['BÖL',p[1],p[2]])
 PL=[[x.strip() for x in l.split('|')] for l in oku(B+'-plan.txt')]
 def temiz(h):
     a,t=N(h[3]),h[4].replace('anhümâdan','anhümâ’dan');rm=h[6]
     a=re.sub(r'\[\[\d+\]\]','',a);t=re.sub(r'\[\[\d+\]\]','',t)
-    a=re.sub(r'^\(?\s*[قخم]\s+','',a.strip());a=re.sub(r'\s*\(ت\. [^)]*\)','',a)
+    a=re.sub(r'^\(?\s*[قخم]\s+','',a.strip());a=re.sub(r'\s*\(ت\. [^)]*\)','',a);a=re.sub(r'(?<=﴾)\s*[(\[][^()\[\]﴿﴾]{1,22}\s[٠-٩]+/[٠-٩-]+[)\]]','',a)   # âyet yeri tercümede vardır
+   
+    a=a.replace('ويروى','وَيُرْوَى')
+    a=re.sub(r'(?:[،,.]?\s*الحديث[،,.]*)+\s*$','',a)
     a=re.sub(r'[،,]?\s*الحديث\.?\s*$','',a);a=re.sub(r'\)\s*([،؟!]?)\s*$',lambda m:m[1] if m[1] in '؟!' else '',a) if a.count(')')>a.count('(') else a
     a=re.sub(r'[،,.]?\s*الحديث(?=[،,.]?\s|$)[،,.]?','،',a) if re.search(r'\sالحديث(\s|$|[،,.])',a) else a
     a=re.sub('[،,]+$','',a);a=a.replace('»)','»') if a.count(')')>a.count('(') else a;a=re.sub(r'\)$','',a) if a.count(')')>a.count('(') else a
     a=re.sub(r'\s+',' ',a).strip();a=re.sub('»([؟!])$',r'\1»',a)
     t=re.sub(r'^\([قخم]\)\s*','',t.strip());bt=t;t=re.sub(r'\s*\((?:ö|v)\. [^)]*\)','',t);t=re.sub(r'\s*\((?:H|h)adisin devamı vardır\.?\)\.?','',t);t=re.sub(r'\s+',' ',t).strip()
     # başlık: râvi, ilk geçtiği yerde ölüm yılıyla
-    b=re.split(r': “|:\s*«|“',bt)[0];b=re.sub(r' (şöyle demiştir|dedi ki)$','',b);b=re.sub(r'\s*radıyallahu anh(ümâ|ümâdan|â|üm|um)?(’[dt][ae]n)?\.?.*$','',b);b=re.sub(r'(’[dt][ae]n)( \((?:ö)\. [^)]*\))?$',lambda m:m[2] or '',b).strip()
+    b=re.split(r': “|:\s*«|“',bt)[0];b=re.sub(r' (şöyle demiştir|dedi ki)$','',b);b=re.sub(r'\s*radıyallahu (?:Teâlâ )?anh(ümâ|ümâdan|â|üm|um)?(’[dt][ae]n)?\.?.*$','',b);b=re.sub(r'(’[dt][ae]n)( \((?:ö)\. [^)]*\))?$',lambda m:m[2] or '',b).strip()
     b=re.sub(r'’[dt][ae]n( \(ö\. )',r'\1',b)
     # tercümenin içinde kalan Arapça asıllar (karşısında Arapçası vardır) ve iç içe çift tırnak
     t=re.sub(r'(?:«[^»]*»|﴿[^﴾]*﴾)[,;]?\s*(?=“)','',t);d=0;q=''
@@ -49,6 +54,7 @@ for n,(bb,ar,tt,ta) in enumerate(PL,1):
             elif y=='T':
                 if t.count(e)!=1:hata('T ESKİ',k,t.count(e),e[:60])
                 t=t.replace(e,ye)
+            elif y=='B' and e=='*':b=ye
             elif y=='B':
                 if b.count(e)!=1:hata('B ESKİ',k,b)
                 b=b.replace(e,ye)
