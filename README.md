@@ -7,7 +7,7 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
 ## Meşâriku’l-envâr (Sâgānî): kitap tamam (30 Aralık 2026, sw v1266)
-- Radıyyüddîn es-Sâgānî’nin Meşâriku’l-envâri’n-nebeviyye’si (Buhârî ve Müslim’den seçme hadisler): on iki bâb, 150 ünite, 2269 hadis, 7532 dipnot, tek ciltte PDF (1628 sayfa). Hadislerin Arapçası ve tercümesi sahibinin Keşfü’l-Meşârik (Atûfî) tahkik ve tercümesinden alındı; bu dosyalar depoda yoktur. Şerh yalnız gereken 1891 hadistedir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=87`, `medreseler.js?v=76`.
+- Radıyyüddîn es-Sâgānî’nin Meşâriku’l-envâri’n-nebeviyye’si (Buhârî ve Müslim’den seçme hadisler): on iki bâb, 150 ünite, 2269 hadis, 7532 dipnot, tek ciltte PDF (1628 sayfa). Tahkik ve tercüme bizim çalışmamızdır. Şerh yalnız gereken 1891 hadistedir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=87`, `medreseler.js?v=76`.
 - Bu kitapta soru, temrin ve kelime listesi yoktur (sahibinin kararı): `medreseler.js` içindeki `SORUSUZ` kümesi “Alıştır” ve “Sına” adımlarını kaldırır, “Oku” ve “Ezber” kalır. Ayarları `tools/medreseler/kaynak/mesarik-site.py` işledi.
 - Düzeltmeler, nüsha farkları, bulunamayan hadisler ve hocaya sorulacaklar: `tools/medreseler/kaynak/mesarik-notlar.txt`. Metni `mesarik-metin.py`, `mesarik-kur.py`, `mesarik-serh.py` kurar; PDF’i `tools/medreseler/mesarik-pdf.py` üretir.
 
