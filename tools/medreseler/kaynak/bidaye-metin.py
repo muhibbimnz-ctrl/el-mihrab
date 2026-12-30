@@ -28,7 +28,15 @@ def unite(u):
     T=re.sub(r'صَّلاة','صَّلَاة',T);T=re.sub(r'(?<![\u0621-\u0652])إِلا(?![\u0621-\u0652])','إِلَّا',T)   # neşirde âyetlerin eksik harekesi
     T=re.sub(r'(?<![\u0621-\u0652])((?:[وفبك][\u064e\u0650])?ا)ل(?=[أإآبجحخعغفقكمهوي][\u064b-\u0652])',r'\1لْ',T)   # neşirde düşen lâm sükûnu (kamerî harfler)
     T=re.sub(r'(?<![\u0621-\u0652])((?:فِي|مِثْلَ|مِنْ|مَعَ|عَلَى|إِلَى|عِنْدَ|بَعْدَ|مَعْنَى|ظَاهِرِ|عُمُومِ) قَوْل)ه (?=تَعَالَى)',r'\1ِهِ ',T)
-    return [re.sub(' +',' ',l).strip() for l in T.split('\n') if l.strip()]
+    L=[re.sub(' +',' ',l).strip() for l in T.split('\n') if l.strip()];hs=lambda x:re.findall('[\u0621-\u064a]+',H.sub('',x))   # harekesiz çıkan paragraflar: bidaye-hareke.txt
+    for l in open(B+'bidaye-hareke.txt',encoding='utf8'):
+        if l[0]=='#' or '|' not in l:continue
+        q,r=l.split('|',1)
+        if int(q)!=u:continue
+        y=[i for i,x in enumerate(L) if hs(x)==hs(r)]
+        if len(y)!=1:sys.exit(f'HAREKE YERİ {len(y)}: {l[:90]}')
+        L[y[0]]=r.strip()
+    return L
 if __name__=='__main__':
     F=B+'bidaye.txt';K={}
     if os.path.exists(F):K={int(re.match(r'(\d+)\.',q)[1]):q.split('\n',1)[1].strip() for q in re.split(r'(?m)^# (?=\d+\. )',open(F,encoding='utf8').read())[1:]}
