@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Kavâidü’l-fıkhiyye: kitap tamam (30 Aralık 2026, sw v1260)
+- Ebû Bekir b. Ebi’l-Kāsım el-Ehdel’in el-Ferâidü’l-behiyye’si (altmış beş küllî kaidenin nazmı): 31 ünite, 881 dipnot, 216 soru, 182 temrin, tek ciltte PDF (406 sayfa). 525 beytin tamamı harekeli ve tercümelidir, vezni kontrol edildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=84`, `medreseler.js?v=72`.
+- Metin, sitedeki bozuk düz nazım ile el-Mevâhibü’s-seniyye, el-Fevâidü’l-ceniyye ve Muhammed Sâlih Mûsâ Hüseyin şerhi karşılaştırılarak kuruldu; nüsha farkları `tools/medreseler/kaynak/kavaidf-notlar.txt`’de, mânâyı değiştirenler mukaddimededir. Üniteler `kaynak/kavaidf-unite/`, PDF’i `tools/medreseler/kavaidf-pdf.py` üretir. Eski `kavaidf` kaydı kullanıldı; müellif, vefat ve ders sayfası (`ders/el-kavaidul-fikhiyye.html`) düzeltildi.
+
 ## Kafvü’l-eser: kitap tamam (30 Aralık 2026, sw v1259)
 - Radıyyüddîn İbnü’l-Hanbelî’nin Kafvü’l-eser fî safvi ulûmi’l-eser’i (Hanefî hadis usûlü): 27 ünite, 584 dipnot, 178 soru, 175 temrin, tek ciltte PDF (326 sayfa). Metnin tamamı (8.486 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=83`.
 - Metin Ebû Gudde neşrinden kuruldu, baskının görüntüsüyle ve Nüzhetü’n-nazar’la karşılaştırıldı. Farklar, ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/kafv-notlar.txt`. PDF’i `tools/medreseler/kafv-pdf.py` üretir.
