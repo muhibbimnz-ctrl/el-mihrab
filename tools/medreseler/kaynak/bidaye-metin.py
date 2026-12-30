@@ -12,6 +12,32 @@ def paragraflar():   # plan.py ile aynı bölme: sayfa kesmesinde yarım kalan p
             if i==0 and P and not re.search(r'[.:؟!»"\]]\s*$',P[-1][1]) and not p.startswith('[') and not re.match(r'\s*(ال)?(مساله|باب|كتاب|فصل|قسم)',n(p)):P[-1][1]+=' '+p
             else:P.append([d['p'],p])
     return P
+def cift(l):   # dengesiz tırnak ve parantez: iç içe açılan ikinci « ile açılmadan kapanan » ve ) düşer, açık kalan ( cümle sonunda kapanır
+    if l.count('«')!=l.count('»'):
+        l=re.sub(r'» (أَنَّ (?:رَسُولَ اللَّهِ|النَّبِيَّ)[^«»]{0,60}?) «',r' «\1 ',l);o=[];a=0
+        for c in l:
+            if c=='«':
+                if a:continue
+                a=1
+            elif c=='»':
+                if not a:continue
+                a=0
+            o.append(c)
+        l=''.join(o)
+        if a:l=re.sub(r'([.،؛:؟]*)$',r'»\1',l,count=1)
+    if l.count('(')!=l.count(')'):
+        o=[];a=0
+        for c in l:
+            if c=='(':
+                if a:continue
+                a=1
+            elif c==')':
+                if not a:continue
+                a=0
+            o.append(c)
+        l=''.join(o)
+        if a:l=re.sub(r'([.،؛:؟]*)$',r')\1',l,count=1)
+    return re.sub(r' +([:،.])',r'\1',re.sub(' +',' ',l))
 def unite(u):
     a,b=json.load(open(B+'bidaye-aralik.json'))[u];T='\n'.join(p[1] for p in paragraflar()[a:b])
     for l in open(B+'bidaye-duzelt.txt',encoding='utf8'):
@@ -35,6 +61,7 @@ def unite(u):
     T=re.sub(r'(?<=[\u0621-\u064a])([:،.]) ([\u064b-\u0652])(?= )',r'\2\1',T);T=re.sub(r'(?m)(^| )[\u064b-\u0652]+(?=[ :،.])',r'\1',T)   # yerinden kopmuş harekeler
     T='\n'.join(re.sub(r'(?<=\})»|«(?=\{)|(?<=\} )«','',l) if l.count('«')!=l.count('»') else l for l in T.split('\n'))   # âyete bitişik artık tırnak
     T=re.sub(r' +([:،.])',r'\1',T)
+    if int(u)>16:T='\n'.join(cift(l) for l in T.split('\n'))
     L=[re.sub(' +',' ',l).strip() for l in T.split('\n') if l.strip()];hs=lambda x:re.findall('[\u0621-\u064a]+',H.sub('',x))   # harekesiz çıkan paragraflar: bidaye-hareke.txt
     for l in open(B+'bidaye-hareke.txt',encoding='utf8'):
         if l[0]=='#' or '|' not in l:continue
