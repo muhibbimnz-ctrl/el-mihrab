@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 42 / 68.
+- Yazılan ünite: 46 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -91,10 +91,10 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 40. Rü’yetin cevazı ve vukuu (Halebî 201–205) | 1038 | yazıldı |
 | 41. Rü’yeti inkâr edenlerin delilleri; rüyada görme (Halebî 206–211) | 1356 | yazıldı |
 | 42. Fiilî sıfatlar ve tekvîn (Halebî 212–217) | 1349 | yazıldı |
-| 43. Tekvînin kadîmliği ve ona yapılan itirazlar (Halebî 217–223) | 1527 |  |
-| 44. Tekvînin hususiyetleri: fazl, adl, hidayet ve idlâl (Halebî 223–228) | 1423 |  |
-| 45. Allah’a hiçbir şey vâcip değildir; aslah meselesi (Halebî 228–232) | 1264 |  |
-| 46. Tevfik, hızlân ve şeytanın musallat edilmesi (Halebî 232–235) | 752 |  |
+| 43. Tekvînin kadîmliği ve ona yapılan itirazlar (Halebî 217–223) | 1527 | yazıldı |
+| 44. Tekvînin hususiyetleri: fazl, adl, hidayet ve idlâl (Halebî 223–228) | 1423 | yazıldı |
+| 45. Allah’a hiçbir şey vâcip değildir; aslah meselesi (Halebî 228–232) | 1264 | yazıldı |
+| 46. Tevfik, hızlân ve şeytanın musallat edilmesi (Halebî 232–235) | 752 | yazıldı |
 | 47. Rızık ve ecel: birinci delil (Halebî 235–237) | 744 |  |
 | 48. Rızık ve ecelin takdiri; kesb (Halebî 237–241) | 1264 |  |
 | 49. İstitâat fiille beraberdir (Halebî 242–245) | 911 |  |
