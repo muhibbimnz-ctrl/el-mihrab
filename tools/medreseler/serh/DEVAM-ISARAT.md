@@ -123,4 +123,4 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 - İkinci okuma (yalnız Türkçe): 1–68 bitti. Takılan cümleler düzeltildi; yazım birliği: rubûbiyyet, ulûhiyyet, Rüstüğfenî, İbnü’l-Hümâm.
 - PDF sayfaları (1728) ve 68 ünitenin telefon görüntüsü: bakıldı, bozukluk kalmadı.
 - Mukaddime yazıldı (müellif, beş eser ve nisbeti, medrese, altı yazma ve sahipleri, nüsha farkları). Kitap kaydı, KELSIZ, RUMUZLU, PDF, README yapıldı.
-- Sırada: main'e yayın (v1258), canlı kontrol, rapor.
+- **Yayınlandı:** v1258, main `bd2a9364` (30 Aralık 2026). Canlı site kontrol edildi: ders verisi ve PDF depodakiyle aynı, sayfa hatası yok. Kitap bitti.
