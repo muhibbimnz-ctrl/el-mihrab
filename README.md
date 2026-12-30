@@ -507,3 +507,4 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **`#/calismalar`** (`medrese.js` > `CALISMALAR`): yalnız Medrese'de hazırlanan 17 kitap (12 çalışma kitabı + 5 geniş şerhli), raf raf kitap kapağı olarak. Yeni kitap hazırlanınca bir satır eklenir: `[adres, ad, Arapça ad, ünite sayısı]`.
 - **Uzun kitaplar parça parça çizilir** (`tembelBolum`, `tbYer`, `bolumeGit`): ilk bölüm hemen, ötekiler ekrana yaklaşınca. 6 kat yavaşlatılmış işlemcide İzhâr 2326 → 158 ms, Kâfiye 1085 → 80 ms.
 - **Geri:** `geriGit` geçmişte gerçekten geri döner, `YERI` ekranların kaldığı yeri hatırlar. Gece temasında iç ekranların zemini ve başlık yazısı düzeltildi.
+- **Bidâyetü'l-müctehid (31 Aralık 2026):** 1. ünite ve ondan çıkan 4 Fıkıh meselesi yayında (sahibinin sözü, sw v1268). Kitap sürüyor; yazılan yer `tools/medreseler/serh/DEVAM-BIDAYE.md`'dedir. Fıkıh'ta yeni bölüm ve mesele sayfaları `fikih-ders.js` ile açılır; eski meseleler bölümü işlenene kadar eski görünüştedir.

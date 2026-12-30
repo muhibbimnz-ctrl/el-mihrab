@@ -1,10 +1,10 @@
 # Bidâyetü'l-müctehid: kalınan yer
 
-Komut: `KOMUT-BIDAYE.md` (aynen). Dal: `claude/sira-bidaye`. Yayın yok, silme yok.
+Komut: `KOMUT-BIDAYE.md` (aynen). Dal: `claude/sira-bidaye`. Silme yok (sahibinin onayından sonra, kitap bitince).
 
 ## Durum
 - Örnek aşaması bitti: 1. ünite (1/13–1/17) ve ondan çıkan 4 Fıkıh meselesi (abdestin farz oluşu, niyet, elleri yıkamak, mazmaza ve istinşâk).
-- **Sahibi "devam" demeden 2. üniteye geçilmez.**
+- 1. ünite ve Fıkıh meseleleri yayında (sw v1268). Sahibi "kitap bitene kadar devam et" dedi; 2. üniteden sürer.
 - Plan: `../kaynak/bidaye-plan.md` (264 birim). 130 bağsız mesele: `../kaynak/bidaye-bagsiz.md`. Metin notları: `../kaynak/bidaye-notlar.txt`.
 
 ## Metin usulü (sahibi kabul etti)
@@ -19,6 +19,6 @@ Metin Şâmile 21739'dan alınır; Şâmile 1149'daki (Vâilî) metinle karşıl
 Kaynak klasörü `/home/user/bidaye-kaynak` depo dışındadır, kap kapanınca silinir; Şâmile'den yeniden indirilir (kitaplar: `bidaye-unite/kaynak.json`).
 
 ## Yayında yapılacaklar
-- `hesap.js` değişti (`fikihNot`, `fikihCalis` hesaba işlenir): onu çağıran sayfalarda `hesap.js?v=13` sürümü artırılacak.
+- `hesap.js` sürümü v1268’de artırıldı (v=14).
 - Eski meseleler şimdilik eski görünüşte; bölümü işlendikçe yeni görünüşe geçer.
 - Kaldırma: sahibinin onayından sonra ve yalnız kitap bitince.
