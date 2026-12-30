@@ -6,6 +6,8 @@ Radıyyüddîn es-Sâgānî, ö. 650/1252. Komut ve sahibinin sonraki sözleri: 
 - Plan: 150 ünite, 2269 hadis (`kaynak/mesarik-plan.txt`). Sahibi 99 üniteyi az buldu: 150 ünite, ünitede 10-15 hadis.
 - Yazılan ünite: 150 / 150 (hata 0, fark 0). İlk ünite onaylandı ("Devam böyle güzel olmuş."); kitap bitene kadar durmadan yazılır.
 
+- KİTAP BİTTİ: iki okuma, baskıyla karşılaştırma, iki kontrol, mukaddime, PDF (1628 sayfa) ve telefon görüntüsü tamam. Site kaydı işlendi, sw v1266 ile yayınlanır.
+
 ## Dosyalar
 - Sahibinin dosyaları (depoya KONMAZ, yalnız okunur): `14_Yayinevi_Baskisi.docx` (tahkikli Arapça), `Kesfu-l-Mesarik-Okuyucu-Cilt-1..5.docx`. Kopyaları `/home/user/mesarik-kaynak` (KAY).
 - KAY/js/H.json: hadis kutuları (2269); kes.json: kutunun Keşf sayfası; ar.json: tahkikli metnin paragrafları; kpdf/cN.t: ciltlerin sayfa sayfa metni (LibreOffice ile dizildi, sayfalar içindekilerle tutuyor); ia/mes.pdf: Meşârik baskısı (PDF sayfası = basılı + 1); ia/mub1..3: İbn Melek. `KAY/oku.py ILK SON` şerhi basar. KAY kaybolursa docx'ler yeniden istenir.
