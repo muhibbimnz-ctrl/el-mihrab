@@ -7,7 +7,7 @@ Radıyyüddîn İbnü'l-Hanbelî el-Halebî el-Hanefî, ö. 971/1563. Sahibinin 
 - **Sahibi ilk ünite yazılırken izin verdi (30 Aralık 2026): "Birinci üniteyi yazdıktan sonra bana gönder ve devam et."** Kalan üniteler durmadan yazılır; ara rapor verilmez, onay sorulmaz. Yanlış bildirirse düzeltilir.
 - Yazılan ünite: 27 / 27.
 - Mukaddime yazıldı, kitap kaydı açıldı, birinci ve ikinci okuma yapıldı. Bütün PDF sayfalarına (326) ve 27 ünitenin telefon görüntüsüne bakıldı. `dene.py kafv`: kitaba ait sorun yok; `kontrol.py`: sorun yok.
-- Kalan: yalnız main’e yayın (v1259) ve canlı kontrol. Hoca görmedi.
+- **Yayınlandı: v1259 (30 Aralık 2026), canlı site kontrol edildi. Kalan iş yok; hoca görmedi.**
 
 ## Plan
 | Ünite | Bahis | Kelime | Baskı sayfası |
