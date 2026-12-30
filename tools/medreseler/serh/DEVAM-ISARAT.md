@@ -5,13 +5,13 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 25 / 68.
+- Yazılan ünite: 33 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
 
 ## Yeni oturumda
-**Sıradaki iş: 21. ünite.**  Sahibinin tam komutu: `KOMUT-ISARAT.md`. Örnek alınacak üniteler: 01, 19, 20. Onay alınmıştır; durmadan 68'e kadar yazılır.
+**Sıradaki iş: aşağıdaki listede işaretsiz ilk ünite.**  Sahibinin tam komutu: `KOMUT-ISARAT.md`. Örnek alınacak üniteler: 01, 19, 20. Onay alınmıştır; durmadan 68'e kadar yazılır.
 1. Dal: `git fetch origin claude/sira-isarat && git checkout claude/sira-isarat`.
 2. Hazırlık (bir kez): `bash tools/medreseler/kaynak/isarat-yardim/hazirla.sh <scratchpad>`; baskıları, kaynakları, araçları `/home/claude/kay` ve `/home/claude/b`ye kurar. Betik parça parça denenmiş komutlardan toplandı, bütünü yeni makinede denenmedi; takılan satır elle yürütülür. Sonra OCR arka planda: `python3 -W ignore /home/claude/kay/ocr.py alm` ve `… teb` (çıktı `almo`, `tebo`).
 3. Ortam: `S=<scratchpad>; export PYTHONPATH=$S/py CHROME=/opt/pw-browsers/chromium KAY=/home/claude/kay; B=/home/claude/b`.
@@ -74,14 +74,14 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 23. Allah’ın isimleri ezelîdir; zâtında hâdis bulunmaz (Halebî 114–117) | 1010 | yazıldı |
 | 24. Sübûtî sıfatlar zâta zâittir: isbat delilleri (Halebî 117–121) | 1161 | yazıldı |
 | 25. Sıfatları nefyedenlerin delilleri; sıfatların sayısı (Halebî 121–125) | 1120 | yazıldı |
-| 26. İlim sıfatı (Halebî 125–130) | 1608 |  |
-| 27. Kudret sıfatı (Halebî 130–135) | 1522 |  |
-| 28. Sıfatların bekāsı; basar, sem‘ ve kelâm (Halebî 135–141) | 1148 |  |
-| 29. Kelâm hakkındaki ihtilafın aslı; sıfatların zâta dayanması (Halebî 141–147) | 1244 |  |
-| 30. Sıfatların zâta muhtaçlığı; Mücessime ve Müşebbihe’nin hükmü (Halebî 147–150) | 800 |  |
-| 31. İrade sıfatı: mânâsı ve ezelîliği (Halebî 150–155) | 1290 |  |
-| 32. İrade emirden ayrıdır: birinci ve ikinci vecih (Halebî 155–160) | 1306 |  |
-| 33. İrade rızâdan ayrıdır: öbür vecihler (Halebî 160–166) | 1674 |  |
+| 26. İlim sıfatı (Halebî 125–130) | 1608 | yazıldı |
+| 27. Kudret sıfatı (Halebî 130–135) | 1522 | yazıldı |
+| 28. Sıfatların bekāsı; basar, sem‘ ve kelâm (Halebî 135–141) | 1148 | yazıldı |
+| 29. Kelâm hakkındaki ihtilafın aslı; sıfatların zâta dayanması (Halebî 141–147) | 1244 | yazıldı |
+| 30. Sıfatların zâta muhtaçlığı; Mücessime ve Müşebbihe’nin hükmü (Halebî 147–150) | 800 | yazıldı |
+| 31. İrade sıfatı: mânâsı ve ezelîliği (Halebî 150–155) | 1290 | yazıldı |
+| 32. İrade emirden ayrıdır: birinci ve ikinci vecih (Halebî 155–160) | 1306 | yazıldı |
+| 33. İrade rızâdan ayrıdır: öbür vecihler (Halebî 160–166) | 1674 | yazıldı |
 | 34. Kelâm sıfatı: Kur’ân Allah’ın kelâmıdır, mahlûk değildir (Halebî 167–176) | 1348 |  |
 | 35. Kelâm hakkında muhaliflerin ikinci, üçüncü ve dördüncü vechi (Halebî 176–181) | 1500 |  |
 | 36. Hz. Mûsâ ile konuşma; âyetlerin fazileti (Halebî 181–185) | 1216 |  |
