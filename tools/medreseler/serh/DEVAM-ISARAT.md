@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 53 / 68.
+- Yazılan ünite: 56 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -102,9 +102,9 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 51. Güç yetirilemeyen şeyle teklif câiz değildir (Halebî 248–252) | 1411 | yazıldı |
 | 52. Kulun fiilleri Allah’ın yaratmasıyladır: mezhepler (Halebî 252–257) | 1478 | yazıldı |
 | 53. Cebir ile kader arasındaki yol: kesb (Halebî 257–261) | 1246 | yazıldı |
-| 54. Dört mukaddime; amellerin üç kısmı (Halebî 261–265) | 1255 |  |
-| 55. Kazâ, kader ve meşîetin umûmu: naklî deliller (Halebî 265–271) | 1561 |  |
-| 56. Mu‘tezile’nin âyetleri te’vili ve İbn Mes‘ûd hadisi (Halebî 271–274) | 1122 |  |
+| 54. Dört mukaddime; amellerin üç kısmı (Halebî 261–265) | 1255 | yazıldı |
+| 55. Kazâ, kader ve meşîetin umûmu: naklî deliller (Halebî 265–271) | 1561 | yazıldı |
+| 56. Mu‘tezile’nin âyetleri te’vili ve İbn Mes‘ûd hadisi (Halebî 271–274) | 1122 | yazıldı |
 | 57. Kaderiyye hakkındaki hadisler (Halebî 274–279) | 1488 |  |
 | 58. Levh-i mahfûz ve kalemin yazması (Halebî 279–283) | 1377 |  |
 | 59. “Çalışın” hadisi ve amelin faydası (Halebî 284–288) | 1126 |  |
