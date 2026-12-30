@@ -5,7 +5,7 @@ Komut: `KOMUT-BIDAYE.md` (aynen). Dal: `claude/sira-bidaye`. Silme yok (sahibini
 ## Durum
 - Örnek aşaması bitti: 1. ünite (1/13–1/17) ve ondan çıkan 4 Fıkıh meselesi (abdestin farz oluşu, niyet, elleri yıkamak, mazmaza ve istinşâk).
 - 1. ünite ve Fıkıh meseleleri yayında (sw v1269). Sahibi "kitap bitene kadar durmadan devam et" dedi.
-- Sahibinin sözü (31 Aralık): Fıkıh meselesi ESKİ görünüşte olur; kartta Türkçe, en altta "Arapçası". `fikih-ders.js`/`.css` yüklenmez (dosyalar duruyor). Yayında `fikih.html` HV artırılır.
+- Sahibinin sözü (31 Aralık): Fıkıh bölümü ilk hâlinde kalır, HİÇ dokunulmaz; yalnız kitap yazılır, Fıkıh’a kitap bitince bakılır. `bidaye-fikih.py` ÇALIŞTIRILMAZ, `bidaye-fikih/` yazılmaz (01, 02 duruyor).
 - Biten üniteler: `kaynak/bidaye-unite/`daki son numaraya bak.
 - Plan: `../kaynak/bidaye-plan.md` (264 birim). 130 bağsız mesele: `../kaynak/bidaye-bagsiz.md`. Metin notları: `../kaynak/bidaye-notlar.txt`.
 
