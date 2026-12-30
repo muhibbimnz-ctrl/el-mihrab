@@ -1,0 +1,10 @@
+#!/bin/bash
+# syf 34 35 : Halebî sayfaları yan yana /tmp/i/x.png (çözünürlük $R)
+cd /tmp/i; rm -f s-*.png; for p in "$@"; do pdftoppm -r ${R:-100} -f $p -l $p -gray -png /home/claude/kay/isa/hal1.pdf s-$p & done; wait
+python3 - <<'P'
+from PIL import Image;import glob
+I=[Image.open(f) for f in sorted(glob.glob('/tmp/i/s-*.png'))];I=[i.crop((int(i.width*.08),int(i.height*.07),int(i.width*.94),int(i.height*.97))) for i in I]
+c=Image.new('L',(sum(i.width for i in I),max(i.height for i in I)),255);x=0
+for i in I:c.paste(i,(x,0));x+=i.width
+c.save('/tmp/i/x.png')
+P

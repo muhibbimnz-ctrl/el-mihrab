@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+# deg NN <<'eski ⇒ yeni' satırları (⇒ ayraç); her eski tam bir kez geçmeli
+import sys
+p=f'/home/user/el-mihrab/tools/medreseler/kaynak/isarat-unite/{sys.argv[1]}.txt';s=open(p,encoding='utf8').read()
+for q in sys.stdin.read().strip('\n').split('\n'):
+    if '⇒' not in q:continue
+    a,b=q.split('⇒',1);a=a.strip(' ').replace('\\n','\n');b=b.strip(' ').replace('\\n','\n');n=s.count(a)
+    if n!=1:print('!!',n,a[:80]);continue
+    s=s.replace(a,b)
+open(p,'w',encoding='utf8').write(s)

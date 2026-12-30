@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+# anahtar key rumuz "ad" tekcilt(1/0)
+import json,sys
+D='/home/user/el-mihrab/tools/medreseler/kaynak/isarat-unite/'
+k,r,ad,t=sys.argv[1:5];s=open(D+'kaynak.json',encoding='utf8').read();j=json.loads(s)
+if k in j['kaynak'] or any(v[0]==r for v in j['kaynak'].values()):print('var',k,r,[v for v in j['kaynak'].values() if v[0]==r]);sys.exit()
+i=s.rindex(']}');s=s[:i]+f'],\n"{k}":["{r}", "{ad}", {t}'+s[i:];json.loads(s);open(D+'kaynak.json','w',encoding='utf8').write(s)
+z=open(D+'00.txt',encoding='utf8').read().rstrip('\n');z+=f'\n| {r} | {ad} | {"Sayfa" if t=="1" else "Cilt ve sayfa"} |\n';open(D+'00.txt','w',encoding='utf8').write(z);print('eklendi',k)

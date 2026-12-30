@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+import re,glob,json,subprocess
+D='/home/user/el-mihrab/tools/medreseler/kaynak/isarat-unite/'
+A={'tev':('تا','İmam Mâtürîdî, Te’vîlâtü Ehli’s-sünne',0),'ekb':('فق','Ebû Hanîfe, el-Fıkhu’l-ekber',1),'vas':('وص','Ebû Hanîfe, el-Vasıyye',1),'mus':('مد','Müsnedü Ebî Hanîfe',1),
+'bhr':('بح','Ebü’l-Muîn en-Nesefî, Bahru’l-kelâm',1),'tmh':('تم','Ebü’l-Muîn en-Nesefî, et-Temhîd',1),'bdy':('بد','Nûreddîn es-Sâbûnî, el-Bidâye',1),'gaz':('غز','Gaznevî, Usûlü’d-dîn',1),
+'trk':('ترك','Şücâüddîn et-Türkistânî, Şerhu’l-Akīdeti’t-Tahâviyye',1),'iji':('عض','Îcî, el-Mevâkıf',0),'ikt':('قت','Gazzâlî, el-İktisâd fi’l-i‘tikād',1),'nih':('نه','Şehristânî, Nihâyetü’l-ikdâm',1),
+'mkl':('شع','Eş‘arî, Makālâtü’l-İslâmiyyîn',1),'iba':('با','Eş‘arî, el-İbâne',1),'lum':('لم','Eş‘arî, el-Lüma‘',1),'ins':('نص','Bâkıllânî, el-İnsâf',1),'bak':('بق','Bâkıllânî, Temhîdü’l-evâil',1),
+'erb':('رب','Fahreddîn er-Râzî, el-Erbaîn fî usûli’d-dîn',0),'mlm':('عل','Fahreddîn er-Râzî, Meâlimü usûli’d-dîn',1),'mtl':('طل','Fahreddîn er-Râzî, el-Metâlibü’l-âliye',0),'raz':('را','Fahreddîn er-Râzî, Mefâtîhu’l-gayb',0),
+'est':('سس','Fahreddîn er-Râzî, Esâsü’t-takdîs',1),'hal':('حم','Halîmî, el-Minhâc fî şuabi’l-îmân',0),'tac':('تج','İbn Kutluboğa, Tâcü’t-terâcim',1),'zir':('زر','Ziriklî, el-A‘lâm',0),'fth':('فت','İbnü’l-Hümâm, Fethu’l-kadîr',0),
+'far':('فر','Abdülkāhir el-Bağdâdî, el-Fark beyne’l-fırak',1),'mnk':('نق','Zehebî, Menâkıbü’l-İmâm Ebî Hanîfe',1),'lsm':('لس','İbn Hacer, Lisânü’l-Mîzân',0),'hly':('حي','Ebû Nuaym, Hilyetü’l-evliyâ',0),'tis':('صف','Ebû Nuaym, Târîhu İsbahân',0),
+'fey':('في','Münâvî, Feyzü’l-kadîr',0),'teh':('ته','Mizzî, Tehzîbü’l-Kemâl',0),'fkk':None,'vsr':None,'tms':None}
+A.update(json.load(open('/home/claude/b/ek.json')) if glob.glob('/home/claude/b/ek.json') else {})
+K=json.load(open(D+'kaynak.json'))['kaynak'];S=set()
+for f in glob.glob(D+'[0-9][0-9].txt'):S|=set(re.findall(r'\[\[([a-z]+) ?',open(f,encoding='utf8').read()))
+for k in sorted(S-set(K)):
+    if A.get(k):r,ad,t=A[k];print(subprocess.run(['/home/claude/b/anahtar',k,r,ad,str(t)],capture_output=True,text=True).stdout.strip())
+    else:print('ADI YOK',k)

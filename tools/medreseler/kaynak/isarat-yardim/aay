@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+# aay "harekesiz ibare" : âyet arar (en çok 8)
+import json,sys,re
+sys.argv
+def isk(s):
+    s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
+for q in sys.argv[1:]:
+    h=isk(q);n=0;print('##',q)
+    for s in range(1,115):
+        for i,a in enumerate(json.load(open(f'/home/user/el-mihrab/data/kk/{s}.json',encoding='utf8'))['a'],1):
+            W=[w[0] for w in a['w']]
+            if h in isk(''.join(W)):
+                x=next(((u,v) for v in range(1,len(W)+1) for u in range(v-1,-1,-1) if h in isk(''.join(W[u:v]))),(0,len(W)))
+                print(f'  {s}:{i}',' '.join(W[x[0]:x[1]]));n+=1
+                if n>7:break
+        if n>7:break

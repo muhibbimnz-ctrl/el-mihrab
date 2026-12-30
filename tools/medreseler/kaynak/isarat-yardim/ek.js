@@ -1,0 +1,1 @@
+K.isarat=['İşârâtü’l-merâm','إشارات المرام','Beyâzîzâde Ahmed Efendi','1098/1687','akaid','İmâm-ı A‘zam’ın sözlerinden derlenen asıl metin ve şerhi.'];OKU.isarat=1;SERH.isarat=60;KEL.isarat=1388;

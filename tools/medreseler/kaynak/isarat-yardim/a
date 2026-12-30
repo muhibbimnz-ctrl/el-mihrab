@@ -1,0 +1,2 @@
+#!/bin/bash
+cd /home/user/el-mihrab; export KAY=/home/claude/kay; exec python3 tools/medreseler/kaynak/isarat-ara.py "$@"

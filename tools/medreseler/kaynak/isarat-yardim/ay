@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+# ay 112:1 2:255/3-8 : âyetin mushaf yazısı (isteğe bağlı kelime aralığı)
+import json,sys
+for r in sys.argv[1:]:
+    r,_,a=r.partition('/');s,n=map(int,r.split(':'));W=[w[0] for w in json.load(open(f'/home/user/el-mihrab/data/kk/{s}.json',encoding='utf8'))['a'][n-1]['w']]
+    if a:x,y=map(int,a.split('-'));W=W[x-1:y]
+    print(r,' '.join(W))

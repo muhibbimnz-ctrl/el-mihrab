@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## İşârâtü’l-merâm: kitap tamam (30 Aralık 2026, sw v1258)
+- Beyâzîzâde’nin el-Usûlü’l-münîfe’si (İmâm-ı A‘zam’ın akaide dair sözleri) ve kendi şerhi: 68 ünite, 1360 dipnot, 439 soru, 388 temrin, tek ciltte PDF (1728 sayfa). Metnin tamamı (85.463 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=82`.
+- Metin Halebî baskısından kuruldu, İlmiyye baskısıyla karşılaştırıldı. Mukaddimede altı yazmanın sahipleri ve başlıca nüsha farkları vardır. Nüsha farkları, bulunamayanlar ve hocaya sorulacaklar: `tools/medreseler/kaynak/isarat-notlar.txt`. PDF’i `tools/medreseler/isarat-pdf.py` üretir (sıkı dizgi; dosya 25 MB sınırına yakındır).
+
 ## Mukaddimetü İbni’s-Salâh: kitap tamam (29 Aralık 2026, sw v1257)
 - Ma‘rifetü envâ‘i ilmi’l-hadîs, 65 nev‘in tamamı: 184 ünite, 2204 dipnot, 755 soru, 601 temrin, iki ciltte PDF (1684 sayfa). Metnin tamamı (57.320 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=81`.
 - Metin Itr neşrinden kuruldu, Fahl–Hemîm, Bintü’ş-Şâtı’ neşirleri ve OpenITI nüshasıyla karşılaştırıldı. Nüsha farkları, şerhlerin bittiği yerler ve hocaya sorulacaklar: `tools/medreseler/kaynak/ibnsalah-notlar.txt`. PDF’i `tools/medreseler/ibnsalah-pdf.py` üretir; ıstılahlar ünitenin en sonundadır.
