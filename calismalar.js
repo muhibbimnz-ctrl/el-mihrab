@@ -60,7 +60,8 @@ window.MDC=[
   ["minhactalib","Minhâcü’t-tâlibîn","منهاج الطالبين",997]],"bordo"],
  ["usul","Fıkıh usulü","أصول الفقه","#1f5b6e",[
   ["sasi","Usûlü’ş-Şâşî","أصول الشاشي",70],
-  ["cem","Cem‘u’l-cevâmi‘","جمع الجوامع",311]],"petrol"],
+  ["cem","Cem‘u’l-cevâmi‘","جمع الجوامع",311],
+  ["kavaidf","el-Kavâidü’l-fıkhiyye","القواعد الفقهية",31]],"petrol"],
  ["lugat","Lügat","اللغة","#1f5b6e",[
   ["nubihar","Nûbihar","نوبهار",18]],"petrol"],
  ["tefsir","Tefsir","التفسير","#1d5b48",[
@@ -70,7 +71,8 @@ window.MDC=[
   ["beykuni","el-Beykūniyye","البيقونية",12],
   ["nuhbe","Nüzhetü’n-nazar (Şerhu’n-Nuhbe)","نزهة النظر شرح نخبة الفكر",60],
   ["ibnsalah","Mukaddimetü İbni’s-Salâh","مقدمة ابن الصلاح",184],
-  ["kafv","Kafvü’l-eser","قفو الأثر",27]],"siyah"],
+  ["kafv","Kafvü’l-eser","قفو الأثر",27],
+  ["mukdihlevi","Mukaddime (Abdülhak ed-Dihlevî)","مقدمة في أصول الحديث",13]],"siyah"],
  ["hadiskitap","Hadis","الحديث","#5a3a1a",[
   ["bulug","Bulûğu’l-merâm","بلوغ المرام",165],
   ["erbain","Kırk Hadis (el-Erbaûn)","الأربعون النووية",44]],"kahve"],

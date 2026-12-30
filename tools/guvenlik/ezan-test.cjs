@@ -69,6 +69,20 @@ let hata = 0; const bak = (k, m) => { if (!k) { hata++; console.log('HATA', m) }
       for (const tz of ['Europe/Istanbul', 'Europe/Berlin']) { const t = await ac({ tz, ls: { 'mihrab.loc': B, 'mihrab.vk.bil': bil } }), o = await t.oku(); bak(o.on === 'Güneş' && /^00:1[56]:/.test(o.say), tz + ' ' + JSON.stringify(o)); bak(await t.p.evaluate(() => new Date(MV.plan(1)[0].z).toISOString()) === '2026-12-28T11:12:00.000Z', tz + ' bildirim anı'); await t.c.close() }
       const t = await ac({ tz: 'Europe/Berlin', ls: { 'mihrab.loc': TEK } }), o = await t.oku(); bak(/^03:1[56]:/.test(o.say), 'Almanya’dan Tekirdağ ' + o.say); await t.c.close();
     },
+    /* Her vakte ayrı süre (yazılan süre dahil), kısa sesler; vakit girmeden tekbir çalmaz */
+    sureSes: async () => {
+      const t = await ac({ ls: { 'mihrab.loc': TEK } }), p = t.p; await p.evaluate(() => { Object.defineProperty(Notification, 'permission', { get: () => 'granted' }) });
+      await p.evaluate(() => { window.__cal = []; const A = window.Audio; window.Audio = function (u) { window.__cal.push(u); return new A(u) }; const y = yumCal; yumCal = () => { window.__cal.push('yum'); y() }; const b = { acik: 1 }; MV.VK.forEach(k => b[k] = { v: 1, o: [10] }); MV.bilKaydet(b); vkAyarlar() }); await t.ileri(300);
+      const sat = async v => { await p.click(`.vb-b[data-v=${v}]`); await t.ileri(100) }, ekle = async n => { await p.fill('#vsL .vks-sr input', String(n)); await p.click('#vsL .vks-sr button'); await t.ileri(100) };
+      await sat('Fajr'); await p.click('#vsL [data-n="10"]'); await t.ileri(100); await p.click('#vsL [data-n="15"]'); await t.ileri(100); await ekle(12); bak(await p.locator('#vsL [data-n="12"].on').count() === 1, 'yazılan süre düğme oldu'); await t.resim('ezan-sure');
+      await ekle(500); bak(JSON.stringify(await p.evaluate(() => MV.bil().Fajr.o)) === '[15,12]', 'sınır dışı süre alınmaz'); await sat('Maghrib'); await ekle(7);
+      const P = await p.evaluate(() => MV.plan(2).filter(x => x.tag.startsWith('2026-12-29')).map(x => x.b + '|' + new Date(x.z + 108e5).toISOString().slice(11, 16)));
+      for (const x of ['İmsak vaktine 15 dakika kaldı|06:40', 'İmsak vaktine 12 dakika kaldı|06:43', 'İmsak vakti girdi|06:55', 'Akşam vaktine 10 dakika kaldı|17:46', 'Akşam vaktine 7 dakika kaldı|17:49', 'Öğle vaktine 10 dakika kaldı|13:06']) bak(P.includes(x), 'plan: ' + x); bak(!P.some(x => /İmsak vaktine 10/.test(x)), 'kapatılan süre planda yok');
+      for (const k of ['tekbir', 'ney-hicaz', 'ney-saba']) { bak(await p.evaluate(async k => { const a = new Audio('ses/' + k + '.mp3'); return new Promise(r => { a.onloadedmetadata = () => r(a.duration > 4 && a.duration < 7); a.onerror = () => r(false) }) }, k), k + ' açılır'); await p.click(`[data-z="${k}"]`); bak(await p.evaluate(k => __cal[__cal.length - 1] === 'ses/' + k + '.mp3', k), k + ' dinle') }
+      const zil = (k, tag) => p.evaluate(([k, tag]) => { LS.set('mihrab.zil2', k); __cal.length = 0; dispatchEvent(new CustomEvent('mihrab-vakit-bildirim', { detail: { tag, b: 'x' } })); const r = __cal.join(); ezanDur(); return r }, [k, tag]);
+      bak(await zil('tekbir', 'd-Dhuhr') === 'ses/tekbir.mp3', 'vakitte tekbir'); bak(await zil('tekbir', 'd-Dhuhr-o12') === 'yum', 'hatırlatmada tekbir çalmaz'); bak(await zil('ney-saba', 'd-Fajr-o15') === 'ses/ney-saba.mp3', 'hatırlatmada ney'); bak(await zil('ezan', 'd-Fajr') === 'ses/ezan.mp3', 'ezan'); bak(await zil('tel', 'd-Fajr') === '', 'telefon sesi');
+      await p.locator('#vsEz').scrollIntoViewIfNeeded(); await t.resim('ezan-ses'); await t.c.close();
+    },
     /* Ayarlar, zil, koyu görünüm, menü, geri tuşu */
     ayarlar: async () => {
       const t = await ac({ ls: { 'mihrab.loc': TEK, 'mihrab.vk.bil': { acik: 1 } } }); await t.p.evaluate(() => { Object.defineProperty(Notification, 'permission', { get: () => 'granted' }) }); await t.p.click('#slv .e-ay'); await t.ileri(300); await t.p.evaluate(() => { const a = document.querySelector('#vsA'); if (!a.checked) a.click() }); await t.ileri(300);
