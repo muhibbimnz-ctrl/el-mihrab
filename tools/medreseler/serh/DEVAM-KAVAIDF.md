@@ -47,7 +47,7 @@ Telefon görüntüsü: `kaynak/isarat-yardim/tel.py` usulü; Amiri dış adreste
 | 25 | 373–391 | 30–32 | yazıldı |
 | 26 | 392–409 | 33–37 | yazıldı |
 | 27 | 410–434 | 38–40 | yazıldı |
-| 28 | 435–456 | 3. bab girişi, ihtilaflı 1–5 | |
-| 29 | 457–469 | İhtilaflı 6–10 | |
-| 30 | 470–498 | İhtilaflı 11–15 | |
-| 31 | 499–525 | İhtilaflı 16–20, hâtime | |
+| 28 | 435–456 | 3. bab girişi, ihtilaflı 1–5 | yazıldı |
+| 29 | 457–469 | İhtilaflı 6–10 | yazıldı |
+| 30 | 470–498 | İhtilaflı 11–15 | yazıldı |
+| 31 | 499–525 | İhtilaflı 16–20, hâtime | yazıldı |
