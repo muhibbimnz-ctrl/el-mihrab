@@ -4,9 +4,9 @@ Abdülhak ed-Dihlevî, ö. 1052/1642. Sahibinin tam komutu: `KOMUT-MUKDIHLEVI.md
 
 ## Durum
 - Metin kuruldu, plan çıktı: 13 ünite, 4040 kelime.
-- Yazılan ünite: 1 / 13 (64 dipnot, 13 soru; hata 0, fark 0). PDF'ine ve telefonda Oku, Alıştır, Ezber, Sına ekranlarına bakıldı.
-- **ŞİMDİ: ilk ünite sahibine gösterildi, ONAYI BEKLENİYOR. Onay gelmeden ikinci ünite yazılmaz.** Onaydan sonra kitap bitene kadar durmadan yazılır, ara rapor verilmez.
-- Kalan (onaydan sonra): 2–13. üniteler, iki okuma, görüntü kontrolleri, mukaddime (`00.txt` şimdi geçicidir, yalnız rumuz cetveli), KELSIZ, RUMUZLU, PDF, dene.py, kontrol.py, README, main'e yayın, canlı kontrol, rapor, Twitter görseli.
+- Yazılan ünite: 5 / 13 (hata 0, fark 0). 1. ünitenin PDF'ine ve telefonda Oku, Alıştır, Ezber, Sına ekranlarına bakıldı; ötekilere toplu bakılacak.
+- **Sahibi ilk üniteyi onayladı (30 Aralık 2026): "Devam et bitir".** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
+- Kalan: 6–13. üniteler, iki okuma, görüntü kontrolleri, mukaddime (`00.txt` şimdi geçicidir, yalnız rumuz cetveli), KELSIZ, RUMUZLU, PDF, dene.py, kontrol.py, README, main'e yayın, canlı kontrol, rapor, Twitter görseli.
 
 ## Plan
 | Ünite | Bahis | Kelime | Baskı sayfası |
