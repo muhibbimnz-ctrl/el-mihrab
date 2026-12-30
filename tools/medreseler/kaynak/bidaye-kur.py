@@ -97,7 +97,7 @@ for f in F:
         if set(N)-set(m):print(u,'kullanılmayan not:',set(N)-set(m));ER+=1
         dip+=len(m);cik+=par+[f'ky: {ky(k,N[k][1],u)} | {N[k][0]}' for k in m]
     S=[len([l for l in son if l.startswith(z)]) for z in('oz: ','al: ','s: ')]
-    if any(S):print('SORU/ÖZET OLMAZ',u,S);ER+=1
+    if S[1] or S[2] or int(u)>9 and not S[0]:print('SORU OLMAZ / ÖZET GEREK (10. üniteden sonra)',u,S);ER+=1
     T.setdefault((int(u)-1)//AY.get('basi',20),[]).extend(bas+cik+son+[''])
 mk=[l.rstrip('\n') for l in open(KL+'00.txt',encoding='utf8') if l.strip()];T[0]=mk+T[0];assert max(T)<10,'basi değerini büyüt: en çok 10 dosya'
 for q in sorted(KUL):

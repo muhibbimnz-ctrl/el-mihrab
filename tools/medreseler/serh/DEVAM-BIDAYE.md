@@ -7,6 +7,7 @@ Komut: `KOMUT-BIDAYE.md` (aynen). Dal: `claude/sira-bidaye`. Silme yok (sahibini
 - 1. ünite ve Fıkıh meseleleri yayında (sw v1269). Sahibi "kitap bitene kadar durmadan devam et" dedi.
 - Sahibinin sözü (31 Aralık): Fıkıh bölümü ilk hâlinde kalır, HİÇ dokunulmaz; yalnız kitap yazılır, Fıkıh’a kitap bitince bakılır. `bidaye-fikih.py` ÇALIŞTIRILMAZ, `bidaye-fikih/` yazılmaz (01, 02 duruyor).
 - Biten üniteler: `kaynak/bidaye-unite/`daki son numaraya bak.
+- Sahibinin sözü (31 Aralık, 9. üniteden sonra): "Şerhte veya haşiyede âyet ya da hadis yoksa sen ekleme" → 10. üniteden sonra `or:` ve `hd:` satırı YAZILMAZ; âyet ve hadis ancak metinde ya da dipnotlu kaynağın kendi sözünde varsa anılır. Bidâye’de Ezber adımı ve temrin YOK (`medreseler.js` TEKADIM). Her ünitenin sonunda toplayıcı özet (`oz:` maddeleri). Şerh gerektiği yerde geniş, dipnotlar bol; her meselede ihtilafın iki tarafı açıklanır. Üniteler konuya göre bölünür, uzun olabilir (plan 10. üniteden itibaren birleştirildi).
 - Plan: `../kaynak/bidaye-plan.md` (264 birim). 130 bağsız mesele: `../kaynak/bidaye-bagsiz.md`. Metin notları: `../kaynak/bidaye-notlar.txt`.
 
 ## Metin usulü (sahibi kabul etti)
