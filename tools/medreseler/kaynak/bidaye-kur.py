@@ -31,7 +31,7 @@ def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, v
     for w in re.findall('[\u0621-\u0652\u0670\u0671]+',t):
         L=re.findall(f'([\u0621-\u064a\u0671])([{HR}]*)',w)
         for n,(c,h) in enumerate(L):
-            if h or c in 'اآٱى':continue
+            if h or c in 'اآٱىـ':continue
             on=L[n-1] if n else ('','')
             if c=='و' and '\u064f' in on[1] or c=='ي' and '\u0650' in on[1]:continue
             if c=='و' and n==len(L)-1 and ('\u064d' in on[1] or '\u064c' in on[1] or '\u0650' in on[1] and on[0]=='ر'):continue   # عَمْرٍو، عَمْرِو
