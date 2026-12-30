@@ -42,18 +42,18 @@ table.ir{width:100%;border-collapse:collapse}table.ir td{border-bottom:1px solid
 .lst,.kart,.nev,.not,.sek button,.sek a,#pop{background:#1b231f;color:#e2e8e2;border-color:#2a352f}.pnl,.nev .tn{background:#222c27}.btns button{background:#1f2823;color:#e2e8e2;border-color:#34413a}
 .mtn{color:#bfe3d3}.meal{color:#cfd8d2}.zn .rv{background:#1f2823;border-color:#34413a}#pop .x{background:#2a352f;color:#e2e8e2}}
 .sek a,.sek button{font-size:13.5px;padding:9px 4px}.kyn{border-top:1px solid #e3dccb;margin:4px 0 10px;padding-top:8px;font-size:13px;line-height:1.6;color:#5d564a}.kyn b{display:block;font-size:11.5px;letter-spacing:.8px;text-transform:uppercase;color:#8a6a2c;margin-bottom:2px}.kyn span{color:#8a8172}.kyn-a{font-size:12px;color:#8a8172;margin-top:3px}
-</style><link rel="stylesheet" href="genis.css?v=1"><link rel="stylesheet" href="fikih-ders.css?v=1"></head><body>
+</style><link rel="stylesheet" href="genis.css?v=1"></head><body>
 <div id="hd"><div class="top"><a class="gyv bk" href="./">‹ el-Mihrâb</a><h1 id="ttl">Fıkıh Dirâsesi</h1><span style="width:70px"></span></div>
 <div class="sek"><a href="./?dirase=kuran">Kur'an</a><a href="hadis.html">Hadis</a><button id="sM" class="on">Meseleler</button><button id="sK">Kütüphane</button></div></div>
 <main id="m"><p class="not">Yükleniyor…</p></main>
 <script>setTimeout(function(){if(!window.FIKIH_HAZIR){var m=document.getElementById("m");if(m)m.innerHTML='<p class="not">Sayfa açılamadı. <button data-olay="yenile" style="border:0;border-radius:10px;padding:6px 12px;font:600 14px system-ui;background:#2f5d4e;color:#fff">Yenile</button> <a href="./?onar">Uygulamayı onar</a></p>'}},9000)</script>
 <div id="pop"><button class="x" id="px">Kapat</button><div id="pc"></div></div>
-<script src="kitap-rafi.js?v=10"></script><script src="fikih-ders.js?v=1"></script><script>window.FIKIH_HAZIR=1;
+<script src="kitap-rafi.js?v=10"></script><script>window.FIKIH_HAZIR=1;
 var M=document.getElementById('m'),MS=[],KL=[],KC={},acik='';
 var MZ=[['maliki','Mâlikî'],['safii','Şâfiî'],['hanbeli','Hanbelî']];
 var KAD={nurizah:'Nûru’l-Îzâh',meraki:'Merâki’l-Felâh',lubab:'el-Lübâb',bedai:'Bedâi‘',mebsut:'Mebsût',reddulmuhtar:'İbn Âbidîn',kuduri:'Kudûrî',hidaye:'Hidâye',ihtiyar:'el-İhtiyâr',kenz:'Kenz',bidaye:'Bidâyetü’l-Müctehid',risale:'er-Risâle',minhac:'Minhâc',umde:'Umde'};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var HV='17';function getJ(u){return fetch(u+'?v='+HV,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+var HV='18';function getJ(u){return fetch(u+'?v='+HV,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function pop(h){document.getElementById('pc').innerHTML=h;document.getElementById('pop').classList.add('on')}
 document.getElementById('px').onclick=function(){document.getElementById('pop').classList.remove('on')};
 function anrm(t){return (t||'').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
@@ -62,19 +62,19 @@ function sek(w){document.getElementById('sM').classList.toggle('on',w==='M');doc
 var BL='',AD=[],IL=/ilmihal/.test(location.search),ILB=['Tahâret','Namaz','Oruç','Zekât','Hac','Kurban ve av'];
 if(IL){var _bb=new URLSearchParams(location.search).get('bab');if(_bb)BL=_bb;var _sk=document.querySelector('#hd .sek');if(_sk)_sk.style.display='none';var _bk=document.querySelector('#hd .bk');if(_bk){_bk.href='./#namaz';_bk.textContent='‹ Geri'}document.title='İlmihal — el-Mihrâb'}
 var HK={farz:['#7a1f2b','#fbe9ea'],'vâcip':['#8a5a12','#fbf0dc'],'sünnet':['#1d5531','#e1f2e4'],edep:['#3b4f8a','#e6ebf8'],mekruh:['#555','#eee']};
-function meseleListe(f){FikihDers.kapat();M.onclick=null;sek('M');document.getElementById('ttl').textContent=IL?'İlmihal':'Fıkıh Dirâsesi';
+function meseleListe(f){sek('M');document.getElementById('ttl').textContent=IL?'İlmihal':'Fıkıh Dirâsesi';
   if(IL&&!f&&!BL)return ilmihal();
   var bl=[];MS.forEach(function(x){if(bl.indexOf(x.yol[0])<0&&(!IL||ILB.indexOf(x.yol[0])>=0))bl.push(x.yol[0])});
   var h='<p class="not"><b>Fıkıh Dirâsesi</b> · '+MS.length+' mesele<br>Merkez mezhep Hanefî; diğer üç mezhep yan yana. Delillere dokununca Kur’an ve Hadis Dirâsesi’nde ilgili yer açılır.</p>'+
     '<h2 style="font-size:15px;margin:12px 4px 6px;color:#6d7a72">Adım adım (ilmihal)</h2><div style="display:flex;gap:8px;overflow-x:auto;padding-bottom:4px">'+AD.map(function(a,i){return '<button class="adb" data-a="'+i+'" style="flex:0 0 auto;border:1px solid #c9d3c6;background:#fff;border-radius:14px;padding:10px 12px;font:600 14px system-ui;color:#2f5d4e;cursor:pointer">'+esc(a.baslik.replace(' nasıl alınır?','').replace(' nasıl yapılır?','').replace(' nasıl kılınır?',''))+'</button>'}).join('')+'</div>'+
-    (IL?'':'<div id="fdB"></div>')+'<h2 style="font-size:15px;margin:14px 4px 6px;color:#6d7a72">Meseleler</h2><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px">'+['Tümü'].concat(bl).map(function(x){var on=(x==='Tümü'?!BL:BL===x);return '<button class="blb" data-b="'+esc(x)+'" style="border:0;border-radius:12px;padding:7px 11px;font:600 13px system-ui;cursor:pointer;background:'+(on?'#2f5d4e':'#e3eae2')+';color:'+(on?'#fff':'#2f5d4e')+'">'+esc(x)+'</button>'}).join('')+'</div>'+
+    '<h2 style="font-size:15px;margin:14px 4px 6px;color:#6d7a72">Meseleler</h2><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px">'+['Tümü'].concat(bl).map(function(x){var on=(x==='Tümü'?!BL:BL===x);return '<button class="blb" data-b="'+esc(x)+'" style="border:0;border-radius:12px;padding:7px 11px;font:600 13px system-ui;cursor:pointer;background:'+(on?'#2f5d4e':'#e3eae2')+';color:'+(on?'#fff':'#2f5d4e')+'">'+esc(x)+'</button>'}).join('')+'</div>'+
     '<input id="mf" type="search" placeholder="Meselelerde ara: niyet, kurban, faiz…" value="'+esc(f||'')+'" style="width:100%;border:1px solid #c9d3c6;border-radius:14px;padding:11px 12px;font:16px system-ui;margin:4px 0 6px">';
   var g=(f||'').toLocaleLowerCase('tr'),yol='',say=0;
   MS.forEach(function(x,i){if(BL&&x.yol[0]!==BL)return;if(IL&&ILB.indexOf(x.yol[0])<0)return;if(g&&(x.baslik+' '+x.hanefi+' '+x.yol.join(' ')+' '+x.ar).toLocaleLowerCase('tr').indexOf(g)<0)return;say++;var y=x.yol.join(' › ');
     if(y!==yol){yol=y;h+='<h2 style="font-size:14px;margin:14px 4px 4px;color:#8a6a2c">'+esc(y)+'</h2>'}
     h+='<div class="lst" data-i="'+i+'"><div class="no">'+(i+1)+'</div><div class="t"><b>'+esc(x.baslik)+'</b><small>Hanefî: '+esc(x.hanefi.slice(0,70))+(x.hanefi.length>70?'…':'')+'</small></div><div class="a ar">'+esc(x.ar)+'</div></div>'});
   if(!say)h+='<p class="not">Bulunamadı.</p>';
-  M.innerHTML=h;var fb=document.getElementById('fdB');if(fb)FikihDers.satir(fb);if(!IL&&window.KitapRafi)KitapRafi.koy(M,'fikih');[].forEach.call(M.querySelectorAll('.lst'),function(d){d.onclick=function(){mesele(+d.getAttribute('data-i'))}});
+  M.innerHTML=h;if(!IL&&window.KitapRafi)KitapRafi.koy(M,'fikih');[].forEach.call(M.querySelectorAll('.lst'),function(d){d.onclick=function(){mesele(+d.getAttribute('data-i'))}});
   [].forEach.call(M.querySelectorAll('.adb'),function(d){d.onclick=function(){adim(+d.getAttribute('data-a'))}});
   [].forEach.call(M.querySelectorAll('.blb'),function(d){d.onclick=function(){var v=d.getAttribute('data-b');BL=v==='Tümü'?'':v;meseleListe(document.getElementById('mf').value)}});
   var mf=document.getElementById('mf'),t;mf.oninput=function(){clearTimeout(t);t=setTimeout(function(){meseleListe(mf.value);var e=document.getElementById('mf');e.focus();e.setSelectionRange(e.value.length,e.value.length)},300)};
@@ -118,17 +118,24 @@ function kaynakHTML(x){var kit=[];(x.metin||[]).forEach(function(m){var n=KAYNAK
   if(!kit.length&&!del.length&&!kyn.length)return '';
   var not=x.derleme?(kyn.length?'Hanefî hüküm, bağlantısı verilen Hanefî fıkıh kitaplarındaki metinle karşılaştırılarak el-Mihrâb tarafından özetlenmiştir; diğer mezheplerin görüşleri özet bilgidir.':'Bu mesele el-Mihrâb tarafından klasik Hanefî kaynakları ve Diyanet görüşleri esas alınarak derlenmiştir; asıl metinle karşılaştırması henüz yapılmadı (doğrulama bekliyor).'):'Hanefî hüküm Hanefî fıkıh metinlerine, diğer mezheplerin görüşleri kendi mezheplerinin ve mukayeseli fıkıh eserlerine göre özetlenmiştir.';
   return '<div class="kyn"><b>Kaynak</b>'+(kyn.length?'<div><span>Hanefî kaynaklar:</span> '+kyn.join(' · ')+'</div>':'')+(kit.length?'<div><span>Klasik metinler:</span> '+kit.map(esc).join('; ')+'.</div>':'')+(del.length?'<div><span>Deliller:</span> '+del.map(esc).join('; ')+'.</div>':'')+'<div class="kyn-a">'+not+'</div></div>'}
-function mesele(i,sk){var x=MS[i];if(x.ders)return FikihDers.mesele(x,sk);FikihDers.kapat();document.getElementById('ttl').textContent=x.baslik;acik='';
+/* Bidâye'den yazılan mesele: kartta Türkçesi, en altta isteyene Arapçası (data/fikih/ders/<bölüm>.json) */
+var BDS={};function bidayeKoy(x){(BDS[x.ders]=BDS[x.ders]||getJ('data/fikih/ders/'+x.ders+'.json')).then(function(d){var a=document.getElementById('bdT'),b=document.getElementById('bdA');if(!a||a.getAttribute('data-m')!==x.id)return;
+  var s=function(t){return esc(t.replace(/⟦s\|([^⟧]*)⟧/g,'$1').replace(/ ?⟦k\|[^⟧]*⟧/g,'').replace(/\*\*/g,''))},T=[],A=[];d.o.forEach(function(o){if(o.m===x.id){T=T.concat(o.t);A=A.concat(o.p)}});
+  var P=function(L){return L.map(function(t){return '<p style="margin:0 0 8px">'+s(t)+'</p>'}).join('')};
+  a.innerHTML=P(T.slice(0,1))+(T.length>1?'<details><summary style="cursor:pointer;color:#2f5d4e;font:600 14px system-ui">Devamını oku</summary><div style="margin-top:8px">'+P(T.slice(1))+'</div></details>':'');
+  b.innerHTML=P(A)}).catch(function(){delete BDS[x.ders];var a=document.getElementById('bdT');if(a&&a.getAttribute('data-m')===x.id)a.textContent='Yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.'})}
+function mesele(i){var x=MS[i];document.getElementById('ttl').textContent=x.baslik;acik='';
+  var KB=x.ibare?'<div style="border:1px solid #e3d9bf;background:#fbf7ec;border-radius:14px;padding:10px 12px;margin-bottom:10px"><div style="display:flex;justify-content:space-between;align-items:center;font:600 12.5px system-ui;color:#8a6a2c;margin-bottom:4px"><span>Kudûrî’de geçtiği gibi</span><button id="ibAc" style="border:0;background:none;color:#2f5d4e;font:600 12.5px system-ui;cursor:pointer">Bölümü aç ›</button></div><div class="ar" dir="rtl" style="font-size:21px;line-height:1.9;text-align:right">'+ibIsle(x.ibare[2],x.ibare[3])+'</div></div>':'';
   var h='<div class="kart"><div class="bas"><span>'+esc(x.yol.join(' › '))+'</span><span>'+(i+1)+' / '+MS.length+'</span></div>'+
     '<div style="font:600 21px system-ui;margin:2px 0">'+esc(x.baslik)+'</div><div class="ar" style="font-size:24px;color:#6d7a72;margin-bottom:10px">'+esc(x.ar)+'</div>'+
-    '<div style="background:#e1f2e4;color:#1d5531;border-radius:14px;padding:10px 12px;font-size:16px;line-height:1.6;margin-bottom:10px"><b>Hanefî:</b> '+esc(x.hanefi)+'</div>'+(x.ibare?'<div style="border:1px solid #e3d9bf;background:#fbf7ec;border-radius:14px;padding:10px 12px;margin-bottom:10px"><div style="display:flex;justify-content:space-between;align-items:center;font:600 12.5px system-ui;color:#8a6a2c;margin-bottom:4px"><span>Kudûrî’de geçtiği gibi</span><button id="ibAc" style="border:0;background:none;color:#2f5d4e;font:600 12.5px system-ui;cursor:pointer">Bölümü aç ›</button></div><div class="ar" dir="rtl" style="font-size:21px;line-height:1.9;text-align:right">'+ibIsle(x.ibare[2],x.ibare[3])+'</div></div>':'')+
+    '<div style="background:#e1f2e4;color:#1d5531;border-radius:14px;padding:10px 12px;font-size:16px;line-height:1.6;margin-bottom:10px"><b>Hanefî:</b> '+esc(x.hanefi)+'</div>'+(x.ders?'<div style="border:1px solid #e3d9bf;background:#fbf7ec;border-radius:14px;padding:10px 12px;margin-bottom:10px"><div style="font:600 12.5px system-ui;color:#8a6a2c;margin-bottom:4px">Bidâyetü’l-müctehid’de geçtiği gibi</div><div id="bdT" data-m="'+x.id+'" style="font-size:15.5px;line-height:1.65;color:#2c352f">Yükleniyor…</div></div>':x.ibare?KB:'')+
     '<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px">'+MZ.map(function(z){var v=x.mez[z[0]];return '<div class="mz" data-z="'+z[0]+'" style="border:1px solid #d9e1d5;border-radius:12px;padding:8px 10px;cursor:pointer"><b style="font-size:14px">'+z[1]+'</b><br><span style="font-size:14px;color:#33403a">'+esc(v[0])+'</span></div>'}).join('')+
     '<div style="border:1px solid #d9e1d5;border-radius:12px;padding:8px 10px;background:#f6f8f3"><b style="font-size:14px">İhtilaf sebebi</b><br><span style="font-size:13px;color:#33403a">'+esc(x.sebep.slice(0,90))+'…</span></div></div>'+
     '<div style="font-size:14.5px;line-height:1.8;margin-bottom:8px"><span style="color:#6d7a72">Delil:</span> '+x.delil.map(function(d,j){return '<a class="trm" href="'+d[2]+'" style="text-decoration:none">'+esc(d[1])+'</a>'}).join(' · ')+'</div>'+
     kaynakHTML(x)+
-    '<div class="btns"><button data-k="mez">Mezhepler</button><button data-k="sebep">İhtilaf sebebi</button><button data-k="delil">Delil</button><button data-k="usul">Usûl</button>'+((x.metin||[]).length?'<button data-k="metin">Metin</button>':'')+'<button data-k="kaydet">'+(kayitlar().indexOf(x.id)>=0?'Kaydedildi ♥':'Kaydet')+'</button><button data-k="kopya">Kopyala</button><button data-k="pay">Paylaş</button></div><div id="pn"></div></div>'+
+    '<div class="btns"><button data-k="mez">Mezhepler</button><button data-k="sebep">İhtilaf sebebi</button><button data-k="delil">Delil</button><button data-k="usul">Usûl</button>'+((x.metin||[]).length?'<button data-k="metin">Metin</button>':'')+'<button data-k="kaydet">'+(kayitlar().indexOf(x.id)>=0?'Kaydedildi ♥':'Kaydet')+'</button><button data-k="kopya">Kopyala</button><button data-k="pay">Paylaş</button></div><div id="pn"></div>'+(x.ders?'<details style="border-top:1px solid #e3dccb;margin-top:12px;padding-top:10px"><summary style="cursor:pointer;color:#2f5d4e;font:600 15px system-ui">Arapçası</summary><div style="margin-top:10px">'+KB+'<div style="font:600 12.5px system-ui;color:#8a6a2c;margin-bottom:4px">Bidâyetü’l-müctehid’de geçtiği gibi</div><div id="bdA" class="ar" lang="ar" dir="rtl" style="font-size:21px;line-height:1.9;text-align:right"></div></div></details>':'')+'</div>'+
     '<div class="nav"><button id="ön">‹ Önceki</button><button id="ls">Meseleler</button><button id="sn">Sonraki ›</button></div>';
-  M.innerHTML=h;var pn=document.getElementById('pn');var ia=document.getElementById('ibAc');if(ia)ia.onclick=function(){kitapBolum('kuduri',x.ibare[1],x.ibare[3],i)};
+  M.innerHTML=h;if(x.ders)bidayeKoy(x);var pn=document.getElementById('pn');var ia=document.getElementById('ibAc');if(ia)ia.onclick=function(){kitapBolum('kuduri',x.ibare[1],x.ibare[3],i)};
   [].forEach.call(M.querySelectorAll('.mz'),function(d){d.onclick=function(){var z=d.getAttribute('data-z'),v=x.mez[z];pop('<h3>'+MZ.filter(function(q){return q[0]===z})[0][1]+': '+esc(v[0])+'</h3><p>'+esc(v[1])+'</p>')}});
   [].forEach.call(M.querySelectorAll('.btns button'),function(b){b.onclick=function(){var k=b.getAttribute('data-k');
     if(k==='kaydet'){b.textContent=kayitDegis(x.id)?'Kaydedildi ♥':'Kaydet';return}
@@ -147,7 +154,7 @@ function mesele(i,sk){var x=MS[i];if(x.ders)return FikihDers.mesele(x,sk);FikihD
   history.replaceState(null,'','#m='+x.id);scrollTo(0,0)}
 /* ===== Kütüphane ===== */
 Olay({kutuphane:function(){kutuphane()}});
-function kutuphane(){FikihDers.kapat();sek('K');document.getElementById('ttl').textContent='Fıkıh kütüphanesi';
+function kutuphane(){sek('K');document.getElementById('ttl').textContent='Fıkıh kütüphanesi';
   var h='<p class="not"><b>Fıkıh kütüphanesi</b> · '+KL.length+' kitap · Ebû Hanîfe’nin risâleleri, Hanefî metin-şerh zinciri, dört mezhebin temel metinleri, usûl-i fıkıh (fukahâ ve mütekellimîn yolu), kavâid ve makâsıd.</p>',gr={};KL.forEach(function(b){var m=(b.muellif.split('·')[1]||'').trim();(gr[m]=gr[m]||[]).push(b)});
   Object.keys(gr).forEach(function(g){h+='<h2 style="font-size:15px;margin:16px 4px 4px;color:#6d7a72">'+esc(g)+'</h2>';gr[g].forEach(function(b){h+='<div class="lst" data-k="'+b.k+'"><div class="no">'+b.bolum+'</div><div class="t"><b>'+esc(b.ad)+'</b><small>'+esc(b.muellif.split('·')[0])+'</small></div><div class="a ar">'+esc(b.ar)+'</div></div>'})});
   h+='<p class="not">Arapça metinler OpenITI külliyatından alınmıştır (CC BY-NC-SA 4.0).</p>';M.innerHTML=h;
@@ -183,7 +190,6 @@ document.getElementById('sM').onclick=function(){meseleListe()};document.getElem
 Promise.all([getJ('data/fikih/meseleler.json'),getJ('data/fikih/liste.json'),getJ('data/fikih/adim.json').catch(function(){return []})]).then(function(a){MS=a[0];KL=a[1];AD=a[2];var hs=location.hash,m;
   if((m=/^#ay=(\d+-\d+)/.exec(hs)))return ayetListe(m[1]);
   if((m=/^#a=([a-z]+)/.exec(hs))){for(var j=0;j<AD.length;j++)if(AD[j].id===m[1])return adim(j)}
-  if((m=/^#b=([a-z]+)/.exec(hs)))return FikihDers.bolum(m[1]);
   if((m=/^#m=([a-z]+)/.exec(hs))){for(var i=0;i<MS.length;i++)if(MS[i].id===m[1])return mesele(i)}
   if((m=/^#kt=([a-z]+)(?:&s=(\d+))?/.exec(hs))){return m[2]!=null?kitapBolum(m[1],+m[2]):kitap(m[1])}
   if(hs==='#kt')return kutuphane();meseleListe()}).catch(function(){M.innerHTML='<p class="not">Veri yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.</p>'});
