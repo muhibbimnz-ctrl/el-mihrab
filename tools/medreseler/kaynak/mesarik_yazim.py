@@ -5,7 +5,7 @@ _B=lambda s:re.compile(r"(?<![\w’])(?<!\w‘)"+s)
 D=[(_B(a),b) for a,b in (
  ('Allahım','Allah’ım'),('Resul','Resûl'),('resul','resûl'),('Resûlü(?=n[eüd])','Resûlü’'),('tevbe','tövbe'),('Tevbe(?= (?:Allah|et|kap|ed)|[sy])','Tövbe'),
  ('Mesih','Mesîh'),('mescid(?=$|[^\\w])','mescit'),('Mescid(?=$|[^\\w-])','Mescit'),('mescidd','mescitt'),('Mescidd','Mescitt'),
- ('İsrâiloğulları(?=n)','İsrâiloğulları’'),('Âdem oğl','Âdemoğl'),('âdemoğ','Âdemoğ'),('keffâret','kefaret'),('Keffâret','Kefaret'),('Salih(?= bir)','Sâlih'),('vadi(?=$|[^\\w]|s|n|l|y)','vâdi'),('bihamdihî','bi-hamdihî'),
+ ('İsrâiloğulları(?=n)','İsrâiloğulları’'),('Âdem oğl','Âdemoğl'),('âdemoğ','Âdemoğ'),('keffâret','kefaret'),('Keffâret','Kefaret'),('Salih(?= bir)','Sâlih'),('vadi','vâdi'),('bihamdihî','bi-hamdihî'),
  ('müslüman','Müslüman'),('yahudi','Yahudi'),('hıristiyan','Hıristiyan'),
  ('c[âa]hiliyye','Câhiliye'),('câhiliye','Câhiliye'),('Câhiliyye','Câhiliye'),('Câhiliye(?=[dy]e)','Câhiliye’'),
  ('keffaret','keffâret'),('silah','silâh'),('Silah','Silâh'),('eda(?= |$|[.,])','edâ'),('nida','nidâ'),('Nida','Nidâ'),('ilân','ilan'),
@@ -17,7 +17,8 @@ D=[(_B(a),b) for a,b in (
  ('tebâreke ve teâlâ','Tebâreke ve Teâlâ'),('Said b\\.','Saîd b.'),('biatini','biatını'),('biatten','biattan'),('biatine','biatına'),('b\\. Üşeym','b. Eşyem'),('bey‘at','biat'),('Bey‘at','Biat'),('deccâl(?=$|[^\\wl])','Deccâl'),('kaza(?= |$|[.,;])','kazâ'),('Kaza(?= |$|[.,;])','Kazâ'),('rüşdden','rüştten'),
  ('b\\. Ebû(?= )','b. Ebî'),('bint Ebû(?= )','bint Ebî'),('b\\. el-Husay(?=[bn])','b. Husay'),('Seleme b\\. Ekva','Seleme b. el-Ekva'),('b\\. el-Mugaffel','b. Mugaffel'),('Ebû Katâde Hâris','Ebû Katâde el-Hâris'),
  ('Ebû Saîd b\\. Muallâ','Ebû Saîd b. el-Muallâ'),('b\\. es-Sâmit','b. Sâmit'),('b\\. Surad','b. Sured'),('Rubeyyi','Rübeyyi'),('el-Müseyyeb b\\. Hazn','Müseyyeb b. Hazn'),('eş-Şerîd b\\.','Şerîd b.'),
- ('Câriye','Cariye'),('câriye','cariye'))]
+ ('şehid(?=$|[^\\w’]|ler|lik|ken)','şehit'),('Şehid(?=$|[^\\w’]|ler|lik|ken)','Şehit'),('Sagānî','Sâgānî'),('İlaç','İlâç'),('ilac','ilâc'),('İlac','İlâc'),('Îman$','Îmân'),('Îman(?=[”,.;])','Îmân'),
+ ('el-Müstevrid','Müstevrid'),('Câriye','Cariye'),('câriye','cariye'))]
 _L=re.compile(r"(?:(?<=[\w,;)] )|(?<=[^.?!…][’”] ))(Ensar|Muhacir)(’?)(?=\w*)")
 def yazim(s):
     s=re.sub(r'illallah\b','illallâh',s)
