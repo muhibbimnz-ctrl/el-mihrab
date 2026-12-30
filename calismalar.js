@@ -44,7 +44,8 @@ window.MDC=[
  ["akaid","Akaid","العقيدة","#24406a",[
   ["tahavi","el-Akîdetü’t-Tahâviyye","العقيدة الطحاوية",18],
   ["nehc","Nehcü’l-Enâm","نهج الأنام",28],
-  ["berahin","Ümmü’l-Berâhîn","أم البراهين",19]],"lacivert"],
+  ["berahin","Ümmü’l-Berâhîn","أم البراهين",19],
+  ["isarat","İşârâtü’l-merâm","إشارات المرام",68]],"lacivert"],
  ["fikih","Fıkıh","الفقه","#6b1f2d",[
   ["sefine","Sefînetü’n-Necât","سفينة النجاة",22],
   ["gaye","Metnü’l-Gāye","متن الغاية والتقريب",65],

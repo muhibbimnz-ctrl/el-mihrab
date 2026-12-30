@@ -121,4 +121,6 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 ## Kitap bitince: durum
 - Birinci okuma (Arapça ile tercüme cümle cümle, iki rengin sınırı): 1–68 bitti.
 - İkinci okuma (yalnız Türkçe): 1–68 bitti. Takılan cümleler düzeltildi; yazım birliği: rubûbiyyet, ulûhiyyet, Rüstüğfenî, İbnü’l-Hümâm.
-- Sırada: bütün PDF sayfaları ile ünitelerin telefon görüntüsü, sonra mukaddime (nüsha farkları ve rumuzların sahipleriyle), kitap kaydı, yayın.
+- PDF sayfaları (1728) ve 68 ünitenin telefon görüntüsü: bakıldı, bozukluk kalmadı.
+- Mukaddime yazıldı (müellif, beş eser ve nisbeti, medrese, altı yazma ve sahipleri, nüsha farkları). Kitap kaydı, KELSIZ, RUMUZLU, PDF, README yapıldı.
+- Sırada: main'e yayın (v1258), canlı kontrol, rapor.
