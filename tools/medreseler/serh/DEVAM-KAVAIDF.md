@@ -1,6 +1,6 @@
 # el-Kavâidü'l-fıkhiyye (kavaidf): devam notu
 
-Dal: `claude/sira-kavaidf`. **Durum: metin kuruldu, 1. ünite yazıldı, sahibinin onayı bekleniyor.** Onay gelmeden 2. üniteye geçilmez. Onaydan sonra kitap bitene kadar durmadan yazılır, ara rapor verilmez; genişlik 1. ünite gibidir. Kitap bitince KOMUT-ISARAT.md listesi yapılır ve main'e yayınlanır (ocak beklenmez).
+Dal: `claude/sira-kavaidf`. **Durum: ilk ünite onaylandı ("Devam et. Onay veriyorum. Kitap bitene kadar durma."), üniteler yazılıyor.**  kitap bitene kadar durmadan yazılır, ara rapor verilmez; genişlik 1. ünite gibidir. Kitap bitince KOMUT-ISARAT.md listesi yapılır ve main'e yayınlanır (ocak beklenmez).
 
 ## Dosyalar
 - Metin `kaynak/kavaidf.txt` (525 harekeli beyit), farklar `kaynak/kavaidf-notlar.txt`, vezin `kavaidf-vezin.py`.
@@ -21,17 +21,17 @@ Telefon görüntüsü: `kaynak/isarat-yardim/tel.py` usulü; Amiri dış adreste
 | Ünite | Beyit | Konu | Durum |
 |---|---|---|---|
 | 1 | 1–44 | Mukaddime, beş küllî kaide | yazıldı |
-| 2 | 45–59 | 1. kaide: hadis, niyetin gayesi, temyiz, tayin | |
-| 3 | 60–70 | Tayinde hata, farz, vekâlet, ihlâs, vakit | |
-| 4 | 71–84 | Niyetin mahalli, şartları, yemin | |
-| 5 | 85–96 | 2. kaide: delil ve alt asıllar | |
-| 6 | 97–113 | Asıl–zâhir tearuzu, şek, istishâb | |
-| 7 | 114–122 | 3. kaide: kolaylık sebepleri | |
-| 8 | 123–129 | Tahfif çeşitleri, ruhsatlar | |
-| 9 | 130–138 | 4. kaide: zarar, zaruret | |
-| 10 | 139–145 | Zarar zararla giderilmez, mefsedet, hacet | |
-| 11 | 146–155 | 5. kaide: âdetin sübutu, ıttıradı | |
-| 12 | 156–166 | Örf ile şer‘ ve lugat | |
+| 2 | 45–59 | 1. kaide: hadis, niyetin gayesi, temyiz, tayin | yazıldı |
+| 3 | 60–70 | Tayinde hata, farz, vekâlet, ihlâs, vakit | yazıldı |
+| 4 | 71–84 | Niyetin mahalli, şartları, yemin | yazıldı |
+| 5 | 85–96 | 2. kaide: delil ve alt asıllar | yazıldı |
+| 6 | 97–113 | Asıl–zâhir tearuzu, şek, istishâb | yazıldı |
+| 7 | 114–122 | 3. kaide: kolaylık sebepleri | yazıldı |
+| 8 | 123–129 | Tahfif çeşitleri, ruhsatlar | yazıldı |
+| 9 | 130–138 | 4. kaide: zarar, zaruret | yazıldı |
+| 10 | 139–145 | Zarar zararla giderilmez, mefsedet, hacet | yazıldı |
+| 11 | 146–154 | 5. kaide: âdetin sübutu | yazıldı |
+| 12 | 155–166 | Ittırad, örf ile şer‘ ve lugat | yazıldı |
 | 13 | 167–184 | 2. bab girişi, 1. kaide | |
 | 14 | 185–198 | 2. kaide, ilk kısım | |
 | 15 | 199–215 | 2. kaide, kalanı | |
