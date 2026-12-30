@@ -3,6 +3,7 @@ kaynak/mesarik.txt (metin ve tercüme, mesarik-metin.py çıkarır) + mesarik-un
 Ünite dosyası: “@hadis no” satırından sonra k:/dk: şerh satırları (şerhi olmayan hadis yazılmaz), sonda oz: özet maddeleri. Soru ve temrin yoktur.
 Dipnot: [[kes|ne alındı|sayfadaki Türkçe ibare]] Keşfü'l-Meşârik'te o hadisin sayfalarında aranır, cildi ve sayfası kendiliğinden yazılır; bulunamazsa hata. [[mub 1/120|ne alındı|Arapça ibare]] okunan Mebâriku'l-ezhâr sayfası (mesarik-el-kaynak.txt)."""
 import sys,re,glob,os,unicodedata
+from mesarik_yazim import yazim
 K='mesarik';B=f'tools/medreseler/kaynak/{K}';KL=B+'-unite/';KAY=os.environ.get('KAY','/home/user/mesarik-kaynak');ER=0
 ONS={1:12,2:7,3:7,4:7,5:7};BASI=15   # Keşf'in ön sayfaları; bir serh dosyasındaki ünite sayısı
 def hata(*x):
@@ -70,7 +71,7 @@ for f in F:
             cur=int(m[1])
             if cur in SR:hata('İKİ KERE',u,cur)
             SR[cur]=[]
-        elif l[:4]=='oz: ':oz.append(l)
+        elif l[:4]=='oz: ':oz.append(yazim(l))
         elif re.match('(k|dk): ',l):SR[cur].append(l)
         else:sys.exit(f'{f}: {l[:80]}')
     if d:=set(SR)-{h['no'] for h in X['h']}:hata('ÜNİTEDE OLMAYAN HADİS',u,d)
@@ -113,11 +114,11 @@ for f in F:
                 a0=q[0]
                 if a0 not in EL or nzA(q[2]) not in nzA(EL[a0]):hata('İBARE YOK',yer,a0,q[2]);return ''
                 a=AD[a0.split(' ')[0]]+' '+a0.split(' ')[1]
-            return f'[^{koy(a,q[1])}]'
+            return f'[^{koy(a,yazim(q[1]))}]'
         for l in SR.get(h['no'],[]):
             if '[[' not in l:hata('DİPNOTSUZ',yer,l[:60])
             if len(l.split())>75:hata('UZUN ŞERH PARÇASI',yer,len(l.split()),l[:50])
-            x=re.sub(r'\[\[(.+?)\]\]',not_,l);x=re.sub(r'(\[\^\d+\])\1+',r'\1',x);SS.append(x)
+            x=yazim(re.sub(r'\[\[(.+?)\]\]',not_,l));x=re.sub(r'(\[\^\d+\])\1+',r'\1',x);SS.append(x)
         if SS:sh+=1
         h_=f"bs: {h['no']}. {h['b']} · {h['rm']}"
         T_=list(h['T']);T_[-1]+=''.join(f'[^{i}]' for i in sorted(set(isr)))

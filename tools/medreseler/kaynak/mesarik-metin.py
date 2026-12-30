@@ -3,6 +3,7 @@ Girdi: KAY/js/H.json (Keşfü'l-Meşârik okuyucu dosyalarındaki hadis kutular�
 Çıktı: kaynak/mesarik.txt. Her hadis:  @no | kutu | rumuz | başlık (râvi) | keşf cilt/sayfa | baskı no | baskı sayfası | Buhârî | Müslim   sonra A satırı (Arapça), T satırı (Türkçe); uzun hadiste A/T çifti birden çoktur.
 mesarik-notlar.txt satırı:  kutu | A, T, B (başlık) | eski | yeni | sebep   ·  kutu | SİL | | | sebep  ·  kutu | EKLE | rumuz ## başlık ## Arapça ## Türkçe ## keşf yeri ## baskı no ## baskı s. | | sebep (kutudan sonra)  ·  kutu | BÖL | Arapçada bölünen yerden önceki söz | Türkçede önceki söz | sebep  ·  kutu | NOT | … (metin değişmez)"""
 import json,re,os,sys,unicodedata
+from mesarik_yazim import yazim
 N=lambda x:unicodedata.normalize('NFC',x)   # hareke sırası bir olsun (şedde ile kesre)
 R=os.environ.get('KAY','/home/user/mesarik-kaynak')+'/js/';B='tools/medreseler/kaynak/mesarik'
 H=json.load(open(R+'H.json'));KS=json.load(open(R+'kes.json'));ER=0
@@ -53,7 +54,7 @@ def temiz(h):
     return a,q if not d else t,b
 say=0;o=['# Meşâriku’l-envâri’n-nebeviyye: hadislerin harekeli metni ve tercümesi. mesarik-metin.py çıkarır, elle değiştirilmez.'];KON=[]
 for n,(bb,ar,tt,ta) in enumerate(PL,1):
-    o.append(f'# {n}. {tt} | {ta}');i,j=map(int,ar.split('-'))
+    o.append(f'# {n}. {yazim(tt)} | {ta}');i,j=map(int,ar.split('-'))
     for k in range(i,j+1):
         h=H[k-1];d=D.get(k,[]);a,t,b=temiz(h);sil=False;bol=[];rm=h[6]
         for y,e,ye,*sb in d:
@@ -70,7 +71,7 @@ for n,(bb,ar,tt,ta) in enumerate(PL,1):
             elif y=='R':rm=ye
             elif y=='SİL':sil=True
             elif y=='BÖL':bol.append((e,ye))
-        if k in KY:a=a.rstrip(' .،')+('. ' if a.rstrip()[-1] not in '؟!' else ' ')+KY[k][0]+('' if KY[k][0][-1] in '؟!' else '.');t=(t.rstrip()+' '+KY[k][1]).strip()
+        if k in KY:a=a.rstrip(' .،')+('. ' if a.rstrip()[-1] not in '؟!' else ' ')+KY[k][0].rstrip(' .')+('' if KY[k][0][-1] in '؟!' else '.');t=(t.rstrip()+' '+KY[k][1]).strip()
         EK=[('',rm,b,a,t,f'{h[0]}/{KS[k-1]}',BS.get(k,['','']))] if not sil else []
         for y,e,*_ in d:
             if y=='EKLE':q=[x.strip() for x in e.split('##')];EK.append(('+',q[0],q[1],q[2],q[3],q[4],q[5:7]))
@@ -82,7 +83,7 @@ for n,(bb,ar,tt,ta) in enumerate(PL,1):
                 x+=len(e);y+=len(ye);A[-1:]=[A[-1][:x].strip(),A[-1][x:].strip()];T[-1:]=[T[-1][:y].strip(),T[-1][y:].strip()]
             nm=NO.get(k,['-','-']) if not w else NO.get(-k,['-','-'])
             o.append(f'@{say} | {k}{w} | {rm} | {b} | {kf} | {bs[0]} | {bs[1]} | {nm[0]} | {nm[1]}');KON.append((k,b,a,t))
-            for x,y in zip(A,T):o+=['A '+x,'T '+y]
+            for x,y in zip(A,T):o+=['A '+x,'T '+yazim(y)]
 open(B+'.txt','w',encoding='utf8').write('\n'.join(o)+'\n')
 print(len(PL),'ünite',say,'hadis · hata',ER)
 if '--bak' in sys.argv:   # kalıp dışı kalanlar
