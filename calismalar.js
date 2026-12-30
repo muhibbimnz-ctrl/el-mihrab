@@ -71,7 +71,8 @@ window.MDC=[
   ["beykuni","el-Beykūniyye","البيقونية",12],
   ["nuhbe","Nüzhetü’n-nazar (Şerhu’n-Nuhbe)","نزهة النظر شرح نخبة الفكر",60],
   ["ibnsalah","Mukaddimetü İbni’s-Salâh","مقدمة ابن الصلاح",184],
-  ["kafv","Kafvü’l-eser","قفو الأثر",27]],"siyah"],
+  ["kafv","Kafvü’l-eser","قفو الأثر",27],
+  ["mukdihlevi","Mukaddime (Abdülhak ed-Dihlevî)","مقدمة في أصول الحديث",13]],"siyah"],
  ["hadiskitap","Hadis","الحديث","#5a3a1a",[
   ["bulug","Bulûğu’l-merâm","بلوغ المرام",165],
   ["erbain","Kırk Hadis (el-Erbaûn)","الأربعون النووية",44]],"kahve"],

@@ -48,3 +48,9 @@ Abdülhak ed-Dihlevî, ö. 1052/1642. Sahibinin tam komutu: `KOMUT-MUKDIHLEVI.md
 - Merfû, mevkuf ve maktû‘un lugat mânâsı komuttaki kaynaklarda açıkça bulunamadı; Muhammed Emîn el-Hererî'nin el-Kevkebü'l-vehhâc'ından (1/505) alındı.
 - Yayında: Oku sayfasının dibindeki ortak “Âyetler mushaftan, hadisler uygulamadaki hadis kitaplarından alındı” yazısı bu kitaba uymaz; PDF'te çıkarıldı, telefondaki ortak dosyadadır, sahibine söylendi.
 - Hoca görmedi.
+
+## Durum (30 Aralık 2026)
+- 13 ünite, 435 dipnot, 125 soru; hata 0, fark 0. İki okuma yapıldı, mukaddime (`00.txt`) yazıldı, kitap kaydı (KELSIZ, RUMUZLU, SERH, OKU, KEL) yapıldı, PDF kuruldu (184 sayfa).
+- Bütün PDF sayfalarına ve 13 ünitenin telefon ekranlarına (Oku, Alıştır, Ezber, Sına) bakıldı. dene.py bu kitaba ait bozukluk göstermedi, kontrol.py temiz.
+- Telefonda bütün sayfanın görüntüsü alınırken `*{content-visibility:visible!important}` eklenir; yoksa bölümler boş görünür.
+- Kalan: README, sürüm artırma ve main'e yayın.
