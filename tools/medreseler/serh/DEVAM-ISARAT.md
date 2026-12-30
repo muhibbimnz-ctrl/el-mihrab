@@ -5,7 +5,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 ## Durum
 - Metin kuruldu, plan çıktı: 68 ünite, 85389 kelime.
 - **Sahibi ilk üniteyi onayladı (29 Aralık 2026): "Süper durmadan yaz."** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
-- Yazılan ünite: 33 / 68.
+- Yazılan ünite: 38 / 68.
 - `isarat-unite/00.txt` şimdilik yalnız rumuz tablosudur; mukaddime kitap bitince yazılır.
 - **Mukaddime için sahibinin isteği (29 Aralık 2026):** nüsha farklılıklarını, hangi nüshanın (rumuzun) ne ve kimin olduğunu mukaddimede belirt; mukaddimeyi biraz uzun ve izahlı yaz, ama EN SON yaz. "Bitene kadar yaz, durmak yok."
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
@@ -82,11 +82,11 @@ Hâlâ bulunamayan kitaplar `isarat-notlar.txt`dedir; kitabın kendi şerhi bulu
 | 31. İrade sıfatı: mânâsı ve ezelîliği (Halebî 150–155) | 1290 | yazıldı |
 | 32. İrade emirden ayrıdır: birinci ve ikinci vecih (Halebî 155–160) | 1306 | yazıldı |
 | 33. İrade rızâdan ayrıdır: öbür vecihler (Halebî 160–166) | 1674 | yazıldı |
-| 34. Kelâm sıfatı: Kur’ân Allah’ın kelâmıdır, mahlûk değildir (Halebî 167–176) | 1348 |  |
-| 35. Kelâm hakkında muhaliflerin ikinci, üçüncü ve dördüncü vechi (Halebî 176–181) | 1500 |  |
-| 36. Hz. Mûsâ ile konuşma; âyetlerin fazileti (Halebî 181–185) | 1216 |  |
-| 37. Müteşâbih sıfatlar: keyfiyetsiz iman ve icmâlî te’vil (Halebî 186–190) | 1265 |  |
-| 38. Müteşâbihlerin Farsça söylenmesi ve kudretle te’vil edilmemesi (Halebî 190–196) | 1309 |  |
+| 34. Kelâm sıfatı: Kur’ân Allah’ın kelâmıdır, mahlûk değildir (Halebî 167–176) | 1348 | yazıldı |
+| 35. Kelâm hakkında muhaliflerin ikinci, üçüncü ve dördüncü vechi (Halebî 176–181) | 1500 | yazıldı |
+| 36. Hz. Mûsâ ile konuşma; âyetlerin fazileti (Halebî 181–185) | 1216 | yazıldı |
+| 37. Müteşâbih sıfatlar: keyfiyetsiz iman ve icmâlî te’vil (Halebî 186–190) | 1265 | yazıldı |
+| 38. Müteşâbihlerin Farsça söylenmesi ve kudretle te’vil edilmemesi (Halebî 190–196) | 1309 | yazıldı |
 | 39. Mekân ve cihetten tenzih; câriye hadisi (Halebî 196–201) | 1492 |  |
 | 40. Rü’yetin cevazı ve vukuu (Halebî 201–205) | 1038 |  |
 | 41. Rü’yeti inkâr edenlerin delilleri; rüyada görme (Halebî 206–211) | 1356 |  |
