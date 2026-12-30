@@ -99,7 +99,8 @@ for f in F:
         dip+=len(m);cik+=par+[f'ky: {ky(k,N[k][1],u)} | {N[k][0]}' for k in m]
     S=[len([l for l in son if l.startswith(z)]) for z in('oz: ','al: ','s: ')]
     KN=len({b[0] for b in B if b[0]!='bs: ·'})   # bu kitapta temrin yoktur; soru, konu (bs:) başına 1 veya 2
-    if not(3<=S[0]<=8 and S[1]==0 and KN<=S[2]<=2*KN):print('SAYI',u,S,'konu',KN);ER+=1
+    # sahibinin sözü (30 Aralık 2026): 28. üniteden itibaren soru ve özet yazılmaz
+    if (S!=[0,0,0] if int(u)>=28 else not(3<=S[0]<=8 and S[1]==0 and KN<=S[2]<=2*KN)):print('SAYI',u,S,'konu',KN);ER+=1
     if y:=[l[:40] for l in L if re.match('(or|hd|al): ',l)]:print('BU KİTAPTA YOK',u,y);ER+=1
     T.setdefault((int(u)-1)//AY.get('basi',20),[]).extend(bas+cik+son+[''])
 mk=[l.rstrip('\n') for l in open(KL+'00.txt',encoding='utf8') if l.strip()];T[0]=mk+T[0];assert max(T)<10,'basi değerini büyüt: en çok 10 dosya'

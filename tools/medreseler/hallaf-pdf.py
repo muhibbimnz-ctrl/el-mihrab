@@ -143,8 +143,8 @@ for i,z in enumerate(Z):
     z['cv']=CV;sr=[]
     for j,x in enumerate(z['s']):
         c=x[1:-1];r=(i*3+j*5)%len(c);c=c[-r:]+c[:-r] if r else c;c=['Doğru','Yanlış'] if set(c)=={'Doğru','Yanlış'} else c;x.append('ABCDEFGH'[c.index(x[1])]);sr.append(f'<li style="break-inside:avoid">{yz(x[0])}<br>'+''.join(f'<span class="sk"><b>{"ABCDEFGH"[q]})</b> {yz(y)}</span>' for q,y in enumerate(c))+'</li>')
-    h.append('<h3>Sorular</h3><ol>'+''.join(sr)+'</ol>'+''.join(f'<h3>{yz(o["sh"])}</h3>'+'<div class="ist">'+''.join(f'<p><bdi class="ar">{a}</bdi> {yz(re.sub("^([^:]+):",lambda m:"**"+m[1]+":**",b))}</p>' for a,b in o['w'])+'</div>' for o in IST)+'</section>')
-h.append('<section class="b cv"><h2>Cevaplar</h2>'+''.join(f'<h3>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</h3>'+(''.join(z.get('cv',[])))+('<p class="on"><b>Temrinler</b></p><ol>'+''.join(f'<li>{yz(x[1])}</li>' for x in z['al'])+'</ol>' if z['al'] else '')+'<p><b>Sorular:</b> '+', '.join(f'{j+1}-{x[-1]}' for j,x in enumerate(z['s']))+'</p>' for i,z in enumerate(Z))+'</section>')
+    h.append(('<h3>Sorular</h3><ol>'+''.join(sr)+'</ol>' if sr else '')+''.join(f'<h3>{yz(o["sh"])}</h3>'+'<div class="ist">'+''.join(f'<p><bdi class="ar">{a}</bdi> {yz(re.sub("^([^:]+):",lambda m:"**"+m[1]+":**",b))}</p>' for a,b in o['w'])+'</div>' for o in IST)+'</section>')
+h.append('<section class="b cv"><h2>Cevaplar</h2>'+''.join(f'<h3>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</h3>'+(''.join(z.get('cv',[])))+('<p class="on"><b>Temrinler</b></p><ol>'+''.join(f'<li>{yz(x[1])}</li>' for x in z['al'])+'</ol>' if z['al'] else '')+'<p><b>Sorular:</b> '+', '.join(f'{j+1}-{x[-1]}' for j,x in enumerate(z['s']))+'</p>' for i,z in enumerate(Z) if z['s'])+'</section>')
 os.makedirs('data/medreseler/pdf',exist_ok=True);y=f'data/medreseler/pdf/{k}{f"-{CILT}" if CILT else ""}.pdf'
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path=os.environ.get('CHROME') or None);g=b.new_page();g.set_default_timeout(900000);g.set_content(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e(ad)}</title><style>{css}</style>'+''.join(h));g.evaluate('document.fonts.ready');g.wait_for_timeout(500)
