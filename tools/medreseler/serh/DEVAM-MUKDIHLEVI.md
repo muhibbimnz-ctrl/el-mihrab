@@ -50,7 +50,8 @@ Abdülhak ed-Dihlevî, ö. 1052/1642. Sahibinin tam komutu: `KOMUT-MUKDIHLEVI.md
 - Hoca görmedi.
 
 ## Durum (30 Aralık 2026)
-- 13 ünite, 435 dipnot, 125 soru; hata 0, fark 0. İki okuma yapıldı, mukaddime (`00.txt`) yazıldı, kitap kaydı (KELSIZ, RUMUZLU, SERH, OKU, KEL) yapıldı, PDF kuruldu (184 sayfa).
+- 13 ünite, 435 dipnot, 125 soru; hata 0, fark 0. İki okuma yapıldı, mukaddime (`00.txt`) yazıldı, kitap kaydı (KELSIZ, RUMUZLU, SERH, OKU, KEL) yapıldı, PDF kuruldu (185 sayfa).
 - Bütün PDF sayfalarına ve 13 ünitenin telefon ekranlarına (Oku, Alıştır, Ezber, Sına) bakıldı. dene.py bu kitaba ait bozukluk göstermedi, kontrol.py temiz.
 - Telefonda bütün sayfanın görüntüsü alınırken `*{content-visibility:visible!important}` eklenir; yoksa bölümler boş görünür.
-- Kalan: README, sürüm artırma ve main'e yayın.
+- Okunduğu sınıf iki kurumun kendi programından doğrulandı: Deobend 7. yıl (Nisab-Darul-Uloom-2020.pdf, s. 261), Nedve âliye 1 (aliya-syllabus-2026.pdf, s. 4).
+- README yazıldı; v1263 ile main'e yayınlanır.

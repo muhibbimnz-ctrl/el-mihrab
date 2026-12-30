@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Mukaddime fî usûli’l-hadîs (Dihlevî): kitap tamam (30 Aralık 2026, sw v1263)
+- Abdülhak ed-Dihlevî’nin Mişkât’tan önce okunan hadis usûlü mukaddimesi: 13 ünite, 435 dipnot, 125 soru, tek ciltte PDF (185 sayfa). Metnin tamamı (4.040 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=85`.
+- Metin Selmân en-Nedvî neşrinden kuruldu, Lemeâtü’t-tenkīh’in başındaki metinle ve Bereketî hâşiyeli neşirle karşılaştırıldı. Nüsha farkları, ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/mukdihlevi-notlar.txt`. PDF’i `tools/medreseler/mukdihlevi-pdf.py` üretir. Bu kitapta temrin, mesele ve kelime listesi yoktur (sahibinin kararı).
+
 ## el-Kavâidü’l-fıkhiyye: kitap tamam (30 Aralık 2026, sw v1260)
 - Ebû Bekir b. Ebi’l-Kāsım el-Ehdel’in el-Ferâidü’l-behiyye’si (altmış beş küllî kaidenin nazmı): 31 ünite, 881 dipnot, 216 soru, 182 temrin, tek ciltte PDF (406 sayfa). 525 beytin tamamı harekeli ve tercümelidir, vezni kontrol edildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=84`, `medreseler.js?v=72`.
 - Metin, sitedeki bozuk düz nazım ile el-Mevâhibü’s-seniyye, el-Fevâidü’l-ceniyye ve Muhammed Sâlih Mûsâ Hüseyin şerhi karşılaştırılarak kuruldu; nüsha farkları `tools/medreseler/kaynak/kavaidf-notlar.txt`’de, mânâyı değiştirenler mukaddimededir. Üniteler `kaynak/kavaidf-unite/`, PDF’i `tools/medreseler/kavaidf-pdf.py` üretir. Eski `kavaidf` kaydı kullanıldı; müellif, vefat ve ders sayfası (`ders/el-kavaidul-fikhiyye.html`) düzeltildi.
