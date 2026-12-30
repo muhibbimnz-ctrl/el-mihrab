@@ -82,8 +82,8 @@ for n,(bb,ar,tt,ta) in enumerate(PL,1):
                 if x<0 or y<0:hata('BÖL',k,x,y,e[:40]);continue
                 x+=len(e);y+=len(ye);A[-1:]=[A[-1][:x].strip(),A[-1][x:].strip()];T[-1:]=[T[-1][:y].strip(),T[-1][y:].strip()]
             nm=NO.get(k,['-','-']) if not w else NO.get(-k,['-','-'])
-            o.append(f'@{say} | {k}{w} | {rm} | {b} | {kf} | {bs[0]} | {bs[1]} | {nm[0]} | {nm[1]}');KON.append((k,b,a,t))
-            for x,y in zip(A,T):o+=['A '+x,'T '+yazim(y)]
+            o.append(f'@{say} | {k}{w} | {rm} | {yazim(b)} | {kf} | {bs[0]} | {bs[1]} | {nm[0]} | {nm[1]}');KON.append((k,b,a,t))
+            for x,y in zip(A,T):o+=['A '+x,'T '+yazim(re.sub(r' \((?!(?:خ|م|ق)\))[\u0600-\u06ff ]+\)','',y))]   # tercümenin içindeki harekesiz asıllar: Arapçası karşısındadır
 open(B+'.txt','w',encoding='utf8').write('\n'.join(o)+'\n')
 print(len(PL),'ünite',say,'hadis · hata',ER)
 if '--bak' in sys.argv:   # kalıp dışı kalanlar
