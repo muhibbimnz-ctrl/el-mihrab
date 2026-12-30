@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Kafvü’l-eser: kitap tamam (30 Aralık 2026, sw v1259)
+- Radıyyüddîn İbnü’l-Hanbelî’nin Kafvü’l-eser fî safvi ulûmi’l-eser’i (Hanefî hadis usûlü): 27 ünite, 584 dipnot, 178 soru, 175 temrin, tek ciltte PDF (326 sayfa). Metnin tamamı (8.486 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=83`.
+- Metin Ebû Gudde neşrinden kuruldu, baskının görüntüsüyle ve Nüzhetü’n-nazar’la karşılaştırıldı. Farklar, ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/kafv-notlar.txt`. PDF’i `tools/medreseler/kafv-pdf.py` üretir.
+
 ## İşârâtü’l-merâm: kitap tamam (30 Aralık 2026, sw v1258)
 - Beyâzîzâde’nin el-Usûlü’l-münîfe’si (İmâm-ı A‘zam’ın akaide dair sözleri) ve kendi şerhi: 68 ünite, 1360 dipnot, 439 soru, 388 temrin, tek ciltte PDF (1728 sayfa). Metnin tamamı (85.463 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=82`.
 - Metin Halebî baskısından kuruldu, İlmiyye baskısıyla karşılaştırıldı. Mukaddimede altı yazmanın sahipleri ve başlıca nüsha farkları vardır. Nüsha farkları, bulunamayanlar ve hocaya sorulacaklar: `tools/medreseler/kaynak/isarat-notlar.txt`. PDF’i `tools/medreseler/isarat-pdf.py` üretir (sıkı dizgi; dosya 25 MB sınırına yakındır).
