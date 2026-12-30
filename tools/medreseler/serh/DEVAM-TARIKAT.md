@@ -3,9 +3,20 @@
 Birgivî Mehmed Efendi, ö. 981/1573. Sahibinin tam komutu: `KOMUT-TARIKAT.md`. **Komutun sonunda "İngilizce iptal" denildi: yalnız Türkçesi yapılır.** Kitap yarımken yayınlanmaz.
 
 ## Durum
-- Metin kuruldu, plan çıktı: 212 ünite, 70.969 kelime (ortalama 335).
-- Yazılan ünite: 1 / 212 (33 dipnot, 7 soru; hata 0, fark 0; PDF ve telefon görüntüsüne bakıldı). **İlk ünite gösterildi, sahibinin onayı bekleniyor.** Onaydan sonra bitene kadar durmadan yazılır, ara rapor verilmez.
+- Plan: 212 ünite, 70.969 kelime. İlk ünite gösterildi, sahibi ONAYLADI. Bitene kadar durmadan yazılır; "devam" beklenmez, ara rapor verilmez.
+- Yazılan ünite: 16 / 212 (hata 0, fark 0).
 - 00.txt'de şimdilik yalnız rumuzlar vardır; mukaddime en son yazılır.
+- İtikad faslının (15–21) sitedeki Akaid-i Nesefî dersine bağlanması istendi; sitede numaralı böyle bir ders bulunamadı (`cakaid` başka kitaptır). Sonunda yeniden bakılır, yoksa sahibine bildirilir.
+
+## Sahibinin onaydan sonraki sözleri (bağlayıcı)
+1. Şerh yalnız gerektiği yerde ve kısa; kitap çok uzun sürmesin.
+2. Kendinden hadis ve âyet eklenmez (yalnız müellifin metnindekilerin yeri gösterilir).
+3. Terim izahı yalnız gereken yerde; ünite başına bir iki soru, çok konmaz.
+
+## Usul
+- `k:` ancak gerekince ve dipnotlu; şerhsiz öbek serbesttir. `oz:` 2–3, `s:` 1–2.
+- Hadisin yeri tercümede: `(Buhârî [2697], Müslim [4492])`; depoda numarası yoksa kaynak adı + `[[dip s|…|ibare]]`. Âyet yeri taslakta `@@`.
+- Taslaktan üniteye: `tarikat-hazir.py <çıktı klasörü> ILK SON` (harekesi kaynaktan) → taslak → `tarikat-ac.py` → `tarikat-kur.py` → `tarikat-serh.py --fark`. Kurulan ünite sonradan doğrudan `tarikat-unite/NN.txt` içinde düzeltilir.
 
 ## Çalışma sırası (depo kökünden, KAY = kaynak klasörü)
 1. Kaynaklar: `python3 tools/medreseler/kaynak/tarikat-indir.py had mug zuh ihy kus sif red`; Halep dizgisi `$KAY/hlp.json` ({sayfa: {m: metin, d: dipnot}}): archive.org'daki .rar içindeki .bok, mdb-export ile açılır.

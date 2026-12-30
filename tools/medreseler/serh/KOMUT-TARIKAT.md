@@ -67,3 +67,11 @@ KİTAP BİTİNCE (her dil için ayrı yapılır, atlanmaz)
 5. Son main'i al, sürüm numaralarını üstüne artır, main'e yayınla, onay sorma, canlı siteyi kontrol et. Aynı kayıt dala ve main'e birlikte gönderilmez. Yarım kitap yayınlanmaz.
 
 RAPOR: her dil için ünite, dipnot, soru, PDF sayfası; ulaşılamayan kaynaklar; hocaya sorulacaklar. Hoca görmediği yazılır. İngilizce iptal. Kitap şerhleri gerektiği yerde ekle. Fazla uzun sürmesin.
+
+## Sonradan gelen sözler (aynen)
+
+İlk ünite gösterildikten sonra:
+> Onaylıyorum ama şerh gerektiği yerde olsun kitap uzun çok sürmesin. Kendinden hadis ve ayet ekleme bundan sonra.
+
+İş sürerken:
+> Terimlerde gereken yerde olsun olmayan bir Terim'e koyma sorularda bir iki tane olsun ünite başına. Çok fazla koyma.

@@ -28,7 +28,7 @@ def dizi(t):return [re.sub('[أإآٱ]','ا',q).replace('ى','ي') for q in re.f
 HR='\u064b-\u0652\u0670'
 def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, vasıl lâmı ve lafzatullah dışında)
     k=[]
-    for w in re.findall('[\u0621-\u0652\u0670\u0671]+',t):
+    for w in re.findall('[\u0621-\u0652\u0670\u0671]+',t.replace('الٓمٓ','')):
         L=re.findall(f'([\u0621-\u064a\u0671])([{HR}]*)',w)
         for n,(c,h) in enumerate(L):
             if h or c in 'اآٱى':continue
@@ -48,7 +48,7 @@ def denetle(u,P):
     for p in P:
         if (nk:=len(dizi(p)))>60:print('UZUN ÖBEK',u,nk,p[:50]);ER+=1
         if p.count('(')!=p.count(')'):print('PARANTEZ',u,p[:50]);ER+=1
-        if h:=harekesiz(p):print('HAREKESİZ',u,h[:12]);ER+=1
+        if h:=harekesiz(re.sub(r'\((?:[خمدتسهطزغرعصشن]|قط|خز|حك|حب|هق|طك|طب|طص|طط|حد|صف|دنيا|شيخ|يعلى|مج|بر|صب|قش|هب|ك|نع|عد|خط|دى|در|حا|عس|زر|[. ،])+\)','',p)):print('HAREKESİZ',u,h[:12]);ER+=1
 F=sorted([f for f in glob.glob(KL+'[0-9]*.txt') if os.path.basename(f)!='00.txt'],key=lambda f:int(os.path.basename(f)[:-4]));T={};dip=0
 for f in F:
     u=os.path.basename(f)[:-4];L=[l.rstrip() for l in open(f,encoding='utf8') if l.strip()];bas=[];B=[];son=[]
@@ -88,7 +88,7 @@ for f in F:
             m.setdefault(x[1],len(m)+1);return '[^%d]'%m[x[1]]
         b=[l for l in b if l!='bs: ·']
         yz_=''.join(l for l in b if l[:2]=='p:');tz=''.join(l for l in b if l[:2]=='t:')
-        if not any(l[:3] in('k: ','kd:') for l in b) :print('ŞERHSİZ ÖBEK',u,tz[:60]);ER+=1
+        # şerhsiz öbek olabilir (sahibinin kararı, 30 Aralık 2026: şerh yalnız gerektiği yerde)
         PP=[l for l in b if l[:3]=='p: '];TT=[l for l in b if l[:3]=='t: ']
         if len(PP)!=len(TT) and not(not PP and len(TT)==1 and any(l[:3]=='b: ' for l in b)):print('ÇİFT SAYISI',u,b[0][:50],len(PP),len(TT));ER+=1
         if PP and any(l[:3]=='b: ' for l in b):print('BEYİT AYRI ÖBEKTE OLUR',u,b[0][:50]);ER+=1   # PDF beyti nesrin üstüne basar
@@ -97,7 +97,7 @@ for f in F:
         if set(N)-set(m):print(u,'kullanılmayan not:',set(N)-set(m));ER+=1
         dip+=len(m);cik+=par+[f'ky: {ky(k,N[k][1],u)} | {N[k][0]}' for k in m]
     S=[len([l for l in son if l.startswith(z)]) for z in('oz: ','al: ','s: ')]
-    if not(3<=S[0]<=6 and S[1]>=5 and S[2]>=6):print('SAYI',u,S);ER+=1
+    if not(1<=S[0]<=6 and S[1]<=8 and 1<=S[2]<=8):print('SAYI',u,S);ER+=1
     T.setdefault((int(u)-1)//AY.get('basi',20),[]).extend(bas+cik+son+[''])
 mk=[l.rstrip('\n') for l in open(KL+'00.txt',encoding='utf8') if l.strip()];T[0]=mk+T[0];assert max(T)<10,'basi değerini büyüt: en çok 10 dosya'
 for q in sorted(KUL):

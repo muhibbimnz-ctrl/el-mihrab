@@ -71,9 +71,9 @@ if MK:B[0]['mk']=MK
 if X:raise SystemExit(f'{X} misal bulunamadı')
 for b in B:
     for x in b['o']:
-        assert (x.get('k') or x.get('kd') or x.get('w')) if 'sh' in x else x.get('t') and (x.get('k') or any('sh' in q for q in b['o'])),x
+        assert (x.get('k') or x.get('kd') or x.get('w')) if 'sh' in x else x.get('t'),x
         x.setdefault('k',[]) if 'sh' in x and 'w' not in x else 0
-        dn={int(q) for u in('k','ms','kd','dk') for y in x.get(u,[]) for q in re.findall(r'\[\^(\d+)\]',y)}
+        dn={int(q) for u in('t','k','ms','kd','dk') for y in ([x.get(u,'')] if u=='t' else x.get(u,[])) for q in re.findall(r'\[\^(\d+)\]',y)}
         assert not dn or dn==set(range(min(dn),min(dn)+len(x.get('ky',[])))),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
         assert '¶' not in x.get('t','') or len(x['p'])==x['t'].count('¶')+1,('p: sayısı ¶ ile uyuşmuyor',x['t'][:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x['t'][:60])
