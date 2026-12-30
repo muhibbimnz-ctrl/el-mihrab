@@ -11,7 +11,7 @@ gev=lambda x:x.replace('و','').replace('ي','')
 def bul(q):
     h=isk(q);r=[k for k,t in I.items() if h in t]
     if not r:   # iki âyete yayılan veya imlâsı ayrı yazılan
-        r=[(s,a) for (s,a),t in I.items() if (s,a+1) in I and h in t+I[(s,a+1)]] or [k for k,t in I.items() if gev(h) in gev(t)]
+        r=[(s,a) for (s,a),t in I.items() if (s,a+1) in I and h in t+I[(s,a+1)]] or [(s,a) for (s,a),t in I.items() if (s,a+2) in I and gev(h) in gev(t+I[(s,a+1)]+I[(s,a+2)])] or [k for k,t in I.items() if gev(h) in gev(t)]
     return r
 E='tools/medreseler/kaynak/hallaf-el-kaynak.txt';A=sys.argv[1:]
 if A[0]=='m':

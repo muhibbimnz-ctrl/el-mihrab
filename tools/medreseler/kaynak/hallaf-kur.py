@@ -25,10 +25,10 @@ def ky(key,an,yer):
 import difflib
 UM={int(re.match(r'(\d+)\.',q)[1]):q.split('\n',1)[1] for q in re.split(r'(?m)^# (?=\d+\. )',open(f'tools/medreseler/kaynak/{K}.txt',encoding='utf8').read())[1:]}
 def dizi(t):return [re.sub('[أإآٱ]','ا',q).replace('ى','ي') for q in re.findall('[\u0621-\u064a\u0671]+',re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640\u06d6-\u06ed]','',t))]
-HR='\u064b-\u0652\u0670'
+HR='\u064b-\u0652\u0670\u0653'
 def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, vasıl lâmı ve lafzatullah dışında)
     k=[]
-    for w in re.findall('[\u0621-\u0652\u0670\u0671]+',t):
+    for w in re.findall('[\u0621-\u0653\u0670\u0671]+',t):
         L=re.findall(f'([\u0621-\u064a\u0671])([{HR}]*)',w)
         if len(L)==1 or w=='هـ':continue   # ه، م (tarih kısaltması)
         for n,(c,h) in enumerate(L):
