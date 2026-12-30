@@ -11,7 +11,7 @@ Kemâleddîn Ahmed b. Hasan el-Beyâzî (Beyâzîzâde), ö. 1098/1687. Parantez
 - Uygulama kaydı (medreseler.js, medreseler-veri.js) kitap bitince yapılır. Telefon görüntüsü `dene.py isarat --sahte DIZIN` ile alınır: DIZIN/medreseler.js içinde `k==='cem'` geçen yerlere isarat da eklenir (IKR, KELSIZ, RUMUZLU, IST, tnb, kaynak notu).
 
 ## Yeni oturumda
-**Sıradaki iş: 21. ünite.** Örnek alınacak üniteler: 01, 19, 20. Onay alınmıştır; durmadan 68'e kadar yazılır.
+**Sıradaki iş: 21. ünite.**  Sahibinin tam komutu: `KOMUT-ISARAT.md`. Örnek alınacak üniteler: 01, 19, 20. Onay alınmıştır; durmadan 68'e kadar yazılır.
 1. Dal: `git fetch origin claude/sira-isarat && git checkout claude/sira-isarat`.
 2. Hazırlık (bir kez): `bash tools/medreseler/kaynak/isarat-yardim/hazirla.sh <scratchpad>`; baskıları, kaynakları, araçları `/home/claude/kay` ve `/home/claude/b`ye kurar. Betik parça parça denenmiş komutlardan toplandı, bütünü yeni makinede denenmedi; takılan satır elle yürütülür. Sonra OCR arka planda: `python3 -W ignore /home/claude/kay/ocr.py alm` ve `… teb` (çıktı `almo`, `tebo`).
 3. Ortam: `S=<scratchpad>; export PYTHONPATH=$S/py CHROME=/opt/pw-browsers/chromium KAY=/home/claude/kay; B=/home/claude/b`.
