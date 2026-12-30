@@ -60,7 +60,8 @@ window.MDC=[
   ["minhactalib","Minhâcü’t-tâlibîn","منهاج الطالبين",997]],"bordo"],
  ["usul","Fıkıh usulü","أصول الفقه","#1f5b6e",[
   ["sasi","Usûlü’ş-Şâşî","أصول الشاشي",70],
-  ["cem","Cem‘u’l-cevâmi‘","جمع الجوامع",311]],"petrol"],
+  ["cem","Cem‘u’l-cevâmi‘","جمع الجوامع",311],
+  ["kavaidf","el-Kavâidü’l-fıkhiyye","القواعد الفقهية",31]],"petrol"],
  ["lugat","Lügat","اللغة","#1f5b6e",[
   ["nubihar","Nûbihar","نوبهار",18]],"petrol"],
  ["tefsir","Tefsir","التفسير","#1d5b48",[

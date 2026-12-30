@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Kavâidü’l-fıkhiyye: kitap tamam (30 Aralık 2026, sw v1259)
+- Ebû Bekir b. Ebi’l-Kāsım el-Ehdel’in el-Ferâidü’l-behiyye’si (altmış beş küllî kaidenin nazmı): 31 ünite, 881 dipnot, 216 soru, 182 temrin, tek ciltte PDF (406 sayfa). 525 beytin tamamı harekeli ve tercümelidir, vezni kontrol edildi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=83`, `medreseler.js?v=71`.
+- Metin, sitedeki bozuk düz nazım ile el-Mevâhibü’s-seniyye, el-Fevâidü’l-ceniyye ve Muhammed Sâlih Mûsâ Hüseyin şerhi karşılaştırılarak kuruldu; nüsha farkları `tools/medreseler/kaynak/kavaidf-notlar.txt`’de, mânâyı değiştirenler mukaddimededir. Üniteler `kaynak/kavaidf-unite/`, PDF’i `tools/medreseler/kavaidf-pdf.py` üretir. Eski `kavaidf` kaydı kullanıldı; müellif, vefat ve ders sayfası (`ders/el-kavaidul-fikhiyye.html`) düzeltildi.
+
 ## İşârâtü’l-merâm: kitap tamam (30 Aralık 2026, sw v1258)
 - Beyâzîzâde’nin el-Usûlü’l-münîfe’si (İmâm-ı A‘zam’ın akaide dair sözleri) ve kendi şerhi: 68 ünite, 1360 dipnot, 439 soru, 388 temrin, tek ciltte PDF (1728 sayfa). Metnin tamamı (85.463 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=82`.
 - Metin Halebî baskısından kuruldu, İlmiyye baskısıyla karşılaştırıldı. Mukaddimede altı yazmanın sahipleri ve başlıca nüsha farkları vardır. Nüsha farkları, bulunamayanlar ve hocaya sorulacaklar: `tools/medreseler/kaynak/isarat-notlar.txt`. PDF’i `tools/medreseler/isarat-pdf.py` üretir (sıkı dizgi; dosya 25 MB sınırına yakındır).

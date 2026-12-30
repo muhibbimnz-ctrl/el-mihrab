@@ -1,10 +1,10 @@
 # el-Kavâidü'l-fıkhiyye (kavaidf): devam notu
 
-Dal: `claude/sira-kavaidf`. **Durum: ilk ünite onaylandı ("Devam et. Onay veriyorum. Kitap bitene kadar durma."), üniteler yazılıyor.**  kitap bitene kadar durmadan yazılır, ara rapor verilmez; genişlik 1. ünite gibidir. Kitap bitince KOMUT-ISARAT.md listesi yapılır ve main'e yayınlanır (ocak beklenmez).
+Dal: `claude/sira-kavaidf`. **Durum: kitap bitti (30 Aralık 2026).** 31 ünite, 881 dipnot, 216 soru, 182 temrin, PDF 406 sayfa; iki okuması yapıldı, PDF ve telefon görüntülerine bakıldı. sw v1259 ile main’e yayınlanır.
 
 ## Dosyalar
 - Metin `kaynak/kavaidf.txt` (525 harekeli beyit), farklar `kaynak/kavaidf-notlar.txt`, vezin `kavaidf-vezin.py`.
-- Üniteler `kaynak/kavaidf-unite/NN.txt`, mukaddime `00.txt` (şimdilik yalnız rumuzlar; en son yazılır), kaynaklar ve beyit planı `kaynak.json`.
+- Üniteler `kaynak/kavaidf-unite/NN.txt`, mukaddime `00.txt` (tam), kaynaklar ve beyit planı `kaynak.json`.
 - Kaynak: `kavaidf-ara.py` (arama, sayfa okuma), `kavaidf-samila.py`, `kavaidf-ocr.py`.
 
 ## Derleme (depo kökünden)
@@ -14,7 +14,7 @@ python3 tools/medreseler/kaynak/kavaidf-kur.py        # hata 0
 python3 tools/medreseler/kaynak/kavaidf-serh.py --fark # fark 0
 python3 tools/medreseler/kavaidf-pdf.py kavaidf "el-Kavâidü’l-fıkhiyye" "الفرائد البهية في نظم القواعد الفقهية" "Ebû Bekir b. Ebi’l-Kāsım el-Ehdel (ö. 1035/1626)"
 ```
-`kavaidf-serh.py` data/ altındaki canlı metnin üstüne yalnız yazılmış üniteleri yazar: kitap bitmeden data/ kaydedilmez, `git checkout data/medreseler/metin/kavaidf.json` ile geri alınır.
+`kavaidf-serh.py` data/ altındaki canlı metnin üstüne yalnız yazılmış üniteleri yazar: kitap bittiği için data/ da kayıtlıdır.
 Telefon görüntüsü: `kaynak/isarat-yardim/tel.py` usulü; Amiri dış adresten geldiği için sayfaya elle verilir, yoksa mushaf harfleri eksik çizilir.
 
 ## Plan (31 ünite; beyit sırasıyla)
