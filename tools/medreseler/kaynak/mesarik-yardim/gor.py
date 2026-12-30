@@ -11,17 +11,28 @@ for c in range(1,6):
         if x[0]=='TBL' and x[1][0][0]=='HadisArapca':n+=1;S[n]=[];w=0;continue
         if n and x[0]!='TBL' and n in S:
             t=re.sub(r'\[\[(\d+)\]\]','',x[1]);t=re.sub('[\u200e\u200f]','',t);t=' '.join(c for c in re.split(r'(?<=[.?!”])\s+(?=[A-ZÇĞİÖŞÜÂÎ“«(\u0621-\u064a])',t) if not G.search(c));t=re.sub(r'([«﴿])([^»﴾]*)([»﴾])',lambda m:m[0] if len(m[2])<40 else m[1]+'~'+m[3],t)
-            if w<mx and t.strip():
-                q=t.split();S[n].append(' '.join(q[:max(mx-w,0)+25])+(' …' if len(q)>mx-w+25 else ''))
-            w+=len(t.split())
+            if t.strip():S[n].append(t)
 BAK={l.split('|')[0].strip():l for l in open(P+'-numara-bak.txt')}
 EL={l.split('|')[0].strip() for l in open(P+'-numara-elle.txt') if l[0] in '-0123456789'}
 TX={k:{(x[0][-1] if isinstance(x[0],list) else x[0]):x[1] for x in json.load(open(f'data/hadis/ara/{k}.json'))} for k in('bukhari','muslim')}
 BOL={l.split(' | ')[0] for l in open(P+'-bol.txt')}
+AR=re.compile('[\u0621-\u064a]{2,}');A3=re.compile('vürûd|[Rr]ivayet edilmiştir ki|dediği sırada|sorul|sordu|sebebi şu|Hanîfe|Şâfiî|ihtilaf|icmâ|delâlet et|delâlet eder|delil|hâsılı|ile murad|muradın|murad,|mânası şu|Mâna şu|Denilirse ki|denilir|Hadiste |Bu hadis|neshed|mensuh|muhtemel|ittifak');A2=re.compile('[Mm]âna|yani |söylenmiştir|Şöyle de|sebebiyle|diye adlan')
+def sec(P):
+    C=[]
+    for i,t in enumerate(P):
+        for c in re.split(r'(?<=[.?!”])\s+(?=[A-ZÇĞİÖŞÜÂÎ«])',t):
+            n=len(c.split());p=3*min(2,len(A3.findall(c)))+min(3,len(A2.findall(c)))-.5*len(AR.findall(c))-.12*len(C)-(3 if n<5 else 0)
+            C.append((p,len(C),i,c))
+    w=0;T=[]
+    for p,j,i,c in sorted(C,key=lambda x:-x[0]):
+        q=c.split()
+        if w>mx:break
+        T.append((j,i,' '.join(q[:48])+(' …' if len(q)>48 else '')));w+=min(48,len(q))
+    T.sort();return [' '.join(c for j,i,c in T if i==z) for z in sorted({i for j,i,c in T})]
 u=0;k=None
 def son():
     if k:
-        for t in S.get(int(k.rstrip('+')),[]) if not k.endswith('+') else []:print(' ·',t)
+        for t in sec(S.get(int(k.rstrip('+')),[])) if not k.endswith('+') else []:print(' ·',t)
 for l in open(P+'.txt'):
     if l.startswith('# ') and re.match(r'# \d+\.',l):
         if u in U:son()
