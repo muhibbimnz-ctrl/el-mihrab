@@ -33,7 +33,7 @@ Yazım kuralları:
 - "METİN FARKI x → y" kaynağın dizgi hatasıysa `isarat-duzelt.txt`ye `sayfa| eski => yeni # sebep` eklenir ve `python3 -I tools/medreseler/kaynak/isarat-metin.py kur` çalıştırılır.
 - et-Teysîr, Ebû Hafs en-Nesefî'nindir (anahtar `tys`, Şâmile 2063); müellif 40, 66, 112, 116, 136. satırların (isarat.txt) ünitelerinde yine anar. Beyzâvî tefsiri `beyz` (23588).
 
-Görüntü denetimi: 1. ünitenin bütün PDF ve telefon görüntüsüne bakıldı; 15–18'in PDF levhalarına bakıldı. Kalanına (2–14, 19, 20; telefonda 2 ve sonrası) kitap bitince bakılacak. Baskı görüntüsüne s. 105'e kadar şüpheli yerlerde bakıldı; s. 106 kaldı.
+Görüntü denetimi: 1. ünitenin bütün PDF ve telefon görüntüsüne bakıldı; 15–18'in ve 480–515. sayfaların PDF levhalarına bakıldı. Kalanına (2–14, 20'nin sonu; telefonda 2 ve sonrası) kitap bitince bakılacak. Baskı görüntüsüne s. 106'ya kadar şüpheli yerlerde bakıldı.
 
 Mukaddime için kaynak yerleri: hul 1/181–182, zir 1/112, almo 3, ned 251, cev 2/265, kes 1/7–8, bez 3, ker 122, msr 314, mek 86. 1097 yılı yalnız İlmiyye neşrinin 5. sayfasında. Elli meseleyi Zebîdî de nakleder; Sübkî 13, Şeyhzâde 40, Beyâzî 50 sayar. "ا" rumuzu Mısır kütüphanesindeki 224 numaralı yazmadır (baskı s. 72, 96, 101 dipnotları).
 
