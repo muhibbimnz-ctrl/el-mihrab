@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## et-Tarîkatü’l-Muhammediyye: kitap tamam (30 Aralık 2026, sw v1265)
+- Birgivî Mehmed Efendi’nin et-Tarîkatü’l-Muhammediyye ve’s-sîretü’l-Ahmediyye’si (ahlâk ve takvâ): 212 ünite, 266 dipnot, 229 soru, tek ciltte PDF (1127 sayfa). Metnin tamamı (71.024 kelime) harekeli ve tercümelidir. Şerh yalnız gerektiği yerdedir (sahibinin kararı); müellifin getirmediği âyet ve hadis eklenmedi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=86`, `medreseler.js?v=75`.
+- Metin Halep neşrinin dizgisinden kuruldu, Hâdimî’nin Berîka’sındaki metinle karşılaştırıldı; 179 düzeltmenin delili `tools/medreseler/kaynak/tarikat-duzelt.txt`’dedir. Ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/tarikat-notlar.txt`. PDF’i `tools/medreseler/tarikat-pdf.py` üretir.
+
 ## Mukaddime fî usûli’l-hadîs (Dihlevî): kitap tamam (30 Aralık 2026, sw v1263)
 - Abdülhak ed-Dihlevî’nin Mişkât’tan önce okunan hadis usûlü mukaddimesi: 13 ünite, 435 dipnot, 125 soru, tek ciltte PDF (185 sayfa). Metnin tamamı (4.040 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=85`.
 - Metin Selmân en-Nedvî neşrinden kuruldu, Lemeâtü’t-tenkīh’in başındaki metinle ve Bereketî hâşiyeli neşirle karşılaştırıldı. Nüsha farkları, ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/mukdihlevi-notlar.txt`. PDF’i `tools/medreseler/mukdihlevi-pdf.py` üretir. Bu kitapta temrin, mesele ve kelime listesi yoktur (sahibinin kararı).
