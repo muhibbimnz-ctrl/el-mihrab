@@ -1,4 +1,5 @@
-/* Bölüm girişinde salavat ekranı (29 Aralık 2026, sahibinin isteği): Namaz ve Kur'an, Kur'ân-ı Kerîm, Kur'an Dinle, Dirâset, İhtisas, Medrese, Kadem, Diller, Sesli Kitaplık.
+/* Günde bir defa (30 Aralık 2026, sahibinin isteği): o gün ilk hangi bölüme girilirse orada çıkar, ertesi güne kadar bir daha çıkmaz (mihrab.gslGun).
+   Bölüm girişinde salavat ekranı (29 Aralık 2026, sahibinin isteği): Namaz ve Kur'an, Kur'ân-ı Kerîm, Kur'an Dinle, Dirâset, İhtisas, Medrese, Kadem, Diller, Sesli Kitaplık.
    Ezan vakti ekranında çıkmaz. Görünüş, 27 Kasım'daki açılış ekranındandır: koyu yeşil zemin, salavat, altta bir nasihat (data/nasihat.json).
    Dokununca hemen, dokunulmazsa SR sonunda kendiliğinden kapanır. Yalnız bölüme girerken çıkar; geri dönüşte, yenilemede ve bölümün iç sayfalarından gelince çıkmaz.
    Ekran, bölüm düğmesine dokunulduğu anda eski sayfada açılır (mihrab.gsl) ve yeni sayfada kaldığı yerden sürer; sayfa yüklenirken ekran donmuş görünmez. */
@@ -25,10 +26,14 @@ var CSS='@font-face{font-family:"GSL";src:url(data:font/woff2;base64,'+YAZI+') f
  '@media(max-height:540px) and (min-width:600px){#gsl{flex-direction:row;gap:36px}#gsl .g-ar{font-size:31px;line-height:1.65}#gsl svg{display:none}#gsl button{margin-top:12px}}@media print{#gsl{display:none}}.hmgrid .tile,.mx-alt a{-webkit-tap-highlight-color:transparent}';
 var AR='اللّٰهُمَّ صَلِّ عَلٰى<br>سَيِّدِنَا مُحَمَّدٍ<br>وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلِّمْ';
 var CER='<svg viewBox="0 0 150 14" fill="none" stroke="#D9B868" aria-hidden="true"><path d="M0 7h58M92 7h58"/><path d="M75 1l6 6-6 6-6-6z"/><circle cx="63" cy="7" r="1.6" fill="#D9B868" stroke="none"/><circle cx="87" cy="7" r="1.6" fill="#D9B868" stroke="none"/></svg>';
+/* Bugün gösterildi mi (telefonun kendi günü; gece yarısı yenilenir) */
+function bugun(){var t=new Date();return t.getFullYear()+'-'+(t.getMonth()+1)+'-'+t.getDate()}
+function goruldu(){try{return localStorage.getItem('mihrab.gslGun')===bugun()}catch(e){return false}}
 /* g: öteki sayfada başlayan ekranın kaydı {t: başlangıç, x: nasihat}; git: bu dokunuşla başka sayfaya gidiliyor */
 function bicim(){if(document.getElementById('gslS'))return;var st=document.createElement('style');st.id='gslS';st.textContent=CSS;(document.head||H).appendChild(st)}
 function goster(g,git){if(acik||document.getElementById('gsl'))return;
  if(navigator.webdriver&&!window.__girisSina)return; /* öteki sınamaların dokunuşlarını kapatmasın; giris-test.cjs açar */
+ if(!g){if(goruldu())return;try{localStorage.setItem('mihrab.gslGun',bugun())}catch(e){}} /* g varsa aynı ekranın devamıdır */
  var d=acik=document.createElement('div'),t0=Date.now(),T,X=g&&g.x;d.id='gsl';d.setAttribute('role','dialog');d.setAttribute('aria-label','Salavat');
  d.innerHTML='<div>'+CER+'<div class="g-ar" lang="ar">'+AR+'</div><p class="g-b">Peygamber Efendimize salavat getirelim</p><button type="button"><i></i><span>Sallallâhu aleyhi ve sellem</span></button></div><div class="g-n"></div>';
  function yaz(x){var N=d.querySelector('.g-n');N.innerHTML='<b>Nasihat</b><q>'+esc(x.n)+'</q><small>'+(x.kim?esc(x.kim)+' · ':'')+esc(x.k)+'</small>';N.classList.add('var')}
