@@ -1,0 +1,695 @@
+# İLMÜ USÛLİ’L-FIKH — 7. kısım. kaynak/hallaf-unite'den hallaf-kur.py ile derlenir, elle değiştirilmez
+## فِي طَرِيقِ دِلَالَةِ النَّصِّ (١): الْقَاعِدَةُ وَعِبَارَةُ النَّصِّ | Birinci kaide (1): Nassın delâlet yolları; ibâretü’n-nas
+g: Bir nas hükmünü dört yoldan bildirir: ibâre, işaret, delâlet ve iktizâ. Ünite önce bu kaideyi topluca verir, sonra birinci yolu, ibâreyi, iki âyetle açıklar.
+bs: Kaide
+p: النَّصُّ الشَّرْعِيُّ -أَوِ الْقَانُونِيُّ- يَجِبُ الْعَمَلُ بِمَا يُفْهَمُ مِنْ عِبَارَتِهِ، أَوْ إِشَارَتِهِ أَوْ دِلَالَتِهِ، أَوِ اقْتِضَائِهِ؛ لِأَنَّ كُلَّ مَا يُفْهَمُ مِنَ النَّصِّ بِطَرِيقٍ مِنْ هٰذِهِ الطُّرُقِ الْأَرْبَعَةِ هُوَ مِنْ مَدْلُولَاتِ النَّصِّ، وَالنَّصُّ حُجَّةٌ عَلَيْهِ.
+p: "وَإِذَا تَعَارَضَ مَعْنًى مَفْهُومٌ بِطَرِيقٍ مِنْ هٰذِهِ الطُّرُقِ، وَمَعْنًى آخَرُ مَفْهُومٌ بِطَرِيقٍ آخَرَ مِنْهَا رُجِّحَ الْمَفْهُومُ مِنَ الْعِبَارَةِ عَلَى الْمَفْهُومِ مِنَ الْإِشَارَةِ، وَرُجِّحَ الْمَفْهُومُ مِنْ أَحَدِهِمَا عَلَى الْمَفْهُومِ مِنَ الدِّلَالَةِ".
+t: Şer‘î veya kanunî nassın ibâresinden, işaretinden, delâletinden veya iktizâsından anlaşılan şeyle amel vâciptir. Çünkü nastan bu dört yoldan biriyle anlaşılan her şey nassın medlûllerindendir ve nas ona hüccettir.
+t: ¶ “Bu yollardan biriyle anlaşılan mânâ, bunlardan başka biriyle anlaşılan mânâ ile teâruz ederse ibâreden anlaşılan işaretten anlaşılana, ikisinden birinden anlaşılan da delâletten anlaşılana tercih edilir.”
+k: Taksimin mantığını Teftâzânî verir: Hüküm nazmın kendisiyle sabitse söz onun için sevk edilmişse **ibâre**, değilse **işaret**tir. Nazmın kendisiyle sabit değilse, dil bakımından anlaşılıyorsa **delâlet**, şer‘ bakımından anlaşılıyorsa **iktizâ**dır.[^1]
+kd: Dörtlü taksim **Hanefîlerindir**; Serahsî hükümleri nassın ibâresiyle, işaretiyle, delâletiyle ve muktezâsıyla sabit olan diye dörde ayırır.[^2] Şâfiî usûlcüler ise önce **mantûk ve mefhum** diye ikiye ayırır; Hanefîlerin ibâre, işaret ve iktizâ dediğini mantûka, delâlet dediğini mefhûmü’l-muvâfakaya koyarlar.[^3]
+tb: Dört delâlet yolu
+| Yol | Hüküm nereden anlaşılır | Söz onun için mi sevk edildi |
+| İbâre | Lafızdan, hemen | Evet; asıl veya tâbi olarak |
+| İşaret | Lafzın mânâsının lâzımından | Hayır |
+| Delâlet | Dille anlaşılan illetten | Hüküm söylenmeyen yere geçer |
+| İktizâ | Sözün doğruluğu için takdir edilenden | Lafızda yoktur, takdir edilir |
+ky: تل 1/248 | taksimin zabtı
+ky: سر 1/236 | dörtlü taksim
+ky: كش 2/253 | ikili taksim
+bs: Kaidenin icmâlî mânâsı
+p: الْمَعْنَى الْإِجْمَالِيُّ لِهٰذِهِ الْقَاعِدَةِ: أَنَّ النَّصَّ الشَّرْعِيَّ، أَوِ الْقَانُونِيَّ قَدْ يَدُلُّ عَلَى مَعَانٍ مُتَعَدِّدَةٍ بِطُرُقٍ مُتَعَدِّدَةٍ مِنْ طُرُقِ الدِّلَالَةِ، وَلَيْسَتْ دِلَالَتُهُ قَاصِرَةً عَلَى مَا يُفْهَمُ مِنْ عِبَارَتِهِ وَحُرُوفِهِ، بَلْ هُوَ قَدْ يَدُلُّ أَيْضًا عَلَى مَعَانٍ تُفْهَمُ مِنْ إِشَارَتِهِ، وَمِنْ دِلَالَتِهِ وَمِنِ اقْتِضَائِهِ.
+p: وَكُلُّ مَا يُفْهَمُ مِنْهُ مِنَ الْمَعَانِي بِأَيِّ طَرِيقٍ مِنْ هٰذِهِ الطُّرُقِ يَكُونُ مِنْ مَدْلُولَاتِ النَّصِّ وَيَكُونُ النَّصُّ دَلِيلًا وَحُجَّةً عَلَيْهِ، وَيَجِبُ الْعَمَلُ بِهِ؛ لِأَنَّ الْمُكَلَّفَ بِنَصٍّ قَانُونِيٍّ مُكَلَّفٌ بِأَنْ يَعْمَلَ بِكُلِّ مَا يَدُلُّ عَلَيْهِ هٰذَا النَّصُّ، بِأَيِّ طَرِيقٍ مِنْ طُرُقِ الدِّلَالَةِ الْمُقَرَّرَةِ لُغَةً،
+p: وَإِذَا عَمِلَ بِمَدْلُولِ النَّصِّ مِنْ بَعْضِ طُرُقِ دِلَالَتِهِ وَأَهْمَلَ الْعَمَلَ بِمَدْلُولِهِ مِنْ طَرِيقٍ آخَرَ فَقَدْ عَطَّلَ النَّصَّ مِنْ بَعْضِ الْوُجُوهِ. وَلِهٰذَا قَالَ الْأُصُولِيُّونَ: يَجِبُ الْعَمَلُ بِمَا تَدُلُّ عَلَيْهِ عِبَارَةُ النَّصِّ، وَمَا تَدُلُّ عَلَيْهِ رُوحُهُ وَمَعْقُولُهُ وَهٰذِهِ الطُّرُقُ بَعْضُهَا أَقْوَى دِلَالَةً مِنْ بَعْضٍ، وَيَظْهَرُ أَثَرُ هٰذَا التَّفَاوُتِ عِنْدَ التَّعَارُضِ.
+p: أَمَّا الشَّرْحُ التَّفْصِيلِيُّ لِهٰذِهِ الْقَاعِدَةِ فَهُوَ بَيَانُ الْمُرَادِ بِكُلِّ طَرِيقٍ مِنْ هٰذِهِ الطُّرُقِ الْأَرْبَعِ لِلدِّلَالَةِ. وَأَمْثِلَتُهُ مِنْ نُصُوصِ الْقَوَانِينِ الشَّرْعِيَّةِ وَالْوَضْعِيَّةِ:
+t: Bu kaidenin icmâlî mânâsı şudur: Şer‘î veya kanunî nas, çeşitli delâlet yollarıyla çeşitli mânâlara delâlet edebilir. Delâleti, ibâresinden ve harflerinden anlaşılanla sınırlı değildir; işaretinden, delâletinden ve iktizâsından anlaşılan mânâlara da delâlet edebilir.
+t: ¶ Bu yolların hangisiyle olursa olsun nastan anlaşılan her mânâ nassın medlûllerinden olur; nas ona delil ve hüccet olur, onunla amel vâcip olur. Çünkü bir kanun metniyle mükellef olan, o metnin, dilde yerleşmiş delâlet yollarının herhangi biriyle delâlet ettiği her şeyle amel etmekle mükelleftir.
+t: ¶ Nassın medlûlüyle bazı delâlet yollarından amel edip başka bir yoldan medlûlüyle ameli ihmal ederse nassı bazı yönlerden işlemez hâle getirmiş olur. Bunun için usûlcüler “Nassın ibâresinin delâlet ettiği şeyle de ruhunun ve ma‘kūlünün delâlet ettiği şeyle de amel vâciptir” demişlerdir. Bu yolların bazısı bazısından delâletçe daha kuvvetlidir; bu farkın eseri teâruzda görünür.
+t: ¶ Bu kaidenin tafsilli şerhi ise bu dört delâlet yolundan her biriyle ne murat edildiğini ve bunun şer‘î ve beşerî kanun metinlerinden misallerini açıklamaktır.
+k: İbâre ile işaret hükmü **vâcip kılmada eşittir**; aralarındaki fark yalnız teâruzda çıkar ve birincisi öne geçer.[^1] Şâşî delâletü’n-nassı da nas mertebesinde sayar; bu yüzden onunla **ceza** bile sabit olur.[^2] Müellifin “ruhu ve ma‘kūlü” dediği de bu yoldur.
+ky: كش 2/210 | ibâre ile işaretin denkliği
+ky: شا 105 | delâletin kuvveti
+bs: İbârenin tarifi
+p: ١- عِبَارَةُ النَّصِّ: الْمُرَادُ بِعِبَارَةِ النَّصِّ صِيغَتُهُ الْمُكَوَّنَةُ مِنْ مُفْرَدَاتِهِ وَجُمَلِهِ. وَالْمُرَادُ بِمَا يُفْهَمُ مِنْ عِبَارَةِ النَّصِّ الْمَعْنَى الَّذِي يَتَبَادَرُ فَهْمُهُ مِنْ صِيغَتِهِ، وَيَكُونُ هُوَ الْمَقْصُودَ مِنْ سِيَاقِهِ، فَمَتَى كَانَ الْمَعْنَى ظَاهِرًا فَهْمُهُ مِنْ صِيغَةِ النَّصِّ، وَالنَّصُّ سِيقَ لِبَيَانِهِ وَتَقْرِيرِهِ، كَانَ مَدْلُولَ عِبَارَةِ النَّصِّ،
+p: "وَيُطْلَقُ عَلَيْهِ الْمَعْنَى الْحَرْفِيُّ لِلنَّصِّ" فَدِلَالَةُ الْعِبَارَةِ: هِيَ دِلَالَةُ الصِّيغَةِ عَلَى الْمَعْنَى الْمُتَبَادِرِ فَهْمُهُ مِنْهَا، الْمَقْصُودِ مِنْ سِيَاقِهَا سَوَاءٌ أَكَانَ مَقْصُودًا مِنْ سِيَاقِهَا أَصَالَةً أَوْ مَقْصُودًا تَبَعًا.
+t: 1. İbâretü’n-nas: Nassın ibâresinden murat, onun kelimelerinden ve cümlelerinden kurulmuş sîgasıdır. İbâresinden anlaşılan şeyden murat ise sîgasından hemen anlaşılan ve siyakından kastedilen mânâdır. Mânânın nassın sîgasından anlaşılması açık olur ve nas onu açıklayıp yerleştirmek için sevk edilmiş bulunursa o mânâ ibâretü’n-nassın medlûlüdür.
+t: ¶ “Buna nassın harfî mânâsı da denir.” Öyleyse ibârenin delâleti, sîganın, kendisinden hemen anlaşılan ve siyakından kastedilen mânâya delâletidir; bu mânâ siyaktan ister asıl olarak ister tâbi olarak kastedilmiş olsun.
+k: Şâşî ibâreyi iki kayıtla tarif eder: Söz **onun için sevk edilmiş** ve o mânâ **kasten murat edilmiş** olacaktır.[^1] Serahsî bir kayıt daha söyler: Nassın zâhirinin o hükmü içine aldığı **düşünmeden önce** bilinir.[^2] Birinci kayıt işareti, ikincisi düşünmeyle anlaşılan mânâyı dışarıda bırakır.
+k: Tarifteki “asıl olarak veya tâbi olarak” kaydını Abdülazîz el-Buhârî açıklar. Söz üç mertebede delâlet eder: **asıl maksat** olan mânâ, asıl maksat olmayan fakat onu tamamlamak için söylenen mânâ ve lafzın mânâsının **lâzımı**. İlk ikisi ibâreye, üçüncüsü işarete girer.[^3]
+ky: شا 99 | ibârenin tarifi
+ky: سر 1/236 | düşünmeden bilinmesi
+ky: كش 1/68 | sevkin üç mertebesi
+bs: Misallerin gayesi
+p: وَأَمْثِلَةُ هٰذَا لَا تُحْصَى؛ لِأَنَّ كُلَّ نَصٍّ قَانُونِيٍّ إِنَّمَا سَاقَهُ الشَّارِعُ لِحُكْمٍ خَاصٍّ، قَصَدَ تَشْرِيعَهُ بِهِ وَصَاغَ أَلْفَاظَهُ وَعِبَارَاتِهِ لِتَدُلَّ دِلَالَةً وَاضِحَةً عَلَيْهِ. فَكُلُّ نَصٍّ فِي أَيِّ قَانُونٍ شَرْعِيٍّ أَوْ وَضْعِيٍّ لَهُ مَعْنًى تَدُلُّ عَلَيْهِ عِبَارَاتُهُ،
+p: وَقَدْ يَكُونُ لَهُ مَعَ هٰذَا مَعْنًى يَدُلُّ عَلَيْهِ بِالْإِشَارَةِ أَوِ الدِّلَالَةِ أَوِ الِاقْتِضَاءِ، وَرُبَّمَا لَا يَكُونُ، فَلَا حَاجَةَ إِلَى ذِكْرِ أَمْثِلَةٍ مِمَّا يَدُلُّ عَلَيْهِ النَّصُّ بِعِبَارَتِهِ، وَإِنَّمَا نَقْتَصِرُ عَلَى بَعْضِ أَمْثِلَةٍ يَتَبَيَّنُ مِنْهَا الْفَرْقُ بَيْنَ الْمَقْصُودِ مِنَ السِّيَاقِ أَصَالَةً وَالْمَقْصُودِ مِنْهُ تَبَعًا:
+t: Bunun misalleri sayılamaz. Çünkü kanun koyucu her kanun metnini hususi bir hüküm için sevk etmiş, onu bu metinle koymayı kastetmiş, lafız ve ibârelerini ona açıkça delâlet etsin diye kurmuştur. Öyleyse şer‘î veya beşerî herhangi bir kanundaki her nassın, ibârelerinin delâlet ettiği bir mânâsı vardır.
+t: ¶ Bununla birlikte işaret, delâlet veya iktizâ ile delâlet ettiği bir mânâsı da olabilir, olmayabilir de. Bu sebeple nassın ibâresiyle delâlet ettiği şeylerden misal vermeye ihtiyaç yoktur. Yalnız, siyaktan asıl olarak kastedilen ile tâbi olarak kastedilen arasındaki farkın görüleceği birkaç misalle yetiniyoruz:
+k: Tâbi maksadın lâzımdan farkı şöyle sınanır: Tâbi mânâ, karînesinden ayrılıp **tek başına** kalsa sözün asıl maksadı olabilir; işaretle anlaşılan lâzım ise buna hiç elverişli değildir.[^1]
+ky: كش 1/68 | ikisinin ayrılması
+bs: Birinci misal: Alışveriş ile ribâ
+p: قَالَ تَعَالَى: ﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾ هٰذَا النَّصُّ تَدُلُّ صِيغَتُهُ دِلَالَةً ظَاهِرَةً عَلَى مَعْنَيَيْنِ كُلٌّ مِنْهُمَا مَقْصُودٌ مِنْ سِيَاقِهِ، أَحَدُهُمَا أَنَّ الْبَيْعَ لَيْسَ مِثْلَ الرِّبَا، وَثَانِيهِمَا أَنَّ حُكْمَ الْبَيْعِ الْإِحْلَالُ، وَحُكْمَ الرِّبَا التَّحْرِيمُ، فَهُمَا مَعْنَيَانِ مَفْهُومَانِ مِنْ عِبَارَةِ النَّصِّ، وَمَقْصُودَانِ مِنْ سِيَاقِهِ؛
+p: وَلٰكِنَّ الْأَوَّلَ: مَقْصُودٌ مِنَ السِّيَاقِ أَصَالَةً؛ لِأَنَّ الْآيَةَ سِيقَتْ لِلرَّدِّ عَلَى الَّذِينَ قَالُوا: إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا. وَالثَّانِي: مَقْصُودٌ مِنَ السِّيَاقِ تَبَعًا؛ لِأَنَّ نَفْيَ الْمُمَاثَلَةِ اسْتَتْبَعَ بَيَانَ حُكْمِ كُلٍّ مِنْهُمَا حَتَّى يُؤْخَذَ مِنِ اخْتِلَافِ الْحُكْمَيْنِ أَنَّهُمَا لَيْسَا مِثْلَيْنِ. وَلَوِ اقْتَصَرَ عَلَى الْمَعْنَى الْمَقْصُودِ مِنَ السِّيَاقِ أَصَالَةً. لَقَالَ: وَلَيْسَ الْبَيْعُ مِثْلَ الرِّبَا.
+t: Allah Teâlâ buyurur: “Allah alışverişi helâl, ribâyı haram kıldı.” Bu nassın sîgası, ikisi de siyakından kastedilen iki mânâya açıkça delâlet eder. Biri alışverişin ribâ gibi olmadığı, ikincisi alışverişin hükmünün helâl, ribânın hükmünün haram olduğudur. Bu ikisi nassın ibâresinden anlaşılan ve siyakından kastedilen iki mânâdır.
+t: ¶ Fakat birincisi siyaktan asıl olarak kastedilmiştir; çünkü âyet, “Alışveriş ancak ribâ gibidir” diyenleri reddetmek için sevk edilmiştir. İkincisi siyaktan tâbi olarak kastedilmiştir; çünkü benzerliğin nefyi, iki hükmün farklı olmasından ikisinin aynı olmadığı anlaşılsın diye her birinin hükmünü açıklamayı peşinden getirmiştir. Yalnız siyaktan asıl olarak kastedilen mânâyla yetinseydi “Alışveriş ribâ gibi değildir” derdi.
+k: Söz iki parçalıdır ve ikisi aynı âyettedir: Reddedilen iddia ile cevap yan yana gelir.[^1] Eski usûlde de ikisi birlikte ibâreye konur: Sadrülislâm, alışverişin mubahlığını, ribânın haramlığını ve **ikisinin ayrılığını** bu nassın kendisiyle sabit sayar.[^2] Aynı âyet 56. ünitede zâhir ile nassın misali olarak yeniden gelecektir.
+ky: قر 2/275 | iddia ve cevap
+ky: كش 1/68 | Sadrülislâm’ın sözü
+bs: İkinci misal: Kadınların sayısı
+p: وَقَالَ تَعَالَى: ﴿وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَى فَانْكِحُوا مَا طَابَ لَكُمْ مِنَ النِّسَاءِ مَثْنَى وَثُلَاثَ وَرُبَاعَ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً﴾.
+p: يُفْهَمُ مِنْ عِبَارَةِ هٰذَا النَّصِّ ثَلَاثَةُ مَعَانٍ: إِبَاحَةُ مَا طَابَ مِنَ النِّسَاءِ، وَتَحْدِيدُ أَقْصَى عَدَدِ الزَّوْجَاتِ بِأَرْبَعٍ، وَإِيجَابُ الِاقْتِصَارِ عَلَى وَاحِدَةٍ إِذَا خِيفَ الْجَوْرُ حَالَ تَعَدُّدِ الزَّوْجَاتِ؛ لِأَنَّ كُلَّ هٰذِهِ الْمَعَانِي تَدُلُّ عَلَيْهَا أَلْفَاظُ النَّصِّ دِلَالَةً ظَاهِرَةً، وَكُلُّهَا مَقْصُودَةٌ مِنْ سِيَاقِهِ،
+p: وَلٰكِنَّ الْمَعْنَى الْأَوَّلَ مَقْصُودٌ تَبَعًا، وَالثَّانِيَ وَالثَّالِثَ مَقْصُودَانِ أَصَالَةً؛ لِأَنَّ الْآيَةَ سِيقَتْ لِمُنَاسَبَةِ الْأَوْصِيَاءِ عَلَى الْقُصَّرِ الَّذِينَ تَحَرَّجُوا مِنْ قَبُولِ الْوِصَايَةِ خَوْفَ الْجَوْرِ فِي أَمْوَالِ الْيَتَامَى، فَاللَّهُ سُبْحَانَهُ نَبَّهَهُمْ إِلَى أَنَّ خَوْفَ الْجَوْرِ يَجِبُ أَنْ يَحُولَ أَيْضًا بَيْنَكُمْ، وَبَيْنَ تَعَدُّدِ الزَّوْجَاتِ إِلَى غَيْرِ حَدٍّ، وَبِغَيْرِ قَيْدٍ،
+p: فَاقْتَصِرُوا عَلَى اثْنَتَيْنِ أَوْ ثَلَاثٍ أَوْ أَرْبَعٍ، وَإِنْ خِفْتُمْ أَنْ لَا تَعْدِلُوا حِينَ التَّعَدُّدِ فَاقْتَصِرُوا عَلَى وَاحِدَةٍ، فَهٰذَا الِاقْتِصَارُ عَلَى اثْنَتَيْنِ أَوْ ثَلَاثٍ أَوْ أَرْبَعٍ، أَوْ وَاحِدَةٍ هُوَ
+p: ‡ جَاءَ فِي تَفْسِيرِ الْبَيْضَاوِيِّ فِي تَفْسِيرِ هٰذِهِ الْآيَةِ: أَيْ إِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فِي يَتَامَى النِّسَاءِ إِذَا تَزَوَّجْتُمْ بِهِنَّ فَتَزَوَّجُوا مَا طَابَ لَكُمْ مِنْ غَيْرِهِنَّ. أ. هـ. مُصَحَّحَةٌ.
+p: الْوَاجِبُ عَلَى مَنْ يَخَافُ الْجَوْرَ، وَهُوَ الْمَقْصُودُ أَصَالَةً مِنْ سِيَاقِ الْآيَةِ، وَهٰذَا اسْتَتْبَعَ بَيَانَ إِبَاحَةِ الزَّوَاجِ، فَإِبَاحَةُ الزَّوَاجِ مَقْصُودٌ تَبَعًا لَا أَصَالَةً، وَالْمَقْصُودُ أَصَالَةً: قَصْرُ عَدَدِ الزَّوْجَاتِ عَلَى أَرْبَعٍ، أَوْ وَاحِدَةٍ،
+p: وَلَوِ اقْتَصَرَ عَلَى الدِّلَالَةِ عَلَى الْمَعْنَى الْمَقْصُودِ مِنَ السِّيَاقِ لَقَالَ: وَإِنْ خِفْتُمْ أَنْ لَا تُقْسِطُوا فِي الْيَتَامَى فَاقْتَصِرُوا عَلَى عَدَدِ الزَّوْجَاتِ لَا يَزِيدُ عَلَى أَرْبَعٍ، فَإِنْ خِفْتُمْ أَنْ لَا تَعْدِلُوا بَيْنَ الْعَدَدِ مِنْهُمْ فَاقْتَصِرُوا عَلَى وَاحِدَةٍ.
+t: Allah Teâlâ buyurur: “Yetimler hakkında adaleti gözetememekten korkarsanız size helâl olan kadınlardan ikişer, üçer, dörder nikâhlayın. Adaletli davranamamaktan korkarsanız bir tane.”
+t: ¶ Bu nassın ibâresinden üç mânâ anlaşılır: helâl olan kadınların mubahlığı, zevcelerin en çok sayısının dörtle sınırlanması ve birden çok zevce hâlinde haksızlıktan korkulursa bir taneyle yetinmenin vâcip kılınması. Çünkü nassın lafızları bu mânâların hepsine açıkça delâlet eder ve hepsi siyakından kastedilmiştir.
+t: ¶ Fakat birinci mânâ tâbi olarak, ikinci ve üçüncü asıl olarak kastedilmiştir. Çünkü âyet, yetimlerin mallarında haksızlık etme korkusuyla vasîliği kabul etmekten çekinen, küçüklerin vasîleri münasebetiyle sevk edilmiştir. Allah Teâlâ onları uyarmıştır ki haksızlık korkusu, sizinle sınırsız ve kayıtsız çok evlilik arasına da girmelidir.
+t: ¶ Öyleyse iki, üç veya dörtle yetinin; birden çok evlilik hâlinde adaletli davranamamaktan korkarsanız bir taneyle yetinin. İki, üç, dört veya bir taneyle yetinmek,
+t: ¶ ‡ Beyzâvî tefsirinde bu âyetin tefsirinde şöyle denmiştir: “Yetim kadınlarla evlendiğinizde onlar hakkında adaletli davranamamaktan korkarsanız, onların dışından size helâl olanlarla evlenin.” (Tashih edenin notu.)
+t: ¶ haksızlıktan korkana vâcip olandır ve âyetin siyakından asıl kastedilen budur. Bu da evlenmenin mubahlığını açıklamayı peşinden getirmiştir. Evlenmenin mubahlığı asıl olarak değil tâbi olarak kastedilmiştir; asıl kastedilen ise zevce sayısını dörtle veya birle sınırlamaktır.
+t: ¶ Yalnız siyaktan kastedilen mânâya delâletle yetinseydi şöyle derdi: “Yetimler hakkında adaleti gözetememekten korkarsanız dördü geçmeyen bir zevce sayısıyla yetinin; onların birkaçı arasında adaletli davranamamaktan korkarsanız bir taneyle yetinin.”
+k: Âyet Nisâ sûresindedir.[^1] Keşfü’l-esrâr da bu âyette **sayıyı** asıl maksat, **nikâhın mubahlığını** asıl olmayan maksat sayar; müellifin çözümü onunla birdir.[^2]
+mh: Beyzâvî’den nakledilen not müellifin değildir; sonunda “musahhaha” kaydı vardır, kitabın basımını tashih edenindir. Not, âyetin geliş sebebinde başka bir vechi gösterir: Müellif sözü yetimin malını yöneten vasîlere, not ise yetim kızla evlenmek isteyenlere bağlar.
+ky: قر 4/3 | âyetin yeri
+ky: كش 1/68 | sayı ve mubahlık
+
+## إِشَارَةُ النَّصِّ | Birinci kaide (2): İşâretü’n-nas
+g: Nas bir mânâyı söylerken, onun ayrılmaz lâzımı olan başka bir mânâyı da bildirir. Ünite bu ikinci yolu tarif eder, dört âyetten ve kanundan misallerle gösterir, sonunda sınırını çizer.
+bs: İşaretin tarifi
+p: ٢- إِشَارَةُ النَّصِّ: الْمُرَادُ بِمَا يُفْهَمُ مِنْ إِشَارَةِ النَّصِّ الْمَعْنَى الَّذِي لَا يَتَبَادَرُ فَهْمُهُ مِنْ أَلْفَاظِهِ، وَلَا يُقْصَدُ مِنْ سِيَاقِهِ، وَلٰكِنَّهُ مَعْنًى لَازِمٌ لِلْمَعْنَى الْمُتَبَادِرِ مِنْ أَلْفَاظِهِ، فَهُوَ مَدْلُولُ اللَّفْظِ بِطَرِيقِ الِالْتِزَامِ،
+p: وَلِكَوْنِهِ مَعْنًى الْتِزَامِيًّا وَغَيْرَ مَقْصُودٍ مِنَ السِّيَاقِ كَانَتْ دِلَالَةُ النَّصِّ عَلَيْهِ بِالْإِشَارَةِ لَا بِالْعِبَارَةِ، وَقَدْ يَكُونُ وَجْهُ التَّلَازُمِ ظَاهِرًا، وَقَدْ يَكُونُ خَفِيًّا، وَلِهٰذَا قَالُوا: إِنَّ مَا يُشِيرُ إِلَيْهِ النَّصُّ قَدْ يَحْتَاجُ فَهْمُهُ إِلَى دِقَّةِ نَظَرٍ وَمَزِيدِ تَفْكِيرٍ، وَقَدْ يُفْهَمُ بِأَدْنَى تَأَمُّلٍ،
+p: فَدِلَالَةُ الْإِشَارَةِ هِيَ دِلَالَةُ النَّصِّ عَنْ مَعْنًى لَازِمٍ لِمَا يُفْهَمُ مِنْ عِبَارَتِهِ غَيْرِ مَقْصُودٍ مِنْ سِيَاقِهِ؛ يَحْتَاجُ فَهْمُهُ إِلَى فَضْلِ تَأَمُّلٍ أَوْ أَدْنَاهُ، حَسَبَ ظُهُورِ وَجْهِ التَّلَازُمِ وَخَفَائِهِ.
+t: 2. İşâretü’n-nas: Nassın işaretinden anlaşılan şeyden murat, lafızlarından hemen anlaşılmayan ve siyakından kastedilmeyen, fakat lafızlarından hemen anlaşılan mânânın lâzımı olan mânâdır. O, lafzın iltizam yoluyla medlûlüdür.
+t: ¶ İltizamî bir mânâ olduğu ve siyaktan kastedilmediği için nassın ona delâleti ibâreyle değil işaretledir. Mânâların birbirini gerektirme yönü bazen açık, bazen kapalı olur. Bunun için “Nassın işaret ettiği şeyi anlamak bazen ince bir bakışa ve daha çok düşünmeye muhtaçtır, bazen de en az düşünmeyle anlaşılır” demişlerdir.
+t: ¶ Öyleyse işaretin delâleti, nassın, ibâresinden anlaşılanın lâzımı olup siyakından kastedilmeyen bir mânâya delâletidir. Onu anlamak, gerektirme yönünün açık veya kapalı olmasına göre fazlaca yahut en az düşünmeye muhtaçtır.
+k: Şâşî işareti dört kayıtla tarif eder: Nassın **nazmıyla** sabittir, nazma bir şey **eklenmez**, **her yönden zâhir değildir** ve söz onun için **sevk edilmemiştir**.[^1] “Eklenmez” kaydı onu iktizâdan, “sevk edilmemiştir” kaydı ibâreden ayırır.
+k: Serahsî işareti gözle görmeye benzetir: Karşısındaki kişiye bakan, asıl onu görmeyi kasteder, fakat **göz ucuyla** sağındaki ve solundaki kimseleri de görür.[^2] İşaretin düşünmeyle bilinmesi, âlimlerin onda **ihtilaf etmesinin** de sebebidir.[^2]
+ky: شا 101 | işaretin tarifi
+ky: سر 1/236 | göz ucuyla görme; ihtilafın sebebi
+bs: Birinci misal: Çocuk babanındır
+p: مِثَالُ هٰذَا قَوْلُهُ تَعَالَى: ﴿وَعَلَى الْمَوْلُودِ لَهُ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِالْمَعْرُوفِ﴾. يُفْهَمُ مِنْ عِبَارَةِ هٰذَا النَّصِّ أَنَّ نَفَقَةَ الْوَالِدَاتِ مِنْ رِزْقٍ وَكِسْوَةٍ، وَاجِبَةٌ عَلَى الْآبَاءِ؛ لِأَنَّ هٰذَا هُوَ الْمُتَبَادِرُ مِنْ أَلْفَاظِهِ، الْمَقْصُودُ مِنْ سِيَاقِهِ،
+p: وَيُفْهَمُ مِنْ إِشَارَتِهِ أَنَّ الْأَبَ لَا يُشَارِكُهُ أَحَدٌ فِي وُجُوبِ النَّفَقَةِ لِوَلَدِهِ عَلَيْهِ؛ لِأَنَّ وَلَدَهُ لَهُ لَا لِغَيْرِهِ، وَالْأَبُ لَوْ كَانَ قُرَشِيًّا وَالْأُمُّ غَيْرَ قُرَشِيَّةٍ يَكُونُ الْوَلَدُ لِأَبِيهِ قُرَشِيًّا؛ لِأَنَّ وَلَدَهُ لَهُ لَا لِغَيْرِهِ،
+p: وَأَنَّ الْأَبَ لَهُ عِنْدَ احْتِيَاجِهِ أَنْ يَتَمَلَّكَ بِغَيْرِ عِوَضٍ مِنْ مَالِ ابْنِهِ مَا يَسُدُّ بِهِ حَاجَتَهُ؛ لِأَنَّ وَلَدَهُ لَهُ، فَمَالُ وَلَدِهِ لَهُ، وَإِنَّمَا فُهِمَتْ هٰذِهِ الْأَحْكَامُ مِنْ إِشَارَةِ النَّصِّ؛ لِأَنَّ فِي أَلْفَاظِ النَّصِّ نِسْبَةَ الْمَوْلُودِ لِأَبِيهِ بِحَرْفِ اللَّامِ الَّذِي يُفِيدُ الِاخْتِصَاصَ ﴿وَعَلَى الْمَوْلُودِ لَهُ﴾،
+p: وَهٰذَا الِاخْتِصَاصُ هُوَ الْمُعَبَّرُ عَنْهُ فِي الْحَدِيثِ "أَنْتَ وَمَالُكَ لِأَبِيكَ" وَمِنْ لَوَازِمِ هٰذَا الِاخْتِصَاصِ ثُبُوتُ هٰذِهِ الْأَحْكَامِ، فَهِيَ أَحْكَامٌ لَازِمَةٌ لِمَعْنًى مَفْهُومٍ مِنْ عِبَارَةِ النَّصِّ وَغَيْرُ مَقْصُودَةٍ مِنْ سِيَاقِهِ، وَلِذَا كَانَ فَهْمُهَا مِنْ إِشَارَتِهِ لَا مِنْ عِبَارَتِهِ.
+t: Bunun misali Allah Teâlâ’nın şu buyruğudur: “Annelerin yiyeceği ve giyeceği, mâruf ölçüsünde, çocuk kendisinin olana aittir.” Bu nassın ibâresinden, annelerin yiyecek ve giyecek nafakasının babalara vâcip olduğu anlaşılır. Çünkü lafızlarından hemen anlaşılan ve siyakından kastedilen budur.
+t: ¶ İşaretinden ise şunlar anlaşılır: Çocuğunun nafakasının kendisine vâcip olmasında babaya kimse ortak olmaz; çünkü çocuğu başkasının değil, onundur. Baba Kureyşli, anne Kureyşli olmasa çocuk babasına bağlı olarak Kureyşli olur; çünkü çocuğu başkasının değil, onundur.
+t: ¶ Baba muhtaç olduğunda, oğlunun malından ihtiyacını karşılayacak kadarını bedelsiz mülk edinebilir; çünkü çocuğu onundur, öyleyse çocuğunun malı da onundur. Bu hükümler nassın işaretinden anlaşılmıştır. Çünkü nassın lafızlarında çocuk, ihtisas ifade eden lâm harfiyle babasına nisbet edilmiştir: “çocuk kendisinin olana”.
+t: ¶ “Sen de malın da babanındır” hadisinde ifade edilen ihtisas budur. Bu hükümlerin sabit olması bu ihtisasın lâzımlarındandır. Onlar, nassın ibâresinden anlaşılan bir mânânın lâzımı olan ve siyakından kastedilmeyen hükümlerdir; bunun için ibâresinden değil işaretinden anlaşılmışlardır.
+k: Âyet Bakara sûresindedir.[^1] Hükümlerin hepsi bir harften çıkar: Serahsî, çocuğun babaya **lâm harfiyle** nisbet edildiğini ve bu nisbetin mülke delil olduğunu söyler; “Bu köle filanındır” sözü gibi.[^2] Hadisi de aynı mânâya işaret sayar. Hadisi Ahmed b. Hanbel rivayet etmiştir.[^3]
+k: Babanın hakkı oğlun malında **hazır mülk değildir**, ihtiyaç anında mülk edinme hakkıdır. Bunun için oğul kendi malında babasının rızası olmadan tasarruf eder.[^4] Keşfü’l-esrâr bir kayıt daha getirir: Mal **aslî ihtiyaç** için alınırsa bedelsiz, başkası için alınırsa bedellidir.[^5]
+kd: Babanın nafakada tek başına kalması, Ebû Hanîfe’den gelen bir rivayette **küçük çocuk** içindir. Hasan b. Ziyâd’ın ondan rivayetinde büyük kötürüm oğulun ve bâliğ kızın nafakası, mirastaki paylarına göre baba ile anneye **üçte iki ve üçte bir** vâcip olur.[^6]
+ky: قر 2/233 | âyetin yeri
+ky: سر 1/237 | lâm harfi
+ky: حم 6608 | baba ve oğlun malı
+ky: كش 2/211 | temellük hakkı
+ky: كش 1/72 | bedelin ölçüsü
+ky: كش 2/212 | büyük çocuğun nafakası
+bs: İkinci misal: Muhacirlerin malı
+p: مِثَالٌ آخَرُ: قَوْلُهُ تَعَالَى فِي بَيَانِ مَنْ لَهُمْ نَصِيبٌ فِي الْفَيْءِ ﴿لِلْفُقَرَاءِ الْمُهَاجِرِينَ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ وَأَمْوَالِهِمْ يَبْتَغُونَ فَضْلًا مِنَ اللَّهِ وَرِضْوَانًا﴾ يُفْهَمُ مِنْ عِبَارَةِ هٰذَا النَّصِّ اسْتِحْقَاقُ هٰؤُلَاءِ الْفُقَرَاءِ الْمُهَاجِرِينَ نَصِيبًا مِنَ الْفَيْءِ،
+p: وَيُفْهَمُ مِنْ إِشَارَتِهِ أَنَّ هٰؤُلَاءِ الْمُهَاجِرِينَ زَالَ مِلْكُهُمْ عَنْ أَمْوَالِهِمُ الَّتِي تَرَكُوهَا حِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ؛ لِأَنَّ النَّصَّ عَبَّرَ عَنْهُمْ بِلَفْظِ الْفُقَرَاءِ، وَوَصْفُهُمْ بِأَنَّهُمْ فُقَرَاءُ يَسْتَلْزِمُ أَنْ لَا تَكُونَ أَمْوَالُهُمْ بَاقِيَةً عَلَى مِلْكِهِمْ، فَهٰذَا حُكْمٌ لَازِمٌ لِمَعْنَى لَفْظٍ فِي النَّصِّ، وَغَيْرُ مَقْصُودٍ مِنْ سِيَاقِ النَّصِّ.
+p: ‡ الْفَيْءُ: هُوَ مَا أَخَذَهُ الْمُسْلِمُونَ مِنْ غَيْرِ الْمُسْلِمِينَ مِنَ الْأَمْوَالِ بِغَيْرِ قِتَالٍ كَمَالِ الصُّلْحِ وَالْخَرَاجِ.
+t: Başka bir misal, Allah Teâlâ’nın, feyde payı olanları açıklarken buyurduğudur: “Yurtlarından ve mallarından çıkarılmış, Allah’tan bir lütuf ve rıza arayan fakir muhacirlerindir.” Bu nassın ibâresinden, bu fakir muhacirlerin feyden bir paya hak kazandığı anlaşılır.
+t: ¶ İşaretinden ise bu muhacirlerin, yurtlarından çıkarıldıklarında bıraktıkları mallar üzerindeki mülklerinin zâil olduğu anlaşılır. Çünkü nas onları “fakirler” lafzıyla anmıştır; fakir diye vasıflanmaları, mallarının mülklerinde kalmamış olmasını gerektirir. Bu, nastaki bir lafzın mânâsının lâzımı olan ve nassın siyakından kastedilmeyen bir hükümdür.
+t: ¶ ‡ Fey: Müslümanların gayrimüslimlerden, sulh ve haraç malı gibi, savaşmadan aldığı mallardır.
+k: Âyet Haşr sûresindedir.[^1] İşaretin dayandığı lafız “fakir”dir: Fakir hakikatte **mala mâlik olmayandır**, malından elini uzak düşüren değil. Yolda kalmış kimse, malı uzakta olsa da mülkü durduğu için zengin sayılır.[^2]
+kd: Çıkan hüküm ihtilaflıdır. Hanefîlere göre kâfirin, Müslümanın malını istilâ etmesi onun için **mülk sebebidir**; Şâşî bunun üzerine tüccarın onlardan satın almasının ve gazinin ganimet almasının hükümlerini kurar.[^3] Karşı görüş, muhacirlere **mecazen** fakir dendiğini söyler ve Hz. Peygamber’in devesinin geri alınması haberiyle istidlâl eder; Abdülazîz el-Buhârî ikisine de cevap verir.[^4]
+ky: قر 59/8 | fakir muhacirler
+ky: سر 1/236 | fakirin mânâsı
+ky: شا 101 | istilânın hükmü
+ky: كش 1/70 | mecaz iddiası
+bs: Üçüncü ve dördüncü misal
+p: مِثَالٌ: ٣: قَوْلُهُ تَعَالَى: ﴿فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِي الْأَمْرِ﴾ يُفْهَمُ مِنْهُ بِطَرِيقِ الْإِشَارَةِ إِيجَابُ إِيجَادِ طَائِفَةٍ مِنَ الْأُمَّةِ تُمَثِّلُهَا وَتُسْتَشَارُ فِي أَمْرِهَا؛ لِأَنَّ تَنْفِيذَ الْأَمْرِ وَمُشَاوَرَةَ الْأُمَّةِ يَسْتَلْزِمُ ذٰلِكَ.
+p: مِثَالٌ: ٤: قَوْلُهُ تَعَالَى: ﴿وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ إِلَّا رِجَالًا نُوحِي إِلَيْهِمْ فَاسْأَلُوا أَهْلَ الذِّكْرِ إِنْ كُنْتُمْ لَا تَعْلَمُونَ﴾ يُفْهَمُ مِنْهُ بِطَرِيقِ الْإِشَارَةِ إِيجَابُ إِيجَادِ أَهْلِ الذِّكْرِ فِي الْأُمَّةِ.
+t: Üçüncü misal, Allah Teâlâ’nın şu buyruğudur: “Onları affet, onlar için bağışlanma dile ve iş hakkında onlarla istişare et.” Bundan işaret yoluyla, ümmeti temsil eden ve onun işinde kendisiyle istişare edilen bir topluluğun meydana getirilmesinin vâcip kılındığı anlaşılır. Çünkü emri yerine getirmek ve ümmetle istişare etmek bunu gerektirir.
+t: ¶ Dördüncü misal, Allah Teâlâ’nın şu buyruğudur: “Senden önce de ancak kendilerine vahyettiğimiz erkekler gönderdik. Bilmiyorsanız zikir ehline sorun.” Bundan işaret yoluyla ümmette zikir ehlinin meydana getirilmesinin vâcip kılındığı anlaşılır.
+k: Âyetler Âl-i İmrân ve Nahl sûrelerindedir.[^1][^2] İki misalde de lâzım, **emrin yapılabilmesinden** çıkar: Danışılacak ve sorulacak kimse yoksa danışma ve sorma emri yerine gelmez.
+dk: İstişare âyetinin[^1] misalinde 12380 neşri إيجاب إيجاب diye kelimeyi iki kere yazmıştır. Dârü’l-Kalem baskısında (s. 146) إيجاب إيجاد, yani “meydana getirilmesinin vâcip kılınması”dır; metne bu alındı.
+ky: قر 3/159 | istişare emri
+ky: قر 16/43 | zikir ehline sormak
+bs: Ceza Kanunu’ndan misal
+p: مِثَالٌ مِنْ قَانُونِ الْعُقُوبَاتِ، الْمَادَّةُ: ٢٧٤: "الْمَرْأَةُ الْمُتَزَوِّجَةُ الَّتِي ثَبَتَ زِنَاهَا يُحْكَمُ عَلَيْهَا بِالْحَبْسِ مُدَّةً لَا تَزِيدُ عَنْ سَنَتَيْنِ، وَلٰكِنْ لِزَوْجِهَا أَنْ يَقِفَ تَنْفِيذَ الْحُكْمِ بِرِضَائِهِ مُعَاشَرَتَهَا".
+p: هٰذِهِ الْمَادَّةُ تَدُلُّ بِعِبَارَتِهَا عَلَى عُقُوبَةِ الزَّوْجَةِ الَّتِي ثَبَتَ زِنَاهَا، وَعَلَى أَنَّ لِلزَّوْجِ الْحَقَّ فِي وَقْفِ تَنْفِيذِ هٰذِهِ الْعُقُوبَةِ، وَتَدُلُّ بِإِشَارَتِهَا عَلَى أَنَّ زِنَا الزَّوْجَةِ لَيْسَ جِنَايَةً عَلَى الْمُجْتَمَعِ فِي نَظَرِ الشَّارِعِ الْمِصْرِيِّ، وَإِنَّمَا هُوَ جِنَايَةٌ عَلَى الزَّوْجِ،
+p: وَهٰذَا لَازِمٌ لِإِثْبَاتِ حَقِّ إِسْقَاطِ عُقُوبَتِهِ لِلزَّوْجِ، إِذْ لَوْ كَانَ جِنَايَةً عَلَى الْمُجْتَمَعِ كَالسَّرِقَةِ مَا ثَبَتَ لِأَحَدٍ حَقُّ إِسْقَاطِ عُقُوبَتِهِ.
+t: Ceza Kanunu’ndan misal, madde 274: “Zinası sabit olan evli kadının, iki yılı geçmeyen bir süre hapsine hükmedilir. Fakat kocası, onunla geçinmeye razı olmakla hükmün infazını durdurabilir.”
+t: ¶ Bu madde ibâresiyle, zinası sabit olan zevcenin cezasına ve kocanın bu cezanın infazını durdurma hakkı bulunduğuna delâlet eder. İşaretiyle ise zevcenin zinasının, Mısır kanun koyucusunun nazarında topluma karşı değil, kocaya karşı bir cinayet olduğuna delâlet eder.
+t: ¶ Bu, cezayı düşürme hakkının kocaya verilmesinin lâzımıdır. Çünkü hırsızlık gibi topluma karşı bir cinayet olsaydı cezasını düşürme hakkı kimseye sabit olmazdı.
+k: Müellif yalnız kanunun kendi mantığını çözer; bu, şer‘î hüküm değildir. Şer‘î taksimde **zina haddi** 71. ünitede sırf Allah hakkı olarak gelecektir ve onu düşürme yetkisi kimsede yoktur. Serahsî zinanın cezasını, hırsızlık ve içki cezalarıyla birlikte **hâlis Allah hakkı** olan cezalar arasında sayar.[^1]
+ky: سر 2/294 | zina haddi
+bs: Medenî Kanun’dan misal
+p: مِثَالٌ مِنَ الْقَانُونِ الْمَدَنِيِّ الْمُلْغَى، مَادَّةُ ١٥٥: يَجِبُ عَلَى الْفُرُوعِ وَأَزْوَاجِهِمْ مَا دَامَتِ الزَّوْجِيَّةُ قَائِمَةً أَنْ يُنْفِقُوا عَلَى الْأُصُولِ وَأَزْوَاجِهِمْ.
+p: وَمَادَّةُ ١٥٦، كَذٰلِكَ يَجِبُ عَلَى الْأُصُولِ الْقِيَامُ بِالنَّفَقَةِ عَلَى فُرُوعِهِمْ، وَأَزْوَاجِ الْفُرُوعِ وَالْأَزْوَاجُ أَيْضًا مُلْزَمُونَ بِالنَّفَقَةِ عَلَى بَعْضِهِمْ. وَمَادَّةُ ١٥٧: تَقْدِيرُ النَّفَقَاتِ يَكُونُ بِمُرَاعَاةِ لَوَازِمِ مَنْ تُفْرَضُ لَهُمْ وَيُسْرِ مَنْ تُفْرَضُ عَلَيْهِمْ، وَعَلَى كُلِّ حَالٍ يَلْزَمُ دَفْعُ النَّفَقَاتِ شَهْرًا بِشَهْرٍ مُقَدَّمًا.
+p: يُفْهَمُ مِنْ عِبَارَةِ كُلِّ مَادَّةٍ مِنْ هٰذِهِ الْمَوَادِّ حُكْمٌ مَوْضُوعِيٌّ مِنْ أَحْكَامِ النَّفَقَاتِ، وَيُفْهَمُ مِنْهَا بِالْإِشَارَةِ اخْتِصَاصُ الْمَحَاكِمِ الْأَهْلِيَّةِ بِالْقَضَاءِ بِهَا، لِأَنَّهُ يَلْزَمُ مِنَ النَّصِّ عَلَيْهَا فِي قَانُونِهَا وُجُوبُ تَطْبِيقِهَا،
+p: فَهٰذَا الِاخْتِصَاصُ مَعْنًى لَازِمٌ لِوُرُودِ هٰذِهِ الْمَوَادِّ فِي الْقَانُونِ، وَغَيْرُ مَقْصُودٍ مِنْ سِيَاقِ الْمَوَادِّ فَهُوَ مَفْهُومٌ بِطَرِيقِ الْإِشَارَةِ. وَكَثِيرٌ مِنَ النُّصُوصِ الْقَانُونِيَّةِ الْوَضْعِيَّةِ تَدُلُّ عِبَارَتُهَا عَلَى أَحْكَامٍ، وَتُشِيرُ إِلَى أَحْكَامٍ، وَهٰذَا مَا يُعَبِّرُ عَنْهُ رِجَالُ الْقَانُونِ بِقَوْلِهِمْ: النَّصُّ صَرِيحٌ فِي كَذَا، وَيُؤْخَذُ مِنْهُ بِطَرِيقِ الْإِشَارَةِ كَذَا.
+t: Yürürlükten kaldırılmış Medenî Kanun’dan misal, madde 155: Fürû ve onların eşleri, evlilik devam ettiği sürece usûle ve onların eşlerine nafaka vermekle yükümlüdür.
+t: ¶ Madde 156: Aynı şekilde usûl de fürûuna ve fürûun eşlerine nafaka vermekle yükümlüdür. Eşler de birbirine nafaka vermekle yükümlüdür. Madde 157: Nafakalar, kendilerine takdir edilenlerin ihtiyaçları ve üzerlerine takdir edilenlerin ödeme gücü gözetilerek takdir edilir. Her hâlde nafakalar aydan aya peşin ödenir.
+t: ¶ Bu maddelerden her birinin ibâresinden nafaka hükümlerinden maddî (esasa dair) bir hüküm anlaşılır. İşaretle ise bunlarla hükmetmenin ehlî mahkemelerin yetkisinde olduğu anlaşılır; çünkü o mahkemelerin kanununda bunlara yer verilmesinden, tatbiklerinin vâcip olması lâzım gelir.
+t: ¶ Bu yetki, bu maddelerin o kanunda yer almasının lâzımı olan bir mânâdır ve maddelerin siyakından kastedilmemiştir; öyleyse işaret yoluyla anlaşılmıştır. Beşerî kanun metinlerinden birçoğunun ibâresi bazı hükümlere delâlet eder, kendisi başka hükümlere işaret eder. Hukukçular bunu “Metin şunda sarihtir, işaret yoluyla da ondan şu çıkarılır” diye ifade ederler.
+k: Kanun misallerinde de lâzım iki çeşittir. 274. maddede lâzım, **hükmün muhtevasından**; nafaka maddelerinde ise maddelerin o mahkemelerin **kanununda bulunmasından** çıkar. Âmidî de işareti, sözün medlûlü olup söyleyenin **kastetmediği** mânâ diye ayırır; ölçü her iki misale uyar.[^1] Nafaka maddeleri 52. ünitede teâruz misali olarak yine gelecektir.
+ky: اح 3/64 | Âmidî’nin ölçüsü
+bs: İşaretle istidlâlin sınırı
+p: وَيَجِبُ الِاحْتِيَاطُ فِي الِاسْتِدْلَالِ بِطَرِيقِ الْإِشَارَةِ وَقَصْرُهُ عَلَى مَا يَكُونُ لَازِمًا لِمَعْنًى مِنْ مَعَانِي النَّصِّ لُزُومًا لَا انْفِكَاكَ لَهُ؛ لِأَنَّ هٰذَا هُوَ الَّذِي يَكُونُ النَّصُّ دَالًّا عَلَيْهِ، إِذِ الدَّالُّ عَلَى الْمَلْزُومِ دَالٌّ عَلَى لَازِمِهِ،
+p: وَأَمَّا تَحْمِيلُ النَّصِّ مَعَانِيَ بَعِيدَةً لَا تَلَازُمَ بَيْنَهَا وَبَيْنَ مَعْنًى فِيهِ بِزَعْمِ أَنَّهَا إِشَارَتُهُ، فَهٰذَا شَطَطٌ فِي فَهْمِ النُّصُوصِ، وَلَيْسَ هُوَ الْمُرَادَ بِدِلَالَةِ إِشَارَةِ النَّصِّ.
+t: İşaret yoluyla istidlâlde ihtiyatlı olmak ve onu, nassın mânâlarından birinden hiç ayrılmayacak şekilde lâzım gelene hasretmek vâciptir. Çünkü nassın delâlet ettiği budur; melzûma delâlet eden, onun lâzımına da delâlet eder.
+t: ¶ Nassa, ondaki bir mânâ ile arasında gerektirme bulunmayan uzak mânâları, onun işareti olduğu zannıyla yüklemek ise nasları anlamada haddi aşmaktır. Nassın işaretinin delâletinden murat bu değildir.
+k: Serahsî, işareti iki kısma ayırır: Bir kısmı ibâre gibi **kesin bilgi** gerektirir, bir kısmı gerektirmez; ikincisi, sözde hakikat ile mecazın ikisi de murat edilmeye ihtimalli olduğu yerdir.[^1] Hüccet olmasında ise **ihtilaf yoktur**.[^2] Şâşî’nin bu yoldaki misalleri sitede Usûlü’ş-Şâşî şerhinin 15. dersindedir.
+ky: سر 1/236 | işaretin iki kısmı
+ky: كش 1/70 | işaretin hüccet oluşu
+
+## دِلَالَةُ النَّصِّ | Birinci kaide (3): Delâletü’n-nas
+g: Nassın hükmü bazen, dili bilen herkesin hemen anlayacağı bir illetle, söylenmemiş bir vâkıaya da geçer. Ünite bu üçüncü yolu ve onun kıyastan farkını anlatır.
+bs: Delâletin tarifi
+p: ٣- دِلَالَةُ النَّصِّ: الْمُرَادُ بِمَا يُفْهَمُ مِنْ دِلَالَةِ النَّصِّ الْمَعْنَى الَّذِي يُفْهَمُ مِنْ رُوحِهِ وَمَعْقُولِهِ، فَإِذَا كَانَ النَّصُّ تَدُلُّ عِبَارَتُهُ عَلَى حُكْمٍ فِي وَاقِعَةٍ لِعِلَّةٍ بُنِيَ عَلَيْهَا هٰذَا الْحُكْمُ، وَوُجِدَتْ وَاقِعَةٌ أُخْرَى، تُسَاوِي هٰذِهِ الْوَاقِعَةَ فِي عِلَّةِ الْحُكْمِ أَوْ هِيَ أَوْلَى مِنْهَا،
+p: وَهٰذِهِ الْمُسَاوَاةُ أَوِ الْأَوْلَوِيَّةُ تَتَبَادَرُ إِلَى الْفَهْمِ بِمُجَرَّدِ فَهْمِ اللُّغَةِ مِنْ غَيْرِ حَاجَةٍ إِلَى اجْتِهَادٍ أَوْ قِيَاسٍ، فَإِنَّهُ يُفْهَمُ لُغَةً أَنَّ النَّصَّ تَنَاوَلَ الْوَاقِعَتَيْنِ، وَأَنَّ حُكْمَهُ الثَّابِتَ لِمَنْطُوقِهِ يَثْبُتُ لِمَفْهُومِهِ الْمُوَافِقِ لَهُ فِي الْعِلَّةِ، سَوَاءٌ كَانَ مُسَاوِيًا أَمْ أَوْلَى.
+t: 3. Delâletü’n-nas: Nassın delâletinden anlaşılan şeyden murat, ruhundan ve ma‘kūlünden anlaşılan mânâdır. Nassın ibâresi bir vâkıada, üzerine kurulduğu bir illetten dolayı bir hükme delâlet eder ve hükmün illetinde bu vâkıaya eşit olan veya ondan daha evlâ olan başka bir vâkıa bulunursa,
+t: ¶ bu eşitlik veya evleviyet de ictihada yahut kıyasa ihtiyaç kalmadan, yalnız dili anlamakla hemen kavranırsa, dil bakımından nassın iki vâkıayı da içine aldığı ve mantûkuna sabit olan hükmün, illette ona uygun olan mefhumuna da sabit olduğu anlaşılır; bu mefhum ister eşit ister evlâ olsun.
+k: Şâşî’nin tarifi iki kayıtlıdır: Delâlet, nassın hükmünün illeti olduğu **dil bakımından** bilinendir; **ictihad ve istinbatla** bilinen değildir.[^1] İkinci kayıt kıyası dışarıda bırakır. Hükmü de illetinin genişliği kadar geniştir.
+kd: Hanefîler buna delâletü’n-nas der, cumhur ise **mefhûmü’l-muvâfaka** veya fahve’l-hitâb der ve söylenmeyen yerde anlaşılan mefhumun bir kısmı sayar.[^2]
+ky: شا 104 | delâletin tarifi
+ky: كش 2/253 | muvâfakanın adları
+bs: Birinci misal: Öf demek
+p: مِثَالُ هٰذَا قَوْلُهُ تَعَالَى فِي شَأْنِ الْوَالِدَيْنِ: ﴿فَلَا تَقُلْ لَهُمَا أُفٍّ﴾ تَدُلُّ عِبَارَةُ هٰذَا النَّصِّ عَلَى نَهْيِ الْوَلَدِ أَنْ يَقُولَ لِوَالِدَيْهِ: "أُفٍّ"؛ وَالْعِلَّةُ فِي هٰذَا النَّهْيِ مَا فِي هٰذَا الْقَوْلِ لَهُمَا مِنْ إِيذَائِهِمَا وَإِيلَامِهِمَا،
+p: وَتُوجَدُ أَنْوَاعٌ أُخْرَى أَشَدُّ إِيذَاءً، وَإِيلَامًا مِنَ التَّأَفُّفِ كَالضَّرْبِ وَالشَّتْمِ، فَيَتَبَادَرُ إِلَى الْفَهْمِ أَنَّهَا يَتَنَاوَلُهَا النَّهْيُ، وَتَكُونُ مُحَرَّمَةً بِالنَّصِّ الَّذِي حَرَّمَ التَّأَفُّفَ؛
+p: لِأَنَّ الْمُتَبَادِرَ لُغَةً مِنَ النَّهْيِ عَنِ التَّأَفُّفِ، النَّهْيُ عَمَّا هُوَ أَكْثَرُ مِنْهُ إِيذَاءً لِلْوَالِدَيْنِ فَهُنَا الْمَفْهُومُ الْمُوَافِقُ الْمَسْكُوتُ عَنْهُ أَوْلَى بِالْحُكْمِ مِنَ الْمَنْطُوقِ.
+t: Bunun misali Allah Teâlâ’nın anne ve baba hakkındaki şu buyruğudur: “Onlara öf deme.” Bu nassın ibâresi, evlâdın anne ve babasına “öf” demesinin nehyedildiğine delâlet eder. Bu nehyin illeti, onlara bu sözü söylemede bulunan eziyet ve incitmedir.
+t: ¶ Dövmek ve sövmek gibi, öf demekten daha şiddetli eziyet ve incitme olan başka çeşitler de vardır. Nehyin onları da içine aldığı hemen anlaşılır; onlar da öf demeyi haram kılan nasla haram olur.
+t: ¶ Çünkü öf demenin nehyinden dil bakımından hemen anlaşılan, anne ve babaya ondan daha çok eziyet veren şeylerin de nehyidir. Burada, söylenmemiş olan muvâfık mefhum hükme mantûktan daha evlâdır.
+k: Âyet İsrâ sûresindedir.[^1] Lafzın iki tarafı vardır: **sureti**, bu kelimeyi söyleyerek bıkkınlık göstermek; **maksut mânâsı**, eziyet vermektir. Haramlık surete değil mânâya bağlıdır.[^2] Bunun için Debûsî, öf demeyi **ikram sayan** bir kavim bulunsa onlara bu sözün haram olmayacağını söyler.[^3] Şâşî aynı illetle babayı ücretle çalıştırmayı ve borcundan dolayı hapsettirmeyi de haram sayar.[^4]
+ky: قر 17/23 | öf demenin nehyi
+ky: كش 2/220 | suret ve mânâ
+ky: شا 108 | örfün değişmesi
+ky: شا 104 | hizmet ve hapis
+bs: İkinci misal: Yetim malı
+p: مِثَالٌ آخَرُ قَوْلُهُ تَعَالَى: ﴿إِنَّ الَّذِينَ يَأْكُلُونَ أَمْوَالَ الْيَتَامَى ظُلْمًا إِنَّمَا يَأْكُلُونَ فِي بُطُونِهِمْ نَارًا﴾. يُفْهَمُ مِنْ عِبَارَةِ هٰذَا النَّصِّ تَحْرِيمُ أَكْلِ الْأَوْصِيَاءِ أَمْوَالَ الْيَتَامَى ظُلْمًا،
+p: وَيُفْهَمُ مِنْ دِلَالَتِهِ تَحْرِيمُ أَنْ يُؤْكِلُوهَا غَيْرَهُمْ، وَتَحْرِيمُ إِحْرَاقِهَا وَتَبْدِيدِهَا وَإِتْلَافِهَا بِأَيِّ نَوْعٍ مِنْ أَنْوَاعِ الْإِتْلَافِ؛ لِأَنَّ هٰذِهِ الْأَشْيَاءَ تُسَاوِي أَكْلَهَا ظُلْمًا فِي أَنَّ كُلًّا مِنْهَا اعْتِدَاءٌ عَلَى مَالِ الْقَاصِرِ الْعَاجِزِ عَنْ دَفْعِ الِاعْتِدَاءِ،
+p: فَيَكُونُ النَّصُّ الْمُحَرِّمُ بِعِبَارَتِهِ أَكْلَ أَمْوَالِ الْيَتَامَى ظُلْمًا؛ مُحَرِّمًا إِحْرَاقَهَا وَتَبْدِيدَهَا بِطَرِيقِ الدِّلَالَةِ، وَهُنَا الْمَفْهُومُ الْمُوَافِقُ الْمَسْكُوتُ عَنْهُ مُسَاوٍ لِلْمَنْطُوقِ،
+t: Başka bir misal Allah Teâlâ’nın şu buyruğudur: “Yetimlerin mallarını haksızlıkla yiyenler karınlarına ancak ateş yerler.” Bu nassın ibâresinden, vasîlerin yetimlerin mallarını haksızlıkla yemesinin haram kılındığı anlaşılır.
+t: ¶ Delâletinden ise bu malları başkasına yedirmenin, yakmanın, saçıp savurmanın ve herhangi bir şekilde telef etmenin haram kılındığı anlaşılır. Çünkü bunların her biri, saldırıyı savmaktan âciz olan küçüğün malına saldırı olmakta, onu haksızlıkla yemeye eşittir.
+t: ¶ Böylece ibâresiyle yetimlerin mallarını haksızlıkla yemeyi haram kılan nas, delâlet yoluyla onları yakmayı ve saçıp savurmayı da haram kılmış olur. Burada, söylenmemiş olan muvâfık mefhum mantûka eşittir.
+k: Âyet Nisâ sûresindedir.[^1] Âmidî de aynı âyeti bu yolun misali verir ve malı **telef etmeyi** delâletle haram sayar.[^2]
+kd: Söylenmeyenin yalnız **evlâ** olması mı şarttır, **eşit** olması da yeter mi? Bazıları evleviyeti şart koşar; Şâfiî’nin sözünden nakledilen de budur. Gazzâlî, Râzî ve ona uyanlar ikisini de kabul eder; Zerkeşî doğrusunun bu olduğunu ve **cumhurun** sözünün zâhirinin de bunu gösterdiğini söyler.[^3] Müellifin yolu ikincisidir.
+ky: قر 4/10 | yetim malı
+ky: اح 3/67 | telefin haramlığı
+ky: بح 5/127 | evlâ ve eşit
+bs: Delâlet ile kıyasın farkı
+p: فَالْفَرْقُ بَيْنَ دِلَالَةِ النَّصِّ، وَبَيْنَ الْقِيَاسِ أَنَّ مُسَاوَاةَ الْمَفْهُومِ الْمُوَافِقِ لِمَنْطُوقِ النَّصِّ تُفْهَمُ بِمُجَرَّدِ فَهْمِ اللُّغَةِ مِنْ غَيْرِ تَوَقُّفٍ عَلَى اجْتِهَادٍ وَاسْتِنْبَاطٍ، وَأَمَّا مُسَاوَاةُ الْمَقِيسِ لِلْمَقِيسِ عَلَيْهِ فَلَا تُفْهَمُ بِمُجَرَّدِ فَهْمِ اللُّغَةِ، بَلْ لَا بُدَّ مِنِ اجْتِهَادٍ فِي اسْتِنْبَاطِ الْعِلَّةِ فِي حُكْمِ الْمَقِيسِ عَلَيْهِ، وَفِي مَعْرِفَةِ تَحَقُّقِهَا فِي الْمَقِيسِ.
+t: Delâletü’n-nas ile kıyas arasındaki fark şudur: Muvâfık mefhumun nassın mantûkuna eşitliği, ictihad ve istinbata bağlı kalmadan yalnız dili anlamakla anlaşılır. Makīsin makīsun aleyhe eşitliği ise yalnız dili anlamakla anlaşılmaz; makīsun aleyhin hükmündeki illeti istinbat etmek ve onun makīste bulunduğunu bilmek için ictihad şarttır.
+k: Serahsî farkı ribâ hadisiyle gösterir: “Buğday buğdayla misli misline” sözünde illetin **ölçü ve tartı** olduğu re’yle bulunmuştur; bunu ne lafız ne de onun dildeki mânâsı bildirir. Bu yüzden istinbat âlimlere hastır, delâletü’n-nassı ise fakih olan da olmayan da anlar.[^1]
+k: Farkın fıkıhta sonucu vardır. Hanefîlere göre **had ve kefâret** kıyasla sabit olmaz, delâletle sabit olur. Ramazanda yiyip içerek orucunu bozana kefâreti, cimâ hakkındaki hadisin delâletiyle vâcip kılarlar.[^2] Şâfiî’ye göre bunlar kıyasla da sabit olur.[^2] Bu yüzden o, yiyip içene kefâret gerektirmez; hükmü cimâa has sayar.[^3]
+ky: سر 1/241 | kıyasla fark
+ky: كش 2/221 | kefâretin delâletle sübûtu
+ky: كش 2/213 | Şâfiî’nin görüşü
+bs: Medenî Kanun’dan misal
+p: مِثَالٌ مِنَ الْقَانُونِ الْمَدَنِيِّ الْمُلْغَى: نَصَّتِ الْمَادَّةُ ٣٧٠ عَلَى أَنَّهُ "لَا يُكَلَّفُ الْمُؤَجِّرُ بِعَمَلِ أَيِّ مَرَمَّةٍ كَانَتْ إِلَّا إِذَا اشْتُرِطَ فِي الْعَقْدِ إِلْزَامُهُ بِذٰلِكَ"
+p: يُفْهَمُ مِنْ دِلَالَةِ هٰذَا النَّصِّ أَنَّهُ لَا يُكَلَّفُ الْمُؤَجِّرُ بِإِنْشَاءِ حُجْرَةٍ مَثَلًا: لِأَنَّ هٰذَا أَوْلَى مِنْ عَمَلِ الْمَرَمَّةِ فِي تَحَقُّقِ عِلَّةِ الْمَنْعِ مِنَ التَّكْلِيفِ بِهِ، وَهِيَ التَّرَاضِي عَلَى الْمَعْقُودِ عَلَيْهِ بِحَالِهِ وَقْتَ الْعَقْدِ.
+t: Yürürlükten kaldırılmış Medenî Kanun’dan misal: 370. madde şöyle der: “Kiraya veren, akitte buna mecbur tutulması şart koşulmadıkça hiçbir tamiri yapmakla yükümlü tutulmaz.”
+t: ¶ Bu metnin delâletinden, kiraya verenin meselâ bir oda yapmakla yükümlü tutulmayacağı anlaşılır. Çünkü bu, yükümlü tutmayı engelleyen illetin bulunmasında tamir yapmaktan daha evlâdır. O illet, akit konusu üzerinde, akit vaktindeki hâliyle razı olunmasıdır.
+k: Kalıp, öf misalindekiyle birdir: Az olan söylenmiş, çok olan ondan anlaşılmıştır. Âmidî bunun tersini de sayar: **Çoğun** söylenip azın anlaşılması; kendisine yüklerle altın emanet edilse geri verecek olan, bir dinarı öncelikle geri verir.[^1]
+ky: اح 3/67 | azdan çoğa, çoktan aza
+bs: Ceza Kanunu’ndan misaller
+p: مِثَالٌ مِنْ قَانُونِ الْعُقُوبَاتِ: نَصَّتِ الْمَادَّةُ ٢٧٤ عَلَى "أَنَّ الْمَرْأَةَ الْمُتَزَوِّجَةَ الَّتِي ثَبَتَ زِنَاهَا يُحْكَمُ عَلَيْهَا بِالْحَبْسِ مُدَّةً لَا تَزِيدُ عَنْ سَنَتَيْنِ، وَلٰكِنْ لِزَوْجِهَا أَنْ يَقِفَ تَنْفِيذَ هٰذَا الْحُكْمِ بِرِضَائِهِ مُعَاشَرَتَهَا لَهُ كَمَا كَانَتْ"،
+p: وَيُفْهَمُ مِنْ دِلَالَةِ هٰذَا النَّصِّ أَنَّ لِلزَّوْجِ أَنْ يَطْلُبَ وَقْفَ السَّيْرِ فِي دَعْوَى الزِّنَا قَبْلَ الْحُكْمِ فِيهَا؛ لِأَنَّ مَنْ مَلَكَ وَقْفَ تَنْفِيذِ الْحُكْمِ بَعْدَ صُدُورِهِ مَلَكَ بِالْأَوْلَى وَقْفَ إِجْرَاءَاتِ الدَّعْوَى بِشَأْنِهِ.
+p: وَنَصَّتِ الْمَادَّةُ ٢٣٧ "عَلَى أَنَّ مَنْ فَاجَأَ زَوْجَتَهُ حَالَ تَلَبُّسِهَا بِالزِّنَا وَقَتَلَهَا فِي الْحَالِ يُعَاقَبُ بِالْحَبْسِ بَدَلًا مِنَ الْعُقُوبَاتِ الْمُقَرَّرَةِ فِي الْمَادَّتَيْنِ ٢٣٤، ٢٣٦". يُفْهَمُ مِنْ دِلَالَةِ هٰذَا النَّصِّ أَنَّهُ لَوْ ضَرَبَهَا هِيَ وَمَنْ يَزْنِي بِهَا ضَرْبًا أَحْدَثَ عَاهَةً مُسْتَدِيمَةً تُعْتَبَرُ جَرِيمَةً جُنْحَةً لَا جِنَايَةً؛ لِأَنَّ هٰذَا أَوْلَى بِالْقَتْلِ مِنَ التَّخْفِيفِ.
+t: Ceza Kanunu’ndan misal: 274. madde şöyle der: “Zinası sabit olan evli kadının iki yılı geçmeyen bir süre hapsine hükmedilir. Fakat kocası, onunla eskisi gibi geçinmeye razı olmakla bu hükmün infazını durdurabilir.”
+t: ¶ Bu metnin delâletinden, kocanın hüküm verilmeden önce de zina davasının yürümesini durdurmayı isteyebileceği anlaşılır. Çünkü verildikten sonra hükmün infazını durdurmaya yetkili olan, onunla ilgili dava işlemlerini durdurmaya öncelikle yetkilidir.
+t: ¶ 237. madde de şöyle der: “Karısını zina hâlinde ansızın yakalayıp onu hemen öldüren kimse, 234 ve 236. maddelerde belirlenen cezalar yerine hapisle cezalandırılır.” Bu metnin delâletinden, onu ve onunla zina edeni kalıcı sakatlık bırakacak şekilde dövse bunun cinayet değil cünha sayılacağı anlaşılır; çünkü bu, hafifletmeye öldürmeden daha evlâdır.
+k: İki misalde yön farklıdır: 274. maddede **daha geç olan** yetkiden daha erken olan, 237. maddede **daha ağır olan** suçtan daha hafif olan anlaşılır. İkisinde de söylenmeyeni söylenene bağlayan, Âmidî’nin ölçüsüyle, sözün **maksadının** bilinmesi ve söylenmeyenin o maksada daha uygun olmasıdır.[^1]
+dk: Son cümlenin harfi harfine karşılığı “bu, öldürmeye hafifletmeden daha evlâdır” olur. Bakılan neşirlerin üçünde de böyledir (12380 s. 141, 10767 s. 149, Dârü’l-Kalem s. 149). Mânâ iki kelimenin yer değiştirdiğini gösterir; tercüme, yukarıdaki ölçüye[^1] göre yapıldı.
+ky: اح 3/67 | maksadın bilinmesi
+bs: Mahkeme kararından misal
+p: وَجَاءَ فِي حُكْمِ مَحْكَمَةِ بَنِي سُوَيْفٍ الِابْتِدَائِيَّةِ الصَّادِرِ فِي ٩ دِيسَمْبِرَ سَنَةَ ١٩٢٢ "رَقْمِ ٢١٣ ص٢٤٣، ص ٤ مَجَلَّةُ الْمُحَامَاةِ"، "إِنَّ الْعِلَّةَ الَّتِي أَدَّتْ بِالشَّارِعِ إِلَى سَنِّ قَانُونِ تَشْكِيلِ اللِّجَانِ لِتَخْفِيضِ إِيجَارِ الْأَطْيَانِ الزِّرَاعِيَّةِ
+p: إِنَّمَا هِيَ غُلُوُّ الْمُؤَجِّرِينَ فِي تَقْدِيرِ الْإِيجَارِ نَظَرًا لِارْتِفَاعِ أَسْعَارِ الْقُطْنِ، وَأَسْعَارِ سَائِرِ الْحَاصِلَاتِ مِنْ حُبُوبٍ وَغَيْرِهَا، وَمَا دَامَتْ هٰذِهِ هِيَ الْعِلَّةَ الَّتِي اقْتَضَتِ التَّخْفِيضَ فِي السَّنَةِ الَّتِي زُرِعَتْ فِيهَا الْأَطْيَانُ قُطْنًا،
+p: فَإِنَّهَا تَقْتَضِي مِنْ بَابِ أَوْلَى التَّخْفِيضَ أَيْضًا فِي السَّنَةِ الَّتِي تُزْرَعُ فِيهَا الْأَطْيَانُ قُطْنًا وَزُرِعَتْ حُبُوبًا".
+t: Benî Süveyf Asliye Mahkemesi’nin 9 Aralık 1922’de verdiği hükümde şöyle denmiştir (no. 213, s. 243, s. 4, Mecelletü’l-muhâmât): “Kanun koyucuyu, ziraat arazisinin kirasını indirmek için komisyonlar kurulması kanununu çıkarmaya götüren illet,
+t: ¶ pamuk fiyatlarının ve hububat gibi öteki mahsullerin fiyatlarının yükselmesine bakarak kiraya verenlerin kira takdirinde aşırı gitmesinden ibarettir. Arazinin pamuk ekildiği yılda indirimi gerektiren illet bu olduğuna göre,
+t: ¶ aynı illet, arazinin hem pamuk ekildiği hem hububat ekildiği yılda da indirimi öncelikle gerektirir.”
+k: Mahkeme illeti kanunun **çıkarılma sebebinden** almıştır, metnin lafzından değil. Bu yüzden misal, kıyasa en yakın duran misaldir. Bu yolun kıyas sayılıp sayılmaması eskiden beri ihtilaflıdır: Keşfü’l-esrâr onun **kıyastan önce de** var olduğunu, bunun için kıyası reddedenlerin de, Dâvûd ez-Zâhirî’den nakledilen dışında, onu delil saydığını söyler.[^1]
+ky: كش 1/74 | kıyası reddedenlerin görüşü
+bs: Delâletin öteki adları
+p: وَهٰذَا الطَّرِيقُ، أَيْ طَرِيقُ الدِّلَالَةِ، كَمَا يُسَمَّى دِلَالَةَ النَّصِّ يُسَمَّى الْقِيَاسَ الْجَلِيَّ لِظُهُورِ فَهْمِ الْمُسَاوَاةِ، أَوِ الْأَوْلَوِيَّةِ بَيْنَ الْمَنْطُوقِ وَالْمَفْهُومِ الْمُوَافِقِ لَهُ، وَيُسَمَّى حُكْمُهُ مَفْهُومَ الْمُوَافَقَةِ أَيِ الْمَفْهُومَ الَّذِي وَافَقَ الْمَنْطُوقَ فِي حُكْمِهِ بِنَاءً عَلَى مُوَافَقَتِهِ لَهُ فِي عِلَّتِهِ مُوَافَقَةً تُفْهَمُ بِمُجَرَّدِ فَهْمِ اللُّغَةِ،
+p: وَيُسَمَّى فَحْوَى الْخِطَابِ أَيْ رُوحَهُ وَمَا يُعْقَلُ مِنْهُ؛ لِأَنَّ كُلَّ نَصٍّ دَلَّ عَلَى حُكْمٍ فِي مَحَلٍّ لِعِلَّةٍ، يَدُلُّ عَلَى ثُبُوتِ هٰذَا الْحُكْمِ فِي كُلِّ مَحَلٍّ تَتَحَقَّقُ فِيهِ الْعِلَّةُ بِتَبَادُرِ الْفَهْمِ، أَوْ تَكُونُ الْعِلَّةُ أَكْثَرَ تَوَافُرًا فِيهِ.
+t: Bu yola, yani delâlet yoluna, delâletü’n-nas dendiği gibi, mantûk ile ona uygun olan mefhum arasındaki eşitlik veya evleviyetin anlaşılması açık olduğu için kıyâs-ı celî de denir. Hükmüne mefhûmü’l-muvâfaka denir; yani, yalnız dili anlamakla anlaşılan bir uygunlukla illetinde mantûka uyduğu için hükmünde de ona uyan mefhum.
+t: ¶ Fahve’l-hitâb, yani hitabın ruhu ve ondan akledilen şey de denir. Çünkü bir yerde bir illetten dolayı bir hükme delâlet eden her nas, o illetin hemen anlaşılacak şekilde bulunduğu veya daha çok bulunduğu her yerde bu hükmün sabit olduğuna delâlet eder.
+k: Âmidî, bu yola kıyâs-ı celî diyenlerin gerekçesini verir: Asıl ile fer‘i birleştiren vasıf orada **tesirle sabittir**. Kendisi lafzî delâlet görüşünü daha uygun bulur.[^1] Müellif kıyâs-ı celîyi burada ad olarak zikreder; yukarıda ise ikisini açıkça ayırmıştı. Şâşî’nin misalleri Usûlü’ş-Şâşî şerhinin 16. dersindedir.
+kd: Adların ayrılması bir görüş ayrılığını taşır. Şâfiî’nin sözünün zâhiri bu yolun **kıyas** olduğudur; Sayrafî ve Ebû İshâk eş-Şîrâzî de onu kıyâs-ı celî sayar. Şâfiîlerden Ebû Hâmid el-İsferâyînî ise onun kıyas değil **nutk** yerine geçtiğini sahih görür ve Hanefîlerin buna delâletü’n-nas dediğini söyler.[^2]
+ky: اح 3/68 | kıyâs-ı celî adı
+ky: بح 5/128 | yolun mahiyeti
+
+## اِقْتِضَاءُ النَّصِّ وَتَعَارُضُ الدِّلَالَاتِ | Birinci kaide (4): İktizâü’n-nas; delâletlerin teâruzu
+g: Dördüncü yol, sözün doğru olması için takdir edilen mânâdır. Ünite onu anlattıktan sonra dört yolu bir araya getirir ve ikisi çatışınca hangisinin öne geçtiğini misalleriyle gösterir.
+bs: İktizânın tarifi
+p: ٤- اقْتِضَاءُ النَّصِّ: الْمُرَادُ بِمَا يُفْهَمُ مِنِ اقْتِضَاءِ النَّصِّ الْمَعْنَى الَّذِي لَا يَسْتَقِيمُ الْكَلَامُ إِلَّا بِتَقْدِيرِهِ، فَصِيغَةُ النَّصِّ لَيْسَ فِيهَا لَفْظٌ يَدُلُّ عَلَيْهِ وَلٰكِنَّ صِحَّتَهَا وَاسْتِقَامَةَ مَعْنَاهَا تَقْتَضِيهِ، أَوْ صِدْقَهَا وَمُطَابَقَتَهَا لِلْوَاقِعِ تَقْتَضِيهِ.
+t: 4. İktizâü’n-nas: Nassın iktizâsından anlaşılan şeyden murat, takdir edilmedikçe sözün doğru olmadığı mânâdır. Nassın sîgasında ona delâlet eden bir lafız yoktur; fakat sîganın sıhhati ve mânâsının doğruluğu yahut doğru olması ve vâkıaya uyması onu gerektirir.
+k: Lugatte iktizâ **istemek**tir; borcunu istemeye de bu kökten “tekāzâ” denir. Istılahta sözün istediği fazlalığa **muktezâ**, bu isteğe **iktizâ** denir.[^1] Şâşî’nin tarifi: Nassın üzerine bir **ziyadedir** ki nassın mânâsı ancak onunla gerçekleşir.[^2]
+kd: Müellifin tarifi geniştir; **dil** bakımından gereken takdiri de alır. Hanefîlerin sonrakileri muktezâyı “**şer‘an** sahih olsun diye” takdir edilenle sınırlar, dil bakımından takdir edileni **mahzûf** diye ayırır.[^1] Âmidî ise iktizâyı sözün **doğruluğu** için olan ve söylenenin **sahih** olması için olan diye ikiye ayırır; müellifin iki ihtimali buna uyar.[^3]
+ky: كش 1/75 | kelimenin aslı; şer‘î kayıt
+ky: شا 109 | muktezânın tarifi
+ky: اح 3/64 | iktizânın iki kısmı
+bs: Birinci misal: Hatanın kaldırılması
+p: مِثَالُ هٰذَا قَوْلُهُ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: "رُفِعَ عَنْ أُمَّتِي الْخَطَأُ وَالنِّسْيَانُ وَمَا اسْتُكْرِهُوا عَلَيْهِ". هٰذِهِ الْعِبَارَةُ يَدُلُّ ظَاهِرُهَا عَلَى رَفْعِ الْفِعْلِ إِذَا وَقَعَ خَطَأً أَوْ نِسْيَانًا أَوْ مُكْرَهًا عَلَيْهِ، وَهٰذَا مَعْنًى غَيْرُ مُطَابِقٍ لِلْوَاقِعِ؛ لِأَنَّ الْفِعْلَ إِذَا وَقَعَ لَا يُرْفَعُ،
+p: فَصِحَّةُ مَعْنَى هٰذِهِ الْعِبَارَةِ تَقْتَضِي تَقْدِيرَ مَا تَصِحُّ بِهِ، فَيُقَدَّرُ هُنَا رُفِعَ عَنْ أُمَّتِي إِثْمُ الْخَطَأِ: فَالْإِثْمُ مَحْذُوفٌ اقْتَضَى تَقْدِيرَهُ صِحَّةُ مَعْنَى النَّصِّ، فَيُعْتَبَرُ مِنْ مَدْلُولَاتِ النَّصِّ اقْتِضَاءً.
+t: Bunun misali Resûlullah’ın (sallallahu aleyhi ve sellem) şu sözüdür: “Ümmetimden hata, unutma ve zorlandıkları şey kaldırılmıştır.” Bu ibârenin zâhiri, hatayla, unutarak veya zorlanarak meydana gelen fiilin kaldırıldığına delâlet eder. Bu ise vâkıaya uymayan bir mânâdır; çünkü fiil meydana gelince kaldırılmaz.
+t: ¶ Öyleyse bu ibârenin mânâsının doğru olması, onu doğru kılacak bir şeyin takdirini gerektirir ve burada “Ümmetimden hatanın günahı kaldırılmıştır” diye takdir edilir. Günah, hazfedilmiştir; onun takdirini nassın mânâsının doğruluğu gerektirmiştir ve iktizâ yoluyla nassın medlûllerinden sayılır.
+k: Hadisin sünen kitaplarındaki lafzı “**kaldırıldı**” değil, “Allah, ümmetimden hatayı, unutmayı ve zorlandıkları şeyi **bağışladı**” şeklindedir.[^1] “Kaldırıldı” lafzı usûl kitaplarında dolaşır; istidlâl de bu lafız üzerine kurulur.[^2]
+kd: Takdir edilen “**hüküm**” sözünün kapsamında ihtilaf vardır. Şâfiî dünya ve âhiret hükmünü birlikte takdir eder; ona göre hata edenin ve zorlananın **talâkı vâki olmaz**. Hanefîler “muktezânın umumu yoktur” der: Âhiret hükmü olan **günahın** kalktığı icmâ ile murattır, ihtiyaç bununla biter, dünya hükmü olduğu gibi kalır.[^2] Müellif yalnız günahı takdir etmiştir.
+ky: ه 2043 | hatanın bağışlanması
+ky: سر 1/251 | usûldeki lafız; muktezânın umumu
+bs: İkinci misal: Haram kılınan şey
+p: وَمِثَالُ قَوْلِهِ تَعَالَى: ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ وَبَنَاتُكُمْ....﴾ أَيْ زَوَاجُهُنَّ وَقَوْلِهِ: ﴿حُرِّمَتْ عَلَيْكُمُ الْمَيْتَةُ وَالدَّمُ وَلَحْمُ الْخِنْزِيرِ﴾ أَيْ أَكْلُهَا وَالِانْتِفَاعُ بِهَا.
+p: لِأَنَّ الذَّاتَ لَا يَتَعَلَّقُ بِهَا التَّحْرِيمُ، وَإِنَّمَا يَتَعَلَّقُ التَّحْرِيمُ بِفِعْلِ الْمُكَلَّفِ فَيُقَدَّرُ الْمُقْتَضَى فِي كُلِّ نَصٍّ بِمَا يُنَاسِبُهُ.
+t: Allah Teâlâ’nın “Anneleriniz ve kızlarınız size haram kılındı” buyruğu da misaldir; yani onlarla evlenmek. “Ölü hayvan, kan ve domuz eti size haram kılındı” buyruğu da öyledir; yani onları yemek ve onlardan faydalanmak.
+t: ¶ Çünkü haram kılma, şeyin kendisine bağlanmaz; ancak mükellefin fiiline bağlanır. Öyleyse her nasta muktezâ ona uygun olan şeyle takdir edilir.
+k: Âyetler Nisâ ve Mâide sûrelerindedir.[^1][^2] Haram kılmanın fiile bağlandığı hüküm bahsinde de geçmişti: Hüküm, Allah’ın mükelleflerin **fiillerine** ilişen hitabıdır (33. ünite).
+ky: قر 4/23 | evlenilmesi haram olanlar
+ky: قر 5/3 | yenilmesi haram olanlar
+bs: Müellifin dipnotu: Bir âyette dört yol
+p: ‡ آيَةُ الْمُحَرَّمَاتِ فِي سُورَةِ النِّسَاءِ، وَهِيَ قَوْلُهُ تَعَالَى: ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ وَبَنَاتُكُمْ وَأَخَوَاتُكُمْ وَعَمَّاتُكُمْ وَخَالَاتُكُمْ وَبَنَاتُ الْأَخِ وَبَنَاتُ الْأُخْتِ وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ.....﴾ تُفْهَمُ مِنْهَا أَحْكَامٌ شَرْعِيَّةٌ بِطُرُقِ الدِّلَالَاتِ الْأَرْبَعِ.
+p: فَتَحْرِيمُ الْأُمَّهَاتِ وَالْبَنَاتِ، وَالْأَخَوَاتِ وَالْعَمَّاتِ وَالْخَالَاتِ وَسَائِرِ الْمَذْكُورَاتِ صَرَاحَةً فِي الْآيَاتِ، يُفْهَمُ مِنْ عِبَارَةِ النَّصِّ؛ لِأَنَّهَا مَعَانٍ يَتَبَادَرُ فَهْمُهَا مِنْ أَلْفَاظِهِ، وَهِيَ الْمَقْصُودَةُ مِنْ سِيَاقِهِ.
+p: ‡ وَتَحْرِيمُ الْخَالَاتِ رَضَاعًا، وَالْعَمَّاتِ رَضَاعًا، وَالْأَبِ رَضَاعًا، يُفْهَمُ مِنْ إِشَارَةِ النَّصِّ؛ لِأَنَّ اللَّهَ سُبْحَانَهُ وَتَعَالَى سَمَّى اللَّاتِي أَرْضَعْنَ أُمَّهَاتٍ، وَيَلْزَمُ مِنْ جَعْلِ الْمُرْضِعَةِ أُمًّا لِلرَّضِيعِ أَنْ تَكُونَ أُخْتُهَا خَالَتَهُ، وَأَنْ يَكُونَ زَوْجُهَا أَبَاهُ وَأُخْتُ زَوْجِهَا عَمَّتَهُ؛ لِأَنَّ صِلَةَ الْأُمُومَةِ تَلْزَمُهَا هٰذِهِ الصِّلَاتُ.
+p: ‡ وَتَحْرِيمُ الْعَمَّاتِ وَالْخَالَاتِ يُفْهَمُ مِنْهُ تَحْرِيمُ الْجَدَّاتِ بِطَرِيقِ دِلَالَةِ النَّصِّ؛ لِأَنَّ الْجَدَّةَ أَقْرَبُ مِنَ الْعَمَّةِ، إِذِ الْعَمَّةُ تَنْتَسِبُ بِهَا، فَتَحْرِيمُ الْقَرِيبَةِ يَسْتَلْزِمُ تَحْرِيمَ الْأَقْرَبِ مِنْهَا بِالْأَوْلَى.
+p: ‡ وَقَوْلُهُ: ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ﴾ يَدُلُّ اقْتِضَاءً عَلَى مُقَدَّرٍ مَحْذُوفٍ تَقْدِيرُهُ زَوَاجُ أُمَّهَاتِكُمْ؛ لِأَنَّ إِسْنَادَ التَّحْرِيمِ إِلَى ذَاتِ الْأُمَّهَاتِ لَا يَسْتَقِيمُ، فَصِحَّةُ الْإِسْنَادِ تَقْتَضِي هٰذَا الْمُقَدَّرَ.
+p: ‡ وَكَذٰلِكَ الْمَادَّةُ ٢٤٧ مِنْ قَانُونِ الْعُقُوبَاتِ تُفْهَمُ مِنْهَا مَعَانٍ بِعِبَارَتِهَا، وَإِشَارَتِهَا وَدِلَالَتِهَا، وَقَدْ بَانَ هٰذَا مِمَّا تَقَدَّمَ. ‡ وَكَذٰلِكَ قَوْلُهُ تَعَالَى: ﴿وَعَلَى الْمَوْلُودِ لَهُ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِالْمَعْرُوفِ﴾ يَدُلُّ بِطَرِيقِ الْعِبَارَةِ عَلَى وُجُوبِ نَفَقَةِ الْوَالِدَاتِ عَلَى الْأَبِ،
+p: وَيَدُلُّ بِطَرِيقِ الْإِشَارَةِ عَلَى أَنَّ نَفَقَةَ الْوَلَدِ وَاجِبَةٌ لَهُ عَلَى أَبِيهِ خَاصَّةً، وَأَنَّ نَسَبَهُ لِأَبِيهِ خَاصَّةً، وَأَنَّ لِلْأَبِ شُبْهَةً فِي مَالِ ابْنِهِ، وَيَدُلُّ بِطَرِيقِ الدِّلَالَةِ عَلَى وُجُوبِ أَجْرِ عِلَاجِ الْوَالِدَاتِ، وَثَمَنِ أَدْوِيَتِهِنَّ؛ لِأَنَّهُنَّ أَحْوَجُ إِلَيْهِ مِنْ رِزْقِهِنَّ وَكِسْوَتِهِنَّ.
+t: ‡ Nisâ sûresindeki, evlenilmesi haram olan kadınlar âyeti, yani Allah Teâlâ’nın “Anneleriniz, kızlarınız, kız kardeşleriniz, halalarınız, teyzeleriniz, erkek kardeşin kızları, kız kardeşin kızları ve sizi emzirmiş olan anneleriniz… size haram kılındı” buyruğundan, dört delâlet yoluyla şer‘î hükümler anlaşılır.
+t: ¶ Annelerin, kızların, kız kardeşlerin, halaların, teyzelerin ve âyetlerde açıkça anılan öteki kadınların haram kılındığı nassın ibâresinden anlaşılır. Çünkü bunlar, lafızlarından hemen anlaşılan mânâlardır ve siyakından kastedilen onlardır.
+t: ¶ ‡ Süt teyzelerin, süt halaların ve süt babanın haram kılındığı nassın işaretinden anlaşılır. Çünkü Allah Teâlâ emziren kadınları anne diye adlandırmıştır. Emzirenin süt çocuğuna anne kılınmasından, kız kardeşinin onun teyzesi, kocasının babası, kocasının kız kardeşinin de halası olması lâzım gelir; çünkü annelik bağının lâzımı bu bağlardır.
+t: ¶ ‡ Halaların ve teyzelerin haram kılınmasından, delâletü’n-nas yoluyla ninelerin haram kılındığı anlaşılır. Çünkü nine haladan daha yakındır; hala ona nisbetle akraba olur. Yakın olanın haram kılınması, ondan daha yakın olanın öncelikle haram kılınmasını gerektirir.
+t: ¶ ‡ “Anneleriniz size haram kılındı” buyruğu ise iktizâ yoluyla, takdiri “annelerinizle evlenmek” olan mahzûf bir mukaddere delâlet eder. Çünkü haram kılmayı annelerin kendisine isnat etmek doğru olmaz; isnadın sahih olması bu mukadderi gerektirir.
+t: ¶ ‡ Aynı şekilde Ceza Kanunu’nun 247. maddesinden de ibâresi, işareti ve delâletiyle mânâlar anlaşılır; bu yukarıda geçenlerden belli olmuştur. ‡ Allah Teâlâ’nın “Annelerin yiyeceği ve giyeceği, mâruf ölçüsünde, çocuk kendisinin olana aittir” buyruğu da böyledir. İbâre yoluyla annelerin nafakasının babaya vâcip olduğuna,
+t: ¶ işaret yoluyla çocuğun nafakasının yalnız babasına vâcip, nesebinin yalnız babasına ait olduğuna ve babanın, oğlunun malında bir şüphesi bulunduğuna delâlet eder. Delâlet yoluyla da annelerin tedavi ücretinin ve ilaç bedelinin vâcip olduğuna delâlet eder; çünkü bunlara, yiyecek ve giyeceklerinden daha çok muhtaçtırlar.
+k: “Şüphe”den murat, oğlun malında babanın **kesin mülkü olmadan** mülke benzer bir ilgisidir. Hanefîler bunun üzerine, babanın oğlunun malı yüzünden ceza görmediğini kurar.[^1]
+dk: Dipnotun sonundaki âyet nafaka âyetidir.[^2] 12380 neşrinde (s. 143) bu dipnotun sonu bozuktur: “babasına yalnız vâciptir ve babanın, oğlunun malında bir nisbeti vardır” okunur ve neseb hükmü düşmüştür. Metin Dârü’l-Kalem baskısından (s. 151) düzeltildi. 247 numarası bakılan neşirlerde böyledir; yukarıda çözülen maddeler ise 274 ve 237 idi.
+ky: سر 1/237 | babanın şüphesi
+ky: قر 2/233 | nafaka âyeti
+bs: Vâkıfın ve efendinin sözünden misal
+p: وَمِثَالُ هٰذَا مِنْ عِبَارَاتِ الْوَاقِفِينَ قَوْلُ الْوَاقِفِينَ: جَعَلْتُ الشُّرُوطَ الْعَشَرَةَ لِمَنْ يَكُونُ نَاظِرًا عَلَى وَقْفِي، فَإِنَّ هٰذَا يَدُلُّ اقْتِضَاءً عَلَى جَعْلِهَا لِنَفْسِهِ؛ لِأَنَّهُ لَا يَمْلِكُ أَنْ يَجْعَلَهَا لِغَيْرِهِ إِلَّا إِذَا كَانَتْ لَهُ، فَثُبُوتُ الشُّرُوطِ الْعَشَرَةِ لِنَاظِرِ وَقْفِهِ بِعِبَارَةِ نَصِّهِ وَثُبُوتُهَا لِنَفْسِهِ بِاقْتِضَائِهِ.
+p: وَمِنْ هٰذَا قَوْلُ إِنْسَانٍ لِآخَرَ يَمْلِكُ عَبْدًا: "أَعْتِقْ عَبْدَكَ عَنِّي بِأَلْفٍ"، فَإِنَّ هٰذَا يَدُلُّ بِمُقْتَضَاهُ عَلَى شِرَاءِ عَبْدِهِ مِنْهُ؛ لِأَنَّهُ لَا يَنُوبُ عَنْهُ فِي عِتْقِهِ إِلَّا بَعْدَ أَنْ يَتَمَلَّكَهُ مِنْهُ بِشِرَائِهِ، فَالشِّرَاءُ ثَابِتٌ بِنَصِّ هٰذِهِ الصِّيغَةِ اقْتِضَاءً.
+t: Vâkıfların ibârelerinden misali, onların “On şartı, vakfıma nâzır olana verdim” sözüdür. Bu, iktizâ yoluyla on şartı kendisine tanıdığına delâlet eder; çünkü onlar kendisinin olmadıkça başkasına veremez. On şartın, vakfının nâzırına sabit olması nassının ibâresiyle, kendisine sabit olması iktizâsıyladır.
+t: ¶ Bir kimsenin, kölesi olan birine “Köleni benim adıma bin karşılığında âzat et” demesi de böyledir. Bu söz muktezâsıyla kölesini ondan satın aldığına delâlet eder. Çünkü köleyi satın alarak ondan mülk edinmedikçe, âzat etmekte onun nâibi olamaz. Satın alma bu sîganın nassıyla iktizâen sabittir.
+k: Köle misali eski kitapların misalidir. Şâşî sözü iki cümleye açar: “Köleni bana bine **sat**, sonra âzat etmek için **vekilim ol**.”[^1] Takdir edilen satış, âzadın **şartı** olduğu için onun şartlarıyla sabit olur; bu yüzden ayrıca **kabul** aranmaz.[^2]
+mh: On şart, vâkıfın vakfiyede kendine veya başkasına tanıdığı yetkilerdir; vakıfta değişiklik yapma, geliri artırma veya eksiltme, bir hak sahibini sokma veya çıkarma gibi. Metin bunları saymaz, yalnız iktizâya misal için anar.
+ky: شا 112 | sözün açılmışı
+ky: سر 1/249 | kabulün aranmaması
+bs: Dört yolun hülâsası
+p: وَمِنْ هٰذَا التَّفْصِيلِ يَثْبُتُ مَا قَدَّمْنَاهُ فِي الْإِجْمَالِ، وَهُوَ أَنَّ كُلَّ مَعْنًى فُهِمَ مِنَ النَّصِّ بِطَرِيقٍ مِنْ هٰذِهِ الطُّرُقِ الْأَرْبَعِ يَكُونُ مِنْ مَدْلُولَاتِ النَّصِّ، وَيَكُونُ النَّصُّ حُجَّةً عَلَيْهِ؛ لِأَنَّ الْمَعْنَى الْمَأْخُوذَ مِنْ عِبَارَتِهِ هُوَ الْمَعْنَى الْمُتَبَادِرُ مِنْ أَلْفَاظِهِ الْمَقْصُودُ مِنْ سِيَاقِهِ،
+p: وَالْمَعْنَى الْمَأْخُوذُ مِنْ إِشَارَتِهِ هُوَ الْمَعْنَى اللَّازِمُ لِمَعْنَى عِبَارَتِهِ لُزُومًا لَا يَنْفَكُّ، فَهُوَ مَدْلُولُهُ بِطَرِيقِ الِالْتِزَامِ، وَالْمَعْنَى الْمَأْخُوذُ مِنْ دِلَالَتِهِ هُوَ الْمَعْنَى الَّذِي تَدُلُّ عَلَيْهِ رُوحُهُ وَمَعْقُولُهُ، وَالْمَفْهُومُ اقْتِضَاءً هُوَ مَعْنًى ضَرُورِيٌّ اقْتَضَى تَقْدِيرَهُ صِدْقُ عِبَارَةِ النَّصِّ أَوِ اسْتِقَامَةُ مَعْنَاهُ.
+p: وَطَرِيقُ الْعِبَارَةِ أَقْوَى دِلَالَةً مِنْ طَرِيقِ الْإِشَارَةِ؛ لِأَنَّ الْأَوَّلَ يَدُلُّ عَلَى مَعْنًى مُتَبَادِرٍ فَهْمُهُ مَقْصُودٍ بِالسِّيَاقِ، وَالثَّانِيَ يَدُلُّ عَلَى مَعْنًى لَازِمٍ غَيْرِ مَقْصُودٍ بِالسِّيَاقِ، وَكُلٌّ مِنْهُمَا أَقْوَى مِنْ طَرِيقِ الدِّلَالَةِ؛ لِأَنَّ كُلًّا مِنْهُمَا مَنْطُوقُ النَّصِّ وَمَدْلُولُهُ بِصِيغَتِهِ وَأَلْفَاظِهِ،
+p: وَلٰكِنَّ طَرِيقَ الدِّلَالَةِ مَفْهُومُ النَّصِّ وَمَدْلُولُهُ بِرُوحِهِ وَمَعْقُولِهِ، وَلِهٰذَا التَّفَاوُتِ يُرَجَّحُ عِنْدَ التَّعَارُضِ الْمَفْهُومُ مِنَ الْعِبَارَةِ عَلَى الْمَفْهُومِ مِنَ الْإِشَارَةِ، وَيُرَجَّحُ الْمَفْهُومُ مِنْ أَحَدِهِمَا عَلَى الْمَفْهُومِ مِنَ الدِّلَالَةِ.
+t: Bu tafsilden, icmâlde önceden söylediğimiz şey sabit olur: Nastan bu dört yoldan biriyle anlaşılan her mânâ nassın medlûllerinden olur ve nas ona hüccettir. Çünkü ibâresinden alınan mânâ, lafızlarından hemen anlaşılan ve siyakından kastedilen mânâdır.
+t: ¶ İşaretinden alınan mânâ, ibâresinin mânâsına ayrılmaz şekilde lâzım olan mânâdır; o, iltizam yoluyla medlûlüdür. Delâletinden alınan mânâ, ruhunun ve ma‘kūlünün delâlet ettiği mânâdır. İktizâ yoluyla anlaşılan ise takdirini nassın ibâresinin doğruluğunun veya mânâsının düzgünlüğünün gerektirdiği zarûrî bir mânâdır.
+t: ¶ İbâre yolu, işaret yolundan delâletçe daha kuvvetlidir. Çünkü birincisi hemen anlaşılan ve siyakla kastedilen, ikincisi ise lâzım olan ve siyakla kastedilmeyen bir mânâya delâlet eder. İkisi de delâlet yolundan daha kuvvetlidir; çünkü ikisi de nassın mantûku, sîgası ve lafızlarıyla medlûlüdür.
+t: ¶ Delâlet yolu ise nassın mefhumu, ruhu ve ma‘kūlüyle medlûlüdür. Bu fark sebebiyle teâruzda ibâreden anlaşılan işaretten anlaşılana, ikisinden birinden anlaşılan da delâletten anlaşılana tercih edilir.
+k: İşaretin delâlete üstünlüğünü Abdülazîz el-Buhârî şöyle açıklar: İşarette hem **nazım** hem lugavî mânâ vardır, delâlette yalnız mânâ vardır. İki mânâ karşılaşıp denkleşince işaretin nazmı karşılıksız kalır ve ağır basar.[^1] Müellif iktizânın yerini söylemez; Serahsî onu teâruzda delâletin de **altına** koyar, çünkü muktezâ dil bakımından nassın gereği değildir.[^2]
+ky: كش 2/220 | nazmın ağır basması
+ky: سر 1/248 | iktizânın yeri
+bs: İbâre ile işaretin teâruzu
+p: مِثَالُ التَّعَارُضِ بَيْنَ الْمَفْهُومِ بِالْعِبَارَةِ وَالْمَفْهُومِ بِالْإِشَارَةِ مِنَ النُّصُوصِ الشَّرْعِيَّةِ قَوْلُهُ تَعَالَى: ﴿كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِي الْقَتْلَى﴾ مَعَ قَوْلِهِ سُبْحَانَهُ: ﴿وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ﴾ تَدُلُّ الْآيَةُ الْأُولَى بِعِبَارَتِهَا عَلَى وُجُوبِ الْقِصَاصِ مِنَ الْقَاتِلِ،
+p: وَتَدُلُّ الْآيَةُ الثَّانِيَةُ بِإِشَارَتِهَا عَلَى أَنَّ الْقَاتِلَ الْعَامِدَ لَا يُقْتَصُّ مِنْهُ؛ لِأَنَّ فِي اقْتِصَارِهَا عَلَى أَنَّ جَزَاءَهُ جَهَنَّمُ إِشَارَةً إِلَى هٰذَا، إِذْ يَلْزَمُ مِنْ هٰذَا الِاقْتِصَارِ فِي مَقَامِ الْبَيَانِ أَنَّهُ لَا تَجِبُ عَلَيْهِ عُقُوبَةٌ أُخْرَى، وَلٰكِنْ رُجِّحَ مَدْلُولُ الْعِبَارَةِ عَلَى مَدْلُولِ الْإِشَارَةِ وَوَجَبَ الْقِصَاصُ،
+p: وَقَوْلُهُ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: "أَقَلُّ الْحَيْضِ ثَلَاثَةُ أَيَّامٍ وَأَكْثَرُهُ عَشَرَةٌ"، مَعَ قَوْلِهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- فِي تَعْلِيلِ نُقْصَانِ الدِّينِ فِي النِّسَاءِ: "تَقْعُدُ إِحْدَاهُنَّ شَطْرَ عُمُرِهَا لَا تُصَلِّي"، فَإِنَّ الْحَدِيثَ الْأَوَّلَ يَدُلُّ بِعِبَارَتِهِ عَلَى أَنَّ أَكْثَرَ مُدَّةِ الْحَيْضِ عَشَرَةُ أَيَّامٍ،
+p: وَالْحَدِيثُ الثَّانِي يَدُلُّ بِإِشَارَتِهِ عَلَى أَنَّ أَكْثَرَ مُدَّةِ الْحَيْضِ خَمْسَةَ عَشَرَ يَوْمًا؛ لِأَنَّهُ نَصَّ عَلَى أَنَّ إِحْدَاهُنَّ تَقْعُدُ نِصْفَ عُمُرِهَا لَا تُصَلِّي، وَيَلْزَمُ مِنْ هٰذَا أَنْ تَكُونَ مُدَّةُ الْحَيْضِ نِصْفَ شَهْرٍ حَتَّى يَتَحَقَّقَ أَنَّهَا فِي نِصْفِ عُمُرِهَا لَا تُصَلِّي،
+p: فَلَمَّا تَعَارَضَ الْمَفْهُومُ مِنْ عِبَارَةِ النَّصِّ الْأَوَّلِ، وَالْمَفْهُومُ مِنْ إِشَارَةِ النَّصِّ الثَّانِي، رُجِّحَ الْمَفْهُومُ مِنَ الْعِبَارَةِ، وَهُوَ تَقْدِيرُ أَكْثَرِ مُدَّةِ الْحَيْضِ بِعَشَرَةِ أَيَّامٍ.
+t: İbâreyle anlaşılan ile işaretle anlaşılanın teâruzuna şer‘î naslardan misal, Allah Teâlâ’nın “Öldürülenler hakkında size kısas yazıldı” buyruğu ile “Kim bir mümini kasten öldürürse cezası cehennemdir” buyruğudur. Birinci âyet ibâresiyle katile kısasın vâcip olduğuna delâlet eder.
+t: ¶ İkinci âyet ise işaretiyle, kasten öldürene kısas yapılmayacağına delâlet eder. Çünkü cezasının cehennem olduğunu söylemekle yetinmesinde buna işaret vardır; açıklama makamında bununla yetinilmesinden, ona başka bir ceza vâcip olmadığı lâzım gelir. Fakat ibârenin medlûlü işaretin medlûlüne tercih edilmiş ve kısas vâcip olmuştur.
+t: ¶ Resûlullah’ın (sallallahu aleyhi ve sellem) “Hayzın en azı üç gün, en çoğu on gündür” sözü ile kadınlardaki din eksikliğini açıklarken söylediği “Onlardan biri ömrünün yarısında namaz kılmadan oturur” sözü de böyledir. Birinci hadis ibâresiyle, hayzın en uzun süresinin on gün olduğuna delâlet eder.
+t: ¶ İkinci hadis ise işaretiyle, hayzın en uzun süresinin on beş gün olduğuna delâlet eder. Çünkü onlardan birinin ömrünün yarısında namaz kılmadan oturduğunu açıkça söylemiştir; ömrünün yarısında namaz kılmadığı gerçekleşsin diye bundan, hayız süresinin yarım ay olması lâzım gelir.
+t: ¶ Birinci nassın ibâresinden anlaşılan ile ikinci nassın işaretinden anlaşılan teâruz edince ibâreden anlaşılan, yani hayzın en uzun süresinin on gün takdir edilmesi tercih edilmiştir.
+k: Âyetler Bakara ve Nisâ sûrelerindedir.[^1][^2] Hayız misali Keşfü’l-esrâr’da da vardır ve orada on beş gün görüşü **Şâfiî’ye** nisbet edilir.[^3]
+kd: Misalin iki hadisi de söz götürür. Birincisini Dârekutnî rivayet eder ve râvilerinden İbn Minhâl’e **meçhul**, Muhammed b. Ahmed b. Enes’e **zayıf** der.[^4] Beyhakî de hayzın en azı ve en çoğu hakkındaki rivayetlere zayıf der.[^5] İkincisinde Teftâzânî “şatr kelimesi yarı değil, **bir kısım** demektir” itirazını nakleder ve kelimenin hakikatte yarı mânâsında olduğu cevabını verir.[^6]
+ky: قر 2/178 | kısas âyeti
+ky: قر 4/93 | kasten öldürmenin cezası
+ky: كش 2/211 | hayız misali
+ky: قط 61 | hayzın süresi
+ky: هق 1565 | Beyhakî’nin sözü
+ky: تل 1/261 | şatr kelimesi
+bs: Medenî Kanun’dan teâruz misali
+p: مِثَالُ هٰذَا مِنَ الْقَانُونِ الْمَدَنِيِّ الْمُلْغَى مَوَادُّ النَّفَقَاتِ الْوَارِدَةُ فِي الْمَوَادِّ "١٥٥، ١٥٧، ١٥٨" تَدُلُّ بِطَرِيقِ الْإِشَارَةِ عَلَى اخْتِصَاصِ الْمَحَاكِمِ الْأَهْلِيَّةِ بِالْفَصْلِ فِي قَضَايَا هٰذِهِ النَّفَقَاتِ؛ لِأَنَّ هٰذَا يَلْزَمُ مِنَ النَّصِّ عَلَيْهَا فِي قَانُونِهَا،
+p: وَالْمَادَّةُ ١٦ مِنْ لَائِحَةِ تَرْتِيبِ الْمَحَاكِمِ الْأَهْلِيَّةِ الْمُلْغَاةِ الَّتِي جَاءَ فِيهَا أَنْ لَيْسَ لِهٰذِهِ الْمَحَاكِمِ أَنْ تَنْظُرَ فِي الْأَنْكِحَةِ، وَمَا يَتَعَلَّقُ بِهَا مِنْ قَضَايَا الْمَهْرِ وَالنَّفَقَةِ، تَدُلُّ بِطَرِيقِ الْعِبَارَةِ عَلَى عَدَمِ اخْتِصَاصِ الْمَحَاكِمِ الْوَطَنِيَّةِ بِقَضَايَا النَّفَقَةِ،
+p: فَلَمَّا تَعَارَضَ الْمَفْهُومُ بِطَرِيقِ إِشَارَةِ الْأُولَى، وَالْمَفْهُومُ بِطَرِيقِ عِبَارَةِ الثَّانِيَةِ، رُجِّحَ الْمَفْهُومُ بِطَرِيقِ الْعِبَارَةِ، فَلَا اخْتِصَاصَ لِلْمَحَاكِمِ الْوَطَنِيَّةِ بِمَوَادِّ النَّفَقَاتِ.
+t: Yürürlükten kaldırılmış Medenî Kanun’dan misali, “155, 157, 158” maddelerinde geçen nafaka maddeleridir. Bunlar işaret yoluyla, bu nafaka davalarında karar vermenin ehlî mahkemelerin yetkisinde olduğuna delâlet eder; çünkü bu, o mahkemelerin kanununda bunlara yer verilmesinden lâzım gelir.
+t: ¶ Yürürlükten kaldırılmış Ehlî Mahkemelerin Tertibi Nizamnamesi’nin 16. maddesinde ise bu mahkemelerin nikâhlara ve bunlarla ilgili mehir ve nafaka davalarına bakamayacağı söylenmiştir. Bu madde ibâre yoluyla, millî mahkemelerin nafaka davalarında yetkisiz olduğuna delâlet eder.
+t: ¶ Birincinin işareti yoluyla anlaşılan ile ikincinin ibâresi yoluyla anlaşılan teâruz edince ibâre yoluyla anlaşılan tercih edilir; millî mahkemelerin nafaka maddelerinde yetkisi yoktur.
+k: Metin aynı mahkemeleri bir yerde “ehlî”, bir yerde “vatanî” diye anar; misal, ikisi bir olunca kurulur. Kullanılan ölçü Pezdevî’nin ölçüsüdür: İbâre ile işaret hükmü vâcip kılmada eşittir, **teâruzda ibâre daha haklıdır**.[^1]
+ky: كش 2/210 | teâruzda ibâre
+bs: İşaret ile delâletin teâruzu
+p: وَمِثَالُ التَّعَارُضِ بَيْنَ الْمَفْهُومِ بِالْإِشَارَةِ وَالْمَفْهُومِ بِالدِّلَالَةِ مِنَ النُّصُوصِ الشَّرْعِيَّةِ قَوْلُهُ تَعَالَى: ﴿وَمَنْ قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُؤْمِنَةٍ﴾ يُؤْخَذُ مِنْهُ بِطَرِيقِ الدِّلَالَةِ أَنَّ مَنْ قَتَلَ مُؤْمِنًا مُتَعَمِّدًا عَلَيْهِ أَنْ يُحَرِّرَ رَقَبَةً مُؤْمِنَةً؛ لِأَنَّهُ أَوْلَى مِنَ الْقَاتِلِ خَطَأً بِهٰذَا التَّكْفِيرِ عَنْ جَرِيمَتِهِ؛
+p: لِأَنَّ تَحْرِيرَ الرَّقَبَةِ كَفَّارَةٌ لِلْقَاتِلِ عَنْ ذَنْبِهِ، وَالْعَامِدُ أَوْلَى أَنْ يُكَفِّرَ عَنْ ذَنْبِهِ مِنَ الْخَاطِئِ، وَقَوْلُهُ تَعَالَى: ﴿وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ خَالِدًا فِيهَا﴾ يُؤْخَذُ مِنْهُ بِطَرِيقِ الْإِشَارَةِ أَنَّهُ لَا يَجِبُ عَلَيْهِ تَحْرِيرُ رَقَبَةٍ؛
+p: لِأَنَّ الْآيَةَ تُشِيرُ إِلَى أَنَّهُ لَا كَفَّارَةَ لِذَنْبِهِ فِي الدُّنْيَا إِذْ جَعَلَتْ جَزَاءَهُ خُلُودَهُ فِي جَهَنَّمَ لَا غَيْرُ، فَلَمَّا تَعَارَضَا رُجِّحَتِ الْإِشَارَةُ عَلَى الدِّلَالَةِ، فَلَا يَجِبُ عَلَى الْقَاتِلِ عَمْدًا تَحْرِيرُ رَقَبَةٍ.
+t: İşaretle anlaşılan ile delâletle anlaşılanın teâruzuna şer‘î naslardan misal, Allah Teâlâ’nın “Kim bir mümini hatayla öldürürse mümin bir köle âzat etmelidir” buyruğudur. Bundan delâlet yoluyla, bir mümini kasten öldürenin de mümin bir köle âzat etmesi gerektiği çıkarılır; çünkü o, suçuna bu kefâreti vermeye hatayla öldürenden daha evlâdır.
+t: ¶ Köle âzat etmek katilin günahına kefârettir ve kasten işleyen, günahına kefâret vermeye hatayla işleyenden daha evlâdır. Allah Teâlâ’nın “Kim bir mümini kasten öldürürse cezası, içinde ebedî kalmak üzere cehennemdir” buyruğundan ise işaret yoluyla, ona köle âzat etmenin vâcip olmadığı çıkarılır.
+t: ¶ Çünkü âyet, cezasını yalnız cehennemde ebedî kalması kıldığı için, dünyada günahının kefâreti olmadığına işaret eder. İkisi teâruz edince işaret delâlete tercih edilmiştir; kasten öldürene köle âzat etmek vâcip olmaz.
+k: Hatayla öldürme âyeti de Nisâ sûresindedir.[^1] İktizâ hakkında daha geniş misaller Usûlü’ş-Şâşî şerhinin 17., cumhurun aynı yerdeki taksimi Cem‘u’l-cevâmi‘ şerhinin 48. dersindedir.
+kd: Delâletle istidlâl eden **Şâfiî’dir**; ona göre kasten öldürmede de kefâret vâciptir. Hanefîler işaretin kuvvetini “**ceza**” kelimesinden alır: Ceza, tam ve eksiksiz olana denir; kefâret de vâcip olsaydı anılan, cezanın bir parçası olurdu.[^2] Şâfiîlerden Zerkeşî, kasten öldürmede kefâreti Mâlik’in de vâcip kılmadığını nakleder ve sebebini söyler: Kasten öldürenin günahı, kefâretle örtülmeyecek kadar **büyük** olabilir.[^3]
+ky: قر 4/92 | hatayla öldürme
+ky: كش 2/220 | ceza kelimesi
+ky: بح 5/127 | Mâlik’in görüşü
+
+## فِي مَفْهُومِ الْمُخَالَفَةِ (١): الْقَاعِدَةُ وَأَنْوَاعُهُ | İkinci kaide (1): Mefhûmü’l-muhâlefe ve nevileri
+g: Hüküm bir kayıtla söylenmişse, kaydın bulunmadığı yerin hükmü ne olur? Kaide bu soruya cevap verir. Ünite mefhûmü’l-muhâlefeyi tanıtır, beş nevini sayar ve ittifakla hüccet olmayan lakab mefhumunu işler.
+bs: Kaide
+p: "النَّصُّ الشَّرْعِيُّ لَا دِلَالَةَ لَهُ عَلَى حُكْمٍ فِي مَفْهُومِ الْمُخَالَفَةِ". إِذَا دَلَّ النَّصُّ الشَّرْعِيُّ عَلَى حُكْمٍ فِي مَحَلٍّ مُقَيَّدًا بِقَيْدٍ، بِأَنْ كَانَ مَوْصُوفًا بِوَصْفٍ أَوْ مَشْرُوطًا بِشَرْطٍ أَوْ مُغَيًّا بِغَايَةٍ أَوْ مُحَدَّدًا بِعَدَدٍ،
+p: يَكُونُ حُكْمُ النَّصِّ فِي الْمَحَلِّ الَّذِي تَحَقَّقَ فِيهِ الْقَيْدُ هُوَ مَنْطُوقَ النَّصِّ، وَأَمَّا حُكْمُ الْمَحَلِّ الَّذِي انْتَفَى عَنْهُ الْقَيْدُ فَهُوَ مَفْهُومُهُ الْمُخَالِفُ.
+t: “Şer‘î nassın, mefhûmü’l-muhâlefede bir hükme delâleti yoktur.” Şer‘î nas, bir kayıtla kayıtlanmış bir yerde hükme delâlet ederse, yani o yer bir vasıfla vasıflanmış, bir şarta bağlanmış, bir gaye ile sonlandırılmış veya bir sayıyla sınırlanmış olursa,
+t: ¶ kaydın bulunduğu yerdeki hüküm nassın mantûkudur. Kaydın bulunmadığı yerin hükmü ise onun muhalif mefhumudur.
+k: Şevkânî terimi şöyle açar: Söylenmeyen, hükümde söylenene **isbat ve nefy** bakımından muhaliftir; söylenmeyene, söylenenin hükmünün **nakīzi** verilir. Buna **delîlü’l-hitâb** da denir.[^1] Nakīz, zıt değildir: “Haramdır” sözünün nakīzi “vâciptir” değil, “haram değildir”dir.
+kd: Kaide, **Hanefîlerin** görüşünü kaide diye söyler; cumhura göre ise lakab dışındaki bütün muhalefet mefhumları hüccettir.[^2] Müellif ihtilafı 54. ünitede verir, kendi vardığı neticeyi de 55. ünitede söyler; o netice bu kaidenin mutlak lafzından ayrılır.
+ky: ار 2/38 | tarifi ve öteki adı
+ky: ار 2/39 | cumhurun görüşü
+bs: Kaidenin icmâlî mânâsı
+p: وَالْمَعْنَى الْإِجْمَالِيُّ لِهٰذِهِ الْقَاعِدَةِ؛ أَنَّ النَّصَّ الشَّرْعِيَّ لَا دِلَالَةَ لَهُ عَلَى حُكْمٍ مَا فِي الْمَفْهُومِ الْمُخَالِفِ لِمَنْطُوقِهِ؛ لِأَنَّهُ لَيْسَ مِنْ مَدْلُولَاتِهِ بِطَرِيقٍ مِنْ طُرُقِ الدِّلَالَةِ الْأَرْبَعِ، بَلْ يُعْرَفُ حُكْمُ الْمَفْهُومِ الْمُخَالِفِ الْمَسْكُوتِ عَنْهُ بِأَيِّ دَلِيلٍ آخَرَ مِنَ الْأَدِلَّةِ الشَّرْعِيَّةِ الَّتِي مِنْهَا الْإِبَاحَةُ الْأَصْلِيَّةُ.
+p: فَقَوْلُهُ تَعَالَى: ﴿قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَى طَاعِمٍ يَطْعَمُهُ إِلَّا أَنْ يَكُونَ مَيْتَةً أَوْ دَمًا مَسْفُوحًا﴾ مَنْطُوقُهُ تَحْرِيمُ الدَّمِ الْمَسْفُوحِ، وَأَمَّا تَحْلِيلُ الدَّمِ غَيْرِ الْمَسْفُوحِ، فَهُوَ مَفْهُومٌ مُخَالِفٌ لِمَنْطُوقِهِ وَلَا دِلَالَةَ لِهٰذِهِ الْآيَةِ عَلَيْهِ،
+p: بَلْ يُعْرَفُ بِالْإِبَاحَةِ الْأَصْلِيَّةِ أَوْ بِأَيِّ دَلِيلٍ شَرْعِيٍّ، مِثْلِ قَوْلِ الرَّسُولِ: "أُحِلَّتْ لَكُمْ مَيْتَتَانِ وَدَمَانِ، أَمَّا الْمَيْتَتَانِ فَالسَّمَكُ وَالْجَرَادُ، وَأَمَّا الدَّمَانِ فَالْكَبِدُ وَالطِّحَالُ".
+p: وَقَوْلُهُ تَعَالَى: ﴿وَمَنْ لَمْ يَسْتَطِعْ مِنْكُمْ طَوْلًا أَنْ يَنْكِحَ الْمُحْصَنَاتِ الْمُؤْمِنَاتِ فَمِنْ مَا مَلَكَتْ أَيْمَانُكُمْ مِنْ فَتَيَاتِكُمُ الْمُؤْمِنَاتِ﴾ مَنْطُوقُهُ أَنَّ مَنْ لَمْ يَسْتَطِعْ زَوَاجَ الْحَرَائِرِ يُبَاحُ لَهُ أَنْ يَتَزَوَّجَ الْإِمَاءَ الْمُؤْمِنَاتِ،
+p: وَأَمَّا مَنِ اسْتَطَاعَ زَوَاجَ الْحَرَائِرِ، فَلَا دِلَالَةَ لِهٰذِهِ الْآيَةِ عَلَى حُكْمِهِ، وَكَذٰلِكَ الْإِمَاءُ غَيْرُ الْمُؤْمِنَاتِ لَا دِلَالَةَ لِهٰذِهِ الْآيَةِ عَلَى حُكْمٍ فِيهِنَّ.
+t: Bu kaidenin icmâlî mânâsı şudur: Şer‘î nassın, mantûkuna muhalif olan mefhumda hiçbir hükme delâleti yoktur. Çünkü bu, dört delâlet yolundan biriyle nassın medlûllerinden değildir. Söylenmemiş olan muhalif mefhumun hükmü, aslî mubahlığın da içinde bulunduğu şer‘î delillerden başka bir delille bilinir.
+t: ¶ Allah Teâlâ’nın “De ki: Bana vahyolunanda, ölü hayvan veya akıtılmış kan olmadıkça, yiyen kimseye haram kılınmış bir yiyecek bulamıyorum” buyruğunun mantûku, akıtılmış kanın haram kılınmasıdır. Akıtılmamış kanın helâl kılınması ise mantûkuna muhalif bir mefhumdur ve bu âyetin ona delâleti yoktur.
+t: ¶ O, aslî mubahlıkla veya herhangi bir şer‘î delille bilinir; Resûlullah’ın şu sözü gibi: “Size iki ölü hayvan ve iki kan helâl kılındı. İki ölü hayvan balık ve çekirgedir, iki kan karaciğer ve dalaktır.”
+t: ¶ Allah Teâlâ’nın “İçinizden, hür mümin kadınlarla evlenmeye gücü yetmeyen, sahip olduğunuz mümin câriyelerinizden alsın” buyruğunun mantûku, hür kadınlarla evlenmeye gücü yetmeyene mümin câriyelerle evlenmenin mubah olduğudur.
+t: ¶ Hür kadınlarla evlenmeye gücü yetenin hükmüne bu âyetin delâleti yoktur. Aynı şekilde mümin olmayan câriyeler hakkında da bu âyetin bir hükme delâleti yoktur.
+k: Âyetler En‘âm ve Nisâ sûrelerindedir.[^1][^2] Hadis Ahmed b. Hanbel’in Müsned’inde İbn Ömer’den rivayet edilir; orada “balık” yerine aynı mânâda başka bir kelime geçer.[^3]
+kd: İkinci âyette fark fıkha yansır. **Şâfiî** şartın yokluğunu hükmün yokluğuna delil sayar; hür kadınla evlenmeye gücü yetene câriye nikâhını bu âyetle haram görür. **Hanefîler** “gücü yetenin hükmü, bu nas hiç gelmeseydi ne olacaksa odur” der.[^4]
+ky: قر 6/145 | akıtılmış kan
+ky: قر 4/25 | câriyeyle evlenme
+ky: حم 5465 | iki ölü hayvan, iki kan
+ky: سر 1/260 | câriye nikâhı
+bs: Vasıf mefhumu
+p: أَمَّا الشَّرْحُ التَّفْصِيلِيُّ لِهٰذِهِ الْقَاعِدَةِ فَيَقْتَضِي بَيَانَ أَنْوَاعِ مَفْهُومِ الْمُخَالَفَةِ؛ لِأَنَّ هٰذَا الْمَفْهُومَ يَتَنَوَّعُ بِحَسَبِ الْقَيْدِ الَّذِي قُيِّدَ بِهِ مَنْطُوقُ النَّصِّ إِلَى خَمْسَةِ أَنْوَاعٍ:
+p: ١- مَفْهُومُ الْوَصْفِ: كَقَوْلِهِ تَعَالَى فِي بَيَانِ الْمُحَرَّمَاتِ: ﴿وَحَلَائِلُ أَبْنَائِكُمُ الَّذِينَ مِنْ أَصْلَابِكُمْ﴾ مَفْهُومُ الْمُخَالَفَةِ حَلَائِلُ الْأَبْنَاءِ الَّذِينَ لَيْسُوا مِنَ الْأَصْلَابِ كَابْنِ الِابْنِ رَضَاعًا،
+p: وَكَقَوْلِ الرَّسُولِ: "فِي السَّائِمَةِ زَكَاةٌ" مَفْهُومُ الْمُخَالَفَةِ الْمَعْلُوفَةُ الَّتِي لَيْسَتْ سَائِمَةً، وَكَقَوْلِهِ: "مَنْ بَاعَ نَخْلَةً مُؤَبَّرَةً فَثَمَرَتُهَا لِلْبَائِعِ".
+t: Bu kaidenin tafsilli şerhi, mefhûmü’l-muhâlefenin nevilerini açıklamayı gerektirir. Çünkü bu mefhum, nassın mantûkunun kendisiyle kayıtlandığı kayda göre beş neve ayrılır:
+t: ¶ 1. Vasıf mefhumu: Allah Teâlâ’nın, evlenilmesi haram olanları açıklarken “Kendi sulbünüzden olan oğullarınızın eşleri” buyurması gibi. Muhalif mefhumu, süt yoluyla oğlun oğlu gibi, sulbden olmayan oğulların eşleridir.
+t: ¶ Resûlullah’ın “Sâimede zekât vardır” sözü gibi; muhalif mefhumu, sâime olmayan, yemle beslenen hayvandır. “Kim aşılanmış bir hurma ağacı satarsa meyvesi satanındır” sözü de böyledir.
+k: Âyet Nisâ sûresindedir.[^1] Sâime, yılın çoğunda **otlayarak** beslenen hayvandır; hadisin Buhârî’deki lafzı “koyunun zekâtı, **sâimesinde**, kırka ulaşınca bir koyundur” şeklindedir.[^2] Aşılanmış hurma hadisi de ondadır; orada “alıcı şart koşmadıkça” istisnası bulunur.[^3]
+k: Usûlcülerin “vasıf”tan muradı dilcilerin sıfatından geniştir: Mânâsı ortak bir lafzı, bazı mânâlarına has kılan her **kayıttır**; yalnız şart ve gaye bunun dışındadır.[^4]
+ky: قر 4/23 | oğulların eşleri
+ky: خ 1454 | sâimenin zekâtı
+ky: خ 2716 | aşılanmış hurma
+ky: ار 2/42 | vasfın mânâsı
+bs: Gaye, şart ve sayı mefhumu
+p: ٢- مَفْهُومُ الْغَايَةِ: كَقَوْلِهِ تَعَالَى: ﴿فَإِنْ طَلَّقَهَا فَلَا تَحِلُّ لَهُ مِنْ بَعْدُ حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ﴾، مَفْهُومُ الْمُخَالَفَةِ إِذَا تَزَوَّجَتِ الْمُطَلَّقَةُ ثَلَاثًا زَوْجًا غَيْرَ مُطَلِّقِهَا، وَقَوْلِهِ تَعَالَى: ﴿وَكُلُوا وَاشْرَبُوا حَتَّى يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ﴾، مَفْهُومُ الْمُخَالَفَةِ إِذَا تَبَيَّنَ الْأَبْيَضُ مِنَ الْأَسْوَدِ مِنَ الْفَجْرِ.
+p: ٣- مَفْهُومُ الشَّرْطِ: كَقَوْلِهِ تَعَالَى: ﴿وَإِنْ كُنَّ أُولَاتِ حَمْلٍ فَأَنْفِقُوا عَلَيْهِنَّ﴾ مَفْهُومُ الْمُخَالَفَةِ إِنْ كُنَّ لَسْنَ أُولَاتِ حَمْلٍ، وَكَقَوْلِهِ تَعَالَى: ﴿فَإِنْ طِبْنَ لَكُمْ عَنْ شَيْءٍ مِنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَرِيئًا﴾ مَفْهُومُ الْمُخَالَفَةِ إِذَا لَمْ تَطِبْ نَفْسُ الزَّوْجَةِ عَنْ شَيْءٍ مِنْ مَهْرِهَا.
+p: ٤- مَفْهُومُ الْعَدَدِ: كَقَوْلِهِ تَعَالَى: ﴿فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً﴾ مَفْهُومُ الْمُخَالَفَةِ الْأَقَلُّ وَالْأَكْثَرُ مِنْ ثَمَانِينَ، وَكَقَوْلِهِ تَعَالَى: ﴿فَمَنْ لَمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ﴾ مَفْهُومُ الْمُخَالَفَةِ الْأَقَلُّ وَالْأَكْثَرُ مِنْ ثَلَاثَةٍ.
+t: 2. Gaye mefhumu: Allah Teâlâ’nın “Onu boşarsa, bundan sonra başka bir kocayla nikâhlanıncaya kadar ona helâl olmaz” buyruğu gibi. Muhalif mefhumu, üç talâkla boşanmış kadının, kendisini boşayandan başka bir kocayla evlenmesidir. “Fecrin beyaz ipliği siyah ipliğinden size belli oluncaya kadar yiyin, için” buyruğunun muhalif mefhumu da fecrin beyazının siyahından belli olmasıdır.
+t: ¶ 3. Şart mefhumu: Allah Teâlâ’nın “Hamile iseler onlara nafaka verin” buyruğu gibi. Muhalif mefhumu, hamile olmamalarıdır. “Ondan bir kısmını size gönül hoşluğuyla verirlerse onu âfiyetle yiyin” buyruğunun muhalif mefhumu da zevcenin, mehrinden bir şeyi vermeye gönlünün razı olmamasıdır.
+t: ¶ 4. Sayı mefhumu: Allah Teâlâ’nın “Onlara seksen değnek vurun” buyruğu gibi. Muhalif mefhumu, seksenden az ve çok olandır. “Bulamayan üç gün oruç tutsun” buyruğunun muhalif mefhumu da üçten az ve çok olandır.
+k: Âyetler sırayla şuralardadır: başka kocayla nikâh[^1], sahur vakti[^2], hamilenin nafakası[^3], mehirden bağış[^4], iftiranın cezası[^5] ve yemin kefâreti[^6].
+kd: Nevilerin kuvveti bir değildir. **Gaye** mefhumunu, mefhumu reddedenlerin çoğu da kabul eder; Şevkânî ona karşı çıkan olarak yalnız Hanefîlerden bir topluluğu ve Âmidî’yi anar.[^7] **Şart** mefhumunu Gazzâlî reddeder: Şart, hükmün yalnız kendisi varken bulunduğunu gösterir, yokken ne olduğunu söylemez.[^8] **Sayı** mefhumunu Şâfiî, Mâlik, Dâvûd ve Hanefîlerden Hidâye sahibi kabul eder.[^9]
+ky: قر 2/230 | üç talâk
+ky: قر 2/187 | imsak
+ky: قر 65/6 | hamilenin nafakası
+ky: قر 4/4 | mehir
+ky: قر 24/4 | seksen değnek
+ky: قر 5/89 | üç gün oruç
+ky: ار 2/45 | gaye mefhumu
+ky: مس 271 | şart mefhumu
+ky: ار 2/44 | sayı mefhumu
+bs: Lakab mefhumu
+p: ٥- مَفْهُومُ اللَّقَبِ: كَقَوْلِهِ تَعَالَى: ﴿مُحَمَّدٌ رَسُولُ اللَّهِ﴾ مَفْهُومُ الْمُخَالَفَةِ غَيْرُ مُحَمَّدٍ، وَكَقَوْلِ الرَّسُولِ: "فِي الْبُرِّ صَدَقَةٌ". مَفْهُومُ الْمُخَالَفَةِ غَيْرُ الْبُرِّ، وَكَقَوْلِهِ تَعَالَى: ﴿حُرِّمَتْ عَلَيْكُمْ أُمَّهَاتُكُمْ﴾ مَفْهُومُ الْمُخَالَفَةِ غَيْرُ الْأُمَّهَاتِ.
+p: وَقَدِ اتَّفَقَ الْأُصُولِيُّونَ عَلَى عَدَمِ الِاحْتِجَاجِ بِالنَّصِّ عَلَى مَفْهُومِ الْمُخَالَفَةِ فِي صُورَةٍ، وَعَلَى الِاحْتِجَاجِ بِهِ فِي صُورَةٍ، وَاخْتَلَفُوا فِي الِاحْتِجَاجِ بِهِ فِي صُورَةٍ.
+p: ١- فَأَمَّا مَا اتَّفَقُوا عَلَى عَدَمِ الِاحْتِجَاجِ بِالنَّصِّ عَلَى مَفْهُومِ الْمُخَالَفَةِ فِيهِ فَهُوَ مَفْهُومُ اللَّقَبِ، وَالْمُرَادُ بِاللَّقَبِ اللَّفْظُ الْجَامِدُ الَّذِي وَرَدَ فِي النَّصِّ اسْمًا وَعَلَمًا عَلَى الذَّاتِ الْمُسْنَدِ إِلَيْهَا الْحُكْمُ الْمَذْكُورُ فِيهِ،
+t: 5. Lakab mefhumu: Allah Teâlâ’nın “Muhammed Allah’ın Resûlüdür” buyruğu gibi; muhalif mefhumu Muhammed’den başkasıdır. Resûlullah’ın “Buğdayda sadaka vardır” sözünün muhalif mefhumu buğdaydan başkası, Allah Teâlâ’nın “Anneleriniz size haram kılındı” buyruğunun muhalif mefhumu annelerden başkasıdır.
+t: ¶ Usûlcüler, nassın muhalif mefhuma hüccet getirilmemesinde bir surette, getirilmesinde bir surette ittifak etmiş, bir surette de hüccet getirilip getirilmeyeceğinde ihtilaf etmişlerdir.
+t: ¶ 1. Nassın muhalif mefhumuna hüccet getirilmemesinde ittifak ettikleri suret lakab mefhumudur. Lakabdan murat, nasta anılan hükmün kendisine isnat edildiği zâta isim ve alem olarak gelmiş câmid lafızdır.
+k: Âyet Fetih sûresindedir.[^1] Buğday hadisinin Ahmed b. Hanbel’deki lafzında deve, koyun ve sığır da sırayla anılır; yani hüküm tek bir isme bağlanmış değildir.[^2] Câmid lafız, bir fiilden türememiş isimdir; “buğday” câmiddir, “otlayan” ise vasıftır.
+kd: Müellif burada **ittifak** nakleder. Usûl kitapları ihtilaf kaydeder: Bu mefhumu Şâfiîlerden **Ebû Bekir ed-Dekkāk** kabul etmiştir.[^3] Aynı görüş Ahmed b. Hanbel’in açık sözünden, Mâlik’ten ve Dâvûd’dan da nakledilir.[^4] Gazzâlî ise mefhumu kabul edenlerden tahkik ehli olan herkesin bunun **bâtıl** olduğunu ikrar ettiğini söyler.[^5]
+ky: قر 48/29 | lakab misali
+ky: حم 20577 | dört cins malda sadaka
+ky: ار 2/45 | Dekkāk’ın görüşü
+ky: ار 2/46 | öteki nakiller
+ky: مس 270 | Gazzâlî’nin sözü
+bs: Lakabın çözümü
+p: فَفِي حَدِيثِ: "فِي الْبُرِّ صَدَقَةٌ" لَفْظُ الْبُرِّ اسْمٌ لِلْحَبِّ الْمَعْلُومِ الَّذِي أُوجِبَتْ فِيهِ صَدَقَةٌ، وَفِي حَدِيثِ: "فِي الْغَنَمِ زَكَاةٌ" لَفْظُ الْغَنَمِ اسْمٌ لِلْحَيَوَانِ الْمَعْرُوفِ الَّذِي أُوجِبَتْ فِيهِ زَكَاةٌ، وَلَا يُفْهَمُ لُغَةً وَلَا شَرْعًا وَلَا عُرْفًا أَنَّ ذِكْرَ الْبُرِّ احْتِرَازٌ عَمَّا عَدَاهُ مِنَ الْحُبُوبِ،
+p: وَلَا أَنَّ ذِكْرَ الْغَنَمِ احْتِرَازٌ عَمَّا عَدَاهَا مِنَ السَّوَائِمِ، وَلَا أَنَّ إِيجَابَ صَدَقَةٍ فِي الْبُرِّ يُفْهَمُ مِنْهُ أَنْ لَا صَدَقَةَ فِي الشَّعِيرِ، وَالذُّرَةِ وَغَيْرِهِمَا مِنَ الْحُبُوبِ، وَلَا أَنَّ إِيجَابَ زَكَاةٍ فِي الْغَنَمِ يُفْهَمُ مِنْهُ أَنْ لَا زَكَاةَ فِي الْإِبِلِ وَالْبَقَرِ وَغَيْرِهِمَا،
+p: فَلِهٰذَا اتَّفَقَ الْأُصُولِيُّونَ عَلَى عَدَمِ الِاحْتِجَاجِ بِمَفْهُومِ الْمُخَالَفَةِ فِي اللَّقَبِ؛ لِأَنَّهُ لَا يُقْصَدُ بِذِكْرِهِ تَقْيِيدٌ وَلَا تَخْصِيصٌ وَلَا احْتِرَازٌ عَمَّا عَدَاهُ.
+t: “Buğdayda sadaka vardır” hadisinde buğday lafzı, kendisinde sadaka vâcip kılınmış bilinen hububatın ismidir. “Koyunda zekât vardır” hadisinde koyun lafzı, kendisinde zekât vâcip kılınmış bilinen hayvanın ismidir. Buğdayın anılmasının onun dışındaki hububattan ihtiraz olduğu ne dilce ne şer‘an ne de örfen anlaşılır.
+t: ¶ Koyunun anılmasının onun dışındaki sâimelerden ihtiraz olduğu da, buğdayda sadakanın vâcip kılınmasından arpa, darı ve öteki hububatta sadaka olmadığı da, koyunda zekâtın vâcip kılınmasından deve, sığır ve başkasında zekât olmadığı da anlaşılmaz.
+t: ¶ Bunun için usûlcüler lakabda mefhûmü’l-muhâlefeyle ihticâc edilmemesinde ittifak etmişlerdir. Çünkü onun anılmasıyla ne kayıtlama ne tahsis ne de onun dışındakinden ihtiraz kastedilir.
+k: Pezdevî bir gerekçe daha verir: Fakihler nasları **ta‘lîlin** câiz olduğunda icmâ etmiştir. İsmin anılması başkasında hükmü engelleseydi, illetle hükmü başkasına geçirmek nassa **aykırı** olur ve kıyas kapısı kapanırdı.[^1]
+ky: كش 2/255 | ta‘lîl ile lakab
+bs: Lakabda kanun ve gündelik söz
+p: وَلَا فَرْقَ فِي هٰذَا بَيْنَ النُّصُوصِ الشَّرْعِيَّةِ وَنُصُوصِ الْقَوَانِينِ الْوَضْعِيَّةِ، وَعُقُودِ النَّاسِ وَتَصَرُّفَاتِهِمْ وَسَائِرِ أَقْوَالِهِمْ، فَمُحَمَّدٌ رَسُولُ اللَّهِ لَا يُفْهَمُ مِنْهَا أَنَّ غَيْرَ مُحَمَّدٍ لَيْسَ رَسُولَ اللَّهِ، وَدَيْنُ الْمُتَوَفَّى يُؤَدَّى مِنْ تَرِكَتِهِ لَا يُفْهَمُ مِنْهُ أَنَّ غَيْرَ دَيْنِهِ كَنَفَقَةِ تَجْهِيزِهِ، وَوَصَايَاهُ النَّافِذَةِ لَا تُؤَدَّى مِنْ تَرِكَتِهِ،
+p: وَالْبَيْعُ يَنْقُلُ الْمِلْكِيَّةَ لَا يُفْهَمُ مِنْهُ أَنَّ غَيْرَ الْبَيْعِ لَا يَنْقُلُهَا، وَأَنَّ بَيْعَ الْحُقُوقِ فِي تَرِكَةِ إِنْسَانٍ عَلَى قَيْدِ الْحَيَاةِ وَلَوْ بِرِضَاهُ غَيْرُ بَاطِلٍ، وَلِهٰذَا قَالَ الشَّوْكَانِيُّ: "وَالْقَائِلُ بِمَفْهُومِ الْمُخَالَفَةِ فِي اللَّقَبِ لَا يَجِدُ حُجَّةً لُغَوِيَّةً وَلَا عَقْلِيَّةً وَلَا شَرْعِيَّةً،
+p: وَمَعْلُومٌ مِنْ لِسَانِ الْعَرَبِ أَنَّ مَنْ قَالَ: رَأَيْتُ زَيْدًا لَا يُفْهَمُ مِنْ قَوْلِهِ أَنَّهُ لَمْ يَرَ غَيْرَهُ، وَأَمَّا إِذَا دَلَّتِ الْقَرِينَةُ عَلَى الْعَمَلِ فِي جُزْئِيَّةٍ خَاصَّةٍ فَمَا ذٰلِكَ إِلَّا لِلْقَرِينَةِ".
+t: Bunda şer‘î naslar ile beşerî kanun metinleri, insanların akitleri, tasarrufları ve öteki sözleri arasında fark yoktur. “Muhammed Allah’ın Resûlüdür” sözünden, Muhammed’den başkasının Allah’ın resûlü olmadığı anlaşılmaz. “Ölenin borcu terekesinden ödenir” sözünden, teçhiz masrafı ve geçerli vasiyetleri gibi borcundan başkasının terekesinden ödenmeyeceği anlaşılmaz.
+t: ¶ “Satış mülkiyeti nakleder” sözünden, satıştan başkasının onu nakletmediği; hayatta olan bir insanın terekesindeki hakların, kendi rızasıyla da olsa satılmasının bâtıl olmadığı anlaşılmaz. Bunun için Şevkânî şöyle demiştir: “Lakabda mefhûmü’l-muhâlefeyi kabul eden, ne lugavî ne aklî ne de şer‘î bir hüccet bulur.
+t: ¶ Arap dilinden bilinmektedir ki ‘Zeyd’i gördüm’ diyenin sözünden, ondan başkasını görmediği anlaşılmaz. Karîne hususi bir cüz’îde amel edileceğine delâlet ederse bu ancak karîneden dolayıdır.”
+k: Şevkânî’nin sözü İrşâdü’l-fuhûl’dedir; müellif onu mânâsıyla aktarmıştır. Aslında cümle “onu bütünüyle veya kısmen kabul eden” diye başlar ve ihtilafın naklinden sonra gelen **neticedir**.[^1] Gazzâlî lakab mefhumunun nereye varacağını gösterir: “Îsâ Allah’ın peygamberidir” demek, başkalarının peygamberliğini **inkâr** olurdu.[^2]
+mh: Tereke misali şöyle kurulur: Kanunda “hayatta olanın terekesindeki hakların satışı, rızasıyla da olsa bâtıldır” denir. Bu hükümden “öldükten sonra satış bâtıl değildir” mânâsı çıkarılmaz; onun hükmü ayrı delille bilinir. Metindeki cümle kısadır ve bakılan neşirlerde böyledir.
+ky: ار 2/46 | sözün aslı
+ky: مس 266 | lakabın varacağı yer
+
+## فِي مَفْهُومِ الْمُخَالَفَةِ (٢): الْخِلَافُ وَأَدِلَّةُ الْجُمْهُورِ | İkinci kaide (2): Mefhûmü’l-muhâlefede ihtilaf ve cumhurun delilleri
+g: Lakabdan sonra iki suret kalır: insanların sözlerindeki mefhum ve şer‘î naslardaki mefhum. Birincisinde ittifak, ikincisinde ihtilaf nakledilir. Ünite iki tarafın görüşünü ve cumhurun iki delilini verir.
+bs: İnsanların sözlerinde mefhum
+p: ٢- وَأَمَّا مَا اتَّفَقُوا عَلَى الِاحْتِجَاجِ بِمَفْهُومِ الْمُخَالَفَةِ فِيهِ، فَهُوَ مَفْهُومُ الْوَصْفِ، أَوِ الشُّرُوطِ، أَوِ الْعَدَدِ، أَوِ الْغَايَةِ، فِي غَيْرِ النُّصُوصِ الشَّرْعِيَّةِ، أَيْ فِي عُقُودِ الْمُتَعَاقِدِينَ وَتَصَرُّفَاتِهِمْ، وَأَقْوَالِ النَّاسِ وَعِبَارَاتِ الْمُؤَلِّفِينَ وَمُصْطَلَحَاتِ الْفُقَهَاءِ،
+p: فَقَوْلُ الْوَاقِفِ: جَعَلْتُ رَيْعَ وَقْفِي مِنْ بَعْدِي لِأَقَارِبِي الْفُقَرَاءِ، مَنْطُوقُهُ ثُبُوتُ الِاسْتِحْقَاقِ لِأَقَارِبِهِ الْفُقَرَاءِ، وَمَفْهُومُ الْمُخَالَفَةِ لَهُ نَفْيُ اسْتِحْقَاقِ أَقَارِبِهِ غَيْرِ الْفُقَرَاءِ، وَنَصُّهُ حُجَّةٌ عَلَى الْحُكْمَيْنِ،
+p: وَقَوْلُ الْوَاقِفِ: جَعَلْتُ ثُمُنَ رَيْعِ وَقْفِي مِنْ بَعْدِي لِأَرْمَلَتِي إِذَا لَمْ تَتَزَوَّجْ، مَنْطُوقُهُ ثُبُوتُ الِاسْتِحْقَاقِ لِأَرْمَلَتِهِ إِذَا لَمْ تَتَزَوَّجْ، وَمَفْهُومُ الْمُخَالَفَةِ لَهُ نَفَى اسْتِحْقَاقَهَا إِذَا تَزَوَّجَتْ، وَنَصُّهُ حُجَّةٌ عَلَى الْحُكْمَيْنِ،
+p: وَهٰكَذَا كُلُّ عِبَارَةٍ مِنْ أَيِّ عَاقِدٍ أَوْ مُتَصَرِّفٍ أَوْ مُؤَلِّفٍ أَوْ أَيِّ قَائِلٍ، إِذَا قُيِّدَتْ بِوَصْفٍ أَوْ شَرْطٍ أَوْ حُدِّدَتْ بِعَدَدٍ أَوْ غَايَةٍ، تَكُونُ حُجَّةً عَلَى ثُبُوتِ الْحُكْمِ الْوَارِدِ بِهَا حَيْثُ يُوجَدُ مَا قُيِّدَتْ بِهِ، وَعَلَى نَفْيِهِ حَيْثُ يَنْتَفِي؛
+p: لِأَنَّ عُرْفَ النَّاسِ وَاصْطِلَاحَهُمْ فِي الْفَهْمِ وَالتَّعْبِيرِ عَلَى هٰذَا؛ وَلَوْ لَمْ يُفْهَمِ النَّفْيُ وَالْإِثْبَاتُ كَانَ التَّقْيِيدُ فِي عُرْفِهِمْ عَبَثًا، إِلَّا إِذَا دَلَّتْ قَرِينَةٌ عَلَى أَنَّ الْقَيْدَ لَيْسَ لِلتَّخْصِيصِ.
+t: 2. Mefhûmü’l-muhâlefeyle ihticâc edilmesinde ittifak ettikleri suret; şer‘î nasların dışında, yani âkitlerin akitlerinde ve tasarruflarında, insanların sözlerinde, müelliflerin ibârelerinde ve fakihlerin ıstılahlarında vasıf, şart, sayı veya gaye mefhumudur.
+t: ¶ Vâkıfın “Vakfımın gelirini benden sonra fakir akrabalarıma ayırdım” sözünün mantûku, fakir akrabalarının hak sahibi olmasıdır. Mefhûmü’l-muhâlefesi, fakir olmayan akrabalarının hak sahibi olmamasıdır. Vâkıfın nassı iki hükme de hüccettir.
+t: ¶ Vâkıfın “Vakfımın gelirinin sekizde birini, evlenmediği takdirde benden sonra dul kalan hanımıma ayırdım” sözünün mantûku, evlenmediği takdirde dul hanımının hak sahibi olmasıdır. Mefhûmü’l-muhâlefesi, evlenirse hakkını nefyeder. Vâkıfın nassı iki hükme de hüccettir.
+t: ¶ Herhangi bir âkidin, tasarruf sahibinin, müellifin veya konuşanın ibâresi de böyledir. Bir vasıf veya şartla kayıtlanır yahut bir sayı veya gaye ile sınırlanırsa, kaydın bulunduğu yerde ibâredeki hükmün sabit olduğuna, bulunmadığı yerde hükmün olmadığına hüccet olur.
+t: ¶ Çünkü insanların anlama ve ifade etmedeki örf ve ıstılahı bunun üzerinedir. Nefiy ve isbat anlaşılmasaydı, onların örfünde kayıtlama abes olurdu. Ancak bir karîne, kaydın tahsis için olmadığına delâlet ederse iş değişir.
+k: Bu ayrımın Hanefî usûlündeki sahibi **Serahsî**’dir. O es-Siyer şerhinde şöyle der: Mefhum şer‘in hitaplarında hüccet değildir; insanların ıstılahında ve örfünde hüccettir.[^1] Ayrımın temeli maksadın nasıl bilindiğidir: Vâkıfın muradı **örfle** bilinir, örf de kaydı ihtiraz için kullanır.
+kd: İttifak nakli bütün usûlcüleri kapsamaz. Sonraki Şâfiîlerden bir kısmı tersini söylemiştir: Mefhum Allah’ın ve Resûlü’nün sözünde hüccettir, **musanniflerin** ve başkalarının sözünde değildir.[^1]
+ky: ار 2/39 | Serahsî’nin ayrımı
+bs: Şer‘î naslarda: cumhurun görüşü
+p: ٣- وَأَمَّا الصُّورَةُ الَّتِي اخْتَلَفَ الْأُصُولِيُّونَ فِي الِاحْتِجَاجِ بِمَفْهُومِ الْمُخَالَفَةِ فِيهَا فَهِيَ مَفْهُومُ الْمُخَالَفَةِ فِي الْوَصْفِ، أَوِ الشَّرْطِ، أَوِ الْغَايَةِ أَوِ الْعَدَدِ، فِي النُّصُوصِ الشَّرْعِيَّةِ خَاصَّةً،
+p: فَذَهَبَ جُمْهُورُ الْأُصُولِيِّينَ إِلَى أَنَّ النَّصَّ الشَّرْعِيَّ الدَّالَّ عَلَى حُكْمٍ فِي وَاقِعَةٍ؛ إِذَا قُيِّدَ بِوَصْفٍ أَوْ شَرْطٍ بِشَرْطٍ أَوْ حُدِّدَ بِغَايَةٍ أَوْ عَدَدٍ، يَكُونُ حُجَّةً عَلَى ثُبُوتِ حُكْمِهِ فِي الْوَاقِعَةِ الَّتِي وَرَدَتْ فِيهِ بِالْوَصْفِ، أَوِ الشَّرْطِ أَوِ الْغَايَةِ أَوِ الْعَدَدِ الَّذِي ذُكِرَ فِيهِ،
+p: وَيَكُونُ حُجَّةً عَلَى ثُبُوتِ نَقِيضِ حُكْمِهِ فِي الْوَاقِعَةِ الَّتِي وَرَدَتْ فِيهِ إِذَا كَانَتْ عَلَى خِلَافِ الْوَصْفِ، أَوِ الشَّرْطِ، أَوِ الْغَايَةِ، أَوِ الْعَدَدِ الَّذِي ذُكِرَ فِيهِ، وَيُسَمَّى حُكْمُهُ الْأَوَّلُ مَنْطُوقَهُ، وَيُسَمَّى حُكْمُهُ الثَّانِي مَفْهُومَهُ الْمُخَالِفَ،
+p: فَالتَّحْرِيمُ لِلدَّمِ الْمَسْفُوحِ، وَالتَّحْلِيلُ لِلدَّمِ غَيْرِ الْمَسْفُوحِ، كُلٌّ مِنْهُمَا مَدْلُولُ قَوْلِهِ تَعَالَى: ﴿أَوْ دَمًا مَسْفُوحًا﴾.
+t: 3. Usûlcülerin, mefhûmü’l-muhâlefeyle ihticâcda ihtilaf ettikleri suret ise yalnız şer‘î naslarda vasıf, şart, gaye veya sayıdaki mefhûmü’l-muhâlefedir.
+t: ¶ Usûlcülerin cumhuruna göre, bir vâkıada hükme delâlet eden şer‘î nas bir vasıfla kayıtlanır, bir şarta bağlanır yahut bir gaye veya sayıyla sınırlanırsa, nasta anılan vasıf, şart, gaye veya sayıyla gelmiş olan vâkıada hükmünün sabit olduğuna hüccettir.
+t: ¶ O vâkıa nasta anılan vasfın, şartın, gayenin veya sayının hilâfına olursa, hükmünün nakīzinin sabit olduğuna da hüccettir. Birinci hükme nassın mantûku, ikinci hükme muhalif mefhumu denir.
+t: ¶ Akıtılmış kanın haram, akıtılmamış kanın helâl kılınmasının her biri Allah Teâlâ’nın “veya akıtılmış kan” buyruğunun medlûlüdür.
+k: Karâfî ihtilafın tam yerini gösterir. Kayıt yoksa hükmün de **bulunmadığında** iki taraf birleşir; ihtilaf, bu yokluğun **lafızdan** mı yoksa aslî hâlden mi anlaşıldığındadır. Reddeden “hüküm yoktur, çünkü asıl yokluktur” der; kabul eden buna lafzın delâletini de ekler.[^1] Âyet En‘âm sûresindedir.[^2]
+kd: Kabul edenler arasında Âmidî; Şâfiî, Mâlik, Ahmed b. Hanbel, Eş‘arî ve dilcilerden Ebû Ubeyd’i sayar. Reddedenler ise Ebû Hanîfe ve ashabından ibaret değildir: Kādî Ebû Bekir, İbn Süreyc, Kaffâl ve Mu‘tezile’nin çoğu da onlarladır.[^3] Gazzâlî de reddi “bizce daha uygun olan” diye anar.[^4] Yani “cumhur” burada bütün Şâfiî usûlcüler demek değildir.
+ky: تن 270 | ihtilafın yeri
+ky: قر 6/145 | akıtılmış kan
+ky: اح 3/72 | iki taraf
+ky: مس 265 | Gazzâlî’nin tercihi
+bs: Şer‘î naslarda: Hanefîlerin görüşü
+p: وَذَهَبَ الْأُصُولِيُّونَ مِنَ الْحَنَفِيَّةِ؛ إِلَى أَنَّ النَّصَّ الشَّرْعِيَّ الدَّالَّ عَلَى حُكْمٍ فِي وَاقِعَةٍ، إِذَا قُيِّدَ بِوَصْفٍ أَوْ شَرْطٍ بِشَرْطٍ، أَوْ حُدِّدَ بِغَايَةٍ أَوْ عَدَدٍ، لَا يَكُونُ حُجَّةً إِلَّا عَلَى حُكْمِهِ فِي وَاقِعَتِهِ، الَّتِي ذُكِرَتْ فِيهِ بِالْوَصْفِ أَوِ الشَّرْطِ أَوِ الْغَايَةِ أَوِ الْعَدَدِ الَّذِي ذُكِرَ فِيهِ،
+p: وَأَمَّا الْوَاقِعَةُ الَّتِي انْتَفَى عَنْهَا مَا وَرَدَ فِيهِ مِنْ قَيْدٍ، فَلَا يَكُونُ حُجَّةً عَلَى حُكْمٍ فِيهَا، بَلْ يَكُونُ النَّصُّ سَاكِتًا عَنْ بَيَانِ حُكْمِهَا، فَيُبْحَثُ عَنْ حُكْمِهَا بِأَيِّ دَلِيلٍ مِنَ الْأَدِلَّةِ الشَّرْعِيَّةِ الَّتِي مِنْهَا أَنَّ الْأَصْلَ فِي الْأَشْيَاءِ الْإِبَاحَةُ.
+t: Hanefî usûlcülere göre, bir vâkıada hükme delâlet eden şer‘î nas bir vasıfla kayıtlanır, bir şarta bağlanır yahut bir gaye veya sayıyla sınırlanırsa, ancak kendi vâkıasındaki, yani nasta o vasıf, şart, gaye veya sayıyla anılan vâkıadaki hükmüne hüccettir.
+t: ¶ Nasta gelen kaydın bulunmadığı vâkıada ise bir hükme hüccet olmaz. Nas onun hükmünü açıklamakta susmuştur. Hükmü, “eşyada aslolan mubahlıktır” kaidesinin de içinde bulunduğu şer‘î delillerden biriyle aranır.
+k: Serahsî görüşü şöyle temellendirir: Tesirli vasıf en çok **illet** gibidir. İllet bulununca hüküm sabit olur; bulunmayınca hükmün yokluğunu **gerektirmez**, çünkü aynı hüküm başka bir illetle de sabit olabilir. Vasıf da böyledir.[^1] Kaydın faydası da boşa gitmez: Müctehidler nassın illetini düşünür, hükmü nasta anılmayan yerlerde onunla isbat eder ve ictihad sevabına ererler.[^2]
+ms: Fıtır sadakası bir hadiste “Müslümanlardan her hür ve köle” diye kayıtlıdır. Şâfiî mefhumla kâfir köle için sadaka gerekmediğini söyler. Hanefîlere göre bu nas kâfir köle hakkında **susar**; onun hükmü kayıtsız olan öteki nastan alınır ve sadaka vâcip olur.[^3]
+ky: سر 1/258 | vasıf ile illet
+ky: سر 1/256 | kaydın faydası
+ky: سر 1/257 | fıtır sadakası
+bs: Cumhurun birinci delili: dilin örfü
+p: اسْتَدَلَّ الْجُمْهُورُ عَلَى مَا ذَهَبُوا إِلَيْهِ بِعِدَّةِ أَدِلَّةٍ، أَظْهَرُهَا اثْنَانِ: الْأَوَّلُ: أَنَّ الْمُتَبَادَرَ إِلَى الْفَهْمِ مِنْ أَسَالِيبِ الْعَرَبِ وَعُرْفِهِمْ فِي اسْتِعْمَالِ عِبَارَاتِهِمْ؛ أَنَّ تَقْيِيدَ الْحُكْمِ بِوَصْفٍ أَوْ شَرْطٍ، أَوْ تَحْدِيدَهُ بِغَايَةٍ أَوْ عَدَدٍ، يَدُلُّ عَلَى إِثْبَاتِ الْحُكْمِ حَيْثُ يُوجَدُ الْقَيْدُ، وَعَلَى نَفْيِهِ حَيْثُ يَنْتَفِي،
+p: فَمَنْ قَالَ: مَطْلُ الْغَنِيِّ ظُلْمٌ، يُفْهَمُ مِنْ قَوْلِهِ أَنَّ الْفَقِيرَ لَيْسَ كَذٰلِكَ، وَمَنْ قَالَ: هَبِ ابْنَكَ سَاعَةً إِذَا نَجَحَ، يُفْهَمُ مِنْهُ لَا تَهَبْهُ إِذَا لَمْ يَنْجَحْ.
+t: Cumhur görüşüne birkaç delil getirmiştir; en açıkları ikidir. Birincisi: Arapların üsluplarından ve ibârelerini kullanma örfünden akla ilk gelen, hükmün bir vasıf veya şartla kayıtlanmasının yahut bir gaye veya sayıyla sınırlanmasının, kaydın bulunduğu yerde hükmün isbatına, bulunmadığı yerde nefyine delâlet etmesidir.
+t: ¶ “Zenginin borcunu geciktirmesi zulümdür” diyenin sözünden, fakirin böyle olmadığı anlaşılır. “Başarırsa oğluna bir saat hediye et” diyenin sözünden de “başarmazsa hediye etme” mânâsı anlaşılır.
+k: Birinci misal bir hadistir.[^1] Cumhur bu delilde dilcilere dayanır: **Ebû Ubeyd** yakın mânâdaki başka bir hadisten, borcunu ödeyecek gücü bulunmayanın kınanıp cezalandırılamayacağını anlamıştır.[^2]
+kd: Reddedenler bu delile iki yoldan cevap verir. Ebû Ubeyd’in sözü Araplardan bir **nakil** değilse kendi ictihadıdır, başkasını bağlamaz; karşısında da dilci **Ahfeş**’in görüşü vardır.[^2] Emir misalinde ise yokluk mefhumdan değil **asıldan** gelir: İzin verilmemiş iş, izin sözünden önce de yasaktı; söz yalnız anılanı bundan çıkarmıştır.[^3]
+ky: خ 2287 | zenginin geciktirmesi
+ky: اح 3/73 | Ebû Ubeyd’in anlayışı
+ky: مس 268 | emir misaline cevap
+bs: Hz. Ömer’in sorusu
+p: وَلِهٰذَا لَمَّا رَأَى عُمَرُ أَنَّهُمْ يَقْصُرُونَ الصَّلَاةَ فِي السَّفَرِ، وَلَا خَوْفَ مِنْ فِتْنَةِ الْكُفَّارِ لَهُمْ، تَعَجَّبَ مِنْ هٰذَا وَسَأَلَ الرَّسُولَ: مَا بَالُنَا نَقْصُرُ الصَّلَاةَ فِي الْأَمْنِ؟ فَقَالَ الرَّسُولُ: "صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ"،
+p: وَمَنْشَأُ هٰذَا التَّعَجُّبِ أَنَّ عُمَرَ فَهِمَ مِنْ قَوْلِهِ تَعَالَى: ﴿وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا﴾ أَنَّهُمْ إِنْ لَمْ يَخَافُوا الْفِتْنَةَ لَا يَقْصُرُونَ،
+p: وَهٰذَا هُوَ مَفْهُومُ الْمُخَالَفَةِ، وَالرَّسُولُ فِي جَوَابِهِ لَمْ يُخَطِّئْهُ فِي فَهْمِهِ، وَإِنَّمَا دَلَّ عَلَى أَنَّ اللَّهَ وَسَّعَ عَلَيْهِمْ وَرَخَّصَ لَهُمْ فِي حَالِ الْأَمْنِ أَيْضًا.
+t: Bunun için Ömer, kâfirlerin fitnesinden bir korku yokken yolculukta namazı kısalttıklarını görünce buna şaşmış ve Resûlullah’a sormuştur: “Bize ne oluyor da güven içindeyken namazı kısaltıyoruz?” Resûlullah şöyle buyurmuştur: “Allah’ın size verdiği bir sadakadır, sadakasını kabul edin.”
+t: ¶ Bu şaşmanın kaynağı, Ömer’in Allah Teâlâ’nın “Yeryüzünde yolculuğa çıktığınızda, kâfirlerin size fitne çıkarmasından korkarsanız namazı kısaltmanızda size günah yoktur” buyruğundan, fitneden korkmazlarsa kısaltmayacaklarını anlamasıdır.
+t: ¶ Mefhûmü’l-muhâlefe de budur. Resûlullah cevabında onun anlayışını hatalı saymamış, yalnız Allah’ın onlara genişlik verdiğine ve güven hâlinde de ruhsat tanıdığına delâlet etmiştir.
+k: Âyet Nisâ sûresindedir.[^1] Haberin Müslim’deki lafzında soruyu Ömer’e **Ya‘lâ b. Ümeyye** sorar; Ömer “senin şaştığına ben de şaşmış, Resûlullah’a sormuştum” der ve cevabı nakleder.[^2] Âmidî’nin naklinde delil bu yüzden **iki** kişinin anlayışına dayanır.[^3]
+kd: Âmidî’nin andığı cevap şudur: Ya‘lâ ile Ömer kısaltmamayı mefhumdan değil **istishâbdan** almış olabilir; namazda asıl, tam kılınmasıdır ve âyet yalnız korku hâlini bundan çıkarmıştır.[^3]
+ky: قر 4/101 | korku şartı
+ky: م 1573 | namazın kısaltılması
+ky: اح 3/76 | delilin yönü
+bs: Cumhurun ikinci delili: kaydın hikmeti
+p: وَالثَّانِي: أَنَّ الْقُيُودَ الَّتِي تَرِدُ فِي النُّصُوصِ، لَا بُدَّ أَنْ تَكُونَ لِحِكْمَةٍ؛ لِأَنَّ الشَّارِعَ لَا يُقَيِّدُ بِوَصْفٍ أَوْ شَرْطٍ أَوْ غَايَةٍ أَوْ عَدَدٍ عَبَثًا، وَأَظْهَرُ مَا يَتَبَادَرُ إِلَى الْفَهْمِ أَنْ تَكُونَ هٰذِهِ الْحِكْمَةُ تَخْصِيصَ الْحُكْمِ بِمَا وُجِدَ فِيهِ الْقَيْدُ، وَالتَّخْصِيصُ يَقْتَضِي نَفْيَ الْحُكْمِ عَمَّا لَمْ يُوجَدْ فِيهِ الْقَيْدُ،
+p: وَلَا فَرْقَ فِي هٰذَا بَيْنَ النَّصِّ الشَّرْعِيِّ وَغَيْرِهِ مِنْ عِبَارَاتِ النَّاسِ، إِلَّا إِذَا دَلَّتْ قَرِينَةٌ عَلَى أَنَّ الْوَصْفَ أَوِ الشَّرْطَ أَوْ غَيْرَهُمَا، لَيْسَ لِلْقَيْدِ بَلْ لِغَرَضٍ آخَرَ مِثْلِ التَّفْخِيمِ، أَوِ الْمَدْحِ أَوِ الذَّمِّ أَوِ الْجَرْيِ عَلَى الْغَالِبِ، فَلَا يُحْتَجُّ بِمَفْهُومِ الْمُخَالَفَةِ لَهُ.
+t: İkincisi: Naslarda gelen kayıtların bir hikmeti olmalıdır. Çünkü Şâri‘ bir vasıf, şart, gaye veya sayıyla boş yere kayıtlamaz. Akla ilk gelen en açık hikmet, hükmün kaydın bulunduğu yere tahsisidir. Tahsis de kaydın bulunmadığı yerden hükmün nefyini gerektirir.
+t: ¶ Bunda şer‘î nas ile insanların öteki ibâreleri arasında fark yoktur. Ancak bir karîne vasfın, şartın veya başkasının kayıt için değil, tazim, övme, yerme veya çoğunlukla olana göre söyleme gibi başka bir maksat için olduğuna delâlet ederse, onun mefhûmü’l-muhâlefesiyle ihticâc edilmez.
+k: Metindeki istisna, mefhumu kabul edenlerin koştuğu **şartlardır**. Çoğunlukla olana göre söylenen kaydın mefhumu olmadığında Âmidî hepsinin ittifakını nakleder.[^1] Karâfî sebebini söyler: Çok görülen sıfat, mevsufla birlikte zihne **kendiliğinden** gelir; konuşan onu hüküm nefyetmek için anmış olmaz.[^2] Öteki şartlar Cem‘u’l-cevâmi‘ 50. dersten itibaren işlenir.
+kd: Gazzâlî bu delilin iki temele dayandığını, ikincisinin **teslim edilmediğini** söyler: Kaydın bir faydası olmalıdır, bu doğrudur; faydanın yalnız hükmü ona has kılmak olduğu doğru değildir. Kaydı getiren sebepler çoktur, bir kısmını bilmememiz onların bulunmadığını göstermez.[^3]
+ky: اح 3/100 | çoğunlukla olan
+ky: تن 272 | sebebi
+ky: مس 269 | delile cevap
+
+## فِي مَفْهُومِ الْمُخَالَفَةِ (٣): أَدِلَّةُ الْحَنَفِيَّةِ وَأَثَرُ الْخِلَافِ | İkinci kaide (3): Hanefîlerin delilleri ve ihtilafın eseri
+g: Hanefîlerin iki delili, ihtilafın iki âyetteki eseri ve müellifin vardığı netice bu ünitededir. Sonda her mefhum nevi için bir şer‘î, bir kanunî misal sıralanır.
+bs: Hanefîlerin birinci delili: delâlet kesin değildir
+p: وَاسْتَدَلَّ الْأُصُولِيُّونَ مِنَ الْحَنَفِيَّةِ عَلَى مَذْهَبِهِمْ بِعِدَّةِ أَدِلَّةٍ، أَظْهَرُهَا اثْنَانِ: الْأَوَّلُ: أَنَّهُ لَيْسَ مُطَّرِدًا فِي الْأَسَالِيبِ الْعَرَبِيَّةِ أَنَّ تَقْيِيدَ الْحُكْمِ بِوَصْفٍ أَوْ شَرْطٍ أَوْ تَحْدِيدَهُ بِغَايَةٍ أَوْ عَدَدٍ، يَدُلُّ عَلَى إِثْبَاتِ الْحُكْمِ حَيْثُ يُوجَدُ الْقَيْدُ وَعَلَى نَفْيِهِ حَيْثُ يَنْتَفِي،
+p: وَكَثِيرًا مَا تَرِدُ الْعِبَارَةُ مُقَيَّدَةً، وَيَتَرَدَّدُ السَّامِعُ فِي فَهْمِ حُكْمِ مَا انْتَفَى فِيهِ الْقَيْدُ، وَيَسْأَلُ الْمُتَكَلِّمَ عَنْهُ وَلَا يُسْتَنْكَرُ عَلَيْهِ السُّؤَالُ فَمَنْ قَالَ: إِذَا سَأَلَكَ صَبَاحًا فَاقْضِ حَاجَتَهُ، لَا يُنْكِرُ عَلَى سَامِعِهِ إِذَا اسْتَفْهَمَ عَمَّنْ سَأَلَهُ مَسَاءً،
+p: وَإِذَا كَانَتِ الدِّلَالَةُ عَلَى نَفْيِ الْحُكْمِ حَيْثُ يَنْتَفِي الْقَيْدُ غَيْرَ مَقْطُوعٍ بِهَا، فَلَا يَكُونُ النَّصُّ الشَّرْعِيُّ حُجَّةً عَلَيْهِ؛ لِأَنَّ النُّصُوصَ الشَّرْعِيَّةَ يَجِبُ الِاحْتِيَاطُ فِي الِاحْتِجَاجِ بِهَا، وَلَا تَكُونُ حُجَّةً بِمُجَرَّدِ الِاحْتِمَالِ.
+t: Hanefî usûlcüler mezheplerine birkaç delil getirmiştir; en açıkları ikidir. Birincisi: Hükmün bir vasıf veya şartla kayıtlanmasının yahut bir gaye veya sayıyla sınırlanmasının, kaydın bulunduğu yerde hükmün isbatına, bulunmadığı yerde nefyine delâlet etmesi, Arapçanın üsluplarında her zaman böyle değildir.
+t: ¶ Çoğu zaman ibâre kayıtlı gelir; işiten, kaydın bulunmadığı şeyin hükmünü anlamakta tereddüt eder, onu konuşana sorar ve bu sorusu yadırganmaz. “Senden sabahleyin isterse ihtiyacını gör” diyen, işiten akşam isteyeni sorduğunda onu yadırgamaz.
+t: ¶ Kaydın bulunmadığı yerde hükmün nefyine delâlet kesin olmayınca, şer‘î nas ona hüccet olmaz. Çünkü şer‘î naslarla ihticâcda ihtiyat vâciptir; sırf ihtimalle hüccet olmazlar.
+k: Delil Keşfü’l-esrâr’da böyle kurulur: Mantûkta soru sormak **yakışmaz**, çünkü cevap sözün içindedir. “Otlayan hayvanlarından zekât ver” diyene “yemle beslenenden de verecek miyim?” diye sormak yakışır; demek ki bu hüküm sözden **anlaşılmamıştır**.[^1]
+kd: Müellif bu delili **ihtimal** üzerine kurar: Delâlet kesin değilse hüccet olmaz. Mefhumu kabul edenler ise onu kesin değil diye bırakmaz; mefhumun kat‘î olup olamayacağı kendi aralarında ayrı bir ihtilaftır.[^2]
+ky: كش 2/257 | sorunun güzelliği
+ky: ار 2/40 | mefhumun derecesi
+bs: Hanefîlerin ikinci delili: naslardaki kayıtlar
+p: وَالثَّانِي: أَنَّ كَثِيرًا مِنَ النُّصُوصِ الشَّرْعِيَّةِ الَّتِي دَلَّتْ عَلَى أَحْكَامٍ وَقُيِّدَتْ بِقُيُودٍ، لَمْ يَنْتَفِ حُكْمُهَا حَيْثُ انْتَفَى الْقَيْدُ، بَلْ ثَبَتَ حُكْمُ النَّصِّ لِلْوَاقِعَةِ الَّتِي فِيهَا الْقَيْدُ، وَلِلْوَاقِعَةِ الَّتِي انْتَفَى عَنْهَا،
+p: فَالصَّلَاةُ فِي السَّفَرِ تُقْصَرُ إِنْ خَافَ الْمُصَلُّونَ فِتْنَةَ الَّذِينَ كَفَرُوا وَإِنْ لَمْ يَخَافُوا، مَعَ أَنَّ النَّصَّ شَرَطَ الْقَصْرَ بِهٰذَا الشَّرْطِ: ﴿إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا﴾، وَالرَّبِيبَةُ تَحْرُمُ عَلَى زَوْجِ أُمِّهَا إِذَا كَانَتْ فِي حِجْرِهِ وَإِذَا لَمْ تَكُنْ فِي حِجْرِهِ، مَعَ أَنَّ النَّصَّ قَيَّدَ التَّحْرِيمَ بِهٰذَا الْوَصْفِ: ﴿وَرَبَائِبُكُمُ اللَّاتِي فِي حُجُورِكُمْ﴾،
+p: فَالِاحْتِيَاطُ فِي فَهْمِ النَّصِّ الشَّرْعِيِّ يُوجِبُ أَنْ لَا يُحْتَجَّ بِهِ عَلَى نَفْيِ الْحُكْمِ إِذَا انْتَفَى الْقَيْدُ، وَكَثِيرٌ مِنَ النُّصُوصِ، بَعْدَ أَنْ ذَكَرَتِ الْحُكْمَ الْمُقَيَّدَ، نَصَّتْ عَلَى مَفْهُومِ الْمُخَالَفَةِ لَهُ،
+p: مِثْلُ قَوْلِهِ تَعَالَى: ﴿مِنْ نِسَائِكُمُ اللَّاتِي دَخَلْتُمْ بِهِنَّ فَإِنْ لَمْ تَكُونُوا دَخَلْتُمْ بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ﴾، وَقَوْلِهِ: ﴿وَلَا تَقْرَبُوهُنَّ حَتَّى يَطْهُرْنَ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللَّهُ﴾، وَهٰذَا دَلِيلٌ عَلَى أَنَّهُ غَيْرُ مَفْهُومٍ قَطْعًا مِنَ النَّصِّ السَّابِقِ، وَإِلَّا مَا ذَكَرَهُ ثَانِيًا.
+t: İkincisi: Hükümlere delâlet eden ve kayıtlarla kayıtlanan birçok şer‘î nassın hükmü, kayıt bulunmadığında ortadan kalkmamıştır. Nassın hükmü hem kaydın bulunduğu vâkıa hem bulunmadığı vâkıa için sabit olmuştur.
+t: ¶ Yolculukta namaz, kılanlar kâfirlerin fitnesinden korksalar da korkmasalar da kısaltılır; hâlbuki nas kısaltmayı “kâfirlerin size fitne çıkarmasından korkarsanız” şartına bağlamıştır. Üvey kız, annesinin kocasına, onun himayesinde olsa da olmasa da haramdır; hâlbuki nas haramlığı “himayenizde bulunan üvey kızlarınız” vasfıyla kayıtlamıştır.
+t: ¶ Şer‘î nassı anlamada ihtiyat, kayıt bulunmayınca hükmün nefyine onunla ihticâc edilmemesini gerektirir. Birçok nas da kayıtlı hükmü andıktan sonra onun mefhûmü’l-muhâlefesini açıkça söylemiştir;
+t: ¶ Allah Teâlâ’nın “kendileriyle birleştiğiniz kadınlarınızdan; onlarla birleşmemişseniz size günah yoktur” ve “temizleninceye kadar onlara yaklaşmayın; temizlendiklerinde Allah’ın size emrettiği yerden onlara varın” buyrukları gibi. Bu, onun önceki nastan kesin olarak anlaşılmadığına delildir; yoksa onu ikinci kez anmazdı.
+k: Âyetler Nisâ[^1][^2] ve Bakara sûrelerindedir.[^3] Serahsî aynı yolla başka âyetler sayar; meselâ hicret kaydıyla anılan dayı ve teyze kızlarının, hicret etmemiş olsalar da helâl olduğunda **ittifak** vardır.[^4]
+kd: Cumhur üvey kız âyetini kendi aleyhine saymaz: Üvey kız çoğunlukla annesinin kocasının himayesinde bulunur, kayıt **çoğunlukla olana** göredir ve böyle kaydın mefhumu zaten yoktur.[^5] Namaz âyetindeki mefhum ise sünnetteki daha kuvvetli **mantûk** karşısında bırakılmıştır; mefhumun ilk şartı, ondan üstün bir delille çatışmamasıdır.[^6]
+ky: قر 4/101 | korku şartı
+ky: قر 4/23 | üvey kız
+ky: قر 2/222 | temizlenme
+ky: سر 1/258 | kaydın nefyetmediği yer
+ky: ار 2/42 | himaye kaydı
+ky: ار 2/40 | ilk şart
+bs: İhtilafın eseri: iki kızın mirası
+p: وَيَظْهَرُ أَثَرُ هٰذَا الْخِلَافِ فِي مِثْلِ قَوْلِهِ تَعَالَى فِي تَوْرِيثِ بَنَاتِ الْمُتَوَفَّى: ﴿فَإِنْ كُنَّ نِسَاءً فَوْقَ اثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ﴾ مَعَ قَوْلِ الرَّسُولِ لِأَخِي سَعْدِ بْنِ الرَّبِيعِ: "أَعْطِ ابْنَتَيْ سَعْدٍ الثُّلُثَيْنِ وَزَوْجَهُ الثُّمُنَ وَمَا بَقِيَ فَهُوَ لَكَ"،
+p: فَعَلَى مَذْهَبِ الْجُمْهُورِ يُوجَدُ تَعَارُضٌ بَيْنَ مَفْهُومِ الْمُخَالَفَةِ لِلْآيَةِ، وَهُوَ أَنَّ الْوَاحِدَةَ وَالِاثْنَتَيْنِ لَا يَرِثْنَ الثُّلُثَيْنِ، وَبَيْنَ مَنْطُوقِ هٰذَا الْحَدِيثِ الَّذِي وَرَّثَ الْبِنْتَيْنِ الثُّلُثَيْنِ، وَيُرَجَّحُ الْمَنْطُوقُ، وَعَلَى مَذْهَبِ الْأُصُولِيِّينَ مِنَ الْحَنَفِيَّةِ لَا تَعَارُضَ؛ لِأَنَّ الْحَدِيثَ بَيَّنَ حُكْمَ وَاقِعَةٍ مَسْكُوتٍ عَنْهَا فِي آيَةِ تَوْرِيثِ الْبَنَاتِ.
+p: وَفِي مِثْلِ قَوْلِهِ تَعَالَى فِي قَصْرِ الصَّلَاةِ فِي السَّفَرِ: ﴿إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا﴾ مَعَ قَصْرِ الرَّسُولِ الصَّلَاةَ فِي السَّفَرِ حَالَ الْأَمْنِ وَعَدَمِ خَوْفِ فِتْنَةِ الَّذِينَ كَفَرُوا، فَعَلَى مَذْهَبِ الْجُمْهُورِ يُوجَدُ تَعَارُضٌ بَيْنَ مَفْهُومِ الْمُخَالَفَةِ وَمَنْطُوقِ الْحَدِيثِ، وَعَلَى مَذْهَبِ الْأُصُولِيِّينَ مِنَ الْحَنَفِيَّةِ لَا تَعَارُضَ.
+t: Bu ihtilafın eseri, Allah Teâlâ’nın ölenin kızlarını mirasçı kılan “İkiden fazla kadın iseler, bıraktığının üçte ikisi onlarındır” buyruğu ile Resûlullah’ın Sa‘d b. Rebî‘in kardeşine “Sa‘d’ın iki kızına üçte ikiyi, karısına sekizde biri ver; kalan senindir” sözü gibi yerlerde görülür.
+t: ¶ Cumhurun mezhebine göre, âyetin mefhûmü’l-muhâlefesi olan “bir ve iki kız üçte ikiyi almaz” hükmü ile iki kıza üçte ikiyi veren bu hadisin mantûku arasında teâruz vardır ve mantûk tercih edilir. Hanefî usûlcülerin mezhebine göre ise teâruz yoktur. Çünkü hadis, kızları mirasçı kılan âyetin sustuğu bir vâkıanın hükmünü açıklamıştır.
+t: ¶ Yolculukta namazı kısaltma hakkındaki “kâfirlerin size fitne çıkarmasından korkarsanız” buyruğu ile Resûlullah’ın güven hâlinde, kâfirlerin fitnesinden korkmazken yolculukta namazı kısaltması da böyledir. Cumhurun mezhebine göre mefhûmü’l-muhâlefe ile hadisin mantûku arasında teâruz vardır; Hanefî usûlcülerin mezhebine göre teâruz yoktur.
+k: Miras âyeti Nisâ sûresindedir.[^1] Hadisi Tirmizî nakleder ve “**hasen sahih**” der.[^2] İki yol aynı hükme varır; fark, hadisin âyetle ilişkisindedir. Mefhumu kabul edene göre hadis bir delâletin **önüne geçer**, reddedene göre boş kalmış yeri **doldurur**.
+tb: Aynı iki delil, iki yol
+| Soru | Cumhur | Hanefîler |
+| Âyet iki kız hakkında ne der? | Mefhumuyla “üçte iki alamazlar” der | Susar |
+| Hadisin âyetle ilişkisi | Mefhumla teâruz eder, mantûk üstün gelir | Teâruz yoktur, yeni bir hüküm bildirir |
+| Netice | İki kız üçte iki alır | İki kız üçte iki alır |
+ky: قر 4/11 | ikiden fazla kız
+ky: ت 2092 | iki kızın payı
+bs: Müellifin vardığı netice
+p: وَالَّذِي نَسْتَخْلِصُهُ مِنَ الْمُقَارَنَةِ، وَالْمُقَابَلَةِ بَيْنَ أَدِلَّةِ الطَّرَفَيْنِ أَنَّ النَّصَّ الشَّرْعِيَّ حُجَّةٌ عَلَى مَفْهُومِ الْمُخَالَفَةِ لِلْوَصْفِ أَوِ الشَّرْطِ أَوِ الْغَايَةِ أَوِ الْعَدَدِ،
+p: وَلٰكِنْ بَعْدَ الْبَحْثِ وَإِمْعَانِ النَّظَرِ وَالتَّحَقُّقِ مِنْ أَنَّ الْقَيْدَ الْوَارِدَ فِي النَّصِّ، إِنَّمَا وَرَدَ لِلتَّخْصِيصِ وَالِاحْتِرَازِ بِهِ عَمَّا عَدَاهُ، وَلَمْ يَرِدْ لِحِكْمَةٍ أُخْرَى، وَلَمْ يُعَارَضْ هٰذَا الْمَفْهُومُ بِمَنْطُوقِ نَصٍّ آخَرَ.
+p: وَأَمَّا إِذَا دَلَّتِ الْقَرِينَةُ عَلَى أَنَّ الْقَيْدَ لَيْسَ لِلتَّخْصِيصِ وَلَا لِلِاحْتِرَازِ، بَلْ وَرَدَ جَرْيًا عَلَى الْغَالِبِ مِثْلُ: ﴿وَرَبَائِبُكُمُ اللَّاتِي فِي حُجُورِكُمْ﴾، أَوْ لِمُجَرَّدِ تَفْخِيمِ الْأَمْرِ مِثْلُ قَوْلِ الرَّسُولِ: "لَا يَحِلُّ لِامْرَأَةٍ تُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ أَنْ تُحِدَّ فَوْقَ ثَلَاثٍ إِلَّا عَلَى زَوْجٍ"،
+p: أَوْ لِأَيَّةِ حِكْمَةٍ أُخْرَى يَدُلُّ عَلَيْهَا سِيَاقُ النَّصِّ أَوْ حِكْمَةُ التَّشْرِيعِ، فَلَا يَكُونُ النَّصُّ حُجَّةً عَلَى مَفْهُومِ الْمُخَالَفَةِ فِيهِ.
+t: İki tarafın delillerini mukayese edip karşılaştırmaktan çıkardığımız netice şudur: Şer‘î nas; vasfın, şartın, gayenin veya sayının mefhûmü’l-muhâlefesine hüccettir.
+t: ¶ Ancak bu; araştırdıktan, iyice düşündükten ve nasta gelen kaydın tahsis ve onunla dışındakinden ihtiraz için geldiğine, başka bir hikmet için gelmediğine ve bu mefhuma başka bir nassın mantûkuyla muâraza edilmediğine kanaat getirdikten sonradır.
+t: ¶ Karîne, kaydın tahsis ve ihtiraz için olmadığına; “himayenizde bulunan üvey kızlarınız” gibi çoğunlukla olana göre geldiğine; yahut Resûlullah’ın “Allah’a ve âhiret gününe inanan bir kadının, kocası dışında, üç günden fazla yas tutması helâl olmaz” sözü gibi sırf işin büyüklüğünü göstermek için geldiğine;
+t: ¶ yahut nassın siyakının veya teşrî‘in hikmetinin gösterdiği başka bir hikmet için geldiğine delâlet ederse, nas o kayıtta mefhûmü’l-muhâlefeye hüccet olmaz.
+k: Müellif burada **cumhurun** görüşünü, şartlarıyla birlikte tercih eder; bu, bahsin başındaki mutlak kaideden ayrılır. Koştuğu iki şart da mefhumu kabul edenlerin kendi şartlarındandır.[^1] Üvey kız âyeti Nisâ sûresindedir.[^2] Yas hadisinde “inanan” kaydının mefhumu yoktur; kayıt **işin büyüklüğünü** bildirmek içindir.[^3][^4]
+ky: ار 2/40 | müellifin birinci şartı
+ky: قر 4/23 | himaye kaydı
+ky: خ 5342 | yas müddeti
+ky: ار 2/41 | inanma kaydı
+bs: Aynı ihtiyat kanun metinlerinde
+p: هٰذَا الِاحْتِيَاطُ كَمَا تَجِبُ مُرَاعَاتُهُ فِي النُّصُوصِ الشَّرْعِيَّةِ، تَجِبُ مُرَاعَاتُهُ فِي نُصُوصِ الْقَوَانِينِ الْوَضْعِيَّةِ، وَلِهٰذَا قَرَّرَتْ مَحْكَمَةُ النَّقْضِ فِي ٣٠ مَايُو سَنَةَ ١٩٣٥ أَنَّ وَسَائِلَ الْإِثْبَاتِ الْوَارِدَةَ فِي مَادَّةِ ٢٢٩ مِنَ الْقَانُونِ الْمَدَنِيِّ لَيْسَتْ وَارِدَةً عَلَى سَبِيلِ الْحَصْرِ،
+p: فَلَا تَكُونُ حُجَّةً عَلَى أَنَّ مَا عَدَاهَا لَيْسَ وَسِيلَةً لِلْإِثْبَاتِ، وَعَلَى هٰذَا إِذَا قُدِّمَتْ وَرَقَةٌ فِي قَضِيَّةٍ وَتَنَاوَلَتْهَا الْمُرَافَعَةُ بِالْجَلْسَةِ؛ فَهٰذَا كَافٍ فِي إِثْبَاتِ تَارِيخِ الْوَرَقَةِ الْمُقَدَّمَةِ فِي الْجَلْسَةِ.
+t: Bu ihtiyata şer‘î naslarda riayet etmek vâcip olduğu gibi, beşerî kanun metinlerinde de riayet etmek vâciptir. Bunun için Temyiz Mahkemesi 30 Mayıs 1935’te, medenî kanunun 229. maddesinde gelen isbat vasıtalarının hasr yoluyla gelmediğine karar vermiştir.
+t: ¶ O hâlde madde, sayılanların dışındakinin isbat vasıtası olmadığına hüccet değildir. Buna göre bir davada bir evrak sunulur ve duruşmada müdafaa onu ele alırsa, bu, duruşmada sunulan evrakın tarihini isbata kâfidir.
+k: Müellif bu kararı **sayı ve sayma** hakkında ihtiyat misali olarak verir. Şer‘î nastaki karşılığı Serahsî’nin sayı hakkındaki sözüdür: Sayının anılması, hükmün **nas ile** yalnız o sayıda sabit olduğunu bildirir; dışındakini nefyetmez.[^1]
+ky: سر 1/256 | sayının anılması
+bs: Vasıf ve şart mefhumuna misaller
+p: أَمْثِلَةٌ لِأَنْوَاعِ الْمَفَاهِيمِ مِنَ النُّصُوصِ الشَّرْعِيَّةِ، وَنُصُوصِ الْقَوَانِينِ الْوَضْعِيَّةِ: مَفْهُومُ الْوَصْفِ: قَوْلُهُ تَعَالَى: ﴿وَمَنْ قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُؤْمِنَةٍ وَدِيَةٌ مُسَلَّمَةٌ إِلَى أَهْلِهِ﴾.
+p: وَالْمَادَّةُ ٤٦٦ ق م: "إِذَا بَاعَ شَخْصٌ شَيْئًا مُعَيَّنًا بِالذَّاتِ وَهُوَ لَا يَمْلِكُهُ جَازَ لِلْمُشْتَرِي أَنْ يَطْلُبَ إِبْطَالَ الْبَيْعِ".
+p: مَفْهُومُ الشَّرْطِ: قَوْلُهُ تَعَالَى: ﴿فَإِنْ طِبْنَ لَكُمْ عَنْ شَيْءٍ مِنْهُ نَفْسًا فَكُلُوهُ هَنِيئًا مَرِيئًا﴾. وَالْمَادَّةُ ٤٦٨ ق م: "إِذَا حُكِمَ لِلْمُشْتَرِي بِإِبْطَالِ الْبَيْعِ وَكَانَ يَجْهَلُ أَنَّ الْمَبِيعَ غَيْرُ مَمْلُوكٍ لِلْبَائِعِ، فَلَهُ أَنْ يُطَالِبَ بِتَعْوِيضٍ وَلَوْ كَانَ الْبَائِعُ حَسَنَ النِّيَّةِ".
+t: Şer‘î naslardan ve beşerî kanun metinlerinden mefhum nevilerine misaller. Vasıf mefhumu: Allah Teâlâ’nın “Kim bir mümini hata ile öldürürse, mümin bir köleyi âzat etmesi ve ailesine teslim edilecek bir diyet vermesi gerekir” buyruğudur.
+t: ¶ Medenî kanunun 466. maddesi: “Bir kimse, bizzat muayyen bir şeyi, ona mâlik olmadığı hâlde satarsa, müşterinin satışın iptalini istemesi câizdir.”
+t: ¶ Şart mefhumu: Allah Teâlâ’nın “Ondan bir kısmını size gönül hoşluğuyla verirlerse onu âfiyetle yiyin” buyruğudur. Medenî kanunun 468. maddesi: “Müşteri lehine satışın iptaline hükmedilir ve müşteri satılanın satıcının mülkü olmadığını bilmiyorsa, satıcı iyi niyetli olsa da tazminat isteyebilir.”
+k: Âyetler Nisâ sûresindedir.[^1][^2] Birinci âyette iki vasıf vardır: öldürmenin **hata ile** olması ve âzat edilecek kölenin **mümin** olması. Gazzâlî bu âyeti mefhum aleyhine kullanır: Şâfiî’ye göre kefâret kasten öldürene de vâciptir; demek ki hata kaydı onu nefyetmemiştir.[^3]
+ky: قر 4/92 | hata ile öldürme
+ky: قر 4/4 | mehirden bağış
+ky: مس 270 | hata kaydı
+bs: Sayı ve gaye mefhumuna misaller
+p: مَفْهُومُ الْعَدَدِ: قَوْلُهُ تَعَالَى: ﴿الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِئَةَ جَلْدَةٍ﴾. "يَسْقُطُ الْحَقُّ فِي إِبْطَالِ الْعَقْدِ إِذَا لَمْ يَتَمَسَّكْ بِهِ صَاحِبُهُ خِلَالَ ثَلَاثِ سَنَوَاتٍ". وَالْمَادَّةُ ٧٦ مِنَ الدُّسْتُورِ الْمَلْغِيِّ "مُدَّةُ عُضْوِيَّةِ النَّائِبِ خَمْسُ سَنَوَاتٍ".
+p: مَفْهُومُ الْغَايَةِ: قَوْلُهُ تَعَالَى: ﴿فَإِنْ طَلَّقَهَا فَلَا تَحِلُّ لَهُ مِنْ بَعْدُ حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ﴾ وَفِي كَثِيرٍ مِنَ الْقَوَانِينِ هٰذَا النَّصُّ: يُعْمَلُ بِهٰذَا الْقَانُونِ إِلَى أَنْ يَصْدُرَ مَا يُخَالِفُهُ.
+t: Sayı mefhumu: Allah Teâlâ’nın “Zina eden kadına ve zina eden erkeğe, ikisinden her birine yüz değnek vurun” buyruğudur. “Akdin iptali hakkı, sahibi üç yıl içinde ona tutunmazsa düşer.” Yürürlükten kaldırılmış anayasanın 76. maddesi: “Milletvekilinin üyelik müddeti beş yıldır.”
+t: ¶ Gaye mefhumu: Allah Teâlâ’nın “Onu boşarsa, bundan sonra başka bir kocayla nikâhlanıncaya kadar ona helâl olmaz” buyruğudur. Birçok kanunda da şu metin vardır: “Ona aykırı olan çıkıncaya kadar bu kanunla amel edilir.”
+k: Âyetler Nûr[^1] ve Bakara sûrelerindedir.[^2] Gaye misalinde ihtilafın eseri azdır: Gayeyi bildiren kelimeden sonra hüküm devam etseydi ona **son** denmezdi; mefhumu reddedenlerin çoğu bu yüzden gayeyi kabul eder.[^3]
+dk: Dârü’l-Kalem baskısında (s. 151) üç yıllık müddet cümlesinin “medenî kanundan” olduğu kaydı bulunur; esas aldığımız baskıda bu kayıt yoktur. Buna karşılık Nûr sûresi âyeti yalnız esas baskıdadır.[^1]
+ky: قر 24/2 | yüz değnek
+ky: قر 2/230 | başka kocayla nikâh
+ky: ار 2/45 | gayenin mânâsı
+
+## فِي الْوَاضِحِ الدِّلَالَةِ (١): الظَّاهِرُ وَالنَّصُّ | Üçüncü kaide (1): Delâleti açık olan; zâhir ve nas
+g: Şer‘î nasların bir kısmı muradını kendi lafzıyla bildirir. Bunlar açıklıkta dört mertebedir. Ünite mertebelerin nasıl ayrıldığını, sonra ilk ikisini, zâhir ile nassı işler.
+bs: Kaide
+p: الْوَاضِحُ الدِّلَالَةِ مِنَ النُّصُوصِ: هُوَ مَا دَلَّ عَلَى الْمُرَادِ مِنْهُ بِنَفْسِ صِيغَتِهِ مِنْ غَيْرِ تَوَقُّفٍ عَلَى أَمْرٍ خَارِجِيٍّ، فَإِنْ كَانَ يَحْتَمِلُ التَّأْوِيلَ وَالْمُرَادُ مِنْهُ لَيْسَ هُوَ الْمَقْصُودَ أَصَالَةً مِنْ سِيَاقِهِ، سُمِّيَ الظَّاهِرَ؛
+p: وَإِنْ كَانَ يَحْتَمِلُ التَّأْوِيلَ وَالْمُرَادُ مِنْهُ هُوَ الْمَقْصُودُ أَصَالَةً مِنْ سِيَاقِهِ، سُمِّيَ النَّصَّ؛ وَإِنْ كَانَ لَا يَحْتَمِلُ التَّأْوِيلَ وَيَقْبَلُ حُكْمُهُ النَّسْخَ، سُمِّيَ الْمُفَسَّرَ، وَإِنْ كَانَ لَا يَحْتَمِلُ التَّأْوِيلَ وَلَا يَقْبَلُ حُكْمُهُ النَّسْخَ، سُمِّيَ الْمُحْكَمَ.
+p: وَكُلُّ نَصٍّ وَاضِحُ الدِّلَالَةِ يَجِبُ الْعَمَلُ بِمَا هُوَ وَاضِحُ الدِّلَالَةِ عَلَيْهِ، وَلَا يَصِحُّ تَأْوِيلُ مَا يَحْتَمِلُ التَّأْوِيلَ مِنْهُ إِلَّا بِدَلِيلٍ.
+t: Naslardan delâleti açık olan, dıştan bir şeye bağlı olmadan, bizzat sîgasıyla muradına delâlet edendir. Te’vile ihtimali varsa ve ondan murat edilen, siyakından asıl olarak kastedilen değilse zâhir diye adlandırılır.
+t: ¶ Te’vile ihtimali varsa ve ondan murat edilen, siyakından asıl olarak kastedilense nas diye adlandırılır. Te’vile ihtimali yoksa ve hükmü neshi kabul ediyorsa müfesser; te’vile ihtimali yoksa ve hükmü neshi kabul etmiyorsa muhkem diye adlandırılır.
+t: ¶ Delâleti açık olan her nassın, açıkça delâlet ettiği şeyle amel etmek vâciptir. Bunlardan te’vile ihtimali olanın te’vili ancak bir delille sahih olur.
+k: Bu dörtlü taksim **Hanefîlerindir**. Şâşî’de dört mertebe karşılıklarıyla birlikte “mütekābiller” adıyla geçer.[^1] Müellif ayırmada iki ölçü kullanır: Zâhir ile nassı **maksat**, müfesser ile muhkemi **nesih** ihtimali ayırır; iki çifti birbirinden ayıran ise te’vil ihtimalidir.
+kd: Cumhurun usûlünde nas, çoğunlukla te’vile **hiç** ihtimali olmayan lafızdır; te’vile ihtimali olana zâhir denir.[^2] Bu yüzden Hanefî’nin müfesser dediği, onlarda nas kısmına girer.
+tb: Delâleti açık olanın dört mertebesi
+| Mertebe | Te’vile ve neshe ihtimali | Ayırt eden vasfı |
+| Zâhir | İkisine de var | Mânâ açıktır, siyakın asıl maksadı değildir |
+| Nas | İkisine de var | Mânâ açıktır, siyakın asıl maksadıdır |
+| Müfesser | Te’vile yok, neshe var | Açıklama te’vil kapısını kapatmıştır |
+| Muhkem | İkisine de yok | Hüküm değişmeyi kabul etmez |
+ky: شا 68 | taksimin yeri
+ky: مس 196 | cumhurun ayrımı
+bs: Açıklığın ve kapalılığın esası
+p: هٰذِهِ الْقَاعِدَةُ الثَّالِثَةُ وَالْقَاعِدَةُ الرَّابِعَةُ الْآتِيَةُ، خَاصَّتَانِ بِبَيَانِ الْوَاضِحِ الدِّلَالَةِ مِنَ النُّصُوصِ الشَّرْعِيَّةِ، وَغَيْرِ الْوَاضِحِ الدِّلَالَةِ مِنْهَا، وَبَيَانِ مَرَاتِبِ وُضُوحِ الْوَاضِحِ، وَمَرَاتِبِ خَفَاءِ غَيْرِ الْوَاضِحِ، وَمَا يُزَالُ بِهِ هٰذَا الْخَفَاءُ.
+p: وَأَسَاسُ التَّفْرِيقِ بَيْنَ الْوَاضِحِ وَغَيْرِ الْوَاضِحِ هُوَ دِلَالَةُ النَّصِّ بِنَفْسِهِ عَلَى الْمُرَادِ مِنْهُ مِنْ غَيْرِ تَوَقُّفٍ عَلَى أَمْرٍ خَارِجِيٍّ أَوْ تَوَقُّفُهُ عَلَى أَمْرٍ خَارِجِيٍّ، فَمَا فُهِمَ الْمُرَادُ مِنْهُ بِنَفْسِ صِيغَتِهِ مِنْ غَيْرِ تَوَقُّفٍ عَلَى أَمْرٍ خَارِجِيٍّ فَهُوَ الْوَاضِحُ الدِّلَالَةِ، وَمَا لَمْ يُفْهَمِ الْمُرَادُ مِنْهُ إِلَّا بِأَمْرٍ خَارِجِيٍّ فَهُوَ غَيْرُ الْوَاضِحِ الدِّلَالَةِ.
+p: وَأَسَاسُ التَّفَاوُتِ فِي مَرَاتِبِ الْوُضُوحِ هُوَ احْتِمَالُ التَّأْوِيلِ وَعَدَمُ احْتِمَالِهِ، فَمَا فُهِمَ مَعْنَاهُ مِنْ نَفْسِ صِيغَتِهِ وَلَا يَحْتَمِلُ أَنْ يُفْهَمَ مِنْهُ مَعْنًى غَيْرُهُ، أَوْضَحُ دِلَالَةً مِمَّا فُهِمَ مَعْنًى مِنْهُ، وَيَحْتَمِلُ أَنْ يُفْهَمَ مِنْهُ مَعْنًى غَيْرُهُ.
+p: وَأَسَاسُ التَّفَاوُتِ فِي مَرَاتِبِ الْخَفَاءِ هُوَ الْقُدْرَةُ عَلَى إِزَالَةِ الْخَفَاءِ وَعَدَمُهَا، فَمَا فِي دِلَالَتِهِ خَفَاءٌ، وَلَا سَبِيلَ إِلَى إِزَالَةِ خَفَائِهِ إِلَّا بِالرُّجُوعِ إِلَى مَصْدَرِهِ وَهُوَ الشَّارِعُ، أَخْفَى مِمَّا فِي دِلَالَتِهِ خَفَاءٌ، وَالطَّرِيقُ مُمَهَّدَةٌ لِإِزَالَةِ خَفَائِهِ بِالْبَحْثِ وَالِاجْتِهَادِ.
+p: وَقَدْ قَسَّمَ عُلَمَاءُ الْأُصُولِ الْوَاضِحَ الدِّلَالَةِ إِلَى أَرْبَعَةِ أَقْسَامٍ: الظَّاهِرُ، وَالنَّصُّ، وَالْمُفَسَّرُ، وَالْمُحْكَمُ، وَهِيَ فِي وُضُوحِ دِلَالَتِهَا عَلَى هٰذَا التَّرْتِيبِ فَالْمُحْكَمُ أَوْضَحُهَا دِلَالَةً، وَيَلِيهِ الْمُفَسَّرُ، ثُمَّ النَّصُّ، ثُمَّ الظَّاهِرُ، وَتَظْهَرُ ثَمَرَةُ هٰذَا التَّفَاوُتِ عِنْدَ التَّعَارُضِ.
+t: Bu üçüncü kaide ile gelecek dördüncü kaide; şer‘î naslardan delâleti açık olanı ve olmayanı, açık olanın açıklık mertebelerini, açık olmayanın kapalılık mertebelerini ve bu kapalılığın neyle giderileceğini açıklamaya mahsustur.
+t: ¶ Açık olanla olmayanı ayırmanın esası, nassın dıştan bir şeye bağlı olmadan kendi başına muradına delâlet etmesi veya dıştan bir şeye bağlı olmasıdır. Dıştan bir şeye bağlı olmadan bizzat sîgasıyla muradı anlaşılanın delâleti açıktır. Muradı ancak dıştan bir şeyle anlaşılanın delâleti açık değildir.
+t: ¶ Açıklık mertebelerindeki farkın esası, te’vile ihtimal bulunup bulunmamasıdır. Mânâsı bizzat sîgasından anlaşılan ve başka bir mânâ anlaşılmasına ihtimali olmayanın delâleti, kendisinden bir mânâ anlaşılan ve başka bir mânâya da ihtimali olandan daha açıktır.
+t: ¶ Kapalılık mertebelerindeki farkın esası, kapalılığı gidermeye güç yetip yetmemesidir. Delâletinde kapalılık bulunup da onu gidermenin yolu yalnız kaynağına, yani Şâri‘e başvurmak olan; delâletinde kapalılık bulunup da onu araştırma ve ictihadla gidermenin yolu açık olandan daha kapalıdır.
+t: ¶ Usûl âlimleri delâleti açık olanı dört kısma ayırmıştır: zâhir, nas, müfesser ve muhkem. Delâletlerinin açıklığı bu tertip üzeredir: Delâleti en açık olan muhkemdir, onu müfesser, sonra nas, sonra zâhir izler. Bu farkın semeresi teâruzda ortaya çıkar.
+k: Fark yalnız teâruzda işe yarar, çünkü tek başına bulunduklarında dördüyle de amel etmek **vâciptir**. Serahsî faydayı şöyle özetler: Alttaki üsttekiyle bırakılır, kuvvetli olan zayıf olana tercih edilir.[^1]
+ky: سر 1/166 | farkın faydası
+bs: 1. Zâhir: tarifi ve birinci misal
+p: ١- الظَّاهِرُ: الظَّاهِرُ فِي اصْطِلَاحِ الْأُصُولِيِّينَ هُوَ مَا دَلَّ عَلَى الْمُرَادِ مِنْهُ بِنَفْسِ صِيغَتِهِ مِنْ غَيْرِ تَوَقُّفِ فَهْمِ الْمُرَادِ مِنْهُ عَلَى أَمْرٍ خَارِجِيٍّ، وَلَمْ يَكُنِ الْمُرَادُ مِنْهُ هُوَ الْمَقْصُودَ أَصَالَةً مِنَ السِّيَاقِ وَيَحْتَمِلُ التَّأْوِيلَ.
+p: فَمَتَى كَانَ الْمُرَادُ يُفْهَمُ مِنَ الْكَلَامِ مِنْ غَيْرِ حَاجَةٍ إِلَى قَرِينَةٍ، وَلَمْ يَكُنْ هُوَ الْمَقْصُودَ الْأَصْلِيَّ مِنْ سِيَاقِهِ، يُعْتَبَرُ الْكَلَامُ ظَاهِرًا فِيهِ.
+p: فَقَوْلُهُ تَعَالَى: ﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾ ظَاهِرٌ فِي إِحْلَالِ كُلِّ بَيْعٍ وَتَحْرِيمِ كُلِّ رِبًا؛ لِأَنَّ هٰذَا مَعْنًى يَتَبَادَرُ فَهْمُهُ مِنْ لَفْظَيْ: "أَحَلَّ وَحَرَّمَ" مِنْ غَيْرِ حَاجَةٍ إِلَى قَرِينَةٍ،
+p: وَهُوَ غَيْرُ مَقْصُودٍ أَصَالَةً مِنْ سِيَاقِ الْآيَةِ؛ لِأَنَّ الْآيَةَ كَمَا قَدَّمْنَا مَسُوقَةٌ أَصَالَةً لِنَفْيِ الْمُمَاثَلَةِ بَيْنَ الْبَيْعِ وَالرِّبَا رَدًّا عَلَى الَّذِينَ قَالُوا: ﴿إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا﴾ لَا لِبَيَانِ حُكْمَيْهِمَا.
+t: 1. Zâhir: Usûlcülerin ıstılahında zâhir; muradının anlaşılması dıştan bir şeye bağlı olmadan bizzat sîgasıyla muradına delâlet eden, muradı siyaktan asıl olarak kastedilen olmayan ve te’vile ihtimali bulunandır.
+t: ¶ Murat, bir karîneye ihtiyaç olmadan sözden anlaşılır ve siyakının asıl maksadı olmazsa, söz onda zâhir sayılır.
+t: ¶ Allah Teâlâ’nın “Allah satışı helâl, ribâyı haram kıldı” buyruğu, her satışın helâl, her ribânın haram kılınmasında zâhirdir. Çünkü bu, “helâl kıldı” ve “haram kıldı” lafızlarından, karîneye ihtiyaç olmadan akla ilk gelen mânâdır.
+t: ¶ Bu mânâ âyetin siyakından asıl olarak kastedilmemiştir. Çünkü âyet, daha önce söylediğimiz gibi, asıl olarak “Satış ancak ribâ gibidir” diyenlere red için, satış ile ribânın birbirine benzerliğini nefyetmek üzere sevk edilmiştir; ikisinin hükmünü açıklamak için değil.
+k: Âyet Bakara sûresindedir.[^1] Şâşî zâhiri daha kısa tarif eder: İşitenin, **düşünmeye** gerek kalmadan bizzat işitmekle muradını anladığı sözdür.[^2]
+kd: Müellifin tarifindeki “siyaktan asıl olarak kastedilen olmama” kaydı, önceki Hanefî usûlcülerin tarifinde yoktur. Keşfü’l-esrâr bunun zâhirde **şart olmadığını** söyler ve usûlcülerden hiçbirinin zâhirin tarifinde bu şartı anmadığını delil getirir: Muradı açık olan söz, onun için sevk edilmiş olsun olmasın zâhirdir.[^3]
+ky: قر 2/275 | satış ve ribâ
+ky: شا 68 | Şâşî’nin tarifi
+ky: كش 1/47 | sevkin şart olmayışı
+bs: Zâhire üç misal daha
+p: وَقَوْلُهُ تَعَالَى: ﴿فَانْكِحُوا مَا طَابَ لَكُمْ مِنَ النِّسَاءِ مَثْنَى وَثُلَاثَ وَرُبَاعَ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً﴾ ظَاهِرٌ فِي إِبَاحَةِ نِكَاحِ مَا حَلَّ مِنَ النِّسَاءِ؛ لِأَنَّ هٰذَا مَعْنًى يَتَبَادَرُ فَهْمُهُ مِنْ لَفْظِ، فَانْكِحُوا مَا طَابَ لَكُمْ مِنْهُنَّ مِنْ غَيْرِ تَوَقُّفٍ عَلَى قَرِينَةٍ،
+p: وَهُوَ غَيْرُ مَقْصُودٍ أَصَالَةً مِنْ سِيَاقِ الْآيَةِ؛ لِأَنَّ الْمَقْصُودَ أَصَالَةً مِنْ سِيَاقِهَا هُوَ قَصْرُ الْعَدَدِ عَلَى أَرْبَعٍ أَوْ وَاحِدَةٍ كَمَا قَدَّمْنَا.
+p: وَقَوْلُهُ تَعَالَى: ﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا﴾ ظَاهِرٌ فِي وُجُوبِ طَاعَةِ الرَّسُولِ فِي كُلِّ مَا أَمَرَ بِهِ وَكُلِّ مَا نَهَى عَنْهُ؛ لِأَنَّهُ يَتَبَادَرُ فَهْمُهُ مِنَ الْآيَةِ، وَلَيْسَ هُوَ الْمَقْصُودَ أَصَالَةً مِنْ سِيَاقِهِ؛
+p: لِأَنَّ الْمَقْصُودَ أَصَالَةً مِنْ سِيَاقِهِ هُوَ: مَا آتَاكُمُ الرَّسُولُ مِنَ الْفَيْءِ حِينَ قِسْمَتِهِ فَخُذُوهُ، وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا.
+p: وَقَوْلُهُ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- فِي الْبَحْرِ: "هُوَ الطَّهُورُ مَاؤُهُ الْحِلُّ مَيْتَتُهُ"، ظَاهِرٌ فِي حُكْمِ مَيْتَةِ الْبَحْرِ؛ لِأَنَّهُ لَيْسَ الْمَقْصُودَ أَصَالَةً مِنَ السِّيَاقِ، إِذِ السُّؤَالُ خَاصٌّ بِمَاءِ الْبَحْرِ.
+t: Allah Teâlâ’nın “Size helâl olan kadınlardan ikişer, üçer, dörder nikâhlayın; adaletli davranamamaktan korkarsanız bir tane” buyruğu, helâl olan kadınları nikâhlamanın mubahlığında zâhirdir. Çünkü bu, “onlardan size helâl olanı nikâhlayın” lafzından, karîneye bağlı olmadan akla ilk gelen mânâdır.
+t: ¶ Bu mânâ âyetin siyakından asıl olarak kastedilmemiştir. Çünkü siyakından asıl olarak kastedilen, daha önce söylediğimiz gibi, sayıyı dört veya birle sınırlamaktır.
+t: ¶ “Resûl size ne verdiyse onu alın, sizi neden nehyettiyse ondan sakının” buyruğu, Resûl’e emrettiği her şeyde ve nehyettiği her şeyde itaatin vâcipliğinde zâhirdir. Çünkü âyetten akla ilk gelen budur; siyakından asıl olarak kastedilen ise bu değildir.
+t: ¶ Siyakından asıl olarak kastedilen şudur: Resûl, feyi taksim ederken size ne verdiyse onu alın, sizi neden nehyettiyse ondan sakının.
+t: ¶ Hz. Peygamber’in (sallallahu aleyhi ve sellem) deniz hakkındaki “Onun suyu temizleyicidir, ölüsü helâldir” sözü, deniz ölüsünün hükmünde zâhirdir. Çünkü bu, siyaktan asıl olarak kastedilen değildir; soru denizin suyuna mahsustur.
+k: Âyetler Nisâ[^1] ve Haşr sûrelerindedir.[^2] Fey, düşmandan savaşsız alınan maldır. Hadiste soru şudur: Denizde yolculuk edenler, yanlarındaki az suyla abdest alırlarsa susuz kalacaklarını söyleyip deniz suyuyla abdesti sormuştur.[^3] Tirmizî hadis için “**hasen sahih**” der.[^4]
+ky: قر 4/3 | nikâhta sayı
+ky: قر 59/7 | feyin taksimi
+ky: د 83 | deniz suyu
+ky: ت 69 | hadisin derecesi
+bs: Zâhirin hükmü
+p: وَحُكْمُ الظَّاهِرِ أَنَّهُ يَجِبُ الْعَمَلُ بِمَا ظَهَرَ مِنْهُ مَا لَمْ يَقُمْ دَلِيلٌ يَقْتَضِي الْعَمَلَ بِغَيْرِ ظَاهِرِهِ؛ لِأَنَّ الْأَصْلَ عَدَمُ صَرْفِ اللَّفْظِ عَنْ ظَاهِرِهِ إِلَّا إِذَا اقْتَضَى ذٰلِكَ دَلِيلٌ،
+p: وَأَنَّهُ يَحْتَمِلُ التَّأْوِيلَ أَيْ صَرْفَهُ عَنْ ظَاهِرِهِ وَإِرَادَةَ مَعْنًى آخَرَ مِنْهُ، فَإِذَا كَانَ الظَّاهِرُ عَامًّا يَحْتَمِلُ أَنْ يُخَصَّصَ، وَإِنْ كَانَ مُطْلَقًا يَحْتَمِلُ أَنْ يُقَيَّدَ، وَإِنْ كَانَ حَقِيقَةً يَحْتَمِلُ أَنْ يُرَادَ بِهِ مَعْنًى مَجَازِيٌّ، وَغَيْرَ ذٰلِكَ مِنْ وُجُوهِ التَّأْوِيلِ.
+p: وَأَنَّهُ يَقْبَلُ النَّسْخَ، أَيْ أَنَّ حُكْمَهُ الظَّاهِرَ مِنْهُ يَصِحُّ فِي عَهْدِ الرِّسَالَةِ، وَفِي زَمَنِ التَّشْرِيعِ أَنْ يُنْسَخَ وَيُشْرَعَ حُكْمٌ بَدَلَهُ مَتَى كَانَ مِنَ الْأَحْكَامِ الْفَرْعِيَّةِ الْجُزْئِيَّةِ الَّتِي تَتَغَيَّرُ بِتَغَيُّرِ الْمَصَالِحِ وَتَقْبَلُ النَّسْخَ.
+t: Zâhirin hükmü şudur: Zâhirinden başkasıyla amel etmeyi gerektiren bir delil bulunmadıkça, ondan zâhir olanla amel etmek vâciptir. Çünkü aslolan, bir delil gerektirmedikçe lafzı zâhirinden çevirmemektir.
+t: ¶ Te’vile, yani zâhirinden çevrilip ondan başka bir mânânın murat edilmesine ihtimali vardır. Zâhir âmm ise tahsis edilmeye, mutlak ise takyid edilmeye, hakikat ise ondan mecazî bir mânânın murat edilmesine ve te’vilin öteki şekillerine ihtimali vardır.
+t: ¶ Neshi de kabul eder. Yani ondan zâhir olan hükmün, maslahatların değişmesiyle değişen ve neshi kabul eden cüz’î fer‘î hükümlerden olması hâlinde, risâlet devrinde ve teşrî‘ zamanında neshedilip yerine başka bir hüküm konması sahihtir.
+k: Yakîn ile ihtimal bir arada nasıl bulunur? Hanefîlerin sözünde ihtimal, **delilden doğmayan** ihtimaldir; mecaz ihtimali hakikatle amele nasıl engel olmazsa bu da olmaz. Şâşî iki kısmın hükmünü bu benzetmeyle verir.[^1]
+kd: Amelin vâcipliğinde ihtilaf yoktur; ihtilaf **ilmin derecesindedir**. Pezdevî’ye göre zâhir ve nas, kapsadığını **yakīnen** isbat eder.[^2] Hanefîlerin zâhir ve nas dediği söz, Şâfiîler katında **zannîdir**.[^3]
+ky: شا 72 | ihtimalin yeri
+ky: كش 1/48 | Pezdevî’nin hükmü
+ky: كش 1/49 | Şâfiîlerin hükmü
+bs: 2. Nas
+p: ٢- النَّصُّ: النَّصُّ فِي اصْطِلَاحِ الْأُصُولِيِّينَ: هُوَ مَا دَلَّ بِنَفْسِ صِيغَتِهِ عَلَى الْمَعْنَى الْمَقْصُودِ أَصَالَةً مِنْ سِيَاقِهِ، وَيَحْتَمِلُ التَّأْوِيلَ: فَمَتَى كَانَ الْمُرَادُ مُتَبَادِرًا فَهْمُهُ مِنَ اللَّفْظِ، وَلَا يَتَوَقَّفُ فَهْمُهُ عَلَى أَمْرٍ خَارِجِيٍّ، وَكَانَ هُوَ الْمَقْصُودَ أَصَالَةً مِنَ السِّيَاقِ، يُعْتَبَرُ اللَّفْظُ نَصًّا عَلَيْهِ.
+p: فَقَوْلُهُ تَعَالَى: ﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾ نَصٌّ عَلَى نَفْيِ الْمُمَاثَلَةِ بَيْنَ الْبَيْعِ وَالرِّبَا؛ لِأَنَّهُ مَعْنًى مُتَبَادِرٌ فَهْمُهُ مِنَ اللَّفْظِ، وَمَقْصُودٌ أَصَالَةً مِنْ سِيَاقِهِ.
+p: وَقَوْلُهُ تَعَالَى: ﴿فَانْكِحُوا مَا طَابَ لَكُمْ مِنَ النِّسَاءِ مَثْنَى وَثُلَاثَ وَرُبَاعَ﴾ نَصٌّ عَلَى قَصْرِ أَقْصَى عَدَدِ الزَّوْجَاتِ عَلَى أَرْبَعٍ؛ لِأَنَّهُ مَعْنًى مُتَبَادِرٌ فَهْمُهُ مِنَ اللَّفْظِ وَمَقْصُودٌ أَصَالَةً مِنْ سِيَاقِهِ.
+p: وَقَوْلُهُ تَعَالَى: ﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا﴾ نَصٌّ عَلَى وُجُوبِ طَاعَةِ الرَّسُولِ فِي قِسْمَةِ الْفَيْءِ إِعْطَاءً وَمَنْعًا؛ لِأَنَّهُ الْمَقْصُودُ مِنْ سِيَاقِهِ.
+t: 2. Nas: Usûlcülerin ıstılahında nas, siyakından asıl olarak kastedilen mânâya bizzat sîgasıyla delâlet eden ve te’vile ihtimali bulunandır. Murat, lafızdan akla ilk gelir, anlaşılması dıştan bir şeye bağlı olmaz ve siyaktan asıl olarak kastedilen o olursa, lafız onda nas sayılır.
+t: ¶ Allah Teâlâ’nın “Allah satışı helâl, ribâyı haram kıldı” buyruğu, satış ile ribânın birbirine benzerliğini nefyetmede nastır. Çünkü bu, lafızdan akla ilk gelen ve siyakından asıl olarak kastedilen mânâdır.
+t: ¶ “Size helâl olan kadınlardan ikişer, üçer, dörder nikâhlayın” buyruğu, zevcelerin en çok sayısını dörtle sınırlamada nastır. Çünkü bu, lafızdan akla ilk gelen ve siyakından asıl olarak kastedilen mânâdır.
+t: ¶ “Resûl size ne verdiyse onu alın, sizi neden nehyettiyse ondan sakının” buyruğu, feyin taksiminde verme ve vermeme bakımından Resûl’e itaatin vâcipliğinde nastır. Çünkü siyakından kastedilen budur.
+k: Nas kelimesi lugatta hayvanı **alıştığı yürüyüşün üstünde** yürütmekten gelir. Gelinin oturduğu yüksek yere de bu kökten ad verilmiştir; çünkü gelin orada bir çabayla daha görünür olur. Nas da böyledir: Mânâsı zaten açıktır, konuşanın **sevki** onu daha açık kılar.[^1] Pezdevî bu yüzden “açıklığı artıran, sîgadan değil **konuşandan** gelen bir mânâdır” der.[^2] Âyetler Bakara,[^3] Nisâ[^4] ve Haşr sûrelerindedir.[^5]
+ky: سر 1/164 | kelimenin kökü
+ky: كش 1/47 | artan açıklığın kaynağı
+ky: قر 2/275 | satış ve ribâ
+ky: قر 4/3 | nikâhta sayı
+ky: قر 59/7 | feyin taksimi
+bs: Nassın hükmü
+p: وَحُكْمُهُ حُكْمُ الظَّاهِرِ، فَيَجِبُ الْعَمَلُ بِمَا هُوَ نَصٌّ عَلَيْهِ، وَيَحْتَمِلُ أَنْ يُؤَوَّلَ أَيْ يُرَادَ مِنْهُ غَيْرُ مَا هُوَ نَصٌّ عَلَيْهِ، وَيَقْبَلُ النَّسْخَ عَلَى مَا بَيَّنَّا فِي الظَّاهِرِ، وَلِهٰذَا أُخِذَ مِنْ قَوْلِهِ تَعَالَى: ﴿فَانْكِحُوا مَا طَابَ لَكُمْ.....﴾ إِبَاحَةُ الزَّوَاجِ وَقَصْرُ الْعَدَدِ عَلَى أَرْبَعٍ أَوْ وَاحِدَةٍ.
+t: Hükmü zâhirin hükmüdür. Onda nas olduğu şeyle amel etmek vâciptir; te’vil edilmeye, yani ondan nas olduğundan başkasının murat edilmesine ihtimali vardır; zâhirde açıkladığımız üzere neshi de kabul eder. Bunun için Allah Teâlâ’nın “Size helâl olanı nikâhlayın…” buyruğundan evlenmenin mubahlığı ve sayının dört veya birle sınırlanması alınmıştır.
+k: Son cümle bir yanlışı önler: Bir söz bir mânâda nas olunca öteki mânâsı **düşmez**. Bazıları “nas, sevk edildiği sebebe mahsustur, onunla zâhirin gerektirdiği sabit olmaz” demiştir; Serahsî bunu reddeder: Aynı söz sîgasıyla **zâhir**, sevk karînesiyle **nastır**.[^1] Zâhir ile nassın fıkıh misalleri Usûlü’ş-Şâşî’nin 10. dersinde şerhlidir.
+ky: سر 1/164 | iki vasfın bir arada bulunması
