@@ -5,7 +5,7 @@ Yeni oturumda önce `KOMUT-ENVAR.md` okunur, sonra burası. Dal: `claude/sira-en
 ## Sıra
 - Plan: `kaynak/envar-plan.txt` (araç okur), `envar-plan.md` (okunacak hâli). 120 ünite; ikisi aynı numarada yürür. Uzun ünite bölünebilir.
 - **Biten:** 1–120. üniteler (ikisi). Ünite numarası için `ls tools/medreseler/kaynak/envar-unite` esastır.
-- **Yazım bitti.** Birinci okuma (Arapça–tercüme): 1–101 bitti. Okuma dosyaları scratchpad `bol.py` ile üretilir. Sıra: okumanın kalanı → Şâfiî görüşlerinin `bah`tan doğrulanması → ikinci okuma (Türkçe) → PDF → yayın (KOMUT §11).
+- **Yazım bitti.** Birinci okuma (Arapça–tercüme): Nûru’l-envâr 1–120 bitti; Menâr okunuyor. Okuma dosyaları scratchpad `bol.py` ile üretilir. Sıra: okumanın kalanı → Şâfiî görüşlerinin `bah`tan doğrulanması → ikinci okuma (Türkçe) → PDF → yayın (KOMUT §11).
 
 ## Araçlar (depo kökünden)
 1. `KAY=/home/user/envar-kaynak python3 tools/medreseler/kaynak/envar-ara.py "kam|s 13-18"` kaynak okur (anahtarlar: kaynak.json).
