@@ -243,7 +243,7 @@ function makeQ(id){
   if(tip === 'kitap' || tip === 'yds' || tip === 'mo' || tip === 'mk') return extQ(id);
   if(tip === 'bab'){
     const sec = emsile(root, bab), f = sec[0].rows[0].f + '  ' + sec.find(s => s.key === 'muz').rows[0].f;
-    return { id, tag: 'bab', soru: 'Bu fiil hangi bâbdandır?', kelime: f, secenek: [1,2,3,4,5,6].map(n => ({ v: n, t: `${BAB[n].ad} <span lang="ar">${BAB[n].ar}</span>` })), dogru: bab,
+    return { id, tag: 'bab', soru: 'Bu fiil hangi bâbdandır?', kelime: f, secenek: [1,2,3,4,6,5].map(n => ({ v: n, t: `${BAB[n].ad} <span lang="ar">${BAB[n].ar}</span>` })), dogru: bab,
       aciklama: `Mâzîde ayn’ül-fiil ${HV[BAB[bab].p]}, muzâride ${HV[BAB[bab].i]}: ${BAB[bab].ad} bâbı (${BAB[bab].ar}).` };
   }
   const S = secOf(root, bab, key); if(!S) return null;
@@ -515,7 +515,6 @@ function serhHtml(S, bas, tur){
    ${S.ir && S.ir.length ? (S.ir.some(C => C.h || C.m) ? [['Âyetlerden tam i‘râb', C => C.q], ['Hadislerden tam i‘râb', C => C.h], ['Şâhid beyti ve örnek cümle', C => !C.q && !C.h]].map(([t, f]) => { const L = S.ir.filter(f); return L.length ? h(t) + L.map(irabHtml).join('') : '' }).join('') : h('Tam i‘râb') + S.ir.map(irabHtml).join('')) : ''}
    ${S.th && S.th.length ? h('Kelime tahlilleri') + `<div class="srh-th">${S.th.map(([k, as, z, b, q, n]) => `<div><span lang="ar" class="cal-ar">${esc(k)}</span><dl><dt>Aslî harfler</dt><dd>${arS(as || '—')}</dd><dt>Zâid harfler</dt><dd>${calMetin(z || 'yok')}</dd><dt>Bâb</dt><dd>${calMetin(b || '—')}</dd><dt>Kısım</dt><dd>${calMetin(q || '—')}</dd></dl>${n ? `<p>${calMetin(n)}</p>` : ''}</div>`).join('')}</div>` : ''}
    ${S.ns ? '' : tbl}
-   ${(S.kt || []).map(k => `<div class="srh-kt">⚑ <b>Kontrol bekliyor:</b> ${calMetin(k)}</div>`).join('')}
   </div></details>`;
 }
 function calUnitYuzde(id, u, U){ const S = calSkor(), es = U.etkinlik.map((e, i) => [e, i]).filter(([e]) => calSorulu(e)); if(!es.length) return 0; return Math.round(es.reduce((n, [, i]) => n + (S[`${id}|${u}|${i}`] || 0), 0) / es.length) }
@@ -528,7 +527,7 @@ async function calisma(id, u){
   return calUnite(id, b, C, +u);
 }
 /* mukaddime: çalışma kitaplarının ilk sayfasında (metni medreseler.js MUKADDIME ile aynı) */
-const CAL_MUK = `<details class="cal-kd" open><summary><b>Mukaddime</b></summary><p>Bismillâhirrahmânirrahîm. Hamd âlemlerin Rabbi Allah’a, salât ve selâm Efendimiz Muhammed Mustafâ’ya, âline ve ashâbına olsun.</p><p>Bu çalışma <b>el-Mihrâb</b> tarafından hazırlanmıştır. Asıl metin müellifinindir; hareke, tercüme, şerh, tablo, temrin ve sorular el-Mihrâb’ın emeğidir.</p><p><b>Okunması caizdir.</b> Bu kitabı okuyabilir, çalışabilir, ezberleyebilir, ders halkasında okutabilir ve kendin için çıktısını alabilirsin; bunun için izin almana gerek yoktur.</p><p><b>Hakları mahfuzdur.</b> el-Mihrâb’ın yazılı izni olmadan satılamaz, çoğaltılıp yayımlanamaz, değiştirilemez, başka bir ad altında sunulamaz. Metin, tercüme ve şerh başka yapay zekâ araçlarına verilerek kopyalanamaz, yeniden yazdırılamaz ve bunlardan benzer bir kitap yaptırılamaz. Kısa bir yer alınırsa el-Mihrâb kaynak gösterilir.</p><p>Kusur bize, doğru olan Allah’ın lutfuna aittir. Yanlış görürsen bize bildir. Rabbimiz okuyana, okutana ve emeği geçenlere faydalı ilim nasip eylesin.</p></details>`;
+const CAL_MUK = `<details class="cal-kd" open><summary><b>Mukaddime</b></summary><p>Bismillâhirrahmânirrahîm. Hamd âlemlerin Rabbi Allah’a, salât ve selâm Efendimiz Muhammed Mustafâ’ya, âline ve ashâbına olsun.</p><p>Bu çalışma <b>el-Mihrâb</b> tarafından hazırlanmıştır. Asıl metin müellifinindir; hareke, tercüme, şerh, tablo, temrin ve sorular el-Mihrâb’ın emeğidir.</p><p><b>Okunması herkese serbesttir.</b> Bu kitabı okuyabilir, çalışabilir, ezberleyebilir, ders halkasında okutabilir ve kendin için çıktısını alabilirsin; bunun için izin almana gerek yoktur.</p><p><b>Hakları mahfuzdur.</b> Bu kitap uzun bir emeğin mahsulüdür. el-Mihrâb’ın yazılı izni olmadan kitap olarak basılamaz ve bastırılamaz; başka bir uygulamaya, siteye, kanala veya kitaba konulamaz; satılamaz, çoğaltılamaz, dağıtılamaz, yayımlanamaz, değiştirilemez, başka bir ad altında sunulamaz. Metin, tercüme ve şerh başka yapay zekâ araçlarına verilerek kopyalanamaz, yeniden yazdırılamaz ve bunlardan benzer bir kitap yaptırılamaz. Kısa bir yer alınırsa el-Mihrâb kaynak gösterilir.</p><p>Kusur bize, doğru olan Allah’ın lutfuna aittir. Yanlış görürsen bize bildir. Rabbimiz okuyana, okutana ve emeği geçenlere faydalı ilim nasip eylesin.</p></details>`;
 function calListe(id, b, C){
   const top = C.uniteler.reduce((n, U) => n + U.etkinlik.filter(calSorulu).length, 0);
   V.innerHTML = bar(b.ad + ' · Çalışma kitabı', '/kitap/' + id) + `<div class="wrap cal">
@@ -662,7 +661,7 @@ function seslendir(t, btn){
 function kokSor(){
   const r = prompt('Sâlim (harf-i illet, hemze ve tekrarlı harf içermeyen) üç harfli bir kök yazın, örn: كتب', 'كتب'); if(!r) return;
   const k = r.replace(/[^ء-ي]/g, ''); if(k.length !== 3 || /[وياأإآءؤئى]/.test(k) || k[1] === k[2]) return toast('Şimdilik yalnızca sâlim üç harfli kökler çekilebiliyor');
-  const b = +prompt('Bâb numarası (1 Nasara · 2 Daraba · 3 Fetaha · 4 Alime · 5 Hasibe · 6 Kerume)', String(BABS[k] ? BABS[k][0] : 1)); if(!(b >= 1 && b <= 6)) return;
+  const BS = [0,1,2,3,4,6,5], b = BS[+prompt('Bâb numarası (1 Nasara · 2 Daraba · 3 Fetaha · 4 Alime · 5 Kerume · 6 Hasibe)', String(BABS[k] ? BS[BABS[k][0]] : 1))]; if(!b) return;
   EM.root = k; EM.bab = b; LS.set('medrese.emsile', EM); emsileOku();
   if(BABS[k] && BABS[k][0] !== b) toast(`Not: Kur’an’da bu kök ${BAB[BABS[k][0]].ad} bâbından geçiyor`);
 }

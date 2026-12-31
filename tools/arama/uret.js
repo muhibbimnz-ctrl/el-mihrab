@@ -35,7 +35,7 @@ function sayfa({yol,baslik,tanim,govde,ld,kok}){const url=SITE+'/'+yol;tanim=kes
 <style>${CSS}</style></head><body>
 <header><div class="kap"><img src="${kok}icon-192.png" alt="" width="38" height="38"><a href="${kok}tanitim">el-Mihrâb</a><a href="${kok}dersler">Bütün dersler</a></div></header>
 <main class="kap">${govde.replace(/(<a class="btn"[^]*?<\/a>)/,"$1"+IND)}${govde.includes('class="btn"')?'':IND}</main>
-<footer><div class="kap"><a href="${kok}tanitim">el-Mihrâb nedir?</a> · <a href="${kok}indir">Uygulamayı indir</a> · <a href="${kok}dersler">Bütün dersler ve kitaplar</a></div></footer>
+<footer><div class="kap"><a href="${kok}tanitim">el-Mihrâb nedir?</a> · <a href="${kok}indir">Uygulamayı indir</a> · <a href="${kok}dersler">Bütün dersler ve kitaplar</a><br>© el-Mihrâb · Hakları mahfuzdur. Okumak herkese serbesttir; izinsiz basılamaz, çoğaltılamaz, satılamaz, başka uygulamaya veya siteye konulamaz.</div></footer>
 <script src="${kok}indir.js?v=2" defer></script></body></html>
 `}
 const YOL=[],yayinci={'@type':'Organization',name:'el-Mihrâb',url:SITE};
