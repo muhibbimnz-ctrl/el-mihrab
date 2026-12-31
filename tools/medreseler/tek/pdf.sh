@@ -1,5 +1,5 @@
 #!/bin/bash
-# On iki tek kitabın PDF'i (depo kökünden): bash tools/medreseler/tek/pdf.sh [kitap…]
+# İlk yirmi sarf ve nahiv kitabının PDF'i (depo kökünden): bash tools/medreseler/tek/pdf.sh [kitap…]
 B() { [ -n "$S" ] && [[ " $S " != *" $1 "* ]] && return; python3 tools/medreseler/pdf_serh.py "$1" "$2" "$3" "$4"; }
 S="$*"
 B emsile "Emsile" "الأمثلة" "Müellifi kesin bilinmiyor"
@@ -14,3 +14,11 @@ B kavirab "Kavâidü’l-i‘râb" "الإعراب عن قواعد الإعرا�
 B acur "Âcurrûmiyye" "الآجرومية" "İbn Âcurrûm es-Sanhâcî (ö. 723/1323)"
 B katr "Katru’n-nedâ" "قطر الندى وبل الصدى" "İbn Hişâm el-Ensârî (ö. 761/1360)"
 B kafiye "el-Kâfiye" "الكافية" "İbnü’l-Hâcib (ö. 646/1249)"
+B hnahv "Hidâyetü’n-nahv" "هداية النحو" "Müellifi ihtilaflı"
+B nmir "Nahv-i Mîr" "نحو مير" "Seyyid Şerîf el-Cürcânî (ö. 816/1413)"
+B serhmie "Şerhu Mieti âmil" "شرح مائة عامل" "Metin: Abdülkāhir el-Cürcânî (ö. 471/1078); şârihi ihtilaflı"
+B munsaib "Münşaib" "المنشعب" "Müellifi ihtilaflı"
+B mizan "Mîzânü’s-Sarf" "ميزان الصرف" "Müellifi ihtilaflı"
+B penc "Penc Genc" "پنج گنج" "Müellifi ihtilaflı"
+B siga "İlmü’s-sîga" "علم الصيغة" "Müftî İnâyet Ahmed Kâkûrevî"
+B sarfmir "Sarf-ı Mîr" "صرف مير" "Seyyid Şerîf el-Cürcânî (ö. 816/1413)"

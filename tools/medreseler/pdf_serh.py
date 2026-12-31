@@ -8,7 +8,7 @@ CILT=int(sys.argv[5]) if len(sys.argv)>5 else 0;U0=0   # cilt cilt PDF (ihtiyar)
 if CILT:
     cs=f'tools/medreseler/kaynak/{k}-unite/ciltler.txt'   # tek klasörlü kitap (minhactalib): her cildin ünite sayısı burada
     SY=[int(x) for x in open(cs).read().split()][:CILT] if os.path.exists(cs) else [len(glob.glob(f'tools/medreseler/kaynak/{k}-unite/{c}/[0-9]*.txt')) for c in range(1,CILT+1)];U0=sum(SY[:-1]);MK0=Z[0].get('mk');Z=Z[U0:U0+SY[-1]];Z[0]['mk']=MK0
-ET=[u for i in range(99) for u in (json.load(open(f'data/medreseler/serh/{k}-et-{i}.json',encoding='utf8')) if os.path.exists(f'data/medreseler/serh/{k}-et-{i}.json') else [])]
+ET=[[x for x in u if x] for i in range(99) for u in (json.load(open(f'data/medreseler/serh/{k}-et-{i}.json',encoding='utf8')) if os.path.exists(f'data/medreseler/serh/{k}-et-{i}.json') else [])]
 js=open('medreseler.js',encoding='utf8').read()
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(re.findall(r"(\w+):'([^']*)'",re.search(r'const HDA=\{(.*?)\}',js)[1]))
 MUK=json.loads(re.search(r'const MUKADDIME=(\[.*?\]);\n',js)[1])
@@ -32,7 +32,7 @@ ilk=lambda c:str(c).split('|')[0]
 BO='<span class="bo"></span>'
 SRH=(('kd','Kaide'),('sb','Sebebi'),('mi','Adım adım misal'),('is','İstisna ve ihtilaf'),('ht','Sık yapılan hata'),('ns','İ‘râb yaparken nasıl söylenir?'))
 def tekek(o):
-    h=[kut(b,o.get(t,[])) for t,b in SRH]
+    h=[kut(ad_('dk' if t=='ht' else t,b),o.get(t,[])).replace('class="q"',f'class="q rk {"dk" if t=="ht" else t}"',1) if RZ and t in('kd','ht') else kut(b,o.get(t,[])) for t,b in SRH]
     for C in o.get('ir',[]):
         n=any(len(x)>5 and x[5] for x in C['k']);h.append(f'<div class="q"><b class="h">Tam i‘râb</b><p class="ar irc">{e(C["c"],False)}</p>'+(f'<p class="irm">{yz(" · ".join(x for x in (C.get("qa"),C.get("m")) if x))}</p>' if C.get('qa') or C.get('m') else '')+tab([['Kelime','Görevi','İ‘râbı','Alâmeti','Âmili']+(['Not'] if n else [])]+[[(x[j] if j<len(x) and x[j] else '—') for j in range(6 if n else 5)] for x in C['k']])+'</div>')
     if o.get('th'):h.append('<div class="q"><b class="h">Kelime tahlilleri</b>'+tab([['Kelime','Aslî harfler','Zâid harfler','Bâb','Kısım','Not']]+[[x[0],x[1] or '—',x[2] or 'yok',x[3] or '—',x[4] or '—',(x[5] if len(x)>5 else '') or ''] for x in o['th']])+'</div>')
