@@ -7,7 +7,7 @@ Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
 - Biten: 1.–63. ünite, üç kitapta. Hata 0, metin farkı 0.
 - Sahibi 1. üniteyi gördü, “Devam et” dedi. Üç kitap bitene kadar sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
 - Yalnız biten ünitelerin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
-- Mukaddimeler en son. `00.txt` şimdilik geçicidir.
+- Üç mukaddime yazıldı (00.txt). Sırada KOMUT 13. madde: okumalar, vezin, PDF, site denemesi, yayın.
 
 ## Çalışma sırası (`tools/medreseler/kaynak` içinden)
 1. `<kitap>-unite/NN.txt` yazılır (harekeli metin, tercüme, izah); `cevhere-duz.py <kitap> <ünite> "بيت …"` düz metni çıkarır; `cevhere-kars.py` baskılarla karşılaştırır.
