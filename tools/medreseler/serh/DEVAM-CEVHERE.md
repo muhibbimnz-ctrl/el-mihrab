@@ -7,7 +7,7 @@ Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
 - Biten: 1.–63. ünite, üç kitapta. Hata 0, metin farkı 0.
 - Sahibi 1. üniteyi gördü, “Devam et” dedi. Üç kitap bitene kadar sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
 - Yalnız biten ünitelerin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
-- Üç mukaddime yazıldı (00.txt). KOMUT 13. maddedeyiz. Vezin (306 mısra) okundu. Cevhere: birinci ve ikinci okuma tamam. İthâf ve Tuhfe: birinci okuma tamam (1–63). İthâf ve Tuhfe ikinci okuma tamam (0–63). Dipnotlar: 6218 kaynak yerinin hepsi sayfasında bulundu; ibareyi cümleyle yan yana okuma 9. üniteye geldi (döküm `/home/user/cevhere-kaynak/dnk.txt`). Kalan: bu okumanın sonu, PDF, site denemesi, yayın (main için önce sahibinden onay).
+- Üç mukaddime yazıldı (00.txt). KOMUT 13. maddedeyiz. Vezin (306 mısra) okundu. Cevhere: birinci ve ikinci okuma tamam. İthâf ve Tuhfe: birinci okuma tamam (1–63). İthâf ve Tuhfe ikinci okuma tamam (0–63). Dipnotlar: 6218 kaynak yerinin hepsi sayfasında bulundu; ibareyi cümleyle yan yana okuma tamam (1–63). Kalan: PDF, site denemesi, yayın (main için önce sahibinden onay).
 
 ## Çalışma sırası (`tools/medreseler/kaynak` içinden)
 1. `<kitap>-unite/NN.txt` yazılır (harekeli metin, tercüme, izah); `cevhere-duz.py <kitap> <ünite> "بيت …"` düz metni çıkarır; `cevhere-kars.py` baskılarla karşılaştırır.
