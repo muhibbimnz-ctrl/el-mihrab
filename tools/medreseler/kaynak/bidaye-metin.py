@@ -12,6 +12,22 @@ def paragraflar():   # plan.py ile aynı bölme: sayfa kesmesinde yarım kalan p
             if i==0 and P and not re.search(r'[.:؟!»"\]]\s*$',P[-1][1]) and not p.startswith('[') and not re.match(r'\s*(ال)?(مساله|باب|كتاب|فصل|قسم)',n(p)):P[-1][1]+=' '+p
             else:P.append([d['p'],p])
     return P
+def yon(l,u):   # ters düşmüş tırnaklar (:» … «): sayısı denk satırda sırayla açılır kapanır
+    if l.count('«')!=l.count('»'):return l
+    d=0;ters=0
+    for c in l:
+        d+=(c=='«')-(c=='»');ters|=d<0
+    if not ters and ':»' not in l and '«وَفِيهِ»' not in l:return l
+    if u in(5,62,81):i,j=l.index('«'),l.rindex('»');return l[:i+1]+re.sub(' *[«»] *',' ',l[i+1:j])+l[j:]   # iç içe söz: dıştaki kalır
+    o='';a=0
+    for q in re.split('([«»])',l):
+        if q not in ('«','»'):o+=q;continue
+        if not a and q=='»':o=o.rstrip()+' «\0'
+        elif a and q=='«':
+            o=o.rstrip();o=(o[:-1]+'»:' if o[-1]==':' else o+'»')+' '
+        else:o+=q
+        a^=1
+    return re.sub(r'» +(?=[.،؛:؟])','»',re.sub('\0 *','',o)).replace(' «»','»' if 'أَصْحَابَ الصَّوَامِعِ' in o else '').replace('» كَانَ إِذَا بَعَثَ',' كَانَ إِذَا بَعَثَ')
 def cift(l):   # dengesiz tırnak ve parantez: iç içe açılan ikinci « ile açılmadan kapanan » ve ) düşer, açık kalan ( cümle sonunda kapanır
     if l.count('«')!=l.count('»'):
         l=re.sub(r'» (أَنَّ (?:رَسُولَ اللَّهِ|النَّبِيَّ)[^«»]{0,60}?) «',r' «\1 ',l);o=[];a=0
@@ -64,6 +80,9 @@ def unite(u):
     T=re.sub(r'[:.،؛](?: ?[:.،؛])+',lambda m:m[0] if set(m[0])<={'.',' '} else next(x for x in ':.؛،' if x in m[0]),T)   # üst üste binmiş noktalama
     if int(u)>34:T=re.sub(r'(?m)^[\s.:،]*(?:[\d٠-٩]+)?\s*-\s+|^[\s:،]+|^[.؟]\s+','',T)   # neşredenin madde çizgileri
     if int(u)>16:T='\n'.join(cift(l) for l in T.split('\n'))
+    T='\n'.join(yon(l,int(u)) for l in T.split('\n'))
+    T=re.sub(r'(?<=اللَّهِ)\.\.(?= )','،',T);T=re.sub(r'(?<!\.)\.\.(?!\.)','.',T);T=T.replace('.؟','.').replace('الثَّمَرَةَ.»','الثَّمَرَةَ»');T=re.sub(r'\.(?: \.)+(?!\.)','.',T)   # artık noktalar
+    if int(u)==83:T=re.sub(r'(?<=[:.]) [١-٩] -(?= )','',T)   # madde rakamları
     L=[re.sub(' +',' ',l).strip() for l in T.split('\n') if l.strip()];hs=lambda x:re.findall('[\u0621-\u064a]+',H.sub('',x))   # harekesiz çıkan paragraflar: bidaye-hareke.txt
     for l in open(B+'bidaye-hareke.txt',encoding='utf8'):
         if l[0]=='#' or '|' not in l:continue
