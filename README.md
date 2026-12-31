@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## İlmü usûli’l-fıkh (Hallâf): yayında (31 Aralık 2026, sw v1276)
+- Abdülvehhâb Hallâf’ın İlmü usûli’l-fıkh’ı: 77 ünite, 1658 dipnot, tek ciltte PDF (1122 sayfa). Metnin tamamı (58.323 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=93`, `medreseler.js?v=83`.
+- Soru ve özet yalnız ilk 27 ünitededir (sahibinin kararı): `medreseler.js` içindeki `SORULU` öteki ünitelerde “Sına” adımını kaldırır.
+- Kalan (sahibinin sözüyle sonraya bırakıldı): mukaddime, PDF sayfalarına ve telefon ekranlarına tek tek bakmak. Metni `kaynak/hallaf-*` kurar; PDF’i `tools/medreseler/hallaf-pdf.py` üretir.
+
 ## Meşâriku’l-envâr (Sâgānî): kitap tamam (30 Aralık 2026, sw v1266)
 - Radıyyüddîn es-Sâgānî’nin Meşâriku’l-envâri’n-nebeviyye’si (Buhârî ve Müslim’den seçme hadisler): on iki bâb, 150 ünite, 2269 hadis, 7532 dipnot, tek ciltte PDF (1628 sayfa). Tahkik ve tercüme bizim çalışmamızdır. Şerh yalnız gereken 1891 hadistedir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=87`, `medreseler.js?v=76`.
 - Bu kitapta soru, temrin ve kelime listesi yoktur (sahibinin kararı): `medreseler.js` içindeki `SORUSUZ` kümesi “Alıştır” ve “Sına” adımlarını kaldırır, “Oku” ve “Ezber” kalır. Ayarları `tools/medreseler/kaynak/mesarik-site.py` işledi.

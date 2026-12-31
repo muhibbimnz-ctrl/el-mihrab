@@ -119,3 +119,7 @@ Abdülvehhâb Hallâf, ö. 1375/1956. Sahibinin tam komutu: `KOMUT-HALLAF.md`. K
 ## Rapora yazılacaklar
 - Kitabın yazılı bir şerhi archive.org'da ve Şâmile'de arandı, bulunamadı.
 - Hoca görmedi.
+
+## Yayın (31 Aralık 2026, v1276)
+- Sahibinin sözüyle ("Kitabı yayınla çabuk diğer işleri sonra yaparsın") mukaddimesiz yayınlandı. İki okuma yapıldı; hata 0, fark 0.
+- Kalan: mukaddime (`00.txt` şimdi yalnız rumuz cetveli), s. 76'dan sonraki neşir farklarının hallaf-notlar.txt'ye yazılması, PDF sayfalarına ve telefon ekranlarına tek tek bakış, rapor, Twitter görseli.
