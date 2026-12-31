@@ -3,7 +3,7 @@
 Komut: `KOMUT-BIDAYE.md` (aynen). Dal: `claude/sira-bidaye`. Silme yok (sahibinin onayından sonra, kitap bitince).
 
 ## Durum
-- TAM İKİNCİ OKUMA (sahibi "Oku" dedi, 31 Aralık): metin ile tercüme yan yana baştan sona okunuyor. Okunan: okuma dosyası 000–079 (70. dosyanın içi). Düzeltilen: 20 (kunut duası “bize”), 34, 35, 38, 44, 45, 46, 49, 50, 58, 60, 61, 64, 65, 68, 69. Düzeltmeler ünite dosyasında yapılır; sonunda kurma, PDF'nin değişen ciltleri ve yayın.
+- TAM İKİNCİ OKUMA (sahibi "Oku" dedi, 31 Aralık): metin ile tercüme yan yana baştan sona okunuyor. Okunan: okuma dosyası 000–113 (105. dosyanın içi). Düzeltilen: 20 (kunut duası “bize”), 34, 35, 38, 44, 45, 46, 49, 50, 58, 60, 61, 64, 65, 68, 69, 79, 82, 83, 86, 90, 91, 93, 94, 96, 101, 104. Düzeltmeler ünite dosyasında yapılır; sonunda kurma, PDF'nin değişen ciltleri ve yayın.
 - KİTAP BİTTİ (sw v1273): 117 ünite. Mukaddime `bidaye-unite/0.txt`, `00.txt` rumuz tablosudur; sitede ünite numarası dosya numarasından bir fazladır. PDF 5 cilt (`bidaye-unite/ciltler.txt`), `CHROME=… python3 bidaye-pdf.py <1..5>`; metin değişirse PDF yeniden üretilir. İkinci okuma: otomatik karşılaştırmanın işaretlediği yerlere bakıldı, kitap baştan sona cümle cümle ikinci kez okunmadı. Kalan: Fıkıh bölümüne sahibiyle birlikte bakmak.
 - Örnek aşaması bitti: 1. ünite (1/13–1/17) ve ondan çıkan 4 Fıkıh meselesi (abdestin farz oluşu, niyet, elleri yıkamak, mazmaza ve istinşâk).
 - 1. ünite ve Fıkıh meseleleri yayında (sw v1269). Sahibi "kitap bitene kadar durmadan devam et" dedi.
