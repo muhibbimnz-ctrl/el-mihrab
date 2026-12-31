@@ -1,0 +1,1870 @@
+# MEŞÂRİKU’L-ENVÂRİ’N-NEBEVİYYE — 1. kısım. mesarik-kur.py ile derlenir, elle değiştirilmez
+mk: Hamd, elçisinin sözünü ümmetine güvenilir râvilerle ulaştıran Allah’a mahsustur. Salât ve selâm, Efendimiz Muhammed Mustafâ’ya, onun âline, ashâbına ve hadisi bize kadar taşıyan imamlara olsun.
+mk: Buhârî ile Müslim’in Sahîh’leri, hadis kitaplarının en çok güvenilen ikisidir. Fakat ikisi de büyüktür, aynı hadis birkaç yerde ve uzun râvi zincirleriyle geçer. Bu iki kitaptaki sözleri râvi zincirleri olmadan bir araya getiren küçük bir kitap, okuyanın işini kolaylaştırır. Osmanlı medreselerinde bu ihtiyacı karşılayan kitaplardan biri Sâgānî’nin Meşâriku’l-envâr’ıdır. **el-Mihrâb** onu, tercümesi ve gerekli yerlerinin şerhiyle hazırladı.
+mk: # Kitap
+mk: Kitabın tam adı **Meşâriku’l-envâri’n-nebeviyye min sıhâhi’l-ahbâri’l-Mustafaviyye**’dir; “Hz. Mustafâ’nın sahih haberlerinden, Peygamber nurlarının doğduğu yerler” demektir. Bu adı müellif mukaddimesinde kendisi verir (Meşâriku’l-envâr, s. 57).
+mk: Müellif kitabı niçin yazdığını da anlatır. Daha önce **Misbâhu’d-dücâ** ve **eş-Şemsü’l-münîre** adında iki hadis kitabı yazmış, halk bunlara çok rağbet etmişti. Bunun üzerine Buhârî ile Müslim’in Sahîh’lerindeki hadisleri birleştirdi; Kudâî’nin eş-Şihâb’ı ile Uklîşî’nin en-Necm’inden sahih olanları da ekledi. Maksadı, sahih hadislerin “hacmi küçük bir kitapta” toplanmasıdır (s. 56–57).
+mk: Kitaba yalnız Resûlullah’ın (s.a.v.) sözleri alınmıştır. Hadisin râvi zinciri yazılmaz, yalnız onu nakleden sahâbînin adı verilir. Hadisin sebebi yahut kime söylendiği bazen kısaca bildirilir (s. 26–27).
+mk: # Tertibi
+mk: Kitap namaz, oruç, alışveriş gibi konulara göre sıralanmamıştır. Hadisler, başladıkları kelimeye göre on iki bâba ayrılır. «مَنْ» (kim) ile başlayanlar bir bâbda, «إِنَّ» (şüphesiz) ile başlayanlar başka bir bâbdadır. Aynı kelimeyle başlayan hadislerin sırasını ondan sonraki kelimenin harfleri belirler. İbn Melek bu tertibi, müellifin bu ilimdeki derinliğine delil sayar (Meşâriku’l-envâr, s. 23–26).
+mk: Bu tertibin iki faydası vardır. Baş tarafı bilinen bir hadis kolayca bulunur. Arapça okuyan da bir edatın hadislerdeki kullanılışını art arda görür. Buna karşılık bir konudaki hadisler kitabın değişik yerlerine dağılmıştır.
+mt: On iki bâb ve bu kitaptaki üniteleri
+| Bâb | Başlangıç kelimesi yahut konusu | Üniteler | Hadis |
+| Birinci | «مَنْ» (kim) | 1–13 | 196 |
+| İkinci | «إِنَّ» (şüphesiz) ve ona bağlı kelimeler | 14–36 | 325 |
+| Üçüncü | «لَا» (yoktur, yapma) | 37–49 | 210 |
+| Dördüncü | «إِذَا» (…dığı zaman) | 50–58 | 146 |
+| Beşinci | «مَا» ve «يَا» (ey) | 59–69 | 193 |
+| Altıncı | «لَيْسَ», «نِعْمَ», «بِئْسَ», «لَوْ», «خَيْرُ», «كُلُّ», «قَدْ» ve benzerleri | 70–82 | 179 |
+| Yedinci | Elif lâmlı kelime, «أَيُّ», soru hemzesi, «أَلَا», «أَمَّا» ve benzerleri | 83–97 | 259 |
+| Sekizinci | Sayı, yemin ve muzâri fiil | 98–107 | 142 |
+| Dokuzuncu | Mâzi fiil, «هَلْ» ve emir fiili | 108–131 | 331 |
+| Onuncu | Çeşitli neviler | 132–142 | 169 |
+| On birinci | Kudsî hadisler | 143–144 | 27 |
+| On ikinci | Dualar | 145–150 | 92 |
+mk: # Kitapta kaç hadis vardır?
+mk: Şârih Kâzerûnî’ye göre kitapta 2246 hadis vardır; Kâtib Çelebi’nin Keşfü’z-zunûn’unda da bu sayı yazılıdır. 2269 diyenler de olmuştur. Baskıyı hazırlayan Tevfîk Mahmûd Tekle’nin numaralaması 2272’de biter. Bu fark, bir hadisin ikinci rivayetinin kimi zaman ayrı, kimi zaman öncekiyle birlikte sayılmasından doğar (Meşâriku’l-envâr, s. 27). Bu kitapta Keşfü’l-Meşârik’in sayımına uyulmuştur ve **2269 hadis** vardır.
+mk: # Müellif: Sâgānî
+mk: Radıyyüddîn Ebü’l-Fezâil Hasan b. Muhammed b. Hasan el-Kureşî el-Adevî es-Sâgānî, Hz. Ömer’in soyundandır. 577 (1181) yılında Lahor’da doğdu, Gazne’de yetişti. İlk hocası babasıdır. Mekke’de uzun yıllar kaldı; Aden’de, Hindistan’da ve Bağdat’ta hadis dinledi. Abbâsî halifeleri Nâsır ve Müstansır onu ayrı zamanlarda Hindistan’a elçi olarak gönderdi (Meşâriku’l-envâr, s. 9–11).
+mk: Mezhebi Hanefî’dir. Asıl şöhreti lügat ilmindedir. Zehebî, Arap dilinde ilmin onda son bulduğunu söyler. Talebesi hâfız Dimyâtî de onu salih, doğru sözlü, boş sözden uzak duran bir hoca diye anlatır (s. 12–13). Cevherî’nin sözlüğünde bulunmayan kelimeleri **et-Tekmile**’de topladı. Büyük sözlüğü **el-Ubâbü’z-zâhir**’i ise tamamlayamadan vefat etti (s. 18). Uydurma hadisler hakkında da risale yazmıştır (s. 16–17).
+mk: 650 yılının 19 Şâbanında, bir cuma gecesi Bağdat’ta âniden vefat etti (1252). Önce evine defnedildi. Vasiyeti üzerine aynı yılın hac mevsiminde Mekke’ye götürüldü ve Ma‘lât kabristanında, Fudayl b. İyâz’ın yakınına gömüldü (s. 19–20).
+mk: # Şârih: Atûfî ve Keşfü’l-Meşârik
+mk: Hayreddîn Hızır b. Mahmûd b. Ömer el-Atûfî, on altıncı asırda yaşamış bir Osmanlı âlimidir. Merzifonludur. Tefsiri ve hadisi Bahşî Halîfe’den okudu; Hocazâde ile Efdalzâde de hocalarındandır. Sultan II. Bayezid onu sarayda muallim yaptı. Sonra bu vazifeyi bıraktı; İstanbul camilerinde cuma günleri vaaz etti ve tefsir okuttu. Muasırı Taşköprizâde onu tefsirde sağlam, meânî ve beyânda üstün bir âlim diye tanıtır. 948 (1541) yılında İstanbul’da vefat etti, Eyüp’te evinin yakınına defnedildi (Keşfü’l-Meşârik, 1. cildin mukaddimesi).
+mk: **Keşfü’l-Meşârik**, “Meşârik’in örtüsünü açmak” demektir. Müellif onu Kanûnî Sultan Süleyman’a ithaf etmiş ve 946 yılının rebîülevvel ayında (1539) bitirmiştir. İlk hadisi geniş geniş açıklamış, ötekilerde yalnız anlaşılması güç yerleri çözmekle yetinmiştir. Şerhte kelimenin mânası, hadisin sebebi, çelişir gibi görünen hadislerin arasını bulmak ve mezheplerin görüşleri vardır. Fıkıhta Hanefî mezhebini öne alır, öbür mezheplerin sözünü de söyler (1. cildin mukaddimesi).
+mk: Bu şerh, Meşârik’in tanınmış şerhlerinden sonra yazıldığı için onların sözlerini toplar ve tartar. En çok Bâbertî’nin, İbn Melek’in ve Erzincânî’nin şerhlerine bakar. Mukaddimesinde “bazı kardeşler” dediği kimse İbn Melek’tir; onun yanıldığını düşündüğü yerleri gösterir.
+mk: Eserin Arapça metninin tahkiki de Türkçeye tercümesi de **bizim çalışmamızdır**. Metin, Hacı Selim Ağa (nr. 230), Turhan Vâlide Sultan (nr. 63–64) ve Âtıf Efendi (nr. 541, 543) nüshaları karşılaştırılarak kuruldu.
+mk: # İbn Melek ve Mebâriku’l-ezhâr
+mk: Meşârik’in en tanınmış şerhi **Mebâriku’l-ezhâr**’dır. Müellifi İzzeddîn Abdüllatîf b. Abdülazîz, İbn Melek diye bilinir. Dedelerinden birinin adı “Ferişte”, yani melek olduğu için böyle anılmıştır. Aydınoğlu Mehmed Bey’in hocasıydı ve Tire’de kendi adıyla anılan medresede ders verdi. Şekāik müellifi onun 791 (1389) yılında hayatta olduğunu söyler. Şerhu’l-Menâr ve Şerhu Mecmai’l-bahreyn de onundur (Mebâriku’l-ezhâr, 1. cilt, nâşirin mukaddimesi, s. 12).
+mk: İbn Melek her hadiste rumuzun doğru olup olmadığına bakar, râvinin kaç hadisi bulunduğunu söyler ve hükümleri kısaca açıklar. Şerhi üzerine hâşiyeler yazılmış, hadisleri konularına göre yeniden sıralanmıştır (aynı yer, s. 3–4, 9–10). Bu kitapta Mebârik, Keşfü’l-Meşârik’in yetmediği yerde bakılacak ikinci kaynaktır. Açıklama isteyen yerlerde Keşfü’l-Meşârik yettiği için ondan ayrıca nakil yapılmadı. Atûfî’nin İbn Melek’ten naklettiği sözler ise onun adıyla yazıldı.
+mk: # Osmanlı’daki yeri
+mk: Meşâriku’l-envâr Osmanlı medreselerinin ders kitaplarındandı (Keşfü’l-Meşârik, inceleme bölümü, s. 39). Üzerine yazılan şerhlerin çoğu Anadolu’da ve Osmanlı ülkesinde kaleme alındı. Bâbertî, Erzincânî, İbn Melek, Kemalpaşazâde’ye nisbet edilen şerh, Şeyhzâde Muhyiddîn el-Kocevî ve Atûfî bunlardandır (Meşâriku’l-envâr, s. 29–31).
+mk: Keşfü’l-Meşârik’in Turhan Vâlide Sultan nüshası, üzerindeki kayda göre Kanûnî Sultan Süleyman’ın hazinesi için hazırlanmıştır. Eser Süleymaniye vakfiyesinde hadis kitapları arasında anılmıştır (aynı yer, s. 51, 62).
+mk: # Hadis rumuzları
+mk: Sâgānî her hadisin başına bir harf koyar. Bu harfler hadisin hangi kitapta bulunduğunu gösterir; mânalarını müellif mukaddimesinin sonunda kendisi açıklar (Meşâriku’l-envâr, s. 58).
+mt: Sâgānî’nin rumuzları
+| Rumuz | Mânası | Bu kitapta |
+| ق | Hadisi Buhârî de Müslim de rivayet etmiştir. | 985 hadis |
+| خ | Hadisi Buhârî rivayet etmiştir. | 376 hadis |
+| م | Hadisi Müslim rivayet etmiştir. | 908 hadis |
+mk: Rumuz her zaman tutmaz. Bazı hadisler ق rumuzuyla verildiği hâlde yalnız bir kitaptadır; bazısı da rumuzunun gösterdiği kitapta değil, öbüründedir. Râvi adında da böyle yerler vardır. Bunların bir kısmı müellifin yanılmasıdır, bir kısmı nüshaların birbirinden ayrılmasından doğar (Mebâriku’l-ezhâr, 1. cilt, nâşirin mukaddimesi, s. 9–10). Rumuz, baskıya ve hadis kitaplarına bakılarak yalnız kesin olan yerde düzeltildi; öbür yerlerde durum dipnotta söylendi.
+mk: # Bu çalışmada tutulan yol
+mk: Her hadiste önce numara, râvi ve rumuz yazıldı. Arkasından harekeli Arapça metin ve tercümesi geldi. Metin, Meşâriku’l-envâr’ın Dârü’l-Lübâb baskısıyla baştan sona karşılaştırıldı; kesin olan yanlışlar düzeltildi, nüsha farkları metne karıştırılmadı. Hadisin bir cümlesi şerhte yahut baskıda tamamlanıyorsa devamı yerine kondu.
+mk: Mânası açık olan hadise şerh yazılmadı. Şerh şu yerlere kondu: garip kelime, yanlış anlaşılabilecek söz, başka bir hadisle çelişir gibi görünen yer, mezheplerin ayrıldığı hüküm ve sebebi bilinmeden anlaşılmayan hadis. Uzun açıklamalar kısaltıldı, mânaları değiştirilmedi. Bir söz bir âlimin yahut bir mezhebin ise adıyla yazıldı. Bizden bir âyet, hadis yahut tercih eklenmedi.
+mk: Hadislerin Buhârî ve Müslim’deki numaraları, el-Mihrâb’daki hadis kitaplarına göredir. Lafız farklıysa “yakın lafızla”, yalnız mâna birse “mânaca yakın lafızla” denildi. Bir hadis o kitapta bulunamadıysa bu da yazıldı. Dipnotta her açıklamanın Keşfü’l-Meşârik’teki cildi ve sayfası gösterildi.
+mk: Hadisten hüküm çıkarmak ayrı bir ilimdir. Buradaki açıklamalar hadisi anlamaya yardım içindir, **fetva yerine geçmez**. Çalışma henüz bir hocanın önünde baştan sona okunmamıştır.
+mk: # Rumuzlar
+mk: Eski şerhlerde metin ص, şerh ش harfiyle gösterilirdi. Bu kitapta da bölümlerin adı yerine rumuzları konuldu.
+mt: Bölümlerin rumuzları
+| Rumuz | Mânası |
+| ص | Hadisin Arapça metni |
+| ت | Tercüme |
+| ش | Şerh |
+| حا | Hâşiye: dipnotlar ve kaynaklar |
+mk: # Hakları
+mk: Hadisler Resûlullah’ındır (s.a.v.), kitap ve şerh müelliflerinindir; tahkik, tercüme ve tertip bizim emeğimizdir. Okunması, ders halkasında okutulması ve şahsî kullanım için çıktısının alınması serbesttir. Yazılı izin olmadan satılamaz, çoğaltılıp yayımlanamaz, değiştirilemez ve başka bir ad altında sunulamaz.
+mk: İsabet Allah’ın lutfundan, kusur bizdendir. Yanlış görenin bildirmesi bu esere en büyük yardımdır. Rabbimiz Sâgānî’ye, Atûfî’ye, İbn Melek’e ve bu kitabı okutan hocalara rahmet eylesin; okuyanı, Resûlü’nün sözünü öğrenip onunla amel eden kullarından kılsın.
+mk: — el-Mihrâb
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (١) | Birinci bâb: «مَنْ» ile başlayan hadisler (1)
+bs: 1. Ebû Hüreyre (ö. 59/679) · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ آمَنَ بِاللهِ وَرَسُولِهِ، وَأَقَامَ الصَّلَاةَ، وَصَامَ رَمَضَانَ، كَانَ حَقًّا عَلَى اللهِ أَنْ يُدْخِلَهُ الْجَنَّةَ، هَاجَرَ فِي سَبِيلِ اللهِ أَوْ جَلَسَ فِي أَرْضِهِ الَّتِي وُلِدَ فِيهَا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah’a ve Resûlü’ne îmân eder, namazı dosdoğru kılar ve ramazan orucunu tutarsa, ister Allah yolunda hicret etsin ister doğduğu toprakta otursun, onu cennete koymak Allah üzerine bir hak olur.”[^1][^2]
+k: Hadisin mânası şudur: Allah’a ve Resûlü’ne gerektiği gibi îmân eden, namazı ve orucu gerektiği gibi yerine getiren, İslâm’ın diğer hükümlerini de gözeten kimseyi Allah cezasız cennete koyar.[^3]
+k: “Allah üzerine bir hak olur” sözü, kulun Allah’tan alacağı bulunduğunu bildirmez. Hiçbir kulun Allah üzerinde hakkı yoktur, çünkü bütün mevcudatın yaratıcısı ve mâliki O’dur. Atûfî’nin izahına göre burada benzetme vardır: Allah vaadinden dönmediği için, kulunu cennete koyması, ödenmesi lâzım olan bir hakka benzetilmiştir.[^4]
+k: Zekât ile hac hadiste anılmamıştır. Atûfî bunun için üç ihtimal gösterir: Namaz ile orucun anılması öbür hükümleri anmaya hâcet bırakmamıştır; yahut dinleyenlerin fakirlik gibi bir hâli gözetilmiştir; yahut hadis, zekât ile hac farz kılınmadan önce söylenmiştir.[^5][^6]
+k: “Hicret etsin” sözünden maksat cihaddır; hadisin “cihad etsin” lafzıyla gelen rivayeti bunu gösterir. Cihad her mümine ayrı ayrı farz değildir, bir kısım müminlerin yapmasıyla diğerlerinden düşer. Bu yüzden ona gücü yetmeyen de bu müjdenin içindedir. Cihad edenlerin cennetteki yüksek dereceleri ise hadisin Buhârî’deki devamında ayrıca bildirilmiştir.[^7]
+ky: Buhârî 7423 | Tevhîd, 22. bâb
+ky: Keşfü’l-Meşârik 1/5; Meşâriku’l-envâr s. 59 | hadisin metninin yeri (baskıda 1 numara)
+ky: Keşfü’l-Meşârik 1/41 | hadisin mânası
+ky: Keşfü’l-Meşârik 1/43 | “hak” sözünün mânası
+ky: Keşfü’l-Meşârik 1/40 | namaz ve orucun anılıp öbürlerinin anılmaması
+ky: Keşfü’l-Meşârik 1/42 | öbür iki ihtimal
+ky: Keşfü’l-Meşârik 1/46 | hicretten maksadın cihad oluşu ve hadisin devamı; cihadın farz-ı kifâye oluşu
+bs: 2. Zeyd b. Hâlid el-Cühenî (ö. 78/697) · ق
+p: زَيْدُ بْنُ خَالِدٍ الْجُهَنِيُّ: «مَنْ آوَى ضَالَّةً فَهُوَ ضَالٌّ مَا لَمْ يُعَرِّفْهَا»
+t: Zeyd b. Hâlid el-Cühenî’den: “Kim yitik bir hayvanı yanına alırsa, onu ilan etmediği sürece dalâlettedir.”[^1][^2][^3]
+k: ضَالَّة yitmiş hayvandır. Burada kendisini yırtıcılardan koruyan, su ve otlak bulmaya gücü yeten deve, sığır ve at kastedilmiştir.[^4]
+k: Bu hayvanların alınmasında mezhepler ayrılmıştır. Mâlik ile Şâfiî’ye göre çölde bulunan deveyi yahut sığırı bırakmak daha faziletlidir, çünkü İslâm’ın evvelinde bunların alınması yasaktı. Hanefîlere göre ise zayi olmasından endişe edildiği için almak ve ilan etmek müstehaptır. Onlar Osman’ın (r.a.) uygulamasına bakmışlardır: Zamanında başkasının malını haksız yere almaya meyil çoğalınca, yitik hayvanların alınıp ilan edilmesini uygun görmüştür. Koyun gibi hayvanları almanın müstehap olduğunda ise üç mezhep ittifak etmiştir.[^4]
+k: “Dalâlettedir” sözü iki mânaya gelir: Alan kimse âhirette günahkârdır yahut hayvan telef olursa onu öder. Atûfî birinci mânayı daha açık bulur.[^5]
+k: İlan müddetini Muhammed, Mâlik ve Şâfiî bir yıl olarak takdir etmiştir. Atûfî’nin sahih dediği görüşe göre ise belli bir müddet yoktur; sahibinin artık aramayacağı zannı galip gelinceye kadar ilan edilir.[^5]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Müslim 4510 | Lukata, 12. hadis
+ky: Keşfü’l-Meşârik 1/47; Meşâriku’l-envâr s. 59 | hadisin metninin yeri (baskıda 2 numara)
+ky: Keşfü’l-Meşârik 1/48 | kelimenin mânası; mezheplerin görüşleri ve delilleri
+ky: Keşfü’l-Meşârik 1/49 | “dalâlettedir” sözünün iki mânası; ilan müddeti
+bs: 3. İbn Abbas (ö. 68/687) · ق
+p: ابْنُ عَبَّاسٍ: «مَنِ ابْتَاعَ طَعَامًا فَلَا يَبِعْهُ حَتَّى يَسْتَوْفِيَهُ»
+t: İbn Abbas’tan: “Kim bir taam satın alırsa onu tam olarak teslim almadıkça satmasın.”[^1][^2][^3]
+k: Taam ile buğday, arpa, hurma, kuru üzüm ve benzeri yiyecekler kastedilmiştir. Satın alınan yiyeceğin teslim alınmadan satılması câiz değildir; bu hüküm, sözüne itibar edilmeyen kimseler dışında, ittifakla kabul edilmiştir.[^4]
+k: Yiyecekten başka mallarda mezhepler ayrılmıştır. Muhammed ile Şâfiî’ye göre akar da menkul de teslim alınmadan satılamaz. Ebû Hanîfe ile Ebû Yûsuf’a göre menkul satılamaz, akar satılabilir. Mâlik’e göre yasak yalnız yiyecek hakkındadır. Ahmed b. Hanbel’den nakledilene göre yasak, ölçülen ve tartılan şeylerdedir.[^5]
+ky: Buhârî 2136 | Büyû‘, 55. bâb; bu lafızla râvisi İbn Ömer’dir, İbn Abbas’ın rivayeti 2135’tir
+ky: Müslim 3837 | Büyû‘, 29. hadis
+ky: Keşfü’l-Meşârik 1/50; Meşâriku’l-envâr s. 59 | hadisin metninin yeri (baskıda 3 numara)
+ky: Keşfü’l-Meşârik 1/50 | taamın mânası ve ittifak edilen hüküm
+ky: Keşfü’l-Meşârik 1/51 | mezheplerin görüşleri
+bs: 4. İbn Ömer (ö. 73/692) · م
+p: ابْنُ عُمَرَ: «مَنِ ابْتَاعَ نَخْلًا بَعْدَ أَنْ تُؤَبَّرَ فَثَمَرَتُهَا لِلَّذِي بَاعَهَا إِلَّا أَنْ يَشْتَرِطَهَا الْمُبْتَاعُ، وَمَنِ ابْتَاعَ عَبْدًا فَمَالُهُ لِلَّذِي بَاعَهُ إِلَّا أَنْ يَشْتَرِطَهُ الْمُبْتَاعُ»
+t: İbn Ömer’den: “Kim aşılandıktan sonra bir hurmalık satın alırsa, satın alan onu şart koşmadıkça meyvesi satanındır. Kim bir köle satın alırsa, satın alan onu şart koşmadıkça kölenin malı satanındır.”[^1][^2]
+k: Aşılamak, dişi hurmanın tomurcuk kabını yarıp içine erkek hurmanın tomurcuğundan bir şey serpmektir.[^3]
+k: Aşılanmamış ağacın satışında mezhepler ayrılmıştır. Mâlik ile Şâfiî, “aşılandıktan sonra” kaydının zıddını da delil sayar: Ağaç aşılanmamışsa meyvesi satışa girer. Ebû Hanîfe bu kaydı böyle bir delil saymaz; ona göre aşılamadan önceki hüküm de sonraki gibidir, görünmeye başlayan meyve şart koşulmadıkça satışa girmez.[^3]
+k: Hadiste “kölenin malı” denilmesi, kölenin mala sahip olup olmadığı bahsini doğurmuştur. Ebû Hanîfe’ye ve son görüşünde Şâfiî’ye göre köle, efendisi kendisine temlik etse bile mala mâlik olmaz; malın ona izafe edilmesi, elinde bulunması ve tasarrufuna izin verilmesi sebebiyledir. Mâlik’e ve eski görüşünde Şâfiî’ye göre efendisi temlik ederse mâlik olur.[^4]
+ky: Müslim 3905 | Büyû‘, 80. hadis
+ky: Keşfü’l-Meşârik 1/51; Meşâriku’l-envâr s. 59 | hadisin metninin yeri (baskıda 4 numara)
+ky: Keşfü’l-Meşârik 1/52 | aşılamanın mânası; aşılanmamış ağacın meyvesi
+ky: Keşfü’l-Meşârik 1/53 | kölenin mala mâlik olması; malın köleye izafe edilmesi
+bs: 5. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنِ ابْتُلِيَ مِنْ هَذِهِ الْبَنَاتِ بِشَيْءٍ فَأَحْسَنَ إِلَيْهِنَّ كُنَّ لَهُ سِتْرًا مِنَ النَّارِ»
+t: Âişe radıyallahu anhâ’dan: “Kim bu kızlardan bir şeyle imtihan edilir de onlara ihsanda bulunursa, onlar onun için ateşe karşı bir örtü olurlar.”[^1][^2][^3]
+k: Hadisin sebebi şudur: Âişe’nin (r.a.) yanına iki kızıyla bir kadın gelip bir şey istemişti. Âişe’nin yanında bir hurmadan başka bir şey yoktu, onu kadına verdi. Kadın hurmayı iki kızı arasında bölüştürdü, kendisi yemedi. Âişe bunu anlatınca Resûlullah (s.a.v.) bu hadisi söyledi.[^4]
+k: “İmtihan edilirse” denilmesi, insanların örfünde kız çocuğunun sıkıntı sayılmasındandır. Kızlara ihsan üç şeyle olur: Onları başkasına muhtaç etmeyecek şekilde yedirip giydirmek, dinlerini öğretip güzel ahlâkla terbiye etmek ve sâlih denkleriyle evlendirmek.[^5]
+ky: Buhârî 5995 | Edeb, 18. bâb
+ky: Müslim 6693 | Birr ve sıla, 147. hadis
+ky: Keşfü’l-Meşârik 1/54; Meşâriku’l-envâr s. 60 | hadisin metninin yeri (baskıda 5 numara)
+ky: Keşfü’l-Meşârik 1/54 | hadisin sebebi
+ky: Keşfü’l-Meşârik 1/55 | imtihan sözünün ve ihsanın mânası
+bs: 6. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَبْطَأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Ameli kendisini geri bırakan kimseyi nesebi hızlandırmaz.”[^1][^2]
+k: İşlediği mâsiyet yüzünden ateş ehlinden olan kimseyi soyunun şerefi cennet ehlinden kılmaz. Kur’an’da bildirilen, mümin çocukların mümin babalarına ve annelerine katılması ise cennete girenler hakkındadır; hadis buna aykırı değildir.[^3]
+ky: Müslim 6853 | Zikir ve dua, 38. hadis
+ky: Keşfü’l-Meşârik 1/55; Meşâriku’l-envâr s. 60 | hadisin metninin yeri (baskıda 6 numara)
+ky: Keşfü’l-Meşârik 1/56 | hadisin mânası ve âyetle birlikte anlaşılması
+bs: 7. Enes (ö. 93/712) · م
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ قَالَ: مُرَّ بِجَنَازَةٍ فَأُثْنِيَ عَلَيْهَا خَيْرٌ، فَقَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «وَجَبَتْ وَجَبَتْ وَجَبَتْ»، وَمُرَّ بِجَنَازَةٍ فَأُثْنِيَ عَلَيْهَا شَرٌّ، فَقَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «وَجَبَتْ وَجَبَتْ وَجَبَتْ»،
+p: قَالَ عُمَرُ رَضِيَ اللهُ عَنْهُ: فِدَاكَ أَبِي وَأُمِّي، مُرَّ بِجَنَازَةٍ فَأُثْنِيَ عَلَيْهَا خَيْرٌ فَقُلْتَ: وَجَبَتْ وَجَبَتْ وَجَبَتْ، وَمُرَّ بِجَنَازَةٍ فَأُثْنِيَ عَلَيْهَا شَرٌّ فَقُلْتَ: وَجَبَتْ وَجَبَتْ وَجَبَتْ.
+p: فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ أَثْنَيْتُمْ عَلَيْهِ خَيْرًا وَجَبَتْ لَهُ الْجَنَّةُ، وَمَنْ أَثْنَيْتُمْ عَلَيْهِ شَرًّا وَجَبَتْ لَهُ النَّارُ، أَنْتُمْ شُهَدَاءُ اللهِ فِي الْأَرْضِ، أَنْتُمْ شُهَدَاءُ اللهِ فِي الْأَرْضِ، أَنْتُمْ شُهَدَاءُ اللهِ فِي الْأَرْضِ»
+t: Enes radıyallahu anh şöyle demiştir: “Bir cenaze geçirildi ve hakkında hayırla söz edildi. Allah’ın Peygamberi sallallahu aleyhi ve sellem ‘Vâcip oldu, vâcip oldu, vâcip oldu’ buyurdu. Bir cenaze daha geçirildi ve hakkında şerle söz edildi. Allah’ın Peygamberi sallallahu aleyhi ve sellem ‘Vâcip oldu, vâcip oldu, vâcip oldu’ buyurdu.
+t: ¶ Ömer radıyallahu anh şöyle dedi: ‘Babam ve annem sana feda olsun. Bir cenaze geçirildi, hakkında hayırla söz edildi, vâcip oldu, vâcip oldu, vâcip oldu dedin. Bir cenaze geçirildi, hakkında şerle söz edildi, vâcip oldu, vâcip oldu, vâcip oldu dedin.’
+t: ¶ Resûlullah sallallahu aleyhi ve sellem şöyle buyurdu: ‘Kimi hayırla anarsanız ona cennet vâcip olur, kimi şerle anarsanız ona ateş vâcip olur. Siz yeryüzünde Allah’ın şahitlerisiniz, siz yeryüzünde Allah’ın şahitlerisiniz, siz yeryüzünde Allah’ın şahitlerisiniz.’”[^1][^2]
+k: Ölülere sövmek yasaklandığı hâlde burada bir ölünün şerle anılmasından söz edilir. Atûfî’ye göre arada zıtlık yoktur: Şerle anılan, kâfir yahut münafık ölüsüdür; yasak ise müminlerin ölülerine sövmek hakkındadır. Bezzâr’ın rivayetinde ikinci cenaze için “Allah’a ve Resûlü’ne buğzederdi” denilmesi bunu teyit eder.[^3][^4]
+k: Mümin bir ölünün kusuru, onu tahkir için değil de dinleyenleri aynı yoldan sakındırmak için anılırsa, bu yasaklanan sövme değildir.[^3]
+k: Şahitlik edenlerin en azı ikidir. Ömer’in (r.a.) rivayet ettiği hadiste, dört, üç yahut iki kişinin hayırla şahitlik ettiği Müslümanın cennete konulacağı bildirilir. Bu, yalnız îmân ehli hakkındadır; îmânı olmayana şahitlik fayda vermez.[^5][^4]
+ky: Müslim 2200 | Cenâiz, 60. hadis
+ky: Keşfü’l-Meşârik 1/56; Meşâriku’l-envâr s. 60 | hadisin metninin yeri (baskıda 7 numara)
+ky: Keşfü’l-Meşârik 1/57 | ölülere sövme yasağı ile hadisin birlikte anlaşılması; kusurun dinî bir maslahatla anılması
+ky: Keşfü’l-Meşârik 1/58 | Bezzâr’ın rivayeti; Ömer’in (r.a.) hadisi
+ky: Keşfü’l-Meşârik 1/59 | şahitlerin sayısı
+bs: 8. Enes · ق
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ أَحَبَّ أَنْ يَسْأَلَ عَنْ شَيْءٍ فَلْيَسْأَلْ، فَلَا تَسْأَلُونِي عَنْ شَيْءٍ إِلَّا أَخْبَرْتُكُمْ مَا دُمْتُ فِي مَقَامِي»
+t: Enes radıyallahu anh’dan: “Kim bir şey sormak isterse sorsun. Bu yerimde bulunduğum sürece bana neyi sorarsanız sorun, onu size haber veririm.”[^1][^2][^3]
+k: Hadisin sebebi şudur: Münafıklardan ve şüphe edenlerden bir topluluk, sordukları bazı şeylerde Resûlullah’ı (s.a.v.) âciz bıraktıklarını söyleyip ona dil uzatmıştı. Resûlullah buna öfkelendi. Öğle yahut ikindi namazından sonra minberde hutbe okudu, kıyameti andı, sonra bu sözü söyledi.[^4]
+k: “Bir şey” ile bilhassa âhiret hâlleri kastedilmiştir; başka şeyleri içine alması da muhtemeldir. Nitekim Abdullah b. Huzâfe babasının kim olduğunu sormuş, “Baban Huzâfe’dir” cevabını almıştır. “Yerim” ile o anda minberin üzerinde durduğu yer kastedilmiştir.[^5][^4]
+ky: Buhârî 540 | Mevâkītü’s-salât, 11. bâb
+ky: Müslim 6121 | Fezâil, 136. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/60; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 8 numara)
+ky: Keşfü’l-Meşârik 1/61 | hadisin sebebi; Abdullah b. Huzâfe’nin sorusu
+ky: Keşfü’l-Meşârik 1/60 | sorulan şeyin ve “yerim” sözünün mânası
+bs: 9. Sehl b. Sa‘d (ö. 91/710) · خ
+p: سَهْلُ بْنُ سَعْدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ أَحَبَّ أَنْ يَنْظُرَ إِلَى رَجُلٍ مِنْ أَهْلِ النَّارِ فَلْيَنْظُرْ إِلَى هَذَا». يَعْنِي رَجُلًا كَانَ يُقَاتِلُ الْمُشْرِكِينَ، وَقَتَلَ فِي الْأَخِيرِ نَفْسَهُ.
+t: Sehl b. Sa‘d radıyallahu anh’dan: “Kim ateş ehlinden bir adama bakmak isterse şuna baksın.” Müşriklerle savaşan ve sonunda kendini öldüren bir adamı kastetmiştir.[^1][^2]
+k: Adamın adı Kuzmân’dır; söz Hayber gazvesinde söylenmiştir. O, müşriklere karşı şiddetle savaşıyordu, bu yüzden sözü işitenler hayret etti. Bir kişi onun peşine takıldı. Adam yaralandı, yaranın acısına sabredemeyip kılıcının üzerine yüklenerek kendini öldürdü. Bunun üzerine Resûlullah (s.a.v.) “Ameller ancak sonlarına göredir” buyurdu.[^3]
+k: Ateş ehlinden sayılmasının sebebi hakkında Atûfî birkaç ihtimal gösterir: Münafıktı; yahut kendini öldürmeyi helâl saymıştı; yahut helâl saymadan bu günahı işlediği için ateşe girecek, fakat orada ebedî kalmayacaktı.[^4]
+ky: Buhârî 6493 | Rikāk, 33. bâb
+ky: Keşfü’l-Meşârik 1/63; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 9 numara)
+ky: Keşfü’l-Meşârik 1/63 | adamın adı ve hadise
+ky: Keşfü’l-Meşârik 1/64 | ateş ehlinden sayılmasının sebebi
+bs: 10. Ebû Mûsâ (ö. 44/665) ve Âişe · م
+p: أَبُو مُوسَى وَعَائِشَةُ رَضِيَ اللهُ عَنْهُمَا: «مَنْ أَحَبَّ لِقَاءَ اللهِ أَحَبَّ اللهُ لِقَاءَهُ، وَمَنْ كَرِهَ لِقَاءَ اللهِ كَرِهَ اللهُ لِقَاءَهُ»
+t: Ebû Mûsâ ve Âişe radıyallahu anhümâ’dan: “Kim Allah’a kavuşmayı severse Allah da ona kavuşmayı sever, kim Allah’a kavuşmayı istemezse Allah da ona kavuşmayı istemez.”[^1][^2]
+k: Bu söz üzerine “Biz ölümü sevmeyiz” denilince Resûlullah (s.a.v.) maksadın bu olmadığını bildirmiştir: Mümine ölüm geldiğinde Allah’ın rızası ve ikramı müjdelenir, o da Allah’a kavuşmayı sever. Kâfire ise Allah’ın azabı müjdelenir, o da Allah’a kavuşmayı istemez. Demek ki hadisteki sevmek ve istememek, can çekişme sırasında hâsıl olandır.[^3][^4]
+k: Ölümden tabiî olarak hoşlanmamak her nefiste vardır, hadiste kastedilen bu değildir. Ebû Ubeyd’e göre kötülenen, dünyayı âhirete tercih etmek ve peşin hazlara meyletmektir.[^5]
+k: Allah’ın kuluna kavuşmayı sevmesi ona ihsan etmesi, istememesi ise onu rahmetinden uzaklaştırması demektir.[^6][^7]
+ky: Müslim 6828 (Ebû Mûsâ) ve 6822 (Âişe) | Zikir ve dua
+ky: Keşfü’l-Meşârik 1/65; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 10 numara)
+ky: Keşfü’l-Meşârik 1/67 | Resûlullah’ın açıklaması
+ky: Keşfü’l-Meşârik 1/68 | sevmek ve istememenin vakti
+ky: Keşfü’l-Meşârik 1/69 | tabiî hoşlanmayış; Ebû Ubeyd’in sözü
+ky: Keşfü’l-Meşârik 1/65 | Allah hakkında sevmenin mânası
+ky: Keşfü’l-Meşârik 1/70 | Allah hakkında istememenin mânası
+bs: 11. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنِ احْتَبَسَ فَرَسًا فِي سَبِيلِ اللهِ إِيمَانًا بِاللهِ وَتَصْدِيقًا بِوَعْدِهِ فَإِنَّ شِبَعَهُ وَرِيَّهُ وَرَوْثَهُ وَبَوْلَهُ فِي مِيزَانِهِ يَوْمَ الْقِيَامَةِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah’a îmân ederek ve vaadini tasdik ederek Allah yolunda bir at bağlarsa, onun tokluğu, suya kanması, tersi ve bevli kıyamet günü onun mîzanındadır.”[^1][^2]
+k: “Allah yolunda at bağlamak” sözünün iki mânaya ihtimali vardır. Birincisi atı cihad için vakfetmektir; Şâfiî’nin ve Hanefîlerden bazısının mezhebi buna uygundur. İkincisi, atı mülkünde tutup cihad niyetiyle beslemektir. Herevî, atı bağlamanın vakıftan ibaret olmadığını, bu sebeple hadisin hayvan vakfının câiz olduğuna delâlet etmediğini söyler ve ikinci mânayı daha açık bulur.[^3][^4]
+k: Atın yediği, içtiği ve çıkardığı şeylerin mîzanda bulunması, o miktarda sevap yazılması demektir. Bu sevap, atı övünme ve kibir için değil, Allah’ın rızası için bağlayanındır.[^5]
+ky: Buhârî 2853 | Cihâd, 45. bâb
+ky: Keşfü’l-Meşârik 1/72; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 11 numara)
+ky: Keşfü’l-Meşârik 1/72 | iki ihtimal
+ky: Keşfü’l-Meşârik 1/73 | Herevî’nin görüşü
+ky: Keşfü’l-Meşârik 1/74 | mîzanda bulunmasının mânası
+bs: 12. Ma‘mer b. Abdullah b. Nâfi‘ · م
+p: مَعْمَرُ بْنُ عَبْدِ اللهِ بْنِ نَافِعٍ رَضِيَ اللهُ عَنْهُ: «مَنِ احْتَكَرَ فَهُوَ خَاطِئٌ»
+t: Ma‘mer b. Abdullah b. Nâfi‘ radıyallahu anh’dan: “Kim ihtikâr yaparsa o günahkârdır.”[^1][^2]
+k: İhtikâr, satın alınan şeyi fiyatı arttığında satmak için bir müddet bekletmektir.[^3]
+k: Yasağın neleri içine aldığında ihtilaf edilmiştir. Âlimlerin cumhuruna ve dört imamdan meşhur olan görüşe göre yasak, halkın çarşısından satın alınan ve biriktirilmesi insanlara zarar veren gıda hakkındadır. Ebû Yûsuf’a göre bekletilmesi umuma zarar veren her şey ihtikâra girer. Muhammed’den elbisede ihtikâr olmadığı nakledilmiştir.[^4]
+k: Kişinin kendi arazisinden kaldırdığı yahut başka beldeden getirdiği mal, Ebû Hanîfe’ye göre ihtikâra girmez. Kişinin kendisi ve ailesi için yiyecek biriktirmesi de câizdir; Resûlullah’ın (s.a.v.) ailesi için bir yıllık gıda biriktirdiği rivayet edilmiştir.[^4][^5]
+ky: Müslim 4122 | Müsâkāt, 129. hadis
+ky: Keşfü’l-Meşârik 1/74; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 12 numara)
+ky: Keşfü’l-Meşârik 1/74 | ihtikârın mânası
+ky: Keşfü’l-Meşârik 1/75 | cumhurun görüşü; Ebû Yûsuf ve Muhammed’in görüşleri; kendi mahsulü ve getirdiği mal
+ky: Keşfü’l-Meşârik 1/76 | aile için yiyecek biriktirmek
+bs: 13. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ فِيهِ فَهُوَ رَدٌّ»
+t: Âişe radıyallahu anhâ’dan: “Kim bizim bu işimizde onda olmayan bir şey ihdas ederse o merduttur.”[^1][^2][^3]
+k: “İşimiz” ile İslâm dini kastedilmiştir. “Onda olmayan şey”, dinin asılları olan Kitap, Sünnet, icmâ ve kıyastan birinin gerektirmediği, nefsin hevâsından doğan bid‘attir. Onu kişinin kendisi çıkarmış olsun yahut başkasının çıkardığını işlesin, hüküm birdir.[^4]
+ky: Buhârî 2697 | Sulh, 5. bâb
+ky: Müslim 4492 | Akdıye, 17. hadis
+ky: Keşfü’l-Meşârik 1/76; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 13 numara)
+ky: Keşfü’l-Meşârik 1/76 | “işimiz” sözünün ve bid‘atin mânası
+bs: 14. İbn Mes‘ûd (ö. 32/653) · ق
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «مَنْ أَحْسَنَ فِي الْإِسْلَامِ فَلَا يُؤَاخَذْ بِمَا عَمِلَ فِي الْجَاهِلِيَّةِ، وَمَنْ أَسَاءَ فِي الْإِسْلَامِ أُخِذَ بِالْأَوَّلِ وَالْآخِرِ»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Kim İslâm’da güzel davranırsa Câhiliye’de yaptığından muâhaze edilmez, kim İslâm’da kötü davranırsa öncekinden de sonrakinden de muâhaze edilir.”[^1][^2][^3]
+k: Bu söz, Müslüman olan kişinin Câhiliye’de yaptıklarından sorumlu tutulup tutulmayacağını soran birine söylenmiştir. “İslâm’da güzel davranmak”, İslâm’a kalbiyle ve diliyle girip ölünceye kadar onun üzerinde sebat etmektir. Böyle kimsenin geçmişinden sorulmaz, çünkü İslâm kendinden önceki mâsiyetleri yıkar.[^4]
+k: “İslâm’da kötü davranan” ile kastedilen, Atûfî’ye göre ya mürteddir ya münafıktır. Münafık, hem İslâm’ı izhar etmeden önce hem izhar ettiği vakitte yaptığından sorumlu tutulur, çünkü küfrüne aldatmayı da eklemiştir.[^4]
+ky: Buhârî 6921 | İstitâbetü’l-mürteddîn, 1. bâb
+ky: Müslim 319 | Îmân, 190. hadis
+ky: Keşfü’l-Meşârik 1/77; Meşâriku’l-envâr s. 61 | hadisin metninin yeri (baskıda 14 numara)
+ky: Keşfü’l-Meşârik 1/77 | hadisin sebebi ve ilk kısmı; “kötü davranan”ın kim olduğu
+bs: 15. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَخَذَ أَمْوَالَ النَّاسِ يُرِيدُ أَدَاءَهَا أَدَّاهَا اللهُ تَعَالَى عَنْهُ، وَمَنْ أَخَذَ يُرِيدُ إِتْلَافَهَا أَتْلَفَهُ اللهُ تَبَارَكَ وَتَعَالَى»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim ödemek isteyerek insanların mallarını alırsa Allah Teâlâ onun adına öder, kim telef etmek isteyerek alırsa Allah Tebâreke ve Teâlâ onu telef eder.”[^1][^2]
+k: Mal almak burada borç almaktan daha geniştir, haksız almayı da içine alır. Allah’ın onun adına ödemesi, rızık kapılarını açarak ödemesini kolaylaştırmasıdır. Ödeme niyetiyle ölen kimse adına âhirette ödemesi mânasına da ihtimali vardır.[^3]
+ky: Buhârî 2387 | İstikrâz, 2. bâb
+ky: Keşfü’l-Meşârik 1/78; Meşâriku’l-envâr s. 62 | hadisin metninin yeri (baskıda 15 numara)
+ky: Keşfü’l-Meşârik 1/78 | mal almanın ve Allah’ın ödemesinin mânası
+bs: 16. Saîd b. Zeyd (ö. 51/671) · ق
+p: سَعِيدُ بْنُ زَيْدٍ: «مَنْ أَخَذَ شِبْرًا مِنَ الْأَرْضِ ظُلْمًا طُوِّقَهُ إِلَى سَبْعِ أَرَضِينَ»
+t: Saîd b. Zeyd’den: “Kim zulmen yerden bir karış alırsa, o yedi kat yere kadar boynuna halka yapılır.”[^1][^2][^3]
+k: Saîd b. Zeyd (r.a.), cennetle müjdelenen on kişidendir; Bedir dışında bütün gazvelerde bulunduğu söylenmiştir.[^4]
+k: Halka yapılmasının mânasında ihtilaf edilmiştir. Bir görüşe göre alınan yer, kıyamet günü boynuna halka gibi geçirilir. Bir görüşe göre kişi yedi kat yere batırılır. Herevî, rivayetlerin birlikte alınmasını daha açık bulur: Zalim öldüğünde yere batırılır, haşirde aldığı toprağı taşımakla yükümlü kılınır, sonra o toprak hüküm verilinceye kadar boynunda halka olur.[^5]
+k: Karışın anılması, alınan yer az da olsa günahın büyük olduğunu bildirir. Fıkıhta akarın gasbı da bu hadis etrafında konuşulmuştur: Şâfiî ile Muhammed’e göre akarda gasp cereyan eder. Ebû Hanîfe ile Ebû Yûsuf’a göre gasp, malı sahibinin elinden nakletmekle olur, akarda bu düşünülemez; hadisteki zulüm ise gasptan daha geniştir.[^6]
+ky: Buhârî 3198 | Bed’ü’l-halk, 2. bâb; yakın lafızla
+ky: Müslim 4134 | Müsâkāt, 139. hadis
+ky: Keşfü’l-Meşârik 1/79; Meşâriku’l-envâr s. 62 | hadisin metninin yeri (baskıda 16 numara)
+ky: Keşfü’l-Meşârik 1/79 | râvinin tanıtılması
+ky: Keşfü’l-Meşârik 1/80 | halkanın mânası ve rivayetlerin birleştirilmesi
+ky: Keşfü’l-Meşârik 1/81 | karışın anılması; akarda gasp
+oz: Allah’a ve Resûlü’ne îmân edip farzları yerine getiren kimseyi Allah, vaadi gereğince cennete koyar. Soyun şerefi amelin yerini tutmaz.
+oz: Satın alınan yiyecek teslim alınmadan satılmaz. Halkın muhtaç olduğu gıdayı pahalanması için bekletmek günahtır.
+oz: Başkasının malı emanettir: Yitik hayvan ilan edilir, borç ödeme niyetiyle alınır, haksız alınan bir karış yerin cezası çekilir.
+oz: Kızlarına iyi bakan ana baba için bu, ateşe karşı örtü olur.
+oz: Dinde aslı olmayan bir şey çıkarmak merduttur. Ameller sonlarına göredir, zâhire bakıp hüküm verilmez.
+oz: Mümin, can çekişirken kendisine verilen müjde ile Allah’a kavuşmayı sever.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٢) | Birinci bâb: «مَنْ» ile başlayan hadisler (2)
+bs: 17. İbn Ömer · خ
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَخَذَ مِنَ الْأَرْضِ شِبْرًا بِغَيْرِ حَقِّهِ خُسِفَ بِهِ يَوْمَ الْقِيَامَةِ إِلَى سَبْعِ أَرَضِينَ»
+t: İbn Ömer radıyallahu anh’dan: “Kim haksız yere yerden bir karış alırsa, kıyamet günü yedi kat yere kadar batırılır.”[^1][^2]
+k: Öbür rivayetlerde batırılmanın haşirden önce olduğu gelmiş, burada kıyamet günü denilmiştir. Atûfî’nin naklettiği izaha göre arada zıtlık yoktur: Zalim ölümünden sonra yedi kat yere batırılır; diriltildiğinde ise yedi kat yere ulaşıncaya kadar kazmakla yükümlü kılınır. Bu hadisteki batırılma, bu kazmadır.[^3]
+ky: Buhârî 2454 | Mezâlim, 13. bâb
+ky: Keşfü’l-Meşârik 1/82; Meşâriku’l-envâr s. 62 | hadisin metninin yeri (baskıda 17 numara)
+ky: Keşfü’l-Meşârik 1/82 | iki rivayetin birlikte anlaşılması
+bs: 18. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَدْرَكَ رَكْعَةً مِنَ الصَّلَاةِ فَقَدْ أَدْرَكَ الصَّلَاةَ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim namazdan bir rekâta yetişirse namaza yetişmiştir.”[^1][^2][^3]
+k: Hadisin iki mânaya ihtimali vardır. Birincisi namaz vaktine yetişmektir: Vaktin bir rekâtlık kısmına yetişen kimseye o namaz vâcip olur. Mâlik ile bir topluluk, bir rekâttan az vakte yetişmeyi yeterli saymaz. Şâfiî ile Ebû Hanîfe’den meşhur olana göre ise vaktin herhangi bir cüzüne yetişmek yeterlidir, rekât misal olarak anılmıştır.[^4][^5]
+k: Sabah namazını kılarken güneş doğarsa, Şâfiî’ye göre namaz bâtıl olmaz. Ebû Hanîfe ile ashabına göre bâtıl olur ve yeniden kılınır; ikindiyi kılarken güneşin batması ise namazı bozmaz. Onlar bu hadisi, vaktin bir cüzüne yetişenin üzerine namazın vâcip olduğunu bildirmek diye anlar, güneş doğarken namaz kılmayı yasaklayan hadisi delil getirirler.[^4][^6]
+k: İkinci ihtimal cemaate yetişmektir: İmamla bir rekâta yetişen, o namaza cemaatle yetişmiş olur. Cumhura göre rekâta yetişmek, imam rükûdan doğrulmadan önce rükûa varmakla olur.[^6]
+ky: Buhârî 580 | Mevâkītü’s-salât, 29. bâb
+ky: Müslim 1371 | Mesâcid, 161. hadis
+ky: Keşfü’l-Meşârik 1/83; Meşâriku’l-envâr s. 62 | hadisin metninin yeri (baskıda 18 numara)
+ky: Keşfü’l-Meşârik 1/83 | vakte yetişmek; Şâfiî’nin ve Hanefîlerin delilleri
+ky: Keşfü’l-Meşârik 1/84 | rekât kaydı hakkında Mâlik’in görüşü
+ky: Keşfü’l-Meşârik 1/85 | sabah ile ikindi arasındaki fark; cemaate yetişmek
+bs: 19. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَدْرَكَ مَالَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ أَفْلَسَ، أَوْ إِنْسَانٍ قَدْ أَفْلَسَ، فَهُوَ أَحَقُّ بِهِ مِنْ غَيْرِهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim iflâs etmiş bir adamın yahut iflâs etmiş bir insanın yanında malını aynen bulursa, ona başkasından daha çok hak sahibidir.”[^1][^2][^3]
+k: İflâs, zengin iken fakir düşmektir. “Yahut iflâs etmiş bir insan” sözü râvinin şüphesidir.[^4]
+k: Mezhepler hadisi farklı anlamıştır. Şâfiî ile Ahmed’e göre, sattığı malın bedelini alamadan müşterisi iflâs eden satıcı, malını aynen bulursa satışı feshedip geri alır. Ebû Hanîfe’ye göre satıcının böyle bir hakkı yoktur, öbür alacaklılarla birdir. Hanefîler hadisi, satıcının muhayyerlik şartıyla sattığı ve müşterinin bu müddet içinde iflâs ettiği satışa yorar.[^5]
+ky: Buhârî 2402 | İstikrâz, 14. bâb
+ky: Müslim 3987 | Müsâkāt, 22. hadis
+ky: Keşfü’l-Meşârik 1/86; Meşâriku’l-envâr s. 62 | hadisin metninin yeri (baskıda 19 numara)
+ky: Keşfü’l-Meşârik 1/86 | iflâsın mânası ve râvinin şüphesi
+ky: Keşfü’l-Meşârik 1/87 | mezheplerin görüşleri
+bs: 20. Sa‘d b. Ebî Vakkās (ö. 55/675) · ق
+p: سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللهُ عَنْهُ: «مَنِ ادَّعَى إِلَى غَيْرِ أَبِيهِ وَهُوَ يَعْلَمُ أَنَّهُ غَيْرُ أَبِيهِ فَالْجَنَّةُ عَلَيْهِ حَرَامٌ»
+t: Sa‘d b. Ebî Vakkās radıyallahu anh’dan: “Kim babası olmadığını bildiği hâlde babasından başkasına nisbet iddiasında bulunursa cennet ona haramdır.”[^1][^2][^3]
+k: Câhiliye’de insanlar kendilerini babalarından başkasına nisbet ederdi, Resûlullah (s.a.v.) bunu yasakladı. Bunu yapan, haramı mübah saymışsa cennete giremez. Mübah saymamışsa mâna şudur: Bu günahın cezasını çekmeden önce cennet ona haramdır. Hadisin bir tehdit ve ağırlaştırma olması da câizdir.[^4]
+ky: Buhârî 6766 | Ferâiz, 29. bâb
+ky: Müslim 220 | Îmân, 115. hadis
+ky: Keşfü’l-Meşârik 1/87; Meşâriku’l-envâr s. 62 | hadisin metninin yeri (baskıda 20 numara)
+ky: Keşfü’l-Meşârik 1/87 | hadisin sebebi ve “haramdır” sözünün mânası
+bs: 21. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَرَادَ أَهْلَ الْمَدِينَةِ بِسُوءٍ أَذَابَهُ اللهُ كَمَا يَذُوبُ الْمِلْحُ فِي الْمَاءِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Medine ehline kötülük etmek isterse, Allah onu tuzun suda eridiği gibi eritir.”[^1][^2][^3]
+k: Şârihler burada bir müşkil zikretmiştir: İnsan yalnız niyetinden sorumlu tutulmadığı hâlde azap, “isterse” denilerek niyete bağlanmıştır. Başka bir rivayette “tuzak kurarsa” denilmesi bu müşkili kaldırır. Kastedilenin, fiille birlikte bulunan irade olması da câizdir.[^4]
+k: Eritmenin dünya azabı mı âhiret azabı mı olduğunda ihtilaf edilmiştir. İki mâna birbirine aykırı değildir, ikisi birden kastedilmiş olabilir.[^4]
+ky: Buhârî | Buhârî’de Ebû Hüreyre’den bu lafızla bulunamadı
+ky: Müslim 3358 | Hac; yakın lafızla. Aynı lafız Sa‘d b. Ebî Vakkās’tan 3361’dedir (Hac, 494. hadis)
+ky: Keşfü’l-Meşârik 1/88; Meşâriku’l-envâr s. 63 | hadisin metninin yeri (baskıda 21 numara)
+ky: Keşfü’l-Meşârik 1/88 | müşkil ve cevabı; azabın dünyada yahut âhirette olması
+bs: 22. Adî b. Hâtim (ö. 68/687) · ق
+p: عَدِيُّ بْنُ حَاتِمٍ رَضِيَ اللهُ عَنْهُ: «مَنِ اسْتَطَاعَ مِنْكُمْ أَنْ يَسْتَتِرَ مِنَ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَلْيَفْعَلْ»
+t: Adî b. Hâtim radıyallahu anh’dan: “Sizden kim yarım hurmayla da olsa ateşten korunmaya gücü yeterse yapsın.”[^1][^2][^3]
+ky: Buhârî 6539 | Rikāk, 49. bâb; uzun hadisin içinde, yakın lafızla
+ky: Müslim 2347 | Zekât, 66. hadis
+ky: Keşfü’l-Meşârik 1/89; Meşâriku’l-envâr s. 63 | hadisin metninin yeri (baskıda 22 numara)
+bs: 23. Câbir (ö. 78/697) · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنِ اسْتَطَاعَ مِنْكُمْ أَنْ يَنْفَعَ أَخَاهُ فَلْيَفْعَلْ»
+t: Câbir radıyallahu anh’dan: “Sizden kim kardeşine fayda vermeye gücü yeterse yapsın.”[^1][^2]
+ky: Müslim 5727 | Selâm, 61. hadis
+ky: Keşfü’l-Meşârik 1/90; Meşâriku’l-envâr s. 63 | hadisin metninin yeri (baskıda 23 numara)
+bs: 24. Adî b. Amîre · م
+p: عَدِيُّ بْنُ عَمِيرَةَ رَضِيَ اللهُ عَنْهُ: «مَنِ اسْتَعْمَلْنَاهُ مِنْكُمْ عَلَى عَمَلٍ فَكَتَمَنَا مِخْيَطًا فَمَا فَوْقَهُ كَانَ غُلُولًا يَأْتِي بِهِ يَوْمَ الْقِيَامَةِ»
+t: Adî b. Amîre radıyallahu anh’dan: “Sizden kimi bir iş üzerine âmil tayin ederiz de bizden bir iğneyi yahut onun üstündekini gizlerse, bu, kıyamet günü getireceği bir hıyanet malı olur.”[^1][^2]
+k: مِخْيَط iğnedir. غُلُول ganimette hıyanettir; âmilin gizlediği şey de kıyamet günü onu yahut vebalini taşıması bakımından buna benzetilmiştir.[^3]
+ky: Müslim 4743 | İmâre, 30. hadis
+ky: Keşfü’l-Meşârik 1/90; Meşâriku’l-envâr s. 63 | hadisin metninin yeri (baskıda 24 numara)
+ky: Keşfü’l-Meşârik 1/91 | iki kelimenin mânası
+bs: 25. İbn Abbas · خ
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «مَنِ اسْتَمَعَ إِلَى حَدِيثِ قَوْمٍ وَهُمْ لَهُ كَارِهُونَ أَوْ يَفِرُّونَ مِنْهُ صُبَّ فِي أُذُنَيْهِ الْآنُكُ يَوْمَ الْقِيَامَةِ»
+t: İbn Abbas radıyallahu anh’dan: “Kim bir kavmin sözünü, onlar bundan hoşlanmadıkları yahut ondan kaçtıkları hâlde dinlerse, kıyamet günü kulaklarına kurşun dökülür.”[^1][^2]
+k: آنُك kurşundur. “Yahut ondan kaçtıkları” sözü râvinin şüphesidir.[^3]
+ky: Buhârî 7042 | Ta‘bîr, 45. bâb
+ky: Keşfü’l-Meşârik 1/91; Meşâriku’l-envâr s. 63 | hadisin metninin yeri (baskıda 25 numara)
+ky: Keşfü’l-Meşârik 1/91 | kelimenin mânası ve râvinin şüphesi
+bs: 26. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ أَسْلَمَ فِي تَمْرٍ فَلْيُسْلِمْ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ»
+t: Âişe radıyallahu anhâ’dan: “Kim hurmada selem yaparsa, belli bir ölçekte, belli bir tartıda ve belli bir vadeye kadar selem yapsın.”[^1][^2][^3]
+k: Selem, bedeli peşin verilen, malı ise belli vasıfla ve belli vadede teslim edilmek üzere yapılan satıştır.[^4]
+k: Âlimlerin çoğu bu hadisle selemde vadeyi şart koşmuş, peşin selemi câiz görmemiştir. Şâfiî ise onu câiz görür; hadisi “Selem vadeli ise vadesi belli olsun” diye anlar, çünkü o zaman insanlar belirsiz vadeyle selem yapıyordu.[^4]
+ky: Buhârî 2239 | Selem; yakın lafızla, râvisi İbn Abbas’tır
+ky: Müslim 4118 | Müsâkāt, 127. hadis; râvisi İbn Abbas’tır
+ky: Keşfü’l-Meşârik 1/92; Meşâriku’l-envâr s. 64 | hadisin metninin yeri (baskıda 26 numara)
+ky: Keşfü’l-Meşârik 1/92 | selemin mânası; vade şartı
+bs: 27. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَشَارَ إِلَى أَخِيهِ بِحَدِيدَةٍ فَإِنَّ الْمَلَائِكَةَ تَلْعَنُهُ وَإِنْ كَانَ أَخَاهُ لِأَبِيهِ وَأُمِّهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim kardeşine bir demirle işaret ederse, ana baba bir kardeşi de olsa melekler ona lânet eder.”[^1][^2][^3]
+k: Kardeşten maksat din kardeşidir. Meleklerin lânet etmesi, bu işte Müslümanı korkutmak bulunmasındandır. “Ana baba bir kardeşi de olsa” sözü, öldürme kastı bulunmadığı anlaşılan yerde bile hükmün değişmediğini bildirir; işaret şakayla da olsa böyledir.[^4]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı, hadis Müslim’dedir
+ky: Müslim 6666 | Birr ve sıla, 125. hadis
+ky: Keşfü’l-Meşârik 1/93; Meşâriku’l-envâr s. 64 | hadisin metninin yeri (baskıda 27 numara)
+ky: Keşfü’l-Meşârik 1/93 | lânetin sebebi ve kardeş kaydı
+bs: 28. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنِ اشْتَرَى طَعَامًا فَلَا يَبِعْهُ حَتَّى يَكْتَالَهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir taam satın alırsa onu ölçerek almadıkça satmasın.”[^1][^2]
+k: Hüküm, ölçerek yahut tartarak satın alınan yiyecek hakkındadır. Alan kimse onu kendisi için ölçüp tartmadan satamaz, çünkü belirtilenden fazlası satıcınındır ve başkasının malında izinsiz tasarruf edilmiş olur. Götürü alınan malda ölçmek şart değildir.[^3]
+k: Sayılarak alınan malda ihtilaf vardır. Ebû Hanîfe’den rivayet edilene göre hüküm tartılan maldaki gibidir. İki imamdan rivayet edilene göre arşınla ölçülen maldaki gibidir, çünkü ribâ malı değildir.[^3]
+ky: Müslim 3848 | Büyû‘, 39. hadis
+ky: Keşfü’l-Meşârik 1/93; Meşâriku’l-envâr s. 64 | hadisin metninin yeri (baskıda 28 numara)
+ky: Keşfü’l-Meşârik 1/94 | ölçme şartının sebebi; sayılan mallar
+bs: 29. İbn Mes‘ûd · ق
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «مَنِ اشْتَرَى مُحَفَّلَةً فَرَدَّهَا فَلْيَرُدَّ مَعَهَا صَاعًا مِنْ تَمْرٍ»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Kim sütü memesinde biriktirilmiş bir hayvan satın alır da onu geri verirse, onunla birlikte bir sâ‘ hurma versin.”[^1][^2][^3]
+k: مُحَفَّلَة, satılmadan önce birkaç gün sağılmayıp sütü memesinde biriktirilen hayvandır; alıcı onu çok sütlü sanır.[^4]
+k: Mâlik ile Şâfiî hadisin zâhiriyle amel eder: Alıcı hayvanı bir sâ‘ hurmayla geri verebilir. Ebû Hanîfe ile ashabı sütün biriktirilmesini geri vermeyi gerektiren bir ayıp saymaz ve hadisi başka şekilde yorar.[^4]
+ky: Buhârî 2149 | Büyû‘, 64. bâb; yakın lafızla
+ky: Müslim 3831 | Büyû‘, 28. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/94; Meşâriku’l-envâr s. 64 | hadisin metninin yeri (baskıda 29 numara)
+ky: Keşfü’l-Meşârik 1/94 | kelimenin mânası; mezheplerin görüşleri
+bs: 30. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَطَاعَنِي فَقَدْ أَطَاعَ اللهَ، وَمَنْ عَصَانِي فَقَدْ عَصَى اللهَ تَعَالَى، وَمَنْ أَطَاعَ أَمِيرِي فَقَدْ أَطَاعَنِي، وَمَنْ عَصَى أَمِيرِي فَقَدْ عَصَانِي»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bana itaat ederse Allah’a itaat etmiştir, kim bana isyan ederse Allah Teâlâ’ya isyan etmiştir. Kim emîrime itaat ederse bana itaat etmiştir, kim emîrime isyan ederse bana isyan etmiştir.”[^1][^2]
+ky: Müslim 4749 | İmâre, 33. hadis
+ky: Keşfü’l-Meşârik 1/96; Meşâriku’l-envâr s. 65 | hadisin metninin yeri (baskıda 30 numara)
+bs: 31. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنِ اطَّلَعَ فِي بَيْتِ قَوْمٍ بِغَيْرِ إِذْنِهِمْ فَقَدْ حَلَّ لَهُمْ أَنْ يَفْقَؤُوا عَيْنَهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim izinleri olmaksızın bir kavmin evinin içine bakarsa, onların onun gözünü çıkarmaları helâl olur.”[^1][^2]
+k: Şâfiî ile ona uyanlar bu hadisle amel eder: Kapının yarığından yahut pencereden başkasının evine bakanın gözü bu sebeple çıkarsa ev sahibine bir şey lâzım gelmez.[^3]
+k: Ebû Hanîfe’ye göre ise göz tazmin edilir. Bakmak, eve baskın yaparak girmekten daha ağır değildir; orada tazmin gerekince burada da gerekir. Hadis, bu fiilden menetmede mübalağaya hamledilir.[^3]
+ky: Müslim 5642 | Âdâb, 43. hadis
+ky: Keşfü’l-Meşârik 1/97; Meşâriku’l-envâr s. 65 | hadisin metninin yeri (baskıda 31 numara)
+ky: Keşfü’l-Meşârik 1/97 | Şâfiî’nin görüşü; Ebû Hanîfe’nin görüşü ve hadisi anlayışı
+bs: 32. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَعْتَقَ رَقَبَةً مُؤْمِنَةً أَعْتَقَ اللهُ بِكُلِّ إِرْبٍ مِنْهَا إِرْبًا مِنْهُ مِنَ النَّارِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim mümin bir köleyi âzat ederse, Allah onun her âzasına karşılık onun bir âzasını ateşten âzat eder.”[^1][^2][^3]
+ky: Buhârî 6715 | Keffârâtü’l-eymân, 6. bâb; yakın lafızla
+ky: Müslim 3795 | Itk, 21. hadis
+ky: Keşfü’l-Meşârik 1/98; Meşâriku’l-envâr s. 65 | hadisin metninin yeri (baskıda 32 numara)
+oz: Başkasının toprağına, malına ve evinin mahremiyetine el uzatmak ağır bir vebaldir; devlet işinde bir iğneyi gizlemek de hıyanettir.
+oz: Yiyecek ölçülmeden satılmaz, selemde ölçü ve vade belli olur, alıcı aldatılmaz.
+oz: Kişi kendisini babasından başkasına nisbet etmez, kardeşine silâh doğrultmaz, başkasının gizli sözünü dinlemez.
+oz: Yarım hurma ile de olsa sadaka vermek, kardeşine faydalı olmak ve köle âzat etmek ateşten korunmaya vesiledir.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٣) | Birinci bâb: «مَنْ» ile başlayan hadisler (3)
+bs: 33. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَعْتَقَ شِقْصًا مِنْ مَمْلُوكٍ فَعَلَيْهِ خَلَاصُهُ فِي مَالِهِ، فَإِنْ لَمْ يَكُنْ لَهُ مَالٌ قُوِّمَ الْمَمْلُوكُ قِيمَةَ عَدْلٍ، ثُمَّ اسْتُسْعِيَ غَيْرَ مَشْقُوقٍ عَلَيْهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir memlûkten bir hisseyi âzat ederse, onu kurtarmak kendi malından onun üzerinedir. Malı yoksa memlûke âdil bir kıymet biçilir, sonra meşakkat yüklenmeksizin çalıştırılması istenir.”[^1][^2][^3]
+k: Söz, iki kişinin ortak olduğu köle hakkındadır. Hissesini âzat eden zengin ise ortağının hissesini öder. Fakir ise köleye kıymet biçilir, köle ortağın hissesi için çalışır; kıymetinden fazlasıyla yükümlü tutulmaz.[^4]
+ky: Buhârî 2492 | Şirket, 5. bâb
+ky: Müslim 3773 | Itk, 3. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/99; Meşâriku’l-envâr s. 65 | hadisin metninin yeri (baskıda 33 numara)
+ky: Keşfü’l-Meşârik 1/99 | hadisin mânası
+bs: 34. İbn Ömer · ق
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَعْتَقَ عَبْدًا بَيْنَهُ وَبَيْنَ آخَرَ قُوِّمَ عَلَيْهِ فِي مَالِهِ قِيمَةَ عَدْلٍ لَا وَكْسَ فِيهِ وَلَا شَطَطَ، ثُمَّ عَتَقَ عَلَيْهِ إِنْ كَانَ مُوسِرًا»
+t: İbn Ömer radıyallahu anh’dan: “Kim kendisiyle bir başkası arasında olan bir köleyi âzat ederse, onun malından, noksan da fazla da olmayan âdil bir kıymet biçilir, sonra zengin ise onun adına âzat olur.”[^1][^2][^3]
+k: وَكْس noksanlık, شَطَط haddi aşmaktır. Atûfî’ye göre hadis, âzat etmenin bölünebildiğine, yani kölenin bir kısmının âzat, bir kısmının köle olabileceğine delâlet eder; Ebû Hanîfe bu görüştedir.[^4]
+ky: Buhârî 2522 | Itk, 4. bâb; mânaca yakın lafızla
+ky: Müslim 4329 | Eymân, 50. hadis
+ky: Keşfü’l-Meşârik 1/100; Meşâriku’l-envâr s. 65 | hadisin metninin yeri (baskıda 34 numara)
+ky: Keşfü’l-Meşârik 1/100 | kelimenin mânası; âzadın bölünmesi
+bs: 35. Câbir · ق
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ أَعْمَرَ رَجُلًا عُمْرَى لَهُ وَلِعَقِبِهِ فَقَدْ قَطَعَ قَوْلُهُ حَقَّهُ فِيهَا، وَهِيَ لِمَنْ أُعْمِرَ وَلِعَقِبِهِ»
+t: Câbir radıyallahu anh’dan: “Kim bir adama, kendisine ve nesline ait olmak üzere umrâ yaparsa, sözü onun oradaki hakkını kesmiştir, o artık umrâ yapılana ve nesline aittir.”[^1][^2][^3]
+k: Umrâ, kişinin evini birine verip “Ömrün boyunca senindir, öldüğünde bana döner” demesidir. Câhiliye’de yapılırdı, Resûlullah (s.a.v.) geri dönme şartını iptal etti. Âlimlerin çoğuna göre “nesline” denilsin denilmesin mal, verilenin ve vârislerinindir. Mâlik’e göre ise “nesline” denilmemişse ölümden sonra verene döner.[^4]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Müslim 4189 | Hibât, 21. hadis
+ky: Keşfü’l-Meşârik 1/101; Meşâriku’l-envâr s. 66 | hadisin metninin yeri (baskıda 35 numara)
+ky: Keşfü’l-Meşârik 1/101 | umrânın mânası ve hükmü; Mâlik’in görüşü
+bs: 36. Ebû Abs Abdurrahman b. Cebr · خ
+p: أَبُو عَبْسٍ عَبْدُ الرَّحْمَنِ بْنُ جَبْرٍ رَضِيَ اللهُ عَنْهُ: «مَنِ اغْبَرَّتْ قَدَمَاهُ فِي سَبِيلِ اللهِ حَرَّمَهُ اللهُ تَعَالَى عَلَى النَّارِ»
+t: Ebû Abs Abdurrahman b. Cebr radıyallahu anh’dan: “Kimin ayakları Allah yolunda tozlanırsa, Allah Teâlâ onu ateşe haram kılar.”[^1][^2]
+k: “Allah yolu” burada gazâ ve hacdan daha umumîdir; ilim talebinde ve cemaate gitmekte ayakları tozlanan da bu müjdenin içindedir.[^3]
+ky: Buhârî 907 | Cum‘a, 18. bâb
+ky: Keşfü’l-Meşârik 1/101; Meşâriku’l-envâr s. 66 | hadisin metninin yeri (baskıda 36 numara)
+ky: Keşfü’l-Meşârik 1/102 | “Allah yolu” sözünün mânası
+bs: 37. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنِ اغْتَسَلَ ثُمَّ أَتَى الْجُمُعَةَ فَصَلَّى مَا قُدِّرَ لَهُ، ثُمَّ أَنْصَتَ حَتَّى يَفْرُغَ مِنْ خُطْبَتِهِ، ثُمَّ يُصَلِّيَ مَعَهُ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الْأُخْرَى وَفَضْلُ ثَلَاثَةِ أَيَّامٍ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim gusleder, sonra cumaya gelip kendisi için takdir edileni kılar, sonra hutbesini bitirinceye kadar susup dinler, sonra onunla birlikte namaz kılarsa, onunla diğer cuma arasındaki ve üç günlük fazlası ona bağışlanır.”[^1][^2]
+k: “Üç günlük fazlası” denilmesi, bir iyiliğin on misliyle karşılanmasındandır: Yedi güne üç gün eklenince on olur. Zâhire göre bu karşılık, sayılan işlerin hepsini yapana verilir.[^3]
+ky: Müslim 1987 | Cum‘a, 26. hadis
+ky: Keşfü’l-Meşârik 1/102; Meşâriku’l-envâr s. 66 | hadisin metninin yeri (baskıda 37 numara)
+ky: Keşfü’l-Meşârik 1/102 | üç günlük fazlanın mânası
+bs: 38. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ غُسْلَ الْجَنَابَةِ ثُمَّ رَاحَ فَكَأَنَّمَا قَرَّبَ بَدَنَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الثَّانِيَةِ فَكَأَنَّمَا قَرَّبَ بَقَرَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الثَّالِثَةِ فَكَأَنَّمَا قَرَّبَ كَبْشًا أَقْرَنَ، وَمَنْ رَاحَ فِي السَّاعَةِ الرَّابِعَةِ فَكَأَنَّمَا قَرَّبَ دَجَاجَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الْخَامِسَةِ فَكَأَنَّمَا قَرَّبَ بَيْضَةً، فَإِذَا خَرَجَ الْإِمَامُ حَضَرَتِ الْمَلَائِكَةُ يَسْتَمِعُونَ الذِّكْرَ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim cuma günü cünüplük guslüyle gusleder, sonra giderse bir deve kurban etmiş gibidir. Kim ikinci saatte giderse bir sığır kurban etmiş gibidir. Kim üçüncü saatte giderse boynuzlu bir koç kurban etmiş gibidir. Kim dördüncü saatte giderse bir tavuk sunmuş gibidir. Kim beşinci saatte giderse bir yumurta sunmuş gibidir. İmam çıktığında melekler hazır olup zikri dinlerler.”[^1][^2][^3]
+k: “Cünüplük guslü” sözünden maksat, gusletmenin onun gibi noksansız olmasıdır.[^4]
+k: Saatlerin mânasında ihtilaf edilmiştir. Revâh aslında zevalden sonra yürümektir; buna göre saatler, zevalden sonraki kısa zaman parçalarıdır. Revâhın hangi vakitte olursa olsun gitmek mânasına geldiği de söylenmiştir; buna göre saatler gündüzün saatleridir ve erken gelen sonra gelenden üstündür.[^4]
+ky: Buhârî 881 | Cum‘a, 4. bâb
+ky: Müslim 1964 | Cum‘a, 10. hadis
+ky: Keşfü’l-Meşârik 1/103; Meşâriku’l-envâr s. 66 | hadisin metninin yeri (baskıda 38 numara)
+ky: Keşfü’l-Meşârik 1/103 | “cünüplük guslü” sözünün mânası; saatlerin mânası; öbür görüş
+bs: 39. Selmân (ö. 36/656) · خ
+p: سَلْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ وَتَطَهَّرَ بِمَا اسْتَطَاعَ مِنْ طُهْرٍ، ثُمَّ ادَّهَنَ أَوْ مَسَّ مِنْ طِيبٍ، ثُمَّ رَاحَ فَلَمْ يُفَرِّقْ بَيْنَ اثْنَيْنِ، فَصَلَّى مَا كُتِبَ لَهُ، ثُمَّ إِذَا خَرَجَ الْإِمَامُ أَنْصَتَ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الْأُخْرَى»
+t: Selmân radıyallahu anh’dan: “Kim cuma günü gusleder, gücü yettiği temizlikle temizlenir, sonra yağ sürünür yahut hoş kokudan dokunur, sonra gidip iki kişinin arasını ayırmaz, kendisi için yazılanı kılar, sonra imam çıktığında susup dinlerse, onunla diğer cuma arasındaki ona bağışlanır.”[^1][^2]
+ky: Buhârî 910 | Cum‘a, 19. bâb
+ky: Keşfü’l-Meşârik 1/104; Meşâriku’l-envâr s. 66 | hadisin metninin yeri (baskıda 39 numara)
+bs: 40. Vâil b. Hucr · م
+p: وَائِلُ بْنُ حُجْرٍ رَضِيَ اللهُ عَنْهُ: «مَنِ اقْتَطَعَ أَرْضًا ظَالِمًا لَقِيَ اللهَ وَهُوَ عَلَيْهِ غَضْبَانُ»
+t: Vâil b. Hucr radıyallahu anh’dan: “Kim zulmederek bir araziyi koparıp alırsa, Allah’a, O kendisine gazap etmiş olduğu hâlde kavuşur.”[^1][^2]
+k: Gazap insanda, intikam isteğiyle kalbin coşmasıdır. Bu mâna Allah Teâlâ hakkında muhaldir. O’nun hakkında bu söz mecazdır, gazabın neticesi kastedilir; rahmet, sevinç ve hayâ gibi sözler de böyledir.[^3]
+ky: Müslim 359 | Îmân, 224. hadis
+ky: Keşfü’l-Meşârik 1/105; Meşâriku’l-envâr s. 67 | hadisin metninin yeri (baskıda 40 numara)
+ky: Keşfü’l-Meşârik 1/105 | Allah hakkında gazabın mânası
+bs: 41. Ebû Ümâme İyâs b. Sa‘lebe el-Hârisî · م
+p: أَبُو أُمَامَةَ إِيَاسُ بْنُ ثَعْلَبَةَ الْحَارِثِيُّ رَضِيَ اللهُ عَنْهُ: «مَنِ اقْتَطَعَ حَقَّ امْرِئٍ مُسْلِمٍ بِيَمِينِهِ فَقَدْ أَوْجَبَ اللهُ لَهُ النَّارَ وَحَرَّمَ اللهُ عَلَيْهِ الْجَنَّةَ». فَقَالَ لَهُ رَجُلٌ: وَإِنْ كَانَ شَيْئًا يَسِيرًا يَا رَسُولَ اللهِ؟ قَالَ: «وَإِنْ كَانَ قَضِيبًا مِنْ أَرَاكٍ».
+t: Ebû Ümâme İyâs b. Sa‘lebe el-Hârisî radıyallahu anh’dan: “Kim yeminiyle Müslüman bir kişinin hakkını koparıp alırsa, Allah ona ateşi vâcip kılmış ve Allah cenneti ona haram kılmıştır.” Bir adam ona “Az bir şey de olsa mı yâ Resûlallah?” dedi. “Erâk ağacından bir dal da olsa” buyurdu.[^1][^2]
+k: Erâk, dallarından misvak yapılan ağaçtır. Hadis, yalan yeminle hak yemekten menetmede mübalağa makamında söylenmiştir; ateşin vâcip kılınması ile cennetin haram kılınması birbirini tekit eder.[^3][^4]
+ky: Müslim 353 | Îmân, 218. hadis
+ky: Keşfü’l-Meşârik 1/106; Meşâriku’l-envâr s. 67 | hadisin metninin yeri (baskıda 41 numara)
+ky: Keşfü’l-Meşârik 1/106 | erâkın mânası
+ky: Keşfü’l-Meşârik 1/107 | sözün makamı
+bs: 42. Süfyân b. Ebî Züheyr · ق
+p: سُفْيَانُ بْنُ أَبِي زُهَيْرٍ رَضِيَ اللهُ عَنْهُ: «مَنِ اقْتَنَى كَلْبًا لَا يُغْنِي عَنْهُ زَرْعًا وَلَا ضَرْعًا نَقَصَ مِنْ عَمَلِهِ كُلَّ يَوْمٍ قِيرَاطٌ»
+t: Süfyân b. Ebî Züheyr radıyallahu anh’dan: “Kim, ekin yahut memeli hayvan bakımından kendisine fayda vermeyen bir köpek edinirse, amelinden her gün bir kīrât eksilir.”[^1][^2][^3]
+k: Ekini yahut davarı korumak için olmadan evinde köpek tutanın amelinden eksilme olur. ضَرْع meme demektir, burada memeli davar kastedilmiştir.[^4]
+ky: Buhârî 3325 | Bed’ü’l-halk, 17. bâb
+ky: Müslim 4036 | Müsâkāt, 61. hadis
+ky: Keşfü’l-Meşârik 1/108; Meşâriku’l-envâr s. 67 | hadisin metninin yeri (baskıda 42 numara)
+ky: Keşfü’l-Meşârik 1/108 | hadisin mânası
+bs: 43. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ أَكَلَ الْبَصَلَ وَالثُّومَ وَالْكُرَّاثَ فَلَا يَقْرَبَنَّ مَسْجِدَنَا؛ فَإِنَّ الْمَلَائِكَةَ تَتَأَذَّى مِمَّا يَتَأَذَّى مِنْهُ بَنُو آدَمَ»
+t: Câbir radıyallahu anh’dan: “Kim soğan, sarımsak ve pırasa yerse mescidimize yaklaşmasın. Çünkü melekler, Âdemoğlunun eziyet duyduğu şeyden eziyet duyar.”[^1][^2]
+k: Maksat, bunların çiğ olanıdır; pişirilip kokusu gidenler bunun dışındadır. “Mescidimiz” sözünden bütün Müslümanların mescitleri anlaşılmıştır. Yasağın yalnız Resûlullah’ın (s.a.v.) mescidi hakkında olduğu da söylenmiştir, fakat birincisi daha uygun görülmüştür.[^3]
+ky: Müslim 1253 | Mesâcid, 74. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/109; Meşâriku’l-envâr s. 67 | hadisin metninin yeri (baskıda 43 numara)
+ky: Keşfü’l-Meşârik 1/109 | çiğ olan ile pişmiş olan; “mescidimiz” sözünün mânası
+bs: 44. Câbir · ق
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ أَكَلَ ثُومًا أَوْ بَصَلًا فَلْيَعْتَزِلْنَا، أَوْ لِيَعْتَزِلْ مَسْجِدَنَا، أَوْ لِيَقْعُدْ فِي بَيْتِهِ»
+t: Câbir radıyallahu anh’dan: “Kim sarımsak yahut soğan yerse bizden uzak dursun yahut mescidimizden uzak dursun yahut evinde otursun.”[^1][^2][^3]
+ky: Buhârî 7359 | İ‘tisâm, 24. bâb
+ky: Müslim 1254 | Mesâcid, 73. hadis
+ky: Keşfü’l-Meşârik 1/110; Meşâriku’l-envâr s. 67 | hadisin metninin yeri (baskıda 44 numara)
+bs: 45. Sa‘d b. Ebî Vakkās · م
+p: سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللهُ عَنْهُ: «مَنْ أَكَلَ سَبْعَ تَمَرَاتٍ مِمَّا بَيْنَ لَابَتَيْهَا حِينَ يُصْبِحُ لَمْ يَضُرَّهُ سُمٌّ حَتَّى يُمْسِيَ»
+t: Sa‘d b. Ebî Vakkās radıyallahu anh’dan: “Kim sabahladığında onun iki kara taşlığı arasındakinden yedi hurma yerse, akşamlayıncaya kadar ona zehir zarar vermez.”[^1][^2]
+k: لَابَة siyah taşlı arazidir. Medine iki taşlık arasında bulunduğu için “iki kara taşlığı” sözüyle Medine kastedilmiştir. Hurmasındaki bu hassa Resûlullah’ın (s.a.v.) duası, Medine’nin şerefi yahut ağacı onun kendi eliyle dikmiş olması sebebiyledir.[^3]
+ky: Müslim 5338 | Eşribe, 154. hadis
+ky: Keşfü’l-Meşârik 1/111; Meşâriku’l-envâr s. 67 | hadisin metninin yeri (baskıda 45 numara)
+ky: Keşfü’l-Meşârik 1/111 | kelimenin mânası; bu hassanın sebebi
+bs: 46. Enes ve Ebû Hüreyre · ق
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ وَأَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَكَلَ مِنْ هَذِهِ الشَّجَرَةِ فَلَا يَقْرَبَنَّ مَسْجِدَنَا»
+t: Enes radıyallahu anh ve Ebû Hüreyre radıyallahu anh’dan: “Kim bu ağaçtan yerse mescidimize yaklaşmasın.”[^1][^2][^3]
+k: “Bu ağaç” sözüyle sarımsağa, soğana yahut pırasaya işaret edilmiştir. Hangisi olursa olsun, kokusu eziyet veren öbürleri de kıyasla aynı hükümdedir.[^4]
+ky: Buhârî 856 | Ezân, 160. bâb; yakın lafızla
+ky: Müslim 1250 (Enes, yakın lafızla) ve 1252 (Ebû Hüreyre) | Mesâcid, 70-71. hadisler
+ky: Keşfü’l-Meşârik 1/112; Meşâriku’l-envâr s. 68 | hadisin metninin yeri (baskıda 46 numara)
+ky: Keşfü’l-Meşârik 1/112 | işaret edilen bitki
+bs: 47. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَمْسَكَ كَلْبًا فَإِنَّهُ يَنْقُصُ مِنْ عَمَلِهِ قِيرَاطٌ إِلَّا كَلْبَ حَرْثٍ أَوْ مَاشِيَةٍ».
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir köpek tutarsa, ekin yahut davar köpeği dışında, amelinden bir kīrât eksilir.”[^1][^2]
+ky: Müslim 4032 | Müsâkāt, 59. hadis
+ky: Keşfü’l-Meşârik 1/112; Meşâriku’l-envâr s. 68 | hadisin metninin yeri (baskıda 47 numara)
+oz: Ortak kölenin âzadında ortağın hakkı da kölenin hâli de gözetilir.
+oz: Cumaya guslederek erken gelmek, kimseyi rahatsız etmemek ve hutbeyi susup dinlemek günahların bağışlanmasına vesiledir.
+oz: Başkasının toprağını ve hakkını almak, hele bunu yalan yeminle yapmak, ateşi gerektirir.
+oz: Kötü kokuyla mescide gelip insanlara ve meleklere eziyet verilmez.
+oz: Lüzumsuz yere köpek beslemek amelden eksiltir.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٤) | Birinci bâb: «مَنْ» ile başlayan hadisler (4)
+bs: 48. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَنْظَرَ مُعْسِرًا أَوْ وَضَعَ لَهُ أَظَلَّهُ اللهُ تَعَالَى تَحْتَ ظِلِّ عَرْشِهِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim darda olan birine mühlet verir yahut ona indirim yaparsa, Allah Teâlâ onu, gölgesinden başka gölge bulunmayan günde arşının gölgesi altında gölgelendirir.”[^1][^2]
+k: Bazı şârihlere göre “Allah’ın gölgesi” O’nun himayesidir; gölgenin arşa ait olması da câizdir. Maksat, o günün sıkıntısını görmemesidir: Darda olanı rahatlatan, kendi ameline denk bir rahatlık bulur.[^3]
+ky: Müslim 7512 | Zühd, 74. hadis; yakın lafızla, râvisi Ebü’l-Yeser’dir
+ky: Keşfü’l-Meşârik 1/113; Meşâriku’l-envâr s. 68 | hadisin metninin yeri (baskıda 48 numara)
+ky: Keşfü’l-Meşârik 1/113 | gölgenin mânası; karşılığın amele denk oluşu
+bs: 49. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَنْفَقَ زَوْجَيْنِ فِي سَبِيلِ اللهِ تَعَالَى دَعَاهُ خَزَنَةُ الْجَنَّةِ، كُلُّ خَزَنَةِ بَابٍ: أَيْ فُلُ، هَلُمَّ». فَقَالَ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ: يَا رَسُولَ اللهِ، ذَاكَ الَّذِي لَا تَوَى عَلَيْهِ، قَالَ رَسُولُ اللهِ: «إِنِّي لَأَرْجُو أَنْ تَكُونَ مِنْهُمْ».
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah Teâlâ yolunda bir çift infak ederse, cennetin bekçileri, her kapının bekçileri onu ‘Ey filân, gel’ diye çağırır.” Ebû Bekir radıyallahu anh “Yâ Resûlallah, işte o kendisine kayıp olmayandır” dedi. Resûlullah “Senin onlardan olmanı umarım” buyurdu.[^1][^2][^3]
+k: “Bir çift”ten maksat bir âlime göre iki dirhem yahut iki müd yiyecek gibi aynı sınıftan iki şeydir. Bir başkasına göre infakı ardı ardına yapıp âdet edinmektir.[^4]
+ky: Buhârî 2841 | Cihâd, 37. bâb
+ky: Müslim 2373 | Zekât, 86. hadis
+ky: Keşfü’l-Meşârik 1/113; Meşâriku’l-envâr s. 68 | hadisin metninin yeri (baskıda 49 numara)
+ky: Keşfü’l-Meşârik 1/114 | “bir çift” sözünün mânası; öbür görüş
+bs: 50. İbn Abbas · خ
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ»
+t: İbn Abbas radıyallahu anh’dan: “Kim dinini değiştirirse onu öldürün.”[^1][^2]
+k: Hüküm, Müslüman iken dinden dönen hakkındadır. Âlimlerin çoğuna göre önce tövbeye davet edilir, kabul etmezse bu hüküm uygulanır. Hanefîlere göre dinden dönen kadın öldürülmez, çünkü Resûlullah (s.a.v.) kadınların öldürülmesini yasaklamıştır.[^3]
+k: Bir kâfirin başka bir küfür dinine geçmesinde ihtilaf vardır. Şâfiî’ye göre eski dinine dönmeye zorlanır; Ebû Hanîfe ile ashabına göre zorlanmaz, çünkü küfrün hepsi tek millettir.[^3]
+ky: Buhârî 3017 | Cihâd, 149. bâb
+ky: Keşfü’l-Meşârik 1/115; Meşâriku’l-envâr s. 68 | hadisin metninin yeri (baskıda 50 numara)
+ky: Keşfü’l-Meşârik 1/115 | tövbeye davet; kadının hükmü; küfür dinleri arasında geçiş
+bs: 51. Osman (ö. 35/656) · م
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ بَنَى لِلهِ مَسْجِدًا يَبْتَغِي بِهِ وَجْهَ اللهِ تَعَالَى بَنَى اللهُ تَعَالَى لَهُ مِثْلَهُ فِي الْجَنَّةِ»
+t: Osman radıyallahu anh’dan: “Kim Allah için, onunla Allah Teâlâ’nın rızasını isteyerek bir mescit bina ederse, Allah Teâlâ da ona cennette onun benzerini bina eder.”[^1][^2]
+k: “Onun benzeri” sözündeki benzerlik yalnız isimdedir. Muhakkiklere göre cennetteki şeylerin hakikatiyle dünyadakilerin hakikati arasında ortaklık yoktur.[^3]
+ky: Müslim 1189 | Mesâcid, 24. hadis
+ky: Keşfü’l-Meşârik 1/116; Meşâriku’l-envâr s. 68 | hadisin metninin yeri (baskıda 51 numara)
+ky: Keşfü’l-Meşârik 1/116 | benzerliğin mânası
+bs: 52. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ تَابَ قَبْلَ طُلُوعِ الشَّمْسِ مِنْ مَغْرِبِهَا تَابَ اللهُ تَعَالَى عَلَيْهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim güneş battığı yerden doğmadan önce tövbe ederse, Allah Teâlâ onun tövbesini kabul eder.”[^1][^2]
+ky: Müslim 6861 | Zikir ve dua, 43. hadis
+ky: Keşfü’l-Meşârik 1/117; Meşâriku’l-envâr s. 69 | hadisin metninin yeri (baskıda 52 numara)
+bs: 53. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ تَرَدَّى مِنْ جَبَلٍ فَقَتَلَ نَفْسَهُ فَهُوَ فِي نَارِ جَهَنَّمَ يَتَرَدَّى فِيهَا خَالِدًا مُخَلَّدًا فِيهَا أَبَدًا، وَمَنْ تَحَسَّى سُمًّا فَقَتَلَ نَفْسَهُ فَسُمُّهُ بِيَدِهِ يَتَحَسَّاهُ فِي نَارِ جَهَنَّمَ خَالِدًا مُخَلَّدًا فِيهَا أَبَدًا، وَمَنْ قَتَلَ نَفْسَهُ بِحَدِيدَةٍ فَحَدِيدَتُهُ فِي يَدِهِ يَتَوَجَّأُ بِهَا فِي بَطْنِهِ فِي نَارِ جَهَنَّمَ خَالِدًا مُخَلَّدًا فِيهَا أَبَدًا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir dağdan atlayıp kendini öldürürse, o cehennem ateşinde, orada ebedî, sonsuza dek kalarak kendini aşağı atar. Kim zehir içip kendini öldürürse, zehri elinde olduğu hâlde, orada ebedî, sonsuza dek kalarak cehennem ateşinde onu içer. Kim kendini bir demirle öldürürse, demiri elinde olduğu hâlde, orada ebedî, sonsuza dek kalarak cehennem ateşinde onu karnına saplar.”[^1][^2]
+k: Ebedî kalmak, bir defa düşüp ölen değil, kendi isteğiyle atlayıp kendini öldüren hakkındadır.[^3]
+ky: Müslim 300 | Îmân, 175. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/120; Meşâriku’l-envâr s. 69 | hadisin metninin yeri (baskıda 53 numara)
+ky: Keşfü’l-Meşârik 1/121 | atlamanın kasten olması
+bs: 54. Büreyde b. Husayb (ö. 63/683) · ق
+p: بُرَيْدَةُ بْنُ الْحُصَيْبِ رَضِيَ اللهُ عَنْهُ: «مَنْ تَرَكَ صَلَاةَ الْعَصْرِ فَقَدْ حَبِطَ عَمَلُهُ»
+t: Büreyde b. Husayb radıyallahu anh’dan: “Kim ikindi namazını terk ederse ameli boşa gitmiştir.”[^1][^2][^3]
+k: Tehdidin ikindi namazına tahsis edilmesi, vaktinin insanların geçim işleriyle meşgul olduğu zaman olmasındandır.[^4]
+k: Söz zâhirine göre alınırsa, namazı terk etmeyi helâl sayan hakkındadır. “Sanki ameli boşa gitmiştir” mânasına alınırsa tehdit ve azarlamadır.[^4]
+ky: Buhârî 553 | Mevâkītü’s-salât, 15. bâb
+ky: Müslim | Müslim’de bu lafızla bulunamadı
+ky: Keşfü’l-Meşârik 1/121; Meşâriku’l-envâr s. 69 | hadisin metninin yeri (baskıda 54 numara)
+ky: Keşfü’l-Meşârik 1/122 | ikindinin ayrıca zikredilmesi; sözün iki mânası
+bs: 55. Sa‘d b. Ebî Vakkās · ق
+p: سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللهُ عَنْهُ: «مَنْ تَصَبَّحَ بِسَبْعِ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرَّهُ ذَلِكَ الْيَوْمَ سُمٌّ وَلَا سِحْرٌ»
+t: Sa‘d b. Ebî Vakkās radıyallahu anh’dan: “Kim yedi acve hurmasıyla sabahlarsa, o gün ona zehir de sihir de zarar vermez.”[^1][^2][^3]
+k: Acve, Medine hurmasının iyi bir çeşididir. Bu hassanın, ağacını Resûlullah’ın (s.a.v.) dikmiş olmasından yahut onun Medine hurması için ettiği duadan gelmesi câizdir.[^4][^5]
+ky: Buhârî 5769 | Tıb, 52. bâb
+ky: Müslim 5339 | Eşribe, 155. hadis
+ky: Keşfü’l-Meşârik 1/122; Meşâriku’l-envâr s. 69 | hadisin metninin yeri (baskıda 55 numara)
+ky: Keşfü’l-Meşârik 1/122 | acvenin mânası
+ky: Keşfü’l-Meşârik 1/123 | duanın bereketi
+bs: 56. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ تَصَدَّقَ بِعَدْلِ تَمْرَةٍ مِنْ كَسْبٍ طَيِّبٍ، وَلَا يَقْبَلُ اللهُ تَعَالَى إِلَّا الطَّيِّبَ، فَإِنَّ اللهَ تَعَالَى يَقْبَلُهَا بِيَمِينِهِ، ثُمَّ يُرَبِّيهَا لِصَاحِبِهَا كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ حَتَّى تَكُونَ مِثْلَ الْجَبَلِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim helâl kazançtan bir hurma dengi tasadduk ederse, ki Allah Teâlâ ancak temiz olanı kabul eder, Allah Teâlâ onu sağıyla kabul eder, sonra sizden birinin tayını büyüttüğü gibi onu dağ gibi oluncaya kadar sahibi için büyütür.”[^1][^2]
+ky: Buhârî 1410 | Zekât, 8. bâb
+ky: Keşfü’l-Meşârik 1/126; Meşâriku’l-envâr s. 69 | hadisin metninin yeri (baskıda 56 numara)
+bs: 57. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ مَضَى إِلَى بَيْتٍ مِنْ بُيُوتِ اللهِ تَعَالَى لِيَقْضِيَ فَرِيضَةً مِنْ فَرَائِضِ اللهِ تَعَالَى، كَانَتْ خَطْوَتَاهُ إِحْدَاهُمَا تَحُطُّ خَطِيئَةً وَالْأُخْرَى تَرْفَعُ دَرَجَةً»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim evinde temizlenir, sonra Allah Teâlâ’nın farzlarından bir farzı yerine getirmek için Allah Teâlâ’nın evlerinden bir eve giderse, iki adımından biri bir hatayı düşürür, diğeri bir derece yükseltir.”[^1][^2]
+k: Hadis, namazı kılmak üzere abdestini tam alıp mescide yürüyen hakkındadır. Sevap adımın mesafesine değil, atılmasına verilir.[^3]
+ky: Müslim 1521 | Mesâcid, 282. hadis
+ky: Keşfü’l-Meşârik 1/127; Meşâriku’l-envâr s. 70 | hadisin metninin yeri (baskıda 57 numara)
+ky: Keşfü’l-Meşârik 1/128 | temizlenmekten maksat; adımın mânası
+bs: 58. Ubâde b. Sâmit (ö. 34/654) · خ
+p: عُبَادَةُ بْنُ الصَّامِتِ رَضِيَ اللهُ عَنْهُ: «مَنْ تَعَارَّ مِنَ اللَّيْلِ فَقَالَ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، وَالْحَمْدُ لِلهِ، وَسُبْحَانَ اللهِ، وَاللهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ، ثُمَّ قَالَ: اللَّهُمَّ اغْفِرْ لِي، أَوْ دَعَا، اسْتُجِيبَ لَهُ، فَإِنْ تَوَضَّأَ قُبِلَتْ صَلَاتُهُ»
+t: Ubâde b. Sâmit radıyallahu anh’dan: “Kim geceleyin ses çıkararak uyanır da ‘Allah’tan başka ilâh yoktur, O birdir, ortağı yoktur, mülk O’nundur, hamd O’nadır, O her şeye kādirdir, hamd Allah’adır, Allah’ı tesbih ederim, Allah en büyüktür, güç ve kuvvet ancak Allah iledir’ der, sonra ‘Allah’ım beni bağışla’ der yahut dua ederse, duası kabul olunur, abdest alırsa namazı kabul edilir.”[^1][^2]
+k: تَعَارَّ, uykudan bir sesle uyanmak demektir. Maksat, uyanır uyanmaz Allah’ı zikretmektir.[^3]
+ky: Buhârî 1154 | Teheccüd, 21. bâb
+ky: Keşfü’l-Meşârik 1/129; Meşâriku’l-envâr s. 70 | hadisin metninin yeri (baskıda 58 numara)
+ky: Keşfü’l-Meşârik 1/129 | kelimenin mânası
+bs: 59. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ، ثُمَّ أَتَى الْجُمُعَةَ فَاسْتَمَعَ وَأَنْصَتَ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ وَزِيَادَةُ ثَلَاثَةِ أَيَّامٍ، وَمَنْ مَسَّ الْحَصَى فَقَدْ لَغَا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim abdest alır ve abdesti güzel yapar, sonra cumaya gelip dinler ve susarsa, onunla cuma arasındaki ve üç gün fazlası ona bağışlanır. Kim çakıllara dokunursa boş iş yapmıştır.”[^1][^2]
+k: “Boş iş yapmıştır” sözü, hutbe sırasında konuşan gibi olmuştur demektir; bu yüzden ecrinden mahrum kalır.[^3]
+ky: Müslim 1988 | Cum‘a, 27. hadis
+ky: Keşfü’l-Meşârik 1/130; Meşâriku’l-envâr s. 70 | hadisin metninin yeri (baskıda 59 numara)
+ky: Keşfü’l-Meşârik 1/131 | “boş iş” sözünün mânası
+bs: 60. Osman · م
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ خَرَجَتْ خَطَايَاهُ مِنْ جَسَدِهِ حَتَّى تَخْرُجَ مِنْ تَحْتِ أَظْفَارِهِ»
+t: Osman radıyallahu anh’dan: “Kim abdest alır ve abdesti güzel yaparsa, hataları bedeninden, hatta tırnaklarının altından çıkıncaya kadar çıkar.”[^1][^2]
+k: Bağışlanan hatalar küçük günahlardır.[^3]
+ky: Müslim 578 | Tahâret, 33. hadis
+ky: Keşfü’l-Meşârik 1/131; Meşâriku’l-envâr s. 70 | hadisin metninin yeri (baskıda 60 numara)
+ky: Keşfü’l-Meşârik 1/131 | hatalardan maksat
+bs: 61. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ تَوَضَّأَ فَلْيَسْتَنْثِرْ، وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim abdest alırsa burnunu temizlesin, kim taşla istincâ ederse tek sayıda yapsın.”[^1][^2]
+k: Taşla istincâda sayı hakkında ihtilaf vardır. Ebû Hanîfe ile ashabına göre sayı şart değildir, temizlik bir defada olursa yeter. Şâfiî, “Üç taşla istincâ etsin” hadisine dayanarak sayıyı şart koşar.[^3]
+ky: Buhârî 161 | Vudû, 25. bâb
+ky: Keşfü’l-Meşârik 1/132; Meşâriku’l-envâr s. 70 | hadisin metninin yeri (baskıda 61 numara)
+ky: Keşfü’l-Meşârik 1/133 | mezheplerin görüşleri
+bs: 62. Osman · ق
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا، ثُمَّ قَامَ فَرَكَعَ رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ». قَالَهُ حِينَ تَوَضَّأَ ثَلَاثًا ثَلَاثًا.
+t: Osman radıyallahu anh’dan: “Kim benim şu abdestim gibi abdest alır, sonra kalkıp içlerinde kendi kendine konuşmadığı iki rekât namaz kılarsa, geçmiş günahı ona bağışlanır.” Bunu âzalarını üçer üçer yıkayarak abdest aldığında söylemiştir.[^1][^2][^3]
+k: Kendi kendine konuşmamak, namazla ilgisi olmayan bir işi isteyerek hatırına getirmemektir. Allah’ı zikretmek ve O’nun sıfatlarını düşünmek buna girmez.[^4]
+ky: Buhârî 159 | Vudû, 24. bâb
+ky: Müslim 538 | Tahâret, 3. hadis
+ky: Keşfü’l-Meşârik 1/133; Meşâriku’l-envâr s. 70 | hadisin metninin yeri (baskıda 62 numara)
+ky: Keşfü’l-Meşârik 1/134 | kendi kendine konuşmanın mânası
+oz: Darda olan borçluya mühlet veren, helâl kazancından tasadduk eden ve Allah için mescit yapan, âhirette karşılığını bulur.
+oz: Güneş batıdan doğmadan önce tövbe eden kabul edilir.
+oz: Kendini öldürmek, cehennemde aynı azapla karşılık görecek büyük bir günahtır.
+oz: Abdesti güzel almak hataların dökülmesine, mescide yürümek derecenin yükselmesine vesiledir.
+oz: Hutbede çakılla oynamak dahi boş iş sayılmıştır.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٥) | Birinci bâb: «مَنْ» ile başlayan hadisler (5)
+bs: 63. Sehl b. Sa‘d · خ
+p: سَهْلُ بْنُ سَعْدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ تَوَكَّلَ لِي مَا بَيْنَ رِجْلَيْهِ وَمَا بَيْنَ لَحْيَيْهِ تَوَكَّلْتُ لَهُ بِالْجَنَّةِ»
+t: Sehl b. Sa‘d radıyallahu anh’dan: “Kim bana iki ayağının arasındakine ve iki çenesinin arasındakine kefil olursa, ben de ona cennete kefil olurum.”[^1][^2]
+k: Hadis, avret yerini zinadan, ağız ve dili yemekte ve sözde haramdan koruyan kimse hakkındadır.[^3]
+ky: Buhârî 6807 | Hudûd, 19. bâb
+ky: Keşfü’l-Meşârik 1/134; Meşâriku’l-envâr s. 71 | hadisin metninin yeri (baskıda 63 numara)
+ky: Keşfü’l-Meşârik 1/134 | hadisin mânası
+bs: 64. İbn Ömer · ق
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ جَاءَ مِنْكُمُ الْجُمُعَةَ فَلْيَغْتَسِلْ»
+t: İbn Ömer radıyallahu anh’dan: “Sizden kim cumaya gelirse gusletsin.”[^1][^2][^3]
+k: Mâlik hadisin zâhirine bakarak cuma günü gusletmeyi vâcip sayar. Âlimlerin çoğuna göre gusül müstehaptır; “Kim cuma günü abdest alırsa ne iyi, kim guslederse o daha faziletlidir” hadisini delil getirirler.[^4]
+ky: Buhârî 894 | Cum‘a, 12. bâb
+ky: Müslim 1952 | Cum‘a, 2. hadis
+ky: Keşfü’l-Meşârik 1/135; Meşâriku’l-envâr s. 71 | hadisin metninin yeri (baskıda 64 numara)
+ky: Keşfü’l-Meşârik 1/135 | mezheplerin görüşleri
+bs: 65. Osman · خ
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ جَهَّزَ جَيْشَ الْعُسْرَةِ فَلَهُ الْجَنَّةُ»
+t: Osman radıyallahu anh’dan: “Kim güçlük ordusunu donatırsa ona cennet vardır.”[^1][^2]
+k: “Güçlük ordusu” Tebük gazvesinin ordusudur; sefer kıtlıkta, şiddetli sıcakta, su ve binek azken yapılmıştır. Resûlullah (s.a.v.) orduyu donatmaya teşvik edince Osman (r.a.) önce yüz, sonra iki yüz, sonra üç yüz deveyi çulları ve semerleriyle üstlenmiştir.[^3]
+ky: Buhârî 2778 | Vesâyâ, 33. bâb
+ky: Keşfü’l-Meşârik 1/135; Meşâriku’l-envâr s. 71 | hadisin metninin yeri (baskıda 65 numara)
+ky: Keşfü’l-Meşârik 1/136 | güçlük ordusunun mânası; Osman’ın (r.a.) bağışı
+bs: 66. Zeyd b. Hâlid · ق
+p: زَيْدُ بْنُ خَالِدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ جَهَّزَ غَازِيًا فِي سَبِيلِ اللهِ تَعَالَى فَقَدْ غَزَا، وَمَنْ خَلَفَ غَازِيًا فِي أَهْلِهِ بِخَيْرٍ فَقَدْ غَزَا»
+t: Zeyd b. Hâlid radıyallahu anh’dan: “Kim Allah Teâlâ yolunda bir gaziyi donatırsa gazâ etmiştir, kim bir gazinin ehli içinde hayırla yerini tutarsa gazâ etmiştir.”[^1][^2][^3]
+k: “Gazâ etmiştir” sözünden açık olan mâna, gazinin sevabına nâil olmasıdır. “Hayırla” kaydı, gazinin ailesine bakışla dahi olsa hıyanet edilmemesini bildirir.[^4]
+ky: Buhârî 2843 | Cihâd, 38. bâb
+ky: Müslim 4902 | İmâre, 135. hadis
+ky: Keşfü’l-Meşârik 1/137; Meşâriku’l-envâr s. 71 | hadisin metninin yeri (baskıda 66 numara)
+ky: Keşfü’l-Meşârik 1/137 | “gazâ etmiştir” sözünün mânası; “hayırla” kaydı
+bs: 67. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ حَجَّ لِلهِ تَعَالَى فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah Teâlâ için hacceder, çirkin söz söylemez ve fâsıklık etmezse, annesinin onu doğurduğu gün gibi döner.”[^1][^2]
+k: رَفَث, üstü kapalı söylenmesi gereken cinsî sözleri açıkça söylemektir; cimâ mânasına geldiği de söylenmiştir. Fâsıklık, görünen amellerde doğru yoldan çıkmaktır.[^3]
+ky: Buhârî 1521 | Hac, 4. bâb
+ky: Keşfü’l-Meşârik 1/138; Meşâriku’l-envâr s. 71 | hadisin metninin yeri (baskıda 67 numara)
+ky: Keşfü’l-Meşârik 1/138 | kelimenin mânası; fâsıklığın mânası
+bs: 68. Semüre b. Cündeb (ö. 60/679) ve Mugīre b. Şu‘be (ö. 50/670) · م
+p: سَمُرَةُ بْنُ جُنْدُبٍ وَالْمُغِيرَةُ بْنُ شُعْبَةَ: «مَنْ حَدَّثَ عَنِّي بِحَدِيثٍ وَهُوَ يَرَى أَنَّهُ كَذِبٌ فَهُوَ أَحَدُ الْكَاذِبَيْنِ»
+t: Semüre b. Cündeb ve Mugīre b. Şu‘be’den: “Kim yalan olduğunu bildiği hâlde benden bir hadis rivayet ederse, o yalancılardan biridir.”[^1][^2]
+k: Hadisin yalan olduğunu bilmek kadar, öyle olduğunu zannetmek de bu tehdide girer. Haber verenin yalancı olduğunu bilmeyen ve zannetmeyen kimseye ise rivayetinden dolayı günah yoktur.[^3][^4]
+ky: Müslim Mukaddime, 1. bâb (sitede numarası yoktur) | 
+ky: Keşfü’l-Meşârik 1/139; Meşâriku’l-envâr s. 71 | hadisin metninin yeri (baskıda 68 numara)
+ky: Keşfü’l-Meşârik 1/139 | zannedenin hükmü
+ky: Keşfü’l-Meşârik 1/140 | bilmeyenin hükmü
+bs: 69. Osman · خ
+p: عُثْمَانُ رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ حَفَرَ بِئْرَ رُومَةَ فَلَهُ الْجَنَّةُ»
+t: Osman radıyallahu Teâlâ anh’dan: “Kim Rûme kuyusunu kazarsa ona cennet vardır.”[^1][^2]
+k: Kuyuyu kazmaktan maksat, onu satın alıp ıslah etmek ve vakfetmektir. Hadis, kuyu vakfetmenin câiz olduğunu gösterir.[^3]
+ky: Buhârî 2778 | Vesâyâ, 33. bâb
+ky: Keşfü’l-Meşârik 1/140; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 69 numara)
+ky: Keşfü’l-Meşârik 1/140 | kazmanın mânası
+bs: 70. Ebü’d-Derdâ (ö. 32/652) · م
+p: أَبُو الدَّرْدَاءِ رَضِيَ اللهُ عَنْهُ: «مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ»
+t: Ebü’d-Derdâ radıyallahu anh’dan: “Kim Kehf sûresinin başından on âyet ezberlerse Deccâl’den korunur.”[^1][^2]
+k: Korunmanın bu on âyete bağlanması, onlarda tevhidin ve Ashâb-ı Kehf’in zorba kâfirlerden kurtuluşunun anılması sebebiyle olabilir.[^3]
+ky: Müslim 1883 | Salâtü’l-müsâfirîn ve kasruhâ, 257. hadis
+ky: Keşfü’l-Meşârik 1/141; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 71 numara)
+ky: Keşfü’l-Meşârik 1/141 | on âyetin hassası
+bs: 71. Sâbit b. Dahhâk · ق
+p: ثَابِتُ بْنُ الضَّحَّاكِ رَضِيَ اللهُ عَنْهُ: «مَنْ حَلَفَ بِمِلَّةٍ غَيْرِ الْإِسْلَامِ كَاذِبًا فَهْوَ كَمَا قَالَ»
+t: Sâbit b. Dahhâk radıyallahu anh’dan: “Kim yalan yere İslâm’dan başka bir millet üzerine yemin ederse, o dediği gibidir.”[^1][^2][^3]
+k: Maksat, “Böyle yaptıysam Yahudiyim” gibi sözlerdir. Bazılarına göre bunu yalan yere söyleyen kâfir olur. Âlimlerin çoğuna göre, bunun yemin olduğunu bilen kâfir olmaz; bu, yalan yere edilmiş ağır bir yemindir ve hadis tehdittir. Söylediği şeyle kâfir olunacağına inanan ise küfre razı olduğu için kâfir olur.[^4]
+ky: Buhârî 6105 | Edeb, 73. bâb
+ky: Müslim 302 | Îmân, 176. hadis
+ky: Keşfü’l-Meşârik 1/142; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 70 numara)
+ky: Keşfü’l-Meşârik 1/142 | âlimlerin görüşleri; küfre razı olmak
+bs: 72. İbn Mes‘ûd · ق
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «مَنْ حَلَفَ عَلَى مَالِ امْرِئٍ مُسْلِمٍ بِغَيْرِ حَقِّهِ لَقِيَ اللهَ تَعَالَى وَهُوَ عَلَيْهِ غَضْبَانُ». ثُمَّ قَرَأَ عَلَيْنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِصْدَاقَهُ مِنْ كِتَابِ اللهِ تَعَالَى: ﴿إِنَّ ٱلَّذِينَ يَشۡتَرُونَ بِعَهۡدِ ٱللَّهِ وَأَيۡمَٰنِهِمۡ ثَمَنًا قَلِيلًا﴾ إِلَى آخِرِ الْآيَةِ.
+t: İbn Mes‘ûd radıyallahu anh’dan: “Kim haksız yere Müslüman bir kişinin malı üzerine yemin ederse, Allah Teâlâ’ya, O kendisine gazap etmiş olduğu hâlde kavuşur.” Sonra Resûlullah sallallahu aleyhi ve sellem bize Allah Teâlâ’nın kitabından onun misdâkını okudu: “Şüphesiz Allah’ın ahdini ve yeminlerini az bir pahaya satanlar” (Âl-i İmrân 3/77), âyetin sonuna kadar.[^1][^2][^3]
+ky: Buhârî 2416 | Husûmât; yakın lafızla
+ky: Müslim 357 | Îmân, 222. hadis
+ky: Keşfü’l-Meşârik 1/144; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 72 numara)
+bs: 73. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ حَلَفَ عَلَى يَمِينٍ فَرَأَى غَيْرَهَا خَيْرًا مِنْهَا فَلْيُكَفِّرْ عَنْ يَمِينِهِ، ثُمَّ لِيَفْعَلِ الَّذِي هُوَ خَيْرٌ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir yemin eder de ondan başkasını ondan hayırlı görürse, yemininin kefaretini versin, sonra hayırlı olanı yapsın.”[^1][^2][^3]
+k: Kardeşiyle konuşmamaya yemin edip konuşmanın daha hayırlı olduğunu görmek gibi. Hadiste kefaret yemini bozmadan önce anılmıştır; Hanefîler bunu, “Yemini bozup kefaret vermeye niyetlensin” yahut “ikisini de yapsın” diye anlar. Hayırlı işin önce anıldığı başka bir sahih rivayet de vardır.[^4]
+ky: Buhârî 6622 | Eymân ve nüzûr, 1. bâb; yakın lafızla, râvisi Abdurrahman b. Semüre’dir
+ky: Müslim 4272 | Eymân, 12. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/146; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 73 numara)
+ky: Keşfü’l-Meşârik 1/146 | yeminin misali; Hanefîlerin anlayışı
+bs: 74. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ حَلَفَ فَقَالَ فِي حَلِفِهِ: بِاللَّاتِ وَالْعُزَّى، فَلْيَقُلْ: لَا إِلَهَ إِلَّا اللهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim yemin eder ve yemininde ‘Lât ve Uzzâ’ya’ derse, ‘Allah’tan başka ilâh yoktur’ desin.”[^1][^2]
+k: Lât ve Uzzâ, Câhiliye Araplarının taptıkları iki puttur. Yemin yalnız hak ma‘bûda edildiği için, dilinden bu söz çıkana tevhid kelimesini söylemesi emredilmiştir.[^3]
+ky: Buhârî 6650 | el-Eymân ve’n-nüzûr, 5. bâb
+ky: Keşfü’l-Meşârik 1/147; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 74 numara)
+ky: Keşfü’l-Meşârik 1/148 | tevhid kelimesinin emredilmesi
+bs: 75. İbn Ömer ve Ebû Hüreyre · ق
+p: ابْنُ عُمَرَ وَأَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُمَا: «مَنْ حَمَلَ عَلَيْنَا السِّلَاحَ فَلَيْسَ مِنَّا»
+t: İbn Ömer ve Ebû Hüreyre radıyallahu anhümâ’dan: “Kim bize karşı silâh taşırsa bizden değildir.”[^1][^2][^3]
+k: Müslümanlarla savaşmayı helâl sayarak silâh çeken, Müslümanlardan değildir. Helâl saymıyorsa mâna, “ahlâkımız ve sünnetimiz üzere değildir” demektir.[^4]
+ky: Buhârî 7070 | Fiten, 7. bâb
+ky: Müslim 280 | Îmân, 161. hadis
+ky: Keşfü’l-Meşârik 1/149; Meşâriku’l-envâr s. 72 | hadisin metninin yeri (baskıda 75 numara)
+ky: Keşfü’l-Meşârik 1/149 | “bizden değildir” sözünün mânası
+bs: 76. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ خَافَ أَنْ لَا يَقُومَ مِنْ آخِرِ اللَّيْلِ فَلْيُوتِرْ أَوَّلَهُ، وَمَنْ طَمِعَ أَنْ يَقُومَ آخِرَهُ فَلْيُوتِرْ آخِرَ اللَّيْلِ؛ فَإِنَّ صَلَاةَ آخِرِ اللَّيْلِ مَشْهُودَةٌ، وَذَلِكَ أَفْضَلُ»
+t: Câbir radıyallahu anh’dan: “Kim gecenin sonunda kalkamamaktan korkarsa vitri başında kılsın, kim sonunda kalkmayı umarsa vitri gecenin sonunda kılsın. Çünkü gecenin sonunun namazı meşhûddur, bu daha faziletlidir.”[^1][^2]
+k: Vitir Ebû Hanîfe’ye göre vâciptir, bir selâmla üç rekâttır. Ebû Yûsuf ile Muhammed’e göre sünnettir. Şâfiî’ye göre vitri kılan, bir rekâttan on bire kadar tek sayılardan birini seçer.[^3]
+ky: Müslim 1766 | Salâtü’l-müsâfirîn ve kasruhâ, 162. hadis
+ky: Keşfü’l-Meşârik 1/150; Meşâriku’l-envâr s. 73 | hadisin metninin yeri (baskıda 76 numara)
+ky: Keşfü’l-Meşârik 1/150 | vitrin hükmü; Şâfiî’ye göre rekât sayısı
+bs: 77. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ خَرَجَ مِنَ الطَّاعَةِ وَفَارَقَ الْجَمَاعَةَ فَمَاتَ مَاتَ مِيتَةً جَاهِلِيَّةً، وَمَنْ قَاتَلَ تَحْتَ رَايَةٍ عِمِّيَّةٍ يَغْضَبُ لِعَصَبِيَّةٍ، أَوْ يَدْعُو إِلَى عَصَبِيَّةٍ، أَوْ يَنْصُرُ عَصَبِيَّةً، فَقُتِلَ فَقِتْلَةٌ جَاهِلِيَّةٌ، وَمَنْ خَرَجَ عَلَى أُمَّتِي يَضْرِبُ بَرَّهَا وَفَاجِرَهَا، وَلَا يَتَحَاشَى مِنْ مُؤْمِنِهَا، وَلَا يَفِي لِذِي عَهْدِهَا، فَلَيْسَ مِنِّي وَلَسْتُ مِنْهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim itaatten çıkar ve cemaatten ayrılıp ölürse Câhiliye ölümüyle ölür. Kim körü körüne bir sancak altında, asabiyet için gazap ederek yahut asabiyete çağırarak yahut asabiyete yardım ederek savaşır da öldürülürse, Câhiliye öldürülüşüyle öldürülmüştür. Kim ümmetime karşı çıkıp iyisine de fâcirine de vurur, müminine karşı sakınmaz, ahid sahibine ahdini yerine getirmezse, benden değildir, ben de ondan değilim.”[^1][^2]
+k: Câhiliye ehli bir emîrin itaati altına girmez, kuvvetlileri zayıfları ezerdi. Müslümanların imamına isyan ederek ölenin ölümü bu yüzden onların ölümüne benzetilmiştir.[^3]
+ky: Müslim 4786 | İmâre, 53. hadis
+ky: Keşfü’l-Meşârik 1/152; Meşâriku’l-envâr s. 73 | hadisin metninin yeri (baskıda 77 numara)
+ky: Keşfü’l-Meşârik 1/152 | Câhiliye ölümünün mânası
+bs: 78. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ دَخَلَ دَارَ أَبِي سُفْيَانَ فَهُوَ آمِنٌ، وَمَنْ أَلْقَى السِّلَاحَ فَهُوَ آمِنٌ، وَمَنْ أَغْلَقَ بَابَهُ فَهُوَ آمِنٌ». قَالَهُ يَوْمَ فَتْحِ مَكَّةَ شَرَّفَهَا اللهُ تَعَالَى.
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Ebû Süfyân’ın evine girerse emindir, kim silâhı bırakırsa emindir, kim kapısını kapatırsa emindir.” Bunu, Allah Teâlâ onu şereflendirsin, Mekke’nin fethi günü söylemiştir.[^1][^2][^3]
+k: Resûlullah (s.a.v.) Mekke’de eziyet gördüğünde Ebû Süfyân’ın evine girer ve emin olurdu; ona bununla karşılık vermiştir.[^4]
+k: Atûfî bu sözü, Mekke’nin savaşla fethedildiğine delil sayar. Şâfiî, mallarının gazilere taksim edilmemesine bakarak sulh ile fethedildiğini söylemiştir.[^4]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Müslim 4624 | Cihâd, 86. hadis
+ky: Keşfü’l-Meşârik 1/155; Meşâriku’l-envâr s. 73 | hadisin metninin yeri (baskıda 78 numara)
+ky: Keşfü’l-Meşârik 1/156 | Ebû Süfyân’ın evinin anılması; fethin nasıl olduğu
+oz: Dilini ve iffetini koruyana cennet vaad edilmiştir.
+oz: Gazinin ihtiyacını gören, geride kalanlarına hayırla bakan da gazâ sevabı alır.
+oz: Yalan olduğu bilinen söz Resûlullah’tan (s.a.v.) nakledilmez.
+oz: Yeminle başkasının malı alınmaz; yemin edilenden hayırlısı görülünce kefaret verilip hayırlısı yapılır.
+oz: Müslümanların cemaatinden ayrılmak ve onlara silâh çekmek ağır bir şekilde yasaklanmıştır.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٦) | Birinci bâb: «مَنْ» ile başlayan hadisler (6)
+bs: 79. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ دَعَا إِلَى هُدًى كَانَ لَهُ مِنَ الْأَجْرِ مِثْلُ أُجُورِ مَنْ تَبِعَهُ، لَا يَنْقُصُ ذَلِكَ مِنْ أُجُورِهِمْ شَيْئًا، وَمَنْ دَعَا إِلَى ضَلَالَةٍ كَانَ عَلَيْهِ مِنَ الْإِثْمِ مِثْلُ آثَامِ مَنْ تَبِعَهُ، لَا يَنْقُصُ ذَلِكَ مِنْ آثَامِهِمْ شَيْئًا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir hidayete çağırırsa, ona tâbi olanların ecirleri kadar ecir onadır, bu onların ecirlerinden bir şey eksiltmez. Kim bir dalâlete çağırırsa, ona tâbi olanların günahları kadar günah onun üzerinedir, bu onların günahlarından bir şey eksiltmez.”[^1][^2]
+ky: Müslim 6804 | İlim, 16. hadis
+ky: Keşfü’l-Meşârik 1/156; Meşâriku’l-envâr s. 73 | hadisin metninin yeri (baskıda 79 numara)
+bs: 80. Ebû Mes‘ûd Ukbe b. Amr el-Ensârî · م
+p: أَبُو مَسْعُودٍ عُقْبَةُ بْنُ عَمْرٍو الْأَنْصَارِيُّ رَضِيَ اللهُ عَنْهُ: «مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ»
+t: Ebû Mes‘ûd Ukbe b. Amr el-Ensârî radıyallahu anh’dan: “Kim bir hayra delâlet ederse, ona onu yapanın ecri kadar ecir vardır.”[^1][^2]
+k: Bineği yolda kalan bir adam Resûlullah’tan (s.a.v.) binek istemişti. Resûlullah onu, binek verebilecek birine gönderdi, adam da bineği aldı. Hadis bunun üzerine söylenmiştir.[^3]
+ky: Müslim 4899 | İmâre, 133. hadis
+ky: Keşfü’l-Meşârik 1/158; Meşâriku’l-envâr s. 73 | hadisin metninin yeri (baskıda 80 numara)
+ky: Keşfü’l-Meşârik 1/158 | hadisin sebebi
+bs: 81. İbn Abbas · ق
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «مَنْ رَأَى مِنْ أَمِيرِهِ شَيْئًا يَكْرَهُهُ فَلْيَصْبِرْ عَلَيْهِ، فَإِنَّهُ مَنْ فَارَقَ الْجَمَاعَةَ فَمَاتَ فَمِيتَةٌ جَاهِلِيَّةً»
+t: İbn Abbas radıyallahu anh’dan: “Kim emîrinden hoşlanmadığı bir şey görürse ona sabretsin. Çünkü kim cemaatten ayrılıp ölürse, ölümü Câhiliye ölümüdür.”[^1][^2][^3]
+k: Maksat, emîrden görülen hoşa gitmeyen şey sebebiyle Müslümanların cemaatinden ayrılmamaktır. Emîr bütün Müslümanların imamı ise ona karşı çıkmak câiz olmaz. İmamdan başka bir emîrden dine aykırı bir iş görülürse, durum imama ulaştırılır.[^4]
+ky: Buhârî 7054 | Fiten, 2. bâb
+ky: Müslim 4790 | İmâre, 55. hadis
+ky: Keşfü’l-Meşârik 1/158; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 81 numara)
+ky: Keşfü’l-Meşârik 1/159 | sabretmenin mânası; imam ile öbür emîrlerin farkı
+bs: 82. İbn Abbas · ق
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «مَنْ رَأَى مِنْكُمْ رُؤْيَا فَلْيَقُصَّهَا أَعْبُرْهَا لَهُ». كَانَ يَقُولُهُ لِأَصْحَابِهِ.
+t: İbn Abbas radıyallahu anh’dan: “Sizden kim bir rüya görürse onu anlatsın, ona onu tabir edeyim.” Bunu ashabına söylerdi.[^1][^2][^3]
+ky: Buhârî 1386 | Cenâiz, 93. bâb; mânaca yakın lafızla, râvisi Semüre b. Cündeb’dir
+ky: Müslim 5931 | Rü’yâ, 17. hadis
+ky: Keşfü’l-Meşârik 1/161; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 82 numara)
+bs: 83. Ebû Saîd (ö. 74/693) · م
+p: أَبُو سَعِيدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ»
+t: Ebû Saîd radıyallahu anh’dan: “Sizden kim bir münker görürse onu eliyle değiştirsin, gücü yetmezse diliyle, gücü yetmezse kalbiyle değiştirsin, bu îmânın en zayıfıdır.”[^1][^2]
+k: Münkeri değiştirmek, haram olan işte vâciptir. Tenzîhen mekruh olanı değiştirmek ise vâcip değil müstehaptır.[^3]
+ky: Müslim 177 | Îmân, 78. hadis
+ky: Keşfü’l-Meşârik 1/163; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 83 numara)
+ky: Keşfü’l-Meşârik 1/164 | değiştirmenin hükmü
+bs: 84. Ebû Saîd ve Ebû Katâde el-Hâris b. Rib‘î · خ
+p: أَبُو سَعِيدٍ وَأَبُو قَتَادَةَ الْحَارِثُ بْنُ رِبْعِيٍّ رَضِيَ اللهُ عَنْهُمَا: «مَنْ رَآنِي فَقَدْ رَأَى الْحَقَّ»
+t: Ebû Saîd ve Ebû Katâde el-Hâris b. Rib‘î radıyallahu anhümâ’dan: “Kim beni görürse hakkı görmüştür.”[^1][^2]
+k: Söz rüya hakkındadır: Onu rüyada gören, şeytandan yahut kendi hayalinden gelen bir rüya değil, hak bir rüya görmüştür.[^3]
+ky: Buhârî 6997 | Ta‘bîr, 10. bâb
+ky: Keşfü’l-Meşârik 1/168; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 84 numara)
+ky: Keşfü’l-Meşârik 1/168 | hadisin mânası
+bs: 85. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ رَآنِي فِي الْمَنَامِ فَسَيَرَانِي فِي الْيَقَظَةِ، أَوْ لَكَأَنَّمَا رَآنِي فِي الْيَقَظَةِ، لَا يَتَمَثَّلُ الشَّيْطَانُ بِي»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim beni rüyada görürse uyanıkken de görecektir yahut sanki beni uyanıkken görmüş gibidir, şeytan benim suretime giremez.”[^1][^2][^3]
+k: “Uyanıkken de görecektir” sözü, Resûlullah (s.a.v.) hayatta iken onu görmemiş olanlara, onu göreceklerine müjdedir. Onu görmüş olanlara ve ondan sonra gelenlere ise kıyamet günü göreceklerine müjdedir; o gün hakikî uyanıklık günüdür.[^4]
+ky: Buhârî 6993 | Ta‘bîr, 10. bâb; yakın lafızla
+ky: Müslim 5920 | Rü’yâ, 11. hadis
+ky: Keşfü’l-Meşârik 1/169; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 85 numara)
+ky: Keşfü’l-Meşârik 1/169 | uyanıkken görmenin mânası
+bs: 86. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ رَآنِي فِي الْمَنَامِ فَقَدْ رَآنِي، فَإِنَّ الشَّيْطَانَ لَا يَتَمَثَّلُ بِي»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim beni rüyada görürse beni görmüştür, çünkü şeytan benim suretime giremez.”[^1][^2][^3]
+k: Bazı muhakkiklere göre bu, onu hayattaki kendi suretiyle görmektir. Hangi surette görülürse görülsün hadisin içine girdiğini söyleyenler de vardır.[^4]
+ky: Buhârî 110 | İlim, 38. bâb
+ky: Müslim 5919 | Rü’yâ, 10. hadis
+ky: Keşfü’l-Meşârik 1/172; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 86 numara)
+ky: Keşfü’l-Meşârik 1/173 | iki görüş; ikinci görüş
+bs: 87. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «لَا يَتَمَثَّلُ فِي صُورَتِي».
+t: Ebû Hüreyre radıyallahu anh’dan: “Benim suretime giremez.”[^1][^2]
+k: Bu, önceki hadisin Buhârî’deki başka bir lafzıdır. Âlimler bu yüzden bir ölçü koymuştur: Görülen suret, Resûlullah’ın (s.a.v.) sahih nakille bilinen hilyesine uygun olmalıdır. Uymuyorsa, görenin içindeki kesin kanaat delil sayılmaz.[^3]
+ky: Buhârî 110 | İlim, 38. bâb
+ky: Keşfü’l-Meşârik 1/175; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 86 numara)
+ky: Keşfü’l-Meşârik 1/175 | görmenin ölçüsü
+bs: 88. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ سَأَلَ النَّاسَ أَمْوَالَهُمْ تَكَثُّرًا فَإِنَّمَا هِيَ جَمْرٌ، فَلْيَسْتَقِلَّ مِنْهُ أَوْ لِيَسْتَكْثِرْ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim çoğaltmak için insanlardan mallarını isterse, o ancak kordur, ister azını istesin ister çoğunu istesin.”[^1][^2]
+k: Söz, fakir ve muhtaç olmadığı hâlde malını çoğaltmak için isteyen hakkındadır. Zâhire göre zaruret olmadan istemek haramdır, çünkü mümini küçük düşürür.[^3]
+ky: Müslim 2399 | Zekât, 105. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/176; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 87 numara)
+ky: Keşfü’l-Meşârik 1/176 | istemenin hükmü
+bs: 89. Safiyye bint Ebî Ubeyd · م
+p: صَفِيَّةُ بِنْتُ أَبِي عُبَيْدٍ رَضِيَ اللهُ عَنْهَا: «مَنْ سَأَلَ عَرَّافًا لَمْ تُقْبَلْ لَهُ صَلَاةٌ أَرْبَعِينَ لَيْلَةً»
+t: Safiyye bint Ebî Ubeyd radıyallahu anhâ’dan: “Kim bir arrâfa sorarsa kırk gece namazı kabul edilmez.”[^1][^2]
+k: Arrâf, gaybı bildiğini iddia eden kimsedir. Hüküm, onun gaybı bildiğine inanarak soran hakkındadır; yalanını ortaya çıkarmak için soran buna girmez.[^3]
+ky: Müslim 5821 | Selâm, 125. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/176; Meşâriku’l-envâr s. 74 | hadisin metninin yeri (baskıda 88 numara)
+ky: Keşfü’l-Meşârik 1/177 | kimin kastedildiği
+bs: 90. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ سَبَّحَ اللهَ تَعَالَى فِي دُبُرِ كُلِّ صَلَاةٍ ثَلَاثًا وَثَلَاثِينَ، وَحَمِدَ اللهَ تَعَالَى ثَلَاثًا وَثَلَاثِينَ، وَكَبَّرَ اللهَ تَعَالَى ثَلَاثًا وَثَلَاثِينَ، فَتِلْكَ تِسْعَةٌ وَتِسْعُونَ، وَقَالَ تَمَامَ الْمِائَةِ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، غُفِرَتْ لَهُ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim her namazın ardında Allah Teâlâ’yı otuz üç defa tesbih eder, Allah Teâlâ’ya otuz üç defa hamdeder ve Allah Teâlâ’yı otuz üç defa tekbir eder, bunlar doksan dokuzdur, yüzün tamamında da ‘Allah’tan başka ilâh yoktur, O birdir, ortağı yoktur, mülk O’nundur, hamd O’nadır, O her şeye kādirdir’ derse, denizin köpüğü kadar olsa da hataları ona bağışlanır.”[^1][^2]
+k: “Her namaz”dan maksat farz namazlardır; başka bir hadiste bu açıkça söylenmiştir.[^3]
+ky: Müslim 1352 | Mesâcid, 146. hadis
+ky: Keşfü’l-Meşârik 1/179; Meşâriku’l-envâr s. 75 | hadisin metninin yeri (baskıda 89 numara)
+ky: Keşfü’l-Meşârik 1/179 | namazdan maksat
+bs: 91. Enes · ق
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ سَرَّهُ أَنْ يُبْسَطَ لَهُ رِزْقُهُ وَيُنْسَأَ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ»
+t: Enes radıyallahu anh’dan: “Kimi rızkının genişletilmesi ve ecelinin geciktirilmesi sevindirirse sıla-i rahim yapsın.”[^1][^2][^3]
+k: Sıla-i rahim, akrabaya iyilik etmektir; bazen malla, bazen sözle, bazen selâmla olur. Gücü yettiği iyiliği terk eden, sıla yapmış sayılmaz.[^4]
+ky: Buhârî 2067 | Büyû‘, 13. bâb
+ky: Müslim 6524 | Birr ve sıla, 20. hadis
+ky: Keşfü’l-Meşârik 1/180; Meşâriku’l-envâr s. 75 | hadisin metninin yeri (baskıda 90 numara)
+ky: Keşfü’l-Meşârik 1/181 | sıla-i rahimin mânası
+bs: 92. Ebû Katâde el-Hâris b. Rib‘î · م
+p: أَبُو قَتَادَةَ الْحَارِثُ بْنُ رِبْعِيٍّ رَضِيَ اللهُ عَنْهُ: «مَنْ سَرَّهُ أَنْ يُنْجِيَهُ اللهُ تَعَالَى مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ فَلْيُنَفِّسْ عَنْ مُعْسِرٍ أَوْ يَضَعْ عَنْهُ»
+t: Ebû Katâde el-Hâris b. Rib‘î radıyallahu anh’dan: “Kimi Allah Teâlâ’nın kendisini kıyamet gününün kederlerinden kurtarması sevindirirse, darda olana mühlet versin yahut ona indirim yapsın.”[^1][^2]
+ky: Müslim 4000 | Müsâkāt, 32. hadis
+ky: Keşfü’l-Meşârik 1/183; Meşâriku’l-envâr s. 75 | hadisin metninin yeri (baskıda 91 numara)
+bs: 93. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى رَجُلٍ مِنْ أَهْلِ الْجَنَّةِ فَلْيَنْظُرْ إِلَى هَذَا».
+p: قَالَهُ لِرَجُلٍ قَالَ: دُلَّنِي إِلَى عَمَلٍ إِذَا عَمِلْتُهُ دَخَلْتُ الْجَنَّةَ، قَالَ عَلَيْهِ السَّلَامُ: «تَعْبُدُ اللهَ وَلَا تُشْرِكُ بِهِ شَيْئًا، وَتُقِيمُ الصَّلَاةَ الْمَكْتُوبَةَ، وَتُؤَدِّي الزَّكَاةَ الْمَفْرُوضَةَ، وَتَصُومُ رَمَضَانَ»، فَقَالَ: وَالَّذِي نَفْسِي بِيَدِهِ لَا أَزِيدُ عَلَى هَذَا شَيْئًا أَبَدًا وَلَا أَنْقُصُ مِنْهُ.
+t: Ebû Hüreyre radıyallahu anh’dan: “Kimi cennet ehlinden bir adama bakmak sevindirirse buna baksın.”
+t: ¶ Bunu, “Bana öyle bir amel göster ki onu yaptığımda cennete gireyim” diyen bir adam için söylemiştir. Aleyhisselâm “Allah’a ibadet eder, O’na hiçbir şeyi ortak koşmazsın, farz olan namazı ikame edersin, farz olan zekâtı verirsin ve ramazan orucunu tutarsın” buyurmuş, o da “Nefsim elinde olana yemin olsun ki bunun üzerine ebediyen hiçbir şey ziyade etmem ve ondan eksiltmem” demiştir.[^1][^2][^3]
+ky: Buhârî 1397 | Zekât, 1. bâb
+ky: Müslim 107 | Îmân, 14. hadis
+ky: Keşfü’l-Meşârik 1/184; Meşâriku’l-envâr s. 75 | hadisin metninin yeri (baskıda 92 numara)
+oz: Hayra çağıran ve hayra yol gösteren, o hayrı yapan kadar sevap alır; kötülüğe çağıran da ona uyanların günahına ortaktır.
+oz: Kötülük gücün yettiği kadar el, dil ve kalp ile değiştirilir.
+oz: Resûlullah’ı (s.a.v.) rüyada gören hak bir rüya görmüştür, şeytan onun suretine giremez.
+oz: Muhtaç olmadan istemek ateştir; gaybı bildiğini söyleyene inanarak sormak da namazın kabulüne engeldir.
+oz: Namaz sonundaki tesbihler hataların bağışlanmasına, sıla-i rahim rızkın genişlemesine vesiledir.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٧) | Birinci bâb: «مَنْ» ile başlayan hadisler (7)
+bs: 94. Ebû Zer (ö. 32/652) ve Ebû Hüreyre · خ
+p: أَبُو ذَرٍّ وَأَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُمَا: «مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ»
+t: Ebû Zer ve Ebû Hüreyre radıyallahu anhümâ’dan: “Kim içinde bir ilim aradığı bir yola girerse, Allah onunla ona cennete giden bir yolu kolaylaştırır.”[^1][^2]
+k: “Bir ilim” sözü bütün şer‘î ilimleri içine alır, çünkü cennete götüren amele onlarla ulaşılır. Onları tahsil için lâzım olan Arapça ilimlerinin de aynı hükümde olduğu söylenmiştir.[^3]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Keşfü’l-Meşârik 1/186; Meşâriku’l-envâr s. 75 | hadisin metninin yeri (baskıda 93 numara)
+ky: Keşfü’l-Meşârik 1/186 | ilimden maksat
+bs: 95. Seleme b. el-Ekva‘ (ö. 74/693) · م
+p: سَلَمَةُ بْنُ الْأَكْوَعِ رَضِيَ اللهُ عَنْهُ: «مَنْ سَلَّ عَلَيْنَا السِّلَاحَ فَلَيْسَ مِنَّا»
+t: Seleme b. el-Ekva‘ radıyallahu anh’dan: “Kim bize karşı silâh çekerse bizden değildir.”[^1][^2]
+ky: Müslim 280 | Îmân, 162. hadis
+ky: Keşfü’l-Meşârik 1/187; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 94 numara)
+bs: 96. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ سَمِعَ رَجُلًا يَنْشُدُ ضَالَّةً فِي الْمَسْجِدِ فَلْيَقُلْ: لَا أَدَّاهَا اللهُ إِلَيْكَ، فَإِنَّ الْمَسَاجِدَ لَمْ تُبْنَ لِهَذَا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim mescitte bir kaybını arayan bir adamı işitirse ‘Allah onu sana ulaştırmasın’ desin. Çünkü mescitler bunun için bina edilmemiştir.”[^1][^2]
+k: Mescitte kayıp aramanın yasaklanması, onun ibadet için yapılmasındandır. Bundan, mescidin kendisi için yapılmadığı alışveriş gibi her işin mekruh olduğu anlaşılmıştır. İtikâfta olana ise ihtiyacı sebebiyle alışverişte ruhsat verilmiştir.[^3]
+ky: Müslim 1260 | Mesâcid, 79. hadis
+ky: Keşfü’l-Meşârik 1/187; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 95 numara)
+ky: Keşfü’l-Meşârik 1/188 | mescitte dünya işi
+bs: 97. Cerîr · م
+p: جَرِيرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ سَنَّ فِي الْإِسْلَامِ سُنَّةً حَسَنَةً فَلَهُ أَجْرُهُ وَأَجْرُ مَنْ عَمِلَ بِهَا مِنْ بَعْدِهِ، مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أُجُورِهِمْ شَيْءٌ، وَمَنْ سَنَّ فِي الْإِسْلَامِ سُنَّةً سَيِّئَةً كَانَ عَلَيْهِ وِزْرُهُ وَوِزْرُ مَنْ عَمِلَ بِهَا مِنْ بَعْدِهِ، مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أَوْزَارِهِمْ شَيْءٌ»
+t: Cerîr radıyallahu anh’dan: “Kim İslâm’da güzel bir sünnet ortaya koyarsa, onun ecri ve ondan sonra onunla amel edenlerin ecri, onların ecirlerinden bir şey eksilmeksizin ona vardır. Kim İslâm’da kötü bir sünnet ortaya koyarsa, onun günahı ve ondan sonra onunla amel edenlerin günahı, onların günahlarından bir şey eksilmeksizin onun üzerinedir.”[^1][^2]
+k: Mudar kabilesinden çok yoksul bir topluluk gelmişti. Resûlullah (s.a.v.) Müslümanları onlara sadaka vermeye çağırdı. Ensardan biri ağır bir keseyle geldi, insanlar da onun ardından getirdiler. Hadis bunun üzerine söylenmiştir.[^3]
+ky: Müslim 2351 | Zekât, 69. hadis
+ky: Keşfü’l-Meşârik 1/188; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 96 numara)
+ky: Keşfü’l-Meşârik 1/189 | hadisin sebebi
+bs: 98. Âişe · م
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ شَاءَ فَلْيَصُمْهُ، وَمَنْ شَاءَ فَلْيُفْطِرْهُ». يَعْنِي يَوْمَ عَاشُورَاءَ.
+t: Âişe radıyallahu anhâ’dan: “Dileyen onu oruçlu geçirsin, dileyen iftar etsin.” Âşûrâ gününü kasteder.[^1][^2]
+k: Âşûrâ orucu önce farzdı, ramazan orucu farz kılınınca farzlığı kaldırıldı. Hadisteki serbestlik, bu orucun sünnet olmasına aykırı değildir.[^3]
+ky: Müslim 2641 | Sıyâm, 116. hadis
+ky: Keşfü’l-Meşârik 1/190; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 97 numara)
+ky: Keşfü’l-Meşârik 1/190 | âşûrâ orucunun hükmü
+bs: 99. İbn Ömer · خ
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ شَرِبَ الْخَمْرَ فِي الدُّنْيَا ثُمَّ لَمْ يَتُبْ مِنْهَا حُرِمَهَا فِي الْآخِرَةِ»
+t: İbn Ömer radıyallahu anh’dan: “Kim dünyada şarap içer, sonra ondan tövbe etmezse, âhirette ondan mahrum bırakılır.”[^1][^2]
+k: Bazılarına göre bu, içkiyi helâl sayanın cennete giremeyeceğini bildirir. Buna şöyle cevap verilmiştir: Helâl saymayan kimsenin cennete girip bu içkiden mahrum kalması da câizdir; ona karşı isteği kendisinden alınır.[^3]
+ky: Buhârî 5575 | Eşribe, 1. bâb
+ky: Keşfü’l-Meşârik 1/190; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 98 numara)
+ky: Keşfü’l-Meşârik 1/190 | mahrumiyetin iki izahı
+bs: 100. Ebû Saîd · م
+p: أَبُو سَعِيدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ شَرِبَ النَّبِيذَ مِنْكُمْ فَلْيَشْرَبْهُ زَبِيبًا فَرْدًا، أَوْ تَمْرًا فَرْدًا، أَوْ بُسْرًا فَرْدًا»
+t: Ebû Saîd radıyallahu anh’dan: “Sizden kim nebîz içerse, onu tek başına kuru üzüm yahut tek başına hurma yahut tek başına büsr olarak içsin.”[^1][^2]
+k: Nebîz, içine kuru üzüm, hurma yahut başka bir şey atılıp bekletilen içecektir. بُسْر, hurmanın olgunlaşmamış hâlidir.[^3]
+k: Hadis, ikisini karıştırmadan her birinden ayrı içecek yapmayı ister. Mâlik ile Ahmed’e göre karışık olanı içen günahkâr olur. Atûfî’nin naklettiği Hanefî görüşüne göre yasak, içeceğin sarhoş edecek kadar keskinleştiği hâl hakkındadır.[^4]
+ky: Müslim 5152 | Eşribe, 22. hadis
+ky: Keşfü’l-Meşârik 1/191; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 99 numara)
+ky: Keşfü’l-Meşârik 1/191 | nebîzin mânası
+ky: Keşfü’l-Meşârik 1/193 | karışık nebîz hakkındaki görüşler
+bs: 101. Ümmü Seleme (ö. 62/681) · م
+p: أُمُّ سَلَمَةَ رَضِيَ اللهُ عَنْهَا: «مَنْ شَرِبَ فِي إِنَاءٍ مِنْ ذَهَبٍ أَوْ فِضَّةٍ فَإِنَّمَا يُجَرْجِرُ فِي بَطْنِهِ نَارًا مِنْ جَهَنَّمَ»
+t: Ümmü Seleme radıyallahu anhâ’dan: “Kim altın yahut gümüş bir kapta içerse, karnına ancak cehennemden bir ateş gürüldetir.”[^1][^2]
+k: Resûlullah (s.a.v.) bu kaplardan içerken çıkan sesi, karında ateşin gürüldemesine benzetmiştir; çünkü bu kapları kullanmak yasaklanmıştır ve azabı gerektirir.[^3]
+ky: Müslim 5387 | el-Libâs ve’z-zîne, 2. hadis
+ky: Keşfü’l-Meşârik 1/193; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 100 numara)
+ky: Keşfü’l-Meşârik 1/194 | benzetmenin mânası
+bs: 102. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ شَهِدَ الْجَنَازَةَ حَتَّى يُصَلَّى عَلَيْهَا فَلَهُ قِيرَاطٌ، وَمَنْ شَهِدَ الْجَنَازَةَ حَتَّى تُدْفَنَ فَلَهُ قِيرَاطَانِ». قِيلَ: وَمَا الْقِيرَاطَانِ؟ قَالَ: «مِثْلُ الْجَبَلَيْنِ الْعَظِيمَيْنِ».
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim namazını kılıncaya kadar cenazede bulunursa ona bir kīrât vardır, kim defnedilinceye kadar cenazede bulunursa ona iki kīrât vardır.” “İki kīrât nedir?” denildi. “İki büyük dağ gibi” buyurdu.[^1][^2][^3]
+ky: Buhârî 1325 | Cenâiz, 58. bâb
+ky: Müslim 2189 | Cenâiz, 52. hadis
+ky: Keşfü’l-Meşârik 1/194; Meşâriku’l-envâr s. 76 | hadisin metninin yeri (baskıda 101 numara)
+bs: 103. Ubâde b. Sâmit · م
+p: عُبَادَةُ بْنُ الصَّامِتِ رَضِيَ اللهُ عَنْهُ: «مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ حَرَّمَ اللهُ عَلَيْهِ النَّارَ»
+t: Ubâde b. Sâmit radıyallahu anh’dan: “Kim Allah’tan başka ilâh olmadığına ve Muhammed’in Allah’ın Resûlü olduğuna şahitlik ederse, Allah ona ateşi haram kılar.”[^1][^2]
+k: Zâhirine göre hadis, günahkâr müminlerden bir kısmının azap göreceğini bildiren delillere aykırı görünür. Atûfî’nin daha açık bulduğu cevap şudur: Haram kılınan, ateşte ebedî kalmaktır. Hasan-ı Basrî’ye göre ise mâna, kelimeyi söyleyip onun hakkını ve farzlarını yerine getirmektir.[^3]
+ky: Müslim 142 | Îmân, 29. hadis
+ky: Keşfü’l-Meşârik 1/195; Meşâriku’l-envâr s. 77 | hadisin metninin yeri (baskıda 102 numara)
+ky: Keşfü’l-Meşârik 1/195 | hadisin öbür delillerle birlikte anlaşılması
+bs: 104. Ubâde b. Sâmit · ق
+p: عُبَادَةُ بْنُ الصَّامِتِ رَضِيَ اللهُ عَنْهُ: «مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، وَأَنَّ عِيسَى عَبْدُ اللهِ وَرَسُولُهُ وَكَلِمَتُهُ أَلْقَاهَا إِلَى مَرْيَمَ وَرُوحٌ مِنْهُ، وَالْجَنَّةُ وَالنَّارُ حَقٌّ، أَدْخَلَهُ اللهُ الْجَنَّةَ عَلَى مَا كَانَ مِنَ الْعَمَلِ»
+t: Ubâde b. Sâmit radıyallahu anh’dan: “Kim Allah’tan başka ilâh olmadığına, O’nun bir olduğuna, ortağı bulunmadığına, Muhammed’in O’nun kulu ve Resûlü olduğuna, Îsâ’nın Allah’ın kulu, resûlü, Meryem’e ilkā ettiği kelimesi ve O’ndan bir ruh olduğuna, cennetin ve ateşin hak olduğuna şahitlik ederse, Allah onu, ameli ne olursa olsun cennete koyar.”[^1][^2][^3]
+k: Îsâ’nın (a.s.) kul oluşunun anılması, onu ilâh sayan Hıristiyanların inancını reddetmek içindir. Ona “Allah’ın kelimesi” denilmesi, babasız olarak “ol” sözüyle yaratılmış olmasındandır.[^4]
+ky: Buhârî 3435 | Ehâdîsü’l-enbiyâ, 47. bâb
+ky: Müslim 140 | Îmân, 28. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/196; Meşâriku’l-envâr s. 77 | hadisin metninin yeri (baskıda 103 numara)
+ky: Keşfü’l-Meşârik 1/196 | Îsâ’nın (a.s.) kulluğunun anılması; “kelime” denilmesinin sebebi
+bs: 105. Ebû Hüreyre ve Ebû Eyyûb · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ وَأَبُو أَيُّوبَ رَضِيَ اللهُ عَنْهُ: «مَنْ صَامَ رَمَضَانَ ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ كَانَ كَصِيَامِ الدَّهْرِ»
+t: Ebû Hüreyre radıyallahu anh ve Ebû Eyyûb radıyallahu anh’dan: “Kim ramazan orucunu tutar, sonra ona şevvalden altı günü eklerse, bütün zaman oruç tutmak gibi olur.”[^1][^2]
+k: Mâlik’e göre bu altı günü bayramın hemen ardından peş peşe tutmak mekruhtur, çünkü farz orucuna gün katan Hıristiyanlara benzemek olur. Âlimlerin çoğuna göre mekruh değildir; bayram günü araya girdiği için benzeme kalkar.[^3]
+ky: Müslim 2758 | Sıyâm, 204. hadis
+ky: Keşfü’l-Meşârik 1/198; Meşâriku’l-envâr s. 77 | hadisin metninin yeri (baskıda 104 numara)
+ky: Keşfü’l-Meşârik 1/198 | mezheplerin görüşleri
+bs: 106. Ebû Saîd · ق
+p: أَبُو سَعِيدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ صَامَ يَوْمًا فِي سَبِيلِ اللهِ بَعَّدَ اللهُ وَجْهَهُ مِنَ النَّارِ سَبْعِينَ خَرِيفًا»
+t: Ebû Saîd radıyallahu anh’dan: “Kim Allah yolunda bir gün oruç tutarsa, Allah onun yüzünü ateşten yetmiş güz uzaklaştırır.”[^1][^2][^3]
+k: “Allah yolunda” sözü, Allah’ın rızasını isteyerek demektir. “Yetmiş güz”den maksat yetmiş senedir; sayı çokluğu bildirir.[^4]
+ky: Buhârî 2840 | Cihâd, 36. bâb
+ky: Müslim 2713 | Sıyâm, 168. hadis
+ky: Keşfü’l-Meşârik 1/200; Meşâriku’l-envâr s. 77 | hadisin metninin yeri (baskıda 105 numara)
+ky: Keşfü’l-Meşârik 1/200 | “Allah yolunda” sözünün mânası; yetmiş sayısı
+bs: 107. Ebû Mûsâ · ق
+p: أَبُو مُوسَى رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى الْبَرْدَيْنِ دَخَلَ الْجَنَّةَ»
+t: Ebû Mûsâ radıyallahu anh’dan: “Kim iki serinlik namazını kılarsa cennete girer.”[^1][^2][^3]
+k: “İki serinlik” sabah ile ikindi namazlarıdır; vakitleri günün serin zamanlarına düştüğü için böyle denilmiştir.[^4]
+ky: Buhârî 574 | Mevâkītü’s-salât, 26. bâb
+ky: Müslim 1438 | Mesâcid, 215. hadis
+ky: Keşfü’l-Meşârik 1/201; Meşâriku’l-envâr s. 77 | hadisin metninin yeri (baskıda 106 numara)
+ky: Keşfü’l-Meşârik 1/201 | sözün mânası
+bs: 108. Osman · م
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ، وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ»
+t: Osman radıyallahu anh’dan: “Kim yatsıyı cemaatle kılarsa gecenin yarısını kıyamla geçirmiş gibidir, kim sabahı cemaatle kılarsa bütün geceyi namazla geçirmiş gibidir.”[^1][^2]
+k: Şârihlerin çoğuna göre bütün gecenin sevabı, yatsıyı da sabahı da cemaatle kılana verilir. Yalnız sabahı cemaatle kılmanın bütün geceye denk sayılması da câiz görülmüştür.[^3]
+ky: Müslim 1491 | Mesâcid, 260. hadis
+ky: Keşfü’l-Meşârik 1/202; Meşâriku’l-envâr s. 77 | hadisin metninin yeri (baskıda 107 numara)
+ky: Keşfü’l-Meşârik 1/202 | iki izah
+bs: 109. Cündeb b. Abdullah · م
+p: جُنْدُبُ بْنُ عَبْدِ اللهِ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى صَلَاةَ الصُّبْحِ فَهْوَ فِي ذِمَّةِ اللهِ، فَلَا يَطْلُبَنَّكُمُ اللهُ مِنْ ذِمَّتِهِ بِشَيْءٍ، فَإِنَّهُ مَنْ يَطْلُبْهُ مِنْ ذِمَّتِهِ بِشَيْءٍ يُدْرِكْهُ، ثُمَّ يَكُبَّهُ عَلَى وَجْهِهِ فِي نَارِ جَهَنَّمَ»
+t: Cündeb b. Abdullah radıyallahu anh’dan: “Kim sabah namazını kılarsa o Allah’ın zimmetindedir. Sakın Allah sizden zimmetinden bir şey istemesin. Çünkü zimmetinden bir şeyi kimden isterse ona yetişir, sonra onu cehennem ateşinde yüzüstü kapaklandırır.”[^1][^2]
+k: Zimmet, ahid ve emandır. Mâna şudur: Sabah namazını kılan, Allah’ın emanındadır; ona dokunmayın, yoksa Allah bu ahdi bozmanın hesabını sorar.[^3]
+ky: Müslim 1494 | Mesâcid, 262. hadis
+ky: Keşfü’l-Meşârik 1/204; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 108 numara)
+ky: Keşfü’l-Meşârik 1/204 | hadisin mânası
+oz: İlim yolu cennete götürür; güzel bir çığır açana, onunla amel edenlerin ecri de yazılır.
+oz: Mescitte kayıp aranmaz, dünya işi görülmez.
+oz: Altın ve gümüş kaptan içilmez; içkiden tövbe etmeyen, âhiretteki nimetinden mahrum kalır.
+oz: Tevhid ve risâlete şehadet eden ateşte ebedî kalmaz.
+oz: Sabah, ikindi ve yatsı namazlarını, hele cemaatle, korumaya teşvik edilmiştir.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٨) | Birinci bâb: «مَنْ» ile başlayan hadisler (8)
+bs: 110. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى صَلَاةً لَمْ يَقْرَأْ فِيهَا بِأُمِّ الْقُرْآنِ فَهِيَ خِدَاجٌ، هِيَ خِدَاجٌ، هِيَ خِدَاجٌ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim içinde ümmü’l-Kur’an’ı okumadığı bir namaz kılarsa, o noksandır, o noksandır, o noksandır.”[^1][^2]
+ky: Müslim 878 | Salât, 38. hadis
+ky: Keşfü’l-Meşârik 1/205; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 109 numara)
+bs: 111. Enes · خ
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى صَلَاتَنَا وَاسْتَقْبَلَ قِبْلَتَنَا وَأَكَلَ ذَبِيحَتَنَا فَذَلِكَ الْمُسْلِمُ الَّذِي لَهُ ذِمَّةُ اللهِ وَذِمَّةُ رَسُولِ اللهِ، فَلَا تُخْفِرُوا اللهَ فِي ذِمَّتِهِ»
+t: Enes radıyallahu anh’dan: “Kim bizim namazımızı kılar, kıblemize yönelir ve kestiğimizi yerse, işte o, Allah’ın zimmeti ve Resûlullah’ın zimmeti kendisinin olan Müslümandır. Allah’a verdiği zimmette ahdini bozmayın.”[^1][^2]
+k: Namaz, tevhide ve Resûlullah’ın (s.a.v.) peygamberliğine inananın yaptığı bir ibadet olduğu için Müslümanlığın alâmeti sayılmıştır. Oruç, zekât ve haccın anılmaması, dinin direği olan namazla yetinilmesindendir.[^3]
+ky: Buhârî 391 | Salât, 28. bâb
+ky: Keşfü’l-Meşârik 1/206; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 110 numara)
+ky: Keşfü’l-Meşârik 1/207 | namazın alâmet sayılması; öbür rükünlerin anılmaması
+bs: 112. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى عَلَيَّ وَاحِدَةً صَلَّى اللهُ عَلَيْهِ عَشْرًا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bana bir defa salât ederse Allah ona on defa salât eder.”[^1][^2]
+k: Salât, Allah’tan rahmet, meleklerden istiğfar, müminlerden duadır.[^3]
+ky: Müslim 912 | Salât, 70. hadis
+ky: Keşfü’l-Meşârik 1/209; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 111 numara)
+ky: Keşfü’l-Meşârik 1/209 | salâtın mânası
+bs: 113. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى فِي ثَوْبٍ فَلْيُخَالِفْ بَيْنَ طَرَفَيْهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir elbise içinde namaz kılarsa iki ucunu birbirine muhalif kılsın.”[^1][^2]
+k: Söz geniş bir elbiseye bürünerek namaz kılan hakkındadır: Avret yeri açılmasın diye elbisenin iki ucu koltuk altından geçirilip çaprazlama öbür omuza atılır. Dar elbise ise belden bağlanır.[^3]
+ky: Buhârî 360 | Salât, 5. bâb
+ky: Keşfü’l-Meşârik 1/210; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 112 numara)
+ky: Keşfü’l-Meşârik 1/210 | sözün mânası
+bs: 114. Ümmü Habîbe · م
+p: أُمُّ حَبِيبَةَ رَضِيَ اللهُ عَنْهَا: «مَنْ صَلَّى فِي يَوْمٍ ثِنْتَيْ عَشْرَةَ سَجْدَةً تَطَوُّعًا بُنِيَ لَهُ بَيْتٌ فِي الْجَنَّةِ»
+t: Ümmü Habîbe radıyallahu anhâ’dan: “Kim bir günde tatavvu olarak on iki secde namaz kılarsa, ona cennette bir ev bina edilir.”[^1][^2]
+ky: Müslim 1695 | Salâtü’l-müsâfirîn ve kasruhâ, 102. hadis
+ky: Keşfü’l-Meşârik 1/211; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 113 numara)
+bs: 115. İmrân b. Husayn (ö. 52/672) · خ
+p: عِمْرَانُ بْنُ حُصَيْنٍ رَضِيَ اللهُ عَنْهُ: «مَنْ صَلَّى قَائِمًا فَهْوَ أَفْضَلُ، وَمَنْ صَلَّى قَاعِدًا فَلَهُ نِصْفُ أَجْرِ الْقَائِمِ، وَمَنْ صَلَّى نَائِمًا فَلَهُ نِصْفُ أَجْرِ الْقَاعِدِ»
+t: İmrân b. Husayn radıyallahu anh’dan: “Kim ayakta namaz kılarsa o daha faziletlidir, kim oturarak kılarsa ona ayakta kılanın ecrinin yarısı vardır, kim yatarak kılarsa ona oturanın ecrinin yarısı vardır.”[^1][^2]
+k: Söz, özürsüz kılınan nâfile namaz hakkındadır. Yatarak nâfile kılmak hakkındaki kısım ile ise amel edilmemiştir; Hattâbî, ilim ehlinden buna ruhsat veren birini hatırlamadığını söyler.[^3]
+ky: Buhârî 1116 | Taksîr, 18. bâb
+ky: Keşfü’l-Meşârik 1/212; Meşâriku’l-envâr s. 78 | hadisin metninin yeri (baskıda 114 numara)
+ky: Keşfü’l-Meşârik 1/212 | hangi namaz hakkında olduğu; Hattâbî’nin sözü
+bs: 116. İbn Abbas · خ
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «مَنْ صَوَّرَ صُورَةً فَإِنَّ اللهَ تَعَالَى مُعَذِّبُهُ حَتَّى يَنْفُخَ فِيهَا الرُّوحَ، وَلَيْسَ بِنَافِخٍ فِيهَا أَبَدًا»
+t: İbn Abbas radıyallahu anh’dan: “Kim bir suret yaparsa, ona ruh üfleyinceye kadar Allah Teâlâ ona azap eder, o ise ona ebediyen üfleyemez.”[^1][^2]
+k: Yasak, canlı suretini yapmak hakkındadır; “ona ruh üfleyinceye kadar” sözü bunu gösterir.[^3]
+ky: Buhârî 2225 | Büyû‘, 104. bâb
+ky: Keşfü’l-Meşârik 1/213; Meşâriku’l-envâr s. 79 | hadisin metninin yeri (baskıda 115 numara)
+ky: Keşfü’l-Meşârik 1/214 | suretten maksat
+bs: 117. İbn Ömer · م
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ ضَرَبَ غُلَامًا حَدًّا لَمْ يَأْتِهِ أَوْ لَطَمَهُ، فَإِنَّ كَفَّارَتَهُ أَنْ يُعْتِقَهُ»
+t: İbn Ömer radıyallahu anh’dan: “Kim bir köleye, işlemediği bir haddi vurur yahut ona tokat atarsa, onun kefareti onu âzat etmesidir.”[^1][^2]
+k: Suçu olmadan dövülen köle hakkındadır. Efendiye dünyada kısas yahut diyet gerekmez, fakat günahını örtecek olan onu âzat etmesidir. Suçu olan köle ise haddi aşmadan terbiye edilir.[^3][^4]
+ky: Müslim 4299 | Eymân, 30. hadis
+ky: Keşfü’l-Meşârik 1/215; Meşâriku’l-envâr s. 79 | hadisin metninin yeri (baskıda 116 numara)
+ky: Keşfü’l-Meşârik 1/215 | dünya hükmü
+ky: Keşfü’l-Meşârik 1/216 | terbiyenin sınırı
+bs: 118. Enes ve Muâz b. Cebel (ö. 18/639) · م
+p: أَنَسٌ وَمُعَاذُ بْنُ جَبَلٍ رَضِيَ اللهُ عَنْهُمَا: «مَنْ طَلَبَ الشَّهَادَةَ صَادِقًا أُعْطِيَهَا وَلَوْ لَمْ تُصِبْهُ»
+t: Enes ve Muâz b. Cebel radıyallahu anhümâ’dan: “Kim sadakatle şehitliği isterse, ona isabet etmese de kendisine verilir.”[^1][^2]
+ky: Müslim 4929 | İmâre, 156. hadis
+ky: Keşfü’l-Meşârik 1/217; Meşâriku’l-envâr s. 79 | hadisin metninin yeri (baskıda 117 numara)
+bs: 119. Saîd b. Zeyd · ق
+p: سَعِيدُ بْنُ زَيْدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ ظَلَمَ قِيدَ شِبْرٍ مِنَ الْأَرْضِ طَوَّقَهُ اللهُ تَعَالَى مِنْ سَبْعِ أَرَضِينَ»
+t: Saîd b. Zeyd radıyallahu anh’dan: “Kim yerden bir karış miktarında zulmederse, Allah Teâlâ onu yedi yerden boynuna dolar.”[^1][^2][^3]
+k: Aldığı yer, yedi kat yerden boynuna halka gibi geçirilir.[^4]
+ky: Buhârî 2453 | Mezâlim, 13. bâb
+ky: Müslim 4137 | Müsâkāt, 142. hadis
+ky: Keşfü’l-Meşârik 1/217; Meşâriku’l-envâr s. 79 | hadisin metninin yeri (baskıda 118 numara)
+ky: Keşfü’l-Meşârik 1/218 | sözün mânası
+bs: 120. Sevbân (ö. 54/674) · م
+p: ثَوْبَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ عَادَ مَرِيضًا لَمْ يَزَلْ فِي خُرْفَةِ الْجَنَّةِ»
+t: Sevbân radıyallahu anh’dan: “Kim bir hastayı ziyaret ederse, cennetin hurfesinde olmaya devam eder.”[^1][^2]
+k: خُرْفَة, ağaçtan toplanan meyvedir. Hadisin devamında bu sorulmuş, Resûlullah (s.a.v.) “Onun devşirilenidir” buyurmuştur. Hastayı ziyaret edenin sevabı, cennette meyve toplayanın elde ettiğine benzetilmiştir.[^3]
+ky: Müslim 6552 | Birr ve sıla, 40. hadis
+ky: Keşfü’l-Meşârik 1/218; Meşâriku’l-envâr s. 79 | hadisin metninin yeri (baskıda 119 numara)
+ky: Keşfü’l-Meşârik 1/218 | kelimenin mânası ve hadisin devamı
+bs: 121. Enes · خ
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ عَالَ جَارِيَتَيْنِ حَتَّى تَبْلُغَا جَاءَ يَوْمَ الْقِيَامَةِ أَنَا وَهُوَ»، وَضَمَّ أَصَابِعَهُ
+t: Enes radıyallahu anh’dan: “Kim iki kızın, bulûğa erinceye kadar geçimini üstlenirse, kıyamet günü ben ve o gelir”, ve parmaklarını birleştirdi.[^1][^2]
+k: Kızların geçimini üstlenen, kıyamet günü Resûlullah’a (s.a.v.) parmakların birbirine yakınlığı gibi yakın olur.[^3]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Keşfü’l-Meşârik 1/219; Meşâriku’l-envâr s. 79 | hadisin metninin yeri (baskıda 120 numara)
+ky: Keşfü’l-Meşârik 1/219 | parmakları birleştirmenin mânası
+bs: 122. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ عُرِضَ عَلَيْهِ رَيْحَانٌ فَلَا يَرُدُّهُ؛ فَإِنَّهُ خَفِيفُ الْمَحْمِلِ طَيِّبُ الرِّيحِ»
+t: Ebû Hüreyre radıyallahu Teâlâ anh’dan: “Kime bir reyhân sunulursa onu geri çevirmesin. Çünkü o, taşıması hafif, kokusu hoştur.”[^1][^2]
+k: رَيْحَان kokusu güzel olan her bitkidir; yalnız fesleğen hakkında da kullanılır. Hadiste ikisi de kastedilmiş olabilir.[^3]
+ky: Müslim 5883 | el-Elfâz mine’l-edeb ve gayrihâ, 20. hadis
+ky: Keşfü’l-Meşârik 1/220; Meşâriku’l-envâr s. 80 | hadisin metninin yeri (baskıda 121 numara)
+ky: Keşfü’l-Meşârik 1/220 | kelimenin mânası
+bs: 123. Ukbe b. Âmir (ö. 58/678) · م
+p: عُقْبَةُ بْنُ عَامِرٍ رَضِيَ اللهُ عَنْهُ: «مَنْ عَلِمَ الرَّمْيَ ثُمَّ تَرَكَهُ فَلَيْسَ مِنَّا»
+t: Ukbe b. Âmir radıyallahu anh’dan: “Kim atıcılığı öğrenir, sonra onu terk ederse bizden değildir.”[^1][^2]
+k: “Bizden değildir” sözü, ahlâkımız ve sünnetimiz üzere değildir demektir.[^3]
+ky: Müslim 4949 | İmâre, 169. hadis
+ky: Keşfü’l-Meşârik 1/221; Meşâriku’l-envâr s. 80 | hadisin metninin yeri (baskıda 122 numara)
+ky: Keşfü’l-Meşârik 1/221 | sözün mânası
+bs: 124. Âişe · خ
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ عَمَّرَ أَرْضًا لَيْسَتْ لِأَحَدٍ فَهْوَ أَحَقُّ»
+t: Âişe radıyallahu anhâ’dan: “Kim kimseye ait olmayan bir araziyi imar ederse, o daha hak sahibidir.”[^1][^2]
+k: Sahipsiz araziyi işleyip canlandıran ona mâlik olur. Ebû Yûsuf ile Muhammed’e ve âlimlerin çoğuna göre bunun için devlet başkanının izni gerekmez. Ebû Hanîfe’ye göre gerekir; hadis canlandırmanın mülkiyet sebebi olduğunu bildirir, iznin gerekmediğini bildirmez.[^3]
+ky: Buhârî 2335 | Müzâraa, 15. bâb
+ky: Keşfü’l-Meşârik 1/222; Meşâriku’l-envâr s. 80 | hadisin metninin yeri (baskıda 123 numara)
+ky: Keşfü’l-Meşârik 1/222 | iznin gerekmediğini söyleyenler; Ebû Hanîfe’nin görüşü
+bs: 125. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ»
+t: Âişe radıyallahu anhâ’dan: “Kim üzerinde işimiz olmayan bir amel işlerse o reddir.”[^1][^2][^3]
+k: رَدّ burada “reddedilmiştir” demektir: Dinimize aykırı olan iş kabul edilmez.[^4]
+ky: Buhârî 2697 | Sulh, 5. bâb; yakın lafızla
+ky: Müslim 4493 | Akdıye, 18. hadis
+ky: Keşfü’l-Meşârik 1/223; Meşâriku’l-envâr s. 80 | hadisin metninin yeri (baskıda 124 numara)
+ky: Keşfü’l-Meşârik 1/223 | sözün mânası
+oz: Namazda Fâtiha okunur, avret yeri örtülür; namazımızı kılan, kıblemize dönen Müslüman emandadır.
+oz: Resûlullah’a (s.a.v.) bir salâta on rahmetle karşılık verilir.
+oz: Canlı sureti yapmak, köleyi suçsuz dövmek ve başkasının toprağını almak ağır vebaldir.
+oz: Hasta ziyareti, kız çocuklarının bakımı ve şehitliği sadakatle istemek büyük sevaba vesiledir.
+oz: Dinde yeri olmayan amel reddedilir.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (٩) | Birinci bâb: «مَنْ» ile başlayan hadisler (9)
+bs: 126. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ غَدَا إِلَى الْمَسْجِدِ أَوْ رَاحَ أَعَدَّ اللهُ لَهُ فِي الْجَنَّةِ نُزُلًا كُلَّمَا غَدَا أَوْ رَاحَ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim sabahleyin yahut öğleden sonra mescide giderse, her sabahleyin yahut öğleden sonra gittiğinde Allah ona cennette bir ikram hazırlar.”[^1][^2]
+k: Mescit Allah’ın evidir. Evine gelene ikram etmek insanların âdeti olduğu gibi, Allah da mescide gelene cennetten ikramda bulunur; gidiş çoğaldıkça ikram da çoğalır.[^3]
+ky: Müslim 1524 | Mesâcid, 285. hadis
+ky: Keşfü’l-Meşârik 1/223; Meşâriku’l-envâr s. 80 | hadisin metninin yeri (baskıda 125 numara)
+ky: Keşfü’l-Meşârik 1/224 | ikramın mânası
+bs: 127. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ غَشَّنَا فَلَيْسَ مِنَّا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bizi aldatırsa bizden değildir.”[^1][^2]
+k: Resûlullah (s.a.v.) bir yiyecek yığınına elini sokunca altının ıslak olduğunu gördü. Satıcı yağmur değdiğini söyledi. “İnsanlar görsün diye onu üste koysaydın ya” buyurdu, ardından bu hadisi söyledi. “Bizden değildir” sözü, ahlâkımız üzere değildir demektir.[^3]
+ky: Müslim 283 | Îmân, 164. hadis
+ky: Keşfü’l-Meşârik 1/224; Meşâriku’l-envâr s. 80 | hadisin metninin yeri (baskıda 126 numara)
+ky: Keşfü’l-Meşârik 1/224 | hadisin sebebi; “bizden değildir” sözünün mânası
+bs: 128. İbn Ömer · م
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ فَاتَتْهُ صَلَاةُ الْعَصْرِ فَكَأَنَّمَا وُتِرَ أَهْلَهُ وَمَالَهُ»
+t: İbn Ömer radıyallahu anh’dan: “Kim ikindi namazını kaçırırsa, sanki ehli ve malı elinden alınmış gibidir.”[^1][^2]
+k: Daha açık olan mâna, namazı bile bile vaktinde kılmamaktır. Kasıtsız kaçırmanın da buna girdiği söylenmiştir. Ailesi ve malı elinden alınanla benzerlik, kaybedilenin yerine konulacak bir şeyin bulunmamasındadır.[^3][^4]
+ky: Müslim 1419 | Mesâcid, 200. hadis
+ky: Keşfü’l-Meşârik 1/225; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 127 numara)
+ky: Keşfü’l-Meşârik 1/225 | kaçırmanın mânası
+ky: Keşfü’l-Meşârik 1/226 | benzetmenin mânası
+bs: 129. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ فَرَّجَ عَنْ أَخِيهِ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا فَرَّجَ اللهُ تَعَالَى عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim kardeşinden dünya kederlerinden bir kederi giderirse, Allah Teâlâ da ondan kıyamet gününün kederlerinden bir kederi giderir.”[^1][^2]
+ky: Müslim 6853 | Zikir ve dua, 38. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/227; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 128 numara)
+bs: 130. Ebû Mûsâ el-Eş‘arî · ق
+p: أَبُو مُوسَى الْأَشْعَرِيُّ رَضِيَ اللهُ عَنْهُ: «مَنْ قَاتَلَ لِتَكُونَ كَلِمَةُ اللهِ هِيَ الْعُلْيَا فَهُوَ فِي سَبِيلِ اللهِ تَعَالَى»
+t: Ebû Mûsâ el-Eş‘arî radıyallahu anh’dan: “Kim Allah’ın kelimesi en yüce olsun diye savaşırsa, o Allah Teâlâ yolundadır.”[^1][^2][^3]
+k: “Allah’ın kelimesi” O’nun İslâm’a davetidir; tevhid kelimesi olduğu da söylenmiştir. Ganimet almak yahut yiğitlik göstermek için savaşmak bunun dışındadır.[^4]
+ky: Buhârî 3126 | Farzu’l-humus, 10. bâb
+ky: Müslim 4920 | İmâre, 151. hadis
+ky: Keşfü’l-Meşârik 1/228; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 129 numara)
+ky: Keşfü’l-Meşârik 1/228 | “Allah’ın kelimesi” sözünün mânası; niyetin şartı
+bs: 131. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَالَ: أَنَا خَيْرٌ مِنْ يُونُسَ بْنِ مَتَّى فَقَدْ كَذَبَ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim ‘Ben Yûnus b. Mettâ’dan hayırlıyım’ derse yalan söylemiştir.”[^1][^2]
+k: “Ben” sözüyle söyleyen kendisini kastediyorsa mâna, kimsenin Yûnus’tan (a.s.) üstün olamayacağıdır. Resûlullah (s.a.v.) kastediliyorsa mâna, peygamberliğin aslında farklılık bulunmadığıdır. Peygamberlerin birbirinden üstünlüğü derecelerde ve sıfatlardadır.[^3]
+ky: Buhârî 4604 | Tefsîr
+ky: Keşfü’l-Meşârik 1/229; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 130 numara)
+ky: Keşfü’l-Meşârik 1/229 | sözün iki mânası; üstünlüğün nerede olduğu
+bs: 132. Sa‘d b. Ebî Vakkās · م
+p: سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ قَالَ حِينَ سَمِعَ الْمُؤَذِّنَ: وَأَنَا أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالَإِسْلَامِ دِينًا، غُفِرَ لَهُ ذَنْبُهُ»
+t: Sa‘d b. Ebî Vakkās radıyallahu Teâlâ anh’dan: “Kim müezzini işittiğinde ‘Ben de şahitlik ederim ki Allah’tan başka ilâh yoktur, O birdir, ortağı yoktur, Muhammed O’nun kulu ve Resûlüdür. Rab olarak Allah’a, resûl olarak Muhammed’e, din olarak İslâm’a razı oldum’ derse, günahı ona bağışlanır.”[^1][^2]
+ky: Müslim 851 | Salât, 13. hadis
+ky: Keşfü’l-Meşârik 1/230; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 131 numara)
+bs: 133. Câbir · خ
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ قَالَ حِينَ سَمِعَ النِّدَاءَ: اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ، حَلَّتْ لَهُ شَفَاعَتِي يَوْمَ الْقِيَامَةِ»
+t: Câbir radıyallahu anh’dan: “Kim nidâyı işittiğinde ‘Ey bu tam davetin ve kılınacak namazın Rabbi olan Allah’ım, Muhammed’e vesileyi ve fazileti ver, onu kendisine vaad ettiğin makām-ı mahmûda ulaştır’ derse, kıyamet günü şefaatim ona hulûl eder.”[^1][^2]
+ky: Buhârî 614 | Ezân, 8. bâb
+ky: Keşfü’l-Meşârik 1/232; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 132 numara)
+bs: 134. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَالَ حِينَ يُصْبِحُ وَحِينَ يُمْسِي: سُبْحَانَ اللهِ وَبِحَمْدِهِ مِائَةَ مَرَّةٍ، لَمْ يَأْتِ يَوْمَ الْقِيَامَةِ بِأَفْضَلَ مِمَّا جَاءَ بِهِ إِلَّا أَحَدٌ قَالَ مِثْلَ مَا قَالَ أَوْ زَادَ عَلَيْهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim sabaha erdiğinde ve akşama erdiğinde yüz defa ‘Sübhânallâhi ve bi-hamdihî’ derse, kıyamet günü, onun söylediğinin mislini söyleyen yahut onun üzerine artıran biri dışında, onun getirdiğinden daha faziletlisini getirmez.”[^1][^2][^3]
+k: Zâhir olan, yüz tesbihin sabah, yüz tesbihin de akşam söylenmesidir. Toplamının yüz olması da muhtemeldir.[^4]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Müslim 6843 | Zikir ve dua, 29. hadis
+ky: Keşfü’l-Meşârik 1/236; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 133 numara)
+ky: Keşfü’l-Meşârik 1/236 | yüz sayısının mânası
+bs: 135. Ebû Eyyûb el-Ensârî (ö. 52/672) · ق
+p: أَبُو أَيُّوبَ الْأَنْصَارِيُّ رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، عَشْرَ مَرَّاتٍ، كَانَ كَمَنْ أَعْتَقَ أَرْبَعَةَ أَنْفُسٍ مِنْ وَلَدِ إِسْمَاعِيلَ عَلَيْهِ السَّلَامُ»
+t: Ebû Eyyûb el-Ensârî radıyallahu Teâlâ anh’dan: “Kim on defa ‘Allah’tan başka ilâh yoktur, O birdir, ortağı yoktur, mülk O’nundur, hamd O’nundur, O her şeye kādirdir’ derse, İsmâil aleyhisselâmın evlâdından dört nefsi âzat eden gibi olur.”[^1][^2][^3]
+k: İsmâil’in (a.s.) evlâdının anılması, onun şerefi ve Arapların babası olması sebebiyledir.[^4]
+ky: Buhârî 3293 | Bed’ü’l-halk; yakın lafızla
+ky: Müslim 2951 | Zikir ve dua, 30. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/237; Meşâriku’l-envâr s. 81 | hadisin metninin yeri (baskıda 134 numara)
+ky: Keşfü’l-Meşârik 1/238 | İsmâil’in (a.s.) evlâdının anılması
+bs: 136. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، كَانَتْ لَهُ عَدْلَ عَشْرِ رِقَابٍ، وَكُتِبَتْ لَهُ مِائَةُ حَسَنَةٍ، وَمُحِيَتْ عَنْهُ مِائَةُ سَيِّئَةٍ،
+p: وَكَانَتْ لَهُ حِرْزًا مِنَ الشَّيْطَانِ يَوْمَهُ ذَلِكَ حَتَّى يُمْسِيَ، وَلَمْ يَأْتِ أَحَدٌ بِأَفْضَلَ مِمَّا جَاءَ بِهِ إِلَّا رَجُلٌ عَمِلَ أَكْثَرَ مِنْهُ، وَمَنْ قَالَ: سُبْحَانَ اللهِ وَبِحَمْدِهِ فِي يَوْمٍ مِائَةَ مَرَّةٍ حُطَّتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir günde yüz defa ‘Allah’tan başka ilâh yoktur, O birdir, ortağı yoktur, mülk O’nundur, hamd O’nundur, O her şeye kādirdir’ derse, onun için on rakabe misli olur, ona yüz hasene yazılır, ondan yüz seyyie silinir,
+t: ¶ o gününde akşama erinceye kadar onun için şeytandan bir korunak olur, ondan daha çoğunu işleyen bir adam dışında hiç kimse onun getirdiğinden daha faziletlisini getirmez. Kim bir günde yüz defa ‘Sübhânallâhi ve bi-hamdihî’ derse, hataları denizin köpüğü kadar da olsa düşürülür.”[^1][^2][^3]
+k: Önceki hadiste on tehlile dört köle âzat etme sevabı bildirilmiş, burada ise yüz tehlile on köle denilmiştir. Hesaba göre yüz tehlile kırk düşerdi. Cevabı şudur: Önceki hadis daha sonra söylenmiştir, Allah’ın lütfuyla sevap artırılmıştır.[^4]
+ky: Buhârî 6403 | Deavât, 64. bâb; yakın lafızla
+ky: Müslim 6842 | Zikir ve dua, 28. hadis
+ky: Keşfü’l-Meşârik 1/239; Meşâriku’l-envâr s. 82 | hadisin metninin yeri (baskıda 135 numara)
+ky: Keşfü’l-Meşârik 1/240 | iki hadisin birlikte anlaşılması
+bs: 137. Târık b. Eşyem · م
+p: طَارِقُ بْنُ أَشْيَمَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ، وَكَفَرَ بِمَا يُعْبَدُ مِنْ دُونِ اللهِ، حُرِّمَ مَالُهُ وَدَمُهُ، وَحِسَابُهُ عَلَى اللهِ تَعَالَى»
+t: Târık b. Eşyem radıyallahu anh’dan: “Kim ‘Allah’tan başka ilâh yoktur’ der ve Allah’tan başka ibadet edilenleri inkâr ederse, malını ve kanını haram kılmıştır, hesabı ise Allah Teâlâ’ya aittir.”[^1][^2]
+k: İnsanlar bu kimseye görünen hâline göre Müslüman muamelesi eder. İçinde gizlediğinin hesabı ise Allah’a aittir.[^3]
+ky: Müslim 130 | Îmân, 23. hadis
+ky: Keşfü’l-Meşârik 1/241; Meşâriku’l-envâr s. 82 | hadisin metninin yeri (baskıda 136 numara)
+ky: Keşfü’l-Meşârik 1/241 | “hesabı Allah’a aittir” sözünün mânası
+bs: 138. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim îmân ederek ve ecrini umarak ramazanı ihya ederse, günahından geçmiş olan bağışlanır.”[^1][^2]
+k: Ramazanı ihya etmekten maksat teravih namazıdır; gecelerini başka ibadetlerle geçirmek de kastedilmiş olabilir. Bağışlananlar, kul hakkı dışındaki günahlardır.[^3]
+ky: Buhârî 37 | Îmân, 27. bâb
+ky: Keşfü’l-Meşârik 1/242; Meşâriku’l-envâr s. 82 | hadisin metninin yeri (baskıda 137 numara)
+ky: Keşfü’l-Meşârik 1/243 | ihyanın mânası; bağışlanan günahlar
+bs: 139. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ، وَمَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ»، وَفِي رِوَايَةِ الْأُقْلِيشِيِّ: «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim îmân ederek ve ecrini umarak Kadir gecesini ihya ederse, günahından geçmiş olan bağışlanır, kim îmân ederek ve ecrini umarak ramazan orucunu tutarsa, günahından geçmiş olan bağışlanır.” Uklîşî’nin rivayetinde: “Kim Kadir gecesini ihya ederse.”[^1][^2]
+k: Bu geceye “Kadir” denilmesi, ya gelecek yıla kadar olacak işlerin o gece meleklere bildirilmesinden ya da öbür gecelerden üstün bir kadri olmasındandır. Âlimlerin çoğuna göre ramazanın son on gününün tek gecelerindedir.[^3]
+ky: Buhârî 1901 | Savm, 6. bâb
+ky: Keşfü’l-Meşârik 1/243; Meşâriku’l-envâr s. 82 | hadisin metninin yeri (baskıda 138 numara)
+ky: Keşfü’l-Meşârik 1/244 | adının sebebi; vakti
+bs: 140. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim malının yanında öldürülürse o şehittir.”[^1][^2]
+k: Malına haksız yere saldırıldığında kişi saldıranı önce en hafif yolla uzaklaştırır; vazgeçmezse onunla çarpışması câizdir. Bazı Mâlikîler, istenen az bir şeyse çarpışmayı câiz görmez. Kendisini ve ailesini koruyanın hükmü de böyledir.[^3]
+ky: Müslim 361 | Îmân, 226. hadis
+ky: Keşfü’l-Meşârik 1/245; Meşâriku’l-envâr s. 83 | hadisin metninin yeri (baskıda 139 numara)
+ky: Keşfü’l-Meşârik 1/245 | malı korumanın hükmü; bazı Mâlikîlerin görüşü
+oz: Mescide her gidişe cennette bir ikram vardır; ikindi namazını kaçıran büyük bir kayba uğrar.
+oz: Alışverişte aldatmak Müslüman ahlâkına sığmaz.
+oz: Allah yolunda olan savaş, yalnız Allah’ın kelimesi yücelsin diye yapılandır.
+oz: Ezandan sonraki dua şefaate, tesbih ve tehlil hataların silinmesine vesiledir.
+oz: Ramazanı ve Kadir gecesini îmanla ve sevabını umarak ihya edenin geçmiş günahları bağışlanır.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (١٠) | Birinci bâb: «مَنْ» ile başlayan hadisler (10)
+bs: 141. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ: «مَنْ قُتِلَ فِي سَبِيلِ اللهِ فَهُوَ شَهِيدٌ، وَمَنْ مَاتَ فِي سَبِيلِ اللهِ فَهُوَ شَهِيدٌ، وَمَنْ مَاتَ فِي الطَّاعُونِ فَهُوَ شَهِيدٌ، وَمَنْ مَاتَ فِي الْبَطْنِ فَهُوَ شَهِيدٌ، وَمَنْ غَرِقَ فَهُوَ شَهِيدٌ»
+t: Ebû Hüreyre’den: “Kim Allah yolunda öldürülürse o şehittir, kim Allah yolunda ölürse o şehittir, kim tâunda ölürse o şehittir, kim karın hastalığında ölürse o şehittir, kim boğulursa o şehittir.”[^1][^2]
+k: Cihadda öldürülen, dünya hükümlerinde de şehittir. Öbürleri âhiret hükmünde şehittir.[^3]
+ky: Müslim 4941 | İmâre, 165. hadis
+ky: Keşfü’l-Meşârik 1/246; Meşâriku’l-envâr s. 83 | hadisin metninin yeri (baskıda 140 numara)
+ky: Keşfü’l-Meşârik 1/246 | iki türlü şehitlik
+bs: 142. Ebû Katâde · ق
+p: أَبُو قَتَادَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَتَلَ قَتِيلًا لَهُ عَلَيْهِ بَيِّنَةٌ فَلَهُ سَلَبُهُ»، قَالَهُ عَامَ حُنَيْنٍ
+t: Ebû Katâde radıyallahu anh’dan: “Kim, üzerine beyyinesi bulunan bir maktulü öldürürse, onun selebi onundur.” Bunu Huneyn yılında buyurmuştur.[^1][^2][^3]
+k: سَلَب, savaşta öldürülen düşmanın üzerindeki elbise, silâh ve yanındaki bineğidir.[^4]
+k: Şâfiî’ye göre hadis umumî bir hükümdür; bu mal doğrudan öldürenindir. Ebû Hanîfe’ye göre ganimettir; kumandan ayrıca vermedikçe öldüren ile öbürleri onda eşittir.[^4]
+ky: Buhârî 3142 | Farzu’l-humus, 18. bâb
+ky: Müslim 4568 | Cihâd, 2. hadis
+ky: Keşfü’l-Meşârik 1/247; Meşâriku’l-envâr s. 83 | hadisin metninin yeri (baskıda 141 numara)
+ky: Keşfü’l-Meşârik 1/247 | kelimenin mânası; mezheplerin görüşleri
+bs: 143. Abdullah b. Amr (ö. 65/684) · خ
+p: عَبْدُ اللهِ بْنُ عَمْرٍو رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ قَتَلَ مُعَاهَدًا لَمْ يَرَحْ رَائِحَةَ الْجَنَّةِ، وَإِنَّ رِيحَهَا تُوجَدُ مِنْ مَسِيرَةِ أَرْبَعِينَ عَامًا»
+t: Abdullah b. Amr radıyallahu Teâlâ anh’dan: “Kim bir muâhedi öldürürse cennetin kokusunu duymaz, hâlbuki onun kokusu kırk yıllık mesafeden duyulur.”[^1][^2]
+k: Muâhed, canı ve malı antlaşma ile korunan gayrimüslimdir. Ebû Hanîfe’ye göre onu öldüren Müslümana kısas uygulanır. Şâfiî, “Mümin bir kâfir sebebiyle öldürülmez” hadisine dayanarak uygulanmayacağını söyler. Hanefîler bu hadisteki kâfirden harp hâlindeki kâfirin kastedildiği cevabını verir.[^3]
+ky: Buhârî 3166 | el-Cizye ve’l-muvâdea, 5. bâb
+ky: Keşfü’l-Meşârik 1/248; Meşâriku’l-envâr s. 83 | hadisin metninin yeri (baskıda 142 numara)
+ky: Keşfü’l-Meşârik 1/248 | muâhedin mânası; kısas hakkındaki görüşler
+bs: 144. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ قَتَلَ وَزَغَةً فِي أَوَّلِ ضَرْبَةٍ فَلَهُ كَذَا وَكَذَا حَسَنَةً، وَمَنْ قَتَلَهَا فِي الضَّرْبَةِ الثَّانِيَةِ فَلَهُ كَذَا وَكَذَا حَسَنَةً لِدُونِ الْأُولَى، وَإِنْ قَتَلَهَا فِي الضَّرْبَةِ الثَّالِثَةِ فَلَهُ كَذَا وَكَذَا حَسَنَةً لِدُونِ الثَّانِيَةِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir vezegayı ilk vuruşta öldürürse ona şu kadar ve şu kadar hasene vardır, kim onu ikinci vuruşta öldürürse ona birincinin altında olarak şu kadar ve şu kadar hasene vardır, onu üçüncü vuruşta öldürürse ona ikincinin altında olarak şu kadar ve şu kadar hasene vardır.”[^1][^2]
+k: Vezega küçük bir kelerdir. Buradaki sayıyı Câbir’in (r.a.) rivayeti açıklar: İlk vuruşta yüz, ikincide yetmiş hasene, üçüncüde bunun altındadır. Öldürülmesindeki hikmet olarak, İbrâhim (a.s.) ateşe atıldığında bu hayvanın ateşi üflediği rivayet edilmiştir.[^3][^4]
+ky: Müslim 5846 | Selâm, 146. hadis
+ky: Keşfü’l-Meşârik 1/249; Meşâriku’l-envâr s. 83 | hadisin metninin yeri (baskıda 143 numara)
+ky: Keşfü’l-Meşârik 1/249 | vezeganın mânası
+ky: Keşfü’l-Meşârik 1/250 | sayının açıklanması ve hikmeti
+bs: 145. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ قَذَفَ مَمْلُوكَهُ وَهْوَ بَرِيءٌ مِمَّا قَالَ جُلِدَ يَوْمَ الْقِيَامَةِ، إِلَّا أَنْ يَكُونَ كَمَا قَالَ»
+t: Ebû Hüreyre radıyallahu Teâlâ anh’dan: “Kim, söylediğinden berî olduğu hâlde memlûküne kazf ederse, söylediği gibi olması müstesna, kıyamet günü celde vurulur.”[^1][^2][^3]
+k: Kazf, zina isnat etmektir. Dünyada efendiye bu cezanın uygulanmaması, kazf cezası için iftira edilenin hür olmasının da şart olmasındandır.[^4]
+ky: Buhârî 6858 | Hudûd, 45. bâb
+ky: Müslim 4311 | Eymân, 37. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/250; Meşâriku’l-envâr s. 83 | hadisin metninin yeri (baskıda 144 numara)
+ky: Keşfü’l-Meşârik 1/250 | kazfın mânası ve dünya hükmü
+bs: 146. Ebû Mes‘ûd Ukbe b. Amr el-Ensârî · ق
+p: أَبُو مَسْعُودٍ عُقْبَةُ بْنُ عَمْرٍو الْأَنْصَارِيُّ رَضِيَ اللهُ تَعَالَى عَنْهُ: «مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ»
+t: Ebû Mes‘ûd Ukbe b. Âmir el-Ensârî radıyallahu Teâlâ anh’dan: “Kim bir gecede Bakara sûresinin sonundan iki âyeti okursa, ona yeterler.”[^1][^2][^3]
+k: İki âyet, Bakara sûresinin 285 ve 286. âyetleridir. “Yeterler” sözü, gece namazının yerini tutarlar demektir; kötülükten korurlar diye de anlaşılmıştır.[^4]
+ky: Buhârî 5009 | Fezâilü’l-Kur’ân, 10. bâb
+ky: Müslim 1880 | Salâtü’l-müsâfirîn ve kasruhâ, 256. hadis
+ky: Keşfü’l-Meşârik 1/251; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 145 numara)
+ky: Keşfü’l-Meşârik 1/251 | “yeterler” sözünün mânası
+bs: 147. Rübeyyi‘ bint Muavviz b. Afrâ (ö. 45/665 civarı) · ق
+p: الرُّبَيِّعُ بِنْتُ مُعَوِّذِ بْنِ عَفْرَاءَ رَضِيَ اللهُ تَعَالَى عَنْهَا: «مَنْ كَانَ أَصْبَحَ صَائِمًا فَلْيُتِمَّ صَوْمَهُ، وَمَنْ كَانَ أَصْبَحَ مُفْطِرًا فَلْيُتِمَّ بَقِيَّةَ يَوْمِهِ»
+t: Rübeyyi‘ bint Muavviz b. Afrâ radıyallahu Teâlâ anhâ’dan: “Kim oruçlu olarak sabahlamışsa orucunu tamamlasın, kim oruçsuz olarak sabahlamışsa gününün kalanını tamamlasın.”[^1][^2][^3]
+k: Bu söz, âşûrâ sabahı Medine çevresindeki ensar köylerine gönderilen haberdir.[^4]
+ky: Buhârî 1960 | Savm, 47. bâb; mânaca yakın lafızla
+ky: Müslim 2669 | Sıyâm, 136. hadis
+ky: Keşfü’l-Meşârik 1/252; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 146 numara)
+ky: Keşfü’l-Meşârik 1/253 | hadisin söylendiği gün
+bs: 148. Ebû Saîd · ق
+p: أَبُو سَعِيدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ اعْتَكَفَ فَلْيَرْجِعْ إِلَى مُعْتَكَفِهِ، فَإِنِّي رَأَيْتُ هَذِهِ اللَّيْلَةَ، وَرَأَيْتُنِي أَسْجُدُ فِي مَاءٍ وَطِينٍ»
+t: Ebû Saîd radıyallahu anh’dan: “Kim itikâfa girmişse itikâf yerine dönsün, çünkü ben bu geceyi gördüm ve kendimi su ve çamur içinde secde ederken gördüm.”[^1][^2][^3]
+k: Görülen gece Kadir gecesidir. Ashap ramazanın orta on gününde Resûlullah (s.a.v.) ile itikâfa girmişti; yirminci günün sabahı çıkınca bu söz söylendi ve geceyi son on günün tek gecelerinde aramaları emredildi.[^4]
+ky: Buhârî 2040 | İ‘tikâf, 13. bâb
+ky: Müslim 2769 | Sıyâm, 213. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/256; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 147 numara)
+ky: Keşfü’l-Meşârik 1/256 | hadisin sebebi
+bs: 149. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَتْ عِنْدَهُ مَظْلَمَةٌ لِأَخِيهِ مِنْ عِرْضِهِ أَوْ شَيْءٍ فَلْيَسْتَحْلِلْهُ مِنْهُ الْيَوْمَ، مِنْ قَبْلَ أَنْ لَا يَكُونَ دِينَارٌ وَلَا دِرْهَمٌ، إِنْ كَانَ لَهُ عَمَلٌ صَالِحٌ أُخِذَ مِنْهُ بِقَدْرِ مَظْلَمَتِهِ، وَإِنْ لَمْ يَكُنْ لَهُ حَسَنَاتٌ أُخِذَ مِنْ سَيِّئَاتِ صَاحِبِهِ فَحُمِلَ عَلَيْهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kimin yanında kardeşine ait, ırzından yahut bir şeyden bir haksızlık varsa, dinarın ve dirhemin olmayacağı vakitten önce, bugün ondan helâllik istesin. Sâlih bir ameli varsa, haksızlığı miktarınca ondan alınır, haseneleri yoksa arkadaşının seyyielerinden alınır ve onun üzerine yüklenir.”[^1][^2]
+k: عِرْض, kişinin şerefi ve itibarıdır. “Dinarın ve dirhemin olmayacağı vakit” kıyamet günüdür.[^3]
+ky: Buhârî 2449 | Mezâlim, 10. bâb
+ky: Keşfü’l-Meşârik 1/258; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 148 numara)
+ky: Keşfü’l-Meşârik 1/259 | kelimenin mânası; vaktin mânası
+bs: 150. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَتْ لَهُ أَرْضٌ فَلْيَزْرَعْهَا، أَوْ لِيَمْنَحْهَا أَخَاهُ، فَإِنْ أَبَى فَلْيُمْسِكْ أَرْضَهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kimin bir arazisi varsa onu eksin yahut onu kardeşine minha olarak versin, o kabul etmezse arazisini tutsun.”[^1][^2][^3]
+k: Minha burada, ekip faydalansın diye araziyi karşılıksız vermektir. “Arazisini tutsun” sözü araziyi boş bırakmaya izin değil, bunu ayıplamadır. Hadiste araziyi kiraya vermeyi yasaklayan bir mâna yoktur.[^4]
+ky: Buhârî 2340 | Müzâraa, 18. bâb
+ky: Müslim 3931 | Büyû‘, 102. hadis
+ky: Keşfü’l-Meşârik 1/260; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 149 numara)
+ky: Keşfü’l-Meşârik 1/261 | minhanın mânası; sözün ayıplama oluşu; kiraya vermek
+bs: 151. İbn Ömer · خ
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللهِ أَوْ لِيَصْمُتْ»
+t: İbn Ömer radıyallahu anh’dan: “Kim yemin edecekse Allah’a yemin etsin yahut sussun.”[^1][^2]
+k: Resûlullah (s.a.v.) bu sözü, Ömer’i (r.a.) babasına yemin ederken işitince söylemiştir. Yemin son derece tâzim bildirir, böyle bir tâzim ise yalnız Allah’a mahsustur.[^3]
+ky: Buhârî 6646 | el-Eymân ve’n-nüzûr, 4. bâb
+ky: Keşfü’l-Meşârik 1/261; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 150 numara)
+ky: Keşfü’l-Meşârik 1/261 | hadisin sebebi ve hikmeti
+bs: 152. Enes · ق
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ ذَبَحَ قَبْلَ الصَّلَاةِ فَلْيُعِدْ»
+t: Enes radıyallahu anh’dan: “Kim namazdan önce kesmişse iade etsin.”[^1][^2][^3]
+k: Söz kurban hakkındadır. Ebû Hanîfe ile ashabına göre kurban vâciptir, şehirde vakti bayram namazından sonra başlar. Şâfiî’ye göre sünnettir, vakti güneşin yükselmesinden sonradır.[^4]
+ky: Buhârî 5549 | Edâhî, 4. bâb
+ky: Müslim 5079 | Edâhî, 10. hadis
+ky: Keşfü’l-Meşârik 1/262; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 151 numara)
+ky: Keşfü’l-Meşârik 1/262 | mezheplerin görüşleri
+bs: 153. Sebre b. Ma‘bed el-Cühenî · م
+p: سَبْرَةُ بْنُ مَعْبَدٍ الْجُهَنِيُّ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ عِنْدَهُ مِنْ هَذِهِ النِّسَاءِ الَّتِي يَتَمَتَّعُ فَلْيُخَلِّ سَبِيلَهَا»
+t: Sebre b. Ma‘bed el-Cühenî radıyallahu anh’dan: “Kimin yanında kendisiyle müt‘a yapılan bu kadınlardan varsa, onun yolunu serbest bıraksın.”[^1][^2]
+k: Müt‘a nikâhı önce mübahtı, sonra kaldırıldı; sahâbe bunda birleşmiştir. İbn Abbas’ın (r.a.) da yasak kendisine ulaşınca görüşünden döndüğü sahihtir.[^3]
+ky: Müslim 3419 | Nikâh, 19. hadis
+ky: Keşfü’l-Meşârik 1/262; Meşâriku’l-envâr s. 84 | hadisin metninin yeri (baskıda 152 numara)
+ky: Keşfü’l-Meşârik 1/263 | müt‘anın kaldırılması
+bs: 154. Abdurrahman b. Ebî Bekir (ö. 53/673) · خ
+p: عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ عِنْدَهُ طَعَامُ اثْنَيْنِ فَلْيَذْهَبْ بِثَالِثٍ، وَمَنْ كَانَ عِنْدَهُ طَعَامُ أَرْبَعَةٍ فَلْيَذْهَبْ بِخَامِسٍ بِسَادِسٍ»، أَوْ كَمَا قَالَ
+t: Abdurrahman b. Ebî Bekir radıyallahu anh’dan: “Kimin yanında iki kişilik yemek varsa üçüncüyü götürsün, kimin yanında dört kişilik yemek varsa beşinciyi, altıncıyı götürsün” yahut buyurduğu gibi.[^1][^2]
+k: Resûlullah (s.a.v.) bu sözle, fakir olan suffe ashabını evlere dağıtırdı.[^3]
+ky: Buhârî 3581 | Menâkıb, 25. bâb
+ky: Keşfü’l-Meşârik 1/263; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 153 numara)
+ky: Keşfü’l-Meşârik 1/264 | hadisin sebebi
+bs: 155. İbn Ömer · خ
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ فِي حَاجَةِ أَخِيهِ كَانَ اللهُ تَعَالَى فِي حَاجَتِهِ»
+t: İbn Ömer radıyallahu anh’dan: “Kim kardeşinin hâcetinde olursa, Allah Teâlâ da onun hâcetinde olur.”[^1][^2]
+ky: Buhârî 6951 | İkrâh, 7. bâb
+ky: Keşfü’l-Meşârik 1/264; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 154 numara)
+oz: Allah yolunda ölenle birlikte tâundan, karın hastalığından ve boğularak ölen de şehit sevabı alır.
+oz: Antlaşmalı gayrimüslimi öldüren cennetin kokusunu duymaz.
+oz: Üzerinde kul hakkı olan, kıyamet gelmeden helâllik istemelidir.
+oz: Yemin yalnız Allah’a edilir.
+oz: Yemeği ve araziyi muhtaç olanla paylaşmak emredilmiştir; kardeşinin ihtiyacını görenin ihtiyacını Allah görür.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (١١) | Birinci bâb: «مَنْ» ile başlayan hadisler (11)
+bs: 156. Câbir · ق
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ لَهُ شِرْكٌ فِي رَبْعَةٍ أَوْ نَخْلٍ فَلَيْسَ لَهُ أَنْ يَبِيعَ حَتَّى يُؤْذِنَ شَرِيكَهُ، فَإِنْ رَضِيَ أَخَذَ، وَإِنْ كَرِهَ تَرَكَ»
+t: Câbir radıyallahu anh’dan: “Kimin bir evde yahut hurmalıkta ortaklığı varsa, ortağına bildirinceye kadar satma hakkı yoktur, razı olursa alır, hoşlanmazsa bırakır.”[^1][^2][^3]
+k: Ortak, satılacağı kendisine bildirilince malı almak isterse şüf‘a, yani öncelikle satın alma hakkıyla alır. Şüf‘a yalnız taşınmaz malda sabit olur; hadisteki hurmalık da araziye bağlı olandır.[^4]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Müslim 4127 | Müsâkāt, 133. hadis
+ky: Keşfü’l-Meşârik 1/265; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 155 numara)
+ky: Keşfü’l-Meşârik 1/266 | şüf‘a hakkı; hangi malda olduğu
+bs: 157. Ebû Saîd · م
+p: أَبُو سَعِيدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ مَعَهُ فَضْلُ ظَهْرٍ فَلْيَعُدْ بِهِ عَلَى مَنْ لَا ظَهْرَ لَهُ، وَمَنْ كَانَ مَعَهُ فَضْلُ زَادٍ فَلْيَعُدْ بِهِ عَلَى مَنْ لَا زَادَ لَهُ»
+t: Ebû Saîd radıyallahu anh’dan: “Kimin yanında binek fazlası varsa, onunla bineği olmayana dönsün, kimin yanında azık fazlası varsa, onunla azığı olmayana dönsün.”[^1][^2]
+k: Resûlullah (s.a.v.) bir yolculuktaydı. “Onunla dönsün” sözü, fazla devesine geride kalan yayayı bindirsin, artan azığını da aç olana versin demektir.[^3]
+ky: Müslim 4517 | Lukata, 18. hadis
+ky: Keşfü’l-Meşârik 1/267; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 156 numara)
+ky: Keşfü’l-Meşârik 1/267 | “dönsün” sözünün mânası
+bs: 158. Esmâ bint Ebî Bekir (ö. 73/692) · م
+p: أَسْمَاءُ بِنْتُ أَبِي بَكْرٍ رَضِيَ اللهُ عَنْهَا: «مَنْ كَانَ مَعَهُ هَدْيٌ فَلْيَقُمْ عَلَى إِحْرَامِهِ، وَمَنْ لَمْ يَكُنْ لَهُ هَدْيٌ فَلْيَحْلِلْ»
+t: Esmâ bint Ebî Bekir radıyallahu anhâ’dan: “Kimin yanında hedy varsa ihramı üzere kalsın, kimin hedyi yoksa ihramdan çıksın.”[^1][^2]
+k: هَدْي, Harem’de kesilmek üzere götürülen kurbanlıktır. Söz, Vedâ haccında Mekke’ye varıldığında, temettu‘ haccı yapanlara söylenmiştir. Kurbanlığını getiren, haccı bitirinceye kadar ihramda kalır; getirmeyen umreden sonra ihramdan çıkar, terviye günü hac için yeniden ihrama girer.[^3]
+ky: Müslim 3002 | Hac, 191. hadis
+ky: Keşfü’l-Meşârik 1/268; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 157 numara)
+ky: Keşfü’l-Meşârik 1/268 | hadisin sebebi ve hükmü
+bs: 159. Ebû Bekre (ö. 52/672) · ق
+p: أَبُو بَكْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ مِنْكُمْ مَادِحًا أَخَاهُ لَا مَحَالَةَ فَلْيَقُلْ: أَحْسِبُ فُلَانًا، وَاللهُ حَسِيبُهُ، وَلَا أُزَكِّي عَلَى اللهِ أَحَدًا، أَحْسِبُهُ كَذَا وَكَذَا، إِنْ كَانَ يَعْلَمُ ذَاكَ»
+t: Ebû Bekre radıyallahu anh’dan: “Sizden kim kardeşini mutlaka medhedecekse, bunu biliyorsa, ‘Falanı öyle zannediyorum, onun hesabını gören Allah’tır, Allah’a karşı hiç kimseyi tezkiye etmem, onu şöyle ve şöyle zannediyorum’ desin.”[^1][^2][^3]
+k: Bir adam Resûlullah’ın (s.a.v.) yanında bir başkasını övünce bu söz söylenmiştir. Övgü bazen övülene zarar verir; ihtiyaç yoksa susmak daha uygundur.[^4][^5]
+ky: Buhârî 2662 | Şehâdât, 16. bâb
+ky: Müslim 7501 | Zühd, 65. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/271; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 158 numara)
+ky: Keşfü’l-Meşârik 1/271 | hadisin sebebi
+ky: Keşfü’l-Meşârik 1/272 | övgünün zararı
+bs: 160. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ مِنْكُمْ مُصَلِّيًا بَعْدَ الْجُمُعَةِ فَلْيُصَلِّ بَعْدَهَا أَرْبَعًا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Sizden kim cumadan sonra namaz kılacaksa ondan sonra dört kılsın.”[^1][^2]
+k: Âlimlerin çoğu bu hadise dayanarak cumadan sonraki sünnetin dört rekât olduğunu söyler. Ebû Yûsuf’a göre altı rekâttır, çünkü iki rekât kıldığı da rivayet edilmiştir.[^3]
+ky: Müslim 2038 | Cuma, 69. hadis
+ky: Keşfü’l-Meşârik 1/273; Meşâriku’l-envâr s. 85 | hadisin metninin yeri (baskıda 159 numara)
+ky: Keşfü’l-Meşârik 1/273 | cumanın son sünneti
+bs: 161. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَإِذَا شَهِدَ أَمْرًا فَلْيَتَكَلَّمْ بِخَيْرٍ أَوْ لِيَسْكُتْ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah’a ve âhiret gününe îmân ediyorsa, bir işte hazır bulunduğunda hayır konuşsun yahut sussun.”[^1][^2]
+ky: Müslim 3647 | Radâ‘, 60. hadis
+ky: Keşfü’l-Meşârik 1/274; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 160 numara)
+bs: 162. Fedâle b. Ubeyd (ö. 53/673) · م
+p: فَضَالَةُ بْنُ عُبَيْدٍ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلَا يَأْخُذَنَّ إِلَّا مِثْلًا بِمِثْلٍ»
+t: Fedâle b. Ubeyd radıyallahu anh’dan: “Kim Allah’a ve âhiret gününe îmân ediyorsa, misli misline olmadıkça almasın.”[^1][^2]
+k: Hadis faizi yasaklar: Altın, gümüş, buğday ve arpa gibi mallar kendi cinsiyle ancak eşit miktarda ve peşin değiştirilir. Kalitedeki fark buna engel değildir.[^3]
+ky: Müslim 4079 | Müsâkāt, 92. hadis
+ky: Keşfü’l-Meşârik 1/276; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 161 numara)
+ky: Keşfü’l-Meşârik 1/276 | hadisin hükmü
+bs: 163. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيَصِلْ رَحِمَهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah’a ve âhiret gününe îmân ediyorsa sıla-i rahim yapsın.”[^1][^2]
+ky: Buhârî 6138 | Edeb, 85. bâb
+ky: Keşfü’l-Meşârik 1/277; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 162 numara)
+bs: 164. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim Allah’a ve âhiret gününe îmân ediyorsa misafirine ikram etsin, kim Allah’a ve âhiret gününe îmân ediyorsa komşusuna ikram etsin, kim Allah’a ve âhiret gününe îmân ediyorsa hayır söylesin yahut sussun.”[^1][^2][^3]
+k: Evzâî’ye göre misafire ikram, ona güler yüz göstermektir. Hattâbî’ye göre ziyafet üç gündür: Birinci gün elden geldiğince ağırlanır, sonraki iki gün evde ne varsa o sunulur, bundan sonrası sadakadır.[^4]
+ky: Buhârî 6018 | Edeb, 31. bâb
+ky: Müslim 173 | Îmân, 74. hadis
+ky: Keşfü’l-Meşârik 1/277; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 163 numara)
+ky: Keşfü’l-Meşârik 1/278 | misafire ikram; ziyafetin süresi
+bs: 165. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ لَا يَرْحَمْ لَا يُرْحَمْ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Merhamet etmeyene merhamet olunmaz.”[^1][^2][^3]
+k: Resûlullah’ın (s.a.v.) Hasan’ı öptüğünü gören Akra‘ b. Hâbis, “Benim on çocuğum var, hiçbirini öpmedim” deyince bu söz söylenmiştir.[^4]
+ky: Buhârî 5997 | Edeb, 18. bâb
+ky: Müslim 6028 | Fezâil, 65. hadis
+ky: Keşfü’l-Meşârik 1/278; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 164 numara)
+ky: Keşfü’l-Meşârik 1/278 | hadisin sebebi
+bs: 166. Ömer · ق
+p: عُمَرُ رَضِيَ اللهُ عَنْهُ: «مَنْ لَبِسَ الْحَرِيرَ فِي الدُّنْيَا لَمْ يَلْبَسْهُ فِي الْآخِرَةِ»
+t: Ömer radıyallahu anh’dan: “Kim dünyada ipek giyerse âhirette onu giymez.”[^1][^2][^3]
+k: Yasak erkekler hakkındadır ve tövbe etmeyen içindir. Ebû Saîd’in (r.a.) rivayetinde, böyle birinin cennete girse de ipek giymeyeceği eklenmiştir.[^4]
+ky: Buhârî 5834 | Libâs, 25. bâb
+ky: Müslim 5425 | el-Libâs ve’z-zîne, 21. hadis
+ky: Keşfü’l-Meşârik 1/279; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 165 numara)
+ky: Keşfü’l-Meşârik 1/279 | hadisin kapsamı; Ebû Saîd’in rivayeti
+bs: 167. Büreyde b. Husayb · م
+p: بُرَيْدَةُ بْنُ الْحُصَيْبِ: «مَنْ لَعِبَ بِالنَّرْدَشِيرِ فَهُوَ كَمَنْ غَمَسَ يَدَهُ فِي لَحْمِ الْخِنْزِيرِ وَدَمِهِ»
+t: Büreyde b. Husayb’dan: “Kim nerdeşîr oynarsa, elini domuzun etine ve kanına batıran gibidir.”[^1][^2]
+k: Nerdeşîr, Sâsânîlerin ilk hükümdarlarından kalan tavla oyunudur. İlk devir âlimleri bunu oynamanın haram olduğunda birleşmiştir.[^3]
+ky: Müslim 5896 | Şi‘r, 10. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 1/280; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 166 numara)
+ky: Keşfü’l-Meşârik 1/280 | oyunun hükmü
+bs: 168. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ لَقِيَ اللهَ لَا يُشْرِكُ بِهِ شَيْئًا دَخَلَ الْجَنَّةَ، وَمَنْ لَقِيَهُ يُشْرِكُ بِهِ شَيْئًا دَخَلَ النَّارِ»
+t: Câbir radıyallahu anh’dan: “Kim Allah’a, O’na hiçbir şeyi ortak koşmaksızın kavuşursa cennete girer, kim O’na, bir şeyi ortak koşarak kavuşursa ateşe girer.”[^1][^2]
+ky: Müslim 270 | Îmân, 152. hadis
+ky: Keşfü’l-Meşârik 1/281; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 167 numara)
+bs: 169. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ لَمْ يَجِدْ نَعْلَيْنِ فَلْيَلْبَسْ خُفَّيْنِ، وَمَنْ لَمْ يَجِدْ إِزَارًا فَلْيَلْبَسْ سَرَاوِيلَ»
+t: Câbir radıyallahu anh’dan: “Kim iki nalın bulamazsa iki mest giysin, kim izar bulamazsa şalvar giysin.”[^1][^2]
+k: Hüküm ihramlı hakkındadır. Ahmed ile Atâ’ya göre mest olduğu gibi giyilir; öbür âlimlere göre topuğun altından kesilir. İzar bulamayanın şalvar giymesini Şâfiî, Ahmed ve İshak câiz görür, Hanefîler görmez.[^3]
+ky: Müslim 2797 | Hac, 5. hadis
+ky: Keşfü’l-Meşârik 1/282; Meşâriku’l-envâr s. 86 | hadisin metninin yeri (baskıda 168 numara)
+ky: Keşfü’l-Meşârik 1/282 | mezheplerin görüşleri
+bs: 170. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ فَلَيْسَ لِلهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim yalan sözü ve onunla ameli bırakmazsa, yemesini ve içmesini bırakmasında Allah’ın bir hâceti yoktur.”[^1][^2]
+k: “Allah’ın bir hâceti yoktur” sözü, orucu kabul edilmez demektir; sevabı ya hiç verilmez ya eksik verilir. Oruç yine de tutulmuş sayılır, kazâsı gerekmez.[^3]
+ky: Buhârî 1903 | Savm, 8. bâb
+ky: Keşfü’l-Meşârik 1/282; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 169 numara)
+ky: Keşfü’l-Meşârik 1/283 | sözün mânası; kazâ
+bs: 171. Ebû Zer · خ
+p: أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ: «مَنْ مَاتَ مِنْ أُمَّتِي لَا يُشْرِكُ بِاللهِ شَيْئًا دَخَلَ الْجَنَّةَ، وَإِنْ زَنَى وَإِنْ سَرَقَ»
+t: Ebû Zer radıyallahu anh’dan: “Ümmetimden kim Allah’a hiçbir şeyi ortak koşmaksızın ölürse, zina etse de, hırsızlık etse de cennete girer.”[^1][^2]
+k: Ortak koşmadan ölen, günahı bağışlanarak yahut cezasını çektikten sonra cennete girer. Günah onu îmândan çıkarmaz.[^3]
+ky: Buhârî 1237 | Cenâiz, 1. bâb
+ky: Keşfü’l-Meşârik 1/283; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 170 numara)
+ky: Keşfü’l-Meşârik 1/284 | hadisin mânası
+oz: Ortak malını satacak olan önce ortağına bildirir; aynı cins mallar ancak eşit miktarda değiştirilir.
+oz: Fazla binek ve azık, olmayanla paylaşılır.
+oz: Îmân, hayır konuşmayı yahut susmayı, akrabayı gözetmeyi, misafire ve komşuya ikramı gerektirir.
+oz: Yalanı bırakmayanın orucu sevabından mahrum kalır.
+oz: Allah’a ortak koşmadan ölen cennete girer.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الْمَوْصُولَةُ وَالشَّرْطِيَّةُ (١٢) | Birinci bâb: «مَنْ» ile başlayan hadisler (12)
+bs: 172. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ مَاتَ وَعَلَيْهِ صِيَامٌ صَامَ عَنْهُ وَلِيُّهُ»
+t: Âişe radıyallahu anhâ’dan: “Kim üzerinde oruç borcu varken ölürse, velîsi onun yerine oruç tutar.”[^1][^2][^3]
+k: Ahmed ile İshak’a göre velîsi onun yerine oruç tutabilir. Ebû Hanîfe, Mâlik ve bir görüşünde Şâfiî ise “Hiç kimse hiç kimsenin yerine oruç tutamaz” hadisine dayanır; onlara göre maksat, velînin onun yerine yemek yedirmesidir.[^4]
+ky: Buhârî 1952 | Savm, 42. bâb
+ky: Müslim 2692 | Sıyâm, 153. hadis
+ky: Keşfü’l-Meşârik 1/284; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 171 numara)
+ky: Keşfü’l-Meşârik 1/285 | mezheplerin görüşleri; orucun yerini tutan
+bs: 173. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ مَاتَ وَلَمْ يَغْزُ وَلَمْ يُحَدِّثْ نَفْسَهُ بِغَزْوٍ مَاتَ عَلَى شُعْبَةٍ مِنْ نِفَاقٍ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim gazâ etmeden ve nefsine bir gazâdan söz etmeden ölürse, nifaktan bir şube üzere ölür.”[^1][^2]
+k: “Nefsine gazâdan söz etmek” cihada çıkmayı içinden istemektir. Bunun görünen alâmeti hazırlık yapmaktır.[^3]
+ky: Müslim 4931 | İmâre, 158. hadis
+ky: Keşfü’l-Meşârik 1/285; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 172 numara)
+ky: Keşfü’l-Meşârik 1/285 | sözün mânası
+bs: 174. İbn Mes‘ûd · ق
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «مَنْ مَاتَ وَهْوَ يَدْعُو مِنْ دُونِ اللهِ نِدًّا دَخَلَ النَّارَ»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Kim Allah’tan başka bir denge dua ederken ölürse ateşe girer.”[^1][^2][^3]
+k: نِدّ, Allah’a denk tutulan şeydir; “ona dua etmek” ona ibadet etmek mânasındadır. Ateşe girmekten maksat orada ebedî kalmaktır.[^4]
+ky: Buhârî 4497 | Tefsîr
+ky: Müslim 268 | Îmân, 151. hadis; mânaca yakın lafızla
+ky: Keşfü’l-Meşârik 1/286; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 173 numara)
+ky: Keşfü’l-Meşârik 1/287 | sözlerin mânası
+bs: 175. Osman · م
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لَا إِلَهَ إِلَّا اللهُ دَخَلَ الْجَنَّةَ»
+t: Osman radıyallahu anh’dan: “Kim, Allah’tan başka ilâh olmadığını bilerek ölürse cennete girer.”[^1][^2]
+k: Hadiste Muhammed’in (s.a.v.) peygamberliğini bilmek ayrıca anılmamıştır, çünkü bunun da kastedildiği açıktır. Âlimlere göre hadis, şehadeti son anda diliyle söyleyemese de bunu bilerek ölenin mümin olduğunu gösterir.[^3]
+ky: Müslim 136 | Îmân, 26. hadis
+ky: Keşfü’l-Meşârik 1/287; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 174 numara)
+ky: Keşfü’l-Meşârik 1/287 | hadisin mânası
+bs: 176. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ مَنَحَ مِنْحَةً غَدَتْ بِصَدَقَةٍ وَرَاحَتْ بِصَدَقَةٍ، صَبُوحِهَا وَغَبُوقِهَا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim bir minha verirse, o, sabah içimi ve akşam içimi olarak, sabahleyin bir sadaka ile gider, akşamleyin bir sadaka ile döner.”[^1][^2]
+k: Minha burada, sütünden faydalanıp geri vermesi için birine bırakılan deve yahut koyundur. Sabah ve akşam içilen her süt, verene bir sadakadır.[^3]
+ky: Müslim 2358 | Zekât, 74. hadis
+ky: Keşfü’l-Meşârik 1/288; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 175 numara)
+ky: Keşfü’l-Meşârik 1/288 | minhanın mânası
+bs: 177. Ömer · م
+p: عُمَرُ رَضِيَ اللهُ عَنْهُ: «مَنْ نَامَ عَلَى حِزْبِهِ مِنَ اللَّيْلِ، أَوْ عَنْ شَيْءٍ مِنْهُ، فَقَرَأَهُ مَا بَيْنَ صَلَاةِ الْفَجْرِ وَصَلَاةِ الظُّهْرِ، كُتِبَ لَهُ كَأَنَّمَا قَرَأَهُ مِنَ اللَّيْلِ»
+t: Ömer radıyallahu anh’dan: “Kim gecedeki hizbini yahut ondan bir şeyi yapmadan uyur da onu sabah namazı ile öğle namazı arasında okursa, ona, sanki onu geceden okumuş gibi yazılır.”[^1][^2]
+k: حِزْب, kişinin geceleyin okumayı yahut kılmayı kendisine âdet edindiği virddir.[^3]
+ky: Müslim 1745 | Salâtü’l-müsâfirîn ve kasruhâ, 142. hadis
+ky: Keşfü’l-Meşârik 1/288; Meşâriku’l-envâr s. 87 | hadisin metninin yeri (baskıda 176 numara)
+ky: Keşfü’l-Meşârik 1/289 | kelimenin mânası
+bs: 178. Âişe · خ
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ نَذَرَ أَنْ يُطِيعَ اللهَ تَعَالَى فَلْيُطِعْهُ، وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللهَ تَعَالَى فَلَا يَعْصِهِ»
+t: Âişe radıyallahu anhâ’dan: “Kim Allah Teâlâ’ya itaat etmeyi nezrederse O’na itaat etsin, kim Allah Teâlâ’ya isyan etmeyi nezrederse O’na isyan etmesin.”[^1][^2]
+k: Taat adayanın adağını yerine getirmesi vâcip, günah adayanın yerine getirmesi haramdır.[^3]
+ky: Buhârî 6696 | el-Eymân ve’n-nüzûr, 28. bâb; yakın lafızla
+ky: Keşfü’l-Meşârik 1/289; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 177 numara)
+ky: Keşfü’l-Meşârik 1/289 | adağın hükmü
+bs: 179. Havle bint Hakîm · م
+p: خَوْلَةُ بِنْتُ حَكِيمٍ رَضِيَ اللهُ عَنْهَا: «مَنْ نَزَلَ مَنْزِلًا ثُمَّ قَالَ: أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ يَضُرُّهُ شَيْءٌ حَتَّى يَرْتَحِلَ عَنْ مَنْزِلِهِ ذَلِكَ»
+t: Havle bint Hakîm radıyallahu anhâ’dan: “Kim bir menzile iner, sonra ‘Yarattığının şerrinden Allah’ın tam kelimelerine sığınırım’ derse, o menzilinden göçünceye kadar ona hiçbir şey zarar vermez.”[^1][^2]
+k: “Allah’ın tam kelimeleri”, indirilmiş kitaplardaki ilim ve hikmet sözleridir. Tam oluşları, eksiklikten ve kusurdan uzak olmalarıdır.[^3]
+ky: Müslim 6878 | Zikir ve dua, 54. hadis
+ky: Keşfü’l-Meşârik 1/290; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 178 numara)
+ky: Keşfü’l-Meşârik 1/290 | sözün mânası
+bs: 180. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللهُ تَعَالَى وَسَقَاهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim oruçlu iken unutup yer yahut içerse orucunu tamamlasın, ona ancak Allah Teâlâ yedirmiş ve içirmiştir.”[^1][^2][^3]
+k: Âlimlerin çoğuna göre unutarak yiyip içenin orucu bozulmaz. Mâlik ile Rebîa’ya göre bozulur.[^4]
+ky: Buhârî 1933 | Savm, 26. bâb; yakın lafızla
+ky: Müslim 2716 | Sıyâm, 171. hadis
+ky: Keşfü’l-Meşârik 1/291; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 179 numara)
+ky: Keşfü’l-Meşârik 1/291 | mezheplerin görüşleri
+bs: 181. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «مَنْ نُوقِشَ الْحِسَابَ عُذِّبَ»
+t: Âişe radıyallahu anhâ’dan: “Kim hesapta münakaşaya çekilirse azap olunur.”[^1][^2][^3]
+k: Münakaşa, hesapta inceden inceye sorulmaktır. Böyle sorguya çekilen ateşle azap görür.[^4]
+ky: Buhârî 6536 | Rikāk, 49. bâb
+ky: Müslim 7225 | el-Cenne ve sıfatü na‘îmihâ ve ehlihâ, 79. hadis
+ky: Keşfü’l-Meşârik 1/291; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 180 numara)
+ky: Keşfü’l-Meşârik 1/292 | sözün mânası
+bs: 182. Ömer · خ
+p: عُمَرُ رَضِيَ اللهُ عَنْهُ: «مَنْ نِيحَ عَلَيْهِ يُعَذَّبُ بِمَا نِيحَ عَلَيْهِ»
+t: Ömer radıyallahu anh’dan: “Kimin üzerine niyâha edilirse, üzerine niyâha edilmesi sebebiyle azap olunur.”[^1][^2]
+k: نِيَاحَة, ölünün arkasından bağırarak ağıt yakmaktır. Kur’an, kimsenin başkasının günahını yüklenmeyeceğini bildirir. Bunun için hadis, arkasından ağıt yakılmasını vasiyet eden hakkında anlaşılmıştır; bu vasiyet Câhiliye âdetiydi.[^3]
+ky: Buhârî 1291 | Cenâiz, 33. bâb
+ky: Keşfü’l-Meşârik 1/292; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 181 numara)
+ky: Keşfü’l-Meşârik 1/293 | hadisin anlaşılması
+bs: 183. Cerîr · م
+p: جَرِيرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ يُحْرَمِ الرِّفْقَ يُحْرَمِ الْخَيْرَ»
+t: Cerîr radıyallahu anh’dan: “Kim rıfktan mahrum kılınırsa hayırdan mahrum kılınır.”[^1][^2]
+k: رِفْق, işlerde yumuşak davranmaktır. Bir başka hadiste rıfkın girdiği her şeyi güzelleştirdiği bildirilmiştir.[^3]
+ky: Müslim 6598 | Birr ve sıla, 74. hadis
+ky: Keşfü’l-Meşârik 1/293; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 182 numara)
+ky: Keşfü’l-Meşârik 1/294 | rıfkın değeri
+bs: 184. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ يَدْخُلُ الْجَنَّةَ يَنْعَمُ لَا يَبْأَسُ، لَا تَبْلَى ثِيَابُهُ، وَلَا يَفْنَى شَبَابُهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim cennete girerse nimet içinde olur, sıkıntı çekmez, elbiseleri eskimez, gençliği tükenmez.”[^1][^2]
+ky: Müslim 7156 | el-Cenne ve sıfatü na‘îmihâ ve ehlihâ, 21. hadis
+ky: Keşfü’l-Meşârik 1/294; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 183 numara)
+bs: 185. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُصِبْ مِنْهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Allah kime bir hayır murad ederse, ona musibet verir.”[^1][^2]
+k: Musibet, kulu günahlarından arındıran bir tedavi gibidir; hayır murad edilenin sıkıntıya uğraması bundandır.[^3]
+ky: Buhârî 5645 | Merdâ, 1. bâb
+ky: Keşfü’l-Meşârik 1/295; Meşâriku’l-envâr s. 88 | hadisin metninin yeri (baskıda 184 numara)
+ky: Keşfü’l-Meşârik 1/295 | hadisin mânası
+bs: 186. Ebû Hüreyre · ق
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Allah kime bir hayır murad ederse onu dinde fakih kılar.”[^1][^2][^3]
+k: Fakih kılmak, din hükümlerini delilleriyle kavrayan bir basiret vermektir. Bu, îmân esaslarını da helâl ile haramı da içine alır.[^4]
+ky: Buhârî 71 | İlim, 13. bâb
+ky: Müslim 2389 | Zekât, 98. hadis
+ky: Keşfü’l-Meşârik 1/296; Meşâriku’l-envâr s. 89 | hadisin metninin yeri (baskıda 185 numara)
+ky: Keşfü’l-Meşârik 1/296 | fakih kılmanın mânası
+bs: 187. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللهُ عَلَيْهِ فِي الدُّنْيَا وَالْآخِرَةِ، وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللهُ فِي الدُّنْيَا وَالْآخِرَةِ، وَاللهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ»، وَرِوَايَةُ الْقُضَاعِيِّ: «وَمَنْ سَتَرَ عَلَى أَخِيهِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Kim darda olana kolaylık gösterirse Allah dünyada ve âhirette ona kolaylık gösterir, kim bir Müslümanı örterse Allah dünyada ve âhirette onu örter, kul kardeşinin yardımında oldukça Allah da kulun yardımındadır.” Kudâî’nin rivayeti: “Kim kardeşini örterse.”[^1][^2]
+k: Kolaylık göstermek; borçluya süre tanımakla, sadaka vermekle yahut alacağı bağışlamakla olur. Örtmek, ayıbını yahut açık kalan bedenini örtmektir.[^3]
+ky: Müslim 6853 | Zikir ve dua, 38. hadis
+ky: Keşfü’l-Meşârik 1/297; Meşâriku’l-envâr s. 89 | hadisin metninin yeri (baskıda 186 numara)
+ky: Keşfü’l-Meşârik 1/297 | kolaylığın mânası; örtmenin mânası
+bs: 188. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ يَصْعَدُ الثَّنِيَّةَ ثَنِيَّةَ الْمُرَارِ فَإِنَّهُ يُحَطُّ عَنْهُ مَا حُطَّ عَنْ بَنِي إِسْرَائِيلَ»
+t: Câbir radıyallahu anh’dan: “Kim seniyyeye, Seniyyetü’l-mirâr’a çıkarsa, İsrâiloğulları’ndan düşürülen ondan düşürülür.”[^1][^2]
+k: Seniyye dağ yoludur; burası Hudeybiye’nin iniş yeridir. Resûlullah (s.a.v.) bu sözü, Müslümanlardan biri oraya çıkıp düşmanı gözetlesin diye söylemiştir. İsrâiloğulları’ndan düşürülen de onların hatalarıdır.[^3]
+ky: Müslim 7038 | Sıfâtü’l-münâfikīn ve ahkâmühüm, 12. hadis
+ky: Keşfü’l-Meşârik 1/298; Meşâriku’l-envâr s. 89 | hadisin metninin yeri (baskıda 187 numara)
+ky: Keşfü’l-Meşârik 1/298 | hadisin sebebi; yerin tarifi
+oz: Cihada çıkmayı içinden bile geçirmeyen, nifaktan bir parça üzere ölür.
+oz: Geceki virdini kaçıran, onu öğleye kadar yaparsa gece yapmış gibi sevap alır.
+oz: Taat adağı yerine getirilir, günah adağı getirilmez.
+oz: Unutarak yiyip içen orucunu tamamlar.
+oz: Allah hayır murad ettiğini musibetle arındırır, dinde fakih kılar; kardeşine yardım edene yardım eder.
+
+## الْبَابُ الْأَوَّلُ: «مَنِ» الِاسْتِفْهَامِيَّةُ | Birinci bâb: Soru bildiren «مَنْ» ile başlayan hadisler
+bs: 189. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «مَنْ أَصْبَحَ مِنْكُمُ الْيَوْمَ صَائِمًا»؟ قَالَ أَبُو بَكْرٍ: أَنَا، قَالَ: «فَمَنْ تَبِعَ مِنْكُمُ الْيَوْمَ جَنَازَةً؟» قَالَ أَبُو بَكْرٍ: أَنَا، قَالَ: «فَمَنْ أَطْعَمَ مِنْكُمُ الْيَوْمَ مِسْكِينًا؟» قَالَ أَبُو بَكْرٍ: أَنَا،
+p: قَالَ: «فَمَنْ عَادَ مِنْكُمُ الْمَرِيضَ الْيَوْمَ؟» قَالَ أَبُو بَكْرٍ: أَنَا، قَالَ: «مَا اجْتَمَعْنَ فِي امْرِئٍ إِلَّا دَخَلَ الْجَنَّةَ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Sizden bugün kim oruçlu olarak sabahladı?” Ebû Bekir “Ben” dedi. “Peki sizden bugün kim bir cenazenin ardından gitti?” buyurdu. Ebû Bekir “Ben” dedi. “Peki sizden bugün kim bir miskine yemek yedirdi?” buyurdu. Ebû Bekir “Ben” dedi.
+t: ¶ “Peki sizden bugün kim hastayı ziyaret etti?” buyurdu. Ebû Bekir “Ben” dedi. “Bunlar bir kişide bir araya gelirse o ancak cennete girer” buyurdu.[^1][^2]
+ky: Müslim 2374 | Zekât, 87. hadis
+ky: Keşfü’l-Meşârik 1/299; Meşâriku’l-envâr s. 89 | hadisin metninin yeri (baskıda 188 numara)
+bs: 190. Câbir · ق
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ رَجُلٌ يَتَقَدَّمُنَا فَيَمْدُرُ الْحَوْضَ فَيَشْرَبُ وَيَسْقِينَا»؟ قَالَهُ حِينَ دَنَا مِنْ مَاءٍ مِنْ مِيَاهِ الْعَرَبِ
+t: Câbir radıyallahu anh’dan: “Kim bizim önümüzden gidip havuzu balçıkla sıvar, sonra içer ve bizi sular?” Bunu Arabın sularından bir suya yaklaştığında buyurmuştur.[^1][^2][^3]
+k: Söz, bir suyun başına yaklaşıldığında söylenmiştir. Havuzu balçıkla sıvamak, su sızıp dağılmasın diye onu onarmaktır.[^4]
+ky: Buhârî | Buhârî’de bu lafızla bulunamadı
+ky: Müslim 7512 | Zühd, 74. hadis
+ky: Keşfü’l-Meşârik 1/301; Meşâriku’l-envâr s. 89 | hadisin metninin yeri (baskıda 189 numara)
+ky: Keşfü’l-Meşârik 1/301 | sözün mânası
+bs: 191. Seleme b. el-Ekva‘ · م
+p: سَلَمَةُ بْنُ الْأَكْوَعِ: «مَنْ قَتَلَ الرَّجُلَ»؟ يَعْنِي عَيْنًا مِنَ الْمُشْرِكِينَ، قَالُوا: ابْنُ الْأَكْوَعِ، قَالَ عَلَيْهِ السَّلَامُ: «لَهُ سَلَبُهُ أَجْمَعُ»
+t: Seleme b. el-Ekva‘’dan: “Adamı kim öldürdü?” Yani müşriklerden bir casusu. “İbnü’l-Ekva‘” dediler. Aleyhisselâm “Onun selebinin hepsi onundur” buyurdu.[^1][^2]
+k: Bu adam müşriklerin casusuydu. Üzerinden çıkan mal, onu öldüren Seleme’ye (r.a.) verilmiştir.[^3]
+ky: Müslim 4572 | Cihâd, 45. hadis
+ky: Keşfü’l-Meşârik 1/301; Meşâriku’l-envâr s. 90 | hadisin metninin yeri (baskıda 190 numara)
+ky: Keşfü’l-Meşârik 1/302 | adamın kim olduğu
+bs: 192. Câbir · ق
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ؛ فَإِنَّهُ قَدْ آذَى اللهَ وَرَسُولَهُ؟»
+t: Câbir radıyallahu anh’dan: “Kâ‘b b. Eşref için kim var? Çünkü o Allah’a ve Resûlü’ne eziyet etmiştir.”[^1][^2][^3]
+k: Kâ‘b b. Eşref, Medine Yahudilerinin ileri gelenlerinden bir şairdi. Resûlullah (s.a.v.) ile antlaşma yapmış, sonra bunu bozmuştu; onu ve müminleri hicveder, müşrikleri Müslümanlara karşı savaşa kışkırtırdı.[^4]
+ky: Buhârî 3031 | Cihâd, 158. bâb
+ky: Müslim 4664 | Cihâd, 119. hadis
+ky: Keşfü’l-Meşârik 1/303; Meşâriku’l-envâr s. 90 | hadisin metninin yeri (baskıda 191 numara)
+ky: Keşfü’l-Meşârik 1/303 | Kâ‘b b. Eşref ve hadisin sebebi
+bs: 193. Enes · م
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ يَأْخُذُ مِنِّي هَذَا؟ فَمَنْ يَأْخُذْ بِحَقِّهِ»؟ يَعْنِي سَيْفًا، فَأَخَذَهُ أَبُو دُجَانَةَ، قَالَهُ يَوْمَ أُحُدٍ
+t: Enes radıyallahu anh’dan: “Bunu benden kim alır? Peki hakkıyla kim alır?” Yani bir kılıcı. Onu Ebû Dücâne aldı. Bunu Uhud günü buyurmuştur.[^1][^2]
+k: Resûlullah (s.a.v.) kılıcı ilk uzattığında orada bulunanların hepsi elini uzatmış, “hakkıyla kim alır?” buyurunca çekmişlerdi. Ebû Dücâne (r.a.) kılıcı alıp kırmızı sarığını bağladı ve düşmana karşı onunla savaştı.[^3]
+ky: Müslim 6353 | Fezâilü’s-sahâbe, 128. hadis
+ky: Keşfü’l-Meşârik 1/305; Meşâriku’l-envâr s. 90 | hadisin metninin yeri (baskıda 192 numara)
+ky: Keşfü’l-Meşârik 1/305 | olayın anlatılışı
+bs: 194. Enes · م
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ يَرُدُّهُمْ عَنَّا وَلَهُ الْجَنَّةُ»؟ قَالَهُ سَبْعَ مَرَّاتٍ يَوْمَ أُحُدٍ
+t: Enes radıyallahu anh’dan: “Onları bizden kim geri çevirir, cennet de onun olur?” Bunu Uhud günü yedi defa buyurmuştur.[^1][^2]
+k: Müslümanlar Uhud’da dağıldığında Resûlullah’ın (s.a.v.) yanında ensardan yedi, Kureyş’ten iki kişi kalmıştı. Her çağrıda ensardan biri öne çıktı, yedisi de şehit oldu.[^3]
+ky: Müslim 4641 | Cihâd, 100. hadis
+ky: Keşfü’l-Meşârik 1/306; Meşâriku’l-envâr s. 90 | hadisin metninin yeri (baskıda 193 numara)
+ky: Keşfü’l-Meşârik 1/306 | hadisin sebebi
+bs: 195. Osman · خ
+p: عُثْمَانُ رَضِيَ اللهُ عَنْهُ: «مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَكُونَ دَلْوُهُ كَدِلَاءِ الْمُسْلِمِينَ؟»
+t: Osman radıyallahu anh’dan: “Rûme kuyusunu kim satın alır da kovası Müslümanların kovaları gibi olur?”[^1][^2]
+k: Muhacirler Medine’nin suyuna alışamamıştı. Rûme kuyusunun sahibi suyu parayla satıyordu. Osman (r.a.) kuyuyu satın alıp Müslümanlara vakfetti. “Kovası Müslümanların kovaları gibi olur” sözü, satın alanın da ondan herkes gibi faydalanacağını bildirir.[^3]
+ky: Buhârî | Buhârî bunu Müsâkāt kitabında senetsiz zikretmiştir, numarası yoktur
+ky: Keşfü’l-Meşârik 1/307; Meşâriku’l-envâr s. 90 | hadisin metninin yeri (baskıda 194 numara)
+ky: Keşfü’l-Meşârik 1/308 | hadisin sebebi; sözün mânası
+bs: 196. Enes · ق
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «مَنْ يَنْظُرُ لَنَا مَا صَنَعَ أَبُو جَهْلٍ»؟ قَالَهُ يَوْمَ بَدْرٍ، فَانْطَلَقَ إِلَيْهِ ابْنُ مَسْعُودٍ
+t: Enes radıyallahu anh’dan: “Ebû Cehil ne yaptı, bizim için kim bakar?” Bunu Bedir günü buyurmuştur. İbn Mes‘ûd ona gitti.[^1][^2][^3]
+k: Resûlullah (s.a.v.) Ebû Cehil’in ölü mü, yaralı mı olduğunu öğrenmek istemişti. İbn Mes‘ûd (r.a.) onu yaralılar arasında buldu ve öldürdü.[^4]
+ky: Buhârî 3962 | Megāzî, 8. bâb
+ky: Müslim 4662 | Cihâd, 118. hadis
+ky: Keşfü’l-Meşârik 1/308; Meşâriku’l-envâr s. 90 | hadisin metninin yeri (baskıda 195 numara)
+ky: Keşfü’l-Meşârik 1/309 | olayın anlatılışı
+oz: Oruç tutmak, cenazeye katılmak, yoksulu doyurmak ve hastayı ziyaret etmek bir günde birleşirse cennete götürür.
+oz: Resûlullah (s.a.v.) ashabını hayırlı işlere soru sorarak teşvik ederdi.
+oz: Ebû Bekir, Ebû Dücâne, Osman ve ensar (r.a.) bu çağrılara ilk karşılık verenlerdendir.
+
+## الْبَابُ الثَّانِي: «إِنَّ» (١) | İkinci bâb: «إِنَّ» ile başlayan hadisler (1)
+bs: 197. İbn Abbas · خ
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَبَاكُمَا كَانَ يُعَوِّذُ بِهَا إِسْمَاعِيلَ وَإِسْحَاقَ: أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ»، كَانَ يَقُولُهُ لِلْحَسَنِ وَالْحُسَيْنِ حِينَ كَانَ يُعَوِّذُهُمَا
+t: İbn Abbas radıyallahu anh’dan: “Şüphesiz babanız İsmâil’i ve İshak’ı bunlarla korurdu: Her şeytandan ve zehirli hayvandan ve her kötü gözden Allah’ın tam kelimelerine sığınırım.” Bunu, Hasan’ı ve Hüseyin’i korurken onlara söylerdi.[^1][^2]
+k: “Babanız” sözüyle, Hasan ile Hüseyin’in (r.a.) soyunun dayandığı İbrâhim (a.s.) kastedilir. “Her kötü göz” nazar değdiren gözdür.[^3]
+ky: Buhârî 3371 | Ehâdîsü’l-enbiyâ, 10. bâb
+ky: Keşfü’l-Meşârik 2/1; Meşâriku’l-envâr s. 91 | hadisin metninin yeri (baskıda 196 numara)
+ky: Keşfü’l-Meşârik 2/1 | duanın söylenişi
+bs: 198. İbn Ömer · م
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُمَا: «إِنَّ أَبَرَّ الْبِرِّ أَنْ يَصِلَ الرَّجُلُ أَهْلَ وُدِّ أَبِيهِ بَعْدَ أَنْ يُوَلِّيَ الْأَبُ»
+t: İbn Ömer radıyallahu anhümâ’dan: “Şüphesiz iyiliğin en iyisi, baba arkasını döndükten sonra adamın, babasının sevdiklerini gözetmesidir.”[^1][^2]
+k: “Arkasını döndükten sonra” sözü, baba öldükten yahut uzağa gittikten sonra demektir; gözetilecek olanlar babanın dostlarıdır.[^3]
+ky: Müslim 6515 | Birr ve sıla, 13. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 2/5; Meşâriku’l-envâr s. 91 | hadisin metninin yeri (baskıda 197 numara)
+ky: Keşfü’l-Meşârik 2/6 | kimlerin gözetileceği
+bs: 199. Enes · م
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «إِنَّ إِبْرَاهِيمَ ابْنِي، وَإِنَّهُ مَاتَ فِي الثَّدْيِ، وَإِنَّ لَهُ لَظِئْرَيْنِ تُكَمِّلَانِ رَضَاعَهُ فِي الْجَنَّةِ»
+t: Enes radıyallahu anh’dan: “Şüphesiz İbrâhim benim oğlumdur, o memede iken öldü, onun, cennette süt emmesini tamamlayan iki sütannesi vardır.”[^1][^2]
+k: İbrâhim, Resûlullah’ın (s.a.v.) süt çağında ölen oğludur. “Memede iken” sözü, henüz süt emerken demektir.[^3]
+ky: Müslim 6026 | Fezâil, 63. hadis
+ky: Keşfü’l-Meşârik 2/7; Meşâriku’l-envâr s. 91 | hadisin metninin yeri (baskıda 198 numara)
+ky: Keşfü’l-Meşârik 2/7 | sözün mânası
+bs: 200. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «إِنَّ إِبْرَاهِيمَ يَرَى أَبَاهُ يَوْمَ الْقِيَامَةِ عَلَيْهِ الْغَبَرَةُ وَالْقَتَرَةُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Şüphesiz İbrâhim, kıyamet günü babasını, üzerinde toz ve karalık olduğu hâlde görür.”[^1][^2]
+k: Bu, Allah’ın dostu İbrâhim (a.s.) ile putlara tapan babası Âzer’dir.[^3]
+ky: Buhârî 4768 | Tefsîr
+ky: Keşfü’l-Meşârik 2/9; Meşâriku’l-envâr s. 91 | hadisin metninin yeri (baskıda 199 numara)
+ky: Keşfü’l-Meşârik 2/10 | babasının kim olduğu
+bs: 201. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «إِنَّ أَبْغَضَ الرِّجَالِ إِلَى اللهِ الْأَلَدُّ الْخَصِمُ»
+t: Âişe radıyallahu anhâ’dan: “Şüphesiz adamların Allah’a en sevimsiz geleni, husumeti şiddetli, çok hasımlaşandır.”[^1][^2][^3]
+k: أَلَدّ, tartışmada düşmanlığı çok sert olandır; aynı mânadaki ikinci kelime onu pekiştirir.[^4]
+ky: Buhârî 2457 | Mezâlim, 15. bâb
+ky: Müslim 6780 | İlim, 5. hadis
+ky: Keşfü’l-Meşârik 2/11; Meşâriku’l-envâr s. 91 | hadisin metninin yeri (baskıda 200 numara)
+ky: Keşfü’l-Meşârik 2/11 | kelimenin mânası
+bs: 202. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «إِنَّ إِبْلِيسَ يَضَعُ عَرْشَهُ عَلَى الْمَاءِ، ثُمَّ يَبْعَثُ سَرَايَاهُ، فَأَدْنَاهُمْ مِنْهُ مَنْزِلَةً أَعْظَمُهُمْ فِتْنَةً، يَجِيءُ أَحَدُهُمْ فَيَقُولُ: فَعَلْتُ كَذَا وَكَذَا، فَيَقُولُ: مَا صَنَعْتَ شَيْئًا، ثُمَّ يَجِيءُ أَحَدُهُمْ فَيَقُولُ: مَا تَرَكْتُهُ حَتَّى فَرَّقْتُ بَيْنَهُ وَبَيْنَ امْرَأَتِهِ، فَيُدْنِيهِ مِنْهُ وَيَقُولُ: نِعْمَ أَنْتَ»
+t: Câbir radıyallahu anh’dan: “Şüphesiz İblîs arşını su üzerine koyar, sonra seriyyelerini gönderir. Onların menzilece ona en yakını, fitnesi en büyük olanıdır. Onlardan biri gelir, ‘Şöyle ve şöyle yaptım’ der, o ‘Hiçbir şey yapmadın’ der. Sonra onlardan biri gelir, ‘Onu, karısıyla arasını ayırmadıkça bırakmadım’ der, onu kendisine yaklaştırır ve ‘Sen ne güzelsin’ der.”[^1][^2]
+k: Seriyyelerden maksat, insanları saptırmaya gönderilen şeytanlardır. İblîs’in tahtını su üzerine koyması gerçek olabilir; büyüklenmesini ve emrini geçirmesini anlatan bir temsil olması da câizdir.[^3]
+ky: Müslim 7106 | Sıfatü’l-kıyâme ve’l-cenne ve’n-nâr, 67. hadis
+ky: Keşfü’l-Meşârik 2/12; Meşâriku’l-envâr s. 92 | hadisin metninin yeri (baskıda 201 numara)
+ky: Keşfü’l-Meşârik 2/13 | arşın su üzerinde olması
+bs: 203. Ebû Mûsâ el-Eş‘arî · ق
+p: أَبُو مُوسَى الْأَشْعَرِيُّ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَبْوَابَ الْجَنَّةِ تَحْتَ ظِلَالِ السُّيُوفِ»
+t: Ebû Mûsâ el-Eş‘arî radıyallahu anh’dan: “Şüphesiz cennetin kapıları kılıçların gölgeleri altındadır.”[^1][^2][^3]
+k: Kılıçlar düşmanın yahut müminlerin kılıçlarıdır. Mâna, Allah’ın rızası için savaşanın cennetin kapısında gibi olduğudur.[^4]
+ky: Buhârî 2818 | Cihâd, 22. bâb
+ky: Müslim 4916 | İmâre, 146. hadis
+ky: Keşfü’l-Meşârik 2/14; Meşâriku’l-envâr s. 92 | hadisin metninin yeri (baskıda 202 numara)
+ky: Keşfü’l-Meşârik 2/14 | sözün mânası
+bs: 204. Enes · م
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَبِي وَأَبَاكَ فِي النَّارِ»، قَالَهُ لِرَجُلٍ سَأَلَهُ عَلَيْهِ السَّلَامُ: أَيْنَ أَبِي؟
+t: Enes radıyallahu anh’dan: “Şüphesiz benim babam da senin baban da ateştedir.” Bunu, ona aleyhisselâm “Babam nerede?” diye soran bir adama buyurmuştur.[^1][^2]
+k: Rivayete göre adam, babasının ateşte olduğunu işitince üzülmüştü. Resûlullah (s.a.v.) onun üzüntüsünü gidermek için bu sözü söyledi.[^3]
+ky: Müslim 500 | Îmân, 347. hadis
+ky: Keşfü’l-Meşârik 2/16; Meşâriku’l-envâr s. 92 | hadisin metninin yeri (baskıda 203 numara)
+ky: Keşfü’l-Meşârik 2/16 | hadisin sebebi
+bs: 205. İbn Ömer · م
+p: ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَحَبَّ أَسْمَائِكُمْ إِلَى اللهِ عَبْدُ اللهِ وَعَبْدُ الرَّحْمَنِ»
+t: İbn Ömer radıyallahu anh’dan: “Şüphesiz isimlerinizin Allah’a en sevimlisi Abdullah ve Abdurrahman’dır.”[^1][^2]
+k: Allah ve Rahmân yalnız Allah’a mahsus isimlerdir. Kul mânasındaki “abd” bunlara bağlanınca, isim sahibinin yalnız Allah’a kulluk ettiğini bildirir.[^3]
+ky: Müslim 5587 | Âdâb, 2. hadis
+ky: Keşfü’l-Meşârik 2/16; Meşâriku’l-envâr s. 92 | hadisin metninin yeri (baskıda 204 numara)
+ky: Keşfü’l-Meşârik 2/16 | bu isimlerin sevimli olması
+bs: 206. Ebû Zer · م
+p: أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَحَبَّ الْكَلَامِ إِلَى اللهِ: سُبْحَانَ اللهِ وَبِحَمْدِهِ»
+t: Ebû Zer radıyallahu anh’dan: “Şüphesiz sözün Allah’a en sevimlisi ‘Sübhânallâhi ve bi-hamdihî’dir.”[^1][^2]
+k: Başka bir hadiste en faziletli sözün “lâ ilâhe illallâh” olduğu bildirilir. Burada ise tesbih sözlerinin en sevimlisi kastedilmiştir; bu söz hem tenzihi hem hamdi bir araya getirir.[^3]
+ky: Müslim 6926 | Zikir ve dua, 85. hadis
+ky: Keşfü’l-Meşârik 2/18; Meşâriku’l-envâr s. 92 | hadisin metninin yeri (baskıda 205 numara)
+ky: Keşfü’l-Meşârik 2/18 | iki hadisin birlikte anlaşılması
+bs: 207. İbn Mes‘ûd · ق
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْمًا، ثُمَّ يَكُونُ عَلَقَةً مِثْلَ ذَلِكَ، ثُمَّ يَكُونُ مُضْغَةً مِثْلَ ذَلِكَ، ثُمَّ يُرْسِلُ اللهُ تَعَالَى إِلَيْهِ الْمَلَكَ فَيَنْفُخُ فِيهِ الرُّوحَ، وَيُؤْمَرُ بِأَرْبَعِ كَلِمَاتٍ: يَكْتُبُ رِزْقَهُ، وَأَجَلَهُ، وَعَمَلَهُ، وَشَقِيٌّ أَوْ سَعِيدٌ،
+p: فَوَالَّذِي لَا إِلَهَ غَيْرُهُ إِنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ الْجَنَّةِ حَتَّى مَا يَكُونَ بَيْنَهُ وَبَيْنَهَا إِلَّا ذِرَاعٌ، فَيَسْبِقُ عَلَيْهِ الْكِتَابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ فَيَدْخُلُهَا،
+p: وَإِنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ حَتَّى مَا يَكُونَ بَيْنَهُ وَبَيْنَهَا إِلَّا ذِرَاعٌ، فَيَسْبِقُ عَلَيْهِ الْكِتَابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ الْجَنَّةِ فَيَدْخُلُهَا»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Şüphesiz birinizin yaratılışı annesinin karnında kırk gün toplanır, sonra onun misli bir zamanda alaka olur, sonra onun misli bir zamanda mudga olur, sonra Allah Teâlâ ona meleği gönderir, ona ruh üfler ve dört kelime ile emrolunur: Rızkını, ecelini, amelini ve şakī yahut saîd olduğunu yazar.
+t: ¶ Kendisinden başka ilâh olmayana yemin olsun ki, biriniz cennet ehlinin ameliyle amel eder, nihayet kendisiyle onun arasında ancak bir arşın kalır, kitap onun önüne geçer, ateş ehlinin ameliyle amel eder ve oraya girer.
+t: ¶ Biriniz de ateş ehlinin ameliyle amel eder, nihayet kendisiyle onun arasında ancak bir arşın kalır, kitap onun önüne geçer, cennet ehlinin ameliyle amel eder ve oraya girer.”[^1][^2][^3]
+k: عَلَقَة kan pıhtısı, مُضْغَة çiğnenecek kadar küçük et parçasıdır. Ruh, yüz yirmi gün geçince üflenir.[^4]
+k: “Kitap onun önüne geçer” sözü, levh-i mahfûzda yahut meleğin kitabında yazılı olan ona galip gelir demektir. Bu yazı, kulun kendi iradesiyle ne yapacağını Allah’ın ezelde bilmesidir; bundan kulun zorlandığı anlaşılmaz.[^5]
+ky: Buhârî 7454 | Tevhîd, 28. bâb; yakın lafızla
+ky: Müslim 6723 | Kader, 1. hadis
+ky: Keşfü’l-Meşârik 2/19; Meşâriku’l-envâr s. 92 | hadisin metninin yeri (baskıda 206 numara)
+ky: Keşfü’l-Meşârik 2/23 | yaratılışın devreleri
+ky: Keşfü’l-Meşârik 2/29 | “kitap” sözünün mânası; kulun iradesi
+bs: 208. İbn Abbas · خ
+p: ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَحَقَّ مَا أَخَذْتُمْ عَلَيْهِ أَجْرًا كِتَابُ اللهِ تَعَالَى»
+t: İbn Abbas radıyallahu anh’dan: “Şüphesiz karşılığında ücret aldığınız şeylerin en lâyığı Allah Teâlâ’nın kitabıdır.”[^1][^2]
+k: Ashaptan biri, zehirli hayvan sokan bir kabile reisine Fâtiha okumuş, karşılığında koyun almıştı; bu söz onun üzerine söylendi. Kur’an’la rukye yapmak karşılığında ücret almak ittifakla câizdir.[^3]
+k: Kur’an öğretme karşılığında ücreti Şâfiî ile Mâlik câiz görür, Ebû Hanîfe görmez.[^4]
+ky: Buhârî 5737 | Tıb, 34. bâb
+ky: Keşfü’l-Meşârik 2/34; Meşâriku’l-envâr s. 93 | hadisin metninin yeri (baskıda 207 numara)
+ky: Keşfü’l-Meşârik 2/34 | hadisin sebebi; rukye karşılığında ücret
+ky: Keşfü’l-Meşârik 2/35 | Kur’an öğretiminde ücret
+bs: 209. İmrân b. Husayn ve Câbir · م
+p: عِمْرَانُ بْنُ حُصَيْنٍ وَجَابِرٌ رَضِيَ اللهُ عَنْهُمَا: «إِنَّ أَخَاكُمْ قَدْ مَاتَ، فَقُومُوا فَصَلُّوا عَلَيْهِ»
+t: İmrân b. Husayn ve Câbir radıyallahu anhümâ’dan: “Şüphesiz kardeşiniz ölmüştür, kalkın, onun üzerine namaz kılın.”[^1][^2]
+k: “Kardeşiniz” sözüyle Habeş hükümdarı Necâşî kastedilir; îmânını kavminden gizliyordu, yanında namazını kılacak kimse yoktu. Şâfiî bu hadisle gāib cenaze namazını câiz görür. Ebû Hanîfe ile Mâlik görmez; onlara göre bu, Necâşî’ye mahsustur yahut cenaze Resûlullah’a (s.a.v.) gösterilmiştir.[^3][^4]
+ky: Müslim 2210 | Cenâiz, 67. hadis
+ky: Keşfü’l-Meşârik 2/39; Meşâriku’l-envâr s. 93 | hadisin metninin yeri (baskıda 208 numara)
+ky: Keşfü’l-Meşârik 2/39 | hadisin sebebi
+ky: Keşfü’l-Meşârik 2/40 | gāib cenaze namazı
+bs: 210. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَخْنَعَ اسْمٍ عِنْدَ اللهِ رَجُلٌ تَسَمَّى مَلِكَ الْأَمْلَاكِ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Şüphesiz Allah katında ismin en çirkini, melikü’l-emlâk diye adlanan adamdır.”[^1][^2]
+k: مَلِكُ الْأَمْلَاكِ “hükümdarların hükümdarı” demektir; “şâhinşah” da böyledir. Bu ismi ve Allah’a mahsus öbür isimleri almak yasaktır.[^3]
+ky: Müslim 5610 | Âdâb, 20. hadis
+ky: Keşfü’l-Meşârik 2/40; Meşâriku’l-envâr s. 93 | hadisin metninin yeri (baskıda 209 numara)
+ky: Keşfü’l-Meşârik 2/40 | ismin mânası ve hükmü
+bs: 211. Enes · ق
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «إِنَّ إِخْوَانَكُمْ قَدْ قُتِلُوا، وَإِنَّهُمْ قَالُوا: اللَّهُمَّ بَلِّغْ عَنَّا نَبِيَّنَا أَنَّا قَدْ لَقِينَاكَ، فَرَضِيتَ عَنَّا وَرَضِينَا عَنْكَ»
+t: Enes radıyallahu anh’dan: “Şüphesiz kardeşleriniz öldürülmüştür. Onlar ‘Allah’ım, bizden peygamberimize ulaştır ki, biz sana kavuştuk, sen bizden razı oldun, biz de senden razı olduk’ dediler.”[^1][^2][^3]
+k: Resûlullah (s.a.v.), Kur’an ve sünneti öğretsinler diye kendisinden adam isteyenlere ensardan kurrâ denilen yetmiş kişi göndermişti. Onlar yolda şehit edildi; bu söz onlar hakkındadır.[^4]
+ky: Buhârî 4091 | Meğâzî, 28. bâb; mânaca yakın lafızla
+ky: Müslim 4917 | İmâre, 147. hadis
+ky: Keşfü’l-Meşârik 2/41; Meşâriku’l-envâr s. 93 | hadisin metninin yeri (baskıda 210 numara)
+ky: Keşfü’l-Meşârik 2/41 | hadisin sebebi
+bs: 212. Câbir · م
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَخْوَفَ مَا أَخَافُ عَلَى أُمَّتِي عَمَلُ قَوْمِ لُوطٍ»
+t: Câbir radıyallahu anh’dan: “Şüphesiz ümmetim için korktuğum şeylerin en korkulanı, Lût kavminin amelidir.”[^1][^2]
+k: Fiilin Lût kavmine nispet edilmesi, bunu ilk yapanların onlar olması sebebiyledir.[^3]
+ky: Müslim | Müslim’de bu lafızla bulunamadı
+ky: Keşfü’l-Meşârik 2/42; Meşâriku’l-envâr s. 93 | hadisin metninin yeri (baskıda 211 numara)
+ky: Keşfü’l-Meşârik 2/43 | Lût kavmine nispet
+oz: Çocuklar Allah’ın kelimeleriyle korunur; babanın dostlarını gözetmek iyiliğin en üstünüdür.
+oz: Allah, düşmanlıkta ileri gidenleri sevmez; İblîs en çok karı kocanın arasını ayırana sevinir.
+oz: Allah’a en sevimli isimler Abdullah ve Abdurrahman, en sevimli söz “Sübhânallâhi ve bi-hamdihî”dir.
+oz: Kulun rızkı, eceli ve ameli annesinin karnında yazılır; itibar son hâledir.
+
+## الْبَابُ الثَّانِي: «إِنَّ» (٢) | İkinci bâb: «إِنَّ» ile başlayan hadisler (2)
+bs: 213. Ebû Saîd · م
+p: أَبُو سَعِيدٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَدْنَى أَهْلِ النَّارِ عَذَابًا يَنْتَعِلُ بِنَعْلَيْنِ مِنْ نَارٍ يَغْلِي دِمَاغُهُ مِنْ حَرَارَةِ نَعْلَيْهِ»
+t: Ebû Saîd radıyallahu anh’dan: “Şüphesiz ateş ehlinin azapça en hafifi, ateşten iki nalın giyer, nalınlarının hararetinden beyni kaynar.”[^1][^2]
+k: Bu kimse, azabı en hafif olan kendisi olduğu hâlde, en ağır azabın kendisine verildiğini sanır.[^3]
+ky: Müslim 514 | Îmân, 361. hadis
+ky: Keşfü’l-Meşârik 2/47; Meşâriku’l-envâr s. 93 | hadisin metninin yeri (baskıda 212 numara)
+ky: Keşfü’l-Meşârik 2/47 | hadisin mânası
+bs: 214. Ebû Hüreyre · م
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَدْنَى مَقْعَدِ أَحَدِكُمْ مِنَ الْجَنَّةِ أَنْ يَقُولَ لَهُ: تَمَنَّ، فَيَتَمَنَّى وَيَتَمَنَّى، فَيَقُولُ لَهُ: هَلْ تَمَنَّيْتَ؟ فَيَقُولُ: نَعَمْ، فَيَقُولُ لَهُ: فَإِنَّ لَكَ مَا تَمَنَّيْتَ وَمِثْلَهُ مَعَهُ»
+t: Ebû Hüreyre radıyallahu anh’dan: “Şüphesiz birinizin cennetten en aşağı oturma yeri, ona ‘Temenni et’ demesidir, o da temenni eder ve temenni eder. Ona ‘Temenni ettin mi?’ der, ‘Evet’ der. Ona ‘Temenni ettiğin ve onunla birlikte bir misli senindir’ der.”[^1][^2]
+k: “Oturma yeri” cennetteki derecedir. İkinci “temenni eder” sözü, dileğini bir daha yenilemesidir.[^3]
+ky: Müslim 453 | Îmân, 301. hadis
+ky: Keşfü’l-Meşârik 2/48; Meşâriku’l-envâr s. 94 | hadisin metninin yeri (baskıda 213 numara)
+ky: Keşfü’l-Meşârik 2/48 | sözün mânası
+bs: 215. İbn Mes‘ûd · م
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَرْوَاحَ الْمُؤْمِنِينَ طَيْرٌ خُضْرٌ تَعْلُقُ فِي شَجَرِ الْجَنَّةِ»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Şüphesiz müminlerin ruhları, cennet ağaçlarında yiyen yeşil kuşlardır.”[^1][^2]
+ky: Müslim | Müslim’de bu lafızla bulunamadı
+ky: Keşfü’l-Meşârik 2/49; Meşâriku’l-envâr s. 94 | hadisin metninin yeri (baskıda 214 numara)
+bs: 216. İbn Mes‘ûd · م
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَرْوَاحَهُمْ فِي جَوْفِ طَيْرٍ خُضْرٍ لَهَا قَنَادِيلُ مُعَلَّقَةٌ بِالْعَرْشِ، تَسْرَحُ مِنَ الْجَنَّةِ حَيْثُ شَاءَتْ، ثُمَّ تَأْوِي إِلَى تِلْكَ الْقَنَادِيلِ، فَاطَّلَعَ إِلَيْهِمْ رَبُّهُمُ اطِّلَاعَةً فَقَالَ: هَلْ تَشْتَهُونَ شَيْئًا؟ قَالُوا: أَيَّ شَيْءٍ نَشْتَهِي وَنَحْنُ نَسْرَحُ مِنَ الْجَنَّةِ حَيْثُ شِئْنَا؟ فَفَعَلَ ذَلِكَ بِهِمْ ثَلَاثَ مَرَّاتٍ،
+p: فَلَمَّا رَأَوْا أَنَّهُمْ لَنْ يُتْرَكُوا مِنْ أَنْ يَسْأَلُوا، قَالُوا: يَا رَبِّ، نُرِيدُ أَنْ تَرُدَّ أَرْوَاحَنَا فِي أَجْسَادِنَا حَتَّى نُقْتَلَ فِي سَبِيلِكَ مَرَّةً أُخْرَى، فَلَمَّا رَأَى تَعَالَى أَنْ لَيْسَ لَهُمْ حَاجَةٌ تُرِكُوا»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Şüphesiz onların ruhları yeşil kuşların içindedir, onların arşa asılmış kandilleri vardır, cennette dilediği yerde yayılır, sonra o kandillere sığınırlar. Rableri onlara bir nazar kıldı ve ‘Bir şey arzuluyor musunuz?’ buyurdu. ‘Biz cennette dilediğimiz yerde yayılırken ne arzulayalım?’ dediler. Bunu onlara üç defa yaptı.
+t: ¶ İstemekten bırakılmayacaklarını gördüklerinde ‘Yâ Rabbi, senin yolunda bir defa daha öldürülmemiz için ruhlarımızı cesedlerimize geri vermeni istiyoruz’ dediler. O, Teâlâ, onların bir hâceti olmadığını gördüğünde bırakıldılar.”[^1][^2]
+k: Ruhlar şehitlerin ruhlarıdır. Rablerinin onlara nazar kılması, onlara vahyetmesi mânasında anlaşılmıştır. Önceki hadis, Uklîşî’nin bu hadisten kısalttığı şekildir.[^3][^4]
+ky: Müslim 4885 | İmâre, 121. hadis
+ky: Keşfü’l-Meşârik 2/50; Meşâriku’l-envâr s. 94 | hadisin metninin yeri (baskıda 214 numara)
+ky: Keşfü’l-Meşârik 2/51 | iki hadisin birbiriyle ilgisi
+ky: Keşfü’l-Meşârik 2/53 | “nazar kılma” sözünün mânası
+bs: 217. Sevbân · م
+p: ثَوْبَانُ رَضِيَ اللهُ عَنْهُ: «إِنَّ اسْمِي مُحَمَّدٌ الَّذِي سَمَّانِي بِهِ أَهْلِي»
+t: Sevbân radıyallahu anh’dan: “Şüphesiz benim ismim, ailemin beni kendisiyle adlandırdığı Muhammed’dir.”[^1][^2]
+k: Bir Yahudi âlimi “Selâm sana ey Muhammed” deyince, Resûlullah’a (s.a.v.) ismiyle hitap edilmesine Sevbân (r.a.) gücenmişti. Bu söz onun üzerine söylenmiştir. Muhammed, çok övülen demektir.[^3]
+ky: Müslim 716 | Hayız, 34. hadis
+ky: Keşfü’l-Meşârik 2/55; Meşâriku’l-envâr s. 94 | hadisin metninin yeri (baskıda 215 numara)
+ky: Keşfü’l-Meşârik 2/55 | hadisin sebebi
+bs: 218. İbn Mes‘ûd · ق
+p: ابْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَشَدَّ النَّاسِ عَذَابًا يَوْمَ الْقِيَامَةِ عِنْدَ اللهِ الْمُصَوِّرُونَ»
+t: İbn Mes‘ûd radıyallahu anh’dan: “Şüphesiz kıyamet günü Allah katında azapça insanların en şiddetlisi suret yapanlardır.”[^1][^2][^3]
+k: Nevevî bunu, sureti tapılsın diye yapana yahut Allah’ın yaratmasına benzetmek isteyene yorumlar. Böyle bir niyeti olmayan ise büyük günah işlemiş olur.[^4]
+ky: Buhârî 5950 | Libâs, 89. bâb; yakın lafızla
+ky: Müslim 5537 | el-Libâs ve’z-zîne, 2. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 2/56; Meşâriku’l-envâr s. 94 | hadisin metninin yeri (baskıda 216 numara)
+ky: Keşfü’l-Meşârik 2/56 | suret yapanın hükmü
+bs: 219. Âişe · ق
+p: عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «إِنَّ أَصْحَابَ هَذِهِ الصُّوَرِ يُعَذَّبُونَ يَوْمَ الْقِيَامَةِ، وَيُقَالُ لَهُمْ: أَحْيُوا مَا خَلَقْتُمْ»
+t: Âişe radıyallahu anhâ’dan: “Şüphesiz bu suretlerin sahiplerine kıyamet günü azap edilir ve onlara ‘Yarattığınızı diriltin’ denir.”[^1][^2][^3]
+k: Âişe’nin (r.a.) evindeki bir yastıkta canlı suretleri vardı. Resûlullah (s.a.v.) bunu görünce içeri girmedi ve bu sözü söyledi. “Diriltin” emri onların âcizliğini göstermek içindir.[^4]
+ky: Buhârî 5181 | Nikâh, 76. bâb
+ky: Müslim 5533 | el-Libâs ve’z-zîne, 96. hadis
+ky: Keşfü’l-Meşârik 2/57; Meşâriku’l-envâr s. 94 | hadisin metninin yeri (baskıda 217 numara)
+ky: Keşfü’l-Meşârik 2/57 | hadisin sebebi; emrin mânası
+bs: 220. Sa‘d b. Ebî Vakkās · ق
+p: سَعْدُ بْنُ أَبِي وَقَّاصٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَعْظَمَ الْمُسْلِمِينَ فِي الْمُسْلِمِينَ جُرْمًا مَنْ سَأَلَ عَنْ شَيْءٍ لَمْ يُحَرَّمْ عَلَى النَّاسِ فَحُرِّمَ مِنْ أَجْلِ مَسْأَلَتِهِ»
+t: Sa‘d b. Ebî Vakkās radıyallahu anh’dan: “Şüphesiz Müslümanlar içinde Müslümanların cürümce en büyüğü, insanlara haram kılınmamış bir şeyi soran ve sorusu sebebiyle haram kılınandır.”[^1][^2][^3]
+k: Buradaki soru, ihtiyaç yokken mubah bir şeyi kurcalamaktır; sormasıyla herkesin faydalandığı bir şey yasaklanmış olur.[^4]
+ky: Buhârî 7289 | İ‘tisâm, 3. bâb; yakın lafızla
+ky: Müslim 6116 | Fezâil, 133. hadis
+ky: Keşfü’l-Meşârik 2/58; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 218 numara)
+ky: Keşfü’l-Meşârik 2/58 | suçun büyüklüğü
+bs: 221. İmrân b. Husayn · م
+p: عِمْرَانُ بْنُ حُصَيْنٍ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَقَلَّ سَاكِنِي الْجَنَّةِ النِّسَاءُ»
+t: İmrân b. Husayn radıyallahu anh’dan: “Şüphesiz cennetin sakinlerinin en azı kadınlardır.”[^1][^2]
+k: Azlık, cennete ilk girenlere göredir. Bir başka hadiste sebebi, kocanın iyiliğini inkâr etmek olarak bildirilmiştir.[^3]
+ky: Müslim 6942 | Zikir ve dua, 95. hadis
+ky: Keşfü’l-Meşârik 2/59; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 219 numara)
+ky: Keşfü’l-Meşârik 2/60 | azlığın mânası; sebebi
+bs: 222. Enes · خ
+p: أَنَسٌ رَضِيَ اللهُ عَنْهُ: «إِنَّ أَقْوَامًا خَلْفَنَا بِالْمَدِينَةِ مَا سَلَكْنَا شِعْبًا وَلَا قَطَعْنَا وَادِيًا إِلَّا وَهُمْ مَعَنَا، حَبَسَهُمُ الْعُذْرُ»
+t: Enes radıyallahu anh’dan: “Şüphesiz arkamızda Medine’de birtakım topluluklar vardır, ne bir dağ yoluna girdik ne de bir vâdi geçtik ki, onlar bizimle birlikte olmasın, onları özür alıkoydu.”[^1][^2]
+k: Söz Tebük dönüşünde söylenmiştir. Bir özür sebebiyle sefere katılamayanlar, niyetleri bulunduğu için sevapta ortaktırlar.[^3][^4]
+ky: Buhârî 2839 | Cihâd, 35. bâb
+ky: Keşfü’l-Meşârik 2/60; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 220 numara)
+ky: Keşfü’l-Meşârik 2/60 | hadisin sebebi
+ky: Keşfü’l-Meşârik 2/61 | sevapta ortaklık
+bs: 223. Ebû Mûsâ · ق
+p: أَبُو مُوسَى رَضِيَ اللهُ عَنْهُ: «إِنَّ الْأَشْعَرِيِّينَ إِذَا أَرْمَلُوا فِي الْغَزْوِ، أَوْ قَلَّ طَعَامُ عِيَالِهِمْ بِالْمَدِينَةِ، جَمَعُوا مَا عِنْدَهُمْ فِي ثَوْبٍ وَاحِدٍ، ثُمَّ اقْتَسَمُوا بَيْنَهُمْ فِي إِنَاءٍ وَاحِدٍ بِالسَّوِيَّةِ، فَهُمْ مِنِّي وَأَنَا مِنْهُمْ»
+t: Ebû Mûsâ radıyallahu anh’dan: “Şüphesiz Eş‘arîler gazvede azıkları tükendiğinde yahut Medine’de ailelerinin yemeği azaldığında, yanlarında olanı tek bir örtüde toplar, sonra onu aralarında tek bir kapla eşit olarak paylaşırlar, onlar bendendir, ben de onlardanım.”[^1][^2][^3]
+k: Eş‘arîler Yemenli bir kabiledir; Ebû Mûsâ (r.a.) da onlardandır. “Bendendir” sözü, yolumuzun bir olduğunu kuvvetle bildirir.[^4]
+ky: Buhârî 2486 | Şirket, 1. bâb
+ky: Müslim 6408 | Fezâilü’s-sahâbe, 167. hadis
+ky: Keşfü’l-Meşârik 2/62; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 221 numara)
+ky: Keşfü’l-Meşârik 2/62 | kabilenin tanıtılması; “bendendir” sözünün mânası
+bs: 224. Ebû Zer · خ
+p: أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ: «إِنَّ الْأَكْثَرِينَ هُمُ الْأَقَلُّونَ، إِلَّا مَنْ قَالَ بِالْمَالِ هَكَذَا وَهَكَذَا وَهَكَذَا»
+t: Ebû Zer radıyallahu anh’dan: “Şüphesiz çok olanlar, malla şöyle, şöyle ve şöyle yapan müstesna, en az olanlardır.”[^1][^2]
+k: Malı çok olanın âhirette sevabı azdır; onu Allah rızası için sağına, soluna, önüne dağıtan bunun dışındadır.[^3]
+ky: Buhârî 2388 | İstikrâz, 3. bâb
+ky: Keşfü’l-Meşârik 2/63; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 222 numara)
+ky: Keşfü’l-Meşârik 2/63 | hadisin mânası
+bs: 225. Ebû Hüreyre · خ
+p: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: «إِنَّ الْإِيمَانَ لَيَأْرِزُ إِلَى الْمَدِينَةِ كَمَا تَأْرِزُ الْحَيَّةُ إِلَى جُحْرِهَا»
+t: Ebû Hüreyre radıyallahu anh’dan: “Şüphesiz îmân, yılanın deliğine toplandığı gibi Medine’ye toplanır.”[^1][^2]
+k: Îmân ehli, dinini öğrenmek için Medine’ye gelirdi. Hicret edenlerin kastedildiği de söylenmiştir.[^3]
+ky: Buhârî 1876 | Fezâilü’l-Medîne, 6. bâb
+ky: Keşfü’l-Meşârik 2/64; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 223 numara)
+ky: Keşfü’l-Meşârik 2/65 | hadisin mânası
+bs: 226. Câbir ve Âişe · ق
+p: جَابِرٌ رَضِيَ اللهُ عَنْهُ وَعَائِشَةُ رَضِيَ اللهُ عَنْهَا: «إِنَّ الْبَيْتَ الَّذِي فِيهِ الصُّوَرُ لَا يَدْخُلُهُ الْمَلَائِكَةُ»
+t: Câbir radıyallahu anh ve Âişe radıyallahu anhâ’dan: “Şüphesiz içinde suretler olan eve melekler girmez.”[^1][^2][^3]
+k: Bunlar rahmet melekleridir; insanın amellerini yazan melekler ondan ayrılmaz. Suretten maksat canlı suretidir. Belli olmayacak kadar küçük yahut başsız olanı mekruh değildir.[^4]
+ky: Buhârî 2105 | Büyû‘, 40. bâb
+ky: Müslim 5533 | el-Libâs ve’z-zîne, 96. hadis
+ky: Keşfü’l-Meşârik 2/66; Meşâriku’l-envâr s. 95 | hadisin metninin yeri (baskıda 224 numara)
+ky: Keşfü’l-Meşârik 2/66 | hangi melekler olduğu; suretin ölçüsü
+bs: 227. İbn Ömer ve Âişe · ق
+p: ابْنُ عُمَرَ وَعَائِشَةُ رَضِيَ اللهُ عَنْهُمَا: «إِنَّ التَّلْبِينَةَ تُجِمُّ فُؤَادَ الْمَرِيضِ، وَتَذْهَبُ بِبَعْضِ الْحُزْنِ»
+t: İbn Ömer ve Âişe radıyallahu anhümâ’dan: “Şüphesiz telbîne hastanın gönlünü rahatlatır ve hüznün bir kısmını giderir.”[^1][^2][^3]
+k: تَلْبِينَة, un yahut kepekten yapılan bulamaçtır; süt gibi beyaz olduğu için böyle denilmiştir.[^4]
+ky: Buhârî 5689 | Tıb, 8. bâb
+ky: Müslim 5769 | Selâm, 90. hadis; yakın lafızla
+ky: Keşfü’l-Meşârik 2/67; Meşâriku’l-envâr s. 96 | hadisin metninin yeri (baskıda 225 numara)
+ky: Keşfü’l-Meşârik 2/67 | kelimenin mânası
+oz: Azabın en hafifi bile çok ağırdır; cennetin en aşağı derecesinde ise dilenenin iki katı verilir.
+oz: Şehitlerin ruhları cennette dilediği yerde dolaşır ve yeniden şehit olmayı ister.
+oz: Canlı sureti yapana azap vardır, böyle suret bulunan eve rahmet melekleri girmez.
+oz: Özrü sebebiyle hayırdan geri kalan, niyetiyle sevaba ortak olur.
+oz: Malı çok olanın kurtuluşu, onu hayır yolunda dağıtmasıdır.

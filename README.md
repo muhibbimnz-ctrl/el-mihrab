@@ -6,6 +6,15 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Meşâriku’l-envâr (Sâgānî): kitap tamam (30 Aralık 2026, sw v1266)
+- Radıyyüddîn es-Sâgānî’nin Meşâriku’l-envâri’n-nebeviyye’si (Buhârî ve Müslim’den seçme hadisler): on iki bâb, 150 ünite, 2269 hadis, 7532 dipnot, tek ciltte PDF (1628 sayfa). Tahkik ve tercüme bizim çalışmamızdır. Şerh yalnız gereken 1891 hadistedir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=87`, `medreseler.js?v=76`.
+- Bu kitapta soru, temrin ve kelime listesi yoktur (sahibinin kararı): `medreseler.js` içindeki `SORUSUZ` kümesi “Alıştır” ve “Sına” adımlarını kaldırır, “Oku” ve “Ezber” kalır. Ayarları `tools/medreseler/kaynak/mesarik-site.py` işledi.
+- Düzeltmeler, nüsha farkları, bulunamayan hadisler ve hocaya sorulacaklar: `tools/medreseler/kaynak/mesarik-notlar.txt`. Metni `mesarik-metin.py`, `mesarik-kur.py`, `mesarik-serh.py` kurar; PDF’i `tools/medreseler/mesarik-pdf.py` üretir.
+
+## et-Tarîkatü’l-Muhammediyye: kitap tamam (30 Aralık 2026, sw v1265)
+- Birgivî Mehmed Efendi’nin et-Tarîkatü’l-Muhammediyye ve’s-sîretü’l-Ahmediyye’si (ahlâk ve takvâ): 212 ünite, 266 dipnot, 229 soru, tek ciltte PDF (1127 sayfa). Metnin tamamı (71.024 kelime) harekeli ve tercümelidir. Şerh yalnız gerektiği yerdedir (sahibinin kararı); müellifin getirmediği âyet ve hadis eklenmedi. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=86`, `medreseler.js?v=75`.
+- Metin Halep neşrinin dizgisinden kuruldu, Hâdimî’nin Berîka’sındaki metinle karşılaştırıldı; 179 düzeltmenin delili `tools/medreseler/kaynak/tarikat-duzelt.txt`’dedir. Ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/tarikat-notlar.txt`. PDF’i `tools/medreseler/tarikat-pdf.py` üretir.
+
 ## Mukaddime fî usûli’l-hadîs (Dihlevî): kitap tamam (30 Aralık 2026, sw v1263)
 - Abdülhak ed-Dihlevî’nin Mişkât’tan önce okunan hadis usûlü mukaddimesi: 13 ünite, 435 dipnot, 125 soru, tek ciltte PDF (185 sayfa). Metnin tamamı (4.040 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=85`.
 - Metin Selmân en-Nedvî neşrinden kuruldu, Lemeâtü’t-tenkīh’in başındaki metinle ve Bereketî hâşiyeli neşirle karşılaştırıldı. Nüsha farkları, ulaşılamayan kaynaklar ve hocaya sorulacaklar: `tools/medreseler/kaynak/mukdihlevi-notlar.txt`. PDF’i `tools/medreseler/mukdihlevi-pdf.py` üretir. Bu kitapta temrin, mesele ve kelime listesi yoktur (sahibinin kararı).
@@ -498,3 +507,4 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **`#/calismalar`** (`medrese.js` > `CALISMALAR`): yalnız Medrese'de hazırlanan 17 kitap (12 çalışma kitabı + 5 geniş şerhli), raf raf kitap kapağı olarak. Yeni kitap hazırlanınca bir satır eklenir: `[adres, ad, Arapça ad, ünite sayısı]`.
 - **Uzun kitaplar parça parça çizilir** (`tembelBolum`, `tbYer`, `bolumeGit`): ilk bölüm hemen, ötekiler ekrana yaklaşınca. 6 kat yavaşlatılmış işlemcide İzhâr 2326 → 158 ms, Kâfiye 1085 → 80 ms.
 - **Geri:** `geriGit` geçmişte gerçekten geri döner, `YERI` ekranların kaldığı yeri hatırlar. Gece temasında iç ekranların zemini ve başlık yazısı düzeltildi.
+- **Bidâyetü'l-müctehid (31 Aralık 2026):** kitap tamam (sw v1273), baştan sona ikinci kez okundu (sw v1275): 117 ünite (1. ünite İbn Rüşd'ün mukaddimesi), PDF 5 cilt, 3763 sayfa (`CLT.bidaye`, `data/medreseler/pdf/bidaye-1..5.pdf`; üretimi `tools/medreseler/kaynak/bidaye-pdf.py`). Çalışma kaydı `tools/medreseler/serh/DEVAM-BIDAYE.md`'dedir. Sahibinin sözüyle Fıkıh bölümü ilk hâline döndürüldü (sw v1270); kitap bitince bakılacak. `fikih-ders.js`, `fikih-ders.css`, `data/fikih/ders/` yüklenmez.

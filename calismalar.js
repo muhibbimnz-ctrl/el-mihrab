@@ -72,12 +72,14 @@ window.MDC=[
   ["nuhbe","Nüzhetü’n-nazar (Şerhu’n-Nuhbe)","نزهة النظر شرح نخبة الفكر",60],
   ["ibnsalah","Mukaddimetü İbni’s-Salâh","مقدمة ابن الصلاح",184],
   ["kafv","Kafvü’l-eser","قفو الأثر",27],
-  ["mukdihlevi","Mukaddime (Abdülhak ed-Dihlevî)","مقدمة في أصول الحديث",13]],"siyah"],
+  ["mukdihlevi","Mukaddime (Abdülhak ed-Dihlevî)","مقدمة في أصول الحديث",13],
+  ["mesarik","Meşâriku’l-envâr","مشارق الأنوار النبوية",150]],"siyah"],
  ["hadiskitap","Hadis","الحديث","#5a3a1a",[
   ["bulug","Bulûğu’l-merâm","بلوغ المرام",165],
   ["erbain","Kırk Hadis (el-Erbaûn)","الأربعون النووية",44]],"kahve"],
  ["adab","Ahlâk ve âdâb","الآداب","#6b1f2d",[
-  ["bhidaye","Bidâyetü’l-hidâye","بداية الهداية",62]],"bordo"]
+  ["bhidaye","Bidâyetü’l-hidâye","بداية الهداية",62],
+  ["tarikat","et-Tarîkatü’l-Muhammediyye","الطريقة المحمدية",212]],"bordo"]
 ];
 MDC.say=MDC.reduce(function(n,c){return n+c[4].length},0);
 /* Bir rafın kapakları (kapak.js: Cilt) */

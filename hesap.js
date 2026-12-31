@@ -44,7 +44,7 @@ function yukle() {
 
 /* İki cihazda birden ilerlenmişse (son eşitlemeden beri ikisi de değişmiş) ilerleme kayıtları birleştirilir: yeni kayıt esas alınır,
    öbüründe olup bunda olmayan bölüm, ünite, test ve denemeler eklenir. Ayarlar ve yarım kalan sınavlar birleştirilmez, yenisi kalır. */
-var BIRLESIR = /^(ar\.ders\.v1|fa\.ders\.v1|ing\.v1|os\.ders\.v2|arak\.v1|fark\.v1|ingk\.v1|medrese\.(okundu|calisma|ydsSonlar)|ihtisas\.(okudum|defter)\.v1|kadem\.v1|sesli\.v1|(fyds|eyds)\.(sonlar|metinOk|kart)|ales\.(coz|denemeler|gunler)|yarisma\.gunler|mihrab\.(akaidOkundu|siyerOkundu|fikihKayit|hadisKayit|roman))$/;
+var BIRLESIR = /^(ar\.ders\.v1|fa\.ders\.v1|ing\.v1|os\.ders\.v2|arak\.v1|fark\.v1|ingk\.v1|medrese\.(okundu|calisma|ydsSonlar)|ihtisas\.(okudum|defter)\.v1|kadem\.v1|sesli\.v1|(fyds|eyds)\.(sonlar|metinOk|kart)|ales\.(coz|denemeler|gunler)|yarisma\.gunler|mihrab\.(akaidOkundu|siyerOkundu|fikihKayit|fikihNot|fikihCalis|hadisKayit|roman))$/;
 function duz(x) { return x && typeof x === 'object' && !Array.isArray(x) }
 function kat(a, b, anahtar, derin) {                       // a esas, b'den eksikler gelir
   if (Array.isArray(a) && Array.isArray(b)) {
