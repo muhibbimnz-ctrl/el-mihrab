@@ -1,0 +1,22 @@
+# Cevhere, İthâf, Tuhfe: devam notu
+
+Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
+
+## Durum (31 Aralık 2026)
+- Plan: `../kaynak/cevhere-plan.md` (63 ünite, 144 beyit).
+- Biten: 1. ünite, üç kitapta. Hata 0, metin farkı 0.
+- Bekleyen: sahibi 1. üniteyi görecek. “Devam” deyince 2. üniteden sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
+- Yalnız 1. ünitenin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
+- Mukaddimeler en son. `00.txt` şimdilik geçicidir.
+
+## Çalışma sırası (`tools/medreseler/kaynak` içinden)
+1. `<kitap>.txt`'ye ünitenin düz metni, `<kitap>-unite/NN.txt`'ye harekeli metin, tercüme, izah.
+2. `python3 cevhere-sayfa.py <kitap> <ünite>`: `[[kısaltma ?|ne alındı|Arapça ibare]]` sayfalarını doldurur. İbarenin geçtiği yer okunmadan dipnot yazılmaz (`cevhere-ara.py "kısaltma|ibare|adet|önce|sonra"`).
+3. `python3 cevhere-kj.py`, sonra `bash cevhere-der.sh`: hata 0 olmalı.
+4. PDF (depo kökünden, önce `cevhere-site.py`, yoksa rumuz yerine “Metin, Tercüme” adları çıkar): `CHROME=/opt/pw-browsers/chromium python3 tools/medreseler/kaynak/cevhere-pdf.py <kitap>`. /tmp/amiri/package/files içinde Amiri gerekir.
+5. Site denemesi: `cevhere-site.py`, `kayit.py`, `cevhere-goruntu.py`. Sonra medreseler.js, medreseler-veri.js, calismalar.js geri alınır; yayına kadar kaydedilmez.
+6. Commit `[CF-Pages-Skip]` ile başlar.
+
+## Kaynaklar
+Taramalar depoda değil, `/home/user/cevhere-kaynak` altındadır; oturum kapanırsa silinir. `cevhere-indir.py` ve `cevhere-pk.py` ile yeniden kurulur; kısaltma ve archive.org kimlikleri `cevhere-indir.py` içindedir. Rumuzlar: `cevhere-rumuz.json`. Metin notları: `cevhere-notlar.txt`. Terimler: `cevhere-terim.txt`.
+Basılı sayfa ile PDF sayfası farkı: hid +8, sen +21, uch +5, tuh13 −1; em56 ve mel aynı.
