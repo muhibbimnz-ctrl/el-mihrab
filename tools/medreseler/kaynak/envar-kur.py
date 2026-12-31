@@ -35,6 +35,7 @@ def envar_menar(u):   # Menâr'ın metni: aynı ünitenin Nûru'l-envâr'daki pa
     return re.sub(r'(^| )و\u064e? ',r'\1و',' '.join(L))   # tek başına (و) sonraki kelimeye bitişir
 SU=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',open('medreseler.js',encoding='utf8').read())[1]);KK={}
 def isk(s):
+    s=re.sub('[،؛:]','',s).replace('تُؤْوِي','تُوِي')   # mushafta تُـْٔوِى
     s=re.sub('و\u0670(?=[\u0621-\u064a\u0671])|و\u0670(?=$)|[ى\u06cc]\u0670(?=[\u0621-\u064a])','',s)  # الصلوٰة، التورىٰة
     s=re.sub('(ش[\u064b-\u0652]*ي[\u064b-\u0652\u06e1]*)\u0640[\u064b-\u0655]*ا',r'\1ئا',s)  # شَيْـًٔا = شيئا
     s=re.sub('^(\u0671ل\u0651?[\u064b-\u0652]*)(?=ي[\u064b-\u0652\u06e1]*ل[\u064b-\u0652]?$)',r'\1ل',s);s=re.sub('^(\u0671ل[^ ]*ق[^ ]*ص[\u064b-\u0652]*)ا$',r'\1ى',s)  # ٱلَّيْل = الليل، ٱلْأَقْصَا = الأقصى
