@@ -32,7 +32,7 @@ def envar_menar(u):   # Menâr'ın metni: aynı ünitenin Nûru'l-envâr'daki pa
         n=[i for i,x in enumerate(L) if dizi(x)==dizi(a)]
         if not n:print('ATLANACAK PARÇA YOK',u,a);continue
         L.pop(n[-1])
-    return ' '.join(L)
+    return re.sub(r'(^| )و\u064e? ',r'\1و',' '.join(L))   # tek başına (و) sonraki kelimeye bitişir
 SU=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',open('medreseler.js',encoding='utf8').read())[1]);KK={}
 def isk(s):
     s=re.sub('و\u0670(?=[\u0621-\u064a\u0671])|و\u0670(?=$)|[ى\u06cc]\u0670(?=[\u0621-\u064a])','',s)  # الصلوٰة، التورىٰة
@@ -46,7 +46,7 @@ def ayet(u,p,t):
         if SU[s]!=ad.strip():print('SÛRE ADI',u,ad,SU[s]);ER+=1
         if any(isk(q.strip(' .،'))not in w for q in a.split('...')):print('ÂYET YANLIŞ',u,ad,s,n,a);ER+=1
 UM={int(re.match(r'(\d+)\.',q)[1]):q.split('\n',1)[1] for q in re.split(r'(?m)^# (?=\d+\. )',open('tools/medreseler/kaynak/envar.txt',encoding='utf8').read())[1:]}
-def dizi(t):return [re.sub('[أإآٱ]','ا',q).replace('ى','ي') for q in re.findall('[\u0621-\u064a\u0671]+',re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640\u06d6-\u06ed]','',t))]
+def dizi(t):return [re.sub('[أإآٱ]','ا',q).replace('ى','ي') for q in re.findall('[\u0621-\u064a\u0671]+',re.sub(r'(^|\s)و\s*﴿(?!و(?!ج))',r'\1و',re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640\u06d6-\u06ed]','',t)))]
 HR='\u064b-\u0652\u0670\u0653'
 def harekesiz(t):   # harekesi eksik harfi olan kelimeler (med harfleri, elif, vasıl lâmı ve lafzatullah dışında)
     k=[]
