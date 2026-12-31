@@ -49,6 +49,7 @@ def etkinlik(L,Z):
         elif x['tip'] in('sec','bosluk','acik') and len(x['maddeler'])>MAD:x={**x,'maddeler':x['maddeler'][:MAD]}
         R.append(x)
     return R
+muz=lambda v:re.sub(r'\b([Mm])uzâri(?![‘’\'])',r'\1uzâri‘',v)
 def dil(k):
     """tek/dil-<kitap>.txt: her satır “eski ⇒ yeni”; metnin içindeki Türkçe cümle düzeltmesi. Daha önce uygulanmışsa atlanır, hiç bulunamazsa söylenir"""
     L=[]
@@ -56,10 +57,11 @@ def dil(k):
         for no,l in enumerate(open(y,encoding='utf8'),1):
             l=l.rstrip('\n')
             if not l.strip() or l[0]=='#':continue
-            p=l.split(' ⇒ ');assert len(p)==2 and p[0]!=p[1],f'{y}:{no}: “eski ⇒ yeni” ister';L.append((*p,f'{os.path.basename(y)}:{no}'))
+            p=muz(l).split(' ⇒ ');assert len(p)==2 ,f'{y}:{no}: “eski ⇒ yeni” ister';L.append((*p,f'{os.path.basename(y)}:{no}'))
     return L
 def degis(v,L,S):
     if isinstance(v,str):
+        v=muz(v)   # bu kelime bütün kitaplarda bir yazılır
         for a,b,no in L:
             if b in v and a in b:S.add(no);continue
             if a in v:v=v.replace(a,b);S.add(no)
