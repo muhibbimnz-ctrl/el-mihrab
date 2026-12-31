@@ -13,4 +13,4 @@ for j,l in enumerate(L):
         Y.append((j,W[k][0]));i=k+1
 if Y[0][1]!=0:sys.exit('ilk öbek metnin başından başlamıyor')
 for n,(j,a) in enumerate(Y):L[j]='p: '+T[a:Y[n+1][1] if n+1<len(Y) else len(T)].strip()
-open(B+f'bidaye-unite/{u:02d}.txt','w',encoding='utf8').write('\n'.join(L));print(len(Y),'öbek')
+open(B+f'bidaye-unite/{u:02d}.txt' if u else B+'bidaye-unite/0.txt','w',encoding='utf8').write('\n'.join(L));print(len(Y),'öbek')
