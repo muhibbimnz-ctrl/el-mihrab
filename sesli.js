@@ -485,6 +485,9 @@ $('#skBilgi').onclick=function(){menu('<h4>Sesli Kitaplık hakkında</h4><p styl
 if(B){document.addEventListener('DOMContentLoaded',function(){var g=$('.sk-hd .geri');if(g)g.setAttribute('href',B.geri)});$('#skBas').textContent=B.ad;$('#skAlt').textContent=B.ust+' · Sesli Kitaplık';document.title=B.ad+' — el-Mihrâb'}
 /* beklerken görünen taslak, gelecek sayfanın düzenindedir: çipler, raf, sonra liste; liste gelince ekran zıplamaz */
 if(!B&&!Object.keys(S.k).some(function(i){return S.k[i].son})){var isk=$('.sk-isk');if(isk)isk.insertAdjacentHTML('beforebegin','<div class="sk-cip bos">'+Array(7).join('<i></i>')+'</div>'+susBas('Yeni eklenenler')+'<div class="sk-raf bos">'+Array(6).join('<div class="sk-k"><i></i><div class="ad">&nbsp;</div><div class="alt">&nbsp;</div></div>')+'</div>'+susBas('Bütün kitaplar'))}
+/* Başka sayfada çalan kitap buraya dönünce sürer: sayfa sesin sahibi olduğunu baştan söyler (yoksa küçük oynatıcı araya girip ses kesiliyordu), iş katalog gelince yapılır */
+var katHazir,katGeldi=new Promise(function(r){katHazir=r});
+if(window.mihrabSes)mihrabSes.al('sesli',function(r,oyna){katGeldi.then(function(){var k=BYID[r.k];if(!k)return;tekrar=!!r.tek;$('[data-tekrar]',P).classList.toggle('on',tekrar);uyku=r.uyku>Date.now()?{son:r.uyku}:null;uykuSon=!!r.uykuSon;uykuGoster();cal_(k,r.i,r.t,oyna)})});
 /* Liste parça parça hazırlanır; aradaki boşluklarda ekran dokunmaya cevap verir */
 yukle().then(function(j){KAT=j;var ara_=function(){return new Promise(function(r){setTimeout(r,16)})};
  return ara_().then(function(){j.kitaplar.forEach(function(k){dilRaf(k);BYID[k.id]=k});return ara_()}).then(function(){$('#skNot').innerHTML='';ciz();return ara_()}).then(function(){
@@ -492,7 +495,7 @@ yukle().then(function(j){KAT=j;var ara_=function(){return new Promise(function(r
  /* son dinlenen kitabı oynatıcıda hazır beklet (çalmadan) */
  var son=Object.keys(S.k).map(function(i){return[BYID[i],S.k[i]]}).filter(function(x){return x[0]&&x[1].son}).sort(function(a,b){return b[1].son-a[1].son})[0];
  try{if(son)cal_(son[0],son[1].p,son[1].t,false)}catch(e){}
- if(window.mihrabSes)mihrabSes.al('sesli',function(r,oyna){var k=BYID[r.k];if(!k)return;tekrar=!!r.tek;$('[data-tekrar]',P).classList.toggle('on',tekrar);uyku=r.uyku>Date.now()?{son:r.uyku}:null;uykuSon=!!r.uykuSon;uykuGoster();cal_(k,r.i,r.t,oyna)});
+ katHazir();
  setTimeout(function(){
  /* bölüm düğmeleri için kitap sayıları (şerhsiz) */
  try{var say={toplam:j.kitaplar.length};Object.keys(BOLUM).forEach(function(b){say[b]=j.kitaplar.filter(function(k){return k.r.some(function(r){return BOLUM[b].r.indexOf(r)>=0})}).length});localStorage.setItem('sesli.say',JSON.stringify(say))}catch(e){}
