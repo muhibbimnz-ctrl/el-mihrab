@@ -4,13 +4,13 @@ Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
 
 ## Durum (31 Aralık 2026)
 - Plan: `../kaynak/cevhere-plan.md` (63 ünite, 144 beyit).
-- Biten: 1. ünite, üç kitapta. Hata 0, metin farkı 0.
-- Bekleyen: sahibi 1. üniteyi görecek. “Devam” deyince 2. üniteden sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
-- Yalnız 1. ünitenin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
+- Biten: 1. ve 2. ünite, üç kitapta. Hata 0, metin farkı 0.
+- Sahibi 1. üniteyi gördü, “Devam et” dedi. Üç kitap bitene kadar sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
+- Yalnız biten ünitelerin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
 - Mukaddimeler en son. `00.txt` şimdilik geçicidir.
 
 ## Çalışma sırası (`tools/medreseler/kaynak` içinden)
-1. `<kitap>.txt`'ye ünitenin düz metni, `<kitap>-unite/NN.txt`'ye harekeli metin, tercüme, izah.
+1. `<kitap>-unite/NN.txt` yazılır (harekeli metin, tercüme, izah); `cevhere-duz.py <kitap> <ünite> "بيت …"` düz metni çıkarır; `cevhere-kars.py` baskılarla karşılaştırır.
 2. `python3 cevhere-sayfa.py <kitap> <ünite>`: `[[kısaltma ?|ne alındı|Arapça ibare]]` sayfalarını doldurur. İbarenin geçtiği yer okunmadan dipnot yazılmaz (`cevhere-ara.py "kısaltma|ibare|adet|önce|sonra"`).
 3. `python3 cevhere-kj.py`, sonra `bash cevhere-der.sh`: hata 0 olmalı.
 4. PDF (depo kökünden, önce `cevhere-site.py`, yoksa rumuz yerine “Metin, Tercüme” adları çıkar): `CHROME=/opt/pw-browsers/chromium python3 tools/medreseler/kaynak/cevhere-pdf.py <kitap>`. /tmp/amiri/package/files içinde Amiri gerekir.
