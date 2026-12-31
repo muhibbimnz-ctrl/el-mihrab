@@ -11,5 +11,7 @@ d("h.append('<h3>Sorular</h3><ol>'+''.join(sr)+'</ol></section>')","h.append('</
 i=s.index("h.append('<section class=\"b cv\"><h2>Cevaplar</h2>'");j=s.index('\n',i);s=s[:i]+'pass'+s[j:]
 d("Hareke, tercüme ve şerh","Hareke, tercüme ve izah")
 A={'envar':('Nûru’l-envâr','نُورُ الْأَنْوَارِ فِي شَرْحِ الْمَنَارِ','Molla Cîven (ö. 1130/1718)'),'menar':('Menârü’l-envâr','مَنَارُ الْأَنْوَارِ','Ebü’l-Berekât en-Nesefî (ö. 710/1310)')}[K]
+d('<section style="page-break-after:always"><h2 style="margin-bottom:12pt">','<section style="page-break-after:always;font-size:'+('10.2pt;line-height:1.48' if K=='envar' else '9.9pt;line-height:1.4')+'"><h2 style="margin-bottom:8pt">')   # mukaddimenin son satırı tek başına yeni sayfaya düşmesin
+d('style="margin-top:14pt"','style="margin-top:5pt"')
 sys.argv=[p,K,*A,*c];__file__=p
 exec(compile(s,p,'exec'))
