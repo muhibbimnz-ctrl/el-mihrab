@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Cevheretü’t-tevhîd, İthâfü’l-mürîd ve Tuhfetü’l-mürîd: yayında (31 Aralık 2026, sw v1284)
+- Cevhere (İbrâhîm el-Lekānî): 63 ünite, 1027 dipnot, PDF 442 sayfa. İthâf (Abdüsselâm el-Lekānî): 63 ünite, 1645 dipnot, PDF 914 sayfa. Tuhfe (Bâcûrî): 63 ünite, 1868 dipnot, PDF 1486 sayfa. Aynı numaralı ünite üç kitapta aynı beyitleri anlatır; her kitap kendi başına yeter. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=96`, `medreseler.js?v=91`.
+- Ezber, temrin, soru ve kelime listesi yoktur. Ayarları `tools/medreseler/kaynak/cevhere-site.py` işler (tekrar çalıştırılabilir). Metni `kaynak/cevhere-der.sh` kurar, PDF’i `kaynak/cevhere-pdf.py` üretir. Komut ve durum: `tools/medreseler/serh/KOMUT-CEVHERE.md`, `DEVAM-CEVHERE.md`.
+- Bidâyetü’l-müctehid “Yaptığımız çalışmalar”ın Fıkıh rafına eklendi (117 ünite).
+
 ## Nûru’l-envâr (Molla Cîven) ve Menârü’l-envâr (Nesefî): kitaplar tamam (31 Aralık 2026, sw v1278)
 - Nûru’l-envâr: 120 ünite, 1720 dipnot, iki ciltte PDF (975 + 808 sayfa). Menârü’l-envâr: 120 ünite, 841 dipnot, tek ciltte PDF (393 sayfa). İki metnin tamamı harekeli ve tercümelidir; aynı numaralı ünite iki kitapta aynı yeri anlatır. Menâr’da izah kısadır ve Nesefî’nin Keşfü’l-esrâr’ından alındı; geniş izah Nûru’l-envâr’dadır. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=95`, `medreseler.js?v=85`.
 - Bu kitaplarda ezber, temrin, soru ve kelime listesi yoktur; Menâr sayfasında yalnız rumuz görünür, adları yazılmaz (sahibinin kararı). Ayarları `tools/medreseler/kaynak/envar-site.py` işler (tekrar çalıştırılabilir).

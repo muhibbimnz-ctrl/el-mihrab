@@ -45,7 +45,10 @@ window.MDC=[
   ["tahavi","el-Akîdetü’t-Tahâviyye","العقيدة الطحاوية",18],
   ["nehc","Nehcü’l-Enâm","نهج الأنام",28],
   ["berahin","Ümmü’l-Berâhîn","أم البراهين",19],
-  ["isarat","İşârâtü’l-merâm","إشارات المرام",68]],"lacivert"],
+  ["isarat","İşârâtü’l-merâm","إشارات المرام",68],
+  ["cevhere","Cevheretü’t-tevhîd","جوهرة التوحيد",63],
+  ["ithafmurid","İthâfü’l-mürîd","إتحاف المريد",63],
+  ["tuhfemurid","Tuhfetü’l-mürîd","تحفة المريد",63]],"lacivert"],
  ["fikih","Fıkıh","الفقه","#6b1f2d",[
   ["sefine","Sefînetü’n-Necât","سفينة النجاة",22],
   ["gaye","Metnü’l-Gāye","متن الغاية والتقريب",65],
@@ -57,7 +60,8 @@ window.MDC=[
   ["fethbab","Fethu bâbi’l-inâye","فتح باب العناية",783],
   ["kuduri","Muhtasarü’l-Kudûrî","مختصر القدوري",500],
   ["ihtiyar","el-Muhtâr ve el-İhtiyâr","الاختيار لتعليل المختار",527],
-  ["minhactalib","Minhâcü’t-tâlibîn","منهاج الطالبين",997]],"bordo"],
+  ["minhactalib","Minhâcü’t-tâlibîn","منهاج الطالبين",997],
+  ["bidaye","Bidâyetü’l-müctehid","بداية المجتهد",117]],"bordo"],
  ["usul","Fıkıh usulü","أصول الفقه","#1f5b6e",[
   ["sasi","Usûlü’ş-Şâşî","أصول الشاشي",70],
   ["cem","Cem‘u’l-cevâmi‘","جمع الجوامع",311],
