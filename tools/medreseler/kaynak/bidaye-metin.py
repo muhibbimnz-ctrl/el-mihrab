@@ -62,6 +62,7 @@ def unite(u):
     T='\n'.join(re.sub(r'(?<=\})»|«(?=\{)|(?<=\} )«','',l) if l.count('«')!=l.count('»') else l for l in T.split('\n'))   # âyete bitişik artık tırnak
     T=re.sub(r' +([:،.])',r'\1',T)
     T=re.sub(r'[:.،؛](?: ?[:.،؛])+',lambda m:m[0] if set(m[0])<={'.',' '} else next(x for x in ':.؛،' if x in m[0]),T)   # üst üste binmiş noktalama
+    if int(u)>34:T=re.sub(r'(?m)^[\s.:،]*(?:[\d٠-٩]+)?\s*-\s+|^[\s:،]+','',T)   # neşredenin madde çizgileri
     if int(u)>16:T='\n'.join(cift(l) for l in T.split('\n'))
     L=[re.sub(' +',' ',l).strip() for l in T.split('\n') if l.strip()];hs=lambda x:re.findall('[\u0621-\u064a]+',H.sub('',x))   # harekesiz çıkan paragraflar: bidaye-hareke.txt
     for l in open(B+'bidaye-hareke.txt',encoding='utf8'):
