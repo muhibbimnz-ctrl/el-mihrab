@@ -4,7 +4,7 @@ Abdülvehhâb Hallâf, ö. 1375/1956. Sahibinin tam komutu: `KOMUT-HALLAF.md`. K
 
 ## Durum (30 Aralık 2026)
 - Metin kuruldu, plan çıktı: 77 ünite, 57.803 kelime (giriş 1–4, deliller 5–31, hükümler 32–47, lugavî kaideler 48–66, teşrî'î kaideler 67–77).
-- Yazılan ünite: 70 / 77 (hata 0, fark 0).
+- Yazılan ünite: 74 / 77 (hata 0, fark 0).
 - **Sahibi ilk üniteyi onayladı (30 Aralık 2026): "Devam".** Kalan üniteler durmadan yazılır, ara rapor verilmez, onay sorulmaz.
 - **Sahibinin sözü (30 Aralık 2026): 28. üniteden itibaren ünite sonuna özet ve soru yazılmaz; iş hızlandırılır.** 1–27 olduğu gibi kalır. Yayından önce: sorusu olmayan ünitede sitedeki Sına adımı boş kalıyor (`serhSina`), buna bakılır.
 - Tahmin: 1. ünite PDF'te 31 sayfa (948 kelime); kitap 1.800–2.000 sayfa tutar. Dosya 25 MB'a yaklaşırsa kısımlara göre bölünür.
