@@ -55,7 +55,7 @@ muz=lambda v:re.sub(r'\b([Mm])erfû\b(?![‘’\'])',r'\1erfû‘',re.sub(r'\b([
 def dil(k):
     """tek/dil-<kitap>.txt: her satır “eski ⇒ yeni”; metnin içindeki Türkçe cümle düzeltmesi. Daha önce uygulanmışsa atlanır, hiç bulunamazsa söylenir"""
     L=[]
-    for y in sorted(glob.glob(f'tools/medreseler/tek/dil-{k}.txt')+glob.glob(f'tools/medreseler/tek/dil-{k}-[0-9].txt')):   # büyük kitap parça parça: dil-<kitap>-1.txt …
+    for y in sorted(glob.glob(f'tools/medreseler/tek/dil-{k}.txt')+glob.glob(f'tools/medreseler/tek/dil-{k}-[0-9]*.txt')):   # büyük kitap parça parça: dil-<kitap>-1.txt …
         for no,l in enumerate(open(y,encoding='utf8'),1):
             l=l.rstrip('\n')
             if not l.strip() or l[0]=='#':continue
