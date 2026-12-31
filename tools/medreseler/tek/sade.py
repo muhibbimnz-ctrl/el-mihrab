@@ -4,6 +4,7 @@ Kullanım (depo kökünden): python3 tools/medreseler/tek/sade.py [kitap…]    
  Alıştır  : ünitede en çok 4 etkinlik, her türden bir tane; şerhin aynısı olan “Hatırla” ve metin ezberinden boşluk doldurma kalkar; bir etkinlikte en çok 5 madde
             Çıkan etkinliğin yerine null konur: sıra numarası, dolayısıyla talebenin eski puanı değişmez
  Temrin   : ünitede en çok 3
+ Hocaya sor (kt) kutuları kalkar: “kaynaklardan kontrol edilmeli” notları okura gösterilmez (kullanıcı kararı); hepsi data/kitap/serh ve git geçmişinde durur
  Dil      : tek/dil-<kitap>.txt içindeki “eski ⇒ yeni” satırları uygulanır"""
 import json,re,sys,os,glob
 KIT='emsile bina maksud izzi avamil birgivi acur izhar kafiye katr zuruf kavirab hnahv nmir serhmie munsaib mizan penc siga sarfmir'.split()
@@ -84,9 +85,13 @@ def kitap(k):
         C=re.split(r'(?<=\.) (?=[A-ZÇĞİÖŞÜ])',Z[0]['kg']);i=[bool(re.search('boşluk doldurma',c)) for c in C].index(True)
         if k=='emsile':C.insert(0,'Emsile’nin her bölümü ayrı bir ünitedir.');i+=1
         C[i]='Her ünitede metin, tercüme ve şerhten sonra birkaç alıştırma ve en çok beş soru bulunur.';Z[0]['kg']=' '.join(C)
-    Z=degis(Z,DL,S);yaz(y,Z)
-    for e,_,no in DL:
-        if no not in S:print(f'  {no} bulunamadı: {e[:70]}')
+    Z=degis(Z,DL,S)
+    for z in Z:
+        for o in z['o']:o.pop('kt',None)
+    yaz(y,Z)
+    Y=[(e,no) for e,_,no in DL if no not in S]
+    for e,no in Y[:3]:print(f'  {no} bulunamadı: {e[:70]}')
+    if len(Y)>3:print(f'  … bulunamayan toplam {len(Y)} satır (kalkan notlara ait olanlar ikinci çalıştırmada bulunmaz)')
     print(f"{k}: soru {a[0]}→{sum(len(z['s']) for z in Z)} · etkinlik {a[1]}→{b} · temrin {a[2]}→{sum(len(z['al']) for z in Z)}")
 if __name__=='__main__':
     for k in sys.argv[1:] or KIT:kitap(k)

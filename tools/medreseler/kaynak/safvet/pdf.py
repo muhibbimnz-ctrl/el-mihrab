@@ -46,7 +46,7 @@ def sureH(s,kisa):
     return h
 OB=lambda s:json.load(open(f'data/safvet-tr/{s}.json',encoding='utf8'))['o']
 def belge(sy):
-    h=f'<div class="kp"><div class="ar">تفسير المحراب</div><h1>el-Mihrâb Tefsiri</h1><p>{e(BAS)}</p><br><small>Klasik tefsirlerden hazırlanmıştır. Meal: Elmalılı Muhammed Hamdi Yazır.<br>Bir hoca tarafından görülmemiştir.<br><br>el-Mihrâb · el-mihrab.com</small></div><div class="on ic"><h2>İçindekiler</h2>'+''.join(f'<a href="#s{s}"><span>{e(SURE[s-1])} sûresi</span><i>{sy.get(s,"000")}</i></a>'+(''.join(f'<a class="k" href="#s{s}-{o["n"]}"><span>{e(o["t"])} ({o["n"]}{"–"+str(o["m"]) if o["m"]>o["n"] else ""})</span><i>{sy.get((s,o["n"]),"000")}</i></a>' for o in OB(s)) if len(SU)<12 else '') for s in SU)+'</div>'
+    h=f'<div class="kp"><div class="ar">تفسير المحراب</div><h1>el-Mihrâb Tefsiri</h1><p>{e(BAS)}</p><br><small>Klasik tefsirlerden hazırlanmıştır. Meal: Elmalılı Muhammed Hamdi Yazır.<br><br>el-Mihrâb · el-mihrab.com</small></div><div class="on ic"><h2>İçindekiler</h2>'+''.join(f'<a href="#s{s}"><span>{e(SURE[s-1])} sûresi</span><i>{sy.get(s,"000")}</i></a>'+(''.join(f'<a class="k" href="#s{s}-{o["n"]}"><span>{e(o["t"])} ({o["n"]}{"–"+str(o["m"]) if o["m"]>o["n"] else ""})</span><i>{sy.get((s,o["n"]),"000")}</i></a>' for o in OB(s)) if len(SU)<12 else '') for s in SU)+'</div>'
     for i,s in enumerate(SU):
         k=i>0 and s>77 and SU[i-1]==s-1;h+=('' if k else '<div class="on"></div>')+sureH(s,k)
     return f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>el-Mihrâb Tefsiri: {e(BAS)}</title><style>{CSS}</style>{h}'

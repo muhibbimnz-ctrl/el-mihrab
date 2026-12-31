@@ -363,7 +363,7 @@ async function sureAc(s,a,ac){
        <div class="men hide">${sekHtml()}</div>
        ${m?`<div class="mal"><button class="mb" data-meal aria-expanded="false">Meal</button></div><p class="mealt"><b>Elmalılı</b>${esc(m.t)}</p>`:''}<div class="kyer"></div></article>`}).join('')+
     `<div class="son"><button class="pill" ${s>1?'':'disabled'} ${olay('sureAc',s-1)}>‹ ${s>1?esc(S_TR[s-2]):''}</button><button class="pill" ${s<114?'':'disabled'} ${olay('sureAc',s+1)}>${s<114?esc(S_TR[s]):''} ›</button></div>
-     <p class="kay">Safvetü’t-Tefâsîr: Muhammed Ali es-Sâbûnî (Dâru’s-Sâbûnî, 1417/1997), Quranpedia üzerinden · Sarf, i‘râb ve kelime anlamı: Vahiy (Merkez Tefsir) · Meal: Elmalılı Hamdi Yazır (sade).${trVar(s)?' Türkçe tefsir: el-Mihrâb; klasik tefsirlerden hazırlanmıştır, bir hoca tarafından görülmemiştir.':''}</p>`;
+     <p class="kay">Safvetü’t-Tefâsîr: Muhammed Ali es-Sâbûnî (Dâru’s-Sâbûnî, 1417/1997), Quranpedia üzerinden · Sarf, i‘râb ve kelime anlamı: Vahiy (Merkez Tefsir) · Meal: Elmalılı Hamdi Yazır (sade).${trVar(s)?' Türkçe tefsir: el-Mihrâb; klasik tefsirlerden hazırlanmıştır.':''}</p>`;
   a=Math.max(1,Math.min(S_CNT[s-1],a|0||1));
   const el=$('#a'+a);if(el&&a>1)el.scrollIntoView({block:'start'});else scrollTo(0,0);
   konum(a);if(ac)kutuAc(a,ac.t,ac.w);
