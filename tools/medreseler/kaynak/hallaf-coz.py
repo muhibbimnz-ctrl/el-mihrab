@@ -2,7 +2,7 @@
 [[kar ?|ne alındı|ibare]] veya yanlış sayfa: ibare kaynakta tek yerde geçiyorsa sayfa yazılır (aynı öbekteki [[kar ?]] tekrarları da). Hiç bulunmayan ibarenin en yakın yeri gösterilir."""
 import re,sys,importlib.util,difflib
 s=importlib.util.spec_from_file_location('a','tools/medreseler/kaynak/hallaf-ara.py');A=importlib.util.module_from_spec(s);s.loader.exec_module(A)
-kat=lambda x:' '.join(w for w in x.replace('ؤ','و').replace('ئ','ي').split() if len(w)>1);TEK={'mus','isn','sas','tnk','met','dav','kal','mes','ris','ahm','fih','dlm','trf','buh','msl','ebd','tir','nes','mac','drm','byh','hkm','mlk','dkt'};SY={}
+kat=lambda x:' '.join(w for w in x.replace('ؤ','و').replace('ئ','ي').split() if len(w)>1);TEK={'mus','nuc','isn','sas','tnk','met','dav','kal','mes','ris','ahm','fih','dlm','trf','buh','msl','ebd','tir','nes','mac','drm','byh','hkm','mlk','dkt'};SY={}
 def yuk(k):
     if k not in SY:SY[k]={a:kat(b) for a,b in A.yukle(k).items()}
     return SY[k]
