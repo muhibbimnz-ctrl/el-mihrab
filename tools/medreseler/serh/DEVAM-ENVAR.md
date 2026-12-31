@@ -4,8 +4,8 @@ Yeni oturumda önce `KOMUT-ENVAR.md` okunur, sonra burası. Dal: `claude/sira-en
 
 ## Sıra
 - Plan: `kaynak/envar-plan.txt` (araç okur), `envar-plan.md` (okunacak hâli). 120 ünite; ikisi aynı numarada yürür. Uzun ünite bölünebilir.
-- **Biten:** 1. ünite (ikisi). Sahibine PDF ve telefon görüntüsüyle gönderildi. “Devam” beklenmez.
-- **Sıradaki:** 2. ünite (Kitab'ın tarifi; Şâmile 1/17'den).
+- **Biten:** 1–15. üniteler (ikisi). Ünite numarası için `ls tools/medreseler/kaynak/envar-unite` esastır.
+- **Sıradaki:** klasördeki son ünitenin arkası. Malzeme: `envar-oku.sh`; Ebü’l-Hâc neşri: `envar-ebu.py <sayfa>` (fark listesindeki “s.” numarası).
 
 ## Araçlar (depo kökünden)
 1. `KAY=/home/user/envar-kaynak python3 tools/medreseler/kaynak/envar-ara.py "kam|s 13-18"` kaynak okur (anahtarlar: kaynak.json).
