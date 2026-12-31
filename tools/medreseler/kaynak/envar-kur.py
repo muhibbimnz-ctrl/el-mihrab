@@ -36,6 +36,8 @@ def envar_menar(u):   # Menâr'ın metni: aynı ünitenin Nûru'l-envâr'daki pa
 SU=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',open('medreseler.js',encoding='utf8').read())[1]);KK={}
 def isk(s):
     s=re.sub('و\u0670(?=[\u0621-\u064a\u0671])|و\u0670(?=$)|[ى\u06cc]\u0670(?=[\u0621-\u064a])','',s)  # الصلوٰة، التورىٰة
+    s=re.sub('(ش[\u064b-\u0652]*ي[\u064b-\u0652\u06e1]*)\u0640[\u064b-\u0655]*ا',r'\1ئا',s)  # شَيْـًٔا = شيئا
+    s=re.sub('\u0653\u0624[\u064b-\u0652]*\u0627\u06df','',s)  # جزَٰٓؤُا۟ = جزاءُ
     s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
 def ayet(u,p,t):
     global ER
