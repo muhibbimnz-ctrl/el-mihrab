@@ -1,0 +1,21 @@
+#!/bin/bash
+# Öteki 17 kitabın PDF'i (depo kökünden): bash tools/medreseler/tek/pdf2.sh [kitap…]
+B() { [ -n "$S" ] && [[ " $S " != *" $1 "* ]] && return; python3 tools/medreseler/pdf_serh.py "$1" "$2" "$3" "$4"; }
+S="$*"
+B berahin "Ümmü’l-Berâhîn" "أُمُّ الْبَرَاهِين" "Muhammed b. Yûsuf es-Senûsî (ö. 895/1490)"
+B beykuni "el-Manzûmetü’l-Beykūniyye" "المنظومة البيقونية" "Ömer b. Muhammed el-Beykūnî (XI/XVII. yüzyıl)"
+B bhidaye "Bidâyetü’l-hidâye" "بداية الهداية" "İmam Gazzâlî (ö. 505/1111)"
+B cemal "Cemâlü’l-Kur’ân" "جمال القرآن" "Eşref Ali Tânevî (ö. 1362/1943)"
+B cezeriyye "el-Mukaddimetü’l-Cezeriyye" "المقدمة الجزرية" "İbnü’l-Cezerî (ö. 833/1429)"
+B dbelaga "Dürûsü’l-belâga" "دروس البلاغة" "Hıfnî Nâsıf ve arkadaşları"
+B gaye "Metnü’l-Gāye" "متن الغاية والتقريب" "Ebû Şücâ‘ el-İsfahânî"
+B mirkat "el-Mirkāt" "المرقاة" "Fazl-ı İmâm el-Hayrâbâdî"
+B nehc "Nehcü’l-enâm" "نهج الأنام" "Molla Halîl es-Siirdî (1167–1259/1754–1843)"
+B nubihar "Nûbihar" "نوبهار" "Ahmed-i Hânî (1061–1119/1651–1707)"
+B nuhbe "Nüzhetü’n-nazar (Şerhu’n-Nuhbe)" "نزهة النظر شرح نخبة الفكر" "İbn Hacer el-Askalânî (ö. 852/1449)"
+B nurizah "Nûru’l-îzâh" "نور الإيضاح" "Hasan b. Ammâr eş-Şürünbülâlî"
+B safve "Safvetü’l-Mesâdir" "صفوة المصادر" "Müştâk Ahmed Çerthâvalî (ö. 1371/1952)"
+B sefine "Sefînetü’n-necât" "سفينة النجاة" "Sâlim b. Sümeyr el-Hadramî (ö. 1271/1855)"
+B tahavi "el-Akīdetü’t-Tahâviyye" "العقيدة الطحاوية" "Ebû Ca‘fer et-Tahâvî (ö. 321/933)"
+B tmantik "Teysîrü’l-mantık" "تيسير المنطق" "Abdullah Gengûhî"
+B tuhfe "Tuhfetü’l-etfâl" "تحفة الأطفال" "Süleymân el-Cemzûrî (XII/XVIII. yüzyıl)"
