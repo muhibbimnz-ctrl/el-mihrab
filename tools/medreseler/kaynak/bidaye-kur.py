@@ -94,6 +94,7 @@ for f in F:
         if PP and any(l[:3]=='b: ' for l in b):print('BEYİT AYRI ÖBEKTE OLUR',u,b[0][:50]);ER+=1   # PDF beyti nesrin üstüne basar
         if any(l[:4]=='t: ¶' for l in b):b=[l for l in b if l[:4] in('bs: ','ml: ')]+[l for l in b if l[:3]=='p: ']+[l for l in b if l[:4] not in('bs: ','ml: ') and l[:3]!='p: ']   # ¶: uzun öbek; her p: kendi t: parçasıyla yan yana basılır
         par=[re.sub(r'\[\[(.+?)\]\]',gg,l) for l in b]
+        par=[re.sub(r'(?:\[\^\d+\]){2,}',lambda y:''.join(dict.fromkeys(re.findall(r'\[\^\d+\]',y[0]))),l) for l in par]   # art arda aynı dipnot bir kere yazılır
         if set(N)-set(m):print(u,'kullanılmayan not:',set(N)-set(m));ER+=1
         dip+=len(m);cik+=par+[f'ky: {ky(k,N[k][1],u)} | {N[k][0]}' for k in m]
     S=[len([l for l in son if l.startswith(z)]) for z in('oz: ','al: ','s: ')]
