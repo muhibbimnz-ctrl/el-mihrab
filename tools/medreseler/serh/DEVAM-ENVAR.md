@@ -1,12 +1,26 @@
-# Nûru'l-envâr ve Menâr: kalınan yer
+# Nûru'l-envâr + Menâr: durum
 
-Komut: `KOMUT-ENVAR.md` (Menâr'ın ayrı kitap oluşu: §13). Dal: `claude/sira-envar`.
+Yeni oturumda önce `KOMUT-ENVAR.md` okunur, sonra burası. Dal: `claude/sira-envar`. Yayın ikisi bitince, aynı gün.
 
-## Durum
-- Komut kaydedildi. Sahibi §13'teki üç kararı onayladı. Sıradaki: metin, plan, iki kitabın 1. ünitesi; sahibine gönder, beklemeden devam et.
+## Sıra
+- Plan: `kaynak/envar-plan.txt` (araç okur), `envar-plan.md` (okunacak hâli). 120 ünite; ikisi aynı numarada yürür. Uzun ünite bölünebilir.
+- **Biten:** 1. ünite (ikisi). Sahibine PDF ve telefon görüntüsüyle gönderildi. “Devam” beklenmez.
+- **Sıradaki:** 2. ünite (Kitab'ın tarifi; Şâmile 1/17'den).
 
-## Görülenler (31 Aralık 2026)
-- `medreseler-veri.js`'te iki kayıt da var: `envar` ve `menar` (`{p:'usul5',f:'menar'}`; Fıkıh kütüphanesindeki metne bağlı).
-- `data/fikih/menar.json`: harekesiz, yaklaşık 5800 kelime; başında kesik yer (“....”) ve çok yazı hatası var. Asıl metin olamaz.
-- Archive.org'daki beş kaydın dosya listesi okundu, hepsi yerinde. Dosya indirme şimdilik ağ izninde yok: `.rar` indirilirken `dn721807.ca.archive.org` reddedildi (403). Dosyaların bulunduğu sunucular: ia801002/ia601002, ia800608/ia600608, ia801009/ia601009, ia803203/ia903203, ia800905/ia600905 (.us.archive.org). İzin sahibinden istenecek.
-- shamela.ws açık (124365: 200).
+## Araçlar (depo kökünden)
+1. `KAY=/home/user/envar-kaynak python3 tools/medreseler/kaynak/envar-ara.py "kam|s 13-18"` kaynak okur (anahtarlar: kaynak.json).
+2. `envar-metin.py` → `envar.txt` (ham metin; düzeltmeler `envar-duzelt.txt`'ye, ünitenin ilk kelimeleri `envar-plan.txt`'ye).
+3. `envar-unite/NN.txt` ve `menar-unite/NN.txt` yazılır. Menâr metni Nûr'daki ( ) sözlerin aynısıdır; Nûr'da tekrar edilen parça `menar-atla.txt`'ye `ünite| parça` diye yazılır.
+4. `for k in envar menar; do python3 tools/medreseler/kaynak/envar-kur.py $k && python3 tools/medreseler/kaynak/envar-serh.py $k; done` → hata 0 olmalı (metin farkı, hareke, âyet, dipnot sayfası, renk denetlenir).
+5. PDF: `CHROME=/opt/pw-browsers/chromium python3 tools/medreseler/kaynak/envar-pdf.py envar` (pip: playwright pikepdf pymupdf; /tmp/amiri'de @fontsource/amiri).
+6. Site denemesi/yayın: `envar-site.py` + `kayit.py`. Denemeden sonra medreseler.js, medreseler-veri.js, calismalar.js geri alınır; yayına kadar kaydedilmez.
+
+## Kaynaklar (depo dışında, `/home/user/envar-kaynak/`)
+Kap silinirse `kaynak/envar-arac/indir.py` ve `kaynak.py` ile yeniden kurulur (ortam: `el-mihrab`). `fark.txt`: Şâmile ile Ebü'l-Hâc neşrinin 1479 farkı. Tereddütte üç muhakkikli neşrin sayfa resmi: `uc/*.pdf` (PDF sayfası = basılı sayfa).
+
+## Biçim kararları
+- Menâr'ın sözü metinde ( ), tercümede { }. «» yalnız hadis içindir; Arapça kelime anılırken metin satırında tırnak konmaz.
+- Terimler `envar-terim.txt`'de.
+
+## Notlar (rapora girecek)
+- Ünite 1: metindeki “sana kötülük edene iyilik et” cümlesi Müsned'deki Ukbe rivayetinde yok; aranan kitaplarda bulunamadı.
