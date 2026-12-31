@@ -3,6 +3,7 @@ envar-plan.txt: `cilt/sayfa | ünitenin ilk kelimeleri | Türkçe başlık`. env
 import re,os
 K=os.environ.get('KAY','/home/user/envar-kaynak')+'/';C='tools/medreseler/kaynak/envar'
 s=open(K+'nur-ham.txt',encoding='utf8').read();s=re.sub(r'_{5,}[^⟦]*','\n',s)   # Şâmile'nin sayfa altı notları
+s=re.sub(r'(?<=[}﴾»]) ?\(\d+\)','',s)   # Şâmile'nin not numaraları
 s=s.replace('{','﴿').replace('}','﴾').replace('ک','ك').replace('ی','ي').replace('ھ','ه');HR='[\u0610-\u061a\u064b-\u065f\u0670\u0640]*'
 def kal(e):
     e=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',e);return re.compile('(?<![\u0621-\u0652])'+''.join(r'(?:[\s:،؛.\-()«»]|⟦[^⟧]*⟧)+' if c==' ' else ('[اأإآٱ]' if c in 'اأإآٱ' else re.escape(c))+HR for c in e)+'(?![\u0621-\u064a])')
