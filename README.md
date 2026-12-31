@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## İlmü usûli’l-fıkh (Hallâf): yayında (31 Aralık 2026, sw v1276)
+- Abdülvehhâb Hallâf’ın İlmü usûli’l-fıkh’ı: 77 ünite, 1658 dipnot, tek ciltte PDF (1122 sayfa). Metnin tamamı (58.323 kelime) harekeli ve tercümelidir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=93`, `medreseler.js?v=83`.
+- Soru ve özet yalnız ilk 27 ünitededir (sahibinin kararı): `medreseler.js` içindeki `SORULU` öteki ünitelerde “Sına” adımını kaldırır.
+- Kalan (sahibinin sözüyle sonraya bırakıldı): mukaddime, PDF sayfalarına ve telefon ekranlarına tek tek bakmak. Metni `kaynak/hallaf-*` kurar; PDF’i `tools/medreseler/hallaf-pdf.py` üretir.
+
 ## Meşâriku’l-envâr (Sâgānî): kitap tamam (30 Aralık 2026, sw v1266)
 - Radıyyüddîn es-Sâgānî’nin Meşâriku’l-envâri’n-nebeviyye’si (Buhârî ve Müslim’den seçme hadisler): on iki bâb, 150 ünite, 2269 hadis, 7532 dipnot, tek ciltte PDF (1628 sayfa). Tahkik ve tercüme bizim çalışmamızdır. Şerh yalnız gereken 1891 hadistedir. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=87`, `medreseler.js?v=76`.
 - Bu kitapta soru, temrin ve kelime listesi yoktur (sahibinin kararı): `medreseler.js` içindeki `SORUSUZ` kümesi “Alıştır” ve “Sına” adımlarını kaldırır, “Oku” ve “Ezber” kalır. Ayarları `tools/medreseler/kaynak/mesarik-site.py` işledi.
@@ -507,4 +512,4 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 - **`#/calismalar`** (`medrese.js` > `CALISMALAR`): yalnız Medrese'de hazırlanan 17 kitap (12 çalışma kitabı + 5 geniş şerhli), raf raf kitap kapağı olarak. Yeni kitap hazırlanınca bir satır eklenir: `[adres, ad, Arapça ad, ünite sayısı]`.
 - **Uzun kitaplar parça parça çizilir** (`tembelBolum`, `tbYer`, `bolumeGit`): ilk bölüm hemen, ötekiler ekrana yaklaşınca. 6 kat yavaşlatılmış işlemcide İzhâr 2326 → 158 ms, Kâfiye 1085 → 80 ms.
 - **Geri:** `geriGit` geçmişte gerçekten geri döner, `YERI` ekranların kaldığı yeri hatırlar. Gece temasında iç ekranların zemini ve başlık yazısı düzeltildi.
-- **Bidâyetü'l-müctehid (31 Aralık 2026):** kitap tamam (sw v1273): 117 ünite (1. ünite İbn Rüşd'ün mukaddimesi), PDF 5 cilt, 3761 sayfa (`CLT.bidaye`, `data/medreseler/pdf/bidaye-1..5.pdf`; üretimi `tools/medreseler/kaynak/bidaye-pdf.py`). Çalışma kaydı `tools/medreseler/serh/DEVAM-BIDAYE.md`'dedir. Sahibinin sözüyle Fıkıh bölümü ilk hâline döndürüldü (sw v1270); kitap bitince bakılacak. `fikih-ders.js`, `fikih-ders.css`, `data/fikih/ders/` yüklenmez.
+- **Bidâyetü'l-müctehid (31 Aralık 2026):** kitap tamam (sw v1273), baştan sona ikinci kez okundu (sw v1275), 13. dosyadan sonraki bütün ünitelerin şerhi genişletildi (sw v1277): 117 ünite (1. ünite İbn Rüşd'ün mukaddimesi), PDF 5 cilt, 4002 sayfa (`CLT.bidaye`, `data/medreseler/pdf/bidaye-1..5.pdf`; üretimi `tools/medreseler/kaynak/bidaye-pdf.py`). Çalışma kaydı `tools/medreseler/serh/DEVAM-BIDAYE.md`'dedir. Sahibinin sözüyle Fıkıh bölümü ilk hâline döndürüldü (sw v1270); kitap bitince bakılacak. `fikih-ders.js`, `fikih-ders.css`, `data/fikih/ders/` yüklenmez.

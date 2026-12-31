@@ -7,6 +7,18 @@ def nz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[Ø
 @functools.lru_cache(None)
 def ham(k):
     S={}
+    if k=='fet':   # depodaki metin: @@cilt/sayfa
+        for i in (1,2,3):
+            for q in re.split(r'(?m)^@@',open(f'{B}fethbab/metin-{i}.txt',encoding='utf8').read())[1:]:
+                a,_,t=q.partition('\n');S[tuple(map(int,a.split('/')))]=t.strip()
+        return S
+    if k=='iht':   # depodaki metin: # s cilt/sayfa
+        for i in range(1,6):
+            a=(i,1)
+            for l in open(f'{B}ihtiyar-metin/{i}.txt',encoding='utf8'):
+                if l[:4]=='# s ':a=tuple(map(int,l[4:].strip().split('/')))
+                elif l[0]!='#':S[a]=(S.get(a,'')+'\n'+l).strip()
+        return S
     for l in json.load(open(f'{D}b{NO[k]}.json',encoding='utf8')):
         a=(int(l['c'] or 1) if str(l['c'] or 1).isdigit() else 0,int(l['s'] or l['p']));S[a]=(S.get(a,'')+'\n'+'\n'.join(l['par'])+('\nâ€– '+l['dn'] if l.get('dn') else '')).strip()
     return S
