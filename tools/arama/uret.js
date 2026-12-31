@@ -35,7 +35,7 @@ function sayfa({yol,baslik,tanim,govde,ld,kok}){const url=SITE+'/'+yol;tanim=kes
 <style>${CSS}</style></head><body>
 <header><div class="kap"><img src="${kok}icon-192.png" alt="" width="38" height="38"><a href="${kok}tanitim">el-Mihrâb</a><a href="${kok}dersler">Bütün dersler</a></div></header>
 <main class="kap">${govde.replace(/(<a class="btn"[^]*?<\/a>)/,"$1"+IND)}${govde.includes('class="btn"')?'':IND}</main>
-<footer><div class="kap"><a href="${kok}tanitim">el-Mihrâb nedir?</a> · <a href="${kok}indir">Uygulamayı indir</a> · <a href="${kok}dersler">Bütün dersler ve kitaplar</a><br>© el-Mihrâb · Hakları mahfuzdur. Okumak herkese serbesttir; izinsiz basılamaz, çoğaltılamaz, satılamaz, başka uygulamaya veya siteye konulamaz, yapay zekâ ile taranamaz.</div></footer>
+<footer><div class="kap"><a href="${kok}tanitim">el-Mihrâb nedir?</a> · <a href="${kok}indir">Uygulamayı indir</a> · <a href="${kok}dersler">Bütün dersler ve kitaplar</a><br>© el-Mihrâb · Hakları mahfuzdur. Okumak herkese serbesttir; izinsiz basılamaz, çoğaltılamaz, satılamaz, başka uygulamaya veya siteye konulamaz.</div></footer>
 <script src="${kok}indir.js?v=2" defer></script></body></html>
 `}
 const YOL=[],yayinci={'@type':'Organization',name:'el-Mihrâb',url:SITE};
@@ -76,5 +76,5 @@ yaz({yol:'dersler',kok:'',baslik:'Medrese kitapları, Arapça, Farsça, İngiliz
 const G=fs.readdirSync('.').filter(f=>f.endsWith('.html')&&f!=='dersler.html').filter(f=>{const s=fs.readFileSync(f,'utf8');return s.includes('rel="canonical"')&&!/name="robots" content="noindex/.test(s)}).map(f=>f.slice(0,-5));
 const hep=['tanitim','dersler',...G.filter(x=>x!=='tanitim'),...YOL.filter(y=>y!=='dersler')];
 fs.writeFileSync('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${hep.map(y=>`<url><loc>${SITE}/${y}</loc></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync('robots.txt',`# © el-Mihrâb. Hakları mahfuzdur. Yazılı izin olmadan yapay zekâ eğitimi ve taraması için kullanılamaz.\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: anthropic-ai\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: FacebookBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Amazonbot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: DeepSeekBot\nUser-agent: MistralAI-User\nUser-agent: AI2Bot\nUser-agent: Diffbot\nUser-agent: Omgilibot\nUser-agent: ImagesiftBot\nUser-agent: Timpibot\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: *\nContent-Signal: search=yes, ai-input=no, ai-train=no\nDisallow: /api/\nDisallow: /yonetim\n\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.writeFileSync('robots.txt',`User-agent: *\nDisallow: /api/\nDisallow: /yonetim\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(YOL.length,'sayfa,',hep.length,'adres');
