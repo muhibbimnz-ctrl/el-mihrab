@@ -20,6 +20,9 @@ Kap silinirse `kaynak/envar-arac/indir.py` ve `kaynak.py` ile yeniden kurulur (o
 
 ## Biçim kararları
 - Menâr'ın sözü metinde ( ), tercümede { }. «» yalnız hadis içindir; Arapça kelime anılırken metin satırında tırnak konmaz.
+- Sahibinin sözü (31 Aralık 2026): “Menarda rumuzlar olacak. Şerh tercüme yazılmasın.” → Menâr'da yalnız ص ت ش rumuzları durur, adları (Metin, Tercüme, Şerh) yazılmaz; açıklama satırı `envar-site.py` ile kaldırılır.
+- Sahibinin sözü (31 Aralık 2026): “Uyuyorum bitene kadar yaz. Menar dikkat et açıklama olsun dipnotlar olsun güzel olsun eksik tutma. Komutları baştan sona takip et.” → Menâr'da her öbeğin izahı ve dipnotu olur (Keşfü'l-esrâr'dan).
+- Hadis aramak: `python3 tools/medreseler/kaynak/envar-hadis.py "ibare"`.
 - Terimler `envar-terim.txt`'de.
 
 ## Notlar (rapora girecek)

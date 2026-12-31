@@ -73,7 +73,7 @@ def denetle(u,P):
 F=sorted([f for f in glob.glob(KL+'[0-9]*.txt') if os.path.basename(f)!='00.txt'],key=lambda f:int(os.path.basename(f)[:-4]));T={};dip=0
 for f in F:
     u=os.path.basename(f)[:-4];L=[l.rstrip() for l in open(f,encoding='utf8') if l.strip()];bas=[];B=[];son=[]
-    L2=L;L=[];NN={};ml=''
+    L2=L;L=[];NN={};ml='';SON={}
     for l in L2:
         if l[:4]=='bs: ':NN={}
         ek=[]
@@ -100,12 +100,14 @@ for f in F:
                 x=[y.strip() for y in l[2:].split('|')]
                 if len(x)<2:sys.exit(f'{u}: {l}')
                 N[x[0]]=(x[1],x[2] if len(x)>2 else '')
+        SON.update(N)
         b=[l for l in b if l[:2]!='N ']
         for l in b:
             if not re.match(r'(bs|p|t|k|ms|dk|tb|hd): |\|',l):sys.exit(f'{u} satır: {l[:80]}')
             if re.match('(k|kd|dk): ',l) and not l.startswith('dk: —') and '[[' not in l:print('DİPNOTSUZ',u,l[:70]);ER+=1
         sira=[l for z in('k: ','mh: ','ms: ','kd: ','dk: ') for l in b if l.startswith(z)];b=[l for l in b if not re.match('(k|mh|ms|kd|dk): ',l)];i=max(j for j,l in enumerate(b) if l[:3]=='t: ')+1;b=b[:i]+sira+b[i:];m={}
         def gg(x):
+            if x[1] not in N and x[1] in SON:N[x[1]]=SON[x[1]]   # aynı ünitede daha önce açıklanmış dipnot yeniden yazılmaz
             if x[1] not in N:print('NOTU YOK',u,b[0][:40],x[1]);N[x[1]]=('?','')
             m.setdefault(x[1],len(m)+1);return '[^%d]'%m[x[1]]
         b=[l for l in b if l!='bs: ·']

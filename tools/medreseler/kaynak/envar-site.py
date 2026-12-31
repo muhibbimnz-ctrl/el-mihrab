@@ -8,7 +8,8 @@ d("'mesarik','bidaye']),SORUSUZ=new Set(['mesarik','bidaye']),TEKADIM=k=>!!TEF[k
 d("'mesarik','bidaye']),RMZ=","'mesarik','bidaye','envar','menar']),RMZ=")
 d("'cem','isarat']);","'cem','isarat','envar']);")
 s=s.replace("['cem','isarat'].includes(k)","['cem','isarat','envar'].includes(k)")
-d("x=>k==='mesarik'||k==='bidaye'?[","x=>k==='envar'?[RMZ.m,RMZ.t,RMZ.s,RMZ.ms,RMZ.dk,RMZ.hd,RMZ.ky].includes(x):k==='menar'?[RMZ.m,RMZ.t,RMZ.s,RMZ.dk,RMZ.ky].includes(x):k==='mesarik'||k==='bidaye'?[")
+d("x=>k==='mesarik'||k==='bidaye'?[","x=>k==='envar'?[RMZ.m,RMZ.t,RMZ.s,RMZ.ms,RMZ.dk,RMZ.hd,RMZ.ky].includes(x):k==='mesarik'||k==='bidaye'?[")
 d("p.k==='bidaye'?'':', sonra ezberle'","YALNIZOKU.has(p.k)?'':', sonra ezberle'")
 d("(p[1]==='bidaye'?'wsae'","(YALNIZOKU.has(p[1])?'wsae'")
+d('${RZ?`<p class="rza">','${RZ&&k!==\'menar\'?`<p class="rza">')   # sahibinin sözü: Menâr'da yalnız rumuzlar; Metin, Tercüme, Şerh adları yazılmaz
 open(f,'w',encoding='utf8').write(s)
