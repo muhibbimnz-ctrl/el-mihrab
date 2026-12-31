@@ -197,6 +197,8 @@ const TAM=new Set,bolu=(t,k)=>!!window.BOLUK&&(BOLUK[t]||[]).includes(k)&&!(D.in
 const tamAl=(t,k)=>al(yl2(t,k)).then(A=>{TAM.add(k+t);return A}),dilim=async(t,k,ek,sec)=>{if(bolu(t,k))try{return await al(yl2(t,k)+'/'+ek)}catch(x){}return sec(await tamAl(t,k))};
 const ozet=(z,i)=>({t:z.t,gr:z.gr,a:z.a,b:z.b,w:(z.o||[]).reduce((n,o)=>n+(o.w||[]).length,0),s:(z.s||[]).length,...(i?{}:{pr:z.pr,tn:z.tn,kg:z.kg})});
 const serhL=k=>dilim('serh',k,'_l',A=>A.map(ozet)),serhU=(k,n)=>dilim('serh',k,'u'+n,A=>A[n]),metinL=k=>dilim('metin',k,'_l',A=>A);
+/* Alıştırma: yanlış şıklar için bütün kitap değil, ünitenin kendisi ile en yakın beş ünite iner (büyük kitapta 9 MB çözmek telefonu donduruyordu) */
+const yakin=async(k,n)=>{if(!bolu('serh',k))return tamAl('serh',k);const L=[n],A=[];for(let d=1;L.length<6&&d<OKU[k];d++)for(const i of[n-d,n+d])if(i>=0&&i<OKU[k])L.push(i);await Promise.all(L.map(async i=>{A[i]=await serhU(k,i)}));return A};
 const parca=(k,n)=>dilim('metin',k,'u'+n,async A=>{const c=A[n][1];return Array.isArray(c)?c:(await al(k+'-'+c))[n]});
 /* ön hazırlık: parmak düğmeye değince ya da sıradaki ünite için parça önceden iner */
 const isit=(k,n,mod)=>{if(!OKU[k])return;const L=n==null?(SERH[k]?[serhL(k)]:[]):TEF[k]?(n>=0&&n<OKU[k]?[al(`../serh/${k}/${n}`)]:[]):n>=0&&n<OKU[k]?[metinL(k),parca(k,n),...(SERH[k]?[serhL(k),...(mod==='e'?[]:[serhU(k,n)])]:[])]:[];L.forEach(x=>x.catch(()=>{}))};
@@ -233,7 +235,7 @@ async function okuyucu(mod,k,n){if(!OKU[k])return kitap(k);if(TEF[k])mod='o';n=M
  const metin=ek=>`<article class="mt ar" lang="${dil(k)}" style="--pt:${D.pt}px"><h2>${e(A[n][0])}</h2>${bicim(p)}</article>${ek||''}`;
  arka(k);setTimeout(()=>{if(location.hash===h0)isit(k,n+1,'o')},400);
  if(ZT)return(ZT.sf?memCiz:tefCiz)(k,n,p,ZT);
- if(SERH[k]&&mod!=='e'){if(mod==='a')$('ic').innerHTML='<p class="nt" role="status">Alıştırmalar hazırlanıyor…</p>';let Z;try{Z=await(mod==='a'?tamAl('serh',k):serhU(k,n))}catch(x){Z=null}if(location.hash!==h0)return;if(Z){if(mod==='o')sagCiz(k,n,Z);mod==='o'?serhCiz(k,n,p,Z):mod==='w'?kartlar(k,n,Z):mod==='a'?alistir(k,n,Z):serhSina(k,n,Z);return}}
+ if(SERH[k]&&mod!=='e'){if(mod==='a')$('ic').innerHTML='<p class="nt" role="status">Alıştırmalar hazırlanıyor…</p>';let Z;try{Z=await(mod==='a'?yakin(k,n):serhU(k,n))}catch(x){Z=null}if(location.hash!==h0)return;if(Z){if(mod==='o')sagCiz(k,n,Z);mod==='o'?serhCiz(k,n,p,Z):mod==='w'?kartlar(k,n,Z):mod==='a'?alistir(k,n,Z):serhSina(k,n,Z);return}}
  if(mod==='o'){$('ic').innerHTML=metin(`<p class="nt">${ACIK[k]?ACIK[k]+'. ':''}Metin OpenITI açık arşivinden alındı; çoğu harekesizdir ve yazım hatası olabilir.</p>`);isaretle(k,n);kelimeBag(k,n,p)}
  else if(mod==='e'&&metinsiz(k,n))$('ic').innerHTML='<div class="bh">Bu ünite tekrar ve denemedir; ezberlenecek yeni metin yoktur.</div>';
  else if(mod==='e'){const ciz=()=>{$('ic').innerHTML=`<div class="md d4" role="group" aria-label="Ne kadarı gizlensin">${[25,50,75,100].map(x=>`<button data-g="${x}" class="${x===gizle?'on':''}">%${x}</button>`).join('')}</div><p class="nt">Gizli kelimeyi içinden söyle, sonra dokunup kontrol et.</p>${metin()}`;let i=0;q('.mt u',u=>{let z=7;for(const c of u.textContent)z=(z*31+c.charCodeAt(0))%997;if((z+i++*37)%100<gizle)u.classList.add('gz');u.onclick=()=>u.classList.toggle('gz')});q('[data-g]',b=>b.onclick=()=>{gizle=+b.dataset.g;ciz()})};ciz()}
