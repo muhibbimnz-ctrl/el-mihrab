@@ -12,6 +12,7 @@ ET=[[x for x in u if x] for i in range(99) for u in (json.load(open(f'data/medre
 js=open('medreseler.js',encoding='utf8').read()
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(re.findall(r"(\w+):'([^']*)'",re.search(r'const HDA=\{(.*?)\}',js)[1]))
 MUK=json.loads(re.search(r'const MUKADDIME=(\[.*?\]);\n',js)[1])
+GK=re.search(r"GIZLIKEL=new Set\('([^']*)'",js)[1].split()   # kelime listesi gösterilmeyen kitaplar
 RZ=k in re.search(r"RUMUZLU=new Set\(\[(.*?)\]",js)[1].replace("'",'').split(',');RM=dict((a,(b,c)) for a,b,c in re.findall(r"(\w+):\['([^']*)','([^']*)'\]",re.search(r'RMZ=\{(.*?)\}',js)[1]))
 ad_=lambda c,b:f'<bdi class="ar rz">{RM[c][0]}</bdi>' if RZ else b
 SIK=k in('ihtiyar','minhactalib')   # sıkı dizgi: metin ile tercümesi aynı sayfada
@@ -116,7 +117,7 @@ for i,z in enumerate(Z):
             for ci,o_ in enumerate(C):
                 if ci:o_={**o_,'h':None,'n':[]}
                 h.append(cif(o_,not ci))
-        if o.get('w'):h.append('<div class="rk">'*RZ+ETI('k','Kelimeler')+'<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>'+'</div>'*RZ)
+        if o.get('w') and k not in GK:h.append('<div class="rk">'*RZ+ETI('k','Kelimeler')+'<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>'+'</div>'*RZ)
         if 'k' in o:h+=['<div class="rk">'*RZ]+([] if k=='erbain' and o.get('sh') else [ETI('s','Şerh')])+[f'<p>{yz(x)}</p>' for x in o['k'] if not(o.get('kd') and x.startswith('**İzah:**') and k in('bulug','erbain'))]+['</div>'*RZ]
         if ET:h.append(tekek(o))
         for t,b in((() if ET else (('mh','el-Mihrâb’ın izahı'),('ms','Misal'),('kd','Kaide ve istisna'),))+(('dk','Dikkat et'),)):

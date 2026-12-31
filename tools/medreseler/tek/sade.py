@@ -5,6 +5,7 @@ Kullanım (depo kökünden): python3 tools/medreseler/tek/sade.py [kitap…]    
             Çıkan etkinliğin yerine null konur: sıra numarası, dolayısıyla talebenin eski puanı değişmez
  Temrin   : ünitede en çok 3
  Hocaya sor (kt) kutuları kalkar: “kaynaklardan kontrol edilmeli” notları okura gösterilmez (kullanıcı kararı); hepsi data/kitap/serh ve git geçmişinde durur
+ --dil <kitap…> : öteki kitaplarda yalnız dil düzeltmesi uygulanır (serh.py kitabı yeniden yazınca bir daha çalıştırılır)
  Dil      : tek/dil-<kitap>.txt içindeki “eski ⇒ yeni” satırları uygulanır"""
 import json,re,sys,os,glob
 KIT='emsile bina maksud izzi avamil birgivi acur izhar kafiye katr zuruf kavirab hnahv nmir serhmie munsaib mizan penc siga sarfmir'.split()
@@ -93,5 +94,18 @@ def kitap(k):
     for e,no in Y[:3]:print(f'  {no} bulunamadı: {e[:70]}')
     if len(Y)>3:print(f'  … bulunamayan toplam {len(Y)} satır (kalkan notlara ait olanlar ikinci çalıştırmada bulunmaz)')
     print(f"{k}: soru {a[0]}→{sum(len(z['s']) for z in Z)} · etkinlik {a[1]}→{b} · temrin {a[2]}→{sum(len(z['al']) for z in Z)}")
+def yalnizdil(k):
+    """öteki geniş şerhli kitaplar: yalnız dil-<kitap>*.txt uygulanır, soru ve alıştırmaya dokunulmaz; yenisi ∅ olan parça kalkar, boş kalan paragraf düşer"""
+    DL=[(a,'' if b=='∅' else b,no) for a,b,no in dil(k)];S=set();y=f'data/medreseler/serh/{k}.json';Z=degis(json.load(open(y,encoding='utf8')),DL,S)
+    for z in Z:
+        for o in [z]+z['o']:
+            for a in('g','oz','n','k','mh','ms','kd','dk'):
+                if a in o:
+                    o[a]=[re.sub(' {2,}',' ',x).strip() if isinstance(x,str) else x for x in o[a]];o[a]=[x for x in o[a] if x!='']
+                    if not o[a] and a in('n','mh','ms','kd','dk'):del o[a]
+    open(y,'w',encoding='utf8').write(json.dumps(Z,ensure_ascii=False,separators=(',',':')));print(k,'dil satırı',len(DL),'bulunamayan',[no for a,b,no in DL if no not in S][:5])
 if __name__=='__main__':
+    if sys.argv[1:2]==['--dil']:
+        for k in sys.argv[2:]:yalnizdil(k)
+        sys.exit()
     for k in sys.argv[1:] or KIT:kitap(k)
