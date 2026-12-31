@@ -4,7 +4,7 @@ Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
 
 ## Durum (31 Aralık 2026)
 - Plan: `../kaynak/cevhere-plan.md` (63 ünite, 144 beyit).
-- Biten: 1.–14. ünite, üç kitapta. Hata 0, metin farkı 0.
+- Biten: 1.–15. ünite, üç kitapta. Hata 0, metin farkı 0.
 - Sahibi 1. üniteyi gördü, “Devam et” dedi. Üç kitap bitene kadar sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
 - Yalnız biten ünitelerin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
 - Mukaddimeler en son. `00.txt` şimdilik geçicidir.
@@ -19,4 +19,4 @@ Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
 
 ## Kaynaklar
 Taramalar depoda değil, `/home/user/cevhere-kaynak` altındadır; oturum kapanırsa silinir. `cevhere-indir.py` ve `cevhere-pk.py` ile yeniden kurulur; kısaltma ve archive.org kimlikleri `cevhere-indir.py` içindedir. Rumuzlar: `cevhere-rumuz.json`. Metin notları: `cevhere-notlar.txt`. Terimler: `cevhere-terim.txt`.
-Basılı sayfa ile PDF sayfası farkı: hid +8, sen +21, uch +5, tuh13 −1; em56 ve mel aynı, til +1 (basılı = PDF + 1).
+Basılı sayfa ile PDF sayfası farkı: hid değişir (cevhere-pk.py içindeki HID), em2 −1, sen +21, uch +5, tuh13 −1; em56 ve mel aynı, til +1 (basılı = PDF + 1).
