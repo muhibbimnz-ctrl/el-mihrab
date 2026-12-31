@@ -49,7 +49,7 @@ def etkinlik(L,Z):
         elif x['tip'] in('sec','bosluk','acik') and len(x['maddeler'])>MAD:x={**x,'maddeler':x['maddeler'][:MAD]}
         R.append(x)
     return R
-muz=lambda v:re.sub(r'\b([Mm])uzâri(?![‘’\'])',r'\1uzâri‘',v)
+muz=lambda v:re.sub(r'\b([Mm])erfû\b(?![‘’\'])',r'\1erfû‘',re.sub(r'\b([Mm])uzâri(?![‘’\'])',r'\1uzâri‘',v))
 def dil(k):
     """tek/dil-<kitap>.txt: her satır “eski ⇒ yeni”; metnin içindeki Türkçe cümle düzeltmesi. Daha önce uygulanmışsa atlanır, hiç bulunamazsa söylenir"""
     L=[]
@@ -61,7 +61,7 @@ def dil(k):
     return L
 def degis(v,L,S):
     if isinstance(v,str):
-        v=muz(v)   # bu kelime bütün kitaplarda bir yazılır
+        v=muz(v)   # muzâri‘ ile merfû‘ bütün kitaplarda bir yazılır
         for a,b,no in L:
             if b in v and a in b:S.add(no);continue
             if a in v:v=v.replace(a,b);S.add(no)
