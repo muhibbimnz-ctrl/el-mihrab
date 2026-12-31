@@ -4,7 +4,7 @@ Komutun tamamı: `KOMUT-CEVHERE.md`. Dal: `claude/sira-cevhere`.
 
 ## Durum (31 Aralık 2026)
 - Plan: `../kaynak/cevhere-plan.md` (63 ünite, 144 beyit).
-- Biten: 1.–51. ünite, üç kitapta. Hata 0, metin farkı 0.
+- Biten: 1.–52. ünite, üç kitapta. Hata 0, metin farkı 0.
 - Sahibi 1. üniteyi gördü, “Devam et” dedi. Üç kitap bitene kadar sürer; her konuda sıra Cevhere, İthâf, Tuhfe.
 - Yalnız biten ünitelerin düz Arapça metni hazırdır (`cevhere.txt`, `ithafmurid.txt`, `tuhfemurid.txt`); `cevhere-beyit.txt` 144 beytin hepsidir. Sonraki ünitelerin şerh metni ünite sırası gelince asıl baskıdan çıkarılıp karşılaştırılır.
 - Mukaddimeler en son. `00.txt` şimdilik geçicidir.
