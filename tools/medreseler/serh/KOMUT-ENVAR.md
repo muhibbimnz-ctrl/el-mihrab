@@ -94,4 +94,9 @@ Sahibinin sözü: “Dostum şöyle yapacağız menarı da işin içinde çıkar
 - İki kitap çıkar: Nûru'l-envâr (`envar`) ve Menârü'l-envâr. Menâr, Nûru'l-envâr'ın içinde iki renkle durur; ayrıca kendi başına bir kitap olarak da yazılır.
 - İkisi beraber yazılır: biri bitince öbürüne geçilmez, konu konu birlikte yürür.
 - §7'deki “başka kitaba dokunulmaz” kuralı Menâr'ın kendisi için geçerli değildir; öbür kitaplar için aynen durur.
-- Bu maddenin ayrıntıları (Menâr'ın izahı, metnin esası, yayını) sahibine sorulmuştur; cevabı gelince buraya yazılır. Cevap gelmeden bu hususta karar verilmez.
+- **İzah:** Menâr'da izah kısadır ve Nesefî'nin kendi şerhi Keşfü'l-esrâr'dan alınır. Geniş izah Nûru'l-envâr'da kalır; iki kitap birbirini tekrar etmez.
+- **Metin:** Molla Cîven'in şerh ettiği Menâr metni esastır. Keşfü'l-esrâr'daki metinle karşılaştırılır; mânâyı değiştiren fark dipnotta gösterilir. Metin bir kere tahkik edilir, iki kitapta da o kullanılır.
+- **Tercüme:** Menâr'ın tercümesi kendi başına tam cümlelerle kurulur; terimler iki kitapta aynıdır.
+- **Sıra:** her konuda önce Menâr, sonra aynı konunun Nûru'l-envâr'ı. Sitedeki `menar` kaydı kullanılır, yenisi açılmaz.
+- **Yayın:** ikisi de bitince, aynı gün.
+- Bu üç karar sahibine soruldu, “Üçü de dediğin gibi” dedi. §1 yerine geçen sözü: “İlk üniteyi yap bana gönder bu arada yazmaya devam et.” 1. ünite gösterilir, “devam” beklenmez.
