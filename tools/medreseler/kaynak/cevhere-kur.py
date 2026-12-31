@@ -33,6 +33,7 @@ def isk(s):
     s=re.sub('^(\u0671ل[\u064b-\u0652]*)(?=\u0640?\u0670ت)',r'\1ل',s)  # ٱلَّـٰتِى = اللاتي
     s=re.sub('([ى\u06cc][\u064b-\u0652]*)\u06e6',r'\1ي',s)  # يُحْىِۦ = يحيي
     s=re.sub('\u0653\u0624[\u064b-\u0652]*\u0627\u06df','',s)  # جزَٰٓؤُا۟ = جزاءُ
+    s=s.replace('\u064a\u0651\u0650\u0640\u0654','\u064a\u064a')  # سَيِّـَٔات = سيئات
     s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
 def ayet(u,p,t):
     global ER
