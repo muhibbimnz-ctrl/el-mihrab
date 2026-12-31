@@ -51,11 +51,12 @@ def etkinlik(L,Z):
     return R
 def dil(k):
     """tek/dil-<kitap>.txt: her satır “eski ⇒ yeni”; metnin içindeki Türkçe cümle düzeltmesi. Daha önce uygulanmışsa atlanır, hiç bulunamazsa söylenir"""
-    y=f'tools/medreseler/tek/dil-{k}.txt';L=[]
-    for no,l in enumerate(open(y,encoding='utf8') if os.path.exists(y) else [],1):
-        l=l.rstrip('\n')
-        if not l.strip() or l[0]=='#':continue
-        p=l.split(' ⇒ ');assert len(p)==2 and p[0]!=p[1],f'{y}:{no}: “eski ⇒ yeni” ister';L.append((*p,no))
+    L=[]
+    for y in sorted(glob.glob(f'tools/medreseler/tek/dil-{k}.txt')+glob.glob(f'tools/medreseler/tek/dil-{k}-[0-9].txt')):   # büyük kitap parça parça: dil-<kitap>-1.txt …
+        for no,l in enumerate(open(y,encoding='utf8'),1):
+            l=l.rstrip('\n')
+            if not l.strip() or l[0]=='#':continue
+            p=l.split(' ⇒ ');assert len(p)==2 and p[0]!=p[1],f'{y}:{no}: “eski ⇒ yeni” ister';L.append((*p,f'{os.path.basename(y)}:{no}'))
     return L
 def degis(v,L,S):
     if isinstance(v,str):
@@ -77,9 +78,13 @@ def kitap(k):
     for z in Z:
         z['s']=sorular(z['s']);z['al']=z['al'][:TEM]
         for o in z['o']:o.pop('w',None)
+    if re.search('boşluk doldurma',Z[0].get('kg','')):   # “Kitap hakkında” yazısı kalkan alıştırmaları saymasın
+        C=re.split(r'(?<=\.) (?=[A-ZÇĞİÖŞÜ])',Z[0]['kg']);i=[bool(re.search('boşluk doldurma',c)) for c in C].index(True)
+        if k=='emsile':C.insert(0,'Emsile’nin her bölümü ayrı bir ünitedir.');i+=1
+        C[i]='Her ünitede metin, tercüme ve şerhten sonra birkaç alıştırma ve en çok beş soru bulunur.';Z[0]['kg']=' '.join(C)
     Z=degis(Z,DL,S);yaz(y,Z)
-    for a,b,no in DL:
-        if no not in S:print(f'  dil-{k}.txt:{no} bulunamadı: {a[:70]}')
+    for e,_,no in DL:
+        if no not in S:print(f'  {no} bulunamadı: {e[:70]}')
     print(f"{k}: soru {a[0]}→{sum(len(z['s']) for z in Z)} · etkinlik {a[1]}→{b} · temrin {a[2]}→{sum(len(z['al']) for z in Z)}")
 if __name__=='__main__':
     for k in sys.argv[1:] or KIT:kitap(k)
