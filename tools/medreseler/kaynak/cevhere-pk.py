@@ -6,7 +6,8 @@ import ocr
 s=importlib.util.spec_from_file_location('a',H+'/cevhere-ara.py');A=importlib.util.module_from_spec(s);s.loader.exec_module(A)
 # anahtar: (cilt sayısı, basılı − PDF farkı)
 HID=lambda n:n+(0 if n<7 else 8 if n<38 else 9 if n<181 else 10 if n<282 else 11 if n<453 else 12)   # Hidâye'de basılı sayfa: boş sayfalar atlandığı için fark değişir
-F={'emt':(1,-1),'em2':(1,-1),'em56':(1,0),'ithm':(1,0),'hid':(1,HID),'mel':(1,0),'sen':(1,21),'uch':(1,5),'tuh13':(1,-1),'tuh63':(1,0)}
+UCH=lambda n:n+(5 if n<255 else 6)   # Üchûrî baskısında basılı 260 boştur, taramada yoktur
+F={'emt':(1,-1),'em2':(1,-1),'em56':(1,0),'ithm':(1,0),'hid':(1,HID),'mel':(1,0),'sen':(1,21),'uch':(1,UCH),'tuh13':(1,-1),'tuh63':(1,0)}
 os.makedirs(R+'/pk',exist_ok=True)
 def yaz(k,D):
     pickle.dump(D,open(f'{R}/pk/{k}.ham.pkl','wb'));pickle.dump({a:A.nz(b) for a,b in D.items()},open(f'{R}/pk/{k}.pkl','wb'));print(k,len(D))
