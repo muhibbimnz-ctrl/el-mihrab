@@ -26,7 +26,9 @@ def dip(q,yer):
         if an not in OK:
             if HD.nz(ib) and HD.nz(ib) in HD.yuk(m[1]).get(m[2],''):OK.add(an)
             else:HATA.append(f'{yer} HADİS İBARESİ YOK {q}')
-        ks=f'{HAD[m[1]]} {m[2]}';return f'{soz.strip()} ({ks})' if at else ks
+        ks=f'{HAD[m[1]]} {m[2]}'
+        if m[1]=='muslim':return soz.strip()   # sitedeki numara yaygın baskınınki değil: yalnız kitabı yazılır
+        return f'{soz.strip()} ({ks})' if at else ks
     m=re.match(r'(\w+) (\d+)/(\d+)$',r)
     if not m or m[1] not in AR.AD:HATA.append(f'{yer} KAYNAK? {q}');return '?'
     k,a,b=m[1],int(m[2]),int(m[3]);an=f'{k} {a}/{b}|{nz(ib)}'
@@ -42,7 +44,7 @@ def dip(q,yer):
             else:OK.add(an)
     ks=f'{AR.AD[k]}, '+(f's. {b}' if k in AR.TEK else f'{a}/{b}')
     return f'{soz.strip()} ({ks})' if at else ks
-HAD={'bukhari':'Buhârî','muslim':'Müslim','abudawud':'Ebû Dâvûd','tirmidhi':'Tirmizî','nasai':'Nesâî','ibnmajah':'İbn Mâce'}
+HAD={'bukhari':'Buhârî','muslim':'Müslim','abudawud':'Ebû Dâvûd','tirmidhi':'Tirmizî','nasai':'Nesâî','ibnmajah':'İbn Mâce','mustedrek':'Hâkim','malik':'Muvatta’'}
 HF={}
 def hafs(s):
     if s not in HF:HF[s]={z['n'] for z in json.load(open(f'data/q/quran-uthmani/{s}.json',encoding='utf-8-sig'))['a']}
@@ -179,7 +181,7 @@ if __name__=='__main__':
                 if i<len(m['p']):
                     ar=len(m['p'][i].split());ark+=ar
                     if tr<ar*.72 and ar>10:kisa.append(f'{y} {tr}/{ar}')
-                    if ('{' in m['p'][i].replace('{#',''))!=('{' in t):HATA.append(y+' lafız işareti bir yanda var')
+                    if ('{' in m['p'][i])!=('{' in t):HATA.append(y+' lafız işareti bir yanda var')
                     if '~' in m['p'][i]:HATA.append(y+' bakılmamış hareke ~')
             z['o'].append(o)
         if bek!=u['b']+1:HATA.append(f'{s}:{u["a"]} ünite {u["b"]}de bitmeli, {bek-1}de bitti')

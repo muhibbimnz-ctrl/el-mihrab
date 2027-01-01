@@ -12,5 +12,5 @@ I=json.load(open(MT.K+'islenen.json',encoding='utf8'));print('KELİME',n,'· SAY
 for q in range(P[0],P[-1]+1) if P else []:
     for d,r in I.get(str(q),[]):print('NÜSHA',d,q,r[0],'[',r[1],'→',r[5],']',r[3],r[4])
     if '-n' in sys.argv:
-        y='\n'.join(x[:900] for x in MT.N.govde(q)[2].split('\n') if x.strip() and not re.match(r'(\([\u0660-\u0669]+\) )?(كذا )?(في|وفي|زيادة) (هامش |مغربي )?(أ|ب|ج|د|هـ)\\b',x.strip()))
+        y='\n'.join(x[:900] for x in MT.N.govde(q)[2].split('\n') if x.strip() and not re.match(r'(\([\u0660-\u0669]+\) )?(كذا )?(في|وفي|زيادة) (هامش |مغربي )?(أ|ب|ج|د|هـ)(?![\u0621-\u064a])',x.strip()))
         if y:print('· sal %d/%d'%AR.cs(q),y)
