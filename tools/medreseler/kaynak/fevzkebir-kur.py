@@ -61,6 +61,15 @@ def denetle(u,P):
         if (nk:=len(dizi(p)))>60:print('UZUN ÖBEK',u,nk,p[:50]);ER+=1
         if p.count('(')!=p.count(')'):print('PARANTEZ',u,p[:50]);ER+=1
         if not re.search('['+FRS+']',p) and (h:=harekesiz(p.split('‖')[-1].replace('ـ',''))):print('HAREKESİZ',u,h[:12]);ER+=1   # lg: âyeti mushaf yazısıyla basılır
+def isk(s):
+    s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656{}]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
+def ayetbak(u,b):   # metinde ﴿…﴾ içindeki her söz, aynı öbekte [[A s:n]] ile gösterilen bir âyette bulunmalıdır
+    global ER
+    R=[r for l in b for r in re.findall(r'\[\[A (\d+:\d+)\]\]',l)]
+    for l in b:
+        if l[:3]=='p: ':
+            for q in re.findall('﴿(.+?)﴾',l):
+                if not any(isk(q) in isk(aye(r)) for r in R):print('ÂYET',u,q,R);ER+=1
 BAB5=20
 F=sorted([f for f in glob.glob(KL+'[0-9]*.txt') if os.path.basename(f)!='00.txt'],key=lambda f:int(os.path.basename(f)[:-4]));T={};dip=0
 for f in F:
@@ -91,6 +100,7 @@ for f in F:
     denetle(int(u),[x for b in B for l in b for x in ([l[3:]] if l[:3] in('p: ','b: ') else parca(l))])
     cik=[]
     for b in B:
+        ayetbak(u,b);b[:]=[re.sub('﴿([^{}]+?)﴾',r'﴿{\1}﴾',l) if l[:3]=='p: ' else l for l in b]
         N={}
         for l in b:
             if l[:2]=='N ':

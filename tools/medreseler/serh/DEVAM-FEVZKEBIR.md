@@ -3,14 +3,12 @@
 Komut: `KOMUT-FEVZKEBIR.md` (aynen; her işten önce okunur). Dal: `claude/sira-fevzkebir`. Raf: tefsir. Anahtar: `fevzkebir`.
 
 ## Durum
-§1 örneği hazırlandı: 1. ünite (mukaddime), 2. ünite (beş ilim), 20. ünitenin Fâtiha kısmı. **Sahibinin "devam" demesi beklenir.** Kitabın kalanı yazılmadı, siteye konmadı.
+§1 örneği sahibine gösterildi; "devam" dedi (1 Ocak 2027). Biten: 1, 2, 3, 20’nin Fâtiha kısmı. Sıradaki: 4 (yahudiler; nur 22-25, slf 6-9, ahm 14-21). Siteye konmadı; yayın için ayrıca onay gerekir.
 
 ## Sahibinin kararları
 1. İlk dört bâbda düzeltilmemiş eski Arapça tercüme esas alınır (Nûr Muhammed, Karaçi + Selefiyye, Lahor). Medîne baskısının düzeltmeleri yalnız dipnotta ve notlarda gösterilir.
 2. Eski Arapçanın atladığı yerde müellifin Farsça ibaresi konur, altında tercümesi; dipnotta söylenir.
-
-## Sorulan, cevabı beklenen
-5. bâbda parça hâlinde geçen her âyetin tamamı ve meâli dipnotta verilsin mi? (Bakara gibi sûrelerde 150'den fazla dipnot eder.)
+3. 5. bâbda parça hâlinde geçen her âyetin tamamı ve meâli dipnotta verilir (1 Ocak 2027).
 
 ## Nüshalar (kapakları görüldü)
 - Farsça: Matba-i Alîmî, Dehli, tarihsiz (Fethu'l-habîr s. 43'ten) · Matba-i Ahmedî, 1249, Hugli.
@@ -64,4 +62,5 @@ Komut: `KOMUT-FEVZKEBIR.md` (aynen; her işten önce okunur). Dal: `claude/sira-
 
 ## Araçlar (depo kökünden)
 `fevzkebir-indir.py` (Şâmile sayfaları, `KAY=<klasör>`) → `kaynak/fevzkebir-unite/NN.txt` → `fevzkebir-kur.py` (metin farkı, hareke, kaynak ibaresi denetimi) → `fevzkebir-serh.py --fark` → `fevzkebir-pdf.py` · deneme: `fevzkebir-site.py <klasör>`; yayında `--yaz` (yalnız onayla).
+Metin okunup yazılınca `fevzkebir-karsi.py N ocr:satır…` ile iki baskının makine okumasına karşı denetlenir.
 5. bâb: `lg:` lugat satırı, `sn:` nüzûl/rivayet satırı. Görüntüden okunan kaynaklar `fevzkebir-el-kaynak.txt`'dedir. Üretilen JSON ve PDF yayına kadar depoya konmaz.
