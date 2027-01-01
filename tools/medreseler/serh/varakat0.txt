@@ -1,0 +1,251 @@
+# ŞERHU’L-VARAKĀT — 1. kısım. kaynak/varakat-unite'den varakat-kur.py ile derlenir, elle değiştirilmez
+mk: Bu, kitabın düzen örneğidir: ilk iki ünite tamdır, üçüncüsü tearuz bahsinden alınmış tek meseledir. Kitabın mukaddimesi en son yazılacaktır.
+mk: # Rumuzlar
+mt: Bölümlerin rumuzları
+| Rumuz | Mânâsı |
+| ص | Metin: siyaha yakın mavi yazı Mahallî’nin, kiremit renkli ve parantezli yazı Cüveynî’nindir |
+| ت | Tercüme: Cüveynî’nin sözü burada da kiremit renklidir |
+| ش | İzah |
+| مح | el-Mihrâb’ın kendi izahı |
+| مث | Misal: kaidenin adım adım uygulanışı |
+| ق | Kaide ve ihtilaf |
+| ن | Tenbih: nüsha farkı, karıştırılan yer |
+| حا | Hâşiye: dipnotlar ve kaynaklar |
+mt: Kaynakların rumuzları
+| Rumuz | Eser |
+| دم | Ahmed ed-Dimyâtî, Hâşiye alâ Şerhi’l-Varakāt, Dârü’d-Dekâik |
+| حط | Hattâb, Kurretü’l-ayn, Dârü’l-Fadîle |
+| نف | Ahmed el-Hatîb el-Câvî, en-Nefehât, Dârü’l-kütübi’l-ilmiyye |
+| عب | İbn Kāsım el-Abbâdî, eş-Şerhu’l-kebîr ale’l-Varakāt, Dârü’l-kütübi’l-ilmiyye |
+| فر | İbnü’l-Firkâh, Şerhu’l-Varakāt, Dârü’l-Beşâiri’l-İslâmiyye |
+| كا | İbn İmâmi’l-Kâmiliyye, Şerhu’l-Varakāt, Dâru Ammâr |
+| مر | Mârdînî, el-Encümü’z-zâhirât, Nemle neşri |
+| جم | Mahallî, Şerhu Cem‘i’l-cevâmi‘ (el-Mihrâb’daki ünite numarasıyla) |
+| بر | Cüveynî, el-Burhân |
+| لم | Şîrâzî, el-Lüma‘ |
+| كش | Abdülazîz el-Buhârî, Keşfü’l-esrâr (Pezdevî’nin metniyle) |
+| تق | İbn Emîri Hâc, et-Takrîr ve’t-tahbîr |
+| اخ | Mevsılî, el-İhtiyâr |
+| خ | Buhârî, el-Câmiu’s-sahîh (hadis numarasıyla) |
+| م | Müslim, el-Müsnedü’s-sahîh (hadis numarasıyla) |
+## أُصُولُ الْفِقْهِ وَجُزْآهُ: الْأَصْلُ وَالْفَرْعُ وَالْفِقْهُ | Usûl-i fıkhın iki parçası: asıl, fer‘, fıkıh
+g: Kitap kendisini tanıtarak başlar. Ardından “usûl-i fıkıh” sözünü parçalarına ayırır: “asıl” nedir, “fıkıh” nedir? İkisi bilinince sözün bütünü de anlaşılır.
+bs: Kitabın tanıtılışı
+p: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. (هَذِهِ وَرَقَاتٌ) قَلِيلَةٌ، (تَشْتَمِلُ عَلَى مَعْرِفَةِ فُصُولٍ مِنْ أُصُولِ الْفِقْهِ)، يَنْتَفِعُ بِهَا الْمُبْتَدِئُ وَغَيْرُهُ.
+t: Rahmân ve Rahîm olan Allah’ın adıyla. {Bunlar}, az sayıda {yapraklardır}; {usûl-i fıkıhtan birtakım fasılların bilgisini içine alırlar}. Onlardan yeni başlayan da başkası da faydalanır.
+k: “Yapraklar” (varakāt) kelimesinin bu çoğulu, Sîbeveyhi’ye göre azlık bildiren çoğullardandır.[^1] Mahallî “az sayıda” diyerek bu mânâyı açıkça söyler. Maksat, yeni başlayanı şevklendirmektir.[^2]
+k: Yeni başlayan kitaptan öğrenerek, başkası da bildiğini hatırlayarak faydalanır.[^2]
+k: Fasıl, bir hükümde birleşen meseleler topluluğudur.[^3]
+ky: نف 22 | çoğulun azlık bildirmesi
+ky: دم 31 | “az” denmesinin sebebi; iki faydalanma
+ky: حط 28 | faslın mânâsı
+bs: “Usûl-i fıkıh” sözünün iki parçası
+p: (وَذَلِكَ) أَيْ: لَفْظُ «أُصُولِ الْفِقْهِ» (مُؤَلَّفٌ مِنْ جُزْأَيْنِ مُفْرَدَيْنِ، أَحَدُهُمَا أُصُولٌ، وَالْآخَرُ الْفِقْهُ)، مِنَ الْإِفْرَادِ مُقَابِلَ التَّرْكِيبِ لَا الْجَمْعِ، وَالْمُؤَلَّفُ يُعْرَفُ بِمَعْرِفَةِ مَا أُلِّفَ مِنْهُ.
+t: {Bu}, yani “usûl-i fıkıh” lafzı, {iki müfred parçadan meydana gelmiştir: biri “usûl”, öbürü “fıkıh”tır}. “Müfred” sözü, terkibin karşılığı olan ifrâddandır, çoğulun karşılığı olandan değil. Parçalardan meydana gelen şey, parçaları bilinerek bilinir.
+k: Mahallî bir suale cevap verir. Sual şudur: “Usûl”, “asıl”ın çoğuludur; çoğul bir kelimeye nasıl “müfred” denir?[^1] Cevap: “Müfred”in iki karşıtı vardır. Biri çoğuldur; o zaman müfred “tekil” demektir. Öbürü terkiptir; o zaman müfred “terkip olmayan tek kelime” demektir. Burada ikincisi kastedilir. “Usûl” çoğuldur, fakat terkip değildir; bu yüzden müfreddir.[^2]
+k: Son cümle, müellifin niçin önce “asıl” ile “fıkıh”ı tarif ettiğini bildirir: terkibi bilmek, parçalarını bilmeye bağlıdır.[^3]
+k: “Usûl-i fıkıh” sözünün iki mânâsı vardır. Birincisi kelimelerinden çıkan mânâdır: fıkhın kendisine dayandığı şeyler. İkincisi, bu ilmin özel adı olarak taşıdığı mânâdır.[^2] Burada birincisi açıklanır. İkincisi 4. ünitede tarif edilecektir.
+ky: دم 32 | sual ve cevap
+ky: حط 28 | müfredin iki karşıtı; sözün iki mânâsı
+ky: فر 79 | parçalardan başlamanın sebebi
+bs: Asıl
+p: (فَالْأَصْلُ) الَّذِي هُوَ مُفْرَدُ الْجُزْءِ الْأَوَّلِ: (مَا بُنِيَ عَلَيْهِ غَيْرُهُ)، كَأَصْلِ الْجِدَارِ، أَيْ: أَسَاسِهِ، وَأَصْلِ الشَّجَرَةِ، أَيْ: طَرَفِهَا الثَّابِتِ فِي الْأَرْضِ.
+t: Birinci parçanın müfredi olan {asıl, üzerine başkası kurulandır}: duvarın aslı, yani temeli; ağacın aslı, yani yerde sabit duran ucu gibi.
+k: Bu, aslın lugat mânâsıdır. Bir şeyin başka bir şey üzerine kurulması gözle görülebilir yahut akılla bilinir. Duvarın temele dayandığı görülür. Hükmün delile dayandığı ise akılla bilinir.[^1]
+k: Hattâb bu tarifi öbür iki tariften üstün tutar. “Asıl, kendisine muhtaç olunandır” denirse, kemale ermek için meyveye muhtaç olan ağacın aslı meyve olur. “Asıl, bir şeyin kendisinden olduğu şeydir” denirse, bir sayısının aslı on olur. İkisi de doğru değildir.[^2]
+k: Istılahta asıl; delil, râcih, devamlı kaide, kendisine kıyas edilen mesele ve hükmü sürdürülen önceki hâl mânâlarında kullanılır.[^3] “Usûl-i fıkıh” terkibinde kastedilen, fıkhın üzerine kurulduğu delillerdir.[^2]
+ky: نف 26 | iki türlü kurulma
+ky: حط 29 | öbür iki tarifin reddi; terkipteki mânâ
+ky: كا 87 | ıstılah mânâları, s. 87–88
+bs: Fer‘
+p: (وَالْفَرْعُ) الَّذِي هُوَ مُقَابِلُ الْأَصْلِ: (مَا بُنِيَ عَلَى غَيْرِهِ)، كَفُرُوعِ الشَّجَرَةِ لِأَصْلِهَا، وَفُرُوعِ الْفِقْهِ لِأُصُولِهِ.
+t: Aslın karşılığı olan {fer‘, başkası üzerine kurulandır}: aslına göre ağacın dalları, usûlüne göre fıkhın fer‘leri gibi.
+k: Fer‘, “usûl-i fıkıh” sözünün parçası değildir; öyleyse niçin tarif edildi? Mahallî “aslın karşılığı olan” sözüyle buna cevap verir: bir şey, karşılığı da bilinince iyice açıklık kazanır.[^1]
+k: Şârihler bu yerde ayrılır. Hattâb’a göre fer‘in tarifi istitrâddır, yani sırası gelmişken söylenmiştir.[^2] İbn İmâmi’l-Kâmiliyye’ye göre ise müellif muhtemelen fıkhın bir asıl üzerine kurulduğuna dikkat çekmek ister; bu, istitrâd değildir.[^3]
+k: Bir şey bir yönden asıl, başka bir yönden fer‘ olabilir. Fıkhın delilleri fıkha göre asıldır; tevhid ilmi üzerine kuruldukları için ona göre fer‘dir.[^1]
+ky: نف 27 | fer‘in anılma sebebi; iki yönlü olan
+ky: حط 29 | istitrâd sayılması
+ky: كا 88 | karşı görüş
+bs: Fıkıh
+p: (وَالْفِقْهُ) الَّذِي هُوَ الْجُزْءُ الثَّانِي، لَهُ مَعْنًى لُغَوِيٌّ؛ وَهُوَ الْفَهْمُ، وَمَعْنًى شَرْعِيٌّ؛ وَهُوَ (مَعْرِفَةُ الْأَحْكَامِ الشَّرْعِيَّةِ، الَّتِي طَرِيقُهَا الِاجْتِهَادُ)، كَالْعِلْمِ بِأَنَّ النِّيَّةَ فِي الْوُضُوءِ وَاجِبَةٌ، وَأَنَّ الْوِتْرَ مَنْدُوبٌ، وَأَنَّ النِّيَّةَ مِنَ اللَّيْلِ شَرْطٌ فِي صَوْمِ رَمَضَانَ، وَأَنَّ الزَّكَاةَ وَاجِبَةٌ فِي مَالِ الصَّبِيِّ، غَيْرُ وَاجِبَةٍ فِي الْحَلْيِ الْمُبَاحِ، وَأَنَّ الْقَتْلَ بِمُثَقَّلٍ يُوجِبُ الْقِصَاصَ، وَنَحْوِ ذَلِكَ مِنْ مَسَائِلِ الْخِلَافِ.
+t: İkinci parça olan {fıkhın} bir lugat mânâsı vardır, o da anlamaktır; bir de şer‘î mânâsı vardır, o da {yolu ictihad olan şer‘î hükümleri bilmektir}. Meselâ şunları bilmek: abdestte niyet vâciptir; vitir menduptur; ramazan orucunda geceden niyet şarttır; zekât çocuğun malında vâcip, mubah ziynette vâcip değildir; ağır cisimle öldürmek kısası gerektirir. Bunlara benzer öbür ihtilaf meseleleri de böyledir.
+k: “Şer‘î” kaydı, şeriattan alınmayan hükümleri dışarıda bırakır: iki şeyin birbirinin aynı yahut ayrı olduğunu bilmek aklîdir; ateşin sıcak olduğunu bilmek hissîdir.[^1]
+k: “Yolu ictihad olan” kaydındaki ictihad, maksada ulaşmak için bütün gücü harcamaktır.[^2] Bu kayıt mukallidin bilgisini de dışarıda bırakır: o, hükmü delilden çıkararak değil, müctehide uyarak bilir.[^1]
+k: Fakihin bütün hükümleri her an ezbere bilmesi şart değildir. Maksat, delile bakınca hükmü çıkarabilecek melekeye sahip olmasıdır.[^2] İmam Mâlik’e kırk mesele soruldu, otuz altısında “bilmiyorum” dedi; bu, onun fakih olmasına engel sayılmadı.[^3]
+k: **Ziynet:** “Mubah ziynet”ten maksat, israfa varmayan kadın ziynetidir.[^4]
+mh: **Ağır cisim:** Kesici olmayan, ağırlığıyla öldüren şeydir; büyük taş gibi.
+kd: Sayılan hükümler Şâfiî’nindir; hepsinde Ebû Hanîfe’den ayrılır.[^5] Ebû Hanîfe’ye göre abdestte niyet müstehaptır,[^6] vitir vâciptir,[^7] ramazan orucuna gün ortasına kadar da niyet edilebilir,[^8] çocuğa zekât düşmez,[^9] ziynette zekât vardır,[^10] ağır cisimle öldürmede kısas yoktur.[^11]
+ky: نف 29 | “şer‘î” kaydının çıkardıkları; mukallidin durumu
+ky: دم 33 | ictihadın mânâsı; “bilmek”ten maksat
+ky: نف 28 | Mâlik’in cevabı
+ky: دم 34 | mubah ziynet
+ky: نف 30 | misallerin ortak tarafı
+ky: اخ 1/9 | abdestte niyet
+ky: اخ 1/54 | vitir
+ky: اخ 1/126 | oruca niyet
+ky: اخ 1/99 | çocuğun malı
+ky: اخ 1/110 | ziynet
+ky: اخ 5/29 | ağır cisimle öldürme; Ebû Yûsuf ile Muhammed kısas gerektiğini söyler
+bs: Fıkıh denmeyen bilgi
+p: بِخِلَافِ مَا لَيْسَ طَرِيقُهُ الِاجْتِهَادَ، كَالْعِلْمِ بِأَنَّ الصَّلَوَاتِ الْخَمْسَ وَاجِبَةٌ، وَأَنَّ الزِّنَى مُحَرَّمٌ، وَنَحْوِ ذَلِكَ مِنَ الْمَسَائِلِ الْقَطْعِيَّةِ، فَلَا يُسَمَّى فِقْهًا.
+t: Yolu ictihad olmayanı bilmek böyle değildir: beş vakit namazın vâcip, zinanın haram olduğunu ve bunlara benzer kat‘î meseleleri bilmek gibi. Buna fıkıh denmez.
+k: Sebebi şudur: bunları bilmekte âlim ile halk ortaktır; ictihada yer yoktur.[^1]
+mh: Burada konuşulan yalnız “fıkıh” adının neye verildiğidir. Bu ad verilmedi diye namazın vâcip oluşu zayıflamaz; tersine, o hüküm kat‘î olduğu için bu adın dışında kalır.
+ky: حط 31 | fıkıh denmemesinin sebebi
+bs: “Bilmek” burada zan mânâsındadır
+p: فَالْمَعْرِفَةُ هُنَا: الْعِلْمُ بِمَعْنَى الظَّنِّ.
+t: Öyleyse buradaki “bilmek” (mârifet), zan mânâsındaki ilimdir.
+k: Mahallî’nin cevap verdiği itiraz şudur: Fıkhın delilleri zannîdir; zannî delilden çıkan da zandır. O hâlde tarifte niçin “bilmek” dendi?[^1] İtiraz Kādî Ebû Bekir el-Bâkıllânî’nindir; ona göre “şer‘î hükümleri zannetmek” denmeliydi.[^2] Cevap: “Bilmek” burada zan mânâsında kullanılmıştır.
+k: Mahallî, Cem‘u’l-cevâmi‘ şerhinde bunun sebebini de söyler: bu, müctehidin zannıdır; kuvvetinden dolayı ilme yakındır.[^3]
+mh: Buradaki zan, günlük dildeki tahmin değildir. İki ihtimalden birini, delile bakarak ağır basar görmektir. İlim, zan ve şek 3. ünitede ayrı ayrı anlatılacaktır.
+kd: Cüveynî el-Burhân’da başka türlü cevap verir: “Zanlar fıkıh değildir. Fıkıh, zan bulununca amelin vâcip olduğunu bilmektir.” Buna göre fıkıh yine ilimdir; çünkü o zanla amel etmenin vâcip oluşu kat‘î delille bilinir.[^4]
+ky: نف 31 | itirazın özü
+ky: فر 87 | itirazın sahibi
+ky: جم 6 | zanna ilim denmesinin sebebi
+ky: بر 1/8 | el-Burhân’daki cevap
+oz: Asıl, üzerine başkası kurulan; fer‘, başkası üzerine kurulandır.
+oz: “Usûl-i fıkıh” sözünde asıllar, fıkhın üzerine kurulduğu delillerdir.
+oz: Fıkıh lugatta anlamak, ıstılahta yolu ictihad olan şer‘î hükümleri bilmektir.
+oz: Namazın vâcip oluşu gibi kat‘î hükümleri bilmeye bu ıstılahta fıkıh denmez.
+oz: Tarifteki “bilmek”, müctehidin delile dayanan kuvvetli zannıdır.
+
+## الْأَحْكَامُ السَّبْعَةُ | Yedi hüküm
+g: Fıkıh, şer‘î hükümleri bilmekti. Bu ünite o hükümleri sayar ve her birini, işleyene ve terk edene ne terettüp ettiğine bakarak tarif eder.
+bs: Hükümlerin sayısı
+p: (وَالْأَحْكَامُ) الْمُرَادَةُ فِيمَا ذُكِرَ (سَبْعَةٌ: الْوَاجِبُ وَالْمَنْدُوبُ وَالْمُبَاحُ وَالْمَحْظُورُ وَالْمَكْرُوهُ وَالصَّحِيحُ وَالْفَاسِدُ).
+t: Anılan tarifte kastedilen {hükümler yedidir: vâcip, mendup, mubah, mahzur, mekruh, sahih ve fâsid}.
+k: İlk beşi, bir işi yapmanın yahut bırakmanın istenip istenmediğini bildirir. Son ikisi, yapılan işin geçerli olup olmadığını bildirir.[^1] Birincilere teklîfî, ikincilere vaz‘î hüküm denir.[^2]
+kd: Cumhura göre hüküm yedi değil, beştir; yedi saymak müellifin bu kitaptaki ıstılahıdır.[^3] Cüveynî el-Burhân’da yalnız beşini sayar.[^4] Şîrâzî ise el-Lüma‘da, bu kitaptaki gibi yedi sayar.[^5]
+dk: **Nüsha farkı:** Esas alınan neşirde burada “fâsid” yazılıdır; başka nüshalarda “bâtıl”dır. Aşağıda tarif edilen de “bâtıl”dır. el-Câvî’ye göre müellif, sayarken “fâsid”, tarif ederken “bâtıl” diyerek ikisinin bir olduğuna işaret eder.[^6]
+ky: كا 91 | yedi sayısının çıkışı
+ky: جم 12 | iki kısmın adı
+ky: حط 34 | cumhurun sayısı
+ky: بر 1/106 | el-Burhân’daki sayı
+ky: لم 6 | el-Lüma‘daki sayı
+ky: نف 43 | iki kelimenin bir olması, s. 42–43
+bs: Hükümleri bilmek ne demektir?
+p: فَالْفِقْهُ: الْعِلْمُ بِالْوَاجِبِ وَالْمَنْدُوبِ، إِلَى آخِرِ السَّبْعَةِ، أَيْ: بِأَنَّ هَذَا الْفِعْلَ وَاجِبٌ، وَهَذَا مَنْدُوبٌ، وَهَذَا مُبَاحٌ، وَهَكَذَا إِلَى آخِرِ جُزْئِيَّاتِ السَّبْعَةِ.
+t: Öyleyse fıkıh; vâcibi, mendubu ve yedinin sonuna kadar öbürlerini bilmektir. Yani şu fiilin vâcip, şunun mendup, şunun mubah olduğunu, yedi hükmün bütün cüz’îlerinin sonuna kadar böylece bilmektir.
+k: Mahallî bir kapalılığı giderir. Vâcip, hükmün kendisi değil, hükmün taalluk ettiği fiildir: namaz vâciptir, onun hükmü ise vücûbdur. Müellif “hükümler” deyip fiilleri saymıştır; bunda mecaz vardır.[^1] Mahallî “yani şu fiilin vâcip olduğunu bilmek” diyerek maksadı açar.[^2]
+k: Cüz’îler, tek tek meselelerdir. Fakih “bu fiil vâcip midir?” diye araştırır. Usûl âlimi ise vâcibin vâcip olarak ne olduğunu araştırır.[^3] Bundan sonraki tarifler bu ikinci iştir.
+ky: حط 34 | müellifin ifadesi
+ky: عب 38 | fiil ile hükmün ayrılması
+ky: نف 35 | usûl âliminin işi
+bs: Vâcip
+p: (فَالْوَاجِبُ) مِنْ حَيْثُ وَصْفُهُ بِالْوُجُوبِ: (مَا يُثَابُ عَلَى فِعْلِهِ وَيُعَاقَبُ عَلَى تَرْكِهِ).
+t: {Vâcip}, vücûb ile vasıflanması bakımından, {işlenmesine sevap verilen, terkine ceza verilendir}.
+k: Vâcibin lugatteki aslı düşmektir. Düşen şey yerine yapışıp kalır; kendisinden kurtuluş olmayan, lâzım olan şeye de bu yüzden vâcip denmiştir.[^1]
+k: “İşlenmesine sevap verilen” kaydı haramı, mekruhu ve mubahı; “terkine ceza verilen” kaydı mendubu dışarıda bırakır.[^2] Beş vakit namaz, zekât, emaneti ve gasbedilen malı geri vermek vâciptir.[^3]
+k: **“Vücûb ile vasıflanması bakımından”:** Bir fiil iki ayrı yönden iki ayrı hüküm alabilir. Gasbedilmiş yerde kılınan farz namaz, namaz olarak vâcip, gasp olarak haramdır. Tarif yalnız anılan yöne bakar. Öbür tariflerdeki “bakımından” sözü de böyledir.[^4]
+kd: Şâfiîler farz ile vâcibi bir mânâda kullanır. Hanefîlere göre ise kesin delille sabit olan farz, zannî delille sabit olan vâciptir; vâcip, amelde farz gibidir.[^5]
+ky: مر 88 | lugat mânâsı
+ky: كا 93 | ikinci kaydın çıkardığı
+ky: لم 6 | misalleri
+ky: دم 36 | bu kaydın faydası
+ky: كش 2/303 | Hanefîlerin ayırması
+bs: Affedilen kimse tarifi bozar mı?
+p: وَيَكْفِي فِي صِدْقِ الْعِقَابِ وُجُودُهُ لِوَاحِدٍ مِنَ الْعُصَاةِ مَعَ الْعَفْوِ عَنْ غَيْرِهِ، وَيَجُوزُ أَنْ يُرِيدَ: «وَيَتَرَتَّبُ الْعِقَابُ عَلَى تَرْكِهِ»، كَمَا عَبَّرَ بِهِ غَيْرُهُ، فَلَا يُنَافِي الْعَفْوَ.
+t: “Ceza” sözünün doğru olması için, başkası affedilse bile, âsilerden birinde cezanın bulunması yeter. Müellifin bununla, başkasının ifade ettiği gibi, “terkine ceza terettüp eder” mânâsını kastetmiş olması da mümkündür; bu, affa aykırı düşmez.
+k: İtiraz şudur: Tarif, vâcibi terk eden herkesin cezalandırılmasını gerektirir; hâlbuki böyle bir zorunluluk yoktur.[^1] Çünkü Allah ﴿وَيَغْفِرُ مَا دُونَ ذَلِكَ لِمَن يَشَاءُ﴾ buyurmuştur.[^2] Affedilen kimsenin terk ettiği iş de vâciptir, fakat tarifin dışında kalmış görünür.[^3]
+k: **Birinci cevap:** Tarif “terk eden herkes cezalandırılır” demez. Terk edenlerin bir kısmının cezalandırılması, “terkine ceza verilir” sözünü doğru kılar.
+k: **İkinci cevap:** “Ceza verilir” sözünden maksat, cezanın terettüp etmesi, yani hak edilmesidir.[^4] Hak edilen ceza affedilebilir; af, onun hak edilmiş olmasını ortadan kaldırmaz.
+kd: Cüveynî el-Burhân’da cezaya bağlanan tarifleri kabul etmez ve şöyle der: “Nice vâcibi terk eden vardır ki Allah onu cezalandırmaz.”[^5] Orada seçtiği tarif şudur: vâcip, Şâri‘in istediği ve terk edenin şer‘an kınandığı fiildir.[^6]
+ky: حط 36 | itirazın metni
+ky: Nisâ 4/48 | ﴿إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدِ ٱفْتَرَىٰٓ إِثْمًا عَظِيمًا﴾ “Şüphesiz Allah, kendisine ortak koşulmasını bağışlamaz; bundan başkasını dilediği kimse için bağışlar. Kim Allah’a ortak koşarsa, büyük bir günah uydurmuş olur.”
+ky: نف 36 | âyetle kurulan itiraz
+ky: دم 37 | terettübün mânâsı
+ky: بر 1/106 | cezaya bağlanan tarifin reddi
+ky: بر 1/107 | el-Burhân’da seçilen tarif
+bs: Mendup
+p: (وَالْمَنْدُوبُ) مِنْ حَيْثُ وَصْفُهُ بِالنَّدْبِ: (مَا يُثَابُ عَلَى فِعْلِهِ وَلَا يُعَاقَبُ عَلَى تَرْكِهِ).
+t: {Mendup}, nedb ile vasıflanması bakımından, {işlenmesine sevap verilen, terkine ceza verilmeyendir}.
+k: Mendup lugatta “kendisine çağrılan” demektir.[^1] Sünnet, nafile, müstehap ve tatavvu da onun adlarıdır.[^2] Nafile namaz ve nafile sadaka böyledir.[^3]
+k: Birinci kayıt haramı, mekruhu ve mubahı; ikinci kayıt vâcibi dışarıda bırakır.[^2]
+ky: دم 36 | lugat mânâsı
+ky: كا 94 | mendubun adları; ikinci kaydın çıkardığı
+ky: لم 6 | misalleri
+bs: Mubah
+p: (وَالْمُبَاحُ) مِنْ حَيْثُ وَصْفُهُ بِالْإِبَاحَةِ: (مَا لَا يُثَابُ عَلَى فِعْلِهِ) وَتَرْكِهِ، (وَلَا يُعَاقَبُ عَلَى تَرْكِهِ) وَفِعْلِهِ، أَيْ: مَا لَا يَتَعَلَّقُ بِكُلٍّ مِنْ فِعْلِهِ وَتَرْكِهِ ثَوَابٌ وَلَا عِقَابٌ.
+t: {Mubah}, ibâha ile vasıflanması bakımından, {işlenmesine} ve terkine {sevap verilmeyen, terkine} ve işlenmesine {ceza verilmeyendir}. Yani ne işlenmesine ne terkine sevap yahut ceza taalluk eder.
+k: Mubah lugatta “kendisinde genişlik verilen” demektir; câiz ve helâl diye de anılır.[^1] Güzel yemek yemek, uyumak ve yürümek böyledir.[^2]
+k: Mahallî müellifin sözüne iki kelime ekler: “ve terkine”, “ve işlenmesine”. Çünkü müellifin sözü tek başına harama ve mekruha da uyar: onların da işlenmesine sevap, terkine ceza verilmez.[^3] “Ve terkine” eklenince ikisi de çıkar; çünkü onların terkine sevap verilir. “Ve işlenmesine” eklenince haram bir daha çıkar; çünkü onun işlenmesine ceza verilir.[^4]
+k: Mubah bir iş ibadet niyetiyle yapılırsa sevap kazandırır. Bu, tarifi bozmaz: sevap, işin mubah oluşundan değil, niyetten gelir.[^5]
+kd: el-Burhân’daki tarifte bu eksik yoktur: mubah, Şâri‘in istemeden ve yasaklamadan, yapmakla bırakmak arasında serbest bıraktığı fiildir.[^6]
+ky: كا 95 | lugat mânâsı ve adları
+ky: لم 6 | misalleri
+ky: فر 98 | tarifin eksiği
+ky: حط 38 | eklemenin gereği
+ky: نف 38 | niyetle sevap kazanılması
+ky: بر 1/108 | el-Burhân’daki tarif
+bs: Mahzur
+p: (وَالْمَحْظُورُ) مِنْ حَيْثُ وَصْفُهُ بِالْحَظْرِ، أَيِ: الْحُرْمَةِ: (مَا يُثَابُ عَلَى تَرْكِهِ) امْتِثَالًا، (وَيُعَاقَبُ عَلَى فِعْلِهِ). وَيَكْفِي فِي صِدْقِ الْعِقَابِ وُجُودُهُ لِوَاحِدٍ مِنَ الْعُصَاةِ مَعَ الْعَفْوِ عَنْ غَيْرِهِ، وَيَجُوزُ أَنْ يُرِيدَ: «وَيَتَرَتَّبُ الْعِقَابُ عَلَى فِعْلِهِ»، كَمَا عَبَّرَ بِهِ غَيْرُهُ، فَلَا يُنَافِي الْعَفْوَ.
+t: {Mahzur}, hazr, yani haramlık ile vasıflanması bakımından, imtisâl için {terkine sevap verilen, işlenmesine ceza verilendir}. “Ceza” sözünün doğru olması için, başkası affedilse bile, âsilerden birinde cezanın bulunması yeter. Müellifin bununla, başkasının ifade ettiği gibi, “işlenmesine ceza terettüp eder” mânâsını kastetmiş olması da mümkündür; bu, affa aykırı düşmez.
+k: Mahzur “şer‘an menedilen” demektir;[^1] haram, mâsiyet ve günah diye de anılır.[^2] Zina, gasp ve hırsızlık böyledir.[^3]
+k: **“İmtisâl için” kaydı:** İmtisâl, şeriat yasakladığı için kendini tutmaktır.[^4] İnsanlardan korktuğu, utandığı yahut gücü yetmediği için haramı bırakana sevap yoktur. Yine de yasağın yükünden kurtulmuş olur; bunun için imtisâl niyeti şart değildir.[^5]
+k: Mahallî bu kaydı vâcipte koymamıştı. Çünkü vâciplerin çoğu zaten niyetsiz yerine gelmez. Hanımın nafakasını vermek, gasbedilen malı geri vermek gibi niyet istemeyen vâciplerde ise durum buradaki gibidir: borç niyetsiz düşer, sevap imtisâl niyetiyle olur.[^6]
+mh: Affa dair itiraz ve iki cevap, vâcipte geçenin aynısıdır. Orada cezanın sebebi terk, burada işlemektir.
+ky: كا 95 | mahzurun mânâsı
+ky: عب 58 | öbür adları
+ky: لم 6 | misalleri
+ky: دم 37 | imtisâlin mânâsı
+ky: نف 40 | sevap ile yükten kurtulmanın ayrılması
+ky: نف 41 | niyet istemeyen vâcipler
+bs: Mekruh
+p: (وَالْمَكْرُوهُ) مِنْ حَيْثُ وَصْفُهُ بِالْكَرَاهَةِ: (مَا يُثَابُ عَلَى تَرْكِهِ) امْتِثَالًا، (وَلَا يُعَاقَبُ عَلَى فِعْلِهِ).
+t: {Mekruh}, kerâhet ile vasıflanması bakımından, imtisâl için {terkine sevap verilen, işlenmesine ceza verilmeyendir}.
+k: Mekruh lugatta “sevilmeyen” demektir.[^1] Namazda sağa sola bakmak böyledir.[^2] Birinci kayıt vâcibi, mendubu ve mubahı; ikinci kayıt haramı dışarıda bırakır.[^3]
+k: Bu tarif, terki istenen fakat haram olmayan her şeyi içine alır. Sonraki fakihlerden bir topluluk bunu ikiye ayırır: hakkında açık bir nehiy bulunana mekruh, bulunmayana hilâfü’l-evlâ (daha iyi olanın aksi) derler. Cüveynî de en-Nihâye’de böyle yapar.[^4]
+kd: Hanefîlerde bir de tahrîmen mekruh vardır: bırakılması zannî delille kesin olarak istenen iştir; işleyen cezayı hak eder. Buradaki tarif ona uymaz.[^5]
+ky: عب 60 | lugat mânâsı
+ky: لم 6 | misali
+ky: كا 96 | ikinci kaydın çıkardığı
+ky: عب 61 | mekruh ve hilâfü’l-evlâ
+ky: تق 2/80 | tahrîmen mekruh
+bs: Sahih
+p: (وَالصَّحِيحُ) مِنْ حَيْثُ وَصْفُهُ بِالصِّحَّةِ: (مَا يَتَعَلَّقُ بِهِ النُّفُوذُ وَيُعْتَدُّ بِهِ)، بِأَنِ اسْتَجْمَعَ مَا يُعْتَبَرُ فِيهِ شَرْعًا، عَقْدًا كَانَ أَوْ عِبَادَةً.
+t: {Sahih}, sıhhat ile vasıflanması bakımından, {kendisine nüfûz taalluk eden ve itibar edilendir}; akit olsun ibadet olsun, onda şer‘an gözetilenleri toplamış olmasıyla.
+k: Sahih lugatta “sağlam” demektir. Nüfûz ise okun işlemesindendir: atıştan maksada ulaşmaktır.[^1] Akdin maksadına ulaşması da böyledir: satışta mülkiyet, nikâhta helâllik doğar.[^2]
+k: “Gözetilenler”, rükünler ve şartlardır.[^3]
+ms: **Akitte ölçü gerçektir.** Bir kimse, mirasçısı olduğu kişiyi sağ sanarak onun malını satar; sonra o kişinin satıştan önce öldüğü anlaşılır. Mal satış anında gerçekte satanındır; satış sahihtir.[^1]
+ms: **İbadette kılanın zannına da bakılır.** Bir kimse abdestli olduğuna inanarak namaz kılar; sonra abdestsiz olduğu anlaşılır. Namazı yeniden kılması gerekir; bunda iki şârih birleşir. İlk namaza “sahih” denip denmeyeceğinde ayrılırlar. Dimyâtî yalnız kılanın zannına bakar: namaz sahihtir, kazası lâzımdır.[^1] el-Câvî hem zannı hem gerçeği arar; şart gerçekte bulunmadığı için namaz sahih sayılmaz.[^4]
+ky: دم 38 | sahih ve nüfûzun lugat mânâsı; mirasçının satışı; zannın yetmesi
+ky: كا 97 | akdin maksadı
+ky: نف 42 | gözetilenlerin mânâsı
+ky: نف 43 | zan ile gerçeğin beraber aranması
+bs: Bâtıl
+p: (وَالْبَاطِلُ) مِنْ حَيْثُ وَصْفُهُ بِالْبُطْلَانِ: (مَا لَا يَتَعَلَّقُ بِهِ النُّفُوذُ وَلَا يُعْتَدُّ بِهِ)، بِأَنْ لَمْ يَسْتَجْمِعْ مَا يُعْتَبَرُ فِيهِ شَرْعًا، عَقْدًا كَانَ أَوْ عِبَادَةً.
+t: {Bâtıl}, butlân ile vasıflanması bakımından, {kendisine nüfûz taalluk etmeyen ve itibar edilmeyendir}; akit olsun ibadet olsun, onda şer‘an gözetilenleri toplamamış olmasıyla.
+k: Bâtıl lugatta “boşa giden” demektir.[^1] Abdestsiz namaz kılmak ve sahibi olmadığı malı satmak böyledir.[^2]
+k: Şâfiîlerde bâtıl ile fâsid birdir. Hac gibi birkaç yerde ayrılırlar: hac, dinden dönmekle bâtıl olur ve kişi ondan çıkar; cinsî münasebetle fâsid olur, fakat tamamlanması gerekir.[^1]
+kd: Hanefîler ikisini ayırır. Aslı da vasfı da meşrû olmayan bâtıldır: hayvanın karnındaki yavruyu satmak gibi. Aslı meşrû, vasfı meşrû olmayan fâsiddir: fazlalık içeren ribâ satışı gibi.[^3] [^4] Fâsid satış, mal teslim alınınca mülkiyet ifade eder; iki taraf da onu bozabilir.[^5]
+ky: دم 39 | lugat mânâsı; ayrıldıkları yer
+ky: لم 6 | misalleri
+ky: مر 95 | iki misal, s. 95–96
+ky: تق 2/155 | Hanefî kaynağında fâsidin tarifi
+ky: اخ 2/22 | fâsid satışın neticesi
+bs: Nüfûz ile itibarın ayrılması
+p: وَالْعَقْدُ يَتَّصِفُ بِالنُّفُوذِ وَالِاعْتِدَادِ، وَالْعِبَادَةُ تَتَّصِفُ بِالِاعْتِدَادِ فَقَطْ، اصْطِلَاحًا.
+t: Istılahta akit, nüfûz ile de itibar ile de vasıflanır; ibadet ise yalnız itibar ile vasıflanır.
+k: Bu cümle bir soruyu giderir: Sahihin tarifinde nüfûz da itibar da anıldı; namaz için “nâfizdir” denmediğine göre, sahih namaz tarifin dışında mı kalır? Mahallî, iki vasfın birden yalnız akitte bulunduğunu söyler. “Bu satış nâfizdir ve muteberdir” denir; namaz için yalnız “muteberdir” denir.[^1]
+k: “Istılahta” kaydından, ibadetin lugat bakımından nüfûz ile de vasıflanabileceği anlaşılır.[^2]
+kd: İbnü’l-Firkâh’a göre iki lafızdan biriyle yetinilseydi daha iyi olurdu.[^3]
+tb: İşleyen ve terk eden için netice
+| Hüküm | İşleyene | Terk edene |
+| Vâcip | Sevap | Ceza |
+| Mendup | Sevap | Ceza yok |
+| Mubah | Sevap da ceza da yok | Sevap da ceza da yok |
+| Mahzur | Ceza | İmtisâl için ise sevap |
+| Mekruh | Ceza yok | İmtisâl için ise sevap |
+tb: Yapılan işin neticesi
+| Hüküm | Akitte | İbadette |
+| Sahih | Nâfiz ve muteber | Muteber |
+| Bâtıl | Nâfiz de muteber de değil | Muteber değil |
+ky: عب 64 | kullanılışları
+ky: نف 43 | “ıstılahta” kaydı
+ky: فر 102 | tarife itiraz
+oz: Vâcip ile mendup, işlenmesine sevap verilmekte birleşir; terkine ceza verilmesinde ayrılır.
+oz: Mahzur ile mekruh, terkine sevap verilmekte birleşir; işlenmesine ceza verilmesinde ayrılır.
+oz: Mubahın ne işlenmesine ne terkine sevap yahut ceza taalluk eder.
+oz: “Ceza verilir” sözü affa aykırı değildir: ya bir kısmının cezalandırılması yahut cezanın hak edilmesi kastedilir.
+oz: Haramı bırakmanın sevabı, imtisâl niyetine bağlıdır.
+oz: Sahih, rükün ve şartlarını toplayan; bâtıl, toplamayandır. Şâfiîlerde bâtıl ile fâsid birdir.
