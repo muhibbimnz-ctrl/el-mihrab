@@ -1,7 +1,7 @@
 # Ukūdü’l-cümân: devam notu
 
 Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
-**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü bekleniyor.** “devam” denince kitap bitene kadar durmadan yazılır.
+**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); kalan üniteler yazılıyor.** “devam” denince kitap bitene kadar durmadan yazılır.
 
 | İş | Durum |
 |---|---|

@@ -65,7 +65,8 @@ def denetle(u,N):
         if h:=harekesiz(' '.join(BYT.get(n,('','')))):print('HAREKESİZ',u,n,h);ER+=1
 def serhmetni(u,S):   # şerhte eksik, fazla veya harekesiz kelime kalmasın
     global ER
-    P,Q=dizi(' '.join(SMT.get(u,[]))),dizi(' '.join(S))
+    gz=lambda t:[y for x in re.split('(﴿.*?﴾)',t) for y in (['﴿'+isk(x[1:-1])+'﴾'] if x[:1]=='﴿' else dizi(x))]   # âyet: mushaf imlâsı ile yazılışı bir sayılır
+    P,Q=gz(' '.join(SMT.get(u,[]))),gz(' '.join(S))
     for o,i,j,a,c in difflib.SequenceMatcher(None,P,Q,autojunk=False).get_opcodes():
         if o!='equal':print('ŞERH METNİ FARKI',u,'kaynak:',' '.join(P[i:j]),'→ sende:',' '.join(Q[a:c]),'|',' '.join(Q[max(0,a-4):c+3]));ER+=1
     if h:=harekesiz(re.sub('﴿.*?﴾|ـ','',' '.join(S))):print('ŞERHTE HAREKESİZ',u,h);ER+=1
