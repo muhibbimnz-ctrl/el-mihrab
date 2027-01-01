@@ -30,6 +30,8 @@ for l in open(f'tools/medreseler/kaynak/{K}.txt',encoding='utf8'):
     if m:=re.match(r'# (\d+)\.',l):un=int(m[1]);UB[un]=[]
     elif l.strip():
         n,a,b=[x.strip() for x in l.split('|')];assert int(n) not in BYT,n;BYT[int(n)]=(a,b);UB[un].append(int(n))
+if o:=os.environ.get('ORNEK'):   # örnek safhası: ORNEK=12:82-89 → o ünitenin yalnız bu beyitleri aranır
+    a,b,c=map(int,re.split('[:-]',o));UB[a]=list(range(b,c+1))
 SMT={}
 for l in open(f'tools/medreseler/kaynak/{K}-serhmetni.txt',encoding='utf8'):   # şerhin esas metni (harekesiz), ünite ünite
     if m:=re.match(r'# (\d+)\.',l):sn_=int(m[1]);SMT[sn_]=[]
