@@ -22,11 +22,14 @@ def ayet(r,q):
     s,a=map(int,r.split(':'));KK.setdefault(s,json.load(open(f'data/kk/{s}.json',encoding='utf8'))['a']);W=[w[0] for w in KK[s][a-1]['w']];h=isk(q)
     for i in range(len(W)):
         for j in range(i+1,min(len(W),i+16)+1):
-            if isk(''.join(W[i:j]))==h:return ' '.join(W[i:j])
+            if isk(''.join(W[i:j]))==h and j-i==len(q.split()):return ' '.join(W[i:j])
     g=lambda x:re.sub('[وي]','',isk(x))   # mushaf imlâsı (ٱلصَّلَوٰة, ٱلرِّبَوٰا۟, خَٰسِـِٔين): uzatma harfleri de atılarak
     for i in range(len(W)):
         for j in range(i+1,min(len(W),i+16)+1):
             if len(g(q))>1 and g(''.join(W[i:j]))==g(q) and j-i==len(q.split()):return ' '.join(W[i:j])
+    for i in range(len(W)):
+        for j in range(i+1,min(len(W),i+16)+1):
+            if isk(''.join(W[i:j]))==h:return ' '.join(W[i:j])
     print('BULUNAMADI',r,q,'|',' '.join(W)[:300]);global X;X+=1;return q
 HA={};HD=0
 def hduz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه').replace('ؤ','و').replace('ئ','ي');return ' '.join(re.findall('[\u0621-\u064a]+',t))
@@ -119,7 +122,7 @@ else:
     try:E=json.loads(subprocess.run(['git','show',f'c9a436d:data/medreseler/metin/{k}.json'],capture_output=True,check=True).stdout)
     except Exception:pass
 def fduz(t):   # Kürtçe harfleri de koruyan sadeleştirme
-    t=re.sub('[\u06e6\u06e7](?=[\u0621-\u064a])','ي',t);t=re.sub('ى\u0670(?=[\u0621-\u064a])','',t)   # mushaf imlâsı: تُقَىٰةً, رَبَّٰنِيِّـۧنَ
+    t=re.sub('[\u064b-\u065f]','',t);t=re.sub('[\u06e6\u06e7](?=[\u0621-\u064a])','ي',t);t=re.sub('\u06e5(?=[\u0621-\u064a])','و',t).replace('داوود','داود');t=re.sub('ى\u0670(?=[\u0621-\u064a])','',t);t=re.sub('[\u06d6-\u06ed]','',t)   # mushaf imlâsı: تُقَىٰةً, رَبَّٰنِيِّـۧنَ, تَلْوُۥٓا۟, بِٱلْجَنۢبِ
     t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640\u200c\u200d]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ی','ي').replace('ک','ك').replace('ة','ه');return ' '.join(re.findall('[\u0621-\u064a\u066e-\u06d3\u06d5]+',re.sub('ا','',t)))   # elif sayılmaz: âyet mushaf yazısıyladır (kaynakla harf harf denetim fevzkebir-kur.py'dedir)
 if '--fark' in sys.argv:
     if not E:print('KAYNAK YOK:',KY)
@@ -127,5 +130,5 @@ if '--fark' in sys.argv:
         u=lambda L:[re.sub('[ءئؤ]','',re.sub('(?<=[لزكج])وه$','ه',re.sub('^لربو$','لرب',w))) for w in fduz(' '.join(x.replace('~',' ') for x in L)).split()]   # mushaf imlâsı: ٱلصَّلَوٰة, ٱلرِّبَوٰا۟, hemze kürsüsü
         P,Q=u([x for b in E for x in b[1]]),u([x for b in B for q in b['o'] for x in ['  '.join(z) for z in q.get('b',[])]+q.get('p',[])+lugat(q)]);n=0
         for o_,i,j,a,c_ in difflib.SequenceMatcher(None,P,Q,autojunk=False).get_opcodes():
-            if o_!='equal':n+=1;print('  kaynak:',' '.join(P[i:j]),'→ sende:',' '.join(Q[a:c_]))
+            if o_!='equal':n+=1;print('  kaynak:',' '.join(P[i:j]),'→ sende:',' '.join(Q[a:c_]),'|',' '.join(Q[max(0,a-3):c_+3]))
         print('fark:',n,'· kaynak',len(P),'kelime, sende',len(Q))
