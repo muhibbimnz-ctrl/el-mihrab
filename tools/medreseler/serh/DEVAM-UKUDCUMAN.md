@@ -1,14 +1,15 @@
 # Ukūdü’l-cümân: devam notu
 
 Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
-**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); kalan üniteler yazılıyor.** “devam” denince kitap bitene kadar durmadan yazılır.
+**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); bütün üniteler ve mukaddime yazıldı; okumalar sürüyor.** “devam” denince kitap bitene kadar durmadan yazılır.
 
 | İş | Durum |
 |---|---|
 | Metin | 1006 / 1006 beyit (1–1006) |
 | Üniteler | 42 / 42 (1–42) |
-| Mukaddime (00.txt) | yalnız rumuz cetvelleri; en son yazılacak |
-| İki okuma, hoca okuması | yapılmadı |
+| Mukaddime (00.txt) | yazıldı |
+| İki okuma, hoca okuması | birinci okuma 43 / 59 parça |
+| Dikkat | 21. ünitenin şerh metni (`serhmetni`) elle düzeltildi; `hazir.py 21` çalıştırılmaz |
 | Yayın | yok |
 
 ## Derleme
