@@ -158,5 +158,5 @@ for f in F:
 mk=[l.rstrip('\n') for l in open(KL+'00.txt',encoding='utf8') if l.strip()];T[0]=mk+T[0];assert max(T)<10,'basi değerini büyüt: en çok 10 dosya'
 for q in sorted(KUL):
     if KAY[q][0] not in {l.strip('| ').split(' ')[0] for l in mk if l[0]=='|'}:print('MUKADDİMEDE RUMUZ YOK',q);ER+=1
-for g,x in T.items():open(f'tools/medreseler/serh/{K}{g}.txt','w',encoding='utf8').write(f"# {AY['ad']} — {g+1}. kısım. kaynak/{K}-unite'den sullem-kur.py ile derlenir, elle değiştirilmez\n"+re.sub(r'\{([^{}~\n]+?)(?: ~)? ?\}',r'«\1»','\n'.join(x).rstrip('\n'))+'\n')   # tek mısra ve kısa ibare «…» içinde; {sadr ~ acz} beyit kalır
+for g,x in T.items():open(f'tools/medreseler/serh/{K}{g}.txt','w',encoding='utf8').write(f"# {AY['ad']} — {g+1}. kısım. kaynak/{K}-unite'den sullem-kur.py ile derlenir, elle değiştirilmez\n"+re.sub(r'\{([^{}~\n]+?)(?: ~)? ?\}',r'«\1»',re.sub(r'\(([أ-ي]) ([أ-ي])\)','(\\1\u00a0\\2)','\n'.join(x).rstrip('\n')))+'\n')   # (ج ب) satır sonunda bölünmez; tek mısra ve kısa ibare «…» içinde; {sadr ~ acz} beyit kalır
 print(len(F),'ünite',dip,'dipnot · hata',ER)
