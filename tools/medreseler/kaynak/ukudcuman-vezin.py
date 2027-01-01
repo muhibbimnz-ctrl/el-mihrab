@@ -13,7 +13,7 @@ def hece(t):
     W=t.split();s=''
     o=[]
     for n,w in enumerate(W):
-        w=re.sub('^(اَ)','أَ',w);w=re.sub('^(اِ)','إِ',w);w=re.sub('^([وفبك]?[\u064e\u0650]?)الِا','\\1~لِ',w) if n or w[0]!='ا' else w
+        w=re.sub('^(اَ)','أَ',w);w=re.sub('^(اِ)','إِ',w);w=re.sub('^((?:[وف]\u064e)?[وفبك]?[\u064e\u0650]?)الِا','\\1~لِ',w) if n or w[0]!='ا' else re.sub('^الِا','أَلِ',w)
         # vasıl elifi
         if re.match('ا(?!\u064b)',w) and n:w=('~'+w[1:])
         elif re.match('ا',w):w='أَ'+w[1:]
