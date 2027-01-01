@@ -1,7 +1,7 @@
 # Ukūdü’l-cümân: devam notu
 
 Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
-**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); bütün üniteler ve mukaddime yazıldı; okumalar sürüyor.** “devam” denince kitap bitene kadar durmadan yazılır.
+**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); bütün üniteler ve mukaddime yazıldı; okumalar ve son denetimler bitti; yayın onayı bekleniyor.** “devam” denince kitap bitene kadar durmadan yazılır.
 
 | İş | Durum |
 |---|---|
@@ -10,7 +10,8 @@ Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
 | Mukaddime (00.txt) | yazıldı |
 | İki okuma, hoca okuması | birinci okuma bitti (59 / 59 parça); ikinci okuma (yalnız Türkçe) bitti (26 / 26 parça) |
 | Dikkat | 21. ünitenin şerh metni (`serhmetni`) elle düzeltildi; `hazir.py 21` çalıştırılmaz |
-| Yayın | yok |
+| Son denetim | nazım, şiir, âyet harekesi, vezin, Telhîs cetveli, PDF (1061 sayfa, 12,5 MB; her sayfasına bakıldı), 390/820/1440 ekran bitti |
+| Yayın | yok; sahibinin onayı bekleniyor |
 
 ## Derleme
 `KAY` klasöründeki kaynak kitaplar depoda değildir (`<anahtar>.jsonl`; anahtarlar `kaynak/ukudcuman-unite/kaynak.json`).
