@@ -56,6 +56,7 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
             p=[x.strip() for x in v.split('|')];assert len(p)==(5 if t=='lg' else 3),f'{f}:{no}'
             if t=='lg':p[1]=ayet(p[0],p[1]);H+=1
             if o is None:o={};c['o'].append(o)
+            if t=='sn':p.append(str(len(o.get('lg',[]))))   # cetveldeki yeri: kaçıncı kelimeden sonra
             o.setdefault(t,[]).append(p)
         elif t=='ar':o['ar']=v
         elif t=='ck':
