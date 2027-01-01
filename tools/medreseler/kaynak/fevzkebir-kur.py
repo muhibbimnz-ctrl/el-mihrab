@@ -62,6 +62,7 @@ def denetle(u,P):
         if p.count('(')!=p.count(')'):print('PARANTEZ',u,p[:50]);ER+=1
         if not re.search('['+FRS+']',p) and (h:=harekesiz(p.split('‖')[-1].replace('ـ',''))):print('HAREKESİZ',u,h[:12]);ER+=1   # lg: âyeti mushaf yazısıyla basılır
 def isk(s):
+    s=re.sub('[ىی]ٰ(?=[ء-ي])','',s)   # mushafta kelime ortası ىٰ = elif
     s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656{}]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','').replace('يي','ي').replace('لل','ل')
 def ayetbak(u,b):   # metinde ﴿…﴾ içindeki her söz, aynı öbekte [[A s:n]] ile gösterilen bir âyette bulunmalıdır
     global ER
