@@ -1,7 +1,7 @@
 # Ukūdü’l-cümân: devam notu
 
 Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
-**Durum: örnek safhası bitti, sahibinin “devam” sözü bekleniyor.** “devam” denince kitap bitene kadar durmadan yazılır.
+**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü bekleniyor.** “devam” denince kitap bitene kadar durmadan yazılır.
 
 | İş | Durum |
 |---|---|
@@ -20,6 +20,12 @@ Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
 
 Düzeltme `kaynak/ukudcuman-unite/NN.txt` içinde yapılır; `serh/ukudcumanN.txt` elle değiştirilmez.
 `kur` bir öbekte aynı sayfaya verilen ikinci dipnotun ibaresini denetlemez; ayrıca hepsi tek tek aranır. Arapça «…» içinde `:` ve `…` kullanılmaz, telefonda sıra bozulur.
+
+## Düzen (sahibinin sözü, 1 Ocak 2027)
+Süyûtî'nin kendi şerhi baştan sona, harekeli Arapçası ve atlanmamış tercümesiyle verilir; el-Mihrâb'ın izahı kısaltılmıştır, şerhin söylediğini tekrar etmez.
+Öbek: `bs:` `b:` `t:`, sonra `sm:` (Arapça paragraf) + `st:` (tercümesi) çiftleri, sonra `mh:` `tb:` `kd:` `dk:`. Ünite sonunda `oz:`. Yalnız şerhten ibaret öbekte `b:`/`t:` bulunmaz. `k:` kullanılmaz.
+`sm` satırları harekesi atılınca `kaynak/ukudcuman-serhmetni.txt` ile kelimesi kelimesine aynı olmalıdır; `kur` bunu denetler. Yeni ünitenin esas metni önce oraya konur (`ukudcuman-serhmetni.py` yardım eder).
+Mürşidî elden okunur; okunan satırlar `ukudcuman-el-kaynak.txt`'dedir.
 
 ## Ünite planı (42)
 1 Hutbe 1–8 · 2 Mukaddime: fesâhat ve belâgat 9–42

@@ -125,3 +125,6 @@ Okunmayana "okundu", bakılmayana "bakıldı" denmez.
 
 ## 15. RAPOR
 Kısa: beyit, ünite, dipnot ve PDF sayfa sayısı; Süyûtî'nin Telhîs'e kattığı ve ondan ayrıldığı mühim yerler; bulunamayanlar; hocaya sorulacak yerler; benim karar vereceklerim; Telhîs için hazır olanlar. Yayından sonra, et-Teshîl'deki üslupta iki reklam görseli.
+
+## EK (sahibinin sözü, 1 Ocak 2027)
+"Dostum şu suyitinin şerhi ile beraber tercüme edeceksin." Sorulunca verilen karar: Süyûtî'nin kendi şerhi baştan sona, harekeli Arapçası ve tam tercümesiyle sayfada bulunur; şimdiki izahlar kısaltılıp kalır (yalnız şerhin açmadığı yerler, Telhîs'le fark, kaynaklar; aynı söz iki defa söylenmez).

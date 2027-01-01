@@ -48,7 +48,7 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
         if l[:2]=='##':a,t=[x.strip() for x in l[2:].split('|')];c={'a':a,'t':t,'g':[],'o':[],'s':[],'oz':[],'al':[]};B.append(c);o=None;continue
         if l[0]=='|':tb['t'].append([x.strip() for x in l.strip('|').split('|')]);continue
         if l[:4]=='sr: ':o={'sh':l[4:].strip()};c['o'].append(o);continue
-        m=re.match(r'(g|lg|sn|bs|b|p|t|w|kd|k|dk|ms|mh|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
+        m=re.match(r'(g|lg|sn|sm|st|bs|b|p|t|w|kd|k|dk|ms|mh|or|hd|oz|al|tb|s|l|ar|ck|ky): *(.*)',l);assert m,f'{f}:{no}';t,v=m[1],m[2]
         if t=='g':c['g'].append(v)
         elif t=='bs':o={'h':['',v],'p':[]};c['o'].append(o)   # öbek başlığı (metnin üstünde), ardından p:
         elif t=='b':
@@ -65,6 +65,7 @@ for f in sorted(glob.glob(f'tools/medreseler/serh/{k}[{os.environ.get("SERH_N","
             if o is None:o={};c['o'].append(o)
             if t=='sn':p.append(str(len(o.get('lg',[]))))   # cetveldeki yeri: kaçıncı kelimeden sonra
             o.setdefault(t,[]).append(p)
+        elif t in('sm','st'):o.setdefault('su',[]).append(v)   # nâzımın şerhi: Arapça, tercüme, Arapça, tercüme …
         elif t=='ar':o['ar']=v
         elif t=='ck':
             import cekim;p=[x.strip() for x in v.split('|')];assert len(p)==4,f'{f}:{no}';tb={'b':p[3],'t':cekim.tablo(*p[:3]),'ck':1};o.setdefault('tb',[]).append(tb)
@@ -84,9 +85,9 @@ if MK:B[0]['mk']=MK
 if X:raise SystemExit(f'{X} misal bulunamadı')
 for b in B:
     for x in b['o']:
-        assert (x.get('k') or x.get('kd') or x.get('w')) if 'sh' in x else (x.get('t') or x.get('lg') or x.get('sn')) and (x.get('k') or any('sh' in q for q in b['o'])),x
+        assert x.get('su') or ((x.get('k') or x.get('kd') or x.get('w')) if 'sh' in x else (x.get('t') or x.get('lg') or x.get('sn')) and (x.get('k') or any('sh' in q for q in b['o']))),x
         x.setdefault('k',[]) if 'sh' in x and 'w' not in x else 0
-        dn={int(q) for u in('t','lg','sn','k','ms','kd','dk') for y in ([x.get('t','')] if u=='t' else [z for r in x.get(u,[]) for z in r] if u in('lg','sn') else x.get(u,[])) for q in re.findall(r'\[\^(\d+)\]',y)}|{int(q) for z in x.get('tb',[]) for r in z['t'] for y in r for q in re.findall(r'\[\^(\d+)\]',y)}
+        dn={int(q) for u in('t','lg','sn','su','k','mh','ms','kd','dk') for y in ([x.get('t','')] if u=='t' else [z for r in x.get(u,[]) for z in r] if u in('lg','sn') else x.get(u,[])) for q in re.findall(r'\[\^(\d+)\]',y)}|{int(q) for z in x.get('tb',[]) for r in z['t'] for y in r for q in re.findall(r'\[\^(\d+)\]',y)}
         assert not dn or dn==set(range(min(dn),min(dn)+len(x.get('ky',[])))),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),str(x.get('sh') or x.get('t') or x.get('h'))[:60])
         assert '¶' not in x.get('t','') or len(x['p'])==x['t'].count('¶')+1,('p: sayısı ¶ ile uyuşmuyor',x.get('t','')[:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x.get('t','')[:60])
@@ -113,7 +114,7 @@ def lugat(q):   # cetvel, metindeki sırasıyla
     return R
 y(f'{CK}/serh/{k}.json',B);y(f'{CK}/metin/{k}.json',[[b['a'],['~'+'~'.join(x[:2]) for q in b['o'] for x in q.get('b',[])]+[x for q in b['o'] for x in q.get('p',[])+lugat(q)]] for b in B])
 print(len(B),'bölüm',sum(len(q.get('b',[])+q.get('p',[])) for b in B for q in b['o']),'beyit/paragraf',sum(len(b['o']) for b in B),'şerh öbeği',H,'âyet,',HD,'hadis doğrulandı',sum(len(b['s']) for b in B),'soru')
-print(sum(len(b['al']) for b in B),'temrin',sum(len(b['oz']) for b in B),'özet maddesi',sum(len(' '.join(sum((q.get(t,[]) for q in b['o'] for t in('k','ms','kd','dk')),[])+b['g']).split()) for b in B),'şerh kelimesi')
+print(sum(len(b['al']) for b in B),'temrin',sum(len(b['oz']) for b in B),'özet maddesi',sum(len(' '.join(sum((q.get(t,[]) for q in b['o'] for t in('su','k','mh','ms','kd','dk')),[])+b['g']).split()) for b in B),'şerh kelimesi')
 import subprocess,difflib
 # karşılaştırma kaynağı: önce tools/medreseler/kaynak/<kitap>.txt (# ile başlayan satır açıklama, ~a~b beyit), yoksa ilk eklenen harekesiz metin
 KY=f'tools/medreseler/kaynak/{k}.txt';E=None

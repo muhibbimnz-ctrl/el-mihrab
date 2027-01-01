@@ -3,6 +3,7 @@ kaynak/ukudcuman.txt (numaralı, harekeli nazım: `no | sadr | acz`), kaynak/uku
 Ünitede beyit elle yazılmaz: `b: 9-10` o beyitleri ukudcuman.txt'den alır. Ünitenin her beyti sırasıyla ve bir kere geçmelidir; eksik, fazla veya harekesiz beyitte hata verir. Öbek başına tek `t:`.
 Dipnot satır içinde: [[ser 7|ne alındı|sayfadaki Arapça ibare]]; aynı öbekte ikinci defa [[ser 7]]. İbare sayfada yoksa hata verir. Çok ciltli: [[arus 2/36|…|…]].
 Âyet dipnotu [[A 2:18]]: tamamı data/kk'dan, meâli ukudcuman-meal.txt'den gelir. İzahtaki ﴿…﴾ sözü, öbekte [[A s:n]] ile gösterilen bir âyette bulunmalıdır. Hadis: [[buh 3382|…|…]], [[msl 1171|…|…]] (sayı, hadis numarasıdır).
+Şerh: `sm:` Süyûtî'nin şerhinden harekeli Arapça paragraf, hemen altında `st:` tam tercümesi. Harekesi atılınca kaynak/ukudcuman-serhmetni.txt'deki ünitenin kelimesi kelimesine aynısı olmalıdır. Yalnız şerhten ibaret öbekte (mukaddime, fâide) b: ve t: bulunmaz.
 İzah içinde şiir şahidi: {sadr ~ acz}. oz: 3–6 özet maddesi. Soru, temrin, ezber, kelime listesi yoktur."""
 import sys,re,glob,importlib.util,os,json
 K='ukudcuman';KL=f'tools/medreseler/kaynak/{K}-unite/';AY=json.load(open(KL+'kaynak.json',encoding='utf8'))
@@ -29,6 +30,10 @@ for l in open(f'tools/medreseler/kaynak/{K}.txt',encoding='utf8'):
     if m:=re.match(r'# (\d+)\.',l):un=int(m[1]);UB[un]=[]
     elif l.strip():
         n,a,b=[x.strip() for x in l.split('|')];assert int(n) not in BYT,n;BYT[int(n)]=(a,b);UB[un].append(int(n))
+SMT={}
+for l in open(f'tools/medreseler/kaynak/{K}-serhmetni.txt',encoding='utf8'):   # şerhin esas metni (harekesiz), ünite ünite
+    if m:=re.match(r'# (\d+)\.',l):sn_=int(m[1]);SMT[sn_]=[]
+    elif l.strip() and l[0]!='#':SMT[sn_].append(l.strip())
 FRS='پچژگکی';MEAL={};AYE={}
 for l in open('tools/medreseler/kaynak/ukudcuman-meal.txt',encoding='utf8'):
     if m:=re.match(r'(\d+:\d+)\| *(.+)',l):MEAL[m[1]]=m[2].strip()
@@ -58,6 +63,12 @@ def denetle(u,N):
     if N!=UB[u]:print('EKSİK/FAZLA/SIRASIZ BEYİT',u,'eksik',sorted(set(UB[u])-set(N)),'fazla',sorted(set(N)-set(UB[u])),'tekrar',sorted({n for n in N if N.count(n)>1}));ER+=1
     for n in N:
         if h:=harekesiz(' '.join(BYT.get(n,('','')))):print('HAREKESİZ',u,n,h);ER+=1
+def serhmetni(u,S):   # şerhte eksik, fazla veya harekesiz kelime kalmasın
+    global ER
+    P,Q=dizi(' '.join(SMT.get(u,[]))),dizi(' '.join(S))
+    for o,i,j,a,c in difflib.SequenceMatcher(None,P,Q,autojunk=False).get_opcodes():
+        if o!='equal':print('ŞERH METNİ FARKI',u,'kaynak:',' '.join(P[i:j]),'→ sende:',' '.join(Q[a:c]),'|',' '.join(Q[max(0,a-4):c+3]));ER+=1
+    if h:=harekesiz(re.sub('﴿.*?﴾|ـ','',' '.join(S))):print('ŞERHTE HAREKESİZ',u,h);ER+=1
 def ac(l):   # b: 9-10 → beyit satırları
     a,_,b=l[3:].strip().partition('-');return [int(x) for x in range(int(a),int(b or a)+1)]
 def isk(s):
@@ -97,10 +108,14 @@ for f in F:
         elif B:B[-1].append(l)
         else:bas.append(l)
     denetle(int(u),[n for b in B for l in b if l[:3]=='b: ' for n in ac(l)])
+    serhmetni(int(u),[l[4:] for b in B for l in b if l[:4]=='sm: '])
     for b in B:b[:]=[y for l in b for y in ([f'b: {BYT[n][0]} | {BYT[n][1]} | {n}' for n in ac(l) if n in BYT] if l[:3]=='b: ' else [l])]
     cik=[]
     for b in B:   # öbekte önce metin ve tercüme, sonra izah: önce bütün p:, sonra bütün t: (ikinciden itibaren ¶); ekranda çift çift basılır
         if re.search(r'[tk].*b',''.join(l[0] for l in b if l[:3] in('b: ','t: ','k: '))):print('İZAHTAN SONRA METİN (yeni bs: aç)',u,b[0]);ER+=1
+        z=[l[:2] for l in b if l[:4] in('sm: ','st: ')]
+        if z!=['sm','st']*(len(z)//2):print('HER sm: ALTINDA BİR st: OLUR',u,b[0],z);ER+=1
+        if z and not any(l[:3] in('b: ','t: ') for l in b):continue   # yalnız şerhten ibaret öbek
         if sum(l[:3]=='t: ' for l in b)!=1 or not any(l[:3]=='b: ' for l in b):print('ÖBEKTE BEYİT VE TEK TERCÜME OLUR',u,b[0]);ER+=1
     for b in B:
         ayetbak(u,b)
@@ -112,15 +127,15 @@ for f in F:
                 N[x[0]]=(x[1],x[2] if len(x)>2 else '')
         b=[l for l in b if l[:2]!='N ']
         for l in b:
-            if not re.match(r'(bs|b|p|t|k|mh|ms|kd|dk|or|hd|tb|lg|sn): |\|',l):sys.exit(f'{u} satır: {l[:80]}')
+            if not re.match(r'(bs|b|p|t|sm|st|k|mh|ms|kd|dk|or|hd|tb|lg|sn): |\|',l):sys.exit(f'{u} satır: {l[:80]}')
             pass   # izahta her paragraf atıf taşımaz: ibareyi açan söz el-Mihrâb'ındır, başkasının görüşü mutlaka dipnotludur
-        sira=[l for z in('k: ','mh: ','ms: ','kd: ','dk: ') for l in b if l.startswith(z)];b=[l for l in b if not re.match('(k|mh|ms|kd|dk): ',l)];i=max(j for j,l in enumerate(b) if l[:3]=='t: ' or l[:4] in('lg: ','sn: '))+1;b=b[:i]+sira+b[i:];m={}
+        srh=[l for l in b if l[:4] in('sm: ','st: ')];sira=srh+[l for z in('k: ','mh: ','ms: ','kd: ','dk: ') for l in b if l.startswith(z)];b=[l for l in b if not re.match('(sm|st|k|mh|ms|kd|dk): ',l)];i=max(j for j,l in enumerate(b) if l[:3]=='t: ' or l[:4] in('lg: ','sn: ','bs: '))+1;b=b[:i]+sira+b[i:];m={}
         def gg(x):
             if x[1] not in N:print('NOTU YOK',u,b[0][:40],x[1]);N[x[1]]=('?','')
             m.setdefault(x[1],len(m)+1);return '[^%d]'%m[x[1]]
         b=[l for l in b if l!='bs: ·']
         yz_=''.join(l for l in b if l[:2]=='p:');tz=''.join(l for l in b if l[:2]=='t:')
-        if not any(l[:3] in('k: ','kd:') for l in b) :print('ŞERHSİZ ÖBEK',u,tz[:60]);ER+=1
+        if not any(l[:3] in('k: ','kd:','sm:') for l in b) :print('ŞERHSİZ ÖBEK',u,tz[:60]);ER+=1
         PP=[l for l in b if l[:3]=='p: '];TT=[l for l in b if l[:3]=='t: ']
         if len(PP)!=len(TT) and not(not PP and len(TT)==1 and any(l[:3]=='b: ' for l in b)):print('ÇİFT SAYISI',u,b[0][:50],len(PP),len(TT));ER+=1
         if PP and any(l[:3]=='b: ' for l in b):print('BEYİT AYRI ÖBEKTE OLUR',u,b[0][:50]);ER+=1   # PDF beyti nesrin üstüne basar
