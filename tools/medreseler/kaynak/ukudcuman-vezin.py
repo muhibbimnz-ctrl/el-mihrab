@@ -15,7 +15,7 @@ def hece(t):
         # vasıl elifi
         if re.match('ا(?!\u064b)',w) and n:w=('~'+w[1:])
         elif re.match('ا',w):w='أَ'+w[1:]
-        w=re.sub(r'^([وفبك][\u064e\u0650])ا(?=[\u0621-\u064a](?:\u0652|ل|\u0651)|لْ|ل)',r'\1~',w)
+        w=re.sub(r'^((?:[وف]\u064e)?[وفبك][\u064e\u0650])ا(?=[\u0621-\u064a](?:\u0652|ل|\u0651)|لْ|ل)',r'\1~',w)
         w=re.sub('~ل(?=[\u0621-\u064a]\u0651)','~',w);w=re.sub('^(أَ)ل(?=[\u0621-\u064a]\u0651)',r'\1',w)
         w=re.sub('^(لِ)ل(?=[\u0621-\u064a]\u0651)',r'\1',w)
         o.append(w)
@@ -46,7 +46,7 @@ if __name__=='__main__':
             m=m.strip().replace('هَهُنَا','هَاهُنَا').replace('ذَلِكَ','ذَالِكَ').replace('ٌ اوْ','ُنَوْ').replace('ًى','ً').replace('وَلِلتَّ','وَلِتَّ').replace('الرَّحْمَنِ','الرَّحْمَانِ');b=hece(m);r=cozum(b)
             if not r:
                 # hâ zamirinin işbâ'ı
-                P=[q.start() for q in re.finditer('ه[\u064f\u0650](?= |$)',m)];ok=False
+                P=[q.start() for q in re.finditer('(?:ه|(?<=[هكت][\u064f\u0650])م)[\u064f\u0650](?= |$)',m)];ok=False
                 for z in range(1,1<<len(P)):
                     y=m
                     for j in reversed(range(len(P))):
