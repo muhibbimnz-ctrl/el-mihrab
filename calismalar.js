@@ -37,7 +37,8 @@ window.MDC=[
   ["ukudcuman","Ukūdü’l-cümân","عقود الجمان",42]],"mor"],
  ["mantik","Mantık","المنطق","#4e2b66",[
   ["tmantik","Teysîrü’l-Mantık","تيسير المنطق",28],
-  ["mirkat","el-Mirkāt","المرقاة",47]],"siyah"],
+  ["mirkat","el-Mirkāt","المرقاة",47],
+  ["sullem","es-Süllemü’l-müravnak","السلم المرونق",16]],"siyah"],
  ["tecvid","Tecvid","التجويد","#1f5b6e",[
   ["tuhfe","Tuhfetü’l-Etfâl","تحفة الأطفال",10],
   ["cezeriyye","el-Cezeriyye","الجزرية",24],

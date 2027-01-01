@@ -1,6 +1,6 @@
 # es-Süllem: kaldığımız yer
 
-**Safha:** kitap ve §14/1–7 bitti. main'e yayın sahibinin onayını bekliyor. Yayından sonra: canlı kontrol, rapor (§15), iki görsel.
+**Safha:** yayında (sw v1287). Sahibi onayladı: ad “müravnak”, vefat 983/1575. Kalan: iki reklam görseli.
 
 ## Kararlar (sahibi onayladı)
 - Esas metin Mâhir Osman neşri. Kitabın adı **müravnak**. Sitedeki fazla beyit dışarıda. 88–93. beyitler şekillere dağıtıldı. Ayrılan terimlerde *Talîmü'l-mantık* esas.

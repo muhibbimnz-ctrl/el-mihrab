@@ -52,7 +52,7 @@ for(const k of Object.keys(OKU)){const [ad,ar,mu,vf,il,tan]=K[k],yol='ders/'+slu
 <a class="btn" href="../medreseler.html#k-${k}">Kitabı aç ve oku</a>
 ${med.length?`<h2>Okutulduğu medreseler</h2><p>${e(med.join(', '))}</p>`:''}
 <h2>${SERH[k]?'Üniteler':'Bölümler'}</h2><ul class="liste">${B.slice(0,150).map((b,i)=>`<li${arapca(b[0])&&!/[a-zçğıöşü]/i.test(b[0])?' class="ar" lang="ar" dir="rtl"':''}>${e(b[0])}${b[1]?`<small>${e(b[1])}</small>`:''}</li>`).join('')}</ul>${B.length>150?`<p>…ve ${B.length-150} bölüm daha.</p>`:''}`;
- yaz({yol,kok:'../',baslik:`${ad} (${ar}) ${k==='mihrab'?'– Türkçe tefsir':SERH[k]?'– Arapça metin, tercüme ve şerh':'– Arapça metin'} | el-Mihrâb`,tanim:`${ad}: ${tan} ${k==='mihrab'?'':SERH[k]?'Arapça metin, Türkçe tercüme, açıklama ve alıştırmalar':'Arapça metni'} el-Mihrâb Medrese bölümünde ücretsiz.`,govde,
+ yaz({yol,kok:'../',baslik:`${ad} (${ar}) ${k==='mihrab'?'– Türkçe tefsir':SERH[k]?'– Arapça metin, tercüme ve şerh':'– Arapça metin'} | el-Mihrâb`,tanim:`${ad}: ${tan} ${k==='mihrab'?'':k==='sullem'?'Arapça metin, nâzımın şerhi, Türkçe tercüme ve izah':SERH[k]?'Arapça metin, Türkçe tercüme, açıklama ve alıştırmalar':'Arapça metni'} el-Mihrâb Medrese bölümünde ücretsiz.`,govde,
   ld:Object.assign({'@context':'https://schema.org','@type':'Book',name:ad,alternateName:ar,about:ILIM[il],url:SITE+'/'+yol,isAccessibleForFree:true,publisher:yayinci},kisi?{author:{'@type':'Person',name:mu}}:{})});
  (RAF[il]=RAF[il]||[]).push([yol,ad,ar,k==='mihrab'?'Türkçe tefsir':SERH[k]?'Metin, tercüme ve şerh':'Arapça metin'])}
 /* Dil dersleri */
