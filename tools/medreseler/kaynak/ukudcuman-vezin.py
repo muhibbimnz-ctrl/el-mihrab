@@ -3,6 +3,7 @@ import re,sys
 def hece(t):
     t=re.sub('([\u064b-\u0650\u0652])\u0651','\u0651\\1',t.replace('ٱ','ا'));H='[\u064b-\u0652]'
     t=re.sub('اللَّه','اللَاه',t).replace('لِلَّه','لِلْلَاه').replace('اللَاه','اللَّاه').replace('هَذ','هَاذ').replace('لَكِن','لَاكِن').replace('هَؤُ','هَاؤُ').replace('الرَّحْمَن','الرَّحْمَان')
+    t=re.sub('ٍ ا(?=وْ)','ِنَ',t);t=re.sub('ٌ ا(?=وْ)','ُنَ',t)   # عَقْلٍ اوْ (nakil)
     t=t.replace('آ','ءَا');t=re.sub('[،؛:.]','',t)
     t=re.sub(r'هِ (?=[^ا])|هِ$',lambda m:m[0].replace('هِ','هِي'),t) if 0 else t
     W=t.split();s=''

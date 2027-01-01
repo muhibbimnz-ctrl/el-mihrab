@@ -26,6 +26,7 @@ def metin(u,H,D):
     for a,b in D.get(u,[]):
         a,b=nfc(a),nfc(b)
         hr='[\u064b-\u065f\u0670]*\\s*';x=re.compile(hr.join(re.escape(c) for c in re.sub('[\\s\u064b-\u0650\u0652-\u065f]','',a)));n=len(x.findall(t))
+        if t.count(a)==1:t=t.replace(a,b);continue
         if n!=1:print('DÜZELTME',u,n,a)
         t=x.sub(lambda m:b+' ',t,count=1)
     return [x.strip() for x in t.split('⏎') if x.strip()]
