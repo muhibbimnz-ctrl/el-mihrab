@@ -62,7 +62,7 @@ def denetle(u,P):
         if p.count('(')!=p.count(')'):print('PARANTEZ',u,p[:50]);ER+=1
         if not re.search('['+FRS+']',p) and (h:=harekesiz(p.split('‖')[-1].replace('ـ',''))):print('HAREKESİZ',u,h[:12]);ER+=1   # lg: âyeti mushaf yazısıyla basılır
 def isk(s):
-    s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656{}]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','')
+    s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656{}]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','').replace('يي','ي')
 def ayetbak(u,b):   # metinde ﴿…﴾ içindeki her söz, aynı öbekte [[A s:n]] ile gösterilen bir âyette bulunmalıdır
     global ER
     R=[r for l in b for r in re.findall(r'\[\[A (\d+:\d+)\]\]',l)]
@@ -99,6 +99,10 @@ for f in F:
         else:bas.append(l)
     denetle(int(u),[x for b in B for l in b for x in ([l[3:]] if l[:3] in('p: ','b: ') else parca(l))])
     cik=[]
+    for b in B:   # öbekte önce metin ve tercüme, sonra izah: önce bütün p:, sonra bütün t: (ikinciden itibaren ¶); ekranda çift çift basılır
+        if re.search(r'k(?:.*)p',''.join(l[0] for l in b if l[:3] in('p: ','t: ','k: '))):print('İZAHTAN SONRA METİN (yeni bs: aç)',u,b[0]);ER+=1
+        P=[l for l in b if l[:3]=='p: '];TT=[l[3:].lstrip('¶ ') for l in b if l[:3]=='t: ']
+        b[:]=[l for l in b if l[:4]=='bs: ']+P+[('t: ¶' if n else 't: ')+q for n,q in enumerate(TT)]+[l for l in b if l[:3] not in('p: ','t: ') and l[:4]!='bs: ']
     for b in B:
         ayetbak(u,b);b[:]=[re.sub('﴿([^{}]+?)﴾',r'﴿{\1}﴾',l) if l[:3]=='p: ' else l for l in b]
         N={}
