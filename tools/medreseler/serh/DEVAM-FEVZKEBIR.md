@@ -3,7 +3,7 @@
 Komut: `KOMUT-FEVZKEBIR.md` (aynen; her işten önce okunur). Dal: `claude/sira-fevzkebir`. Raf: tefsir. Anahtar: `fevzkebir`.
 
 ## Durum
-Biten: 1–36. Sıradaki: 37 (Mücâdele – Tahrîm).
+Biten: 1–37. Sıradaki: 38 (Mülk – Mürselât).
 
 ## Sahibinin kararları
 1. İlk dört bâbda düzeltilmemiş eski Arapça tercüme esas alınır (Nûr Muhammed, Karaçi + Selefiyye, Lahor). Medîne baskısının düzeltmeleri yalnız dipnotta ve notlarda gösterilir.
