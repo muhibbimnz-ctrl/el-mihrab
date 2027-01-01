@@ -1,0 +1,20 @@
+"""el-Fevzü'l-kebîr'in izah kaynaklarını shamela.ws'den sayfa sayfa indirir: KAY=<klasör> python3 fevzkebir-indir.py [anahtar …]
+Çıktı $KAY/<anahtar>.jsonl (ham HTML). Yarıda kalırsa yeniden çalıştırılır, inen sayfa yeniden istenmez. Kaynak metinler depoya konmaz."""
+import subprocess,sys,re,json,time,os
+from concurrent.futures import ThreadPoolExecutor
+KITAP={'huc':(773,900),'bur':(11436,1950),'itk':(11728,1500),'fus':(13897,260),'muh':(13896,360)}
+# yalnız gereken sayfaları alınan kaynaklar: (Şâmile no, [dijital sayfa …])
+SAYFA={'buh':(1681,[6516]),'vec':(2547,[4,5,6,7,8]),'beg':(12217,[66,67,68,69,70]),'tab':(7798,[315,316]),'hkm':(2266,[3135,3136,3137]),'tir':(1435,[5040,5041]),'slb':(18686,[840,841])}
+def indir(k):
+    b,N=KITAP[k] if k in KITAP else SAYFA[k];F=os.environ['KAY']+f'/{k}.jsonl';var={json.loads(l)['id'] for l in open(F,encoding='utf8')} if os.path.exists(F) else set()
+    def al(p):
+        for d in (0,2,6,15):
+            time.sleep(d);t=subprocess.run(['curl','-sS','-m','60',f'https://shamela.ws/book/{b}/{p}'],capture_output=True,text=True).stdout
+            if '404 Page Not Found' in t:return None
+            m=re.search(r'<div class="nass[^>]*data-page-num="(\d*)"[^>]*>(.*?)(?:<div class="(?:clear|text-left|betaka)|<div id="appended_pages"|تحميل الصفحة التالية)',t,re.S)
+            if m:c=re.search(r'<title>[^<]*?ج(\d+)',t);return {'id':p,'c':int(c[1]) if c else 1,'s':int(m[1] or 0),'h':m[2]}
+    with ThreadPoolExecutor(4) as E,open(F,'a',encoding='utf8') as f:
+        for r in E.map(al,[p for p in (range(1,N+1) if isinstance(N,int) else N) if p not in var]):
+            if r:f.write(json.dumps(r,ensure_ascii=False)+'\n');f.flush()
+if __name__=='__main__':
+    for k in sys.argv[1:] or [*KITAP,*SAYFA]:indir(k);print(k)
