@@ -81,7 +81,7 @@ def ayetbak(u,b):
     R=[r for l in b for r in re.findall(r'\[\[A (\d+:\d+)\]\]',l)]
     for l in b:
         for q in re.findall('﴿(.+?)﴾',l) if l[:2]!='N ' else []:
-            if not any(isk(q) in isk(aye(r)) for r in R):print('ÂYET',u,q,R);ER+=1
+            if not any(isk(q) in isk(aye(r)) for r in R) and not any(isk(q) in isk(aye(r)+aye(z)) for r,z in zip(R,R[1:])):print('ÂYET',u,q,R);ER+=1
 F=sorted([f for f in glob.glob(KL+'[0-9]*.txt') if os.path.basename(f)!='00.txt'],key=lambda f:int(os.path.basename(f)[:-4]));T={};dip=0
 for f in F:
     u=os.path.basename(f)[:-4];L=[l.rstrip() for l in open(f,encoding='utf8') if l.strip()];bas=[];B=[];son=[]

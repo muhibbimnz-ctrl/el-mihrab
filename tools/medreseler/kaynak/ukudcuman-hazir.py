@@ -20,11 +20,11 @@ def metin(u,H,D):
         l=l.strip()
         if not l or re.fullmatch(r'\[\d+\]',l):continue
         l=re.sub(r'^«s\d+» ','',l);l=re.sub('(﴿.*?﴾)<.*?>',r'\1',l).replace('[','').replace(']','')
-        if len(l.split())<=6 and not re.search('[.،:﴿{]',l):continue
+        if len(l.split())<=6 and not (o and o[-1].rstrip()[-1:]==':') and not re.search('[.،:﴿{]',l):continue
         o.append(l)
     t=' ⏎ '.join(o)
     for a,b in D.get(u,[]):
-        a,b=nfc(a),nfc(b)
+        a,b=(re.sub('<[^>]*>','',nfc(z)) for z in(a,b))
         hr='[\u064b-\u065f\u0670]*\\s*';x=re.compile(hr.join(re.escape(c) for c in re.sub('[\\s\u064b-\u0650\u0652-\u065f]','',a)));n=len(x.findall(t))
         if t.count(a)==1:t=t.replace(a,b);continue
         if n!=1:print('DÜZELTME',u,n,a)
