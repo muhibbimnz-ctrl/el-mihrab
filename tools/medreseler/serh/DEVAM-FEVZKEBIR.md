@@ -3,7 +3,7 @@
 Komut: `KOMUT-FEVZKEBIR.md` (aynen; her işten önce okunur). Dal: `claude/sira-fevzkebir`. Raf: tefsir. Anahtar: `fevzkebir`.
 
 ## Durum
-§1 örneği sahibine gösterildi; "devam" dedi (1 Ocak 2027). Biten: 1–23. Sıradaki: 24 (Mâide).
+§1 örneği sahibine gösterildi; "devam" dedi (1 Ocak 2027). Biten: 1–24. Sıradaki: 25 (En’âm, A’râf).
 
 ## Sahibinin kararları
 1. İlk dört bâbda düzeltilmemiş eski Arapça tercüme esas alınır (Nûr Muhammed, Karaçi + Selefiyye, Lahor). Medîne baskısının düzeltmeleri yalnız dipnotta ve notlarda gösterilir.
