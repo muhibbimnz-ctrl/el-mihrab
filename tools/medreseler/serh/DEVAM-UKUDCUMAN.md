@@ -5,8 +5,8 @@ Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
 
 | İş | Durum |
 |---|---|
-| Metin | 749 / 1006 beyit (1–749) |
-| Üniteler | 29 / 42 (1–29) |
+| Metin | 762 / 1006 beyit (1–762) |
+| Üniteler | 30 / 42 (1–30) |
 | Mukaddime (00.txt) | yalnız rumuz cetvelleri; en son yazılacak |
 | İki okuma, hoca okuması | yapılmadı |
 | Yayın | yok |
