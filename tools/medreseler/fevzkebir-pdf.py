@@ -91,7 +91,7 @@ if SIK:EK+='''@page{margin:13mm 13mm 14mm}.bm .ns{font-size:13.7pt;line-height:1
 f=lambda y:'data:font/woff2;base64,'+base64.b64encode(open(y,'rb').read()).decode()
 A='/tmp/amiri/package/files/amiri-'
 EK+='.q.rk.ky p.not{font-size:8.6pt;line-height:1.75}.q.rk.ky bdi.ar{font-size:11pt;line-height:1.5}.q:has(>table.lgt){break-inside:auto}.lgt tr{break-inside:avoid}.sr .lgs small,.lgt .lgs small{font-size:9.6pt;color:#222}.lgt{margin-bottom:9pt}'
-EK+='.lgt .ar{display:block;text-align:right;font-size:14pt;line-height:1.7;color:#1d4a57}.lgt .nb{color:#8f3b1c}.lgt small{display:block;font-size:9.6pt;line-height:1.42}.lgt td:first-child{width:34%}.lgt td:last-child{width:1%;white-space:nowrap;padding-top:8pt;color:#6b6350}.lgt .lgs td{width:auto;white-space:normal;background:#eef3ea;padding:5pt 8pt}'
+EK+='.lgt .ar{display:block;text-align:right;font-size:14pt;line-height:1.7;color:#1d4a57}.lgt .nb{color:#8f3b1c}.lgt small bdi.ar{display:inline;font-size:1.25em;line-height:1;color:inherit}.lgt small{display:block;font-size:9.6pt;line-height:1.42}.lgt td:first-child{width:34%}.lgt td:last-child{width:1%;white-space:nowrap;padding-top:8pt;color:#6b6350}.lgt .lgs td{width:auto;white-space:normal;background:#eef3ea;padding:5pt 8pt}'
 css=''.join(f"@font-face{{font-family:Am;unicode-range:U+0-27,U+2A-10FFFF;font-weight:{w};src:url({f(A+'arabic-'+str(w)+'-normal.woff2')})}}" for w in(400,700))+f"@font-face{{font-family:Se;src:url({f('fonts/mx-serif.woff2')});font-weight:200 900}}@font-face{{font-family:Sa;src:url({f('fonts/mx-sans.woff2')});font-weight:200 900}}"+"""
 .nb{color:#9c2f1f;font-weight:400}@page{size:A5;margin:16mm 14mm 17mm}*{box-sizing:border-box}body{font:10.6pt/1.55 Se,Am,serif;color:#1d2a20;margin:0}.ar{font-family:Am;direction:rtl}bdi.ar{font-size:1.14em;line-height:1.72}p{margin:0 0 7pt;orphans:2;widows:2}h2,h3,.h,.on{break-after:avoid}.sk{display:inline-block;margin-inline-end:9pt}.kw{break-inside:avoid}h1,h2,h3{font-family:Se;color:#0f4a35}
 .kp{height:172mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1.4pt solid #c39a4e;outline:.6pt solid #c39a4e;outline-offset:-5pt;page-break-after:always;padding:12mm}.kp .ar{font-size:34pt;line-height:1.5;color:#0f4a35}.kp h1{font-size:23pt;margin:4pt 0}.kp small{font:10pt Sa;color:#6b6350}
@@ -102,10 +102,10 @@ table{width:100%;border-collapse:collapse;font-size:9.4pt;line-height:1.35}td,th
 mukd=''.join(f'<h3>{yz(x[2:])}</h3>' if isinstance(x,str) and x[:2]=='# ' else f'<p>{yz(x)}</p>' if isinstance(x,str) else ('<div class="tk'+' gn'*any(len(r[-1])>24 for r in x['t'])+'">' if RZ else '')+f'<p class="on"><b>{yz(x["b"])}</b></p>'+tab(x['t'])+('</div>' if RZ else '') for x in Z[0].get('mk') or MUK)
 KN='<p class="not" style="margin-top:14pt">'+('Tercüme ve şerh' if k in('minhactalib',) else 'Hareke, tercüme ve şerh')+' el-Mihrâb’da hazırlandı. Okunması serbest, hakları mahfuzdur. '+('Görülen yanlış el-mihrab.com üzerinden bildirilebilir.' if IKR or SIK else 'Yanlış görürsen el-mihrab.com üzerinden bildir.')+'</p>'
 h=[f'<div class="kp"><div class="ar">{ar}</div><h1>{e(ad)}</h1><p>{e(mu)}</p><p>Harekeli metin, tercüme, şerh ve dipnotlar</p><br><small>el-Mihrâb · el-mihrab.com</small></div><section style="page-break-after:always"><h2 style="margin-bottom:12pt">Mukaddime</h2>'+mukd+('' if RZ else '<p style="text-align:right"><b>el-Mihrâb</b></p>')+KN*(k=='fevzkebir')+'</section><h2>İçindekiler</h2><div class="ic">'+''.join(f'<a href="#b{i}"><span>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</span><span class="ar">{z["a"]}</span></a>' for i,z in enumerate(Z))+'</div>'+KN*(k!='hallaf' and not IKR)]
-def lugat(o):   # Fethu'l-habîr: kelime, mânâsı, âyeti; sebeb-i nüzûl ve rivayet ayrı satırda, metindeki yerinde
+def lugat(o,ilki):   # Fethu'l-habîr: kelime, mânâsı, âyeti; sebeb-i nüzûl ve rivayet ayrı satırda, metindeki yerinde
     R=lambda n:''.join(f'<tr class="lgs"><td colspan="3"><span class="ar">{y[1]}</span><small>{yz(y[2])}</small></td></tr>' for y in o.get('sn',[]) if y[3]==str(n))
-    h='<div class="o">'+(f'<h3 class="bas">{yz(o["h"][1])}</h3>' if o.get('h') else '')+'<table class="lgt"><tr><th>Kelime</th><th>Mânâsı</th><th>Âyeti</th></tr>'+R(0)
-    for i,x in enumerate(o['lg'],1):h+=f'<tr><td><span class="ar nb">{x[1]}</span><small>{yz(x[3])}</small></td><td><span class="ar">{x[2]}</span><small>{yz(x[4])}</small></td><td>{x[0].replace(":","/")}</td></tr>'+R(i)
+    h=('<div class="o">'+(f'<h3 class="bas">{yz(o["h"][1])}</h3>' if o.get('h') else '') if ilki else '')+'<table class="lgt">'+('<tr><th>Kelime</th><th>Mânâsı</th><th>Âyeti</th></tr>' if o.get('lg') else '')+R(0)
+    for i,x in enumerate(o.get('lg',[]),1):h+=f'<tr><td><span class="ar nb">{x[1]}</span><small>{yz(x[3])}</small></td><td><span class="ar">{x[2]}</span><small>{yz(x[4])}</small></td><td>{x[0].replace(":","/")}</td></tr>'+R(i)
     return h+'</table>'
 def cif(o,ilki):return ('<div class="o">' if ilki else '')+'<div class="cift">'*(IKR or SIK)+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+('<span>'+yz(o["h"][1])+'</span>' if IKR else yz(o["h"][1]))+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{tnb(yz(o["t"]))}</p></div>')+'</div>'*(IKR or SIK)
 for i,z in enumerate(Z):
@@ -122,11 +122,12 @@ for i,z in enumerate(Z):
         if k=='kuduri':
             h.append('<div class="o'+' dv'*('dv' in o)+'">'+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+yz(o["h"][1])+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><span>{a}</span><span>{b}</span></div>' for a,b in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{yz(o["t"])}</p></div>'))
         else:
-            if o.get('lg'):h.append(lugat(o))
-            C=[] if o.get('lg') else [{**o,'t':t,'p':[q]} for t,q in zip(o['t'].split('\n¶'),o['p'])] if '\n¶' in o.get('t','') else [o]   # uzun öbek: her Arapça parça kendi tercümesiyle
+            L_=o.get('lg') or o.get('sn')
+            C=[] if L_ and not o.get('t') else [{**o,'t':t,'p':[q]} for t,q in zip(o['t'].split('\n¶'),o['p'])] if '\n¶' in o.get('t','') else [o]   # uzun öbek: her Arapça parça kendi tercümesiyle
             for ci,o_ in enumerate(C):
                 if ci:o_={**o_,'h':None,'n':[]}
                 h.append(cif(o_,not ci))
+            if L_:h.append(lugat(o,not C))   # metni de olan öbekte metin ve tercümesi tablodan önce basılır
         if o.get('w'):h.append('<div class="rk">'*RZ+ETI('k','Kelimeler')+'<p class="kw">'+''.join(f'<span><bdi class="ar">{a}</bdi> {yz(b)}</span>' for a,b in o['w'])+'</p>'+'</div>'*RZ)
         if 'k' in o:h+=['<div class="rk">'*RZ]+([] if k=='erbain' and o.get('sh') else [ETI('s','Şerh')])+[f'<p>{yz(x)}</p>' for x in o['k'] if not(o.get('kd') and x.startswith('**İzah:**') and k in('bulug','erbain'))]+['</div>'*RZ]
         if ET:h.append(tekek(o))
@@ -171,6 +172,20 @@ if k in('meani','kuduri') or SIK:   # nesneler sıkıştırılır (pip: pikepdf)
         import fitz;fz=fitz.open(y);us=8.5 if SIK else 0
         for i,s in enumerate(fz):
             if min([w[1] for w in s.get_text('words')] or [99])<38-us:q.pages[i].Contents=q.make_stream(q.pages[i].Contents.read_bytes()+f' q 1 g 72 {float(q.pages[i].mediabox[3])-47+us:.2f} 18 4.5 re f Q'.encode());print('iz',i+1,end=' ')
+        if SIK:   # sonraki satırın harekesinden sayfa dibine, rozetten sayfa başına düşen nokta kadar iz: öbür yazıdan ayrıksa örtülür
+            import numpy as np
+            def obek(r):
+                q=[r[0]]
+                for t in r[1:]:
+                    if abs(t-q[-1])>3:break
+                    q.append(t)
+                return min(q),max(q)
+            for i,s in enumerate(fz):
+                W,Y=s.rect.width,s.rect.height;g=s.get_pixmap(dpi=144,colorspace=fitz.csGRAY,clip=fitz.Rect(0,0,W,Y-40.2));a=np.frombuffer(g.samples,np.uint8).reshape(g.h,g.stride)[:,:g.w]<215;r=np.where(a.any(1))[0]
+                if not len(r):continue
+                for (u,v),dip in ((obek(r[::-1]),1),(obek(r),0)):
+                    x=np.where(a[u:v+1].any(0))[0]
+                    if a[u:v+1].sum()<40 and (u/2>549 if dip else v/2<41 and x[-1]/2<92):q.pages[i].Contents=q.make_stream(q.pages[i].Contents.read_bytes()+f' q 1 g {x[0]/2-1:.1f} {Y-v/2-1.5:.1f} {(x[-1]-x[0])/2+3:.1f} {(v-u)/2+2.5:.1f} re f Q'.encode())
         fz.close()
     pikepdf.settings.set_flate_compression_level(9);q.save(y,recompress_flate=k!='meani',object_stream_mode=pikepdf.ObjectStreamMode.generate);q.close()
 print(y,os.path.getsize(y)//1024,'KB')

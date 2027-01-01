@@ -106,7 +106,7 @@ for f in F:
         P=[l for l in b if l[:3]=='p: '];TT=[l[3:].lstrip('¶ ') for l in b if l[:3]=='t: ']
         b[:]=[l for l in b if l[:4]=='bs: ']+P+[('t: ¶' if n else 't: ')+q for n,q in enumerate(TT)]+[l for l in b if l[:3] not in('p: ','t: ') and l[:4]!='bs: ']
     for b in B:
-        ayetbak(u,b);b[:]=[re.sub('﴿([^{}]+?)﴾',r'﴿{\1}﴾',l) if l[:3]=='p: ' else l for l in b]
+        ayetbak(u,b)
         N={}
         for l in b:
             if l[:2]=='N ':
