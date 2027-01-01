@@ -13,7 +13,7 @@ def kal(t):
         elif c in '}﴾':o+=' ?[﴾}]'
         elif c==' ':o+=' +~?'
         elif re.match('[\u0621-\u064a]',c):o+=c+HR
-        else:o+=re.escape(c)
+        else:o+=re.escape(c)+'~?'
     return o
 def yer(l,t,yeni):
     B='(?<![\u0621-\u0652])';p=kal(t)
@@ -32,12 +32,18 @@ ptr=0
 for r in sys.stdin.read().split('\n'):
     if not r.strip():continue
     p=[sd(x) for x in r.split('§')]
+    if len(p)>1 and not any(p[1:]):continue
     if p[1]=='~':
         a,_,b=p[0].partition('-')
         for i in range(int(a)-1,int(b or a)):
             if L[i]:L[i]=L[i].replace('~','')
         continue
-    if p[0]:n=ptr=int(p[0])-1
+    if p[0]:
+        n=ptr=int(p[0])-1
+        if p[1] not in('-','=','<'):   # satırda yoksa en yakın satır (±12)
+            k=p[-1].lstrip('^<') if p[1][:1] in '^<' else p[1]
+            for d in sorted(range(-12,13),key=abs):
+                if 0<=n+d<len(L) and L[n+d] is not None and yer(L[n+d],k,None):n=ptr=n+d;break
     else:
         k=p[-1].lstrip('^<') if p[1][:1] in '^<' else p[1];y0=None if p[1][:1] in '^<' else p[-1];n=None
         for tur in(1,2):   # önce yazılışı ayrı olan yer, yoksa aynısı
