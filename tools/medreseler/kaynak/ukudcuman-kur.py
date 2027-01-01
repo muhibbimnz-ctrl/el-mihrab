@@ -74,7 +74,7 @@ def ac(l):   # b: 9-10 → beyit satırları
     a,_,b=l[3:].strip().partition('-');return [int(x) for x in range(int(a),int(b or a)+1)]
 def isk(s):
     s=re.sub('[ىی]ٰ(?=[ء-ي])','',s)   # mushafta kelime ortası ىٰ = elif
-    s=re.sub('وٰ(?=[ةهك])','',s);s=re.sub('رَ?ءَ?ا(?![ء-ي])','رى',s);s=re.sub('ؤ[ٌُ]ا?[\u06df]?(?= |$)','أ',s)   # الحيوٰة، رءا، نبؤا
+    s=re.sub('وٰ(?=[ةهك]|تُك)','',s);s=re.sub('رَ?ءَ?ا(?![ء-ي])','رى',s);s=re.sub('ؤ[ٌُ]ا?[\u06df]?(?= |$)','أ',s)   # الحيوٰة، رءا، نبؤا
     s=re.sub('[\u0610-\u061a\u064b-\u0655\u0657-\u066f\u0670\u06d6-\u06ed\u0640\u0656{}]','',s);return re.sub('[اأإآٱءى\u06cc\u0649]',lambda m:'ي' if m[0] in 'ى\u06cc' else '',s).replace('ؤ','و').replace('ئ','ي').replace(' ','').replace('يي','ي').replace('لل','ل')
 def ayetbak(u,b):
     global ER
