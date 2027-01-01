@@ -23,6 +23,10 @@ def ayet(r,q):
     for i in range(len(W)):
         for j in range(i+1,min(len(W),i+16)+1):
             if isk(''.join(W[i:j]))==h:return ' '.join(W[i:j])
+    g=lambda x:re.sub('[وي]','',isk(x))   # mushaf imlâsı (ٱلصَّلَوٰة, ٱلرِّبَوٰا۟, خَٰسِـِٔين): uzatma harfleri de atılarak
+    for i in range(len(W)):
+        for j in range(i+1,min(len(W),i+16)+1):
+            if len(g(q))>1 and g(''.join(W[i:j]))==g(q) and j-i==len(q.split()):return ' '.join(W[i:j])
     print('BULUNAMADI',r,q,'|',' '.join(W)[:300]);global X;X+=1;return q
 HA={};HD=0
 def hduz(t):t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ة','ه').replace('ؤ','و').replace('ئ','ي');return ' '.join(re.findall('[\u0621-\u064a]+',t))
@@ -79,8 +83,8 @@ for b in B:
     for x in b['o']:
         assert (x.get('k') or x.get('kd') or x.get('w')) if 'sh' in x else (x.get('t') or x.get('lg')) and (x.get('k') or any('sh' in q for q in b['o'])),x
         x.setdefault('k',[]) if 'sh' in x and 'w' not in x else 0
-        dn={int(q) for u in('t','lg','sn','k','ms','kd','dk') for y in ([x.get('t','')] if u=='t' else [z for r in x.get(u,[]) for z in r] if u in('lg','sn') else x.get(u,[])) for q in re.findall(r'\[\^(\d+)\]',y)}
-        assert not dn or dn==set(range(min(dn),min(dn)+len(x.get('ky',[])))),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),(x.get('sh') or x['t'])[:60])
+        dn={int(q) for u in('t','lg','sn','k','ms','kd','dk') for y in ([x.get('t','')] if u=='t' else [z for r in x.get(u,[]) for z in r] if u in('lg','sn') else x.get(u,[])) for q in re.findall(r'\[\^(\d+)\]',y)}|{int(q) for z in x.get('tb',[]) for r in z['t'] for y in r for q in re.findall(r'\[\^(\d+)\]',y)}
+        assert not dn or dn==set(range(min(dn),min(dn)+len(x.get('ky',[])))),('dipnot numarası ky: sayısıyla uyuşmuyor',sorted(dn),len(x.get('ky',[])),str(x.get('sh') or x.get('t') or x.get('h'))[:60])
         assert '¶' not in x.get('t','') or len(x['p'])==x['t'].count('¶')+1,('p: sayısı ¶ ile uyuşmuyor',x.get('t','')[:60])
         assert not x.get('l') or len(x['l'])==len(x.get('b',[])),('l: sayısı b: ile eşit değil',x.get('t','')[:60])
         for t in x.get('tb',[]):assert len({len(r) for r in t['t']})==1,t['b']
@@ -99,7 +103,11 @@ y=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separato
 TEK='SERH_N' in os.environ   # tek dosya denetimi: çıktı yazılmaz
 if TEK:y=lambda f,v:None
 os.makedirs('data/medreseler/serh',exist_ok=True)
-y(f'data/medreseler/serh/{k}.json',B);y(f'data/medreseler/metin/{k}.json',[[b['a'],['~'+'~'.join(x) for q in b['o'] for x in q.get('b',[])]+[x for q in b['o'] for x in q.get('p',[])+[z[1]+' '+z[2] for z in q.get('lg',[])]+[z[1] for z in q.get('sn',[])]]] for b in B])
+def lugat(q):   # cetvel, metindeki sırasıyla
+    R=[z[1] for z in q.get('sn',[]) if z[3]=='0']
+    for i,z in enumerate(q.get('lg',[]),1):R+=[z[1]+' '+z[2]]+[y[1] for y in q.get('sn',[]) if y[3]==str(i)]
+    return R
+y(f'data/medreseler/serh/{k}.json',B);y(f'data/medreseler/metin/{k}.json',[[b['a'],['~'+'~'.join(x) for q in b['o'] for x in q.get('b',[])]+[x for q in b['o'] for x in q.get('p',[])+lugat(q)]] for b in B])
 print(len(B),'bölüm',sum(len(q.get('b',[])+q.get('p',[])) for b in B for q in b['o']),'beyit/paragraf',sum(len(b['o']) for b in B),'şerh öbeği',H,'âyet,',HD,'hadis doğrulandı',sum(len(b['s']) for b in B),'soru')
 print(sum(len(b['al']) for b in B),'temrin',sum(len(b['oz']) for b in B),'özet maddesi',sum(len(' '.join(sum((q.get(t,[]) for q in b['o'] for t in('k','ms','kd','dk')),[])+b['g']).split()) for b in B),'şerh kelimesi')
 import subprocess,difflib
@@ -115,7 +123,8 @@ def fduz(t):   # Kürtçe harfleri de koruyan sadeleştirme
 if '--fark' in sys.argv:
     if not E:print('KAYNAK YOK:',KY)
     else:
-        u=lambda L:fduz(' '.join(x.replace('~',' ') for x in L)).split();P,Q=u([x for b in E for x in b[1]]),u([x for b in B for q in b['o'] for x in ['  '.join(z) for z in q.get('b',[])]+q.get('p',[])+[z[1]+' '+z[2] for z in q.get('lg',[])]+[z[1] for z in q.get('sn',[])]]);n=0
+        u=lambda L:[re.sub('[ءئؤ]','',re.sub('(?<=[لزكج])وه$','ه',re.sub('^لربو$','لرب',w))) for w in fduz(' '.join(x.replace('~',' ') for x in L)).split()]   # mushaf imlâsı: ٱلصَّلَوٰة, ٱلرِّبَوٰا۟, hemze kürsüsü
+        P,Q=u([x for b in E for x in b[1]]),u([x for b in B for q in b['o'] for x in ['  '.join(z) for z in q.get('b',[])]+q.get('p',[])+lugat(q)]);n=0
         for o_,i,j,a,c_ in difflib.SequenceMatcher(None,P,Q,autojunk=False).get_opcodes():
             if o_!='equal':n+=1;print('  kaynak:',' '.join(P[i:j]),'→ sende:',' '.join(Q[a:c_]))
         print('fark:',n,'· kaynak',len(P),'kelime, sende',len(Q))
