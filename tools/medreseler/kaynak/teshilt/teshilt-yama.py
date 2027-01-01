@@ -36,7 +36,7 @@ for r in sys.stdin.read().split('\n'):
     if p[1]=='~':
         a,_,b=p[0].partition('-')
         for i in range(int(a)-1,int(b or a)):
-            if L[i]:L[i]=L[i].replace('~','')
+            if i<len(L) and L[i]:L[i]=L[i].replace('~','')
         continue
     if p[0]:
         n=ptr=int(p[0])-1
