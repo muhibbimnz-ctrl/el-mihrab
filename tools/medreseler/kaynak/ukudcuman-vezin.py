@@ -45,7 +45,7 @@ if __name__=='__main__':
         if l[0]=='#':continue
         no,*z=l.split('|');i=no.strip()
         for m in z:
-            m=m.strip().replace('هَهُنَا','هَاهُنَا').replace('ذَلِكَ','ذَالِكَ').replace('ٌ اوْ','ُنَوْ').replace('ًى','ً').replace('وَلِلتَّ','وَلِتَّ').replace('الرَّحْمَنِ','الرَّحْمَانِ');b=hece(m);r=cozum(b)
+            m=m.strip().replace('هَهُنَا','هَاهُنَا').replace('ذَلِكَ','ذَالِكَ').replace('ٌ اوْ','ُنَوْ').replace('ًى','ً').replace('وَلِلتَّ','وَلِتَّ').replace('الرَّحْمَنِ','الرَّحْمَانِ').replace('أُولِي','أُلِي');b=hece(m);r=cozum(b)
             if not r:
                 # hâ zamirinin işbâ'ı
                 P=[q.start() for q in re.finditer('(?:ه|(?<=[هكت][\u064f\u0650])م)[\u064f\u0650](?= |$)',m)];ok=False
