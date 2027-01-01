@@ -23,6 +23,7 @@ def metin(u,H,D):
         if len(l.split())<=6 and not (o and o[-1].rstrip()[-1:]==':') and not re.search('[.،:﴿{]',l):continue
         o.append(l)
     t=' ⏎ '.join(o)
+    t=re.sub(r'(?<![ء-ي])(عبد)(?=ال)',r'\1 ',t);t=re.sub('،و ','، و',t)
     for a,b in D.get(u,[]):
         a,b=(re.sub('<[^>]*>','',nfc(z)) for z in(a,b))
         hr='[\u064b-\u065f\u0670]*\\s*';x=re.compile(hr.join(re.escape(c) for c in re.sub('[\\s\u064b-\u0650\u0652-\u065f]','',a)));n=len(x.findall(t))
