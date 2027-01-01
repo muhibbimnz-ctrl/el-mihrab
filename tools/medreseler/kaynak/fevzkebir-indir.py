@@ -4,7 +4,7 @@ import subprocess,sys,re,json,time,os
 from concurrent.futures import ThreadPoolExecutor
 KITAP={'huc':(773,900),'bur':(11436,1950),'itk':(11728,1500),'fus':(13897,260),'muh':(13896,360),'izh':(30945,260),'hlf':(11183,470),'skr':(38191,180)}
 # yalnız gereken sayfaları alınan kaynaklar: (Şâmile no, [dijital sayfa …])
-SAYFA={'ahd':(38190,[7]),'buh':(1681,[4252,5435,5555,6516,10218,10898,11152,*range(11192,11196)]),'vec':(2547,[4,5,6,7,8]),'beg':(12217,[66,67,68,69,70]),'tab':(7798,[315,316]),'hkm':(2266,[3135,3136,3137]),'tir':(1435,[4528,5040,5041]),'msl':(1727,[2741,*range(4379,4385)]),'slb':(18686,[840,841])}
+SAYFA={'ahd':(38190,[7]),'buh':(1681,[*range(66,69),*range(76,88),4252,5435,5555,6516,10218,10898,11152,*range(11192,11196)]),'vec':(2547,[4,5,6,7,8]),'beg':(12217,[66,67,68,69,70]),'tab':(7798,[315,316]),'hkm':(2266,[3135,3136,3137]),'tir':(1435,[4528,5040,5041]),'msl':(1727,[2741,*range(4379,4385)]),'slb':(18686,[840,841])}
 def indir(k):
     b,N=KITAP[k] if k in KITAP else SAYFA[k];F=os.environ['KAY']+f'/{k}.jsonl';var={json.loads(l)['id'] for l in open(F,encoding='utf8')} if os.path.exists(F) else set()
     def al(p):
