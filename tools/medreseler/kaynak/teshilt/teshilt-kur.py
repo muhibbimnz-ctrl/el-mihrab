@@ -203,7 +203,7 @@ if __name__=='__main__':
             elif l[:3]=='tb:':L.append({'b':tr_(l[3:].strip()),'t':[]})
             else:L.append(tr_(l.strip()))
         Z[0]['mk']=L
-    os.makedirs(C,exist_ok=True);yz=lambda f,v:json.dump(v,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    os.makedirs(C,exist_ok=True);yz=lambda f,v:open(f,'w',encoding='utf8').write(re.sub(r'¦((?:\[\^\d+\])+)',r'\1¦',json.dumps(v,ensure_ascii=False,separators=(',',':'))))
     for f in glob.glob(C+'/*.json'):os.remove(f)
     for i,z in enumerate(Z):yz(f'{C}/{i}.json',z)
     yz(C+'.json',[{'s':z['s'],'a':z['a'],'b':z['b'],'t':(f'{SURE[z["s"]]} {z["a"]}'+(f'-{z["b"]}' if z['b']>z['a'] else '')+': ' if z['s'] else '')+z['t']} for z in Z])
