@@ -33,7 +33,8 @@ window.MDC=[
   ["mutem","Mütemmimetü’l-Âcurrûmiyye","متممة الآجرومية",72]],"kahve"],
  ["belagat","Belâgat","البلاغة","#6a2c56",[
   ["dbelaga","Dürûsü’l-belâga","دروس البلاغة",60],
-  ["meani","Muhtasaru’l-Meânî","مختصر المعاني",229]],"mor"],
+  ["meani","Muhtasaru’l-Meânî","مختصر المعاني",229],
+  ["ukudcuman","Ukūdü’l-cümân","عقود الجمان",42]],"mor"],
  ["mantik","Mantık","المنطق","#4e2b66",[
   ["tmantik","Teysîrü’l-Mantık","تيسير المنطق",28],
   ["mirkat","el-Mirkāt","المرقاة",47]],"siyah"],

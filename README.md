@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Ukūdü’l-cümân (Süyûtî): yayında (1 Ocak 2027, sw v1286)
+- 42 ünite ve mukaddime, 1006 beyit, 1862 dipnot, tek ciltte PDF (1061 sayfa). Nazım, Süyûtî’nin kendi şerhi (harekeli Arapça ve tam tercüme), Telhîs’e nispet. Bir hoca görmedi. 758. beyit sahibinin sözüyle metindedir. `medreseler-veri.js?v=98`, `medreseler.js?v=93`.
+- Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/ukudcuman-unite/`, derleme ve PDF `ukudcuman-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-UKUDCUMAN.md`, `DEVAM-UKUDCUMAN.md`.
+
 ## et-Teshîl li-ulûmi’t-tenzîl (İbn Cüzey): yayında (1 Ocak 2027, sw v1285)
 - 440 ünite (iki mukaddime ve bütün sûreler), 6236 âyet, 1692 dipnot, 15 ciltte PDF (6302 sayfa). Âyetler Verş rivayetiyle, numaralar Kûfî sayıyla. Metin Sâlihî’nin 2. tahkikine göredir. Bir hoca görmedi. `medreseler-veri.js?v=97`, `medreseler.js?v=92`.
 - Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/teshilt/` (kurma `teshilt-kur.py`), PDF `tools/medreseler/teshilt_pdf.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-TESHIL.md`, `DEVAM-TESHIL.md`.

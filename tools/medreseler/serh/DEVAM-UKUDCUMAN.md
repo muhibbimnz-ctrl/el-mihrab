@@ -1,7 +1,7 @@
 # Ukūdü’l-cümân: devam notu
 
 Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
-**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); bütün üniteler ve mukaddime yazıldı; okumalar ve son denetimler bitti; yayın onayı bekleniyor.** “devam” denince kitap bitene kadar durmadan yazılır.
+**Durum: örnek safhası bitti (üç ünite, nâzımın şerhiyle beraber yeni düzende), sahibinin “devam” sözü geldi (1 Ocak 2027); bütün üniteler ve mukaddime yazıldı; okumalar ve son denetimler bitti; kitap yayında.** “devam” denince kitap bitene kadar durmadan yazılır.
 
 | İş | Durum |
 |---|---|
@@ -11,7 +11,7 @@ Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
 | İki okuma, hoca okuması | birinci okuma bitti (59 / 59 parça); ikinci okuma (yalnız Türkçe) bitti (26 / 26 parça) |
 | Dikkat | 21. ünitenin şerh metni (`serhmetni`) elle düzeltildi; `hazir.py 21` çalıştırılmaz |
 | Son denetim | nazım, şiir, âyet harekesi, vezin, Telhîs cetveli, PDF (1061 sayfa, 12,5 MB; her sayfasına bakıldı), 390/820/1440 ekran bitti |
-| Yayın | yok; sahibinin onayı bekleniyor |
+| Yayın | yayında (1 Ocak 2027, sw v1286; sahibinin onayıyla) |
 
 ## Derleme
 `KAY` klasöründeki kaynak kitaplar depoda değildir (`<anahtar>.jsonl`; anahtarlar `kaynak/ukudcuman-unite/kaynak.json`).
@@ -37,5 +37,5 @@ Mürşidî elden okunur; okunan satırlar `ukudcuman-el-kaynak.txt`'dedir.
 **Bedî‘, lafzî:** 37 cinas 880–901 · 38 reddü’l-acüz ve öbürleri 902–910 · 39 sec‘, tasrî‘, kalb, lüzûm 911–939
 **Hâtime:** 40 serikat 940–964 · 41 iktibas, tazmin, akd, hall, telmîh 965–984 · 42 ibtidâ, tahallus, intihâ, hâtime 985–1006
 
-## Sahibine sorulacak
-1. 758. beyit yalnız bir yazmadadır ve 759’un başka söylenişidir; metinde mi kalsın, dipnota mı alınsın?
+## Sahibinin kararı
+758. beyit metinde kalır (1 Ocak 2027).
