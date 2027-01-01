@@ -3,7 +3,7 @@
 Komut: `KOMUT-FEVZKEBIR.md` (aynen; her işten önce okunur). Dal: `claude/sira-fevzkebir`. Raf: tefsir. Anahtar: `fevzkebir`.
 
 ## Durum
-Biten: 1–39, mukaddime, §14.1, §14.2, §14.3, §14.4 (PDF: 973 sayfa A5, 11 MB, tek cilt; her sayfasına bakıldı). Sıradaki: §14.5 ekran denemesi (390, 820, 1440; teshilt, hallaf; kontrol.py), sonra son main, onay, yayın, §15.
+Biten: 1–39, mukaddime, §14.1–§14.5 (PDF: 973 sayfa A5, 11 MB, tek cilt; her sayfasına bakıldı. Ekran: 39 ünite 390, 820, 1440’ta denendi; teshilt ve hallaf değişmedi; kontrol.py “sorun yok”). Son main dalda. Sıradaki: sahibinin yayın onayı; onaydan sonra `python3 tools/medreseler/kaynak/fevzkebir-site.py --yaz`, sürümler, arama/uret.js, README, yayın, canlı kontrol, §15 ve iki reklam görseli.
 
 ## Sahibinin kararları
 1. İlk dört bâbda düzeltilmemiş eski Arapça tercüme esas alınır (Nûr Muhammed, Karaçi + Selefiyye, Lahor). Medîne baskısının düzeltmeleri yalnız dipnotta ve notlarda gösterilir.
