@@ -73,7 +73,8 @@ window.MDC=[
   ["nubihar","Nûbihar","نوبهار",18]],"petrol"],
  ["tefsir","Tefsir","التفسير","#1d5b48",[
   ["celaleyn","Tefsîrü’l-Celâleyn","تفسير الجلالين",161],
-  ["nesefi","Tefsîrü’n-Nesefî","تفسير النسفي",502]],"yesil"],
+  ["nesefi","Tefsîrü’n-Nesefî","تفسير النسفي",502],
+  ["teshilt","et-Teshîl li-ulûmi’t-tenzîl","التسهيل لعلوم التنزيل",440]],"yesil"],
  ["hadis","Hadis usûlü","مصطلح الحديث","#7d5e1e",[
   ["beykuni","el-Beykūniyye","البيقونية",12],
   ["nuhbe","Nüzhetü’n-nazar (Şerhu’n-Nuhbe)","نزهة النظر شرح نخبة الفكر",60],

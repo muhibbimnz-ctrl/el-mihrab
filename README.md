@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## et-Teshîl li-ulûmi’t-tenzîl (İbn Cüzey): yayında (1 Ocak 2027, sw v1285)
+- 440 ünite (iki mukaddime ve bütün sûreler), 6236 âyet, 1692 dipnot, 15 ciltte PDF (6302 sayfa). Âyetler Verş rivayetiyle, numaralar Kûfî sayıyla. Metin Sâlihî’nin 2. tahkikine göredir. Bir hoca görmedi. `medreseler-veri.js?v=97`, `medreseler.js?v=92`.
+- Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/teshilt/` (kurma `teshilt-kur.py`), PDF `tools/medreseler/teshilt_pdf.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-TESHIL.md`, `DEVAM-TESHIL.md`.
+
 ## Cevheretü’t-tevhîd, İthâfü’l-mürîd ve Tuhfetü’l-mürîd: yayında (31 Aralık 2026, sw v1284)
 - Cevhere (İbrâhîm el-Lekānî): 63 ünite, 1027 dipnot, PDF 442 sayfa. İthâf (Abdüsselâm el-Lekānî): 63 ünite, 1645 dipnot, PDF 914 sayfa. Tuhfe (Bâcûrî): 63 ünite, 1868 dipnot, PDF 1486 sayfa. Aynı numaralı ünite üç kitapta aynı beyitleri anlatır; her kitap kendi başına yeter. İki okuması yapıldı; bir hoca görmedi. `medreseler-veri.js?v=96`, `medreseler.js?v=91`.
 - Ezber, temrin, soru ve kelime listesi yoktur. Ayarları `tools/medreseler/kaynak/cevhere-site.py` işler (tekrar çalıştırılabilir). Metni `kaynak/cevhere-der.sh` kurar, PDF’i `kaynak/cevhere-pdf.py` üretir. Komut ve durum: `tools/medreseler/serh/KOMUT-CEVHERE.md`, `DEVAM-CEVHERE.md`.

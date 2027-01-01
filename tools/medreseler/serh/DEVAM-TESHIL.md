@@ -14,7 +14,7 @@ Yazım bitti: 440 ünite, 6236 âyet, 1692 dipnot, derleme hatası 0. el-Mihrâb
 - 390, 820 ve 1440 genişlikte 440 ünitenin hepsi denendi; `nesefi` ve `celaleyn` bozulmadı; `kontrol.py`: sorun yok.
 - PDF: 15 cilt, 6302 sayfa, en büyüğü yaklaşık 4,2 MB (`../teshilt_pdf.py`). Her sayfanın yerleşimine küçük görüntüyle bakıldı, metni PDF'ten ayrıca okunmadı. PDF'ler depoda değil, betikle yeniden üretilir.
 - 1 Ocak 2027'de main'de dala alınacak yeni kayıt yoktu.
-- **Kalan**: sahibinin yayın onayı. Onaydan sonra: `data/medreseler/serh/teshilt*` ve PDF'ler eklenir, `medreseler-veri.js`, `medrese-ana-veri.js`, `calismalar.js` (Tefsir rafı) işlenir, main'e yayınlanır, canlı sitede bakılır.
+- **Yayında**: sahibi onayladı; 1 Ocak 2027, sw v1285 ile main’e alındı (15 PDF cildiyle, Yaptığımız Çalışmalar > Tefsir rafında).
 
 ## Ünite planı
 Mukaddimeler (17): 0:1 hutbe · 0:2-0:13 birinci mukaddimenin on iki bâbı (uzun olan 3., 4., 5., 7. ve 10. bâb kendi içinde bölünebilir) · ikinci mukaddime: lugat, harf sırasıyla · istiâze · besmele.
