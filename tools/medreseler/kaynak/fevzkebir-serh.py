@@ -119,6 +119,7 @@ else:
     try:E=json.loads(subprocess.run(['git','show',f'c9a436d:data/medreseler/metin/{k}.json'],capture_output=True,check=True).stdout)
     except Exception:pass
 def fduz(t):   # Kürtçe harfleri de koruyan sadeleştirme
+    t=re.sub('[\u06e6\u06e7](?=[\u0621-\u064a])','ي',t);t=re.sub('ى\u0670(?=[\u0621-\u064a])','',t)   # mushaf imlâsı: تُقَىٰةً, رَبَّٰنِيِّـۧنَ
     t=re.sub('[\u0610-\u061a\u064b-\u065f\u0670\u0640\u200c\u200d]','',t);t=re.sub('[أإآٱ]','ا',t).replace('ى','ي').replace('ی','ي').replace('ک','ك').replace('ة','ه');return ' '.join(re.findall('[\u0621-\u064a\u066e-\u06d3\u06d5]+',re.sub('ا','',t)))   # elif sayılmaz: âyet mushaf yazısıyladır (kaynakla harf harf denetim fevzkebir-kur.py'dedir)
 if '--fark' in sys.argv:
     if not E:print('KAYNAK YOK:',KY)
