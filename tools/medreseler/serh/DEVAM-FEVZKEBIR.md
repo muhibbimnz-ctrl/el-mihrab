@@ -3,7 +3,7 @@
 Komut: `KOMUT-FEVZKEBIR.md` (aynen; her işten önce okunur). Dal: `claude/sira-fevzkebir`. Raf: tefsir. Anahtar: `fevzkebir`.
 
 ## Durum
-§1 örneği sahibine gösterildi; "devam" dedi (1 Ocak 2027). Biten: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20’nin Fâtiha kısmı. Sıradaki: 18 (garîb, zahr-batn, vehbî ilimler; nur 78+, slf 50+, ahm 106+, far 39+).
+§1 örneği sahibine gösterildi; "devam" dedi (1 Ocak 2027). Biten: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20’nin Fâtiha kısmı. Sıradaki: 19 (mukattaât; nur 81–85, slf 53–55, ahm 110+, far 41–42).
 
 ## Sahibinin kararları
 1. İlk dört bâbda düzeltilmemiş eski Arapça tercüme esas alınır (Nûr Muhammed, Karaçi + Selefiyye, Lahor). Medîne baskısının düzeltmeleri yalnız dipnotta ve notlarda gösterilir.
