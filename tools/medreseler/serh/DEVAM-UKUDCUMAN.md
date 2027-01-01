@@ -8,7 +8,7 @@ Dal: `claude/sira-ukudcuman` (yalnız bu dal). Komut: `KOMUT-UKUDCUMAN.md`.
 | Metin | 1006 / 1006 beyit (1–1006) |
 | Üniteler | 42 / 42 (1–42) |
 | Mukaddime (00.txt) | yazıldı |
-| İki okuma, hoca okuması | birinci okuma bitti (59 / 59 parça); ikinci okuma (yalnız Türkçe) başladı |
+| İki okuma, hoca okuması | birinci okuma bitti (59 / 59 parça); ikinci okuma (yalnız Türkçe) 19 / 26 parça |
 | Dikkat | 21. ünitenin şerh metni (`serhmetni`) elle düzeltildi; `hazir.py 21` çalıştırılmaz |
 | Yayın | yok |
 
