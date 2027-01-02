@@ -32,7 +32,7 @@ def metin(v,u):
             if s==q and WN[i]:b=j;break
         if b is None:hata('METİN YERİ YOK',u,v);return ''
         while b<len(W) and not WN[b]:b+=1
-    PT=b;return ' '.join(W[a:b]).strip()
+    PT=b;return re.sub(r'\}([،.؛:؟!]+)(?=\s|$)',r'\1}',' '.join(W[a:b]).strip())   # beytin arkasındaki noktalama mısraın sonuna yazılır, tek başına satır olmaz
 HR='\u064b-\u0652\u0670\u0653'
 def harekesiz(t):
     k=[]
@@ -80,7 +80,14 @@ def bul(k,c,s,an):
     return False
 # --- Kur'ân ---
 Q={};ML={}
-def icirt(t):t=t.replace("'",'’');t=re.sub('"([^"]*)"',r'‘\1’',t.replace('“','‘').replace('”','’'));return re.sub('^"','‘',t).replace('"','’')
+MD={'birkısmı':'bir kısmı','babalarımızıntaptıklarından':'babalarımızın taptıklarından','hiçbirkınayıcının':'hiçbir kınayıcının','Bunlarıacıklı':'Bunları acıklı','doğuruncaAllah onun ne doğurduğunu bilip dururkenşöyle':'doğurunca —Allah onun ne doğurduğunu bilip dururken— şöyle','ölmünden':'ölümünden','iki yağı üstünde':'iki ayağı üstünde','eziyettir Onun':'eziyettir. Onun','yaklaşın Şüphesiz':'yaklaşın. Şüphesiz','müsade ':'müsaade ','hepsinede':'hepsine de','Onlarda sarfettiklerini':'Onlar da sarfettiklerini','hiç bir şeye muhtaç değildir':'hiç bir şeye muhtaç değildir)','birşey':'bir şey'}   # mealdeki dizgi yanlışları
+def icirt(t):
+    t=t.replace("'",'’');t=re.sub('"([^"]*)"',r'‘\1’',t.replace('“','‘').replace('”','’'));t=re.sub('^"','‘',t).replace('"','’')
+    for a,b in MD.items():t=t.replace(a,b)
+    t=t.replace('))',')');t=re.sub(r'(^|[\s(])’(?=[\w(])',r'\1‘',t)
+    t=t.replace('Allah’ın vaadi gerçektir. ‘O kıyâmetin geleceğinde','‘Allah’ın vaadi gerçektir, o kıyâmetin geleceğinde').replace('nedir bilmiyoruz.’ Yalnız','nedir bilmiyoruz. Yalnız')
+    a,k=t.count('‘'),len(re.findall(r'’(?!\w)',t))
+    return '‘'*(k-a>0)+t+'’'*(a-k>0)
 def sure(s):
     if s not in Q:
         Q[s]={x['n']:x['t'].replace('\ufeff','') for x in json.load(open(f'data/q/quran-simple/{s}.json',encoding='utf8'))['a']};ML[s]={x['n']:x['t'] for x in json.load(open(f'data/q/tr.yazir/{s}.json',encoding='utf8'))['a']}

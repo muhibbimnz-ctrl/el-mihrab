@@ -119,6 +119,7 @@ def lugat(o,ilki):   # Fethu'l-habîr: kelime, mânâsı, âyeti; sebeb-i nüzû
     return h+'</table>'
 def cif(o,ilki):return ('<div class="o">' if ilki else '')+'<div class="cift">'*(IKR or SIK)+('<h3 class="bas">'+(f'<bdi class="ar">{o["h"][0]}</bdi><br>' if o["h"][0] else '')+('<span>'+yz(o["h"][1])+'</span>' if IKR else yz(o["h"][1]))+'</h3>' if o.get('h') else '')+''.join(f'<p>{yz(x)}</p>' for x in o.get('n',[]))+(f'<h3>{yz(o["sh"])}</h3>' if o.get('sh') else (f'<div class="bm{KS(o.get("p",[]),480) if k=="sasi" else " kisa" if kisa(o) else ""}">{ETI("m","Metin")}' if o.get('b') or o.get('p') else '<div>')+''.join(f'<div class="by ar"><i class="bno">{n}</i><span>{a}</span><span>{b}</span></div>' for a,b,n in o.get('b',[]))+metin(o.get('p',[]))+''.join(f'<p class="lt" lang="ku">{e(a)}<br>{e(b)}</p>' for a,b in o.get('l',[]))+(f'<p class="ns ar">{o["ar"]}</p>' if o.get('ar') else '')+f'</div><div class="bt2{KS([o["t"]],420) if k=="sasi" else " kisa" if len(o["t"])<450 else ""}">{ETI("t","Tercüme")}<p class="tc">{tnb(yz(o["t"]))}</p></div>')+'</div>'*(IKR or SIK)
 css+='.byt.trc{font-style:italic;line-height:1.5;break-inside:avoid;margin:2pt 0 3pt}.q.rk:not(.dv){min-height:23pt}.by{position:relative;grid-template-columns:1fr 1fr}.bno{position:absolute;left:-5pt;top:50%;transform:translateY(-50%);font:600 7.6pt/1 Sa;color:#6b6350;direction:ltr}.ayt{color:#8f3b1c}.rk .byt{display:grid;grid-template-columns:1fr 1fr;gap:0 9pt;direction:rtl;text-align:center;margin:5pt 0;break-inside:avoid;color:#1d4a57}.rk .byt bdi.ar{font-size:12.4pt;line-height:1.7}.rk .sra{direction:rtl;text-align:justify;font-size:13.6pt;line-height:1.75;margin:9pt 0 3pt;break-after:avoid}.rk .sra bdi.ar{font-size:1em;line-height:inherit}.rk .etik+.sra{margin-top:0}.rk .srt{margin:0 0 3pt}'
+if k in KT:css+='.s1>ul,.s1>ol{font-size:.96em;line-height:1.42}.s1>h3{margin:8pt 0 2pt}.s1>ul li,.s1>ol li{margin-bottom:1.5pt}.s2>ul,.s2>ol{font-size:.93em;line-height:1.34}.s2>h3{margin:6pt 0 1pt}.s2>ul li,.s2>ol li{margin-bottom:1pt}.s2 .rk{margin-bottom:4pt}.s2 .o{margin-top:10pt}.s3 .bm .ns{font-size:13.8pt;line-height:1.8}.s3 .tc,.s3 .rk>p{font-size:10.2pt;line-height:1.46}.s4 .bm .ns{font-size:13.3pt;line-height:1.72}.s4 .tc,.s4 .rk>p{font-size:10pt;line-height:1.4}.s4>h3{margin:4pt 0 0;font-size:11.8pt}.s4>ul,.s4>ol{line-height:1.28;margin:2pt 0}.s4 .q.rk.ky{margin-top:5pt;margin-bottom:3pt}'
 for i,z in enumerate(Z):
     h.append(f'<section class="b" id="b{i}"><h2>{UN(i)}{yz(z["t"]) if RZ else e(z["t"])}</h2><div class="ar">{z["a"]}</div>'+''.join(f'<p>{yz(x)}</p>' for x in z['g'])+(f'<div class="q"><b class="h">Bu ünitede</b><ul>'+''.join(f'<li>{yz(x)}</li>' for x in z['he'])+'</ul></div>' if z.get('he') else '')+''.join(bilgi(x) for x in z.get('bl',[])))
     if k=='kuduri':   # iki parçalı öbek: her metin kendi tercümesinin üstünde durur
@@ -178,6 +179,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(executable_path=os.environ.get('CHROME') or None);g=b.new_page();g.set_default_timeout(900000);g.set_content(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e(ad)}</title><style>{css}</style>'+''.join(h));g.evaluate('document.fonts.ready');g.wait_for_timeout(500)
     # rumuzlu düzende uzun mısra alta kaymasın: o kutunun yazısı sığıncaya kadar küçülür
     if RZ:g.evaluate('''()=>{document.body.style.width='120mm';document.querySelectorAll('.bm').forEach(m=>{const B=[...m.querySelectorAll('.by')];for(let s=15.5;s>11.5&&B.some(b=>b.scrollWidth>b.clientWidth+1);){s-=.4;B.forEach(b=>b.style.fontSize=s+'pt')}});document.body.style.width=''}''')
+    if k in KT:g.evaluate('''()=>{document.body.style.width='122mm';document.querySelectorAll('.q.rk:not(.dv)').forEach(r=>{if(r.offsetHeight<64)r.style.breakInside='avoid';else{const p=r.querySelector('p');if(p&&p.offsetHeight<32)p.style.breakAfter='avoid'}});document.body.style.width=''}''')   # kısa izahın rumuz dairesi sayfa dibinde ikiye bölünmesin
     if SIK:g.evaluate('''()=>{document.body.style.width='122mm';document.querySelectorAll('.rk>.etik+p').forEach(p=>{if(p.offsetHeight<30)p.classList.add('tek')});document.body.style.width=''}''')   # tek satırlık şerhin yuvarlağı sayfa dibinde kesilmesin
     if k in KT:print('mısra',g.evaluate('''()=>{document.body.style.width='122mm';let n=0;document.querySelectorAll('.rk .byt').forEach(b=>{let o=b.previousSibling;while(o&&o.nodeType==3&&!o.data.trim())o=o.previousSibling;if(!o||!o.classList?.contains('byt'))b.style.breakBefore='avoid';const I=[...b.querySelectorAll('bdi.ar')],T=x=>x.getClientRects().length>1;if(!I.some(T))return;n++;b.style.gap='0 4pt';for(let s=12.4;s>8.5&&I.some(T);){s-=.3;I.forEach(x=>x.style.fontSize=s+'pt')}if(I.some(T))n+=1000});document.body.style.width='';return n}'''))   # şahit beytinin son kelimesi alt satıra düşmesin
     # Chromium bazı satırlarda yaslama payını boşluğa değil harfe bindiriyor ("المرفو ع"); kelime eni yaslanınca değişen paragraf düzeltilir
@@ -188,7 +190,26 @@ const fark=(x,y)=>x.filter((a,i)=>a[2]==1&&y[i][2]==1&&Math.abs(a[1]-y[i][1])>1)
 const J=P.map(W);P.forEach(p=>p.style.textAlign='start');const S=P.map(W);P.forEach(p=>p.style.textAlign='');
 const out=[];P.forEach((p,i)=>{let f=fark(J[i],S[i]);if(!f.length||p.querySelector('.ar'))return;const ilk=f.join(' ');const w=document.createTreeWalker(p,4),N=[];let n;while(n=w.nextNode())N.push(n);for(const n of N){const T=n.data.split(/( +)/);if(T.length<2)continue;const F=document.createDocumentFragment();T.forEach((x,q)=>{if(q%2||!x||q==0||q==T.length-1)F.append(x);else{const b=document.createElement('span');b.style.cssText='display:inline-block;text-indent:0';b.textContent=x;F.append(b)}});n.replaceWith(F)}const d=fark(W(p),(p.style.textAlign='start',W(p))).length;p.style.textAlign='';out.push([d,ilk.slice(0,70)])});
 document.body.style.width='';return [P.length,out.length,out]}"""))
-    g.pdf(path=y,prefer_css_page_size=True,print_background=True,display_header_footer=True,header_template='<span></span>',footer_template='<div style="width:100%;text-align:center;font-size:8px;color:#777"><span class="pageNumber"></span></div>',outline=True,tagged=not ET);b.close()
+    bas=lambda:g.pdf(path=y,prefer_css_page_size=True,print_background=True,display_header_footer=True,header_template='<span></span>',footer_template='<div style="width:100%;text-align:center;font-size:8px;color:#777"><span class="pageNumber"></span></div>',outline=True,tagged=not ET)
+    bas()
+    if k in KT:   # son sayfasında yalnız bir iki satır kalan ünitenin özeti ve soruları biraz sıkılır
+        import fitz
+        for tur in ('s1','s2','s3','s4'):
+            d=fitz.open(y);B={}
+            for no,pg in enumerate(d):
+                for l in pg.get_links():
+                    if l.get('page',-1)>=0 and no<12:B.setdefault(l['page'],1)
+            P=sorted(B)+[len(d)];T=[]
+            for n_,(a_,b_) in enumerate(zip(P,P[1:])):
+                if b_==len(d) and n_>=len(Z):break
+                q=d[b_-1] if n_<len(P)-2 else None
+                if q is None:continue
+                yk=[x[3] for x in q.get_text('blocks') if x[4].strip() and not x[4].strip().isdigit()]
+                if yk and max(yk)<q.rect.height*.27:T.append(n_)
+            print(tur,len(d),'sayfa; seyrek son sayfa:',[x+1 for x in T])
+            if not T:break
+            g.evaluate('([T,s])=>T.forEach(i=>document.getElementById("b"+i).classList.add(s))',[T,tur]);bas()
+    b.close()
 if k in('meani','kuduri') or SIK:   # nesneler sıkıştırılır (pip: pikepdf); yoksa dosya barındırma sınırını aşar
     import pikepdf;q=pikepdf.open(y,allow_overwriting_input=True);
     # bölünmeyen kutu sonraki sayfaya geçerken bu sayfanın dibinde kıl kadar iz bırakabiliyor; iz, yazı alanının sınırında örtülür
