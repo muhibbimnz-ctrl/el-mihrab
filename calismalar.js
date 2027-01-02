@@ -33,6 +33,7 @@ window.MDC=[
   ["mutem","Mütemmimetü’l-Âcurrûmiyye","متممة الآجرومية",72]],"kahve"],
  ["belagat","Belâgat","البلاغة","#6a2c56",[
   ["dbelaga","Dürûsü’l-belâga","دروس البلاغة",60],
+  ["telhis","Telhîsü’l-Miftâh","تلخيص المفتاح",75],
   ["meani","Muhtasaru’l-Meânî","مختصر المعاني",229],
   ["ukudcuman","Ukūdü’l-cümân","عقود الجمان",42]],"mor"],
  ["mantik","Mantık","المنطق","#4e2b66",[
@@ -47,6 +48,7 @@ window.MDC=[
   ["tahavi","el-Akîdetü’t-Tahâviyye","العقيدة الطحاوية",18],
   ["nehc","Nehcü’l-Enâm","نهج الأنام",28],
   ["berahin","Ümmü’l-Berâhîn","أم البراهين",19],
+  ["sakaid","Şerhu’l-Akāid","شرح العقائد النسفية",88],
   ["isarat","İşârâtü’l-merâm","إشارات المرام",68],
   ["cevhere","Cevheretü’t-tevhîd","جوهرة التوحيد",63],
   ["ithafmurid","İthâfü’l-mürîd","إتحاف المريد",63],

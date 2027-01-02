@@ -6,7 +6,10 @@ Komut: `KOMUT-TELHIS-SAKAID.md`. Dal: `claude/gallant-cray-xtutbu` (oturum yaln�
 - Başa konan tek parça Nesefî metni `tools/medreseler/kaynak/sakaid-metin.txt`; iki nüsha farkı `sakaid-arac/fark.txt`.
 - Site: `telhis-site.py sakaid --yaz`; PDF: `telhis-pdf.py sakaid …`.
 ## Safha
-88 ünitenin hepsi (1: Nesefî metni; 2–87: şerh; 88: sözlük ve fırkalar cetveli) ve mukaddime (00) yazıldı, derleme hatasız. Hareke baştan sona tarandı. Sırada: Türkçeyi baştan sona okuma, PDF, site, F denetimleri.
+**Şerhu'l-Akāid bitti, yayın onayı bekliyor.** 88 ünite (1: Nesefî metni; 2–87: şerh; 88: sözlük ve fırkalar cetveli) ve mukaddime, 497 dipnot, 279 soru, 703 sayfa PDF (8,4 MB).
+- Denetlendi: Arapça–tercüme, Türkçe okuma, hareke, âyet, hadis, dipnot; PDF'in bütün sayfaları; 390/820/1440 açık ve gece; bütün ünitelerde taşma; Ezber, Alıştır, Sına; `varakat`, `katr`, `meani`, `siraci` ekran görüntüsü öncesiyle aynı; `kontrol.py` temiz.
+- Raf (`calismalar.js`), arama sayfası, ana veri, README ve sürüm numaraları (v1296) iki kitap için dalda hazır. Yayın: dalı main'e almak.
+
 ### Sabah bakılacaklar
 - Hareke Dâbhel baskısından alındı, taranırken düzeltildi; bir hocanın gözünden geçmesi iyi olur.
 - Metinde Dâbhel'in "كاملة بالعقل" sözü Karaçi baskısı ve Nibrâs'a göre "بالفعل" yapıldı (87. ünite, dipnotta yazılı); "رب أنظرني" Mushaf'a göre "رب فأنظرني" yapıldı (84).

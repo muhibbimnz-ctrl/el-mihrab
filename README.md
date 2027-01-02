@@ -6,6 +6,11 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Telhîsü’l-Miftâh ve Şerhu’l-Akāid: yayında (2 Ocak 2027, sw v1296)
+- **Telhîsü’l-Miftâh** (`telhis`, Kazvînî): mukaddime ve 75 ünite, 601 dipnot, 298 soru, PDF 577 sayfa. Harekeli metin, tam tercüme, kısa izah; 225 beytin sahibi ve şahidi.
+- **Şerhu’l-Akāid** (`sakaid`, Nesefî · Teftâzânî): mukaddime ve 88 ünite, 497 dipnot, 279 soru, PDF 703 sayfa. Nesefî’nin metni ile şerh iki renktir, tercümede de öyledir; 88. ünite terimler sözlüğü ve fırkalar cetvelidir.
+- İkisini de bir hoca görmedi. `medreseler-veri.js?v=104`, `medreseler.js?v=101`. Kaynak: `tools/medreseler/kaynak/{telhis,sakaid}-unite/`, derleme `telhis-kur.py`, PDF `telhis-pdf.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-TELHIS-SAKAID.md`, `DEVAM-TELHIS.md`, `DEVAM-SAKAID.md`.
+
 ## Katru’n-nedâ (İbn Hişâm’ın şerhiyle) ve es-Sirâcî: yayında (2 Ocak 2027, sw v1295)
 - **Katru’n-nedâ** (`katr`): 30 ünite ve genel deneme, 776 dipnot, 391 i‘râb cetveli, PDF 811 sayfa. İbn Hişâm’ın kendi şerhi harekeli ve tam tercümelidir; “Şerhu Katri’n-nedâ” satırı buraya açılır.
 - **es-Sirâcî** (`siraci`): 25 ünite, 201 dipnot, 108 mesele cetveli, PDF 255 sayfa. Hesaplar `siraci-kur.py` ve `siraci-hesap.py` ile denetlenir. Eski archive.org PDF’i durur.

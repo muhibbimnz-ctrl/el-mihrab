@@ -7,7 +7,7 @@ Komut: `KOMUT-TELHIS-SAKAID.md`. Dal: `claude/gallant-cray-xtutbu` (oturum yaln�
 ## Safha
 **Telhîs bitti, yayın onayı bekliyor.** 75 ünite, 601 dipnot, 298 soru, 577 sayfa PDF (8 MB).
 - Denetlendi: Arapça–tercüme, Türkçe okuma, hareke, âyet, hadis, beyit vezni (225 beyit), dipnot; PDF'in bütün sayfaları; 390/820/1440 açık ve gece; bütün ünitelerde taşma; Ezber, Alıştır, Sına; `varakat`, `katr`, `meani`, `siraci` ekran görüntüsü öncesiyle aynı; `kontrol.py` temiz.
-- Yayında yapılacak: `medreseler.html`'de `?v=` numaraları, README sürüm satırı.
+- Sürüm numaraları, raf ve README satırı hazır (v1296, iki kitap birlikte).
 
 ### Sabah bakılacaklar
 - 22. ünite: Hz. Âişe sözü «ما رأيت منه ولا رأى مني» bu lafızla bulunamadı; İbn Mâce 662'deki benzer rivayet gösterildi.
