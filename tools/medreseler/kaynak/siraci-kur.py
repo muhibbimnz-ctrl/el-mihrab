@@ -101,13 +101,17 @@ def hesap(u,bsl,sp,bek):
     T.append(['Toplam','',fr(sum(sh))]+([str(t)] if 't' in son else [])+([''] if cok else []))
     bs=(f'red ile {son["r"]}’'+'den' if 0 else '')
     ac=' · '.join([f'aslı {son["a"]}']+([f'avl ile {son["v"]}'] if 'v' in son else [])+([f'red ile {son["r"]}'] if 'r' in son else [])+([f'tashihi {son["t"]}'] if 't' in son else []))
+    if not re.search('göre|önce|derece|sayıl|olsaydı|ölüm|kişi|tesir|Her bir|malı',bsl):
+        R=[r for r in T[1:-1]];son_='t' in son;ix=3 if son_ else 2;ad=[r[0][0].lower().replace('i̇','i')+r[0][1:] if r[0][0]!='İ' else 'i'+r[0][1:] for r in R]
+        ht='; '.join(f'{r[0]}: '+(f'{r[ix]}'+(f', her birine {r[ix+1]}' if cok and v[1]>1 else '') if r[ix]!='—' else 'almaz') for r,v in zip(R,V))
+        AE.append([(son_)+('v' in son)+('r' in son),f'Ölenin mirasçıları: {", ".join(ad)}. Meselenin aslını ve hisseleri bul.',f'{ac[0].upper()+ac[1:]}. {ht}.'])
     return {'b':f'{bsl} — {ac}','t':T}
 # --- üniteler ---
-OUT=[];MT=[];dip=0;KUL=set();AL=[];HS=0;SG=0;SAY={}
+OUT=[];MT=[];AE=[];dip=0;KUL=set();AL=[];HS=0;SG=0;SAY={}
 for f in sorted(glob.glob(KL+'[0-9]*.txt')):
     u=int(os.path.basename(f)[:2])
     if not u:continue
-    Z={'a':'','t':'','gr':None};O=[];oz=[];g=[];SO=[];o=None
+    Z={'a':'','t':'','gr':None};O=[];oz=[];g=[];SO=[];o=None;EL_=[];AE.clear()
     for l in open(f,encoding='utf8'):
         l=l.strip()
         if not l:continue
@@ -118,11 +122,13 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
         if t=='g':g.append(v);continue
         if t=='oz':oz.append(v);continue
         if t=='s':SO.append([x.strip() for x in v.split('|')]);continue
+        if t=='al':EL_.append([x.strip() for x in v.split('|')]);continue
         if t=='bs':o={'h':['',v],'N':[]};O.append(o);continue
         if o is None:hata('BAŞLIKSIZ',u,l[:50]);continue
         if t in('p','z'):
             a,b=(map(int,v.split('-')) if '-' in v else (int(v),)*2);AL+=range(a,b+1)
             if t=='z':continue
+            if o.get('dz'):o={'N':[]};O.append(o)   # izahtan sonra gelen metin yeni öbek açar
             if any(S[i][1][0] in '#%' for i in range(a,b+1)):hata('BAŞLIK METİNDE',u,v)
             o.setdefault('p',[]).append(' '.join(S[i][1] for i in range(a,b+1)));o['son']='p';continue
         if t=='hs':   # hs: F(1,6)*… == … → özel hesabın sağlaması, doğru çıkmazsa hata
@@ -132,12 +138,16 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
             if ok is not True:hata('SAĞLAMA',u,v[:80],ok)
             continue
         if t=='he':
-            y=v.split('|');o.setdefault('tb',[]).append(hesap(u,y[0].strip(),y[1],y[2] if len(y)>2 else ''));HS+=1;continue
+            y=v.split('|');o['dz']=o.get('dz','')+'c';o.setdefault('tb',[]).append(hesap(u,y[0].strip(),y[1],y[2] if len(y)>2 else ''));HS+=1;continue
         def dn(x):
             global dip
             y=[q.strip() for q in x[1].split('|')]
             if y[0][:2]=='A ':
-                s,a=map(int,y[0][2:].split(':'));n=[f'{SRA[s]} {s}/{a}',f'﴿{aye(s,a)}﴾ “{icirt(ML[s][a])}”' if (aye(s,a),) else '']
+                s,a=map(int,y[0][2:].split(':'))
+                if len(y)>2:   # âyetin yalnız ilgili parçası: Arapçası mushafta aranır
+                    if y[1] not in aye(s,a):hata('ÂYET PARÇASI YOK',s,a,y[1],aye(s,a))
+                    n=[f'{SRA[s]} {s}/{a}',f'﴿{y[1]}﴾ “{y[2]}”']
+                else:n=[f'{SRA[s]} {s}/{a}',f'﴿{aye(s,a)}﴾ “{icirt(ML[s][a])}”']
             elif y[0]=='N':n=['*',y[1]]
             else:
                 k,p=y[0].split(' ',1);c,s=(p.split('/') if '/' in p else (1,p))
@@ -156,17 +166,20 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
         elif t=='tb':
             b,*r=v.split('||');T=[[c.strip() for c in x.split('|')] for x in r]
             if len({len(x) for x in T})!=1:hata('CETVEL EŞİT DEĞİL',u,b)
-            o.setdefault('tb',[]).append({'b':b.strip(),'t':T})
-        elif t in('k','ms','kd','dk'):o.setdefault({'k':'mh'}.get(t,t),[]).append(v)
+            o['dz']=o.get('dz','')+'c';o.setdefault('tb',[]).append({'b':b.strip(),'t':T})
+        elif t in('k','ms','kd','dk'):o['dz']=o.get('dz','')+{'k':'h','ms':'s','kd':'q','dk':'d'}[t];o.setdefault({'k':'mh'}.get(t,t),[]).append(v)
         else:hata('SATIR TÜRÜ',u,t)
     for o in O:
-        if len(o.get('p',[]))!=len(o.get('t','').split('\n¶') if o.get('t') else []):hata('METİN–TERCÜME SAYISI',u,o['h'][1])
+        if len(o.get('p',[]))!=len(o.get('t','').split('\n¶') if o.get('t') else []):hata('METİN–TERCÜME SAYISI',u,o.get('h','-'))
         o.pop('son',0);N=o.pop('N')
         if N:o['ky']=N
     if not 3<=len(oz)<=7:hata('ÖZET',u,len(oz))
     for q in SO:
         if len(q)<4:hata('SORU',u,q[0])
-    Z.update({'g':g,'o':O,'s':SO,'oz':oz,'al':[],'e':0});SAY[u]=sum(len(o.get('ky',[])) for o in O);OUT.append(Z);MT.append([Z['a'],[p for o in O for p in o.get('p',[])]])
+    AE=[x for i,x in enumerate(AE) if x[1] not in [y[1] for y in AE[:i]]];n6=max(0,6-len(EL_));sec=sorted(sorted(range(len(AE)),key=lambda i:-AE[i][0])[:n6])
+    al=EL_+[AE[i][1:] for i in sec]
+    if len(al)<3:hata('ALIŞTIRMA AZ',u,len(al))
+    Z.update({'g':g,'o':O,'s':SO,'oz':oz,'al':al,'e':0});SAY[u]=sum(len(o.get('ky',[])) for o in O);OUT.append(Z);MT.append([Z['a'],[p for o in O for p in o.get('p',[])]])
 TUM=[i for i,(p,t) in enumerate(S) if t[0]!='#']
 if sorted(set(AL))!=AL or len(set(AL))!=len(AL):hata('SIRA YAHUT ÇİFT CÜMLECİK',[x for x in AL if AL.count(x)>1][:9],[b for a,b in zip(AL,AL[1:]) if b<a][:9])
 eks=[i for i in TUM if i not in set(AL)]
