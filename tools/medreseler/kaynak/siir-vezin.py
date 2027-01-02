@@ -3,17 +3,18 @@ import re,sys,glob
 H='\u064b-\u0652\u0670'
 def takti(m,son=True):
     m=m.replace("\u0640","");m=re.sub(f'[^\u0621-\u064a\u0671{H} ]','',m);m=re.sub(r'\bابْن','ٱبْن',m)
+    m=m.replace('\u064b\u0651','\u0651\u064b')
     for a,b in(('ىً','ً'),('ًى','ً'),('ًا','ً'),('اً','ً'),('آ','ءَا'),('ٰ','ا')):m=m.replace(a,b)
     m=re.sub(r'\bهَذ','هَاذ',m);m=re.sub(r'ذَلِك','ذَالِك',m);m=re.sub(r'\bلَكِن','لَاكِن',m);m=re.sub(r'(?<=ل)ل(?=[هَ]?ّ?َ?هِ|ّ?َ?هُ)','ل',m)
     m=re.sub(r'(ل[\u0651\u064e]{2})(ه[\u064f\u0650\u064e])(?= |$)',lambda x:x[1]+'ا'+x[2] if re.search(r'(ا|^| |[وفبت][\u064e\u0650])ل?'+x[1][0]+'$','ا'+x[1][0]) and '\u0651' in x[1] and re.search(r'(^| )[وفبتأ]?[\u064e\u0650]?(ا|ل)[^ ]*$',m[:x.start()]+'') else x[0],m)
     O='';W=m.split()
     for i,w in enumerate(W):
-        w=re.sub('وا$','و',w) ;L=re.findall(f'([\u0621-\u064a\u0671])([{H}]*)',w)
+        w=re.sub('و(ْ?)ا$',r'و\1',w) ;L=re.findall(f'([\u0621-\u064a\u0671])([{H}]*)',w)
         for n,(c,h) in enumerate(L):
             ts='\u0651' in h;vow=[x for x in h if x in '\u064b\u064c\u064d\u064e\u064f\u0650'];tn=any(x in h for x in '\u064b\u064c\u064d')
             nx=L[n+1] if n+1<len(L) else None
             if c in 'اٱ' and not h:
-                if n==0 or (n==1 and re.fullmatch('[وفبكل]',L[0][0]) and nx and (nx[0]=='ل' or '\u0652' in nx[1] or '\u0651' in nx[1]) and not(nx[0]!='ل' and '\u0651' in nx[1])):   # vasıl hemzesi
+                if n==0 or (n==2 and L[0][0] in 'وف' and L[1][0] in 'بك' and nx and nx[0]=='ل' and not '\u064e' in nx[1]) or (n==1 and re.fullmatch('[وفبكل]',L[0][0]) and nx and (nx[0]=='ل' or '\u0652' in nx[1] or '\u0651' in nx[1]) and not(nx[0]!='ل' and '\u0651' in nx[1])):   # vasıl hemzesi
                     if not O:O+='1'
                     elif O[-1]=='0':O=O[:-1] if n==0 and not (i and re.search('[\u0652]$|[\u064b-\u064d]ى?$',W[i-1])) else O
                     continue
@@ -32,6 +33,10 @@ def takti(m,son=True):
 F='(?:11010|1101)';M='(?:1101010|110110|110101)';MT='(?:1110110|1010110|110110)';MF='(?:1101110|1101010|110110)';FT='(?:1011010|111010|101101)';MS='(?:1010110|110110|101110|11110)';FA='(?:10110|1110)'
 BH={'tavîl':f'(?:{F}|1010|101){M}{F}(?:1101010|110110|11010)','kâmil':f'{MT}{MT}?(?:{MT}|111010|101010|1110|1010|10110110|111011010|101011010)?','vâfir':f'(?:{MF}|101110|101010){MF}(?:11010)?','hafîf':f'{FT}{MS}(?:1011010|111010|101010|10110|1110)?','basît':f'{MS}{FA}{MS}(?:10110|1110|1010)|{MS}{FA}(?:{MS}|101010|11010)','recez':f'{MS}{MS}?(?:{MS}|101010|11010)','remel':f'{FT}(?:{FT})?(?:{FT}|10110|1110)','mütekārib':'(?:11010|1101|1010)(?:11010|1101){1,2}(?:11010|110|1101)','münserih':f'{MS}(?:1010101|101101|110101)(?:101110|101010|1010110)','serî‘':f'{MS}{MS}(?:10110|1110|1010|101100)','müctes':f'{MS}(?:1011010|111010|101010)','medîd':f'{FT}{FA}(?:{FT}|10110|1110|1010)','hezec':'(?:1101010|110101|110110)(?:1101010|11010)'}
 def uyan(m):
+    m=re.sub(r'عَمْر([َُِ])و(?= )',r'عَمْر\1',m).replace('لَكَالطِّ','لَكَطِّ')   # okunmayan vâv; lâm-ı te'kidden sonra vasıl
+    if re.search(r'أَنَا(?= )',m):   # أَنَا kısa da okunur
+        s,o=uyan(re.sub(r'أَنَا(?= )','أَنَ',m,count=1))
+        if s:return s,o
     o=takti(m);s=set()
     for k in range(2**min(o.count('?'),6)):
         t=o
