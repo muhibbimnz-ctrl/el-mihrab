@@ -6,10 +6,11 @@ Komut: `KOMUT-TELHIS-SAKAID.md`. Dal: `claude/gallant-cray-xtutbu` (oturum yaln�
 - Başa konan tek parça Nesefî metni `tools/medreseler/kaynak/sakaid-metin.txt`; iki nüsha farkı `sakaid-arac/fark.txt`.
 - Site: `telhis-site.py sakaid --yaz`; PDF: `telhis-pdf.py sakaid …`.
 ## Safha
-87 ünitenin hepsi yazıldı (1: Nesefî metni; 2–87: şerh), derleme hatasız. Sırada: mukaddime (00), sözlük ve fırkalar cetveli, hareke taraması, PDF, site, F denetimleri.
+88 ünitenin hepsi (1: Nesefî metni; 2–87: şerh; 88: sözlük ve fırkalar cetveli) ve mukaddime (00) yazıldı, derleme hatasız. Hareke baştan sona tarandı. Sırada: Türkçeyi baştan sona okuma, PDF, site, F denetimleri.
 ### Sabah bakılacaklar
 - Hareke Dâbhel baskısından alındı, taranırken düzeltildi; bir hocanın gözünden geçmesi iyi olur.
 - Metinde Dâbhel'in "كاملة بالعقل" sözü Karaçi baskısı ve Nibrâs'a göre "بالفعل" yapıldı (87. ünite, dipnotta yazılı); "رب أنظرني" Mushaf'a göre "رب فأنظرني" yapıldı (84).
+- Dâbhel'in hareke/dizgi yanlışı sayılan üç yer düzeltildi: "فجزمنا بأنا ما نستقبحه" → "بأن ما"; "والإخبار بالنسبة إلى الأزل لا تتصف" → "والأخبار" (fiil müennes); "وسئل عن علي بن أبي طالب عن المسح" → "وسئل علي".
 - Kaynağı bulunamayanlar: "ألهمني ربي" lafzı; "القرآن كلام الله غير مخلوق" hadis olarak; "iki yüz yirmi dört bin" peygamber rivayeti; "أكرموا أصحابي" ve "نهى عن لعن المصلين" lafızları; Ashâb-ı Kehf köpeğinin konuşması; "إذا أحب الله عبدا لم يضره ذنب"; "إن العالم والمتعلم إذا مرا على قرية".
 - Ulaşılamadı: Tebsıratü'l-edille; Siyâlkûtî hâşiyesi (elyazması, okunamadı).
 - 84. ünitede ikinci Mu‘tezile delilinin cevabı Nibrâs'ta da boş; notta söylendi.

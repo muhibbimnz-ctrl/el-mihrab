@@ -33,6 +33,9 @@ if E2 not in s:
 E3="x:p[x].replace(/~/g,' ').trim().slice(0,160)"
 if E3 in s:
     assert s.count(E3)==1;s=s.replace(E3,"x:(k==='telhis'||k==='sakaid'?p[x].replace(/[{}]/g,''):p[x]).replace(/~/g,' ').trim().slice(0,160)")
+# cetvelin içindeki dipnot numarası da sayılır (terimler sözlüğü)
+a="JSON.stringify([o.lg,o.sn])]:o[u]||[]";b="JSON.stringify([o.lg,o.sn,o.dz?o.tb:0])]:o[u]||[]"
+if b not in s:assert s.count(a)==1;s=s.replace(a,b)
 yaz('medreseler.js',s)
 def say(o):return len(o.split()) if isinstance(o,str) else sum(map(say,o.values() if isinstance(o,dict) else o)) if isinstance(o,(list,dict)) else 0
 U=json.load(open(f'{CK}/serh/{K}.json',encoding='utf8'));M=json.load(open(f'{CK}/metin/{K}.json',encoding='utf8'))
