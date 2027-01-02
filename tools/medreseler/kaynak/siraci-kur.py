@@ -97,6 +97,7 @@ def hesap(u,bsl,sp,bek):
         say='' if v[1]==1 else {2:'İki ',3:'Üç ',4:'Dört ',5:'Beş ',6:'Altı ',7:'Yedi ',8:'Sekiz ',9:'Dokuz ',10:'On ',12:'On iki ',15:'On beş ',18:'On sekiz '}[v[1]]
         ad=(say+v[0][0].lower().replace('i̇','i')+v[0][1:]) if say else v[0]
         if v[0][0]=='İ' and say:ad=say+'i'+v[0][1:]
+        if say and (m:=re.match(r'(Oğlun|\d\..* derecedeki) (.*)',v[0])):ad=m[1]+' '+say.lower()+m[2]   # “oğlun üç kızı”
         T.append([ad,py(v)]+([fr(s)]+([fr(h*t)] if 't' in son else [])+([fr(h*t/v[1])] if cok else []) if h else ['—']*(len(T[0])-2)))
     T.append(['Toplam','',fr(sum(sh))]+([str(t)] if 't' in son else [])+([''] if cok else []))
     bs=(f'red ile {son["r"]}’'+'den' if 0 else '')
