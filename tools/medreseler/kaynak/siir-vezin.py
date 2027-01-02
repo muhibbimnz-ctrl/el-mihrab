@@ -25,6 +25,7 @@ def takti(m,son=True):
             if ts:O+='0'
             if vow:O+='1'+('0' if tn else '')
             elif '\u0652' in h or not ts:O+='0'
+        if re.search('ُمُ$|ِمُ$',w) and i+1<len(W) and not re.match('[اٱ]',W[i+1]):O+='?'   # كُمُو
         if w and re.search('هُ$|هِ$',w) and i+1<len(W) and len(L)>1 and L[-2][1] and '\u0652' not in L[-2][1] and not re.match('[اٱ]',W[i+1]):O+='?'
     if son and O and O[-1]=='1':O+='0'
     return re.sub('0+','0',O) if 0 else O
