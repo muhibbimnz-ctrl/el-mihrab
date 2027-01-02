@@ -51,7 +51,7 @@ def harekesiz(t):
     return k
 # --- kaynaklar ---
 HAD={'buh':'bukhari','msl':'muslim','tir':'tirmidhi','edv':'abudawud','nes':'nasai','ibm':'ibnmajah','ahm':'ahmed','mlk':'malik','byh':'beyhaki','drk':'darekutni','ibs':'ibnebiseybe','drm':'darimi','mus':'mustedrek','tbk':'taberanikebir','ade':'aladab_almufrad'}
-OCR={'nib','hay','kor','siy','mec','mev'}   # makineyle okunmuş neşir: harflerin çoğu aynı yerde tutmalı
+OCR={'nib','ram','kst','hyl','kor','mvk','bhr','tmd','bid'}   # makineyle okunmuş neşir: harflerin çoğu aynı yerde tutmalı
 @functools.lru_cache(None)
 def sayfalar(k):
     D={}
@@ -162,6 +162,7 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt'),key=lambda x:int(os.path.basename(x)[
                 i=int(y[0][2:]);n=['مخ '+str(i),f'Muhtasaru’l-Meânî, {i}. ünite: {MB[i-1]}'];KUL.add('muh')
             else:
                 k,p=y[0].split(' ',1);c,s=(p.split('/') if '/' in p else (1,p))
+                if '/' not in p and (1,int(s)) not in sayfalar(k) and (0,int(s)) in sayfalar(k):c=0
                 if k not in KY:hata('KAYNAK YOK',u,y[0]);return ''
                 if len(y)<3:
                     if y[0] in NOT and NOT[y[0]][0]==u:y=[y[0],*NOT[y[0]][1]]
