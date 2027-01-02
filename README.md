@@ -6,10 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Katru’n-nedâ (İbn Hişâm’ın şerhiyle) ve es-Sirâcî: yayında (2 Ocak 2027, sw v1294)
+## Katru’n-nedâ (İbn Hişâm’ın şerhiyle) ve es-Sirâcî: yayında (2 Ocak 2027, sw v1295)
 - **Katru’n-nedâ** (`katr`): 30 ünite ve genel deneme, 776 dipnot, 391 i‘râb cetveli, PDF 811 sayfa. İbn Hişâm’ın kendi şerhi harekeli ve tam tercümelidir; “Şerhu Katri’n-nedâ” satırı buraya açılır.
 - **es-Sirâcî** (`siraci`): 25 ünite, 201 dipnot, 108 mesele cetveli, PDF 255 sayfa. Hesaplar `siraci-kur.py` ve `siraci-hesap.py` ile denetlenir. Eski archive.org PDF’i durur.
-- İkisini de bir hoca görmedi. `medreseler-veri.js?v=102`, `medreseler.js?v=100`. Komut ve durum: `tools/medreseler/serh/KOMUT-KATR-SIRACI.md`, `DEVAM-KATR.md`, `DEVAM-SIRACI.md`.
+- İkisini de bir hoca görmedi. `medreseler-veri.js?v=103`, `medreseler.js?v=100`. Komut ve durum: `tools/medreseler/serh/KOMUT-KATR-SIRACI.md`, `DEVAM-KATR.md`, `DEVAM-SIRACI.md`.
 
 ## el-Fevzü’l-kebîr (Şah Veliyyullah ed-Dihlevî): yayında (2 Ocak 2027, sw v1293)
 - Tefsir usûlü: mukaddime ve 39 ünite, 3365 dipnot, tek ciltte PDF (974 sayfa). Beşinci bâb müellifin Fethu’l-habîr’idir; lugat cetveli hâlinde durur. Arapça metin harekeli, tercüme tamdır; her âyetin tamamı ve meâli dipnottadır. Bir hoca görmedi. `medreseler-veri.js?v=101`, `medreseler.js?v=99`.
