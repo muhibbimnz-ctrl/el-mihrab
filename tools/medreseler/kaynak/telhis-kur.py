@@ -126,7 +126,7 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt'),key=lambda x:int(os.path.basename(x)[
         if t=='p':
             if o.get('dz'):o={'N':[],'R':[]};O.append(o)
             x=metin(v,u)
-            if h:=harekesiz(re.sub('﴿.*?﴾|ـ','',x)):hata('HAREKESİZ',u,h)
+            if h:=harekesiz(re.sub('﴿.*?﴾|ـ|(?<=عَمْر[ًٌٍ])و(?![ًٌٍَُِّْ])','',x)):hata('HAREKESİZ',u,h)
             o['R']+=re.findall('﴿([^﴾]*)﴾',x);o.setdefault('p',[]).append(x);o['son']='p';continue
         def dn(x):
             global dip
