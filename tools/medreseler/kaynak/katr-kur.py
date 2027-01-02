@@ -38,11 +38,13 @@ def bul(k,c,s,an):
         return best>.72
     return False
 Q={};ML={}
+def icirt(t):   # mealin içindeki tırnaklar tek tırnak olur; kapanmayan kalırsa kapatılır
+    t=re.sub('"([^"]*)"',r'‘\1’',t.replace('“','‘').replace('”','’'));return re.sub('^"','‘',t).replace('"','’')
 def aye(s,a):
     if s not in Q:
-        Q[s]={x['n']:x['t'] for x in json.load(open(f'data/q/quran-simple/{s}.json',encoding='utf8'))['a']};ML[s]={x['n']:x['t'] for x in json.load(open(f'data/q/tr.yazir/{s}.json',encoding='utf8'))['a']}
+        Q[s]={x['n']:x['t'].replace('\ufeff','') for x in json.load(open(f'data/q/quran-simple/{s}.json',encoding='utf8'))['a']};ML[s]={x['n']:x['t'] for x in json.load(open(f'data/q/tr.yazir/{s}.json',encoding='utf8'))['a']}
         b=Q[1][1] if 1 in Q else None
-        if s not in(1,9):Q[s][1]=re.sub(r'^بِسْمِ اللَّهِ الرَّحْمَ.?نِ الرَّحِيمِ ','',Q[s][1])
+        if s not in(1,9) and len(Q[s][1].split())>4 and nz(' '.join(Q[s][1].split()[:4]))==nz('بسم الله الرحمن الرحيم'):Q[s][1]=' '.join(Q[s][1].split()[4:])
     return re.sub(' ?[\u06d6-\u06ed]','',Q[s][a]).replace('\ufeff','')
 qn=lambda t:nz(re.sub('[\u06d6-\u06ed]','',t))
 def mushaf(r,lf,yer):   # harekesiz lafız → mushaftan harekeli
@@ -116,7 +118,7 @@ for f in F:
                     y=['A '+o['R'].pop(0)]
                 if y[0][:2]=='A ':
                     s,a=map(int,y[0][2:].split(':'));ad=f'{SRA[s]} {s}/{a}';tam=aye(s,a);mt=' '.join(MINE+o.get('p',[]))
-                    say=f'﴿{tam}﴾ “{re.sub("[“”]","’",ML[s][a])}”'
+                    say=f'﴿{tam}﴾ “{icirt(ML[s][a])}”'
                     if any(qn(tam)==qn(q) for q in re.findall('﴿(.*?)﴾',mt)):say=''
                     n=[ad,say]
                 elif y[0]=='N':n=['*',y[1]]

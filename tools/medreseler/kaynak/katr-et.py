@@ -42,5 +42,7 @@ for i in range(4):
                 for w in m['alan']:
                     if len(set(w[1]))<len(w[1]):print('AYNI SEÇENEK',n,m['k'],w)
                     if w[1][w[2]] not in m['a']:print('CEVAP TUTMUYOR',n,m['k'],w,m['a'])
-    json.dump(d,open(f'{CK}/serh/katr-et-{i}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    y=json.dumps(d,ensure_ascii=False,separators=(',',':'))
+    for b,c in [('Açık isme muzâf','Zâhir isme muzâf'),('Kırık çoğulla','Cem‘-i teksîrle'),('Atıf fâ’sı','Atıf fâsı')]:y=y.replace(b,c)
+    open(f'{CK}/serh/katr-et-{i}.json','w',encoding='utf8').write(y)
 print('âyet',say[0],'hadis',say[1],'düzeltme',len(bul),'/',len(D),len(abul),'/',len(AC))
