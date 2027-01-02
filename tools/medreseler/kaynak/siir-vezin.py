@@ -16,6 +16,7 @@ def takti(m,son=True):
             if c in 'اٱ' and not h:
                 if n==0 or (n==2 and L[0][0] in 'وف' and L[1][0] in 'بك' and nx and nx[0]=='ل' and not '\u064e' in nx[1]) or (n==1 and re.fullmatch('[وفبكل]',L[0][0]) and nx and (nx[0]=='ل' or '\u0652' in nx[1] or '\u0651' in nx[1]) and not(nx[0]!='ل' and '\u0651' in nx[1])):   # vasıl hemzesi
                     if not O:O+='1'
+                    elif n==0 and i and re.search('[ً-ٍ]ا?$',W[i-1]):O=O[:-1]+'1'   # tenvinden sonra vasıl: نِ
                     elif O[-1]=='0':O=O[:-1] if n==0 and not (i and re.search('[\u0652]$|[\u064b-\u064d]ى?$',W[i-1])) else O
                     continue
                 O+='0';continue
@@ -53,5 +54,10 @@ if __name__=='__main__':
                 if 'وَرَقٌ جَفَّ ~ فَأَلْوَتْ' in b or b.startswith('كَأَنَّ نُجُومَهُ ~'):continue   # mısra şeddeli harfin ortasında biter: جَفْـ ~ ـفَ (hafîf)
                 x=[uyan(q) for q in b.split('~')];k=set.intersection(*[q[0] for q in x])
                 if not k and 'ـ ~' in b and any(re.fullmatch('(?:'+r+')(?:'+r+')',takti(b.replace('ـ ~ ـ',''))) for r in BH.values()):continue   # mısra kelimenin ortasında biter
+                if not k and len(y:=b.split('~'))==2:   # mısra şeddeli harfin ortasında biter: الْهَمْـ ~ ـمِ
+                    u,v=(q.strip() for q in y)
+                    if z:=re.fullmatch(r'ـ?([ء-ي])(ّ[َ-ِ]|[َ-ِ]ّ)(.*)',v):u,v=u.rstrip('ـ')+z[1]+'ْ',z[1]+z[2].replace('ّ','')+z[3]
+                    elif z:=re.fullmatch(r'(.*[ء-ي])(ّ[َ-ِ]|[َ-ِ]ّ)',u):u,v=z[1]+'ْ',z[1][-1]+z[2].replace('ّ','')+' '+v
+                    k=uyan(u)[0]&uyan(v)[0]
                 if not k:print('UYMUYOR',f[-6:-4],[(q.strip(),sorted(y[0]),y[1]) for q,y in zip(b.split('~'),x)])
                 elif '-v' in A:print(f[-6:-4],sorted(k),b[:50])

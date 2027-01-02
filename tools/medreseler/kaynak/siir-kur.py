@@ -55,7 +55,7 @@ def harekesiz(t):
             if h or c in 'اآٱى':continue
             on=L[n-1] if n else ('','')
             if c=='و' and '\u064f' in on[1] or c=='ي' and '\u0650' in on[1]:continue
-            if c=='و' and n==len(L)-1 and L[0][0] in 'عوف':continue   # عَمْرٍو
+            if c=='و' and n==len(L)-1 and L[0][0] in 'عوفلب':continue   # عَمْرٍو
             if c=='ل' and n and n+1<len(L) and '\u0651' in L[n+1][1] and re.fullmatch('[وفبأ]?لل',''.join(q[0] for q in L[:n+1])):continue
             if c=='ل' and on[0] in('ا','ٱ') and n+1<len(L) and '\u0651' in L[n+1][1]:continue
             if c=='ل' and n+1<len(L) and L[n+1][0]=='ل' and '\u0651' in L[n+1][1]:continue
