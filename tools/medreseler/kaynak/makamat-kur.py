@@ -31,7 +31,7 @@ def metin(v,u):
     x=' '.join(o)
     if x[-1]=='،':x=x[:-1]+'.'
     kl=len(nz(x).split())
-    if kl>58:print('  uzun parça',u,v,kl)
+    if kl>50:print('  uzun parça',u,v,kl)
     return x
 HR='\u064b-\u0652\u0670\u0653'
 def harekesiz(t):
