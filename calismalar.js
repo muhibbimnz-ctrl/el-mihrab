@@ -36,6 +36,8 @@ window.MDC=[
   ["telhis","Telhîsü’l-Miftâh","تلخيص المفتاح",75],
   ["meani","Muhtasaru’l-Meânî","مختصر المعاني",229],
   ["ukudcuman","Ukūdü’l-cümân","عقود الجمان",42]],"mor"],
+ ["edebiyat","Edebiyat","الأدب","#7d5e1e",[
+  ["siir","el-Muallakātü’s-seb‘","المعلقات السبع",93]],"bordo"],
  ["mantik","Mantık","المنطق","#4e2b66",[
   ["tmantik","Teysîrü’l-Mantık","تيسير المنطق",28],
   ["mirkat","el-Mirkāt","المرقاة",47],
