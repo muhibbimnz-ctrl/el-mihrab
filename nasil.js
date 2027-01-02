@@ -59,10 +59,10 @@ var N = {
   ['🔤', 'Kelimeler', 'Bilmediğin kelimede “Anlamını göster”; kelimeleri cümle içinde öğren.'],
   ['✍️', 'Alıştırmalar', 'Doğru-yanlış ve diğer soruları çöz, “Kontrol et”, sonra “Sonraki gün”.']] },
  medrese: { ad: 'Medrese', renk: '#0f4735', sessiz: 1, s: [
-  ['', 'Bölümünü seç', '“Dünya Medreseleri” kitapları medrese medrese, “İlim Dalları” ilim ilim sıralar. Hangisi kolayına gelirse oradan başla.'],
+  ['', 'Kitabını bul', 'Üstteki kutuya kitabın ya da müellifin adını yaz. “Dünya Medreseleri” kitapları medrese medrese, “İlim Dalları” ilim ilim sıralar. Hangisi kolayına gelirse oradan başla.'],
   ['', 'Hazırladığımız kitaplar', '“Yaptığımız Çalışmalar”da kitaplar ünite ünite şerhi, temrini ve cevaplarıyla durur.'],
   ['', 'Kaldığın yerden devam et', 'Bir kitaba başladıysan, Medrese’ye girdiğinde günde bir kez kaldığın yer sorulur; dokun, o ünite açılsın.'],
-  ['', 'Tekrar et', 'Yanlış yaptığın sorular günü gelince yeniden çıkar. İlerlemeni “Durumum” sayfasında görürsün.'],
+  ['', 'Tekrar et', 'Yanlış yaptığın sorular günü gelince yeniden çıkar.'],
   ['', 'Hocana sor', 'Burası bir hocanın yerini tutmaz. Takıldığın yerleri biriktir, hocana sor.']] },
  diraset: { ad: 'Dirâset', renk: '#1e5a44', sessiz: 1, s: [
   ['', 'Dersini seç', 'Kur’an, hadis, fıkıh, siyer, ahlak ve akaid: her dersin kendi sayfası vardır.'],

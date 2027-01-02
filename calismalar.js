@@ -33,10 +33,12 @@ window.MDC=[
   ["mutem","Mütemmimetü’l-Âcurrûmiyye","متممة الآجرومية",72]],"kahve"],
  ["belagat","Belâgat","البلاغة","#6a2c56",[
   ["dbelaga","Dürûsü’l-belâga","دروس البلاغة",60],
-  ["meani","Muhtasaru’l-Meânî","مختصر المعاني",229]],"mor"],
+  ["meani","Muhtasaru’l-Meânî","مختصر المعاني",229],
+  ["ukudcuman","Ukūdü’l-cümân","عقود الجمان",42]],"mor"],
  ["mantik","Mantık","المنطق","#4e2b66",[
   ["tmantik","Teysîrü’l-Mantık","تيسير المنطق",28],
-  ["mirkat","el-Mirkāt","المرقاة",47]],"siyah"],
+  ["mirkat","el-Mirkāt","المرقاة",47],
+  ["sullem","es-Süllemü’l-müravnak","السلم المرونق",16]],"siyah"],
  ["tecvid","Tecvid","التجويد","#1f5b6e",[
   ["tuhfe","Tuhfetü’l-Etfâl","تحفة الأطفال",10],
   ["cezeriyye","el-Cezeriyye","الجزرية",24],
@@ -68,7 +70,8 @@ window.MDC=[
   ["kavaidf","el-Kavâidü’l-fıkhiyye","القواعد الفقهية",31],
   ["hallaf","İlmü usûli’l-fıkh","علم أصول الفقه",77],
   ["envar","Nûru’l-envâr","نور الأنوار",120],
-  ["menar","Menârü’l-envâr","منار الأنوار",120]],"petrol"],
+  ["menar","Menârü’l-envâr","منار الأنوار",120],
+  ["varakat","Şerhu’l-Varakāt","شرح الورقات",19]],"petrol"],
  ["lugat","Lügat","اللغة","#1f5b6e",[
   ["nubihar","Nûbihar","نوبهار",18]],"petrol"],
  ["tefsir","Tefsir","التفسير","#1d5b48",[

@@ -6,6 +6,28 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Şerhu’l-Varakāt (Cüveynî · Mahallî): yayında (2 Ocak 2027, sw v1292)
+- Mukaddime ve 19 ünite, 586 dipnot, PDF 215 sayfa. Cüveynî’nin metni ve Mahallî’nin şerhi (harekeli Arapça, tam tercüme, izah). Esas metin Taybe neşri (1446/2024). Bir hoca görmedi. `medreseler-veri.js?v=100`, `medreseler.js?v=98`.
+- Ezber · Alıştır · Sına yeni genel düzene göredir (sahibinin sözü). Kaynak: `tools/medreseler/kaynak/varakat-unite/`, derleme ve PDF `varakat-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-VARAKAT.md`, `DEVAM-VARAKAT.md`.
+
+## Medrese ana ekranı: arama ve kitap rafı (2 Ocak 2027, sw v1291)
+- Sıra (sahibinin sözü): kitap arama (`mdBul`), Yaptığımız Çalışmalar (kapaklı raf, `mdRaf`), Dünya Medreseleri, İlim Dalları, Kelime Kelime ve Safvet (`#/kelime-safvet`), Yarışma.
+- Sesli Mütûn, Modern Arapça, Alıştırmalar ve Durumum kutuları bu ekrandan kalktı; sayfaları durur (`#/oyunlar`, `#/harita`). `medrese-ana-veri.js` satırına hâl ve müellif eklendi.
+
+## Okuyucu: “Göster” düğmesi ve ünite sonu (2 Ocak 2027, sw v1290)
+- Alt çubukta yalnız **Göster** vardır. **Ezber · Alıştır · Sına** her şerhli kitapta ünitenin sonundadır ve isteğe bağlıdır (`pekistir`); ilerleme yalnız okumaya bakar (`eksik`). Bu, “yalnız Oku” kararının yerine geçti (sahibinin sözü).
+- Hazır sorusu olmayan kitaplarda (`SORUSUZ` ve tefsirler, `OTO`) alıştırma ve soru metnin kendisinden çıkar; âyet kelimeleri soruda kullanılmaz.
+- **Göster** Arapça, Türkçe, Şerh ve Dipnotu açıp kapatır (`D.gz`: kapalıların harfleri a/t/s/d; `GSEC`, `gorUy`). Arapça ile Türkçeden biri hep açıktır; giriş ve “Bölümün özeti” kapanmaz. Yeni bir kutu eklenirse `GSEC`’e yazılır.
+- Hız: yan sütunlar (`#sol`, `#sag`) yalnız göründükleri genişlikte kurulur (`GN1`, `GN2`); düğmeler basılınca hemen renk değiştirir. `medreseler.js?v=97`.
+
+## es-Süllemü’l-müravnak (Ahdarî): yayında (1 Ocak 2027, sw v1287)
+- Mukaddime ve 16 ünite, 144 beyit, 428 dipnot, PDF 238 sayfa. Nazım ve nâzımın kendi şerhi (harekeli Arapça, tam tercüme). Esas metin Mâhir Osman neşri. Bir hoca görmedi. Sitedeki ad sahibinin sözüyle “münevrak”tan “müravnak”a çevrildi; vefat 983/1575 bırakıldı, 953 ihtilafı mukaddimededir. `medreseler-veri.js?v=99`, `medreseler.js?v=94`.
+- Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/sullem-unite/`, derleme ve PDF `sullem-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-SULLEM.md`, `DEVAM-SULLEM.md`.
+
+## Ukūdü’l-cümân (Süyûtî): yayında (1 Ocak 2027, sw v1286)
+- 42 ünite ve mukaddime, 1006 beyit, 1862 dipnot, tek ciltte PDF (1061 sayfa). Nazım, Süyûtî’nin kendi şerhi (harekeli Arapça ve tam tercüme), Telhîs’e nispet. Bir hoca görmedi. 758. beyit sahibinin sözüyle metindedir. `medreseler-veri.js?v=98`, `medreseler.js?v=93`.
+- Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/ukudcuman-unite/`, derleme ve PDF `ukudcuman-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-UKUDCUMAN.md`, `DEVAM-UKUDCUMAN.md`.
+
 ## et-Teshîl li-ulûmi’t-tenzîl (İbn Cüzey): yayında (1 Ocak 2027, sw v1285)
 - 440 ünite (iki mukaddime ve bütün sûreler), 6236 âyet, 1692 dipnot, 15 ciltte PDF (6302 sayfa). Âyetler Verş rivayetiyle, numaralar Kûfî sayıyla. Metin Sâlihî’nin 2. tahkikine göredir. Bir hoca görmedi. `medreseler-veri.js?v=97`, `medreseler.js?v=92`.
 - Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/teshilt/` (kurma `teshilt-kur.py`), PDF `tools/medreseler/teshilt_pdf.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-TESHIL.md`, `DEVAM-TESHIL.md`.
