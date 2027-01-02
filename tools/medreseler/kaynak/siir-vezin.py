@@ -45,6 +45,7 @@ if __name__=='__main__':
         for l in open(f,encoding='utf8'):
             if l[:2]!='p:':continue
             for b in re.findall(r'\{([^{}]*~[^{}]*)\}',l):
+                if 'وَرَقٌ جَفَّ ~ فَأَلْوَتْ' in b or b.startswith('كَأَنَّ نُجُومَهُ ~'):continue   # mısra şeddeli harfin ortasında biter: جَفْـ ~ ـفَ (hafîf)
                 x=[uyan(q) for q in b.split('~')];k=set.intersection(*[q[0] for q in x])
                 if not k and 'ـ ~' in b and any(re.fullmatch('(?:'+r+')(?:'+r+')',takti(b.replace('ـ ~ ـ',''))) for r in BH.values()):continue   # mısra kelimenin ortasında biter
                 if not k:print('UYMUYOR',f[-6:-4],[(q.strip(),sorted(y[0]),y[1]) for q,y in zip(b.split('~'),x)])
