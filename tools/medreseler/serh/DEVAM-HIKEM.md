@@ -5,5 +5,12 @@
 - Metin yalnız `hikem-esas.txt`'de, başlık yalnız `hikem-baslik.txt`'de düzeltilir; sonra `python3 tools/medreseler/kaynak/hikem-metin.py` → `hikem.txt`.
 ## Kaynaklar (archive.org `chorou7hikam` ve komuttaki kayıtlar; oturumla silinir, yeniden iner)
 Basılı kitapların ibareleri `kaynak/hikem-el-kaynak.txt`'ye sayfa resminden elle yazılır.
+Künyeler ve rumuzlar `kaynak/hikem-unite/kaynak.json`. PDF sırası (0'dan) ile basılı sayfa: zer +1, iqb =, mun −1, aks =, srn +1, ser +1, abb −4, sin +1, ten −1 (basılı = sıra + bu sayı).
+Müslim numarası sitenin verisindeki değil, meşhur numaradır (2816, 2655); bu yüzden `hd:` yerine elle yazılır.
+## Derleme (depo kökünden; CIKTI depo dışında bir deneme klasörü)
+`KAY=<kay> python3 tools/medreseler/kaynak/hikem-kur.py` → `serh/hikem*.txt`; `CIKTI=<d>/data/medreseler` ile `hikem-serh.py --fark`, `hikem-site.py <d>`, `hikem-goruntu.py <d> <çıktı> <ünite sırası…>`, `CHROME=/opt/pw-browsers/chromium hikem-pdf.py hikem "<ad>" "<Arapça ad>" "<müellif>"`.
+`hikem-site.py` yalnız bu kitapta: özetin adı “Hikmetin özü”, âyetin etrafındaki kutu kalkar (`.hkm`).
+## Yapılan
+Örnek: 1, 2, 3. hikmetler ve geçici `00.txt`. Hata 0, metin farkı 0, telefonda taşma 0; görüntülere ve PDF'e bakıldı.
 ## Sıradaki
-Araçların `hikem-*` kopyaları, ilk üç ünite.
+Sahibinin onayı beklenir. Onaydan sonra 4. hikmetten devam; mukaddime ve konu fihristi en son.
