@@ -183,7 +183,10 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt'),key=lambda x:int(os.path.basename(x)[
                     else:hata('İBARESİZ',u,y[0]);return ''
                 NOT[y[0]]=(u,y[1:])
                 if not (r:=bul(k,int(c),int(s),y[2])):
-                    yr=[f'{a}/{b}' for (a,b),T in sayfalar(k).items() if nz(y[2]).replace(' ','') in T.replace(' ','')][:5];hata('SAYFA YOK' if r is None else 'İBARE YOK',u,y[0],y[2],yr)
+                    yr=[f'{a}/{b}' for (a,b),T in sayfalar(k).items() if nz(y[2]).replace(' ','') in T.replace(' ','')][:5];
+                    if '--sayfa' in sys.argv and len(yr)==1:   # yanlış sayfa no'sunu üniteye yazar
+                        q=open(f,encoding='utf8').read();open(f,'w',encoding='utf8').write(q.replace(f'[[{y[0]}|{y[1]}|{y[2]}]]',f"[[{k} {yr[0] if '/' in p else yr[0].split('/')[1]}|{y[1]}|{y[2]}]]"));print('  sayfa düzeldi',u,y[0],'→',yr[0]);continue_=1
+                    hata('SAYFA YOK' if r is None else 'İBARE YOK',u,y[0],y[2],yr)
                 KUL.add(k);n=[KY[k][0]+' '+(p if KY[k][2]==0 else str(s)),y[1]]
             if n in o['N']:return f'[^{o["N"].index(n)+1}]'
             o['N'].append(n);dip+=1;return f'[^{len(o["N"])}]'
