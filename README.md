@@ -6,9 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
-## Okuyucu: “Göster” düğmesi ve tek “Sına” (2 Ocak 2027, sw v1288)
-- Şerhli kitaplarda alt çubuktaki **Göster** düğmesi Arapça, Türkçe, Şerh ve Dipnotu açıp kapatır (`D.gz`: kapalıların harfleri a/t/s/d; `GSEC`, `gorUy`). Arapça ile Türkçeden biri hep açıktır; giriş ve “Bölümün özeti” kapanmaz. Yeni bir kutu eklenirse `GSEC`’e yazılır.
-- Alıştırma ile sorular alt çubukta tek **Sına** düğmesidir (`sekme`, `sekYap`, `sekAd`); içinde “Alıştırma · Sorular” geçişi vardır. Adım sırası Oku, Ezber, Sına oldu; adresler (`#a-`, `#s-`) ve eski kayıtlar değişmedi. `medreseler.js?v=95`.
+## Okuyucu: “Göster” düğmesi ve alt çubuk (2 Ocak 2027, sw v1289)
+- Şerhli kitaplarda alt çubuk: **Ezber · Alıştır · Sına · Göster**. Okurken “Oku” düğmesi yoktur; öbür adımlarda açık olan düğme “Oku” olur ve sayfaya döndürür. Yalnız okunan kitaplarda yalnız Göster vardır. Adım sırası Oku, Ezber, Alıştır, Sına.
+- **Göster** Arapça, Türkçe, Şerh ve Dipnotu açıp kapatır (`D.gz`: kapalıların harfleri a/t/s/d; `GSEC`, `gorUy`). Arapça ile Türkçeden biri hep açıktır; giriş ve “Bölümün özeti” kapanmaz. Yeni bir kutu eklenirse `GSEC`’e yazılır.
+- Hız: yan sütunlar (`#sol`, `#sag`) yalnız göründükleri genişlikte kurulur (`GN1`, `GN2`); düğmeler basılınca hemen renk değiştirir. `medreseler.js?v=96`.
 
 ## es-Süllemü’l-müravnak (Ahdarî): yayında (1 Ocak 2027, sw v1287)
 - Mukaddime ve 16 ünite, 144 beyit, 428 dipnot, PDF 238 sayfa. Nazım ve nâzımın kendi şerhi (harekeli Arapça, tam tercüme). Esas metin Mâhir Osman neşri. Bir hoca görmedi. Sitedeki ad sahibinin sözüyle “münevrak”tan “müravnak”a çevrildi; vefat 983/1575 bırakıldı, 953 ihtilafı mukaddimededir. `medreseler-veri.js?v=99`, `medreseler.js?v=94`.
