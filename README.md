@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Fevzü’l-kebîr (Şah Veliyyullah ed-Dihlevî): yayında (2 Ocak 2027, sw v1293)
+- Tefsir usûlü: mukaddime ve 39 ünite, 3365 dipnot, tek ciltte PDF (974 sayfa). Beşinci bâb müellifin Fethu’l-habîr’idir; lugat cetveli hâlinde durur. Arapça metin harekeli, tercüme tamdır; her âyetin tamamı ve meâli dipnottadır. Bir hoca görmedi. `medreseler-veri.js?v=101`, `medreseler.js?v=99`.
+- Ezber · Alıştır · Sına genel düzene göre ünite sonundadır, isteğe bağlıdır. Nüsha farkları ve hocaya sorulacaklar: `tools/medreseler/kaynak/fevzkebir-notlar.txt`. Komut ve durum: `tools/medreseler/serh/KOMUT-FEVZKEBIR.md`, `DEVAM-FEVZKEBIR.md`.
+
 ## Şerhu’l-Varakāt (Cüveynî · Mahallî): yayında (2 Ocak 2027, sw v1292)
 - Mukaddime ve 19 ünite, 586 dipnot, PDF 215 sayfa. Cüveynî’nin metni ve Mahallî’nin şerhi (harekeli Arapça, tam tercüme, izah). Esas metin Taybe neşri (1446/2024). Bir hoca görmedi. `medreseler-veri.js?v=100`, `medreseler.js?v=98`.
 - Ezber · Alıştır · Sına yeni genel düzene göredir (sahibinin sözü). Kaynak: `tools/medreseler/kaynak/varakat-unite/`, derleme ve PDF `varakat-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-VARAKAT.md`, `DEVAM-VARAKAT.md`.
