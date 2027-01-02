@@ -1,4 +1,4 @@
-"""fevzkebir'i siteye tanıtır (yalnız “Oku”, rumuzlu düzen; 5. bâb lugat cetveli).
+"""fevzkebir'i siteye tanıtır (SORUSUZ, rumuzlu düzen; 5. bâb lugat cetveli).
 Deneme: python3 tools/medreseler/kaynak/fevzkebir-site.py <klasör>  → medreseler.js ve medreseler.html'in denemelik kopyasını o klasöre yazar.
 Yayında: … --yaz  → depodaki dosyaları değiştirir (yalnız sahibinin onayıyla). Tekrar çalıştırılabilir."""
 import sys,re
@@ -8,8 +8,8 @@ def d(s,a,b,n=1):
     if b in s:return s
     assert s.count(a)==n,(s.count(a),a[:80]);return s.replace(a,b)
 s=open('medreseler.js',encoding='utf8').read()
-if "'fevzkebir'" not in s:s=s.replace("'tuhfemurid']","'tuhfemurid','fevzkebir']")   # KELSIZ, SORUSUZ, YALNIZOKU, IKR, RUMUZLU ve satır içi listeler
-s=d(s,"${o.sh?`<h3>${yz(o.sh)}</h3>`:ciftler(o)","${(o.lg||o.sn)&&!o.t?'':o.sh?`<h3>${yz(o.sh)}</h3>`:ciftler(o)")
+if "'fevzkebir'" not in s:s=re.sub(r"(\[[^\[\]]*'tuhfemurid'[^\[\]]*)\]",r"\1,'fevzkebir']",s)   # KELSIZ, SORUSUZ, IKR, RUMUZLU ve satır içi listeler
+s=d(s,"${o.sh?`<h3>${yz(o.sh)}</h3>`:(o.t||!o.su?ciftler(o):[])","${(o.lg||o.sn)&&!o.t?'':o.sh?`<h3>${yz(o.sh)}</h3>`:(o.t||!o.su?ciftler(o):[])")
 s=d(s,"</p></div>`).join('')}${o.ar?`<p c","</p></div>`).join('')}${o.lg||o.sn?lugat(o):''}${o.ar?`<p c")   # metni de olan öbekte önce metin ve tercüme, sonra cetvel
 s=d(s,"(u==='t'?[o.t||'']:o[u]||[])","(u==='t'?[o.t||'',JSON.stringify([o.lg,o.sn])]:o[u]||[])")
 s=d(s,"function serhCiz(","/* lugat cetveli (Fethu’l-habîr): kelime, mânâsı, âyeti; sebeb-i nüzûl ve rivayet ayrı satırdadır */const lugat=o=>{const r=n=>(o.sn||[]).filter(y=>+y[3]===n).map(y=>`<tr class=\"lgs\"><td colspan=\"3\"><span class=\"ar\" lang=\"ar\">${e(y[1])}</span><small>${yz(y[2])}</small></td></tr>`).join('');return`<div class=\"tbs\"><table class=\"lgt\">${o.lg?`<tr><th scope=\"col\">Kelime</th><th scope=\"col\">Mânâsı</th><th scope=\"col\">Âyeti</th></tr>`:''}${r(0)+(o.lg||[]).map((x,i)=>`<tr><td><span class=\"ar nb\" lang=\"ar\">${e(x[1])}</span><small>${yz(x[3])}</small></td><td><span class=\"ar\" lang=\"ar\">${e(x[2])}</span><small>${yz(x[4])}</small></td><td>${e(x[0].replace(':','/'))}</td></tr>`+r(i+1)).join('')}</table></div>`};\nfunction serhCiz(")
