@@ -1,9 +1,9 @@
 # Şerhu'l-Varakāt: kaldığımız yer
 
-**Safha:** örnek hazır (1. ve 2. ünite, 13. üniteden bir mesele, plan). Sahibinin “devam” demesi bekleniyor; o gelmeden yazılmaz. Komut: `KOMUT-VARAKAT.md`. Dal: `claude/sira-varakat`.
+**Safha:** sahibi “devam” dedi (2 Ocak 2027); örneğin düzeni, 19 ünitelik plan, “âm” ve “ceza” yazılışı kabul edildi. Mahallî’nin şerhinin Arapçası her ünitede tam verilir. Kitap sonuna kadar durmadan yazılır. Komut: `KOMUT-VARAKAT.md`. Dal: `claude/sira-varakat`.
 
 ## Kararlar
-- Esas neşir Taybe (1446/2024). Farklar ve açık meseleler `kaynak/varakat-notlar.txt`, terimler `varakat-terim.txt`, plan `varakat-plan.md` (19 ünite; 17 ile 18 birleşti, sahibinin onayı beklenir).
+- Esas neşir Taybe (1446/2024). Farklar ve açık meseleler `kaynak/varakat-notlar.txt`, terimler `varakat-terim.txt`, plan `varakat-plan.md` (19 ünite; 17 ile 18 birleşti).
 - “âm” yazılır (cem esas).
 - Derleyiciye uymayan `tb:` yalnız komutta sayılan cetveller için.
 
