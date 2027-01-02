@@ -1,0 +1,39 @@
+## التَّمَاثُلُ وَالتَّدَاخُلُ وَالتَّوَافُقُ وَالتَّبَايُنُ | İki sayı arasındaki dört nispet | Hesap
+g: Bundan sonraki bütün hesaplar iki sayıyı karşılaştırmaya dayanır: sehim ile kişi sayısı, bir grubun sayısı ile öteki grubun sayısı. İki sayı arasında ancak dört bağdan biri bulunur. Bu fasıl onları tanıtır.
+bs: Temâsül: eşitlik
+p: 116-117
+t: İki sayının temâsülü, birinin ötekine eşit olmasıdır.
+k: Üç ile üç gibi. Böyle iki sayıdan birini almak yeter.
+bs: Tedâhül: katlılık
+p: 118-123
+t: Farklı iki sayının tedâhülü, küçüğünün büyüğünü saymasıdır, yani bitirmesidir. Yahut deriz ki: iki sayının büyüğünün küçüğüne tam olarak bölünmesidir. Yahut deriz ki: küçüğüne bir yahut birkaç katı eklenince büyüğüne eşit olmasıdır. Yahut deriz ki: küçüğün büyüğün bir parçası olmasıdır; üç ile dokuz gibi.
+k: Dört tarif aynı şeyi söyler: büyük sayı küçüğün tam katıdır. Dokuzdan üç, üç kere çıkarılınca bir şey kalmaz. “Saymak” burada, çıkara çıkara bitirmek demektir. Böyle iki sayıda büyüğünü almak yeter.[[srf 105|küçüğün büyüğü bitirmesi|أنه إذا ألقي الأقل من الأكثر مرتين أو أكثر لم يبق من الأكثر شيء]]
+bs: Tevâfuk: uyuşma
+p: 124-126
+t: İki sayının tevâfuku, küçüğünün büyüğünü saymaması, fakat üçüncü bir sayının ikisini de saymasıdır. Sekiz ile yirmi böyledir; ikisini de dört sayar, demek ki dörtte birde uyuşurlar. Çünkü ikisini sayan sayı, uyuşan parçanın paydasıdır.
+k: Yirmi sekizin katı değildir, fakat ikisi de dörde bölünür. Sekizin dörtte biri iki, yirminin dörtte biri beştir. Bu iki ve beş sayılarına o sayıların **vefki**, yani uyuşan kısmı denir. Hesapta sayının kendisi yerine vefki kullanılınca iş kısalır.
+k: İki sayıyı birden fazla sayı sayabilir: sekiz ile yirmiyi iki de dört de sayar. Bunların **en büyüğü** alınır. On iki ile on sekiz yarıda, üçte birde ve altıda birde uyuşur; altıda bir alınır, vefkleri iki ile üçtür.[[srf 107|en büyük ortak sayının esas alınması|المعتبر في هذه الصناعة مع تعدد العاد هو أكثر عدد يعدهما]]
+bs: Tebâyün: ayrılık
+p: 127-128
+t: İki sayının tebâyünü, ikisini birden hiçbir sayının saymamasıdır; dokuz ile on gibi.
+k: Dokuzu üç, onu iki ve beş sayar; fakat ikisini birden sayan bir sayı yoktur. Bir, bu hesapta sayı sayılmaz.[[srf 107|birin sayı sayılmaması|فإنه لا يعدهما معا شيء سوى الواحد الذي ليس بعدد عنده]] Böyle iki sayıda kısaltma yapılamaz, ikisi birbiriyle çarpılır.
+tb: Dört nispet || Nispet | Misal | Hesapta alınan || Temâsül (eşitlik) | 3 ile 3 | Biri: 3 || Tedâhül (katlılık) | 3 ile 9 | Büyüğü: 9 || Tevâfuk (uyuşma) | 8 ile 20 | Birinin vefki × öteki: 2 × 20 = 40 || Tebâyün (ayrılık) | 9 ile 10 | Çarpımları: 90
+hs: lcm(8,20)==40 and lcm(3,9)==9 and lcm(9,10)==90 and gcd(8,20)==4 and gcd(12,18)==6
+bs: Uyuşmayı ve ayrılığı bulmanın yolu
+p: 129-131
+t: Farklı iki sayı arasındaki uyuşmayı ve ayrılığı bilmenin yolu şudur: bir derecede birleşinceye kadar, iki taraftan, büyüğünden küçüğü kadar bir yahut birkaç kere çıkarılır. Birde birleşirlerse aralarında uyuşma yoktur. Bir sayıda birleşirlerse o sayıyla uyuşurlar: ikide yarı ile, üçte üçte bir ile, dörtte dörtte bir ile; ona kadar böyledir. Ondan yukarıda o sayının bir parçasıyla uyuşurlar, demek istiyorum ki: on birde on birde bir ile, on beşte on beşte bir ile. Bunu böyle hesap et.
+ms: **On ile yedi.** Ondan yedi çıkar, üç kalır. Yediden üç, iki kere çıkar, bir kalır. Üçten bir, iki kere çıkar, bir kalır. Birde birleştiler: aralarında ayrılık vardır.[[srf 108|on ile yedi|إذا أفنيت من العشرة سبعة بقي ثلاثة]]
+ms: **Sekiz ile on sekiz.** On sekizden sekiz, iki kere çıkar, iki kalır. Sekizden iki, üç kere çıkar, iki kalır. İkide birleştiler: yarı ile uyuşurlar; vefkleri dört ile dokuzdur.
+ms: **On iki ile otuz.** Otuzdan on iki, iki kere çıkar, altı kalır. On ikiden altı çıkar, altı kalır. Altıda birleştiler: altıda bir ile uyuşurlar; vefkleri iki ile beştir.
+hs: gcd(10,7)==1 and gcd(8,18)==2 and gcd(12,30)==6 and gcd(22,33)==11 and gcd(30,45)==15
+k: “On birde bir” şöyledir: yirmi iki ile otuz üçü on bir sayar. On birden büyük sayıların Arapçada yarı, üçte bir gibi tek kelimelik kesir adı bulunmadığı için “on bir parçadan bir parça” denir. Otuz ile kırk beş de on beşte bir ile uyuşur.
+oz: Temâsül: iki sayı eşittir; birini al.
+oz: Tedâhül: büyük küçüğün katıdır; büyüğünü al.
+oz: Tevâfuk: ikisi başka bir sayıya bölünür; birinin vefkini ötekiyle çarp.
+oz: Tebâyün: ortak bölenleri yoktur; ikisini çarp.
+oz: Nispet, büyükten küçüğü çıkara çıkara bulunur.
+s: 6 ile 18 arasında hangi nispet vardır? | Tedâhül | Tevâfuk | Tebâyün | | On sekiz altının üç katıdır.
+s: 15 ile 18’in vefkleri hangileridir? | 5 ve 6 | 3 ve 6 | 15 ve 18 | | İkisini üç sayar.
+s: 4 ile 9 arasında hangi nispet vardır? | Tebâyün | Tevâfuk | Tedâhül | | Birde birleşirler.
+s: 12 ile 18 hangi kesirle uyuşmuş sayılır? | Altıda bir | Yarı | Üçte bir | | En büyük ortak sayı esas alınır.
+s: 8 ile 12’nin ortak küçük sayısı nasıl bulunur? | 2 × 12 = 24 | 8 × 12 = 96 | 12 alınır | | Birinin vefki ötekiyle çarpılır.

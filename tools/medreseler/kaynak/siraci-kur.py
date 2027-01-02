@@ -103,7 +103,7 @@ def hesap(u,bsl,sp,bek):
     ac=' · '.join([f'aslı {son["a"]}']+([f'avl ile {son["v"]}'] if 'v' in son else [])+([f'red ile {son["r"]}'] if 'r' in son else [])+([f'tashihi {son["t"]}'] if 't' in son else []))
     return {'b':f'{bsl} — {ac}','t':T}
 # --- üniteler ---
-OUT=[];MT=[];dip=0;KUL=set();AL=[];HS=0;SAY={}
+OUT=[];MT=[];dip=0;KUL=set();AL=[];HS=0;SG=0;SAY={}
 for f in sorted(glob.glob(KL+'[0-9]*.txt')):
     u=int(os.path.basename(f)[:2])
     if not u:continue
@@ -125,6 +125,12 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
             if t=='z':continue
             if any(S[i][1][0] in '#%' for i in range(a,b+1)):hata('BAŞLIK METİNDE',u,v)
             o.setdefault('p',[]).append(' '.join(S[i][1] for i in range(a,b+1)));o['son']='p';continue
+        if t=='hs':   # hs: F(1,6)*… == … → özel hesabın sağlaması, doğru çıkmazsa hata
+            SG+=1
+            try:ok=eval(v,{'F':F,'lcm':lcm,'gcd':gcd,'sum':sum})
+            except Exception as e:ok=e
+            if ok is not True:hata('SAĞLAMA',u,v[:80],ok)
+            continue
         if t=='he':
             y=v.split('|');o.setdefault('tb',[]).append(hesap(u,y[0].strip(),y[1],y[2] if len(y)>2 else ''));HS+=1;continue
         def dn(x):
