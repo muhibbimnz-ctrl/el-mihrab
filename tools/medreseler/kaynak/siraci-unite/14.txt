@@ -1,0 +1,49 @@
+## قِسْمَةُ التَّرِكَاتِ بَيْنَ الْوَرَثَةِ وَالْغُرَمَاءِ | Terekenin mirasçılara ve alacaklılara bölünmesi | Hesap
+g: Şimdiye kadar sehimlerle çalıştık. Gerçekte ise ortada belli bir mal vardır: yedi dinar, otuz dinar. Bu fasıl, sehimlerin o maldan kaç dinar ettiğini bulmayı, sonra aynı usulle yetmeyen malı alacaklılara bölmeyi öğretir.
+bs: Tereke ile tashih arasında ayrılık varsa
+p: 157-158
+t: Tashih ile tereke arasında ayrılık bulunursa, her mirasçının tashihten olan sehimlerini terekenin hepsiyle çarp, sonra çıkanı tashihe böl. Misali: iki kız ile ana baba; tereke yedi dinardır.
+ms: Mesele altıdandır; altı ile yedi ayrıdır. Her kızın iki sehmi vardır: 2 × 7 = 14, 14 ÷ 6 = 2 1/3 dinar. Babanın bir sehmi: 1 × 7 = 7, 7 ÷ 6 = 1 1/6 dinar; anne de öyle.
+tb: Yedi dinar, asıl altı || Mirasçı | Sehmi | × tereke | ÷ tashih: dinar || Birinci kız | 2 | 14 | 2 1/3 || İkinci kız | 2 | 14 | 2 1/3 || Baba | 1 | 7 | 1 1/6 || Anne | 1 | 7 | 1 1/6
+hs: 2*F(14,6)+2*F(7,6)==7 and F(14,6)==2+F(1,3) and F(7,6)==1+F(1,6)
+ms: **Cürcânî’nin misali:** koca, anne, iki öz kız kardeş; tereke yirmi beş dinar. Mesele altıdan sekize avl eder: kocaya üç, anneye bir, her kız kardeşe iki.[[srf 122|yirmi beş dinarlık tereke|يخرج تسعة دنانير وثلاثة أثمان دينار]]
+tb: Yirmi beş dinar, avl ile sekiz || Mirasçı | Sehmi | × tereke | ÷ tashih: dinar || Koca | 3 | 75 | 9 3/8 || Anne | 1 | 25 | 3 1/8 || Birinci kız kardeş | 2 | 50 | 6 1/4 || İkinci kız kardeş | 2 | 50 | 6 1/4
+hs: [F(75,8),F(25,8),F(50,8)]==[9+F(3,8),3+F(1,8),6+F(1,4)] and F(75,8)+F(25,8)+2*F(50,8)==25
+bs: Tereke ile tashih uyuşuyorsa
+p: 159
+t: Tashih ile tereke arasında uyuşma bulunursa, her mirasçının tashihten olan sehimlerini terekenin vefkiyle çarp, sonra çıkanı tashihin vefkine böl. İki durumda da çıkan, o mirasçının hissesidir.
+ms: Aynı aile, iki kız ile ana baba; tereke on beş dinar olsun. Altı ile on beş üçte bir ile uyuşur: tashihin vefki iki, terekenin vefki beş. Her kız: 2 × 5 = 10, 10 ÷ 2 = 5 dinar. Baba ve annenin her biri: 1 × 5 = 5, 5 ÷ 2 = 2 1/2 dinar.
+hs: 5+5+F(5,2)*2==15 and gcd(6,15)==3
+k: Vefk kullanmak yalnız sayıları küçültür; terekenin hepsiyle çarpıp tashihin hepsine bölsen de netice aynı çıkar.[[srf 124|uyuşmada da bütünle çarpmanın aynı neticeyi vermesi|أن لك في صورة الموافقة أن تضرب فيها نصيب كل فريق في كل التركة]]
+bs: Grubun hissesi
+p: 160
+t: Bu, mirasçılardan her ferdin hissesini bilmek içindir. Onlardan her grubun hissesini bilmek için ise, tereke ile mesele arasında uyuşma varsa, her grubun meselenin aslından olan sehmini terekenin vefkiyle çarp, sonra çıkanı meselenin vefkine böl. Aralarında ayrılık varsa, terekenin hepsiyle çarp, sonra çıkanı meselenin hepsine böl. İki durumda da çıkan, o grubun hissesidir.
+ms: **Uyuşma misali:** koca, dört öz kız kardeş, iki anne bir kız kardeş; tereke otuz dinar. Mesele altıdan dokuza avl eder. Dokuz ile otuz üçte bir ile uyuşur: vefkleri üç ile on.[[srf 124|otuz dinarlık tereke|فإذا فرضنا التركة ثلاثين كان بين التركة والتصحيح توافق بالثلث]]
+tb: Otuz dinar, avl ile dokuz || Grup | Sehmi | × 10 | ÷ 3: dinar || Koca | 3 | 30 | 10 || Dört öz kız kardeş | 4 | 40 | 13 1/3 || İki anne bir kız kardeş | 2 | 20 | 6 2/3
+hs: 10+F(40,3)+F(20,3)==30 and F(40,3)==13+F(1,3) and F(20,3)==6+F(2,3)
+ms: **Ayrılık misali:** aynı mirasçılar, tereke otuz iki dinar. Dokuz ile otuz iki ayrıdır.[[srf 125|otuz iki dinarlık tereke|مثال المباينة أن تفرض التركة في المسألة المذكورة اثنين وثلاثين]]
+tb: Otuz iki dinar, avl ile dokuz || Grup | Sehmi | × 32 | ÷ 9: dinar || Koca | 3 | 96 | 10 2/3 || Dört öz kız kardeş | 4 | 128 | 14 2/9 || İki anne bir kız kardeş | 2 | 64 | 7 1/9
+hs: F(96,9)+F(128,9)+F(64,9)==32 and [F(96,9),F(128,9),F(64,9)]==[10+F(2,3),14+F(2,9),7+F(1,9)]
+bs: Alacaklılara bölmek
+p: 161
+t: Borçların ödenmesine gelince, işlemde her alacaklının alacağı her mirasçının sehimleri yerinde, borçların toplamı da tashih yerindedir.
+k: Tereke borçlara yetiyorsa hesap gerekmez; herkes alacağını tam alır. Bu usul, mal borca yetmediği zaman içindir.[[srf 125|usulün, mal borca yetmediğinde gerekmesi|إن وفى بالديون فلا إشكال]]
+ms: Ölen dokuz dinar bırakmıştır; birine on, ötekine beş dinar borcu vardır. Borçların toplamı on beştir ve tashih yerine geçer. Dokuz ile on beş üçte bir ile uyuşur: vefkleri üç ile beş. On dinar alacaklıya 10 × 3 ÷ 5 = 6, beş dinar alacaklıya 5 × 3 ÷ 5 = 3 dinar düşer.[[srf 126|dokuz dinarın iki alacaklıya bölünmesi|نصيب من كان له عشرة]]
+tb: On ve beş dinar borç || Tereke | On alacaklıya | Beş alacaklıya | Nispet || 9 dinar | 6 | 3 | Uyuşma || 13 dinar | 8 2/3 | 4 1/3 | Ayrılık || 5 dinar | 3 1/3 | 1 2/3 | Katlılık
+hs: F(90,15)==6 and F(45,15)==3 and F(130,15)==8+F(2,3) and F(65,15)==4+F(1,3) and F(50,15)==3+F(1,3) and F(25,15)==1+F(2,3)
+k: On üç ve beş dinarlık misaller de Cürcânî’nindir. Kimin alacağı çoksa o kadar çok alır; kimse bütünüyle mahrum kalmaz.
+bs: Terekede kesir varsa
+p: 162-163
+t: Terekede kesirler bulunursa, tereke ile meselenin ikisini de aç; yani ikisini de kesrin cinsinden yap. Sonra orada çizdiğimiz yolu uygula.
+ms: Koca, anne, iki öz kız kardeş; tereke yirmi beş dinar ve üçte bir dinar. Payda üçtür. Tereke: 25 × 3 + 1 = 76. Mesele de üçle çarpılır: 8 × 3 = 24. Artık tereke yetmiş altı, mesele yirmi dört gibi işlem yapılır. Koca: 3 × 76 ÷ 24 = 9 1/2 dinar.[[srf 123|kesirli terekenin açılması|ضربنا الخمسة والعشرين في مخرج الثلث]]
+tb: Yirmi beş ve üçte bir dinar || Mirasçı | Sehmi | × 76 | ÷ 24: dinar || Koca | 3 | 228 | 9 1/2 || Anne | 1 | 76 | 3 1/6 || Birinci kız kardeş | 2 | 152 | 6 1/3 || İkinci kız kardeş | 2 | 152 | 6 1/3
+hs: F(228,24)+F(76,24)+2*F(152,24)==25+F(1,3) and [F(228,24),F(76,24),F(152,24)]==[9+F(1,2),3+F(1,6),6+F(1,3)]
+oz: Mirasçının malı = sehmi × tereke ÷ tashih.
+oz: Tereke ile tashih uyuşuyorsa ikisinin vefki kullanılır; netice değişmez.
+oz: Grubun hissesi de aynı yolla, asıldan olan sehmiyle bulunur.
+oz: Borç yetmeyen maldan, herkesin alacağı ölçüsünde ödenir; toplam borç tashih yerindedir.
+oz: Terekede kesir varsa tereke ve mesele kesrin paydasıyla çarpılır.
+s: Koca ve oğul kaldı, tereke yirmi dinar. Kocaya ne düşer? | 5 dinar | 10 dinar | 4 dinar | | Mesele dörtten; 1 × 20 ÷ 4.
+s: Tereke 6 dinar, borçlar 8 ve 4 dinar. Sekiz alacaklıya ne düşer? | 4 dinar | 3 dinar | 6 dinar | | 8 × 6 ÷ 12.
+s: Tashih 12, tereke 18 ise vefkleri nedir? | 2 ve 3 | 6 ve 9 | 12 ve 18 | | Altıda bir ile uyuşurlar.
+s: Tereke 10 1/2 dinar, mesele 6 ise açılmış hâlleri nedir? | 21 ve 12 | 10 ve 6 | 21 ve 6 | | İkisi de ikiyle çarpılır.

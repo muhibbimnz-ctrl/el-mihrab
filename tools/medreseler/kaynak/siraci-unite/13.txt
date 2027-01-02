@@ -1,0 +1,38 @@
+## مَعْرِفَةُ نَصِيبِ كُلِّ فَرِيقٍ وَكُلِّ وَاحِدٍ | Grubun ve kişinin hissesini bulmak | Hesap
+g: Tashih sayısı bulununca iki soru kalır: her gruba kaç sehim düşer, gruptaki her kişiye kaç sehim düşer? Bu kısa fasıl birinciye bir, ikinciye üç yol gösterir. Hepsi aynı neticeyi verir; kolayına geleni kullanırsın.
+bs: Grubun hissesi
+p: 150
+t: Her grubun tashihten hissesini bilmek istediğinde, o grubun meselenin aslından olan sehmini, meselenin aslıyla çarptığın sayı ile çarp; çıkan, o grubun hissesidir.
+k: Bütün misaller önceki ünitenin son meselesi üzerinde yapılacak: iki eş, altı büyükanne, on kız, yedi amca. Asıl 24, çarpan 210, tashih 5040 idi.
+tb: Grupların hissesi || Grup | Asıldan sehmi | Çarpan | Hissesi || İki eş | 3 | × 210 | 630 || Altı büyükanne | 4 | × 210 | 840 || On kız | 16 | × 210 | 3360 || Yedi amca | 1 | × 210 | 210 || Toplam | 24 | | 5040
+hs: [3*210,4*210,16*210,210]==[630,840,3360,210] and 630+840+3360+210==5040
+k: Toplamın tashih sayısını vermesi, hesabın doğru olduğunun işaretidir. Her meselede sonunda bu toplamayı yap.
+bs: Kişinin hissesi: birinci yol
+p: 151
+t: O grubun kişilerinden her birinin hissesini bilmek istediğinde, grubun meselenin aslından olan sehmini kişi sayılarına böl, sonra çıkanı çarpanla çarp; elde edilen, o grubun kişilerinden her birinin hissesidir.
+tb: Sehim kişi sayısına, sonra çarpanla || Grup | Sehim ÷ kişi | × çarpan | Kişinin hissesi || Eş | 3 ÷ 2 = 1 1/2 | × 210 | 315 || Büyükanne | 4 ÷ 6 = 2/3 | × 210 | 140 || Kız | 16 ÷ 10 = 1 3/5 | × 210 | 336 || Amca | 1 ÷ 7 = 1/7 | × 210 | 30
+k: Cürcânî bu meselenin hisselerini aynı sayılarla verir.[[srf 119|kişi hissesinin birinci yolu|فهي نصيب كل واحدة من الزوجتين]]
+bs: İkinci yol: önce çarpanı bölmek
+p: 152-153
+t: Başka bir yol da şudur: çarpanı hangi gruba dilersen ona böl, sonra çıkanı, çarpanı kendilerine böldüğün grubun hissesiyle çarp; elde edilen, o grubun kişilerinden her birinin hissesidir.
+k: Buradaki “hisse”, grubun meselenin aslından olan sehmidir.
+tb: Çarpan kişi sayısına, sonra sehimle || Grup | Çarpan ÷ kişi | × sehim | Kişinin hissesi || Eş | 210 ÷ 2 = 105 | × 3 | 315 || Büyükanne | 210 ÷ 6 = 35 | × 4 | 140 || Kız | 210 ÷ 10 = 21 | × 16 | 336 || Amca | 210 ÷ 7 = 30 | × 1 | 30
+hs: [210//2*3,210//6*4,210//10*16,210//7]==[315,140,336,30]==[F(3,2)*210,F(4,6)*210,F(16,10)*210,F(1,7)*210]
+k: Bu yolda kesirle uğraşılmaz; çarpan bütün kişi sayılarına yahut onların gereken kısmına göre kurulduğu için bölme çoğu zaman tam çıkar.
+bs: Üçüncü yol: nispet
+p: 154-155
+t: Başka bir yol daha vardır; bu, nispet yoludur ve en açık olanıdır. Her grubun meselenin aslından olan sehimlerini, yalnız kendi kişi sayılarına nispet edersin; sonra çarpandan, o nispet kadarını o grubun kişilerinden her birine verirsin.
+k: En açık oluşunu Cürcânî, bunda bölmeye ve çarpmaya ihtiyaç kalmamasıyla açıklar.[[srf 120|nispet yolunun en açık oluşu|إذ لا يحتاج فيه إلى قسمة وضرب كما في الأولين]]
+tb: Nispetle || Grup | Sehmin kişiye nispeti | Çarpandan verilen || Eş | 3’ün 2’ye: bir buçuk kat | 210 + 105 = 315 || Büyükanne | 4’ün 6’ya: üçte iki | 210’un üçte ikisi 140 || Kız | 16’nın 10’a: bir kat ve beşte üç | 210 + 126 = 336 || Amca | 1’in 7’ye: yedide bir | 210’un yedide biri 30
+hs: 210+105==315 and 210*2//3==140 and 210+126==336 and F(3,5)*210==126
+ms: **Kendin dene.** Dört eş, üç büyükanne ve on iki amcada asıl on iki, çarpan on ikiydi. Eşlerin üç sehmi dört kişiye dörtte üçtür; on ikinin dörtte üçü dokuz. Büyükannelerin iki sehmi üç kişiye üçte ikidir; sekiz. Amcaların yedi sehmi on iki kişiye on ikide yedidir; yedi.
+he: Dört eş, üç büyükanne, on iki amca | Eş:4:1/4 ; Büyükanne:3:1/6 ; Amca:12:k1 | a=12 t=144
+oz: Grubun hissesi = asıldan sehmi × çarpan.
+oz: Kişinin hissesi üç yoldan bulunur; netice aynıdır.
+oz: Birinci yol: sehim kişi sayısına bölünür, çarpanla çarpılır.
+oz: İkinci yol: çarpan kişi sayısına bölünür, sehimle çarpılır.
+oz: Üçüncü yol: sehmin kişi sayısına nispeti kadar çarpandan verilir.
+s: Asıldan dört sehmi olan on kıza, çarpan beş ise grup olarak ne düşer? | 20 | 50 | 9 | | 4 × 5.
+s: Aynı meselede her kıza ne düşer? | 2 | 4 | 5 | | 5’in 10’a bölümü yarım, × 4 = 2.
+s: Sehmi 3, kişi sayısı 4, çarpanı 12 olan grupta kişi başına ne düşer? | 9 | 3 | 36 | | Dörtte üç nispeti.
+s: Metin hangi yola “en açık olanı” der? | Nispet yoluna | Birinci yola | İkinci yola | | Üçüncü yol budur.
