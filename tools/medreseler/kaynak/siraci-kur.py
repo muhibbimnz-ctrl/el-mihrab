@@ -43,11 +43,11 @@ def bul(k,c,s,an):
     T=sayfalar(k).get((c,s))
     return None if T is None else nz(an).replace(' ','') in T.replace(' ','')
 Q={};ML={}
-def icirt(t):t=re.sub('"([^"]*)"',r'‘\1’',t.replace('“','‘').replace('”','’'));return re.sub('^"','‘',t).replace('"','’')
+def icirt(t):t=t.replace('biriananın','biri ananın').replace("'",'’');t=re.sub('"([^"]*)"',r'‘\1’',t.replace('“','‘').replace('”','’'));return re.sub('^"','‘',t).replace('"','’')
 def aye(s,a):
     if s not in Q:
         Q[s]={x['n']:x['t'].replace('\ufeff','') for x in json.load(open(f'data/q/quran-simple/{s}.json',encoding='utf8'))['a']};ML[s]={x['n']:x['t'] for x in json.load(open(f'data/q/tr.yazir/{s}.json',encoding='utf8'))['a']}
-    return re.sub(' ?[\u06d6-\u06ed]','',Q[s][a])
+    return re.sub(' ?[\u06d6-\u06ed]','',Q[s][a]).strip()
 SRA=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',open('medreseler.js',encoding='utf8').read())[1])
 # --- hesap ---
 KR=('Koca','Eş')
@@ -123,7 +123,10 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
         t,v=m[1],m[2]
         if t=='g':g.append(v);continue
         if t=='oz':oz.append(v);continue
-        if t=='s':SO.append([x.strip() for x in v.split('|')]);continue
+        if t=='s':
+            so=[x.strip() for x in v.split('|') if x.strip()]
+            if len(so)!=5:hata('SORU',u,v[:60])
+            SO.append(so);continue
         if t=='al':EL_.append([x.strip() for x in v.split('|')]);continue
         if t=='bs':o={'h':['',v],'N':[]};O.append(o);continue
         if o is None:hata('BAŞLIKSIZ',u,l[:50]);continue
