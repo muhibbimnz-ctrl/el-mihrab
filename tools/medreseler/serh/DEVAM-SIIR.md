@@ -4,5 +4,5 @@
 - Beyit sırası: `bs: N. beyit: konu` → p/t beyit → `k: **Kelimeler.**` → Zevzenî p/t → `k: **İ‘râb.**` → `k: **Belâgat.**` → gerekirse `dk:`.
 - Nâşir eki şerhler (“هذا الشرح ليس للزوزني”) `atla:` ile alınmaz; izah Enbârî ve Tebrîzî'den, `dk:` ile söylenir.
 - Derleme `siir-kur.py siir --ara` · vezin `siir-vezin.py hepsi` · PDF `siir-pdf.py siir "el-Muallakāt" "الْمُعَلَّقَاتُ السَّبْعُ" "Şerh: Zevzenî"`. Kaynaklar `KAY=/home/claude/kay`: zvz, enb, tbz, lsn, hzn, sua, cmh, rvd, edk, ket, isl (OpenITI, `.txt`).
-- Kalan: üniteler, 00.txt (mukaddime, kaynaklı), site (`telhis-site.py` uyarlanacak), denetim, PDF, rapor, yayın onayı.
-- Durum: 93 ünite bitti (yedi kaside tamam, 43529/43529 kelime, hata 0). Sıradaki: 00.txt mukaddimesi, site, denetim, PDF.
+- Kalan: aşağıdaki durum satırı.
+- Durum: bitti (93 ünite, 361 dipnot, 372 soru, PDF 1054 sayfa); site, raf, arama, sürüm (v1297) dalda hazır. Kalan: yayın onayı, yayında son main, canlı denetim, iki tanıtım görseli.
