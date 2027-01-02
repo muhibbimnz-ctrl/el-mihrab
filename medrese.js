@@ -412,7 +412,7 @@ function mdAraKur(){
   A.oninput = ciz; if(A.value) ciz();
 }
 /* Yaptığımız Çalışmalar: kutunun içinde her raftan ilk kitaplar, kapağıyla */
-const mdRaf = () => `<section class="mb-y"><a class="mb-yb" href="#/calismalar"><span><b>Yaptığımız Çalışmalar</b><small>Şerhli hazırladığımız ${MDC.say} kitap</small></span><em>Hepsi ›</em></a><div class="mb-r">${[0, 1].flatMap(n => MDC.map(c => c[4][n] && [c, c[4][n], n])).filter(Boolean).slice(0, 18).map(([c, x, n]) => `<a href="medreseler.html#k-${x[0]}"><span lang="ar">${Cilt(x[2], '', c[2], 'medreseler.html#k-' + x[0], c[5], { sus: 'acbd'[n] })}</span><b>${x[1]}</b><small>${c[1]}</small></a>`).join('')}<a class="mb-t" href="#/calismalar"><span>Hepsi<br>${MDC.say} kitap</span></a></div></section>`;
+const mdRaf = () => `<section class="mb-y"><a class="mb-yb" href="#/calismalar"><i lang="ar">مُؤَلَّفَاتُنَا</i><b>Yaptığımız Çalışmalar</b><small>Metni, tercümesi ve şerhiyle ${MDC.say} kitap</small></a><div class="mb-r">${[0, 1].flatMap(n => MDC.map(c => c[4][n] && [c, c[4][n], n])).filter(Boolean).slice(0, 18).map(([c, x, n]) => `<a href="medreseler.html#k-${x[0]}"><span lang="ar">${Cilt(x[2], '', c[2], 'medreseler.html#k-' + x[0], c[5], { sus: 'acbd'[n] })}</span><b>${x[1]}</b><small>${c[1]}</small></a>`).join('')}</div><a class="mb-t" href="#/calismalar">Bütün kitapları gör ›</a></section>`;
 function home(){
   const k = mdKart, X = dersKaydi(), V0 = MDVS(), kk = window.KK && KK.due() || 0, su = X.su, b = su && X.K[su];
   V.innerHTML = `<div class="mh"><button class="gyv ib" ${olay('barGeri', '')} aria-label="Geri">‹</button><b>Medrese</b></div><div class="wrap md-ana">
