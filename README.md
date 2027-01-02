@@ -6,6 +6,12 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Okuyucu: “Göster” düğmesi ve ünite sonu (2 Ocak 2027, sw v1290)
+- Alt çubukta yalnız **Göster** vardır. **Ezber · Alıştır · Sına** her şerhli kitapta ünitenin sonundadır ve isteğe bağlıdır (`pekistir`); ilerleme yalnız okumaya bakar (`eksik`). Bu, “yalnız Oku” kararının yerine geçti (sahibinin sözü).
+- Hazır sorusu olmayan kitaplarda (`SORUSUZ` ve tefsirler, `OTO`) alıştırma ve soru metnin kendisinden çıkar; âyet kelimeleri soruda kullanılmaz.
+- **Göster** Arapça, Türkçe, Şerh ve Dipnotu açıp kapatır (`D.gz`: kapalıların harfleri a/t/s/d; `GSEC`, `gorUy`). Arapça ile Türkçeden biri hep açıktır; giriş ve “Bölümün özeti” kapanmaz. Yeni bir kutu eklenirse `GSEC`’e yazılır.
+- Hız: yan sütunlar (`#sol`, `#sag`) yalnız göründükleri genişlikte kurulur (`GN1`, `GN2`); düğmeler basılınca hemen renk değiştirir. `medreseler.js?v=97`.
+
 ## es-Süllemü’l-müravnak (Ahdarî): yayında (1 Ocak 2027, sw v1287)
 - Mukaddime ve 16 ünite, 144 beyit, 428 dipnot, PDF 238 sayfa. Nazım ve nâzımın kendi şerhi (harekeli Arapça, tam tercüme). Esas metin Mâhir Osman neşri. Bir hoca görmedi. Sitedeki ad sahibinin sözüyle “münevrak”tan “müravnak”a çevrildi; vefat 983/1575 bırakıldı, 953 ihtilafı mukaddimededir. `medreseler-veri.js?v=99`, `medreseler.js?v=94`.
 - Ezber, temrin, soru ve kelime listesi yoktur. Kaynak: `tools/medreseler/kaynak/sullem-unite/`, derleme ve PDF `sullem-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-SULLEM.md`, `DEVAM-SULLEM.md`.
