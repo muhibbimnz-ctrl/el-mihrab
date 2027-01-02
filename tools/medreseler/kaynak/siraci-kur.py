@@ -108,6 +108,7 @@ def hesap(u,bsl,sp,bek):
     return {'b':f'{bsl} — {ac}','t':T}
 # --- üniteler ---
 OUT=[];MT=[];AE=[];dip=0;KUL=set();AL=[];HS=0;SG=0;SAY={}
+BSL=[]
 for f in sorted(glob.glob(KL+'[0-9]*.txt')):
     u=int(os.path.basename(f)[:2])
     if not u:continue
@@ -130,6 +131,9 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
             if t=='z':continue
             if o.get('dz'):o={'N':[]};O.append(o)   # izahtan sonra gelen metin yeni öbek açar
             if any(S[i][1][0] in '#%' for i in range(a,b+1)):hata('BAŞLIK METİNDE',u,v)
+            if a and S[a-1][1][0]=='#':   # bölüm başlığı kendi yerinde görünür; ünitenin adıysa tekrarlanmaz
+                bb=S[a-1][1][1:].strip();BSL.append(a-1)
+                if bb!=Z['a']:o.setdefault('h',['',''])[0]=bb
             o.setdefault('p',[]).append(' '.join(S[i][1] for i in range(a,b+1)));o['son']='p';continue
         if t=='hs':   # hs: F(1,6)*… == … → özel hesabın sağlaması, doğru çıkmazsa hata
             SG+=1
@@ -180,6 +184,8 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt')):
     al=EL_+[AE[i][1:] for i in sec]
     if len(al)<3:hata('ALIŞTIRMA AZ',u,len(al))
     Z.update({'g':g,'o':O,'s':SO,'oz':oz,'al':al,'e':0});SAY[u]=sum(len(o.get('ky',[])) for o in O);OUT.append(Z);MT.append([Z['a'],[p for o in O for p in o.get('p',[])]])
+BSL_=[t for i,(p,t) in enumerate(S) if t[0]=='#' and i not in BSL]
+if BSL_:hata('BAŞLIK GÖRÜNMÜYOR',BSL_)
 TUM=[i for i,(p,t) in enumerate(S) if t[0]!='#']
 if sorted(set(AL))!=AL or len(set(AL))!=len(AL):hata('SIRA YAHUT ÇİFT CÜMLECİK',[x for x in AL if AL.count(x)>1][:9],[b for a,b in zip(AL,AL[1:]) if b<a][:9])
 eks=[i for i in TUM if i not in set(AL)]
