@@ -12,6 +12,6 @@ Müslim numarası sitenin verisindeki değil, meşhur numaradır (2816, 2655); b
 `KAY=<kay> python3 tools/medreseler/kaynak/hikem-kur.py` → `serh/hikem*.txt`; `CIKTI=<d>/data/medreseler` ile `hikem-serh.py --fark`, `hikem-site.py <d>`, `hikem-goruntu.py <d> <çıktı> <ünite sırası…>`, `CHROME=/opt/pw-browsers/chromium hikem-pdf.py hikem "<ad>" "<Arapça ad>" "<müellif>"`.
 `hikem-site.py` yalnız bu kitapta: özetin adı “Hikmetin özü”, âyetin etrafındaki kutu kalkar (`.hkm`).
 ## Yapılan
-290 ünite, 1150 dipnot, 297 soru, hata 0, metin farkı 0; mukaddime ve konu fihristi; iki okuma; hareke, âyet, hadis ve dipnot denetimi; PDF 668 sayfa (6,3 MB), her sayfasına küçük boyda bakıldı; 390/820/1440 denendi; `tarikat`, `tuhfemurid`, `varakat` öncesiyle aynı; raf, arama sayfası, README, sürüm (v1297).
+290 ünite, 1152 dipnot, 297 soru, hata 0, metin farkı 0; mukaddime ve konu fihristi; iki okuma; hareke, âyet, hadis ve dipnot denetimi; PDF 668 sayfa (6,3 MB), her sayfasına küçük boyda bakıldı; 390/820/1440 denendi; `tarikat`, `tuhfemurid`, `varakat` öncesiyle aynı; raf, arama sayfası, README, sürüm (v1297).
 ## Sıradaki
 Sahibinin yayın ONAYI → son main alınır (sürüm numarası ilerlediyse artırılır) → main → canlı kontrol.
