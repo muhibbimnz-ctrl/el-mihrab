@@ -26,6 +26,13 @@ ekle("k==='tarikat'?x.replace(/[{}]/g,'.')","k==='telhis'||k==='sakaid'?x.replac
 T="k==='telhis'||k==='sakaid'?h.replace(/\\s*“([^“”]* \\/ [^“”]*)”((?:<sup>.*?<\\/sup>|[.,;:!?])*)\\s*/g,(m,c,z)=>c.split('\\n').map((x,i,L)=>`<span class=\"byt trc\"><span>${i?'':'“'}${x.replace(' / ','</span><span>')}${i<L.length-1?'':'”'+z}</span></span>`).join('')).replace(/\\{([^{}]*)\\}/g,'<b class=\"nb\">$1</b>'):"
 if T not in s:
     a="const tnb=(k,h)=>";assert s.count(a)==1;s=s.replace(a,a+T)
+# ezber metninde beyit iki mısra hâlinde; işaretlenen parçanın adında ayraç görünmez
+E2="${k==='telhis'||k==='sakaid'?nb(k,bicim(p)):bicim(p)}</article>${ek||''}`;"
+if E2 not in s:
+    a="${bicim(p)}</article>${ek||''}`;";assert s.count(a)==1,s.count(a);s=s.replace(a,E2)
+E3="x:p[x].replace(/~/g,' ').trim().slice(0,160)"
+if E3 in s:
+    assert s.count(E3)==1;s=s.replace(E3,"x:(k==='telhis'||k==='sakaid'?p[x].replace(/[{}]/g,''):p[x]).replace(/~/g,' ').trim().slice(0,160)")
 yaz('medreseler.js',s)
 def say(o):return len(o.split()) if isinstance(o,str) else sum(map(say,o.values() if isinstance(o,dict) else o)) if isinstance(o,(list,dict)) else 0
 U=json.load(open(f'{CK}/serh/{K}.json',encoding='utf8'));M=json.load(open(f'{CK}/metin/{K}.json',encoding='utf8'))
