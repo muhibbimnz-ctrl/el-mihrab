@@ -15,6 +15,7 @@ s=d(s,"'tuhfemurid','varakat'].includes(k)?' dar':''}","'tuhfemurid','varakat','
 s=d(s,"const tk=!!GOC[k];const kt=","const tk=!!GOC[k]&&k!=='katr';const kt=")   # katr şerhli düzendedir: izah, tenbih, dipnot
 s=d(s,"'ukudcuman','sullem','varakat'].includes(k)?`<p class=\"rza\">","'ukudcuman','sullem','varakat','katr'].includes(k)?`<p class=\"rza\">")
 s=d(s,"${(IST||[]).map(o=>`<section><h3>${yz(o.sh)}</h3><p class=\"kw\" style","${Z.ib?irabTam(Z.ib):''}${(IST||[]).map(o=>`<section><h3>${yz(o.sh)}</h3><p class=\"kw\" style")
+s=d(s,"'tuhfemurid','varakat'].includes(k)?{t:o.t.replace(","'tuhfemurid','varakat','katr'].includes(k)?{t:o.t.replace(")   # ezber: birden çok parçalı metin
 IB=r""" const irabTam=L=>`<details class="ibt"><summary>Tam i‘râb <small>${L.length} cümle</small></summary>${L.map(C=>`<div class="ibc"><p class="ar irc" lang="ar">${e(C.c)}</p>${C.qa||C.m?`<p class="irm">${[C.qa&&e(C.qa),C.m&&yz(C.m)].filter(Boolean).join(' · ')}</p>`:''}<table class="ibk"><tr><th scope="col">Kelime</th><th scope="col">Görevi</th><th scope="col">İ‘râbı</th><th scope="col">Alâmeti</th><th scope="col">Âmili</th></tr>${C.k.map(x=>`<tr><th scope="row" class="ar" lang="ar">${e(x[0])}</th>${[1,2,3,4].map(j=>x[j]&&x[j]!=='—'?`<td${j===4?' class="ami"':''}>${yz(x[j])}</td>`:'<td class="bos"></td>').join('')}</tr>${x[5]?`<tr class="ibn"><td colspan="5">${yz(x[5])}</td></tr>`:''}`).join('')}</table></div>`).join('')}</details>`;
 """
 s=d(s," const tablo=t=>`<div class=\"tbw\">",IB+" const tablo=t=>`<div class=\"tbw\">") if 'irabTam=L' not in s else s

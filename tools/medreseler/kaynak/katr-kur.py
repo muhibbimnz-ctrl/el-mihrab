@@ -134,7 +134,7 @@ for f in F:
             if t in('t','st'):
                 if o.get('son')!={'t':'p','st':'sm'}[t]:hata('SIRA',u,l[:60])
                 if o['R']:hata('[A] EKSİK',u,o['R'],v[:60]);o['R'].clear()
-                if t=='t':o['t']=v
+                if t=='t':o['t']=o['t']+'\n¶'+v if o.get('t') else v   # her metin parçası kendi tercümesiyle
                 else:o['su'].append(v)
                 o['son']=t
             elif t=='tb':
@@ -142,6 +142,7 @@ for f in F:
             else:o.setdefault({'k':'mh','dk':'dk'}[t],[]).append(v)
     for o in O:
         if len(o.get('su',[]))%2:hata('TERCÜMESİZ ŞERH',u,o['h'][1])
+        if o.get('p') and len(o['p'])>1 and len(o['p'])!=len(o['t'].split('\n¶')):hata('METİN–TERCÜME SAYISI',u,o['h'][1])
         if o.get('p') and not o.get('t'):hata('TERCÜMESİZ METİN',u,o['h'][1])
         o.pop('son',0);o.pop('R');N=o.pop('N')
         if N:o['ky']=N

@@ -5,12 +5,12 @@ Tek kitap (birlestir.py çıktısı) ise şerhin bütün parçaları, çalışma
 import json,sys,re,html,os,base64,glob
 from playwright.sync_api import sync_playwright
 k,ad,ar,mu=sys.argv[1:5];CK=os.environ.get('CIKTI','data/medreseler');Z=json.load(open(f'{CK}/serh/{k}.json',encoding='utf8'));e=html.escape
-NO=sorted(int(os.path.basename(f)[:-4]) for f in glob.glob(f'tools/medreseler/kaynak/{k}-unite/[0-9]*.txt') if os.path.basename(f)!='00.txt')   # ünite numaraları (örnekte 1, 2, 21)
+NO=list(range(1,len(Z)+1))   # son ünite (genel deneme) kaynak dosyası olmayan ünitedir
 CILT=int(sys.argv[5]) if len(sys.argv)>5 else 0;U0=0   # cilt cilt PDF (ihtiyar): beşinci değişken cilt no; ünite numarası kitap boyunca sürer
 if CILT:
     cs=f'tools/medreseler/kaynak/{k}-unite/ciltler.txt'   # tek klasörlü kitap (minhactalib): her cildin ünite sayısı burada
     SY=[int(x) for x in open(cs).read().split()][:CILT] if os.path.exists(cs) else [len(glob.glob(f'tools/medreseler/kaynak/{k}-unite/{c}/[0-9]*.txt')) for c in range(1,CILT+1)];U0=sum(SY[:-1]);MK0=Z[0].get('mk');Z=Z[U0:U0+SY[-1]];Z[0]['mk']=MK0
-ET=[u for i in range(99) for u in (json.load(open(f'data/medreseler/serh/{k}-et-{i}.json',encoding='utf8')) if os.path.exists(f'data/medreseler/serh/{k}-et-{i}.json') else [])]
+ET=[[x for x in u if x] for i in range(99) if os.path.exists(f'{CK}/serh/{k}-et-{i}.json') for u in json.load(open(f'{CK}/serh/{k}-et-{i}.json',encoding='utf8'))]
 js=open('medreseler.js',encoding='utf8').read()
 SURE=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',js)[1]);HD=dict(re.findall(r"(\w+):'([^']*)'",re.search(r'const HDA=\{(.*?)\}',js)[1]))
 MUK=json.loads(re.search(r'const MUKADDIME=(\[.*?\]);\n',js)[1])
