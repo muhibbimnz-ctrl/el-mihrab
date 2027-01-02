@@ -5,4 +5,4 @@
 - Nâşir eki şerhler (“هذا الشرح ليس للزوزني”) `atla:` ile alınmaz; izah Enbârî ve Tebrîzî'den, `dk:` ile söylenir.
 - Derleme `siir-kur.py siir --ara` · vezin `siir-vezin.py hepsi` · PDF `siir-pdf.py siir "el-Muallakāt" "الْمُعَلَّقَاتُ السَّبْعُ" "Şerh: Zevzenî"`. Kaynaklar `KAY=/home/claude/kay`: zvz, enb, tbz, lsn, hzn, sua, cmh, rvd, edk, ket, isl (OpenITI, `.txt`).
 - Kalan: üniteler, 00.txt (mukaddime, kaynaklı), site (`telhis-site.py` uyarlanacak), denetim, PDF, rapor, yayın onayı.
-- Durum: 1–46. üniteler bitti (İmruülkays, Tarafe, Züheyr). Sıradaki 4.1 (Lebîd; Şâmile page_id = basılı sayfa + 12).
+- Durum: 1–75. üniteler bitti (Amr b. Külsûm’un sonuna kadar). Sıradaki 6.1 (Antere; Şâmile page_id = basılı sayfa + 23), ardından Hâris b. Hillize.
