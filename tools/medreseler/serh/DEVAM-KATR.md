@@ -1,7 +1,7 @@
 # Katru’n-nedâ ve İbn Hişâm’ın şerhi: kaldığımız yer
 
 **Komut:** `KOMUT-KATR-SIRACI.md` (önce o okunur). **Dal:** oturum yalnız `claude/jolly-gauss-yrs6uh` dalına izin verdiği için iki kitap da bu dalda.
-**Safha:** kitap bitti, dalda yayına hazır bekliyor (2 Ocak 2027). Yayın onayı alınmadan main’e gitmez.
+**Safha:** kitap yayında (2 Ocak 2027, sw v1294, sahibinin onayıyla).
 
 - 30 ünite + genel deneme (31), 776 dipnot, 391 i‘râb cetveli, PDF 811 sayfa. Derleme hatası 0.
 - F1 (Arapça–tercüme), F2 (yalnız Türkçe), F3 (hareke, 156 beyit, 583 âyet, dipnot ibareleri, i‘râb ikinci okuma), F4 (PDF’in her sayfası), F5 (390, 820, 1440; `varakat`, `cem`, `acur` main’deki hâliyle aynı; `kontrol.py` sorun yok), F6 (arama sayfaları, sürüm v1294, main dala alındı) bitti.
