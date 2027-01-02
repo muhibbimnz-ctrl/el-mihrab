@@ -5,7 +5,7 @@ Komut: KOMUT-KATR-SIRACI.md (D, E, F, G). Birinci kitap (katr) bitti. Bu kitap d
 - [x] siraci-site.py (o.dz: izah ve cetvel yazıldığı sırada); deneme çıktısı /root/s/cik (/root/s/t.sh, gor.py)
 - [x] siraci-pdf.py; PDF 255 sayfa, hepsine bakıldı (F4)
 - [x] F1 · F2 · F3 · F4 · F5 · F6 (dalda; yayın onayı bekliyor)
-- [ ] G: sabah raporu
+- [x] G: sabah raporu verildi; yayın onayı bekleniyor (yayından sonra her kitaba iki tanıtım görseli)
 Yerel geçici dosyalar: /root/s (sNN.png: Cürcânî 4N+1…4N+4), /root/k/pdf
 ## Sabah bakılacaklar
 - Leknevî hâşiyesi (taşbasma) güçlükle okunuyor; ondan atıf alınmadı.
