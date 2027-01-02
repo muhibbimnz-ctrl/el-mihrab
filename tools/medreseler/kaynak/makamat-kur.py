@@ -23,6 +23,7 @@ def metin(v,u):
     global PT
     a,_,b=v.strip().partition('-');a=int(a);b=int(b or a);o=[]
     for n in range(a,b+1):
+        if (MN_,n) not in ME and n not in (a,b):continue
         if (MN_,n) not in ME:hata('CÜMLE YOK',u,MN_,n);continue
         if SR[PT:PT+1]!=[(MN_,n)]:hata('SIRA ATLANDI',u,(MN_,n),'beklenen',SR[PT:PT+1]);PT=SR.index((MN_,n))
         PT+=1;x=ME[MN_,n]

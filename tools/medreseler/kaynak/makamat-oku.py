@@ -31,7 +31,8 @@ elif k=='g':   # g 7 [alt] [üst] → Şerîşî'nin kelime izahları (hikâye v
         o=[]
         for l in v.split('\n'):
             l=l.strip('# ');w=len(l.split())
-            if ' ... ' in l or w<2 or l.startswith('|'):continue
+            l=re.sub(r'(?:^|(?<=[.؛:\]]))[^.؛\]]{0,140}: ?\[[^\]]{3,14}\](?: ?\(¬\d+\))?','',l).strip();w=len(l.split())
+            if ' ... ' in l or w<2 or re.match('(و?قال|وله|أخذه|ول?ابن|آخر|غيره)',l) or ('قال' in l and l.count(':')*6<w) or l.startswith('|'):continue
             if re.search(r'\[(الطويل|البسيط|الكامل|الوافر|الخفيف|السريع|الرمل|المنسرح|المتقارب)',l) and l.count(':')*9<w:continue
             if l.count(':')*13>=w or (w<16 and l.count(':')):o.append(l)
         if o:print(f'⟦{a[0]}/{a[1]}⟧',' '.join(o)[:int(A[1]) if len(A)>1 else 1500])

@@ -18,7 +18,9 @@ for l in sys.stdin.read().split('\n'):
     if k not in ix:print('YOK',k);continue
     if ws[0][0]=='=':   # '35 =satırın tamamı' (mısra sınırı, noktalama)
         y=l.split('=',1)[1].strip()
-        if ba(y)!=ba(L[ix[k]].split('] ',1)[1]):print('HARF AYRI',k);continue
+        zor=y[0]=='=';y=y.lstrip('= ')
+        if zor:h=HL[hx[k]];dz.append(f"{h.split('|')[1]}|{h.split('] ',1)[1]}|{y}|Şerîşî");HL[hx[k]]=h.split('] ',1)[0]+'] '+y.strip('{}')   # '35 ==satır': harf de değişir
+        elif ba(y)!=ba(L[ix[k]].split('] ',1)[1]):print('HARF AYRI',k);continue
         L[ix[k]]=f'[{k}] {y}';ok+=1;continue
     for w in ws:
         t=L[ix[k]]
