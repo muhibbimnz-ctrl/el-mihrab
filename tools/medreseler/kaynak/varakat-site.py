@@ -1,4 +1,4 @@
-"""varakat'ı siteye tanıtır (yalnız “Oku”, rumuzlu düzen, iki renk: cem usulü; âyet ayrı renkte).
+"""varakat'ı siteye tanıtır (SORUSUZ; rumuzlu düzen, iki renk: cem usulü; âyet ayrı renkte).
 Deneme: CIKTI=<klasör>/data/medreseler python3 tools/medreseler/kaynak/varakat-site.py <klasör>  → site dosyalarının denemelik kopyasını o klasöre yazar.
 Yayında: … --yaz  → depodaki dosyaları değiştirir (yalnız kitap bitince ve sahibinin onayıyla). Tekrar çalıştırılabilir."""
 import sys,re,json,os
@@ -10,7 +10,7 @@ def d(s,a,b,n=1):
     assert s.count(a)==n,(s.count(a),a[:80]);return s.replace(a,b)
 def yaz(f,s):open(HE+f,'w',encoding='utf8').write(s)
 s=open('medreseler.js',encoding='utf8').read()
-for ad in('KELSIZ','SORUSUZ','YALNIZOKU','RUMUZLU'):
+for ad in('KELSIZ','SORUSUZ','RUMUZLU'):
     m=re.search(ad+r'=new Set\(\[([^\]]*)\]',s)
     if f"'{K}'" not in m[1]:s=s[:m.end(1)]+f",'{K}'"+s[m.end(1):]
 if not re.search(r"RZ&&!\[[^\]]*'varakat'",s):s=re.sub(r"(\$\{RZ&&!\[[^\]]*)(\]\.includes\(k\)\?`<p class=\"rza\")",r"\1,'varakat'\2",s,count=1)   # yalnız rumuzlar görünür

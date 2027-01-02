@@ -13,4 +13,5 @@ Basılı kitapların ibareleri `kaynak/varakat-el-kaynak.txt`'ye sayfa resminden
 Python için playwright, pillow, numpy, pikepdf, pymupdf ve `/tmp/amiri` (npm @fontsource/amiri) gerekir.
 
 ## Sıradaki
-19 ünite ve mukaddime yazıldı; notlar ve terimler tamamlandı. Kalan: komutun 14. maddesi (üç okuma, hareke ve dipnot denetimi, PDF, genişlik denemeleri, `uret.js`, main’in alınması), **sahibinden onay**, yayın, 15. maddedeki rapor ve iki görsel.
+Komutun 14. maddesindeki 1–7 bitti: üç okuma, harekelerin baştan sona okunması, dipnotların yerinden denetimi, PDF (215 sayfa), 390/820/1440 denemesi, `uret.js` tanıtım cümlesi, son main’in alınması. Kitap siteye konmadı. Kalan: **sahibinden yayın onayı**, yayın, canlı kontrol, 15. maddedeki rapor ve iki görsel.
+Main’deki yeni düzende Ezber · Alıştır · Sına her şerhli kitapta ünite sonunda durur; komutun 10. maddesi ise “yalnız Oku” der. Onayda sahibine sorulur.
