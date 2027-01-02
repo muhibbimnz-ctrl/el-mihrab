@@ -90,7 +90,7 @@ async function ana(){
   try{ await lemmas(); const say = ogr.reduce((x, id) => x + (LEM[id] ? LEM[id][3] : 0), 0); kap = TOPLAM ? Math.round(say / TOPLAM * 1000) / 10 : 0 }catch(e){}
   const pct = Math.min(100, Math.round(bugun / h * 100));
   const devam = ST.son ? `#/kk/s/${ST.son.s}/${ST.son.a}` : '#/kk/s/1';
-  V.innerHTML = barK('Kelime Kelime Kur’an', '/') + `<div class="wrap kk">
+  V.innerHTML = barK('Kelime Kelime Kur’an', '/kelime-safvet') + `<div class="wrap kk">
    <div class="kk-bas"><div class="hero-ar" lang="ar">كَلِمَةً كَلِمَةً</div><p>Kur’an’ın her kelimesi: Türkçe okunuşu, anlamı, kökü. Her gün biraz; az ama devamlı.</p></div>
    <section class="kk-bugun">
     <div class="kk-halka" style="--p:${pct}"><i><b>${bugun}</b><small>/ ${h} âyet</small></i></div>

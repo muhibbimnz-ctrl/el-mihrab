@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Medrese ana ekranı: arama ve kitap rafı (2 Ocak 2027, sw v1291)
+- Sıra (sahibinin sözü): kitap arama (`mdBul`), Yaptığımız Çalışmalar (kapaklı raf, `mdRaf`), Dünya Medreseleri, İlim Dalları, Kelime Kelime ve Safvet (`#/kelime-safvet`), Yarışma.
+- Sesli Mütûn, Modern Arapça, Alıştırmalar ve Durumum kutuları bu ekrandan kalktı; sayfaları durur (`#/oyunlar`, `#/harita`). `medrese-ana-veri.js` satırına hâl ve müellif eklendi.
+
 ## Okuyucu: “Göster” düğmesi ve ünite sonu (2 Ocak 2027, sw v1290)
 - Alt çubukta yalnız **Göster** vardır. **Ezber · Alıştır · Sına** her şerhli kitapta ünitenin sonundadır ve isteğe bağlıdır (`pekistir`); ilerleme yalnız okumaya bakar (`eksik`). Bu, “yalnız Oku” kararının yerine geçti (sahibinin sözü).
 - Hazır sorusu olmayan kitaplarda (`SORUSUZ` ve tefsirler, `OTO`) alıştırma ve soru metnin kendisinden çıkar; âyet kelimeleri soruda kullanılmaz.
