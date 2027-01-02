@@ -43,7 +43,7 @@ def aye(s,a):
         Q[s]={x['n']:x['t'] for x in json.load(open(f'data/q/quran-simple/{s}.json',encoding='utf8'))['a']};ML[s]={x['n']:x['t'] for x in json.load(open(f'data/q/tr.yazir/{s}.json',encoding='utf8'))['a']}
         b=Q[1][1] if 1 in Q else None
         if s not in(1,9):Q[s][1]=re.sub(r'^بِسْمِ اللَّهِ الرَّحْمَ.?نِ الرَّحِيمِ ','',Q[s][1])
-    return re.sub(' ?[\u06d6-\u06ed]','',Q[s][a])
+    return re.sub(' ?[\u06d6-\u06ed]','',Q[s][a]).replace('\ufeff','')
 qn=lambda t:nz(re.sub('[\u06d6-\u06ed]','',t))
 def mushaf(r,lf,yer):   # harekesiz lafız → mushaftan harekeli
     s,a=map(int,r.split(':'));W=aye(s,a).split();N=[qn(w) for w in W];L=qn(lf).split()
