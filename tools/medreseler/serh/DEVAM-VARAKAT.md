@@ -13,4 +13,4 @@ Basılı kitapların ibareleri `kaynak/varakat-el-kaynak.txt`'ye sayfa resminden
 Python için playwright, pillow, numpy, pikepdf, pymupdf ve `/tmp/amiri` (npm @fontsource/amiri) gerekir.
 
 ## Sıradaki
-“Devam”dan sonra 3. üniteden kitap sonuna kadar, sonra mukaddime ve komutun 14. maddesi.
+19 ünite ve mukaddime yazıldı; notlar ve terimler tamamlandı. Kalan: komutun 14. maddesi (üç okuma, hareke ve dipnot denetimi, PDF, genişlik denemeleri, `uret.js`, main’in alınması), **sahibinden onay**, yayın, 15. maddedeki rapor ve iki görsel.
