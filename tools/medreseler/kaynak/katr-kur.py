@@ -15,7 +15,7 @@ import html
 @functools.lru_cache(None)
 def sayfalar(k):
     S={}
-    if k in HAD:return {(1,x[0]):nz(x[1]) for x in json.load(open(f'data/hadis/ara/{HAD[k]}.json',encoding='utf8'))}
+    if k in HAD:return {(1,x[0][-1] if isinstance(x[0],list) else x[0]):nz(x[1]) for x in json.load(open(f'data/hadis/ara/{HAD[k]}.json',encoding='utf8'))}
     f=KAYD+k+'.jsonl'
     if os.path.exists(f):
         for l in sorted((json.loads(l) for l in open(f,encoding='utf8')),key=lambda x:x['id']):
