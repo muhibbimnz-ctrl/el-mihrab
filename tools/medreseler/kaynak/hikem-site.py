@@ -24,7 +24,7 @@ yaz('medreseler.js',s)
 s=open('medreseler.html',encoding='utf8').read()
 # beyit numarası, âyet rengi ve şiir usulü ukudcuman ile geldi (.ukc)
 # .ayt ayar düğmesinin de adıdır, kutusu âyete bulaşıyor; yalnız bu kitapta kaldırılır (kutu içinde kutu olmaz)
-CSS='.hkm bdi.ayt{width:auto;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--yz);font-weight:400;line-height:1.9}'
+CSS='.hkm bdi.ayt{width:auto;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--yz);font-weight:400;line-height:1.9}.hkm .etik{color:var(--yz)!important}.hkm .bm>.etik{color:#fff!important}.hkm .dk>b.h,.hkm .dk>.etik{border-color:var(--cz)!important;color:var(--yz)!important}'   # iki renk
 if CSS not in s:i=s.index('</style>');s=s[:i]+CSS+s[i:]
 yaz('medreseler.html',s)
 def say(o):return len(o.split()) if isinstance(o,str) else sum(map(say,o.values() if isinstance(o,dict) else o)) if isinstance(o,(list,dict)) else 0
