@@ -93,7 +93,8 @@ window.MDC=[
   ["erbain","Kırk Hadis (el-Erbaûn)","الأربعون النووية",44]],"kahve"],
  ["adab","Ahlâk ve âdâb","الآداب","#6b1f2d",[
   ["bhidaye","Bidâyetü’l-hidâye","بداية الهداية",62],
-  ["tarikat","et-Tarîkatü’l-Muhammediyye","الطريقة المحمدية",212]],"bordo"]
+  ["tarikat","et-Tarîkatü’l-Muhammediyye","الطريقة المحمدية",212],
+  ["hikem","el-Hikemü’l-Atâiyye","الحكم العطائية",290]],"bordo"]
 ];
 MDC.say=MDC.reduce(function(n,c){return n+c[4].length},0);
 /* Bir rafın kapakları (kapak.js: Cilt) */

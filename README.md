@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## el-Hikemü’l-Atâiyye: yayın onayı bekliyor (2 Ocak 2027, sw v1297)
+- **el-Hikemü’l-Atâiyye** (`hikem`, İbn Atâullah el-İskenderî): mukaddime ve 290 ünite (264 hikmet, mektuplar, münâcât), 1150 dipnot, 297 soru, PDF 668 sayfa. Harekeli metin, tam tercüme, kısa şerh; sonunda Müttakī el-Hindî’nin tertibine göre konu fihristi.
+- Bir hoca görmedi. `medreseler-veri.js?v=105`, `medreseler.js?v=102`. Kaynak: `tools/medreseler/kaynak/hikem-unite/`, derleme `hikem-kur.py`, `hikem-serh.py`, `hikem-site.py`, PDF `hikem-pdf.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-HIKEM.md`, `DEVAM-HIKEM.md`.
+
 ## Telhîsü’l-Miftâh ve Şerhu’l-Akāid: yayında (2 Ocak 2027, sw v1296)
 - **Telhîsü’l-Miftâh** (`telhis`, Kazvînî): mukaddime ve 75 ünite, 601 dipnot, 298 soru, PDF 577 sayfa. Harekeli metin, tam tercüme, kısa izah; 225 beytin sahibi ve şahidi.
 - **Şerhu’l-Akāid** (`sakaid`, Nesefî · Teftâzânî): mukaddime ve 88 ünite, 497 dipnot, 279 soru, PDF 703 sayfa. Nesefî’nin metni ile şerh iki renktir, tercümede de öyledir; 88. ünite terimler sözlüğü ve fırkalar cetvelidir.
