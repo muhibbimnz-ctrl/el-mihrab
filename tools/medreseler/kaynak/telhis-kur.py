@@ -43,7 +43,7 @@ def harekesiz(t):
             if h or c in 'اآٱى':continue
             on=L[n-1] if n else ('','')
             if c=='و' and '\u064f' in on[1] or c=='ي' and '\u0650' in on[1]:continue
-            if c=='و' and n==len(L)-1 and L[0][0] in 'عو':continue   # عَمْرٍو
+            if c=='و' and n==len(L)-1 and L[0][0] in 'عوف':continue   # عَمْرٍو
             if c=='ل' and n and n+1<len(L) and '\u0651' in L[n+1][1] and re.fullmatch('[وفبأ]?لل',''.join(q[0] for q in L[:n+1])):continue
             if c=='ل' and on[0] in('ا','ٱ') and n+1<len(L) and '\u0651' in L[n+1][1]:continue
             if c=='ل' and n+1<len(L) and L[n+1][0]=='ل' and '\u0651' in L[n+1][1]:continue
@@ -113,6 +113,7 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt'),key=lambda x:int(os.path.basename(x)[
         m=re.match(r'(\w+): ?(.*)',l)
         if not m:hata('SATIR',u,l[:60]);continue
         t,v=m[1],m[2]
+        if t=='mu':MU=int(v);continue   # notların arandığı meânî ünitesi
         if t=='g':g.append(v);continue
         if t=='oz':oz.append(v);continue
         if t=='s':
@@ -165,7 +166,6 @@ for f in sorted(glob.glob(KL+'[0-9]*.txt'),key=lambda x:int(os.path.basename(x)[
                 KUL.add(k);n=[KY[k][0]+' '+(p if KY[k][2]==0 else str(s)),y[1]]
             if n in o['N']:return f'[^{o["N"].index(n)+1}]'
             o['N'].append(n);dip+=1;return f'[^{len(o["N"])}]'
-        if t=='mu':MU=int(v);continue   # notların arandığı meânî ünitesi
         v=re.sub(r'\[\[(.+?)\]\]|\[(A(?: [^\]]*)?)\]',lambda x:dn([0,x[1] or x[2]]),v)
         if t=='t':
             if o.get('son')!='p':hata('SIRA',u,l[:60])
