@@ -1,6 +1,6 @@
-# hareke düzeltmesi: python3 f.py MAKAME < satırlar  "34 kelime kelime" | "132 eski>yeni" (harf düzeltmesi; duzelt'e yazılır) | "138-142 SİL"
+# hareke düzeltmesi: python3 makamat-hareke.py MAKAME < satırlar  "34 kelime kelime" | "132 eski>yeni" (harf düzeltmesi; duzelt'e yazılır) | "138-142 SİL"
 import re,sys
-B='/home/user/el-mihrab/tools/medreseler/kaynak/';n=int(sys.argv[1])
+B=__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/';n=int(sys.argv[1])
 H='\u064b-\u0652\u0670';LT='\u0621-\u063a\u0641-\u064a\u0671'
 hm=lambda c:'ا' if c in 'أإآٱا' else c
 ba=lambda w:''.join(hm(c) for c in w if re.match(f'[{LT}]',c))
@@ -16,6 +16,10 @@ for l in sys.stdin.read().split('\n'):
         continue
     k=f'{n}.{a}'
     if k not in ix:print('YOK',k);continue
+    if ws[0][0]=='=':   # '35 =satırın tamamı' (mısra sınırı, noktalama)
+        y=l.split('=',1)[1].strip()
+        if ba(y)!=ba(L[ix[k]].split('] ',1)[1]):print('HARF AYRI',k);continue
+        L[ix[k]]=f'[{k}] {y}';ok+=1;continue
     for w in ws:
         t=L[ix[k]]
         if '>' in w:
