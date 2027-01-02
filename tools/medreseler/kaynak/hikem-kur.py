@@ -63,14 +63,14 @@ SRA=re.findall(r"'([^']*)'",re.search(r'const SURE=\[(.*?)\]',open('medreseler.j
 def ayemak(u,l):   # @16:32 ادخلوا>تعملون@ → mushaftan o kelimeler arası (harekesiz yazılır) ve dipnotu; @54:49@ âyetin tamamı
     def g(m):
         global ER
-        r,x=m[1],(m[2] or '').strip();W=aye(r).split();N=[isk(w) for w in W];i,j=0,len(W)
+        r,x=m[1],(m[2] or '').strip();W=aye(r).split();N=[isk(w) for w in W];J=lambda x:''.join(x).replace('ة','ه').replace('يي','ي').replace('لل','ل');i,j=0,len(W)
         if x:
-            a,b=(x.split('>')+[None])[:2] if '>' in x else (x,None);a=isk(a)
-            i=next((q for q in range(len(W)) if ''.join(N[q:]).startswith(a) and a),None)
+            a,b=(x.split('>')+[None])[:2] if '>' in x else (x,None);a=J(isk(a))
+            i=next((q for q in range(len(W)) if J(N[q:]).startswith(a) and a),None)
             if i is None:print('ÂYET KELİMESİ YOK',u,r,x);ER+=1;return m[0]
-            if b is None:j=next(q for q in range(i+1,len(W)+1) if len(''.join(N[i:q]))>=len(a))
+            if b is None:j=next(q for q in range(i+1,len(W)+1) if len(J(N[i:q]))>=len(a))
             else:
-                b=isk(b);j=next((q for q in range(i+1,len(W)+1) if ''.join(N[i:q]).endswith(b) and N[q-1]),None)
+                b=J(isk(b));j=next((q for q in range(i+1,len(W)+1) if J(N[i:q]).endswith(b) and N[q-1]),None)
                 if j is None:print('ÂYET SONU YOK',u,r,x);ER+=1;return m[0]
         return '﴿'+re.sub(' ?[\u06d6-\u06dc\u06de\u06e9]','',' '.join(W[i:j]))+f'﴾[[A {r}]]'
     return re.sub(r'@(\d+:\d+)([^@]*)@',g,l)
