@@ -70,7 +70,8 @@ window.MDC=[
   ["kavaidf","el-Kavâidü’l-fıkhiyye","القواعد الفقهية",31],
   ["hallaf","İlmü usûli’l-fıkh","علم أصول الفقه",77],
   ["envar","Nûru’l-envâr","نور الأنوار",120],
-  ["menar","Menârü’l-envâr","منار الأنوار",120]],"petrol"],
+  ["menar","Menârü’l-envâr","منار الأنوار",120],
+  ["varakat","Şerhu’l-Varakāt","شرح الورقات",19]],"petrol"],
  ["lugat","Lügat","اللغة","#1f5b6e",[
   ["nubihar","Nûbihar","نوبهار",18]],"petrol"],
  ["tefsir","Tefsir","التفسير","#1d5b48",[

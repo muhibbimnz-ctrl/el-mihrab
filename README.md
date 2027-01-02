@@ -6,6 +6,10 @@ Adres: https://muhibbimnz-ctrl.github.io/el-mihrab/
 
 لَا تَنْسَوْنِي مِنْ صَالِحِ دُعَائِكُمْ — Beni hayır dualarınızda unutmayın.
 
+## Şerhu’l-Varakāt (Cüveynî · Mahallî): yayında (2 Ocak 2027, sw v1292)
+- Mukaddime ve 19 ünite, 586 dipnot, PDF 215 sayfa. Cüveynî’nin metni ve Mahallî’nin şerhi (harekeli Arapça, tam tercüme, izah). Esas metin Taybe neşri (1446/2024). Bir hoca görmedi. `medreseler-veri.js?v=100`, `medreseler.js?v=98`.
+- Ezber · Alıştır · Sına yeni genel düzene göredir (sahibinin sözü). Kaynak: `tools/medreseler/kaynak/varakat-unite/`, derleme ve PDF `varakat-*.py`. Komut ve durum: `tools/medreseler/serh/KOMUT-VARAKAT.md`, `DEVAM-VARAKAT.md`.
+
 ## Medrese ana ekranı: arama ve kitap rafı (2 Ocak 2027, sw v1291)
 - Sıra (sahibinin sözü): kitap arama (`mdBul`), Yaptığımız Çalışmalar (kapaklı raf, `mdRaf`), Dünya Medreseleri, İlim Dalları, Kelime Kelime ve Safvet (`#/kelime-safvet`), Yarışma.
 - Sesli Mütûn, Modern Arapça, Alıştırmalar ve Durumum kutuları bu ekrandan kalktı; sayfaları durur (`#/oyunlar`, `#/harita`). `medrese-ana-veri.js` satırına hâl ve müellif eklendi.
